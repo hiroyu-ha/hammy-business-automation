@@ -32,3 +32,7 @@
 ## ACK
 
 ACK — チャット提示のキックオフ本文と、上記1〜7の資料全文、および追加確認2ファイルを読みました。指定パス `codex/sessions/kickoff-businesses-1-15.md` は対象ブランチに存在せず、未読です。原票と現在のclaimは未取得のため未照合です。
+
+## ACK追記（2026-12-02 JST）
+
+ACK — `feat/initial-handover-index` の先端 `e9d285465edd0edfcb094a947046b0ca3486d224` にある `codex/sessions/kickoff-businesses-1-15.md` を全文（全29行）読みました。前回の「この指定パスは未取得」という記録は、当時取得した `0908bedde036df05e8995e4bc038b1403de14b51` 時点の事実です。今回の読了範囲はキックオフ本文のみで、READMEが参照する非公開 `BOOTSTRAP_V2.md` の本文は読んでいません。キックオフに記載された制約と未取得事項を引き継ぎます。Windows原票・queue原因原票・現claimは引き続き未取得で未照合です。
