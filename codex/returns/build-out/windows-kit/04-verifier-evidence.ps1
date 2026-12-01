@@ -1,0 +1,7 @@
+[CmdletBinding()]
+param([Parameter(Mandatory=$true)][string]$VerifierSourcePath,[Parameter(Mandatory=$true)][string]$DeployedVersionPath,[Parameter(Mandatory=$true)][string]$IssuerExecutionLogPath,[Parameter(Mandatory=$true)][string]$RunId,[Parameter(Mandatory=$true)][string]$OutputDirectory)
+Set-StrictMode -Version Latest;$ErrorActionPreference='Stop'
+if(-not(Test-Path -LiteralPath $OutputDirectory)){New-Item -ItemType Directory -Path $OutputDirectory|Out-Null}
+$out=(Resolve-Path -LiteralPath $OutputDirectory).Path;$stamp=(Get-Date).ToUniversalTime().ToString('o');$rows=@()
+foreach($x in @(@{name='verifier-source';path=$VerifierSourcePath},@{name='deployed-version';path=$DeployedVersionPath},@{name='issuer-execution-log';path=$IssuerExecutionLogPath})){$p=(Resolve-Path -LiteralPath $x.path).Path;$dest=Join-Path $out ($RunId+'-'+$x.name+'-'+(Split-Path $p -Leaf));Copy-Item -LiteralPath $p -Destination $dest;$rows += [pscustomobject]@{retrieved_utc=$stamp;run_or_cycle=$RunId;record=$x.name;file=(Split-Path $dest -Leaf);sha256=(Get-FileHash -LiteralPath $dest -Algorithm SHA256).Hash.ToLowerInvariant()}}
+$rows|ConvertTo-Json -Depth 4|Set-Content -LiteralPath (Join-Path $out ($RunId+'-verifier-manifest.json')) -Encoding UTF8
