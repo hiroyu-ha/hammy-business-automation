@@ -19,3 +19,18 @@ public repository; case-level detail stays in the private source systems.
 - Next action: the regular commercial owner collates current media state
   per case in the source system; this repository records only the
   collation status and dates, never the case content.
+
+## 2026-12-02 status-only check
+
+- The linked tracking sheet's Drive metadata was checked on 2026-12-02 JST;
+  its last modified timestamp was 2026-11-29 17:43:47 UTC. Cell contents
+  were not read or copied into this repository.
+- The commercial Drive master v35 (version 195; modified 2026-12-01
+  12:00 UTC) and the existing handover record still do not establish a
+  current per-case media-state check against current media source records.
+  Current media state remains not retrieved; NEXT_ACTIONS #5 remains open.
+- Existing STOPs and the research commercial HOLD remain in force. No
+  customer/media messages, applications, posts, deliveries, job changes,
+  or case values were made or recorded in this update.
+- Return: `codex/returns/commercial-execution.md`, branch
+  `codex/commercial-return`.
