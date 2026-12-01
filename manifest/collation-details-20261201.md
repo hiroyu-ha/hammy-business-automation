@@ -229,3 +229,44 @@ checked them against the records above before accepting anything.
   above, including its remaining-retrieval notes. The session
   registry records all five division successor sessions as not
   created, with real session IDs not retrieved.
+
+## Codex build-out FINAL collation (2026-12-02)
+
+FINAL.md on branch codex/build-out (tip 4b39f7616c34c8510331878b3a9d2163cad7a5d5,
+read against handover commit d0565175) was re-read in full and
+checked against the branch file list.
+
+- Deliverables present: session registry and six kickoffs; five
+  handover documents (the HQ document covers HQ and businesses
+  1-15 jointly; there is no separate 1-15 document); jobs dossier;
+  Windows kit (8 read-only scripts, manifest template, operator
+  README); commercial reference request; five source indexes;
+  five round-trip records (HQ 6/6, 16-50 5/5, 51-100 5/5,
+  commercial 4/4, CORE 5/5, zero mismatches, file recovery only);
+  checklist proposal; stability ledger with day 0 only.
+- Jobs: the dossier carries a management-API snapshot taken
+  2026-12-01 around 23:48 JST showing 6 active and the intensive
+  job disabled, with per-job latest run IDs and result summaries.
+  Delivery receipts remain unconfirmed. This is the newest jobs
+  state record; the earlier 7-vs-6 conflict is explained in FINAL
+  as a time-lagged state difference, not a contradiction.
+- Sessions: FINAL records all six as not created, because the
+  Codex execution surface has no native task-creation function.
+  That item was closed from the Muse side on 2026-12-02
+  00:09-00:12 JST: the six division tasks were created in the
+  hammy-business-automation environment with the kickoffs pasted
+  verbatim, and the real task IDs and URLs are recorded in
+  codex/sessions/created-20261202.md (commit 8624e1d3). FINAL's
+  not-retrieved item 2 names exactly this closing route.
+- BOOTSTRAP_V2: FINAL lists the original as not retrieved (404 at
+  the paths it tried). The original's location is known to HQ:
+  hiroyu-ha/hama-skills-md, branch aibf-handoff-20261127 at
+  4f72bab, path handoffs/aibf/20261127/migration/BOOTSTRAP_V2.md,
+  blob f735631167a387688f614779f0e9ca7df1d2c9da. It stays a
+  reference; the file itself is not copied into this public repo.
+- Not resolved, as FINAL itself states: lane switching with
+  successor-HQ acceptance, the 7-day stability record, old-chat
+  archiving, and the external originals (Windows machine records
+  via the kit, Drive originals beyond the masters already read,
+  the commercial tracking spreadsheet's latest collation date,
+  job delivery receipts). No division is migrated.
