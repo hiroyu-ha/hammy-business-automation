@@ -1,0 +1,30 @@
+# 20-item acceptance checklist
+
+Status values: PASS / Difference found / Not retrieved / Not applicable.
+No item is PASS without source evidence. Not retrieved is never PASS.
+
+| # | Item | Status |
+|---|------|--------|
+| 01 | Top goal and profit-first criteria | PASS (recorded in START_HERE) |
+| 02 | New repo owner, visibility, permission, HEAD, existing rules | In progress |
+| 03 | Fixed GitHub tree to new repo file/content/version differences | Not retrieved |
+| 04 | Related repos, PRs, branches, tags, local unmigrated work | In progress |
+| 05 | Drive sources, Docs, Sheets, attachments, ZIP retrieval | Not retrieved |
+| 06 | 44 GOAL / 89 WBS all IDs vs current progress | Not retrieved |
+| 07 | 101 businesses, surrounding businesses, shared assets: gaps and duplicates | Not retrieved |
+| 08 | Each business: latest progress, verified date, source, next action | Not retrieved |
+| 09 | Old versions, decisions, failures, STOP, holds, unfinished history | Not retrieved |
+| 10 | Old and current chat receipt status and unreachable scope | Not retrieved |
+| 11 | Five divisions: owner, permission, STOP, claim, handover destination | In progress |
+| 12 | Instruction version, ACK, execution, result collection, HQ return routing | Not retrieved |
+| 13 | Prior submissions, replies, customer deadlines, delivery, settlement, duplicate prevention | Not retrieved |
+| 14 | Windows current source, queue, claim, execution environment | Not retrieved |
+| 15 | FLEET, IDLE, S01, instruction refusal machine evidence | Not retrieved |
+| 16 | Existing recurring jobs: real IDs, cycle, latest result, stop/rollback | Not retrieved |
+| 17 | Model, effort, speed, and no-extra-cost conditions | Not retrieved |
+| 18 | Per division: source retrieval, isolated run, repo save, re-retrieval | Not retrieved |
+| 19 | Independent reviewer rebuttal (gaps, false passes, reproducibility, duplicates, permissions) | Not retrieved |
+| 20 | Codex connection readiness, lane switching, 7-day stability, old chat preservation | Not retrieved |
+
+Historical note: the 2026-11-29 development target and 2026-11-30 acceptance
+target have passed. They are not treated as completed retroactively.
