@@ -5,11 +5,11 @@ Confirmed: this is a proposal only. Not retrieved: HQ approval and authoritative
 
 | # | Proposed status after this build | Evidence |
 |---|---|---|
-| 01 | PASS (inherited) | [START_HERE](../../START_HERE.md) |
+| 01 | PASS (inherited) | [START_HERE](../../../START_HERE.md) |
 | 02 | PASS for this branch operation; HQ verify repository-level criteria | [registry](../../sessions/registry.md), final report |
-| 03 | PASS (inherited; no new snapshot-tree comparison) | [fixed-tree-diff](../../manifest/fixed-tree-diff.md) |
-| 04 | In progress | [full collation](../../manifest/collation-details-20261201.md), [fixed history branch note](../02-history-jobs-cmd1020.md) |
-| 05 | Difference found; line-level source work remains | [content collation](../../manifest/content-collation-20261201.md), five handovers |
+| 03 | PASS (inherited; no new snapshot-tree comparison) | [fixed-tree-diff](../../../manifest/fixed-tree-diff.md) |
+| 04 | In progress | [full collation](../../../manifest/collation-details-20261201.md), [fixed history branch note](../02-history-jobs-cmd1020.md) |
+| 05 | Difference found; line-level source work remains | [content collation](../../../manifest/content-collation-20261201.md), five handovers |
 | 06 | Not retrieved | [HQ handover](hq-handover.md) |
 | 07 | Not retrieved | [HQ handover](hq-handover.md) |
 | 08 | Not retrieved | [five handovers](.) |
@@ -23,7 +23,7 @@ Confirmed: this is a proposal only. Not retrieved: HQ approval and authoritative
 | 16 | In progress; IDs/state/cadence/latest results now read, but receipt and audit trail gaps remain | [jobs dossier](jobs-dossier.md) |
 | 17 | Not retrieved; settings UI not available in this task | [session registry](../../sessions/registry.md) |
 | 18 | In progress; five GitHub file round trips verified, no isolated session run | [round-trip reports](.) |
-| 19 | PASS inherited only; new artifacts await independent review | [existing review](../../acceptance/tsukkomi-review-20261201.md) |
+| 19 | PASS inherited only; new artifacts await independent review | [existing review](../../../acceptance/tsukkomi-review-20261201.md) |
 | 20 | In progress; no sessions/cutover/7-day stability/archive or HQ acceptance | [stability ledger](../../../operations/stability-ledger.md), [session registry](../../sessions/registry.md) |
 
 Suggested rubric: preserve “Not retrieved” for absent originals; do not promote document creation or file tests to production/sales acceptance.
