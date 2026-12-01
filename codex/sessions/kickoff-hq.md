@@ -24,3 +24,6 @@ Drive masters checked 2026-12-01: 20261128_1645_HQ_MASTER_DELTA_v42 (v584, modif
 Sources: GitHub hiroyu-ha/hammy-business-automation feat/initial-handover-index @ d056517533b0d6d04561c6f731d6b8bea7be0214; Drive records named in the source manifest. Confirmed facts are source-backed; unlisted details remain not retrieved.
 Confirmed: this kickoff states the source-backed routing and guardrails listed above.
 Not retrieved: a native Codex session ID, creation timestamp, or ACK. Record only when produced by the session system.
+
+## Canonical source gap
+The fixed-tree BOOTSTRAP_V2.md is named as controlling guidance, but its private GitHub path was attempted at commit 4f72bab9b7389f6a0d242f4a01ab73cb4ef187c3 and returned 404 to this task. Do not invent its requirements; request the source file from the owner/HQ before decisions that depend on details beyond START_HERE.md.
