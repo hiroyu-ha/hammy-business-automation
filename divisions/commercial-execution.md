@@ -34,3 +34,14 @@ public repository; case-level detail stays in the private source systems.
   or case values were made or recorded in this update.
 - Return: `codex/returns/commercial-execution.md`, branch
   `codex/commercial-return`.
+
+## Kickoff read ACK update — 2026-12-02
+
+- Read the full `codex/sessions/kickoff-commercial-execution.md` from
+  `feat/initial-handover-index` at
+  `e9d285465edd0edfcb094a947046b0ca3486d224` after fetching it.
+- The read ACK and its scope are recorded in
+  `codex/returns/commercial-execution.md`. This is not evidence of native
+  session creation or a session-system ACK.
+- NEXT_ACTIONS #5 remains open: the tracking sheet's metadata was checked,
+  but its cells and current media source state remain unverified.

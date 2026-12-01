@@ -13,7 +13,7 @@
 7. `codex/README.md` — 全文
 8. `codex/sessions/created-20261202.md` — 全文（セッション記録の確認。識別子はこの返却に転記しない）
 
-`codex/sessions/kickoff-commercial-execution.md` は取得ブランチに存在しませんでした。`codex/sessions/` のツリーで確認できたのは `created-20261202.md` です。したがって当該 kickoff ファイル自体は読んでいません。読む順序と制約は、この会話で提示された kickoff 本文に従いました。
+前回の取得 commit `0908bedde036df05e8995e4bc038b1403de14b51` では `codex/sessions/kickoff-commercial-execution.md` が見つからず、読めていませんでした。
 
 ## 確認結果
 
@@ -34,3 +34,11 @@
 - 返却ブランチ: `codex/commercial-return`
 - 返却内容を追加したコミット: `85d997e3c5c9b0dd2599315befa3c12e49078e44`
 - 追跡シート: [事業進捗ダッシュボード](https://docs.google.com/spreadsheets/d/1-GZKgzsssMqKcKkQQQM6GpXBkHB34zm5e6VyUdjajIw/edit)（メタデータのみ確認。内容は未取得・未記録）
+
+## ACK 更新 — kickoff 読了
+
+2026-12-02 JST、`git fetch origin feat/initial-handover-index` で取得した先端 `e9d285465edd0edfcb094a947046b0ca3486d224` の `codex/sessions/kickoff-commercial-execution.md` を全文読みました。読んだ範囲は文書全体です。読む順序、STOP・重複送信禁止・対外送信禁止、NEXT_ACTIONS #5 の status-only 返却、公開repo境界、情報源の記述、未取得事項、BOOTSTRAP_V2 の参照記述を確認しました。
+
+このACKはこの会話で当該文書を読んだ証跡です。セッション作成機能による作成、native session ID、作成日時、session system が発行したACKを示すものではありません。kickoffに参照された `BOOTSTRAP_V2.md` はprivate repo所在として記載されていますが、この作業では本文を取得・読了していません。したがってその本文についての判定はしていません。
+
+STOPおよびHOLD50を維持し、顧客・媒体への送信、応募、投稿、納品はしていません。未完了はNEXT_ACTIONS #5です。追跡シートは前記のとおりメタデータだけ照合済みで、セル内容と現行媒体状態は未照合のままです。
