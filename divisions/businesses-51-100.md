@@ -15,3 +15,17 @@ Status as of 2026-12-01, with evidence.
   current run state, claim and HQ acceptance.
 - Next action: content-collate the Drive master v81 against snapshot
   index v47, keeping the commercial HOLD unchanged.
+
+## Codex return (2026-12-02)
+
+- Read `START_HERE.md`, `ledger/decisions.md`, `manifest/sources.md`,
+  `manifest/drive-sources.md`, `manifest/content-collation-20261201.md`,
+  this file, `NEXT_ACTIONS.md`, and `acceptance/checklist-20.md` in full
+  on `feat/initial-handover-index` at commit
+  `0908bedde036df05e8995e4bc038b1403de14b51`.
+- `codex/sessions/kickoff-businesses-51-100.md` was absent and was not
+  read. The full read list, fetch output, findings, and unverified items
+  are recorded in `codex/returns/businesses-51-100.md`.
+- STOP/HOLD50 remain in force. No job changes, customer contact, sales,
+  or production deployment were made. The current B73 spec/owner/claim,
+  job run/delivery receipts, and round-trip evidence remain unverified.
