@@ -32,5 +32,5 @@
 ## 返却情報
 
 - 返却ブランチ: `codex/commercial-return`
-- 変更を含むコミット: このファイルを追加した最初のコミットを下記に記録します。
+- 返却内容を追加したコミット: `85d997e3c5c9b0dd2599315befa3c12e49078e44`
 - 追跡シート: [事業進捗ダッシュボード](https://docs.google.com/spreadsheets/d/1-GZKgzsssMqKcKkQQQM6GpXBkHB34zm5e6VyUdjajIw/edit)（メタデータのみ確認。内容は未取得・未記録）
