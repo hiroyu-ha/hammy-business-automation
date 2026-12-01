@@ -17,6 +17,9 @@ codex/returns/ と divisions/core.md。証跡なしに稼働・配備・ACKを�
 ## 開始時の確認
 実利益を増やし本人介入を減らし、AIを交換しても動く経営資産にする。START_HEREとBOOTSTRAP_V2の固定判定に従う。原票と現在のclaimを照合し、単なる記録・テスト・設定を本番成果にしない。顧客情報・個人情報・案件値・認証情報を公開repoに書かない。Codex接続、移行、切替完了を推測しない。
 
+## 情報源
+Drive masters checked 2026-12-01: 20261128_1645_HQ_MASTER_DELTA_v42 (v584, modified 2026-12-01 12:43 UTC); 20261130_0216_COMMON_MASTER_INDEX_v79_openrange.md (Drive v2/title v79, modified 2026-11-29 17:44 UTC); 20261128_1010_AUDIT_OVERLAY_INDEX_v81 (v270/title v81, modified 2026-12-01 13:11 UTC); 20261128_1705_COMMERCIAL_MASTER_INDEX_v35 (v195/title v35, modified 2026-12-01 12:00 UTC); CORE_MASTER_INDEX_v34 (v237/title v34, modified 2026-11-30 13:04 UTC). Source manifest: manifest/drive-sources.md blob 11460abb7e9d177a36b2107784d78a8da9849d29 at source SHA d056517533b0d6d04561c6f731d6b8bea7be0214.
+
 ## 情報源・確認・未取得
 Sources: GitHub hiroyu-ha/hammy-business-automation feat/initial-handover-index @ d056517533b0d6d04561c6f731d6b8bea7be0214; Drive records named in the source manifest. Confirmed facts are source-backed; unlisted details remain not retrieved.
 Confirmed: this kickoff states the source-backed routing and guardrails listed above.
