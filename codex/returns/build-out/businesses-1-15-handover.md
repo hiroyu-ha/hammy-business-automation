@@ -17,13 +17,13 @@
 ## 原票目録 — known shared Drive references
 | Name | Location | Version | Modified | Retrieval state |
 |---|---|---|---|---|
-| 20261128_1645_HQ_MASTER_DELTA_v42 | Drive ID 1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc | v584 / title v42 | 2026-12-01 12:43 UTC | Full text retrieved; cumulative tail through 22:00 frame |
+| 20261128_1645_HQ_MASTER_DELTA_v42_E承認入力結合と取引受入 | Drive ID 1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc | prior v584 / title v42; current version not returned | 2026-12-01 14:45:51.859 UTC (re-read 2026-12-02 00:25 JST) | Full text retrieved; cumulative tail through 22:00 frame |
 | AI事業Claude_1~15 storage folder | Drive ID 1eeNU2cijLwcTHSSQ8U7BF3WQjJQL3Va6 | Folder metadata | 2026-11-24 15:35 UTC | Folder metadata only; children not enumerated |
 | 00_全事業共通指令ポスト | Drive ID 1Lcn27jGgE0fqpHX6Cy1Q_177Q1CXgwtO | Folder metadata | 2026-11-24 16:56 UTC | Folder metadata only; children not enumerated |
 | FLEET_STATUS.md | Drive ID 1CkcMxBwjsEdW7wGOf1azxWa3BE0z_NyJ | v1260 | 2026-11-30 14:59 UTC | Content retrieved and collated 2026-12-01 |
 | STATUS_ALL.md | Drive ID 1ktUmadk_QlqbUWETDDmdSGHSTDcJ06VI | v877 | 2026-11-30 08:57 UTC | Content retrieved and collated 2026-12-01 |
 | 20261130_0216_COMMON_MASTER_INDEX_v79_openrange.md | Drive ID 11jhMwlE3ctfTHZhEbHZYpwWMyVcsF-Xq | Drive v2 / title v79 | 2026-11-29 17:44 UTC | Content retrieved; unrelated division reference |
-| 20261128_1010_AUDIT_OVERLAY_INDEX_v81 | Drive ID 1ENyvkezDJJZXmyDb0-S3u7_0_kyyLqnF-a8lNvCH_xY | v270 / title v81 | 2026-12-01 13:11 UTC | Content retrieved; available tail to v172; unrelated division reference |
+| 20261128_1010_AUDIT_OVERLAY_INDEX_CROSS_PORTFOLIO_SYNC_SHARED_LESSONS_v81 | Drive ID 1ENyvkezDJJZXmyDb0-S3u7_0_kyyLqnF-a8lNvCH_xY | prior v270 / title v81; current version not returned | 2026-12-01 15:15:57.243 UTC (re-read 2026-12-02 00:25 JST) | Text re-read 2026-12-02 00:25 JST; available tail to v173; unrelated division reference |
 | 20261128_1705_COMMERCIAL_MASTER_INDEX_v35 | Drive ID 1QwTCbSz_D0F5a0HfUohAc9-_t5einhc-DlfeYHhusC4 | v195 / title v35 | 2026-12-01 12:00 UTC | Content retrieved; case contents not copied |
 | CORE_MASTER_INDEX_v34 | Drive ID 1BrpchFKp1W1RZNs2oX1LQLAfMwRpYWWL42OINSQflBA | v237 / title v34 | 2026-11-30 13:04 UTC | Content retrieved; unrelated division reference |
 | 20261129_RECOVERY_RUNBOOK.md | Drive ID 1hVrb9l_owqILMDd6_crFWZQKOcJ6Nvku | v9 | 2026-11-29 12:21 UTC | Metadata only |

@@ -3,7 +3,7 @@
 ## 情報源
 - GitHub: hiroyu-ha/hammy-business-automation, feat/initial-handover-index @ d056517533b0d6d04561c6f731d6b8bea7be0214; current source branch tip at verification: 0908bedde036df05e8995e4bc038b1403de14b51.
 - Referenced source blobs: divisions/hq.md 863f530f9ada5558891a19094b6276c89f2658c3; operations/windows-operator-pack.md 9123175be6729ba9072c14ee97a1dd14d8a4828c; manifest/collation-details-20261201.md c58a2e8b40d3bdaeb5314897d774084772dc9e83.
-- Drive: 20261128_1645_HQ_MASTER_DELTA_v42, v584, modified 2026-12-01 12:43 UTC; full text retrieved through its 22:00 frame.
+- Drive: 20261128_1645_HQ_MASTER_DELTA_v42_E承認入力結合と取引受入, v584, modified 2026-12-01 14:45:51.859 UTC; current metadata re-read 2026-12-02 00:25 JST. Full text re-read then; current Drive version was not returned by metadata.
 - Other inventory references and retrieval state are in the separate businesses-1-15 handover and manifest/drive-sources.md.
 
 ## 確認できたこと

@@ -1,4 +1,4 @@
-# 7日安定稼働台帳（未完了）
+# 7日安定稼働台帳（記録継続中）
 
 ## 情報源
 - GitHub source SHA d056517533b0d6d04561c6f731d6b8bea7be0214; recurring-job IDs and prior context in codex/returns/build-out/jobs-dossier.md.
@@ -26,3 +26,20 @@
 | 6 |  |  |  |  |  |  |
 
 The seven-day window still needs six more consecutive daily records, actual delivery receipts, duplicate reconciliation, independent recovery evidence, and successor HQ acceptance. This ledger alone does not prove stable operations.
+
+
+## Day 0 同日追記 — 2026-12-02 00:51 JST（ID別読み取り専用再確認）
+取得時刻: 2026-12-02 00:51 JST / 2026-12-01 15:51 UTC。既存7 IDを1件ずつ再peek。ジョブ設定の変更なし。
+
+| ID | 状態・次回予定 (JST) | 最新run / 発火・結果 | 12/02 00:51までの発火 |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | enabled; 次 09:00 | `1040bb22-4f58-832b-8b4c-e058d787b9f3`, 12/01 21:00予定、21:04:27開始、21:09:15 completed | なし（今回観測窓） |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | enabled; 次 01:09:49 | `13243617-8458-832c-94ba-a1f173a6d238`, 12/02 00:09:49予定、00:11:55開始、00:16:08 completed。結果payloadあり、本文は公開台帳に複製しない。 | あり、1件 |
+| `6b0637c0d84c81918b39426079e2bdbe` | disabled; 次回なし | `5159a553-8018-8332-a65a-06faa58a1a75`, 11/30 23:00予定、23:07:57 completed | なし（無効状態を確認） |
+| `6b0613a89ce081918c5eafe9357893c6` | enabled; 次 09:30 | `04413e17-5aa0-8320-9259-033a217a829f`, 12/01 21:30予定、21:34:04 completed | なし（今回観測窓） |
+| `Automation_ef584e3760788191bc70294b263500b4` | enabled; 次 08:00 | `252095ca-a4cc-8333-b550-109916f91f17`, 12/01 08:00予定、08:00:07 completed | なし（今回観測窓） |
+| `6b05ba93e590819189c44d2e0b766710` | enabled; 次 09:00 | `9a13d7c2-17d8-8325-9b5f-5f2a9d400e34`, 12/01 21:00予定、21:00:43 completed | なし（今回観測窓） |
+| `6b05900f418481918dd2d08bec65ef5a` | enabled; 次 01:45 | `5a3a046f-1004-8327-ae6d-cc20b4ea9106`, 12/02 00:45予定、00:42:25開始、00:44:31 completed。結果payloadあり、本文は公開台帳に複製しない。 | あり、1件 |
+
+重複: 独立した送信・受領・案件履歴との照合は未実施。今回の2結果payloadの機械的な文字列確認では重複の明示的記述を見つけなかったが、重複なしの証明にはならないため判定は「未確認」。回復イベント: OS/FLEET event logは未取得。配送receipt: 全7件未取得。
+7日連続の記録は未成立。「安定」と認定しない。

@@ -22,3 +22,14 @@ Muse's source-side creation record says the six tasks were created in the hammy-
 Earlier registry state said the Codex execution surface had no native session-creation tool. That statement remains as historical context: the six tasks were subsequently created by Muse through the ChatGPT web UI, not by that Codex execution surface. Available task/automation-related tools in this verification surface were mcp__codex_apps__automations_create, mcp__codex_apps__automations_peek, mcp__codex_apps__automations_run_now, and mcp__codex_apps__automations_update. None creates a native Codex task/session in the hammy-business-automation environment. Automations are distinct; no new automation was created or altered.
 
 Individual creation timestamps, the native titles shown by the task system, and ACKs for the four rows recorded as running are not in the source record. To close those gaps, read the actual task detail or obtain each task's own ACK, then update with the observed value. The creation record does not certify lane switching, stability, or acceptance.
+
+## 2026-12-02 返却・ACK再確認
+情報源: GitHub codex/build-out @ e14463749d9b95dd5f0bf8cd14f2a14d0d4818c2 の codex/returns/ tree; source branch feat/initial-handover-index @ 0908bedde036df05e8995e4bc038b1403de14b51; task URL access observation.
+確認: codex/returns/ に部門タスク固有の返却は見つからず（build-out成果物のみ）。リモートbranch一覧にも部門タスク返却branchは見つからなかった。HQタスクURLを開く試行はHTTP 403「Domain forbidden」。タスク会話の応答本文は観察できていない。
+ACK: 登録済みの事業51–100とCOREのACK記録は維持。経営HQ、事業1–15、事業16–50、商業実行の4件について、codex/returns/ または観察できたタスク応答にACK痕跡なし。4件のACK欄は未取得のままとし、推測で補わない。
+未取得: 各タスクの現在の応答、未記録4件の本人タスクACK、全6件の個別作成時刻とネイティブ表示タイトル。閉じる情報源は各タスクの実画面・実応答、または同タスクが保存した返却ファイル。
+
+
+## 2026-12-02 00:51 JST 再照合
+GitHub: codex/build-out の照合開始時HEAD `e14463749d9b95dd5f0bf8cd14f2a14d0d4818c2`; source `feat/initial-handover-index` tip `0908bedde036df05e8995e4bc038b1403de14b51`; 作成記録 `8624e1d394d2a0ae8eceb2dacd6cad2a30a2b00e`。ローカル `codex/returns/` に部門タスク由来の返却ファイルはなく、リモートbranch一覧にも部門返却branchはない。HQ task URLの先行アクセス試行はHTTP 403 `Domain forbidden` で本文を読めなかった。
+この再照合で4部門（HQ、1–15、16–50、商業実行）のACK新証跡は得ていないため、4件は未記録のまま。ほか2部門のACKは作成記録の観測値を維持する。これは各タスク画面の新しい応答確認ではない。
