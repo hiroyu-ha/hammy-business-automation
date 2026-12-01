@@ -1,4 +1,5 @@
 record_id,source_file_name,source_location_local,retrieved_datetime_utc,run_or_cycle_id,sha256,bytes,collector_script,notes,status
+METADATA,GitHub operations/windows-operator-pack.md blob 9123175be6729ba9072c14ee97a1dd14d8a4828c; CORE Drive CORE_MASTER_INDEX_v34 v237 modified 2026-11-30 13:04 UTC; snapshot d056517533b0d6d04561c6f731d6b8bea7be0214,,,,,,,,template only; originals not retrieved
 S01_DEPLOYMENT,,,,,,,,,not retrieved
 STAGE0_CYCLE_1,,,,,,,,,not retrieved
 STAGE0_CYCLE_2,,,,,,,,,not retrieved
@@ -8,6 +9,7 @@ OS_SYSTEM_CYCLE_2,,,,,,,,,not retrieved
 OS_APPLICATION_CYCLE_2,,,,,,,,,not retrieved
 VERIFY_ISSUES,,,,,,,,,not retrieved
 COLLECTION_JSON,,,,,,,,,not retrieved
+EVENT_ACTION_EVIDENCE,,,,,,,,,not retrieved
 QUEUE_DATA,,,,,,,,,not retrieved
 QUEUE_TRACEBACK,,,,,,,,,not retrieved
 QUEUE_DEPLOYED_SOURCE,,,,,,,,,not retrieved
