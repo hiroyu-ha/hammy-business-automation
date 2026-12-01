@@ -6,16 +6,16 @@ No item is PASS without source evidence. Not retrieved is never PASS.
 | # | Item | Status |
 |---|------|--------|
 | 01 | Top goal and profit-first criteria | PASS (recorded in START_HERE) |
-| 02 | New repo owner, visibility, permission, HEAD, existing rules | In progress |
-| 03 | Fixed GitHub tree to new repo file/content/version differences | Not retrieved |
-| 04 | Related repos, PRs, branches, tags, local unmigrated work | In progress |
-| 05 | Drive sources, Docs, Sheets, attachments, ZIP retrieval | Not retrieved |
+| 02 | Workspace repo owner, visibility, permission, HEAD, existing rules | PASS (hiroyu-ha/hammy-business-automation, public, main HEAD a1644a1, read and write verified 2026-12-01; see ledger/decisions.md) |
+| 03 | Fixed GitHub tree to baseline file/content/version differences | PASS (64/64 blob SHA match; fixed tree adds 2 migration files; see manifest/fixed-tree-diff.md) |
+| 04 | Related repos, PRs, branches, tags, local unmigrated work | In progress (4 known repos existence verified 2026-12-01; PR and branch detail pending) |
+| 05 | Drive sources, Docs, Sheets, attachments, ZIP retrieval | Difference found (metadata retrieved for all 11 known IDs; HQ, 51-100 and commercial masters are newer than the GitHub snapshot; content collation pending; see manifest/drive-sources.md) |
 | 06 | 44 GOAL / 89 WBS all IDs vs current progress | Not retrieved |
 | 07 | 101 businesses, surrounding businesses, shared assets: gaps and duplicates | Not retrieved |
 | 08 | Each business: latest progress, verified date, source, next action | Not retrieved |
 | 09 | Old versions, decisions, failures, STOP, holds, unfinished history | Not retrieved |
 | 10 | Old and current chat receipt status and unreachable scope | Not retrieved |
-| 11 | Five divisions: owner, permission, STOP, claim, handover destination | In progress |
+| 11 | Five divisions: owner, permission, STOP, claim, handover destination | In progress (division status pages updated 2026-12-01 in divisions/; owner and claim per division still not retrieved) |
 | 12 | Instruction version, ACK, execution, result collection, HQ return routing | Not retrieved |
 | 13 | Prior submissions, replies, customer deadlines, delivery, settlement, duplicate prevention | Not retrieved |
 | 14 | Windows current source, queue, claim, execution environment | Not retrieved |

@@ -1,5 +1,21 @@
-# hq
+# HQ (1-15)
 
-Status: entry created 2026-12-01. Owner, permission, STOP, claim, and current
-state are to be recorded after verification against current source records.
-Anything unverified is recorded as unconfirmed.
+Status as of 2026-12-01, with evidence. Historical items are labelled.
+
+- Done: GitHub fixed tree vs baseline verified (see manifest/fixed-tree-diff.md).
+  64/64 blob SHA match, fixed tree adds the 2 migration files only.
+- Done: Drive HQ master metadata retrieved. Name
+  20261128_1645_HQ_MASTER_DELTA_v42, version 584, modified 2026-12-01,
+  i.e. newer than the GitHub snapshot. Content collation: not retrieved.
+- Historical (2026-11-30 checkpoint, not a current pass): 7 recurring jobs
+  reported active; queue exception type/function/line and current gate
+  judgement were still to be returned by the local owner.
+- Not retrieved: current instruction version and approvals in the HQ
+  master content; queue exception details; B04/B06 current state.
+- Next action: collate the HQ Drive master content (v42) against the
+  GitHub snapshot START_HERE and HQ_MASTER_INDEX_v16, and record the
+  difference. Owner of the source: HQ Drive master (reference in
+  manifest/drive-sources.md).
+- STOP / rules in force: no new recurring jobs, no re-enabling disabled
+  jobs, no duplicate execution. Codex: not connected (owner connects
+  separately).
