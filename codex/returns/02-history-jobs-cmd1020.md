@@ -6,8 +6,8 @@
 
 ## 4. hama-skills-md 固定版履歴
 **確認:** GitHub先端SHA上のmanifest/sources.md、manifest/fixed-tree-diff.md。そこに記載のcommitは39ac71adc6b5484df50b4f205ae820ad1e56c791、58717a20c94235bdff51efde7e434a5c4318f4ec、4f72bab9b7389f6a0d242f4a01ab73cb4ef187c3。
-**確認できたこと:** 固定履歴のbranch名は未特定。4f72babはfixed snapshotとして記録されるが、先端か後続commitがあるかは未確認。branches一覧取得が得られなかった。
-**未取得:** hama-skills-md全branchとtip一覧。必要: private repo branches API読取。
+**確認できたこと:** GitHub branches APIで `aibf-handoff-20261127` のtipが4f72bab9b7389f6a0d242f4a01ab73cb4ef187c3と確認できた。よって指定履歴を持つbranch名はこれで、4f72babがそのbranchの先端。別branch `aibf-audit-20261130` のtipは9d8c44308c0799571e99b783997457dfb8840329であり、別枝に後続作業があるがhandoff branchのtipは更新されていない。
+**未取得:** なし（確認対象のbranch/tipはbranches APIで読取済み）。
 
 ## 5. 既存7定期ジョブ
 **確認:** Drive v79（version 2、modified 2026-11-29 17:44 UTC）本文。11/30 02:16 JST peek記録は全7件enabled=true。GitHub collation-detailsはHQ v42末尾12/1 22時記録として6有効・集中1終了。今回のautomation peekはFound 25 automationsのみで、個別レコードを返さなかった。
