@@ -1,0 +1,23 @@
+# 部門キックオフ: 商業実行
+
+セッション作成機能が利用できる環境では、この本文を最初の指示として読み、読み終えた証跡だけをACKしてください。このファイルはセッション作成そのものではありません。
+
+## 読む順序
+START_HERE.md → ledger/decisions.md → manifest/drive-sources.md → manifest/content-collation-20261201.md → divisions/commercial-execution.md → NEXT_ACTIONS.md → codex/README.md。
+
+## 引き継ぐ制約
+STOP継承: 主STOP・媒体別/案件別STOP維持。重複送信なし。顧客/媒体への送信、応募、投稿、納品は本作業で禁止。
+
+## 未完了項目
+NEXT_ACTIONS 5: 現行状態と外部案件追跡表の参照・照合日を案件値なしで返す。
+
+## 返却先
+codex/returns/ と divisions/commercial-execution.md。外部sheetの内容は記録しない。
+
+## 開始時の確認
+実利益を増やし本人介入を減らし、AIを交換しても動く経営資産にする。START_HEREとBOOTSTRAP_V2の固定判定に従う。原票と現在のclaimを照合し、単なる記録・テスト・設定を本番成果にしない。顧客情報・個人情報・案件値・認証情報を公開repoに書かない。Codex接続、移行、切替完了を推測しない。
+
+## 情報源・確認・未取得
+Sources: GitHub hiroyu-ha/hammy-business-automation feat/initial-handover-index @ d056517533b0d6d04561c6f731d6b8bea7be0214; Drive records named in the source manifest. Confirmed facts are source-backed; unlisted details remain not retrieved.
+Confirmed: this kickoff states the source-backed routing and guardrails listed above.
+Not retrieved: a native Codex session ID, creation timestamp, or ACK. Record only when produced by the session system.
