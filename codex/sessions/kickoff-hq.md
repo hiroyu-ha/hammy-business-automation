@@ -1,0 +1,23 @@
+# 部門キックオフ: 経営HQ
+
+セッション作成機能が利用できる環境では、この本文を最初の指示として読み、読み終えた証跡だけをACKしてください。このファイルはセッション作成そのものではありません。
+
+## 読む順序
+START_HERE.md → ledger/decisions.md → manifest/* → divisions/hq.md → divisions/* → acceptance/checklist-20.md → NEXT_ACTIONS.md → codex/README.md → 直近の各部門返却。
+
+## 引き継ぐ制約
+STOP継承: 既存STOP維持、重複配信/実行なし、新規定期jobなし、顧客送信なし。研究HOLD50解除権なし。
+
+## 未完了項目
+NEXT_ACTIONS 1–7を全体調整。優先: 現行原票/claim回収、Windows原票返却、job個別照合、商業ownerによる参照返却、往復試験、Codex接続確認。
+
+## 返却先
+codex/returns/ と divisions/hq.md。通常はHQが受入し未取得を閉じる。
+
+## 開始時の確認
+実利益を増やし本人介入を減らし、AIを交換しても動く経営資産にする。START_HEREとBOOTSTRAP_V2の固定判定に従う。原票と現在のclaimを照合し、単なる記録・テスト・設定を本番成果にしない。顧客情報・個人情報・案件値・認証情報を公開repoに書かない。Codex接続、移行、切替完了を推測しない。
+
+## 情報源・確認・未取得
+Sources: GitHub hiroyu-ha/hammy-business-automation feat/initial-handover-index @ d056517533b0d6d04561c6f731d6b8bea7be0214; Drive records named in the source manifest. Confirmed facts are source-backed; unlisted details remain not retrieved.
+Confirmed: this kickoff states the source-backed routing and guardrails listed above.
+Not retrieved: a native Codex session ID, creation timestamp, or ACK. Record only when produced by the session system.
