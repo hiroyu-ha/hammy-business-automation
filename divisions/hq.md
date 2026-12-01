@@ -19,3 +19,34 @@ Status as of 2026-12-01, with evidence. Historical items are labelled.
 - STOP / rules in force: no new recurring jobs, no re-enabling disabled
   jobs, no duplicate execution. Codex: not connected (owner connects
   separately).
+
+## 2026-12-02 HQ return
+
+See `codex/returns/hq.md` on branch `codex/hq-return` for the read-range
+record and full reconciliation. The `feat/initial-handover-index` tip
+`0908bedde036df05e8995e4bc038b1403de14b51` does not contain
+`codex/sessions/kickoff-hq.md`; the complete kickoff was read from
+`codex/build-out` commit `2ac051769019af1029eea4d3e65bd551033b9fb0`.
+
+- Read-only exact-ID peeks at 2026-12-02 01:14 JST returned six of the
+  existing seven jobs enabled and the November intensive disabled. Latest
+  run records were completed; delivery status was unknown for all seven.
+  No setting was changed.
+- The 11 Windows record groups, current business-level claims, commercial
+  spreadsheet reconciliation date, job delivery receipts, and private
+  Drive/environment round-trip evidence remain not retrieved.
+- Existing GitHub file round trips are limited to file/index rereads; they
+  do not establish native environment recovery or migration.
+- The task-creation record lists six UI-created tasks, with the HQ task
+  running at last observation. Current task ACK, lane switching, seven-day
+  stability, old-chat archive, and successor-HQ acceptance remain
+  unverified.
+- Five department return branches are now present: `codex/businesses-1-15-return`,
+  `codex/businesses-16-50-return`, `codex/businesses-51-100-return`,
+  `codex/commercial-return`, and `codex/core-return`. They contain bounded
+  reading returns; owner/claim, Windows, commercial reconciliation, job
+  receipts, and environment round-trip gaps remain open. The prior
+  `codex/build-out` summary was written before these separate branch returns
+  were re-collected and is not the latest return index.
+- Existing STOP and HOLD50 remain in force. No new or modified job, external
+  communication, or production write was made in this return.
