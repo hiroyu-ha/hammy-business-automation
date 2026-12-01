@@ -28,6 +28,12 @@ record and full reconciliation. The `feat/initial-handover-index` tip
 `codex/sessions/kickoff-hq.md`; the complete kickoff was read from
 `codex/build-out` commit `2ac051769019af1029eea4d3e65bd551033b9fb0`.
 
+Correction at source tip `e9d285465edd0edfcb094a947046b0ca3486d224`:
+`codex/sessions/kickoff-hq.md` is now present and has been read in full.
+The older missing-path observation above applies only to commit `0908bed...`.
+The six kickoff-file additions do not change the previously read ordered
+handover materials.
+
 - Read-only exact-ID peeks at 2026-12-02 01:14 JST returned six of the
   existing seven jobs enabled and the November intensive disabled. Latest
   run records were completed; delivery status was unknown for all seven.

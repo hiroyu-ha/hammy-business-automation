@@ -52,3 +52,12 @@
 ## ACK
 
 ACK — I read the complete source-branch documents listed above, the complete HQ kickoff copy at `codex/build-out@d859e0271218533648b259058029480dc3105a3b`, the complete private `BOOTSTRAP_V2.md` at the cited commit/blob, and the five latest department return files at their cited branch commits. Drive master reading was limited to the metadata and tail ranges stated above; all seven automation records were peeked read-only at 2026-12-02 01:14 JST. The requested kickoff path is absent from the source branch. This ACK certifies only those read scopes; it does not certify current native task-screen state, delivery, deployment, migration, lane switching, stability, or completion.
+
+### Latest source-tip kickoff ACK update — 2026-12-02
+
+- Ran `git fetch origin` successfully. Output: `From https://github.com/hiroyu-ha/hammy-business-automation` and ` * branch            codex/hq-return -> FETCH_HEAD`.
+- Explicitly fetched `feat/initial-handover-index` into `refs/remotes/origin/feat/initial-handover-index`; it advanced from `0908bedde036df05e8995e4bc038b1403de14b51` to `e9d285465edd0edfcb094a947046b0ca3486d224`.
+- Read the complete `codex/sessions/kickoff-hq.md` at `feat/initial-handover-index@e9d285465edd0edfcb094a947046b0ca3486d224`, from the heading `# 部門キックオフ: 経営HQ` through the final canonical-source-reference paragraph. The file is present at this latest tip. The earlier absence note above is limited to the older `0908bed...` tip and remains historical.
+- Compared the two source trees: the only additions at `e9d285...` are the six department kickoff files. The ordered materials previously read at `0908bed...` were unchanged. The new HQ kickoff's reading order, STOP/HOLD50, no-duplicate/no-new-job/no-customer-send boundaries, profit and owner-effort goal, and no-inference rule were read in full. The BOOTSTRAP_V2 source had already been read in full at its cited private commit/blob; no source text was copied into this repository.
+
+ACK — I have now read the full `codex/sessions/kickoff-hq.md` at source commit `e9d285465edd0edfcb094a947046b0ca3486d224`. This update certifies that file's complete contents only, in addition to the previously listed read scopes. It does not claim a native session ID, task-screen state, migration, lane switch, delivery, or operational completion.
