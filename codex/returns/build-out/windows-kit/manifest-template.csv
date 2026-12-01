@@ -1,0 +1,23 @@
+record_id,source_file_name,source_location_local,retrieved_datetime_utc,run_or_cycle_id,sha256,bytes,collector_script,notes,status
+S01_DEPLOYMENT,,,,,,,,,not retrieved
+STAGE0_CYCLE_1,,,,,,,,,not retrieved
+STAGE0_CYCLE_2,,,,,,,,,not retrieved
+OS_SYSTEM_CYCLE_1,,,,,,,,,not retrieved
+OS_APPLICATION_CYCLE_1,,,,,,,,,not retrieved
+OS_SYSTEM_CYCLE_2,,,,,,,,,not retrieved
+OS_APPLICATION_CYCLE_2,,,,,,,,,not retrieved
+VERIFY_ISSUES,,,,,,,,,not retrieved
+COLLECTION_JSON,,,,,,,,,not retrieved
+QUEUE_DATA,,,,,,,,,not retrieved
+QUEUE_TRACEBACK,,,,,,,,,not retrieved
+QUEUE_DEPLOYED_SOURCE,,,,,,,,,not retrieved
+QUEUE_SCHEMA,,,,,,,,,not retrieved
+RECEIVER_VERIFIER_SOURCE,,,,,,,,,not retrieved
+RECEIVER_DEPLOYED_VERSION,,,,,,,,,not retrieved
+ISSUER_EXECUTION_LOG,,,,,,,,,not retrieved
+CMD1020_REV3_LOCAL_ORIGINAL,,,,,,,,,not retrieved
+CMD2342_CURRENT_ORIGINAL,,,,,,,,,not retrieved
+CMD2342_ISSUER_HASH_RECORD,,,,,,,,,not retrieved
+CMD2342_ISSUER_DEFINED_BODY_BYTES,,,,,,,,,not retrieved
+S01_QUEUE_RECEIVER_CLAIM_OWNER,,,,,,,,,not retrieved
+FLEET_TO_PROCESS_MAPPING,,,,,,,,,not retrieved
