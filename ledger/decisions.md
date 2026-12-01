@@ -19,3 +19,22 @@
 - Judgments from a separate ChatGPT session are cross-checked only
   against information the owner pastes into this chat. Muse cannot
   directly view that session and does not claim to.
+
+## 2026-12-01 update: Codex environment created and task started
+
+- The owner instructed Muse to perform the Codex connection steps as
+  well. On 2026-12-01, working in the owner's signed-in ChatGPT account
+  (Pro plan), Muse created the Codex Cloud environment
+  "hammy-business-automation" for hiroyu-ha/hammy-business-automation
+  and published it. No GitHub App authorization screen appeared; no
+  other settings were changed.
+- A new Codex task was started in that environment (not the Default
+  environment) with the clarify-the-unknowns instruction
+  (codex/requests/20261201-clarify-unknowns.md) submitted in full.
+  Task ID: 6b0eda1f-eff8-83e8-b3d0-cbb87e6bd016. Model selected:
+  GPT-6 Luna; effort: lowest ("light"). The task was running when
+  last observed.
+- This records the environment connection and the task start only.
+  Lane switching, the 7-day stability record, and old-chat
+  preservation are still not done, and nothing is described as
+  migrated.

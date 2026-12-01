@@ -24,7 +24,7 @@ No item is PASS without source evidence. Not retrieved is never PASS.
 | 17 | Model, effort, speed, and no-extra-cost conditions | Not retrieved |
 | 18 | Per division: source retrieval, isolated run, repo save, re-retrieval | Not retrieved |
 | 19 | Independent reviewer rebuttal (gaps, false passes, reproducibility, duplicates, permissions) | PASS with fixes applied (2026-12-01; no critical findings, 4 wording fixes applied; see acceptance/tsukkomi-review-20261201.md) |
-| 20 | Codex connection readiness, lane switching, 7-day stability, old chat preservation | Not retrieved |
+| 20 | Codex connection readiness, lane switching, 7-day stability, old chat preservation | In progress (environment hammy-business-automation created and published 2026-12-01; clarify task started, ID 6b0eda1f-eff8-83e8-b3d0-cbb87e6bd016, GPT-6 Luna, lowest effort; lane switching, 7-day stability, and old-chat preservation not done; see ledger/decisions.md) |
 
 Historical note: the 2026-11-29 development target and 2026-11-30 acceptance
 target have passed. They are not treated as completed retroactively.

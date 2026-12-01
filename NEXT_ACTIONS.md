@@ -15,7 +15,7 @@ independent review with its fixes applied
 | 4 | Confirm the recurring jobs' current state in the job system itself (records conflict: 7 enabled at 2026-11-30 02:16 peek, 7 active at the 2026-11-30 checkpoint, 6 active + intensive ended in the 2026-12-01 HQ tail record) | HQ | Job system access | Per-job current state recorded with retrieval date; no job created or re-enabled |
 | 5 | Commercial owner collates current media state per case in the source system, including the linked tracking spreadsheet (status only is recorded here) | Commercial execution | Current media state | Collation date and status recorded, no case content in this repo |
 | 6 | Per-division isolated round-trip tests (items 17, 18 of the checklist) | Each division | Division sources | Test evidence recorded per division |
-| 7 | Connect this repository in Codex | Owner (separate) | Repository URL | Owner reports connection complete; until then Codex is recorded as not connected |
+| 7 | Connect this repository in Codex | Done 2026-12-01 | Repository URL | Environment hammy-business-automation created and published; clarify task started (ID 6b0eda1f-eff8-83e8-b3d0-cbb87e6bd016). Next: read Codex returns in codex/returns/ and collate them |
 
 Rules: existing STOPs and the research commercial HOLD stay in force.
 No new recurring jobs, no re-enabling disabled jobs, no extra paid services.
