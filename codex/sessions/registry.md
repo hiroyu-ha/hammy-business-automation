@@ -1,7 +1,7 @@
 # 部門Codexタスク登録簿
 
 ## 情報源
-- GitHub: source branch feat/initial-handover-index current tip at check 0908bedde036df05e8995e4bc038b1403de14b51.
+- GitHub: source branch feat/initial-handover-index first checked at `0908bedde036df05e8995e4bc038b1403de14b51`; latest tip checked 2026-12-02 JST is `e9d285465edd0edfcb094a947046b0ca3486d224` (adds six kickoff files).
 - GitHub task creation record: codex/sessions/created-20261202.md, blob 55af24aad4560e2b1f9c2201f3a9b23aa216d09c; added by commit 8624e1d.
 - GitHub build request: codex/requests/20261202-finish-and-verify.md, blob 00d5b801e5264aab2b7f2343d87e7318e9b1802b.
 - This branch's kickoff files were supplied verbatim as first instruction per the source creation record.
@@ -70,3 +70,29 @@ branch差分: `codex/businesses-51-100-return` は返却文書に加えて `divi
 
 ### kickoffファイルの置き場所
 Git実測で、上記feat commitには6つすべての `codex/sessions/kickoff-*.md` が存在しない。一方、`codex/build-out@d859e0271218533648b259058029480dc3105a3b` には6ファイルが存在する。今後はkickoff正本を、タスクが取得するよう指定されたブランチ（本件なら `feat/initial-handover-index`）の `codex/sessions/kickoff-<division>.md` にセッション作成前にcommitし、そのcommit SHAをタスクへ明示する。build-out内コピーは記録/参照用であり、取得先ブランチに無いファイルの代替として扱わない。現在のfeat branchへの追加は今回実施していない。
+
+
+## 2026-12-02 01:55 JST kickoff再読ACKのGitHub照合
+出典: `codex/build-out@4ea6c885b8240cad4b26676003ef691a7b530a67` から6つのreturn branchをfetchし、各branch最新先端の返却本文を全文確認。返却ファイルごとのbranch先端・パス・blobは下表。
+
+| 部門 | branch先端 | 実在確認した返却ファイル |
+|---|---|---|
+| 経営HQ | `codex/hq-return@d28a2c65a88ceae9a09994e50a82620f064cdf55` | `codex/returns/hq.md` (blob `c784aadf722cb2a404cbbf74c2cf1bab3ef7cc88`) |
+| 事業1–15 | `codex/businesses-1-15-return@6d800451f3d0be2c4a68c9dc7515a1dbde009b9c` | `codex/returns/businesses-1-15.md` (blob `ec9b44027e014af8d1738d7480b0afea4c96d5c5`) |
+| 事業16–50 | `codex/businesses-16-50-return@5f721630be9eedf216ea2bcb890f10d027e4cb2b` | `codex/returns/businesses-16-50.md` (blob `5f55368619a21bb7e7e9f99525683d55615a71c2`) |
+| 事業51–100 | `codex/businesses-51-100-return@cb18fa395135cb4451ca48414da68938277dcc00` | `codex/returns/businesses-51-100.md` (blob `e8da1338f0150d5d2bc064f8d47530e18eb8e6cb`) |
+| 商業実行 | `codex/commercial-return@5b4ee1ec6fca3623808a3d0aeaec77d89fa9c9c3` | `codex/returns/commercial-execution.md` (blob `fe00c1589a16e579e1e5e0e7f14c822eff20135b`) |
+| CORE | `codex/core-return@bfcb014cc45afedd3ff94355e96ca028f47d1129` | `codex/returns/core.md` (blob `058ebc5dc935edaeda32915ebc29843cbfa3b4b3`) |
+
+引継ぎ元の最新先端は `feat/initial-handover-index@e9d285465edd0edfcb094a947046b0ca3486d224`。ひとつ前の `0908bedde036df05e8995e4bc038b1403de14b51` にkickoffファイルがなかったのは当時の事実である。その後の `e9d2854` は6本のkickoffのみを追加し、各ファイルのblobは `codex/build-out@4ea6c885b8240cad4b26676003ef691a7b530a67` の既存コピーと一致する。現在のfeat先端には6本すべて存在する。過去の「kickoff path missing」記載は0908bed時点に限定し、今回の追加ACKがe9d285での再読を明記している。
+
+| 部門 | 最新返却に明記されたACKと読了範囲 | 未取得として維持された内容 |
+|---|---|---|
+| 経営HQ | e9d285のHQ kickoff全文を読了。従来のsource資料・部門資料、build-out kickoff copy、private BOOTSTRAP_V2本文等も読んだとの返却記載。Driveは本文全量ではなくtail/metadata範囲を明記。 | 最新owner/claim原票、Windows11原票、receipt、実機・切替・安定記録。private本文はこの公開返却に転載しない。 |
+| 事業1–15 | kickoffをe9d285から全文読了（29行と明記）。この追記はkickoff本文のみ。以前のACKはchat kickoff本文とsource 1–7、補足2ファイルに限定。 | BOOTSTRAP_V2本文、Windows原票、queue cause原票、current claim。 |
+| 事業16–50 | Supplemental ACKでe9d285のkickoff全文と制約/読む順/未完了のroutingを読了。以前の8 source documentsと列挙Drive原票の読了範囲は維持。 | BOOTSTRAP_V2本文の読了は主張していない。B20本番追記方式・owner/claim、35/44正規I/O・claim、41/45の現状。 |
+| 事業51–100 | **独立した `ACK — kickoff read` 節を追加**。e9d285のkickoff全文（最初の見出しからCanonical source referenceまで）を読了と明記。 | BOOTSTRAP_V2本文、B73現行spec/owner/claim/source、run/receipt、部門round-trip。 |
+| 商業実行 | ACK更新節でe9d285のcommercial kickoff全文を読了と明記。 | BOOTSTRAP_V2本文、sheet cell values、媒体現状、最新owner確認の照合日。 |
+| CORE | ACK scope更新とFollow-up read evidenceでe9d285のCORE kickoff全文を読了。以前の利用可能な指定資料8点・created記録を読了した範囲も記録。 | BOOTSTRAP_V2本文、Windows11原票、CMD1020の後続証跡、job receipt。 |
+
+これは各部門returnに書かれた読み取り宣言の照合であり、Codexがタスク会話画面やprivate原票を再読したという意味ではない。STOP/HOLD50とjob変更禁止を維持。ACKは読了範囲を超えて、実行・本番・receipt・owner claimの証明にはしない。

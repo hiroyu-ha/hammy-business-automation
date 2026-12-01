@@ -59,3 +59,7 @@ The seven-day window still needs six more consecutive daily records, actual deli
 | `6b05900f418481918dd2d08bec65ef5a` | enabled; 次 01:45 | `5a3a046f-1004-8327-ae6d-cc20b4ea9106`, 12/02 00:45予定、00:42:25開始、00:44:31 completed。今日の確認済み発火1件。 | unknown |
 
 当日発火としてpeekで確認できたのは51–100の2件とHQ/15の1件。結果payloadの本文はこの公開台帳に転記していない。重複の有無は照合していない。OS/FLEET回復イベントも取得していない。7日連続の安定記録には数えず、安定とは認定しない。
+
+
+## ACK更新の境界記録 — 2026-12-02 JST
+出典: GitHub `feat/initial-handover-index@e9d285465edd0edfcb094a947046b0ca3486d224` と6つの最新部門return refs（各commit/ACK範囲は `codex/sessions/registry.md` に記載）。6部門のkickoff-read ACK更新は引継ぎ文書の読了記録であり、job発火・結果配達・運用安定を示すものではない。今回この記録だけを理由にDay数、発火数、重複なし、回復イベントを加算していない。既存Day 0のjob観測値は01:31 JSTのID指定peekのまま。新規/変更/再有効化したjobはない。
