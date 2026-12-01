@@ -6,25 +6,32 @@ No item is PASS without source evidence. Not retrieved is never PASS.
 | # | Item | Status |
 |---|------|--------|
 | 01 | Top goal and profit-first criteria | PASS (recorded in START_HERE) |
-| 02 | Workspace repo owner, visibility, permission, HEAD, existing rules | PASS (hiroyu-ha/hammy-business-automation, public, main HEAD a1644a1, read and write verified 2026-12-01; agreement in ledger/decisions.md) |
+| 02 | Workspace repo owner, visibility, permission, HEAD, existing rules | In progress (facts recorded 2026-12-01: hiroyu-ha/hammy-business-automation, public, main HEAD a1644a1, read and write verified; agreement in ledger/decisions.md. Downgraded from PASS by HQ decision 2026-12-02: the PASS rested on the main-HEAD state, and no fresh access-record re-verification is in the division returns; see codex/build-out checklist-draft-20261202.md) |
 | 03 | Fixed GitHub tree to baseline file/content/version differences | PASS (64/64 blob SHA match; fixed tree adds 2 migration files; see manifest/fixed-tree-diff.md) |
 | 04 | Related repos, PRs, branches, tags, local unmigrated work | In progress (atelier PR #1 verified open at a8e3c08, unchanged; hama-skills-md fixed history is on branch aibf-handoff-20261127 with tip 4f72bab (confirmed 2026-12-01 via Codex branches-API check); see manifest/collation-details-20261201.md) |
 | 05 | Drive sources, Docs, Sheets, attachments, ZIP retrieval | Difference found (metadata retrieved for all 11 known IDs; HQ, 51-100 and commercial masters are newer than the GitHub snapshot; content retrieved 2026-12-01 and collated at version level; per-business line-level diff pending; see manifest/content-collation-20261201.md) |
 | 06 | 44 GOAL / 89 WBS all IDs vs current progress | Not retrieved |
 | 07 | 101 businesses, surrounding businesses, shared assets: gaps and duplicates | Not retrieved |
 | 08 | Each business: latest progress, verified date, source, next action | Not retrieved |
-| 09 | Old versions, decisions, failures, STOP, holds, unfinished history | Not retrieved |
-| 10 | Old and current chat receipt status and unreachable scope | Not retrieved |
+| 09 | Old versions, decisions, failures, STOP, holds, unfinished history | In progress (STOP/HOLD and old-state history partially traceable from the six division returns and ACK records, 2026-12-02; full original-record coverage not retrieved) |
+| 10 | Old and current chat receipt status and unreachable scope | In progress (division returns and HQ screen observations recorded 2026-12-02; division conversations are not readable from the Codex side (403, recorded); old-chat preservation not done) |
 | 11 | Five divisions: owner, permission, STOP, claim, handover destination | In progress (division status pages updated 2026-12-01 in divisions/; owner and claim per division still not retrieved) |
-| 12 | Instruction version, ACK, execution, result collection, HQ return routing | Not retrieved |
+| 12 | Instruction version, ACK, execution, result collection, HQ return routing | In progress (kickoff ACK scope recorded in the session registry for all six division tasks, 2026-12-02, including an independent ACK section for businesses 51-100; execution, result collection and HQ acceptance not proven) |
 | 13 | Prior submissions, replies, customer deadlines, delivery, settlement, duplicate prevention | Not retrieved |
 | 14 | Windows current source, queue, claim, execution environment | Not retrieved |
 | 15 | FLEET, IDLE, S01, instruction refusal machine evidence | Not retrieved |
-| 16 | Existing recurring jobs: real IDs, cycle, latest result, stop/rollback | Not retrieved |
-| 17 | Model, effort, speed, and no-extra-cost conditions | Not retrieved |
-| 18 | Per division: source retrieval, isolated run, repo save, re-retrieval | Not retrieved |
-| 19 | Independent reviewer rebuttal (gaps, false passes, reproducibility, duplicates, permissions) | PASS with fixes applied (2026-12-01; no critical findings, 4 wording fixes applied; see acceptance/tsukkomi-review-20261201.md) |
+| 16 | Existing recurring jobs: real IDs, cycle, latest result, stop/rollback | In progress (seven existing job IDs re-verified read-only 2026-12-02 02:28 JST: 6 enabled, 1 disabled, latest runs recorded in codex/returns/build-out/jobs-dossier.md; delivery receipts and audit history not retrieved; no job changed) |
+| 17 | Model, effort, speed, and no-extra-cost conditions | In progress (GPT-6 Luna and lowest effort recorded for all seven tasks, screen-confirmed 3/3 per session 2026-12-02; speed setting and no-extra-cost condition not confirmed) |
+| 18 | Per division: source retrieval, isolated run, repo save, re-retrieval | In progress (round-trip file-recovery records exist for the five divisions at limited scope, zero mismatches, codex/build-out @ 9951df65; businesses 1-15 coverage and execution-environment recovery not proven) |
+| 19 | Independent reviewer rebuttal (gaps, false passes, reproducibility, duplicates, permissions) | In progress (2026-12-01 review stands as recorded: no critical findings, 4 wording fixes applied; see acceptance/tsukkomi-review-20261201.md. Downgraded from PASS by HQ decision 2026-12-02: independent re-verification after the division-return aggregation round is still pending, and PASS requires it) |
 | 20 | Codex connection readiness, lane switching, 7-day stability, old chat preservation | In progress (environment hammy-business-automation created and published 2026-12-01; clarify task started, ID 6b0eda1f-eff8-83e8-b3d0-cbb87e6bd016, GPT-6 Luna, lowest effort; lane switching, 7-day stability, and old-chat preservation not done; see ledger/decisions.md) |
 
 Historical note: the 2026-11-29 development target and 2026-11-30 acceptance
 target have passed. They are not treated as completed retroactively.
+
+HQ application note (2026-12-02): the item-by-item draft in
+codex/returns/build-out/checklist-draft-20261202.md (branch codex/build-out,
+@cbd08dcc6b0b21eda75b6abce8fa0969ff930f2e) was read in full by HQ and applied
+as proposed: items 02 and 19 downgraded from PASS to In progress; items 09,
+10, 12, 16, 17 and 18 moved from Not retrieved to In progress; all other
+items unchanged. No item was raised to PASS.
