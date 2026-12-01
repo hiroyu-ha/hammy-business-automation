@@ -202,3 +202,30 @@ checked them against the records above before accepting anything.
 - Codex confirms it created, re-enabled, or changed no jobs, did not
   lift HOLD50, and copied no customer information into this public
   repository.
+
+## Follow-up checks (2026-12-01, after the Codex returns)
+
+- Audit branch aibf-audit-20261130 (tip 9d8c443): its handover tree
+  was enumerated in full and compared file by file with the fixed
+  tree. It contains exactly the 64 baseline files, with no additions
+  and no content changes; the two migration files are absent. The
+  audit branch holds no additional handover material under
+  handoffs/aibf/20261127.
+- IDLE: a full-text search for "IDLE" across all five retrieved Drive
+  masters (HQ, 16-50, 51-100, commercial, CORE) returned zero
+  mentions in every document. No definition or report exists in the
+  masters; sources outside the masters (full FLEET history, any
+  definition document) remain not retrieved.
+- Businesses 41/45: no mention found in the HQ master either. The
+  only records remain v17 (research outputs, conditional
+  not-adopted) and the v79 silence.
+- atelier-hama-automation CSV ledgers (branch feat/autonomous-
+  business-plugins, read 2026-12-01): the recurring-jobs ledger
+  (checked 2026-12-01 01:47 JST) records every job ID as UNKNOWN and
+  the same "6 active, 1 ended per HQ records, per-job mapping
+  unconfirmed" status; the seven IDs in Codex return 02 come from
+  the later v79 peek and are the newest ID record available. The
+  source-receipts ledger is consistent with the Drive collation
+  above, including its remaining-retrieval notes. The session
+  registry records all five division successor sessions as not
+  created, with real session IDs not retrieved.
