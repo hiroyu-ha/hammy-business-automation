@@ -1,22 +1,26 @@
-# Existing recurring jobs dossier
-Sources: GitHub handover source SHA d056517533b0d6d04561c6f731d6b8bea7be0214; previous Codex returns branch codex/clarify-unknowns tip d07cf33023b5ab6ce59e307b4acc97acbb995cc8; private ID-addressed automation peeks retrieved 2026-12-01 23:48 JST.
-Confirmed: each exact ID returned one automation. No job was created, re-enabled, renamed, or modified. Latest run ID, status and result are returned; delivery_status is unknown for all seven.
-Not retrieved: recipient-side delivery acknowledgment.
+# 既存7定期ジョブの確認記録
 
-## Snapshot (2026-12-01 23:48 JST)
+## 情報源
+- GitHub source: hiroyu-ha/hammy-business-automation, source branch feat/initial-handover-index @ d056517533b0d6d04561c6f731d6b8bea7be0214.
+- Historical Drive references: 20261130_0216_COMMON_MASTER_INDEX_v79_openrange.md, Drive v2/title v79, modified 2026-11-29 17:44 UTC; 20261128_1645_HQ_MASTER_DELTA_v42, Drive v584, modified 2026-12-01 12:43 UTC.
+- Current state: read-only exact-ID automation peeks at 2026-12-02 00:25 JST.
 
-| Job / ID | Enabled now | Cadence and next run JST | Latest run and result |
-|---|---:|---|---|
-| 16–50 autonomous research — 6b05b6f47cb88191b5a3e4d7b7536156 | true | Daily 09:00, 15:00, 21:00; stored RDATE exceptions; next 12/2 09:00 | 1040bb22-4f58-832b-8b4c-e058d787b9f3 completed; scheduled 12/1 21:00, started 21:04:27, ended 21:09:15. Reports B20 isolated formula-error display guard QA 5/5; production deployment not done. Delivery unknown. |
-| 51–100 autonomous research — 6b05b6cd1e708191a9afb52a252cdfbe | true | Hourly; next 12/2 00:09:49 | a7d89480-03c0-8321-8819-26c15b4d837f completed; scheduled 12/1 23:09:49, started 23:05:39, ended 23:10:31. Reports X result-save guard candidate 16/16; no production deployment/formal PASS. Delivery unknown. |
-| November intensive asset development — 6b0637c0d84c81918b39426079e2bdbe | false | Stored hourly rule ends 11/30 23:00 JST; no next run | 5159a553-8018-8332-a65a-06faa58a1a75 completed 11/30 23:07:57, final intensive checkpoint. Not fired on 12/1. Delivery unknown. |
-| CORE continuous improvement — 6b0613a89ce081918c5eafe9357893c6 | true | Daily 09:30, 15:30, 21:30; next 12/2 09:30 | 04413e17-5aa0-8320-9259-033a217a829f completed; scheduled 12/1 21:30, ended 21:34:04. Result reports 4 assets saved/hash-verified; not machine deployment proof. Delivery unknown. |
-| Skill product planning/sales — Automation_ef584e3760788191bc70294b263500b4 | true | Daily 08:00; next 12/2 08:00 | 252095ca-a4cc-8333-b550-109916f91f17 completed 12/1 08:00 JST (scheduled 11/30 23:00Z). Reports candidate fix for X metrics persistence. Delivery unknown. |
-| One-off applications/delivery — 6b05ba93e590819189c44d2e0b766710 | true | Daily 09:00, 15:00, 21:00; next 12/2 09:00 | 9a13d7c2-17d8-8325-9b5f-5f2a9d400e34 completed; scheduled 12/1 21:00, ended 21:00:43. Result reports commercial status checks; not proof of sending/delivery. Delivery unknown. |
-| 15 business monetisation — 6b05900f418481918dd2d08bec65ef5a | true | Hourly at :45; next 12/2 00:45 | e6f72c72-63e8-8330-a1d5-4a1c7d753d21 completed; scheduled 12/1 23:45, ended 23:46:09. Result corrects two classifications using owner-decision records; reports zero application/order/reply/delivery increment. Delivery unknown. |
+Confirmed: each of the seven exact IDs returned one automation record. Six report enabled=true; the November intensive reports enabled=false and no next run. Latest run status/result metadata is recorded below. delivery_status is unknown for every job. No job was created, re-enabled, renamed, or modified.
 
-## Reconciliation
-At retrieval time the exact IDs show six enabled and the dated intensive task disabled/expired. This reconciles current state with earlier records at different times: 2026-11-30 02:16 peek said seven enabled; 2026-12-01 HQ tail said six active, one intensive ended. Exact audit event/time for the transition is not exposed. The 11/30 checkpoint is historical, not current. A completed run is not proof of result delivery or HQ receipt.
+## Current per-ID observation
 
-## Management evidence needed to close remaining gaps
-For each ID, capture the automation detail/settings screen with the full ID, title, enabled/paused state, timezone, DTSTART/RRULE/RDATE/EXDATE; the execution history row with run ID, scheduled/start/end times, recorded status and full result; and delivery/notification pane with destination, delivery state, timestamp and receipt/reference. For the intensive job capture the disabled state and UNTIL/deactivation audit. For proof of delivery, include recipient-side receipt or message ID; chat_ref alone is insufficient.
+| Job / exact ID | State, cadence, next run (JST) | Latest returned run | Result and delivery |
+|---|---|---|---|
+| 16–50 autonomous research — 6b05b6f47cb88191b5a3e4d7b7536156 | Enabled. Daily 09:00, 15:00, 21:00 with stored date exceptions. Next 12/2 09:00. | 1040bb22-4f58-832b-8b4c-e058d787b9f3; scheduled 12/1 21:00, started 21:04:27, recorded completed 21:09:15. | Returned result reports isolated B20 formula-error display guard QA 5/5; production deployment not done. Delivery unknown. |
+| 51–100 autonomous research — 6b05b6cd1e708191a9afb52a252cdfbe | Enabled. Hourly. Next 12/2 01:09:49. | 13243617-8458-832c-94ba-a1f173a6d238; scheduled 12/2 00:09:49, started 00:11:55, recorded completed 00:16:08. | Latest result payload present but its operational content is not reproduced here. Delivery unknown. |
+| November intensive asset development — 6b0637c0d84c81918b39426079e2bdbe | Disabled. Stored hourly rule ended 11/30 23:00; no next run. | 5159a553-8018-8332-a65a-06faa58a1a75; scheduled 11/30 23:00, recorded completed 23:07:57. | Final intensive checkpoint returned. Delivery unknown. |
+| CORE continuous improvement — 6b0613a89ce081918c5eafe9357893c6 | Enabled. Daily 09:30, 15:30, 21:30. Next 12/2 09:30. | 04413e17-5aa0-8320-9259-033a217a829f; scheduled 12/1 21:30, recorded completed 21:34:04. | Result reports four assets saved/hash-verified; this does not prove machine deployment. Delivery unknown. |
+| Skill product planning/sales — Automation_ef584e3760788191bc70294b263500b4 | Enabled. Daily 08:00. Next 12/2 08:00. | 252095ca-a4cc-8333-b550-109916f91f17; scheduled 12/1 08:00, recorded completed 08:00:07. | Result reports a candidate fix for X metrics persistence. Delivery unknown. |
+| One-off applications/delivery — 6b05ba93e590819189c44d2e0b766710 | Enabled. Daily 09:00, 15:00, 21:00. Next 12/2 09:00. | 9a13d7c2-17d8-8325-9b5f-5f2a9d400e34; scheduled 12/1 21:00, recorded completed 21:00:43. | Result reports status checks; not proof of sending or delivery. Delivery unknown. |
+| 15-business monetisation — 6b05900f418481918dd2d08bec65ef5a | Enabled. Hourly at :45. Next 12/2 00:45. | e6f72c72-63e8-8330-a1d5-4a1c7d753d21; scheduled 12/1 23:45, recorded completed 23:46:09. | Result reports two classifications corrected from owner decision records and zero application/order/reply/delivery increment. Delivery unknown. |
+
+## Historical difference and limit
+The 2026-11-30 02:16 Drive peek and same-day final check reported seven enabled. The 2026-12-01 HQ master tail reports six active and the November intensive ended. The current exact-ID peek agrees with six enabled and one disabled. This is consistent with a time-separated state change, but the exact transition event/time is not available. The HQ report is a dated observation; the current peek confirms current state only. Completed run status is not delivery or HQ receipt.
+
+## Still needed to close
+For each ID, the management detail screen must show full ID, title, enabled/paused state, timezone, full DTSTART/RRULE/RDATE/EXDATE, next run, and modification/audit history. The execution-history row must show run ID, scheduled/start/end times, status, and full result. The delivery/notification panel must show destination, delivery state, timestamp, and receipt/reference. For the disabled intensive job, capture the disabled state and UNTIL/deactivation audit. Recipient-side receipt or message ID is needed to establish receipt. Do not alter any setting.

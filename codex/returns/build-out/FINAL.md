@@ -1,71 +1,48 @@
 # 統合返却 — build-out
 
-## 記録範囲
+## 記録範囲とソース
+- リポジトリ: hiroyu-ha/hammy-business-automation
+- 作業ブランチ: codex/build-out
+- This update started from build-out commit 4b39f7616c34c8510331878b3a9d2163cad7a5d5.
+- Handover sources: feat/initial-handover-index @ d056517533b0d6d04561c6f731d6b8bea7be0214. The latest source branch tip checked for progress records is 0908bedde036df05e8995e4bc038b1403de14b51.
+- Task creation evidence: source branch codex/sessions/created-20261202.md, blob 55af24aad4560e2b1f9c2201f3a9b23aa216d09c, introduced by commit 8624e1d394d2a0ae8eceb2dacd6cad2a30a2b00e. The associated finish-and-verify request is blob 00d5b801e5264aab2b7f2343d87e7318e9b1802b.
+- Fixed guidance original locator, reference only: private repository hiroyu-ha/hama-skills-md, branch aibf-handoff-20261127 at 4f72bab9b7389f6a0d242f4a01ab73cb4ef187c3, path handoffs/aibf/20261127/migration/BOOTSTRAP_V2.md, blob f735631167a387688f614779f0e9ca7df1d2c9da. It was not copied into this public repository. Its contents have not been read in this verification.
+- The model selector is not available on this Codex execution surface. No model name is claimed for this work. The task creation record separately reports GPT-6 Luna and lowest effort at creation time; standard-speed selection is not evidenced here.
 
-- リポジトリ: `hiroyu-ha/hammy-business-automation`
-- 作業ブランチ: `codex/build-out`
-- このファイル作成直前に GitHub API で確認したブランチ先端: `c0b0f743bb952c98ec2b14781029e79e571b972f`
-- 判断基準: `feat/initial-handover-index` の `START_HERE.md`（blob `d5bb37808c3749f357b6f23511830ee7f15c7ee6`）および同ブランチの BOOTSTRAP_V2 に関する記述。BOOTSTRAP_V2 原本は取得できず、内容を推測していない。
-- 確認元コミット: `feat/initial-handover-index` `d056517533b0d6d04561c6f731d6b8bea7be0214`。優先読込資料は同コミット上の START_HERE、ledger、manifest一式、5部門ページ、Windows operator pack、acceptance資料、NEXT_ACTIONS、Codex README/requests。各成果物内にファイルごとのソース情報を記録。
-- 過去のCodex照合: `codex/clarify-unknowns` `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。4つの返却は、01 `7de2ef93f201f197e5e2778fbb2fa96b5338f559`、02 `5fdb5184cf707299728e1dd0c491df254c274f7a`、03 `e02a2d7d33849ec9a6a84441dc4bfaeee7191836`、04 `b3bd2e08367619e43e9f36cb759e918d2113ca7a`。
-- 設定: この実行面ではモデル選択UI/APIがなく、Luna・低エフォート・標準速度を選択できなかった。モデル名やセッションIDは主張しない。
+## 作成・更新した成果物
+- Sessions: codex/sessions/registry.md updated with six source-reported IDs, URLs, the shared 00:09–00:12 JST creation window, observed ACK states, and gaps. Historical note remains that the Codex execution surface could not create native tasks.
+- Handover: codex/returns/build-out/businesses-1-15-handover.md added. codex/returns/build-out/hq-handover.md cleaned into a bounded HQ record after verification found its appended source manifest corrupted into one-character lines.
+- Operations: jobs-dossier.md re-peeked by all seven existing exact IDs on 2026-12-02 00:25 JST; operations/stability-ledger.md now records Day 0 for 2026-12-02 only. Future rows remain blank.
+- Verification: codex/returns/build-out/verification.md contains one result line per build-out deliverable plus source hash, link, read-only script, sensitive-content, STOP/HOLD, and status-claim checks.
+- Checklist: checklist-proposal.md revised against the latest source evidence. The source acceptance/checklist-20.md remains unchanged.
 
-## 作成物
+## Deliverables retained and independently checked
+- Division handovers: hq-handover.md, businesses-1-15-handover.md, businesses-16-50-handover.md, businesses-51-100-handover.md, commercial-execution-handover.md, core-handover.md.
+- Session kickoffs: six files in codex/sessions/kickoff-*.md. Sessions themselves are recorded from the source-side creation record; their later task returns have not been re-collected.
+- Jobs: jobs-dossier.md. At 00:25 JST, six existing jobs report enabled and the November intensive reports disabled. Run-result delivery remains unknown. No job was created, re-enabled, renamed, or changed.
+- Windows: windows-kit contains eight read-only collection scripts, a manifest template, and Japanese operator instructions. Scripts were read, not run on a Windows machine. No machine evidence is claimed.
+- Commercial reference: commercial-reference-request.md records the spreadsheet reference only; the latest reconciliation date is not available. No case contents are included.
+- Repository round trips: five round-trip reports and five source indexes. Counts remain HQ 6/6, 16–50 5/5, 51–100 5/5, commercial 4/4, CORE 5/5, with zero hash mismatches against the cited source commit. These are file recovery checks only, not sales or production operations.
+- Stability: one actual Day 0 observation dated 2026-12-02 at 00:25 JST; six later days intentionally blank.
+- checklist-proposal.md offers proposed statuses only; the source checklist is not edited.
 
-以下はこのブランチの追跡済み作成物。各ファイルに利用情報源、確認事項、未取得事項を記載している。
-
-### セッション準備
-
-- `codex/sessions/registry.md`
-- `codex/sessions/kickoff-hq.md`
-- `codex/sessions/kickoff-businesses-1-15.md`
-- `codex/sessions/kickoff-businesses-16-50.md`
-- `codex/sessions/kickoff-businesses-51-100.md`
-- `codex/sessions/kickoff-commercial-execution.md`
-- `codex/sessions/kickoff-core.md`
-
-部門キックオフ6件を用意した。Codexタスク/セッションを作成するネイティブ機能がこの実行面にないため、セッションは6件とも未作成。実ID、タイトル、作成日時、キックオフ後ACKは未取得であり、創作していない。既存定期ジョブをセッションとして扱っていない。
-
-### 部門引継ぎ
-
-- `codex/returns/build-out/hq-handover.md`（HQおよび1〜15）
-- `codex/returns/build-out/businesses-16-50-handover.md`
-- `codex/returns/build-out/businesses-51-100-handover.md`
-- `codex/returns/build-out/commercial-execution-handover.md`
-- `codex/returns/build-out/core-handover.md`
-
-証跡付き現状、確認可能な原票目録、未完了事項と情報源、再開手順、STOP/HOLDを整理した。Drive原本一式や実機原票は取得済みとはしていない。部門ごとの状態は「引継ぎ資料を構築。レーン移行は未確認」。
-
-### ジョブ、Windows、商業参照、検収
-
-- `codex/returns/build-out/jobs-dossier.md`: 7ジョブIDを使った状態・周期・最新run確認。現在の6有効/1無効（集中枠終了）というスナップショット、各結果、delivery receipt未確認、管理画面で必要な値を記録。新規作成・再有効化・変更なし。
-- `codex/returns/build-out/windows-kit/`: 読み取り専用PowerShell回収スクリプト群、manifest雛形、運用者向け手順。実機上では実行していない。取得対象の実ファイルや自然2周期分の証跡は未収集。
-- `codex/returns/build-out/commercial-reference-request.md`: 案件追跡表の参照名・所在と、照合日が読めないこと、商業担当への状態記入依頼。案件データは含めていない。
-- `codex/returns/build-out/checklist-proposal.md`: 20項目の提案状態と証拠リンク。引継ぎブランチのチェックリスト自体は変更していない。
-- `codex/returns/build-out/source-indexes/`: 部門資料のファイル索引。
-- `codex/returns/build-out/round-trip-*.md` 5本: 各部門でGitHub上の入力ファイルを読み、索引を作成して再読し、件数とblob SHAを照合。件数はHQ 6/6、16–50 5/5、51–100 5/5、商業4/4、CORE 5/5、不一致0。これはファイル復元の往復であり、販売・本番運用テストではない。
-
-### 安定稼働台帳
-
-- `operations/stability-ledger.md`
-
-7日様式を作成。0日目にはこの実行で取得したジョブ状態/runの範囲を記録し、将来日は空欄。取得応答に実行完了記録はあるが配送確認はunknown、重複の全件走査と復旧履歴の独立検証はできていない。7日安定を認定していない。
-
-## 定期ジョブ確認の証拠
-
-ジョブ個別のID・周期・最新run IDと結果要旨は `jobs-dossier.md` が正本。確認時の管理APIスナップショットは2026-12-01 23:48 JST頃。Driveの履歴資料として `20261130_0216_COMMON_MASTER_INDEX_v79_openrange.md`（v2、更新 2026-11-29 17:44 UTC）と HQ master `20261128_1645_HQ_MASTER_DELTA_v42`（v584、更新 2026-12-01 12:43 UTC）を参照。11/30の7件実測・最終検証と12/01 HQ末尾の6有効/集中終了の差は、集中枠を含む時間差の状態記録として扱い、現在APIスナップショットでは6有効/集中枠無効。最新runの配信・受領までは証明しない。
+## 部門別の状態
+- HQ and businesses 1–15: source record and focused handover exist; queue cause, business-level owner/claim, B04/B06 authorized destination, Windows source evidence, and job delivery remain open.
+- Businesses 16–50: current per-business source originals are still required for the listed claims and missing entries; production changes are not evidenced.
+- Businesses 51–100: HOLD50 is maintained. Existing run records do not establish delivery/HQ receipt. Business 73 remains limited technical evidence only; current full specification, owner, and claim are not retrieved.
+- Commercial execution: existing STOPs remain. External sheet reference is recorded; latest reconciliation date and case-level status remain with the authorized owner.
+- CORE: CMD1020 remains bounded to the BLOCKED record and no later update found in checked source; Windows originals and current machine state are not present.
 
 ## 未取得リストと閉じる情報源
+1. Native task exact titles, individual creation timestamps, and four tasks' ACK text: read each task's actual detail/return. The source creation record provides only the shared time window; do not infer individual values.
+2. Current individual owner/claim and permission records for every division/business: current authoritative master, owner ledger, and regular source-system records, accessed by each authorized division.
+3. Queue 't' cause: same-run queue original, traceback, deployed source/hash, schema, and the exact HQ/CORE 2026-12-01 09:00 investigation frame from the Windows operator and current source masters.
+4. Job delivery and transition history: per-ID management settings, execution history, delivery/notification pane, recipient receipt, and intensive-job UNTIL/deactivation audit. Existing seven IDs only.
+5. Windows/CORE originals: an authorized local operator must run the read-only kit and return the required eleven evidence groups with retrieval time, run/cycle, and hashes. No local execution or machine proof is present.
+6. Commercial latest reconciliation date: commercial owner supplies the date and its source filename/version/modified time in the status-only request. Keep case content out of this repository.
+7. External Drive originals and folder children not enumerated: retrieve from the authorized Drive source, record filename/version/modified date and retrieval/publication status, and do not copy private or unapproved original content here.
+8. Full BOOTSTRAP_V2 text remains unread in this check. Its private source locator is now recorded above; if a decision needs its exact text, use the authorized private repository source at the cited ref/path and keep the text out of this public repository.
+9. Successor-HQ acceptance, lane switch evidence, seven consecutive stable days, and old-chat archive: obtain the owner's and successor HQ's actual acceptance records, keep daily evidence through seven consecutive days, and archive the old chat through its authorized system.
 
-1. **BOOTSTRAP_V2原本** — GitHubの既知パス/参照先が404。HQまたは所有者から正規ファイル（公開可否を確認済み）と正確なpath/refまたはアクセス可能な提供元を受け取る。
-2. **部門Codexタスク6件の実ID・日時・ACK** — この実行面にCodexタスク作成機能がない。hammy-business-automation 環境のネイティブタスク作成面で各キックオフを投入し、作成記録と実ACKを registry に転記する。
-3. **ジョブdelivery receiptと管理側完全履歴** — 各ジョブの管理画面からジョブ詳細のenabled/paused、schedule/timezone/next run、latest run ID/status/start/completion/result, delivery/recipient receiptをエクスポートまたは画面証跡で取得する。既存7件のみ。変更操作は禁止。
-4. **CORE/Windows原票群** — 対象Windows機の運用者が承認済み読み取り専用キットをローカルで実行し、S01配備版/hash一式、自然2周期のrunログ/OSイベント、queue/traceback/source/schema、validator/source/issuer logs、CMD1020 hash、CMD2342 raw bytes/recalculationを公開可能性確認後に提供する。現時点で実機証跡はない。
-5. **商業案件追跡表の最新照合日** — 商業担当が `commercial-reference-request.md` の記入欄に、案件値を含めずマスター側で記録された最新照合日とその根拠ファイル名・版・日時を返す。
-6. **外部Drive原票群** — 各引継ぎ書の原票目録に取得不可とした資料を、それぞれの記載された部門owner/Drive所在から取得し、ファイル名・版・更新日時・公開可否を確認してから反映する。顧客値、個人情報、認証情報、公開可否未確認の原本は公開リポジトリへ複製しない。
-7. **往復試験に含まれていないDrive原本** — 元ファイルを取得可能な権限付きDrive接続から輸出/内容読取し、プライバシー確認後、索引とハッシュを再生成する。
-8. **商業実行の外部案件追跡表内容** — 参照先情報のみを保持する。案件内容の公開リポジトリへの転記は対象外で、実施していない。
-
-## 最後に残る未完了事項
-
-レーン切替（本人/後継HQの証明付き受入を含む）、7日間連続の安定記録、旧チャットのアーカイブ、到達範囲外にある原票の回収は未完了。各部門は移行済みではない。商業送信・応募・投稿・納品は行っていない。既存STOPと研究部門HOLD50を維持し、定期ジョブの新規作成・再有効化・変更をしていない。
+## 未完了のまま残る事項
+Lane switching, the seven-day stability record, old-chat archiving, successor-HQ acceptance, and the external originals remain open. No lane is described as migrated. Public content is limited to references and status; no customer, personal, credential, or case-level source material was copied.

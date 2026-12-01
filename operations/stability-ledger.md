@@ -1,21 +1,23 @@
-# 7日安定稼働台帳（記入様式・未完了）
+# 7日安定稼働台帳（未完了）
 
-Sources: GitHub hiroyu-ha/hammy-business-automation source SHA d056517533b0d6d04561c6f731d6b8bea7be0214. Drive source identified below by name/version/modified time. Confirmed facts are bounded to returned originals; unlisted data remains not retrieved.
-Purpose: capture seven consecutive calendar days of observed existing-job operation. This is a template, not stability acceptance. The day 0 snapshot below records only the actual read-only peeks from this build session; no future date is pre-filled as observed.
-Day 0 date: 2026-12-01 (JST reporting day per task context). Collection completed at 2026-12-02 00:01 JST; boundary crossed after the day's 23:45 run.
+## 情報源
+- GitHub source SHA d056517533b0d6d04561c6f731d6b8bea7be0214; recurring-job IDs and prior context in codex/returns/build-out/jobs-dossier.md.
+- Read-only per-ID automation peeks on 2026-12-02 00:25 JST. No job settings were changed.
+- Confirmed: the records below describe only peeked schedule/run metadata. Delivery is unknown. This ledger is not a stability finding.
 
-## Day 0 actual record
-- Fired jobs observed in current run-history peeks (scheduled JST): 16–50 21:00; CORE 21:30; commercial execution 21:00; businesses 51–100 23:09:49; HQ 23:45. Skill-product job also has a latest completed run scheduled 12/1 08:00 JST. The November intensive's latest run was 11/30 23:00 JST and is disabled/expired now.
-- Result collection: per-ID peek returned latest result for all 7 jobs. Current last-run IDs/status and result summaries are in [jobs-dossier.md](../codex/returns/build-out/jobs-dossier.md).
-- Delivery: delivery_status=unknown for all seven; recipient receipt not collected.
-- Duplicate check: not performed. No duplicate claim is made.
-- Recovery events: no recovery event was reported in the returned job metadata during this read; no independent OS/FLEET event-log scan was performed.
-- Evidence timestamp: job state reread 2026-12-01 23:48 JST; final turn clock 2026-12-02 00:01 JST.
+## Day 0 actual observation — 2026-12-02 JST, as of 00:25
+- Fired today: existing 51–100 task only, ID 6b05b6cd1e708191a9afb52a252cdfbe. Run 13243617-8458-832c-94ba-a1f173a6d238 was scheduled 00:09:49, started 00:11:55, recorded completed 00:16:08 JST. A latest-result payload was returned; its content is not reproduced in this public ledger. Delivery status unknown.
+- Not yet fired today by the observation time: 16–50 (next 09:00), CORE (09:30), skill product (08:00), one-off commercial (09:00), HQ/15 business (00:45 next scheduled); their latest returned runs remain from 2026-12-01. The 11月集中・資産開発 task is disabled with no next run; its latest run was 2026-11-30 23:00 JST.
+- Result collection: read-only peeks returned one current record per exact ID. Existing result payloads were not treated as evidence of recipient delivery or HQ receipt. Per-run identifiers and details are in jobs-dossier.md.
+- Duplicate check: not performed; no no-duplicate assertion.
+- Recovery events: no OS/FLEET event scan performed; none is inferred absent.
+- Owner sign-off / HQ acceptance: not obtained.
+- Exact observation time: 2026-12-02 00:25 JST (2026-12-01 15:25:32 UTC).
 
-## Seven consecutive days (future rows intentionally empty)
-| Day | Date (JST) | Jobs fired (IDs/runs) | Results collected (where) | Duplicate check/result | Recovery events | Owner sign-off |
+## Seven consecutive days (future rows intentionally blank)
+| Day | Date (JST) | Jobs fired (IDs/runs) | Result collection | Duplicate check | Recovery events | Owner sign-off |
 |---|---|---|---|---|---|---|
-| 0 | 2026-12-01 | See actual record above | latestResult read for 7 IDs; delivery unknown | not checked | not independently checked | pending HQ acceptance |
+| 0 | 2026-12-02 | 51–100: 6b05b6cd1e708191a9afb52a252cdfbe / 13243617-8458-832c-94ba-a1f173a6d238 | Peek payload present; delivery unknown | Not checked | Not independently checked | Pending |
 | 1 |  |  |  |  |  |  |
 | 2 |  |  |  |  |  |  |
 | 3 |  |  |  |  |  |  |
@@ -23,5 +25,4 @@ Day 0 date: 2026-12-01 (JST reporting day per task context). Collection complete
 | 5 |  |  |  |  |  |  |
 | 6 |  |  |  |  |  |  |
 
-Confirmed: this is a reporting ledger and day 0 observation, not proof of stability or delivery.
-Not retrieved: six future daily records, delivery receipts, duplicate reconciliation, independent recovery events, successor HQ acceptance.
+The seven-day window still needs six more consecutive daily records, actual delivery receipts, duplicate reconciliation, independent recovery evidence, and successor HQ acceptance. This ledger alone does not prove stable operations.

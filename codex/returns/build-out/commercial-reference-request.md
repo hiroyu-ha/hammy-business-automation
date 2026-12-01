@@ -2,7 +2,7 @@
 
 Sources: GitHub hiroyu-ha/hammy-business-automation source SHA d056517533b0d6d04561c6f731d6b8bea7be0214. Drive source identified below by name/version/modified time. Confirmed facts are bounded to returned originals; unlisted data remains not retrieved.
 確認したDrive原票: `20261128_1705_COMMERCIAL_MASTER_INDEX_v35`, version 195, modified 2026-12-01 12:00 UTC; full text retrieved 2026-12-01. `manifest/collation-details-20261201.md` at source SHA above states external tracking sheet body was not retrieved.
-現時点で確認できる参照: name `事業進捗ダッシュボード`; location https://docs.google.com/spreadsheets/d/1-GZKgzsssMqKcKkQQQM6GpXBkHB34zm5e6VyUdjajIw/edit ; metadata title confirmed by Drive Sheet metadata read 2026-12-01. Drive modifiedTime was 2026-11-29 17:43:47 UTC. This metadata timestamp is not necessarily the latest content collation date.
+現時点で確認できる参照: name `事業進捗ダッシュボード`; location https://docs.google.com/spreadsheets/d/1-GZKgzsssMqKcKkQQQM6GpXBkHB34zm5e6VyUdjajIw/edit ; metadata title confirmed by Drive Sheet metadata read 2026-12-01. Drive metadata re-read 2026-12-02 00:25 JST: modifiedTime 2026-11-29 17:43:47.317 UTC, type Google Sheet, source_visibility_status=access_not_verified. The metadata response supplied no Drive version number. This modifiedTime is not the latest content collation date and does not establish authorized access or a reconciliation date.
 Latest collation date: not retrieved. Commercial master links/references this spreadsheet, but its latest reconciliation date is not unambiguously stated; Drive modifiedTime alone cannot establish a collation date. Spreadsheet rows/content are not reproduced here.
 
 ## 商業owner記入欄（案件内容を含めず返却）

@@ -25,5 +25,5 @@ Sources: GitHub hiroyu-ha/hammy-business-automation feat/initial-handover-index 
 Confirmed: this kickoff states the source-backed routing and guardrails listed above.
 Not retrieved: a native Codex session ID, creation timestamp, or ACK. Record only when produced by the session system.
 
-## Canonical source gap
-The fixed-tree BOOTSTRAP_V2.md is named as controlling guidance, but its private GitHub path was attempted at commit 4f72bab9b7389f6a0d242f4a01ab73cb4ef187c3 and returned 404 to this task. Do not invent its requirements; request the source file from the owner/HQ before decisions that depend on details beyond START_HERE.md.
+## Canonical source reference
+The BOOTSTRAP_V2 original is in private repository hiroyu-ha/hama-skills-md, branch aibf-handoff-20261127 at 4f72bab9b7389f6a0d242f4a01ab73cb4ef187c3, path handoffs/aibf/20261127/migration/BOOTSTRAP_V2.md, blob f735631167a387688f614779f0e9ca7df1d2c9da. This locator is recorded by HQ in feat/initial-handover-index at 0908bedde036df05e8995e4bc038b1403de14b51. The source is private and is not copied here; this task has not read its text. Consult it through authorized private access when a decision depends on its exact content.
