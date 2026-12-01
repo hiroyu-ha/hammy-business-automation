@@ -163,3 +163,42 @@ personal data, case-level values, or credentials are recorded here.
   15, not retrieved 4 of 20. It is private and contains Drive/Gmail
   source-receipt records, so any reuse here needs per-file public
   scope checks; wholesale copying is not recommended.
+
+## Codex returns collation (2026-12-01)
+
+Codex returned four files on branch codex/clarify-unknowns (tip
+d07cf33023b5ab6ce59e307b4acc97acbb995cc8) against the read SHA
+8eed7044 of this branch. Muse re-read all four files from GitHub and
+checked them against the records above before accepting anything.
+
+- Item 4 is now closed: the hama-skills-md branch carrying the fixed
+  history is `aibf-handoff-20261127`, and 4f72bab is its tip
+  (branches API). A separate branch `aibf-audit-20261130` (tip
+  9d8c44308c0799571e99b783997457dfb8840329) carries later work and is
+  not the handoff branch. Note: return file 02's closing
+  not-retrieved list still lists item 4 as open, contradicting its
+  own body; the body evidence is what is recorded here.
+- Jobs: the v79 peek's seven job IDs and next-run times are recorded
+  in Codex return 02. Codex's own automation peek returned only a
+  count (25 automations) with no per-job records. Current per-job
+  state, cadences, latest results, and the exact 7-to-6 transition
+  record remain not retrieved.
+- Businesses 51-100: Codex read the v81 master to its v172 tail and
+  found individual run completion records (for example a 2026-12-01
+  18:00-frame run completed at 18:13:50 JST), while confirming that
+  run completion is not delivery or HQ receipt. The full run and
+  receipt list remains not retrieved.
+- Settings: the task was created with GPT-6 Luna and the lowest
+  effort selected in the creation UI (observed on screen by Muse).
+  The Codex agent inside the task reports that no settings UI was
+  available to it to select or change Luna / low / standard, and it
+  declares no model name. Both facts are recorded as observed; the
+  in-task configuration cannot be independently verified from here.
+- All other items (35/44, 41/45, business 20 production, CMD1020
+  follow-up, queue cause line, B04/B06 connection, business 73 spec
+  set, Windows originals 1-11, commercial spreadsheet reference,
+  IDLE outside HQ) remain not retrieved, with the closing source for
+  each listed in the Codex returns and in NEXT_ACTIONS.md.
+- Codex confirms it created, re-enabled, or changed no jobs, did not
+  lift HOLD50, and copied no customer information into this public
+  repository.
