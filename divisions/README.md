@@ -1,6 +1,6 @@
 # Divisions
 
-One entry per division. Each entry defines: entry point, owner, permission,
+One entry per division. Each entry will define (items not yet retrieved are marked as such in the entry): entry point, owner, permission,
 STOP, claim, dependencies, write destination, done criteria, reviewer,
 HQ return destination, and next action. Detail records that contain
 confidential information are kept outside this public repository.

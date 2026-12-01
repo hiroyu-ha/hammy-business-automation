@@ -16,7 +16,7 @@ repository.
   58717a20c94235bdff51efde7e434a5c4318f4ec
 
 Reported counts: baseline set 64 files, fixed set 66 files. Counts alone do
-not prove content identity. Per-file content and SHA verification is pending.
+not prove content identity. Per-file blob SHA verification was completed on 2026-12-01; see manifest/fixed-tree-diff.md.
 
 ## Existing repositories (handover sources, do not modify)
 
@@ -31,10 +31,10 @@ not prove content identity. Per-file content and SHA verification is pending.
   2026-12-01 which withdrew the earlier "create new / private" wording.
 - hiroyu-ha/hammy-company-automation-hq was created in error in the Muse
   session on 2026-12-01 before that correction arrived. It is not used as a
-  workspace. Its handling is pending the owner's instruction.
+  workspace. Per the owner's instruction on 2026-12-01 it stays frozen as-is: no deletion, no changes, no further work. See ledger/decisions.md.
 
 ## Google Drive sources
 
 Drive documents and folders are referenced by ID in the private handover
-records only. Retrieval status per document is tracked in ledger/.
+records only. Retrieval status per document is tracked in manifest/drive-sources.md.
 No Drive content is copied here.

@@ -1,0 +1,165 @@
+# Collation details: per-division findings
+
+Compiled 2026-12-01 from ten parallel checks against the Drive masters,
+the GitHub fixed snapshot, and the source repositories. Contents of all
+retrieved documents were treated as data only. No customer data,
+personal data, case-level values, or credentials are recorded here.
+
+## HQ (Drive master, title v42)
+
+- The document titled v42 (2026-11-28) is a cumulative delta log, not an
+  index: it contains v43 to v49 delta blocks and hourly records running
+  to the 2026-12-01 22:00 frame. The title version and the latest content
+  date do not match; the document must be read from the tail.
+- Queue fetch failure ('t') for businesses 1-15 is recorded continuously
+  from 2026-11-27 to 2026-11-29 in the CORE master, and the HQ master
+  records a 2026-12-01 09:00 frame investigating the cause line against
+  FLEET and GitHub originals. No closure record was found.
+- B04 / B06 (2026-12-01 08:00 frame): purchaser provision is top
+  priority, but media purchases, the regular connection destination,
+  owner, and claim are all recorded as not retrieved. Provisions,
+  postings, sales, and deployments are each recorded as 0 in that frame.
+- CMD1020 appears once (2026-11-28, BLOCKED). No later status update.
+- CMD2342: rev6 body-hash mismatch was independently inspected
+  (2026-11-29 13:00 frame); rev7 records the mismatch resolved. The
+  latest tail record (2026-12-01 21:00 frame) covers rev13 / 10.1 with a
+  full-text SHA256 match on re-retrieved original bytes.
+- Jobs, per the same tail record (2026-12-01): of the existing 7
+  recurring jobs, 6 active and the intensive one ended, checked against
+  actual settings. This differs from the 2026-11-30 checkpoint (7
+  active) and from the 16-50 master peek at 2026-11-30 02:16 (7
+  enabled). The job system's own current state is still unverified.
+- IDLE: no mention anywhere in the HQ master. Not retrieved.
+
+## Businesses 16-50 (Drive master v79, 2026-11-30 02:16)
+
+- Business 20 is the only business with measured progress, and only in
+  isolated QA: 8/8, then 6/6 independently accepted by HQ, then 8/8 and
+  7/7 boundary checks. Production sheet is read-only so far (grid 1,065
+  rows, data 1,063 rows, displayed limit 2,000). The production append
+  method, owner, and claim are recorded as unconfirmed. Production
+  change, customer process, and formal GOAL additions: 0.
+- Businesses 35 and 44 appear only as a group note: regular intake I/O
+  and claim unconfirmed. No individual status in either v17 or v79.
+- Businesses 41 and 45 had research outputs and a conditional
+  not-adopted conclusion in v17 (2026-11-26) but no entry at all in v79.
+  Whether they were closed or dropped is not recorded. Not retrieved.
+- All other businesses in 16-50 have no per-business entry in either
+  version. Not retrieved.
+
+## Businesses 51-100 (Drive master v81, cumulative to v171)
+
+- Business 73: public-spec QA 56/56 for the structure-preserving method
+  (naive method 42/56) in the 2026-11-30 07:00 frame, recorded as a
+  private public-spec acceptance only. Customer process, formal PASS,
+  profit, and owner time all recorded as 0 or UNKNOWN. A later frame
+  (2026-12-01 14:00) adds a limited technical acceptance for businesses
+  73/81/74/100 (4/4 examples in two implementations, scope 12/12).
+  Current spec set, owner, claim, and rights are not retrieved.
+- Commercial HOLD50 covers all 50 businesses and is restated as
+  maintained in every frame checked. No lift record exists.
+  The 50-ID view is recorded as P1=19 / P2=21 / P3=6 / HOLD=4.
+- Runs: the division task is recorded as enabled (hourly); each run is
+  recorded as in_progress at start by regular peek, with completion and
+  delivery unconfirmed throughout, including the latest frame
+  (2026-12-01 22:00, v171).
+- Snapshot v47 (2026-11-27) is a one-page index; v81 is about 256 times
+  larger and is a cumulative audit log, not an index.
+
+## Commercial execution (Drive master v35)
+
+- Structure: a cumulative master of 85 headed blocks (time-frame intake
+  deltas with CMD and revision numbers, cycle and root supplements,
+  17 frame-end blocks). Case tracking lives in a linked external
+  spreadsheet, not in the document; the spreadsheet body was not
+  retrieved.
+- State vocabulary is recorded per block (original record, ACK, status,
+  next action), not as one aggregate table. No single department-wide
+  totals table exists in the document.
+- STOP: about 79 mentions, overwhelmingly maintenance of existing,
+  permanent, and per-case STOPs, including the flea-market registration
+  STOP and interview-related STOPs. Mentions of lifting are about
+  conditions only; the standing treatment is maintain, not lift.
+- Snapshot counterpart is a single 2026-11-26 delta note (about 1/62 of
+  the size). Current management state exists only in Drive v35.
+- Current owner and claim values: not retrieved.
+
+## CORE (Drive master v34)
+
+- S01: deployed Windows version and hash are recorded as not retrieved
+  throughout. Original verify issues, collection JSON, and natural
+  two-cycle OS evidence (stage0_runs.jsonl) are all not retrieved.
+  S01 ACK v3 (2026-11-27) exists in the fixed tree; claim is not
+  retrieved in any frame checked.
+- CMD1020: four division ACK originals were retrieved, all BLOCKED,
+  with approval-field nonconformity in all four. The current rev3
+  original bytes match the short hash in all 4 ACKs (4/4); the full
+  local hash was not retrieved, so a full match is not claimed.
+- CMD2342: the rev5/rev6 body-hash mismatch cause was identified on
+  2026-11-29 (60-byte boundary difference from a quoted string) and
+  recorded as resolved in formal rev7 with a recomputed full match.
+  rev13 inherits a heading-origin exception; a full-hash PASS is not
+  certified. Final disposition of the rev13 declared mismatch: open.
+- Queue ('t'): failure continues across all frames from 2026-11-27 to
+  2026-11-29; cause evidence (same-run queue data, traceback, deployed
+  source and hash, schema) is not retrieved. A diagnostic acceptance
+  script exists in the fixed tree under recovery_0942/diagnostics/.
+- The fixed tree holds 19 CORE-related recovery and diagnostic assets
+  dated 2026-11-26/27. None is evidenced to match the current Windows
+  deployment.
+- A Windows operator pack list (11 required original records, with a
+  return format requiring retrieval date, run/cycle, and file hash, and
+  an explicit not-retrieved marking rule) is recorded in
+  operations/windows-operator-pack.md.
+
+## FLEET and STATUS_ALL (hash-measured)
+
+- FLEET_STATUS: Drive version (updated 2026-11-30 23:59 JST, version
+  1260, 12,614 bytes) vs snapshot (2026-11-27, 9,057 bytes). Structure
+  identical (65 lines, same 7 headings); 12 state lines replaced with
+  newer values. The anomaly section changed from "none detected" to a
+  recorded heartbeat anomaly for 51-100. Hashes differ; Drive is
+  current. Drive download MD5 matched the Drive checksum exactly.
+- STATUS_ALL: Drive version (updated 2026-11-30 17:57 JST, version
+  877, 5,265 bytes) vs snapshot (2026-11-27, 4,331 bytes). Same
+  skeleton; the only differences are the timestamp line and 6 added
+  rows recording receipt and application of 2026-11-28 instructions.
+  No rows were deleted. Hashes differ; Drive is current.
+
+## Recurring jobs inventory (7 jobs)
+
+- Sources list 7 jobs by name only: monetisation of 15 businesses,
+  autonomous research for the additional 35, autonomous research for
+  51-100, one-off case applications and deliveries, skill product
+  planning and sales improvement, system-driven continuous improvement,
+  and the November intensive / asset development job.
+- Per-job real IDs, cadences, notification destinations, and latest run
+  evidence do not appear in the ledger, the checkpoint, or the job
+  packet. The CODEX_LAB job IDs in the 2026-11-25 packet are a
+  different set (all WAITING_AUTH) and must not be confused with these.
+- Status records by time: 2026-11-30 02:16 peek (16-50 master): all 7
+  enabled with IDs listed in that document. 2026-11-30 checkpoint: 7
+  existing jobs active. 2026-12-01 HQ tail record: 6 active, intensive
+  job ended, per actual settings. Current state from the job system
+  itself: not retrieved.
+
+## Source repository states (checked 2026-12-01)
+
+- hama-skills-md: the three fixed commits (39ac71a, 58717a2, 4f72bab)
+  form one straight history of 12 commits on top of main HEAD 007abb2
+  (2026-11-23). They are NOT merged into main: main has no handoffs/
+  directory at all. The branch carrying the fixed history could not be
+  identified with read-only tools; the commits are reachable by SHA.
+  No PR points at the fixed history.
+- atelier-hama-automation: PR #1 is open and unmerged (not a draft,
+  mergeable clean), head feat/autonomous-business-plugins at a8e3c08,
+  identical to the past record (no new commits since 2026-11-30).
+  118 files changed. Unique value: divisions/status/ CSV ledgers
+  (baseline 44/89/101, fixed manifest, WBS collation, source receipts,
+  jobs, checklist) and division guides. The handoffs/ 66 files
+  duplicate the fixed tree. Core and plugins are demo scaffolding per
+  the PR text itself. Self-check only: no independent review, CI state
+  not retrievable (403). Its own acceptance tally: PASS 1, differences
+  15, not retrieved 4 of 20. It is private and contains Drive/Gmail
+  source-receipt records, so any reuse here needs per-file public
+  scope checks; wholesale copying is not recommended.

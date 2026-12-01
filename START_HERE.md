@@ -1,6 +1,8 @@
-# Hammy Company Automation HQ
+# START HERE — hammy-business-automation handover record
 
-Public structure, references, and handover index for Hammy's business automation.
+The workspace repository is hiroyu-ha/hammy-business-automation. This file
+is its entry point: public structure, references, and handover index for
+the business automation handover.
 
 ## Purpose
 

@@ -1,7 +1,8 @@
 # For Codex: shared workspace protocol
 
-This repository (hiroyu-ha/hammy-business-automation, public) is the shared
-workspace where Muse and Codex read and write the same handover record.
+This repository (hiroyu-ha/hammy-business-automation, public) will be the
+shared workspace where Muse and Codex read and write the same handover
+record, once the owner connects Codex to it.
 The owner connects Codex to this repository separately; until the owner
 reports the connection is complete, Codex is recorded as not connected.
 

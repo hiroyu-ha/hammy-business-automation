@@ -1,14 +1,14 @@
 # 20-item acceptance checklist
 
-Status values: PASS / Difference found / Not retrieved / Not applicable.
+Status values: PASS / Difference found / Not retrieved / Not applicable / In progress (work started, evidence incomplete).
 No item is PASS without source evidence. Not retrieved is never PASS.
 
 | # | Item | Status |
 |---|------|--------|
 | 01 | Top goal and profit-first criteria | PASS (recorded in START_HERE) |
-| 02 | Workspace repo owner, visibility, permission, HEAD, existing rules | PASS (hiroyu-ha/hammy-business-automation, public, main HEAD a1644a1, read and write verified 2026-12-01; see ledger/decisions.md) |
+| 02 | Workspace repo owner, visibility, permission, HEAD, existing rules | PASS (hiroyu-ha/hammy-business-automation, public, main HEAD a1644a1, read and write verified 2026-12-01; agreement in ledger/decisions.md) |
 | 03 | Fixed GitHub tree to baseline file/content/version differences | PASS (64/64 blob SHA match; fixed tree adds 2 migration files; see manifest/fixed-tree-diff.md) |
-| 04 | Related repos, PRs, branches, tags, local unmigrated work | In progress (4 known repos existence verified 2026-12-01; PR and branch detail pending) |
+| 04 | Related repos, PRs, branches, tags, local unmigrated work | In progress (atelier PR #1 verified open at a8e3c08, unchanged; hama-skills-md fixed history is not on main and its branch name is unidentified; see manifest/collation-details-20261201.md) |
 | 05 | Drive sources, Docs, Sheets, attachments, ZIP retrieval | Difference found (metadata retrieved for all 11 known IDs; HQ, 51-100 and commercial masters are newer than the GitHub snapshot; content retrieved 2026-12-01 and collated at version level; per-business line-level diff pending; see manifest/content-collation-20261201.md) |
 | 06 | 44 GOAL / 89 WBS all IDs vs current progress | Not retrieved |
 | 07 | 101 businesses, surrounding businesses, shared assets: gaps and duplicates | Not retrieved |
@@ -23,7 +23,7 @@ No item is PASS without source evidence. Not retrieved is never PASS.
 | 16 | Existing recurring jobs: real IDs, cycle, latest result, stop/rollback | Not retrieved |
 | 17 | Model, effort, speed, and no-extra-cost conditions | Not retrieved |
 | 18 | Per division: source retrieval, isolated run, repo save, re-retrieval | Not retrieved |
-| 19 | Independent reviewer rebuttal (gaps, false passes, reproducibility, duplicates, permissions) | Not retrieved |
+| 19 | Independent reviewer rebuttal (gaps, false passes, reproducibility, duplicates, permissions) | PASS with fixes applied (2026-12-01; no critical findings, 4 wording fixes applied; see acceptance/tsukkomi-review-20261201.md) |
 | 20 | Codex connection readiness, lane switching, 7-day stability, old chat preservation | Not retrieved |
 
 Historical note: the 2026-11-29 development target and 2026-11-30 acceptance
