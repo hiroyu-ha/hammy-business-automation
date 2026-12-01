@@ -1,0 +1,41 @@
+# 完全引継ぎ: 商業実行
+
+## 情報源
+- GitHub: divisions/commercial-execution.md (cfb513bcfc20b095d5dfad2fa60fd549620900da), manifest/collation-details-20261201.md (c58a2e8b40d3bdaeb5314897d774084772dc9e83); base/source commit d056517533b0d6d04561c6f731d6b8bea7be0214.
+- Drive master: 20261128_1705_COMMERCIAL_MASTER_INDEX_v35, v195, modified 2026-12-01 12:00 UTC; status: 全文取得・version-level collation。本文85 headed blocks、外部sheet追跡、本文自体に部門aggregateなし。
+- Common Drive references (as applicable):
+| HQ master | 20261128_1645_HQ_MASTER_DELTA_v42 | Drive id `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc` | v584; modified 2026-12-01 12:43 UTC | 本文取得、累積delta末尾22時枠まで |
+| Storage folder | AI事業Claude_1~15 | Drive id `1eeNU2cijLwcTHSSQ8U7BF3WQjJQL3Va6` | folder modified 2026-11-24 15:35 UTC | metadata only; children unenumerated |
+| Common instructions folder | 00_全事業共通指令ポスト | Drive id `1Lcn27jGgE0fqpHX6Cy1Q_177Q1CXgwtO` | folder modified 2026-11-24 16:56 UTC | metadata only; children unenumerated |
+| FLEET_STATUS.md | Drive id `1CkcMxBwjsEdW7wGOf1azxWa3BE0z_NyJ` | v1260; modified 2026-11-30 14:59 UTC | content read/collated 2026-12-01 |
+| STATUS_ALL.md | Drive id `1ktUmadk_QlqbUWETDDmdSGHSTDcJ06VI` | v877; modified 2026-11-30 08:57 UTC | content read/collated 2026-12-01 |
+| Recovery runbook | 20261129_RECOVERY_RUNBOOK.md | Drive id `1hVrb9l_owqILMDd6_crFWZQKOcJ6Nvku` | v9; modified 2026-11-29 12:21 UTC | metadata only |
+| Generation change rules | 00_チャット世代交代規約_v1.md | Drive id `1aaY0v1X9buPKxkNjOhDHairJC3QcaJ-0` | v2; modified 2026-11-25 12:33 UTC | metadata only; 7842-byte size match to snapshot, hash not compared |
+
+## 確認できたこと
+STOPを維持、重複応募/返信/納品禁止。案件の正規状態は取引IDに沿った媒体原票で確認。external spreadsheet本文は公開repoへコピーしない。current owner/claimはnot retrieved。
+
+## 未完了項目と閉じる原票
+案件単位の状態照合は既存担当の正規環境で継続（本buildでは行わない）。sheetの名称・所在・最新照合日のstatus-only返却。
+商業master内linked spreadsheet参照と商業ownerの実照合日。案件行・内容なしの記入済み依頼を同梱。
+
+## 再開手順（チャット履歴なし）
+1. START_HERE.mdとledger/decisions.mdから公開境界・上位目的・固定判定を確認する。
+2. 上記GitHub部門ページとmanifest/drive-sources.mdを読む。Driveは識別子からmaster本文・version・更新日時を直接確認し、末尾と新規deltaを優先する。
+3. 既存の担当/claim/STOP/HOLD、対象scope、正規入力/出力先を現行原票で確認する。確認できない間は書込み/送信をしない。
+4. 未完了項目表の最初のclose-sourceを読み取りで取得し、結果・run ID・取得日時・hash・不一致を記録する。資料作成やQAを商業完了に数えない。
+5. 公開可能な状態要約と参照だけを `codex/returns/` に返し、department pageの更新提案とNEXT_ACTIONSの完了条件を記録する。顧客値/個人情報/原本/credentialsをコピーしない。
+6. 次担当はこの文書、現行部門master、未完了表から再開する。Codex接続/移行/切替済とは記載しない。
+
+## STOP / HOLD一覧
+- Commercial masterのpermanent / per-case STOPを維持。重複応募・返信・納品をしない。
+- 本build作業で顧客/媒体への送信、応募、投稿、納品をしない。
+
+## 原票目録 (source manifest snapshot)
+| Name | Location | Version | Modified | Retrieval status |
+|---|---|---|---|---|
+| Commercial master | Drive `1QwTCbSz_D0F5a0HfUohAc9-_t5einhc-DlfeYHhusC4` | v195, title v35 | 2026-12-01 12:00 UTC | content retrieved |
+| External tracking spreadsheet | referenced by commercial master; exact name/location not exposed in retrieved record | unknown | latest collation date unknown | not retrieved; do not copy body |
+
+## 未取得事項
+この文書に「未取得」とした内容を完了扱いにしない。閉じる情報源は各未完了項目に記載した。
