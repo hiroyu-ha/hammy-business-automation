@@ -5,8 +5,8 @@ public repository; case-level detail stays in the private source systems.
 
 - Done: Drive master metadata retrieved:
   20261128_1705_COMMERCIAL_MASTER_INDEX_v35, version 195, modified
-  2026-12-01 (newer than the GitHub snapshot). Content collation:
-  not retrieved.
+  2026-12-01 (newer than the GitHub snapshot). Content retrieved 2026-12-01; version-level collation done
+  (see manifest/content-collation-20261201.md).
 - Historical (2026-11-30 checkpoint, not a current pass): local ACK with
   no actual work reported; the regular owner was to collate media state,
   replies, deadlines, orders, deliveries, and payments from source
