@@ -6,7 +6,7 @@ Status as of 2026-12-01, with evidence. Historical items are labelled.
   64/64 blob SHA match, fixed tree adds the 2 migration files only.
 - Done: Drive HQ master metadata retrieved. Name
   20261128_1645_HQ_MASTER_DELTA_v42, version 584, modified 2026-12-01,
-  i.e. newer than the GitHub snapshot. Content collation: not retrieved.
+  i.e. newer than the GitHub snapshot. Content retrieved 2026-12-01; version-level collation done (see manifest/content-collation-20261201.md). Per-business line-level diff pending.
 - Historical (2026-11-30 checkpoint, not a current pass): 7 recurring jobs
   reported active; queue exception type/function/line and current gate
   judgement were still to be returned by the local owner.

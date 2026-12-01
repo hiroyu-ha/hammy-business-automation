@@ -4,7 +4,7 @@ Status as of 2026-12-01, with evidence.
 
 - Done: Drive master metadata retrieved:
   20261130_0216_COMMON_MASTER_INDEX_v79_openrange.md, modified 2026-11-29.
-  Content collation: not retrieved.
+  Content retrieved 2026-12-01; version-level collation done (see manifest/content-collation-20261201.md). Per-business line-level diff pending.
 - In the verified GitHub snapshot: references/16-50_index_v17.md and the
   101-row business flow CSV are present with ledger-matching blob SHAs.
 - Historical (2026-11-30 checkpoint, not a current pass): business 20

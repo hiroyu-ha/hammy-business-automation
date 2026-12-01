@@ -3,7 +3,7 @@
 Status as of 2026-12-01, with evidence.
 
 - Done: Drive master metadata retrieved: CORE_MASTER_INDEX_v34,
-  version 237, modified 2026-11-30. Content collation: not retrieved.
+  version 237, modified 2026-11-30. Content retrieved 2026-12-01; version-level collation done (see manifest/content-collation-20261201.md). Per-business line-level diff pending.
   Recovery runbook (20261129_RECOVERY_RUNBOOK.md) and the generation
   change rules file metadata also retrieved; the rules file size matches
   the GitHub snapshot file of the same name (size match only).
