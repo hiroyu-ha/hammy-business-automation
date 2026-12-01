@@ -44,3 +44,9 @@ The fetched branch was checked out and read at `0908bedde036df05e8995e4bc038b140
 ## Return routing
 
 Open items remain with their named source owners: per-division round-trip evidence, current job run and delivery receipts, and B73 current spec/owner/claim/source evidence. Update this return and the division status only when source evidence is retrieved. No HOLD decision is made here.
+
+## ACK — kickoff read (2026-12-02 JST)
+
+ACK: I read the complete file `codex/sessions/kickoff-businesses-51-100.md`, from its first heading through the final `Canonical source reference` paragraph, at the `feat/initial-handover-index` tip `e9d285465edd0edfcb094a947046b0ca3486d224`. This ACK establishes only that the kickoff file was read. The eight files listed under “Read evidence” above were read in full at the earlier handover-branch commit stated there; this update does not claim that their contents were refreshed at the new tip. The kickoff itself says the BOOTSTRAP_V2 source is private and that its text has not been read in this task; that source remains unread here.
+
+STOP and Commercial HOLD50 remain unchanged. Current B73 spec/owner/claim/source evidence, current job run and delivery receipts, and per-division isolated round-trip evidence remain outstanding. No customer contact, sale, production deployment, or job change/creation was made. No HOLD decision is made by this ACK.
