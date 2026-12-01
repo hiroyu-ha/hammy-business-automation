@@ -36,4 +36,11 @@ The kickoff content was supplied in the initiating chat message. It specifies th
 
 ## ACK scope
 
-ACK: I read the complete contents of the eight available documents in the requested reading order listed above, plus the supplemental session record. I did not read `codex/sessions/kickoff-core.md` because that path is absent from the fetched branch. This ACK attests only to those read scopes; it does not certify operation, deployment, migration, or completion.
+ACK (updated after retrieval of the latest kickoff): I read the complete contents of the eight available documents in the requested reading order listed above, the supplemental session record `codex/sessions/created-20261202.md`, and the complete `codex/sessions/kickoff-core.md` at `feat/initial-handover-index` commit `e9d285465edd0edfcb094a947046b0ca3486d224`. The kickoff was fetched by SHA after `git fetch origin` left the tracking ref at the prior tip. Its `BOOTSTRAP_V2.md` reference points to a private repository; the original's text was not available in this task and was not read. This ACK attests only to these read scopes; it does not certify operation, deployment, migration, or completion.
+
+## Follow-up read evidence — 2026-12-02
+
+- `git fetch origin` completed, but this clone's fetch updated `FETCH_HEAD` for `codex/core-return` and left `origin/feat/initial-handover-index` at `0908bedde036df05e8995e4bc038b1403de14b51`.
+- `git fetch origin e9d285465edd0edfcb094a947046b0ca3486d224` succeeded. `git cat-file -e e9d285465edd0edfcb094a947046b0ca3486d224:codex/sessions/kickoff-core.md` succeeded, and the full file was displayed and read.
+- The fetched kickoff confirms STOP, no machine changes or forced starts/restarts, no existing-job changes, CMD1020 BLOCKED, Windows originals retrieved or explicitly marked Not retrieved, and job-state checking read-only. These restrictions remain in force.
+- Remaining: recover or explicitly record as Not retrieved each of the 11 Windows operator-pack records; obtain read-only current job-state evidence from the job system; and consult the private BOOTSTRAP_V2 original only through authorized private access if a decision depends on its exact contents. No external messages or machine/job changes were made.
