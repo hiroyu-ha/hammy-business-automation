@@ -48,3 +48,7 @@
 - Branch: `codex/hq-return`
 - Base: `feat/initial-handover-index@0908bedde036df05e8995e4bc038b1403de14b51`
 - File-add commit SHA: `0be50463d305f3487c795ca5ba17e55794eccb9b`.
+
+## ACK
+
+ACK — I read the complete source-branch documents listed above, the complete HQ kickoff copy at `codex/build-out@d859e0271218533648b259058029480dc3105a3b`, the complete private `BOOTSTRAP_V2.md` at the cited commit/blob, and the five latest department return files at their cited branch commits. Drive master reading was limited to the metadata and tail ranges stated above; all seven automation records were peeked read-only at 2026-12-02 01:14 JST. The requested kickoff path is absent from the source branch. This ACK certifies only those read scopes; it does not certify current native task-screen state, delivery, deployment, migration, lane switching, stability, or completion.

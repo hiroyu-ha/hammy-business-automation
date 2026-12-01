@@ -38,7 +38,8 @@ record and full reconciliation. The `feat/initial-handover-index` tip
 - Existing GitHub file round trips are limited to file/index rereads; they
   do not establish native environment recovery or migration.
 - The task-creation record lists six UI-created tasks, with the HQ task
-  running at last observation. Current task ACK, lane switching, seven-day
+  running at last observation. This HQ reply gives a bounded reading ACK;
+  native task-screen state remains unverified. Lane switching, seven-day
   stability, old-chat archive, and successor-HQ acceptance remain
   unverified.
 - Five department return branches are now present: `codex/businesses-1-15-return`,
