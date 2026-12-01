@@ -49,3 +49,24 @@ GitHub: codex/build-out の照合開始時HEAD `e14463749d9b95dd5f0bf8cd14f2a14d
 原因（Claude本部の同観測に基づく）: 6本とも実行環境のcheckoutは `main`（READMEのみ）で、引継ぎ資料を含む `feat/initial-handover-index` を取得していなかった。Claude本部は6本すべてへfetch後に読み直すよう直接指示を送信済み。読み直し結果はまだ未取得で、読了・引継ぎ受入を推定しない。
 
 状態の区別: 上記は各タスクに最終メッセージがあり、稼働中ではないという実画面観測である。一方、GitHub `codex/returns/` には6部門の返却ファイルが引き続きなく、タスクによるリポジトリ書込みもない。返却ファイル未着は応答なしを意味しない。
+
+
+## 2026-12-02 JST 部門返却ブランチ実物照合
+出典: GitHub remote refs fetch + 対象commitのtree/file内容確認。照合開始branch `codex/build-out@d859e0271218533648b259058029480dc3105a3b`。引継ぎ元 `feat/initial-handover-index@0908bedde036df05e8995e4bc038b1403de14b51`。
+指定5ブランチの先端は伝達されたSHAと一致した。HQは依頼時SHA `6e720290d0728de570ebbc1d6b4cc703aa8239d3` が現先端ではなく、現在先端 `441805599a1d10d04bc1595472c4cf900b18088d` の親コミットだった。訂正伝達とGitHub実測の両方に従い、HQは441805…のtree/fileを照合した。
+
+| 部門 | remote branch先端 | 返却パス（blob） | ACK/読了記録の範囲 |
+|---|---|---|---|
+| 事業1–15 | `codex/businesses-1-15-return@c0d64029671b40195e0c19e0a1c6e2044add5b60` | `codex/returns/businesses-1-15.md` (`f94633932a727129712ad40bbefa12ca184e496e`) | 返却末尾にACK。チャット提示kickoff本文と列挙した7原票・補足2資料のみ。指定kickoffファイルは未取得。 |
+| 事業16–50 | `codex/businesses-16-50-return@b38cf0b776e35180e886605665512f99a57897e1` | `codex/returns/businesses-16-50.md` (`5cec6be68a9ac34abc204247dda5ff41037975db`) | 明示ACK。指定資料8点と列挙したDrive資料の範囲。kickoffファイルはsource branchに無く未読。 |
+| 事業51–100 | `codex/businesses-51-100-return@43f6599a34c1bf0e26099f4230d008446653bb33` | `codex/returns/businesses-51-100.md` (`9f7133c55c00c54eb4920fc29a81383f326d8101`) | 返却本文に読了範囲と所見はあるが、独立したACK見出しはない。kickoffファイルは未読。以前の実画面ACKは約2秒で、単独では読了証拠にしない。 |
+| 商業実行 | `codex/commercial-return@e9d72f8068ce82eb0bca1356cfd60fe8cc8cfe19` | `codex/returns/commercial-execution.md` (`a14b17a28a72bd81c9be1a0929a783a86f2a0f0e`) | 読んだ資料一覧・内容の本人称記録あり。最新媒体状態・セル内容は未照合。kickoffファイルは未読。 |
+| CORE | `codex/core-return@19677d32a4bc831d390970134dff6c936b87aa55` | `codex/returns/core.md` (`7b02ba744e10ba82736055f5fd982ce1c893086c`) | 明示ACKは読んだ資料の範囲に限定。kickoffファイルはsource branchに無く未読。セッション作成証跡はない。 |
+| 経営HQ | `codex/hq-return@441805599a1d10d04bc1595472c4cf900b18088d` | `codex/returns/hq.md` (`47c7f21261402b12c89418f681365233bda148b1`) | 明示ACKは記載範囲に限定。source branchのHQ kickoffは無く、build-out `d859e0271218533648b259058029480dc3105a3b` にあるコピーを読んだと明記。 |
+
+branch差分: `codex/businesses-51-100-return` は返却文書に加えて `divisions/businesses-51-100.md` に限定読了/未取得記録を追記。`codex/hq-return@441805…` は返却文書に加えて `divisions/hq.md` に範囲限定ACKと未検証状態を記録。残り4 branchは返却文書のみの追加/参照更新。これらdivision-page変更をfeat source branchへは適用していない。
+
+個別ACKの意味は返却本文の記述範囲に限る。画面観測（01:05–01:07 JST）と後続の返却commitを混同しない。各タスクの外部操作・現場状態をACKから推定しない。
+
+### kickoffファイルの置き場所
+Git実測で、上記feat commitには6つすべての `codex/sessions/kickoff-*.md` が存在しない。一方、`codex/build-out@d859e0271218533648b259058029480dc3105a3b` には6ファイルが存在する。今後はkickoff正本を、タスクが取得するよう指定されたブランチ（本件なら `feat/initial-handover-index`）の `codex/sessions/kickoff-<division>.md` にセッション作成前にcommitし、そのcommit SHAをタスクへ明示する。build-out内コピーは記録/参照用であり、取得先ブランチに無いファイルの代替として扱わない。現在のfeat branchへの追加は今回実施していない。

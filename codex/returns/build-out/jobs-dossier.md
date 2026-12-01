@@ -3,7 +3,7 @@
 ## 情報源
 - GitHub source: hiroyu-ha/hammy-business-automation, source branch feat/initial-handover-index @ d056517533b0d6d04561c6f731d6b8bea7be0214.
 - Historical Drive references: 20261130_0216_COMMON_MASTER_INDEX_v79_openrange.md, Drive v2/title v79, modified 2026-11-29 17:44 UTC; 20261128_1645_HQ_MASTER_DELTA_v42_E承認入力結合と取引受入, Drive v584, modified 2026-12-01 12:43 UTC.
-- Current state: read-only exact-ID automation peeks at 2026-12-02 00:51 JST; previous 00:25 JST values are retained as the earlier observation.
+- Current state: read-only exact-ID automation peeks at 2026-12-02 01:31 JST; the 00:25 and 00:51 JST snapshots remain historical observations.
 
 Confirmed: each of the seven exact IDs returned one automation record. Six report enabled=true; the November intensive reports enabled=false and no next run. Latest run status/result metadata is recorded below. delivery_status is unknown for every job. No job was created, re-enabled, renamed, or modified.
 
@@ -40,3 +40,19 @@ For each ID, the management detail screen must show full ID, title, enabled/paus
 | `6b05900f418481918dd2d08bec65ef5a` | enabled | `5a3a046f-1004-8327-ae6d-cc20b4ea9106` completed (12/02 00:44:31) | あり、1件; result payloadあり |
 
 12/02 00:51 JSTまでの当日発火は上記2件。delivery statusは全件unknown。2件のpayload文字列に重複を明示する語は見つからなかったが、独立した重複照合はしておらず、重複有無は未確認。既存管理画面の監査履歴や配信receiptは依然として取得できていない。
+
+
+## 2026-12-02 01:31 JST direct re-peek
+Seven exact-ID peeks at 01:31:42 JST (16:31:42 UTC); no settings changed. Six report enabled, the November intensive is disabled. Latest reported run status is `completed` for all seven; `delivery_status=unknown` for all seven.
+
+| ID | State / next run JST | Latest run at this peek | Fired on 12/02 by 01:31 JST |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | enabled / 09:00 | `1040bb22-4f58-832b-8b4c-e058d787b9f3`, scheduled 12/01 21:00, completed 21:09:15 | No |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | enabled / 02:09:49 | `5dc7b355-1f40-8323-a76e-bf3bfdb3dce7`, scheduled 12/02 01:09:49, started 01:11:19, completed 01:14:08 | Yes: two runs; 00:09:49 ID `13243617-8458-832c-94ba-a1f173a6d238` and 01:09:49 ID above |
+| `6b0637c0d84c81918b39426079e2bdbe` | disabled / none | `5159a553-8018-8332-a65a-06faa58a1a75`, completed 11/30 23:07:57 | No |
+| `6b0613a89ce081918c5eafe9357893c6` | enabled / 09:30 | `04413e17-5aa0-8320-9259-033a217a829f`, completed 12/01 21:34:04 | No |
+| `Automation_ef584e3760788191bc70294b263500b4` | enabled / 08:00 | `252095ca-a4cc-8333-b550-109916f91f17`, completed 12/01 08:00:07 | No |
+| `6b05ba93e590819189c44d2e0b766710` | enabled / 09:00 | `9a13d7c2-17d8-8325-9b5f-5f2a9d400e34`, completed 12/01 21:00:43 | No |
+| `6b05900f418481918dd2d08bec65ef5a` | enabled / 01:45 | `5a3a046f-1004-8327-ae6d-cc20b4ea9106`, completed 12/02 00:44:31 | Yes: one run |
+
+All latest result payloads remain private/not reproduced here; the tool's delivery state is unknown. No recipient receipts or independent duplicate reconciliation were available. This is a point-in-time read, not a stability finding.

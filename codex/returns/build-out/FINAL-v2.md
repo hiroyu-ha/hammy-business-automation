@@ -6,7 +6,7 @@
 - 引継ぎブランチ: `feat/initial-handover-index` @ `0908bedde036df05e8995e4bc038b1403de14b51`
 - タスク作成記録: `feat/initial-handover-index` の `codex/sessions/created-20261202.md`、コミット `8624e1d394d2a0ae8eceb2dacd6cad2a30a2b00e`（blob `55af24aad4560e2b1f9c2201f3a9b23aa216d09c`）。
 - 返却集約初回記録: 2026-12-02 00:51 JST。Claude本部画面観測を追記: 2026-12-02 01:05–01:07 JST。
-- 今回追記の開始コミット: `codex/build-out` @ `2ac051769019af1029eea4d3e65bd551033b9fb0`。Claude本部画面観測はこのタスクへの伝達内容であり、GitHubに別個の原票commitは提示されていません。
+- 今回追記の開始コミット: `codex/build-out` @ `d859e0271218533648b259058029480dc3105a3b`。Claude本部画面観測はこのタスクへの伝達内容であり、GitHubに別個の原票commitは提示されていません。
 
 ## 確認範囲と方法
 
@@ -14,27 +14,38 @@
 
 Codex側では部門タスク6本の会話本文を取得できません。経営HQタスクURLを開く試行はHTTP 403 `Domain forbidden` でした。以後の状態確認はClaude本部が実画面で行い必要事項を伝達する方針です。2026-12-02 01:05–01:07 JSTのClaude本部実画面観測が本タスクへ伝達されたため、以下に返却ファイル到着状況と画面で見た応答状態を分けて記録します。この記録はCodex自身による画面確認ではありません。
 
-## 6部門の返却状況
+## 6部門の返却状況（GitHubで返却ファイルと内容を照合）
 
-| 部門 | タスクID | リポジトリ返却 | Claude本部の実画面観測（2026-12-02 01:05–01:07 JST） |
-|---|---|---|---|
-| 経営HQ | `6b0ee359-e894-83ee-b562-3aa60a1bf02b` | **未着**。返却branch/ファイルなし、+0 -0。 | 最終メッセージあり・稼働中なし。限定付きACK。README以外の引継ぎ資料を確認できなかった。 |
-| 事業1–15 | `6b0ee386-3e1c-83e8-af2e-29b59dfd601e` | **未着**。返却branch/ファイルなし、+0 -0。 | 最終メッセージあり・稼働中なし。ACKなし（明示的拒否）。環境起動中・接続オフラインのため指定順に確認できなかった。 |
-| 事業16–50 | `6b0ee397-a3e4-83ee-9e6b-d92503c45023` | **未着**。返却branch/ファイルなし、+0 -0。 | 最終メッセージあり・稼働中なし。限定付きACK。指定順の資料が環境内になく未確認。 |
-| 事業51–100 | `6b0ee3a6-d61c-83e8-8d7c-4050e81c7027` | **未着**。返却branch/ファイルなし、+0 -0。 | 最終メッセージあり・稼働中なし。「ACK — 読み終えました。」ただし約2秒のため資料読了とは認定しない。 |
-| 商業実行 | `6b0ee3c1-ee64-83ec-b6ff-f004a7964019` | **未着**。返却branch/ファイルなし、+0 -0。 | 最終メッセージあり・稼働中なし。限定付きACK。指定資料がなくREADME.mdのみ確認できた。 |
-| CORE | `6b0ee3d3-1e04-83ee-b427-d61575e21020` | **未着**。返却branch/ファイルなし、+0 -0。 | 最終メッセージあり・稼働中なし。キックオフ本文の読了についてACK。セッション作成証跡は含まない。 |
+各指定branchをfetchし、先端commitのtree、返却ファイル、本文を読みました。引継ぎ元は `feat/initial-handover-index@0908bedde036df05e8995e4bc038b1403de14b51`。事業1–15、16–50、51–100、商業実行、COREの各remote tipは指定SHAと一致。HQは依頼時指定の `6e720290d0728de570ebbc1d6b4cc703aa8239d3` が親commitで、訂正後の現先端 `441805599a1d10d04bc1595472c4cf900b18088d` を使用しました。各返却ファイルは存在します。51–100のreturn branchは `divisions/businesses-51-100.md` も更新し、HQ return branchは `divisions/hq.md` も更新しています。これらのdivision-page差分は当該return branch上にあり、このbranchへは統合していません。以下の要約は公開可能な範囲に限り、返却文の自己申告を独立に実証したものとはしません。
 
-### ACKとcheckout原因の扱い
+| 部門 | 返却ファイル（branch @ commit） | 本文で確認できたこと／限界 |
+|---|---|---|
+| 経営HQ | [hq.md](https://github.com/hiroyu-ha/hammy-business-automation/blob/441805599a1d10d04bc1595472c4cf900b18088d/codex/returns/hq.md) — `codex/hq-return@441805599a1d10d04bc1595472c4cf900b18088d`; blob `47c7f21261402b12c89418f681365233bda148b1` | source branchの資料群とNEXT_ACTIONSを読んだ範囲を記載。HQ kickoffはsource branchにないためbuild-out@`d859e0271218533648b259058029480dc3105a3b` のコピーを読んだと明記。Windows原票、最新の個別claims、配信receipt、後継HQ受入等は未取得。 |
+| 事業1–15 | [businesses-1-15.md](https://github.com/hiroyu-ha/hammy-business-automation/blob/c0d64029671b40195e0c19e0a1c6e2044add5b60/codex/returns/businesses-1-15.md) — `codex/businesses-1-15-return@c0d64029671b40195e0c19e0a1c6e2044add5b60`; blob `f94633932a727129712ad40bbefa12ca184e496e` | 指定順の一部資料と補足資料を読んだと記録し、範囲限定ACKあり。kickoffファイルはsource branchに無い。queue原因原票、現claim、B04/B06正規接続等は未取得。 |
+| 事業16–50 | [businesses-16-50.md](https://github.com/hiroyu-ha/hammy-business-automation/blob/b38cf0b776e35180e886605665512f99a57897e1/codex/returns/businesses-16-50.md) — `codex/businesses-16-50-return@b38cf0b776e35180e886605665512f99a57897e1`; blob `5cec6be68a9ac34abc204247dda5ff41037975db` | 主要source filesと指定Drive資料を読んだ範囲を列挙し、範囲限定ACKあり。B20の本番追記方式/owner/claim、35/44の正規I/O/claim、41/45の現状は原票未取得。kickoffファイルなし。 |
+| 事業51–100 | [businesses-51-100.md](https://github.com/hiroyu-ha/hammy-business-automation/blob/43f6599a34c1bf0e26099f4230d008446653bb33/codex/returns/businesses-51-100.md) — `codex/businesses-51-100-return@43f6599a34c1bf0e26099f4230d008446653bb33`; blob `9f7133c55c00c54eb4920fc29a81383f326d8101` | 読んだsource範囲と未照合項目を列挙。B73の現行spec/owner/claim、現行job receipt、環境round-tripは未取得。kickoffファイルなし。返却本文に独立ACK節なし。 |
+| 商業実行 | [commercial-execution.md](https://github.com/hiroyu-ha/hammy-business-automation/blob/e9d72f8068ce82eb0bca1356cfd60fe8cc8cfe19/codex/returns/commercial-execution.md) — `codex/commercial-return@e9d72f8068ce82eb0bca1356cfd60fe8cc8cfe19`; blob `a14b17a28a72bd81c9be1a0929a783a86f2a0f0e` | source資料と商業masterを読んだと記録。外部追跡表はメタデータのみ、セル値・媒体の現行状態・最新owner照合日は未取得。kickoffファイルなし。 |
+| CORE | [core.md](https://github.com/hiroyu-ha/hammy-business-automation/blob/19677d32a4bc831d390970134dff6c936b87aa55/codex/returns/core.md) — `codex/core-return@19677d32a4bc831d390970134dff6c936b87aa55`; blob `7b02ba744e10ba82736055f5fd982ce1c893086c` | source資料を読んだ範囲のACKあり。Windows実機11原票と最新job状態は返却作成時点で未取得、CMD1020 BLOCKEDを維持。kickoffファイルなし。 |
 
-- ACK観測は、Claude本部の実画面観測（2026-12-02 01:05–01:07 JST）として登録簿へ転記しました。これは今回の依頼で伝達された出典で、Codexの直接取得ではありません。
-- HQ、16–50、商業実行は資料未確認を明記した限定付きACK。1–15はACKなし（明示的拒否）。51–100はACK文があるものの約2秒のため読了とは認定しません。COREはキックオフ本文の読了ACKのみです。
-- Claude本部の実画面観測では6環境とも `main`（READMEのみ）をcheckoutし、`feat/initial-handover-index` の引継ぎ資料を取得していなかったとのことです。Claude本部が6本すべてへfetch後の再読を指示済みですが、再読結果は未取得です。
-- GitHub `codex/returns/` に返却がないことと、タスクが応答していないことは別です。6本すべて最終メッセージがあり稼働中のものはない、という実画面観測を記録しつつ、リポジトリ返却未着を維持します。
+### kickoffファイルの所在
+
+`feat/initial-handover-index@0908bedde036df05e8995e4bc038b1403de14b51` のtreeに6本すべての `codex/sessions/kickoff-*.md` がないことを確認しました。6コピーは `codex/build-out@d859e0271218533648b259058029480dc3105a3b` にあります。今後のkickoff正本はタスクがfetchする指定ブランチ（本件のhandover source branch）の `codex/sessions/kickoff-<division>.md` に作成・commitし、作成時にそのSHAを明示します。build-outのコピーのみでsource branchにもあると扱いません。今回はfeat branchを変更していません。
+
+### ACKと読了範囲
+
+2026-12-02 01:05–01:07 JSTのClaude本部画面報告では、6本とも最終メッセージがあり稼働中なし、`codex/returns/` 書込みは+0 -0でした。当該報告は初期checkoutがmain（READMEのみ）だったとし、全6本にfetch後の再読指示が送られたとしています。その後の返却branchは上記のとおり存在します。HQ、1–15、16–50、COREの返却本文は各自の読了範囲/ACKを具体化しています。51–100は返却本文に詳細なread inventoryがある一方、独立ACK節はありません。商業実行の返却本文は読んだ資料と範囲を記録しています。返却ファイルの存在は実行・本番変更・現行claimの正しさの証明ではありません。
+
+## 部門横断の未取得事項
+
+- `operations/windows-operator-pack.md` のWindows実機11記録群と原票ハッシュ。
+- 1–15のqueue cause原票、B04/B06の購入者提供正規接続先・owner・claim。
+- 16–50のB20本番追記方式/owner/claim、B35/B44正規受付I/O/claim、B41/B45の現状・移管根拠。
+- 51–100のB73現行spec、owner、claim、権利とrun/HQ配送receipt。
+- 各部門の最新owner/claimのauthoritative originals。返却内の歴史記載は現行台帳の代わりにしない。
 
 ## 関連する当日実測
 
-既存7ジョブをID指定で読み取り専用peekした時刻は2026-12-02 00:51 JSTです。結果は [stability-ledger.md](../../../operations/stability-ledger.md) と [jobs-dossier.md](jobs-dossier.md) に記録しました。今日の観測時刻までに当日発火として確認できたのは、51–100 (`6b05b6cd1e708191a9afb52a252cdfbe`) のrun `13243617-8458-832c-94ba-a1f173a6d238` と、HQ/15 (`6b05900f418481918dd2d08bec65ef5a`) のrun `5a3a046f-1004-8327-ae6d-cc20b4ea9106` です。両runの状態はcompleted、payloadは存在します。配信receiptと独立した重複照合は未取得で、重複なしとは判定していません。ジョブ設定は変更していません。
+既存7ジョブをID指定で読み取り専用peekした時刻は2026-12-02 01:31 JSTです。結果は [stability-ledger.md](../../../operations/stability-ledger.md) と [jobs-dossier.md](jobs-dossier.md) に記録しました。12/02 01:31までに発火を確認したのは51–100 (`6b05b6cd1e708191a9afb52a252cdfbe`) のrun `13243617-8458-832c-94ba-a1f173a6d238`（00:09:49予定）と `5dc7b355-1f40-8323-a76e-bf3bfdb3dce7`（01:09:49予定）、およびHQ/15 (`6b05900f418481918dd2d08bec65ef5a`) のrun `5a3a046f-1004-8327-ae6d-cc20b4ea9106`（00:45予定）です。3件の状態は記録上completed、payload存在は確認しましたが本文は転記していません。receiptは全7件unknown、重複有無は独立照合できていません。設定変更なし。
 
 ## 未取得リスト
 
