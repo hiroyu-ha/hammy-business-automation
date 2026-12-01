@@ -47,4 +47,4 @@
 
 - Branch: `codex/hq-return`
 - Base: `feat/initial-handover-index@0908bedde036df05e8995e4bc038b1403de14b51`
-- File-add commit SHA: recorded in the following commit and branch history.
+- File-add commit SHA: `0be50463d305f3487c795ca5ba17e55794eccb9b`.
