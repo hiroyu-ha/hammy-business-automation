@@ -50,3 +50,9 @@ The file inventory of the fetched commit was also checked. The requested kickoff
 ## ACK
 
 ACK — I read the complete contents of the eight requested sequence documents (`START_HERE.md`, `ledger/decisions.md`, `manifest/sources.md`, `manifest/drive-sources.md`, `manifest/content-collation-20261201.md`, `divisions/businesses-16-50.md`, `NEXT_ACTIONS.md`, and `acceptance/checklist-20.md`) and the additional records listed above. I could not read `codex/sessions/kickoff-businesses-16-50.md` because that path is absent from the fetched branch commit. This ACK is limited to those read scopes.
+
+## Supplemental ACK — kickoff read
+
+After refreshing `origin/feat/initial-handover-index`, I read the complete contents of `codex/sessions/kickoff-businesses-16-50.md` from commit `e9d285465edd0edfcb094a947046b0ca3486d224`. The earlier statement above that the kickoff path was absent describes the prior fetched commit `0908bedde036df05e8995e4bc038b1403de14b51`; it is superseded for this read by this supplemental ACK. The kickoff's full text was read, including its reading order, inherited STOP and owner/claim guardrails, unfinished-item routing, public-repository constraints, source status, and canonical reference to private `BOOTSTRAP_V2.md`.
+
+This ACK does not claim that the private `BOOTSTRAP_V2.md` text was read, nor that any unfinished production/source-record work is complete. STOP and HOLD50 remain in force; no external sends or production writes were made.
