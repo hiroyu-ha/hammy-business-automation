@@ -2277,3 +2277,28 @@ v203は88/100を横断対象に挙げるが、現G owner/claim未取得のまま
 ### 巡回170後の構築先端追補
 
 push後の再`ls-remote`でbuild-outが`504a77580aabf9ea65e122aaf740dfeb3d636cc2`（親`750e7e3c239a374692da0e613a402d7284282a3c`、巡回169集約）へ進んでいたため、同先端のFINAL-v2差分を実読した。FINAL-v2の巡回169集約表はB51を`0d8ffd0e170c3fe0cc3b533da21406adadead1af`のまま・追加差分なしと記載し、HQ168 cutoff後着としている。今回pushした巡回170返却`45a4a72b0e18346b0c65cee48980ca73b1e928e5`は当該集約の対象外で、HQ検証・構築集約済みとは扱わない。build-outの追加は返却文書の集約であり、業務原票を新たに証明するものではない。STOP/HOLD50維持、判定変更/PASS格上げなし。
+
+## 巡回171 — HQ170未着確認・構築最新集約照合・自己点検
+
+開始時とfetch後の`git ls-remote`でrefを照合。開始時の自部門先端は`4acd8f64d9d7b117ac1f415b750ec14edf286067`、HQは`5e27df714133e719a2da313dd6eaaf604efcd5a0`、build-outは`504a77580aabf9ea65e122aaf740dfeb3d636cc2`。refはfetch後も一致し、作業中に新しいHQ/build-out先端は観測されなかった。
+
+HQ最新`5e27df7…`の`codex/returns/hq.md`（blob `7d436b5899ba9cb0007ebc6587a05edd35858d7f`）巡回169節を実読。そこにあるB51照合対象は`0d8ffd0e170c3fe0cc3b533da21406adadead1af` / `businesses-51-100.md` blob `b67fa71988c4f65b3ea2aa31b0a6bdca53c53cc9`で、B63/B86/B96/B97の全履歴・正式適用、B73の仕様/claim、50件item08の最新一次record/canonical locatorは未取得、custodian実名も未確定と記録されている。確認できるのは返却文書・Git参照の照合であり、業務原票の独立確認ではない。HQ文書に巡回170検証の節/結果は見当たらず、HQ170はこのfetch時点で未着として区別する。巡回170自部門返却`45a4a72…`および本巡回の更新はHQ検証済みと扱わない。
+
+構築最新`504a775…`（親`750e7e3…`、巡回169集約）のFINAL-v2、registry、checklist-proposal、jobs-dossier、stability-ledgerの巡回169追加部分を実読。各blobは順に`6ae7d654…`、`23f79fe1…`、`13f9de94…`、`e23ae915…`、`f5768798…`。FINAL-v2/registryのB51参照は`0d8ffd0…`で、巡回170返却`45a4a72…`と本巡回の追記は収載されていない。checklist-proposalは判定同期・PASS格上げなしを維持。jobs-dossier/stability-ledgerは既存7 jobのread-only latest表示、delivery/recipient receipt unknown、全履歴・settings audit・受領側重複照合未取得、7日安定未認定を記録している。本作業ではjobの照会・変更・実行を行っていない。
+
+### 未取得原票の再照合
+
+今回読んだHQ/構築文書に、以下の未取得証跡を埋める業務原典またはcustodian実名は追加されていない。既知のlocator/取得ロールを維持し、推測で補わない。
+
+| 対象 | 閉じるために必要な未取得物と持ち主・取得経路 |
+|---|---|
+| B63 | Portfolio overlay custodianからv54/v69/v78の全revision/hashと正式採否・適用event。HQ owner-ledger custodianからcurrent owner、doc_convert maintainer、QA責任者、正規claim locatorを特定し、権限付きDrive/Git・業務/QA auditからread-only取得。未取得。 |
+| B86 | Overlay custodianからv40→v41→v43全revision/hashと適用event。HQ owner-ledger custodianからcurrent owner/claim、semantic QA/独立受入責任者、canonical ledgerを特定し、正規Drive/QA ledgerからread-only取得。未取得。 |
+| B96 | Matrix/overlay custodianからindex/audit/queue対応、全revision/hash、18追補の正式採否・適用event。HQ owner-ledger custodianからowner/claim/受入責任者を特定し、正規実行/acceptance systemからread-only取得。未取得。 |
+| B97 | Overlay/owner-ledger custodianから全revision/hash、decision/apply event、current owner/claim、private acceptance custodian/canonical locatorを特定し、権限付きprivate Drive/Gitからread-only取得。未取得。 |
+| B73 | HQ owner-ledger custodianに現行spec/API束と推移的`$ref`解決版/hash、adapter repo/ref/commit/dependencies、deployment hash/status、claim、I/O契約、approver/QA/受入責任ロールとcanonical locatorを特定してもらい、権限付きprivate Drive/Git・配備/QA ledgerからread-only取得。未取得。 |
+| item08全50件 | HQ/portfolio owner-ledger custodianから現owner roster、正規status system、各事業record custodian/locatorを取得。各owner/custodianの最新進捗・確認日・一次record ID/locator/version/hash・次actionを含む記録をread-only取得。50件とも一次record未取得。 |
+
+判定変更・PASS格上げなし。STOP/HOLD50維持、対外送信なし。
+
+**やりのこしたことは？** HQ巡回170の検証は未着。B63/B86/B96/B97の全履歴・正式適用判断・current owner/claim/QA原票、B73の現行仕様一式/ref/adapter/deploy/owner/claim/I/O/受入、全50件item08の最新一次record・custodian・正規locatorが未取得。今回巡回171の自部門返却はHQ170検証・構築集約とも未了。
