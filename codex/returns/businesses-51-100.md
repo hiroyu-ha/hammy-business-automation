@@ -811,7 +811,7 @@ STOPとCommercial HOLD50を維持します。対外送信・応募・投稿・�
 
 HQ巡回129の検証済み対象は **`32ebec163f727e69b933ff67178ce26bc987b5cb`**（返却blob `def158141856c550fe9ab3c1cfbedc17af2b9f65`）です。HQは、その時点の修正範囲として、51–100のjob請求がjob ID `6b05b6cd1e708191a9afb52a252cdfbe` の1件であること、v81 JSONとの版対応が46/50で残る4事業をB63/B86/B96/B97と未確定のまま扱うこと、receipt/audit・4件の版対応原票・50件の現況owner/status等が未取得であることを確認しています。HQは32ebecの対象修正について新たな不一致を報告していませんが、50件全体の再監査や未取得原票の確認とはしていません。
 
-**`d9c269177a90290908011b873a5d0bf76a6ca2b7` は上記HQ検証対象より後の返却先端で、巡回129の検証済み範囲には含まれません。** 32ebecからd9c269への差分は本追補（4件のv81 JSON割当版・locator、持ち主role/取得経路、および横断未取得の個別請求）65行の追加です。HQがその差分を検証済みとは記録しません。今回の追補も、HQによる独立検証を受けたものではありません。
+当時のHQ `@1aa7205` 確認時点ではd9c269は未検証でした。その後のHQ `@0ab2f60` 巡回129がd9c269を対象に含め、後段の「HQ巡回130反映」節のとおり請求・索引の範囲を限定検証しています。32ebecからd9c269への65行追加は4件のv81 JSON割当版/locator、持ち主role/取得経路、および横断未取得項目の個別請求です。HQの一致判定はこの文書・索引範囲に限られ、overlay/owner等の原票取得や業務状態の検証ではありません。d9c269より後の差分は別途扱います。
 
 ### B63・B86・B96・B97 — 持ち主と取得経路の更新
 
@@ -828,7 +828,7 @@ HQ巡回129の検証済み対象は **`32ebec163f727e69b933ff67178ce26bc987b5cb`
 
 ### やりのこしたこと
 
-**やりのこしたことは？** d9c269の追加内容はHQ巡回129の検証対象外です。B63/B86/B96/B97のoverlay原本・履歴・適用記録と現owner原票、job receipt/audit、item 08の50件最新一次原票、その他の横断未取得事項も未解消です。権限ある持ち主から原票を受領し、別途検証を受ける必要があります。依頼文面は送信していません。
+**当時時点のやりのこしたこと:** この節の記載を後続のHQ巡回130で更新した。d9c269の請求・索引範囲は検証済みとなった一方、原票と業務証跡は未取得であり、d9より後の差分も当時は未検証だった。依頼文面は送信していません。
 
 ## HQ巡回130反映・95e3bb3自己点検（2026-12-02 JST）
 
@@ -860,3 +860,37 @@ HQ巡回129の検証済み対象は **`32ebec163f727e69b933ff67178ce26bc987b5cb`
 ### やりのこしたこと
 
 **やりのこしたことは？** 95e3bb3の27行追加はHQ未検証です。d9c269の請求・索引記載はHQ巡回129で限定的に検証済みですが、B63/B86/B96/B97のoverlay原本・履歴・適用根拠・現owner原票は未取得で、各事業の確定は残っています。50事業の現況原典、job receipt/audit等の横断証跡も未取得です。依頼文面は送信していません。
+
+## HQ独立検証反映・自己点検 — 巡回131（2026-12-02 JST）
+
+### 最新HQ返却の読了と対象差分
+
+作業開始時の `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` で `codex/hq-return@55bb2d8c1a680496d8bf7b8c5be32a317facede2`、`codex/build-out@8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce`、当部門先端 `codex/businesses-51-100-return@923f2113ee3ce78599c24e2bbedb87c63a8050fb` を取得しました。HQ `codex/returns/hq.md` 全632行を読み、巡回130の51–100行と、巡回129が記録した当部門の先行検証範囲を照合しました。
+
+HQ巡回130は、当部門の **`d9c269...`→`95e3bb3...`** の差分を「要更新」と評価しました。32ebec時点の限定修正とd9c269時点の追加を、以下のように区別します。
+
+| 返却範囲 | 最新HQ検証の所見 | 検証の限界 |
+|---|---|---|
+| **`32ebec163f727e69b933ff67178ce26bc987b5cb`** | 巡回123/124および巡回129の参照で、job請求を51–100の単一job ID `6b05b6cd1e708191a9afb52a252cdfbe` に限定すること、B63/B86/B96/B97を未確定として残すこと等の限定修正を確認。 | 50事業全体の再監査、overlay原票/履歴、現行owner/claim、job receipt/auditの確認ではない。 |
+| **`d9c269177a90290908011b873a5d0bf76a6ca2b7`** | HQ巡回129表はd9c269の追加内容を**「一致（請求・索引の範囲）」**と評価。4件の版対応はv81索引参照に留めて原本/revision history/current versionを未取得とする記載、jobを1件に限定しreceipt/audit未取得とする記載を確認。 | 一致は請求文面・索引上の記述に限定。4件のoverlay/owner原票、50件status、receipt/auditは確認していない。 |
+| **`95e3bb9d106cc75e3b39d9f9ed9fdc81e819b7c3`** | 巡回130はd9→95e3の追加27行（blob `5100776024f7d26c787ed78dacd4e91ac94a935d`）を実読し、HQ@1aaがd9を未確認としていた当時の説明は履歴としては妥当だが、HQ@0ab巡回129が既にd9を検証したため、現在の説明を更新する必要があると判定。 | 巡回130はこの差分を無条件の一致とはしていない。後続の923f211追加も対象外。 |
+| **`923f2113ee3ce78599c24e2bbedb87c63a8050fb`** | 95e3から31行追加された巡回130反映・自己点検節。 | HQ@55bbの取得先端は95e3であり、923f211の31行追加は巡回130の比較対象に含まれず、**HQ未検証**。本節の記述は自己点検による更新で、独立検証済みとは扱わない。 |
+
+したがって「d9c269の追加全体がHQ未検証」という以前の記載は現在のHQ証跡と合わないため訂正しました。正確には、d9c269は請求・索引記述の範囲で巡回129が検証済み、95e3追加は巡回130が実読して要更新とし、923f211以降は巡回130の取得対象外です。原票の取得状況はどの段階でも変わらず未取得です。
+
+### B63・B86・B96・B97 原典請求の自己点検・更新
+
+巡回130は、d9c269に書かれた請求経路/未取得留保を巡回129の確認範囲と照合し、一致するとしています。以下は95e3・923f211に記載済みの請求先を、その限定検証結果に合わせて現行化したものです。割当版とDrive IDはv81 JSONの索引値で、最新version確定ではありません。
+
+| 事業 | 閉鎖に要る原典・識別 | 持ち主・取得経路 | 状態 |
+|---|---|---|---|
+| **B63** | v81 JSON行63のv54 overlay（Drive ID `1NyRp4oLd9PmtChT7rW7jkFmw3YDvrgvz`）本体、revision IDs/日時、overlay index行63の適用判断。関連v69/v78との関係。現行owner/claim台帳、doc_convert v2の正規repo/commit/hashと権利付き元資料locator。 | HQ/portfolio overlay-index custodianから行63・適用記録・revision履歴を取得。HQ/事業owner台帳custodianがB63現行ownerを特定し、B63 owner/doc_convert custodianからv54原本、現行実装・権利原票を承認済みread-only Drive/repo経路で受領。 | 原票・owner証明は未取得。役割から先の氏名/アカウントは未特定。 |
+| **B86** | JSON行86のv41 overlay（Drive ID `1ZCWVJz0curoiljWdMGtoMKtphGCNpDBs`）本体とrevision history、audit86_v40原本、v43 matrix/priorityのB86行、v41がv40のsemantic HOLDを継承しv43 P3とされる判断record。現owner/claim台帳。 | HQ/portfolio overlay-index custodianから版適用記録を取得。HQ/事業owner台帳custodianが現行B86 ownerとsemantic QA record custodianを特定し、Driveのv41/v40/v43各原本・revisionをID/行/版で読み取り照合。 | 原票・owner証明は未取得。氏名/アカウントは未特定。 |
+| **B96** | JSON行96のv43 matrix/overlay（Drive ID `1AZA3chp4Jh8uM_kWNHzKATDBK4zTjral`）B96行とrevision、audit96_v26、queue v34のB96行、版対応record、現行実環境受入とclaim/I/O原票。 | HQ/portfolio matrix custodianからv43行96/履歴を取得。HQ/事業owner台帳custodianが現行B96 owner・実環境受入記録custodianを特定し、v43/v26/v34をそれぞれの正規Drive locator・行ID・revisionでread-only照合。 | 原票・owner証明は未取得。氏名/アカウントは未特定。 |
+| **B97** | JSON行97の正式v50（Drive ID `10lR7UXIq1XCf1qgp9TFMFVWVWuLeAI0S`）overlay/直接実装原本とrevision、保存時commit/tag/hashとacceptance record、private correction candidateを採用/不採用とした判断record。 | HQ/portfolio overlay-index custodianとHQ/事業owner台帳custodianがB97の現行実装owner・受入責任者・candidate保管者を特定。承認済み非公開経路でv50・実装registry/hash・判断記録を照会し、candidate本文/secret/private pathは公開repoへ複写しない。 | 原票・owner証明は未取得。氏名/アカウントは未特定。 |
+
+4件とも、v81 JSONの割当とoverlay原本の現行適用を混同しません。持ち主roleと取得経路は請求先の特定方法を示すもので、owner本人や原票が確認済みという意味ではありません。依頼文面は未送信です。STOP/HOLD50維持、対外送信・job変更/新設/再送なし、判定変更なし。
+
+### やりのこしたこと
+
+**やりのこしたことは？** 923f211の巡回130反映・自己点検31行はHQ未検証です。B63/B86/B96/B97のoverlay原本・revision history・適用判断と現owner/claim原票は未取得のため確定できません。job receipt/audit、50件の最新一次status/確認日/次action等の横断原典も未取得です。原票到着と独立検証が残っています。依頼文面は送信していません。
