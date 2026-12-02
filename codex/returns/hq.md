@@ -604,3 +604,29 @@ fetchで `codex/build-out@8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce` を確認し
 STOP/HOLD50維持。対外送信・定期job変更/新規作成なし。チェックリスト判定変更なし。未取得原票、claim、owner、最新照合日、Windows原票、job receipt/audit、7日安定、重複照合、受入証跡は推測で補っていない。
 
 **やりのこしたことは？** 商業handoffのref/commit不一致の修正と再照合、5検証結果のbuild-out側集約（構築側の別件完了後）、指定SHAより後に進んだ4部門返却先端の検証、clarify返却02末尾項目4の作成側訂正が残る。未取得の原票群も引き続き取得待ち。
+
+## 独立検証 — 巡回130（2026-12-02 JST）
+
+### 取得・比較範囲
+
+開始時に `git fetch origin` を実行し、5指定commit、HQ `codex/hq-return@0ab2f60bce928dce8fc761b8473ce05ecc70de2d`、build-outのref `8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce` を取得した。各指定commitの対象差分を直前の巡回129対象SHAと比較し、追加・変更された返却ファイルを実読した。build-outは別件（SBN）実行中のためファイルを開かず、検証・変更していない。
+
+| 部門・比較 | 今回実読したファイル（先端blob） | 独立検証結果 |
+|---|---|---|
+| 事業1–15 `eb79a4f…` → `b9b25b5dcaf3f6ffcb4033d385a9341b13ee7977` | `codex/returns/businesses-1-15.md` (`518c019ca31eb1b7cc0cdb77d907113d3c32169a`) | **一致（文書差分）**。差分はbuild-out/clarify項目4の集約状態の訂正、およびHQ@1aa所見・H5参照を現在の受入 packと区別して反映したもの。clarify項目4は「現在のtip確認済み」と「返却02本文/未取得一覧の矛盾が残る」を分離し、項目5/6と業務原票は未取得としている。記載のHQ返却引用とH5 pack blobは実ファイルと一致。実受入・切替・archive receiptは引き続き未取得。既検証対象eb79の業務内容を再評価せず、今回の追加節だけを確認した。 |
+| 事業16–50 `c75a9b4…` → `703098b2f5628f4e22b62e11abe261c9c3662151` | `codex/returns/businesses-16-50.md` (`21c755f4dc8bb9906165baac6d82b26a40cd079e`) | **要更新（HQ参照先端が旧版）**。追加節が参照するHQ@1aaには「35fafeの留保追記を限定確認」「後続c75は未検証」とあるが、その後のHQ@0ab Patrol129では指定されたc75返却を今回の前回表に明記した限定範囲で確認済み。従って1aa時点の履歴説明は正しいものの、「HQ未検証」の現況記載は0abにより置換済み。未取得の35件原典・owner/claim・B20等の現行原票はHQ検証でも取得していない。今回の差分はHQ@0abによる限定確認と重なるため、未取得・判定留保の範囲は維持。 |
+| 事業51–100 `d9c2691…` → `95e3bb9d106cc75e3b39d9f9ed9fdc81e819b7c3` | `codex/returns/businesses-51-100.md` (`5100776024f7d26c787ed78dacd4e91ac94a935d`) | **要更新（HQ参照先端が旧版）**。追補はHQ@1aaが32ebecを対象とし、d9c269を対象外としていた当時の記録としては正しい。しかしHQ@0ab Patrol129はd9c269を明示対象にして追補を確認済み。このため「d9c269へのHQ独立検証はまだ受けていない」という現況記載は旧HQ cutに限られ、現行では置換が必要。B63/B86/B96/B97の索引対応は原本・revision history・適用記録の取得ではなく、job receipt/auditや50件statusも未取得のまま。今回の差分のうち請求経路・未取得留保の文面はHQ巡回129の確認範囲と重なる。 |
+| 商業 `b963073…` → `3abe0bdccfc9c27288bd94a06cfcf57f852b1e19` | `codex/returns/commercial-execution.md` (`78dbe6e29d43742faf0a86e5a6098d078533522f`); `codex/returns/commercial-owner-handoff.md` (`bd1866aa86757c3fd408e8d18274f2932691d6ab`) | **要再修正（既指摘は未解消）**。前段b963のhandoffにある参照依頼フォーム行（§「参照元と版」）は依然URLがbuild-out@8d59を指す一方、括弧のsource commitはe33df7、blobは274cbb1。3abeの差分は巡回127の時点・持ち主/経路整理を追記するだけで、このref/commit不一致を直していない。今回もbuild-outを対象外とするため同一blobを別refで照合したとは扱わない。従って巡回129の「要再修正」は解消していない。さらに3abeの「b963をHQ未検証」とする説明はHQ@1aa時点では正しいが、HQ@0ab Patrol129でb963の参照不一致と留保を実読したため、現況説明は更新が必要。正規tracker/owner/最新照合日は未取得のまま。 |
+| CORE `dc45c170…` → `ac94f231ad76406cb0ac57a00af5012f8c02120f` | `codex/returns/core.md` (`ab22b6c493c3046999ca4f124d795f620c26ec17`) | **限定確認済み（未取得ゲートを維持）**。差分は群1/7/10のgate条件、既存の空表、集約状態についてHQ@1aa時点の説明を追加。HQ@0ab Patrol129ではdc45と表様式を実読し、文書/表の条件整合のみ確認、原票11群は未取得、群1/7/10はPASSなしと記録した。従って原票の実証がない点は整合する一方、「今回のHQ巡回129による確認は未実施」という時点説明はHQ@0abにより旧化した。build-out集約内の言及は本巡回で開いていないため独立確認していない。 |
+
+### clarify-unknowns項目4との整合
+
+前回からの切り分け（HQ@0abの巡回129節）を維持する。clarify-unknowns返却02の末尾にある項目4「未取得」は誤って残った古い行で、branch/tipの現在事実は確認済み。一方、本文と未取得一覧の記録矛盾自体は作成側の修正まで未解消。今回の5部門差分に、clarify項目4を現在も未取得とする再主張はない。事業1–15はこの二点を分けて記録し、16–50/51–100/COREが参照する4f72babは歴史的固定snapshotと明記している。部門返却側の項目4記録に矛盾は見つからない。返却02そのものの訂正は未実施。
+
+### 集約と境界
+
+build-out `8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce` のファイルは、SBN別件のため本巡回では読んでいない。**巡回130の5部門差分・検証結果はbuild-outへ未集約**。既存build-out先端の存在のみから反映を推定しない。
+
+STOP/HOLD50維持。対外送信、定期job変更/新規作成、チェックリスト判定変更なし。原票、owner/claim、商業照合日は未取得のまま。
+
+**やりのこしたことは？** 商業handoffの参照URL/ref/commitを一致させて再照合すること、16–50・51–100・商業・CORE返却にあるHQ未検証の時点記載をHQ@0ab後の現況に更新すること、clarify返却02末尾項目4の作成側訂正、build-outへの今回の集約（SBN別件終了後）、未取得原票の取得が残る。
