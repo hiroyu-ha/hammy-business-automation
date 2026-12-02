@@ -85,7 +85,7 @@ owner・claim未取得: __ / 未取得
 ## 参照元と版
 
 - 返却ブランチの既存照会文・請求パック: `codex/returns/commercial-execution.md`（作業開始時点の現行先端 `d6155d4a72eddb5ddf31edae0decc71abad05a8e`、file blob `75d181d4d16b0438be12cd118c7ef2230ee6223c`）。
-- 参照依頼フォーム: [`codex/returns/build-out/commercial-reference-request.md`](https://github.com/hiroyu-ha/hammy-business-automation/blob/e33df7a4336bda8485daa2e1594cbc8ad36c6f65/codex/returns/build-out/commercial-reference-request.md)（`codex/build-out@e33df7a4336bda8485daa2e1594cbc8ad36c6f65`、blob `274cbb1d3a272bfb36a1714e341632c129e51793`）。同フォームは候補表名/URLを記載。単独で開く場合はこのリンクまたは上記repo path/refを使用する。
+- 参照依頼フォーム: [`codex/returns/build-out/commercial-reference-request.md`](https://github.com/hiroyu-ha/hammy-business-automation/blob/8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce/codex/returns/build-out/commercial-reference-request.md)（`codex/build-out@e33df7a4336bda8485daa2e1594cbc8ad36c6f65`、blob `274cbb1d3a272bfb36a1714e341632c129e51793`）。同フォームは候補表名/URLを記載。単独で開く場合はこのリンクまたは上記repo path/refを使用する。
 - 請求パックの最新突合: `codex/build-out@e33df7a4336bda8485daa2e1594cbc8ad36c6f65` の `FINAL-v2.md`、blob `5f2caa4ef560001aff5190563a553c4b8df7f6f7`。最新商業マスターの全文再読では最新照合日の記載なし、照会未送信と記録。
 - 既存書式の重複を統合し、日付依頼を一行に揃えた。案件情報・顧客情報はこの文書に含めていない。
 
@@ -129,3 +129,19 @@ HQ独立検証 `codex/hq-return@90e3b2d3c03b2b714328673107b425f77646eff6` の商
 - **境界:** 文面作成のみ。送信していない。STOP・HOLD50を維持し、定期jobは変更・新設せず、案件情報は記録しない。
 
 この修正は旧検索の範囲を創作で補わず、HQの再現可能な検索範囲と未解決の範囲外・正規性を分けて記録するものです。これはHQ指摘への修正記録であり、HQによる再検証はまだ受けていません。
+
+## 次の往復：未取得原票ごとの持ち主・経路
+
+HQ最新 `codex/hq-return@98dfd60b5b3051f736bd67ca800d4e82330584cb`（`codex/returns/hq.md` blob `360fa311422b53cc791ebbb096ada8723a651a2d`）とbuild-out最新 `codex/build-out@8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce`（`FINAL-v2.md` blob `6ee9613d7fe7b450dec7c1f29c534f27c560a1a5`）を読み、商業に関わる継続項目を分解しました。HQはb7a256eの検索範囲・参照path記録を確認済みですが、正規tracker・owner・照合欄/ログ・最新照合日は未確認としています。以下は依頼対象と現状を分けた未送信セットです。
+
+| ID | 要る原典 | 持ち主（役割） | 取得経路と現在の状態 | 返してもらうもの／本部の確認 |
+|---|---|---|---|---|
+| A | 現行owner/claimの正規台帳または管理記録 | 商業実行のowner/claim custodian。個人名は未取得 | 公開repoに正規台帳pathはない。custodianに正規記録を特定して原典で確認してもらう。該当locator・現行状態は未取得 | 役割・照合日・対象/確認済/未取得の件数。HQはsource authority、基準時点、件数整合、未取得区分を確認 |
+| B | 媒体アカウント上の現行取引記録（返信、期限、発注、納品/受領、精算の原記録） | 各正規媒体アカウントの権限者。担当者名・媒体別アクセス権は未取得。商業ownerが権限者を特定 | 公開repoに媒体アカウント接続先や個別locatorはない。権限者が公式アカウントの読取画面/監査・receipt記録を確認する経路。記録・現在状態は未取得 | 案件値なしの区分別status-only件数と確認日。HQは原典種別、権限、日付、件数整合を確認。操作・返信・再送は依頼しない |
+| C | FINAL-v2が指す正規trackerの識別と、照合日欄または正式照合ログのlocator | 正規tracker owner。owner本人が異なる場合は照合ログの権限者 | `commercial-reference-request.md` のDashboard候補にSheets connectorで到達可能。ただし正規trackerとの同一性は未確認。別資料ならownerから正式名称・参照先・tab/fieldまたはlog識別情報を受領する経路 | 正規性、参照先、tab/fieldまたはlog識別情報、確認者の役割・時刻。HQはFINAL-v2のsourceと一致するか確認 |
+| D | Cで同定された原典の最新照合日（または当該日付を記録するstatus-only owner確認） | 正規tracker owner/照合担当 | 候補範囲の語検索だけでは日付を確定していない。正規欄/ログをownerに読んでもらう。日付は未取得 | `YYYY-MM-DD JST` または `未取得`。HQは原典上の日付であること、更新時刻ではないことを確認 |
+| E（記録欠損） | 過去の0/4検索に対応する実際のconnector引数・実行ログ | 過去実行セッションの記録保管者またはconnector監査ログ管理者（役割・保存先とも未特定） | 現repoには引数/ログがなく、現在の実行環境にも過去呼出の監査記録は提示されていない。取得経路は現時点で未確認。商業担当に推測で補わせない | 取得できる場合のみ実際のrange/引数/time。なければ記録欠損として未取得維持。これは日付原典の代替でも、ownerへの業務請求でもない |
+
+**判定の穴探し:** 候補Dashboardに到達できることは、正規trackerの同定や日付の取得を意味しません。語検索の0/10も検索範囲内の一致行数であり、日付の不存在を証明しません。表のグリッド外/別タブに実データがあるとは断定できず、逆に検索済みとも扱えません。Drive更新時刻も照合日ではありません。したがって現段階で理由を「範囲外のみ」または「経路なしのみ」と一つに断定せず、正規source同定と必要範囲の確認をそれぞれ依頼します。
+
+**次回の請求文:** 上記A/Bは既存の現行状態依頼、C/Dは前節の正規tracker確認票を使用する。Eは当時のシステムログが保存されている場合に限る内部確認で、対外照会しない。いずれも作成のみ・未送信。

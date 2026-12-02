@@ -162,3 +162,20 @@ public repository; case-level detail stays in the private source systems.
   paragraphs through Docs index 99,373 reread. No explicit latest collation
   date found. STOP/HOLD50 remain active; no case information or external
   messages.
+
+## 2026-12-02 latest HQ/build-out review and itemized open sources
+
+- Fetched and read HQ `98dfd60b5b3051f736bd67ca800d4e82330584cb` and build-out
+  `8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce`. HQ/build-out verify the
+  `b7a256e` scope/path record but retain canonical tracker identity, owner,
+  date field/log, and latest collation date as not retrieved.
+- Itemized the needed evidence in the owner handoff: (A) current owner/claim
+  ledger, (B) current official media records, (C) canonical tracker identity
+  and locator, (D) latest date from that source, and (E) historical connector
+  arguments/log for the old 0/4 search. For each, it names the holder role,
+  known route or missing route, return format, and HQ check. E is a record
+  gap, not an external request.
+- The candidate Dashboard route works for bounded read/search; canonical
+  identity is unconfirmed. The latest collation date remains unverified.
+  Request drafts remain unsent. STOP/HOLD50 maintained; no job or checklist
+  changes.
