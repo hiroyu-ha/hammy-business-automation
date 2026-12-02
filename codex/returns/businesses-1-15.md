@@ -841,3 +841,48 @@ HQ巡回133もこの文書矛盾を確認し、訂正実施・送信有無はGit
 STOP/HOLD50維持。対外送信なし、job変更・新設・再送なし、チェックリスト判定変更なし。業務完了・移行・受入・提供を主張しない。
 
 **やりのこしたことは？** clarify返却02末尾項目4の作成者側訂正と反映確認、巡回133結果のbuild-out集約、B04/B06のowner/claim・注文/宛先/提供原票、項目5のjob履歴/receipt、項目6の全ACK保管先検索が残る。
+
+## 2026-12-02 JST — 巡回135 自部門独立自己点検（HQ巡回134に依存しない）
+
+### 対象と検証境界
+
+依頼で指定された自部門先端 `codex/businesses-1-15-return@3d8327f49c6f5ff7eb9de3ec1c5793f249ebed31`（`codex/returns/businesses-1-15.md` blob `6f7b937b2dd7b50dae6a81f9988f35c3b957392a`）、clarify `codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、返却02 blob `5fdb5184cf707299728e1dd0c491df254c274f7a` を原典として再確認した。既存の事業別請求票、個別原票・持ち主・取得経路表、Q1/Q2、H1–H6を読み合わせた。さらに公開sourceの `operations/windows-operator-pack.md` と、`codex/build-out@8c91268fa8c417a5cc5130ea5296cf2a88e4f052` の `codex/returns/build-out/jobs-dossier.md` を照合した。
+
+この自己点検で確認したのは、公開repo内の請求項目・役割・経路・未取得留保の文書整合まで。DriveのB04/B06台帳・claim・注文/提供履歴、私的システム上の担当者・権限、job管理画面、各部門ACK保管先は取得していない。役割名は次の原票を出すべき保管者を示し、実ownerや連絡先を特定するものではない。
+
+依頼時点ではHQ巡回134の検証返却は未到着とされていた。fetch中にHQ branchが `58f78df…` から `974fd7a…` へ進んだことは観測したが、本自己点検の判定根拠には使用していない。HQ巡回134を含むHQ評価は受けておらず、本記録は指定自部門先端・公開原典に基づく独立点検である。
+
+### 未取得項目ごとの原票・持ち主・取得経路
+
+| 未取得項目 | 必要な原典レコード | 行為の持ち主 | 具体的取得経路と未確認点 |
+|---|---|---|---|
+| B01/B02 現行状態 | 公式事業/資産IDと旧locatorの対応、現在の記事・販売イベント、状態/更新時刻、owner/claim、次action | HQ事業台帳管理者、特定後の記事/取引原票owner | まずHQの現行ID・owner/claim台帳から正規IDとシステムlocatorを特定し、その後に媒体・注文履歴を権限付きread-onlyで照合。過去記事IDは検索キーに留まり、現行状態は未取得。 |
+| B03/B05 資産状態 | 正本草稿/資産の公式ID・保管先・版、現在の利用/処分状態、変更履歴、owner/claim | HQ事業台帳管理者、資産保管者 | 台帳から現在のlocatorと保管者を特定し、資産保管システムの原本・revision/audit historyをread-only取得。過去の草稿言及は現況の証拠でなく、未取得。 |
+| B04 owner・接続・claim | B04の現owner/権限、接続状態・確認時刻、B04専用claim ID/対象/排他/期間/状態/STOP条件 | HQ owner/claim台帳管理者、B04正規媒体アカウント管理者 | HQ台帳のB04行・claim履歴で割当とclaimを特定後、正規媒体の権限付きread-only access/audit recordと照合。担当者名、現claim値、現正規locatorは未取得。 |
+| B04 注文・宛先・提供receipt | 公式商品IDと現行注文イベント、購入資格、支払/取消/返金、正規提供先、提供版/hash・掲載/配信履歴・受領時刻/receipt/hash | B04注文/取引システム記録管理者、正規媒体管理者、recipient側記録管理者 | まずHQ台帳からB04の正規システム・ownerを特定し、注文管理画面/API履歴をread-only照合。提供イベントが存在するときだけ媒体監査とrecipient receiptを照合。顧客値は公開repoに出さず、現在すべて未取得。 |
+| B06 owner・接続・claim | B06専用owner/権限・接続監査、claim ID/対象/排他/期間/状態/STOP条件 | HQ owner/claim台帳管理者、B06正規媒体アカウント管理者 | HQ台帳のB06専用行・履歴から正規担当とclaimを特定し、B06媒体の権限付きread-only access/audit recordで照合。B04のowner/claimを代用しない。実名、claim値、正規locatorは未取得。 |
+| B06 注文・宛先・提供receipt | B06公式商品IDと注文/問い合わせイベント、資格、支払/取消/返金、正規宛先、提供版/hash・掲載/配信監査・recipient receipt | B06注文/問い合わせ記録管理者、B06正規媒体管理者、recipient側記録管理者 | B06専用台帳からlocatorを確定し、B06注文/問い合わせ管理画面/APIをread-only照合。提供履歴がある場合のみB06媒体・recipient記録を結合する。B04データで補完せず、現在未取得。 |
+| B07–B15 ID・現況 | 正式ID crosswalk、現行業務system/locator、最新状態・更新イベント、owner/claim、次action | HQ事業・owner/claim台帳管理者、各特定後の原典owner | HQ公式ID/owner台帳を取得して各事業のlocatorと保管者を確定後、各正規システムの記録をread-onlyで取得する。現行票の暫定番号だけでは公式ID・原典を特定できず未取得。 |
+| Q1 queue原因/同一run | 同じrunのqueue record、UTC時刻、完全traceback、稼働source/hash/schema、host/環境、retry/reject状態 | Queue/service管理者、権限あるWindows運用者 | 既存queue/service監査とWindows原票の同一run IDを、`Q1`およびoperator pack item 5に照合して既存ログからread-only取得。新規実行・再送なし。run同定可能な原票と原因は未取得。 |
+| Q2 Windows原票11群 | `operations/windows-operator-pack.md` が列挙する11群の原本。各recordの取得日時、run/自然cycle、file hash/manifest | Windows運用者（原本取得）、受領後のHQ/CORE検証担当 | owner側の既存read-only collectionまたは承認済みprivate return channelから取得し、11群ごとにtime/run/hashを付す。operator packは手順/要求リストで、機械原票そのものではない。11群すべて未取得。 |
+| clarify02 item 5 / H1既存7 job | 7 job各IDの現在enabled/paused、timezone/cadence/次回、完全なrun履歴・最新結果、変更audit/actor/time、delivery state/time/destination、receipt/message ID | HQ automation/job管理者（設定/run/delivery panel）、各recipient/destination記録管理者（受領照合） | `jobs-dossier.md`に列挙された既存7 IDを起点に、各job管理画面/APIの個別履歴とdelivery panelをread-only取得し、recipient側の受領recordと結合する。dossierのpeek値は観測時点の履歴で、現状態・完全履歴・receiptを示さない。jobの変更/実行/再送なし。 |
+| clarify02 item 6 CMD1020 ACK | 正規発行元の記録、各部門の全ACK原本・時刻・hash・現状態、保存先一覧/検索範囲 | CMD1020正規発行元、各部門ACK保管管理者、HQ/CORE記録管理者 | 保管権限を得て、正規発行元と各部門が実際に用いる全ACK保存先を横断read-only検索し、一覧と完全性を照合する。HQ/CORE既知資料の4部門記録だけでは全保管先検索にならない。追加ACK/解除状態は未取得。 |
+| H2 commercial最新照合日 | 正規tracker識別子/版/locator、実照合日時・照合者role・範囲・status-only結果 | Commercial execution owner、tracker管理者 | ownerに正規trackerを指定してもらい、承認された記録で最新実照合ログを確認。Drive modified timeや候補sheetを照合日とみなさない。正規同一性/日付未取得。 |
+| H3 7日安定 | 実測日ごとの7 job run/result/delivery receipt、独立重複照合、障害/回復記録、後継HQ受入前提 | HQ stability ledger管理者、job/recipient/destination owner、Windows運用者、後継HQ受入者 | `operations/stability-ledger.md`を実測記録先として、各原典を日付順に取得し欠測を明記する。連続7日が実測されるまで判定しない。既存点観測だけでは未成立。 |
+| H4 下流重複 | 各destinationのactivity/audit/transaction記録でrun IDとstable business/operation ID・idempotency key、適用時刻、duplicate/rejectを結合した結果 | 各destination system owner、HQ job管理者 | まずjob→destination mappingを管理者が提示し、各書込先の正規auditをread-only取得して突合。run IDが異なるだけでは重複なしの証明にならず、mappingと監査行も未取得。 |
+| H5 受入/切替/保管 | 実承認・受入record、旧新lane/対象/実施日時/結果/rollback、認可archive manifest/receipt/retention | 本部承認者、後継HQ受入責任者、旧会話保管権限者 | 実際に記録を保持する承認済み保存先と権限者を特定し、実受入・切替監査・archive receiptを別々にread-only取得。HQの受入packは手順/空様式で、実施証跡でもlocatorでもない。保管先・receipt未取得。 |
+| H6 branch rules | active ruleset、対象refの適用/継承、required review/check、bypass、確認時刻とAPI/UI locator | GitHub repository ownerまたはorganization/repository admin | Settings→Rules/Branchesまたは同一対象のread-only API audit recordを取得し、`main`/返却branchの適用範囲を確認。repo権限の一般記録だけではrules状態を証明しない。rules画面/API原票未取得。 |
+
+上表の持ち主は原典に記録された役割から具体化したもので、実名owner・提出先・アクセス権を特定していない。取得経路も承認済みread-only/private sourceを示す。今回、各外部システムへ接続して原票を取得したわけではなく、全項目の状態は未取得のまま維持する。B04/B06の提供は実行していない。
+
+### clarify返却02項目4の訂正状況
+
+再取得した `codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8` は前回と同じ先端で、`codex/returns/02-history-jobs-cmd1020.md` の末尾に項目4「branch名と4f72babがtipか」の未取得行が残っている。作成者側の後続訂正commitはなく、項目4本文のtip確認済み記述との文書矛盾は**未訂正**。こちらからは作成者へ送信していない。訂正後の原典確認も未実施。
+
+### 境界と残る検証
+
+検証済みは、指定自部門返却に各未取得票・担当役割・取得経路が記載されていること、Windows packが11群・取得時刻/run/hashを要求すること、jobs dossierが既存7 IDの履歴/receiptを未取得としていること、clarify02の項目4矛盾が残っていること。未検証は全Drive/私的システム原票の現存・完全性、実担当者と権限、ライブjob状態・delivery receipt、全ACK保存先、各B04/B06の注文・owner・claim・提供recordである。
+
+STOP/HOLD50維持。対外送信なし、mainへpushしていない。定期job変更・新設・実行・再送、提供、判定変更なし。未取得を推測で埋めていない。
+
+**やりのこしたことは？** clarify返却02項目4の作成者側訂正と反映後の原典確認、B04/B06およびQ1/Q2・H1–H6/項目5/6の権威ある原票取得、巡回135の独立点検結果のbuild-out集約が残る。HQ返却974fd7aの巡回134所見の精査はこの独立作業の対象外として残す。
