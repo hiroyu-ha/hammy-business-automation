@@ -391,3 +391,12 @@ HQ `90e3`のこの検証対象一覧に **51–100@e603752d は含まれてい�
 ### 検証先端と対象外の区分
 
 今回HQが独立検証したのは `51–100@e603752d`。1–15 `47f30f57b921d13d4558b443fdd2c38a1ff8bf1c`、16–50 `35fafe279de2fcdc08405f9d8a975301b7092793`、商業 `b7a256e6bb9f44df9a2ee70505b736e5d2846af6` の今回先端はHQ未検証（従前のHQ検証はそれぞれ旧tipまで）。CORE `f3fc1c0…` も現改訂へのHQ検証未記録。HOLD/STOPを維持、外部送信・job変更なし。
+
+## 2026-12-02 JST — 巡回123: HQ独立検証と51–100請求パック修正
+
+開始時に `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行。作業前 `codex/build-out@7ef49b529453bf68faf7f20f21833857ad7ab6ac` を確認し、次の指定先端を実読した。
+
+- **経営HQ** `codex/hq-return@f1ced36aed134954efeec29d1c50aebcd1b09ff9`、`codex/returns/hq.md` blob `3c1ffdff7e7d1c6d198da14870c231bfb5244ad7`。末尾の「独立検証 — 巡回122」表では、①事業1–15 `47f30f57b921d13d4558b443fdd2c38a1ff8bf1c` はH5参照path/blob訂正を確認。参照修正は整合するが受入・切替・archive receiptの証拠ではない。②事業16–50 `35fafe279de2fcdc08405f9d8a975301b7092793` はHQ `90e3b2d3…` を参照する留保追記の範囲で一致。current canonical locator、owner/claim、個別原票は未取得で、非公開Drive探索を全再実施したものではない。③商業 `b7a256e6bb9f44df9a2ee70505b736e5d2846af6` は部分一致指摘への文書修正を確認。候補sheet「入力」`A1:AE650` の「照合日」0行・「照合」10行という限定記録は一致するが、残余範囲/他6タブ、正規tracker同一性/owner/照合欄は未確認。最新照合日は未取得。HQは商業master全文を今回再読していないと明記。いずれも判定変更なし。
+- **事業51–100** `codex/businesses-51-100-return@32ebec163f727e69b933ff67178ce26bc987b5cb`、`codex/returns/businesses-51-100.md` blob `def158141856c550fe9ab3c1cfbedc17af2b9f65`。HQ巡回122を受け、B63/B86/B96/B97各票にlatest overlay版を個票から確定できない旨を追加。照合時に明示対応した46/50というHQ報告は維持し、残る4件は未確定。job請求の「51–100に属する7件」という範囲表現を改め、job ID `6b05b6cd1e708191a9afb52a252cdfbe` の当該1件のreceipt/audit請求と明示。7件全体の6 enabled/1 disabled・delivery unknownは横断観測として区別。個別receipt/auditとoverlay本文/履歴revision/hash、現行業務status/owner/claimは未取得。旧crosswalkは修正前の履歴としてラベル。
+
+HQの3部門所見と51–100の修正は文書/参照照合の範囲で、現行業務原票取得を意味しない。チェックリスト判定・PASS格上げなし。STOP/HOLD50維持、job変更/新設/再送、対外送信なし。

@@ -349,3 +349,12 @@ fetch後に実読した更新と範囲は[登録簿](../../sessions/registry.md)
 - 7 jobの配信receiptと設定監査、独立重複照合、7日連続安定記録、後継HQ受入、切替・旧chat archive。
 
 旧記録の判定を変更せず、未取得を補完推測していない。対外送信・job操作・Windows実行なし。
+
+## 2026-12-02 JST — 巡回123: HQ検証と51–100請求修正
+
+作業開始時fetch後、`codex/hq-return@f1ced36aed134954efeec29d1c50aebcd1b09ff9`（`codex/returns/hq.md` blob `3c1ffdff7e7d1c6d198da14870c231bfb5244ad7`）および `codex/businesses-51-100-return@32ebec163f727e69b933ff67178ce26bc987b5cb`（`codex/returns/businesses-51-100.md` blob `def158141856c550fe9ab3c1cfbedc17af2b9f65`）を実読した。詳細は[登録簿](../../sessions/registry.md)参照。
+
+- **HQ独立検証の部門別所見:** 1–15@47f30f57 のH5 path/blob訂正は整合するが、実受入・切替・archive receiptは未取得。16–50@35fafe27 の追記は引用HQ文書の範囲で一致するが、現行canonical locator、owner/claim、個別原票は未取得。商業@b7a256e の限定検索記録は文書と一致（入力!A1:AE650で「照合日」0、「照合」10）だが、範囲外・他6タブ、正規tracker・owner・照合欄は未確認で最新照合日は未取得。HQは商業master全文を再読していない。
+- **51–100請求修正:** B63/B86/B96/B97はlatest overlay版を個票から確定できない旨を追記。job請求を複数ライン横断7件全体と混同せず、51–100のjob ID `6b05b6cd1e708191a9afb52a252cdfbe` の1件に限定する文面へ修正。全7件の6 enabled/1 disabled・delivery unknownは横断観測と区別。対象1件のreceipt/audit、4件の版対応、overlay履歴hash、現行status/owner/claimは未取得。
+
+今回の追加は資料・参照の照合と依頼文の範囲修正であり、原典取得を示さない。判定変更・PASS格上げなし。STOP/HOLD50維持、job操作・対外送信なし。

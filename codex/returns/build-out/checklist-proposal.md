@@ -178,3 +178,12 @@ HQ `c57f29eaaf0e9986f59622b0d2dd79d698be6872`（`hq.md` blob `aa8bb0d8f7cdf563fc
 - 1–15 `47f30f57…`、16–50 `35fafe27…` もそれぞれ旧tipからの更新で、今回先端へのHQ検証は未実施。Item 08はNot retrievedを維持。
 
 SHA/更新ファイルの詳細および閉じる情報源は[登録簿](../../sessions/registry.md)と[FINAL-v2](FINAL-v2.md)に記載。
+
+## 2026-12-02 JST — 巡回123の証跡同期（判定据え置き）
+
+チェックリスト本体との判定同期値は現行 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` のまま。今回の返却は資料・照会文の検証/修正で、原典照合による項目閉鎖を示さないため、提案状態を変更せずPASS格上げなし。
+
+- HQ `codex/hq-return@f1ced36aed134954efeec29d1c50aebcd1b09ff9`（`hq.md` blob `3c1ffdff7e7d1c6d198da14870c231bfb5244ad7`）: 1–15@47f30f57の参照訂正は整合、受入等未取得。16–50@35fafe27は引用HQ文書の範囲で一致、現行locator/owner/claim/原票未取得。商業@b7a256eは限定検索記録を照合、最新照合日は未取得。
+- 51–100 `codex/businesses-51-100-return@32ebec163f727e69b933ff67178ce26bc987b5cb`（return blob `def158141856c550fe9ab3c1cfbedc17af2b9f65`）: B63/B86/B96/B97 latest overlay版を未確定と明記し、job receipt/audit請求を51–100の1件へ限定。全7件は複数ライン横断集計。原票未取得で、item 08の現行status/source/next actionや関連項目を閉じない。
+
+item 08はNot retrievedのまま。その他の判定も変更なし。未取得の閉じ方は各項目の現行原典（個票overlayの履歴、該当job管理画面のreceipt/audit、各事業owner/custodianの現行原票、商業正規trackerの照合記録）で確認する必要がある。STOP/HOLD50維持。
