@@ -254,3 +254,7 @@ HQ `974fd7a7…` はcommit historyで58f78とa824の間の実在するHQ interme
 ## 巡回141 同期記録 — 2026-12-03
 
 現行本体参照: feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5 の acceptance/checklist-20.md。項目02と19はPASS、他項目も本体の現行判定を維持する。巡回141では判定変更なし、PASS格上げ0件。今回の部門返却は文書・限定的参照の自己点検であり、未取得原票・現owner/claim・Windows実機証跡・job receipt/audit・商業最新照合日・7日安定を閉じない。詳細な返却blob SHAと未取得事項は FINAL-v2.md および ../../sessions/registry.md 巡回141を参照。STOP/HOLD50維持。
+
+## 巡回142同期 — 2026-12-03
+
+本体参照の判定は feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5 のまま。項目02・19を含め現行判定値を維持し、巡回142の提案による判定変更は0件、PASS格上げは0件。最新返却の実先端は登録簿巡回142を参照（B1–15 499192a、B16–50 b79ea30、B51–100 cd12ae0、商業3ed9ffa、CORE 8f71903、HQ a550b1a）。HQの検証表はこれら最新全先端を対象としておらず、自己点検・文書照合のみで本体判定を動かさない。STOP/HOLD50維持。

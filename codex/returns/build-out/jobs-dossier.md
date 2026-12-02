@@ -170,3 +170,19 @@ Exact-ID peek returned 6 enabled / 1 disabled. Six IDs retained their latest-run
 | 6b05900f418481918dd2d08bec65ef5a | enabled / 12-03 01:45 | 5de971a4-eb70-832d-ab59-b6514ba5ca34（12-03 00:45 / 00:40:29 / 00:44:05） | completed; run/result一致; failure=false | delivery receipt、設定監査、宛先のrun/idempotency/apply/duplicate/reject記録 |
 
 latestはpeekが返した最新表示で、全発火を網羅するとは限らない。run/result ID一致や成功結果は配送・受領の証拠ではない。重複の有無は下流の権威あるactivity/auditでrun IDと安定業務ID/idempotency keyを結び、適用・重複・拒否結果を確認するまで未確認。閉じる資料は各job detail/complete run history、delivery画面の宛先・status・時刻・receipt/message ID、settings/deactivation audit、recipient receiptと宛先側監査。現在状態に関する前回の観測は引き継がず、この時点のpeekに基づく。STOP/HOLD50維持。
+
+## 2026-12-03 01:13 JST — 巡回142・同日read-only再確認
+
+既存7 exact IDを再度個別peek。今回も6件enabled、11月集中job 1件はdisabled/finished。配送状態は7件ともunknown。01:04 JST時点から変わったrun表示は51–100 jobのみ。
+
+| exact job ID | 今回の状態 | 最新表示run / result | 不足 |
+|---|---|---|---|
+| 6b05b6f47cb88191b5a3e4d7b7536156 | enabled | c3b5b8f2-3ffc-8331-b861-48f003a4fccc completed、run/result一致（前回表と同一） | full history・receipt・settings audit・下流重複 |
+| 6b05b6cd1e708191a9afb52a252cdfbe | enabled | 新しいlast_run d8dc4b0d-1ef8-8329-aa7e-24c47b8289bb。予定 12-03 01:09:49 JST、開始01:12:42 JST、peek時点in_progress・completed_atなし。latest_resultは前run f871a704-f00c-8332-b305-3ff1345c0cc6（00:12:02完了）のまま、別run。 | 新run結果、先行failed run本文/原因、full history・receipt・settings audit・下流重複 |
+| 6b0637c0d84c81918b39426079e2bdbe | disabled / finished | 5159a553-8018-8332-a65a-06faa58a1a75 completed、run/result一致（前回表と同一） | disable audit・full history・receipt・下流記録 |
+| 6b0613a89ce081918c5eafe9357893c6 | enabled | b45aece3-3484-8326-811a-2f88f4592fda completed、run/result一致（前回表と同一） | full history・receipt・settings audit・下流重複 |
+| Automation_ef584e3760788191bc70294b263500b4 | enabled | 22178f02-ec7c-832b-badd-2929b36229ec completed、run/result一致（前回表と同一） | full history・receipt・settings audit・下流重複 |
+| 6b05ba93e590819189c44d2e0b766710 | enabled | 38266c06-2bec-832b-8776-73ec72620f1c completed、run/result一致（前回表と同一） | full history・receipt・settings audit・下流重複 |
+| 6b05900f418481918dd2d08bec65ef5a | enabled | 5de971a4-eb70-832d-ab59-b6514ba5ca34 completed、run/result一致（前回表と同一） | receipt・settings audit・宛先側のrun/key/apply/duplicate/reject記録 |
+
+最新表示は全発火履歴ではない。51–100の新runへ前runのcompleted resultを付け替えない。全7件のdelivery/recipient receipt、完全履歴、settings/deactivation audit、権威ある宛先側重複記録は引き続き未取得。重複有無は未確認。ジョブの変更・新設・再有効化・改名・手動run・再送なし。STOP/HOLD50維持。

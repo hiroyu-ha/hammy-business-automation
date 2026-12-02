@@ -552,3 +552,37 @@ clarify d07cf330の02返却blob 5fdb5184cf707299728e1dd0c491df254c274f7aは前�
 - HQ独立検証/受入：HQが今回の指定先端を対象にしていない。HQが該当する新しい返却ファイル/blobを対象とした独立検証を記録するまで未検証。
 
 STOP/HOLD50は維持。job変更・新設・再有効化・手動runなし。対外送信なし。
+
+## 2026-12-03 01:13 JST — 巡回142・HQ/部門先端追補
+
+### 取得refと返却blob
+
+開始時に git fetch origin '+refs/heads/*:refs/remotes/origin/*' を実行。依頼で示された値からB1–15とCOREが前進していたため、GitHubの現先端を採用。両提示SHAは現先端の祖先だった。他4部門の先端は提示SHAと一致。各コミットとblobは registry.md 巡回142表に記録。
+
+### HQ検証範囲と各返却の集約
+
+HQ a550b1a78aa1af06d2394af1e4ccb9b311e6a4c9 の独立検証差分を実読。そこに列記された部門返却はB1–15 8a64453、B16–50 0663457、B51–100 c41e7ea、商業33f3b5b、CORE f855fcc。いずれも今回の巡回142現先端（B1–15 499192a、B16–50 b79ea30、B51–100 cd12ae0、商業3ed9ffa、CORE 8f71903）とは一致しない。従ってHQ a550はその検証表に書かれた版の文書範囲検証として集約し、巡回142現先端の独立検証とはしない。
+
+- **B1–15 499192a**（提示0a07252の後続）: 巡回141の限定master確認と、巡回142の独立自己点検を記録。現owner/claim、B04/B06の正規locator・注文/提供原票、CMD1020全ACKは未取得。部門返却内の01:09 job peekは部門側の時点報告。本集約の独立peekは01:13時点の別観測。
+- **B16–50 b79ea30**: B20の人向け追記説明は記録されるが、実writer/API・owner/claim・本番audit未取得。B35/44の受付I/O/receipt、B41/45の現在状態決定recordも未取得。
+- **B51–100 cd12ae0**: HQ旧検証は過去の限定SHAに対する文書・snapshot照合。B63/B86/B96/B97の完全履歴・採否・owner/claim、B73現行仕様・$ref・adapter/deploy/claim/I-O、全50件の最新item08原票は未取得。HOLD50維持。
+- **商業 3ed9ffa**: 限定的なmasterと候補Dashboardの探索記録。正規trackerの同定、実owner、最新照合日は未取得。照会は未送信、案件値の転記なし。
+- **CORE 8f71903**（提示739a821の後続）: 01–07の手順・空様式の文書照合と受入情報経路の整理。実機原票11群/current owner/claim未取得。CMD1020 BLOCKED維持。HQ検証cutoffは旧f855fccまでで、8f71903を対象としない。
+
+### ジョブの01:13再確認・安定台帳
+
+既存7 IDへread-only peekを行った。6件enabled、11月集中jobはdisabled/finished。51–100 jobでは新run d8dc4b0d-1ef8-8329-aa7e-24c47b8289bbが2026-12-03 01:12:42 JST開始・in_progressで、latest_resultは前run f871a704のまま。前run結果を新runの結果としない。残る6 IDの表示latest runは前回jobs dossierの記録と同じでcompleted、全ID delivery unknown。全履歴・receipt・宛先側重複監査は未取得。詳しいID/時刻はjobs-dossier.mdとstability-ledger.mdの01:13記録を参照。これは同日の追加観測であり、7日安定の認定ではない。
+
+clarify返却02項目4のtip確認記述と末尾未取得行の矛盾は継続、作成者訂正未確認。チェックリスト本体 feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5 の判定を維持し、PASS格上げなし。STOP/HOLD50、定期job設定、対外送信なし。
+
+### 未取得リスト（更新）
+
+- 現owner/claimと個別事業の一次原票：各ラインの権威あるowner/claim台帳、正規I/O・status決定・注文/receipt記録が必要。
+- Windows原票11群/CMD1020：CORE手順に沿った実機からの原票と発行元・全ACK原票が必要。現物は未取得、BLOCKED維持。
+- 既存7 job：完全run履歴、設定/変更・無効化audit、delivery/recipient receipt、宛先側run/idempotency/activity監査が必要。51–100の最新runは今回in_progress表示。
+- 商業tracker：権限あるcustodianによる正規名称・所在・最新照合日の回答が必要。
+- clarify項目4：作成者の訂正commitと、その後の原典確認が必要。
+- 7日安定：当日実測を7日連続で蓄積し、各日の発火/結果/receipt/重複監査を揃える必要。
+- HQ独立検証：今回の現部門先端を対象とする後続HQ返却が必要。
+
+未取得は推測で補わず、判定を変えない。STOP/HOLD50維持、対外送信なし。

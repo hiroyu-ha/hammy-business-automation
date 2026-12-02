@@ -617,3 +617,18 @@ feat checklist sourceは7c5bc3676093a65d7c60865734f8ca683a3f5dc5。提案は本�
 | CORE | codex/core-return@f855fccc862474b587aa3ea50098aa8df5b729f0; codex/returns/core.md blob efe937fa93cf9bfa918ae4f32ee6adf1f5fcf18d | 巡回140自己点検。Windows受入手順と空様式の文書整合に限定。実機原票11群/current owner/claim未取得、CMD1020 BLOCKED維持。今回HQ独立検証対象外。 |
 
 HQ 2f27fedは過去の部門文書cutoff（B16–50 fdfcb9e、B51–100 f8d8c4d、CORE 47ff0ea等）を検証しており、指定された最新5返却の独立検証ではない。部門自己点検の記述とHQの独立検証を混同しない。clarify返却02項目4（codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8 / blob 5fdb5184cf707299728e1dd0c491df254c274f7a）のtip確認と末尾未取得行の矛盾は継続、作成者訂正未確認。判定変更/PASS格上げなし。STOP/HOLD50維持、job変更・新設・再有効化・手動実行・再送なし、対外送信なし。
+
+## 2026-12-03 01:13 JST — 巡回142・最新ref追補
+
+開始時に全refをfetch。提示SHAからさらに進んだrefは、その現先端を優先。B1–15とCOREの提示SHAが現先端の祖先であることを確認した。
+
+| 対象 | 提示SHA | fetch後の現先端 / 返却blob | 実読・HQ検証cutoff |
+|---|---|---|---|
+| HQ | a550b1a78aa1af06d2394af1e4ccb9b311e6a4c9 | 同左; hq.md blob d8cb4cf1dea60fb67c9dd151936c9bf3952183c1 | 巡回141の独立検証差分31行。build-out beb6と部門旧先端（B1 8a64453、B16 0663457、B51 c41e7ea、商業33f3b5b、CORE f855fcc）が対象。巡回142の最新先端検証ではない。 |
+| B1–15 | 0a07252bbb2f455b8d5cbcbfb249a898208d6516 | 499192a167ed3096d01a44541bd5c993d161f343; businesses-1-15.md blob 27783812ad032a2e847bdcb5ed9b45b332bde2c9 | 提示SHAは現先端の祖先。巡回141/142を実読。B04/B06 owner/claim・注文/提供原票未取得。部門内job peek記録は自己報告として区別。HQ未検証。 |
+| B16–50 | b79ea30f9c8b496a0fe2a94c442d6d39fc0eddfe | 同左; businesses-16-50.md blob afa76850a459ba4d7d4c424dac77614aa7a96073 | 巡回141を実読。B20 writer/API・owner/claim、本番audit、B35/44受付I/O/receipt、B41/45現状態決定原票未取得。HQ未検証。 |
+| B51–100 | cd12ae0293f8859b05e1422aeccb88d76cbaecfb | 同左; businesses-51-100.md blob 9ed7887ecf020dddfe30567b2f30219ddc34d57a | 巡回141のHQ/build-out再読・自己点検。B63/B86/B96/B97の完全revision/採否/owner/claim、B73現行仕様/配備/claim、全50件のitem08原票未取得。HOLD50維持。HQ未検証。 |
+| 商業 | 3ed9ffa1c217e19117094741fbcb53e17e322e95 | 同左; commercial-execution.md blob 3561bff4f8724deb07fed32e26c9dfe953b0836b | 巡回141のHQ/FINAL再読・正規tracker調査。正規tracker、実担当、最新照合日は未取得。照会未送信。HQ未検証。 |
+| CORE | 739a8210b73e4b77f77ab9cfbb270472267665ea | 8f719038fd42a02857e64ade4905da9c9c579cf0; core.md blob 0e7dcc39a4ab038ef52fe29680fc298efd98130c | 提示SHAは現先端の祖先。巡回141/142を実読。01–07の文書/空様式整合を再点検、実機原票11群・owner/claim未取得、CMD1020 BLOCKED。HQ cutoffはf855fccで現8f7190は未検証。 |
+
+HQ a550の独立検証表に記載された部門版は、巡回142の現先端より前である。したがって今回の各返却は部門自己点検の記録として集約し、HQ検証済みと拡張しない。clarify02項目4の本文tip確認と末尾未取得行の矛盾・作成者訂正未確認を維持。判定変更/PASS格上げなし。STOP/HOLD50維持。job変更・再有効化なし、対外送信なし。
