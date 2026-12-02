@@ -189,3 +189,15 @@ Estimated active time for all listed steps: about 1.7–4.3 hours including opti
 upstream operator-packと固定kit filesは変更せず、文書/CSV/templateのみを更新した。判断が必要な群1/7/10の送付範囲と不十分な場合のstatusを記録し、推測によるPASSは不可とした。原票11群はすべて未取得。CMD1020 BLOCKED、STOP/HOLD50を維持。実機操作、定期job変更/新規作成、対外送信なし。
 
 やりのこしたこと: 送付セットを承認済み私有経路で担当者へ渡し、戻った原票11群を改訂手順・様式で検証すること。群10 supporting sourceの提供可否と、群1/7のrestricted transfer/attestationを実際の受領時に確認する。現行claim/ownerとjob状態の正規source read-only照合も未実施。
+
+## 2026-12-02 — HQ最新レビュー後のCORE残件・受入表
+
+開始時に `git fetch origin` を実行し、`codex/hq-return@98dfd60b5b3051f736bd67ca800d4e82330584cb`、`codex/build-out@8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce`、`codex/core-return@f3fc1c077b6cf93d30a2f8748013660d943d64fe` を取得した。HQ返却全文のCORE関連箇所とbuild-outの `FINAL-v2.md`、`checklist-proposal.md`、`registry.md`、`jobs-dossier.md`、既存CORE返却資料を実読した。HQの確認は文書・様式の整合性範囲であり、Windows原票受領、実機状態、current claim/owner、job receipt/auditの実証ではない。
+
+HQのCORE関連指摘と未反映事項を [個別未取得事項・担当取得経路一覧](core-windows-send-set/06-HQ未取得原票_担当取得経路一覧.md) に項目別で反映した。原票11群それぞれについて、必要原票/形式、責任役割（担当者名/current claimは未取得）、正規取得先またはlocator未取得、私有取得経路、未取得理由/再開条件を明記した。加えて、既存CORE job state・delivery receipt・設定監査履歴を別項目にし、責任役割とread-only取得元を記載した。確認資料にない名前、path、job IDは補っていない。
+
+群1/7/10は [HQ最終確認表](core-windows-send-set/07-HQ最終確認表-群1-7-10.csv) に独立gateとして整理した。群1はversion/claim、manifest、deployed bytesをfile単位で分け、承認済みprivate transferのbytesがなければ再hash合格にしない。群7はlocal hash reportと対象CMD1020 original bytesを区別し、bytesまたはrevision/full hashを結ぶ信頼できるattestationのいずれもない場合は`received-unverified`かつCMD1020 BLOCKEDを維持する。群10はFLEET snapshot、mapping、corroborating recordsを別々に照合し、source linkageがなければpassにしない。表は全行未取得であり、個人情報・認証情報・顧客情報・raw原票は公開repoに記録しない。
+
+送付セットのREADMEと表紙に新しい一覧・表を組み込み、出典pinを今回取得したbuild-out先端に合わせた。同梱read-only kit 10ファイルのGit blob同一性を再確認した。CSV列数を構文検査し、改訂文書に対して `git diff --check` を実施した。Windows原票は未取得。実機操作、jobの変更/新設/再送、対外送信は行わず、STOP/HOLD50を維持した。
+
+やりのこしたこと: 原票11群の到着後に項目別受入表を実証適用すること。群1の制限付きbytes受渡可否、群7の原本または信頼できるattestation、群10のsnapshot/mapping根拠sourceを取得し照合すること。current claim/ownerと既存job状態・receipt/auditの正規source read-only確認も未実施。
