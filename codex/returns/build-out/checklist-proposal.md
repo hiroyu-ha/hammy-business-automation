@@ -593,4 +593,4 @@ HQ P176 d98918c98c2b5f1b5f3cc9cdd66d489f7dfb01f3（codex/returns/hq.md blob d10a
 
 追記: 最終ref再測定後のB1 P181 `dbb1d6df6d37cb4621c5c0ee46ab65a29942352b`（`codex/returns/businesses-1-15.md` blob `d0a50d32c66b2dbae7039031a74233a95245d587`）も実読。B04/B06原票等の未取得は解消していない。判定同期のみを維持し、項目変更/PASS格上げなし。
 
-追記: B51 P182最小返却 `51bc45936505c9c26994987cb3827931ef398783` / `codex/returns/businesses-51-100-patrol182.md` blob `c40ecdd` をpush後到着分として全文実読。原票・owner/claim未取得で判定根拠を追加しない。項目変更/PASS格上げなし、HOLD50維持。
+追記: B51 P182最小返却 `51bc45936505c9c26994987cb3827931ef398783` / `codex/returns/businesses-51-100-patrol182.md` blob `c40ecdd354fefdf0ce2b58ecf36a2a77a32199a0` をpush後到着分として全文実読。原票・owner/claim未取得で判定根拠を追加しない。項目変更/PASS格上げなし、HOLD50維持。

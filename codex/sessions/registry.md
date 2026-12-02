@@ -1526,4 +1526,4 @@ ACK状態は本返却の実読範囲を超えて更新していない。未取�
 
 追記: 最終再測定後にB1もP181へ前進。`codex/businesses-1-15-return` @ `dbb1d6df6d37cb4621c5c0ee46ab65a29942352b`、`codex/returns/businesses-1-15.md` blob `d0a50d32c66b2dbae7039031a74233a95245d587`。本文を実読し、HQ P178検証cutoff後着として区別した。ACK追加なし。
 
-追記: push後に到着したB51 P182最小返却を確認。`codex/businesses-51-100-return` @ `51bc45936505c9c26994987cb3827931ef398783`、`codex/returns/businesses-51-100-patrol182.md` blob `c40ecdd`。全文実読。GitHub API一覧参照のみの環境だったとの返却記録で、B63/B86/B96/B97/B73/item08の原票・owner/claim・受入証跡は未取得。HOLD50維持。ACK/業務原票取得へ読み替えない。
+追記: push後に到着したB51 P182最小返却を確認。`codex/businesses-51-100-return` @ `51bc45936505c9c26994987cb3827931ef398783`、`codex/returns/businesses-51-100-patrol182.md` blob `c40ecdd354fefdf0ce2b58ecf36a2a77a32199a0`。全文実読。GitHub API一覧参照のみの環境だったとの返却記録で、B63/B86/B96/B97/B73/item08の原票・owner/claim・受入証跡は未取得。HOLD50維持。ACK/業務原票取得へ読み替えない。

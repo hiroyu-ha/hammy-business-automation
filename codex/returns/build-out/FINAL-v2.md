@@ -1814,4 +1814,4 @@ HQのP178検証は既存Git資料を対象とする独立文書検証であり�
 
 ### push後の最終確認で到着した事業51–100 P182
 
-push後の `ls-remote` で事業51–100が `0dc48adab639e0a43a2d4d0895d27dd6c5b3f3bc` から `51bc45936505c9c26994987cb3827931ef398783` へ前進していたためfetchし、新規文書 `codex/returns/businesses-51-100-patrol182.md` blob `c40ecdd` を全文実読した。本文は巡回182の最小要旨で、作業環境が使えずGitHub APIでbranch一覧を見た旨、HQ P178/構築P180とP181 cutoff後着、B63/B86/B96/B97/B73/item08の正規原票・owner/claim等が未取得であること、HOLD50維持・判定変更なしを記載。これは内容の自己申告であり、原票や現owner/claim、受入証跡の取得ではない。後着として今回登録し、HQ独立検証済みとは扱わない。
+push後の `ls-remote` で事業51–100が `0dc48adab639e0a43a2d4d0895d27dd6c5b3f3bc` から `51bc45936505c9c26994987cb3827931ef398783` へ前進していたためfetchし、新規文書 `codex/returns/businesses-51-100-patrol182.md` blob `c40ecdd354fefdf0ce2b58ecf36a2a77a32199a0` を全文実読した。本文は巡回182の最小要旨で、作業環境が使えずGitHub APIでbranch一覧を見た旨、HQ P178/構築P180とP181 cutoff後着、B63/B86/B96/B97/B73/item08の正規原票・owner/claim等が未取得であること、HOLD50維持・判定変更なしを記載。これは内容の自己申告であり、原票や現owner/claim、受入証跡の取得ではない。後着として今回登録し、HQ独立検証済みとは扱わない。
