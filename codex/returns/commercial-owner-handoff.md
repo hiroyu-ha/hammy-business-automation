@@ -193,3 +193,18 @@ HQ `codex/hq-return@55bb2d8c1a680496d8bf7b8c5be32a317facede2`（`codex/returns/h
 自部門返却 `codex/commercial-return@a5f2d45...` のhandoff blobは `15fcda444ce880730b6eb8691593ec02648287df`。フォームURLとref表示は両方とも `codex/build-out@8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce` を指し、path `codex/returns/build-out/commercial-reference-request.md` のblob `274cbb1d3a272bfb36a1714e341632c129e51793` と一致する。履歴ref `e33df7a4336bda8485daa2e1594cbc8ad36c6f65` にも同path・同blobがあるため、内容は同一でも修正前の参照表記が異なっていたことを確認した。
 
 FINAL-v2は、e33df7aの歴史時点のblob `5f2caa4ef560001aff5190563a553c4b8df7f6f7` と、取得した現行build-out先端8d59eabのblob `6ee9613d7fe7b450dec7c1f29c534f27c560a1a5` を分けて記載している。参照URL/refと版区分は実treeに一致する。正規tracker、owner、最新照合日は未取得のまま。照会未送信、STOP/HOLD50維持。
+
+
+## 巡回132 — HQ後続確認・tracker照会経路の再確認（2026-12-02 JST）
+
+HQ `codex/hq-return@fe7a5a16feb5568189c3eaeea0fbf8569419401c`（`codex/returns/hq.md` blob `c2bd8f524e3fd09e8871362e2468863893963adb`、全660行読了）の巡回131商業行は、handoff参照修正を「修正済み（一致）」と確認した。修正後a5f2d45のフォームURL/refはいずれもbuild-out `8d59eab...`、path/blobは `codex/returns/build-out/commercial-reference-request.md` / `274cbb1...`。e33df7aと8d59eabの両方で同じフォームblobを確認した。HQは8d59のフォーム本文を読んだ一方、FINAL-v2はblob `6ee9613...` のtree上の識別確認にとどまり、本文の確認はしていない。
+
+### 未取得状態・持ち主・取得経路
+
+| 未取得項目 | 持ち主（役割） | 経路・現在の確認状態 |
+|---|---|---|
+| 正規trackerの正式名称・参照先・タブ・照合欄またはログ | FINAL-v2が指す正規tracker owner。別担当が管理する場合は正規表/照合ログの閲覧権限者。実名・担当者の同定は未取得 | 候補dashboardは過去のSheets connector限定検索で到達したが、正規性は未確認。本ターンではconnectorへ再接続していない。ownerがFINAL-v2の正規先を確認し、同じ候補なら公式照合欄/ログへ、別資料なら正式名称・参照先・タブ/欄またはログ識別情報を示す経路 |
+| 最新照合日（JST） | 正規tracker ownerまたは照合ログ閲覧権限者 | 当該正規原典の照合日欄または公式ログを確認して返す。最新日自体は未取得。更新時刻・候補検索のヒットから推定しない |
+| 照会文 | 同上 | 本handoffの「依頼2」に完成形のstatus-only文面と返却形式を記載済み。送信していない |
+
+受領後は本部が、参照先の正規性とFINAL-v2との対応、回答者の権限、照合欄/ログが示す実日付、JST形式を確認する。根拠不十分・アクセス不可・日付記録なしは未取得のまま扱う。案件行や顧客情報は返却に含めない。
