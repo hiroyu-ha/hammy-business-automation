@@ -1379,3 +1379,32 @@ HQ巡回144の範囲確認でも、下表の原票・現owner/claimは新規取�
 STOP/HOLD50を維持。対外送信・応募・投稿・納品なし。定期jobの変更・新設・実行・再送、本番配備、判定変更、PASS格上げなし。未取得項目は未取得のまま記録する。
 
 **やりのこしたことは？** B63/B86/B96/B97の完全revision・正式適用decision・現owner/claim/QA原票、B73の現spec/$ref closure/adapter/deploy/owner/claim/I-O/acceptance、全50件item 08の一次記録を権限あるcustodianから取得・照合することが残る。HQは`94671e7…`の文書差分を限定検証済み、build-outは同先端を巡回144へ集約済みだが、今回巡回145追記`818b6c4…`以後は両者未検証・未集約である。
+
+## 本部巡回146 — 独立自己点検とDrive取得経路の再確認
+
+### fetchした先端・HQ/構築の到着状況
+
+開始時に `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行。fetch後もHQは `feaff780bd2fe37a72838f4a069c5a5ed1d81925`、build-outは `0492c3c55d00cfa68fe06cc6395686785c73ea21` で、新しい巡回145返却はこの取得では確認できなかった。自部門先端は巡回145 `5a3c8cf4689c43faf234e1102f91bb3bbf358530`。本部からの「HQ/構築巡回145実行中」という連絡と、今回Gitから読めた完了返却を分けて記録し、到着待ちにはせずDrive原票の読取を進めた。
+
+従って今回の基準時点でも、HQの巡回144検証は自部門94671e7の巡回143差分まで、build-out巡回144集約も自部門94671e7までである。直前返却 `5a3c8cf…` と今回巡回146追記は両者の対象外。HQ/構築巡回145は未取得・未読であり、実行中という状態は本部連絡によるものとして記録する。
+
+### 試したDrive経路と到達結果
+
+Drive検索、既知IDのmetadata、本文fetch、revision listをread-onlyで試した。検索は候補探索であり、0件や無関係な結果はDrive全体に原票が存在しない証明とはしない。
+
+| 対象 | 試した経路・読めた範囲 | 取得できなかったもの／次のcustodian経路 |
+|---|---|---|
+| **B63** | Drive検索 `B63 owner claim overlay v54 v69 v78` は0件。既知IDのv54 `1NyRp4oLd9PmtChT7rW7jkFmw3YDvrgvz` とv78 `1kq7ZMbrQQ15y-wjFdes0fRkq0Aa8FQAI` はmetadataと本文を取得。v54のrevision listは1件、`previousRevisionId`なし。 | v54/v69/v78全revision/hashとB63固有の正式適用・採否decision/eventは未取得。portfolio overlay custodianから履歴とdecision ledger locator、HQ owner-ledger custodianから現B63 owner/doc_convert maintainerを取得し、権限あるDrive/Git監査・業務systemからclaim、現commit/deploy hash、正規I/O、独立acceptanceをread-only取得する。 |
+| **B86** | `B86 owner claim overlay v41 audit v40` 検索は0件。v41 `1ZCWVJz0curoiljWdMGtoMKtphGCNpDBs` とaudit v40 `1m92RJqEkgBHp75cQNaocWywpNQZAQv23` はmetadata/本文を取得。v41 revision listは1件、`previousRevisionId`なし。 | v40→v41→v43の完全revision/正式適用event、現owner/claimとQA原票は未取得。overlay custodianから版履歴とdecision ID、owner-ledger custodianから現owner/semantic QA担当を特定し、claim・QA・独立受入記録を権限ある正規QA/Drive記録から取得する。 |
+| **B96** | `B96 owner claim overlay v43 queue v34` 検索は0件。overlay/index v43 `1AZA3chp4Jh8uM_kWNHzKATDBK4zTjral`、audit v26 `1wiARkPfZD3aA9GEe-QTrP9cxFRcNGrjg`、queue v34 `1-uGeT8ILLhGuqxSjFWUezNP_5QpPk51W` のmetadata/本文を取得。v43 revision listは1件、`previousRevisionId`なし。 | B96 matrix行の完全履歴・採否/正式組込みdecision、現owner/claim、受入記録は未取得。matrix/overlay custodianからrow 96のdecision IDと履歴、owner-ledger custodianから現owner/受入責任者を特定し、audit/queue/acceptance原票を同一record IDでread-only結合する。 |
+| **B97** | `B97 owner claim overlay v50 acceptance` 検索は0件。v50 `10lR7UXIq1XCf1qgp9TFMFVWVWuLeAI0S` とresearch v50 `10mBR6EISZXo-Y8dbNVowDfWQfgT-VKBJ` はmetadata/本文を取得、code `11-RigMRLNDwK8yQgwdfSiKlduegySAF6` はmetadataで所在を確認。v50 revision listは1件、`previousRevisionId`なし。 | overlay履歴・正式採否decision、現owner/claim、private candidate/root acceptanceと保管責任者の原票は未取得。overlay custodianとowner-ledger custodianが担当roleを特定し、非公開の権限付き経路からdecision/claim/hash/acceptanceだけをread-only取得する。codeファイル本文は今回取得していない。private内容/locatorは公開返却に記載しない。 |
+| **B73** | `B73 current OpenAPI spec owner claim adapter` は0件。`B73 spec`は2件、`B73 adapter`は1件の候補を返したが、結果タイトルからB73現行仕様/adapter原票と識別できなかった。`OpenAPI`検索結果も、今回の確認でB73に結び付く原票を特定しなかった。Drive master v81 `1ENyvkezDJJZXmyDb0-S3u7_0_kyyLqnF-a8lNvCH_xY` はmetadataと本文（452,788文字）を取得。更新metadataは`2026-12-02T16:16:11.434Z`。revision list応答は111件（最新応答ID 130）だったが、この読取では版差分を全件比較していない。 | master v81はaudit overlay indexであり、B73現行OpenAPI束・推移的`$ref`の実体/解決版・現adapter/deploy原票・現owner/claimとacceptanceの独立証明にはならない。検索0件/曖昧候補のため原票は未特定。HQ owner-ledger custodianに現B73 owner、spec/API custodian、adapter maintainer、deployment-record owner、claim owner、独立approverを特定してもらい、各原票を権限付き非公開read-only経路で取得する必要がある。 |
+| **全50件 item 08** | `CURRENT_EVIDENCE_51_100_v81`検索はraw snapshot JSONではなく `20261128_1038_MASTER_HANDOFF_51_100_v81.md`を返した。同handoff本文8,304文字をfetchしたが、item08/最新進捗/次action一覧を含まなかった。別検索 `businesses 51-100 status next action` は16件（MASTER_HANDOFF候補等）、`51 100 progress` は20件の混在候補で、正規の50行最新status表を特定しなかった。raw JSONは既知ID `1mTd291GRBglgo7k9pJNtJm3f06djN8ad` をmetadata確認後、raw download file reference経由で取得・parse。 | JSONは50行、as-of `2026-11-28T10:34:45+09:00`。全行に`source_refs`/`review_source_file`/`source_review_details`/`next_concrete_action`がある一方、row別の現owner/claim欄と確認日・最新進捗欄はない。snapshot全体のas-ofや提案されたnext actionはitem08の最新一次recordそのものではない。HQ/portfolio owner-ledger custodianが50 ownerと各正規status source/custodianを特定し、各担当から確認日(JST)、最新status、canonical record ID/locator/version/hash、次actionと責任roleを同一事業IDで示す原票をread-only取得する。 |
+
+4つのoverlay IDのDrive revision listが各1件を返した観測は、APIが今回返した範囲に限る。これを全履歴が存在しない根拠にしない。JSON snapshotでB63/B86/B96/B97/B73の各pointerは順にv54/v41/v43/v50/v43、各5行はsnapshot時点で`formal_commercial=HOLD`、`formal_complete=false`、`production_applied_by_this_work=false`。これは2026-11-28時点の記録で、現在のowner/claim、正式適用、実行結果の判定には拡張しない。50行すべての最新item08原票は引き続き未取得。
+
+### やりのこしたこと・境界
+
+未取得は、4 overlayの完全履歴・正式適用判断・現owner/claim/QA、B73の現在のspec/$ref/adapter/deploy/owner/claim/I-O/acceptance、50事業の最新item08一次recordである。custodian名は原票で確認できておらず、表記は担当roleに限る。HQ/構築巡回145は今回fetch時点で未到着。STOP/HOLD50維持、対外送信なし、判定変更・PASS格上げなし。商業実行、本番配備、定期job変更・新設・実行・再送もしていない。
+
+**やりのこしたことは？** 各custodianの特定と、表の原票を権限ある経路で取得して事業ID・版/hash・確認日・適用判断・現owner/claimを独立照合することが残る。今回fetchでHQ/構築の巡回145を取得できなかったため、到着後にそれぞれの検証・集約cutoffを再確認する必要がある。
