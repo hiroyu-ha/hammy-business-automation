@@ -2045,3 +2045,33 @@ STOP/HOLD50維持。判定変更・PASS格上げなし。対外送信・応募�
 役割名は取得経路であり、named ownerの特定ではない。STOP/HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。本番書込みなし。定期job変更・新設・再送なし。未取得は推測で補っていない。
 
 **やりのこしたことは？** B16 `6bd7a73`のHQ検証と構築集約は未確認で、構築巡回167集約も未到着。5件のcurrent row/key・named owner/claimと上表の業務一次原票を各custodianからread-onlyで取得すること。B41/45は権限者decision原票が届くまで状態を確定できない。
+
+## 2026-12-03 JST — 本部巡回169（HQ巡回167・構築巡回167集約の照合）
+
+### 開始時ref・fetch・実読範囲
+
+開始時に`git ls-remote origin refs/heads/codex/hq-return refs/heads/codex/build-out refs/heads/codex/businesses-16-50-return`を実行し、HQ `ed123faff1e4a714f046f54623a56fc914720992`、build-out `79cdb375978acac6a66d406c57697020ee755f07`、自部門`9132212c2e71098d49c442b0a574436b8a25f610`を取得した。明示refspecでfetchし、fetch後のrefと再度の`ls-remote`が一致することを確認した。build-outの先端は巡回167集約で、巡回168集約のcommitは今回の取得時点で未到着。
+
+| 資料 | 読んだpath / blob | 読了範囲・確認結果 |
+|---|---|---|
+| HQ巡回167 `ed123fa` | `codex/returns/hq.md` / `699e08c72200efbda6440f8838de2c0ec5b02526` | commit差分の巡回167節全文を実読。B16 `6bd7a73` / blob `d233bdcef2792bf829ba4bad160d7d5588574ba0`を文書/path/blob照合の対象に含む。業務原票、現行claim/owner、receiptの独立確認ではない。 |
+| 構築巡回167 `79cdb37` | `codex/returns/build-out/FINAL-v2.md` / `e5619e888e1028df07f2fda087f45b58d21de793`、`codex/sessions/registry.md` / `366d0944668129be9f30afcdbfe510fbc6894303` | 巡回167のcutoff集約・後着表を実読。FINAL-v2の主cutoffはB16 `6bd7a73`。後着表にはB16 `9132212` / blob `73ffd92bd5dcf9a0a16079f72f70ea127e68c64a`が読了済みの追加返却として記載される。これはcutoff後の追補であり、主cutoffへ遡及させない。 |
+| 自部門最新 `9132212` | `codex/returns/businesses-16-50.md` / `73ffd92bd5dcf9a0a16079f72f70ea127e68c64a` | 巡回168追記の差分全文を実読。特別5件の現行row/key、named owner/claim、一次原票未取得と取得経路を再確認。新たな業務原票は含まれない。 |
+
+検証範囲を区別する。HQ巡回167のB16 cutoffは`6bd7a73`で、現在先端`9132212`（巡回168）はHQ検証後着。構築巡回167の主cutoffも`6bd7a73`だが、79cdbの後着追補には`9132212`の文書読了とblobが登録されている。従って`9132212`はHQ未検証だが、構築文書の後着記録では読了済み。構築巡回168の独立した新集約commitは未到着である。
+
+HQ巡回167は、旧build-out c64のFINAL-v2にB51 `78732b5`参照がある一方で同commitのregistryに対応行がない差も指摘した。最新build-out `79cdb`のFINAL-v2/registry追記で現在の集約索引が更新されたことと、過去のc64時点の不一致があった事実は分けて記録する。c64時点の差を遡って解消済みとは扱わない。
+
+### 特別5件 — 未取得原典・named owner/claimの自己点検
+
+| 事業 | 未取得の原典・必要項目 | 持ち主・取得経路 |
+|---|---|---|
+| B20 | current claim-ledger row/key・更新時刻・named owner/claim。本番writer repo/ref/path/commit/hash・API・sheet/tab/range/guard。本番append/update audit ID・時刻・actorとappend済み/保留の処分。 | HQ claim-ledger custodianからcurrent locatorと登録ownerを取得。登録owner経由でwriter custodianを特定し、配備情報を取得。Sheets監査custodianから本番編集履歴をread-only取得。v76は匿名QAの非本番資料で、本番writerの証拠ではない。 |
+| B35 | B35固有current claim event/row・named owner、受付request/payload/schema/version/scope、output/destination、同じIDのrecipient receipt ID/time、retry/correction/cancel履歴。 | HQ claim-ledger custodian→B35登録owner→正規intake/delivery custodianから、同一B35 IDの受付からreceiptまでの記録を取得。 |
+| B44 | B44固有current claim event/row・named owner、受付request/input-output schema/version/scope、destination、同じIDのreceipt ID/time、retry/correction/cancel履歴。 | HQ claim-ledger custodian→B44登録owner→B44 intake/delivery custodianから、B44 ID固有の記録を取得。B35の記録を流用しない。 |
+| B41 | current status row/key・時刻・named owner/claim、権限者decision ID・日付・基準・根拠。移管時は送出claim、受入claim/acceptance。 | HQ status/claim custodianからlocatorと登録ownerを得て、権限あるB41 decision holderから一次decision/移管原票を取得。終了・脱落・継続は未判定。 |
+| B45 | B45固有current status row/key・時刻・named owner/claim、権限者decision ID・日付・基準・根拠。移管時は双方claim/acceptance。 | HQ status/claim custodianからB45 locatorと登録ownerを得て、権限あるB45 decision holderからB45固有のdecision/受渡原票を取得。B41記録は代用しない。状態は未判定。 |
+
+上記役割名は取得経路であり、named ownerの判明を意味しない。STOP/HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品、本番書込み、定期job変更・新設・再送なし。未取得は推測で補っていない。
+
+**やりのこしたことは？** B16 `9132212`はHQ巡回167のcutoff後で、HQ検証は未実施。構築巡回167の後着記録は確認したが、構築巡回168集約は未着。特別5件のcurrent row/key・named owner/claimおよびwriter/audit、受付I/O/receipt、権限者decision/受渡原票を各custodianからread-only取得すること。B41/45の状態判定は権限者decision原票が届くまで保留。
