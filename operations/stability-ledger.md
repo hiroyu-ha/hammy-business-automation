@@ -688,3 +688,11 @@ B1巡回159返却（`businesses-1-15-return@036477b2afc2dea92a127ba561d85179ba3e
 - 配信・重複: 全7 delivery unknown。宛先receipt/受領適用は未取得、stable keyによる独立重複照合なし。重複未確認。
 - 復旧・操作: 復旧event履歴は未取得。read-onlyのみでjob変更・新設・再有効化・手動実行・再送なし。
 - 7日安定: 認定しない。full firing history・receipt・重複照合が不足。
+
+### 2026-12-03 06:59 JST — 巡回174、既存7 IDの当日実測（read-only）
+
+- 時刻・入力: 2026-12-02 21:59:58 UTC（2026-12-03 06:59:58 JST）時点。既存7 exact job IDを各1回`automations_peek`で確認。6件enabled/active、11月集中ID `6b0637c0d84c81918b39426079e2bdbe`はdisabled/finished。新規・変更・再有効化・手動起動・再送なし。
+- 当日発火と結果: JST 12/03分として最新表示上、51–100 job `6b05b6cd1e708191a9afb52a252cdfbe` run `949642b3-9be0-8326-8ecb-af609fb62a2a`（scheduled 06:09:49 JST、started 06:05:23 JST、completed 06:08:31 JST）と、15事業 job `6b05900f418481918dd2d08bec65ef5a` run `0390d2a4-33f8-8321-a582-9e9224acf96f`（scheduled 06:45、completed 06:46:56 JST）を確認。両runともlatest result ID一致・recorded completed・failure=false。ただし51–100の取得値はscheduledよりstarted/completedが前で、時刻順が不整合。管理画面の全run履歴で再確認が必要。残る5 IDのlatest runは前日JSTまたは11/30で、詳細はjobs-dossier巡回174表。
+- 網羅性・重複: latest-only viewのため当日全発火・全結果は確定しない。7 IDの表示run IDが異なることだけではdownstreamの重複有無を証明しない。recipient receiptおよびrun IDとstable operation/idempotency keyを結ぶ宛先側監査なし、重複未確認。
+- 復旧: peek表示で新たな復旧イベントは確認できない。完全な履歴は未取得のため復旧有無は確定しない。
+- 7日安定: 認定しない。7日連続の全発火・結果回収・receipt・重複独立照合が不足。

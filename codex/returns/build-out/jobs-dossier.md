@@ -576,3 +576,19 @@ This is a point-in-time latest-run view, not full run history. The 15-business j
 ### 2026-12-03 06:51 JST — 巡回173の結果再確認
 
 06:51:13 JST（21:51:13 UTC）に既存7 IDをread-onlyで再peek。6 active/enabled、集中jobはfinished/disabledで不変。15事業job `6b05900f418481918dd2d08bec65ef5a`はrun `0390d2a4-33f8-8321-a582-9e9224acf96f`が2026-12-02 21:46:56.446808 UTC（2026-12-03 06:46:56.446808 JST）にcompleted。latest result IDも`0390d2a4-33f8-8321-a582-9e9224acf96f`で一致、failure=false。残る6件のlatest run IDs/結果は06:46 JST表から変化なし。deliveryは7件全てunknown。全履歴、設定監査、宛先receipt/recipient受領、stable key重複照合は未取得。job操作なし。
+
+## 2026-12-03 06:59 JST read-only再確認（巡回174）
+
+出典: `automations_peek(jawbone_id)`による既存7 ID各1回の管理記録取得。実行・再送・設定変更なし。全件でlatest run IDとlatest result run IDが一致し、recorded status `completed`、failure表示なし、delivery status `unknown`。この画面はlatest-onlyで、全履歴・全日の発火網羅・受取側処理は示さない。
+
+| Exact ID | 現状態/周期の表示 | 最新run（scheduled JST / completed JST） | 確認限界 |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | enabled / daily 09:00, 15:00, 21:00 | `c3b5b8f2-3ffc-8331-b861-48f003a4fccc`（12/02 21:00 / 21:01:52） | receipt・全履歴・適用operation ID未取得 |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | enabled / hourly | `949642b3-9be0-8326-8ecb-af609fb62a2a`（scheduled 12/03 06:09:49、started 06:05:23、completed 06:08:31 JST。scheduledより前に開始/完了の表示で時刻順不整合） | 同上 |
+| `6b0637c0d84c81918b39426079e2bdbe` | disabled/finished / hourly、11/30終了 | `5159a553-8018-8332-a65a-06faa58a1a75`（11/30 23:00 / 23:07:57） | disable audit・履歴receipt未取得 |
+| `6b0613a89ce081918c5eafe9357893c6` | enabled / daily 09:30, 15:30, 21:30 | `b45aece3-3484-8326-811a-2f88f4592fda`（12/02 21:30 / 21:37:07） | receipt・全履歴・適用operation ID未取得 |
+| `Automation_ef584e3760788191bc70294b263500b4` | enabled / daily 08:00 | `22178f02-ec7c-832b-badd-2929b36229ec`（12/02 08:00 / 08:07:45） | 同上 |
+| `6b05ba93e590819189c44d2e0b766710` | enabled / daily 09:00, 15:00, 21:00 | `38266c06-2bec-832b-8776-73ec72620f1c`（12/02 21:00 / 21:00:16） | 同上 |
+| `6b05900f418481918dd2d08bec65ef5a` | enabled / hourly at :45 | `0390d2a4-33f8-8321-a582-9e9224acf96f`（12/03 06:45 / 06:46:56） | 同上 |
+
+JSTの当日表示runは少なくともB51 hourlyと15事業hourlyの各1件を最新値で確認。B51表示のscheduled/start/completed時刻には順序不整合があるため、成功時刻の解釈は保留し、全run history画面が必要。latest-onlyのため、それ以外の当日発火の有無や網羅性は確定しない。重複は宛先側のstable operation/idempotency key監査を欠くため未確認。閉じる取得物は既存管理画面のrun history（全run ID・予定/開始/終了・状態・result）、settings/audit画面（timezone・RRULE等・変更/無効化履歴）、delivery panel（destination・delivery status・時刻・receipt ID）、recipient側activity（run IDと適用operation key・受領/拒否/重複結果の結合記録）。いずれも読み取り専用。

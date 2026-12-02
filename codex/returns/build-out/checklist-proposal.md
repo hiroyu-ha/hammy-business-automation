@@ -522,3 +522,9 @@ HQ `b570c3662cd8e32553a37a0a8dd8bb01c177ced2` / `codex/returns/hq.md` blob `b751
 最終再fetchでB1 P173 `05db324240f913ca96804909f70a3066815e15ef` / blob `629d23eeb5f75a515a27662f8ee5549683b25715`、B51 P173 `76e57d8e2bc3e60d9d46339cfd0469ec34144531` / blob `0afc4eee7992313aaf4865eb15bc0e48b434621a`を実読。両返却はHQ171 cutoff後着、build-out172にも未登録。業務原典による新しい判定材料なし。チェックリスト本体同期を維持、判定変更/PASS格上げなし、HOLD50維持。
 
 最終cutoffでP174先端を実測・実読した: B16 `bed00cf6c6cb4a7546705d3cbffefd42744b968c` / blob `0024cfc8a8596914b06c2b42cc2cd5376c2cd06f`、commercial `cc82b8673f7ae25553d71cbb2f587bca28ce025e` / blobs `3969ea8191f6050cc81e9f2a46aa762bad38320e`, `0aaf3a18ca8be641daa10ea8937dbffd5195b82a`, `405ffb4ccfadff8662d09afccd811f12efe49b4b`、CORE `1fe69e6e49c37c603d944356891fcda10b2a3964` / blob `923f1e5586cf47d44fd355438254cbf49709f745`。P174はHQ171 cutoff後着。B1/B51 P173もHQ後着として登録。新しい業務原典なし。提案判定は本体同期のまま、変更/PASS格上げなし。
+
+## 巡回174同期確認（2026-12-03 JST）
+
+参照: HQ巡回172 `26082fe9629c415c0bde3968360f328439780d34` / `codex/returns/hq.md` blob `1a8c7e1a2fd0fd099fb10d607a4fc08fb6cafd06`。HQがGit文書/path/blobの範囲で照合したのはB1 P173、B16 P174、B51 P173、商業P174、CORE P174。作業中後着のB16 P175 `3d6612b39fd8bb6d185e543a74ffb14298e304da`、B51 P174 `c6aee4306367e0bb0f781f5e27aa21dfd4f2cb56`、商業P175 `67d2d5dc694a4d2e606cd6bf5eeb4c094ff74cd7`、CORE P175 `d8d69afac1f5e207b8d7b52c2743f905d01d320c`はHQ172 cutoff後着で未検証。新しい業務原典による判定根拠は確認していない。本体との同期を維持し、今回の判定変更・PASS格上げは0件。STOP/HOLD50維持。
+
+再fetch後着した事業1–15 P174 `5459ac781689426801377622f833b13d51cb76b9`（`businesses-1-15.md` blob `358ececb310aff040011f593b101b7ba4a168f89`）も実読。HQ172 P173照合後の追補で、B04/B06 owner/claimと注文から受領までの原票、job/CMD1020/clarify証跡は未取得と明示。新しい業務原典に基づく判定根拠はない。提案は現行本体と同期のまま、判定変更/PASS格上げなし。
