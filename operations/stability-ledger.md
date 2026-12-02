@@ -348,3 +348,12 @@ The seven-day window still needs six more consecutive daily records, actual deli
 
 ### Same-day recheck — 2026-12-03 00:40 JST（巡回139）
 既存7 IDをread-onlyで再確認。状態は6 enabled/1 disabled。6件は前回記録のlatest run/result表示を維持。15事業収益化ID 6b05900f418481918dd2d08bec65ef5a は新run 5de971a4-eb70-832d-ab59-b6514ba5ca34を表示: scheduled 00:45、started 00:40:29、status=in_progress、completed/resultなし。latest_resultは旧run 08a5d005-5470-8322-8cfd-51bf58a58e95のままなので、新runの結果とは扱わない。delivery unknown。重複は下流auditとの結合がなく未確認。これは当日内の追加記録で、安定日を新たに数えず、7日安定認定もしない。job変更・新設・再有効化・手動実行・再送なし。
+### Same-day recheck — 2026-12-03 01:04 JST（巡回141・既存7 ID）
+
+同日再確認として、既存7 IDへ個別peekをread-onlyで実施。run ID・時刻・状態・delivery unknownは codex/returns/build-out/jobs-dossier.md 巡回141を参照。今回の表示は6件enabled・1件disabled/finished。51–100 jobは00:09 run completed、15事業収益化jobは00:45 run completed。残る最新表示は12/02の5件と11/30集中job。7件すべてdelivery unknown。peekの最新表示であり完全な発火履歴ではない。
+
+**当日発火と結果:** 表示上、12/03に51–100 job（run f871a704-f00c-8332-b305-3ff1345c0cc6）と15事業収益化job（run 5de971a4-eb70-832d-ab59-b6514ba5ca34）の2件を確認。両方completed、run/result ID一致、failure=false。全発火が表示されるとは限らず、当日の全発火数は確定しない。
+**重複:** run IDは区別できるが、宛先側の安定業務ID/idempotency keyと適用監査を照合していない。重複有無は未確認。閉じる情報源は権威ある宛先のactivity/auditと各run履歴を結ぶ記録。
+**配信receipt・設定監査:** 7 IDすべて未取得。各既存IDのdelivery detail（宛先、結果状態、送達時刻、receipt/message ID）とsettings/deactivation auditが必要。
+
+同日内の補助記録であり、安定日の追加・7日連続認定ではない。job変更・新設・再有効化・改名・手動run・再送なし。STOP/HOLD50維持、対外送信なし。

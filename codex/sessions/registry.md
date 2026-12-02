@@ -601,3 +601,19 @@ clarify codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8 の返�
 clarify sourceは d07cf33023b5ab6ce59e307b4acc97acbb995cc8 / codex/returns/02-history-jobs-cmd1020.md blob 5fdb5184cf707299728e1dd0c491df254c274f7a。tip確認の本文と末尾の項目4未取得行の併存、およびd07以降に修正commitがないことを確認。本文記載の過去tip事実、文書矛盾、作成者による訂正状況を別々に記録。現在のhama-skills-md tipをこの巡回でライブ再確認していない。
 
 feat checklist sourceは7c5bc3676093a65d7c60865734f8ca683a3f5dc5。提案は本体に同期した状態を保ち、判定変更/PASS格上げなし。全未取得、STOP/HOLD50、対外送信なし、mainへpushなし。今回のsource summariesは部門自身の記録に帰属し、Drive原票を本集約で独立取得したかのようには扱わない。
+巡回141でも feat/initial-handover-index の項目判定本文を読取確認した。acceptance/checklist-20.md blob dd1b16165bcaf1d9b6c787953464a0cf4548dd1e、tip 7c5bc3676093a65d7c60865734f8ca683a3f5dc5で項目02・19 PASS、判定変更なし。
+
+## 2026-12-03 01:04 JST — 巡回141・HQ/5部門返却の集約
+
+作業開始時に git fetch origin。取得した各ref先端と返却blobを正本として扱う。
+
+| 対象 | ブランチ先端 / 返却blob | 実読で確認した範囲 |
+|---|---|---|
+| 経営HQ | codex/hq-return@2f27fed5bc56f29fbed45d08a044dd4eb0af918d; codex/returns/hq.md blob 1eefc2dc8b9ad0c790f3919890bf372a7739be2c | 巡回137独立検証節。検証対象は過去の部門文書cutoffで、今回指定5部門先端を検証した記録ではない。 |
+| 事業1–15 | codex/businesses-1-15-return@8a64453d61bbd98a7a1f6956227975b2b5c55689; codex/returns/businesses-1-15.md blob 2553b01c995f1dc13b0b018360872bd5320fd5ad | 巡回140自己点検。B04/B06の限定的なmaster参照・検索を記録するが、現owner/claim、正規locator、注文/提供証跡は未取得。今回HQ独立検証対象外。 |
+| 事業16–50 | codex/businesses-16-50-return@0663457e287370ebae64cc0fcd97de1387b20ab8; codex/returns/businesses-16-50.md blob 934da3730a320f32467a9f7c8d65536d275169c0 | 巡回140自己点検。B20の人向け追記手順は確認したがwriter/API・現owner/claim・本番auditは未確認。B35/44の受付I/O・receiptとB41/45の状態決定原票も未取得。今回HQ独立検証対象外。 |
+| 事業51–100 | codex/businesses-51-100-return@c41e7ea7c741821dc35c50e00a40aac4fd3d4751; codex/returns/businesses-51-100.md blob 6728d8048461177ad1158ec29d6fbced3725a3d8 | 巡回140自己点検。記録されたsnapshot/overlay参照と未確認事項を区別。B73の完全仕様/ref closure/adapter/deploy/I-O/owner/claim、50事業最新item08一次記録などは未取得。HOLD50維持。今回HQ独立検証対象外。 |
+| 商業実行 | codex/commercial-return@33f3b5bbb485b0c4201b8cf0c7017750c7468982; codex/returns/commercial-execution.md blob 1b7fce851d928996844c9ae5dd3bd7d6f42d3a22（関連 commercial-owner-handoff.md blob ea6474cb213d90c2263e09a3afafba09e85f5db2） | 巡回139記録。商業masterと候補dashboardの限定検索でも正規tracker・実担当・最新照合日は未確定。候補の更新時刻を照合日に代用せず、照会文は未送信。 |
+| CORE | codex/core-return@f855fccc862474b587aa3ea50098aa8df5b729f0; codex/returns/core.md blob efe937fa93cf9bfa918ae4f32ee6adf1f5fcf18d | 巡回140自己点検。Windows受入手順と空様式の文書整合に限定。実機原票11群/current owner/claim未取得、CMD1020 BLOCKED維持。今回HQ独立検証対象外。 |
+
+HQ 2f27fedは過去の部門文書cutoff（B16–50 fdfcb9e、B51–100 f8d8c4d、CORE 47ff0ea等）を検証しており、指定された最新5返却の独立検証ではない。部門自己点検の記述とHQの独立検証を混同しない。clarify返却02項目4（codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8 / blob 5fdb5184cf707299728e1dd0c491df254c274f7a）のtip確認と末尾未取得行の矛盾は継続、作成者訂正未確認。判定変更/PASS格上げなし。STOP/HOLD50維持、job変更・新設・再有効化・手動実行・再送なし、対外送信なし。

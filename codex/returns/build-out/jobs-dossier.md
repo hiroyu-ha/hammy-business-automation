@@ -155,3 +155,18 @@ Seven exact IDs were peeked again. This observation returned the same latest-run
 
 ## 2026-12-03 00:40 JST live recheck — existing seven IDs (read-only)
 Exact-ID peek returned 6 enabled / 1 disabled. Six IDs retained their latest-run records listed above. The 15-business monetisation ID 6b05900f418481918dd2d08bec65ef5a now exposes a distinct run 5de971a4-eb70-832d-ab59-b6514ba5ca34: scheduled 2026-12-03 00:45 JST, started 00:40:29 JST, recorded_status=in_progress, completed_at=null, chat_ref=null. Its latest_result remains the older run 08a5d005-5470-8322-8cfd-51bf58a58e95 (completed 2026-12-02 23:52:08 JST), so that prior result is not attributed to the in-progress run. Delivery remains unknown. Other six latest rows: 35-business research c3b5b8f2… completed; 51–100 research f871a704… completed; November intensive 5159a553… completed as last result but job disabled; CORE b45aece3… completed; skill planning 22178f02… completed; one-off 38266c06… completed. No newer run/result row appeared for those IDs in this peek. Latest-run view is not full history, does not establish non-duplication. No job changed, created, enabled, renamed, manually run, or resent.
+## 2026-12-03 01:04 JST — 巡回141・既存7 ID read-only peek
+
+既存IDを1件ずつ automations.peek(jawbone_id) で再確認した。状態と最新表示のみで、完全なrun履歴ではない。ジョブの設定変更、新設、再有効化、改名、手動実行、再送はしていない。時刻はJST換算。7件中6件がenabled、11月集中jobはdisabled/finished。全件delivery statusはunknown。
+
+| exact job ID | 状態 / 次回JST | peekで返った最新run（予定 / 開始 / 完了 JST） | run/result | 不足 |
+|---|---|---|---|---|
+| 6b05b6f47cb88191b5a3e4d7b7536156 | enabled / 12-03 09:00 | c3b5b8f2-3ffc-8331-b861-48f003a4fccc（12-02 21:00 / 20:58:46 / 21:01:52） | completed; run/result一致; failure=false | 全履歴・delivery receipt・設定監査・下流重複記録 |
+| 6b05b6cd1e708191a9afb52a252cdfbe | enabled / 12-03 01:09:49 | f871a704-f00c-8332-b305-3ff1345c0cc6（12-03 00:09:49 / 00:07:33 / 00:12:02） | completed; run/result一致; failure=false | 先行failed runの本文/原因、全履歴・receipt・audit・下流重複 |
+| 6b0637c0d84c81918b39426079e2bdbe | disabled / 次回なし（finished） | 5159a553-8018-8332-a65a-06faa58a1a75（11-30 23:00 / 23:01:48 / 23:07:57） | completed; run/result一致; failure=false | disable監査、全履歴・receipt・下流記録 |
+| 6b0613a89ce081918c5eafe9357893c6 | enabled / 12-03 09:30 | b45aece3-3484-8326-811a-2f88f4592fda（12-02 21:30 / 21:33:15 / 21:37:07） | completed; run/result一致; failure=false | 全履歴・receipt・設定監査・下流重複記録 |
+| Automation_ef584e3760788191bc70294b263500b4 | enabled / 12-03 08:00 | 22178f02-ec7c-832b-badd-2929b36229ec（12-02 08:00 / 08:03:43 / 08:07:45） | completed; run/result一致; failure=false | 全履歴・receipt・設定監査・下流重複記録 |
+| 6b05ba93e590819189c44d2e0b766710 | enabled / 12-03 09:00 | 38266c06-2bec-832b-8776-73ec72620f1c（12-02 21:00 / 20:58:06 / 21:00:16） | completed; run/result一致; failure=false | 全履歴・receipt・設定監査・下流重複記録 |
+| 6b05900f418481918dd2d08bec65ef5a | enabled / 12-03 01:45 | 5de971a4-eb70-832d-ab59-b6514ba5ca34（12-03 00:45 / 00:40:29 / 00:44:05） | completed; run/result一致; failure=false | delivery receipt、設定監査、宛先のrun/idempotency/apply/duplicate/reject記録 |
+
+latestはpeekが返した最新表示で、全発火を網羅するとは限らない。run/result ID一致や成功結果は配送・受領の証拠ではない。重複の有無は下流の権威あるactivity/auditでrun IDと安定業務ID/idempotency keyを結び、適用・重複・拒否結果を確認するまで未確認。閉じる資料は各job detail/complete run history、delivery画面の宛先・status・時刻・receipt/message ID、settings/deactivation audit、recipient receiptと宛先側監査。現在状態に関する前回の観測は引き継がず、この時点のpeekに基づく。STOP/HOLD50維持。

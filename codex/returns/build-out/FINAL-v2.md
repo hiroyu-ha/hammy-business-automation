@@ -518,3 +518,37 @@ clarify d07cf330の02返却blob 5fdb5184cf707299728e1dd0c491df254c274f7aは前�
 2026-12-03 00:40 JSTに既存7 IDを読み取り専用でpeek。6件enabled、1件disabled。6件のlatest-runは前回の表示を維持。15事業収益化job（6b05900f418481918dd2d08bec65ef5a）については、新run 5de971a4-eb70-832d-ab59-b6514ba5ca34がscheduled 00:45、00:40:29にstarted、status=in_progressで、completed/result本文はまだない。latest_result欄は前run 08a5d005…のまま、deliveryはunknown。run/resultの不一致を成功と見なさない。最新表示のみで全発火歴や非重複を証明しない。job状態の詳細は[jobs dossier](jobs-dossier.md)、同日実測は[stability ledger](../../../operations/stability-ledger.md)。
 
 未取得のまま残るもの: current claimsと権威ある事業原票、Windows原票11群/CMD1020後続証跡、7 jobの配信receipt・完全履歴/設定audit・下流重複結合、商業正規trackerと最新照合日、clarify訂正版、7日安定記録、後継HQ受入。閉鎖にはowner/原典custodianの認可済み台帳/履歴、Windows operatorによるprivate manifest付き原票、job管理画面とrecipient/destination audit、商業custodianのstatus-only照合日、作成者の修正版commit、日々の実測、HQ受入責任者記録が要る。推測で埋めない。
+## 2026-12-03 01:04 JST — 巡回141集約（HQ・各部門最新返却）
+
+### 取得先端と照合範囲
+
+開始時に git fetch origin を実行。指定6ブランチで取得した先端と返却blobは registry.md 巡回141表に全文SHAで記録した。HQ返却は巡回137の独立検証節を実読した。B1–15/B16–50/B51–100/COREは巡回140節、商業は巡回139節を実読し、累積返却の最新追記を確認した。HQ検証は指定5返却の先端へ及ばない。部門が報告するDrive等の再確認は部門返却内の自己申告/限定記録であり、このbuild-outで外部原票を独立に取得した証拠とはしない。
+
+### 部門ごとの集約
+
+| 部門 | 今回確認した範囲 | 未取得・境界 |
+|---|---|---|
+| 経営HQ | 2f27fedの巡回137検証は過去の各部門文書cutoffを対象にした。clarify02項目4のtip記述と末尾未取得行の矛盾も未訂正として維持。 | 新しい5部門返却へのHQ独立検証なし。矛盾の作成者訂正と訂正後原典は未取得。 |
+| 事業1–15 | 8a64453の巡回140自己点検はB04/B06のmaster参照・限定検索を記録。 | 現owner/claim、正規locator、注文/提供・receipt、アクセス監査は未取得。 |
+| 事業16–50 | 0663457の巡回140はB20の人向け追記説明を確認し、B35/44・B41/45の原票経路を整理。 | 実writer/API、B20 owner/claim・本番audit、B35/44受付I/O/receipt/claim、B41/45現状態・決定原票は未取得。 |
+| 事業51–100 | c41e7eaの巡回140は記録されたsnapshot/overlay範囲と未確認事項を区別。 | B63/86/96/97の完全revision・採否・現owner/claim、B73現行spec一式/$ref/adapter/deploy/I-O/owner/claim、50件の最新item08一次記録は未取得。商用HOLD50を維持。 |
+| 商業実行 | 33f3b5b返却には商業master「選定期限追補」と候補シートの限定検索が記録され、候補表の更新日時は照合日の根拠にならない。照会は未送信。 | 正規trackerの名称/所在・実owner・最新照合日は未取得。案件値はコピーしない。 |
+| CORE | f855fcccの巡回140はoperator/受入手順と空様式の文書整合を点検。 | Windows実機原票11群、現owner/claim、CMD1020発行元完全原票は未取得。CMD1020 BLOCKEDを維持。 |
+
+上記の状態は文書・限定的な参照確認の範囲であり、業務実行・原票到着・受入の認定ではない。全返却の完全SHA/コミットは codex/sessions/registry.md の巡回141表を参照。
+
+### チェックリスト
+
+本構築は判定を変更しない。PASS格上げなし。現行本体 feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5 の acceptance/checklist-20.md（blob dd1b16165bcaf1d9b6c787953464a0cf4548dd1e）と同期した提案の既存判定を維持する。項目02・19は本体上PASS。今回の返却読了のみで外部原票や実行証跡を補わない。
+
+### 未取得リスト（巡回141時点）
+
+- 現owner/claim・個別事業原票（B04/B06、B20、B35/44、B41/45、B63/86/96/97、B73、各ライン）：HQの権威owner/claim台帳と各事業の正規システムから、権限あるcustodianが更新日時・record ID付きで提出する必要がある。
+- Windows実機原票11群とCMD1020 BLOCKED後の原票：COREの05-HQ本部受入検証手順に沿った運用者の実機読み取り返却、発行元の拒否/ACK原票が必要。現物が来るまで未取得。
+- 既存7 jobの完全run履歴・delivery/recipient receipt・設定監査・重複独立照合：各既存IDの管理画面詳細/run履歴・delivery欄（宛先、状態、時刻、receipt/message ID）、設定変更履歴と、宛先側run/idempotency/activity監査が必要。今回のpeekは最新表示だけで、receipt・下流重複を閉じない。
+- 商業追跡表の正規名称/所在・最新照合日・責任者：正規tracker custodian/公式照合logの権限ある回答が必要。候補シートの更新日時を代用しない。
+- clarify返却02項目4の矛盾：返却作成者による末尾行の訂正commitと、その後の正規branch/tip確認記録が必要。
+- 7日連続安定記録：日々の7 ID再確認、発火/結果・receipt、重複監査をその日の実測で7日分記録する必要がある。今日の追加peekは同日補助記録のみで、安定認定ではない。
+- HQ独立検証/受入：HQが今回の指定先端を対象にしていない。HQが該当する新しい返却ファイル/blobを対象とした独立検証を記録するまで未検証。
+
+STOP/HOLD50は維持。job変更・新設・再有効化・手動runなし。対外送信なし。
