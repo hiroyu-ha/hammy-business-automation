@@ -741,3 +741,41 @@ build-out 0492の記録する7既存jobのread-only peekは2026-12-03 01:32 JST�
 古い未送信キュープレビューには触れていない。対外送信・応募・投稿・納品なし。STOP/HOLD50維持、定期job変更/新設/再実行/再送なし、mainへpushなし。HQ feaff780による検証とbuild-out 0492c3c5の集約はCORE `3f5197f…` までで、今回現在先端の`67801d2…`は未検証・未集約のまま記録する。
 
 **やりのこしたことは？** Windows原票11群の承認済みprivate受領と05手順に沿ったfile単位のhash/metadata/linkage照合、群1のdeployed bytesとmanifestの全件一致、群7のoriginal/権威attestationによる同一rev3/full-hash確認、群10のsnapshot/mapping/source linkage確認が残る。原票・current owner/claim、CMD1020全ACK/拒否記録、既存jobの完全履歴/receipt/audit/下流照合も未取得。現CORE `67801d2…`以後に対するHQ独立検証とbuild-out集約も未到着。未取得項目は推測で補わず、CMD1020 BLOCKED・STOP/HOLD50を維持する。
+
+## 巡回147 — HQ・build-out巡回145反映と独立自己点検（2026-12-03 JST）
+
+### fetchした先端と対象cutoff
+
+作業開始時にoriginからHQ・build-out・COREのrefをfetchした。指定されたHQ `feaff780` より後続のHQ先端 `28ebf4dd780fd6796338a3e04cbb713136de0523`、build-out `ce00c46251a6928554ed91c17983732a714048bc`、CORE `bd8b5fe1e34e5c76843535586ddd642ed6fb5fbb` を取得。HQ `codex/returns/hq.md` blob `8a0944e041c6ec8f2cc082deff71f63fc1486e1a`、build-out `FINAL-v2.md` blob `226d6149f53f7487d8eb16965fbe0f8d08ef171b`、`registry.md` blob `112f99599f195017852b9925505ed16a2d48ff33`、`jobs-dossier.md` blob `9bab8799d4476e694d3bc200002539586a7518cc`を参照した。
+
+HQ指定`feaff780`は`28ebf4d`の祖先であり、fetch後の現先端を正とした。HQの巡回145追記（64行）を実読し、巡回144時点のCORE `3f5197f…` のみならず巡回145 CORE `bd8b5fe…` の文書・参照限定検証を記録していることを確認した。build-out `ce00c46`の巡回145集約もCORE `bd8b5fe…` /返却blob `4fc3549d87fc681f274955cce306000664e82e58`を登録している。従って「HQ巡回145検証は実行中」という依頼時の情報はfetch後のGit上の状態と異なる。Gitにある記録ではbd8b5feまでHQ検証・build-out集約の対象だが、業務原票、実機状態、live owner/claim、receipt/auditを独立に取得したことを意味しない。本追記は両先端より後の新しいCORE差分となるため、HQ未検証・build-out未集約として区別する。
+
+HQ記録は、build-out巡回145表に対する旧cutoffと現先端の違い、他部門の後続ref、job latest-only観測の留保、Windows原票11群/CMD1020の未取得を記している。build-out巡回145集約は同じCORE先端の送付セット自己申告と未取得事項を集約している。これらは返却文書とGit上の参照を確認した記録であり、手順の実行・Windows原票の受領・本番状態の証明ではない。source file全体の歴史記録を再掲せず、今回確認した最新追記とCOREに関係する集約箇所を根拠にした。
+
+### 受入手順・改訂様式の原典再照合
+
+CORE `bd8b5fe…`の受入手順05（blob `e339f0421bf0e8584106a72fd1c3970f5a828617`）、原票/担当/取得経路一覧06（blob `40e2f21bb043f6a9c197d78e1ef4ac399cfe1cef`）、返却様式03を読み、群別の要求・責任役割・取得経路・未取得理由を対照した。05は原本をread-onlyで受け付け、raw-byte SHA-256/size、operator取得UTCとHQ受領UTC、run/cycle/execution IDと時刻を別欄で確認し、hash一致だけでは来歴や群内連携の合格としない。Git blob SHA-1は同一固定Git artifactに限る別比較。機微情報と私有pathはrestricted storageに留める。
+
+| 群 | 要る原票（既存手順の要求） | 責任役割（実名/current claimは未取得）と権威取得経路 | 現在の扱い |
+|---:|---|---|---|
+| 1 | S01 version/claim記録、deployed manifest、manifestに記載された配備bytes一式 | Windows operator + S01 deployment owner。正規release/version registerと現行deployment rootをread-only参照し、許可後にprivate handoff。 | root locator・owner・受渡許可・bytes未取得。manifest申告のみでは不可。 |
+| 2 | `stage0_runs.jsonl`原本、自然cycle 2件のrun IDsと時刻境界 | Windows run/log custodian。正規stage0 logから既存ログをread-only copy/hashしprivate routeへ。 | 元path/run IDs/原本未取得。自然周期を新たに強制しない。 |
+| 3 | 対象2 cycleのSystem/Application native `.evtx` | Windows event-log custodian/operator。既存channelからnative export。`.clixml`は別derivativeで代替不可。 | native `.evtx`未取得。event log設定変更なし。 |
+| 4 | verify issues text、collection JSON、event/Action evidenceの原file | Windows diagnostic collector/operator + 関連source owner。正規diagnostic outputから同一run IDでprivate取得。 | source path、execution ID/time、原票未取得。 |
+| 5 | failure `t`の同一run queue data、full traceback、当時のdeployed source bytes、schema | Queue/service/source owner + Windows operator。正規queue/failure logとdeployment/schema authorityをread-only取得し同一run IDで結合。 | `t` run ID、locator、owner/claim、4原票未取得。 |
+| 6 | receiver verifier source、deployed version記録、CMD1020 issuer refusal execution log | Receiver/deployment owner + CMD1020 issuer/verifier owner。正規version authorityとissuer execution logからIDを結びprivate取得。 | locator・version・refusal execution ID・原票未取得。 |
+| 7 | CMD1020 rev3 full-hash record。許可される場合はoriginal bytes、または同じrev3/full hashを独立確認できる権威attestation | Windows operator + revision/issuer custodian。正規rev3 sourceでhashを採り、signed/authoritative issuer sourceから原本またはattestationをprivate取得。 | 原本・attestation・hash record未取得。hash record単体は`received-unverified`、CMD1020 BLOCKED。 |
+| 8 | CMD2342 original、issuer full-hash record、issuer定義body bytes、byte-boundary/heading exception根拠 | CMD2342 document owner + issuer/hash-calculation owner。document authorityとissuer計算記録から別fileで取得。 | current original・issuer根拠未取得。境界を推測しない。 |
+| 9 | S01/queue/receiver各々のcurrent claim/owner source record | 3領域それぞれのclaim/owner authority。current registerからeffective/update UTC付きでread-only export/receiptを取得。 | register locator、実名、current claim未取得。歴史文書/ACKで代用しない。 |
+| 10 | FLEET snapshot、実job/process mapping、mappingを裏付けるauthoritative source | FLEET data custodian + existing job admin + process owner。snapshot時点に対応するinventory/admin sourceをread-only取得。 | snapshot/mapping/source未取得。job/processを起動・変更しない。 |
+| 11 | 1 file 1行のoperator manifest、全fileの取得metadata、独立manifest trust anchor | Windows operator/collector。原fileにmanifestを添え、承認署名/digest/fixed refを別経路で示す。HQ側は受領UTCとcomputed値を記録。 | manifest・trust anchor未取得。自己申告のみは`received-unverified`。 |
+
+群1/7/10の最終確認条件も維持する。群1は承認private routeから受けた各deployed byteをHQで再hashしmanifest全件一致まで合格にしない。群7はhash-record fileのhashと対象原本のhashを分離し、原本または権威attestationが同rev3/full hashを示さなければ未検証。群10はsnapshot、mapping、根拠sourceをそれぞれ別file/別hashで時点とIDに結ぶ。改訂様式03は全file一行を前提とし、欠落・不一致・比較対象なしはnot retrieved/unable to verify/received-unverifiedのまま保留する。
+
+既存jobのread-only照合については、責任役割をHQ/job-system administratorとし、build-out dossierの既存7 exact IDだけを正規管理detail、全run history、delivery detail/recipient receipt、settings/deactivation audit、destination側activity/auditとrun ID・stable operation/idempotency keyで結ぶ。dossierの保存観測はlatest-onlyであり配信receiptや下流重複の根拠ではない。各system locator/権限、完全履歴、receipt、audit、下流記録は未取得。新規job・変更・再実行・再送はしない。
+
+### 状態・残件
+
+Windows原票11群すべて`not retrieved`、CMD1020 `BLOCKED`、判定変更/PASS格上げなし。STOP/HOLD50維持。対外送信・応募・投稿・納品なし。定期jobの変更・新規作成・実行・再送なし。古い未送信キュー済みメッセージには触れていない。公開repoに機微情報・私有pathを追加していない。
+
+**やりのこしたことは？** Windows運用者/各原票custodianから承認済みprivate routeで11群を受領し、05に従い各fileのhash・取得/受領UTC・run/cycle/execution・群内linkageを検証すること。群1のdeployed bytes+manifest、群7のoriginalまたは信頼できるattestation、群10のsnapshot/mapping/sourceはそれぞれ未取得。S01/queue/receiver current owner/claim原票と既存jobの全履歴・receipt・settings audit・destination側照合も未取得で、正規locator/認可と実担当者は未確定。巡回145のHQ/build-out記録はCORE `bd8b5fe…`までを扱い、本追記は後続のため未検証・未集約。**
