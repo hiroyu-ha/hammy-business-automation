@@ -658,3 +658,21 @@ At approximately 2026-12-03 07:47:33 JST / 2026-12-02 22:47:33 UTC, called `auto
 Cadence returned by the existing stored schedules remains: 16–50 daily at 09:00/15:00/21:00 JST (with stored exceptions); 51–100 hourly; November intensive hourly through its stored 11/30 UNTIL and disabled; CORE daily 09:30/15:30/21:30; skill product daily 08:00; one-off commercial daily 09:00/15:00/21:00; HQ/15 hourly at minute :45. At the observation point the 51–100 run is completed but the HQ/15 run is in progress; `latest_result` still belongs to the earlier completed run. Delivery is unknown for all seven.
 
 Required closure artifacts remain: per-ID full run-history screen, schedule/timezone and settings-change audit; delivery detail with destination/state/time/receipt; recipient-side receipt; and destination audit joining exact run ID to stable operation/idempotency key and apply/duplicate/rejection outcome. For the 51–100 timestamp ordering, get the run-history row/audit with corrected scheduled and started times. Latest-only peek does not enumerate all daily firing records. Duplicate status remains unverified. No setting changes or manual run.
+
+## 巡回179 — 既存7 IDの read-only peek（2026-12-03 08:03 JST頃）
+
+既存IDを各1回確認。6件active/enabled、11月集中jobのみdisabled/finished。最新run/result表示と次回予定は以下。結果本文は転記せず、実行状態・ID・時刻だけを記録する。全件delivery statusは`unknown`。画面はlatest-onlyで全履歴ではない。
+
+| ID | 状態・次回（JST） | 最新run（予定 / 開始 / 終了、JST） | 結果欄 |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | enabled、12/03 09:00 | `c3b5b8f2-3ffc-8331-b861-48f003a4fccc`: 12/02 21:00 / 20:58:46 / 21:01:52 | completed、result ID一致、failure=false |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | enabled、12/03 08:09:49 | `36e77e9d-5f54-8331-b5c3-413c28355989`: 12/03 07:09:49 / 07:08:53 / 07:12:32 | completed、result ID一致、failure=false。開始表示が予定より早い時刻順不整合は未解決。 |
+| `6b0637c0d84c81918b39426079e2bdbe` | disabled/finished、次回なし | `5159a553-8018-8332-a65a-06faa58a1a75`: 11/30 23:00 / 23:01:48 / 23:07:57 | historical completed、result ID一致、failure=false |
+| `6b0613a89ce081918c5eafe9357893c6` | enabled、12/03 09:30 | `b45aece3-3484-8326-811a-2f88f4592fda`: 12/02 21:30 / 21:33:15 / 21:37:07 | completed、result ID一致、failure=false |
+| `Automation_ef584e3760788191bc70294b263500b4` | enabled、12/03 08:00 | current `83e1c0da-3b30-8323-96d5-9457fea27f4b`: 12/03 08:00 / 07:59:31 / 未終了 | `in_progress`。latest_resultは前日run `22178f02-ec7c-832b-badd-2929b36229ec`のまま。current run結果未着。 |
+| `6b05ba93e590819189c44d2e0b766710` | enabled、12/03 09:00 | `38266c06-2bec-832b-8776-73ec72620f1c`: 12/02 21:00 / 20:58:06 / 21:00:16 | completed、result ID一致、failure=false |
+| `6b05900f418481918dd2d08bec65ef5a` | enabled、12/03 08:45 | `85520698-18fc-832c-af7a-1b75d659624e`: 12/03 07:45 / 07:46:05 / 07:48:29 | completed、result ID一致、failure=false |
+
+保存スケジュール上の周期: 16–50は日次09:00/15:00/21:00 JST（保存済み日付例外あり）、51–100は毎時、11月集中は11/30期限の毎時設定で無効、COREは日次09:30/15:30/21:30、skillは日次08:00、商業単発は日次09:00/15:00/21:00、HQ/15は毎時45分。設定値の変更監査は未取得のため、設定履歴まで確認済みとはしない。
+
+全7件のdelivery receipt・recipient受領/適用記録・全run history・settings auditは未取得。重複は独立照合不能。run IDが別々であることは宛先側重複なしの証明にならない。閉じるには各ID詳細の全run履歴（run ID、予定/開始/終了、結果状態）、設定監査履歴（周期・timezone・変更者・変更時刻）、配信詳細（宛先、delivery state、時刻、receipt/reference ID）、受領側receiptと適用/重複判定の行、およびrun IDをstable operation/idempotency keyへ結び付ける宛先システム監査を取得する。51–100の時刻差には管理画面の正規run-history時刻と補正auditが必要。新規作成・再有効化・改名・設定変更・手動実行・再送はしていない。

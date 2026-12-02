@@ -552,3 +552,19 @@ HQ172の検証対象を超える後着文書/Git参照で、新しい業務原�
 現行本体 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` の判定同期を維持する。HQ P174はbuild-out P176およびB1 P175・B16 P177・B51 P176・commercial P177・CORE P177のGit文書/path/blob照合を記録。今回実読したB1 P176、B16 P178、B51 P177、commercial P178、CORE P178はそのHQ cutoff後着。業務原票や現claimの新証跡はなく、判定変更・PASS格上げは行わない。STOP/HOLD50維持。
 
 参照: HQ `codex/hq-return@ca3b7c283b6565ea8d6cf1b1b49da5c84f610188`（指定P173 `3ed62d1be0b92730d9168c536ea79ded6a6d7382`を含む）、B1 `@dd39f87bd1b68808d5385aa36e16d937c9926e83`、B16 `@bafc2bc3bfb088b46315927b5e822da55bc0e53e`、B51 `@bac4b5cca6d33efffdbcc03af0de8137fe5dd42b`、commercial `@2bcfe4549d423266a6548fc5932eb6aa0f7be472`、CORE `@ab7a85408c0e94946513e1742afab6362c3c4100`。参照先のblob・詳細cutoffは[FINAL-v2](FINAL-v2.md)・[登録簿](../../sessions/registry.md)。
+
+## 巡回179同期メモ（2026-12-03 JST）
+
+現行本体（feat/initial-handover-index）は`7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。今回、本体判定と提案表の判定は変更していない。部門返却とHQ P175の文書/Git参照は原典業務記録の代替ではないため、PASS格上げ・判定変更なし。集約証跡は[FINAL-v2巡回179節](FINAL-v2.md)、実測先端とblob SHAは[登録簿](../../sessions/registry.md)を参照。
+
+今回の追加到着は事業16–50 P179、商業P179、CORE P179。事業1–15 P177と事業51–100 P177は変更なし。HQ P175が照合したcutoffはB1 P176、B16 P178、B51 P177、商業P178、CORE P178までであり、後着P179返却はHQ未検証。B51 P178はpush拒否との本部報告のみでbranch上に実体がなく、判定根拠に含めない。現行判定を維持する。
+
+STOP/HOLD50維持。現claim/個別原票、Windows原票11群、job receipt・全履歴・settings audit・重複独立照合、商業tracker最新日、7日安定、clarify返却02項目4訂正は未取得のまま。
+
+### 作業中後着refの同期補足
+
+再fetchで最新がB1 P178 97ba65a85d89b91d6d0f7482f1830c57b4400ea8、商業P180 6b914407e060baf95b56130f027ffb2930809d26、CORE P180 663b2de43455500bb9d3079fdd839c84752ff46bに進んだため、FINAL-v2/registryの後着表にpath/blobとともに記録した。いずれもHQ P175検証cutoff後着、業務原票による新根拠なし。判定同期は現状維持、PASS格上げ・判定変更なし。B51 P178はpush拒否との報告のみでGit本文未取得。
+
+### HQ巡回176の後着確認
+
+HQ P176 d98918c98c2b5f1b5f3cc9cdd66d489f7dfb01f3（codex/returns/hq.md blob d10a9b2246b14581776baf4d7f50071cf270b74f）を再fetchして検証節を実読した。build-out P178、B1 P177、B16 P179、B51 P177、商業P179、CORE P179のGit文書参照範囲での確認で、業務原票の検証ではない。作業中後着のB1 P178、商業P180、CORE P180はHQ P176 cutoff後着。判定同期は現状維持し、変更なし。

@@ -735,3 +735,14 @@ Result collection: the peek returned matching run/result IDs for all seven and `
 At 2026-12-03 07:47:33 JST / 2026-12-02 22:47:33 UTC, I re-peeked all seven existing IDs read-only. State remains six enabled and one disabled. Compared with the 07:34 observation above, HQ/15 now exposes a new current run `85520698-18fc-832c-af7a-1b75d659624e` scheduled 07:45, started 07:46:05, and still `in_progress` at this peek; its `latest_result` remains the prior run `0390d2a4-33f8-8321-a582-9e9224acf96f`, so there is no result yet for the current run. B51–100's latest run `36e77e9d-5f54-8331-b5c3-413c28355989` remains completed with matching result ID, but its displayed start precedes scheduled time. The other latest displayed runs remain from 12/02 or earlier. All delivery statuses remain unknown.
 
 Daily firing/result collection is only a point-in-time latest-run view, not a complete run count. Duplicate application remains unverified because downstream operation keys and destination audit are unavailable. OS/Windows recovery events were not checked. No job changed. This is still one calendar-day record, not seven consecutive days and not a stability finding.
+
+### 2026-12-03 08:03 JST頃 — 巡回179集約時の実測（read-only）
+
+- 時刻・入力: 既存7 exact IDを`automations_peek(jawbone_id)`で各1回確認。6件enabled/active、11月集中job `6b0637c0d84c81918b39426079e2bdbe`はdisabled/finished。次回予定・周期・最新runはjobs dossier「巡回179」を参照。
+- 発火と結果: HQ/15 `6b05900f418481918dd2d08bec65ef5a` run `85520698-18fc-832c-af7a-1b75d659624e`は12/03 07:45予定、07:46:05開始、07:48:29終了、result ID一致・completed表示。51–100 `6b05b6cd1e708191a9afb52a252cdfbe` run `36e77e9d-5f54-8331-b5c3-413c28355989`は07:09:49予定、07:08:53開始、07:12:32終了、result ID一致・completed表示だが開始時刻が予定より前。skill `Automation_ef584e3760788191bc70294b263500b4`の12/03 08:00予定run `83e1c0da-3b30-8323-96d5-9457fea27f4b`は07:59:31開始・peek時点in_progressで、latest_resultは前日run `22178f02-ec7c-832b-badd-2929b36229ec`のまま。現在runの結果未着。残る4件と集中jobのlatest表示はjobs dossier記載のとおり。
+- 網羅性: latest-only peekのため12/03の全発火・全結果は確定できない。未表示runを補わない。
+- 重複: 独立照合していない。閉じるには宛先の実適用/監査行で、exact run ID、stable operation/idempotency key、適用時刻、重複/拒否結果を結ぶ記録が必要。scheduler run IDのみでは確認できない。
+- 配信receipt: 7件すべてunknown。必要なのは各job管理画面のdelivery detail（宛先、状態、時刻、receipt/reference ID）とrecipient側受領・適用receipt。
+- 復旧: 今回の管理面peekはWindows/OS復旧ログを含まないため未確認。実機イベントは取得していない。
+- 操作: read-only peekのみ。job変更・新設・再有効化・実行・再送なし。STOP/HOLD50維持。
+- 7日安定: 認定しない。全発火網羅・結果回収・receipt・独立重複照合が揃っていない。

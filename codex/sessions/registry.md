@@ -1443,3 +1443,34 @@ push前の再`git ls-remote`とfetchでB1 `dd39f87bd1b68808d5385aa36e16d937c9926
 | CORE | P178 `ab7a85408c0e94946513e1742afab6362c3c4100` | `codex/returns/core.md` / `6b88808ad584850b1bd9aed23337dd72e901829f` | P178を実読。Windows原票11群と実名custodian/current claim/source locator/ACL/承認は未取得。CMD1020 BLOCKED。HQ P174が検証したのはP177まで。 |
 
 HQ P174の検証範囲はGit上のref/path/blobで、業務原票・current claim・job管理画面/receipt・Windows実機の検証ではない。P51 P176はbuild-out P176 cutoff後着・未掲載だがHQ P174が文書/path/blobを確認。B1 P176、B16 P178、B51 P177、commercial P178、CORE P178はHQ P174 cutoff後着・未検証。今回、判定変更/PASS格上げなし、STOP/HOLD50維持。
+
+## 巡回179の集約ref登録（2026-12-03 JST）
+
+開始時の`git ls-remote origin`とfetch後の実測先端、および返却ファイルの実tree blob:
+
+| 部門 | branch | 実先端SHA | 返却path | blob SHA | HQ検証の範囲 |
+|---|---|---|---|---|---|
+| 経営HQ | `codex/hq-return` | `90a6115ff519effa062db9faf51bb60ee4502709` | `codex/returns/hq.md` | `447fec2e00a38f82e172505a5fd11fff3a8c095b` | P175文書/Git参照検証。業務原票検証ではない。 |
+| 事業1–15 | `codex/businesses-1-15-return` | `0189e47011f31253935b2454dafc7cb8bb2a7ccb` | `codex/returns/businesses-1-15.md` | `117f78e37712cc055e307c61feda58e427733564` | P177はP175検証cutoff後着。 |
+| 事業16–50 | `codex/businesses-16-50-return` | `4845f8c7d46bb17c234cdbe0cc03ec39306387e1` | `codex/returns/businesses-16-50.md` | `2487ac7de944d0fffaa2c07b028dc68ea428a17a` | P179はP178検証cutoff後着。 |
+| 事業51–100 | `codex/businesses-51-100-return` | `bac4b5cca6d33efffdbcc03af0de8137fe5dd42b` | `codex/returns/businesses-51-100.md` | `88e54edfef2845a68937cdfed037e07e70a2d5c9` | P177。P178 push拒否との報告のみでGit実体なし。 |
+| 商業実行 | `codex/commercial-return` | `d53778fa04c3dc3b1dd9475ebb114cc235ca9613` | `codex/returns/commercial-execution.md`; `codex/returns/commercial-owner-handoff.md`; `divisions/commercial-execution.md` | `dcf9cbb1967a31ed1ae660bf106a97a4db9ffaf9`; `8dda6274fa5292a1574d690398ae6cb9e95d1f2c`; `44922c762daf69cdf1c80d1a286259f3bdc3edb7` | P179はP178検証cutoff後着。 |
+| CORE | `codex/core-return` | `41823ae5bce7de3ec4c705faba037c402d953aa5` | `codex/returns/core.md` | `c47c94f1e1a335f0847818330b61123df93d654f` | P179はP178検証cutoff後着。 |
+
+build-out開始先端は`576484fd630932ff38ecd8a5b43e662f62a82dd8`。詳細、実読所見、未取得一覧は同先端を親とするFINAL-v2巡回179節に記録。STOP/HOLD50維持、判定変更/PASS格上げなし。
+
+### 巡回179作業中の後着tip（08:04 JST頃に再fetch）
+
+初回ref実測後に3 branchが前進した。下記を最終観測先端とし、上の初回値は作業開始時cutoffとして残す。
+
+| 部門 | 最新観測commit | 実読path / blob SHA | 検証cutoff |
+|---|---|---|---|
+| 事業1–15 | 97ba65a85d89b91d6d0f7482f1830c57b4400ea8 | codex/returns/businesses-1-15.md / c83075e7e1cb599a9950bffc79cacfed4bea1213 | HQ P175 B1 P176より後着。 |
+| 商業実行 | 6b914407e060baf95b56130f027ffb2930809d26 | main codex/returns/commercial-execution.md / a826cd08d1f8c4216a95bf8d7f2366aef607251b; handoff codex/returns/commercial-owner-handoff.md / 9556d57e47d48ed3630b3b696cdb892da69610d6; division divisions/commercial-execution.md / ff9675c97cd353e8310142a2ac13cef698fcbae3 | HQ P175 commercial P178より後着。 |
+| CORE | 663b2de43455500bb9d3079fdd839c84752ff46b | codex/returns/core.md / fccc5fb1b2e0260cc0ec8593318c3c4d54b85851 | HQ P175 CORE P178より後着。 |
+
+後着3返却の差分を実読した。業務一次原票の取得ではない。B51 P178は依頼報告ではpush拒否だが、remote tipはP177のままでcommit/blobなし。STOP/HOLD50維持、判定変更/PASS格上げなし。
+
+### HQ後着検証（巡回179作業中・08:08 JST頃に再fetch）
+
+HQ先端がP175からP176へ進んだことを再測定で確認し、検証節を実読した。commit d98918c98c2b5f1b5f3cc9cdd66d489f7dfb01f3、path codex/returns/hq.md、blob d10a9b2246b14581776baf4d7f50071cf270b74f。HQ P176はbuild-out P178とB1 P177、B16 P179、B51 P177、commercial P179、CORE P179のGit文書/path/blob参照を検証。業務原票確認ではない。後着B1 P178・commercial P180・CORE P180およびbuild-out P179は検証cutoff後または未着として区別。
