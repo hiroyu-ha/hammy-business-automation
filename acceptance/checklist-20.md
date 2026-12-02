@@ -23,7 +23,7 @@ No item is PASS without source evidence. Not retrieved is never PASS.
 | 16 | Existing recurring jobs: real IDs, cycle, latest result, stop/rollback | In progress (seven existing job IDs re-verified read-only 2026-12-02 02:28 JST: 6 enabled, 1 disabled, latest runs recorded in codex/returns/build-out/jobs-dossier.md; delivery receipts and audit history not retrieved; no job changed) |
 | 17 | Model, effort, speed, and no-extra-cost conditions | In progress (GPT-6 Luna and lowest effort recorded for all seven tasks, screen-confirmed 3/3 per session 2026-12-02; speed setting and no-extra-cost condition not confirmed) |
 | 18 | Per division: source retrieval, isolated run, repo save, re-retrieval | In progress (round-trip file-recovery records exist for the five divisions at limited scope, zero mismatches, codex/build-out @ 9951df65; businesses 1-15 coverage and execution-environment recovery not proven) |
-| 19 | Independent reviewer rebuttal (gaps, false passes, reproducibility, duplicates, permissions) | In progress (2026-12-01 review stands as recorded: no critical findings, 4 wording fixes applied; see acceptance/tsukkomi-review-20261201.md. Downgraded from PASS by HQ decision 2026-12-02: independent re-verification after the division-return aggregation round is still pending, and PASS requires it) |
+| 19 | Independent reviewer rebuttal (gaps, false passes, reproducibility, duplicates, permissions) | PASS (restored by HQ decision 2026-12-02 after the required re-verification completed: HQ division re-verification at codex/hq-return @ bf5b170d found 12 of 19 files re-verified and 7 needing fixes; HQ applied the 7 fixes at feat @ fb13eee7; confirmation re-verification at codex/hq-return @ 797e3884 found all 7 fixed files re-verified, so the full set of 19 is now re-verified against current branch state. The 2026-12-01 review record stands in acceptance/tsukkomi-review-20261201.md) |
 | 20 | Codex connection readiness, lane switching, 7-day stability, old chat preservation | In progress (environment hammy-business-automation created and published 2026-12-01; clarify task started, ID 6b0eda1f-eff8-83e8-b3d0-cbb87e6bd016, GPT-6 Luna, lowest effort; lane switching, 7-day stability, and old-chat preservation not done; see ledger/decisions.md) |
 
 Historical note: the 2026-11-29 development target and 2026-11-30 acceptance
@@ -35,3 +35,10 @@ codex/returns/build-out/checklist-draft-20261202.md (branch codex/build-out,
 as proposed: items 02 and 19 downgraded from PASS to In progress; items 09,
 10, 12, 16, 17 and 18 moved from Not retrieved to In progress; all other
 items unchanged. No item was raised to PASS.
+
+HQ decision note (2026-12-02, later the same day): item 19 is restored to
+PASS. The re-verification that the downgrade required has completed in two
+rounds (codex/hq-return @ bf5b170d, then @ 797e3884 after HQ applied the 7
+fixes at feat @ fb13eee7), with the full 19-file set re-verified against
+current branch state. Item 02 remains In progress: its access-record
+re-verification is a separate, still-open item.
