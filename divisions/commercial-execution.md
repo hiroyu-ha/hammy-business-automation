@@ -115,3 +115,13 @@ public repository; case-level detail stays in the private source systems.
   A file modification timestamp is not treated as a collation date.
 - No inconsistencies found; alignment recorded. Drafts remain unsent. STOP and
   HOLD50 remain active; no case information was added.
+
+## 2026-12-02 owner handoff package
+
+- Unified the existing inquiry draft, reference form, and request pack in
+  `codex/returns/commercial-owner-handoff.md` (initial content commit
+  `4e69d8dff0df2c82e2fd3faad97a40327ef0aad7`). It specifies recipients,
+  source requests, return formats, HQ receipt checks, and remaining unknowns.
+- The package remains an unsent draft. Latest tracking-sheet collation date,
+  current owner/claim aggregation, and current media status aggregation remain
+  unverified. STOP and HOLD50 remain active; no case information is included.

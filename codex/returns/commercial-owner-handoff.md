@@ -89,3 +89,5 @@ owner・claim未取得: __ / 未取得
 - 参照依頼フォーム: `codex/returns/build-out/commercial-reference-request.md`、`codex/build-out@8d9cecf774fe2ab0119d9cc5b0a6c03670d32cab`、blob `274cbb1d3a272bfb36a1714e341632c129e51793`。
 - 請求パックの最新突合: `codex/build-out@8d9cecf774fe2ab0119d9cc5b0a6c03670d32cab` の `FINAL-v2.md`、blob `8adf0547ee7aa4bcc45d519958ad72674f87e5f5`。最新商業マスターの全文再読では最新照合日の記載なし、照会未送信と記録。
 - 既存書式の重複を統合し、日付依頼を一行に揃えた。案件情報・顧客情報はこの文書に含めていない。
+
+この受け渡し文書を追加した最初のコミット: `4e69d8dff0df2c82e2fd3faad97a40327ef0aad7`
