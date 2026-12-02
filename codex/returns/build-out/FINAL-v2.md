@@ -392,3 +392,22 @@ HQ `codex/hq-return@7ec27ffbf506b328a5e954bac3aa83524e4d8627`（`codex/returns/h
 - clarify-unknowns@d07cf330の返却02内部には固定履歴項目4を確認済みとする記述と未取得リストの重複があり、文書矛盾は継続。別途、元リポジトリへのread-only `git ls-remote` で2026-12-02 13:09:46 UTC時点の `aibf-handoff-20261127` tipが4f72bab、`aibf-audit-20261130` tipが9d8c443と確認した。ゆえにtipの事実は確認済みだが、返却文書の未取得欄の不整合は未訂正のまま。前回の「tip未確認」は当時の記録として読み、本巡回で事実確認を更新した。
 
 Windows原票11群、CMD1020現地状態、job receipt/audit、現行owner/claim、商業正規tracker/最新照合日は未取得。判定変更・PASS格上げなし。STOP/HOLD50維持、対外送信なし。
+
+## 2026-12-02 JST — 巡回132・6部門最新返却集約
+
+作業開始時にfetchし、`codex/build-out`作業前先端 `8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce`、基準チェックリスト `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` と、依頼で指定された6返却先端を取得。Gitのtree/path/blobを実測し、各返却の最新追記を読んだ。詳細は[登録簿](../../sessions/registry.md)を参照。
+
+| 部門 | 返却先端とblob | 集約できる内容・範囲上の留保 |
+|---|---|---|
+| 経営HQ | `fe7a5a16feb5568189c3eaeea0fbf8569419401c` / `hq.md` blob `c2bd8f524e3fd09e8871362e2468863893963adb` | 巡回131で5部門の文書差分を限定照合。検証対象SHAはB1–15 `bf6fc39…`、16–50 `90819116…`、51–100 `923f211…`、商業 `a5f2d45…`、CORE `55147ca…`まで。後続差分へ結論を拡張しない。 |
+| 事業1–15 | `fc8035f580fe244a3f291a13de11049968a49831` / blob `1b3a3b53244524d71a61574bb8fe7c2a48cce072` | HQ対象bf6fc39までの範囲説明と自己点検。fc8035の後続37行はHQ未検証。B04/B06の現owner/claim・正規接続先・注文/receipt原票は未取得。|
+| 事業16–50 | `007b978f1cb8e12b920356c6d850cd899cd8f025` / blob `4b58b7b4ea297a42e3b5d3f928d8c0126511de14` | HQ巡回130は703098bまで、巡回131は90819116までを対象。現先端007bの後続34行はHQ未検証。B20/B35/44/B41/45の原票・owner/claim未取得。|
+| 事業51–100 | `1e598519bab2624f62f52f4af63219564b8ddcdd` / blob `5d51b1bc40b06dac6d5ff0baf429ad43efe87dba` | HQ巡回130対象は95e3bb9まで。923f211以降の現先端追記はHQ未検証。B63/B86/B96/B97の原票・版履歴、現行status/owner/claim未取得。HOLD50維持。|
+| 商業実行 | `e4f531a0a9289c0fe1bb6dbe1c323a7ec50b506b` / `commercial-execution.md` blob `316c7d526f3952d5fac8f6cc4396f6efc5388b48`; handoff blob `6d9ad930c29c846ca96df44e3f3fc93fa23d51c9` | HQはa5f2d45の参照フォームpath/ref/blobの整合を確認。今回先端は巡回131参照記録を追記。正規tracker、owner、最新照合日は未取得。|
+| CORE | `7c283d22bd3418d94b72ad596a1b01fe3750d90e` / `core.md` blob `fa771f1fa38a3e5ea25dc0c4b6d3ea538913925e` | HQは親55147caまでの手順/空様式を限定確認。7c283の後続自己点検追記はHQ対象外。Windows原票11群未取得、CMD1020 BLOCKED、実機での手順実行なし。|
+
+**判定・未取得:** 本体チェックリスト `feat@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` の状態列に同期した提案を維持し、新しいPASSや項目状態変更はしない。現行claimと各ライン業務原票、Windows原票11群、7既存jobの配信receipt/設定監査、商業trackerの最新照合日、7日連続安定記録、clarify返却02項目4の矛盾訂正は未取得。閉じるには現owner/正規原典、Windows管理者の私有原票、各job管理画面の配送receipt/監査履歴、商業ownerの正規tracker照合記録、連続した日次実測、clarify返却作成者による項目4の一貫した訂正が必要。STOP/HOLD50維持、ジョブ変更・新規作成なし、対外送信なし。
+
+### 同日ジョブ実測 — 2026-12-02 23:16 JST
+
+既存7 IDをID指定peekで再確認。6 enabled / 1 disabled。今回のpeekでは6 enabledのうち5件の最新runがcompleted、事業51–100のjob `6b05b6cd1e708191a9afb52a252cdfbe` はrun `035c2b1d-af74-8327-9cb2-356e3f378c74` が23:09:49 JST予定・23:14:51開始でin_progress。disabledの集中jobは今日のrun表示なし。配信receiptは全件unknown、独立重複照合なし。詳細run ID・時刻は[安定台帳](../../../operations/stability-ledger.md)に記録。7日安定は未成立。

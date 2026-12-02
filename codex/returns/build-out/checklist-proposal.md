@@ -207,3 +207,15 @@ HQ `codex/hq-return@28c75735777fcf31be7c4956077579bd56b49ec4`（`codex/returns/h
 HQ `codex/hq-return@7ec27ffbf506b328a5e954bac3aa83524e4d8627` の独立確認を反映。HQ@322da参照blob一致と、51–100欠落が旧build-out@7ef49b5の指摘で226e0a2により解消した記録は原典一致。COREのHQ@28c757検証範囲（文書/様式整合、kit10/10 pinned blob match、実機原票11群未取得、CMD1020 BLOCKED）は巡回125で反映済みで、本巡回に追加のCORE原票/実機証拠はない。
 
 clarify-unknowns返却02の本文と未取得一覧の内部矛盾は残る。一方、元 `hama-skills-md` へのread-only `git ls-remote` で2026-12-02 13:09:46 UTC時点の `aibf-handoff-20261127` tip=`4f72bab9…`、`aibf-audit-20261130` tip=`9d8c443…` を確認したため、branch-tipという事実は確認済みに更新する。返却02の未取得欄訂正は未解消。関連checklist判定は変えずPASS格上げなし。Windows原票11群、CMD1020現地状態、job receipt/audit、current owner/claim、商業正規tracker/最新照合日は未取得。STOP/HOLD50維持。
+
+## 2026-12-02 23:16 JST — 巡回132の証跡同期（判定据え置き）
+
+提案状態列を `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` の `acceptance/checklist-20.md` と再照合。項目02=PASS、19=PASS、他18項目も本体と一致するため据え置く。6部門返却は文書の自己点検・請求パック・HQの限定検証記録であり、未取得の現行業務原票や各項目の完全閉鎖を示さない。PASS格上げ、本体ファイル変更、独自判定変更はなし。
+
+最新返却参照: HQ `codex/hq-return@fe7a5a16feb5568189c3eaeea0fbf8569419401c` (`hq.md` blob `c2bd8f524e3fd09e8871362e2468863893963adb`); 1–15 `codex/businesses-1-15-return@fc8035f580fe244a3f291a13de11049968a49831` (`businesses-1-15.md` blob `1b3a3b53244524d71a61574bb8fe7c2a48cce072`); 16–50 `codex/businesses-16-50-return@007b978f1cb8e12b920356c6d850cd899cd8f025` (`businesses-16-50.md` blob `4b58b7b4ea297a42e3b5d3f928d8c0126511de14`); 51–100 `codex/businesses-51-100-return@1e598519bab2624f62f52f4af63219564b8ddcdd` (`businesses-51-100.md` blob `5d51b1bc40b06dac6d5ff0baf429ad43efe87dba`); commercial `codex/commercial-return@e4f531a0a9289c0fe1bb6dbe1c323a7ec50b506b` (`commercial-execution.md` blob `316c7d526f3952d5fac8f6cc4396f6efc5388b48`); CORE `codex/core-return@7c283d22bd3418d94b72ad596a1b01fe3750d90e` (`core.md` blob `fa771f1fa38a3e5ea25dc0c4b6d3ea538913925e`). HQの検証対象SHAは各最新tipより古い場合があるため、検証範囲を後続差分へ拡張しない。詳細は[登録簿](../../sessions/registry.md)。
+
+現claim、Windows原票11件、既存jobの配信receipt/設定監査、商業tracker最新照合日、7日連続安定記録、clarify返却02項目4の文書訂正は未取得。該当項目の状態をPASSへ変更しない。
+
+### 項目16/20の当日記録同期
+
+23:16 JSTの既存7 ID peekは[安定台帳](../../../operations/stability-ledger.md)に追記。6件enabled・1件disabled、5件に当日completed run、51–100 jobはin_progress、全件delivery unknown。全発火履歴・下流重複・7日連続安定を確証しないため、項目16と20の提案状態は本体どおり据え置く。
