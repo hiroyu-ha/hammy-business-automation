@@ -2103,3 +2103,32 @@ HQ巡回167は、旧build-out c64のFINAL-v2にB51 `78732b5`参照がある一�
 役割名は原典取得経路であり、named ownerの確定ではない。STOP/HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。本番書込みなし。定期job変更・新設・再送なし。未取得は推測で埋めていない。
 
 **やりのこしたことは？** B16 `b650aae`はHQ168 cutoff後着・HQ未検証。5件のcurrent row/key・named owner/claimとwriter/audit、受付I/O/receipt、権限者decision/受渡の一次原票を各custodianからread-onlyで取得すること。B41/45は権限者decision原票が得られるまで状態判定を保留する。
+
+## 2026-12-03 JST — 本部巡回171（HQ169未着・構築169集約の照合）
+
+### 開始時ref・fetch・実読範囲
+
+開始時に`git ls-remote origin refs/heads/codex/hq-return refs/heads/codex/build-out refs/heads/codex/businesses-16-50-return`を実行し、HQ `8d9b4b2c9b5f3f010762f7c9705b5ee2636ba248`、build-out `750e7e3c239a374692da0e613a402d7284282a3c`、自部門`b0870b3582f9e7dd6f48df1c52d9642424310721`を確認した。明示refspecでfetch後も各先端が一致した。HQ先端は巡回168のままで、指定文脈にあるHQ169の後着commitは未着。作業中の再`ls-remote`／fetchでbuild-outが巡回169 `504a77580aabf9ea65e122aaf740dfeb3d636cc2`へ進んだため、これも取得し差分を実読した。HQは引き続き`8d9b4b2`、自部門は`b0870b3`だった。
+
+| 資料 | 読んだpath / blob | 読了範囲・cutoff |
+|---|---|---|
+| HQ最新 `8d9b4b2`（巡回168） | `codex/returns/hq.md` / `5ff7c142add7c28edf24a56defecd04df07e1919` | 利用可能なHQ最新文書の巡回168節を確認。B16 `9132212` / blob `73ffd92bd5dcf9a0a16079f72f70ea127e68c64a`までを文書/path/blob照合の対象とする。指定されたHQ169検証は未到着・未読。 |
+| 構築巡回168 `750e7e3` | `codex/returns/build-out/FINAL-v2.md` / `78f4f06b113f6fe2d8723499c2c66e98e4d91286`、`codex/sessions/registry.md` / `2169e455d03495d257f7a6ea00c621ba7c5fdfcb` | FINAL-v2の巡回168集約・HQ168追補・後着表とregistryの巡回168追補を実読。B16 `b650aae` / blob `b1702577fc24a801f07c28eac8f62f232e02aed3`の後着読了記録あり。 |
+| 構築最新 `504a775`（巡回169） | `codex/returns/build-out/FINAL-v2.md` / `6ae7d654903056a62e40701da9e8f42546361a8f`、`codex/sessions/registry.md` / `23f79fe1e19c6173018e78b604a2af4c0a6718fe` | 巡回169集約・HQ範囲・後着表を実読。B16 `b0870b3` / blob `204d6d70a40e047c6d97d83afb8ed3186de41aa6`が後着読了表にあることを照合。これは文書/path/blobの読了記録で、業務原票の独立検証ではない。 |
+| 自部門 `b0870b3`（巡回170） | `codex/returns/businesses-16-50.md` / `204d6d70a40e047c6d97d83afb8ed3186de41aa6` | 巡回170節を実読。現行row/key、named owner/claim、業務原票は未取得の記載を確認。新たな業務原票はない。 |
+
+HQ168はB16 `9132212`を文書/Git参照で照合したが、現在のB16 `b0870b3`（巡回170）はHQ cutoff後着でHQ未検証。構築168はB16 `b650aae`を記録し、後着の構築169 `504a775`はB16 `b0870b3`の読了記録を追加している。したがってB16 `b0870b3`は構築169の記録上読了済みだが、HQ検証済みでも業務原票確認済みでもない。HQ169検証だけが未着・未読であり、構築169の取得済み記録と混同しない。
+
+### 特別5件 — 未取得原票・named owner/claimと取得経路
+
+| 事業 | 未取得の現行原典・必要項目 | 持ち主・取得経路 |
+|---|---|---|
+| B20 | current claim-ledger row/key・更新時刻・named owner/claim。本番writer repo/ref/path/commit/hash・API・target sheet/tab/range/guard。本番append/update audit ID・時刻・実行主体、既追記/保留の処分記録。 | HQ claim-ledger custodianからcurrent locatorと登録ownerを取得。登録owner経由でwriter custodianを特定し、配備実装を取得。Sheets監査custodianから本番編集履歴をread-only取得。v76は匿名の非本番QAで、本番writerの証拠にしない。 |
+| B35 | B35固有current claim row/event・named owner、受付request/payload/schema/version/scope、処理output/destination、同じIDのrecipient receipt ID/time、retry/correction/cancel履歴。 | HQ claim-ledger custodian→B35登録owner→正規intake/delivery custodianをたどり、同一B35 IDの受付からreceiptまで取得。 |
+| B44 | B44固有current claim row/event・named owner、受付request/input-output schema/version/scope、destination、同一IDのreceipt ID/time、retry/correction/cancel履歴。 | HQ claim-ledger custodian→B44登録owner→B44 intake/delivery custodianをたどり、B44固有の受付・配達記録を取得。B35原票を流用しない。 |
+| B41 | current status row/key・更新時刻・named owner/claim、権限者decision ID・日付・基準・根拠。移管なら送出claimと受入claim/acceptance。 | HQ status/claim custodianからlocatorと登録ownerを得て、権限あるB41 decision holderから一次decision/移管記録を取得。終了・脱落・継続は未判定。 |
+| B45 | B45固有current status row/key・更新時刻・named owner/claim、権限者decision ID・日付・基準・根拠。移管なら双方claim/acceptance。 | HQ status/claim custodianからB45 locatorと登録ownerを得て、権限あるB45 decision holderからB45固有のdecision/受渡原票を取得。B41記録は代用しない。状態は未判定。 |
+
+役割名は原典の取得経路であり、named ownerの特定ではない。STOP/HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。本番書込みなし。定期job変更・新設・再送なし。未取得は推測で埋めていない。
+
+**やりのこしたことは？** HQ169検証は今回の再fetch時点でも未着（HQ先端`8d9b4b2`）のため、到着後に実読しcutoffを確認すること。構築169 `504a775`は取得・実読済みで、B16 `b0870b3`の後着読了記録を確認した。特別5件のcurrent row/key・named owner/claimと、B20 writer/audit、B35/44受付I/O/receipt、B41/45権限者decision/移管原票は各custodianからread-onlyで取得する必要が残る。B41/45の状態はdecision原票がないため未確定。
