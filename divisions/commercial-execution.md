@@ -452,3 +452,11 @@ Driveで商業マスター「20261128_1705_COMMERCIAL_MASTER_INDEX_v35_選定期
 Drive title検索を限定query/top-10で試したが、正規tracker登録簿・現担当原票は特定できなかった。検索上限と非網羅の留保を維持。
 
 **やりのこしたことは？** 現行先端 `9c50e0a…`のHQ検証とHQ/build-outのcutoff整合、正規tracker/custodian・担当割当・公式最新照合日の原票取得。
+
+## 巡回155更新（2026-12-03 JST）
+
+主返却 `codex/returns/commercial-execution.md` の巡回155にHQ巡回153 `ce77a27…`、build-out巡回153 `00812b0…`、自部門 `c41b6d2…`の範囲を記録した。旧時点のHQ/build-out cutoff差は、HQが `9c50e0a…` を確認しbuild-outが後着 `c41b6d2…`を登録したことで時点別に整理できた。現行先端 `c41b6d2…`はHQ未検証。
+
+master/Drive/sheetから得た証跡と限界、正規tracker・custodian・実担当割当・公式最新照合日の原票保持者と取得経路は主返却に記載。いずれも未取得。照会文未送信。STOP/HOLD50維持、外部行為なし、ジョブ変更・判定変更なし。
+
+**やりのこしたことは？** 現行先端のHQ独立検証と、正規tracker/custodian・担当割当・公式最新照合日の原票取得。

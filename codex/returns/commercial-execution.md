@@ -948,3 +948,29 @@ build-out巡回151は商業 `9c50e0a…` を集約し、HQ検証cutoffを巡回1
 正規tracker・custodian、実担当者、公式な最新照合日は未取得のまま。現owner/claim原票および過去検索run/auditも未取得。確認依頼文は作成済み下書きのみ、送信していない。STOP/HOLD50維持、対外送信・応募・投稿・納品なし、定期job変更・新設・再送なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？** HQ巡回150が確認した `9a543a11…` の文書範囲より後の現行先端 `9c50e0a…` をHQが独立検証すること。build-out巡回151のHQ cutoff記述とHQ巡回150本文の差をHQ側で整合すること。正規tracker/custodian、現行担当割当、公式最新照合日の原票を権限ある持ち主から取得すること。依頼文は未送信。
+
+## 巡回155 — 巡回153 HQ/build-outの反映・cutoff照合（2026-12-03 JST）
+
+### 開始時refと実読対象
+
+開始時に対象branchの `git ls-remote` を確認してからrefspec fetchした。取得先端はHQ `ce77a27e180f081bf45f6895f0bd6cd4011571b3`、build-out `00812b0f668aa15f8dfc3e56054468abb89b97eb`、自部門 `c41b6d2717a93082d0bdbfc7132874ee4f39031b`。HQの `codex/returns/hq.md` はblob `3b8f8c6ae1513b6256a3cd41bfdef51011b88bec`。親 `e2d5b7e…` から加わった巡回153検証節34行を全文実読した。build-outの `FINAL-v2.md` はblob `5ccd9b42b2e07f02058fbdbfc3618dacaab0ddbb`、registryはblob `f7aa719a74dfbf4d42afa491f32873c5b93cad9e`。FINAL-v2の巡回153集約・後着追補とregistryの対象行を実読した。
+
+### HQ/build-outの検証範囲の照合
+
+HQ巡回153 `ce77a27` は、その時点のbuild-out `ffa98c9…` と商業 `9c50e0a…`を含む各返却path/blobの一致を確認した限定的な文書/Git照合。商業のtracker・実担当・最新照合日を含む業務原票やcurrent claimを検証したものではない。build-out巡回153 `00812b0…` は後着自部門先端 `c41b6d2…` と3文書のblobを登録し、これをHQ検証後着と明記している。
+
+巡回152で記録した旧時点の範囲差（HQ巡回150の `9a543a1…`文書確認とbuild-out巡回151の `1c09789…` cutoff）は、巡回153の新しい対応関係によって現行記録上整理できた。HQ ce77は `9c50e0a…`、build-out 00812はその後の `c41b6d2…`を示す。従って現在の範囲差は、最新自部門返却 `c41b6d2…` がHQ未検証である点に限定される。build-outはこの後着を記録済み。旧build-out `e63912e…`/巡回151節のcutoffは当時の履歴として保持し、現在のcutoffと混同しない。
+
+### tracker・custodian・実担当・最新照合日の取得状態
+
+今回読んだHQとbuild-outの記録から新たな業務原票は得られていない。自部門の巡回152で再読した商業master v35、Drive metadata、候補シート8範囲の「照合日」検索結果、限定title検索を最新の既知証跡として引き継ぐ。候補シートのDrive `owner` permissionはファイルアクセス権の事実であり、商業運用のtracker custodian/担当者ではない。正規trackerとの同一性、実担当者の有効な割当、公式照合日欄/logの原記録は依然未取得。
+
+| 残る取得物 | 取得を担う役割（実名・割当は未取得） | 具体的な取得経路と確認点 |
+|---|---|---|
+| 正規trackerの登録/アクセス原票 | 商業tracker custodianまたは公式照合log閲覧権限者 | 本部が内部責任分担・権限台帳から役割保持者を特定し、正式名称・参照locator・tab/fieldまたはlog ID・アクセス権根拠を受領。本部はFINAL-v2との照合と回答者権限を確認する。 |
+| 実担当者の現行割当原票 | tracker custodianまたは公式業務責任表の管理者 | 有効日付きの現行担当割当/責任表と原票参照を受領。本部は対象業務・適用期間・権限を照合する。Drive owner identityから代替・推定しない。 |
+| 公式な最新照合日 | 正規tracker欄または公式logを閲覧できる上記権限者 | 正規tracker確定後に原票をread-onlyで確認し、出典locatorと日付だけを受領。本部が欄の定義・基準時刻・timezoneを確認する。候補Sheet有限範囲の0件やmodified日時で代用しない。 |
+
+tracker custodian・正規tracker、実担当者、最新照合日は未取得のまま。既存照会文は下書きのみで送信していない。STOP/HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？** HQによる最新自部門先端 `c41b6d2…` の独立文書/Git検証は未実施。正規tracker・custodian、実担当割当原票、公式最新照合日の取得は権限ある原票保持者から行う必要がある。照会文は未送信。

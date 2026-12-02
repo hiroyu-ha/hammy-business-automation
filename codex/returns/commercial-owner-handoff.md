@@ -562,3 +562,11 @@ Driveには候補シートのowner権限1件と7タブmetadataがあるが、個
 Driveのtracker/責任/担当割当の限定title検索も、正規登録簿や現行担当原票を特定しなかった。対象query・結果上限・範囲の留保は主返却に記録し、検索結果0件を原票不存在とは解釈しない。
 
 **やりのこしたことは？** 現行 `9c50e0a…` のHQ独立検証、HQ/build-out検証cutoff記載の整合、正規tracker/custodian・実担当割当・公式最新照合日の取得が残る。
+
+## 巡回155更新（2026-12-03 JST）
+
+主返却 `codex/returns/commercial-execution.md` の巡回155記録を参照。HQ `ce77a27…` はbuild-out `ffa98c9…`と商業 `9c50e0a…`の文書/path/blobを照合。build-out `00812b0…`は後着商業 `c41b6d2…`を記録し、HQ検証後着としている。巡回152時点の旧cutoff差はこの新記録で整理できた。最新 `c41b6d2…`はHQ未検証、業務原票も未取得。
+
+正規tracker、custodian、実担当割当、公式最新照合日は未取得のまま。要る原票・役割保持者・取得経路は主返却の巡回155表を参照。候補Sheet Drive owner permissionを業務担当とみなさない。照会文は送信しない。
+
+**やりのこしたことは？** HQによる `c41b6d2…` の独立検証と、正規tracker/custodian・実担当・公式最新照合日の権威原票取得。
