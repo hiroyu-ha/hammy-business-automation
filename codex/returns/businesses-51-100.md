@@ -1013,3 +1013,65 @@ STOP/HOLD50維持。対外送信なし。定期jobの変更・新規作成・再
 ### やりのこしたこと
 
 **やりのこしたことは？** B63/B86/B96/B97のoverlay原本・revision history・適用判断、現owner/claim原票の取得と独立照合が残っています。50事業の最新status/確認日/source/next action、job receipt/audit、未取得横断証跡も原典未取得です。今回の巡回134追記・コミット以降の差分に対するHQ独立検証も未了です。依頼文面は送信していません。
+
+## 巡回135 — 原典再確認による自己点検（HQ巡回134非依存）
+
+### 作業基準・実読範囲
+
+作業開始時に `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行しました。取得した当部門先端は `4e4dce4d7733444d1bc3d0d135f2d3759d028a70`、build-outは `8c91268fa8c417a5cc5130ea5296cf2a88e4f052`、feature handoverは `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` でした。fetch出力ではHQ refも `58f78df…` から `974fd7a7ca21efdee3f3dc88868c3b6d354819a7` へ進んでいましたが、本自己点検はHQ巡回134に依存しない指示に従い、その新しいHQ返却は開かず、所見・判定を利用していません。
+
+| 実読資料 | 読めた範囲 |
+|---|---|
+| 当部門 `codex/returns/businesses-51-100.md` at `4e4dce4…` (blob `67280b98ec233af7b527c6380d8b501b97da773b`) | B73記録（118–123行）、B73の技術的限界（213–217行）、B63/B86/B96/B97の直近請求表（1002–1009行）、item 08・横断未取得記録（57行以降と735行以降の該当箇所）、巡回134のHQ範囲表（976–1015行）を照合。 |
+| feature handover `manifest/drive-sources.md` と `divisions/businesses-51-100.md` at `7c5bc367…` | 参照先・部門境界を照合。これらの記載から現owner名や個別原票の現在locatorが得られるとは扱っていない。 |
+| `operations/windows-operator-pack.md` at feature handover | 指定されたWindows実機原票群、取得時刻/run・周期・hash付きマニフェストの要求を全文確認。 |
+| build-out `codex/returns/build-out/FINAL-v2.md` at `8c91268…` | 未取得一覧とjob/receipt/安定記録/重複照合の記述（35–105行）を確認。 |
+| build-out `codex/returns/build-out/jobs-dossier.md` at `8c91268…`、`operations/stability-ledger.md` | 既存jobの読み取り観測と、その画面で分からないreceipt・全履歴・下流operation IDの限界を確認。今回job操作はしていない。 |
+| build-out `codex/returns/build-out/round-trip-businesses-51-100.md` at `8c91268…` | 全9行を実読。GitHubの5ファイルについてのhash再取得結果であり、private Driveまたは隔離部門環境の往復証拠ではないことを確認。 |
+| Drive `20261128_1035_CURRENT_EVIDENCE_51_100_v81.json` (ID `1mTd291GRBglgo7k9pJNtJm3f06djN8ad`) | 50行・全体schemaと、行63/86/96/97の個別行、各source_refsとlatest_applicable_overlayを読み取り。as-ofは2026-11-28 10:34:45 JST。 |
+| Drive overlay index v81 (ID `1ENyvkezDJJZXmyDb0-S3u7_0_kyyLqnF-a8lNvCH_xY`) | 現行本文を取得し、対象4事業に関する索引参照と改訂メタデータを照合。現revision表示126。これは索引であり個別現owner台帳ではない。 |
+| Drive overlay originals: B63 v54 (`1NyRp4oLd9PmtChT7rW7jkFmw3YDvrgvz`), B86 v41 (`1ZCWVJz0curoiljWdMGtoMKtphGCNpDBs`), B96 v43 (`1AZA3chp4Jh8uM_kWNHzKATDBK4zTjral`), B97 v50 (`10lR7UXIq1XCf1qgp9TFMFVWVWuLeAI0S`) | 各ファイルのメタデータ・返却本文・revision listを読み、対象記述と履歴取得可否を確認。いずれも取得できたrevision listは1件で previous revision IDなし。必要な全履歴・正式適用記録は未取得。 |
+| Drive `02_RESEARCH_QUEUE_v34_CHATGPT_AUDIT.csv` (ID `1-uGeT8ILLhGuqxSjFWUezNP_5QpPk51W`) および `20261126_2012_PORTFOLIO_DECISION_MATRIX_v43.csv` (ID `1w9ILHpwLwUkQNZFeT-55njSyqeJPNepL`) | 全体を取得し対象4事業の行・列を照合。queueのowner値は「CLAUDE_CODE実行／CHATGPT独立監査」で、調査実行・監査の区分。現事業owner/claim holderを示すものではない。 |
+| Drive current HQ master v42 (ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`) | 本文を取得し、B63を含む該当記述を確認。B86/B96/B97の現ownerレジストリは確認できず、顧客・案件情報は返却へ複写していない。 |
+
+### 検証済み範囲と未検証範囲
+
+| 返却差分・基準 | 独立検証の状態 | 範囲 |
+|---|---|---|
+| `923f2113…` → `1e598519…` | HQ巡回132（`10f6ea4…`）が文書範囲で一致と記録済み。 | 文書の留保・時点・範囲の確認に限る。原票・現owner/claim・業務状態の検証ではない。 |
+| `1e598519…` → `aa6b4559…` | HQ巡回133（`58f78df…`）が文書範囲で一致と記録済み。 | 過去HQ判定範囲の修正。overlay/owner原票確認ではない。 |
+| `aa6b4559…` → `0aa96a4…` | HQ巡回133の取得先端より後の当部門差分で、HQ未検証。 | 後続返却の追加記載は自己申告であり、遡及してHQ検証済みにはならない。 |
+| `0aa96a4…` → `4e4dce4…` と本巡回135追記 | HQ巡回134結果が本作業では未読・不使用。したがってこの範囲のHQ検証状態は**未確認・未検証扱い**。 | 今回は当部門の独立自己点検だけ。上記の過去限定検証から範囲を拡張しない。 |
+
+### B63・B86・B96・B97 — 原典で確認した索引情報と不足証跡
+
+v81 JSONの当該行にはowner/claimの欄がありません。各行の `latest_applicable_overlay` と `source_refs` は調査用locatorとして照合しましたが、JSONのas-of日付および参照版は現行適用版・現ownerの証明ではありません。v43 matrixでは4件ともformal commercialがHOLDで、paid demand・actual human minutes・actual profitはUNKNOWNでした。queue v34では4件ともRESEARCHINGで、そこにあるowner列は監査実行区分です。原典のどれも現事業ownerを特定しません。
+
+| 事業 | 原典で確認できた索引・関連記録 | 未取得の原票／取得を担う役割／具体的な経路 |
+|---|---|---|
+| **B63** | v81 JSON行63の割当表示はoverlay v54、ID `1NyRp4oLd9PmtChT7rW7jkFmw3YDvrgvz`。source_refsにqueue v34 `1-uGeT8ILLhGuqxSjFWUezNP_5QpPk51W`、matrix v43 `1w9ILHpwLwUkQNZFeT-55njSyqeJPNepL`、overlay v78 `1kq7ZMbrQQ15y-wjFdes0fRkq0Aa8FQAI`もある。v54本文は提案/HOLD扱いの記載。 | 必要: v54とv69/v78をつなぐ行63の正式適用決定・全revision履歴、現owner/claim台帳行、現行doc_convert v2のrepo/commit/hash、権利根拠付き入力locatorと承認済み仕様/I-O。まずHQ portfolio overlay-index custodianに版対応・採否・適用record locatorを求める。次にowner台帳custodianに現ownerとclaimを示す行ID/更新日時を求め、特定されたB63 owner/doc_convert custodianから許可済みread-only Drive/Git経路で原票一式を受け取る。 |
+| **B86** | v81 JSON行86の割当はv41、ID `1ZCWVJz0curoiljWdMGtoMKtphGCNpDBs`。source_refsにaudit86_v40 `1m92RJqEkgBHp75cQNaocWywpNQZAQv23`、queue v34、matrix v43がある。v41本文はsemantic quality/88 authenticityのHOLDと、index単独では正式採用でない旨を記す。matrix v43はP3・PROPOSED_ONLY・formal HOLD。 | 必要: v41の全revision/適用record、audit86_v40との継承関係、matrix v43行86の判断原票、現owner/claim行とsemantic QA原票。HQ overlay-index custodianからv41→v40→v43のdecision/event IDと保存先を取得し、owner-ledger custodianに現owner/QA custodianを特定してもらう。その後各record custodianから正規Drive ID・行ID・revision付き原本をread-only取得。 |
+| **B96** | v81 JSON行96はv43、ID `1AZA3chp4Jh8uM_kWNHzKATDBK4zTjral`。source_refsにaudit96_v26 `1wiARkPfZD3aA9GEe-QTrP9cxFRcNGrjg`、queue v34、matrix v43がある。v43本文はbase/supplementary区分とformal acceptance待ちを記す。matrix v43はP2・BASE_RECORDED・formal HOLD。 | 必要: v43文書の全revisionと行96の採用・適用判断、audit96_v26とqueue v34の対応記録、現owner/claimおよび実環境の受入原票。HQ portfolio matrix custodianからv43行96の決裁/変更記録locator、owner-ledger custodianから現ownerと受入記録custodianを取得し、指定担当から文書revision・CSV行・受入record ID/hashをread-onlyで受領する。 |
+| **B97** | v81 JSON行97の割当はv50、ID `10lR7UXIq1XCf1qgp9TFMFVWVWuLeAI0S`。関連研究v50 `10mBR6EISZXo-Y8dbNVowDfWQfgT-VKBJ`、source code `11-RigMRLNDwK8yQgwdfSiKlduegySAF6`、matrix v43・queue v34がsource_refsにある。JSON上のid97_current_private_candidate/root_acceptanceにはlocatorがない。v50本文は既存fixture/実装の限定範囲と独立受入なしを記す。 | 必要: 正式overlay/実装原本の全履歴、保存commit/tag/hash、acceptance/採否判断record、現owner/claim行。HQ overlay-index custodianからv50と正式適用判断のlocatorを得て、owner-ledger custodianが現実装owner・受入責任者・private candidate保管者を特定する。各指定custodianからGit ref/hashと受入recordを取得し、private candidateは権限付き非公開経路で判断recordのみ照会する。candidate内容や私的locatorは公開repoへ転記しない。 |
+
+各overlayファイルのDrive revision endpointで読めたのは単一revisionで、previousRevisionIdは返りませんでした。これはrevision履歴が存在しないという証明ではなく、今回の経路では必要な履歴に到達できなかったことを意味します。Drive検索で `B63/B86/B96/B97 current owner claim` および51–100 owner/claim rosterを照会しましたが該当レコードは返りませんでした。検索結果は不存在の証明ではありません。よって4件とも現owner・claim holder・current overlay versionは未確定のままです。
+
+### 未取得項目別の閉じるための証跡・行為の持ち主・取得経路
+
+| 未取得項目 | 閉じるために要る原票 | 行為の持ち主と取得経路 |
+|---|---|---|
+| 50事業の現owner/claim・原典locator（item 08を含む） | 権威あるowner/claim台帳の事業別行（更新日時・claim ID・責任者role）、個別の正規入力/出力locator、最新進捗・確認日・次アクションを裏付ける記録ID/版/hash。v81 JSONは50行だがas-of 11/28でowner欄なし。 | HQ/事業owner台帳custodianが最新版の台帳・各事業の保管先を特定し、50事業の記録ownerから最新値と原票locatorをread-onlyで集約。部門は未受領の事業を個別に未取得と維持し、受領時に確認日・版を記録する。 |
+| B73現行仕様・owner/claim | 完全な現行OpenAPI/schema束と全external `$ref`、正規repo/ref/commit/hash、現行adapterの版と配備hash、承認済み変更差分、権利根拠付き正規I/O、current owner/claim台帳行、独立QA/acceptance記録。過去fixture・公開標準例は限定検査で現行構成の証明ではない。 | 先にowner-ledger custodianがB73現ownerと各record custodianを特定。次に特定された仕様repo custodian/API ownerが仕様束・ref closure・commit/hashを、adapter maintainerが現行source/deploy hashと承認差分を、業務ownerが権利付きI/O・claim・受入recordを、権限あるread-only/非公開経路で提示する。配備・実行・商業検証は今回の対象外。 |
+| Windows実機原票11群 | `operations/windows-operator-pack.md`指定のローカル原本、自然周期/OS event、queue/traceback/deployed source、validator logs、CMD1020/CMD2342原票と取得時刻/run・周期・SHA256 manifest。 | authorized Windows operatorが読取専用回収キットで既存記録を抽出し、各groupのlocator・取得日時・run/周期・SHA256をmanifest化。HQ/source custodian経由で安全な内部経路から提示。 |
+| 51–100に属するjobの配達receipt/設定監査 | 対象jobはID `6b05b6cd1e708191a9afb52a252cdfbe` の1件。配信/通知詳細（宛先、状態、時刻、receipt/message ID）と設定監査履歴。run ID/payloadはreceiptではない。 | automation管理画面のcustodianが当該既存IDの履歴・receipt・設定auditをread-onlyで抽出。必要なら記録上のrecipient/destination custodianが受領recordを照合する。ジョブ変更/再送なし。 |
+| 商業追跡表の最新照合日 | 商業ownerの最新照合ログ（ファイル名・版・更新時刻）または日付だけのstatus-only証跡。案件値・顧客情報は不要。 | Commercial tracking custodian/商業ownerが内部照合の実施日と原票locatorのみを示す。部門は公開返却に案件値を転記しない。 |
+| 7日連続の安定記録 | 日ごとの既存job run/receipt、独立重複照合、OS/FLEET回復記録、後継HQ受入記録。将来日の実績は事前記入不可。 | 各既存job管理者・recipient/destination custodian・Windows運用者・独立照合者が日付付き既存記録を提供し、HQ acceptance ownerが受入を記録する。日々の記録が揃うまでは未取得。 |
+| 下流の独立重複照合 | automation run IDと安定業務ID/idempotency key、実適用時刻、duplicate/reject outcomeを結ぶ権威ある書込先audit/activity record。 | job管理者が既存設定から書込先を特定し、destination system custodianがaudit locator/record IDを提示、別の独立reviewerが対応関係を照合。新規書込・再実行なし。 |
+| レーン切替・旧chat保管・後継HQ受入 | 承認済み受入record ID/時刻、lane identifierと切替audit、旧chat正式保管locator・custodian・完全性record。 | HQ台帳custodianがacceptance lead、lane operations owner、archive custodianを特定し、各custodianから既存記録を取得。切替・保管操作は証跡なしに完了扱いしない。 |
+| item 18 部門source→隔離環境→repo save→再取得 | source許諾/hash/取得日時、isolated run/environment ID、出力hash、repo commit/path、独立再取得日時/hashの対応記録。build-outの5 GitHub file再取得（5/5、hash mismatch 0）はこの経路を証明しない。 | HQ/source custodianが部門別execution environment owner、Drive source custodian、repo保存/再取得custodianを特定し、既存の往復記録とlocatorを提供する。今回試験は実施していない。 |
+
+以上は原典でlocatorや記録内容を確認した範囲の追記であり、未取得の原票を取得したことにはなりません。担当者名や現在のアクセス権は確認できず、上記は持ち主を特定するための役割・経路です。依頼文面・問い合わせは送信していません。STOP/HOLD50を維持し、対外送信・応募・投稿・納品、jobの変更/新規作成/再送、商業実行、mainへのpushは行っていません。未取得は未取得のままです。
+
+### やりのこしたこと
+
+**やりのこしたことは？** B63/B86/B96/B97の全overlay履歴・適用判断と現owner/claim原票、B73現行仕様束・ref・adapter・claim、50事業の最新item 08原票、Windows実機11群、job receipt/audit、商業照合日、7日安定・下流重複照合・後継HQ受入・item 18の原票を、特定された役割の持ち主から取得していません。巡回134の新しいHQ結果はこの自己点検で読んでおらず、`0aa96a4…`以降と本返却先端へのHQ独立検証も未確認・未検証です。依頼文面は送信していません。
