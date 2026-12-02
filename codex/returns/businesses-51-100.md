@@ -194,3 +194,51 @@ STOP and Commercial HOLD50 remain unchanged. Current B73 spec/owner/claim/source
 個別行に紐づく原票をこの作業内で再取得したとは扱いません。v81 JSON/overlayとマスター追記は所在の手掛かり・請求対象を特定するためのインデックスです。個別のowner/claim/実績/契約/入力が現行システムにしかない場合、公開repo上の進捗一覧だけでは原典確認できず、行ごとに「未取得」と明示して上記の役割宛てに依頼する形にしています。原典へのアクセス経路が過去返却に記録済みの事業73については、Drive検索・フォルダ列挙・ZIPパス調査・公開GitHub検索の到達結果と非網羅性を上記B73節に再掲しました。他事業は一つひとつの基幹システムが未指定/未接続のため、原典所在をv81の参照キーより先に特定できない場合は、その旨を「所在が特定できない」として残し、推測で補いません。
 
 本パックは請求文面・照合項目の整理です。原票の受領、独立検収、claim更新、商用判断、HOLD解除を示しません。STOP/HOLD50を維持し、対外送信・定期job変更/新規作成は行っていません。
+
+
+## 事業73 — 閉鎖前の証拠突合と残る外部行為（2026-12-02）
+
+### 読了範囲と基準先端
+
+- 作業開始時の `git fetch origin` で `origin/feat/initial-handover-index` = `514cb2937abfe97c96c8954e0a4540049bb1ca8c`、`origin/codex/build-out` = `7097875e4d414eb14060a33e357b233c653971cc`、返却branch = `5c5c49a8027659130a0bd2f1f2cf45f62d823c6f` を確認しました。指定されたfeat先端と一致しています。
+- Driveの `20261128_1010_AUDIT_OVERLAY_INDEX_CROSS_PORTFOLIO_SYNC_SHARED_LESSONS_v81` 本文を取得し、B73に関係する行と追補を照合しました。取得時メタデータは2026-12-02 19:17 JST更新、本文末尾はv192。Driveタイトルはv81で、メタデータからDrive version番号は確認できませんでした。B73固有の最新追補はv163で、後続v164–v192にB73固有の新たな仕様/owner/claim原票は見当たりませんでした。
+- 同マスターの `20261128_1035_CURRENT_EVIDENCE_51_100_v81.json`（50行、as-of 2026-11-28 10:34:45 JST）を取得し、B73の行とその詳細を実読しました。B73はP2、正式商業状態HOLD、owner_claim UNKNOWN、production_deployed UNKNOWN、formal_complete=false、売上/有料需要/本人時間/実利益UNKNOWN、外部送信なし、正式queue変更なしです。行の `latest_applicable_overlay_version` はv43、技術原典は2026-11-26の73/74 audit v1として特定されています。
+- B73に直接関係するDrive原票を実読しました: 正式研究キューv34の行73、判断matrix v43の行73、overlay v43、2026-11-28 overlay v73、2026-11-28 v73 revision-delta CSV、2026-11-26の73/74 INPUT v1・MARKET_EVIDENCE v1・AUDIT v1、fixture Python v1とfixture result JSON v1、73/74 ECON v1 CSV。研究キューv34は `RESEARCHING` / `S1_PARTIAL_TEST_AUDITED`、独立開発HOLDであり、行のowner欄は実行者/独立監査役の役割表記です。現行業務ownerを特定する台帳ではありません。v43 matrixもP2・BASE_RECORDED・HOLD・有料需要/実工数/利益UNKNOWNです。v73 overlayとrevision CSVは59中心の別事業追補で、B73の現行仕様やclaimを示しません。
+- Drive共有フォルダ `1qa2MBFHnxBlNCkPPILu6Kw2OI83Kd1zm` は7 page/660項目を列挙し、B73/OpenAPI/spec/owner/claimに該当する10ファイル名を確認しました（後述のv43/v73/index、market/input/audit、fixture/result、ECON、隣接IDの2 market files）。B73に関係する列挙物の本文・fixture/resultは実読し、v81添付 `20261128_1035_AI_Business_51_100_v81.zip`（795,716 bytes）はcentral directory 177 entryを読みました。ファイル名条件 `73|OpenAPI|OAuth|spec|owner|claim` に一致したentryは `sources/overlays/v73.md` のみで、完全仕様や現行owner/claim原票を含みませんでした。追加Drive検索 `73 OpenAPI specification current adapter` は0件、`business 73 OpenAPI claim owner` と `73 OAS OAuth OR AND` はv81マスター以外の現行仕様/claim原票を返しませんでした。検索とフォルダ列挙の結果はその取得範囲の不達記録で、記録不存在の証明ではありません。
+- GitHub handover snapshot `feat/initial-handover-index@514cb2937abfe97c96c8954e0a4540049bb1ca8c` のB73関連箇所（`divisions/businesses-51-100.md`、`manifest/collation-details-20261201.md`、kickoff、source/drive manifests）を実読しました。過去の公開仕様QAは歴史値で、現行原票未取得という状態を維持しています。加えて公開 `hiroyu-ha/ai-business-factory` のHEAD `70aff3899e82449339634095935a2df818706907` のtreeを列挙し、tracked files全体にB73/OpenAPI/OAS/OAuth/claim語を検索しました。`businesses/` はA–Oの共有事業フォルダで、一致する専用pathまたは本文検索結果はありませんでした。これは当該公開HEADの範囲だけで、別private repo/未収録pathの不存在を証明しません。
+- 関連返却は、現行51–100返却branch `@5c5c49a8027659130a0bd2f1f2cf45f62d823c6f`、build-out `FINAL-v2.md` を含む当初fetch先端 `@7097875e4d414eb14060a33e357b233c653971cc`、16–50返却 `@a88352cba8a09c7e769f58febfd0acdca5152693` の該当範囲を実読しました。作業中の再fetchでbuild-outが `@c9f471bcac4e44da518d3a338807b27f188b3f7b` へ進んだため、その差分も確認し、以下の突合には最新先端を適用しました。FINAL-v2のB73 owner/claim/正規I/O原票未取得とjob等の残件は不変ですが、同先端のchecklist proposalはitem 08をNot retrievedへ戻し、50事業の進捗indexが最新進捗・確認日・source・next actionを全件満たす証拠ではないと記録しています。
+
+### 原典から閉じられる範囲
+
+1. **2026-11-26技術fixtureの限界:** `73_74_fixture_v1.py` とresult JSONにはB73用の限定正規化入力10件があり、記録上10/10期待一致です。実装は正規化済みoperation辞書の旧→新比較に限られ、type/required/responses/auth追加/削除と文書staleを確認します。完全なOpenAPI parserではなく、外部 `$ref` 解決をしません。新operationやoptional field追加はこの関数では拒否しません。result内の架空hash値は合成receipt用で、実環境の署名・配備・現claimを証明しません。B73/74監査v1自身もOAuth scopeのOR/AND、外部ref、実装、実顧客・別担当検収を未達と明記しています。
+2. **v102（2026-11-29）:** Stripeの公開同一operation例の旧新比較を記録。レスポンスの一部field移動等を読む公開文書の限定投影であり、完全OpenAPI specification、顧客仕様、現行adapterの互換性証拠ではありません。
+3. **v132（2026-11-30）:** OpenAPI 3.1.2の公開Security Requirement/Appendix F例に限り、structure-preserving方式56/56、素朴なflatten比較42/56を記録。別文書の同一scheme名が解決先で異なる方式を示す例もあります。実顧客資格情報/API呼出、完全な仕様検証、現adapter実装・配備、独立承認は対象外です。
+4. **v163（2026-12-01）:** OpenAPI 3.2.1公開query/querystring例4件をPython/Node各実装で4/4、派生scope判定12/12と記録。両実装の特定入力に限る私的技術検収で、全schema/resolver、一般文字列の互換性、実client/実サーバ受入は未検査です。追補自身が、実仕様・現行adapter・claim・承認差分を受領後、隔離serialized requestと照合する次工程を指定しています。
+5. **現在の証拠境界:** 上記はB73の調査・合成fixture・公開標準例の確認範囲を確定します。現行仕様、参照先全量、現行adapter/配備版、owner、claim、承認済み変更差分、正規業務I/O、実利益/本人時間、正式PASSの証拠にはつながりません。したがってソース読取・過去QAは照合済みですが、事業73自体を閉鎖・合格扱いにはできません。
+
+### 残りの外部行為と持ち主
+
+| 必要な外部行為 | 行為の持ち主 | 返却してもらう記録／閉じる条件 |
+|---|---|---|
+| 現行ownerと記録保管先を確定 | HQ/事業台帳の権限あるcustodian。現行名が見つかった後はB73担当へ引継ぎ | owner/claim台帳の現行B73行、stable key、正規システム名・path/URL、アクセス権限者、確認日時。旧研究実行者を現行ownerとみなさない。 |
+| 旧新仕様と全参照の返却 | B73の現行OpenAPI仕様owner/保管者 | 許諾済み旧版・新版一式、version/date/hash、entry document、全外部 `$ref` のURI・解決版・内容hash・取得許諾、変更前後の対応表。原票は承認済み非公開経路で閲覧し、公開repoへ複製しない。 |
+| 現行adapterと配備状態を結ぶ | 現行差分adapterのmaintainerと、配備を記録する運用owner（同一人物とは仮定しない） | repo/path/commit/tag、dependency lock/hash、実行設定と対応する環境/配備版のstatus record、現行I/O contract。秘密値・tokenは不要。実装blobだけで本番配備を認定しない。 |
+| current claimと承認差分の提示 | claim責任者、および仕様変更を承認する独立approver | claim本文/ID・適用範囲/制約・責任者/確認日、許諾/権利範囲、承認済み旧新差分と承認者・承認日時・適用版。独立承認を研究担当が代作しない。 |
+| 既存adapterによる限定隔離検収 | 権限を持つ既存QA/operatorと独立reviewer | 上の同一版hashを入力にした許可済みisolated runのexpectation、serialized request/response、diff結果、run/log識別子、exit/status、残手動時間。新runner/定期job/外部API送信/production writeを作らない。 |
+
+この表以外に本返却内で完了可能なB73原典照合はありません。上の持ち主から正規原票を受領しない限り、現claimや現行状態を確定できません。商用HOLD50の解除、支払意思検証、販売/公開はこの技術原典請求の対象外で、HOLD維持です。
+
+### FINAL-v2未取得項目との突合・請求優先順位
+
+比較基準は、作業中の更新差分を確認した最新 `origin/codex/build-out@c9f471bcac4e44da518d3a338807b27f188b3f7b` の `codex/returns/build-out/FINAL-v2.md` およびchecklist proposalです。優先順位は、記録特定性・外部依存数・時間依存性からみた閉鎖までの距離です。実作業時間の見積りではありません。
+
+| 優先 | FINAL-v2の51–100関連未取得項目 | 今回パックとの一致/不一致 | 次の請求先と残る距離 |
+|---:|---|---|---|
+| 1 | 未取得#3: 既存7 jobの配達receipt・設定監査履歴（51–100 jobを含む） | **部分一致。** 既存返却は最新run/payload・receipt不足を記録するが、今回の50事業別原典パックに7 jobのexact ID別receiptと設定変更監査ログの依頼行はない。run完了は受領証明ではない。 | HQ/job-system管理者へ既存7 IDをread-onlyで照合し、state・送達status/time/receipt IDと設定監査履歴を返却依頼。既知IDに対する一回の管理画面照会が主な未作業。設定変更・再送はしない。 |
+| 2 | 未取得#1: 現行owner/claimと正規I/O。51–100側はB73現状 | **一致（請求項目）。** B73節はowner custodian・仕様owner・adapter maintainer・claim approver・QA/operatorの分担、旧新OAS/refs/hash/claim/承認/隔離I/Oを特定。**未一致（受領証拠）。** どの現行原票もまだ返却されていない。 | まず台帳custodianに責任者と正規記録場所を解決依頼、次に現行owner/approverから同一版証拠一式を受領。複数記録の版結合と隔離検収が残るためjob receiptより距離が長い。 |
+| 3 | 現行チェックリストitem 08: 51–100を含む全事業で最新進捗・確認日・source・next actionが揃った記録 | **不一致（パック＝請求仕様、item 08＝全件の最新原典）。** 50行表と今回の請求列はあるものの、v81 JSONのas-of日付とmaster追記に基づく進捗indexは、現行の全事業主張と確認日の原典を置換しない。build-out最新proposalはNot retrievedを維持。 | 50事業の既存owner/正規台帳custodianが、各stable keyに対応する最新status・確認日・原典ID/版・次操作/責任者を返す。B73行は上記仕様owner経路を使う。50件分のcurrent-source照合が必要で、単一receiptより依存範囲が広い。 |
+| 4 | checklist item 18 / 部門往復試験: 51–100のsource retrieval・isolated run・repo save・re-retrieval | **不一致。** 今回は読取資料と請求パックを返却しただけで、owner許可下の隔離往復・保存・再取得証跡は作っていない。 | 51–100実行環境の権限ownerが、承認済みテストデータで往復記録を実行・返却。これはB73資料受領後も別の部門環境外部行為。 |
+| 5 | 未取得#7: job結果と書込先の独立した重複照合 | **不一致。** 本パックにはrun IDと下流の安定業務ID/idempotency keyを接続する証跡請求がない。receiptやrun ID単独では同一処理の重複を否定できない。 | job-system管理者に加え、各権威ある書込先の監査履歴ownerが、run ID・適用業務ID/key・適用時刻・duplicate/reject結果を結合したstatus-only記録を返す。#3のreceipt履歴と下流監査が必要。 |
+| 6 | 未取得#5: 7日連続安定（各job receipt、独立重複照合、回復記録、後継HQ受入） | **不一致。** 本パックは一時点の事業別原票請求であり、将来の日次観測・連続性を証明しない。 | HQ/job ownerが以後の各日を実測し、独立duplicate照合・OS/FLEET recovery・後継HQ受入を日付付きで返す。未来日や過去のrunを先取りせず、時間経過が必要なため最遠。 |
+
+FINAL-v2の#1/#3/#5/#7、最新proposalのitem 08、checklist item18は今回の資料作成だけでは閉じません。#4商業追跡表は商業ownerのstatus-only照合であり、この作業では商業領域へ進まないため未着手のままです。HOLD50・STOPを維持し、定期jobを変更/新設せず、対外送信を行わず、顧客非公開情報を追加していません。「移行済み」「完了」との認定はしていません。

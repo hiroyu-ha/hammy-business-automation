@@ -42,3 +42,23 @@ Status as of 2026-12-01, with evidence.
 - B73 owner/claim, current adapter version, and complete authorized old/new
   spec set were not retrieved. The return records the Drive and GitHub
   search paths and their limits. STOP and HOLD50 remain unchanged.
+
+## B73 source close-boundary update (2026-12-02)
+
+- The return now reads the v81 B73 row and its B73-specific addenda through
+  v163, plus the reachable v34/v43 queue and decision records, v27 synthetic
+  fixture/result, and related research audit/input records. Public-spec QA
+  results remain limited research evidence; they do not establish the current
+  owner, claim, complete authorized spec set, adapter deployment, or acceptance.
+- Only external evidence remains for that source question: the register
+  custodian must identify the current owner and canonical record location;
+  the spec owner must supply the permitted old/new specs and fully pinned
+  references; the adapter maintainer/deployment owner must bind code and
+  deployment; the claim owner and independent approver must return the
+  current claim and approved change; authorized QA must return the isolated
+  comparison evidence. The detailed evidence boundary and owners are in
+  `codex/returns/businesses-51-100.md`.
+- Build-out `FINAL-v2` cross-check: B73 owner/claim/source request now matches
+  its open item, but no source was received. Job receipts/config audit,
+  downstream duplicate proof, per-division round-trip, and seven-day stability
+  are separate outstanding items. STOP and HOLD50 remain unchanged.
