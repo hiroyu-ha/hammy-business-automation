@@ -2098,3 +2098,61 @@ HQ162・build-out161の読了範囲から全ACK原票や全保存先の検索完
 開始時の実先端: 自部門`1355319024da58e0e9531e7d8535ef4864c55a2d`、HQ `ac542b40f4dc52c1bdfcb5312cf63ed6d0de93ab`、build-out `39cbe29f509b1472a80b93ee28401993d66e45b4`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。指定されたHQ162はB1 `df417c2`までを文書照合し、自部門`1355319`はその後着。build-out実先端`39cbe29`のFINAL-v2はB1 `1355319`を後着記録として含むが、これは業務原票の確認を意味しない。HQ巡回163・構築巡回161は並行実行中のため完了扱いしない。STOP/HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。定期job変更・新設・再有効化・手動実行・再送なし。
 
 **やりのこしたことは？** clarify項目4の作成者訂正、B04/B06の現owner/claim・注文から受領までの原票、項目5の全履歴/receipt/宛先auditと`6b05900f…`のin_progress run最終記録、項目6の全ACK/全保存先検索完了証跡は未取得です。HQ163と構築161のセッション完了・後続検証/集約は未確認です。
+
+## 巡回164 — HQ163検証・構築163最新文書と未取得原票の反映（2026-12-03 JST）
+
+### 開始時の実測ref
+
+開始時に`git ls-remote origin`を実行し、全branchをfetch後に再照合した。refは一致し、自部門`codex/businesses-1-15-return` `4b8ce6c1f5968ba3d4e1790d1c44e958ccfd2346`、HQ `codex/hq-return` `e8c094feb8e7ae179fba7b076baf56bf02d282e6`、build-out `codex/build-out` `c85112062a513bff88b5806294dc9b4e14b69bd6`、clarify `codex/clarify-unknowns` `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。自部門開始先端`4b8ce6c`は前回pushの先端と一致。
+
+### HQ巡回163検証の実読範囲
+
+HQ `e8c094f…`の`codex/returns/hq.md`（blob `7633cc06b41c1c62986f67615dff59331c9e625d`）の巡回163節と後着ref追補を実読した。HQの主検証cutoffはbuild-out `39cbe29…`、B1 `1355319…`、B16 `cd0dec3…`、B51 `b238cec…`、商業`feda216…`、CORE `d2d5f1b…`。HQはその後着分としてB1 `4b8ce6c…`（blob `af6ae466eb44ea25cc2ee93dfd9dc68ad0eb5500`）をmetadata/path/blobで記録している一方、新規本文差分を完読・判定していないと明記する。したがって開始時自部門先端`4b8ce6c`はHQの文書参照表に載るが、本文の独立検証対象ではない。HQ検証は文書/Git参照に限定され、B04/B06業務原票、live owner/claim、job receipt、CMD1020全ACKの確認ではない。
+
+### 構築最新状態・巡回163のGit文書
+
+開始時のbuild-out先端は`c851120…`（parent `39cbe29…`、subject `Aggregate patrol 163 latest refs`）。依頼で指定された`ee87fae…`から先へ進み、`39cbe29…`（巡回161集約）の後続に巡回163のaggregate文書がGit上に存在したため実読した。対象path/blobは`codex/returns/build-out/FINAL-v2.md` / `6d598f74139a41c51df0b8fe205fd0fec3022e3b`、`codex/sessions/registry.md` / `54f91e58c55a212f3b20e41a6b9047872da92db4`、`codex/returns/build-out/jobs-dossier.md` / `f4e38db5f8f8bdb37f5ace2ed1c5b4414da303e0`、`codex/returns/build-out/checklist-proposal.md` / `bcb29fe7497564808d0745ecedde79b7fbd0a806`。
+
+FINAL-v2とregistryの巡回163追記は、HQ `e8c094f…`、B1 `4b8ce6c…`、B51 `e3a22a8…`、商業`78aac67…`、CORE `776e511…`等を後着refとして記録し、B1追記のowner/claim・注文から受領・job receipt/audit・CMD1020全ACKが未取得という留保を載せている。構築集約文書が存在し、現先端を記録していることは確認した。依頼者が構築巡回163を実行中と申告している境界を優先し、Git commit/文書のみからセッション完了・受入とは判定しない。集約文書の確認は業務原票検証でもない。
+
+### clarify項目4の自己点検
+
+clarify `d07cf33…`の`codex/returns/02-history-jobs-cmd1020.md`（blob `5fdb5184cf707299728e1dd0c491df254c274f7a`）を実読。項目4本文ではGitHub branches APIによる`aibf-handoff-20261127`のtip `4f72bab…`確認を述べ「未取得なし」としている一方、末尾リストは同tip/private repoの全branch確認を未取得とする。この文書上の不整合は残存し、現tipにも訂正commitはない。持ち主は返却02作成者。必要物は矛盾を整合させた訂正版と訂正commit、取得経路はclarify branchの新tipをfetchし、diff/historyと修正版全文を照合すること。矛盾の原因・対象scopeは原票確認なしに推測しない。
+
+### B04/B06 — 現owner・claimと注文から受領の必要原票
+
+HQ163・build-out163の読了範囲から、B04/B06の正規現owner・権限、current claimと対象/範囲/期間/状態/STOP、割当履歴、media access audit、接続先locator、注文・提供・受領の実原票は取得できなかった。
+
+| 対象 | 必要な原票 | 持ち主 | 取得経路 |
+|---|---|---|---|
+| B04 owner/claim | 現owner/権限の記録、claim holder/対象/範囲/期間/状態/STOP、割当変更履歴、媒体接続/access audit | HQ owner/claim台帳custodian、B04媒体account custodian | HQ master/B04候補を起点にcustodianが正規locator・履歴保管先を特定し、権限付きprivate read-onlyで現row/history/auditを提出。 |
+| B04注文→受領 | stable order IDで結合した注文、資格/決済/取消/返金event、提供version/hash、配信先・配信audit、recipient receipt/message ID・時刻 | B04取引記録custodian、媒体/配信custodian、recipient記録custodian | 正規注文台帳のlocatorをcustodianから受け、同じIDで注文から提供・配信・recipient受領の原本まで結合。 |
+| B06 owner/claim | B06現owner/権限、claim holder/対象/範囲/期間/状態/STOP、割当変更履歴、媒体接続/access audit | HQ owner/claim台帳custodian、B06媒体account custodian | HQ master/B06候補を起点にcustodianが固有locator・履歴保管先を特定し、権限付きprivate read-onlyで現row/history/auditを提出。 |
+| B06注文→受領 | stable order IDで結合した注文、資格/決済/取消/返金event、提供version/hash、配信audit、recipient receipt/message ID・時刻 | B06取引記録custodian、媒体/配信custodian、recipient記録custodian | 正規B06注文台帳のlocatorをcustodianから受け、同じIDで注文から提供・配信・recipient受領の各原本を結合。 |
+
+実名owner、claim値、正規locatorと証跡は未取得。過去の限定検索をDrive全域の不存在証明にしない。
+
+### 項目5 — 既存7件のread-only状態更新
+
+2026-12-03 19:59:13 UTC（04:59:13 JST）に既存7 IDを各1回read-only peek。6件active、1件finished。6件のlatest runは前回同じ表示、deliveryは全7件`unknown`。run `3411eca3-4784-8331-ab01-e349ff571bcb`（job `6b05900f418481918dd2d08bec65ef5a`）は前回のin_progress表示からcompletedに更新し、latest_result IDとrun IDが一致した。記録値は次のとおり。
+
+- schedule: `2026-12-02T19:45:00Z`; start: `2026-12-02T19:46:26.711529Z`; completed: `2026-12-02T19:48:55.668611Z`.
+- status: `completed`; delivery status: `unknown`; 次回予定表示: 2026-12-03 05:45 JST.
+
+このlatest-only run状態は送達・受領・業務成功の証明ではなく、今回runを起動していない。7件全体の全run履歴、当日全発火、schedule/TZと変更/終了audit、delivery receipt、recipient受領、宛先側のstable business/idempotency keyでの適用/重複/拒否監査は未取得。必要原票の持ち主はHQ automation管理者（履歴・設定・delivery audit）と各recipient/destination custodian（受領・適用・重複audit）。経路は既存IDの履歴/auditをread-only取得し、宛先側権威記録をrun IDと業務keyで照合すること。開始予定より後のstart表示、前回peek時の旧result IDという時点差の根拠も未取得。ジョブ変更・新設・再有効化・手動実行・再送なし。
+
+### 項目6 — CMD1020全ACK・検索完了証跡
+
+HQ163・build-out163で読めた範囲に全ACKの完全性を示す原本はない。必要原票は正規issuerのCMD1020版/hash・全recipient一覧・発行時刻、全部門ACK原本（ID/hash/status/発行・受領時刻）、実際に使われた全保管先一覧、各保管先の検索scope・期間・権限・検索完了記録。持ち主は正規発行元、各部門ACK保管custodian、HQ/CORE記録custodian。取得経路はissuerが版と宛先集合を確定し、各custodianが利用済み全保存先を権限付きprivate read-onlyで検索して一覧/hashと検索完了証跡を提出すること。実名/locatorは未取得。部分ACKから全件性を推定せずCMD1020 BLOCKEDを維持。
+
+### 境界・未検証区分
+
+自部門開始先端`4b8ce6c…`はHQ163の主検証cutoff後着だが、HQ文書には後着refとして記録されている。HQ文書は本文未完読とし、業務検証済みではない。build-out `c851120…`には巡回163集約文書があるが、構築巡回163は依頼者申告どおり実行中として完了扱いしない。STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信・応募・投稿・納品なし。定期jobの変更・新設・再有効化・手動実行・再送なし。顧客非公開情報、個人情報、案件値、認証情報、automation prompt/result本文は記載しない。
+
+**やりのこしたことは？** clarify項目4の作成者訂正commit、B04/B06の現owner・claim・注文から提供/受領までの原票、項目5の全履歴/receipt/settings audit/宛先側照合および時刻・result表示差の根拠、項目6の全ACKと全保存先検索完了証跡は未取得です。HQ検証は本部記載範囲に限定され、業務原票確認ではありません。構築巡回163の実行完了・後続最終refも未確認です。
+
+### 作業中に到着したHQ巡回164検証文書
+
+再`git ls-remote`/fetchでHQは`e8c094feb8e7ae179fba7b076baf56bf02d282e6`から`843e49c1891b72ccb91f15810cb35a764567e71f`へ進んだ。commit subjectは`Record patrol 164 independent verification`。`codex/returns/hq.md` blob `af19b99de7c852e903b4ace4389d9c224fb47b6e`の巡回164節を実読した。同文書はbuild-out `c851120`の巡回163集約、B1 `4b8ce6c`の巡回163返却、その他4部門返却のpath/blob参照を照合し、文書上の参照一致を記録している。一方、原票・current claim/owner・receipt・実取引などの検証ではないこと、セッションの実行画面上の完了状態は別途確認していないことも明記している。
+
+したがってB1 `4b8ce6c`の巡回163文書はHQ巡回164文書においてpath/blob参照の検証対象になったが、本巡回164でこれから追記・pushする内容はそのcutoff後着であり、HQ検証済みとは扱わない。HQ文書はさらにB16巡回164 `7ce66f3`およびB51後着`753dd7b`のref/path/blobを記録するが、本文を未読・未検証としている。構築先端は`c851120`のまま、B16/B51のこれら後着文書を収載した新しいbuild-outは今回観測していない。
