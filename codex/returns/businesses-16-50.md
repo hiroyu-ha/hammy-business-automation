@@ -979,3 +979,34 @@ STOP/HOLD50維持。対外送信なし。本番書込み・応募・投稿・納
 - B35/B44のnamed owner/claimと正規注文からdelivery receiptまでの現行原票。
 - B41/B45のnamed owner/claim、現status ledger、閉鎖か脱落かを判定する権限者・基準・一次証跡。
 - `007b978…` 以降の自部門差分に対するHQ独立検証。請求文面は未送信。
+
+## 2026-12-02 JST — 巡回133 HQ検証反映と自己点検
+
+### HQの最新検証範囲
+
+`git fetch origin` でHQ `codex/hq-return@10f6ea4a0b30d7cdfb193dedd007e22ffa477a51` を取得し、HQ返却 `codex/returns/hq.md` の巡回132節を読了した（blob `8a135eee34e1da72d1f6dc3533d4107f63154c7d`）。指定された事業16–50の対象は `007b978f1cb8e12b920356c6d850cd899cd8f025`、返却blob `4b58b7b4ea297a42e3b5d3f928d8c0126511de14`。HQは `90819116…` から007bまでの34行を比較し、「一致（時点・範囲の訂正）」とした。したがって前節の「007b以降は未検証」という区分は、**007bの返却文書差分までは限定的な文書確認済み**へ更新する。
+
+この検証は返却文書・参照・留保の照合であり、B20等の現行業務原票、Driveの探索網羅性、owner/claim、I/O実績、B41/B45の状態判定を認定していない。現在の自部門先端 `994cea03270f7c375df68a7eade68ff9124703ac` は007b後の追記を含む。よって、**007bより後の994ceaの追記（巡回132の自己点検記録を含む）はHQ未検証**であり、今回の本追記も当然その対象外である。HQ検証を現在先端全体への承認と読み替えない。
+
+### 現行原票・holder・取得経路の再確認
+
+Driveメタデータと該当箇所を読み直した。最新確認時点の既知資料は、HQ MASTER v42（更新 2026-12-02 22:51 JST）、共通MASTER v87（15時枠、更新15:04 JST）、共通MASTER v79（11/30 02:44 JST）。v42の15:45節では、B20 v87の一部履歴判断と隔離QAのみをHQが限定受入し、主台帳は変更せず、後続原票未取得の対象は現状態を確定できないとしている。v79は本番追記方式・owner/claimとB35/44正規I/O・claimを未確認とする。v87にもB35/44の新規正規注文I/O・claim証拠なしと記録される。
+
+| 事業 | 今回の再確認結果 | 次に必要な原票・holder・取得経路 |
+|---|---|---|
+| B20 | v79の記述上、appendCells / values.append / updateCells / 事前grid拡張のどれを使うかは未確定。v42は履歴上の一部候補だけを限定確認し、後続結果のない記録の現状態や主台帳を確定していない。新しいwriter/owner/claim・本番書込記録は今回の読取範囲で見つからなかった。 | **原票:** 現owner/claim台帳行、配備writerのrepo/path・version/hash、write方式とguard/grid設定、最終本番書込audit、v42で後続確認を求める対象の処分原票。**holder:** HQ claim台帳管理者がnamed ownerを特定し、owner/writer保有者が実装・配備情報を、シート監査custodianが最終書込記録を提示。**経路:** 既知のdashboardとv42を入口にHQ台帳管理者へcurrent owner/source locatorを照会し、判明したcustodianからrecord ID・配備版・監査時刻を読み取り取得する。通常追記の説明だけでwriterを決めない。 |
+| B35 | v87は新規の正規注文I/O・claim証拠なし。R34、接続資料、recovery handoffのDrive更新時刻はそれぞれ11/25 19:14、11/28 11:01、11/29 23:59 JSTで、履歴・候補資料のまま。現行注文やreceiptの証明ではない。 | **原票:** B35固有の安定注文ID付き受付record、input/output schema/version、受領時刻、権利/scope・処理条件、承認destination、delivery receipt、訂正/retry、owner/claim行。**holder:** HQ claim台帳管理者、登録B35 owner、正規intake system custodian、delivery/receipt custodian。**経路:** 既知の自部門Drive folderと上記候補資料を入口にHQからcurrent ownerとsystem URL/pathを得て、custodianへ同一注文IDで受付からreceiptまでのlocatorを請求する。 |
+| B44 | v87で新規の正規注文I/O・claim証拠なし。B35と共通の候補資料はB44固有の原票を代替しない。 | **原票:** B44固有の安定注文ID、受付record、input/output schema/version、権利/scope・処理条件、destination、delivery receipt、訂正/retry、owner/claim行。**holder:** HQ claim台帳管理者、登録B44 owner、正規intake system・delivery custodian。**経路:** HQにB44のcurrent ownerとsystem URL/pathを照会し、custodianからB44固有record IDで受付からreceiptまでの記録を取得する。既知のDrive folder/R34類は候補入口のみ。 |
+| B41 | 今回再確認したHQ返却・MASTERにB41の現在を決定する新しい原票は記載されていない。既知のaudit copyと研究noteのメタデータは11/26 21:03・21:01 JST更新のままで、履歴資料。Drive検索 `事業41 45 現状 終了 脱落 owner claim` は0件だったが、この単一クエリ結果は原票不存在を意味しない。 | **原票:** 現status ledger行（stable ID・更新時刻・owner/claim）、判断日・権限者・適用基準、継続/閉鎖/脱落/移管を決めた一次record。移管なら送出と受入記録。**holder:** HQ status/claim台帳管理者、status custodian、権限ある決定者。**経路:** HQに現行ledger URL/key・登録ownerを照会し、当該owner/決定者からB41固有record IDと根拠を読み取り取得する。終了か脱落かは未確定。 |
+| B45 | B41と同じ再確認結果。現行status・決定証跡の新資料は確認できず、旧snapshot・研究noteから閉鎖/脱落を推定しない。 | **原票:** B45固有の現status ledger行、更新時刻・owner/claim、判断日・権限者・基準、閉鎖/脱落決定recordまたは移管送出・受入record。**holder:** HQ status/claim台帳管理者、B45 status custodian、権限ある決定者。**経路:** HQにcurrent ledger locator/keyとownerを照会し、決定者からB45固有のrecord ID・根拠を取得する。終了か脱落かは未確定。 |
+
+**取得範囲の留保:** Driveのメタデータは既知の候補文書の更新日を示すだけで、検索網羅性や現行原票の不存在を証明しない。検索結果0件も同様。named owner/claimの実値、現行本番writer、B35/B44の現行注文、B41/B45の状態判断証跡はいずれも未取得。請求文面は送信していない。
+
+STOP/HOLD50維持。対外送信・本番書込みなし。定期job変更・新規作成・再送なし。チェックリスト判定変更なし。
+
+### やりのこしたことは？
+
+- HQ検証は007bの返却差分までが文書範囲で一致。現行tip 994cea以後の追記と今回の本追記はHQ未検証。
+- B20のnamed owner/claim、配備writer・append方式・最終書込audit、対象履歴の後続処分原票。
+- B35/B44のnamed owner/claimと、正規注文からdelivery receiptまでの現行原票。
+- B41/B45のnamed owner/claim、現status ledger、終了か脱落かを決める権限者・基準・一次記録。請求文面は未送信。
