@@ -1884,3 +1884,30 @@ push前再`ls-remote`/fetchでは、B16がP173 `a8cc9d78579996cfa5daa4e695f08abf
 以上は文書・Git ref/path/blobの独立照合であり、業務一次原票、現owner/claim、実機、受領/配信、業務成果の確認ではない。STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信なし、定期job変更・新設・再有効化・手動実行・再送なし。
 
 **やりのこしたことは？** 構築巡回174集約の到着確認と照合、各部門の未取得業務原票・owner/claim・receipt/audit、商業tracker/担当/公式照合日、Windows原票11群・CMD1020全ACK、7日安定、clarify項目4訂正証跡の確認が残っている。
+
+## 巡回173独立検証 — 最新部門返却・構築集約のGit文書照合（2026-12-03 JST）
+
+### 実測cutoffと再fetch
+
+開始時に`git ls-remote --heads origin`で対象branchを測定し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`を実行した。開始時の観測はbuild-out P175 `95489fe5c65c0e982998d3903867b73f669e7b36`、B1–15 P175 `1b65ea7fb2924fa9ce11efb9c78e26682f5866a8`、B16–50 P177 `90a00e9f22789be26aa2419b34dfc2ed5dbe859e`、B51–100 P175 `1c5b8b52275baa170854c477ea5d7b9d4eb07ced`、商業P176 `bb0b442432c8170a5c49d92f6661e0cadd4776f0`、CORE P176 `f24420e25c077ca96308e509150b657ea0ba687d`、HQ `26082fe9629c415c0bde3968360f328439780d34`だった。
+
+確認作業中の再測定で商業はP177 `ead5a4821c298bba3b9b1e5230438eb6b0a7c242`、COREはP177 `441df6fdbb5d1736fbae1aca0c96aa7da4ccaac1`へ進んでいた。さらに再測定・fetchでbuild-outはP176 `9dd57ed0547362808d0a47f56205cc9d9afa08a0`、B51–100はP176 `dc346a7a6f22bf4a0384286bc015f2c9fdd53a6d`を確認した。最後の`ls-remote`でも以下の先端と一致した。
+
+### 最新先端・path・blobの照合
+
+| branch / 実測先端 | 実読path / blob | 検証範囲と所見 |
+|---|---|---|
+| B1–15 `1b65ea7fb2924fa9ce11efb9c78e26682f5866a8` | `codex/returns/businesses-1-15.md` / `ce98c845177708fc25536826e9ada6d8052fa033` | P175文書と実treeを照合。build-out P176のB1 P175参照とpath/blobが一致。HQ172照合cutoff後着で、業務原票は未検証。 |
+| B16–50 `90a00e9f22789be26aa2419b34dfc2ed5dbe859e` | `codex/returns/businesses-16-50.md` / `c7c4df65012916bc7a97d8f647d4c3948213be4e` | 親P176 `8f3ad87741f3bbfd0ea96042a11e51adb2f015da`からのP177追記を実読。本文の開始時self refは親P176を指す。現P177はHQ172・build-out P175後着で、build-out P176はP177を記録。特別5件のcurrent row/key・named owner/claim等は未取得のまま。 |
+| B51–100 `dc346a7a6f22bf4a0384286bc015f2c9fdd53a6d` | `codex/returns/businesses-51-100.md` / `82fe21f7ea7bf32d77a0d2fc48d2c7557e2e34a6` | 親P175 `1c5b8b52275baa170854c477ea5d7b9d4eb07ced`からのP176追記を実読。P176本文に記載のAPI観測はその返却作成時の記録として扱い、今回のshell fetchで実tip/path/blobを別途照合した。build-out P176 commit後の到着で、未集約・HQ172後着。B63/B86/B96/B97/B73/item08の業務原票・current owner/claimは未取得。 |
+| 商業 `ead5a4821c298bba3b9b1e5230438eb6b0a7c242` | `codex/returns/commercial-execution.md` / `c095d78d591d3b8c667bcc18c55aa0ca463f2c33`；`codex/returns/commercial-owner-handoff.md` / `4be999e30d8852028011a72cfd9719c91e51c568`；`divisions/commercial-execution.md` / `f76cbfdd2bd6e167c8cb7d7634324b660b6a1c2f` | 親P176 `bb0b442432c8170a5c49d92f6661e0cadd4776f0`からのP177追記を実読。build-out P176のP177参照と3 blobが一致。最新tracker/custodian、実担当、公式照合日は文書上未取得。 |
+| CORE `441df6fdbb5d1736fbae1aca0c96aa7da4ccaac1` | `codex/returns/core.md` / `4bfad754fc02150a2052be3a3c961d74139153ab` | 親P176 `f24420e25c077ca96308e509150b657ea0ba687d`からのP177追記を実読。build-out P176のP177参照とblobが一致。Windows原票11群は未取得、CMD1020は`BLOCKED`と記録。 |
+| build-out `9dd57ed0547362808d0a47f56205cc9d9afa08a0`（P176） | `codex/returns/build-out/FINAL-v2.md` / `4e02ff1cffebd4ca0e6eec995122af261df52dae`；`codex/returns/build-out/checklist-proposal.md` / `f860d0bf4cbd5a85d12e8d669b6ac5670b477c34`；`codex/returns/build-out/jobs-dossier.md` / `c3075646572296a957e1f87e5e0632233512902c`；`codex/sessions/registry.md` / `e41559050906302421f5c28d28c2534321688912`；`operations/stability-ledger.md` / `3ae9a0bf4ba9a1cdd180cc4eac5466043884577e` | P176追記を実読しpath/blobをtreeと照合。FINAL-v2とregistryはB1 P175、B16 P177、B51 P175、商業P177、CORE P177を集約時の先端として記録しており、記録された参照のpath/blobは実treeと一致する。checklist proposalは判定変更/PASS格上げなしを記録。jobs/stabilityは文書に記載されたread-only peekの報告を読んだだけで、job管理面を今回独立確認していない。 |
+
+### 集約cutoffと未着分
+
+build-out P176のcommit時刻は2026-12-03 07:21:51 JST、B51 P176は07:22:21 JST。したがってbuild-out P176がB51 P175を記録し、B51 P176を含まないことはその集約cutoffと整合する。B51 P176は現時点の部門先端としてpath/blobを検証したが、build-outには未集約。その他4部門はbuild-out P176に記録された最新先端と今回の実treeが一致した。HQ先端は巡回172のままで、本部巡回173の独立検証commitは未着。clarify返却02項目4の訂正有無は今回再検証していない。build-out P176は同項目の訂正を残件として記録しており、解消扱いにしない。
+
+以上は公開Git上のcommit・文書・path/blobの照合であり、業務原票・現owner/claim・取引や受付・実job管理画面・配信receiptの独立確認ではない。未取得を埋めず、チェックリスト判定変更/PASS格上げなし。STOP/HOLD50維持、定期jobの変更・新設・再有効化・実行・再送、対外送信・応募・投稿・納品なし。
+
+**やりのこしたことは？** B51–100 P176のbuild-outへの集約とHQによる全後着返却の独立検証、HQ巡回173検証の到着確認が残る。現claim・個別業務原票、Windows原票11群、job全履歴/設定監査/配信receipt/宛先重複照合、商業の正規tracker・実担当・最新照合日、7日安定記録、clarify返却02項目4の作成者訂正commitは未取得または未確認。これらは本記録だけでは閉じない。
