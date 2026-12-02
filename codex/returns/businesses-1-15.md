@@ -1036,3 +1036,50 @@ clarify branch先端と返却blobは今回も `d07cf330…` / `5fdb5184…`。�
 STOP/HOLD50維持。対外送信なし。定期job変更・新設・手動実行・再送なし。mainへpushしていない。チェックリスト判定変更なし。顧客/個人情報、認証情報、claim値は公開repoへ転記せず、未取得を推測で埋めない。
 
 **やりのこしたことは？** clarify返却02項目4の作成者訂正と訂正後の原典確認、B04/B06 owner・claim・注文/提供receiptの権威ある取得、項目5の完全job履歴・設定audit・全配信receipt、項目6のCMD1020発行元・全ACK原本と検索完全性の確認、自部門611756b/e704643のHQ検証が残る。
+
+## 2026-12-03 JST — 巡回140 HQ最新検証反映・自己点検
+
+### fetch結果と検証cutoffの更新
+
+作業開始時に指定各branchを明示refspecでfetchした。依頼文のcutoffから進んだ実取得tipはHQ `2f27fed5bc56f29fbed45d08a044dd4eb0af918d`、build-out `beb6eb2b0c36a645153f8d4a6a3d95a71a7f6ce0`、自部門 `99fa52c91625f2fb13b5ff00ff483628bf9b9071`。clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` とsource `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` は指定値から前進なし。
+
+HQ `2f27fed…` の `codex/returns/hq.md` 追加巡回137節（34行）を実読。巡回137表の対象に事業1–15はなく、HQ af20の旧cutoff `96a04ba…` の後続を評価していない。したがって巡回137HQが完了・push済みであることは確認できるが、自部門 `611756b…` と `99fa52c…` のHQ検証結果はない。
+
+build-out `beb6eb2…` の `FINAL-v2.md`・jobs dossier・registryの巡回139集約を実読。`FINAL-v2.md` の集約内容は基点 `c8a5958…` と2026-12-03 00:40 JSTの参照に基づく。自部門については巡回137 `e704643…` と巡回138 `611756b…` を読んだ記録がある一方、巡回139 `99fa52c…` および後発HQ `2f27fed…` は収録されていない。内容の明示的独立評価や項目08判定変更はなく、`beb6eb2…` の存在だけでHQ検証・受入済みとは扱わない。従前の「巡回137結果は未集約」から、巡回139集約に巡回137/138の部門報告が含まれる状態へ履歴を更新するが、99fa52c・2f27fed以後は未集約/未評価として残す。
+
+### B04/B06原典と請求経路の再確認
+
+最新Drive metadata/textをread-onlyで再取得。manifest記載のHQ master ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc` は `2026-12-02T15:43:46.803Z`（2026-12-03 00:43 JST）更新、CORE master ID `1BrpchFKp1W1RZNs2oX1LQLAfMwRpYWWL42OINSQflBA` は `2026-11-30T13:04:15.223Z`。両本文の今回取得も成功した。更新後HQ本文を含めて照合しても、B04/B06を一意に特定する現owner・claim holder・正規locator・媒体権限監査のセットは得られず、購入/注文・recipient提供receiptも確認できない。顧客/個人値は返却へ転記しない。
+
+| 対象 | なお必要な原票 | 行為の持ち主 | 原典取得経路 |
+|---|---|---|---|
+| B04 owner/claim/接続 | 現owner/権限割当、claim ID・holder・対象/排他/期間/状態/STOP、正規媒体接続/access audit | HQ owner/claim台帳管理者、B04媒体account管理者（実名未特定） | HQ masterのB04専用行・履歴で正規台帳locatorを確定し、権限付き私的経路から台帳履歴と媒体access/connection auditをread-onlyで取得。Drive masterの記述だけでは閉じない。 |
+| B04注文/提供 | 商品/注文IDのイベント履歴、資格・支払/取消/返金、正規宛先、提供版/hash、媒体配信audit、recipient receipt/message ID | B04注文/取引記録管理者、媒体管理者、受領記録管理者 | HQ台帳からB04注文/提供の正規locatorを得て、同一IDの注文履歴を照合。提供イベントがあれば媒体auditとrecipient側原本を結合。未提供/購入済み等の状態は推定しない。 |
+| B06 owner/claim/接続 | B06固有の現owner/権限割当、claim ID・holder・対象/排他/期間/状態/STOP、正規媒体接続/access audit | HQ owner/claim台帳管理者、B06媒体account管理者（実名未特定） | HQ masterのB06専用行・履歴で正規locatorを確定後、認可された私的経路から割当/claim履歴と接続auditをread-only取得。B04記録で代替しない。 |
+| B06注文/提供 | B06商品/注文/問い合わせIDのイベント履歴、資格・支払/取消/返金、正規宛先、提供版/hash、配信audit、recipient receipt/message ID | B06注文/問い合わせ記録管理者、媒体管理者、受領記録管理者 | B06専用台帳から正規locatorを得て同一注文のイベント履歴を取得し、提供イベントがある場合だけ同じB06の配信auditとrecipient原票を照合。未取得の状態は推定しない。 |
+
+### 項目5 — job peekと残る履歴/receipt
+
+build-out `beb6eb2…` jobs dossierは00:40 JST時点で15事業jobを `in_progress`、配信unknownと記録。これを更新するため、00:47 JSTに既存7 IDへ個別read-only peekを実施した。6 IDは応答し、5件enabled/1件disabled、返された最新runはいずれもcompleted、配信statusは全件unknown。15事業jobの00:40記録のrunは00:44にcompletedとなり、今回のpeekではrun/result IDが一致した。これで全履歴・配信・実際の受領を確定したわけではない。残る1 ID（35事業job）は今回のpeekが「not found or not accessible in the current context」を返し、現在状態を取得できなかった。前回観測を今回の状態として引き継がない。task一覧の列挙や状態変更は行っていない。
+
+未取得の原票は、応答可能な各IDの完全なrun/result履歴、設定詳細（timezone/周期/次回/有効状態）と変更audit、delivery panelの宛先/結果/時刻/receipt/message ID、recipient側受領記録、宛先側監査でrun ID・operation/idempotency key・適用/重複/拒否を結ぶ記録。持ち主はHQ automation管理者（設定・run・delivery/audit）、各recipient/destination記録管理者（受領・適用監査）。取得先は既存IDの管理画面/API詳細と全run履歴、受領側receipt、宛先activity/audit。35事業jobについては現在の正規アクセス主体が管理者に確認し、同一IDの詳細・履歴を読取権限付き経路から返す必要がある。新job作成、変更、手動実行、再送はしない。
+
+### 項目6 — CMD1020全ACK原票
+
+Drive CORE master本文とHQ/COREの既知返却を再照合したが、発行元から全対象部門へ至る正規ACK原票一覧や、実際に使われた全保管先の横断検索完了証跡は得られない。必要原票はCMD1020発行元記録（対象/版/宛先/時刻）、各対象部門ACK原本（ID/hash/発行・受領時刻/状態）、全保管先の一覧と検索範囲・完了記録。
+
+持ち主はCMD1020正規発行元、各部門ACK保管管理者、HQ/CORE記録管理者（実名/全locator未特定）。取得経路は発行元が正規版・対象・送付先を確定し、各保管管理者が権限付きで実使用の全格納先をread-only横断検索、ACK原本とhash/日時/状態/検索範囲を提出してHQ/CORE記録へ照合すること。CORE master内の既知ACK断片や一部hash一致を全件完了の証拠に拡張しない。
+
+### clarify返却02項目4の作成者訂正
+
+clarify `d07cf330…` / `codex/returns/02-history-jobs-cmd1020.md` blob `5fdb5184…` は今回も不変。Git path historyは `4521586…` からd07までで、以降の文書訂正commitはない。項目4本文のbranch/tip確認済みと末尾の古い未取得行の矛盾は未訂正。本文が記す過去のtip確認は履歴事実として扱い、今回private repo tipを再確認したとはしない。行為の持ち主は返却作成者で、末尾行を本文と整合させる修正版commitを作成し、その訂正後原典を確認する。Git外の訂正/連絡は取得できていない。自部門から送信していない。
+
+### 判定と境界
+
+検証済み: 新HQ先端 `2f27fed…` の巡回137が1–15を対象に含まないこと、build-out `beb6eb2…` の巡回139集約が自部門を巡回138までの部門報告として収録し99fa52c/HQ2f27を含まないこと、最新Drive metadataと本文取得、既存7 IDへのread-only peek結果、clarify返却02の訂正履歴。
+
+未検証/未取得: `99fa52c…` のHQ独立評価、35事業jobの現在状態/履歴、全7 jobの完全履歴・設定audit・delivery receipt/recipient receipt/重複監査、B04/B06のowner/claim・正規locator・注文/宛先/提供原票、CMD1020発行元と全ACK原票/保管先完全性、clarifyのGit外訂正。原典master本文の取得やjob peekを受入/提供/移行完了へ読み替えない。
+
+STOP/HOLD50を維持。対外送信なし。定期job変更・新設・手動実行・再送なし。mainへpushしていない。判定変更なし。顧客/個人情報、認証情報、claim値を公開repoへ書かず、未取得を推測で補わない。
+
+**やりのこしたことは？** clarify返却02項目4の作成者訂正、B04/B06のowner・claim・注文/提供原票、35事業jobのアクセス可能な現行履歴、全7 jobのreceipt・完全履歴・audit、項目6の発行元/全ACK原本と検索完全性、99fa52cのHQ検証が残る。
