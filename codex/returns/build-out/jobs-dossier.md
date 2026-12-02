@@ -608,3 +608,19 @@ JSTの当日表示runは少なくともB51 hourlyと15事業hourlyの各1件を�
 | `6b05900f418481918dd2d08bec65ef5a` | active / 07:45 | `0390d2a4-33f8-8321-a582-9e9224acf96f` (12/03 06:45; 06:44:57; 06:46:56) | completed、result ID一致、failure=false |
 
 Schedule labels above are JST. The 51–100 in-progress run was scheduled 07:09:49 but displayed started 07:08:53; its latest-result still points to the previous run. Do not treat the previous result as the current run's outcome. The 06:59 JST snapshot's completed run `949642b3…` had scheduled 06:09:49 but start/completion earlier than that scheduled time; this later peek shows a new run still in progress and does not resolve the timestamp anomaly. Needed closure source: existing automation management run-history screen for the exact ID, showing run row, scheduled/start/end/result timestamps and any correction/audit. For receipt and duplicate status still need delivery panel and recipient-side activity joined by run ID and stable operation/idempotency key. No job settings changed.
+
+### 2026-12-03 07:19 JST 再peek（巡回176時点、read-only）
+
+UTC `2026-12-02T22:19:52Z`に既存7 IDを各1回peek。6 ID active/enabled、11月集中ID `6b0637c0d84c81918b39426079e2bdbe` finished/disabled。全7のdeliveryは`unknown`。latest-run表示:
+
+| ID | State / next JST | run / scheduled, started, completed (JST) | result |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | active / 09:00 | `c3b5b8f2-3ffc-8331-b861-48f003a4fccc`; 12/02 21:00, 20:58:46.714322, 21:01:52.870049 | completed; result ID一致; failure=false |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | active / 08:09:49 | `36e77e9d-5f54-8331-b5c3-413c28355989`; 12/03 07:09:49, 07:08:53.267259, 07:12:32.122379 | completed; result ID一致; failure=false。scheduledよりstartedが早い表示の不整合あり |
+| `6b0637c0d84c81918b39426079e2bdbe` | finished/disabled / none | `5159a553-8018-8332-a65a-06faa58a1a75`; 11/30 23:00, 23:01:48.171702, 23:07:57.064694 | completed; result ID一致; failure=false |
+| `6b0613a89ce081918c5eafe9357893c6` | active / 09:30 | `b45aece3-3484-8326-811a-2f88f4592fda`; 12/02 21:30, 21:33:15.289739, 21:37:07.667488 | completed; result ID一致; failure=false |
+| `Automation_ef584e3760788191bc70294b263500b4` | active / 08:00 | `22178f02-ec7c-832b-badd-2929b36229ec`; 12/02 08:00, 08:03:43.927149, 08:07:45.190521 | completed; result ID一致; failure=false |
+| `6b05ba93e590819189c44d2e0b766710` | active / 09:00 | `38266c06-2bec-832b-8776-73ec72620f1c`; 12/02 21:00, 20:58:06.084966, 21:00:16.923778 | completed; result ID一致; failure=false |
+| `6b05900f418481918dd2d08bec65ef5a` | active / 07:45 | `0390d2a4-33f8-8321-a582-9e9224acf96f`; 12/03 06:45, 06:44:57.029699, 06:46:56.446808 | completed; result ID一致; failure=false |
+
+51–100のrun `36e77e9d…`は07:11 peek時点でin_progress・結果未着、07:19 peek時点でcompleted・result ID一致へ更新。予定07:09:49に対し開始07:08:53の表示順不整合は残る。全run historyの管理画面で確認が必要。delivery receipt/recipient受領・適用、schedule/settings変更audit、stable operation/idempotency keyでの独立重複照合は未取得。latest-only表示は当日全発火を網羅しない。job変更・新設・再有効化・手動実行・再送はしていない。

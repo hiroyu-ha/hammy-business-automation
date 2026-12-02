@@ -1387,3 +1387,17 @@ P176節を実読し、業務原票・owner/claim・tracker日付の新証跡が�
 | CORE | `f24420e25c077ca96308e509150b657ea0ba687d` | `codex/returns/core.md` / `e3b6ff819717b53f2314933f4276bcf22b01ea0b` | P176節を実読。HQ172はP174、build-out174はP175まで。P176後着・未検証。Windows原票11群未取得、CMD1020 BLOCKED。 |
 
 現時点の最新先端: HQ `26082fe9629c415c0bde3968360f328439780d34`、B1 `1b65ea7fb2924fa9ce11efb9c78e26682f5866a8`、B16 `8f3ad87741f3bbfd0ea96042a11e51adb2f015da`、B51 `c6aee4306367e0bb0f781f5e27aa21dfd4f2cb56`、商業`bb0b442432c8170a5c49d92f6661e0cadd4776f0`、CORE `f24420e25c077ca96308e509150b657ea0ba687d`。この表は最後の実測ref時点の記録。判定変更/PASS格上げなし。
+
+## 巡回176集約 — 実測先端とHQ検証cutoff
+
+開始時の全ブランチ`ls-remote`/fetchで、HQ `26082fe9629c415c0bde3968360f328439780d34`（巡回172）、build-out `95489fe5c65c0e982998d3903867b73f669e7b36`（巡回175）を確認。HQ巡回173検証は未着。HQ172 `codex/returns/hq.md` blob `1a8c7e1a2fd0fd099fb10d607a4fc08fb6cafd06`の検証対象はB1 P173、B16 P174、B51 P173、商業P174、CORE P174のpath/blob参照まで。業務原票を検証していない。
+
+| 部門 | 実測最新先端 / path / blob | cutoff |
+|---|---|---|
+| B1 | `1b65ea7fb2924fa9ce11efb9c78e26682f5866a8` / `businesses-1-15.md` / `ce98c845177708fc25536826e9ada6d8052fa033` | P174/P175後着・HQ未検証。 |
+| B16 | `90a00e9f22789be26aa2419b34dfc2ed5dbe859e` / `businesses-16-50.md` / `c7c4df65012916bc7a97d8f647d4c3948213be4e` | P175/P176/P177はHQ172後着。P177未検証。 |
+| B51 | `1c5b8b52275baa170854c477ea5d7b9d4eb07ced` / `businesses-51-100.md` / `ee6d68325e98306af5d33cd1a9075a9c365601fc` | P174/P175後着・HQ未検証、HOLD50維持。 |
+| 商業 | `ead5a4821c298bba3b9b1e5230438eb6b0a7c242`; main `c095d78d591d3b8c667bcc18c55aa0ca463f2c33`; handoff `4be999e30d8852028011a72cfd9719c91e51c568`; division `f76cbfdd2bd6e167c8cb7d7634324b660b6a1c2f` | P175/P176/P177はHQ172後着。正規tracker・実担当・最新照合日未取得。 |
+| CORE | `441df6fdbb5d1736fbae1aca0c96aa7da4ccaac1` / `core.md` / `4bfad754fc02150a2052be3a3c961d74139153ab` | P175/P176/P177はHQ172後着。Windows原票11群未取得、CMD1020 BLOCKED。 |
+
+後着資料の差分本文を実読。新規業務原票は確認していない。7 jobの07:19 JST read-only peekはjobs dossierにrun ID単位で記録。6 enabled、集中job disabled、51–100 job run `36e77e9d-5f54-8331-b5c3-413c28355989` completed/result一致だが、scheduledよりstartedが早い表示の時刻不整合あり。receipt/監査/重複/7日安定未取得。判定変更/PASS格上げなし、STOP/HOLD50維持、対外送信なし。

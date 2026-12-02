@@ -705,3 +705,11 @@ B1巡回159返却（`businesses-1-15-return@036477b2afc2dea92a127ba561d85179ba3e
 - 配信・重複: delivery statusは7件ともunknown。全run履歴、宛先receipt/受領・適用、run IDとstable operation/idempotency keyの照合は未取得。重複未確認。
 - 復旧: latest-only peekから復旧eventは確認できない。履歴全体未取得のため有無は未確定。
 - 7日安定: 認定しない。日々の全発火と結果、receipt、重複独立照合が揃っていない。
+
+### 2026-12-03 07:19 JST — 巡回176集約時の7 job再確認（read-only）
+
+- 実測時刻: 2026-12-02 22:19:52 UTC（12/03 07:19:52 JST）。既存7 exact IDを各1回peek。6 active/enabled、11月集中job `6b0637c0d84c81918b39426079e2bdbe`のみfinished/disabled。
+- 発火と結果: 15事業job `6b05900f418481918dd2d08bec65ef5a` run `0390d2a4-33f8-8321-a582-9e9224acf96f`は06:45予定、06:46:56 completed表示・result ID一致。51–100 job `6b05b6cd1e708191a9afb52a252cdfbe`はrun `36e77e9d-5f54-8331-b5c3-413c28355989`が07:09:49 scheduled、07:08:53.267259 started、07:12:32.122379 completed表示・result ID一致。07:11 peekのin_progress・result未着から07:19 peekでcompletedへ変化した。同runの開始表示が予定より早い時刻順不整合は解消していない。
+- 残る5件のlatest runはcompleted表示。ID/時刻はjobs-dossier 07:19表。全7でdelivery unknown。管理面のrun history、settings audit、delivery receipt、recipient側の受領/適用/拒否とstable key重複照合は未取得。
+- 重複・復旧: latest-onlyの異なるrun IDはdownstream重複なしの証拠ではない。重複と復旧履歴はいずれも未確認。
+- 安定判定: 7日連続の全発火・結果回収・receipt・重複独立照合が不足するため、安定とは認定しない。job変更/新設/再有効化/手動実行/再送なし。

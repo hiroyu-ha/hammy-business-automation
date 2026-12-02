@@ -1555,3 +1555,29 @@ HQ172は各部門の記載とbuild-out巡回173のref/path/blobを照合した�
 次の再fetchでB1はP175 `1b65ea7fb2924fa9ce11efb9c78e26682f5866a8`（`codex/returns/businesses-1-15.md` blob `ce98c845177708fc25536826e9ada6d8052fa033`）、COREはP176 `f24420e25c077ca96308e509150b657ea0ba687d`（`codex/returns/core.md` blob `e3b6ff819717b53f2314933f4276bcf22b01ea0b`）へ進んでいた。両差分を実読した。B1 P175はHQ172がB1 P173までを照合し、P174/P175が後着であること、B04/B06の現owner/claim・取引原票、job/receipt、CMD1020全ACK、clarify訂正が未取得であることを記録。CORE P176はCORE P175とbuild-out174のcutoffを引き継ぎ、Windows原票11群は`not retrieved`、CMD1020は`BLOCKED`、実機/権限/受領の新原票なしと記録する。どちらもHQ172後着で未検証。業務原票に基づく判定根拠の追加なし。
 
 最新確認点はB1 P175、B16 P176、B51 P174、商業P176、CORE P176、HQ P172である。B16/商業P176とCORE P176、B1 P174/P175はHQ172の照合対象外。STOP/HOLD50維持、判定変更/PASS格上げなし。
+
+## 巡回176集約 — HQ検証と最新部門返却のcutoff照合（2026-12-03 JST）
+
+開始時に全branchを`git ls-remote origin`で測定し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`で更新後refを確認した。HQ先端は`26082fe9629c415c0bde3968360f328439780d34`（HQ巡回172、`codex/returns/hq.md` blob `1a8c7e1a2fd0fd099fb10d607a4fc08fb6cafd06`）のまま。依頼にあるHQ巡回173独立検証は未着。前回build-outは巡回175 `95489fe5c65c0e982998d3903867b73f669e7b36`。
+
+### 部門先端・読了結果
+
+| 部門 | 実測最新先端 / path / blob | HQ172の検証範囲・後着の扱い |
+|---|---|---|
+| 事業1–15 | P175 `1b65ea7fb2924fa9ce11efb9c78e26682f5866a8` / `codex/returns/businesses-1-15.md` / `ce98c845177708fc25536826e9ada6d8052fa033` | HQ172が照合したのはP173 `05db324…` / blob `629d23e…`まで。P174/P175は後着・未検証。B04/B06の現owner/claim・取引原票、job receipt、CMD1020全ACK、clarify項目4訂正は未取得。 |
+| 事業16–50 | P177 `90a00e9f22789be26aa2419b34dfc2ed5dbe859e` / `codex/returns/businesses-16-50.md` / `c7c4df65012916bc7a97d8f647d4c3948213be4e` | HQ172の照合はP174 `bed00cf…`まで。P175はbuild-out174で後着ref記録、P176はbuild-out175で後着記録、P177はさらに後着。いずれもHQ172検証後着で、P177に新しい業務原票なし。B20/B35/B44/B41/B45の現行原票・owner/claim等は未取得。 |
+| 事業51–100 | P175 `1c5b8b52275baa170854c477ea5d7b9d4eb07ced` / `codex/returns/businesses-51-100.md` / `ee6d68325e98306af5d33cd1a9075a9c365601fc` | HQ172が照合したのはP173 `76e57d8…` / blob `0afc4eee…`まで。P174はbuild-out174登録の後着ref、P175は今回の後着でHQ未検証。B63/B86/B96/B97/B73/item08の最新一次原票・current owner/claim未取得、HOLD50維持。 |
+| 商業実行 | P177 `ead5a4821c298bba3b9b1e5230438eb6b0a7c242`; main `codex/returns/commercial-execution.md` / `c095d78d591d3b8c667bcc18c55aa0ca463f2c33`; handoff `codex/returns/commercial-owner-handoff.md` / `4be999e30d8852028011a72cfd9719c91e51c568`; division `divisions/commercial-execution.md` / `f76cbfdd2bd6e167c8cb7d7634324b660b6a1c2f` | HQ172照合はP174（3文書）まで。P175はbuild-out174記録、P176はbuild-out175記録、P177はその後着・HQ未検証。正規tracker・custodian/実担当・公式最新照合日は未取得。 |
+| CORE | P177 `441df6fdbb5d1736fbae1aca0c96aa7da4ccaac1` / `codex/returns/core.md` / `4bfad754fc02150a2052be3a3c961d74139153ab` | HQ172照合はP174 `1fe69e6…` / blob `923f1e55…`まで。P175はbuild-out174登録、P176はbuild-out175登録、P177は今回後着・HQ未検証。Windows原票11群未取得、CMD1020 `BLOCKED`。 |
+
+B16 P177・B51 P175・商業P177・CORE P177の追加節を実読し、それぞれ前回先端との差分を確認した。B1 P175も実tree本文を確認しP174/P175の記録を照合した。新規の業務一次原票・current owner/claim・receipt/実機証跡は追加されていない。HQ検証は文書・Gitのref/path/blob照合に限られ、業務原票確認とは扱わない。返却文書の自己申告も独立証明へ読み替えない。
+
+### ジョブ・安定台帳の実測
+
+2026-12-03 07:19 JST（UTC 2026-12-02 22:19:52）に既存7 IDを各1回read-only peekした。6件active、集中job `6b0637c0d84c81918b39426079e2bdbe`はfinished/disabled。6件のlatest runはcompleted表示でresult ID一致。51–100 job `6b05b6cd1e708191a9afb52a252cdfbe`のrun `36e77e9d-5f54-8331-b5c3-413c28355989`は07:12:32 JSTにcompletedへ更新されresult ID一致、failure=falseとなった。ただしscheduled 07:09:49よりstarted 07:08:53が前に表示される時刻順序の不整合は残る。15事業job `6b05900f418481918dd2d08bec65ef5a`のlatest run `0390d2a4-33f8-8321-a582-9e9224acf96f`は06:45予定・06:46:56完了表示。全7のdelivery unknown。latest-only画面で当日全発火は網羅できず、receipt/設定監査・宛先側重複照合は未取得。詳細はjobs dossierとstability ledgerの07:19記録を参照。jobの作成・変更・再有効化・手動実行・再送なし。7日安定は認定しない。
+
+### 未取得・判定
+
+未取得は現claimと個別業務原票、B04/B06・B20/B35/B44/B41/B45/B63/B86/B96/B97/B73の正規source、Windows原票11群、ジョブのdelivery receipt/全履歴/設定監査、商業trackerの最新照合日、重複の独立照合、7日安定、clarify返却02項目4の作成者訂正。いずれも推測で閉じない。チェックリスト本体同期のまま判定変更・PASS格上げなし。STOP/HOLD50維持、対外送信なし。
+
+**やりのこしたことは？** HQ巡回173検証は未着。上記の部門後着返却はHQ172 cutoff後で独立検証待ち。各部門の現claim・原票、Windows原票11群、ジョブreceipt/監査履歴、商業tracker日付、重複照合、7日安定、clarify訂正を閉じる必要がある。

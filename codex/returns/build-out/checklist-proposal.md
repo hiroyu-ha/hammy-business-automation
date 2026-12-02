@@ -534,3 +534,9 @@ HQ `b570c3662cd8e32553a37a0a8dd8bb01c177ced2` / `codex/returns/hq.md` blob `b751
 最新refでB16 P176 `8f3ad87741f3bbfd0ea96042a11e51adb2f015da` / blob `34c54a012f2251a1d5920856a652be037f3f2a39`、商業P176 `bb0b442432c8170a5c49d92f6661e0cadd4776f0` / blobs `54046d1e9d23ad9fc3a731427e2cf313726938df`, `a08294c0ab18c6b708781d1430a1a18004b9be44`, `283f0e484d74391f789b53f367a9fca4922788cc`を実読。各部門はP175までの文書参照照合とbuild-out174登録を報告し、P176は両cutoff後着としている。原典照合による新しい判定根拠なし。チェックリスト本体同期を維持し、判定変更/PASS格上げなし。
 
 再fetch後着のB1 P175 `1b65ea7fb2924fa9ce11efb9c78e26682f5866a8` / blob `ce98c845177708fc25536826e9ada6d8052fa033`とCORE P176 `f24420e25c077ca96308e509150b657ea0ba687d` / blob `e3b6ff819717b53f2314933f4276bcf22b01ea0b`も実読。いずれもHQ172 cutoff後着で、業務原票の新規確認なし。B1 owner/claim等、CORE Windows原票11群/CMD1020は未取得/blockedを維持。提案は現行本体と同期し、判定変更・PASS格上げなし。
+
+## 巡回176 — 後着返却の確認と本体同期維持
+
+HQ latestは巡回172 `26082fe9629c415c0bde3968360f328439780d34`。巡回173検証未着。実測した最新返却を実読: B1 P175 `1b65ea7fb2924fa9ce11efb9c78e26682f5866a8` / blob `ce98c845177708fc25536826e9ada6d8052fa033`; B16 P177 `90a00e9f22789be26aa2419b34dfc2ed5dbe859e` / `c7c4df65012916bc7a97d8f647d4c3948213be4e`; B51 P175 `1c5b8b52275baa170854c477ea5d7b9d4eb07ced` / `ee6d68325e98306af5d33cd1a9075a9c365601fc`; commercial P177 `ead5a4821c298bba3b9b1e5230438eb6b0a7c242` / three blobs `c095d78d591d3b8c667bcc18c55aa0ca463f2c33`, `4be999e30d8852028011a72cfd9719c91e51c568`, `f76cbfdd2bd6e167c8cb7d7634324b660b6a1c2f`; CORE P177 `441df6fdbb5d1736fbae1aca0c96aa7da4ccaac1` / `4bfad754fc02150a2052be3a3c961d74139153ab`.
+
+HQ172の検証対象を超える後着文書/Git参照で、新しい業務原典による判定根拠は得られていない。提案判定は本体同期のまま維持。判定変更/PASS格上げなし。STOP/HOLD50維持。
