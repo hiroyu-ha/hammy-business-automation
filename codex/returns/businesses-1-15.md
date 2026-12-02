@@ -1936,3 +1936,9 @@ STOP/HOLD50維持。判定変更・PASS格上げなし。定期job変更・新�
 STOP/HOLD50維持。判定変更・PASS格上げなし。定期job変更・新設・再有効化・手動実行・再送なし。対外送信・応募・投稿・納品なし。mainへ直接pushしない。顧客非公開情報、個人情報、案件値、認証情報、job prompt/result本文を記載していない。
 
 **やりのこしたことは？** clarify返却02の訂正commit、B04/B06の現owner/claimと注文から提供・受領の原票、項目5の全履歴・設定監査・配信receipt・宛先側照合、項目6の全ACKと全保存先検索完了証跡が未取得。構築巡回159の実画面上の完了状態は完了扱いしていない。本巡回160返却はHQ検証・構築集約より後着である。
+
+### push後に到着したbuild-out先端の追補
+
+push後の再照合でbuild-outが`3152ccd`から`ee87faea56677c39cf65ad8871b8ee64e390305d`へ進んだため、fetchして最新文書を実読した。commit subjectは`Aggregate patrol 159 latest returns`。`codex/returns/build-out/FINAL-v2.md` blob `3fcdf8e3164a1ab50ebd0c7bbcfe38884e455101`、`codex/sessions/registry.md` blob `12c5bd34e8badb17c79c4a4f37b268cc6028db67`、`codex/returns/build-out/jobs-dossier.md` blob `2841736b57f7d7028ce23f38fa12c53c13b6fa00`を確認した。FINAL-v2の巡回159追補は、B1 `036477b`を含む部門cutoffを記録し、job ID `6b05b6cd1e708191a9afb52a252cdfbe`のrun `107f9588-60c0-8322-abbb-b13e144e3045`を04:12 JST時点でcompleted・delivery unknownと記す。ここでのB1参照は当返却の前回tip `036477b`までで、本巡回160先端`e113c8c`は未収載。
+
+この後着Git集約commitは実在するため登録して読むが、HQ巡回160報告`784f249`と依頼者申告の「巡回159実画面runは実行中・未完了」は更新確認できていない。したがって`ee87fae`を巡回159の実画面run完了証明とは扱わず、セッション完了判定は未確定のままとする。判定変更・PASS格上げなし、STOP/HOLD50維持、job操作・対外送信なし。本追補もHQ未検証。
