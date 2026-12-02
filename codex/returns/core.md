@@ -133,6 +133,12 @@ If one command lacks a verified input or returns an access/path error, stop that
 | 9 | Complete `manifest-template.csv` (or equivalent manifest) for every source and generated export: UTC retrieval time, run/cycle, SHA256, byte size, collector, status, and exceptions. Verify every referenced file exists and hash was computed from the preserved copy. Mark missing items **Not retrieved**. | 15–30 min |
 | 10 | Review output for customer/personal/case values, credentials, and queue contents; retain raw originals and outputs in the approved private location. Return only status, non-sensitive references, hashes as permitted, timestamps, and discrepancies through the authorized regular channel. Never copy raw records into the public repo. | 10–20 min |
 
-Estimated active time for all available records: about 1.5–3.5 hours, excluding natural-cycle duration, access/approval waits, and troubleshooting. This is a planning estimate, not a completion estimate. Scripts have not been run in this task. STOP/HOLD and CMD1020 BLOCKED remain unchanged; no device or job was touched and no external message was sent.
+Estimated active time for all listed steps: about 1.7–4.3 hours including optional step 2a, excluding natural-cycle duration, access/approval waits, and troubleshooting. This is a planning estimate, not a completion estimate. Scripts have not been run in this task. STOP/HOLD and CMD1020 BLOCKED remain unchanged; no device or job was touched and no external message was sent.
 
-やりのこしたこと: Windowsオペレーターが原票11項目を取得または個別にNot retrievedと返すこと、現在のclaim/ownerとjob状態を正規ソースでread-only照合すること、今回できたのは固定ツリーのアーカイブ資産とキット設計の対応確認までで原票対スナップショットの実データhash照合は未実施であること、キットスクリプト自体は未実行。
+## Consolidated handoff update — 2026-12-02
+
+- Latest source refs fetched and used: `feat/initial-handover-index` at `514cb2937abfe97c96c8954e0a4540049bb1ca8c`; `codex/build-out` at `7097875e4d414eb14060a33e357b233c653971cc`. The Windows kit subtree has no changes between the earlier inspected kit commit `db58aca1504ab9ca9e7384a3999d22c3c266b868` and the latest tip.
+- The self-contained operator bundle contains a verbatim copy of the requirements, all eight kit scripts plus README and manifest template, safe execution order with command templates and time estimates, a blank 11-group return CSV, and the HQ receipt/hash/run-linkage acceptance checklist: [core-windows-operator-bundle/README.md](core-windows-operator-bundle/README.md). The requirement file and all ten kit files were checked against their pinned Git blob IDs (11/11 match).
+- All Windows evidence remains **Not retrieved**. The bundle supplies no real device paths, claim/owner identities, run IDs, retrieval times, or original-file hashes. Collection scripts were not run; STOP, HOLD50, and CMD1020 BLOCKED remain in force.
+
+やりのこしたこと: Windows担当者から11群の原票または個別Not retrieved記録を受け取ること、本部が到着物を本バンドルのチェックリストに沿って受入照合すること、現行claim/ownerとjob状態を正規ソースでread-only確認すること。
