@@ -279,3 +279,11 @@ The commercial master was fetched again in full (99,845 characters / 418 lines; 
 - HQ巡回141は商業 `33f3b5b…` の1行の初回commit参照を限定検証した。商業巡回141返却 `3ed9ffa…` はHQ対象外で未検証。build-out `4ad2468…` とregistryも `33f3b5b…` までで、`3ed9ffa…` 未反映。
 - 商業master v35全文と候補Dashboard全7タブを再確認。マスターに照合日/正規tracker記載なし。候補の全grid検索は「照合日」0行・「照合」16行、設定tab担当関連9語は各0行。正規tracker・実担当・最新照合日は未取得。役割・原票・経路・本部確認条件をhandoffへ最新化。
 - 照会文は送信しない。STOP/HOLD50維持。対外送信・job変更なし。
+
+## 2026-12-03 巡回143 — 集約・現行返却・HQ検証状態
+
+- fetch時の先端はHQ `a550b1a78aa1af06d2394af1e4ccb9b311e6a4c9`、自部門 `5f1ed302df0ea6bf0d3b9bcce93b2f3f75a3d171`、build-out `f1e63fa7964ce5476dcfe70a22670dbf10022646`。HQ巡回142の新返却は現時点で未取得。
+- build-out FINAL-v2はblob `7460e3b8496ac1ede83e0ddec952afad81bbcd0d`、588行。旧554行と今回の追加34行を累積実読。巡回142の集約では商業返却 `3ed9ffa…` を記録し、HQ未検証・正規tracker/実担当/最新照合日未取得と明記。
+- 前巡回の4ad時点で3ed9ffa未反映だった記録はその時点の事実。今回f1e集約で3ed9ffaは取り込まれた。一方、今回fetchで得た最新の商業返却 `5f1ed30` はf1eのregistry/FINAL-v2に記録されず、build-out未反映。
+- HQ巡回141の商業対象は33f3b5bの一行参照修正だけで、3ed9ffa・5f1ed30は対象外。HQ巡回142完了所見が到着するまで現返却は未検証として扱う。
+- Drive商業master v35、候補Dashboardを再確認。照合日原票、正規tracker、実担当は未取得。Dashboardは候補として到達可能だが正規性不明。依頼役割・必要原票・本部受領確認をhandoffへ更新。照会文は未送信。STOP/HOLD50維持、対外送信・job変更なし。

@@ -567,3 +567,43 @@ Drive商業マスターv35を全文再取得（99,845文字・418行、metadata�
 照会文は下書きのまま送信しない。最新照合日・正規tracker・実担当・owner/claim台帳・過去検索ログは未取得。STOP/HOLD50を維持し、対外送信・job変更なし。案件値、個人情報、認証情報は記録していない。
 
 **やりのこしたことは？** HQ未検証の自部門巡回141返却 `3ed9ffa…` をHQが独立検証し、build-outが正しい商業返却先端を集約すること、権限者から正規tracker・実担当・最新照合日を得ること、owner/claim台帳と過去検索ログの持ち主・原票を特定することが残る。照会文は未送信。
+
+## 巡回143 — build-out巡回142反映・最新先端との自己照合（2026-12-03 JST）
+
+### Fetch・実読範囲
+
+開始時にHQ・商業・build-outの各remote-tracking refを明示fetch。取得先端はHQ `a550b1a78aa1af06d2394af1e4ccb9b311e6a4c9`、自部門 `5f1ed302df0ea6bf0d3b9bcce93b2f3f75a3d171`、build-out `f1e63fa7964ce5476dcfe70a22670dbf10022646`。
+
+| 原典 | 実読範囲 |
+|---|---|
+| HQ `codex/returns/hq.md` blob `d8cb4cf1dea60fb67c9dd151936c9bf3952183c1`、835行 | 前巡回で本文835行まで累積実読済み。今回fetch先端は同じa550で、HQの新規追記はGit上で確認されない。巡回142検証は未pushのまま。 |
+| build-out `codex/returns/build-out/FINAL-v2.md` blob `7460e3b8496ac1ede83e0ddec952afad81bbcd0d`、588行 | 前巡回の4ad FINAL-v2 554行/blob `d27f9d81265e30abaf8c7f442062327cf0de10bc` は累積実読済み。今回の巡回142追記34行を実読し、本文588行を累積確認した。blob確認だけではない。 |
+| build-out `codex/sessions/registry.md` blob `10ec881059673372c641a9761939a4ccb7c18a7a` | 巡回142表の商業行と先端/blob記録を実読した。 |
+
+### build-outでの商業所見とHQ検証の状態
+
+巡回142のFINAL-v2集約は商業 `3ed9ffa1c217e19117094741fbcb53e17e322e95` を記載し、「限定的なmasterと候補Dashboardの探索」「正規tracker・実owner・最新照合日は未取得」「HQ未検証」と整理している。これは前巡回に記録した4ad時点（商業33f3まで）からの更新であり、build-outの巡回142集約には前回の商業巡回141返却 `3ed9ffa` が取り込まれた。
+
+ただし今回fetchした自部門の現先端は、巡回142返却を含む `5f1ed302df0ea6bf0d3b9bcce93b2f3f75a3d171`。FINAL-v2/registryの商業行は依然 `3ed9ffa` とそのblob `3561bff4f8724deb07fed32e26c9dfe953b0836b` を示し、現行 `5f1ed30` の返却blob `dcc2edc06feec256090bd30e733d0fcb744d3767` を示さない。よってbuild-outは3ed9ffaまでは集約したが、現行5f1ed30は未反映と区別する。registryが3ed9ffaを観測した実時刻を示すref logはないため、fetch時刻は推測しない。
+
+HQはfetch先端がa550のまま。HQ巡回141の商業対象は33f3b5bの返却blob `1b7fce851d928996844c9ae5dd3bd7d6f42d3a22` で、初回commit参照1行の確認に限定されている。3ed9ffaや現行5f1ed30はHQ報告の対象に含まれない。build-outが記す3ed9ffaの「HQ未検証」と整合する。HQ巡回142は依頼文上実行中だが、現時点でGitHubの新先端/新返却は取得されておらず、完了証跡として扱わない。
+
+| build-out / FINAL-v2 | 本文の状態 |
+|---|---|
+| `4ad2468…` / `d27f9d81265e30abaf8c7f442062327cf0de10bc` | 前巡回に累積して554行実読済み。商業33f3を記録。 |
+| 現行 `f1e63fa…` / `7460e3b8496ac1ede83e0ddec952afad81bbcd0d` | 588行。旧554行に今回の34行を加えて累積実読。商業3ed9ffaを巡回142の部門返却として追加したが、現行5f1ed30は記録していない。 |
+
+### 正規tracker・実担当・最新照合日の再確認
+
+商業マスターv35をDriveから全文再取得（99,845文字・418行、modified `2026-12-02T11:59:44.081Z`）。全文検索は「照合日」0、「最新照合」0、「tracker」0、「事業進捗ダッシュボード」1。候補Dashboardのmetadata modified `2026-11-29T17:43:47.317Z`。7タブのbounded searchは「照合日」0行、「照合」計16行、全検索で切り捨てなし。「使い方・設定」A1:Z1000の担当/責任者関連9語も各0行。候補表へ検索できる経路はあるが、正規trackerとの同一性・実担当・日付原票は確定できない。Drive metadata応答から業務ownerは得られなかった。
+
+| 未取得項目 | 必要な原票と持ち主（役割） | 取得経路・本部確認 |
+|---|---|---|
+| 正規trackerと実担当者 | FINAL-v2指定のtracker custodian、または公式照合log閲覧権限者。人名・正式locator未取得。 | 正式名称/参照先、tab/fieldまたはlog識別子、責任と閲覧権限を提示。本部はFINAL-v2との対応、正規性、回答者権限を確認。候補Dashboardを正規と推定しない。 |
+| 最新照合日（JST） | 上記custodian/log閲覧権限者。原典・回答未取得。 | 正規欄または公式logを原典確認し、参照先と日付のみstatus-onlyで返す。本部は日付の意味、JST、権限を照合。metadata時刻・語検索からは補完しない。 |
+| 現行owner/claim | 商業owner/claim custodian。正規台帳locatorと実担当未取得。 | custodianが正規台帳を示し、必要なら公式媒体閲覧権限者/claim担当が原典から区分件数・確認日だけを集約。本部は出典権限、基準日、件数整合を確認。 |
+| 過去0/4検索実行ログ | 当時の実行環境またはconnector audit保管者。役割・保存先・run ID未特定。 | 呼出引数・range・query・時刻・結果を含む原ログが必要。現行公開repo/Driveから保存先への経路は未取得。 |
+
+照会文は作成済みの下書きのまま送信していない。正規tracker・実担当・最新照合日と上記原票は未取得。STOP/HOLD50維持、対外送信・job変更なし。
+
+**やりのこしたことは？** HQの巡回142独立検証が公開されるのを確認した後、現行返却5f1ed30を対象にした所見を反映すること、build-outへ5f1ed30の返却を集約すること、権限者から正規tracker・実担当・最新照合日とowner/claim原票を得ること、過去検索ログの保管者/locatorを特定することが残る。照会文は未送信。

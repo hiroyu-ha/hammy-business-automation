@@ -373,3 +373,13 @@ Driveマスターv35の全文は引き続き照合日・正規trackerを特定�
 | 過去0/4検索ログ | 過去実行環境/connector auditの保管者（未特定） | 呼出引数・範囲・検索語・時刻・結果を含む原ログ。現在の保存先/経路は未取得。 | 原ログの提示後に限り過去記録と照合。 |
 
 照会文は未送信。正規tracker、実担当、最新照合日と各未取得原票は推測で補わない。STOP/HOLD50維持。
+
+## 巡回143 — build-out巡回142集約と最新refの差分
+
+HQ `a550b1a…` は現時点のfetchでも先端のまま。build-out `f1e63fa7964ce5476dcfe70a22670dbf10022646` のFINAL-v2はblob `7460e3b8496ac1ede83e0ddec952afad81bbcd0d`、588行。既読554行に今回の新規34行を足して現行本文を累積実読した。巡回142集約では商業 `3ed9ffa…` を集約し、HQ未検証・正規tracker/実owner/最新照合日未取得とする。HQ巡回141の商業検証はさらに前の `33f3b5b…` に限定。
+
+今回取得した自部門先端は `5f1ed302df0ea6bf0d3b9bcce93b2f3f75a3d171`。build-out FINAL-v2/registryは商業 `3ed9ffa…` を指し、現行5f1ed30は記録していない。よって巡回141返却3ed9ffaはbuild-outに集約済みだが、最新巡回142返却5f1ed30はbuild-out未反映。HQ巡回142は会話上実行中で、GitHub上の新返却は未取得。新しいHQ所見が届くまで未検証を維持する。
+
+Driveマスター全文と候補Dashboard全7タブを再確認したが、正規tracker・実担当・最新照合日は未取得。Dashboardの候補検索経路はあるが、正規trackerとの同一性は未確認。依頼先はtracker custodian/公式照合log閲覧権限者、owner/claim custodian、過去検索環境またはconnector auditの保管者。要る回答は、正式locator・tab/field/log・担当権限、原典上の日付（JST）、正規owner/claim台帳に基づく案件値なしの区分件数、過去のrange/query/time/resultを含む実行ログ。提出後、本部がsource authority・日付の意味・回答者権限・件数整合を確認する。各人名・locator・過去log保管者は未取得。
+
+照会文は完成済み下書きのまま送信しない。STOP/HOLD50維持。
