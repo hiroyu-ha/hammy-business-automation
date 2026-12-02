@@ -139,3 +139,26 @@ public repository; case-level detail stays in the private source systems.
   as independently reproducible.
 - The latest collation date remains not retrieved. No external message was
   sent. STOP and HOLD50 remain active.
+
+## 2026-12-02 HQ partial-match correction
+
+- HQ's exact caveats were: the former 0/4 search lacked a bounded range, and
+  the integrated set did not point to the reference form's build-out path.
+  The handoff now records the source form's branch/path/blob/link and labels
+  its dashboard as a candidate, not a confirmed match to FINAL-v2's canonical
+  tracker.
+- HQ's independent `入力!A1:AE650` scope was rerun through Sheets search:
+  `照合日` returned 0 rows and `照合` returned 10, with no truncation. The
+  earlier 0/4 result remains unreproducible because its range/arguments/time
+  were not recorded.
+- Sheet metadata shows the Input grid as 1,065 x 56; rows 651–1065, columns
+  AF–BD, and the other six tabs were outside the query. This is scope not
+  checked, not evidence that those cells contain a collation date.
+- The candidate sheet read path works, so there is a route to that candidate;
+  its canonical identity/owner/date field remain unresolved. The date stays
+  not retrieved. A status-only owner ticket to confirm the canonical source,
+  tab/date field or official log, and latest date was added without sending.
+- Current Drive master metadata: modified 2026-12-02 11:59:44.081 UTC; 308
+  paragraphs through Docs index 99,373 reread. No explicit latest collation
+  date found. STOP/HOLD50 remain active; no case information or external
+  messages.
