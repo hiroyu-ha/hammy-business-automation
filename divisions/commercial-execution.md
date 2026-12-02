@@ -714,3 +714,11 @@ HQ巡回177 `462bf0060aea9015e9991294a0824ccb9f1e82d0`の`codex/returns/hq.md` b
 tracker/custodianには責任/ACL台帳原行、公式登録locator/tab/field/log IDと権限記録が必要で、持ち主は本部責任/ACL台帳管理者とtracker登録管理者。実担当には適用期間付き現行割当原行と履歴が必要で、責任表管理者または確認済みcustodianが提示する。公式最新照合日には確定trackerのfield/公式log原記録（locator・値・timezone・field定義）が必要で、閲覧権限者からread-onlyで取得する。3項目とも未取得。照会文は作成済み下書きのみで未送信。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし、job変更なし。
 
 **やりのこしたことは？** 3項目の原票を持ち主経由で取得し本部が照合すること。商業P182と開始時未着のbuild-out P181について、次回の検証cutoffを区別して確認すること。
+
+## 巡回184 — HQ178・構築181と未取得原票
+
+開始時に全branchを`ls-remote`測定・fetchし、HQ P178 `9a1f3c609e3b085eb85665c278cc26b940c357dd`、build-out P181 `da895f12bde0ff6de6e8c6f56951baa55d2a7790`、商業P183 `c883927b0cdc93fe2db759e533a03393e761e53f`を確認。HQ返却blobは`24c2dae38b1b28a412d859722499c7ca9627b852`、構築FINAL-v2 blobは`6ec077c0429713784622e2b83bc0ad1b4b3cbceb`。HQ P178は商業P182の文書/path/blobを照合した記録で、P183はその後着。構築P181はP183を後着tipとして登録したが、業務原票を確認したものではない。
+
+正規tracker/custodianは本部責任/ACL台帳管理者とtracker登録管理者が責任台帳原行・公式登録locator・権限原票で示す。実担当は責任表管理者または確認済みcustodianが範囲/適用期間付き割当行と変更履歴で示す。公式最新照合日は確定trackerのfield/log閲覧権限者が原記録locator・値・timezone・field定義を提示する。取得はread-onlyで行う。全3項目未取得で推測なし。照会文は下書きのみで未送信。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし。
+
+**やりのこしたことは？** 3項目の原票を取得し本部が照合すること。商業P183へのHQ独立検証結果は未確認。
