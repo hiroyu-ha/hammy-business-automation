@@ -1433,3 +1433,17 @@ push前再`git ls-remote`/fetchでHQが`26082fe9629c415c0bde3968360f328439780d34
 HQ172本文は構築174集約を未着と記録。今回のP175返却はHQ172・構築173のcutoff後着であり、未検証・未集約。正規tracker/custodian・実担当・公式最新照合日の原票は引き続き未取得。持ち主の役割と取得経路は本節前記のとおり。照会文未送信。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。
 
 **やりのこしたことは？** 構築174集約とHQ173以降の到着確認・照合、P175返却の後続検証、正規tracker/custodian・実担当・公式照合日の原票取得と本部照合。
+
+## 巡回176 — HQ172検証・構築174集約の反映（2026-12-03 JST）
+
+開始時`git ls-remote origin`で全ブランチ先端を実測し、全refをfetchしてremote-tracking refsと照合。開始時の実測値: `main` `a1644a1d8de6782ea75cea07f8a26602598bc80d`; `feat/initial-handover-index` `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`; `codex/build-out` `1e95c111b90e18a9890544171c3027857098b3f2`; `codex/businesses-1-15-return` `5459ac781689426801377622f833b13d51cb76b9`; `codex/businesses-16-50-return` `3d6612b39fd8bb6d185e543a74ffb14298e304da`; `codex/businesses-51-100-return` `c6aee4306367e0bb0f781f5e27aa21dfd4f2cb56`; `codex/clarify-unknowns` `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`; `codex/commercial-return` `67d2d5dc694a4d2e606cd6bf5eeb4c094ff74cd7`; `codex/core-return` `d8d69afac1f5e207b8d7b52c2743f905d01d320c`; `codex/hq-return` `26082fe9629c415c0bde3968360f328439780d34`.
+
+HQ最新ref `26082fe9629c415c0bde3968360f328439780d34`（`codex/returns/hq.md` blob `1a8c7e1a2fd0fd099fb10d607a4fc08fb6cafd06`）を確認。返却本文の最新節は巡回172独立検証であり、HQ173検証はref・本文とも未着。HQ172は商業P174 `cc82b8673f7ae25553d71cbb2f587bca28ce025e`のmain `3969ea8191f6050cc81e9f2a46aa762bad38320e`、handoff `0aaf3a18ca8be641daa10ea8937dbffd5195b82a`、division `405ffb4ccfadff8662d09afccd811f12efe49b4b`をbuild-out173との文書/path/blob参照範囲で照合した。業務原票、現owner、正規tracker、照合日、receiptを確認したものではない。
+
+構築174の実先端 `1e95c111b90e18a9890544171c3027857098b3f2`（subject `Aggregate patrol 174 latest returns`）を実読。対象blob: FINAL-v2 `957a6279dcd36ba82234e1a8510fd55d5d6d011e`、registry `e5e5866b2b87654ef2518b80f3b981a3ff20aa19`、checklist proposal `898782ccab810b29c7504023a29ceb9967b7a45a`、jobs dossier `7c26ac26cc54ba791668ca116dc9ff3479ecf976`、stability ledger `0ecacb853c88a4318358092014c8929274d9746c`の巡回174箇所を実読した。FINAL-v2/registryは商業P175 `67d2d5dc694a4d2e606cd6bf5eeb4c094ff74cd7`のmain `e45852066e2f82f9fa1eac0b331f850357ccb13d`、handoff `97b6bb3535ea8a285f8b689a7b4e00928000c778`、division `b458dcf9b9c23c6742c3cb4dcccfb9fea4ceee67`をHQ172 cutoff後着として記録。従ってP175は構築174の文書集約に登録済みだがHQ172未検証。今回作成するP176返却はHQ172・構築174両cutoff後着と区分する。
+
+未取得項目と取得経路: 正規tracker/custodianは本部の責任分担・ACL台帳管理者がcustodianを特定し、正式登録locator、tab/field/log ID、閲覧権限根拠を提示する。実担当者は責任表管理者/custodianから対象範囲・適用期間付き現行割当原票と根拠locatorを返す。公式最新照合日は正規trackerの日付field/log閲覧権限者がread-onlyで原記録locator、日付、timezone、field定義を提示する。3項目とも原票・実名・tracker名・照合日は未取得。照会文を送信しない。
+
+STOP/HOLD50維持、判定変更・PASS格上げなし。対外送信なし。定期job変更・新規作成・実行・再送なし。
+
+**やりのこしたことは？** HQ173検証の到着確認と実読、P176返却の後続検証・集約、正規tracker/custodian・実担当・公式最新照合日の原票取得と本部照合。
