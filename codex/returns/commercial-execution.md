@@ -239,3 +239,26 @@ HQはFINAL-v2について、8d59先端のblob `6ee9613d7fe7b450dec7c1f29c534f27c
 やりのこしたことは？ 正規tracker ownerまたはログ権限者から、正規参照先の根拠と原典上の最新照合日（JST）を受け取り、本部確認すること。依頼文は作成済みだが送信しない。
 
 この巡回132追記の最初のコミット（branch `codex/commercial-return`）: `b1d37a147834170e9679fba5b8bff03493a270b5`
+
+
+## 巡回133 — HQ所見の反映・FINAL-v2確認範囲と照会経路の更新（2026-12-02 JST）
+
+作業開始時に `git fetch origin` でHQ `codex/hq-return@10f6ea4a0b30d7cdfb193dedd007e22ffa477a51`、自部門 `codex/commercial-return@b4190d2d83b6b47ec3e7bade6678066d74177d03`、build-out `codex/build-out@5c325db841737761c061c1748953d5f5b61754e5` を取得した。HQ返却 `codex/returns/hq.md`（blob `8a135eee34e1da72d1f6dc3533d4107f63154c7d`、684行）を全文実読した。
+
+HQの巡回132商業所見は、フォームURL/refの8d59統一とFINAL-v2の区別を確認している。対象はHQが確認した商業返却 `e4f531a0a9289c0fe1bb6dbe1c323a7ec50b506b`。HQは8d59時点のFINAL-v2 pathのblob `6ee9613d7fe7b450dec7c1f29c534f27c560a1a5` を確認したが、本文は読んでいない。したがってHQ確認はGit上の参照先・blob識別までで、FINAL-v2の本文内容の検証ではない。
+
+今回取得したbuild-out先端は `5c325db841737761c061c1748953d5f5b61754e5`。同tipの `codex/returns/build-out/FINAL-v2.md` blobは `573f5aa3578cf32370263a0f7b05357004c8445d`。今回は本文全体を読んでおらず、内容照合もしていない。これはHQが確認した8d59時点のblobとは別の取得先端であり、どちらについても本文読了・内容検証済みとは記録しない。参照フォームは今回のbuild-out先端でもpath `codex/returns/build-out/commercial-reference-request.md`、blob `274cbb1d3a272bfb36a1714e341632c129e51793` をtree上で確認した。フォーム参照の整合は業務原票の取得を意味しない。
+
+### 正規tracker・owner・最新照合日の持ち主と取得経路
+
+| 項目 | 最新の確認可能な持ち主（役割） | 取得経路・現状 |
+|---|---|---|
+| 正規trackerの特定・owner | FINAL-v2が指す正規trackerのowner。本人が原典を確認できない場合は正規trackerまたは照合ログの閲覧権限者。実名、正式tracker、ownerの確定はいずれも未取得 | 過去に候補「事業進捗ダッシュボード」へSheets connectorで限定到達した記録はあるが、正規性の確認ではない。本ターンではDrive/Sheets原典への再接続・照会はしていない。担当者が正式名称と参照先を示し、正規表または公式ログを確認する経路を維持する |
+| 最新照合日（JST） | 正規tracker owner、または照合ログを閲覧できる権限者。具体的な担当者は未取得 | 当該正規原典の照合日欄または公式ログを確認し、原典根拠と日付（JST）を返す経路。既知の日付はなく、未取得を維持。Drive更新時刻、候補シートの限定検索、FINAL-v2のblob確認から推定しない |
+| 依頼文 | 上記owner、必要な場合は公式ログ閲覧権限者 | handoffの依頼文・status-only回答形式は既存の下書きのまま。送信していない。返答時に本部が正規性、回答者の権限、原典の欄/ログ、JST日付を確認する |
+
+今回、新しい原典・担当者回答・正規trackerの所在は取得していない。STOP/HOLD50を維持し、照会文の送信、対外送信、定期ジョブの変更・新設はしていない。案件情報は記録していない。
+
+やりのこしたことは？ 正規trackerと担当者を権限ある原典から特定し、公式照合欄またはログに基づく最新照合日（JST）を確認すること。今回取得したbuild-out先端のFINAL-v2本文も未読・未照合のまま。
+
+この巡回133追記の最初のコミット（branch `codex/commercial-return`）: 後続コミットで記録。

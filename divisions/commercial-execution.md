@@ -219,3 +219,10 @@ At a5f2d45, the commercial handoff uses the same `codex/build-out@8d59eabaf8eb9a
 Read the full HQ return at `codex/hq-return@fe7a5a16feb5568189c3eaeea0fbf8569419401c`, file `codex/returns/hq.md`, blob `c2bd8f524e3fd09e8871362e2468863893963adb` (660 lines). HQ's Patrol 131 commercial finding marks the a5f2d45 handoff citation correction **fixed / consistent**: the form URL and ref both point to build-out 8d59, and the same form path has blob `274cbb1...` at e33df7a and 8d59eab. HQ read the 8d59 form body. For FINAL-v2, HQ checked only the current tree blob `6ee9613...`; it did not read its contents. Keep those scopes separate.
 
 The current handoff still has no confirmed canonical tracker, named owner, or latest reconciliation date. The responsible role is the owner of the canonical tracker named by FINAL-v2, or the authorized reader of its reconciliation log. The previously reached Dashboard is only a candidate; prior connector access and limited search do not establish that it is canonical. This turn reread repository evidence but did not reopen Google Sheets. The existing status-only request in the handoff names the recipient, asks them to identify the canonical source/tab/field or log and provide the latest date in JST, and specifies what HQ checks. It remains a draft and was not sent. Latest reconciliation date remains not retrieved. STOP/HOLD50 remain active; no external message or job change.
+
+## 2026-12-02 HQ巡回133の反映
+
+- HQ `codex/hq-return@10f6ea4a0b30d7cdfb193dedd007e22ffa477a51` の返却全文（`codex/returns/hq.md`, blob `8a135eee34e1da72d1f6dc3533d4107f63154c7d`, 684行）を実読した。HQが確認した8d59時点のFINAL-v2はblob `6ee9613...` の識別までで本文未読。
+- 今回fetchしたbuild-out tip `5c325db841737761c061c1748953d5f5b61754e5` のFINAL-v2 blobは `573f5aa3578cf32370263a0f7b05357004c8445d`。本文全体は未読、内容照合未実施。HQの8d59時点の確認と今回の5c325取得を分けて記録。
+- 正規tracker、個人としてのowner、最新照合日は未取得。持ち主役割は正規tracker ownerまたは照合ログ閲覧権限者、経路はその者が正規原典の名称・参照先・タブ/欄またはログIDと日付（JST）をstatus-onlyで返すこと。既存依頼文は未送信。
+- STOP/HOLD50維持。対外送信なし、jobの変更・新設なし、案件情報の記録なし。
