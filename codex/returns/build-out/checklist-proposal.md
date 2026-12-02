@@ -142,3 +142,20 @@ HQ検証は16–50とCOREを対象外としている。商業統合セット `85
 返却 `codex/businesses-1-15-return@f5794462ea0e9affe6b2e1d0c77a661396a15e86` の `codex/returns/businesses-1-15.md` blob `9d51c1fc1b2abfc77de5ac3f674e67fd1e32a0d8` はH1–H6横断請求票を追加し、先行HQ指摘（HQ@`a5edb3daf7c9c9fcd48eeda95c5d711db6db04d1`）への対応内容を説明している。請求票は未送信で、owner/原票/receipt/設定監査等を取得した証拠ではないため、項目状態は変えない。**HQによるf5794462の再検証は未実施**であり、限定付き先行評価を今回版に適用しない。
 
 別途未集約として、51–100 `5ac50e83964b0a01962841471ba8df3739c2d9d5`（修正中・先端不変）、HQ `a5edb3daf7c9c9fcd48eeda95c5d711db6db04d1`（検証実行中・先端不変）を記録。16–50 `428308a4308320a19a9294e22925279cf1fd1528`、商業 `85a51e8395657940fd4804e81bfa4fbc0aa808cc`、CORE `07727f4a8aa9cb00fd4d9cf3f17d9447d3ddad70` はHQ検証中のため、その後に別途集約する。本文詳細は[登録簿](../../sessions/registry.md)および[FINAL-v2](FINAL-v2.md)を参照。
+
+## 2026-12-02 JST — 51–100新返却とHQ検証記録の同期
+
+現行判定列は `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` の `acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` に同期した状態を維持。今回の新返却で判定変更・PASS格上げなし。
+
+事業51–100の `codex/businesses-51-100-return@e603752d16bad64c2d1dc6d686824a38365793ce`、返却blob `41790991db70c8ea2a816eb18eb6881edcedd128` は、50件の原票請求票と横断依頼文面を補強した。請求文は未送信で、原票・claim・owner・receiptの取得を示さない。HQ `90e3b2d3c03b2b714328673107b425f77646eff6` は16–50、CORE、商業等の検証を記録したが、`51–100@e603752d` を対象に含めていない。取得時点のHQ先端 `c57f29eaaf0e9986f59622b0d2dd79d698be6872` にある後続節も1–15@f579を扱い、e603を扱わない。従ってe603のHQ検証は未実施。
+
+HQ検証の対象と限定結果、更新先端、残る未取得は[FINAL-v2](FINAL-v2.md)および[登録簿](../../sessions/registry.md)参照。item 08はNot retrievedを維持し、今回提案状態を変更しない。
+
+HQ@90e3のファイルには、先行HQ@a5edによる51–100@5ac50e83の限定範囲評価も残るが、後発e603752dを検証した記録ではない。旧先端評価を新返却へ適用せず、item 08はNot retrievedを維持する。
+
+HQ@90e3の独立検証範囲（証跡追記、判定値は変更なし）:
+
+- 16–50@428308a4: 限定された自己点検として一致。現行locator/owner/claimと個別原票未取得を残す。
+- CORE@07727f4a: Windows送付セット整合差分の記載範囲で一致。Windows原票11群未取得、kit未実行を維持。
+- 商業@85a51e83: 部分一致。追跡表最新照合日未取得という結論は矛盾しないが、検索範囲/検索件数の再現性と依頼セットの参照経路に留保。
+- 51–100@e603752d: HQ対象外。先行HQ@a5edの51–100@5ac50e83評価は旧返却に限るため、e603752dへ適用しない。Item 08はNot retrieved。

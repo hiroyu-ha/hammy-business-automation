@@ -324,3 +324,21 @@ HQの上記独立検証は事業16–50およびCOREを対象外と明記。作�
 - 事業16–50 `codex/businesses-16-50-return@428308a4308320a19a9294e22925279cf1fd1528`、商業 `codex/commercial-return@85a51e8395657940fd4804e81bfa4fbc0aa808cc`、CORE `codex/core-return@07727f4a8aa9cb00fd4d9cf3f17d9447d3ddad70` はHQ検証中。検証後の別集約対象として保持。
 
 判定変更・PASS格上げなし。STOP/HOLD50維持、外部送信なし、定期job作成/変更/再有効化なし。
+
+## 2026-12-02 JST — 事業51–100修正返却とHQ検証返却の集約
+
+開始時に `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を行った。開始時build-out `codex/build-out@2b3a9d9f44548fdf45d7ed7ceb512c61014fcee4`。対象51–100先端は指定値 `codex/businesses-51-100-return@e603752d16bad64c2d1dc6d686824a38365793ce`（Git commit timestamp 2026-12-02 21:00:54 JST）、返却 `codex/returns/businesses-51-100.md` blob `41790991db70c8ea2a816eb18eb6881edcedd128`。指定HQ返却 `codex/hq-return@90e3b2d3c03b2b714328673107b425f77646eff6` の `codex/returns/hq.md` blob `f35482557dd3aeffe6d09b79e6260bd7ec489791` を実読した。fetchではHQが先端 `c57f29eaaf0e9986f59622b0d2dd79d698be6872` へ進んでいたため、current HQファイルblob `aa8bb0d8f7cdf563fcfdc609b03eb2fa3576a75a` も読み、追加された1–15検証節を確認した。
+
+### 事業51–100 e603752d の内容
+
+返却は、先行HQ `a5edb3daf7c9c9fcd48eeda95c5d711db6db04d1` の指摘（当時検証対象は `51–100@5ac50e83964b0a01962841471ba8df3739c2d9d5`）を踏まえ、50件全ての個票に最新status、最後の原票確認時刻/確認者、正規locator/stable key/ID/版/hash/更新日時、現owner/claim責任者と権限、次action/担当、特定できない場合の探索経路・未到達理由を求める必須first-hop文面を追加した。さらに横断項目に原典種別、locator不足、holder role、必須record、依頼文面を追加。明記されている残件は、現行locator・owner/claim・50件分の現statusと確認日、receipt、重複audit、7日安定、Windows原票、後継HQ受入、branch rules等で、依頼は未送信。返却 `e603752d` は**HQ独立検証未実施**。HQの過去検証 `a5ed` は5ac時点であり、今回のe603752dへ転用しない。
+
+### HQ報告 90e3 とfetch時点の追加
+
+指定HQ先端 `90e3b2d…` の「独立検証—新着4返却」では、事業16–50 `428308a4308320a19a9294e22925279cf1fd1528`（return blob `cfabf1ac1715b319781bfa9835e9ea37a608dbae`）を限定された自己点検の範囲で一致、CORE `07727f4a8aa9cb00fd4d9cf3f17d9447d3ddad70`（alignment diff blob `b38a4452be815d6fad97ba2db84e6f9a5ba92d22`）を差分報告の範囲で一致と記録した。COREのWindows原票は未取得・kit未実行。商業統合セット `85a51e8395657940fd4804e81bfa4fbc0aa808cc`（owner handoff blob `bbc738e117322f755f5f686a541ef3d8acad5a6e`、execution return blob `1fd755f2ecf080b97f2c8c70a7a67d9a0e8d04af`）は部分一致。最新照合日未取得という結論に矛盾はない一方、Drive検索の範囲が記録されず、検索件数を独立再現できない・全タブ網羅を示さない、統合セットの参照パス不足という留保がある。HQはbuild-out `58ff42d…` の集約も部分一致とし、当時の新着をまだ含まない点を指摘した。
+
+HQ `90e3`のこの検証対象一覧に **51–100@e603752d は含まれていない**。その後fetchされたHQ現先端 `c57f29e…` の追加節は1–15@f5794462のH1–H6を確認し（H1–H4/H6は記載範囲で整合、H5のHQ受入pack参照パスに不一致）、e603752dの検証は追加していない。よってe603752dはHQ検証待ちのまま。なおf579のHQ検証は今回のfetch先端で追加確認できたため、旧記録「未再検証」はその時点の履歴として保持し、この先端ではHQの追加再検証ありと記す。
+
+今回の照合では checklist本文を変更せず、PASS格上げ・他の判定変更なし。50票/依頼文の作成は原票取得や実取引の証明ではない。STOP/HOLD50維持、外部送信・job変更なし。
+
+追記の時点関係: HQ@`90e3`には先行独立検証（HQ@`a5ed`）による `51–100@5ac50e83` の限定範囲評価も含まれる。対象はその旧返却であり、時刻上後に作成された `51–100@e603752d` の新しい全50票補強を含まない。従って「51–100返却のHQ検証済み」という総括にはせず、旧版と新版を分けて記録する。HQ@`90e3`の新着4返却節がbuild-out `58ff42d…` を部分一致（新返却の集約漏れ）とした点は、その後のbuild-out履歴で新しい各参照・検証結果を追記した記録として扱う。

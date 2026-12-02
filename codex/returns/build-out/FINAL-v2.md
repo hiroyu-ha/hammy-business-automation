@@ -304,3 +304,15 @@ HQ独立検証 `codex/hq-return@a5edb3daf7c9c9fcd48eeda95c5d711db6db04d1`（`hq.
 - HQ検証中・検証後の別集約対象: 事業16–50 `codex/businesses-16-50-return@428308a4308320a19a9294e22925279cf1fd1528`、商業 `codex/commercial-return@85a51e8395657940fd4804e81bfa4fbc0aa808cc`、CORE `codex/core-return@07727f4a8aa9cb00fd4d9cf3f17d9447d3ddad70`。
 
 チェックリスト判定は変更せず、PASS格上げなし。提案は現行feat@`7c5bc3676093a65d7c60865734f8ca683a3f5dc5` に同期された状態を維持。STOP/HOLD50維持、外部送信・定期job変更等なし。
+
+## 2026-12-02 JST — 事業51–100修正返却とHQ検証記録
+
+fetch後の51–100返却 `codex/businesses-51-100-return@e603752d16bad64c2d1dc6d686824a38365793ce`（`businesses-51-100.md` blob `41790991db70c8ea2a816eb18eb6881edcedd128`）を実読した。追加分は全50件の票に最新status、原票確認日時/確認者、正規locator/stable key/版/hash/更新時刻、owner/claim/権限、次actionを必須照会するfirst-hop文面と、横断未取得事項の詳しい未送信依頼文面。これは請求パックの補強で、現行claim/原票、receipt、監査履歴、Windows証拠等を取得したものではない。すべて依頼文面は未送信。
+
+**e603752dはHQ未検証。** 先行HQ検証 `a5edb3da` は旧返却 `51–100@5ac50e83` を対象にした。指定HQ返却 `90e3b2d3` の検証対象は16–50、CORE、商業の統合セットおよびその時点のbuild-outであり、`51–100@e603752d` は含まれていない。したがって新返却へ過去の限定一致を引き継がない。
+
+HQ 90e3の結果を出典の限定どおり記録した: 16–50@428308a4は限定自己点検範囲で一致、CORE@07727f4aは整合点検書の範囲で一致（Windows原票未取得・kit未実行）、商業@85a51e83は部分一致（照合日未取得の結論は矛盾しないが検索範囲再現性と参照経路に留保）。その後fetchしたHQ現先端 `c57f29eaaf0e9986f59622b0d2dd79d698be6872`（hq.md blob `aa8bb0d8f7cdf563fcfdc609b03eb2fa3576a75a`）は、1–15@f5794462 H1–H6の後続再検証を追記しているが、51–100@e603752dは検証していない。HQ 90e3本文と対象別blob・留保は[登録簿](../../sessions/registry.md)参照。
+
+チェックリスト判定は変更していない。item 08の50件に最新業務status/source/date/actionが揃った証拠はなく、Not retrievedのまま。現行owner/claim、receipt/監査、Windows原票、重複照合、7日安定、商業照合日、後継HQ受入等も未取得。STOP/HOLD50維持、対外送信なし、定期job変更・新規作成・再有効化なし。
+
+HQ@`90e3`には先行HQ@`a5ed`が行った `51–100@5ac50e83` の限定範囲検証も含まれるが、これは旧返却だけの評価である。後発の `e603752d` はその評価対象ではない。HQ@`90e3`が当時のbuild-out@`58ff42d`を部分一致（新返却の未集約）とした点は、今回の追記で検証対象/結果の参照を補った履歴として記録する。
