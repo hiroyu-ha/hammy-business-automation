@@ -875,3 +875,27 @@ HQ巡回148がCOREについて記録するfetch tipは`fed9c70…`で、「追�
 Windows原票11群は未取得のまま。CMD1020 `BLOCKED`、判定変更/PASS格上げなし、STOP/HOLD50維持。build-outの保存したlatest-only job表示を完全履歴・配信receipt・設定監査・宛先側重複記録に読み替えず、今回job操作をしていない。既存キューには触れていない。対外送信・応募・投稿・納品なし。mainへpushしない。
 
 **やりのこしたことは？** CORE `b690468`以降のHQ独立検証、Windows原票11群の承認済みprivate受領とfile単位受入照合、各領域のnamed owner/current claim・正規locator・アクセス権確認、CMD1020全ACK/拒否記録、既存jobの全履歴/receipt/settings audit/destination照合が残る。未取得値は推測で補わない。**
+
+## 巡回151 — HQ巡回148検証のcutoff確認と受入自己点検（2026-12-03 JST）
+
+### 開始時ref照合・HQ所見
+
+開始時に`git ls-remote`を実行してからHQ対象を確定し、HQ refが依頼提示の`2ba2f278c063fab713e806d46b56bf00037eb3d1`であることを確認した。続いてHQ・build-out・COREをfetchした。取得時先端はHQ `2ba2f278c063fab713e806d46b56bf00037eb3d1`、build-out `de1abf15e63bb5af919fb74cf6f827fbd83893ed`、CORE `94a0aeaed059f3cd2a22d7d5002f9c44eda9e1ee`。CORE返却blobは`c3d86df16237c132296eeebbc1c05bfedb668950`。
+
+HQ `codex/returns/hq.md`の巡回148追加44行を実読した。HQ表はCORE `fed9c70`を「巡回148返却未到着、未検証」と記録し、巡回149 CORE `b690468`と今回の巡回150 CORE `94a0aea`は検証していない。HQ同節の文書/限定検索所見はB16 `7bfcbb6`、B51 `0515d94`、商業`1c09789`の記載範囲で、COREの後続先端へ一般化しない。CORE原票、owner/claim、CMD1020 ACK、実機状態、job receipt/auditについて新たな取得・判定根拠はない。
+
+### Build-outとの集約差
+
+build-out `de1abf1`の巡回150後着表を確認した。同表はCORE巡回150 `94a0aea` / blob `c3d86df16237c132296eeebbc1c05bfedb668950`を記録している。したがってCOREの巡回150返却はbuild-outの現集約に含まれるが、HQ `2ba2f27`の独立検証対象には含まれない。これはbuild-outのGit上の文書集約を示し、受入や原票取得を意味しない。
+
+### 原典・様式の再点検結果
+
+CORE `94a0aea`の05本部受入手順（blob `e339f0421bf0e8584106a72fd1c3970f5a828617`）、06担当/取得経路一覧（blob `40e2f21bb043f6a9c197d78e1ef4ac399cfe1cef`）、03/04/07の各様式（blob `4d998aa3668aa15638ac1931f9bda88114643de9`、`def77d1cb7497ec347dfd158826934f8cb2f9269`、`17fdc894719dcafd89f614b9fe8736c00b5e48a4`）を再読した。11群の取得責任はWindows operatorと、対象に応じたS01 deployment、stage0 log、event-log、diagnostic、queue/service/source、receiver/deployment、CMD1020/CMD2342 issuer、claim/owner、FLEET/job/process、manifest custodian等の**役割**で記載される。経路はそれぞれ正規register/root/log/store/channel/authorityからread-onlyで取得し、原票は許可後の制限付きprivate routeで受領する手順。各役割の実担当者、current claim、system locator、権限、実原票は依然未取得。巡回150の個別群別表を維持し、推定実名やpathは加えていない。
+
+03/04/07 CSVを再parseしたところ、03は30 data rows × 23列、04は1 × 30列、07は9 × 25列で、全行幅がheaderと一致。全行`intake_status=not retrieved`、07の`private_evidence_reference`は全行空欄。これは様式確認であって原票到着ではない。群1はdeployed bytes全件とmanifestの独立再hash、群7は対象revision/full-hashをoriginalまたは権威attestationで確認、群10はsnapshot/mapping/supporting sourceを別fileで結ぶまで合格にしない。未充足・比較不能時は`not retrieved`/`received-unverified`/`unable to verify`を保ちCMD1020をBLOCKEDとする。
+
+### 状態・未取得事項
+
+Windows原票11群は未取得のまま。CMD1020 `BLOCKED`、判定変更/PASS格上げなし、STOP/HOLD50維持。既存job状態の新規照合・操作はしておらず、保存済みlatest-only表示を完全履歴・送達receipt・設定監査・宛先重複照合に読み替えない。既存キューの削除・Retryその他の操作なし。対外送信・応募・投稿・納品なし。mainへpushしない。
+
+**やりのこしたことは？** HQによるCORE `94a0aea`の独立検証が残る。Windows原票11群の承認済みprivate受領とfile単位の時刻/run/hash/linkage確認、群1/7/10の独立原票、各領域のnamed owner/current claim・正規locator・アクセス権、CMD1020全ACK/拒否記録、既存7 jobの全履歴/recipient receipt/settings audit/destination照合も未取得。未取得を推測で補わない。**
