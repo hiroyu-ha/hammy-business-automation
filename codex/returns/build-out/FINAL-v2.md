@@ -316,3 +316,16 @@ HQ 90e3の結果を出典の限定どおり記録した: 16–50@428308a4は限�
 チェックリスト判定は変更していない。item 08の50件に最新業務status/source/date/actionが揃った証拠はなく、Not retrievedのまま。現行owner/claim、receipt/監査、Windows原票、重複照合、7日安定、商業照合日、後継HQ受入等も未取得。STOP/HOLD50維持、対外送信なし、定期job変更・新規作成・再有効化なし。
 
 HQ@`90e3`には先行HQ@`a5ed`が行った `51–100@5ac50e83` の限定範囲検証も含まれるが、これは旧返却だけの評価である。後発の `e603752d` はその評価対象ではない。HQ@`90e3`が当時のbuild-out@`58ff42d`を部分一致（新返却の未集約）とした点は、今回の追記で検証対象/結果の参照を補った履歴として記録する。
+
+## 2026-12-02 JST — HQ H5指摘後の新返却集約
+
+fetchした返却tipを実読し、登録簿にファイル/blob SHAを記録した。
+
+- **経営HQ `c57f29eaaf0e9986f59622b0d2dd79d698be6872`**（`hq.md` blob `aa8bb0d8f7cdf563fcfdc609b03eb2fa3576a75a`）は1–15 `f5794462` のH1–H6を再検証し、H1–H4/H6は記載範囲で整合、H5の受入pack pathに不一致と報告。正しい参照はHQ返却branch内 `codex/returns/hq-acceptance-pack.md` blob `e02dccc132f7c000f720808b2fa8d247c82787c5`。そのpackは様式/手順であり実受入証跡ではない。
+- **事業1–15 `47f30f57b921d13d4558b443fdd2c38a1ff8bf1c`**（return blob `55acab3b1fc267c7960298eb3dd18b168d00af32`）はH5の誤ったbuild-out内pathを修正し、正しいHQ branch/path/blobと証拠上の限界を明記。archive locator、実受入/切替証跡は未取得。HQ c57の確認対象は修正前 `f5794462` であり、47fは**HQ未検証**。
+- **事業16–50 `35fafe279de2fcdc08405f9d8a975301b7092793`**（return blob `3bd1d8edab1619abcbb0d9da770551efc3b8ebf4`）はHQ@90e3の限定自己点検結果を受けた追記で、新たな修正指摘なしと記録。現行原票、canonical locator、named owner/claimは未取得。HQが検証したのは旧tip `428308a4…` で、35fの追記は**HQ未検証**。
+- **商業 `d6155d4a72eddb5ddf31edae0decc71abad05a8e`**（return blob `75d181d4d16b0438be12cd118c7ef2230ee6223c`、division blob `45e96fd7fd19defce32c0b4d5d8ebf36cc62c1e7`）は追跡表検索の記録範囲を補足。対象タブ「入力」、語「照合日」「照合」、当時の記録件数0行/4行までが分かるが、行列境界・走査セル・行番号・時刻・検索引数/logは未取得。件数は再現されておらず、最新照合日は引き続き未取得。HQが見たのは旧tip `85a51e83…` まで、d615は**HQ未検証**。
+
+**対象外:** 51–100 `e603752d16bad64c2d1dc6d686824a38365793ce` はHQ検証中、CORE `07727f4a8aa9cb00fd4d9cf3f17d9447d3ddad70` は様式改訂中との指示を受け、今回の内容集約から除外し未集約と記録した。
+
+今回、チェックリスト判定は変更せず、PASS格上げなし。提案は引き続き `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` と同期。item 08は個別最新原票が揃っていないためNot retrievedのまま。H5実受入/切替/archive、owner/claim、商業の最新照合日、51–100 HQ検証、CORE様式改訂結果等は未取得/未集約。

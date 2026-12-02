@@ -342,3 +342,22 @@ HQ `90e3`のこの検証対象一覧に **51–100@e603752d は含まれてい�
 今回の照合では checklist本文を変更せず、PASS格上げ・他の判定変更なし。50票/依頼文の作成は原票取得や実取引の証明ではない。STOP/HOLD50維持、外部送信・job変更なし。
 
 追記の時点関係: HQ@`90e3`には先行独立検証（HQ@`a5ed`）による `51–100@5ac50e83` の限定範囲評価も含まれる。対象はその旧返却であり、時刻上後に作成された `51–100@e603752d` の新しい全50票補強を含まない。従って「51–100返却のHQ検証済み」という総括にはせず、旧版と新版を分けて記録する。HQ@`90e3`の新着4返却節がbuild-out `58ff42d…` を部分一致（新返却の集約漏れ）とした点は、その後のbuild-out履歴で新しい各参照・検証結果を追記した記録として扱う。
+
+## 2026-12-02 JST — HQ再検証後の新着3返却と追跡表検索範囲の集約
+
+開始時に全headsをfetch。作業前build-outは `codex/build-out@e33df7a4336bda8485daa2e1594cbc8ad36c6f65`、feat本体は `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。今回のGitHub refsと実読ファイル:
+
+| 部門/ref | 先端と実読blob | 新しい内容・状態 |
+|---|---|---|
+| 経営HQ | `codex/hq-return@c57f29eaaf0e9986f59622b0d2dd79d698be6872`; `codex/returns/hq.md` blob `aa8bb0d8f7cdf563fcfdc609b03eb2fa3576a75a` | H1–H6横断請求票を `1–15@f5794462` 時点で再検証。H1–H4/H6は記載範囲で整合、H5受入packの参照path誤りを検出。HQ返却自体には、H5引用は誤りで正しくはbranch `codex/hq-return` 内の `codex/returns/hq-acceptance-pack.md` blob `e02dccc132f7c000f720808b2fa8d247c82787c5` と記録。様式は実受入/切替の証拠ではない。 |
+| 事業1–15 | `codex/businesses-1-15-return@47f30f57b921d13d4558b443fdd2c38a1ff8bf1c`; `codex/returns/businesses-1-15.md` blob `55acab3b1fc267c7960298eb3dd18b168d00af32` | H5参照を `codex/returns/build-out/hq-acceptance-pack.md` から実在するHQ返却path/branchへ訂正し、blob SHAと「様式であり実受入証明ではない」留保を追記。archive locator/receiptは未取得。HQ c57の検証対象は修正前 `f5794462`。**47fの修正はHQ未検証。** |
+| 事業16–50 | `codex/businesses-16-50-return@35fafe279de2fcdc08405f9d8a975301b7092793`; `codex/returns/businesses-16-50.md` blob `3bd1d8edab1619abcbb0d9da770551efc3b8ebf4` | HQ `90e3` の限定自己点検結果（一致、現行canonical locator/owner/claimと現行原票は未取得）を引用し、新たな修正指摘なしと留保を追記。**35fの追記はHQ未検証**; HQ review ref was earlier `428308a4…`. |
+| 商業実行 | `codex/commercial-return@d6155d4a72eddb5ddf31edae0decc71abad05a8e`; `codex/returns/commercial-execution.md` blob `75d181d4d16b0438be12cd118c7ef2230ee6223c`; division page blob `45e96fd7fd19defce32c0b4d5d8ebf36cc62c1e7` | 既存検索記録から対象タブ「入力」、検索語「照合日」「照合」、報告件数0行/4行までを特定。行・列境界、行番号、走査総セル数、検索時刻、connector引数/logは未取得。件数は記録の転記で独立再現値ではなく、最新照合日は未取得。**d615の追記はHQ未検証**; HQ reviewは前tip `85a51e83…` まで。 |
+
+### HQ検証・対象外の時点区別
+
+指定HQ先端 `c57f29e…` は `1–15@f5794462` を検証しH5 path誤りを見つけた。したがって、今回の修正後tip `1–15@47f30f57` はまだHQ独立検証なし。`16–50@35fafe27` はHQ検証済みの `428308a4…` より後、`commercial@d6155d4` はHQ検証済みの `85a51e83…` より後に追加された記録のため、それぞれ最新返却はHQ未検証。
+
+今回対象外として、51–100 `codex/businesses-51-100-return@e603752d16bad64c2d1dc6d686824a38365793ce` はHQ検証が実行中との本部指示、CORE `codex/core-return@07727f4a8aa9cb00fd4d9cf3f17d9447d3ddad70` は様式改訂が実行中との本部指示として扱い、いずれも今回の内容集約はせず未集約とする。先端は作業開始時fetchで不変を確認した。
+
+今回の記録で判定・PASS格上げなし。CHECKLIST提案の状態列はfeat@7c5bc367に合わせた現状を維持。未取得はH5受入/切替/旧chat archiveの実証、各部門の現claim・原票、商業最新照合日、51–100独立検証、CORE様式改訂結果等。

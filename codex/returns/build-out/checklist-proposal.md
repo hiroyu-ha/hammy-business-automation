@@ -159,3 +159,11 @@ HQ@90e3の独立検証範囲（証跡追記、判定値は変更なし）:
 - CORE@07727f4a: Windows送付セット整合差分の記載範囲で一致。Windows原票11群未取得、kit未実行を維持。
 - 商業@85a51e83: 部分一致。追跡表最新照合日未取得という結論は矛盾しないが、検索範囲/検索件数の再現性と依頼セットの参照経路に留保。
 - 51–100@e603752d: HQ対象外。先行HQ@a5edの51–100@5ac50e83評価は旧返却に限るため、e603752dへ適用しない。Item 08はNot retrieved。
+
+## 2026-12-02 JST — H5訂正・部門返却追記の証跡同期
+
+提案の判定列は `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` に同期した現状を維持し、判定変更なし。
+
+HQ `c57f29eaaf0e9986f59622b0d2dd79d698be6872`（`hq.md` blob `aa8bb0d8f7cdf563fcfdc609b03eb2fa3576a75a`）のH5 path指摘を、事業1–15 `47f30f57b921d13d4558b443fdd2c38a1ff8bf1c`（return blob `55acab3b1fc267c7960298eb3dd18b168d00af32`）が訂正した。HQが検証したのは修正前 `f5794462` であり、47fはHQ未検証。16–50 `35fafe279de2fcdc08405f9d8a975301b7092793`（blob `3bd1d8edab1619abcbb0d9da770551efc3b8ebf4`）の追記と商業 `d6155d4a72eddb5ddf31edae0decc71abad05a8e`（blob `75d181d4d16b0438be12cd118c7ef2230ee6223c`）の検索範囲補足もHQ未検証。商業の最新照合日は未取得、件数は再現検証なし。各留保と原典は[登録簿](../../sessions/registry.md)・[FINAL-v2](FINAL-v2.md)参照。
+
+51–100 `e603752d16bad64c2d1dc6d686824a38365793ce`（HQ検証中）とCORE `07727f4a8aa9cb00fd4d9cf3f17d9447d3ddad70`（様式改訂中）は今回対象外・未集約。Item 08はNot retrievedのまま。PASS格上げなし。
