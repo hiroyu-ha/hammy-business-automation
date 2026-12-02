@@ -179,3 +179,13 @@ Estimated active time for all listed steps: about 1.7–4.3 hours including opti
 原票は取得・受領していない。実機操作、job変更、対外送信は行わず、STOP/HOLD50/CMD1020 BLOCKEDを維持。
 
 やりのこしたこと: 差分一覧の確認後、方針決定に基づいて文書・様式の修正を行うこと。Windows原票11群の受領・検証、担当者への送付、claim/ownerとjob状態の正規source read-only照合も未実施。
+
+## 2026-12-02 — 整合差分に基づく文書・様式改訂
+
+開始時にfeature指定先端 `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、最新 `codex/build-out@2b3a9d9f44548fdf45d7ed7ceb512c61014fcee4`、既存返却先 `codex/core-return@07727f4a8aa9cb00fd4d9cf3f17d9447d3ddad70` をfetchした。整合点検で挙がった改訂可能箇所を [Windows送付セット](core-windows-send-set/README.md) と [差分・判断記録](core-windows-send-set-alignment-diff-20261202.md) に反映した。
+
+群3はnative `.evtx`を原票、kit `.clixml`を別の補助derivativeと明記。群1はprivate bytesの受領時だけHQ再hash、manifestだけは`received-unverified`。群7はpack要求のlocal full-hash記録を維持しつつ、original bytesまたはtrusted attestationがなければCMD1020 target hashを独立確認済みとしない。様式は1 file 1 row、execution ID/time、declared/computed SHA/size、multiple-cycle ID、Git blob比較欄を追加。群10にsnapshot/mapping/sourceを個別file行で記録するよう明記。送付セットREADME/coverのbuild-out pinも点検時最新へ更新し、同梱kit 10 filesはblob 10/10一致を再確認した。
+
+upstream operator-packと固定kit filesは変更せず、文書/CSV/templateのみを更新した。判断が必要な群1/7/10の送付範囲と不十分な場合のstatusを記録し、推測によるPASSは不可とした。原票11群はすべて未取得。CMD1020 BLOCKED、STOP/HOLD50を維持。実機操作、定期job変更/新規作成、対外送信なし。
+
+やりのこしたこと: 送付セットを承認済み私有経路で担当者へ渡し、戻った原票11群を改訂手順・様式で検証すること。群10 supporting sourceの提供可否と、群1/7のrestricted transfer/attestationを実際の受領時に確認する。現行claim/ownerとjob状態の正規source read-only照合も未実施。

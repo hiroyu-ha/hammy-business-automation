@@ -1,25 +1,31 @@
-record_group,record_name,source_location_private,operator_retrieved_datetime_utc,hq_received_datetime_utc,run_or_cycle_id,run_cycle_status,artifact_kind,declared_sha256,computed_sha256,sha256_result,bytes,collector_or_method,comparison_target,comparison_result,intake_status,notes
-1,S01 deployment version and file-set,,,,,,,,,,,,,,,not retrieved
-2,stage0_runs natural cycle 1,,,,,,,,,,,,,,,not retrieved
-2,stage0_runs natural cycle 2,,,,,,,,,,,,,,,not retrieved
-3,System events cycle 1,,,,,,,,,,,,,,,not retrieved
-3,Application events cycle 1,,,,,,,,,,,,,,,not retrieved
-3,System events cycle 2,,,,,,,,,,,,,,,not retrieved
-3,Application events cycle 2,,,,,,,,,,,,,,,not retrieved
-4,verify issues,,,,,,,,,,,,,,,not retrieved
-4,collection JSON,,,,,,,,,,,,,,,not retrieved
-4,event and Action evidence,,,,,,,,,,,,,,,not retrieved
-5,queue data same run,,,,,,,,,,,,,,,not retrieved
-5,queue traceback same run,,,,,,,,,,,,,,,not retrieved
-5,deployed queue source same run,,,,,,,,,,,,,,,not retrieved
-5,queue schema same run,,,,,,,,,,,,,,,not retrieved
-6,receiver verifier source,,,,,,,,,,,,,,,not retrieved
-6,receiver deployed version,,,,,,,,,,,,,,,not retrieved
-6,issuer verification execution log,,,,,,,,,,,,,,,not retrieved
-7,CMD1020 rev3 local original,,,,,,,,,,,,,,,not retrieved
-8,CMD2342 current original bytes,,,,,,,,,,,,,,,not retrieved
-8,CMD2342 issuer hash record,,,,,,,,,,,,,,,not retrieved
-8,CMD2342 issuer-defined body bytes,,,,,,,,,,,,,,,not retrieved
-9,current claim and owner records,,,,,,,,,,,,,,,not retrieved
-10,FLEET-to-job/process mapping,,,,,,,,,,,,,,,not retrieved
-11,per-file retrieval metadata and manifest provenance,,,,,,,,,,,,,,,not retrieved
+record_group,record_name,artifact_kind,source_location_private,operator_retrieved_datetime_utc,hq_received_datetime_utc,run_cycle_status,run_or_cycle_id,execution_id,execution_datetime_utc,declared_sha256,computed_sha256,declared_bytes,computed_bytes,declared_git_blob_sha1,computed_git_blob_sha1,git_blob_result,collector_or_method,comparison_target,comparison_result,intake_status,manifest_trust_reference,notes
+1,S01 current version/claim record,version_record,,,,,,,,,,,,,,,,,,not retrieved,,
+1,S01 deployed file manifest,inventory_manifest,,,,,,,,,,,,,,,,,,not retrieved,,
+1,S01 deployed file — duplicate one row per file,deployed_original_file,,,,,,,,,,,,,,,,,,not retrieved,,
+2,stage0_runs.jsonl original covering natural cycle 1 and 2,original_jsonl,,,,,,,,,,,,,,,,,,not retrieved,,
+3,System native channel export (.evtx),original_event_log_export,,,,,,,,,,,,,,,,,,not retrieved,,
+3,Application native channel export (.evtx),original_event_log_export,,,,,,,,,,,,,,,,,,not retrieved,,
+4,verify issues original text,original_diagnostic,,,,,,,,,,,,,,,,,,not retrieved,,
+4,collection JSON original,original_diagnostic_json,,,,,,,,,,,,,,,,,,not retrieved,,
+4,event/Action evidence original,original_event_action_evidence,,,,,,,,,,,,,,,,,,not retrieved,,
+5,queue data for failure t,original_queue_data,,,,,,,,,,,,,,,,,,not retrieved,,
+5,full queue traceback for same run,original_traceback,,,,,,,,,,,,,,,,,,not retrieved,,
+5,deployed queue source for same run,deployed_source,,,,,,,,,,,,,,,,,,not retrieved,,
+5,queue schema,source_schema,,,,,,,,,,,,,,,,,,not retrieved,,
+6,receiver verifier source,verifier_source,,,,,,,,,,,,,,,,,,not retrieved,,
+6,receiver deployed version record,deployment_version_record,,,,,,,,,,,,,,,,,,not retrieved,,
+6,issuer refusal execution log,issuer_execution_log,,,,,,,,,,,,,,,,,,not retrieved,,
+7,CMD1020 rev3 local full-hash record,operator_hash_record,,,,,,,,,,,,,,,,,,not retrieved,,
+7,CMD1020 rev3 original bytes — only if private transfer is authorized,original_bytes,,,,,,,,,,,,,,,,,,not retrieved,,Conditional: include only if private transfer is authorized; otherwise mark not retrieved with reason. Local hash record remains a separate row.
+8,CMD2342 current original bytes,original_document,,,,,,,,,,,,,,,,,,not retrieved,,
+8,CMD2342 issuer hash record,issuer_hash_record,,,,,,,,,,,,,,,,,,not retrieved,,
+8,CMD2342 issuer-defined body bytes,issuer_body_bytes,,,,,,,,,,,,,,,,,,not retrieved,,
+8,CMD2342 byte-boundary/heading-exception source record,issuer_provenance_record,,,,,,,,,,,,,,,,,,not retrieved,,
+9,S01 current claim/owner source record,claim_owner_record,,,,,,,,,,,,,,,,,,not retrieved,,
+9,queue current claim/owner source record,claim_owner_record,,,,,,,,,,,,,,,,,,not retrieved,,
+9,receiver current claim/owner source record,claim_owner_record,,,,,,,,,,,,,,,,,,not retrieved,,
+10,FLEET snapshot used for mapping,fleet_snapshot,,,,,,,,,,,,,,,,,,not retrieved,,
+10,FLEET-to-job/process mapping,mapping_record,,,,,,,,,,,,,,,,,,not retrieved,,
+10,authoritative mapping support record,mapping_source_evidence,,,,,,,,,,,,,,,,,,not retrieved,,
+11,operator per-file manifest,operator_manifest,,,,,,,,,,,,,,,,,,not retrieved,,
+11,independent manifest trust anchor (signature/digest/ref),manifest_trust_anchor,,,,,,,,,,,,,,,,,,not retrieved,,

@@ -48,3 +48,27 @@
 次の改訂時に、(a) 群1・7でHQがhash再計算できるraw bytesを要求するか、manifest/local hashで十分とするか、(b) 群3で`.evtx`原本とkitの`.clixml`出力のどちらを正式な返却物にするか、(c) 群2でactual run ID/natural trigger証跡をどの欄・sourceで結ぶか、(d) execution ID/time・Git blob列・static N/A・1ファイル1行・status語彙をCSVにどう表すか、(e) 群10のsnapshot/corroborating sourceをoperatorに追加依頼するか、を決める必要がある。決定までは差分を未解消として扱い、受領時に推測で補わない。
 
 この点検では文書・kit・テンプレートを修正していない。Windows原票は受領・取得しておらず、本報告は整合性レビューであって実機受入の証拠ではない。
+
+## 2026-12-02 — 差分対応の反映
+
+本部の次工程指示を受け、修正可能な送付文書・受入手順・様式を次の方針で改訂した。前段の群別差分と整合判断は履歴として維持する。
+
+| 差分 | 採用した扱い | 判断理由・残る条件 |
+|---|---|---|
+| 1: operatorはhash manifest、HQはdeployed bytes再hash | coverに、各deployed file bytesとmanifestを承認済み制限付き私有経路で渡す方針を追加。HQはmanifest行ごとに受領bytesからSHA-256/sizeを再計算。 | 本部が同一bytesを独立に確認できる。bytes転送が分類/権限上認められないときはmanifestだけで群PASSにせず`received-unverified`。 |
+| 3: kit `.clixml`、HQ `.evtx` | native System/Application `.evtx` exportを正式原票に指定。既存collector `.clixml`は別artifactの補助derivativeと明記し、同じ扱い・hashを混同しない。 | 原event log形式を保持し、変換で失われるschema/metadataを原本として誤認しない。 |
+| 7: packはlocal hash記録、HQは原bytes再hash | pack #7の要求自体はlocal full-hash記録のまま保つ。受領hash recordのfile hashと対象original hashを分離し、original bytesまたは署名/権威sourceの独立attestationがない限り`received-unverified`。 | 推奨: raw CMD1020を送る必要はなく、転送許可があれば再hash用originalをprivate receiptで受領。許可がなければ独立に検証できるattestationを使うまでBLOCKED維持。いずれもCMD1020 BLOCKEDを変更しない。 |
+| 2/4/5/6/8: run/execution linkage | operator/HQ CSVにexecution ID/time欄を追加し、実際にIDがないcollectorは理由付きN/Aを記録。群2のnatural cycleは実stage0 IDと時間窓を明記、群8はissuer計算ID/timeとbyte境界/exception根拠を別参照。 | collectorのlabelやHQ受領時刻を実run ID/実行時刻に代用しない。実行結果の来歴が不足するfileは`received-unverified`。 |
+| 9/10/11: one-file-one-rowとsource evidence | operator/HQ様式を1受領file1行に拡張し、owner/claimを対象別、FLEET snapshot/mapping/sourceを別行とした。manifest trust anchor、artifact kind、declared/computed hash/size欄を設けた。 | 群10の追加sourceが取得不能ならmappingを独立検証済みとは扱わず未検証。collector manifestは原記録として保全し、新CSVの代替にはしない。 |
+| build-out pin表記 | README/cover pinを点検時の最新 `codex/build-out@2b3a9d9f44548fdf45d7ed7ceb512c61014fcee4` へ更新。 | 旧pinから新先端まで同梱kit 10 fileのblob IDは不変。 |
+
+更新対象は送付セットのcover/README、改訂版受入チェックリスト、HQ検証手順、operator/HQ intake CSV、点検記録。upstream原票要求packと出典固定kitの10 fileは内容を変更せず同梱し続ける。これはdocument/form updateであり、実機原票11群は未取得のまま。
+
+### 改訂後の対応状態
+
+- 群3は`.evtx`をrequired original、`.clixml`を明示的な派生補助fileとした。担当者にはnative System/Application channel exportを別途渡してもらう。
+- 群1は、承認済みprivate channelでdeployed original bytesを受け取れるときHQ再hashする。manifestのみの場合は`received-unverified`として区別。
+- 群7の原要求はlocal full-hash recordのままとした。HQでtarget original hashを独立確認できるのはoriginal bytesまたは信頼できる署名/権威source attestationがある場合のみ。hash JSONのtransport hashをCMD1020 original hashと誤認せず、未確認は`received-unverified`。
+- operator/HQ CSVはexecution ID/time、declared/computed bytes、必要時Git blob fieldsを追加し、1 received file 1 rowに展開できる形にした。複数cycleを一つのfileが含む場合の`multiple_cycles`表記とID列挙も追加。
+- 群10はFLEET snapshot、mapping、supporting sourceを個別fileとして要求する。これらのsource追加提供が承認・取得できない場合は検証未完了のままにする。
+- 群8はissuer calculation ID/timeとbody byte boundary/exception evidenceが原recordで確認できる場合にのみfull verificationとする。セット内スクリプトは固定出典維持のため改変していない。
