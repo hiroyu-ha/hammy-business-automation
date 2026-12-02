@@ -382,3 +382,13 @@ HQ `codex/hq-return@28c75735777fcf31be7c4956077579bd56b49ec4`（`codex/returns/h
 - `origin/codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8` はfeat@7d2b909から分岐した、2026-12-01依頼8eed7044と4群返却の別枝。返却群は16–50特別案件、7定期job/CMD1020、queue/B04/B06/51–100、Windows/商業/IDLEの限定調査。多数の現行claim・原票は未取得のままで、固定履歴branch名/tip以外に新たな現行証明はない。
 
 このclarify返却群は**補助的な履歴/未取得証跡として登録簿に含めた**。参照cutoffは8eed7044等であり、より後の本部・部門・原典記録を上書きしない。チェックリスト状態・PASSは変更せず、STOP/HOLD50維持、対外送信なし。
+
+## 2026-12-02 JST — 巡回126: HQによる934検証とclarify項目4の切り分け
+
+HQ `codex/hq-return@7ec27ffbf506b328a5e954bac3aa83524e4d8627`（`codex/returns/hq.md` blob SHAは同commit:pathで識別）を全文実読。証跡とblob詳細は[登録簿](../../sessions/registry.md)参照。
+
+- HQはbuild-out@934eb61の3文書blobと、引用されたHQ@322daの `hq.md` blob `0a330ffe…` が実体一致すると確認。旧build-out@7ef49b5に対する51–100欠落指摘は旧時点の事実で、その後build-out@226e0a2が32ebec16修正を反映したとの記録も原典一致。
+- COREについて、前巡回の記録にはHQ@28c757による文書/様式整合、pin `2b3a9d9…` に対する固定kit 10/10 blob一致、実機原票11群未取得・CMD1020 BLOCKEDが含まれる。今回HQ@7ecで追加のCORE原票/実機結果はなく、巡回125の記録範囲と照合して未反映のCORE所見は見当たらない。
+- clarify-unknowns@d07cf330の返却02内部には固定履歴項目4を確認済みとする記述と未取得リストの重複があり、文書矛盾は継続。別途、元リポジトリへのread-only `git ls-remote` で2026-12-02 13:09:46 UTC時点の `aibf-handoff-20261127` tipが4f72bab、`aibf-audit-20261130` tipが9d8c443と確認した。ゆえにtipの事実は確認済みだが、返却文書の未取得欄の不整合は未訂正のまま。前回の「tip未確認」は当時の記録として読み、本巡回で事実確認を更新した。
+
+Windows原票11群、CMD1020現地状態、job receipt/audit、現行owner/claim、商業正規tracker/最新照合日は未取得。判定変更・PASS格上げなし。STOP/HOLD50維持、対外送信なし。

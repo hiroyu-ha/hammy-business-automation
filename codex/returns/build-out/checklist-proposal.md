@@ -201,3 +201,9 @@ HQが「51–100修正の集約漏れ」としたのは旧 `build-out@7ef49b5294
 HQ `codex/hq-return@28c75735777fcf31be7c4956077579bd56b49ec4`（`codex/returns/hq.md` blob `2c5fee8e38a9bfd66caa1de78d6b12bdee8f14c4`）のCORE検証詳細を記録。固定kitはHQ指定pin `2b3a9d9…` と10/10 blob一致、文書改訂はkitを変えていない。実機原票11群未取得、CMD1020 BLOCKEDのため関連判定は据え置き。
 
 別枝 `codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8` はfeat@7d2b909を基点とした2026-12-01の特別照会返却であり、未取得事項を補助記録として採用する。参照時点が古く、より新しい原典に代わる状態証拠ではない。項目判定変更やPASS格上げなし。STOP/HOLD50維持。
+
+## 2026-12-02 JST — 巡回126のHQ照合（判定据え置き）
+
+HQ `codex/hq-return@7ec27ffbf506b328a5e954bac3aa83524e4d8627` の独立確認を反映。HQ@322da参照blob一致と、51–100欠落が旧build-out@7ef49b5の指摘で226e0a2により解消した記録は原典一致。COREのHQ@28c757検証範囲（文書/様式整合、kit10/10 pinned blob match、実機原票11群未取得、CMD1020 BLOCKED）は巡回125で反映済みで、本巡回に追加のCORE原票/実機証拠はない。
+
+clarify-unknowns返却02の本文と未取得一覧の内部矛盾は残る。一方、元 `hama-skills-md` へのread-only `git ls-remote` で2026-12-02 13:09:46 UTC時点の `aibf-handoff-20261127` tip=`4f72bab9…`、`aibf-audit-20261130` tip=`9d8c443…` を確認したため、branch-tipという事実は確認済みに更新する。返却02の未取得欄訂正は未解消。関連checklist判定は変えずPASS格上げなし。Windows原票11群、CMD1020現地状態、job receipt/audit、current owner/claim、商業正規tracker/最新照合日は未取得。STOP/HOLD50維持。

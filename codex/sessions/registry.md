@@ -449,3 +449,30 @@ fetchで `origin/codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8
 | 10–12: Windows/commercial/IDLE | `ccc8589c4e5fc772719e2d57dea8f46864193343` | `codex/returns/04-core-commercial-idle.md` / `b3bd2e08367619e43e9f36cb759e918d2113ca7a` | Windows原票11群はすべて未取得、商業追跡表名/所在/照合日は未取得、取得したHQ masterではIDLE定義/報告なし（HQ外不存在は未確認）。 |
 
 最後のtip更新 `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`（親ccc8589）は返却02の固定履歴箇所2行を修正し、branch APIの確認を反映。返却先端時点での作業元SHAは `8eed7044…`。依頼と返却は明示的に `codex/clarify-unknowns` の返却路にある。**本build-outの対象には補助的な履歴・未取得記録として含める**が、返却は2026-12-01/参照cutoff時点の調査であり、より後のDrive/GitHub/HQ記録より優先する最新業務状態としては扱わない。更新済み事項（例: fixed-history branch/tip）だけは同一原典refの後続証跡と突合して有効範囲を区切る。STOP/HOLD50維持、対外送信なし。
+
+## 2026-12-02 JST — 巡回126: HQによる934検証とclarify branch項目4の原典照合
+
+開始時 `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` 成功後の先端を基準にした。HQ `codex/hq-return@7ec27ffbf506b328a5e954bac3aa83524e4d8627` の `codex/returns/hq.md` blob `72941edf5294575351e3369b3ffad799105929f0` を実読した。HQ対象はbuild-out@934eb61とclarify-unknowns@d07cf330。作業前のbuild-out先端は `29395749c406494892385fc0e5955c37ea2afc81`。
+
+### HQによる934eb61の独立検証
+
+HQ@7ec27ffは build-out@`934eb61cf98794ee7fc8167c94b2ee545e111749` の集約3ファイルを実読したとし、それらのblobを `FINAL-v2.md` `de93c7d89f9c041d44d608639b62ccb6cb5da779`、`checklist-proposal.md` `745df51f6f04bc406d56739aadbee2e4ae87864c`、`registry.md` `b98152d938d58891680c2794b8ca436ddb2e5884` と記録。`codex/hq-return@322da61760a00ea220ea9ecce6d93016c1229060` が引用した `codex/returns/hq.md` blob `0a330ffe221b9ba6d2280512ae51c478026b0b4e` もref/path実体と一致するとした。
+
+旧集約 `7ef49b5…` での事業51–100修正返却欠落指摘と、その修正返却 `codex/businesses-51-100-return@32ebec163f727e69b933ff67178ce26bc987b5cb` を `codex/build-out@226e0a216013fd99222af274651986bdcf7e396a` が取り込んだとの記録について、HQは原典と一致と確認。job対象1件の限定、B63/B86/B96/B97の版未確定、receipt/audit・現行claim等の未取得はそのまま。934の旧時点の不備と226での解消を分ける記載は現在のbuild-out@293957にも保持されている。
+
+CORE検証の網羅性を再照合した。巡回125で記録済みのHQ検証（HQ@28c757の巡回123結果）には、f3fc1c0の文書・様式内整合、指定pin `2b3a9d9…` に対する固定kit10ファイルの10/10 blob一致、kit未変更、native `.evtx` と補助 `.clixml` の区分、Windows原票11群未取得、手順未実行、CMD1020 BLOCKEDが含まれる。今回取得したHQ@7ecの巡回125はその後の934検証とclarify枝の確認であり、COREに対する追加の実機証拠や追加の未反映CORE findingはない。現行FINAL-v2/registry/proposalには前記範囲が既に記録済み。原票/実機状態は引き続き未取得。
+
+### clarify-unknownsのitem 4: 文書矛盾とbranch refを分離
+
+HQ@7ecは `codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8` の返却02が本文で「確認済み」とする一方、末尾未取得一覧にも同項目を残す不整合を指摘し、同時点ではbranch-tip関係も独立確認していなかった。返却02の実blobは `5fdb5184cf707299728e1dd0c491df254c274f7a`。このテキスト上の矛盾は実在し、返却側をこの集約作業で修正していない。
+
+事実確認として、元リポジトリ `https://github.com/hiroyu-ha/hama-skills-md.git` に対するread-only `git ls-remote` を実行。2026-12-02 13:09:46 UTCの観測出力は以下のrefを返した:
+
+- `refs/heads/aibf-handoff-20261127` → `4f72bab9b7389f6a0d242f4a01ab73cb4ef187c3`
+- `refs/heads/aibf-audit-20261130` → `9d8c44308c0799571e99b783997457dfb8840329`
+
+したがって観測時点における「handoff branch名」と「4f72babがそのbranch tipか」という原典事実は確認済み。これは `codex/clarify-unknowns` 自身のtip `d07cf330…` とは別リポジトリ/別refであり、混同しない。ただし返却02本文と同じ返却の未取得リストが相互矛盾するという記録品質上の不整合は残るため、同文書の全項目を無条件に整合済みとは扱わず、返却側の未取得一覧の訂正待ちは未解消として残す。
+
+branch provenance/contentについては従前記録を補正: clarify-unknownsは初期feat `7d2b909…` から分岐し、依頼 `8eed7044…` と4群返却を含む別枝。d07は現在fetchしたcodex/clarify-unknowns refの先端。1–3はB35/44、B41/45、B20の原票未取得、4–6は固定版と当時job/CMD1020、7–9はqueue/B04/B06/B73、10–12はWindows/商業/IDLEを扱う限定返却である。枝は補助的な履歴・未取得記録として集約対象。既存の巡回125記載「4f72bab branch/tip関係は独立確認できていない」はHQ@7ecまでの当時評価として保存し、本巡回のread-only ref照合によりその事実部分を更新する。返却02内部の矛盾自体は未解消。
+
+判定変更・PASS格上げなし。STOP/HOLD50維持。job変更・新設なし、対外送信なし。未取得のWindows原票11群、CMD1020の現地状態、job receipt/audit、現行owner/claim、商業正規tracker/最新照合日は維持。
