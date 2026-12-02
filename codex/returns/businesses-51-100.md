@@ -972,3 +972,44 @@ STOP/HOLD50維持。対外送信なし。定期jobの変更・新規作成・再
 ### やりのこしたこと
 
 **やりのこしたことは？** `1e598`後の当部門返却差分（今回の巡回133追記を含む）に対するHQ独立検証、B63/B86/B96/B97のoverlay原本・履歴・適用記録と現owner/claim原票の権限ある経路での取得、その後の版・owner確定が残っています。50事業の最新status/確認日/source/next action、job receipt/audit等も原票未取得です。依頼文面は送信していません。
+
+## HQ巡回134反映・自己点検 — 2026-12-02 JST
+
+### 実読した資料・取得時点
+
+作業開始時に `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行し、HQ `codex/hq-return@58f78df2e40a7eb998b957cbe9469b360fd6e3cd`、当部門 `codex/businesses-51-100-return@0aa96a4e74daeb0b1306241da64982712dd490d8`、build-out `codex/build-out@8c91268fa8c417a5cc5130ea5296cf2a88e4f052` を取得しました。
+
+| 実読資料 | 読めた範囲 |
+|---|---|
+| HQ `codex/returns/hq.md` at `58f78df2e40a7eb998b957cbe9469b360fd6e3cd` (blob `560c0c44dea31bff2d993170cef1ae65ccfadfb5`) | 巡回133の取得・対象・部門別結果・限界・残件（686–709行）を実読。事業51–100の該当行は697行。 |
+| 当部門 `codex/returns/businesses-51-100.md` at `0aa96a4e74daeb0b1306241da64982712dd490d8` (blob `614485bcd84f4e3aedc2c9e8a0f9f832501b953b`) | 巡回133節と、その中のB63/B86/B96/B97原票・owner・取得経路の4行を実読。HQ検証範囲の時点記載も確認。 |
+| 当部門差分 `aa6b4559cb0f59db4dbf5596e15641a34832a59` → `0aa96a4e74daeb0b1306241da64982712dd490d8` | 返却ファイルの全差分（43行追加）を確認。HQ巡回133の対象先端aa6bと今回取得先端0aa96を区別。 |
+
+### HQ検証範囲の更新
+
+| 対象 | 最新HQ所見 | 検証限界・現時点 |
+|---|---|---|
+| `923f2113ee3ce78599c24e2bbedb87c63a8050fb` → `1e598519bab2624f62f52f4af63219564b8ddcdd` | HQ巡回132（`10f6ea4…`）が38行差分を「一致（文書範囲）」と判定。 | 文書内の時点・留保の確認に限る。B63/B86/B96/B97のoverlay原本・履歴・適用判断、現owner/claim等は未取得。 |
+| `1e598519bab2624f62f52f4af63219564b8ddcdd` → `aa6b4559cb0f59db4dbf5596e15641a34832a59` | HQ巡回133（`58f78df…`）は返却blob `cd4baee1acf0f4e5c40d2fec745697ad1ecc34d8` と37行差分を読み、**一致（過去HQ判定の範囲修正）**と判定。aa6bが1e598以後を未検証と記録し、4件の証跡未取得を維持した点を確認。 | これは文書上の範囲区分の検証。原票取得・現況確認・4事業の版やowner確定を意味しない。 |
+| `aa6b455` → 現先端 `0aa96a4e74daeb0b1306241da64982712dd490d8` | `0aa96a4…`はHQ巡回133の取得先端より後の当部門差分（43行追加）。**HQ未検証**。本巡回134追記も作成後は未検証となる。 | HQが検証したaa6bの文書差分と、そこから先の0aa96a4の更新を混同しない。 |
+
+**時点訂正:** 前節の「1e598以後の当部門差分はHQ未検証」は、HQ@58f巡回133がaa6bを検証する前の状態記録です。現在はaa6bまでの文書差分が限定検証済みで、その先の0aa96a4以降がHQ未検証です。先行HQが示した検証限界（業務原票・現owner/claimの未取得）は変わりません。
+
+### B63・B86・B96・B97の証跡・持ち主・取得経路
+
+HQ巡回133に4事業の新しい原票、現owner/claim行、担当者名、revision履歴、適用判断はありません。従って前節で特定したDrive ID・必要証跡・役割別経路は最新HQ確認後も変更なしで、全項目を未取得として維持します。氏名やアクセス権を推測で補いません。
+
+| 事業 | 必要証跡（未取得） | 持ち主・取得経路（最新確認） |
+|---|---|---|
+| **B63** | v81 JSON行63に記載のv54 overlay（Drive ID `1NyRp4oLd9PmtChT7rW7jkFmw3YDvrgvz`）本文・revision IDs/日時、index行63の採用/適用判断、v69/v78との関係、現owner/claim台帳行、doc_convert v2の正規repo/commit/hashと権利付き元資料locator。 | HQ/portfolio overlay-index custodianが版・履歴・適用根拠を特定。HQ/事業owner台帳custodianが現ownerを特定した後、現owner/doc_convert custodianから許可済みread-only Drive/repo経路で原票取得。担当者名・アカウント未取得。 |
+| **B86** | v81行86のv41本文（Drive ID `1ZCWVJz0curoiljWdMGtoMKtphGCNpDBs`）・revision、audit86_v40、v43 priority/matrixのB86行、v41がv40 semantic HOLDを継承しv43 P3とする適用判断、現owner/claim台帳行。 | HQ/portfolio overlay-index custodianがv41/v40/v43の結合根拠を特定。HQ/事業owner台帳custodianが現ownerとsemantic QA記録custodianを特定後、各custodianからID/行/版つき原本・revisionをread-only取得。担当者名・アカウント未取得。 |
+| **B96** | v81行96のv43 matrix/overlay（Drive ID `1AZA3chp4Jh8uM_kWNHzKATDBK4zTjral`）・B96行・履歴、audit96_v26、queue v34のB96行と版対応record、現owner/claimおよび実環境受入原票。 | HQ/portfolio matrix custodianがv43行96・履歴を特定。HQ/事業owner台帳custodianが現ownerと受入記録custodianを特定後、v43/v26/v34の正規locator・行ID・revisionをread-only照合。担当者名・アカウント未取得。 |
+| **B97** | v81行97の正式overlay/直接実装原本（索引に関係するDrive ID `10lR7UXIq1XCf1qgp9TFMFVWVWuLeAI0S`）・履歴、commit/tag/hashとacceptance record、private correction candidateの採否判断record。 | HQ/portfolio overlay-index custodianとHQ/事業owner台帳custodianが現実装owner・受入責任者・candidate保管者を特定。承認済み非公開経路で原本・registry/hash・判断recordを照合。担当者名・アカウント未取得。 |
+
+HQ所見はこれら4件のlatest overlay版を確定せず、前返却の未取得扱いを支持します。Drive ID/v81の索引記載を現行版の証明とは扱いません。依頼文面は送信していません。
+
+STOP/HOLD50維持。対外送信なし。定期jobの変更・新規作成・再送、商業実行、checklist判定変更なし。顧客非公開情報・個人情報・認証情報を追記せず、「移行済み」「完了」の主張もしていません。
+
+### やりのこしたこと
+
+**やりのこしたことは？** B63/B86/B96/B97のoverlay原本・revision history・適用判断、現owner/claim原票の取得と独立照合が残っています。50事業の最新status/確認日/source/next action、job receipt/audit、未取得横断証跡も原典未取得です。今回の巡回134追記・コミット以降の差分に対するHQ独立検証も未了です。依頼文面は送信していません。
