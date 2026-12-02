@@ -457,3 +457,42 @@ FINAL-v2の前段（行345）には旧状態として「修正/明確化も未�
 指定build-out commitは2026-12-02 21:37:16 JST、fetch時のHQ最新先端は `codex/hq-return@322da61760a00ea220ea9ecce6d93016c1229060`（21:39:34 JST）だった。したがって226e0aが参照するHQ `f1ced36…` より後のHQ巡回123追記（CORE改訂様式の検証結果）はこの時点のbuild-outには未反映。これは32ebecの修正反映とは別の後続差分で、最新HQ結果をbuild-outへ再集約する際に追加確認が必要。
 
 未取得原典は引き続き未取得。STOP/HOLD50維持、対外送信なし、定期job変更・新設なし。
+
+## 独立検証 — 巡回125（2026-12-02 JST）
+
+開始時に `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行。最初の接続はHTTP 503で失敗したため同じfetchを再試行し、成功した取得状態を基準にした。指定先端は `codex/build-out@934eb61cf98794ee7fc8167c94b2ee545e111749`、`codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。fetch時のHQ先端は `codex/hq-return@28c75735777fcf31be7c4956077579bd56b49ec4`。
+
+### build-out@934eb61 の全文実読と原典照合
+
+934先端の集約本文3ファイルを全行実読し、前回集約との差分も確認した。
+
+| 実読ファイル（934先端） | blob SHA | 照合結果 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `de93c7d89f9c041d44d608639b62ccb6cb5da779` | 巡回124節はHQ返却と51–100修正の根拠を列記。 |
+| `codex/returns/build-out/checklist-proposal.md` | `745df51f6f04bc406d56739aadbee2e4ae87864c` | 同じHQ根拠に紐づけ、項目判定を変更せずPASS格上げなしと記録。 |
+| `codex/sessions/registry.md` | `b98152d938d58891680c2794b8ca436ddb2e5884` | 巡回124の部門別証跡、対象範囲、未取得事項を記録。 |
+
+**HQ返却322daの反映:** build-outは `codex/hq-return@322da61760a00ea220ea9ecce6d93016c1229060` と `codex/returns/hq.md` blob `0a330ffe221b9ba6d2280512ae51c478026b0b4e` を参照している。実際に `322da` の当該pathのblobを照合し、一致した。記載された検証範囲は、事業51–100 `32ebec163f727e69b933ff67178ce26bc987b5cb` /返却blob `def158141856c550fe9ab3c1cfbedc17af2b9f65` の修正確認、CORE様式改訂の文書確認、および当時のbuild-outに対する時点区分で、HQ返却の内容と一致する。
+
+**51–100修正取りこぼし:** 934の3ファイルはいずれも、旧集約 `7ef49b5…` での未反映指摘と、後続集約 `226e0a2…` での解消を区別している。原典の `32ebec16` と返却blob `def15814…` を実物と照合した。対象jobは51–100のID `6b05b6cd1e708191a9afb52a252cdfbe` の1件に限定され、全体7 jobと混同しない。B63/B86/B96/B97はoverlay版との対応未確定として残る。receipt/audit、4件の版対応を確定するoverlay原典・履歴hash、現行status/owner/claimも未取得扱いである。934の説明に取得済みと誤読させる記載やSHA不一致は見つからなかった。旧集約の取りこぼしが226e0a2で解消したという記録は原典と一致する。
+
+### clarify-unknowns@d07cf330 の出所・内容
+
+Gitの親子履歴とtreeを確認した。d07は `8eed7044abd0752c38e08021fc1eacc5970c913e` を祖先に持ち、要求書 `codex/requests/20261201-clarify-unknowns.md`（d07 tree上blob `a93f9e090540966bd610817ab933bd82910ee2c6`）および4件の部門別返却を含む。4返却のblobは次のとおり。
+
+| ファイル | d07 tree上のblob SHA | 範囲 |
+|---|---|---|
+| `codex/returns/01-businesses-16-50.md` | `7de2ef93f201f197e5e2778fbb2fa96b5338f559` | 事業16–50の不明事項と未取得原票。 |
+| `codex/returns/02-history-jobs-cmd1020.md` | `5fdb5184cf707299728e1dd0c491df254c274f7a` | ブランチ履歴、定期job、CMD1020の確認範囲と未取得事項。 |
+| `codex/returns/03-ops-research.md` | `e02a2d7d33849ec9a6a84441dc4bfaeee7191836` | 運用・研究事項の確認範囲と未取得事項。 |
+| `codex/returns/04-core-commercial-idle.md` | `b3bd2e08367619e43e9f36cb759e918d2113ca7a` | CORE、商業、IDLEの確認範囲と未取得事項。 |
+
+返却本文は未確認の原票や現状を推測で埋めず、job状態・配信結果、Windows原票、owner/claim等を未取得として区別している。指定されたブランチ名と二つのcommitについては、公開GitHubの枝名検索とcommit参照で記載commitの存在を確認した。ただし枝名検索で先端SHAまでは取得していないため、`4f72bab…` が `aibf-handoff-20261127` のtipであるという関係は独立確認できていない。一方、d07内の `02-history-jobs-cmd1020.md` は本文で項目4を確認済み（同branchのtipを `4f72bab…` とする）と記載する一方、末尾の未取得一覧に同じ項目4を残している。さらに同じ返却内で「未取得なし」とする本文とも矛盾する。これは返却文面内の整合不良であり、今回のHQ作業で修正していない。実際のbranch tipと項目4の状態は未確定として扱う。
+
+934の集約3ファイルには `d07cf330…` の先端SHAまたは同branchの4返却への明示的な参照は見当たらなかった。よってclarify-unknownsの記録は今回独立して出所・内容を確認したが、934への取り込み済みとは扱わない。未取得事項は未取得のまま。チェックリスト判定は変更していない。STOP/HOLD50維持、対外送信なし、定期jobの変更・新設なし。
+
+### やりのこしたこと
+
+- clarify-unknowns返却02の「項目4確認済み」と未取得一覧の矛盾を、返却作成側が整合させること。HQは元返却を変更していない。
+- clarify-unknowns@d07cf330と4返却をbuild-outへ明示的に反映するかは、構築側の集約待ち。
+- job管理画面の個別状態・receipt/audit、Windows原票、現行owner/claim等は引き続き未取得で、今回の確認で解消していない。
