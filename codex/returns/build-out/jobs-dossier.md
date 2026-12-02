@@ -503,3 +503,21 @@ peek時刻は05:07 JST。latest_resultは各latest runと一致し、failure表�
 時刻の列はすべてUTC（秒以下はAPI表示を短縮）。取得時点では12月3日付のlatest runは7 IDいずれにも表示されず、当日発火の確認はなし。これはlatest-only情報であり、当日全履歴を網羅した結果ではないため「当日発火なし」と断定しない。run重複はrecipient側stable business/idempotency keyで独立照合しておらず未確認。配信receipt、recipient受領/適用記録、schedule/settings変更履歴、全run historyも未取得。閉じるには既存7 IDの管理画面Run history・settings audit・delivery/receipt画面と、宛先側run/message IDおよび冪等key監査が必要。
 
 作業はpeekのみ。job新設・変更・改名・再有効化・手動実行・再送なし。
+
+## 2026-12-03 05:53 JST — 既存7 IDのread-only再確認（巡回168）
+
+2026-12-02 20:53:26 UTC（2026-12-03 05:53:26 JST）に既存7 IDを個別peekした。6件enabled/active、集中job `6b0637c0d84c81918b39426079e2bdbe`のみdisabled/finished。表示latest runは次のとおり。全件で`last_run.recorded_status=completed`、`latest_result.run_id`一致、`is_failure_message=false`、`delivery_status=unknown`。時刻はUTC。
+
+| job ID | latest run ID | scheduled → started → completed | 状態・次回表示(JST) |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | `c3b5b8f2-3ffc-8331-b861-48f003a4fccc` | 12-02 12:00 → 11:58:46.714 → 12:01:52.870 | active/enabled; 12-03 09:00 |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | `f5378273-ee14-832f-880a-2096a7c8d431` | 12-02 20:09:49 → 20:09:10.533 → 20:12:51.937 | active/enabled; 12-03 06:09:49 |
+| `6b0637c0d84c81918b39426079e2bdbe` | `5159a553-8018-8332-a65a-06faa58a1a75` | 11-30 14:00 → 14:01:48.171 → 14:07:57.064 | finished/disabled; 次回なし |
+| `6b0613a89ce081918c5eafe9357893c6` | `b45aece3-3484-8326-811a-2f88f4592fda` | 12-02 12:30 → 12:33:15.289 → 12:37:07.667 | active/enabled; 12-03 09:30 |
+| `Automation_ef584e3760788191bc70294b263500b4` | `22178f02-ec7c-832b-badd-2929b36229ec` | 12-01 23:00 → 23:03:43.927 → 23:07:45.190 | active/enabled; 12-03 08:00 |
+| `6b05ba93e590819189c44d2e0b766710` | `38266c06-2bec-832b-8776-73ec72620f1c` | 12-02 12:00 → 11:58:06.084 → 12:00:16.923 | active/enabled; 12-03 09:00 |
+| `6b05900f418481918dd2d08bec65ef5a` | `23d35185-2054-832a-9f72-e2595a7c0672` | 12-02 20:45 → 20:47:52.037 → 20:50:07.763 | active/enabled; 12-03 06:45 |
+
+取得時点で当日JST 05:45のlatest runはID `23d35185…`としてcompleted表示、結果run IDも一致。ほか6件のlatest runは前回と同じで、新しい当日run表示なし。ただしlatest-only peekのため当日全発火の網羅とは扱わない。receipt/recipient受領statusは全件unknownで、冪等キーによる重複照合も未実施。必要な取得物は7 IDの管理画面Run history全件、schedule/settings change audit、delivery/notification receipt ID・status・宛先・時刻、recipient側message/receiptと適用/拒否記録、stable business/idempotency keyによる重複audit。持ち主はHQ automation管理者および宛先側custodian。
+
+read-only peekのみ。job作成・変更・改名・再有効化・手動実行・再送なし。

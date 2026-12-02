@@ -632,3 +632,14 @@ B1巡回159返却（`businesses-1-15-return@036477b2afc2dea92a127ba561d85179ba3e
 - **復旧:** このpeekに復旧イベントの履歴は含まれないため未確認。
 - **操作:** 読み取り専用。作成・変更・再有効化・手動実行・再送なし。
 - **7日安定:** 認定しない。7日連続の発火網羅・結果回収・receipt・独立重複照合が不足。
+
+
+### 2026-12-03 05:53 JST — 巡回168、既存7 job実測追記
+
+- **時刻・入力:** 2026-12-02 20:53:26 UTC（2026-12-03 05:53:26 JST）、既存7 exact IDを各1回read-only peek。
+- **状態:** 6件active/enabled、11月集中job `6b0637c0d84c81918b39426079e2bdbe`はfinished/disabled。周期と次回表示はjobs-dossier巡回168表を参照。
+- **発火・結果:** `6b05900f418481918dd2d08bec65ef5a`でrun `23d35185-2054-832a-9f72-e2595a7c0672`（scheduled 2026-12-02 20:45:00Z、started 20:47:52.037462Z、completed 20:50:07.763476Z）を再確認。latest result ID一致、recorded status completed、failure表示なし。残る6件は前回と同じlatest run。
+- **当日網羅:** latest-only表示で他の12月3日runは見えなかったが、全履歴は未取得のため当日発火が他に無いとは断定しない。
+- **配信・重複:** delivery statusは7件すべてunknown。recipient receipt/適用記録および宛先側stable keyによる重複照合は未取得。重複は未確認で、「なし」としない。
+- **復旧・操作:** peekに復旧履歴はなく未確認。読み取り専用のみで、jobの作成・変更・改名・再有効化・実行・再送なし。
+- **7日安定:** 認定しない。7日連続の発火網羅・結果回収・delivery receipt・独立重複照合が揃っていない。

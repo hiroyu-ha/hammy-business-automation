@@ -458,3 +458,13 @@ STOP/HOLD50維持。
 HQ `ed123faff1e4a714f046f54623a56fc914720992` / `codex/returns/hq.md` blob `699e08c72200efbda6440f8838de2c0ec5b02526`の巡回167を実読。B1 `751e43f…`、B16 `6bd7a73…`、B51 `cccb4a6…`、商業`e34db85…`、CORE `1951321…`の文書/path/blob照合を確認し、当該返却の証跡参照をFINAL-v2/registryへ追記した。これは文書/Git参照範囲の検証で、チェックリスト原典判定の再審査や実業務原票確認ではない。
 
 再fetchで後着したB16巡回168 `9132212…`、B51巡回168 `33bc58b…`、商業`747f980…`（commit subject巡回167・本文168）、CORE巡回168 `ccc76b8…`も本文差分を実読し証跡を同期した。4件はいずれもHQ巡回167 cutoff後着。項目状態は本体同期を維持し、今回の判定変更・PASS格上げは0件。新しい業務原典も確認していない。STOP/HOLD50維持。
+
+### 巡回168 — 証跡参照同期（判定不変）
+
+開始時refを再fetchして実読した新差分は、B1巡回168 `codex/businesses-1-15-return@f01e196bb784d168457a78f11a48cfc724bf2482` / `businesses-1-15.md` blob `449b68e4bfd87bef0fff7bd61e51fa52494eef90`、B16巡回169 `@b650aaecdf109d31dc3995f3c7dc08e679b33183` / `businesses-16-50.md` blob `b1702577fc24a801f07c28eac8f62f232e02aed3`、CORE巡回169 `@18c37b1ccb5fc60645bdcffd3f82cc58648809f3` / `core.md` blob `22761633e27617bfb13fe9669b62eacf537fc4ec`。B51 `33bc58b…`と商業`747f980…`は前回集約時点から先端不変で、既に巡回168証跡を同期済み。HQ167対象の旧先端と今回先端の差を保ち、後着をHQ検証済みとは記録しない。
+
+本体判定同期のまま維持。項目判定変更・PASS格上げ0件。原典照合による新たな判定根拠なし。STOP/HOLD50維持。
+
+### HQ巡回168・後着巡回169証跡（判定不変）
+
+HQ `8d9b4b2c9b5f3f010762f7c9705b5ee2636ba248` / `hq.md` blob `5ff7c142add7c28edf24a56defecd04df07e1919`の巡回168を実読。HQ168はB16 `9132212…`、B51 `33bc58b…`、商業`747f980…`、CORE `ccc76b8…`を文書/Git参照照合し、到着後B1 `f01e196…`も照合対象に追加。今回さらに後着したB16 `b650aae…`、B51 `0d8ffd0…`、商業`f88c8b9…`、CORE `18c37b1…`は本文/差分を実読したがHQ168 cutoff後着。参照のみ追補し、項目判定変更・PASS格上げ0件。本体同期を維持。STOP/HOLD50維持。

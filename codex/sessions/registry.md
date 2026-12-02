@@ -1239,3 +1239,27 @@ push前の`git ls-remote`と全ref fetchで以下の移動を確認し、移動�
 同再fetch時のさらに新しい部門tipも実読した。B16 `9132212c2e71098d49c442b0a574436b8a25f610`、`businesses-16-50.md` blob `73ffd92bd5dcf9a0a16079f72f70ea127e68c64a`は巡回168で、B20/B35/B44/B41/B45原票・current row/owner/claimの未取得を維持。B51 `33bc58bff1f949112dc51819d17ca8dc80ebc2ec`、`businesses-51-100.md` blob `6246041c8f16503eeb60f3eea9093d0d04ef2124`のcommit差分はHQ166参照を訂正・明確化する3行のみで、新たな業務原票はない。B51旧未取得（B63/B86/B96/B97、B73、全50 item08）とHOLD50を維持。商業`747f9801871071c6b4ed3c27b71c108ac5cf4510`はcommit subject巡回167、本文巡回168。main blob `499791f3f636625377a9be28efe6aa14a796cb91`、handoff `40bbd0e076e3d0ac71bf3ab3b03990e678dae4a2`、division `d56cf8b976e9ef54f7f7d49a5df6052b930a7ce0`。内容はHQ166/c64参照の反映とtracker/担当/照合日未取得の再確認で、本文番号とcommit subjectの差は未解消。CORE `ccc76b8f100981ce6e18404745c4a29de3bf3cf3`、`core.md` blob `679e93c7fe06fb7014426403e2ba597ca78c498f`は巡回168で、Windows原票11群・現任custodian/claim/ACL・private転送承認未取得、CMD1020 BLOCKEDを維持。これら4つの新tipはHQ巡回167の列挙後着であり、HQ未検証。
 
 HQ巡回167はさらに、c64 FINAL-v2がB51 `78732b5…`を登録したと記す一方、同一c64のregistry blob `9b7a3fb…`にはB51巡回166行が見つからないと確認している。registryの該当箇所も直接照合し、この差を未解消の歴史的記録差として記載する。今回のregistry更新は新しい巡回166/167記録を追加して現行索引を補うが、c64当時の欠落を遡って消したとはしない。
+
+### 巡回168 — 再fetch時点の返却先端と読了状態（2026-12-03 JST）
+
+開始時`git ls-remote`/fetchでHQ167 `ed123faff1e4a714f046f54623a56fc914720992`、build-out `79cdb375978acac6a66d406c57697020ee755f07`、B1 `f01e196bb784d168457a78f11a48cfc724bf2482`、B16 `b650aaecdf109d31dc3995f3c7dc08e679b33183`、B51 `33bc58bff1f949112dc51819d17ca8dc80ebc2ec`、商業`747f9801871071c6b4ed3c27b71c108ac5cf4510`、CORE `18c37b1ccb5fc60645bdcffd3f82cc58648809f3`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`を確認した。
+
+| 部門 | 先端と実読path/blob | 確認結果・検証境界 |
+|---|---|---|
+| HQ | `ed123fa…`; `codex/returns/hq.md` / `699e08c72200efbda6440f8838de2c0ec5b02526` | 巡回167節にて部門167先端5件（B1 `751e43f…`、B16 `6bd7a73…`、B51 `cccb4a6…`、商業`e34db85…`、CORE `1951321…`）の文書/path/blobを検証。業務原票・現claim・配信・実機検証ではない。 |
+| B1–15 | `f01e196bb784d168457a78f11a48cfc724bf2482`; `codex/returns/businesses-1-15.md` / `449b68e4bfd87bef0fff7bd61e51fa52494eef90` | 巡回168 self-check節を実読。HQ167対象`751e43f…`より後着でHQ未検証。B04/B06 owner/claim・取引原票、job全履歴/receipt/audit、CMD1020全ACK等に新原典なし。Git返却の到着と部門task画面状態は別。 |
+| B16–50 | `b650aaecdf109d31dc3995f3c7dc08e679b33183`; `codex/returns/businesses-16-50.md` / `b1702577fc24a801f07c28eac8f62f232e02aed3` | 巡回169節を実読。前先端`9132212…`の巡回168返却を引き継ぎ、B20/B35/B44/B41/B45のcurrent row/key・named owner/claim・業務原票未取得。新原票なし。HQ167対象`6bd7a73…`以降の返却でHQ未検証。 |
+| B51–100 | `33bc58bff1f949112dc51819d17ca8dc80ebc2ec`; `codex/returns/businesses-51-100.md` / `6246041c8f16503eeb60f3eea9093d0d04ef2124` | 巡回168 ref訂正差分（3行）を前回読了。現在先端は不変で新規差分なし。B63/B86/B96/B97、B73、全50 item08の原票未取得、HOLD50維持。 |
+| 商業 | `747f9801871071c6b4ed3c27b71c108ac5cf4510`; main `499791f3f636625377a9be28efe6aa14a796cb91`; handoff `40bbd0e076e3d0ac71bf3ab3b03990e678dae4a2`; division `d56cf8b976e9ef54f7f7d49a5df6052b930a7ce0` | 前回読了した巡回168本文が現先端。先端不変、新規差分なし。正規tracker・custodian/実担当・最新照合日未取得。commit subject巡回167/本文巡回168の不一致継続。 |
+| CORE | `18c37b1ccb5fc60645bdcffd3f82cc58648809f3`; `codex/returns/core.md` / `22761633e27617bfb13fe9669b62eacf537fc4ec` | 巡回169節を実読。Windows原票11群、custodian/claim/ACL/private transfer未取得、CMD1020 BLOCKED。HQ167対象`1951321…`より後着、HQ未検証。 |
+| clarify | `d07cf330…`; `codex/returns/02-history-jobs-cmd1020.md` / `5fdb5184cf707299728e1dd0c491df254c274f7a` | tip本文と末尾未取得の矛盾は今回も訂正commitなし。未訂正。 |
+
+HQ巡回167の独立文書/Git照合対象は部門167先端まで。build-out `79cdb37…`はB16/B51/商業/COREの巡回168後着表を含むが、今回のB1巡回168、B16巡回169、CORE巡回169を含まない。構築巡回168集約は開始時未着。判定変更・PASS格上げなし。STOP/HOLD50維持。
+
+### push前再fetch — HQ巡回168検証と部門巡回169後着（2026-12-03 JST）
+
+push前に全対象refを再`ls-remote`/fetchしたところ、HQは`8d9b4b2c9b5f3f010762f7c9705b5ee2636ba248`（`codex/returns/hq.md` blob `5ff7c142add7c28edf24a56defecd04df07e1919`）へ進み、巡回168独立照合を追記していた。HQ168本文ではB16 `9132212…`、B51 `33bc58b…`、商業`747f980…`、CORE `ccc76b8…`を文書/path/blobの対象として照合。また、到着後B1 `f01e196…` / blob `449b68e4bfd87bef0fff7bd61e51fa52494eef90`の巡回168節を読んでHQの文書/Git照合対象に追加したと明記。よってHQ167は部門167各先端、HQ168は上記5部門の巡回168先端を文書/Git参照の範囲で検証した。いずれも業務原票・実機・current owner/claim・recipient receiptの独立確認ではない。
+
+さらに後着した最新返却を実読: B16巡回169 `b650aaecdf109d31dc3995f3c7dc08e679b33183` / `businesses-16-50.md` blob `b1702577fc24a801f07c28eac8f62f232e02aed3`（特別5件の未取得を再点検、新業務原票なし）、B51巡回169 `0d8ffd0e170c3fe0cc3b533da21406adadead1af` / `businesses-51-100.md` blob `b67fa71988c4f65b3ea2aa31b0a6bdca53c53cc9`（locator/取得役割と不足証跡の一覧を補足、B73・item08等の現行原票未取得、HOLD50維持）、商業巡回169 `f88c8b9607862c81b211709fe01d12e82c6752e5` / main `e4a369ff6c745d39993ff50e03898ef2836f669c`、handoff `6ea67fc1375fcd811805a25490442ca5a676dc17`、division `9447061647090436a9ee2fc678ef95fde6095f50`（HQ167/build-out167参照を更新、tracker/担当/最新照合日未取得。最新commit subject/sectionはいずれも巡回169で一致）、CORE巡回169 `18c37b1ccb5fc60645bdcffd3f82cc58648809f3` / `core.md` blob `22761633e27617bfb13fe9669b62eacf537fc4ec`（Windows11群未取得・CMD1020 BLOCKED）。これら4先端はHQ168 cutoff後着のためHQ未検証。商業の古いe34/747 commit subjectと本文番号の食い違いは履歴として残るが、現在のf88の巡回169見出し・subjectは一致。
+
+今回のbuild-out対象は開始時の最新集約`79cdb37…`の後続追記。独立したbuild-out巡回168専用commitは取得時点で未着。STOP/HOLD50維持。判定変更・PASS格上げなし。
