@@ -499,3 +499,51 @@ build-out `jobs-dossier.md` の既存7 IDとCORE返却の取得計画を照合�
 Windows原票11群は引き続き未取得、CMD1020 BLOCKED、PASS格上げなし。STOP/HOLD50を維持。対外送信なし、定期job変更・新設・再送なし、mainへのpushなし。画面下部の古い未送信キュープレビューには触れていない。
 
 **やりのこしたことは？** Windows原票11群の承認済みprivate受領とfile単位の検証、S01/queue/receiverのcurrent claim/owner原票、既存7 jobのreceipt・全履歴・設定/deactivation audit・downstream run/key linkageを権威sourceからread-only取得することが残る。いずれもsource locator/認可または原票が得られておらず、現状値は未取得。今回の追記とCORE `47ff0ea6…`以降の差分はHQ未検証で、HQ巡回137の独立結果およびbuild-outでの本巡回追記集約待ちである。STOP/HOLD50を維持し、推測で補完しない。
+
+## 2026-12-03 — HQ巡回136の再実読・巡回137集約照合（巡回139）
+
+### HQ原典と検証境界
+
+作業開始時にHQ `codex/hq-return@af20cc66d140f05a5cf73b390bfbc9b14efe05e9`、build-out `codex/build-out@c8a595836628f63e674e991609de7d4c3d9a8cb2`、CORE `codex/core-return@f7448a82c09e0094d74ff5e1606bbc51229a3b6e` をfetchし、remote-tracking refsが指定SHAと一致することを確認した。HQ返却 `codex/returns/hq.md`（770行）を実読した。依頼にある12:19完了時刻を含む巡回136節は、CORE `3ed93c7df34e3e8ca1e229a07930dbb80c8fba6e` / `codex/returns/core.md` blob `ea6df4292578a854255ac76af4353beea37d0c31` と、その巡回135追記52行を文書・様式範囲で「一致」と評価する。これは11群の取得経路一覧と空様式の内部整合の検証で、実機原票、live owner/claim、現行job receipt/auditの検証ではない。依頼の「巡回137」はHQ返却の最新完了節ではなく、HQは実行中/未pushとの指定に従い、新しいHQ検証を推定しない。
+
+よってHQ独立検証済みのCORE上限は `3ed93c7…`。後続 `47ff0ea6aa0e3a06aefbe0ebe0012826b27636ea`、`c2cdc82a991982b8ee5c8326dbce913122575687`、`f7448a82c09e0094d74ff5e1606bbc51229a3b6e` およびこの追記は未検証である。
+
+### build-out巡回137との境界
+
+build-out `c8a5958…` の `FINAL-v2.md` 巡回137記録、`jobs-dossier.md` と `registry.md` の追記を差分で実読した。build-out巡回137のCORE対象は `47ff0ea6…` で、HQの対象を巡回134のCORE `e1d1955…` までと記している。従ってその集約も `c2cdc82…`、`f7448a8…`、今回の巡回139追記を含まない。build-out側の00:26 JST latest-only peekは既存job 7件の表示が前回と同じ、6件enabled/1件disabled、全7件delivery unknownと報告するが、全履歴・receipt・設定監査・下流重複の独立証拠ではない。現在のlive stateとして拡張して引用しない。
+
+### 受入手順・改訂様式の原典照合
+
+CORE `f7448a8…` treeの本部受入手順05、改訂チェックリスト02、operator pack 01、返却様式03、HQ受入記録様式04、最終確認表07を再照合し、手順05の群1–11と対応表06も確認した。各群に期待形式、raw-byte SHA-256/size、UTC取得/受領時刻、run/cycle/execution metadata、合格条件、未取得/未検証時の扱いがあり、群1のprivate bytes+manifest再hash、群3 native `.evtx`と`.clixml` derivativeの別管理、群7 rev3 hash記録と独立原本/attestationの別ゲート、群10 snapshot/mapping/supporting source別行に矛盾は見つからない。
+
+03/04/07はそれぞれ30×23、1×30、9×25（header除外）で、全行列幅が一致。全 `intake_status` は `not retrieved`、07のprivate evidence referenceは空欄。これは空様式の再確認のみであり、実原票到着や合格判定を意味しない。CSV状態やCMD1020判定に変更なし。
+
+### owner/claimとjob receipt/auditの具体的なread-only取得計画
+
+権威source locator、アクセス権、current recordはいずれも未取得。下表は必要な原票と持ち主の役割、次に使うべきread-only取得経路を特定したもので、アクセスや確認を実行したという主張ではない。
+
+| 対象 | 必要な原票 | 取得責任の役割 | 正規のread-only経路・未取得事項 |
+|---|---|---|---|
+| S01 deployment (群1/9) | current claim/owner、現行version/scope、effective/update時刻、file manifest、許可済みdeployed bytes | S01 deployment owner + Windows operator | current deployment/release registerと現行deployment rootから権威exportを取得。manifest/bytesは承認済みprivate handoffで受領しHQ再hash。register/root locator、owner/claim、bytes移送許可が未取得。 |
+| Queue (群5/9) | current claim/owner、対象service/version、effective/update時刻、failure `t` のqueue record・full traceback・当時source bytes・schema | Queue/service/source owner + Windows operator | 正規queue/service registerとfailure record/log store、対応するdeployment/schema authorityをread-only参照し、同一failure run IDで関連づける。source locator、owner/claim、failure run IDが未取得。 |
+| Receiver (群6/9) | current claim/owner、deployed verifier/version、effective/update時刻、CMD1020 issuer refusal execution ID/log | Receiver/deployment owner + CMD1020 issuer/verifier owner | receiver deployment authorityとissuerの正規拒否execution logを別々にread-only取得し、同一version/executionに結合。locator、owner/claim、対象execution IDが未取得。 |
+
+job担当はHQ/job-system administrator（実名・現行アクセス権未取得）。build-out `jobs-dossier.md` のexact IDで既存detailを照合し、設定/次回run/全history、各runのscheduled/start/end/state/result、delivery destination/status/time/receipt ID、settings/deactivation auditを取得する。deliveryの成立はrecipient receipt/message IDで確かめ、下流重複は権威あるdestination activity/auditのrun ID・stable operation/idempotency key・適用時刻・duplicate/reject結果を結合して判定する。現dossierはlatest-only peekであり、以下の履歴列挙を現在の状態と扱わない。
+
+| 既存job（dossier exact ID） | read-only取得物・特記事項 | 現時点の不足 |
+|---|---|---|
+| 16–50 autonomous research — `6b05b6f47cb88191b5a3e4d7b7536156` | 管理detail/全run/delivery+recipient receipt/settings audit/downstream activity | locator・全履歴・receipt・audit・operation linkage |
+| 51–100 autonomous research — `6b05b6cd1e708191a9afb52a252cdfbe` | 同上。failed runと別IDの後続completed runの記録/結果を分離 | failed runの結果本文/原因、全履歴・receipt・audit・downstream linkage |
+| November intensive asset development — `6b0637c0d84c81918b39426079e2bdbe` | detail/history/delivery、disabled状態とdeactivation audit、downstream history | 現状態の権威確認、disable audit・receipt・下流履歴 |
+| CORE continuous improvement — `6b0613a89ce081918c5eafe9357893c6` | detail/history/delivery+receipt/settings audit/downstream activity | locator・全履歴・receipt・settings/downstream audit |
+| Skill product planning/sales — `Automation_ef584e3760788191bc70294b263500b4` | detail/history/destination receipt/settings audit/宛先側receipt | locator・receipt・settings audit |
+| One-off applications/delivery — `6b05ba93e590819189c44d2e0b766710` | detail/history/delivery receipt/send configuration audit/downstream receipt | locator・実delivery evidence・receipt・audit |
+| 15-business monetisation — `6b05900f418481918dd2d08bec65ef5a` | detail/history/delivery receipt/settings audit/destinationのrun-key-apply/duplicate/reject record | locator・receipt・audit・下流重複記録 |
+
+access権限と正規locatorが権威sourceから確定するまではread-only照合を開始せず、未取得のままとする。jobの変更・新規作成・有効化・再スケジュール・手動実行・再送なし。個人名、認証情報、顧客値、private pathは公開返却へ記載しない。
+
+### 境界・残件
+
+Windows原票11群は未取得、CMD1020 BLOCKED、PASS格上げなし。STOP/HOLD50を維持する。対外送信なし、実機操作なし、定期job変更/新設/再送なし、mainへpushしない。画面下部の古い未送信キュープレビューには触れない。
+
+**やりのこしたことは？** Windows原票11群の私有受領後のfile単位検証、S01/queue/receiverのcurrent claim/owner原票取得、既存7 jobのcomplete history・delivery/recipient receipt・settings/deactivation audit・下流run/key照合が残る。権威source locatorとアクセス権、実原票が未取得であり、各項目は未確認のまま。今回のCORE `f7448a8…` とこの追記はHQの独立検証範囲外で、HQ巡回137の完了結果とbuild-outへの今回返却集約も未確認である。推測で埋めず、CMD1020 BLOCKED・STOP/HOLD50を維持する。
