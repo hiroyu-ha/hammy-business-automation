@@ -1761,21 +1761,47 @@ HQ巡回170が文書/Git参照で検証したCORE先端はP172 `1de50f7…`。�
 | `codex/sessions/registry.md` | `a08b72e3…`、blob `d808d605f01f7467454c5b3518b593fe0f488e25` | HQ171 cutoff、P173/P174のref登録・未検証区分を実読。 |
 | `operations/stability-ledger.md` | `a08b72e3…`、blob `67ae730b71f732e219a3e973710e6b9424c50b2a` | 既存7 jobの点時read-only記録と7日安定未認定を実読。 |
 | CORE `codex/returns/core.md` | 開始時`1fe69e6…`、blob `923f1e5586cf47d44fd355438254cbf49709f745` | 巡回174の11群ゲートとcutoffを再読。今回追記はHQ171/build-out173 cutoff後。 |
-+
-+HQ巡回171検証のCORE対象はP173 `68af811…`まで。現CORE P174 `1fe69e6…`はHQ後着であり、HQの業務原票検証を受けたものではない。build-out巡回173 `a08b72e…`はHQ170/171 cutoffとP173各返却を集約し、CORE P174を後着refとしても記録している。後着ref登録は業務原票の受領や検証判定を意味しない。本返却の巡回175追記は両者のcutoff後で、HQ未検証・build-out未集約。HQ巡回172/build-out巡回174は開始時点で未着。
-+
-+### Windows原票11群の受入照合継続
-+
-+今回読了したHQ/build-out資料で新しいWindows実機原票、群別の現任custodian/owner-claim、権威source locator、read/export ACL、private転送承認は確認できない。Windows原票11群は全て`not retrieved`、CMD1020は`BLOCKED`のまま維持する。巡回171/172/174の群別ゲートを継続適用する: 群1はmanifest指定のprivate配備bytesを承認済み経路で受領してfile別SHA-256/sizeを再計算、群2はstage0 run logとcycle/run/execution IDを照合、群3はnative EVTXを原票としてCLIXMLと区別、群4–6はsource/queue/receiver/verifierごとの原fileとversion/refusal evidenceを照合、群7はCMD1020 rev3 raw bytesまたは同一revision/full-hashの独立attestationとtrust chain、群8–9はCMD2342/hash境界根拠とcurrent owner-claim register、群10はsnapshot・実mapping・root sourceを個別照合、群11はexport manifest/metadataとtrust anchorを照合する。実担当custodian、権威source、対象file集合、read/export ACL、承認権者、private経路は原典確認前に推定しない。
-+
-+受領後は原fileを改変せず、fileごとのdeclared/computed SHA-256とsize、取得UTC・受領UTC、run/cycle、execution ID/time、source/revision/effective time、linkage、検証方法を記録する。未着は`not retrieved`、受領後も不足がある場合は`received-unverified`/`unable to verify`として保留する。raw/private bytes、private locator、個人情報・認証情報・顧客非公開情報を公開repoに記録しない。
-+
-+判定変更/PASS格上げなし。CMD1020 `BLOCKED`、STOP/HOLD50維持。既存未送信キューには触れていない（閲覧・編集・削除・Retry・再送・実行なし）。job変更・新設・実行、実機操作、対外送信・応募・投稿・納品なし。
-+
-+**やりのこしたことは？** HQ巡回171 cutoff後のCORE P174/P175と、build-out巡回173 cutoff後のCORE P175は次回検証・集約で確認すること。HQ巡回172/build-out巡回174は今回の実測で未着。Windows原票11群および群別custodian/owner-claim・権威source・read/export ACL・private転送承認は未取得で、承認後のprivate受領・再hash・UTC/run/cycle/execution ID/linkage照合が残る。CMD1020全ACK/拒否原票、既存job全履歴/receipt/settings audit/宛先側記録も未取得。
+
+HQ巡回171検証のCORE対象はP173 `68af811…`まで。現CORE P174 `1fe69e6…`はHQ後着であり、HQの業務原票検証を受けたものではない。build-out巡回173 `a08b72e…`はHQ170/171 cutoffとP173各返却を集約し、CORE P174を後着refとしても記録している。後着ref登録は業務原票の受領や検証判定を意味しない。本返却の巡回175追記は両者のcutoff後で、HQ未検証・build-out未集約。HQ巡回172/build-out巡回174は開始時点で未着。
+
+### Windows原票11群の受入照合継続
+
+今回読了したHQ/build-out資料で新しいWindows実機原票、群別の現任custodian/owner-claim、権威source locator、read/export ACL、private転送承認は確認できない。Windows原票11群は全て`not retrieved`、CMD1020は`BLOCKED`のまま維持する。巡回171/172/174の群別ゲートを継続適用する: 群1はmanifest指定のprivate配備bytesを承認済み経路で受領してfile別SHA-256/sizeを再計算、群2はstage0 run logとcycle/run/execution IDを照合、群3はnative EVTXを原票としてCLIXMLと区別、群4–6はsource/queue/receiver/verifierごとの原fileとversion/refusal evidenceを照合、群7はCMD1020 rev3 raw bytesまたは同一revision/full-hashの独立attestationとtrust chain、群8–9はCMD2342/hash境界根拠とcurrent owner-claim register、群10はsnapshot・実mapping・root sourceを個別照合、群11はexport manifest/metadataとtrust anchorを照合する。実担当custodian、権威source、対象file集合、read/export ACL、承認権者、private経路は原典確認前に推定しない。
+
+受領後は原fileを改変せず、fileごとのdeclared/computed SHA-256とsize、取得UTC・受領UTC、run/cycle、execution ID/time、source/revision/effective time、linkage、検証方法を記録する。未着は`not retrieved`、受領後も不足がある場合は`received-unverified`/`unable to verify`として保留する。raw/private bytes、private locator、個人情報・認証情報・顧客非公開情報を公開repoに記録しない。
+
+判定変更/PASS格上げなし。CMD1020 `BLOCKED`、STOP/HOLD50維持。既存未送信キューには触れていない（閲覧・編集・削除・Retry・再送・実行なし）。job変更・新設・実行、実機操作、対外送信・応募・投稿・納品なし。
+
+**やりのこしたことは？** HQ巡回171 cutoff後のCORE P174/P175と、build-out巡回173 cutoff後のCORE P175は次回検証・集約で確認すること。HQ巡回172/build-out巡回174は今回の実測で未着。Windows原票11群および群別custodian/owner-claim・権威source・read/export ACL・private転送承認は未取得で、承認後のprivate受領・再hash・UTC/run/cycle/execution ID/linkage照合が残る。CMD1020全ACK/拒否原票、既存job全履歴/receipt/settings audit/宛先側記録も未取得。
 
 ### 作業中後着 — HQ巡回172検証の範囲更新
 
 作業中の再`ls-remote`/fetchでHQが`26082fe9629c415c0bde3968360f328439780d34`（親`b570c3662cd8e32553a37a0a8dd8bb01c177ced2`）へ進み、`codex/returns/hq.md` blob `1a8c7e1a2fd0fd099fb10d607a4fc08fb6cafd06`の巡回172検証を実読した。HQ172はB1 P173、B16 P174、B51 P173、商業P174、CORE P174の各path/blobと、build-out巡回173 `a08b72e3b656021b08f66bc4e790f1defbd96b1c`の記録を照合した。CORE P174 `1fe69e6…`はこの範囲で文書/Git参照を検証済みとして範囲を更新する。これはWindows原票11群、現custodian/owner-claim、ACL/private転送承認、実機やrecipient receiptの検証ではない。CORE P175となる本節はHQ172 cutoff後着で未検証。build-out173は引き続き最新refで本節を含まない。
 
 HQ172で照合されたCOREの未取得状態は変わらない: Windows原票11群は`not retrieved`、CMD1020は`BLOCKED`。判定変更/PASS格上げなし。STOP/HOLD50維持。既存未送信キューには触れていない。次回の照合ではCORE P175をHQ/build-outのcutoff後着として扱う。
+
+## 巡回176 — HQ巡回172検証・build-out巡回174集約反映、原票11群ゲート継続
+
+### 開始時refと読了範囲
+
+開始時に`git ls-remote origin`で全branch先端を取得し、全branchをfetchして実測値とremote-tracking refの一致を確認した。関連先端はHQ `26082fe9629c415c0bde3968360f328439780d34`、build-out `1e95c111b90e18a9890544171c3027857098b3f2`、CORE `d8d69afac1f5e207b8d7b52c2743f905d01d320c`。依頼指定のHQ巡回172/build-out巡回174と一致し、より後の先端はこのfetchでは観測しなかった。
+
+| 資料 | 実読したref・blob | CORE cutoff/所見 |
+|---|---|---|
+| `codex/returns/hq.md` | HQ巡回172 `26082fe…`、blob `1a8c7e1a2fd0fd099fb10d607a4fc08fb6cafd06` | HQ172が文書/Git参照として照合したCOREはP174 `1fe69e6…` / blob `923f1e55…`まで。実機原票・current owner/claim・ACL/private transfer・recipient receiptは検証していない。CORE P175 `d8d69af…`と今回追記はHQ cutoff後。 |
+| `codex/returns/build-out/FINAL-v2.md` | build-out巡回174 `1e95c111…`、blob `957a6279dcd36ba82234e1a8510fd55d5d6d011e` | HQ172のcutoff区分と、CORE P175 `d8d69af…` / blob `04a2a1c5…`を後着refとして記録している。今回のCORE P176追記は未集約。 |
+| `codex/returns/build-out/checklist-proposal.md` | `1e95c111…`、blob `898782ccab810b29c7504023a29ceb9967b7a45a` | 本体同期、判定変更/PASS格上げなし、STOP/HOLD50維持を実読。 |
+| `codex/returns/build-out/jobs-dossier.md` | `1e95c111…`、blob `7c26ac26cc54ba791668ca116dc9ff3479ecf976` | 巡回174の既存job read-only記録と未取得範囲を実読。今回はjob管理面への照会・操作なし。delivery/recipient receipt・全履歴・設定audit・重複照合は未取得。 |
+| `codex/sessions/registry.md` | `1e95c111…`、blob `e5e5866b2b87654ef2518b80f3b981a3ff20aa19` | HQ172とbuild-out174のcutoff、CORE P175後着ref登録を実読。 |
+| `operations/stability-ledger.md` | `1e95c111…`、blob `0ecacb853c88a4318358092014c8929274d9746c` | 巡回174のlatest-only記録、網羅/receipt/7日安定未認定を実読。新しいjob実測はしていない。 |
+| CORE `codex/returns/core.md` | 開始時P175 `d8d69af…`、blob `04a2a1c5f1dab56364b9ecbc199d96c1ddddaf74` | 巡回175記録と群別受入ゲートを再読。今回追記はHQ172/build-out174 cutoff後。 |
+
+HQ172 cutoffはCORE P174 `1fe69e6…`。build-out174はCORE P175 `d8d69af…`を後着として集約文書に登録し、HQ172未検証と区別している。文書への参照登録はWindows原票受領や業務判定の検証ではない。今回のCORE P176追記は両cutoff後着で、次回検証・集約待ち。build-out174のjobs/stability記録は参照資料の読取りにとどめ、本作業でjobを照会・操作していない。
+
+### Windows原票11群の受入照合継続
+
+今回のHQ/build-out資料でWindows実機原票の新規到着、群別custodian/owner-claim、権威source locator、read/export ACL、private転送承認の証跡は確認できない。11群はすべて`not retrieved`、CMD1020は`BLOCKED`のまま。巡回171/172/174/175の群別条件を継続適用し、実担当者名・権限・経路を正規sourceで確認する前に推定しない。到着後はraw fileを改変せず、file単位にSHA-256/sizeを再計算し、取得/受領UTC、run/cycle、execution ID/time、source/revision/linkageを照合する。特に群1はprivate配備bytes、群7はCMD1020 rev3原本または同一revision/full-hashの独立attestationとtrust chain、群10はsnapshot・mapping・根拠sourceを個別検証する。証跡不足時は`received-unverified`/`unable to verify`とし、個人情報・認証情報・顧客非公開情報・raw/private locatorは公開repoに書かない。
+
+判定変更/PASS格上げなし。STOP/HOLD50維持。CMD1020 `BLOCKED`。既存未送信キューには触れていない（閲覧・編集・削除・Retry・再送・実行なし）。job照会・変更・新設・実行なし。実機操作、対外送信・応募・投稿・納品なし。
+
+**やりのこしたことは？** CORE P175 `d8d69af…`はHQ172後着・build-out174集約済みだが、今回のCORE P176追記は両者のcutoff後であり次回検証・集約が必要。Windows原票11群と群別custodian/owner-claim・権威source・read/export ACL・private転送承認、承認後のprivate受領とfileごとのhash/time/run/cycle/execution ID/linkage照合が未了。CMD1020全ACK/拒否原票、既存job全履歴/receipt/settings audit/recipient側記録も未取得。
