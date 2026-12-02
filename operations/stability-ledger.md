@@ -775,3 +775,7 @@ Daily firing/result collection is only a point-in-time latest-run view, not a co
 ### 2026-12-03 JST 追記 — B1 P181最終ref確認
 
 同日の最終ref再測定でB1 P181返却（commit `dbb1d6df6d37cb4621c5c0ee46ab65a29942352b`）を実読。これはGit文書確認のみでjobの実測追加なし。上記08:45頃のjob ID/run観測を当日記録とする。receipt・重複・復旧は引き続き未確認、7日安定は未認定。
+
+### 2026-12-03 JST 追記 — B51 P182後着文書
+
+push後に到着したGit返却文書を実読した記録。新たなjob ID/runの実測ではないため、当日のjob発火数・receipt・重複・復旧欄に値を補わない。receipt・重複・復旧は未確認、7日安定は未認定。

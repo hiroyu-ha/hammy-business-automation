@@ -1811,3 +1811,7 @@ HQのP178検証は既存Git資料を対象とする独立文書検証であり�
 ### 最終ref再照合での追加前進 — 事業1–15 P181
 
 再度 `ls-remote` した結果、事業1–15も開始時P180 `a7b6996ca41f92c9ff41228a7b66581227f37971`からP181 `dbb1d6df6d37cb4621c5c0ee46ab65a29942352b`へ前進していた。明示refspecでfetchし、commit subject `Record patrol 181 HQ and build verification` と差分を実読。`codex/returns/businesses-1-15.md` blob `d0a50d32c66b2dbae7039031a74233a95245d587`。P181返却はHQ P177/構築P180のcutoffを記録し、自部門P181をそのcutoff後着としている。B04/B06の現owner/claim・取引/受領原票、7 job全履歴/receipt/audit、CMD1020全ACK・全保存先検索完了証跡は未取得のまま。HQ P178では自部門P180までのGit参照を検証しP181を対象外としている。今回も原票取得なし、判定変更なし。
+
+### push後の最終確認で到着した事業51–100 P182
+
+push後の `ls-remote` で事業51–100が `0dc48adab639e0a43a2d4d0895d27dd6c5b3f3bc` から `51bc45936505c9c26994987cb3827931ef398783` へ前進していたためfetchし、新規文書 `codex/returns/businesses-51-100-patrol182.md` blob `c40ecdd` を全文実読した。本文は巡回182の最小要旨で、作業環境が使えずGitHub APIでbranch一覧を見た旨、HQ P178/構築P180とP181 cutoff後着、B63/B86/B96/B97/B73/item08の正規原票・owner/claim等が未取得であること、HOLD50維持・判定変更なしを記載。これは内容の自己申告であり、原票や現owner/claim、受入証跡の取得ではない。後着として今回登録し、HQ独立検証済みとは扱わない。

@@ -718,3 +718,5 @@ receiptを閉じるには各IDの管理画面で「実行履歴」のrun ID・�
 最終 `ls-remote` でHQ/B16/商業/CORE返却が前進したが、どの新規本文もjob receipt、全run履歴、設定監査、宛先側payload重複を示す外部原票を追加取得していない。上記の7 IDのread-only peekは管理画面の最新表示の範囲のみ。各jobのdelivery receiptと重複判定は引き続き未確認。閉じるために必要なのは各job IDの実行履歴詳細画面にあるrun ID/予定・発火・完了時刻、delivery status/receipt ID/宛先結果、および設定変更履歴の変更者・時刻・変更前後値、重複比較用の同一期間payload/冪等キー識別子。今回ジョブの変更・新規作成・再有効化なし。
 
 最終ref時点でB1 P181返却も確認した。同返却も7件の全履歴/receipt/audit未取得の留保を維持しており、今回の既存7 IDのread-only観測を超えるreceipt情報は追加していない。
+
+push後到着のB51 P182最小返却（`51bc45936505c9c26994987cb3827931ef398783`）にもjob receipt/設定監査/全run記録の追加原票はない旨を確認した。jobの観測値は08:45頃の管理面peekだけを維持し、再測定値とは混同しない。

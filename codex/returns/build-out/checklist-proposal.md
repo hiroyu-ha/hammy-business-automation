@@ -592,3 +592,5 @@ HQ P176 d98918c98c2b5f1b5f3cc9cdd66d489f7dfb01f3（codex/returns/hq.md blob d10a
 `ls-remote`の最終測定で4 branchが前進していたため、次の最新返却差分を実読した: HQ `9a1f3c609e3b085eb85665c278cc26b940c357dd`（blob `24c2dae38b1b28a412d859722499c7ca9627b852`）、B16 `784b8ae64d5e1b04b12a6b3d18708d9fc19958a4`（blob `d0df0520e394fb972395cb9534bca252e6378c4b`）、商業 `c883927b0cdc93fe2db759e533a03393e761e53f`（blobs `1b9f3d842c58c1d25778b51335f1e5226d06dcc4`, `bdd6a65a578f3556e7639f1cdebb5cc208b1af7c`, `e58fa71e325b1cc2c02fad8974ae340569ecfd38`）、CORE `db4fc0ed34d480e3fb602f8831e85dfb547caa50`（blob `e7e4dc9909c5adffb907c01f739dfccd0a4ea4b7`）。いずれも新たな一次原票の取得を示さず、提案上の判定変更/PASS格上げは0件。項目02はIn progressの既存本体状態を独自変更しない。現行feat本体との今回の新しい同期確認は未実施。
 
 追記: 最終ref再測定後のB1 P181 `dbb1d6df6d37cb4621c5c0ee46ab65a29942352b`（`codex/returns/businesses-1-15.md` blob `d0a50d32c66b2dbae7039031a74233a95245d587`）も実読。B04/B06原票等の未取得は解消していない。判定同期のみを維持し、項目変更/PASS格上げなし。
+
+追記: B51 P182最小返却 `51bc45936505c9c26994987cb3827931ef398783` / `codex/returns/businesses-51-100-patrol182.md` blob `c40ecdd` をpush後到着分として全文実読。原票・owner/claim未取得で判定根拠を追加しない。項目変更/PASS格上げなし、HOLD50維持。
