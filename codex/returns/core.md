@@ -169,3 +169,13 @@ Estimated active time for all listed steps: about 1.7–4.3 hours including opti
 個人情報・認証情報・顧客/案件情報を含む場合の私有保存、公開repoへのraw file/path/identity等の禁止、公開返却に残せる非機微参照情報も明記した。今回、原票は取得せず、手順を実データに対して実行していない。STOP/HOLD50/CMD1020 BLOCKEDを維持し、定期jobの変更/新規作成、実機操作、対外送信をしていない。
 
 やりのこしたこと: Windows原票11群が到着した後、本手順をprivate originalsと正規sourceに適用すること。担当者への送付、現行claim/ownerとjob状態の正規source read-only照合も未実施。
+
+## 2026-12-02 — Windows送付セットとHQ検証手順の整合点検
+
+作業開始時に `git fetch origin` を実行し、feature先端 `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` と最新 `codex/build-out@8d9cecf774fe2ab0119d9cc5b0a6c03670d32cab` を取得した。点検時の返却先先端は `908f3724dc048cbf00b8a9deb94b6e6edcd8be9d`。差分一覧は [core-windows-send-set-alignment-diff-20261202.md](core-windows-send-set-alignment-diff-20261202.md) に記録した。
+
+上位11群は全て番号対応し、群全体のpack-only/HQ-only項目はない。一方、群3の`.clixml`対`.evtx`、群1/7でkitはhash manifestのみだがHQ手順は原本bytes再hashを想定、群2の実run ID/natural trigger linkage、群8のissuer実行ID/byte-boundary、群9/10の根拠fileと行数、群11および各CSVのexecution/time/static N/A/status欄などの粒度差を確認した。SHA-256算出方法自体は一致し、Git blob SHA-1の追加列・適用対象が返却様式にない。送付セットREADME/表紙のbuild-out source pinは前回先端だが、同梱kit 10 fileは今回のlatest build-outとblob 10/10一致。差分を洗い出す依頼範囲に従い、送付セット、検証手順、kit、テンプレート本体はこの点検では修正していない。
+
+原票は取得・受領していない。実機操作、job変更、対外送信は行わず、STOP/HOLD50/CMD1020 BLOCKEDを維持。
+
+やりのこしたこと: 差分一覧の確認後、方針決定に基づいて文書・様式の修正を行うこと。Windows原票11群の受領・検証、担当者への送付、claim/ownerとjob状態の正規source read-only照合も未実施。
