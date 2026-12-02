@@ -262,3 +262,32 @@ HQの巡回132商業所見は、フォームURL/refの8d59統一とFINAL-v2の�
 やりのこしたことは？ 正規trackerと担当者を権限ある原典から特定し、公式照合欄またはログに基づく最新照合日（JST）を確認すること。今回取得したbuild-out先端のFINAL-v2本文も未読・未照合のまま。
 
 この巡回133追記の最初のコミット（branch `codex/commercial-return`）: `95fe871133b6f94381a3dc4b5c650dec59cc648c`
+
+
+## 巡回134 — HQ巡回133所見の反映とFINAL-v2確認範囲の訂正（2026-12-02 JST）
+
+作業開始時に `git fetch origin` でHQ `codex/hq-return@58f78df2e40a7eb998b957cbe9469b360fd6e3cd`、自部門 `codex/commercial-return@cb5e1836937054029ea1a549342d269b0e0089d2`、build-out `codex/build-out@8c91268fa8c417a5cc5130ea5296cf2a88e4f052` を取得した。HQ `codex/returns/hq.md`（blob `560c0c44dea31bff2d993170cef1ae65ccfadfb5`、709行）の巡回133にある商業行、構築行、範囲・残件を実読した。
+
+HQの商業判定対象は `b4190d2d83b6b47ec3e7bade6678066d74177d03`（実ファイルblob: 本文 `2a347cd966c09891988d52b10f1d3c2274c65e07`、handoff `851fecf35b6024f3eaa281d82ffe6210f775eb66`、部門ページ `cebe0f31d2b6f20281afe73706fcdcecaafbb0b3`）。HQは、b419の時点付き自己点検が過去の記録と矛盾せず、正規trackerの同一性・実owner・最新照合日が未取得で、依頼文は未送信と評価している。現行自部門先端cb5eはb419より後の追記を含み、今回のHQ巡回133判定の対象ではない。
+
+### FINAL-v2の確認範囲（時点・主体別）
+
+| 版/先端 | 確認できる事実 | 確認範囲 |
+|---|---|---|
+| build-out `8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce` | FINAL-v2 blob `6ee9613d7fe7b450dec7c1f29c534f27c560a1a5` | HQ巡回132の報告ではtree/blob確認のみ、本文未読。この範囲を維持する |
+| build-out `5c325db841737761c061c1748953d5f5b61754e5` | FINAL-v2 blob `573f5aa3578cf32370263a0f7b05357004c8445d` | 今回取得したHQ巡回133返却はFINAL-v2を「実読したファイル・blob」に列挙し、内容の検証結果を記載している。従って「5c325時点もblob確認のみ／本文未読」とは記録できない。前回の商業巡回133記録はその作業時点での自分のblob確認範囲を示すが、HQが後に本文を読んだ証拠を反映して今回更新する |
+| 現行build-out `8c91268fa8c417a5cc5130ea5296cf2a88e4f052` | FINAL-v2 blob `45c589a11c4bb0dd4d4807ee86c79664ef97e0ed` | 今回はtree上のblob識別のみ。本文は開いておらず内容未照合。HQ巡回133が検証した5c325と混同しない |
+
+フォームpath `codex/returns/build-out/commercial-reference-request.md` は現行8c912 treeでblob `274cbb1d3a272bfb36a1714e341632c129e51793` と識別した。これは参照先の存在確認で、フォーム本文や商業業務原票の追加取得を意味しない。
+
+### 正規tracker・実担当者・最新照合日の持ち主と取得経路
+
+新たな原典・担当者回答はなく、状態は未取得のまま。持ち主役割は、FINAL-v2で指定される正規trackerのowner、またはその正規表/照合ログの閲覧権限者。実際の氏名と正規trackerの名称・locatorは確認できていない。過去に到達した「事業進捗ダッシュボード」は候補であり、正規性は未確認。本ターンではDrive/Sheets原典を再読していない。
+
+取得経路は、権限者に正規資料の正式名称・参照先・対象タブ/照合日欄または公式ログ識別情報を示してもらい、その原典上の最新照合日（JST）を確認すること。既存handoffのstatus-only依頼文と返却形式は維持し未送信。返答時、本部は回答者の権限、参照先と正規trackerの対応、日付欄/ログの意味、JST日付を原典と照合する。候補表の検索結果や更新時刻から日付を補わない。
+
+STOP/HOLD50を維持。照会文を含む対外送信、定期ジョブ変更・新設はしていない。案件情報は記録していない。
+
+やりのこしたことは？ 正規trackerの実担当者・原典を特定し、公式照合欄/ログに基づく最新照合日を確認すること。現行build-out 8c912のFINAL-v2本文も未読・未照合。
+
+この巡回134追記の最初のコミット（branch `codex/commercial-return`）: 後続コミットで記録。

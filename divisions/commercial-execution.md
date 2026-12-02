@@ -226,3 +226,10 @@ The current handoff still has no confirmed canonical tracker, named owner, or la
 - 今回fetchしたbuild-out tip `5c325db841737761c061c1748953d5f5b61754e5` のFINAL-v2 blobは `573f5aa3578cf32370263a0f7b05357004c8445d`。本文全体は未読、内容照合未実施。HQの8d59時点の確認と今回の5c325取得を分けて記録。
 - 正規tracker、個人としてのowner、最新照合日は未取得。持ち主役割は正規tracker ownerまたは照合ログ閲覧権限者、経路はその者が正規原典の名称・参照先・タブ/欄またはログIDと日付（JST）をstatus-onlyで返すこと。既存依頼文は未送信。
 - STOP/HOLD50維持。対外送信なし、jobの変更・新設なし、案件情報の記録なし。
+
+## 2026-12-02 HQ巡回134反映・確認範囲の区別
+
+- HQ `codex/hq-return@58f78df2e40a7eb998b957cbe9469b360fd6e3cd` の巡回133商業所見を反映。対象は商業 `b4190d2...` で、現行 `cb5e183...` の後続追記はその判定対象外。
+- 8d59 FINAL-v2 blob `6ee9613...` はHQ巡回132でblob確認のみ・本文未読。5c325 FINAL-v2 blob `573f5aa...` はHQ巡回133が実読ファイルとして列挙し内容確認を記録しているため、未読とは扱わない。現行build-out 8c912のFINAL-v2 blob `45c589a...` は本巡回でblob確認のみ、本文未読・未照合。
+- 正規tracker・実担当者・最新照合日は未取得。持ち主役割は正規tracker ownerまたは公式照合ログ閲覧権限者。既存status-only依頼文は未送信。回答は正規原典・権限・JST日付を本部が照合する。
+- STOP/HOLD50維持。対外送信なし、job変更・新設なし。
