@@ -399,3 +399,25 @@ HQ受入手順、改訂checklist、operator pack、改訂様式03/04/07を `2fe9
 STOP/HOLD50維持。実機操作、job変更・新設・再送、対外送信なし。
 
 やりのこしたことは？ 上記11群と7 existing automationの未取得原票/receipt/auditを、特定ownerと認可済みsystem locatorが得られた後にread-only取得照合すること。Windows原票のprivate受領後、手順と様式に従って判定すること。HQ巡回134はfetch時に新先端を観測したが、今回のCORE自己点検はその所見に依存していない。
+
+## 2026-12-03 — HQ巡回134反映・手順様式の継続点検（巡回136）
+
+`git fetch origin`でHQ `codex/hq-return@ed372ac026aec5f7806d254e6cad7497e07002d9`、CORE `codex/core-return@3ed93c7df34e3e8ca1e229a07930dbb80c8fba6e`、build-out `codex/build-out@9a6aeca41617e5c28e87d34d2cacc8a36810dae8` を取得した。HQ返却中の巡回134節とCORE行を読み、COREの対象を特定した。HQ巡回134は、CORE `e1d19556742c535315827fb1ee661d49613b059b` の `codex/returns/core.md` blob `cce4e7d05d6f9059c9e8c69d04992bb33951d8a1` を確認対象とし、**一致（手順・様式の再点検記録）**と評価している。群1/7/10の条件、受入手順・checklist・CSVの参照blob、Windows原票未取得、CMD1020 BLOCKED、PASSなしの記述が対象範囲で整合するという所見であり、実機状態や現行owner/claim、job receipt/auditの証明ではない。
+
+### 検証済み・未検証範囲の更新
+
+従来のHQ巡回133記録で確認できる上限は `9f87cc8…`。HQ巡回134により、文書・様式に限った独立検証上限は `e1d1955…` へ更新する。今回のCORE先端 `3ed93c7…` は対象 `e1d1955…` より後であり、`e1d1955… → 2fe9779… → 3ed93c7…` のCORE追記はHQ巡回134の検証対象外。この部分は本CORE返却内の自己点検で、HQの独立検証済みとは表現しない。
+
+現build-out `9a6aeca…` のFINAL-v2/登録簿に記録された巡回134集約はHQ `58f78df…` とCORE `e1d1955…` を対象とする。従ってbuild-outがあるという事実だけでは、HQ `ed372ac…` またはCORE `2fe9779…`/`3ed93c7…` が集約済みとは扱わない。HQ巡回134自身はbuild-out `8c91268…` 時点を検証cutoffとし、その時点に対する完全性の記述をしている。後続9a集約を遡及して同一cutoffに含めない。
+
+### 受入手順・改訂様式の原典再照合
+
+最新CORE treeで本部受入手順（blob `e339f0421bf0e8584106a72fd1c3970f5a828617`）、改訂checklist（`449187aaddcec09a88c8cedcc52e3bafaf05df54`）、operator pack（`9123175be6729ba9072c14ee97a1dd14d8a4828c`）、返却様式03/04/07（`4d998aa3668aa15638ac1931f9bda88114643de9` / `def77d1cb7497ec347dfd158826934f8cb2f9269` / `17fdc894719dcafd89f614b9fe8736c00b5e48a4`）を再確認した。これらは前回照合と同一blobである。CSV実読/parseでは03が30 data rows×23 columns、04が1×30、07が9×25で全行幅がheaderと一致し、受入状態は全行 `not retrieved`。
+
+11群対応では、packの原票要求とHQ手順の形式・個別raw-byte SHA-256/size・UTC取得/受領時刻・run/cycle/execution metadata・群内linkage・未取得/未検証条件に新たな矛盾はない。群3のnative `.evtx`を原票、`.clixml`を別hashの補助derivativeとすること、群1は承認済みprivate routeのbytesとmanifestがある時のみHQ再hashできること、群7は必須local full-hash reportを対象hashの独立確認と混同せず同じrev3/full hashに束縛した原bytesまたは信頼attestationがない場合は未検証とすること、群10はFLEET snapshot・mapping・根拠sourceを別行で照合することを再確認した。改訂様式の受入状態は変更していない。
+
+### 未取得・運用境界
+
+Windows原票11群は未取得、CMD1020 BLOCKED、PASS格上げなし。HQ巡回134も、現owner/claim、実業務原票、job live state、delivery receipt/設定auditを今回取得していないと明記している。現build-outのjobs dossierは時点付きread-only記録であり、現在の管理画面・recipient receipt・監査履歴の再確認ではない。STOP/HOLD50維持、実機操作、対外送信、job変更・新設・再有効化・再送なし。
+
+やりのこしたことは？ HQ検証済み上限 `e1d1955…` より後のCORE追記を独立検証すること、Windows原票11群の私有受領後に手順どおり照合すること、現owner/claimと7既存jobのreceipt/auditを認可済み権威sourceでread-only確認することが残る。build-outの巡回134集約は `e1d1955…`/`58f78df…` のcutoffであり、今回CORE `3ed93c7…` とHQ `ed372ac…` の反映有無は別途確認が必要。
