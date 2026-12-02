@@ -186,3 +186,18 @@ latestはpeekが返した最新表示で、全発火を網羅するとは限ら�
 | 6b05900f418481918dd2d08bec65ef5a | enabled | 5de971a4-eb70-832d-ab59-b6514ba5ca34 completed、run/result一致（前回表と同一） | receipt・settings audit・宛先側のrun/key/apply/duplicate/reject記録 |
 
 最新表示は全発火履歴ではない。51–100の新runへ前runのcompleted resultを付け替えない。全7件のdelivery/recipient receipt、完全履歴、settings/deactivation audit、権威ある宛先側重複記録は引き続き未取得。重複有無は未確認。ジョブの変更・新設・再有効化・改名・手動run・再送なし。STOP/HOLD50維持。
+## 2026-12-03 01:24 JST — 巡回143・既存7 ID read-only再確認
+
+既存7 exact IDを個別peek。6件enabled、11月集中jobはdisabled/finished。今回7件で返ったlatest runとlatest resultは同一run IDでcompleted、failure=false。全件delivery statusはunknown。これはlatest-only peekであり、全発火履歴・receipt・下流重複不存在を示さない。
+
+| ID | 最新表示（JST） | 状態 / result | 配送 |
+|---|---|---|---|
+| 6b05b6f47cb88191b5a3e4d7b7536156 | c3b5b8f2-3ffc-8331-b861-48f003a4fccc; 12-02 21:00 / 20:58:46 / 21:01:52 | completed、run/result一致、failure=false | unknown |
+| 6b05b6cd1e708191a9afb52a252cdfbe | d8dc4b0d-1ef8-8329-aa7e-24c47b8289bb; 12-03 01:09:49 / 01:12:42 / 01:16:30 | completed、run/result一致、failure=false。直前のf871a704は別run | unknown |
+| 6b0637c0d84c81918b39426079e2bdbe | 5159a553-8018-8332-a65a-06faa58a1a75; 11-30 23:00 / 23:01:48 / 23:07:57 | disabled/finished jobの最終表示; completed、ID一致、failure=false | unknown |
+| 6b0613a89ce081918c5eafe9357893c6 | b45aece3-3484-8326-811a-2f88f4592fda; 12-02 21:30 / 21:33:15 / 21:37:07 | completed、run/result一致、failure=false | unknown |
+| Automation_ef584e3760788191bc70294b263500b4 | 22178f02-ec7c-832b-badd-2929b36229ec; 12-02 08:00 / 08:03:43 / 08:07:45 | completed、run/result一致、failure=false | unknown |
+| 6b05ba93e590819189c44d2e0b766710 | 38266c06-2bec-832b-8776-73ec72620f1c; 12-02 21:00 / 20:58:06 / 21:00:16 | completed、run/result一致、failure=false | unknown |
+| 6b05900f418481918dd2d08bec65ef5a | 5de971a4-eb70-832d-ab59-b6514ba5ca34; 12-03 00:45 / 00:40:29 / 00:44:05 | completed、run/result一致、failure=false | unknown |
+
+51–100のrun d8dc4b0dは巡回142時点でin_progress、今回の01:24 peekではcompletedだった。previous run resultを付け替えたものではなく、d8dc4b0d自身のresult IDが返った。なお配信receipt/recipient receipt、完全な履歴、設定/無効化audit、宛先側run/idempotency/apply/duplicate/reject記録はすべて未取得。重複有無は未確認。jobの変更・新設・再有効化・改名・手動実行・再送なし。

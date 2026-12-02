@@ -632,3 +632,18 @@ HQ 2f27fedは過去の部門文書cutoff（B16–50 fdfcb9e、B51–100 f8d8c4d�
 | CORE | 739a8210b73e4b77f77ab9cfbb270472267665ea | 8f719038fd42a02857e64ade4905da9c9c579cf0; core.md blob 0e7dcc39a4ab038ef52fe29680fc298efd98130c | 提示SHAは現先端の祖先。巡回141/142を実読。01–07の文書/空様式整合を再点検、実機原票11群・owner/claim未取得、CMD1020 BLOCKED。HQ cutoffはf855fccで現8f7190は未検証。 |
 
 HQ a550の独立検証表に記載された部門版は、巡回142の現先端より前である。したがって今回の各返却は部門自己点検の記録として集約し、HQ検証済みと拡張しない。clarify02項目4の本文tip確認と末尾未取得行の矛盾・作成者訂正未確認を維持。判定変更/PASS格上げなし。STOP/HOLD50維持。job変更・再有効化なし、対外送信なし。
+
+## 2026-12-03 01:24 JST — 巡回143・部門巡回142集約
+
+開始時に全origin refをfetchし、依頼指定5部門先端とremote-tracking refsが一致することを確認。HQ先端はa550b1a…のまま。HQ巡回142検証が未pushという情報は本部からの連絡であり、Git上に新しいHQ検証commitは現時点でない。今回の返却はHQ検証済みと扱わない。
+
+| 対象 | 先端commit | 返却path / blob | 巡回142追記の確認 |
+|---|---|---|---|
+| HQ | codex/hq-return@a550b1a78aa1af06d2394af1e4ccb9b311e6a4c9 | codex/returns/hq.md / d8cb4cf1dea60fb67c9dd151936c9bf3952183c1 | 先端変化なし。現時点でGit取得可能なHQ記録は巡回141まで。巡回142実行中/未pushは本部連絡として区別。 |
+| B1–15 | codex/businesses-1-15-return@499192a167ed3096d01a44541bd5c993d161f343 | codex/returns/businesses-1-15.md / 27783812ad032a2e847bdcb5ed9b45b332bde2c9 | 先端は巡回142から不変。B04/B06の現owner/claim・正規locator・注文/提供原票、CMD1020全ACK未取得。 |
+| B16–50 | codex/businesses-16-50-return@0e0e8105cd755ef8a11cb25cfbdc2c1e2dd01153 | codex/returns/businesses-16-50.md / 2bc6a865685b380e1f4e30e6700a4b6c46efc60c | 巡回142自己点検38行を実読。HQ cutoff fdfcb9e、build-out cutoff cce7db3より後の返却と区別。B20 writer/API・owner/claim・本番audit、B35/44受付/receipt、B41/45決定原票未取得。 |
+| B51–100 | codex/businesses-51-100-return@931abdb4fca774ab3b8772e10a238b5529cf0076 | codex/returns/businesses-51-100.md / dc20c16c802950750443f3298b76577f67f4ab30 | 巡回142自己点検31行を実読。HQの旧限定検証を後続cutoffへ延長しない。B63/86/96/97適用・履歴/owner/claim、B73現仕様、全50件item08の一次原票未取得。HOLD50維持。 |
+| 商業実行 | codex/commercial-return@5f1ed302df0ea6bf0d3b9bcce93b2f3f75a3d171 | codex/returns/commercial-execution.md / dcc2edc06feec256090bd30e733d0fcb744d3767 | 巡回142のHQ/FINAL-v2読取を含む60行を実読。HQ検証対象は33f3b5bに限られ、現3ed9ffa以後は未検証。正規tracker・owner・最新照合日未取得。 |
+| CORE | codex/core-return@8f719038fd42a02857e64ade4905da9c9c579cf0 | codex/returns/core.md / 0e7dcc39a4ab038ef52fe29680fc298efd98130c | 先端は巡回142から不変。01–07の文書/空様式照合の自己点検。実機原票11群・owner/claim未取得、CMD1020 BLOCKED。HQ検証上限f855fccより後は未検証。 |
+
+HQ巡回142がpushされた時点で改めて対象tip/blobを確認する必要がある。clarify返却02項目4は本文のtip確認と末尾未取得行の矛盾が継続し、作成者訂正未確認。判定変更/PASS格上げなし。STOP/HOLD50維持。job変更・新設・再有効化・改名・実行・再送なし。対外送信なし。

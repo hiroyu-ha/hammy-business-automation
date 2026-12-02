@@ -367,3 +367,12 @@ The seven-day window still needs six more consecutive daily records, actual deli
 **receipt・設定監査:** 7件のdelivery/recipient receiptと設定/無効化auditは未取得。既存IDのmanagement delivery detail（宛先・結果・時刻・receipt/message ID）とsettings/deactivation auditを取得する必要がある。
 
 同じ日の補助観測であり、新しい安定日ではない。7日連続の安定認定なし。job変更・新設・再有効化・改名・手動run・再送なし。STOP/HOLD50維持、対外送信なし。
+### Same-day recheck — 2026-12-03 01:24 JST（巡回143・既存7 ID）
+
+既存7 IDに個別peekを実施。状態6件enabled/1件disabled・finishedは不変。全7件でlatest runとresult IDが一致しcompleted、failure=false、delivery unknown。51–100 jobは新run d8dc4b0d-1ef8-8329-aa7e-24c47b8289bbが01:12:42開始・01:16:30完了と確認され、01:13のin_progress観測を更新した。前run f871a704とのrun IDは別。全IDと時刻は jobs-dossier.md 巡回143表に記載。peekは完全な発火履歴ではない。
+
+**当日発火と結果:** この観測で当日確認できた51–100 run d8dc4b0dはcompleted、run/result ID一致。15事業収益化runは前回から同じ00:45 JST runが表示され、追加runは表示されなかった。最新表示が全発火を網羅する保証はないため、当日の全発火数は確定しない。
+**重複:** 下流宛先のactivity/auditでrun ID・業務ID/idempotency key・適用/重複結果を照合していない。重複有無は未確認。必要な情報源は権威ある宛先の操作監査とrun履歴の結合。
+**receipt・設定監査:** 7件ともdelivery/recipient receipt、設定/無効化audit未取得。既存IDごとのdelivery detail（宛先・結果・送達時刻・receipt/message ID）とsettings/deactivation auditが必要。
+
+同日内の再確認であり安定日の追加ではない。7日連続の安定認定なし。job変更・新設・再有効化・改名・手動run・再送なし。STOP/HOLD50維持、対外送信なし。

@@ -586,3 +586,34 @@ clarify返却02項目4のtip確認記述と末尾未取得行の矛盾は継続�
 - HQ独立検証：今回の現部門先端を対象とする後続HQ返却が必要。
 
 未取得は推測で補わず、判定を変えない。STOP/HOLD50維持、対外送信なし。
+## 2026-12-03 01:24 JST — 巡回143・部門巡回142返却の集約
+
+### 取得・出典
+
+開始時にGitHubの全refをfetchし、5部門の指定先端と返却blobを確認。先端・blobの全文SHAは codex/sessions/registry.md 巡回143表に記録。HQは a550b1a78aa1af06d2394af1e4ccb9b311e6a4c9 のままで、巡回141検証が最新取得可能な記録。HQ巡回142が実行中・未pushとの情報は本部からの連絡として記録し、検証結果とはみなさない。
+
+### 部門別集約
+
+- **事業1–15 / 499192a**: 巡回142自己点検を含む現返却を確認。B04/B06の現owner/claim、正規locator、注文・提供receipt、CMD1020全ACKの正本は未取得。部門のjob peek報告とこの集約での別時点read-only peekを区別。
+- **事業16–50 / 0e0e810**: 巡回142でHQ・build-outの検証cutoffを区別し、B20のwriter/API・owner/claim・本番audit、B35/44の正規I/O・receipt、B41/45の現在の決定原票が未取得と整理。限定Drive検索は不存在の証明ではない。
+- **事業51–100 / 931abdb**: 巡回142の限定履歴・原典参照を確認。B63/B86/B96/B97の適用判断・完全履歴・owner/claim、B73現行仕様と配備/claim、全50件のitem08一次記録は未取得。HOLD50維持。
+- **商業実行 / 5f1ed30**: 正規tracker、担当、最新照合日を未取得のまま維持。HQが対象とした商業版は33f3b5bで、後続3ed9ffa・5f1ed30はHQ未検証。照会は下書きで未送信。
+- **CORE / 8f71903**: 01–07の手順・様式に関する文書点検。Windows実機原票11群とowner/claimは未取得、CMD1020 BLOCKED維持。HQ cutoff f855fccより後の8f71903は未検証。
+
+HQが巡回142部門返却を独立検証済みとは扱わない。未取得を埋める推測、判定変更、PASS格上げはしていない。clarify返却02項目4のtip確認記述と末尾未取得行の矛盾、作成者訂正未確認も継続記録。
+
+### ジョブ・安定台帳の同日観測
+
+01:24 JSTに既存7 IDをread-only peek。6件enabled、11月集中jobはdisabled/finished。7件すべて表示されたrun/resultはcompletedかつID一致、failure=false。51–100の01:12開始run d8dc4b0d…は01:16:30にcompletedとなり、前run f871a704…とは別ID。配信状態は全件unknown。重複は宛先側audit未照合で未確認。詳細はjobs-dossier.md巡回143観測とoperations/stability-ledger.mdに記録。同日の再確認であり7日安定の認定ではない。
+
+### 未取得事項
+
+- 各事業の現owner/claimと個別一次原票：権威あるowner/claim台帳と正規業務システムの更新日時・record ID付き記録が必要。
+- Windows原票11群/CMD1020：CORE手順に沿う実機原票、発行元と全ACK保管先の一次記録が必要。
+- 既存7 jobの完全run履歴、delivery/recipient receipt、設定監査、宛先側run/idempotency/重複記録：既存IDの管理画面詳細・全履歴・配送欄と権威destination auditが必要。
+- 商業trackerの正規名称・所在・最新照合日：正規custodianまたは公式照合logの権限ある回答が必要。
+- clarify項目4の訂正：作成者による矛盾行の訂正commitと訂正後原典の照合が必要。
+- 7日安定記録：7日間それぞれの実測を日次で記録し、run・receipt・重複を確認する必要がある。
+- HQ独立検証：今回の指定返却を対象にした巡回142検証はGit上未push。新しいHQ返却で対象tip/blobを確認する必要がある。
+
+STOP・HOLD50を維持。ジョブ変更なし。対外送信なし。
