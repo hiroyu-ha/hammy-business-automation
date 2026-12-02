@@ -328,4 +328,4 @@ STOP/HOLD50を維持。照会文を含む対外送信、定期ジョブ変更・
 
 やりのこしたことは？ 正規trackerと実担当を権限ある原典で特定し、照合日を公式欄/logから取得すること。媒体別のowner/claim・取引receipt原票と、旧0/4検索の実行ログも未取得。今回の8c912 FINAL-v2本文は未読のまま。
 
-この巡回135追記の最初のコミット（branch `codex/commercial-return`）: 後続コミットで記録。
+この巡回135追記の最初のコミット（branch `codex/commercial-return`）: `5bb54b23ccd6fccc18b2b219b3f4ba4a3f642e0b`
