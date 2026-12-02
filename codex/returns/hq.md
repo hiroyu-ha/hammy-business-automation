@@ -381,3 +381,17 @@ H1–H6それぞれの依頼文は未送信であり、各票は取得を示す�
 横断job請求票は追加留保がある。新返却 `codex/returns/businesses-51-100.md` 行629の「51–100 job群に属する7 job」は誤った範囲結合。build-out@e33のjobs dossierは既存7 jobを複数部門に分けて列挙し、引用ID `6b05b6cd1e708191a9afb52a252cdfbe` はそのうち「51–100 autonomous research」1件を指す。依頼対象を当該1件にするか、全体7件にするか明確化が必要。これは旧返却との比較でも新しい横断依頼文に加わった不一致である。
 
 追記後も結論は **部分一致・要修正**。50行の行番号と全行共通の照会は実ファイルで確認した一方、4行はlatest overlay版の明示的な対応付けが未確認、H3のjob範囲に不一致、overlay原典の全件実読と現行業務原票は未取得。チェックリスト判定を変えず、STOP/HOLD50維持、対外送信・job変更/新設なし。
+
+## 独立検証 — 巡回122（2026-12-02 JST）
+
+作業開始時に `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行し、指定3返却を取得した。各結果はその時点のブランチ先端と実ファイルに限定する。チェックリスト判定は変更しない。
+
+| 対象 | 実ファイルと証跡 | 検証結果 |
+|---|---|---|
+| 事業1–15 | `codex/businesses-1-15-return@47f30f57b921d13d4558b443fdd2c38a1ff8bf1c`、`codex/returns/businesses-1-15.md` blob `55acab3b1fc267c7960298eb3dd18b168d00af32`、H5行553–559 | **参照修正は一致。受入・切替は未取得のまま。** H5の旧参照 `codex/returns/build-out/hq-acceptance-pack.md` を、実在するHQ返却パス `codex/returns/hq-acceptance-pack.md` とblob `e02dccc132f7c000f720808b2fa8d247c82787c5` に訂正している。現在のHQ返却ブランチでも同パスのblobが一致する。記載自体がこのファイルを様式/手順と区別し、実受入・切替・archive receiptの証拠ではなく取得も示さないと明記。受入、切替、旧会話archiveの原典・実施記録は今回取得していないため、受入完了やPASSとは扱わない。 |
+| 事業16–50 | `codex/businesses-16-50-return@35fafe279de2fcdc08405f9d8a975301b7092793`、`codex/returns/businesses-16-50.md` blob `3bd1d8edab1619abcbb0d9da770551efc3b8ebf4`、末尾「2026-12-02 JST — HQ独立検証結果の反映」 | **留保の追記は一致（限定的なHQ文書確認）。** 参照するHQ返却 `codex/returns/hq.md` のcommit `90e3b2d3c03b2b714328673107b425f77646eff6` のblobは `f35482557dd3aeffe6d09b79e6260bd7ec489791` で、当該commitは現HQ返却の履歴に含まれる。追記は35件のcurrent canonical locator/owner/claim不足と特別項目の現行原票未取得を維持し、HQが非公開Drive等の探索を全て再実行していない旨も残す。これらの留保は参照先の実物と合致し、原典不存在の主張や未取得の閉鎖、チェックリストPASSへの格上げはない。 |
+| 商業実行 | `codex/commercial-return@b7a256e6bb9f44df9a2ee70505b736e5d2846af6`。`codex/returns/commercial-execution.md` blob `66d895faaacadb89a5ce2bf3df8ffb5386da13bd`、`codex/returns/commercial-owner-handoff.md` blob `120301c89603a25f092a400746f66218085ca860`、`divisions/commercial-execution.md` blob `369ebe60b1b88023578c94cf6094a2e6e955ea19` | **部分一致指摘への文書修正は確認。最新照合日は未取得。** 旧「照合日」0行・「照合」4行の範囲不明記録を再現可能な結果として扱わず、歴史記録のままにしている。今回、候補シート「事業進捗ダッシュボード」の「入力」タブをSheetsコネクタで `A1:AE650` に限定して読み取り検索したところ、「照合日」0一致行、「照合」10一致行、結果切り捨てなし。範囲と件数は返却記載と一致した。メタデータ上の「入力」グリッドは1,065行×56列で他に6タブがあり、残り範囲/別タブは検索していない。候補表とFINAL-v2の正規trackerとの同一性、正規owner、照合欄/ログも未確認。従って最新照合日を特定せず、未取得のままとする。 |
+
+商業の参照経路訂正も照合した。`codex/returns/build-out/commercial-reference-request.md` はbuild-outの参照commit `e33df7a4336bda8485daa2e1594cbc8ad36c6f65` に存在し、blobは `274cbb1d3a272bfb36a1714e341632c129e51793`。同commitは現在取得したbuild-out `3270fc8b95e0153e713a63d229e5a8f4799c2908` の祖先であり、記載されたpath・ref・blobは一致する。文書内の依頼文は未送信の下書きと明記されている。
+
+この再検証で確認できたのは、参照パスの訂正、HQ限定確認の留保、および商業候補表の限定検索と文書上の限界まで。商業マスター原典の全文再読は今回再実施しておらず、最新照合日の原票も得ていない。未取得項目はPASSにせず、チェックリストの判定も変更しない。STOP/HOLD50維持。対外送信なし、定期job変更・新設なし。
