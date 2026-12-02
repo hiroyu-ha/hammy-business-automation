@@ -303,3 +303,11 @@ HQ `codex/hq-return@2ba2f278c063fab713e806d46b56bf00037eb3d1`（`hq.md` blob `00
 ### 巡回150後着refメモ — 2026-12-03 02:40 JST
 
 指定巡回149 branch tipsは前回663cabにすでに収載。作業中に届いたB1 `5a8303f`、B16 `bdfd225`、B51 `e473ff7`、CORE `94a0aea`の巡回150返却をregistry/FINAL-v2に追記。HQ 2baの対象先端を超えるため独立検証済みとはしない。商業は `9a543a1`。本体feat `7c5bc367`との判定同期を維持し、判定変更・PASS格上げなし。
+
+## 巡回151同期確認 — 2026-12-03 02:43 JST
+
+HQ `2ba2f278`、部門巡回150返却B1 `5a8303f`／B16 `bdfd225`／B51 `e473ff7`／商業 `9a543a1`／CORE `94a0aea`をfetch・ls-remoteで再確認。各返却path/blobと要点は巡回150として前回de1abf1に記録済み。HQ検証は旧cutoffに限定し、今回の部門返却への独立検証とはしない。feat本体 `7c5bc367` の判定同期を維持し、判定変更・PASS格上げなし。
+
+### 巡回151後着返却の同期 — 2026-12-03 02:45 JST
+
+最新fetchのB1 `03a81d0`、B16 `07426eb`、B51 `d95e0f0`、商業 `9c50e0a`、CORE `59aefeb`の巡回151/150追加返却をregistry/FINAL-v2に記録。HQ branch `cd8c3bf`はSHA-only post-push ref観測であり、新しい検証結果ではない。HQのlatest verificationは指定 `2ba2f278`の巡回148 cutoff（B16 `7bfcbb6`、B51 `0515d94`、商業 `1c09789`）。本体feat `7c5bc367`と同じ判定を維持し、本提案での判定変更/PASS格上げなし。

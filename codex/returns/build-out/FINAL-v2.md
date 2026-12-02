@@ -801,3 +801,30 @@ HQ 2baの検証記録はbuild-out比較cutoffをce00と記載する一方、作�
 - **商業:** 直近は `9a543a1`（巡回149）、HQの限定検証対象 `1c09789`より後。正規tracker/担当/最新照合日未取得。
 
 これら後着の自己点検をHQ検証済み・受入済みと扱わない。判定変更/PASS格上げなし。STOP/HOLD50維持。
+
+## 2026-12-03 02:43 JST — 巡回151・指定先端の再照合
+
+開始時に全refsをfetchし、ls-remoteでHQ `2ba2f278`と部門B1 `5a8303f`、B16 `bdfd225`、B51 `e473ff7`、商業 `9a543a1`、CORE `94a0aea`を確認。提示SHAと各remote先端は一致。返却path/blobは前回de1abf1の巡回150登録簿と照合し、指定先端・blob・巡回150の要点が既に収載されていることを確認した。
+
+HQの最新検証として扱う2ba2f27はB16 `7bfcbb6`、B51 `0515d94`、商業 `1c09789`の限定検証。現在のB16/B51/商業tipには検証範囲が及ばず、B1/CORE現tipも対象外。HQ検証済みとして扱う返却はありません。未取得や原票の状態を変更せず、判定変更/PASS格上げもしない。
+
+チェックリスト提案は `feat/initial-handover-index@7c5bc367` の本体判定に同期した状態を保持。clarify項目4のbranch/tip確認と、返却02末尾行の訂正未実施は別々に記録し、文書矛盾は未解消。STOP/HOLD50維持。
+
+### 同日の既存job・安定台帳観測
+
+02:43 JSTごろ既存7 exact IDをread-only peek。6件active/enabled、1件finished/disabled。最新run/result IDは前回から変化なし、7件表示はいずれもcompleted・failure=false、delivery unknown。12/03にrun IDで確認できた下限は4件（51–100 hourlyの2件、15事業収益化の2件）。全履歴ではない。job receipt、settings audit、宛先側重複照合は未取得。安定台帳への同日追記は日数を増やさず、7日安定とは認定しない。job操作なし。
+
+**やりのこしたことは？** 現行部門先端へのHQ独立検証、現owner/claimと業務原票、Windows原票11群/CMD1020全ACK、job receipt/settings audit/宛先重複照合、商業正規tracker・最新照合日、clarify返却02の訂正commit、7日安定記録は未取得または未成立。
+
+## 巡回151・後着返却の追加集約（2026-12-03 02:45 JST cutoff）
+
+開始時の指定先端（HQ 2ba2f278、B1 5a8303f、B16 bdfd225、B51 e473ff7、商業 9a543a1、CORE 94a0aea）はls-remote実測と一致し、de1abf1の巡回150表に記録済みだった。集約中の明示fetchでは部門が巡回151/150追補へ進んだため、最新追加返却も実読し、SHA/blobと内容を[registry巡回151後着表](../../sessions/registry.md)に記録した。
+
+- **HQ:** 最新branch tip `cd8c3bf`は「push後ref再観測」のみ。内容はls-remoteのSHA列挙であり、最新実検証を更新していない。HQの最新検証は依頼指定 `2ba2f278`巡回148で、検証対象はB16 `7bfcbb6`、B51 `0515d94`、商業 `1c09789`の限定文書・検索範囲。
+- **事業1–15:** `03a81d0`巡回151。HQのB1検証は1fa4ee4までで、この返却はHQ未検証。B04/B06現owner/claim・注文からrecipient受領、7 job receipt/audit/宛先重複、CMD1020全ACKは未取得。
+- **事業16–50:** `07426eb`巡回151。HQのB16対象7bfcbb6を超える後続tipは未検証。5事業の現claim・本番writer・受付I/O/receipt・権限者decisionの原票未取得。
+- **事業51–100:** `d95e0f0`巡回151。HQ対象0515d946から後続。B63/B86/B96/B97の全履歴/採否/適用/owner/claim、B73現仕様と配備/acceptance、全50 item08原票未取得。HOLD50維持。
+- **商業実行:** `9c50e0a`巡回150。HQ検証cutoff 1c09789から後続。Drive権限上の一般owner roleを業務担当者やtracker custodianと取り違えず、正規tracker、実担当、最新照合日は未取得のまま。
+- **CORE:** `59aefeb`巡回151。HQのCORE検証cutoff fed9c70より後続。build-out de1はCORE巡回150 `94a0aea`までの文書を収載しているが、現在tipは今回追補まで未収載。Windows原票11群未取得、CMD1020 BLOCKED。
+
+明示fetchで読んだこれらの部門自己点検はHQ独立検証ではない。チェックリスト本体 `feat/initial-handover-index@7c5bc367`との同期を維持し、判定変更/PASS格上げなし。STOP/HOLD50維持。receipt・settings audit・重複の独立照合、現claim、商業最新照合日、clarify返却02の訂正、7日安定はいずれも未取得/未成立。

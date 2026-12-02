@@ -804,3 +804,28 @@ clarify項目4はbranch/tip確認済みの根拠（HQ返却内のprivate source 
 | CORE | `94a0aeaed059f3cd2a22d7d5002f9c44eda9e1ee` | `codex/returns/core.md` / `c3d86df16237c132296eeebbc1c05bfedb668950` | 巡回150。HQ 2baはCORE `fed9c70`を巡回147・巡回148返却未到着として記録。巡回149 `b690468`はbuild-out663に集約済みだがHQ未検証。本tipもHQ/663未収載。Windows原票11群・owner/claim未取得、CMD1020 BLOCKED。 |
 
 商業 `9a543a11` の巡回149返却は前記02:38表どおり。HQ 2baが確認した `1c09789`より後続で、正規tracker・担当・最新照合日未取得を維持。各部門の巡回150自己点検はHQ独立検証として扱わない。
+
+## 2026-12-03 02:43 JST — 巡回151・最新指定返却を再照合
+
+開始時に全origin refsをfetchし`git ls-remote`と照合した。HQ先端は実画面指定の巡回148 `2ba2f278c063fab713e806d46b56bf00037eb3d1`、B1 `5a8303f992ca52fbb2bd6d5da69fc806924ae712`、B16 `bdfd2252e0db77b27bd60a6db79b4dcdbe0d964a`、B51 `e473ff7514af04c514352c5959ad8c79a6a386d4`、商業 `9a543a11e339d97ec51591214e43d1efd83f00e4`、CORE `94a0aeaed059f3cd2a22d7d5002f9c44eda9e1ee`、build-out `de1abf15e63bb5af919fb74cf6f827fbd83893ed`。全て依頼時点の提示先端と一致した。返却ファイルとblobはregistry巡回149/150表に記載された各SHAで一致し、追加ref進行は見られなかった。
+
+HQ 2ba2f27の巡回148検証範囲は、B16 `7bfcbb6`、B51 `0515d94`、商業 `1c09789`への限定的な文書・検索確認。今回の部門巡回150先端B16 `bdfd225`、B51 `e473ff7`、商業 `9a543a1`はそれぞれ後続でありHQ検証済みではない。B1 `5a8303f`とCORE `94a0aea`もHQ巡回148の記録上の対象外。各返却の自己点検・文書記述を業務原票取得や判定へ拡張しない。
+
+前回build-out `de1abf1`の巡回150表には、今回再確認したHQ/部門先端とblobが登録済み。巡回149集約の対象自体に新着差分はなかったため、その既存集約との照合結果を記録する。clarify項目4はbranch/tipの確認記録と返却02末尾の古い未取得行・作成者訂正なしを分け、後者は未解消のまま。
+
+チェックリスト本体の参照先 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`は開始時点で不変。判定変更・PASS格上げなし。STOP/HOLD50維持。
+
+### 巡回151・後着tipの実読cutoff — 2026-12-03 02:45 JST
+
+開始時に依頼されたcutoff（HQ `2ba2f278`、B1 `5a8303f`、B16 `bdfd225`、B51 `e473ff7`、商業 `9a543a1`、CORE `94a0aea`）は全てremoteと一致し、その返却はde1abf1で登録済みだった。その後の明示refspec fetchで以下の巡回151/150後着を受け取り、commit差分と本文を実読した。これが今回の追加fetch cutoff。
+
+| 部門 | 最新fetch先端 / commit時刻(JST) | 返却path / blob SHA | 内容・HQ検証状態 |
+|---|---|---|---|
+| HQ | `cd8c3bf3131a12862fb64c77a8483d2aa9dfbe32` / 02:43:14 | `codex/returns/hq.md` / `21d227ccad675321de0cbfeba6d0d778dbba9445` | 6行の「push後ref再観測」。ls-remoteでbuild-out/dept refを見た記録で、新しい独立業務検証ではない。HQの最新実検証は2ba2f27巡回148のまま。 |
+| 事業1–15 | `03a81d09d747336eb8b288da330dd18d1fe2862b` / 02:43:31 | `codex/returns/businesses-1-15.md` / `103c443206ba9f5e3710a32e779ce102ff6557bf` | 巡回151。HQ対象cutoffはB1 1fa4ee4まで。B04/B06現owner/claim、取引からrecipient受領、CMD1020全ACK、job receipt/audit未取得。clarify tip事実確認と返却02訂正なしを区別。 |
+| 事業16–50 | `07426ebe4a14039e58f51cb42d7bb610ae1b5a78` / 02:42:44 | `codex/returns/businesses-16-50.md` / `8aa9da1a500f55d5edb657637b25f07ae5149e5c` | 巡回151。HQ 2baの対象B16 7bfcbb6より新しいtipは未検証。B20 writer/audit/claim、B35/44受付からreceipt、B41/45 decision原票未取得。 |
+| 事業51–100 | `d95e0f03ea8d199efcc94b68de14c4b1b413e479` / 02:42:40 | `codex/returns/businesses-51-100.md` / `7fc9843f9143f7cf5ebd9cc6302b0e587956fbd8` | 巡回151。HQのB51対象は0515d946まで。巡回149/151 tipは未検証。B63/86/96/97全履歴/適用、B73現仕様、全50 item08原票未取得。HOLD50維持。 |
+| 商業実行 | `9c50e0af28b7a8dfb94febac79d4c3c6d3b22236` / 02:42:36 | 主文書 `e4ccd85f81ec55b9e65572c17f8002ea524b2fcc`; handoff `13dce7435dde50fcfd40194ae0f3c042fdc760a8`; division `bbed42afdc145e37094b62e35aee93cdbf6bf77c` | 巡回150。HQ対象は商業1c09789まで。Drive owner roleと業務担当/custodian/claimを区別。正規tracker/実担当/最新照合日未取得。 |
+| CORE | `59aefeb0bb7de83d0ff54754ee30b2ccb5471889` / 02:43:51 | `codex/returns/core.md` / `a17fe8d8b7a92345e35e38d13de99989cfcd9ef6` | 巡回151。HQ 2baが記録したCORE cutoff fed9c70より後続で未検証。build-out de1に94a0aeaまでのCORE巡回150は含まれ、現tipは未集約。Windows原票11群未取得、CMD1020 BLOCKED。 |
+
+HQ `cd8c3bf`本文は「push後ref再観測」としてSHA-only確認を報告し、更新先端の本文を検証していない。そこに記されたHQ-independent verification statusは2ba2f278の巡回148を超えない。今回の追加fetchで確認した部門後着返却をHQ検証済みと扱わない。
