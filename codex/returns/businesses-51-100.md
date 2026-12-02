@@ -1784,3 +1784,30 @@ HQ `7e5b03c…` は、巡回153集約 `00812b0…` とその後着表を照合�
 判定変更・PASS格上げなし。STOP/HOLD50維持。対外送信・応募・投稿・納品なし。定期job変更・新設・実行・再送なし。mainへpushしない。未取得は推測で埋めない。
 
 **やりのこしたことは？** B63/B86/B96/B97の完全overlay履歴・正式適用判断・現owner/claim/QA、B73の現行仕様束/ref/adapter/deploy/claim/I/O/受入、B51–B100全50件の最新item08一次record・canonical locator、権限あるcustodianによる実名確認が残る。今回追記はHQ未検証・構築未集約。
+
+## 巡回156 — HQ巡回155検証・構築巡回156集約の反映
+
+### 開始時fetchと読了範囲
+
+開始時に`git ls-remote origin refs/heads/codex/hq-return refs/heads/codex/build-out refs/heads/codex/businesses-51-100-return`を実行し、続けて全origin branchをfetchした。開始時先端はHQ `7e5b03c47dc968ac9bdda7e600a9304b50d64c1d`（指定値と一致）、構築 `a62695989147fa3b30108691eb95bf14459ebb3f`（指定値と一致）、自部門 `5326d0c674f3c12da5eae618f695c412ec118854`。読んだpath/blobと範囲は次のとおり。
+
+| 資料 | 実読範囲 |
+|---|---|
+| HQ `codex/returns/hq.md` at `7e5b03c…` / blob `acf5ae7ea588580fc94e55830fde899b7f5e0094` | 「独立検証 — 巡回155」節全体。build-out巡回153 cutoff、B51 `075fb82…`の検証範囲と未取得留保を確認。 |
+| 構築 `codex/returns/build-out/FINAL-v2.md` at `a626959…` / blob `28cff992c24fea799b092a21c8644f2792bcae03` | 「巡回156集約」節全体（行919–939）。自部門を含む各返却のcutoffと未取得項目を確認。 |
+| 構築 `codex/sessions/registry.md` at `a626959…` / blob `d9d7acf6b1c2f9c8da747b63c6237ece968f3d04` | 巡回156のref・path/blob登録を照合。 |
+| 自部門 `codex/returns/businesses-51-100.md` at `5326d0c…` / blob `7140a1658cb2c20078ff810446605dd901397cda` | 巡回155相当追記と、B63/B86/B96/B97/B73・全50 item08の個別未取得表を再確認。 |
+
+### HQ検証cutoffと構築集約cutoff
+
+HQ巡回155 `7e5b03c…` は、build-out `00812b0…`の参照表と後着表を対象に、自部門巡回154 `075fb82a9381083f806af14b1ec7ebe3ca1d763c` / blob `882eff51669608776ce9b801e5e515179c934420` を読み、B63/B86/B96/B97、B73、全50件item08の未取得留保を確認した。これは返却文書・Git参照・留保の独立確認であり、業務原票、current owner/claim、QAや配備を認定したものではない。
+
+構築巡回156 `a626959…` は `075fb82…` / blob `882eff5…` を「変更なし」として最新B51返却に掲載し、同じ原票不足とHOLD50維持を集約した。HQ巡回155はbuild-out巡回153 cutoffより後に、構築巡回156はHQ巡回155確認後に作成されており、双方の対象・順序を混同しない。今回追加する本節は両先端より後のため、HQ未検証・構築未集約。
+
+### 未取得項目の具体性を維持
+
+構築巡回156はB51の原票状態に変更なしと記録している。巡回154相当の個別表に列挙したB51–B100の各事業について、最新item08一次recordとcanonical locatorは引き続き未取得、custodian実名も未特定である。B63/B86/B96/B97の既知Drive locatorは各snapshot/overlay/audit/queueの過去に限定取得できた参照であり、完全revision履歴、正式採否・適用event、current owner/claim/QAの証拠にしない。B73 master v81も現行spec・全`$ref`・adapter/deployment・claim/I/O/acceptanceを証明しない。今回新しい業務原票を受領していないため、取得済み・未取得境界と担当role別の正規取得経路は既存の巡回154表どおりとし、未確認事項を補完しない。
+
+STOP/HOLD50維持。対外送信なし。判定変更・PASS格上げなし。定期job変更・新設・実行・再送なし。mainへpushしない。公開返却に個人情報・顧客非公開情報を追加しない。
+
+**やりのこしたことは？** B63/B86/B96/B97の完全履歴・適用判断・current owner/claim/QA、B73の現行仕様束/ref/adapter/deploy/claim/I/O/受入、全50事業の最新item08一次record・canonical locator、権限あるcustodianの実名確認と原票取得が未完了。今回追記自体もHQ未検証・構築未集約。
