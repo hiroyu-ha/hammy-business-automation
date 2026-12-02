@@ -299,3 +299,29 @@ CORE最新treeで次を開いて確認した。
 Windows原票11群は全て未取得。CMD1020はBLOCKED、PASSへの格上げなし。STOP/HOLD50維持。対外送信、実機操作、job変更・新設・再送なし。個人情報・認証情報・顧客非公開情報を追加していない。
 
 やりのこしたことは？ 巡回131結果をbuild-outへ集約する作業は未実施。Windows担当者から原票11群が到着した後の受入検証、current owner/claimおよび既存jobの状態・receipt/auditの権威sourceによるread-only照合が残る。原票到着前にPASSへ変更しない。
+
+## 2026-12-02 — HQ巡回132反映と受入手順の再点検（巡回133）
+
+開始時に `git fetch origin` を実行。HQ `codex/hq-return@10f6ea4a0b30d7cdfb193dedd007e22ffa477a51`、CORE `codex/core-return@9f87cc829d5dd8fe12bf485d0c23a10831c314c2`、build-out `codex/build-out@5c325db841737761c061c1748953d5f5b61754e5` を取得した。HQ返却 `codex/returns/hq.md` 全684行を読み、最新の巡回132追記（fe7a5a1から24行）を含めた。
+
+### HQのCORE所見と検証境界
+
+HQ巡回132はCORE `7c283d22…` の `55147ca…` 以降の24行追記を対象に、**一致（文書・様式の自己点検範囲）**とした。群7の必須local hash reportと、対象hashを確認するための原bytes/attestationを分け、証拠がなければCMD1020 BLOCKEDを保つ点、07 CSVを全行 `not retrieved` とする記録が整合しているとの所見である。HQは文書内の自己点検記録を業務原票・実環境の証拠とは区別し、Windows原票11群の受領、owner/claim、job receipt/auditの取得・確認を認定していない。
+
+HQが対象にしたCORE先端は `7c283d22…`。その後のCORE `9f87cc8…` の巡回132追記と今回の追記はHQ所見の対象外として区別する。build-out `5c325db…` は取得したが、HQ報告はbuild-out集約を今回の検証対象外としており、巡回132結果の集約を確認したとは扱わない。
+
+### 受入手順・改訂様式の再照合
+
+最新CORE treeの受入手順152行（blob `e339f0421bf0e8584106a72fd1c3970f5a828617`）、改訂checklist 76行（`449187aaddcec09a88c8cedcc52e3bafaf05df54`）、operator pack 29行、alignment差分記録、および03/04/07 CSVを読み直した。これら5つの手順・様式blobは前回自己点検以降変わっていない。03は30行×23列、04は1行×30列、07は9行×25列で、各CSVは全行が列幅一致し、受入状態は全て `not retrieved`。11群の期待形式・raw bytesごとのSHA-256/size・取得時刻・run/cycle/execution識別・群内linkage・独立manifest trust・未取得/未検証条件は引き続き整合する。群3のnative `.evtx` と補助`.clixml`、群1のprivate bytes再hash、群7の原bytesまたは同一rev3/full hashに結びつくattestation、群10のsnapshot/mapping/support source別行の条件に変更はない。新しい差分・判定変更はない。
+
+### owner/claimとjob receipt/auditのread-only照合範囲
+
+現時点で照合する対象を次のように限定する。これは確認範囲の定義であり、現在値を照合済みという意味ではない。
+
+- **owner/claim（群1・9）:** S01 deployment、queue、receiverの各対象について、権威sourceのcurrent claim ID、owner識別子、effective/update時刻、versionとの結合をread-only取得する。取得可能なexport/receiptはprivate領域で保全し、許可範囲でfile hashを計算する。履歴ACKだけではcurrent状態の証拠としない。人名・個人情報は公開repoに載せない。
+- **job/processとreceipt/audit（群10、および既存jobの状態確認）:** FLEET snapshotから参照される実job/OS processのID、権威sourceでの現在状態、mappingの根拠、effective期間、関連する既存execution/run ID、delivery/receipt、audit履歴を対応付けてread-only閲覧する。snapshot/query時刻とsource execution/query ID（sourceに存在しない場合は理由付きN/A）を記録する。単なる名称一致や集計件数ではmappingを確定しない。
+- **取得元の限界:** 現在の返却資料にはこれらの権威システムの具体的locator、認可済みアクセス、最新export/receipt/audit原票が示されていない。取得先や担当者を推測で補わず、各対象は未取得のまま扱う。原資料到着後、権限を確認してから照合し、read-only範囲を越える操作（起動・変更・再送・job設定変更）は行わない。
+
+Windows原票11群は全て未取得。CMD1020 BLOCKED、PASS格上げなし。STOP/HOLD50を維持。対外送信・実機操作・定期job変更/新設/再送なし。
+
+やりのこしたことは？ owner/claimとjob receipt/auditの権威source locator/権限および原票は未取得で、上記read-only範囲の実照合が残る。Windows原票11群の受領・受入検証、巡回132結果のbuild-out集約も未実施。未取得状態を変えず、証拠なしにPASSや完了へ格上げしない。
