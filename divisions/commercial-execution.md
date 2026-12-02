@@ -23,8 +23,8 @@ public repository; case-level detail stays in the private source systems.
 ## 2026-12-02 status-only check
 
 - The linked tracking sheet's Drive metadata was checked on 2026-12-02 JST;
-  its last modified timestamp was 2026-11-29 17:43:47 UTC. Cell contents
-  were not read or copied into this repository.
+  its last modified timestamp was 2026-11-29 17:43:47 UTC. A later filtered
+  body search is summarized below; no cell or row content was copied here.
 - The commercial Drive master v35 (version 195; modified 2026-12-01
   12:00 UTC) and the existing handover record still do not establish a
   current per-case media-state check against current media source records.
@@ -43,5 +43,22 @@ public repository; case-level detail stays in the private source systems.
 - The read ACK and its scope are recorded in
   `codex/returns/commercial-execution.md`. This is not evidence of native
   session creation or a session-system ACK.
-- NEXT_ACTIONS #5 remains open: the tracking sheet's metadata was checked,
-  but its cells and current media source state remain unverified.
+- NEXT_ACTIONS #5 remains open: the latest collation date was not identified
+  by filtered body searches, and current media source state remains unverified.
+
+## v35 heading status index — 2026-12-02
+
+- Fetched source tips: `feat/initial-handover-index`
+  `fe5ba14f1178441a83f56d46c457271a40fcfeaa`; `codex/build-out`
+  `db58aca1504ab9ca9e7384a3999d22c3c266b868`.
+- Commercial master v35 body was read. A visible-marker scan found 110
+  heading-like blocks; the build-out handover reports 85 blocks using an
+  unspecified method. The counts are not comparable and neither is a case
+  count. The status-only index is in
+  `codex/returns/commercial-execution.md`.
+- Current Drive metadata re-read: modified 2026-12-02 06:00:44.851 UTC;
+  current numeric version was not returned. The 2026-12-01 v195 metadata is
+  historical, not a current version assertion.
+- STOP classes (main, media-specific, per-case) and HOLD50 remain active.
+  Current media state and latest sheet collation date remain unverified;
+  NEXT_ACTIONS #5 stays open.
