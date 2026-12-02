@@ -215,3 +215,20 @@ fetch時点でHQは `codex/hq-return@bc05c1c3debbfb3fa7ede996741da0802ca779b0`�
 CORE bundleの追加kit/blob識別（Git blob SHA-1）: `01-s01-deployment.ps1` `5da68c7335a5981f5776f46e23735c590c4f1661`; `02-natural-cycles.ps1` `5324e708f3cc54de4026eb9bf73f06407670c742`; `03-queue-evidence.ps1` `1fbc29c7746d495bf6b0fd833d99cfaf4f5ab72b`; `04-verifier-evidence.ps1` `2f975f9166cb19b5dfdf74ef9251cb4e2363eddd`; `05-cmd1020-local-hash.ps1` `bdc44135cc6b51d8ef04f86410d937302c0a1f50`; `06-cmd2342-recompute.ps1` `c1d12d5a10479405d0d0096bdeb07da8b6f96b69`; `07-diagnostic-inputs.ps1` `8c581582fb1c84779904bf37a795c780bfb4bffc`; `08-claim-fleet-mapping.ps1` `0805489513de307a733776d40837d2492e8d0cd0`; kit `README.md` `93220860775d8c3e551fe0f1f1306d2984acf087`; `manifest-template.csv` `0f0ce502a7e765d18c1163048caee04d6ac23146`; copied `windows-operator-pack.md` `9123175be6729ba9072c14ee97a1dd14d8a4828c`.
 
 提案同期: 全6返却を参照根拠として追記したが、チェックリスト判定は変更していない。`feat@514cb293` の現行判定に同期し、PASS格上げなし。証跡追加、索引、請求文、紙上dry-runは現業原票の完了を意味しない。STOP/HOLD50を維持。job作成/変更なし、外部送信なし。返却branchの別ファイルはbuild-outへマージ/複製せず、そのbranch上のpath/blobを参照記録した。
+
+## 2026-12-02 20:13 JST — 再fetchによる返却先端・本体判定同期
+
+`git fetch origin`後、6返却branch、`feat/initial-handover-index`、`codex/build-out`を明示refspecで取得。6返却先端および各返却本文のblobは、直前集約 `codex/build-out@383567ee66d29f8ee1a189bcebc5e419c5ac89d8` の記録と同一だった。従って今回新たな部門返却差分はなし。下表は現在のfetch結果と返却ファイルblobの再確認値。
+
+| 部門 | 現在のbranch先端 | 返却pathとblob SHA（前回集約と同一） |
+|---|---|---|
+| 経営HQ | `codex/hq-return@ff89d5e465b30bde6c767e5817a6eb959424ac59` | `codex/returns/hq.md` `0dd91e9a0adda947162ed12b9d584761ce55bdea`; `hq-acceptance-pack.md` `f67a583486a2cb2657965ed85f0bf180095b116c` |
+| 事業1–15 | `codex/businesses-1-15-return@0fcb4703539221c7cde20237aa5c86cf8935da21` | `codex/returns/businesses-1-15.md` `8358c3e68b7a4bee80f644e7d786f2640c3d3e2b` |
+| 事業16–50 | `codex/businesses-16-50-return@361b361b8daabb44b293141a6dd62d508433b5ee` | `codex/returns/businesses-16-50.md` `7efdc231ee97e9d2fd039ee64d77b059d8630dea` |
+| 事業51–100 | `codex/businesses-51-100-return@33e162c04e4461a3b8fd22c92a2efec4640edbe5` | `codex/returns/businesses-51-100.md` `2e2a2eca539468ead439281fdbb42038e38853f1` |
+| 商業実行 | `codex/commercial-return@3447675470672f61515479f517f7d00d3c414a1b` | `codex/returns/commercial-execution.md` `70b35a101676d9fab321dcf1936884e024858a7d` |
+| CORE | `codex/core-return@4576150ca5c65aa0b63b4d3c8d1fff24c15b976e` | `codex/returns/core.md` `eb7d08d153416af6ba19505584a774c93ee0a094`; `core-intake-dry-run-20261202.md` `c71e6000ae8ac380319421518cb6ac6329acf375` |
+
+返却本文・追加物の従前要約およびCORE bundle内kit/blob一覧は前節とFINAL-v2を参照。SHA同一性から、既読の返却内容に今回差分はない。取得基準のhandoverは `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、その `acceptance/checklist-20.md` blobは `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`。
+
+本体末尾のHQ判定注記は、項目02をPASSへ戻した根拠としてHQ返却 `codex/hq-return@bc05c1c3` のアクセス再検証記録とHQによる19:38 JSTの画面観測を記載する。同注記はbranch-protection rules画面を未取得とも明記。提案だけを本体の判定・根拠表示に同期した。`acceptance/checklist-20.md`本体は変更していない。既存STOP/HOLD50維持、ジョブ設定変更なし、外部送信なし。

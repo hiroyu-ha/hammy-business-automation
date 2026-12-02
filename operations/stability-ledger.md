@@ -222,3 +222,19 @@ The seven-day window still needs six more consecutive daily records, actual deli
 **配送・監査:** delivery statusは7件すべてunknown。閉じる情報源は既存各IDの管理画面にある配送receipt（送信先、状態、時刻、receipt/message ID）と設定監査履歴。変更はしない。
 
 これは2026-12-02 Day 0の同日点観測であり、未来日を先埋めせず、過去日も後埋めしない。7日連続の記録は揃っておらず「安定」と認定しない。復旧イベント・後継HQ受入・Windows原票は未確認のまま。STOP/HOLD50維持、既存ジョブ以外の作成/再有効化/改名/変更なし。
+
+## Day 0 同日追記 — 2026-12-02 20:13 JST（既存7 ID再確認）
+
+取得時刻: 2026-12-02 20:13 JST（実行時計UTC 11:13台）。同じ既存7 IDをID指定でread-only peek。以下はそのpeekが返す最新の1 run/resultのみ。payload本文は台帳へ転記しない。設定・周期は変更なし。
+
+| Job ID | 状態 / 次回予定 JST | 最新表示run（予定 / 開始 / 完了 JST） | 結果 / delivery |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | enabled / 12-02 21:00 | `f13a5222-a7c4-8329-831d-8c5c52aa6186`（15:00 / 14:59:42 / 15:04:59） | completed、result ID一致、failure=false、unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | enabled / 12-02 20:09:49 | `99523b5c-49b0-8323-97fc-85759b961ca7`（19:09:49 / 19:13:49 / 19:17:36） | completed、result ID一致、failure=false、unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | disabled / 次回なし | `5159a553-8018-8332-a65a-06faa58a1a75`（11-30 23:00 / 23:01:48 / 23:07:57） | completed、result ID一致、failure=false、12-02 run表示なし、unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | enabled / 12-02 21:30 | `53bc960d-b9c0-8332-9439-fa8f57918342`（15:30 / 15:35:00 / 15:40:57） | completed、result ID一致、failure=false、unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | enabled / 12-03 08:00 | `22178f02-ec7c-832b-badd-2929b36229ec`（12-02 08:00 / 08:03:43 / 08:07:45） | completed、result ID一致、failure=false、unknown |
+| `6b05ba93e590819189c44d2e0b766710` | enabled / 12-02 21:00 | `1ded45f2-af98-8323-beb7-5597a0c41eba`（15:00 / 14:59:22 / 15:01:15） | completed、result ID一致、failure=false、unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | enabled / 12-02 20:45 | `d6ad1064-473c-8332-8e60-a4eed48fc12a`（19:45 / 19:43:56 / 19:46:05） | completed、result ID一致、failure=false、unknown |
+
+6 IDはenabled、集中jobはdisabled。peekは各IDの最新runだけを示し、本日の全発火を網羅しない。run IDは相互に異なるが、下流処理との照合がなく重複有無は未確認。全7件のdelivery statusはunknown。receipt/設定監査履歴の情報源は各既存job IDの管理画面にある配送詳細（状態・時刻・receipt/message ID）と設定監査履歴。重複照合には各権威ある書込み先のrun IDと安定業務ID/idempotency keyを結合した監査記録が必要。7日連続記録はまだ揃わず安定とは認定しない。

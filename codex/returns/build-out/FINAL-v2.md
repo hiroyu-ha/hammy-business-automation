@@ -168,7 +168,7 @@ HQによる報告は19件中12件再検証済み、7件要再修正。7件は以
 
 ### チェックリスト提案と状態
 
-[チェックリスト提案](checklist-proposal.md)を現行本体 `feat@514cb2937abfe97c96c8954e0a4540049bb1ca8c` に同期したまま、今回の返却証跡への参照を追加する。現在の判定は01 PASS、02 In progress、03 PASS、04 In progress、05 Difference found、06–08 Not retrieved、09–12 In progress、13–15 Not retrieved、16–18 In progress、19 PASS、20 In progress。今回判定を変更した項目はない。PASS格上げなし。項目08はレンジ別一覧が増えたが、全事業の最新状態・検証日・正本・次アクションの完全な原票照合は未確立。項目02の再調査は権限/接続画面を確認できず判定材料にならない。CORE dry-runはWindows実機証跡ではない。
+[チェックリスト提案](checklist-proposal.md)は、今回取得した `feat@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` の判定に同期した。今回の参照元 `feat@514cb293` では01 PASS、02 In progress、03 PASS、04 In progress、05 Difference found、06–08 Not retrieved、09–12 In progress、13–15 Not retrieved、16–18 In progress、19 PASS、20 In progressだった。現行 `feat@7c5bc367` では本部判断により02もPASS。提案の更新は新しい本体判定の転記であり、本タスクで独自に判定を変更していない。項目08はレンジ別一覧が増えたが全事業の最新状態・検証日・正本・次アクションの完全な原票照合は未確立。CORE dry-runはWindows実機証跡ではない。
 
 ### 今回も未取得の項目
 
@@ -179,7 +179,7 @@ HQによる報告は19件中12件再検証済み、7件要再修正。7件は以
 5. **7日連続の安定記録** — 連続日数の証跡が揃っていない。閉じる情報源: 未来日を埋めず、日々の既存job ID実測、発火結果、receipt、重複照合、復旧記録、後継HQ受入を日付順に収集。
 6. **下流の重複独立照合** — peekはIDごとの最新run/resultのみで、業務適用履歴と結合しない。閉じる情報源: 各処理の権威ある書込み先の監査/活動履歴画面でrun IDと安定業務ID/idempotency key、適用時刻、重複/拒否結果を関連付けた証跡。
 7. **後継HQ受入・レーン切替・旧チャット保管** — 受入/切替/保管記録は未取得。閉じる情報源: 本部と後継HQが記録する実受入・認可済み保管・切替証跡。7日記録等の前提が揃うまで推定しない。
-8. **項目02の現在のアクセス画面** — HQの調査ではCodex画面403で確認不可。閉じる情報源: repo/account ownerまたはplatform adminが提供する現在のCodex環境共有・repo接続・アクセス権限の画面または監査記録。
+8. **branch-protection rules画面** — HQがfeat@7c5bc367で項目02をPASSへ戻した一方、その末尾注記はbranch-protection rules画面を未取得と明記する。これは本部判定を覆す独自判定ではなく、当該画面情報の未取得記録。閉じる情報源: repo owner/adminが取得するbranch settings/rules screen or API audit record.
 
 ### 当日ジョブ実測
 
@@ -188,3 +188,12 @@ HQによる報告は19件中12件再検証済み、7件要再修正。7件は以
 ### 維持した境界
 
 STOPと研究部門HOLD50を維持。ジョブの新規作成・再有効化・改名・変更、外部送信、応募、投稿、納品、本番書込みなし。顧客/個人/案件値、認証情報、公開可否未確認原票を公開repoへ追加していない。いずれの部門も移行済み/切替済みとは記録していない。
+
+
+## 2026-12-02 20:13 JST — 再fetch・提案同期の更新
+
+作業開始時に `git fetch origin` を行い、6返却branchとfeatを明示refspecで更新した。featは `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`（checklist blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`）へ進み、項目02と19がPASS、他の項目は既記載状態。末尾HQ判定注記の項目02の根拠は、HQ返却 `bc05c1c3` の再検証パックと、HQが記録した2026-12-02 19:38 JSTのCodex Cloud設定画面観測。HQ注記にはbranch-protection rules画面は未取得とある。提案をこの本体判定・根拠に同期し、独立の判定は追加していない。
+
+6返却branch先端は前回集約commit `codex/build-out@383567ee66d29f8ee1a189bcebc5e419c5ac89d8` に記録した各SHAとすべて同一。今回 `git rev-parse <branch>:<return-path>` で各返却本文のblob SHAも前回表と同一と再確認した。新規返却内容や差分は無いため、既存の部門別要約・未取得一覧をそのまま維持する（登録簿に再fetch結果を記録）。
+
+当日既存job IDの再確認は [stability-ledger.md](../../../operations/stability-ledger.md) に追記。全7件のdelivery unknown、重複未確認、7日安定未成立は継続。
