@@ -329,3 +329,37 @@ STOP/HOLD50を維持。照会文を含む対外送信、定期ジョブ変更・
 やりのこしたことは？ 正規trackerと実担当を権限ある原典で特定し、照合日を公式欄/logから取得すること。媒体別のowner/claim・取引receipt原票と、旧0/4検索の実行ログも未取得。今回の8c912 FINAL-v2本文は未読のまま。
 
 この巡回135追記の最初のコミット（branch `codex/commercial-return`）: `5bb54b23ccd6fccc18b2b219b3f4ba4a3f642e0b`
+
+
+## 巡回136 — HQ巡回134所見の反映と現行返却の自己照合（2026-12-03 JST）
+
+`git fetch origin` でHQ `codex/hq-return@ed372ac026aec5f7806d254e6cad7497e07002d9`、自部門 `codex/commercial-return@a5543e662f8dbe11cdd64d252088ad3a2f545675`、build-out `codex/build-out@9a6aeca41617e5c28e87d34d2cacc8a36810dae8` を取得した。HQ返却 `codex/returns/hq.md` blob `31dba1a67ad784c87294eef7d4e75e4952010e25` の巡回134節（lines 686–713）を実読した。HQの商業判定は `cb5e183693b6...` の返却本文blob `75b8677f1c033d25358ec766cd4c816f4f0b1d93` を対象とし、巡回133追記の初回commit参照 `95fe871...` が履歴上の祖先であることを「一致」と確認した。正規tracker・実owner・照合日は未取得のままとする所見にも反映した。現在の返却 `a5543e6...` はcb5eより後の巡回134/135追記を含むため、HQの検証済み対象を現行先端へ拡張しない。今回の自己照合では、その後続記録と参照先を別に確認した。
+
+### FINAL-v2の確認主体・時点・範囲
+
+| build-out先端 | FINAL-v2 blob | 確認主体・記録された範囲 |
+|---|---|---|
+| `8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce` | `6ee9613d7fe7b450dec7c1f29c534f27c560a1a5` | HQ巡回132の記録はtree/blob識別のみ、本文未読。 |
+| `5c325db841737761c061c1748953d5f5b61754e5` | `573f5aa3578cf32370263a0f7b05357004c8445d` | HQ巡回133（58f返却）はFINAL-v2を実読対象に挙げ、内容確認結果を記録。本文未読とは扱わない。商業巡回133の当時の確認は自分のblob確認範囲に限られる。 |
+| `8c91268fa8c417a5cc5130ea5296cf2a88e4f052` | `45c589a11c4bb0dd4d4807ee86c79664ef97e0ed` | HQ巡回134（ed372返却）はFINAL-v2を実読対象に含め、内容検証結果を記録。本文未読とは扱わない。商業巡回135での自分の確認は当時blob識別のみだった。 |
+| 現行 `9a6aeca41617e5c28e87d34d2cacc8a36810dae8` | `742639970e9647eb47d7bc696bf400fbc241891f` | 今回はGit tree上のblob識別のみ。本文未読・内容未照合。HQ ed372の8c912時点の確認を現行9a6に拡張しない。 |
+
+### Tracker・owner・照合日の原典再確認
+
+Drive商業master「20261128_1705_COMMERCIAL_MASTER_INDEX_v35_選定期限追補」は再fetchし、全文テキスト99,845文字/418行を得た。metadata更新時刻 `2026-12-02T11:59:44.081Z` は前回確認値から変わらず、本文の内部履歴はv35–v45。全文語検索では「照合日」「最新照合」「tracker」0件、「事業進捗ダッシュボード」1件。masterは本件の正規tracker ownerを割り当てる原典ではなく、実担当者・照合日を確定できない。
+
+候補Sheet「事業進捗ダッシュボード」のmetadataも再確認し、7タブのgrid寸法・timezone `Etc/GMT`・metadata更新時刻 `2026-11-29T17:43:47.317Z` は前回確認値と同じ。全7タブのmetadata gridをbounded searchし、語「照合日」は0行、「照合」は計16行、切り捨てなし。設定tabの担当/責任者/owner/正規tracker等9語は各0行。入力ヘッダにowner欄はなく、事業別進捗の「最終更新」は照合日ではない。したがってcandidate Sheetの検索接続は動作しているが、正規trackerとしての承認や実担当者の証拠にはならず、最新照合日も未取得のまま。検索範囲・件数は前巡回135の記録から変化していないことを再確認した。セル/案件値は返却へ転記していない。
+
+| 未取得事項 | 必要原票・行為の持ち主 | 次の取得経路・本部確認 |
+|---|---|---|
+| 現行owner/claim | 商業の正規owner/claim台帳。持ち主役割は商業owner/claim custodian、実担当者は未特定 | custodianが正規台帳の名称/locatorを特定し、公式媒体権限者が別なら現取引画面・receipt/監査記録を確認してstatus-only集計を返す。本部は原典の正規性・確認者の役割/日付・件数整合を確認 |
+| 媒体別の返信/期限/発注/納品/精算状態 | 各公式媒体アカウントの閲覧権限者または現claim担当。実名・具体的locatorは未取得 | 商業custodianが担当を特定し、各人が自分の公式画面/receipt/監査記録を確認。案件値なしの区分件数と確認日だけをcustodianへ返す。本部は原典種別・権限・日付・件数整合を確認。外部操作なし |
+| 正規tracker・実担当 | 正規trackerの正式名称/locatorと、そのcustodianまたは公式log閲覧権限者 | 既知のDashboardは候補のみ。権限者が正式名称・参照先・tab/fieldまたはlog識別情報を示し、正規性と確認者権限を本部が照合。公開返却には人名を載せず役割のみ記録 |
+| 最新照合日（JST） | 正規tracker custodianまたは照合log閲覧権限者 | 同者が正規欄/公式logを確認し、日付と原典根拠をstatus-onlyで返す。本部はsource・権限・欄/logの意味・JSTを確認。更新時刻や候補検索ヒットで代替しない |
+| 過去0/4検索ログ | 過去実行環境/connector auditの保管者。原典上、役割・保存先・run IDはいずれも未特定 | 必要原票は実際のrange/query/time/resultを含むinvocation/audit log。現repoと今回のDrive/Sheet読取から保存先へ辿れない。保管者や経路の特定は引き続き未取得。担当者に推測補完を求めず、記録が提示された場合のみ本部照合 |
+
+既存依頼文は下書きのまま未送信。STOP/HOLD50を維持し、対外送信・定期job変更/新設はしていない。
+
+やりのこしたことは？ 正規trackerと実担当者を権限ある原典で特定し、公式欄/logから最新照合日を得ること。現行9a6のFINAL-v2本文と、旧0/4検索の実行ログも未読/未取得のまま。
+
+この巡回136追記の最初のコミット（branch `codex/commercial-return`）: 後続コミットで記録。

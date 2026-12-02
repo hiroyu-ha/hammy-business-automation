@@ -240,3 +240,10 @@ The current handoff still has no confirmed canonical tracker, named owner, or la
 - `使い方・設定`のowner/担当関連9語ヒット0、入力ヘッダにowner欄なし。既存の各未取得項目について、必要原票・役割・取得ルート・本部確認条件をhandoffへ分解。旧0/4の実行ログは保管者・locator・run IDが原典上未特定で、取得経路そのものが未確定。
 - FINAL-v2確認主体を分離: 8d59はHQ blob確認のみ・本文未読、5c325はHQ巡回133が実読対象・内容結果を記録、現行8c912は本巡回のblob確認のみ・本文未読。fetchでHQ refが`974fd7a...`へ進んだが、本巡回は未読・非依存。
 - 正規tracker custodian/照合log権限者からの確認依頼は下書きのまま。STOP/HOLD50維持、照会送信・対外送信なし、job変更・新設なし。案件行・個人名は記録なし。
+
+## 2026-12-03 HQ巡回136反映・現行範囲の自己照合
+
+- HQ ed372の巡回134商業判定はcb5e183のcommit参照確認に対する一致判定。現在の自部門a5543e6は後続の巡回134/135追記を含み、HQ判定の対象外。今回、Drive商業masterと候補Sheetを再取得して後続記録の数値/出典を照合したが、owner・正規tracker・最新照合日の証拠に更新なし。
+- 8d59はHQ巡回132のblobのみ、5c325はHQ巡回133の本文実読/内容確認、8c912はHQ巡回134の本文実読/内容確認。現行build-out 9a6aecのFINAL-v2は本巡回でblobのみ確認、本文未読。
+- candidate Dashboardは7タブ全gridを再検索し、`照合日`0行・`照合`16行、切捨てなし。設定tabの担当/owner検索9語は各0行。候補は正規trackerと未確認で、最新日付・実担当者は未取得。取得holderは正規tracker custodian/log閲覧権限者、依頼は下書きのみ。
+- STOP/HOLD50維持。対外送信なし、job変更・新設なし。

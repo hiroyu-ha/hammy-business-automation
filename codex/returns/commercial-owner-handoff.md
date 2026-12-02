@@ -263,3 +263,20 @@ Drive商業master「20261128_1705_COMMERCIAL_MASTER_INDEX_v35_選定期限追補
 | 現行fetch 8c912 `8c91268fa8c417a5cc5130ea5296cf2a88e4f052` | `45c589a11c4bb0dd4d4807ee86c79664ef97e0ed` | 今回の商業側確認はblob識別のみ・本文未読。HQ refはfetch中に974fd7aへ進んだが未読であり、この最新版による確認有無は主張しない |
 
 これは文書の閲覧履歴とtree上のblob確認を区別した記録であり、FINAL-v2が指す業務原票の取得記録ではない。STOP/HOLD50維持、照会送信なし。
+
+## 巡回136 — HQ検証の反映・holder/route更新（2026-12-03 JST）
+
+HQ `codex/hq-return@ed372ac026aec5f7806d254e6cad7497e07002d9` の巡回134商業行は、`cb5e183...` にある巡回133 commit参照を履歴上の祖先確認により一致とした。現行handoffの親branch先端は `a5543e6...` で、後続の巡回134/135の追記はそのHQ判定対象外。今回その後続差分も自己照合し、担当/日付状態は変わらないことを確認した。
+
+Drive商業masterと候補Sheetのmetadata・全文/全grid検索を再確認したが、新しい正規tracker locator、実担当者、照合日原票は得ていない。役割と取得経路は巡回135の項目別表を維持する。要約すると、①owner/claimは商業owner/claim custodianが正規台帳のlocatorを特定し、公式媒体権限者から状態件数を集約、②媒体別状態は各accountの権限者/現claim担当が取引画面・receipt/監査記録を読みstatus-onlyで返す、③tracker locatorと実担当は正規tracker custodianが名称・参照先・tab/fieldまたはlog識別子を提示、④最新日付は同custodian/log権限者が原典を読みJST根拠を返す、⑤旧0/4ログは過去実行環境/connector audit保管者から呼出引数・範囲・検索語・時刻・結果を得る必要があるが、担当/保存先/run IDが未特定。取得後は本部が正規性・権限・日付定義・件数整合を照合する。
+
+## FINAL-v2の主体別・時点別確認履歴
+
+| 先端 | blob | 確認主体・範囲 |
+|---|---|---|
+| 8d59 | `6ee9613d7fe7b450dec7c1f29c534f27c560a1a5` | HQ巡回132はblob確認のみ・本文未読。 |
+| 5c325 | `573f5aa3578cf32370263a0f7b05357004c8445d` | HQ巡回133は本文実読対象として内容結果を記載。本文未読ではない。前回商業側のblob確認だけの観測とは主体を分ける。 |
+| 8c912 | `45c589a11c4bb0dd4d4807ee86c79664ef97e0ed` | HQ巡回134（ed372）は本文読取対象と内容所見を記録。巡回135の商業側確認は当時tree/blobのみ。 |
+| 現行9a6aec | `742639970e9647eb47d7bc696bf400fbc241891f` | 今回の商業側はblob確認のみ・本文未読。ed372の範囲外。 |
+
+既存依頼1/2は下書きのまま未送信。個人名、顧客値、案件行は公開記録へ入れない。STOP/HOLD50維持。
