@@ -449,3 +449,46 @@ Google DriveからHQ master（ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`�
 ### 最新feat判定との整合メモ（2026-12-02）
 
 この請求パックの前版 `0fcb4703539221c7cde20237aa5c86cf8935da21` は項目08をIn progressと記していた。一方、今回fetchした本部feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` の `acceptance/checklist-20.md` は項目08をNot retrievedと判定し、build-out `FINAL-v2@383567ee66d29f8ee1a189bcebc5e419c5ac89d8` も同じ集約時点に全事業の最新状態・検証日・正本・次アクションの完全な原票照合は未確立としている。今回は事業別の個別現況原票を取得していないため、最新判定に合わせNot retrievedを採用する。前版のIn progress表記は履歴としてのみ残し、現在のチェック判定には用いない。
+
+## 自己点検差分: 最新FINAL-v2との未取得項目突合（2026-12-02 JST）
+
+### 比較基点と方法
+
+開始時に `git fetch origin` で `codex/build-out` を取得。比較時点のbuild-out先端は `8d9cecf774fe2ab0119d9cc5b0a6c03670d32cab`、返却パックの比較対象は `codex/businesses-1-15-return@ea23ed6290ca34497d0c09360ce30a2c25f21167`（今回追記前）である。最新版 `codex/returns/build-out/FINAL-v2.md` の「今回も未取得の項目」8件と、20:22 JSTの新規到着返却集約・継続未取得事項を読み、パック本体のB01–B15各票、Q1–Q3、FINAL-v2境界説明と照合した。依頼どおり、この節は差分一覧のみで、パック本体・各請求文・チェックリスト判定は変更しない。
+
+### FINAL-v2各未取得項目との照合
+
+| FINAL-v2項目 | FINAL-v2が示す原典・持ち主・必要証拠 | ea23パックの対応 | 差分・欠けているもの |
+|---|---|---|---|
+| 1. 現claim・個別原票 | 各事業の現行authoritative owner/claim台帳、正規I/O・更新履歴・実run原票。持ち主は各事業の原票owner/担当。1–15ではB04/B06正規接続・claim、queue失敗同一run、全事業の個別状態。 | B01–B15ごとにHQ台帳担当と下流原票管理者への項目・請求文を記載。B04/B06の宛先/owner/claimを分割し、Q1にqueue raw/traceback/source/hash/schema要求。 | **依頼設計は対応あり、現原典の閉鎖証拠は不足。** 全15事業の正式ID対応・現在のsource locator・現owner/claimを示す台帳自体は未取得。B07–B15は仮ラベルのままで、HQ台帳担当を入口にした照会に留まる。各票の持ち主はロール名までで、実名・送付先/権限確認はない。B04/B06でも注文/資格イベント・現在の正規接続・設置/取得receiptは未取得。FINAL-v2が求める原票そのものをパック記載の履歴・候補IDで代替できない。 |
+| 2. Windows実機原票11群 | 所在 `operations/windows-operator-pack.md` とCOREのread-only kit。持ち主は権限あるWindows運用者。取得日時、run/自然cycle、full hash付きの実機原票。 | Q2に11群すべてを列挙し、同一queue原票をQ1と相互参照。原票を私的経路で受ける請求文あり。 | **依頼項目は網羅、受領先の特定は未完。** Windows owner sideというロールはあるが、運用者の氏名/正規窓口、実際の承認済み私的提出先、CORE kitの取得/実行結果はパックにない。文面は手順書を参照するだけで、kitの実行・原票回収を証明しない。 |
+| 3. 既存7 jobのdelivery receipt・設定監査履歴 | FINAL-v2の既存7 job IDに対応する管理画面/実行履歴/配信パネル。HQ job管理owner。送信先、配信時刻、receiptまたはrecipient-side message ID、設定監査履歴。 | `他のFINAL-v2未取得事項との境界`で未取得とロール概略を述べるのみ。 | **パックに専用請求票・完結文面なし。** 7つのjob IDの列挙/対応、管理画面の具体的所在、HQ内のjob管理担当者/ロール、receipt/監査ログの保存先、取得日時・結果を依頼する完成文が欠ける。 |
+| 4. 商業追跡表の最新照合日 | 商業ownerが参照する権威ある追跡表の該当欄またはstatus-only照合ログ。要求はファイル名/所在/版/更新時刻または最新照合日のみ。 | 境界説明に商業owner・最新照合日という名称のみ。 | **パックに専用請求票・完結文面なし。** 返却内の既知sheet locator（1–15の事業進捗sheet）と、FINAL-v2の商業追跡表は同一と確認できていない。正規commercial trackerのlocator、commercial ownerの実際の窓口、案件内容を出さず照合日と資料参照だけを返す依頼文が欠ける。 |
+| 5. 7日連続の安定記録 | 日々の既存job ID実測、run/receipt、独立重複照合、復旧記録、後継HQ受入を日付順に蓄積。持ち主はHQ/既存job監視者および関連system owner。 | 境界説明に未取得項目として列挙するのみ。 | **専用の原典所在地・担当者・請求文なし。** 台帳ファイル/欄、日ごとの必須列・証跡の保管先、どの既存job監視ロールがstatus-only記録を返すか、欠測日/失敗日の記録を求める文面がない。未来日を埋めない制約は他文面から類推できるが、この依頼の完結票にはなっていない。 |
+| 6. 下流処理の重複独立照合 | 各処理先の権威ある監査/活動履歴画面。処理先owner。automation run ID、安定業務ID/idempotency key、適用時刻、重複/拒否結果の結合証拠。 | 境界説明で項目名のみ。Q2のFLEET→job/process mappingは含む。 | **専用依頼票なし。** FLEETとOS processの対応表（Windows原票#10）だけでは、各下流書込み先の適用履歴を独立照合できない。処理ごとの書込み先locator・system owner・監査record fields・status-only回答文が欠ける。 |
+| 7. 後継HQ受入・レーン切替・旧チャット保管 | 実際の切替記録、認可済み旧チャット保管記録、後継HQ受入記録。持ち主は本部・後継HQおよび保管権限者。 | 境界説明で未取得と持ち主ロールのみ。 | **専用請求票・所在・完結文面なし。** 受入の記録先、承認者、切替日時/対象/rollbackまたは保存確認記録のlocator、誰が受領を記録するか、未実施の場合の回答文がない。 |
+| 8. branch-protection rules画面 | repo owner/adminが取得するGitHub repository branch settings/rules画面またはAPI audit record。 | パック本文に独立項目なし。以前の `他のFINAL-v2未取得事項` に「項目02のアクセス画面」と記述。 | **パックにない項目と旧記載の差異。** 最新FINAL-v2はbranch-protection rulesを明示している。パックの「項目02アクセス画面」は最新featで項目02がPASSになったことと混同し得るうえ、branch-protection画面の要求にはなっていない。repo owner/admin、正確なrules path/API audit、取得するpolicy/exception/確認日を求める文面がない。 |
+
+### パック側にのみある記述・粒度
+
+| パック側の項目 | 最新FINAL-v2上の位置 | 差分判定 |
+|---|---|---|
+| B01/B02の歴史記事ID、B04/B06商品/記事locator、B03/B05の旧草稿言及、B07–B15仮ラベルごとの個別請求票 | FINAL-v2項目1「各事業の個別状態・owner/claim・正規I/O」 | **追加の個別化であり、別の横断未取得項目ではない。** 歴史locatorは現行原典証拠ではなく、公式ID対応/現状を問い合わせるための検索起点としてのみ記載。現原票の所在/holderがないケースはその欠落を認める。 |
+| B04/B06の宛先・owner・claim三分割、購入資格・注文/返金・設置/hash/取得receiptの要求 | FINAL-v2項目1のB04/B06個別原票 | **必要項目を具体化した下位要件。** パックには受付文があるが、HQ独立レビュー要約でも購入/owner/claim/receiptが欠けており「閉鎖直前」とするには不足と記録された。 |
+| Q1 queue failure票 | FINAL-v2項目1のqueue同一run原票、項目2のWindows原票#5 | **同一証拠の重ね書き。** Q1はqueue起因の請求票、Q2はWindows 11群中の#5として同じ原票を要求する。二件の独立証拠として数えない。 |
+| Q3「パック受領を閉じる条件」 | FINAL-v2に同名独立未取得項目なし | **パック内の受付/照合手順。** 受領証拠の追加ではなく、FINAL-v2未取得項目1・2を取り込む運用上の整理。 |
+| 「項目02アクセス画面」 | 最新FINAL-v2項目8はbranch-protection rules画面。現行featの項目02総合判定はPASS。 | **古い/対象ずれの記述。** 今回はパック本体を修正しない。HQ独立検証で置換の指示を受けてから、branch rulesの依頼文にするか、項目02アクセス画面の記述を削るか判断する。 |
+
+### 不足フィールドの横断棚卸し
+
+- **所在:** 事業1–15共通のHQ master、product master、FLEET、Windows pack、Drive folderはlocaterがある。だが事業別正規owner/claim台帳とB07–B15正式ID mapping、7-job管理画面/監査ログ、commercial tracker、安定台帳の有効範囲、各下流監査画面、後継HQ/旧chat保管先、GitHub branch rules画面の個別locatorは、パック中で未取得または未記載。
+- **持ち主:** 各事業/Windows/一部横断システムの担当ロールは記載されるが、実名・連絡先・実際の権限/割当は未取得。7 jobについてはHQ job manager、追跡表はcommercial owner、重複証跡は各書込み先owner、切替/保存は本部と後継HQ、branch rulesはrepo owner/adminという役割レベルまでが妥当。
+- **必要原典:** B01–B15/Q1/Q2の原典請求は詳細。一方、FINAL-v2項目3–8は取得する画面/record fieldsを境界説明で列挙するだけか、まったく列挙していないため、完結した個別請求文が不足。
+- **独立検証待ち:** FINAL-v2の20:22集約はHQの5部門独立検証要約を引用し、1–15の「閉鎖直前」状態は購入・owner・claim・receiptが不足して閉鎖証拠として不十分と記録している。今回の自己点検も、その判定と整合する。パック本体の再作成/修正はこの指示どおり行わず、HQ独立検証の次の結論を待つ。
+
+今回の差分追記は自己点検記録だけであり、未取得原票の新規取得、HQの独立承認、項目08の状態変更、請求送信を意味しない。STOP/HOLD50維持、定期job変更・新設なし、対外送信なし。
+
+やりのこしたこと:
+- HQ独立検証結果を受領し、上記差分のうちパック本体で修正する範囲・順序を確定する。
+- 現行owner/claim、各事業の正規原典、B04/B06購入/提供receipt、Windows原票とqueue同一run証拠を持ち主から得る。
+- FINAL-v2項目3–8（receipt/監査、commercial照合日、7日安定、独立重複照合、後継HQ/レーン切替/チャット保管、branch-protection rules）について、各正規owner・locator・証跡を別途確認する。
