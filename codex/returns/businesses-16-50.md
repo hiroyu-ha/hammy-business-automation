@@ -65,7 +65,7 @@ This is a request specification for the existing authorized source custodians; i
 
 - Public handover refs fetched at this run: `feat/initial-handover-index@514cb2937abfe97c96c8954e0a4540049bb1ca8c` and `codex/build-out@7097875e4d414eb14060a33e357b233c653971cc`; both matched `git ls-remote` at retrieval. The checkout's `git fetch origin` was followed by explicit refspec fetching because the configured default fetch refspec did not cover both requested refs.
 - Public source: `codex/returns/build-out/businesses-16-50-handover.md` and `codex/returns/build-out/source-indexes/businesses_16_50.md` at the fetched build-out tip; these name the previous v79 master and identify the individual current ledgers/claims as outstanding.
-- Drive source: `20261202_15xx_COMMON_MASTER_INDEX_v87.md`, ID `11QYNhoBf6gHkKIgjhWiS2MoRazUfE71w`, modified `2026-12-02T06:04:03Z` (15:04 JST); read through Drive search result content. The v87 text contains non-public operational details, so this public return records only its title, ID, date, and the limited finding that it still does not establish canonical intake I/O/claim for B35/B44. No case-level or personal values are copied.
+- Drive sources: `20261202_15xx_COMMON_MASTER_INDEX_v87.md`, ID `11QYNhoBf6gHkKIgjhWiS2MoRazUfE71w`, modified `2026-12-02T06:04:03Z` (15:04 JST), and the later HQ master v42, ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc` (Drive modified 2026-12-02 19:45 JST), plus audit overlay v81, ID `1ENyvkezDJJZXmyDb0-S3u7_0_kyyLqnF-a8lNvCH_xY` (modified 20:17 JST). Read the full returned contents. HQ v42's latest relevant 16–50 cross-acceptance is timestamped 2026-12-02 15:45 JST; it independently confirms the B20 live waiting-row review but leaves the present owner/claim, production append method, and remaining row dispositions unresolved. It also leaves B35/B44 canonical I/O/claim to their existing owners. v81 adds no current 16–50 owner/claim or per-business closure evidence. Non-public case and personal values are omitted.
 - Drive sources previously read and available as locators: `20261130_0216_COMMON_MASTER_INDEX_v79_openrange.md` (ID `11jhMwlE3ctfTHZhEbHZYpwWMyVcsF-Xq`, Drive v2/title v79, modified 2026-11-29 17:44 UTC); `事業進捗ダッシュボード` (ID `1-GZKgzsssMqKcKkQQQM6GpXBkHB34zm5e6VyUdjajIw`); and, for B35/B44, `20261125_1913_35_44_R34_週次レポート受付月次検収_v1.md` (ID `1PGGrT_qzt2RRTlPhDcxX_2mNj0lRBA0I`), `20261128_1100_16_50_35_44_接続資料_REFERENCE_v1.md` (ID `1jYY1M0XCrvE-Qc6oloxHiBNSdFhUH_WG`), and `20261129_EXPANSION35_RECOVERY_HANDOFF.md` (ID `1bb0Da87cm0vuxTx_0ggBKE1e8goeWSi_`). These grouped/historical records do not establish the present claim or live I/O.
 - Fixed snapshot locators: private repository `hiroyu-ha/hama-skills-md`, branch `aibf-handoff-20261127`, commit `4f72bab9b7389f6a0d242f4a01ab73cb4ef187c3`; `handoffs/aibf/20261127/business_flow_0216/BUSINESS_FLOW_101_v1.csv` (blob `14815e6d30e80ec6ae59b7de05268cbc6e1ee957`), `SOURCE_PORTFOLIO_101.csv` (blob `d92a992a0223b611805ea9258e5472c0b29c02df`), and `references/16-50_index_v17.md` (blob `8bd77cffab09c5400a272b5dae915f8764968279`). These are dated research/snapshot references, not live operational ledgers. The B41/B45 research note is `20261126_2057_41_45_ナレッジ更新とFAQ商品反証_v1.md` (Drive ID `1603mj--qDIraifd1ggAAy5voHSpuAuCO`); its hypothesis does not determine current closure/drop status.
 - Attempted paths: searched the accessible 16–50 Drive folder (ID `199LkqlBGDuMejyFhNwTWAUiqNq64NWH1`) and Drive for B20 production append/source terms, B35/B44 intake/claim, and B41/B45 current ledger/transfer terms; the results did not identify authoritative per-business current records. The dashboard's settings instructions identify its `入力` tab and human bottom-append convention, but not the implementation/API, present owner, or claim. A read-only GitHub search of the reachable `hiroyu-ha/ai-business-factory` repo for `appendCells`, `spreadsheets.values.append`, and `spreadsheets.values.update` returned no matches; fetching its `README.md` returned HTTP 404. This does not establish that no code or other source exists. The cross-business contact ledger search/read (Drive ID `1EeOEzbAWAIWNtPKoWQr7eaTniDsSXUfP`, modified 2026-11-24) yielded no exact B41/B45 entry. For the other IDs, the fixed CSV row is the only ID-specific locator confirmed; no current individual ledger/claim was located. These are failed retrieval routes, not proof of record absence.
@@ -76,41 +76,41 @@ For every row, the custodian should return the **current canonical record URL/pa
 
 | Business | Located source and record selector | Specific fields needed to close | Request recipient and precise request |
 |---|---|---|---|
-| B16 | Snapshot `BUSINESS_FLOW_101_v1.csv`, row/key B16 (fixed private snapshot above); current record not located. | Current canonical source and crosswalk; latest progress/date; owner/claim; next action; evidence of live operation or explicit disposition. | Existing B16 owner per live owner/claim register: return the current ledger/source link and matching B16 stable key, then supply the fields above. HQ register custodian only if owner cannot be resolved. |
-| B17 | Same snapshot, row/key B17; current record not located. | Same per-business closure fields. | Existing B17 owner: provide B17's current canonical record and evidence-backed fields; identify the stable-key crosswalk. |
-| B18 | Same snapshot, row/key B18; current record not located. | Same per-business closure fields. | Existing B18 owner: provide B18's current canonical record and evidence-backed fields; identify the stable-key crosswalk. |
-| B19 | Same snapshot, row/key B19; current record not located. | Same per-business closure fields. | Existing B19 owner: provide B19's current canonical record and evidence-backed fields; identify the stable-key crosswalk. |
-| B20 | v79, `20261129_2207_事業20_rev13_直接QA実行記録.md`, v87, dashboard ID above; no production implementation/current claim located. | Production write path and exact API/method; whether the grid is pre-extended or append expands it; effective row/capacity limit and authoritative configuration; current production owner and claim ID/scope; last production write evidence (audit/event ID and timestamp) distinguished from isolated QA; permitted next step/approval. | Existing B20 production owner in the live register: provide the deployed source/config and append call path, current owner/claim entry, and a redacted audit reference for the latest production append. HQ custodian: resolve owner/claim if absent. Do not run an append or infer production behavior from QA/settings. |
-| B21 | Snapshot row/key B21; current individual source not located. | Same per-business closure fields. | Existing B21 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
-| B22 | Snapshot row/key B22; current individual source not located. | Same per-business closure fields. | Existing B22 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
-| B23 | Snapshot row/key B23; current individual source not located. | Same per-business closure fields. | Existing B23 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
-| B24 | Snapshot row/key B24; current individual source not located. | Same per-business closure fields. | Existing B24 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
-| B25 | Snapshot row/key B25; current individual source not located. | Same per-business closure fields. | Existing B25 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
-| B26 | Snapshot row/key B26; current individual source not located. | Same per-business closure fields. | Existing B26 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
-| B27 | Snapshot row/key B27; current individual source not located. | Same per-business closure fields. | Existing B27 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
-| B28 | Snapshot row/key B28; current individual source not located. | Same per-business closure fields. | Existing B28 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
-| B29 | Snapshot row/key B29; current individual source not located. | Same per-business closure fields. | Existing B29 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
-| B30 | Snapshot row/key B30; current individual source not located. | Same per-business closure fields. | Existing B30 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
-| B31 | Snapshot row/key B31; current individual source not located. | Same per-business closure fields. | Existing B31 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
-| B32 | Snapshot row/key B32; current individual source not located. | Same per-business closure fields. | Existing B32 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
-| B33 | Snapshot row/key B33; current individual source not located. | Same per-business closure fields. | Existing B33 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
-| B34 | Snapshot row/key B34; current individual source not located. | Same per-business closure fields. | Existing B34 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
-| B35 | Snapshot row/key B35; grouped records R34 / connection reference / recovery handoff above; v87 does not provide new canonical intake I/O or claim. No current individual intake contract was located. | Canonical intake entrypoint and accepted request schema; source/authorization and validation; normal input fields; processing/acceptance evidence; output schema, destination, delivery/receipt and error/retry behavior; current operator/owner; claim ID/scope/status; latest real accepted transaction evidence with redacted stable reference. Separate ordinary intake from research and test artifacts. | Existing B35 owner/claim holder: return the current approved intake contract and redacted example record IDs proving input-to-output/receipt, plus owner/claim register entry. HQ custodian resolves owner if missing. No test submission or commercial permission expansion. |
-| B36 | Snapshot row/key B36; current individual source not located. | Same per-business closure fields. | Existing B36 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
-| B37 | Snapshot row/key B37; current individual source not located. | Same per-business closure fields. | Existing B37 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
-| B38 | Snapshot row/key B38; current individual source not located. | Same per-business closure fields. | Existing B38 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
-| B39 | Snapshot row/key B39; current individual source not located. | Same per-business closure fields. | Existing B39 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
-| B40 | Snapshot row/key B40; current individual source not located. | Same per-business closure fields. | Existing B40 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
-| B41 | Snapshot row/key B41; index v17 and 2026-11-26 research note are historical research; no current ledger/transfer record located (cross-business ledger lookup yielded no exact B41 entry). | Current disposition explicitly chosen from active / closed / dropped / transferred, effective date, deciding authority, closure/drop criteria, final status evidence; if transferred, destination owner/claim and acceptance reference; current or tombstoned canonical ledger key. | Existing B41 owner per current register, or HQ register custodian if no owner: provide the live status ledger entry and dated closure/drop/transfer decision or confirm the record path/key to retrieve. Historical hypothesis alone cannot close this. |
-| B42 | Snapshot row/key B42; current individual source not located. | Same per-business closure fields. | Existing B42 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
-| B43 | Snapshot row/key B43; the located snapshot preview is synthetic and does not establish live business status. | Current canonical product/operation record; real transaction evidence separated from synthetic preview; owner/claim; date, next action or explicit disposition. | Existing B43 owner: return current source and evidence that distinguishes live records from synthetic/test artifacts; provide owner/claim entry. |
-| B44 | Snapshot row/key B44; same grouped R34 / connection / recovery records as B35; v87 says no new canonical intake I/O/claim. Current individual contract not located. | Canonical intake endpoint/schema and allowed inputs; processing/acceptance evidence; output/destination/receipt; error/retry behavior; current owner and claim ID/scope/status; redacted real accepted transaction reference; separate test/research data. | Existing B44 owner/claim holder: return current approved intake contract, redacted input-to-output/receipt references, and owner/claim entry. HQ custodian resolves owner if absent. No test submission or permission expansion. |
-| B45 | Snapshot row/key B45; index v17 and 2026-11-26 research note are historical research; no current ledger/transfer record located (cross-business ledger lookup yielded no exact B45 entry). | Current active/closed/dropped/transferred disposition, effective date and authority; closure/drop criteria and final evidence; if transferred, destination owner/claim and acceptance reference; canonical key or tombstone. | Existing B45 owner or HQ register custodian: return the current status ledger and dated disposition/transfer record. The research note cannot establish present status. |
-| B46 | Snapshot row/key B46; current individual source not located. | Same per-business closure fields. | Existing B46 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
-| B47 | Snapshot row/key B47; current individual source not located. | Same per-business closure fields. | Existing B47 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
-| B48 | Snapshot row/key B48; current individual source not located. | Same per-business closure fields. | Existing B48 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
-| B49 | Snapshot row/key B49; current individual source not located. | Same per-business closure fields. | Existing B49 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
-| B50 | Snapshot row/key B50; current individual source not located. | Same per-business closure fields. | Existing B50 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. Keep HOLD50 as-is; no commercial action or permission expansion is requested. |
+| B16 | Snapshot `BUSINESS_FLOW_101_v1.csv`, `事業ID=16` / original rank 16 (fixed private snapshot above); current record not located. | Current canonical source and crosswalk; latest progress/date; owner/claim; next action; evidence of live operation or explicit disposition. | Existing B16 owner per live owner/claim register: return the current ledger/source link and matching B16 stable key, then supply the fields above. HQ register custodian only if owner cannot be resolved. |
+| B17 | Same snapshot, `事業ID=17` / original rank 17; current record not located. | Same per-business closure fields. | Existing B17 owner: provide B17's current canonical record and evidence-backed fields; identify the stable-key crosswalk. |
+| B18 | Same snapshot, `事業ID=18` / original rank 18; current record not located. | Same per-business closure fields. | Existing B18 owner: provide B18's current canonical record and evidence-backed fields; identify the stable-key crosswalk. |
+| B19 | Same snapshot, `事業ID=19` / original rank 19; current record not located. | Same per-business closure fields. | Existing B19 owner: provide B19's current canonical record and evidence-backed fields; identify the stable-key crosswalk. |
+| B20 | v79, `20261129_2207_事業20_rev13_直接QA実行記録.md`, v87, HQ v42 (ID above), and dashboard ID above. HQ's 2026-12-02 15:45 JST cross-acceptance independently reviewed the live waiting-row set and isolated older operation candidates/rechecks; it did not identify the current owner/claim or settle every row's disposition. | Production write path and exact API/method; whether the grid is pre-extended or append expands it; effective row/capacity limit and authoritative configuration; current production owner and claim ID/scope; last production write evidence (audit/event ID and timestamp) distinguished from isolated QA; authorized next step/approval; row-level disposition evidence for the remaining current waits without publishing private row values. | Existing B20 production owner in the live register: provide the deployed source/config and append call path, current owner/claim entry, and a redacted audit reference for the latest production append; resolve the remaining current-wait/recheck dispositions against their canonical sources. HQ custodian: resolve owner/claim if absent. Do not run an append or infer production behavior from QA/settings. |
+| B21 | Snapshot key 事業ID=21 / original_rank=21 (physical row 22 including header); current individual source not located. | Same per-business closure fields. | Existing B21 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
+| B22 | Snapshot key 事業ID=22 / original_rank=22 (physical row 23 including header); current individual source not located. | Same per-business closure fields. | Existing B22 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
+| B23 | Snapshot key 事業ID=23 / original_rank=23 (physical row 24 including header); current individual source not located. | Same per-business closure fields. | Existing B23 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
+| B24 | Snapshot key 事業ID=24 / original_rank=24 (physical row 25 including header); current individual source not located. | Same per-business closure fields. | Existing B24 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
+| B25 | Snapshot key 事業ID=25 / original_rank=25 (physical row 26 including header); current individual source not located. | Same per-business closure fields. | Existing B25 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
+| B26 | Snapshot key 事業ID=26 / original_rank=26 (physical row 27 including header); current individual source not located. | Same per-business closure fields. | Existing B26 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
+| B27 | Snapshot key 事業ID=27 / original_rank=27 (physical row 28 including header); current individual source not located. | Same per-business closure fields. | Existing B27 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
+| B28 | Snapshot key 事業ID=28 / original_rank=28 (physical row 29 including header); current individual source not located. | Same per-business closure fields. | Existing B28 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
+| B29 | Snapshot key 事業ID=29 / original_rank=29 (physical row 30 including header); current individual source not located. | Same per-business closure fields. | Existing B29 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
+| B30 | Snapshot key 事業ID=30 / original_rank=30 (physical row 31 including header); current individual source not located. | Same per-business closure fields. | Existing B30 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
+| B31 | Snapshot key 事業ID=31 / original_rank=31 (physical row 32 including header); current individual source not located. | Same per-business closure fields. | Existing B31 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
+| B32 | Snapshot key 事業ID=32 / original_rank=32 (physical row 33 including header); current individual source not located. | Same per-business closure fields. | Existing B32 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
+| B33 | Snapshot key 事業ID=33 / original_rank=33 (physical row 34 including header); current individual source not located. | Same per-business closure fields. | Existing B33 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
+| B34 | Snapshot key 事業ID=34 / original_rank=34 (physical row 35 including header); current individual source not located. | Same per-business closure fields. | Existing B34 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
+| B35 | Snapshot key 事業ID=35 / original_rank=35 (physical row 36 including header); grouped records R34 / connection reference / recovery handoff above; v87 does not provide new canonical intake I/O or claim. No current individual intake contract was located. | Canonical intake entrypoint and accepted request schema; source/authorization and validation; normal input fields; processing/acceptance evidence; output schema, destination, delivery/receipt and error/retry behavior; current operator/owner; claim ID/scope/status; latest real accepted transaction evidence with redacted stable reference. Separate ordinary intake from research and test artifacts. | Existing B35 owner/claim holder: return the current approved intake contract and redacted example record IDs proving input-to-output/receipt, plus owner/claim register entry. HQ custodian resolves owner if missing. No test submission or commercial permission expansion. |
+| B36 | Snapshot key 事業ID=36 / original_rank=36 (physical row 37 including header); current individual source not located. | Same per-business closure fields. | Existing B36 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
+| B37 | Snapshot key 事業ID=37 / original_rank=37 (physical row 38 including header); current individual source not located. | Same per-business closure fields. | Existing B37 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
+| B38 | Snapshot key 事業ID=38 / original_rank=38 (physical row 39 including header); current individual source not located. | Same per-business closure fields. | Existing B38 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
+| B39 | Snapshot key 事業ID=39 / original_rank=39 (physical row 40 including header); current individual source not located. | Same per-business closure fields. | Existing B39 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
+| B40 | Snapshot key 事業ID=40 / original_rank=40 (physical row 41 including header); current individual source not located. | Same per-business closure fields. | Existing B40 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
+| B41 | Snapshot key 事業ID=41 / original_rank=41 (physical row 42 including header); index v17 and 2026-11-26 research note are historical research; no current ledger/transfer record located (cross-business ledger lookup yielded no exact B41 entry). | Current disposition explicitly chosen from active / closed / dropped / transferred, effective date, deciding authority, closure/drop criteria, final status evidence; if transferred, destination owner/claim and acceptance reference; current or tombstoned canonical ledger key. | Existing B41 owner per current register, or HQ register custodian if no owner: provide the live status ledger entry and dated closure/drop/transfer decision or confirm the record path/key to retrieve. Historical hypothesis alone cannot close this. |
+| B42 | Snapshot key 事業ID=42 / original_rank=42 (physical row 43 including header); current individual source not located. | Same per-business closure fields. | Existing B42 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
+| B43 | Snapshot key 事業ID=43 / original_rank=43 (physical row 44 including header); the located snapshot preview is synthetic and does not establish live business status. | Current canonical product/operation record; real transaction evidence separated from synthetic preview; owner/claim; date, next action or explicit disposition. | Existing B43 owner: return current source and evidence that distinguishes live records from synthetic/test artifacts; provide owner/claim entry. |
+| B44 | Snapshot key 事業ID=44 / original_rank=44 (physical row 45 including header); same grouped R34 / connection / recovery records as B35; v87 says no new canonical intake I/O/claim. Current individual contract not located. | Canonical intake endpoint/schema and allowed inputs; processing/acceptance evidence; output/destination/receipt; error/retry behavior; current owner and claim ID/scope/status; redacted real accepted transaction reference; separate test/research data. | Existing B44 owner/claim holder: return current approved intake contract, redacted input-to-output/receipt references, and owner/claim entry. HQ custodian resolves owner if absent. No test submission or permission expansion. |
+| B45 | Snapshot key 事業ID=45 / original_rank=45 (physical row 46 including header); index v17 and 2026-11-26 research note are historical research; no current ledger/transfer record located (cross-business ledger lookup yielded no exact B45 entry). | Current active/closed/dropped/transferred disposition, effective date and authority; closure/drop criteria and final evidence; if transferred, destination owner/claim and acceptance reference; canonical key or tombstone. | Existing B45 owner or HQ register custodian: return the current status ledger and dated disposition/transfer record. The research note cannot establish present status. |
+| B46 | Snapshot key 事業ID=46 / original_rank=46 (physical row 47 including header); current individual source not located. | Same per-business closure fields. | Existing B46 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
+| B47 | Snapshot key 事業ID=47 / original_rank=47 (physical row 48 including header); current individual source not located. | Same per-business closure fields. | Existing B47 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
+| B48 | Snapshot key 事業ID=48 / original_rank=48 (physical row 49 including header); current individual source not located. | Same per-business closure fields. | Existing B48 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
+| B49 | Snapshot key 事業ID=49 / original_rank=49 (physical row 50 including header); current individual source not located. | Same per-business closure fields. | Existing B49 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. |
+| B50 | Snapshot key 事業ID=50 / original_rank=50 (physical row 51 including header); current individual source not located. | Same per-business closure fields. | Existing B50 owner: provide current canonical record, stable-key crosswalk, and evidence-backed fields. Keep HOLD50 as-is; no commercial action or permission expansion is requested. |
 
 ### Unresolved retrievals and disposition
 
@@ -121,7 +121,7 @@ The 35 requests above are not evidence that the records exist at the guessed loc
 ### Retrieval basis and read scope
 
 - Ran `git fetch origin`, then explicit refspec fetches for the two requested branches. Fetched `feat/initial-handover-index@514cb2937abfe97c96c8954e0a4540049bb1ca8c` and `codex/build-out@c9f471bcac4e44da518d3a338807b27f188b3f7b`; each matched `git ls-remote` at that check. `codex/build-out` had advanced from the previously recorded `7097875e…` to `c9f471b…`.
-- Read all of Drive `20261130_0216_COMMON_MASTER_INDEX_v79_openrange.md` (ID `11jhMwlE3ctfTHZhEbHZYpwWMyVcsF-Xq`, Drive v2/title v79, modified 2026-11-29 17:44 UTC), plus all of the linked B20 direct QA record `20261129_2207_事業20_rev13_直接QA実行記録.md` (ID `1glKei4U6mlOgeNP_--Fn6mJF8opPxVP1`, modified 2026-11-29 13:10 UTC). I also re-read the B20 production sheet's metadata and only the non-case operating instructions in `使い方・設定!A1:B35`; metadata shows the `入力` tab and a current grid rowCount of 1,065. No business-level cell values were copied into this public return.
+- Read all of Drive `20261130_0216_COMMON_MASTER_INDEX_v79_openrange.md` (ID `11jhMwlE3ctfTHZhEbHZYpwWMyVcsF-Xq`, Drive v2/title v79, modified 2026-11-29 17:44 UTC), plus all of the linked B20 direct QA record `20261129_2207_事業20_rev13_直接QA実行記録.md` (ID `1glKei4U6mlOgeNP_--Fn6mJF8opPxVP1`, modified 2026-11-29 13:10 UTC). I also re-read the B20 production sheet's metadata and only the non-case operating instructions in `使い方・設定!A1:B35`; metadata shows the `入力` tab and a current grid rowCount of 1,065. In this final pass I read the full returned contents of HQ master v42 (ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`, modified 2026-12-02 19:45 JST) and audit overlay v81 (ID `1ENyvkezDJJZXmyDb0-S3u7_0_kyyLqnF-a8lNvCH_xY`, modified 20:17 JST). v42's latest relevant 16–50 cross-acceptance (15:45 JST) confirms a read-only review of B20's current waiting rows and leaves current dispositions, production append implementation, and owner/claim unresolved; v81 contributes no current 16–50 owner/claim record. No business-level cell values or case-specific data were copied into this public return.
 - Read the entire fixed snapshot CSVs at private repo `hiroyu-ha/hama-skills-md@4f72bab9b7389f6a0d242f4a01ab73cb4ef187c3`: `BUSINESS_FLOW_101_v1.csv` (blob `14815e6d30e80ec6ae59b7de05268cbc6e1ee957`, 101 data rows) and `SOURCE_PORTFOLIO_101.csv` (blob `d92a992a0223b611805ea9258e5472c0b29c02df`, 101 data rows). I used only the relevant B20/35/41/44/45 fields in this return. All five are marked research-only/candidate-only; the current individual production, transaction, or claim state is not evidenced by these snapshots.
 - Read the full Drive records for B35/44: `20261125_1913_35_44_R34_週次レポート受付月次検収_v1.md` (ID `1PGGrT_qzt2RRTlPhDcxX_2mNj0lRBA0I`), `20261128_1100_16_50_35_44_接続資料_REFERENCE_v1.md` (ID `1jYY1M0XCrvE-Qc6oloxHiBNSdFhUH_WG`), `20261129_EXPANSION35_RECOVERY_HANDOFF.md` (ID `1bb0Da87cm0vuxTx_0ggBKE1e8goeWSi_`), and `20261128_1036_16_50_実行結果と継続引継ぎ_v1.md` (ID `1KsIVeI1DvI5bHz8WriLtRqkAPGyOjsTz`). Read the embedded `README.md`, `API_USAGE_CONTRACT.md`, `OPERATIONS_HANDOFF.md`, `RELEASE_DECISION.md`, and `independent_qa/REVIEW.md` from the private 35/44 candidate package (Drive ID `15YpVYoCzBZda5KaZ0DgEbnnOOq9JAocN`, 3,041,212 bytes, archive SHA-256 `c59789a99c2b8b0f7e674098a3a8b84128f43649e5b7e44a409823bb901537e7`), and `README.md`, `OPERATIONS_HANDOFF_v2.md`, and `ORDER_ATTACHMENT_TEMPLATE.md` from its connection delta package (ID `1p4x3wvXb46cwGXpoU5a2MgjEI5OxFP3y`, 492,074 bytes, archive SHA-256 `84b45140a616e46e6fc56bb67a13f6a08ae0c26e86bf1a7a08c6bb96b3f07791`). These packages are private candidates, not public-repo contents.
 - Read the entire B41/45 research note `20261126_2057_41_45_ナレッジ更新とFAQ商品反証_v1.md` (Drive ID `1603mj--qDIraifd1ggAAy5voHSpuAuCO`). It records conditional product hypotheses and no formal adoption, not a current business closure/drop decision.
@@ -130,7 +130,7 @@ The 35 requests above are not evidence that the records exist at the guessed loc
 
 ### B20 — evidence is narrowed to the production owner/source handoff
 
-**Confirmed from reachable sources:** v79 reports read-only inspection of the production dashboard and separate isolated QA of the row-limit/append boundary. The production sheet's written operating convention is to enter updates only in `入力`, append changed-business rows at the bottom, and not overwrite/reorder/insert/delete existing rows; the dashboard/formulas display up to 2,000 input rows. The current metadata read confirms the input grid presently has 1,065 rows. The isolated QA evidence distinguishes the operations: `appendCells` expanded a full grid by one row and wrote at its tail; `updateCells` past the current grid boundary failed until the grid was expanded. The fixed snapshot and B20 direct QA document describe research/QA only. The later v87 master also reads the existing operational sheet and records additional analysis, while explicitly keeping it separate from new production deployment. None of these establishes which operation the deployed production writer actually uses.
+**Confirmed from reachable sources:** v79 reports read-only inspection of the production dashboard and separate isolated QA of the row-limit/append boundary. The production sheet's written operating convention is to enter updates only in `入力`, append changed-business rows at the bottom, and not overwrite/reorder/insert/delete existing rows; the dashboard/formulas display up to 2,000 input rows. The current metadata read confirms the input grid presently has 1,065 rows. The isolated QA evidence distinguishes the operations: `appendCells` expanded a full grid by one row and wrote at its tail; `updateCells` past the current grid boundary failed until the grid was expanded. The fixed snapshot and B20 direct QA document describe research/QA only. v87 records additional non-production analysis. HQ v42's 15:45 JST cross-acceptance independently reviewed the current waiting-row set and classified prior-operation candidates/rechecks, but leaves some row dispositions open. None of these establishes which operation the deployed production writer actually uses or who currently holds its claim.
 
 **Not established; external source-holder actions are the only remaining close gates for this question:**
 
@@ -166,7 +166,7 @@ The 35 requests above are not evidence that the records exist at the guessed loc
 | B41/B45 | Match: current status remains open. | Historical research-only/conditional non-adoption is confirmed; no current closure/drop/transfer proof was found. |
 | Other IDs in the 35-row pack | No contradiction. | The request pack is broader than FINAL-v2's named examples: it asks for a live individual source and owner/claim for all 35, while FINAL-v2's division summary foregrounds the five specifically escalated IDs. |
 | Named recipients | Match at role level only. | Neither record supplies named current owners for these items. The current HQ register custodian must resolve them; no recipient identity is guessed here. |
-| Checklist item 08 status | **Mismatch in status phrasing, not in evidence:** the earlier section of this return said “In progress”; latest build-out `FINAL-v2` at `c9f471b…` and the synchronized checklist proposal say `Not retrieved`. | The pack does not provide complete latest progress, confirmation date, source, and next action for every business. The earlier “In progress” wording was stale; this addendum corrects this return's summary to match the current source checklist at `feat@514cb293…`. The feature-branch checklist is not edited by this task. |
+| Checklist item 08 status | The prior return text said “In progress”; that phrasing was stale. Latest build-out `FINAL-v2` and its current acceptance state say `Not retrieved`. | The pack does not provide complete latest progress, confirmation date, source, and next action for every business. This return records item 08 as **Not retrieved**, matching the latest source acceptance. |
 
 Priority below is by **evidence distance** (what is already established and how many source surfaces remain), not a promise about response time. No request has been sent.
 
@@ -176,7 +176,518 @@ Priority below is by **evidence distance** (what is already established and how 
 | 2 | B41 and B45 | Each needs a concise current disposition/transfer record and the related owner/claim. Historical research narrows interpretation but cannot establish present state. | HQ owner/claim-register custodian identifies the existing owner; that owner or authorized closure decision-maker provides one dated canonical status record per ID. |
 | 3 | B35 and B44 | Both have a substantial private calculation candidate, but the close package spans canonical order intake, input rights/scope, permitted processing/storage, output destination, receipt, and current claim. | HQ custodian resolves owner/claim; each existing business owner and order/delivery record custodian returns the canonical contract and redacted order-to-output/receipt references. |
 
-The ranking does not change any scope or claim. If the source holders cannot produce an original or cannot identify its custodian, record the exact source path and retrieval result and keep the item open. STOP and HOLD50 remain in force; no new jobs, production writes, external communications, or customer data were created or transmitted. Item 08 remains In progress; no closure, sale, deployment, migration, or completion is asserted.
+The ranking does not change any scope or claim. If the source holders cannot produce an original or cannot identify its custodian, record the exact source path and retrieval result and keep the item open. STOP and HOLD50 remain in force; no new jobs, production writes, external communications, or customer data were created or transmitted. Item 08 remains **Not retrieved**; no closure, sale, deployment, migration, or completion is asserted.
+
++## 最終形：未取得35事業の個別請求パック（2026-12-02 JST）
+
+### 現行取得・記録の確定範囲
+
+- 作業開始時に git fetch origin と対象2 refの明示fetchを実施し、その後build-outの先端更新も再fetchした。返却時点で確認した先端は feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5、codex/build-out@8d9cecf774fe2ab0119d9cc5b0a6c03670d32cab。最新build-outはfetch後のgit ls-remoteで再照合した。
+- 最新build-out FINAL-v2.md（8d9cecf…）でも checklist item 08 は Not retrieved。理由は、事業ごとの最新進捗・確認日・原典・次アクションを全件の最新原典で確認できていないため。今回の全35メッセージは原典請求の下書きであり、item 08を解消したりstatusを変えたりしない。
+- 固定snapshotのキーを検証し直した。private repo hiroyu-ha/hama-skills-md@4f72bab9b7389f6a0d242f4a01ab73cb4ef187c3 の BUSINESS_FLOW_101_v1.csv（blob 14815e6d30e80ec6ae59b7de05268cbc6e1ee957）は事業IDが16–50の数値キーで、B16はヘッダーを含む物理17行目、一般にrank Nは物理N+1行目。SOURCE_PORTFOLIO_101.csv（blob d92a992a0223b611805ea9258e5472c0b29c02df）は id=N / original_rank=N のクロスウォーク。これらは2026-11-27固定snapshotであり、現行台帳ではない。
+- 16–50 Drive folder AI事業Claude_16~50（ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1）をparent filterして各ID 16–50の検索を実施。検索結果は共通master、B20匿名QA、過去研究・候補成果が混在し、各事業の現行owner/claimを証明する権威ある個別台帳は特定できなかった。各検索はDriveの関連度/件数上限内の検索で、folder内記録の不存在を証明するものではない。最新masterとして確認できたv87（ID 11QYNhoBf6gHkKIgjhWiS2MoRazUfE71w、modified 2026-12-02 06:04 UTC）も、B20の非本番分析と「B35/44の新規正規I/O/claim証拠なし」を記録するが、35件の現行進捗表にはならない。
+- 追加で読んだB35/44の原典: 20261128_0931_35_44_営業開始判定と継続引継ぎ_v1.md (Drive ID 1aRVJvsQolIibDvM-InMeQsggK3Fcui6m) と 20261125_1943_35_44_R24_R34_複数契約と既存台帳適合性検収_v1.md (ID 19tehHJiICfaYANrQP-GtGz96UiW4RAPY)。どちらも商品/計算の候補と手動接続条件を記す歴史記録であり、現行注文・claim・実取引の証拠ではない。
+- B41/45の補助的な履歴としてDrive 00_MASTER_INDEX_v17_CHATGPT_AUDIT.md (ID 1PCoTNlglhprlirA2LcJjI9Ls_aRh0a20, 全文1,563文字) を全文読了。これはv17のaudit copyで、「条件付き/正式採択なし」を記すが、現行状態の原票ではない。原名 references/16-50_index_v17.md はprivate GitHub pathでContents API 404、Drive exact-title検索も0件。このaudit copyを元原本そのものとは扱わない。
+- 一次情報の所在・所有者の未解決部分: 現行のowner/claim台帳の正確なURL/Drive IDも、35件の現行canonical ledger URLも、読んだ資料からは特定できない。したがってまず現行台帳管理者 (HQ) に正本のリンクと登録ownerの対応表を求め、その後各既存owner/claim holderに以下の個別文面を渡す。氏名は取得していないため補わない。請求は未送信。
+
+### 全請求に適用する受領仕様
+
+各事業のowner/claim台帳管理者は、現在の正規レコードのURL/path・不変ID・更新日時/タイムゾーンを返す。事業ownerは最新状態/進捗、その確認日、根拠、次アクション/担当/期限、現owner/claim ID・scope・state・最終確認時刻を返す。閉鎖/脱落なら日付・決定権者・判定根拠・終結記録、移管なら移管先owner/claimと受入記録も必要。現行原典がない場合は「ない」と推定せず、どのシステム/キーを検索して見つからなかったかと、原典管理者を返す。原典へのアクセスは読み取りのみ。共有するのは既存のアクセス制御されたリンクで、顧客/個人/案件情報や原票本文を公開repoに載せない。
+
+### B16
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=16 (physical row 17, header含む) と SOURCE_PORTFOLIO_101.csv の id=16, original_rank=16; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1.
+- **現時点で確認済み:** 固定snapshotで個別の現行実装・取引は未確認。現行状態を確定する原典は未取得.
+- **持ち主:** HQ現行owner/claim台帳管理者がB16の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + B16の現行status原典
+- **転送用文面（未送信）:**
+
+> 件名：【B16】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB16登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B16の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B16の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B17
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=17 (physical row 18, header含む) と SOURCE_PORTFOLIO_101.csv の id=17, original_rank=17; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1.
+- **現時点で確認済み:** 固定snapshotで個別の現行実装・取引は未確認。現行状態を確定する原典は未取得.
+- **持ち主:** HQ現行owner/claim台帳管理者がB17の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + B17の現行status原典
+- **転送用文面（未送信）:**
+
+> 件名：【B17】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB17登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B17の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B17の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B18
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=18 (physical row 19, header含む) と SOURCE_PORTFOLIO_101.csv の id=18, original_rank=18; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1.
+- **現時点で確認済み:** 固定snapshotで個別の現行実装・取引は未確認。現行状態を確定する原典は未取得.
+- **持ち主:** HQ現行owner/claim台帳管理者がB18の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + B18の現行status原典
+- **転送用文面（未送信）:**
+
+> 件名：【B18】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB18登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B18の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B18の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B19
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=19 (physical row 20, header含む) と SOURCE_PORTFOLIO_101.csv の id=19, original_rank=19; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1.
+- **現時点で確認済み:** 固定snapshotで個別の現行実装・取引は未確認。現行状態を確定する原典は未取得.
+- **持ち主:** HQ現行owner/claim台帳管理者がB19の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + B19の現行status原典
+- **転送用文面（未送信）:**
+
+> 件名：【B19】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB19登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B19の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B19の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B20
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=20 (physical row 21, header含む) と SOURCE_PORTFOLIO_101.csv の id=20, original_rank=20; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1. Supplementary current master v87, B20 QA record, and live dashboard locator are cited above; they do not identify the deployed writer or claim.
+- **現時点で確認済み:** 固定snapshotでは現行実装・取引未確認。v79と別QAは隔離検収のみ。v87は追加の非本番分析。HQ v42の12/2 15:45 JST cross-acceptanceは現行waiting行の読取レビューと旧操作候補/再照合を確認したが、残る行の現況は確定していない。
+- **持ち主:** HQ現行owner/claim台帳管理者がB20の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + 本番writer/append仕様とaudit
+- **転送用文面（未送信）:**
+
+> 件名：【B20】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB20登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B20の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B20の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。HQ v42の12/2 15:45 JST確認で区分された旧操作候補・再照合候補・未判定行について、現行処分が分かる原典参照も、顧客内容を含めずに示してください。加えて本番シートの実際の書込み元/版/API（append型か直接writeか）、grid事前拡張の有無、実効上限/guard、最後の本番書込みがある場合の監査記録を、隔離QAと分けて示してください。書込みテストは不要です。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B21
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=21 (physical row 22, header含む) と SOURCE_PORTFOLIO_101.csv の id=21, original_rank=21; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1.
+- **現時点で確認済み:** 固定snapshotで個別の現行実装・取引は未確認。現行状態を確定する原典は未取得.
+- **持ち主:** HQ現行owner/claim台帳管理者がB21の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + B21の現行status原典
+- **転送用文面（未送信）:**
+
+> 件名：【B21】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB21登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B21の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B21の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B22
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=22 (physical row 23, header含む) と SOURCE_PORTFOLIO_101.csv の id=22, original_rank=22; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1.
+- **現時点で確認済み:** 固定snapshotで個別の現行実装・取引は未確認。現行状態を確定する原典は未取得.
+- **持ち主:** HQ現行owner/claim台帳管理者がB22の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + B22の現行status原典
+- **転送用文面（未送信）:**
+
+> 件名：【B22】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB22登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B22の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B22の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B23
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=23 (physical row 24, header含む) と SOURCE_PORTFOLIO_101.csv の id=23, original_rank=23; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1.
+- **現時点で確認済み:** 固定snapshotで個別の現行実装・取引は未確認。現行状態を確定する原典は未取得.
+- **持ち主:** HQ現行owner/claim台帳管理者がB23の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + B23の現行status原典
+- **転送用文面（未送信）:**
+
+> 件名：【B23】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB23登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B23の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B23の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B24
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=24 (physical row 25, header含む) と SOURCE_PORTFOLIO_101.csv の id=24, original_rank=24; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1.
+- **現時点で確認済み:** 固定snapshotで個別の現行実装・取引は未確認。現行状態を確定する原典は未取得.
+- **持ち主:** HQ現行owner/claim台帳管理者がB24の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + B24の現行status原典
+- **転送用文面（未送信）:**
+
+> 件名：【B24】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB24登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B24の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B24の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B25
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=25 (physical row 26, header含む) と SOURCE_PORTFOLIO_101.csv の id=25, original_rank=25; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1.
+- **現時点で確認済み:** 固定snapshotで個別の現行実装・取引は未確認。現行状態を確定する原典は未取得.
+- **持ち主:** HQ現行owner/claim台帳管理者がB25の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + B25の現行status原典
+- **転送用文面（未送信）:**
+
+> 件名：【B25】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB25登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B25の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B25の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B26
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=26 (physical row 27, header含む) と SOURCE_PORTFOLIO_101.csv の id=26, original_rank=26; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1.
+- **現時点で確認済み:** 固定snapshotで個別の現行実装・取引は未確認。現行状態を確定する原典は未取得.
+- **持ち主:** HQ現行owner/claim台帳管理者がB26の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + B26の現行status原典
+- **転送用文面（未送信）:**
+
+> 件名：【B26】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB26登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B26の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B26の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B27
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=27 (physical row 28, header含む) と SOURCE_PORTFOLIO_101.csv の id=27, original_rank=27; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1.
+- **現時点で確認済み:** 固定snapshotで個別の現行実装・取引は未確認。現行状態を確定する原典は未取得.
+- **持ち主:** HQ現行owner/claim台帳管理者がB27の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + B27の現行status原典
+- **転送用文面（未送信）:**
+
+> 件名：【B27】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB27登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B27の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B27の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B28
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=28 (physical row 29, header含む) と SOURCE_PORTFOLIO_101.csv の id=28, original_rank=28; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1.
+- **現時点で確認済み:** 固定snapshotで個別の現行実装・取引は未確認。現行状態を確定する原典は未取得.
+- **持ち主:** HQ現行owner/claim台帳管理者がB28の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + B28の現行status原典
+- **転送用文面（未送信）:**
+
+> 件名：【B28】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB28登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B28の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B28の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B29
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=29 (physical row 30, header含む) と SOURCE_PORTFOLIO_101.csv の id=29, original_rank=29; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1.
+- **現時点で確認済み:** 固定snapshotで個別の現行実装・取引は未確認。現行状態を確定する原典は未取得.
+- **持ち主:** HQ現行owner/claim台帳管理者がB29の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + B29の現行status原典
+- **転送用文面（未送信）:**
+
+> 件名：【B29】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB29登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B29の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B29の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B30
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=30 (physical row 31, header含む) と SOURCE_PORTFOLIO_101.csv の id=30, original_rank=30; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1.
+- **現時点で確認済み:** 固定snapshotで個別の現行実装・取引は未確認。現行状態を確定する原典は未取得.
+- **持ち主:** HQ現行owner/claim台帳管理者がB30の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + B30の現行status原典
+- **転送用文面（未送信）:**
+
+> 件名：【B30】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB30登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B30の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B30の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B31
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=31 (physical row 32, header含む) と SOURCE_PORTFOLIO_101.csv の id=31, original_rank=31; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1.
+- **現時点で確認済み:** 固定snapshotで個別の現行実装・取引は未確認。現行状態を確定する原典は未取得.
+- **持ち主:** HQ現行owner/claim台帳管理者がB31の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + B31の現行status原典
+- **転送用文面（未送信）:**
+
+> 件名：【B31】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB31登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B31の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B31の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B32
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=32 (physical row 33, header含む) と SOURCE_PORTFOLIO_101.csv の id=32, original_rank=32; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1.
+- **現時点で確認済み:** 固定snapshotで個別の現行実装・取引は未確認。現行状態を確定する原典は未取得.
+- **持ち主:** HQ現行owner/claim台帳管理者がB32の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + B32の現行status原典
+- **転送用文面（未送信）:**
+
+> 件名：【B32】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB32登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B32の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B32の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B33
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=33 (physical row 34, header含む) と SOURCE_PORTFOLIO_101.csv の id=33, original_rank=33; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1.
+- **現時点で確認済み:** 固定snapshotで個別の現行実装・取引は未確認。現行状態を確定する原典は未取得.
+- **持ち主:** HQ現行owner/claim台帳管理者がB33の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + B33の現行status原典
+- **転送用文面（未送信）:**
+
+> 件名：【B33】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB33登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B33の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B33の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B34
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=34 (physical row 35, header含む) と SOURCE_PORTFOLIO_101.csv の id=34, original_rank=34; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1.
+- **現時点で確認済み:** 固定snapshotで個別の現行実装・取引は未確認。現行状態を確定する原典は未取得.
+- **持ち主:** HQ現行owner/claim台帳管理者がB34の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + B34の現行status原典
+- **転送用文面（未送信）:**
+
+> 件名：【B34】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB34登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B34の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B34の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B35
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=35 (physical row 36, header含む) と SOURCE_PORTFOLIO_101.csv の id=35, original_rank=35; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1. Historical R34/connection/recovery and candidate package refs above are non-canonical.
+- **現時点で確認済み:** 研究/共通レポート候補、個別商用未承認。過去の候補資料は現行契約・受付の証明ではない。
+- **持ち主:** HQ現行owner/claim台帳管理者がB35の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + 受付から返却までの正規I/O・claim・receipt
+- **転送用文面（未送信）:**
+
+> 件名：【B35】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB35登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B35の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B35の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。加えて現行の正規受付URL/注文ID、入力schema/版・受領/権利確認・保存/削除条件、処理出力schema/版・正規返却先・受付/納品receipt・訂正/再試行履歴を示してください。合成fixtureや候補APIは本番証跡に数えず、実行は不要です。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B36
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=36 (physical row 37, header含む) と SOURCE_PORTFOLIO_101.csv の id=36, original_rank=36; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1.
+- **現時点で確認済み:** 固定snapshotで個別の現行実装・取引は未確認。現行状態を確定する原典は未取得.
+- **持ち主:** HQ現行owner/claim台帳管理者がB36の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + B36の現行status原典
+- **転送用文面（未送信）:**
+
+> 件名：【B36】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB36登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B36の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B36の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B37
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=37 (physical row 38, header含む) と SOURCE_PORTFOLIO_101.csv の id=37, original_rank=37; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1.
+- **現時点で確認済み:** 固定snapshotで個別の現行実装・取引は未確認。現行状態を確定する原典は未取得.
+- **持ち主:** HQ現行owner/claim台帳管理者がB37の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + B37の現行status原典
+- **転送用文面（未送信）:**
+
+> 件名：【B37】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB37登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B37の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B37の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B38
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=38 (physical row 39, header含む) と SOURCE_PORTFOLIO_101.csv の id=38, original_rank=38; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1.
+- **現時点で確認済み:** 固定snapshotで個別の現行実装・取引は未確認。現行状態を確定する原典は未取得.
+- **持ち主:** HQ現行owner/claim台帳管理者がB38の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + B38の現行status原典
+- **転送用文面（未送信）:**
+
+> 件名：【B38】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB38登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B38の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B38の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B39
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=39 (physical row 40, header含む) と SOURCE_PORTFOLIO_101.csv の id=39, original_rank=39; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1.
+- **現時点で確認済み:** 固定snapshotで個別の現行実装・取引は未確認。現行状態を確定する原典は未取得.
+- **持ち主:** HQ現行owner/claim台帳管理者がB39の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + B39の現行status原典
+- **転送用文面（未送信）:**
+
+> 件名：【B39】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB39登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B39の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B39の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B40
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=40 (physical row 41, header含む) と SOURCE_PORTFOLIO_101.csv の id=40, original_rank=40; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1.
+- **現時点で確認済み:** 固定snapshotで個別の現行実装・取引は未確認。現行状態を確定する原典は未取得.
+- **持ち主:** HQ現行owner/claim台帳管理者がB40の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + B40の現行status原典
+- **転送用文面（未送信）:**
+
+> 件名：【B40】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB40登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B40の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B40の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B41
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=41 (physical row 42, header含む) と SOURCE_PORTFOLIO_101.csv の id=41, original_rank=41; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1. Historical audit copy v17 (Drive ID 1PCoTNlglhprlirA2LcJjI9Ls_aRh0a20) and research note are not current disposition records.
+- **現時点で確認済み:** 過去の研究記録は研究/条件付き非採用。現在の終了・脱落・移管を示さない。
+- **持ち主:** HQ現行owner/claim台帳管理者がB41の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + 現在のstatusと決定/移管原票
+- **転送用文面（未送信）:**
+
+> 件名：【B41】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB41登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B41の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B41の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。現在の処分を「継続中/研究のみ/閉鎖/脱落/移管」のいずれかとし、判断日・決定権者・根拠原典を示してください。閉鎖/脱落なら決定記録、移管なら移管先owner/claimと受入記録を添えてください。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B42
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=42 (physical row 43, header含む) と SOURCE_PORTFOLIO_101.csv の id=42, original_rank=42; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1.
+- **現時点で確認済み:** 固定snapshotで個別の現行実装・取引は未確認。現行状態を確定する原典は未取得.
+- **持ち主:** HQ現行owner/claim台帳管理者がB42の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + B42の現行status原典
+- **転送用文面（未送信）:**
+
+> 件名：【B42】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB42登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B42の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B42の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B43
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=43 (physical row 44, header含む) と SOURCE_PORTFOLIO_101.csv の id=43, original_rank=43; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1. Historical synthetic preview is not a real transaction source.
+- **現時点で確認済み:** 固定snapshotは合成の台帳プレビュー。実取引・実売上の原典ではない。
+- **持ち主:** HQ現行owner/claim台帳管理者がB43の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + 実取引とsynthetic previewの区別
+- **転送用文面（未送信）:**
+
+> 件名：【B43】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB43登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B43の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B43の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。合成プレビューと実取引を区別し、実取引がある場合だけ正規請求IDと入金/返金の照合原典を示してください。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B44
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=44 (physical row 45, header含む) と SOURCE_PORTFOLIO_101.csv の id=44, original_rank=44; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1. Historical R34/connection/recovery and candidate package refs above are non-canonical.
+- **現時点で確認済み:** 固定snapshotでは個別現行実装・取引未確認。R34等は過去の候補資料のみ。
+- **持ち主:** HQ現行owner/claim台帳管理者がB44の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + 受付から返却までの正規I/O・claim・receipt
+- **転送用文面（未送信）:**
+
+> 件名：【B44】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB44登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B44の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B44の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。加えて現行の正規受付URL/注文ID、入力schema/版・受領/権利確認・保存/削除条件、処理出力schema/版・正規返却先・受付/納品receipt・訂正/再試行履歴を示してください。合成fixtureや候補APIは本番証跡に数えず、実行は不要です。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B45
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=45 (physical row 46, header含む) と SOURCE_PORTFOLIO_101.csv の id=45, original_rank=45; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1. Historical audit copy v17 (Drive ID 1PCoTNlglhprlirA2LcJjI9Ls_aRh0a20) and research note are not current disposition records.
+- **現時点で確認済み:** 過去の研究記録は研究/条件付き非採用。現在の終了・脱落・移管を示さない。
+- **持ち主:** HQ現行owner/claim台帳管理者がB45の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + 現在のstatusと決定/移管原票
+- **転送用文面（未送信）:**
+
+> 件名：【B45】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB45登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B45の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B45の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。現在の処分を「継続中/研究のみ/閉鎖/脱落/移管」のいずれかとし、判断日・決定権者・根拠原典を示してください。閉鎖/脱落なら決定記録、移管なら移管先owner/claimと受入記録を添えてください。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B46
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=46 (physical row 47, header含む) と SOURCE_PORTFOLIO_101.csv の id=46, original_rank=46; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1.
+- **現時点で確認済み:** 固定snapshotで個別の現行実装・取引は未確認。現行状態を確定する原典は未取得.
+- **持ち主:** HQ現行owner/claim台帳管理者がB46の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + B46の現行status原典
+- **転送用文面（未送信）:**
+
+> 件名：【B46】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB46登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B46の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B46の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B47
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=47 (physical row 48, header含む) と SOURCE_PORTFOLIO_101.csv の id=47, original_rank=47; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1.
+- **現時点で確認済み:** 固定snapshotで個別の現行実装・取引は未確認。現行状態を確定する原典は未取得.
+- **持ち主:** HQ現行owner/claim台帳管理者がB47の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + B47の現行status原典
+- **転送用文面（未送信）:**
+
+> 件名：【B47】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB47登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B47の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B47の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B48
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=48 (physical row 49, header含む) と SOURCE_PORTFOLIO_101.csv の id=48, original_rank=48; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1.
+- **現時点で確認済み:** 固定snapshotで個別の現行実装・取引は未確認。現行状態を確定する原典は未取得.
+- **持ち主:** HQ現行owner/claim台帳管理者がB48の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + B48の現行status原典
+- **転送用文面（未送信）:**
+
+> 件名：【B48】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB48登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B48の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B48の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B49
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=49 (physical row 50, header含む) と SOURCE_PORTFOLIO_101.csv の id=49, original_rank=49; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1.
+- **現時点で確認済み:** 固定snapshotで個別の現行実装・取引は未確認。現行状態を確定する原典は未取得.
+- **持ち主:** HQ現行owner/claim台帳管理者がB49の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + B49の現行status原典
+- **転送用文面（未送信）:**
+
+> 件名：【B49】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB49登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B49の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B49の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+
+### B50
+
+- **参照原典/識別子:** private snapshot BUSINESS_FLOW_101_v1.csv の 事業ID=50 (physical row 51, header含む) と SOURCE_PORTFOLIO_101.csv の id=50, original_rank=50; current canonical record URL/ID not retrieved. Drive search route: folder ID 199LkqlBGDuMejyFhNwTWAUiqNq64NWH1.
+- **現時点で確認済み:** 固定snapshotで個別の現行実装・取引は未確認。現行状態を確定する原典は未取得.
+- **持ち主:** HQ現行owner/claim台帳管理者がB50の登録担当を特定し、現登録owner/claim holderが原典を返す。台帳上owner不明なら台帳管理者が正本と保有者を特定する。
+- **必要な閉鎖証跡:** 共通受領仕様 + B50の現行status原典
+- **転送用文面（未送信）:**
+
+> 件名：【B50】項目08の最新進捗・原典・owner/claim返却依頼
+> 宛先：HQの現行owner/claim台帳管理者様（本メールを台帳上のB50登録ownerへ転送してください。owner登録がない場合は、台帳の所在・管理者・B50の正規原典の保有者を返信してください。）
+>
+> 事業16–50の引継ぎ照合のため、B50の最新状況（状態・進捗、根拠、確認日時/タイムゾーン）、正規の現行原典（名称・URL/Drive ID・不変レコードID・更新日時）、現ownerとclaim ID/範囲/状態/最終確認時刻、次アクション/担当/期限を、読み取り専用の参照で返してください。
+> 既存owner/claim・STOP/HOLD・権限を変更せず、読み取り専用の原典リンクと識別子だけをご提示ください。記録が見つからない場合は新規作成せず、検索したシステム/キーと結果、次に確認すべき原典管理者を返信してください。owner氏名・claim ID・内部リンクは既存の非公開返却先で扱います。顧客名・個人情報・案件値・認証情報や原票本文を公開repoに転載しません。
+### 未取得の扱いと停止条件
+
+個別パック35件はすべて現行owner/claimまたはcanonical originalの確認待ち。共通master・research-only snapshot・candidate/test・synthetic previewを現行成果に読み替えない。CURRENT stateが不明なbusinessは、statusを「未取得」のまま保持する。HQ管理者が登録者を示せず、または既存ownerが正規原典を返せない場合は、その経路と具体的な検索結果を追加記録し、項目08はNot retrievedのままとする。
+
+このパックは転送文面の作成までであり、実送信、claimの変更、ownerの割当、本番シート/台帳への書込み、取引処理を含まない。STOP/HOLD50維持。job・schedule変更なし。項目08の判定は変更しない。
 
 ## Checklist item 08 — per-business source status (2026-12-02 JST)
 
@@ -185,7 +696,7 @@ This table separates the last source-backed record from a current-state confirma
 ### Sources and retrieval paths
 
 - Refreshed the requested repository refs: `feat/initial-handover-index` at `fe5ba14f1178441a83f56d46c457271a40fcfeaa` and `codex/build-out` at `db58aca1504ab9ca9e7384a3999d22c3c266b868`. The normal `git fetch origin` followed only the checkout's configured return-branch refspec, so both requested refs were then fetched explicitly to `refs/remotes/origin/…` and matched with `git ls-remote`.
-- Read the full Drive master v79 (`20261130_0216_COMMON_MASTER_INDEX_v79_openrange.md`; Drive metadata modified 2026-11-29 17:44 UTC) and the newer department master v87 (`20261202_15xx_COMMON_MASTER_INDEX_v87.md`; modified 2026-12-02 06:04 UTC). v79 records historical B20 isolated QA and says the production append code/limit remain unconfirmed. v87 records later B20 non-production analysis; it does not establish the production append method, owner, or claim. Its 12/2 cross-division section says it has no new canonical order I/O/claim evidence for B35/B44.
+- Read the full Drive master v79 (`20261130_0216_COMMON_MASTER_INDEX_v79_openrange.md`; Drive metadata modified 2026-11-29 17:44 UTC) and the newer department master v87 (`20261202_15xx_COMMON_MASTER_INDEX_v87.md`; modified 2026-12-02 06:04 UTC). v79 records historical B20 isolated QA and says the production append code/limit remain unconfirmed. v87 records later B20 non-production analysis. HQ v42's 15:45 JST cross-acceptance adds a read-only review of current waiting rows and candidate rechecks/exclusions, but leaves current row dispositions, production append method, owner, and claim unresolved. Its B35/B44 references still do not establish canonical intake I/O or claim.
 - Read the fixed private-source snapshot's `handoffs/aibf/20261127/business_flow_0216/BUSINESS_FLOW_101_v1.csv` (commit `4f72bab9b7389f6a0d242f4a01ab73cb4ef187c3`, blob `14815e6d30e80ec6ae59b7de05268cbc6e1ee957`) and `SOURCE_PORTFOLIO_101.csv` (same commit, blob `d92a992a0223b611805ea9258e5472c0b29c02df`). The former contains rows for all 35 IDs, but records `RESEARCH_PRIVATE_ONLY`; individual current implementation/transaction evidence is unverified for 33 rows, with B35 a research candidate and B43 only a synthetic ledger preview. These are dated snapshot records, not current owner/claim evidence.
 - Read the fixed snapshot's `references/16-50_index_v17.md` (same commit, blob `8bd77cffab09c5400a272b5dae915f8764968279`) and the linked 41/45 research note `20261126_2057_41_45_ナレッジ更新とFAQ商品反証_v1.md`. They record research hypotheses, not a current operational status or proof that B41/B45 ended or dropped out.
 - Read-only Drive checks: fetched the current `事業進捗ダッシュボード` metadata (last modified 2026-11-29 17:43:47 UTC), its settings range `使い方・設定!A1:B35`, and listed the first 100 children of the 16–50 Drive folder. The sheet's usage rules describe bottom-appending by the existing coordinator and prohibit reordering/inserting/deleting rows; this is a human operating rule, not proof of the production API implementation or a present claim. The dashboard has no verified crosswalk from its 43 operational rows to all 35 original business IDs.
@@ -198,40 +709,40 @@ Dates below distinguish the date of the last source snapshot from the 2026-12-02
 
 | ID | Latest source-backed progress | Source date / retrieval | Original source and reachability | Next action |
 |---|---|---|---|---|
-| B16 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | Snapshot 2026-11-27; checked 2026-12-02 | `BUSINESS_FLOW_101_v1.csv`, row 16; v79/v87 have no individual update. | Existing owner supplies current individual ledger, claim, latest progress and next step. |
-| B17 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 17; no newer per-ID source found. | Same: retrieve current individual source and owner/claim. |
-| B18 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 18; no newer per-ID source found. | Same: retrieve current individual source and owner/claim. |
-| B19 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 19; no newer per-ID source found. | Same: retrieve current individual source and owner/claim. |
-| B20 | Historical isolated QA covers the append/grid boundary; latest 12/2 master adds non-production analysis. The production append API, enforced 2,000-item limit, current owner and claim remain unconfirmed; no production change is evidenced. | v79 record 2026-11-30; v87 2026-12-02; checked 2026-12-02 | v79, `20261129_2207_事業20_rev13_直接QA実行記録.md`, v87, and `事業進捗ダッシュボード` settings. Code search found no matching implementation; see retrieval-path notes above. | Existing production owner supplies the actual append code/API and current claim; verify the 2,000-item limit in an authorized QA scope before any production work. |
-| B21 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | `BUSINESS_FLOW_101_v1.csv`, row 21; v79/v87 have no individual update. | Retrieve current individual source and owner/claim. |
-| B22 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 22; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
-| B23 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 23; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
-| B24 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 24; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
-| B25 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 25; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
-| B26 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 26; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
-| B27 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 27; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
-| B28 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 28; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
-| B29 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 29; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
-| B30 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 30; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
-| B31 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 31; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
-| B32 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 32; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
-| B33 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 33; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
-| B34 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 34; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
-| B35 | Snapshot says research/common-report candidate; individual commercial approval is absent. Later grouped research is historical and does not establish current intake I/O or claim. | Snapshot 2026-11-27; grouped docs 2026-11-25/28/29; checked 2026-12-02 | `BUSINESS_FLOW_101_v1.csv`, row 35; `20261125_1913_35_44_R34_週次レポート受付月次検収_v1.md`; `20261128_1100_16_50_35_44_接続資料_REFERENCE_v1.md`; `20261129_EXPANSION35_RECOVERY_HANDOFF.md`; v87. | Existing owner supplies the current order/intake contract, allowed input/output and destination, and current claim. |
-| B36 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | `BUSINESS_FLOW_101_v1.csv`, row 36; v79/v87 have no individual update. | Retrieve current individual source and owner/claim. |
-| B37 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 37; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
-| B38 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 38; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
-| B39 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 39; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
-| B40 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 40; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
-| B41 | Last fixed snapshot says research-only and individual implementation/transaction evidence unverified. The 11/26 research note is a product hypothesis, not current operation evidence. Whether the business ended or dropped out remains unknown. | Snapshot 2026-11-27; research note 2026-11-26; checked 2026-12-02 | `BUSINESS_FLOW_101_v1.csv`, row 41; `16-50_index_v17.md`; `20261126_2057_41_45_ナレッジ更新とFAQ商品反証_v1.md`. Drive lookup found no current business ledger/transfer record. | Existing owner returns the current business ledger and transfer/closure log, with current status and claim. |
-| B42 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | `BUSINESS_FLOW_101_v1.csv`, row 42; v79/v87 have no individual update. | Retrieve current individual source and owner/claim. |
-| B43 | Snapshot records a synthetic accounting-ledger preview; individual product status remains research-only and revenue is not verified. No newer per-ID update found. | Snapshot 2026-11-27; checked 2026-12-02 | `BUSINESS_FLOW_101_v1.csv`, row 43; v79/v87 have no individual update. | Existing owner provides current product, ledger, and claim evidence; keep synthetic preview separate from business results. |
-| B44 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Historical group reports do not establish current intake I/O or claim. | Snapshot 2026-11-27; grouped docs 2026-11-25/28/29; checked 2026-12-02 | `BUSINESS_FLOW_101_v1.csv`, row 44; same three grouped 35/44 records listed for B35; v87 states no new canonical I/O/claim evidence. | Existing owner supplies the current order/intake contract, allowed input/output and destination, and current claim. |
-| B45 | Last fixed snapshot says research-only and individual implementation/transaction evidence unverified. The 11/26 research note is a product hypothesis, not current operation evidence. Whether the business ended or dropped out remains unknown. | Snapshot 2026-11-27; research note 2026-11-26; checked 2026-12-02 | `BUSINESS_FLOW_101_v1.csv`, row 45; `16-50_index_v17.md`; `20261126_2057_41_45_ナレッジ更新とFAQ商品反証_v1.md`. Drive lookup found no current business ledger/transfer record. | Existing owner returns the current business ledger and transfer/closure log, with current status and claim. |
-| B46 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | `BUSINESS_FLOW_101_v1.csv`, row 46; v79/v87 have no individual update. | Retrieve current individual source and owner/claim. |
-| B47 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 47; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
-| B48 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 48; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
-| B49 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 49; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
-| B50 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 50; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
+| B16 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | Snapshot 2026-11-27; checked 2026-12-02 | `BUSINESS_FLOW_101_v1.csv`, row 17; v79/v87 have no individual update. | Existing owner supplies current individual ledger, claim, latest progress and next step. |
+| B17 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 18; no newer per-ID source found. | Same: retrieve current individual source and owner/claim. |
+| B18 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 19; no newer per-ID source found. | Same: retrieve current individual source and owner/claim. |
+| B19 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 20; no newer per-ID source found. | Same: retrieve current individual source and owner/claim. |
+| B20 | Historical isolated QA covers the append/grid boundary. HQ v42's 2026-12-02 15:45 JST cross-acceptance independently reviewed the current waiting-row set, identifying older operation candidates, rechecks, and rows still undetermined; it does not establish the remaining row dispositions, production append API, current owner, or claim. No production change is evidenced. | v79 record 2026-11-30; v87 and HQ v42 2026-12-02; checked 2026-12-02 | v79, `20261129_2207_事業20_rev13_直接QA実行記録.md`, v87, HQ v42, and `事業進捗ダッシュボード` settings. Code search found no matching implementation; see retrieval-path notes above. | Existing production owner supplies the actual append code/API and current claim, and resolves current-wait/recheck dispositions against the canonical records. Verify capacity behavior only in an authorized QA scope before any production work. |
+| B21 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | `BUSINESS_FLOW_101_v1.csv`, row 22; v79/v87 have no individual update. | Retrieve current individual source and owner/claim. |
+| B22 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 23; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
+| B23 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 24; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
+| B24 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 25; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
+| B25 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 26; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
+| B26 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 27; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
+| B27 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 28; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
+| B28 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 29; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
+| B29 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 30; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
+| B30 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 31; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
+| B31 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 32; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
+| B32 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 33; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
+| B33 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 34; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
+| B34 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 35; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
+| B35 | Snapshot says research/common-report candidate; individual commercial approval is absent. Later grouped research is historical and does not establish current intake I/O or claim. | Snapshot 2026-11-27; grouped docs 2026-11-25/28/29; checked 2026-12-02 | `BUSINESS_FLOW_101_v1.csv`, row 36; `20261125_1913_35_44_R34_週次レポート受付月次検収_v1.md`; `20261128_1100_16_50_35_44_接続資料_REFERENCE_v1.md`; `20261129_EXPANSION35_RECOVERY_HANDOFF.md`; v87. | Existing owner supplies the current order/intake contract, allowed input/output and destination, and current claim. |
+| B36 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | `BUSINESS_FLOW_101_v1.csv`, row 37; v79/v87 have no individual update. | Retrieve current individual source and owner/claim. |
+| B37 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 38; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
+| B38 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 39; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
+| B39 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 40; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
+| B40 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 41; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
+| B41 | Last fixed snapshot says research-only and individual implementation/transaction evidence unverified. The 11/26 research note is a product hypothesis, not current operation evidence. Whether the business ended or dropped out remains unknown. | Snapshot 2026-11-27; research note 2026-11-26; checked 2026-12-02 | `BUSINESS_FLOW_101_v1.csv`, row 42; `16-50_index_v17.md`; `20261126_2057_41_45_ナレッジ更新とFAQ商品反証_v1.md`. Drive lookup found no current business ledger/transfer record. | Existing owner returns the current business ledger and transfer/closure log, with current status and claim. |
+| B42 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | `BUSINESS_FLOW_101_v1.csv`, row 43; v79/v87 have no individual update. | Retrieve current individual source and owner/claim. |
+| B43 | Snapshot records a synthetic accounting-ledger preview; individual product status remains research-only and revenue is not verified. No newer per-ID update found. | Snapshot 2026-11-27; checked 2026-12-02 | `BUSINESS_FLOW_101_v1.csv`, row 44; v79/v87 have no individual update. | Existing owner provides current product, ledger, and claim evidence; keep synthetic preview separate from business results. |
+| B44 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Historical group reports do not establish current intake I/O or claim. | Snapshot 2026-11-27; grouped docs 2026-11-25/28/29; checked 2026-12-02 | `BUSINESS_FLOW_101_v1.csv`, row 45; same three grouped 35/44 records listed for B35; v87 states no new canonical I/O/claim evidence. | Existing owner supplies the current order/intake contract, allowed input/output and destination, and current claim. |
+| B45 | Last fixed snapshot says research-only and individual implementation/transaction evidence unverified. The 11/26 research note is a product hypothesis, not current operation evidence. Whether the business ended or dropped out remains unknown. | Snapshot 2026-11-27; research note 2026-11-26; checked 2026-12-02 | `BUSINESS_FLOW_101_v1.csv`, row 46; `16-50_index_v17.md`; `20261126_2057_41_45_ナレッジ更新とFAQ商品反証_v1.md`. Drive lookup found no current business ledger/transfer record. | Existing owner returns the current business ledger and transfer/closure log, with current status and claim. |
+| B46 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | `BUSINESS_FLOW_101_v1.csv`, row 47; v79/v87 have no individual update. | Retrieve current individual source and owner/claim. |
+| B47 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 48; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
+| B48 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 49; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
+| B49 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 50; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
+| B50 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 51; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
 
-The list accounts for all 35 original IDs. It does not complete item 08: current individual progress, source and next action remain unverified for most IDs, and the exceptions B20/B35/B44/B41/B45 remain open. Keep item 08 **In progress**; do not infer closure, commercial approval, production deployment, revenue, or a current claim from the snapshot or research-only tests.
+The list accounts for all 35 original IDs. It does not complete item 08: current individual progress, source and next action remain unverified for most IDs, and the exceptions B20/B35/B44/B41/B45 remain open. Keep item 08 **Not retrieved** for the latest build-out acceptance; the current individual progress/date/source/next action set remains incomplete. Do not infer closure, commercial approval, production deployment, revenue, or a current claim from the snapshot, research-only tests, or limited HQ cross-acceptance.
