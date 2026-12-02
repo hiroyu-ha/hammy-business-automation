@@ -125,3 +125,17 @@ public repository; case-level detail stays in the private source systems.
 - The package remains an unsent draft. Latest tracking-sheet collation date,
   current owner/claim aggregation, and current media status aggregation remain
   unverified. STOP and HOLD50 remain active; no case information is included.
+
+## 2026-12-02 tracking-sheet search-scope clarification
+
+- Fetched source tips before review: commercial return
+  `85a51e8395657940fd4804e81bfa4fbc0aa808cc`; build-out
+  `2b3a9d9f44548fdf45d7ed7ceb512c61014fcee4`.
+- Existing records identify the sheet tab (`入力`), search terms
+  (`照合日`, `照合`), and reported matching row counts (0, 4 respectively).
+- The row/column bounds, total scanned cells, row numbers, and exact search
+  timestamp were not retained. Those details are marked not retrieved because
+  the original connector arguments/log are absent; the counts are not claimed
+  as independently reproducible.
+- The latest collation date remains not retrieved. No external message was
+  sent. STOP and HOLD50 remain active.
