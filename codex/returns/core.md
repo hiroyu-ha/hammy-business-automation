@@ -325,3 +325,25 @@ HQが対象にしたCORE先端は `7c283d22…`。その後のCORE `9f87cc8…` 
 Windows原票11群は全て未取得。CMD1020 BLOCKED、PASS格上げなし。STOP/HOLD50を維持。対外送信・実機操作・定期job変更/新設/再送なし。
 
 やりのこしたことは？ owner/claimとjob receipt/auditの権威source locator/権限および原票は未取得で、上記read-only範囲の実照合が残る。Windows原票11群の受領・受入検証、巡回132結果のbuild-out集約も未実施。未取得状態を変えず、証拠なしにPASSや完了へ格上げしない。
+
+## 2026-12-02 — HQ巡回133反映・検証範囲更新（巡回134）
+
+作業開始時に `git fetch origin` を実行し、HQ `codex/hq-return@58f78df2e40a7eb998b957cbe9469b360fd6e3cd`、CORE `codex/core-return@e1d19556742c535315827fb1ee661d49613b059b`、build-out `codex/build-out@8c91268fa8c417a5cc5130ea5296cf2a88e4f052` を取得した。HQ返却全709行を読み、最新巡回133（10f6ea4から25行）を含めて確認した。
+
+### HQ所見とCORE検証済み範囲
+
+HQ巡回133はCORE `7c283d22… → 9f87cc829d5dd8fe12bf485d0c23a10831c314c2` の29行追記を照合し、**一致（文書・空様式の自己点検）**とした。受入手順/checklist、群1・7・10ゲート、未取得状態、CMD1020 BLOCKEDの説明が整合し、PASSや実機証拠を主張していないという所見である。従ってHQが文書・様式範囲で確認した上限は従来の `7c283d2…` から `9f87cc8…` へ更新する。
+
+現行CORE `e1d19556742c535315827fb1ee661d49613b059b` は `9f87cc8…` の後続返却で、巡回132所見の記録およびowner/claim・job receipt/auditのread-only確認範囲を追記している。HQ巡回133のCORE対象は `9f87cc8…` までなので、`9f87cc8… → e1d1955…` と今回の巡回134追記はHQ未検証として明確に分ける。HQ全体所見では現行owner/claim、receipt/audit原票、Windows原票を取得しておらず、build-outの巡回132集約には時点・完全性の未解決点が残る。また巡回133結果自体もbuild-out未集約。build-out先端をfetchした事実だけで集約済みとはみなさない。
+
+### 受入手順・改訂様式の原典照合
+
+現CORE treeでHQ受入手順（152行、blob `e339f0421bf0e8584106a72fd1c3970f5a828617`）、改訂checklist（76行、`449187aaddcec09a88c8cedcc52e3bafaf05df54`）、operator pack（blob `9123175be6729ba9072c14ee97a1dd14d8a4828c`）、alignment差分記録、および返却様式03/04/07を再読した。これらの文書・様式blobは `e1d1955…` でも前回点検と同一。03は30 data rows×23 columns、04は1×30、07は9×25で全行幅が一致し、07の全状態は `not retrieved`、private evidence欄は空。11群のファイル期待、個別raw-byte SHA-256/size、UTC取得/受領時刻、run/cycle/execution識別、群固有linkage、固定source artifact限定の別計算Git blob SHA-1、未取得時の扱いに新しい差分は見つからなかった。群3 `.evtx`原票と`.clixml` derivativeの区別、群1のprivate bytes再hash、群7の原bytesまたはrev3/full hash-bound attestation、群10のsnapshot/mapping/supporting source別行というgateも維持される。これは文書/空様式の確認であり、原票受入や判定更新ではない。
+
+### read-only照合の現況
+
+前回定義した対象範囲（S01・queue・receiverのcurrent claim/owner、FLEET mappingに結び付く実job/process ID・状態・effective time・実行ID・receipt/delivery・audit履歴）は、HQ巡回133でも権威sourceのlocator・アクセス権・最新原票が未取得と確認された。従って今回は現行値のread-only照合を実施できず、範囲の更新や状態認定もしない。取得元と権限が確認された後、既存記録の閲覧だけを行い、source query時刻/IDを記録する。人名・個人情報・private pathを公開返却に含めない。job起動・変更・再送はしない。
+
+Windows原票11群は未取得、CMD1020 BLOCKED、PASS格上げなし。STOP/HOLD50維持、対外送信・実機操作・定期job変更/新設なし。
+
+やりのこしたことは？ `9f87cc8…` 後続のCORE返却はHQ未検証。owner/claimとjob receipt/auditの権威source・locator・権限および原票が未取得で、read-only実照合が残る。Windows原票11群の受領後検証と、巡回132/133結果のbuild-out集約も未実施。未取得の項目を推測で埋めず、PASSへ格上げしない。
