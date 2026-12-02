@@ -1372,3 +1372,36 @@ STOP/HOLD50を維持。対外送信なし。job・queue変更なし。本番書�
 - B41/B45の現status ledgerと権限者・基準・一次判定証跡の取得。状態は未確定。
 - 事業1–15、51–100、商業、COREの上記原票は各権限者/管理者による取得が必要。古い未送信queueには触れていない。
 - HQ f0fd検証対象はB16 `b79ea30`、build-out f9の集約対象はB16 `0e0e810`。現先端5ecf01cと本巡回144追記は両方の対象外で、後続検証/集約が必要。
+
+## 2026-12-03 JST — 本部巡回145: HQ・構築の巡回144反映と特別5件の再点検
+
+### 取得・実読した範囲
+
+作業開始時に `git fetch --no-tags origin refs/heads/codex/hq-return:refs/remotes/origin/codex/hq-return refs/heads/codex/build-out:refs/remotes/origin/codex/build-out refs/heads/codex/businesses-16-50-return:refs/remotes/origin/codex/businesses-16-50-return` を実行し成功。取得先端はHQ `feaff780bd2fe37a72838f4a069c5a5ed1d81925`、構築 `0492c3c55d00cfa68fe06cc6395686785c73ea21`、自部門 `c8273041658761bbf7252c75b8f8c29c9f056297`。各commit時刻は01:37:19、01:38:44、01:41:23 JST。HQ・構築cutoffより後のc827は両者の検証/集約対象ではない。
+
+- HQ `feaff780` の親 `f0fd982` からの `codex/returns/hq.md` 巡回144追記44行を実読（blob `e99622af4f5e5e59e8bb130c277493bf1a041928`）。同節は自部門 `5ecf01c048e1b663eec1a7da052a0ed3d83712d8`、返却blob `6bfda92c49122f6c22a37ba307b24d651a6a5d9e` の巡回143差分を対象に文書/参照範囲を検証したと記録する。B20/35/44/41/45の現行原票・named owner/claimをHQが独立取得したとはしていない。
+- 構築 `0492c3c` の親 `f9bfb2b` からの `codex/returns/build-out/FINAL-v2.md` 巡回144追記24行を実読（blob `75995cf86327180dc033f3d9cde840423597385c`）、あわせて `codex/sessions/registry.md` 追記16行（blob `653f07e38aa516d86f6a8b825c0d683209747f73`）を実読。build-outの取得cutoffは01:32 JST、B16–50対象は同じ `5ecf01c`。未取得5件の要約は部門返却に基づく集約で、原票の独立取得とは記録されていない。
+- 自部門 `c827304` は上記HQ・構築commitより後の巡回144返却である。今回の巡回145追記も両者には未検証/未集約。
+
+### 巡回144記録の訂正
+
+前回の巡回144節ではHQ f0fdの対象を `b79ea30`、構築 f9bの対象を `0e0e810` と記した。しかし今回読んだHQ feaffと構築0492の原文はいずれもB16–50対象を `5ecf01c` と明記している。巡回144の記載は対象SHAの読み違いとしてここで訂正する。したがって、HQの文書検証範囲・構築の集約範囲はいずれもB16–50 `5ecf01c` まで。現在の自部門 `c827304` および巡回145追記は対象外である。HQの確認は返却本文・参照整合の検証であり、Drive上の現行業務原票、owner/claim、実業務状態を確認した証明ではない。
+
+### 特別5件 — 今回の原典再検索と残る取得経路
+
+Google Driveで次を検索した（メタデータ検索、各最大8件）: `B20 本番 owner claim writer`、`B35 受付 I/O claim`、`B44 受付 I/O claim`、`B41 終了 脱落`、`B45 終了 脱落`。B20検索はHQ master v42（文書ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`）を返した。B35検索はCORE master v34（ID `1BrpchFKp1W1RZNs2oX1LQLAfMwRpYWWL42OINSQflBA`）、HQ handoff CORE v34（ID `1jZ1rzC7lTPSsUKU4ud90UfLUIASJcW-sINcPEWAmIlc`）、COMMON v68（ID `1QLgv7TPLuqNC_Mw2zB6E-3YtgfBtinIR`）、v67 receipt（ID `15eInfdVkjee96qWAmxK3bNEzSrNyamj3`）、B20 QA記録（ID `1glKei4U6mlOgeNP_--Fn6mJF8opPxVP1`）を返した。B44検索はCORE master v34のみ。B41/B45の各語句検索は結果0件。ヒットは今回全文の業務原票としては読んでいない（メタデータ結果のみ）。以前実読したv79、HQ v42、R34、REFERENCE、研究/監査資料も含め、今回の到達範囲で現行5件の原票とnamed owner/claimは確定しない。語句限定検索の0件はDrive全体に資料が存在しない証拠ではない。
+
+| 事業 | 未取得の原典・必要項目 | 行為の持ち主と具体的取得経路 |
+|---|---|---|
+| **B20** | 現claim ledger row/key・更新時刻・named owner、現行writerのrepo/path/version/hashとAPI・対象sheet/tab/grid/guard、本番編集audit、保留/既追記履歴の処分記録。QA v76等の匿名・非本番資料は代替不可。 | HQ claim-ledger管理者が現locator/keyと登録owner、writer custodian、audit custodianを特定。各指名custodianが該当record ID/版をread-only提示する。現行owner/claimと実装が得られるまで本番追記方法を確定しない。 |
+| **B35** | B35固有のstable order IDに結び付く現claim row、正規intake request、入力/出力schema・version、scope/許可destination、生成物とdelivery receipt、訂正/retry履歴。 | HQ claim-ledger管理者にB35登録owner・intake/delivery custodian・system locatorを特定してもらう。各custodianから同一IDで受付→出力→受領を結ぶ現行record一式をread-only取得する。 |
+| **B44** | B44固有IDで結ぶ現claim row、正規intake I/O、schema/version、scope/destination、出力・delivery receipt、訂正/retry履歴。B35の記録で代用しない。 | HQ claim-ledger管理者がB44 owner/custodianとlocatorを特定し、指名された受付/配送custodianからB44固有IDの証跡鎖をread-onlyで得る。 |
+| **B41** | 現status ledger row/key/update/owner/claim、決定日・決定権者・適用基準を含む終了/脱落/継続の一次decision record。移管なら送出/受入claimとacceptance。 | HQ status/claim-ledger管理者が現locatorとstatus custodianを指名。権限ある事業決定者からB41固有decision ID・根拠・適用日を得る。研究/索引資料だけから状態を判定しない。 |
+| **B45** | B45固有の現status ledger row/key/update/owner/claimと、権限者・日付・基準が分かる一次decision record。移管なら両側のclaim/acceptance。 | HQ status/claim-ledger管理者が現locator/custodianを特定。権限ある決定者からB45固有decision ID・根拠・適用日をread-only取得する。終了/脱落は証跡取得まで未確定。 |
+
+請求文面・照会は送信していない。STOP/HOLD50維持、判定変更・PASS格上げなし、本番書込み・ジョブ変更なし。
+
+### やりのこしたことは？
+
+- B20/35/44/41/45の現行原票と実名付きowner/claimを、特定された正規custodianから取得する。B20本番writer/APIとaudit、B35/44受付I/O/receipt、B41/45終了・脱落等の決定証跡が残る。
+- 自部門 `c827304` と本巡回145追記について、後続HQ独立検証・構築集約は未取得。
