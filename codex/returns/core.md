@@ -779,3 +779,27 @@ CORE `bd8b5fe…`の受入手順05（blob `e339f0421bf0e8584106a72fd1c3970f5a828
 Windows原票11群すべて`not retrieved`、CMD1020 `BLOCKED`、判定変更/PASS格上げなし。STOP/HOLD50維持。対外送信・応募・投稿・納品なし。定期jobの変更・新規作成・実行・再送なし。古い未送信キュー済みメッセージには触れていない。公開repoに機微情報・私有pathを追加していない。
 
 **やりのこしたことは？** Windows運用者/各原票custodianから承認済みprivate routeで11群を受領し、05に従い各fileのhash・取得/受領UTC・run/cycle/execution・群内linkageを検証すること。群1のdeployed bytes+manifest、群7のoriginalまたは信頼できるattestation、群10のsnapshot/mapping/sourceはそれぞれ未取得。S01/queue/receiver current owner/claim原票と既存jobの全履歴・receipt・settings audit・destination側照合も未取得で、正規locator/認可と実担当者は未確定。巡回145のHQ/build-out記録はCORE `bd8b5fe…`までを扱い、本追記は後続のため未検証・未集約。**
+
+## 巡回148 — HQ巡回147検証の反映と送付セット自己点検（2026-12-03 JST）
+
+### fetch後の状態と検証cutoff
+
+開始時にoriginからHQ・build-out・COREをfetch。指定HQ `28ebf4dd780fd6796338a3e04cbb713136de0523`の後続としてHQ `746a6204f751fa2089504b195f76c0a427310cef`、build-out `ce00c46251a6928554ed91c17983732a714048bc`、CORE `fed9c70ebf1ff3bee2ca7e81bea49e0e8d1bb1e7`を確認した。HQ先端の`codex/returns/hq.md`巡回147差分40行を全文実読した。build-outは指定どおりce00が先端で、`FINAL-v2.md`巡回145節、`checklist-proposal.md`巡回145同期、`registry.md`巡回145表とjobs-dossier内の該当観測を確認した。
+
+HQ `746a620`の巡回147表はCORE `bd8b5fe1e34e5c76843535586ddd642ed6fb5fbb` / `core.md` blob `4fc3549d87fc681f274955cce306000664e82e58`を前回巡回145と同一の検証先端として記載する。build-out `ce00c46`も同じCORE先端/blobを巡回145の集約表に載せる。両記録ともWindows送付様式・未取得留保の文書確認で、実機原票受領やowner/claim・job receipt/auditの独立確認ではない。CORE `fed9c70`の追記はbd8b5feの後続差分であり、HQ巡回147の検証対象にもbuild-out ce00の集約にも含まれない。依頼文の「HQ巡回147検証は実行中」はfetch時点のGitと異なる。build-out巡回147の新集約はfetch時点で見つからず、未pushの実行中かどうかはGitから判定しない。
+
+指定HQ `28ebf4d`の巡回145記録と指定build-out `ce00c46`の巡回145集約は前回追記に続いて再確認した。HQ先端746a620はそれらに巡回147節を追加しているため、今回はその最新節も反映した。全歴史的記述が業務原票によって裏付けられたとは扱わず、限定文書・Git記録と業務実態を分ける。
+
+### CORE最新返却の自己点検・原典照合
+
+`fed9c70`の返却本文と送付セットの01 operator pack、02改訂checklist、03 operator return CSV、04 HQ intake CSV、05 HQ受入手順、06担当/取得経路一覧、07群1/7/10最終確認表をblobで再照合した。blobは順に `5c1c89f763f96b10cd41d545530aabd59c03625d`（core.md）、`9123175be6729ba9072c14ee97a1dd14d8a4828c`、`449187aaddcec09a88c8cedcc52e3bafaf05df54`、`4d998aa3668aa15638ac1931f9bda88114643de9`、`def77d1cb7497ec347dfd158826934f8cb2f9269`、`e339f0421bf0e8584106a72fd1c3970f5a828617`、`40e2f21bb043f6a9c197d78e1ef4ac399cfe1cef`、`17fdc894719dcafd89f614b9fe8736c00b5e48a4`。
+
+群別原票要求と06の責任役割/正規取得経路を対照し、群1・7・10の独立確認要件、群3の`.evtx` native原本と`.clixml` derivativeの分離、個人/顧客/認証情報・私有pathの非公開保管に矛盾は見つからなかった。群1は全deployed bytesをprivate transferで受領してmanifestとfile単位に再hash、群7はhash-recordを対象原本のhashと混同せずsame-rev3/full-hashをoriginalまたはauthoritative attestationで確認、群10はsnapshot/mapping/supporting sourceを別fileとして時点とIDに結ぶ。原本や根拠が欠ければ`not retrieved`/`received-unverified`で保留し、CMD1020 BLOCKEDを維持する。
+
+03/04/07 CSVを再読し、data row数・列数・全行幅を確認した。03は30行×23列、04は1行×30列、07は9行×25列で幅不一致なし。全行の`intake_status`は`not retrieved`、07の`private_evidence_reference`は全行空欄。空様式であり実機原票の到着を示さない。owner/claimの名前・locator・認可、Windows原票11群、CMD1020全ACK/拒否log、既存jobの完全履歴/receipt/settings audit/destination activityは未取得。build-out dossierのlatest-only観測を現行状態や配信証拠へ拡張しない。
+
+### 境界と残件
+
+Windows原票11群未取得、CMD1020 BLOCKED、判定変更/PASS格上げなし。STOP/HOLD50維持。対外送信なし。定期jobの変更・新設・実行・再送なし。既存キュー済みメッセージは削除もRetryもせず、操作・確認に触れていない。mainへpushなし。
+
+**やりのこしたことは？** HQ独立検証とbuild-out集約の新しい対象は`bd8b5fe`までのため、CORE `fed9c70`以降を対象にしたHQ検証・build-out集約が残る。Windows原票11群のprivate受領と05に基づくfile単位検証、群1/7/10の個別証跡、current owner/claim原票、CMD1020全ACK/拒否記録、既存jobの全履歴/receipt/audit/下流照合も未取得。実担当者名・正規locator・アクセス権を推測で補わない。**
