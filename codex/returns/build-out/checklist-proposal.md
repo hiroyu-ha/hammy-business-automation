@@ -1,14 +1,14 @@
 # 20項目チェックリスト更新案（HQ反映済み）
 
 ## 情報源
-- GitHub checklist: `feat/initial-handover-index@e9d285465edd0edfcb094a947046b0ca3486d224`, blob `d53ddff2e40158caaff766e5ad20af2839ba7462` (unchanged from the earlier fixed-source snapshot).
-- Current source update: `feat/initial-handover-index@fe5ba14f1178441a83f56d46c457271a40fcfeaa` (HQ checklist application); prior ACK-source tip: `0908bedde036df05e8995e4bc038b1403de14b51`.
-- Department ACK returns fetched/read at latest tips: HQ @ d28a2c65a88ceae9a09994e50a82620f064cdf55; 1–15 @ 6d800451f3d0be2c4a68c9dc7515a1dbde009b9c; 16–50 @ 5f721630be9eedf216ea2bcb890f10d027e4cb2b; 51–100 @ cb18fa395135cb4451ca48414da68938277dcc00; commercial @ 5b4ee1ec6fca3623808a3d0aeaec77d89fa9c9c3; CORE @ bfcb014cc45afedd3ff94355e96ca028f47d1129. All have bounded kickoff-read updates; 51–100 now has an independent `ACK — kickoff read` section.
+- GitHub checklist: `feat/initial-handover-index@514cb2937abfe97c96c8954e0a4540049bb1ca8c`, current checklist blob `967b0440a6622d217a2ac857238c1e1d8b9baba2`.
+- Current source update: `feat/initial-handover-index@514cb2937abfe97c96c8954e0a4540049bb1ca8c` (latest HQ decision); prior checklist application: `fe5ba14f1178441a83f56d46c457271a40fcfeaa`; prior ACK-source tip: `0908bedde036df05e8995e4bc038b1403de14b51`.
+- Department return branches fetched at the current tips used in this reconciliation: HQ `codex/hq-return@797e3884e7a51ade3c6b1789c5808b412382cf13`; 1–15 `codex/businesses-1-15-return@d8efbb247081fa30f17245ec8de4fa7fcd3b4033`; 16–50 `codex/businesses-16-50-return@cf9cd58bb233f4cd58820006ac7c8ae4ddc80068`; 51–100 `codex/businesses-51-100-return@c216b7f3591e82b2026a1c588e8d9c1cc507b684`; commercial `codex/commercial-return@d78010c4b055aa6abab83e206f4c02f3ad174c20`; CORE `codex/core-return@a5f6b45036c7a01f6ebb4f3fe5746a5cce56ea92`.
 - Latest source tip `feat/initial-handover-index@e9d285465edd0edfcb094a947046b0ca3486d224` contains all six kickoff paths, added unchanged from build-out copies. Earlier absence was true only at 0908bed.
 - Jobs: exact-ID read-only peeks 2026-12-02 16:30 JST; six enabled, November intensive disabled; latest delivery_status unknown. Earlier checkpoints remain historical in the ledger/dossier.
-- At proposal composition, this branch left `acceptance/checklist-20.md` unchanged. HQ later applied the proposal at `feat/initial-handover-index@fe5ba14f1178441a83f56d46c457271a40fcfeaa`; this file now records that history and the final proposal states.
+- This branch leaves `acceptance/checklist-20.md` unchanged. Proposal statuses are synchronized to the current source `feat/initial-handover-index@514cb2937abfe97c96c8954e0a4540049bb1ca8c`; HQ previously applied checklist changes at `fe5ba14f1178441a83f56d46c457271a40fcfeaa` and restored item 19 at 514cb293.
 - Drive version references: `manifest/drive-sources.md` at initial source SHA `d056517533b0d6d04561c6f731d6b8bea7be0214`; latest task-return ACK evidence is cited above.
-- Confirmed: HQ accepted and applied the proposal at `feat/initial-handover-index@fe5ba14f1178441a83f56d46c457271a40fcfeaa`; this file records the proposal and its application. BOOTSTRAP_V2 private-source locator is recorded below; its contents are not copied here.
+- Confirmed: current checklist source at `feat/initial-handover-index@514cb2937abfe97c96c8954e0a4540049bb1ca8c` has item 19 PASS and item 02 In progress. BOOTSTRAP_V2 private-source locator is recorded below; its contents are not copied here.
 - Not retrieved: current individual owner/claim originals, Windows originals, full job receipts, and full seven-day record.
 
 | # | Proposed status | Evidence / reason |
@@ -20,7 +20,7 @@
 | 05 | Difference found; line-level source work remains | [content collation](../../../manifest/content-collation-20261201.md), [department handovers](.), and the six branch returns. Returns do not establish all current Drive line-level states. |
 | 06 | Not retrieved | [HQ handover](hq-handover.md) |
 | 07 | Not retrieved | [HQ handover](hq-handover.md) |
-| 08 | In progress | Latest per-business progress indexes at 1–15 `codex/businesses-1-15-return@d8efbb247081fa30f17245ec8de4fa7fcd3b4033`, 16–50 `@cf9cd58bb233f4cd58820006ac7c8ae4ddc80068`, and 51–100 `@c216b7f3591e82b2026a1c588e8d9c1cc507b684`; see [FINAL-v2](FINAL-v2.md) and [registry](../../sessions/registry.md). These are recorded progress indexes, not current-claim proof.
+| 08 | Not retrieved | The three per-business indexes at 1–15 `@d8efbb247081fa30f17245ec8de4fa7fcd3b4033`, 16–50 `@cf9cd58bb233f4cd58820006ac7c8ae4ddc80068`, and 51–100 `@c216b7f3591e82b2026a1c588e8d9c1cc507b684` are partial/historical inventories and do not establish the complete latest progress, verification date, source and next action required for every business. Current body at feat@514cb293 is Not retrieved; see [FINAL-v2](FINAL-v2.md) and [registry](../../sessions/registry.md).
 | 09 | In progress | [department handovers](.) record available STOP/HOLD evidence and open records; full historical source set remains incomplete. |
 | 10 | In progress | [session registry](../../sessions/registry.md) records bounded kickoff ACKs in all six returns and the earlier Claude HQ screen observation. Codex cannot fetch native task bodies (HQ URL 403); old-chat archive remains open. |
 | 11 | In progress | [division handovers](.) and six task returns establish limited reading scopes; current owner/claim and permission originals remain open. |
@@ -31,7 +31,7 @@
 | 16 | In progress | [jobs dossier](jobs-dossier.md) and [stability ledger](../../../operations/stability-ledger.md): seven exact IDs re-peeked 16:30 JST; six enabled, one disabled; latest run metadata recorded, receipts/audit trail absent. |
 | 17 | In progress | [session registry](../../sessions/registry.md) records Luna/lowest effort by source observation; speed and no-extra-cost evidence were not supplied. |
 | 18 | In progress | [round-trip reports](.) cover five source indexes and file hashes only; 1–15 round-trip evidence and division-environment execution/recovery are not established by these task returns. |
-| 19 | In progress | HQ independently re-verified 19 files at `codex/hq-return@bf5b170d1c33368185edf4c63b32223697d7b195`: 12 re-verified, 7 require correction. The seven findings are transcribed below and remain open; HQ reported no checklist status change. No PASS promotion is proposed. |
+| 19 | PASS | Source body at `feat/initial-handover-index@514cb2937abfe97c96c8954e0a4540049bb1ca8c` (blob `967b0440a6622d217a2ac857238c1e1d8b9baba2`) restores PASS after the full 19-file verification chain: HQ @ bf5b170d (12/19 reviewed; 7 fixes required), HQ corrections @ feat fb13eee7, confirmation @ HQ 797e3884 (all 7 fixed files re-verified), then HQ decision @ feat 514cb293. Item 02 remains In progress.
 | 20 | In progress | [stability ledger](../../../operations/stability-ledger.md), [session registry](../../sessions/registry.md): no lane switch, seven-day evidence, old-chat archive, or successor-HQ acceptance yet. |
 
 Suggested rule: keep “Not retrieved” where originals are absent; do not promote document creation, task creation, or repository file checks to production, sales, or lane acceptance.
@@ -55,3 +55,12 @@ Information source: `codex/hq-return@bf5b170d1c33368185edf4c63b32223697d7b195`, 
 HQ reports 12 of 19 files re-verified and 7 requiring correction. The open findings are copied from its return: (1) `NEXT_ACTIONS.md` has stale current-job wording and conflates environment/repo setup with confirmed Codex connection; (2) `divisions/businesses-16-50.md` repeats a completed version-level comparison instead of current B20/B35/B44/B41/B45 source and claim work; (3) `divisions/businesses-51-100.md` repeats completed version comparison instead of current B73 spec/owner/claim/source and receipt work; (4) `divisions/core.md` says to create an operator pack that exists, while 11 Windows originals remain outstanding; (5) `divisions/hq.md` repeats completed HQ v42 comparison instead of queue cause, B04/B06, current owner/claim sources; (6) `ledger/decisions.md` can be read as claiming repository/account connection when only environment setup is evidenced; (7) `recovery/README.md` describes recovery contents that are absent from that directory, while the Windows pack is under `operations/`. These are findings, not proof the files were corrected.
 
 Proposal: keep item 19 `In progress`; HQ reported no checklist status change. Do not raise to PASS while the seven file corrections and the HQ checklist decision remain open. The checklist body at `feat@fe5ba14` has not been changed by this build-out work.
+
+
+## 2026-12-02 19:22 JST — proposal synchronized to current checklist
+
+Current GitHub source: `feat/initial-handover-index@514cb2937abfe97c96c8954e0a4540049bb1ca8c`, `acceptance/checklist-20.md` blob `967b0440a6622d217a2ac857238c1e1d8b9baba2`. The full status column in this proposal now mirrors that source: 01 PASS; 02 In progress; 03 PASS; 04 In progress; 05 Difference found; 06–08 Not retrieved; 09–12 In progress; 13–15 Not retrieved; 16–18 In progress; 19 PASS; 20 In progress.
+
+Item 19 chain: the HQ review at `codex/hq-return@bf5b170d1c33368185edf4c63b32223697d7b195` identified seven corrections among 19 files; HQ applied the seven at `feat@fb13eee76a1105f66b6d3efad24e2a083e718981`; confirmation `codex/hq-return@797e3884e7a51ade3c6b1789c5808b412382cf13` recorded all seven as re-verified; HQ restored PASS in `feat@514cb2937abfe97c96c8954e0a4540049bb1ca8c`. The older 17:18 proposal note (“7 open”, item 19 In progress) is historical and superseded by this synchronized status. Item 02 stays In progress for separate access-record re-verification.
+
+Item 08 is synchronized to Not retrieved even though range-level progress indexes exist: they do not establish a complete current status, verification date, source, and next action for every business. This proposal does not modify the source checklist.

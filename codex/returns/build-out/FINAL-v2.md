@@ -124,3 +124,16 @@ HQによる報告は19件中12件再検証済み、7件要再修正。7件は以
 ### 未取得のまま
 
 現行claim・個別原票（B20/B35/B44/B41/B45、B73等）、Windows原票11件、7ジョブの配信receipt/設定監査履歴、商業追跡表の最新照合日、重複の独立照合、7日連続記録、後継HQ受入・レーン切替、旧チャット保管は未取得/未実施。項目19の7指摘は原文照合を要する更新待ちで、チェックリスト本体の判定も変更されていない。
+
+
+## 2026-12-02 19:22 JST — checklist item 19 の本部判定を同期
+
+### 取得元と確認
+
+作業開始時に `git fetch origin` を行い、引継ぎ元 `feat/initial-handover-index@514cb2937abfe97c96c8954e0a4540049bb1ca8c` と各部門返却branchの最新を取得。最新HQ返却 `codex/hq-return@797e3884e7a51ade3c6b1789c5808b412382cf13` の `codex/returns/hq.md`（blob `fdce127639f9ce5b1eaed608fb4c610de985d0b4`）を読み、確認再検証表を確認した。
+
+根拠の連鎖: `codex/hq-return@bf5b170d1c33368185edf4c63b32223697d7b195` で19件中12件再検証済み・7件要再修正 → HQが7ファイルを `feat@fb13eee76a1105f66b6d3efad24e2a083e718981` で修正 → `codex/hq-return@797e3884e7a51ade3c6b1789c5808b412382cf13` が7件すべて再検証済みと記録 → 本部が `feat@514cb2937abfe97c96c8954e0a4540049bb1ca8c` で項目19をPASSへ復帰。本体 `acceptance/checklist-20.md` のblobは `967b0440a6622d217a2ac857238c1e1d8b9baba2`。
+
+チェックリスト提案をこの現行本体へ同期した。項目19はPASS、項目02はIn progress。項目08は部門別の進捗一覧があるものの、すべての事業について「最新進捗・確認日・根拠・次アクション」を満たす最新原典が揃っていないため、現行本体のNot retrievedに合わせた。ほかの項目も現行本体と提案表の状態値を一致させた。
+
+7指摘に基づくファイル修正とHQの確認は項目19の根拠として記録したが、未取得の現claim、Windows原票、配信receipt、商業照合日、重複独立照合、7日安定記録、後継HQ受入は閉じていない。項目02のアクセス記録再検証も別途継続。監査ブランチの外側パス照合は [audit-branch-collation.md](audit-branch-collation.md) に保持している。

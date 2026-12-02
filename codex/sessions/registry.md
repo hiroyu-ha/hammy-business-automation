@@ -152,3 +152,12 @@ GitHub実測: `hiroyu-ha/hammy-business-automation` のbranches APIを2026-12-02
 HQ返却の記載: `feat/initial-handover-index@fe5ba14f1178441a83f56d46c457271a40fcfeaa` 上の19ファイルを独立再検証し、12件を「再検証済み」、7件を「要再修正」と判定。要再修正は `NEXT_ACTIONS.md`、`divisions/businesses-16-50.md`、`divisions/businesses-51-100.md`、`divisions/core.md`、`divisions/hq.md`、`ledger/decisions.md`、`recovery/README.md`。原文の理由と必要な修正をFINAL-v2・チェックリスト提案へ転記した。HQ報告はチェックリスト本体の判定を変更していない。PASSへの格上げは記録しない。
 
 この再集約では対象7ファイルを修正していない。現行のfeatブランチ項目19の本体判定は `In progress` のまま。未取得の実機原票、claim、job receipt、下流重複、取引状況も本報告では閉じない。
+
+
+## 2026-12-02 19:22 JST — 項目19再確認と本部PASS判定の取り込み
+
+作業開始時に `git fetch origin` を実行し、引継ぎ元と返却ブランチの最新先端を取得した。現在の基準は `feat/initial-handover-index@514cb2937abfe97c96c8954e0a4540049bb1ca8c`。取得時の返却branch先端: HQ `codex/hq-return@797e3884e7a51ade3c6b1789c5808b412382cf13`; 1–15 `@d8efbb247081fa30f17245ec8de4fa7fcd3b4033`; 16–50 `@cf9cd58bb233f4cd58820006ac7c8ae4ddc80068`; 51–100 `@c216b7f3591e82b2026a1c588e8d9c1cc507b684`; 商業 `@d78010c4b055aa6abab83e206f4c02f3ad174c20`; CORE `@a5f6b45036c7a01f6ebb4f3fe5746a5cce56ea92`。このうち更新されたのはHQ返却。
+
+判定根拠の連鎖をGit実物で照合した: (1) HQの初回項目19再検証 `codex/hq-return@bf5b170d1c33368185edf4c63b32223697d7b195` は12件再検証済み、7件要修正。 (2) HQ修正 `feat@fb13eee76a1105f66b6d3efad24e2a083e718981` は対象7ファイルを更新。 (3) 確認再検証 `codex/hq-return@797e3884e7a51ade3c6b1789c5808b412382cf13` の返却末尾は7件すべて再検証済みと記録。 (4) 本部判定 `feat@514cb2937abfe97c96c8954e0a4540049bb1ca8c` の `acceptance/checklist-20.md`（blob `967b0440a6622d217a2ac857238c1e1d8b9baba2`）は項目19 PASSへ復帰、項目02はIn progressのまま。チェックリスト全体の判定を提案ファイルへ同期した。
+
+過去の17:18記録にある「7件修正待ち」「項目19 In progress」は当時の状態記録であり、現在の判定ではない。7ファイルの修正と再確認は上記のfeat/HQ先端の範囲で確認した。別件の項目02 access-record再検証は継続中。
