@@ -271,3 +271,11 @@ The commercial master was fetched again in full (99,845 characters / 418 lines; 
 - 現行build-out FINAL-v2 blob `bd0e8167d162425bfa6add7e32001ae882defa34` は本文実読済み（blob確認のみではない）。520行で、内容は巡回139の集約まで。当巡回のHQ所見は未集約。
 - 商業master v35は全文再取得済み。本文99,845文字・418行で「照合日」「最新照合」「tracker」各0件、「事業進捗ダッシュボード」1件。候補Dashboard全7タブのbounded scanは「照合日」0行、「照合」16行、無切捨て。候補の正規性、実担当者、最新照合日は未取得。役割別の依頼先・取得経路・受領後の本部確認は返却handoffへ更新。
 - 正規tracker custodian/公式照合log閲覧権限者、owner/claim custodian、公式媒体閲覧権限者、過去0/4実行/audit log保管者の役割は示したが、実名・原票locatorは未取得。照会文は未送信。STOP/HOLD50維持、対外送信・job変更なし.
+
+## 2026-12-03 巡回142 — HQ検証範囲・最新集約の更新
+
+- Fetch先端: HQ `a550b1a78aa1af06d2394af1e4ccb9b311e6a4c9`、商業 `3ed9ffa1c217e19117094741fbcb53e17e322e95`、build-out `4ad24686b0842f05f12ef1b60d1ce665989b76e6`。依頼記載 `beb6eb2…` より新しいbuild-outを優先して実読。
+- HQ返却はblob `d8cb4cf1dea60fb67c9dd151936c9bf3952183c1`、835行。旧804行に新規31行を加えて累積実読。build-out FINAL-v2はblob `d27f9d81265e30abaf8c7f442062327cf0de10bc`、554行。旧520行に新規34行を加えて累積実読。どちらもblob確認のみではない。
+- HQ巡回141は商業 `33f3b5b…` の1行の初回commit参照を限定検証した。商業巡回141返却 `3ed9ffa…` はHQ対象外で未検証。build-out `4ad2468…` とregistryも `33f3b5b…` までで、`3ed9ffa…` 未反映。
+- 商業master v35全文と候補Dashboard全7タブを再確認。マスターに照合日/正規tracker記載なし。候補の全grid検索は「照合日」0行・「照合」16行、設定tab担当関連9語は各0行。正規tracker・実担当・最新照合日は未取得。役割・原票・経路・本部確認条件をhandoffへ最新化。
+- 照会文は送信しない。STOP/HOLD50維持。対外送信・job変更なし。

@@ -507,3 +507,63 @@ HQ巡回137のbuild-out所見は `63cd1cc…` の取得時点完全性が未確�
 照会文は完成済み下書きのまま未送信。最新照合日、正規tracker、実担当者、owner/claim台帳は未取得のまま。STOP/HOLD50を維持し、対外送信、job変更・新設・再送、応募、投稿、納品は行っていない。案件値・顧客情報・個人情報・認証情報は本返却へ記録していない。
 
 **やりのこしたことは？** 正規trackerと実担当者を原典で特定し、権限者から最新照合日を得て本部が照合すること、owner/claim正規台帳を特定すること、過去0/4検索ログの持ち主・保存先を特定すること、HQに最新返却33f3b5b以降の検証を依頼することが残る。照会文は未送信。
+
+## 巡回142 — HQ巡回141検証・最新集約との自己照合（2026-12-03 JST）
+
+### Fetchと読取範囲
+
+開始時に以下を明示fetchし、remote-tracking refを正とした。
+
+```text
+git fetch origin '+refs/heads/codex/hq-return:refs/remotes/origin/codex/hq-return' '+refs/heads/codex/commercial-return:refs/remotes/origin/codex/commercial-return' '+refs/heads/codex/build-out:refs/remotes/origin/codex/build-out'
+```
+
+結果はHQ `a550b1a78aa1af06d2394af1e4ccb9b311e6a4c9`、自部門 `3ed9ffa1c217e19117094741fbcb53e17e322e95`、build-out `4ad24686b0842f05f12ef1b60d1ce665989b76e6`。依頼時に提示されたbuild-out `beb6eb2…` より新しい先端が取得されたため、現行refの4adを確認対象にした。
+
+| 原典 | 読取範囲 |
+|---|---|
+| HQ `codex/returns/hq.md` blob `d8cb4cf1dea60fb67c9dd151936c9bf3952183c1`、835行 | 直前のHQ `2f27fed…` blob `1eefc2dc8b9ad0c790f3919890bf372a7739be2c`・804行は既読。今回差分の巡回141・31行を実読し、変更なしの既読範囲と合わせて現行本文を累積確認した。 |
+| build-out `codex/returns/build-out/FINAL-v2.md` blob `d27f9d81265e30abaf8c7f442062327cf0de10bc`、554行 | `beb6eb2…` blob `bd0e8167d162425bfa6add7e32001ae882defa34`・520行は既読。今回追加の巡回141集約34行を実読し、累積して現行554行の本文を確認した。blob確認だけではない。 |
+| build-out registry `codex/sessions/registry.md` blob `5eb80052842de5f000e0f21cc7f9c7c1159ee992` | 巡回141集約表を実読し、同表の商業先端が `33f3b5b…` で、自部門現先端 `3ed9ffa…` を含まないことを確認した。 |
+
+### HQ・build-outの適用範囲
+
+HQ巡回141の商業行は `codex/commercial-return@33f3b5bbb485b0c4201b8cf0c7017750c7468982`、返却本文blob `1b7fce851d928996844c9ae5dd3bd7d6f42d3a22` を対象にしている。その行が検証したのは初回commit参照を記した1行差分と参照SHAの存在・祖先関係。商業master、正規tracker、担当者、最新照合日を独立確認したものではない。今回の自部門巡回141返却 `3ed9ffa…` は新規追記を含む別先端で、HQ報告の対象ref/blobに含まれないため**HQ未検証**として区別する。時刻上HQ commitは3ed9ffa commit後だが、報告が明示する対象は33f3b5bのままである。
+
+build-out `4ad2468…` の巡回141集約は商業 `33f3b5b…` を挙げ、正規tracker・実担当・最新照合日を未取得としている。registryも同じ33f3b5bを記録する。したがってbuild-outの新集約は今回の `3ed9ffa…` 返却を未反映。HQは4adのcommit（01:09:56 JST）より後の01:10:05に更新され、33f3b5bを限定検証したが、3ed9ffaへの適用範囲は広がらない。依頼時に提示されたbeb6より現行build-outは進んでいる一方、自部門最新返却の集約・検証は未到達と記録する。
+
+### FINAL-v2の版別確認
+
+| build-out / FINAL-v2 | 確認方法・状態 |
+|---|---|
+| `beb6eb2…` / `bd0e8167d162425bfa6add7e32001ae882defa34` | 前巡回までに旧499行＋当時の追加21行を累積実読、520行の本文確認済み。 |
+| 現行 `4ad2468…` / `d27f9d81265e30abaf8c7f442062327cf0de10bc` | 554行。既読520行に今回の追加34行を実読し、累積で全文を確認済み。blobのみの確認ではない。内容・registry上は商業 `33f3b5b…` を含み、今回返却 `3ed9ffa…` は未反映。 |
+
+### 正規tracker・持ち主・取得経路の再確認
+
+Drive商業マスターv35を全文再取得（99,845文字・418行、metadata更新 `2026-12-02T11:59:44.081Z`）。本文の「照合日」「最新照合」「tracker」は各0件、「事業進捗ダッシュボード」は1件で、本文から正規tracker・実担当・最新照合日の原典は特定できない。
+
+候補シート「事業進捗ダッシュボード」はDrive/Sheets検索で到達し、metadataの更新時刻は `2026-11-29T17:43:47.317Z`。下記bounded rangeを再検索し、全結果で切り捨てなし。担当等9語の設定タブ検索も各0行。metadata応答から業務ownerは得られなかった。候補表への検索経路があることは、FINAL-v2が指す正規trackerとの同一性を証明しない。
+
+| タブ | 検索範囲 | 「照合日」行 | 「照合」行 |
+|---|---|---:|---:|
+| ダッシュボード | A1:Z1000 | 0 | 1 |
+| 事業別進捗 | A1:AA1000 | 0 | 3 |
+| 入力 | A1:AE890、A891:BD1065 | 0 | 10 |
+| 本人の行為待ち | A1:Z1000 | 0 | 0 |
+| 節目カレンダー | A1:Z1000 | 0 | 2 |
+| 数字の控え | A1:Z1000 | 0 | 0 |
+| 使い方・設定 | A1:Z1000 | 0 | 0 |
+
+「使い方・設定」A1:Z1000の「担当」「担当者」「責任者」「管理者」「owner」「所有者」「正規tracker」「正規」「更新者」は各0行。
+
+| 未取得項目 | 持ち主（役割）と要る原票 | 取得経路・本部確認 |
+|---|---|---|
+| 正規trackerの名称・locator・tab/fieldまたは公式照合log、実担当 | 正規tracker custodianまたは公式log閲覧権限者。実名・正式locator未取得。 | 権限者に正式名称/参照先、tab/fieldまたはlog識別子、担当責任・権限を求める。本部はFINAL-v2との対応、回答者権限、候補Dashboardとの同一性を確認する。 |
+| 最新照合日（JST） | 上記custodianまたは公式log閲覧権限者。原票・担当者回答未取得。 | 同者が正規欄/logを確認し、原典参照と日付のみをstatus-onlyで返す。本部は照合日の意味・原典・JSTを確認し、metadata時刻や語検索から補わない。 |
+| 現行owner/claim | 商業owner/claim custodian。実担当・正規台帳locator未取得。 | custodianが正規台帳を特定し、必要に応じ各公式媒体の閲覧権限者/claim担当から確認日と区分件数のみを集約。本部は出典権限・基準日・件数整合を確認する。 |
+| 過去0/4検索の実行ログ | 過去実行環境またはconnector auditの保管者。役割・保存先・run ID未特定。 | 当時のrange/query/time/resultを含む実行/audit logが必要。現行repo・Drive・候補Sheetから保存先までの経路は未取得。 |
+
+照会文は下書きのまま送信しない。最新照合日・正規tracker・実担当・owner/claim台帳・過去検索ログは未取得。STOP/HOLD50を維持し、対外送信・job変更なし。案件値、個人情報、認証情報は記録していない。
+
+**やりのこしたことは？** HQ未検証の自部門巡回141返却 `3ed9ffa…` をHQが独立検証し、build-outが正しい商業返却先端を集約すること、権限者から正規tracker・実担当・最新照合日を得ること、owner/claim台帳と過去検索ログの持ち主・原票を特定することが残る。照会文は未送信。
