@@ -1097,3 +1097,9 @@ FINAL-v2の巡回149最終表とregistry表は、B1 `cdd87af…` / blob `642cb83
 チェックリスト判定変更・PASS格上げなし。STOP/HOLD50維持。定期jobの変更・新設・再有効化・実行・再送なし。対外送信・応募・投稿・納品なし。mainへpushしない。公開repoに顧客・個人・案件値、認証情報、未承認原票を追加していない。
 
 **やりのこしたことは？** clarify返却02の作成者による項目4の矛盾訂正と修正後実ファイルの再照合。各部門の現claim・業務原票、Windows原票11群、7 jobの全履歴/receipt/settings audit/宛先側重複照合、商業trackerの権威ある最新照合日、7日安定記録と後継HQ受入は未取得または未成立。今回の文書検証だけではこれらを閉じていない。
+
+### push後のref再観測（未検証）
+
+巡回150のpush後に`git ls-remote`だけを再実行したところ、origin先端は開始時cutoffからさらに進んでいた。build-out `de1abf15e63bb5af919fb74cf6f827fbd83893ed`、B1 `5a8303f992ca52fbb2bd6d5da69fc806924ae712`、B16 `07426ebe4a14039e58f51cb42d7bb610ae1b5a78`、B51 `d95e0f03ea8d199efcc94b68de14c4b1b413e479`、商業 `9c50e0af28b7a8dfb94febac79d4c3c6d3b22236`、CORE `94a0aeaed059f3cd2a22d7d5002f9c44eda9e1ee`。clarifyは`d07cf33023b5ab6ce59e307b4acc97acbb995cc8`のまま。これらの後着refはSHAのみの観測で、fetch・tree/blob確認・本文実読をしていないため巡回150の検証範囲外、未検証として残す。今回の返却がpushされたHQ先端は`0c33fe8dd32bb9af3cc4ad26a25ef8210c5eeb4d`。
+
+**やりのこしたことは？** 上記push後に先へ進んだbuild-outと5部門refのfetch・差分実読・独立照合。clarify返却02項目4の作成者訂正と修正後再照合。現claim・部門業務原票、Windows原票11群、job全履歴/receipt/audit/宛先側重複照合、商業の権威ある最新照合日、7日安定記録・後継HQ受入も未取得または未成立。
