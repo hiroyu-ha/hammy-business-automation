@@ -605,3 +605,11 @@ B1巡回159返却（`businesses-1-15-return@036477b2afc2dea92a127ba561d85179ba3e
 - **配信・重複:** 全delivery unknown。recipient receipt・宛先key照合なし。run statusは配信成功の証明ではない。
 - **復旧・変更:** read-only照会のみ。復旧履歴未確認。job変更・新設・再有効化・手動実行・再送なし。
 - **7日安定:** 全履歴・delivery・重複照合が不足するため安定とは認定しない。
+
+### 2026-12-03 05:07 JST — 巡回165の当日実測
+
+- **入力・状態:** 既存7 exact IDをread-onlyで各peek。6件active/enabled、`6b0637c0d84c81918b39426079e2bdbe`はfinished/disabled。新規作成、再有効化、変更、手動実行、再送なし。
+- **発火・結果:** 管理面のlatest runは、`6b05b6f47cb88191b5a3e4d7b7536156`=`c3b5b8f2-3ffc-8331-b861-48f003a4fccc` completed、`6b05b6cd1e708191a9afb52a252cdfbe`=`107f9588-60c0-8322-abbb-b13e144e3045` completed、`6b0637c0d84c81918b39426079e2bdbe`=`5159a553-8018-8332-a65a-06faa58a1a75` completed、`6b0613a89ce081918c5eafe9357893c6`=`b45aece3-3484-8326-811a-2f88f4592fda` completed、`Automation_ef584e3760788191bc70294b263500b4`=`22178f02-ec7c-832b-badd-2929b36229ec` completed、`6b05ba93e590819189c44d2e0b766710`=`38266c06-2bec-832b-8776-73ec72620f1c` completed、`6b05900f418481918dd2d08bec65ef5a`=`3411eca3-4784-8331-ab01-e349ff571bcb` completed。latest_result IDは各runと一致し、failure表示なし。時刻はjobs-dossierの表に記録。latest-onlyのため12/03当日の全発火・結果は未確定。
+- **配信・重複:** 全7件delivery `unknown`。recipient receipt/適用記録と冪等キーでの独立重複照合なし。重複は未確認であり「なし」とはしない。
+- **復旧:** 今回のpeekで復旧イベント表示なし。履歴全体は未取得。
+- **7日安定:** 認定しない。発火網羅、配信receipt、独立重複照合が不足。

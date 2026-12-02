@@ -429,3 +429,11 @@ B16 codex/businesses-16-50-return@bf1b5c6828a02bc312baa66488e553cf7f1912e3 / bus
 ### 巡回163中の後着ref（04:52 JST）
 
 再fetchで最新になったHQ e8c094f、B1 4b8ce6c、B51 e3a22a8、商業 78aac67、CORE 776e511を実読し、blob SHAをregistry/FINAL-v2へ記録。どの追記もcurrent owner/claimや個別業務原票の取得ではなく、HQ検証cutoff後着。並行中の巡回を完了とはしない。判定は本体同期のまま、変更/PASS格上げなし、STOP/HOLD50維持。
+
+## 巡回165 証跡同期（判定変更なし）
+
+HQ巡回164 `codex/hq-return@843e49c1891b72ccb91f15810cb35a764567e71f`（`codex/returns/hq.md` blob `af19b99de7c852e903b4ace4389d9c224fb47b6e`）と、B1–15 `83ae9157f748595de562618348437ccb88a582e4`（blob `51281205cff8694b964b8df43edb575cf5f3bb71`）、B16–50 `c41b974a07f1a99f01a5976c4750127f8f5ce5be`（blob `41131b9`。親の巡回164 `7ce66f390c44ef0bf229213f1c7a091acf9b9473` / blob `841fb1f7e6ea4fe5c0f31c0dad3d2dda1a330cc4`）、B51–100 `753dd7bf2c0528c5211cfdfd277cd925687a04c3`（blob `84b32c7420c9e36eaeacbb8256ec8e80d59bae96`）、商業 `61f7e4516dd8daca7bf2280221f5f9a3f3bb3995`（3 path/blobはFINAL-v2巡回165節）、CORE `bd25ad8915b1ef2503b0617d3e578ef3bb919077`（blob `300f675604abea2ed51ea7238838aafed563bbe3`）を実読した。HQはB16/B51をcutoff後着・本文未検証と記録。後着返却をHQ検証済みへ拡張しない。
+
+本体の全項目判定は変更せず現行値を維持。変更なし、PASS格上げなし。原典未取得の項目（B04/B06・B20/B35/B44/B41/B45のcurrent claim/ownerと業務原票、B51–100の未取得原票、Windows原票、job receipt、商業照合日、clarify項目4訂正、7日安定）は既存判定を維持する。返却Git文書は業務原典の代用ではない。STOP/HOLD50維持。
+
+作業中の追加fetch後に着いたHQ巡回165 `c4d6d10b3e698f3d886621c0e514a308bca42588`およびB1 `a8634424d6ddd0d1e3feb59e02d3cf0b15a1e273`、B16 `c41b974a07f1a99f01a5976c4750127f8f5ce5be`、B51 `98b782bc1641b062e737e284f2850175b3515cee`、商業`41484e5fba74f0de208d7b9b1bd30e3375863bb9`、CORE `a7e53faafb1ab26a4f425af0a9e846e12ef63264`の新規追記も実読した。FINAL-v2/registryにpath/blobを追加記録。新たな業務原典はなく、本体同期判定を維持、変更/PASS格上げなし。

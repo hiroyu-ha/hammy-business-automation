@@ -460,3 +460,19 @@ latest-only表示では当日発火全数・結果、receipt、recipient受領�
 ## 2026-12-03 04:53 JST — 最新run状態の再確認
 
 再度ID指定のread-only peekで既存7件を確認。6件active/enabled、集中ID 6b0637c0d84c81918b39426079e2bdbeはfinished/disabled。直前のin_progress観測対象ID 6b05900f418481918dd2d08bec65ef5aのrun 3411eca3-4784-8331-ab01-e349ff571bcbはcompletedに変わり、completed_atは2026-12-02T19:48:55.668611Z。latest_result IDも同runに一致。残る6件は前表のlatest run/statusのまま。deliveryは全件unknown。04:48のin_progress/latest_result旧IDという表示差は時点別観測として残す。結果妥当性、recipient受領、receipt、全run history、settings audit、宛先側重複は未取得。完了status表示から配信・業務完了を推定しない。操作なし。
+
+## 2026-12-03 05:07 JST — 巡回165時点、既存7 IDの再peek
+
+7件をID指定でread-only照会。6件`active/enabled`、集中job `6b0637c0d84c81918b39426079e2bdbe`のみ`finished/disabled`。変更操作・手動実行・再送なし。latest-only表示は以下（run時刻はUTC）。
+
+| exact ID | 状態・次回表示（JST） | latest run / status / start → complete (UTC) | delivery |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | active; 12/03 09:00 | `c3b5b8f2-3ffc-8331-b861-48f003a4fccc`; completed; 12/02 11:58:46 → 12:01:52 | unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | active; 12/03 05:09:49 | `107f9588-60c0-8322-abbb-b13e144e3045`; completed; 12/02 19:06:33 → 19:10:24 | unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | finished/disabled; 次回なし | `5159a553-8018-8332-a65a-06faa58a1a75`; completed; 11/30 14:01:48 → 14:07:57 | unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | active; 12/03 09:30 | `b45aece3-3484-8326-811a-2f88f4592fda`; completed; 12/02 12:33:15 → 12:37:07 | unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | active; 12/03 08:00 | `22178f02-ec7c-832b-badd-2929b36229ec`; completed; 12/01 23:03:43 → 23:07:45 | unknown |
+| `6b05ba93e590819189c44d2e0b766710` | active; 12/03 09:00 | `38266c06-2bec-832b-8776-73ec72620f1c`; completed; 12/02 11:58:06 → 12:00:16 | unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | active; 12/03 05:45 | `3411eca3-4784-8331-ab01-e349ff571bcb`; completed; 12/02 19:46:26 → 19:48:55 | unknown |
+
+peek時刻は05:07 JST。latest_resultは各latest runと一致し、failure表示はなかったが、業務成功/配信/受領の証明ではない。全run履歴・当日発火網羅、delivery receipt、設定audit、宛先側受領/適用/重複auditは未取得。閉じるにはjobごとのRun history、schedule/detailsと変更audit、delivery/notification receipt（宛先・ID・時刻・status）、recipient側の受領/適用と冪等キー照合を取得する。発火なし・重複なしとは判定しない。

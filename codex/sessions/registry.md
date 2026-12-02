@@ -1177,3 +1177,25 @@ HQの巡回163追記は、HQ162 cutoffで参照した先端とbuild-out 39cbe29�
 04:48:48 JSTのB1返却内記録と同時期のread-only peekでは既存job 6b05900f418481918dd2d08bec65ef5aのrun 3411eca3-4784-8331-ab01-e349ff571bcbがin_progress、latest_resultは旧runを指した。その後の再照会で同runがcompleted 2026-12-02T19:48:55.668611Z、latest_result ID一致へ変わった。04:53 JSTの7 ID再照会では6件active/1件finished、全latest-result/run IDが一致し、全delivery unknown。当該表示の時間差を配信成功・重複なしへ読み替えず、ジョブ変更なし。
 
 04:53 JSTの再peekではjob ID 6b05900f418481918dd2d08bec65ef5aのrun 3411eca3-4784-8331-ab01-e349ff571bcbがcompleted（completed_at 2026-12-02T19:48:55.668611Z）、latest_resultも同run IDに更新。04:48頃のin_progress/旧result ID表示との差は時点別記録として維持。deliveryは全件unknown、receipt/全履歴/重複監査未取得。
+
+## 巡回165 — HQ164検証・部門最新返却の参照登録（2026-12-03 JST）
+
+開始時に`git ls-remote origin`で全branch headsを実測し、全branch fetch後のrefsと照合した。build-out `c85112062a513bff88b5806294dc9b4e14b69bd6`、HQ `843e49c1891b72ccb91f15810cb35a764567e71f`、B1–15は指定163 `4b8ce6c1f5968ba3d4e1790d1c44e958ccfd2346`から`83ae9157f748595de562618348437ccb88a582e4`へ前進、B16–50は当初指定`7ce66f390c44ef0bf229213f1c7a091acf9b9473`、作業中再fetchで`c41b974a07f1a99f01a5976c4750127f8f5ce5be`へ前進、B51–100 `753dd7bf2c0528c5211cfdfd277cd925687a04c3`、商業は`78aac671fadccb05e2206b992fa5613c3530ea32`から`61f7e4516dd8daca7bf2280221f5f9a3f3bb3995`へ前進、CORE `bd25ad8915b1ef2503b0617d3e578ef3bb919077`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。
+
+| 対象 | 実読した先端・path/blob | 内容と検証境界 |
+|---|---|---|
+| HQ | `843e49c…`; `codex/returns/hq.md` blob `af19b99de7c852e903b4ace4389d9c224fb47b6e` | 巡回164全文。build-out `c851120…`と当時の部門ref/path/blobの文書上の一致を照合。B16 `7ce66f3…`・B51 `753dd7b…`は後着として記録するが本文未検証。 |
+| B1–15 | `83ae915…`; `codex/returns/businesses-1-15.md` blob `51281205cff8694b964b8df43edb575cf5f3bb71`; 指定163 `4b8ce6c…` blob `af6ae466eb44ea25cc2ee93dfd9dc68ad0eb5500` | 163返却はHQの文書/Git参照照合範囲。83ae915の巡回164文書はHQ cutoff後着。タスク画面はユーザー報告のとおり返信なし・未完了扱い。B04/B06 owner/claim・取引原票未取得。 |
+| B16–50 | 最新`c41b974…`; `codex/returns/businesses-16-50.md` blob `41131b9`; 親の巡回164 `7ce66f3…` blob `841fb1f7e6ea4fe5c0f31c0dad3d2dda1a330cc4` | 7ce66f3巡回164とc41b974巡回165追記を実読。HQ164 cutoff後着。B20/B35/B44/B41/B45 current row/key、named owner/claim、業務原票未取得。 |
+| B51–100 | `753dd7b…`; `codex/returns/businesses-51-100.md` blob `84b32c7420c9e36eaeacbb8256ec8e80d59bae96` | 巡回163相当（164追いつき）を実読。B63/B86/B96/B97履歴・採否、B73現行仕様/claim、全50件item08原票未取得。HQ164は後着ref記載のみ、本文未検証。HOLD50維持。 |
+| 商業 | `61f7e45…`; main `codex/returns/commercial-execution.md` blob `54fb3a972d528205dbb366a8e9c8af12b76b7e35`; handoff blob `44c7bafabe98596b5933d038a64a6dcebe1119c0`; division blob `7e0ee17f0fa3fd69871cc5e0e1ed500f496a3310` | 巡回163範囲追記とHQ164後着メモ。正規tracker/custodian・現担当・最新照合日未取得。巡回163/164タスクは実行中・未完了扱い。 |
+| CORE | `bd25ad8…`; `codex/returns/core.md` blob `300f675604abea2ed51ea7238838aafed563bbe3` | 巡回164受入ゲート。Windows原票11群・現custodian/claim/ACL/private transfer未取得。CMD1020 BLOCKED。 |
+| clarify | `d07cf33…`; `codex/returns/02-history-jobs-cmd1020.md` blob `5fdb5184cf707299728e1dd0c491df254c274f7a` | 項目4のtip確認本文と末尾未取得行の矛盾は継続、訂正commitなし。 |
+
+返却文書のGit到着はタスク会話のACK/完了を意味しない。HQ164 cutoff後着の部門文書をHQ検証済みとは扱わない。判定変更・PASS格上げなし。STOP/HOLD50維持。対外送信なし。
+
+未取得は継続: 各ライン現claim/ownerと業務原票（正規HQ ledger/各custodian）、Windows原票11群・CMD1020全ACK（CORE原票custodian/issuerと承認済みprivate経路）、job receipt/settings audit/宛先側重複（管理画面/APIとrecipient audit）、商業tracker/最新照合日（ACL台帳とtracker custodian）、clarify項目4訂正（作成者の訂正commit）、7日安定（7日分のID別発火・結果・receipt・重複実測）。部門タスク画面の状態も、実タスク画面の確認待ち。
+
+### 作業中後着ref — 再fetch・本文確認（2026-12-03 JST）
+
+再度`git ls-remote`/fetchしたところ、HQは`c4d6d10b3e698f3d886621c0e514a308bca42588`（`hq.md` blob `759ba4aac6621c0ad499270b208a5f97418ba369`、巡回165独立文書/Git照合）、B1 `a8634424d6ddd0d1e3feb59e02d3cf0b15a1e273`（blob `e334e30eb9bce0d1dac9f71776350dcf0152414a`）、B16 `c41b974a07f1a99f01a5976c4750127f8f5ce5be`（blob `41131b9893cb0a5f8c00741da968af766d452ab3`）、B51 `98b782bc1641b062e737e284f2850175b3515cee`（blob `c5966bd1b451264d97fb1c4d699f298a66f7d81a`）、商業`41484e5fba74f0de208d7b9b1bd30e3375863bb9`（main `a507dafd97fab84c1e82e300ebe57c9a26b2569b`、handoff `145793b04d13596ad4e93d52277654da004a8f5e`、division `b7f102e8e6f98ce538009102ef67152692cd60d1`）、CORE `a7e53faafb1ab26a4f425af0a9e846e12ef63264`（blob `188ccd989a9e14612a641a0692ac85b929e74a5d`）に進んでいた。各追加節を実読。HQ巡回165はc851120と開始時点の旧部門ref/path/blobの照合で、これら後着本文・業務原票の独立検証ではない。B1追加文書もcurrent owner/claim・業務原票・CMD1020全ACK未取得を維持し、05:06 JSTの7 ID peekを記録。B51追加文書はB63等/B73/item08原票未取得を維持。商業追加節はtracker/担当/照合日未取得を維持し、c851 FINAL-v2=`6d598f…`/registry=`54f91e…`のpath割当を正しい順で記載（旧記録中の逆割当記述は履歴として残る）。CORE追加節はWindows原票11群・claim/ACL/private transfer未取得、CMD1020 BLOCKEDを維持。これらGit更新はタスク画面上の完了や業務原典取得を示さない。判定変更・PASS格上げなし、STOP/HOLD50維持。

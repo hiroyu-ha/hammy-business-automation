@@ -1203,3 +1203,36 @@ ID指定read-only peekで既存7件を照会。6件active/enabled、集中ID 6b0
 これらの先端はHQ ac542b4の独立検証cutoff後着で、さらに新たなHQ検証を得ていない。build-out開始tip 39cbe29の後着文書として今回のcommitに収載する。部門/HQ巡回タスクは並行中・未完了扱いを維持する。Git上の返却追記を原票の証明やセッション完了へ転用しない。
 
 04:48:48 JST前後の観測ではjob ID 6b05900f418481918dd2d08bec65ef5aのrun 3411eca3-4784-8331-ab01-e349ff571bcbがin_progress、resultは旧run ID。後続のread-only再peekで同runのcompleted_atは2026-12-02T19:48:55.668611Z、result IDも一致し、04:53 JST時点の7 ID全体で新たなlatest runはなし。delivery全件unknown。時間別表示差を配信成功・重複なしとみなさず、7日安定とも認定しない。job変更なし。
+
+## 巡回165 — HQ164検証と部門返却の集約（2026-12-03 JST）
+
+開始時に`git ls-remote origin`で実先端を測り、全branch fetch後に照合。build-out `c85112062a513bff88b5806294dc9b4e14b69bd6`、HQ `843e49c1891b72ccb91f15810cb35a764567e71f`、B1–15 `83ae9157f748595de562618348437ccb88a582e4`（依頼指定巡回163 `4b8ce6c1…`より前進）、B16–50は当初`7ce66f3…`から作業中再fetchで`c41b974a07f1a99f01a5976c4750127f8f5ce5be`へ前進、B51–100 `753dd7bf2c0528c5211cfdfd277cd925687a04c3`、商業 `61f7e4516dd8daca7bf2280221f5f9a3f3bb3995`（指定`78aac671…`より前進）、CORE `bd25ad8915b1ef2503b0617d3e578ef3bb919077`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。返却本文と対象path/blobを実読した。
+
+HQ巡回164 `codex/returns/hq.md` blob `af19b99de7c852e903b4ace4389d9c224fb47b6e`はbuild-out `c851120`および当時ref/path/blobの一致を文書/Git参照範囲で確認。B16 `7ce66f3`とB51 `753dd7b`は後着refとして記載する一方、本文未検証としている。今回その本文を実読したが、HQ検証済みとはしない。
+
+| 部門 | 実読先端・blob | 集約内容と留保 |
+|---|---|---|
+| 経営HQ | `843e49c…` / `af19b99…` | 巡回164の文書/Git参照照合。業務原票・claim/owner・receiptの検証ではない。 |
+| 事業1–15 | `4b8ce6c…` / `af6ae466…`、現tip `83ae915…` / `5128120…` | 163返却はHQ参照照合範囲。巡回164文書はHQ cutoff後着。画面返信なしのためタスク未完了扱い。B04/B06現owner/claim・取引原票未取得。 |
+| 事業16–50 | `7ce66f3…` / `841fb1f…`、現tip `c41b974…` / `41131b9…` | 164本文と後続165追記を確認。HQ cutoff後着。B20/B35/B44/B41/B45 current row/key、owner/claim、現行原票未取得。 |
+| 事業51–100 | `753dd7b…` / `84b32c7…` | HQ後着、本文未検証。B63/B86/B96/B97履歴・採否、B73現仕様/claim、item08原票未取得。HOLD50維持。 |
+| 商業実行 | `61f7e45…`; main `54fb3a9…`, handoff `44c7baf…`, division `7e0ee17…` | HQ後着。正規tracker/担当/公式最新照合日未取得。巡回163/164タスクはユーザー申告どおり実行中・未完了扱い。 |
+| CORE | `bd25ad8…` / `300f675…` | Windows原票11群と現custodian/claim/ACL/private transfer未取得。CMD1020 BLOCKED。 |
+
+clarify項目4のtip確認記述と未取得末尾行の矛盾は現tipでも残り、訂正commitなし。判定変更・PASS格上げなし。STOP/HOLD50維持、対外送信なし。
+
+未取得リスト: 各ラインの現claim/owner・業務原票（正規HQ ledger/各custodian）、Windows原票11群とCMD1020全ACK（CORE custodian/issuerとprivate受領経路）、既存job receipt/settings audit/宛先側重複（管理画面/APIとrecipient audit）、商業正規tracker/最新照合日（ACL台帳・tracker custodian）、clarify項目4訂正（返却作成者の訂正commit）、7日安定（7日分のjob ID別実測・receipt・重複照合）、部門タスク画面の最終状態（各タスク画面）。7日安定とは認定しない。
+
+### 作業中に再fetchした後着返却 — 追加照合
+
+再fetchでHQ tipも`c4d6d10b3e698f3d886621c0e514a308bca42588`（`codex/returns/hq.md` blob `759ba4aac6621c0ad499270b208a5f97418ba369`）へ進み、巡回165独立文書/Git照合を追加していた。本文はbuild-out `c851120`および開始時点の旧部門refsの一致を確認し、後着refの本文は未検証・未集約として分けている。追加fetch後に読んだ後着先端:
+
+| 部門 | 後着先端・path/blob | 確認内容／留保 |
+|---|---|---|
+| 事業1–15 | `a8634424d6ddd0d1e3feb59e02d3cf0b15a1e273`; `codex/returns/businesses-1-15.md` blob `e334e30eb9bce0d1dac9f71776350dcf0152414a` | 巡回165。B04/B06原票、owner/claim、CMD1020全ACK未取得。05:06 JSTのjob peekはlatest-only。タスク画面返信なしとの申告を保ち未完了扱い。 |
+| 事業16–50 | `c41b974a07f1a99f01a5976c4750127f8f5ce5be`; `codex/returns/businesses-16-50.md` blob `41131b9893cb0a5f8c00741da968af766d452ab3` | 巡回165。B20/B35/B44/B41/B45のcurrent row/key、owner/claim、業務原票未取得。 |
+| 事業51–100 | `98b782bc1641b062e737e284f2850175b3515cee`; `codex/returns/businesses-51-100.md` blob `c5966bd1b451264d97fb1c4d699f298a66f7d81a` | 巡回164 HQ/build review。B63/B86/B96/B97履歴/採否、B73現行spec、全50件item08原票・owner/claim未取得。HOLD50維持。 |
+| 商業実行 | `41484e5fba74f0de208d7b9b1bd30e3375863bb9`; main `a507dafd97fab84c1e82e300ebe57c9a26b2569b`; handoff `145793b04d13596ad4e93d52277654da004a8f5e`; division `b7f102e8e6f98ce538009102ef67152692cd60d1` | 巡回164。tracker/実担当/公式照合日未取得。巡回163/164はユーザー申告どおり実行中・未完了扱い。新しい節はFINAL-v2=`6d598f…`/registry=`54f91e…`を正しいpathへ対応づけるが、旧逆割当記載は文書内に残る。 |
+| CORE | `a7e53faafb1ab26a4f425af0a9e846e12ef63264`; `codex/returns/core.md` blob `188ccd989a9e14612a641a0692ac85b929e74a5d` | 巡回165受入照合。Windows原票11群・現custodian/claim/ACL/private転送未取得、CMD1020 BLOCKED。 |
+
+後着HQ巡回165はこれらの新しい部門commitの独立本文検証ではない。部門文書の更新は業務原典の取得やタスク画面の完了を示さない。未取得、STOP/HOLD50、判定維持に変更なし。
