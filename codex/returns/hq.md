@@ -496,3 +496,39 @@ Gitの親子履歴とtreeを確認した。d07は `8eed7044abd0752c38e08021fc1ea
 - clarify-unknowns返却02の「項目4確認済み」と未取得一覧の矛盾を、返却作成側が整合させること。HQは元返却を変更していない。
 - clarify-unknowns@d07cf330と4返却をbuild-outへ明示的に反映するかは、構築側の集約待ち。
 - job管理画面の個別状態・receipt/audit、Windows原票、現行owner/claim等は引き続き未取得で、今回の確認で解消していない。
+
+## 独立検証 — 巡回126（2026-12-02 JST）
+
+開始時に `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行し、指定 `codex/build-out@29395749c406494892385fc0e5955c37ea2afc81` と、検証根拠 `codex/hq-return@28c75735777fcf31be7c4956077579bd56b49ec4`、`codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8` を取得した。build-out集約の3本文は全体を実読し、前先端934からの差分も全件確認した（293での追加は3ファイル合計45行）。
+
+| 293先端で実読した集約本文 | blob SHA | 照合内容 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `cdedb15a2e320bb7a4654f494ca9d1d5412ea5a7` | 巡回125のHQ/CORE/clarify追記。 |
+| `codex/returns/build-out/checklist-proposal.md` | `6c03a40340852e604eea044412488f8670059696` | 同根拠を判定据え置きで同期。 |
+| `codex/sessions/registry.md` | `91cf33933f179e12e8d97928283fe88228ceb720` | 出典・blob・未取得範囲の詳細。 |
+
+### ① HQ@28c757 の反映
+
+build-outの引用 `codex/hq-return@28c75735777fcf31be7c4956077579bd56b49ec4` / `codex/returns/hq.md` blob `2c5fee8e38a9bfd66caa1de78d6b12bdee8f14c4` は、28c757の実tree上のblobと一致した。要約されたCORE改訂確認、固定kitの10/10一致、Windows原票11群未取得、手順未実行、CMD1020 BLOCKEDという結果も、HQ本文と合致する。出典SHA・記載範囲に不一致なし。
+
+### ② clarify-unknownsの集約扱いと項目4
+
+`d07cf330` は `8eed7044abd0752c38e08021fc1eacc5970c913e` を祖先に持ち、依頼commitの親は `feat@7d2b909ecaf485738f8efcc75b0e11fc13e8124d`。要求書と4返却のpath/blobはd07のtreeに存在し、前回記録したSHAと一致した。したがって293がこの枝を「別枝・補助的な履歴/未取得記録」として登録し、より新しい原典状態の代用にしない扱いは妥当。
+
+ただし、返却02（`codex/returns/02-history-jobs-cmd1020.md` blob `5fdb5184cf707299728e1dd0c491df254c274f7a`）には、本文が項目4のbranch名/tipを確認済み・「未取得なし」とする一方、末尾「未取得リスト」が「4: branch名と4f72babがtipか」を未取得として残す矛盾がある。今回、GitHub branches APIを読み取り、現時点の `aibf-handoff-20261127` tipが `4f72bab9b7389f6a0d242f4a01ab73cb4ef187c3`、別枝 `aibf-audit-20261130` tipが `9d8c44308c0799571e99b783997457dfb8840329` であることを独立確認した。これは現在のbranch/tipの事実確認で、d07作成時点を記録したAPI応答の保存証跡ではない。よって現行の事実は確認できたが、返却02の項目4は記録上の矛盾が残るため、返却文面上の閉鎖状態は**未確定**とする。293の補助記録化だけではこの不整合は解消しない。
+
+他の照会事項について、d07の返却はWindows原票11群、現行owner/claim、商業追跡表の最新照合日、定期jobの完全な状態/履歴およびreceipt等を未取得としている。293もこれらを受領済みとせず、別時点の読取記録と未取得原典を区別している。実際に未取得の原票を今回補完したとは扱わない。
+
+### ③ CORE検証結果の反映範囲
+
+CORE `f3fc1c077b6cf93d30a2f8748013660d943d64fe` の参照blobを実treeと照合した。`core.md` `f9163d00be583a3548112203d630a8db85846cb5`、alignment diff `2d9ccbcdff30c2bec9cdb8e6f6069ba2339347bc`、send-set README `3ce437a15fabe0c1950e2a9b3e9c7064e4eb02fa`、受入チェックリスト `bcad5e9156c747bf4db62cc17360711d7df4a17c`、HQ手順 `e339f0421bf0e8584106a72fd1c3970f5a828617`、operator/HQ CSV `4d998aa3668aa15638ac1931f9bda88114643de9` / `def77d1cb7497ec347dfd158826934f8cb2f9269` はすべて一致する。293のFINAL-v2と登録簿は、文書/空様式の整合、kit 10/10一致、改訂commitがkitを変更していないこと、`.evtx`/`.clixml`と再hash可能bytes/manifest-onlyの区別、Windows原票未取得・未実行・CMD1020 BLOCKEDを記載しており、HQの検証結果を反映している。
+
+一方、293登録簿の「934に10/10 pin一致の詳細がなかった」とする説明は正確でない。934のFINAL-v2は既に「固定kit 10ファイルは指定pinと10/10 blob一致」と記録していた。934に未記載だったのは、改訂commitでkitが不変という追加区別や個別書類blobの詳細であり、293はその部分を補っている。したがって**10/10という結果自体の未反映はなく、詳細説明の一部が巡回125で追加された**と訂正する。COREの実機検証まで済んだことを示す未反映の主張はない。
+
+最新build-outの記録でも、Windows原票11群、job配信receipt/設定audit、現行owner/claim、商業最新照合日は未取得。job dossierの読み取り結果はreceipt/auditや下流処理の証跡を代替しない。今回これらを取得・操作したとは記載せず、チェックリスト判定も変更しない。STOP/HOLD50維持、対外送信なし、ChatGPT側定期jobの変更・新設・再有効化なし。
+
+### やりのこしたこと
+
+- clarify-unknowns返却02の項目4を、本文の確認済み記述と末尾未取得リストが一致するよう返却作成側が訂正すること。現時点のAPI tipは確認したが、返却記録の矛盾は残る。
+- Windows原票11群、job receipt/設定audit、現行owner/claim、商業追跡表の最新照合日を、各正規管理者/原典から証跡付きで取得すること。
+- build-out側の「934に10/10確認が未記載」とする説明を、既に934のFINAL-v2に同結果があった事実と整合させること。
