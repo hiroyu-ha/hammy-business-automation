@@ -564,3 +564,13 @@ HQ168は商業747の3 path/blob（main `499791f3f636625377a9be28efe6aa14a796cb91
 正規tracker/custodianの原票は本部責任分担・ACL台帳管理者からcustodian特定とlocator/tab/field/log ID・権限根拠を取得する。実担当者は責任表管理者/custodianから有効期間付き割当原票を取得する。公式最新照合日は正規trackerの日付field/log権限者からread-only locator・日付・timezone・field定義を取得する。三項目とも未取得。照会文未送信。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし。
 
 **やりのこしたことは？** f88のHQ独立検証と、正規tracker/custodian・現担当・公式最新照合日の原票取得・本部照合。
+
+## 巡回171 更新 — HQ169未着・構築168 cutoff
+
+開始時`git ls-remote`実測・fetch後一致: HQ `8d9b4b2c9b5f3f010762f7c9705b5ee2636ba248`、build-out `750e7e3c239a374692da0e613a402d7284282a3c`、commercial `edfc150319023dbe3d4f2292c1f9c17ea2852569`。HQ169と750e7e3以降の新集約refは未着。
+
+HQ168は商業747を文書/Git参照範囲で検証。現返却f88はHQ168後着だが、構築168 FINAL-v2追加fetch後着表に記録されている。集約記録はHQ検証や業務原票の確認を意味しない。HQ169本文は未取得。
+
+正規tracker/custodianは本部責任分担/ACL台帳からcustodianと正式登録locator・tab/field/log ID・権限根拠を取得。実担当者は責任表管理者/custodianの有効期間付き割当原票を取得。公式最新照合日は日付field/log閲覧権限者のread-only原記録(locator・日付・timezone・field定義)を取得する。3項目とも未取得。照会文未送信。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし。
+
+**やりのこしたことは？** HQ169と次の構築集約の到着確認・実読、tracker・実担当・照合日の原票取得と本部照合。

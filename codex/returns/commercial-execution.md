@@ -1345,3 +1345,17 @@ HQ168はcommercial `747f9801871071c6b4ed3c27b71c108ac5cf4510`のmain blob `49979
 STOP/HOLD50維持、判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。定期job変更・新規作成・実行・再送なし。
 
 **やりのこしたことは？** 商業f88のHQ独立文書/Git照合、正規tracker/custodian・現担当・公式最新照合日の原票取得と本部照合。照会文は未送信。
+
+## 巡回171 — HQ169到着状況・構築最新集約の反映（2026-12-03 JST）
+
+開始時に`git ls-remote origin`を実行し、HQ `8d9b4b2c9b5f3f010762f7c9705b5ee2636ba248`、build-out `750e7e3c239a374692da0e613a402d7284282a3c`、commercial `edfc150319023dbe3d4f2292c1f9c17ea2852569`を実測。3 refをfetchし、remote-tracking refsとの一致を確認した。HQ先端のsubjectは巡回168検証、build-out先端は巡回168集約。HQ169は未着で、指定先端 `8d9b4b2c` から更新なし。build-outも750e7e3c以降の新しい集約refは未着。
+
+実読範囲: HQ `codex/returns/hq.md` blob `5ff7c142add7c28edf24a56defecd04df07e1919`の巡回168検証末尾、build-out `codex/returns/build-out/FINAL-v2.md` blob `78f4f06b113f6fe2d8723499c2c66e98e4d91286`の巡回168集約・再fetch追補、`codex/sessions/registry.md` blob `2169e455d03495d257f7a6ea00c621ba7c5fdfcb`の巡回168後着索引を実読。開始時の自部門先端 `edfc150319023dbe3d4f2292c1f9c17ea2852569` の3文書blobはmain `ce554317c48d1226380115314ca14750ab2847fc`、handoff `8f758642e7f2036affcad11510c2ca401d36db63`、division `030476c63645a225c6df04620453d6b2283a1bda`で、巡回170記録を確認した。
+
+HQ168は商業`747f980`を文書/Git参照範囲で照合した。現返却`f88c8b9`はHQ168 cutoff後着だが、構築168 FINAL-v2の追加fetch後着表に記録されている。これは構築へのref/path/blob登録であり、HQ独立検証やtracker等の業務原票確認ではない。HQ169本文は未取得・未読のため、所見・検証範囲を推測で追加していない。
+
+正規tracker/custodian、実担当者、公式最新照合日は引き続き原票未取得。取得経路は前節のとおり: 本部責任分担/ACL台帳管理者がcustodianと正規登録locator・tab/field/log ID・権限根拠を確定し、責任表管理者/custodianが適用期間付き担当割当原票を、日付field/log閲覧権限者がread-only原記録locator・日付・timezone・field定義を返す。照会文未送信。
+
+STOP/HOLD50維持、判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。定期job変更・新規作成・実行・再送なし。
+
+**やりのこしたことは？** HQ169検証と構築750e7e3以降の新集約の到着確認・実読、正規tracker/custodian・実担当・公式最新照合日の原票取得と本部照合。照会文は未送信。
