@@ -935,3 +935,33 @@ CORE巡回151の送付セット/受入原典（03返却CSV、04 HQ受入CSV、05
 Windows原票11群は未取得のまま、CMD1020 `BLOCKED`、STOP/HOLD50維持、判定変更・PASS格上げなし。原典・様式の文書照合とGit上の返却参照確認だけを行い、実機操作、job状態の新規照合、job変更・新設・実行・再送、対外送信、応募、投稿、納品は行っていない。既存の未送信キューには触れていない。mainへpushしない。
 
 **やりのこしたことは？** Windows原票11群の承認済みprivate受領とfile単位の受入照合、各群のnamed owner/current claim・権威locator・アクセス許可の確認、CMD1020全ACK/拒否原票、既存jobの全履歴/receipt/settings audit/宛先側重複記録が未取得。CORE巡回151のbuild-out本文集約の不整合とHQ独立検証も未解消・未実施である。これらは原票等の証跡を受け取るまで保留する。
+
+## 自律ループ追記 — HQ巡回126検証・build-out巡回126以降の所見と最終受入表
+
+### 取得先端と対象範囲
+
+初回取得/照合先端はHQ `e2d5b7e670bf5c4d7d58ab1725272792f8c978ba`、build-out `e63912e1ad0f3bfa1be70e4c6655dbfc9ffaea5b`、CORE `1b811c5a4a4e98a5975ba80a629cba2293026356`だった。途中の再照合でbuild-outは`ffa98c9535cad9c9c4a3b565f4659c8d7d1afd55`、HQは`ce77a27e180f081bf45f6895f0bd6cd4011571b3`へ進んだため、両後着commitもfetch・実読した。依頼指定のHQ `98dfd60b5b3051f736bd67ca800d4e82330584cb`とbuild-out `8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce`も履歴から実読し、作業時の先端ではないことを確認した。
+
+HQ `98dfd60b`巡回126はCORE `f3fc1c077b6cf93d30a2f8748013660d943d64fe`の文書・改訂様式を検証し、群1の許可付きprivate bytesと独立再hash、群3 `.evtx`原本/`.clixml`派生物の区別、群7のoriginalまたは信頼できるattestation、群10 snapshot/mapping/sourceの個別証拠、Windows原票未取得・kit未実行・CMD1020 BLOCKEDを確認している。COREについて直せる記録上の訂正は、HQ指摘どおり「10/10 kit pin一致という結果自体は前のbuild-out 934に既記載で、巡回126で補われたのは改訂後もkit不変という区別と個別blob等の説明」である。10/10結果の未反映と誤記せず、本記録ではその区別を採用する。kit実行や現物証明には拡張しない。
+
+build-out `ffa98c95`巡回152のFINAL-v2・registry後着差分を実読した。同commitはCORE `1b811c5` / blob `e79b7c6a…`を参照登録し、CORE巡回152後着本文の要点も追記しているため、build-outの集約cutoffは少なくともこのCORE返却blobまで進んだ。さらに後着した最新build-out `df9d1ffa6d7919882a05f99df55b447c88634cf0`（巡回153）も実読し、CORE `1b811c5` / blob `e79b7c6a…`を不変cutoffとして再確認、CORE後続差分の記録がないことを確認した。HQ巡回153 `ce77a27`はbuild-out `ffa98c95`とCORE `1b811c5` / blob `e79b7c6a…`のGit参照を照合したが、業務原票・live claim・job receipt/auditを確認したものではない。従ってCORE `1b811c5`の文書参照はHQの限定Git照合に含まれる一方、実機・業務状態は検証されていない。今回作成する新CORE先端はHQ/build-out両方のcutoff後となり、未検証・未集約として区別する。build-outの旧巡回151節にある「94a0aeaまで」は当時のcutoffで、巡回152/153で更新された集約記録と区別する。
+
+### 改訂様式との原典照合
+
+改訂基準`f3fc1c077b6cf93d30a2f8748013660d943d64fe`のCORE返却blob `f9163d00be583a3548112203d630a8db85846cb5`、受入手順05 blob `e339f0421bf0e8584106a72fd1c3970f5a828617`、改訂checklist02 blob `bcad5e9156c747bf4db62cc17360711d7df4a17c`を直接参照し、現在の03/04/07様式と照合した。f3fc改訂が要求するoperator/HQ取得・受領UTC、run/cycle状態とID、execution ID/time、declared/computed SHA-256/size、provenance、1受領file 1行、private source制限および未検証語彙との矛盾は見つからない。群1・7・10の最終確認表は07（現blob `17fdc894719dcafd89f614b9fe8736c00b5e48a4`）に1a–1c、7a–7c、10a–10cの9行があり、CSVを読み取るとheader 25列、各data rowも25列、全9行`not retrieved`。03（blob `4d998aa3668aa15638ac1931f9bda88114643de9`）と04（blob `def77d1cb7497ec347dfd158826934f8cb2f9269`）は別の全file intake/HQ receipt様式であり07のgroup gateを置き換えない。
+
+| 群/確認行 | HQ最終確認で受ける証拠・hash単位 | 合格条件（すべて必要） | 欠落/不一致時 | 現記録 |
+|---|---|---|---|---|
+| 1a version/claim | 現行S01 version/scopeとowner/claimのsource-backed記録。取得・受領UTC、static/N/A根拠、source referenceを記録 | 権威source・有効時点・owner/claimが識別でき、対象deploymentとの関係が明示 | source/owner/version不明なら`not retrieved`。履歴ACKだけで補わない | 未取得 |
+| 1b manifest | deployment manifestの原fileとtrust reference。manifest file自体のSHA-256/sizeと、対象version・全file inventoryを記録 | 独立に信頼できるmanifestがscope/versionに結びつき、欠落・余分・重複・path collisionの説明がつく | manifest不在/信頼不能/対象網羅不明は`not retrieved`または`unable to verify` | 未取得 |
+| 1c deployed bytes | 1b列挙の配備original bytesを承認済みrestricted private routeでfileごとに受領。各fileのoperator宣言値とHQ再計算SHA-256/sizeを別々に記録。公開repoにはbytes/私有pathを置かない | transfer許可、version/file set一致、全fileでHQ計算値=独立manifest宣言値。余分/欠落/重複なし | bytes未受領・未許可・部分集合はgroupをpassしない。manifest-onlyは`received-unverified`、値不一致は`hash-mismatch` | 未取得 |
+| 7a local hash report | CMD1020 rev3 identityに結びつく現地full SHA-256報告。報告fileのtransport hashと対象hashを別扱い | 全桁hash、revision/source reference、計算UTCとmethod/toolが揃う | short hash/identity/時刻なしは`not retrieved`または`unable to verify`。CMD1020はBLOCKED | 未取得 |
+| 7b original bytes（条件付き） | 転送許可がある時だけrev3 original bytesをprivate受領し、そのfile SHA-256/sizeと7aのtarget hashを独立比較 | 対象revisionを確認し、HQ再計算hashが現地宣言target hashと一致 | 未許可/未受領なら理由を残し`received-unverified`。現地report file hashをtarget hashの代替にしない | 未取得 |
+| 7c signed/authoritative attestation（7bの代替） | issuer/custodianの署名済みまたは独立認証可能なattestation。trust chainと同じrev3 identity/full hashの紐付けを記録 | signature/source authorityを独立検証し、対象revisionと全桁hashが結合 | attestation不在/信頼不能なら`received-unverified`。7b/7c双方なしはBLOCKED維持 | 未取得 |
+| 10a FLEET snapshot | 権威FLEET snapshot原file、取得時刻・effective time/version・scope。静的snapshotならrun欄N/A理由を記録 | 対象時点と集計範囲が特定され、sourceが権威化される | source/time/scope欠落は`not retrieved`/`unable to verify` | 未取得 |
+| 10b job/process mapping | aggregateごとに実job/process IDを列挙したmapping原file。effective time、run/cycleまたはstatic/N/A、execution/query ID/timeを記録 | 各aggregateが一意の実IDに結びつき、名称/件数だけでなく時点と関係が裏付く | ID曖昧、時点不明、sourceなしは`not retrieved`。job/processの起動・変更なし | 未取得 |
+| 10c corroboration source | 10bの各関係を裏付ける既存inventory/admin/process recordを別file・別hash/size行で受領しread-only照合 | 独立権威sourceが各IDとeffective time/linkageを補強 | 根拠source欠落/権限不足は未検証。kitのmapping pathだけで完了扱いしない | 未取得 |
+
+この表は様式の判定条件を具体化した記録で、原票受領や合格記録ではない。全群のWindows原票は未取得のまま、CMD1020 `BLOCKED`、STOP/HOLD50を維持する。未取得実名・current claim・正確なprivate locator・transfer authorizationは推測しない。既存キューに触れず、jobを変更/新設/再実行/再送せず、対外送信・応募・投稿・納品なし。判定変更/PASS格上げなし。
+
+**やりのこしたことは？** Windows原票11群と上表1a–1c/7a–7c/10a–10cの権威証拠を承認済みprivate経路で受領しfile単位に照合すること。named owner/current claim、正確なauthority locatorとアクセス許可、CMD1020全ACK/拒否、既存job全履歴/receipt/settings audit/宛先側重複記録は未取得。HQによるCORE巡回151先端・本追記の独立本文検証とbuild-out本文集約の矛盾解消も未了であり、証跡取得まで保留する。
