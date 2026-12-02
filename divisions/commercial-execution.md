@@ -65,7 +65,10 @@ public repository; case-level detail stays in the private source systems.
 
 ## FINAL-v2 commercial reconciliation — 2026-12-02
 
-- FINAL-v2 (`codex/build-out@7097875e4d414eb14060a33e357b233c653971cc`)
+- Current comparison sources were fetched at `feat/initial-handover-index`
+  `514cb2937abfe97c96c8954e0a4540049bb1ca8c` and `codex/build-out`
+  `c9f471bcac4e44da518d3a338807b27f188b3f7b`.
+- FINAL-v2 (`codex/build-out@c9f471bcac4e44da518d3a338807b27f188b3f7b`)
   and the current status index agree that current media status and the latest
   tracking-sheet collation date remain unverified.
 - FINAL-v2 also lists commercial owner/claim as not retrieved. The prior
@@ -73,4 +76,6 @@ public repository; case-level detail stays in the private source systems.
 - FINAL-v2 had the tracking sheet's access/body as unverified. A filtered
   Sheets body search now succeeds, but it yields no uniquely identifiable
   latest collation date. No cell or row content is recorded.
-- A one-item inquiry draft is included in the return and was not sent.
+- A complete request pack for the unresolved source state and latest
+  collation date is included in the return. The date request remains a
+  one-field ask; neither text was sent.
