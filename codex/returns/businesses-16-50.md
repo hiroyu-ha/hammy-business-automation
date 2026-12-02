@@ -1405,3 +1405,36 @@ Google Driveで次を検索した（メタデータ検索、各最大8件）: `B
 
 - B20/35/44/41/45の現行原票と実名付きowner/claimを、特定された正規custodianから取得する。B20本番writer/APIとaudit、B35/44受付I/O/receipt、B41/45終了・脱落等の決定証跡が残る。
 - 自部門 `c827304` と本巡回145追記について、後続HQ独立検証・構築集約は未取得。
+
+## 2026-12-03 JST — 本部巡回146: 特別5件の独立自己点検（HQ/構築巡回145を待たず実施）
+
+### 作業開始時の先端
+
+自部門非main branchを明示refspecでfetchし、ローカル/remote先端はいずれも `03fe3e52de0c928e06bcab65f9c3e5da8f53f2dc`、HEADの親は `c8273041658761bbf7252c75b8f8c29c9f056297` と確認した。依頼で示されたHQ・構築の巡回145は未完了として扱い、今回の記録はそれらの検証/集約結果を先取りしない。
+
+### 今回確認した資料と検索経路
+
+1. Google Driveから `20261130_0216_COMMON_MASTER_INDEX_v79_openrange.md`（Drive ID `11jhMwlE3ctfTHZhEbHZYpwWMyVcsF-Xq`、更新2026-11-29 17:44:45 UTC）をDrive fetchで取得し、本文5,412文字を実読した。B20関連の本番参照はスプレッドシート `1-GZKgzsssMqKcKkQQQM6GpXBkHB34zm5e6VyUdjajIw`、`入力` tabのgrid rowCount 1,065（物理入力可能行3–1,065）、`ダッシュボード`式の参照上限2,065と表示上限2,000行。これはシート構造の記録で、現在の書込owner/claimや現配備writerを特定しない。v79自身も実配備コードが `appendCells` / `values.append` / `updateCells` / 事前grid拡張のどれか未確認としている。
+2. Google Driveで個別検索（各topn=5）: `事業20 v79 本番シート writer claim owner` はHQ master v42とAudit Overlay v81を返した。`事業35 正規受付 intake schema receipt claim` と `事業44 正規受付 intake schema receipt claim` はHQ v42、CORE master v34、Audit Overlay v81等の索引/引継ぎ候補を返した。`事業41 status decision 終了 脱落 current` と `事業45 status decision 終了 脱落 current` はAudit Overlay v81のみ。これらの検索ヒットは現行の事業固有原票やnamed owner/claimとは確認できず、今回それらの本文を現行決定記録として採用していない。
+3. B20の別検索 `B20 待ち日数 ネイティブ検収 v76 匿名 非本番` では「事業20 待ち日数ネイティブ検収 v76（匿名・非本番）」がスプレッドシートとして現れた（ID `1344rEK5WPaVQu380YBOiah32zkMdxazz8L7aQosTFow`、更新2026-12-02 06:02:51 UTC）。匿名の非本番QA資料であり、現行writer・本番書込権限・owner/claimの証拠には使えない。
+4. GitHub code searchを `hiroyu-ha/hammy-business-automation` に限定して `B20 appendCells`、`business-factory`、`事業20 writer`、`B35 intake` を検索し、各0件だった。検索対象repo/default-branchの検索結果に限り、コード保有repoが存在しないとの結論ではない。次のコード取得先はowner/claim台帳で指名されたwriter custodianからrepo URL、branch/ref、path、version/commit/hashを得てから確定する。
+5. 上記は語句検索・既知Driveファイルの取得経路であり、現custodianへの照会はしていない。対外送信なし。限定検索0件を原票不存在とは扱わない。
+
+### 未取得ごとの原票・持ち主・取得経路
+
+| 事業 | 今回分かったこと（証拠の範囲） | 残る原票と必要項目 | 持ち主・取得経路 |
+|---|---|---|---|
+| **B20** | v79本文で本番sheet ID、`入力` tabのgrid、dashboard式参照範囲を確認。物理行容量とQAの境界検収はwriter実装を示さない。v76は匿名・非本番QA。 | 現owner/claim台帳のB20 row/key・状態・claim時刻・named owner、現配備writerのrepo/ref/path/commit/hash、実API（`appendCells`/`values.append`/`updateCells`/grid拡張）、対象tab/range/guard・2,000件制限の実装、最終本番編集audit ID/時刻/実行主体、既追記/保留履歴の処分record。 | まずHQ claim-ledger custodianからB20の現在行locator/keyと登録owner、writer/audit custodianを得る。登録ownerがwriter custodianを指名し、同人から実装ref/commit/pathと配備記録をread-onlyで取得。Sheets管理者/audit custodianから同じ期間の編集履歴と実行主体を取得。既存のB20担当が許諾範囲を示すまで本番に触れない。 |
+| **B35** | Drive語句検索はHQ/CORE/overlay等の索引・手渡し資料に到達。正規受付の現行I/Oとclaimを特定するrecord IDは得られない。R34等の既読候補記録は現行受付の一次証明ではない。 | B35固有stable order IDの現claim row・owner/claim event、受付時刻/受付主体、入力payloadとschema/version、scope/処理条件、出力record・schema/version、許可destination、受領receipt ID/time、訂正/retry/cancel履歴。 | HQ claim-ledger custodianにB35 locator/keyと登録ownerを特定してもらい、登録ownerが正規intake/delivery custodianと実システムを示す。指名custodianから同一order IDを用いた受付→処理→出力→receiptの原票をread-onlyで受ける。 |
+| **B44** | Drive検索でCORE/共通索引等は返ったが、B44固有の現行受付/claim recordは未特定。B35記録の転用不可。 | B44固有stable order IDの現claim row・owner/claim event、受付requestとinput schema/version、許可scope/destination、出力record/schema、receipt ID/time、訂正/retry/cancel履歴。 | HQ claim-ledger custodianにB44のlocator/keyと登録ownerを特定してもらい、ownerが正規intake/delivery custodianを指名。B44 IDで一連の現行証跡を現custodianからread-only取得。 |
+| **B41** | Driveの今回の状態語句検索はAudit Overlay v81のみ。研究/監査索引は現状決定の証拠ではない。 | 現status ledger row/key、最終更新時刻、named owner/claim event、終了/脱落/継続のdecision record ID、権限者・判断日・適用基準・根拠。移管なら送出/受入claimとacceptance。 | HQ status/claim-ledger custodianが現ledger locator・row/key・status custodianを示す。権限あるB41事業決定者から一次decision recordを取得し、継続なら現活動と次action、移管なら双方の受入recordも同一事業IDで照合。 |
+| **B45** | Driveの今回の状態語句検索もAudit Overlay v81のみ。現statusの権限ある証跡は得られない。 | B45現status row/key/update、named owner/claim event、権限者・日付・基準つきdecision IDと根拠。終了/脱落/継続/移管を識別し、移管なら双方claim/acceptance。 | HQ status/claim-ledger custodianからB45 locatorとstatus custodianを得る。権限ある決定者からB45固有decision recordと、必要なら受渡両側のacceptanceをread-only取得する。 |
+
+5件ともnamed owner/claimの実名・現claim値と事業固有の現行一次原票は今回も未取得。推測で補完しない。状態・判定・PASSに変更なし。STOP/HOLD50維持、対外送信なし、本番書込みなし。
+
+### やりのこしたことは？
+
+- B20の現claim row/named owner、配備writer一式、編集auditと保留履歴処分recordを、HQ ledger custodian・登録ownerが指名する保有者から取得する。匿名非本番v76は証拠に代用しない。
+- B35/B44の現owner/claimと、それぞれ別個のstable order IDに結び付く正規受付・出力・receipt・訂正履歴を取得する。
+- B41/B45の現status ledger、named owner/claim、権限者のdecision ID・日付・基準・根拠を取得し、終了/脱落等を判定する。
+- 依頼で示されたHQ・構築巡回145の完了検証/集約は未確認。本巡回146の追記も未検証・未集約。
