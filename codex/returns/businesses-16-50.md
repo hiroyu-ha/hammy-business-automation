@@ -1247,3 +1247,41 @@ STOP/HOLD50維持。対外送信なし。定期jobの変更・新規作成・再
 - B35/B44のnamed owner/claim、正規受付からdelivery receiptまでの現行原票の取得。
 - B41/B45の現status ledger、決定権者・基準・一次判定証跡の取得。終了/脱落等は証跡が揃うまで未確定。
 - 今回追記した0663457以降はHQ未検証かつbuild-out巡回139に未集約。後続の独立検証/集約が必要。
+
+## 2026-12-03 JST — 本部巡回142: 独立自己点検の継続
+
+### HQ検証・構築集約の範囲
+
+開始時に `git fetch origin` を実行し、明示refspecでもHQ・構築・自部門のブランチを取得し直した。確認した先端はHQ `2f27fed5bc56f29fbed45d08a044dd4eb0af918d`、構築 `beb6eb2b0c36a645153f8d4a6a3d95a71a7f6ce0`、自部門 `b79ea30f9c8b496a0fe2a94c442d6d39fc0eddfe`。最初のfetchでは自部門remote-tracking refが0663457を示したが、明示refspec fetch後にb79ea30へ更新され、HEADと一致した。
+
+- HQ `codex/returns/hq.md` の巡回137対象は引き続き16–50 `fdfcb9e…`。HQ先端2f27fedは巡回141返却b79ea30を検証していない。HQが巡回141実行中という連絡と、現時点で取得できる完了検証2f27fedを区別する。
+- 構築 `codex/returns/build-out/FINAL-v2.md` の巡回139対象は16–50 `cce7db3…`。build-out先端beb6eb2も巡回141返却b79ea30を集約していない。
+- よって **HQ確認範囲=fdfcb9eまで / build-out集約範囲=cce7db3まで / 自部門巡回141のb79ea30と本巡回142追記=両方の対象外**。待たずに行った本自己点検は部門内の出典確認であり、HQ独立検証や構築集約へ読み替えない。
+
+### 特別5件の原典・owner/claim・取得経路の再点検
+
+Google Driveから共通MASTER_INDEX v79（`20261130_0216_COMMON_MASTER_INDEX_v79_openrange.md`、本文5,412文字、更新2026-11-29 17:44:45 UTC）とHQ master v42（`20261128_1645_HQ_MASTER_DELTA_v42_E承認入力結合と取引受入`、更新2026-12-02 15:43:46 UTC）を再取得。v79はB20の実配備writer/API確認が必要とし、未確認のまま本番追記しない旨を記載。B20の現named owner/claim、writer保有者、最新編集auditを特定する値はこの読取では得られなかった。HQ v42にある限定QA・履歴評価は、本番writerや現claimを示す原票ではない。
+
+併せて次の候補資料をDriveから実読した（更新時刻はいずれも資料日付の範囲内）。
+
+- B35/44: `20261125_1913_35_44_R34_週次レポート受付月次検収_v1.md` と `20261128_1100_16_50_35_44_接続資料_REFERENCE_v1.md`。R34は候補実装・隔離検収の記録で、当該事業の現行正規受付・出力・receiptや現claimではない。REFERENCEは明示的に参考資料で、正規受付/返却先、許可された現処理/保存環境、現担当/claimは未取得とする。
+- B41/45: `20261126_2057_41_45_ナレッジ更新とFAQ商品反証_v1.md` と `00_MASTER_INDEX_v17_CHATGPT_AUDIT.md`。前者は市場/製品仮説・公開情報の調査、後者はその研究索引。どちらも現行status ledgerや閉鎖/脱落の権限ある決定recordではない。
+
+Driveの限定検索では `20261130_0216_COMMON_MASTER_INDEX_v79`、`B20 owner claim writer`、`B35 正規受付 claim`、`B44 正規受付 receipt`、`B41 B45 終了 脱落 判定`、`20261125_1913_35_44_R34`、`20261128_1100_16_50_35_44 接続資料_REFERENCE`、`20261126_2057_41_45 ナレッジ更新 FAQ商品反証`、`B41 B45 現状 decision status ledger` を検索。候補資料以外に、現named owner/claimまたは現状態の決定原票は見つからなかった。検索は語句限定であり、Drive全体に原票がないという判断ではない。
+
+| 事業 | 現在読める根拠 | 未取得原票・行為の持ち主・取得経路 |
+|---|---|---|
+| **B20** | v79の手順/QA記録は実配備writerの方式確定を要求し、本番変更なし。HQ v42のQA/履歴評価は現claimを確定しない。 | 現claim台帳の対象row/key・更新時刻、named owner、writer repo/path/version/hashと実API、対象tab/grid/guard、本番編集audit、保留履歴の処分record。HQ claim-ledger管理者が現locator/keyとnamed owner・writer custodian・audit custodianを指示し、各保有者が該当record ID/版を読み取りで提示する。 |
+| **B35** | R34は候補検収、REFERENCEは参考資料で、現行正規I/Oの証明ではない。 | B35固有IDの正規受付/出力、schema/version、scope/権利、destination、delivery receipt、訂正/retry、claim row。HQ claim-ledger管理者から現system locatorと登録owner/intake/delivery custodianを特定し、指名先から同一注文IDの証跡鎖をread-only取得する。 |
+| **B44** | 同上。B35原票で代替不可。 | B44固有IDの受付/出力・scope・destination・receipt・訂正/retryおよびclaim row。HQ claim-ledger管理者にB44の現locatorと担当役割を特定してもらい、現custodianから同一IDで一連の原票を取得する。 |
+| **B41** | 研究/監査索引は現status決定ではない。 | 現status ledger row/key/update/owner/claim、決定日・権限者・適用基準つきの終了/脱落/継続decision record。HQ status/claim-ledger管理者がlocatorとcustodianを特定し、事業決定権者からB41固有decision IDと根拠を取得する。移管なら送出・受入claim/acceptanceも要る。 |
+| **B45** | B41と同じ。研究仮説から終了/脱落を推定しない。 | 現status ledger row/key/update/owner/claim、決定日・権限者・基準・decision record。HQ status/claim-ledger管理者から現locator/custodianを得て、決定権者からB45固有recordを取得する。移管なら送受両側のacceptance証跡も要る。 |
+
+全5件で実名/IDを伴うnamed owner/claim、また必要な現行原票は未取得。次の取得は既存台帳管理者が現locatorと責任者を示し、登録owner・現custodian・権限ある決定者が既存の正規記録をread-onlyで提出する経路に限る。今回の依頼・照会は未送信。STOP/HOLD50維持、対外送信・本番書込みなし。
+
+### やりのこしたことは？
+
+- B20のnamed owner/claim、配備writer/API、本番編集auditと保留履歴処分recordの取得。
+- B35/B44のnamed owner/claim、正規受付から出力・receiptまでの現行I/O原票の取得。
+- B41/B45の現status ledgerと権限者・適用基準・一次決定証跡を取得し、状態を確定すること。
+- 巡回142を含むb79ea30以降の部門返却はHQ未検証・build-out未集約。後続の独立検証/集約が必要。
