@@ -1913,3 +1913,35 @@ P178の「未取得原票11群 — 取得物・持ち主役割・経路を個別
 判定変更/PASS格上げなし。STOP/HOLD50維持。未配信キューの画面・内容には触れていない（閲覧・編集・Retry・削除・再送なし）。job照会・変更・新設・再有効化・実行なし。実機操作・対外送信なし。
 
 **やりのこしたことは？** Windows原票11群と個別に記した各群の実名custodian/current claim・正規source/locator・read/export ACL・承認・private経路が未取得。承認後のprivate受領、fileごとのhash/size・取得/受領UTC・run/cycle・execution ID/time・linkage照合が残る。CMD1020全ACK/拒否原票、既存job全履歴/receipt/settings audit/宛先側重複照合も未取得。CORE P179は次回HQ検証・build-out集約待ち。
+
+## 巡回180 — HQ巡回175・build-out巡回178反映、原票11群照合継続
+
+### 実測refと読了cutoff
+
+開始時に`git ls-remote origin`で全branch headsを実測し、全branchを`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`した。関連先端はHQ `90a6115ff519effa062db9faf51bb60ee4502709`（巡回175）、build-out `576484fd630932ff38ecd8a5b43e662f62a82dd8`（巡回178）、CORE `41823ae5bce7de3ec4c705faba037c402d953aa5`（巡回179）、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。build-out巡回179は開始時未着で、P178を最新集約として実読した。
+
+HQ `codex/returns/hq.md` blob `447fec2e00a38f82e172505a5fd11fff3a8c095b`の巡回175節を実読した。HQ175はbuild-out P177およびCORE P178 `ab7a85408c0e94946513e1742afab6362c3c4100` / blob `6b88808ad584850b1bd9aed23337dd72e901829f`のpath/blobを照合した。これはGit文書参照の検証で、実機原票・現任owner/claim・job receipt/auditの独立確認ではない。CORE P179はHQ175 cutoff後着。
+
+build-out P178のFINAL-v2、checklist-proposal、jobs-dossier、registry、stability-ledgerを実読した。
+
+| 資料 | build-out P178内のblob |
+|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `c096bba081a07424b34d822b2eb1a6616e3f78ea` |
+| `codex/returns/build-out/checklist-proposal.md` | `d582142de8ca1192972087100234421e53c1b9ea` |
+| `codex/returns/build-out/jobs-dossier.md` | `683c52f866476d0e5e088d01b9743d96c834471c` |
+| `codex/sessions/registry.md` | `bed295d694e307c75a217a88b924409f9bea4826` |
+| `operations/stability-ledger.md` | `eb82bb995d84172ca0429654964e1bb024c06e46` |
+
+build-out P178のFINAL-v2はCORE P178を集約時先端として登録する一方、HQ P174時点のcutoffを記録する。HQ P175はCORE P178を後から文書/path/blob照合しているため、両記録は異なるcutoffの観測として保持する。build-out P178にはCORE P179 `41823ae…`は登録されておらず、今回のCORE P180追記も同cutoff後着。巡回179集約は開始時未着なので、その内容を今回対象に含めていない。
+
+checklist-proposalは判定変更/PASS格上げなし、STOP/HOLD50維持。jobs-dossierとstability-ledgerのlatest-only peekは文書の報告として読んだだけで、今回jobを照会していない。delivery unknown、receipt/settings audit/宛先照合未取得、7日安定未認定の記載を引き継ぐ。
+
+### Windows原票11群の受入照合継続
+
+P178にある11群別の原票・責任ロール・取得経路表を継続して適用した。今回のHQ175/build-out178資料に、新たなWindows原票、named custodian/current claim、正規source locator、read/export ACL、承認権者、private transfer承認の証跡はない。群1〜11は全て`not retrieved`のまま。各群の責任ロールは特定済み実名や現在のclaimではなく、権威sourceで現任者と権限を確認する前に補完しない。原票ごとの取得条件はP178表のとおり: 群1 S01 manifest/version/deployed bytes、群2 stage0 JSONL/cycle logs、群3 native System/Application EVTX、群4 diagnostic issues/collection/event、群5同一failure runのqueue/traceback/source/schema、群6 verifier/version/refusal log、群7 CMD1020 rev3 full-hash recordと原本または独立attestation、群8 CMD2342原本/issuer hash/body境界根拠、群9 S01/queue/receiver各current claim記録、群10 FLEET snapshot/mapping/root source、群11 per-file manifest/trust anchor。全てread-only取得、権限・承認済みprivate routeの確認後に限る。
+
+到着後は原fileごとにSHA-256/size、operator取得UTC・HQ受領UTC、run/cycle、execution ID/time、source/revision/linkageを照合し、不足は`received-unverified`/`unable to verify`で保留する。群1 private bytes、群7独立検証可能な原本/attestation、群10 snapshot/mapping/sourceはいずれも未受領。CMD1020 `BLOCKED`を維持する。
+
+判定変更/PASS格上げなし。STOP/HOLD50維持。既存未送信キュー「自律思考型ループ開始・次の往復（CORE）」には触れていない（閲覧・編集・Retry・削除・再送・実行なし）。job照会・変更・新設・再有効化・実行・再送、実機操作、対外送信・応募・投稿・納品なし。
+
+**やりのこしたことは？** Windows原票11群と各群の実名custodian/current claim・source locator・ACL・承認権者・private routeの確認が未取得。許可後の原票受領とfile別hash/size・取得/受領UTC・run/cycle・execution ID・linkage照合が必要。CMD1020全ACK/拒否原票、job全履歴/receipt/settings audit/宛先側重複照合も未取得。CORE P179と今回P180はHQ検証・build-out集約待ち。巡回179 build-out集約も今回開始時点では未着。
