@@ -3,11 +3,11 @@
 ## 情報源
 - GitHub source: hiroyu-ha/hammy-business-automation, source branch feat/initial-handover-index @ d056517533b0d6d04561c6f731d6b8bea7be0214.
 - Historical Drive references: 20261130_0216_COMMON_MASTER_INDEX_v79_openrange.md, Drive v2/title v79, modified 2026-11-29 17:44 UTC; 20261128_1645_HQ_MASTER_DELTA_v42_E承認入力結合と取引受入, Drive v584, modified 2026-12-01 12:43 UTC.
-- Current state: read-only exact-ID automation peeks at 2026-12-02 01:31 JST; the 00:25 and 00:51 JST snapshots remain historical observations.
+- Historical current-state snapshot: read-only exact-ID automation peeks at 2026-12-02 01:31 JST. Latest recheck is appended below at 09:20 JST; the 00:25, 00:51 and 01:31 observations remain time-bounded history.
 
 Confirmed: each of the seven exact IDs returned one automation record. Six report enabled=true; the November intensive reports enabled=false and no next run. Latest run status/result metadata is recorded below. delivery_status is unknown for every job. No job was created, re-enabled, renamed, or modified.
 
-## Current per-ID observation
+## Historical per-ID observation — 2026-12-02 01:31 JST
 
 | Job / exact ID | State, cadence, next run (JST) | Latest returned run | Result and delivery |
 |---|---|---|---|
@@ -56,3 +56,23 @@ Seven exact-ID peeks at 01:31:42 JST (16:31:42 UTC); no settings changed. Six re
 | `6b05900f418481918dd2d08bec65ef5a` | enabled / 01:45 | `5a3a046f-1004-8327-ae6d-cc20b4ea9106`, completed 12/02 00:44:31 | Yes: one run |
 
 All latest result payloads remain private/not reproduced here; the tool's delivery state is unknown. No recipient receipts or independent duplicate reconciliation were available. This is a point-in-time read, not a stability finding.
+
+## 2026-12-02 09:20 JST latest per-ID recheck
+
+Source: read-only `automations_peek(jawbone_id)` for the same seven exact IDs. UTC observation time 2026-12-02 00:20:18Z; displayed times below are Asia/Tokyo. The peek surface returns only one latest run/result per ID, not the complete run history. Six IDs reported enabled and the November intensive ID disabled. The latest `run_details.last_run.id` equaled `latest_result.run_id` for each ID; all displayed last runs were completed; `delivery_status` was `unknown` for all seven. No job configuration was changed.
+
+| Exact ID | State / next scheduled JST | Latest run and result at 09:20 JST | What remains unknown |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | enabled / 15:00 | `29158b62-7ffc-8323-a129-593508e1447f`; scheduled 09:00, started 09:01:51, completed 09:06:53; payload present | receipt, complete run history, downstream applied-operation ID |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | enabled / 10:09:49 | `bb1fd116-ceb0-832b-adcb-6400f208f79b`; scheduled 09:09:49, started 09:13:50, completed 09:17:08; payload present | receipt, complete run history, downstream applied-operation ID |
+| `6b0637c0d84c81918b39426079e2bdbe` | disabled / none | `5159a553-8018-8332-a65a-06faa58a1a75`; last displayed run scheduled 11/30 23:00, completed 23:07:57 | disable/deactivation audit and historic receipt; no 12/02 run shown |
+| `6b0613a89ce081918c5eafe9357893c6` | enabled / 09:30 | `04413e17-5aa0-8320-9259-033a217a829f`; last displayed run scheduled 12/01 21:30, completed 21:34:04 | receipt, complete run history, downstream applied-operation ID |
+| `Automation_ef584e3760788191bc70294b263500b4` | enabled / 12/03 08:00 | `22178f02-ec7c-832b-badd-2929b36229ec`; scheduled 12/02 08:00, started 08:03:43, completed 08:07:45; payload present | receipt, complete run history, downstream applied-operation ID |
+| `6b05ba93e590819189c44d2e0b766710` | enabled / 15:00 | `696eada2-b880-8331-a425-ffd96381c36b`; scheduled 09:00, started 09:00:14, completed 09:02:11; payload present | receipt, complete run history, downstream applied-operation ID |
+| `6b05900f418481918dd2d08bec65ef5a` | enabled / 09:45 | `7e91b7c9-72a0-8331-8517-00e7647cc936`; scheduled 08:45, started 08:45:38, completed 08:47:22; payload present | receipt, complete run history, downstream applied-operation ID |
+
+The latest returned run for five IDs had a scheduled time on 2026-12-02 JST: 16–50, 51–100, skill product, one-off commercial, and HQ/15. CORE's next scheduled time was 09:30, after this observation, and no 12/02 run was shown for it. The November intensive remained disabled. This is not a complete count of today's fires because the read API exposes only the latest run/result per ID.
+
+### Duplicate-check capability assessment
+
+The visible seven latest run IDs are distinct and each run ID matches that ID's latest result. This only confirms that these seven displayed scheduler records differ. The peek interface does not expose complete historical payload identifiers or a mapping from each run ID to the stable operation/idempotency key accepted by the downstream system. Therefore downstream duplicate actions cannot be independently ruled in or out from available run records. Closing this requires the authoritative destination-system audit/activity history that joins automation run ID, applied stable operation ID/idempotency key, application time, and duplicate/rejection outcome. No customer/case values were copied into this repository.

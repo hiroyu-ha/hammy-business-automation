@@ -3,7 +3,7 @@
 - リポジトリ: `hiroyu-ha/hammy-business-automation`
 - 作業ブランチ: `codex/build-out`
 - 集約時の基点コミット: `e14463749d9b95dd5f0bf8cd14f2a14d0d4818c2`
-- 初回照合時の引継ぎブランチ: `feat/initial-handover-index` @ `0908bedde036df05e8995e4bc038b1403de14b51`。最新先端: `e9d285465edd0edfcb094a947046b0ca3486d224`。
+- 初回照合時の引継ぎブランチ: `feat/initial-handover-index` @ `0908bedde036df05e8995e4bc038b1403de14b51`。部門ACK/kickoff照合先端: `e9d285465edd0edfcb094a947046b0ca3486d224`。本部のチェックリスト反映先端: `fe5ba14f1178441a83f56d46c457271a40fcfeaa`。
 - タスク作成記録: `feat/initial-handover-index` の `codex/sessions/created-20261202.md`、コミット `8624e1d394d2a0ae8eceb2dacd6cad2a30a2b00e`（blob `55af24aad4560e2b1f9c2201f3a9b23aa216d09c`）。
 - 返却集約初回記録: 2026-12-02 00:51 JST。Claude本部画面観測を追記: 2026-12-02 01:05–01:07 JST。
 - 今回ACK追記の開始コミット: `codex/build-out` @ `4ea6c885b8240cad4b26676003ef691a7b530a67`。
@@ -41,10 +41,11 @@ ACKは各返却文が宣言する読了範囲の記録です。現claim、実行
 
 1. **現行の個別owner/claimと正規I/O原票** — 理由: kickoff ACKと読了範囲の返却は現在の業務原票を照合した証拠ではありません。1–15のqueue原因/B04/B06、16–50のB20/35/44/41/45、51–100のB73現状などが返却本文でも未取得です。閉じる情報源: 各事業の現行authoritative owner/claim台帳、正規入力・出力原票、更新日時の付いた現場記録。
 2. **Windows実機の原票11件** — 理由: ローカル実機原本、自然周期ログ、OSイベント、queue/traceback/deployed source、検証器発行ログ、CMD1020/CMD2342原票は取得していません。閉じる情報源: 権限のあるWindows運用者が `operations/windows-operator-pack.md` の11記録群を読み取り専用キットで回収し、取得日時・run/周期・SHA256を付けたマニフェストを返すこと。未承認原票や個人/顧客情報は公開repoに入れません。
-3. **既存7ジョブの配信receiptと設定監査履歴** — 理由: 2026-12-02 01:31 JSTのexact-ID peeksでdelivery statusは全件unknown。run statusやpayloadの存在は受領を示しません。閉じる情報源: 各IDの管理画面にある配信/通知詳細（送信先、状態、時刻、receipt/message ID）と設定監査履歴。既存jobのみ参照し、変更しません。
+3. **既存7ジョブの配信receiptと設定監査履歴** — 理由: 2026-12-02 09:20 JSTのexact-ID peeksでもdelivery statusは全件unknown。run statusやpayloadの存在は受領を示しません。閉じる情報源: 各IDの管理画面にある配信/通知詳細（送信先、状態、時刻、receipt/message ID）と設定監査履歴。既存jobのみ参照し、変更しません。
 4. **商業追跡表の最新照合日** — 理由: `事業進捗ダッシュボード` のDrive更新時刻は照合日を証明せず、sheet cellsと照合ログは未取得です。閉じる情報源: 商業ownerが確認した最新照合ログ（ファイル名・版・更新日時）または最新照合日だけを示すstatus-only記録。案件値は公開repoへ転記しません。
-5. **7日連続の安定記録** — 理由: 2026-12-02 Day 0の観測だけで、日々のreceipt・重複照合・回復イベント・後継HQ受入が揃っていません。閉じる情報源: 今後の日ごとの実測、各IDのrun/receipt、独立した重複照合、OS/FLEET回復記録、後継HQの受入記録。未来日を先に埋めません。
+5. **7日連続の安定記録** — 理由: 2026-12-02 Day 0の観測だけで、日々のreceipt・重複照合・回復イベント・後継HQ受入が揃っていません。09:20 JSTに7 IDを再peekしましたが、連続日数は増やしていません。閉じる情報源: 今後の日ごとの実測、各IDのrun/receipt、独立した重複照合、OS/FLEET回復記録、後継HQの受入記録。未来日を先に埋めません。
 6. **レーン切替・旧チャット保管・後継HQ受入** — 理由: 実施証跡は未取得です。閉じる情報源: 実際の切替証跡、認可された旧チャット保管記録、後継HQ受入記録。
+7. **既存run結果の独立した重複照合** — 理由: 2026-12-02 09:20 JSTに利用できたID指定peekは各ジョブの最新run/resultのみで、履歴全件や実際の書込み先に記録された処理IDとの対応は返しません。run IDと発火時刻は別の起動記録を識別しますが、同一業務処理の二重実行を否定する根拠になりません。payload本文に明示的な重複記載があるかを見るだけでも独立照合にはなりません。閉じる情報源: **各処理の権威ある書込み先の監査/活動履歴画面**で、automation run ID、適用された安定業務ID/idempotency key、適用時刻、重複/拒否結果を結合表示した記録。顧客・案件値は公開repoへ転記せず、必要なら件数と照合日時だけを記録します。
 
 ## 維持する境界
 
@@ -53,3 +54,9 @@ ACKは各返却文が宣言する読了範囲の記録です。現claim、実行
 ## 2026-12-02 02:28 JST — 未取得リストの再確認
 
 既存7ジョブIDを読み取り専用peekで再確認しました（詳細は [stability-ledger.md](../../../operations/stability-ledger.md)）。ID指定の状態・最新run取得によって閉じた未取得項目はありません。特に、配信receiptは全7件 `unknown`、重複有無は独立照合未実施、現行claim・Windows実機原票・商業追跡表の最新照合日・7日連続記録は未取得のままです。閉じる情報源は上記各項目に記載の管理画面のreceipt/監査履歴、現場owner/claim台帳・原票、Windows運用者の読取専用回収一式、商業ownerのstatus-only照合記録、および今後の日ごとの実測と後継HQ受入記録です。
+
+## 2026-12-02 JST 本部チェックリスト反映の取込・重複照合可否
+
+GitHub `feat/initial-handover-index@fe5ba14f1178441a83f56d46c457271a40fcfeaa` のコミット差分と `acceptance/checklist-20.md` を実読しました。出典案は `codex/build-out@cbd08dcc6b0b21eda75b6abce8fa0969ff930f2e` の `codex/returns/build-out/checklist-draft-20261202.md` です。本部の反映は項目02・19をPASSからIn progress、09・10・12・16・17・18をNot retrievedからIn progressへ変更し、他は不変、PASS格上げは0件でした。現行本体の参照先はfe5ba14です。`checklist-proposal.md`、項目別案の反映注記、登録簿にもこの状態を追記しています。
+
+重複について、2026-12-02 09:20 JSTに7つの既存IDを再peekし、最新run ID・scheduled time・完了状態・payloadの有無を確認しました。peek面は各IDの最新run/resultしか返さず、過去全runのpayload識別子や下流の適用ID/idempotency keyを提供しません。したがって実務処理の重複を独立確認できません。新たに未取得項目7として、各書込み先の権威ある監査/活動履歴画面でrun IDと安定業務IDを結合した記録を情報源として指定しました。今回確認できた範囲で、ジョブ設定変更、新規作成、再有効化、外部送信はありません。

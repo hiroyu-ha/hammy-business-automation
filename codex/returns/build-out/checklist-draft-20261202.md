@@ -38,3 +38,7 @@
 - 事業51–100のACKはkickoff読了の宣言であり、数秒でのタスク応答についてリポジトリ資料全件の再読を証明するものではありません。
 - 変更しない項目は、直近の部門返却が当該基準を改善/反証する証拠を持たないため、元の判定を維持しています。
 - 全ファイルの出典: GitHubの上記コミットSHAを参照。Drive原票のファイル名・版・更新日時は `manifest/drive-sources.md` に記録済みの範囲のみを指し、本案で新しいDrive内容を取得したとは扱いません。
+
+## HQ反映の確認 — 2026-12-02 JST
+
+GitHub `feat/initial-handover-index@fe5ba14f1178441a83f56d46c457271a40fcfeaa` の `acceptance/checklist-20.md` を実読し、本案の判定変更が反映されたことを確認しました。項目02・19はPASSからIn progress、09・10・12・16・17・18はNot retrievedからIn progress、他は変更なし、PASS格上げは0件です。上表は作成時点の現行判定と提案を残す履歴で、現在の本体判定はこのHQ反映記録が優先します。

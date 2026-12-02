@@ -80,3 +80,22 @@ The seven-day window still needs six more consecutive daily records, actual deli
 結果回収: 02:28時点で7 IDすべての最新run/resultメタデータを再取得。今日の発火として記録上確認できるのは51–100の3件とHQ/15の2件。結果本文の外部受領/配信は確認できない。重複確認: 受領先・送信履歴・案件記録との独立照合なし。payloadの機械的確認で重複語の明示は見つかっていないが、重複なしとは判定できず「未確認」。回復イベント: OS/FLEET原票を取得しておらず未確認。既存7 IDは6 enabled/1 disabledのまま。定期設定の新規作成・再有効化・変更なし。
 
 この追記はDay 0の同日実測です。7日連続の記録は成立しておらず、「安定」と認定しません。
+
+## Day 0 同日追記 — 2026-12-02 09:20 JST（7 ID再確認・重複照合可否）
+取得時刻: 2026-12-02 09:20:18 JST / 2026-12-02 00:20:18 UTC。automation peekで既存7 IDを個別に読み取り専用再確認。状態・次回・返却された最新run ID/時刻・結果状態・delivery_statusを確認し、設定変更なし。
+
+| ID | 状態・次回予定 (JST) | 返却された最新run / 今日の結果 | 配送 |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | enabled; 次 15:00 | `29158b62-7ffc-8323-a129-593508e1447f`; 12/02 09:00予定、09:01:51開始、09:06:53 completed。結果payloadあり。 | unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | enabled; 次 10:09:49 | `bb1fd116-ceb0-832b-adcb-6400f208f79b`; 12/02 09:09:49予定、09:13:50開始、09:17:08 completed。結果payloadあり。 | unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | disabled; 次回なし | `5159a553-8018-8332-a65a-06faa58a1a75`; 11/30 23:00予定、23:07:57 completed。12/02のrunはpeekに表示なし。 | unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | enabled; 次 09:30 | `04413e17-5aa0-8320-9259-033a217a829f`; 12/01 21:30予定、21:29:13開始、21:34:04 completed。12/02のrunはpeekに表示なし。 | unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | enabled; 次 12/03 08:00 | `22178f02-ec7c-832b-badd-2929b36229ec`; 12/02 08:00予定、08:03:43開始、08:07:45 completed。結果payloadあり。 | unknown |
+| `6b05ba93e590819189c44d2e0b766710` | enabled; 次 15:00 | `696eada2-b880-8331-a425-ffd96381c36b`; 12/02 09:00予定、09:00:14開始、09:02:11 completed。結果payloadあり。 | unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | enabled; 次 09:45 | `7e91b7c9-72a0-8331-8517-00e7647cc936`; 12/02 08:45予定、08:45:38開始、08:47:22 completed。結果payloadあり。 | unknown |
+
+今日の最新runとして発火・結果を確認できたのは上表の5件（16–50、51–100、スキル商品、商業単発、HQ/15）で、いずれもpeek上 `completed`、結果payloadあり、配送はunknown。COREは次回09:30で観測時刻より後、11月集中は無効で今日のrunはpeekに表示されていない。APIは各IDの最新run/resultのみ返し、02:28以降の全履歴を一覧しないため、これを当日の網羅的発火数とは扱わない。現在見えている7件の最新run IDは相互に異なり、`last_run.id` と `latest_result.run_id` は各IDで一致した。
+
+重複の独立照合: ここで見えるrun IDとscheduled timeの組では同一runレコードの重複表示は検出しなかった。ただし、同一業務処理の二重実行有無は確認できない。過去全runのpayload識別子と、各runが下流へ適用した安定業務ID/idempotency keyの対応をこのpeek面から取得できないため。閉じる情報源は各処理の権威ある書込み先の監査/活動履歴画面で、automation run ID、安定業務ID/idempotency key、適用時刻、重複/拒否結果を結合表示する記録。今回の照合はその監査履歴を取得したものではない。
+
+本日はDay 0の同日記録のみ。7日連続の記録は成立しておらず、「安定」と認定しない。OS/FLEET回復イベント、receipt、重複有無の独立検証は未取得。既存7 IDは6 enabled/1 disabledのまま。新規作成・再有効化・変更なし。

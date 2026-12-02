@@ -96,3 +96,11 @@ Git実測で、上記feat commitには6つすべての `codex/sessions/kickoff-*
 | CORE | ACK scope更新とFollow-up read evidenceでe9d285のCORE kickoff全文を読了。以前の利用可能な指定資料8点・created記録を読了した範囲も記録。 | BOOTSTRAP_V2本文、Windows11原票、CMD1020の後続証跡、job receipt。 |
 
 これは各部門returnに書かれた読み取り宣言の照合であり、Codexがタスク会話画面やprivate原票を再読したという意味ではない。STOP/HOLD50とjob変更禁止を維持。ACKは読了範囲を超えて、実行・本番・receipt・owner claimの証明にはしない。
+
+## 2026-12-02 JST HQ checklist反映の取り込み
+
+情報源: GitHub `codex/build-out@cbd08dcc6b0b21eda75b6abce8fa0969ff930f2e` の `codex/returns/build-out/checklist-draft-20261202.md` と、GitHub `feat/initial-handover-index@fe5ba14f1178441a83f56d46c457271a40fcfeaa` の `acceptance/checklist-20.md`。fe5ba14のコミット差分を実読し、項目判定を確認した。
+
+確認できたこと: 本部が項目別案を読み、案どおりに本体へ反映した。項目02と19は `PASS` から `In progress`、項目09・10・12・16・17・18は `Not retrieved` から `In progress`。その他の項目は変更なし。`PASS` への格上げは0件。現在の本体判定を照合する場合は `feat@fe5ba14f1178441a83f56d46c457271a40fcfeaa` を用いる。
+
+補足: 上記は本部によるチェックリスト反映のコミットを確認した記録であり、部門タスクの新しい実行・成果・受領や、他の未取得事項が閉じた証拠ではない。事業・業務の個別claimは引き続き未取得。
