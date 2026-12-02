@@ -1734,3 +1734,57 @@ FINAL-v2とregistryは、B16 `9132212…` / blob `73ffd92…`、B51 `33bc58b…`
 最終`ls-remote`後の再fetchでB16が`b650aaecdf109d31dc3995f3c7dc08e679b33183`（subject: `Record patrol 169 HQ and build review`、`codex/returns/businesses-16-50.md` blob `b1702577fc24a801f07c28eac8f62f232e02aed3`）、COREが`18c37b1ccb5fc60645bdcffd3f82cc58648809f3`（subject: `Record CORE patrol 169 intake reconciliation`、`codex/returns/core.md` blob `22761633e27617bfb13fe9669b62eacf537fc4ec`）へ進んだことを確認した。SHA・subject・tree path/blobのみ取得し、本文は未読。巡回168の開始cutoff後着として本文未検証・未集約に区分する。
 
 **やりのこしたことは？** build-out巡回168専用集約は未着。B1巡回168返却は今回文書/Git参照を照合したが、79cへの未集約であり業務原票も未取得。B16・B51・商業・COREの後着巡回169本文は未読。c64当時のregistry欠落は歴史的記録差として残り、商業commit subject/本文見出しの巡回番号不一致も未解消。各部門の未取得業務原票・owner/claim・receipt/audit、商業tracker/担当/照合日、CORE Windows原票11群・CMD1020全記録、7日安定の原票も未取得。
+
+## 巡回169 — 部門返却と最新build-out集約の独立文書/Git照合
+
+### 開始時の実先端・cutoff
+
+開始時に`git ls-remote origin`でrefを実測し、全branchをfetchしてremote-tracking refと照合した。HQは`8d9b4b2c9b5f3f010762f7c9705b5ee2636ba248`。最新build-outは`750e7e3c239a374692da0e613a402d7284282a3c`（親`79cdb375…`、subject `Aggregate patrol 168 returns and HQ verification`）。このため、開始時点で専用のbuild-out巡回169集約は未着。現branch先端はB1 `9eab6281590e6cee61d801fadf54fec545ec4a5d`、B16 `b0870b3582f9e7dd6f48df1c52d9642424310721`、B51 `0d8ffd0e170c3fe0cc3b533da21406adadead1af`、商業`edfc150319023dbe3d4f2292c1f9c17ea2852569`、CORE `6f2d95a462ffa4687e14078c955f798e15794de4`。B16 `b0870b3`は対象巡回169 `b650aae…`、商業`edfc150`は`f88c8b9…`、CORE `6f2d95a`は`18c37b1…`を親に持つ。指定した巡回169返却commitを個別に実読し、先端後続分とは区別する。
+
+### 巡回169返却の原典/path/blob照合
+
+| 部門 | 巡回169 commit・実tree path/blob | 実読内容と未取得状態 |
+|---|---|---|
+| 事業1–15 | `9eab6281590e6cee61d801fadf54fec545ec4a5d`; `codex/returns/businesses-1-15.md` blob `3bd7ea5ea3c3a38b38a424aec451bfdedc9366ac` | 43行の巡回169節を実読。HQ168 `8d9b4b2`・build-out168 `750e7e3`のcutoffを区別し、B04/B06 owner/claim・注文からrecipient受領までの原票、job全履歴/receipt/audit、CMD1020全ACK/全保存先検索証跡を未取得とする。文書内のpeekは部門報告として扱い、今回HQが管理面を独立照会したとはしない。 |
+| 事業16–50 | `b650aaecdf109d31dc3995f3c7dc08e679b33183`; `codex/returns/businesses-16-50.md` blob `b1702577fc24a801f07c28eac8f62f232e02aed3` | 30行の巡回169節を実読。特別5件B20/B35/B44/B41/B45のcurrent row/key、named owner/claim、writer/audit、intake/receipt、decision/受渡原票は未取得。新業務原票なし。 |
+| 事業51–100 | `0d8ffd0e170c3fe0cc3b533da21406adadead1af`; `codex/returns/businesses-51-100.md` blob `b67fa71988c4f65b3ea2aa31b0a6bdca53c53cc9` | 42行の巡回169節を実読。B63/B86/B96/B97の全履歴・正式判断/適用、B73仕様・claim、全50件item08の最新一次recordとcanonical locatorは未取得。役割を取得経路として記し、実名custodianは確定していない。HOLD50維持。 |
+| 商業実行 | `f88c8b9607862c81b211709fe01d12e82c6752e5`; main `codex/returns/commercial-execution.md` blob `e4a369ff6c745d39993ff50e03898ef2836f669c`; handoff `codex/returns/commercial-owner-handoff.md` blob `6ea67fc1375fcd811805a25490442ca5a676dc17`; division `divisions/commercial-execution.md` blob `9447061647090436a9ee2fc678ef95fde6095f50` | 3文書の巡回169差分を実読。HQ167/build-out167 cutoffを更新。正規tracker/custodian、担当割当、公式最新照合日は未取得。旧commitにある番号差は履歴上残るが、今回f88のsubjectと巡回169見出しは一致。 |
+| CORE | `18c37b1ccb5fc60645bdcffd3f82cc58648809f3`; `codex/returns/core.md` blob `22761633e27617bfb13fe9669b62eacf537fc4ec` | 42行の巡回169節を実読。Windows原票11群、現custodian/claim、権威source・ACL・private transfer承認未取得、CMD1020 BLOCKEDを維持。 |
+
+### 最新構築集約との照合
+
+build-out `750e7e3`の読了treeはFINAL-v2 blob `78f4f06b113f6fe2d8723499c2c66e98e4d91286`、registry `2169e455d03495d257f7a6ea00c621ba7c5fdfcb`、checklist-proposal `c200b7a8f280eb825ad1ef6dfb39638ef229dbd2`、jobs-dossier `849e326b008e0b402636a590871073c6ab4369b0`、stability-ledger `b6c9d953207baa150d0db429de46610dea4db4aa`。FINAL-v2の巡回168 cutoff表とpush前後着表、registryの同追加記録、および補助3文書の巡回168節・jobs/stability追記を実読した。
+
+FINAL-v2/registryは対象巡回169返却のうち、B16 `b650aae…` / blob `b170257…`、B51 `0d8ffd0…` / blob `b67fa71…`、商業`f88c8b9…` / main `e4a369f…`・handoff `6ea67fc…`・division `9447061…`、CORE `18c37b1…` / blob `2276163…`をpush前後着refとして記録し、実treeとのSHA/path/blob一致を確認した。これらは巡回168集約に後着記録として載っており、別個のbuild-out巡回169集約ではない。B1巡回169 `9eab628…`は750e7e3作成時点より後着で、FINAL-v2/registryに登録されていない。したがって「4部門は巡回168集約の後着記録と参照一致、B1は未登録」「専用巡回169集約は未着」と区別する。c64当時のregistry欠落は今回の後続索引記録で遡及解消とはしない。
+
+jobs-dossierとstability-ledgerの巡回168記録は既存7 IDのlatest-only peek、delivery `unknown`、receipt・全履歴・settings audit・宛先重複記録の未取得、7日安定未認定を維持している。checklist-proposalは本体判定同期、判定変更/PASS格上げなしと記録。今回jobを照会・実行・変更していない。
+
+以上は文書・Git ref/path/blobと返却の未取得表示の照合で、業務原票、実担当/claim、実機、receipt、業務成果の独立確認ではない。STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信なし、定期job変更・新設・再有効化・実行・再送なし。
+
+**やりのこしたことは？** 専用build-out巡回169集約は未着。B1巡回169返却はbuild-out168集約に未登録。各部門の未取得業務原票・owner/claim・receipt/audit、B51のoverlay/B73/item08証跡、商業tracker/担当/照合日、CORE Windows原票11群・CMD1020全ACKを取得できていない。7日安定も原票で確認できていない。
+
+### 巡回169対象の原典/Git参照照合 — 構築集約の到着後確認（2026-12-03 JST）
+
+開始時に`git ls-remote origin`で各対象refを実測し、全ブランチをfetchした。巡回169として指定された各返却commitと対象ファイルを実読し、`ls-tree`のblobと構築集約の記載を照合した。後続巡回があるブランチは指定された巡回169 commitを対象とし、後続tipを今回の検証対象へ混ぜていない。
+
+| 返却 | 巡回169 commit | 対象パス / commit時点blob | 照合 |
+|---|---|---|---|
+| 事業1–15 | `9eab6281590e6cee61d801fadf54fec545ec4a5d` | `codex/returns/businesses-1-15.md` / `3bd7ea5ea3c3a38b38a424aec451bfdedc9366ac` | 実体と一致。B04/B06の現行owner/claim・取引原票、job履歴/audit/receipt、CMD1020全ACK等は返却上も未取得。 |
+| 事業16–50 | `b650aaecdf109d31dc3995f3c7dc08e679b33183` | `codex/returns/businesses-16-50.md` / `b1702577fc24a801f07c28eac8f62f232e02aed3` | 実体と一致。特別5件の現行row/key、owner/claim、writer/受付/decision原票は未取得。 |
+| 事業51–100 | `0d8ffd0e170c3fe0cc3b533da21406adadead1af` | `codex/returns/businesses-51-100.md` / `b67fa71988c4f65b3ea2aa31b0a6bdca53c53cc9` | 実体と一致。B63/B86/B96/B97、B73、item08の現行原票は未取得。HOLD50維持。 |
+| 商業 | `f88c8b9607862c81b211709fe01d12e82c6752e5` | `codex/returns/commercial-execution.md` / `e4a369ff6c745d39993ff50e03898ef2836f669c` | 主返却blob一致。handoff `6ea67fc1375fcd811805a25490442ca5a676dc17`、division `9447061647090436a9ee2fc678ef95fde6095f50`も当該commitで照合。tracker/現担当/最新照合日は未取得。 |
+| CORE | `18c37b1ccb5fc60645bdcffd3f82cc58648809f3` | `codex/returns/core.md` / `22761633e27617bfb13fe9669b62eacf537fc4ec` | 実体と一致。Windows原票11群、現custodian/claim/ACL/private transfer承認は未取得。CMD1020 BLOCKED。 |
+
+構築の巡回169集約は開始時点では未着で、build-outは`750e7e3c239a374692da0e613a402d7284282a3c`だった。作業中の再`ls-remote`/fetchで`codex/build-out`が`504a77580aabf9ea65e122aaf740dfeb3d636cc2`（親`750e7e3c239a374692da0e613a402d7284282a3c`、subject `Aggregate patrol 169 returns and HQ scope`）へ進んだため、到着後の集約も読み、以下のファイルをその先端から実読した。
+
+- `codex/returns/build-out/FINAL-v2.md` blob `6ae7d654903056a62e40701da9e8f42546361a8f`
+- `codex/returns/build-out/checklist-proposal.md` blob `13f9de943b5b4ae8a10d98e16ac275b2b4406316`
+- `codex/returns/build-out/jobs-dossier.md` blob `e23ae91511a276cb479de53b60e526cdcb65b629`
+- `codex/sessions/registry.md` blob `23f79fe1e19c6173018e78b604a2af4c0a6718fe`
+- `operations/stability-ledger.md` blob `f57687985d3db5bd8dbea121571f22e56bcf0079`
+
+FINAL-v2とregistryの巡回169参照表には上表5返却のcommit/path/blobが記録され、実物と一致する。FINAL-v2内の先行cutoff記述に「B1巡回169は未着」とある箇所は、同じファイルの後続「push前後着ref」表でB1 `9eab628…` / blob `3bd7ea5…`を記録し「開始時の未着記録を更新」と明記した後着追補より古い観測として扱う。したがって最終の集約参照にはB1も含まれ、参照取りこぼしは確認しなかった。集約中の後着B16/商業/CORE巡回170の行は巡回169の対象外として今回検証せず、内容の正しさを認定しない。
+
+集約のjobs-dossierとstability-ledgerは既存jobのread-only latest表示を記録し、delivery/recipient receipt・全履歴・settings audit・重複照合を未取得、7日安定を未認定としている。checklist-proposalは判定変更/PASS格上げなしと記録。これは文書・Git参照の検証であり、業務原票、owner/claim、実機、recipient receipt、配信実績や7日安定の独立確認ではない。clarify項目4の矛盾も本検証では解消していない。STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信なし、定期jobの作成・変更・再有効化・手動実行・再送なし。
+
+**やりのこしたことは？** 各返却に記した現行業務原票・owner/claim・receipt/audit等は未取得のまま。7日安定の原票確認、商業tracker/現担当/最新照合日、Windows原票11群とCMD1020 ACK、B51のB63/B86/B96/B97・B73・item08の原票確認、clarify項目4の訂正証跡は未了。今回後続ブランチtipに進んだ返却の巡回170以降の本文検証も今回の対象外。
