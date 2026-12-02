@@ -802,3 +802,34 @@ clarify返却02は引き続き `d07cf330…` / blob `5fdb5184cf707299728e1dd0c49
 今回の作業で63cdの集約本文は検証していない。63cdの取得時点完全性は未確定であり、巡回137の検証結果もbuild-outへ**未集約**。STOP/HOLD50維持、対外送信なし、mainへpushなし、job変更・新設・再実行なし。
 
 **やりのこしたことは？** build-out 63cdの後続fetch時刻/取得先端を示す証跡がなく、取得cutoffの確認が残る。事業16–50と51–100の現owner/claim・正規I/O・適用履歴・全事業のcurrent status、B73現行仕様、Windows原票11群、job receipt/audit・下流重複、商業最新照合日、7日安定は未取得。clarify02項目4の作成者訂正も未確認。巡回137結果は未集約。
+
+## 独立検証 — 本部巡回141（2026-12-03 JST）
+
+### 取得した先端と検証範囲
+
+開始時に `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行し、各指定先端を取得した。build-out `beb6eb2b0c36a645153f8d4a6a3d95a71a7f6ce0`、事業1–15 `8a64453d61bbd98a7a1f6956227975b2b5c55689`、事業16–50 `0663457e287370ebae64cc0fcd97de1387b20ab8`、事業51–100 `c41e7ea7c741821dc35c50e00a40aac4fd3d4751`、商業 `33f3b5bbb485b0c4201b8cf0c7017750c7468982`、CORE `f855fccc862474b587aa3ea50098aa8df5b729f0`。HQ開始先端は `2f27fed5bc56f29fbed45d08a044dd4eb0af918d`。
+
+返却文書・blobと独立照合の結論:
+
+| 対象 | 実読ファイル / blob | 検証結果と限界 |
+|---|---|---|
+| build-out beb6 | `codex/returns/build-out/FINAL-v2.md` / `bd0e8167d162425bfa6add7e32001ae882defa34`; `codex/sessions/registry.md` / `43b32007ffa8a48b09fe4cfb80956fbbf4dae9da` | 巡回139節と登録簿の記載を読み、部門tip・blobを各ref treeと照合。現集約は00:40 JSTの巡回139スナップショットであり、今回指定5部門先端を含む記録ではない（下記cutoff）。今回集約の存在だけを最新返却の反映・HQ受入とは扱わない。 |
+| 事業1–15 8a64453 | `codex/returns/businesses-1-15.md` / `2553b01c995f1dc13b0b018360872bd5320fd5ad` | 親99fa52cからの47行を実読。参照するHQ v42/CORE v34のDrive ID・title・metadataを照合し、どちらの本文も取得した。文書はowner/claim、受注・提供receipt、CMD1020全ACK検索の不足を維持している。7既存jobの00:47 peekという報告のうち、管理画面/完全run historyは独立取得しておらず、現run・送達状態の検証とはしない。 |
+| 事業16–50 0663457 | `codex/returns/businesses-16-50.md` / `934da3730a320f32467a9f7c8d65536d275169c0` | 親03fe2c7からの42行を実読。Drive HQ v42、COMMON v79、Overlay v81のID/title/metadataを取得し、本文も読取。返却の更新時刻表記はmetadataと一致。記載された通常入力手順はowner・配備writer・本番auditの代替ではなく、返却もそれらを未取得としている。限定Drive検索の0件を不存在証明へ広げていない。 |
+| 事業51–100 c41e7ea | `codex/returns/businesses-51-100.md` / `6728d8048461177ad1158ec29d6fbced3725a3d8` | 親9f5e532からの30行を実読。v81のID/title/metadataを照合し、Drive本文を取得した。B63/B86/B96/B97のJSON行・queue/matrix・overlay履歴をこの巡回で再計算・全revision照合したわけではない。返却自身もowner/claim、採否decision、履歴完全性、B73現仕様を未取得としており、取得済みの断定は見当たらない。 |
+| 商業33f3b5b | `codex/returns/commercial-execution.md` / `1b7fce851d928996844c9ae5dd3bd7d6f42d3a22` | 親97df529からの差分は初回追記commit参照1行。参照SHAは実在し、現branchの祖先と確認。これによりtracker・担当者・最新照合日を確認したことにはならず、返却も未取得を維持。 |
+| CORE f855fcc | `codex/returns/core.md` / `efe937fa93cf9bfa918ae4f32ee6adf1f5fcf18d` | 親721d0bcからの48行を実読。巡回137のHQ検証対象47ff0eaと、build-out巡回139がCORE f7448a8を記録したという時点区分を確認。00:40のjob peek記載はbuild-out jobs dossierの記録と一致するが、最新状態として再取得していない。Windows原票11群、current owner/claim、receipt/audit未取得・CMD1020 BLOCKEDの留保を保つ。 |
+
+### build-outの取得cutoff
+
+build-out beb6の巡回139節は、1–15 `e704643/611756b`、16–50 `cce7db3`、51–100 `365d415/228f978`、商業 `ab6b95d`、CORE `f7448a8` を扱う。今回部門先端のcommit記録時刻はJSTで、商業33f3が00:44:57、CORE f855が00:48:10、1–15 8a64が00:49:33、51–100 c41eが00:52:13、16–50 0663が00:52:47。いずれもbuild-out beb6の00:44:47より後で、FINAL-v2/registryにも当該最新SHAは記載されていない。commit時刻だけからfetch時刻を推測せず、**beb6の集約cutoffは今回指定の全部門先端より前**と記録する。今回の検証結果もbuild-outへ未集約。
+
+### 原典の取得範囲・未取得
+
+DriveではHQ v42、COMMON v79、Audit Overlay v81、Commercial v35、CORE v34についてID・title・metadataと本文を取得できた。metadata上の更新時刻はそれぞれ2026-12-02T15:43:46.803Z、2026-11-29T17:44:45.384Z、2026-12-02T15:11:45.258Z、2026-12-02T11:59:44.081Z、2026-11-30T13:04:15.223Z。文書取得は、各部門が述べる個別のowner/claim、業務状態、job実行・送達receipt、完全な履歴や全保存先を証明しない。B63/B86/B96/B97の行別snapshotとoverlay revision、B73の現行仕様/ref closure/adapter/deploy、jobの完全履歴・recipient receipt/audit、商業の正規trackerと最新照合日、CMD1020全ACK、Windows原票11群は今回未取得または未再照合である。顧客・個人の非公開内容はこの公開返却へ転記していない。
+
+### clarify項目4・判定・境界
+
+clarify `codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8` の `codex/returns/02-history-jobs-cmd1020.md` はblob `5fdb5184cf707299728e1dd0c491df254c274f7a`のまま。本文のtip確認記載と末尾の項目4未取得行の矛盾、訂正未確認を継続扱いとする。チェックリスト判定は変更なし。STOP/HOLD50維持、対外送信なし、定期jobの変更・新設・再実行なし、mainへpushなし。
+
+**やりのこしたことは？** beb6の後続集約、各部門が未取得と記録するowner/claim・業務原票・job履歴/receipt/audit・全ACK・商業tracker照合日・Windows原票11群、事業51–100の4行/overlay履歴の独立再照合、clarify項目4の作成者訂正と訂正後確認が残る。
