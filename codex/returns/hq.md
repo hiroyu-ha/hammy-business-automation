@@ -117,3 +117,46 @@ Status follows `acceptance/checklist-20.md` at feat@fe5. PASS remains only #01 a
 ### Guardrails and deliverables
 
 STOP and HOLD50 remain in force. No recurring job was created or changed; no external message or production operation was sent/performed. No customer, personal, case-value, credential or private source content was copied into this public repository. The acceptance-pack draft is in `codex/returns/hq-acceptance-pack.md`; it is a form and procedure draft only, not a cutover or acceptance event.
+
+## Checklist item 19 — independent re-verification of the 2026-12-01 review set
+
+実施日: 2026-12-02 JST。指定取得先は `feat/initial-handover-index@fe5ba14f1178441a83f56d46c457271a40fcfeaa` と `codex/build-out@bbcdfc080a93fb33f035b01b9968d348185de0a7`。冒頭で `git fetch origin` を実行し、明示refspecでも両先端および本返却先を取得・照合した。実測SHAは指定値と一致し、本節の対象ファイル内容はfeat@fe5のものを正とした。
+
+### 対象範囲と観点
+
+2026-12-01の `acceptance/tsukkomi-review-20261201.md` は「保存済み19ファイル」と記載するものの、その19パスは列挙していない。再現可能な対象固定のため、レビュー修正適用前のツリー `feat/initial-handover-index@7d2b909^` にある20パスから、handover対象外のリポジトリ入口 `README.md` を除いた19パスを本再検証対象とした。以下は全て `feat/initial-handover-index@fe5ba14f1178441a83f56d46c457271a40fcfeaa` の実ファイルを開いて照合した。各行のSHAはその先端におけるファイルblob SHA。
+
+同じ反証観点: 公開範囲漏えい、根拠のないPASS/完了、Not retrievedの完了扱い、Codex接続または移行済みと読める表現、誤作成repoとの混同、日付/SHA/版/数値の不整合。加えて2026-12-01に示された修正4件と軽微指摘5件が実ファイルに反映されているかを確認した。公開リポジトリの19ファイルに顧客/個人の原票値や認証情報の明白な記載は見つからず、Drive IDは資料参照としてのみ記載されていた（検索パターン確認であり、未知形式の秘密情報不存在を保証するものではない）。
+
+### 19ファイル別結果
+
+「再検証済み」は記載が引用根拠・限定範囲と整合し、上記観点で要修正事項を見つけなかった状態。「要再修正」は実ファイル間/実ツリーとの不一致、またはレビュー観点上読み違えを招く表現を確認した状態。ここでは修正せず、チェックリスト本体の判定も変更していない。
+
+| # | 結果 | 証跡（パス、feat先端SHA、ファイルblob SHA） | 再検証結果・根拠 |
+|---|---|---|---|
+| 01 | 要再修正 | `NEXT_ACTIONS.md`; feat@`fe5ba14f1178441a83f56d46c457271a40fcfeaa`; blob `93372a118909ccf5f84d7ab8a6f37f29acc2b24c` | #4は11/30の7件有効・12/1の6件有効という過去記録の差を「現状未確認」としているが、build-out@`bbcdfc080a93fb33f035b01b9968d348185de0a7` の現行jobs-dossierは12/2 09:20 JSTに6 enabled/1 disabledをread-only確認済み。履歴として日付を限定した記載は妥当でも、現NEXT_ACTIONSとしては古い。#7の「Connect this repository in Codex — Done」も、環境作成・公開・task開始の証跡と接続完了の意味が混在する。現行7 IDの残件、及び接続で確認できた範囲に合わせて更新が必要。 |
+| 02 | 再検証済み | `START_HERE.md`; feat@`fe5ba14f1178441a83f56d46c457271a40fcfeaa`; blob `d5bb37808c3749f357b6f23511830ee7f15c7ee6` | 利益/本人介入の目的、公開/非公開境界、同一取引IDの成果確認、HOLD/STOP、repo存在から接続/移行を推測しない規則を明記。 |
+| 03 | 再検証済み | `acceptance/checklist-20.md`; feat@`fe5ba14f1178441a83f56d46c457271a40fcfeaa`; blob `67b6aa4d0c801d2092eefa1b31d5ea441b526084` | #02/#19のIn progress化と部分証跡、#09/10/12/16/17/18のIn progress、Not retrievedの維持を明記。PASS追加なし。現行本体の判定変更は本部判断であり、本再検証では編集していない。 |
+| 04 | 再検証済み | `baseline/README.md`; feat@`fe5ba14f1178441a83f56d46c457271a40fcfeaa`; blob `494fb4bd27c3e9ceaa07a1766edd1980ad091d21` | 44 GOAL/89 WBS/101 businessの数値を2026-11-30時点の歴史値と明記し、現行PASSではないと限定。 |
+| 05 | 再検証済み | `codex/README.md`; feat@`fe5ba14f1178441a83f56d46c457271a40fcfeaa`; blob `fb2a8d44f605e178d620dc5b596efda1bf927ae6` | 接続前の将来形、owner確認前は未接続、7日安定記録前に接続/移行と記述しない境界が明確。 |
+| 06 | 再検証済み | `divisions/README.md`; feat@`fe5ba14f1178441a83f56d46c457271a40fcfeaa`; blob `cd8d6d1b1ccc562f734d6ac199362bb553d4d086` | 2026-12-01指摘のとおり「defines」から将来形の「will define」に直り、未取得は entry 内に示すと記載。HOLD/STOPの参照も維持。 |
+| 07 | 要再修正 | `divisions/businesses-16-50.md`; feat@`fe5ba14f1178441a83f56d46c457271a40fcfeaa`; blob `58212680a39c43567f88c7c7248c8aaadd1cadd4` | 版レベル照合済み・事業別差分未完了という説明は整合するが、次アクションが「Drive v79をsnapshot v17とcontent-collate」と古い工程名のまま。build-out@bbcdfcの最新集約でもB20/B35/B44/B41/B45の現行原票・claimが残件。個別原票の照合に書き換える必要。 |
+| 08 | 要再修正 | `divisions/businesses-51-100.md`; feat@`fe5ba14f1178441a83f56d46c457271a40fcfeaa`; blob `0685c17ca0d4dbc025f4d84e2f8a8810f31c7d04` | v81とsnapshot v47の版レベル照合は既にmanifestに記録済みなのに、次アクションが同じ版照合作業の再実施を求める。現行の閉じる項目はB73仕様/owner/claim/source・receipt等。HOLD維持は適切。 |
+| 09 | 再検証済み | `divisions/commercial-execution.md`; feat@`fe5ba14f1178441a83f56d46c457271a40fcfeaa`; blob `cfb513bcfc20b095d5dfad2fa60fd549620900da` | 現媒体状態・返信・期限・納品・精算をNot retrievedとし、ownerによる照合を次アクションにしている。顧客詳細なし。STOP・重複防止も明記。 |
+| 10 | 要再修正 | `divisions/core.md`; feat@`fe5ba14f1178441a83f56d46c457271a40fcfeaa`; blob `7e464bd1b21e84df48e776ce63e2830c477c0b1f` | Windows operator packの作成を次アクションとしているが、同一先端に `operations/windows-operator-pack.md` が既に存在し、build-out@bbcdfcにもWindows kitが記録済み。残件は作成ではなく、Windows運用者による11群の実機原票返却。次アクションの更新が必要。 |
+| 11 | 要再修正 | `divisions/hq.md`; feat@`fe5ba14f1178441a83f56d46c457271a40fcfeaa`; blob `863f530f9ada5558891a19094b6276c89f2658c3` | HQ v42とsnapshotのversion-level collationが完了済みと記載しながら、次アクションで同じv42対START_HERE/index_v16の照合を求めている。queue原因、B04/B06、現行claim/ownerなど残る原票照合に改める必要。Codex not connectedはowner確認未了の境界と一致。 |
+| 12 | 再検証済み | `ledger/README.md`; feat@`fe5ba14f1178441a83f56d46c457271a40fcfeaa`; blob `8b3e6efdbc395f82d20f66822dcfdc94d6da01be` | ledgerの公開範囲をID/status/referenceに限定し、生の顧客・案件・個人情報を含めないと説明。 |
+| 13 | 要再修正 | `ledger/decisions.md`; feat@`fe5ba14f1178441a83f56d46c457271a40fcfeaa`; blob `688f672838886820a0f150dcb53341b94f7410ab` | 冒頭はownerがconnection完了を報告するまでCodexをNOT connectedと定義する一方、後段の「This records the environment connection」が接続完了と誤読され得る。直前の根拠は環境作成/公開とtask開始、GitHub App認可画面なし。環境作成とrepository/account接続の範囲を区別する表現に修正が必要。移行済みとは書いていない。 |
+| 14 | 再検証済み | `manifest/content-collation-20261201.md`; feat@`fe5ba14f1178441a83f56d46c457271a40fcfeaa`; blob `b612895131e0709611acd50c2459ca6c9688b40e` | 5 masterのversion/date/structure比較と各差異を示し、行単位比較は未実施、顧客値非掲載と明記。列挙されたversion/size/SHA-prefixは他の現行source manifest記載と整合。 |
+| 15 | 再検証済み | `manifest/drive-sources.md`; feat@`fe5ba14f1178441a83f56d46c457271a40fcfeaa`; blob `11460abb7e9d177a36b2107784d78a8da9849d29` | メタデータのみと全文取得済みの対象を区別し、folder children未列挙・行単位差分未完を明記。Drive IDは資料参照としての掲載で、本文は含まない（2026-12-01点検の軽微指摘と整合）。 |
+| 16 | 再検証済み | `manifest/fixed-tree-diff.md`; feat@`fe5ba14f1178441a83f56d46c457271a40fcfeaa`; blob `f6967dad5c16030265aa2fe0d1e3d67a3368b74e` | 64/64一致というtree比較の対象・出典commitを示し、現行性や業務成果は証明しないと限界を明記。私有原文の内容を転載していない。 |
+| 17 | 再検証済み | `manifest/sources.md`; feat@`fe5ba14f1178441a83f56d46c457271a40fcfeaa`; blob `b9d363de03451a3a7a28d4264aefa6ed1dc90ef6` | #3のSHA照合完了表現とfixed-tree-diffへの誘導が一致。workspace repoと誤作成repoを区別し、誤作成repoは凍結・未変更と明記。Drive retrieval pointerもdrive-sources.mdへ向く。 |
+| 18 | 再検証済み | `operations/README.md`; feat@`fe5ba14f1178441a83f56d46c457271a40fcfeaa`; blob `749300515dbe214186a8401c35ff00ccef90b77f` | 既存jobのみ、再有効化/新規登録をしない境界を明記。job運用の実績を主張していない。 |
+| 19 | 要再修正 | `recovery/README.md`; feat@`fe5ba14f1178441a83f56d46c457271a40fcfeaa`; blob `01df1f5ed0077a24ce2d9c588322ae8fa3c6e741` | READMEはこのディレクトリにWindows手順、必須原票、diagnostic code references、return templatesがあるように記述するが、feat@fe5の実ツリーで `recovery/` 配下は本READMEだけ。Windows packは別パス `operations/windows-operator-pack.md` にある。配置に合わせるか、存在する成果物への参照に改める必要。 |
+
+### 集計と適用境界
+
+- 再検証済み: 12件。要再修正: 7件（#01、#07、#08、#10、#11、#13、#19）。上記のとおり、元レビューの4必須修正と5軽微指摘の記載は概ね反映済みだが、部門次アクション等に別の現物不一致/表現曖昧さが残った。
+- 19件の実ファイルでSTOP/HOLD50解除、定期job新設/変更、顧客送信、移行完了を促す変更はしていない。再検証にあたりこれらの操作も行っていない。
+- `acceptance/checklist-20.md` は編集していない。本節は項目19の独立再検証結果・根拠のみであり、チェックリスト状態の適用・変更は本部判断に残す。
+- 元レビューに19パスの明示リストがないため、本節の再現可能な対象定義（7d2b909^の20 tracked pathsからroot README.mdを除く）を明記した。対象定義が本部想定と異なる場合は対象パスの照合が必要。
