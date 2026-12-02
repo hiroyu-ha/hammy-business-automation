@@ -265,3 +265,7 @@ HQ `974fd7a7…` はcommit historyで58f78とa824の間の実在するHQ interme
 ## 巡回144同期 — 2026-12-03
 
 本体 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` の判定を据置き、項目別変更0件・PASS格上げ0件。HQ巡回142検証は巡回142の列挙済み部門版までで、巡回143の新返却を含まない。部門自身の再点検も原票不在を閉じない。項目02/19のPASSを含む提案値は既存の本体同期表のまま。巡回144の返却SHA/blob、未取得根拠は[登録簿](../../sessions/registry.md)と[FINAL-v2](FINAL-v2.md)、既存jobの今回のread-only観測は[job dossier](jobs-dossier.md)に記録。STOP/HOLD50維持。
+
+## 巡回145同期 — 2026-12-03
+
+現行本体 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` に合わせた提案判定を維持。今回の判定変更0件、PASS格上げ0件。HQ feaff780の検証対象はbuild-out f9と旧部門cutoffであり、巡回145時点の各最新部門先端をHQ検証済みとは扱わない。返却参照と未取得事項は[登録簿](../../sessions/registry.md)・[FINAL-v2](FINAL-v2.md)に記載。job同日再確認とjob名の訂正は[job dossier](jobs-dossier.md)および[安定台帳](../../../operations/stability-ledger.md)。STOP/HOLD50維持。

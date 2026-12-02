@@ -391,6 +391,20 @@ The seven-day window still needs six more consecutive daily records, actual deli
 | `6b05ba93e590819189c44d2e0b766710` | enabled / 毎日09:00・15:00・21:00 | `38266c06-2bec-832b-8776-73ec72620f1c`（12-02 21:00 / 20:58:06 / 21:00:16） | completed・ID一致・failure=false・delivery unknown |
 | `6b05900f418481918dd2d08bec65ef5a` | enabled / 毎時（分45） | `5de971a4-eb70-832d-ab59-b6514ba5ca34`（12-03 00:45 / 00:40:29 / 00:44:05） | completed・ID一致・failure=false・delivery unknown |
 
-**本日確認できた発火と結果:** peek上で12月3日JSTのrunが表示されたのは51–100の01:09枠（完了01:16:30）とHQの00:45枠（完了00:44:05）。他4有効IDの最新表示は12月2日、disabled IDの最終表示は11月30日。latest-only表示から本日の全発火件数は確定できない。**重複:** 宛先側activity/auditとrun ID・安定業務ID/idempotency keyを独立突合しておらず未確認。**配信receipt・設定監査:** 7件すべて未取得。閉じる資料は既存ID別管理画面のrun history、delivery detail（宛先/status/時刻/receipt ID）、settings/deactivation audit、および書込先の権威あるactivity/audit。
+**本日確認できた発火と結果:** 01:32 peek上で12月3日JSTのrunが表示されたのは51–100の01:09枠（完了01:16:30）と15事業収益化jobの00:45枠（完了00:44:05）。他4有効IDの最新表示は12月2日、disabled IDの最終表示は11月30日。latest-only表示から本日の全発火件数は確定できない。**重複:** 宛先側activity/auditとrun ID・安定業務ID/idempotency keyを独立突合しておらず未確認。**配信receipt・設定監査:** 7件すべて未取得。閉じる資料は既存ID別管理画面のrun history、delivery detail（宛先/status/時刻/receipt ID）、settings/deactivation audit、および書込先の権威あるactivity/audit。
 
 同日内の観測であり、7日安定の独立した日次成立を認定しない。7日連続安定の記録は未成立。STOP/HOLD50維持、対外送信なし。
+
+### Same-day recheck — 2026-12-03 01:45 JST（巡回145・既存7 ID）
+
+既存7 IDのpeekを再実施。6件enabled/active、1件disabled/finished。表示されたlatest run/resultは全7件ともID一致・completed・failure=false、delivery unknown。12/03に独立したrun IDで確認できたものは少なくとも3件: 51–100 `d8dc4b0d-1ef8-8329-aa7e-24c47b8289bb`（01:09:49予定、01:12:42開始、01:16:30終了）、15事業収益化 `5de971a4-eb70-832d-ab59-b6514ba5ca34`（00:45予定、00:40:29開始、00:44:05終了）、同jobの新run `5dcfc877-4538-8324-8fa5-9e3ab9b2a90e`（01:45予定、01:41:08開始、01:44:05終了）。これは確認できたrunの下限であり、当日の完全run数ではない。
+
+前節およびFINAL-v2巡回144記録で `5de971a4…` を「HQ」jobに結びつけたのは誤記。取得したjob metadataではtitleが「15事業の収益化推進」で、以後この名称/ID対応を使う。配信receipt・settings/deactivation audit・recipient記録は7件すべて未取得。重複の有無は宛先側activity/auditとの独立照合をしていないため未確認。必要取得物は巡回144欄の管理画面run history・delivery detail・settings auditおよび宛先側のrun IDと業務keyを結ぶactivity/audit。
+
+同日の再確認であり、7日安定の独立日数を増やさない。全7日分の連続記録、受領receipt、重複照合が揃っていないため安定認定しない。job変更・新設・再有効化・改名・手動実行・再送なし。STOP/HOLD50維持、対外送信なし。
+
+### Same-day recheck — 2026-12-03 01:50 JST（巡回145・既存7 ID）
+
+7 exact IDをread-only peek。6件enabled/active、1件disabled/finished。01:45 JST観測以後、latest run/result IDに変化なし。表示された7件すべてlatest run/result ID一致・completed・failure=false、delivery unknown。12/03の実測で現在確認できているのは、51–100のrun `d8dc4b0d-1ef8-8329-aa7e-24c47b8289bb`（01:09枠）、15事業収益化jobのrun `5de971a4-eb70-832d-ab59-b6514ba5ca34`（00:45枠）と `5dcfc877-4538-8324-8fa5-9e3ab9b2a90e`（01:45枠）の少なくとも3件。全履歴が見える保証はない。
+
+配信/recipient receipt・設定変更監査は7件すべて未取得。重複は宛先側の権威あるactivity/auditとrun ID・安定業務ID/idempotency keyを照合しておらず未確認。jobの新設・変更・再有効化・改名・手動実行・再送なし。これは同日内の補助確認で、安定日を増やさない。7日連続記録未成立、安定とは認定しない。STOP/HOLD50維持、対外送信なし。

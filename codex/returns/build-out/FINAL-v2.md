@@ -634,10 +634,32 @@ HQ `codex/hq-return@f0fd982ffc274ad21cc45dfea2851996c0cadc66`（`codex/returns/h
 
 ### 既存jobの当日read-only確認
 
-2026-12-03 01:32 JSTごろ、登録済み7 exact IDへ個別peekした。状態は6件enabled/1件disabled・finished。最新表示のrun/result ID一致かつcompletedは7件。12月3日JSTのrun表示は51–100 `d8dc4b0d-1ef8-8329-aa7e-24c47b8289bb` とHQ `5de971a4-eb70-832d-ab59-b6514ba5ca34` の2件。残る4つの有効jobのlatest runは12月2日JST、disabled jobの最終表示は11月30日。全件delivery unknown。これはlatest-only表示で当日の全発火履歴ではない。重複有無は宛先側監査未照合のため未確認。job設定変更・新設・再有効化・手動実行・再送なし。周期・run時刻・必要な管理画面取得物は[job dossier](jobs-dossier.md)と[安定台帳](../../../operations/stability-ledger.md)に記録。
+2026-12-03 01:32 JSTごろのpeekで12月3日JSTのrun表示があったのは51–100と15事業収益化jobの2 IDだった。先行記録でrun `5de971a4-eb70-832d-ab59-b6514ba5ca34` を「HQ」と記したのは誤記で、job metadata上は「15事業の収益化推進」である。01:45 JSTの再peekでは同jobの最新runが `5dcfc877-4538-8324-8fa5-9e3ab9b2a90e` に更新され、12月3日01:45予定 / 01:41:08開始 / 01:44:05完了。51–100 run `d8dc4b0d-1ef8-8329-aa7e-24c47b8289bb` は01:09:49予定 / 01:12:42開始 / 01:16:30完了。よって同日3 run（51–100 1件、15事業収益化2件）を別run IDで観測した。6件enabled/1件disabled・finished、最新表示のrun/result ID一致・completedは7件、全件delivery unknown。latest-only表示で当日の全発火履歴ではない。重複有無は宛先側監査未照合のため未確認。job設定変更・新設・再有効化・手動実行・再送なし。周期・run時刻・必要な管理画面取得物は[job dossier](jobs-dossier.md)と[安定台帳](../../../operations/stability-ledger.md)に記録。
 
 ### チェックリスト・未取得
 
 現行本体 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` と同期した提案を維持し、今回の判定変更・PASS格上げは0件。STOP/HOLD50を維持し、対外送信なし。
 
 未取得は継続: (1) 各ラインの現owner/claimと個別原票 — 権威あるowner/claim台帳と正規業務システムのrecord ID・更新日時付き原票。(2) Windows実機原票11群/CMD1020のBLOCKED後記録 — CORE手順に沿う運用者の実機回収一式と発行元ACK/拒否ログ。(3) 7 jobの完全履歴、配信receipt、設定監査、下流重複 — 各IDの管理画面run history・delivery detail（宛先/status/時刻/receipt ID）・settings auditと、権威ある書込先のrun ID/idempotency keyに結び付くactivity/audit。(4) 商業tracker名・所在・最新照合日 — 正規tracker custodianまたは公式照合log。(5) clarify02項目4の矛盾 — 作成者の訂正commitと訂正後tipの原典確認。(6) 7日安定記録と後継HQ受入 — 7日分の日次実測と後継HQの受入記録。(7) 今回部門巡回143のHQ独立検証 — HQが各巡回143 SHA/blobを明示して検証した返却。
+
+## 2026-12-03 01:50 JST — 巡回145・最新返却とHQ巡回144検証の集約
+
+全origin refsを明示fetchして先端を確認した。指定された部門SHAより先へ進んだ返却はfetch後の現origin先端を採用した。全先端と返却blob SHAは[登録簿](../../sessions/registry.md)巡回145表に記録。
+
+HQ `codex/hq-return@feaff780bd2fe37a72838f4a069c5a5ed1d81925`（`hq.md` blob `e99622af4f5e5e59e8bb130c277493bf1a041928`）の巡回144独立検証は、build-out `f9bfb2b` と部門返却 B1 `a38036b` / B16 `5ecf01c` / B51 `94671e7` / commercial `84b7c96` / CORE `3f5197f` を文書・参照範囲で確認している。これは業務原票や本番状態の独立取得を認定するものではない。HQ検証・build-out `0492c3c` の巡回144集約はいずれもこれら過去返却先端まで。今回の巡回145最新返却5本は両方の対象外であり、HQ検証済みとは扱わない。
+
+| 部門 | 巡回145の現先端 / 返却blob | 実読結果と未取得 |
+|---|---|---|
+| 事業1–15 | `39b9c35d1dabcf1acbbc032036be0c01486bb249` / `6016f3d19bc2eb7d675036ba90c1c707bb7194cf` | HQ/build-out巡回144対象 `a38036b` より後。HQ master v42更新後の再確認でも、B04/B06 owner/claim・注文/提供receipt、CMD1020全ACK/検索範囲は未確定。|
+| 事業16–50 | `03fe3e52de0c928e06bcab65f9c3e5da8f53f2dc` / `8dbb739d8c06927a09772a9010c809d2909161d6` | HQ巡回144とbuild-out `0492c3c` の対象は `5ecf01c`。部門返却は以前のcutoff記述を訂正。現先端03feは後続。B20 writer/owner/本番audit、B35/44受付・receipt、B41/45 status/decision原票未取得。限定Drive検索は不存在証明でない。|
+| 事業51–100 | `5a3c8cf4689c43faf234e1102f91bb3bbf358530` / `4a3abbc440bcf197a4fab2beaa28f4e7fb9cf081` | HQ/build-out巡回144対象 `94671e7` より後。B63/B86/B96/B97全履歴・正式適用判断・owner/claim、B73現spec/$ref/adapter/deploy/acceptance、全50件item08一次記録は未取得。HOLD50維持。|
+| 商業実行 | `103cf71b3a82b012d147e568660953c63112a940` / `c790375eaa92e609d57973f87c0a1e87f59a20ef` | HQ/build-out巡回144対象 `84b7c96` より後。正規tracker/locator、実担当・権限、最新照合日、owner/claim、過去検索logは未取得。候補Dashboard metadataを照合日としない。照会文未送信。|
+| CORE | `bd8b5fe1e34e5c76843535586ddd642ed6fb5fbb` / `4fc3549d87fc681f274955cce306000664e82e58` | HQ/build-out巡回144対象 `3f5197f` より後。Windows原票11群・current owner/claim・CMD1020発行元/全ACK未取得、BLOCKED維持。文書/様式確認は実機原票の受入ではない。|
+
+### ジョブと安定台帳の同日再確認
+
+01:50 JSTごろ、既存7 exact IDをread-only peek。6件enabled/active、1件disabled/finished。latest run/resultは全7件で同一ID・completed・failure=false、deliveryは全件unknown。12月3日JSTに実測できたrunは51–100の `d8dc4b0d-1ef8-8329-aa7e-24c47b8289bb`、15事業収益化jobの `5de971a4-eb70-832d-ab59-b6514ba5ca34` と `5dcfc877-4538-8324-8fa5-9e3ab9b2a90e` の少なくとも3件。1:50の再peekでは1:45観測から変化なし。これはlatest-onlyで当日の全履歴ではない。前の追記で `5de971a4…` を「HQ job」とした表記は誤記であり、metadata上の正式titleは「15事業の収益化推進」。重複は宛先側監査未照合のため未確認。receipt・設定監査も未取得。詳細は[job dossier](jobs-dossier.md)と[安定台帳](../../../operations/stability-ledger.md)。
+
+チェックリスト本体 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` と同期した提案を維持し、今回の判定変更・PASS格上げは0件。未取得項目を推測で埋めない。STOP/HOLD50維持、対外送信・応募・投稿・納品なし、jobの変更・新設・再有効化・手動実行・再送なし。
+
+**やりのこしたことは？** 巡回145の部門返却をHQ独立検証し、build-outへ集約すること。現owner/claimと各部門原票、Windows原票11群・CMD1020全ACK、7 job完全履歴/receipt/settings audit/宛先側重複照合、商業trackerの最新照合日、clarify項目4作成者訂正、7日安定記録と後継HQ受入はいずれも未取得または未成立。

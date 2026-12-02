@@ -662,4 +662,23 @@ HQ巡回142がpushされた時点で改めて対象tip/blobを確認する必要
 
 HQ巡回142（f0fd982）の検証対象と現返却を区別する。HQはB1 499192a、B16 b79ea30、B51 cd12ae0、商業3ed9ffa、CORE 8f71903およびbuild-out 4ad2468を読んだ文書範囲検証を記録したが、巡回143の各返却先端は対象外。HQ検証済みと拡張しない。clarify項目4のtip記述/末尾未取得行の矛盾・作成者訂正未確認は継続。チェックリスト判定変更・PASS格上げなし。STOP/HOLD50維持、job変更・新設・再有効化・手動実行・再送なし、対外送信なし。
 
-同時刻の既存7 job read-only再確認は codex/returns/build-out/jobs-dossier.md と operations/stability-ledger.md の巡回144欄に記録。観測上6件enabled/1件disabled・finished、最新表示のrun/resultが一致しcompletedは7件。12月3日JSTのrun表示は51–100とHQの2件、残る有効jobのlatestは前日、disabled jobのlatestは11月30日。全delivery unknown。全履歴・receipt・設定監査・宛先側重複監査は未取得。
+同時刻の既存7 job read-only再確認は codex/returns/build-out/jobs-dossier.md と operations/stability-ledger.md の巡回144欄に記録。観測上6件enabled/1件disabled・finished、最新表示のrun/resultが一致しcompletedは7件。12月3日JSTのrun表示は51–100と15事業収益化jobの2 ID、残る有効jobのlatestは前日、disabled jobのlatestは11月30日。全delivery unknown。全履歴・receipt・設定監査・宛先側重複監査は未取得。
+
+## 2026-12-03 01:50 JST — 巡回145・最新返却/HQ巡回144検証の集約
+
+全origin refsを明示fetch。取得時点の先端は以下。提示SHAより後続があるB1–15/B16–50/B51–100/商業/COREはfetch後の現先端を使用。コミット時刻はJST。
+
+| 対象 | fetch先端 commit | 実読した返却path / blob | 確認範囲・未取得 |
+|---|---|---|---|
+| HQ | `feaff780bd2fe37a72838f4a069c5a5ed1d81925` | `codex/returns/hq.md` / `e99622af4f5e5e59e8bb130c277493bf1a041928` | 巡回144独立検証節。HQはbuild-out `f9bfb2b` と直近部門版 B1 `a38036b` / B16 `5ecf01c` / B51 `94671e7` / commercial `84b7c96` / CORE `3f5197f` を文書・参照範囲で確認。今回の最新返却とbuild-out `0492c3c` は対象外。業務原票の独立取得を認定していない。|
+| 事業1–15 | `39b9c35d1dabcf1acbbc032036be0c01486bb249` | `codex/returns/businesses-1-15.md` / `6016f3d19bc2eb7d675036ba90c1c707bb7194cf` | 巡回145追記45行を前先端6378aafから実読。HQ/build-out対象a38036bより後続。B04/B06現owner/claim、正規locator、注文/提供receipt、CMD1020全ACKと全保存先検索は未取得。HQ master v42更新時刻 `2026-12-02T16:43:46.877Z` の再確認後も確定せずとの部門記録。|
+| 事業16–50 | `03fe3e52de0c928e06bcab65f9c3e5da8f53f2dc`（提示5ecf01cから前進） | `codex/returns/businesses-16-50.md` / `8dbb739d8c06927a09772a9010c809d2909161d6` | 巡回145追記33行をc827304から実読。HQ巡回144・build-out0492対象はともに5ecf01cまでで、旧返却のcutoff記述（b79ea30/0e0e810）を訂正。B20 owner/claim/writer/audit、B35/44 intake/receipt、B41/45 status/decision原票未取得。限定Drive検索は不存在証明ではない。|
+| 事業51–100 | `5a3c8cf4689c43faf234e1102f91bb3bbf358530` | `codex/returns/businesses-51-100.md` / `4a3abbc440bcf197a4fab2beaa28f4e7fb9cf081` | 巡回145追記30行を818b6c4から実読。HQ巡回144・build-out0492は94671e7を対象としていたが現先端5a3は後続。B63/B86/B96/B97全履歴/正式適用判断/owner/claim、B73現spec/$ref closure/adapter/deploy/acceptance、全50件item08一次record未取得。HOLD50維持。|
+| 商業実行 | `103cf71b3a82b012d147e568660953c63112a940`（提示84b7c96から前進） | `codex/returns/commercial-execution.md` / `c790375eaa92e609d57973f87c0a1e87f59a20ef` | 巡回145追記54行を4b77315から実読。HQ巡回144・build-out0492対象84b7c96より後続。正規tracker/locator・担当/権限・最新照合日・owner/claim・過去検索log未取得。master v35 metadata更新 `2026-12-02T16:42:57.919Z`; 7 bounded rangesの部門検索結果は照会候補の範囲で、正規trackerを特定しない。照会文未送信。|
+| CORE | `bd8b5fe1e34e5c76843535586ddd642ed6fb5fbb` | `codex/returns/core.md` / `4fc3549d87fc681f274955cce306000664e82e58` | 巡回145追記24行を67801d2から実読。HQ巡回144・build-out0492対象3f5197fより後続。Windows原票11群・S01/queue/receiver owner/claim・CMD1020 issuer/全ACK未取得、BLOCKED維持。文書・空様式の整合は実機原票/受入ではない。|
+
+### 検証cutoffの訂正と境界
+
+巡回144時点のHQ feaff780の独立検証対象およびbuild-out 0492c3cの集約対象は、B1 a38036b・B16 5ecf01c・B51 94671e7・commercial 84b7c96・CORE 3f5197f。HQは限定した文書/参照を検証し、build-outは部門返却を集約したが、どちらもこれら文書が挙げる業務原票・実機状態を独立確認したとはしない。部門返却の自己点検結果を根拠に巡回145の新先端をHQ検証済み・集約済みへ拡張しない。B16はcutoff誤記を訂正しており、以前のb79ea30/0e0e810表記を現行の巡回144境界と混同しない。
+
+既存7 exact IDは01:50 JSTにread-onlyで再peek。6件enabled/active、1件disabled/finished、表示latest run/resultは7件ともcompleted・ID一致・failure=false、delivery unknown。12/03に観測したrunは少なくとも3件（51–100 1、15事業収益化2）。01:45のrun `5de971a4…` は「HQ」ではなくmetadata title「15事業の収益化推進」。全履歴/receipt/settings audit/宛先側重複照合は未取得。判定変更・PASS格上げなし。STOP/HOLD50維持、対外送信なし、job変更・新設・再有効化・手動実行・再送なし。

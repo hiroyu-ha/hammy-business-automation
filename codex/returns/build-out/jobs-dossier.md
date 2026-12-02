@@ -219,3 +219,15 @@ latestはpeekが返した最新表示で、全発火を網羅するとは限ら�
 この観測時点で12月3日JSTのrunが表示されたのは51–100（01:09）とHQ（00:45）の2 ID。残る4つの有効jobのlatest runは12月2日、disabled jobの最終表示は11月30日。表示された全latest runはcompleted・run/result ID一致。これで当日の全発火数や配信を確定しない。
 
 **不足を閉じる取得物:** 各既存IDの管理画面でrun history全件（run ID/予定・開始・終了/状態/result ID）、Delivery欄（宛先、配信状態、時刻、receipt/message ID）、Settings/変更履歴（状態・変更主体・時刻）。重複照合には宛先側の権威あるactivity/auditからscheduler run ID・安定業務ID/idempotency key・適用/重複/拒否結果の対応記録が必要。今回のpeekでは配信receipt、設定監査、宛先側重複記録はいずれも未取得。jobの新設・再有効化・改名・変更・手動実行・再送なし。
+
+## 2026-12-03 01:45 JST — 巡回145・同日再確認
+
+既存7 exact IDを再度read-onlyでpeek。状態は6件enabled/active、1件disabled/finishedで不変。最新run/resultは7件とも同じrun IDでcompleted、failure=false。全delivery status unknown。変化があったのはID `6b05900f418481918dd2d08bec65ef5a` で、job metadataのtitleは「15事業の収益化推進」。前回00:45 JST run `5de971a4-eb70-832d-ab59-b6514ba5ca34` の後に、01:45予定run `5dcfc877-4538-8324-8fa5-9e3ab9b2a90e` が表示され、開始01:41:08・終了01:44:05 JST。これで同IDについて12/03に観測できたrunは00:45と01:45の2つ（別run ID）。
+
+他6 IDのlatest表示は01:32記録と不変。51–100 ID `6b05b6cd1e708191a9afb52a252cdfbe` は12/03のrun `d8dc4b0d-1ef8-8329-aa7e-24c47b8289bb` completed（予定01:09:49/開始01:12:42/終了01:16:30 JST）。これを合わせ、今回の当日観測で確認できたrunは少なくとも3件（51–100の1件、15事業収益化の2件）。peekは全履歴を保証しないので当日の総発火数は未確定。
+
+01:32の前回追記およびそれを反映した巡回144文面で、`5de971a4…`を「HQ」jobと記した箇所があったが、job metadataのtitle確認により誤記と判明。正しくは15事業の収益化job。修正は本節と巡回145追記に反映した。全件のreceipt/recipient receipt、settings/deactivation audit、宛先側activityによる重複照合、完全run historyは引き続き未取得。必要管理画面の取得項目は上記01:32節に記載。jobの作成・変更・再有効化・改名・手動実行・再送なし。
+
+## 2026-12-03 01:50 JST — 巡回145・同日再確認
+
+既存7 exact IDをread-onlyで再peek。6件enabled/active、1件disabled/finished。前回01:45からlatest run/resultは変化せず、7件とも同一run ID・completed・failure=false、delivery unknown。12/03のrunとして今回の履歴で確認済みなのは少なくとも51–100 jobの `d8dc4b0d-1ef8-8329-aa7e-24c47b8289bb`、15事業収益化jobの `5de971a4-eb70-832d-ab59-b6514ba5ca34` と `5dcfc877-4538-8324-8fa5-9e3ab9b2a90e`。完全な発火履歴でないため総数は確定しない。重複・配送receipt・設定監査は未取得。前節に記録した管理画面の取得物が必要。job作成・変更・再有効化・手動実行・再送なし。
