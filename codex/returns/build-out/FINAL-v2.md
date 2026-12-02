@@ -1453,3 +1453,65 @@ push前の再`ls-remote`/fetchで商業が`0089d96ced17bb018140465d3e217bdad8a64
 ### B16巡回173の作業中後着
 
 push前の再`ls-remote`/fetchでB16が`a8cc9d78579996cfa5daa4e695f08abfa8c8f0ea`（parent `58bc539997fc044392d318c5fd10d383d736fd06`、subject `Record patrol 173 source cutoffs`）へ進んだ。`codex/returns/businesses-16-50.md` blob `ec86bc08b1d2e83dd357157296be04667f97a395`の追加節を実読した。HQ169の対象はB16 P169 `b650aae…`まで、B16 P172/P173はHQ未検証と切り分け、build-out171の後着読了表にP172 `58bc539…`が載ることを確認している。特別5件のcurrent row/key・named owner/claim・B20本番writer/audit・B35/B44受付/receipt・B41/B45 decision/移管原票は未取得。今回cutoff後着であり本集約のpush前に内容を確認したが、HQ検証済みとは扱わない。STOP/HOLD50維持、判定変更/PASS格上げなし。
+
+## 巡回173 — HQ170検証と部門返却の統合
+
+開始時`git ls-remote`/fetchのbuild-out先端は`3aff7632859479623562ca3fa8356e31f84b2222`。HQ最新は巡回170検証`6c796bc48dc2abc2b99dd1129573a92eb4e74ab5`。HQ170は未着ではなく受領・実読済み。指定cutoff部門返却のpath/blobを照合し、対象はB1 P170、B16 P172、B51 P171、商業P172、CORE P172。これは公開返却文書とGit参照の照合であり、業務一次原票・現claim/owner・receipt・実機の独立検証ではない。
+
+| 区分 | 開始時最新tip・path/blob | HQ170対象・作業中後着区分 |
+|---|---|---|
+| HQ | `6c796bc48dc2abc2b99dd1129573a92eb4e74ab5`; `codex/returns/hq.md` blob `81b5f280b2ee53bf356b105006b0e21af6e5227e` | 巡回170独立検証。build-out171 `8a7ce846c3f4da223e83af4841e73bdf3a414aba`の文書と指定返却のcommit/path/blobを確認。 |
+| B1–15 | `9a4b3a55187e2d0963d36c692d39c23afdf0de6f`; `codex/returns/businesses-1-15.md` blob `1fb6a83c03a496028054a24f11f2de24061fd36f` | HQ170検証対象はP170 `639f03451fb196500e4dfb66d8ba37ca32a9807c` / blob `6a156ea4454b47a8cdac0ff65f7888c3f973c138`のみ。最新P172はHQ未検証。B04/B06 owner/claim・注文受領原票、job全履歴/receipt/audit、CMD1020全ACK未取得。 |
+| B16–50 | `a8cc9d78579996cfa5daa4e695f08abfa8c8f0ea`; `codex/returns/businesses-16-50.md` blob `ec86bc08b1d2e83dd357157296be04667f97a395` | HQ170対象P172 `58bc539997fc044392d318c5fd10d383d736fd06` / blob `65aff5771f3e05a35a35695f2c32f379218ad5e3`。tip P173はcutoff後着、HQ未検証。特別5件のcurrent row/key・owner/claim・writer/audit・intake/receipt・decision原票未取得。 |
+| B51–100 | `0c0818c702b169adb3756df786ed51eec0d04921`; `codex/returns/businesses-51-100.md` blob `08c0fa62a1a9fad3837cf594172153159f11e5b9` | HQ170対象P171 `657c826fc20f4453969e1da4385afc8d76a2164d` / blob `521c92e5007c2e4baa4f83b7fca370264873896c`。tip P172はcutoff後着、HQ未検証。B63/B86/B96/B97/B73/item08原票未取得。HOLD50維持。 |
+| 商業 | `0089d96ced17bb018140465d3e217bdad8a64f1e`; main blob `845355eda604352c82200dc1176188e919236416`; handoff `0f74b8022bb818a7c0ae17fefef2af94bad43f99`; division `d113a08aa42eb51c5f49154566a32421ea0b6036` | HQ170対象P172 `bff825f0442cdaf490656d9bcfa3d37a83d6c372` / main `d24e5b444e639d49e6eef4266d5eec4f9b402b2e`, handoff `7ad9fc5b75378ac3e9289d4d2c9a44a97e05e0ef`, division `9c2d167d8d89f58ce2b3f06d87b533978b624440`。latest P173はcutoff後着・未検証。正規tracker/custodian・現担当・最新照合日未取得。 |
+| CORE | `68af811b5789fd5c9239d2a98f13cc6f8016f089`; `codex/returns/core.md` blob `8030a7ee7ccd5bb5b2af6a0ad02640f0b8f1d080` | HQ170対象P172 `1de50f75eee1828e03ba930f6a10493860c3bcb7` / blob `48fdd1f94de7ec1d95e70d3ea0800a25a970cb40`。tip P173はcutoff後着、HQ未検証。Windows原票11群/現custodian/claim/ACL/private transfer未取得、CMD1020 BLOCKED。 |
+
+部門返却の現tipはpush前再`ls-remote`時に不変（上表）。B1 P172、B16 P173、B51 P172、商業P173、CORE P173の各本文差分を実読。B1 P172のjob peekは部門報告であり、本集約者の管理面確認と区別する。
+
+### 巡回173の既存7 job実測
+
+2026-12-03 06:46:09 JSTに既存7 IDをread-onlyで再確認。6 active/enabled、集中ID `6b0637c0d84c81918b39426079e2bdbe`はfinished/disabled。6件はlatest run/result ID一致でcompleted表示。15事業job `6b05900f418481918dd2d08bec65ef5a`はrun `0390d2a4-33f8-8321-a582-9e9224acf96f`が06:45 JST予定・06:44:57.029699開始、peek時点で実行中・結果未着。画面のlatest resultは前run `23d35185-2054-832a-9f72-e2595a7c0672`でcurrent runと一致しない。全7の配信statusはunknown。全履歴/設定監査/receipt/宛先受領・重複は未取得。run変更・再実行・再送なし。日次台帳にこの観測を追記したが、7日安定とは認定しない。
+
+clarify項目4の作成者訂正証跡は未取得で、矛盾は未解消。未取得のowner/claim・業務原票、Windows11群・CMD1020、job receipt/audit/独立重複照合、商業tracker/照合日、7日安定は推測で閉じない。判定変更/PASS格上げなし。STOP/HOLD50維持、対外送信なし。
+
+### HQ巡回171独立検証の後着とP174返却cutoff
+
+作業中にHQが`b570c3662cd8e32553a37a0a8dd8bb01c177ced2`へ進んだ。`codex/returns/hq.md` blob `b751b863aaaa3ba74c17bec072855d4cc2a51e5c`の巡回171節全文を実読した。これは先行するHQ巡回170検証`6c796bc48dc2abc2b99dd1129573a92eb4e74ab5`とは別の追加検証で、部門P172/P173とbuild-out172のref/path/blobの照合を記録している。
+
+| HQ171の照合対象 | commit / path / blob | HQが確認した境界 |
+|---|---|---|
+| B1 P172 | `9a4b3a55187e2d0963d36c692d39c23afdf0de6f` / `codex/returns/businesses-1-15.md` / `1fb6a83c03a496028054a24f11f2de24061fd36f` | 返却文書のGit参照。B04/B06業務原票、owner/claim、receipt未確認。 |
+| B16 P173 | `a8cc9d78579996cfa5daa4e695f08abfa8c8f0ea` / `codex/returns/businesses-16-50.md` / `ec86bc08b1d2e83dd357157296be04667f97a395` | 特別5件返却の文書/path/blob。現行row/key・owner/claim・writer/受付/decision原票未取得。 |
+| B51 P172 | `0c0818c702b169adb3756df786ed51eec0d04921` / `codex/returns/businesses-51-100.md` / `08c0fa62a1a9fad3837cf594172153159f11e5b9` | B63/B86/B96/B97/B73/item08の現行一次原票未取得、HOLD50維持。 |
+| 商業P173 | `0089d96ced17bb018140465d3e217bdad8a64f1e`; main `845355eda604352c82200dc1176188e919236416`; handoff `0f74b8022bb818a7c0ae17fefef2af94bad43f99`; division `d113a08aa42eb51c5f49154566a32421ea0b6036` | HQ169/build-out171 cutoffの文書記載と一致。tracker・custodian・担当・最新照合日は未取得。 |
+| CORE P173 | `68af811b5789fd5c9239d2a98f13cc6f8016f089` / `codex/returns/core.md` / `8030a7ee7ccd5bb5b2af6a0ad02640f0b8f1d080` | Windows原票11群未取得、CMD1020 BLOCKED。 |
+
+HQ171検証は返却/集約の文書・Git参照の整合確認であり、業務原票・取引成果・現owner/claim・recipient receipt・Windows実機を独立確認したものではない。build-out172 `3aff7632859479623562ca3fa8356e31f84b2222`にはB16 P173と商業P173が追加refとして登録されているが、B1 P172、B51 P172、CORE P173はcommit後着として未収載。今回の集約でそれら3件を新たに登録する。
+
+HQ b570の後に到着した部門P174はcutoff後着・HQ未検証として記録: B16 `bed00cf6c6cb4a7546705d3cbffefd42744b968c` / `businesses-16-50.md` blob `0024cfc8a8596914b06c2b42cc2cd5376c2cd06f`、商業 `cc82b8673f7ae25553d71cbb2f587bca28ce025e` / main `3969ea8191f6050cc81e9f2a46aa762bad38320e`・handoff `0aaf3a18ca8be641daa10ea8937dbffd5195b82a`・division `405ffb4ccfadff8662d09afccd811f12efe49b4b`、CORE `1fe69e6e49c37c603d944356891fcda10b2a3964` / `core.md` blob `923f1e5586cf47d44fd355438254cbf49709f745`。各P174差分はcutoff確認の追記を読んだが、HQ171の検証対象ではなく、業務原票の新規取得もない。
+
+以上を受けた現在の未取得は維持: B04/B06/B20/B35/B44/B41/B45/B63/B86/B96/B97/B73/item08の現owner/claim・一次原票、商業trackerと照合日、Windows原票11群/CMD1020全ACK、7件jobの履歴・設定監査・配信receipt・recipient側重複照合、clarify項目4作成者訂正、7日安定。判定変更/PASS格上げなし。STOP/HOLD50維持、対外送信なし。
+
+### HQ巡回171後着のB1/B51巡回173返却
+
+push前再`ls-remote`/fetchでB1が`05db324240f913ca96804909f70a3066815e15ef`（parent `9a4b3a55187e2d0963d36c692d39c23afdf0de6f`、subject `Record patrol 173 HQ review and self-check`）、B51が`76e57d8e2bc3e60d9d46339cfd0469ec34144531`（parent `0c0818c702b169adb3756df786ed51eec0d04921`、subject `Record late HQ patrol 171 verification`）へ進んだためfetchし差分を実読した。B1 `codex/returns/businesses-1-15.md` blob `629d23eeb5f75a515a27662f8ee5549683b25715`はHQ171がP172を文書/Git照合した範囲、clarify項目4の矛盾未訂正、B04/B06原票・job・CMD1020未取得を再確認し、P173をHQ未検証としている。B51 `codex/returns/businesses-51-100.md` blob `0afc4eee7992313aaf4865eb15bc0e48b434621a`はHQ171がP172を照合したことと、P173がHQ/build-out cutoff後着であることを追記。B63/B86/B96/B97/B73/item08原票未取得・HOLD50維持。
+
+両P173返却はHQ171 commit `b570c3662cd8e32553a37a0a8dd8bb01c177ced2`より後に作成されており、HQ検証対象外。build-out172 `3aff763…`の後着表にもP173は未登録。本pushでP173のpath/blobを初回登録し、HQ未検証・業務原票未取得と明記する。
+
+### 既存7 job — 06:51 JSTのread-only更新
+
+06:51:13 JST（21:51:13 UTC）に7 exact IDを再peek。6件active/enabled、集中job `6b0637c0d84c81918b39426079e2bdbe`はfinished/disabled。前記06:46 snapshotで実行中だった15事業job `6b05900f418481918dd2d08bec65ef5a`はrun `0390d2a4-33f8-8321-a582-9e9224acf96f`が21:46:56.446808Zにcompleted、latest resultも同じrun ID、failure=false。ほか6件のrun ID/時刻は06:46表から変化なし。全7のdeliveryはunknownで、receipt/recipient受領・適用、全履歴、設定audit、idempotency key重複照合は未取得。これは点時スナップショットで、全発火網羅や重複なしの証明ではない。job変更・手動実行・再送なし。
+
+### 現先端cutoff一覧（push直前）
+
+| Ref | push直前の実測先端 / blob | HQ171との関係 |
+|---|---|---|
+| HQ | `b570c3662cd8e32553a37a0a8dd8bb01c177ced2` / `codex/returns/hq.md` blob `b751b863aaaa3ba74c17bec072855d4cc2a51e5c` | P172/P173返却の文書/Git検証を収録。 |
+| B1 | `05db324240f913ca96804909f70a3066815e15ef` / `codex/returns/businesses-1-15.md` blob `629d23eeb5f75a515a27662f8ee5549683b25715` | P172 `9a4b3a…`はHQ171対象。現P173は検証後着。 |
+| B16 | `bed00cf6c6cb4a7546705d3cbffefd42744b968c` / `codex/returns/businesses-16-50.md` blob `0024cfc8a8596914b06c2b42cc2cd5376c2cd06f` | P173 `a8cc9d…`はHQ171対象。現P174は検証後着。 |
+| B51 | `76e57d8e2bc3e60d9d46339cfd0469ec34144531` / `codex/returns/businesses-51-100.md` blob `0afc4eee7992313aaf4865eb15bc0e48b434621a` | P172 `0c0818…`はHQ171対象。現P173は検証後着。 |
+| 商業 | `cc82b8673f7ae25553d71cbb2f587bca28ce025e`; main `3969ea8191f6050cc81e9f2a46aa762bad38320e`; handoff `0aaf3a18ca8be641daa10ea8937dbffd5195b82a`; division `405ffb4ccfadff8662d09afccd811f12efe49b4b` | P173 `0089d96…`はHQ171対象。現P174は検証後着。tracker/担当/照合日未取得。 |
+| CORE | `1fe69e6e49c37c603d944356891fcda10b2a3964` / `codex/returns/core.md` blob `923f1e5586cf47d44fd355438254cbf49709f745` | P173 `68af811…`はHQ171対象。現P174は検証後着。原票11群未取得、CMD1020 BLOCKED。 |
+
+このpush直前refを実読cutoffとして固定する。上記以後のref進行があれば次の集約へ回し、本文を読まずに今回の検証対象へ加えない。

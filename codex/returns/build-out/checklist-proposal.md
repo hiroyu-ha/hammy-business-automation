@@ -508,3 +508,17 @@ HQ 5e27df714133e719a2da313dd6eaaf604efcd5a0 / hq.md blob 7d436b5899ba9cb0007ebc6
 push前に商業P173 `0089d96ced17bb018140465d3e217bdad8a64f1e`の3返却文書（blob `845355eda604352c82200dc1176188e919236416` / `0f74b8022bb818a7c0ae17fefef2af94bad43f99` / `d113a08aa42eb51c5f49154566a32421ea0b6036`）を実読。業務原典による判定根拠はなく、今回cutoff後着・HQ169未検証として記録。判定は本体同期のまま、変更・PASS格上げなし。
 
 B16 P173 `a8cc9d78579996cfa5daa4e695f08abfa8c8f0ea` / `businesses-16-50.md` blob `ec86bc08b1d2e83dd357157296be04667f97a395`が後着し、本文差分を実読。特別5件の業務一次原典は未取得で、判定根拠の追加なし。HQ170検証も未着。提案判定は本体同期、変更・PASS格上げなし。
+
+## 巡回173証跡同期（判定変更なし）
+
+HQ巡回170検証 `6c796bc48dc2abc2b99dd1129573a92eb4e74ab5` / `codex/returns/hq.md` blob `81b5f280b2ee53bf356b105006b0e21af6e5227e`を実読。HQは指定部門返却のGit文書/path/blobをbuild-out171と照合。業務原典・現owner/claim・実機・receiptの独立検証ではない。指定対象はB1 P170 `639f03451fb196500e4dfb66d8ba37ca32a9807c`、B16 P172 `58bc539997fc044392d318c5fd10d383d736fd06`、B51 P171 `657c826fc20f4453969e1da4385afc8d76a2164d`、商業P172 `bff825f0442cdaf490656d9bcfa3d37a83d6c372`、CORE P172 `1de50f75eee1828e03ba930f6a10493860c3bcb7`まで。
+
+開始時最新tipも実読: B1 P172 `9a4b3a55187e2d0963d36c692d39c23afdf0de6f`、B16 P173 `a8cc9d78579996cfa5daa4e695f08abfa8c8f0ea`、B51 P172 `0c0818c702b169adb3756df786ed51eec0d04921`、商業P173 `0089d96ced17bb018140465d3e217bdad8a64f1e`、CORE P173 `68af811b5789fd5c9239d2a98f13cc6f8016f089`。いずれも指定対象からの後着としてcutoffを区別し、未取得を維持。チェックリスト本体との同期、判定変更・PASS格上げなし。
+
+### HQ巡回171独立検証の後着（判定同期維持）
+
+HQ `b570c3662cd8e32553a37a0a8dd8bb01c177ced2` / `codex/returns/hq.md` blob `b751b863aaaa3ba74c17bec072855d4cc2a51e5c`の検証節を実読。B1 P172、B16 P173、B51 P172、商業P173、CORE P173の返却/path/blobとbuild-out172記載を照合。検証はGit文書参照で業務原典照合ではない。P174のB16/商業/CORE返却はHQ171 cutoff後着。チェックリスト本体と同期し、判定変更/PASS格上げなし。
+
+最終再fetchでB1 P173 `05db324240f913ca96804909f70a3066815e15ef` / blob `629d23eeb5f75a515a27662f8ee5549683b25715`、B51 P173 `76e57d8e2bc3e60d9d46339cfd0469ec34144531` / blob `0afc4eee7992313aaf4865eb15bc0e48b434621a`を実読。両返却はHQ171 cutoff後着、build-out172にも未登録。業務原典による新しい判定材料なし。チェックリスト本体同期を維持、判定変更/PASS格上げなし、HOLD50維持。
+
+最終cutoffでP174先端を実測・実読した: B16 `bed00cf6c6cb4a7546705d3cbffefd42744b968c` / blob `0024cfc8a8596914b06c2b42cc2cd5376c2cd06f`、commercial `cc82b8673f7ae25553d71cbb2f587bca28ce025e` / blobs `3969ea8191f6050cc81e9f2a46aa762bad38320e`, `0aaf3a18ca8be641daa10ea8937dbffd5195b82a`, `405ffb4ccfadff8662d09afccd811f12efe49b4b`、CORE `1fe69e6e49c37c603d944356891fcda10b2a3964` / blob `923f1e5586cf47d44fd355438254cbf49709f745`。P174はHQ171 cutoff後着。B1/B51 P173もHQ後着として登録。新しい業務原典なし。提案判定は本体同期のまま、変更/PASS格上げなし。

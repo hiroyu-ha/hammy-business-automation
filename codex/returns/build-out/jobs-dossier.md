@@ -556,3 +556,23 @@ Latest-only表示なので全発火履歴の網羅ではなく、配信receipt�
 巡回171集約時にジョブ管理APIの再照会は行っていない。上記は2026-12-03 06:14 JSTの同日最新read-only観測を参照した記録であり、巡回171の開始時点またはそれ以降の状態再実測ではない。状態変化・配信・重複を推測しない。
 
 巡回172集約でもjob管理面への新規照会は実施していない。B1巡回171返却（`5cc2f96c8ec33c9c9b0d9d48f37b6769acbec07d`）に記載された06:27 JST peekは部門報告としてのみ扱い、独立再実測に数えない。現在の独立スナップショットは上表の06:14 JST記録のまま。delivery receipt・全履歴・重複照合は未確認。
+
+### 2026-12-03 06:46 JST — 巡回173 read-only peek（既存7 ID）
+
+取得時刻は2026-12-02 21:46:09 UTC（2026-12-03 06:46:09 JST）。既存exact IDを各1回peek。6件active/enabled、集中job `6b0637c0d84c81918b39426079e2bdbe`はfinished/disabled。jobの変更・作成・再有効化・手動実行・再送なし。全件delivery unknown。
+
+| ID | 周期表示 | latest run ID / scheduled → started → completed (UTC) | latest result / 状態 |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | daily 09/15/21 JST | `c3b5b8f2-3ffc-8331-b861-48f003a4fccc` / 12-02 12:00 → 11:58:46.714322 → 12:01:52.870049 | result ID一致、completed、failure=false; active; delivery unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | hourly | `949642b3-9be0-8326-8ecb-af609fb62a2a` / 12-02 21:09:49 → 21:05:23.448039 → 21:08:31.134164 | result ID一致、completed、failure=false; active; delivery unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | hourly, November window ended | `5159a553-8018-8332-a65a-06faa58a1a75` / 11-30 14:00 → 14:01:48.171702 → 14:07:57.064694 | result ID一致、completed、failure=false; finished/disabled; delivery unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | daily 09:30/15:30/21:30 JST | `b45aece3-3484-8326-811a-2f88f4592fda` / 12-02 12:30 → 12:33:15.289739 → 12:37:07.667488 | result ID一致、completed、failure=false; active; delivery unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | daily 08:00 JST | `22178f02-ec7c-832b-badd-2929b36229ec` / 12-01 23:00 → 23:03:43.927149 → 23:07:45.190521 | result ID一致、completed、failure=false; active; delivery unknown |
+| `6b05ba93e590819189c44d2e0b766710` | daily 09/15/21 JST | `38266c06-2bec-832b-8776-73ec72620f1c` / 12-02 12:00 → 11:58:06.084966 → 12:00:16.923778 | result ID一致、completed、failure=false; active; delivery unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | hourly at :45 | current `0390d2a4-33f8-8321-a582-9e9224acf96f` / 12-02 21:45 → 21:44:57.029699 → in progress at peek | previous latest result remains `23d35185-2054-832a-9f72-e2595a7c0672` (created 20:50:07.452827Z, completed 20:50:07.763476Z), therefore result ID does not match current run; current outcome unavailable; active; delivery unknown |
+
+This is a point-in-time latest-run view, not full run history. The 15-business job's current run was still in progress; do not treat the older result as this run's result. No evidence for delivery/recipient receipt, schedule/settings audit history, full firing coverage, or duplicate/idempotency-key analysis. The latest-only peek does not establish duplicate absence. Needed closure material: each ID's full Run history and schedule/settings audit; per-run destination, receipt ID/status/time; recipient acknowledgement/application records; stable business/idempotency key comparison. The 06:39 JST peek stated in B1's return is a department-reported observation, distinct from this 06:46 independent read-only peek.
+
+### 2026-12-03 06:51 JST — 巡回173の結果再確認
+
+06:51:13 JST（21:51:13 UTC）に既存7 IDをread-onlyで再peek。6 active/enabled、集中jobはfinished/disabledで不変。15事業job `6b05900f418481918dd2d08bec65ef5a`はrun `0390d2a4-33f8-8321-a582-9e9224acf96f`が2026-12-02 21:46:56.446808 UTC（2026-12-03 06:46:56.446808 JST）にcompleted。latest result IDも`0390d2a4-33f8-8321-a582-9e9224acf96f`で一致、failure=false。残る6件のlatest run IDs/結果は06:46 JST表から変化なし。deliveryは7件全てunknown。全履歴、設定監査、宛先receipt/recipient受領、stable key重複照合は未取得。job操作なし。

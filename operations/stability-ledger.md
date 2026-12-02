@@ -671,3 +671,20 @@ B1巡回159返却（`businesses-1-15-return@036477b2afc2dea92a127ba561d85179ba3e
 
 - 本巡回ではjob管理面を独立再照会していない。前回記録の06:14 JST snapshotはその時点の観測として保持し、部門B1の返却文書にある後刻peekは部門報告であって本台帳の独立実測には加算しない。
 - 今日の発火網羅・receipt・重複独立照合に新しい証跡なし。過去日の後埋め・未来日の先埋めなし。7日連続の安定は認定しない。
+
+### 2026-12-03 06:46 JST — 巡回173の当日実測（read-only）
+
+- 時刻・入力: 2026-12-02 21:46:09 UTC / 2026-12-03 06:46:09 JST。既存7 exact IDを各1回peek。schedule状態は6 active/enabled、集中job `6b0637c0d84c81918b39426079e2bdbe` finished/disabled。
+- 発火・結果: 6件のlatest run/result IDは一致しcompleted表示。Hourly 15事業job `6b05900f418481918dd2d08bec65ef5a`はrun `0390d2a4-33f8-8321-a582-9e9224acf96f`がscheduled 21:45Z、started 21:44:57.029699Z、peek時点in progress（完了時刻/今回結果なし）。latest resultは前run `23d35185-2054-832a-9f72-e2595a7c0672`でcurrent runと不一致。runごとの詳細はjobs-dossier表を参照。
+- 網羅性: latest-only取得のため、当日全発火・全結果回収は未確定。未確認runを埋めない。
+- 配信・重複: 7件ともdelivery unknown。receipt/recipient受領・適用証跡なし。stable business/idempotency keyによる独立重複照合なし。重複有無は未確認。
+- 復旧・操作: 取得画面から復旧イベントは確認できず、未確認。read-only peekだけで、job変更・新設・再有効化・手動実行・再送なし。
+- 7日安定: 認定しない。全発火網羅、配信receipt、独立重複照合が不足。
+
+### 2026-12-03 06:51 JST — 巡回173結果回収の再確認（read-only）
+
+- 時刻・入力: 2026-12-02 21:51:13 UTC / 2026-12-03 06:51:13 JST。既存7 exact IDを各1回peek。
+- 発火・結果: 6 active/enabled、集中job `6b0637c0d84c81918b39426079e2bdbe` finished/disabled。前の06:46 peekで実行中だった15事業job `6b05900f418481918dd2d08bec65ef5a` run `0390d2a4-33f8-8321-a582-9e9224acf96f`はscheduled 21:45Z・started 21:44:57.029699Z・completed 21:46:56.446808Z。latest result IDが同一run IDに追いつき、completed/failure=false。残る6 IDはjobs-dossier記載のlatest completed runのまま。
+- 配信・重複: 全7 delivery unknown。宛先receipt/受領適用は未取得、stable keyによる独立重複照合なし。重複未確認。
+- 復旧・操作: 復旧event履歴は未取得。read-onlyのみでjob変更・新設・再有効化・手動実行・再送なし。
+- 7日安定: 認定しない。full firing history・receipt・重複照合が不足。
