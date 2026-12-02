@@ -570,3 +570,11 @@ Driveのtracker/責任/担当割当の限定title検索も、正規登録簿や�
 正規tracker、custodian、実担当割当、公式最新照合日は未取得のまま。要る原票・役割保持者・取得経路は主返却の巡回155表を参照。候補Sheet Drive owner permissionを業務担当とみなさない。照会文は送信しない。
 
 **やりのこしたことは？** HQによる `c41b6d2…` の独立検証と、正規tracker/custodian・実担当・公式最新照合日の権威原票取得。
+
+## 巡回156更新（2026-12-03 JST）
+
+主返却 `codex/returns/commercial-execution.md` の巡回156記録を参照。実測HQ先端は指定ce77ではなく巡回155 `7e5b03c…`。HQのcutoffは商業 `c41b6d2…`、build-out `339f135…`も同じ3blobを収載しており、この範囲の旧cutoff差は解消。現行自部門 `5ffb42e…` は両者の後続で、build-out/HQとも未収載・未検証。
+
+商業master v35、候補SheetのDrive owner権限metadataと日付見出し検索を再確認した証跡、範囲、未取得の正規tracker/custodian・担当割当・公式照合日を持つ役割と取得経路は主返却の巡回156表を参照。照会文は送信しない。
+
+**やりのこしたことは？** 最新自部門先端のHQ検証とbuild-out集約、権威あるtracker・担当割当・最新照合日の原票取得。
