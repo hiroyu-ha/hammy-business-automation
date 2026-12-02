@@ -383,3 +383,15 @@ HQ `a550b1a…` は現時点のfetchでも先端のまま。build-out `f1e63fa79
 Driveマスター全文と候補Dashboard全7タブを再確認したが、正規tracker・実担当・最新照合日は未取得。Dashboardの候補検索経路はあるが、正規trackerとの同一性は未確認。依頼先はtracker custodian/公式照合log閲覧権限者、owner/claim custodian、過去検索環境またはconnector auditの保管者。要る回答は、正式locator・tab/field/log・担当権限、原典上の日付（JST）、正規owner/claim台帳に基づく案件値なしの区分件数、過去のrange/query/time/resultを含む実行ログ。提出後、本部がsource authority・日付の意味・回答者権限・件数整合を確認する。各人名・locator・過去log保管者は未取得。
 
 照会文は完成済み下書きのまま送信しない。STOP/HOLD50維持。
+
+## 巡回144 — HQ検証・build-out cutoffと依頼経路の更新
+
+HQ `f0fd982ffc274ad21cc45dfea2851996c0cadc66` は商業 `3ed9ffa…` の返却本文blob `3561bff…` とhandoff blob `c897393…` を対象とし、限定master/候補sheet検索を実施したと記録する。正規tracker・実担当・最新照合日は未取得という所見。HQ最新返却 `84b7c96…` は対象外で、未検証。
+
+build-out `f9bfb2b4715bddc9dd92c24a5b0d3d5d9bd4435a` のFINAL-v2はblob `5490c1fbab3bff2a76251c166e8831f3727bf111`、619行。既読588行に追加31行を実読し累積全文確認した。巡回143集約は商業 `5f1ed30…` を収録し、HQ cutoffをa550と記録する。現行HQ f0fdは3ed9ffaを検証しているため、f9の3ed判定を更新する。5f1ed30・最新84bはHQ未検証のままで、f9の集約表に84bは含まれない。
+
+Drive商業masterを全文再取得。照合関連の原典・正規tracker・実担当割当は見つからない。候補Dashboardのbounded全grid searchは「照合日」0行、「照合」16行、担当関連9語各0行で無切り捨て。これらは検索範囲内の結果であり、正規表や別logの不存在を示さない。
+
+依頼項目と提出物は次の通り。① tracker custodian/公式log閲覧権限者が正規名称・locator・tab/field/log識別子、権限・役割を返す。② 同権限者が原典上の最新照合日をJSTで、参照元付きstatus-onlyで返す。③ 商業owner/claim custodianが正規台帳locatorを特定し、媒体の公式閲覧権限者が案件値なしの確認日・区分件数を返す。④ 過去実行環境/connector audit保管者が0/4検索のrange/query/time/resultを示す原ログを返す。実名、正規locator、日付、owner/claim台帳、過去log保管者はいずれも未取得。受領後、本部が原典権限、source一致、日付の意味/JST、件数整合を確認する。
+
+照会文は送信しない。STOP/HOLD50を維持する。

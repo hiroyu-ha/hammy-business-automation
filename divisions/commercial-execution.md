@@ -287,3 +287,11 @@ The commercial master was fetched again in full (99,845 characters / 418 lines; 
 - 前巡回の4ad時点で3ed9ffa未反映だった記録はその時点の事実。今回f1e集約で3ed9ffaは取り込まれた。一方、今回fetchで得た最新の商業返却 `5f1ed30` はf1eのregistry/FINAL-v2に記録されず、build-out未反映。
 - HQ巡回141の商業対象は33f3b5bの一行参照修正だけで、3ed9ffa・5f1ed30は対象外。HQ巡回142完了所見が到着するまで現返却は未検証として扱う。
 - Drive商業master v35、候補Dashboardを再確認。照合日原票、正規tracker、実担当は未取得。Dashboardは候補として到達可能だが正規性不明。依頼役割・必要原票・本部受領確認をhandoffへ更新。照会文は未送信。STOP/HOLD50維持、対外送信・job変更なし。
+
+## 2026-12-03 巡回144 — HQ・build-out・未取得項目の照合
+
+- fetch先端: HQ `f0fd982ffc274ad21cc45dfea2851996c0cadc66`、自部門 `84b7c96fd27486154aa637ca4806aa79668a09d7`、build-out `f9bfb2b4715bddc9dd92c24a5b0d3d5d9bd4435a`。
+- HQ返却 `codex/returns/hq.md` blob `36de55000486a6167ccba6582485f055fe92d740` は874行。既読835行＋今回差分39行を実読。巡回142の商業検証対象は3ed9ffaで、最新84b7c96は未検証。
+- build-out FINAL-v2 blob `5490c1fbab3bff2a76251c166e8831f3727bf111` は619行。既読588行＋今回差分31行を実読。巡回143集約は5f1ed30までを含むが、現84b7c96は未集約。build-out本文の古いHQ cutoff a550を、現HQ f0fdの所見で更新し、3ed9ffaはHQ検証済み、5f1ed30・84b7c96は未検証と区別。
+- 商業master v35、候補Dashboardの全7タブを再確認。「照合日」0行、「照合」16行、設定tab担当関連9語各0行。正規tracker・実担当・最新照合日は未取得。原票・持ち主役割・取得経路・本部確認条件をhandoffへ記録。
+- 照会文は送信しない。STOP/HOLD50維持、対外送信・job変更なし。
