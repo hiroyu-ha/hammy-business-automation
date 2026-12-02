@@ -929,3 +929,46 @@ STOP/HOLD50維持。対外送信なし。job変更・新規作成・再送、che
 ### やりのこしたこと
 
 **やりのこしたことは？** B63/B86/B96/B97のoverlay原本・revision history・適用判断、現owner/claim台帳と正規原票は未取得です。1e598から今回の更新に至る後続差分はHQ未検証です。50事業の最新status/確認日/source/next action、job receipt/audit等も未取得です。権限ある持ち主から証跡を得た後の独立検証が残っています。依頼文面は送信していません。
+
+## HQ巡回133反映・自己点検 — 2026-12-02 JST
+
+### 実読した資料と範囲
+
+作業開始時に `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行。取得後の先端はHQ `codex/hq-return@10f6ea4a0b30d7cdfb193dedd007e22ffa477a51`、当部門 `codex/businesses-51-100-return@aa6b4559cb0f59db4dbf5596e15641a34832a59`、build-out `codex/build-out@5c325db841737761c061c1748953d5f5b61754e5`。
+
+| 実読資料 | 読めた範囲 |
+|---|---|
+| `codex/returns/hq.md` at HQ `10f6ea4a0b30d7cdfb193dedd007e22ffa477a51` (blob `8a135eee34e1da72d1f6dc3533d4107f63154c7d`) | 全684行。特に巡回132節（662–684行）の当部門行、対象commit、検証結果と限界を照合。 |
+| `codex/returns/businesses-51-100.md` at dept `aa6b4559cb0f59db4dbf5596e15641a34832a59` (blob `cd4baee1acf0f4e5c40d2fec745697ad1ecc34d8`) | HQ検証履歴とB63/B86/B96/B97のowner・取得経路を記す巡回132節（898–933行）、および履歴の先行記載を照合。 |
+| 当部門返却の差分 `1e598519bab2624f62f52f4af63219564b8ddcdd` → `aa6b4559cb0f59db4dbf5596e15641a34832a59` | `codex/returns/businesses-51-100.md` の全差分（36行追加、1行削除）。HQ対象との差を確認。 |
+
+### HQ検証範囲の時点訂正
+
+| 対象 | 今回確認した状態 | 限界 |
+|---|---|---|
+| `32ebec163f727e69b933ff67178ce26bc987b5cb` | 以前のHQ巡回123/124/129によるjob単一ID限定とB63/B86/B96/B97未確定扱いの限定修正確認を維持。 | 50事業全体、原票、owner/claim、receipt/auditの取得・確認ではない。 |
+| `d9c269177a90290908011b873a5d0bf76a6ca2b7` | HQ巡回129の「一致（請求・索引の範囲）」を維持。 | 索引上の版割当・請求記載の検証。4件のoverlay本文・履歴・適用原票や現owner原票は未取得。 |
+| `95e3bb9d106cc75e3b39d9f9ed9fdc81e819b7c3` / `923f2113ee3ce78599c24e2bbedb87c63a8050fb` | HQ巡回130の「要更新」と巡回131の「一致（時点付き自己点検）／後続所見追記要」を区別して維持。 | 文書上の時点・範囲の検証であり、業務原票の検証ではない。 |
+| `1e598519bab2624f62f52f4af63219564b8ddcdd`（`923f211`から38行差分） | HQ `10f6ea4…` の巡回132は当部門の実返却blob `5d51b1bc40b06dac6d5ff0baf429ad43efe87dba` を読み、**一致（文書範囲）**と判定。d9c269の限定確認、95e3の要更新、923f211の時点付き範囲を分け、現行owner/原票等の未取得を維持した点が対象。 | これは文書記録と差分の限定検証。overlay原本・revision history・適用判断、現owner/claim、50事業の現況、job receipt/auditを取得した判定ではない。 |
+| `1e598` → 現返却 `aa6b4559cb0f59db4dbf5596e15641a34832a59`（36行追加・1行削除） | HQ `10f6ea4…` の巡回132対象は `1e598` まで。現返却のこの後続差分は同HQ検証に含まれず、**未検証**。本節も追加後は未検証扱い。 | 既存HQ所見の転記・更新であっても独立検証済みとはしない。 |
+
+**訂正:** 巡回132節にある「923f211→1e598はHQ独立検証未了」という記述は、現在の検証状態としては旧情報です。HQ巡回132が同差分を「一致（文書範囲）」と確認した事実を上表に追記します。過去時点で未検証だったという履歴自体は変更せず、その後の限定検証と原票未取得を分けます。`1e598`以後の当部門差分が未検証である点は継続します。
+
+### B63・B86・B96・B97の原票・現owner再確認
+
+HQ `10f6ea4…` に新たなoverlay原本、履歴、適用判断、現owner/claimの個別証跡や担当者名はありません。従って前節の具体的なDrive ID・必要証跡・役割別取得経路は探索情報のままで、取得済み情報へ格上げしません。現ownerの氏名・アカウントは未特定で、照会も未送信です。
+
+| 事業 | 未取得の原典 | 持ち主・取得経路（最新確認） |
+|---|---|---|
+| **B63** | v81 JSON行63のv54 overlay本文とrevision ID/日時、index行63の適用判断、v69/v78との関係、現owner/claim台帳行、doc_convert v2の正規repo/commit/hashと元資料locator。 | HQ/portfolio overlay-index custodianに版・履歴・適用根拠を特定依頼。HQ/事業owner台帳custodianから現ownerを特定し、現owner/doc_convert custodian経由で許可済みread-only Drive/repo原票を取得。担当者名・アカウント未取得。 |
+| **B86** | v81行86のv41本文とrevision、audit86_v40、v43 priority/matrixのB86行、v41がv40 semantic HOLDを継承しv43 P3とする適用判断、現owner/claim台帳行。 | HQ/portfolio overlay-index custodianにv41/v40/v43の結合根拠を依頼。HQ/事業owner台帳custodianが現ownerとsemantic QA記録custodianを特定後、各原本・revisionをread-only取得。担当者名・アカウント未取得。 |
+| **B96** | v81行96のv43 matrix/overlayとB96行・履歴、audit96_v26、queue v34のB96行と版対応record、現owner/claimおよび実環境受入原票。 | HQ/portfolio matrix custodianにv43行96・履歴を依頼。HQ/事業owner台帳custodianが現ownerと受入記録custodianを特定後、v43/v26/v34の正規locator・行ID・revisionをread-only照合。担当者名・アカウント未取得。 |
+| **B97** | v81行97の正式overlay/直接実装原本と履歴、commit/tag/hash、acceptance record、private correction candidateの採否判断record。 | HQ/portfolio overlay-index custodianとHQ/事業owner台帳custodianに現実装owner・受入責任者・candidate保管者の特定を依頼。承認済み非公開経路で原本・registry/hash・判断recordを照合。担当者名・アカウント未取得。 |
+
+全4件で原票・owner原票とも未取得のままです。Drive IDやv81索引の記載を現行版の証明に読み替えていません。依頼文面は送信していません。
+
+STOP/HOLD50維持。対外送信なし。定期jobの変更・新規作成・再送、商業実行、checklist判定変更なし。顧客非公開情報、個人情報、認証情報を追記せず、「移行済み」「完了」とする記載も追加していません。
+
+### やりのこしたこと
+
+**やりのこしたことは？** `1e598`後の当部門返却差分（今回の巡回133追記を含む）に対するHQ独立検証、B63/B86/B96/B97のoverlay原本・履歴・適用記録と現owner/claim原票の権限ある経路での取得、その後の版・owner確定が残っています。50事業の最新status/確認日/source/next action、job receipt/audit等も原票未取得です。依頼文面は送信していません。
