@@ -872,3 +872,47 @@ clarify `codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / `cod
 検証範囲は各返却差分・記載参照先・限定したDrive原典・CORE様式。未検証/未取得は、指定5部門先端のbuild-out反映、1–15/COREの後着巡回142差分集約、7 jobの現在状態/完全履歴/送達receipt/audit/下流重複、B04/B06・B20/B35/B44/B41/B45 owner/claimと業務原票、B63/B86/B96/B97 linked overlay履歴・採否decision、B73現行仕様/adapter/deploy/I-O、商業tracker照合日の権威原票、CMD1020全ACK、Windows原票11群。チェックリスト判定変更なし。STOP/HOLD50維持、対外送信なし、job変更・新設・再実行なし、mainへpushなし。
 
 **やりのこしたことは？** build-outに指定5部門先端を正しく反映したか修正・再確認すること、1–15/CORE巡回142差分の集約、未取得の業務原票・job履歴/receipt/audit・全ACK・商業照合日・Windows原票11群の権威ある取得、clarify項目4の作成者訂正と訂正後確認が残る。
+
+## 独立検証 — 巡回144（2026-12-03 JST）
+
+### 取得先端・検証対象
+
+開始時に `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行し、その時点の現先端を基準にした。build-outは `codex/build-out@f9bfb2b4715bddc9dd92c24a5b0d3d5d9bd4435a`（親 `f1e63fa7964ce5476dcfe70a22670dbf10022646`）。部門返却の実ファイルblobは次のとおり。
+
+| 対象 | fetch時のブランチ先端 | 返却ファイル / blob | この検証で読んだ範囲と結果 |
+|---|---|---|---|
+| 事業1–15 | `a38036bd7390c0324c051c9a6df0081d29fd18a8` | `codex/returns/businesses-1-15.md` / `9d04a6194c7fa50013279ba983770eb593ad9380` | `499192a`からの巡回143追加差分41行を実読。build-out巡回142/HQ巡回141のcutoff、B04/B06とCMD1020等の未取得留保を今回の独立確認済み原票と混同しない書き方である。外部master・業務原票についてはこの巡回で再取得しておらず、記載された過去検索・job peekを独立実測とは認定しない。 |
+| 事業16–50 | `5ecf01c048e1b663eec1a7da052a0ed3d83712d8` | `codex/returns/businesses-16-50.md` / `6bfda92c49122f6c22a37ba307b24d651a6a5d9e` | `0e0e810`からの巡回143追加差分35行を実読。build-out/HQ cutoffとの差、限定検索と原票不存在の区別、B20/35/44/41/45の未取得原票・行為者が記録されている。Drive検索ログやnamed owner/claimは本検証で独立取得していない。 |
+| 事業51–100 | `94671e7112da9b285677ae8ee5702a22046912e5` | `codex/returns/businesses-51-100.md` / `4c3cef4eb2d32dc5110026cabc608cc35543ddf5` | `931abdb`からの巡回143追加差分32行を実読。参照されたv81 snapshot/overlayの記載と、その古い時点・未取得範囲の留保は区別されている。B63/B86/B96/B97の完全履歴・採否・owner/claim、B73現行仕様・配備・claim、全50件item 08一次記録は未取得。HOLD50維持。外部Drive原本は今回再取得していない。 |
+| 商業実行 | `84b7c96fd27486154aa637ca4806aa79668a09d7` | `codex/returns/commercial-execution.md` / `11aac952cd19786305edb9be3e3dba2a10f037a1`（関連handoff `commercial-owner-handoff.md` / `beb72775e561577b4fa8ba6a7c180e6eed0fcbf4`） | `5f1ed30`からの巡回143追加差分を実読。記載上、Drive商業master v35全文と候補Dashboard 7 tabの限定検索を実施したとする一方、正規tracker・実担当・最新照合日は未確定、照会は未送信。検索範囲・記録内容と未取得の区別は保たれている。今回のHQは外部Drive原本を再取得しておらず、検索結果・modified時刻を独立再現していない。 |
+| CORE | `3f5197fa2249c8af980fe1a92b3fa8ff654baf4e` | `codex/returns/core.md` / `7abbdb13cd6b196776bab93fa93c5e6e09d773a1` | `8f71903`からの巡回143追加差分31行を実読。CORE文書・空様式の整合確認と、Windows実機原票11群/current owner/claim・job receipt等の未取得を区別し、CMD1020 BLOCKEDを維持。今回、Windows実機・非公開原票は取得していない。 |
+
+5件とも指定された旧SHAは現在先端の祖先であり、今回の追加差分が各返却ファイルに存在することを確認した。これは差分・記載範囲の文書検証であって、部門の外部原典検索や実業務の独立証明を意味しない。各返却の主張を過去の自己点検結果として扱い、未取得を取得済みへ読み替えていない。
+
+### build-out最新集約の原典照合
+
+build-out `f9bfb2b…` の `codex/returns/build-out/FINAL-v2.md`（blob `5490c1fbab3bff2a76251c166e8831f3727bf111`）、`codex/sessions/registry.md`（blob `4572ec804f7f4a7c4e0d3a6c0bdd5d254057878d`）、`codex/returns/build-out/jobs-dossier.md`（blob `3d8b5837024b15ce57fd41cf3225ad7299bde010`）を読んだ。FINAL-v2/registryの巡回143表はbuild-outの取得cutoffを2026-12-03 01:24 JSTとし、次の巡回142部門返却を記録している: B1–15 `499192a`、B16–50 `0e0e810`、B51–100 `931abdb`、商業 `5f1ed30`、CORE `8f71903`。同表はHQ `a550b1a`（巡回141）を参照し、当時の独立検証が現行でないこと、ジョブpeekのdelivery unknown・重複未照合・7日安定未成立、各未取得項目を明記する。内容は登録表と当該時点の部門返却記録に整合するが、今回fetchした現先端とは異なる。
+
+| 対象 | build-out巡回143 cutoff | 今回fetchした現先端 | 判定 |
+|---|---|---|---|
+| B1–15 | `499192a` | `a38036b` | 巡回143自己点検は未反映 |
+| B16–50 | `0e0e810` | `5ecf01c` | 巡回143追加返却は未反映 |
+| B51–100 | `931abdb` | `94671e7` | 巡回143追加返却は未反映 |
+| 商業 | `5f1ed30` | `84b7c96` | 巡回143追加返却は未反映 |
+| CORE | `8f71903` | `3f5197f` | 巡回143追加返却は未反映 |
+
+従ってbuild-out f9bの巡回143集約は、自ら記した巡回142 cutoffの集約記録として確認できるが、巡回144時点の5最新返却を集約済みとは扱えない。build-out本文の01:24 JST peek（6 enabled/1 disabled、表示run完了、delivery unknown等）は保存された当時観測として記録し、今回のlive peek/最新状態として再利用していない。安定7日、下流重複なし、配達・受領は認定しない。
+
+### clarify返却02・項目4
+
+`codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8` の `codex/returns/02-history-jobs-cmd1020.md` blob `5fdb5184cf707299728e1dd0c491df254c274f7a` を再確認した。本文の4節はbranch/tip確認済みとし、末尾の未取得一覧には項目4を残している。対象パスのGit履歴は初回返却とd07の更新までで、矛盾行を訂正した後続commitはない。したがって記録矛盾は継続・未解消。本文に書かれたtipの私的原典を今回独立に再取得したとは扱わず、項目4を解消済みとは判定しない。
+
+### 検証境界・未取得
+
+今回検証済み: build-out f9bのFINAL-v2/registryに記された巡回143集約cutoffと未取得留保、5部門返却の巡回143追加差分の存在・記載範囲・旧cutoffとの関係、clarify返却02のGit上の現blobと訂正commitの有無。
+
+未検証/未取得: 5部門巡回143先端のbuild-out集約、今回再取得していないDrive master/候補シートと各部門の元検索ログ、現owner/claim・個別業務原票、B63/B86/B96/B97の全revision・正式採否、B73現行仕様と配備/I-O、商業trackerの権威ある最新照合日、Windows実機原票11群/CMD1020全ACK、既存7 jobの完全履歴・delivery/recipient receipt・設定監査・下流重複の独立照合、7日連続安定記録、clarify項目4の作成者訂正と訂正後の私的原典確認。
+
+判定変更・PASS格上げなし。STOP/HOLD50維持。ジョブ変更・新設・再有効化・手動実行・再送なし。対外送信なし。mainへpushなし。
+
+**やりのこしたことは？** build-outへ5部門の巡回143返却を正しい先端/blobで反映し、その後のHQ独立検証cutoffを明記すること、列挙した権威ある未取得原票と7日安定記録を取得して照合すること、clarify返却02項目4の作成者訂正後に原典を確認することが残る。
