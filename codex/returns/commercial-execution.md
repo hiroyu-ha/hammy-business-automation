@@ -1331,3 +1331,17 @@ HQ167・最新構築79c・商業747のいずれにも正規tracker、実担当�
 本部の責任分担/ACL台帳と商業tracker本体は今回未取得。役割保持者・tracker名・実担当者・日付は未取得のまま。照会文は既存下書きのみで送信していない。STOP/HOLD50維持、対外送信・応募・投稿・納品なし、定期job変更・新規作成なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？** 商業返却747のHQ独立検証が残る。HQ167 cutoffではe34までが文書/Git照合対象で、747は後着。実custodian/責任表管理者の特定、正規tracker登録・現担当原票・公式最新照合日原票の取得と本部照合も未了。照会文は未送信。
+
+## 巡回170 — HQ168検証・構築168集約の反映（2026-12-03 JST）
+
+開始時の`git ls-remote`で実測しfetchした先端: HQ `8d9b4b2c9b5f3f010762f7c9705b5ee2636ba248`、build-out `750e7e3c239a374692da0e613a402d7284282a3c`、commercial `f88c8b9607862c81b211709fe01d12e82c6752e5`。fetch後のremote-tracking refsと一致した。HQ `codex/returns/hq.md` blob `5ff7c142add7c28edf24a56defecd04df07e1919`、build-out `codex/returns/build-out/FINAL-v2.md` blob `78f4f06b113f6fe2d8723499c2c66e98e4d91286`と`codex/sessions/registry.md` blob `2169e455d03495d257f7a6ea00c621ba7c5fdfcb`の巡回168箇所を実読した。
+
+HQ168はcommercial `747f9801871071c6b4ed3c27b71c108ac5cf4510`のmain blob `499791f3f636625377a9be28efe6aa14a796cb91`、handoff blob `40bbd0e076e3d0ac71bf3ab3b03990e678dae4a2`、division blob `d56cf8b976e9ef54f7f7d49a5df6052b930a7ce0`を文書/Git参照範囲で照合対象に含めている。これは正規tracker・担当割当・照合日などの業務原票や実画面の検証ではない。
+
+構築168集約`750e7e3`のFINAL-v2は、HQ168後着の照合と商業 `f88c8b9`（main `e4a369ff6c745d39993ff50e03898ef2836f669c`、handoff `6ea67fc1375fcd811805a25490442ca5a676dc17`、division `9447061647090436a9ee2fc678ef95fde6095f50`）を追加fetch後着として記録している。従って747はHQ168の文書/Git検証範囲内、現tip f88はHQ168 cutoff後着でHQ未検証だが、構築168集約の後着表には記載済み。HQ検証済みと構築への登録は区別する。
+
+未取得項目と経路を維持する: (1) 正規tracker/custodianは本部の責任分担・ACL台帳管理者が実custodianを特定し、正規登録locator・tab/field/log ID・権限根拠を取得する。(2) 実担当者は責任表管理者/custodianから有効期間・範囲付きの現行割当原票を取得する。(3) 公式最新照合日は正規trackerの日付field/log閲覧権限者からread-onlyの原記録locator・日付・timezone・field定義を取得する。いずれも原票・実名・tracker登録・日付は未取得。照会文は送信していない。
+
+STOP/HOLD50維持、判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。定期job変更・新規作成・実行・再送なし。
+
+**やりのこしたことは？** 商業f88のHQ独立文書/Git照合、正規tracker/custodian・現担当・公式最新照合日の原票取得と本部照合。照会文は未送信。

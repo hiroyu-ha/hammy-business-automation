@@ -554,3 +554,13 @@ HQ167は商業`e34db85`を文書/Git参照で照合し、業務原票は確認�
 取得経路: 本部の責任分担/ACL台帳管理者から実custodianを特定し、正式tracker登録・locator・tab/field/log ID・権限根拠を取得する。責任表管理者/custodianから有効期間付き担当割当原票を取得する。正規trackerの日付field/log閲覧者からread-onlyで原典locator・日付・timezone・field定義を取得し、本部が正規性と権限を照合する。実名・tracker名・日付未取得。照会文未送信。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし。
 
 **やりのこしたことは？** 商業747のHQ独立検証、実custodian・担当割当・正規tracker・公式照合日の原票取得と照合。構築巡回168集約も未着。
+
+## 巡回170 更新 — HQ168・構築168
+
+開始時に`git ls-remote`で実測後fetchしたrefはHQ `8d9b4b2c9b5f3f010762f7c9705b5ee2636ba248`、build-out `750e7e3c239a374692da0e613a402d7284282a3c`、commercial `f88c8b9607862c81b211709fe01d12e82c6752e5`。HQ `hq.md` blob `5ff7c142add7c28edf24a56defecd04df07e1919`、FINAL-v2 blob `78f4f06b113f6fe2d8723499c2c66e98e4d91286`、registry blob `2169e455d03495d257f7a6ea00c621ba7c5fdfcb`を実読した。
+
+HQ168は商業747の3 path/blob（main `499791f3f636625377a9be28efe6aa14a796cb91`、handoff `40bbd0e076e3d0ac71bf3ab3b03990e678dae4a2`、division `d56cf8b976e9ef54f7f7d49a5df6052b930a7ce0`）を文書/Git範囲で検証。構築168の後着表は現tip f88と3 blob（main `e4a369ff6c745d39993ff50e03898ef2836f669c`、handoff `6ea67fc1375fcd811805a25490442ca5a676dc17`、division `9447061647090436a9ee2fc678ef95fde6095f50`）を登録している。f88はHQ168後着でHQ未検証。両方ともtracker等の業務原票確認ではない。
+
+正規tracker/custodianの原票は本部責任分担・ACL台帳管理者からcustodian特定とlocator/tab/field/log ID・権限根拠を取得する。実担当者は責任表管理者/custodianから有効期間付き割当原票を取得する。公式最新照合日は正規trackerの日付field/log権限者からread-only locator・日付・timezone・field定義を取得する。三項目とも未取得。照会文未送信。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし。
+
+**やりのこしたことは？** f88のHQ独立検証と、正規tracker/custodian・現担当・公式最新照合日の原票取得・本部照合。
