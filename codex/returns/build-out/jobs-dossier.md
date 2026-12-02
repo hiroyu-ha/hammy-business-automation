@@ -484,3 +484,22 @@ peek時刻は05:07 JST。latest_resultは各latest runと一致し、failure表�
 新しい差分はB51–100 job `6b05b6cd1e708191a9afb52a252cdfbe`: latest runが前回の`107f9588-60c0-8322-abbb-b13e144e3045`から`f5378273-ee14-832f-880a-2096a7c8d431`へ更新。scheduled `2026-12-02T20:09:49Z`、started `20:09:10.533968Z`、completed `20:12:51.937562Z`。次回予定は2026-12-03 06:09:49 JST。残る6件は前記表のlatest runと一致（6b05900f run `3411eca3-4784-8331-ab01-e349ff571bcb` completed、他5件も記録済みlatest run completed）。新たに表示されたrunもlatest-onlyの`completed` statusであり、配信・recipient受領・業務成功の証拠ではない。
 
 全run履歴、対象日の発火網羅、receipt、settings audit、宛先側受領・適用・冪等キー重複監査は未取得。閉じるには各既存jobの管理画面Run history全履歴、schedule/settings change audit、delivery receipt（宛先・message/delivery ID・時刻・status）、recipient側受領/適用と重複auditが必要。発火全件なし・重複なしとはしない。
+
+
+## 2026-12-03 05:40 JST — 既存7 IDのread-only再確認（巡回167）
+
+`automations_peek`で既存7 IDを1件ずつ読み取り専用で確認。観測時刻は2026-12-02 20:40:02 UTC（2026-12-03 05:40:02 JST）。`last_run.recorded_status=completed`で、表示されたlatest resultのrun IDは各last run IDと一致。各latest resultのfailure表示はfalse、delivery statusは全件`unknown`。下表は管理面の最新run表示だけであり、実行結果内容の業務妥当性・全履歴・受領・配信は証明しない。
+
+| 既存ID | 画面上の周期・状態 | latest run ID (UTC scheduled → started → completed) | 次回表示 (JST) |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | 毎日09:00/15:00/21:00、active/enabled | `c3b5b8f2-3ffc-8331-b861-48f003a4fccc` (12-02 12:00 → 11:58:46.714 → 12:01:52.870) | 12-03 09:00 |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | 毎時、active/enabled | `f5378273-ee14-832f-880a-2096a7c8d431` (12-02 20:09:49 → 20:09:10.533 → 20:12:51.937) | 12-03 06:09:49 |
+| `6b0637c0d84c81918b39426079e2bdbe` | 11月集中の毎時、finished/disabled | `5159a553-8018-8332-a65a-06faa58a1a75` (11-30 14:00 → 14:01:48.171 → 14:07:57.064) | なし |
+| `6b0613a89ce081918c5eafe9357893c6` | 毎日09:30/15:30/21:30、active/enabled | `b45aece3-3484-8326-811a-2f88f4592fda` (12-02 12:30 → 12:33:15.289 → 12:37:07.667) | 12-03 09:30 |
+| `Automation_ef584e3760788191bc70294b263500b4` | 毎日08:00、active/enabled | `22178f02-ec7c-832b-badd-2929b36229ec` (12-01 23:00 → 23:03:43.927 → 23:07:45.190) | 12-03 08:00 |
+| `6b05ba93e590819189c44d2e0b766710` | 毎日09:00/15:00/21:00、active/enabled | `38266c06-2bec-832b-8776-73ec72620f1c` (12-02 12:00 → 11:58:06.084 → 12:00:16.923) | 12-03 09:00 |
+| `6b05900f418481918dd2d08bec65ef5a` | 毎時45分、active/enabled | `3411eca3-4784-8331-ab01-e349ff571bcb` (12-02 19:45 → 19:46:26.711 → 19:48:55.668) | 12-03 05:45 |
+
+時刻の列はすべてUTC（秒以下はAPI表示を短縮）。取得時点では12月3日付のlatest runは7 IDいずれにも表示されず、当日発火の確認はなし。これはlatest-only情報であり、当日全履歴を網羅した結果ではないため「当日発火なし」と断定しない。run重複はrecipient側stable business/idempotency keyで独立照合しておらず未確認。配信receipt、recipient受領/適用記録、schedule/settings変更履歴、全run historyも未取得。閉じるには既存7 IDの管理画面Run history・settings audit・delivery/receipt画面と、宛先側run/message IDおよび冪等key監査が必要。
+
+作業はpeekのみ。job新設・変更・改名・再有効化・手動実行・再送なし。

@@ -443,3 +443,18 @@ HQ巡回164 `codex/hq-return@843e49c1891b72ccb91f15810cb35a764567e71f`（`codex/
 HQ Patrol165 `codex/hq-return@c4d6d10b3e698f3d886621c0e514a308bca42588`と部門現先端B1 `a8634424d6ddd0d1e3feb59e02d3cf0b15a1e273`、B16 `c41b974a07f1a99f01a5976c4750127f8f5ce5be`、B51 `98b782bc1641b062e737e284f2850175b3515cee`、商業`41484e5fba74f0de208d7b9b1bd30e3375863bb9`、CORE `a7e53faafb1ab26a4f425af0a9e846e12ef63264`の追加本文を実読。path/blobと要約はFINAL-v2巡回166表、全refは登録簿に記載。新しい業務原典の提示なし。現行本体判定を維持し、判定変更・PASS格上げなし。STOP/HOLD50維持。
 
 push前再fetchで届いた後続tip（B1 `8a55a06ef430f84d5d46480d7149ffd3f350de94`、B16 `bb79b9dfcb2c521c4149a2ef9287a4baf735a574`、B51 `78732b5ce7dd98475bae7717dc5deda3dac17804`、商業`31f339f5d75274bc216228497fadc0eb368376a7`、CORE `c03275e3a591c17e348ff46c3037c11988a9d97b`）の追記も実読。要旨とpath/blobはFINAL-v2巡回166の後着表、全commitはregistryに記録した。追加原典なし。チェックリスト本体の現判定を同期状態のまま維持し、判定変更・PASS格上げなし。HQ165で検証済みとは扱わず、STOP/HOLD50維持。
+
+
+## 巡回167 — 証跡参照同期（判定変更なし）
+
+開始時`git ls-remote`/fetchで実測したbuild-out `c64b328102f8db6c8de745a5781a40ed29ea3d28`、HQ `0ba14c77bcf84bd650d486f57edc4ddc4b0ca8a7`、B1 `751e43f917fb99b5f321166bcd1981d8e30cfc5a`、B16 `6bd7a733d7aadfef7de487dceaba778599fcffcb`、B51 `cccb4a671c11deff563f43caba8109a3e6ca653e`、商業`e34db8513bba73f6988d76e2fbfe713c66f8ef64`、CORE `1951321dfb0046b3e2433bbb9e60234fdc2e614b`の返却本文/path/blobを実読した。HQ巡回166はbuild-out c64と当時の部門巡回166先端を文書/Git参照で照合したもの。現部門先端はHQ cutoff後着。原典確認は増えていない。
+
+本体判定に対する提案は現行同期のまま維持し、項目状態の独自変更・PASS格上げは0件。今回追加するのは参照証跡だけ: registryとFINAL-v2の「巡回167 — HQ巡回166と部門返却の登録/集約」節、HQ `codex/returns/hq.md` blob `b603956fc34252377a3ec0db7b2b05331543d8de`、各部門返却はFINAL-v2の巡回167表に記録したtip/path/blobを参照。
+
+STOP/HOLD50維持。
+
+### 巡回167後着ref同期 — HQ167検証範囲／部門168後着（判定不変）
+
+HQ `ed123faff1e4a714f046f54623a56fc914720992` / `codex/returns/hq.md` blob `699e08c72200efbda6440f8838de2c0ec5b02526`の巡回167を実読。B1 `751e43f…`、B16 `6bd7a73…`、B51 `cccb4a6…`、商業`e34db85…`、CORE `1951321…`の文書/path/blob照合を確認し、当該返却の証跡参照をFINAL-v2/registryへ追記した。これは文書/Git参照範囲の検証で、チェックリスト原典判定の再審査や実業務原票確認ではない。
+
+再fetchで後着したB16巡回168 `9132212…`、B51巡回168 `33bc58b…`、商業`747f980…`（commit subject巡回167・本文168）、CORE巡回168 `ccc76b8…`も本文差分を実読し証跡を同期した。4件はいずれもHQ巡回167 cutoff後着。項目状態は本体同期を維持し、今回の判定変更・PASS格上げは0件。新しい業務原典も確認していない。STOP/HOLD50維持。
