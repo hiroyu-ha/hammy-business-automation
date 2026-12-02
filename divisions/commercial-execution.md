@@ -514,3 +514,15 @@ HQ `5be3856` とbuild-out `ee87fae` は商業 `6f0d187` を文書/path/blob範�
 正規tracker/custodianは内部責任分担・アクセス権台帳の管理者から役割保持者を特定し、正式locator・tab/field/log ID・権限根拠を取得する。実担当は責任表管理者から有効期間付き現行担当原票を取得する。最新照合日は正規tracker確定後にfield/log閲覧権限者から原典locator・日付・timezone・定義をread-onlyで取得する。各原票と役割保持者は未取得、日付は未取得のまま。照会文は下書きのみで送信していない。
 
 STOP/HOLD50維持、対外送信・応募・投稿・納品なし、定期job変更・新設・実行・再送なし、判定変更・PASS格上げなし。
+
+## 巡回163（巡回164追いつき）更新（2026-12-03 JST）
+
+開始時`git ls-remote`/fetchの実測先端はHQ `e8c094feb8e7ae179fba7b076baf56bf02d282e6`、build-out `c85112062a513bff88b5806294dc9b4e14b69bd6`、commercial-return `78aac671fadccb05e2206b992fa5613c3530ea32`。HQ `hq.md` blob `7633cc06b41c1c62986f67615dff59331c9e625d`の巡回163節を実読し、検証対象が商業`feda216`までであることと、後着`78aac671`（main `f6231d5`、handoff `8bb5f36`、division `0205cae`）がHQ未検証であることを確認した。build-out `c851120`のFINAL-v2（blob `54f91e58c55a212f3b20e41a6b9047872da92db6`）・registry（blob `6d598f74139a41c51df0b8fe205fd0fec3022e3b`）は`78aac671`を後着refとして記録。文書集約と業務原票の検証は区別する。
+
+正規tracker/custodianは本部が内部責任分担・ACL台帳から役割保持者を特定し、正式locator/tab/field/log IDとアクセス権根拠を取得する。実担当は責任表管理者から有効期間付き担当割当原票と根拠locatorを取得する。公式最新照合日は正規tracker確定後、当該field/logの閲覧権限者から原典locator・日付・timezone・field定義をread-onlyで取得する。原票、役割保持者、日付は未取得。照会文は送信していない。
+
+STOP/HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
+
+### HQ巡回164後着
+
+push前再fetchでHQ `843e49c1891b72ccb91f15810cb35a764567e71f`（`hq.md` blob `af19b99de7c852e903b4ace4389d9c224fb47b6e`）を確認し、e8c094fの後着30行を実読した。B16/B51のcutoff追記で、商業の正規tracker・実担当・最新照合日の証跡は増えていない。未取得のまま維持。

@@ -1205,3 +1205,37 @@ HQ巡回161 `5be3856` は商業 `6f0d187` の3文書を読んでいる。build-o
 照会文は既存下書きのまま、送信していない。STOP/HOLD50維持。対外送信・応募・投稿・納品なし。定期job変更・新設・実行・再送なし。判定変更・PASS格上げなし。未取得値を推測で補っていない。
 
 **やりのこしたことは？** 正規tracker/custodianの原票とアクセス権根拠、現行担当割当原票、正規tracker上の公式最新照合日を権限ある持ち主から取得すること。`feda216`を後続の完了済みbuild-out集約・HQ検証で確認すること（巡回161のbuild-out集約と巡回163検証は依頼者指示により進行中で完了扱いしない）。照会文は未送信。
+
+## 巡回163（巡回164追いつき）— HQ163・build-out最新集約の反映（2026-12-03 JST）
+
+### 開始時実測・読了した資料
+
+作業開始時に`git ls-remote origin refs/heads/codex/hq-return refs/heads/codex/build-out refs/heads/codex/commercial-return`を実行し、続けて同3 branchをfetchした。実測refはHQ `e8c094feb8e7ae179fba7b076baf56bf02d282e6`、build-out `c85112062a513bff88b5806294dc9b4e14b69bd6`、自部門 `78aac671fadccb05e2206b992fa5613c3530ea32`で、fetch後も一致した。前回の自部門先端`78aac671`から進展はなかった。
+
+- HQ巡回163: `codex/returns/hq.md` blob `7633cc06b41c1c62986f67615dff59331c9e625d`。巡回163検証節と04:52 JSTの再fetch追補を実読。
+- build-out巡回163: `codex/returns/build-out/FINAL-v2.md` blob `54f91e58c55a212f3b20e41a6b9047872da92db6`、`codex/sessions/registry.md` blob `6d598f74139a41c51df0b8fe205fd0fec3022e3b`。巡回163のcutoff表・後着ref表を実読。
+- 自部門巡回162: `codex/returns/commercial-execution.md` blob `f6231d575b35373f416791aa88e95adecbde3a1c`、`codex/returns/commercial-owner-handoff.md` blob `8bb5f36bed26978343736986991eec945b5da6cb`、`divisions/commercial-execution.md` blob `0205caec78c113476f6a1ba33b3ac8447866e875`。未取得項目の持ち主役割と取得経路の記載を再確認。
+
+### HQ検証と構築集約のcutoff照合
+
+HQ巡回163は、HQ162時点のrefとbuild-out `39cbe29`を文書/Git参照の範囲で比較し、商業`feda216`の3文書を確認対象として記録している。HQ報告作成中に後着した商業巡回162 `78aac671`（main `f6231d5`、handoff `8bb5f36`、division `0205cae`）は、HQ自身の追補に到着refとして記録される一方、「feda216で参照されたcutoffより後着」「HQ163では未検証」と区別されている。したがって`78aac671`はHQ巡回163の独立検証範囲外。
+
+最新build-out `c851120`のFINAL-v2巡回163節とregistry追補には、商業巡回162 `78aac671`と上記3 blobが後着返却として記録されている。指定された前回cutoff `39cbe29`には未収載だったが、取得した最新集約文書では記録済み。これはGit文書の集約であり、業務原票の検収・tracker取得・HQ検証を意味しない。build-out文書にある「後着分」区分を保持し、別のセッション完了状態は推測しない。
+
+### 未取得項目ごとの原票・持ち主・取得経路（継続）
+
+今回も正規tracker、実担当者、公式最新照合日のいずれの業務原票も取得していない。必要な持ち主の役割は特定できるが、実名や役割保持者の割当は未取得。
+
+| 未取得項目 | 要る原票・持ち主の役割 | 取得経路 | 本部が返却受領後に照合する点 |
+|---|---|---|---|
+| 正規tracker・custodian | 正式tracker登録簿/canonical locator、対象tab・fieldまたは公式log ID、現行アクセス権の根拠。持ち主は内部責任分担・アクセス権台帳の管理者、次いで商業tracker custodianまたは公式log閲覧権限者。 | 本部が責任分担表とACL台帳から役割保持者を特定。役割保持者からtrackerの正式名称・locator・tab/fieldまたはlog ID・閲覧権限根拠を取得する。 | 正式登録との一致、locatorの現行性、当該者の閲覧・回答権限、記録とFINAL-v2項目の対応。 |
+| 照合作業の実担当者 | 有効期間付き現行担当割当原票または公式責任表、担当範囲と適用期間。持ち主は責任表管理者またはtracker custodian。 | 責任表管理者から担当役割・適用開始/終了日・根拠recordのlocatorを取得する。必要ならtracker custodianに作業割当との対応を確認する。 | 対象作業との対応、適用期間の現行性、割当権限。一般Drive ownerやmaster内の一般的な担当記述では代用しない。 |
+| 公式な最新照合日 | 正規tracker上の公式照合日fieldまたは公式reconciliation logの原記録。持ち主は当該field/logの閲覧権限者。 | 正規tracker確定後、閲覧権限者がread-onlyで原記録を確認し、locator・記載日・timezone・field定義を返す。 | 原典性、回答者権限、日付fieldの意味、基準時刻/timezone。Drive modified日時や限定検索結果を照合日にしない。 |
+
+照会文は既存の下書きのみで、送信していない。STOP/HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？** 正規tracker/custodianとアクセス根拠、現行担当割当、公式最新照合日の原票を権限ある持ち主から取得すること。`78aac671`はbuild-out最新集約に記録済みだがHQ巡回163検証cutoffより後着のため、後続HQ検証での確認は未了。照会文は未送信。
+
+### push前のHQ後着更新 — 巡回164報告
+
+push前の再`ls-remote`でHQ refが指定された巡回163 `e8c094f`から`843e49c1891b72ccb91f15810cb35a764567e71f`へ進んでいたため、fetchして`codex/returns/hq.md`の追加30行を実読した。blobは`af19b99de7c852e903b4ace4389d9c224fb47b6e`、親は`e8c094f`、subjectは`Record patrol 164 independent verification`。追記はbuild-out `c851120`後のB16/B51後着refを記録し、その本文差分は検証・集約未確認として残す。商業の`78aac671`に関する新しい原票・担当・照合日証拠は含まれず、未取得状況は変わらない。HQ本文でもGit参照の照合と実行画面上のsession完了を区別している。したがって指定HQ163 `e8c094f`は今回のcutoff記録として保持し、現HQ tip `843e49c`は巡回164後着報告として区別する。
