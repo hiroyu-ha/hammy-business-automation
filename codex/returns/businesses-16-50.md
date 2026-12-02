@@ -2554,3 +2554,50 @@ HQ P177の検証はB16 P179までであり、B16 P180/P181はHQ cutoff後着。�
 各custodian/decision holderは経路上の役割で、named ownerの確認ではない。今回、Drive/業務原票への新規到達・取得はないため未取得のままとし、状態やownerを推測しない。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし。
 
 **やりのこしたことは？** 特別5件のcurrent row/key・named owner/claim locatorと、B20の本番writer/実追記監査、B35/B44の受付I/O・receipt、B41/B45の権限者判断・移管証跡を各正規custodian経路から現行原票で確認すること。HQ P177はB16 P179までの文書検証、構築P180はP181返却文書の登録までで、業務原票の検証ではない。構築P181は開始時未着で、本追記P182は次回cutoff前。
+
+## 2026-12-03 JST — 本部巡回183（HQ178・構築181・自部門182の照合）
+
+### 開始時の全branch実測・fetch
+
+開始時に`git ls-remote origin 'refs/heads/*'`を実行し、origin全branchをfetch後に再測定してref一致を確認した。全先端は以下のとおり。
+
+| branch | 実測SHA |
+|---|---|
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `codex/build-out` | `da895f12bde0ff6de6e8c6f56951baa55d2a7790` |
+| `codex/businesses-1-15-return` | `dbb1d6df6d37cb4621c5c0ee46ab65a29942352b` |
+| `codex/businesses-16-50-return` | `784b8ae64d5e1b04b12a6b3d18708d9fc19958a4` |
+| `codex/businesses-51-100-return` | `51bc45936505c9c26994987cb3827931ef398783` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `codex/commercial-return` | `c883927b0cdc93fe2db759e533a03393e761e53f` |
+| `codex/core-return` | `db4fc0ed34d480e3fb602f8831e85dfb547caa50` |
+| `codex/hq-return` | `9a1f3c609e3b085eb85665c278cc26b940c357dd` |
+
+構築P181集約は到着済み。P181の文書内cutoff・後着表を読み、P182の記録と未記録範囲を分けた。
+
+### 実読資料と検証境界
+
+| 資料 | commit / path / blob | 読了範囲・結果 |
+|---|---|---|
+| HQ巡回178 | `9a1f3c609e3b085eb85665c278cc26b940c357dd` / `codex/returns/hq.md` / `24c2dae38b1b28a412d859722499c7ca9627b852` | P178独立検証節全文を読了。HQはB16 P181 `c4796f0f179e395df457690260f6e04dbce11664` / blob `e55631b8b5e2913b0fa7e23461ed04b790175294`までを文書/Git参照として検証。B16 P182 `784b8ae64d5e1b04b12a6b3d18708d9fc19958a4` / blob `d0df0520e394fb972395cb9534bca252e6378c4b`は最終ref再照合で見たmetadata/path/blobに留まり、本文未検証と明記。業務原票・現claim・receipt・実機証跡の検証ではない。 |
+| 構築巡回181 | `da895f12bde0ff6de6e8c6f56951baa55d2a7790` / `codex/returns/build-out/FINAL-v2.md` / `6ec077c0429713784622e2b83bc0ad1b4b3cbceb` | P181集約節と後着記録を実読。B16 P181を集約登録し、P182はfinal ref再照合の後着としてmetadata/path/blobのみ記録、本文未検証・P181集約への反映未確認。 |
+| 構築P181補助資料 | `codex/returns/build-out/checklist-proposal.md` / `e89f695477d4306a4ee61d1af8a7ef2776cf5589`; `codex/sessions/registry.md` / `59b58aefcddd0a7d25ff9c8482d6625e32213be2` | 巡回181の判定同期およびref登録を読了。判定変更/PASS格上げなしを確認。 |
+| 構築P181運用記録 | `codex/returns/build-out/jobs-dossier.md` / `638f2ae0bf0b08d1871f2446118b52295122a14b`; `operations/stability-ledger.md` / `c0d2f6779d6bde9023739c12be32825a0312ebad` | P181版の既存記録を読了。本文中のjob観測は今回独立した管理画面確認ではない。定期jobの変更・新設・再有効化・実行・再送なし。 |
+| 自部門巡回182 | `784b8ae64d5e1b04b12a6b3d18708d9fc19958a4` / `codex/returns/businesses-16-50.md` / `d0df0520e394fb972395cb9534bca252e6378c4b` | P182追記を実読。特別5件のrow/key、named owner/claim、本番writer/受付/decision原票の未取得と、各依頼経路を確認。新しい業務原票なし。 |
+
+HQ P178はP181返却までを文書参照で検証し、P182本文を未検証とした。構築P181はP181返却を集約し、P182はmetadataのみ記録して未検証とした。本巡回183追記も両cutoff後着で、独立検証/集約前。
+
+### 特別5件 — 原票・named owner/claimの未取得を個別化
+
+| 事業 | 現行原票で確認できたこと | 未取得原票・取得経路（named owner未特定） |
+|---|---|---|
+| B20 | v79はdashboard/inputの過去readと本番追記方式・owner/claimの未確認を記録。v76/QA_ONLYは匿名非本番で、本番writerの証拠ではない。 | 正規claim/status台帳custodianからcurrent row ID・event/key・更新時刻・登録owner locatorをread-onlyで取得。locatorにあるownerからwriter責任者を特定し、配備repo/ref/path/commit/hash、実API、sheet/tab/range/guard、行上限制御の実装箇所を取得。Sheets監査custodianから本番append/update ID・時刻・actor・結果を取得する。全項目未取得。 |
+| B35 | 正規受付I/O・claimを確認できるB35固有の現行原票・receiptなし。 | 正規claim台帳custodian→B35 current row/event key・更新時刻・owner locator→登録ownerが指す受付/配信custodian。同一IDのrequest/payload、input schema/version/scope、processed output/schema、destination、receipt ID/time、retry/correction/cancel履歴を取得する。 |
+| B44 | B44固有のcurrent claimと受付/receipt原票なし。B35の証跡を流用できない。 | 正規claim台帳custodian→B44 row/event key・更新時刻・owner locator→B44受付/配信custodian。同一B44 IDのrequest/input/output/destination/receipt、retry/correction/cancel履歴を取得する。 |
+| B41 | current status/claim row・named owner・権限者decision原票なし。終了/脱落/継続の状態は未確定。 | status/claim台帳custodian→B41 row/key・更新時刻・owner locator→権限あるdecision holder。decision ID/date/criteria、正式通知と根拠、更新履歴を取得。移管なら送出claimと受入claim/acceptance双方を照合する。 |
+| B45 | B45固有のcurrent status/claim row・named owner・権限者decision原票なし。状態は未確定。 | status/claim台帳custodian→B45 row/key・更新時刻・owner locator→権限あるdecision holder。B45 decision ID/date/criteria、正式通知と根拠、更新履歴を取得。移管ならB45の送出・受入claim/acceptance双方を取得し、B41資料を代用しない。 |
+
+上記は、必要原票の種類と取得経路の再記録であって、原票の所在やnamed ownerを確認したという意味ではない。現行claim・原票への新規到達はなく、未取得は推測で埋めない。STOP/HOLD50維持。対外送信なし。判定変更/PASS格上げなし。
+
+**やりのこしたことは？** 特別5件すべてのcurrent row/keyとnamed owner/claimを正規台帳から確認し、B20の本番writer/実追記監査、B35/B44の受付I/O/receipt、B41/B45の状態判断/移管証跡を各custodian経路から取得すること。HQ P178はB16 P181まで、構築P181はP182 metadataまでが確認範囲であり、B16 P182本文と本巡回183追記は未検証。業務原票は未取得のまま。
