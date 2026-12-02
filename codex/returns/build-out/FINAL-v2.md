@@ -860,3 +860,14 @@ B16 `a9d19e9`は、巡回152のHQ返却`e2d5b7e`より後に到着した追加�
 push前の最終fetchでB1/B51/COREが進んだため、各返却の追加節を実読し、登録簿にblobを記録した。B1 `b8894c05eee1a870f41d4064b31d05dcc4a7137d`（`businesses-1-15.md` blob `9328380b92aa10cb76f1a840c9bc2c1b78f13884`）はB04/B06・job・CMD1020の未取得を再整理し、current owner/claimと注文→受領原票なしを維持。B51 `89c68582c6a5be1bf7596bc00e6409602b9ec010`（blob `302c37ef3a5331e9507b2e4ce7f44472a59375d4`）はB63/B86/B96/B97/B73と50件item08の限定証跡/不足を記録、HOLD50維持。CORE `1b811c5a4a4e98a5975ba80a629cba2293026356`（blob `e79b7c6aaa464ef1637a9e2885f2297014ea87f6`）は受入様式とWindows原票11群の取得役割/経路を再整理、原票未取得とCMD1020 BLOCKEDを維持。これらは部門自己記録であり、HQ検証済みではない。HQ `e2d5b7e`はこの後着B1/B51/CORE先端より前のcutoffであり、追加本文を認定しない。
 
 したがって巡回152の最終fetch cutoffはB1 `b8894c0`、B16 `a9d19e9`、B51 `89c6858`、商業 `9c50e0a`、CORE `1b811c5`。HQ `e2d5b7e`の検証はbuild-out `e63912e`と当時の返却SHA/path/blobの限定照合で、業務原票/claim/receipt確認ではない。clarify02項目4はd07のまま訂正commitなし・矛盾未訂正。チェックリスト本体参照 `feat@7c5bc367` に同期、今回判定変更/PASS格上げなし。既存jobと安定台帳は02:59 JSTのread-only実測を反映済みで、7日安定は未成立。
+## 巡回153 再照合（2026-12-03 JST）
+
+開始時に `git ls-remote` でbuild-out `ffa98c9535cad9c9c4a3b565f4659c8d7d1afd55`、HQ `e2d5b7e670bf5c4d7d58ab1725272792f8c978ba`、B1 `b8894c05eee1a870f41d4064b31d05dcc4a7137d`、B16 `a9d19e97768a52a011cfb3869b1358a7480ea8aa`、B51 `89c68582c6a5be1bf7596bc00e6409602b9ec010`、商業 `9c50e0af28b7a8dfb94febac79d4c3c6d3b22236`、CORE `1b811c5a4a4e98a5975ba80a629cba2293026356`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`を確認し、fetch後も一致した。HQ・5部門・clarifyのSHAは巡回152集約から変化なし。登録簿の各path/blobを参照し、同一blobであることを照合した。
+
+HQの最新返却は `e2d5b7e` で、記録した検証cutoffはbuild-out `e63912e` と当時の返却SHA/path/blobの限定照合。部門5本の最新本文は上記巡回152の各cutoffどおりで、HQの記録は現行業務claim・原票・receipt・実機状態の認定をしていない。よって部門返却をHQ検証済みとは扱わない。clarify返却02はd07の同一blobで、path historyに訂正commitなし。項目4の矛盾は未訂正のまま。
+
+既存7ジョブは03:07 JSTごろに同一IDをread-only peek。6件active/enabled、11月集中jobがfinished/disabled。latest run/result IDは前回から不変、各latest表示completed・failure=false・delivery unknown。12/03 JSTのlatest表示に見えるrunは51–100 `89004674-3684-8320-8d9f-7b65f5e558ff`（02:09枠）と15事業収益化 `e98a0050-1228-832f-bf0d-49e3fd681d4e`（02:45枠）。これをjob dossier・安定台帳へ追記。全履歴・receipt・settings audit・宛先側重複照合は未取得、安定7日未成立。
+
+チェックリスト提案を `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`に同期し、今回判定変更/PASS格上げなし。現claim、各業務一次原票、Windows原票11群、job receipt/audit/重複、商業tracker最新照合日、clarify訂正、7日安定、後継HQ受入は未取得/未成立。STOP/HOLD50維持、対外送信・応募・投稿・納品なし、job変更なし、mainへpushしない。
+
+**やりのこしたことは？** 上記未取得原票・独立した宛先重複照合・clarify作成者の訂正commit・7日連続安定記録・後継HQ受入が残る。閉じるには各権限ある原典custodianから該当ID/日時/版/hash付き証跡を取得する。

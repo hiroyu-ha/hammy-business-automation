@@ -861,3 +861,18 @@ commit・blobを最終fetch後に再確認。下記3部門は初回読み取り�
 | CORE | `1b811c5a4a4e98a5975ba80a629cba2293026356`（parent `59aefeb0bb7de83d0ff54754ee30b2ccb5471889`） | `codex/returns/core.md` / `e79b7c6aaa464ef1637a9e2885f2297014ea87f6` | 巡回152追記36行。受入様式と未取得11群の責任役割/取得経路を再記録。全実機原票未取得、CMD1020 BLOCKED。HQ `e2d5b7e`は親CORE `59aefeb`時点のpath/blobを扱い、この後着CORE返却の実機原票や内容承認ではない。 |
 
 最終fetch時点でもHQ `e2d5b7e670bf5c4d7d58ab1725272792f8c978ba`、B16 `a9d19e97768a52a011cfb3869b1358a7480ea8aa`、商業 `9c50e0af28b7a8dfb94febac79d4c3c6d3b22236`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`に追加更新なし。HQの巡回152限定検証はbuild-out e639上の当時の参照表までで、上記B1/B51/COREの後着本文、B16 a9後着本文、商業の実務claimを検証済みとは扱わない。
+## 巡回153 cutoff・不変確認（2026-12-03 JST）
+
+開始時に `git ls-remote` で全対象先端を確認後、全branchをfetchしref一致を再確認。開始時build-out tip `ffa98c9535cad9c9c4a3b565f4659c8d7d1afd55`。HQと5部門、clarifyは巡回152集約後から前進なし。各source return SHA/blobは[巡回152 cutoff表と後着表](registry.md)に記録済みで、差分なしをGit tip・blob IDで確認したため今回同じsource setを再利用。
+
+| 対象 | 先端SHA | path / blob SHA | 巡回153所見 |
+|---|---|---|---|
+| HQ | `e2d5b7e670bf5c4d7d58ab1725272792f8c978ba` | `codex/returns/hq.md` / `efc8de4d69b7c5b3d85b2d4ecaffc1e38c12e3a9` | 巡回152限定Git/参照照合。新検証なし。 |
+| 事業1–15 | `b8894c05eee1a870f41d4064b31d05dcc4a7137d` | `codex/returns/businesses-1-15.md` / `9328380b92aa10cb76f1a840c9bc2c1b78f13884` | 巡回152自己点検。HQ未検証。 |
+| 事業16–50 | `a9d19e97768a52a011cfb3869b1358a7480ea8aa` | `codex/returns/businesses-16-50.md` / `cab42aa48df3ac6eb01f026ef57076f4052d5e7b` | 巡回152自己点検。HQ未検証。 |
+| 事業51–100 | `89c68582c6a5be1bf7596bc00e6409602b9ec010` | `codex/returns/businesses-51-100.md` / `302c37ef3a5331e9507b2e4ce7f44472a59375d4` | 巡回152自己点検。HOLD50維持、HQ未検証。 |
+| 商業 | `9c50e0af28b7a8dfb94febac79d4c3c6d3b22236` | main `commercial-execution.md` / `5d9c0d5cae6fb400052762973079ee198e4a1264`; handoff `commercial-owner-handoff.md` / `13dce7435dde50fcfd40194ae0f3c042fdc760a8`; division / `bbed42afdc145e37094b62e35aee93cdbf6bf77c` | 巡回150文書記録、HQ限定範囲以後のtracker/最新照合日未取得。 |
+| CORE | `1b811c5a4a4e98a5975ba80a629cba2293026356` | `codex/returns/core.md` / `e79b7c6aaa464ef1637a9e2885f2297014ea87f6` | 巡回152様式・取得経路再点検。11群未取得、CMD1020 BLOCKED、HQ未検証。 |
+| clarify | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | `codex/returns/02-history-jobs-cmd1020.md` / `5fdb5184cf707299728e1dd0c491df254c274f7a` | path historyは `4521586` と `d07cf33` のみ。訂正commitなし、項目4未訂正。 |
+
+部門返却をHQ検証済みとして扱わない。HQ巡回152のGit照合cutoffより後着の自己点検文書も業務原票の検証ではない。チェックリスト本体 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`を参照し、判定変更/PASS格上げなし。STOP/HOLD50維持。

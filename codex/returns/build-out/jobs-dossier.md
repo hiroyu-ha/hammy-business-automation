@@ -319,3 +319,6 @@ latestはpeekが返した最新表示で、全発火を網羅するとは限ら�
 ## 巡回152の未取得事項
 
 各jobの今見えるenabled/latest resultはpoint-in-time peekだけであり、配信receipt、全履歴、設定変更/無効化監査、宛先側の重複結果は未取得。job担当・recipient custodianから上記画面・audit原票をread-onlyで取得すること。7日安定記録は未成立。jobの新設・再有効化・改名・変更・実行・再送はしていない。
+## 2026-12-03 03:07 JST — 巡回153 same-tip再peek
+
+前回から同じ7 exact IDへread-only `peek`。6件active/enabled、11月集中jobはfinished/disabled。7件ともlatest run IDとlatest result IDが一致し、latest表示はcompleted・failure=false・delivery unknown。状態・周期・次回予定は02:59 JST記録のまま変化なし。12/03 JST runとしてlatestに表示された2件も同一: 51–100 `89004674-3684-8320-8d9f-7b65f5e558ff`（02:09:49予定、02:12:29開始、02:16:49完了）と15事業収益化 `e98a0050-1228-832f-bf0d-49e3fd681d4e`（02:45予定、02:47:43開始、02:49:55完了）。他の有効IDの当日発火が無いとは言えない（latest-only応答）。receipt、全履歴、設定監査、宛先側重複照合は未取得。job変更・再有効化・手動実行・再送なし。

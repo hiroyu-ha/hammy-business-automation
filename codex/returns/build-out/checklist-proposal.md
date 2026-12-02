@@ -319,3 +319,6 @@ job・安定状態は当日read-only peekで6 enabled/1 disabled、全7のlatest
 ### 最終fetch後着の取込（巡回152）
 
 最終fetchで受領したB1 `b8894c05eee1a870f41d4064b31d05dcc4a7137d`、B51 `89c68582c6a5be1bf7596bc00e6409602b9ec010`、CORE `1b811c5a4a4e98a5975ba80a629cba2293026356` の自己点検追記も登録簿にpath/blob付きで記録。B16 `a9d19e9`も後着である。いずれも原典の欠落を閉じる実証ではなく、HQの `e2d5b7e` が検証した対象cutoffより後着の本文をHQ検証済みとしない。02/19 PASSを含む状態は本体同期のまま、提案判定変更・PASS格上げなし。現claim、Windows原票11群、job receipt/audit/重複、tracker最新照合日、clarify訂正、7日安定は未取得/未成立。
+## 巡回153 — 本体同期・判定据置き（2026-12-03 JST）
+
+本体 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`を再参照。HQ・5部門・clarifyの先端/blobは巡回152 cutoffから変化なし。登録簿のSHA/blobを再照合した。HQ検証は限定Git参照確認で、部門5本の最新返却をHQ検証済み扱いしない。項目判定変更0件、PASS格上げ0件。clarify項目4はd07以後の訂正commitがなく、文書矛盾未訂正。STOP/HOLD50維持。未取得・未成立項目は既存記録どおり維持。

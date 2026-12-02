@@ -467,3 +467,10 @@ The seven-day window still needs six more consecutive daily records, actual deli
 - **配信・復旧:** 全IDのdeliveryはunknown、receipt/settings audit未取得。peekでは復旧イベントを観測する仕組みがなく、復旧の有無は未確認。
 - **変更:** 作成・再有効化・改名・設定変更・手動実行・再送なし。
 - **7日判定:** 当日記録は1日分の進捗にすぎず、7日連続記録は未成立。「安定」と認定しない。STOP/HOLD50維持、対外送信なし。
+### 2026-12-03 03:07 JST — 巡回153 same-day再確認
+
+- **入力/実測:** 同じ既存7 exact IDを再度read-only peek。6件active/enabled、11月集中1件finished/disabled。表示latest run/result IDは全件一致・completed・failure=false。各delivery status unknown。
+- **当日発火・結果:** 12/03 latest表示のrun IDは51–100 `89004674-3684-8320-8d9f-7b65f5e558ff` と15事業収益化 `e98a0050-1228-832f-bf0d-49e3fd681d4e`。前記録から変化なし。latest-onlyのため完全発火数は不明。
+- **重複/receipt:** 宛先側activity/auditでrun IDと業務keyを独立照合していないため重複未確認。配信receiptは未取得。
+- **復旧/変更:** peekから復旧イベントは判定できず未確認。job設定の作成・変更・再有効化・実行・再送なし。
+- **安定判定:** 同日内の再観測。7日連続記録は未成立、「安定」とは認定しない。STOP/HOLD50維持、対外送信なし。
