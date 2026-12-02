@@ -342,3 +342,30 @@ H1–H6それぞれの依頼文は未送信であり、各票は取得を示す�
 ### 総括・制約
 
 出典SHAは記載されたref/pathに対し実blobを照合した。事業16–50の歴史的source index基点と現在feat、build-outの過去集約先端と今回取得した新着返却先端は異なる時点として扱い、同一視していない。商業の検索範囲未記録およびbuild-outの更新漏れが残るため、4件全てを無条件の一致とはしない。今回の確認は文書・参照先の整合確認であり、未取得原典が存在しないことや現行業務状態を認定しない。チェックリスト判定は変更しない。STOP/HOLD50を維持し、対外送信・定期job変更/新設・Windows実行なし。顧客非公開情報、個人情報、認証情報は追記していない。
+
+## 独立検証 — 事業51–100新返却（2026-12-02 JST）
+
+作業開始時に `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行し、指定返却 `codex/businesses-51-100-return@e603752d16bad64c2d1dc6d686824a38365793ce`、集約 `codex/build-out@2b3a9d9f44548fdf45d7ed7ceb512c61014fcee4`、HQ `codex/hq-return@c57f29eaaf0e9986f59622b0d2dd79d698be6872` を取得した。返却ファイル `codex/returns/businesses-51-100.md` の実blobは `41790991db70c8ea2a816eb18eb6881edcedd128` で、指定commit上の対象ファイルと一致する。以下は取得した参照と実ファイルを基準にした検証であり、現行業務状態を代替認定しない。
+
+### 出典・対象範囲
+
+| 確認対象 | 結果・証跡 |
+|---|---|
+| Git source index | build-out@2b3の `codex/returns/build-out/source-indexes/businesses_51_100.md` blob `32a049dd45257615984ea9f96a023ee553faf1f8` を読んだ。indexが固定基点 `feat@d056517533b0d6d04561c6f731d6b8bea7be0214` に記録する5 blob（division、drive-sources、content-collation、collation-details、NEXT_ACTIONS）は5/5実物と一致。current feat@7c5bc367のdivision blobは `23735dbf77c3a397cd4f80c25df80c192b581f2f` であり、歴史的indexの `0685c17ca0d4dbc025f4d84e2f8a8810f31c7d04` とは別時点。混同はない。 |
+| 51–100 Drive v81 JSON | Drive ID `1mTd291GRBglgo7k9pJNtJm3f06djN8ad`、タイトル `20261128_1035_CURRENT_EVIDENCE_51_100_v81.json`、modified `2026-11-28T01:35:41.569Z`、JSON as-of `2026-11-28T10:34:45+09:00` を実取得。50行、ID 51–100の50件が重複なく存在し、全行に `latest_applicable_overlay` と `next_concrete_action`、34行に `source_refs` がある。これは固定時点の索引/進捗snapshotであり、current statusの証明ではない。DriveファイルのGit blob SHAはないためID・title・更新時刻・内容範囲で照合し、未提示のcontent hashまでは主張しない。 |
+| Drive overlay参照 | v81 overlay index ID `1ENyvkezDJJZXmyDb0-S3u7_0_kyyLqnF-a8lNvCH_xY` のtitleとIDは一致。今回取得したmetadataではmodified `2026-12-02T12:08:57.956Z`（21:08 JST）で、対象返却commit時刻21:00:54 JSTより後。B73の参照例として挙がるoverlay v43 ID `1AZA3chp4Jh8uM_kWNHzKATDBK4zTjral` はtitle `20261126_2012_AUDIT_OVERLAY_INDEX_v43.md`、監査記録ID `18ASu2BMGdS0skiQpBuh2R12s7TEE5hY8` はtitle `20261126_0410_73_74_AUDIT_v1.md` とそれぞれ一致。50件のoverlay本文を今回全件再読したものではなく、Drive側の当時revision/content hashも未確定。返却自体も全50 overlay本文を今回再読したとは主張していない。 |
+| 集約・判定資料 | build-out@2b3の `codex/returns/build-out/FINAL-v2.md` blob `c8389ade5ff4ad2833fd63fbe8c118e7f3e96ba9`、`codex/returns/build-out/jobs-dossier.md` blob `dfd6453d1ebf4421cac478ec9a1d6bb7a940f1ea`、`operations/stability-ledger.md` blob `f321832fec09ab5e0df8c7efb19ce388bbbe6ba2` を照合。FINAL-v2はitem 08 Not retrieved、job receipt/監査・独立重複・7日安定・後継受入等を未取得としており、dossier/ledgerもdelivery unknown・下流重複未照合・安定認定なしを記録。current featの `acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` はitem 08 Not retrieved、item 18 In progress（51–100の実環境往復は未立証）を示す。 |
+
+### 50票と横断請求の検証
+
+追加された「事業別の完結請求文面」は事業51–100の50票を含む。各票に所在/特定キー、持ち主、請求文面、全行共通照会、未到達/状態の記述があることを本文上で確認した（各50/50）。共通first-hop文面は、回答時点のstatus・最終原票確認日時/確認者・正規locator/stable key/version/hash・owner/claim責任者・権限・次アクションを求め、特定できなければ未取得と検索経路/理由を返す設計。50件の最新status/owner/locatorを取得済みとは書かず、v81 JSONを固定時点資料として扱い、実際の現行業務システム/owner台帳への未到達を明記している。
+
+横断項目 #2 Windows 11群、#3 7 job receipt/設定監査、#4 商業照合日、#5 7日安定、#6 下流重複、#7 後継HQ受入/切替/旧chat保管、#8 branch-protection、item 18既存round-trip記録について、それぞれ所在の限界・担当role・必要記録・未送信依頼文を確認した。特にitem 18は「既に存在する記録があれば提示」とし、新規取得/実行/保存を依頼しない。本文は全依頼文が未送信と明記し、受入・切替・安定・送達を認定しない。Git返却だけから実際の対外送信がなかったことまでは独立証明できないため、ここでは文書上の未送信記載として確認した。
+
+### 要修正点・留保
+
+1. 横断請求 #3（返却ファイルの行629）は「既存51–100 job群（既知ID `6b05b6cd1e708191a9afb52a252cdfbe`）に属する7 job」と記す。しかしjobs-dossierの7行を確認すると、このIDは「51–100 autonomous research」という1件で、7件は16–50、51–100、11月集中、CORE、スキル商品、単発案件、15事業収益化にまたがる全体一覧である。したがってこの依頼は対象範囲を誤って結び付けている。51–100の当該job 1件のreceipt/auditを求めるのか、既存7件全体を求めるのか、依頼文を分けて明確化する必要がある。 |
+2. Driveのv81 JSON以外の50件分のoverlay/関連原典は本文にID等が記載されるものの、この再検証で全件の本文・historical revision・content hashを照合していない。個別status/権利/ownerの内容は未取得のままとする。 |
+3. 履歴注記付きの旧crosswalkは、最終パック修正前の評価だと明示されている。旧表の「未収載/不足」を現行請求文面の欠落とは誤読しない。一方、文書作成や既存記録の請求はitem 08の判定、item 18の実往復証拠を閉じない。 |
+
+総合判定: **部分一致・要修正**。source indexのGit blobと現行基点の区別、Drive JSONの固定範囲、50票の記載欄、未取得/未送信の留保は整合。#3 jobの対象範囲には不一致があり、Drive overlayの全件本文および現行owner/原票は未検証/未取得。チェックリスト判定は変更しない。STOP/HOLD50を維持し、job変更/新設、対外送信、顧客非公開情報の公開はしていない。
