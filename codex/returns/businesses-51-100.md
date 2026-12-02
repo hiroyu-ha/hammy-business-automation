@@ -2273,3 +2273,7 @@ v203は88/100を横断対象に挙げるが、現G owner/claim未取得のまま
 判定変更・PASS格上げなし。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。定期job変更・新設・実行・再送なし。未取得は推測で補わない。公開返却に顧客非公開情報、個人情報、認証情報を書かない。
 
 **やりのこしたことは？** B63/B86/B96/B97のoverlay全履歴・正式適用判断・current owner/claim/QA原票、B73の現行仕様/ref/adapter/deploy/owner/claim/I/O/受入、全50件item08一次recordと正規locator・custodianの原典確認が残る。今回の巡回170追記はHQ未検証・構築未集約。
+
+### 巡回170後の構築先端追補
+
+push後の再`ls-remote`でbuild-outが`504a77580aabf9ea65e122aaf740dfeb3d636cc2`（親`750e7e3c239a374692da0e613a402d7284282a3c`、巡回169集約）へ進んでいたため、同先端のFINAL-v2差分を実読した。FINAL-v2の巡回169集約表はB51を`0d8ffd0e170c3fe0cc3b533da21406adadead1af`のまま・追加差分なしと記載し、HQ168 cutoff後着としている。今回pushした巡回170返却`45a4a72b0e18346b0c65cee48980ca73b1e928e5`は当該集約の対象外で、HQ検証・構築集約済みとは扱わない。build-outの追加は返却文書の集約であり、業務原票を新たに証明するものではない。STOP/HOLD50維持、判定変更/PASS格上げなし。
