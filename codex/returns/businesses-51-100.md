@@ -2360,3 +2360,36 @@ push後の再`ls-remote`でHQが`b570c3662cd8e32553a37a0a8dd8bb01c177ced2`（par
 従前の「HQ171検証は未着」は本追補以前のfetch cutoffとして保持し、到着後の状態をここで更新する。追加の業務原票はなく、B63/B86/B96/B97/B73/item08の未取得項目・持ち主・取得経路は直前の巡回173表のとおり。判定変更/PASS格上げなし。STOP/HOLD50維持、対外送信なし。
 
 **やりのこしたことは？** B63/B86/B96/B97の全overlay履歴・正式適用判断・current owner/claim/QA原票、B73の現行仕様/ref/adapter/deploy/owner/claim/I/O/受入証跡、全50件item08の最新一次record・正規locator・custodianが未取得。P173 `9a226f3…`のHQ独立検証・build-out173集約は未了。
+
+## 巡回174 — HQ172検証・構築173集約とのcutoff照合
+
+開始時に`git ls-remote origin`でrefを確認して全branchをfetchし、ref一致を再確認した。開始時の自部門先端は`76e57d8e2bc3e60d9d46339cfd0469ec34144531`、HQは`26082fe9629c415c0bde3968360f328439780d34`、build-outは`a08b72e3b656021b08f66bc4e790f1defbd96b1c`。HQ172検証とbuild-out173集約は到着済み。HQ172はHQ171 `b570c36…`の子、build-out173はbuild-out172 `3aff763…`の子である。
+
+HQ最新`26082fe…`の`codex/returns/hq.md` blob `1a8c7e1a2fd0fd099fb10d607a4fc08fb6cafd06`の巡回172節を実読した。HQは自部門P173 `76e57d8e2bc3e60d9d46339cfd0469ec34144531` / `businesses-51-100.md` blob `0afc4eee7992313aaf4865eb15bc0e48b434621a`を照合し、B63/B86/B96/B97/B73/item08一次原票・現owner/claim未取得、HOLD50維持を記録している。これは文書/path/blobの整合確認であり業務原票の検証ではない。今回作成するP174はHQ172 cutoff後で未検証。
+
+構築最新`a08b72e3…`（巡回173）のFINAL-v2、registry、checklist-proposal、jobs-dossier、stability-ledgerの巡回173追記を実読した。blobは順に`ffd2ba965153f9806471aaeb84dc0dfbeb80f1a6`、`d808d605f01f7467454c5b3518b593fe0f488e25`、`4a54b77b10e38fb59421f77cd216e3e9f475e35f`、`2fc72baed5d696fa846490e261c58183fd1af835`、`67ae730b71f732e219a3e973710e6b9424c50b2a`。FINAL-v2/registryはB51 P173 `76e57d8…`と返却blob `0afc4eee…`を記録し、実tree参照と一致。checklistは判定変更/PASS格上げなし。jobs/stabilityは最新時点表示、delivery/receipt・全履歴/settings audit・受領側重複照合未取得、7日安定未認定を維持している。build-out174集約は今回のfetch時点で未着で、P174を含まない。
+
+### 原票・持ち主・locatorの再点検
+
+HQ172/build-out173の今回読了範囲で新たな業務原票、実名custodian、現owner/claimは見つからず、以下を未取得のまま維持する。役割名は取得経路であり担当者の実名は未確認。
+
+| 対象 | 照合済みlocatorと未取得原票・取得先 |
+|---|---|
+| B63 | v81 row 63、overlay v54 `1NyRp4oLd9PmtChT7rW7jkFmw3YDvrgvz`、補足v78 `1kq7ZMbrQQ15y-wjFdes0fRkq0Aa8FQAI`。Overlay custodianからv54/v69/v78全revision/hash・正式採否・適用event、HQ owner-ledger custodianから現owner/doc_convert maintainer/QA/claim locatorを特定し、権限付きDrive/Git・業務/QA auditから取得。未取得。 |
+| B86 | v81 row 86、overlay v41 `1ZCWVJz0curoiljWdMGtoMKtphGCNpDBs`、audit v40 `1m92RJqEkgBHp75cQNaocWywpNQZAQv23`。Overlay custodianからv40→v41→v43全revision/hash・適用event、HQ owner-ledger custodianから現owner/claim・semantic QA・独立受入責任者・canonical ledgerを特定し、正規Drive/QA ledgerから取得。未取得。 |
+| B96 | v81 row 96、index v43 `1AZA3chp4Jh8uM_kWNHzKATDBK4zTjral`、audit v26 `1wiARkPfZD3aA9GEe-QTrP9cxFRcNGrjg`、queue v34 `1-uGeT8ILLhGuqxSjFWUezNP_5QpPk51W`。Matrix/overlay custodianから対応関係、全revision/hash、18追補の正式採否・適用event、HQ owner-ledger custodianからowner/claim/受入責任者を特定し正規実行/acceptance systemから取得。未取得。 |
+| B97 | v81 row 97 overlay v50 `10lR7UXIq1XCf1qgp9TFMFVWVWuLeAI0S`、research v50 `10mBR6EISZXo-Y8dbNVowDfWQfgT-VKBJ`。Overlay/owner-ledger custodianから全revision/hash、decision/apply event、current owner/claim、private acceptance custodian/canonical locatorを特定し、権限付きprivate Drive/Gitから取得。locatorは確認済みだが適用証明・現owner原票は未取得。 |
+| B73 | v132/v163の公開spec記録とv199横断研究記録は現行状態を示さない。HQ owner-ledger custodianからcurrent owner/claim、現行spec/API束と推移的`$ref`解決版/hash、adapter repo/ref/commit/dependencies、deployment hash/status、I/O契約、QA/受入責任者とcanonical locatorを特定し、private Drive/Git・配備/QA ledgerから取得。未取得。 |
+| item08全50件 | v81横断研究記録・既知50行snapshotは最新status一次記録ではない。HQ/portfolio owner-ledger custodianから現owner roster、正規status system、各事業custodian/locatorを取得し、各事業の最新進捗・確認日・record ID/locator/version/hash・次actionを持つ一次記録をread-onlyで取得する。50件とも未取得。 |
+
+判定変更・PASS格上げなし。STOP/HOLD50維持、対外送信なし。未取得は推測で埋めない。
+
+**やりのこしたことは？** B63/B86/B96/B97のoverlay全履歴・正式適用判断・現owner/claim/QA原票、B73の現行spec/ref/adapter/deploy/owner/claim/I/O/受入、item08全50件の最新一次record・custodian・正規locatorが未取得。P174はHQ172 cutoff後で、build-out174集約も未着。
+
+### 巡回174作業中に到着したHQ巡回172・構築巡回173の反映
+
+push前の再`ls-remote`/fetchでHQが`26082fe9629c415c0bde3968360f328439780d34`、build-outが`a08b72e3b656021b08f66bc4e790f1defbd96b1c`へ進んでいたため、それぞれの最新追記を実読した。HQ文書`codex/returns/hq.md` blob `1a8c7e1a2fd0fd099fb10d607a4fc08fb6cafd06`の巡回172節は自部門P173 `76e57d8e2bc3e60d9d46339cfd0469ec34144531` / `businesses-51-100.md` blob `0afc4eee7992313aaf4865eb15bc0e48b434621a`を照合対象とし、未取得原票・owner/claimおよびHOLD50を記録していた。HQ172の確認範囲は文書/path/blobで、業務原票の確認ではない。HQ172より後に作成するP174は未検証となる。
+
+構築巡回173 `a08b72e3…`のFINAL-v2、registry、checklist-proposal、jobs-dossier、stability-ledgerを読了した。FINAL-v2/registryにはP173 `76e57d8…`と上記blobが載り、実treeと一致する。checklistは判定変更/PASS格上げなし。job資料はlatest-only観測、delivery/receipt unknown、全履歴/settings audit/recipient重複照合未取得、7日安定未認定を維持している。P174はbuild-out173 cutoffより後で、構築174集約はfetch時点で未着。今回の追補で新たな業務原票・実名custodian・owner/claim原票は得られていない。
+
+**やりのこしたことは？** B63/B86/B96/B97のoverlay全履歴・正式適用判断・current owner/claim/QA原票、B73の現行仕様/ref/adapter/deploy/owner/claim/I/O/受入、全50件item08の最新一次record・正規locator・custodianが未取得。P174はHQ172検証・build-out173集約のcutoff後で未検証・未集約。
