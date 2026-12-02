@@ -261,4 +261,4 @@ HQの巡回132商業所見は、フォームURL/refの8d59統一とFINAL-v2の�
 
 やりのこしたことは？ 正規trackerと担当者を権限ある原典から特定し、公式照合欄またはログに基づく最新照合日（JST）を確認すること。今回取得したbuild-out先端のFINAL-v2本文も未読・未照合のまま。
 
-この巡回133追記の最初のコミット（branch `codex/commercial-return`）: 後続コミットで記録。
+この巡回133追記の最初のコミット（branch `codex/commercial-return`）: `95fe871133b6f94381a3dc4b5c650dec59cc648c`
