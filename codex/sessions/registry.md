@@ -298,3 +298,29 @@ HQの上記独立検証は事業16–50およびCOREを対象外と明記。作�
 
 - 事業16–50: `codex/businesses-16-50-return@428308a4308320a19a9294e22925279cf1fd1528`; `codex/returns/businesses-16-50.md` blob `cfabf1ac1715b319781bfa9835e9ea37a608dbae`。HQ検証対象外、別途集約待ち。
 - CORE: `codex/core-return@07727f4a8aa9cb00fd4d9cf3f17d9447d3ddad70`; `codex/returns/core.md` blob `4e20eac6775a8b92fb5a5a41fbeff9f0872a93e0`、追加の受入整合差分 `codex/returns/core-windows-send-set-alignment-diff-20261202.md` blob `b38a4452be815d6fad97ba2db84e6f9a5ba92d22`。`9c0a211e8b41c1a73c34737d78fab0d0b3215c28` はtip `07727f4a…` の親となる中間pushで、現在先端ではない。HQ検証対象外、別途集約待ち。
+
+## 2026-12-02 JST — 事業1–15請求パック補強の集約
+
+作業開始時に `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行。対象branch先端は依頼値と一致し、build-out作業前先端は `c5c20f0871c4cb970f5802a333f61775538eda00`。
+
+| 参照 | 確認値 |
+|---|---|
+| 事業1–15 | `codex/businesses-1-15-return@f5794462ea0e9affe6b2e1d0c77a661396a15e86`（20:50:11 JST 完了との本部報告、Git commit timestamp 20:49:53 JST）。実読 `codex/returns/businesses-1-15.md` blob `9d51c1fc1b2abfc77de5ac3f674e67fd1e32a0d8`。 |
+| 根拠とされたHQ独立検証 | `codex/hq-return@a5edb3daf7c9c9fcd48eeda95c5d711db6db04d1`; `codex/returns/hq.md` blob `3cb22d36c29adff1fd4203616e9782bcc0dacc2f`。1–15を `565fc3f2191b64ade84708689b2bb3b322449a51`（return blob `573e473136ac57c51d495471863ba90215d007f7`）時点で照合し、個別票15/15は様式上必要項目あり、B07–B15の正式ID/現行locator/実ownerと横断の完結した請求セットは不足、総合は部分一致とした。 |
+| 現行本体比較 | `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`; `acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`。提案の状態列は従来のとおり本体に同期。 |
+
+### 今回の本体補強（返却記載の要約）
+
+既存B01–B15票は維持し、HQの横断未取得指摘へH1–H6の請求票を追加した: H1既存7 jobのdelivery receipt/設定監査、H2商業追跡表の最新照合日（status-only）、H3 7日安定記録、H4下流の独立重複照合、H5後継HQ受入/レーン切替/旧チャット保管、H6 GitHub branch-protection rules画面/API監査。各票に所在の既知範囲と未特定部分、必要原典、担当ロール、未送信の依頼文面を記載した。owner実名、正規受領先、tracker/destination/archive locator、receipt/監査原票、実測連続性は埋めず未取得のまま。請求文面は未送信で、実行・受領・チェックリストPASSの証拠ではない。
+
+**HQによる `f5794462…` の再検証は未実施。** この返却はHQ@a5edの指摘後に作成されたため、先行HQの部分一致を新返却へ引き継いで「再検証済み」としない。
+
+### 対象外と未集約先端
+
+今回の集約対象外として次を明記。各先端はfetchで確認した現在先端だが、本文の今回再集約・HQ検証はしていない。
+
+- HQ `codex/hq-return@a5edb3daf7c9c9fcd48eeda95c5d711db6db04d1` は前記時点以降不変、検証実行中。
+- 事業51–100 `codex/businesses-51-100-return@5ac50e83964b0a01962841471ba8df3739c2d9d5` は修正実行中・不変、今回対象外。
+- 事業16–50 `codex/businesses-16-50-return@428308a4308320a19a9294e22925279cf1fd1528`、商業 `codex/commercial-return@85a51e8395657940fd4804e81bfa4fbc0aa808cc`、CORE `codex/core-return@07727f4a8aa9cb00fd4d9cf3f17d9447d3ddad70` はHQ検証中。検証後の別集約対象として保持。
+
+判定変更・PASS格上げなし。STOP/HOLD50維持、外部送信なし、定期job作成/変更/再有効化なし。

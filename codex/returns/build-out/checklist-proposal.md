@@ -134,3 +134,11 @@ HQ返却 `codex/hq-return@a5edb3daf7c9c9fcd48eeda95c5d711db6db04d1`（`codex/ret
 HQ検証は16–50とCOREを対象外としている。商業統合セット `85a51e8395657940fd4804e81bfa4fbc0aa808cc` はHQ対象のc9643de5後の追加で未検証。さらにfetch時点の現在tipは、16–50 `428308a4308320a19a9294e22925279cf1fd1528`（return blob `cfabf1ac1715b319781bfa9835e9ea37a608dbae`）、CORE `07727f4a8aa9cb00fd4d9cf3f17d9447d3ddad70`（return blob `4e20eac6775a8b92fb5a5a41fbeff9f0872a93e0`）。CORE `9c0a211e8b41c1a73c34737d78fab0d0b3215c28` は中間pushであり現先端ではない。これらは別途集約待ち。
 
 この参照更新で提案状態を変更しない。現在本体の判定列に同期済みで、今回も独自判定・PASSへの格上げはなし。全原典照合、追跡表日付、現claim、Windows/receipt/重複/安定記録は未取得。
+
+## 2026-12-02 JST — 事業1–15補強返却の証跡同期
+
+現行提案の状態列は引き続き `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` の `acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` と一致。今回、判定変更・PASS格上げはない。
+
+返却 `codex/businesses-1-15-return@f5794462ea0e9affe6b2e1d0c77a661396a15e86` の `codex/returns/businesses-1-15.md` blob `9d51c1fc1b2abfc77de5ac3f674e67fd1e32a0d8` はH1–H6横断請求票を追加し、先行HQ指摘（HQ@`a5edb3daf7c9c9fcd48eeda95c5d711db6db04d1`）への対応内容を説明している。請求票は未送信で、owner/原票/receipt/設定監査等を取得した証拠ではないため、項目状態は変えない。**HQによるf5794462の再検証は未実施**であり、限定付き先行評価を今回版に適用しない。
+
+別途未集約として、51–100 `5ac50e83964b0a01962841471ba8df3739c2d9d5`（修正中・先端不変）、HQ `a5edb3daf7c9c9fcd48eeda95c5d711db6db04d1`（検証実行中・先端不変）を記録。16–50 `428308a4308320a19a9294e22925279cf1fd1528`、商業 `85a51e8395657940fd4804e81bfa4fbc0aa808cc`、CORE `07727f4a8aa9cb00fd4d9cf3f17d9447d3ddad70` はHQ検証中のため、その後に別途集約する。本文詳細は[登録簿](../../sessions/registry.md)および[FINAL-v2](FINAL-v2.md)を参照。

@@ -286,3 +286,21 @@ fetchで確認した未集約の現在先端:
 4. Windows原票11群、7 jobの配信receipt/設定監査、商業追跡表最新照合日、下流重複の独立照合、7日安定記録、後継HQ受入/レーン切替/旧chat保管（各正規owner・管理画面・実測記録が必要）。
 
 STOP/HOLD50維持。対外送信、定期jobの変更・新規作成、未根拠の判定変更はしていない。
+
+## 2026-12-02 JST — 事業1–15請求パック補強の集約
+
+fetchで確認した `codex/businesses-1-15-return@f5794462ea0e9affe6b2e1d0c77a661396a15e86`（20:50:11 JST完了との本部報告。Git timestamp 20:49:53 JST）の返却 `codex/returns/businesses-1-15.md` blob `9d51c1fc1b2abfc77de5ac3f674e67fd1e32a0d8` を実読した。
+
+返却は既存B01–B15の票を維持し、HQ@a5edの横断不足指摘に対してH1–H6の請求票を追加している: 既存7 jobのreceipt/設定監査、商業追跡表照合日、7日安定、下流重複照合、後継HQ受入/切替/旧chat保管、GitHub branch-protection rules。必要原典・持ち主ロール・所在の限界・未送信の依頼文面を含む。これらは依頼文書であり、原票の受領や状態の解消を示さない。実owner、正規destination/保管先、receipt・監査原票、現行claim等は引き続き未取得。
+
+HQ独立検証 `codex/hq-return@a5edb3daf7c9c9fcd48eeda95c5d711db6db04d1`（`hq.md` blob `3cb22d36c29adff1fd4203616e9782bcc0dacc2f`）は、先行版 `1–15@565fc3f2191b64ade84708689b2bb3b322449a51`（blob `573e473136ac57c51d495471863ba90215d007f7`）を部分一致として扱い、横断請求一式は不足と指摘した。**HQは補強後の `f5794462…` をまだ再検証していない。** 先行評価を新返却へ流用せず、再検証待ちとする。
+
+### 対象外・未集約
+
+今回対象外で、fetch時点の先端は以下のとおり。独立検証後に別途集約するものも含め、今回の更新では内容確認や判定をしない。
+
+- HQ: `codex/hq-return@a5edb3daf7c9c9fcd48eeda95c5d711db6db04d1`（不変、検証実行中）。
+- 事業51–100: `codex/businesses-51-100-return@5ac50e83964b0a01962841471ba8df3739c2d9d5`（不変、修正実行中）。
+- HQ検証中・検証後の別集約対象: 事業16–50 `codex/businesses-16-50-return@428308a4308320a19a9294e22925279cf1fd1528`、商業 `codex/commercial-return@85a51e8395657940fd4804e81bfa4fbc0aa808cc`、CORE `codex/core-return@07727f4a8aa9cb00fd4d9cf3f17d9447d3ddad70`。
+
+チェックリスト判定は変更せず、PASS格上げなし。提案は現行feat@`7c5bc3676093a65d7c60865734f8ca683a3f5dc5` に同期された状態を維持。STOP/HOLD50維持、外部送信・定期job変更等なし。
