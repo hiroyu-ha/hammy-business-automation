@@ -773,3 +773,31 @@ HQ 2ba2f27の巡回148文書/検索検証は、B16 `7bfcbb6`、B51 `0515d94`、�
 HQ 2baの検証記録はbuild-out比較cutoffをce00と記載する一方、作業開始時のorigin build-out先端は `657fbf70…`。両者は異なるため、HQ本文の検証時点記述と実際の作業開始refを混同しない。今回の新集約はこの差を記録する。
 
 商業の未取得説明について、HQ巡回148が候補sheetに一般的なDrive owner権限フィールドの存在を記録しているため、「metadataにDrive owner欄も一切ない」とはしない。これは商業担当者・正規tracker custodian・last editor・現owner/claimの証拠ではなく、照合日の根拠にもならない。該当する業務上の担当/正規tracker/最新照合日は未取得を維持する。
+
+## 2026-12-03 02:38 JST — 巡回150再照合
+
+開始時に全originをfetchし、実測refをls-remoteと照合した。HQ `2ba2f278`、部門巡回149先端B1 `cdd87afe`・B16 `17d69c65`・B51 `3ad125d2`・商業 `9a543a11`・CORE `b690468c`はいずれも前回巡回149集約 `663cabaccadc9afb291687def90748be35df2b67` の記録先端と一致した。返却本文/blob SHAと一部後着差分の要約は[登録簿・巡回150表](../../sessions/registry.md)に記録。再fetch中に当該refの前進はなかった。
+
+今回改めて範囲を確認した結果、HQ 2ba2f27の検証対象はB16 `7bfcbb6`、B51 `0515d94`、商業 `1c09789`の限定文書/検索範囲。部門の現巡回149 tipはその後続のためHQ検証済みではない。HQが記した一般Drive owner metadataは商業担当、正規tracker custodian、last editor、現owner/claimと同じ意味ではない。正規trackerと最新照合日は未取得。
+
+返却内容の未取得は維持: B04/B06 owner/claim・注文からreceipt、B20 writer/監査、B35/44受付とreceipt、B41/45決定原票、B63/86/96/97完全履歴と適用、B73現行仕様/配備/受入、全50件item08、Windows原票11群/CMD1020全ACK、job receipt/audit/宛先重複照合、商業正規tracker・照合日。STOP/HOLD50維持。チェックリスト判定変更・PASS格上げなし。
+
+### 既存jobの同日read-only再確認
+
+02:38 JSTごろ既存7 exact IDを個別peek。6件active/enabled、1件finished/disabled。latest run/resultは7件ともID一致・completed・failure=false・delivery unknown。最新run IDは前回02:31観測から不変。12/03に確認済みのrunは少なくとも4つの別ID（51–100 `d8dc4b0d…`・`89004674…`、15事業収益化 `5de971a4…`・`5dcfc877…`）。これを全発火履歴とは扱わない。jobの周期・次回は既存dossierの最新表を参照。配信receipt・設定監査・宛先側重複の独立照合未取得。安定台帳の追記は同日内で、7日連続安定を認定しない。
+
+判定変更・PASS格上げなし。STOP/HOLD50維持。job変更・新設・再有効化・手動実行・再送なし。対外送信・応募・投稿・納品なし。mainへpushなし。
+
+**やりのこしたことは？** HQ独立検証対象外の現在tipをHQが評価すること。現owner/claimと業務原票、Windows原票11群・CMD1020全ACK、job receipt/settings audit/宛先重複照合、商業trackerと最新照合日を権威sourceから得ること。clarify返却02の訂正commitと7日安定記録も未取得/未成立。
+
+### 02:40 JST — fetch中に到着した巡回150部門追補
+
+巡回150の指定部門巡回149先端は全て前回663cabに収載済みであることを確認。その後の再fetchでB1、B16、B51、COREが前進していたため、これらを新着後続として別記録する。完全SHA/blobおよび各追加返却の確認範囲は[registry巡回150後着表](../../sessions/registry.md)にある。
+
+- **B1:** `5a8303f`（巡回150）。HQ 2baの対象は `1fa4ee4`で、本tipは未検証。clarify実refの確認事実と返却02の古い未取得行・訂正commitなしを分ける。B04/B06 owner/claim・取引からrecipient receipt、7 job delivery/audit/宛先照合、CMD1020全ACKは未取得。
+- **B16:** `bdfd225`（巡回150）。HQ 2baが確認したのは `7bfcbb6`まで。B20/B35/44/B41/45の一次業務原票とnamed owner/claim未取得。現況を判定しない。
+- **B51:** `e473ff7`（巡回150）。HQ 2baが確認したのは `0515d94`まで。現tipは未検証。B63/86/96/97、B73、全50 item08の原票未取得、HOLD50維持。
+- **CORE:** `94a0aea`（巡回150）。HQ 2baではCORE `fed9c70`を確認し、`b690468`以後は未検証。build-out663には `b690468`まで収載済みとのCORE記録を照合したが、本後着tipは未収載。Windows原票11群、current owner/claim、CMD1020全ACK未取得、BLOCKED維持。
+- **商業:** 直近は `9a543a1`（巡回149）、HQの限定検証対象 `1c09789`より後。正規tracker/担当/最新照合日未取得。
+
+これら後着の自己点検をHQ検証済み・受入済みと扱わない。判定変更/PASS格上げなし。STOP/HOLD50維持。

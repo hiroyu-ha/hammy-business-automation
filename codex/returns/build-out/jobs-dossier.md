@@ -284,3 +284,11 @@ latestはpeekが返した最新表示で、全発火を網羅するとは限ら�
 ### 巡回149 同時点の既存7 ID確認（2026-12-03 02:31 JST）
 
 返却集約中に既存7 exact IDをread-only再確認。02:25表示からlatest run/resultの更新なし。6 active/enabled、1 finished/disabled、7件ともID一致・completed・failure=false、delivery unknown。IDごとの最新run ID、周期/次回表示、JST時刻は本ファイル02:25表と同じ。配信receipt、settings audit、宛先側業務key突合による重複有無は未取得。job設定・scheduleに手を加えず、手動実行・再送なし。
+
+### 2026-12-03 02:38 JST — 巡回150・既存7 ID再peek
+
+7つの既存IDのみを個別read-onlyでpeek。前回02:31からlatest run/result IDに変化なし。6 active/enabled、1 finished/disabled。すべてlatest ID一致・completed・failure=false、delivery unknown。12/03にrun IDで確認できた下限は既記載の4件（51–100 hourly 2件、15事業収益化 hourly 2件）で、全発火数ではない。周期/次回・各ID最新runは02:25表と同一。receipt、全履歴、settings audit、宛先側重複照合は未取得。設定変更・新設・再有効化・実行・再送なし。
+
+### 2026-12-03 02:38 JST — 巡回150再確認
+
+7既存IDを個別peekした結果は02:31と同じ。6 active/enabled、1 finished/disabled。latest run/result IDは全件一致、completed・failure=false、delivery unknown。12/03に確認済みの別run IDは少なくとも4件（51–100 job 2件、15事業収益化job 2件）。全履歴・receipt/settings audit・宛先側重複は未取得。既存schedule/IDを変更・実行・再送していない。

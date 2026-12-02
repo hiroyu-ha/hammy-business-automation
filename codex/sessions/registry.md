@@ -774,3 +774,33 @@ HQの商業所見は、候補sheetのDrive metadataに一般的なDrive owner権
 HQ巡回148時点のbuild-out比較cutoffはHQ返却本文上 `ce00c46`。本部の実画面の説明および当build-out remoteでは開始前から `657fbf7` が存在した。従ってHQ記録が比較したbuild-out cutoffはHQ記録自身の範囲として保存し、現在のbuild-out先端の説明には転用しない。今回集約開始時のorigin build-outは `657fbf70dab47cfb822f5a389b5c5dca74e65fed`。
 
 HQ `2ba2f27`の巡回148検証はB16 `17d69c6`、B51 `3ad125d`、商業 `9a543a1`の後続差分を対象にしていない。これら3 tipおよびB1 `cdd87af`、CORE `b690468`はHQ未検証として保持する。clarify項目4のprivate ref/tip確認記録と返却02の旧未取得行・作成者訂正未実施の区別も継続。
+
+## 2026-12-03 02:38 JST — 巡回150・指定先端の再照合
+
+開始時に全origin refsをfetchし、`git ls-remote`と照合した。HQ `2ba2f278c063fab713e806d46b56bf00037eb3d1`、B1 `cdd87afee2cbd7eb22e3da9c04f1593b682a5bc9`、B16 `17d69c650ccd64b7c8a3412449eacf7a1d924fa1`、B51 `3ad125d2d694afe7fdf8042f4f8c17e37b3fdb8f`、商業 `9a543a11e339d97ec51591214e43d1efd83f00e4`、CORE `b690468cf512a69191de40f58718e8a3d7f9b66f`はいずれも実測refと一致。build-out開始先端は `663cabaccadc9afb291687def90748be35df2b67`、feat checklist本体は `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。返却path/blobは下表のとおり。各ファイルの巡回149追加差分を実読し、現先端・blobと前回663cabのregistry/FINAL-v2を対照した。
+
+| 部門 | commit / path | blob SHA | 663cabでの状態 |
+|---|---|---|---|
+| HQ | `2ba2f278` / `codex/returns/hq.md` | `0090b1fef135f5900998602bc91f2d87c098609c` | 既収載。巡回148検証: B16 `7bfcbb6`、B51 `0515d94`、商業 `1c09789`に限定。|
+| 事業1–15 | `cdd87afe` / `codex/returns/businesses-1-15.md` | `642cb83b177dcd7ad51b2076bf3e69658c494c77` | 既収載。clarify tip事実の再確認と矛盾行訂正なし、B04/B06原票・CMD1020全ACK未取得。|
+| 事業16–50 | `17d69c65` / `codex/returns/businesses-16-50.md` | `7884c73d88db339f0f466eedd651a8ee76a88614` | 既収載。HQが確認したB16 `7bfcbb6`より後続。B20/B35/44/B41/45の現行業務原票・owner/claim未取得。|
+| 事業51–100 | `3ad125d2` / `codex/returns/businesses-51-100.md` | `cab9b681e868e9a77c494ef01f6886d78bdb9a07` | 既収載。HQが確認したB51 `0515d94`より後続。B63/86/96/97、B73、50件item08の原票未取得。HOLD50維持。|
+| 商業実行 | `9a543a11` / main, handoff, division | main `e4ccd85f81ec55b9e65572c17f8002ea524b2fcc`; handoff `122a56f974a3ca0dd2104011ee0b970c68a7d410`; division `253dfbd3e1c636780618052b5bf066de7079e7a2` | 既収載。HQが確認した `1c09789`より後続。Driveの一般owner metadataと商業担当/custodian/last editorを区別。正規trackerと最新照合日未取得。|
+| CORE | `b690468c` / `codex/returns/core.md` | `18054d67b5538709c8e17bb35e2342d0794bc112` | 既収載。HQ検証cutoff `bd8b5fe`より後続。Windows原票11群未取得、CMD1020 BLOCKED。|
+
+HQ 2ba2f27の検証はB16/B51/商業の旧先端に対する文書・限定検索確認。B1 cdd87af、B16 17d69c6、B51 3ad125d、商業9a543a1、CORE b690468の最新先端をHQ検証済みとはしない。指定された各部門返却とHQ記録は前回663cabにSHA/blobまで記録済みと照合したため、本巡回では同内容の最新ref再確認を記録し、判定や未取得を変更していない。
+
+clarify項目4はbranch/tip確認済みの根拠（HQ返却内のprivate source read-only結果）と、返却02末尾の古い未取得行・作成者訂正なしを分けたまま。返却文書の内部矛盾は未解消。
+
+### 巡回150・作業中の後着返却（2026-12-03 02:40 JST cutoff）
+
+前節の巡回150再照合後、refが進んだ部門の新tipをfetchして返却diffを実読。HQ `2ba2f278`と商業 `9a543a11`は据え置き。下記は当初指定の巡回149 tipとは別の、作業中に到着した巡回150追補。
+
+| 部門 | 後着先端 | path / blob | 差分・HQ検証境界 |
+|---|---|---|---|
+| B1–15 | `5a8303f992ca52fbb2bd6d5da69fc806924ae712` | `codex/returns/businesses-1-15.md` / `6dbbf510e34122eada77f8677727c7c467ced68d` | 巡回150。HQ 2baの確認対象はB1 `1fa4ee4`までで、本tip未検証。clarify branch/tipの基礎事実は確認済みとの区別を維持、返却02末尾の訂正commitなし。B04/B06現owner/claim・同一注文の提供/受領原票、job receipt/audit/宛先重複、CMD1020全ACK未取得。 |
+| B16–50 | `bdfd2252e0db77b27bd60a6db79b4dcdbe0d964a` | `codex/returns/businesses-16-50.md` / `43adc2b387e1fffebb07b9d9825e8c3cfb3a3a3c` | 巡回150。HQ 2ba対象はB16 `7bfcbb6`で、巡回149 `17d69c6`及び本tipは未検証。B20 writer/audit/claim、B35/44受付→receipt、B41/45権限者decision原票未取得。 |
+| B51–100 | `e473ff7514af04c514352c5959ad8c79a6a386d4` | `codex/returns/businesses-51-100.md` / `1f0165be6612546a5a81707a3a7b8377a93056aa` | 巡回150。HQ 2ba対象B51 `0515d946`。巡回149 `3ad125d`と本tipはHQ未検証。B63/86/96/97完全履歴・採否/適用/owner/claim、B73現仕様/配備/受入、item08原票未取得。HOLD50維持。 |
+| CORE | `94a0aeaed059f3cd2a22d7d5002f9c44eda9e1ee` | `codex/returns/core.md` / `c3d86df16237c132296eeebbc1c05bfedb668950` | 巡回150。HQ 2baはCORE `fed9c70`を巡回147・巡回148返却未到着として記録。巡回149 `b690468`はbuild-out663に集約済みだがHQ未検証。本tipもHQ/663未収載。Windows原票11群・owner/claim未取得、CMD1020 BLOCKED。 |
+
+商業 `9a543a11` の巡回149返却は前記02:38表どおり。HQ 2baが確認した `1c09789`より後続で、正規tracker・担当・最新照合日未取得を維持。各部門の巡回150自己点検はHQ独立検証として扱わない。
