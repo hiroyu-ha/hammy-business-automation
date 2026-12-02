@@ -60,5 +60,17 @@ public repository; case-level detail stays in the private source systems.
   current numeric version was not returned. The 2026-12-01 v195 metadata is
   historical, not a current version assertion.
 - STOP classes (main, media-specific, per-case) and HOLD50 remain active.
-  Current media state and latest sheet collation date remain unverified;
-  NEXT_ACTIONS #5 stays open.
+  Current media state, owner/claim, and latest sheet collation date remain
+  unverified; NEXT_ACTIONS #5 stays open.
+
+## FINAL-v2 commercial reconciliation — 2026-12-02
+
+- FINAL-v2 (`codex/build-out@7097875e4d414eb14060a33e357b233c653971cc`)
+  and the current status index agree that current media status and the latest
+  tracking-sheet collation date remain unverified.
+- FINAL-v2 also lists commercial owner/claim as not retrieved. The prior
+  index omitted that explicit status; it is now added to the return.
+- FINAL-v2 had the tracking sheet's access/body as unverified. A filtered
+  Sheets body search now succeeds, but it yields no uniquely identifiable
+  latest collation date. No cell or row content is recorded.
+- A one-item inquiry draft is included in the return and was not sent.
