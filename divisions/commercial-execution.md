@@ -179,3 +179,10 @@ public repository; case-level detail stays in the private source systems.
   identity is unconfirmed. The latest collation date remains unverified.
   Request drafts remain unsent. STOP/HOLD50 maintained; no job or checklist
   changes.
+
+
+## 2026-12-02 HQ巡回127の反映
+
+- HQ先端 `1aa720525ad6ee215ace27dada89025049291f2f` は b7a256e の範囲記録と参照フォームpath/ref/blob/linkを確認。旧0/4検索は再現不能のまま。限定検索の確認は正規trackerや日付原票の確認を意味しない。
+- 現行返却 b963073はb7より後であり、巡回127の対象外・未検証。handoffにこの時点区分を記録。
+- 正規tracker/owner/照合欄と媒体・owner原票の持ち主役割および取得経路を項目別に記した。日付・原票状態は未取得のまま。STOP/HOLD50維持、対外送信なし。
