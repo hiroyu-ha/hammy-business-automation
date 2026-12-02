@@ -400,3 +400,23 @@ HQ `90e3`のこの検証対象一覧に **51–100@e603752d は含まれてい�
 - **事業51–100** `codex/businesses-51-100-return@32ebec163f727e69b933ff67178ce26bc987b5cb`、`codex/returns/businesses-51-100.md` blob `def158141856c550fe9ab3c1cfbedc17af2b9f65`。HQ巡回122を受け、B63/B86/B96/B97各票にlatest overlay版を個票から確定できない旨を追加。照合時に明示対応した46/50というHQ報告は維持し、残る4件は未確定。job請求の「51–100に属する7件」という範囲表現を改め、job ID `6b05b6cd1e708191a9afb52a252cdfbe` の当該1件のreceipt/audit請求と明示。7件全体の6 enabled/1 disabled・delivery unknownは横断観測として区別。個別receipt/auditとoverlay本文/履歴revision/hash、現行業務status/owner/claimは未取得。旧crosswalkは修正前の履歴としてラベル。
 
 HQの3部門所見と51–100の修正は文書/参照照合の範囲で、現行業務原票取得を意味しない。チェックリスト判定・PASS格上げなし。STOP/HOLD50維持、job変更/新設/再送、対外送信なし。
+
+## 2026-12-02 JST — 巡回124: HQ独立検証結果と旧集約指摘の時点区分
+
+開始時 `git fetch origin '+refs/heads/*:refs/remotes/origin/*'`。指定HQ先端 `codex/hq-return@322da61760a00ea220ea9ecce6d93016c1229060`（`codex/returns/hq.md` blob `0a330ffe221b9ba6d2280512ae51c478026b0b4e`、431行）を全文実読した。HQ返却の追加節が引用する build-out `7ef49b529453bf68faf7f20f21833857ad7ab6ac` は本作業前 build-out `226e0a216013fd99222af274651986bdcf7e396a` の祖先。
+
+### HQ検証所見
+
+- **事業1–15 `47f30f57b921d13d4558b443fdd2c38a1ff8bf1c`**: HQ@322の巡回122表はH5のpath/blob訂正を整合と確認した。ただし受入・切替・旧chat archive receiptの実証はない。現行現場原票は未取得。
+- **事業16–50 `35fafe279de2fcdc08405f9d8a975301b7092793`**: HQが参照するHQ文書/限定の自己点検記載は整合する一方、current canonical locator、現owner/claim、個別原票は未取得。非公開Drive等の探索をHQが再実行したという意味ではない。
+- **商業 `b7a256e6bb9f44df9a2ee70505b736e5d2846af6`**: 限定検索記録（`入力!A1:AE650`、「照合日」0行、「照合」10行）は返却記載と一致。範囲外/別6タブ、正規tracker同一性、owner、正式照合欄は未確認。最新照合日は未取得、商業master全文の再読も今回のHQ検証外。
+- **事業51–100 `32ebec163f727e69b933ff67178ce26bc987b5cb`**（返却blob `def158141856c550fe9ab3c1cfbedc17af2b9f65`）: job請求が51–100の単一ID `6b05b6cd1e708191a9afb52a252cdfbe` に限定され、複数ライン横断7件と分離されたこと、B63/B86/B96/B97でlatest overlay版が未確定と示されたことを確認。修正は指摘どおり。該当job receipt/audit、4件の版対応、全overlay本文/履歴hash、各事業の現行status/owner/claimは未取得。
+- **CORE `f3fc1c077b6cf93d30a2f8748013660d943d64fe`**: HQは送付セットの文書・様式差分（core return blob `f9163d00be583a3548112203d630a8db85846cb5` と関連書類）を実読し、説明・手順・様式の範囲で整合とした。fixed kit 10ファイルは指定build-out pin `2b3a9d9f44548fdf45d7ed7ceb512c61014fcee4` に対し10/10 blob一致し、改訂でkit自体は変わっていない。これは文書整合確認であり、実機実行ではない。Windows原票11群未取得、手順未実行、CMD1020 BLOCKED維持。
+
+### 旧集約指摘と現行記録の照合
+
+HQの「事業51–100修正が集約から欠落」は、HQが検証対象とした旧 `codex/build-out@7ef49b5…` についての指摘として正しい。その旧先端の `FINAL-v2.md` blob `a0b3d0dbc1fe8500deadd0411968dd5218e3fd2c`、提案blob `14060d7ceb5213f205a57b763c52992d22af80a0`、登録簿blob `6b825666b26acf988c883241e4752ca665dd6b97` をHQが引用し、`32ebec16` を参照しないと報告した。
+
+別途、現行の集約先端 `codex/build-out@226e0a216013fd99222af274651986bdcf7e396a` の3ファイルを実読・grepで確認した。`FINAL-v2.md` blob `9929330ee3af4fff18cfbc22720cd7cab434e3b4`、`checklist-proposal.md` blob `f960a25bf5749656844cc60423c96b643627f02f`、本登録簿の当該時点blob `2be3e2107b341fc49779701b93501c6ed5cdfe22` はいずれも巡回123節で `32ebec16` とblob `def15814…` を明記し、1件限定job請求と4事業の未確定overlay注記を記録している。従って旧版の指摘は現行集約で**解消済み**。FINAL-v2冒頭側にある「未反映」は旧スナップショットの記録として残り、その直後の巡回123節が後続反映を示す。判定変更/PASS格上げなし。
+
+STOP/HOLD50維持、定期job変更・新設・再送なし、対外送信なし。未取得を完了扱いしない。

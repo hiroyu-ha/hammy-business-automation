@@ -358,3 +358,17 @@ fetch後に実読した更新と範囲は[登録簿](../../sessions/registry.md)
 - **51–100請求修正:** B63/B86/B96/B97はlatest overlay版を個票から確定できない旨を追記。job請求を複数ライン横断7件全体と混同せず、51–100のjob ID `6b05b6cd1e708191a9afb52a252cdfbe` の1件に限定する文面へ修正。全7件の6 enabled/1 disabled・delivery unknownは横断観測と区別。対象1件のreceipt/audit、4件の版対応、overlay履歴hash、現行status/owner/claimは未取得。
 
 今回の追加は資料・参照の照合と依頼文の範囲修正であり、原典取得を示さない。判定変更・PASS格上げなし。STOP/HOLD50維持、job操作・対外送信なし。
+
+## 2026-12-02 JST — 巡回124: HQ再検証の集約
+
+HQ `codex/hq-return@322da61760a00ea220ea9ecce6d93016c1229060`（`codex/returns/hq.md` blob `0a330ffe221b9ba6d2280512ae51c478026b0b4e`、全文431行）を実読し、現行build-out `226e0a216013fd99222af274651986bdcf7e396a` と引用先を照合した。詳細は[登録簿](../../sessions/registry.md)参照。
+
+- 事業1–15@47f30f57: H5参照path/blob訂正は整合。受入・切替・archive receiptは未取得。
+- 事業16–50@35fafe27: 限定されたHQ文書確認は整合。現行canonical locator、owner/claim、個別原票は未取得。
+- 商業@b7a256e: 限定検索記録「照合日」0/「照合」10は記載と一致。未検索範囲、正規tracker、owner、最新照合日は未取得。
+- 事業51–100@32ebec16: HQはjob請求の対象を当該1件に限定した修正とB63/B86/B96/B97の未確定注記を確認。receipt/audit、4件の版対応、現行status/owner/claimは未取得。
+- CORE@f3fc1c0: HQは文書・様式内の整合を確認し、固定kit 10ファイルは指定pinと10/10 blob一致。Windows原票11群は未取得、手順未実行、CMD1020 BLOCKED。
+
+**時点区分:** HQが指摘した「51–100修正の集約漏れ」は検証対象 `build-out@7ef49b5` に対してのものである。現行 `build-out@226e0a2` のFINAL-v2/registry/checklist proposalは、いずれも `businesses-51-100-return@32ebec16` とblob `def15814…`、1件限定請求および4事業の未確定注記を既に記載している。よって旧集約への指摘は現行先端で解消済み。既存の「未反映」文は7ef49b5時点の履歴として読む。
+
+今回、判定変更・PASS格上げなし。STOP/HOLD50維持。未取得原典・実機証跡は未取得のまま。

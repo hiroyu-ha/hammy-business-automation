@@ -187,3 +187,11 @@ SHA/更新ファイルの詳細および閉じる情報源は[登録簿](../../s
 - 51–100 `codex/businesses-51-100-return@32ebec163f727e69b933ff67178ce26bc987b5cb`（return blob `def158141856c550fe9ab3c1cfbedc17af2b9f65`）: B63/B86/B96/B97 latest overlay版を未確定と明記し、job receipt/audit請求を51–100の1件へ限定。全7件は複数ライン横断集計。原票未取得で、item 08の現行status/source/next actionや関連項目を閉じない。
 
 item 08はNot retrievedのまま。その他の判定も変更なし。未取得の閉じ方は各項目の現行原典（個票overlayの履歴、該当job管理画面のreceipt/audit、各事業owner/custodianの現行原票、商業正規trackerの照合記録）で確認する必要がある。STOP/HOLD50維持。
+
+## 2026-12-02 JST — 巡回124のHQ証跡（判定据え置き）
+
+チェックリスト本体に対する提案判定は変更しない。根拠: HQ `codex/hq-return@322da61760a00ea220ea9ecce6d93016c1229060`、`codex/returns/hq.md` blob `0a330ffe221b9ba6d2280512ae51c478026b0b4e`。部門別所見と未取得は[登録簿](../../sessions/registry.md)・[FINAL-v2](FINAL-v2.md)に記録した。
+
+HQが「51–100修正の集約漏れ」としたのは旧 `build-out@7ef49b529453bf68faf7f20f21833857ad7ab6ac` の3ファイルに対する指摘。現行 `build-out@226e0a216013fd99222af274651986bdcf7e396a` ではFINAL-v2/登録簿/本提案すべてが `businesses-51-100-return@32ebec163f727e69b933ff67178ce26bc987b5cb`（blob `def158141856c550fe9ab3c1cfbedc17af2b9f65`）を参照し、1件限定job請求とB63/B86/B96/B97のoverlay版未確定を記載している。旧指摘は現行先端で解消済み。
+
+項目状態を変える原典照合はないため、PASS格上げなし。Windows原票11群・CMD1020現地状態、job receipt/audit、current claim/owner、商業最新照合日等は未取得のまま。STOP/HOLD50維持。
