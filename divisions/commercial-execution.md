@@ -468,3 +468,17 @@ Drive title検索を限定query/top-10で試したが、正規tracker登録簿�
 master/Drive/sheetから得た証跡と限界、正規tracker・custodian・実担当割当・公式最新照合日の原票保持者と取得経路は主返却に記載。いずれも未取得。照会文未送信。STOP/HOLD50維持、外部行為なし、ジョブ変更・判定変更なし。
 
 **やりのこしたことは？** 現行先端のHQ独立検証と、正規tracker/custodian・担当割当・公式最新照合日の原票取得。
+
+## 巡回157 更新（2026-12-03 JST）
+
+HQ巡回155後着追補は商業 `5ffb42e…` の3文書を参照照合し、build-out巡回156も同先端を集約。よって `5ffb42e` までの文書/Git cutoff差は解消した。自部門現行 `f66c5acb1a56a8ecb7008d2c100e2571064a740d` はHQ `7e5b03c…` およびbuild-out `a626959…`のcutoff後であり、未検証・未集約。業務原票の確認を意味しない。
+
+正規tracker/custodianは責任分担・アクセス権台帳から役割保持者を特定し、正式locatorと権限根拠を取得する。実担当者は有効日付き担当割当/公式責任表を責任表管理者から取得する。最新照合日は正規tracker確定後、欄/logの権限者が原記録をread-onlyで確認し、source locator・日付を提示する。本部は正規性、担当の現行性、欄定義とtimezoneを照合する。いずれも未取得。Drive ownerやmodified時刻で補わない。
+
+照会文は未送信。STOP/HOLD50維持、対外送信・応募・投稿・納品なし、job変更なし、判定変更/PASS格上げなし。
+
+**やりのこしたことは？** HQによる現行先端 `f66c5ac` の確認とbuild-outへの集約、正規tracker・custodian・実担当割当・公式最新照合日の原票取得。
+
+### 作業中に到着した後続cutoff
+
+再fetchしたHQ巡回157 `0378f02166d4897d6a64e51a67c0c8e8eafc58d6` は自部門 `f66c5ac` を参照記録したうえでHQ未検証と区分。build-out巡回157 `14026ddc864c8dcd69cdf6c1d41b4ef56ec027a0` は同じ自部門先端と3 blobを最終fetch表に集約している。したがってbuild-out集約は済み、HQ独立検証は未実施。原票・tracker・担当・最新照合日は未取得。STOP/HOLD50維持、照会文未送信。

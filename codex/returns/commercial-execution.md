@@ -1017,3 +1017,41 @@ HQ巡回155はbuild-out `00812b0…` と商業 `c41b6d2…`・3返却blobを当�
 以前の限定Drive title検索は正規tracker・custodian・担当割当原票を特定していない。照会文は作成済み下書きのみ、送信していない。STOP/HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？** 自部門先端 `5ffb42e…` をHQが独立検証しbuild-outへ後続集約すること。正規tracker/custodian、実担当割当、公式最新照合日の権威原票を役割保持者から取得すること。照会文は未送信。
+
+## 巡回157 — HQ/build-out cutoff再照合と取得経路更新（2026-12-03 JST）
+
+### 開始時ref・実読範囲
+
+開始時に `git ls-remote origin` を実行してからHQ・build-out・commercial-returnをfetchし、refを照合した。実測先端はHQ `7e5b03c47dc968ac9bdda7e600a9304b50d64c1d`、build-out `a62695989147fa3b30108691eb95bf14459ebb3f`、自部門 `f66c5acb1a56a8ecb7008d2c100e2571064a740d`。HQ・build-outは依頼指定SHAと一致。自部門 `f66c5ac` は `5ffb42e` の後続。
+
+実読したHQ `codex/returns/hq.md` はblob `acf5ae7ea588580fc94e55830fde899b7f5e0094`。巡回155の初回記録と再fetch後追補を読み、後追補にある `5ffb42e` の3文書/path/blob確認を確認した。build-out `codex/returns/build-out/FINAL-v2.md` はblob `28cff992c24fea799b092a21c8644f2792bcae03`、`codex/sessions/registry.md` はblob `d9d7acf6b1c2f9c8da747b63c6237ece968f3d04`。FINAL-v2の巡回156集約部を実読し、`5ffb42e` の参照収載を確認した。今回の自部門先端3文書は主文書blob `0dec150f859eaa58830e87354de12a5b9695019a`、handoff blob `c51628a1c1cd778916278ed9afeebc3b794e8d1b`、部門ページblob `d8a029c70f6a288463bceb72895bab5206a2998f`。これらと今回の自己点検は業務原票の独立確認ではない。
+
+### 検証範囲の未整合と解消可否
+
+HQ巡回155の再fetch後追補は商業 `5ffb42e801bed30f5f1c7f14032d725271399d1b` と3文書のblobを照合対象として明記している。build-out巡回156もFINAL-v2に同じ `5ffb42e` を商業先端として収載し、主返却・handoff・部門ページの参照を掲げている。従って、旧HQ/build-out記録のcutoff差は、**`5ffb42e` までの文書/Git参照範囲に限り解消**したと確認する。原票、live claim、tracker、担当、照合日が検証されたという意味ではない。
+
+現在の自部門先端 `f66c5acb1a56a8ecb7008d2c100e2571064a740d` は `5ffb42e` の後続で、HQ `7e5b03c` の検証記録にもbuild-out `a626959` の巡回156集約にも含まれない。従って**現先端に関する検証/集約範囲差は未解消**。commit時刻の前後だけから検証済みとは扱わない。HQによる現先端の文書/Git参照確認と、後続build-outへの収載が必要。
+
+### 正規tracker・実担当・最新照合日の取得経路
+
+以下は前回までのDrive本文・候補Sheetの限定範囲確認記録を引き継いだ状態であり、本巡回でDriveまたはSheetを再照会したものではない。既知の範囲では、商業マスター本文から照合日/正規trackerの原票は得られず、候補Sheetの8範囲に「照合日」一致はなく、正規性や業務上の担当を示す原票は未特定。未取得の項目・取得に必要な持ち主の役割・経路は次のとおり。
+
+| 未取得項目 | 必要な原票・持ち主の役割 | 取得経路と本部の確認 |
+|---|---|---|
+| 正規trackerとcustodian | 正式tracker登録簿/locator、または公式欄・照合logとアクセス権を示す原票。持ち主は商業tracker custodianまたは公式log閲覧権限者。個人名・現行割当は未取得。 | 本部が内部の責任分担/アクセス権台帳から役割保持者を特定し、正式名称・locator・tab/fieldまたはlog ID・権限根拠を受領。本部は正式trackerとの同一性と回答権限を確認する。Driveファイルの一般owner権限をcustodianとみなさない。 |
+| 照合作業の実担当者 | 有効期間付きの現行担当割当原票、または公式業務責任表。持ち主はtracker custodianまたは責任表管理者。人物と割当証跡は未取得。 | 責任表管理者から担当役割・有効期間・根拠原票参照を受領。本部が対象業務、現行性、権限を照合する。 |
+| 公式な最新照合日 | 正規trackerの公式日付欄または照合log原記録。持ち主は当該欄/logを閲覧できるcustodian/権限者。日付・原票参照は未取得。 | 正規tracker確定後、権限者がread-onlyで欄/logを開き、source locatorと日付を返す。本部が欄の定義、基準時刻、timezone、原典権限を確認する。Drive modified時刻や限定範囲の0件で代用しない。 |
+
+照会文は既存下書きのまま送信していない。STOP/HOLD50維持。対外送信・応募・投稿・納品なし、定期job変更・新設・再送なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？** HQによる自部門先端 `f66c5ac` の文書/Git参照確認とbuild-outへの後続集約。正規tracker/custodian、実担当割当、公式最新照合日の権威原票取得。照会文は未送信。
+
+### 作業中に到着したHQ巡回157・build-out更新の追補
+
+push前の再`git ls-remote`でHQとbuild-outの先端更新を検出したため追加fetchし、差分を実読した。再確認時の先端はHQ `0378f02166d4897d6a64e51a67c0c8e8eafc58d6`（blob `2b0f59401ec9346bab4d75c8188eeb2b72d48bab`）、build-out `14026ddc864c8dcd69cdf6c1d41b4ef56ec027a0`（FINAL-v2 blob `6ffc1ac435f628d23040ada2c43f51c5a93e05d6`、registry blob `9caf69b74675d31f8ab6162a590bd073b54f7a95`）。再度の`ls-remote`でもこれらのSHAを確認した。
+
+HQ巡回157は自部門 `f66c5ac` と3文書のpath/blobを掲載したうえで「今回SHAはHQ未検証」と区分している。build-out `14026dd`の巡回157最終fetch表は、商業 `f66c5ac` と主文書・handoff・部門ページの3 blobを掲載しており、`14026dd`のFINAL-v2/registryでも参照一致を確認した。よって状態は**build-outへの文書/Git参照集約は済み、HQ独立検証は未実施**。`a626959`・`7e5b03c`時点に対する初回の未集約・未検証判定は、その時点の記録として維持する。HQの文書/Git確認は業務原票検証ではない。
+
+tracker・custodian・実担当・公式最新照合日は依然未取得。取得経路は上記表のとおり。照会文未送信、STOP/HOLD50維持、対外送信・応募・投稿・納品なし、job変更・判定変更・PASS格上げなし。
+
+**やりのこしたことは？** HQが `f66c5ac` を独立検証すること。正規tracker/custodian、実担当割当、公式最新照合日の権威原票を所定の持ち主から取得すること。照会文は未送信。

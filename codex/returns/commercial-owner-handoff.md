@@ -578,3 +578,19 @@ Driveのtracker/責任/担当割当の限定title検索も、正規登録簿や�
 商業master v35、候補SheetのDrive owner権限metadataと日付見出し検索を再確認した証跡、範囲、未取得の正規tracker/custodian・担当割当・公式照合日を持つ役割と取得経路は主返却の巡回156表を参照。照会文は送信しない。
 
 **やりのこしたことは？** 最新自部門先端のHQ検証とbuild-out集約、権威あるtracker・担当割当・最新照合日の原票取得。
+
+## 巡回157 状態更新（2026-12-03 JST）
+
+HQ `7e5b03c47dc968ac9bdda7e600a9304b50d64c1d` の巡回155後着追補と、build-out `a62695989147fa3b30108691eb95bf14459ebb3f` の巡回156集約を実読。両者の文書/Git参照範囲は `5ffb42e801bed30f5f1c7f14032d725271399d1b` まで対応しているため、その先端までのcutoff差は解消。現行自部門 `f66c5acb1a56a8ecb7008d2c100e2571064a740d` は両記録のcutoff後で、未検証・未集約。
+
+受け渡し後も未取得のまま残るもの:
+
+- **正規tracker/custodian:** 本部が内部責任分担・アクセス権台帳から商業tracker custodianまたは公式log閲覧権限者を特定し、正式locator、tab/fieldまたはlog ID、権限根拠を取得する。回答権限とFINAL-v2参照を照合する。
+- **実担当者:** tracker custodianまたは責任表管理者から有効日付き現行担当割当/公式業務責任表と原票参照を取得する。本部が業務範囲・現行性・権限を確認する。
+- **公式最新照合日:** 正規tracker特定後、その欄/logの権限者がread-onlyで原記録を確認し、source locatorと日付を返す。本部が欄定義・基準時刻・timezoneを確認する。Drive modified日時や候補Sheetの限定検索結果は代用しない。
+
+照会文は下書きのまま。送信しない。STOP/HOLD50維持、対外送信・応募・投稿・納品なし、job変更・判定変更・PASS格上げなし。
+
+### 作業中に到着した後続cutoff
+
+再fetchでHQ `codex/hq-return@0378f02166d4897d6a64e51a67c0c8e8eafc58d6` とbuild-out `codex/build-out@14026ddc864c8dcd69cdf6c1d41b4ef56ec027a0` を確認・実読。HQ巡回157は現行 `f66c5ac` の3文書を記録しつつHQ未検証と区分。build-out巡回157の最終fetch表は同じ先端・blobを収載。従ってbuild-out集約は反映済み、HQ独立検証は未実施。tracker・担当・公式最新照合日は未取得のまま。照会文は送信しない。
