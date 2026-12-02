@@ -1627,3 +1627,42 @@ HQ P174 `ca3b7c2…`検証に含まれるのはP176 B51の文書/path/blob参照
 ### 作業中の再fetchで後着したB51–100 P177
 
 push直前のref再測定でB51–100が `bac4b5cca6d33efffdbcc03af0de8137fe5dd42b`（parent `ad68722c848a43a390aff8cb81c949424833f40e`）へ進んでいたためfetchし、`codex/returns/businesses-51-100.md` blob `88e54edfef2845a68937cdfed037e07e70a2d5c9`のP177節を全文実読した。P177はHQ P173/P174、build-out P176のcutoffを記録し、B63/B86/B96/B97/B73/item08に必要な原票・担当役割・取得経路を具体化している。ただしそれらは取得計画/locatorの記載で、各原票・現owner/claim・適用判断・業務成果を取得した証拠ではない。HQ P174が文書/path/blob確認したのはB51 P176までであり、P177はHQ P174検証・build-out P176集約後着として区別する。HOLD50維持、判定変更/PASS格上げなし。
+## 巡回178集約 — HQ174検証・最新部門返却（2026-12-03 JST）
+
+### 実測先端と実読blob
+
+開始時に `git ls-remote origin` で対象branchを実測し、全branchをfetchしてremote-tracking refと照合した。指定値と一致した。開始時のbuild-out先端は `ea497ae1394a0e390020bc5677b05c4302cc9635`、featは `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。指定されたHQ P173 commit `3ed62d1be0b92730d9168c536ea79ded6a6d7382`に加え、branch先端はその子のP174 `ca3b7c283b6565ea8d6cf1b1b49da5c84f610188`だったため両方を確認した。
+
+| 対象 | 先端commit | 実読path / blob SHA | 読了範囲 |
+|---|---|---|---|
+| HQ P173 / P174 latest | `3ed62d1be0b92730d9168c536ea79ded6a6d7382` / `ca3b7c283b6565ea8d6cf1b1b49da5c84f610188` | `codex/returns/hq.md`: P173 `5f742004f70c8c635831d66cb8cadde957328887`; P174 `23db39b80c8f0bdbc5b750829fdbb7d068286697` | P173・P174検証節とcutoff追補を実読。 |
+| B1–15 P176 | `dd39f87bd1b68808d5385aa36e16d937c9926e83` | `codex/returns/businesses-1-15.md` / `20cecd6fdd6ea99c1500f94924829872cf579b2d` | P176追加節を実読。 |
+| B16–50 P178 | `bafc2bc3bfb088b46315927b5e822da55bc0e53e` | `codex/returns/businesses-16-50.md` / `6725de6ff9e86bed09d6e5764dbbc433665872b3` | P178追加節と特別5件の取得条件を実読。 |
+| B51–100 P177 | `bac4b5cca6d33efffdbcc03af0de8137fe5dd42b` | `codex/returns/businesses-51-100.md` / `88e54edfef2845a68937cdfed037e07e70a2d5c9` | P177追加節、B63/B86/B96/B97/B73/item08の取得経路を実読。 |
+| Commercial P178 | `2bcfe4549d423266a6548fc5932eb6aa0f7be472` | `codex/returns/commercial-execution.md` / `0911c3c518c4385b9027d3a574f62f5e677340ce`; `codex/returns/commercial-owner-handoff.md` / `6013fd4dcc5ca758a4cc74f3f56550574b2a7418`; `divisions/commercial-execution.md` / `a334ff4083b8ec2370b4f8a755713ec20686d96b` | P178追加差分3点を実読。 |
+| CORE P178 | `ab7a85408c0e94946513e1742afab6362c3c4100` | `codex/returns/core.md` / `6b88808ad584850b1bd9aed23337dd72e901829f` | P178追加節とWindows原票11群の必要物・経路を実読。 |
+
+### HQ照合範囲と後着返却
+
+HQ P174 `ca3b7c2…`はbuild-out P176 `9dd57ed0547362808d0a47f56205cc9d9afa08a0`と、B1 P175、B16 P177、B51 P176、commercial P177、CORE P177のcommit/path/blob参照を照合している。B51 P176はbuild-out P176にはcutoff後着・未掲載だが、HQ P174は文書/path/blobを確認している。いずれも業務一次原票、current owner/claim、job管理画面・receipt、Windows実機を検証したものではない。
+
+今回対象の最新返却は、B1 P176、B16 P178、B51 P177、commercial P178、CORE P178で、HQ P174およびbuild-out P176 cutoff後着。本文を実読し、ref/path/blobを照合して登録するが、HQ検証済みとは扱わない。各返却は必要な原票・責任ロール・取得経路を具体化している一方、現在のclaimや業務原票の取得を示していない。B20/B35/B44/B41/B45、B63/B86/B96/B97/B73/item08の業務状態は未確定/未取得のまま。Windows原票11群は全件未取得、CMD1020はBLOCKED。HOLD50を維持する。
+
+### チェックリスト・ジョブ・安定記録
+
+`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`を基準に、提案は現行本体の判定同期を維持。判定変更・PASS格上げなし。
+
+2026-12-03 07:47:33 JST（2026-12-02 22:47:33 UTC）頃、既存7 job IDを各1回read-only peek。6 enabled、11月集中1件 disabled。最新run/resultはjobs dossierの当該時刻表に記録。B51–100 job run `36e77e9d-5f54-8331-b5c3-413c28355989`はcompleted表示・run/result ID一致だがscheduled 07:09:49に対してstarted 07:08:53の時刻順不整合が継続。HQ/15 jobはrun `85520698-18fc-832c-af7a-1b75d659624e`が07:45 scheduled、07:46:05 started、07:47時点in_progress・completed_atなし。一方 `latest_result`は前run `0390d2a4-33f8-8321-a582-9e9224acf96f`のままなので、新runの結果とは扱わない。全7件delivery unknown。latest-only peeksでは全発火履歴・下流重複を判定できず、receipt/settings auditは未取得。安定台帳に同日追記したが7日安定とは認定しない。job設定変更・新設・再有効化・手動実行・再送なし。
+
+### 未取得・次に要る原票
+
+- 現claim・業務原票: HQ/部門の権威あるowner/claim台帳の有効期間付きrowと各事業の正規業務system record。named owner・custodianが分かる原行が必要。
+- Windows原票11群・CMD1020: COREが示す群別原票、現地取得日時・run/cycle・hash/size・実配備情報を含むprivate原票一式を運用者が読み取り専用で回収。CMD1020 BLOCKED解除に必要なissuer/recipient ACKと全保存先検索証跡。
+- 7 job receipt/設定監査/完全履歴: 管理画面の各IDの全run履歴・schedule/settings変更監査・destination/delivery receiptとrecipient側受領記録。重複照合にはrun IDをstable operation/idempotency key・適用結果へ結ぶ宛先監査行が必要。
+- Commercial tracker/current custodian/latest reconciliation date: 本部責任/ACL台帳の登録原行、期間付き担当割当行、tracker上の公式照合日field/log原票。
+- 7日安定: 連続7日それぞれの全発火・結果回収・重複・復旧の実測と必要receiptを取得。未到来日を先埋めしない。
+- clarify返却02項目4: 作成者の訂正commitと矛盾を解消した同pathの全文。未訂正行が残る間は未解決。
+
+STOP/HOLD50維持。判定変更/PASS格上げなし。対外送信なし。既存jobの変更・新規作成・再有効化なし。
+
+**やりのこしたことは？** 上記の業務原票・claim、Windows原票11群とCMD1020証跡、job receipt/audit/重複照合、商業tracker照合日、7日連続実測、clarify項目4の訂正commitが残る。P178/P177後着返却のHQ独立検証も未着。

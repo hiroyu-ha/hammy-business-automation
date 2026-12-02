@@ -1429,3 +1429,17 @@ push前の再`git ls-remote`とfetchでB1 `dd39f87bd1b68808d5385aa36e16d937c9926
 ### 巡回177 作業中後着 — B51–100 P177
 
 再`git ls-remote`/fetchでB51–100が `bac4b5cca6d33efffdbcc03af0de8137fe5dd42b`（parent `ad68722c848a43a390aff8cb81c949424833f40e`）に進んだことを確認。`codex/returns/businesses-51-100.md` blob `88e54edfef2845a68937cdfed037e07e70a2d5c9`のP177節を実読。B63/B86/B96/B97/B73/item08の必要原票・持ち主役割・取得経路を記録しているが、原票とnamed owner/current claimは未取得。P177はHQ P174/build-out P176 cutoff後着・未検証。P176はHQ P174が文書/path/blob照合した一方、build-out P176 cutoff後着・未掲載。HOLD50維持、判定変更/PASS格上げなし。
+## 巡回178 — 指定返却のcutoff・ref/blob登録（2026-12-03 JST）
+
+開始時`git ls-remote`と全branch fetchで、build-out `ea497ae1394a0e390020bc5677b05c4302cc9635`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、HQ P173 `3ed62d1be0b92730d9168c536ea79ded6a6d7382`およびHQ最新P174 `ca3b7c283b6565ea8d6cf1b1b49da5c84f610188`を確認。下記各tipは開始時の実測と一致した。
+
+| 部門 | 実測tip | 返却path / blob SHA | 読了所見/cutoff |
+|---|---|---|---|
+| HQ | P173 `3ed62d1be0b92730d9168c536ea79ded6a6d7382`; latest P174 `ca3b7c283b6565ea8d6cf1b1b49da5c84f610188` | `codex/returns/hq.md`: P173 `5f742004f70c8c635831d66cb8cadde957328887`; P174 `23db39b80c8f0bdbc5b750829fdbb7d068286697` | 両検証節を実読。P174はbuild-out P176とB1 P175/B16 P177/B51 P176/commercial P177/CORE P177のGit文書参照を照合。業務原票検証ではない。 |
+| B1–15 | P176 `dd39f87bd1b68808d5385aa36e16d937c9926e83` | `codex/returns/businesses-1-15.md` / `20cecd6fdd6ea99c1500f94924829872cf579b2d` | P176を実読。B04/B06現owner/claim・業務原票・注文から受領・job全履歴/receipt・CMD1020全ACK/search証跡未取得。HQ P174/build-out P176 cutoff後着。 |
+| B16–50 | P178 `bafc2bc3bfb088b46315927b5e822da55bc0e53e` | `codex/returns/businesses-16-50.md` / `6725de6ff9e86bed09d6e5764dbbc433665872b3` | P178を実読。B20/B35/B44/B41/B45 current row/key・named owner/claim・writer/受付/decision原票未取得。HQ P174/build-out P176後着。 |
+| B51–100 | P177 `bac4b5cca6d33efffdbcc03af0de8137fe5dd42b` | `codex/returns/businesses-51-100.md` / `88e54edfef2845a68937cdfed037e07e70a2d5c9` | P177を実読。取得経路を具体化。B63/B86/B96/B97/B73/item08の原票・named owner/current claimは未取得。HQ P174/build-out P176後着。HOLD50維持。 |
+| Commercial | P178 `2bcfe4549d423266a6548fc5932eb6aa0f7be472` | main `codex/returns/commercial-execution.md` / `0911c3c518c4385b9027d3a574f62f5e677340ce`; handoff `codex/returns/commercial-owner-handoff.md` / `6013fd4dcc5ca758a4cc74f3f56550574b2a7418`; division `divisions/commercial-execution.md` / `a334ff4083b8ec2370b4f8a755713ec20686d96b` | P178差分3点を実読。tracker/custodian・実担当・公式最新照合日未取得。HQ P174が検証したのはP177まで。 |
+| CORE | P178 `ab7a85408c0e94946513e1742afab6362c3c4100` | `codex/returns/core.md` / `6b88808ad584850b1bd9aed23337dd72e901829f` | P178を実読。Windows原票11群と実名custodian/current claim/source locator/ACL/承認は未取得。CMD1020 BLOCKED。HQ P174が検証したのはP177まで。 |
+
+HQ P174の検証範囲はGit上のref/path/blobで、業務原票・current claim・job管理画面/receipt・Windows実機の検証ではない。P51 P176はbuild-out P176 cutoff後着・未掲載だがHQ P174が文書/path/blobを確認。B1 P176、B16 P178、B51 P177、commercial P178、CORE P178はHQ P174 cutoff後着・未検証。今回、判定変更/PASS格上げなし、STOP/HOLD50維持。
