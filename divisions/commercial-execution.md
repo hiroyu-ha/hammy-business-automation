@@ -526,3 +526,11 @@ STOP/HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
 ### HQ巡回164後着
 
 push前再fetchでHQ `843e49c1891b72ccb91f15810cb35a764567e71f`（`hq.md` blob `af19b99de7c852e903b4ace4389d9c224fb47b6e`）を確認し、e8c094fの後着30行を実読した。B16/B51のcutoff追記で、商業の正規tracker・実担当・最新照合日の証跡は増えていない。未取得のまま維持。
+
+## 巡回164／165 更新（2026-12-03 JST）
+
+開始時に`git ls-remote`後fetchし、HQ `843e49c1891b72ccb91f15810cb35a764567e71f`、build-out `c85112062a513bff88b5806294dc9b4e14b69bd6`、自部門`61f7e4516dd8daca7bf2280221f5f9a3f3bb3995`を実測した。HQ報告blob `af19b99de7c852e903b4ace4389d9c224fb47b6e`、build-out FINAL-v2 blob `6d598f74139a41c51df0b8fe205fd0fec3022e3`およびregistry blob `54f91e58c55a212f3b20e41a6b9047872da92db4`の該当箇所を実読。build-outは商業返却`78aac671`と3文書blobを後着refとして登録しているが、業務原票の取得・HQの業務証跡検証を示さない。HQ164にはtracker、実担当、照合日の新証拠なし。B16/B51のHQ cutoff後着も未検証・未集約として区別する。
+
+正規tracker/custodianは本部の責任分担・ACL台帳管理者が役割保持者を特定し、正式locator・tab/fieldまたはlog ID・権限根拠を取得する。実担当者は責任表管理者またはcustodianから適用期間と範囲のある担当割当原票を取得する。公式最新照合日は正規trackerの日付field/log閲覧権限者からread-only原記録locator・日付・timezone・field定義を取得する。原票・実名・tracker名・日付はいずれも未取得。照会文は未送信。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし。
+
+**やりのこしたことは？** 本部台帳から実custodian/責任表管理者を特定し、正規tracker登録・担当割当・公式照合日原票を権限者から取得して本部照合すること。

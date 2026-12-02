@@ -652,3 +652,17 @@ HQ巡回163の`codex/returns/hq.md`（blob `7633cc06b41c1c62986f67615dff59331c9e
 ### HQ巡回164後着の確認
 
 push前にHQ refが`e8c094f`から`843e49c1891b72ccb91f15810cb35a764567e71f`へ進んだため追加を実読した（`hq.md` blob `af19b99de7c852e903b4ace4389d9c224fb47b6e`、parent `e8c094f`）。追記はB16/B51の後着refと検証cutoffを記録し、商業tracker/担当/最新照合日に関する新証跡はない。指定HQ163の検証結果とHQ164後着記録を分け、未取得を維持する。
+
+## 巡回164／165 更新 — HQ164・build-out c851 照合（2026-12-03 JST）
+
+開始時`ls-remote`/fetchでHQ `843e49c1891b72ccb91f15810cb35a764567e71f`、build-out `c85112062a513bff88b5806294dc9b4e14b69bd6`、自部門`61f7e4516dd8daca7bf2280221f5f9a3f3bb3995`を確認。HQ `codex/returns/hq.md` blob `af19b99de7c852e903b4ace4389d9c224fb47b6e`の巡回164節、およびbuild-out FINAL-v2 blob `6d598f74139a41c51df0b8fe205fd0fec3022e3b`・registry blob `54f91e58c55a212f3b20e41a6b9047872da92db4`の巡回163登録箇所を実読した。
+
+build-out c851は商業返却`78aac671fadccb05e2206b992fa5613c3530ea32`を後着refとして登録し、main `f6231d575b35373f416791aa88e95adecbde3a1c`、handoff `8bb5f36bed26978343736986991eec945b5da6cb`、division `0205caec78c113476f6a1ba33b3ac8447866e875`の3 blobを記録している。これはGit上の文書収載。HQ164は新たな商業業務原票を提示せず、文書/Git参照の確認とcutoff後着を区別する。tracker・担当・照合日の実証とはしない。
+
+- 正規tracker/custodian: 本部の責任分担・ACL台帳管理者が現行の役割保持者を特定し、正式登録locator、tab/fieldまたは公式log ID、権限根拠を受領する。未取得。
+- 実担当者: 責任表管理者またはcustodianから、有効期間・範囲付き現行担当割当原票と根拠locatorを受領する。未取得。
+- 公式最新照合日: 正規tracker確定後、日付field/log閲覧権限者からread-only原記録のlocator・日付・timezone・定義を受領する。未取得。
+
+役割保持者の実名、tracker名、日付は未取得。照会文は作成済み下書きのみで送信しない。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし。
+
+**やりのこしたことは？** 本部側の責任分担/ACL台帳による実custodian等の特定と、tracker登録・担当割当・公式照合日原票の権限者からの取得・本部照合。照会文は未送信。
