@@ -269,3 +269,17 @@ HQ `974fd7a7…` はcommit historyで58f78とa824の間の実在するHQ interme
 ## 巡回145同期 — 2026-12-03
 
 現行本体 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` に合わせた提案判定を維持。今回の判定変更0件、PASS格上げ0件。HQ feaff780の検証対象はbuild-out f9と旧部門cutoffであり、巡回145時点の各最新部門先端をHQ検証済みとは扱わない。返却参照と未取得事項は[登録簿](../../sessions/registry.md)・[FINAL-v2](FINAL-v2.md)に記載。job同日再確認とjob名の訂正は[job dossier](jobs-dossier.md)および[安定台帳](../../../operations/stability-ledger.md)。STOP/HOLD50維持。
+
+## 巡回147同期 — 2026-12-03
+
+現行本体 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` に同期した判定提案を維持。巡回147で判定変更0件、PASS格上げ0件。HQ `28ebf4d…` は巡回145の文書差分/限定検索を検証したが、業務原票・運用状態を確認していない。部門先端/blobと未取得事項は[登録簿](../../sessions/registry.md)・[FINAL-v2](FINAL-v2.md)に記録。STOP/HOLD50維持。
+
+02:19 JST再fetchで巡回147中の新しい部門tip（B1 `fa7847b`、B16 `2ac290c`、B51 `45a3e5b`、商業 `30d77a6`、CORE `fed9c70`）を登録簿へ反映。HQ検証の対象は前段tipに限る。提案判定は現行本体同期のまま、判定変更0件・PASS格上げ0件。
+
+## 巡回147同期メモ — 2026-12-03 02:25 JST
+
+本体 acceptance/checklist-20.md の判定を変更しない。提案側も本巡回で独自の判定変更・PASS格上げなし。最新参照先は feat/initial-handover-index の既知本体tip `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`であり、今回の集約は部門返却の記録更新であって本部本体の新判定を取得・反映したものではない。返却先端とblobはregistryの2026-12-03 02:25 JST巡回147表を参照。未取得状態を維持し、部門自己点検や文書限定検証だけでチェックリスト判定を上げない。
+
+### 02:29 JST cutoff追記
+
+部門返却のB1先端は `codex/businesses-1-15-return@8d89b09e40e535837a1f946af7e4ae7e7b91aace`（返却blob `5831cb19378ef3e417000ce33f564dfb3a17a792`）へ更新。HQ独立検証は同先端を対象としていない。チェックリスト判定は本部本体 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`と同じまま、本巡回で判定変更・PASS格上げなし。

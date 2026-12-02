@@ -663,3 +663,69 @@ HQ `codex/hq-return@feaff780bd2fe37a72838f4a069c5a5ed1d81925`（`hq.md` blob `e9
 チェックリスト本体 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` と同期した提案を維持し、今回の判定変更・PASS格上げは0件。未取得項目を推測で埋めない。STOP/HOLD50維持、対外送信・応募・投稿・納品なし、jobの変更・新設・再有効化・手動実行・再送なし。
 
 **やりのこしたことは？** 巡回145の部門返却をHQ独立検証し、build-outへ集約すること。現owner/claimと各部門原票、Windows原票11群・CMD1020全ACK、7 job完全履歴/receipt/settings audit/宛先側重複照合、商業trackerの最新照合日、clarify項目4作成者訂正、7日安定記録と後継HQ受入はいずれも未取得または未成立。
+
+## 2026-12-03 02:08 JST — 巡回147・最新部門返却とHQ巡回145検証
+
+開始時に全origin refsをfetch。依頼に示された観測後、HQ先端は `28ebf4dd780fd6796338a3e04cbb713136de0523` に前進していたため、この取得時点を基準にした。返却path/blobと差分は[登録簿](../../sessions/registry.md)巡回147表に記録。
+
+HQの巡回145独立検証追補はbuild-out `ce00c46251a6928554ed91c17983732a714048bc` の当時の部門SHA/blob表との一致を確認し、後着の事業16–50 `b21031f…` と商業実行 `a0026f4…` を限定的に文書/Drive検索範囲で点検した。v79・商業master v35・候補シートの検索は正規業務原票、現owner/claim、公式tracker、最新照合日を確定しない。文書差分の確認を業務原票・本番状態の独立確認へ拡張しない。
+
+| 部門 | fetch先端 / 返却blob | 確認範囲・未取得 |
+|---|---|---|
+| HQ | `28ebf4dd780fd6796338a3e04cbb713136de0523` / `hq.md` `8a0944e041c6ec8f2cc082deff71f63fc1486e1a` | 巡回145の文書/限定検索検証。原票・完全履歴・receipt/audit未取得。|
+| 事業1–15 | `39b9c35d1dabcf1acbbc032036be0c01486bb249` / `businesses-1-15.md` `6016f3d19bc2eb7d675036ba90c1c707bb7194cf` | ce00時点から不変。B04/B06 owner/claim・受付/注文/提供receipt、CMD1020全ACK未取得。|
+| 事業16–50 | `b21031f3ec88dbceefe584f1430555227a67e817` / `businesses-16-50.md` `7f9059d40f2c12c812a847e2f977adfd12d28f9b` | 巡回146。HQ 28ebの後続検証対象。B20 writer/owner/audit、B35/44 intake/receipt、B41/45正式decision未取得。|
+| 事業51–100 | `5a3c8cf4689c43faf234e1102f91bb3bbf358530` / `businesses-51-100.md` `4a3abbc440bcf197a4fab2beaa28f4e7fb9cf081` | ce00時点から不変。B63/B86/B96/B97全履歴/decision、B73現spec/deploy、全50件item08原票未取得。HOLD50維持。|
+| 商業実行 | `a0026f4ed12bac94a8670cc1f9cda125d85f1c3e` / 主返却 `commercial-execution.md` `f782afa5b9f3b5f150b21aa6b76372bdec6df83f`；handoff `commercial-owner-handoff.md` `dfc783d6c29f839b15708aadd12850d9e217d64a`；division `commercial-execution.md` `81e71660282e2f07a2890f80f1af0b73e3f77e10` | 巡回146追記3ファイル。HQ 28ebの後続検証対象。正規tracker/担当/最新照合日/owner/claim/search audit未取得。照会未送信。|
+| CORE | `bd8b5fe1e34e5c76843535586ddd642ed6fb5fbb` / `core.md` `4fc3549d87fc681f274955cce306000664e82e58` | ce00時点から不変。Windows原票11群未取得、CMD1020 BLOCKED。|
+
+clarify項目4のtip記述と末尾未取得行の矛盾は、訂正commitが確認できず未解消。既存7 jobは02:07 JSTにID指定peek。6件active・1件finished/disabled、latest run/resultは7件ともID一致・completed、delivery unknown。12/03 JSTに確認できたrunは少なくとも3つの別ID。全履歴・receipt・settings audit・宛先側重複照合は未取得。チェックリスト判定変更・PASS格上げなし。STOP/HOLD50維持、job操作なし、対外送信なし。
+
+**やりのこしたことは？** B20/B35/44/B41/45を含む各部門の現owner/claimと業務原票、Windows原票11群/CMD1020全ACK、7 job完全履歴・receipt・設定監査・重複照合、商業trackerの正規所在/担当/最新照合日、clarify項目4の作成者訂正、7日安定記録と後継HQ受入が未取得または未成立。
+
+### 02:19 JST 再fetch・現行cutoff追記
+
+集約中にorigin refsがさらに進んだため、再fetchし最新の枝先端を登録簿表へ反映した。HQ `28ebf4d…` が巡回145検証として確認した部門返却はB1 `39b9c35`、B16 `b21031f`、B51 `5a3c8cf`、商業 `a0026f4`、CORE `bd8b5fe`。これは文書差分・限定検索の検証で、現行業務原票や本番状態の証明ではない。最新の各部門先端はその後の返却であり、HQ検証済みとは扱わない。build-out `ce00c46…` の表と比べ、後続部門返却はB1 `fa7847b`、B16 `2ac290c`、B51 `45a3e5b`、商業 `30d77a6`、CORE `fed9c70`。B16の `b21031f` と商業の `a0026f4` はHQの限定検証対象だが、ce00には未集約。各SHA/blobと内容の要約は[登録簿](../../sessions/registry.md)再fetch表を参照。
+
+新着内容は、B1がB04/B06原票・claim・CMD1020検索範囲を改めて調べても未取得と記録、B16がHQ/build-out cutoffを部門別に切り分け、B51がoverlay/snapshotの取得限界と全50 item08原票未取得を詳述、商業がHQ照合済み範囲と正規tracker未取得を切り分け、COREが11群ごとのprivate受領・hash・linkage要求と未取得を再整理したもの。いずれも自己点検または文書上の限定検証であり、業務原票取得・運用判定ではない。
+
+この再fetch差分はHQ independent reviewの対象外。clarify項目4は矛盾行の訂正commitがなく未解消。jobは02:07 JSTの既存7 ID実測を保持し、receipt/設定audit/重複照合は未取得。判定変更/PASS格上げなし、STOP/HOLD50維持。
+
+02:20 JSTの再peekでは既存7 ID中6 active/1 finished、最新run/resultは全件completedかつID一致、delivery unknown。51–100 jobにrun `89004674…`（02:09:49予定、02:12:29開始、02:16:49完了）が新たに表示されたため、12/03 JSTに確認できるrunは少なくとも4 ID。完全履歴、receipt、settings audit、宛先側重複照合は未取得。詳細は[job dossier](jobs-dossier.md)・[安定台帳](../../../operations/stability-ledger.md)。
+
+## 2026-12-03 02:25 JST — 巡回147・最新6部門返却集約
+
+### 取得cutoffと出典
+
+全origin refsを再fetchし、ls-remoteと照合。2026-12-03 02:23:20 JSTの取得cutoffにおける先端・実読blobは `codex/sessions/registry.md` の同時刻巡回147表に記録した。対象はHQ `746a6204…`、事業1–15 `1fa4ee42…`、事業16–50 `7bfcbb62…`、事業51–100 `0515d946…`、商業 `1c097895…`、CORE `ede208a8…`。
+
+### 返却の確認結果と限定
+
+- **経営HQ:** `codex/returns/hq.md` はblob `9c74fce4…`。巡回147の文書・参照検証はB1 `fa7847b`、B16 `b21031f`、B51 `45a3e5b`、商業 `a0026f4`、CORE `bd8b5fe`、build-out `ce00c46`まで。現行部門先端の独立検証ではない。HQは限定した文書とDrive検索範囲の再現を記録し、業務原票・現claim等を取得したとはしていない。
+- **事業1–15:** `businesses-1-15.md` blob `c10cfc8e…`。B04/B06の候補文書とbounded search、既存7 jobのlatest-only表示、CMD1020関連検索を記録。正規claim/owner、注文→提供→受領の同一原票連鎖、recipient receipt、CMD1020全宛先ACK/保管先横断記録は未取得。候補文書や部分ACKを現行業務原票と扱わない。
+- **事業16–50:** `businesses-16-50.md` blob `430743f8…`。巡回148はHQ `28ebf4d`とbuild-out `ce00c46`の旧cutoff訂正を含む。B20は本番writer/権限/audit、B35/44は各固有IDの受付→処理→出力→receipt、B41/45は決定者の一次decisionが未取得。限定Drive検索で不在を証明したとはしない。
+- **事業51–100:** `businesses-51-100.md` blob `04f3cc9e…`。巡回148はB63/B86/B96/B97の全revision/採否/適用/owner/claim/QA、B73現行spec・external refs・adapter/deployment・claim/acceptance、50事業全行の最新item08一次記録を未取得とする。HOLD50は維持。
+- **商業実行:** `commercial-execution.md` blob `d23b40b0…`。巡回148の有限範囲Sheet検索と参照元を記録しているが、候補Sheetを正規trackerと確定せず、実担当、正規locator、owner/claim、最新照合日、過去検索auditは未取得。照会文は下書きで送信なし。
+- **CORE:** `core.md` blob `98e00d70…`。巡回148は受入/送付文書と空CSV様式の整合、CSV行幅だけを確認。Windows原票11群、owner/claim、CMD1020全ACK/拒否ログは未取得、BLOCKED継続。文書QAを実機原票取得や受入と扱わない。
+
+### HQ検証cutoff・clarify・チェックリスト
+
+HQ `746a620`の確認範囲を上記5部門の新しい先端へ拡張しない。各部門の自己点検をHQ独立検証済みと認定しない。clarify項目4の実ref/tip/BOOTSTRAP_V2 blobはHQ返却 `746a620` / `hq.md` blob `9c74fce4…`がprivate元repoのread-only確認結果として記録し、branch/tipに関する事実確認の証跡とした。ただしclarify返却02の末尾には古い未取得行が残るとの報告があり、訂正commitも未確認。返却文書の矛盾・作成者訂正は未解消として残す。今回private repoへ独立再接続はしていない。
+
+チェックリスト提案は現行本体の既存判定に同期する記録を維持し、本巡回での判定変更・PASS格上げは0件。STOPおよびHOLD50は維持。
+
+### 既存7 jobと当日安定記録
+
+02:25 JSTに既存7 exact IDを個別read-only peekした。6件active/enabled、11月集中job 1件finished/disabled。latest run/result IDは7件すべて一致し、結果表示はcompleted・failure=false、deliveryは全件unknown。12/03に確認したrunは少なくとも4つの別ID（51–100 hourly jobの01:09・02:09枠、15事業収益化の00:45・01:45枠）。latest-only参照のため当日の完全発火数ではない。配信receipt、settings audit、recipient側run/business key突合による重複確認は未取得。7日連続安定は未成立で認定しない。個別ID・予定/開始/終了・必要管理画面項目はjobs-dossierとstability-ledgerに記録。
+
+### 境界と残件
+
+判定変更/PASS格上げなし。STOP/HOLD50維持。定期jobの変更・新設・再有効化・改名・手動実行・再送なし。対外送信・応募・投稿・納品なし。顧客・個人・認証情報や非公開原票は公開repoへ転記していない。
+
+**やりのこしたことは？** 後発5部門返却（B1 `1fa4ee4`、B16 `7bfcbb6`、B51 `0515d94`、商業 `1c09789`、CORE `ede208a`）に対するHQ独立検証。現owner/claimと部門別業務原票、Windows原票11群/CMD1020全ACK、job receipt/settings audit/宛先側重複照合、正規trackerと最新照合日、7日安定記録。clarify返却02項目4の古い末尾行を作成者が訂正し、返却全体の矛盾を解消すること。
+
+### 02:29 JST 再fetch — B1–15巡回148の後着
+
+build-outへのpush直前の再fetchでB1返却が `1fa4ee4…` から `8d89b09e40e535837a1f946af7e4ae7e7b91aace` へ進んでいることを確認し、最新ファイルblob `5831cb19378ef3e417000ce33f564dfb3a17a792` と巡回148追記43行を実読した。他の返却先端、HQ `746a620…`、build-out `ce00c46…`は同fetchで不変。
+
+B1の追記はclarify tip確認と返却02の訂正未実施を分け、B04/B06の限定Drive照合、注文からrecipient receiptまでの未取得、CMD1020全ACK/保存先範囲未取得、7 job latest-only表示とreceipt/audit/重複照合未取得を記録している。HQ独立検証のcutoffはfa7847までであり、8d89b09は未検証。現claim/ownerや業務原票取得の証拠へ拡張しない。

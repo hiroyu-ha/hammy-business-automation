@@ -231,3 +231,48 @@ latestはpeekが返した最新表示で、全発火を網羅するとは限ら�
 ## 2026-12-03 01:50 JST — 巡回145・同日再確認
 
 既存7 exact IDをread-onlyで再peek。6件enabled/active、1件disabled/finished。前回01:45からlatest run/resultは変化せず、7件とも同一run ID・completed・failure=false、delivery unknown。12/03のrunとして今回の履歴で確認済みなのは少なくとも51–100 jobの `d8dc4b0d-1ef8-8329-aa7e-24c47b8289bb`、15事業収益化jobの `5de971a4-eb70-832d-ab59-b6514ba5ca34` と `5dcfc877-4538-8324-8fa5-9e3ab9b2a90e`。完全な発火履歴でないため総数は確定しない。重複・配送receipt・設定監査は未取得。前節に記録した管理画面の取得物が必要。job作成・変更・再有効化・手動実行・再送なし。
+
+## 2026-12-03 02:07 JST — 巡回147・既存7 ID read-only peek
+
+7つの既存job IDを個別に再peek。6件active/enabled、1件finished/disabled。表示latest run/resultは7件とも同一run ID・completed、delivery unknown。run IDとJST時刻:
+
+| 既存job ID | latest run ID / JST予定・終了 | 状態 / 配信 |
+|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | `c3b5b8f2-3ffc-8331-b861-48f003a4fccc` / 12-02 21:00・21:01:52 | completed / unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | `d8dc4b0d-1ef8-8329-aa7e-24c47b8289bb` / 12-03 01:09:49・01:16:30 | completed / unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | `5159a553-8018-8332-a65a-06faa58a1a75` / 11-30 23:00・23:07:57。finished/disabled | completed / unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | `b45aece3-3484-8326-811a-2f88f4592fda` / 12-02 21:30・21:37:07 | completed / unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | `22178f02-ec7c-832b-badd-2929b36229ec` / 12-02 08:00・08:07:45 | completed / unknown |
+| `6b05ba93e590819189c44d2e0b766710` | `38266c06-2bec-832b-8776-73ec72620f1c` / 12-02 21:00・21:00:16 | completed / unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | `5dcfc877-4538-8324-8fa5-9e3ab9b2a90e` / 12-03 01:45・01:44:05 | completed / unknown |
+
+12/03 JSTに確認できたrunは少なくとも3件（51–100の1、15事業収益化jobの2枠）。既知の00:45 run `5de971a4…` と01:45 run `5dcfc877…` は別run ID。latest-only peekのため当日の全発火件数は確定しない。配信receipt、設定変更監査、完全run history、宛先側重複照合は未取得。閉じるための管理画面取得物: 各IDの全run history、Delivery detail（宛先/status/時刻/receiptまたはmessage ID）、Settings/変更主体・日時の監査欄。重複には宛先側権威activity/auditのrun ID・業務key・適用/重複/拒否結果の対応記録が必要。job変更・新設・再有効化・手動実行・再送なし。
+
+### 2026-12-03 02:20 JST — 既存7 ID同日再peek
+
+7 IDを再peek。6件active/enabled、1件finished/disabled。最新run/result IDは7件で一致しcompleted、failure=false、delivery unknown。02:07表から更新されたのはID `6b05b6cd1e708191a9afb52a252cdfbe` のlatest runで、`89004674-3684-8320-8d9f-7b65f5e558ff`（予定02:09:49 JST、開始02:12:29、終了02:16:49）。前回の `d8dc4b0d…` は過去runとして保持。12/03 JSTに確認済みの別run IDは少なくとも4件（51–100のd8dcと890、15事業収益化の5deと5dc）。これはpeek履歴上の下限で当日完全数ではない。全7件の配信receipt/status、完全run history、settings audit、宛先側重複照合は未取得。必要な管理画面取得物・宛先監査記録は本ファイル前記のとおり。job設定変更・新設・再有効化・手動実行・再送なし。
+
+### 2026-12-03 02:25 JST — 既存7 ID read-only再peek
+
+同じ既存7 IDを個別peekした。6件active/enabled、1件finished/disabled。7件ともlatest run IDとlatest-result IDが一致し、表示結果completed、failure=false、delivery unknown。設定や周期の変更は確認・実行していない。確認されたJST上の当日runは少なくとも4つの異なるID：
+
+- 事業51–100（`6b05b6cd1e708191a9afb52a252cdfbe`）: `d8dc4b0d-1ef8-8329-aa7e-24c47b8289bb`（01:09予定、01:12:42開始、01:16:30終了）に続き、`89004674-3684-8320-8d9f-7b65f5e558ff`（02:09予定、02:12:29開始、02:16:49終了）。
+- 15事業の収益化（`6b05900f418481918dd2d08bec65ef5a`）: `5de971a4-eb70-832d-ab59-b6514ba5ca34`（00:45予定、00:40:29開始、00:44:05終了）と `5dcfc877-4538-8324-8fa5-9e3ab9b2a90e`（01:45予定、01:41:08開始、01:44:05終了）。
+
+他の5 IDの最新表示は12/02または11/30 JSTで、当日runとして本peekで追加確認されなかった。latest-only表示のため、これを当日の全発火一覧とはしない。7件すべてのdelivery/recipient receiptはunknown。配信receiptを閉じるには各IDの管理画面で全run historyとDelivery detail（宛先、state、時刻、receipt/message ID）、状態/周期を閉じるにはSchedule/Settingsと変更履歴（前後値、主体、時刻）、重複を閉じるには宛先側の権威あるactivity/auditでrun ID・安定業務ID/idempotency key・適用/重複/拒否を結ぶ記録が必要。
+
+既存jobの変更・新設・再有効化・改名・手動実行・再送なし。配信receipt/設定監査/宛先側重複照合は未取得。
+
+#### 02:25 JST時点の7 ID個別表示
+
+| Job ID | 状態 / 周期表示 | latest run ID（予定 / 開始 / 終了 JST） | result / 配信 |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | enabled / 毎日09:00・15:00・21:00 | `c3b5b8f2-3ffc-8331-b861-48f003a4fccc`（12-02 21:00 / 20:58:46 / 21:01:52） | completed・false・unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | enabled / 毎時 | `89004674-3684-8320-8d9f-7b65f5e558ff`（12-03 02:09:49 / 02:12:29 / 02:16:49） | completed・false・unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | disabled/finished / 毎時（終了済みschedule） | `5159a553-8018-8332-a65a-06faa58a1a75`（11-30 23:00 / 23:01:48 / 23:07:57） | completed・false・unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | enabled / 毎日09:30・15:30・21:30 | `b45aece3-3484-8326-811a-2f88f4592fda`（12-02 21:30 / 21:33:15 / 21:37:07） | completed・false・unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | enabled / 毎日08:00 | `22178f02-ec7c-832b-badd-2929b36229ec`（12-02 08:00 / 08:03:43 / 08:07:45） | completed・false・unknown |
+| `6b05ba93e590819189c44d2e0b766710` | enabled / 毎日09:00・15:00・21:00 | `38266c06-2bec-832b-8776-73ec72620f1c`（12-02 21:00 / 20:58:06 / 21:00:16） | completed・false・unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | enabled / 毎時（分45） | `5dcfc877-4538-8324-8fa5-9e3ab9b2a90e`（12-03 01:45 / 01:41:08 / 01:44:05） | completed・false・unknown |
+
+同時点の表示上、最初のID次回09:00、51–100は03:09:49、システム改善09:30、商品改善08:00、単発案件09:00、15事業収益化02:45。finished IDに次回なし。delivery unknownは未配信/配信のどちらも示さない。

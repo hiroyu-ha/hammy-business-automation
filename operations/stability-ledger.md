@@ -408,3 +408,22 @@ The seven-day window still needs six more consecutive daily records, actual deli
 7 exact IDをread-only peek。6件enabled/active、1件disabled/finished。01:45 JST観測以後、latest run/result IDに変化なし。表示された7件すべてlatest run/result ID一致・completed・failure=false、delivery unknown。12/03の実測で現在確認できているのは、51–100のrun `d8dc4b0d-1ef8-8329-aa7e-24c47b8289bb`（01:09枠）、15事業収益化jobのrun `5de971a4-eb70-832d-ab59-b6514ba5ca34`（00:45枠）と `5dcfc877-4538-8324-8fa5-9e3ab9b2a90e`（01:45枠）の少なくとも3件。全履歴が見える保証はない。
 
 配信/recipient receipt・設定変更監査は7件すべて未取得。重複は宛先側の権威あるactivity/auditとrun ID・安定業務ID/idempotency keyを照合しておらず未確認。jobの新設・変更・再有効化・改名・手動実行・再送なし。これは同日内の補助確認で、安定日を増やさない。7日連続記録未成立、安定とは認定しない。STOP/HOLD50維持、対外送信なし。
+
+### 2026-12-03 02:07 JST — 巡回147・本日のread-only実測
+
+既存7 job IDを個別peekし、ID/status/latest run/resultを照合。6件active/enabled、1件finished/disabled。7件ともlatest run/result ID一致・completed、delivery unknown。ID・JST予定/終了時刻は `codex/returns/build-out/jobs-dossier.md` の巡回147表を参照。12/03 JSTに確認できたrunは少なくとも3件（51–100と15事業収益化jobの2枠）。latest-onlyなので当日の全発火数は未確定。
+
+**重複:** run IDが別であることだけ確認。宛先側の権威activity/auditでrun ID・安定業務ID/idempotency key・適用記録を照合しておらず未確認。**配信:** receipt/statusは7件すべてunknown。**復旧/変更:** job設定変更・再有効化・手動実行・再送なし。receipt等を閉じるには各IDの全run history、Delivery detail（宛先/status/時刻/receipt ID）、Settings/変更監査、宛先側activity/auditが必要。同日追記のみで7日安定の日数を増やさず、安定認定しない。STOP/HOLD50維持、対外送信なし。
+
+### Same-day recheck — 2026-12-03 02:20 JST（巡回147）
+
+同じ7 IDを再peek。6 active/enabled、1 finished/disabled。7件のlatest run/result ID一致・completed・failure=false、delivery unknown。02:07から変化したのは51–100 jobのみ。new latest run `89004674-3684-8320-8d9f-7b65f5e558ff` は予定02:09:49、開始02:12:29、終了02:16:49 JST。12/03に確認したrun IDは少なくとも4件: 51–100の `d8dc4b0d…` と `89004674…`、15事業収益化jobの `5de971a4…` と `5dcfc877…`。完全履歴ではない。配信receipt未取得、宛先側重複は未確認。設定変更・再有効化・手動実行・再送なし。これは同日の追記であり、7日安定の成立日数を増やさない。安定認定しない。STOP/HOLD50維持、対外送信なし。
+
+### 2026-12-03 02:25 JST — 当日再確認（巡回147）
+
+- **入力/時刻:** 既存7 job IDを個別にread-only peek。02:25 JST（API観測直後）。
+- **状態:** 6件active/enabled、1件finished/disabled。7件ともlatest run/result ID一致、表示completed・failure=false、delivery unknown。
+- **当日発火・結果:** 本観測で当日JST runとして識別できた別run IDは少なくとも4件。51–100 job `d8dc4b0d…`（01:09枠）と `89004674…`（02:09枠）、15事業収益化job `5de971a4…`（00:45枠）と `5dcfc877…`（01:45枠）。各表示はcompleted。これはlatest-only参照を含む下限で、全発火数ではない。
+- **重複:** 未確認。宛先側の権威activity/auditとrun ID・業務ID/idempotency keyを独立突合していない。
+- **配信/復旧:** 7件のreceiptはunknown/未取得。障害復旧イベントは本peekから確認できず、発生なしと断定しない。job変更・再有効化・手動実行・再送なし。
+- **7日判定:** 同日の追記であり日数加算なし。7日連続の証跡は未成立、安定認定しない。STOP/HOLD50維持、対外送信なし。
