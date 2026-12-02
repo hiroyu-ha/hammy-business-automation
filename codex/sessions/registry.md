@@ -232,3 +232,30 @@ CORE bundleの追加kit/blob識別（Git blob SHA-1）: `01-s01-deployment.ps1` 
 返却本文・追加物の従前要約およびCORE bundle内kit/blob一覧は前節とFINAL-v2を参照。SHA同一性から、既読の返却内容に今回差分はない。取得基準のhandoverは `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、その `acceptance/checklist-20.md` blobは `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`。
 
 本体末尾のHQ判定注記は、項目02をPASSへ戻した根拠としてHQ返却 `codex/hq-return@bc05c1c3` のアクセス再検証記録とHQによる19:38 JSTの画面観測を記載する。同注記はbranch-protection rules画面を未取得とも明記。提案だけを本体の判定・根拠表示に同期した。`acceptance/checklist-20.md`本体は変更していない。既存STOP/HOLD50維持、ジョブ設定変更なし、外部送信なし。
+
+## 2026-12-02 20:22 JST — HQ/CORE新返却および前進branchの集約
+
+取得根拠: 作業開始時 `git fetch origin`、全返却branch・feat・build-outの明示ref fetch。handover基準は `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。作業時のbuild-out先端は `4d37d5e89e0f1e079efebee9e66cbf6f8570a1cb`。
+
+| 部門 | 現行branch先端 | 今回実読・blob | 前回比と要点 |
+|---|---|---|---|
+| 経営HQ | `codex/hq-return@c7cafa233cf662a9dd74d5bbd1bee2dc708a41de` | `codex/returns/hq.md` `3fd968326e6dd10372fcbedf87757d38ae335c4a`; `hq-acceptance-pack.md` `e02dccc132f7c000f720808b2fa8d247c82787c5` | 受入パックを現行の前提・未取得・空様式に更新。承認署名・受入判定は空欄で、受入/切替の実施記録ではない。HQ返却の追加独立検証は1–15の「閉鎖直前」は閉鎖証拠不足、51–100の優先順位比較が以前のbuild-out先端を基準として不一致を指摘。16–50・商業・COREの限界は限定付きで整合と記録。外部原典を網羅的に再取得した認証ではない。 |
+| CORE | `codex/core-return@eb96d904b6b29154dbdebfc8d7f52dc5505076be` | `codex/returns/core.md` `54fabc5aad3a210a6e9bb574e9e7a4e74ad631eb`。Windows send-set内: 表紙 `518a03e08703ac488fd3ce4bd164f04646301bf7`; 要求pack copy `9123175be6729ba9072c14ee97a1dd14d8a4828c`; 改訂HQ checklist `53d9e4dca2282f7ccec5169377f9f6c867a7a0e4`; operator return CSV `d5e6c59f84aab9c6c0ee37f22748b6d0a82033fc`; HQ intake CSV `4454efcba4a767b82b5839fb8af98af0b854699a`; README `8da942b8da39846aab76d6e1448d170bcdc3424e` | 11群の回収手順、空様式、受入時刻と原票取得時刻の分離、static sourceの明示N/A、結果artifactのrun/test ID・時刻、別信頼基準、Git blobとraw SHA-256の分離をまとめた送付セット。8 scripts+README+manifestの10 kit filesは前回固定kitとblob一致。セットの作成は送付・実機回収ではない。11群未取得、scripts未実行、CMD1020 BLOCKED。 |
+| 事業1–15 | `codex/businesses-1-15-return@ea23ed6290ca34497d0c09360ce30a2c25f21167` | `codex/returns/businesses-1-15.md` `52ad3ca4ce22e8054fbedad282321031740631d4`; source-branch `acceptance/checklist-20.md` `609581a818f5fe0f9044e69781e5b0d154600fb1`; `divisions/hq.md` `6b5309264e666149fbbb089de21e1b97bdc7cb02` | B01–B15別の原典請求票とQ1 queue同一run/Q2 Windows11原票/Q3返却条件を具体化。依頼は未送信。現行個別原票・owner/claimなし。source return branchは項目08を最新featに合わせNot retrievedへ修正したが、build-out本体checklistは編集していない。 |
+| 商業実行 | `codex/commercial-return@f11b3266107f235132116bf747484c13f9c90eea` | `codex/returns/commercial-execution.md` `a6435db84a155d5588314236d9ca2257ce6b7b40`; `divisions/commercial-execution.md` `7527996e11d01c4b8a57ce0409238510647c7a24` | Drive `20261128_1705_COMMERCIAL_MASTER_INDEX_v35_選定期限追補` 全文を再読したとの返却記録。更新日時 `2026-12-02 06:00:44.851 UTC`、numeric version未取得。latest tracking-sheet collation dateの記載を特定できず、未取得維持。依頼文未送信、案件値なし。 |
+| 事業16–50 | `codex/businesses-16-50-return@361b361b8daabb44b293141a6dd62d508433b5ee` | 現行返却blobは `7efdc231ee97e9d2fd039ee64d77b059d8630dea` | 前回記録先端から前進なし。 |
+| 事業51–100 | `codex/businesses-51-100-return@33e162c04e4461a3b8fd22c92a2efec4640edbe5` | 現行返却blobは `2e2a2eca539468ead439281fdbb42038e38853f1` | 前回記録先端から前進なし。 |
+
+### Checklist proposal synchronization check
+
+前回のbuild-out更新 `4d37d5e89e0f1e079efebee9e66cbf6f8570a1cb` で `checklist-proposal.md` は既に `feat@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / checklist blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` に同期され、項目02=PASSをHQ末尾判定注記と同じ表現で記録していた。今回もsource行・末尾注記・提案行を再確認し、02 PASSと他19状態の一致を確認した。状態変更なし。1–15 branch内のchecklist copy更新は別source-branch artifactであり、feature本体またはbuild-outの本体を置換していない。
+
+保留: HQ packは署名/受入記録ではない。CORE send-setは未送付、Windows原票11群は全て未取得。現claim・B04/B06宛先、B20/35/44/41/45、B73、queue同一run、商業最新照合日は継続未取得。STOP/HOLD50維持、既存job変更なし、外部送信なし。
+
+### 追加ファイル・blobと非統合範囲（同じ取得）
+
+- 事業1–15 branchには返却以外に `acceptance/checklist-20.md` blob `609581a818f5fe0f9044e69781e5b0d154600fb1` と `divisions/hq.md` blob `6b5309264e666149fbbb089de21e1b97bdc7cb02` の変更あり。前者の#08 Not retrieved表記は現行featと一致する。どちらもbranch上の証跡として確認し、build-outにそのままmergeしていない。
+- 商業branchには `divisions/commercial-execution.md` blob `7527996e11d01c4b8a57ce0409238510647c7a24` の変更あり。商業マスター更新時刻と最新照合日未取得の記録。build-outへファイルコピーしていない。
+- CORE send-set内のkit Git blob SHA-1: `01-s01-deployment.ps1` `5da68c7335a5981f5776f46e23735c590c4f1661`; `02-natural-cycles.ps1` `5324e708f3cc54de4026eb9bf73f06407670c742`; `03-queue-evidence.ps1` `1fbc29c7746d495bf6b0fd833d99cfaf4f5ab72b`; `04-verifier-evidence.ps1` `2f975f9166cb19b5dfdf74ef9251cb4e2363eddd`; `05-cmd1020-local-hash.ps1` `bdc44135cc6b51d8ef04f86410d937302c0a1f50`; `06-cmd2342-recompute.ps1` `c1d12d5a10479405d0d0096bdeb07da8b6f96b69`; `07-diagnostic-inputs.ps1` `8c581582fb1c84779904bf37a795c780bfb4bffc`; `08-claim-fleet-mapping.ps1` `0805489513de307a733776d40837d2492e8d0cd0`; `windows-kit/README.md` `93220860775d8c3e551fe0f1f1306d2984acf087`; `windows-kit/manifest-template.csv` `0f0ce502a7e765d18c1163048caee04d6ac23146`. Each was reported/checked as identical to the existing pinned build-out kit file.
+
+These branch-side supporting page/checklist edits are indexed by path and blob for reference only. `acceptance/checklist-20.md` on `feat` remains untouched by this build-out aggregation; `checklist-proposal.md` only records statuses already present in the current source.

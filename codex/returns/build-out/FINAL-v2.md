@@ -197,3 +197,33 @@ STOPと研究部門HOLD50を維持。ジョブの新規作成・再有効化・�
 6返却branch先端は前回集約commit `codex/build-out@383567ee66d29f8ee1a189bcebc5e419c5ac89d8` に記録した各SHAとすべて同一。今回 `git rev-parse <branch>:<return-path>` で各返却本文のblob SHAも前回表と同一と再確認した。新規返却内容や差分は無いため、既存の部門別要約・未取得一覧をそのまま維持する（登録簿に再fetch結果を記録）。
 
 当日既存job IDの再確認は [stability-ledger.md](../../../operations/stability-ledger.md) に追記。全7件のdelivery unknown、重複未確認、7日安定未成立は継続。
+
+## 2026-12-02 20:22 JST — 新規到着返却の集約
+
+開始時に `git fetch origin` と全返却branch・feat・build-outの明示fetchを実施。比較基準の本体は `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。作業前のbuild-out先端は `4d37d5e89e0f1e079efebee9e66cbf6f8570a1cb`。
+
+| 部門 | 取得した現在先端 / file blob | 集約結果と留保 |
+|---|---|---|
+| 経営HQ | `codex/hq-return@c7cafa233cf662a9dd74d5bbd1bee2dc708a41de`; `hq.md` `3fd968326e6dd10372fcbedf87757d38ae335c4a`; `hq-acceptance-pack.md` `e02dccc132f7c000f720808b2fa8d247c82787c5` | 受入パックを現行化。項目02/19のsource状態、6つの受入前提、将来の手順と未記入様式を記載。受入・署名・切替の記録ではない。HQの5部門独立検証要約では1–15の「閉鎖直前」は購入/owner/claim/receipt欠落のため閉鎖証拠として不足、51–100は優先順位比較が古いbuild-out先端を使ったため不一致と記録。現claim等の未取得は変わらず。 |
+| CORE | `codex/core-return@eb96d904b6b29154dbdebfc8d7f52dc5505076be`; `core.md` `54fabc5aad3a210a6e9bb574e9e7a4e74ad631eb`; `core-windows-send-set/`の新規文書・CSVを登録簿に記載 | Windows担当向け送付セット（表紙、11群pack、改訂HQ受入checklist、空返却CSV、HQ receipt CSV、8 scripts、README/manifest）を組成。script 10件は固定kitとblob一致。回収・送信・実機実行は未実施。Windows原票11群は全てNot retrieved、CMD1020 BLOCKED。 |
+| 事業1–15 | `codex/businesses-1-15-return@ea23ed6290ca34497d0c09360ce30a2c25f21167`; return blob `52ad3ca4ce22e8054fbedad282321031740631d4` | 事業別の原典請求票と共通queue/Windows原票請求を作成。未送信。現行原票・owner/claimは未取得。返却branchのchecklist copyは項目08をNot retrievedへ整合したが、ここでは本体をコピーしない。 |
+| 商業実行 | `codex/commercial-return@f11b3266107f235132116bf747484c13f9c90eea`; return blob `a6435db84a155d5588314236d9ca2257ce6b7b40` | 最新Drive商業マスター `20261128_1705_COMMERCIAL_MASTER_INDEX_v35_選定期限追補` を全文再読したとの記録（更新 `2026-12-02 06:00:44.851 UTC`、numeric versionは未取得）。追跡表の最新照合日は本文から得られず未取得のまま。請求は未送信。 |
+| 事業16–50 | `codex/businesses-16-50-return@361b361b8daabb44b293141a6dd62d508433b5ee`; return blob `7efdc231ee97e9d2fd039ee64d77b059d8630dea` | 前回集約から前進なし。 |
+| 事業51–100 | `codex/businesses-51-100-return@33e162c04e4461a3b8fd22c92a2efec4640edbe5`; return blob `2e2a2eca539468ead439281fdbb42038e38853f1` | 前回集約から前進なし。B73現仕様/claim等未取得。 |
+
+### Checklist proposal synchronization result
+
+現行本体 `feat@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` の `acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` と、作業開始時のbuild-out提案を照合した。提案は既に項目02=PASSを本部の末尾注記とともに記録しており、他19項目も本体状態と一致していた。結果: 同期済みであることを確認。今回、判定変更はなし。提案に今回の返却証跡参照を追記する。
+
+### 引き続き未取得
+
+現claimと個別業務原票、B04/B06の正規接続先/取引receipt、B20本番追記方法/owner/claim、B35/44正規I/O・claim、B41/45現在状態、B73現行仕様/owner/claim、queue失敗同一run原票、Windows原票11群、7ジョブの配信receipt/設定監査、商業追跡表最新照合日、独立重複照合、7日連続安定記録、後継HQ受入・レーン切替・旧チャット保管は未取得。各担当の情報源と行為は本節の部門別返却および上記未取得リストに記した。
+
+STOP・HOLD50維持。定期jobの新規作成/再有効化/改名/変更、対外送信、Windows実行はなし。公開repoへ顧客/個人/案件値/認証情報/未承認原票を追加していない。
+
+
+## 2026-12-02 20:22 JST — 既存7 job IDのread-only再確認
+
+7 IDをそれぞれpeekした最新記録は [stability-ledger.md](../../../operations/stability-ledger.md) に記載。6件enabled、1件disabled。今日の最新表示runは6 IDでcompleted、各latest result ID一致。全7件のdelivery unknown。peekは最新runのみで当日全発火を網羅せず、下流重複の独立照合は未確認。新規作成・再有効化・変更なし。7日安定とは認定しない。
+
+補足: 1–15の返却branchには同branchの `acceptance/checklist-20.md` blob `609581a818f5fe0f9044e69781e5b0d154600fb1` と `divisions/hq.md` blob `6b5309264e666149fbbb089de21e1b97bdc7cb02`、商業branchには `divisions/commercial-execution.md` blob `7527996e11d01c4b8a57ce0409238510647c7a24` の変更もあった。登録簿でパス・SHA・範囲を記録。これらは返却branch上の参照確認で、build-outへコピー/適用していない。特にfeature本体およびbuild-outのchecklist本体は変更していない。
