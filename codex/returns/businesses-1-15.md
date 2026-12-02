@@ -1083,3 +1083,31 @@ clarify `d07cf330…` / `codex/returns/02-history-jobs-cmd1020.md` blob `5fdb518
 STOP/HOLD50を維持。対外送信なし。定期job変更・新設・手動実行・再送なし。mainへpushしていない。判定変更なし。顧客/個人情報、認証情報、claim値を公開repoへ書かず、未取得を推測で補わない。
 
 **やりのこしたことは？** clarify返却02項目4の作成者訂正、B04/B06のowner・claim・注文/提供原票、35事業jobのアクセス可能な現行履歴、全7 jobのreceipt・完全履歴・audit、項目6の発行元/全ACK原本と検索完全性、99fa52cのHQ検証が残る。
+
+## 2026-12-03 JST — 巡回141 HQ・構築検証の追補
+
+作業開始時に指定refをfetchし、HQ `codex/hq-return@2f27fed5bc56f29fbed45d08a044dd4eb0af918d`、build-out `codex/build-out@beb6eb2b0c36a645153f8d4a6a3d95a71a7f6ce0`、自部門 `codex/businesses-1-15-return@8a64453d61bbd98a7a1f6956227975b2b5c55689`、clarify `codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8` を取得した。指定されたHQ巡回137の34行を実読し、当該検証表には事業1–15の対象記録がないことを再確認した。従って2f27fedのHQ検証は自部門8a64453（依頼記載の99fa52cを含む）を評価していない。
+
+build-out beb6eb2のFINAL-v2巡回139集約・jobs dossier・registryを実読。FINAL-v2の巡回139節はc8a5958を基点とし、自部門巡回137 e704643/巡回138 611756を部門報告として収録するが、自部門巡回139 99fa52c、巡回140 8a64453、HQ 2f27fedは含まない。HQ独立検証・受入や判定変更の記録にもならない。項目08の判定は変更しない。
+
+### 原票と担当/経路の再確認
+
+巡回141でもDrive HQ/CORE masterの本文・metadataをread-only再取得し、modified時刻は巡回140の記録と同じだった（HQ `2026-12-02T15:43:46.803Z`、CORE `2026-11-30T13:04:15.223Z`）。両本文にはB04/B06およびACKに関する既知記録があるが、B04/B06固有の現owner・claim holder・正規台帳/媒体locatorと注文・宛先・提供receiptの一式、またCMD1020全対象ACK/全保存先を網羅する原票は得られない。従って巡回140表の役割・原票・取得経路を維持する。owner/claimの行為主体はHQ owner/claim台帳管理者およびB04/B06媒体account管理者、注文/提供は該当事業の注文記録・媒体・recipient記録管理者。経路は事業別正規台帳locatorを確定した後、権限付き私的経路で履歴・接続監査・イベント・配信receiptを同一IDで照合する。実名/locator/receiptは未取得であり、顧客/個人情報は記載しない。
+
+CMD1020項目6の必要原票は正規発行元の対象/版/送付先/時刻記録、各部門ACK原本（ID/hash/時刻/状態）、使用した全保存先と検索範囲/完了記録。持ち主は正規発行元、各部門ACK保管管理者、HQ/CORE記録管理者。発行元が対象と版を確定し、各保管管理者の権限付きread-only全保存先検索で原本・一覧・hash・日時・状態を回収して突合する。既知の一部ACKで全件を推定しない。
+
+### clarify項目4とjob記録の再確認
+
+clarify返却02は `d07cf330…` / blob `5fdb5184cf707299728e1dd0c491df254c274f7a` のまま。本文では項目4のbranch/tipを確認済みとする一方、末尾未取得一覧に項目4が残る。対象ファイル履歴は `4521586…` からd07までで後続訂正commitなし。作成者による文書訂正はGit上未実施。本文の過去確認を今回のprivate source tip再照合と扱わない。訂正主体は返却作成者、経路は末尾を訂正した修正版commitとその後の原典確認。Git外連絡/修正は未取得。
+
+job原典は巡回140での00:47 JST観測に対する更新として、2026-12-03 01:02 JST（UTC 2026-12-02 16:02:25）に既存7 IDを個別read-only peekした。今回7件すべて応答し、前回00:47に参照不能だった35事業jobも今回のpeekでは確認できた。現在の観測は6件enabled/1件disabled、返された7件のlatest runはcompleted、run/result ID一致、全件delivery unknown。これで完全run履歴、配信receipt、recipient受領、設定変更audit、宛先側重複監査が揃ったわけではない。項目5の持ち主はHQ automation管理者（個別設定・完全履歴・delivery/audit）と各recipient/destination記録管理者（receipt・適用監査）。取得先は7 exact IDの既存管理画面/API詳細・全履歴・delivery panel、受領側receipt、宛先activity/audit。設定変更・新job・手動実行・再送はしていない。
+
+### 検証状態・境界
+
+検証済み: HQ 2f27fed巡回137の対象と自部門不在、build-out beb6eb2巡回139における自部門cutoff、Drive masterの更新時刻が巡回140記録から不変であること、clarify返却02の同一blob/訂正履歴、7 jobの01:02 read-only状態表示。
+
+未取得/未検証: 自部門8a64453のHQ独立評価、B04/B06の現owner/claim・正規locator・注文/宛先/提供receipt、全7 jobの完全履歴/receipt/audit/下流重複照合、CMD1020全ACK原票と保管先検索完全性、clarifyのGit外訂正/連絡。未取得は推測で補わない。
+
+STOP/HOLD50維持。対外送信なし。job変更・新設・手動実行・再送なし。mainへpushなし。判定変更なし。顧客/個人情報・認証情報・claim値を公開repoへ書いていない。
+
+**やりのこしたことは？** clarify返却02項目4の作成者訂正、B04/B06のowner・claim・注文/提供原票、job完全履歴とreceipt、CMD1020の全ACK原票・全保存先検索確認、自部門8a64453のHQ検証が残る。
