@@ -201,3 +201,25 @@ HQのCORE関連指摘と未反映事項を [個別未取得事項・担当取得
 送付セットのREADMEと表紙に新しい一覧・表を組み込み、出典pinを今回取得したbuild-out先端に合わせた。同梱read-only kit 10ファイルのGit blob同一性を再確認した。CSV列数を構文検査し、改訂文書に対して `git diff --check` を実施した。Windows原票は未取得。実機操作、jobの変更/新設/再送、対外送信は行わず、STOP/HOLD50を維持した。
 
 やりのこしたこと: 原票11群の到着後に項目別受入表を実証適用すること。群1の制限付きbytes受渡可否、群7の原本または信頼できるattestation、群10のsnapshot/mapping根拠sourceを取得し照合すること。current claim/ownerと既存job状態・receipt/auditの正規source read-only確認も未実施。
+
+## 2026-12-02 — HQ巡回129所見のCORE反映
+
+作業開始時に `git fetch origin` を実行し、指定HQ先端 `codex/hq-return@1aa720525ad6ee215ace27dada89025049291f2f`、build-out `codex/build-out@8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce`、自部門 `codex/core-return@dc45c170d6d9b0f786aa5c085ab08c154ac1d72a` を取得した。HQ `codex/returns/hq.md` のCORE関連記録と巡回127追記、build-outの `FINAL-v2.md`・`checklist-proposal.md`・`registry.md` のCORE記載を実読した。
+
+### 群1・7・10の受入判定条件
+
+今回のHQ巡回127追記にはCOREの新しい原票照合・判定変更はない。従前のCORE文書検証は送付書類・様式の整合と固定kitのblob一致に限られ、実機受領や実行を検証したものではない。現行の項目別gateは [HQ最終確認表](core-windows-send-set/07-HQ最終確認表-群1-7-10.csv) のとおりで、以下を維持する。
+
+- **群1 / S01:** version/claim記録と信頼できるmanifestを確認し、manifestに列挙されたdeployed original bytesを1 file 1 rowで受領できた場合にだけHQがSHA-256とbyte sizeを再計算して宣言値と照合する。bytes未着または制限付き転送が認められない場合、manifestだけで独立hash確認済みとせず `received-unverified` とする。
+- **群7 / CMD1020 rev3:** 現地full SHA-256 record、revision識別子、hash取得時刻を確認し、報告書自体のfile hashと対象原本のhashを混同しない。対象hashを独立確認するにはoriginal bytes、または同revision/full hashを結ぶ信頼できる署名済み・権威source attestationのいずれかが必要。両方ともない場合は `received-unverified` とし、CMD1020はBLOCKEDのまま。
+- **群10 / FLEET:** source/time/versionを識別できるFLEET snapshot、実aggregateからjob/process IDへのmapping、mappingを裏付ける権威sourceを別々に受領する。実ID・effective time・source linkageを独立に確認できない、またはmappingが曖昧なら合格にしない。
+
+群1・7・10はすべて未取得で、いずれも今回PASSにしていない。原票・担当者情報・path・IDを推測で追加していない。
+
+### CORE検証結果の集約反映状況
+
+build-out `8d59eab` の3集約文書には、旧CORE返却 `f3fc1c077b6cf93d30a2f8748013660d943d64fe` に対するHQの文書/空様式整合確認、固定kit 10/10 blob一致、原票11群未取得、手順未実行、CMD1020 BLOCKEDが記録されている。HQの巡回127は別部門の再検証・未取得項目を主に扱い、COREの追加原票証拠を含まないため、COREの集約結果を変更する根拠ではない。一方、build-out `8d59eab` は今回取得したHQ `1aa7205` と自部門の現行返却 `dc45c17` より前の集約であり、このHQ先端と今回追加した06/07資料を含むdc45c17を反映した記録は確認できなかった。よって、**過去のf3fc1c0に対する文書検証は集約済み、HQ巡回129とdc45c17の今回更新は未集約**と切り分ける。現行文書群1/7/10の条件表は本返却で参照可能だが、今回の追記自体をHQ独立検証済みとは扱わない。
+
+Windows実機原票11群は担当者から未到着で未取得。STOP/HOLD50を維持し、CMD1020 BLOCKED。対外送信なし。チェックリスト判定変更なし。
+
+やりのこしたこと: HQ巡回129とCORE `dc45c17` 以降の更新をbuild-outへ集約すること。Windows担当者から群1/7/10を含む原票11群が到着した後、上記gateで原票と付帯情報を照合すること。現行owner/claimおよび既存jobのreceipt/auditは正規sourceでread-only確認する必要がある。
