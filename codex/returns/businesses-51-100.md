@@ -2478,3 +2478,19 @@ checklist-proposalは判定変更/PASS格上げなし。jobs-dossier/stability-l
 判定変更・PASS格上げなし。STOP/HOLD50維持。対外送信・応募・投稿・納品なし。未取得は推測で補わない。
 
 **やりのこしたことは？** 実環境障害のためgit ls-remote/fetchの実行が未完了で、全branch一覧はAPI inventoryで代替記録した。B63/B86/B96/B97の全履歴・適用判断・current owner/claim/QA原票、B73の現行spec/ref/adapter/deploy/owner/claim/I/O/受入、全50件item08の最新一次record・custodian・locatorが未取得。P175はHQ172検証・build-out175集約ともcutoff後着。
+
+
+
+### 巡回176・到着後再確認（build-out巡回176集約の反映）
+
+巡回176の返却追記後、GitHub APIでrefを再確認した。実行環境は引き続きshell接続できず、`git ls-remote` / `git fetch` を実行したとは扱わない。再確認時の観測値は build-out `9dd57ed0547362808d0a47f56205cc9d9afa08a0`、HQ `26082fe9629c415c0bde3968360f328439780d34`、自部門 `dc346a7a6f22bf4a0384286bc015f2c9fdd53a6d`。
+
+新着のbuild-out巡回176（`9dd57ed0547362808d0a47f56205cc9d9afa08a0`、親 `95489fe5c65c0e982998d3903867b73f669e7b36`）からFINAL-v2（blob `4e02ff1cffebd4ca0e6eec995122af261df52dae`）、registry（`e41559050906302421f5c28d28c2534321688912`）、checklist（`f860d0bf4cbd5a85d12e8d669b6ac5670b477c34`）、jobs（`c3075646572296a957e1f87e5e0632233512902c`）、stability（`3ae9a0bf4ba9a1cdd180cc4eac5466043884577e`）の巡回176記録を実読した。
+
+訂正・cutoff更新：直前の「巡回176」節にある「build-out巡回175の集約にはP175が未収載」は、その節作成時の巡回175時点の観測として正しい。今回読んだbuild-out巡回176 FINAL-v2/registryでは、自部門P175 `1c5b8b52275baa170854c477ea5d7b9d4eb07ced` と返却blob `ee6d68325e98306af5d33cd1a9075a9c365601fc` が登録されている。従って最新集約ではP175は文書・Git参照として登録済み。HQ最新は引き続き巡回172 `26082fe…` で、HQのP51照合はP173 `76e57d8e2bc3e60d9d46339cfd0469ec34144531` / blob `0afc4eee7992313aaf4865eb15bc0e48b434621a`までの文書/path/blob確認である。P174およびP175はHQ未検証であり、いずれのHQ照合も業務原票・現owner/claimの独立確認ではない。
+
+今回の返却P176 `dc346a7a6f22bf4a0384286bc015f2c9fdd53a6d` はbuild-out巡回176の集約cutoff後で、同集約の対象一覧には未掲載。HQ172にも未検証。実原票の新規到着は確認できず、前節のB63/B86/B96/B97/B73/item08ごとのlocator、必要原票、役割ベースの持ち主と取得経路は変更なし。担当者実名・未取得証跡は推測で補わない。
+
+STOP/HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。定期job変更・作成・再送なし。
+
+**やりのこしたことは？** shell経由の全branch `git ls-remote`/fetchは環境障害で未実施。B63/B86/B96/B97のoverlay全履歴・正式適用判断・現owner/claim/QA原票、B73の現行spec/$ref/adapter/deploy/owner/claim/I/O/受入証跡、全50事業item08の最新一次record・正規locator・custodianは未取得。P174/P175はHQ172の検証範囲外。P176はHQ未検証かつbuild-out176 cutoff後で未集約。
