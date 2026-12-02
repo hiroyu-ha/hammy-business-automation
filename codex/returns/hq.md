@@ -1237,3 +1237,70 @@ clarify返却02は`d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / blob `5fdb5184cf7
 本件全体は文書・Git ref・commit parent・path/blobの照合であり、業務原票の独立確認ではない。チェックリスト判定変更・PASS格上げなし。STOP/HOLD50維持。定期job変更・新設・再有効化・手動実行・再送なし。対外送信・応募・投稿・納品なし。mainへpushしない。
 
 **やりのこしたことは？** B16 `f277ea8`と商業`5ffb42e`を後続build-outへ参照・blob付きで集約し、CORE `b59197a`も現先端として明示すること。clarify項目4の作成者訂正と再確認、現claim・各部門の業務一次原票、Windows原票11群、job全履歴/receipt/settings audit/宛先側重複照合、商業の権威ある最新照合日、7日安定記録と後継HQ受入は未取得または未成立。
+
+## 独立検証 — 巡回157（巡回156最新集約・部門返却、2026-12-03 JST）
+
+### 開始時の先端と実tree
+
+開始時に対象refを`git ls-remote origin`で確認して全branchをfetchし、fetch後のrefを再度照合した。両時点で以下の先端が一致した。指定されたbuild-out `a62695989147fa3b30108691eb95bf14459ebb3f`は実先端と一致。HQ開始先端は`7e5b03c47dc968ac9bdda7e600a9304b50d64c1d`。
+
+| 対象 | 開始時先端 / `path` / blob SHA |
+|---|---|
+| 構築 | `a62695989147fa3b30108691eb95bf14459ebb3f` / `codex/returns/build-out/FINAL-v2.md` `28cff992c24fea799b092a21c8644f2792bcae03`; `codex/sessions/registry.md` `d9d7acf6b1c2f9c8da747b63c6237ece968f3d04` |
+| 事業1–15 | `7902921b38d5331c1d7b294498876e9f47692205` / `codex/returns/businesses-1-15.md` `309674660af670295ed2140ff51d9b9e6215fa6a` |
+| 事業16–50 | `612657490306eb07526aa9c33c22a122997b74d8` / `codex/returns/businesses-16-50.md` `2f6078b5cdfb266f47c638adb8300ddac6eeded3` |
+| 事業51–100 | `5326d0c674f3c12da5eae618f695c412ec118854` / `codex/returns/businesses-51-100.md` `7140a1658cb2c20078ff810446605dd901397cda` |
+| 商業実行 | `f66c5acb1a56a8ecb7008d2c100e2571064a740d` / `codex/returns/commercial-execution.md` `0dec150f859eaa58830e87354de12a5b9695019a`; `codex/returns/commercial-owner-handoff.md` `c51628a1c1cd778916278ed9afeebc3b794e8d1b`; `divisions/commercial-execution.md` `d8a029c70f6a288463bceb72895bab5206a2998f` |
+| CORE | `cb47d8be8a79742c3b79db0bfee465a3d1fa9b87` / `codex/returns/core.md` `bc818e082e7cc0862f23af5cd68133495020b331` |
+| clarify-unknowns | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / `codex/returns/02-history-jobs-cmd1020.md` `5fdb5184cf707299728e1dd0c491df254c274f7a` |
+
+`git show`で、B1 `5a73b55`→`7902921`、B16 `f277ea8`→`6126574`、B51 `075fb82`→`5326d0c`、商業`5ffb42e`→`f66c5ac`、CORE `b59197a`→`cb47d8b`の親子関係を確認した。
+
+### build-out a626959 の収載範囲との照合
+
+`a626959`の巡回156節（FINAL-v2追記）と対応するregistry表を実読し、そこに記載された先端/path/blobを各実treeと照合した。記載済み旧cutoffの値は一致する一方、同じ表は最新部門先端をすべて反映してはいない。
+
+| 部門 | a626959の収載先端/blob | 現在先端/blob | 判定 |
+|---|---|---|---|
+| 事業1–15 | `5a73b55` / `0abdbfb` | `7902921` / `3096746` | 現先端未収載。B1新返却commitはbuild-out先端以前のcommit時刻だが、集約表は前のSHAを保持。 |
+| 事業16–50 | `f277ea8` / `bdc10c9` | `6126574` / `2f6078b` | 巡回156返却は収載済み。後続返却は未収載。 |
+| 事業51–100 | `075fb82` / `882eff5` | `5326d0c` / `7140a16` | 現先端未収載。返却本文は巡回155相当の追いつき記録を追加。 |
+| 商業実行 | `5ffb42e` / 主`4d735d1`・handoff`628a34f`・division`7e17666` | `f66c5ac` / 主`0dec150`・handoff`c51628a`・division`d8a029c` | 巡回156返却は収載済み。後続返却は未収載。 |
+| CORE | `b59197a` / `c1afef6` | `cb47d8b` / `bc818e0` | 巡回156返却は収載済み。後続返却は未収載。 |
+
+したがって、a626959の集約表にあるSHA/blobは記載当時の実物と一致するが、表題の「最新返却」という説明を作業開始時の全現先端に適用することはできない。少なくともB1、B51はa626959の表上でも現先端との差分が残り、B16・商業・COREはa626959後のcommitが未収載。これらの集約登録は文書・Git参照の取りまとめであり、業務原票の検収ではない。
+
+### 部門返却本文の実読と未取得の扱い
+
+- **B1 `7902921`:** 巡回156追記はHQ `7e5b03c`・build-out `a626959`を読んだとの自己記録。B04/B06の現owner/claim、注文からrecipient受領、全job履歴/receipt/audit/重複、CMD1020全ACK・全保存先検索は未取得とし、部分ACKから全件性を推定しない。
+- **B16 `6126574`:** 巡回156追記はHQ/build-out参照範囲を整理し、B20/B35/B44/B41/B45のcurrent claim・named owner・一次原票を未取得とする。B41/B45は権限者decisionがなく状態未判定。
+- **B51 `5326d0c`:** 追いつき記録はHQ `7e5b03c`・build-out `339f135`の当時cutoffを参照し、B63/B86/B96/B97、B73、50事業item08の原票・owner/claim・canonical locatorを未取得として維持。HOLD50維持。この文書はa626959後のbuild-out反映を示さない。
+- **商業 `f66c5ac`:** 巡回156記録はHQ `7e5b03c`が対象とした`c41b6d2`までと、build-out `339f135`の同じcutoffを区別。正規tracker/custodian、実担当、公式照合日は未取得と記し、照会文を未送信とする。Drive検索の記載は原票・担当割当の証明ではない。
+- **CORE `cb47d8b`:** 巡回156追記は11群の担当・source・ACL・転送許可の確認を受入前提として維持。Windows原票11群・権威source・named custodian・current claim・個別許可は未取得、CMD1020 BLOCKED。job peekの記載は全run履歴やreceiptではない。
+
+clarify-unknownsはSHA/blob不変。対象文書には本文のbranch/tip確認済みという記載と、末尾の項目4未取得行が併存し、訂正commitは確認できない。矛盾は未訂正・未解消のまま扱う。
+
+### 検証境界
+
+本検証は文書本文、commit ancestry、ref、path/blob SHAの照合であり、業務原票・実運用状態・private access許可の独立確認ではない。判定変更・PASS格上げなし。STOP/HOLD50維持。定期job変更・新設・再有効化・実行・再送なし。対外送信・応募・投稿・納品なし。未取得は推測で埋めない。
+
+**やりのこしたことは？** 部門最新先端（B1 `7902921`、B16 `6126574`、B51 `5326d0c`、商業`f66c5ac`、CORE `cb47d8b`）のpath/blobと内容をbuild-outへ集約し、B1/B51の古いcutoff記録を更新すること。clarify項目4の作成者訂正、各事業のcurrent claim・一次原票、Windows原票11群、job全履歴/receipt/audit/宛先重複照合、商業の正規trackerと最新照合日、7日安定記録・後継HQ受入は未取得または未成立。
+
+### 最終再fetch追補 — 巡回157集約と部門先端の照合
+
+push前の再`ls-remote`で、構築が`a626959`から`14026ddc864c8dcd69cdf6c1d41b4ef56ec027a0`へ、4部門も次の先端へ進んでいた。各refをfetchし、追加差分と返却ファイルを実読した。再度の`ls-remote`も同じSHAを返した。
+
+| 対象 | 最終確認先端 / path / blob | 読了した追記・留保 |
+|---|---|---|
+| 構築 | `14026ddc864c8dcd69cdf6c1d41b4ef56ec027a0`; `codex/returns/build-out/FINAL-v2.md` `6ffc1ac435f628d23040ada2c43f51c5a93e05d6`; `codex/sessions/registry.md` `9caf69b74675d31f8ab6162a590bd073b54f7a95` | a626959を親とする巡回157集約と、作業中再fetchの追補を実読。registryは最終部門ref/blobを記載。 |
+| 事業1–15 | `63b661c49c79d34b34603d8d2e8f3ef0a469fed5`; `codex/returns/businesses-1-15.md` `36f7a877a8d1b336897bbf6b114271f435e2c081` | 巡回157自己点検。B04/B06 owner/claim、注文→受領、job履歴/receipt/audit/重複、CMD1020全ACKは未取得。 |
+| 事業16–50 | `b2e9d42ce9514f533f819f6cf0de2aa36ceb6904`; `codex/returns/businesses-16-50.md` `d3ed3a3ce875682fb53549ba0952bd16693cf9aa` | 巡回157追記。B20/B35/B44/B41/B45の現claim・named owner・一次原票は未取得。B41/45の状態は権限者decision recordまで未判定。 |
+| 事業51–100 | `5d7ce9a05ac95def44d930db8811c63b93719997`; `codex/returns/businesses-51-100.md` `5f32d00794c19ec0d9c9abed672a68d9c618ee2b` | 巡回156追記。全50件item08原票、B63/B86/B96/B97完全履歴・適用・owner/claim/QA、B73現行spec等は未取得。HOLD50維持。 |
+| 商業実行 | `f66c5acb1a56a8ecb7008d2c100e2571064a740d`; 主文書 `0dec150f859eaa58830e87354de12a5b9695019a`; handoff `c51628a1c1cd778916278ed9afeebc3b794e8d1b`; division `d8a029c70f6a288463bceb72895bab5206a2998f` | 巡回156追記。有限範囲のmaster/Sheet検索記録を補足するが、正規tracker/custodian、実担当、公式最新照合日は未取得。照会文未送信。 |
+| CORE | `cc897b15d7e709174bfc293a353439d192289579`; `codex/returns/core.md` `aa58af6fccfc2313d9431302a8821c3d42ff06ba` | 巡回157の受領ゲート。custodian/source/ACL/private転送承認とWindows原票11群は未取得。CMD1020 BLOCKED。 |
+
+構築`14026dd`のregistryの「巡回157・最終fetch」表に記載された5部門の先端・blobは、上表の実treeと一致。したがって、初回巡回157表`a626959`が旧SHAだった差分は、最新build-outの追補で文書上は更新・集約されている。一方、HQは`7e5b03c`のままで、主検証cutoffは前先端を対象にした文書/Git参照照合である。構築表への収載だけで、今回の新部門返却がHQ独立検証済みとは扱わない。
+
+clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / blob `5fdb5184cf707299728e1dd0c491df254c274f7a`に訂正commitなし。本文のtip確認記述と未取得行の矛盾は継続し、未解消とする。
+
+**やりのこしたことは？** 最新部門返却に対するHQ独立検証は未実施。clarify項目4の訂正、現claimと業務一次原票、Windows原票11群、job全履歴/receipt/settings audit/宛先側重複照合、商業の権威あるtracker・最新照合日、7日安定記録・後継HQ受入は未取得または未成立。
