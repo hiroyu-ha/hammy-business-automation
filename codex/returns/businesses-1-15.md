@@ -553,7 +553,7 @@ Google DriveからHQ master（ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`�
 ### H5: 後継HQ受入・レーン切替・旧チャット保管
 
 - **FINAL-v2の未取得内容:** 実受入証跡、認可された旧チャット保管記録、実際のlane switch証跡。計画/受入様式/返却は実施記録ではない。
-- **原典/所在:** 実受入を行った本部・後継HQの承認記録、切替監査/変更記録、旧チャット保管先の権限付きarchive receipt。`codex/returns/build-out/hq-acceptance-pack.md` は様式/手順であり、実受入証明ではない。実際のarchive repository/locationは未特定。
+- **原典/所在:** 実受入を行った本部・後継HQの承認記録、切替監査/変更記録、旧チャット保管先の権限付きarchive receipt。HQ返却ブランチ `codex/hq-return` の `codex/returns/hq-acceptance-pack.md`（blob `e02dccc132f7c000f720808b2fa8d247c82787c5`）は様式/手順であり、実受入・切替の記録ではない。この参照は同ファイルの取得・受入を示さない。実際のarchive repository/locationは未特定。
 - **持ち主:** 現本部の承認者、後継HQの受入責任者、旧会話の保管権限者。個人名/保管先/承認ID未取得。
 - **必要原典:** 対象範囲、旧/新lane識別、双方のowner、承認/受入者ロール、実施日時、切替結果/rollback有無、認可範囲/保存先とretention、archive manifestまたはreceipt、後継側の受入記録。実施前/未実施なら未実施と返す。
 - **そのまま渡す請求文（未送信）:**
