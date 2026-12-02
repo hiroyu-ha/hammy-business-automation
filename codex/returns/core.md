@@ -246,3 +246,27 @@ ac94のoperator pack `01-windows-operator-pack.md`、改訂チェックリスト
 群1・7・10はいずれもWindows担当者の原票到着待ちで未取得。受入の実証やPASS化はしていない。CMD1020 BLOCKED、STOP/HOLD50維持、対外送信なし、チェックリストの判定状態変更なし。
 
 やりのこしたこと: HQ巡回129の指定範囲に含まれないCOREの後続差分と今回のac94自己点検修正はHQ未検証であり、build-outにも未集約。Windows原票11群の到着後に群別のgateを適用し、current owner/claimおよびjob receipt/auditを正規sourceでread-only確認する必要がある。
+
+## 2026-12-02 — HQ巡回130結果の反映・55147自己点検（巡回131）
+
+開始時に `git fetch origin` を実行し、HQ `codex/hq-return@55bb2d8c1a680496d8bf7b8c5be32a317facede2`、自部門 `codex/core-return@55147ca15afe43a136daddb05aff928368d2c8b6`、build-out `codex/build-out@8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce` を取得した。HQ返却 `codex/returns/hq.md` 全632行を読み、巡回130のCORE行、取得範囲、集約状況を確認した。
+
+### HQ巡回130のCORE検証範囲
+
+HQは `dc45c170…` から `ac94f231…` へのCORE返却差分を**限定確認済み**とし、文書上の群1/7/10 gate、既存空表、集約状態の記述を対象にしている。未取得ゲートを保ち、Windows原票11群は未取得、PASSなしという限定結果である。これは実機原票・owner/claim・job receipt/auditの確認ではない。
+
+HQはbuild-out `8d59eab…` を巡回130では読まず、巡回130の5部門差分・検証結果は**build-out未集約**と明記している。build-outの既存CORE検証記載（旧 `f3fc1c0…` の文書/様式整合と固定kit 10/10 blob一致）と、後続巡回の未集約状態を分ける。今回もbuild-outの該当先端・反映状況を変更していない。
+
+前節の「ac94差分はHQ独立検証済みと認定しない」という留保は、HQ `0ab2f60…` に対する当時の表の読取りに基づく記録として残す。今回取得したより新しいHQ `55bb2d8…` は `dc45 → ac94` の限定確認を明示しているため、ac94差分についてはこの最新の限定結果に更新する。一方、HQ指定対象は `ac94` までであり、その後の自部門 `55147ca…` のチェックリスト/CSV修正と自己点検追記はHQ検証対象外で、未検証として扱う。
+
+### 55147の群7条件・07様式の原典自己点検
+
+`55147ca…` のoperator pack、受入チェックリスト、alignment decision、`07-HQ最終確認表-群1-7-10.csv` を元の改訂基準 `f3fc1c077b6cf93d30a2f8748013660d943d64fe` と突合した。
+
+- 群7のoperator pack必須物はCMD1020 rev3の現地full hash record。f3fc1のalignment decisionは対象hashの独立確認経路としてoriginal bytesまたは信頼できる署名/権威source attestationを認め、いずれもなければ`received-unverified`としてCMD1020 BLOCKEDを維持する。55147のチェックリストはこの区別を明文にし、hash report自身のhashと対象hashを分ける。operatorの必須提出物を置換せず、独立確認の代替証跡を補足しており、原典と矛盾しない。
+- 55147の07 CSVはヘッダー25列、データ9行で全行の列幅が一致する。`intake_status`列は全行`not retrieved`、`private_evidence_reference`は全行空欄。群7は必須hash recordと条件付きoriginal bytes/attestationを別行にし、CMD1020 BLOCKEDをnotes/判定条件に維持している。群1のversion/manifest/per-file bytes、群10のsnapshot/mapping/corroborating sourceも独立行で、pass criteria・不足条件・statusが各意図した列に配置されている。
+- この様式照合は文書/空CSVの自己点検であり、原票の到着や条件充足を示さない。群1・7・10およびWindows原票11群はすべて未取得。チェックリストのPASS格上げなし。
+
+STOP/HOLD50維持、CMD1020 BLOCKED。対外送信なし。実機操作・job変更/新設/再送なし。
+
+やりのこしたことは？ HQ巡回130の結果と今回のCORE自己点検をbuild-outへ集約すること。HQ未検証の55147差分について独立確認を得ること。Windows担当者から原票11群が到着した後に受入条件を適用し、current owner/claimとjob receipt/auditを権威sourceでread-only確認すること。
