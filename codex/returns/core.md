@@ -965,3 +965,41 @@ build-out `ffa98c95`巡回152のFINAL-v2・registry後着差分を実読した�
 この表は様式の判定条件を具体化した記録で、原票受領や合格記録ではない。全群のWindows原票は未取得のまま、CMD1020 `BLOCKED`、STOP/HOLD50を維持する。未取得実名・current claim・正確なprivate locator・transfer authorizationは推測しない。既存キューに触れず、jobを変更/新設/再実行/再送せず、対外送信・応募・投稿・納品なし。判定変更/PASS格上げなし。
 
 **やりのこしたことは？** Windows原票11群と上表1a–1c/7a–7c/10a–10cの権威証拠を承認済みprivate経路で受領しfile単位に照合すること。named owner/current claim、正確なauthority locatorとアクセス許可、CMD1020全ACK/拒否、既存job全履歴/receipt/settings audit/宛先側重複記録は未取得。HQによるCORE巡回151先端・本追記の独立本文検証とbuild-out本文集約の矛盾解消も未了であり、証跡取得まで保留する。
+
+## 巡回154 — HQ153・build-out153後着反映と原票受領前提の更新
+
+### Fetch cutoffと検証範囲
+
+開始時に`git ls-remote`を確認しorigin全branchをfetch。作業開始時のCOREは依頼確認済み`805e49cb091d439e5bd273324fde4a9a38aa2a77`、HQ `ce77a27e180f081bf45f6895f0bd6cd4011571b3`、build-out `00812b0f668aa15f8dfc3e56054468abb89b97eb`だった。build-outの`00812b0`は`df9d1ff`を親とする巡回153後着集約であることを確認し、依頼指定の`df9d1ffa…`を含む最新本文を実読した。HQ `ce77a27`巡回153の独立検証追記も実読した。
+
+HQ巡回153はbuild-out `ffa98c9`時点の参照表とCORE `1b811c5` / `core.md` blob `e79b7c6a…`のGit上の一致を限定確認している。HQ自身が業務原票、live claim、job receipt/audit、実機状態を検証していないと明記する。したがってその範囲は文書・refの照合であり、CORE `805e49c`への検証ではない。
+
+build-out `00812b0`の巡回153後着節はCORE `805e49cb…` / `codex/returns/core.md` blob `6a536a747a07ba12db4ea79e5cb8251ae64b9e77`を登録し、前回COREに追記した群1/3/7/10受入基準と未取得状態を要約している。build-outはこのCORE返却を集約済みとしているが、HQ cutoff `ce77a27`より後着なのでHQ独立検証済みとは扱わない。今回の巡回154追記は両cutoff後であり、次の集約・検証までは未反映/未検証として区別する。業務原票がないため、どの文書確認も受入PASSや運用状態を証明しない。
+
+### 11群を受け取る前に満たす条件
+
+送付セットの06（担当・取得経路一覧）と05（HQ受入手順）を現CORE `805e49cb…`の原典として読み、責任役割、正規source、許可確認、private受領の順序を下表に更新した。役割表記は責任区分であり、実担当者名やcurrent claimではない。全11群の実名、正確な権威locator、権限状態、実原票は未取得。
+
+受領開始前に、(1) 正規register/管理sourceから現任のcustodianと権限者を特定、(2) 権限者が対象・取得範囲・read/export操作・転送先・分類/個人情報の扱いを承認した記録をprivate台帳で確認、(3) read-onlyの既存原票取得と承認済み制限付きprivate transfer経路を確立、(4) 機微値やpathをpublic repoへ出さずopaque referenceだけを返却に記録する。承認の有無・source locator・人名が確認できなければ取得せず`not retrieved`を維持する。表にある取得経路はこれから確認すべき経路で、権限承認済み/接続済みという事実ではない。
+
+| 群 | 要る記録 | 実担当の責任役割（named owner未取得） | 権威source・許可確認と取得経路 | 未取得/再開条件 |
+|---:|---|---|---|---|
+| 1 | S01現行version/claim、全file manifest、配備original bytes | Windows operator、S01 deployment owner | 正規release/version registerとcurrent deployment rootでowner・scopeを照合。root ownerからbytesの分類・転送承認をprivate記録し、承認済みprivate handoff。HQがmanifestと各file bytesを別hash/size再計算 | named owner、root locator、アクセス/転送承認、bytes/manifestなし。manifestだけでは`received-unverified` |
+| 2 | 原本`stage0_runs.jsonl`、自然cycle 2件のIDと時刻境界 | Windows run/log custodian | 正規stage0 log register/host custodianで閲覧権限を確認後、既存logをread-only copy/hashしてcycle mapとprivate transfer。forced runなし | source locator、owner、cycle/run ID、UTC/timezone、原本なし |
+| 3 | 同じ2 cycle範囲のSystem/Application native `.evtx` | Windows event-log custodian/operator | 正規Windows event channel ownerからexport権限とretention範囲を確認し、設定変更なしでnative `.evtx`をprivate出力。`.clixml` derivativeは別file/別hash | channel権限、native logs、cycle linkageなし。logging設定変更/再起動で補わない |
+| 4 | verify issues text、collection JSON、event/Action evidence原file | diagnostic collector/operatorと各source owner | 正規diagnostic output registryと各source custodianでread/export権限を確認。同じrun/cycle/execution IDの原fileをprivate manifest付きで返却 | source locator/権限、原file、execution ID/timeなし |
+| 5 | 同一failure run `t` のqueue data、full traceback、当時のdeployed queue source、schema | queue/service/source ownerとWindows operator | canonical failure storeのcustodianが対象runを確定。source deployment/schema authorityが当時版へのread許可を確認。4つの原票をrun IDで照合しprivate transfer | failure run ID、owner/claim、当時のdeployment/schema locator、権限、いずれかのfileなし |
+| 6 | receiver verifier source、deployed version record、CMD1020 issuer refusal execution log | receiver/deployment owner、CMD1020 issuer/verifier owner | deployment/version authorityとissuer log custodianを別々に確認し、read/export承認後version・refusal execution ID/timeで結合してprivate transfer | receiver/issuer custodian、system locator、execution ID/time、権限許可なし |
+| 7 | CMD1020 rev3現地full-hash record必須。target originalまたは信頼できるattestationは独立検証用 | Windows operator、CMD1020 revision/issuer custodian | 正規rev3 source/issuer authorityからrevisionとhash計算記録の閲覧権限を確認。raw bytesは分類・転送許可が明示された時のみprivate受領。不可なら同一rev3/full-hashを結ぶ署名・権威attestationをcustodianから取得 | revision owner/source、hash記録、raw転送可否またはattestationのissuer/trust確認なし。report fileのtransport hashでtargetを代用せずBLOCKED |
+| 8 | CMD2342現行原本、issuer full-text hash/body bytes、境界・heading例外の根拠 | CMD2342 document owner、issuer/hash-calculation owner | current document registerとissuer計算記録のcustodianを特定し、read/export権限確認後に別fileでprivate受領。body boundaryはissuer原記録を参照 | current revision、実行ID/time、byte boundary根拠、許可なし。hashから境界推定しない |
+| 9 | S01/queue/receiver各current owner/claim record | 各systemのclaim/owner register authority | 正規register custodianと個別read/export範囲を確認。effective/update UTC付きstatus export/authorized receiptを各system別にprivate受領。人名はprivate | named owner/current claim、3つのlocator、アクセス許可、current recordなし。過去ACKは代用不可 |
+| 10 | FLEET snapshot、aggregate→実job/process mapping、各linkのsupporting source | FLEET data custodian、existing job admin、該当process owner | 権威inventory/admin sourceの閲覧権限を確認。snapshot・mapping・根拠記録を個別file/個別hashでread-only取得し、effective timeと実IDを結ぶ。job/processを起動・変更しない | custodian、実ID/source、snapshot time、read access確認なし。mapping単独は合格不可 |
+| 11 | operator per-file manifest、UTC/run/cycle/execution metadata、declared hash/size、trust anchor | Windows operator/collector、manifest trust anchor custodian | collector manifestを原形でprivate返却。trust anchor/signature/digestは別権威sourceの確認を許可されたcustodian経由で照合。各fileは03様式で1行 | manifest、trust authority/locator、取得・受領時刻、ID、hash/sizeなし。空欄を補作しない |
+
+### 受領後の照合ゲートと現在状態
+
+private経路で受領後、原fileを変更/再serializeせず、operator取得UTCとHQ受領UTCを区別して記録する。各fileのSHA-256/bytesをHQが再計算し、declared値、manifest trust、source、revision、run/cycle/execution ID/timeとの対応を個別に照合する。Git blob SHAは同一の固定Git artifact同士に限る別比較であり、Windows originalのraw SHA-256の代替にしない。アクセス不許可、欠落、hash不一致、ID/link不明、権威sourceを確認できない場合は該当fileを`not retrieved`/`unable to verify`、bytes未受領でmanifest等だけある時は`received-unverified`として記録し、PASSにしない。
+
+Windows原票11群は未取得、CMD1020 `BLOCKED`、STOP/HOLD50維持。判定変更/PASS格上げなし。アクセス許可があるという推測は置かず、権限者の確認証跡が得られるまで各経路は未承認扱いである。既存キューには触れていない。job変更・新規作成・実行・再送、対外送信なし。
+
+**やりのこしたことは？** 各群のnamed custodian/current claim、権威source locator、read/export/転送許可をその管理sourceから確認し、承認済みprivate経路で原票11群を受け取ってfile単位照合すること。CMD1020全ACK/拒否、job全履歴/receipt/audit/下流重複照合も未取得。CORE巡回154追記はHQ独立検証と次回build-out集約の対象外であり、結果を受け取るまで未検証/未集約のまま。
