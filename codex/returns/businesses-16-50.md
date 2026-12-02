@@ -1827,3 +1827,29 @@ HQ・構築の今回実読分は、下表の現行原票またはnamed owner/cla
 担当者名、current locator/key、claim、対象業務原票はいずれも未取得。上表の保有役割は必要記録の請求経路であって、実在するnamed ownerを確定したものではない。請求文面は送信していない。判定変更/PASS格上げなし。STOP/HOLD50維持。対外送信・応募・投稿・納品、本番書込み、定期jobの変更・新設・再送なし。
 
 **やりのこしたことは？** B20/B35/B44/B41/B45各ledger custodianから現行row/keyとnamed ownerを特定し、指名されたwriter/audit、intake/delivery、decision custodianから上記IDに紐づく原典をread-onlyで取得すること。B41/45の状態は権限者decisionまで判断できない。巡回160追記はHQ未検証・構築未集約。
+
+## 2026-12-03 JST — 本部巡回161（HQ巡回160・構築巡回159の反映）
+
+### 開始時ref・実読cutoff
+
+開始時の `git ls-remote` はHQ `784f24959064b3698311cf5692844becf023d075`、build-out `ee87faea56677c39cf65ad8871b8ee64e390305d`、自部門 `c2c42f56e8d43830d140e8b59b6a58f6ecb87fb1` を返した。3ブランチを明示refspecでfetchし、fetch後のremote-tracking refと実測値が一致することを確認した。依頼指定SHAが各refの開始時先端だった。
+
+実読したHQ `codex/returns/hq.md`（commit `784f249`、blob `12238389988b3f8752ba4cc0e98787dc637b0a35`）の巡回160本文・最終cutoff追補、build-out `codex/returns/build-out/FINAL-v2.md`（commit `ee87fae`、blob `3fcdf8e3164a1ab50ebd0c7bbcfe38884e455101`）の巡回159集約・後着表、`codex/sessions/registry.md`（blob `12c5bd34e8badb17c79c4a4f37b268cc6028db67`）の巡回159 cutoff表と追補を実読した。HQ巡回160が記録したB16 cutoffは `9e8d390`、build-out巡回159もB16 `9e8d390` / blob `98ddef3…`を収載している。自部門の開始先端 `c2c42f5` / blob `42d98164490f32933d42f488f3152c5bb7815fc4` は後着差分であり、このHQ・構築先端の業務検証・集約対象ではない。
+
+HQ巡回160は文書・Git ref/path/blobの照合としてB16 `9e8d390`を記録したにとどまり、業務原票、current claim、named ownerを独立確認していない。build-out巡回159はB16 `9e8d390`の返却文書を集約しているが、これも原票確認・判定承認ではない。HQ巡回161・構築巡回161は並行送信中との指示を保持し、未着の完了証跡として扱わない。
+
+### 特別5件 — 今回確認できたことと必要な一次原典
+
+今回実読したHQ・構築の追記に、5件の現行業務記録やnamed owner/claimを提示する証拠はない。既知のB20 COMMON v79シート構造情報はシート構造の記述であり、B20 v76は匿名・非本番QA資料で、本番writerの証拠にはしない。他件の過去索引・Overlay候補や自己点検記述も、現行recordや実名ownerの根拠とはしない。
+
+| 事業 | まだ必要な原典・必須項目 | 原典保有役割と取得経路 |
+|---|---|---|
+| **B20** | 現claim-ledger row/key・更新日時・named owner。配備中writer repo/ref/path/commit/hash・API方式・target sheet/tab/range/guard。本番append/update audit ID・日時・実行主体と既追記/保留の処分record。 | HQ claim-ledger custodianからrow locatorと登録ownerを取得。登録ownerがwriter custodianを指名し、配備実装/hashを提示。Sheets監査custodianから対象sheetの編集履歴・実行主体をread-only取得。v76は本番writer証拠に転用しない。 |
+| **B35** | B35固有IDに結び付くcurrent claim event/owner、正規受付request・payload/schema/version/scope、output/destination、同一IDのrecipient receipt ID/time、訂正/retry/cancel履歴。 | HQ claim-ledger custodianがcurrent locator/ownerを明示し、ownerがintake/delivery custodianを指名。B35の同一IDで受付→処理→receiptの原票一式をread-only取得。 |
+| **B44** | B44固有IDのcurrent claim event/owner、受付request・input/output schema/version/scope、destination、同一IDのreceipt ID/time、訂正/retry/cancel履歴。 | HQ claim-ledger custodianがB44 locator/ownerを明示し、ownerがB44 intake/delivery custodianを指名。同じB44 IDの一連recordを取得し、B35の証跡と混ぜない。 |
+| **B41** | 現status-ledger row/key・更新日時・named owner/claim。権限者decision ID・日付・判断基準・根拠。移管なら送出claim、受入claimとacceptance。 | HQ status/claim custodianがrow locator/status custodianを特定し、権限あるB41 decision holderから一次decisionと移管記録を取得。終了・脱落・継続はいずれも未判定。 |
+| **B45** | B45固有status row/key・更新日時・named owner/claim。権限者decision ID・日付・判断基準・根拠。移管なら双方claimとacceptance。 | HQ status/claim custodianがB45 locator/status custodianを特定し、権限あるB45 decision holderから一次decisionと受渡記録を取得。B41記録で代用せず、状態は未判定。 |
+
+5件とも実名付きowner、current claim locator、指定した現行一次原典は未取得である。上表は未取得を解消するために必要な原典と役割経路であり、担当者の特定完了ではない。請求・対外送信は行っていない。判定変更・PASS格上げなし。STOP/HOLD50維持。応募・投稿・納品、本番書込み、定期jobの変更・新設・再送なし。
+
+**やりのこしたことは？** B20/B35/B44/B41/B45それぞれのledger custodianからcurrent row/key・named ownerを得て、指名されたwriter/audit、intake/delivery、decision custodianからIDに紐づく一次原典をread-onlyで取得すること。B41/45は権限者decision recordが得られるまで状態を確定できない。巡回161追記はHQ・構築両方の巡回161最終資料に未収載・未検証。
