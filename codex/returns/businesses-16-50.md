@@ -2317,3 +2317,56 @@ HQ172のB16 cutoffはP174 `bed00cf`。P175 `3d6612b`は構築174の記録対象�
 custodian・decision holderは取得経路上の役割であり、named ownerの実名を確定したものではない。必要な原票は引き続き未取得で、推測による補完なし。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信・応募・投稿・納品・本番書込みなし。
 
 **やりのこしたことは？** HQ172後着の自部門P175/P176に対する独立検証は未着。5件のcurrent row/key・named owner/claimに加え、B20 writer/append audit、B35/B44受付I/O・receipt、B41/B45権限者decision・移管原票を各custodianからread-onlyで取得する必要がある。B41/B45の状態はdecision原票が揃うまで未確定。
+
+## 2026-12-03 JST — 本部巡回178（HQ173・構築176 cutoff反映）
+
+### 開始時の全ref実測・fetch
+
+開始時に`git ls-remote origin`を実行して全対象branchを実測し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`後に再測定した。前後の先端は一致した。
+
+| Ref | SHA |
+|---|---|
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `codex/build-out` | `9dd57ed0547362808d0a47f56205cc9d9afa08a0` |
+| `codex/businesses-1-15-return` | `1b65ea7fb2924fa9ce11efb9c78e26682f5866a8` |
+| `codex/businesses-16-50-return` | `90a00e9f22789be26aa2419b34dfc2ed5dbe859e` |
+| `codex/businesses-51-100-return` | `ad68722c848a43a390aff8cb81c949424833f40e` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `codex/commercial-return` | `ead5a4821c298bba3b9b1e5230438eb6b0a7c242` |
+| `codex/core-return` | `441df6fdbb5d1736fbae1aca0c96aa7da4ccaac1` |
+| `codex/hq-return` | `3ed62d1be0b92730d9168c536ea79ded6a6d7382` |
+
+作業中のpush前再`ls-remote`では、HQが`ca3b7c283b6565ea8d6cf1b1b49da5c84f610188`へ進んでいたため全branchを再fetchした。build-out `9dd57ed0547362808d0a47f56205cc9d9afa08a0`と自部門`90a00e9f22789be26aa2419b34dfc2ed5dbe859e`は不変。B1は`dd39f87`、商業は`2bcfe4549d423266a6548fc5932eb6aa0f7be472`、COREは`ab7a85408c0e94946513e1742afab6362c3c4100`へ進んだことも観測したが、本文は本巡回の対象外として未読。HQの後着内容は下表のとおり実読した。
+
+### 実読した資料と確認範囲
+
+| 資料 | 実読したpath / blob | 読んだ範囲と結果 |
+|---|---|---|
+| HQ最新巡回173 `3ed62d1` | `codex/returns/hq.md` / `5f742004f70c8c635831d66cb8cadde957328887` | 巡回173独立検証節全文と今回commitの追加追補を実読。P177を含む返却文書のref/path/blob照合を記録しているが、業務原票・current claim・実行記録・receiptの検証ではない。今回のcommit追加部はB51–100 P176の後着ref/blobとbuild-out P176 cutoffの追記で、B16の業務証跡追加なし。 |
+| HQ最新巡回174 `ca3b7c2` | `codex/returns/hq.md` / `23db39b80c8f0bdbc5b750829fdbb7d068286697` | 巡回174独立検証節を実読。build-out P176と部門返却を文書/Gitのref/path/blob範囲で照合し、B16 P177 `90a00e9` / blob `c7c4df…`を含む。現行業務原票、named owner/claim、B20 writer/audit等の確認ではない。 |
+| HQ巡回173内のB16 P177記録 | 同上 | B16 P177 `90a00e9f22789be26aa2419b34dfc2ed5dbe859e`、`codex/returns/businesses-16-50.md` blob `c7c4df65012916bc7a97d8f647d4c3948213be4e`を文書/Git参照として掲載。記載範囲はP177本文と参照先の整合であり、特別5件の現行業務原票・named owner/claimを裏づけていない。 |
+| 構築最新巡回176 `9dd57ed` | `codex/returns/build-out/FINAL-v2.md` / `4e02ff1cffebd4ca0e6eec995122af261df52dae` | P176追記を実読。B16 P177を最新集約時のref/path/blobとして記録し、特別5件のcurrent row/key・owner/claim・writer/受付/decision原票は未取得のままと記載。 |
+| 構築巡回176 | `codex/returns/build-out/checklist-proposal.md` / `f860d0bf4cbd5a85d12e8d669b6ac5670b477c34` | P176追記を実読。判定変更・PASS格上げなしを確認。 |
+| 構築巡回176 | `codex/returns/build-out/jobs-dossier.md` / `c3075646572296a957e1f87e5e0632233512902c` | P176追記を実読。jobsに関する文書記録を確認したのみで、今回job管理面を独立操作・照会していない。job変更・新設・再有効化なし。 |
+| 構築巡回176 | `codex/sessions/registry.md` / `e41559050906302421f5c28d28c2534321688912` | P176追記を実読。集約時の参照記録を確認。 |
+| 構築巡回176 | `operations/stability-ledger.md` / `3ae9a0bf4ba9a1cdd180cc4eac5466043884577e` | P176追記を実読。文書にある安定性記録を確認し、業務一次原票や運用画面を独立検証した扱いにはしない。 |
+| 自部門前回返却P177 `90a00e9` | `codex/returns/businesses-16-50.md` / `c7c4df65012916bc7a97d8f647d4c3948213be4e` | 巡回177節を実読。開始時ref、HQ172・構築175 cutoff、5件の個別未取得原票と取得経路を確認。新しい原票・named owner/claim証跡は含まれない。 |
+
+### cutoffと検証済み範囲
+
+HQ巡回173・174の返却はともにB16 P177までを文書/Git参照として記録し、構築P176も同じP177を集約表に登録している。よってP177のcommit/path/blobの参照照合は確認済みとして扱う。一方、HQ検証・構築集約のいずれもB20/B35/B44/B41/B45の現行業務原票、named owner/claim、B20本番writer/audit、B35/B44受付I/Oとreceipt、B41/B45の権限者decisionを確認した証拠ではない。今回追加するP178はHQ `ca3b7c2…`と構築`9dd57ed…`のcutoff後となり、次回独立検証・集約の対象として区別する。
+
+### 特別5件 — 未取得原票・持ち主・取得経路
+
+| 事業 | 現在確認できる範囲 | 未取得原票と具体的な持ち主・取得経路 |
+|---|---|---|
+| B20 | 返却内のv76は匿名の非本番QA資料であり、本番writerの証拠ではない。current claim row/key、named owner、writer特定、production append/update監査は未確認。 | ①HQ claim-ledger custodianからB20 current row/key・更新時刻・登録owner locatorをread-onlyで取得。②その登録ownerに当該claimの実担当者とwriter custodianを特定してもらい、配備repo/ref/path/commit/hash、実行API、対象sheet/tab/range/guardを取得。③Sheets監査custodianから本番append/updateのrecord ID・時刻・actor・結果と、既追記/保留の処分記録を取得。v76やQA設定を本番証拠に置き換えない。 |
+| B35 | B35固有のcurrent claim/event、named owner、正規受付・出力・受領を結ぶ現行原票は未取得。 | ①HQ claim-ledger custodianからB35 row/event key・更新時刻・登録owner locator。②B35登録ownerに受付/配信の実担当custodianを特定してもらう。③intake/delivery custodianから同一B35 IDにひもづくrequest/payload、schema/version/scope、処理output/destination、recipient receipt ID/time、retry/correction/cancel履歴を取得。 |
+| B44 | B44固有のcurrent claim/event、named owner、受付I/O・destination・receiptは未取得。B35の記録は代替にならない。 | ①HQ claim-ledger custodianからB44固有row/event key・更新時刻・登録owner locator。②B44登録ownerからB44 intake/delivery実担当custodianを特定。③そのcustodianから同一B44 IDのrequest/input、input-output schema/version/scope、処理output/destination、recipient receipt ID/time、retry/correction/cancel履歴を取得。B35由来の記録を使わない。 |
+| B41 | 現行status/claim row・named owner・権限者判断の一次証跡は未取得。終了・脱落・継続のいずれかは確定していない。 | ①HQ status/claim custodianからB41 row/key・更新時刻・登録owner locator。②権限あるB41 decision holderを登録owner経由で特定し、decision ID・日付・適用基準・根拠原票（終了通知、脱落判定、または継続記録）を取得。③移管の場合はB41送出claimと受入側claim/acceptanceを双方から取得。 |
+| B45 | B45固有のstatus/claim row・named owner・権限者判断の一次証跡は未取得。B41の状態や判断は代用にならない。終了・脱落・継続は未確定。 | ①HQ status/claim custodianからB45固有row/key・更新時刻・登録owner locator。②権限あるB45 decision holderを登録owner経由で特定し、B45固有decision ID・日付・適用基準・根拠原票（終了通知、脱落判定、または継続記録）を取得。③移管の場合はB45送出claimと受入側claim/acceptanceを双方から取得。 |
+
+上記custodian・decision holderは取得経路上の役割であり、named ownerの実名確認ではない。各経路から原票へ今回アクセス・取得できた証跡はないため、未取得のまま記録し、推測で埋めない。STOP/HOLD50維持。判定変更・PASS格上げなし。対外送信なし。本番書込みなし。定期jobの変更・新規作成・再有効化なし。
+
+**やりのこしたことは？** B20/B35/B44/B41/B45のcurrent row/keyとnamed owner/claim、B20 writer/production append audit、B35/B44受付I/O・receipt、B41/B45権限者decision・移管原票を各記載のcustodian経路でread-only取得すること。B41/B45の状態はdecision根拠原票が揃うまで未確定。P178はHQ巡回174・構築巡回176のcutoff後で、独立検証・構築集約は未実施。
