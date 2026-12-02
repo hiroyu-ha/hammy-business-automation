@@ -542,7 +542,7 @@ HQ latestは巡回172 `26082fe9629c415c0bde3968360f328439780d34`。巡回173検�
 HQ172の検証対象を超える後着文書/Git参照で、新しい業務原典による判定根拠は得られていない。提案判定は本体同期のまま維持。判定変更/PASS格上げなし。STOP/HOLD50維持。
 ## 巡回177同期 — 判定維持
 
-2026-12-03 JSTに現行本体の既存同期状態と部門返却の追加差分を確認した。HQ P174はbuild-out P176およびB1 P175・B16 P177・商業P177・CORE P177のGit文書/path/blobを照合している。B51 P176とcommercial P178の後着差分はこのHQ照合の範囲外。新たな業務一次原票は確認されていないため、本体判定に対する提案判定の同期を維持し、項目判定の変更・PASS格上げは行わない。STOP・HOLD50維持。
+2026-12-03 JSTに現行本体の既存同期状態と部門返却の追加差分を確認した。HQ P174はbuild-out P176およびB1 P175・B16 P177・B51 P176・商業P177・CORE P177のGit文書/path/blobを照合している。B51 P177、B1 P176、B16 P178、commercial P178、CORE P178はHQ P174照合後着。新たな業務一次原票は確認されていないため、本体判定に対する提案判定の同期を維持し、項目判定の変更・PASS格上げは行わない。STOP・HOLD50維持。
 
 参照: HQ `codex/hq-return@ca3b7c283b6565ea8d6cf1b1b49da5c84f610188`（指定P173 `3ed62d1be0b92730d9168c536ea79ded6a6d7382`を含む）、B1 `codex/businesses-1-15-return@1b65ea7fb2924fa9ce11efb9c78e26682f5866a8`、B16 `@90a00e9f22789be26aa2419b34dfc2ed5dbe859e`、B51 `@ad68722c848a43a390aff8cb81c949424833f40e`、商業P177 `@ead5a4821c298bba3b9b1e5230438eb6b0a7c242` とP178後着 `@2bcfe4549d423266a6548fc5932eb6aa0f7be472`、CORE `@441df6fdbb5d1736fbae1aca0c96aa7da4ccaac1`。詳細は[FINAL-v2](FINAL-v2.md)および[登録簿](../../sessions/registry.md)。
 作業中の再fetchで後着したB1 P176 `dd39f87bd1b68808d5385aa36e16d937c9926e83` / blob `20cecd6fdd6ea99c1500f94924829872cf579b2d`、B16 P178 `bafc2bc3bfb088b46315927b5e822da55bc0e53e` / blob `6725de6ff9e86bed09d6e5764dbbc433665872b3`、CORE P178 `ab7a85408c0e94946513e1742afab6362c3c4100` / blob `6b88808ad584850b1bd9aed23337dd72e901829f`も差分を実読した。いずれも業務原票を追加しておらず、チェックリスト判定・PASS格上げは行わない。上の提案表の状態を維持する。
