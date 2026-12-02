@@ -223,3 +223,26 @@ build-out `8d59eab` の3集約文書には、旧CORE返却 `f3fc1c077b6cf93d30a2
 Windows実機原票11群は担当者から未到着で未取得。STOP/HOLD50を維持し、CMD1020 BLOCKED。対外送信なし。チェックリスト判定変更なし。
 
 やりのこしたこと: HQ巡回129とCORE `dc45c17` 以降の更新をbuild-outへ集約すること。Windows担当者から群1/7/10を含む原票11群が到着した後、上記gateで原票と付帯情報を照合すること。現行owner/claimおよび既存jobのreceipt/auditは正規sourceでread-only確認する必要がある。
+
+## 2026-12-02 — HQ巡回129の検証範囲とac94自己点検（巡回130）
+
+開始時に `git fetch origin` を実行。HQ指定先端 `codex/hq-return@0ab2f60bce928dce8fc761b8473ce05ecc70de2d`、CORE `codex/core-return@ac94f231ad76406cb0ac57a00af5012f8c02120f`、build-out `codex/build-out@8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce` を取得し、HQ返却の巡回129節、CORE指定tree、build-out集約のCORE記載を実物で照合した。
+
+### HQ巡回129結果とSHA範囲の区別
+
+HQ返却は検証を指定SHAまでに限定し、それ以降の部門返却差分を未検証とする。COREについて、巡回129の取得先端一覧は `ac94f231…` と記す一方、結果表のCORE行は `dc45c170…`、`core.md` blob `1d531e08234bedcd12b1ba2d6a29adae4453f492` を対象としている。実treeで確認した `ac94f231…:codex/returns/core.md` のblobは `ab22b6c493c3046999ca4f124d795f620c26ec17` で、`dc45…` 時点とは異なる。`07-HQ最終確認表-群1-7-10.csv` は両commitで同じblob `f91fe9b40943d88ace3989fe0240c4b77069f076` だった。したがってHQのCORE結果表は少なくとも`dc45`時点のcore.mdを根拠にしており、ac94追加分のcore.md記録まで検証したとは認定しない。HQ返却が示す限定範囲とこのblob差を分けて記録する。今回の自己点検はac94 treeのファイルを対象とするが、これをHQ独立検証済みとはしない。
+
+build-out `8d59eab` のCORE欄には旧 `f3fc1c0…` の文書・空様式整合、kit 10/10 blob一致、実機原票11群未取得、CMD1020 BLOCKED等の先行HQ検証がある。build-outにはHQ `0ab2f60…` とCORE `ac94f23…`、また今回の自己点検差分は反映されていない。巡回129の5部門検証も同build-outへ未集約。先行CORE書類検証の集約済み範囲と今回未集約の追補を混同しない。
+
+### ac94の群1・7・10とCSVの原典照合
+
+ac94のoperator pack `01-windows-operator-pack.md`、改訂チェックリスト `02-改訂版-HQ受入チェックリスト.md`、alignment decision記録、および07 CSVを `f3fc1c077b6cf93d30a2f8748013660d943d64fe` tree上の原典と突合した。
+
+- **群1:** operator pack #1はS01 current deployment versionとdeployed file setの完全SHA-256を要求。改訂checklistはversion・全file一覧・現行ownerと、制限付き経路で受領したbytesの再hashを要求し、manifestだけは`received-unverified`。07のversion/claim、manifest、1 file 1 rowのdeployed bytes gateはこれと整合する。
+- **群7:** operator pack #7の必須提出はCMD1020 rev3の現地full hash。改訂checklistはhash reportだけで対象bytesを独立検証済みにしないこと、CMD1020 BLOCKED維持を定める。f3fc1のalignment decisionは原bytesまたは信頼できる署名/権威source attestationを独立確認経路と明記する。07の7b/7cはこの二つを別行の代替経路としているが、checklistの群7行にattestation経路が明文で再掲されていなかったため、今回その行を補った。提出必須のlocal hash reportとoptional independent verification evidenceを区別した。
+- **群10:** operator pack #10はFLEET aggregateと実job/OS processのmappingを要求。改訂checklistはsnapshot・mapping・supporting sourceを別file行で照合し、曖昧/根拠のないmappingを未検証とする。07の10a/10b/10c分離と実ID/effective-time/source linkage条件は整合する。
+- **07 CSV:** 元のac94 CSVは25列の構文上の幅は揃っていたが、一部の空欄位置ずれで`not retrieved`やnotesが誤った列に入っていた。空様式としての記録品質不良を確認したため、ヘッダー順で各値を再配置し、全9データ行の`intake_status=not retrieved`、private evidence reference空欄、25列整合を検査した。これは受入条件・判定値の変更ではなく、未取得状態を正しい列に記す修正である。
+
+群1・7・10はいずれもWindows担当者の原票到着待ちで未取得。受入の実証やPASS化はしていない。CMD1020 BLOCKED、STOP/HOLD50維持、対外送信なし、チェックリストの判定状態変更なし。
+
+やりのこしたこと: HQ巡回129の指定範囲に含まれないCOREの後続差分と今回のac94自己点検修正はHQ未検証であり、build-outにも未集約。Windows原票11群の到着後に群別のgateを適用し、current owner/claimおよびjob receipt/auditを正規sourceでread-only確認する必要がある。
