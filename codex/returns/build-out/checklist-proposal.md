@@ -167,3 +167,14 @@ HQ@90e3の独立検証範囲（証跡追記、判定値は変更なし）:
 HQ `c57f29eaaf0e9986f59622b0d2dd79d698be6872`（`hq.md` blob `aa8bb0d8f7cdf563fcfdc609b03eb2fa3576a75a`）のH5 path指摘を、事業1–15 `47f30f57b921d13d4558b443fdd2c38a1ff8bf1c`（return blob `55acab3b1fc267c7960298eb3dd18b168d00af32`）が訂正した。HQが検証したのは修正前 `f5794462` であり、47fはHQ未検証。16–50 `35fafe279de2fcdc08405f9d8a975301b7092793`（blob `3bd1d8edab1619abcbb0d9da770551efc3b8ebf4`）の追記と商業 `d6155d4a72eddb5ddf31edae0decc71abad05a8e`（blob `75d181d4d16b0438be12cd118c7ef2230ee6223c`）の検索範囲補足もHQ未検証。商業の最新照合日は未取得、件数は再現検証なし。各留保と原典は[登録簿](../../sessions/registry.md)・[FINAL-v2](FINAL-v2.md)参照。
 
 51–100 `e603752d16bad64c2d1dc6d686824a38365793ce`（HQ検証中）とCORE `07727f4a8aa9cb00fd4d9cf3f17d9447d3ddad70`（様式改訂中）は今回対象外・未集約。Item 08はNot retrievedのまま。PASS格上げなし。
+
+## 2026-12-02 JST — HQ/CORE/商業の新規証跡同期
+
+現行チェックリスト本体 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` の判定列を維持。今回の証跡追加による状態変更/PASS格上げなし。
+
+- HQ `codex/hq-return@9af1c3dd44f11d2cfac5a1a7592dcb26465c4e0f` は51–100@e603752dを独立検証し、latest overlayの明示対応46/50、B63/B86/B96/B97は個票から完全に確認不能、7 jobを51–100向けとする票は対象範囲結合誤りとした。総合partial match / 要修正。業務status、owner/claim、overlay全件本文は未取得。
+- CORE `codex/core-return@f3fc1c077b6cf93d30a2f8748013660d943d64fe` はWindows受入書類/CSVを改訂。原票11群はNot retrieved、CMD1020 BLOCKED。現改訂はHQ未検証。
+- 商業 `codex/commercial-return@b7a256e6bb9f44df9a2ee70505b736e5d2846af6` は検索対象・語・範囲・件数と旧検索の再現不能、正規tracker同一性未確認を記録。`入力!A1:AE650` の結果は照合日0、照合10。最新照合日はNot retrieved、依頼は未送信。現tipはHQ未検証。
+- 1–15 `47f30f57…`、16–50 `35fafe27…` もそれぞれ旧tipからの更新で、今回先端へのHQ検証は未実施。Item 08はNot retrievedを維持。
+
+SHA/更新ファイルの詳細および閉じる情報源は[登録簿](../../sessions/registry.md)と[FINAL-v2](FINAL-v2.md)に記載。

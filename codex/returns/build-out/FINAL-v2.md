@@ -329,3 +329,23 @@ fetchした返却tipを実読し、登録簿にファイル/blob SHAを記録し
 **対象外:** 51–100 `e603752d16bad64c2d1dc6d686824a38365793ce` はHQ検証中、CORE `07727f4a8aa9cb00fd4d9cf3f17d9447d3ddad70` は様式改訂中との指示を受け、今回の内容集約から除外し未集約と記録した。
 
 今回、チェックリスト判定は変更せず、PASS格上げなし。提案は引き続き `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` と同期。item 08は個別最新原票が揃っていないためNot retrievedのまま。H5実受入/切替/archive、owner/claim、商業の最新照合日、51–100 HQ検証、CORE様式改訂結果等は未取得/未集約。
+
+## 2026-12-02 JST — HQ独立検証・CORE様式改訂・商業留保修正の集約
+
+fetch後に実読した更新と範囲は[登録簿](../../sessions/registry.md)参照。
+
+- **HQ `codex/hq-return@9af1c3dd44f11d2cfac5a1a7592dcb26465c4e0f`**（`hq.md` blob `bb970a1b0ea032762b7b528a601cf42d1f336cf4`）は `51–100@e603752d16bad64c2d1dc6d686824a38365793ce`（return blob `41790991db70c8ea2a816eb18eb6881edcedd128`）を独立確認。ticketのlatest overlay version明示とJSONのlatest overlayが一致するものは46/50、B63/B86/B96/B97は個票から完全な対応を確認できない。さらにjob票が51–100向けとして全体7 jobを要求しているが、提示されたIDは7件中当該部門の1件という範囲結合誤りを指摘。HQ総合はpartial match / 要修正。原票overlay全件と業務status/claimは未取得。
+- **CORE `codex/core-return@f3fc1c077b6cf93d30a2f8748013660d943d64fe`** は送付set文書/CSVを改訂。native `.evtx`と派生`.clixml`の分離、private bytes再hashとmanifest/attestationのみの未検証扱い、1 file 1 row、execution ID/time、declared/computed hash/size、cycle metadata等を加えた。固定kitのscriptsは変更せず、Windows原票11群は未取得・手順未実行、CMD1020 BLOCKED維持。現改訂はHQ未検証。
+- **商業 `codex/commercial-return@b7a256e6bb9f44df9a2ee70505b736e5d2846af6`** はHQの2留保（検索範囲再現性と参照依頼path/link）を補足。handoffへの正確なフォームpath/ref/blob/linkを追記し、限定検索 `入力!A1:AE650` の記録は「照合日」0、「照合」10、切捨てなしとした。行/列範囲外と別6タブは未検索。旧0/4は範囲・引数・時刻の記録がなく再現不能と区別した。正規tracker/owner/照合欄/最新照合日は依然未取得で、依頼文未送信。HQ検証は旧tip `d6155d4…` までなのでb7a256eはHQ未検証。
+
+1–15 `47f30f57…`、16–50 `35fafe27…` の最新返却も本部指示ではHQ未検証。HOLD50/STOP維持、判定変更・PASS格上げなし。
+
+### 未取得・未検証
+
+- 51–100: B63/B86/B96/B97のlatest overlay version対応、overlay本文と履歴revision/hash、現行status/owner/claim。HQの指摘するjob票範囲の修正/明確化も未反映。
+- 1–15、16–50、商業各最新tipへのHQ独立検証。
+- CORE最新様式へのHQ検証、Windows原票11群、実行記録、CMD1020のBLOCKED後の状態。
+- 商業正規trackerの同一性・owner・照合欄/ログ・最新照合日。候補シートの未検索範囲は結果不明。
+- 7 jobの配信receiptと設定監査、独立重複照合、7日連続安定記録、後継HQ受入、切替・旧chat archive。
+
+旧記録の判定を変更せず、未取得を補完推測していない。対外送信・job操作・Windows実行なし。

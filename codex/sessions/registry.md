@@ -361,3 +361,33 @@ HQ `90e3`のこの検証対象一覧に **51–100@e603752d は含まれてい�
 今回対象外として、51–100 `codex/businesses-51-100-return@e603752d16bad64c2d1dc6d686824a38365793ce` はHQ検証が実行中との本部指示、CORE `codex/core-return@07727f4a8aa9cb00fd4d9cf3f17d9447d3ddad70` は様式改訂が実行中との本部指示として扱い、いずれも今回の内容集約はせず未集約とする。先端は作業開始時fetchで不変を確認した。
 
 今回の記録で判定・PASS格上げなし。CHECKLIST提案の状態列はfeat@7c5bc367に合わせた現状を維持。未取得はH5受入/切替/旧chat archiveの実証、各部門の現claim・原票、商業最新照合日、51–100独立検証、CORE様式改訂結果等。
+
+## 2026-12-02 JST — 51–100のHQ独立検証、CORE送付セット改訂、商業留保修正
+
+作業開始時 `git fetch origin '+refs/heads/*:refs/remotes/origin/*'`。作業前build-out `codex/build-out@3270fc8b95e0153e713a63d229e5a8f4799c2908`、feat `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。以下をfetchした実先端から実読した。
+
+### 経営HQ — 事業51–100 e603752dの独立検証
+
+- ref `codex/hq-return@9af1c3dd44f11d2cfac5a1a7592dcb26465c4e0f`、commit time 2026-12-02 21:23:10 JST。
+- 実読 `codex/returns/hq.md` blob `bb970a1b0ea032762b7b528a601cf42d1f336cf4` の「本部指示による旧返却差分・最新集約の追加確認」節。
+- 対象 `codex/businesses-51-100-return@e603752d16bad64c2d1dc6d686824a38365793ce` / `codex/returns/businesses-51-100.md` blob `41790991db70c8ea2a816eb18eb6881edcedd128`。HQは全50行のbusiness ID対応と各票の照会を読み、latest overlay versionが明示的に票の所在欄と一致するのは46/50、B63/B86/B96/B97の4行は個票からlatest overlay versionとの完全な対応を確認できないと報告。これらは補足overlay/audit/queue等のrelated sourceを挙げるが、latest overlay版の一致までは認定しない。overlay 50件本文・履歴revision/hashは全件照合していない。Drive JSONにはGit blob SHAがなく、Drive indexのtarget commit後更新もあり、revision時点までは確定していない。
+- HQは追加の不一致として、新返却のjob請求文が「51–100に属する7 job」と結合する範囲を指摘。build-out jobs dossierの7件は複数部門分であり、返却が挙げたID `6b05b6cd1e708191a9afb52a252cdfbe` はそのうち51–100の1件。請求対象を当該1件に限定するか、全体7件を求めるか明確化が必要。
+- HQの総合は **partial match / 要修正**。これはoverlay版記載の対応と請求範囲の検証で、個別業務の最新status/owner/claimを確定した判定ではない。HOLD50維持、checklist変更なし。
+
+### CORE — Windows送付セット文書・様式の改訂
+
+- ref `codex/core-return@f3fc1c077b6cf93d30a2f8748013660d943d64fe`（親は `07727f4a…`）。
+- 更新した返却: `codex/returns/core.md` blob `f9163d00be583a3548112203d630a8db85846cb5`; alignment diff blob `2d9ccbcdff30c2bec9cdb8e6f6069ba2339347bc`; 表紙 `ffa06c863eb501ebb592919231273f719be810e1`; HQ受入チェックリスト `bcad5e9156c747bf4db62cc17360711d7df4a17c`; operator返却様式CSV `4d998aa3668aa15638ac1931f9bda88114643de9`; HQ受入記録CSV `def77d1cb7497ec347dfd158826934f8cb2f9269`; HQ検証手順 `e339f0421bf0e8584106a72fd1c3970f5a828617`; README `3ce437a15fabe0c1950e2a9b3e9c7064e4eb02fa`。
+- 更新内容: `.evtx`を自然なWindows System/Application原ログ原本、`.clixml`を別の補助派生物と区別。S01・CMD1020等は受領したbytesを再hashできる場合とmanifest/attestationだけの場合を分け、後者を`received-unverified`とする。CSVは受領fileごとの行、execution ID/time、declared/computed hashとsize、multiple-cycle、manifest trust等を補い、FLEET snapshot/mapping/supporting sourceを別fileとして記録する方針。固定kitのscriptsは変更していない。
+- これは送付setの文書・様式改訂。Windows実機原票11群は未取得、手順未実行、CMD1020 BLOCKED維持。CORE改訂に対するHQ独立検証は未記録。
+
+### 商業実行 — HQ部分一致の留保対応
+
+- ref `codex/commercial-return@b7a256e6bb9f44df9a2ee70505b736e5d2846af6`。
+- 実読 `codex/returns/commercial-execution.md` blob `66d895faaacadb89a5ce2bf3df8ffb5386da13bd`; 統合handoff `codex/returns/commercial-owner-handoff.md` blob `120301c89603a25f092a400746f66218085ca860`; division page `369ebe60b1b88023578c94cf6094a2e6e955ea19`。
+- HQが以前挙げた旧検索範囲0/4の再現不能と参照依頼path不足に対し、正確なフォームpath/ref/blob/linkを追加し、旧検索は歴史値として再現不能と明記。HQの検索範囲 `入力!A1:AE650` を再検索したとの返却記録は「照合日」0行、「照合」10行（切捨てなし）。行651–1065、列AF–BD、他6タブは検索していない。sheet gridの寸法は値がある証拠ではない。以前の0/4は実引数・時刻・範囲がなく独立再現できない。
+- 正規trackerとの同一性、owner、正式照合欄/ログ、最新照合日は未取得。Drive masterは返却記録上308段落を読了し明示的な日付なしとするが、trackerの全タブ/範囲不存在を意味しない。正規owner向け依頼文は未送信。HQ検証は前tip `d6155d4…` までで、**b7a256eの修正はHQ未検証**。
+
+### 検証先端と対象外の区分
+
+今回HQが独立検証したのは `51–100@e603752d`。1–15 `47f30f57b921d13d4558b443fdd2c38a1ff8bf1c`、16–50 `35fafe279de2fcdc08405f9d8a975301b7092793`、商業 `b7a256e6bb9f44df9a2ee70505b736e5d2846af6` の今回先端はHQ未検証（従前のHQ検証はそれぞれ旧tipまで）。CORE `f3fc1c0…` も現改訂へのHQ検証未記録。HOLD/STOPを維持、外部送信・job変更なし。
