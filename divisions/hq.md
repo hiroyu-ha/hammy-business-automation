@@ -46,3 +46,9 @@ Status as of 2026-12-01, with evidence. Historical items are labelled.
   pack is an internal draft, not a sent request.
 - Item 08 remains in progress; no new source record, owner/claim, or proof of
   delivery was received. STOP and HOLD50 remain unchanged.
+
+## 2026-12-02 原典再照合・FINAL-v2突合
+
+- `feat/initial-handover-index@514cb2937abfe97c96c8954e0a4540049bb1ca8c` と `codex/build-out@c9f471bcac4e44da518d3a338807b27f188b3f7b` をfetchして照合。Drive HQ v42とB04商品マスターを全文再取得し、build-out FINAL-v2と事業handoverを読んだ。
+- B04/B06購入者提供は宛先・owner・claim・注文/receiptの原票を未取得。役割別の次の原票請求と外部依存、残13事業の裏取り可能範囲、FINAL-v2との一致/未照合、優先順位は `codex/returns/businesses-1-15.md` に追記。
+- 原票読了で更新できた現行割当・購入事実はなし。項目08 In progress、STOP/HOLD50継続。請求・送信・提供・ジョブ変更は行っていない。
