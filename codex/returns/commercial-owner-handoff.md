@@ -830,3 +830,15 @@ HQ174は商業P177の3 path/blobをbuild-out176登録と照合済み。確認は
 「商業の進捗確認のため、次の3点について原票に基づく情報をご返信ください。①正規trackerの正式登録名またはID、公式locator、対象tab/field/log ID、およびcustodianの役割・閲覧権限根拠。②対象範囲と適用期間が分かる実担当者の現行割当原行と変更履歴。③正規trackerに記録された公式の最新照合日について、日付field/logのlocator、値、timezone、field定義。各項目は『項目／原票locator／該当行・field／有効期間または記録日時／確認者の役割』の形でご返信ください。取得できない項目は推測せず、未取得と理由および確認した経路をご記載ください。」
 
 この文案は未送信。実名・tracker名・照合日は未取得のため記載していない。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。やりのこし: 3項目の原票取得と本部照合。
+
+## 巡回181 — HQ176・構築179と未取得原票
+
+開始時実測のHQ P176は`d98918c98c2b5f1b5f3cc9cdd66d489f7dfb01f3`（`codex/returns/hq.md` blob `d10a9b2246b14581776baf4d7f50071cf270b74f`）、構築P179は`4348c835151a65e0eaabc836aff36314618c395b`。両方実読した。HQ176は商業P179 `d53778fa04c3dc3b1dd9475ebb114cc235ca9613`のmain/handoff/division各blobをbuild-out P178とのGit文書参照範囲で照合。業務原票・tracker/担当/照合日の検証ではない。構築179のFINAL-v2 blobは`35415df5c7b13811837909a028eece9c0bdf72dc`。同aggregateはHQ P176照合を後着節で記録し、商業P180 `6b914407e060baf95b56130f027ffb2930809d26`をP179集約作業中後着として登録する。P180はHQ176 cutoff後着。
+
+| 未取得項目 | 要る原票 | 持ち主の役割 | read-only取得経路／状態 |
+|---|---|---|---|
+| 正規tracker/custodian | 責任/ACL台帳原行、公式登録locator・tab/field/log ID・権限根拠 | 本部責任分担/ACL台帳管理者、続いてtracker登録管理者 | 台帳と登録証跡を照合。未取得。 |
+| 実担当者 | 対象範囲・適用期間付き割当原行・変更履歴・根拠locator | 責任表管理者または確認済みcustodian | 責任表原行と有効期間を確認。未取得。 |
+| 公式最新照合日 | trackerの日付field/公式log原記録locator・値・timezone・field定義 | 正規tracker確定後のfield/log閲覧権限者 | 該当field/logを確認。未取得。 |
+
+3項目とも未取得。P180の照会文案は未送信。実名・tracker名・日付は記載しない。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし、job変更・新設・再有効化なし。やりのこし: 3原票取得と本部照合。

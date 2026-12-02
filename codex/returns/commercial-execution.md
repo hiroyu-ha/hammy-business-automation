@@ -1543,3 +1543,25 @@ HQ巡回175 `90a6115ff519effa062db9faf51bb60ee4502709`の`codex/returns/hq.md` b
 3項目は未取得のまま。氏名、tracker名、日付を推測で埋めない。照会文は作成のみで未送信。STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信・応募・投稿・納品なし、ジョブの変更・新規作成・再有効化なし。
 
 **やりのこしたことは？** 正規tracker/custodian、期間付き実担当、公式最新照合日それぞれの原票を持ち主経由で取得し、本部が照合すること。P179および各後着refの次回cutoff確認も残る。
+
+## 巡回181 — HQ176検証・構築179集約の反映
+
+### 開始時の全branch実測・読了範囲
+
+開始時`git ls-remote origin`で全対象branchを測定し、全branchをfetchしてrefを照合した。先端はmain `a1644a1d8de6782ea75cea07f8a26602598bc80d`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、build-out `4348c835151a65e0eaabc836aff36314618c395b`、B1 `97ba65a85d89b91d6d0f7482f1830c57b4400ea8`、B16 `4845f8c7d46bb17c234cdbe0cc03ec39306387e1`、B51 `bac4b5cca6d33efffdbcc03af0de8137fe5dd42b`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、commercial `6b914407e060baf95b56130f027ffb2930809d26`、CORE `663b2de43455500bb9d3079fdd839c84752ff46b`、HQ `d98918c98c2b5f1b5f3cc9cdd66d489f7dfb01f3`。
+
+HQ巡回176 `d98918c98c2b5f1b5f3cc9cdd66d489f7dfb01f3`の`codex/returns/hq.md` blob `d10a9b2246b14581776baf4d7f50071cf270b74f`を実読した。HQ P176はbuild-out P178とB1 P177、B16 P179、B51 P177、商業P179、CORE P179についてcommit/path/blob参照を照合したと記録する。商業P179 `d53778fa04c3dc3b1dd9475ebb114cc235ca9613`の当時の3文書blobはmain `dcf9cbb1967a31ed1ae660bf106a97a4db9ffaf9`、handoff `8dda6274fa5292a1574d690398ae6cb9e95d1f2c`、division `44922c762daf69cdf1c80d1a286259f3bdc3edb7`。この検証はGit文書/path/blobに限られ、業務原票、現claim、tracker/custodian、実担当、公式照合日、job管理画面やreceiptの独立確認ではない。
+
+構築巡回179 `4348c835151a65e0eaabc836aff36314618c395b`が開始時に到着していたため実読した。tree blob: FINAL-v2 `35415df5c7b13811837909a028eece9c0bdf72dc`、checklist proposal `3ea9c622ba95dff9b3b05512ba72e96855d1406a`、jobs dossier `783a1576140a393c57906ec8f7b4468594f50a9c`、registry `f87c4045eb4ce69866f330200539a23e12756bcb`、stability ledger `34428b942883220da49dfde35a6983ddf26e6370`。FINAL-v2/registryはHQ P176の後着検証節を追記し、商業P179をHQ P176のGit参照照合対象として更新している。商業P180 `6b914407e060baf95b56130f027ffb2930809d26`（main `a826cd08d1f8c4216a95bf8d7f2366aef607251b`、handoff `9556d57e47d48ed3630b3b696cdb892da69610d6`、division `ff9675c97cd353e8310142a2ac13cef698fcbae3`）はP179集約の作業中後着として記録されるが、HQ P176検証cutoff後着であり、P180の業務状態を独立検証したものではない。開始時点でP179集約が到着済みのため、「未着」とは扱わない。checklistは判定同期維持・変更/PASS格上げなし。jobs/stabilityは08:03 JST頃の既存7 ID read-only peekを記録し、latest-only表示、delivery unknown、時刻不整合、receipt/全履歴/設定audit/重複照合未取得、7日安定未認定とする。今回の管理画面照会やjob操作はしていない。
+
+### 正規tracker・実担当・公式照合日 — 未取得の閉じ方
+
+| 項目 | 要る原票 | 持ち主の役割 | 取得経路／状態 |
+|---|---|---|---|
+| 正規tracker・custodian | 本部責任/ACL台帳の該当原行、公式tracker登録locator、tab/field/log ID、閲覧権限根拠 | 本部責任分担・ACL台帳管理者がcustodianを特定し、tracker登録管理者が正式登録証跡を提示 | 台帳と登録原票をread-onlyで照合。未取得。 |
+| 実担当者 | 対象範囲・適用期間付き現行割当原行、変更履歴、根拠locator | 責任表管理者または確認済みcustodian | 責任表の原行・有効期間・変更履歴をread-only確認。未取得。 |
+| 公式最新照合日 | 正規trackerの日付fieldまたは公式照合logの原記録locator、日付値、timezone、field定義 | 正規tracker特定後の該当field/log閲覧権限者 | tracker本体または公式logの該当fieldをread-only確認。未取得。 |
+
+3項目とも未取得。人物名、tracker名、日付は推測しない。照会文はP180返却の下書きを維持し、今回も送信していない。STOP/HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。ジョブの変更・新規作成・再有効化なし。
+
+**やりのこしたことは？** 3項目の原票を各持ち主経由で取得して本部が照合すること。HQ P176/構築P179 cutoff後着のP180と、各部門の後着refを次回確認すること。
