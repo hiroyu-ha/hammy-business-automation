@@ -2067,3 +2067,39 @@ HQ巡回162 `ac542b4…`の開始cutoffはHQ `5be3856…`、構築`ee87fae…`�
 +判定変更・PASS格上げなし。STOP/HOLD50維持。対外送信・応募・投稿・納品なし。定期job変更・新設・実行・再送なし。mainへpushしない。公開返却に認証情報、個人情報、顧客非公開情報を書かない。未取得は推測で補わない。
 +
 +**やりのこしたことは？** B63/B86/B96/B97の全履歴・正式適用判断・current owner/claim/QA、B73現行spec/ref/adapter/deploy/claim/I/O/acceptance、全50件item08一次record/canonical locator、権限あるcustodianの特定と原票取得が残る。今回追記はHQ未検証・構築未集約。
+
+## 巡回164 — HQ巡回164検証・構築巡回163集約の反映
+
+### 開始時fetchと実読範囲
+
+開始時に`git ls-remote origin refs/heads/codex/hq-return refs/heads/codex/build-out refs/heads/codex/businesses-51-100-return`を実行し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`後にremote-tracking refと照合した。実先端はHQ `843e49c1891b72ccb91f15810cb35a764567e71f`、構築 `c85112062a513bff88b5806294dc9b4e14b69bd6`、自部門 `753dd7bf2c0528c5211cfdfd277cd925687a04c3`。指定の構築`c851120…`と一致。HQ指定`843e49c…`は実先端と一致。
++
++| 資料 | 実読範囲 |
++|---|---|
++| HQ `codex/returns/hq.md` at `843e49c…` / blob `af19b99de7c852e903b4ace4389d9c224fb47b6e` | 「巡回164 — 部門最新返却・構築巡回163集約の独立文書/Git照合」節全体（行1544–1570）とpush前後の後着区分（行1572–1575）を実読。自部門の開始時cutoff、構築とのSHA/blob照合、後着`753dd7b`の未検証区分を確認。 |
++| build-out `codex/returns/build-out/FINAL-v2.md` at `c851120…` / blob `6d598f74139a41c51df0b8fe205fd0fec3022e3b` | 巡回163集約、cutoff/後着表（行1181–1205）を実読。B51 `e3a22a8`の反映状況と未取得記載を確認。 |
++| build-out `codex/sessions/registry.md` at `c851120…` / blob `54f91e58c55a212f3b20e41a6b9047872da92db4` | 巡回163後着表と最終cutoff（行1154–1175）を実読し、自部門SHA/path/blobとFINAL-v2を照合。 |
++| 自部門 `codex/returns/businesses-51-100.md` at `753dd7b…` / blob `84b32c7420c9e36eaeacbb8256ec8e80d59bae96` | 巡回163相当追記と既存B63/B86/B96/B97/B73 locator/role別取得経路、全50件item08個別ID表を再読。 |
++
++### HQ検証・構築集約の区分
++
++HQ巡回164 `843e49c…`は開始時B51 `e3a22a836c257bd8af0f547f6f090d499802aa23` / blob `26827e47d91db4cad9dc6fb6afd55b15a7693544`を、build-out `c851120…`のFINAL-v2/registryと文書・Git参照の範囲で照合している。同HQ文書はpush前後の再fetchで到着したB51 `753dd7b…` / blob `84b32c7420c9e36eaeacbb8256ec8e80d59bae96`について、内容照合・独立検証・構築収載確認を未実施と明記する。従って`753dd7b`と本巡回164の追記はHQ検証済みではない。HQの限定確認は業務原票・current owner/claim・QA・50件item08を独立認定したものではない。
++
++構築`c851120…`はB51 `e3a22a8…`の巡回162返却を巡回163後着表に載せ、未取得原票・HOLD50の留保を集約している。一方、現自部門先端`753dd7b…`は`c851120`より後着で未収載。構築巡回163の集約commitはGitに存在するが、実行画面上のセッション完了証跡は別途確認されておらず、完了とは扱わない。今回追記はHQ/構築両方のcutoff後で、未検証・未集約。
++
++### B63・B86・B96・B97・B73・item08の原票取得経路
++
++HQ巡回164・構築巡回163および自部門巡回163相当追記に、下記の最新業務原票、現owner/claim原票、実名custodianまたは最新item08一次recordは新たに含まれない。既知locatorは過去snapshot/overlay等の参照で、履歴全体・適用・現状の証明とはしない。実名custodianは原典未照合のため記載しない。
++
++| 対象 | 既知参照 | 閉じるために必要なもの／持ち主／取得経路 |
++|---|---|---|
++| B63 | v81 row 63、overlay v54 `1NyRp4oLd9PmtChT7rW7jkFmw3YDvrgvz`、補足v78 `1kq7ZMbrQQ15y-wjFdes0fRkq0Aa8FQAI`。v69を含む全履歴ではない。 | Portfolio overlay custodian: v54/v69/v78全revision/hash、正式採否・適用event。HQ owner-ledger custodian: current owner、doc_convert maintainer、QA責任者と正規claim/repo locatorを特定。権限付きDrive/Git・業務/QA auditからread-only取得。未取得。 |
++| B86 | v81 row 86、overlay v41 `1ZCWVJz0curoiljWdMGtoMKtphGCNpDBs`、audit v40 `1m92RJqEkgBHp75cQNaocWywpNQZAQv23`。 | Overlay custodian: v40→v41→v43全revisionと正式適用event。owner-ledger custodian: current owner/claim、semantic QA・独立受入責任者とcanonical ledgerを特定し、権限付きDrive/QA ledgerからread-only取得。未取得。 |
++| B96 | v81 row 96、index v43 `1AZA3chp4Jh8uM_kWNHzKATDBK4zTjral`、audit v26 `1wiARkPfZD3aA9GEe-QTrP9cxFRcNGrjg`、queue v34 `1-uGeT8ILLhGuqxSjFWUezNP_5QpPk51W`。 | Matrix/overlay custodian: 記録対応、全revision、18追補の正式採否/適用event。owner-ledger custodian: current owner/claim、受入責任者、canonical systemを特定し、正規実行/acceptance systemからread-only取得。queue単独は適用証明にならない。未取得。 |
++| B97 | v81 row 97、overlay v50 `10lR7UXIq1XCf1qgp9TFMFVWVWuLeAI0S`、research v50 `10mBR6EISZXo-Y8dbNVowDfWQfgT-VKBJ`、code locator `11-RigMRLNDwK8yQgwdfSiKlduegySAF6`（本文未取得）。 | Overlay/owner-ledger custodian: 全revision、正式decision/適用event、current owner/claim、private acceptance保管責任者/canonical locatorを特定し、権限付きprivate Drive/Gitからread-only取得。実名・private locator未確認。 |
++| B73 | Drive master v81 `1ENyvkezDJJZXmyDb0-S3u7_0_kyyLqnF-a8lNvCH_xY`。 | Owner-ledger custodian: 現owner、spec/API custodian、adapter maintainer、deployment-record owner、claim owner、approver/QA責任者とcanonical locatorを特定。現行specと推移的`$ref`解決版/hash、adapter repo/ref/commit/dependencies、deployment hash/status、claim、権利付きI/O、独立acceptanceを権限付きprivate Drive/Git・配備/QA ledgerからread-only取得。未取得。 |
++| B51–B100全50件 item08 | Drive JSON `1mTd291GRBglgo7k9pJNtJm3f06djN8ad`は50行・2026-11-28 10:34:45 JST時点のsnapshot。巡回154節に全50 IDを個別記載。 | HQ/portfolio owner-ledger custodian: current owner roster、正規status system、各record custodian・canonical locatorを特定。各現owner/record custodian: 最新進捗、確認日、record ID/locator/version/hash、次アクション入り一次recordを権限付きread-onlyで提出。50件すべて未取得。 |
++
++判定変更・PASS格上げなし。STOP/HOLD50維持。対外送信・応募・投稿・納品なし。定期job変更・新設・実行・再送なし。mainへpushしない。公開返却に認証情報、個人情報、顧客非公開情報を書かない。未取得は推測で補わない。
++
++**やりのこしたことは？** B63/B86/B96/B97の全履歴・正式適用判断・current owner/claim/QA、B73現行spec/ref/adapter/deploy/claim/I/O/acceptance、全50件item08一次record/canonical locator、権限あるcustodianの特定と原票取得が残る。今回追記はHQ未検証・構築未集約。
