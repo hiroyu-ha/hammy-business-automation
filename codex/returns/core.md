@@ -347,3 +347,55 @@ HQ巡回133はCORE `7c283d22… → 9f87cc829d5dd8fe12bf485d0c23a10831c314c2` �
 Windows原票11群は未取得、CMD1020 BLOCKED、PASS格上げなし。STOP/HOLD50維持、対外送信・実機操作・定期job変更/新設なし。
 
 やりのこしたことは？ `9f87cc8…` 後続のCORE返却はHQ未検証。owner/claimとjob receipt/auditの権威source・locator・権限および原票が未取得で、read-only実照合が残る。Windows原票11群の受領後検証と、巡回132/133結果のbuild-out集約も未実施。未取得の項目を推測で埋めず、PASSへ格上げしない。
+
+## 2026-12-02 — 最新CORE返却の独立自己点検（巡回135）
+
+### 対象と検証範囲
+
+`git fetch origin`後のCORE先端は、依頼指定 `codex/core-return@2fe977944910ad44cd1da6f8e4c4d51b32efb29e` と一致。参照したfeat先端は `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、build-outは `8c91268fa8c417a5cc5130ea5296cf2a88e4f052`。fetch時点のHQ refは依頼記載 `58f78df…` から `974fd7a7ca21efdee3f3dc88868c3b6d354819a7` に進み、commit subjectは巡回134検証記録だった。今回の自己点検はHQ134の所見に依存せず、指定CORE treeとその参照原典で実施した。従ってHQ134が仮に完了していても、その独立所見を今回の検証根拠へ混ぜない。
+
+開始点 `2fe9779…` はHQが確認した `9f87cc8…` より後続で、そこに至る追記はHQ検証済み範囲外。今回の自己点検は `2fe9779…` の記載内容・参照資料・様式に対する部門内の文書点検であり、HQ独立検証済みの認定ではない。実機原票・現在のowner/claim・live job state・delivery receipt/auditはこのGit文書点検では検証しない。
+
+### 原典と未取得項目ごとの再照合
+
+指定された順序の公開handover文書をfeat先端で実読した。対象は `START_HERE.md`、`ledger/decisions.md`、`manifest/sources.md`、`manifest/fixed-tree-diff.md`、`manifest/drive-sources.md`、`divisions/core.md`、`operations/windows-operator-pack.md`、`NEXT_ACTIONS.md`、`codex/sessions/kickoff-core.md`。固定private treeの `BOOTSTRAP_V2.md`（`aibf-handoff-20261127@4f72bab9b7389f6a0d242f4a01ab73cb4ef187c3`、blob `f735631167a387688f614779f0e9ca7df1d2c9da`）もread-onlyで確認した。適用した原則は、ownerと現行claimを原票で結ぶ、実行者と別担当が再取得確認する、既存STOP/HOLD・owner・権限を維持する、run結果やテストを取引/配備の証拠にしない、job切替は全条件成立後に限る、未確認・参照切れを完了扱いしないこと。private原票の値、Drive locator、人名はこのpublic返却に転記しない。
+
+`2fe9779…` の [06-HQ未取得原票_担当取得経路一覧](core-windows-send-set/06-HQ未取得原票_担当取得経路一覧.md)（blob `40e2f21bb043f6a9c197d78e1ef4ac399cfe1cef`）を、pinned operator packとNEXT_ACTIONSに照合した。同ファイルは11群各々の必要原票・責任役割・正規経路・未取得locatorを列記している。次表はその再確認結果で、役割は責任区分、個人名と現行claimはどの行も未取得。経路は既存原票のread-only取得先であり、実施済みとの意味ではない。
+
+| 群 | 必要原票（未取得） | 原典上の行為担当 | 原典にある取得経路・再開時の照合 | 未特定のもの |
+|---:|---|---|---|---|
+| 1 | S01 current version、全deployed-file manifest、manifest記載の実bytes各件 | Windows operator + S01 deployment owner | 権限ある現行deployment root/release recordをread-only取得し、承認済みprivate routeでmanifestと各bytesをHQへ渡す。HQは1 fileずつhash/sizeを再計算。 | root path、named owner/current claim、private transfer可否 |
+| 2 | 原本`stage0_runs.jsonl`と自然2周期の実run ID/start/end/timezone | Windows run/log custodian | 正規stage0 log sourceから既存記録のみcopy/hashし、cycle mapと共にprivate routeで返す。 | log path、run IDs、各cycle boundary/timezone |
+| 3 | 同じ2周期窓のSystem/Application native`.evtx` | Windows event-log custodian/operator | 既存channelをread-only exportしprivate返却。kitの`.clixml`は別derivativeとして記録し、原`.evtx`の代替にしない。 | machine、log path、cycle windows、custodian |
+| 4 | verify issues原text、collection JSON、event/Action evidence原file（同一run） | Windows diagnostic collector/operator + 関連source owner | 正規診断出力場所から同一run分の各原fileを取得し、collector/run IDをprivate manifestで結合して返す。 | path、run/execution IDs/time |
+| 5 | queue failure `t` の同一run queue data、full traceback、当時のdeployed source bytes、schema | Queue/service/source owner + Windows operator | 権威failure recordからrun IDを特定し、当時のdeployment/schema sourceを含む4 fileを同一IDでprivate取得する。 | failure run ID、queue/source/schema locator、owner/claim |
+| 6 | receiver verifier source、deployed-version record、CMD1020 issuer refusal execution log | Receiver/deployment owner + issuer/verifier owner | source/deployment authorityとissuerの正規logから同一refusal execution IDに結び付く原fileをprivate取得する。 | system locator、version identity、execution ID、owners |
+| 7 | 現地CMD1020 rev3 full-hash record（必須）。独立対象hash確認用original bytesまたは署名/権威attestation（許可時） | Windows operator + CMD1020 revision/issuer custodian | 正規rev3 source上でfull hashをread-only計算してmethod/timeとprivate返却。対象hashの独立確認は許可された原bytes、または同じrevision/full hashに束縛したattestationで行う。 | revision/source locator、transfer classification/authorization、hash record。これらなしは`received-unverified`かつBLOCKED |
+| 8 | CMD2342 current original、issuer declared/full-text hash、issuer定義body bytes、heading-origin exception/boundary record | CMD2342 document owner + issuer/hash-calculation owner | current document authorityとissuerの正規計算記録から原票を別々に取得し、execution ID/time・boundary根拠を付ける。declared hashから境界を逆算しない。 | current locator、issuer execution/boundary proof、owners |
+| 9 | S01・queue・receiverごとのcurrent claim/owner record | 各systemのowner/claim authority | 正規current registerからread-only exportまたは認可receiptを取得し、effective/update timeとsourceを結ぶ。 | 各register locator、named owner/current claim、access authority |
+| 10 | FLEET snapshot、aggregate→実job/OS process mapping、各mappingを裏付けるsource record | FLEET custodian + 既存job admin + process owner | FLEETのsource snapshotと既存inventory/admin sourceをread-only参照し、ID・effective time・根拠sourceを別file行で返す。 | 現行snapshot、actual IDs、system/path、mapping evidence/owners |
+| 11 | per-file manifest、各fileのoperator retrieval UTC、run/cycle status+ID、execution ID/timeまたは理由付きN/A、declared SHA-256/bytes、trusted manifest ref | Windows operator/collector。HQ側は受領UTC・computed値を記録 | 各原票に対する`03-返却様式.csv`の1 file 1 rowとcollector manifestを承認済みprivate routeで返す。別経路の署名/digest/fixed refでmanifest trustを確認する。 | 実manifest、file identities、日時/ID/declared values/trust anchor |
+
+### 11群外のjob receipt/audit（NEXT_ACTIONS #4）
+
+`NEXT_ACTIONS.md`は持ち主をHQ、必要入力をjob system accessとする。build-out `8c91268…:codex/returns/build-out/jobs-dossier.md`（blob `dfd6453d1ebf4421cac478ec9a1d6bb7a940f1ea`）には既存7 automationの役割別IDと時点付きpeekが記録されているが、これは現時点のmanagement-screen確認ではない。同dossierでは全7件のdeliveryがunknownで、receipt・完全な実行履歴・設定変更audit/disabled-jobのdeactivation audit・下流の適用operation IDが未取得と区別されている。
+
+| 既存対象（dossier記載名） | 行為担当 | 必要なread-only取得物・経路 |
+|---|---|---|
+| 16–50 autonomous research | HQ / job-system administrator | dossierのexact IDで既存管理detailを照合。設定・次回run・全history・delivery panel・settings audit、宛先/状態/時刻/receipt IDを取得。 |
+| 51–100 autonomous research | HQ / job-system administrator | 同じ。最新1件peekを全run履歴・delivery receiptの代用にしない。 |
+| November intensive asset development（記録上disabled） | HQ / job-system administrator | 同じdetail/history/deliveryに加え、disable状態とdeactivation auditを取得。再有効化しない。 |
+| CORE continuous improvement | HQ / job-system administrator | 同じ。run resultをdelivery/receiptの証拠にしない。 |
+| Skill product planning/sales | HQ / job-system administrator | 同じ。宛先と受領receipt/message IDを確認。 |
+| One-off applications/delivery | HQ / job-system administrator | 同じ。送信有無はrun名/結果から推測せず、delivery evidenceを確認。 |
+| 15-business monetisation | HQ / job-system administrator | 同じ。downstream destination auditでrun ID・stable operation/idempotency key・適用時刻・duplicate/rejection resultをread-only結合。 |
+
+正規の管理UI/API locator、recipient-side receipts、設定auditと下流activity/auditへの認可経路はこの資料群で確認できない。従って履歴peek以上の実照合は未実施とし、担当者名やURLを推定で埋めない。job作成・変更・enable・reschedule・再送・再実行はしない。
+
+### 手順・様式の自己点検
+
+HQ受入手順、改訂checklist、operator pack、改訂様式03/04/07を `2fe9779…` treeから再読した。各fileのblobは巡回134の時点から変わらず、11群の期待原票、hash/size、time/run/execution metadata、group linkage、`not retrieved`/`received-unverified`条件に新たな不整合は見つからない。CSVは03=30 data rows/23 columns、04=1/30、07=9/25で全行幅一致、07全行`not retrieved`。群3原`.evtx`と`.clixml`補助物、群1 private bytes再hash、群7原bytes/同revision-bound attestation、群10 snapshot/mapping/source別行の条件を維持。原票11群は未取得、CMD1020 BLOCKED、PASS格上げなし。
+
+STOP/HOLD50維持。実機操作、job変更・新設・再送、対外送信なし。
+
+やりのこしたことは？ 上記11群と7 existing automationの未取得原票/receipt/auditを、特定ownerと認可済みsystem locatorが得られた後にread-only取得照合すること。Windows原票のprivate受領後、手順と様式に従って判定すること。HQ巡回134はfetch時に新先端を観測したが、今回のCORE自己点検はその所見に依存していない。
