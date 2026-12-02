@@ -2760,3 +2760,42 @@ CMD1020 BLOCKEDを維持。必要原票は正規issuerの対象版/hash・発行
 HQ P175は自部門P176の文書/path/blobを照合し、P177を後着・未検証として区別している。構築P178は自部門P176を集約しているが、自部門P177は後着・未集約。いずれも業務原票の検証ではない。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信・応募・投稿・納品なし、job変更・新規作成・再有効化・手動実行・再送なし。
 
 **やりのこしたことは？** P179集約の到着と読了は未確認。clarify項目4の作成者訂正commit、B04/B06現owner/claimと注文からrecipient受領までの原票、全7 jobの履歴/settings audit/delivery receipt/recipient照合、CMD1020全ACKと全保存先検索完了証跡は未取得です。自部門P177はHQ検証・構築集約の対象外です。
+
+## 巡回179 — HQ176検証・構築179集約の反映と未取得原票の具体化（2026-12-03 JST）
+
+### 開始時の先端実測・読了資料
+
+開始時に `git ls-remote --heads origin` で全branch先端を測定し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'` 後に照合した。開始時の主要先端はHQ `codex/hq-return`=`d98918c98c2b5f1b5f3cc9cdd66d489f7dfb01f3`、構築 `codex/build-out`=`4348c835151a65e0eaabc836aff36314618c395b`（巡回179集約）、自部門 `codex/businesses-1-15-return`=`97ba65a85d89b91d6d0f7482f1830c57b4400ea8`（P178）、clarify=`d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、source=`feat/initial-handover-index`=`7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。その他branchも全てfetchした。
+
+HQ P176の `codex/returns/hq.md` blob `d10a9b2246b14581776baf4d7f50071cf270b74f`からP176検証節を全文実読した。HQ P176のGit文書参照検証cutoffはbuild-out P178、自部門P177 `0189e470…`、B16 P179、B51 P177、商業P179、CORE P179。作業中後着の自部門P178はcutoff後着・未検証と明記されている。検証はcommit/path/blobの照合であり、現claim、業務原票、Windows実機、job管理面、receiptの確認ではない。
+
+開始時はbuild-out P179が到着済みだった。`codex/returns/build-out/FINAL-v2.md` blob `35415df5c7b13811837909a028eece9c0bdf72dc`、`codex/sessions/registry.md` blob `f87c4045eb4ce69866f330200539a23e12756bcb`、`codex/returns/build-out/checklist-proposal.md` blob `3ea9c622ba95dff9b3b05512ba72e96855d1406a`、`codex/returns/build-out/jobs-dossier.md` blob `783a1576140a393c57906ec8f7b4468594f50a9c`、`operations/stability-ledger.md` blob `34428b942883220da49dfde35a6983ddf26e6370`の巡回179部分を実読した。FINAL-v2/registryは自部門P178 `97ba65a85d89b91d6d0f7482f1830c57b4400ea8` / `codex/returns/businesses-1-15.md` blob `c83075e7e1cb599a9950bffc79cacfed4bea1213`を作業中後着として記録し、実treeと一致する。現時点の本追記P179はそのbuild-out cutoff後着であり、HQ検証・構築集約の対象ではない。
+
+### clarify返却02項目4 — 作成者訂正
+
+clarify先端 `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` の `codex/returns/02-history-jobs-cmd1020.md` blob `5fdb5184cf707299728e1dd0c491df254c274f7a`とpathの履歴を確認した。項目4の公開branch tip確認済みという記述と、private repo全branch/tip未取得という末尾の留保を直す新規訂正commitは見当たらず、矛盾は継続。必要原票は確認範囲を限定して矛盾を直した同path全文と訂正commit。持ち主はclarify返却02の作成者。経路は次のclarify tipをfetchし、当該pathの全履歴/diffと修正版全文を確認すること。公開branchの確認をprivate repo全体へ拡張しない。
+
+### B04/B06 — owner/claimと注文から受領までの一次資料
+
+HQ P176、構築P179、自部門P178の読了範囲から、新たなB04/B06業務一次原票は得られなかった。実owner名、claim値、実宛先、正規private locatorは未取得。
+
+- **B04 owner/claim:** 必要なのは正規HQ owner/claim台帳の有効期間付き現row、owner権限、claim holder・対象/範囲/期間/状態/STOP、割当履歴、account/access audit。持ち主はHQ台帳custodian（正規locatorと履歴保管者を特定）とB04 account custodian（row・権限・auditを提示）。経路はHQ master候補rowを起点にcustodianから正規private locatorを得て、権限付きread-onlyで現row/history/auditを照合する。実名・claim値・locatorは未取得。
+- **B04注文からrecipient受領:** 必要なのは同一stable order IDの受付/注文、資格・決済・取消/返金event、提供物version/hash、宛先/delivery audit、recipient receipt/message IDと受領時刻。持ち主はB04取引記録custodian、媒体/配信custodian、recipient記録custodian。経路は各custodianから正規locatorを特定してもらい、同じIDでprivate原票をread-only照合する。注文・提供・宛先・受領記録は未取得。
+- **B06 owner/claim:** B06についても正規HQ owner/claim台帳の現row、権限、claim holder・対象/範囲/期間/状態/STOP、割当履歴、account/access auditが必要。持ち主はHQ台帳custodianとB06 account custodian。経路はHQ master候補rowから正規private locatorを確定し、権限付きread-onlyで現row/history/auditを取得する。実名・claim値・locatorは未取得。
+- **B06注文からrecipient受領:** 同一stable order IDの受付/注文、資格・決済・取消/返金event、提供物version/hash、宛先/delivery audit、recipient receipt/message ID・受領時刻が必要。持ち主はB06取引記録、媒体/配信、recipient記録custodian。経路は各custodianの正規locatorを確定し、private原票を同一IDでread-only照合する。注文・提供・宛先・受領記録は未取得。上記の役割名は実担当者名の確認ではない。
+
+### 項目5 — job観測と取得経路
+
+構築P179のjobs dossierは既存7 IDのread-only peekを記録する。観測時は6件active/enabled、11月集中job 1件disabled/finished。配信は全7件unknown。51–100 job `6b05b6cd1e708191a9afb52a252cdfbe` のrun `36e77e9d-5f54-8331-b5c3-413c28355989`は07:09:49予定より07:08:53開始という表示順序の不整合がある。15事業job `6b05900f418481918dd2d08bec65ef5a`のrun `85520698-18fc-832c-af7a-1b75d659624e`は07:45予定・07:46:05開始で、08:03観測時はin_progress、latest_resultは前run `0390d2a4-33f8-8321-a582-9e9224acf96f`のまま。08:03時点のskill job `Automation_ef584e3760788191bc70294b263500b4` run `83e1c0da-3b30-8323-96d5-9457fea27f4b`も08:00予定・07:59:31開始、in_progressでlatest_resultは前日分のまま。これらは構築資料のpoint-in-time報告で、その後のrun結果を推測しない。
+
+閉じる原票は全7 exact IDの全run history（run ID・予定/開始/終了/result/status）、timezone/周期と作成・変更・無効化audit、runごとの宛先/delivery receipt ID・状態・時刻、recipient受領/適用/拒否record、run IDとstable business/idempotency keyを結ぶ宛先側独立重複照合。51–100の時刻順不整合は管理画面の正規run rowと補正/auditが必要。持ち主はHQ automation管理者および各destination/recipient custodian。取得経路は既存管理面/APIのread-only run history/settings/delivery詳細と宛先側権威記録の照合。latest-only peekは全発火・配信・重複不存在を証明しない。job変更・新設・再有効化・手動実行・再送なし。
+
+### 項目6 — CMD1020全ACK・全保存先検索
+
+CMD1020 BLOCKEDを維持。必要原票は正規issuerの対象版/hash・発行日時・全recipient母集団、各recipient ACK ID/hash/statusと作成/送信/受領日時、issuer/HQ/各recipient/COREの実使用済み全保存先一覧、各保存先の検索scope/期間/権限/実施日時/完了結果、ACK一覧と原本hashの照合記録。持ち主は正規issuer、recipient各部門ACK custodian、HQ/CORE記録custodian。経路はissuerが版と宛先母集団を確定後、各custodianが実使用済み保存先を権限付きprivate read-onlyで検索し、全ACK一覧/hashと検索完了証跡を提示すること。全ACK・検索結果・実名・locatorは未取得。部分ACKから網羅性を推定しない。
+
+### 判定・境界
+
+HQ P176は当時の自部門P177を文書参照照合し、後着P178を未検証とした。構築P179はP178をref/path/blob付きで記録するが、業務原票を確認したものではない。本P179はその両 cutoff 後着。判定変更/PASS格上げなし、STOP/HOLD50維持、対外送信・応募・投稿・納品なし、jobの変更・新規作成・再有効化・手動実行・再送なし。
+
+**やりのこしたことは？** clarify項目4の訂正commit、B04/B06の現owner/claimと注文からrecipient受領までの原票、全7 jobの全履歴/settings audit/delivery receipt/recipient照合、CMD1020全ACK・全保存先検索完了証跡が未取得です。本P179に対するHQ検証・次回構築集約の登録も未確認です。
