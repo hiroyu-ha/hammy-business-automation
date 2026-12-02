@@ -219,3 +219,11 @@ clarify-unknowns返却02の本文と未取得一覧の内部矛盾は残る。�
 ### 項目16/20の当日記録同期
 
 23:16 JSTの既存7 ID peekは[安定台帳](../../../operations/stability-ledger.md)に追記。6件enabled・1件disabled、5件に当日completed run、51–100 jobはin_progress、全件delivery unknown。全発火履歴・下流重複・7日連続安定を確証しないため、項目16と20の提案状態は本体どおり据え置く。
+
+## 2026-12-02 23:27 JST — 巡回133の証跡同期（判定据え置き）
+
+提案状態列を `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` の `acceptance/checklist-20.md` と照合。項目02=PASS、19=PASS、他18項目も本体どおり。6つの新返却は文書自己点検・HQ限定検証・請求経路の更新であり、現行claim、Windows原票、job receipt、商業照合日、7日連続安定、clarify02訂正の取得を示さない。判定変更・PASS格上げなし。
+
+最新ref/path/blob: HQ `10f6ea4a0b30d7cdfb193dedd007e22ffa477a51` / `hq.md` `8a135eee34e1da72d1f6dc3533d4107f63154c7d`; 1–15 `881ca6c5579a0e79f766600a9c59f4fa07ab4a6c` / `businesses-1-15.md` `3475aa616bbb7f22708425bcc40eae4d28278138`; 16–50 `994cea03270f7c375df68a7eade68ff9124703ac` / `businesses-16-50.md` `3c63ef0fccdffc2b392ec581aed829f0bcf585c5`; 51–100 `aa6b4559cb0f59db4dbf5596e15641a34832a59e` / `businesses-51-100.md` `cd4baee1acf0f4e5c40d2fec745697ad1ecc34d8`; commercial `b4190d2d83b6b47ec3e7bade6678066d74177d03` / `commercial-execution.md` `2a347cd966c09891988d52b10f1d3c2274c65e07`; CORE `9f87cc829d5dd8fe12bf485d0c23a10831c314c2` / `core.md` `edd455c24aa2acbdfc843247f4499ad697838be9`。HQ巡回132の検証カットはこれら最新tipより前。証拠の境界は[登録簿](../../sessions/registry.md)に記載。
+
+clarify返却02項目4は「tip確認済みの事実」と「末尾の未訂正行による文書矛盾」を分離して維持。訂正は未取得/未反映。STOP/HOLD50維持。

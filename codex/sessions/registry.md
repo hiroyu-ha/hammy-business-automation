@@ -493,3 +493,24 @@ branch provenance/contentについては従前記録を補正: clarify-unknowns�
 clarify返却02: `origin/codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8` を再確認。`codex/returns/02-history-jobs-cmd1020.md` は本文でhandoff branch/tipを確認済みと記しながら、末尾未取得一覧にも項目4を残す。項目4の文書訂正自体は未取得/未反映のまま。branch tipの事実確認と文書内矛盾の解消を混同しない。
 
 チェックリスト同期基準 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` の項目02=PASS・19=PASS、他18項目の状態は本体どおり。今回の集約は証跡参照追加であり判定変更なし。現行claimと各ライン業務原票、Windows原票11群、既存jobの配信receipt/設定監査、商業trackerの最新照合日、7日安定記録、clarify返却02項目4の訂正、後継HQ受入・レーン切替は未取得。STOP/HOLD50維持、ジョブ変更/新規作成・対外送信なし。
+
+## 2026-12-02 23:27 JST — 巡回133・HQと部門5件の最新返却照合
+
+作業開始時に `git fetch origin --prune`、返却6 branchとfeature branchの明示fetchを行った。作業前の `codex/build-out` は `5c325db841737761c061c1748953d5f5b61754e5`、チェックリスト同期元は `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。指定SHAは各branch先端と一致し、返却path/blobをtreeで照合、巡回132追記または当該更新差分を実読した。
+
+| 部門 | 最新先端・返却blob | 今回読んだこと・未取得の境界 |
+|---|---|---|
+| 経営HQ | `codex/hq-return@10f6ea4a0b30d7cdfb193dedd007e22ffa477a51`; `codex/returns/hq.md` blob `8a135eee34e1da72d1f6dc3533d4107f63154c7d` | 巡回132の独立検証範囲はB1–15@fc8035、B16–50@007b978、B51–100@1e598、commercial@e4f531、CORE@7c283まで。各文書の差分・参照・未取得記載に対する範囲限定の検証で、実業務原票の検証ではない。今回指定の後続5 tipはHQが照合したtipより新しいため、HQ判定を延長しない。|
+| 事業1–15 | `codex/businesses-1-15-return@881ca6c5579a0e79f766600a9c59f4fa07ab4a6c`; `businesses-1-15.md` blob `3475aa616bbb7f22708425bcc40eae4d28278138` | 巡回132の返却でHQ@fe7の巡回131所見とB04/B06原票・owner/claimの未取得経路を再整理。HQ@10f6の対象は親fc8035までで、今回881ca6の追記はHQ未検証。clarify02項目4はbranch/tip確認済みの事実と末尾の古い未取得行の矛盾を分ける。訂正未実施。|
+| 事業16–50 | `codex/businesses-16-50-return@994cea03270f7c375df68a7eade68ff9124703ac`; `businesses-16-50.md` blob `3c63ef0fccdffc2b392ec581aed829f0bcf585c5` | 巡回132自己点検はHQ@fe7が007bの親908までを確認した履歴・範囲を更新。B20のwriter/owner/claim、B35/44正規I/O・claim、B41/45現在状態を決める一次原票・holderは未取得。今回994ceaの後続追記はHQ未検証。|
+| 事業51–100 | `codex/businesses-51-100-return@aa6b4559cb0f59db4dbf5596e15641a34832a59e`; `businesses-51-100.md` blob `cd4baee1acf0f4e5c40d2fec745697ad1ecc34d8` | 巡回132自己点検はHQ@fe7の巡回131が923f211の差分を限定確認済みと修正し、旧「未確認」記載を時点限定で訂正。B63/B86/B96/B97のoverlay原本・履歴・owner/claim、50件status原典は未取得。今回aa6bの差分はHQ未検証。HOLD50維持。|
+| 商業実行 | `codex/commercial-return@b4190d2d83b6b47ec3e7bade6678066d74177d03`; `commercial-execution.md` blob `2a347cd966c09891988d52b10f1d3c2274c65e07` | 巡回132本文はHQ@fe7がe4f531までを確認し、商業の参照修正a5f2d45を限定的に整合とした記録。今回b419はその巡回132追記の最初のcommit `b1d37a1…` を記録する2行だけを追加。HQはb419を取得対象に記しておらず、この2行はHQ未検証。正規tracker同一性、現owner、最新照合日は未取得。|
+| CORE | `codex/core-return@9f87cc829d5dd8fe12bf485d0c23a10831c314c2`; `core.md` blob `edd455c24aa2acbdfc843247f4499ad697838be9` | 最新返却はHQ@fe7による55147caまでの文書・空様式検証と、改訂されたHQ受入手順・様式の自己点検を含む。Windows原票11群未取得、CMD1020 BLOCKED、実機手順未実施。HQ@10f6は親7c283までが対象で、9f87ccの29行追記はHQ未検証。|
+
+### HQ検証範囲と最新tipの切り分け
+
+HQ `10f6ea4…` は巡回132で前回の5部門SHAを列挙し、各比較結果の対象を文書差分・参照整合に限定した。今回指定された1–15@881ca6、16–50@994cea、51–100@aa6b45、商業@b4190d、CORE@9f87ccの後続コミットは同HQ返却の取得範囲に含まれていない。したがってHQの「一致」等は前回対象SHAまでの所見としてのみ記録し、今回tipを独立検証済みとはしない。
+
+clarify返却02: 現先端 `codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、返却02 blob `5fdb5184cf707299728e1dd0c491df254c274f7a`。本文で `aibf-handoff-20261127` のtip=`4f72bab9b7389f6a0d242f4a01ab73cb4ef187c3` と別audit branchのtipを確認済みとする事実は保持。一方、末尾未取得リストの「4: branch名と4f72babがtipか」は文書から削除/限定されておらず、記録矛盾・訂正未実施を別に保持する。項目5/6は未取得。送信有無はGitHub上の記録を超えて一般化しない。
+
+チェックリスト提案は `feat@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` に同期。今回返却は文書検証・依頼/自己点検の更新であり、原典に基づく項目閉鎖はないため判定変更・PASS格上げなし。現claim、Windows原票11件、既存jobのreceipt/監査、商業tracker最新照合日、7日安定、clarify02項目4訂正は未取得。STOP/HOLD50維持、job変更/新規作成なし、対外送信なし。

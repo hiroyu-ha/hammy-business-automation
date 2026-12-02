@@ -286,3 +286,21 @@ The seven-day window still needs six more consecutive daily records, actual deli
 | `6b05900f418481918dd2d08bec65ef5a` | enabled / 12-02 23:45 | 毎時（分45） | `59d3b55a-0f6c-832b-9b56-0b41c557fd0e`（12-02 22:45 / 22:48:48 / 22:51:52） | completed、run/result ID一致、failure=false、delivery unknown |
 
 **当日の発火・結果:** peekの最新記録では稼働中6 ID中5件に今日のcompleted runがあり、51–100のjobは23:09:49予定runが実行中。disabledの11月集中jobに12/02 run表示なし。peekは各IDの最新runのみを返すので、これを当日の全発火数とは扱わない。**重複:** 表示された別run IDは相互に異なるが、業務書込先のactivity/auditに結び付けた独立照合をしていないため、下流の二重適用有無は未確認。閉じるには、各書込先の監査/活動履歴でrun ID・安定業務ID/idempotency key・適用時刻・重複/拒否結果が対応する記録が必要。**receipt/audit:** 全7件のdeliveryはunknown。閉じる取得物は既存IDごとの管理画面の配送詳細（状態、送信先、配信時刻、receipt/message ID）と設定監査履歴。7日連続の安定記録は未成立で、安定とは認定しない。既存jobの設定変更なし。
+
+## Day 0 同日追記 — 2026-12-02 23:30 JST（巡回133・既存7 ID再確認）
+
+取得時刻: 2026-12-02 23:30:09 JST（UTC 14:30:09）。既存job IDを個別にread-only peekし状態・最新runを再確認。設定変更、新規作成、再有効化、改名はしていない。run時刻はJST換算。payload本文は転記しない。
+
+| Job ID | 状態 / 次回予定 JST | 周期（既存記録） | peekの最新run（予定 / 開始 / 完了 JST） | 結果・配信 |
+|---|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | enabled / 12-03 09:00 | 毎日09:00・15:00・21:00 | `c3b5b8f2-3ffc-8331-b861-48f003a4fccc`（12-02 21:00 / 20:58:46 / 21:01:52） | completed、run/result ID一致、failure=false、delivery unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | enabled / 12-02 23:09:49 | 毎時（分09:49） | `035c2b1d-af74-8327-9cb2-356e3f378c74`（12-02 23:09:49 / 23:14:51 / 実行中） | in_progress、完了結果なし。別途表示された保存済み最新resultは前run `d14d2278-8940-8330-a4e9-9de8359fd6fe`（22:09:49予定、22:11:51完了、failure=false）。delivery unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | disabled / 次回なし | 記録済み毎時scheduleは11-30 23:00 JSTまで | `5159a553-8018-8332-a65a-06faa58a1a75`（11-30 23:00 / 23:01:48 / 23:07:57） | completed、run/result ID一致、failure=false。12-02 runなし。delivery unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | enabled / 12-03 09:30 | 毎日09:30・15:30・21:30 | `b45aece3-3484-8326-811a-2f88f4592fda`（12-02 21:30 / 21:33:15 / 21:37:07） | completed、run/result ID一致、failure=false、delivery unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | enabled / 12-03 08:00 | 毎日08:00 | `22178f02-ec7c-832b-badd-2929b36229ec`（12-02 08:00 / 08:03:43 / 08:07:45） | completed、run/result ID一致、failure=false、delivery unknown |
+| `6b05ba93e590819189c44d2e0b766710` | enabled / 12-03 09:00 | 毎日09:00・15:00・21:00 | `38266c06-2bec-832b-8776-73ec72620f1c`（12-02 21:00 / 20:58:06 / 21:00:16） | completed、run/result ID一致、failure=false、delivery unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | enabled / 12-02 23:45 | 毎時（分45） | `59d3b55a-0f6c-832b-9b56-0b41c557fd0e`（12-02 22:45 / 22:48:48 / 22:51:52） | completed、run/result ID一致、failure=false、delivery unknown |
+
+**当日発火・結果:** 最新表示では6 IDが12-02のrunを持ち、5件はcompleted、1件（51–100のID）はin_progress。disabledの集中jobは12-02 runなし。各IDのpeekは最新run中心の記録であり当日の全発火件数を網羅しない。**重複:** run IDは別々だが、下流の業務適用と独立照合していないため重複有無は未確認。閉じるには各書込先の監査/活動履歴でrun ID・安定業務ID/idempotency key・適用時刻・重複/拒否結果を対応させた記録が必要。**配信receipt・設定監査:** 7 IDとも未取得。既存IDごとの管理画面にある配送詳細（状態、宛先、時刻、receipt/message ID）と設定監査履歴が必要。
+
+同日の追加観測であって別の日数には数えない。7日連続記録は未成立で、安定とは認定しない。復旧イベント・後継HQ受入・Windows実機原票も未取得。STOP/HOLD50を維持し、ジョブの新規作成・変更・再有効化・改名と対外送信はしていない。

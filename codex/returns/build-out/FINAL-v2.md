@@ -411,3 +411,19 @@ Windows原票11群、CMD1020現地状態、job receipt/audit、現行owner/claim
 ### 同日ジョブ実測 — 2026-12-02 23:16 JST
 
 既存7 IDをID指定peekで再確認。6 enabled / 1 disabled。今回のpeekでは6 enabledのうち5件の最新runがcompleted、事業51–100のjob `6b05b6cd1e708191a9afb52a252cdfbe` はrun `035c2b1d-af74-8327-9cb2-356e3f378c74` が23:09:49 JST予定・23:14:51開始でin_progress。disabledの集中jobは今日のrun表示なし。配信receiptは全件unknown、独立重複照合なし。詳細run ID・時刻は[安定台帳](../../../operations/stability-ledger.md)に記録。7日安定は未成立。
+
+## 2026-12-02 JST — 巡回133・最新5部門返却とHQ検証範囲
+
+開始時に `git fetch origin` と指定各branchの明示fetchを実行。作業前build-out `5c325db841737761c061c1748953d5f5b61754e5`。HQ `codex/hq-return@10f6ea4a0b30d7cdfb193dedd007e22ffa477a51`、1–15 `@881ca6c5579a0e79f766600a9c59f4fa07ab4a6c`、16–50 `@994cea03270f7c375df68a7eade68ff9124703ac`、51–100 `@aa6b4559cb0f59db4dbf5596e15641a34832a59e`、商業 `@b4190d2d83b6b47ec3e7bade6678066d74177d03`、CORE `@9f87cc829d5dd8fe12bf485d0c23a10831c314c2` が各リモート先端と一致。path/blob・差分の詳細は[登録簿](../../sessions/registry.md)。
+
+HQ巡回132の独立検証は、前回指定されたB1–15@fc8035、B16–50@007b978、B51–100@1e598、商業@e4f531、CORE@7c283までの文書・参照・留保が対象。今回の5部門新tipはHQ返却の対象より後続であり、HQの限定所見を今回tipに延長しない。
+
+- **事業1–15:** 881ca6の巡回132追記はB04/B06の正規owner・claim・取引/receiptが未取得のまま。clarify02項目4のtip確認事実と末尾未訂正行の矛盾を区別し、訂正未実施と記録。今回先端はHQ未検証。
+- **事業16–50:** 994ceaは巡回132自己点検でHQ検証範囲を90819116までと区切り、B20/B35/44/B41/45の正規原票・owner/claimは未取得。今回先端の追記はHQ未検証。
+- **事業51–100:** aa6b455は、HQ巡回131が923f211の文面差分を限定確認した事実を反映し、過去の未検証記述を時点限定で訂正。B63/B86/B96/B97のoverlay原票、owner/claim、50件の現況原典は未取得。HOLD50維持。aa6b455の追加差分はHQ未検証。
+- **商業実行:** b4190d2の変更は巡回132追記の初回commit SHAの記録。HQはe4f531までのpath/ref/blob整合を確認したが、b4190d2自体は対象外。正規tracker・現owner・最新照合日は未取得。
+- **CORE:** 9f87ccはHQ@fe7の55147caまでの限定様式検証を引き継いで、受入手順/空様式の自己点検を追記。Windows原票11群未取得、CMD1020 BLOCKED。今回追記はHQ未検証。
+
+**clarify返却02項目4:** `codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8` の本文はhandoff branch/tip確認済みとする。確認事実は記録済み。一方、末尾未取得リストの項目4は残り、文書訂正は未取得/未反映。2つの状態を分けて記録し、矛盾解消とは扱わない。
+
+**判定・未取得:** `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` のチェックリストに同期した提案状態を維持し、判定変更・PASS格上げなし。現claim、Windows原票11件、既存job配信receipt/設定監査、商業tracker最新照合日、7日安定、clarify02項目4訂正は未取得。各々の閉鎖には現owner/権威原典、Windows担当者の私有原票、既存IDの管理画面receipt/audit、商業ownerによる正規tracker照合記録、日次実測、clarify返却作成者による一貫した文書訂正が必要。STOP/HOLD50維持、対外送信なし、job変更/新設なし。
