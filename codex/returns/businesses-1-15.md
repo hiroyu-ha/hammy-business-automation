@@ -420,9 +420,9 @@ STOPとHOLD50を維持。定期ジョブ変更・新規作成なし、対外送�
 >
 > 添付されたB01–B15別票について、各公式ID、現owner/原票管理ロール、正規原典locator、最新状態を示す元記録、次アクション・条件、claim/STOPの確認結果を一事業ずつ返却してください。未取得項目は、取得を試した日時、経路/対象範囲、権限または所在等の具体的な理由を記し、推測で埋めないでください。B04/B06は宛先・owner・claimを別原票で回答し、購入/提供の有無は取引イベントとreceiptで証明してください。Windows/queue原票はQ1/Q2の現物を照合し、返却書類や手順書を実機証拠として数えないでください。顧客/個人/注文/認証情報は正規の私的保存先へ置き、公開返却には安全なlocator・版/hash・取得日・状態のみ記録してください。
 
-### 他のFINAL-v2未取得事項との境界
+### 横断未取得事項との境界
 
-build-out `FINAL-v2@383567ee66d29f8ee1a189bcebc5e419c5ac89d8` の横断未取得項目には、既存7 jobのdelivery receipt/設定監査、商業追跡表の最新照合日、7日安定、各書込み先の独立重複照合、レーン切替/旧チャット保管/後継HQ受入、項目02アクセス画面も含まれる。これらは1–15の個別事業原票の持ち主ではなく、それぞれHQ job管理、商業owner、既存job/各書込み先owner、本部と後継HQ、repo/account ownerまたはplatform adminが原典を持つ横断依存である。FINAL-v2に記録済みの持ち主ロールと依頼経路を維持し、この事業パックで架空の1–15担当へ割当てない。未取得のままを引継ぎ、別の正規返却先で照合する。
+前回節は `FINAL-v2@383567ee66d29f8ee1a189bcebc5e419c5ac89d8` を参照した履歴である。その後のbuild-out更新には、既存7 jobのdelivery receipt/監査、商業追跡表の最新照合日、7日安定、下流の独立重複照合、後継HQ受入/レーン切替/旧チャット保管、およびbranch-protection rules画面が継続未取得として記録されている。現行feat@7c5bc367ではチェックリスト項目02の本部判定はPASSだが、branch-protection rules画面は別途未取得とbuild-outが記録している。以前の「項目02アクセス画面」という表現は対象が異なるため、以下の追加票ではbranch-protection rulesの実画面/API監査だけを請求対象とする。横断事項の請求文を揃えた改訂は、独立検証後の本節で実施した。
 
 ### パック全体の最終状態
 
@@ -492,3 +492,98 @@ Google DriveからHQ master（ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`�
 - HQ独立検証結果を受領し、上記差分のうちパック本体で修正する範囲・順序を確定する。
 - 現行owner/claim、各事業の正規原典、B04/B06購入/提供receipt、Windows原票とqueue同一run証拠を持ち主から得る。
 - FINAL-v2項目3–8（receipt/監査、commercial照合日、7日安定、独立重複照合、後継HQ/レーン切替/チャット保管、branch-protection rules）について、各正規owner・locator・証跡を別途確認する。
+
+
+## HQ独立検証後の本体補強: 横断原典請求票（2026-12-02 JST）
+
+### 検証結果と修正判断
+
+経営HQ返却 `codex/hq-return@a5edb3daf7c9c9fcd48eeda95c5d711db6db04d1`（利用者申告の完了時刻20:37:22 JST。commit時刻20:36:47 JST）を全文読了した。HQの「独立検証—新着3部門返却」は1–15返却の対象を `codex/businesses-1-15-return@565fc3f2191b64ade84708689b2bb3b322449a51` / blob `573e473136ac57c51d495471863ba90215d007f7` と特定し、前のea23ed62パックに自己点検差分を加えた版を検証している。判定は「事業別票15/15は書式上必要欄あり、B07–B15の公式ID・現行locator・実ownerは未特定。横断残件を含む請求一式としては部分一致」。また、購入イベント・宛先・owner・claim・receiptがない状態は取引の「閉鎖直前」を示す証拠ではないと確認している。
+
+この指摘に従い、既存B01–B15票は維持し、欠けていた横断項目の「所在/未特定範囲」「持ち主ロール」「必要原典」「そのまま渡せる文面」を以下に追加する。実owner、私的な提出先、権威ある商業tracker、各下流destination、旧チャット保管先はHQ検証でも特定されていないので空欄のままにし、先行した請求票で推測補完しない。FINAL-v2にはHQ検証返却そのものの未取得記載も残るが、本返却a5edを実読したことで「返却を読む」依頼は達成済みと記録する。これは横断の他の未取得証拠が閉じたことを意味しない。
+
+### H1: 既存7 jobの配信receipt・設定監査履歴
+
+- **FINAL-v2の未取得内容:** delivery/notification状態、配信時刻、送信先、receiptまたはrecipient-side message ID、各jobの設定監査履歴。run完了やpayload存在をreceiptとみなさない。
+- **原典/所在:** build-out `codex/returns/build-out/jobs-dossier.md`、`operations/stability-ledger.md`（記録・履歴参照）。権威ある原典は各既存job IDの管理画面にあるconfiguration/audit historyとdelivery details。実UI上のテナント別path/URLは未取得。
+- **持ち主:** HQのjob administrator/automation管理ownerが7 IDの履歴とdelivery panelを取得し、該当recipient/destination ownerが受領IDを照合する。個人名・宛先未取得。
+- **必要原典:** 7つそれぞれのexact job ID、取得日時/タイムゾーン、現在enabled状態、監査期間、設定変更イベント/actor/time、各run-to-delivery対応、destination、delivery state/time、receipt/message IDまたは明示的unknown。recipient側のmessage recordと突合できない場合その理由。
+- **そのまま渡す請求文（未送信）:**
+
+> HQ既存job管理ご担当者様／各配信先の記録管理ご担当者様
+>
+> `codex/returns/build-out/jobs-dossier.md` と `operations/stability-ledger.md` に登録された既存7 jobについて、設定を変更せず読み取り専用で、各IDの管理画面にある現在状態、監査履歴、実行履歴とdelivery/notification詳細を照合してください。job IDごとに、確認日時とタイムゾーン、enabled状態、対象期間、設定変更の有無・時刻・実行者ロール、run ID、送信先（公開記録では識別子を伏せて可）、配信状態/時刻、receiptまたはrecipient-side message IDを返してください。recipient側の受領記録と結合できない場合は `unknown/not retrieved` と理由を記し、run completedやpayload存在だけで受領済みとしないでください。各原票の画面/record locatorと保全先も記載してください。認証値・顧客情報は公開repoへ転記せず、正規の私的経路に保管してください。jobの作成・再有効化・改名・設定変更・手動実行・送信は行わないでください。
+
+### H2: 商業追跡表の最新照合日（status-only）
+
+- **FINAL-v2の未取得内容:** 権威ある追跡表を実際に照合した最新日。Drive modified timeは照合日を証明しない。
+- **原典/所在:** 商業ownerの権威ある追跡表または実照合ログ。1–15資料には候補として「事業進捗ダッシュボード」Sheet ID `1-GZKgzsssMqKcKkQQQM6GpXBkHB34zm5e6VyUdjajIw` の過去参照があるが、FINAL-v2の商業追跡表と同一かは未確認。権威あるファイル名/ID/タブ/セルは未取得。候補IDを正本とみなさず、commercial ownerが正規locatorを指定する必要がある。
+- **持ち主:** Commercial execution owner / 追跡表管理担当。個人名/連絡先未取得。
+- **必要原典:** 正式ファイル名・Drive locator・版/更新日時・参照タブ/欄、実際に照合した日付とタイムゾーン、照合者ロール、照合範囲・status-only結果。案件行/金額/顧客値は不要。
+- **そのまま渡す請求文（未送信）:**
+
+> Commercial executionの追跡表管理ご担当者様
+>
+> FINAL-v2の未取得項目を閉じるため、現在の権威ある商業追跡表または照合ログについて、実際に内容を照合した最新日時（タイムゾーン付き）をstatus-onlyでご確認ください。ファイル名、正規Drive locator、版/更新日時、該当タブ/欄、照合者の担当ロール、対象範囲と「照合済み/未照合/一部未照合」を返してください。Driveの更新日時だけを照合日とせず、顧客名・案件行・注文値・コメント等は返却にも公開repoにも記載しないでください。現在の正規trackerを特定できない場合は、使用した索引/検索経路と未取得理由を回答してください。既知の「事業進捗ダッシュボード」IDは候補参照にすぎず、同一性は原典で確認してください。この照会は送信/応募/案件更新を依頼するものではありません。
+
+### H3: 7日連続の安定記録
+
+- **FINAL-v2の未取得内容:** 実日ごとの記録、既存jobのrun/receipt、独立重複照合、回復記録、後継HQ受入が連続7日そろった安定記録。現行安定台帳は点観測に留まり、未成立。
+- **原典/所在:** `operations/stability-ledger.md` とbuild-out `jobs-dossier.md` が既存の記録先候補。原本は各既存jobの管理/実行履歴、delivery panel、書込み先監査、Windows/FLEET回復記録。未作成の将来日や連続性は補記しない。
+- **持ち主:** HQ stability record maintainerが日次status-onlyを編成し、job administrator、recipient/destination owner、Windows operatorが各原票を供給。後継HQ acceptanceは後継HQの承認者が保持。
+- **必要原典:** 実測日の時系列、対象7 IDごとの予定/実run/result/delivery receiptまたはunknown、各runと下流operation IDの独立重複照合、OS/FLEET障害・回復原票、未取得日・停止/欠測の明記、適用条件を満たした後継HQ受入。7つの連続した暦日の存在は実測後だけ判定する。
+- **そのまま渡す請求文（未送信）:**
+
+> HQ stability record管理ご担当者様／既存job管理・destination/recipient・Windows運用ご担当者様
+>
+> 現在の `operations/stability-ledger.md` と `jobs-dossier.md` を起点に、安定性判定に必要な実測記録を、存在する日付だけで集約してください。各実測日/JST、対象job ID、scheduled/run/result IDと状態、配信receiptまたはunknown、その日の独立重複照合結果、回復イベントと原票locatorを返してください。情報源は各既存jobの管理履歴、recipient/destination audit、必要なWindows/FLEET原票とし、payload有無だけでdelivery/安定を判定しないでください。欠測・停止・未取得日を埋めず明示し、日付をさかのぼって作成したり7日連続と先に認定したりしないでください。後継HQ受入は署名/日時付きの実受入記録を別添で示してください。既存jobの設定・周期・状態を変更せず、手動runや外部送信を行わず、非公開の原票は私的保管先に置いてください。
+
+### H4: 下流処理の独立重複照合
+
+- **FINAL-v2の未取得内容:** 各処理先の権威あるaudit/activity recordにおいて、automation run IDと安定業務ID/idempotency key、適用時刻、duplicate/reject outcomeを結合すること。単に異なるrun IDを並べても業務重複は否定できない。
+- **原典/所在:** 各jobの実際の書込み先にある監査/活動履歴・transaction log。FINAL-v2/jobs-dossierにjob IDはあるが、各destinationの正式locatorとjob→destination mappingは未取得。顧客/個人の書込み先本文を公開repoへ移さない。
+- **持ち主:** 各destination system ownerが原監査記録を出し、HQ job administratorがrun mappingを行う。実owner/宛先は未特定。
+- **必要原典:** 安定operation/business ID、run ID、適用/拒否/重複状態、書込み時刻、source/destination locator、照合者・日時、照合件数と未照合件数。顧客行は伏字または件数のみ。
+- **そのまま渡す請求文（未送信）:**
+
+> 既存jobの各書込み先システムowner様／HQ job管理ご担当者様
+>
+> 既存job実行の業務上の重複有無を確認するため、各書込み先の権威あるaudit/activity/transaction historyから、対象期間のautomation run IDを安定したbusiness/operation IDまたはidempotency keyに結合したstatus-only照合結果をお願いします。各処理の適用日時、duplicate/reject/accepted outcome、既存処理との対応、照合者ロール・照合日時・原監査画面/record locator、対象件数と未照合件数を記載してください。run IDが異なることだけを重複不存在の根拠にせず、run payloadの見た目だけで代替しないでください。どのrunがどのdestinationへ書き込むか分からない場合は、そのmapping自体を未取得としてownerに確認してください。顧客/個人データは私的な正規経路でのみ確認し、公開repoには顧客行を転記せず件数・照合日・安全なlocatorだけを残してください。書込み/再送/再実行やjob設定変更は不要です。
+
+### H5: 後継HQ受入・レーン切替・旧チャット保管
+
+- **FINAL-v2の未取得内容:** 実受入証跡、認可された旧チャット保管記録、実際のlane switch証跡。計画/受入様式/返却は実施記録ではない。
+- **原典/所在:** 実受入を行った本部・後継HQの承認記録、切替監査/変更記録、旧チャット保管先の権限付きarchive receipt。`codex/returns/build-out/hq-acceptance-pack.md` は様式/手順であり、実受入証明ではない。実際のarchive repository/locationは未特定。
+- **持ち主:** 現本部の承認者、後継HQの受入責任者、旧会話の保管権限者。個人名/保管先/承認ID未取得。
+- **必要原典:** 対象範囲、旧/新lane識別、双方のowner、承認/受入者ロール、実施日時、切替結果/rollback有無、認可範囲/保存先とretention、archive manifestまたはreceipt、後継側の受入記録。実施前/未実施なら未実施と返す。
+- **そのまま渡す請求文（未送信）:**
+
+> 現本部の移管承認ご担当者様／後継HQ受入責任者様／旧チャット保管権限者様
+>
+> FINAL-v2の未取得事項について、レーン切替・旧チャット保管・後継HQ受入の実施有無と原証拠を別々に確認してください。実施済みであれば、対象範囲、旧/新lane識別、承認/受入者の担当ロール、実施日時・タイムゾーン、切替結果/rollback、認可された保存先のlocator/retentionとarchive manifestまたはreceipt、後継HQが実際に受領した証跡を提示してください。未実施なら未実施、記録がないなら未取得とし、テンプレート・計画・ACK読了を完了証拠にしないでください。会話本文や個人/顧客情報を公開repoへ転記せず、承認済み保管先とstatus-onlyの受入証拠を使ってください。この依頼は移管・切替・保管を実行/承認する指示ではありません。必要な前提/承認が整うまで実操作を行わないでください。
+
+### H6: GitHub branch-protection rules画面/API監査
+
+- **FINAL-v2の未取得内容:** 現行featでchecklist #02がPASSとなった本部判定とは別に、branch-protection rules画面/API監査自体は未取得と記録。
+- **原典/所在:** GitHub repository `hiroyu-ha/hammy-business-automation` のSettings → Rules/Branches（または同じ対象のGitHub API audit/ruleset record）。公開repoのmainと `codex/businesses-1-15-return` への適用/継承範囲を確認。今回の読取では rules画面/APIを取得していない。
+- **持ち主:** GitHub repository ownerまたはorganization/repository admin。実アカウント担当・権限は未特定。
+- **必要原典:** 確認日時、対象branch/ruleset、active/inactive、required reviews/status checks、bypass actors/permissions、継承ルール、API/画面locator。秘密値や個人情報は記録しない。
+- **そのまま渡す請求文（未送信）:**
+
+> hiroyu-ha/hammy-business-automation のGitHub repository owner/adminご担当者様
+>
+> 現在のbranch-protection/ruleset状態を確認するため、設定を変更せずread-onlyでSettings → Rules/Branches（または対応するAPI/rules audit record）を取得してください。`main` と、今回の返却先 `codex/businesses-1-15-return` に適用される有効ルール/継承ルールについて、確認日時、対象ref、active状態、required review/status checks、bypass範囲、原画面またはAPI record locatorを返してください。ruleが存在しない/対象refに適用されない場合もその事実を返してください。既存のchecklist #02 PASS判定を本請求だけで覆す意図はありません。設定を変更/作成せず、個人情報・認証値・秘密情報を公開repoへ出さないでください。
+
+### HQ指摘の反映状況・残る自己点検点
+
+- HQが確認した15/15の事業別票の形式的整備は維持した。B07–B15の公式ID、現在の原典locator、実ownerが未取得というHQ指摘は、明示されたままであり今回も推測補完していない。
+- HQの「横断項目に完結した請求文面が足りない」という指摘に対し、H1–H6を本体へ追加した。H1–H6は依頼文であり、対象のowner/recipientを実名で示したり、原票を受領したりするものではない。
+- HQ検証は`565fc3f...`（ea23ed62の後続自己点検差分入り）を確認対象としている。今回の本体補強はその検証後の追加で、HQ独立再検証はまだ受けていない。
+- build-out最新取得時点 `codex/build-out@58ff42d293fedb78d85f046029ac43d99ca349c5` の未取得一覧は、1–15現claim/個別原票、Windows実機11群、7 job receipt/監査、商業追跡日、7日安定、独立重複照合、後継HQ/切替/保管、branch rulesを列挙する。HQ independent report待ちは本返却を実読済みのため、この文書の取得/読了に限って解消した。ほかの証拠は未取得のまま。
+
+本追加によって請求文面は作成されたが、いずれも未送信。実owner/recipient・正規tracker/destination/archive locator・設定/receipt・実測連続性・branch rule状態の原票は未取得である。請求パックをPASS、移行/切替/受入済み、業務完了とは扱わない。STOP/HOLD50を維持し、定期jobを変更/作成せず、対外送信も行わない。
+
+やりのこしたこと:
+- HQ独立検証へH1–H6追加と修正した横断説明を渡し、返却ブランチの修正範囲の再確認を受ける。
+- B07–B15の正式ID/現行locator/実owner、B04/B06の実注文・宛先・owner・claim・receiptを権威ある原票から得る。
+- H1–H6の各原票holder/正規経路から回答を受け、各FINAL-v2未取得状態を個別に再判定する。
