@@ -532,3 +532,49 @@ CORE `f3fc1c077b6cf93d30a2f8748013660d943d64fe` の参照blobを実treeと照合
 - clarify-unknowns返却02の項目4を、本文の確認済み記述と末尾未取得リストが一致するよう返却作成側が訂正すること。現時点のAPI tipは確認したが、返却記録の矛盾は残る。
 - Windows原票11群、job receipt/設定audit、現行owner/claim、商業追跡表の最新照合日を、各正規管理者/原典から証跡付きで取得すること。
 - build-out側の「934に10/10確認が未記載」とする説明を、既に934のFINAL-v2に同結果があった事実と整合させること。
+
+## 独立検証 — 巡回127（2026-12-02 JST）
+
+作業開始時に `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行。取得先端は商業 `codex/commercial-return@b7a256e6bb9f44df9a2ee70505b736e5d2846af6`、事業51–100 `codex/businesses-51-100-return@32ebec163f727e69b933ff67178ce26bc987b5cb`、clarify `codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、HQ `codex/hq-return@98dfd60b5b3051f736bd67ca800d4e82330584cb`。同fetch時点の最新build-outは `codex/build-out@8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce`。
+
+### 1. 商業実行 b7a256e — 先行部分一致の2留保
+
+実ファイルは `codex/returns/commercial-execution.md` blob `66d895faaacadb89a5ce2bf3df8ffb5386da13bd`、`codex/returns/commercial-owner-handoff.md` blob `120301c89603a25f092a400746f66218085ca860`、`divisions/commercial-execution.md` blob `369ebe60b1b88023578c94cf6094a2e6e955ea19`。参照フォームの実物は `codex/build-out@e33df7a4336bda8485daa2e1594cbc8ad36c6f65` の `codex/returns/build-out/commercial-reference-request.md` blob `274cbb1d3a272bfb36a1714e341632c129e51793` で、path/blobが一致し、e33df7aは取得時のbuild-out先端の祖先。
+
+前回HQの巡回122表（この返却の先行記録、`codex/returns/hq.md` の「独立検証 — 巡回122」商業行）ですでに次を独立確認している。今回b7先端・3返却ファイル・参照フォームを再照合し、同じ限定範囲で新しい変更がないことを確認した。
+
+- **旧検索範囲の再現性:** 元の「照合日0/照合4」は走査範囲・引数・時刻が記録されていないため再現不能で、返却も歴史記録として区別する。修正版のhandoffはHQ実測範囲 `入力!A1:AE650`、検索語、結果（「照合日」0行、「照合」10行）、切り捨てなしを明記し、HQ巡回122も同範囲・同件数をSheets検索で確認済み。よって修正済みの限定検索については再現可能な記録があるが、旧0/4の再現性そのものが回復したわけではない。
+- **参照経路:** handoffはフォームの直接リンクに加え、build-out branch/ref/path/blobを記載。参照先は実在しblob一致。したがって「フォームへのリポジトリ内参照が欠ける」という文書留保は解消。
+
+**結論:** HQの2つの文書留保は指定された修正版の範囲で解消した。一方、候補Dashboardと正規trackerの同一性、正規owner、照合欄/ログ、追跡表の最新照合日は引き続き未取得。行651–1065、列AF–BD、他6タブは検索外。したがって統合セット全体を完全一致/クローズとはせず、最新照合日の未取得を維持する。
+
+### 2. 事業51–100 32ebec — 既検証範囲との重なり
+
+指定先端と返却blob `codex/returns/businesses-51-100.md` `def158141856c550fe9ab3c1cfbedc17af2b9f65` は一致。今回指定された修正内容はHQ巡回123（同HQ返却の「事業51–100 修正返却」節）と巡回124（同HQ返却の「51–100修正返却の原典照合」節）で既に独立検証済みで、今回の照合と重なる。先行する証跡では以下を確認している。
+
+- 請求対象は複数部門横断7件ではなく、51–100のjob ID `6b05b6cd1e708191a9afb52a252cdfbe` 1件。7件全体の観測と個別請求を区別。
+- v81 JSONと個票の明示overlay版が一致したものは46/50。B63・B86・B96・B97はlatest overlay版を確定できないと事業ID付きで留保。
+- 対象jobのreceipt/audit、4件の版対応を証するoverlay本文・履歴hash、50件の現行status/owner/claimは未取得。4件の版対応や全overlay本文を取得済みとしない。
+
+今回この差分を50件全体の再監査とは扱わず、既検証の訂正点に重複判定を付した。指定の32ebec修正範囲で新たに未検証の変更は見つからない。上記未取得の原票・履歴は引き続き未解消。
+
+### 3. clarify-unknowns返却02 — 項目4の誤記と構築向け訂正案
+
+対象 `codex/returns/02-history-jobs-cmd1020.md` blob `5fdb5184cf707299728e1dd0c491df254c274f7a` を再読した。本文は `aibf-handoff-20261127` のtipが `4f72bab9b7389f6a0d242f4a01ab73cb4ef187c3` と確認済みとする一方、末尾未取得リストは項目4を未取得として残す。GitHub元repoへのread-only `git ls-remote` を今回再実行したところ、`refs/heads/aibf-handoff-20261127` は `4f72bab9b7389f6a0d242f4a01ab73cb4ef187c3`、別枝 `refs/heads/aibf-audit-20261130` は `9d8c44308c0799571e99b783997457dfb8840329` を返した。従って現在の原典では本文のbranch/tip記述が正しく、末尾の「4: branch名と4f72babがtipか」は古い未取得項目で誤り。監査枝は別branchである。
+
+build-out@`8d59eab` はすでに旧HQ@7ecの検証を取り込み、現在のbranch/tip事実を確認済みとしつつ返却02の文書矛盾を未訂正として残している。今回の結論はその分離と一致。d07返却そのものはまだ矛盾を含むので、返却文書全体を整合済みとはしない。job履歴/receipt、CMD1020の全保管先横断確認など項目5/6は未取得のまま。
+
+**構築向け訂正指示案（未送信）**
+
+> 2026-12-02 JSTに `codex/clarify-unknowns@d07cf330` の返却02についてGitHub原典refsを確認しました。`aibf-handoff-20261127` のtipは `4f72bab9b7389f6a0d242f4a01ab73cb4ef187c3`、別枝 `aibf-audit-20261130` のtipは `9d8c44308c0799571e99b783997457dfb8840329` です。最新集約ではbranch/tipの事実を確認済みとし、返却02の末尾「未取得リスト」に残る項目4は誤った古い記載と特定してください。ただし原返却本文との矛盾は記録品質上の未解消として併記し、構築側では原branchを直接変更しないでください。返却作成者への別訂正依頼では項目4を未取得一覧から除くよう求め、項目5/6は維持してください。確認元refと観測日を併記してください。
+
+この文面は本返却への下書き記録であり、構築側・返却作成者への送信はしていない。
+
+### 未取得・境界
+
+Windows原票11群、job配信receipt/設定audit、現行owner/claim、商業正規trackerおよび最新照合日は未取得。元データ取得や現行業務状態の推測はしていない。チェックリスト判定変更なし。STOP/HOLD50維持、対外送信・応募・投稿・納品なし、ChatGPT側の定期job変更・新設・再有効化なし。
+
+### やりのこしたこと
+
+- clarify返却02の末尾に残る項目4の古い未取得記載を、返却作成側が本文と整合させること。構築への訂正案は未送信。
+- Windows原票11群、job receipt/設定audit、現行owner/claim、商業正規trackerと最新照合日の証跡取得。
