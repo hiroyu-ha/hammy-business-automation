@@ -1060,6 +1060,33 @@ Windows原票11群は未取得、CMD1020 BLOCKED、STOP/HOLD50維持。個人/�
 
 **やりのこしたことは？** 11群ごとの実担当者/current claim、権威source locator、ACL/取得・転送許可を管理sourceの証跡で確認し、承認済みprivate routeから原票を受領してraw hash/metadata/linkageを照合すること。CMD1020全ACK/拒否記録、job全run history/receipt/settings audit/宛先側重複照合は未取得。今回のCORE巡回156追記はHQ検証・build-out集約の対象外であり次回反映が残る。
 
+## 巡回157 — HQ巡回155・build-out巡回156反映と受入照合継続
+
+### 作業開始時のrefと差分
+
+開始時にgit ls-remoteと全branch fetchを行い、HQ 7e5b03c47dc968ac9bdda7e600a9304b50d64c1d、build-out a62695989147fa3b30108691eb95bf14459ebb3f、CORE cb47d8be8a79742c3b79db0bfee465a3d1fa9b87を確認した。依頼提示のHQ 7e5b03cと一致。指定build-out a626959も初回fetch時に実先端だったが、ls-remote再照合で同先端を確認した。build-outは339f135の子commit a626959（巡回156集約）。実treeのFINAL-v2 blobは28cff992c24fea799b092a21c8644f2792bcae03、registry blobはd9d7acf6b1c2f9c8da747b63c6237ece968f3d04。HQ返却blobはacf5ae7ea588580fc94e55830fde899b7f5e0094。開始時CORE返却blobはbc818e082e7cc0862f23af5cd68133495020b331。
+
+HQ巡回155はCORE b59197aをHQ/build-out旧cutoff後着と区別し、未取得11群・named custodian/ACL/private-transfer許可の不在を文書上確認している。これは文書とGit参照の範囲で、実担当者・実アクセス権・Windows原票の独立確認ではない。build-out巡回156はCORE b59197a / blob c1afef6f7a1e37e6f635cbf1f6e80bae2fce3bc7を登録し、受入経路/許可計画と原票未取得を集約した。一方、現在のCORE cb47d8b / blob bc818e08は両cutoffより後着で、HQ検証対象外・build-out未集約である。巡回156集約でb59197aが収載されたことをcb47d8bへ拡張しない。
+
+### 受領から判定までの具体ゲート
+
+巡回156までの群別担当/source/アクセス経路表を維持する。最新HQ/build-out所見でも、11群の実担当名/current claim、正確な権威locator、ACL、private transfer承認、原票の新証跡は到着していない。従って全群は個別にnot retrievedのまま。原票受領を開始する場合は次の順で個別記録する。
+
+1. **custodianと権限確認:** 群表にある役割を正規registerの実担当に結び、当人のsource上の権限/effective periodを確認する。read/export、対象範囲、private transfer先、情報分類ごとに権限者の承認記録をrestricted ledgerで確認する。人名やACLを公開repoへ書かない。確認証跡がなければ取得せずnot retrieved。
+2. **受領manifestと時刻:** 送付セット03の1 file 1 rowで、source reference、operator retrieval UTC、HQ receipt UTC、static/run/cycle状態、run/cycle ID、execution ID/time、declared SHA-256/bytesを原票ごとに記録する。静的fileは実行IDを作らず理由付きN/A、複数cycleを含むfileは対象IDを全て列挙する。
+3. **原bytesの保全と再計算:** 承認済みprivate routeで原fileを受け、元bytesを変更/再serializeせずSHA-256とsizeをHQで計算する。declared値・manifest trust・revision/source identityを別々に照合する。公開repoへbytes、個人/認証/顧客情報、私有pathを置かない。
+4. **同一run/cycleと相互link確認:** 群2/3/4は同じ自然cycle/runと時間窓、群5の4原票はfailure run、群6のverifier/version/refusal logは対応するversion/refusal execution、群8の原本/hash/body boundaryはissuer recordで結ぶ。時刻だけの推測リンクは不可。
+5. **群1・7・10の個別停止条件:** 群1はmanifestだけでは不可。承認済みprivate受領した全deployed bytesをfileごとにHQ再hashしmanifestのfile集合・版・全値が一致するまで未検証。群7はhash report fileのtransport hashをtarget hashと混同せず、original bytesの許可付き再計算または同じrev3/full-hashに結ぶ独立署名/権威attestationが必要。双方なしはreceived-unverifiedかつCMD1020 BLOCKED。群10はFLEET snapshot、実job/process mapping、各mappingを支える権威sourceを別file・別hashで照合し、実ID/effective timeを一意に結ぶ。mapping単独や名称/件数は不可。
+6. **statusの決定:** file欠落/未許可はnot retrieved、受領したがtarget/source/link/hashを独立確認できない時はreceived-unverifiedまたはunable to verify、不一致は差分をrestricted記録しhash-mismatch/HOLD。group合格は全必須行が揃い相互linkが成立してからだけ評価する。今回は証跡がないためどのstatusもPASSに変更しない。
+
+### 今回の原票・job状態
+
+Windows原票11群は未取得、CMD1020 BLOCKED。build-out巡回156は既存7 IDの03:35 JST相当read-only照会がAction completedのみで構造化詳細を返さず、現在のrun/設定/発火を確認できないと記録している。これは未発火の証明ではない。過去03:07/03:10の表示を現在値とせず、job変更・追加照会もしていない。job/process mapping、全履歴、delivery receipt、settings audit、recipient-side duplicate/rejection auditは未取得のまま。既存キューには触れていない。
+
+STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。未取得の役割を実担当者として断定せず、経路の許可済み扱いもしない。
+
+**やりのこしたことは？** 11群それぞれのnamed custodian/current claim、正確な権威locator、ACLとread/export/private transfer承認を管理sourceの記録で確認し、承認済みprivate routeで原票を受領して上記file単位のhash/metadata/linkage照合を行うこと。CMD1020全ACK/拒否記録と既存job全履歴/receipt/settings audit/宛先側重複照合も未取得。CORE cb47d8bのHQ検証・build-out集約も未着である。
+
 ### 巡回156後着build-outの更新 cutoff
 
 初回の巡回156読了後、build-outは339f135からa62695989147fa3b30108691eb95bf14459ebb3fへ進んだ。後着a626959（親339f135、FINAL-v2 blob 28cff99…、registry blob d9d7acf…）もfetchして実読した。巡回156集約はCORE b59197a / blob c1afef6…を登録し、群別のnamed custodian/ACL/許可と原票11群未取得、CMD1020 BLOCKEDを維持する。したがって先行段落の「b59197aはbuild-out未集約」は339f135 cutoff時点の記述であり、最新a626959ではbuild-out集約済みに更新する。HQ ce77の巡回155は文書・Git参照を確認した記録だが、原票や個別アクセス許可の独立検証ではない。今回のCORE巡回156追記はa626959後着なので、なお未集約・未検証である。
