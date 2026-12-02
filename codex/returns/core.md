@@ -1035,3 +1035,33 @@ CORE 805e49cの06「未取得原票・担当取得経路一覧」blob 40e2f21bb0
 受領後はoriginal bytesを変更せず、operator取得UTCとHQ受領UTCを分け、各fileのSHA-256/size、declared値、manifest/attestation trust、revision、run/cycle/execution ID/time、source linkageを独立照合する。Git blob SHAは固定Git artifactの比較に限り、Windows originalのhashを代替しない。欠落・未許可・不一致・link不明はnot retrieved/received-unverified/unable to verifyとして個別記録し、PASSにしない。CMD1020 BLOCKED、STOP/HOLD50維持。原票11群未取得。判定変更なし。既存キューに触れず、job変更・新規作成・実行・再送、対外送信なし。
 
 **やりのこしたことは？** 各群のnamed custodian/current claim、権威source locator、read/export/転送許可の確認、承認済みprivate経路での原票11群受領とfile単位照合が残る。CMD1020全ACK/拒否、job全履歴/receipt/audit/下流重複照合も未取得。CORE 0afc057のHQ独立検証・build-out集約は未実施。
+
+## 巡回156 — HQ巡回155・build-out巡回155の反映と未取得条件の再点検
+
+### 取得refと検証範囲
+
+開始時にgit ls-remoteを実行し、HQ 7e5b03c47dc968ac9bdda7e600a9304b50d64c1d、build-out 339f1359567f915ec4994a33306804bb3ece2e8e、CORE b59197ad13997c6ff58e3c83e243067a6bbb1befを確認後、origin全branchをfetchして同一refであることを確認した。依頼指定HQ ce77a27とbuild-out 00812b0は先行cutoffとして実読対象に含め、HQ巡回155とbuild-out巡回155の後着も実読した。開始時点でHQ/build-out巡回156のcommitはなかった。
+
+HQ巡回155 7e5b03cの表はCORE b59197a / core.md blob c1afef6fを対象返却として登録し、巡回155の権威source・許可確認経路の記載を文書・Git参照の範囲で確認している。一方、HQ返却はnamed custodian/current claim、実ACL・transfer approval、Windows原票11群を確認していないとする。したがってHQ検証は返却文書の記載範囲に限られ、アクセス許可や原票受領の証拠ではない。
+
+build-out巡回155 339f135はparent 00812b0。巡回155本文はCORE 0afc057を載せ、push後追補でもCORE b59197aの実先端まで登録していないと明記する。HQ巡回155の文書確認cutoffとbuild-outの集約cutoffは別であり、CORE b59197aはHQ文書確認済み・build-out未集約、今回のCORE追記は両cutoff後で未検証・未集約として扱う。
+
+### 受入前提・担当/取得経路の自己点検
+
+巡回155の群別表を、HQのb591レビューとbuild-out巡回155登録簿のCORE記載に照らし再点検した。各責任ロールと正規source候補は変わらないが、後着資料からnamed custodian、current claim、正確なsource locator、ACL、read/exportまたはprivate transfer承認を裏付ける原票は得られなかった。よって前節の11群表は計画・ゲートとして維持し、どの経路も承認済みとは扱わない。
+
+受入前提は群別に継続する。1はrelease/version authorityとdeployment root ownerを識別しbytesの分類・transfer承認を受領するまでmanifest-only。2–4はWindows log/diagnostic custodianが既存sourceのread/export権限とrun/cycle/execution linkageを示すまで未取得。5–6はfailure store、当時のdeployment/schema、receiver/issuerの別管理者と同一run/refusal ID結合を確認するまで未取得。7はrev3 local full-hash recordに加え、対象original bytesの許可付き転送または同revision/full-hashを結ぶ独立attestationがない限り対象hash未検証・BLOCKED。8–9はcurrent document/claim registerとissuer計算記録の管理者、effective time、read/export権限が必要。10はFLEET snapshot、実job/process mapping、supporting sourceを別fileで得て実ID/effective timeを照合するまで未検証。11はmanifest原本とtrust anchorを別々に権威sourceで確認するまで未検証。これらは既存資料で要求される前提を再整理したもので、取得・許可の成立を表さない。
+
+### 既存jobのread-only記録と未取得
+
+build-out巡回155のjobs-dossierは2026-12-03 03:24 JST相当の既存7 ID個別peekが全てAction completedのみで構造化されたID/設定/run詳細を返さなかったと記録する。これは照会結果から現在値を確認できなかったという意味で、runの有無を示さない。以前の03:07/03:10表示を現時点値として更新しない。CORE群10のjob/process mapping、全run history、delivery receipt、settings audit、recipient-side duplicate/rejection auditは引き続き未取得。必要な取得先は既存IDを管理する正規job admin/detail/history/delivery/audit画面/APIと、宛先側receipt/activity custodianであり、すべてread-onlyで照合する。今回はjob操作・再照会を追加せず、変更・新設・実行・再送なし。
+
+Windows原票11群は未取得、CMD1020 BLOCKED、STOP/HOLD50維持。個人/認証/顧客情報・private pathは公開repoへ記録せず、非機微な参照情報のみとする。判定変更/PASS格上げなし。既存キューには触れていない。対外送信なし。
+
+**やりのこしたことは？** 11群ごとの実担当者/current claim、権威source locator、ACL/取得・転送許可を管理sourceの証跡で確認し、承認済みprivate routeから原票を受領してraw hash/metadata/linkageを照合すること。CMD1020全ACK/拒否記録、job全run history/receipt/settings audit/宛先側重複照合は未取得。今回のCORE巡回156追記はHQ検証・build-out集約の対象外であり次回反映が残る。
+
+### 巡回156後着build-outの更新 cutoff
+
+初回の巡回156読了後、build-outは339f135からa62695989147fa3b30108691eb95bf14459ebb3fへ進んだ。後着a626959（親339f135、FINAL-v2 blob 28cff99…、registry blob d9d7acf…）もfetchして実読した。巡回156集約はCORE b59197a / blob c1afef6…を登録し、群別のnamed custodian/ACL/許可と原票11群未取得、CMD1020 BLOCKEDを維持する。したがって先行段落の「b59197aはbuild-out未集約」は339f135 cutoff時点の記述であり、最新a626959ではbuild-out集約済みに更新する。HQ ce77の巡回155は文書・Git参照を確認した記録だが、原票や個別アクセス許可の独立検証ではない。今回のCORE巡回156追記はa626959後着なので、なお未集約・未検証である。
+
+build-outの同じ巡回156記録は、03:35 JST相当の既存7 job read-only peekがAction completedのみで詳細を返さなかったとする。これは状態や当日発火を判断できない結果であり、発火なしの証明ではない。以前の03:07/03:10観測値は歴史的時点値として扱い、現状へ外挿しない。receipt、全履歴、設定audit、宛先側重複照合は未取得のままである。
