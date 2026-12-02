@@ -245,3 +245,6 @@ HQ所見: 旧build-out `5c325db…` 内の指定blobは実在し参照一致し�
 本体基準 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` の項目02=PASS、19=PASS、その他18項目は現行表どおり。巡回135の自己点検・取得経路記録はcurrent owner/claimや業務原票の独立取得ではないため、判定変更・PASS格上げなし。4部門返却の先端/path/blobと、事業51–100を対象外にした理由は[登録簿](../../sessions/registry.md)に記録。
 
 HQ `974fd7a7…` はcommit historyで58f78とa824の間の実在するHQ intermediate commitと確認できた。返却からのfetch時観測記録は保持するが、サーバー側ref logはなく fetch瞬間のpointer状態を別経路から独立確認したとは扱わない。clarify02項目4のtip確認事実と末尾の未訂正行は別々に記録。現claim、Windows原票11群/CMD1020、job receipt/audit・下流重複、商業tracker最新照合日、7日安定、後継HQ受入は未取得のまま。STOP/HOLD50維持。
+
+## 2026-12-03 JST — 本部巡回137（判定据置き）
+現行本体 feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5 に同期。02/19はPASS、本体のその他項目も変更していない。HQ巡回136・事業16–50/商業/COREの文書記録確認は、現業務原票・claim・Windows原票・job receiptの取得ではない。事業1–15の巡回137と51–100巡回137は実行中のため今回対象外。PASS格上げ・判定変更なし。根拠とtip/blobは登録簿、未取得はFINAL-v2を参照。

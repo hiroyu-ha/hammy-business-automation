@@ -478,3 +478,22 @@ clarify返却02項目4は、本文のtip確認済み記述と末尾の旧未取�
 ### ジョブ観測（2026-12-03 00:12 JST）
 
 既存7 IDをread-only再確認。6 enabled/1 disabled。51–100のID `6b05b6cd1e708191a9afb52a252cdfbe` は前回23:09 JST runのfailed記録の後、別run `f871a704-f00c-8332-b305-3ff1345c0cc6`（00:09:49予定、00:07:33開始、00:12:02完了）がcompleted、result ID一致でfailure=false。過去failed runの結果が回収できたことを意味しない。deliveryは全7件unknown、完全履歴・監査・重複照合は未取得。時刻/他ID詳細は[jobs dossier](jobs-dossier.md)・[安定台帳](../../../operations/stability-ledger.md)。
+
+## 2026-12-03 JST — 本部巡回137・限定集約
+
+基点 codex/build-out@63cd1cc475853e546adb5593caed299b5211f48b。fetch時の最新HQは af20cc66d140f05a5cf73b390bfbc9b14efe05e9、事業16–50 75151c548559fa332aa17942278fb0cb7783411a、商業 429d4e2f5efbe524349c5e863a1d8f1769e6c222、CORE 47ff0ea6aa0e3a06aefbe0ebe0012826b27636ea。各ファイル/blob、事業1–15のtip前進、事業51–100の巡回137対象外は登録簿に記録した。
+
+### 検証結果と範囲
+HQ af20は巡回136独立検証記録で、過去build-outスナップショットと部門過去tipを対象にする。ジョブ状態の記載も台帳間照合であり、HQ返却時のlive peekではない。974fd7aは58f78dfの子として実在する一方、HQ返却blob 24d08df41981e1845e450d30e74d37ca81f468b5は329行の不完全な中間版だった。後続復元後の本文で以前の検証が復元されたことと、その時点本文の欠落を分けて記録する。git ancestryだけで各部門のfetch時refを独立証明したとは扱わない。
+
+事業16–50@75151の部門自己点検はB20の本番追記方針・owner役割の文書記載、B35/44の正規受付I/O、B41/45の現status判断記録を見直したと報告する。これは部門返却の報告であり、現owner/claim・業務原票の取得済み認定ではない。商業@429dは初回追記commit参照の修正だけで、正規trackerと最新照合日は未取得。CORE@47ffはHQ巡回134の検証上限e1d1955より後の文書追記であり、現先端へのHQ独立検証ではない。Windows原票11群・CMD1020現地後続証跡も未取得。
+
+事業1–15では依頼記載61f0ac8がfetch実先端e704643880b9f99b49d40085abb3f8b5bb5e5305の祖先であることを確認したが、巡回137の結果は指示により本集約から除外。事業51–100の巡回137自己点検も実行中として除外し、今回の結果は統合していない。
+
+clarify02項目4のtip確認記載と末尾未取得行の矛盾は続いており、訂正なし。項目4のtipを今回ライブ再取得したとは扱わない。チェックリストはfeat 7c5bc367の本体に同期したまま、判定変更なし。STOP/HOLD50維持。
+
+### 現行ジョブのread-only再確認
+2026-12-03 00:26 JSTに既存7 IDをpeek。前回00:12 JST表示と同じlatest-run ID/結果で、新しいrun/result行は返らなかった。6件enabled、11月集中job 1件disabled。51–100のID 6b05b6cd1e708191a9afb52a252cdfbe のlatest表示は f871a704-f00c-8332-b305-3ff1345c0cc6 completed（12/03 00:09:49予定、00:12:02完了、failure=false）で、別IDの前回failed runの結果本文/原因は未取得。delivery statusは全7件unknown。latest-only表示で全発火履歴・下流重複を証明しない。job設定の変更・新設・再有効化・手動run・再送なし。詳しい既存7 ID・周期・表示はjobs dossier、当日観測と重複留保は安定台帳。
+
+### 未取得の継続
+現claimと各事業の権威ある原票、Windows実機原票11群/CMD1020後続状態、7件のdelivery receiptと設定監査・下流重複の独立照合、商業追跡表の正規所在と最新照合日、7日連続安定記録、clarify02項目4の訂正版、後継HQ受入証跡は未取得。閉じるにはそれぞれ権限ある台帳/owner、私的原票のmanifest、既存job管理画面と受領側receipt/destination audit、商業custodianのstatus-only照合記録、日次実測、clarify作成者の修正版commit、受入責任者の記録が必要。推測で補わない。

@@ -563,3 +563,22 @@ HQ返却のpath/blob/行数は58f78時点 `codex/returns/hq.md` blob `560c0c44de
 チェックリスト同期基準は `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。02/19=PASS、その他も既存本体どおり。今回の文書自己点検だけでは判定変更・PASS格上げなし。STOP/HOLD50維持。
 
 ジョブは00:12 JSTに既存7 IDをread-only peek。6 enabled/1 disabled。51–100の00:09:49 runは00:12:02にcompletedし、前回23:09のfailed runとは別IDである。配信receipt、設定監査、下流重複の独立照合は未取得。詳細は各台帳に記録。
+
+## 2026-12-03 00:26 JST — 本部巡回137の集約記録（対象外を分離）
+
+作業開始時に origin の全branchをfetchし、build-outは 63cd1cc475853e546adb5593caed299b5211f48b を基点として確認した。今回のGitHub実先端・返却path/blobは次の通り。HQ af20は今回の返却群より前の検証commit。各return本文は部門報告として出典帰属し、業務原票の独立取得とは混同しない。
+
+| 対象 | fetch実先端 / 返却ファイルblob | 読み取った点・適用範囲 |
+|---|---|---|
+| 経営HQ | codex/hq-return@af20cc66d140f05a5cf73b390bfbc9b14efe05e9; codex/returns/hq.md a9a669e872f633da36aa17c7f8d9baf9f00e7ca4 | 巡回136独立検証を含む。対象は過去build-outスナップショットと各部門の過去先端。ジョブの値は台帳間照合のみで、HQ作業時のlive peekではない。現行Drive原票、owner/claim、delivery/audit、Windows原票11群、商業の最新照合日は未取得。 |
+| 事業1–15（実行中につき結果対象外） | 依頼記載tip 61f0ac8a3686b6f8431b0e16d98270e3020811a6 はfetch実tipの祖先。現実先端 e704643880b9f99b49d40085abb3f8b5bb5e5305; codex/returns/businesses-1-15.md 70abad82cb406eb147689ae8b9913d379612d20a | 実branchは依頼指定SHAから先へ進んでいることをancestryで確認。巡回137の結果は集約対象外として扱い、変更内容・判断を統合しない。HQ af20の対象は96a04baまでで、61f0/e704を検証していない。 |
+| 事業16–50 | codex/businesses-16-50-return@75151c548559fa332aa17942278fb0cb7783411a; codex/returns/businesses-16-50.md ac6297ef746d8cce456e5f1cce42bce23c81e2ea | 巡回136節を実読。HQ ed372の対象を698134までと限定し、現在先端75151を検証済みとしない。部門返却は既知Drive MASTER v42/v81等を再読したと記録し、B20の追記手順・通常担当の役割記載、B35/44の正規受付I/O・claim、B41/45の現行status決定記録の不足を詳述する。外部資料の内容は部門自己報告として扱い、本集約でDrive全域や現owner/claimを独立取得したとはしない。 |
+| 事業51–100（巡回137実行中につき結果対象外） | codex/businesses-51-100-return@f8d8c4db58c80d1ce1979f93deab28ce9b26ddce; codex/returns/businesses-51-100.md 817bf73bed68dc307de41fd99a5828a15535c015 | 指示に従い巡回137の自己点検結果は今回の集約対象外。今回の結果や最新業務状態を推定・転記しない。HQ af20にもこの先端への検証はない。 |
+| 商業実行 | codex/commercial-return@429d4e2f5efbe524349c5e863a1d8f1769e6c222; codex/returns/commercial-execution.md 88ac9b7822640d1db37ae9c63c335bc2800fe3d8 | 巡回136の追加は返却本文末尾の初回追記commit参照を ec94e78c35af32831bc800a2269289e3c8e7a218 に確定する1行。正規tracker、担当者、最新照合日は未取得のまま。依頼文面の送信や案件値の転記なし。 |
+| CORE | codex/core-return@47ff0ea6aa0e3a06aefbe0ebe0012826b27636ea; codex/returns/core.md e3e7bc03d1c3831e11e61aa40ad95eeb9260841f | 巡回136節を実読。HQ巡回134の対象はCORE e1d1955と文書/空様式の整合までで、現47ff0の後続追記は対象外。返却の11原票群手順・CMD1020 BLOCKED・未取得の区分は記録として保持。実機原票11群、current owner/claim、job receipt/auditは未取得。 |
+
+HQ af20本文は、974fd7aを58f78dfの実在する直接の子とし、当時のHQ codex/returns/hq.md がblob 24d08df41981e1845e450d30e74d37ca81f468b5・329行で、以前の709行版から大きく欠落した中間状態と記録する。後続復元履歴と区別する。この説明は前回build-outの履歴記録と一致する。ただしcommit graphは当該時点のremote ref応答そのものではなく、個別fetch秒を独立に証明しない。
+
+clarify codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8 の返却02 blob 5fdb5184cf707299728e1dd0c491df254c274f7a は前回から不変。本文のtip確認事実と末尾の「項目4未取得」行の矛盾は継続し、訂正済みとは扱わない。項目4のtip事実そのものを今回ライブ再取得したわけでもない。
+
+チェックリストは feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5 を基準に据置き（02/19 PASS、その他は本体どおり）。今回の文書点検だけで判定変更/PASS格上げなし。STOP/HOLD50維持、対外送信なし、jobの変更・新設・再有効化なし。

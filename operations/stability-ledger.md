@@ -342,3 +342,6 @@ The seven-day window still needs six more consecutive daily records, actual deli
 **当日発火と結果:** peekで12/03予定の最新runは51–100の00:09:49分のみ、completed。前日の同ID 23:09 runはfailedと前回peekで記録され、その後の別runは完了したが、前のfailed result本文/原因は未取得。**重複:** 00:09 runのscheduler IDと他runは別IDだが、下流適用履歴との照合なし。重複の有無は未確認。閉じるにはdestination側のaudit/activityでrun ID・安定業務ID/idempotency key・適用時刻・duplicate/reject結果の対応が必要。**配信receipt・設定監査:** 7件とも未取得。ID別管理画面のdelivery詳細（宛先、結果、時刻、receipt/message ID）、設定/無効化auditが必要。
 
 これは12/03の当日実測一件を記録したDay 1記録で、7日連続の安定認定ではない。既存STOP/HOLD50維持、job作成/変更/再有効化/改名・対外送信なし。
+
+### Same-day recheck — 2026-12-03 00:26 JST (patrol 137)
+既存7 IDのread-only peek。前回00:12 JST時点の最新run/result IDが同じ表示で、新しいrun/result rowは返されなかった。状態は6 enabled/1 disabled。51–100 IDのlatestはrun f871a704-f00c-8332-b305-3ff1345c0cc6 completed（12/03 00:12:02 JST、failure=false）。この表示だけでは全発火履歴を列挙せず、前回failed runの原因や配信receiptも示さない。7件のdeliveryはunknown。重複はdestination側auditとの結合未実施のため未確認。これは同じ日の補助再確認であり新しい安定日として数えない。job変更・新設・再有効化・手動実行・再送なし。
