@@ -1139,3 +1139,37 @@ FINAL-v2の巡回149最終表とregistry表は、B1 `cdd87af…` / blob `642cb83
 本検証は文書差分、Git ref、commit parent、path/blobの照合であり、業務原票の確認ではない。外部Drive検索、job状態、配信、実機、owner/claimをライブ再検証していない。チェックリスト本体の判定変更・PASS格上げなし。STOP/HOLD50維持。定期jobの変更・新設・再有効化・実行・再送なし。対外送信・応募・投稿・納品なし。mainへpushしない。非公開の顧客・個人・案件情報や認証情報を公開repoへ追加していない。
 
 **やりのこしたことは？** clarify返却02の作成者による項目4の矛盾訂正と、訂正後ファイルの再確認。現claimと業務原票、Windows原票11群、job全履歴・receipt・設定audit・宛先側重複照合、商業の正規trackerと権威ある最新照合日、7日安定記録および後継HQ受入も未取得または未成立である。
+
+## 独立検証 — 巡回153（2026-12-03 JST）
+
+### 開始時ls-remote・fetch・対象ファイル
+
+開始時に`git ls-remote origin`で対象branchの先端を確認し、続けて`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`を実行。fetch後のremote先端はls-remoteと一致した。HQの開始時先端は`e2d5b7e670bf5c4d7d58ab1725272792f8c978ba`。今回対象の実測cutoffとGit tree上の返却blobは次のとおり。
+
+| 対象 | 実測先端 | 実ファイルとblob SHA |
+|---|---|---|
+| build-out | `ffa98c9535cad9c9c4a3b565f4659c8d7d1afd55` | `codex/returns/build-out/FINAL-v2.md` `46836359ddd5f0d087d35c2532f3f53a54fe39e5`; `codex/sessions/registry.md` `2c4d33513f3919dc6838e55bb742249859a165e3` |
+| 事業1–15 | `b8894c05eee1a870f41d4064b31d05dcc4a7137d` | `codex/returns/businesses-1-15.md` `9328380b92aa10cb76f1a840c9bc2c1b78f13884` |
+| 事業16–50 | `a9d19e97768a52a011cfb3869b1358a7480ea8aa` | `codex/returns/businesses-16-50.md` `cab42aa48df3ac6eb01f026ef57076f4052d5e7b` |
+| 事業51–100 | `89c68582c6a5be1bf7596bc00e6409602b9ec010` | `codex/returns/businesses-51-100.md` `302c37ef3a5331e9507b2e4ce7f44472a59375d4` |
+| 商業実行 | `9c50e0af28b7a8dfb94febac79d4c3c6d3b22236` | `codex/returns/commercial-execution.md` `5d9c0d5cae6fb400052762973079ee198e4a1264`; `codex/returns/commercial-owner-handoff.md` `13dce7435dde50fcfd40194ae0f3c042fdc760a8`; `divisions/commercial-execution.md` `bbed42afdc145e37094b62e35aee93cdbf6bf77c` |
+| CORE | `1b811c5a4a4e98a5975ba80a629cba2293026356` | `codex/returns/core.md` `e79b7c6aaa464ef1637a9e2885f2297014ea87f6` |
+| clarify-unknowns | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | `codex/returns/02-history-jobs-cmd1020.md` `5fdb5184cf707299728e1dd0c491df254c274f7a` |
+
+### build-out巡回152集約と返却先端の原典照合
+
+build-out `ffa98c95`はparent `e63912e1ad0f3bfa1be70e4c6655dbfc9ffaea5b`、subject `Aggregate patrol 152 returns and job observation`。FINAL-v2の巡回152追加とregistryのcutoff表、後着表を実読した。開始時5部門の先端・path/blobは集約側の表と各branch実treeが一致した。集約中の追加fetchでB1/B51/COREがさらに進み、registryにB1 `b8894c0` / blob `9328380b`、B51 `89c6858` / blob `302c37ef`、CORE `1b811c5` / blob `e79b7c6`が後着cutoffとして記録されていることも、各先端の実treeと照合した。B16 `a9d19e9`と商業`9c50e0a`についても、registryの先端/blob値がGit treeと一致した。
+
+返却差分ではB1がB04/B06のcurrent owner/claim・取引からrecipient receipt、job履歴/receipt/audit/重複、CMD1020全ACKを未取得とし、B16がB20 writer/claim/audit、B35/44受付I/O・receipt、B41/45 decision原票を未取得とする留保を維持。B51は限定証跡と不足を再整理しHOLD50を維持。商業は正規tracker・実担当・最新照合日を未取得とし、一般Drive owner roleと業務担当を区別。COREは様式と原票の取得役割/経路を整理するがWindows原票11群は未取得、CMD1020はBLOCKEDのまま。これらは各返却の文書記載であり、業務原票の到着や実運用状態の証拠ではない。
+
+今回の照合で確認できたのは、build-outに登録された先端/path/blobおよび部門返却文書の記載範囲。build-out自身もHQの参照照合と業務原票の取得を区別している。業務原票、current claim、jobのlive receipt/audit、Windows実機状態を独立確認していない。HQの過去検証cutoffを今回の5返却へ延長しない。build-outの過去節に残る古いcutoff記述は当時の履歴として扱い、今回の最終fetch表を現cutoffとした。
+
+### clarify項目4
+
+clarify先端は`d07cf330…`、返却02 blobは前回と同じ。本文にbranch/tipを確認した旨がある一方、末尾の未取得リストに項目4「branch名と4f72babがtipか。必要: private repo全branch/tip」が残り、対象pathの訂正後続commitもない。文書矛盾は未訂正・未解消。以前のHQ返却にあるprivate-source確認記録だけで項目4の矛盾を解消したとはしない。今回private sourceを再確認しておらず、解消の証跡はない。
+
+### 判定と境界
+
+この検証は文書・Git参照の照合であり、業務原票の独立確認ではない。チェックリスト判定変更・PASS格上げなし。STOP/HOLD50維持。定期job変更・新設・再有効化・実行・再送なし。対外送信・応募・投稿・納品なし。mainへpushしない。未取得は推測で補わない。
+
+**やりのこしたことは？** clarify返却02の作成者による項目4の訂正と修正後ファイルの再確認。各部門の現claim・業務原票、Windows原票11群、job全履歴/receipt/settings audit/宛先重複照合、商業の権威ある最新照合日、7日安定記録と後継HQ受入も未取得または未成立である。
