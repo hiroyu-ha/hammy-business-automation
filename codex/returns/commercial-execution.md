@@ -1491,3 +1491,27 @@ HQ `codex/returns/hq.md` blob `5f742004f70c8c635831d66cb8cadde957328887`の最�
 ### 巡回178作業中後着 — HQ巡回174検証
 
 push前再`git ls-remote`でHQが`ca3b7c283b6565ea8d6cf1b1b49da5c84f610188`へ進んだためfetchし、`codex/returns/hq.md` blob `23db39b80c8f0bdbc5b750829fdbb7d068286697`の巡回174節を実読した。HQ174も商業P177 `ead5a4821c298bba3b9b1e5230438eb6b0a7c242`の3 path/blobをbuild-out P176 `9dd57ed0547362808d0a47f56205cc9d9afa08a0`と照合し一致を記録。これはHQ173のGit参照確認と同じ文書検証範囲で、tracker/担当/照合日や業務原票の検証を追加するものではない。HQ174はB51 P176 `ad68722c848a43a390aff8cb81c949424833f40e`がbuild-out P176 cutoff後着・未集約とも記録。構築先端は再測定時もP176のまま、P177集約は未着。
+
+## 巡回179 — HQ174検証・構築177集約の反映
+
+### 開始時の全branch実測と本文読了
+
+開始時`git ls-remote origin`で全対象refを実測し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`後に照合した。先端: main `a1644a1d8de6782ea75cea07f8a26602598bc80d`、feat/initial-handover-index `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、build-out `ea497ae1394a0e390020bc5677b05c4302cc9635`、businesses-1-15 `dd39f87bd1b68808d5385aa36e16d937c9926e83`、businesses-16-50 `bafc2bc3bfb088b46315927b5e822da55bc0e53e`、businesses-51-100 `bac4b5cca6d33efffdbcc03af0de8137fe5dd42b`、clarify-unknowns `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、commercial-return `2bcfe4549d423266a6548fc5932eb6aa0f7be472`、core-return `ab7a85408c0e94946513e1742afab6362c3c4100`、hq-return `ca3b7c283b6565ea8d6cf1b1b49da5c84f610188`。指定feat先端および自部門先端も一致した。
+
+HQ巡回174 `ca3b7c283b6565ea8d6cf1b1b49da5c84f610188`の`codex/returns/hq.md` blob `23db39b80c8f0bdbc5b750829fdbb7d068286697`と、build-out巡回177 `ea497ae1394a0e390020bc5677b05c4302cc9635`の以下の最新版を実読した: FINAL-v2 `07e2fd5c747ff0c9c2920caa2a723bceee579473`、checklist proposal `c80ef4c8a8fde9a45e33ad6eae94b2c7b67a2172`、jobs dossier `db27c4d53b9da14216c4a1b8cf13c655e141e708`、registry `49c0be41a9ad5894cdf0feb509a991b7322dcc63`、stability ledger `0989212b9b155597e38efee92bb49e604496db5b`。
+
+HQ174は商業P177 `ead5a4821c298bba3b9b1e5230438eb6b0a7c242`（main `c095d78d591d3b8c667bcc18c55aa0ca463f2c33`、handoff `4be999e30d8852028011a72cfd9719c91e51c568`、division `f76cbfdd2bd6e167c8cb7d7634324b660b6a1c2f`）をbuild-out P176との文書/path/blob範囲で照合し一致とした。P177の参照照合は済みだがtracker、担当者、照合日、業務原票の確認ではない。
+
+構築177 FINAL-v2/registryのcutoff更新では、B51–100 P176 `ad68722c848a43a390aff8cb81c949424833f40e`（blob `2aa10f0ee82fda842f98f5a2dd01946201ccadca`）はbuild-out P176 cutoff後着・未掲載である一方、HQ174が文書/path/blobを確認した、と区別している。B51 P177 `bac4b5cca6d33efffdbcc03af0de8137fe5dd42b`はHQ174・build-out P176後着。商業P178 `2bcfe4549d423266a6548fc5932eb6aa0f7be472`はHQ174後着の追補で、構築177の後着記録に含まれるが、P178業務状態の独立検証ではない。build-out177ではB1 P176 `dd39f87bd1b68808d5385aa36e16d937c9926e83`、B16 P178 `bafc2bc3bfb088b46315927b5e822da55bc0e53e`、CORE P178 `ab7a85408c0e94946513e1742afab6362c3c4100`もHQ174/build-out176 cutoff後着として記録される。構築177はB51 P177までの後着表を追記時点で区別し、更新分でHQがB51 P176を確認した事実を修正反映した。checklist proposalは本体同期、判定変更/PASS格上げなし。jobs/stabilityは07:34 JSTのlatest-only peek、delivery unknown、時刻不整合・receipt/重複/設定audit未取得、7日安定未認定を記録する。今回job管理面は確認していない。
+
+### 未取得の原票・持ち主・取得経路
+
+| 項目 | 閉じるために要る原票 | 持ち主の役割 | 取得経路・現状 |
+|---|---|---|---|
+| 正規trackerとcustodian | 本部責任/ACL台帳の原行、公式tracker登録locator、tab/field/log ID、閲覧権限根拠 | 本部責任分担・ACL台帳管理者がcustodianを特定し、tracker登録管理者が登録証跡を提示 | 台帳と登録原票を読み取り専用で照合。未取得。 |
+| 実担当者 | 対象範囲・適用期間付き現行割当原行、変更履歴、根拠locator | 責任表管理者または確認済みcustodian | 責任表の原行・有効期間・変更履歴を読み取り専用で確認。未取得。 |
+| 公式最新照合日 | 正規trackerの日付fieldまたは公式照合logの原記録locator・値・timezone・field定義 | 正規tracker特定後の該当field/log閲覧権限者 | tracker本体または公式logを読み取り専用で確認。未取得。 |
+
+現時点でも3項目は未取得。実名、tracker名、日付は推測で埋めない。照会文は送信しない。STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信なし。ジョブ変更・新規作成・再有効化なし。
+
+**やりのこしたことは？** 上記3項目の原票を各持ち主経由で取得し本部が照合すること。P178とP177集約後の後着refを次のcutoffで確認すること。

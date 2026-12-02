@@ -656,3 +656,11 @@ tracker/custodian・実担当・公式照合日は未取得、役割と取得経
 ### 作業中後着HQ巡回174
 
 push前にHQが`ca3b7c283b6565ea8d6cf1b1b49da5c84f610188`へ進んだことを`ls-remote`/fetchで確認し、巡回174本文を実読した。HQ174も商業P177の3 path/blobと構築P176の登録一致を確認。これは文書/Git参照の照合で、業務原票・tracker・owner・照合日の独立証明ではない。B51 P176は構築P176 cutoff後着・未集約。構築P177は未着。tracker等3項目は未取得のまま。
+
+## 巡回179 — HQ174検証・構築177集約のcutoff反映
+
+開始時に全branchを`git ls-remote origin`で実測しfetch。HQ `ca3b7c283b6565ea8d6cf1b1b49da5c84f610188`、build-out `ea497ae1394a0e390020bc5677b05c4302cc9635`、commercial `2bcfe4549d423266a6548fc5932eb6aa0f7be472`を含む各先端を確認した。HQ174は商業P177の3文書ref/path/blobをbuild-out176と照合しているが、業務原票・tracker・担当・照合日の検証ではない。構築177はB51 P176についてbuild-out176 cutoff後着・未掲載だがHQ174で文書照合済み、と区別を更新。B51 P177はHQ174/build-out176後着、商業P178はHQ174後着の追補であり、P178の業務状態は独立検証されていない。
+
+正規tracker/custodianは本部責任/ACL台帳管理者が台帳原行・登録locator・権限根拠から特定する。実担当は責任表管理者/custodianが対象範囲と有効期間付き割当原行・履歴で示す。公式最新照合日は正規tracker確定後、該当field/log権限者が原記録locator・値・timezone・field定義をread-onlyで確認する。3項目とも未取得。照会文は送信しない。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし、ジョブ変更・新規作成・再有効化なし。
+
+**やりのこしたことは？** 各持ち主から3項目の原票を取得して本部が照合すること。商業P178とbuild-out177 cutoff後着の更新を次回確認すること。
