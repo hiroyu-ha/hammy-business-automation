@@ -195,3 +195,9 @@ item 08はNot retrievedのまま。その他の判定も変更なし。未取得
 HQが「51–100修正の集約漏れ」としたのは旧 `build-out@7ef49b529453bf68faf7f20f21833857ad7ab6ac` の3ファイルに対する指摘。現行 `build-out@226e0a216013fd99222af274651986bdcf7e396a` ではFINAL-v2/登録簿/本提案すべてが `businesses-51-100-return@32ebec163f727e69b933ff67178ce26bc987b5cb`（blob `def158141856c550fe9ab3c1cfbedc17af2b9f65`）を参照し、1件限定job請求とB63/B86/B96/B97のoverlay版未確定を記載している。旧指摘は現行先端で解消済み。
 
 項目状態を変える原典照合はないため、PASS格上げなし。Windows原票11群・CMD1020現地状態、job receipt/audit、current claim/owner、商業最新照合日等は未取得のまま。STOP/HOLD50維持。
+
+## 2026-12-02 JST — 巡回125のHQ/clarify-unknowns証跡（判定据え置き）
+
+HQ `codex/hq-return@28c75735777fcf31be7c4956077579bd56b49ec4`（`codex/returns/hq.md` blob `2c5fee8e38a9bfd66caa1de78d6b12bdee8f14c4`）のCORE検証詳細を記録。固定kitはHQ指定pin `2b3a9d9…` と10/10 blob一致、文書改訂はkitを変えていない。実機原票11群未取得、CMD1020 BLOCKEDのため関連判定は据え置き。
+
+別枝 `codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8` はfeat@7d2b909を基点とした2026-12-01の特別照会返却であり、未取得事項を補助記録として採用する。参照時点が古く、より新しい原典に代わる状態証拠ではない。項目判定変更やPASS格上げなし。STOP/HOLD50維持。

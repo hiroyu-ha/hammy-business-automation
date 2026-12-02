@@ -420,3 +420,32 @@ HQの「事業51–100修正が集約から欠落」は、HQが検証対象と�
 別途、現行の集約先端 `codex/build-out@226e0a216013fd99222af274651986bdcf7e396a` の3ファイルを実読・grepで確認した。`FINAL-v2.md` blob `9929330ee3af4fff18cfbc22720cd7cab434e3b4`、`checklist-proposal.md` blob `f960a25bf5749656844cc60423c96b643627f02f`、本登録簿の当該時点blob `2be3e2107b341fc49779701b93501c6ed5cdfe22` はいずれも巡回123節で `32ebec16` とblob `def15814…` を明記し、1件限定job請求と4事業の未確定overlay注記を記録している。従って旧版の指摘は現行集約で**解消済み**。FINAL-v2冒頭側にある「未反映」は旧スナップショットの記録として残り、その直後の巡回123節が後続反映を示す。判定変更/PASS格上げなし。
 
 STOP/HOLD50維持、定期job変更・新設・再送なし、対外送信なし。未取得を完了扱いしない。
+
+## 2026-12-02 JST — 巡回125: HQ CORE検証とclarify-unknowns枝の出所確認
+
+作業開始時に `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行。HQ先端 `codex/hq-return@28c75735777fcf31be7c4956077579bd56b49ec4`、`codex/returns/hq.md` blob `2c5fee8e38a9bfd66caa1de78d6b12bdee8f14c4`（459行）を全文実読した。現行の作業前集約は `codex/build-out@934eb61cf98794ee7fc8167c94b2ee545e111749`。
+
+### HQ返却で今回新たに確認したCOREの範囲
+
+HQ@28c757はCORE `codex/core-return@f3fc1c077b6cf93d30a2f8748013660d943d64fe` の改訂群を再検証した。CORE返却blobは `f9163d00be583a3548112203d630a8db85846cb5`、alignment diff `2d9ccbcdff30c2bec9cdb8e6f6069ba2339347bc`、README `3ce437a15fabe0c1950e2a9b3e9c7064e4eb02fa`、チェックリスト `bcad5e9156c747bf4db62cc17360711d7df4a17c`、検証手順 `e339f0421bf0e8584106a72fd1c3970f5a828617`、operator/HQ CSV `4d998aa3668aa15638ac1931f9bda88114643de9` / `def77d1cb7497ec347dfd158826934f8cb2f9269` を参照している。
+
+- 文書・様式の説明は整合し、固定kit 10ファイルはHQ指定のbuild-out pin `2b3a9d9f44548fdf45d7ed7ceb512c61014fcee4` と10/10 blob一致。CORE改訂commitはkit内容を変更していない。
+- `.evtx` native event原本と`.clixml`補助派生物、独立再hash可能なbytesとmanifest/attestationのみの記録、declared/computed hash・size・run/cycle・execution ID/time等の区別を維持する様式。初期statusはnot retrieved。欠落lineageや再hash不能データをPASSにしない。CMD1020はBLOCKED。
+- これは書類・様式・固定kit blobの整合検証。実機での実行や受領ではない。Windows原票11群、送付/受領、現行owner/claimおよびCMD1020の現地状態は未取得、実機手順未実行。
+
+### HQの旧build-out指摘と現行集約
+
+HQ返却中のCORE/51–100再検証は旧build-out@`7ef49b529453bf68faf7f20f21833857ad7ab6ac`を対象としていた。特に51–100修正返却の欠落指摘は旧先端の観察として区別する。次の巡回124で現行build-out@934eb61の集約は32ebec16を記録済みと実読確認している。この巡回では作業前現行build-out@934eb61のCORE記載を比較し、上記のkit 10/10 pin一致と改訂commitがkit本体を変えていないというHQ検証詳細は追加されていなかったため、今回の記録で補う。判定/PASSは変更しない。
+
+### `codex/clarify-unknowns` ブランチの出所・内容・集約扱い
+
+fetchで `origin/codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8` を確認。ブランチは初期ハンドオフの `feat/initial-handover-index@7d2b909ecaf485738f8efcc75b0e11fc13e8124d` から分岐し、照会依頼commit `8eed7044abd0752c38e08021fc1eacc5970c913e`（親7d2b909）と4返却commitを持つ別枝。4返却のcommit/blob:
+
+| 返却 | commit | path / blob | 内容と時点の限界 |
+|---|---|---|---|
+| 1–3: 16–50 | `d5095bfd27a4600e96f2a1d4b7ec1ee28101103b` | `codex/returns/01-businesses-16-50.md` / `7de2ef93f201f197e5e2778fbb2fa96b5338f559` | B35/44受付I/O・claim、B41/45の閉鎖/移管、B20本番追記方法/owner/claimはいずれも未取得。QAと本番を混同しない。 |
+| 4–6: 固定履歴/jobs/CMD1020 | `4521586881b47435b04271f9b1405ce2e7f76979`（先端d07で文書blob更新） | `codex/returns/02-history-jobs-cmd1020.md` / `5fdb5184cf707299728e1dd0c491df254c274f7a` | 固定履歴branch `aibf-handoff-20261127` とtip `4f72bab…`をAPI確認、別audit枝 `aibf-audit-20261130`を区別。7 jobの当時IDと次回予定を記すが、現在状態・完全な周期/run・7有効から6有効への変更時刻理由は未取得。CMD1020は到達可能なHQ/CORE記録ではBLOCKED後更新なし、全ACK保管先の横断確認は未取得。 |
+| 7–9: queue/B04・B06/51–100 | `b2612195f54e4c79db7402018e1ee26fbcaad86f` | `codex/returns/03-ops-research.md` / `e02a2d7d33849ec9a6a84441dc4bfaeee7191836` | queue原因行/例外は不明、B04/B06正規接続先・owner/claim未取得。B73は限定QAのみで現行仕様/owner/claim未確定。run completionはdelivery receiptではない。 |
+| 10–12: Windows/commercial/IDLE | `ccc8589c4e5fc772719e2d57dea8f46864193343` | `codex/returns/04-core-commercial-idle.md` / `b3bd2e08367619e43e9f36cb759e918d2113ca7a` | Windows原票11群はすべて未取得、商業追跡表名/所在/照合日は未取得、取得したHQ masterではIDLE定義/報告なし（HQ外不存在は未確認）。 |
+
+最後のtip更新 `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`（親ccc8589）は返却02の固定履歴箇所2行を修正し、branch APIの確認を反映。返却先端時点での作業元SHAは `8eed7044…`。依頼と返却は明示的に `codex/clarify-unknowns` の返却路にある。**本build-outの対象には補助的な履歴・未取得記録として含める**が、返却は2026-12-01/参照cutoff時点の調査であり、より後のDrive/GitHub/HQ記録より優先する最新業務状態としては扱わない。更新済み事項（例: fixed-history branch/tip）だけは同一原典refの後続証跡と突合して有効範囲を区切る。STOP/HOLD50維持、対外送信なし。

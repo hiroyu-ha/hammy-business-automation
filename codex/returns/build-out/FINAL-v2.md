@@ -372,3 +372,13 @@ HQ `codex/hq-return@322da61760a00ea220ea9ecce6d93016c1229060`（`codex/returns/h
 **時点区分:** HQが指摘した「51–100修正の集約漏れ」は検証対象 `build-out@7ef49b5` に対してのものである。現行 `build-out@226e0a2` のFINAL-v2/registry/checklist proposalは、いずれも `businesses-51-100-return@32ebec16` とblob `def15814…`、1件限定請求および4事業の未確定注記を既に記載している。よって旧集約への指摘は現行先端で解消済み。既存の「未反映」文は7ef49b5時点の履歴として読む。
 
 今回、判定変更・PASS格上げなし。STOP/HOLD50維持。未取得原典・実機証跡は未取得のまま。
+
+## 2026-12-02 JST — 巡回125: HQ CORE検証とclarify-unknowns出所
+
+HQ `codex/hq-return@28c75735777fcf31be7c4956077579bd56b49ec4`（`codex/returns/hq.md` blob `2c5fee8e38a9bfd66caa1de78d6b12bdee8f14c4`、459行）を全文実読し、旧build-out指摘と現行 `codex/build-out@934eb61cf98794ee7fc8167c94b2ee545e111749` を区別した。COREの追加検証詳細、出典、clarify branchの扱いは[登録簿](../../sessions/registry.md)参照。
+
+- **CORE `f3fc1c0…`**: HQは改訂書類・空様式の説明/手順が整合し、固定kit 10ファイルが旧pin `2b3a9d9…` に10/10 blob一致、改訂自体はkitを変更していないと確認。`.evtx`原本/`.clixml`派生物、bytes再hashとmanifest-only、run/time/hash/sizeの区別も文書に反映。これは文書・Git blob照合であり実機試験ではない。Windows原票11群は未取得、手順未実行、CMD1020 BLOCKED。
+- HQの51–100集約漏れ指摘は旧 `build-out@7ef49b5` に対するもの。後続 `build-out@226e0a2` で32ebec16の修正を反映済み（巡回124に記録）。
+- `origin/codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8` はfeat@7d2b909から分岐した、2026-12-01依頼8eed7044と4群返却の別枝。返却群は16–50特別案件、7定期job/CMD1020、queue/B04/B06/51–100、Windows/商業/IDLEの限定調査。多数の現行claim・原票は未取得のままで、固定履歴branch名/tip以外に新たな現行証明はない。
+
+このclarify返却群は**補助的な履歴/未取得証跡として登録簿に含めた**。参照cutoffは8eed7044等であり、より後の本部・部門・原典記録を上書きしない。チェックリスト状態・PASSは変更せず、STOP/HOLD50維持、対外送信なし。
