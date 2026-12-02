@@ -1111,3 +1111,42 @@ job原典は巡回140での00:47 JST観測に対する更新として、2026-12-
 STOP/HOLD50維持。対外送信なし。job変更・新設・手動実行・再送なし。mainへpushなし。判定変更なし。顧客/個人情報・認証情報・claim値を公開repoへ書いていない。
 
 **やりのこしたことは？** clarify返却02項目4の作成者訂正、B04/B06のowner・claim・注文/提供原票、job完全履歴とreceipt、CMD1020の全ACK原票・全保存先検索確認、自部門8a64453のHQ検証が残る。
+
+## 2026-12-03 JST — 巡回142 独立自己点検・HQ待ちに依存しない追補
+
+### HQ検証cutoffと構築集約cutoff
+
+開始時の明示refspec fetchでHQ `2f27fed5bc56f29fbed45d08a044dd4eb0af918d`、build-out `beb6eb2b0c36a645153f8d4a6a3d95a71a7f6ce0`、自部門 `0a07252bbb2f455b8d5cbcbfb249a898208d6516`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、source `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` を確認。いずれも巡回142依頼の指定値と一致。
+
+HQ `codex/returns/hq.md` の巡回137節を再読。HQ検証表に事業1–15の対象行はなく、1–15側の検証cutoffは同返却が以前明記した `96a04ba…` のまま。自部門巡回141 `0a07252…` はHQ対象外であり、巡回141が未pushとの依頼者報告を今回の独立検証結果と混同しない。
+
+build-out `beb6eb2…` の `FINAL-v2.md` 巡回139節、jobs dossier巡回139観測、registryを再読。巡回139集約はbuild-out `c8a5958…` 基点の00:40 JST cutoffで、自部門は巡回137 `e704643…` と巡回138 `611756b…` の部門報告までを記載。巡回139 `99fa52c…`、巡回140 `8a64453…`、巡回141 `0a07252…` は収録されず、HQ2f27も後発で対象外。部門報告の収録はHQ独立検証、原票取得、項目08の判定変更を意味しない。HQ巡回141を待たず、未取得一覧と請求経路の自己点検を続ける。
+
+### 現行原典、未取得原票・持ち主・経路
+
+巡回142でもDrive HQ/CORE masterのmetadataと本文をread-only再取得した。HQ更新 `2026-12-02T15:43:46.803Z`、CORE更新 `2026-11-30T13:04:15.223Z` で、巡回141取得時から変化なし。本文取得は成功したが、HQ master本文からB04/B06の個別現owner・claim holder・正規事業locator・注文/提供receiptを一意に結ぶ原票は確定しなかった。CORE本文もCMD1020の全対象ACKと全使用保存先を網羅した一覧/検索完了原票ではない。本文にある記載は個別取引/全件完全性の証跡に拡張しない。
+
+| 対象 | 必要な原票 | 行為の持ち主 | 具体的取得経路 |
+|---|---|---|---|
+| B04 owner/claim/接続 | 現owner・権限の割当と履歴、claim ID/holder/対象/排他/期間/状態/STOP、正規媒体接続・access監査 | HQ owner/claim台帳管理者、B04媒体account管理者（実名未取得） | HQ masterのB04専用行と変更履歴から正規台帳locatorを固定し、権限ある私的経路で割当/claim履歴と媒体access・connection auditをread-only取得。 |
+| B04注文/提供 | 商品/注文IDのイベント、資格・支払/取消/返金、正規宛先、提供版/hash、配信audit、recipient receipt/message ID | B04注文/取引記録管理者、B04媒体管理者、recipient記録管理者 | 正規台帳locatorを起点に同一注文IDの注文イベントを取得。提供イベントがある場合のみ媒体配信auditとrecipient側原本を結合する。 |
+| B06 owner/claim/接続 | B06専用owner/権限履歴、claim ID/holder/対象/排他/期間/状態/STOP、正規媒体接続・access監査 | HQ owner/claim台帳管理者、B06媒体account管理者（実名未取得） | HQ masterのB06専用行/履歴からlocatorを確定し、認可された私的経路で割当/claim履歴と接続監査をread-only取得。B04資料で代替しない。 |
+| B06注文/提供 | B06商品/注文/問合せIDのイベント、資格・支払/取消/返金、正規宛先、提供版/hash、配信audit、recipient receipt/message ID | B06注文/問合せ記録管理者、B06媒体管理者、recipient記録管理者 | B06専用locatorの確定後、同一IDの注文/問い合わせ履歴を取得し、提供イベントがある場合だけ配信auditとrecipient原本を結合する。 |
+| 項目5: 既存7 job | 各exact IDの完全run/result履歴、設定と変更audit、delivery先/状態/時刻/receipt/message ID、recipient受領、宛先側重複・適用監査 | HQ automation管理者、各recipient/destination記録管理者 | 既存IDの管理画面/API詳細・全履歴・delivery panelをread-only取得し、受領側receiptと宛先activity/audit（run ID・operation/idempotency key・適用/重複/拒否）を突合。35事業jobも今回peek可能だったが、完全履歴/receiptは未取得。 |
+| 項目6: CMD1020全ACK | 正規発行元の対象/版/宛先/時刻記録、各部門ACK原本とID/hash/発行・受領日時/状態、全保管先一覧・検索範囲/完了記録 | CMD1020正規発行元、各部門ACK保管管理者、HQ/CORE記録管理者（実名未特定） | 発行元が対象/版を固定後、各保管管理者が権限付きで実使用された全保存先をread-only横断検索し、ACK原本と一覧/hash/日時/状態/検索範囲を提出。既知の一部記録から全件を推定しない。 |
+
+### 項目4訂正状況とjobの時点観測
+
+clarify `d07cf330…` / `codex/returns/02-history-jobs-cmd1020.md` blob `5fdb5184…` は変化なし。ファイル履歴は親 `4521586…` からd07までで、後続訂正commitなし。本文にbranch/tip確認済みと記す一方、末尾未取得リストに項目4が残る矛盾はGit上未訂正。本文の過去確認をprivate source tipの今回ライブ照会やGit外修正の証拠とは扱わない。文書修正の持ち主は返却作成者で、必要な経路は矛盾行を整えた修正版commitと訂正後原典の照合。自部門から送信していない。
+
+項目5は巡回142のread-only peekを2026-12-03 01:09 JST（UTC 2026-12-02 16:09:40）に既存7 exact IDへ実施。7件全て応答し、6件enabled/1件disabled、全7件で表示されたlatest runはcompleted、各run IDとlatest result IDは一致、配信statusは全件unknown。これは一点時の最新表示であり、完全履歴、配信receipt、recipient受領、設定audit、下流重複の不存在を証明しない。状態変更・job新設・手動実行・再送はない。
+
+### 結論・境界
+
+検証済み: HQ2f27の巡回137は自部門を評価していないこと、build-out beb6の巡回139は自部門巡回138までの部門報告を含み巡回139–141は対象外であること、HQ/CORE Drive本文の現在取得時刻と範囲、clarify項目4の訂正commitなし、既存7 jobの01:09 JST時点のpeek。
+
+未検証/未取得: 自部門0a07252のHQ独立検証、B04/B06実owner/claim・権限・注文/提供原票、job完全履歴/設定audit/delivery・recipient receipt/下流重複監査、CMD1020発行元と全ACK原票/保存先完全性、clarify Git外訂正。未取得のまま維持し推測で埋めない。
+
+STOP/HOLD50維持。対外送信なし。job変更・新設・手動実行・再送なし。mainへのpushなし。判定変更なし。顧客/個人情報・認証情報・claim値は公開repoへ記載しない。
+
+**やりのこしたことは？** clarify返却02項目4の作成者訂正、B04/B06の権威あるowner/claim・注文/提供原票、既存7 jobの完全履歴・receipt/audit、CMD1020の全ACK原票と保存先完全性、自部門0a07252のHQ独立検証が残る。
