@@ -150,3 +150,19 @@ The seven-day window still needs six more consecutive daily records, actual deli
 | `6b05900f418481918dd2d08bec65ef5a` | enabled / 17:45 | `4d0771c1-421c-8323-9c5d-e5ac35fb5849`; 16:45 / 16:47:04 / 16:48:48 | completed、result ID一致、delivery unknown |
 
 6 IDの最新表示runは12/02予定枠。集中jobはdisabledで、最新表示runは11/30。peekはIDごと最新の1 runだけ返すため、本日の完全な発火数は示さない。run IDの識別はできたが、下流業務の重複有無は未確認。受領/配信receiptも全7件未取得。復旧イベントは実機/OS原票未取得のため未確認。この日の点観測は7日連続記録にならず、安定認定しない。
+
+## Day 0 同日追記 — 2026-12-02 19:17 JST（既存7 ID read-only peek）
+
+取得時刻: 2026-12-02 19:17:57 JST / 2026-12-02 10:17:57 UTC。既存7 IDを個別に再確認し、設定変更なし。発火結果本文は個人・顧客・案件情報のため転記しない。
+
+| ID | 状態 / 次回予定 (JST) | 最新run / 予定・開始・終了 (JST) | 結果 / 配送 |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | enabled / 21:00 | `f13a5222-a7c4-8329-831d-8c5c52aa6186`; 15:00 / 14:59:42 / 15:04:59 | completed; result ID一致; delivery unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | enabled / 20:09:49 | `99523b5c-49b0-8323-97fc-85759b961ca7`; 19:09:49 / 19:13:49 / 19:17:36 | completed; result ID一致; delivery unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | disabled / no next run | `5159a553-8018-8332-a65a-06faa58a1a75`; 11/30 23:00 / 23:01:48 / 23:07:57 | completed; result ID一致; 12/02 run not shown; delivery unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | enabled / 21:30 | `53bc960d-b9c0-8332-9439-fa8f57918342`; 15:30 / 15:35:00 / 15:40:57 | completed; result ID一致; delivery unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | enabled / 12/03 08:00 | `22178f02-ec7c-832b-badd-2929b36229ec`; 12/02 08:00 / 08:03:43 / 08:07:45 | completed; result ID一致; delivery unknown |
+| `6b05ba93e590819189c44d2e0b766710` | enabled / 21:00 | `1ded45f2-af98-8323-beb7-5597a0c41eba`; 15:00 / 14:59:22 / 15:01:15 | completed; result ID一致; delivery unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | enabled / 19:45 | `d6f14ef1-546c-8325-aff3-2a1982811df6`; 18:45 / 18:46:03 / 18:48:08 | completed; result ID一致; delivery unknown |
+
+六つの有効IDで今日の最新runを確認。disabledの集中jobは最新表示runが11/30。各peekはIDごとの最新runのみを返し、今日の全発火数を示さない。run IDの同一業務処理への重複適用は独立照合していない。配信receiptは全7件unknown。実機/OS原票がないため復旧イベントも未確認。この日次記録のみで7日安定と認定しない。
