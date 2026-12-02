@@ -676,3 +676,21 @@ Required closure artifacts remain: per-ID full run-history screen, schedule/time
 保存スケジュール上の周期: 16–50は日次09:00/15:00/21:00 JST（保存済み日付例外あり）、51–100は毎時、11月集中は11/30期限の毎時設定で無効、COREは日次09:30/15:30/21:30、skillは日次08:00、商業単発は日次09:00/15:00/21:00、HQ/15は毎時45分。設定値の変更監査は未取得のため、設定履歴まで確認済みとはしない。
 
 全7件のdelivery receipt・recipient受領/適用記録・全run history・settings auditは未取得。重複は独立照合不能。run IDが別々であることは宛先側重複なしの証明にならない。閉じるには各ID詳細の全run履歴（run ID、予定/開始/終了、結果状態）、設定監査履歴（周期・timezone・変更者・変更時刻）、配信詳細（宛先、delivery state、時刻、receipt/reference ID）、受領側receiptと適用/重複判定の行、およびrun IDをstable operation/idempotency keyへ結び付ける宛先システム監査を取得する。51–100の時刻差には管理画面の正規run-history時刻と補正auditが必要。新規作成・再有効化・改名・設定変更・手動実行・再送はしていない。
+
+## 巡回180 — 既存7 IDの再peek（2026-12-03 08:30 JST頃、read-only）
+
+各IDを1回peek。6件enabled/active、11月集中jobのみdisabled/finished。時間はJST。画面はlatest-onlyで、7件ともdelivery unknown。結果本文や案件個別値は転記しない。
+
+| exact ID | 状態 / 次回 | 最新run — 予定 / 開始 / 終了 | 結果表示 |
+|---|---|---|---|
+| 6b05b6f47cb88191b5a3e4d7b7536156 | enabled / 12/03 09:00 | c3b5b8f2-3ffc-8331-b861-48f003a4fccc — 12/02 21:00 / 20:58:46 / 21:01:52 | completed、run/result ID一致、failure=false |
+| 6b05b6cd1e708191a9afb52a252cdfbe | enabled / 12/03 09:09:49 | 6729d6af-f15c-8328-82e9-b3130c6717b2 — 12/03 08:09:49 / 08:10:17 / 08:14:15 | completed、ID一致、failure=false |
+| 6b0637c0d84c81918b39426079e2bdbe | disabled/finished / なし | 5159a553-8018-8332-a65a-06faa58a1a75 — 11/30 23:00 / 23:01:48 / 23:07:57 | historical completed、ID一致、failure=false |
+| 6b0613a89ce081918c5eafe9357893c6 | enabled / 12/03 09:30 | b45aece3-3484-8326-811a-2f88f4592fda — 12/02 21:30 / 21:33:15 / 21:37:07 | completed、ID一致、failure=false |
+| Automation_ef584e3760788191bc70294b263500b4 | enabled / 12/04 08:00 | 83e1c0da-3b30-8323-96d5-9457fea27f4b — 12/03 08:00 / 07:59:31 / 08:04:05 | completed、result IDがcurrent runと一致、failure=false |
+| 6b05ba93e590819189c44d2e0b766710 | enabled / 12/03 09:00 | 38266c06-2bec-832b-8776-73ec72620f1c — 12/02 21:00 / 20:58:06 / 21:00:16 | completed、ID一致、failure=false |
+| 6b05900f418481918dd2d08bec65ef5a | enabled / 12/03 08:45 | 85520698-18fc-832c-af7a-1b75d659624e — 12/03 07:45 / 07:46:05 / 07:48:29 | completed、ID一致、failure=false |
+
+周期は既存の保存schedule表示: 16–50 daily 09:00/15:00/21:00 JST（保存済み日付例外あり）、51–100 hourly、11月集中は11/30期限のhourly scheduleでdisabled、CORE daily 09:30/15:30/21:30、skill daily 08:00、商業単発 daily 09:00/15:00/21:00、HQ/15 hourly at :45。設定監査履歴は未取得なので変更者・履歴の確認とはしない。
+
+各IDの全run history、schedule/settings audit、delivery detail（宛先・状態・時刻・receipt ID）、recipient receipt/適用記録は未取得。重複は独立照合していない。閉じるには管理画面の全履歴/設定監査/配送詳細、recipient側receipt、exact run IDをstable operation/idempotency keyおよび適用・重複結果へ結ぶ宛先監査行が必要。51–100の前回表示時刻差の根拠もrun-history正規時刻/auditで確認が必要。新規作成・再有効化・改名・設定変更・手動実行・再送なし。

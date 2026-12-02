@@ -1474,3 +1474,33 @@ build-out開始先端は`576484fd630932ff38ecd8a5b43e662f62a82dd8`。詳細、�
 ### HQ後着検証（巡回179作業中・08:08 JST頃に再fetch）
 
 HQ先端がP175からP176へ進んだことを再測定で確認し、検証節を実読した。commit d98918c98c2b5f1b5f3cc9cdd66d489f7dfb01f3、path codex/returns/hq.md、blob d10a9b2246b14581776baf4d7f50071cf270b74f。HQ P176はbuild-out P178とB1 P177、B16 P179、B51 P177、commercial P179、CORE P179のGit文書/path/blob参照を検証。業務原票確認ではない。後着B1 P178・commercial P180・CORE P180およびbuild-out P179は検証cutoff後または未着として区別。
+
+## 巡回180のref・返却登録（2026-12-03 JST）
+
+開始時ls-remote/fetchで確認した実先端と実読path/blob:
+
+| 部門 | branch先端 | 実読path / blob SHA | 状態 |
+|---|---|---|---|
+| HQ | 462bf0060aea9015e9991294a0824ccb9f1e82d0 (P177) | codex/returns/hq.md / 88c241cf5ed2df462508d12b8cb7fdfd29b05ef0 | P177の43行検証節を実読。push済みのremote tipに存在し、事前報告の「未完・未push」と相違。 |
+| B1–15 | 8322a36d96ac1a8cf42ddf7b5a76100835cf8090 (P179) | codex/returns/businesses-1-15.md / 85813d1e6d82ee562c292bd469c33b1162a1e112 | 実読。現owner/claim・取引原票等は未取得。 |
+| B16–50 | 6bce4232b0ded897742589aacab670459094c177 (P180) | codex/returns/businesses-16-50.md / 17447194d5a6fb58dfedbfa702e5176e604eab98 | 実読。特別5件の現row/key・owner/claim・業務原票は未取得。 |
+| B51–100 | 22129d5cc779bcf45f09aae151c205ca7863cee2 (P180) | codex/returns/businesses-51-100-patrol180.md / f9a827729afbc675ddbcd1d42030ba33df729173 | 最小要旨を実読。P178長文本文の取得ではなく、P178は未取得。HOLD50。 |
+| 商業 | 19ef8d658df29a1d85357a22b5119a0e0fbdc469 (P181) | commercial-execution.md / f7a47703a58ba2dace1198e23168c732f06efada; commercial-owner-handoff.md / 65eea7d7a02f9981541e29d61c64715299f06d12; divisions/commercial-execution.md / 0950b2a486eeb31cca3c6a57011814142f8575da | 3文書実読。正規tracker・最新照合日等未取得。 |
+| CORE | ef5f2ba27110ab93b105aaa1ed8e74498ce03806 (P181) | codex/returns/core.md / ab1ac82a5710cc960f811f8a96ae3cb8f608238b | 実読。Windows原票11群未取得、CMD1020 BLOCKED。 |
+
+HQ P177の実refはP176 d98918c98c2b5f1b5f3cc9cdd66d489f7dfb01f3の子。P177全文検証節はbuild-out P179と各部門の先行ref/path/blobをGit文書範囲で照合する内容。未着扱いとはせず、業務原票の独立検証とは分離する。詳細と未取得一覧はFINAL-v2巡回180節。
+
+### 作業中後着tipの追加登録（08:31 JST頃）
+
+| 部門 | 後着commit | path / blob SHA | 実読結果 |
+|---|---|---|---|
+| HQ P177再送 | 150cf314692f65f2ecce27403bb0ae76d27583b7 | codex/returns/hq.md / cc7b248e775bc927a861a270f91454032d053ae4 | P177再送差分を実読。remote上に複数の検証節があり、未push/冒頭1文という説明と相違。Git文書参照検証。 |
+| B1 P180 | a7b6996ca41f92c9ff41228a7b66581227f37971 | codex/returns/businesses-1-15.md / 7136a3fb469efca0fc6b488f9de7f2b1fb9f8c0f | 実読。owner/claim・取引原票等は未取得。 |
+| B16 P181 | c4796f0f179e395df457690260f6e04dbce11664 | codex/returns/businesses-16-50.md / e55631b8b5e2913b0fa7e23461ed04b790175294 | 実読。特別5件のcurrent row/owner/claim・業務原票未取得。 |
+| CORE P182 | 6b349b2e65b50c28d21a05451917491bdb3b9755 | codex/returns/core.md / a11d5d12c6271c4a62957cebc7bf10cef46948c3 | 実読。Windows原票11群未取得、CMD1020 BLOCKED。 |
+
+商業P181およびB51 P180最小要旨は前表の先端から変化なし。これら後着文書に業務一次原票の新規取得証跡はない。build-out P179は後着時も継続して最新。
+
+### 商業実行P182の最終後着登録（08:32 JST頃）
+
+branch codex/commercial-returnが44a61668764ab89cb3034f887efd04b19dddc4b7へ進んだことを再fetchで確認し、3文書の差分を実読。main codex/returns/commercial-execution.md blob 83c89a8e46f57d38b1d4ee8abd91541117381f8f; handoff codex/returns/commercial-owner-handoff.md blob 4912cb77ad3b5f000960a76ec5227879b84889fd; division divisions/commercial-execution.md blob 99a8ab655d77e671def2aa75d73e0098b04b7baf。HQ P177/build-out P179との文書参照照合、tracker等の未取得を記録する追記であり、業務原票取得ではない。P182は両cutoff後着。

@@ -746,3 +746,13 @@ Daily firing/result collection is only a point-in-time latest-run view, not a co
 - 復旧: 今回の管理面peekはWindows/OS復旧ログを含まないため未確認。実機イベントは取得していない。
 - 操作: read-only peekのみ。job変更・新設・再有効化・実行・再送なし。STOP/HOLD50維持。
 - 7日安定: 認定しない。全発火網羅・結果回収・receipt・独立重複照合が揃っていない。
+
+### 2026-12-03 08:30 JST頃 — 巡回180時の同日追測（read-only）
+
+- 時刻・入力: 既存7 exact IDを各1回peek。6 active/enabled、11月集中job 6b0637c0d84c81918b39426079e2bdbe disabled/finished。
+- 当日発火・結果: 51–100 ID 6b05b6cd1e708191a9afb52a252cdfbe のrun 6729d6af-f15c-8328-82e9-b3130c6717b2は08:09:49予定、08:10:17開始、08:14:15終了、result ID一致・completed表示。skill ID Automation_ef584e3760788191bc70294b263500b4 のrun 83e1c0da-3b30-8323-96d5-9457fea27f4bは08:00予定、07:59:31開始、08:04:05終了、result ID一致・completed表示。この結果により08:03頃のin_progress/旧resultは後続peekで更新された。HQ/15 ID 6b05900f418481918dd2d08bec65ef5a run 85520698-18fc-832c-af7a-1b75d659624eは07:45予定、07:46:05開始、07:48:29終了、completed表示。その他4 IDのlatest結果はjobs-dossierの表どおりで、当日分がlatest表示されているとは限らない。
+- 網羅性: latest-only peekなので、12/03の全発火数・全結果回収は不明。未表示runは埋めない。
+- 配信・重複: 全7件delivery unknown。recipient receipt/適用は未取得。重複を独立照合できていない。宛先の監査行にrun ID、stable operation/idempotency key、適用日時、duplicate/reject結果が必要。
+- 復旧: 管理peekからWindows/OS復旧記録は得られず未確認。
+- 操作: read-onlyのみ。jobの変更・作成・再有効化・手動実行・再送なし。
+- 7日安定: 認定しない。全発火、結果回収、receipt、独立重複照合が未充足。

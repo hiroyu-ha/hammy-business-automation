@@ -568,3 +568,15 @@ STOP/HOLD50維持。現claim/個別原票、Windows原票11群、job receipt・�
 ### HQ巡回176の後着確認
 
 HQ P176 d98918c98c2b5f1b5f3cc9cdd66d489f7dfb01f3（codex/returns/hq.md blob d10a9b2246b14581776baf4d7f50071cf270b74f）を再fetchして検証節を実読した。build-out P178、B1 P177、B16 P179、B51 P177、商業P179、CORE P179のGit文書参照範囲での確認で、業務原票の検証ではない。作業中後着のB1 P178、商業P180、CORE P180はHQ P176 cutoff後着。判定同期は現状維持し、変更なし。
+
+## 巡回180同期（2026-12-03 JST）
+
+現行feat本体の判定同期を維持。今回読んだHQ P177、部門B1 P179/B16 P180/B51 P180要旨/商業P181/CORE P181はGit文書と取得経路の記録で、原典業務の新根拠は確認されていない。したがって判定変更・PASS格上げなし。B51 P178本文は未取得のまま。HQ P177のremote commitと内容は実在を確認したため、未着扱いにしない（事前報告とは差異あり）。詳細は[FINAL-v2巡回180](FINAL-v2.md)および[登録簿](../../sessions/registry.md)。
+
+### 巡回180作業中後着tip
+
+最終再fetchでHQ P177再送 150cf314692f65f2ecce27403bb0ae76d27583b7、B1 P180 a7b6996ca41f92c9ff41228a7b66581227f37971、B16 P181 c4796f0f179e395df457690260f6e04dbce11664、CORE P182 6b349b2e65b50c28d21a05451917491bdb3b9755へ進んだことを確認し、差分本文を読んでFINAL-v2/registryに記録した。業務一次原票の新根拠はなく、判定同期は現状維持。PASS格上げ・判定変更なし。B51 P178本文も未取得のまま。
+
+### 商業実行P182後着
+
+最後の再fetchで商業P182 44a61668764ab89cb3034f887efd04b19dddc4b7を確認し、main/handoff/divisionの3文書差分を実読してFINAL-v2/registryへ登録。tracker・owner・最新照合日の未取得を継続し、業務原典の新根拠なし。チェックリスト判定同期を維持し、PASS格上げ・判定変更なし。
