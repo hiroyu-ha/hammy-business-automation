@@ -736,3 +736,35 @@ STOP/HOLD50維持。対外送信なし、定期job変更/新規作成なし、�
 本巡回はGit文書・blob・履歴と、CORE送付セットの様式原典照合である。job peek数値はbuild-out文書と安定台帳の内部記載同士を照合しただけで、今回のライブ管理画面再観測ではない。Drive masterの現行本文、owner/claim、業務receipt/audit、商業最新照合日は独立再取得していない。Windows原票11群、7日安定記録、receipt/auditおよび独立重複照合は未取得のまま。STOP/HOLD50維持、対外送信なし、定期job変更・新設なし、判定変更なし。
 
 **やりのこしたことは？** clarify返却02項目4の末尾矛盾行訂正、各部門の未取得原票・現owner/claim・receipt/audit・商業最新照合日の権威ある取得と確認、Windows原票11群の受領後検証、7日安定記録の蓄積が残る。巡回133結果はbuild-out集約の対象外で、**未集約**。
+
+## 独立検証 — 巡回136（2026-12-03 JST）
+
+### Fetch・対象・参照
+
+作業開始時に `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行。指定先端を取得したことをremote-tracking refで確認した。今回の対象・tree上の返却file/blobは次のとおり。
+
+| 対象 | 取得先端 / 実読file・blob | 結果と範囲 |
+|---|---|---|
+| 構築 | `codex/build-out@9a6aeca41617e5c28e87d34d2cacc8a36810dae8`; `codex/returns/build-out/FINAL-v2.md` `742639970e9647eb47d7bc696bf400fbc241891f`; `checklist-proposal.md` `e2c63d703a8a12bc4030ba23430d4370a2ccc658`; `jobs-dossier.md` `5c5ba20ad0de3eae5316134ca8b3f3d5105aef51`; `codex/sessions/registry.md` `41d0282d97ad55eec9fb53ca38a9d1330bfa01aa`; `operations/stability-ledger.md` `7d75c40e3837903ff286869d96f6429a71ee85a1` | 巡回134記録・参照・時点留保を実読。既知の5c集約欠落は8cで補われ、9aの23:44スナップショットはその時点の参照範囲として時系列と整合する。下記「完全性」参照。job状態は記録文書間の照合のみで、今回のlive peekではない。|
+| 事業1–15 | `codex/businesses-1-15-return@96a04ba25917b714a3ce8740ffff6299306d5425`; `codex/returns/businesses-1-15.md` `57d31db86a85fabe8c084a6300f8736cd82c571b` | 巡回135自己点検45行を実読。請求項目・役割・read-only取得経路・未取得留保の範囲は内部で整合。Drive/私的原票の取得やowner特定を主張していない。自己点検の基準は3d8327で、HQ巡回134未到着の範囲と明記。HQ巡回134は1ffbまでを対象にしており、3d8327以降へ所見を延長しない。|
+| 事業16–50 | `codex/businesses-16-50-return@fdfcb9e04cbd73f984e6bf8f9f5fdffce9cb77db`; `codex/returns/businesses-16-50.md` `1bf1352e81f4664e029011068a61b26516d8608a` | 巡回135自己点検31行を実読。対象HQ評価を994ceaまでと区切り、Drive原典に記された範囲と未取得を分けている。今回HQはDrive master本文を再取得していないため、B20/B35/B44/B41/B45の業務原票の内容は独立確認済みとしない。|
+| 商業実行 | `codex/commercial-return@a5543e662f8dbe11cdd64d252088ad3a2f545675`; `codex/returns/commercial-execution.md` `2e6b893d9e7c95c737de111f161bfe9b7c682474` | 変更は巡回135の初回commit SHAを「後続記録」から`5bb54b23ccd6fccc18b2b219b3f4ba4a3f642e0b`へ置換する1行。5bbはa554の祖先で、参照は正しい。商業master/正規tracker・最新照合日は今回再取得していない。|
+| CORE | `codex/core-return@3ed93c7df34e3e8ca1e229a07930dbb80c8fba6e`; `codex/returns/core.md` `ea6df4292578a854255ac76af4353beea37d0c31` | 巡回135自己点検52行を実読。2fe977の親子関係と、11群一覧 `core-windows-send-set/06-HQ未取得原票_担当取得経路一覧.md` blob `40e2f21bb043f6a9c197d78e1ef4ac399cfe1cef` をtreeで照合。受入手順・様式・未取得の文書点検を実施した記録であり、Windows原票・live job・owner/claimを取得した証拠ではない。|
+
+COREが参照する同一treeの公開手順・様式も確認した: `01-windows-operator-pack.md` `9123175be6729ba9072c14ee97a1dd14d8a4828c`、`02-改訂版-HQ受入チェックリスト.md` `449187aaddcec09a88c8cedcc52e3bafaf05df54`、`03-返却様式.csv` `4d998aa3668aa15638ac1931f9bda88114643de9`、`04-HQ受入記録様式.csv` `def77d1cb7497ec347dfd158826934f8cb2f9269`、`05-HQ本部受入検証手順.md` `e339f0421bf0e8584106a72fd1c3970f5a828617`、`07-HQ最終確認表-群1-7-10.csv` `17fdc894719dcafd89f614b9fe8736c00b5e48a4`。返却内の「様式自己点検」と原票未取得の区別は一致する。
+
+### build-out完全性とHQ `974fd7a` の切り分け
+
+前回5c325dbについての懸念は、23:16と記されたregistryより新しいcommitを含むのに厳密な取得cutoffが不明だった点。8c91268はHQ `10f6ea4…` を含み、HQの作成時刻23:19:50 JSTは同集約registryの23:27より前で、当該HQ欠落は後続snapshotで補われた。9a6aecaのregistry/FINAL-v2は集約開始を23:44 JSTと記録し、HQ参照を`58f78df…`とする。HQ履歴では58fのcommit時刻が23:34:03、次の`974fd7a7ca21efdee3f3dc88868c3b6d354819a7`が23:48:17であり、9aの記載時点と参照先は時系列上整合する。したがって**過去5cの既知欠落は8cで解消し、9aは記録された23:44 snapshotとして整合**と判定する。remote側のfetch/ls-remote生出力はregistryに添付されていないため、command outputそのものの独立再確認まではしていない。
+
+部門返却が記したHQ `974fd7a` は未知のcommitではない。完全SHA `974fd7a7ca21efdee3f3dc88868c3b6d354819a7` は58fの直接の子で、現HQ先端`ed372ac026aec5f7806d254e6cad7497e07002d9`の祖先である。これは23:44の9a snapshotより後に作られた中間commitで、参照prefixの食い違いは時点差と整合する。ただし974のtreeにある`codex/returns/hq.md` blob `24d08df41981e1845e450d30e74d37ca81f468b5` は329行で、58f時の709行から大きく欠落していた。次の`a824b23ebce1ff8141f9d7816efa33fea124d991` (23:48:58; blob `a02ba83ebc71a860839225d59d8e2693fc4a4bbc`, 482行)を経て、`ed372ac…` (23:49:43; blob `31dba1a67ad784c87294eef7d4e75e4952010e25`, 738行)で全記録が戻った。したがって974は実在する中間refだが、その時点のHQ返却本文は不完全で、完全な根拠として使わない。部門側のfetch秒は返却文書に記録されていない。コミット時刻からは974がbranch tipだった可能性区間（23:48:17–23:48:58 JST）は確認できるが、各部門の観測が実際にその区間だったかは特定不能。|
+
+今回対象外と指定された事業51–100の巡回135自己点検は、fetchでbranch先端 `f8d8c4db58c80d1ce1979f93deab28ce9b26ddce` とcommit subjectまでを確認したが、返却本文・差分は読まず独立検証していない。build-out 9aにある巡回134時点の51–100返却と混同しない。
+
+### clarify返却02項目4・未取得・境界
+
+clarify `codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8` の返却02はblob `5fdb5184cf707299728e1dd0c491df254c274f7a`で前回と同じ。本文のtip確認記載と末尾項目4の未取得行の内部矛盾、作成者訂正未実施を継続記録する。以前確認されたtip事実と文書矛盾を分離し、今回外部branchや原票の再確認をしたとは扱わない。項目5/6、owner/claim、Windows原票11群、job receipt/audit・下流重複、商業tracker最新照合日、7日安定は未取得のまま。
+
+build-outへの巡回136結果は**未集約**。チェックリスト判定変更なし。STOP/HOLD50維持、対外送信なし、job変更・新設・再有効化・再実行なし。
+
+**やりのこしたことは？** clarify返却02項目4の末尾矛盾行を作成者が訂正し、その後の原典で確認すること。Drive/私的業務原票、owner/claim、Windows原票11群、各jobのreceipt/audit・下流重複、商業tracker最新照合日、7日安定の取得と確認、巡回136結果のbuild-out集約が残る。事業51–100巡回135の自己点検は今回対象外。
