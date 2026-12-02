@@ -227,3 +227,15 @@ clarify-unknowns返却02の本文と未取得一覧の内部矛盾は残る。�
 最新ref/path/blob: HQ `10f6ea4a0b30d7cdfb193dedd007e22ffa477a51` / `hq.md` `8a135eee34e1da72d1f6dc3533d4107f63154c7d`; 1–15 `881ca6c5579a0e79f766600a9c59f4fa07ab4a6c` / `businesses-1-15.md` `3475aa616bbb7f22708425bcc40eae4d28278138`; 16–50 `994cea03270f7c375df68a7eade68ff9124703ac` / `businesses-16-50.md` `3c63ef0fccdffc2b392ec581aed829f0bcf585c5`; 51–100 `aa6b4559cb0f59db4dbf5596e15641a34832a59e` / `businesses-51-100.md` `cd4baee1acf0f4e5c40d2fec745697ad1ecc34d8`; commercial `b4190d2d83b6b47ec3e7bade6678066d74177d03` / `commercial-execution.md` `2a347cd966c09891988d52b10f1d3c2274c65e07`; CORE `9f87cc829d5dd8fe12bf485d0c23a10831c314c2` / `core.md` `edd455c24aa2acbdfc843247f4499ad697838be9`。HQ巡回132の検証カットはこれら最新tipより前。証拠の境界は[登録簿](../../sessions/registry.md)に記載。
 
 clarify返却02項目4は「tip確認済みの事実」と「末尾の未訂正行による文書矛盾」を分離して維持。訂正は未取得/未反映。STOP/HOLD50維持。
+
+## 2026-12-02 23:44 JST — 巡回134同期（判定据え置き）
+
+本体参照 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` では02=PASS、19=PASS、その他18項目も提案と一致する。巡回134のHQ/部門返却は文書検証、範囲・完全性の留保、取得経路の更新であり、現在claimや権威ある業務原票取得を示さないため、項目判定の変更およびPASS格上げはない。
+
+根拠となる最新返却先端/blob: HQ `58f78df2e40a7eb998b957cbe9469b360fd6e3cd` / `codex/returns/hq.md` `560c0c44dea31bff2d993170cef1ae65ccfadfb5`; 1–15 `1ffb5124bbb695123ccf9d168c0bcb9f43382194` / `codex/returns/businesses-1-15.md` `33941e670aaa082782be66586bbb811115d79140`; 16–50 `698134f6371903f230b7f71aadb5aad4ec3b233b` / `codex/returns/businesses-16-50.md` `3473762bc7d02edd0897db1fa449c5d49a8dcb8d`; 51–100 `0aa96a4e74daeb0b1306241da64982712dd490d8` / `codex/returns/businesses-51-100.md` `614485bcd84f4e3aedc2c9e8a0f9f832501b953b`; commercial `cb5e1836937054029ea1a549342d269b0e0089d2` / `codex/returns/commercial-execution.md` `75b8677f1c033d25358ec766cd4c816f4f0b1d93`; CORE `e1d19556742c535315827fb1ee661d49613b059b` / `codex/returns/core.md` `cce4e7d05d6f9059c9e8c69d04992bb33951d8a1`.
+
+HQ所見: 旧build-out `5c325db…` 内の指定blobは実在し参照一致したが、一覧作成時刻後に作られたcommitが含まれ、厳密な取得cutoffが特定できず、当時集約した全最新情報の完全性は未確定。今回は提示された先端をfetch/ls-remote照合し直した。clarify02項目4はtip本文の確認事実と末尾の未訂正行を別記し、矛盾解消扱いにしない。現claim、Windows原票11件、job receipt/audit・下流重複、商業tracker最新照合日、7日連続安定、clarify訂正、後継HQ受入は未取得のまま。STOP/HOLD50維持。
+
+### ジョブ観測の追記 — 2026-12-02 23:41 JST
+
+既存7 IDの再peekで6 enabled/1 disabled。51–100の最新runは23:39:52 JSTにfailed、latest result欄は前run IDのまま。配信receipt・設定監査・重複の独立照合は未取得。これは項目の原典未取得を閉じないため、チェックリスト判定は本体どおり据え置く。詳細は[job dossier](jobs-dossier.md)・[安定台帳](../../../operations/stability-ledger.md)。

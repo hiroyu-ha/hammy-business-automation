@@ -514,3 +514,27 @@ HQ `10f6ea4…` は巡回132で前回の5部門SHAを列挙し、各比較結果
 clarify返却02: 現先端 `codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、返却02 blob `5fdb5184cf707299728e1dd0c491df254c274f7a`。本文で `aibf-handoff-20261127` のtip=`4f72bab9b7389f6a0d242f4a01ab73cb4ef187c3` と別audit branchのtipを確認済みとする事実は保持。一方、末尾未取得リストの「4: branch名と4f72babがtipか」は文書から削除/限定されておらず、記録矛盾・訂正未実施を別に保持する。項目5/6は未取得。送信有無はGitHub上の記録を超えて一般化しない。
 
 チェックリスト提案は `feat@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` に同期。今回返却は文書検証・依頼/自己点検の更新であり、原典に基づく項目閉鎖はないため判定変更・PASS格上げなし。現claim、Windows原票11件、既存jobのreceipt/監査、商業tracker最新照合日、7日安定、clarify02項目4訂正は未取得。STOP/HOLD50維持、job変更/新規作成なし、対外送信なし。
+
+## 2026-12-02 23:44 JST — 巡回134・HQ検証と6件の返却先端を集約
+
+作業開始時に `git fetch origin --prune` を行い、指定されたHQ・5部門・clarify・feature各branchを明示fetch。さらに `git ls-remote` で指定SHAとリモート先端を照合した。集約直前のbuild-out先端は `8c91268fa8c417a5cc5130ea5296cf2a88e4f052`。返却ファイルは各指定commitのtree path/blobと親先端以降の差分を実読した。
+
+| 対象 | GitHub先端 / 実読ファイル・blob | 巡回134で確認したこと・検証範囲 |
+|---|---|---|
+| 経営HQ | `codex/hq-return@58f78df2e40a7eb998b957cbe9469b360fd6e3cd`; `codex/returns/hq.md` blob `560c0c44dea31bff2d993170cef1ae65ccfadfb5` | 巡回133の独立検証。構築側 `5c325db…` の部門参照SHA/blobは一致した一方、registry時刻23:16の後にできた部門commit/ HQ返却を含むため、取得cutoff・集約の完全性は未確定と指摘。現行feat checklist02/19 PASSと提案表の状態一致を文書・blob上で確認。Drive原票・実業務は検証対象外。巡回133のbuild-out集約はHQの検証対象外として未集約扱い。|
+| 事業1–15 | `codex/businesses-1-15-return@1ffb5124bbb695123ccf9d168c0bcb9f43382194`; `codex/returns/businesses-1-15.md` blob `33941e670aaa082782be66586bbb811115d79140` | 巡回133追記を読了。HQ@10f6の対象はfc8035までで、881ca6以後は未検証。clarify項目4のtip事実は現先端d07本文の記述で確認する一方、末尾の旧未取得行は残り訂正未実施。B04/B06のcurrent owner/claim、注文/宛先/receipt等は未取得。今回1ffb512の追記はHQ未検証。|
+| 事業16–50 | `codex/businesses-16-50-return@698134f6371903f230b7f71aadb5aad4ec3b233b`; `codex/returns/businesses-16-50.md` blob `3473762bc7d02edd0897db1fa449c5d49a8dcb8d` | 巡回133追記を読了。HQ@10f6は007b978までの文書差分のみを範囲限定で確認し、現行原票・owner/claim・状態判断を認定していない。MASTER v42/v87/v79について返却に記された区分を記録するが、今回Drive原本を独立再取得していない。B20 writer/owner/claim・本番書込audit、B35/44の正規I/O/receipt、B41/45のstatus/判断原票は未取得。698134f以後の追記はHQ未検証。|
+| 事業51–100 | `codex/businesses-51-100-return@0aa96a4e74daeb0b1306241da64982712dd490d8`; `codex/returns/businesses-51-100.md` blob `614485bcd84f4e3aedc2c9e8a0f9f832501b953b` | 巡回133追記を読了。HQ@10f6の文書範囲の一致は1e598までで、現行aa6bを含まない。B63/86/96/97のoverlay原票・revision・適用判断・owner/claim、50事業の状態原典は未取得。HOLD50維持。今回0aa96a4の追記はHQ未検証。|
+| 商業実行 | `codex/commercial-return@cb5e1836937054029ea1a549342d269b0e0089d2`; `codex/returns/commercial-execution.md` blob `75b8677f1c033d25358ec766cd4c816f4f0b1d93` | 巡回133追記を読了。HQ@10f6の検証対象はe4f531まで、商業の正規tracker・現owner・最新照合日やbuild-out本文を検証していない。正規trackerと最新照合日、権限ある担当者回答は未取得。依頼は未送信。今回cb5e183の差分はHQ未検証。|
+| CORE | `codex/core-return@e1d19556742c535315827fb1ee661d49613b059b`; `codex/returns/core.md` blob `cce4e7d05d6f9059c9e8c69d04992bb33951d8a1` | 巡回133追記を読了。HQ@10f6はCORE@7c283の手順/空様式までを確認し、9f87ccとそれ以後は検証範囲外。CMD1020 BLOCKED、Windows原票11群未取得、owner/claim・job audit/receipt未取得。今回e1d195の文書/様式再点検は自己点検でありHQ独立検証ではない。|
+| clarify-unknowns | `codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8`; `codex/returns/02-history-jobs-cmd1020.md` blob `5fdb5184cf707299728e1dd0c491df254c274f7a` | 現先端返却02の本文はbranch/tip確認済みとするが、末尾未取得一覧に項目4が残る。tip確認という事実と文書内の未訂正矛盾は別の状態として記録。訂正commitなし。|
+
+**完全性の切り分け:** HQの指摘は旧集約 `5c325db…` の取得時点について、個々の記載SHA/blobが実在して一致することと、作業時点の全最新返却を取り込んだことは別で、後者のcutoffが証跡上不明確という意味。既に存在した `8c91268…` を含む当該期間の過去集約全体が完全だったと遡及認定しない。今回の巡回134では指定された6 source branchの先端を `ls-remote` とfetchで照合し、返却blobをtreeで確認してこのコミットに記録した。これは指定対象に対する本集約の根拠で、リポジトリ内の他の全branch・未提示原票まで網羅したとの主張ではない。
+
+Checklist提案は `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` の本体状態に同期し、項目02=PASS・19=PASS、他18件も本体どおり。今回、判定変更・PASS格上げなし。STOP/HOLD50維持、job変更・新規作成・再有効化・改名なし、対外送信なし。
+
+**未取得:** current claimおよび各部門業務原票、Windows原票11群/CMD1020現地状態、7 jobの配信receipt・設定監査履歴・下流重複照合、商業trackerの正規所在/owner/最新照合日、7日連続安定、clarify項目4訂正、後継HQ受入。閉鎖には各項目に対応する権威原典・管理画面・ownerの記録を必要とする。詳細は[FINAL-v2](../returns/build-out/FINAL-v2.md)と[jobs dossier](../returns/build-out/jobs-dossier.md)。
+
+### 当日ジョブ状態の再確認（23:41 JST）
+
+既存7 IDをread-only peek。6 enabled/1 disabled。12-02最新表示は5 ID分、4件completed・51–100のrun `035c2b1d-af74-8327-9cb2-356e3f378c74` はfailed。最新result欄は別run IDを指すため成功結果を今回runへ転用しない。delivery/receipt・設定監査・下流重複照合は未取得。詳細はjobs dossierとoperations stability-ledger。jobの作成・再有効化・変更なし。

@@ -427,3 +427,28 @@ HQ巡回132の独立検証は、前回指定されたB1–15@fc8035、B16–50@0
 **clarify返却02項目4:** `codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8` の本文はhandoff branch/tip確認済みとする。確認事実は記録済み。一方、末尾未取得リストの項目4は残り、文書訂正は未取得/未反映。2つの状態を分けて記録し、矛盾解消とは扱わない。
 
 **判定・未取得:** `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` のチェックリストに同期した提案状態を維持し、判定変更・PASS格上げなし。現claim、Windows原票11件、既存job配信receipt/設定監査、商業tracker最新照合日、7日安定、clarify02項目4訂正は未取得。各々の閉鎖には現owner/権威原典、Windows担当者の私有原票、既存IDの管理画面receipt/audit、商業ownerによる正規tracker照合記録、日次実測、clarify返却作成者による一貫した文書訂正が必要。STOP/HOLD50維持、対外送信なし、job変更/新設なし。
+
+## 2026-12-02 JST — 巡回134・HQ完全性所見と6返却の集約
+
+作業開始時にoriginをfetchし、指定6返却branchを明示fetch後、`ls-remote` で各指定先端を確認。集約直前の `codex/build-out` は `8c91268fa8c417a5cc5130ea5296cf2a88e4f052`。各返却ファイルのtree blobと前回先端からの差分を読んだ。全ての先端/path/blob/読取範囲は[登録簿](../../sessions/registry.md)に記録。
+
+HQ `58f78df2e40a7eb998b957cbe9469b360fd6e3cd` は、前回 `5c325db…` にある部門SHA・blob参照自体は一致すると確認した一方、23:16 JSTのregistry行より遅いcommit等があるため、当時どの時点までfetchし集約したかを証明できず、**過去集約の取得時点の完全性は未確定**とした。これは参照blobの不一致を意味しない。HQは巡回133集約そのものを検証対象外として未集約扱い。今回の巡回134は指定したHQ・5部門の先端をfetch/ls-remote照合し、tree上の返却blobおよび各差分を確認して本ファイル群に記録した。過去の完全性を遡及認定せず、他branchや未提示原票まで完全網羅したとも主張しない。
+
+| 部門 | 今回の記録と現在の限界 |
+|---|---|
+| 経営HQ | 巡回133で旧build-outの時点完全性を未確定と指摘。チェックリスト項目02/19 PASSおよび提案との状態一致は確認。ただしDriveの業務原票は検証対象外。今回指定のHQ返却そのものを別HQが検証した記録ではない。|
+| 事業1–15 | HQ@10f6はfc8035まで。今回先端1ffb512の追加差分は未検証。clarify02項目4のtip確認事実と末尾未訂正行の矛盾を分け、訂正未実施。B04/B06現owner/claim・注文/宛先/receipt未取得。|
+| 事業16–50 | HQ@10f6は007b978までの文書差分を範囲限定で確認。Drive MASTER v42/v87/v79の内容は部門返却に記された観測として記録し、この巡回では原本を独立再取得していない。B20 writer/owner/claim/audit、B35/44正規I/O、B41/45状態判断原票は未取得。現先端698134f以後はHQ未検証。|
+| 事業51–100 | HQ@10f6の文書範囲は1e598まで。B63/B86/B96/B97の原票・履歴・owner/claim、50事業状態原典は未取得。現先端0aa96a4以後はHQ未検証。HOLD50維持。|
+| 商業実行 | 正規tracker・現owner・最新照合日は未取得。HQ@10f6はe4f531までの文書を対象とし、現先端cb5e183およびtracker原典を検証していない。依頼文は未送信。|
+| CORE | HQ@10f6の文書/空様式対象は7c283まで。現先端e1d195の自己点検を独立検証済みとはしない。Windows原票11群未取得、CMD1020 BLOCKED、job audit/receipt・現owner/claim未取得。|
+
+**clarify返却02項目4:** `codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8` の本文には `aibf-handoff-20261127` tip確認の記載がある。一方、同じ返却02の末尾未取得一覧に項目4が残る。tipの事実確認は維持し、文書矛盾と作成者による訂正未実施を別に記録する。項目4全体を未確認とも、矛盾解消済みとも扱わない。
+
+判定変更・PASS格上げなし。本体同期は `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`（02=PASS、19=PASS、他は本体どおり）。STOP/HOLD50維持。
+
+未取得と閉鎖に必要な情報源: current claim/ownerと各ライン業務原票（権限ある現owner・台帳・正規システム履歴）、Windows原票11群/CMD1020（実機担当者が回収したmanifest付き原票）、7既存jobの配信receiptと設定監査（ID別管理画面・recipient receipt）、下流重複（権威ある書込先のrun ID/idempotency key対応監査）、商業追跡表の最新照合日（正規tracker ownerの照合欄/公式ログ）、7日安定（連続日ごとの実測）、clarify02訂正（作成者の修正版commit）、後継HQ受入（HQ受入者の証跡）。安定台帳の23:41実測とジョブ別run結果は各台帳に記録し、7日安定とは認定しない。
+
+### ジョブ再確認の更新 — 2026-12-02 23:41 JST
+
+既存7 IDをread-onlyで再確認。6件enabled、11月集中job1件disabled。12/02の最新表示は5 ID分（うち4 completed、事業51–100 ID `6b05b6cd1e708191a9afb52a252cdfbe` のrun `035c2b1d-af74-8327-9cb2-356e3f378c74` は23:39:52にfailed）。このfailed runのIDとlatest result欄の前run ID `d14d2278-8940-8330-a4e9-9de8359fd6fe` は異なる。前runの成功をfailed runの結果とみなさない。peekは全履歴ではない。7件の配信receipt/設定監査と下流重複照合は未取得。記録は[job dossier](jobs-dossier.md)と[安定台帳](../../../operations/stability-ledger.md)。
