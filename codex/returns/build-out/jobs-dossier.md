@@ -347,3 +347,11 @@ latestはpeekが返した最新表示で、全発火を網羅するとは限ら�
 ## 巡回156 — 2026-12-03 03:35 JSTの再照会
 
 前回と同じ既存7 exact IDをread-only照会。全7件で応答は `Action completed.` のみ、構造化された設定・runデータは取得できなかった。従って現状態・周期・最新run・当日発火/結果はいずれも本照会から確認不能。発火なしとは言えない。前回03:07/03:10 JSTに記録した具体値は履歴として保持するが、現在値へ読み替えない。個々のIDと必要な管理画面取得物は上記巡回155表の通り。receipt、全run history、settings audit、宛先側重複照合が未取得。ジョブ変更なし。
+
+## 巡回157 — 2026-12-03 03:44 JSTの再照会
+
+既存7 exact IDにread-only `automations_peek(jawbone_id)`を各1回実行したが、全応答が `Action completed.` のみ。IDの有効状態、周期、latest run/result、当日発火/結果はこの照会では取得できない。発火なしとは解釈しない。過去03:07/03:10 JSTの具体表示は履歴記録として保持し、現在値へ更新しない。receipt・全run history・設定監査・宛先側重複auditは未取得。詳細に必要な管理画面取得物と各7 exact IDは巡回155節の表を参照。ジョブ操作なし。
+
+### 巡回157・作業中の7 ID再照会（2026-12-03 03:44 JST相当）
+
+7 exact IDをread-onlyで再照会。7件とも `Action completed.` のみで詳細payloadなし。今回も状態・周期・latest run・当日発火結果を取得できない。過去peek値を現在値として使わない。発火なしとは判断しない。全run history、delivery/recipient receipt、settings audit、宛先側重複・拒否auditは未取得。必要な取得画面は巡回155/156節の各ID別リストと同じ。ジョブの設定操作・手動実行なし。

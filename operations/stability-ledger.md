@@ -498,3 +498,17 @@ The seven-day window still needs six more consecutive daily records, actual deli
 - **配信/復旧:** delivery receipt・recipient受領・settings audit未取得。復旧の有無もこのpeekでは観測できず未確認。
 - **変更:** 新規作成・再有効化・変更・改名・手動実行・再送なし。STOP/HOLD50維持、対外送信なし。
 - **7日判定:** 本日は状態/run証跡を取れておらず、安定日として数えない。7日連続記録は未成立。
+### 2026-12-03 03:44 JST — 巡回157・当日ジョブ再照会（状態取得不能）
+
+- **入力/実測:** 既存7 exact IDにread-only peekを実施。全件、詳細を含まない `Action completed.` 応答。現在状態やrun実測値は取得できず、古いpeek値を再利用していない。
+- **当日発火・結果:** 確認不能。未発火とは扱わない。管理画面の各ID全run historyでscheduled行、run ID、開始/終了、status/resultの提示が必要。
+- **重複/配信:** 宛先側業務key/idempotency keyによる独立照合なし。receiptとsettings auditも未取得。
+- **復旧/変更:** 復旧の有無はこの応答から判定不能。ジョブの作成・変更・再有効化・手動実行・再送なし。STOP/HOLD50維持、対外送信なし。
+- **7日判定:** 本日、ジョブrunの実測を得られず、安定日として数えない。7日連続記録未成立。
+### 2026-12-03 03:44 JST — 巡回157・再照会
+
+- **実測:** 既存7 exact IDのread-only peekを実施。全件 `Action completed.` のみで構造化された設定/run情報なし。現状態は実測不能。以前のpeek値を現在値として流用しない。
+- **発火/結果:** 当日runの有無・ID・結果は確認不能。未発火とは言えない。管理画面の全run historyでscheduled row/run ID/start/end/status/resultを取得する必要がある。
+- **重複/配信:** 宛先側key照合・delivery receipt・settings audit未取得。
+- **復旧/変更:** 復旧状態は本照会から不明。作成・変更・再有効化・実行・再送なし。STOP/HOLD50維持、対外送信なし。
+- **安定判定:** run証跡なしのため本日を安定日として数えない。7日連続記録未成立。

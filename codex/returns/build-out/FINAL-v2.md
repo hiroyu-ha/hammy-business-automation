@@ -937,3 +937,36 @@ HQ検証の対象cutoffと今回の各部門先端を分けて記録した。B16
 ### 残る未取得・未成立
 
 現owner/claimと部門の各一次原票（B04/B06、B20、B35/44、B41/45、B63/86/96/97、B73等）、Windows原票11群とprivate transfer許可、CMD1020全ACK（BLOCKED維持）、全7 jobの全run history・delivery receipt・settings audit・宛先側重複照合、商業正規trackerと最新照合日、clarify項目4作成者訂正、7日連続安定記録、後継HQ受入が未取得または未成立。取得には該当管理画面の全履歴/監査/receipt、権威原票custodianの許可付き記録、または作成者の訂正commitが必要。STOP/HOLD50維持。
+
+## 巡回157 集約（2026-12-03 JST）
+
+開始時 `git ls-remote`・fetchでbuild-out `a62695989147fa3b30108691eb95bf14459ebb3f`、HQ `7e5b03c47dc968ac9bdda7e600a9304b50d64c1d`を確認。HQは巡回155検証のままで新しい先端なし。5部門の最新先端を実読し、path/blobはregistryに記録。
+
+- **事業1–15 `7902921b…` / blob `30967466…`:** 旧`5a73b55`の後続自己点検。clarify項目4の訂正なし。B04/B06の現owner/claim・注文からrecipient受領までの原票、7 jobの完全履歴/receipt/audit/宛先重複、CMD1020全ACKは未取得。
+- **事業16–50 `61265749…` / blob `2f6078b5…`:** B20/B35/B44/B41/B45のcurrent claim、named owner、一次原票は引き続き未取得。B41/45は権限者のdecision recordなしに状態を判定しない。
+- **事業51–100 `5326d0c6…` / blob `7140a165…`:** `075fb82`後続自己点検。全50件の最新item08一次record、B63/B86/B96/B97完全履歴・適用・owner/claim/QA、B73現行spec/deploy/claim/I/O/受入は未取得。HOLD50維持。
+- **商業実行 `f66c5acb…`:** 主返却 `0dec150f…`、handoff `c51628a…`、division `d8a029c…`。master v35と候補Sheetの範囲検索記録を追加したが、正規tracker、custodian、実担当割当、公式最新照合日は未取得。照会文は未送信。
+- **CORE `cb47d8be…` / blob `bc818e08…`:** 旧cutoffと群別権威source/アクセス許可・Windows原票11群未取得を再点検。CMD1020 BLOCKED。今回返却もHQ検証・build-out旧cutoff後着。
+- **HQ `7e5b03c…`:** 巡回155検証のまま。対象cutoffは前先端の文書/path/blob確認に限られ、今回の新部門SHAを検証済みとはしない。
+
+判定変更/PASS格上げなし。STOP/HOLD50維持。対外送信なし、job変更・新設・再有効化なし。
+
+### ジョブ・安定台帳の再照会
+
+2026-12-03 03:44 JST相当、既存7 exact IDをread-onlyで各1回照会。全件 `Action completed.` のみでID/設定/run詳細は取得できなかった。現状態、当日発火・結果は確認不能で、発火なしとはいえない。03:07/03:10の旧peekは履歴値としてのみ保持。全履歴、receipt、settings audit、宛先側重複照合は未取得。7日安定記録未成立。
+
+### 未取得・未成立
+
+各事業のcurrent owner/claim・原票（B04/B06、B20、B35/44、B41/45、B63/86/96/97、B73など）、Windows原票11群とアクセス/転送許可、CMD1020全ACK、7 jobの全run history/receipt/settings audit/recipient重複audit、商業trackerと公式最新照合日、clarify項目4訂正、7日連続安定、後継HQ受入は未取得または未成立。原票custodian・管理画面・作成者訂正commit・日次run証跡が必要。
+
+### 巡回157の追加到着分 — 最終fetch cutoff
+
+初回読了後、再fetchで4部門の先端が進んだため追加差分を実読し、先の巡回157表を以下へ更新する。HQは `7e5b03c47dc968ac9bdda7e600a9304b50d64c1d` のまま。追加fetch cutoffの完全なSHA/path/blobはregistryの「作業中再fetch」表を参照。
+
+- **事業1–15 `63b661c4…` / blob `36f7a877…`:** 巡回157自己点検。HQ `7e5b03c`・build-out `a626959`の対象は旧`5a73b55`。B04/B06現owner/claim、注文→受領の原票、job履歴/receipt/監査/重複、CMD1020 ACK未取得。
+- **事業16–50 `b2e9d42c…` / blob `d3ed3a3…`:** 巡回157の5件再照合。current claim/named ownerとB20 writer・本番audit、B35/44受付からreceipt、B41/45権限者decisionは未取得。HQ/前回構築cutoff後着。
+- **事業51–100 `5d7ce9a0…` / blob `5f32d007…`:** 巡回156自己点検。各事業の最新item08原票、B63/B86/B96/B97の履歴・適用判断・owner/claim/QA、B73現行仕様と受入原票は未取得。HOLD50維持。
+- **CORE `cc897b15…` / blob `aa58af6…`:** 巡回157の受入ゲートを明文化。custodian・権威source・ACL・private transfer承認・Windows原票11群は未取得。CMD1020 BLOCKED。HQ/前回build-out cutoff後着。
+- **商業 `f66c5acb…`:** 巡回156が最新。候補sheet検索は限定範囲の記録に留まり、正規tracker・custodian・実担当・最新照合日は未取得。
+
+これら新先端はHQ巡回155およびbuild-out巡回156の検証・集約対象外。以前の先端に対する文書照合を後続commitへ広げない。判定変更/PASS格上げなし。STOP/HOLD50維持、対外送信なし。
