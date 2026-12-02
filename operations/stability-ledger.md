@@ -324,3 +324,21 @@ The seven-day window still needs six more consecutive daily records, actual deli
 **重複:** scheduler run IDの別個性だけでは下流業務の重複有無は判定できず、未確認。必要なのは権威ある書込先の監査/活動履歴で、run ID・安定業務ID/idempotency key・適用時刻・重複/拒否結果を対応づけた記録。**配送receipt・設定監査:** 7 IDすべて未取得。取得物は既存IDごとの管理画面の配送詳細（宛先、状態、時刻、receipt/message ID）と設定監査履歴。
 
 同日内の追加観測であり7日安定の別日には数えない。7日連続記録は未成立、安定とは認定しない。STOP/HOLD50維持、job変更・新設・再有効化・改名なし、対外送信なし。
+
+## Day 1 — 2026-12-03 00:12 JST（巡回136・既存7 ID read-only確認）
+
+取得時刻は約2026-12-03 00:12 JST（UTC 2026-12-02 15:12台）。既存7 IDを個別peek。設定変更・作成・再有効化・手動実行・再送なし。最新表示のみで、全発火履歴ではない。
+
+| Job ID | 状態 / 次回 JST | 12/03 JST最新run（予定 / 開始 / 終了） | 結果・配信 |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | enabled / 09:00 | 12/03 runは表示なし。最新 `c3b5b8f2-3ffc-8331-b861-48f003a4fccc` は12/02 21:00 /20:58:46/21:01:52 | completed、run/result ID一致、failure=false、delivery unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | enabled / 01:09:49 | `f871a704-f00c-8332-b305-3ff1345c0cc6`（00:09:49 /00:07:33/00:12:02） | completed、run/result ID一致、failure=false、delivery unknown。前日23:09 failed runとは別run |
+| `6b0637c0d84c81918b39426079e2bdbe` | disabled / なし | 12/03 run表示なし。最新 `5159a553-8018-8332-a65a-06faa58a1a75` は11/30 23:00 /23:01:48/23:07:57 | completed、ID一致、failure=false、delivery unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | enabled / 09:30 | 12/03 runは表示なし。最新 `b45aece3-3484-8326-811a-2f88f4592fda` は12/02 21:30 /21:33:15/21:37:07 | completed、ID一致、failure=false、delivery unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | enabled / 08:00 | 12/03 runは表示なし。最新 `22178f02-ec7c-832b-badd-2929b36229ec` は12/02 08:00 /08:03:43/08:07:45 | completed、ID一致、failure=false、delivery unknown |
+| `6b05ba93e590819189c44d2e0b766710` | enabled / 09:00 | 12/03 runは表示なし。最新 `38266c06-2bec-832b-8776-73ec72620f1c` は12/02 21:00 /20:58:06/21:00:16 | completed、ID一致、failure=false、delivery unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | enabled / 00:45 | 12/03 runは表示なし。最新 `08a5d005-5470-8322-8cfd-51bf58a58e95` は12/02 23:45 /23:49:16/23:52:08 | completed、ID一致、failure=false、delivery unknown |
+
+**当日発火と結果:** peekで12/03予定の最新runは51–100の00:09:49分のみ、completed。前日の同ID 23:09 runはfailedと前回peekで記録され、その後の別runは完了したが、前のfailed result本文/原因は未取得。**重複:** 00:09 runのscheduler IDと他runは別IDだが、下流適用履歴との照合なし。重複の有無は未確認。閉じるにはdestination側のaudit/activityでrun ID・安定業務ID/idempotency key・適用時刻・duplicate/reject結果の対応が必要。**配信receipt・設定監査:** 7件とも未取得。ID別管理画面のdelivery詳細（宛先、結果、時刻、receipt/message ID）、設定/無効化auditが必要。
+
+これは12/03の当日実測一件を記録したDay 1記録で、7日連続の安定認定ではない。既存STOP/HOLD50維持、job作成/変更/再有効化/改名・対外送信なし。

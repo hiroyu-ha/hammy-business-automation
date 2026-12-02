@@ -538,3 +538,28 @@ Checklist提案は `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca68
 ### 当日ジョブ状態の再確認（23:41 JST）
 
 既存7 IDをread-only peek。6 enabled/1 disabled。12-02最新表示は5 ID分、4件completed・51–100のrun `035c2b1d-af74-8327-9cb2-356e3f378c74` はfailed。最新result欄は別run IDを指すため成功結果を今回runへ転用しない。delivery/receipt・設定監査・下流重複照合は未取得。詳細はjobs dossierとoperations stability-ledger。jobの作成・再有効化・変更なし。
+
+## 2026-12-03 00:14 JST — 巡回136・HQ/部門4返却と974fd7aの切り分け
+
+作業開始時に `git fetch origin --prune` と指定branchの明示fetchを実行し、`git ls-remote` で各tipを確認。集約直前の `codex/build-out` は `9a6aeca41617e5c28e87d34d2cacc8a36810dae8`。
+
+| 対象 | GitHub先端 / 実読ファイル・blob | 今回確認できたことと留保 |
+|---|---|---|
+| 経営HQ | `codex/hq-return@ed372ac026aec5f7806d254e6cad7497e07002d9`; `codex/returns/hq.md` blob `31dba1a67ad784c87294eef7d4e75e4952010e25` | 58f78からの現HQ返却差分は「独立検証—巡回134」29行追加。対象は8c912の巡回133集約と前回の部門版であり、後続の今回返却（B1–15@96a04、B16–50@fdfcb9、commercial@a5543、CORE@3ed93）はいずれもこのHQ commit後に作成されたため、このHQ所見の検証対象ではない。08cの時点スナップショットで過去の5c完全性懸念を解消した範囲と、今回未検証を分けて保持。|
+| 事業1–15 | `codex/businesses-1-15-return@96a04ba25917b714a3ce8740ffff6299306d5425`; `codex/returns/businesses-1-15.md` blob `57d31db86a85fabe8c084a6300f8736cd82c571b` | 巡回135独立自己点検を含む。B04/B06、Q1/Q2、H1–H6等の担当役割・必要な原票/取得経路を整理し、実owner/claim・Windows原票・job receipt・全ACK保存先は未取得と明記。HQ@58f78の検証は881ca6までの文書範囲で、96a04は対象外。自身の文面による974fd7a観測報告を、後段のGit履歴と突合した。|
+| 事業16–50 | `codex/businesses-16-50-return@fdfcb9e04cbd73f984e6bf8f9f5fdffce9cb77db`; `codex/returns/businesses-16-50.md` blob `1bf1352e81f4664e029011068a61b26516d8608a` | 巡回135自己点検を含む。B20/B35/B44/B41/B45の原票・owner/claim・本番writer・状態判断を未取得として維持。MASTER v42/v87/v79、v81や候補文書に関する記述は返却内の自己点検結果で、本巡回でDrive原本/業務原票を独立再取得したものではない。HQ所見の適用範囲はその返却に記す限定版まで。974fd7aはfetch観測として記録されるが、その時点でのHQ refを示すreflogは取得していない。|
+| 商業実行 | `codex/commercial-return@a5543e662f8dbe11cdd64d252088ad3a2f545675`; `codex/returns/commercial-execution.md` blob `2e6b893d9e7c95c737de111f161bfe9b7c682474` | 巡回134/135の自己点検を含む。候補Sheetの限定検索範囲・件数を返却は述べるが、正規tracker、実owner、最新照合日は未取得のまま。個別案件値は記載なし。HQ@58f78が検証した商業版はb419d2まで、cb5e/a554の追記と現行業務原票は対象外。|
+| CORE | `codex/core-return@3ed93c7df34e3e8ca1e229a07930dbb80c8fba6e`; `codex/returns/core.md` blob `ea6df4292578a854255ac76af4353beea37d0c31` | 巡回135自己点検を含む。手順・空様式・11群ごとの必要原票・担当役割・read-only経路を文書点検したという返却。Windows原票11群、現owner/claim、live job state/receipt/auditは未取得。CMD1020 BLOCKED、PASS格上げなし。HQ@ed372の旧様式/旧CORE版所見はこの返却先端を検証したものではない。|
+| 事業51–100（今回除外） | `codex/businesses-51-100-return@f8d8c4db58c80d1ce1979f93deab28ce9b26ddce` をref上で観測。返却ファイルは未読・未集約。 | 巡回135自己点検は実行中との本部指示に従い今回対象外。commit subject/ref metadataだけを得ており、成果・原票・状態を集約しない。到着後に別途確認する。|
+
+### HQ先端「974fd7a」の出所と意味
+
+部門返却96a04、fdfcb9、a5543、3ed93は、fetch中にHQ refが `58f78df…` から `974fd7a…` へ進んだとそれぞれ記録する。GitHubのcommit/tree/historyを照合したところ、これは未知ブランチやタイプミスではなく、同一HQ branchの実在する中間commitである。親子関係は `58f78df2e40a7eb998b957cbe9469b360fd6e3cd` → `974fd7a7ca21efdee3f3dc88868c3b6d354819a7` → `a824b23ebce1ff8141f9d7816efa33fea124d991` → `ed372ac026aec5f7806d254e6cad7497e07002d9`。commit日時はそれぞれ974fd7aが23:48:17、a824b23が23:48:58、ed372acが23:49:43 JST。今回の4部門tipは23:51:57–23:59:30 JST作成。
+
+HQ返却のpath/blob/行数は58f78時点 `codex/returns/hq.md` blob `560c0c44dea31bff2d993170cef1ae65ccfadfb5`・709行、974fd7a時点 blob `24d08df41981e1845e450d30e74d37ca81f468b5`・329行、a824b23 blob `a02ba83ebc71a860839225d59d8e2693fc4a4bbc`、現ed372ac blob `31dba1a67ad784c87294eef7d4e75e4952010e25`・738行。58f78→974fd7aのHQ返却ファイル差分は33行追加/413行削除で一時的に短くなり、その後のcommit subjectは `Restore full HQ return...`。58f78→ed372acの最終差分は巡回134節29行追加のみ。よって「974が既知の節点prefixに一致しない」ことは、実際には既知の3 tip間にある短命な中間tipで説明できる。部門4返却の同時期観測はcommit時刻順と整合する。
+
+ただしGit commit graph/reflogから分かるのはcommitの実在・祖先関係・tree・日時であり、各部門がfetchした瞬間のremote ref応答を独立に記録したサーバーref logは取得できていない。「各fetchでrefが974だった」は4部門返却にある観測記録として残し、時点のrefを別経路から独立証明したとは書かない。最新版HQ `ed372ac` の巡回134所見は、これらの後続4返却を読んだという記録ではない。
+
+チェックリスト同期基準は `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。02/19=PASS、その他も既存本体どおり。今回の文書自己点検だけでは判定変更・PASS格上げなし。STOP/HOLD50維持。
+
+ジョブは00:12 JSTに既存7 IDをread-only peek。6 enabled/1 disabled。51–100の00:09:49 runは00:12:02にcompletedし、前回23:09のfailed runとは別IDである。配信receipt、設定監査、下流重複の独立照合は未取得。詳細は各台帳に記録。

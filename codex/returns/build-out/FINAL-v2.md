@@ -452,3 +452,29 @@ HQ `58f78df2e40a7eb998b957cbe9469b360fd6e3cd` は、前回 `5c325db…` にあ�
 ### ジョブ再確認の更新 — 2026-12-02 23:41 JST
 
 既存7 IDをread-onlyで再確認。6件enabled、11月集中job1件disabled。12/02の最新表示は5 ID分（うち4 completed、事業51–100 ID `6b05b6cd1e708191a9afb52a252cdfbe` のrun `035c2b1d-af74-8327-9cb2-356e3f378c74` は23:39:52にfailed）。このfailed runのIDとlatest result欄の前run ID `d14d2278-8940-8330-a4e9-9de8359fd6fe` は異なる。前runの成功をfailed runの結果とみなさない。peekは全履歴ではない。7件の配信receipt/設定監査と下流重複照合は未取得。記録は[job dossier](jobs-dossier.md)と[安定台帳](../../../operations/stability-ledger.md)。
+
+## 2026-12-03 JST — 巡回136・HQ中間tipの照合と4部門返却
+
+作業開始時にfetchし、指定先端を `ls-remote` とローカルrefで照合した。集約直前の `codex/build-out` は `9a6aeca41617e5c28e87d34d2cacc8a36810dae8`。HQ `ed372ac026aec5f7806d254e6cad7497e07002d9`、1–15 `96a04ba25917b714a3ce8740ffff6299306d5425`、16–50 `fdfcb9e04cbd73f984e6bf8f9f5fdffce9cb77db`、商業 `a5543e662f8dbe11cdd64d252088ad3a2f545675`、CORE `3ed93c7df34e3e8ca1e229a07930dbb80c8fba6e` の返却path/blobと差分を確認し、[登録簿](../../sessions/registry.md)に記録した。
+
+HQ ed372は58f78からHQ返却ファイルに巡回134節を29行追加したcommitで、内容は旧build-out@8c912および以前の部門版への範囲限定検証。後続の巡回135返却4件はHQ ed372の後に作られているため、HQ独立確認済みとは扱わない。
+
+**974fd7aの切り分け:** 4部門の返却にはfetch時に観測したHQ tipとして974fd7aが記録されている。Git履歴では974fd7aは孤立/別枝ではなく、`58f78df → 974fd7a → a824b23 → ed372ac` のHQ branch上の中間commitだった。974時点のHQ返却blobは `24d08df41981e1845e450d30e74d37ca81f468b5`（329行）で、58f78時点の709行から33追加・413削除の短縮があり、後続の “Restore full HQ return” commits を経て現行ed372は738行となり、58f78比29行追加。4部門の返却記録の時刻はこのcommit履歴と整合する。一方、commit ancestryだけではfetch瞬間のremote ref応答を独立証明しないため、「各fetch時に974だった」は返却に残る観測記録として扱う。
+
+| 部門 | 読み取った変更・未取得 |
+|---|---|
+| 事業1–15 | 巡回135自己点検は請求/取得経路と未取得の役割を再点検。B04/B06現owner/claim、Q1/Q2原票、job receipt、全ACK保管先は未取得。HQ所見は旧881ca6まで。|
+| 事業16–50 | B20 writer/owner/claim・本番監査、B35/44受付I/O/receipt、B41/45状態決定原票は未取得。Drive MASTERの内容は部門返却の自己報告としてのみ記録し、この巡回で原本再取得していない。HQ所見と今回先端を混同しない。|
+| 商業 | 候補trackerの限定検索を返却は記すが、正規tracker・担当者・最新照合日は未取得。案件行や個別値は記載なし。依頼文は未送信。|
+| CORE | 11群の回収手順と空様式の自己点検。Windows原票11群、owner/claim、job receipt/audit未取得、CMD1020 BLOCKED。HOLD50維持。|
+| 事業51–100 | 巡回135自己点検は本部指示で実行中のため今回除外。tip `f8d8c4db58c80d1ce1979f93deab28ce9b26ddce` はref metadata上で観測したが返却内容は未読・未集約。|
+
+clarify返却02項目4は、本文のtip確認済み記述と末尾の旧未取得行が併存し訂正未実施。tip事実と文書矛盾を別々に保持し、完了扱いしない。
+
+チェックリスト提案は `feat@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` 本体と同期を維持（02/19=PASS、他は同じ）。今回の文書自己点検を理由とする判定変更・PASS格上げなし。STOP/HOLD50維持。
+
+未取得・閉鎖情報源: 各部門のcurrent claimと業務原票（権限あるowner・正規台帳/取引・状態履歴）、Windows原票11群およびCMD1020現地原票（担当者のmanifest付きprivate collection）、job delivery receipt/設定audit（各IDの管理画面とrecipient receipt）、業務重複（destination auditでrun ID/idempotency key連結）、商業trackerの正式名称/owner/最新照合日（正規trackerの照合欄または公式log）、clarify02訂正（作成者の修正版commit）、後継HQ受入（受入責任者の証跡）。巡回135の51–100返却は到着後に別途読む。
+
+### ジョブ観測（2026-12-03 00:12 JST）
+
+既存7 IDをread-only再確認。6 enabled/1 disabled。51–100のID `6b05b6cd1e708191a9afb52a252cdfbe` は前回23:09 JST runのfailed記録の後、別run `f871a704-f00c-8332-b305-3ff1345c0cc6`（00:09:49予定、00:07:33開始、00:12:02完了）がcompleted、result ID一致でfailure=false。過去failed runの結果が回収できたことを意味しない。deliveryは全7件unknown、完全履歴・監査・重複照合は未取得。時刻/他ID詳細は[jobs dossier](jobs-dossier.md)・[安定台帳](../../../operations/stability-ledger.md)。

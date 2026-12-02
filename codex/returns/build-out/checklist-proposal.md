@@ -239,3 +239,9 @@ HQ所見: 旧build-out `5c325db…` 内の指定blobは実在し参照一致し�
 ### ジョブ観測の追記 — 2026-12-02 23:41 JST
 
 既存7 IDの再peekで6 enabled/1 disabled。51–100の最新runは23:39:52 JSTにfailed、latest result欄は前run IDのまま。配信receipt・設定監査・重複の独立照合は未取得。これは項目の原典未取得を閉じないため、チェックリスト判定は本体どおり据え置く。詳細は[job dossier](jobs-dossier.md)・[安定台帳](../../../operations/stability-ledger.md)。
+
+## 2026-12-03 00:14 JST — 巡回136・証跡追記（判定据え置き）
+
+本体基準 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` の項目02=PASS、19=PASS、その他18項目は現行表どおり。巡回135の自己点検・取得経路記録はcurrent owner/claimや業務原票の独立取得ではないため、判定変更・PASS格上げなし。4部門返却の先端/path/blobと、事業51–100を対象外にした理由は[登録簿](../../sessions/registry.md)に記録。
+
+HQ `974fd7a7…` はcommit historyで58f78とa824の間の実在するHQ intermediate commitと確認できた。返却からのfetch時観測記録は保持するが、サーバー側ref logはなく fetch瞬間のpointer状態を別経路から独立確認したとは扱わない。clarify02項目4のtip確認事実と末尾の未訂正行は別々に記録。現claim、Windows原票11群/CMD1020、job receipt/audit・下流重複、商業tracker最新照合日、7日安定、後継HQ受入は未取得のまま。STOP/HOLD50維持。
