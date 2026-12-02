@@ -13,5 +13,8 @@ Status as of 2026-12-01, with evidence.
   lifted by anything in this handover.
 - Not retrieved: current version and source records for business 73,
   current run state, claim and HQ acceptance.
-- Next action: content-collate the Drive master v81 against snapshot
-  index v47, keeping the commercial HOLD unchanged.
+- Next action: per-business line-level collation against the current
+  source records, starting with business 73 (current spec set, owner,
+  claim) and the run/delivery sources. The version-level collation of
+  v81 against snapshot v47 is already recorded in manifest/. Keep the
+  commercial HOLD unchanged.

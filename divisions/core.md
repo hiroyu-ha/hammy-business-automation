@@ -17,7 +17,10 @@ Status as of 2026-12-01, with evidence.
 - Not retrieved: S01 deployed version, original issues, and natural
   two-cycle machine evidence; instruction contract and legitimate issuer
   collation; Windows current source, queue, and claim state.
-- Next action: prepare the Windows operator pack (instructions, required
-  source records, existing diagnostic references, return format) from
-  recovery/ materials, without claiming machine operations that have
-  not been evidenced.
+- Next action: the Windows operator pack is prepared
+  (operations/windows-operator-pack.md), and a read-only machine kit is
+  recorded in codex/returns/build-out/windows-kit/. What remains is the
+  return itself: the Windows operator runs the kit on the machine and
+  returns the 11 groups of machine-side original records in the pack's
+  return format. Nothing is recorded as retrieved until those originals
+  arrive; no machine operation is claimed without machine-side evidence.

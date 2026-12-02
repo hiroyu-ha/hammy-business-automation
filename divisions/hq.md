@@ -12,10 +12,12 @@ Status as of 2026-12-01, with evidence. Historical items are labelled.
   judgement were still to be returned by the local owner.
 - Not retrieved: current instruction version and approvals in the HQ
   master content; queue exception details; B04/B06 current state.
-- Next action: collate the HQ Drive master content (v42) against the
-  GitHub snapshot START_HERE and HQ_MASTER_INDEX_v16, and record the
-  difference. Owner of the source: HQ Drive master (reference in
-  manifest/drive-sources.md).
+- Next action: per-business line-level collation against the HQ master
+  originals for the items still open: the queue exception cause, the
+  B04/B06 purchaser provision (destination, owner, claim), and current
+  claim/owner values. The version-level collation of v42 is already
+  recorded in manifest/content-collation-20261201.md. Owner of the
+  source: HQ Drive master (reference in manifest/drive-sources.md).
 - STOP / rules in force: no new recurring jobs, no re-enabling disabled
   jobs, no duplicate execution. Codex: not connected (owner connects
   separately).

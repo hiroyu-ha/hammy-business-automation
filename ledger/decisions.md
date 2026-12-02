@@ -34,7 +34,9 @@
   Task ID: 6b0eda1f-eff8-83e8-b3d0-cbb87e6bd016. Model selected:
   GPT-6 Luna; effort: lowest ("light"). The task was running when
   last observed.
-- This records the environment connection and the task start only.
-  Lane switching, the 7-day stability record, and old-chat
-  preservation are still not done, and nothing is described as
-  migrated.
+- This records the environment creation and publication, and the task
+  start, only. It does not record completion of a repository/account
+  connection in the sense of the rule above; that status follows the
+  owner's report. Lane switching, the 7-day stability record, and
+  old-chat preservation are still not done, and nothing is described
+  as migrated.

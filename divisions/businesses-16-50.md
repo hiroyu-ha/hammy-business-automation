@@ -13,5 +13,8 @@ Status as of 2026-12-01, with evidence.
   outputs, claim), the production append method and 2,000-item limit
   current state, resolution of the old chat ID mismatch (requires the
   regular UI, per the checkpoint).
-- Next action: content-collate the Drive master v79 against the snapshot
-  index v17 and record per-business differences for 20, 35, and 44 first.
+- Next action: per-business line-level collation against the current
+  source records, for businesses 20 (production append method, owner,
+  claim), 35 and 44 (intake I/O and claim), and 41 and 45 (current
+  state) first. The version-level collation of v79 against snapshot
+  v17 is already recorded in manifest/.
