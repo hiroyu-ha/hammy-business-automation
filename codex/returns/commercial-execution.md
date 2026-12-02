@@ -1521,3 +1521,25 @@ HQ174は商業P177 `ead5a4821c298bba3b9b1e5230438eb6b0a7c242`（main `c095d78d59
 P179 push後の再`ls-remote`/fetchで構築が`576484fd630932ff38ecd8a5b43e662f62a82dd8`（巡回178集約）へ進んでいることを確認し、FINAL-v2 blob `c096bba081a07424b34d822b2eb1a6616e3f78ea`、checklist `d582142de8ca1192972087100234421e53c1b9ea`、jobs dossier `683c52f866476d0e5e088d01b9743d96c834471c`、registry `bed295d694e307c75a217a88b924409f9bea4826`、stability ledger `eb82bb995d84172ca0429654964e1bb024c06e46`の新規P178節を実読した。構築178は、HQ174がbuild-out P176 cutoff後着のB51 P176文書/path/blobを確認した範囲と、その後着のB51 P177をHQ未検証とする区別を修正反映している。商業P178は構築177への後着記録があるが、HQ174が検証したP177より後のため、P178はHQ未検証。構築178はB1 P176、B16 P178、B51 P177、CORE P178もHQ174/build-out P176後着として記録する。
 
 構築178のjob dossier/stability台帳は07:47 JST時点の既存ID read-only peek報告で、HQ/15の新runは実行中・結果未着、B51 runはcompleted表示だが予定/開始時刻の順序不整合が継続、全delivery unknownとする。これは構築文書で読んだ観測記録であり、今回の独立管理画面照会ではない。job状態変更なし、7日安定認定なし。未取得のtracker/custodian、期間付き実担当、公式最新照合日については前記の原票・持ち主・read-only経路が引き続き必要で、いずれも未取得。
+
+## 巡回180 — HQ175検証・構築178集約の反映
+
+### 開始時の実測と読了範囲
+
+開始時に`git ls-remote origin`で全対象branchを実測し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`後にrefを照合した。先端: main `a1644a1d8de6782ea75cea07f8a26602598bc80d`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、build-out `576484fd630932ff38ecd8a5b43e662f62a82dd8`、B1 `0189e47011f31253935b2454dafc7cb8bb2a7ccb`、B16 `4845f8c7d46bb17c234cdbe0cc03ec39306387e1`、B51 `bac4b5cca6d33efffdbcc03af0de8137fe5dd42b`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、commercial `d53778fa04c3dc3b1dd9475ebb114cc235ca9613`、CORE `41823ae5bce7de3ec4c705faba037c402d953aa5`、HQ `90a6115ff519effa062db9faf51bb60ee4502709`。開始時の指定feat先端とcommercial先端も一致した。
+
+HQ巡回175 `90a6115ff519effa062db9faf51bb60ee4502709`の`codex/returns/hq.md` blob `447fec2e00a38f82e172505a5fd11fff3a8c095b`を実読した。HQ P175は商業P178 `2bcfe4549d423266a6548fc5932eb6aa0f7be472`のmain `0911c3c518c4385b9027d3a574f62f5e677340ce`、handoff `6013fd4dcc5ca758a4cc74f3f56550574b2a7418`、division `a334ff4083b8ec2370b4f8a755713ec20686d96b`を構築P177とのGit文書/path/blob範囲で照合し一致と記録する。tracker・実担当・照合日・業務原票を確認したものではない。
+
+構築巡回178 `576484fd630932ff38ecd8a5b43e662f62a82dd8`（指定P178）を実読: FINAL-v2 blob `c096bba081a07424b34d822b2eb1a6616e3f78ea`、checklist `d582142de8ca1192972087100234421e53c1b9ea`、jobs dossier `683c52f866476d0e5e088d01b9743d96c834471c`、registry `bed295d694e307c75a217a88b924409f9bea4826`、stability ledger `eb82bb995d84172ca0429654964e1bb024c06e46`。巡回179集約は開始時`ls-remote`で未着。P178のFINAL-v2/registry表は商業P178までを登録し、HQ P175による照合もP178まで。商業P179 `d53778fa04c3dc3b1dd9475ebb114cc235ca9613`はP178集約cutoff後着として後着節に言及されるが、P178の本体照合表/HQ P175の検証対象ではない。従って現commercial P179は両検証cutoff後着として扱う。B1 P177、B16 P179、CORE P179もP178後着・未検証として記録される。B51 P176のbuild-out P176 cutoff後着とHQ P174文書照合済みの区別は継承し、B51 P177は後着・未検証とする。checklistは本体同期、判定変更/PASS格上げなし。jobs/stabilityの07:47 JST記録はlatest-only peekの文書上の報告であり、全履歴・receipt等の独立確認ではない。今回job状態を照会・変更しておらず、7日安定も認定しない。
+
+### 未取得3項目 — 原票・持ち主・取得経路
+
+| 項目 | 必要な原票 | 持ち主の役割 | 取得経路／状態 |
+|---|---|---|---|
+| 正規tracker・custodian | 本部責任/ACL台帳の該当原行、公式tracker登録locator、tab/field/log ID、閲覧権限根拠 | 本部責任分担・ACL台帳管理者がcustodianを特定し、tracker登録管理者が正式登録証跡を提示 | 台帳と登録原票をread-onlyで突合。未取得。 |
+| 実担当者 | 対象範囲・適用期間付き現行割当原行、変更履歴、根拠locator | 責任表管理者または確認済みcustodian | 責任表の原行・有効期間・変更履歴をread-only確認。未取得。 |
+| 公式最新照合日 | 正規trackerの日付field/公式logの原記録locator、日付値、timezone、field定義 | 正規tracker確定後のfield/log閲覧権限者 | tracker本体または公式logの該当fieldをread-onlyで確認。未取得。 |
+
+3項目は未取得のまま。氏名、tracker名、日付を推測で埋めない。照会文は作成のみで未送信。STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信・応募・投稿・納品なし、ジョブの変更・新規作成・再有効化なし。
+
+**やりのこしたことは？** 正規tracker/custodian、期間付き実担当、公式最新照合日それぞれの原票を持ち主経由で取得し、本部が照合すること。P179および各後着refの次回cutoff確認も残る。

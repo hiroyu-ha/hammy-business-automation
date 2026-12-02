@@ -814,3 +814,19 @@ HQ174は商業P177の3 path/blobをbuild-out176登録と照合済み。確認は
 ### 巡回179作業中後着 — 構築巡回178
 
 構築先端が`576484fd630932ff38ecd8a5b43e662f62a82dd8`へ進んだ後fetchし、FINAL-v2 blob `c096bba081a07424b34d822b2eb1a6616e3f78ea`と未取得表等の更新節を実読した。HQ174がB51 P176の文書/path/blobを確認した事実と、build-out P176 cutoff後着・未掲載の事実を分ける訂正を確認。B51 P177はHQ174後着・未検証。商業P178はbuild-out177に後着記録されているがHQ174が確認したP177より後で、P178業務状態の独立検証ではない。tracker/custodian、実担当、公式最新照合日の原票・持ち主・read-only経路は本節の3行表どおりで、未取得のまま。
+
+## 巡回180 — HQ175・構築178 cutoffと未送信照会文
+
+開始時に全対象branchを実測fetchした。HQ P175 `90a6115ff519effa062db9faf51bb60ee4502709`（`codex/returns/hq.md` blob `447fec2e00a38f82e172505a5fd11fff3a8c095b`）と構築P178 `576484fd630932ff38ecd8a5b43e662f62a82dd8`を実読。HQ175は商業P178の3 path/blobをbuild-out P177との文書/Git範囲で照合した。原票・tracker・実担当・公式照合日は検証していない。構築179は開始時未着。構築178の本文は商業P179をcutoff後着として触れるが、P179はHQ175/構築178の検証表対象外。
+
+| 未取得項目 | 要る原票 | 持ち主の役割 | 取得経路／状態 |
+|---|---|---|---|
+| 正規tracker・custodian | 責任/ACL台帳原行、公式tracker登録locator・tab/field/log ID・権限根拠 | 本部責任分担/ACL台帳管理者、次いでtracker登録管理者 | 台帳と登録証跡をread-only照合。未取得。 |
+| 実担当者 | 範囲・適用期間付き現行割当原行・変更履歴・根拠locator | 責任表管理者または確認済みcustodian | 責任表の原行と有効期間・履歴をread-only確認。未取得。 |
+| 公式最新照合日 | 日付field/公式logの原記録locator・値・timezone・field定義 | 正規tracker確認後の該当field/log閲覧権限者 | tracker/公式logをread-only確認。未取得。 |
+
+**未送信の照会文案**
+
+「商業の進捗確認のため、次の3点について原票に基づく情報をご返信ください。①正規trackerの正式登録名またはID、公式locator、対象tab/field/log ID、およびcustodianの役割・閲覧権限根拠。②対象範囲と適用期間が分かる実担当者の現行割当原行と変更履歴。③正規trackerに記録された公式の最新照合日について、日付field/logのlocator、値、timezone、field定義。各項目は『項目／原票locator／該当行・field／有効期間または記録日時／確認者の役割』の形でご返信ください。取得できない項目は推測せず、未取得と理由および確認した経路をご記載ください。」
+
+この文案は未送信。実名・tracker名・照合日は未取得のため記載していない。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。やりのこし: 3項目の原票取得と本部照合。

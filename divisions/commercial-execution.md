@@ -668,3 +668,11 @@ push前にHQが`ca3b7c283b6565ea8d6cf1b1b49da5c84f610188`へ進んだことを`l
 ### 構築巡回178の後着確認
 
 push後の再測定で構築が`576484fd630932ff38ecd8a5b43e662f62a82dd8`へ進んだためfetchし、FINAL-v2等の巡回178差分を実読した。HQ174はbuild-out176 cutoff後着・未掲載のB51 P176を文書/path/blob範囲で確認済み。B51 P177はHQ174後着・未検証。商業P178は構築177に後着記録がある一方、HQ174が確認したP177より後着であり、HQ独立検証済みではない。構築178のjob peek記録は文書上の観測で、今回の管理画面確認ではない。tracker/custodian・実担当・最新照合日各原票は未取得、必要役割・経路は上記のとおり。
+
+## 巡回180 — HQ175・構築178反映
+
+開始時に全branchの`ls-remote`/fetchを実施。HQ `90a6115ff519effa062db9faf51bb60ee4502709`、build-out `576484fd630932ff38ecd8a5b43e662f62a82dd8`、commercial `d53778fa04c3dc3b1dd9475ebb114cc235ca9613`を確認。HQ175本文blob `447fec2e00a38f82e172505a5fd11fff3a8c095b`は商業P178の3文書を構築P177との文書/path/blob範囲で照合済みとする。構築178のFINAL-v2 blob `c096bba081a07424b34d822b2eb1a6616e3f78ea`はP179集約未着のcutoffで、商業P179を後着として言及するが検証表対象ではない。従ってP179はHQ175/build-out178後着。HQ175が業務原票、tracker、現担当、照合日を確認したわけではない。
+
+正規tracker/custodianは責任/ACL台帳管理者とtracker登録管理者の正式登録原票、実担当は責任表管理者/custodianの期間付き割当原行・履歴、公式最新照合日はtracker確定後のfield/log閲覧権限者が提示する原記録locator・日付・timezone・定義で閉じる。各経路はread-only。すべて未取得。照会文はhandoffに下書きとして記録し未送信。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし、ジョブ変更・新規作成・再有効化なし。
+
+**やりのこしたことは？** 3項目の原票を各持ち主から取得して本部照合すること。P179および後着refの次回cutoff確認を行うこと。
