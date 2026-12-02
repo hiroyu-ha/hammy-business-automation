@@ -658,3 +658,27 @@ build-out `8d59eab…` はSBN別件実行中の指示により、参照用フォ
 STOP/HOLD50維持。対外送信なし、定期job変更/新規作成なし、チェックリスト判定変更なし。未取得の原票、owner/claim、商業照合日は推測で補っていない。
 
 **やりのこしたことは？** 16–50・51–100の返却にHQ@55bbの確認範囲を時点付きで追記すること、clarify返却02末尾の項目4訂正、巡回131結果のbuild-out集約（SBN別件終了後）、Windows原票11群・job receipt/audit・現行owner/claim・商業照合日の証跡取得が残る。
+
+## 独立検証 — 巡回132（2026-12-02 JST）
+
+### 取得・範囲
+
+作業開始時に `git fetch origin` を実行し、事業1–15 `fc8035f580fe244a3f291a13de11049968a49831`、事業16–50 `007b978f1cb8e12b920356c6d850cd899cd8f025`、事業51–100 `1e598519bab2624f62f52f4af63219564b8ddcdd`、商業 `e4f531a0a9289c0fe1bb6dbe1c323a7ec50b506b`、CORE `7c283d22bd3418d94b72ad596a1b01fe3750d90e` を取得した。各対象の返却ファイルと前指定SHA以後の差分を実読し、以下のtree blobを `git rev-parse` で確認した。文書内の自己点検は文書記録の証拠として扱い、業務原票・実環境の証拠とは区別した。
+
+| 部門・今回対象 | 実読した返却ファイル（blob）・比較 | 結果（対象差分に限定） |
+|---|---|---|
+| 事業1–15 `fc8035f…` | `codex/returns/businesses-1-15.md` (`1b3a3b53244524d71a61574bb8fe7c2a48cce072`)、前返却 `bf6fc39…` から37行 | **一致（文書範囲）**。巡回131 HQ結果の反映、clarify02項目4、未取得と請求経路の記載を実読。tip確認済みの事実と返却02内の古い未取得行が残る矛盾を分け、項目5/6と業務原票を未取得としている。送信有無もGit証跡で確認できないという限定と整合する。B04/B06等のowner/claim、取引・提供原票を取得したとは記していない。 |
+| 事業16–50 `007b978…` | `codex/returns/businesses-16-50.md` (`4b58b7b4ea297a42e3b5d3f928d8c0126511de14`)、`90819116…` から34行を比較 | **一致（時点・範囲の訂正）**。908追記時点の「703差分はHQ対象外」は当時の記録として残し、HQ `55bb2d8…` 巡回130が `c75a9b4d…→703098b…` を後から確認した事実を追記している。今回の007bは908からの追加であり、HQ巡回130の対象外と明記。文書差分の確認をB20等の現行業務原典確認へ拡張せず、特別5件のowner/claim・原票未取得と請求文面未送信を維持している。依頼指定どおり、90819116以降は今回初めて対象化した。 |
+| 事業51–100 `1e59851…` | `codex/returns/businesses-51-100.md` (`5d51b1bc40b06dac6d5ff0baf429ad43efe87dba`)、`923f211…` から38行（本文では旧未取得説明を更新） | **一致（文書範囲）**。d9c269の請求・索引限定確認、95e3bb9の要更新、923f211の当時未検証という範囲を後続HQ巡回129/130の記録に合わせて区別し、923追記は従来検証外だったとする。B63/B86/B96/B97のowner・overlay原票、job receipt/audit、50件現況を未取得のまま残す。 |
+| 商業 `e4f531a…` | `codex/returns/commercial-execution.md` (`316c7d526f3952d5fac8f6cc4396f6efc5388b48`)。e4自身は80294d9を指す2行追加。親 `80294d93…` の追記を含む差分は `a5f2d45…` 比較で同返却blob `316c7d5…`、handoff `codex/returns/commercial-owner-handoff.md` (`80294d9…` blob `6d9ad930c29c846ca96df44e3f3fc93fa23d51c9`)、`divisions/commercial-execution.md` (`23bd07c7564b7813a659a6e4a79282fdda6130dd`) を実読。 | **一致（時点記録・参照整合）**。HQ `fe7a5a16…` は23:06:08 JST、商業の自己点検 `80294d9…` は23:08:38、e4は23:08:49。商業が「fe7a5a16を観測したが読んでいない」とする記録はこの順序と一致し、HQ fe7の巡回131対象はそれ以前の商業 `a5f2d45…` である。従ってfe7未読という明記は矛盾しない。なお前段 `55bb2d8…` は22:51:27、a5は22:52:19のため、55bbの「要再修正」は修正前状態の判定であり、巡回131の文書・参照確認は後続a5に対する限定確認。修正前後のhandoff比較ではbuild-out参照フォームのURL/ref不一致（URL 8d59、隣接commit表示e33）がa5で両方8d59へ揃い、フォームpath/blob `274cbb1d…` はe33/8d59の双方で同一。商業の参照訂正はGit tree上整合する。正規tracker、実owner、最新照合日は未取得。 |
+| CORE `7c283d2…` | `codex/returns/core.md` (`fa771f1fa38a3e5ea25dc0c4b6d3ea538913925e`)、`55147ca1…` から24行を比較。関連実ファイル: `codex/returns/core-windows-send-set/02-改訂版-HQ受入チェックリスト.md` (`449187aaddcec09a88c8cedcc52e3bafaf05df54`)、`01-windows-operator-pack.md` (`9123175be6729ba9072c14ee97a1dd14d8a4828c`)、`07-HQ最終確認表-群1-7-10.csv` (`17fdc894719dcafd89f614b9fe8736c00b5e48a4`)、`core-windows-send-set-alignment-diff-20261202.md` (`2d9ccbcdff30c2bec9cdb8e6f6069ba2339347bc`)。 | **一致（文書・様式の自己点検範囲）**。55147からの追加は、HQ `55bb2d8…` がdc45→ac94を限定確認し、55147以後はその対象外とする時点更新。群7の必須local hash reportと独立確認用bytes/attestationを区別し、未確認ならCMD1020 BLOCKEDを維持する説明はalignment記録と整合。07 CSVは記録上25列・9行、全行not retrieved、private evidence欄空であり、PASS/原票取得を主張しない。原票11群は未取得。 |
+
+### clarify返却02・項目4の分離記録
+
+取得した `codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8` の `codex/returns/02-history-jobs-cmd1020.md` (blob `5fdb5184cf707299728e1dd0c491df254c274f7a`) を実読した。項目4本文は `aibf-handoff-20261127` tip `4f72bab…` と別audit branch tipを確認済みとする一方、末尾未取得一覧に「4: branch名と4f72babがtipか」が残る。この旧行は未訂正で、返却内の記録矛盾は継続。各部門返却の記述はこの枝/tipの確認事実と文書矛盾を別々に扱い、項目4を再び事実未取得とはしていない。訂正実施、送信の有無は今回のGit資料からは確認できないため、いずれも推測しない。
+
+### 判定範囲・集約・残件
+
+本巡回は指定5部門返却とclarify02の文書/参照差分の独立検証であり、Drive等の現行原票、各owner/claim、job receipt/audit、商業最新照合日、Windows原票11群を取得したものではない。チェックリスト判定は変更していない。build-out集約は指示により対象外で、**巡回132の検証結果は未集約**。STOP/HOLD50維持、対外送信なし、定期jobの変更・新設なし。
+
+**やりのこしたことは？** clarify返却02項目4の古い末尾行を作成側が訂正すること、Windows原票11群と各部門の現owner/claim・job receipt/audit・商業の最新照合日を権威ある原典から取得して独立照合すること、巡回132結果を構築側で集約すること（今回対象外）が残る。
