@@ -2494,3 +2494,48 @@ checklist-proposalは判定変更/PASS格上げなし。jobs-dossier/stability-l
 STOP/HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。定期job変更・作成・再送なし。
 
 **やりのこしたことは？** shell経由の全branch `git ls-remote`/fetchは環境障害で未実施。B63/B86/B96/B97のoverlay全履歴・正式適用判断・現owner/claim/QA原票、B73の現行spec/$ref/adapter/deploy/owner/claim/I/O/受入証跡、全50事業item08の最新一次record・正規locator・custodianは未取得。P174/P175はHQ172の検証範囲外。P176はHQ未検証かつbuild-out176 cutoff後で未集約。
+
+
+## 巡回177 — HQ巡回173/174・構築巡回176の反映と原票取得先
+
+### 取得方法とcutoff
+
+開始時に実行環境が起動せず、`git ls-remote` と `git fetch` は実行できなかった。GitHub branches/ref APIで全10 branchの先端を確認し、指定資料と各文書を直接取得した。したがってこれはGit APIのref観測であり、shellのls-remote/fetch実行とは記録しない。
+
+| branch | APIで観測した先端 |
+|---|---|
+| codex/build-out | `9dd57ed0547362808d0a47f56205cc9d9afa08a0` |
+| codex/businesses-1-15-return | `dd39f87bd1b68808d5385aa36e16d937c9926e83` |
+| codex/businesses-16-50-return | `bafc2bc3bfb088b46315927b5e822da55bc0e53e` |
+| codex/businesses-51-100-return | `ad68722c848a43a390aff8cb81c949424833f40e` |
+| codex/clarify-unknowns | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| codex/commercial-return | `2bcfe4549d423266a6548fc5932eb6aa0f7be472` |
+| codex/core-return | `ab7a85408c0e94946513e1742afab6362c3c4100` |
+| codex/hq-return | `ca3b7c283b6565ea8d6cf1b1b49da5c84f610188` |
+| feat/initial-handover-index | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| main | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+
+依頼指定HQ commit `3ed62d1be0b92730d9168c536ea79ded6a6d7382` の `codex/returns/hq.md`（blob `5f742004f70c8c635831d66cb8cadde957328887`）を実読した。これは巡回173検証で、B51 P176のpath/blobに関する今回の所見は含まない。再確認時点のHQ branch先端 `ca3b7c283b6565ea8d6cf1b1b49da5c84f610188` の `codex/returns/hq.md`（blob `23db39b80c8f0bdbc5b750829fdbb7d068286697`）には巡回174節が追加されていたので、こちらも実読し最新所見として反映する。
+
+HQ巡回174はbuild-out P176 `9dd57ed0547362808d0a47f56205cc9d9afa08a0`、B51 P176 `ad68722c848a43a390aff8cb81c949424833f40e` / `codex/returns/businesses-51-100.md` blob `2aa10f0ee82fda842f98f5a2dd01946201ccadca`を実測し、B51文書/path/blobを照合した。これはGit文書の整合確認で、事業の業務原票・現owner/claim・実成果を確認したものではない。HQ174記録によれば、build-out P176はB51 P175 `1c5b8b52275baa170854c477ea5d7b9d4eb07ced` / blob `ee6d68325e98306af5d33cd1a9075a9c365601fc`までを収載し、P176は集約commit後着で未掲載。構築P177は未着とされる。従って現P176はHQ文書/path/blob確認済み、構築P176には未集約であり、どちらも業務原票検証済みとは扱わない。
+
+構築P176 `9dd57ed…` からFINAL-v2 blob `4e02ff1cffebd4ca0e6eec995122af261df52dae`、registry blob `e41559050906302421f5c28d28c2534321688912`、checklist proposal blob `f860d0bf4cbd5a85d12e8d669b6ac5670b477c34`、jobs dossier blob `c3075646572296a957e1f87e5e0632233512902c`、stability ledger blob `3ae9a0bf4ba9a1cdd180cc4eac5466043884577e` を実読した。FINAL-v2/registryのcutoff、checklist判定不変、jobs/stabilityの未取得receipt・履歴・重複・7日安定の記録を確認した。jobs/stabilityのpeek記録は当該文書の記述として読み、今回job管理画面を独立照会したとは扱わない。job変更・新規作成・再有効化・実行・再送なし。
+
+### B63・B86・B96・B97・B73・item08 — 必要原票・持ち主・取得経路
+
+Drive IDは既存の返却記載にあるlocatorを示す。役割名は依頼先を示し、実担当者名は原票で未確認。下記資料は候補locator/公開資料であり、履歴・決定・現状の証明ではない。取得は当該システムの権限者経由のread-only照合が必要。
+
+| 対象 | 確認済みlocator | 必要な原票 | 持ち主・取得経路 |
+|---|---|---|---|
+| B63 | v81 row 63、overlay v54 Drive ID `1NyRp4oLd9PmtChT7rW7jkFmw3YDvrgvz`、補足v78 ID `1kq7ZMbrQQ15y-wjFdes0fRkq0Aa8FQAI` | overlay v54/v69/v78の全revision・hash、採否decisionと適用event。併せて現owner、doc_convert maintainer、QA責任者、claimの現行record。 | Portfolio overlay custodianがrevision/decision/apply eventを保持する想定経路。HQ owner-ledger custodianに現owner・担当・claimの正規locatorを特定してもらい、権限付きDrive/Gitと業務/QA auditから取得。人名・原票とも未取得。 |
+| B86 | v81 row 86、overlay v41 ID `1ZCWVJz0curoiljWdMGtoMKtphGCNpDBs`、audit v40 ID `1m92RJqEkgBHp75cQNaocWywpNQZAQv23` | v40→v41→v43のrevision/hash全件、適用event、現owner/claim、semantic QA結果と独立受入記録。 | Portfolio overlay custodianから版履歴・適用記録。HQ owner-ledger custodianに現owner・QA/独立受入責任者とcanonical ledgerを確認し、正規Drive/QA ledgerから取得。実名と原票未取得。 |
+| B96 | v81 row 96、index v43 ID `1AZA3chp4Jh8uM_kWNHzKATDBK4zTjral`、audit v26 ID `1wiARkPfZD3aA9GEe-QTrP9cxFRcNGrjg`、queue v34 ID `1-uGeT8ILLhGuqxSjFWUezNP_5QpPk51W` | locator間の正式対応表、各全revision/hash、18追補の採否/適用event、現owner/claim、受入責任者・実行結果。 | Matrix/overlay custodianに対応表とdecision/apply記録を確認。HQ owner-ledger custodianから担当と正規実行/acceptance systemを特定し、read-only取得。人名・原票未取得。 |
+| B97 | v81 row 97 overlay v50 ID `10lR7UXIq1XCf1qgp9TFMFVWVWuLeAI0S`、research v50 ID `10mBR6EISZXo-Y8dbNVowDfWQfgT-VKBJ` | overlay全revision/hash、正式採否・適用event、現owner/claim、private acceptance recordとそのcanonical locator。 | Overlay custodianがrevision/decision/applyを保持する経路。HQ owner-ledger custodianに現ownerとprivate acceptance担当/locatorを特定してもらい、権限付きprivate Drive/Gitからread-only取得。locator以外未取得。 |
+| B73 | 既存返却のv132/v163公開spec記録、v199横断研究記録 | 現行spec/API一式と推移的 $ref 解決版/hash、adapter repo/ref/commit/dependencies、deployment hash/status、owner/claim、I/O契約、QA/acceptance記録。 | HQ owner-ledger custodianに現owner、spec/adapter/deployment/QA責任者と正規locatorを特定してもらう。権限付きprivate Drive/Git、配備台帳、QA/acceptance ledgerからread-only取得。公開過去版は現在の採用証跡ではなく、全て未取得。 |
+| item08（事業51–100の全50件） | v81 cross-portfolio記録と50行snapshotは参考記録。最新statusの一次証跡としては未確認。 | 事業ごとに最新進捗、確認日、一次record ID、canonical locator、version/hash、次action、現owner/custodianを含むstatus record。計50件分が必要。 | HQ/portfolio owner-ledger custodianから現owner roster、正規status system、事業ごとのrecord custodian/locatorを特定してもらい、各事業の権限付きsource systemからread-only取得。現時点では50件とも一次record/担当者名未取得。 |
+
+custodianが実名で特定できる名簿・owner台帳も未取得のため、実名を推測していない。各項目は取得先の役割と経路までで、依頼文面は送っていない。
+
+STOP/HOLD50維持。判定変更/PASS格上げなし。対外送信なし。ジョブの変更・新規作成・再有効化なし。
+
+**やりのこしたことは？** shellでの全branch `git ls-remote`/fetchは環境起動失敗により未実施。B63/B86/B96/B97のoverlay全履歴・適用判断・現owner/claim/QA原票、B73の現行仕様一式とowner/claim/I/O/受入証跡、全50件item08の最新一次record・custodian実名・正規locatorは未取得。現P176はHQ巡回174で文書/path/blob確認済みだが、構築P176 cutoff後着で未集約。P177集約と後続HQ検証も未着。
