@@ -76,3 +76,19 @@ The latest returned run for five IDs had a scheduled time on 2026-12-02 JST: 16�
 ### Duplicate-check capability assessment
 
 The visible seven latest run IDs are distinct and each run ID matches that ID's latest result. This only confirms that these seven displayed scheduler records differ. The peek interface does not expose complete historical payload identifiers or a mapping from each run ID to the stable operation/idempotency key accepted by the downstream system. Therefore downstream duplicate actions cannot be independently ruled in or out from available run records. Closing this requires the authoritative destination-system audit/activity history that joins automation run ID, applied stable operation ID/idempotency key, application time, and duplicate/rejection outcome. No customer/case values were copied into this repository.
+
+## 2026-12-02 16:30 JST latest per-ID recheck
+
+Source: read-only `automations_peek(jawbone_id)` for the same seven exact IDs. UTC observation time 2026-12-02 07:30:35Z; times below are Asia/Tokyo. Six IDs reported enabled and the November intensive disabled. For each ID, displayed `last_run.id` equaled `latest_result.run_id`; every displayed run was recorded completed; `delivery_status=unknown` for all seven. The peek interface returns only one latest run/result per ID and does not enumerate the full day's history. No job configuration changed.
+
+| Exact ID | State / next scheduled JST | Latest returned run and result | Still unknown |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | enabled / 21:00 | `f13a5222-a7c4-8329-831d-8c5c52aa6186`; scheduled 15:00, started 14:59:42, completed 15:04:59; payload present | receipt; complete run history; downstream applied-operation ID |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | enabled / 17:09:49 | `4201a4b9-a278-8328-8a83-889e8214f5ae`; scheduled 16:09:49, started 16:11:32, completed 16:15:51; payload present | receipt; complete run history; downstream applied-operation ID |
+| `6b0637c0d84c81918b39426079e2bdbe` | disabled / none | `5159a553-8018-8332-a65a-06faa58a1a75`; last displayed 11/30 23:00, completed 23:07:57; no 12/02 run shown | receipt; disable audit; historic downstream activity |
+| `6b0613a89ce081918c5eafe9357893c6` | enabled / 21:30 | `53bc960d-b9c0-8332-9439-fa8f57918342`; scheduled 15:30, started 15:35:00, completed 15:40:57; payload present | receipt; complete run history; downstream applied-operation ID |
+| `Automation_ef584e3760788191bc70294b263500b4` | enabled / 12/03 08:00 | `22178f02-ec7c-832b-badd-2929b36229ec`; scheduled 12/02 08:00, started 08:03:43, completed 08:07:45; payload present | receipt; complete run history; downstream applied-operation ID |
+| `6b05ba93e590819189c44d2e0b766710` | enabled / 21:00 | `1ded45f2-af98-8323-beb7-5597a0c41eba`; scheduled 15:00, started 14:59:22, completed 15:01:15; payload present | receipt; complete run history; downstream applied-operation ID |
+| `6b05900f418481918dd2d08bec65ef5a` | enabled / 16:45 | `5ea30695-eb10-832c-bc49-be0ca4b58a47`; scheduled 15:45, started 15:43:48, completed 15:46:36; payload present | receipt; complete run history; downstream applied-operation ID |
+
+Six latest runs shown here were scheduled on 2026-12-02 JST (16–50, 51–100, CORE, skill product, one-off commercial, HQ/15). The disabled November intensive's latest displayed run remains 11/30. This is not a complete count of today's fires. The seven displayed run IDs are distinct, which only distinguishes the scheduler records; downstream duplicate application is still not independently verifiable without the authoritative destination-system activity/audit record tying each automation run ID to a stable operation/idempotency key and result.

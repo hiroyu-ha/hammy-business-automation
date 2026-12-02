@@ -99,3 +99,20 @@ The seven-day window still needs six more consecutive daily records, actual deli
 重複の独立照合: ここで見えるrun IDとscheduled timeの組では同一runレコードの重複表示は検出しなかった。ただし、同一業務処理の二重実行有無は確認できない。過去全runのpayload識別子と、各runが下流へ適用した安定業務ID/idempotency keyの対応をこのpeek面から取得できないため。閉じる情報源は各処理の権威ある書込み先の監査/活動履歴画面で、automation run ID、安定業務ID/idempotency key、適用時刻、重複/拒否結果を結合表示する記録。今回の照合はその監査履歴を取得したものではない。
 
 本日はDay 0の同日記録のみ。7日連続の記録は成立しておらず、「安定」と認定しない。OS/FLEET回復イベント、receipt、重複有無の独立検証は未取得。既存7 IDは6 enabled/1 disabledのまま。新規作成・再有効化・変更なし。
+
+## Day 0 同日追記 — 2026-12-02 16:30 JST（7 ID再確認）
+取得時刻: 2026-12-02 16:30:35 JST / 2026-12-02 07:30:35 UTC。既存7 IDへのread-only automation peekを実施。集中jobを再peekし、enabled=false・次回なしを再確認。定期設定は変更していない。
+
+| ID | 状態・次回予定 (JST) | 返却された最新run / 結果 | delivery |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | enabled; 次 21:00 | `f13a5222-a7c4-8329-831d-8c5c52aa6186`; 12/02 15:00予定、14:59:42開始、15:04:59 completed。payloadあり。 | unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | enabled; 次 17:09:49 | `4201a4b9-a278-8328-8a83-889e8214f5ae`; 12/02 16:09:49予定、16:11:32開始、16:15:51 completed。payloadあり。 | unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | disabled; 次回なし | `5159a553-8018-8332-a65a-06faa58a1a75`; 11/30 23:00予定、23:07:57 completed。今日のrun表示なし。 | unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | enabled; 次 21:30 | `53bc960d-b9c0-8332-9439-fa8f57918342`; 12/02 15:30予定、15:35:00開始、15:40:57 completed。payloadあり。 | unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | enabled; 次 12/03 08:00 | `22178f02-ec7c-832b-badd-2929b36229ec`; 12/02 08:00予定、08:03:43開始、08:07:45 completed。payloadあり。 | unknown |
+| `6b05ba93e590819189c44d2e0b766710` | enabled; 次 21:00 | `1ded45f2-af98-8323-beb7-5597a0c41eba`; 12/02 15:00予定、14:59:22開始、15:01:15 completed。payloadあり。 | unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | enabled; 次 16:45 | `5ea30695-eb10-832c-bc49-be0ca4b58a47`; 12/02 15:45予定、15:43:48開始、15:46:36 completed。payloadあり。 | unknown |
+
+このpeekで最新runが12/02発火だったのは6 ID（16–50、51–100、CORE、スキル商品、単発案件、HQ/15）。いずれも結果payloadありで、deliveryは `unknown`。集中jobはdisabledのまま、表示された最新runは11/30。peekは1 IDあたり最新run/resultのみを返すため、今日の全発火数や未表示runを数えていない。表示中7件のrun IDは相互に異なり、各 `last_run.id` と `latest_result.run_id` は一致した。
+
+重複判定は未取得。run IDの区別から同一業務処理の二重実行を除外できない。各書込み先の権威ある監査/活動履歴でautomation run IDと安定業務ID/idempotency key、適用時刻、重複/拒否結果を結合する証拠が必要。receiptも7件すべて `unknown`。7日連続の実記録は未成立で、安定とは認定しない。OS/FLEETの回復イベントも未確認。
