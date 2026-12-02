@@ -341,3 +341,18 @@ HQ `af20cc66d140f05a5cf73b390bfbc9b14efe05e9` の `codex/returns/hq.md` はblob 
 | 旧0/4検索ログ | 過去実行環境/connector auditの保管者。保管者・保存先・run ID未特定。 | 呼出引数/range/query/time/resultを含む原ログが提示された場合のみ照合。現行の到達経路は未取得。 |
 
 すべての依頼文は下書きのまま未送信。日付・担当者・正規trackerは推測で埋めない。STOP/HOLD50維持。
+
+## 巡回141 — HQ所見・依頼先・FINAL-v2範囲の更新（2026-12-03 JST）
+
+開始時にfetchしたHQ `2f27fed5bc56f29fbed45d08a044dd4eb0af918d` とbuild-out `beb6eb2b0c36a645153f8d4a6a3d95a71a7f6ce0` を実読した。HQ本文804行は既読770行＋今回の新規34行を累積して全文確認。HQ巡回137の商業所見は旧返却 `429d4e2…` の1行変更・参照整合のみで、現行自部門返却 `33f3b5b…` は未検証。build-outの現行FINAL-v2は520行で、前巡回までの499行＋今回の新規21行を累積実読した（blob確認のみではない）。内容の集約cutoffは巡回139である。
+
+Driveマスターv35は全文99,845文字・418行を再取得し、本文内「照合日」「最新照合」「tracker」は各0件、「事業進捗ダッシュボード」は1件。候補Dashboardは7タブ。全grid検索は「照合日」0行、「照合」16行、切り捨てなし。設定tabの担当/責任者関連9語も各0行。Drive metadataからowner/last editorは得られず、候補sheetも正規trackerとは確定できない。詳細な範囲とtab別件数は `commercial-execution.md` の巡回141記録を参照。
+
+| 要る原票・回答 | 持ち主（役割。人名未取得） | 取得経路・返却形式 | 本部の受領確認 |
+|---|---|---|---|
+| 正規trackerの正式名称・参照先、tab/fieldまたは公式log、実担当者 | FINAL-v2が指すtracker custodian、または公式照合log閲覧権限者 | 権限者が正規名称/locator、tab/fieldまたはlog識別子、担当責任と閲覧権限を提示。特定できない項目は未取得と返す。 | FINAL-v2の指定との一致、回答者の役割と権限、候補Dashboardとの同一性を確認。 |
+| 最新照合日（JST） | 上記custodianまたは公式log閲覧権限者 | 正規原典の照合欄/logを読み、原典参照と日付（JST）のみを返す。 | その値が実照合日であること、原典・権限・JSTを確認。Drive更新時刻や検索結果で補わない。 |
+| 現行owner/claim状態 | 商業owner/claim custodian。正規台帳と実担当は未取得。 | custodianが正規台帳locatorを示し、必要に応じ媒体の公式画面/receipt/監査記録を見られる権限者が区分件数・確認日だけ返す。 | 原典の正規性、回答者権限、基準日、件数整合、不明区分を確認する。案件別値は受け取らない。 |
+| 過去0/4検索の実行記録 | 過去実行環境またはconnector auditの保管者。人・保存先・run ID未特定。 | 呼出引数、範囲、検索語、時刻、結果が分かる原ログ/auditを取得する。現在の公開repo/Driveから保存先への経路は未取得。 | ログが提示された場合だけ既存記録と照合し、検索件数を再現する。 |
+
+照会文は下書きのみで送信しない。正規tracker、実担当、最新照合日、owner/claim台帳、過去検索ログの原票は未取得のまま。STOP/HOLD50維持。
