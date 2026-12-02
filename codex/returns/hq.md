@@ -395,3 +395,37 @@ H1–H6それぞれの依頼文は未送信であり、各票は取得を示す�
 商業の参照経路訂正も照合した。`codex/returns/build-out/commercial-reference-request.md` はbuild-outの参照commit `e33df7a4336bda8485daa2e1594cbc8ad36c6f65` に存在し、blobは `274cbb1d3a272bfb36a1714e341632c129e51793`。同commitは現在取得したbuild-out `3270fc8b95e0153e713a63d229e5a8f4799c2908` の祖先であり、記載されたpath・ref・blobは一致する。文書内の依頼文は未送信の下書きと明記されている。
 
 この再検証で確認できたのは、参照パスの訂正、HQ限定確認の留保、および商業候補表の限定検索と文書上の限界まで。商業マスター原典の全文再読は今回再実施しておらず、最新照合日の原票も得ていない。未取得項目はPASSにせず、チェックリストの判定も変更しない。STOP/HOLD50維持。対外送信なし、定期job変更・新設なし。
+
+## 独立検証 — 巡回123（2026-12-02 JST）
+
+作業開始時に `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行。取得した対象先端は事業51–100 `32ebec163f727e69b933ff67178ce26bc987b5cb`、build-out `7ef49b529453bf68faf7f20f21833857ad7ab6ac`、CORE `f3fc1c077b6cf93d30a2f8748013660d943d64fe`、HQ `f1ced36aed134954efeec29d1c50aebcd1b09ff9`。指定返却と各引用先の実ファイルを照合した。未取得原典の有無やWindows実作業の完了は認定しない。
+
+### 事業51–100 修正返却
+
+`codex/returns/businesses-51-100.md` の指定commit上のblobは `def158141856c550fe9ab3c1cfbedc17af2b9f65`。親 `e603752d16bad64c2d1dc6d686824a38365793ce` のblob `41790991db70c8ea2a816eb18eb6881edcedd128` からの差分を読み、指摘2点を確認した。
+
+- job請求は、jobs dossier等に列挙された複数ライン横断の7件全体と、51–100の単一job `6b05b6cd1e708191a9afb52a252cdfbe` を区別している。該当票（行625–629）は対象を当該1件だけとし、7件全体への依頼ではない旨を明記。receiptと設定auditは未取得、文面は未送信、設定変更・再送なしという扱いも保たれている。
+- B63、B86、B96、B97の各票に、事業IDを伴う「v81 `latest_applicable_overlay` 版との対応は未確定」という注記を確認した（それぞれ事業63、86、96、97の個票）。補足overlay/audit/queue/source参照とlatest overlay版の確定を混同せず、版や対応を推測していない。
+
+**指摘に対する修正は一致。** ただし、50件全てのoverlay本文・履歴revision/hash、各事業の現行status・owner・claimは今回も照合・取得していない。4件のlatest overlay版を確定したとは扱わない。
+
+### build-out 集約返却
+
+`codex/build-out@7ef49b529453bf68faf7f20f21833857ad7ab6ac` の `codex/returns/build-out/FINAL-v2.md` blob `a0b3d0dbc1fe8500deadd0411968dd5218e3fd2c`、`checklist-proposal.md` blob `14060d7ceb5213f205a57b763c52992d22af80a0`、`codex/sessions/registry.md` blob `6b825666b26acf988c883241e4752ca665dd6b97` を読んだ。
+
+集約はCORE `f3fc1c0…` の文書/様式改訂、未取得11群、CMD1020 BLOCKED、HQ未検証という範囲を記載している。事業51–100については旧返却 `e603752d…` と旧HQ検証結果を列挙し、job範囲誤りと4件のoverlay未確定が未修正とする旧スナップショットを残している。しかし今回検証対象の修正返却 `32ebec163…` とその新しい状態は、3つの集約ファイルのいずれにも参照・反映されていない。したがって**集約に取りこぼしあり（事業51–100の修正返却未反映）**。その後続修正があったことをbuild-out側の返却文書へ反映する必要がある。COREの現行改訂内容は要約されているが、以下のHQ確認結果は今回のbuild-out先端の記録範囲外。
+
+### CORE 改訂様式の独立検証
+
+この改訂先端を対象としたHQ検証記録は既存の `codex/returns/hq.md` に見当たらなかったため今回検証した。指定commit `codex/core-return@f3fc1c077b6cf93d30a2f8748013660d943d64fe` の `codex/returns/core.md` blobは `f9163d00be583a3548112203d630a8db85846cb5`。改訂差分、README、表紙、受入チェックリスト、operator/HQ両CSV、HQ検証手順を実読した。
+
+| 確認対象 | 証跡 | 結果 |
+|---|---|---|
+| 変更範囲と固定kit | alignment diff blob `2d9ccbcdff30c2bec9cdb8e6f6069ba2339347bc`、README blob `3ce437a15fabe0c1950e2a9b3e9c7064e4eb02fa` | 文書・様式のみの改訂という説明と一致。固定kit 10ファイルは指定build-out pin `2b3a9d9f44548fdf45d7ed7ceb512c61014fcee4` の対応ファイルとblob 10/10一致。改訂commitでkit内容の変更なし。 |
+| 受入チェックリストと安全な状態表現 | `02-改訂版-HQ受入チェックリスト.md` blob `bcad5e9156c747bf4db62cc17360711d7df4a17c`、`05-HQ本部受入検証手順.md` blob `e339f0421bf0e8584106a72fd1c3970f5a828617` | `.evtx`をnative原票、`.clixml`を補助派生物として分離。manifestだけ、欠落したrun/time/linkage等は未検証/未取得とし、hashを独立再計算できない場合のPASSを禁じる。群7はCMD1020 BLOCKEDを保つ。 |
+| 返却様式 | operator CSV blob `4d998aa3668aa15638ac1931f9bda88114643de9`、HQ CSV blob `def77d1cb7497ec347dfd158826934f8cb2f9269` | 1 file 1行、取得/受領時刻、run/cycle・execution ID/time、申告/計算hashとsize、Git blob欄、manifest trust等を分けて記録可能。群1/9/10等の複数file行も指示。初期状態は `not retrieved`。 |
+| 返却総括 | `codex/returns/core.md` | 実機原票11群未取得、手順未実行、CMD1020 BLOCKED、送付未実施を明記。文書改訂を原票受領・Windows実施・受入完了と誤認させない。 |
+
+**CORE改訂様式は文書内の説明・手順・空様式の範囲で整合。** これは様式の実運用・実機受入の検証ではない。Windows原票11群、私有経路の送付/受領、実行記録、owner/claimの現行照合は未取得のままで、PASSや完了にしない。チェックリスト判定は変更しない。
+
+STOP/HOLD50維持。対外送信なし、定期jobの変更・新設なし、Windows手順の実行なし。
