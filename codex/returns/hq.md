@@ -307,6 +307,27 @@ Git上の返却・manifest・FINAL-v2・source-index blob SHAを、各記載ref/
 
 以上は出典整合性と請求票の記載状況に関する独立確認であり、チェックリスト判定を変更しない。STOP/HOLD50維持、定期job変更/新設なし、対外送信なし。未送信文面のみを確認し、認証情報・個人情報・顧客非公開情報は本追記に含めていない。移行・切替・受入完了の認定はしていない。
 
+## 独立再検証 — 事業1–15横断請求票（2026-12-02 JST）
+
+作業開始時に `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行。対象返却は指定先端 `codex/businesses-1-15-return@f5794462ea0e9affe6b2e1d0c77a661396a15e86`、`codex/returns/businesses-1-15.md` blob `9d51c1fc1b2abfc77de5ac3f674e67fd1e32a0d8` と一致。集約側は `codex/build-out@2b3a9d9f44548fdf45d7ed7ceb512c61014fcee4`。両参照ともfetchした実体を基準とした。
+
+### H1–H6の留保・表現確認
+
+| 請求票 | 確認結果 | 根拠と制限 |
+|---|---|---|
+| H1 既存7 jobのreceipt・設定監査 | **記載範囲内で一致** | 文書は実行履歴と配信詳細の確認を依頼し、deliveryまたはrecipient-side message ID、設定監査を要求。受領記録が結べない場合は `unknown/not retrieved` とし、completed/payloadを受領扱いしないよう明記。依頼文は「未送信」。引用先 `codex/returns/build-out/jobs-dossier.md` blob `dfd6453d1ebf4421cac478ec9a1d6bb7a940f1ea` と `operations/stability-ledger.md` blob `f321832fec09ab5e0df8c7efb19ce388bbbe6ba2` はbuild-out@2b3に実在。stability-ledgerのDay 0観測は7件すべてdelivery `unknown`、設定監査/recipient receiptを未取得としている。現行の最新状態を今回独立peekしたものではない。 |
+| H2 商業追跡表の最新照合日 | **記載範囲内で一致** | dashboard IDは候補に限定し、商業FINAL-v2の正規trackerと同一と断定していない。正式名/ID/tab/cell、owner、照合日を未取得と明記し、日付とstatus-only結果だけを求める未送信文面。FINAL-v2はbuild-out@2b3 blob `c8389ade5ff4ad2833fd63fbe8c118e7f3e96ba9` に実在。Google Drive/Sheet上の現行ownerまたは最新照合日を新規取得したとは扱わない。 |
+| H3 7日連続安定記録 | **記載範囲内で一致** | 実日ごとのrun/receipt・重複照合・回復・受入が必要とし、未作成日/欠測を埋めず、実測後に限って7日連続を判定すると明記。文面は未送信、job設定/周期の変更・手動実行・送信を求めていない。参照先 `operations/stability-ledger.md` blob `f321832fec09ab5e0df8c7efb19ce388bbbe6ba2` とjobs dossier blob `dfd6453d1ebf4421cac478ec9a1d6bb7a940f1ea` は実在し、台帳も7日安定認定なしとしている。 |
+| H4 下流の独立重複照合 | **記載範囲内で一致** | run IDだけでは重複不存在を証明できない、書込み先locator・job/destination mapping・ownerは未取得と明記。権威ある監査履歴でrun IDと安定業務ID/idempotency key等を照合する依頼文は未送信。jobs dossierとstability ledgerの現物も、書込み先との独立結合がないため未確認としている。 |
+| H5 後継HQ受入・切替・旧チャット保管 | **留保の内容は一致、受入パックのパス記載に不一致** | 受入/切替/保管を実施済みとはせず、テンプレート・計画・ACKを完了証拠にしないよう明記。依頼文は未送信。記載された `codex/returns/build-out/hq-acceptance-pack.md` はbuild-out@2b3に存在しない。実在するパックは `codex/hq-return@90e3b2d3c03b2b714328673107b425f77646eff6` の `codex/returns/hq-acceptance-pack.md`、blob `e02dccc132f7c000f720808b2fa8d247c82787c5`。実物冒頭は手順・証跡様式で、受入/切替の実施記録ではないと明記。したがってパックの内容に関する留保は正しいが、引用パスの修正が必要。実際のarchive location/receiptは依然未取得。 |
+| H6 GitHub rules画面/API監査 | **記載範囲内で一致** | 現行checklist #02 PASSとrules画面未取得を別扱いし、今回の読取では画面/APIを取得していないと明記。repo owner/adminへread-onlyでmainと返却branchへの適用・継承、required checks/reviews、bypass等を確認する未送信依頼。`acceptance/checklist-20.md` はfeat@7c5bc367 blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` と実物一致し、#02 PASSを示す。ただしこれはGitHub rules設定自体の証拠ではない。rules画面/API情報も本再検証では取得していない。 |
+
+### 判定要約
+
+H1–H6それぞれの依頼文は未送信であり、各票は取得を示すものではない。取得済みと読める完了主張は見当たらず、未取得の項目は未取得のまま記録されている。「この文書の取得/読了に限って解消」という記述も、HQが返却ファイルを読んだことだけを指し、H1–H6の原票取得とは区別されている。Git出典の上記blob SHAは記載ref/pathと照合した。Drive候補ID、GitHub画面/API、各jobの現行管理画面、recipient/destination audit、旧chat archiveは本作業で新規取得しておらず、実在/不存在や現在状態を推測しない。
+
+したがって横断請求票は **留保・未取得の扱いについて実質的に整合**。ただしH5の受入パック参照パスは不一致として修正待ちに記録する。チェックリスト判定は変更しない。STOP/HOLD50を維持し、対外送信、job設定変更/新設、手動実行はしていない。認証情報・個人情報・顧客非公開情報を追記していない。
+
 ## 独立検証 — 新着4返却（2026-12-02 JST）
 
 開始時に `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行し、指定された対象先端を取得した。取得した参照を基準に、返却本文・引用先・記載範囲・未取得の扱いを照合した。以下の「一致」は記載された履歴・限定範囲内での出典/主張の整合を指し、現行業務状態や未取得原典の不存在を認定しない。
