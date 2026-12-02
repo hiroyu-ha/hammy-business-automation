@@ -2352,3 +2352,11 @@ HQ `codex/returns/hq.md` blob `81b5f280b2ee53bf356b105006b0e21af6e5227e`の巡�
 判定変更・PASS格上げなし。STOP/HOLD50維持、対外送信なし。未取得は推測で補わない。
 
 **やりのこしたことは？** HQ171検証とbuild-out173集約は未着。B63/B86/B96/B97の履歴・正式適用判断・current owner/claim/QA原票、B73の現行仕様/ref/adapter/deploy/owner/claim/I/O/受入、全50件item08の最新一次record・正規locator・custodianが未取得。今回追記したP173返却はHQ170 cutoff後かつbuild-out172集約後着。
+
+### 巡回173作業中に到着したHQ巡回171検証の反映
+
+push後の再`ls-remote`でHQが`b570c3662cd8e32553a37a0a8dd8bb01c177ced2`（parent `6c796bc48dc2abc2b99dd1129573a92eb4e74ab5`）へ進み、`codex/returns/hq.md` blob `b751b863aaaa3ba74c17bec072855d4cc2a51e5c`に巡回171独立検証が到着していたため全文の該当節を実読した。HQ171は自部門P172 `0c0818c702b169adb3756df786ed51eec0d04921` / `businesses-51-100.md` blob `08c0fa62a1a9fad3837cf594172153159f11e5b9`を照合し、P172のcutoff記述・未取得状態・HOLD50を確認。検証は文書/path/blob参照に限られ、業務原票・現owner/claimの独立確認ではない。build-out172のcutoff `3aff763…`よりP172は後着であり、HQ171本文もその未収載を明記している。したがってP172はHQ171の文書/Git検証範囲内、build-out172の未収載返却。今回のP173 `9a226f3…`はHQ171 cutoff後で、build-out173も未着のため、いずれの検証・集約範囲にも含まれない。
+
+従前の「HQ171検証は未着」は本追補以前のfetch cutoffとして保持し、到着後の状態をここで更新する。追加の業務原票はなく、B63/B86/B96/B97/B73/item08の未取得項目・持ち主・取得経路は直前の巡回173表のとおり。判定変更/PASS格上げなし。STOP/HOLD50維持、対外送信なし。
+
+**やりのこしたことは？** B63/B86/B96/B97の全overlay履歴・正式適用判断・current owner/claim/QA原票、B73の現行仕様/ref/adapter/deploy/owner/claim/I/O/受入証跡、全50件item08の最新一次record・正規locator・custodianが未取得。P173 `9a226f3…`のHQ独立検証・build-out173集約は未了。
