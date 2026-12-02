@@ -666,3 +666,13 @@ build-out c851は商業返却`78aac671fadccb05e2206b992fa5613c3530ea32`を後着
 役割保持者の実名、tracker名、日付は未取得。照会文は作成済み下書きのみで送信しない。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし。
 
 **やりのこしたことは？** 本部側の責任分担/ACL台帳による実custodian等の特定と、tracker登録・担当割当・公式照合日原票の権限者からの取得・本部照合。照会文は未送信。
+
+## 巡回166 更新 — HQ165・build-out最新集約の照合
+
+開始時`git ls-remote`と明示fetchの実測refはHQ `c4d6d10b3e698f3d886621c0e514a308bca42588`、build-out `6d1764acb45ea8d899f87b90a246aa59fbaf7bcf`、自部門`41484e5fba74f0de208d7b9b1bd30e3375863bb9`。実読したHQ blob `759ba4aac6621c0ad499270b208a5f97418ba369`、build-out FINAL-v2 blob `940af76027c6780472467174061bbbdd1a045149`、registry blob `6380acbdb8812563d6f11af11cfcb7d9e00970b8`。
+
+HQ165はc851 cutoff時点の商業`61f7e45`を照合し、その旧追記にあるc851 FINAL-v2=`54f91e…`/registry=`6d598f…`の逆割当を不一致と指摘。実treeの正しい対応はFINAL-v2=`6d598f74139a41c51df0b8fe205fd0fec3022e3`、registry=`54f91e58c55a212f3b20e41a6b9047872da92db4`。後着`41484e5`の最新追記とbuild-out後着表の3 path/blobはこの対応と一致する。旧記述は履歴内に残るため、訂正対象範囲を最新追記に限って記録し、過去記述全体を訂正済みとはしない。HQ165は`41484e5`の独立検証ではない。build-out 6d1764aも同refを後着行に記録するが、業務原票を検証したものではなく、HQ165を集約済みとは読めない。
+
+取得経路は維持: (1) 内部責任分担/ACL台帳管理者がtracker custodianを特定し、正式登録locator・tab/field/log ID・権限根拠を返す、(2) 責任表管理者/custodianが有効期間・対象範囲付き担当割当原票を返す、(3) 正規trackerの日付field/log閲覧権限者がread-onlyで原典locator・公式日付・timezone・field定義を返す。本部は正規性、現行性、回答権限、担当期間、日付fieldの意味を確認する。全項目は未取得。照会文は未送信。STOP/HOLD50維持、外部送信なし、判定変更/PASS格上げなし。
+
+**やりのこしたことは？** 実custodian/責任表管理者と3原票（正規tracker登録、現担当割当、公式最新照合日）を特定・取得し本部で照合すること。商業`41484e5`のHQ独立検証も未了。

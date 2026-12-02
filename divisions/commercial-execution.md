@@ -534,3 +534,13 @@ push前再fetchでHQ `843e49c1891b72ccb91f15810cb35a764567e71f`（`hq.md` blob `
 正規tracker/custodianは本部の責任分担・ACL台帳管理者が役割保持者を特定し、正式locator・tab/fieldまたはlog ID・権限根拠を取得する。実担当者は責任表管理者またはcustodianから適用期間と範囲のある担当割当原票を取得する。公式最新照合日は正規trackerの日付field/log閲覧権限者からread-only原記録locator・日付・timezone・field定義を取得する。原票・実名・tracker名・日付はいずれも未取得。照会文は未送信。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし。
 
 **やりのこしたことは？** 本部台帳から実custodian/責任表管理者を特定し、正規tracker登録・担当割当・公式照合日原票を権限者から取得して本部照合すること。
+
+## 巡回166 更新 — HQ165・構築巡回165集約
+
+開始時の`ls-remote`/fetch実先端はHQ `c4d6d10b3e698f3d886621c0e514a308bca42588`、build-out `6d1764acb45ea8d899f87b90a246aa59fbaf7bcf`、商業`41484e5fba74f0de208d7b9b1bd30e3375863bb9`。HQ blob `759ba4aac6621c0ad499270b208a5f97418ba369`、build-out FINAL-v2 blob `940af76027c6780472467174061bbbdd1a045149`・registry blob `6380acbdb8812563d6f11af11cfcb7d9e00970b8`を実読した。
+
+HQ165はc851と開始時の旧refを文書/Git範囲で照合し、旧商業`61f7e45`のbuild-out blob対応逆転を指摘した。実treeではFINAL-v2=`6d598f74139a41c51df0b8fe205fd0fec3022e3`、registry=`54f91e58c55a212f3b20e41a6b9047872da92db4`。商業`41484e5`の最新追記と構築後着表の参照は正しいpath/blobの対応を用いるが、旧記述は履歴として残る。HQ165は`41484e5`を独立検証していない。tracker・実担当・公式最新照合日の原票は未取得。
+
+取得経路: 本部の責任分担/ACL台帳管理者が実custodianを特定し、正式tracker登録・locator・tab/field/log IDと権限根拠を取得する。責任表管理者/custodianから有効期間付き現担当割当原票を取得する。正規trackerの日付field/log閲覧権限者からread-only原記録locator・日付・timezone・field定義を取得し、本部が権限と原典性を照合する。実名・tracker名・日付は未取得。照会文未送信。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし。
+
+**やりのこしたことは？** 実custodian・担当原票・正規tracker・公式最新照合日を原典と権限者から取得し本部で照合すること。`41484e5`に対するHQ独立検証は未了。

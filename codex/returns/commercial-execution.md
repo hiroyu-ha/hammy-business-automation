@@ -1269,3 +1269,35 @@ HQ巡回164報告は、その比較cutoffより後に届いたB16 `7ce66f390c44e
 取得経路は役割・原票・必要な返却形式まで具体化したが、本部の責任分担/ACL台帳を今回取得しておらず、役割保持者の特定や照会は未実施。照会文は既存下書きのみで送信していない。STOP/HOLD50維持、対外送信・応募・投稿・納品なし、定期job変更・新規作成なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？** 本部の責任分担/ACL台帳からtracker custodian等の実役割保持者を特定し、正規tracker登録・権限根拠、現行の担当割当原票、正規field/logの公式最新照合日を権限者から取得して照合すること。すべて未取得で、日付・人物・tracker名は推測していない。照会文は未送信。
+
+## 巡回166 — HQ165・最新構築集約の反映（2026-12-03 JST）
+
+### 開始時実測と実読範囲
+
+開始時に`git ls-remote origin refs/heads/codex/hq-return refs/heads/codex/build-out refs/heads/codex/commercial-return`を実行し、その後、各refをremote-tracking refへ明示fetchした。開始時の実先端はHQ `c4d6d10b3e698f3d886621c0e514a308bca42588`、build-out `6d1764acb45ea8d899f87b90a246aa59fbaf7bcf`、自部門 `41484e5fba74f0de208d7b9b1bd30e3375863bb9`。
+
+- HQ `codex/returns/hq.md` blob `759ba4aac6621c0ad499270b208a5f97418ba369`の巡回165独立文書/Git照合節を実読。
+- build-out `codex/returns/build-out/FINAL-v2.md` blob `940af76027c6780472467174061bbbdd1a045149`と`codex/sessions/registry.md` blob `6380acbdb8812563d6f11af11cfcb7d9e00970b8`の巡回165集約・後着ref表を実読。
+- commercial-return `41484e5`の3返却path/blobと取得経路の追記を再確認。main `a507dafd97fab84c1e82e300ebe57c9a26b2569b`、handoff `145793b04d13596ad4e93d52277654da004a8f5e`、division `b7f102e8e6f98ce538009102ef67152692cd60d1`。
+
+### HQ165の所見、構築集約との突合、自己照合
+
+HQ165は構築`c85112062a513bff88b5806294dc9b4e14b69bd6`と開始時点の旧部門先端の文書/Git参照を照合している。HQ本文の商業行は`61f7e451`の3 path/blobを対象にし、正規tracker・担当・公式照合日は未取得と記す。HQは、同時点の商業61f7の追記においてbuild-out `c851120`のFINAL-v2 blobとregistry blobの値が逆に割り当てられている、と不一致を具体的に記録している。
+
+構築の最新先端`6d1764a`はFINAL-v2の巡回165集約に、当初のHQ164/c851 cutoffと作業中に到着した各部門先端を時点別で記録する。後着表には商業`41484e5`と3 blobを記録し、巡回164追記が正しいpath対応（FINAL-v2 blob `6d598f74139a41c51df0b8fe205fd0fec3022e3`、registry blob `54f91e58c55a212f3b20e41a6b9047872da92db4`）を用いたことを記す。実treeでもこのpath/blob対応を確認した。従って、HQ165が指摘したのは旧`61f7e45`記載の内部不一致であり、後着`41484e5`の最新追記の対応は整合する。一方、旧時点の記述は履歴として文書内に残っているので、今回の追記をもって全過去記載が一括修正されたとは扱わない。
+
+HQ165の検証対象はc851とその開始時refであり、HQ165本文に後着として表記される`41484e5`をHQ独立検証済みとはしない。build-out最新文書は同SHAを後着表に記録しているが、その表は文書参照/到着区分であり、業務原票検証を意味しない。また、build-out FINAL-v2の今回読んだ節はHQ164検証を元にした集約で、HQ165報告を検証済み・集約済みとする記述は確認できなかった。
+
+### tracker・実担当・公式最新照合日の取得経路（再確認）
+
+HQ165・build-out最新版・商業最新返却のいずれにも、trackerの正規登録、実担当の有効な割当原票、または公式最新照合日の原記録はない。既存の取得経路を次のとおり維持し、実名・tracker名・日付は未取得のままとする。
+
+| 未取得項目 | 要る原票・持ち主の役割 | 取得経路 | 本部の確認事項 |
+|---|---|---|---|
+| 正規tracker・custodian | 責任分担表/ACL台帳と正式tracker登録、canonical locator、対象tab/fieldまたは公式log ID、アクセス権根拠。持ち主は内部責任分担・ACL台帳管理者、次いでtracker custodian/公式log閲覧権限者。 | 本部が現行責任分担表とACL台帳から役割保持者を特定し、登録原票と閲覧権限根拠を取得する。 | 登録の正規性・現行性、対象記録との対応、回答者の閲覧/回答権限。 |
+| 実担当者 | 有効期間・範囲付き現行担当割当原票/公式責任表と根拠record locator。持ち主は責任表管理者またはtracker custodian。 | 責任表管理者から役割、開始/終了日、対象範囲、根拠locatorを受領し、必要ならcustodianに照合業務との対応を確認する。 | 対象作業との一致、期間の現行性、割当権限。一般Drive owner等で代替しない。 |
+| 公式最新照合日 | 正規trackerの日付fieldまたは公式reconciliation logの原記録。持ち主は当該field/logの権限ある閲覧者。 | tracker確定後に権限者がread-onlyで確認し、locator・記載日・timezone・field定義を返す。 | 原典性、回答者権限、fieldの意味、時刻基準/timezone。更新日時や限定検索を日付の代わりにしない。 |
+
+今回、責任分担/ACL原票および商業tracker実体には到達していない。照会文は既存の下書きのみで未送信。STOP/HOLD50維持、対外送信・応募・投稿・納品なし、定期job変更・新規作成なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？** 本部の責任分担/ACL台帳から実際のcustodian・責任表管理者を特定し、正規tracker登録と権限根拠、現行担当割当原票、正規field/logの公式最新照合日を権限者から取得して本部で照合すること。HQ165 cutoff後の商業`41484e5`はHQ独立検証が未了。照会文は未送信。
