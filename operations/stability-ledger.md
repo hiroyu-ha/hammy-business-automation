@@ -133,3 +133,20 @@ The seven-day window still needs six more consecutive daily records, actual deli
 | `6b05900f418481918dd2d08bec65ef5a` | enabled / 17:45 | `4d0771c1-421c-8323-9c5d-e5ac35fb5849`; 16:45予定、16:47:04開始、16:48:48 completed | latest_result.run_id一致、結果あり、delivery unknown |
 
 今日の発火をこの時点の最新peekで確認できたのは6 ID。各表示run IDは相互に異なり、同一ID内でlatest resultとrun IDが一致した。peekはIDごとの最新runしか返さないため、当日全runの網羅数とはしない。重複確認は未確認: downstream適用記録・安定業務ID/idempotency keyとの独立照合なし。復旧イベントはWindows/OS原票未取得のため未確認。全7件ともdelivery receipt未取得/unknown。Day 0の追記であり、7日連続の記録は揃っておらず「安定」と認定しない。停止条件は維持し、定期設定の新規作成・再有効化・変更なし。
+
+
+## Day 0 同日追記 — 2026-12-02 17:17 JST（7 ID再確認）
+
+取得時刻: 2026-12-02 17:17:50 JST / 2026-12-02 08:17:50 UTC。既存7 IDに個別read-only peekを実施。ジョブ設定は変更していない。出力本文や案件値は公開台帳へ記載しない。
+
+| ID | 状態 / 次回予定 (JST) | 最新run / 予定・開始・終了 (JST) | 結果と配送 |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | enabled / 21:00 | `f13a5222-a7c4-8329-831d-8c5c52aa6186`; 15:00 / 14:59:42 / 15:04:59 | completed、result ID一致、delivery unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | enabled / 18:09:49 | `8a9509e9-d68c-8333-acf3-07f51355ef08`; 17:09:49 / 17:09:28 / 17:12:21 | completed、result ID一致、delivery unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | disabled / 次回なし | `5159a553-8018-8332-a65a-06faa58a1a75`; 11/30 23:00 / 23:01:48 / 23:07:57 | completed、result ID一致。12/02 run表示なし。delivery unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | enabled / 21:30 | `53bc960d-b9c0-8332-9439-fa8f57918342`; 15:30 / 15:35:00 / 15:40:57 | completed、result ID一致、delivery unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | enabled / 12/03 08:00 | `22178f02-ec7c-832b-badd-2929b36229ec`; 12/02 08:00 / 08:03:43 / 08:07:45 | completed、result ID一致、delivery unknown |
+| `6b05ba93e590819189c44d2e0b766710` | enabled / 21:00 | `1ded45f2-af98-8323-beb7-5597a0c41eba`; 15:00 / 14:59:22 / 15:01:15 | completed、result ID一致、delivery unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | enabled / 17:45 | `4d0771c1-421c-8323-9c5d-e5ac35fb5849`; 16:45 / 16:47:04 / 16:48:48 | completed、result ID一致、delivery unknown |
+
+6 IDの最新表示runは12/02予定枠。集中jobはdisabledで、最新表示runは11/30。peekはIDごと最新の1 runだけ返すため、本日の完全な発火数は示さない。run IDの識別はできたが、下流業務の重複有無は未確認。受領/配信receiptも全7件未取得。復旧イベントは実機/OS原票未取得のため未確認。この日の点観測は7日連続記録にならず、安定認定しない。

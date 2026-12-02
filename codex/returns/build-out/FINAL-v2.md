@@ -95,3 +95,32 @@ GitHub `feat/initial-handover-index@fe5ba14f1178441a83f56d46c457271a40fcfeaa` �
 7. **後継HQ受入・レーン切替** — HQ返却は受入パック下書きのみ。閉じる情報源: 後継HQ本人の受入記録とレーン切替の証跡。7日安定記録が揃うまで実施しない。
 
 やりのこし: 上記7項目、旧チャットの保管、および7日記録の継続。STOPとHOLD50を維持し、ジョブ設定変更・新規作成・再有効化、対外送信は行っていない。
+
+
+## 2026-12-02 17:18 JST — HQ項目19独立再検証の差分
+
+### 取得した返却
+
+GitHub `codex/hq-return@bf5b170d1c33368185edf4c63b32223697d7b195` の `codex/returns/hq.md`（blob `fdea52646a896d1dfda2adebb7ccb047234471dd`）を実読し、直前先端 `0321a6cd448e1fb184a1eb720e32ac5cdfe7b22`（blob `dc26fd085328c8bf17d03459bfdf14c7dcf6d587`）と比較した。前ファイル内容は新ファイルの先頭と一致し、項目19独立再検証が追記されている。対象feat先端は `fe5ba14f1178441a83f56d46c457271a40fcfeaa`、比較対象build-out先端は `bbcdfc080a93fb33f035b01b9968d348185de0a7`。
+
+HQによる報告は19件中12件再検証済み、7件要再修正。7件は以下のとおり（指摘を要約し、修正済みとは扱わない）。
+
+| 対象 | HQの指摘と必要な修正 |
+|---|---|
+| `NEXT_ACTIONS.md` | #4の「現状未確認」は新しいbuild-outのread-only peek（6 enabled/1 disabled）に対して古い。履歴として日付を限定するのは妥当。#7の「Connect this repository in Codex — Done」は環境作成・公開・task開始と接続完了を混同する。現7 IDの残件と、接続で確認できた範囲に直す。 |
+| `divisions/businesses-16-50.md` | Drive v79対snapshot v17のcontent-collateという次工程名が古い。版レベル比較は別記録済み。B20/B35/B44/B41/B45の個別現行原票・claim確認に次工程を更新する。 |
+| `divisions/businesses-51-100.md` | v81対snapshot v47の版レベル比較を再実施する記述は重複。現行の残件であるB73仕様/owner/claim/source、receipt等に次工程を合わせ、HOLDを維持する。 |
+| `divisions/core.md` | Windows operator pack作成は、`operations/windows-operator-pack.md` とbuild-outのWindows kitが既にあるため古い。残件はWindows運用者による11群の実機原票返却。 |
+| `divisions/hq.md` | HQ v42対START_HERE/index_v16の版比較は既に記録済みなのに同じ照合を求めている。queue原因、B04/B06、現行owner/claim等の未取得原票へ次工程を改める。 |
+| `ledger/decisions.md` | 「This records the environment connection」は環境作成・公開をリポジトリ/account接続完了と誤読しうる。環境作成と認証/接続確認の範囲を分け、接続を未確認と明記する。 |
+| `recovery/README.md` | このREADMEは `recovery/` 内に手順・必須原票・diagnostic code references・templateがあると記述するが、feat先端の当該ディレクトリにはREADMEしかない。Windows packは `operations/windows-operator-pack.md` にある。実際の配置に合わせて記述または参照を修正する。 |
+
+12件再検証済みというHQの分類はその返却の判定として記録した。7件は未修正の指摘であり、ここでは修正・適用していない。HQ返却はチェックリスト本体の判定変更なしと明記。提案上の項目19はIn progressを維持し、新たなPASSはない。項目19の正式な判定変更はHQによる照合・適用待ち。
+
+### 今日の安定台帳追記
+
+2026-12-02 17:17:50 JSTに同じ既存7 IDをread-onlyで再確認。16–50の最新runが16:09:49枠から17:09:49枠へ進み、他の6 IDは前回記録時の最新結果のまま。詳細は安定台帳を参照。6 enabled/1 disabled、配信receiptは7件ともunknown。run/result ID一致は確認できたが、下流重複は未照合。7日安定とは認定しない。
+
+### 未取得のまま
+
+現行claim・個別原票（B20/B35/B44/B41/B45、B73等）、Windows原票11件、7ジョブの配信receipt/設定監査履歴、商業追跡表の最新照合日、重複の独立照合、7日連続記録、後継HQ受入・レーン切替、旧チャット保管は未取得/未実施。項目19の7指摘は原文照合を要する更新待ちで、チェックリスト本体の判定も変更されていない。

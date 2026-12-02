@@ -31,7 +31,7 @@
 | 16 | In progress | [jobs dossier](jobs-dossier.md) and [stability ledger](../../../operations/stability-ledger.md): seven exact IDs re-peeked 16:30 JST; six enabled, one disabled; latest run metadata recorded, receipts/audit trail absent. |
 | 17 | In progress | [session registry](../../sessions/registry.md) records Luna/lowest effort by source observation; speed and no-extra-cost evidence were not supplied. |
 | 18 | In progress | [round-trip reports](.) cover five source indexes and file hashes only; 1–15 round-trip evidence and division-environment execution/recovery are not established by these task returns. |
-| 19 | In progress | [independent verification](verification.md) records build artifacts; HQ applied the checklist update at `feat/initial-handover-index@fe5ba14f1178441a83f56d46c457271a40fcfeaa`. Independent re-verification after the division-return aggregation remains pending. |
+| 19 | In progress | HQ independently re-verified 19 files at `codex/hq-return@bf5b170d1c33368185edf4c63b32223697d7b195`: 12 re-verified, 7 require correction. The seven findings are transcribed below and remain open; HQ reported no checklist status change. No PASS promotion is proposed. |
 | 20 | In progress | [stability ledger](../../../operations/stability-ledger.md), [session registry](../../sessions/registry.md): no lane switch, seven-day evidence, old-chat archive, or successor-HQ acceptance yet. |
 
 Suggested rule: keep “Not retrieved” where originals are absent; do not promote document creation, task creation, or repository file checks to production, sales, or lane acceptance.
@@ -46,3 +46,12 @@ Proposal reconciled to all six latest ACK return files and `feat@e9d285`. At tha
 Information sources: `codex/businesses-1-15-return@d8efbb247081fa30f17245ec8de4fa7fcd3b4033` (`codex/returns/businesses-1-15.md`, blob `95417b95bfe5867f2f8908108580e52b0f9d0e9d`); `codex/businesses-16-50-return@cf9cd58bb233f4cd58820006ac7c8ae4ddc80068` (`codex/returns/businesses-16-50.md`, blob `e280b9da33d13e73e6ed2da68351e6466e020022`); `codex/businesses-51-100-return@c216b7f3591e82b2026a1c588e8d9c1cc507b684` (`codex/returns/businesses-51-100.md`, blob `058abb51892356f9da0b2510653f638d191769cb`).
 
 Proposal: item 08 changes from `Not retrieved` to `In progress`, because all three ranges now include a source-backed progress index / inventory. The entries do not close current claims or all individual original records, so no PASS promotion is supported. The feature-branch checklist itself is not edited here.
+
+
+## 2026-12-02 17:18 JST — HQ independent item 19 review
+
+Information source: `codex/hq-return@bf5b170d1c33368185edf4c63b32223697d7b195`, `codex/returns/hq.md` blob `fdea52646a896d1dfda2adebb7ccb047234471dd`; preceding HQ return tip `0321a6cd448e1fb184a1eb720e32ac5cdfe7b22`, blob `dc26fd085328c8bf17d03459bfdf14c7dcf6d587`. Reviewed the appended independent review against `feat/initial-handover-index@fe5ba14f1178441a83f56d46c457271a40fcfeaa`.
+
+HQ reports 12 of 19 files re-verified and 7 requiring correction. The open findings are copied from its return: (1) `NEXT_ACTIONS.md` has stale current-job wording and conflates environment/repo setup with confirmed Codex connection; (2) `divisions/businesses-16-50.md` repeats a completed version-level comparison instead of current B20/B35/B44/B41/B45 source and claim work; (3) `divisions/businesses-51-100.md` repeats completed version comparison instead of current B73 spec/owner/claim/source and receipt work; (4) `divisions/core.md` says to create an operator pack that exists, while 11 Windows originals remain outstanding; (5) `divisions/hq.md` repeats completed HQ v42 comparison instead of queue cause, B04/B06, current owner/claim sources; (6) `ledger/decisions.md` can be read as claiming repository/account connection when only environment setup is evidenced; (7) `recovery/README.md` describes recovery contents that are absent from that directory, while the Windows pack is under `operations/`. These are findings, not proof the files were corrected.
+
+Proposal: keep item 19 `In progress`; HQ reported no checklist status change. Do not raise to PASS while the seven file corrections and the HQ checklist decision remain open. The checklist body at `feat@fe5ba14` has not been changed by this build-out work.

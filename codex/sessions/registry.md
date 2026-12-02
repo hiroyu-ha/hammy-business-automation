@@ -143,3 +143,12 @@ GitHub実測: `hiroyu-ha/hammy-business-automation` のbranches APIを2026-12-02
 ### 20項目表への提案
 
 本体 `acceptance/checklist-20.md` は編集していない。提案ファイルの項目08をNot retrievedからIn progressへ提案更新し、事業1–15/16–50/51–100の今回返却先端を根拠に加えた。原典との照合が済んだPASS格上げは今回なし。STOPおよびHOLD50は維持。
+
+
+## 2026-12-02 17:18 JST 経営HQの項目19独立再検証返却
+
+情報源: GitHub `codex/hq-return` の新先端 `bf5b170d1c33368185edf4c63b32223697d7b195` で `codex/returns/hq.md` 全文を取得・実読（blob `fdea52646a896d1dfda2adebb7ccb047234471dd`）。前回集約対象先端 `0321a6cd448e1fb184a1eb720e32ac5cdfe7b22d` の同ファイル（blob `dc26fd085328c8bf17d03459bfdf14c7dcf6d587`）との比較で、旧ファイル全文が新ファイルの接頭部分と一致し、独立再検証節が追加されたことを確認。前回build-out集約先端は `bbcdfc080a93fb33f035b01b9968d348185de0a7`。
+
+HQ返却の記載: `feat/initial-handover-index@fe5ba14f1178441a83f56d46c457271a40fcfeaa` 上の19ファイルを独立再検証し、12件を「再検証済み」、7件を「要再修正」と判定。要再修正は `NEXT_ACTIONS.md`、`divisions/businesses-16-50.md`、`divisions/businesses-51-100.md`、`divisions/core.md`、`divisions/hq.md`、`ledger/decisions.md`、`recovery/README.md`。原文の理由と必要な修正をFINAL-v2・チェックリスト提案へ転記した。HQ報告はチェックリスト本体の判定を変更していない。PASSへの格上げは記録しない。
+
+この再集約では対象7ファイルを修正していない。現行のfeatブランチ項目19の本体判定は `In progress` のまま。未取得の実機原票、claim、job receipt、下流重複、取引状況も本報告では閉じない。
