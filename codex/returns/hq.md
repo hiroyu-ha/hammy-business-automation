@@ -768,3 +768,37 @@ clarify `codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8` の返
 build-outへの巡回136結果は**未集約**。チェックリスト判定変更なし。STOP/HOLD50維持、対外送信なし、job変更・新設・再有効化・再実行なし。
 
 **やりのこしたことは？** clarify返却02項目4の末尾矛盾行を作成者が訂正し、その後の原典で確認すること。Drive/私的業務原票、owner/claim、Windows原票11群、各jobのreceipt/audit・下流重複、商業tracker最新照合日、7日安定の取得と確認、巡回136結果のbuild-out集約が残る。事業51–100巡回135の自己点検は今回対象外。
+
+## 独立検証 — 本部巡回137（2026-12-03 JST）
+
+### Fetch・実読範囲
+
+開始時に `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行。build-out `63cd1cc475853e546adb5593caed299b5211f48b`、事業16–50 `75151c548559fa332aa17942278fb0cb7783411a`、事業51–100 `f8d8c4db58c80d1ce1979f93deab28ce9b26ddce`、商業 `429d4e2f5efbe524349c5e863a1d8f1769e6c222`、CORE `47ff0ea6aa0e3a06aefbe0ebe0012826b27636ea` を取得した。HQの開始時先端は `af20cc66d140f05a5cf73b390bfbc9b14efe05e9`、clarifyは `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。
+
+| 対象 | 実読したファイル / blob | 独立確認結果 |
+|---|---|---|
+| build-out 63cd（取得時点のみ） | `codex/sessions/registry.md` blob `217090ba1dcfe3d96987ba95389fa423017f34d0` | 集約本文・判定・内容の完全性は対象外。登録簿の最新の収集記録は00:14 JSTで、そこに記載のB16–50=`fdfcb9e…`、B51–100=`f8d8c4d…`、商業=`a5543e6…`、CORE=`3ed93c7…`。その後のB16–50 `75151c5`（00:20:02）、商業`429d4e2`（00:18:57）、CORE`47ff0ea`（00:18:08）はいずれも00:14より後、build-out commit `63cd1cc`は00:20:29。63cd treeのregistryとFINAL-v2に`f8d8c4d`は記録されているが、`75151c5`/`429d4e2`/`47ff0ea`は見当たらず、00:14以後の再fetch/取得先端を示す証跡も確認できない。したがって63cdの**取得時点の完全性は未確定**。後続refが集約本文へ入ったかは調べていない。|
+| 事業16–50 | `codex/returns/businesses-16-50.md` blob `ac6297ef746d8cce456e5f1cce42bce23c81e2ea` | fdfcb9eからの32行を実読。HQ ed372の対象698134f・範囲と、Drive/業務原票未取得の区別が一致。v42/v81の更新metadataは自己点検記録と一致し、v87/v79・B35/44候補・B41/45資料および本番ダッシュボードの該当範囲を確認。ダッシュボード「使い方・設定」A1:B35の読取値は入力タブ限定、変化行を最下行へ追記、上書きしない旨を含む。これは人向け手順で、実writer/API、current owner/claim、live I/Oやstatus決定を証明しない。検索範囲の網羅性も再確認していない。|
+| 事業51–100（巡回135自己点検を今回対象化） | `codex/returns/businesses-51-100.md` blob `817bf73bed68dc307de41fd99a5828a15535c015` | 4e4dce4からの62行を実読。指定したGit参照・未取得留保を照合し、Drive原典を限定的に再取得した結果を下記に記録。返却が未取得とするowner/claim・overlay適用・履歴全体を取得済みとは扱わない。|
+| 商業実行 | `codex/returns/commercial-execution.md` blob `88ac9b7822640d1db37ae9c63c335bc2800fe3d8` | 429d4e2の差分は初回commit SHAの1行記録。`ec94e78c35af32831bc800a2269289e3c8e7a218` は429d4e2の祖先で、参照は一致。本文差分の外にある商業master/正規tracker/照合日は今回再取得していない。|
+| CORE | `codex/returns/core.md` blob `e3e7bc03d1c3831e11e61aa40ad95eeb9260841f` | 3ed93c7からの22行を実読。CORE返却が引用するHQ巡回134の対象はe1d1955、後続2fe9779/3ed93c7をHQ未検証とする範囲区分は、HQの巡回134記録と一致。手順・空様式の文書点検と実機原票未取得を区別し、CMD1020 BLOCKED/PASS格上げなしを維持。|
+
+### 事業51–100 巡回135自己点検の原典照合
+
+`f8d8c4d…` の62行は、対象差分・参照文書・B63/B86/B96/B97・未取得の担当役割/経路を明記し、自己点検をHQ独立検証と混同しない。既存のGit参照を確認: feature `7c5bc367…` の`manifest/drive-sources.md`、`divisions/businesses-51-100.md`、`operations/windows-operator-pack.md`、build-out `8c91268…` のFINAL-v2、jobs dossier、安定台帳およびround-tripファイルが参照先として実在し、同じ8c treeのblobと一致する。round-tripの5/5 Git hash一致は、Drive/隔離環境の往復証拠ではないという留保も妥当。
+
+Drive原典ではJSON v81（ID `1mTd291GRBglgo7k9pJNtJm3f06djN8ad`）を取得し、as-of `2026-11-28 10:34:45 JST`、50行であることを確認。対象63/86/96/97行はいずれもあり、各`latest_applicable_overlay`参照は返却記載のv54/v41/v43/v50原典IDと一致。行schemaにowner/claim欄はなく、同JSONを現ownerの証明に使わない記載と整合する。Queue v34 CSV（ID `1-uGeT8ILLhGuqxSjFWUezNP_5QpPk51W`）の該当4行はRESEARCHING、matrix v43（ID `1w9ILHpwLwUkQNZFeT-55njSyqeJPNepL`）の該当4行はHOLDを確認。これらは事業状態/ownerの現在原票ではない。
+
+overlay原典のDrive titleはB63=v54、B86=v41、B96=v43、B97=v50の記載と一致し、該当行の参照先はv81 JSONと一致する。各本文はこの点検で読んだ範囲ではHOLD等の留保を保ち、正式適用を示す独立証跡は得ていない。Driveのrevision-list APIは各IDで1件、`previousRevisionId`なしを返した。この応答は取得できた履歴範囲を示すだけで、過去revisionや正式適用履歴が存在しない証明ではない。HQ v42のmetadataは報告された23:51:54 JST、overlay index v81は00:11:45 JSTと一致。現owner/claim rosterや適用決定recordを独立に取得できたわけではない。今回確認したJSON/queue/matrixの対象は4行であり、50事業すべての内容やDrive検索の不存在判定を再実施・確定していない。B73の完全な現行仕様・adapter・claim、全50事業の最新status/原票も今回確定していない。
+
+### HQ `974fd7a`についての再照合
+
+事業16–50の返却は、HQ ed372の738行全文を読み、974時点のHQ返却と巡回134の28行ブロックが同一とする。その主張をGit treeで再計算した。974時点のHQ `codex/returns/hq.md` blob `24d08df41981e1845e450d30e74d37ca81f468b5`（329行）の巡回134節と、ed372時点blob `31dba1a67ad784c87294eef7d4e75e4952010e25`（738行）の同節を各28行でsha256計算した結果、双方 `0bb87c7f6b791f1b78db1542fa0fad00b030ce3d278c85ea9b55911edd68ce88`。**そのブロック一致の主張は正しい。** ただし974時点のHQファイル全体は58f時点より短く、旧記録の一部を欠く中間版。巡回134節の一致はファイル全体の完全性や他の欠落を解消しない。各部門が実際にfetchした秒を示すサーバーref logは未取得。
+
+### clarify・取得境界
+
+clarify返却02は引き続き `d07cf330…` / blob `5fdb5184cf707299728e1dd0c491df254c274f7a`。本文のtip確認記載と末尾項目4の古い未取得行の矛盾、訂正未実施を継続扱いとする。項目5/6も未取得のまま。
+
+今回の作業で63cdの集約本文は検証していない。63cdの取得時点完全性は未確定であり、巡回137の検証結果もbuild-outへ**未集約**。STOP/HOLD50維持、対外送信なし、mainへpushなし、job変更・新設・再実行なし。
+
+**やりのこしたことは？** build-out 63cdの後続fetch時刻/取得先端を示す証跡がなく、取得cutoffの確認が残る。事業16–50と51–100の現owner/claim・正規I/O・適用履歴・全事業のcurrent status、B73現行仕様、Windows原票11群、job receipt/audit・下流重複、商業最新照合日、7日安定は未取得。clarify02項目4の作成者訂正も未確認。巡回137結果は未集約。
