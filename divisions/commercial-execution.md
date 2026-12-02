@@ -247,3 +247,13 @@ The current handoff still has no confirmed canonical tracker, named owner, or la
 - 8d59はHQ巡回132のblobのみ、5c325はHQ巡回133の本文実読/内容確認、8c912はHQ巡回134の本文実読/内容確認。現行build-out 9a6aecのFINAL-v2は本巡回でblobのみ確認、本文未読。
 - candidate Dashboardは7タブ全gridを再検索し、`照合日`0行・`照合`16行、切捨てなし。設定tabの担当/owner検索9語は各0行。候補は正規trackerと未確認で、最新日付・実担当者は未取得。取得holderは正規tracker custodian/log閲覧権限者、依頼は下書きのみ。
 - STOP/HOLD50維持。対外送信なし、job変更・新設なし。
+
+## 2026-12-03 HQ巡回137・確認範囲の更新
+
+Fetched `codex/hq-return@af20cc66d140f05a5cf73b390bfbc9b14efe05e9`, `codex/commercial-return@429d4e2f5efbe524349c5e863a1d8f1769e6c222`, and `codex/build-out@63cd1cc475853e546adb5593caed299b5211f48b` by explicit refspec. The full 770-line HQ return (`codex/returns/hq.md`, blob `a9a669e872f633da36aa17c7f8d9baf9f00e7ca4`) was read. Its latest section is Patrol 136 and assesses commercial through `a5543e6...`; it does not mention the later `429d4e2` tip. The HQ commit timestamp is 00:18:38 JST and the commercial tip commit is 00:18:57 JST. HQ verification therefore does not cover the current return.
+
+Current build-out `63cd1cc...` has FINAL-v2 blob `956326b2619ccb54f5c2090225340f0cc4355dfd`, different from `9a6aeca...` blob `742639970e9647eb47d7bc696bf400fbc241891f`. HQ Patrol 136 read the 9a6aec FINAL-v2 body; commercial Patrol 136 recorded blob-only inspection. The current 63cd1cc body was fully read by the commercial task's Codex in Patrol 137 at 00:30 JST (480 lines). This document reading is not evidence that source business records were obtained.
+
+The current commercial master was fetched in full (99,845 characters / 418 lines; metadata updated 2026-12-02T11:59:44.081Z). The candidate sheet metadata shows seven tabs and update time 2026-11-29T17:43:47.317Z. Bounded full-grid search returned zero rows for `照合日`, 16 rows for `照合`, without truncation; nine owner/responsibility terms on `使い方・設定` each returned zero rows. Neither the master nor the candidate sheet establishes a canonical tracker, its operational custodian, a named responsible reviewer, or the latest reconciliation date. Source search scopes and counts are recorded in `codex/returns/commercial-execution.md`.
+
+Required source route remains role-based: the canonical tracker custodian or official reconciliation-log reader must identify the canonical source, tab/field or log, authority, and latest date in JST; the commercial owner/claim custodian must identify the current authoritative owner/claim ledger and gather status-only counts from authorized media readers. The holder and route for the historical 0/4 search invocation log remain unidentified. No date or person is inferred. Existing request text remains unsent. STOP/HOLD50 remain active; no external send or scheduled-job change was made.
