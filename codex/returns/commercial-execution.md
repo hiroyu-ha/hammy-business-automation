@@ -1359,3 +1359,15 @@ HQ168は商業`747f980`を文書/Git参照範囲で照合した。現返却`f88c
 STOP/HOLD50維持、判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。定期job変更・新規作成・実行・再送なし。
 
 **やりのこしたことは？** HQ169検証と構築750e7e3以降の新集約の到着確認・実読、正規tracker/custodian・実担当・公式最新照合日の原票取得と本部照合。照会文は未送信。
+
+### 巡回171後着追補 — 構築巡回169集約の実測・実読
+
+開始時の750e7e3c確認後、push前の再`git ls-remote`でbuild-outが`504a77580aabf9ea65e122aaf740dfeb3d636cc2`へ進んだことを確認しfetchした。HQは`8d9b4b2c9b5f3f010762f7c9705b5ee2636ba248`のまま、HQ169未着。新着build-outのFINAL-v2 blob `6ae7d654903056a62e40701da9e8f42546361a8f`とregistry blob `23f79fe1e19c6173018e78b604a2af4c0a6718fe`の巡回169追記を実読した。
+
+構築169集約はHQ168の商業検証対象を747まで、P169の商業f88・P170のedfcをHQ168 cutoff後着/未検証として区別している。edfcの3 path/blobも後着表に登録されている。本巡回で作成した商業返却`ad81344f6eef244da04fd160331f9d97fd78779d`はその後着表より後のrefであり、構築169には未収載。HQ169検証も未着である。したがってad813はHQ未検証・構築未集約として区分する。
+
+商業の未取得事項は変わらない。正規tracker/custodianは本部の責任分担・ACL台帳管理者が正規登録locator/tab/field/log ID・権限根拠とともに特定する。実担当は責任表管理者/custodianの適用期間付き割当原票、公式最新照合日は日付field/log閲覧権限者のread-only原記録locator・日付・timezone・field定義から取得する。全て未取得、照会文未送信。
+
+STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信なし。
+
+**やりのこしたことは？** HQ169検証、構築169 cutoff後着の商業ad813の次集約への登録、正規tracker/custodian・実担当・公式照合日の原票取得と本部照合。

@@ -574,3 +574,11 @@ HQ168は商業747を文書/Git参照範囲で検証。現返却f88はHQ168後着
 正規tracker/custodianは本部責任分担/ACL台帳からcustodianと正式登録locator・tab/field/log ID・権限根拠を取得。実担当者は責任表管理者/custodianの有効期間付き割当原票を取得。公式最新照合日は日付field/log閲覧権限者のread-only原記録(locator・日付・timezone・field定義)を取得する。3項目とも未取得。照会文未送信。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし。
 
 **やりのこしたことは？** HQ169と次の構築集約の到着確認・実読、tracker・実担当・照合日の原票取得と本部照合。
+
+### 巡回171後着追補 — 構築169 cutoff
+
+再`git ls-remote`でbuild-outが`504a77580aabf9ea65e122aaf740dfeb3d636cc2`へ進んだためfetchし、FINAL-v2 blob `6ae7d654903056a62e40701da9e8f42546361a8f`・registry blob `23f79fe1e19c6173018e78b604a2af4c0a6718fe`の巡回169追記を実読した。HQは`8d9b4b2`で不変、HQ169未着。構築169は747をHQ168検証範囲とし、f88/edfcをHQ168後着・未検証として記載。本返却ad813は構築169後着で未集約、HQ未検証。
+
+正規tracker/custodian、実担当、公式照合日は未取得。必要原票・持ち主の役割・取得経路は前記のとおり。照会文未送信。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし。
+
+**やりのこしたことは？** HQ169検証、構築169後着のad813を次集約へ反映、tracker・担当・公式照合日の原票取得と本部照合。
