@@ -250,3 +250,31 @@ GitHub APIのrepo情報と `git ls-remote` はread-onlyで取得した。repoの
 4返却とも、引用した公開feat原典のファイル名/blob識別は実物と一致し、公開repoや固定snapshotで未取得とする現行原票について「どこにも存在しない」と断定していないため、確認可能範囲で原典の不在との矛盾は見つからなかった。これは各返却のDrive/GitHub検索操作をすべて再実行したことや、非公開システムの完全性を認証するものではない。特に事業1–15・16–50・商業実行の外部原典探索範囲、およびCOREが参照する別private repoのsource bytesは今回未取得で、限定付き一致とした。不一致として確定したファイル/claimはなし。部門返却本文、feat資料、チェックリスト判定は変更していない。
 
 STOP/HOLD50を維持。定期ジョブの変更・新規作成、対外送信、原票の公開repo記載は行っていない。「移行済み」「完了」は主張していない。
+
+## 独立検証 — 深掘りラウンド5部門返却（2026-12-02 JST）
+
+### 取得先端と検証方法
+
+開始時に `git fetch origin` を実行し、全返却branchを明示refspecで取得した。指定値と実取得先端は一致:
+
+- `codex/businesses-1-15-return@0fcb4703539221c7cde20237aa5c86cf8935da21`
+- `codex/businesses-16-50-return@361b361b8daabb44b293141a6dd62d508433b5ee`
+- `codex/businesses-51-100-return@33e162c04e4461a3b8fd22c92a2efec4640edbe5`
+- `codex/commercial-return@3447675470672f61515479f517f7d00d3c414a1b`
+- `codex/core-return@4576150ca5c65aa0b63b4d3c8d1fff24c15b976e`
+
+基準feat先端もfetch時点の `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` と記録する。各返却本文、引用されたfeat/build-out内ファイル、対象返却branchのtreeを実読し、pathとblob SHA、記載時点、現行原票と歴史資料の区別、未取得/不在の限定範囲を突合した。非公開Drive等で返却者が記した全検索を今回すべて再実行したわけではない。
+
+### 部門別結果
+
+| 返却 | 結果 | 実読した証跡・根拠 |
+|---|---|---|
+| 事業1–15 | **部分一致（閉鎖証拠としては不足）** | 返却 `codex/returns/businesses-1-15.md` blob `8358c3e68b7a4bee80f644e7d786f2640c3d3e2b` を全文読んだ。参照された現行feat内 `manifest/drive-sources.md` blob `11460abb7e9d177a36b2107784d78a8da9849d29` は1–15保管folderをmetadata取得のみ・子項目未列挙と明記し、HQ/商品masterもsnapshotより新しい変更があると注意している。返却がB07–15の下位階層/別system未走査、B04/06の注文/owner/claim未取得と限定する点は矛盾なし。後段の「B04/B06 閉じる直前」は商品masterの12/02商品08時枠の限定検索（Drive差分/Gmail search 0）および過去工程・素材を根拠とするが、本文自身も購入イベント、現owner/claim、正規API、receiptを未取得と明記。これは未取得HOLDの直前に必要情報が絞られたという意味なら整合するが、取引閉鎖/提供の直前段階を示す原典はない。従って近接性のラベル以上の閉鎖証拠としては不一致/不足。 |
+| 事業16–50 | **一致（未取得を限定したパック）** | 返却 `codex/returns/businesses-16-50.md` blob `7efdc231ee97e9d2fd039ee64d77b059d8630dea` を実読。対象返却は固定snapshot locator（CSV `14815e6d30e80ec6ae59b7de05268cbc6e1ee957`、portfolio `d92a992a0223b611805ea9258e5472c0b29c02df`、index v17 `8bd77cffab09c5400a272b5dae915f8764968279`）をsourceとして明記し、これらをdated research/snapshotでlive ledgerではないと限定する。feat内 `divisions/businesses-16-50.md` blob `5dc947343699ed280498330999497e0f04c18df6` は版level collation済みとしつつ個別line-level未完了、Drive manifestもsnapshot/live差を明記。B20・B35/44・B41/45の返却詳細では候補/QA/歴史研究をcurrent production/closure/claimの証明にしない。原典実在範囲を超えた閉鎖主張はなく、current recordsが探索経路内で見つからなかったという表現に止めている。今回private snapshot/Drive検索は再実行しておらず、その独立再現性は未確認。 |
+| 事業51–100 | **不一致（閉鎖距離の一部比較基準に旧先端）** | 返却 `codex/returns/businesses-51-100.md` blob `2e2a2eca539468ead439281fdbb42038e38853f1` を全文読んだ。B73節はv81行73 owner_claim UNKNOWN、v132/v163の限定公開例QA、fixtureの範囲と欠落機能、現行spec/adapter/owner/claim/approval/I/O未取得を明記し、現行閉鎖を推定しない点は原典と整合。17行の外部検索/フォルダ調査も非網羅性を表明。だが FINAL-v2との優先順位比較でbuild-out `@c9f471bcac4e44da518d3a338807b27f188b3f7b` と記す（別段では最新 `383567e...` に追随した既存記録あり）。今回取得したbuild-outは `383567e...`、FINAL-v2本文に item 08 Not retrieved、B73現行owner/claim/spec残件の継続が記録される。B73請求項目そのものは一致する一方、「閉じるまでの距離」比較が旧版を基準に残り、今回の深掘り先端が示すより新しい根拠を反映していないため優先順位判断の出典としては不一致。B73の未取得を解消した証拠はなく、HOLD50継続とする結論は変わらない。 |
+| 商業実行 | **一致（現行閉鎖証拠は未取得）** | 返却 `codex/returns/commercial-execution.md` blob `70b35a101676d9fab321dcf1936884e024858a7d` を実読。feat `divisions/commercial-execution.md` blob `cfb513bcfc20b095d5dfad2fa60fd549620900da` とDrive manifest blob `11460abb...` が媒体現状/取引原票は未取得・master本文がGit snapshot後に更新されたと記録。返却はsheetで「照合日」検索0、「照合」4でも最新比較日を特定できないと説明し、最終更新時刻を照合日と誤認していない。問い合わせ文は未送信。閉じる直前の原票・owner/claim・期限/納品/精算記録を取得したとは主張しておらず、未取得は該当記録不在の断定ではない。今回のDrive再取得はないため過去の限定検索自体は再実行していない。 |
+| CORE | **一致（ただしarchive範囲の検証と現在の実機証拠は別）** | 返却 `codex/returns/core.md` blob `eb7d08d153416af6ba19505584a774c93ee0a094` を実読。返却内のCORE operator bundle/READMEと `core-intake-dry-run-20261202.md` を確認したところ、dry-runの対象は固定private recovery_0942内のmanifest記載19ファイルで、各file bytes/manifest SHA-256/Git blob/sizeの一致を検査したsimulationである。結果artifact2件はrun ID/取得UTC等のlineage不足でreceived-unverified、実Windows原票11群はNot retrievedと明記。`SOURCE_MANIFEST.json` blob `f6ac9d1534202f8ed9a26f154b9a4ec03f62356d` はarchive収録コードassetのhash台帳であり現行device原票を証明しない、と区別されている。これはarchive内部の整合検証で、Windows実機/現在のjob・claim・deploymentの閉鎖直前証拠ではない。その限界は返却自身が明記しているため記載との不一致はない。今回private tree bytesは再取得していない。 |
+
+### 総括
+
+5件のうち、1–15は「閉じる直前」の語が指すのが不足原票を特定した状態に限られると明記されるものの、購入イベント/宛先/owner/claim/receiptが欠ける以上、実取引の閉鎖段階としては根拠不足。51–100はB73の技術/原典限界と未取得を正しく区別する一方、priority比較表がbuild-outの旧 `c9f471b…` を基準にしており、今回fetchした最新 `383567e…` へ照合更新されていない。16–50、商業実行、COREは未取得・歴史資料・archive検証の限界を明示し、現行close proofと混同していない。今回、非公開Driveや固定private repoにある一次資料をすべて独立再取得したわけではないので、非公開側の不存在は認定しない。対象部門返却・feat資料・checklist判定は編集していない。STOP/HOLD50を維持し、job変更/新設、対外送信、顧客非公開情報の公開repo記載はしていない。
