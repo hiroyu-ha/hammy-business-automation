@@ -578,3 +578,29 @@ Windows原票11群、job配信receipt/設定audit、現行owner/claim、商業�
 
 - clarify返却02の末尾に残る項目4の古い未取得記載を、返却作成側が本文と整合させること。構築への訂正案は未送信。
 - Windows原票11群、job receipt/設定audit、現行owner/claim、商業正規trackerと最新照合日の証跡取得。
+
+## 独立検証 — 巡回129（2026-12-02 JST）
+
+### 取得範囲と先端
+
+作業開始時に `git fetch origin` を実行。指定された5返却commitを取得して実ファイルを読み、各返却blobを記録した。指定commitはいずれも取得した該当部門ブランチの祖先だった。fetch時の部門ブランチtipは、1–15 `eb79a4f86fb9d8cd3e324530d8650ffc7f2ceafb`、16–50 `703098b2f5628f4e22b62e11abe261c9c3662151`、51–100 `95e3bb9d106cc75e3b39d9f9ed9fdc81e819b7c3`、商業 `3abe0bdccfc9c27288bd94a06cfcf57f852b1e19`、CORE `ac94f231ad76406cb0ac57a00af5012f8c02120f`。本検証は依頼で指定された各SHAまでに限定し、それより後の部門返却差分は未検証。
+
+| 部門・指定対象 | 実読ファイルとblob SHA | 結果・根拠 |
+|---|---|---|
+| 事業1–15 `eb79a4f86fb9d8cd3e324530d8650ffc7f2ceafb` | `codex/returns/businesses-1-15.md` — `63f6cad8e977f4c16db2df7782965ccd71c93a58` | **一致（文面・留保の範囲）**。変更差分でB04/B06を閉鎖直前と誤解させる見出し・優先順位を改め、現行owner/claim/注文/提供receiptは未取得、HOLD維持と明記。請求票も各原票、持ち主role、経路、未送信依頼に分解されている。Drive/取引の実原票や検索実行を本検証で再取得したわけではなく、そこに関する返却内の過去観測は独立再現していない。証跡: 指定commit差分と同ファイル「B04/B06: 商品工程…」「個別に残る原票…」「反映判断・残る差分」。 |
+| 事業16–50 `c75a9b4de350876802352c8673c6b0bdfa8af992` | `codex/returns/businesses-16-50.md` — `bbbdff568548f77093cbb9ba032ca3d6d4059a63` | **一致（限定された文書自己点検）**。指定commit追補は、35件の現行locator/owner/claim不足、特別5件の原票未取得、請求書面と実取得の区別を保っている。固定snapshot `4f72bab…` を履歴的参照として記し現行業務台帳と同一視していない。部門返却の後続tip `703098b…` には追補後の別差分があるため、本結果をその差分に適用しない。 |
+| 事業51–100 `d9c269177a90290908011b873a5d0bf76a6ca2b7` | `codex/returns/businesses-51-100.md` — `2eaf75c5e6227e927fa0857e79432b8219f1ddc4` | **一致（請求・索引の範囲）**。追補はB63/B86/B96/B97の版対応を索引上の割当とし、overlay本体/revision history/current版は未取得と留保。job照会対象をID `6b05b6cd1e708191a9afb52a252cdfbe` の1件に限定、他6 jobへの横断照会をこの部門の依頼に含めず、receipt/auditも未取得とする。前回巡回123/124で確認済みの範囲との重複を含み、新しい原票取得を意味しない。今回の対象はこの指定commitまで。 |
+| 商業実行 `b963073990b5ed9505938a915f3444c4825d99b6` | `codex/returns/commercial-execution.md` — `1b6ebdcf9e34a2ef46b41cbd8933b725e0b67655`; `codex/returns/commercial-owner-handoff.md` — `b9af9d04f85cd980ed59c59e5a80ecdb178301dc` | **要再修正（出典参照の内部不一致）**。指定commitは前段 `6eb3339cb871a5ed7fb04d512d03ab25b3a07289` に請求整理が追加されたという履歴注記であり、その親commitに該当追加が実在する。一方handoff内の参照依頼フォームはURLがbuild-out `8d59…` を指し、同じ行の説明がcommit `e33df7…` とblob `274cbb1…` を一組としている（handoff §「参照元と版」、blob `b9af…`）。参照先refと記載commitが一致しない。対象外指定のためbuild-out内のpath/blobは検証していない。正しい単一refへの統一または同一blobの原典照合が必要。商業tracker/owner/照合日は返却自身も未取得としており、その留保は維持。 |
+| CORE `dc45c170d6d9b0f786aa5c085ab08c154ac1d72a` | `codex/returns/core.md` — `1d531e08234bedcd12b1ba2d6a29adae4453f492`; `core-windows-send-set/README.md` — `a7e8f6291cbf9431d83280cc7b8fd0f5ab3ee06c`; 表紙 — `96fb10f4127357be1713feece541e942f184f183`; `07-HQ最終確認表-群1-7-10.csv` — `f91fe9b40943d88ace3989fe0240c4b77069f076` | **一致（受入様式・文書整合の範囲）**。原票11群・current owner/claim・job receipt/auditは未取得と記載。群1/7/10の空表は各行 `not retrieved`、群7は原本または信頼できるattestationなしなら未検証・BLOCKED、群10はsnapshot/mapping/裏付けsourceを分ける。これは受入条件と空様式で、原票受領や実機確認の証跡ではない。READMEのkit参照先はbuild-out `8d59…` だが、その実blobとの照合は本巡回の対象外で未実施。 |
+
+### clarify-unknowns返却02の項目4と部門返却の整合
+
+HQの前回所見（`codex/hq-return@1aa720525ad6ee215ace27dada89025049291f2f`、本ファイル「巡回127」§3）を引き継ぐ。原典refの現在観測では `aibf-handoff-20261127` tipは `4f72bab9b7389f6a0d242f4a01ab73cb4ef187c3`、別枝 `aibf-audit-20261130` tipは `9d8c44308c0799571e99b783997457dfb8840329`。したがってclarify返却02末尾の「項目4は未取得」という行は古く誤った残存行で、本文の確認済み記載が現行refと一致する。一方、同じ返却本文と未取得一覧の記録矛盾は作成側が訂正するまで未解消として残す。今回実読した5部門返却にこの項目4を未取得と再主張する記載は見当たらない。16–50/COREに出る `4f72bab…` は固定された過去snapshotの参照であり、clarify返却02の誤った未取得行を裏付けるものではない。部門返却側に追加修正は不要。
+
+### 集約状態と残件
+
+fetchで `codex/build-out@8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce` を確認したが、構築側は別件実行中との指示に従い集約ファイルを開かず、内容検証・更新をしていない。**巡回129の5部門検証結果はbuild-outへ未集約**であり、先端の存在を集約反映の証拠にしない。
+
+STOP/HOLD50維持。対外送信・定期job変更/新規作成なし。チェックリスト判定変更なし。未取得原票、claim、owner、最新照合日、Windows原票、job receipt/audit、7日安定、重複照合、受入証跡は推測で補っていない。
+
+**やりのこしたことは？** 商業handoffのref/commit不一致の修正と再照合、5検証結果のbuild-out側集約（構築側の別件完了後）、指定SHAより後に進んだ4部門返却先端の検証、clarify返却02末尾項目4の作成側訂正が残る。未取得の原票群も引き続き取得待ち。
