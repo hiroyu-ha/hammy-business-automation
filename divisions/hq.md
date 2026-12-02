@@ -52,3 +52,10 @@ Status as of 2026-12-01, with evidence. Historical items are labelled.
 - `feat/initial-handover-index@514cb2937abfe97c96c8954e0a4540049bb1ca8c` と `codex/build-out@c9f471bcac4e44da518d3a338807b27f188b3f7b` をfetchして照合。Drive HQ v42とB04商品マスターを全文再取得し、build-out FINAL-v2と事業handoverを読んだ。
 - B04/B06購入者提供は宛先・owner・claim・注文/receiptの原票を未取得。役割別の次の原票請求と外部依存、残13事業の裏取り可能範囲、FINAL-v2との一致/未照合、優先順位は `codex/returns/businesses-1-15.md` に追記。
 - 原票読了で更新できた現行割当・購入事実はなし。項目08 In progress、STOP/HOLD50継続。請求・送信・提供・ジョブ変更は行っていない。
+
+
+## 2026-12-02 latest-source status alignment
+
+- The fetched main source `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` marks checklist item 08 `Not retrieved`. The previous 1–15 return at `0fcb4703539221c7cde20237aa5c86cf8935da21` described it as In progress; that wording is historical and is superseded for current status.
+- This update adds complete unsent request texts for all 15 labels and shared queue/Windows evidence requests. It does not add business source records or verify current owners/claims, so item 08 remains Not retrieved.
+- STOP/HOLD50 remain in force; no request was sent and no recurring job was changed or created.
