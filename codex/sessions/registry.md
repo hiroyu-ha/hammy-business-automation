@@ -647,3 +647,19 @@ HQ a550の独立検証表に記載された部門版は、巡回142の現先端�
 | CORE | codex/core-return@8f719038fd42a02857e64ade4905da9c9c579cf0 | codex/returns/core.md / 0e7dcc39a4ab038ef52fe29680fc298efd98130c | 先端は巡回142から不変。01–07の文書/空様式照合の自己点検。実機原票11群・owner/claim未取得、CMD1020 BLOCKED。HQ検証上限f855fccより後は未検証。 |
 
 HQ巡回142がpushされた時点で改めて対象tip/blobを確認する必要がある。clarify返却02項目4は本文のtip確認と末尾未取得行の矛盾が継続し、作成者訂正未確認。判定変更/PASS格上げなし。STOP/HOLD50維持。job変更・新設・再有効化・改名・実行・再送なし。対外送信なし。
+## 2026-12-03 01:32 JST — 巡回144・HQ巡回142と部門巡回143の集約
+
+開始時に全origin refsを明示fetch。HQ f0fd982ffc274ad21cc45dfea2851996c0cadc66、部門現先端と返却blobは次表のとおり。依頼指定の5部門巡回143先端はいずれも現origin先端と一致。
+
+| 対象 | 現先端 / 返却blob | 実読の確認 |
+|---|---|---|
+| HQ | codex/hq-return@f0fd982ffc274ad21cc45dfea2851996c0cadc66; codex/returns/hq.md blob 36de55000486a6167ccba6582485f055fe92d740 | 巡回142独立検証差分42行を実読。HQが直接評価した部門版は巡回142の旧cutoff（B1 499192a、B16 b79ea30、B51 cd12ae0、商業3ed9ffa、CORE 8f71903）。今回の巡回143返却は含まない。 |
+| B1–15 | codex/businesses-1-15-return@a38036bd7390c0324c051c9a6df0081d29fd18a8; businesses-1-15.md blob 9d04a6194c7fa50013279ba983770eb593ad9380 | 巡回143追記44行を実読。HQ/CORE masterは取得報告ありだが、B04/B06 current owner/claim・取引receipt、CMD1020全ACKは未取得。 |
+| B16–50 | codex/businesses-16-50-return@5ecf01c048e1b663eec1a7da052a0ed3d83712d8; businesses-16-50.md blob 6bfda92c49122f6c22a37ba307b24d651a6a5d9e | 巡回143追記38行を実読。build-out f1e63faの対象はb79ea30まで。B20 writer/API/owner/claim/audit、B35/44受付I/O/receipt、B41/45判断原票未取得。 |
+| B51–100 | codex/businesses-51-100-return@94671e7112da9b285677ae8ee5702a22046912e5; businesses-51-100.md blob 4c3cef4eb2d32dc5110026cabc608cc35543ddf5 | 巡回143追記31行を実読。B63/86/96/97の履歴・適用判断・owner/claim、B73現仕様・adapter/deploy、50件item08一次record未取得。HOLD50維持。 |
+| 商業 | codex/commercial-return@84b7c96fd27486154aa637ca4806aa79668a09d7; commercial-execution.md blob 11aac952cd19786305edb9be3e3dba2a10f037a1 | 巡回143追記43行を実読。build-out f1e63faが3ed9ffaまで取り込んだこと、現5f1ed30は未反映であることを部門返却が指摘。正規tracker/owner/最新照合日未取得。 |
+| CORE | codex/core-return@3f5197fa2249c8af980fe1a92b3fa8ff654baf4e; core.md blob 7abbdb13cd6b196776bab93fa93c5e6e09d773a1 | 巡回143追記33行を実読。build-out f1e63faにCORE 8f71903の巡回142を含むが、今回追記は後発で未集約。実機原票11群/owner/claim未取得、CMD1020 BLOCKED。 |
+
+HQ巡回142（f0fd982）の検証対象と現返却を区別する。HQはB1 499192a、B16 b79ea30、B51 cd12ae0、商業3ed9ffa、CORE 8f71903およびbuild-out 4ad2468を読んだ文書範囲検証を記録したが、巡回143の各返却先端は対象外。HQ検証済みと拡張しない。clarify項目4のtip記述/末尾未取得行の矛盾・作成者訂正未確認は継続。チェックリスト判定変更・PASS格上げなし。STOP/HOLD50維持、job変更・新設・再有効化・手動実行・再送なし、対外送信なし。
+
+同時刻の既存7 job read-only再確認は codex/returns/build-out/jobs-dossier.md と operations/stability-ledger.md の巡回144欄に記録。観測上6件enabled/1件disabled・finished、最新表示のrun/resultが一致しcompletedは7件。12月3日JSTのrun表示は51–100とHQの2件、残る有効jobのlatestは前日、disabled jobのlatestは11月30日。全delivery unknown。全履歴・receipt・設定監査・宛先側重複監査は未取得。

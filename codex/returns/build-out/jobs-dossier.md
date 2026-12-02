@@ -201,3 +201,21 @@ latestはpeekが返した最新表示で、全発火を網羅するとは限ら�
 | 6b05900f418481918dd2d08bec65ef5a | 5de971a4-eb70-832d-ab59-b6514ba5ca34; 12-03 00:45 / 00:40:29 / 00:44:05 | completed、run/result一致、failure=false | unknown |
 
 51–100のrun d8dc4b0dは巡回142時点でin_progress、今回の01:24 peekではcompletedだった。previous run resultを付け替えたものではなく、d8dc4b0d自身のresult IDが返った。なお配信receipt/recipient receipt、完全な履歴、設定/無効化audit、宛先側run/idempotency/apply/duplicate/reject記録はすべて未取得。重複有無は未確認。jobの変更・新設・再有効化・改名・手動実行・再送なし。
+
+## 2026-12-03 01:32 JST — 巡回144・7 ID read-only再確認
+
+既存7 exact IDにpeek。保存scheduleから読み取れる周期を記し、特別RDATE/EXDATEを含む正確な内容は保存scheduleに従う。latest run/resultと時刻はJST。全7件delivery status unknown。latest-only表示で完全履歴ではない。
+
+| exact job ID | 状態 / 周期（保存schedule） | 最新run（予定 / 開始 / 終了 JST） | result / delivery | 未取得 |
+|---|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | enabled / 毎日09:00・15:00・21:00 | `c3b5b8f2-3ffc-8331-b861-48f003a4fccc`（12-02 21:00 / 20:58:46 / 21:01:52） | completed、ID一致、failure=false / unknown | 全履歴、receipt、設定audit、宛先側重複照合 |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | enabled / 毎時 | `d8dc4b0d-1ef8-8329-aa7e-24c47b8289bb`（12-03 01:09:49 / 01:12:42 / 01:16:30） | completed、ID一致、failure=false / unknown | 全履歴、receipt、設定audit、重複照合 |
+| `6b0637c0d84c81918b39426079e2bdbe` | disabled / finished・毎時（保存scheduleは11-30 23:00 JSTまで） | `5159a553-8018-8332-a65a-06faa58a1a75`（11-30 23:00 / 23:01:48 / 23:07:57） | completed、ID一致、failure=false / unknown | disable audit、全履歴、receipt、宛先側履歴 |
+| `6b0613a89ce081918c5eafe9357893c6` | enabled / 毎日09:30・15:30・21:30 | `b45aece3-3484-8326-811a-2f88f4592fda`（12-02 21:30 / 21:33:15 / 21:37:07） | completed、ID一致、failure=false / unknown | 全履歴、receipt、設定audit、重複照合 |
+| `Automation_ef584e3760788191bc70294b263500b4` | enabled / 毎日08:00 | `22178f02-ec7c-832b-badd-2929b36229ec`（12-02 08:00 / 08:03:43 / 08:07:45） | completed、ID一致、failure=false / unknown | 全履歴、receipt、設定audit、重複照合 |
+| `6b05ba93e590819189c44d2e0b766710` | enabled / 毎日09:00・15:00・21:00 | `38266c06-2bec-832b-8776-73ec72620f1c`（12-02 21:00 / 20:58:06 / 21:00:16） | completed、ID一致、failure=false / unknown | 全履歴、receipt、設定audit、重複照合 |
+| `6b05900f418481918dd2d08bec65ef5a` | enabled / 毎時（分45） | `5de971a4-eb70-832d-ab59-b6514ba5ca34`（12-03 00:45 / 00:40:29 / 00:44:05） | completed、ID一致、failure=false / unknown | 全履歴、receipt、設定audit、宛先側重複照合 |
+
+この観測時点で12月3日JSTのrunが表示されたのは51–100（01:09）とHQ（00:45）の2 ID。残る4つの有効jobのlatest runは12月2日、disabled jobの最終表示は11月30日。表示された全latest runはcompleted・run/result ID一致。これで当日の全発火数や配信を確定しない。
+
+**不足を閉じる取得物:** 各既存IDの管理画面でrun history全件（run ID/予定・開始・終了/状態/result ID）、Delivery欄（宛先、配信状態、時刻、receipt/message ID）、Settings/変更履歴（状態・変更主体・時刻）。重複照合には宛先側の権威あるactivity/auditからscheduler run ID・安定業務ID/idempotency key・適用/重複/拒否結果の対応記録が必要。今回のpeekでは配信receipt、設定監査、宛先側重複記録はいずれも未取得。jobの新設・再有効化・改名・変更・手動実行・再送なし。

@@ -617,3 +617,27 @@ HQが巡回142部門返却を独立検証済みとは扱わない。未取得を
 - HQ独立検証：今回の指定返却を対象にした巡回142検証はGit上未push。新しいHQ返却で対象tip/blobを確認する必要がある。
 
 STOP・HOLD50を維持。ジョブ変更なし。対外送信なし。
+
+## 2026-12-03 01:32 JST — 巡回144・HQ巡回142と部門巡回143
+
+開始時に `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行し、各返却の現在先端・blobを確認した。取得SHAと返却ファイルblob SHAは[登録簿](../../sessions/registry.md)の巡回144欄に記録。
+
+HQ `codex/hq-return@f0fd982ffc274ad21cc45dfea2851996c0cadc66`（`codex/returns/hq.md` blob `36de55000486a6167ccba6582485f055fe92d740`）の巡回142独立検証節を実読。HQが検証対象として列挙した部門版はB1–15 `499192a`、B16–50 `b79ea30`、B51–100 `cd12ae0`、商業 `3ed9ffa`、CORE `8f71903` で、対象は限定した文書/参照範囲。今回の部門巡回143先端5本はHQの検証対象外である。部門返却の自己点検をHQ独立検証へ読み替えない。
+
+部門返却5本の要点（詳細とblob SHAは登録簿参照）:
+
+- **事業1–15 `a38036b`**: B04/B06の現owner/claim、取引receipt、CMD1020全ACKは未取得。Drive masterの確認報告は原票一式を閉じない。
+- **事業16–50 `5ecf01c`**: B20 writer/API・owner/claim・本番audit、B35/44正規受付I/O/receipt、B41/45状態決定原票は未取得。限定検索は不存在証明ではない。
+- **事業51–100 `94671e7`**: B63/B86/B96/B97履歴・適用判断・owner/claim、B73現行仕様/adapter/deploy、50事業item08一次記録は未取得。商用HOLD50維持。
+- **商業実行 `84b7c96`**: 正規tracker、owner、最新照合日は未取得。案件情報は集約へ複製しない。
+- **CORE `3f5197f`**: 文書・空様式の点検に限る。Windows原票11群/current owner/claim未取得、CMD1020 BLOCKED維持。
+
+### 既存jobの当日read-only確認
+
+2026-12-03 01:32 JSTごろ、登録済み7 exact IDへ個別peekした。状態は6件enabled/1件disabled・finished。最新表示のrun/result ID一致かつcompletedは7件。12月3日JSTのrun表示は51–100 `d8dc4b0d-1ef8-8329-aa7e-24c47b8289bb` とHQ `5de971a4-eb70-832d-ab59-b6514ba5ca34` の2件。残る4つの有効jobのlatest runは12月2日JST、disabled jobの最終表示は11月30日。全件delivery unknown。これはlatest-only表示で当日の全発火履歴ではない。重複有無は宛先側監査未照合のため未確認。job設定変更・新設・再有効化・手動実行・再送なし。周期・run時刻・必要な管理画面取得物は[job dossier](jobs-dossier.md)と[安定台帳](../../../operations/stability-ledger.md)に記録。
+
+### チェックリスト・未取得
+
+現行本体 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` と同期した提案を維持し、今回の判定変更・PASS格上げは0件。STOP/HOLD50を維持し、対外送信なし。
+
+未取得は継続: (1) 各ラインの現owner/claimと個別原票 — 権威あるowner/claim台帳と正規業務システムのrecord ID・更新日時付き原票。(2) Windows実機原票11群/CMD1020のBLOCKED後記録 — CORE手順に沿う運用者の実機回収一式と発行元ACK/拒否ログ。(3) 7 jobの完全履歴、配信receipt、設定監査、下流重複 — 各IDの管理画面run history・delivery detail（宛先/status/時刻/receipt ID）・settings auditと、権威ある書込先のrun ID/idempotency keyに結び付くactivity/audit。(4) 商業tracker名・所在・最新照合日 — 正規tracker custodianまたは公式照合log。(5) clarify02項目4の矛盾 — 作成者の訂正commitと訂正後tipの原典確認。(6) 7日安定記録と後継HQ受入 — 7日分の日次実測と後継HQの受入記録。(7) 今回部門巡回143のHQ独立検証 — HQが各巡回143 SHA/blobを明示して検証した返却。

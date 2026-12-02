@@ -376,3 +376,21 @@ The seven-day window still needs six more consecutive daily records, actual deli
 **receipt・設定監査:** 7件ともdelivery/recipient receipt、設定/無効化audit未取得。既存IDごとのdelivery detail（宛先・結果・送達時刻・receipt/message ID）とsettings/deactivation auditが必要。
 
 同日内の再確認であり安定日の追加ではない。7日連続の安定認定なし。job変更・新設・再有効化・改名・手動run・再送なし。STOP/HOLD50維持、対外送信なし。
+
+### Same-day recheck — 2026-12-03 01:32 JST（巡回144・既存7 ID）
+
+既存7 exact IDを個別read-only peekし、当日（JST）分を記録。設定変更・新設・再有効化・改名・手動実行・再送なし。観測はlatest-onlyで完全な発火履歴ではない。
+
+| Job ID | 状態 / 周期 | latest run（予定 / 開始 / 終了 JST） | 結果・配信 |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | enabled / 毎日09:00・15:00・21:00 | `c3b5b8f2-3ffc-8331-b861-48f003a4fccc`（12-02 21:00 / 20:58:46 / 21:01:52） | completed・ID一致・failure=false・delivery unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | enabled / 毎時 | `d8dc4b0d-1ef8-8329-aa7e-24c47b8289bb`（12-03 01:09:49 / 01:12:42 / 01:16:30） | completed・ID一致・failure=false・delivery unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | disabled/finished / 毎時、保存scheduleは11-30まで | `5159a553-8018-8332-a65a-06faa58a1a75`（11-30 23:00 / 23:01:48 / 23:07:57） | completed・ID一致・failure=false・delivery unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | enabled / 毎日09:30・15:30・21:30 | `b45aece3-3484-8326-811a-2f88f4592fda`（12-02 21:30 / 21:33:15 / 21:37:07） | completed・ID一致・failure=false・delivery unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | enabled / 毎日08:00 | `22178f02-ec7c-832b-badd-2929b36229ec`（12-02 08:00 / 08:03:43 / 08:07:45） | completed・ID一致・failure=false・delivery unknown |
+| `6b05ba93e590819189c44d2e0b766710` | enabled / 毎日09:00・15:00・21:00 | `38266c06-2bec-832b-8776-73ec72620f1c`（12-02 21:00 / 20:58:06 / 21:00:16） | completed・ID一致・failure=false・delivery unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | enabled / 毎時（分45） | `5de971a4-eb70-832d-ab59-b6514ba5ca34`（12-03 00:45 / 00:40:29 / 00:44:05） | completed・ID一致・failure=false・delivery unknown |
+
+**本日確認できた発火と結果:** peek上で12月3日JSTのrunが表示されたのは51–100の01:09枠（完了01:16:30）とHQの00:45枠（完了00:44:05）。他4有効IDの最新表示は12月2日、disabled IDの最終表示は11月30日。latest-only表示から本日の全発火件数は確定できない。**重複:** 宛先側activity/auditとrun ID・安定業務ID/idempotency keyを独立突合しておらず未確認。**配信receipt・設定監査:** 7件すべて未取得。閉じる資料は既存ID別管理画面のrun history、delivery detail（宛先/status/時刻/receipt ID）、settings/deactivation audit、および書込先の権威あるactivity/audit。
+
+同日内の観測であり、7日安定の独立した日次成立を認定しない。7日連続安定の記録は未成立。STOP/HOLD50維持、対外送信なし。
