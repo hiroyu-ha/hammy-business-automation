@@ -429,3 +429,31 @@ H1–H6それぞれの依頼文は未送信であり、各票は取得を示す�
 **CORE改訂様式は文書内の説明・手順・空様式の範囲で整合。** これは様式の実運用・実機受入の検証ではない。Windows原票11群、私有経路の送付/受領、実行記録、owner/claimの現行照合は未取得のままで、PASSや完了にしない。チェックリスト判定は変更しない。
 
 STOP/HOLD50維持。対外送信なし、定期jobの変更・新設なし、Windows手順の実行なし。
+
+## 独立検証 — 巡回124（2026-12-02 JST）
+
+開始時に `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行し、指定build-out先端 `codex/build-out@226e0a216013fd99222af274651986bdcf7e396a` を取得した。あわせて参照元の `codex/businesses-51-100-return@32ebec163f727e69b933ff67178ce26bc987b5cb` とHQ先端を取得。build-out集約の全文実読対象は次の3ファイル（各ファイル全行）である。
+
+| 実読した集約ファイル | blob SHA | 巡回123追記の箇所 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `9929330ee3af4fff18cfbc22720cd7cab434e3b4` | 行353–360 |
+| `codex/returns/build-out/checklist-proposal.md` | `f960a25bf5749656844cc60423c96b643627f02f` | 行182–189 |
+| `codex/sessions/registry.md` | `2be3e2107b341fc49779701b93501c6ed5cdfe22` | 行395–402 |
+
+### 51–100修正返却の原典照合
+
+指定返却 `codex/returns/businesses-51-100.md` の実blobは `def158141856c550fe9ab3c1cfbedc17af2b9f65`。巡回123追記の3ファイルにあるbranch SHA・返却path・blob SHAを実物と照合したところ一致し、内容要約も返却と一致した。
+
+- job請求は複数ライン横断の7 job全体ではなく、51–100のjob ID `6b05b6cd1e708191a9afb52a252cdfbe` の1件に限定。全7件の観測と当該1件の請求を区別している。
+- B63・B86・B96・B97は、個票からlatest overlay版との対応を確定できないと明記。事業IDを伴う未確定の扱いであり、版・対応の補完推測なし。
+- receipt/audit、4件の版対応を裏付けるoverlay原典・履歴hash、現行status/owner/claimは未取得として残り、item 08はNot retrieved、判定変更・PASS格上げなし。
+
+**前回7ef49b52で指摘した集約漏れは、指定最新集約226e0aで反映済み。** FINAL-v2は原典commit/blobと二つの修正点を記載、checklist proposalは証跡のみ同期して未取得・判定据え置きを明記、registryは修正と残る未取得を記録しており、3ファイル間に今回対象のSHA・内容の矛盾は見つからなかった。
+
+### 時点上の留保
+
+FINAL-v2の前段（行345）には旧状態として「修正/明確化も未反映」が残る一方、後続の巡回123節（行358）に修正済み内容が記録されている。前段は先行時点の記録と読めるが、歴史記述である旨がその行には明示されていないため、将来の集約更新時に「当時未反映・後続巡回で解消」と明示すると読み違いを防げる。
+
+指定build-out commitは2026-12-02 21:37:16 JST、fetch時のHQ最新先端は `codex/hq-return@322da61760a00ea220ea9ecce6d93016c1229060`（21:39:34 JST）だった。したがって226e0aが参照するHQ `f1ced36…` より後のHQ巡回123追記（CORE改訂様式の検証結果）はこの時点のbuild-outには未反映。これは32ebecの修正反映とは別の後続差分で、最新HQ結果をbuild-outへ再集約する際に追加確認が必要。
+
+未取得原典は引き続き未取得。STOP/HOLD50維持、対外送信なし、定期job変更・新設なし。
