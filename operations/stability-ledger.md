@@ -652,3 +652,17 @@ B1巡回159返却（`businesses-1-15-return@036477b2afc2dea92a127ba561d85179ba3e
 - 復旧: peekに復旧イベント履歴がなく未確認。
 - 操作: read-onlyのみ。job変更、新設、再有効化、手動実行、再送なし。
 - 7日安定: 認定しない。7日分の発火網羅・結果回収・receipt・独立重複照合は不足。
+
+### 2026-12-03 06:14 JST — 巡回170日次再実測（read-only）
+
+- 時刻・入力: 2026-12-02 21:14:25 UTC / 2026-12-03 06:14 JST。既存7 exact IDを各1回peek。6件active/enabled、集中job 6b0637c0d84c81918b39426079e2bdbeのみfinished/disabled。
+- 発火・結果: 6b05b6cd1e708191a9afb52a252cdfbeのlatest runがf5378273-ee14-832f-880a-2096a7c8d431から949642b3-9be0-8326-8ecb-af609fb62a2aへ更新。scheduled 21:09:49Z、started 21:05:23.448Z、completed 21:08:31.134Z、latest result ID一致・completed表示。残る6件はjobs-dossierの表にあるlatest IDs/status。全件failure flag=false。
+- 網羅性: 他6件のlatest表示は前回同様。latest-only peekのため当日全発火/全結果は確定できない。
+- 配信・重複: 全7件delivery unknown。宛先receipt/受領・適用、stable keyによる独立重複照合なし。重複未確認。
+- 復旧・操作: peekは復旧履歴を示さず未確認。read-onlyのみ、job変更・新設・再有効化・手動実行・再送なし。
+- 7日安定: 認定しない。発火網羅、receipt、独立重複照合が未取得。
+
+### 巡回171参照注記（2026-12-03 JST）
+
+- この集約作業ではジョブ管理面を再照会していない。巡回170時に同日06:14 JSTで記録した既存7 IDのread-only snapshotを当日の記録として参照し、巡回171時点の新たな状態・発火・結果・重複判定とは扱わない。
+- 後刻の全発火網羅、配信receipt/recipient受領、stable keyによる独立重複照合は未取得。過去日の後埋めなし。7日連続の安定は認定しない。

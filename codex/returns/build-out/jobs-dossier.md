@@ -536,3 +536,21 @@ read-only peekのみ。job作成・変更・改名・再有効化・手動実行
 | 6b05900f418481918dd2d08bec65ef5a | active; hourly at :45 | 23d35185-2054-832a-9f72-e2595a7c0672 (12-02 20:45 → 20:47:52.037 → 20:50:07.763) | completed; unknown |
 
 API上、全7件のlatest result IDはlast-run IDと一致しfailure flag=false。latest-onlyのため本日全発火や全履歴を示さず、delivery unknownは配信成功の証拠ではない。重複は未確認。残りを閉じるには既存7 IDのRun history全件、schedule/settings change audit、各delivery receipt（宛先・receipt ID・時刻・status）、recipient受領/適用記録とstable business/idempotency key監査が必要。
+
+### 2026-12-03 06:14 JST — 既存7 jobのread-only再確認（巡回170）
+
+21:14:25 UTC（06:14 JST）に既存7 exact IDをpeekのみで確認。6件active/enabled、集中job 6b0637c0d84c81918b39426079e2bdbe finished/disabled。設定変更・新設・再有効化・手動実行・再送なし。全7 latest result IDはlast-run IDと一致、failure flag=false、delivery unknown。
+
+| job ID | latest run ID | scheduled → started → completed (UTC) | state / delivery |
+|---|---|---|---|
+| 6b05b6f47cb88191b5a3e4d7b7536156 | c3b5b8f2-3ffc-8331-b861-48f003a4fccc | 12-02 12:00 → 11:58:46.714 → 12:01:52.870 | active / unknown |
+| 6b05b6cd1e708191a9afb52a252cdfbe | 949642b3-9be0-8326-8ecb-af609fb62a2a | 12-02 21:09:49 → 21:05:23.448 → 21:08:31.134 | active / unknown |
+| 6b0637c0d84c81918b39426079e2bdbe | 5159a553-8018-8332-a65a-06faa58a1a75 | 11-30 14:00 → 14:01:48.172 → 14:07:57.065 | finished / unknown |
+| 6b0613a89ce081918c5eafe9357893c6 | b45aece3-3484-8326-811a-2f88f4592fda | 12-02 12:30 → 12:33:15.290 → 12:37:07.667 | active / unknown |
+| Automation_ef584e3760788191bc70294b263500b4 | 22178f02-ec7c-832b-badd-2929b36229ec | 12-01 23:00 → 23:03:43.927 → 23:07:45.191 | active / unknown |
+| 6b05ba93e590819189c44d2e0b766710 | 38266c06-2bec-832b-8776-73ec72620f1c | 12-02 12:00 → 11:58:06.085 → 12:00:16.924 | active / unknown |
+| 6b05900f418481918dd2d08bec65ef5a | 23d35185-2054-832a-9f72-e2595a7c0672 | 12-02 20:45 → 20:47:52.037 → 20:50:07.763 | active / unknown |
+
+Latest-only表示なので全発火履歴の網羅ではなく、配信receipt・recipient受領/適用・重複も未確認。全run history/settings audit、各delivery receipt（宛先/ID/時刻/status）、recipient側受領/適用とstable keyの重複照合を管理者からread-onlyで得る必要がある。jobの設定・実行に変更は加えていない。
+
+巡回171集約時にジョブ管理APIの再照会は行っていない。上記は2026-12-03 06:14 JSTの同日最新read-only観測を参照した記録であり、巡回171の開始時点またはそれ以降の状態再実測ではない。状態変化・配信・重複を推測しない。
