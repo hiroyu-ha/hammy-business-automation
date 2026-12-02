@@ -19,3 +19,18 @@ Status as of 2026-12-01, with evidence. Historical items are labelled.
 - STOP / rules in force: no new recurring jobs, no re-enabling disabled
   jobs, no duplicate execution. Codex: not connected (owner connects
   separately).
+
+## 2026-12-02 item 08 source check
+
+- Re-read the current HQ Drive master and the B04 product master, and checked
+  the 1–15 Drive folder's 469 direct children. B04/B06 have current HQ-side
+  handoff conditions; their current owner/claim and purchaser-supplied
+  destination/evidence are not retrieved. B01/B02/B03/B05 have only older
+  individually keyed mentions; B07–B15 have no individually mapped current
+  record in the retrieved source set.
+- The business-progress sheet's visible business rows did not expose a
+  mapping to B01–B15. Do not treat it as the division's current claim roster.
+- Item 08 remains in progress, not PASS. Per-business source gaps and safe
+  next actions are listed in `codex/returns/businesses-1-15.md`.
+- STOP and HOLD50 remain in force. No jobs changed and no customer action was
+  taken.

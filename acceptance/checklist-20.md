@@ -12,7 +12,7 @@ No item is PASS without source evidence. Not retrieved is never PASS.
 | 05 | Drive sources, Docs, Sheets, attachments, ZIP retrieval | Difference found (metadata retrieved for all 11 known IDs; HQ, 51-100 and commercial masters are newer than the GitHub snapshot; content retrieved 2026-12-01 and collated at version level; per-business line-level diff pending; see manifest/content-collation-20261201.md) |
 | 06 | 44 GOAL / 89 WBS all IDs vs current progress | Not retrieved |
 | 07 | 101 businesses, surrounding businesses, shared assets: gaps and duplicates | Not retrieved |
-| 08 | Each business: latest progress, verified date, source, next action | Not retrieved |
+| 08 | Each business: latest progress, verified date, source, next action | In progress (businesses 1–15 source scan recorded in codex/returns/businesses-1-15.md; 0/15 have a fully verified current per-business owner/claim record; 13 remain without current individually mapped progress) |
 | 09 | Old versions, decisions, failures, STOP, holds, unfinished history | Not retrieved |
 | 10 | Old and current chat receipt status and unreachable scope | Not retrieved |
 | 11 | Five divisions: owner, permission, STOP, claim, handover destination | In progress (division status pages updated 2026-12-01 in divisions/; owner and claim per division still not retrieved) |
