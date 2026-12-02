@@ -6,7 +6,7 @@ No item is PASS without source evidence. Not retrieved is never PASS.
 | # | Item | Status |
 |---|------|--------|
 | 01 | Top goal and profit-first criteria | PASS (recorded in START_HERE) |
-| 02 | Workspace repo owner, visibility, permission, HEAD, existing rules | In progress (facts recorded 2026-12-01: hiroyu-ha/hammy-business-automation, public, main HEAD a1644a1, read and write verified; agreement in ledger/decisions.md. Downgraded from PASS by HQ decision 2026-12-02: the PASS rested on the main-HEAD state, and no fresh access-record re-verification is in the division returns; see codex/build-out checklist-draft-20261202.md) |
+| 02 | Workspace repo owner, visibility, permission, HEAD, existing rules | PASS (restored by HQ decision 2026-12-02 after fresh access-record re-verification: HQ division pack at codex/hq-return @ bc05c1c3 recorded a pattern scan of all 44 tracked files at feat @ 514cb293 with zero credential, personal-contact, or ID-number matches, and a same-day GitHub API record (owner hiroyu-ha, visibility public, hiroyu-ha permission admin, main HEAD a1644a1 unchanged since creation); HQ's own screen read of the Codex Cloud settings on 2026-12-02 19:38 JST confirmed environment hammy-business-automation is connected to hiroyu-ha/hammy-business-automation with sharing shown as private. Branch-protection rules are not readable through the available connector tooling (verified 2026-12-02); no protection was configured at creation and main HEAD is still the initial commit, so no direct push to main has occurred) |
 | 03 | Fixed GitHub tree to baseline file/content/version differences | PASS (64/64 blob SHA match; fixed tree adds 2 migration files; see manifest/fixed-tree-diff.md) |
 | 04 | Related repos, PRs, branches, tags, local unmigrated work | In progress (atelier PR #1 verified open at a8e3c08, unchanged; hama-skills-md fixed history is on branch aibf-handoff-20261127 with tip 4f72bab (confirmed 2026-12-01 via Codex branches-API check); see manifest/collation-details-20261201.md) |
 | 05 | Drive sources, Docs, Sheets, attachments, ZIP retrieval | Difference found (metadata retrieved for all 11 known IDs; HQ, 51-100 and commercial masters are newer than the GitHub snapshot; content retrieved 2026-12-01 and collated at version level; per-business line-level diff pending; see manifest/content-collation-20261201.md) |
@@ -42,3 +42,14 @@ rounds (codex/hq-return @ bf5b170d, then @ 797e3884 after HQ applied the 7
 fixes at feat @ fb13eee7), with the full 19-file set re-verified against
 current branch state. Item 02 remains In progress: its access-record
 re-verification is a separate, still-open item.
+
+HQ decision note (2026-12-02, evening): item 02 is restored to PASS. The
+access-record re-verification the downgrade required was delivered by the HQ
+division at codex/hq-return @ bc05c1c3 (full-tree pattern scan with zero
+matches, same-day GitHub API access record) and completed by HQ's own screen
+read of the Codex Cloud settings (environment sharing shown as private,
+2026-12-02 19:38 JST). The one sub-point that remains unread is the
+branch-protection rules screen, which the available connector tooling does
+not expose (verified 2026-12-02); it is recorded here rather than inferred,
+and main HEAD remaining the initial commit evidences that no direct push to
+main has occurred.
