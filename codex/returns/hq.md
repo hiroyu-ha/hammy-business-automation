@@ -278,3 +278,31 @@ STOP/HOLD50を維持。定期ジョブの変更・新規作成、対外送信、
 ### 総括
 
 5件のうち、1–15は「閉じる直前」の語が指すのが不足原票を特定した状態に限られると明記されるものの、購入イベント/宛先/owner/claim/receiptが欠ける以上、実取引の閉鎖段階としては根拠不足。51–100はB73の技術/原典限界と未取得を正しく区別する一方、priority比較表がbuild-outの旧 `c9f471b…` を基準にしており、今回fetchした最新 `383567e…` へ照合更新されていない。16–50、商業実行、COREは未取得・歴史資料・archive検証の限界を明示し、現行close proofと混同していない。今回、非公開Driveや固定private repoにある一次資料をすべて独立再取得したわけではないので、非公開側の不存在は認定しない。対象部門返却・feat資料・checklist判定は編集していない。STOP/HOLD50を維持し、job変更/新設、対外送信、顧客非公開情報の公開repo記載はしていない。
+# 独立検証 — 新着3部門返却（2026-12-02 JST）
+
+## 取得状態と対象
+
+作業開始時および追記直前に git fetch origin を実行し、取得した先端を基準にした。依頼に記されたSHAより対象ブランチが進んでいたため、取得後の最新版で確認した。
+
+| ref | 取得先端 |
+|---|---|
+| origin/feat/initial-handover-index | 7c5bc3676093a65d7c60865734f8ca683a3f5dc5 |
+| origin/codex/build-out | 8d9cecf774fe2ab0119d9cc5b0a6c03670d32cab |
+| origin/codex/businesses-1-15-return | 565fc3f2191b64ade84708689b2bb3b322449a51（依頼記載 ea23ed62 より後） |
+| origin/codex/businesses-51-100-return | 5ac50e83964b0a01962841471ba8df3739c2d9d5（依頼記載 b2ab4484 より後） |
+| origin/codex/commercial-return | c9643de5c654d4f93490aa1408a3a414ce41a796（依頼記載 f11b3266 より後） |
+| origin/codex/hq-return | c7cafa233cf662a9dd74d5bbd1bee2dc708a41de |
+
+## 確認結果
+
+| 部門返却 | 返却ファイルblob SHA | 出典照合 | 請求票・最新版読了の確認 |
+|---|---|---|---|
+| 事業1–15 | codex/returns/businesses-1-15.md — 573e473136ac57c51d495471863ba90215d007f7 | 返却のHQ master IDはfeatの manifest/drive-sources.md（blob 11460abb7e9d177a36b2107784d78a8da9849d29）記載と一致。HQ masterとB04参照文書はDrive上のID・タイトルを実読確認。Git収録のFINAL-v2参照は取得先端の codex/returns/build-out/FINAL-v2.md（blob 8adf0547ee7aa4bcc45d519958ad72674f87e5f5）と一致する。 | B01–B15の15票すべてに一次請求先、既知の所在/識別キー、閉じる原典、必要項目、未送信の請求文面がある（各15/15）。ただしB07–B15の公式ID、現行原票の個別locator、実ownerは未特定で、票自体もHQ台帳担当に特定させる設計。自己点検欄はFINAL-v2横断項目のうちjob receipt/監査、商業照合日、7日安定、重複照合、後継HQ切替/保管、branch rules等に専用の完結請求票が不足と記録している。事業別票は様式一致、横断残件を含む受入請求一式としては部分一致。 |
+| 事業51–100 | codex/returns/businesses-51-100.md — 762cfc388459735dddba1c2e152062a108ee15c3 | 50行Drive JSONのID・ファイル名をDriveで確認。返却が引用するGit source index（codex/returns/build-out/source-indexes/businesses_51_100.md、blob 32a049dd45257615984ea9f96a023ee553faf1f8）中のfeat入力blob 0685c17ca0d4dbc025f4d84e2f8a8810f31c7d04 は同indexが明記する基点 d056517533b0d6d04561c6f731d6b8bea7be0214 で一致。featの現在参照先blobは 23735dbf77c3a397cd4f80c25df80c192b581f2f であり、基点差を記録する。最新FINAL-v2はblob 8adf0547ee7aa4bcc45d519958ad72674f87e5f5。 | 事業51–100の50票すべてに所在/特定キー、持ち主ロール、請求文面がある（各50/50）。文面は原票・記録等の必要証跡を求めている。ただし所在の多くはJSON/overlay/研究参照までで、現行業務システムの正規locator・stable keyと現owner/アクセス権は未取得。最新版自己点検もFINAL-v2 #1等を部分一致、Windows原票・商業照合日を対象外、item 08の共通現況要求やitem 18の往復手順等を不足と記録。個票様式は一致、原典/担当を特定した閉鎖依頼一式としては部分一致。 |
+| 商業実行 | codex/returns/commercial-execution.md — 9dd6e51f9ae1fa588e55932c5ad3e50d1df96d14 | 返却が参照する現行FINAL-v2 blob 8adf0547ee7aa4bcc45d519958ad72674f87e5f5 と一致。Drive原典ID 1QwTCbSz_D0F5a0HfUohAc9-_t5einhc-DlfeYHhusC4 のタイトルは 20261128_1705_COMMERCIAL_MASTER_INDEX_v35_選定期限追補 と一致。 | Google Docs本文を再取得し307段落、末尾index 98,522まで読了。末尾は2026-12-02 15時枠。本文全体で「照合日」「最新照合日」「照合日時」は該当なし。返却の「最新版まで全文実読・最新の追跡表照合日記載なし」と一致。照合日は未取得のまま、文面は未送信。一致。 |
+
+### blob SHAと原典の扱い
+
+Git上の返却・manifest・FINAL-v2・source-index blob SHAを、各記載ref/pathに対する実blobと照合した。source-index内の過去feat SHAは、indexが明記する過去基点で一致し、現在featのblobとは異なる。これを同一時点のSHAとは扱わない。Drive原典はGit blobではないためGit blob SHAは存在せず、Driveのfile ID・文書タイトル・取得可能な更新/本文情報で照合した。Drive側のcontent digestを示す記録はなく、未提示のdigestまで一致したとは主張しない。返却に現場原票未取得とある箇所は、locator/ownerが確定済みとは評価しない。
+
+以上は出典整合性と請求票の記載状況に関する独立確認であり、チェックリスト判定を変更しない。STOP/HOLD50維持、定期job変更/新設なし、対外送信なし。未送信文面のみを確認し、認証情報・個人情報・顧客非公開情報は本追記に含めていない。移行・切替・受入完了の認定はしていない。
