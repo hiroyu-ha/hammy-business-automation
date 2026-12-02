@@ -1788,3 +1788,43 @@ FINAL-v2とregistryの巡回169参照表には上表5返却のcommit/path/blob�
 集約のjobs-dossierとstability-ledgerは既存jobのread-only latest表示を記録し、delivery/recipient receipt・全履歴・settings audit・重複照合を未取得、7日安定を未認定としている。checklist-proposalは判定変更/PASS格上げなしと記録。これは文書・Git参照の検証であり、業務原票、owner/claim、実機、recipient receipt、配信実績や7日安定の独立確認ではない。clarify項目4の矛盾も本検証では解消していない。STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信なし、定期jobの作成・変更・再有効化・手動実行・再送なし。
 
 **やりのこしたことは？** 各返却に記した現行業務原票・owner/claim・receipt/audit等は未取得のまま。7日安定の原票確認、商業tracker/現担当/最新照合日、Windows原票11群とCMD1020 ACK、B51のB63/B86/B96/B97・B73・item08の原票確認、clarify項目4の訂正証跡は未了。今回後続ブランチtipに進んだ返却の巡回170以降の本文検証も今回の対象外。
+
+## 巡回170独立検証 — 指定部門返却と構築巡回171集約（2026-12-03 JST）
+
+### 開始時refと対象cutoff
+
+開始時に`git ls-remote origin`で各refを実測し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`後に一致を確認した。開始時先端はbuild-out `8a7ce846c3f4da223e83af4841e73bdf3a414aba`、HQ `5e27df714133e719a2da313dd6eaaf604efcd5a0`、B1 `5cc2f96c8ec33c9c9b0d9d48f37b6769acbec07`、B16 `58bc539997fc044392d318c5fd10d383d736fd06`、B51 `657c826fc20f4453969e1da4385afc8d76a2164d`、商業`bff825f0442cdaf490656d9bcfa3d37a83d6c372`、CORE `1de50f75eee1828e03ba930f6a10493860c3bcb7`だった。依頼対象に明記されたcommitを実読し、B1ではP170 `639f034…`を対象にした。開始時tipのB1 P171 `5cc2f96…`はP170より後続で、今回の指定対象外・未検証・build-out171未収載として区別する。
+
+### 部門返却の本文・path/blob
+
+| 指定返却 | 実在commit / パス / commit時blob | 独立照合結果・未取得表示 |
+|---|---|---|
+| 事業1–15 P170 | `639f03451fb196500e4dfb66d8ba37ca32a9807c` / `codex/returns/businesses-1-15.md` / `6a156ea4454b47a8cdac0ff65f7888c3f973c138` | 55行の追記を実読し実treeと一致。B04/B06のowner/claim・取引原票、既存job全履歴/receipt/audit、CMD1020全ACK・保存先検索証跡は未取得。 |
+| 事業16–50 P172 | `58bc539997fc044392d318c5fd10d383d736fd06` / `codex/returns/businesses-16-50.md` / `65aff5771f3e05a35a35695f2c32f379218ad5e3` | 28行の追記と前提資料参照を実読し一致。特別5件のcurrent row/key、named owner/claim、本番writer/audit、受付・receipt、権限者decision/移管原票は未取得。 |
+| 事業51–100 P171 | `657c826fc20f4453969e1da4385afc8d76a2164d` / `codex/returns/businesses-51-100.md` / `521c92e5007c2e4baa4f83b7fca370264873896c` | 25行の追記を実読し一致。HQ169/build-out169 cutoff照合の記録で、B63/B86/B96/B97/B73/item08原票は未取得。P170/P171の過去記録を未検証・未集約とした本文の時点も保持。HOLD50維持。 |
+| 商業 P172 | `bff825f0442cdaf490656d9bcfa3d37a83d6c372`; main `codex/returns/commercial-execution.md` blob `d24e5b444e639d49e6eef4266d5eec4f9b402b2e`; handoff `codex/returns/commercial-owner-handoff.md` blob `7ad9fc5b75378ac3e9289d4d2c9a44a97e05e0ef`; division `divisions/commercial-execution.md` blob `9c2d167d8d89f58ce2b3f06d87b533978b624440` | 3文書の追記を実読し、commit treeと一致。P169検証/build-out169到着は文書/Git参照として確認する記述。正規tracker/custodian、実担当者、最新照合日は未取得。 |
+| CORE P172 | `1de50f75eee1828e03ba930f6a10493860c3bcb7` / `codex/returns/core.md` / `48fdd1f94de7ec1d95e70d3ea0800a25a970cb40` | 26行の追記を実読し一致。Windows原票11群、現custodian/owner-claim、source/ACL/private transfer承認は未取得。CMD1020 BLOCKED。 |
+
+指定commitはいずれも開始時の該当部門refの履歴上にあることを`merge-base --is-ancestor`で確認した。B1のP171 tip `5cc2f96…`は指定P170の後続で、今回のP170判定へ混ぜていない。
+
+### 構築巡回171集約との照合
+
+構築先端`8a7ce846c3f4da223e83af4841e73bdf3a414aba`（親`504a77580aabf9ea65e122aaf740dfeb3d636cc2`、subject `Aggregate patrol 171 returns and latest cutoffs`）は到着済みで、FINAL-v2、registry、checklist proposal、jobs dossier、stability ledgerの巡回171部分を実読した。先端treeの各blobは以下の通り。
+
+- `codex/returns/build-out/FINAL-v2.md` — `dfa7d020c822631236df8657190bcfdadb46580e`
+- `codex/sessions/registry.md` — `9ee563f4ca1fcf9e82a18a80864f8b8cfd0bff1e`
+- `codex/returns/build-out/checklist-proposal.md` — `b92a2ac987688ec56b93215b19ac51031a95f78e`
+- `codex/returns/build-out/jobs-dossier.md` — `0032218fa059f7d8db783802b835a484a7d70613`
+- `operations/stability-ledger.md` — `13cfd496a9c7925af5c8422a465bac19a38035c0`
+
+FINAL-v2とregistryに指定5件のcommit/path/blobが記録され、上表の部門返却実体と一致することを確認した。B1 P170 `639f034…`はFINAL-v2に記録。B16 P172 `58bc539…`、B51 P171 `657c826…`、商業P172 `bff825f…`（3パス）、CORE P172 `1de50f7…`は後着追補に載る。checklist proposalは本体同期・判定変更/PASS格上げなしを維持し、jobs dossier/stability ledgerはlatest-only表示、delivery/receipt/受領側照合未取得、7日安定未認定を維持している。集約による記載は各部門本文の参照を記録したものとして照合し、業務原票を新たに確認したものとは扱わない。
+
+開始時にB1ブランチtipはP171 `5cc2f96…`だったが、build-out171の部門表はP170 `639f034…`までで、P171は集約に載っていない。依頼対象はP170なのでその参照は一致。P171は今回の独立検証・集約照合とも対象外である。ほかの指定4先端はbuild-out後着追補に反映されている。部門文書に書かれた未着/未集約状態は各commit時点の観測として読み、後着したbuild-out171に参照が載った事実で業務原票やHQ検証まで完了したとは解釈しない。
+
+以上は公開文書とGit ref/path/blobの独立照合であり、業務原票、owner/claim、実機、配信・recipient receipt、取引成果の独立確認ではない。STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信なし、定期job変更・新設・再有効化・手動実行・再送なし。
+
+push前の再`ls-remote`/fetchで、B16は開始時P172 `58bc539…`からP173 `a8cc9d78579996cfa5daa4e695f08abfa8c8f0ea`（親`58bc539…`、`codex/returns/businesses-16-50.md` blob `ec86bc08b1d2e83dd357157296be04667f97a395`）、商業は開始時P172 `bff825f…`からP173 `0089d96ced17bb018140465d3e217bdad8a64f1e`（親`bff825f…`、main blob `845355eda604352c82200dc1176188e919236416`、handoff blob `0f74b8022bb818a7c0ae17fefef2af94bad43f99`、division blob `d113a08aa42eb51c5f49154566a32421ea0b6036`）へ進んだことを観測した。どちらも指定P172を親としている。今回これらP173本文は未読で、検証・build-out171集約の対象外。build-outは`8a7ce846c3f4da223e83af4841e73bdf3a414aba`、HQは`5e27df714133e719a2da313dd6eaaf604efcd5a0`のまま。
+
+さらに開始後、build-outが`3aff7632859479623562ca3fa8356e31f84b2222`（親`8a7ce846c3f4da223e83af4841e73bdf3a414aba`、subject `Aggregate patrol 172 arrivals and late cutoffs`）へ進んだ。P172で指定した8a7の照合は維持しつつ、この後着commitの差分と関連5文書を実読した: FINAL-v2 blob `723e4600683cb6974931ee62db0ee746bf90446e`、checklist proposal `006b68dc5702ffe90596b12c6056d835f9f49163`、jobs dossier `4818ff3b38950936e4ef915508b49604c45b94a4`、registry `1554cf09a2e179f2e1c4098b4cdc5224e5802c53`、stability ledger `f06443c0dc40a81493bf9e6e1323f9dd4d5ade31`。追加差分はB1 P171 `5cc2f96…`（blob `ebd4e8136d0f075d592408a7f9ee2c5655a560b6`）、商業P173 `0089d96…`とB16 P173 `a8cc9d7…`を後着としてpath/blob付きで記録し、HQ cutoff後・未検証と明記。これは巡回172集約の追加記録で、今回のHQ独立照合対象は指定5返却と指定build-out171の範囲に限る。
+
+**やりのこしたことは？** B1 P171 `5cc2f96…`、B16 P173 `a8cc9d7…`、商業P173 `0089d96…`はbuild-out172に参照追記されたがHQの独立本文検証は今回対象外。各返却にある現行owner/claim・業務原票・receipt/audit等、商業tracker/実担当/照合日、CORE Windows原票11群・CMD1020全ACKは未取得。7日安定も原票確認できていない。
