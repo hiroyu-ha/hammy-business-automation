@@ -270,3 +270,32 @@ HQはbuild-out `8d59eab…` を巡回130では読まず、巡回130の5部門差
 STOP/HOLD50維持、CMD1020 BLOCKED。対外送信なし。実機操作・job変更/新設/再送なし。
 
 やりのこしたことは？ HQ巡回130の結果と今回のCORE自己点検をbuild-outへ集約すること。HQ未検証の55147差分について独立確認を得ること。Windows担当者から原票11群が到着した後に受入条件を適用し、current owner/claimとjob receipt/auditを権威sourceでread-only確認すること。
+
+## 2026-12-02 — HQ巡回131反映と最新受入文書の自己点検（巡回132）
+
+作業開始時にoriginをfetchし、`codex/hq-return@fe7a5a16feb5568189c3eaeea0fbf8569419401c`、`codex/core-return@7c283d22bd3418d94b72ad596a1b01fe3750d90e`、`codex/build-out@8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce` を取得した。HQ返却は全660行を読み、最新追記（55bb2d8からの28行）を含めて確認した。HQの最新節は巡回131であり、COREについて `ac94f231… → 55147ca15afe43a136daddb05aff928368d2c8b6` の差分を文書範囲で照合している。
+
+### HQ所見と対象範囲
+
+HQ所見は**一致（様式訂正、証拠ゲート維持）**。群7の必須local full-hash recordと対象hashの独立確認を分離し、独立確認は許可された原bytesまたは同一rev3 identity/full hashに結び付く信頼できるattestationに限る。いずれもなければ `received-unverified`、CMD1020 BLOCKED維持という条件が、operator packおよびalignment記録と整合するとされた。07 CSVはheader 25列・data 9行が全行25列、全行 `not retrieved`、private evidence reference空欄とHQが確認している。これは `55147ca…` の文書・空様式訂正の検証であり、Windows原票や実機状態の確認ではない。
+
+HQはbuild-out `8d59eab…` の集約本文を今回読まず、巡回131結果も未集約と記録している。したがって既存build-outの表示を今回結果の集約済み証拠とは扱わない。
+
+### 最新版の受入手順と改訂様式の原典照合
+
+CORE最新treeで次を開いて確認した。
+
+- `core-windows-send-set/05-HQ本部受入検証手順.md`（152行、blob `e339f0421bf0e8584106a72fd1c3970f5a828617`）
+- `core-windows-send-set/02-改訂版-HQ受入チェックリスト.md`（76行、blob `449187aaddcec09a88c8cedcc52e3bafaf05df54`）
+- `core-windows-send-set/01-windows-operator-pack.md`（29行）および `core-windows-send-set-alignment-diff-20261202.md` の群別方針
+- `03-返却様式.csv`（30 data rows / 23 columns）、`04-HQ受入記録様式.csv`（1 data row / 30 columns）、`07-HQ最終確認表-群1-7-10.csv`（9 data rows / 25 columns）。各CSVは全行がheader幅と一致し、受入状態は全て `not retrieved`。
+
+手順とchecklistの11群を1〜11で照合した。期待原票、個別file単位のraw-byte SHA-256/size、operator取得UTCとHQ受領UTC、run/cycleとexecution ID/time（該当しない場合の理由付きN/A）、群固有のlinkage、PASS/未取得条件は対応している。Git blob SHA-1は同一固定source artifact/pathの場合だけSHA-256と別欄で比較し、manifestの自己申告だけで信頼を成立させない点も一致する。群3はnative `.evtx` を原票、`.clixml` は別hashの補助derivativeとし、代替扱いしない。
+
+群1はmanifestだけでなく許可されたprivate routeで受領したdeployed bytesを再hashできる場合に限る。群7は必須hash reportのfile hashと対象original hashを区別し、原bytesまたはrev3 identity/full hashに束縛された独立attestationがなければ未検証。群10はFLEET snapshot・mapping・supporting sourceを別file行で照合する。これらの詳細はchecklistの群別表、手順本文、07の行定義で一致し、今回の自己点検で新たな矛盾は見つからなかった。改訂原典f3fc1c0のalignment記録で採用した群1/7/10ゲートとも整合する。文書・空様式の点検であり、受入判定を更新していない。
+
+### 状態と残件
+
+Windows原票11群は全て未取得。CMD1020はBLOCKED、PASSへの格上げなし。STOP/HOLD50維持。対外送信、実機操作、job変更・新設・再送なし。個人情報・認証情報・顧客非公開情報を追加していない。
+
+やりのこしたことは？ 巡回131結果をbuild-outへ集約する作業は未実施。Windows担当者から原票11群が到着した後の受入検証、current owner/claimおよび既存jobの状態・receipt/auditの権威sourceによるread-only照合が残る。原票到着前にPASSへ変更しない。
