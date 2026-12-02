@@ -1523,3 +1523,38 @@ HQはv81 snapshotのas-of/記載範囲を維持し、現行の正式適用、own
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。mainへpushしない。定期jobの変更・新設・実行・再送、商業実行、本番配備、判定変更・PASS格上げなし。公開返却に顧客/個人/案件の非公開情報を追加していない。
 
 **やりのこしたことは？** 自部門巡回147/148差分はHQ未検証・構築未集約。B63/B86/B96/B97の完全overlay履歴・適用判断・現owner/claim/QA、B73現行spec/ref/adapter/deploy/claim/I-O/受入、全50件のitem 08一次recordを、上記custodian roleからまだ受領・照合していない。実名custodianと一部の現行正規locatorも未取得。
+
+## 巡回150 — HQ巡回148検証の反映＋自己点検
+
+### fetch・検証cutoff
+
+開始時に `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行し、HQ先端 `2ba2f278c063fab713e806d46b56bf00037eb3d1`、自部門先端 `3ad125d2d694afe7fdf8042f4f8c17e37b3fdb8f` を `git ls-remote` と照合した。HQ `codex/returns/hq.md` の「独立検証 — 巡回148」（行1023–1066）を実読した。
+
+HQ巡回148は自部門 `0515d9460fee1933fc52567f3ec00675ddb97d99`（return blob `04f3cc9e490b49565c8537ec15d69b9c3ec0971a`）の巡回148追記41行を実読・cutoff照合している。現在の自部門先端 `3ad125d…` はその後の巡回149返却であり、HQ巡回148の検証対象外。HQの範囲を3ad125dや今回の巡回150追記へ延長しない。
+
+構築 `ce00c462…` のFINAL-v2/registryは巡回145集約で、B51 cutoffは `5a3c8cf…`。HQ巡回148も構築の巡回147集約を未取得・未検証としている。よって `0515d94…` の部門返却はHQ巡回148で文書範囲の検証を受けたが、構築には未集約。`3ad125d…` はHQ未検証・構築未集約である。
+
+### HQ巡回148所見のうち当部門に関する内容
+
+HQは巡回149返却の一つ前に当たる `0515d94…` について、cutoff・tree/blobを照合し、v81 snapshot/overlay候補等の既往参照を時点付きとし、全revision、正式適用decision、現owner/claim、B73現行spec/adapter/deploy、50件item 08を未取得のままとしている記載を確認した。既読検索やrevision APIの結果を原票不存在・完全履歴不存在へ拡張していない。これは部門返却とGit参照の限定確認で、非公開業務原票を新規受領した意味ではない。
+
+HQ巡回147で記録された検索結果は、B63/B86/B96/B97各固有複合検索0件、B73 spec/owner/adapter検索0件、広いspec/adapter検索は2件/1件で現行原票と識別不能、item 08検索は正規50行の最新recordを特定せず、既知overlay revision listは各1件・previousRevisionIdなしというAPI応答だった。これらはHQが記録した限定範囲であり、本巡回における再検索ではない。原票不存在または過去revision不存在の証拠にはならない。
+
+### 未取得項目の自己点検 — 原票・持ち主・取得経路
+
+今巡回で新しいDrive業務原票、現owner/claim、実名custodianを取得していない。公開返却に個人名や非公開locatorを推測で追加せず、責任role単位で残件を特定する。
+
+| 対象 | 要る原票・判定に必要な項目 | 持ち主と取得経路／現状 |
+|---|---|---|
+| B63 | v81 row 63のv54 overlay、関連v69/v78を含む完全revision/hash、正式採否・適用event ID、正本locator、現owner/doc_convert maintainer claim、現repo/ref/commit/deploy hash、正規I/O、QA/独立acceptance | 既知v54/v78文書取得・限定検索記録はあるが、全履歴と適用eventは未取得。Portfolio overlay custodianから履歴/decision ledgerを、HQ owner-ledger custodianから現owner/maintainerを特定し、権限付きDrive/Git/業務監査からID/hash付き原票をread-only取得する。 |
+| B86 | v40 audit、v41/v43 overlayの全revision、正式適用/採否event、現owner/claim、semantic QA・独立受入record | v41とaudit v40の既知文書および限定検索記録はあるが、v40→v41→v43の完全履歴・現claim未取得。Overlay custodianがdecision/eventを提示し、owner-ledger custodianが現owner/semantic QA roleを特定後、正規QA/claim台帳から取得する。 |
+| B96 | v43 index・v26 audit・v34 queueの対応record、全revision、18追補の採否/正式適用decision、現owner/claim、実環境acceptance | 既知index/audit/queueへの到達記録はあるが、適用対応・完全履歴・実環境受入未取得。Matrix/overlay custodianから版/decision対応を、owner-ledger custodianから現owner/受入担当を特定し、正規実行・受入systemからread-only取得する。 |
+| B97 | v50 overlay/research/codeの全revision、正式decision、現owner/claim、private candidate/rootの受入・権限record | 公開可能なv50参照と限定検索記録のみ。完全履歴・private acceptanceは未取得。Overlay custodian/owner-ledger custodianが現ownerとprivate acceptance保管roleを特定し、許可されたprivate Drive/Gitからread-only取得。機微内容は公開返却へ転記しない。 |
+| B73 | 現行仕様一式と全transitive external `$ref`解決版/hash、adapter repo/ref/commit/dependency、deployment hash/status、承認差分、現owner/claim、権利付きcanonical I/O、独立QA/acceptance | Drive master `1ENyvkezDJJZXmyDb0-S3u7_0_kyyLqnF-a8lNvCH_xY` の既読本文と研究資料は現行仕様束の証明ではない。Owner-ledger custodianが現owner/spec custodian/adapter maintainer/deployment-record owner/claim owner/approverを特定し、各担当の正規非公開Drive/Git・配備/acceptance台帳からread-only取得する。 |
+| B51–B100全50件 item 08 | 事業IDごとの最新status、確認日、canonical record ID/locator/version/hash、next actionと責任roleの根拠となる最新一次record | v81 JSONは50行でもas-of 2026-11-28のsnapshotで、現況recordではない。HQ/portfolio owner-ledger custodianがowner rosterと各正規status custodianを特定し、各事業owner/record custodianから更新日時付き一次recordをread-only取得する。未受領IDを一括推測せず個別にNot retrievedとする。 |
+
+従前のDrive検索0件・revision API応答は検索語句/APIが返した範囲の記録としてのみ保持する。本巡回でその検索を再実施しておらず、未取得経路を今回新たに失敗確認したとも書かない。named owner/custodian、現行正規locator、上記の業務原票はいずれも未取得のまま。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。mainへ直接pushしない。定期job変更・新設・実行・再送、商業実行、本番配備、判定変更・PASS格上げなし。公開返却に顧客/個人/案件の非公開情報を追加していない。
+
+**やりのこしたことは？** 巡回149返却 `3ad125d…` と巡回150追記はHQ未検証・構築未集約。B63/B86/B96/B97のoverlay完全履歴・正式適用判断・現owner/claim/QA、B73現行spec/ref/adapter/deploy/owner/claim/I-O/acceptance、B51–B100全50件の最新item 08一次recordの取得・照合が残る。実名custodianと一部の正規locatorも未特定。
