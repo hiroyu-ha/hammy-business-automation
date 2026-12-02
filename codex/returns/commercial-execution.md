@@ -290,4 +290,4 @@ STOP/HOLD50を維持。照会文を含む対外送信、定期ジョブ変更・
 
 やりのこしたことは？ 正規trackerの実担当者・原典を特定し、公式照合欄/ログに基づく最新照合日を確認すること。現行build-out 8c912のFINAL-v2本文も未読・未照合。
 
-この巡回134追記の最初のコミット（branch `codex/commercial-return`）: 後続コミットで記録。
+この巡回134追記の最初のコミット（branch `codex/commercial-return`）: `3e7eb4d6ac42d569c194274f45e65d6ced2e3169`
