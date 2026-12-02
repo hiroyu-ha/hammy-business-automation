@@ -186,3 +186,20 @@ public repository; case-level detail stays in the private source systems.
 - HQ先端 `1aa720525ad6ee215ace27dada89025049291f2f` は b7a256e の範囲記録と参照フォームpath/ref/blob/linkを確認。旧0/4検索は再現不能のまま。限定検索の確認は正規trackerや日付原票の確認を意味しない。
 - 現行返却 b963073はb7より後であり、巡回127の対象外・未検証。handoffにこの時点区分を記録。
 - 正規tracker/owner/照合欄と媒体・owner原票の持ち主役割および取得経路を項目別に記した。日付・原票状態は未取得のまま。STOP/HOLD50維持、対外送信なし。
+
+## 2026-12-02 HQ巡回130 source-reference correction
+
+- HQ `0ab2f60bce928dce8fc761b8473ce05ecc70de2d` found the handoff's form
+  link pointed to build-out `8d59eab...` while the adjacent ref label said
+  `e33df7a...`, though both refs contain the same form blob
+  `274cbb1d3a272bfb36a1714e341632c129e51793`.
+- Corrected the handoff to use `codex/build-out@8d59eab...` consistently for
+  the path link and ref label; the current FINAL-v2 pointer is also identified
+  as build-out `8d59eab...` / blob `6ee9613d...`, with `e33df7a...` retained
+  as the previous comparison snapshot.
+- Before: handoff blob `b9af9d04...` at commercial `b963073...`. After: same
+  path at `d2baef8...`, blob `bc488f86...`. The form source path/blob is
+  unchanged; only ref consistency and version labeling were corrected.
+- Canonical tracker, owner, and latest collation date still require the
+  authorized owner or source records. No status was inferred. STOP/HOLD50
+  remain active; no external message was sent.

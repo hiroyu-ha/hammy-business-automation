@@ -180,3 +180,5 @@ HQ返却 `codex/hq-return@0ab2f60bce928dce8fc761b8473ce05ecc70de2d`（`codex/ret
 確認根拠: `git rev-parse` でbuild-out `e33df7a...` と現行 `8d59eab...` の同一フォームpathがいずれもblob `274cbb1...` を指すこと、現行 `FINAL-v2.md` がblob `6ee9613...` であることを確認しました。フォーム内容は同一blobですが、修正前記載ではURL refとcommit refが不一致でした。修正後は単一refで開けます。修正前のhandoffは `codex/commercial-return@b963073990b5ed9505938a915f3444c4825d99b6`、path `codex/returns/commercial-owner-handoff.md`、blob `b9af9d04f85cd980ed59c59e5a80ecdb178301dc` です。
 
 この参照修正で解消できない業務原票上の項目はありません。正規tracker/owner/最新照合日の状態は本修正の対象外として未取得のまま維持し、持ち主・取得経路の確認票も変えていません。
+
+この巡回130の出典参照訂正を含む最初のコミット: `d2baef8afbf61100952b818cb78841f008f7a247`

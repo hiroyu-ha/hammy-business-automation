@@ -177,3 +177,17 @@ HQが検索範囲記録・参照pathを確認した対象は **b7a256e** です�
 **b963073はb7より後の現行返却で、巡回127の対象外・未検証**です。b963073の追加した項目別持ち主/取得経路は [owner handoff](commercial-owner-handoff.md) に更新・明記しました。更新は持ち主役割と取得経路の説明に限り、正規tracker・owner・最新照合日・現行業務状態は未取得のままです。対外送信なし、STOP/HOLD50維持。
 
 HQ巡回127の範囲/返却先端の区別と持ち主・経路更新を追加した最初のコミット: `41f56dcbce65b25d2cbd3bcb4365ebced892db00`
+
+## HQ巡回130「要再修正」出典参照の訂正 — 2026-12-02
+
+HQ最新 `codex/hq-return@0ab2f60bce928dce8fc761b8473ce05ecc70de2d`（`codex/returns/hq.md` blob `d911f159da9b317b5b103f1aa1411be3f29602a8`）が指定した内部不一致を、統合handoffで訂正しました。
+
+| 参照 | 修正前（`codex/commercial-return@b963073990b5ed9505938a915f3444c4825d99b6`） | 修正後 |
+|---|---|---|
+| handoffファイル | `codex/returns/commercial-owner-handoff.md` blob `b9af9d04f85cd980ed59c59e5a80ecdb178301dc` | 同path、`codex/commercial-return@d2baef8afbf61100952b818cb78841f008f7a247`、blob `bc488f86a3e2c8beaf84f19f5227256bd2b2fb15` |
+| commercial-reference-request | path `codex/returns/build-out/commercial-reference-request.md`、blob `274cbb1d3a272bfb36a1714e341632c129e51793`。同じ行のURLはbuild-out `8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce`、commit表記は `e33df7a4336bda8485daa2e1594cbc8ad36c6f65` | path/blob同一。URLとref表記をともに現行 `codex/build-out@8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce` に統一 |
+| FINAL-v2 | e33df7a、blob `5f2caa4ef560001aff5190563a553c4b8df7f6f7` を「最新」と表記 | e33を前回照合時点の履歴参照とし、現行build-out `8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce` の同pathをblob `6ee9613d7fe7b450dec7c1f29c534f27c560a1a5` として併記 |
+
+build-out現行refをfetchして `git rev-parse` でフォームpathのblobを確認しました。e33df7aと現行8d59eabの双方で同一blob `274cbb1...` です。よって修正前の不一致はURL refと同じ行に書かれたcommit refの不統一で、フォーム本文/blobの相違ではありません。修正後は一つの現行refに統一されています。handoffの修正を含む最初のcommitは `d2baef8afbf61100952b818cb78841f008f7a247` です。
+
+この参照訂正だけでは正規tracker/owner/照合欄を確定できず、最新照合日も原票・担当者回答がないため未取得です。これらの持ち主は正規tracker ownerまたは権限ある照合ログ担当、取得経路はhandoff記載の候補シートまたは担当者が示す正規表/ログです。推測で補っていません。STOP/HOLD50維持、対外送信なし。
