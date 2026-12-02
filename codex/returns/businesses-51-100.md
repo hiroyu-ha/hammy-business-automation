@@ -1660,3 +1660,100 @@ HQ巡回152と構築巡回152が指摘する未取得範囲はこの自己点検
 STOP/HOLD50維持。対外送信・応募・投稿・納品なし。mainへ直接pushしない。判定変更・PASS格上げなし。定期job変更・新設・実行・再送、商業実行、本番配備なし。公開返却へ顧客/個人/案件の非公開情報を追加していない。
 
 **やりのこしたことは？** 現自部門 `89c6858…` および本巡回追記はHQの巡回152検証cutoff外であり、業務原票のHQ独立確認はない。B63/B86/B96/B97の完全履歴・適用decision・現owner/claim/QA、B73現行仕様/ref/adapter/deploy/claim/I/O/acceptance、全50事業item08一次recordの取得・照合、実名custodian/現行正規locatorの特定が残る。
+
+## 巡回154 — HQ巡回153検証・構築巡回153集約の反映と自己点検
+
+### 開始時fetchと実読範囲
+
+開始時に `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行し、`git ls-remote origin refs/heads/codex/hq-return refs/heads/codex/build-out refs/heads/codex/businesses-51-100-return` で照合した。初回cutoffはHQ `ce77a27e180f081bf45f6895f0bd6cd4011571b3`、構築 `00812b0f668aa15f8dfc3e56054468abb89b97eb`、自部門 `e56481688d19868da8950d78c319099687848dbb`。構築先端の親は指定された巡回153集約 `df9d1ffa6d7919882a05f99df55b447c88634cf0`。
+
+| 資料 | 読んだ範囲 |
+|---|---|
+| `codex/returns/hq.md` at `ce77a27…`（blob `3b8f8c6ae1513b6256a3cd41bfdef51011b88bec`） | 「独立検証 — 巡回153」節（行1143–1205）。検証cutoff、path/blob照合、後着部門返却と業務原票を認定しない境界を確認。 |
+| `codex/returns/build-out/FINAL-v2.md` at `df9d1ffa…` と子 `00812b0…` | `df9d1ffa…` の巡回153集約（行850–約885）を実読。子先端の後着表・CORE後着（行874–891）も実読し、HQ・自部門SHA/blobの表と後着扱いを確認。子先端のsubjectは `Aggregate patrol 153 late returns`。 |
+| `codex/sessions/registry.md` at `00812b0…` | 巡回153最終fetch cutoffおよび後着B51参照の表を照合。 |
+| `codex/returns/businesses-51-100.md` at `e564816…`（blob `ee4404ce3e4236e4e93b7a433b8e4085c731ccd1`） | 巡回153節とB63/B86/B96/B97/B73・全50 item08の証跡/不足表（行1623以降）を再読。 |
+| Drive `20261128_1010_AUDIT_OVERLAY_INDEX_CROSS_PORTFOLIO_SYNC_SHARED_LESSONS_v81`（ID `1ENyvkezDJJZXmyDb0-S3u7_0_kyyLqnF-a8lNvCH_xY`） | Drive fetch本文を検索し、B73のv81/追補範囲とowner・custodianを示す記載の有無を照合。現行owner/claim原票を特定する内容は得られず。 |
+| Drive `20261128_1035_CURRENT_EVIDENCE_51_100_v81.json`（ID `1mTd291GRBglgo7k9pJNtJm3f06djN8ad`） | 既知snapshotのfile metadataを確認。現在の50件個票更新・現owner rosterの取得とは扱わない。 |
+
+### HQ検証と構築集約のcutoff
+
+HQ巡回153はbuild-out `ffa98c9535cad9c9c4a3b565f4659c8d7d1afd55` が保持した参照表を対象に、各返却SHA/path/blobの文書・Git参照を照合した限定検証である。HQの同節では、B51 `89c68582c6a5be1bf7596bc00e6409602b9ec010` / blob `302c37ef3a5331e9507b2e4ce7f44472a59375d4` をそのcutoff対象としている。後着表で自部門 `e564816…` / blob `ee4404ce…` はHQ commit後の自己点検と明示され、HQ検証外である。業務原票、live claim、現owner、QA、配備、受入の認定へ検証範囲を広げない。
+
+構築 `df9d1ffa…` は巡回153の集約本文。子 `00812b0…` はHQ `ce77a27…`、自部門 `e564816…` ほかの後着refを巡回153後着表へ追記し、B51の未取得/HOLD50留保を明記した。これは構築による文書集約であってHQ検証や業務原票の受領ではない。今回の追記自体も両者の既存cutoff後なので、HQ検証済み・構築集約済みとは扱わない。
+
+### 未取得原票、正規locator、持ち主と取得経路
+
+本巡回でDriveから取得できたのはv81 master本文と既知JSON snapshotの再確認まで。B63/B86/B96/B97の全履歴・正式適用判断・現owner/claim/QA原票、B73の現行仕様束・owner/claim・配備・I/O・受入、item08の最新50個票は新たに取得できていない。Drive検索では `B63 owner claim`、`B86 overlay custodian`、`B96 owner claim`、`B97 overlay owner` は各0件。`B73 specification owner` は `90_作業ログ.md` 1件を返したが、B73の現行owner/specを特定する原票とは確認できず、転用しない。検索結果0件は不存在の証明ではない。
+
+実名のcustodianは、公開できる記録で裏付けられず未確認である。公開repoへ個人名・非公開locatorを推測または再掲しない。下記は原票に記録された役職名ではなく、既存記録が指定する取得責任roleと手順。
+
+| 対象 | 到達済みlocator／限定証跡 | 未取得原票と、次に取得する持ち主・経路 |
+|---|---|---|
+| B63 | v81 row 63→overlay v54。既知v54 `1NyRp4oLd9PmtChT7rW7jkFmw3YDvrgvz`、補足v78 `1kq7ZMbrQQ15y-wjFdes0fRkq0Aa8FQAI`。v69参照は既存返却にあるが全revision未取得。 | v54/v69/v78を含む全revision/hash、正式採否decisionと適用event ID、現owner/doc_convert maintainer claim、repo/ref/commit/deploy hash、正規I/O、QA・独立受入。Portfolio overlay custodianから履歴とdecision ledger、HQ owner-ledger custodianから現owner/maintainer/QAの実名と正規locatorを得る。その後、権限付きDrive/Git・業務/QA auditからID・日時・version/hash付きでread-only取得。 |
+| B86 | v81 row 86→overlay v41 `1ZCWVJz0curoiljWdMGtoMKtphGCNpDBs`、audit v40 `1m92RJqEkgBHp75cQNaocWywpNQZAQv23`。 | v40→v41→v43全revision、採否・正式適用event、現owner/claim、semantic QA・独立受入。Overlay custodianからrevisionとdecision/event ID、owner-ledger custodianから現owner/QA責任者の実名とcanonical claim/QA ledger locatorを取得し、原票をID/hash付きでread-only照合。 |
+| B96 | v81 row 96→index v43 `1AZA3chp4Jh8uM_kWNHzKATDBK4zTjral`、audit v26 `1wiARkPfZD3aA9GEe-QTrP9cxFRcNGrjg`、queue v34 `1-uGeT8ILLhGuqxSjFWUezNP_5QpPk51W`。 | index/audit/queueの全revisionと対応表、18追補の正式採否/適用判断、現owner/claim、実環境acceptance。Matrix/overlay custodianからdecision・audit・queue対応、owner-ledger custodianから現ownerと受入責任者の実名・system locatorを取得し、正規実行/受入systemでread-only確認。queue記載を適用証跡にしない。 |
+| B97 | v81 row 97→overlay v50 `10lR7UXIq1XCf1qgp9TFMFVWVWuLeAI0S`、research v50 `10mBR6EISZXo-Y8dbNVowDfWQfgT-VKBJ`、code `11-RigMRLNDwK8yQgwdfSiKlduegySAF6`。code本文は未取得。 | overlay/research/code全revision、正式decision/適用event、現owner/claim、private candidate/root受入・権限record。Overlay custodianとowner-ledger custodianから現owner・private acceptance保管者の実名とprivate canonical locatorを権限内で取得し、private Drive/Gitでread-only照合。非公開locator・本文は返却に転載しない。 |
+| B73 | Drive master v81 `1ENyvkezDJJZXmyDb0-S3u7_0_kyyLqnF-a8lNvCH_xY`。既読masterと研究資料は現行仕様束ではない。 | 現行OpenAPI/spec全ファイルとtransitive `$ref`の解決版/hash、adapter repo/ref/commit/dependency、deployment record/hash/status、承認差分、現owner/claim、権利付きcanonical I/O、独立QA/acceptance。Owner-ledger custodianから現owner、spec/API custodian、adapter maintainer、deployment-record owner、claim owner、approver、QA責任者の実名と正規locatorを特定し、各権限付きprivate Drive/Git・配備・受入台帳からread-only取得。 |
+| B51–B100 全50件 item 08 | Drive `20261128_1035_CURRENT_EVIDENCE_51_100_v81.json` ID `1mTd291GRBglgo7k9pJNtJm3f06djN8ad` は50行・as-of 2026-11-28 10:34:45 JSTのsnapshot。 | 各B51–B100 IDごとの最新進捗・確認日・canonical record ID/locator/version/hash・next action/責任者を示す一次記録。HQ/portfolio owner-ledger custodianから現owner roster・正式status system・各record custodianの実名を得て、各事業のowner/record custodianから日時付き原票をread-only取得。個別の欠落をsnapshotから推測しない。 |
+
+全50件の未取得状態を個別IDで固定する。下表の「未特定」は、当該事業の一次status recordと正規locatorが今回取得できなかったことを表し、原票が存在しないという意味ではない。
+
+| 事業ID | 最新item08一次record / canonical locator | 個人名custodian | 取得経路 |
+|---|---|---|---|
+| B51 | 未取得 / 未特定 | 未特定 | owner-ledgerからB51現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B52 | 未取得 / 未特定 | 未特定 | owner-ledgerからB52現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B53 | 未取得 / 未特定 | 未特定 | owner-ledgerからB53現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B54 | 未取得 / 未特定 | 未特定 | owner-ledgerからB54現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B55 | 未取得 / 未特定 | 未特定 | owner-ledgerからB55現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B56 | 未取得 / 未特定 | 未特定 | owner-ledgerからB56現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B57 | 未取得 / 未特定 | 未特定 | owner-ledgerからB57現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B58 | 未取得 / 未特定 | 未特定 | owner-ledgerからB58現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B59 | 未取得 / 未特定 | 未特定 | owner-ledgerからB59現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B60 | 未取得 / 未特定 | 未特定 | owner-ledgerからB60現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B61 | 未取得 / 未特定 | 未特定 | owner-ledgerからB61現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B62 | 未取得 / 未特定 | 未特定 | owner-ledgerからB62現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B63 | 未取得 / 未特定 | 未特定 | owner-ledgerからB63現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B64 | 未取得 / 未特定 | 未特定 | owner-ledgerからB64現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B65 | 未取得 / 未特定 | 未特定 | owner-ledgerからB65現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B66 | 未取得 / 未特定 | 未特定 | owner-ledgerからB66現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B67 | 未取得 / 未特定 | 未特定 | owner-ledgerからB67現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B68 | 未取得 / 未特定 | 未特定 | owner-ledgerからB68現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B69 | 未取得 / 未特定 | 未特定 | owner-ledgerからB69現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B70 | 未取得 / 未特定 | 未特定 | owner-ledgerからB70現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B71 | 未取得 / 未特定 | 未特定 | owner-ledgerからB71現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B72 | 未取得 / 未特定 | 未特定 | owner-ledgerからB72現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B73 | 未取得 / 未特定 | 未特定 | owner-ledgerからB73現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B74 | 未取得 / 未特定 | 未特定 | owner-ledgerからB74現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B75 | 未取得 / 未特定 | 未特定 | owner-ledgerからB75現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B76 | 未取得 / 未特定 | 未特定 | owner-ledgerからB76現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B77 | 未取得 / 未特定 | 未特定 | owner-ledgerからB77現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B78 | 未取得 / 未特定 | 未特定 | owner-ledgerからB78現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B79 | 未取得 / 未特定 | 未特定 | owner-ledgerからB79現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B80 | 未取得 / 未特定 | 未特定 | owner-ledgerからB80現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B81 | 未取得 / 未特定 | 未特定 | owner-ledgerからB81現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B82 | 未取得 / 未特定 | 未特定 | owner-ledgerからB82現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B83 | 未取得 / 未特定 | 未特定 | owner-ledgerからB83現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B84 | 未取得 / 未特定 | 未特定 | owner-ledgerからB84現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B85 | 未取得 / 未特定 | 未特定 | owner-ledgerからB85現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B86 | 未取得 / 未特定 | 未特定 | owner-ledgerからB86現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B87 | 未取得 / 未特定 | 未特定 | owner-ledgerからB87現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B88 | 未取得 / 未特定 | 未特定 | owner-ledgerからB88現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B89 | 未取得 / 未特定 | 未特定 | owner-ledgerからB89現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B90 | 未取得 / 未特定 | 未特定 | owner-ledgerからB90現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B91 | 未取得 / 未特定 | 未特定 | owner-ledgerからB91現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B92 | 未取得 / 未特定 | 未特定 | owner-ledgerからB92現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B93 | 未取得 / 未特定 | 未特定 | owner-ledgerからB93現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B94 | 未取得 / 未特定 | 未特定 | owner-ledgerからB94現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B95 | 未取得 / 未特定 | 未特定 | owner-ledgerからB95現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B96 | 未取得 / 未特定 | 未特定 | owner-ledgerからB96現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B97 | 未取得 / 未特定 | 未特定 | owner-ledgerからB97現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B98 | 未取得 / 未特定 | 未特定 | owner-ledgerからB98現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B99 | 未取得 / 未特定 | 未特定 | owner-ledgerからB99現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+| B100 | 未取得 / 未特定 | 未特定 | owner-ledgerからB100現ownerとstatus custodianを特定後、権限付きstatus systemから日時・ID・version/hash付きread-only取得 |
+
+### 保持する判定と残件
+
+今回、判定変更/PASS格上げなし。STOP/HOLD50維持。対外送信・応募・投稿・納品なし。定期job変更・新設・実行・再送なし。mainへpushしない。公開返却へ顧客の非公開情報・個人情報・案件値・認証情報を追加しない。
+
+**やりのこしたことは？** HQ検証・構築集約より後のこの巡回154追記は未検証・未集約。B63/B86/B96/B97の完全履歴・適用判断・現owner/claim/QA、B73の現行spec/ref/adapter/deploy/claim/I/O/受入、全50件の最新item 08一次record、実名custodianと各canonical locatorの受領・照合が残る。今巡回の限定Drive検索だけではそれらを確定できていない。
