@@ -916,3 +916,67 @@ build-out `f9bfb2b…` の `codex/returns/build-out/FINAL-v2.md`（blob `5490c1f
 判定変更・PASS格上げなし。STOP/HOLD50維持。ジョブ変更・新設・再有効化・手動実行・再送なし。対外送信なし。mainへpushなし。
 
 **やりのこしたことは？** build-outへ5部門の巡回143返却を正しい先端/blobで反映し、その後のHQ独立検証cutoffを明記すること、列挙した権威ある未取得原票と7日安定記録を取得して照合すること、clarify返却02項目4の作成者訂正後に原典を確認することが残る。
+
+### 巡回145・ref更新時の追補
+
+巡回145検証中にoriginの先端が進んだため、全refsを再fetchし `git ls-remote` と照合した。後続の取得時点ではbuild-out `codex/build-out@ce00c46251a6928554ed91c17983732a714048bc`（`FINAL-v2.md` blob `226d6149f53f7487d8eb16965fbe0f8d08ef171b`、`registry.md` blob `112f99599f195017852b9925505ed16a2d48ff33`）が先の0492を置き換えていた。ce00の01:50 JST巡回145節とregistryを全文実読した。本文は巡回144のHQ検証とbuild-out 0492のcutoffを過去時点として区別し、当時の「HQは巡回145未検証」という記載に続けて現行5部門先端を新しい集約表へ追加している。新表のSHA・return blobは以下の再fetchしたbranch treeと一致する。これはbuild-outへの記録反映の確認であり、HQ独立検証済みという意味ではない。
+
+| 部門 | 再fetch時のls-remote先端 / 返却blob | 既存巡回145差分からの追加差分 | HQの限定確認 |
+|---|---|---|---|
+| 事業1–15 | `39b9c35d1dabcf1acbbc032036be0c01486bb249` / `6016f3d19bc2eb7d675036ba90c1c707bb7194cf` | `6378aaf4`後の巡回145追記45行 | 現先端の追加本文・B04/B06原票とowner/claim・CMD1020全ACKの未取得留保を実読。Drive HQ master v42の新更新後にも専用owner/claim・注文/提供receiptは確認されていないと返却に記録。先端39b9の文書範囲を確認、業務原票の取得とは扱わない。 |
+| 事業16–50 | `b21031f3ec88dbceefe584f1430555227a67e817` / `7f9059d40f2c12c812a847e2f977adfd12d28f9b` | `03fe3e52`後の巡回146追記33行 | 巡回145のcutoff訂正に加え、Drive v79取得と特別5件の原票/持ち主/経路追記を実読。B20検索はHQ v42/Overlay v81、B35/44はHQ・CORE・Overlay等の索引/引継ぎ資料、B41/45はOverlay v81のみを返すことを別途Drive検索で再現（各topn=5）。ヒット本文を現行一次原票として読んでおらず、named owner/claimは未確認とする。 |
+| 事業51–100 | `5a3c8cf4689c43faf234e1102f91bb3bbf358530` / `4a3abbc440bcf197a4fab2beaa28f4e7fb9cf081` | `818b6c4e`後の巡回145追記30行 | v81 snapshotの時点と対象、HOLD50、未取得のowner/claim・overlay履歴・正式適用decision・B73仕様/adapter/deploy・50件item 08を実読。古いsnapshotを現況証明へ拡張しない。 |
+| 商業実行 | `a0026f4ed12bac94a8670cc1f9cda125d85f1c3e` / `f782afa5b9f3b5f150b21aa6b76372bdec6df83f`（handoff `dfc783d6c29f839b15708aadd12850d9e217d64a`、division `81e71660282e2f07a2890f80f1af0b73e3f77e10`） | `103cf71b`後に主返却・handoff・division各45行を追加 | 商業マスターv35全文/限定照合と候補sheetの有限範囲検索を今回再実施した記録を実読。tracker・実担当・最新照合日・owner/claim・過去検索auditは依然未取得。Drive更新時刻やmetadataは照合日の根拠にしない。3ファイルの追記は同一内容で、照会文は未送信。 |
+| CORE | `bd8b5fe1e34e5c76843535586ddd642ed6fb5fbb` / `4fc3549d87fc681f274955cce306000664e82e58` | `67801d2d`後の巡回145追記24行 | 最新COREの送付セット参照を実treeと照合し、11群の受入基準と03/04/07のnot-retrieved記録を確認。Windows原票11群とCMD1020全ACKは未取得、BLOCKED維持。 |
+
+build-out ce00の巡回145表とregistryの同一SHA/blob記載は一致し、そのcutoffに記載された5先端は第二fetch時点のrefと一致した。その後さらにrefが進み、B16 `b21031f…` と商業 `a0026f4…` はce00の子孫ではなく、ce00の集約表には未反映であることをGit履歴で確認した。従って巡回145の当時5件はce00へ反映済み、現時点の追加2件は未集約と区別する。HQは表内の巡回145版5件に加え、この後着2件の文書差分と参照を限定確認した。B1・B16・B51・商業・COREの権威業務原票全体、receipt/audit、全履歴や現owner/claim等は取得しておらず、本文の自己報告・未取得表現を独立の業務事実へ昇格しない。build-outのjob段落は保存された01:45–01:50 JSTのlatest-only観測として読んだ。先行本文のrun `5de971a4…` をHQ jobとした表記を誤記として訂正し、15事業収益化jobとする追補も確認した。delivery unknown、宛先重複未照合、完全履歴/receipt/settings audit未取得は継続する。
+
+clarify `codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8` の返却02 blob `5fdb5184cf707299728e1dd0c491df254c274f7a` は再確認した。本文の項目4確認済み記載と未取得一覧の項目4は併存し、d07以降に矛盾を直すcommitも確認できない。解消の証跡はないため未解消のままとする。
+
+ここで確認したのは再fetchした先端、Git上の実ファイル/差分、build-outの集約表と限定された原典検索結果である。STOP/HOLD50維持。判定変更・PASS格上げなし。job変更・新設・再有効化・実行・再送なし。対外送信・応募・投稿・納品なし。mainへpushなし。
+
+**やりのこしたことは？** build-outへB16 `b21031f…` と商業 `a0026f4…` の巡回146更新を集約し、そのSHA/blobを確認すること。clarify項目4を作成者が根拠付きで訂正し、訂正後の原典を再確認すること、Windows原票11群/CMD1020全ACK、各部門の現owner/claimと業務原票、7 job完全履歴/receipt/settings audit/宛先側重複照合、商業trackerの権威ある最新照合日、7日安定記録を権限ある原典から取得して照合することも残る。build-out ce00への巡回145返却の記録反映は確認済みだが、上記の業務原票は未取得で、判定変更・PASS格上げは行っていない。
+
+## 独立検証 — 巡回145
+
+### fetch・ls-remote照合
+
+作業開始時に `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行し、続けて対象各refを `git ls-remote origin refs/heads/<branch>` で照合した。remote-tracking先端とls-remoteは全件一致。build-out 0492の巡回144表は1:32 JST cutoffの旧先端を記録している。今回取得時の現在先端/blobは次のとおり。
+
+| 対象 | build-out 0492の記録先端 / blob | 今回のls-remote先端 / 返却blob | 確認結果 |
+|---|---|---|---|
+| build-out | `0492c3c55d00cfa68fe06cc6395686785c73ea21` | 同左。`FINAL-v2.md` blob `75995cf86327180dc033f3d9cde840423597385c`、`registry.md` blob `653f07e38aa516d86f6a8b825c0d683209747f73` | latest集約を取得。巡回144のcutoff記録はB1 `a38036b`、B16 `5ecf01c`、B51 `94671e7`、商業 `84b7c96`、CORE `3f5197f`。 |
+| 事業1–15 | `a38036bd7390c0324c051c9a6df0081d29fd18a8` / `9d04a6194c7fa50013279ba983770eb593ad9380` | `6378aaf47a0f514915a450a5c186fc6668e21d3c` / `50af5068b2252d5061cc3d4cc0d591bb610cd33f` | 後続commit。旧先端は現先端の祖先。巡回144追記55行を実読。 |
+| 事業16–50 | `5ecf01c048e1b663eec1a7da052a0ed3d83712d8` / `6bfda92c49122f6c22a37ba307b24d651a6a5d9e` | `c8273041658761bbf7252c75b8f8c29c9f056297` / `a7525fdb1a14c296a1d34713cb94befa915d6375` | 後続commit。提示された5ecf01c0は現先端ではない。巡回144追記52行を実読。 |
+| 事業51–100 | `94671e7112da9b285677ae8ee5702a22046912e5` / `4c3cef4eb2d32dc5110026cabc608cc35543ddf5` | `818b6c4ed2d9ab3eff535988a0383e8940caff1f` / `807aa195bea492586520e76a38df6ecf8515578b` | 後続commit。旧先端は現先端の祖先。巡回144追記38行を実読。 |
+| 商業実行 | `84b7c96fd27486154aa637ca4806aa79668a09d7` / `11aac952cd19786305edb9be3e3dba2a10f037a1` | `4b773157ce2165ee4dce4d6c91e11f7aeb6102ca` / `6f639e9014dcaf052a4d03f27c2e2f0f542e4ebb`（関連handoff blob `da6df478ffc7b656e6c30190031095c0b76de3f4`） | 後続commit。提示された84b7c96fは現先端ではない。巡回144で返却本文・handoff・部門概要の計74行を実読。 |
+| CORE | `3f5197fa2249c8af980fe1a92b3fa8ff654baf4e` / `7abbdb13cd6b196776bab93fa93c5e6e09d773a1` | `67801d2d3d2384b673f16f5183ad83a8522d46a0` / `4bfdeac65efa418831325f70da4b6e58443cb0b0` | 後続commit。旧先端は現先端の祖先。巡回144追記42行を実読。 |
+| HQ | build-out表は `f0fd982ffc274ad21cc45dfea2851996c0cadc66` | `feaff780bd2fe37a72838f4a069c5a5ed1d81925` | build-outの巡回144 cutoffより後のHQ先端。今回のHQ返却開始先端。 |
+
+依頼に示されたB16 `5ecf01c0` と商業 `84b7c96f` はbuild-out 0492の表にあるSHAと一致するが、現在のls-remoteとは一致しない。残る3つの指定prefixは今回ls-remoteで確認した現先端と一致した。build-out 0492自身のregistry/FINAL-v2は、明記された巡回144 cutoffの記録としては登録表と整合する一方、fetch時点の最新5部門先端を集約していない。各後続commitの作成時刻だけからbuild-outがどの時刻にrefを取得したかは推定しない。
+
+### build-out集約の照合結果
+
+build-out `0492c3c…` のFINAL-v2追加24行とregistry追加16行を実読した。FINAL-v2はHQ `f0fd982…` の巡回142検証表と、巡回143時点の部門5先端（B1 `a38036b…`、B16 `5ecf01c…`、B51 `94671e7…`、商業 `84b7c96…`、CORE `3f5197f…`）を明示する。registryの各branch SHAとblobはそれぞれ当該Git treeに実在し、コミット間の親子関係も現先端へ続く。集約時点の留保（owner/claim、Windows原票11群/CMD1020 ACK、job完全履歴・receipt・audit・下流重複、商業tracker照合日、7日安定、clarify項目4、HQによる巡回143検証未実施）も本文で明示され、判定変更/PASS格上げは0件。HQ feaffおよび各部門巡回144追加は、0492に載っていない。
+
+### 現行5返却と原典の照合
+
+- **事業1–15 `6378aaf…`**: 55行の巡回144追記はHQ f0fd・build-out f9の特定cutoffを今回の原票取得と混同せず、B04/B06のcurrent owner/claim、注文・提供receipt、CMD1020全ACK、既存jobのrecipient receipt/auditを未取得としている。引用されたDrive HQ master v42/CORE master v34のタイトルと版を実物検索で確認。HQ v42は現Drive metadata/revision 339が `2026-12-02T16:43:46Z` 台で、返却が記録する旧更新時刻 `15:43:46Z` 台より後。revision 338/339間のB04/B06を含む行は同一だったが、一般的なowner/claim内容は更新されている。CORE v34は `2026-11-30T13:04:15Z` のまま。従って旧時刻だけでHQ v42全体を現行原典確認済みとはしない。B04/B06の一次claim・取引原票は依然未取得。 |
+- **事業16–50 `c827304…`**: 52行の巡回144追記にあるB20/B35/B44/B41/B45の取得要件と未取得の留保を実読。B20の記載検索 `B20 production append current owner claim` はDriveで匿名・非本番のQA v76だけを再現し、metadata更新は `2026-12-02T06:02:51Z`、tabもQA/試験用。B35受付、B44受付、B41/B45の現状態decisionの4検索は0件だった。これは各検索範囲の結果で、原票不存在を証明しない。named owner/claim、writer・受付receipt・状態決定recordは未取得のまま。 |
+- **事業51–100 `818b6c4…`**: 38行の巡回144追記はv81 snapshotの時点・範囲を明記し、完全overlay履歴・formal decision・owner/claim・B73現仕様と配備・全50件item 08を未取得としている。原典JSON `20261128_1035_CURRENT_EVIDENCE_51_100_v81.json` をread-only取得し、2026-11-28 10:34:45 JST as-of・50 rowsを確認。対象行のsnapshotはHOLD/未完了状態を示すが、現在statusや全revisionを証明しない。Drive v81 overlay documentはrevision 130（2026-12-02 16:16Z台）へ更新されているため、11/28 snapshotと同一視しない。公開返却に事業別機微値は記載しない。 |
+- **商業実行 `4b77315…`**: 返却54行・handoff 12行・部門概要8行を実読。正規tracker・実担当・最新照合日は未取得、照会下書きは未送信。Drive commercial v35 revision 79は `2026-12-02T16:42:57Z` 台に更新されており、返却commitの時刻 `16:42:45Z` より後。現本文の `照合日`・`最新照合`・`tracker` は各0件。候補Dashboardはmetadata `2026-11-29T17:43:47Z` 台、7 tabsの有限range検索で `照合日` 0行、`照合` 16行（InputのA1:AE890に10、A891:BD1065に0）。設定tabの担当/責任者等9語も各0行、全検索非切捨て。限定検索では照合日・正規tracker・実担当の原票が得られず、別tracker/log不存在の証明ではない。現在のmaster更新も最新照合日を補っていない。 |
+- **CORE `67801d2…`**: 42行の巡回144追記で、手順・空様式の確認とWindows原票到着・受入を区別し、CMD1020 BLOCKEDを維持。`core-windows-send-set`内のoperator pack、checklist、03/04/05/06/07の実blobをtreeで照合し、返却に記録されたblobと一致した。Windows原票11群・current owner/claim・job receipt/auditは未取得。 |
+
+### clarify返却02・項目4
+
+`codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8` の `codex/returns/02-history-jobs-cmd1020.md` blob `5fdb5184cf707299728e1dd0c491df254c274f7a` を末尾まで再読し、履歴も確認した。本文の項目4「確認済み」と未取得一覧の項目4が併存し、d07後の訂正commitはない。PRIVATE sourceのtipを今回検証した記録もないため、矛盾は未解消として維持する。
+
+### 検証済み/未検証の境界
+
+**検証済み:** build-out 0492とそのregistryの記載cutoff/blob、5部門の現先端SHAとreturn blob、旧cutoffからの後続diff、B16の限定Drive検索結果、v42/v35の現metadataと該当語/行検索範囲、v81 JSONのas-of/件数、CORE送付様式のblob参照、clarify返却02のGit上の矛盾と訂正commit不存在。
+
+**未検証/未取得:** 5部門最新巡回144先端のHQ独立業務原票照合（文書差分検証とは別）、v81 JSONの全履歴/正式適用判断、全事業のcurrent owner/claimと業務原票、B04/B06注文・提供receipt、7 jobの全履歴/配信receipt/settings audit/下流重複、CMD1020全ACK・全保存先検索完了、Windows実機原票11群、商業の権威tracker/実担当/最新照合日、7日安定、clarify項目4の作成者訂正および訂正後private-source確認。build-out 0492と今回のHQ返却はこれらの取得証拠ではない。
+
+判定変更・PASS格上げなし。STOP/HOLD50維持。ジョブの変更・新設・再有効化・実行・再送なし。対外送信・応募・投稿・納品なし。mainへpushなし。
+
+**やりのこしたことは？** build-outへ巡回144最新先端（B1 `6378aaf…`、B16 `c827304…`、B51 `818b6c4…`、商業 `4b77315…`、CORE `67801d2…`）とHQ `feaff78…` を正しいSHA/blobで次回集約すること、列挙したowner/claim・業務原票・receipt/audit・全ACK・Windows原票11群・商業照合日・7日安定を権威sourceから取得して照合すること、clarify項目4を作成者が訂正しprivate-source根拠を再照合することが残る。
