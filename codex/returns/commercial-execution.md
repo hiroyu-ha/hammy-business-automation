@@ -362,4 +362,4 @@ Drive商業master「20261128_1705_COMMERCIAL_MASTER_INDEX_v35_選定期限追補
 
 やりのこしたことは？ 正規trackerと実担当者を権限ある原典で特定し、公式欄/logから最新照合日を得ること。現行9a6のFINAL-v2本文と、旧0/4検索の実行ログも未読/未取得のまま。
 
-この巡回136追記の最初のコミット（branch `codex/commercial-return`）: 後続コミットで記録。
+この巡回136追記の最初のコミット（branch `codex/commercial-return`）: `ec94e78c35af32831bc800a2269289e3c8e7a218`
