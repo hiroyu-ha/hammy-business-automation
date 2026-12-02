@@ -675,3 +675,45 @@ CORE `8f71903…` のoperator pack 01、改訂checklist 02、返却様式03、HQ
 Windows原票11群は未取得、CMD1020 BLOCKED、PASS格上げなし。STOP/HOLD50を維持。対外送信・実機操作・job変更/新設/再有効化/手動実行/再送なし。古い未送信キューには触れていない。
 
 **やりのこしたことは？** Windows原票11群の私有受領後検証、S01/queue/receiver current claim/owner一次記録のread-only確認、既存7 jobの完全履歴・delivery/recipient receipt・設定監査・下流run/key照合が残る。権威sourceのlocatorと権限、必要原票は未取得。HQ巡回141のcutoff `f855fccc…` より後のCORE `8f71903…` と今回追記はHQ未検証。build-out巡回142はCORE `8f71903…` までを集約しており、今回追記は未集約。未取得は推測で補わず、CMD1020 BLOCKED・STOP/HOLD50を維持する。
+
+## 巡回144 — HQ巡回142・build-out巡回143の反映と継続自己点検（2026-12-03 JST）
+
+### 取得refと実読範囲
+
+開始時にHQ、build-out、COREを明示refspecでfetchし、その後 `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` で全refを更新した。fetch後の先端はHQ `f0fd982ffc274ad21cc45dfea2851996c0cadc66`、build-out `f9bfb2b4715bddc9dd92c24a5b0d3d5d9bd4435a`、CORE `3f5197fa2249c8af980fe1a92b3fa8ff654baf4e`。依頼指定のHQ SHAは現先端と一致した。実読した主ファイルはHQ `codex/returns/hq.md` blob `36de55000486a6167ccba6582485f055fe92d740`、build-out `FINAL-v2.md` blob `5490c1fbab3bff2a76251c166e8831f3727bf111`、`jobs-dossier.md` blob `3d8b5837024b15ce57fd41cf3225ad7299bde010`、CORE `core.md` blob `7abbdb13cd6b196776bab93fa93c5e6e09d773a1`。
+
+HQ巡回142の表はCORE `8f719038…` の手順/空様式自己点検までを対象としている。build-out巡回143の集約表もCORE `8f719038…` を対象に記載する。現CORE `3f5197f…` はその後続で、今回の追記もHQ未検証・build-out未集約である。両方の記録は文書・参照範囲の確認であり、実機原票、live owner/claim、job delivery receiptやauditを取得した検証ではない。HQが記録した他部門の所見とbuild-out巡回143の未取得項目を、以下に役割・原票・経路を限定して反映する。
+
+この時点で追加fetchした部門返却先端は1–15 `a38036bd7390c0324c051c9a6df0081d29fd18a8`、16–50 `5ecf01c048e1b663eec1a7da052a0ed3d83712d8`、51–100 `94671e7112da9b285677ae8ee5702a22046912e5`、商業 `84b7c96fd27486154aa637ca4806aa79668a09d7`。それぞれの最新返却本文を実読し、以下は部門側が記録する未取得状況の反映として扱う。HQ/build-outに載る旧cutoffや部門の自己申告を、これら現先端へのHQ独立検証・原票受領と読み替えない。
+
+### 他部門の未取得項目 — 原票、持ち主、取得経路
+
+| 対象 | まだ必要な原票 | 行為の持ち主（役割） | 正規取得経路・現状 |
+|---|---|---|---|
+| 1–15 clarify返却02・項目4 | 作成者による矛盾行の訂正commit、および訂正後に確認したsource branch/tipの根拠記録 | clarify返却作成者。原典tipを確認する権限者 | clarify返却の現ファイルと履歴を取得し、訂正後commit/blobを原典ref・確認日時に結ぶ。現記録では本文の確認済み記述と末尾の未取得行が併存し、訂正commitなし。Git外の訂正は未取得。 |
+| 1–15 B04/B06 | 各事業別のcurrent owner/権限・claim ID/holder/scope/期間/STOP、媒体接続/access audit、注文・支払/取消/返金イベント、購入資格、正規宛先、提供版/hash、delivery/recipient receipt | HQ owner/claim ledger管理者、各事業の媒体account管理者、注文記録管理者、recipient receipt管理者 | HQのcurrent台帳から別々のB04/B06 locatorと担当役割を確定し、認可されたprivate経路で同一注文IDの取引から提供audit・recipient側receiptまでをread-onlyで結合する。B04資料/ZIPをB06に流用しない。全原票・named owner/claim未取得、提供なし。 |
+| 1–15 項目5（既存job） | 全run/result履歴、設定・変更/無効化audit、delivery状態/時刻、recipient receipt/message ID、destination側run IDと業務key・適用/重複/拒否記録 | HQ automation/job administrator、各recipient/destination記録管理者 | build-out jobs dossierの既存IDを起点に正規管理UI/APIのdetail・全履歴・delivery panelをread-only取得し、受領側receiptとdestination auditをrun ID/業務keyで結ぶ。現行のlatest-only表示は完全履歴/配送の証明ではない。 |
+| 1–15 項目6（CMD1020全ACK） | 発行元の対象/版/宛先/発行時刻記録、全対象部門ACK原本とID/hash/発行・受領時刻/status、実使用した全保管先一覧と検索範囲・完了記録 | CMD1020正規発行元、各ACK保管管理者、HQ/CORE記録管理者 | 発行元に対象版・宛先を特定させ、各保管管理者が認可された全保存先をread-only検索し、原本・manifest/hash・検索範囲を提出する。既知の一部ACKから全体を推定しない。全ACK・全保管先の完全性未取得。 |
+| 16–50 B20 | current claim row/key/update UTC、named owner、deployed writer repo/path/version/hash・実API方式とtab/grid/guard、最終本番編集audit、保留履歴の処分record | HQ claim-ledger管理者、登録owner、writer custodian、Sheets audit custodian | HQ台帳管理者からcurrent locator/keyと責任者を特定し、各custodianから現配備writer・設定・編集audit・処分recordをread-only取得する。シートの「司令塔」役割や説明書はnamed owner/writer原本ではない。 |
+| 16–50 B35/B44 | 事業別stable order ID付き受付→出力、schema/version、scope/権利、destination、delivery receipt、訂正/retryとcurrent claim row | HQ claim-ledger管理者、各事業登録owner、正規intake/delivery custodians | HQから別々のlocator/ownerを確定し、各custodianの正規systemで同一事業IDの受付からreceiptまでをread-only取得する。B35記録でB44を代替しない。R34/REFERENCE等はlocator候補に限る。 |
+| 16–50 B41/B45 | current status ledger row/key/update/owner/claim、日付・決定権者・基準付きの継続/終了/脱落/移管一次decision。移管なら送出・受入証跡 | HQ status/claim-ledger管理者、各status custodian、権限ある事業決定者 | HQからcurrent locator/custodianを特定し、B41/B45別々のdecision IDと基準をread-only取得する。研究ノート・過去audit索引から状態を推定しない。 |
+| 51–100 B63/B86/B96/B97 | 各対象overlay/matrixの完全revision/hash、正式採否・適用event、current owner/claim、正規I/O・独立acceptance。v81 JSONの各pointerはB63 v54、B86 v41、B96 v43、B97 v50として記録されるが現状の確定ではない | overlay/matrix custodian、HQ owner-ledger custodian、各事業owner・QA/acceptance責任者 | custodianに全revisionとdecision/event IDを出させ、HQ owner ledgerから現ownerを特定後、正規Drive/Git・業務/QA記録をprivate/read-only経路で取得し版/hash単位に結合する。過去revision listが1件/nullだった記録は履歴不存在を証明しない。 |
+| 51–100 B73 | 完全な現行OpenAPI/specと全external `$ref`解決版/hash、adapter repo/ref/commit・deploy hash/status、承認差分、current claim、正規I/Oと独立acceptance | owner-ledger custodian、B73仕様/API custodian、adapter maintainer、deployment-record owner、claim owner、独立approver | owner-ledger custodianが各担当役割を特定し、権限付きprivate read-only Drive/Git/業務システム経路から版・hash・effective date付きで取得する。v81 snapshot/pointerや研究資料を現spec/deploy/acceptanceに代用しない。HOLD50維持。 |
+| 51–100 全50件 | 各事業の最新item 08一次record（status、確認日、正規locator/version/hash、次action） | 各事業owner/record custodianとHQ owner-ledger custodian | 事業別に権限あるcustodianが正規台帳/業務recordから提供し、50件の範囲と基準日を独立照合する。v81の50行snapshotは2026-11-28時点の資料で現在状況を証明しない。 |
+| 商業実行 | FINAL-v2指定との対応が確認できる正規tracker名/locator/tab-fieldまたは公式照合log、実担当/権限、最新照合日（JST）、必要ならowner/claim ledgerと過去検索log | 正規tracker custodianまたは公式log閲覧権限者、商業owner/claim custodian、過去検索環境/connector audit custodian | 権限者から正式参照先・担当範囲・閲覧権限を得て、本部がFINAL-v2との同一性を確認する。原典の照合欄/logから日付のみstatus-onlyで受け、JSTと意味を照合する。候補Dashboardの更新時刻や限定検索件数で代用しない。照会文は未送信。 |
+
+### 16–50のfetch遅延報告の再確認
+
+巡回142/143の返却には、通常の `git fetch origin` 後にB16–50の `origin/codex/businesses-16-50-return` が旧SHA `0663457…` のまま残り、非main明示refspecのfetchで `b79ea30…`、その後 `0e0e810…` へ更新された観測がある。今回 `git config --get-all remote.origin.fetch` は `+refs/heads/main:refs/remotes/origin/main` のみを返した。`git fetch origin '+refs/heads/*:refs/remotes/origin/*'` 後のref `5ecf01c048e1b663eec1a7da052a0ed3d83712d8` は、同時に実行した `git ls-remote origin refs/heads/codex/businesses-16-50-return` の `5ecf01c048e1b663eec1a7da052a0ed3d83712d8` と一致した。今回再現したのは既定fetch refspecがmain限定でremote-tracking refを古く残し得ること、および明示fetch後は現先端一致という観測である。GitHub側での遅延や前回観測時のserver tipは、当時の `ls-remote` 生記録がないため確認できない。
+
+### CORE受入手順・様式の原典照合
+
+現CORE先端 `3f5197fa…` の `core-windows-send-set` で、02 checklist blob `449187a…`、03 return CSV `4d998aa…`、04 HQ receipt CSV `def77d1…`、05 HQ validation procedure `e339f04…`、06 owner/route table `40e2f21…`、07 groups 1/7/10 table `17fdc89…` を実ファイルから再照合した。05は全11群について期待形式、raw-byte SHA-256/size、operator/HQ UTC、run/cycle/execution metadata、PASS条件とnot-retrieved/unable-to-verify処理を規定する。群1は承認済みprivate bytesとmanifestを一fileずつ再hash、群7はhash-recordと対象original/同一rev3に結び付く権威attestationを分離し、根拠なしは`received-unverified`、群10はFLEET snapshot/mapping/supporting sourceを別fileとして確認する。個人情報・認証情報・顧客値・私有pathはprivate保管とし公開repoに載せない。
+
+CSVも再parseした: 03は30 data rows×23列、04は1×30列、07は9×25列で全行header幅と一致。全行`intake_status=not retrieved`、07の`private_evidence_reference`は全9行空欄。これは手順・空様式の自己点検で、Windows原票到着の証明ではない。Windows実機原票11群は未取得、CMD1020はBLOCKED、PASS格上げなし。
+
+### 状態・境界
+
+各未取得原票の正規locator、実担当者名/current claim、アクセス権、原本は今回も得ていない。現時点の事業status・取引/提供・稼働・配備を推測で補わず、チェックリスト判定を変更しない。STOP/HOLD50維持、CMD1020 BLOCKED、対外送信/照会送信なし、定期jobの変更・新設・再実行・再送なし、実機操作なし、mainへpushなし。古い未送信キュープレビューには触れていない。
+
+**やりのこしたことは？** Windows原票11群の承認済みprivate受領後に05手順でfile単位の検証を行うこと、S01/queue/receiverのcurrent owner/claim原票と既存jobの完全履歴・receipt・設定audit・下流記録をread-only取得することが残る。各事業の未取得owner/claim・業務原票と取得経路は上表のとおりで、実名・locator・原票は未取得。clarify項目4の作成者訂正、B04/B06の注文/提供receiptとCMD1020全ACK、B20/B35/B44/B41/B45の一次record、B63/B86/B96/B97の全revision/decision、B73現spec/adapter/deploy/acceptance、全50件のitem 08、商業tracker/担当/最新照合日の権威確認が未了。HQ巡回142のCORE対象`8f719038…`、build-out巡回143のCORE対象`8f719038…`より後の現CORE `3f5197f…` とこの追記は、それぞれ未検証・未集約である。
