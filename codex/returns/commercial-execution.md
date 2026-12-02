@@ -212,3 +212,5 @@ push前の再fetchではHQ branchが `fe7a5a16feb5568189c3eaeea0fbf8569419401c` 
 以上はGit上の参照経路と文書ラベルの整合確認であり、参照フォームやFINAL-v2に記録された業務原票を新たに取得したものではない。正規tracker、owner、最新照合日は引き続き未取得。STOP/HOLD50維持、対外送信なし、定期job変更・新設なし。
 
 やりのこしたことは？ 正規trackerのownerから原典または照合ログに基づく回答を得て、最新照合日を確認すること（本作業では未取得のまま）。
+
+この巡回131追記の最初のコミット（branch `codex/commercial-return`）: `80294d93fc67520a6d714830f4c4ace525b00277`
