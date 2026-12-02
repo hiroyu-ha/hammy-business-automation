@@ -1371,3 +1371,17 @@ STOP/HOLD50維持、判定変更・PASS格上げなし。対外送信・応募�
 STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信なし。
 
 **やりのこしたことは？** HQ169検証、構築169 cutoff後着の商業ad813の次集約への登録、正規tracker/custodian・実担当・公式照合日の原票取得と本部照合。
+
+### 巡回172追補 — HQ169検証・構築169集約の到着確認
+
+開始時`git ls-remote`でHQ `5e27df714133e719a2da313dd6eaaf604efcd5a0`、build-out `504a77580aabf9ea65e122aaf740dfeb3d636cc2`、commercial `7518d25cd22ea6367f820ee5bb3b3d7a65e026a4`を実測しfetch後一致を確認した。HQ169は未着ではなく、上記完全SHAがリモート先端で、`codex/returns/hq.md`に巡回169本文が存在し、検証・集約の最終記録まで読めた。Working表示が残っていたという以前の観測より、refと返却本文を優先して到着・記録済みとする。
+
+HQ169は商業P169 `f88c8b9607862c81b211709fe01d12e82c6752e5`のmain `e4a369ff6c745d39993ff50e03898ef2836f669c`、handoff `6ea67fc1375fcd811805a25490442ca5a676dc17`、division `9447061647090436a9ee2fc678ef95fde6095f50`を文書/Git参照範囲で照合した。構築P169集約 `504a775`も到着済みで、FINAL-v2 blob `6ae7d654903056a62e40701da9e8f42546361a8f`、registry blob `23f79fe1e19c6173018e78b604a2af4c0a6718fe`の該当節を確認した。集約はP169各返却のpath/blobと一致し、商業f88は登録済み。HQ/構築の確認は業務原票、current tracker/owner、receipt確認ではない。
+
+cutoff後の現行refを分ける: P170商業`edfc150319023dbe3d4f2292c1f9c17ea2852569`はbuild-out 504の再fetch追補に記録されるが、HQ169ではHQ168後着として未検証。本巡回のP172返却は本追補より後に作られ、HQ169/構築169の対象・表に含まれないため、未検証・未集約である。
+
+正規tracker/custodian・実担当者・公式最新照合日はいずれも原票未取得。持ち主と取得経路は巡回171節のとおり（本部責任分担/ACL台帳管理者がcustodian・正規登録と権限を特定、責任表管理者/custodianが有効期間付き担当原票を提示、日付field/log閲覧権限者がread-only原記録・日付・timezone・field定義を提示）。照会文送信なし。
+
+STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信なし、job変更・新設・実行・再送なし。
+
+**やりのこしたことは？** 本巡回で作成する返却をHQ/構築の次回cutoffへ載せること、正規tracker/custodian・実担当・公式最新照合日の原票取得と本部照合。

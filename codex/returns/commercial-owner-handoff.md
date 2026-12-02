@@ -714,3 +714,13 @@ push前再実測でbuild-outは`504a77580aabf9ea65e122aaf740dfeb3d636cc2`へ進�
 構築169は商業747をHQ168検証対象とし、f88とedfcをHQ168 cutoff後着として記録。今回の返却ad813は構築169 cutoff後着で未集約、HQ169も未検証。未取得のまま: 正規tracker/custodian、実担当、公式照合日の原票。必要な持ち主・locator・read-only取得経路は上記のとおり。照会文送信なし。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。
 
 **やりのこしたことは？** HQ169検証、ad813の次集約への反映、tracker・担当・照合日原票の取得・本部照合。
+
+### 巡回172追補 — HQ169確定・構築169照合
+
+開始時実測ref: HQ `5e27df714133e719a2da313dd6eaaf604efcd5a0`、build-out `504a77580aabf9ea65e122aaf740dfeb3d636cc2`、commercial `7518d25cd22ea6367f820ee5bb3b3d7a65e026a4`。HQ169はrefが更新され、本文にも巡回169節・最終記録があるため到着確認済み。Working表示の残存は未着根拠としない。
+
+HQ169はP169商業f88の3 path/blobを文書/Git参照範囲で検証。build-out P169 `504a775`のFINAL-v2 `6ae7d654903056a62e40701da9e8f42546361a8f`・registry `23f79fe1e19c6173018e78b604a2af4c0a6718fe`はP169返却を集約し、f88のref/blobと一致した。いずれも業務原票・正規tracker・現担当・公式照合日の証明ではない。P170 edfcは構築追補に登録されるがHQ169 cutoff後着。今回作成するP172返却も両cutoff後着として区分する。
+
+正規tracker/custodian、現担当、公式照合日の原票は未取得。役割・取得経路は巡回171節を維持する。照会文未送信。STOP/HOLD50維持、判定/PASS変更なし、対外送信なし。
+
+**やりのこしたことは？** P172返却の後続検証/集約、tracker・担当・照合日原票の取得と本部照合。
