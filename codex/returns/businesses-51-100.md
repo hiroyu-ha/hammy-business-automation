@@ -2302,3 +2302,28 @@ HQ最新`5e27df7…`の`codex/returns/hq.md`（blob `7d436b5899ba9cb0007ebc6587a
 判定変更・PASS格上げなし。STOP/HOLD50維持、対外送信なし。
 
 **やりのこしたことは？** HQ巡回170の検証は未着。B63/B86/B96/B97の全履歴・正式適用判断・current owner/claim/QA原票、B73の現行仕様一式/ref/adapter/deploy/owner/claim/I/O/受入、全50件item08の最新一次record・custodian・正規locatorが未取得。今回巡回171の自部門返却はHQ170検証・構築集約とも未了。
+
+## 巡回172 — HQ170検証・構築171集約と未取得原票の再照合
+
+開始時に`git ls-remote origin`で確認し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`後に一致を再確認した。自部門先端`657c826fc20f4453969e1da4385afc8d76a2164d`、HQ`6c796bc48dc2abc2b99dd1129573a92eb4e74ab5`、構築`3aff7632859479623562ca3fa8356e31f84b2222`。構築先端の親は指定された巡回171集約`8a7ce846c3f4da223e83af4841e73bdf3a414aba`。
+
+HQの`codex/returns/hq.md`（最新blob `81b5f280b2ee53bf356b105006b0e21af6e5227e`）巡回170独立検証節を実読した。HQ170はB51 P171 `657c826…`と`businesses-51-100.md` blob `521c92e5007c2e4baa4f83b7fca370264873896c`を照合対象として記録し、返却が示すB63/B86/B96/B97/B73/item08原票の未取得とHOLD50を確認している。これは返却文書とGit参照/path/blobの検証範囲で、現owner/claim、overlay全履歴・適用判断、仕様/配備、50件一次record等の業務原票を独立取得した証明ではない。従前の巡回171節にある「HQ170未着」は当時のcutoffとして残し、この巡回ではHQ170が到着済みでP171文書範囲を検証した事実を追記する。今回の巡回172更新はHQ170 cutoffより後であり、HQ未検証。
+
+指定build-out巡回171 `8a7ce846…`のFINAL-v2・registry・checklist proposal・jobs dossier・stability ledgerを参照し、最新構築`3aff763…`（巡回172 arrivals集約）の同5文書の追加部分も実読した。最新treeのblobは順にFINAL-v2 `723e4600683cb6974931ee62db0ee746bf90446e`、registry `1554cf09a2e179f2e1c4098b4cdc5224e5802c53`、checklist proposal `006b68dc5702ffe90596b12c6056d835f9f49163`、jobs dossier `4818ff3b38950936e4ef915508b49604c45b94a4`、stability ledger `f06443c0dc40a81493bf9e6e1323f9dd4d5ade31`。最新集約のB51参照はP171 `657c826…`で、今回追記するP172はまだ含まれていない。したがってP171はHQ170とbuild-out171双方の文書/Git参照範囲にあるが、業務原票の検証済みとはしない。checklistは判定変更/PASS格上げなし。jobs/stabilityは既存7 jobのlatest-only観測とdelivery/receipt unknown、全履歴/settings audit/宛先側重複照合未取得、7日安定未認定を維持している。本作業ではjobの照会・変更・実行をしていない。
+
+### 対象項目の未取得状態と必要な原票
+
+HQ170と最新build-out172の追記を既存のlocator/取得経路表と突合した。新しい業務原票、現custodian実名、owner/claim原票は見当たらず、未取得状態を維持する。
+
+| 対象 | 残る原票・担当役割・取得経路 |
+|---|---|
+| B63 | Overlay custodianからv54/v69/v78全revision/hash、正式採否と適用event。HQ owner-ledger custodianから現owner、doc_convert maintainer、QA責任者、正規claim locatorを特定し、権限付きDrive/Git・業務/QA auditから取得。未取得。 |
+| B86 | Overlay custodianからv40→v41→v43全revision/hash・適用event。HQ owner-ledger custodianから現owner/claim、semantic QA/独立受入責任者、canonical ledgerを特定し、正規Drive/QA ledgerから取得。未取得。 |
+| B96 | Matrix/overlay custodianからindex/audit/queue間の対応、全revision/hash、18追補の正式採否・適用event。HQ owner-ledger custodianからowner/claim/受入責任者を特定し、正規実行/acceptance systemから取得。未取得。 |
+| B97 | Overlay/owner-ledger custodianから全revision/hash、decision/apply event、現owner/claim、private acceptance custodian/canonical locatorを特定し、権限付きprivate Drive/Gitから取得。未取得。 |
+| B73 | HQ owner-ledger custodianに現行spec/API束と推移的`$ref`解決版/hash、adapter repo/ref/commit/dependencies、deployment hash/status、claim、I/O契約、approver/QA/受入責任ロールとcanonical locatorを特定してもらい、権限付きprivate Drive/Git・配備/QA ledgerから取得。未取得。 |
+| item08全50件 | HQ/portfolio owner-ledger custodianから現owner roster、正規status system、各事業record custodian/locatorを取得。各owner/custodianから最新進捗・確認日・一次record ID/locator/version/hash・次actionを含む記録を取得。全50件の一次record未取得。 |
+
+判定変更・PASS格上げなし。STOP/HOLD50維持、対外送信なし。未取得は推測で埋めない。
+
+**やりのこしたことは？** B63/B86/B96/B97のoverlay全履歴・正式適用判断・現owner/claim/QA原票、B73の現行仕様/ref/adapter/deploy/owner/claim/I/O/受入証跡、全50件item08の最新一次record・正規locator・custodianが未取得。今回の巡回172返却はHQ170 cutoff後でHQ未検証、構築巡回172の次回集約にも未収載。
