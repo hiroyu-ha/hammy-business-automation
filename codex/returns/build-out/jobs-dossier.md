@@ -92,3 +92,24 @@ Source: read-only `automations_peek(jawbone_id)` for the same seven exact IDs. U
 | `6b05900f418481918dd2d08bec65ef5a` | enabled / 16:45 | `5ea30695-eb10-832c-bc49-be0ca4b58a47`; scheduled 15:45, started 15:43:48, completed 15:46:36; payload present | receipt; complete run history; downstream applied-operation ID |
 
 Six latest runs shown here were scheduled on 2026-12-02 JST (16–50, 51–100, CORE, skill product, one-off commercial, HQ/15). The disabled November intensive's latest displayed run remains 11/30. This is not a complete count of today's fires. The seven displayed run IDs are distinct, which only distinguishes the scheduler records; downstream duplicate application is still not independently verifiable without the authoritative destination-system activity/audit record tying each automation run ID to a stable operation/idempotency key and result.
+
+
+## 2026-12-02 16:58 JST — per-ID latest run/result recheck
+
+Read-only source: exact-ID `automations_peek(jawbone_id)` calls at observation time 2026-12-02 16:58:43 JST. Six report enabled; the November intensive job reports disabled. For all seven, latest run ID equals latest_result.run_id and recorded status is completed. `delivery_status` remains unknown for each. The tool returns one latest result per ID and does not enumerate all runs. No settings changed.
+
+| Exact job ID | Current state / next run JST | Latest run / scheduled, started, completed JST | What is confirmed / still missing |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | enabled / 21:00 | `f13a5222-a7c4-8329-831d-8c5c52aa6186`; 15:00 / 14:59:42 / 15:04:59 | Completed record and result ID match. Receipt, full history, downstream operation ID missing. |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | enabled / 17:09:49 | `4201a4b9-a278-8328-8a83-889e8214f5ae`; 16:09:49 / 16:11:32 / 16:15:51 | Completed record and result ID match. Receipt, full history, downstream operation ID missing. |
+| `6b0637c0d84c81918b39426079e2bdbe` | disabled / none | `5159a553-8018-8332-a65a-06faa58a1a75`; 11/30 23:00 / 23:01:48 / 23:07:57 | Disabled state and last shown historical run. Disable audit and receipt missing. |
+| `6b0613a89ce081918c5eafe9357893c6` | enabled / 21:30 | `53bc960d-b9c0-8332-9439-fa8f57918342`; 15:30 / 15:35:00 / 15:40:57 | Completed record and result ID match. Receipt, full history, downstream operation ID missing. |
+| `Automation_ef584e3760788191bc70294b263500b4` | enabled / 12/03 08:00 | `22178f02-ec7c-832b-badd-2929b36229ec`; 12/02 08:00 / 08:03:43 / 08:07:45 | Completed record and result ID match. Receipt, full history, downstream operation ID missing. |
+| `6b05ba93e590819189c44d2e0b766710` | enabled / 21:00 | `1ded45f2-af98-8323-beb7-5597a0c41eba`; 15:00 / 14:59:22 / 15:01:15 | Completed record and result ID match. Receipt, full history, downstream operation ID missing. |
+| `6b05900f418481918dd2d08bec65ef5a` | enabled / 17:45 | `4d0771c1-421c-8323-9c5d-e5ac35fb5849`; 16:45 / 16:47:04 / 16:48:48 | Completed record and result ID match. Receipt, full history, downstream operation ID missing. |
+
+Today's latest returned scheduled runs include six enabled IDs; the disabled intensive task has no 12/02 run shown. This is a point-in-time latest-result view, not a complete daily run count. The actual output bodies are not copied into this public repository.
+
+### Remaining acquisition instructions
+
+For each ID, obtain the management detail screen showing full ID, title, enabled/paused state, timezone, full DTSTART/RRULE/RDATE/EXDATE, next run, and configuration/audit history. From run history obtain all run IDs, scheduled/start/end times, state, and result metadata. From the delivery panel obtain destination, delivery state, timestamp, and receipt/reference; recipient-side receipt or message ID is required to establish delivery. For independent duplicate review, the authoritative destination-system audit/activity record must join automation run ID, stable operation ID/idempotency key, application time, and duplicate/rejection outcome. Do not create, re-enable, or change any job.

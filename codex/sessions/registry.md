@@ -121,3 +121,25 @@ GitHub実測: `hiroyu-ha/hammy-business-automation` のbranches APIを2026-12-02
 | CORE | `codex/core-return@bfcb014cc45afedd3ff94355e96ca028f47d1129` | なし（先端不変） |
 
 状態の区別: 返却branchに新しいcommitがないことを確認した。これはリポジトリ返却がまだ追加されていない記録であり、各部門タスクが応答していないという意味ではない。タスク会話本文と新しいACKは取得できておらず、実行結果も未確認。返却ファイルは既存commit SHAのまま再利用し、到着した新しい返却のみを後続集約する。
+
+
+## 2026-12-02 16:58 JST 部門次工程返却6本の再集約
+
+情報源: GitHub `hiroyu-ha/hammy-business-automation` の各返却branchで指定された最新先端を取得し、`codex/returns/` の実ファイル全文と追記部分を確認。前回build-out集約基点は `codex/build-out@070ce2969468ef6012e463403f94d845e8f40522`。引継ぎ元の参照先端は `feat/initial-handover-index@fe5ba14f1178441a83f56d46c457271a40fcfeaa`。
+
+| 部門 | 今回実読した返却（branch @ commit / file blob） | 照合結果と残る未取得 |
+|---|---|---|
+| 経営HQ | `codex/hq-return@0321a6cd448e1fb184a1eb720e32ac5cdfe7b22`; `codex/returns/hq.md` blob `dc26fd085328c8bf17d03459bfdf14c7dcf6d587` | 後継HQ受入パック下書き、全部門状態表、未完了事項と閉じる情報源/行為者を確認。下書きは受入証明ではない。後継HQ受入・切替・claim・Windows/receipt・7日記録は未取得。本文は過去の集約時点の資料先端を引用するため、今回の個別返却SHAを別途本記録に固定した。 |
+| 事業1–15 | `codex/businesses-1-15-return@d8efbb247081fa30f17245ec8de4fa7fcd3b4033`; `codex/returns/businesses-1-15.md` blob `95417b95bfe5867f2f8908108580e52b0f9d0e9d` | 事業別進捗表を確認。項目08相当はIn progress。15事業の現claim/owner/個別受付原票は揃わず、B04/B06等は現在の正規I/Oを証明しない。 |
+| 事業16–50 | `codex/businesses-16-50-return@cf9cd58bb233f4cd58820006ac7c8ae4ddc80068`; `codex/returns/businesses-16-50.md` blob `e280b9da33d13e73e6ed2da68351e6466e020022` | 項目08の35事業一覧を確認、In progress。B20本番追記方式/owner/claim、B35/44受付I/O/claim、B41/45の終了・対象外・移管先を決める現行原票は未取得。 |
+| 事業51–100 | `codex/businesses-51-100-return@c216b7f3591e82b2026a1c588e8d9c1cc507b684`; `codex/returns/businesses-51-100.md` blob `058abb51892356f9da0b2510653f638d191769cb` | 50事業の記録済み進捗・参照原典・次アクション一覧を確認。これは原典の記録一覧で現在の実行/claim証明ではない。B73現仕様一式とowner/claimは未取得。HOLD50維持。 |
+| 商業実行 | `codex/commercial-return@d78010c4b055aa6abab83e206f4c02f3ad174c20`; `codex/returns/commercial-execution.md` blob `d28991cfabdbc58dc0b7d319730bdd49a3f91fd5` | 商業マスターの状態だけの索引を確認。件数は見出し/状態語の出現で、案件件数として扱わない。追跡表の最新照合日は未取得。 |
+| CORE | `codex/core-return@a5f6b45036c7a01f6ebb4f3fe5746a5cce56ea92`; `codex/returns/core.md` blob `67b53c55d1f4fccffba63dd0f87e2c639073d5fd` | Windows原票11群と固定ツリー内の歴史的資産を対応付けた表、読み取り専用の実機実行順序を確認。アーカイブのソースhash確認は原票hash照合ではない。Windows実機原票・現在claimは未取得。 |
+
+### 部門タスクACK・実行範囲
+
+これらはGitHub返却ファイルの実読結果であり、Codexは部門タスク会話本文を取得できない（HQタスクURL 403の既報）。返却ファイル未着とタスク無応答を混同しない。今回の返却は指示に対応した資料・索引の追加を示すが、本番実行、各部門の現在claim、対外送信、移行、後継HQ受入は証明しない。6本のACK範囲を超える読了や運用受入を記録しない。
+
+### 20項目表への提案
+
+本体 `acceptance/checklist-20.md` は編集していない。提案ファイルの項目08をNot retrievedからIn progressへ提案更新し、事業1–15/16–50/51–100の今回返却先端を根拠に加えた。原典との照合が済んだPASS格上げは今回なし。STOPおよびHOLD50は維持。

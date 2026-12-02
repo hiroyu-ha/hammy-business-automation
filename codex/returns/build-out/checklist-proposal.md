@@ -20,7 +20,7 @@
 | 05 | Difference found; line-level source work remains | [content collation](../../../manifest/content-collation-20261201.md), [department handovers](.), and the six branch returns. Returns do not establish all current Drive line-level states. |
 | 06 | Not retrieved | [HQ handover](hq-handover.md) |
 | 07 | Not retrieved | [HQ handover](hq-handover.md) |
-| 08 | Not retrieved | [department handovers](.) |
+| 08 | In progress | Latest per-business progress indexes at 1–15 `codex/businesses-1-15-return@d8efbb247081fa30f17245ec8de4fa7fcd3b4033`, 16–50 `@cf9cd58bb233f4cd58820006ac7c8ae4ddc80068`, and 51–100 `@c216b7f3591e82b2026a1c588e8d9c1cc507b684`; see [FINAL-v2](FINAL-v2.md) and [registry](../../sessions/registry.md). These are recorded progress indexes, not current-claim proof.
 | 09 | In progress | [department handovers](.) record available STOP/HOLD evidence and open records; full historical source set remains incomplete. |
 | 10 | In progress | [session registry](../../sessions/registry.md) records bounded kickoff ACKs in all six returns and the earlier Claude HQ screen observation. Codex cannot fetch native task bodies (HQ URL 403); old-chat archive remains open. |
 | 11 | In progress | [division handovers](.) and six task returns establish limited reading scopes; current owner/claim and permission originals remain open. |
@@ -39,3 +39,10 @@ Suggested rule: keep “Not retrieved” where originals are absent; do not prom
 
 ## 2026-12-02 department-return reconciliation
 Proposal reconciled to all six latest ACK return files and `feat@e9d285`. At that point the source `acceptance/checklist-20.md` had not yet been edited by this build-out branch; it was subsequently updated by HQ on `feat/initial-handover-index@fe5ba14f1178441a83f56d46c457271a40fcfeaa`. Items 02/19 moved from PASS to In progress; items 09/10/12/16/17/18 moved from Not retrieved to In progress; all other items unchanged. No item was raised to PASS. An ACK or document return is not promoted to a production result, owner claim, receipt, seven-day stability, or lane acceptance. The specific addition of a standalone ACK section to businesses 51–100 was verified.
+
+
+## 2026-12-02 16:58 JST proposal update — item 08
+
+Information sources: `codex/businesses-1-15-return@d8efbb247081fa30f17245ec8de4fa7fcd3b4033` (`codex/returns/businesses-1-15.md`, blob `95417b95bfe5867f2f8908108580e52b0f9d0e9d`); `codex/businesses-16-50-return@cf9cd58bb233f4cd58820006ac7c8ae4ddc80068` (`codex/returns/businesses-16-50.md`, blob `e280b9da33d13e73e6ed2da68351e6466e020022`); `codex/businesses-51-100-return@c216b7f3591e82b2026a1c588e8d9c1cc507b684` (`codex/returns/businesses-51-100.md`, blob `058abb51892356f9da0b2510653f638d191769cb`).
+
+Proposal: item 08 changes from `Not retrieved` to `In progress`, because all three ranges now include a source-backed progress index / inventory. The entries do not close current claims or all individual original records, so no PASS promotion is supported. The feature-branch checklist itself is not edited here.
