@@ -694,3 +694,27 @@ Required closure artifacts remain: per-ID full run-history screen, schedule/time
 周期は既存の保存schedule表示: 16–50 daily 09:00/15:00/21:00 JST（保存済み日付例外あり）、51–100 hourly、11月集中は11/30期限のhourly scheduleでdisabled、CORE daily 09:30/15:30/21:30、skill daily 08:00、商業単発 daily 09:00/15:00/21:00、HQ/15 hourly at :45。設定監査履歴は未取得なので変更者・履歴の確認とはしない。
 
 各IDの全run history、schedule/settings audit、delivery detail（宛先・状態・時刻・receipt ID）、recipient receipt/適用記録は未取得。重複は独立照合していない。閉じるには管理画面の全履歴/設定監査/配送詳細、recipient側receipt、exact run IDをstable operation/idempotency keyおよび適用・重複結果へ結ぶ宛先監査行が必要。51–100の前回表示時刻差の根拠もrun-history正規時刻/auditで確認が必要。新規作成・再有効化・改名・設定変更・手動実行・再送なし。
+
+## 巡回181同日 read-only 状態確認（2026-12-03 08:45 JST頃）
+
+自動化管理面で登録済み7 IDを個別に再確認。変更・作成・再有効化はしていない。画面の最新run欄に見える内容を記録し、配信receiptや独立した重複照合を推定していない。
+
+|Job ID|観測状態・次回|最新表示run（予定→開始→終了 JST）|run結果表示|不足|
+|---|---|---|---|---|
+|`6b05b6f47cb88191b5a3e4d7b7536156`|有効、次 12/03 09:00|`c3b5b8f2-3ffc-8331-b861-48f003a4fccc` (12/02 21:00 → 20:58:46 → 21:01:52)|completed, failure=false|receipt、payload/duplicate独立比較、監査履歴|
+|`6b05b6cd1e708191a9afb52a252cdfbe`|有効、次 12/03 09:09:49|`6729d6af-f15c-8328-82e9-b3130c6717b2` (12/03 08:09:49 → 08:10:17 → 08:14:15)|completed, failure=false|receipt、payload/duplicate独立比較、監査履歴|
+|`6b0637c0d84c81918b39426079e2bdbe`|無効/終了、次回なし|`5159a553-8018-8332-a65a-06faa58a1a75` (11/30 23:00 → 23:01:48 → 23:07:57)|completed, failure=false|receipt、監査履歴、無効化の完全履歴|
+|`6b0613a89ce081918c5eafe9357893c6`|有効、次 12/03 09:30|`b45aece3-3484-8326-811a-2f88f4592fda` (12/02 21:30 → 21:33:15 → 21:37:07)|completed, failure=false|receipt、payload/duplicate独立比較、監査履歴|
+|`Automation_ef584e3760788191bc70294b263500b4`|有効、次 12/04 08:00|`83e1c0da-3b30-8323-96d5-9457fea27f4b` (12/03 08:00 → 07:59:31 → 08:04:05)|completed, failure=false|receipt、payload/duplicate独立比較、監査履歴|
+|`6b05ba93e590819189c44d2e0b766710`|有効、次 12/03 09:00|`38266c06-2bec-832b-8776-73ec72620f1c` (12/02 21:00 → 20:58:06 → 21:00:16)|completed, failure=false|receipt、payload/duplicate独立比較、監査履歴|
+|`6b05900f418481918dd2d08bec65ef5a`|有効、次 12/03 08:45|`85520698-18fc-832c-af7a-1b75d659624e` (12/03 07:45 → 07:46:05 → 07:48:29)|completed, failure=false|receipt、payload/duplicate独立比較、監査履歴|
+
+観測時刻は08:45 JST頃。上記は各ジョブの最新表示runであり、全run履歴の完全取得ではない。結果表示のfailure=falseは配信完了receiptを意味しない。設定周期は既存記録の表示値（B16日3回、B51毎時、旧集中枠は停止、CORE日3回、skill日次、commercial日3回、HQ/B1–15毎時45分）を参照し、今回スケジュール変更をしていない。重複は独立照合できていない。
+
+receiptを閉じるには各IDの管理画面で「実行履歴」のrun ID・発火/完了時刻・配信状態/receipt ID・宛先適用結果を取得し、重複判定には同一期間のpayload識別子または業務側の冪等キーを同画面/ログから取得する。設定監査には「変更履歴」の変更者・時刻・変更前後値が必要。
+
+## 巡回181最終ref時点の保持事項
+
+最終 `ls-remote` でHQ/B16/商業/CORE返却が前進したが、どの新規本文もjob receipt、全run履歴、設定監査、宛先側payload重複を示す外部原票を追加取得していない。上記の7 IDのread-only peekは管理画面の最新表示の範囲のみ。各jobのdelivery receiptと重複判定は引き続き未確認。閉じるために必要なのは各job IDの実行履歴詳細画面にあるrun ID/予定・発火・完了時刻、delivery status/receipt ID/宛先結果、および設定変更履歴の変更者・時刻・変更前後値、重複比較用の同一期間payload/冪等キー識別子。今回ジョブの変更・新規作成・再有効化なし。
+
+最終ref時点でB1 P181返却も確認した。同返却も7件の全履歴/receipt/audit未取得の留保を維持しており、今回の既存7 IDのread-only観測を超えるreceipt情報は追加していない。

@@ -756,3 +756,22 @@ Daily firing/result collection is only a point-in-time latest-run view, not a co
 - 復旧: 管理peekからWindows/OS復旧記録は得られず未確認。
 - 操作: read-onlyのみ。jobの変更・作成・再有効化・手動実行・再送なし。
 - 7日安定: 認定しない。全発火、結果回収、receipt、独立重複照合が未充足。
+
+## 2026-12-03 JST（巡回181集約時の当日実測）
+
+観測時刻: 08:45 JST頃。Codex側で既存7 job IDをread-onlyに再確認。ジョブ状態と最新表示runは `codex/returns/build-out/jobs-dossier.md` の巡回181節にIDごとに記録した。新規作成・変更・再有効化なし。
+
+- 当日runとして確認できたもの: `6b05b6cd1e708191a9afb52a252cdfbe` / run `6729d6af-f15c-8328-82e9-b3130c6717b2` (08:09:49予定、08:10:17開始、08:14:15終了、completed/failure=false); `Automation_ef584e3760788191bc70294b263500b4` / run `83e1c0da-3b30-8323-96d5-9457fea27f4b` (08:00予定、07:59:31開始、08:04:05終了、completed/failure=false); `6b05900f418481918dd2d08bec65ef5a` / run `85520698-18fc-832c-af7a-1b75d659624e` (07:45予定、07:46:05開始、07:48:29終了、completed/failure=false)。他4件の最新表示runは前日または11/30。
+- 配信receipt: 未確認。runのcompleted表示を受領証跡とは扱わない。
+- 重複: payload/冪等キーを含む独立比較ができず未確認。
+- 復旧事象: 管理面の履歴を取得していないため未確認。
+
+この日次追記だけで安定認定しない。7日連続の記録は未充足であり、過去日を後埋めしていない。
+
+### 2026-12-03 JST 追記 — 巡回181最終ref再照合
+
+同日の同一観測回の補足。最終branch再測定に伴い、既存7 job IDの最新表示状態を再取得したものではない（再確認したのはGit refのみ）。当日run/latest-onlyの値は上記08:45頃の実測を保持する。receipt、宛先側重複、復旧事象は未確認。日次の実測を二重計上しない。7日連続記録は未充足、安定認定なし。
+
+### 2026-12-03 JST 追記 — B1 P181最終ref確認
+
+同日の最終ref再測定でB1 P181返却（commit `dbb1d6df6d37cb4621c5c0ee46ab65a29942352b`）を実読。これはGit文書確認のみでjobの実測追加なし。上記08:45頃のjob ID/run観測を当日記録とする。receipt・重複・復旧は引き続き未確認、7日安定は未認定。

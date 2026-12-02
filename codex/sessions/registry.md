@@ -1504,3 +1504,24 @@ HQ P177の実refはP176 d98918c98c2b5f1b5f3cc9cdd66d489f7dfb01f3の子。P177全
 ### 商業実行P182の最終後着登録（08:32 JST頃）
 
 branch codex/commercial-returnが44a61668764ab89cb3034f887efd04b19dddc4b7へ進んだことを再fetchで確認し、3文書の差分を実読。main codex/returns/commercial-execution.md blob 83c89a8e46f57d38b1d4ee8abd91541117381f8f; handoff codex/returns/commercial-owner-handoff.md blob 4912cb77ad3b5f000960a76ec5227879b84889fd; division divisions/commercial-execution.md blob 99a8ab655d77e671def2aa75d73e0098b04b7baf。HQ P177/build-out P179との文書参照照合、tracker等の未取得を記録する追記であり、業務原票取得ではない。P182は両cutoff後着。
+
+## 巡回181集約の参照先端（2026-12-03 JST）
+
+以下は今回実読した返却先端とblob。部門タスクの応答本文を自動取得した記録ではなく、返却ブランチ上のファイルを確認した記録である。
+
+|部門|branch @ commit|返却path @ blob|確認区分|
+|---|---|---|---|
+|経営HQ|`codex/hq-return` @ `150cf314692f65f2ecce27403bb0ae76d27583b7`|`codex/returns/hq.md` @ `cc7b248e775bc927a861a270f91454032d053ae4`|巡回177の文書・Git参照検証。業務原票確認ではない|
+|事業1–15|`codex/businesses-1-15-return` @ `a7b6996ca41f92c9ff41228a7b66581227f37971`|`codex/returns/businesses-1-15.md` @ `7136a3fb469efca0fc6b488f9de7f2b1fb9f8c0f`|巡回180返却を実読|
+|事業16–50|`codex/businesses-16-50-return` @ `c4796f0f179e395df457690260f6e04dbce11664`|`codex/returns/businesses-16-50.md` @ `e55631b8b5e2913b0fa7e23461ed04b790175294`|巡回181返却を実読|
+|事業51–100|`codex/businesses-51-100-return` @ `0dc48adab639e0a43a2d4d0895d27dd6c5b3f3bc`|`codex/returns/businesses-51-100-patrol181.md` @ `9963171892960c6e23093d9a13e1374e602cd6bb`|最小返却を実読。巡回178本文は未取得|
+|商業実行|`codex/commercial-return` @ `44a61668764ab89cb3034f887efd04b19dddc4b7`|`codex/returns/commercial-execution.md` @ `83c89a8e46f57d38b1d4ee8abd91541117381f8f`; `commercial-owner-handoff.md` @ `4912cb77ad3b5f000960a76ec5227879b84889fd`|巡回182返却・handoff・部門ページを実読|
+|CORE|`codex/core-return` @ `6b349b2e65b50c28d21a05451917491bdb3b9755`|`codex/returns/core.md` @ `a11d5d12c6271c4a62957cebc7bf10cef46948c3`|巡回182返却を実読|
+
+ACK状態は本返却の実読範囲を超えて更新していない。未取得はFINAL-v2の巡回181項に列挙。STOP/HOLD50維持、判定変更なし。
+
+## 巡回181作業の最終ref再照合（2026-12-03 JST）
+
+最終 `ls-remote` で開始時観測から4 branchが前進していた。明示refspecでfetchし、最新文書の追加節・blobを実読した。最新refとpath/blobはFINAL-v2の「最終再測定後の先端補正」に記録。HQ P178は独立文書検証、B16 P182・商業P183・CORE P183は部門返却本文の実読である。部門返却をHQ検証済みとは扱わない。B1 P180、B51 P181は再測定時に前進なし。ACKの追加観測・応答は今回なし。STOP/HOLD50維持、判定変更なし。
+
+追記: 最終再測定後にB1もP181へ前進。`codex/businesses-1-15-return` @ `dbb1d6df6d37cb4621c5c0ee46ab65a29942352b`、`codex/returns/businesses-1-15.md` blob `d0a50d32c66b2dbae7039031a74233a95245d587`。本文を実読し、HQ P178検証cutoff後着として区別した。ACK追加なし。

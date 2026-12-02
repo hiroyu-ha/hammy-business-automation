@@ -580,3 +580,15 @@ HQ P176 d98918c98c2b5f1b5f3cc9cdd66d489f7dfb01f3（codex/returns/hq.md blob d10a
 ### 商業実行P182後着
 
 最後の再fetchで商業P182 44a61668764ab89cb3034f887efd04b19dddc4b7を確認し、main/handoff/divisionの3文書差分を実読してFINAL-v2/registryへ登録。tracker・owner・最新照合日の未取得を継続し、業務原典の新根拠なし。チェックリスト判定同期を維持し、PASS格上げ・判定変更なし。
+
+## 巡回181同期確認（2026-12-03 JST）
+
+現行本体の判定を独自に変更しない方針を維持。今回の部門返却は文書・参照の進捗報告で、未取得の業務原票を補うものではないため、20項目の判定変更・PASS格上げ提案は0件。現行本体 `feat/initial-handover-index` @ `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` からの同期状態は今回の対象外で再取得・再照合していないため、判定の同期確認済みとは記載しない。
+
+参照した返却: HQ `150cf314692f65f2ecce27403bb0ae76d27583b7` / `codex/returns/hq.md` blob `cc7b248e775bc927a861a270f91454032d053ae4`; B1–15 `a7b6996ca41f92c9ff41228a7b66581227f37971` / blob `7136a3fb469efca0fc6b488f9de7f2b1fb9f8c0f`; B16–50 `c4796f0f179e395df457690260f6e04dbce11664` / blob `e55631b8b5e2913b0fa7e23461ed04b790175294`; B51–100 `0dc48adab639e0a43a2d4d0895d27dd6c5b3f3bc` / blob `9963171892960c6e23093d9a13e1374e602cd6bb`; Commercial `44a61668764ab89cb3034f887efd04b19dddc4b7` / blobs `83c89a8e46f57d38b1d4ee8abd91541117381f8f`, `4912cb77ad3b5f000960a76ec5227879b84889fd`, `99a8ab655d77e671def2aa75d73e0098b04b7baf`; CORE `6b349b2e65b50c28d21a05451917491bdb3b9755` / blob `a11d5d12c6271c4a62957cebc7bf10cef46948c3`.
+
+## 巡回181最終ref再照合（2026-12-03 JST）
+
+`ls-remote`の最終測定で4 branchが前進していたため、次の最新返却差分を実読した: HQ `9a1f3c609e3b085eb85665c278cc26b940c357dd`（blob `24c2dae38b1b28a412d859722499c7ca9627b852`）、B16 `784b8ae64d5e1b04b12a6b3d18708d9fc19958a4`（blob `d0df0520e394fb972395cb9534bca252e6378c4b`）、商業 `c883927b0cdc93fe2db759e533a03393e761e53f`（blobs `1b9f3d842c58c1d25778b51335f1e5226d06dcc4`, `bdd6a65a578f3556e7639f1cdebb5cc208b1af7c`, `e58fa71e325b1cc2c02fad8974ae340569ecfd38`）、CORE `db4fc0ed34d480e3fb602f8831e85dfb547caa50`（blob `e7e4dc9909c5adffb907c01f739dfccd0a4ea4b7`）。いずれも新たな一次原票の取得を示さず、提案上の判定変更/PASS格上げは0件。項目02はIn progressの既存本体状態を独自変更しない。現行feat本体との今回の新しい同期確認は未実施。
+
+追記: 最終ref再測定後のB1 P181 `dbb1d6df6d37cb4621c5c0ee46ab65a29942352b`（`codex/returns/businesses-1-15.md` blob `d0a50d32c66b2dbae7039031a74233a95245d587`）も実読。B04/B06原票等の未取得は解消していない。判定同期のみを維持し、項目変更/PASS格上げなし。

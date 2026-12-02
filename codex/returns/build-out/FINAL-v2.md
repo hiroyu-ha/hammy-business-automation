@@ -1752,3 +1752,62 @@ HQ P177は実先端および内容をGitで確認したので「未着」とし�
 ### push前最後の再fetch — 商業実行P182の後着
 
 最後の再fetchで商業実行がP181 19ef8d658df29a1d85357a22b5119a0e0fbdc469からP182 44a61668764ab89cb3034f887efd04b19dddc4b7へ進んだことを確認し、3文書のP182差分を全文実読した。実blobはcodex/returns/commercial-execution.md 83c89a8e46f57d38b1d4ee8abd91541117381f8f、codex/returns/commercial-owner-handoff.md 4912cb77ad3b5f000960a76ec5227879b84889fd、divisions/commercial-execution.md 99a8ab655d77e671def2aa75d73e0098b04b7baf。P182はHQ P177の再送・build-out P179・商業P179のGit参照cutoffと、tracker/custodian・実担当・公式照合日の未取得経路を記録し、照会文は未送信。業務一次原票の新規確認はない。P182はHQ P177/build-out P179のcutoffより後着で、次回独立照合対象として区別する。最終観測先端はcommercial P182、他はHQ P177再送、B1 P180、B16 P181、B51 P180最小要旨、CORE P182、build-out P179。
+
+## 巡回181集約記録（2026-12-03 JST）
+
+集約元 `codex/build-out` の開始時先端: `0adf41d57791deeb3101afcfd0b4b5990ec65068`。開始時に `git ls-remote` で対象ブランチ先端を照合してfetchした。今回の参照先端は次のとおり。
+
+|対象|ブランチ先端|読んだ返却|返却blob|
+|---|---|---|---|
+|経営HQ（巡回177）|`150cf314692f65f2ecce27403bb0ae76d27583b7`|`codex/returns/hq.md`|`cc7b248e775bc927a861a270f91454032d053ae4`|
+|事業1–15（巡回180）|`a7b6996ca41f92c9ff41228a7b66581227f37971`|`codex/returns/businesses-1-15.md`|`7136a3fb469efca0fc6b488f9de7f2b1fb9f8c0f`|
+|事業16–50（巡回181）|`c4796f0f179e395df457690260f6e04dbce11664`|`codex/returns/businesses-16-50.md`|`e55631b8b5e2913b0fa7e23461ed04b790175294`|
+|事業51–100（巡回181）|`0dc48adab639e0a43a2d4d0895d27dd6c5b3f3bc`|`codex/returns/businesses-51-100-patrol181.md`|`9963171892960c6e23093d9a13e1374e602cd6bb`|
+|商業実行（巡回182）|`44a61668764ab89cb3034f887efd04b19dddc4b7`|`codex/returns/commercial-execution.md`|`83c89a8e46f57d38b1d4ee8abd91541117381f8f`|
+|商業実行（巡回182 handoff）|同上|`codex/returns/commercial-owner-handoff.md`|`4912cb77ad3b5f000960a76ec5227879b84889fd`|
+|商業実行（部門ページ）|同上|`divisions/commercial-execution.md`|`99a8ab655d77e671def2aa75d73e0098b04b7baf`|
+|CORE（巡回182）|`6b349b2e65b50c28d21a05451917491bdb3b9755`|`codex/returns/core.md`|`a11d5d12c6271c4a62957cebc7bf10cef46948c3`|
+
+### 今回確認した内容と範囲
+
+- HQ巡回177の返却本文を確認。Git上の文書・パス・blob参照の照合報告であり、業務原票を確認したという証跡ではない。部門側の返却をHQ独立検証済みとは扱わない。
+- 事業1–15巡回180は前回からの照合差分として、B04/B06の現在owner・claim、受付/取引原票、ジョブの全履歴・receipt・設定監査、CMD1020の後続記録が未取得であることを確認。
+- 事業16–50巡回181では、事業20・35/44・41/45に関する現況行と、owner/claim、本番追記・判断の原票が未取得という留保を確認。
+- 事業51–100巡回181の最小返却では、巡回178の長文原文がGitにないこと、未push拒否を独立に裏付ける記録がないこと、事業73等の仕様・owner/claim・個票原票が未取得であること、HOLD50維持を確認。
+- 商業巡回182では参照文書の整合と照会文書の状態を確認。正規trackerの名称・所在・担当者・最新照合日は未取得。照会文は送信されていない。
+- CORE巡回182では受入用文書の整合を確認。Windows原票11群は未取得、CMD1020はBLOCKEDのまま、ジョブのrun完全記録・receipt・設定監査は未取得。
+
+これは文書の記載を集約した記録であり、業務原票による状態確定ではない。チェックリストの判定変更・PASS格上げは行っていない。STOPと研究部門HOLD50を維持し、ジョブの新設・変更・再有効化、外部送信は行っていない。
+
+### 未取得・次の情報源
+
+- 各ラインの現在claim、owner、個別の業務原票: 各事業担当が保持する正本と、更新日時付きのowner/claim記録。
+- Windows原票11群とCMD1020の現地状態: Windows実機から読み取り専用キットで取得した原票・完全ハッシュ・実行ログ。CMD1020は実機の最新状態証跡が必要。
+- 定期ジョブの配信receiptと設定監査履歴、run重複の独立照合: 管理画面の各ジョブID詳細（実行履歴、配信/receipt、設定変更履歴）と、run ID・発火時刻・payload識別子が同じ期間で確認できる記録。
+- 商業trackerの正式名・所在・最新照合日: 商業担当が参照する正規trackerのメタデータと、担当者による最新照合記録。案件内容は公開リポジトリへ転記しない。
+- 事業51–100の巡回178本文・push拒否の証跡: 返却元ブランチに存在する本文とGitHubの拒否イベント/監査記録。現時点の最小要旨から内容を補完しない。
+- clarify-unknowns項目4の矛盾: 訂正内容を含む実在commitと、返却02の該当箇所の訂正後本文。
+- 7日連続安定記録: 日々の実測記録が7日分連続して揃うこと。現時点で安定とは認定しない。
+
+## 巡回181依頼 — 最終再測定後の先端補正（2026-12-03 JST）
+
+最後の `git ls-remote` では、開始観測後にHQ・事業16–50・商業・COREが前進していた。通常のfetch refspecでは追跡refが追いつかなかったため、4 branchを明示refspecで再fetchし、commit本文とpath/blobを実読した。以下を実先端とする。前節の巡回181作業時に見た先端は履歴上のcutoffとして残し、最新先端と混同しない。
+
+|対象|最終実測先端|実読path / blob|確認した差分|
+|---|---|---|---|
+|HQ（P178独立検証）|`9a1f3c609e3b085eb85665c278cc26b940c357dd`|`codex/returns/hq.md` / `24c2dae38b1b28a412d859722499c7ca9627b852`|P178節を追加。検証はGit参照・返却文書・未取得表現の照合で、業務原票/Drive/実機/receiptの検証ではない。P178開始時のbuild-out P180は未着、B51 P181は到着済みだがP180集約に未反映とのcutoff記録。判定変更なし、STOP/HOLD50維持。|
+|事業16–50（P182）|`784b8ae64d5e1b04b12a6b3d18708d9fc19958a4`|`codex/returns/businesses-16-50.md` / `d0df0520e394fb972395cb9534bca252e6378c4b`|P182節。B20/B35/B44/B41/B45のcurrent row/key、owner/claim、本番writer/受付/decision原票は未取得。P177等の文書cutoffを明記。|
+|商業実行（P183）|`c883927b0cdc93fe2db759e533a03393e761e53f`|`codex/returns/commercial-execution.md` / `1b9f3d842c58c1d25778b51335f1e5226d06dcc4`; `codex/returns/commercial-owner-handoff.md` / `bdd6a65a578f3556e7639f1cdebb5cc208b1af7c`; `divisions/commercial-execution.md` / `e58fa71e325b1cc2c02fad8974ae340569ecfd38`|P183節。tracker/custodian、期間付き実担当、公式最新照合日は未取得。照会文案は未送信。|
+|CORE（P183）|`db4fc0ed34d480e3fb602f8831e85dfb547caa50`|`codex/returns/core.md` / `e7e4dc9909c5adffb907c01f739dfccd0a4ea4b7`|P183節。Windows原票11群、現任custodian/claim未取得、CMD1020 BLOCKED維持。実機原票の証跡なし。|
+|事業1–15（P180）|`a7b6996ca41f92c9ff41228a7b66581227f37971`|`codex/returns/businesses-1-15.md` / `7136a3fb469efca0fc6b488f9de7f2b1fb9f8c0f`|最終再測定でも前進なし。|
+|事業51–100（P181最小要旨）|`0dc48adab639e0a43a2d4d0895d27dd6c5b3f3bc`|`codex/returns/businesses-51-100-patrol181.md` / `9963171892960c6e23093d9a13e1374e602cd6bb`|最終再測定でも前進なし。P178長文返却とpush拒否イベントは未取得/未独立確認。HOLD50維持。|
+
+HQのP178検証は既存Git資料を対象とする独立文書検証であり、今回の部門P182/P183返却をHQ検証済みに遡及変更しない。これらの部門返却は読了・内容記録済みだが、記載された未取得を取得済みとはしない。判定変更/PASS格上げなし。STOP/HOLD50維持、対外送信なし、ジョブ変更・新設・再有効化なし。
+
+未取得は継続: 現owner/claimと事業原票、Windows原票11群/CMD1020後続原票、7 jobの全履歴・設定監査・delivery receipt・受信側重複照合、商業trackerと最新照合日、7日連続安定記録、clarify返却02項目4の訂正commit、事業51–100 P178本文・拒否イベント。閉じる情報源はそれぞれ正規claim/owner台帳と個別事業原票、Windows実機からの承認済み読み取り専用回収、automation管理面の各job ID履歴/receipt/auditと受信側payload識別子、商業担当の正規tracker field/log、日々の実測7日分、clarify返却の訂正commit、P51返却ブランチの実本文とGitHub拒否記録。
+
+**やりのこしたことは？** build-out P181集約そのものは今回作成したが、各外部原票・receipt・設定監査・7日記録等は残る。特にHQ P178より後着のB16 P182および商業/CORE P183について、HQ独立検証は今回確認していない。
+
+### 最終ref再照合での追加前進 — 事業1–15 P181
+
+再度 `ls-remote` した結果、事業1–15も開始時P180 `a7b6996ca41f92c9ff41228a7b66581227f37971`からP181 `dbb1d6df6d37cb4621c5c0ee46ab65a29942352b`へ前進していた。明示refspecでfetchし、commit subject `Record patrol 181 HQ and build verification` と差分を実読。`codex/returns/businesses-1-15.md` blob `d0a50d32c66b2dbae7039031a74233a95245d587`。P181返却はHQ P177/構築P180のcutoffを記録し、自部門P181をそのcutoff後着としている。B04/B06の現owner/claim・取引/受領原票、7 job全履歴/receipt/audit、CMD1020全ACK・全保存先検索完了証跡は未取得のまま。HQ P178では自部門P180までのGit参照を検証しP181を対象外としている。今回も原票取得なし、判定変更なし。
