@@ -1504,3 +1504,33 @@ HQ 28ebf4dのB16行は、Drive v79本文を取得し、B20・B35/44・B41/45の�
 - B20/B35/B44/B41/B45それぞれで、上記のledger custodianと指名されたrecord custodianから現行原票・named owner/claimを取得すること。B20本番writerと編集audit、B35/44受付からreceipt、B41/45権限者decision証跡が未取得。
 - 構築の次回集約で自部門巡回147 `2ac290c` とその返却blobを反映したか確認すること。HQの限定文書確認のcutoffも、その後の新しいHQ返却で更新すること。
 - 今回の読み取りはHQ本文と最新追記、および構築巡回145集約節・関連差分に及ぶ。構築FINAL-v2の過去履歴全文は未再読。
+
+## 2026-12-03 JST — 本部巡回149: HQ 746a6204の独立検証反映・自己点検
+
+### 取得先端・HQ所見・検証範囲
+
+開始時にHQ/build-out/自部門branchを明示refspecでfetchした。HQは依頼指定 `746a6204` の完全SHA `746a6204f751fa2089504b195f76c0a427310cef`、親 `28ebf4dd780fd6796338a3e04cbb713136de0523`。取得時のbuild-outは `ce00c46251a6928554ed91c17983732a714048bc`、自部門は `7bfcbb620f935e1ae5fa8268bdfc5539b1da404c`。HQ本文 `codex/returns/hq.md`（blob `9c74fce46eacaf9e521a6ce2fe1b3684d3866fd6`）の巡回147追加40行を全文実読した。
+
+HQは自部門 `b21031f3ec88dbceefe584f1430555227a67e817` /返却blob `7f9059d40f2c12c812a847e2f977adfd12d28f9b` の巡回146記載を対象に、B20・B35/44・B41/45のDrive検索（各topn=5）を再現し、検索結果の範囲と「現行一次原票・named owner/claim未取得」の留保を確認した。結果はB20=HQ v42/Overlay v81、B35/44=HQ v42・CORE v34・Overlay等の索引候補、B41/45=Overlay v81のみ。返却本文・検索結果の限定検証であり、ヒット資料の全内容を現業務の一次記録と認定せず、claimや業務状態を独立取得していない。
+
+HQの対象tipは `b21031f`。巡回148返却 `2ac290c` と今回の現先端 `7bfcbb6` はその後続であり、HQ 746a6204による独立検証対象ではない。構築ce00もB16は `03fe3e52` がcutoffで、本返却以前の巡回147まで未集約である。各記録のcutoffを今回tipまで延長しない。
+
+### 特別5件 — 原票・持ち主・取得経路の自己点検
+
+HQの再検索で原票やnamed owner/claimの取得は追加されていない。検索候補と前回までのDrive/GitHub限定探索だけでは現行の正規台帳・業務記録を確定できない。検索結果0件または索引ヒットのみを資料不存在とは扱わない。
+
+| 事業 | 今回も未取得の原票 | 次に必要な持ち主・取得経路 |
+|---|---|---|
+| **B20** | 現claim row/key・更新時刻・named owner、配備済みwriterのrepo/ref/path/commit/hash・API方式・対象tab/range/guard、実際の本番編集auditと実行主体、既追記/保留の処分履歴。v76は匿名・非本番QAであり、本番writer・本番権限・claimの証拠ではない。 | HQ claim-ledger custodianが現row/keyと登録owner、writer/audit custodianを特定。登録ownerがwriter custodianを指名して実装・配備hashをread-only提示。Sheets/audit custodianから同じ期間の実編集履歴を取得。 |
+| **B35** | B35固有IDで結ぶ現claim/owner、正規受付request・入力schema/version/scope、出力record・許可destination・receipt、訂正/retry/cancel履歴。 | HQ claim-ledger custodianからlocator/key・登録ownerを得て、ownerがintake/delivery custodianと正規システム所在を特定。同じB35 IDの受付→出力→受領一式をread-only取得。 |
+| **B44** | B44固有IDの現claim/owner、受付I/O・schema/version/scope、出力/destination/receipt、訂正/retry/cancel履歴。B35記録で代用しない。 | HQ claim-ledger custodianがB44 row/key・登録ownerを特定。ownerがB44 intake/delivery custodianを指名し、B44固有IDの一連の原票をread-only取得。 |
+| **B41** | 現status row/key・update・named owner/claim、終了/脱落/継続を決めた権限者の一次decision record（ID・判断日・基準・根拠）。移管なら送出/受入claimとacceptance。 | HQ status/claim-ledger custodianがlocatorとstatus custodianを特定。権限あるB41決定者からdecision recordを取得し、移管なら双方custodianから受渡記録を取得。 |
+| **B45** | B45固有の現status row/key・update・named owner/claim、権限者・日付・基準・根拠が分かる一次decision record。移管なら双方claim/acceptance。 | HQ status/claim-ledger custodianがlocator/status custodianを特定。権限あるB45決定者から固有decision recordを得て、移管時は送受双方のcustodianから受渡記録を取得。 |
+
+5件とも実名付きowner/claim・現行業務原票は未取得。B41/45の現在状態は未確定。HQ 746a6204の限定検証による状態変更はなく、判定変更/PASS格上げなし。STOP/HOLD50維持。対外送信・応募・投稿・納品、本番書込み、定期job変更・新規作成なし。mainへpushしない。
+
+### やりのこしたことは？
+
+- B20/35/44/41/45について、列挙した台帳custodianと指名record custodianから原票・named owner/claimを取得すること。特にB20の現配備writer/APIと本番audit、B35/44の受付からreceiptまで、B41/45の権限者decision証跡が残る。
+- 今回の `7bfcbb6` 返却を対象とする後続HQ独立検証と、build-outへの後続集約を、それぞれ新しい返却/集約で確認すること。
+- B41/45の終了・脱落等は原票未取得のため判定できない。推測で補完しない。
