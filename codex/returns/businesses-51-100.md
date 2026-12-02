@@ -2393,3 +2393,43 @@ push前の再`ls-remote`/fetchでHQが`26082fe9629c415c0bde3968360f328439780d34`
 構築巡回173 `a08b72e3…`のFINAL-v2、registry、checklist-proposal、jobs-dossier、stability-ledgerを読了した。FINAL-v2/registryにはP173 `76e57d8…`と上記blobが載り、実treeと一致する。checklistは判定変更/PASS格上げなし。job資料はlatest-only観測、delivery/receipt unknown、全履歴/settings audit/recipient重複照合未取得、7日安定未認定を維持している。P174はbuild-out173 cutoffより後で、構築174集約はfetch時点で未着。今回の追補で新たな業務原票・実名custodian・owner/claim原票は得られていない。
 
 **やりのこしたことは？** B63/B86/B96/B97のoverlay全履歴・正式適用判断・current owner/claim/QA原票、B73の現行仕様/ref/adapter/deploy/owner/claim/I/O/受入、全50件item08の最新一次record・正規locator・custodianが未取得。P174はHQ172検証・build-out173集約のcutoff後で未検証・未集約。
+
+
+## 巡回175 — HQ172・構築174集約と未取得原票の照合
+
+### Ref確認と対象cutoff
+
+実行環境の起動が失敗し、作業開始時点ではシェルで全ブランチのgit ls-remoteを完了できなかった。環境回復後のgit ls-remoteはHQ/build-out/自部門の3 refのみを照合し、git fetchの全ブランチrefspecは実行した。全ブランチ先端を補完して確認するためGitHub branches APIも参照した。これはgit ls-remoteの代替観測であり、全ブランチls-remoteを実行したとは記録しない。
+
+GitHub branches APIで後刻確認した10ブランチのtip:
+- codex/build-out: 1e95c111b90e18a9890544171c3027857098b3f2
+- codex/businesses-1-15-return: 5459ac781689426801377622f833b13d51cb76b9
+- codex/businesses-16-50-return: 8f3ad87741f3bbfd0ea96042a11e51adb2f015da
+- codex/businesses-51-100-return: c6aee4306367e0bb0f781f5e27aa21dfd4f2cb56
+- codex/clarify-unknowns: d07cf33023b5ab6ce59e307b4acc97acbb995cc8
+- codex/commercial-return: bb0b442432c8170a5c49d92f6661e0cadd4776f0
+- codex/core-return: f24420e25c077ca96308e509150b657ea0ba687d
+- codex/hq-return: 26082fe9629c415c0bde3968360f328439780d34
+- feat/initial-handover-index: 7c5bc3676093a65d7c60865734f8ca683a3f5dc5
+- main: a1644a1d8de6782ea75cea07f8a26602598bc80d
+
+この記録時点のHQ最新は巡回172 26082fe9629c415c0bde3968360f328439780d34、build-out最新は巡回174 1e95c111b90e18a9890544171c3027857098b3f2、自部門先端はc6aee4306367e0bb0f781f5e27aa21dfd4f2cb56。
+
+HQ172のcodex/returns/hq.md blob 1a8c7e1a2fd0fd099fb10d607a4fc08fb6cafd06の検証節と、build-out174のFINAL-v2 blob 957a6279dcd36ba82234e1a8510fd55d5d6d011eおよびregistry/checklist-proposal/jobs-dossier/stability-ledgerの巡回174追記を実読した。HQ172は自部門P173 76e57d8e2bc3e60d9d46339cfd0469ec34144531 / businesses-51-100.md blob 0afc4eee7992313aaf4865eb15bc0e48b434621aを文書/path/blob範囲で照合。build-out174のFINAL-v2/registryはP173参照に加え、自部門P174 c6aee4306367e0bb0f781f5e27aa21dfd4f2cb56 / blob 22df5c7028bcfc8d8f743f059ec0c1da1e1b3714を後着refとして登録し、HQ172 cutoff後・未検証と記録している。したがってP174はbuild-out174に記録済みだがHQ未検証。今回作成するP175は両cutoff後である。文書・Git参照の照合は業務原票や現owner/claimの独立確認を意味しない。
+
+### 未取得原票・持ち主・取得経路
+
+今回読んだHQ/構築の追加部分に現owner/claimや業務一次recordの新証拠はない。既知locatorは公開spec/overlay/研究記録の範囲で、正式採用・適用や現在の業務状態を示すものではない。custodianは役割で示し、実名は未確認のままにする。
+
+| 対象 | 原典で照合できたlocator | 残る証跡・持ち主・取得経路 |
+|---|---|---|
+| B63 | v81 row 63、overlay v54 ID 1NyRp4oLd9PmtChT7rW7jkFmw3YDvrgvz、補足v78 ID 1kq7ZMbrQQ15y-wjFdes0fRkq0Aa8FQAI | Overlay custodianからv54/v69/v78の全revision/hash、正式採否・適用event。HQ owner-ledger custodianからcurrent owner、doc_convert maintainer、QA責任者、正規claim locatorを特定し、権限付きDrive/Git・業務/QA auditからread-only取得。未取得。 |
+| B86 | v81 row 86、overlay v41 ID 1ZCWVJz0curoiljWdMGtoMKtphGCNpDBs、audit v40 ID 1m92RJqEkgBHp75cQNaocWywpNQZAQv23 | Overlay custodianからv40→v41→v43の全revision/hashと適用event。HQ owner-ledger custodianからcurrent owner/claim、semantic QA、独立受入責任者、canonical ledgerを特定し正規Drive/QA ledgerから取得。未取得。 |
+| B96 | v81 row 96、index v43 ID 1AZA3chp4Jh8uM_kWNHzKATDBK4zTjral、audit v26 ID 1wiARkPfZD3aA9GEe-QTrP9cxFRcNGrjg、queue v34 ID 1-uGeT8ILLhGuqxSjFWUezNP_5QpPk51W | Matrix/overlay custodianからlocator間の対応、全revision/hash、18追補の正式採否・適用event。HQ owner-ledger custodianからowner/claim/受入責任者を特定し正規実行/acceptance systemから取得。未取得。 |
+| B97 | v81 row 97 overlay v50 ID 10lR7UXIq1XCf1qgp9TFMFVWVWuLeAI0S、research v50 ID 10mBR6EISZXo-Y8dbNVowDfWQfgT-VKBJ | Overlay/owner-ledger custodianから全revision/hash、decision/apply event、current owner/claim、private acceptance custodian/canonical locatorを特定し、権限付きprivate Drive/Gitから取得。locator照合済みだが適用証明・現owner原票は未取得。 |
+| B73 | v132/v163の公開spec記録、v199の横断研究記録 | HQ owner-ledger custodianからcurrent owner/claim、現行spec/API束と推移的$ref解決版/hash、adapter repo/ref/commit/dependencies、deployment hash/status、I/O契約、QA/受入責任者・canonical locatorを特定し、権限付きprivate Drive/Git・配備/QA ledgerからread-only取得。未取得。 |
+| item08全50件 | v81横断研究記録・既知50行snapshot。最新実運用一次記録とは扱わない | HQ/portfolio owner-ledger custodianからcurrent owner roster、正規status system、各事業custodian/locatorを取得。各事業の最新進捗・確認日・一次record ID/locator/version/hash・次actionを含むrecordをread-only取得。50件とも未取得。 |
+
+判定変更・PASS格上げなし。STOP/HOLD50維持、対外送信なし。未取得を推測で補わない。
+
+**やりのこしたことは？** 全ブランチgit ls-remoteは実行環境の起動障害で未完了（API branch inventoryで全tipを補足）。B63/B86/B96/B97の全履歴・正式適用判断・current owner/claim/QA原票、B73の現行仕様/ref/adapter/deploy/owner/claim/I/O/受入、全50件item08の最新一次record・custodian・正規locatorが未取得。今回P175はHQ172・build-out174のcutoff後。
