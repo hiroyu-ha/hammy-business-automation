@@ -1570,3 +1570,47 @@ push前の再fetchで、開始時のB1・商業・CORE先端から次のcommit�
 再fetchでB16 refが `bf1b5c6828a02bc312baa66488e553cf7f1912e3` から `7ce66f390c44ef0bf229213f1c7a091acf9b9473` に進行した。後着commitの親は`bf1b5c6`、subjectは`Record patrol 164 HQ and build review`、path `codex/returns/businesses-16-50.md` のblobは `841fb1f7e6ea4fe5c0f31c0dad3d2dda1a330cc4`。本文見出しは巡回164。これは今回の開始時対象cutoff後着のため、本文の内容照合・独立検証・build-out収載確認は未実施であり、やりのこしに含める。
 
 最終再fetchではB51 refも `e3a22a836c257bd8af0f547f6f090d499802aa23` から `753dd7bf2c0528c5211cfdfd277cd925687a04c3` へ進行していた。後着commitの親は`e3a22a8`、subjectは`Record patrol 163 HQ and latest build review`、path `codex/returns/businesses-51-100.md` blob `84b32c7420c9e36eaeacbb8256ec8e80d59bae96`。本文見出しは「巡回163相当（巡回164追いつき）」。内容照合・独立検証・build-out収載確認は未実施であり、やりのこしに含める。
+
+## 巡回165 — 巡回163集約・部門返却の独立文書/Git照合
+
+### 開始時先端と後着区分
+
+開始時に`git ls-remote origin`で全branch headsを実測し、全refをfetchした。対象実先端はbuild-out `c85112062a513bff88b5806294dc9b4e14b69bd6`、B1 `83ae9157f748595de562618348437ccb88a582e4`、B16 `7ce66f390c44ef0bf229213f1c7a091acf9b9473`、B51 `753dd7bf2c0528c5211cfdfd277cd925687a04c3`、commercial `61f7e4516dd8daca7bf2280221f5f9a3f3bb3995`、CORE `bd25ad8915b1ef2503b0617d3e578ef3bb919077`、HQ `843e49c1891b72ccb91f15810cb35a764567e71f`。fetch後のrefsと一致。指定SHAとの差分では、B16 `7ce66f3`・B51 `753dd7b`・CORE `bd25ad8`が指定対象の現先端、B1は指定`4b8ce6c`の子`83ae915`、商業は指定`78aac67`の子`61f7e45`であった。B1巡回164と商業巡回163/164について、依頼者が画面返信なし・実行中とした状態を維持し、git commitだけで作業完了とはしない。
+
+### 返却path/blobと本文の巡回表示
+
+| 部門 | 実先端・path/blob | 巡回番号と確認範囲 |
+|---|---|---|
+| 事業1–15 | `83ae9157f748595de562618348437ccb88a582e4`; `codex/returns/businesses-1-15.md` blob `51281205cff8694b964b8df43edb575cf5f3bb71` | 現本文に巡回163（指定`4b8ce6c`）と巡回164の見出し・58行追記を確認。巡回164 commitは存在するが、依頼者申告の画面返信なしに従い作業は未完了扱い。B1 `83ae915`はc851集約に未収載。業務原票・current owner/claim等は返却自身が未取得としている。 |
+| 事業16–50 | `7ce66f390c44ef0bf229213f1c7a091acf9b9473`; `codex/returns/businesses-16-50.md` blob `841fb1f7e6ea4fe5c0f31c0dad3d2dda1a330cc4` | 見出し「本部巡回164」を確認。親`bf1b5c6`からの26行追記を実読。特別5件のcurrent row/key、named owner/claim、業務原票は未取得と記載。c851集約cutoff後着で未収載。 |
+| 事業51–100 | `753dd7bf2c0528c5211cfdfd277cd925687a04c3`; `codex/returns/businesses-51-100.md` blob `84b32c7420c9e36eaeacbb8256ec8e80d59bae96` | 見出し「巡回163相当（巡回164追いつき）」を確認。親`e3a22a8`からの36行追記を実読。B63/86/96/97、B73、全50件item08の原票/owner/claim/locatorは未取得。c851集約cutoff後着で未収載。 |
+| 商業実行 | `61f7e4516dd8daca7bf2280221f5f9a3f3bb3995`; 主文書 `codex/returns/commercial-execution.md` blob `54fb3a972d528205dbb366a8e9c8af12b76b7e35`; handoff `codex/returns/commercial-owner-handoff.md` blob `44c7bafabe98596b5933d038a64a6dcebe1119c0`; division `divisions/commercial-execution.md` blob `7e0ee17f0fa3fd69871cc5e0e1ed500f496a3310` | 見出し「巡回163（巡回164追いつき）」を確認。各文書の追記はtracker/custodian、現担当・公式照合日が未取得とする。ユーザー申告どおり巡回163/164は実行中・未完了。c851集約には親の`78aac67`まで記録。 |
+| CORE | `bd25ad8915b1ef2503b0617d3e578ef3bb919077`; `codex/returns/core.md` blob `300f675604abea2ed51ea7238838aafed563bbe3` | 見出し「巡回164」を確認。親`776e511`からの42行追記を実読。Windows原票11群、custodian/current claim、source/ACL/private transfer未取得、CMD1020 BLOCKEDを維持。c851集約cutoff後着で未収載。 |
+
+### 構築巡回163集約との原典照合
+
+build-out `c851120…` のcommit subjectは`Aggregate patrol 163 latest refs`。`codex/returns/build-out/FINAL-v2.md` blob `6d598f74139a41c51df0b8fe205fd0fec3022e3b`と`codex/sessions/registry.md` blob `54f91e58c55a212f3b20e41a6b9047872da92db4`を実読し、開始時cutoff表と04:52後着表を照合した。集約文書に登録されたrefsは、B1 `4b8ce6c`、B16 `bf1b5c6`、B51 `e3a22a8`、商業`78aac67`、CORE `776e511`。それぞれの当時のpath/blobは各commit treeと一致していた。
+
+ただし、今回の開始時に実測したB1 `83ae915`、B16 `7ce66f3`、B51 `753dd7b`、商業`61f7e45`、CORE `bd25ad8`は集約cutoff後の先端で、c851 FINAL/registryには記録されていない（B1・商業・COREは少なくとも指定の一段前返却まで、B16・B51も前回返却まで）。よって「巡回163集約commitが存在する」ことと「今回の部門最新返却が全件集約済み」は別であり、後者は不一致・未集約と記録する。構築の後続先端が未到着であるため、これ以上のbuild-out完了状態は未確認。これは文書/Git参照の範囲であり業務原票の検証ではない。
+
+### commercial返却内のbuild-out blob参照不一致
+
+commercial `61f7e45`のmain・handoff・division各追記は、build-out `c851120`のFINAL-v2 blobを`54f91e58…`、registry blobを`6d598f74…`と記載している。実際の`c851120` treeではFINAL-v2=`6d598f74139a41c51df0b8fe205fd0fec3022e3b`、registry=`54f91e58c55a212f3b20e41a6b9047872da92db4`であり、3文書に記載された2つのblob割当が逆で一致しない。内容/pathの取り違えを示す文書上の不一致として記録し、業務結果やチェックリスト判定には拡張しない。
+
+判定変更・PASS格上げなし。STOP/HOLD50維持。対外送信なし。未取得は推測で補っていない。
+
+**やりのこしたことは？** B16巡回164・B51巡回163相当の今回検証記録をbuild-outへ反映すること、現先端部門返却5本を含む後続集約の取得・検証が残る。B1巡回164・商業巡回163/164は画面上の完了返信を確認できず未完了扱い。商業のblob参照逆転は返却側の訂正が必要。業務原票、current owner/claim、receipt/audit、CMD1020全ACK、商業tracker/照合日、CORE Windows原票11群は引き続き未取得。
+
+### push前再fetchで到着した部門先端
+
+最終再fetchで各部門refが開始時の検証cutoffより進んでいたため、以下を後着・未検証として記録する。確認したのはcommit metadataとtree path/blobのみで、追加本文は未実読。
+
+| 部門 | 後着commit / parent / subject | path / blob |
+|---|---|---|
+| B1 | `a8634424d6ddd0d1e3feb59e02d3cf0b15a1e273` / parent `83ae9157f748595de562618348437ccb88a582e4` / Patrol165 | `codex/returns/businesses-1-15.md` / `e334e30eb9bce0d1dac9f71776350dcf0152414a` |
+| B16 | `c41b974a07f1a99f01a5976c4750127f8f5ce5be` / parent `7ce66f390c44ef0bf229213f1c7a091acf9b9473` / Patrol165 | `codex/returns/businesses-16-50.md` / `41131b9893cb0a5f8c00741da968af766d452ab3` |
+| B51–100 | `98b782bc1641b062e737e284f2850175b3515cee` / parent `753dd7bf2c0528c5211cfdfd277cd925687a04c3` / Patrol164 | `codex/returns/businesses-51-100.md` / `c5966bd1b451264d97fb1c4d699f298a66f7d81a` |
+| Commercial | `41484e5fba74f0de208d7b9b1bd30e3375863bb9` / parent `61f7e4516dd8daca7bf2280221f5f9a3f3bb3995` / Patrol164 | `codex/returns/commercial-execution.md` / `a507dafd97fab84c1e82e300ebe57c9a26b2569b`; handoff `145793b04d13596ad4e93d52277654da004a8f5e`; division `b7f102e8e6f98ce538009102ef67152692cd60d1` |
+| CORE | `a7e53faafb1ab26a4f425af0a9e846e12ef63264` / parent `bd25ad8915b1ef2503b0617d3e578ef3bb919077` / Patrol165 | `codex/returns/core.md` / `188ccd989a9e14612a641a0692ac85b929e74a5d` |
+
+これら後着先端は、今回の検証対象に対する独立本文検証・c851集約収載確認をしていない。B1巡回164および商業巡回163/164は画面完了を確認していないという依頼時の状態を維持する。commercial `61f`で見つけたblob逆転が後着`41484e5`で訂正されたかも未確認。
