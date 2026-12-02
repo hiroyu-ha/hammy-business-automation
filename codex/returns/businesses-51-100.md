@@ -1449,3 +1449,44 @@ STOP/HOLD50維持。対外送信・応募・投稿・納品なし。定期job変
 ### やりのこしたこと
 
 **やりのこしたことは？** HQ巡回145 cutoffの後にある当部門45a3e5b（巡回146）差分はHQ未検証で、build-out ce00c46にも未集約です。B63/B86/B96/B97のoverlay履歴・正式適用判断・現owner/claim/QA原票、B73の現行spec/ref/adapter/deploy/owner/claim/I-O/受入、B51–B100全50件の最新item08原票は、上表のcustodian roleから未受領・未照合です。個人名custodianと現行原票locatorも未取得です。
+
+## 2026-12-03 — 巡回148 HQ/構築反映＋独立自己点検
+
+### fetchと読了範囲
+
+`git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行し、対象refを `git ls-remote` で照合した。fetch時点の先端はHQ `28ebf4dd780fd6796338a3e04cbb713136de0523`、構築 `ce00c46251a6928554ed91c17983732a714048bc`、自部門 `aa5ab6afad73b7abc1feda56d071e5205144b732`。
+
+| ref | 実読したファイルと範囲 |
+|---|---|
+| HQ `codex/hq-return@28ebf4d…` | `codex/returns/hq.md` の冒頭〜200行を読み、既往の検証・チェックリスト・部門返却の文書範囲を確認。あわせて行875以降の巡回144/145 cutoffs、表、未取得・検証境界を読み直した。 |
+| 構築 `codex/build-out@ce00c46…` | `codex/returns/build-out/FINAL-v2.md` の巡回145集約表・末尾（行620以降）および `codex/sessions/registry.md` の巡回145登録簿末尾を確認。 |
+| 自部門 `codex/businesses-51-100-return@aa5ab6a…` | 巡回147追記を含む返却末尾、B63/B86/B96/B97/B73/全50件 item 08 の原票・custodian・経路表を確認。 |
+
+HQとFINAL-v2は全文再読に至っていない。従ってこの記録は上記範囲の確認に限り、両ファイル全文を読了したとはしない。HQ・構築とも巡回147の新しい検証/集約は実行中との指示で未取得であり、待たずに独立作業を続けた。
+
+### HQ検証cutoffと構築集約cutoff
+
+HQ 28ebf4dの巡回145表はB51 `5a3c8cf4689c43faf234e1102f91bb3bbf358530` / return blob `4a3abbc440bcf197a4fab2beaa28f4e7fb9cf081` を対象としている。HQ所見はv81 snapshotの時点・範囲とHOLD50を確認し、B63/B86/B96/B97の完全overlay履歴・正式適用判断・owner/claim、B73の現行仕様/adapter/deploy、全50件item08を未取得のままとしている。これは返却文書・参照の限定検証であり、外部原票を独立取得した証明ではない。
+
+構築 ce00c46の巡回145表とregistryもB51 `5a3c8cf…` を集約cutoffとしている。従って自部門aa5ab6a（巡回147）は両cutoffより後で、HQ未検証・構築未集約。自部門巡回147追記の記録・role別請求経路は自己点検として保持し、HQ検証済みまたは業務原票取得済みへ格上げしない。
+
+### 未取得原票・custodian role・取得経路の再確認
+
+本巡回ではDrive/APIから新たな原票を取得していない。既存返却に記録された限定取得を新規取得と混同しない。個人名custodianは原票で確認できていないため、以下は依頼対象となる責任roleである。
+
+| 事業 | 必要な未取得証跡 | 持ち主・取得経路 |
+|---|---|---|
+| B63 | v54/v69/v78を含むoverlay全revision/hash、採否decision・適用event ID・正本locator、現owner/doc_convert maintainerのclaim、権利付きI/OとQA/独立受入record | Overlay custodianから履歴・判断台帳・適用eventを取得。HQ/事業owner-ledger custodianが現ownerとmaintainer/QA roleを特定し、許可されたDrive/Gitおよび業務記録から版・ID・hash付きread-only原票を取得。 |
+| B86 | v40 audit、v41/v43 overlayを含む全履歴、正式適用decision、現owner/claim、semantic QAと独立受入 | Overlay custodianがrevision/decision/eventを提示。owner-ledger custodianが現ownerとsemantic QA roleを特定し、正規Drive/QA台帳から取得。 |
+| B96 | v43 index・v26 audit・v34 queueの相互対応、全履歴、18追補の採否/適用判断、現owner/claim、実環境受入record | Matrix/overlay custodianからdecision・audit・queue対応表を取得。owner-ledger custodianが現owner/受入責任roleを特定し、正規実行・受入記録をread-only取得。queue記載のみで適用済みとしない。 |
+| B97 | v50 overlay/research/codeの全revision、採否・適用判断、現owner/claim、private candidate/root acceptance原票 | Overlay custodianとowner-ledger custodianが現owner/acceptance保管roleを特定し、権限付き非公開Drive/Git経路でread-only取得。機微locatorや原票内容は公開repoへ転載しない。 |
+| B73 | 現行仕様全体とexternal `$ref`解決版/hash、adapter repo/ref/commit・deployment hash/status、承認差分、現owner/claim、権利付きI/O、独立acceptance | HQ/事業owner-ledger custodianがowner、spec/API custodian、adapter maintainer、deployment-record owner、claim owner、approverを特定。各担当の正規非公開Drive/Git・配備/受入台帳からread-only取得。既読master本文・研究用資料・古いsnapshot pointerを現行仕様の根拠にしない。 |
+| B51–B100全50件 item 08 | 事業ID別の最新進捗・確認日、canonical record ID/locator・version/hash、次action/責任roleを同一行で裏付ける最新一次記録 | HQ/portfolio owner-ledger custodianが現owner rosterと各status source custodianを特定。各事業owner/record custodianが更新日時付きrecordをread-only提出。v81 JSON（as-of 2026-11-28）の50行や `next_concrete_action` は現況原票の代用にしない。個別に未受領のIDは未取得のまま残す。 |
+
+既記録の経路は、B63 v54/v78、B86 v41/audit v40、B96 v43/audit v26/queue v34、B97 v50等の直接Drive locatorとsnapshot pointerの限定取得、B73 master本文取得と仕様検索の不一致、50行snapshotの確認である。これらは完全revision履歴・正式採否・現owner/claim・最新item08の受領を意味しない。前回の限定検索で結果がなかったことも不存在証明ではない。今巡回で新たな取得失敗を試したわけではない。
+
+STOP・HOLD50維持。対外送信なし。定期jobの変更・新規作成・実行・再送なし。商業実行・本番配備・判定変更・PASS格上げなし。公開返却へ顧客/個人/案件の非公開情報を追加していない。
+
+### やりのこしたこと
+
+**やりのこしたことは？** HQとFINAL-v2の全文読了が未了です。HQ巡回147検証・構築巡回147集約は未取得であり、巡回147返却aa5ab6aも今回のHQ検証・構築集約の対象外です。B63/B86/B96/B97のoverlay全履歴・適用判断・owner/claim/QA原票、B73現行仕様/ref/adapter/deployment/owner/claim/I-O/受入、全50事業の最新item08一次記録は責任roleから未受領・未照合です。実名custodianと一部の現行正規locatorも未特定です。
