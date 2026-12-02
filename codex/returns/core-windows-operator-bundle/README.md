@@ -2,7 +2,7 @@
 
 Prepared 2026-12-02 from the fetched handover and kit revisions below. This is a procedure and blank return format only. **No Windows originals have been received or generated in this task.** All 11 required groups remain **Not retrieved** until the owner-side operator supplies evidence through the authorized regular channel.
 
-This directory is the self-contained handoff bundle: `windows-operator-pack.md` is copied verbatim from the pinned feature tip, `windows-kit/` contains the matching eight scripts, original kit README, and kit manifest template from the pinned build-out tip, and this README adds the ordered invocation guide, group-level return template, and HQ intake checklist. The operator-facing summary template below is for the consolidated return; `windows-kit/manifest-template.csv` remains the collector's per-file collection log. Use both where appropriate.
+This directory is the self-contained handoff bundle: `windows-operator-pack.md` is copied verbatim from the pinned feature tip, `windows-kit/` contains the matching eight scripts, original kit README, and kit manifest template from the pinned build-out tip, and this README adds the ordered invocation guide, group-level return template, and HQ intake checklist. The operator-facing summary template below is for the consolidated return; `windows-kit/manifest-template.csv` remains the collector's per-file collection log. HQ can record receipt checks in [hq-intake-manifest-template.csv](hq-intake-manifest-template.csv). Use the applicable templates together.
 
 ## Pinned sources and kit contents
 
@@ -96,10 +96,10 @@ At each step, record errors exactly in the private receipt. Do not retry by star
 
 ## Return format for the Windows operator
 
-Return via the authorized regular/private channel. One manifest row per original file; repeat the group ID when one group has multiple files. For missing files, leave source path/hash/size blank and set status to `not retrieved`. Keep exact paths and raw content out of the public repository.
+Return via the authorized regular/private channel. One manifest row per original file; repeat the group ID when one group has multiple files. `operator_retrieved_datetime_utc` means when the owner-side operator retrieved the source record; it is not the time HQ received the bundle or the Git commit time. For a true static source asset with no execution run, label run/cycle `N/A — static source` with its artifact kind; do not leave the field ambiguously blank. For missing files, leave source path/hash/size blank and set status to `not retrieved`. Keep exact paths and raw content out of the public repository.
 
 ```csv
-record_group,record_name,source_location_local,retrieved_datetime_utc,run_or_cycle_id,sha256,bytes,collector_script,comparison_target,comparison_result,status,notes
+record_group,record_name,source_location_local,operator_retrieved_datetime_utc,run_or_cycle_id,sha256,bytes,collector_script,comparison_target,comparison_result,status,notes
 1,S01 deployment manifest,,,,,,,,,,not retrieved,
 2,stage0_runs cycle 1,,,,,,,,,,not retrieved,
 2,stage0_runs cycle 2,,,,,,,,,,not retrieved,
@@ -126,7 +126,7 @@ record_group,record_name,source_location_local,retrieved_datetime_utc,run_or_cyc
 11,per-file retrieval metadata,,,,,,,,,,not retrieved,
 ```
 
-For each received file, provide retrieval time as ISO 8601 UTC with `Z` or explicit `+00:00`, the source run/cycle ID, SHA-256 of the preserved original bytes, byte size, and retrieval status. Do not hash a reformatted/exported copy in place of the original. A generated manifest is metadata, not the source record itself. This format starts with all originals **Not retrieved**; change a row only after the file is actually obtained.
+For each received file, provide operator retrieval time as ISO 8601 UTC with `Z` or explicit `+00:00`, the source run/cycle ID (or explicit N/A reason for static sources), SHA-256 of the preserved original bytes, byte size, and retrieval status. Do not hash a reformatted/exported copy in place of the original. A generated manifest is metadata, not the source record itself. This format starts with all originals **Not retrieved**; change a row only after the file is actually obtained.
 
 ## HQ intake checklist (read-only receipt and hash verification)
 
@@ -136,6 +136,7 @@ HQ performs this only after a private return arrives. It does not approve deploy
 
 - [ ] Receive in the authorized private channel; do not request or copy raw customer/personal/case data into this public repository.
 - [ ] Record receipt datetime UTC, receiving role, channel/reference, package name, and package byte size in the private intake record. Do not publish identities, local paths, customer values, or secrets.
+- [ ] Keep separate `operator_retrieved_datetime_utc` (source acquisition) and `hq_received_datetime_utc` (package arrival). A Git commit timestamp or exercise-fetch timestamp is not the original acquisition time; never substitute one for the other.
 - [ ] If a container/archive is supplied, calculate its SHA-256 before extraction; extract a copy into restricted storage without executing contents. Preserve the received archive unchanged.
 - [ ] Inventory every file and compare it with the operator's manifest. Record missing, extra, duplicate, unreadable, or path-colliding entries. No silent renaming or re-encoding.
 
@@ -150,6 +151,7 @@ HQ performs this only after a private return arrives. It does not approve deploy
 ### C. Retrieval time and run/cycle linkage
 
 - [ ] Check every row has retrieval datetime in UTC, nonempty run/cycle association where applicable, source filename/location in the private record, SHA-256, byte size, and collector or retrieval method.
+- [ ] For a static source/code/document, explicitly record `run_cycle_status=not_applicable_static_source` and artifact kind. A blank run/cycle field is not equivalent to N/A. For execution/test output, require its actual run/test ID and execution/retrieval time; an embedded source timestamp alone does not identify the output's run.
 - [ ] For claim/owner or other non-file records, preserve the source-system export or authorized channel receipt as a file in restricted storage before hashing. If policy forbids a file export/hash, record that limitation and leave the item **Unable to verify** rather than inventing a file hash.
 - [ ] Confirm all same-run bundles share one run ID: especially queue data/traceback/deployed source/schema; verifier source/version/issuer log; verify issues/collection JSON/event-Action evidence.
 - [ ] For natural cycles, compare stage0 run IDs and recorded boundaries with the event-log time windows. Inspect the source event schema and documented ID mapping; distinguish time-triggered natural instances from manual/forced starts. If this cannot be established from original logs, mark **Unable to verify**.
@@ -169,3 +171,5 @@ HQ performs this only after a private return arrives. It does not approve deploy
 ## Current receipt state
 
 No Windows originals arrived in the workspace for this update. The blank rows above remain **Not retrieved**; no source paths, run IDs, timestamps, local owner identities, or file hashes have been invented. The collection scripts remain unexecuted. No machine/job change or external message was made.
+
+HQ's paper exercise of the fixed-tree diagnostic assets is recorded separately in [core-intake-dry-run-20261202.md](../core-intake-dry-run-20261202.md). It verifies the archived assets against their pinned manifest/tree only and does not mark any Windows original retrieved.
