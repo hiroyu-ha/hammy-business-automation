@@ -355,3 +355,27 @@ latestはpeekが返した最新表示で、全発火を網羅するとは限ら�
 ### 巡回157・作業中の7 ID再照会（2026-12-03 03:44 JST相当）
 
 7 exact IDをread-onlyで再照会。7件とも `Action completed.` のみで詳細payloadなし。今回も状態・周期・latest run・当日発火結果を取得できない。過去peek値を現在値として使わない。発火なしとは判断しない。全run history、delivery/recipient receipt、settings audit、宛先側重複・拒否auditは未取得。必要な取得画面は巡回155/156節の各ID別リストと同じ。ジョブの設定操作・手動実行なし。
+
+## 巡回158 — 2026-12-03 03:58 JSTのread-only再照会
+
+既存7 exact IDを各1回peek。全7応答が `Action completed.` のみで、設定/run構造化情報なし。enabled状態・周期・latest run・当日発火結果はこの照会では確認不能。発火なしとは解釈しない。各IDごとの必要な詳細画面・全run history・delivery receipt・設定監査・宛先側key重複監査は巡回155節の取得欄を参照。設定操作なし。
+
+## 巡回158 — 2026-12-03 03:58 JST相当の再照会
+
+既存7 exact IDへの個別read-only peekは全て`Action completed.`のみで、構造化設定/run情報を返さなかった。現在状態・周期・latest run・当日発火/結果は確認不能。古いpeek値を現在値として扱わず、発火なしとも判断しない。全run history、delivery detailとrecipient receipt、設定監査、宛先側重複・拒否auditは未取得。必要な各管理画面項目は巡回155節のID別取得物を参照。ジョブ変更なし。
+
+## B1巡回158返却に記録された追加latest-only peek
+
+出典: `codex/businesses-1-15-return@60cbf4497d512d9886292ae83fc63e029f702d5a`、`codex/returns/businesses-1-15.md` blob `48f9e869d5ef3658c393336e76ecaaa54bd3a0e1`。返却は「2026-12-03約04:00 JST」の既存7 exact ID read-only peekを報告する。当セッションの03:58 JST照会（詳細応答なし）とは別出典で、以下は部門返却に記載された状態である。
+
+| exact ID | 返却記載の状態・次回予定 (JST) | latest run / status / scheduled→completed (UTC) | 不足 |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | enabled・active / 12-03 09:00 | `c3b5b8f2-3ffc-8331-b861-48f003a4fccc` / completed / 12-02 12:00→12:01:52Z | delivery unknown、全履歴/receipt/宛先監査なし |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | enabled・active / 12-03 04:09:49 | `efa67af2-01ec-832b-9b5c-009f4b1d2ae6` / completed / 12-02 18:09:49→18:16:34Z | 04:09枠は次回予定。全履歴/receiptなし |
+| `6b0637c0d84c81918b39426079e2bdbe` | disabled・finished / 次回なし | `5159a553-8018-8332-a65a-06faa58a1a75` / completed / 11-30 14:00→14:07:57Z | 無効化/終了audit・全履歴なし |
+| `6b0613a89ce081918c5eafe9357893c6` | enabled・active / 12-03 09:30 | `b45aece3-3484-8326-811a-2f88f4592fda` / completed / 12-02 12:30→12:37:07Z | delivery unknown、全履歴/recipient照合なし |
+| `Automation_ef584e3760788191bc70294b263500b4` | enabled・active / 12-03 08:00 | `22178f02-ec7c-832b-badd-2929b36229ec` / completed / 12-01 23:00→23:07:45Z | delivery unknown、全履歴/recipient照合なし |
+| `6b05ba93e590819189c44d2e0b766710` | enabled・active / 12-03 09:00 | `38266c06-2bec-832b-8776-73ec72620f1c` / completed / 12-02 12:00→12:00:16Z | delivery unknown、全履歴/recipient照合なし |
+| `6b05900f418481918dd2d08bec65ef5a` | enabled・active / 12-03 04:45 | `e2b5620f-13fc-8326-9045-dfe2de5250a3` / completed / 12-02 18:45→18:48:13Z | 04:45枠は次回予定。全履歴/receiptなし |
+
+返却記載ではlatest result/run IDが一致し、`requires_user_action=false`、`is_failure_message=false`。これらのflagは業務成功、送達、recipient受領、重複なしの証明ではない。全件delivery unknown。全run history、設定/無効化監査、destination/status/time/receipt ID、recipient receipt/message ID、宛先側stable business/idempotency keyによる適用/重複/拒否照合は未取得。従って安定、全件発火、重複なしは認定しない。ジョブ操作なし。

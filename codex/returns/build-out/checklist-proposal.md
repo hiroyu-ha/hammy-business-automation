@@ -344,3 +344,19 @@ CORE `805e49c`の受入様式再点検は記録要件を具体化したもの。
 ### 巡回157・追加到着分
 
 再fetch後の最新部門先端はregistry末尾の追補表に記録。新返却はいずれも自己点検/取得経路記録で、原業務証跡の未取得を閉じていない。HQ `7e5b03c…`の限定検証とbuild-out `a626959…`の収載cutoffを新先端へ延長しない。参照本体 `feat@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`からの判定差0件、PASS格上げ0件。STOP/HOLD50維持。
+
+## 巡回158同期
+
+参照本体 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。HQ巡回157 `0378f021…`は旧cutoffの文書/Git参照を限定検証した記録。新しいB1 `63b661c4…`・B16 `b2e9d42c…`・CORE `cc897b15…`をHQ検証済みと扱わない。事業51–100は巡回156返却を最新完了として維持。商業`f66c5ac…`を最新完了返却とし、後続Git tip `07dec92…`は実画面上の巡回157未完了指示に従い完了扱いせず、判定根拠へ使わない。判定変更0件、PASS格上げ0件。STOP/HOLD50維持。
+
+## 巡回158同期
+
+チェックリスト本体 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` と同じ判定を維持。HQ巡回158 `1109531b…`はbuild-out `14026dd…`と旧部門cutoffの限定文書/Git照合であり、業務原票の検証ではない。作業中到着のB16 `8eaeb93…`・B51 `ad2eeab…`はHQ cutoff後着で未検証。商業のlatest completeは指示どおり`f66c5ac…`、Git tip `07dec92…`は実画面で未完了との情報に従い完了扱いしない。判定変更0件、PASS格上げ0件。STOP/HOLD50維持。
+
+### HQ巡回158 cutoff補足
+
+HQ `1109531b…`はB1 `63b661…`とCORE `cc897b…`の文書/Git参照を含むが、現業原票の認定ではない。B16 `8eaeb93…`とB51 `ad2eeab…`はHQ追補でcutoff後着・未検証。商業Git tip `07dec92…`は実画面の未完了観測に基づき完了扱いせず、latest complete `f66c5ac…`を維持する。本体判定同期、判定変更/PASS格上げなし。
+
+### 巡回158最終ref・ジョブ観測追補
+
+最終fetchでB1 `60cbf449…`とCORE `bac3343c…`が到着。HQ `1109531…`/build-out `14026dd…`後着で、判定変更/PASS格上げの根拠にしない。B1返却のlatest-only job peekは出典付きで台帳に記録するが、全run履歴・receipt・宛先側重複auditがなく、チェックリスト判定の変更なし。本体 `feat@7c5bc367…`同期、STOP/HOLD50維持。

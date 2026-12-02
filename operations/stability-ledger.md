@@ -512,3 +512,24 @@ The seven-day window still needs six more consecutive daily records, actual deli
 - **重複/配信:** 宛先側key照合・delivery receipt・settings audit未取得。
 - **復旧/変更:** 復旧状態は本照会から不明。作成・変更・再有効化・実行・再送なし。STOP/HOLD50維持、対外送信なし。
 - **安定判定:** run証跡なしのため本日を安定日として数えない。7日連続記録未成立。
+### 2026-12-03 03:58 JST — 巡回158・既存7 job再照会
+
+- **実測:** 既存7 exact IDをread-onlyで個別peek。すべて `Action completed.` のみで詳細状態/runデータは返らなかった。前回peekを現在値とみなしていない。
+- **当日発火/結果:** 確認不能。発火なしとは扱わない。既存ID管理画面の全run history（予定row/run ID/start/end/status/result）が必要。
+- **重複/receipt:** 宛先業務key/idempotency keyによる照合未実施。delivery receipt、recipient受領、settings audit未取得。
+- **復旧/変更:** 応答から復旧有無は不明。job作成・変更・再有効化・実行・再送なし。STOP/HOLD50維持、対外送信なし。
+- **7日判定:** 当日run証跡が確認できず、安定日として数えない。7日連続記録未成立。
+### 2026-12-03 03:58 JST相当 — 巡回158・ジョブ状態照会
+
+- **実測:** 既存7 exact IDをread-onlyで照会。全件`Action completed.`のみで設定/実行詳細を得られず、当日の実状態は確認不能。過去peekは本日現在値として再利用していない。
+- **発火・結果:** 当日runの有無・ID・結果は確認不能。発火なしとは記録しない。各IDの管理画面全run history（予定行、run ID、開始/終了、status/result）が必要。
+- **重複・receipt:** 宛先側業務key照合、delivery receipt、recipient receipt、設定監査は未取得。
+- **復旧・変更:** 復旧有無も照会からは不明。ジョブ作成・変更・再有効化・実行・再送なし。STOP/HOLD50維持、対外送信なし。
+- **7日判定:** run実測なしのため安定日として数えない。7日連続記録は未成立。
+### 2026-12-03 約04:00 JST — B1巡回158返却内のjob peek（部門記録）
+
+- **出典/帰属:** `businesses-1-15-return@60cbf4497d512d9886292ae83fc63e029f702d5a` / `businesses-1-15.md` blob `48f9e869d5ef3658c393336e76ecaaa54bd3a0e1` は、部門接続面から既存7 exact IDをread-only照会したと記録。これは部門返却内の記録で、当セッションの03:58 JST peek（詳細応答なし）とは別出典。
+- **表示:** 6件enabled/active、1件finished/disabled。記載された各latest run/resultはcompleted表示、failure messageなし。次回予定と各run ID/時刻はjobs-dossierのB1巡回158表を参照。latest-only表示。
+- **発火/配信/重複:** 全当日発火数を網羅しない。deliveryは全件unknown。recipient receiptとrun ID+業務keyによる宛先側重複照合なし。全履歴・settings audit未取得。
+- **復旧/変更:** この表だけでは復旧履歴は分からない。jobの作成・変更・再有効化・実行・再送なし。
+- **安定判定:** latest-onlyの部門記録で、全履歴・receipt・重複照合が揃わない。安定日とは認定しない。7日連続記録未成立。STOP/HOLD50維持、対外送信なし。
