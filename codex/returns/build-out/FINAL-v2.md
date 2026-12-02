@@ -889,3 +889,29 @@ HQの最新返却は `e2d5b7e` で、記録した検証cutoffはbuild-out `e6391
 CORE branchはさらに `805e49cb091d439e5bd273324fde4a9a38aa2a77`（03:10:31 JST、`codex/returns/core.md` blob `6a536a747a07ba12db4ea79e5cb8251ae64b9e77`）へ進み、追記30行を実読した。追記は過去HQ巡回126の文書/様式所見とbuild-out巡回153集約を再点検し、1/3/7/10群の受入基準を明文化している。全Windows原票11群未取得、CMD1020 BLOCKEDを保持。実機証跡の取得や合格判定ではない。HQ `ce77a27`（03:07:12 JST）とbuild-out `df9d1ff`（03:09:42 JST）より後着のため、最新CORE返却はHQ未検証・build-out未集約。CORE `1b811c5`までの限定path/blob照合を新tipへ延長しない。
 
 最終後着後も判定変更/PASS格上げなし。STOP/HOLD50維持。残件に、最新CORE返却のHQ独立文書検証とbuild-out集約、および原票11群の許可付きprivate受領・file単位照合を追加する。
+
+## 巡回155 集約（2026-12-03 JST）
+
+開始時 `git ls-remote` とfetch後の実先端を登録簿に記録。HQは `ce77a27e180f081bf45f6895f0bd6cd4011571b3` のまま（巡回153限定Git照合。巡回154は未着）。部門返却はHQ検証済みとして扱わない。
+
+- **事業1–15:** `codex/businesses-1-15-return@5a73b552680e4c4c72df0edf4f946078c6476c4c`、返却blob `0abdbfb45430cb1c4921ca260754448cf5d45830`。巡回155追記はHQ ce77と前回build-out cutoffとの文書参照照合、clarify項目4に訂正commitなし、B04/B06 owner・claim・注文→受領原票、job全履歴/receipt/audit/宛先重複、CMD1020全ACKと保存先検索が未取得であることを詳述。自己点検であり、これらの原票取得ではない。
+- **事業16–50:** `@8b5908ba104e0902e2cad7937d4743f37607e515`、blob `7220e196416ac138672197be0429537b2285f863`。開始時先端は指定SHAと一致。HQ未検証として記録維持。
+- **事業51–100:** 指定e564816の後、fetch時点で `@075fb82a9381083f806af14b1ec7ebe3ca1d763c`、blob `882eff51669608776ce9b801e5e515179c934420`（巡回154）が到着。返却はB63/B86/B96/B97の全履歴・適用判断・owner/claim/QA、B73の現行仕様/deploy/claim/I/O/受入、全50件の最新item08一次記録と実名custodian/locatorを未取得とし、HOLD50を維持。HQ ce77検証後着で未検証。
+- **商業実行:** `@c41b6d2717a93082d0bdbfc7132874ee4f39031b`、返却3ファイルのblobはregistry記載どおり。正規trackerの名称・所在・担当側の最新照合日は未取得。
+- **CORE:** 指定先端 `@0afc057acf098aa69edf44da4f58f91d3dbbfff8`、blob `df9f63c672bd49423b95aefa1b504c87ae55eb19`。原票群ごとの到達条件・custodian/権限・読み取り専用取得ゲートを追記。Windows実機原票11群は全て未取得、CMD1020 BLOCKED。HQ ce77検証後着。
+- **clarify:** `@d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / `5fdb5184cf707299728e1dd0c491df254c274f7a`。訂正commitなし、項目4矛盾継続。
+
+### ジョブ・安定記録の当日再確認
+
+2026-12-03 03:24 JST相当の照会で、既存7 exact IDそれぞれにread-only peekを試行した。応答は全件とも `Action completed.` のみで、ID・設定・run詳細を含む構造化データは返らなかった。従ってこの回に確認できた現在状態、当日発火・結果は**なし（照会結果から確認不能）**であり、前回peek値を本日実測として再掲しない。照会不能は発火なしの証明ではない。全7件の最新の具体値は `jobs-dossier.md` の03:07/03:10 JST記録を参照するが、現在値として更新していない。7日連続安定記録は未成立。
+
+チェックリスト提案は `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` の判定へ同期。今回判定変更/PASS格上げなし。STOP/HOLD50維持。定期jobの新規作成・変更・再有効化なし。対外送信なし。
+
+### 未取得・未成立（継続）
+
+- 各部門の現owner/claimおよび個別の業務一次原票。B04/B06の受付・注文から受領、B20の本番追記方式、B35/44受付I/O、B41/45状態、B73現行仕様とclaim等は各custodianの原票が必要。
+- Windows実機原票11群。COREの運用者が許可された実機で読み取り専用回収を実施し、日時・run/周期・hashを付けて返却する必要がある。CMD1020 BLOCKEDを維持。
+- 既存7 jobの現在状態と当日runの確定、全run履歴、delivery receipt、設定監査、宛先側重複照合。必要取得物は各既存IDの管理画面の設定（有効状態/TZ/周期/変更履歴）、全run history（予定時刻・run ID・開始/終了・status/result）、delivery detail（宛先/status/時刻/receipt ID）、recipient receipt/message ID、および宛先適用audit（run IDと業務key/idempotency keyによる重複・拒否の区別）。今回peek API応答は詳細なし。
+- 商業追跡表の正規名称・所在・最新照合日。商業担当が正規trackerの参照情報と照合記録を提示する必要がある（案件内容は公開repoへ置かない）。
+- clarify返却02項目4の矛盾。作成者が訂正commitをpushし、修正後全文と対象path diffを確認する必要がある。
+- 7日連続の日次実測、レーン切替・後継HQ受入、旧チャットの保管。時間経過と本部/後継HQの実記録が必要。

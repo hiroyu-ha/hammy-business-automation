@@ -327,3 +327,19 @@ latestはpeekが返した最新表示で、全発火を網羅するとは限ら�
 7 exact IDを個別read-only peek。6件active/enabled、11月集中job 1件finished/disabled。latest run/result IDは各IDで一致し、表示completed・failure=false、delivery unknown。前回記録からrun IDは不変。12/03最新表示は51–100 `89004674-3684-8320-8d9f-7b65f5e558ff`（02:09:49 JST scheduled）および15事業収益化 `e98a0050-1228-832f-bf0d-49e3fd681d4e`（02:45 scheduled）。
 
 **未解決の表示:** 51–100のpeekは `next_run_time=2026-12-03 03:09:49 JST` を返したが、03:10観測時点ではその時刻が過ぎており、latest runは02:09枠のまま。03:09枠の発火・結果は今回のlatest-only peekに現れない。予定時刻の期限超過を実発火/失敗/未発火のどれとも解釈しない。確定に必要なのはそのjob IDの管理画面の全run historyで、03:09:49 scheduled row、run ID、start/end、status/result、更新されたnext runを同一画面で確認すること。delivery receipt、settings audit、宛先側重複照合も未取得。job操作なし。
+
+## 巡回155 — 2026-12-03 03:24 JSTの再照会結果
+
+既存7 exact ID（下記表）にread-only `automations_peek(jawbone_id)`を各1回試行したが、全応答が `Action completed.` のみで、構造化されたautomation/run情報が返らなかった。従って本時点のenabled状態・周期・latest run/result・当日発火数は取得不能であり、既存値を現在値として更新しない。この結果は発火が無かったことを示さない。新規作成、再有効化、改名、変更、手動実行、再送はしていない。
+
+| ID | 今回確認できたこと | まだ足りないもの／閉じるための管理画面取得物 |
+|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | ID照会を試行。値なし。 | タスク詳細のID・enabled・TZ・全周期・next run・設定監査、run history全行、delivery detailのdestination/status/time/receipt ID、宛先receiptと重複適用audit。 |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | ID照会を試行。値なし。 | 同上。特に予定時刻を過ぎたrunの予定行・run ID・start/end・resultを全履歴画面で取得。 |
+| `6b0637c0d84c81918b39426079e2bdbe` | ID照会を試行。値なし。 | タスク詳細のfinished/disabled状態、UNTIL/周期、無効化日時・操作者のsettings audit、全run history、delivery receipt。状態変更はしない。 |
+| `6b0613a89ce081918c5eafe9357893c6` | ID照会を試行。値なし。 | タスク詳細・全run history・delivery/recipient receipt・設定監査・宛先側重複audit。 |
+| `Automation_ef584e3760788191bc70294b263500b4` | ID照会を試行。値なし。 | タスク詳細・全run history・delivery/recipient receipt・設定監査・宛先側重複audit。 |
+| `6b05ba93e590819189c44d2e0b766710` | ID照会を試行。値なし。 | タスク詳細・全run history・delivery/recipient receipt・設定監査・宛先側重複audit。 |
+| `6b05900f418481918dd2d08bec65ef5a` | ID照会を試行。値なし。 | タスク詳細・全run history・delivery/recipient receipt・設定監査・宛先側重複audit。 |
+
+最終の具体値が実測できた記録は本台帳の03:07/03:10 JST各節に限る（6件enabled・1件finished/disabled、各latest表示等）。これは03:24現在値として再認定しない。run IDごとの宛先側業務key/idempotency key結合auditがないため重複は未確認。receiptとsettings auditも未取得。

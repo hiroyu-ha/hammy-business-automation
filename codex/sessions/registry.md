@@ -894,3 +894,22 @@ HQ `ce77a27`が読んだ時点より後着のB1/B16/B51/商業返却はHQ独立�
 ### CORE巡回153の最終後着（03:10:31 JST）
 
 最終ref照合でCOREが `805e49cb091d439e5bd273324fde4a9a38aa2a77`（親 `1b811c5a4a4e98a5975ba80a629cba2293026356`、03:10:31 JST）へ進んだことを確認し、追記30行を実読。`codex/returns/core.md` blobは `6a536a747a07ba12db4ea79e5cb8251ae64b9e77`。内容はHQ巡回126/過去build-out cutoffとの記録照合、群1/3/7/10受入条件の明確化、全11群未取得・CMD1020 BLOCKEDの維持。これはCORE自己記録で、HQ `ce77a27`（03:07:12）やbuild-out `df9d1ff`（03:09:42）の後着。新CORE本文はHQ未検証・build-out未集約、実機原票の到着証拠ではない。STOP/HOLD50維持。
+
+## 巡回155 — 再fetch後の到着返却（2026-12-03 JST）
+
+開始時 `git ls-remote origin` と全branch fetchの後にrefを再確認。取得済み先端:
+
+| 対象 | 最新先端 | 返却path / blob | 確認範囲・HQ検証との関係 |
+|---|---|---|---|
+| 経営HQ | `ce77a27e180f081bf45f6895f0bd6cd4011571b3` | `codex/returns/hq.md` / `3b8f8c6ae1513b6256a3cd41bfdef51011b88bec` | 巡回153の限定Git参照照合。巡回154の新検証は開始時点で未着。 |
+| 事業1–15 | `5a73b552680e4c4c72df0edf4f946078c6476c4c` | `codex/returns/businesses-1-15.md` / `0abdbfb45430cb1c4921ca260754448cf5d45830` | 巡回155自己点検。HQのce77検証後着で、HQ検証対象外。 |
+| 事業16–50 | `8b5908ba104e0902e2cad7937d4743f37607e515` | `codex/returns/businesses-16-50.md` / `7220e196416ac138672197be0429537b2285f863` | 指定先端と一致。HQ検証範囲外の部門返却として維持。 |
+| 事業51–100 | `075fb82a9381083f806af14b1ec7ebe3ca1d763c` | `codex/returns/businesses-51-100.md` / `882eff51669608776ce9b801e5e515179c934420` | 指定e564816後に巡回154自己点検が到着。HQ ce77検証後着、HQ検証対象外。HOLD50維持。 |
+| 商業実行 | `c41b6d2717a93082d0bdbfc7132874ee4f39031b` | `commercial-execution.md` / `6d5be52d709949cf0087ae8d2f9c3e71c3e469dc`; `commercial-owner-handoff.md` / `020249f0df1cc72a4f424faa57a47e0ebf60b975`; division / `43afb8edcc6cb54aef97f6df04757b08424ee9ff` | 指定先端と一致。tracker/最新照合日未取得。 |
+| CORE | `0afc057acf098aa69edf44da4f58f91d3dbbfff8` | `codex/returns/core.md` / `df9f63c672bd49423b95aefa1b504c87ae55eb19` | 巡回154追記。HQ ce77検証後着、HQ検証対象外。Windows原票11群未取得、CMD1020 BLOCKED。 |
+| clarify | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | `codex/returns/02-history-jobs-cmd1020.md` / `5fdb5184cf707299728e1dd0c491df254c274f7a` | 先端・blob不変。訂正commitなし。本文のtip確認事実と末尾未取得行の矛盾は未解消。 |
+| 引継ぎ本体 | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | acceptance checklist | 提案は本体判定へ同期、今回の変更・PASS格上げなし。 |
+
+**HQ cutoff:** ce77の巡回153記録はbuild-out `ffa98c9…`と当時登録された参照SHA/path/blobの限定的な文書検証。後着B1 `0107733…`・CORE `0afc057…`、今回確認したB1 `5a73b55…`・B51 `075fb82…`はその検証後の返却で、HQ検証済みではない。B16・商業の現先端も業務原票や現claimをHQが確認したことを意味しない。HQ巡回154の結果は開始時点で未着だった。
+
+B1/B51の返却要旨はFINAL-v2を参照。いずれも自己点検の記録であり、未取得の業務一次原票を取得した証拠ではない。STOP/HOLD50維持、対外送信なし、job変更なし、判定変更/PASS格上げなし。

@@ -482,3 +482,11 @@ The seven-day window still needs six more consecutive daily records, actual deli
 - **重複/配信:** 宛先側業務key/idempotency keyによる独立照合なしで重複未確認。receiptとsettings audit未取得。
 - **復旧/変更:** peekでは復旧イベントを判定できず未確認。jobの新設・再有効化・変更・実行・再送なし。
 - **安定判定:** 同日内記録で7日連続証跡は未成立。安定と認定しない。STOP/HOLD50維持、対外送信なし。
+### 2026-12-03 03:24 JST — 巡回155・当日再照会（取得不能）
+
+- **入力/実測:** 既存7 exact job IDそれぞれをread-only peekで再照会。全7応答とも `Action completed.` のみで、IDに対応する設定/runデータは返らなかった。よってこの時刻にジョブ状態やrun結果を実測できていない。直前の03:07/03:10記録を現在値として流用していない。
+- **発火/結果:** 当日発火の有無・run ID・結果はいずれもこの照会では確認不能。発火なしとは記録しない。確定には各IDの管理画面の全run history（scheduled row、run ID、開始/終了、status/result）が必要。
+- **重複:** 未確認。run IDに紐づく宛先側の業務key/idempotency key適用監査が未取得。
+- **配信/復旧:** receipt・宛先受領・設定auditは未取得。今回の応答では復旧イベントも確認できないため、復旧の有無は未確認。
+- **変更:** job作成・再有効化・改名・設定変更・手動実行・再送なし。STOP/HOLD50維持、対外送信なし。
+- **7日判定:** 本日の照会不能記録は安定日の証拠とならない。7日連続記録は未成立、「安定」と認定しない。

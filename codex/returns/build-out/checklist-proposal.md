@@ -328,3 +328,7 @@ HQ `ce77a27`はbuild-out `ffa98c9`と当時登録済みrefの限定Git照合。�
 ### CORE最終後着の状態（巡回153）
 
 CORE `805e49c`の受入様式再点検は記録要件を具体化したもの。Windows原票11群は未取得、CMD1020 BLOCKED。HQ `ce77a27`・build-out `df9d1ff`の後着で、HQ検証済み・集約済みの原票証拠とは扱わない。判定変更/PASS格上げなし。STOP/HOLD50維持。
+
+## 巡回155同期
+
+参照本体: `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。今回追加されたB1 `5a73b552…`、B51 `075fb82a…`、CORE `0afc057a…`の返却は自己点検・文書記録で、未取得の業務原典を閉じていない。HQ `ce77a27…`の限定Git照合cutoff後の返却はHQ検証済みとしない。判定変更0件、PASS格上げ0件。本提案の判定は本体と同一に維持する。STOP/HOLD50維持。
