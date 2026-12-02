@@ -490,3 +490,11 @@ The seven-day window still needs six more consecutive daily records, actual deli
 - **配信/復旧:** receipt・宛先受領・設定auditは未取得。今回の応答では復旧イベントも確認できないため、復旧の有無は未確認。
 - **変更:** job作成・再有効化・改名・設定変更・手動実行・再送なし。STOP/HOLD50維持、対外送信なし。
 - **7日判定:** 本日の照会不能記録は安定日の証拠とならない。7日連続記録は未成立、「安定」と認定しない。
+### 2026-12-03 03:35 JST — 巡回156・7 ID再照会（詳細取得不能）
+
+- **入力/実測:** 既存7 exact IDへ個別read-only peek。全応答が `Action completed.` のみで構造化状態を返さず、現在の有効状態・周期・最新runは確認不能。03:07/03:10の古い値は再利用していない。
+- **当日発火と結果:** 照会からは発火・結果とも確認不能。発火なしとは断定しない。各IDの管理画面の全run history（scheduled行、run ID、開始/終了、status/result）が必要。
+- **重複:** 未確認。宛先側のrun IDと業務key/idempotency keyを結ぶ適用・重複監査が必要。
+- **配信/復旧:** delivery receipt・recipient受領・settings audit未取得。復旧の有無もこのpeekでは観測できず未確認。
+- **変更:** 新規作成・再有効化・変更・改名・手動実行・再送なし。STOP/HOLD50維持、対外送信なし。
+- **7日判定:** 本日は状態/run証跡を取れておらず、安定日として数えない。7日連続記録は未成立。

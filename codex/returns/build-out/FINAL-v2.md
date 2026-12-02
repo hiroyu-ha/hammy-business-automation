@@ -915,3 +915,25 @@ CORE branchはさらに `805e49cb091d439e5bd273324fde4a9a38aa2a77`（03:10:31 JS
 - 商業追跡表の正規名称・所在・最新照合日。商業担当が正規trackerの参照情報と照合記録を提示する必要がある（案件内容は公開repoへ置かない）。
 - clarify返却02項目4の矛盾。作成者が訂正commitをpushし、修正後全文と対象path diffを確認する必要がある。
 - 7日連続の日次実測、レーン切替・後継HQ受入、旧チャットの保管。時間経過と本部/後継HQの実記録が必要。
+
+## 巡回156 集約（2026-12-03 JST）
+
+開始時の`ls-remote`・fetchでbuild-out `339f1359567f915ec4994a33306804bb3ece2e8e`、HQ `7e5b03c47dc968ac9bdda7e600a9304b50d64c1d`、5部門の先端を再照合。各返却本文・Git差分を実読し、path/blobはregistryに記録。
+
+- **経営HQ `7e5b03c…` / blob `acf5ae7…`:** 巡回155独立検証。初回の参照照合cutoffはbuild-out `00812b0…`。後段追補はbuild-out `339f135…`の参照表も見て、B16 `f277ea8…`、商業 `5ffb42e…`、CORE `b59197a…`が同cutoffに未収載であることを指摘。これは参照文書とGit tree/blobの照合で、業務原票の独立確認ではない。
+- **事業1–15 `5a73b552…` / blob `0abdbfb…`:** 巡回155返却のまま。現owner/claim、B04/B06注文からrecipient受領、job履歴/receipt/audit/宛先重複、CMD1020全ACKは未取得。
+- **事業16–50 `f277ea8e…` / blob `bdc10c9…`:** HQ・build-out cutoffの再読、B20/B35/B44/B41/B45の現行業務原票とnamed owner/claimが未取得であることを追加記録。B41/45を未判定のまま維持。
+- **事業51–100 `075fb82a…` / blob `882eff5…`:** 変更なし。B63/B86/B96/B97の全履歴/適用判断/owner/claim/QA、B73現行仕様/deploy/受入、50件の最新item08一次記録は未取得。HOLD50維持。
+- **商業実行 `5ffb42e…`:** 主返却 blob `4d735d1…`、handoff `628a34f…`、division `7e17666…`。HQ/build-out cutoffの差分説明を更新。正規tracker/custodian、実担当割当、公式最新照合日は未取得。照会文は未送信。
+- **CORE `b59197a…` / blob `c1afef6…`:** 11原票群の権威source・担当・権限・private transfer permission確認手順を具体化。custodian/ACL/許可、原票11群は未取得。CMD1020 BLOCKED。
+- **clarify `d07cf33…` / blob `5fdb518…`:** 訂正commitなし、項目4矛盾は未解消。
+
+HQ検証の対象cutoffと今回の各部門先端を分けて記録した。B16・商業・COREの最新返却はHQ検証後の文書であり、検証済みとして扱わない。判定変更/PASS格上げなし。STOP/HOLD50維持。対外送信なし。job変更・新設・再有効化なし。
+
+### 当日ジョブ・安定台帳の再照会
+
+2026-12-03 03:35 JST相当、既存7 exact IDをread-only再照会した。全7応答は`Action completed.`のみで、設定/run詳細は取得できず、当日発火と結果は確認不能。発火なしを意味しない。具体値は前回03:07/03:10 JSTのpeek記録を参照するが、現在値に再認定しない。全履歴・delivery receipt・設定監査・宛先側重複照合は引き続き未取得。7日連続安定記録未成立。
+
+### 残る未取得・未成立
+
+現owner/claimと部門の各一次原票（B04/B06、B20、B35/44、B41/45、B63/86/96/97、B73等）、Windows原票11群とprivate transfer許可、CMD1020全ACK（BLOCKED維持）、全7 jobの全run history・delivery receipt・settings audit・宛先側重複照合、商業正規trackerと最新照合日、clarify項目4作成者訂正、7日連続安定記録、後継HQ受入が未取得または未成立。取得には該当管理画面の全履歴/監査/receipt、権威原票custodianの許可付き記録、または作成者の訂正commitが必要。STOP/HOLD50維持。

@@ -343,3 +343,7 @@ latestはpeekが返した最新表示で、全発火を網羅するとは限ら�
 | `6b05900f418481918dd2d08bec65ef5a` | ID照会を試行。値なし。 | タスク詳細・全run history・delivery/recipient receipt・設定監査・宛先側重複audit。 |
 
 最終の具体値が実測できた記録は本台帳の03:07/03:10 JST各節に限る（6件enabled・1件finished/disabled、各latest表示等）。これは03:24現在値として再認定しない。run IDごとの宛先側業務key/idempotency key結合auditがないため重複は未確認。receiptとsettings auditも未取得。
+
+## 巡回156 — 2026-12-03 03:35 JSTの再照会
+
+前回と同じ既存7 exact IDをread-only照会。全7件で応答は `Action completed.` のみ、構造化された設定・runデータは取得できなかった。従って現状態・周期・最新run・当日発火/結果はいずれも本照会から確認不能。発火なしとは言えない。前回03:07/03:10 JSTに記録した具体値は履歴として保持するが、現在値へ読み替えない。個々のIDと必要な管理画面取得物は上記巡回155表の通り。receipt、全run history、settings audit、宛先側重複照合が未取得。ジョブ変更なし。
