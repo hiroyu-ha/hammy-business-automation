@@ -613,3 +613,11 @@ B1巡回159返却（`businesses-1-15-return@036477b2afc2dea92a127ba561d85179ba3e
 - **配信・重複:** 全7件delivery `unknown`。recipient receipt/適用記録と冪等キーでの独立重複照合なし。重複は未確認であり「なし」とはしない。
 - **復旧:** 今回のpeekで復旧イベント表示なし。履歴全体は未取得。
 - **7日安定:** 認定しない。発火網羅、配信receipt、独立重複照合が不足。
+
+### 2026-12-03 05:17 JST — 巡回166の当日実測
+
+- **入力・状態:** 既存7 exact IDを各read-only peek。6 active/enabled、集中job `6b0637c0d84c81918b39426079e2bdbe` finished/disabled。設定変更・新設・再有効化・手動実行・再送なし。
+- **発火・結果:** 6件は前回と同じlatest run。B51–100 job `6b05b6cd1e708191a9afb52a252cdfbe`のみ最新runが`f5378273-ee14-832f-880a-2096a7c8d431`に更新し、scheduled `2026-12-02T20:09:49Z`、started `20:09:10.533968Z`、completed `20:12:51.937562Z`。他のlatest run IDはjobs-dossierに記載し、全7件でlatest result ID一致・failure表示なし。latest-only表示のため当日全発火履歴は未確認。
+- **配信・重複:** 全件delivery unknown。receipt/宛先受領・適用ログと冪等キー独立照合なし。重複は未確認。
+- **復旧:** 今回の照会に復旧情報なし。履歴全体は未取得。
+- **7日安定:** 認定しない。発火網羅、delivery receipt、重複の独立照合が不足。

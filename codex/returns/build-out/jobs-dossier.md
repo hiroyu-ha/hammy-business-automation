@@ -476,3 +476,11 @@ latest-only表示では当日発火全数・結果、receipt、recipient受領�
 | `6b05900f418481918dd2d08bec65ef5a` | active; 12/03 05:45 | `3411eca3-4784-8331-ab01-e349ff571bcb`; completed; 12/02 19:46:26 → 19:48:55 | unknown |
 
 peek時刻は05:07 JST。latest_resultは各latest runと一致し、failure表示はなかったが、業務成功/配信/受領の証明ではない。全run履歴・当日発火網羅、delivery receipt、設定audit、宛先側受領/適用/重複auditは未取得。閉じるにはjobごとのRun history、schedule/detailsと変更audit、delivery/notification receipt（宛先・ID・時刻・status）、recipient側の受領/適用と冪等キー照合を取得する。発火なし・重複なしとは判定しない。
+
+## 2026-12-03 05:17 JST — 巡回166時点、既存7 IDのread-only peek
+
+既存7件をID指定で再照会。6件active/enabled、集中`6b0637c0d84c81918b39426079e2bdbe`のみfinished/disabled。各latest runはcompleted表示、latest_result ID一致、failure表示なし。7件全delivery statusはunknown。変更・新設・再有効化・手動実行・再送なし。
+
+新しい差分はB51–100 job `6b05b6cd1e708191a9afb52a252cdfbe`: latest runが前回の`107f9588-60c0-8322-abbb-b13e144e3045`から`f5378273-ee14-832f-880a-2096a7c8d431`へ更新。scheduled `2026-12-02T20:09:49Z`、started `20:09:10.533968Z`、completed `20:12:51.937562Z`。次回予定は2026-12-03 06:09:49 JST。残る6件は前記表のlatest runと一致（6b05900f run `3411eca3-4784-8331-ab01-e349ff571bcb` completed、他5件も記録済みlatest run completed）。新たに表示されたrunもlatest-onlyの`completed` statusであり、配信・recipient受領・業務成功の証拠ではない。
+
+全run履歴、対象日の発火網羅、receipt、settings audit、宛先側受領・適用・冪等キー重複監査は未取得。閉じるには各既存jobの管理画面Run history全履歴、schedule/settings change audit、delivery receipt（宛先・message/delivery ID・時刻・status）、recipient側受領/適用と重複auditが必要。発火全件なし・重複なしとはしない。

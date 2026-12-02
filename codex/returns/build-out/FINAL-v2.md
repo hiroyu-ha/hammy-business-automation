@@ -1236,3 +1236,34 @@ clarify項目4のtip確認記述と未取得末尾行の矛盾は現tipでも残
 | CORE | `a7e53faafb1ab26a4f425af0a9e846e12ef63264`; `codex/returns/core.md` blob `188ccd989a9e14612a641a0692ac85b929e74a5d` | 巡回165受入照合。Windows原票11群・現custodian/claim/ACL/private転送未取得、CMD1020 BLOCKED。 |
 
 後着HQ巡回165はこれらの新しい部門commitの独立本文検証ではない。部門文書の更新は業務原典の取得やタスク画面の完了を示さない。未取得、STOP/HOLD50、判定維持に変更なし。
+
+## 巡回166 — HQ165検証と部門返却の実読集約（2026-12-03 JST）
+
+開始時`git ls-remote`/fetchでbuild-out `6d1764acb45ea8d899f87b90a246aa59fbaf7bcf`、HQ `c4d6d10b3e698f3d886621c0e514a308bca42588`、B1 `a8634424d6ddd0d1e3feb59e02d3cf0b15a1e273`、B16 `c41b974a07f1a99f01a5976c4750127f8f5ce5be`、B51 `98b782bc1641b062e737e284f2850175b3515cee`、商業`41484e5fba74f0de208d7b9b1bd30e3375863bb9`、CORE `a7e53faafb1ab26a4f425af0a9e846e12ef63264`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`を確認。以下の返却本文とpath/blobを現先端で実読した。
+
+| 返却 | 現先端・path/blob | 読めたことと範囲 |
+|---|---|---|
+| HQ | `c4d6d10b3e698f3d886621c0e514a308bca42588`; `codex/returns/hq.md` blob `759ba4aac6621c0ad499270b208a5f97418ba369` | Patrol165の独立照合はbuild-out `c851120`と当時の旧部門refsを対象。文書/blob整合のみ。今回の先端返却本文や業務原票をHQ検証済みとはしない。 |
+| 事業1–15 | `a8634424d6ddd0d1e3feb59e02d3cf0b15a1e273`; `businesses-1-15.md` blob `e334e30eb9bce0d1dac9f71776350dcf0152414a` | Patrol165返却。B04/B06 owner/claim・業務原票、CMD1020全ACK未取得。返却内のjob peekはlatest-only。 |
+| 事業16–50 | `c41b974a07f1a99f01a5976c4750127f8f5ce5be`; `businesses-16-50.md` blob `41131b9893cb0a5f8c00741da968af766d452ab3` | Patrol165返却。B20/B35/B44/B41/B45の現row/key、named owner/claim、writer/intake/decision原票未取得。 |
+| 事業51–100 | `98b782bc1641b062e737e284f2850175b3515cee`; `businesses-51-100.md` blob `c5966bd1b451264d97fb1c4d699f298a66f7d81a` | Patrol164 HQ/build review。B63/B86/B96/B97履歴、B73現行仕様/claim、50事業item08原票未取得。HOLD50維持。 |
+| 商業実行 | `41484e5fba74f0de208d7b9b1bd30e3375863bb9`; main `a507dafd97fab84c1e82e300ebe57c9a26b2569b`; handoff `145793b04d13596ad4e93d52277654da004a8f5e`; division `b7f102e8e6f98ce538009102ef67152692cd60d1` | Patrol164返却。正規tracker/実担当/最新照合日未取得。追加節はbuild-out文書のblob対応を正す記載だが、古い逆割当文は過去記録として残存。 |
+| CORE | `a7e53faafb1ab26a4f425af0a9e846e12ef63264`; `core.md` blob `188ccd989a9e14612a641a0692ac85b929e74a5d` | Patrol165受入照合。Windows原票11群・custodian/claim/ACL/private transfer未取得、CMD1020 BLOCKED。 |
+
+HQ巡回165の検証cutoffは今回の現先端より前。よって部門返却は「Git文書を実読し集約」した状態であり、「HQ独立検証済み」ではない。clarify項目4のtip確認/末尾未取得の矛盾は未訂正。判定変更・PASS格上げなし。STOP/HOLD50維持、対外送信なし。
+
+未取得リストは継続: ライン別current claim/ownerと業務原票、Windows実機11群/CMD1020全ACK、7ジョブのdelivery receipt・settings audit・宛先重複記録、商業の正規tracker・最新照合日、clarify訂正、7日連続安定記録、タスク画面上の状態。閉じる情報源は正規ledger/原票custodian、承認済みCORE private転送、job管理履歴とrecipient audit、ACL台帳/商業tracker custodian、clarify作成者の訂正commit、7日間の日次実測。後着の部門タスク応答/完了画面は別途未確認。
+
+### push前再fetchの後続部門tip（巡回166作業中）
+
+追加fetchで次のcommitが到着し、最新の追記節も実読した。HQ `c4d6d10…`は動いていないため、これらはすべてHQ165 cutoff後の部門記録であり、今回の後着文書表に補足する。本文には新しい業務原票はなく、各自の未取得留保を再確認した。
+
+| 部門 | 後着commit / path / blob | 追記の範囲・留保 |
+|---|---|---|
+| B1–15 | `8a55a06ef430f84d5d46480d7149ffd3f350de94`; `codex/returns/businesses-1-15.md` / `e41f6bb7b227b3454fffc7b43e449289c5025fc7` | 巡回166自己点検。B04/B06 current owner/claim・取引原票、job receipt、CMD1020全ACK未取得。 |
+| B16–50 | `bb79b9dfcb2c521c4149a2ef9287a4baf735a574`; `codex/returns/businesses-16-50.md` / `e88897b5de97fcf7858c390d7a826f68e01524c6` | 巡回166照合。B20/B35/B44/B41/B45 current row/key・named owner/claim・現行原票未取得。 |
+| B51–100 | `78732b5ce7dd98475bae7717dc5deda3dac17804`; `codex/returns/businesses-51-100.md` / `534b4846787afe08742911bb42fe1e0f740f8564` | 巡回166自己点検。B63/B86/B96/B97履歴・採否、B73仕様、50件item08原票未取得。HOLD50維持。 |
+| Commercial | `31f339f5d75274bc216228497fadc0eb368376a7`; main `f025bfd6e965f66df3923390ad24d5d0ea0fb499`; handoff `9335a8238b515a87415d1483f0559efa38e66c57`; division `aed5fe4ad41a25a0474c3ecbc8560f2047ebe8c3` | 巡回165。正規tracker/担当/最新照合日未取得。旧blob逆割当記述と、41484e5追記の正しいpath/blob対応は区別。 |
+| CORE | `c03275e3a591c17e348ff46c3037c11988a9d97b`; `codex/returns/core.md` / `68fc378555a582f59dead431410b19a205d4a0be` | 巡回166受入継続。Windows原票11群未取得、CMD1020 BLOCKED。 |
+
+この後着分のHQ独立検証は未確認。部門自己点検の記録を完了・原典取得・判定変更に読み替えない。STOP/HOLD50維持。
