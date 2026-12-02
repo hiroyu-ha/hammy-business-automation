@@ -742,3 +742,13 @@ HQ170は商業P172 `bff825f`のmain/handoff/divisionを文書/Git参照範囲で
 正規tracker/custodian、実担当、公式照合日の原票未取得。必要な持ち主・locator・read-only経路は部門返却に記載。照会文未送信。STOP/HOLD50維持、判定/PASS変更なし、対外送信なし。
 
 **やりのこしたことは？** HQ171確認、P174後続検証・集約、tracker・担当・照合日原票の取得と照合。
+
+## 巡回175 更新 — HQ171・構築172 cutoff
+
+開始時実測ref: HQ `b570c3662cd8e32553a37a0a8dd8bb01c177ced2`、build-out `3aff7632859479623562ca3fa8356e31f84b2222`、commercial `cc82b8673f7ae25553d71cbb2f587bca28ce025e`。HQ `hq.md` blob `b751b863aaaa3ba74c17bec072855d4cc2a51e5c`の巡回171節を読了。HQ172は未着。
+
+HQ171は商業P173 `0089d96`を文書/Git参照で照合。P174 `cc82b867`はHQ cutoff後着で未検証。構築172 FINAL-v2 `723e4600683cb6974931ee62db0ee746bf90446e`・registry `1554cf09a2e179f2e1c4098b4cdc5224e5802c53`はP174の3 blobをcutoff追補に記録しており、業務原票検証とはしない。今回のP175返却は両cutoff後着。
+
+正規tracker/custodian、実担当、公式照合日の原票未取得。責任分担/ACL台帳管理者、責任表管理者/custodian、日付field/log閲覧権限者からの必要原票とread-only経路は部門返却に具体化済み。照会文未送信。STOP/HOLD50維持、判定/PASS変更なし、対外送信なし。
+
+**やりのこしたことは？** HQ172確認、P175の後続検証・集約、tracker・担当・照合日原票取得と本部照合。
