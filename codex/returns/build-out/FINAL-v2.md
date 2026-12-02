@@ -260,3 +260,29 @@ STOPとHOLD50は維持。job変更・新規作成、外部送信、実機操作�
 ### 2026-12-02 20:45 JST — 当日job観測
 
 既存7 IDを個別read-only peekした実測は[operations安定台帳](../../../operations/stability-ledger.md)に追記した。6件enabled、集中jobはdisabled、各IDの最新表示run/resultは記録上一致しdeliveryは7件unknown。peekは最新1件のみで全発火を網羅しない。run IDが別でも下流重複は独立照合できていない。7日連続の記録は未成立で、安定とは認定しない。
+
+## 2026-12-02 JST — 経営HQ独立検証の集約
+
+`codex/hq-return@a5edb3daf7c9c9fcd48eeda95c5d711db6db04d1`（HQ画面報告20:37:22 JST、Git commit timestamp 20:36:47 JST）の `codex/returns/hq.md` blob `3cb22d36c29adff1fd4203616e9782bcc0dacc2f` にある「独立検証 — 新着3部門返却」を実読した。
+
+- **事業1–15:** HQの検証対象は `565fc3f2191b64ade84708689b2bb3b322449a51`。HQ報告は一致（限定範囲）。請求票と公開repo上の参照を確認した範囲での一致で、現行claim/owner、各個別locator、Drive検索網羅性は未取得。
+- **事業51–100:** HQ検証対象は `5ac50e83964b0a01962841471ba8df3739c2d9d5`。HQ報告は固定公開記録の範囲で一致。現行canonical locator、owner/claim、業務原票とprivate source/Drive検索の完全再現は未取得。HOLD50維持。
+- **商業:** HQ検証対象は `c9643de5c654d4f93490aa1408a3a414ce41a796`。HQ報告は限定範囲で一致。最新商業追跡表照合日、現行owner/claim、Drive本文のHQ独立再取得は未取得。
+
+このHQ検証の対象は上記3部門です。**事業16–50とCOREは対象外**。商業の最終統合セットは `codex/commercial-return@85a51e8395657940fd4804e81bfa4fbc0aa808cc` で、HQが確認したc9643de5より後に加わったため未検証です（`commercial-owner-handoff.md` blob `bbc738e117322f755f5f686a541ef3d8acad5a6e`、更新return blob `1fd755f2ecf080b97f2c8c70a7a67d9a0e8d04af`）。
+
+fetchで確認した未集約の現在先端:
+
+- 事業16–50 `codex/businesses-16-50-return@428308a4308320a19a9294e22925279cf1fd1528`（return blob `cfabf1ac1715b319781bfa9835e9ea37a608dbae`）。HQ対象外であり、別途集約待ち。
+- CORE `codex/core-return@07727f4a8aa9cb00fd4d9cf3f17d9447d3ddad70`（`core.md` blob `4e20eac6775a8b92fb5a5a41fbeff9f0872a93e0`、追加整合差分 blob `b38a4452be815d6fad97ba2db84e6f9a5ba92d22`）。`9c0a211e8b41c1a73c34737d78fab0d0b3215c28` はその親の中間pushで、tipではない。HQ対象外であり、別途集約待ち。
+
+[登録簿](../../sessions/registry.md)に参照先・blob SHA・検証範囲の詳細を記録した。**チェックリスト判定は今回変更していない**。限定一致は原典の全取得を意味せず、請求文や統合依頼の存在は実行・受領の証明ではない。
+
+### 継続する未取得
+
+1. 現行owner/claimおよび各ラインの正規業務原票（各部門が権限ある原票ownerから取得し照合）。
+2. 商業最終統合依頼セット（85a51e83）の独立検証（HQが同tipの返却ファイルと参照blobを照合）。
+3. 事業16–50 `428308a4…` とCORE `07727f4a…` の最新返却集約（各部門の返却ファイルを実読し、参照SHAと限定を記録）。
+4. Windows原票11群、7 jobの配信receipt/設定監査、商業追跡表最新照合日、下流重複の独立照合、7日安定記録、後継HQ受入/レーン切替/旧chat保管（各正規owner・管理画面・実測記録が必要）。
+
+STOP/HOLD50維持。対外送信、定期jobの変更・新規作成、未根拠の判定変更はしていない。

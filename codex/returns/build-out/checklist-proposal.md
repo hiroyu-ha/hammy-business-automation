@@ -120,3 +120,17 @@ The new HQ acceptance pack remains an unsigned draft. The CORE Windows send set 
 経営HQの独立検証は実行中のため今回対象外。HQ返却が届いた後に別途反映する。これは状態同期であり、独立した判定ではない。
 
 項目16の当日実測参照を更新: 2026-12-02 20:45 JSTに7つの既存IDを再確認し、6 enabled / 1 disabled、各最新run/result IDは一致、delivery unknownを[安定台帳](../../../operations/stability-ledger.md)へ追記した。これは既存jobの状態を観測した記録で、receipt・監査履歴・全発火・下流重複・7日安定を証明しない。項目16は引き続きIn progress。
+
+## 2026-12-02 JST — HQ独立検証範囲・未集約tipの参照同期
+
+HQ返却 `codex/hq-return@a5edb3daf7c9c9fcd48eeda95c5d711db6db04d1`（`codex/returns/hq.md` blob `3cb22d36c29adff1fd4203616e9782bcc0dacc2f`）の「独立検証 — 新着3部門返却」節を実読。HQが照合した対象と結果は次のとおり:
+
+| 部門 | HQ検証対象tip / 返却blob | HQ記録の結論（範囲限定） | 今回の提案状態への影響 |
+|---|---|---|---|
+| 事業1–15 | `565fc3f2191b64ade84708689b2bb3b322449a51` / `573e473136ac57c51d495471863ba90215d007f7` | 公開repo参照・請求票の範囲で一致。現行claim/ownerと全Drive探索は未検証。 | なし。 |
+| 事業51–100 | `5ac50e83964b0a01962841471ba8df3739c2d9d5` / `762cfc388459735dddba1c2e152062a108ee15c3` | 固定公開記録の範囲で一致。業務原票、現行locator、owner/claim、private原典の完全再現は未検証。 | なし。HOLD50維持。 |
+| 商業 | `c9643de5c654d4f93490aa1408a3a414ce41a796` / `9dd6e51f9ae1fa588e55932c5ad3e50d1df96d14` | Drive参照と最新照合日未取得の記載が限定範囲で一致。 | なし。追跡表の最新照合日は未取得。 |
+
+HQ検証は16–50とCOREを対象外としている。商業統合セット `85a51e8395657940fd4804e81bfa4fbc0aa808cc` はHQ対象のc9643de5後の追加で未検証。さらにfetch時点の現在tipは、16–50 `428308a4308320a19a9294e22925279cf1fd1528`（return blob `cfabf1ac1715b319781bfa9835e9ea37a608dbae`）、CORE `07727f4a8aa9cb00fd4d9cf3f17d9447d3ddad70`（return blob `4e20eac6775a8b92fb5a5a41fbeff9f0872a93e0`）。CORE `9c0a211e8b41c1a73c34737d78fab0d0b3215c28` は中間pushであり現先端ではない。これらは別途集約待ち。
+
+この参照更新で提案状態を変更しない。現在本体の判定列に同期済みで、今回も独自判定・PASSへの格上げはなし。全原典照合、追跡表日付、現claim、Windows/receipt/重複/安定記録は未取得。

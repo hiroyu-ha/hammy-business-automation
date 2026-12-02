@@ -279,3 +279,22 @@ HQ独立検証返却は到着・実行中と伝達されており、今回の5�
 ### checklist提案同期の再確認
 
 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` の `acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` を読み、現提案の項目別状態と照合した。02 PASS（本部判定注記あり）、19 PASS、残りも提案の状態列と一致することを確認した。今回の追記は証跡参照のみで、構築側の判定変更なし。
+
+## 2026-12-02 JST — HQ独立検証（3部門）集約と現在先端の記録
+
+作業開始時に `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行。取得先端はHQ `codex/hq-return@a5edb3daf7c9c9fcd48eeda95c5d711db6db04d1`（HQ画面報告の終了時刻20:37:22 JST、Git commit timestamp 20:36:47 JST）、build-out `codex/build-out@58ff42d293fedb78d85f046029ac43d99ca349c5`、feat `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。HQ返却 `codex/returns/hq.md` blob `3cb22d36c29adff1fd4203616e9782bcc0dacc2f` の「独立検証 — 新着3部門返却」節を実読した。
+
+| HQが検証した対象・時点 | 返却実体 | HQの記録結果と限定 |
+|---|---|---|
+| 事業1–15 `565fc3f2191b64ade84708689b2bb3b322449a51` | `codex/returns/businesses-1-15.md` blob `573e473136ac57c51d495471863ba90215d007f7` | HQは一致（限定範囲）と記録。15件の請求票と、参照した公開repo原典の識別を確認した。現行業務claim/owner・全個別locator・Drive検索網羅性は未確認で、請求文は未送信。 |
+| 事業51–100 `5ac50e83964b0a01962841471ba8df3739c2d9d5` | `codex/returns/businesses-51-100.md` blob `762cfc388459735dddba1c2e152062a108ee15c3` | HQは一致（固定公開記録の範囲）と記録。50件分の請求票構成と参照先を確認したが、現行canonical locator、owner/claim、業務原票は未取得。private source原本・Drive検索網羅性はHQの独立再取得範囲外。HOLD50維持。 |
+| 商業 `c9643de5c654d4f93490aa1408a3a414ce41a796` | `codex/returns/commercial-execution.md` blob `9dd6e51f9ae1fa588e55932c5ad3e50d1df96d14` | HQは一致（限定範囲）と記録。参照したDrive masterのタイトルと本文中に最新照合日の記載がないとの返却記載を照合。owner/claimと最新照合日は未取得。Drive本文をHQが再取得したものではなく、非公開原典の完全性を保証しない。 |
+
+上記はHQが明示した返却時点の検証範囲と結果を転記したもの。全非公開原票の再取得・独立再現とは扱わず、チェックリスト判定も変更しない。HQ節は商業owner-handoff統合セットを対象としていない。同セットは返却branch `codex/commercial-return@85a51e8395657940fd4804e81bfa4fbc0aa808cc` で追加され、HQ対象の `c9643de5` の後にある。`codex/returns/commercial-owner-handoff.md` blob `bbc738e117322f755f5f686a541ef3d8acad5a6e` と更新 `commercial-execution.md` blob `1fd755f2ecf080b97f2c8c70a7a67d9a0e8d04af` は未検証として残す（新規文書の内容は今回検証対象に含めない）。
+
+### HQ検証対象外だった現在先端（別途未集約）
+
+HQの上記独立検証は事業16–50およびCOREを対象外と明記。作業開始時fetchで両返却branchは前回集約 `codex/build-out@58ff42d293fedb78d85f046029ac43d99ca349c5` 以降に前進しており、今回それぞれの新規返却本文は独立検証・内容集約していない。現在先端と返却参照のみ記録:
+
+- 事業16–50: `codex/businesses-16-50-return@428308a4308320a19a9294e22925279cf1fd1528`; `codex/returns/businesses-16-50.md` blob `cfabf1ac1715b319781bfa9835e9ea37a608dbae`。HQ検証対象外、別途集約待ち。
+- CORE: `codex/core-return@07727f4a8aa9cb00fd4d9cf3f17d9447d3ddad70`; `codex/returns/core.md` blob `4e20eac6775a8b92fb5a5a41fbeff9f0872a93e0`、追加の受入整合差分 `codex/returns/core-windows-send-set-alignment-diff-20261202.md` blob `b38a4452be815d6fad97ba2db84e6f9a5ba92d22`。`9c0a211e8b41c1a73c34737d78fab0d0b3215c28` はtip `07727f4a…` の親となる中間pushで、現在先端ではない。HQ検証対象外、別途集約待ち。
