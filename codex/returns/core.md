@@ -1667,3 +1667,29 @@ Windows原票11群は`not retrieved`、CMD1020 `BLOCKED`。判定変更/PASS格�
 CMD1020 `BLOCKED`、Windows原票11群`not retrieved`。STOP/HOLD50維持。判定変更/PASS格上げなし。既存の未送信キュープレビューにはアクセスしていない（表示・編集・削除・Retry・再送・実行なし）。job変更・新設・再有効化・実行なし。実機操作・対外送信・応募・投稿・納品なし。
 
 **やりのこしたことは？** HQ巡回169検証とbuild-out巡回169以降の集約は未着のため、到着後にrefを取り直して実読・範囲を更新すること。Windows原票11群、群別の現任custodian/owner-claim・権威source・read/export ACL・private転送承認は未確認であり、権限確認後のprivate受領、fileごとの再hash・取得/受領UTC・run/cycle・execution ID・linkage照合が残る。CMD1020全ACK/拒否原票、job全履歴/receipt/settings audit/宛先側記録も未取得。今回のCORE返却は次回HQ検証・build-out集約で未検証範囲として確認が必要。
+
+## 巡回172 — HQ巡回169検証・build-out巡回169集約反映、原票11群ゲート継続
+
+### 開始時実先端と実読範囲
+
+開始時に`git ls-remote origin refs/heads/codex/hq-return refs/heads/codex/build-out refs/heads/codex/core-return`を実行し、全branchをfetchして一致を確認した。実先端はHQ `5e27df714133e719a2da313dd6eaaf604efcd5a0`、build-out `504a77580aabf9ea65e122aaf740dfeb3d636cc2`、CORE開始時 `bcef15f46c30642cc0bfb4896a866042b5f333d8`。HQはrefと返却本文の両方で巡回169検証を確認した。build-outについて短縮報告`5e814e1b…`はnamed `codex/build-out`の先端としてls-remoteに現れず、実先端は以下の完全SHAで確定した。今回の取得範囲ではHQ先端に巡回170検証、build-out先端に巡回170集約は確認できない。
+
+| 資料 | 先端・blob | 読了範囲と確認結果 |
+|---|---|---|
+| `codex/returns/hq.md` | HQ巡回169 `5e27df7…`、blob `7d436b5899ba9cb0007ebc6587a05edd35858d7f` | 巡回169の開始cutoff、5部門返却のcommit/path/blob照合、build-outの後着確認、限界と残件を記した節を実読。CORE巡回169 `18c37b1…` / blob `2276163…`を文書/Git参照範囲で検証対象に含む。実機原票、現任owner/claim、private ACL/転送権、recipient receiptの検証ではない。 |
+| `codex/returns/build-out/FINAL-v2.md` | build-out巡回169 `504a775…`、blob `6ae7d654903056a62e40701da9e8f42546361a8f` | 巡回169返却表とHQ巡回169の後着確認節を実読。5部門のref/path/blobが記録され、CORE `18c37b1…`も一致。集約末尾にある巡回170返却の行は巡回169集約の検証対象外で、今回も本文検証済みとはしない。 |
+| `codex/returns/build-out/checklist-proposal.md` | `504a775…`、blob `13f9de943b5b4ae8a10d98e16ac275b2b4406316` | 巡回169の後着部門返却について、判定変更/PASS格上げなし、STOP/HOLD50維持の同期記録を実読。 |
+| `codex/returns/build-out/jobs-dossier.md` | `504a775…`、blob `e23ae91511a276cb479de53b60e526cdcb65b629` | 既存7 IDの06:04 JST latest-only観測と受領/receipt/全履歴等の未取得範囲を実読。既存queueやjobへの操作・照会はしていない。 |
+| `codex/sessions/registry.md` | `504a775…`、blob `23f79fe1e19c6173018e78b604a2af4c0a6718fe` | 巡回169のref/path/blob登録と後着追記を実読。 |
+| `operations/stability-ledger.md` | `504a775…`、blob `f57687985d3db5bd8dbea121571f22e56bcf0079` | 06:04 JST latest-only記録を実読。全履歴・recipient receipt・重複照合・7日安定の証明とはしない。 |
+| CORE `codex/returns/core.md` | 開始時 `bcef15f…`、blob `0666fb329debd1df28af84d9f83509958822c8b9` | 巡回171の11群別受入前提・到着時条件・cutoff区分を再読。今回追記はHQ169/build-out169のcutoff後で、次回照合対象。 |
+
+HQ巡回169の検証cutoffでCOREとして対象になったのは巡回169 `18c37b1…`であり、build-out巡回169集約`504a775…`はそのref/path/blobを実treeと照合している。両者は文書/Git参照の検証範囲に限られる。CORE巡回170 `6f2d95a…`、巡回171開始時 `bcef15f…`、本追記はいずれもHQ169 cutoff後である。build-out FINAL-v2に後着として記録された巡回170情報も、巡回169集約による本文/内容検証と読み替えない。指定されたbuild-out短縮SHA `5e814e1b…`はnamed refの実測先端ではなく、今回の対象は実測・fetch済みの`504a775…`と確定した。
+
+### Windows原票11群の受入照合継続
+
+今回のHQ/build-out文書から、Windows原票の新規到着、群別の現任custodian/owner-claim、権威source locator、read/export ACL、private転送承認は確認できない。11群は全て`not retrieved`、CMD1020は`BLOCKED`を継続する。巡回171の表に記した群別の原票、責任ロール、取得前承認と到着後照合条件をそのまま受入ゲートとして維持し、責任ロールを実担当者として扱わない。到着時は各原fileを個別SHA-256/size再計算し、取得UTC/HQ受領UTC、run/cycle、execution ID/time、source/revision/effective time、linkageを記録する。群1 private bytes、群7 raw bytesまたは同一rev3/full-hashの独立attestation、群10 snapshot/mapping/root sourceは各々private権限・独立検証条件を満たさない限り`received-unverified`/`unable to verify`に留める。PII・認証情報・顧客非公開情報・raw/private locatorを公開repoに置かない。
+
+原票による新証跡はなく、判定変更/PASS格上げなし。CMD1020 `BLOCKED`、STOP/HOLD50維持。既存の未送信キュープレビューには触れていない（閲覧・編集・削除・Retry・再送・実行なし）。job変更・新設・実行、実機操作、対外送信・応募・投稿・納品なし。
+
+**やりのこしたことは？** CORE巡回170/171と今回の巡回172返却はHQ巡回169の検証cutoff後であり、build-out巡回170以降の集約も今回のnamed refでは未着。到着後に先端を再測定し、実本文とcutoffを照合すること。Windows原票11群と各群の現任custodian/owner-claim・権威source・read/export ACL・private転送承認は未取得。権限確認後の承認済みprivate受領、file単位の再hash・取得/受領UTC・run/cycle・execution ID/linkage照合が残る。CMD1020全ACK/拒否原票、既存job全履歴/receipt/settings audit/宛先側記録も未取得。
