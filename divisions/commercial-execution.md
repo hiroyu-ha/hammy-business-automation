@@ -295,3 +295,11 @@ The commercial master was fetched again in full (99,845 characters / 418 lines; 
 - build-out FINAL-v2 blob `5490c1fbab3bff2a76251c166e8831f3727bf111` は619行。既読588行＋今回差分31行を実読。巡回143集約は5f1ed30までを含むが、現84b7c96は未集約。build-out本文の古いHQ cutoff a550を、現HQ f0fdの所見で更新し、3ed9ffaはHQ検証済み、5f1ed30・84b7c96は未検証と区別。
 - 商業master v35、候補Dashboardの全7タブを再確認。「照合日」0行、「照合」16行、設定tab担当関連9語各0行。正規tracker・実担当・最新照合日は未取得。原票・持ち主役割・取得経路・本部確認条件をhandoffへ記録。
 - 照会文は送信しない。STOP/HOLD50維持、対外送信・job変更なし。
+
+## 2026-12-03 巡回145 — HQ/build-out実読と取得経路の更新
+
+- fetch先端: HQ `feaff780bd2fe37a72838f4a069c5a5ed1d81925`、自部門 `4b773157ce2165ee4dce4d6c91e11f7aeb6102ca`、build-out `0492c3c55d00cfa68fe06cc6395686785c73ea21`。
+- HQ返却blob `e99622af4f5e5e59e8bb130c277493bf1a041928`（918行）は前既読874行と今回差分44行を累積実読。商業84b7c96の巡回143文書を検証。Drive原本・検索結果の独立再取得はHQの当該記録にない。現先端4b773は対象外。
+- build-out FINAL-v2 blob `75995cf86327180dc033f3d9cde840423597385c`（643行）は既読619行と今回追記24行を累積実読。巡回144集約表は商業84b7c96まで。HQ cutoff表記はf0fd982で、feaff780の所見は未反映。現先端4b773も未集約。
+- 商業master v35は最新取得100,536文字/421行。候補Dashboard 7タブの検索は照合日0行、照合16行、担当関連9語各0行、無切り捨て。正規tracker・実担当・最新照合日は未取得。持ち主役割・原票・経路・本部確認条件をhandoffへ記録。
+- 照会文は送信しない。STOP/HOLD50維持。対外送信・応募・投稿・納品・ジョブ変更なし。判定変更・PASS格上げなし。

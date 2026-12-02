@@ -395,3 +395,15 @@ Drive商業masterを全文再取得。照合関連の原典・正規tracker・�
 依頼項目と提出物は次の通り。① tracker custodian/公式log閲覧権限者が正規名称・locator・tab/field/log識別子、権限・役割を返す。② 同権限者が原典上の最新照合日をJSTで、参照元付きstatus-onlyで返す。③ 商業owner/claim custodianが正規台帳locatorを特定し、媒体の公式閲覧権限者が案件値なしの確認日・区分件数を返す。④ 過去実行環境/connector audit保管者が0/4検索のrange/query/time/resultを示す原ログを返す。実名、正規locator、日付、owner/claim台帳、過去log保管者はいずれも未取得。受領後、本部が原典権限、source一致、日付の意味/JST、件数整合を確認する。
 
 照会文は送信しない。STOP/HOLD50を維持する。
+
+## 巡回145 — HQ検証cutoff・取得経路・持ち主の更新
+
+HQ `feaff780…` は自部門 `84b7c96…` の巡回143返却（本文blob `11aac952…`、handoff blob `beb72775…`）を文書範囲で検証した。商業master・候補sheetの検索結果は返却記録に沿って確認したが、HQ自身はDrive原本を再取得・検索再現していない。現自部門先端 `4b773157…` はHQ未検証。
+
+build-out `0492c3c5…` のFINAL-v2はblob `75995cf86327180dc033f3d9cde840423597385c`、643行。前巡回までに読んだ619行に追加24行を今回実読し、本文累積確認した。集約には84b7c96を含むが、HQ cutoffはf0fd982と記録され、feaff780による84b7c96検証は未反映。今回の4b773157も未収録。
+
+Driveの商業master v35は最新取得で100,536文字・421行。候補Dashboardの全7タブをbounded searchし、照合日0行・照合16行、設定タブ担当関連9語各0行、切り捨てなし。正規tracker・実担当・最新照合日は依然未取得。
+
+必要な原票と持ち主: 正式tracker名/locator・tab/field/log・回答権限は正規tracker custodianまたは公式照合log閲覧者。照合日（JST）は同権限者が正規欄/logから確認し、参照元と日付だけ返す。owner/claimは商業custodianが正規台帳を特定し、必要なら媒体公式閲覧者が状態区分件数を返す。過去0/4検索logは当時の実行環境/connector audit保管者がrange/query/time/resultを含む原ログを出す。各実名・locator・原票は未取得。受領後、本部が正規性・役割/権限・日付定義/JST・件数整合を確認する。
+
+照会文は送信しない。STOP/HOLD50維持、判定変更なし。
