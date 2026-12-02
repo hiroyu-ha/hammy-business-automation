@@ -227,3 +227,36 @@ STOP・HOLD50維持。定期jobの新規作成/再有効化/改名/変更、対�
 7 IDをそれぞれpeekした最新記録は [stability-ledger.md](../../../operations/stability-ledger.md) に記載。6件enabled、1件disabled。今日の最新表示runは6 IDでcompleted、各latest result ID一致。全7件のdelivery unknown。peekは最新runのみで当日全発火を網羅せず、下流重複の独立照合は未確認。新規作成・再有効化・変更なし。7日安定とは認定しない。
 
 補足: 1–15の返却branchには同branchの `acceptance/checklist-20.md` blob `609581a818f5fe0f9044e69781e5b0d154600fb1` と `divisions/hq.md` blob `6b5309264e666149fbbb089de21e1b97bdc7cb02`、商業branchには `divisions/commercial-execution.md` blob `7527996e11d01c4b8a57ce0409238510647c7a24` の変更もあった。登録簿でパス・SHA・範囲を記録。これらは返却branch上の参照確認で、build-outへコピー/適用していない。特にfeature本体およびbuild-outのchecklist本体は変更していない。
+
+## 2026-12-02 JST — 新着5部門返却の証跡集約
+
+開始時のfetchで依頼指定先端を実測し、本文を実読した。詳細なパス/blob SHAと限定は[登録簿](../../sessions/registry.md)に記録した。
+
+- **1–15** (`codex/businesses-1-15-return@565fc3f2191b64ade84708689b2bb3b322449a51`, return blob `573e473136ac57c51d495471863ba90215d007f7`): 最新FINAL-v2との自己点検差分を記録。請求パックの不足を突合したもので、現行owner/claimや業務原票の取得ではない。
+- **16–50** (`codex/businesses-16-50-return@294bf65e69c0e8f798826bf315b944c19d4a34c7`, return blob `ed783fa8defbd0a86c6b23bd9aed9620f42d9344`): 項目08の事業別状態表を更新。B20の本番追記方式/owner/claim、B35/44の正規受付I/O/claim、B41/45の現況はなお原典未取得。
+- **51–100** (`codex/businesses-51-100-return@5ac50e83964b0a01962841471ba8df3739c2d9d5`, return blob `762cfc388459735dddba1c2e152062a108ee15c3`): 請求パックの自己点検差分を追加。B73現行仕様/owner/claim等の原票は未取得。HOLD50維持。
+- **商業実行** (`codex/commercial-return@c9643de5c654d4f93490aa1408a3a414ce41a796`, return blob `9dd6e51f9ae1fa588e55932c5ad3e50d1df96d14`; 部門ページ blob `7527996e11d01c4b8a57ce0409238510647c7a24`): 最新商業マスターの再読と請求パック整合を記録。追跡表最新照合日は未取得、依頼未送信。
+- **CORE** (`codex/core-return@908f3724dc048cbf00b8a9deb94b6e6edcd8be9d`, `core.md` blob `ab31a7831e0c5d86c5fc9e4a0557991d24c25e08`; 新受入手順 blob `63037d64f2fdb0af4309a3077c8ade23d885f0b9`; README blob `c59cc471cfc613e30da081fc0aae062f020f4e00`): HQ向けWindows原票のread-only受入検証手順を追加。実機原票取得や手順実行ではなく、Windows原票11群は未取得、CMD1020 BLOCKEDを維持。
+
+### 今回対象外・状態
+
+経営HQの独立検証は実行中のため対象外とし、返却到着後に別途集約する。項目判定の変更はしていない。
+
+提案ファイルの状態列は、`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` の checklist blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` と再照合した。02 PASS（本部判定注記あり）、19 PASS、残りも一致。今回追加したのは返却証跡参照のみであり、構築側で判定変更なし。
+
+### 未取得事項（継続）
+
+1. **現在のclaimと個別業務原票** — 各部門の現行authoritative owner/claim台帳と正規業務記録が必要。特にB20本番追記実装とowner/claim、B35/44受付I/Oとclaim、B41/45の現行disposition、B73の現行仕様一式とowner/claim、B04/B06接続先・receipt、queue失敗の同一run原票。
+2. **Windows実機原票11件** — 権限あるWindows運用者から、承認済み私有経路で取得日時/runまたは自然cycle/full hash付きの原本一式が必要。公開repoへ原票は置かない。
+3. **7定期jobの配信receiptと設定監査履歴** — 各IDの管理画面にあるdelivery detail（状態・時刻・送信先・receipt/message ID）と設定監査履歴が必要。設定は変更しない。
+4. **商業追跡表の最新照合日** — 商業ownerが正規追跡表または照合ログをstatus-onlyで照合した日付と参照先が必要。案件内容は取得・公開しない。
+5. **7日連続安定記録** — 日々の実測、実発火/結果、receipt、重複照合、復旧、後継HQ受入を7日分連続して収集する必要がある。未来日・過去日の先埋め/後埋めなし。
+6. **独立重複照合** — 下流の権威ある書込先監査/活動履歴で、run IDと安定業務ID/idempotency key・適用時刻・duplicate/reject結果を結ぶ証跡が必要。
+7. **後継HQ受入、切替、旧チャット保管** — 本部と後継HQによる実受入記録、切替証跡および認可済み保管記録が必要。7日安定等の前提前に推定しない。
+8. **HQ独立検証返却** — 実行中と報告されたHQ taskの返却ファイル/commitを取得し、実読後に別集約する必要がある。
+
+STOPとHOLD50は維持。job変更・新規作成、外部送信、実機操作は行っていない。案件情報・個人情報・認証情報を追加していない。レーン切替や後継HQ受入の証跡はなく、いずれも認定していない。
+
+### 2026-12-02 20:45 JST — 当日job観測
+
+既存7 IDを個別read-only peekした実測は[operations安定台帳](../../../operations/stability-ledger.md)に追記した。6件enabled、集中jobはdisabled、各IDの最新表示run/resultは記録上一致しdeliveryは7件unknown。peekは最新1件のみで全発火を網羅しない。run IDが別でも下流重複は独立照合できていない。7日連続の記録は未成立で、安定とは認定しない。

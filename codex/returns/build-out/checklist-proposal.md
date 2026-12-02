@@ -104,3 +104,19 @@ Fetched all branches at task start. New/advanced returns: HQ `codex/hq-return@c7
 Checklist proposal synchronization was verified against `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`, checklist blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`: item 02 is PASS per the HQ decision note; item 19 is PASS; remaining 18 statuses match the current source. The proposal had already reflected item 02=PASS before this task. This update only syncs evidence references; it makes no checklist judgment change and does not edit the source checklist.
 
 The new HQ acceptance pack remains an unsigned draft. The CORE Windows send set remains unsent; no Windows original was retrieved. Commercial's re-read of `20261128_1705_COMMERCIAL_MASTER_INDEX_v35_選定期限追補` reports updated 2026-12-02 06:00:44.851 UTC; numeric version was not returned and the tracker’s latest collation date remains unknown.
+
+## 2026-12-02 JST — 5部門返却参照同期
+
+現行本体 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` の `acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` を再読した。項目02=PASS（本部判定注記あり）、19=PASS、他の項目も本提案の状態列と一致。提案は同期済みである。今回の新着5部門返却による項目判定の変更はない。
+
+証跡参照（内容の範囲・未取得は[登録簿](../../sessions/registry.md)と[FINAL-v2](FINAL-v2.md)参照）:
+
+- 1–15 `codex/businesses-1-15-return@565fc3f2191b64ade84708689b2bb3b322449a51`, `businesses-1-15.md` blob `573e473136ac57c51d495471863ba90215d007f7` — FINAL-v2未取得事項との自己点検差分。
+- 16–50 `codex/businesses-16-50-return@294bf65e69c0e8f798826bf315b944c19d4a34c7`, `businesses-16-50.md` blob `ed783fa8defbd0a86c6b23bd9aed9620f42d9344` — 項目08一覧とB20/B35/B44/B41/B45の必要原典。
+- 51–100 `codex/businesses-51-100-return@5ac50e83964b0a01962841471ba8df3739c2d9d5`, `businesses-51-100.md` blob `762cfc388459735dddba1c2e152062a108ee15c3` — 請求パック自己点検と継続未取得事項。HOLD50維持。
+- 商業 `codex/commercial-return@c9643de5c654d4f93490aa1408a3a414ce41a796`, `commercial-execution.md` blob `9dd6e51f9ae1fa588e55932c5ad3e50d1df96d14` — 追跡表最新照合日は未取得。
+- CORE `codex/core-return@908f3724dc048cbf00b8a9deb94b6e6edcd8be9d`, `core.md` blob `ab31a7831e0c5d86c5fc9e4a0557991d24c25e08`; HQ手順 blob `63037d64f2fdb0af4309a3077c8ade23d885f0b9` — Windows原票の受入方法を文書化したもので、実機原票は未取得。
+
+経営HQの独立検証は実行中のため今回対象外。HQ返却が届いた後に別途反映する。これは状態同期であり、独立した判定ではない。
+
+項目16の当日実測参照を更新: 2026-12-02 20:45 JSTに7つの既存IDを再確認し、6 enabled / 1 disabled、各最新run/result IDは一致、delivery unknownを[安定台帳](../../../operations/stability-ledger.md)へ追記した。これは既存jobの状態を観測した記録で、receipt・監査履歴・全発火・下流重複・7日安定を証明しない。項目16は引き続きIn progress。

@@ -254,3 +254,19 @@ The seven-day window still needs six more consecutive daily records, actual deli
 | `6b05900f418481918dd2d08bec65ef5a` | enabled / 12-02 20:45 | `d6ad1064-473c-8332-8e60-a4eed48fc12a`（19:45 / 19:43:56 / 19:46:05） | completed、result ID一致、failure=false、unknown |
 
 今日の最新表示runは6 ID分でcompleted、集中jobはdisabledで今日のrun表示なし。peekは各ID最新1件のみで全発火数ではない。deliveryは7件ともunknown。7つの表示run IDは互いに異なるが、業務処理単位の二重適用は下流監査との結合がなく未確認。受領receipt/設定履歴を閉じるには既存IDの管理画面の配信詳細・receipt/message ID・設定監査履歴、重複を閉じるには各書込み先のrun ID/安定業務ID/idempotency key対応監査履歴が必要。7日連続の証跡未成立、安定認定なし。未来日・過去日は埋めない。
+
+## Day 0 同日追記 — 2026-12-02 20:45 JST（既存7 IDのread-only再確認）
+
+取得時刻: 2026-12-02 20:45 JST。各既存job IDを `automations.peek(jawbone_id)` で個別再確認。設定・周期は変更していない。UTCのrun記録をJSTへ換算。
+
+| Job ID | 状態 / 次回予定 JST | 最新表示run（予定 / 開始 / 完了 JST） | 結果 / delivery |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | enabled / 12-02 21:00 | `f13a5222-a7c4-8329-831d-8c5c52aa6186`（15:00 / 14:59:42 / 15:04:59） | completed、result ID一致、unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | enabled / 12-02 21:09:49 | `3a24fab9-e9c4-832e-b485-9462bc47bfa8`（20:09:49 / 20:14:33 / 20:17:45） | completed、result ID一致、unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | disabled / 次回なし | `5159a553-8018-8332-a65a-06faa58a1a75`（11-30 23:00 / 23:01:48 / 23:07:57） | completed、result ID一致、12-02 run表示なし、unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | enabled / 12-02 21:30 | `53bc960d-b9c0-8332-9439-fa8f57918342`（15:30 / 15:35:00 / 15:40:57） | completed、result ID一致、unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | enabled / 12-03 08:00 | `22178f02-ec7c-832b-badd-2929b36229ec`（12-02 08:00 / 08:03:43 / 08:07:45） | completed、result ID一致、unknown |
+| `6b05ba93e590819189c44d2e0b766710` | enabled / 12-02 21:00 | `1ded45f2-af98-8323-beb7-5597a0c41eba`（15:00 / 14:59:22 / 15:01:15） | completed、result ID一致、unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | enabled / 12-02 20:45 | `d6ad1064-473c-8332-8e60-a4eed48fc12a`（19:45 / 19:43:56 / 19:46:05） | completed、result ID一致、unknown |
+
+6 ID enabled、集中job 1件はdisabled。上表は各IDの最新runのみで、本日の全発火や発火件数を確定しない。最新表示run IDは別々だが、下流業務の重複適用は権威ある書込先との独立照合がなく未確認。全7件のdeliveryはunknown。receiptを閉じるには各既存IDの管理画面にある配送詳細（状態、時刻、送信先、receipt/message ID）と設定監査履歴が必要。重複の閉鎖には書込先監査/活動履歴でrun IDと安定業務ID/idempotency key、適用時刻、重複/拒否結果を結ぶ必要がある。7日連続記録は揃っておらず安定認定なし。未来日・過去日の後埋めなし。

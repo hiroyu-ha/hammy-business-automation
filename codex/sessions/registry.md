@@ -259,3 +259,23 @@ CORE bundleの追加kit/blob識別（Git blob SHA-1）: `01-s01-deployment.ps1` 
 - CORE send-set内のkit Git blob SHA-1: `01-s01-deployment.ps1` `5da68c7335a5981f5776f46e23735c590c4f1661`; `02-natural-cycles.ps1` `5324e708f3cc54de4026eb9bf73f06407670c742`; `03-queue-evidence.ps1` `1fbc29c7746d495bf6b0fd833d99cfaf4f5ab72b`; `04-verifier-evidence.ps1` `2f975f9166cb19b5dfdf74ef9251cb4e2363eddd`; `05-cmd1020-local-hash.ps1` `bdc44135cc6b51d8ef04f86410d937302c0a1f50`; `06-cmd2342-recompute.ps1` `c1d12d5a10479405d0d0096bdeb07da8b6f96b69`; `07-diagnostic-inputs.ps1` `8c581582fb1c84779904bf37a795c780bfb4bffc`; `08-claim-fleet-mapping.ps1` `0805489513de307a733776d40837d2492e8d0cd0`; `windows-kit/README.md` `93220860775d8c3e551fe0f1f1306d2984acf087`; `windows-kit/manifest-template.csv` `0f0ce502a7e765d18c1163048caee04d6ac23146`. Each was reported/checked as identical to the existing pinned build-out kit file.
 
 These branch-side supporting page/checklist edits are indexed by path and blob for reference only. `acceptance/checklist-20.md` on `feat` remains untouched by this build-out aggregation; `checklist-proposal.md` only records statuses already present in the current source.
+
+## 2026-12-02 JST — 5部門返却の証跡集約
+
+開始時 `git fetch origin` と全remote branchの明示ref更新を行った。確認した先端は build-out `8d9cecf774fe2ab0119d9cc5b0a6c03670d32cab`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、1–15 `565fc3f2191b64ade84708689b2bb3b322449a51`、16–50 `294bf65e69c0e8f798826bf315b944c19d4a34c7`、51–100 `5ac50e83964b0a01962841471ba8df3739c2d9d5`、商業 `c9643de5c654d4f93490aa1408a3a414ce41a796`、CORE `908f3724dc048cbf00b8a9deb94b6e6edcd8be9d`。全て依頼指定SHAと一致。
+
+| 部門 | branch先端 / 実読ファイル (blob SHA) | 確認できた追加記録（限定） | 未取得・判定範囲外 |
+|---|---|---|---|
+| 事業1–15 | `codex/businesses-1-15-return@565fc3f2191b64ade84708689b2bb3b322449a51`; `codex/returns/businesses-1-15.md` `573e473136ac57c51d495471863ba90215d007f7` | 最新FINAL-v2との自己点検差分を追加。B04/B06、他13事業、Windows原票、7 job、追跡表、安定記録、重複照合、切替/保管などの請求パック粒度と不足を項目別に記録。現行claim・正規原票の取得や項目08判定変更ではない。 | 各事業のcurrent owner/claim・正規I/O、取引receipt、queue同一run証拠等。独立検証はHQ返却待ち。請求未送信。 |
+| 事業16–50 | `codex/businesses-16-50-return@294bf65e69c0e8f798826bf315b944c19d4a34c7`; `codex/returns/businesses-16-50.md` `ed783fa8defbd0a86c6b23bd9aed9620f42d9344` | 項目08のB16–B50一覧を追加し、事業別に最後に確認できたスナップショット/資料と必要な原典・次の取得先を記載。B20はHQ v42の読取確認も本番追記方式・現owner/claim・全行 disposition を確定しない。B35/44は現行受付I/O/claim未取得。B41/45の過去研究資料は終了・対象外・移管を証明しない。 | B20本番実装・owner/claim、B35/44正規受付契約とclaim、B41/45現在の状態決定原票。判定は変更せず、原典未照合。 |
+| 事業51–100 | `codex/businesses-51-100-return@5ac50e83964b0a01962841471ba8df3739c2d9d5`; `codex/returns/businesses-51-100.md` `762cfc388459735dddba1c2e152062a108ee15c3` | 最新FINAL-v2との請求パック自己点検差分を追加。B73を含む50件の請求項目と所在/owner/監査証跡の欠落を区分。run記録やpackは現仕様・owner/claim・配信receiptの代替でない。HOLD50維持。 | B73現行仕様一式、owner/claim、正規locator/stable key、実runと独立receipt、全件の現行status照合。商用実行なし。 |
+| 商業実行 | `codex/commercial-return@c9643de5c654d4f93490aa1408a3a414ce41a796`; `codex/returns/commercial-execution.md` `9dd6e51f9ae1fa588e55932c5ad3e50d1df96d14`。追加参照 `divisions/commercial-execution.md` blob `7527996e11d01c4b8a57ce0409238510647c7a24` | 最新商業マスター再読と請求パック項目別整合確認を記載。マスターの更新メタデータから追跡表の最新照合日は得られない。依頼文は未送信。 | 商業追跡表の最新照合日、現行owner/claim、正規追跡表参照の照合結果。案件内容は集約しない。 |
+| CORE | `codex/core-return@908f3724dc048cbf00b8a9deb94b6e6edcd8be9d`; `codex/returns/core.md` `ab31a7831e0c5d86c5fc9e4a0557991d24c25e08`; `core-windows-send-set/05-HQ本部受入検証手順.md` `63037d64f2fdb0af4309a3077c8ade23d885f0b9`; README `c59cc471cfc613e30da081fc0aae062f020f4e00` | HQ受入向けread-only検証手順を追加。受領manifestの独立信頼、SHA-256/size、run/cycle・取得/受領時刻、11群別のlinkage/Not retrieved基準、機微情報の私有保管を規定。これは実行手順のみ。 | 実Windows原票11群、実機run/cycle、現行claim/ownerは未取得。CMD1020 BLOCKEDを維持し、手順は実行していない。 |
+
+### 今回対象外
+
+HQ独立検証返却は到着・実行中と伝達されており、今回の5部門対象に含めない。次のHQ返却が到着した後に別集約する。実際の会話本文や状態は今回照会していない。返却文書に記された請求・説明は送信/実行の証明ではない。
+
+### checklist提案同期の再確認
+
+`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` の `acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` を読み、現提案の項目別状態と照合した。02 PASS（本部判定注記あり）、19 PASS、残りも提案の状態列と一致することを確認した。今回の追記は証跡参照のみで、構築側の判定変更なし。
