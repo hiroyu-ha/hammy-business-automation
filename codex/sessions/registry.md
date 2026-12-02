@@ -1263,3 +1263,14 @@ push前に全対象refを再`ls-remote`/fetchしたところ、HQは`8d9b4b2c9b5
 さらに後着した最新返却を実読: B16巡回169 `b650aaecdf109d31dc3995f3c7dc08e679b33183` / `businesses-16-50.md` blob `b1702577fc24a801f07c28eac8f62f232e02aed3`（特別5件の未取得を再点検、新業務原票なし）、B51巡回169 `0d8ffd0e170c3fe0cc3b533da21406adadead1af` / `businesses-51-100.md` blob `b67fa71988c4f65b3ea2aa31b0a6bdca53c53cc9`（locator/取得役割と不足証跡の一覧を補足、B73・item08等の現行原票未取得、HOLD50維持）、商業巡回169 `f88c8b9607862c81b211709fe01d12e82c6752e5` / main `e4a369ff6c745d39993ff50e03898ef2836f669c`、handoff `6ea67fc1375fcd811805a25490442ca5a676dc17`、division `9447061647090436a9ee2fc678ef95fde6095f50`（HQ167/build-out167参照を更新、tracker/担当/最新照合日未取得。最新commit subject/sectionはいずれも巡回169で一致）、CORE巡回169 `18c37b1ccb5fc60645bdcffd3f82cc58648809f3` / `core.md` blob `22761633e27617bfb13fe9669b62eacf537fc4ec`（Windows11群未取得・CMD1020 BLOCKED）。これら4先端はHQ168 cutoff後着のためHQ未検証。商業の古いe34/747 commit subjectと本文番号の食い違いは履歴として残るが、現在のf88の巡回169見出し・subjectは一致。
 
 今回のbuild-out対象は開始時の最新集約`79cdb37…`の後続追記。独立したbuild-out巡回168専用commitは取得時点で未着。STOP/HOLD50維持。判定変更・PASS格上げなし。
+
+
+## 巡回169 ref再照合（2026-12-03 JST）
+
+開始時ls-remote実測とfetchでHQ 8d9b4b2c9b5f3f010762f7c9705b5ee2636ba248、B1 f01e196bb784d168457a78f11a48cfc724bf2482、B16 b650aaecdf109d31dc3995f3c7dc08e679b33183、B51 0d8ffd0e170c3fe0cc3b533da21406adadead1af、商業 f88c8b9607862c81b211709fe01d12e82c6752e5、CORE 18c37b1ccb5fc60645bdcffd3f82cc58648809f3を再確認。これらpath/blobと要旨は既存の巡回169登録にあり、内容を再読した。HQ168は部門168返却5件を文書/Git参照範囲で照合。今回の部門169返却4件は実読済みだがHQ168 cutoff後着。B1現先端はP168でP169は未着。部門167はHQ167文書/Git照合の記録を維持。業務原票の増分なし。判定変更/PASS格上げなし、STOP/HOLD50維持。
+
+
+
+### 作業中後着ref（push前再fetch、本文実読）
+
+開始後の再fetchでB1–15が巡回169 9eab6281590e6cee61d801fadf54fec545ec4a5d（businesses-1-15.md blob 3bd7ea5ea3c3a38b38a424aec451bfdedc9366ac）、B16–50が巡回170 b0870b3582f9e7dd6f48df1c52d9642424310721（businesses-16-50.md blob 204d6d70a40e047c6d97d83afb8ed3186de41aa6）、商業が巡回170 edfc150319023dbe3d4f2292c1f9c17ea2852569（main blob ce554317c48d1226380115314ca14750ab2847fc、handoff 8f758642e7f2036affcad11510c2ca401d36db63、division 030476c63645a225c6df04620453d6b2283a1bda）、COREが巡回170 6f2d95a462ffa4687e14078c955f798e15794de4（core.md blob 760b06481d5cffcf157648259508f12852076149）へ進んだ。B51は巡回169 0d8ffd0e170c3fe0cc3b533da21406adadead1afのまま。各追加節/差分を実読。B1 B04/B06 owner/claim・取引原票・job全履歴/receipt/audit・CMD1020全ACK未取得、B16特別5件のcurrent row/key・owner/claim・本番writer/受付/decision原票未取得、B51 B63/B86/B96/B97/B73/item08原票未取得、商業正規tracker/現担当/照合日未取得、CORE Windows原票11群・custodian/claim/ACL/private transfer未取得/CMD1020 BLOCKEDを維持。これらはHQ168後着でHQ未検証。build-out開始先端は750e7e3のまま。B1に巡回169返却が到着したため、開始時の未着記録をこの追補で更新する。判定/PASS変更なし、STOP/HOLD50維持、対外送信なし。

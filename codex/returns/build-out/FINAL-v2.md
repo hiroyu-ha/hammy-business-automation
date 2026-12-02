@@ -1345,3 +1345,24 @@ push前`git ls-remote`/fetchでHQが`8d9b4b2c9b5f3f010762f7c9705b5ee2636ba248`�
 その後の部門先端としてB16巡回169 `b650aaecdf109d31dc3995f3c7dc08e679b33183` / `businesses-16-50.md` blob `b1702577fc24a801f07c28eac8f62f232e02aed3`、B51巡回169 `0d8ffd0e170c3fe0cc3b533da21406adadead1af` / `businesses-51-100.md` blob `b67fa71988c4f65b3ea2aa31b0a6bdca53c53cc9`、商業巡回169 `f88c8b9607862c81b211709fe01d12e82c6752e5` / main `e4a369ff6c745d39993ff50e03898ef2836f669c`・handoff `6ea67fc1375fcd811805a25490442ca5a676dc17`・division `9447061647090436a9ee2fc678ef95fde6095f50`、CORE巡回169 `18c37b1ccb5fc60645bdcffd3f82cc58648809f3` / `core.md` blob `22761633e27617bfb13fe9669b62eacf537fc4ec`を実読した。各返却はHQ168 cutoff後着でありHQ未検証。B16特別5件、B51/B73/全50 item08、商業tracker/担当/照合日、CORE Windows11群/CMD1020の未取得を維持。新しい業務原票は確認できず、HOLD50維持。商業の古いcommit subject/本文巡回番号差は履歴上に残るが、最新f88 commit subjectと巡回169見出しは一致する。
 
 今回のbuild-out基点は`79cdb37…`。専用の構築巡回168集約commitは再fetch時点で見つからない。判定変更・PASS格上げなし。STOP/HOLD50維持。
+
+
+### 巡回169再照合の確定
+
+開始時ls-remote/fetchの実先端と返却本文を照合した。各P169返却のpath/blobは直前の巡回169表にすでに登録されていたため、重複表は作らず、その表が本実読と一致することを確認した。HQ168の対象はP168返却5件の文書/Git照合まで。P169のB16 b650aaecdf109d31dc3995f3c7dc08e679b33183、B51 0d8ffd0e170c3fe0cc3b533da21406adadead1af、商業 f88c8b9607862c81b211709fe01d12e82c6752e5、CORE 18c37b1ccb5fc60645bdcffd3f82cc58648809f3は本文を実読したがHQ未検証。B1巡回169は未着。P167の5返却はHQ167の文書/Git照合範囲として既記録のとおり。業務原票・current claim・receiptの新証跡なし。判定変更/PASS格上げなし。STOP/HOLD50維持。
+
+
+
+### push前後着ref — 実読追補
+
+再fetch時のbuild-out先端は750e7e3c239a374692da0e613a402d7284282a3cで不変、HQは8d9b4b2c9b5f3f010762f7c9705b5ee2636ba248で不変。部門先端は開始後に以下へ進み、差分本文とblobを読み直した。
+
+| 部門 | 実先端・返却file/blob | 実読要約・検証cutoff |
+|---|---|---|
+| B1–15 | P169 9eab6281590e6cee61d801fadf54fec545ec4a5d / businesses-1-15.md / 3bd7ea5ea3c3a38b38a424aec451bfdedc9366ac | HQ168/build-out168とのcutoff比較、B04/B06・job・CMD1020の未取得継続。業務原票追加なし。HQ168後着。 |
+| B16–50 | P170 b0870b3582f9e7dd6f48df1c52d9642424310721 / businesses-16-50.md / 204d6d70a40e047c6d97d83afb8ed3186de41aa6 | HQ168/build-out168反映を記録。特別5件のcurrent row/key、owner/claim、writer/受付/decision原票未取得。HQ168後着。 |
+| B51–100 | P169 0d8ffd0e170c3fe0cc3b533da21406adadead1af / businesses-51-100.md / b67fa71988c4f65b3ea2aa31b0a6bdca53c53cc9 | 先端不変。B63/B86/B96/B97/B73と全50 item08原票未取得。HOLD50維持。 |
+| 商業 | P170 edfc150319023dbe3d4f2292c1f9c17ea2852569 / main ce554317c48d1226380115314ca14750ab2847fc; handoff 8f758642e7f2036affcad11510c2ca401d36db63; division 030476c63645a225c6df04620453d6b2283a1bda | 正規tracker/担当/照合日未取得。HQ168検証の商業対象はP168 747f980までで、P169 f88/P170 edfcはHQ未検証。 |
+| CORE | P170 6f2d95a462ffa4687e14078c955f798e15794de4 / core.md / 760b06481d5cffcf157648259508f12852076149 | Windows原票11群・現任custodian/claim/ACL/private transfer未取得、CMD1020 BLOCKED。HQ168後着。 |
+
+従ってB1の巡回169は開始時refより後着して実読済みだがHQ未検証。B16/商業/COREの巡回170も開始cutoff後着で本文実読済み・HQ未検証。B51は巡回169先端不変。HQ168検証の文書/Git範囲はP168返却5本に限る。build-outへの記録は文書集約で、業務原典照合を意味しない。

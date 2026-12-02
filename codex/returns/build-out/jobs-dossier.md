@@ -521,3 +521,18 @@ peek時刻は05:07 JST。latest_resultは各latest runと一致し、failure表�
 取得時点で当日JST 05:45のlatest runはID `23d35185…`としてcompleted表示、結果run IDも一致。ほか6件のlatest runは前回と同じで、新しい当日run表示なし。ただしlatest-only peekのため当日全発火の網羅とは扱わない。receipt/recipient受領statusは全件unknownで、冪等キーによる重複照合も未実施。必要な取得物は7 IDの管理画面Run history全件、schedule/settings change audit、delivery/notification receipt ID・status・宛先・時刻、recipient側message/receiptと適用/拒否記録、stable business/idempotency keyによる重複audit。持ち主はHQ automation管理者および宛先側custodian。
 
 read-only peekのみ。job作成・変更・改名・再有効化・手動実行・再送なし。
+### 2026-12-03 06:04 JST — 巡回169、既存7 jobのread-only再確認
+
+21:04:00 UTC（06:04 JST）に既存IDのみを各1回peekした。6件active/enabled、集中job 1件finished/disabled。作成・変更・再有効化・手動実行・再送なし。周期は保存scheduleの反復設定の読み取り。
+
+| job ID | 状態・表示周期 | latest run ID (scheduled → started → completed, UTC) | 結果/配信 |
+|---|---|---|---|
+| 6b05b6f47cb88191b5a3e4d7b7536156 | active; daily 09:00/15:00/21:00 JST | c3b5b8f2-3ffc-8331-b861-48f003a4fccc (12-02 12:00 → 11:58:46.714 → 12:01:52.870) | completed; unknown |
+| 6b05b6cd1e708191a9afb52a252cdfbe | active; hourly | f5378273-ee14-832f-880a-2096a7c8d431 (12-02 20:09:49 → 20:09:10.534 → 20:12:51.938) | completed; unknown |
+| 6b0637c0d84c81918b39426079e2bdbe | finished/disabled; November hourly window | 5159a553-8018-8332-a65a-06faa58a1a75 (11-30 14:00 → 14:01:48.172 → 14:07:57.065) | completed; unknown |
+| 6b0613a89ce081918c5eafe9357893c6 | active; daily 09:30/15:30/21:30 JST | b45aece3-3484-8326-811a-2f88f4592fda (12-02 12:30 → 12:33:15.290 → 12:37:07.667) | completed; unknown |
+| Automation_ef584e3760788191bc70294b263500b4 | active; daily 08:00 JST | 22178f02-ec7c-832b-badd-2929b36229ec (12-01 23:00 → 23:03:43.927 → 23:07:45.191) | completed; unknown |
+| 6b05ba93e590819189c44d2e0b766710 | active; daily 09:00/15:00/21:00 JST | 38266c06-2bec-832b-8776-73ec72620f1c (12-02 12:00 → 11:58:06.085 → 12:00:16.924) | completed; unknown |
+| 6b05900f418481918dd2d08bec65ef5a | active; hourly at :45 | 23d35185-2054-832a-9f72-e2595a7c0672 (12-02 20:45 → 20:47:52.037 → 20:50:07.763) | completed; unknown |
+
+API上、全7件のlatest result IDはlast-run IDと一致しfailure flag=false。latest-onlyのため本日全発火や全履歴を示さず、delivery unknownは配信成功の証拠ではない。重複は未確認。残りを閉じるには既存7 IDのRun history全件、schedule/settings change audit、各delivery receipt（宛先・receipt ID・時刻・status）、recipient受領/適用記録とstable business/idempotency key監査が必要。
