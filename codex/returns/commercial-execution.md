@@ -1425,3 +1425,11 @@ HQ171は商業P173 `0089d96ced17bb018140465d3e217bdad8a64f1e`（main `845355eda6
 STOP/HOLD50維持、判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。定期job変更・新設・実行・再送なし。
 
 **やりのこしたことは？** HQ172の到着・実読、P175返却の後続検証/集約、正規tracker/custodian・実担当・公式最新照合日の原票取得と本部照合。
+
+### 巡回175後着追補 — HQ172検証（本文確認済み）
+
+push前再`git ls-remote`/fetchでHQが`26082fe9629c415c0bde3968360f328439780d34`へ進んだ。`codex/returns/hq.md` blob `1a8c7e1a2fd0fd099fb10d607a4fc08fb6cafd06`の巡回172独立検証節を実読した。HQ172はbuild-out173 `a08b72e3b656021b08f66bc4e790f1defbd96b1c`と開始時の各部門latest tipを照合し、商業P174 `cc82b8673f7ae25553d71cbb2f587bca28ce025e`のmain `3969ea8191f6050cc81e9f2a46aa762bad38320e`、handoff `0aaf3a18ca8be641daa10ea8937dbffd5195b82a`、division `405ffb4ccfadff8662d09afccd811f12efe49b4b`を文書/path/blob範囲で検証している。構築173 FINAL-v2/registryに登録されたrefとも一致。従ってP174はHQ172・構築173で文書/Git参照照合済み。業務原票、現tracker/owner、最新照合日、receiptの検証ではない。
+
+HQ172本文は構築174集約を未着と記録。今回のP175返却はHQ172・構築173のcutoff後着であり、未検証・未集約。正規tracker/custodian・実担当・公式最新照合日の原票は引き続き未取得。持ち主の役割と取得経路は本節前記のとおり。照会文未送信。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。
+
+**やりのこしたことは？** 構築174集約とHQ173以降の到着確認・照合、P175返却の後続検証、正規tracker/custodian・実担当・公式照合日の原票取得と本部照合。
