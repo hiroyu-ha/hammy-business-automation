@@ -440,3 +440,23 @@ latest-only応答では当日全発火数・結果の網羅、receipt、recipien
 ## 2026-12-03 04:38 JST — 7 ID再peek
 
 ID指定のread-only `automations_peek`で既存7件を再照会し、結果は直前04:32表と同じ。6 active/enabled、集中ID `6b0637c0d84c81918b39426079e2bdbe` finished/disabled。各latest run ID/recorded statusに更新はなく、全delivery unknown。B1巡回162文書内の04:35:49 JST peekも同じlatest-only値を報告するが、これは部門側の別観測として扱う。当日全発火、receipt、全run history、settings audit、recipient/重複照合は未取得。発火なしとはしない。job操作なし。
+
+## 2026-12-03 04:47–04:48 JST — 既存7 jobのread-only再照会
+
+automations_peekで既存7 IDを個別照会。6 active/enabled、1 finished/disabled。latest run表示が変化したのはID 6b05900f418481918dd2d08bec65ef5aのみ。
+
+| exact ID | 状態 | run ID | scheduled_for / started_at / completed_at (UTC) | latest-result・delivery |
+|---|---|---|---|---|
+| 6b05b6f47cb88191b5a3e4d7b7536156 | enabled / active | c3b5b8f2-3ffc-8331-b861-48f003a4fccc | 12-02 12:00 / 11:58:46 / 12:01:52 | 前回result、delivery unknown |
+| 6b05b6cd1e708191a9afb52a252cdfbe | enabled / active | 107f9588-60c0-8322-abbb-b13e144e3045 | 12-02 19:09:49 / 19:06:33 / 19:10:24 | delivery unknown |
+| 6b0637c0d84c81918b39426079e2bdbe | disabled / finished | 5159a553-8018-8332-a65a-06faa58a1a75 | 11-30 14:00 / 14:01:48 / 14:07:57 | delivery unknown |
+| 6b0613a89ce081918c5eafe9357893c6 | enabled / active | b45aece3-3484-8326-811a-2f88f4592fda | 12-02 12:30 / 12:33:15 / 12:37:07 | delivery unknown |
+| Automation_ef584e3760788191bc70294b263500b4 | enabled / active | 22178f02-ec7c-832b-badd-2929b36229ec | 12-01 23:00 / 23:03:43 / 23:07:45 | delivery unknown |
+| 6b05ba93e590819189c44d2e0b766710 | enabled / active | 38266c06-2bec-832b-8776-73ec72620f1c | 12-02 12:00 / 11:58:06 / 12:00:16 | delivery unknown |
+| 6b05900f418481918dd2d08bec65ef5a | enabled / active | 3411eca3-4784-8331-ab01-e349ff571bcb | scheduled 2026-12-02T19:45:00Z / started 2026-12-02T19:46:26.711529Z / in_progress | latest_result is previous run e2b5620f-13fc-8326-9045-dfe2de5250a3; delivery unknown |
+
+latest-only表示では当日発火全数・結果、receipt、recipient受領、全履歴、settings audit、宛先側重複を確認できない。発火なし/重複なしとはしない。新設・変更・再有効化・手動実行・再送なし。
+
+## 2026-12-03 04:53 JST — 最新run状態の再確認
+
+再度ID指定のread-only peekで既存7件を確認。6件active/enabled、集中ID 6b0637c0d84c81918b39426079e2bdbeはfinished/disabled。直前のin_progress観測対象ID 6b05900f418481918dd2d08bec65ef5aのrun 3411eca3-4784-8331-ab01-e349ff571bcbはcompletedに変わり、completed_atは2026-12-02T19:48:55.668611Z。latest_result IDも同runに一致。残る6件は前表のlatest run/statusのまま。deliveryは全件unknown。04:48のin_progress/latest_result旧IDという表示差は時点別観測として残す。結果妥当性、recipient受領、receipt、全run history、settings audit、宛先側重複は未取得。完了status表示から配信・業務完了を推定しない。操作なし。

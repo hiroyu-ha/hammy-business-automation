@@ -1175,3 +1175,31 @@ CORE先端が `e5834c6`から`d2d5f1bf6941213a3c30876e89c5c21d37a0137f`へ進ん
 ### 04:39 JST — B1巡回162返却の後着読了
 
 再fetchでB1が `df417c2`から `1355319024da58e0e9531e7d8535ef4864c55a2d`へ前進。`codex/returns/businesses-1-15.md` blob `80c679ae5e05e34209c45bed50b20ba05f11231e`の57行を実読した。記載はHQ `5be3856`/build-out `ee87fae` cutoffとの差、B04/B06のowner/claim・同一order IDでの注文/決済/提供/recipient receipt原票に必要な custodian 経路、clarify項目4未訂正、CMD1020全ACKの取得条件、04:35:49 JSTの既存7 job latest-only peek。どれも部門文書上のscope/自己点検で、業務原票そのものではない。B04/B06現owner/claim・注文受領原票・job全履歴/receipt/audit/recipient重複照合・CMD1020全ACK/全保存先の証跡は未取得。今回直接行った04:38 JST頃のpeekもlatest-onlyで delivery unknown、当日全runを網羅しない。B1巡回162返却はbuild-out開始cutoffおよびHQ検証cutoff後着。タスク完了、業務完了、HQ検証済みとは扱わない。判定変更/PASS格上げなし。EOF
+
+## 巡回163 — 開始時実測と後着返却の集約
+
+開始時git ls-remoteとgit fetchで対象tipを照合。build-out 39cbe29f509b1472a80b93ee28401993d66e45b4、HQ ac542b40f4dc52c1bdfcb5312cf63ed6d0de93ab、B1 1355319024da58e0e9531e7d8535ef4864c55a2d、B16 bf1b5c6828a02bc312baa66488e553cf7f1912e3、B51 b238cec87b21ca8ff1e64258e3ffb68a28fa6ba2、商業 feda216843350848846e85225d645d19d1d466be、CORE d2d5f1bf6941213a3c30876e89c5c21d37a0137f、clarify d07cf33023b5ab6ce59e307b4acc97acbb995cc8。指定先端と違ったのはB16のみで、cd0dec3からbf1b5c6へ前進。fetch後も一致した。
+
+HQ ac542b4の巡回162節、B1 1355319の巡回162節、B16 bf1b5c6の巡回163追記、B51 b238cecの巡回161節、商業feda216の巡回161・3文書、CORE d2d5f1bの巡回162節、clarify d07cf33の項目4を現ref/blobで確認。B16 blobは7e86a59bde5ac9fd8df2b52368f242dd8e1282c3。B16追記ではHQ ac542b4とbuild-out 39cbe29を参照しているが、これは部門文書の記述でありHQ163/build-out163の完了を示さない。特別5件（B20/B35/B44/B41/B45）の現行row/key、named owner/claim、原票は引き続き未取得。
+
+その他の未取得も維持：B04/B06 owner/claimと注文・提供・受領原票、B63/B86/B96/B97全履歴・正式適用、B73現行仕様一式、50件item08原票、商業tracker/担当/照合日、CORE Windows原票11群/CMD1020全記録、job receipts/settings audit/宛先側重複、clarify項目4訂正。HQ163と各部門巡回163/162は並行中・未完了扱い。部門返却をHQ検証済みとは扱わず、判定変更/PASS格上げなし。STOP/HOLD50維持。対外送信なし。
+
+## 既存7 job 04:47–04:48 JST 実測
+
+ID指定read-only peekで既存7件を照会。6件active/enabled、集中ID 6b0637c0d84c81918b39426079e2bdbeはfinished/disabled。状態変化を確認したのはID 6b05900f418481918dd2d08bec65ef5aで、run 3411eca3-4784-8331-ab01-e349ff571bcb、scheduled 2026-12-02T19:45:00Z、started 2026-12-02T19:46:26.711529Z、確認時in_progress。latest_resultは旧run e2b5620f-13fc-8326-9045-dfe2de5250a3のままで新runと不一致、delivery unknown。残る6件のlatest run表示に更新はなかった。全run履歴、当日発火全数/結果、配信receipt、settings audit、宛先側重複照合は未取得。安定日とはせず、job操作なし。
+
+### 04:52 JST 再fetch — HQ163と後着B1/B51/商業/COREの記録
+
+開始後のref再fetchでHQ・B1・B51・商業・COREがさらに前進したため、差分と返却文書を実読し、path/blobを固定して記録した。
+
+| 対象 | 後着先端 / path blob | 追記内容・未取得 |
+|---|---|---|
+| HQ巡回163 | e8c094feb8e7ae179fba7b076baf56bf02d282e6 / hq.md 7633cc06b41c1c62986f67615dff59331c9e625d | HQ162 cutoffとbuild-out 39cbe29のGit参照比較。後着B1/B51/商業/COREも含めたpath/blob表。検証は文書・Git参照に限定。 |
+| B1巡回163 | 4b8ce6c1f5968ba3d4e1790d1c44e958ccfd2346 / businesses-1-15.md af6ae466eb44ea25cc2ee93dfd9dc68ad0eb5500 | B04/B06 current owner/claim・取引から受領原票、job全履歴/receipt/audit、CMD1020全ACKと全保管先記録未取得。 |
+| B51巡回162 | e3a22a836c257bd8af0f547f6f090d499802aa23 / businesses-51-100.md 26827e47d91db4cad9dc6fb6afd55b15a7693544 | B63/86/96/97、B73、全50件item08現行記録とcustodian/locator未取得。HOLD50維持。 |
+| 商業巡回162 | 78aac671fadccb05e2206b992fa5613c3530ea32 / main f6231d575b35373f416791aa88e95adecbde3a1c; handoff 8bb5f36bed26978343736986991eec945b5da6cb; division 0205caec78c113476f6a1ba33b3ac8447866e875 | HQ/指定build-out cutoff後着の返却範囲を記録。正規tracker/custodian、担当、公式最新照合日未取得。 |
+| CORE巡回163 | 776e5116c0f33ba8a16294a6b7f726761e3f9f7d / core.md b25425cbf0dbde48ee8f9adad132cffdec0322c7 | 原票11群と現owner/claim/ACL/private transfer未取得、CMD1020 BLOCKED。 |
+
+これらの先端はHQ ac542b4の独立検証cutoff後着で、さらに新たなHQ検証を得ていない。build-out開始tip 39cbe29の後着文書として今回のcommitに収載する。部門/HQ巡回タスクは並行中・未完了扱いを維持する。Git上の返却追記を原票の証明やセッション完了へ転用しない。
+
+04:48:48 JST前後の観測ではjob ID 6b05900f418481918dd2d08bec65ef5aのrun 3411eca3-4784-8331-ab01-e349ff571bcbがin_progress、resultは旧run ID。後続のread-only再peekで同runのcompleted_atは2026-12-02T19:48:55.668611Z、result IDも一致し、04:53 JST時点の7 ID全体で新たなlatest runはなし。delivery全件unknown。時間別表示差を配信成功・重複なしとみなさず、7日安定とも認定しない。job変更なし。

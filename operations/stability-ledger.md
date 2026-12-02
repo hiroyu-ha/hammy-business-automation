@@ -589,3 +589,19 @@ B1巡回159返却（`businesses-1-15-return@036477b2afc2dea92a127ba561d85179ba3e
 - **配信・重複:** delivery全件unknown。receipt/recipient receiptと宛先key独立照合は未取得。
 - **復旧・変更:** 参照のみ。復旧履歴不明。job変更・新設・再有効化・起動・再送なし。
 - **7日安定:** 配信・発火網羅・重複照合の証跡不足により認定しない。
+
+### 2026-12-03 04:47–04:48 JST — 既存7 jobの実測
+
+- 状態: 既存7 exact IDをread-onlyで照会。6件enabled/active、集中ID 6b0637c0d84c81918b39426079e2bdbeのみdisabled/finished。
+- 発火・結果: ID 6b05900f418481918dd2d08bec65ef5aのrun 3411eca3-4784-8331-ab01-e349ff571bcbをscheduled 04:45 JST、started 04:46:26 JST、確認時in_progressで観測。completed_atなし。latest_resultは前run e2b5620f-13fc-8326-9045-dfe2de5250a3で新runと不一致。ほか6件に新しいlatest runは表示されなかったが、全run historyでなく当日全発火/結果回収は未確定。
+- 配信・重複: 全delivery unknown。新runのreceipt/result、recipient受領、宛先側stable keyによる重複照合は未取得。
+- 復旧・変更: read-only参照のみ。復旧有無不明。job作成・変更・再有効化・実行・再送なし。
+- 7日安定: run実行中・結果未確定、配信/重複照合不足のため認定しない。
+
+### 2026-12-03 04:53 JST — job run結果表示の再確認
+
+- **入力・状態:** 既存7 IDをread-onlyで再peek。6件active/enabled、1件finished/disabled。
+- **発火・結果:** run 3411eca3-4784-8331-ab01-e349ff571bcb（job 6b05900f418481918dd2d08bec65ef5a）は、04:48頃in_progress、completed_atなし・latest_resultが旧run IDだった表示から、その後completed、completed_at 2026-12-02T19:48:55.668611Z、latest_result ID一致へ更新。04:53時点で他6件に新latest runなし。時点差を記録し、当日全run履歴とは扱わない。
+- **配信・重複:** 全delivery unknown。recipient receipt・宛先key照合なし。run statusは配信成功の証明ではない。
+- **復旧・変更:** read-only照会のみ。復旧履歴未確認。job変更・新設・再有効化・手動実行・再送なし。
+- **7日安定:** 全履歴・delivery・重複照合が不足するため安定とは認定しない。

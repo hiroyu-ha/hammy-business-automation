@@ -417,3 +417,15 @@ CORE `codex/core-return@d2d5f1bf6941213a3c30876e89c5c21d37a0137f` / `codex/retur
 ### B1巡回162の後着証跡（04:39 JST）
 
 B1 `codex/businesses-1-15-return@1355319024da58e0e9531e7d8535ef4864c55a2d` / `codex/returns/businesses-1-15.md` blob `80c679ae5e05e34209c45bed50b20ba05f11231e`を実読。HQ `5be3856` cutoffはB1 `6a0af70`、build-out `ee87fae` cutoffは`036477b`。今回のB1 `df417c2`/`1355319`は両方より後着。返却はB04/B06原票・claim・受領receipt、7 jobの全履歴/receipt/audit、CMD1020全ACK/全保存先が未取得と記録。自己点検文書の到着だけではタスク完了・業務原典確認を証明しない。判定同期のみ、変更/PASS格上げ0、STOP/HOLD50維持。
+
+## 巡回163 実先端同期
+
+開始時実測のHQ ac542b4、B1 1355319、B16 bf1b5c6、B51 b238cec、商業 feda216、CORE d2d5f1b、clarify d07cf33を現tip/blobで確認。B16のみ指定cd0dec3から実先端bf1b5c6へ進んでいた。追記内容は特別5件の取得経路と未取得留保。HQ/部門並行タスクの完了とはしない。チェックリスト判定は本体同期を維持し、変更/PASS格上げなし、STOP/HOLD50維持。
+
+## B16巡回163追記
+
+B16 codex/businesses-16-50-return@bf1b5c6828a02bc312baa66488e553cf7f1912e3 / businesses-16-50.md blob 7e86a59bde5ac9fd8df2b52368f242dd8e1282c3を実読。HQ ac542b4・build-out 39cbe29とのcutoff照合と、B20/B35/B44/B41/B45各原典保有者から取得すべきrow/key、owner/claim、writer/audit、受付/receipt、権限者判断を記録。現在の原票やnamed owner/claimを新たに得ていない。HQ巡回163・各部門巡回163/162は並行中・未完了として記録し、判定変更/PASS格上げなし。
+
+### 巡回163中の後着ref（04:52 JST）
+
+再fetchで最新になったHQ e8c094f、B1 4b8ce6c、B51 e3a22a8、商業 78aac67、CORE 776e511を実読し、blob SHAをregistry/FINAL-v2へ記録。どの追記もcurrent owner/claimや個別業務原票の取得ではなく、HQ検証cutoff後着。並行中の巡回を完了とはしない。判定は本体同期のまま、変更/PASS格上げなし、STOP/HOLD50維持。
