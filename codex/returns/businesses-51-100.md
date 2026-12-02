@@ -1349,3 +1349,33 @@ build-outの01:24 JST時点job記録では、既存7 IDの表示run/resultはcom
 上記のowner/claim台帳、全overlay履歴・適用判断、B73現行仕様束、50事業のitem 08最新一次record、B04/B06と特別5件の業務原票、commercial tracker/担当/照合日、CMD1020全ACK、Windows原票11群は未取得である。必要な持ち主と取得経路は表のとおり。依頼・照会・対外送信なし。STOP/HOLD50維持、商業実行・本番配備なし、定期job変更・新設・実行・再送なし、CMD1020 BLOCKED、古い未送信キューに触れず、判定変更なし。未取得は推測で補わない。
 
 **やりのこしたことは？** 表中の原票を各権限ある持ち主から取得し、対象ID・版/hash・日時・適用判断・owner/claimを独立照合することが残る。HQ `f0fd982…` のB51 cutoffは`cd12ae0…`、build-out `f9bfb2b…` のB51集約cutoffは`931abdb…`で、現返却`94671e7…`とこの追記はいずれにも未検証・未集約である。
+
+## 本部巡回145 — 後着HQ巡回144検証・build-out巡回144集約の反映
+
+### 今回読んだ先端とcutoffの訂正
+
+開始時に `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行。HQ `codex/hq-return@feaff780bd2fe37a72838f4a069c5a5ed1d81925`、build-out `codex/build-out@0492c3c55d00cfa68fe06cc6395686785c73ea21`、自部門の直前先端 `codex/businesses-51-100-return@818b6c4ed2d9ab3eff535988a0383e8940caff1f` を取得した。実読範囲はHQ `codex/returns/hq.md` の「独立検証 — 巡回144」節、build-out `codex/returns/build-out/FINAL-v2.md` の「巡回144・HQ巡回142と部門巡回143の集約」節とその検証境界、`codex/sessions/registry.md` の巡回144表である。
+
+前節に記した「HQ cutoff=cd12ae0…／build-out cutoff=931abdb…、94671e7…は未検証・未集約」は、その節を書いた巡回144時点の取得記録だった。今回fetchした後着資料により最新状態を次のように更新する。
+
+- **HQの独立検証:** feaff780の巡回144表は、自部門 `94671e7112da9b285677ae8ee5702a22046912e5`（返却blob `4c3cef4eb2d32dc5110026cabc608cc35543ddf5`）について、`931abdb`からの巡回143差分32行を実読した。v81 snapshot/overlayの参照記載と、その時点・未取得範囲の留保を区別している点を文書検証済みとし、B63/B86/B96/B97の全履歴・採否・owner/claim、B73現仕様・配備・claim、50件のitem 08一次recordは未取得と再確認している。一方、HQはこの巡回で外部Drive原本や非公開業務原票を再取得していない。よって **94671e7の差分・記載範囲はHQ巡回144の限定検証対象**、原票そのものや事業状態は独立確認未了、と区別する。
+- **build-out集約:** 0492c3cの巡回144は、HQ feaff780および5部門の巡回143先端を記録。自部門について `94671e7` とblob `4c3cef4…` を列記し、文書差分を集約している。したがって **94671e7はbuild-out巡回144の集約対象**である。build-out自身もDrive原本再取得や原票取得とはしていない。
+- 今回の追記は `818b6c4` より後の新しい部門差分であり、HQ feaff780とbuild-out 0492c3cのいずれにも未検証・未集約。過去のcutoffを最新状態として残さず、上記の後着証跡と今回追記の境界を分ける。
+
+### B63・B86・B96・B97・B73 — 未取得原票とcustodian経路
+
+HQ巡回144の範囲確認でも、下表の原票・現owner/claimは新規取得されていない。既知のsnapshot pointerや過去の限定Drive本文は、現行担当・正式適用判断・実配備の証拠に読み替えない。
+
+| 事業 | 必要な原票（未取得） | 持ち主・取得経路 |
+|---|---|---|
+| **B63** | v81 row 63のoverlay v54に加え、関連v69/v78を含む全revision/hash、B63固有の正式採否・適用decision/event ID、現owner/claim、doc_convert現行repo/ref/commitとdeployment hash、権利付き正規I/Oと独立受入record。 | portfolio overlay/index custodianが正本locator・全revision・decision ledgerを提示。HQ owner-ledger custodianが現B63 ownerとdoc_convert maintainerを特定し、両者が正規Drive/Git監査・業務systemからID/hash付きrecordをread-only提示する。 |
+| **B86** | v81 pointer v41、参照されるaudit v40と後続v43を結ぶ全revision・正式適用/採否event、現owner/claim、semantic QA結果と独立受入原票。 | overlay custodianがv40→v41→v43履歴とdecision IDを提示。owner-ledger custodianが現B86 ownerとsemantic QA責任者を特定後、各custodianが正規QA/claim記録をrevision/hash付きでread-only提示する。 |
+| **B96** | v81 pointer/index v43、audit96 v26・queue v34との適用対応、18追補の採否/正式組込みdecision、現owner/claim、実環境acceptance record。 | matrix/overlay custodianがB96 rowの版履歴、採否event、audit/queue対応記録を提示。owner-ledger custodianが現B96 ownerと受入責任者を特定し、正規業務systemからclaimと受入記録をread-only取得する。 |
+| **B97** | v81 pointer v50の完全revision・正式採否decision、現owner/claim、current commit/tag/hashとacceptance、private candidate/rootの保管・受入権限記録。 | overlay custodianがv50の版履歴とdecision IDを提示。owner-ledger custodianが現B97 ownerとprivate candidate/root custodianを特定する。Git/Driveの公開部分はread-onlyで照合し、非公開原票は権限付きprivate経路から必要な判断recordだけを取得する。private内容・locatorは公開返却に記載しない。 |
+| **B73** | 現行OpenAPI/spec一式と推移的external `$ref`の解決版/hash、adapter repo/ref/commit・dependency、deployment hash/status、承認差分、現owner/claim、権利付きcanonical I/O、独立QA/acceptance。 | owner-ledger custodianが現B73 owner、OpenAPI/spec custodian、adapter maintainer、deployment-record owner、claim owner、独立approverを特定する。各担当が非公開read-only経路から現行原票と記録ID/hashを提出し、相互にspec・実装・配備・受入を結合する。実行・配備・外部API送信はしない。 |
+
+全件で実名custodian、現owner/claim値、未取得原票locatorは未確認である。上記は役割と必要記録・経路を明確化したもので、担当者名や未確認状態を推測で補っていない。50事業全件の最新item 08一次記録（進捗・確認日・原典ID/version/hash・次action）も引き続き各owner/record custodianから未受領。
+
+STOP/HOLD50を維持。対外送信・応募・投稿・納品なし。定期jobの変更・新設・実行・再送、本番配備、判定変更、PASS格上げなし。未取得項目は未取得のまま記録する。
+
+**やりのこしたことは？** B63/B86/B96/B97の完全revision・正式適用decision・現owner/claim/QA原票、B73の現spec/$ref closure/adapter/deploy/owner/claim/I-O/acceptance、全50件item 08の一次記録を権限あるcustodianから取得・照合することが残る。HQは`94671e7…`の文書差分を限定検証済み、build-outは同先端を巡回144へ集約済みだが、今回巡回145追記`818b6c4…`以後は両者未検証・未集約である。
