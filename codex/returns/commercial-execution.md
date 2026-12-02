@@ -892,6 +892,8 @@ build-out `663cabacc…` の `codex/returns/build-out/FINAL-v2.md` はblob `b9b3
 
 Sheets metadataは候補「事業進捗ダッシュボード」と7タブ（ダッシュボード、事業別進捗、入力、本人の行為待ち、節目カレンダー、数字の控え、使い方・設定）を示す。入力タブの範囲は1,065行・56列。巡回149に記録した8 bounded scanの結果は候補シート内のみのもの。正規tracker台帳、範囲外・別tracker、公式照合logは確認されていない。Drive modified日時は最新照合日ではない。
 
+Driveでは「商業 tracker 責任」「商業 担当割当 業務責任表」「商業 正規tracker custodian」等でmetadata検索も試した。top 10上限で結果は順に10件、7件、0件。表示タイトルからtracker登録簿/custodianを特定できず、担当割当の原票も得られなかった。これは語句・結果数を限定した検索であり、Drive全体・全権限範囲に該当資料がないことの証明ではない。
+
 | 未取得項目 | 必要な原票・持ち主の役割 | 次の取得経路と本部確認 |
 |---|---|---|
 | 正規tracker名・locator・公式照合欄/log | 商業のtracker登録簿・正規参照/アクセス権原票。持ち主は商業運用のtracker custodianまたは公式照合logの閲覧権限者。実名・割当・権限は未特定。 | 本部が内部責任分担・権限台帳からcustodianを特定し、正式名称、locator、tab/fieldまたはlog ID、閲覧権限根拠を取得。本部はFINAL-v2の指定先と回答者権限を照合。候補シートを正規trackerと推定しない。 |
@@ -903,3 +905,46 @@ Sheets metadataは候補「事業進捗ダッシュボード」と7タブ（ダ�
 正規tracker、実担当者、最新照合日は未取得のまま。owner/claim原票・過去検索auditも未取得。確認文は作成済み下書きのみで、送信していない。STOP/HOLD50維持、対外送信・応募・投稿・納品なし、定期job変更・新規作成・再送なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？** 正規trackerとcustodian、実担当者の有効な割当原票、最新照合日の公式欄/logを責任・権限原票と照合して取得すること。現owner/claim原票と過去検索auditも原権限者から取得すること。現行商業先端 `9a543a11…` のHQ独立検証は未実施。照会文は未送信。
+
+## 巡回152 — HQ巡回150検証・build-out巡回151集約の反映（2026-12-03 JST）
+
+### fetch・対象・読了範囲
+
+開始時に `git fetch origin`、続いてHQ/build-out/自部門のrefspec fetchと `git ls-remote` を行った。取得した先端はHQ `cd8c3bf3131a12862fb64c77a8483d2aa9dfbe32`、build-out `e63912e1ad0f3bfa1be70e4c6655dbfc9ffaea5b`、自部門 `9c50e0af28b7a8dfb94febac79d4c3c6d3b22236`。HQ `codex/returns/hq.md` はblob `21d227ccad675321de0cbfeba6d0d778dbba9445`、その親 `0c33fe8dd32bb9af3cc4ad26a25ef8210c5eeb4d` に巡回150独立検証本文がある。`cd8c3bf`自身の差分6行は巡回150 push後のSHA-only ref再観測で、新たな業務検証ではない。巡回150節を読了し、この6行も読んだ。
+
+build-out `e63912e1…` のFINAL-v2 blobは `8d7fde7f866638cfda0d0cee6a6e11d72a6656fe`、registry blobは `2d4029bc851057cfc8d18bc816b656917c4d2720`。巡回151の後着表・HQ巡回150とのcutoff説明を実読した。自部門 `9c50e0a…` の各blobは主文書 `5d9c0d5cae6fb400052762973079ee198e4a1264`、handoff `13dce7435dde50fcfd40194ae0f3c042fdc760a8`、部門ページ `bbed42afdc145e37094b62e35aee93cdbf6bf77c`。
+
+### HQ・build-out所見の突合
+
+HQ巡回150の検証表は、その時点の商業先端 `9a543a11…` と3文書のtree entryを実読し、返却文書の参照・未取得記述の整合を確認している。そこでは候補シートの有限検索は部門返却に記録された範囲であり、HQは検索を再実行していないと明記。従ってこれは `9a543a11…` の文書・Git参照の独立確認であって、tracker/custodian、実担当者、最新照合日の業務原票を取得した証明ではない。現行自部門先端 `9c50e0a…` はこのHQ検証後の追記で、HQ検証範囲外。
+
+build-out巡回151は商業 `9c50e0a…` を集約し、HQ検証cutoffを巡回148 `2ba2f27…`・商業 `1c09789…`として記載している。HQの巡回150本文（親 `0c33fe8…`）は商業 `9a543a11…`の3文書とtree entryを確認しているため、build-outのcutoffとHQの文書・Git参照確認はスコープの説明が揃っていない。HQ検証の9a範囲は文書確認であり、Drive検索は返却記録を参照しただけ。ここでは9aの文書確認を反映し、cutoffの不一致は「文書/Git確認」と「業務原票・検索の検証範囲」の違いをbuild-outが明記していない状態として記録する。現行先端 `9c50e0a…` はHQ巡回150の検証後で、HQ未検証。いずれの記録も正規tracker・担当・日付の業務原票取得を示さない。
+
+### tracker・custodian・実担当者・最新照合日の現況証拠
+
+商業マスター「20261128_1705_COMMERCIAL_MASTER_INDEX_v35_選定期限追補」をGoogle Docs本文で再取得した。取得テキストは311段落・99,695文字、Drive updated `2026-12-02T16:42:57.919Z`。本文内の検索一致数は「照合日」0、「最新照合」0、「tracker」0、「事業進捗ダッシュボード」1、「custodian」0、「担当者」1。唯一の「担当者」段落にはtracker、照合日、責任表、担当割当、有効日を示す語はなかった。これらの検索語一致は権威あるtracker登録簿や現行担当割当の原票ではない。
+
+同名の候補シートmetadataを再確認。Drive modifiedは `2026-11-29T17:43:47.317Z`、permission metadata状態 `permission_metadata_available`、Drive権限 `owner` roleは1件（user主体。個人名・メール等は公開返却に記録しない）。`lastModifyingUser` はmetadata応答になく、Sheets metadataでは7タブを確認。Drive上のowner権限はファイルの権限情報であり、正規tracker custodian・商業の実担当・照合作業者・現owner/claimの証明ではない。
+
+この候補シートの「照合日」検索を本巡回で再実行した。各範囲は `truncated=false`、一致行0件。
+
+| タブ・範囲 | 一致行数 |
+|---|---:|
+| ダッシュボード A1:Z1000 | 0 |
+| 事業別進捗 A1:AA1000 | 0 |
+| 入力 A1:AE890 | 0 |
+| 入力 A891:BD1065 | 0 |
+| 本人の行為待ち A1:Z1000 | 0 |
+| 節目カレンダー A1:Z1000 | 0 |
+| 数字の控え A1:Z1000 | 0 |
+| 使い方・設定 A1:Z1000 | 0 |
+
+| 未取得事項 | 必要な原票・持ち主の役割 | 取得経路・本部の確認 |
+|---|---|---|
+| 正規tracker・custodian | 正式tracker登録簿、locator、公式欄/log参照、アクセス権原票。持ち主は商業運用のtracker custodianまたは公式log閲覧権限者。実名・正規性・割当証跡は未取得。 | 本部が内部の責任分担/権限台帳からcustodianを割り当て記録付きで特定し、正式名称・locator・tab/fieldまたはlog ID・閲覧権限根拠を取得。本部はFINAL-v2参照先と回答権限を照合する。Drive owner権限は代用しない。 |
+| tracker照合の実担当者 | 有効日付き現行担当割当原票または公式業務責任表。持ち主はtracker custodianまたは責任表管理者。本人名・適用期間・権限は未取得。 | 責任表管理者が担当役割・有効期間・原票参照を提示し、本部が対象業務・現行性・権限を照合する。マスター内の単一「担当者」語やDrive owner情報から個人を推定しない。 |
+| 公式な最新照合日 | 正規trackerの照合日欄または公式照合log原記録。持ち主はその原票を閲覧できるcustodian/権限者。日付・参照元とも未取得。 | 上記の正規trackerを特定した後、権限者が公式欄/logを確認し、原票参照と日付のみを返す。本部が欄の意味・基準時刻・timezoneを確認する。今回の8範囲で日付見出しの一致は0件、Drive modified日時で代用しない。 |
+
+正規tracker・custodian、実担当者、公式な最新照合日は未取得のまま。現owner/claim原票および過去検索run/auditも未取得。確認依頼文は作成済み下書きのみ、送信していない。STOP/HOLD50維持、対外送信・応募・投稿・納品なし、定期job変更・新設・再送なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？** HQ巡回150が確認した `9a543a11…` の文書範囲より後の現行先端 `9c50e0a…` をHQが独立検証すること。build-out巡回151のHQ cutoff記述とHQ巡回150本文の差をHQ側で整合すること。正規tracker/custodian、現行担当割当、公式最新照合日の原票を権限ある持ち主から取得すること。依頼文は未送信。

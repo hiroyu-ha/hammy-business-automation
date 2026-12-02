@@ -442,3 +442,13 @@ Driveで商業マスター「20261128_1705_COMMERCIAL_MASTER_INDEX_v35_選定期
 候補シートのmetadataを再照会し、Drive権限上のowner roleが1件返る一方、lastModifyingUserは返らないと確認した。これは業務上の実担当・tracker custodian・owner/claimではない。正規tracker、実担当者、最新照合日は引き続き未取得で、要る原票・持ち主の役割・取得経路は主返却巡回150表に明記。照会文未送信。STOP/HOLD50維持、外部行為なし、定期job変更なし、判定変更なし。
 
 **やりのこしたことは？** 正規tracker・custodianの確定、現行担当割当原票、公式最新照合日、owner/claim台帳、過去検索auditの取得。現行先端 `9a543a11…` のHQ独立検証も残る。
+
+## 巡回152更新（2026-12-03 JST）
+
+主返却 `codex/returns/commercial-execution.md` の巡回152に、HQ巡回150本文（対象商業 `9a543a11…`、文書・Git参照確認）と、cd8後着のref-only6行、現行先端 `9c50e0a…`の未検証区分を反映。build-out巡回151 `e63912e1…`は現行 `9c50e0a…`を収載。HQの9a文書確認とbuild-outの1c業務原票/search cutoffは範囲の違いが明記されておらず、未整合として記録。
+
+商業マスター再読と候補Sheetのmetadata/日付見出し検索で得た証跡と範囲は主返却に記録した。Drive file-owner roleは業務上のcustodianや実担当者の証拠ではない。正規tracker・custodian、実担当割当、公式最新照合日は未取得。持ち主の役割と取得経路は主返却の表を参照。照会文未送信。STOP/HOLD50維持、外部行為なし、ジョブ変更なし、判定変更なし。
+
+Drive title検索を限定query/top-10で試したが、正規tracker登録簿・現担当原票は特定できなかった。検索上限と非網羅の留保を維持。
+
+**やりのこしたことは？** 現行先端 `9c50e0a…`のHQ検証とHQ/build-outのcutoff整合、正規tracker/custodian・担当割当・公式最新照合日の原票取得。
