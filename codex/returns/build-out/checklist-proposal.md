@@ -311,3 +311,11 @@ HQ `2ba2f278`、部門巡回150返却B1 `5a8303f`／B16 `bdfd225`／B51 `e473ff7
 ### 巡回151後着返却の同期 — 2026-12-03 02:45 JST
 
 最新fetchのB1 `03a81d0`、B16 `07426eb`、B51 `d95e0f0`、商業 `9c50e0a`、CORE `59aefeb`の巡回151/150追加返却をregistry/FINAL-v2に記録。HQ branch `cd8c3bf`はSHA-only post-push ref観測であり、新しい検証結果ではない。HQのlatest verificationは指定 `2ba2f278`の巡回148 cutoff（B16 `7bfcbb6`、B51 `0515d94`、商業 `1c09789`）。本体feat `7c5bc367`と同じ判定を維持し、本提案での判定変更/PASS格上げなし。
+## 巡回152 同期確認（2026-12-03 JST）
+
+参照本体は `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。同じ本体判定を提案へ維持し、今回の判定変更0件・PASS格上げ0件。HQ巡回152 `e2d5b7e670bf5c4d7d58ab1725272792f8c978ba` はbuild-out `e63912e`に収載された旧cutoffの返却SHA/path/blobの一致を照合した記録で、返却文書・業務原票すべてのHQ認定ではない。B16 `a9d19e97768a52a011cfb3869b1358a7480ea8aa` はHQ検証返却後に到着したため、HQ未検証。各部門の未取得claim/原票を閉じる証拠とはならず、STOP/HOLD50を維持。clarify02項目4は訂正commitがなく未訂正のまま。
+
+job・安定状態は当日read-only peekで6 enabled/1 disabled、全7のlatest表示completed・delivery unknown。receipt・設定監査・宛先側重複照合なし。7日安定未成立。これらは提案上の原典未取得を解消しない。
+### 最終fetch後着の取込（巡回152）
+
+最終fetchで受領したB1 `b8894c05eee1a870f41d4064b31d05dcc4a7137d`、B51 `89c68582c6a5be1bf7596bc00e6409602b9ec010`、CORE `1b811c5a4a4e98a5975ba80a629cba2293026356` の自己点検追記も登録簿にpath/blob付きで記録。B16 `a9d19e9`も後着である。いずれも原典の欠落を閉じる実証ではなく、HQの `e2d5b7e` が検証した対象cutoffより後着の本文をHQ検証済みとしない。02/19 PASSを含む状態は本体同期のまま、提案判定変更・PASS格上げなし。現claim、Windows原票11群、job receipt/audit/重複、tracker最新照合日、clarify訂正、7日安定は未取得/未成立。

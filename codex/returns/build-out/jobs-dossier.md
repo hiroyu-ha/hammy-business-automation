@@ -300,3 +300,22 @@ latestはpeekが返した最新表示で、全発火を網羅するとは限ら�
 ### 巡回151 — 2026-12-03 02:43 JST read-only recheck
 
 指定7 exact IDを個別peek。前回観測からlatest run/result IDに変化なし。6 active/enabled、1 finished/disabled、7件の最新表示はID一致・completed・failure=false、delivery unknown。12/03に別run IDで確認できた下限は4件（51–100 hourly 2件、15事業収益化 hourly 2件）。receipt、全run history、settings audit、宛先側重複照合は未取得。job変更・新設・再有効化・実行・再送なし。
+## 2026-12-03 02:59 JST 再確認（巡回152・7 exact ID）
+
+情報源: `mcp__codex_apps__automations_peek(jawbone_id)`を各IDにread-onlyで実行。表示時刻Asia/Tokyo。取得したのは現在設定と各IDにつきlatest run/result 1件。payload本文・全履歴・recipient側記録は読み出していない。設定変更、作成、再有効化、手動実行、再送なし。
+
+| exact ID / title | 状態・周期・次回 | latest run（予定 / 開始 / 完了 JST） | 結果・不足 |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` 追加35事業の自律研究 | enabled / daily 09:00, 15:00, 21:00 / 12-03 09:00 | `c3b5b8f2-3ffc-8331-b861-48f003a4fccc`（12-02 21:00 / 20:58:46 / 21:01:52） | completed, failure=false, delivery unknown; 当日12/03 runはpeekに未表示 |
+| `6b05b6cd1e708191a9afb52a252cdfbe` AI事業51〜100 自律研究 | enabled / hourly / 12-03 03:09:49 | `89004674-3684-8320-8d9f-7b65f5e558ff`（12-03 02:09:49 / 02:12:29 / 02:16:49） | completed, failure=false, latest run/result ID一致、delivery unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` 11月集中・資産開発 | disabled, finished / hourly rule UNTIL 11-30 23:00 JST / 次回なし | `5159a553-8018-8332-a65a-06faa58a1a75`（11-30 23:00 / 23:01:48 / 23:07:57） | completed, failure=false, delivery unknown; 無効化audit/receipt未取得 |
+| `6b0613a89ce081918c5eafe9357893c6` システム駆動の継続改善 | enabled / daily 09:30, 15:30, 21:30 / 12-03 09:30 | `b45aece3-3484-8326-811a-2f88f4592fda`（12-02 21:30 / 21:33:15 / 21:37:07） | completed, failure=false, delivery unknown; 当日runはpeekに未表示 |
+| `Automation_ef584e3760788191bc70294b263500b4` スキル商品の企画・販売改善を進める | enabled / daily 08:00 / 12-03 08:00 | `22178f02-ec7c-832b-badd-2929b36229ec`（12-02 08:00 / 08:03:43 / 08:07:45） | completed, failure=false, delivery unknown; 当日runはpeekに未表示 |
+| `6b05ba93e590819189c44d2e0b766710` 単発案件の応募・納品を進める | enabled / daily 09:00, 15:00, 21:00 / 12-03 09:00 | `38266c06-2bec-832b-8776-73ec72620f1c`（12-02 21:00 / 20:58:06 / 21:00:16） | completed, failure=false, delivery unknown; 当日runはpeekに未表示 |
+| `6b05900f418481918dd2d08bec65ef5a` 15事業の収益化推進 | enabled / hourly at :45 / 12-03 03:45 | `e98a0050-1228-832f-bf0d-49e3fd681d4e`（12-03 02:45 / 02:47:43 / 02:49:55） | completed, failure=false, latest run/result ID一致、delivery unknown |
+
+**当日発火:** 今回peekで12/03 JSTの最新runとして見えたのは51–100と15事業収益化の2件。latest-only応答のため、全発火数と他IDでの非表示runの有無は確定できない。**重複:** 未確認。異なるscheduler run IDだけでは、宛先側の重複適用有無を判定できない。**receipt/settings audit:** 7件とも未取得。取得には既存IDの管理詳細画面（ID/title/enabled、TZと全schedule、next run、変更監査）、全run history、delivery/notification detail（destination/status/timestamp/receipt ID）、recipient側のreceipt/message ID、宛先activity/audit（run IDと安定業務key/idempotency key・適用/重複/拒否結果の結合）が必要。11月集中はdisabled状態とUNTIL/無効化履歴を管理auditで確認する。
+
+## 巡回152の未取得事項
+
+各jobの今見えるenabled/latest resultはpoint-in-time peekだけであり、配信receipt、全履歴、設定変更/無効化監査、宛先側の重複結果は未取得。job担当・recipient custodianから上記画面・audit原票をread-onlyで取得すること。7日安定記録は未成立。jobの新設・再有効化・改名・変更・実行・再送はしていない。

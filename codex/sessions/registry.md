@@ -829,3 +829,35 @@ HQ 2ba2f27の巡回148検証範囲は、B16 `7bfcbb6`、B51 `0515d94`、商業 `
 | CORE | `59aefeb0bb7de83d0ff54754ee30b2ccb5471889` / 02:43:51 | `codex/returns/core.md` / `a17fe8d8b7a92345e35e38d13de99989cfcd9ef6` | 巡回151。HQ 2baが記録したCORE cutoff fed9c70より後続で未検証。build-out de1に94a0aeaまでのCORE巡回150は含まれ、現tipは未集約。Windows原票11群未取得、CMD1020 BLOCKED。 |
 
 HQ `cd8c3bf`本文は「push後ref再観測」としてSHA-only確認を報告し、更新先端の本文を検証していない。そこに記されたHQ-independent verification statusは2ba2f278の巡回148を超えない。今回の追加fetchで確認した部門後着返却をHQ検証済みと扱わない。
+## 巡回152 集約 cutoff（2026-12-03 JST）
+
+作業開始後、全origin branchesをfetch。巡回152の依頼で示された先端とfetch開始時点のrefを照合し、後着差分も追って読んだ。現在の集約対象 cutoff は次のとおり。SHA/blobはGit実treeで確認。記録は返却文書の所在と主張の要約で、原票の取得・業務claimの確定を意味しない。
+
+| 対象 | 実読したbranch tip | ファイル / blob SHA | 取得・照合所見 |
+|---|---|---|---|
+| HQ | `codex/hq-return@e2d5b7e670bf5c4d7d58ab1725272792f8c978ba`（親 `cd8c3bf3131a12862fb64c77a8483d2aa9dfbe32`） | `codex/returns/hq.md` / `efc8de4d69b7c5b3d85b2d4ecaffc1e38c12e3a9` | 巡回152の独立検証記録。build-out `e63912e` と当時の5返却のSHA/blob参照整合を照合した記録。業務原票・現claim・job receiptを検証した記録ではない。 |
+| 事業1–15 | `codex/businesses-1-15-return@03a81d09d747336eb8b288da330dd18d1fe2862b` | `codex/returns/businesses-1-15.md` / `103c443206ba9f5e3710a32e779ce102ff6557bf` | 巡回151返却を実読。現claim、B04/B06正規受付からreceipt、job receipt/audit、CMD1020全ACKは未取得との留保。HQ検証対象外。 |
+| 事業16–50 | `codex/businesses-16-50-return@a9d19e97768a52a011cfb3869b1358a7480ea8aa` | `codex/returns/businesses-16-50.md` / `cab42aa48df3ac6eb01f026ef57076f4052d5e7b` | 依頼時指定 `07426ebe…` の後着コミットを再fetchし追記32行を実読。現claim・B20 writer/production audit・B35/44受付I/Oとreceipt・B41/45権限者decisionは未取得。HQ巡回152の `e2d5b7e` は後着 `a9d19e9` の前に作成されており、この後着分はHQ検証対象外。 |
+| 事業51–100 | `codex/businesses-51-100-return@d95e0f03ea8d199efcc94b68de14c4b1b413e479` | `codex/returns/businesses-51-100.md` / `7fc9843f9143f7cf5ebd9cc6302b0e587956fbd8` | 巡回151返却を実読。B63/B86/B96/B97履歴・decision・owner/claim、B73仕様/配備/受入、50件の一次進捗原票は未取得。HOLD50維持。HQ検証済みとは扱わない。 |
+| 商業実行 | `codex/commercial-return@9c50e0af28b7a8dfb94febac79d4c3c6d3b22236` | `codex/returns/commercial-execution.md` / `5d9c0d5cae6fb400052762973079ee198e4a1264`; `codex/returns/commercial-owner-handoff.md` / `13dce7435dde50fcfd40194ae0f3c042fdc760a8`; `divisions/commercial-execution.md` / `bbed42afdc145e37094b62e35aee93cdbf6bf77c` | 正規tracker・担当割当・最新照合日は未取得。一般Drive権限ownerを業務担当者とみなさない。HQ検証済みとは扱わない。 |
+| CORE | `codex/core-return@59aefeb0bb7de83d0ff54754ee30b2ccb5471889` | `codex/returns/core.md` / `a17fe8d8b7a92345e35e38d13de99989cfcd9ef6` | Windows原票11群未取得、CMD1020 BLOCKED、job receipt/audit未取得。部門文書の記載を実機原票の証拠とみなさない。HQ検証済みとは扱わない。 |
+| clarify-unknowns | `codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | `codex/returns/02-history-jobs-cmd1020.md` / `5fdb5184cf707299728e1dd0c491df254c274f7a` | 対象ファイルの訂正commitなし。項目4の本文にtip確認事実がある一方、末尾未取得行が残るため文書矛盾は未訂正。 |
+
+### HQ検証範囲の切り分け
+
+HQ返却 `e2d5b7e` は親 `cd8c3bf` から巡回152検証節を追加した。検証節はbuild-out `e63912e` に記載された5部門のSHA/path/blobがGit treeと一致すること、およびHQの過去の検証cutoffが現行返却tipより古いことを区別している。これは構築側の参照登録・限定文書範囲の独立照合であり、部門の業務内容・原票・claimをHQ承認済みとするものではない。B16 `a9d19e9` はHQ記録作成時点より後着で、今回もHQ未検証。各部門の返却要約は自己申告として保持。
+
+### checklist・境界
+
+参照する本体は `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。今回、本体判定との提案同期のみ確認し、項目別判定変更・PASS格上げなし。STOP/HOLD50維持。定期jobの変更・新設・再有効化・手動実行・再送なし。対外送信・応募・投稿・納品なし。公開repoに顧客/個人/非公開案件値・認証情報を追加しない。
+### 巡回152後着ref差分（最終fetch cutoff）
+
+commit・blobを最終fetch後に再確認。下記3部門は初回読み取り後に進んだため追記差分を実読し、先の表をこのcutoffで更新する。
+
+| 対象 | 最終fetch tip | return path / blob | 差分とHQ検証の扱い |
+|---|---|---|---|
+| 事業1–15 | `b8894c05eee1a870f41d4064b31d05dcc4a7137d`（parent `03a81d09d747336eb8b288da330dd18d1fe2862b`） | `codex/returns/businesses-1-15.md` / `9328380b92aa10cb76f1a840c9bc2c1b78f13884` | 巡回152追記37行。HQ `cd8c3bf`での読取cutoffとbuild-out `e63912e`の参照記録を照合した自己点検。HQ返却 `e2d5b7e`の限定Git照合を越えた業務原票・current claimの検証なし。最新返却はHQ未検証。 |
+| 事業51–100 | `89c68582c6a5be1bf7596bc00e6409602b9ec010`（parent `d95e0f03ea8d199efcc94b68de14c4b1b413e479`） | `codex/returns/businesses-51-100.md` / `302c37ef3a5331e9507b2e4ce7f44472a59375d4` | 巡回152追記32行。固定/限定証跡と未取得を再整理。B63/B86/B96/B97全履歴・正式decision/current claim、B73現仕様・配備・受入、全50件item08個票は未取得。HOLD50維持。HQ検証済みとは扱わない。 |
+| CORE | `1b811c5a4a4e98a5975ba80a629cba2293026356`（parent `59aefeb0bb7de83d0ff54754ee30b2ccb5471889`） | `codex/returns/core.md` / `e79b7c6aaa464ef1637a9e2885f2297014ea87f6` | 巡回152追記36行。受入様式と未取得11群の責任役割/取得経路を再記録。全実機原票未取得、CMD1020 BLOCKED。HQ `e2d5b7e`は親CORE `59aefeb`時点のpath/blobを扱い、この後着CORE返却の実機原票や内容承認ではない。 |
+
+最終fetch時点でもHQ `e2d5b7e670bf5c4d7d58ab1725272792f8c978ba`、B16 `a9d19e97768a52a011cfb3869b1358a7480ea8aa`、商業 `9c50e0af28b7a8dfb94febac79d4c3c6d3b22236`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`に追加更新なし。HQの巡回152限定検証はbuild-out e639上の当時の参照表までで、上記B1/B51/COREの後着本文、B16 a9後着本文、商業の実務claimを検証済みとは扱わない。
