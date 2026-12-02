@@ -1977,3 +1977,25 @@ P178に記録した群別取得計画を最新資料に照らして再確認し�
 判定変更/PASS格上げなし。STOP/HOLD50維持。既存未送信キュー「自律思考型ループ開始・次の往復（CORE）」には触れていない。job照会・変更・新設・再有効化・実行・再送、実機操作、対外送信・応募・投稿・納品なし。
 
 **やりのこしたことは？** Windows原票11群の受領、各群の実名custodian/current claim・正規source/locator・ACL・承認・private経路の証跡確認、受領後のfile別hash/size・時刻・run/cycle・execution ID/linkage照合が残る。CMD1020全ACK/拒否原票とjob全履歴/receipt/settings audit/宛先側重複照合も未取得。CORE P180はHQ P176検証cutoff後着で未検証。7日安定は未認定。
+
+## 巡回182 — HQ巡回177・build-out巡回179確認、原票11群照合継続
+
+### 開始時実測と参照範囲
+
+開始時に`git ls-remote origin`で全branch headを実測し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`を実行した。実測値はHQ `462bf0060aea9015e9991294a0824ccb9f1e82d0`（巡回177）、build-out `4348c835151a65e0eaabc836aff36314618c395b`（巡回179）、CORE `ef5f2ba27110ab93b105aaa1ed8e74498ce03806`（巡回181）、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。HQとCOREは直近確認値から更新、build-out P180は未着でP179が最新だった。
+
+HQ `codex/returns/hq.md` blob `88c241cf5ed2df462508d12b8cb7fdfd29b05ef0`の巡回177節を実読した。HQ P177の主検証cutoffはbuild-out P179およびB1 P177、B16 P179、B51 P177、commercial P179、CORE P179で、表にあるref/path/blobを実treeと照合した範囲である。CORE P179 `41823ae5bce7de3ec4c705faba037c402d953aa5` / `codex/returns/core.md` blob `c47c94f1e1a335f0847818330b61123df93d654f`はその検証対象に含まれる。後段の再測定欄ではCORE P181 `ef5f2ba…` / blob `ab1ac82a5710cc960f811f8a96ae3cb8f608238b`をcutoff後着としてpath/blob metadataだけ記録し、本文未検証としている。よってCORE P180・P181をHQ検証済みとは扱わない。HQ P177も業務原票、current owner/claim、Windows実機、job管理画面・receipt/auditを独立取得したものではない。
+
+build-outは開始時点でP179 `4348c835151a65e0eaabc836aff36314618c395b`が最新。FINAL-v2巡回179節と、checklist-proposal、jobs-dossier、registry、stability-ledgerを実読した。P179の集約cutoff表はCORE P179までで、作業中後着表はCORE P180 `663b2de…`をpath/blob付きで記録し、HQ P175後着かつ新たな業務原票根拠なしと明記する。build-out P180は開始時未着。従ってP180の記録も集約後着refの記載であり、HQ検証・業務原票検証・判定変更を示すものではない。
+
+build-out P179の最新版資料blobはFINAL-v2 `35415df5c7b13811837909a028eece9c0bdf72dc`、checklist-proposal `3ea9c622ba95dff9b3b05512ba72e96855d1406a`、jobs-dossier `783a1576140a393c57906ec8f7b4468594f50a9c`、registry `f87c4045eb4ce69866f330200539a23e12756bcb`、stability-ledger `34428b942883220da49dfde35a6983ddf26e6370`。checklist-proposalは判定変更/PASS格上げなし、STOP/HOLD50維持。jobs/stabilityのread-only/latest-only記録ではdelivery unknown、完全なrun history・receipt・settings audit・宛先側照合は未取得、7日安定未認定。これは文書の内容を読んだ記録であり、今回job管理面を照会したものではない。
+
+### Windows原票11群の受入照合継続
+
+直前の群別一覧と受入条件を今回も適用した。今回実読したHQ P177とbuild-out P179に、Windows原票の実体、named custodian/current claim、正規source locator、read/export ACL、承認者または承認済みprivate transferの新しい証跡はない。群1〜11は全件`not retrieved`のまま。各群に必要な原票、責任ロール、取得経路は直前の「Windows原票11群 — 未取得・個別取得計画の再確認」表の記載を維持し、実名や現任者・権限を推測で埋めない。群1 private bytes、群7の原本または独立検証可能なattestation、群10 snapshot/mapping/root sourceも未受領。
+
+到着後は原fileを保全し、fileごとにSHA-256とsize、operator取得UTC/HQ受領UTC、run/cycle、execution ID/time、source/revision/linkageを照合する。不足・不一致・独立確認不能は`received-unverified`または`unable to verify`のまま保留する。CMD1020 `BLOCKED`を維持する。
+
+判定変更/PASS格上げなし。STOP/HOLD50維持。既存未送信キュープレビューには触れていない（閲覧・Retry・削除・再送・実行なし）。job照会・変更・新設・再有効化・実行なし、実機操作・対外送信なし。
+
+**やりのこしたことは？** Windows原票11群と各群の実名custodian/current claim・正規source/locator・ACL・承認・private経路の確認、承認後のprivate受領とfile別hash/size・UTC・run/cycle・execution ID/linkage照合が残る。CMD1020全ACK/拒否原票と既存jobの全履歴/receipt/settings audit/宛先側重複照合は未取得。CORE P180・P181はHQの本文検証cutoff後着、build-out P180も未着。7日安定は未認定。
