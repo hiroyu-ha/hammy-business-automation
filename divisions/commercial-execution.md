@@ -434,3 +434,11 @@ Driveで商業マスター「20261128_1705_COMMERCIAL_MASTER_INDEX_v35_選定期
 同記録に候補シート8範囲の照合語検索結果、検索上の限界、正規tracker・実担当・最新照合日・owner/claim・過去検索auditそれぞれの原票、持ち主の役割、取得経路と本部確認事項を記録。いずれも未取得のまま。STOP/HOLD50維持、照会文未送信、外部行為なし、判定変更なし。
 
 **やりのこしたことは？** 正規tracker、実担当割当、最新照合日、owner/claim原票、過去検索auditを原典・担当者から取得すること。現行返却のHQ検証とbuild-out集約も未実施。
+
+## 巡回150更新（2026-12-03 JST）
+
+主返却 `codex/returns/commercial-execution.md` の巡回150記録に詳細を追記した。HQ `2ba2f278…` 巡回148の商業検証cutoffは `1c097895…`。build-out最新 `663cabac…` は自部門巡回149先端 `9a543a11…` を集約しているが、HQ独立検証は `1c097895…` まで。現在返却への検証済み判定へ広げない。
+
+候補シートのmetadataを再照会し、Drive権限上のowner roleが1件返る一方、lastModifyingUserは返らないと確認した。これは業務上の実担当・tracker custodian・owner/claimではない。正規tracker、実担当者、最新照合日は引き続き未取得で、要る原票・持ち主の役割・取得経路は主返却巡回150表に明記。照会文未送信。STOP/HOLD50維持、外部行為なし、定期job変更なし、判定変更なし。
+
+**やりのこしたことは？** 正規tracker・custodianの確定、現行担当割当原票、公式最新照合日、owner/claim台帳、過去検索auditの取得。現行先端 `9a543a11…` のHQ独立検証も残る。

@@ -540,3 +540,13 @@ Driveで商業マスター「20261128_1705_COMMERCIAL_MASTER_INDEX_v35_選定期
 STOP/HOLD50維持。対外送信・応募・投稿・納品、定期job変更・新規作成・再送、判定変更・PASS格上げなし。
 
 **やりのこしたことは？** 正規trackerと責任割当原票・持ち主の特定、原票上の最新照合日、owner/claim原票、過去検索auditの取得、および現行商業先端のHQ検証とbuild-out集約。照会文は未送信。
+
+## 巡回150更新（2026-12-03 JST）
+
+主返却 `codex/returns/commercial-execution.md` の巡回150記録を参照。HQ `2ba2f278…` 巡回148は商業 `1c097895…` を限定文書・検索確認し、現在の自部門先端 `9a543a11…` はHQ未検証。build-out `663cabac…` は自部門先端 `9a543a11…` とHQ `2ba2f278…` を集約しているが、HQ検証cutoffは `1c097895…`。
+
+訂正: 候補シートmetadataには一般的なDrive permissionのowner roleが1件あり、主体識別項目も応答。個人情報は返却に転記しない。lastModifyingUserは応答なし。Drive owner roleは商業実担当・tracker custodian・照合作業者を示す原票ではない。trackerの正規性と最新照合日は未確定。正規tracker登録簿・担当割当原票・公式日付欄/logの持ち主役割・取得経路・本部確認点は主返却の巡回150表を参照。依頼下書きは未送信。
+
+STOP/HOLD50維持。対外送信・応募・投稿・納品、定期job変更・新設・再送、判定変更・PASS格上げなし。
+
+**やりのこしたことは？** 正規tracker/custodian、現行実担当割当、公式最新照合日、owner/claim原票、過去検索auditを権限ある原票・担当者から取得すること。現行自部門先端のHQ独立検証も未実施。
