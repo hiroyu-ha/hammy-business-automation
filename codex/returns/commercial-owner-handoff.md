@@ -677,12 +677,12 @@ HQ165はc851 cutoff時点の商業`61f7e45`を照合し、その旧追記にあ�
 
 **やりのこしたことは？** 実custodian/責任表管理者と3原票（正規tracker登録、現担当割当、公式最新照合日）を特定・取得し本部で照合すること。商業`41484e5`のHQ独立検証も未了。
 
-## 巡回168 更新 — HQ166・構築166のcutoff
+## 巡回169 更新 — HQ167・構築167のcutoff
 
-開始時の実先端はHQ `0ba14c77bcf84bd650d486f57edc4ddc4b0ca8a7`、build-out `c64b328102f8db6c8de745a5781a40ed29ea3d28`、commercial `e34db8513bba73f6988d76e2fbfe713c66f8ef64`。HQ `hq.md` blob `b603956fc34252377a3ec0db7b2b05331543d8de`の巡回166追記とbuild-out FINAL-v2 blob `0dfa682bc5bba663d1a72996dd3c22bc024319ce`・registry blob `9b7a3fb83c57be446d3276e267fba00abe074e10`の巡回166表を実読した。構築167集約は未着のため、c64のcutoffを最新取得可能集約として記録。
+開始時の実先端はHQ `ed123faff1e4a714f046f54623a56fc914720992`、build-out `79cdb375978acac6a66d406c57697020ee755f07`、commercial `747f9801871071c6b4ed3c27b71c108ac5cf4510`。HQ `hq.md` blob `699e08c72200efbda6440f8838de2c0ec5b02526`の巡回167全文、build-out FINAL-v2 blob `e5619e888e1028df07f2fda087f45b58d21de793`・registry blob `366d0944668129be9f30afcdbfe510fbc6894303`の巡回167集約・後着表を実読。巡回168集約は未着。c64b328は前回巡回166 cutoffとして区別。
 
-HQ166は商業`31f339f`の文書/path/blobがc64と一致する一方、返却本文の見出しが巡回166、commit subjectと構築後着表が巡回165という番号不一致を未解消としている。また、旧`61f7e45`に残るc851 blob逆割当履歴を区別しており、過去記述全体の修正済みとはしない。開始時の現商業先端e34はHQと構築の記録cutoff後着で、検証・集約未確認。正規tracker・実担当・公式照合日の原票は未取得。
+HQ167は`e34db85`を文書/Git参照で検証し、業務原票は確認していない。開始時の現先端747はHQ167 cutoff後着。HQ167はc64 registryにB51巡回166の記録がない歴史的差を確認し、79cの現行索引補完をc64時点へ遡及させないよう区別している。79c後着表は747の3文書ref/blobを記録するが、これをHQ検証済みとはしない。正規tracker・実担当・公式照合日の原票は未取得。
 
 取得経路を維持する: 本部の責任分担/ACL管理者がcustodianを特定し正式tracker登録・locator・tab/field/log ID・権限根拠を返す。責任表管理者/custodianが有効期間・範囲付き担当原票を返す。trackerの日付field/log閲覧権限者がread-onlyで原典locator・日付・timezone・field定義を返す。本部は正規性・権限・期間・日付定義を確認する。全て未取得、照会文未送信。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし。
 
-**やりのこしたことは？** 巡回番号不一致の原典確認、HQ/構築cutoff後着のe34に対する検証・集約、実custodian・担当割当・正規tracker・公式最新照合日の原票取得と照合。
+**やりのこしたことは？** 商業747のHQ独立検証、実custodian・担当割当・正規tracker・公式最新照合日の原票取得と照合。構築巡回168集約も未着。

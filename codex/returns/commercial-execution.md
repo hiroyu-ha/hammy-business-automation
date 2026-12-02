@@ -1302,25 +1302,25 @@ HQ165・build-out最新版・商業最新返却のいずれにも、trackerの�
 
 **やりのこしたことは？** 本部の責任分担/ACL台帳から実際のcustodian・責任表管理者を特定し、正規tracker登録と権限根拠、現行担当割当原票、正規field/logの公式最新照合日を権限者から取得して本部で照合すること。HQ165 cutoff後の商業`41484e5`はHQ独立検証が未了。照会文は未送信。
 
-## 巡回168 — HQ166検証・構築巡回166集約の反映（2026-12-03 JST）
+## 巡回169 — HQ167検証・構築巡回167集約の反映（2026-12-03 JST）
 
 ### 開始時実測と読了資料
 
-開始時`git ls-remote`と明示fetchで得た先端はHQ `0ba14c77bcf84bd650d486f57edc4ddc4b0ca8a7`、build-out `c64b328102f8db6c8de745a5781a40ed29ea3d28`、自部門`e34db8513bba73f6988d76e2fbfe713c66f8ef64`。構築167の新集約は未着で、c64を最新として読み、cutoffを巡回166集約と区別した。
+開始時`git ls-remote`と明示fetchで得た先端はHQ `ed123faff1e4a714f046f54623a56fc914720992`、build-out `79cdb375978acac6a66d406c57697020ee755f07`、自部門`747f9801871071c6b4ed3c27b71c108ac5cf4510`。構築巡回167集約が到着していたが巡回168集約は未着。従ってc64は直前の巡回166 cutoffであり、最新集約としてではなく比較基点として区別した。
 
-- HQ巡回166: `codex/returns/hq.md` blob `b603956fc34252377a3ec0db7b2b05331543d8de`、commit `0ba14c7`の追記38行を実読。内容は開始時の構築c64および当時refの文書/Git照合。
-- 構築巡回166: `codex/returns/build-out/FINAL-v2.md` blob `0dfa682bc5bba663d1a72996dd3c22bc024319ce`の巡回166 cutoff・後着表、`codex/sessions/registry.md` blob `9b7a3fb83c57be446d3276e267fba00abe074e10`の巡回166登録・追加fetch表を実読。
-- 自部門の開始時先端e34の3文書: main `codex/returns/commercial-execution.md` blob `6ad9e852ecee5794a84cf2314f07153b41d1728f`、handoff blob `1386a102d51a72cb7d99229b476a3b3638a1453c`、division blob `bef7f9cccc047c03f0023eae1cf92b05280cf4ac`。先端はHQ/構築の記録cutoff後着。
+- HQ巡回167: `codex/returns/hq.md` blob `699e08c72200efbda6440f8838de2c0ec5b02526`の巡回167全文を実読。文書/Git参照照合の対象には商業`e34db85`が含まれる。
+- 構築巡回167: `codex/returns/build-out/FINAL-v2.md` blob `e5619e888e1028df07f2fda087f45b58d21de793`と`codex/sessions/registry.md` blob `366d0944668129be9f30afcdbfe510fbc6894303`の巡回167集約および後着表を実読。c64の巡回166 cutoffとの差も確認。
+- 自部門の開始時先端747の3文書: main `codex/returns/commercial-execution.md` blob `499791f3f636625377a9be28efe6aa14a796cb91`、handoff blob `40bbd0e076e3d0ac71bf3ab3b03990e678dae4a2`、division blob `d56cf8b976e9ef54f7f7d49a5df6052b930a7ce0`。
 
-### HQ166の商業所見と構築c64との照合
+### HQ167の商業所見と構築集約の照合
 
-HQ166は開始時にcommercial `31f339f`を照合し、その3文書のpath/blobが構築c64のFINAL-v2・registryに記録された参照と一致するとしている。ただし、部門本文の見出しは巡回166だがcommit subject（`Record patrol 165 HQ and build review`）および構築の後着表が巡回165を示す不一致を未解消としている。どちらが正しいか推測しない。
+HQ167はcommercial `e34db85`の3文書を文書/Git参照の範囲で照合している。正規tracker・担当・最新照合日に関する業務原票、実行画面、receiptを確認したものではない。HQ167が照合した`e34db85`本文にはcommit subject「巡回166」と本文節「巡回167」の番号差がある。最新の開始時tip `747f980`はHQ167対象より後着で、HQ検証済みではない。
 
-HQ166はまた、`31f339f`にあるc851参照修正の説明について、旧`61f7e45`のblob逆割当記録が残っていることを区別し、過去の誤記が一括修正済みとはしていない。c64は`31f339f`の3 path/blobを集約表に登録し、文書/Git参照レベルでは一致する。開始時の自部門tip `e34db85`は`31f339f`の後着commitであるため、HQ166の独立検証cutoff外。構築c64にはe34も未登録。HQ/構築の記録は業務原票やタスク画面上の実行状態を示さない。
+HQ167は、c64 FINAL-v2にB51 `78732b5`の参照がある一方、同じc64 registryにB51巡回166行がない歴史的な索引差を確認し、前回の「両方で一致」という記述を誤りとした。最新79cのFINAL-v2/registryは巡回166/167索引を補っているが、c64当時の欠落を遡及修正したものとはしない。79cの後着表にはcommercial `747f980`と3 path/blobが記録される一方、HQ167が検証したのは親`e34db85`まで。よって文書登録済みとHQ独立検証済みは別で、業務原票やタスク画面も確認されていない。
 
 ### 未取得項目と具体的取得経路
 
-HQ166・構築c64・商業e34のいずれにも正規tracker、実担当者割当原票、公式最新照合日の原記録はない。以下を未取得として維持する。
+HQ167・最新構築79c・商業747のいずれにも正規tracker、実担当者割当原票、公式最新照合日の原記録はない。以下を未取得として維持する。
 
 | 未取得項目 | 要る原票・持ち主の役割 | 取得経路 | 本部の照合 |
 |---|---|---|---|
@@ -1330,4 +1330,4 @@ HQ166・構築c64・商業e34のいずれにも正規tracker、実担当者割�
 
 本部の責任分担/ACL台帳と商業tracker本体は今回未取得。役割保持者・tracker名・実担当者・日付は未取得のまま。照会文は既存下書きのみで送信していない。STOP/HOLD50維持、対外送信・応募・投稿・納品なし、定期job変更・新規作成なし、判定変更・PASS格上げなし。
 
-**やりのこしたことは？** HQ166が指摘した巡回番号不一致（本文見出し166に対しcommit subject/集約表は165）の原典確認、HQ/構築cutoff後着の商業e34返却の後続検証・集約、実custodian/責任表管理者の特定、正規tracker登録・現担当原票・公式最新照合日原票の取得と本部照合が残る。照会文は未送信。
+**やりのこしたことは？** 商業返却747のHQ独立検証が残る。HQ167 cutoffではe34までが文書/Git照合対象で、747は後着。実custodian/責任表管理者の特定、正規tracker登録・現担当原票・公式最新照合日原票の取得と本部照合も未了。照会文は未送信。
