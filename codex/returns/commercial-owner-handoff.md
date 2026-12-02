@@ -864,3 +864,21 @@ HQ巡回177 `462bf0060aea9015e9991294a0824ccb9f1e82d0`の`codex/returns/hq.md` b
 3項目は未取得のまま。tracker名・個人名・日付は推測で補わない。照会文は既存の下書きのみで、未送信。STOP/HOLD50を維持し、判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。ジョブ変更・新規作成・再有効化なし。
 
 **やりのこしたことは？** 3項目それぞれの原票を持ち主経由で取得し、本部が照合すること。商業P181を含むP179集約/HQ177 cutoff後着のrefは、次回の集約・検証対象として別途確認が必要。
+
+## 巡回183 — HQ177・構築180 cutoffと未送信の依頼セット
+
+開始時全branch実測/fetchでHQ P177再送 `150cf314692f65f2ecce27403bb0ae76d27583b7`、build-out P180 `0adf41d57791deeb3101afcfd0b4b5990ec65068`、自部門P182 `44a61668764ab89cb3034f887efd04b19dddc4b7`を確認。HQ `codex/returns/hq.md` blob `cc7b248e775bc927a861a270f91454032d053ae4`のP177検証節と、build-out FINAL-v2 blob `2f657bfd0d0c570653e5549653ac1abf23b3568d`ほか4併記資料を実読した。HQ P177のGit文書参照対象は商業P179まで。build-out P180は商業P181 cutoffとP182後着を分けて記録。自部門P182はHQ P177検証cutoffより後着。build-out P181は開始時未着。いずれのGit参照もtracker/担当/公式照合日の原票確認ではない。
+
+| 持ち主へ求める項目 | 必要な原票・返答形式 | 持ち主の役割 | 本部の受領後確認 | 状態 |
+|---|---|---|---|---|
+| 正規tracker/custodian | 責任/ACL台帳の原行、正式登録名/ID・locator、tab/field/log ID、閲覧権限根拠 | 本部責任分担/ACL台帳管理者、tracker登録管理者 | 台帳と公式登録原票の一致、custodianの役割・権限根拠 | 未取得 |
+| 実担当者 | 範囲・適用期間付き現行割当原行、変更履歴、根拠locator | 責任表管理者または確認済みcustodian | 対象範囲、有効期間、原行と履歴の整合 | 未取得 |
+| 公式最新照合日 | trackerの日付field/公式log locator、値、timezone、field定義を含む原記録 | 確定trackerのfield/log閲覧権限者 | 原記録の公式性、field定義、値とtimezone | 未取得 |
+
+**照会文案（継続、送信しない）**
+
+「商業の進捗確認のため、次の3点について原票に基づく情報をご返信ください。①正規trackerの正式登録名またはID、公式locator、対象tab/field/log ID、およびcustodianの役割・閲覧権限根拠。②対象範囲と適用期間が分かる実担当者の現行割当原行と変更履歴。③正規trackerに記録された公式の最新照合日について、日付field/logのlocator、値、timezone、field定義。各項目は『項目／原票locator／該当行・field／有効期間または記録日時／確認者の役割』の形でご返信ください。取得できない項目は推測せず、未取得と理由および確認した経路をご記載ください。」
+
+文案は未送信。個人名、tracker名、照合日は未取得で補っていない。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし。
+
+**やりのこしたことは？** 3項目の原票を各持ち主から得て、本部が照合すること。HQ P177 cutoff後着の商業P182を独立検証すること。
