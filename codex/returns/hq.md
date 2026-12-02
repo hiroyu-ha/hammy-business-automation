@@ -222,3 +222,31 @@ GitHub APIのrepo情報と `git ls-remote` はread-onlyで取得した。repoの
 ### 境界
 
 `acceptance/checklist-20.md` は編集していない。今回確認した範囲は証跡・記録場所の整理だけで、項目02の判定変更は本部判断に残す。STOP/HOLD50を維持し、job設定変更/新規作成、対外送信、顧客非公開情報の公開repo記載は行っていない。migration/接続完了は推測していない。
+
+## 独立検証 — 到着した4部門返却（2026-12-02 JST）
+
+### 取得状態と方法
+
+作業開始時に `git fetch origin` を実行し、続いて全headsを `refs/remotes/origin/*` にfetchした。取得先はユーザー指定と一致:
+
+- `codex/businesses-1-15-return` `2d8ddc4985f69805abf24b9d4ff973b2d721227e`
+- `codex/businesses-16-50-return` `a88352cba8a09c7e769f58febfd0acdca5152693`
+- `codex/commercial-return` `970a05fae8ae82a6b0645cf562cfb31d94f51a7f`
+- `codex/core-return` `e49d039882496a8291d5322023fedd6c6bc4be63`
+
+比較対象の原典ブランチは `feat/initial-handover-index@514cb2937abfe97c96c8954e0a4540049bb1ca8c`。各返却本文とその返却に記載された公開repo内の原典をGit blobとして読み、報告されたblob SHAとの一致、未取得説明の限定範囲、および取得ツリー中の実在/不在を確認した。Google Drive等の非公開ライブ原典を今回新たに網羅探索したものではないため、「公開repoに無い」ことをDrive等にも存在しない証明とはしない。
+
+### 返却別結果
+
+| 部門返却 | 一致/不一致 | 実読した証跡と根拠 |
+|---|---|---|
+| 事業1–15 | **一致（限定範囲）** | 返却 `codex/returns/businesses-1-15.md` blob `f0ead7256dd7299674dbaf5c0d5d927a7e578536` を全文取得。記載するfeat@`0908bedde036df05e8995e4bc038b1403de14b51` の読了範囲・当時のkickoff欠落は、その時点を明示した歴史記録。後段で `e9d285465edd0edfcb094a947046b0ca3486d224` にあるkickoffの全文読了を追記しており、矛盾を時点で解消している。1–15 Driveフォルダ直下469件とダッシュボード表示行を照合したが、個別claim台帳・ID対応原票を特定できなかったとの記述も、下位階層/別システムまで不存在と断定していない。現状を未取得とする記載に公開repo内の反証なし。Drive本文・全469項目の独立再取得は今回していないため、その検索実施自体の外部再現確認は未取得。 |
+| 事業16–50 | **一致（限定範囲）** | 返却 `codex/returns/businesses-16-50.md` blob `f6ac4b8ab3e6a5027b25c10ae68800fe17a71ba4` を全文取得。記載の固定private snapshot `4f72bab9b7389f6a0d242f4a01ab73cb4ef187c3` のCSV blob `14815e6d30e80ec6ae59b7de05268cbc6e1ee957`、portfolio blob `d92a992a0223b611805ea9258e5472c0b29c02df`、index blob `8bd77cffab09c5400a272b5dae915f8764968279` は返却が明示するlocatorとして照合対象に特定できた。feat側 `divisions/businesses-16-50.md` blob `5dc947343699ed280498330999497e0f04c18df6` は歴史snapshot/未取得と記載し、`manifest/drive-sources.md` blob `11460abb7e9d177a36b2107784d78a8da9849d29` もDrive masterを固定Git snapshotと区別する。返却は現行claim/owner原票をDrive検索で特定できなかったことを「試した経路での未取得」と限定し、記録不存在とはしていない。指定private snapshotの原本bytesとDrive探索結果は今回再取得していないため、private側の現在性・検索網羅性までは独立再検証していない。 |
+| 商業実行 | **一致（限定範囲）** | 返却 `codex/returns/commercial-execution.md` blob `7462cd90ca2d40fa09ce672d10a8521fc085722f` を全文取得。feat側 `divisions/commercial-execution.md` blob `cfb513bcfc20b095d5dfad2fa60fd549620900da` は現行媒体/返信/期限/納品/精算を未取得と明記。Drive manifest `manifest/drive-sources.md` blob `11460abb7e9d177a36b2107784d78a8da9849d29` はmaster本文取得が2026-12-01、Drive更新が2026-12-01と記し、公開snapshotを最新ライブ情報として扱わない。返却の後続限定検索でも「最新照合日未取得」とし、owner/claimの未取得は記載漏れを後続節で補ったと透明化。原典の未取得状態と返却は整合し、顧客/案件値は転記されていない。今回、Drive masterやsheetを改めて読む独立取得はしていない。 |
+| CORE | **一致（確認できた固定記録の範囲）** | 返却 `codex/returns/core.md` blob `794311814d8af7c8c910124471fe7b1977c27d16` を全文取得。引用されたfeat側 `operations/windows-operator-pack.md` blob `9123175be6729ba9072c14ee97a1dd14d8a4828c` とCORE返却bundle内 `codex/returns/core-windows-operator-bundle/windows-operator-pack.md` blobは実読し、両者が同じ `9123175be6729ba9072c14ee97a1dd14d8a4828c` SHAを持つことを `git hash-object` で確認（完全一致）。bundle READMEは要件文書と10 kit filesの11/11 blob照合を記し、kit READMEはscripts未実行・Windows原票未取得と明記。COREのprivate fixed-tree `SOURCE_MANIFEST.json` blob `f6ac9d1534202f8ed9a26f154b9a4ec03f62356d` と各歴史asset locatorは返却に記載されているが、今回それらの別private repo原典bytesまでは取得していない。よって固定tree自体の全内容・未取得のWindows原票が他所にも無いことは独立確認の範囲外。 |
+
+### 判定範囲
+
+4返却とも、引用した公開feat原典のファイル名/blob識別は実物と一致し、公開repoや固定snapshotで未取得とする現行原票について「どこにも存在しない」と断定していないため、確認可能範囲で原典の不在との矛盾は見つからなかった。これは各返却のDrive/GitHub検索操作をすべて再実行したことや、非公開システムの完全性を認証するものではない。特に事業1–15・16–50・商業実行の外部原典探索範囲、およびCOREが参照する別private repoのsource bytesは今回未取得で、限定付き一致とした。不一致として確定したファイル/claimはなし。部門返却本文、feat資料、チェックリスト判定は変更していない。
+
+STOP/HOLD50を維持。定期ジョブの変更・新規作成、対外送信、原票の公開repo記載は行っていない。「移行済み」「完了」は主張していない。
