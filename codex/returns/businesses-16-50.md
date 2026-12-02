@@ -1285,3 +1285,38 @@ Driveの限定検索では `20261130_0216_COMMON_MASTER_INDEX_v79`、`B20 owner 
 - B35/B44のnamed owner/claim、正規受付から出力・receiptまでの現行I/O原票の取得。
 - B41/B45の現status ledgerと権限者・適用基準・一次決定証跡を取得し、状態を確定すること。
 - 巡回142を含むb79ea30以降の部門返却はHQ未検証・build-out未集約。後続の独立検証/集約が必要。
+
+## 2026-12-03 JST — 本部巡回143: build-out巡回142照合と取得先端の再確認
+
+### build-out巡回142が記録した範囲
+
+`git fetch origin` に続き、非mainの明示refspecでHQ・build-out・自部門を取得。build-out `codex/build-out@f1e63fa7964ce5476dcfe70a22670dbf10022646` の `codex/returns/build-out/FINAL-v2.md` の巡回142節とregistry巡回142表を実読した。
+
+- build-out節のB16–50行は `b79ea30f9c8b496a0fe2a94c442d6d39fc0eddfe` を対象としており、B20 writer/API・owner/claim・本番audit、B35/44受付I/O/receipt、B41/45状態決定原票が未取得と記録する。Drive masterの中身は部門報告としてのみ扱い、build-out自身は原本を再取得していないと明記する。
+- 同節のHQ参照は `a550b1a78aa1af06d2394af1e4ccb9b311e6a4c9`。巡回141検証表がB16–50 `0663457…` を含む旧版を対象とし、巡回142の先端検証ではないと整理する。
+- こちらで `git ls-remote` と明示refspec fetchを行った結果、自部門現先端は `0e0e8105cd755ef8a11cb25cfbdc2c1e2dd01153` と一致。0e0e810はb79ea30の子だが、build-out f1e63faのB16欄・registry巡回142表には記載されていない。よってbuild-out巡回142集約も現先端0e0e810を対象外とする。
+- fetchで観測したHQ先端はa550b1a。依頼のHQ巡回142独立検証は実行中との連絡を維持し、build-outに載るHQ巡回141検証をHQ巡回142の完了とはしない。
+
+### 0663457を返したfetchの再確認
+
+前巡回142の実行記録では、通常の `git fetch origin` 後も `origin/codex/businesses-16-50-return` が0663457のままで、ローカルブランチb79ea30より古かった。その後、非main明示refspecで再取得するとremote-tracking refはb79ea30に進んだ。今回の `git config --get-all remote.origin.fetch` は `+refs/heads/main:refs/remotes/origin/main` のみを返す。これは既定fetchがmainのみの追跡設定であることを示し、前回の非main remote-tracking refが古く残った事実と整合する。今回、明示refspecで自部門refを取得すると0e0e810へ更新され、`git ls-remote origin refs/heads/codex/businesses-16-50-return` も0e0e810を返した。したがって今回確認できたのはローカルtracking refの更新遅れであり、GitHub先端が遅延していた証拠ではない。前回時点の生 `ls-remote` は記録されていないため、その時点のサーバー先端は遡って断定しない。
+
+### 特別5件の現行原票・named owner/claim
+
+巡回142で再読したv79、HQ v42、R34、35/44 REFERENCE、41/45研究資料の評価を引き継ぎ、今回Driveで以下の語句を検索した: `B20 本番 writer owner claim current`、`B35 受付 input output receipt owner claim`、`B44 受付 input output receipt owner claim`、`B41 current status ended dropped decision owner claim`、`B45 current status ended dropped decision owner claim`。各検索は0件。語句検索の範囲に限る結果であり、原票不存在とは判定しない。named owner/claim、注文/状態に紐づく現行一次記録は今回も取得できていない。
+
+| 事業 | まだ必要な原票 | 持ち主と具体的な読み取り経路 |
+|---|---|---|
+| **B20** | 現claim台帳row/keyと更新時刻、named owner、配備writer repo/path/version/hashとAPI方式・対象tab/grid/guard、最終本番編集audit、履歴の処分record。 | HQ claim-ledger管理者が現locator/key、登録owner、writer custodian、audit custodianを特定する。指名されたowner/custodianが各原票のrecord ID・版・取得日をread-onlyで提示する。日次「司令塔」は文書上の運用役割で、named owner/claimではない。 |
+| **B35** | B35固有stable order IDの正規受付・出力、schema/version、権利/scope、許可destination、delivery receipt、訂正/retry、現claim row。 | HQ claim-ledger管理者が登録owner、正規intake/delivery custodian、system locatorを提示する。現custodianから同一注文IDを通した受付→出力→receiptの原票をread-onlyで得る。 |
+| **B44** | B44固有stable order IDの受付・出力、schema/scope/destination、receipt、訂正/retry、現claim row。 | HQ claim-ledger管理者がB44の登録owner/custodianとlocatorを提示する。B35と混ぜず、B44固有IDで同じ証跡鎖を現custodianから取得する。 |
+| **B41** | 現status ledger row/key/update/owner/claim、決定日・権限者・基準つきの終了/脱落/継続decision record。移管なら送出/受入記録。 | HQ status/claim-ledger管理者が現locatorとstatus custodianを特定し、権限ある事業決定者がB41固有decision record ID・根拠を示す。移管時は両側のowner/claimとacceptanceも提示する。 |
+| **B45** | B45の現status ledger row/key/update/owner/claim、権限者・日付・基準・一次decision record。移管なら送受記録。 | HQ status/claim-ledger管理者がB45のlocatorとcustodianを特定し、権限ある決定者からB45固有IDの判定・根拠を取得する。研究ノートから終了/脱落を推定しない。 |
+
+名前やclaim値は未取得のまま。照会/請求は送信していない。STOP/HOLD50維持、対外送信なし、本番書込みなし。
+
+### やりのこしたことは？
+
+- B20・35・44の現claim/named ownerと必要な本番writer/受付/receipt一次原票を、正規custodianから取得する。
+- B41・45の現status ledgerと権限者・基準・一次判定記録を取得し、終了/脱落/継続/移管を確定する。
+- build-out f1e63faのB16対象はb79ea30までで、現先端0e0e810と今回追記は未集約。HQ巡回142検証も未到着・未確認。
