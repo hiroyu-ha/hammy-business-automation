@@ -886,3 +886,40 @@ STOP/HOLD50維持。対外送信なし、job変更・新設・再送なし、チ
 STOP/HOLD50維持。対外送信なし、mainへpushしていない。定期job変更・新設・実行・再送、提供、判定変更なし。未取得を推測で埋めていない。
 
 **やりのこしたことは？** clarify返却02項目4の作成者側訂正と反映後の原典確認、B04/B06およびQ1/Q2・H1–H6/項目5/6の権威ある原票取得、巡回135の独立点検結果のbuild-out集約が残る。HQ返却974fd7aの巡回134所見の精査はこの独立作業の対象外として残す。
+
+## 2026-12-03 JST — 巡回136 HQ所見反映・未取得項目再点検
+
+### 取得と検証範囲
+
+作業開始時に `git fetch origin` の明示refspecで次を取得し、返却ブランチを最新化した。
+
+- HQ `codex/hq-return@ed372ac026aec5f7806d254e6cad7497e07002d9`
+- 自部門 `codex/businesses-1-15-return@96a04ba25917b714a3ce8740ffff6299306d5425`
+- clarify `codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8`
+
+HQの `codex/returns/hq.md`（738行、blob `31dba1a67ad784c87294eef7d4e75e4952010e25`）から、巡回134の取得範囲・事業1–15判定・clarify項目4・限界/残件を確認した。自部門の対象記録は `codex/returns/businesses-1-15.md` blob `33941e670aaa082782be66586bbb811115d79140`（`1ffb5124bbb695123ccf9d168c0bcb9f43382194`）で、HQの判定は「一致（文書差分・範囲留保）」。これはHQ `10f6ea4…` が確認した `881ca6c…` までの文書整合についてであり、その後の自部門差分、現行業務原票、B04/B06の実owner・claim・注文/提供証跡、項目5/6の原票取得を認定するものではない。現自部門tip `96a04ba…` はHQの対象より後なので、本追記にもHQ検証済みの判定を拡張しない。
+
+clarify原典 `codex/returns/02-history-jobs-cmd1020.md` は上記d07のblob `5fdb5184cf707299728e1dd0c491df254c274f7a`。作成者側の同ファイル履歴はd07（親 `4521586…`）以降の訂正commitを示していない。項目4本文には `aibf-handoff-20261127` のtip確認済みと記載される一方、末尾未取得一覧には「4: branch名と4f72babがtipか」が残っており、文書矛盾は未訂正。これは返却文書とGit履歴で確認した訂正状況であり、hama-skills-md側のbranch tipを今回再取得したという意味ではない。項目4の過去のtip確認記録と、返却文書の訂正状態は分けて扱う。訂正依頼・外部連絡は送っていない。
+
+### 未取得原票・持ち主・取得経路（現行再確認）
+
+| 対象 | 状態・必要原票 | 次の行為の持ち主 | 原典と取得経路 |
+|---|---|---|---|
+| B04 owner・接続・claim | 未取得。B04専用の現owner/権限、正規アカウント接続/監査、claim ID・対象・排他・期間・状態・STOP条件が必要。 | HQ owner/claim台帳管理者、B04正規媒体アカウント管理者。実名は未特定。 | HQ台帳のB04専用行とclaim履歴で正規locator/担当を特定し、権限付き私的経路から現権限・接続監査をread-only取得する。B06記録で代用しない。 |
+| B04注文・宛先・提供receipt | 未取得。注文資格、支払/取消/返金、正規宛先、提供版/hash・掲載/配信履歴・受領時刻/receiptが必要。 | B04注文/取引記録管理者、B04媒体管理者、実提供がある場合のrecipient記録管理者。 | HQ台帳でB04の注文/媒体locatorを確定後、注文イベント履歴をread-only照合。提供イベントがある場合だけ媒体監査とrecipient receiptを結合する。顧客値は公開repoに書かない。 |
+| B06 owner・接続・claim | 未取得。B06専用の現owner/権限、正規アカウント接続/監査、claim ID・対象・排他・期間・状態・STOP条件が必要。 | HQ owner/claim台帳管理者、B06正規媒体アカウント管理者。実名は未特定。 | HQ台帳のB06専用行・履歴からlocator/担当を特定し、権限付き私的経路から現権限・接続監査をread-only取得する。B04記録で代用しない。 |
+| B06注文・宛先・提供receipt | 未取得。B06固有の商品/注文/問い合わせイベント、資格、支払/取消/返金、正規宛先、提供版/hash・媒体履歴・recipient receiptが必要。 | B06注文/問い合わせ記録管理者、B06媒体管理者、実提供がある場合のrecipient記録管理者。 | B06専用台帳でlocatorを特定後、B06イベント履歴をread-only照合し、提供イベントがある場合だけB06媒体監査とrecipient receiptを結合する。B04記録を流用しない。 |
+| clarify返却02 項目5（既存7 job） | 未取得。各IDの現状態、timezone/cadence/次回、完全なrun・result履歴、設定変更audit、delivery詳細、recipient receipt/message IDが必要。 | HQ automation/job管理者（設定/run/delivery履歴）、各recipient/destination記録管理者（受領）。 | build-out `8c91268…:codex/returns/build-out/jobs-dossier.md` の7 exact IDは過去の時点観測であり、現状態を示すものではない。管理画面/APIの各ID詳細・全履歴・delivery panelをread-only取得し、recipient側receiptと照合する。既存jobの変更・手動実行・再送はしない。 |
+| clarify返却02 項目6（CMD1020 ACK） | 未取得。正規発行元、全保管先のACK原本・日時/hash/状態、および検索範囲の完全性が必要。 | CMD1020正規発行元、各部門ACK保管管理者、HQ/CORE記録管理者。実名は未特定。 | 保管権限を得て、発行元と各部門が実際に使う全保存先を横断read-only検索し、ACK一覧・履歴・状態を照合する。HQ/COREで読めた範囲を全保存先の不存在証明にしない。 |
+
+上記は既存の公開返却・`operations/windows-operator-pack.md` およびbuild-out jobs dossierに記録された役割/取得要件を最新の取得先tipと照合したもの。役割名は原票を保有すべき担当区分であり、実owner、連絡先、正規locator、現claimを特定したものではない。今回Drive/私的システム・job管理画面・ACK保管先には到達しておらず、未取得のまま維持する。
+
+### 検証済み範囲・未検証範囲と境界
+
+検証済み: HQ ed372巡回134の事業1–15に関する限定判定と対象SHA、clarify d07の項目4本文/末尾一覧の不一致、訂正commitが同返却履歴にないこと、既存パックがB04/B06および項目5/6を未取得として役割・経路を指定していること。
+
+未検証: HQの判定対象後の自部門差分、Drive/注文/媒体/recipientの現行原票、B04/B06の実owner・claim・宛先・提供証跡、7 jobの現在設定・完全run履歴・receipt、CMD1020の全ACK保管先と完全性、clarify側がGit外で訂正/連絡したか。いずれも推測で補わない。
+
+STOP・HOLD50を維持。対外送信なし、job変更・新設・実行・再送なし、mainへのpushなし。チェックリスト判定は変更していない。移行・受入・提供・事業完了を主張しない。
+
+**やりのこしたことは？** clarify返却02項目4の作成者側訂正と訂正後原典の確認、B04/B06の実owner/claim・注文/宛先/提供原票、項目5のjob履歴/receipt、項目6の全ACK原票の権限付き取得と照合が残る。HQ検証は `1ffb512…` までの限定評価で、後続の自部門返却差分はHQ未検証。
