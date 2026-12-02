@@ -1441,3 +1441,15 @@ HQ169の検証cutoff後のP170/P171返却はHQ検証済みとは扱わない。P
 | CORE | `1de50f75eee1828e03ba930f6a10493860c3bcb7`; `codex/returns/core.md` / `48fdd1f94de7ec1d95e70d3ea0800a25a970cb40` | 巡回172でHQ169/build-out169の文書/path/blob範囲とWindows原票11群ゲートを再照合。P170/P171返却はHQ cutoff後着。原票11群、custodian/claim/ACL/private transfer未取得、CMD1020 BLOCKED。 |
 
 この後着分でも新たな業務原票は提示されておらず、判定/PASS変更なし。HQ巡回170検証は引き続き未着。B51 P171返却、B16 P172返却、商業P172返却、CORE P172返却は本文を読んだがHQ検証済みとして扱わない。jobs/stabilityは上記06:14 JST時点の記録を参照し、追加のjob実測はしていない。STOP/HOLD50維持、対外送信なし。
+
+### B1巡回171の再fetch後着返却
+
+追加`ls-remote`/fetchでB1 tipが`5cc2f96c8ec33c9c9b0d9d48f37b6769acbec07d`（parent `639f03451fb196500e4dfb66d8ba37ca32a9807c`、subject `Record patrol 171 verification and self-check`）に進んだため、その追加節を実読した。`codex/returns/businesses-1-15.md` blobは`ebd4e8136d0f075d592408a7f9ee2c5655a560b6`。HQ169返却とbuild-out169記録をGit文書/path/blob範囲で照合した記録、clarify項目4のtip事実と末尾未訂正行の矛盾継続、B04/B06現owner/claimと注文/recipient受領、job history/receipt/audit、CMD1020全ACK・全保存先検索の未取得を確認した。部門文書にある06:27 JSTの7 job peekは部門側の報告であり、この集約者による独立管理面照会ではない。HQ巡回170検証は未着。B1 P171はHQ169 cutoff後・build-out巡回172作業の後着であり、HQ検証済み・本集約に含む返却とは扱わない。STOP/HOLD50維持、判定変更/PASS格上げなし。
+
+### 商業巡回173の作業中後着
+
+push前の再`ls-remote`/fetchで商業が`0089d96ced17bb018140465d3e217bdad8a64f1e`（parent `bff825f0442cdaf490656d9bcfa3d37a83d6c372`、subject `Record patrol 173 HQ and aggregate review`）へ進んだ。3文書を実読: main `codex/returns/commercial-execution.md` blob `845355eda604352c82200dc1176188e919236416`、handoff `codex/returns/commercial-owner-handoff.md` blob `0f74b8022bb818a7c0ae17fefef2af94bad43f99`、division `divisions/commercial-execution.md` blob `d113a08aa42eb51c5f49154566a32421ea0b6036`。内容はHQ169とbuild-out171の検証cutoffを確認し、商業P172返却がbuild-outに登録されていること、P173が今回観測cutoffより後着であることを記録。正規tracker/custodian・現担当・最新照合日は引き続き未取得。P173は作業中後着として読了し、HQ169未検証・build-out171 cutoff後着とする。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。
+
+### B16巡回173の作業中後着
+
+push前の再`ls-remote`/fetchでB16が`a8cc9d78579996cfa5daa4e695f08abfa8c8f0ea`（parent `58bc539997fc044392d318c5fd10d383d736fd06`、subject `Record patrol 173 source cutoffs`）へ進んだ。`codex/returns/businesses-16-50.md` blob `ec86bc08b1d2e83dd357157296be04667f97a395`の追加節を実読した。HQ169の対象はB16 P169 `b650aae…`まで、B16 P172/P173はHQ未検証と切り分け、build-out171の後着読了表にP172 `58bc539…`が載ることを確認している。特別5件のcurrent row/key・named owner/claim・B20本番writer/audit・B35/B44受付/receipt・B41/B45 decision/移管原票は未取得。今回cutoff後着であり本集約のpush前に内容を確認したが、HQ検証済みとは扱わない。STOP/HOLD50維持、判定変更/PASS格上げなし。

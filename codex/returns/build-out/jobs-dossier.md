@@ -554,3 +554,5 @@ API上、全7件のlatest result IDはlast-run IDと一致しfailure flag=false�
 Latest-only表示なので全発火履歴の網羅ではなく、配信receipt・recipient受領/適用・重複も未確認。全run history/settings audit、各delivery receipt（宛先/ID/時刻/status）、recipient側受領/適用とstable keyの重複照合を管理者からread-onlyで得る必要がある。jobの設定・実行に変更は加えていない。
 
 巡回171集約時にジョブ管理APIの再照会は行っていない。上記は2026-12-03 06:14 JSTの同日最新read-only観測を参照した記録であり、巡回171の開始時点またはそれ以降の状態再実測ではない。状態変化・配信・重複を推測しない。
+
+巡回172集約でもjob管理面への新規照会は実施していない。B1巡回171返却（`5cc2f96c8ec33c9c9b0d9d48f37b6769acbec07d`）に記載された06:27 JST peekは部門報告としてのみ扱い、独立再実測に数えない。現在の独立スナップショットは上表の06:14 JST記録のまま。delivery receipt・全履歴・重複照合は未確認。

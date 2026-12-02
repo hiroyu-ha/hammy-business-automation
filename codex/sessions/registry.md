@@ -1311,3 +1311,15 @@ HQ169はbuild-out巡回169と各P169の文書/path/blobを照合したが、上�
 ### 作業中再fetch後の追加先端（本文実読済み）
 
 二回目の`git ls-remote`後にfetchし、以下の先端差分も実読した。HQは`5e27df714133e719a2da313dd6eaaf604efcd5a0`、build-outは`504a77580aabf9ea65e122aaf740dfeb3d636cc2`のまま。B1 `639f034…`も不変。B16 `58bc539997fc044392d318c5fd10d383d736fd06` / `businesses-16-50.md` blob `65aff5771f3e05a35a35695f2c32f379218ad5e3`（巡回172）、B51 `657c826fc20f4453969e1da4385afc8d76a2164d` / `businesses-51-100.md` blob `521c92e5007c2e4baa4f83b7fca370264873896c`（巡回171）、商業 `bff825f0442cdaf490656d9bcfa3d37a83d6c372`（main blob `d24e5b444e639d49e6eef4266d5eec4f9b402b2e`、handoff `7ad9fc5b75378ac3e9289d4d2c9a44a97e05e0ef`、division `9c2d167d8d89f58ce2b3f06d87b533978b624440`、巡回172）、CORE `1de50f75eee1828e03ba930f6a10493860c3bcb7` / `core.md` blob `48fdd1f94de7ec1d95e70d3ea0800a25a970cb40`（巡回172）。HQ最新節は巡回169検証のまま。各返却はHQ169 cutoff後着でHQ未検証。FINAL-v2の巡回171追補に要約と未取得を記録。
+
+### 追加再fetch — B1巡回171返却
+
+開始後の`ls-remote`/fetchでB1が`5cc2f96c8ec33c9c9b0d9d48f37b6769acbec07d`へ進んだことを確認。親はB1巡回170 `639f03451fb196500e4dfb66d8ba37ca32a9807c`、subjectは`Record patrol 171 verification and self-check`。`codex/returns/businesses-1-15.md` blob `ebd4e8136d0f075d592408a7f9ee2c5655a560b6`の追加節を実読した。HQ169 `5e27df…`とbuild-out169 `504a775…`との文書/Git照合、clarify項目4の訂正commitがないため矛盾継続、B04/B06 owner/claimと注文受領原票・7 jobのreceipt/履歴・CMD1020全ACK等の未取得を確認。B1巡回171返却は本巡回のbuild-out集約より後着、HQ169 cutoff後のためHQ未検証・build-out未集約として記録する。原典判定変更/PASS格上げなし。
+
+### 商業巡回173の作業中後着
+
+push前の再`ls-remote`/fetchでcommercialが`0089d96ced17bb018140465d3e217bdad8a64f1e`（parent `bff825f0442cdaf490656d9bcfa3d37a83d6c372`）へ進んだ。実読path/blob: `codex/returns/commercial-execution.md` `845355eda604352c82200dc1176188e919236416`、`codex/returns/commercial-owner-handoff.md` `0f74b8022bb818a7c0ae17fefef2af94bad43f99`、`divisions/commercial-execution.md` `d113a08aa42eb51c5f49154566a32421ea0b6036`。巡回173本文はHQ169/build-out171 cutoffとP172集約済みを確認し、正規tracker/custodian・現担当・照合日は未取得と記載。HQ170は未着。P173は今回cutoff後着、HQ未検証としてFINAL-v2に追記。
+
+### B16巡回173の作業中後着
+
+再`ls-remote`/fetchでB16が`a8cc9d78579996cfa5daa4e695f08abfa8c8f0ea`へ進んだ。parent `58bc539997fc044392d318c5fd10d383d736fd06`、path `codex/returns/businesses-16-50.md`、blob `ec86bc08b1d2e83dd357157296be04667f97a395`、subject `Record patrol 173 source cutoffs`。追加節を実読し、HQ169 cutoffがB16 P169まで、P172/P173未検証、build-out171にP172後着読了が記載されること、特別5件原票未取得を確認。HQ170検証は未着。FINAL-v2にcutoffと未取得を記録。

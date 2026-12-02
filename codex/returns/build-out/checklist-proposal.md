@@ -502,3 +502,9 @@ HQ 5e27df714133e719a2da313dd6eaaf604efcd5a0 / hq.md blob 7d436b5899ba9cb0007ebc6
 開始時ls-remote/fetchでbuild-out `504a77580aabf9ea65e122aaf740dfeb3d636cc2`、HQ `5e27df714133e719a2da313dd6eaaf604efcd5a0`、B1 `639f03451fb196500e4dfb66d8ba37ca32a9807c`、B16 `66c3c62fa609022f66731f93e44f3c9a54eeda07`、B51 `4acd8f64d9d7b117ac1f415b750ec14edf286067`、商業 `7518d25cd22ea6367f820ee5bb3b3d7a65e026a4`、CORE `bcef15f46c30642cc0bfb4896a866042b5f333d8`を確認。HQ170は未着。HQ169 cutoff後の返却本文/path/blobを確認したが、新業務原典による判定根拠ではない。チェックリスト本体との同期を維持し、判定変更/PASS格上げなし、STOP/HOLD50維持。前回報告短縮SHA `5e814e1b…`はls-remote先端と不一致のため、FINAL-v2に訂正を記録。
 
 作業中の再fetchでB16 `58bc539997fc044392d318c5fd10d383d736fd06`、B51 `657c826fc20f4453969e1da4385afc8d76a2164d`、商業 `bff825f0442cdaf490656d9bcfa3d37a83d6c372`、CORE `1de50f75eee1828e03ba930f6a10493860c3bcb7`へ進んだことを確認し、各差分/path/blobをFINAL-v2へ追記。いずれもHQ169 cutoff後着で、業務一次原典による新しい判定根拠はない。提案は本体同期のまま、判定変更/PASS格上げなし。
+
+さらにB1巡回171 `5cc2f96c8ec33c9c9b0d9d48f37b6769acbec07d`（blob `ebd4e8136d0f075d592408a7f9ee2c5655a560b6`）が後着したため、本文を実読しFINAL-v2へ記録。HQ169/build-out169との文書/Git照合の範囲に限られ、新業務原典はなし。チェックリスト本体同期を維持し、判定変更/PASS格上げなし。
+
+push前に商業P173 `0089d96ced17bb018140465d3e217bdad8a64f1e`の3返却文書（blob `845355eda604352c82200dc1176188e919236416` / `0f74b8022bb818a7c0ae17fefef2af94bad43f99` / `d113a08aa42eb51c5f49154566a32421ea0b6036`）を実読。業務原典による判定根拠はなく、今回cutoff後着・HQ169未検証として記録。判定は本体同期のまま、変更・PASS格上げなし。
+
+B16 P173 `a8cc9d78579996cfa5daa4e695f08abfa8c8f0ea` / `businesses-16-50.md` blob `ec86bc08b1d2e83dd357157296be04667f97a395`が後着し、本文差分を実読。特別5件の業務一次原典は未取得で、判定根拠の追加なし。HQ170検証も未着。提案判定は本体同期、変更・PASS格上げなし。
