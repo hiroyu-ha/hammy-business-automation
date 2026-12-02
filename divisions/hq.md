@@ -34,3 +34,15 @@ Status as of 2026-12-01, with evidence. Historical items are labelled.
   next actions are listed in `codex/returns/businesses-1-15.md`.
 - STOP and HOLD50 remain in force. No jobs changed and no customer action was
   taken.
+
+## 2026-12-02 原典請求パック
+
+- A per-business original-record request pack for 1–15 is recorded in
+  `codex/returns/businesses-1-15.md`. It identifies known locators and
+  explicitly records unlocated sources, unresolved requestee identities,
+  and the prerequisite owner/claim roster.
+- B04/B06 destination, owner, and claim are separate unresolved evidence
+  fields. No purchaser record was requested or provided in this task; the
+  pack is an internal draft, not a sent request.
+- Item 08 remains in progress; no new source record, owner/claim, or proof of
+  delivery was received. STOP and HOLD50 remain unchanged.
