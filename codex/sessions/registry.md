@@ -876,3 +876,21 @@ commit・blobを最終fetch後に再確認。下記3部門は初回読み取り�
 | clarify | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | `codex/returns/02-history-jobs-cmd1020.md` / `5fdb5184cf707299728e1dd0c491df254c274f7a` | path historyは `4521586` と `d07cf33` のみ。訂正commitなし、項目4未訂正。 |
 
 部門返却をHQ検証済みとして扱わない。HQ巡回152のGit照合cutoffより後着の自己点検文書も業務原票の検証ではない。チェックリスト本体 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`を参照し、判定変更/PASS格上げなし。STOP/HOLD50維持。
+### 巡回153 push後の到着分（03:10 JST再fetch cutoff）
+
+巡回153の最初のpush後、3:10 JST時点でrefが前進したため再fetchし、追加本文・tree blobを読んだ。HQ `ce77a27`は03:07:12 JST作成、その後着のB1/B16/B51自己点検は03:07:42–03:07:53 JST、商業は03:09:37 JST。HQ返却が参照したcutoff後の本文をHQ検証済みとは扱わない。
+
+| 対象 | 先端 / commit時刻 JST | path / blob SHA | 実読要点と範囲 |
+|---|---|---|---|
+| HQ | `ce77a27e180f081bf45f6895f0bd6cd4011571b3` / 03:07:12 | `codex/returns/hq.md` / `3b8f8c6ae1513b6256a3cd41bfdef51011b88bec` | 巡回153の独立文書/Git照合。build-out `ffa98c9`の表と当時の先端/blob整合を確認。業務原票/claim/receiptを認定せず。 |
+| 事業1–15 | `e5b00a3ce8f6024c22c5505f54221270d0dd73fe` / 03:07:52 | `codex/returns/businesses-1-15.md` / `c947a2ab193f77cee1cd34eaf498187b600c4dd3` | 巡回153自己点検35行。B04/B06 current owner/claim・注文からreceipt、job履歴/receipt/audit・重複、CMD1020全ACKは未取得。HQ ce77の後着。 |
+| 事業16–50 | `8b5908ba104e0902e2cad7937d4743f37607e515` / 03:07:42 | `codex/returns/businesses-16-50.md` / `7220e196416ac138672197be0429537b2285f863` | 巡回153追記30行。B20 writer/claim/audit、B35/44受付I/O/receipt、B41/45権限者decision未取得。HQ ce77の後着。 |
+| 事業51–100 | `e56481688d19868da8950d78c319099687848dbb` / 03:07:53 | `codex/returns/businesses-51-100.md` / `ee4404ce3e4236e4e93b7a433b8e4085c731ccd1` | 巡回153追記41行。限定証跡と未取得を整理。B63/86/96/97の全revision/decision/claim/QA、B73現行spec/deploy/acceptance、50件item08一次記録は未取得。HOLD50維持。HQ ce77後着。 |
+| 商業 | `c41b6d2717a93082d0bdbfc7132874ee4f39031b` / 03:09:37 | main `codex/returns/commercial-execution.md` / `6d5be52d709949cf0087ae8d2f9c3e71c3e469dc`; handoff `codex/returns/commercial-owner-handoff.md` / `020249f0df1cc72a4f424faa57a47e0ebf60b975`; division / `43afb8edcc6cb54aef97f6df04757b08424ee9ff` | 巡回152追記。限定Drive title検索は検索語ごとにtop10上限等の結果数を記録し、正規tracker/custodian/担当原票を特定せず。8範囲の日付語検索0行という部門記載。実担当・公式最新照合日は未取得。HQ ce77後着。 |
+| CORE | `1b811c5a4a4e98a5975ba80a629cba2293026356` / 前回cutoff | `codex/returns/core.md` / `e79b7c6aaa464ef1637a9e2885f2297014ea87f6` | ref不変。Windows原票11群未取得、CMD1020 BLOCKED。HQ ce77が当時tree/blobを確認したが、実機原票を認定せず。 |
+| clarify | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / 前回cutoff | `codex/returns/02-history-jobs-cmd1020.md` / `5fdb5184cf707299728e1dd0c491df254c274f7a` | ref/blob不変。訂正commitなし、項目4の文書矛盾未解消。 |
+
+HQ `ce77a27`が読んだ時点より後着のB1/B16/B51/商業返却はHQ独立確認cutoffの外。CORE先端はHQ表の対象先端だが、確認内容はpath/blobと記載範囲の整合に限る。部門返却をHQ検証済みの業務事実へ拡張しない。
+### CORE巡回153の最終後着（03:10:31 JST）
+
+最終ref照合でCOREが `805e49cb091d439e5bd273324fde4a9a38aa2a77`（親 `1b811c5a4a4e98a5975ba80a629cba2293026356`、03:10:31 JST）へ進んだことを確認し、追記30行を実読。`codex/returns/core.md` blobは `6a536a747a07ba12db4ea79e5cb8251ae64b9e77`。内容はHQ巡回126/過去build-out cutoffとの記録照合、群1/3/7/10受入条件の明確化、全11群未取得・CMD1020 BLOCKEDの維持。これはCORE自己記録で、HQ `ce77a27`（03:07:12）やbuild-out `df9d1ff`（03:09:42）の後着。新CORE本文はHQ未検証・build-out未集約、実機原票の到着証拠ではない。STOP/HOLD50維持。

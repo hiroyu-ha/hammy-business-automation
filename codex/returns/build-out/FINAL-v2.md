@@ -871,3 +871,21 @@ HQの最新返却は `e2d5b7e` で、記録した検証cutoffはbuild-out `e6391
 チェックリスト提案を `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`に同期し、今回判定変更/PASS格上げなし。現claim、各業務一次原票、Windows原票11群、job receipt/audit/重複、商業tracker最新照合日、clarify訂正、7日安定、後継HQ受入は未取得/未成立。STOP/HOLD50維持、対外送信・応募・投稿・納品なし、job変更なし、mainへpushしない。
 
 **やりのこしたことは？** 上記未取得原票・独立した宛先重複照合・clarify作成者の訂正commit・7日連続安定記録・後継HQ受入が残る。閉じるには各権限ある原典custodianから該当ID/日時/版/hash付き証跡を取得する。
+### 巡回153 push後の後着分（03:10 JST cutoff）
+
+最初のpush後にHQ・4部門refが前進したため再fetchし、追加本文を実読して登録簿へ反映した。HQ `ce77a27e180f081bf45f6895f0bd6cd4011571b3`（03:07:12 JST、`hq.md` blob `3b8f8c6ae1513b6256a3cd41bfdef51011b88bec`）はbuild-out `ffa98c9`の当時の参照表とsource SHA/blobを照合した限定的な独立文書/Git確認である。B1 `e5b00a3ce8f6024c22c5505f54221270d0dd73fe` / blob `c947a2ab193f77cee1cd34eaf498187b600c4dd3`、B16 `8b5908ba104e0902e2cad7937d4743f37607e515` / blob `7220e196416ac138672197be0429537b2285f863`、B51 `e56481688d19868da8950d78c319099687848dbb` / blob `ee4404ce3e4236e4e93b7a433b8e4085c731ccd1` はHQ commit後着の自己点検。B1/B16/B51の現owner/claim・各業務原票は依然未取得。B51 HOLD50維持。
+
+商業 `c41b6d2717a93082d0bdbfc7132874ee4f39031b`（03:09:37 JST）は3文書を更新: main blob `6d5be52d709949cf0087ae8d2f9c3e71c3e469dc`、handoff `020249f0df1cc72a4f424faa57a47e0ebf60b975`、division `43afb8edcc6cb54aef97f6df04757b08424ee9ff`。限定title検索・候補シート範囲検索の結果数/範囲を追加しているが、部門の記録上、正規tracker・custodian・実担当・公式最新照合日は未取得。これもHQ検証後着である。CORE `1b811c5`とclarify `d07cf33`は不変。
+
+したがって、最新fetch cutoffはHQ `ce77a27`、B1 `e5b00a3`、B16 `8b5908b`、B51 `e564816`、商業 `c41b6d2`、CORE `1b811c5`、clarify `d07cf33`。HQの参照照合はB1/B16/B51/商業のこの後着文書を対象にしていない。いずれの部門記録もHQ検証済みの業務事実とは扱わない。項目判定変更/PASS格上げなし、STOP/HOLD50維持。
+
+### 03:10 JST ジョブ・安定台帳の再peek
+
+7つの既存IDをread-only再peek。6 active/enabled、1 finished/disabled。最新run/result IDと結果表示は前記録から変化なし。51–100 jobのpeekは次回予定として03:09:49 JST（観測時点で過去）を返しながら、latest runは02:09:49枠の `89004674…` のまま。03:09枠のrunは今回のpeekに表示されず、実発火の有無を確定しない。15事業収益化は次回03:45 JST、最新は02:45枠 `e98a0050…`。全7のdelivery unknown、receipt/audit/宛先側重複照合未取得。job dossierと安定台帳に時点観測を追加し、7日安定は認定しない。
+
+**やりのこしたことは？** 後着の部門返却に対するHQ独立文書確認、現claimと業務一次原票、Windows原票11群、全7 jobの確定run履歴/receipt/settings audit/宛先側重複照合、商業の正規tracker・実担当・最新照合日、clarify項目4訂正commit、7日連続安定と後継HQ受入が残る。51–100 jobの03:09予定runはpeek表示が更新されず、管理画面run historyで確認が要る。
+### CORE最終後着（巡回153・03:10 JST）
+
+CORE branchはさらに `805e49cb091d439e5bd273324fde4a9a38aa2a77`（03:10:31 JST、`codex/returns/core.md` blob `6a536a747a07ba12db4ea79e5cb8251ae64b9e77`）へ進み、追記30行を実読した。追記は過去HQ巡回126の文書/様式所見とbuild-out巡回153集約を再点検し、1/3/7/10群の受入基準を明文化している。全Windows原票11群未取得、CMD1020 BLOCKEDを保持。実機証跡の取得や合格判定ではない。HQ `ce77a27`（03:07:12 JST）とbuild-out `df9d1ff`（03:09:42 JST）より後着のため、最新CORE返却はHQ未検証・build-out未集約。CORE `1b811c5`までの限定path/blob照合を新tipへ延長しない。
+
+最終後着後も判定変更/PASS格上げなし。STOP/HOLD50維持。残件に、最新CORE返却のHQ独立文書検証とbuild-out集約、および原票11群の許可付きprivate受領・file単位照合を追加する。

@@ -474,3 +474,11 @@ The seven-day window still needs six more consecutive daily records, actual deli
 - **重複/receipt:** 宛先側activity/auditでrun IDと業務keyを独立照合していないため重複未確認。配信receiptは未取得。
 - **復旧/変更:** peekから復旧イベントは判定できず未確認。job設定の作成・変更・再有効化・実行・再送なし。
 - **安定判定:** 同日内の再観測。7日連続記録は未成立、「安定」とは認定しない。STOP/HOLD50維持、対外送信なし。
+### 2026-12-03 03:10 JST — 巡回153 後着ref・ジョブ再確認
+
+- **Git入力:** push後にoriginを再fetch。HQ `ce77a27`、B1 `e5b00a3`、B16 `8b5908b`、B51 `e564816`、商業 `c41b6d2`の追加差分を読んだ。CORE `1b811c5`、clarify `d07cf33`は不変。これらの後着内容とHQ検証範囲の区別はFINAL-v2/registry参照。
+- **ジョブ入力/状態:** 既存7 exact IDを個別read-only peek。6件active/enabled、11月集中1件finished/disabled。7件すべてlatest run/result ID一致・completed・failure=false、delivery unknown。設定変更なし。
+- **当日発火:** 12/03 JST latestとして表示されるrunは51–100 `89004674…`（02:09:49）と15事業収益化 `e98a0050…`（02:45）。51–100のnext_run表示は03:09:49で観測時点では経過、latest runは02:09のまま。03:09枠の発火/結果はpeekで未確認。予定が過ぎたことだけから失敗・未発火を判断せず、管理画面全run historyで確認する。
+- **重複/配信:** 宛先側業務key/idempotency keyによる独立照合なしで重複未確認。receiptとsettings audit未取得。
+- **復旧/変更:** peekでは復旧イベントを判定できず未確認。jobの新設・再有効化・変更・実行・再送なし。
+- **安定判定:** 同日内記録で7日連続証跡は未成立。安定と認定しない。STOP/HOLD50維持、対外送信なし。

@@ -322,3 +322,9 @@ job・安定状態は当日read-only peekで6 enabled/1 disabled、全7のlatest
 ## 巡回153 — 本体同期・判定据置き（2026-12-03 JST）
 
 本体 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`を再参照。HQ・5部門・clarifyの先端/blobは巡回152 cutoffから変化なし。登録簿のSHA/blobを再照合した。HQ検証は限定Git参照確認で、部門5本の最新返却をHQ検証済み扱いしない。項目判定変更0件、PASS格上げ0件。clarify項目4はd07以後の訂正commitがなく、文書矛盾未訂正。STOP/HOLD50維持。未取得・未成立項目は既存記録どおり維持。
+### 巡回153 push後着の反映
+
+HQ `ce77a27`はbuild-out `ffa98c9`と当時登録済みrefの限定Git照合。後から到着したB1 `e5b00a3`、B16 `8b5908b`、B51 `e564816`、商業 `c41b6d2`はHQ検証済みではない。自己点検・検索範囲記録は現claim、業務原票、正規tracker/照合日を取得した証拠ではない。COREは`1b811c5`で不変だがWindows原票11群は未取得。現行本体 `feat@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` の判定列を維持し、判定変更/PASS格上げなし。STOP/HOLD50維持。clarify項目4訂正commitなし。
+### CORE最終後着の状態（巡回153）
+
+CORE `805e49c`の受入様式再点検は記録要件を具体化したもの。Windows原票11群は未取得、CMD1020 BLOCKED。HQ `ce77a27`・build-out `df9d1ff`の後着で、HQ検証済み・集約済みの原票証拠とは扱わない。判定変更/PASS格上げなし。STOP/HOLD50維持。

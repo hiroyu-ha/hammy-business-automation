@@ -322,3 +322,8 @@ latestはpeekが返した最新表示で、全発火を網羅するとは限ら�
 ## 2026-12-03 03:07 JST — 巡回153 same-tip再peek
 
 前回から同じ7 exact IDへread-only `peek`。6件active/enabled、11月集中jobはfinished/disabled。7件ともlatest run IDとlatest result IDが一致し、latest表示はcompleted・failure=false・delivery unknown。状態・周期・次回予定は02:59 JST記録のまま変化なし。12/03 JST runとしてlatestに表示された2件も同一: 51–100 `89004674-3684-8320-8d9f-7b65f5e558ff`（02:09:49予定、02:12:29開始、02:16:49完了）と15事業収益化 `e98a0050-1228-832f-bf0d-49e3fd681d4e`（02:45予定、02:47:43開始、02:49:55完了）。他の有効IDの当日発火が無いとは言えない（latest-only応答）。receipt、全履歴、設定監査、宛先側重複照合は未取得。job変更・再有効化・手動実行・再送なし。
+## 2026-12-03 03:10 JST — 巡回153 再peek・予定時刻の不整合
+
+7 exact IDを個別read-only peek。6件active/enabled、11月集中job 1件finished/disabled。latest run/result IDは各IDで一致し、表示completed・failure=false、delivery unknown。前回記録からrun IDは不変。12/03最新表示は51–100 `89004674-3684-8320-8d9f-7b65f5e558ff`（02:09:49 JST scheduled）および15事業収益化 `e98a0050-1228-832f-bf0d-49e3fd681d4e`（02:45 scheduled）。
+
+**未解決の表示:** 51–100のpeekは `next_run_time=2026-12-03 03:09:49 JST` を返したが、03:10観測時点ではその時刻が過ぎており、latest runは02:09枠のまま。03:09枠の発火・結果は今回のlatest-only peekに現れない。予定時刻の期限超過を実発火/失敗/未発火のどれとも解釈しない。確定に必要なのはそのjob IDの管理画面の全run historyで、03:09:49 scheduled row、run ID、start/end、status/result、更新されたnext runを同一画面で確認すること。delivery receipt、settings audit、宛先側重複照合も未取得。job操作なし。
