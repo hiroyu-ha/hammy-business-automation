@@ -717,3 +717,27 @@ CSVも再parseした: 03は30 data rows×23列、04は1×30列、07は9×25列�
 各未取得原票の正規locator、実担当者名/current claim、アクセス権、原本は今回も得ていない。現時点の事業status・取引/提供・稼働・配備を推測で補わず、チェックリスト判定を変更しない。STOP/HOLD50維持、CMD1020 BLOCKED、対外送信/照会送信なし、定期jobの変更・新設・再実行・再送なし、実機操作なし、mainへpushなし。古い未送信キュープレビューには触れていない。
 
 **やりのこしたことは？** Windows原票11群の承認済みprivate受領後に05手順でfile単位の検証を行うこと、S01/queue/receiverのcurrent owner/claim原票と既存jobの完全履歴・receipt・設定audit・下流記録をread-only取得することが残る。各事業の未取得owner/claim・業務原票と取得経路は上表のとおりで、実名・locator・原票は未取得。clarify項目4の作成者訂正、B04/B06の注文/提供receiptとCMD1020全ACK、B20/B35/B44/B41/B45の一次record、B63/B86/B96/B97の全revision/decision、B73現spec/adapter/deploy/acceptance、全50件のitem 08、商業tracker/担当/最新照合日の権威確認が未了。HQ巡回142のCORE対象`8f719038…`、build-out巡回143のCORE対象`8f719038…`より後の現CORE `3f5197f…` とこの追記は、それぞれ未検証・未集約である。
+
+## 巡回145 — HQ feaff780・build-out 0492c3c5の反映とCORE受入自己点検（2026-12-03 JST）
+
+### 取得ref・実読範囲・cutoff
+
+開始時にHQ/build-out/COREを明示refspecでfetchした。実先端はHQ `feaff780bd2fe37a72838f4a069c5a5ed1d81925`、build-out `0492c3c55d00cfa68fe06cc6395686785c73ea21`、CORE `67801d2d3d2384b673f16f5183ad83a8522d46a0`。実読したHQ返却 `codex/returns/hq.md` blob `e99622af4f5e5e59e8bb130c277493bf1a041928`、build-out `FINAL-v2.md` blob `75995cf86327180dc033f3d9cde840423597385c`、`registry.md` blob `653f07e38aa516d86f6a8b825c0d683209747f73`、`jobs-dossier.md` blob `e116c33a8ea0883c3e9c136eff0c2f5433a22653`、`checklist-proposal.md` blob `ef4d6a01a3e28418159347a6e22d2956e62b348a`。
+
+HQ feaff780の巡回144独立検証表はCORE `3f5197fa2249c8af980fe1a92b3fa8ff654baf4e`（`core.md` blob `7abbdb13cd6b196776bab93fa93c5e6e09d773a1`）からの巡回143差分を文書範囲で確認し、原票11群/current owner/claim/job receipt未取得とCMD1020 BLOCKEDを維持している。build-out 0492c3c5の巡回144集約もCORE `3f5197f…` を対象とし、Windows原票未取得・CMD1020 BLOCKEDを記録する。現CORE `67801d2…` は両方の後続で、HQ検証・build-out集約の対象外。HQ/build-outの旧cutoffを今回の先端へ拡張しない。
+
+build-out 0492の記録する7既存jobのread-only peekは2026-12-03 01:32 JSTごろのlatest-only時点観測で、6 enabled/1 disabled・finished、表示された7 runはcompleted/ID一致、全delivery unknown、履歴・receipt・設定audit・宛先重複監査未取得である。ここではこれを保存記録として読み、現行状態や完全履歴・配信を認定しない。job状態変更・再実行・再送は行わない。
+
+### 受入手順・原票状態の再照合
+
+現CORE先端 `67801d2…` のWindows送付セット原典を実ファイルで確認した。01 operator pack blob `9123175be6729ba9072c14ee97a1dd14d8a4828c`、02改訂checklist `449187aaddcec09a88c8cedcc52e3bafaf05df54`、03返却CSV `4d998aa3668aa15638ac1931f9bda88114643de9`、04 HQ受入CSV `def77d1cb7497ec347dfd158826934f8cb2f9269`、05 HQ受入手順 `e339f0421bf0e8584106a72fd1c3970f5a828617`、06原票/担当経路表 `40e2f21bb043f6a9c197d78e1ef4ac399cfe1cef`、07群1/7/10確認表 `17fdc894719dcafd89f614b9fe8736c00b5e48a4`。
+
+05は11群それぞれについて期待file/形式、raw bytesのSHA-256/size、operator取得UTCとHQ受領UTC、run/cycle/execution metadata、合格基準と`not retrieved`/`unable to verify`の扱いを記載する。群1はmanifest申告だけでは合格にせず、承認済みprivate経路で受領したdeployed bytesをHQがfileごとに再hashする。群7はhash recordと対象original bytesまたは同一rev3/full-hashに結び付く権威attestationを区別し、対象根拠不足なら`received-unverified`かつBLOCKED。群10はFLEET snapshot・job/process mapping・根拠sourceを別file単位で結び付ける。機微情報と私有pathは制限付き保管とし公開repoへ記録しない。
+
+03 CSVは30 data rows×23列、04は1×30列、07は9×25列で、全行header幅に一致。03/04/07の全行は`intake_status=not retrieved`、07の`private_evidence_reference`は全行空欄。Windows原票11群はこの確認でも未取得で、実機操作や受入status変更はない。CMD1020 BLOCKED、チェックリスト判定据置き、PASS格上げなし。
+
+### 境界・未完了
+
+古い未送信キュープレビューには触れていない。対外送信・応募・投稿・納品なし。STOP/HOLD50維持、定期job変更/新設/再実行/再送なし、mainへpushなし。HQ feaff780による検証とbuild-out 0492c3c5の集約はCORE `3f5197f…` までで、今回現在先端の`67801d2…`は未検証・未集約のまま記録する。
+
+**やりのこしたことは？** Windows原票11群の承認済みprivate受領と05手順に沿ったfile単位のhash/metadata/linkage照合、群1のdeployed bytesとmanifestの全件一致、群7のoriginal/権威attestationによる同一rev3/full-hash確認、群10のsnapshot/mapping/source linkage確認が残る。原票・current owner/claim、CMD1020全ACK/拒否記録、既存jobの完全履歴/receipt/audit/下流照合も未取得。現CORE `67801d2…`以後に対するHQ独立検証とbuild-out集約も未到着。未取得項目は推測で補わず、CMD1020 BLOCKED・STOP/HOLD50を維持する。
