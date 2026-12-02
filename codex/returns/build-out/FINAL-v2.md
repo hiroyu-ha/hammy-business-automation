@@ -149,4 +149,42 @@ HQによる報告は19件中12件再検証済み、7件要再修正。7件は以
 
 ### 今回対象外
 
-fetch時点のHQ先端は `bc05c1c3debbfb3fa7ede996741da0802ca779b0`、事業51–100先端は `5c5c49a8027659130a0bd2f1f2cf45f62d823c6f`。本部指示どおり両本文を今回の対象に含めず、項目02パックと事業73関連返却は到着後に別途集約する記録とした。
+【履歴・後続更新で置換】前回fetch時点のHQ先端 `bc05c1c3debbfb3fa7ede996741da0802ca779b0` と51–100先端 `5c5c49a8027659130a0bd2f1f2cf45f62d823c6f` を対象外とした記録。その後の今回のfetchで最新HQ@`ff89d5e465b30bde6c767e5817a6eb959424ac59` に含まれる項目02パックと、51–100@`33e162c04e4461a3b8fd22c92a2efec4640edbe5` のB73記録を本節に集約した。
+
+## 2026-12-02 JST — 6部門の最新返却集約
+
+### 取得・読了範囲
+
+作業開始時 `git fetch origin` と6返却branchおよびhandover branchの明示fetchを実施。取得先端はすべて依頼指定と一致し、比較元は `feat/initial-handover-index@514cb2937abfe97c96c8954e0a4540049bb1ca8c`。6部門の返却本文を読んで、登録簿にbranch先端・返却blob SHA・COREの全追加kit blobを記録した（[登録簿](../../sessions/registry.md)）。非公開Drive等のライブ原票を網羅的に再取得したとは扱わない。
+
+| 部門 | 実読した先端・ファイル | 今回確認した範囲と留保 |
+|---|---|---|
+| 経営HQ | `codex/hq-return@ff89d5e465b30bde6c767e5817a6eb959424ac59`; `hq.md` blob `0dd91e9a0adda947162ed12b9d584761ce55bdea`; `hq-acceptance-pack.md` blob `f67a583486a2cb2657965ed85f0bf180095b116c` | 4部門の公開repo/固定記録の独立照合は限定付き一致。外部Drive検索網羅性を証明しない。項目02アクセス調査ではCodex画面が`Domain forbidden`、項目02判定は変更していない。HQ受入パックは下書き。 |
+| 事業1–15 | `codex/businesses-1-15-return@0fcb4703539221c7cde20237aa5c86cf8935da21`; `businesses-1-15.md` blob `8358c3e68b7a4bee80f644e7d786f2640c3d3e2b` | B04/B06と13事業の裏取り・優先順位・請求パックを更新。マスターや候補の参照だけでは現claim、正規接続先、queue失敗の原因原票を確定しない。 |
+| 事業16–50 | `codex/businesses-16-50-return@361b361b8daabb44b293141a6dd62d508433b5ee`; `businesses-16-50.md` blob `7efdc231ee97e9d2fd039ee64d77b059d8630dea` | B20、B35/44、B41/45の原典請求・項目08表記を更新。候補I/Oや過去の不採用は現行claim・受付・終了状態の原証明ではない。 |
+| 事業51–100 | `codex/businesses-51-100-return@33e162c04e4461a3b8fd22c92a2efec4640edbe5`; `businesses-51-100.md` blob `2e2a2eca539468ead439281fdbb42038e38853f1` | B73の未取得突合・請求を更新。歴史fixture/テストから現行仕様・owner/claimを推定しない。HOLD50維持。 |
+| 商業実行 | `codex/commercial-return@3447675470672f61515479f517f7d00d3c414a1b`; `commercial-execution.md` blob `70b35a101676d9fab321dcf1936884e024858a7d` | 状態のみの照会・請求文を作成（未送信）。追跡表の最新照合日は未取得。 |
+| CORE | `codex/core-return@4576150ca5c65aa0b63b4d3c8d1fff24c15b976e`; `core.md` blob `eb7d08d153416af6ba19505584a774c93ee0a094`; dry-run blob `c71e6000ae8ac380319421518cb6ac6329acf375`; bundle README `9e79ba58e7bad2b18185aa76f9d6cacb20dd0de9`; intake CSV `cbd878682591f9fd570e0d80832fab42497922e1` | 固定資産19/19の紙上照合でhash/blob/size不一致0件と報告。ただし2結果資産の実行識別・取得時刻が不足し、実機原票11群の取得とは別。kitは作業手順でありWindows原票ではない。CMD1020はBLOCKED。全kit blobは登録簿に記録。 |
+
+### チェックリスト提案と状態
+
+[チェックリスト提案](checklist-proposal.md)を現行本体 `feat@514cb2937abfe97c96c8954e0a4540049bb1ca8c` に同期したまま、今回の返却証跡への参照を追加する。現在の判定は01 PASS、02 In progress、03 PASS、04 In progress、05 Difference found、06–08 Not retrieved、09–12 In progress、13–15 Not retrieved、16–18 In progress、19 PASS、20 In progress。今回判定を変更した項目はない。PASS格上げなし。項目08はレンジ別一覧が増えたが、全事業の最新状態・検証日・正本・次アクションの完全な原票照合は未確立。項目02の再調査は権限/接続画面を確認できず判定材料にならない。CORE dry-runはWindows実機証跡ではない。
+
+### 今回も未取得の項目
+
+1. **現claim・個別原票** — 1–15のB04/B06正規接続先とclaim、queue失敗の同一run原票、16–50のB20本番追記方法/owner/claim・B35/44受付I/O/claim・B41/45現況、51–100のB73現行仕様/owner/claimが未取得。閉じる情報源: 各事業の現行authoritative claim/owner台帳、正規I/O・更新履歴・実run原票を権限ある担当が取得し、各部門が照合。
+2. **Windows実機原票11群** — 実機由来のファイル、周期、OSログ、配備物等は未取得。閉じる情報源: 権限あるWindows運用者が`operations/windows-operator-pack.md`とread-only kitを使い、取得日時・run/周期・hash付きで私的な正規経路から返却。公開repoには原票を置かない。
+3. **7定期ジョブのreceipt・設定監査履歴** — 各peekのdeliveryはunknown。閉じる情報源: 各既存ジョブIDの管理画面の配送詳細（送信先、状態、時刻、receipt/message ID）および設定監査履歴。設定変更はしない。
+4. **商業追跡表の最新照合日** — ファイル更新日時は照合日ではない。閉じる情報源: 商業ownerによるstatus-onlyの最新照合日記録または照合ログの参照情報。案件内容は公開repoに入れない。
+5. **7日連続の安定記録** — 連続日数の証跡が揃っていない。閉じる情報源: 未来日を埋めず、日々の既存job ID実測、発火結果、receipt、重複照合、復旧記録、後継HQ受入を日付順に収集。
+6. **下流の重複独立照合** — peekはIDごとの最新run/resultのみで、業務適用履歴と結合しない。閉じる情報源: 各処理の権威ある書込み先の監査/活動履歴画面でrun IDと安定業務ID/idempotency key、適用時刻、重複/拒否結果を関連付けた証跡。
+7. **後継HQ受入・レーン切替・旧チャット保管** — 受入/切替/保管記録は未取得。閉じる情報源: 本部と後継HQが記録する実受入・認可済み保管・切替証跡。7日記録等の前提が揃うまで推定しない。
+8. **項目02の現在のアクセス画面** — HQの調査ではCodex画面403で確認不可。閉じる情報源: repo/account ownerまたはplatform adminが提供する現在のCodex環境共有・repo接続・アクセス権限の画面または監査記録。
+
+### 当日ジョブ実測
+
+2026-12-02 19:50 JSTに既存7 IDを個別read-only peekした結果を[operations安定台帳](../../../operations/stability-ledger.md)へ記録した。6 IDはenabled、集中jobはdisabled。各IDの最新run/result ID一致は確認したが、deliveryは7件すべてunknown。peekは各IDの最新1件のみを示し、同日の全発火や重複の不存在を示さない。設定監査履歴・受領証跡・下流重複は閉じていない。7日安定とは認定しない。
+
+### 維持した境界
+
+STOPと研究部門HOLD50を維持。ジョブの新規作成・再有効化・改名・変更、外部送信、応募、投稿、納品、本番書込みなし。顧客/個人/案件値、認証情報、公開可否未確認原票を公開repoへ追加していない。いずれの部門も移行済み/切替済みとは記録していない。

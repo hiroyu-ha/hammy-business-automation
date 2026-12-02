@@ -200,3 +200,25 @@ The seven-day window still needs six more consecutive daily records, actual deli
 | `6b05900f418481918dd2d08bec65ef5a` | enabled / 19:45 | `d6f14ef1-546c-8325-aff3-2a1982811df6`; 18:45 / 18:46:03 / 18:48:08 | completed、result ID一致、delivery unknown |
 
 6 ID enabled、集中jobはdisabled。peekは各IDの最新runだけを返す。下流重複、配信receipt、実機復旧イベントは未確認。7日連続の記録は揃っておらず、安定認定しない。
+
+## Day 0 同日追記 — 2026-12-02 19:50 JST（既存7 ID再確認）
+
+取得時刻: 2026-12-02 19:50 JST（実行時計のUTC `2026-12-02 10:50`時台）。7件すべてをID指定でread-only peek。設定、周期、状態は変更していない。時刻はJST。各peekが返すrun/result IDと時刻のみを転記し、payload本文は公開しない。
+
+| Job ID | 状態 / 次回予定 | 確認できる周期 | peekで返った最新run（予定 / 開始 / 完了） | 結果・receipt |
+|---|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | enabled / 12-02 21:00 | 毎日09:00・15:00・21:00 JST | `f13a5222-a7c4-8329-831d-8c5c52aa6186`（12-02 15:00 / 14:59:42 / 15:04:59） | completed、result run ID一致、failure=false、delivery unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | enabled / 12-02 20:09:49 | 毎時、分09:49 | `99523b5c-49b0-8323-97fc-85759b961ca7`（12-02 19:09:49 / 19:13:49 / 19:17:36） | completed、result run ID一致、failure=false、delivery unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | disabled / 次回なし | 毎時の記録済みscheduleは11-30 23:00 JSTまで | `5159a553-8018-8332-a65a-06faa58a1a75`（11-30 23:00 / 23:01:48 / 23:07:57） | completed、result run ID一致、failure=false、12-02 runはpeekに表示なし、delivery unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | enabled / 12-02 21:30 | 毎日09:30・15:30・21:30 JST | `53bc960d-b9c0-8332-9439-fa8f57918342`（12-02 15:30 / 15:35:00 / 15:40:57） | completed、result run ID一致、failure=false、delivery unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | enabled / 12-03 08:00 | 毎日08:00 JST | `22178f02-ec7c-832b-badd-2929b36229ec`（12-02 08:00 / 08:03:43 / 08:07:45） | completed、result run ID一致、failure=false、delivery unknown |
+| `6b05ba93e590819189c44d2e0b766710` | enabled / 12-02 21:00 | 毎日09:00・15:00・21:00 JST | `1ded45f2-af98-8323-beb7-5597a0c41eba`（12-02 15:00 / 14:59:22 / 15:01:15） | completed、result run ID一致、failure=false、delivery unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | enabled / 12-02 20:45 | 毎時、分45 | `d6ad1064-473c-8332-8e60-a4eed48fc12a`（12-02 19:45 / 19:43:56 / 19:46:05） | completed、result run ID一致、failure=false、delivery unknown |
+
+**発火と結果:** 今日の最新runとして6 ID分の結果がpeekに表示され、すべてrun IDがresult IDに一致し記録状態はcompleted。集中jobはdisabledで、今日のrunは表示されていない。peekは各IDの最新1件だけなので、本日の全発火数は確定しない。
+
+**重複:** 7件の最新run IDは相互に別IDで、各ID内のlatest result IDとも一致。ただし同一業務処理の二重適用は独立照合できておらず、重複有無は未確認。閉じる情報源は各処理の権威ある書込み先の監査/活動履歴で、run ID・安定業務ID/idempotency key・適用時刻・重複/拒否結果が結び付いた記録。
+
+**配送・監査:** delivery statusは7件すべてunknown。閉じる情報源は既存各IDの管理画面にある配送receipt（送信先、状態、時刻、receipt/message ID）と設定監査履歴。変更はしない。
+
+これは2026-12-02 Day 0の同日点観測であり、未来日を先埋めせず、過去日も後埋めしない。7日連続の記録は揃っておらず「安定」と認定しない。復旧イベント・後継HQ受入・Windows原票は未確認のまま。STOP/HOLD50維持、既存ジョブ以外の作成/再有効化/改名/変更なし。

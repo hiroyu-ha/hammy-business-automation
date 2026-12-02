@@ -198,3 +198,20 @@ HQ返却の記載: `feat/initial-handover-index@fe5ba14f1178441a83f56d46c457271a
 fetch時点でHQは `codex/hq-return@bc05c1c3debbfb3fa7ede996741da0802ca779b0`、事業51–100は `codex/businesses-51-100-return@5c5c49a8027659130a0bd2f1f2cf45f62d823c6f` が最新先端だった。依頼範囲に従い、両branchの本文は今回読まず、集約・判定もしない。HQの項目02再検証パックと事業73関連の返却は、各担当側から到着後に別途記録する。
 
 チェックリスト提案は現行本体 `feat@514cb2937abfe97c96c8954e0a4540049bb1ca8c` を基準に維持し、今回4返却の証跡参照を加えた。各判定値は変更していない。返却branchにある別ファイルもbuild-outへ複製・適用していない。
+
+## 2026-12-02 19:50 JST — 6部門返却の再集約
+
+取得根拠: 作業開始時に `git fetch origin` を実行し、各branchを `refs/remotes/origin/*` に明示fetch。現在の先端は以下のGit実測SHAで、依頼値と一致した。返却文書は各先端から実読し、ファイルはblob SHAで識別した。比較するhandoverの現行参照は `feat/initial-handover-index@514cb2937abfe97c96c8954e0a4540049bb1ca8c`。本集約は返却本文と固定記録の確認であり、非公開Drive原票の網羅的な再取得ではない。
+
+| 部門 | branch / 先端 | 実読した返却（blob） | 返却内容・限定 | 維持する未取得 |
+|---|---|---|---|---|
+| 経営HQ | `codex/hq-return@ff89d5e465b30bde6c767e5817a6eb959424ac59` | `codex/returns/hq.md` (`0dd91e9a0adda947162ed12b9d584761ce55bdea`); `codex/returns/hq-acceptance-pack.md` (`f67a583486a2cb2657965ed85f0bf180095b116c`) | 4部門の返却ファイル/公開固定証跡に対する限定付き一致を報告。外部Drive再検索・非公開原票までは保証しない。項目02のアクセス記録パックは走査範囲・接続画面の403を記録する調査資料で、項目02の判定変更ではない。受入パックは下書き。 | 現行権限・接続/共有画面、現claim、原典の外部探索網羅性、後継HQ受入は未取得。 |
+| 事業1–15 | `codex/businesses-1-15-return@0fcb4703539221c7cde20237aa5c86cf8935da21` | `codex/returns/businesses-1-15.md` (`8358c3e68b7a4bee80f644e7d786f2640c3d3e2b`) | B04/B06および残り13事業について、Drive接続で読めたHQ/商品マスター等を根拠に原典請求パックと優先順位を更新。マスターを読めたことは各業務の現行claim・正規I/Oを確定しない。 | B04/B06の現owner/claim・購入者提供の正規接続先、他13事業の現行claim/個別原票、queue失敗の同一run原票は未取得。 |
+| 事業16–50 | `codex/businesses-16-50-return@361b361b8daabb44b293141a6dd62d508433b5ee` | `codex/returns/businesses-16-50.md` (`7efdc231ee97e9d2fd039ee64d77b059d8630dea`) | B20/B35/B44/B41/B45の閉鎖に必要な原典請求と状態を更新。候補I/Oや過去の不採用は現行受付・claim・終了/対象外の証明にしない。項目08の表記訂正も返却に記録。 | B20本番追記方法/owner/claim、B35/44正規I/Oとclaim、B41/45現況を示す現行原票は未取得。 |
+| 事業51–100 | `codex/businesses-51-100-return@33e162c04e4461a3b8fd22c92a2efec4640edbe5` | `codex/returns/businesses-51-100.md` (`2e2a2eca539468ead439281fdbb42038e38853f1`) | B73の仕様/claimの未取得突合と追加請求を更新。歴史的fixtureや試験は現行仕様・本番owner・claimの代用ではない。HOLD50維持。 | B73の現行仕様一式、owner/claim、run/receipt・権限原票は未取得。 |
+| 商業実行 | `codex/commercial-return@3447675470672f61515479f517f7d00d3c414a1b` | `codex/returns/commercial-execution.md` (`70b35a101676d9fab321dcf1936884e024858a7d`) | 商業担当への状態のみの照会文と請求パックを更新。照会は作成のみで未送信。追跡シート名/所在が既知でも最新照合日は未確認。 | 商業追跡表の最新照合日、現行claimと個別取引原票は未取得。 |
+| CORE | `codex/core-return@4576150ca5c65aa0b63b4d3c8d1fff24c15b976e` | `codex/returns/core.md` (`eb7d08d153416af6ba19505584a774c93ee0a094`); `core-intake-dry-run-20261202.md` (`c71e6000ae8ac380319421518cb6ac6329acf375`); bundle README (`9e79ba58e7bad2b18185aa76f9d6cacb20dd0de9`); intake CSV (`cbd878682591f9fd570e0d80832fab42497922e1`); 10 kit files below | 固定treeの19資産に対する紙上/記録上の予行演習では19/19のhash・blob・size照合、0不一致と報告。ただし結果資料2件はrun ID/実行UTC不足でreceived-unverified扱い。Windows用kitと運用順・HQ intake様式を追加。これは実機回収でもWindows原票でもない。CMD1020 BLOCKED。 | Windows実機原票11群、current claim/owner、自然周期・queue・検証器・CMD1020/CMD2342現地証跡は未取得。 |
+
+CORE bundleの追加kit/blob識別（Git blob SHA-1）: `01-s01-deployment.ps1` `5da68c7335a5981f5776f46e23735c590c4f1661`; `02-natural-cycles.ps1` `5324e708f3cc54de4026eb9bf73f06407670c742`; `03-queue-evidence.ps1` `1fbc29c7746d495bf6b0fd833d99cfaf4f5ab72b`; `04-verifier-evidence.ps1` `2f975f9166cb19b5dfdf74ef9251cb4e2363eddd`; `05-cmd1020-local-hash.ps1` `bdc44135cc6b51d8ef04f86410d937302c0a1f50`; `06-cmd2342-recompute.ps1` `c1d12d5a10479405d0d0096bdeb07da8b6f96b69`; `07-diagnostic-inputs.ps1` `8c581582fb1c84779904bf37a795c780bfb4bffc`; `08-claim-fleet-mapping.ps1` `0805489513de307a733776d40837d2492e8d0cd0`; kit `README.md` `93220860775d8c3e551fe0f1f1306d2984acf087`; `manifest-template.csv` `0f0ce502a7e765d18c1163048caee04d6ac23146`; copied `windows-operator-pack.md` `9123175be6729ba9072c14ee97a1dd14d8a4828c`.
+
+提案同期: 全6返却を参照根拠として追記したが、チェックリスト判定は変更していない。`feat@514cb293` の現行判定に同期し、PASS格上げなし。証跡追加、索引、請求文、紙上dry-runは現業原票の完了を意味しない。STOP/HOLD50を維持。job作成/変更なし、外部送信なし。返却branchの別ファイルはbuild-outへマージ/複製せず、そのbranch上のpath/blobを参照記録した。

@@ -68,4 +68,23 @@ Item 08 is synchronized to Not retrieved even though range-level progress indexe
 
 ## 2026-12-02 19:33 JST — evidence references only
 
-The four newly fetched returns and their changed paths/blobs are indexed in [registry](../../sessions/registry.md) and [FINAL-v2](FINAL-v2.md). The current status column above remains synchronized with `feat/initial-handover-index@514cb2937abfe97c96c8954e0a4540049bb1ca8c`. No checklist judgment or status was changed in this update. HQ's item-02 package and 51–100's item-73 return are pending separate aggregation; their fetched tip SHAs are recorded in the registry without reading their contents.
+The four newly fetched returns and their changed paths/blobs were indexed in [registry](../../sessions/registry.md) and [FINAL-v2](FINAL-v2.md). The current status column above remained synchronized with `feat/initial-handover-index@514cb2937abfe97c96c8954e0a4540049bb1ca8c`. No checklist judgment or status was changed then. The note that HQ item-02 and 51–100 item-73 records were pending is historical and has been superseded by the 2026-12-02 6-return evidence synchronization below; both latest returns are now read and indexed.
+
+## 2026-12-02 JST — 6部門最新返却の証跡同期
+
+参照基準: `feat/initial-handover-index@514cb2937abfe97c96c8954e0a4540049bb1ca8c`。今回の取得返却はHQ `ff89d5e465b30bde6c767e5817a6eb959424ac59`、1–15 `0fcb4703539221c7cde20237aa5c86cf8935da21`、16–50 `361b361b8daabb44b293141a6dd62d508433b5ee`、51–100 `33e162c04e4461a3b8fd22c92a2efec4640edbe5`、商業 `3447675470672f61515479f517f7d00d3c414a1b`、CORE `4576150ca5c65aa0b63b4d3c8d1fff24c15b976e`。返却ファイル名/blob SHAおよび内容の限定は[登録簿](../../sessions/registry.md)に記録した。
+
+今回の更新は証跡リンクと根拠の同期のみ。**チェックリスト20項目の判定は一切変更しない**。現行本体に同期する状態: 01 PASS; 02 In progress; 03 PASS; 04 In progress; 05 Difference found; 06–08 Not retrieved; 09–12 In progress; 13–15 Not retrieved; 16–18 In progress; 19 PASS; 20 In progress。PASSへの格上げはなし。既存状態に対する新しい原典判定も行っていない。
+
+関連する提案根拠の更新:
+
+- 02: HQのアクセス再検証パックはCodex環境画面の`Domain forbidden`と調査範囲を記録するが、現在の共有/接続/権限を確認できていない。In progressを維持。
+- 08: 1–15・16–50・51–100の返却で事業レンジ一覧/照合は増えたが、全事業の現行状態・検証日・正本・次アクションが揃った原票ではない。現行本体どおりNot retrievedを維持。
+- 11–12: 返却・受入パックは読み取り範囲や予定を記録するもので、現claimまたは後継HQ受入の証明ではない。状態維持。
+- 13: 商業照会文は作成のみ。追跡表最新照合日・receipt・現claimは未取得。状態維持。
+- 14–15: COREのfixed-tree dry-runは固定資産に対する紙上/記録上の比較で、Windows実機原票11群ではない。CMD1020 BLOCKED、状態維持。
+- 16: 7 IDの当日peekは既存設定の読み取りだけ。delivery unknown、設定監査履歴未取得。状態維持。
+- 19: 本部が示した `feat@514cb293` の判定はPASS。今回の6返却はその証跡連鎖を変更しない。
+- 20: 後継HQ受入・レーン切替・7日安定記録なし。状態維持。
+
+根拠本文とblob/commitの対応および未取得情報源は[FINAL-v2](FINAL-v2.md)と[登録簿](../../sessions/registry.md)に追記した。本体の`acceptance/checklist-20.md`は変更していない。
