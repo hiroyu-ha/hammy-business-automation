@@ -812,3 +812,14 @@ The list accounts for all 35 original IDs. It does not complete item 08: current
 FINAL-v2 #1に明記された5事業の請求漏れはない。パックはitem 08に対応して35件へ範囲を拡張しているが、回答・最新原典の受領を意味しない。全35件で現行canonical locatorとnamed owner/claim holderが不足。特にB20/35/44/41/45の必要な正規業務原典は未取得。FINAL-v2の横断未取得#2–7は個別事業の閉鎖請求とは別で、本差分では追加請求や変更を行わない。
 
 これはHQ独立検証向けの差分記録であり、請求パック本体は変更していない。請求・対外送信・claim変更・本番書込みなし。STOP/HOLD50維持。定期job変更・新規作成なし。
+
+
+## 2026-12-02 JST — HQ独立検証結果の反映
+
+HQ返却 `codex/returns/hq.md` のcommit `90e3b2d3c03b2b714328673107b425f77646eff6`（blob `f35482557dd3aeffe6d09b79e6260bd7ec489791`）に追加された「独立検証 — 新着4返却」節（同commit diff全体と節の本文）を実読した。現在のHQ返却先端 `c57f29eaaf0e9986f59622b0d2dd79d698be6872` はこのcommitを含む。
+
+HQの事業16–50評価は「一致（限定された自己点検）」。B16–B50の35行すべてで現行情報を確定扱いせず、現行canonical locatorとnamed owner/claim holderの不足、B20・B35/44・B41/45の現行原票/claim未取得を明記している点を確認した。固定snapshotの参照SHAは歴史的source index基点とcurrent featを区別しており、Drive/フォルダ検索も範囲限定として記述している。HQは非公開Drive等の探索を全て再実行しておらず、原典の不存在は認定していない。
+
+自部門への新しい修正指摘はない。HQの限定評価と未取得留保は、この返却の自己点検欄と整合するため、請求パック本体は変更せず、この独立検証結果と限界のみ追記した。現行canonical locator、個人owner/claim holder、特別5件の現行原票は引き続き未取得。
+
+STOP/HOLD50維持。対外送信・本番書込み・claim変更なし。定期job変更・新規作成なし。
