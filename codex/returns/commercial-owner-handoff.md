@@ -616,3 +616,9 @@ HQ `1109531b29150f783da2999134f755def0f1698b` は自部門 `07dec92bfeec04a0dde2
 自部門 `6f0d187`（巡回159、04:17完了）はHQ巡回160 `784f249`（04:15:18）より後着。HQ cutoffは前先端 `256d629` であり `6f0d187` を検証していない。build-out巡回159 `ee87fae`（04:19:14）は `6f0d187` と3文書blobを最終表に収載しているためbuild-out集約済み。HQ巡回161・build-out巡回161は依頼時点で進行中、完了扱いしない。
 
 未取得の原票: 正規tracker/custodianは本部が内部責任/ACL台帳から権限保持者を特定し、locator・log ID・権限根拠を取得。実担当は責任表管理者から有効日付き割当recordを取得。最新照合日は正規tracker確定後、欄/log権限者から原記録locator・日付・timezoneを取得し、本部が正規性と定義を照合する。照会文は送信しない。
+
+## 巡回161 更新（2026-12-03 JST）
+
+HQ `5be3856` は商業 `6f0d187` の3文書を実読。build-out `ee87fae` も同先端・blobを最終cutoffに収載。商業巡回160返却 `bed7090` は両者より後着で未検証・未集約。HQ巡回162とbuild-out巡回161は実行中との指示に従い完了扱いしない。
+
+tracker原票は未取得。正規tracker/custodianは本部が内部責任/アクセス権台帳から特定し、locator・field/log ID・権限根拠を受領。実担当は責任表管理者から有効期間付き割当recordを受領。最新照合日は正規tracker確定後、閲覧権限者がfield/logをread-only確認し原典locator・日付・timezoneを返す。本部が正規性・適用期間・欄定義を照合する。照会文は送信しない。

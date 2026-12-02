@@ -1153,3 +1153,29 @@ build-out巡回159 `ee87fae` のFINAL-v2とregistry最終cutoffは `6f0d187` お
 照会文は作成済み下書きのみで送信していない。STOP/HOLD50維持。対外送信・応募・投稿・納品なし。定期job変更・新設・再送なし。判定変更・PASS格上げなし。未取得値の推測補完なし。
 
 **やりのこしたことは？** HQ巡回161の完了後に `6f0d187` の検証範囲を確認すること（巡回161は現時点で進行中）。正規tracker/custodian、実担当割当、公式最新照合日の原票を権限ある持ち主から取得すること。照会文は未送信。
+
+## 巡回161 — HQ161・build-out159照合と取得経路更新（2026-12-03 JST）
+
+### 開始時ref・読了範囲
+
+開始時に `git ls-remote origin` で先端を確認し、HQ・build-out・commercial-returnをfetchして再照合した。先端はHQ `5be3856cb679fd3ed7d52bd1e5045201176ec3f4`、build-out `ee87faea56677c39cf65ad8871b8ee64e390305d`、自部門 `bed7090174554682ad0eca9d800521de57e96941`。HQ `codex/returns/hq.md` blob `a54a238e76826b76168d1360659603bfa90a85ac` の巡回161独立検証節を実読。build-out `codex/returns/build-out/FINAL-v2.md` blob `3fcdf8e3164a1ab50ebd0c7bbcfe38884e455101`、`codex/sessions/registry.md` blob `12c5bd34e8badb17c79c4a4f37b268cc6028db67` の巡回159・最終cutoff表を実読した。現自部門 `bed7090` は主blob `fa2637ef992d44d0dec3c1125b6e2f3aee883cbd`、handoff `36b02d67b8f82696339c43fdf58cbae660f8ea1b`、部門ページ `3b270c0c89158644d1a12af93105c580eb4cf033`。
+
+### 検証範囲の一致と後着自部門返却
+
+HQ巡回161 `5be3856` は商業 `6f0d187` の3文書を読んでいる。build-out巡回159 `ee87fae` の最終cutoffも `6f0d187` と3 blobを収載しているため、この先端までは文書/path/blob参照の共通範囲として確認できた。どちらも正規tracker・担当割当・公式照合日の業務原票を検証したものではない。
+
+商業巡回160の `bed7090` はbuild-out159の先端より後着であり、その収載表には含まれない。HQ161報告のcutoffも `6f0d187` までで、`bed7090`を含まない。したがって現在の自部門先端はHQ未検証・build-out未集約。HQ巡回162とbuild-out巡回161は並行実行中との指示に従い完了扱いしない。Git上に将来の追記が到着しても、実画面の完了・受入確認なしに完了と推定しない。
+
+### 未取得項目ごとの原票・持ち主・取得経路
+
+本巡回でtracker本体や担当原票には到達していない。未取得を維持し、閉じるのに必要な情報を分けて記録する。
+
+| 未取得項目 | 必要な原票・持ち主の役割 | 取得経路と本部の確認 |
+|---|---|---|
+| 正規trackerとcustodian | 正式tracker登録簿またはcanonical locator、照合対象tab/field、公式log ID、アクセス権根拠。持ち主は商業tracker custodianまたは正式log閲覧権限者。実名・割当は未取得。 | 本部が内部責任分担/アクセス権台帳から役割保持者を特定し、名称・locator・tab/fieldまたはlog ID・権限根拠を取得。本部が公式登録との一致、現行アクセス権、回答者権限を確認する。 |
+| 照合作業の実担当者 | 有効期間付きの現行担当割当recordまたは公式業務責任表。持ち主は当該責任表の管理者またはtracker custodian。人物・割当証跡は未取得。 | 管理者から役割、適用開始/終了日、根拠原票locatorを取得。本部が対象照合作業との対応、現行性、権限を確認する。一般Drive ownerや文書内の単独「担当者」記述では代替しない。 |
+| 公式な最新照合日 | 正規trackerの照合日fieldまたは公式reconciliation logの原記録。持ち主は当該field/logの閲覧権限者。日付、timezone、locatorは未取得。 | 正規tracker確定後、閲覧権限者がread-onlyでfield/logを確認し、原典locator・日付・timezone・field定義を返す。本部が原典性、権限、日付の意味と基準時刻を照合する。Drive modified日時や有限範囲の検索結果で補わない。 |
+
+既存照会文は下書きのみで送信していない。STOP/HOLD50維持。対外送信・応募・投稿・納品なし。定期job変更・新設・再送なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？** HQ巡回162・build-out巡回161は進行中で完了扱いしない。HQの後続検証とbuild-outの後続集約で `bed7090` のcutoffを確認すること。正規tracker/custodian・実担当割当・公式最新照合日の原票を権限者から取得すること。照会文は未送信。

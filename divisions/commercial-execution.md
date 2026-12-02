@@ -502,3 +502,7 @@ HQ `784f249…` は巡回158 `256d629…` と3文書を確認したが、当時�
 ## 巡回160 更新（2026-12-03 JST）
 
 巡回159返却 `6f0d187` はHQ巡回160 `784f249`より後着のため、HQ検証済みとはしない。build-out巡回159 `ee87fae`の最終cutoffは `6f0d187` と3 blobを収載し、build-out集約済み。HQ巡回161・build-out巡回161は進行中として扱い、完了判定を付けない。正規tracker/custodian・実担当・最新照合日は未取得。取得には内部責任/ACL台帳のcustodian特定、有効期間付き担当record、正規欄/logの権限者によるread-only日付確認が必要。照会文未送信、STOP/HOLD50維持。
+
+## 巡回161 更新（2026-12-03 JST）
+
+HQ `5be3856` とbuild-out `ee87fae` は商業 `6f0d187` を文書/path/blob範囲で確認・集約。現自部門 `bed7090` は両cutoff後着で未検証・未集約。HQ巡回162とbuild-out巡回161は進行中で、完了扱いしない。正規tracker/custodian・実担当割当・最新照合日は未取得。必要な原票は内部責任/アクセス権台帳、適用期間付き担当責任表、正規tracker field/公式log。役割保持者を本部が特定し、原典locator・権限根拠・日付/timezoneを受領して照合する。照会文未送信、STOP/HOLD50維持、判定変更/PASS格上げなし。
