@@ -161,3 +161,40 @@ HQ返却の記載: `feat/initial-handover-index@fe5ba14f1178441a83f56d46c457271a
 判定根拠の連鎖をGit実物で照合した: (1) HQの初回項目19再検証 `codex/hq-return@bf5b170d1c33368185edf4c63b32223697d7b195` は12件再検証済み、7件要修正。 (2) HQ修正 `feat@fb13eee76a1105f66b6d3efad24e2a083e718981` は対象7ファイルを更新。 (3) 確認再検証 `codex/hq-return@797e3884e7a51ade3c6b1789c5808b412382cf13` の返却末尾は7件すべて再検証済みと記録。 (4) 本部判定 `feat@514cb2937abfe97c96c8954e0a4540049bb1ca8c` の `acceptance/checklist-20.md`（blob `967b0440a6622d217a2ac857238c1e1d8b9baba2`）は項目19 PASSへ復帰、項目02はIn progressのまま。チェックリスト全体の判定を提案ファイルへ同期した。
 
 過去の17:18記録にある「7件修正待ち」「項目19 In progress」は当時の状態記録であり、現在の判定ではない。7ファイルの修正と再確認は上記のfeat/HQ先端の範囲で確認した。別件の項目02 access-record再検証は継続中。
+
+
+## 2026-12-02 19:33 JST — 4部門の返却ファイル証跡を集約（判定なし）
+
+作業開始時に `git fetch origin` を実行し、全返却branchと `feat/initial-handover-index` の先端を取得。引継ぎ元は `feat@514cb2937abfe97c96c8954e0a4540049bb1ca8c`。`codex/build-out` 作業開始先端は `c9f471bcac4e44da518d3a338807b27f188b3f7b`。今回対象の4 branch先端は指示SHAと一致した。以下はファイル・blob SHAと返却内の項目名の記録で、内容の評価・チェックリスト判定はしていない。
+
+### 対象4部門
+
+| 部門 / branch先端 | 今回確認したファイル（各ファイルのblob SHA） | 追記・同branch変更のファイル証跡 |
+|---|---|---|
+| 事業1–15 `codex/businesses-1-15-return@2d8ddc4985f69805abf24b9d4ff973b2d721227e` | `codex/returns/businesses-1-15.md` — `f0ead7256dd7299674dbaf5c0d5d927a7e578536`。追記見出しに「原典請求パック」「事業別の請求パック」「請求パックの未解決点」。 | `acceptance/checklist-20.md` — `f69b0c47cd38b18bcb176694ed844a8ca14cdd67`; `divisions/hq.md` — `49dc604b5698f6c5efe9a9e9be787dfcb91a828b`. 同branch上のblob識別のみ。 |
+| 事業16–50 `codex/businesses-16-50-return@a88352cba8a09c7e769f58febfd0acdca5152693` | `codex/returns/businesses-16-50.md` — `f6ac4b8ab3e6a5027b25c10ae68800fe17a71ba4`。追記見出しに「Closure source request pack」「Per-business status」「Unresolved retrievals and disposition」。 | 追加変更ファイルなし（前branch tipからのtree diff一覧に基づく）。 |
+| 商業実行 `codex/commercial-return@970a05fae8ae82a6b0645cf562cfb31d94f51a7f` | `codex/returns/commercial-execution.md` — `7462cd90ca2d40fa09ce672d10a8521fc085722f`。追記に「追跡シート照合の再確認」「FINAL-v2 商業未取得項目との突合」「商業担当者向け照会文（作成のみ・未送信）」。 | `divisions/commercial-execution.md` — `856e079cf0e38fa1488cd7e8329b52a82e15121d`. 同branch上のblob識別のみ。 |
+| CORE `codex/core-return@e49d039882496a8291d5322023fedd6c6bc4be63` | `codex/returns/core.md` — `794311814d8af7c8c910124471fe7b1977c27d16`。追記見出しに「Consolidated handoff update — 2026-12-02」。 | 下記の `codex/returns/core-windows-operator-bundle/` 12ファイルを追加。ファイルごとのSHAは次表。 |
+
+### CORE返却に追加されたファイルのblob SHA
+
+| パス | blob SHA |
+|---|---|
+| `codex/returns/core-windows-operator-bundle/README.md` | `e59ec56b011abc5c2b7702d5c57410c330e52eab` |
+| `codex/returns/core-windows-operator-bundle/windows-kit/01-s01-deployment.ps1` | `5da68c7335a5981f5776f46e23735c590c4f1661` |
+| `codex/returns/core-windows-operator-bundle/windows-kit/02-natural-cycles.ps1` | `5324e708f3cc54de4026eb9bf73f06407670c742` |
+| `codex/returns/core-windows-operator-bundle/windows-kit/03-queue-evidence.ps1` | `1fbc29c7746d495bf6b0fd833d99cfaf4f5ab72b` |
+| `codex/returns/core-windows-operator-bundle/windows-kit/04-verifier-evidence.ps1` | `2f975f9166cb19b5dfdf74ef9251cb4e2363eddd` |
+| `codex/returns/core-windows-operator-bundle/windows-kit/05-cmd1020-local-hash.ps1` | `bdc44135cc6b51d8ef04f86410d937302c0a1f50` |
+| `codex/returns/core-windows-operator-bundle/windows-kit/06-cmd2342-recompute.ps1` | `c1d12d5a10479405d0d0096bdeb07da8b6f96b69` |
+| `codex/returns/core-windows-operator-bundle/windows-kit/07-diagnostic-inputs.ps1` | `8c581582fb1c84779904bf37a795c780bfb4bffc` |
+| `codex/returns/core-windows-operator-bundle/windows-kit/08-claim-fleet-mapping.ps1` | `0805489513de307a733776d40837d2492e8d0cd0` |
+| `codex/returns/core-windows-operator-bundle/windows-kit/README.md` | `93220860775d8c3e551fe0f1f1306d2984acf087` |
+| `codex/returns/core-windows-operator-bundle/windows-kit/manifest-template.csv` | `0f0ce502a7e765d18c1163048caee04d6ac23146` |
+| `codex/returns/core-windows-operator-bundle/windows-operator-pack.md` | `9123175be6729ba9072c14ee97a1dd14d8a4828c` |
+
+### 今回対象外の返却
+
+fetch時点でHQは `codex/hq-return@bc05c1c3debbfb3fa7ede996741da0802ca779b0`、事業51–100は `codex/businesses-51-100-return@5c5c49a8027659130a0bd2f1f2cf45f62d823c6f` が最新先端だった。依頼範囲に従い、両branchの本文は今回読まず、集約・判定もしない。HQの項目02再検証パックと事業73関連の返却は、各担当側から到着後に別途記録する。
+
+チェックリスト提案は現行本体 `feat@514cb2937abfe97c96c8954e0a4540049bb1ca8c` を基準に維持し、今回4返却の証跡参照を加えた。各判定値は変更していない。返却branchにある別ファイルもbuild-outへ複製・適用していない。

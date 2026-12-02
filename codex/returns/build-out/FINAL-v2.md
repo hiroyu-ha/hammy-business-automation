@@ -137,3 +137,16 @@ HQによる報告は19件中12件再検証済み、7件要再修正。7件は以
 チェックリスト提案をこの現行本体へ同期した。項目19はPASS、項目02はIn progress。項目08は部門別の進捗一覧があるものの、すべての事業について「最新進捗・確認日・根拠・次アクション」を満たす最新原典が揃っていないため、現行本体のNot retrievedに合わせた。ほかの項目も現行本体と提案表の状態値を一致させた。
 
 7指摘に基づくファイル修正とHQの確認は項目19の根拠として記録したが、未取得の現claim、Windows原票、配信receipt、商業照合日、重複独立照合、7日安定記録、後継HQ受入は閉じていない。項目02のアクセス記録再検証も別途継続。監査ブランチの外側パス照合は [audit-branch-collation.md](audit-branch-collation.md) に保持している。
+
+
+## 2026-12-02 19:33 JST — 4部門返却の証跡登録（判定なし）
+
+作業開始時のfetchで返却branch群とfeatを取得。対象4先端は1–15 `2d8ddc4985f69805abf24b9d4ff973b2d721227e`、16–50 `a88352cba8a09c7e769f58febfd0acdca5152693`、商業 `970a05fae8ae82a6b0645cf562cfb31d94f51a7f`、CORE `e49d039882496a8291d5322023fedd6c6bc4be63`。引継ぎ元の参照先端は `feat@514cb2937abfe97c96c8954e0a4540049bb1ca8c`。
+
+返却の証跡（ファイル名・blob SHA）を [登録簿](../../sessions/registry.md) に記録した。1–15は事業別原典請求パック、16–50はclosure source request pack/per-business status、商業は追跡シート照合再確認・FINAL-v2未取得項目との突合・未送信の照会文、COREはcore返却本文とWindows operator bundle一式を含む。各source pathのblob SHAは登録簿に列挙。ここでは判定、PASS変更、未取得解消の判断は行っていない。
+
+この4 branch上には返却文書のほか、1–15の `acceptance/checklist-20.md` と `divisions/hq.md`、商業の `divisions/commercial-execution.md` の変更もあった。これらはbranch・blob SHAの証跡として記録したが、build-outへ取り込んでいない。チェックリスト提案は引継ぎ元 `feat@514cb293` と同じ判定値を維持し、証跡参照のみ追加した。
+
+### 今回対象外
+
+fetch時点のHQ先端は `bc05c1c3debbfb3fa7ede996741da0802ca779b0`、事業51–100先端は `5c5c49a8027659130a0bd2f1f2cf45f62d823c6f`。本部指示どおり両本文を今回の対象に含めず、項目02パックと事業73関連返却は到着後に別途集約する記録とした。
