@@ -1,5 +1,5 @@
-Warning: truncated output (original token count: 40032)
-Total output lines: 738
+Warning: truncated output (original token count: 10651)
+Total output lines: 200
 
 # HQ return — 2026-12-02
 
@@ -63,87 +63,7 @@ ACK — I read the complete source-branch documents listed above, the complete H
 - Read the complete `codex/sessions/kickoff-hq.md` at `feat/initial-handover-index@e9d285465edd0edfcb094a947046b0ca3486d224`, from the heading `# 部門キックオフ: 経営HQ` through the final canonical-source-reference paragraph. The file is present at this latest tip. The earlier absence note above is limited to the older `0908bed...` tip and remains historical.
 - Compared the two source trees: the only additions at `e9d285...` are the six department kickoff files. The ordered materials previously read at `0908bed...` were unchanged. The new HQ kickoff's reading order, STOP/HOLD50, no-duplicate/no-new-job/no-customer-send boundaries, profit and owner-effort goal, and no-inference rule were read in full. The BOOTSTRAP_V2 source had already been read in full at its cited private commit/blob; no source text was copied into this repository.
 
-ACK — I have now read the full `codex/sessions/kickoff-hq.md` at source commit `e9d285465edd0edfcb094a947046b0ca3486d224`. This update certifies that file's complete contents only, in addition to the previously listed read scopes. It does not claim a native session ID, task-screen state, migration, lane switch, delivery, or operational completion.
-
-## 2026-12-02 current-state reconciliation — source cutoffs
-
-At task start, `git fetch origin` and explicit branch refspec fetches obtained `feat/initial-handover-index@fe5ba14f1178441a83f56d46c457271a40fcfeaa`, `codex/build-out@db58aca1504ab9ca9e7384a3999d22c3c266b868`, and the current HQ return base `codex/hq-return@d28a2c65a88ceae9a09994e50a82620f064cdf55`. The current five division return files below were fetched at their listed tips and read for their final ACK and open items. The source checklist was read in full at feat@fe5ba14. The build-out jobs dossier and stability ledger were read at build-out@db58aca. These are read cutoffs, not claims of later source-system state.
-
-### 部門別の現在地
-
-| 部門 | 最新返却SHA（読了対象） | ACK範囲 | 未取得・差異 | 次アクション |
-|---|---|---|---|---|
-| HQ | `d28a2c65a88ceae9a09994e50a82620f064cdf55` (this update starts from this tip) | Prior HQ return records kickoff-HQ full at feat@e9d; ordered source documents at feat@0908; cited build-out docs/registry and private BOOTSTRAP_V2 scope; five earlier division returns. This update refreshed checklist-20 at feat@fe5, build-out jobs-dossier/stability-ledger at db58, and current five return files listed below. | Checklist #02, #04–20 are not all closed (see itemized ledger). Full job audit/delivery/duplicate evidence, seven-day stability, Windows originals, current claims, lane switch, old-chat archive and successor acceptance remain open/partial. | HQ coordinates read-only job audit/receipt evidence, maps each checklist gap to its authoritative source/actor, keeps STOP/HOLD, then records daily stability evidence and obtains signed successor acceptance only after prerequisites. |
-| Businesses 1–15 | `6d800451f3d0be2c4a68c9dc7515a1dbde009b9c` | Supplemental ACK: full `codex/sessions/kickoff-businesses-1-15.md` at feat@e9d (29 lines); earlier listed ordered documents at feat@0908; BOOTSTRAP_V2 unread in that task. | Windows originals and queue-cause original; current claim/owner; B04/B06 status and authorized destination; checklist #08/#11/#14–15/#18 coverage gaps. | Existing 1–15 owner supplies current claim/queue originals and authorized destination evidence; Windows operator returns the specified records or explicit Not retrieved; division supplies isolated round-trip/recovery evidence. |
-| Businesses 16–50 | `5f721630be9eedf216ea2bcb890f10d027e4cb2b` | Earlier ordered materials at feat@0908, supplemental full `codex/sessions/kickoff-businesses-16-50.md` at feat@e9d; BOOTSTRAP_V2 unread. | B20 production append method/owner/claim; B35/B44 intake I/O/claim; B41/B45 current status; live permissions/claims; isolated production evidence not established. | Authorized 16–50/business owners retrieve current source records and confirm owner/claim/allowed I/O for B20/B35/B44/B41/B45; do not write or assign until confirmed. |
-| Businesses 51–100 | `cb18fa395135cb4451ca48414da68938277dcc00` | Full kickoff at feat@e9d; eight ordered documents at feat@0908; BOOTSTRAP_V2 unread. | HOLD50 remains; B73 current specification/owner/claim/source/current run and HQ acceptance; recipient receipts and isolated round-trip are open. | Authorized B73 and division owners return current source/claim and permission evidence; job admin/recipient provide receipt/audit mapping; division supplies isolated round-trip evidence. No HOLD50 release. |
-| Commercial execution | `5b4ee1ec6fca3623808a3d0aeaec77d89fa9c9c3` | Full `codex/sessions/kickoff-commercial-execution.md` at feat@e9d; earlier ordered docs at feat@0908; BOOTSTRAP_V2 unread. | Linked tracker metadata only; cell contents and current media state/response/deadline/delivery/settlement not reconciled. Current reconciliation date and case status not returned. | Commercial owner reads authoritative systems and linked tracker, then returns reconciliation date, status and source/version only. Keep case details out of this public repo; no external sends. |
-| CORE | `bfcb014cc45afedd3ff94355e96ca028f47d1129` | Full kickoff at feat@e9d; eight available ordered docs and supplemental session record at feat@0908; BOOTSTRAP_V2 unread. | Eleven Windows record groups, CMD1020/current machine evidence, S01/queue/receiver claim, current job delivery receipt; CMD1020 remains BLOCKED. | Windows operator returns each of 11 source groups with retrieval time, cycle/run and full hash (or Not retrieved); HQ/job admin checks existing job state read-only; authorized owners return current claim/machine evidence. |
-
-ACK scopes above reflect the division files at their listed tip and their explicit historical read cutoffs. An ACK means only that stated material was read; it does not certify execution, delivery, migration, or completion. Private BOOTSTRAP_V2 was not read by these five department tasks, as their own ACKs state.
-
-### Checklist 20: 未取得・差異の閉じ方
-
-Status follows `acceptance/checklist-20.md` at feat@fe5. PASS remains only #01 and #03. #05 is Difference found. The rest listed here remain In progress or Not retrieved; do not promote without new source evidence.
-
-| # / current status | 未取得・不足 | 閉じる情報源 | 必要な行為者 |
-|---|---|---|---|
-| 02 In progress | Current owner/visibility/permissions/HEAD/rules lack fresh access-record re-verification in this return round. | GitHub repository settings/access audit plus current branch/HEAD and rule screens or API record, timestamped. | Repo owner/admin obtains read-only records; HQ reconciles and signs scope. |
-| 04 In progress | Related repo/PR/branch/tag/local unmigrated work not freshly enumerated. | GitHub org/repo/branches/tags/PR lists and relevant authorized local worktree inventory. | Repo owner and each related-repo owner return inventory; HQ checks collisions/unmigrated work. |
-| 05 Difference found | Source versions are newer than snapshot and per-business line-level diffs remain. | Current Drive masters and linked source records with version/modified metadata; approved content comparison in authorized source. | Each source owner/Drive custodian retrieves; division owner compares line-level claims; HQ records differences without private content. |
-| 06 Not retrieved | 44 GOAL / 89 WBS all IDs vs current progress. | Authoritative goal/WBS register and progress ledger with IDs, as-of date and owner. | Portfolio/goal owner exports or verifies; HQ reconciles IDs and missing entries. |
-| 07 Not retrieved | 101 businesses, surrounding businesses/shared assets gaps and duplicates. | Authoritative business register and shared-asset index, including duplicate-resolution decisions. | Business registry owner and each division owner reconcile; HQ collates gap/duplicate list. |
-| 08 Not retrieved | Per-business latest progress, verification date, source and next action. | Current per-business source of record/claim ledger and dated evidence. | Each authorized business owner supplies status/source/next action; divisions verify; HQ consolidates. |
-| 09 In progress | Old versions, decisions, failures and STOP/HOLD history only partially traced. | Original decision/STOP/HOLD records, failure logs and superseding decision history. | Record custodians and authorized owners retrieve; each division confirms applicability; HQ indexes without lifting controls. |
-| 10 In progress | Current chat receipts and unreachable scope partly described; archive absent; 403 not resolved. | Native task/conversation detail and authorized archive/export with receipt IDs and scope. | Task owners provide actual task details; platform/account admin grants authorized read/export; archive owner preserves; HQ indexes. |
-| 11 In progress | Division STOP recorded, but owner and claim by division remain unverified. | Current division owner roster, claim ledger, permission record, STOP/hold record and handover destination. | Each division lead and claim owner returns current source records; HQ checks no unauthorized reassignment. |
-| 12 In progress | Kickoff ACK scopes exist; task execution, result collection and HQ acceptance are unproven. | Native task detail/ACK, execution logs, result-return records and HQ receipt/acceptance. | Each task owner returns task evidence; HQ records received outputs and signs only verified scope. |
-| 13 Not retrieved | Prior submissions/replies/deadlines/delivery/settlement and duplicate prevention. | Authoritative communications, recipient receipts, transaction/settlement ledger and destination audit keyed by stable operation ID. | Commercial owner and recipient/settlement custodian reconcile privately; HQ receives status-only evidence; no contact is sent by this task. |
-| 14 Not retrieved | Windows current source, queue, claim and execution environment. | The 11 groups in `operations/windows-operator-pack.md`, each with retrieval timestamp, cycle/run and full hash. | Authorized Windows operator collects originals; source/queue/receiver owners validate; HQ tracks absent groups as Not retrieved. |
-| 15 Not retrieved | FLEET/IDLE/S01/refusal machine evidence absent. | Windows OS/event logs, S01 deployment hashes, FLEET-to-job/process mapping, CMD1020/CMD2342 originals and verification records. | Windows operator and machine/source owners return records; CORE owner validates; HQ records evidence without device changes. |
-| 16 In progress | At build-out@db58, read-only 09:20 JST exact-ID peek showed six enabled/one disabled and completed latest records; delivery unknown, full history/audit and downstream operation mapping unavailable. | Existing seven IDs' management audit/config history, complete execution history, delivery/notification pane, recipient receipts, and destination audit joining run ID to stable operation/idempotency key. | Job administrator retrieves read-only records; recipient/destination owner confirms receipt and duplicate/apply outcome; HQ reconciles time-bounded states. No setting changes. |
-| 17 In progress | GPT-6 Luna/lowest effort recorded at task creation and screen-confirmed 3/3 per session; speed/no-extra-cost not proven. | Native task/session settings and billing/usage records for each task. | Task owners provide actual settings/details; account/billing owner confirms cost; HQ reconciles. |
-| 18 In progress | File round trips at build-out@db58 are limited source-file recovery; 1–15 coverage and execution-environment recovery are unproven. | Each division's isolated source retrieval/run/save/re-retrieval logs, hashes, environment recovery record; include 1–15. | Each division executes/records an authorized isolated test; independent verifier compares; no production writes. |
-| 19 In progress | Prior review passed then wording fixes applied, but independent re-verification after this aggregation is pending. | Fresh independent review against feat@fe5 checklist, current five division tips, HQ append and cited build-out evidence. | Independent reviewer not author of this aggregation; HQ records findings and applies verified corrections. |
-| 20 In progress | Repo created/published and tasks started, but lane switch, 7-day stability and old-chat preservation unproven. | Native Codex connection/task detail; seven consecutive daily stability records with receipts, duplicate and recovery checks; authorized old-chat archive; signed successor-HQ acceptance. | Repo/platform owner verifies connection; job/recipient owners supply daily evidence; archive owner preserves chat; current owner and successor HQ perform signed acceptance. No inference of migration. |
-
-### NEXT_ACTIONS 1–7 reconciliation
-
-1. **Per-business diffs:** open for B20/B35/B44/B41/B45 and B73. Close from current individual source records; authorized business/source owners return current claim, owner, permitted I/O and state; divisions verify.
-2. **Fixed-history branch:** previously recorded done at `aibf-handoff-20261127@4f72bab9b7389f6a0d242f4a01ab73cb4ef187c3`; no action in this update.
-3. **Windows originals:** open. The Windows operator returns the 11 evidence groups per `operations/windows-operator-pack.md`, or marks each absent Not retrieved with retrieval attempt and scope.
-4. **Existing jobs:** open for full audit/delivery/duplicate proof. The build-out dossier at db58 has a read-only 09:20 JST snapshot only (6 enabled, November intensive disabled; all delivery unknown). Job admin and recipients return existing-ID audit/history/receipt and downstream operation-key mapping; no settings change.
-5. **Commercial reference:** open. Commercial owner supplies current reconciliation date and status-only evidence from the authoritative media source and linked tracker; no case values in this repo.
-6. **Round trips:** partial. Each division supplies isolated retrieve/run/save/re-read evidence and independent hash comparison; cover 1–15 and environment recovery. Existing build-out file checks do not prove production behavior.
-7. **Codex connection and handoff:** partial. Actual task detail/ACK and result routing, old-chat archive, seven-day evidence, lane-switch authorization and signed successor-HQ acceptance remain with platform/repo owner, task owners, archive owner, job/recipient evidence owners and current/successor HQ. No migration or completion status is inferred.
-
-### Guardrails and deliverables
-
-STOP and HOLD50 remain in force. No recurring job was created or changed; no external message or production operation was sent/performed. No customer, personal, case-value, credential or private source content was copied into this public repository. The acceptance-pack draft is in `codex/returns/hq-acceptance-pack.md`; it is a form and procedure draft only, not a cutover or acceptance event.
-
-## Checklist item 19 — independent re-verification of the 2026-12-01 review set
-
-実施日: 2026-12-02 JST。指定取得先は `feat/initial-handover-index@fe5ba14f1178441a83f56d46c457271a40fcfeaa` と `codex/build-out@bbcdfc080a93fb33f035b01b9968d348185de0a7`。冒頭で `git fetch origin` を実行し、明示refspecでも両先端および本返却先を取得・照合した。実測SHAは指定値と一致し、本節の対象ファイル内容はfeat@fe5のものを正とした。
-
-### 対象範囲と観点
-
-2026-12-01の `acceptance/tsukkomi-review-20261201.md` は「保存済み19ファイル」と記載するものの、その19パスは列挙していない。再現可能な対象固定のため、レビュー修正適用前のツリー `feat/initial-handover-index@7d2b909^` にある20パスから、handover対象外のリポジトリ入口 `README.md` を除いた19パスを本再検証対象とした。以下は全て `feat/initial-handover-index@fe5ba14f1178441a83f56d46c457271a40fcfeaa` の実ファイルを開いて照合した。各行のSHAはその先端におけるファイルblob SHA。
-
-同じ反証観点: 公開範囲漏えい、根拠のないPASS/完了、Not retrievedの完了扱い、Codex接続または移行済みと読める表現、誤作成repoとの混同、日付/SHA/版/数値の不整合。加えて2026-12-01に示された修正4件と軽微指摘5件が実ファイルに反映されているかを確認した。公開リポジトリの19ファイルに顧客/個人の原票値や認証情報の明白な記載は見つからず、Drive IDは資料参照としてのみ記載されていた（検索パターン確認であり、未知形式の秘密情報不存在を保証するものではない）。
-
-### 19ファイル別結果
-
-「再検証済み」は記載が引用根拠・限定範囲と整合し、上記観点で要修正事項を見つけなかった状態。「要再修正」は実ファイル間/実ツリーとの不一致、またはレビュー観点上読み違えを招く表現を確認した状態。ここでは修正せず、チェックリスト本体の判定も変更していない。
-
-| # | 結果 | 証跡（パス、feat先端SHA、ファイルblob SHA） | 再検証結果・根拠 |
-|---|---|---|---|
-| 01 | 要再修正 | `NEXT_ACTIONS.md`; feat@`fe5ba14f1178441a83f56d46c457271a40fcfeaa`; blob `93372a118909ccf5f84d7ab8a6f37f29acc2b24c` | #4は11/30の7件有効・12/1の6件有効という過去記録の差を「現状未確認」としているが、build-out@`bbcdfc080a93fb33f035b01b9968d348185de0a7` の現行jobs-dossierは12/2 09:20 JSTに6 enabled/1 disabledをread-only確認済み。履歴として日付を限定した記載は妥当でも、現NEXT_ACTIONSとしては古い。#7の「Connect this repository in Codex — Done」も、環境作成・公開・task開始の証跡と接続完了の意味が混在する。現行7 IDの残件、及び接続で確認できた範囲に合わせて更新が必要。 |
-| 02 | 再検証済み | `START_HERE.md`; feat@`fe5ba14f1178441a83f56d46c457271a40fcfeaa`; blob `d5bb37808c3749f357b6f23511830ee7f15c7ee6` | 利益/本人介入の目的、公開/非公開境界、同一取引IDの成果確認、HOLD/STOP、repo存在から接続/移行を推測しない規則を明記。 |
-| 03 | 再検証済み | `acceptance/checklist-20.md`; feat@`fe5ba14f1178441a83f56d46c457271a40fcfeaa`; blob `67b6aa4d0c801d2092eefa1b31d5ea441b526084` | #02/#19のIn progress化と部分証跡、#09/10/12/16/17/18のIn progress、Not retrievedの維持を明記。PASS追加なし。現行本体の判定変更は本部判断であり、本再検証では編集していない。 |
-| 04 | 再検証済み | `baseline/README.md`; feat@`fe5ba14f1178441a83f56d46c457271a40fcfeaa`; blob `494fb4bd27c3e9ceaa07a1766edd1980ad091d21` | 44 GOAL/89 WBS/101 businessの数値を2026-11-30時点の歴史値と明記し、現行PASSではないと限定。 |
-| 05 | 再検証済み | `codex/README.md`; feat@`fe5ba14f1178441a83f56d46c457271a40fcfeaa`; blob `fb2a8d44f605e178d620dc5b596efda1bf927ae6` | 接続前の将来形、owner確認前は未接続、7日安定記録前に接続/移行と記述しない境界が明確。 |
-| 06 | 再検証済み | `divisions/README.md`; feat@`fe5ba14f1178441a83f56d46c457271a40fcfeaa`; blob `cd8d6d1b1ccc562f734d6ac199362bb553d4d086` | 2026-12-01指摘のとおり「defines」から将来形の「will define」に直り、未取得は entry 内に示すと記載。HOLD/STOPの参照も維持。 |
-| 07 | 要再修正 | `divisions/businesses-16-50.md`; feat@`fe5ba14f1178441a83f56d46c457271a40fcfeaa`; blob `58212680a39c43567f88c7c7248c8aaadd1cadd4` | 版レベル照合済み・事業別差分未完了という説明は整合するが、次アクションが「Drive v79をsnapshot v17とcontent-collate」と古い工程名のまま。build-out@bbcdfcの最新集約でもB20/B35/B44/B41/B45の現行原票・claimが残件。個別原票の照合に書き換える必要。 |
+ACK — I have now read the full `codex/sessions/kickoff-hq.md` at source commit `e9d285465edd0edfcb094a947046b0ca3486d224`. This update certifies that file's complete contents only, in addition to the previously listed read scopes. It does not claim a native session ID, task-screen state, migration, lane switch, delivery, o…4651 tokens truncated…@bbcdfcの最新集約でもB20/B35/B44/B41/B45の現行原票・claimが残件。個別原票の照合に書き換える必要。 |
 | 08 | 要再修正 | `divisions/businesses-51-100.md`; feat@`fe5ba14f1178441a83f56d46c457271a40fcfeaa`; blob `0685c17ca0d4dbc025f4d84e2f8a8810f31c7d04` | v81とsnapshot v47の版レベル照合は既にmanifestに記録済みなのに、次アクションが同じ版照合作業の再実施を求める。現行の閉じる項目はB73仕様/owner/claim/source・receipt等。HOLD維持は適切。 |
 | 09 | 再検証済み | `divisions/commercial-execution.md`; feat@`fe5ba14f1178441a83f56d46c457271a40fcfeaa`; blob `cfb513bcfc20b095d5dfad2fa60fd549620900da` | 現媒体状態・返信・期限・納品・精算をNot retrievedとし、ownerによる照合を次アクションにしている。顧客詳細なし。STOP・重複防止も明記。 |
 | 10 | 要再修正 | `divisions/core.md`; feat@`fe5ba14f1178441a83f56d46c457271a40fcfeaa`; blob `7e464bd1b21e84df48e776ce63e2830c477c0b1f` | Windows operator packの作成を次アクションとしているが、同一先端に `operations/windows-operator-pack.md` が既に存在し、build-out@bbcdfcにもWindows kitが記録済み。残件は作成ではなく、Windows運用者による11群の実機原票返却。次アクションの更新が必要。 |
@@ -178,7 +98,287 @@ STOP and HOLD50 remain in force. No recurring job was created or changed; no ext
 | 6 | 再検証済み | `ledger/decisions.md` / feat@`fb13eee76a1105f66b6d3efad24e2a083e718981` / `2cef842775997c0c00b33820e1c1c9c1c0e13ca9` | 環境作成/公開・task開始とrepository/account接続完了を明確に分け、後者はowner報告に従うと説明。移行済みとはしていない。workspace repoと誤作成repoの区別、凍結条件、公開範囲も維持。 |
 | 7 | 再検証済み | `recovery/README.md` / feat@`fb13eee76a1105f66b6d3efad24e2a083e718981` / `d7d8a6994999ed13909c29b83913db13f6041251` | Windows packとread-only kitの実在パスを参照し、このディレクトリにはREADMEのみと明記。原票は未受領であり、実機作業を完了扱いしていない。実ツリー `recovery/` は本READMEだけ。 |
 
-7ファイルに顧客/個人の原票値、メールアドレス、一般的な認証tokenパターンの明白な記載は見つからなかった（限定的なパターン検査…20032 tokens truncated…去観測は独立再現していない。証跡: 指定commit差分と同ファイル「B04/B06: 商品工程…」「個別に残る原票…」「反映判断・残る差分」。 |
+7ファイルに顧客/個人の原票値、メールアドレス、一般的な認証tokenパターンの明白な記載は見つからなかった（限定的なパターン検査であり、未知形式を含む完全保証ではない）。内容は指定先端と当該ファイルblobにより識別した。チェックリスト本体は変更せず、判定適用は本部判断に残す。STOP/HOLD50は維持し、job変更・新規作成、対外送信、移行/完了の推測は行っていない。
+
+## Checklist item 02 — access-record re-verification pack
+
+作業日: 2026-12-02 JST。冒頭で `git fetch origin` を実行。今回の正とした公開リポジトリ先端は `feat/initial-handover-index@514cb2937abfe97c96c8954e0a4540049bb1ca8c`。この節は証跡・所在・取得範囲の記録であり、項目02の判定を行わない。
+
+### 1. 公開ツリーのパターン走査
+
+対象はfeat@`514cb2937abfe97c96c8954e0a4540049bb1ca8c` のtracked全44ファイル（全てUTF-8テキストとして読取可能）。`git ls-tree -r` で対象pathを列挙し、各blobを読み取り専用で走査した。該当値は出力・転記せず、パターン別hit数のみ集計。
+
+| 分類 | 走査したパターン例 | 該当行 |
+|---|---|---:|
+| 認証情報 | PEM private-key header、GitHub token、OpenAI `sk-` key、Google OAuth `ya29.`/API key `AIza`、AWS access-key、Bearer token、password/secret/API-keyの値代入 | 0 |
+| 個人連絡先 | メール、国内電話（区切りあり/なし）、郵便番号 | 0 |
+| 個人/顧客識別値 | 米国SSN形式、12桁/12–19桁の連続数字、日本の個人番号形式、既知の案件ID例 `388xxx` | 0 |
+
+この走査で上記patternの一致はありませんでした。これは定義した文字列パターンだけの機械走査で、未知形式・難読化/分割・画像内文字・文脈上の氏名/住所などを完全に検出するものではなく、非公開情報が絶対にないとの保証ではありません。公開repo上のDrive IDやcommit/task識別子は資料の参照値として扱い、認証情報とは判定していません。
+
+### 2. Codex環境 hammy-business-automation の画面共有状態
+
+Codex画面を直接確認するため `https://chatgpt.com/codex` をCloud browserで開いたが、画面の応答は **`Domain forbidden`**。Codex環境の画面は描画されず、環境選択、共有者、接続先repo、task一覧/状態、画面上の権限はいずれも今回の画面から確認できなかった。状態を推測で補わない。
+
+画面ではない別の読み取り証跡は以下のとおり。これらは歴史記録/APIの範囲であり、今のCodex環境画面を確認したものではない。
+Warning: truncated output (original token count: 12373)
+Total output lines: 200
+
+
+- `ledger/decisions.md`（feat@514、blob `2cef842775997c0c00b33820e1c1c9c1c0e13ca9`）: ownerのworkspace repo決定、誤作成repoの凍結、2026-12-01のCodex Cloud環境作成・公開と最初のtask開始を記録。repository/account接続完了はowner報告条件のまま。
+- `codex/sessions/created-20261202.md`（feat@514、blob `55af24aad4560e2b1f9c2201f3a9b23aa216d09c`）: 6部門taskが hammy-business-automation 環境で作成されたとのsource-side記録、作成時間帯、task URL/ID、作成時に観測したACKを記載。後日の現在状態ではない。
+- `codex/sessions/registry.md`（build-out@`c9f471bcac4e44da518d3a338807b27f188b3f7b`）: source-side task作成記録と、2026-12-02 01:05–01:07 JSTのClaude本部画面観測の伝達記録を保持。文書自身がその画面確認はClaude側の観測でCodexによる独立確認ではないと区別し、後続時点のtask画面は未取得としている。
+
+### 3. アクセス記録の所在一覧
+
+| 記録対象 | 主な所在 | 現在読める証跡/範囲 |
+|---|---|---|
+| workspace repoの決定、公開範囲、誤作成repoの扱い | `ledger/decisions.md`（feat@514 blob `2cef842775997c0c00b33820e1c1c9c1c0e13ca9`） | Owner-confirmed 2026-12-01の決定記録。公開repoと凍結対象を区別。現行GitHub roleの画面証跡ではない。 |
+| repo識別子、公開/非公開区分、初期main HEADの記録 | `manifest/sources.md`（feat@514 blob `b9d363de03451a3a7a28d4264aefa6ed1dc90ef6`） | `hammy-business-automation`をworkspace repoと記録し、作成時のinitial main commitを指す。作成時の記録で、最新HEADを表すものではない。 |
+| 項目02/20の本部判定と理由 | `acceptance/checklist-20.md`（feat@514 blob `967b0440a6622d217a2ac857238c1e1d8b9baba2`） | #02はIn progress。過去のowner/visibility/read-write/main記録と、fresh access-record再確認が必要とのHQ判断を併記。#20もIn progress。今回この判定は変更していない。 |
+| Codex接続時の規則、branchでの書戻し方法 | `codex/README.md`（feat@514 blob `fb2a8d44f605e178d620dc5b596efda1bf927ae6`） | owner確認まで未接続として扱う規則、mainへ直接pushしない規則、公開情報境界を記載。 |
+| 初回の環境/task作成記録 | `codex/sessions/created-20261202.md`（feat@514 blob `55af24aad4560e2b1f9c2201f3a9b23aa216d09c`） | 上記「画面共有状態」欄の範囲。作成時点だけ。 |
+| 既存のrepo接続・アクセス確認履歴 | `codex/returns/hq.md`（codex/hq-return@`797e3884e7a51ade3c6b1789c5808b412382cf13`） | 先行HQ返却内にGit fetch/pushと未取得一覧を記録。今回のこの追記が最新記録となる。 |
+| 画面上のtask一覧・ACK状態に関する過去観測 | `codex/sessions/registry.md`（codex/build-out@`c9f471bcac4e44da518d3a338807b27f188b3f7b`）と`codex/returns/build-out/FINAL-v2.md`（同build-out先端） | 観測時刻・観測者・制約を明示した過去の転記。現在状態は未確認。 |
+| GitHubの現在のrepo属性/権限 | 本再検証時のread-only `github_get_repo` / `github_get_repo_collaborator_permission` 結果、および `git ls-remote` | APIはrepo owner `hiroyu-ha`、visibility `public`、default branch `main`、`hiroyu-ha` のpermission `admin` を返した。`main`の現HEADは `a1644a1d8de6782ea75cea07f8a26602598bc80d`。このAPI権限は当該GitHub APIの範囲で、Codex環境の画面共有/認証状態やbranch protectionを示さない。 |
+| 現在のCodex画面共有状態 | 今回のCloud browserアクセス試行（`https://chatgpt.com/codex`） | `Domain forbidden`で画面読込不可。実際の共有状態・環境選択・task現在状態の記録は未取得。 |
+
+GitHub APIのrepo情報と `git ls-remote` はread-onlyで取得した。repoのbranch protection/rules画面は今回確認していない。Codex画面が見られなかったため、Codex環境内の現在の共有範囲も未取得である。
+
+### 境界
+
+`acceptance/checklist-20.md` は編集していない。今回確認した範囲は証跡・記録場所の整理だけで、項目02の判定変更は本部判断に残す。STOP/HOLD50を維持し、job設定変更/新規作成、対外送信、顧客非公開情報の公開repo記載は行っていない。migration/接続完了は推測していない。
+
+## 独立検証 — 到着した4部門返却（2026-12-02 JST）
+
+### 取得状態と方法
+
+作業開始時に `git fetch origin` を実行し、続いて全headsを `refs/remotes/origin/*` にfetchした。取得先はユーザー指定と一致:
+
+- `codex/businesses-1-15-return` `2d8ddc4985f69805abf24b9d4ff973b2d721227e`
+- `codex/businesses-16-50-return` `a88352cba8a09c7e769f58febfd0acdca5152693`
+- `codex/commercial-return` `970a05fae8ae82a6b0645cf562cfb31d94f51a7f`
+- `codex/core-return` `e49d039882496a8291d5322023fedd6c6bc4be63`
+
+比較対象の原典ブランチは `feat/initial-handover-index@514cb2937abfe97c96c8954e0a4540049bb1ca8c`。各返却本文とその返却に記載された公開repo内の原典をGit blobとして読み、報告されたblob SHAとの一致、未取得説明の限定範囲、および取得ツリー中の実在/不在を確認した。Google Drive等の非公開ライブ原典を今回新たに網羅探索したものではないため、「公開repoに無い」ことをDrive等にも存在しない証明とはしない。
+
+### 返却別結果
+
+| 部門返却 | 一致/不一致 | 実読した証跡と根拠 |
+|---|---|---|
+| 事業1–15 | **一致（限定範囲）** | 返却 `codex/returns/businesses-1-15.md` blob `f0ead7256dd7299674dbaf5c0d5d927a7e578536` を全文取得。記載するfeat@`0908bedde036df05e8995e4bc038b1403de14b51` の読了範囲・当時のkickoff欠落は、その時点を明示した歴史記録。後段で `e9d285465edd0edfcb094a947046b0ca3486d224` にあるkickoffの全文読了を追記しており、矛盾を時点で解消している。1–15 Driveフォルダ直下469件とダッシュボード表示行を照合したが、個別claim台帳・ID対応原票を特定できなかったとの記述も、下位階層/別システムまで不存在と断定していない。現状を未取得とする記載に公開repo内の反証なし。Drive本文・全469項目の独立再取得は今回していないため、その検索実施自体の外部再現確認は未取得。 |
+| 事業16–50 | **一致（限定範囲）** | 返却 `codex/returns/businesses-16-50.md` blob `f6ac4b8ab3e6a5027b25c10ae68800fe17a71ba4` を全文取得。記載の固定private snapshot `4f72bab9b7389f6a0d242f4a01ab73cb4ef187c3` のCSV blob `14815e6d30e80ec6ae59b7de05268cbc6e1ee957`、portfolio blob `d92a992a0223b611805ea9258e5472c0b29c02df`、index blob `8bd77cffab09c5400a272b5dae915f8764968279` は返却が明示するlocatorとして照合対象に特定できた。feat側 `divisions/businesses-16-50.md` blob `5dc947343699ed280498330999497e0f04c18df6` は歴史snapshot/未取得と記載し、`manifest/drive-sources.md` blob `11460abb7e9d177a36b2107784d78a8da9849d29` もDrive masterを固定Git snapshotと区別する。返却は現行claim/owner原票をDrive検索で特定できなかったことを「試した経路での未取得」と限定し、記録不存在とはしていない。指定private snapshotの原本bytesとDrive探索結果は今回再取得していないため、private側の現在性・検索網羅性までは独立再検証していない。 |
+| 商業実行 | **一致（限定範囲）** | 返却 `codex/returns/commercial-execution.md` blob `7462cd90ca2d40fa09ce672d10a8521fc085722f` を全文取得。feat側 `divisions/commercial-execution.md` blob `cfb513bcfc20b095d5dfad2fa60fd549620900da` は現行媒体/返信/期限/納品/精算を未取得と明記。Drive manifest `manifest/drive-sources.md` blob `11460abb7e9d177a36b2107784d78a8da9849d29` はmaster本文取得が2026-12-01、Drive更新が2026-12-01と記し、公開snapshotを最新ライブ情報として扱わない。返却の後続限定検索でも「最新照合日未取得」とし、owner/claimの未取得は記載漏れを後続節で補ったと透明化。原典の未取得状態と返却は整合し、顧客/案件値は転記されていない。今回、Drive masterやsheetを改めて読む独立取得はしていない。 |
+| CORE | **一致（確認できた固定記録の範囲）** | 返却 `codex/returns/core.md` blob `794311814d8af7c8c910124471fe7b1977c27d16` を全文取得。引用されたfeat側 `operations/windows-operator-pack.md` blob `9123175be6729ba9072c14ee97a1dd14d8a4828c` とCORE返却bundle内 `codex/returns/core-windows-operator-bundle/windows-operator-pack.md` blobは実読し、両者が同じ `9123175be6729ba9072c14ee97a1dd14d8a4828c` SHAを持つことを `git hash-object` で確認（完全一致）。bundle READMEは要件文書と10 kit filesの11/11 blob照合を記し、kit READMEはscripts未実行・Windows原票未取得と明記。COREのprivate fixed-tree `SOURCE_MANIFEST.json` blob `f6ac9d1534202f8ed9a26f154b9a4ec03f62356d` と各歴史asset locatorは返却に記載されているが、今回それらの別private repo原典bytesまでは取得していない。よって固定tree自体の全内容・未取得のWindows原票が他所にも無いことは独立確認の範囲外。 |
+
+### 判定範囲
+
+4返却とも、引用した公開feat原典のファイル名/blob識別は実物と一致し、公開repoや固定snapshotで未取得とする現行原票について「どこにも存在しない」と断定していないため、確認可能範囲で原典の不在との矛盾は見つからなかった。これは各返却のDrive/GitHub検索操作をすべて再実行したことや、非公開システムの完全性を認証するものではない。特に事業1–15・16–50・商業実行の外部原典探索範囲、およびCOREが参照する別private repoのsource bytesは今回未取得で、限定付き一致とした。不一致として確定したファイル/claimはなし。部門返却本文、feat資料、チェックリスト判定は変更していない。
+
+STOP/HOLD50を維持。定期ジョブの変更・新規作成、対外送信、原票の公開repo記載は行っていない。「移行済み」「完了」は主張していない。
+
+## 独立検証 — 深掘りラウンド5部門返却（2026-12-02 JST）
+
+### 取得先端と検証方法
+
+開始時に `git fetch origin` を実行し、全返却branchを明示refspecで取得した。指定値と実取得先端は一致:
+
+- `codex/businesses-1-15-return@0fcb4703539221c7cde20237aa5c86cf8935da21`
+- `codex/businesses-16-50-return@361b361b8daabb44b293141a6dd62d508433b5ee`
+- `codex/businesses-51-100-return@33e162c04e4461a3b8fd22c92a2efec4640edbe5`
+- `codex/commercial-return@3447675470672f61515479f517f7d00d3c414a1b`
+- `codex/core-return@4576150ca5c65aa0b63b4d3c8d1fff24c15b976e`
+
+基準feat先端もfetch時点の `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` と記録する。各返却本文、引用されたfeat/build-out内ファイル、対象返却branchのtreeを実読し、pathとblob SHA、記載時点、現行原票と歴史資料の区別、未取得/不在の限定範囲を突合した。非公開Drive等で返却者が記した全検索を今回すべて再実行したわけではない。
+
+### 部門別結果
+
+| 返却 | 結果 | 実読した証跡・根拠 |
+|---|---|---|
+| 事業1–15 | **部分一致（閉鎖証拠としては不足）** | 返却 `codex/returns/businesses-1-15.md` blob `8358c3e68b7a4bee80f644e7d786f2640c3d3e2b` を全文読んだ。参照された現行feat内 `manifest/drive-sources.md` blob `11460abb7e9d177a36b2107784d78a8da9849d29` は1–15保管folderをmetadata取得のみ・子項目未列挙と明記し、HQ/商品masterもsnapshotより新しい…6373 tokens truncated…文を今回再読したとは主張していない。 |
+| 集約・判定資料 | build-out@2b3の `codex/returns/build-out/FINAL-v2.md` blob `c8389ade5ff4ad2833fd63fbe8c118e7f3e96ba9`、`codex/returns/build-out/jobs-dossier.md` blob `dfd6453d1ebf4421cac478ec9a1d6bb7a940f1ea`、`operations/stability-ledger.md` blob `f321832fec09ab5e0df8c7efb19ce388bbbe6ba2` を照合。FINAL-v2はitem 08 Not retrieved、job receipt/監査・独立重複・7日安定・後継受入等を未取得としており、dossier/ledgerもdelivery unknown・下流重複未照合・安定認定なしを記録。current featの `acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` はitem 08 Not retrieved、item 18 In progress（51–100の実環境往復は未立証）を示す。 |
+
+### 50票と横断請求の検証
+
+追加された「事業別の完結請求文面」は事業51–100の50票を含む。各票に所在/特定キー、持ち主、請求文面、全行共通照会、未到達/状態の記述があることを本文上で確認した（各50/50）。共通first-hop文面は、回答時点のstatus・最終原票確認日時/確認者・正規locator/stable key/version/hash・owner/claim責任者・権限・次アクションを求め、特定できなければ未取得と検索経路/理由を返す設計。50件の最新status/owner/locatorを取得済みとは書かず、v81 JSONを固定時点資料として扱い、実際の現行業務システム/owner台帳への未到達を明記している。
+
+横断項目 #2 Windows 11群、#3 7 job receipt/設定監査、#4 商業照合日、#5 7日安定、#6 下流重複、#7 後継HQ受入/切替/旧chat保管、#8 branch-protection、item 18既存round-trip記録について、それぞれ所在の限界・担当role・必要記録・未送信依頼文を確認した。特にitem 18は「既に存在する記録があれば提示」とし、新規取得/実行/保存を依頼しない。本文は全依頼文が未送信と明記し、受入・切替・安定・送達を認定しない。Git返却だけから実際の対外送信がなかったことまでは独立証明できないため、ここでは文書上の未送信記載として確認した。
+
+### 要修正点・留保
+
+1. 横断請求 #3（返却ファイルの行629）は「既存51–100 job群（既知ID `6b05b6cd1e708191a9afb52a252cdfbe`）に属する7 job」と記す。しかしjobs-dossierの7行を確認すると、このIDは「51–100 autonomous research」という1件で、7件は16–50、51–100、11月集中、CORE、スキル商品、単発案件、15事業収益化にまたがる全体一覧である。したがってこの依頼は対象範囲を誤って結び付けている。51–100の当該job 1件のreceipt/auditを求めるのか、既存7件全体を求めるのか、依頼文を分けて明確化する必要がある。 |
+2. Driveのv81 JSON以外の50件分のoverlay/関連原典は本文にID等が記載されるものの、この再検証で全件の本文・historical revision・content hashを照合していない。個別status/権利/ownerの内容は未取得のままとする。 |
+3. 履歴注記付きの旧crosswalkは、最終パック修正前の評価だと明示されている。旧表の「未収載/不足」を現行請求文面の欠落とは誤読しない。一方、文書作成や既存記録の請求はitem 08の判定、item 18の実往復証拠を閉じない。 |
+
+総合判定: **部分一致・要修正**。source indexのGit blobと現行基点の区別、Drive JSONの固定範囲、50票の記載欄、未取得/未送信の留保は整合。#3 jobの対象範囲には不一致があり、Drive overlayの全件本文および現行owner/原票は未検証/未取得。チェックリスト判定は変更しない。STOP/HOLD50を維持し、job変更/新設、対外送信、顧客非公開情報の公開はしていない。
+
+### 本部指示による旧返却差分・最新集約の追加確認（2026-12-02 JST）
+
+再度 `git fetch origin` を実行し、build-outを `e33df7a4336bda8485daa2e1594cbc8ad36c6f65` に更新した。最新 `codex/returns/build-out/FINAL-v2.md` blob `5f2caa4ef560001aff5190563a553c4b8df7f6f7` は、e603752d/返却blob 41790991を追加したと記載し、旧HQ評価 `codex/businesses-51-100-return@5ac50e83964b0a01962841471ba8df3739c2d9d5` が旧返却だけを対象にしたこと、e603752dはHQ未検証だったことを明記していた。旧返却の判定は本再検証へ流用していない。
+
+旧 `5ac50e83964b0a01962841471ba8df3739c2d9d5` の返却blob `762cfc388459735dddba1c2e152062a108ee15c3` と新 `e603752d...` のblob `41790991db70c8ea2a816eb18eb6881edcedd128` を直接diffした結果は `123 insertions(+), 4 deletions(-)`。事業票は旧・新とも50件で、行別JSON参照は50/50が各事業IDと一致。新返却では共通first-hop照会が旧0/50から新50/50へ追加され、現status・原票確認日時・正規locator・owner/claim/権限・次actionを回答基準日付きで求める。さらにWindows11群、既存job receipt/設定監査、商業照合日、7日安定、下流重複、後継HQ/切替/旧chat保管、rules、item18既存往復記録の各依頼文を追加。旧crosswalkは修正前の履歴とラベルされ、新しい請求文と区別されている。未送信・現行原票未取得・実行/受入を認定しない留保は新返却の総括と整合する。Git差分と公開文書で送信実績の有無を独立証明することはできない。
+
+行参照の実読照合ではDrive `20261128_1035_CURRENT_EVIDENCE_51_100_v81.json`（ID `1mTd291GRBglgo7k9pJNtJm3f06djN8ad`、as-of 2026-11-28 10:34:45 JST）の50行IDが51–100であること、各50票の「所在・特定キー」が対応する同じJSON行を示すことを確認した。JSONの `latest_applicable_overlay.version` と票の所在欄に明示されたoverlay versionは46/50で一致。残るB63、B86、B96、B97は補足overlay/監査/queue等の関連source IDを示し、JSONのlatest overlay版を個票の所在欄でそのまま明示していない（B63はsupplemental v69/v78、B86はaudit v40、B96はaudit v26/queue v34、B97は版番号のないsource ID）。これらは別種の関連sourceと記されており直ちに誤引用とは断定しないが、latest overlay版までの完全な一致は個票から確認できない。Drive JSONにGit blob SHAはなく、ID・title・as-of・行内容範囲で照合した。添付overlay 50件全ての本文/歴史revision/content hashは未照合で、Drive indexは今回観測時点でtarget commit後にmodifiedされていたため、各linkがtarget commit時点のどのrevisionを指すかも断定しない。
+
+横断job請求票は追加留保がある。新返却 `codex/returns/businesses-51-100.md` 行629の「51–100 job群に属する7 job」は誤った範囲結合。build-out@e33のjobs dossierは既存7 jobを複数部門に分けて列挙し、引用ID `6b05b6cd1e708191a9afb52a252cdfbe` はそのうち「51–100 autonomous research」1件を指す。依頼対象を当該1件にするか、全体7件にするか明確化が必要。これは旧返却との比較でも新しい横断依頼文に加わった不一致である。
+
+追記後も結論は **部分一致・要修正**。50行の行番号と全行共通の照会は実ファイルで確認した一方、4行はlatest overlay版の明示的な対応付けが未確認、H3のjob範囲に不一致、overlay原典の全件実読と現行業務原票は未取得。チェックリスト判定を変えず、STOP/HOLD50維持、対外送信・job変更/新設なし。
+
+## 独立検証 — 巡回122（2026-12-02 JST）
+
+作業開始時に `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行し、指定3返却を取得した。各結果はその時点のブランチ先端と実ファイルに限定する。チェックリスト判定は変更しない。
+
+| 対象 | 実ファイルと証跡 | 検証結果 |
+|---|---|---|
+| 事業1–15 | `codex/businesses-1-15-return@47f30f57b921d13d4558b443fdd2c38a1ff8bf1c`、`codex/returns/businesses-1-15.md` blob `55acab3b1fc267c7960298eb3dd18b168d00af32`、H5行553–559 | **参照修正は一致。受入・切替は未取得のまま。** H5の旧参照 `codex/returns/build-out/hq-acceptance-pack.md` を、実在するHQ返却パス `codex/returns/hq-acceptance-pack.md` とblob `e02dccc132f7c000f720808b2fa8d247c82787c5` に訂正している。現在のHQ返却ブランチでも同パスのblobが一致する。記載自体がこのファイルを様式/手順と区別し、実受入・切替・archive receiptの証拠ではなく取得も示さないと明記。受入、切替、旧会話archiveの原典・実施記録は今回取得していないため、受入完了やPASSとは扱わない。 |
+| 事業16–50 | `codex/businesses-16-50-return@35fafe279de2fcdc08405f9d8a975301b7092793`、`codex/returns/businesses-16-50.md` blob `3bd1d8edab1619abcbb0d9da770551efc3b8ebf4`、末尾「2026-12-02 JST — HQ独立検証結果の反映」 | **留保の追記は一致（限定的なHQ文書確認）。** 参照するHQ返却 `codex/returns/hq.md` のcommit `90e3b2d3c03b2b714328673107b425f77646eff6` のblobは `f35482557dd3aeffe6d09b79e6260bd7ec489791` で、当該commitは現HQ返却の履歴に含まれる。追記は35件のcurrent canonical locator/owner/claim不足と特別項目の現行原票未取得を維持し、HQが非公開Drive等の探索を全て再実行していない旨も残す。これらの留保は参照先の実物と合致し、原典不存在の主張や未取得の閉鎖、チェックリストPASSへの格上げはない。 |
+| 商業実行 | `codex/commercial-return@b7a256e6bb9f44df9a2ee70505b736e5d2846af6`。`codex/returns/commercial-execution.md` blob `66d895faaacadb89a5ce2bf3df8ffb5386da13bd`、`codex/returns/commercial-owner-handoff.md` blob `120301c89603a25f092a400746f66218085ca860`、`divisions/commercial-execution.md` blob `369ebe60b1b88023578c94cf6094a2e6e955ea19` | **部分一致指摘への文書修正は確認。最新照合日は未取得。** 旧「照合日」0行・「照合」4行の範囲不明記録を再現可能な結果として扱わず、歴史記録のままにしている。今回、候補シート「事業進捗ダッシュボード」の「入力」タブをSheetsコネクタで `A1:AE650` に限定して読み取り検索したところ、「照合日」0一致行、「照合」10一致行、結果切り捨てなし。範囲と件数は返却記載と一致した。メタデータ上の「入力」グリッドは1,065行×56列で他に6タブがあり、残り範囲/別タブは検索していない。候補表とFINAL-v2の正規trackerとの同一性、正規owner、照合欄/ログも未確認。従って最新照合日を特定せず、未取得のままとする。 |
+
+商業の参照経路訂正も照合した。`codex/returns/build-out/commercial-reference-request.md` はbuild-outの参照commit `e33df7a4336bda8485daa2e1594cbc8ad36c6f65` に存在し、blobは `274cbb1d3a272bfb36a1714e341632c129e51793`。同commitは現在取得したbuild-out `3270fc8b95e0153e713a63d229e5a8f4799c2908` の祖先であり、記載されたpath・ref・blobは一致する。文書内の依頼文は未送信の下書きと明記されている。
+
+この再検証で確認できたのは、参照パスの訂正、HQ限定確認の留保、および商業候補表の限定検索と文書上の限界まで。商業マスター原典の全文再読は今回再実施しておらず、最新照合日の原票も得ていない。未取得項目はPASSにせず、チェックリストの判定も変更しない。STOP/HOLD50維持。対外送信なし、定期job変更・新設なし。
+
+## 独立検証 — 巡回123（2026-12-02 JST）
+
+Warning: truncated output (original token count: 8088)
+Total output lines: 200
+
+作業開始時に `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行。取得した対象先端は事業51–100 `32ebec163f727e69b933ff67178ce26bc987b5cb`、build-out `7ef49b529453bf68faf7f20f21833857ad7ab6ac`、CORE `f3fc1c077b6cf93d30a2f8748013660d943d64fe`、HQ `f1ced36aed134954efeec29d1c50aebcd1b09ff9`。指定返却と各引用先の実ファイルを照合した。未取得原典の有無やWindows実作業の完了は認定しない。
+
+### 事業51–100 修正返却
+
+`codex/returns/businesses-51-100.md` の指定commit上のblobは `def158141856c550fe9ab3c1cfbedc17af2b9f65`。親 `e603752d16bad64c2d1dc6d686824a38365793ce` のblob `41790991db70c8ea2a816eb18eb6881edcedd128` からの差分を読み、指摘2点を確認した。
+
+- job請求は、jobs dossier等に列挙された複数ライン横断の7件全体と、51–100の単一job `6b05b6cd1e708191a9afb52a252cdfbe` を区別している。該当票（行625–629）は対象を当該1件だけとし、7件全体への依頼ではない旨を明記。receiptと設定auditは未取得、文面は未送信、設定変更・再送なしという扱いも保たれている。
+- B63、B86、B96、B97の各票に、事業IDを伴う「v81 `latest_applicable_overlay` 版との対応は未確定」という注記を確認した（それぞれ事業63、86、96、97の個票）。補足overlay/audit/queue/source参照とlatest overlay版の確定を混同せず、版や対応を推測していない。
+
+**指摘に対する修正は一致。** ただし、50件全てのoverlay本文・履歴revision/hash、各事業の現行status・owner・claimは今回も照合・取得していない。4件のlatest overlay版を確定したとは扱わない。
+
+### build-out 集約返却
+
+`codex/build-out@7ef49b529453bf68faf7f20f21833857ad7ab6ac` の `codex/returns/build-out/FINAL-v2.md` blob `a0b3d0dbc1fe8500deadd0411968dd5218e3fd2c`、`checklist-proposal.md` blob `14060d7ceb5213f205a57b763c52992d22af80a0`、`codex/sessions/registry.md` blob `6b825666b26acf988c883241e4752ca665dd6b97` を読んだ。
+
+集約はCORE `f3fc1c0…` の文書/様式改訂、未取得11群、CMD1020 BLOCKED、HQ未検証という範囲を記載している。事業51–100については旧返却 `e603752d…` と旧HQ検証結果を列挙し、job範囲誤りと4件のoverlay未確定が未修正とする旧スナップショットを残している。しかし今回検証対象の修正返却 `32ebec163…` とその新しい状態は、3つの集約ファイルのいずれにも参照・反映されていない。したがって**集約に取りこぼしあり（事業51–100の修正返却未反映）**。その後続修正があったことをbuild-out側の返却文書へ反映する必要がある。COREの現行改訂内容は要約されているが、以下のHQ確認結果は今回のbuild-out先端の記録範囲外。
+
+### CORE 改訂様式の独立検証
+
+この改訂先端を対象としたHQ検証記録は既存の `codex/returns/hq.md` に見当たらなかったため今回検証した。指定commit `codex/core-return@f3fc1c077b6cf93d30a2f8748013660d943d64fe` の `codex/returns/core.md` blobは `f9163d00be583a3548112203d630a8db85846cb5`。改訂差分、README、表紙、受入チェックリスト、operator/HQ両CSV、HQ検証手順を実読した。
+
+| 確認対象 | 証跡 | 結果 |
+|---|---|---|
+| 変更範囲と固定kit | alignment diff blob `2d9ccbcdff30c2bec9cdb8e6f6069ba2339347bc`、README blob `3ce437a15fabe0c1950e2a9b3e9c7064e4eb02fa` | 文書・様式のみの改訂という説明と一致。固定kit 10ファイルは指定build-out pin `2b3a9d9f44548fdf45d7ed7ceb512c61014fcee4` の対応ファイルとblob 10/10一致。改訂commitでkit内容の変更なし。 |
+| 受入チェックリストと安全な状態表現 | `02-改訂版-HQ受入チェックリスト.md` blob `bcad5e9156c747bf4db62cc17360711d7df4a17c`、`05-HQ本部受入検証手順.md` blob `e339f0421bf0e8584106a72fd1c3970f5a828617` | `.evtx`をnative原票、`.clixml`を補助派生物として分離。manifestだけ、欠落したrun/time/linkage等は未検証/未取得とし、hashを独立再計算できない場合のPASSを禁じる。群7はCMD1020 BLOCKEDを保つ。 |
+| 返却様式 | operator CSV blob `4d998aa3668aa15638ac1931f9bda88114643de9`、HQ CSV blob `def77d1cb7497ec347dfd158826934f8cb2f9269` | 1 file 1行、取得/受領時刻、run/cycle・execution ID/time、申告/計算hashとsize、Git blob欄、manifest trust等を分けて記録可能。群1/9/10等の複数file行も指示。初期状態は `not retrieved`。 |
+| 返却総括 | `codex/returns/core.md` | 実機原票11群未取得、手順未実行、CMD1020 BLOCKED、送付未実施を明記。文書改訂を原票受領・Windows実施・受入完了と誤認させない。 |
+
+**CORE改訂様式は文書内の説明・手順・空様式の範囲で整合。** これは様式の実運用・実機受入の検証ではない。Windows原票11群、私有経路の送付/受領、実行記録、owner/claimの現行照合は未取得のままで、PASSや完了にしない。チェックリスト判定は変更しない。
+
+STOP/HOLD50維持。対外送信なし、定期jobの変更・新設なし、Windows手順の実行なし。
+
+## 独立検証 — 巡回124（2026-12-02 JST）
+
+開始時に `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行し、指定build-out先端 `codex/build-out@226e0a216013fd99222af274651986bdcf7e396a` を取得した。あわせて参照元の `codex/businesses-51-100-return@32ebec163f727e69b933ff67178ce26bc987b5cb` とHQ先端を取得。build-out集約の全文実読対象は次の3ファイル（各ファイル全行）である。
+
+| 実読した集約ファイル | blob SHA | 巡回123追記の箇所 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `9929330ee3af4fff18cfbc22720cd7cab434e3b4` | 行353–360 |
+| `codex/returns/build-out/checklist-proposal.md` | `f960a25bf5749656844cc60423c96b643627f02f` | 行182–189 |
+| `codex/sessions/registry.md` | `2be3e2107b341fc49779701b93501c6ed5cdfe22` | 行395–402 |
+
+### 51–100修正返却の原典照合
+
+指定返却 `codex/returns/businesses-51-100.md` の実blobは `def158141856c550fe9ab3c1cfbedc17af2b9f65`。巡回123追記の3ファイルにあるbranch SHA・返却path・blob SHAを実物と照合したところ一致し、内容要約も返却と一致した。
+
+- job請求は複数ライン横断の7 job全体ではなく、51–100のjob ID `6b05b6cd1e708191a9afb52a252cdfbe` の1件に限定。全7件の観測と当該1件の請求を区別している。
+- B63・B86・B96・B97は、個票からlatest overlay版との対応を確定できないと明記。事業IDを伴う未確定の扱いであり、版・対応の補完推測なし。
+- receipt/audit、4件の版対応を裏付けるoverlay原典・履歴hash、現行status/owner/claimは未取得として残り、item 08はNot retrieved、判定変更・PASS格上げなし。
+
+**前回7ef49b52で指摘した集約漏れは、指定最新集約226e0aで反映済み。** FINAL-v2は原典commit/blobと二つの修正点を記載、checklist proposalは証跡のみ同期して未取得・判定据え置きを明記、registryは修正と残る未取得を記録しており、3ファイル間に今回対象のSHA・内容の矛盾は見つからなかった。
+
+### 時点上の留保
+
+FINAL-v2の前段（行345）には旧状態として「修正/明確化も未反映」が残る一方、後続の巡回123節（行358）に修正済み内容が記録されている。前段は先行時点の記録と読めるが、歴史記述である旨がその行には明示されていないため、将来の集約更新時に「当時未反映・後続巡回で解消」と明示すると読み違いを防げる。
+
+指定build-out commitは2026-12-02 21:37:16 JST、fetch時のHQ最新先端は `codex/hq-return@322da61760a00ea220ea9ecce6d93016c1229060`（21:39:34 JST）だった。したがって226e0aが参照するHQ `f1ced36…` より後のHQ巡回123追記（CORE改訂様式の検証結果）はこの時点のbuild-outには未反映。これは32ebecの修正反映とは別の後続差分で、最新HQ結果をbuild-outへ再集約する際に追加確認が必要。
+
+未取得原典は引き続き未取得。STOP/HOLD50維持、対外送信なし、定期job変更・新設なし。
+
+## 独立検証 — 巡回125（2026-12-02 JST）
+
+開始時に `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行。最初の接続はHTTP 503で失敗したため同じfetchを再試行し、成功した取得状態を基準にした。指定先端は `codex/build-out@934eb61cf98794ee7fc8167c94b2ee545e111749`、`codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。fetch時のHQ先端は `codex/hq-return@28c75735777fcf31be7c4956077579bd56b49ec4`。
+
+### build-out@934eb61 の全文実読と原典照合
+
+934先端の集約本文3ファイルを全行実読し、前回集約との差分も確認した。
+
+| 実読ファイル（934先端） | blob SHA | 照合結果 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `de93c7d89f9c041d44d608639b62ccb6cb5da779` | 巡回124節はHQ返却と51–100修正の根拠を列記。 |
+| `codex/returns/build-out/checklist-proposal.md` | `745df51f6f04bc406d56739aadbee2e4ae87864c` | 同じHQ根拠に紐づけ、項目判定を変更せずPASS格上げなしと記録。 |
+| `codex/sessions/registry.md` | `b98152d938d58891680c2794b8ca436ddb2e5884` | 巡回124の部門別証跡、対象範囲、未取得事項を記録。 |
+
+**HQ返却322daの反映:** build-outは `codex/hq-return@322da61760a00ea220ea9ecce6d93016c1229060` と `codex/returns/hq.md` blob `0a330ffe221b9ba6d2280512ae51c478026b0b4e` を参照している。実際に `322da` の当該pathのblobを照合し、一致した。記載された検証範囲は、事業51–100 `32ebec163f727e69b933ff67178ce26bc987b5cb` /返却blob `def158141856c550fe9ab3c1cfbedc17af2b9f65` の修正確認、CORE様式改訂の文書確認、および当時のbuild-outに対する時点区分で、HQ返却の内容と一致する。
+
+**51–100修正取りこぼし:** 934の3ファイルはいずれも、旧集約 `7ef49b5…` での未反映指摘と、後続集約 `226e0a2…` での解消を区別している。原典の `32ebec16` と返却blob `def15814…` を実物と照合した。対象jobは51–100のID `6b05b6cd1e708191a9afb52a252cdfbe` の1件に限定され、全体7 jobと混同しない。B63/B86/B96/B97はoverlay版との対応未確定として残る。receipt/audit、4件の版対応を確定するoverlay原典・履歴hash、現行status/owner/claimも未取得扱いである。934の説明に取得済みと誤読させる記載やSHA不一致は見つからなかった。旧集約の取りこぼしが226e0a2で解消したという記録は原典と一致する。
+
+### clarify-unknowns@d07cf330 の出所・内容
+
+Gitの親子履歴とtreeを確認した。d07は `8eed7044abd0752c38e08021fc1eacc5970c913e` を祖先に持ち、要求書 `codex/requests/20261201-clarify-unknowns.md`（d07 tree上blob `a93f9e090540966bd610817ab933bd82910ee2c6`）および4件の部門別返却を含む。4返却のblobは次のとおり。
+
+| ファイル | d07 tree上のblob SHA | 範囲 |
+|---|---|---|
+| `codex/returns/01-businesses-16-50.md` | `7de2ef93f201f197e5e2778fbb2fa96b5338f559` | 事業16–50の不明事項と未取得原票。 |
+| `codex/returns/02-history-jobs-cmd1020.md` | `5fdb5184cf707299728e1dd0c491df254c274f7a` | ブランチ履歴、定期job、CMD1020の確認範囲と未取得事項。 |
+| `codex/returns/03-ops-research.md` | `e02a2d7d33849ec9a6a84441dc4bfaeee7191836` | 運用・研究事項の確認範囲と未取得事項。 |
+| `codex/returns/04-core-commercial-idle.md` | `b3bd2e08367619e43e9f36…2088 tokens truncated…eturns/commercial-execution.md` blob `66d895faaacadb89a5ce2bf3df8ffb5386da13bd`、`codex/returns/commercial-owner-handoff.md` blob `120301c89603a25f092a400746f66218085ca860`、`divisions/commercial-execution.md` blob `369ebe60b1b88023578c94cf6094a2e6e955ea19`。参照フォームの実物は `codex/build-out@e33df7a4336bda8485daa2e1594cbc8ad36c6f65` の `codex/returns/build-out/commercial-reference-request.md` blob `274cbb1d3a272bfb36a1714e341632c129e51793` で、path/blobが一致し、e33df7aは取得時のbuild-out先端の祖先。
+
+前回HQの巡回122表（この返却の先行記録、`codex/returns/hq.md` の「独立検証 — 巡回122」商業行）ですでに次を独立確認している。今回b7先端・3返却ファイル・参照フォームを再照合し、同じ限定範囲で新しい変更がないことを確認した。
+
+- **旧検索範囲の再現性:** 元の「照合日0/照合4」は走査範囲・引数・時刻が記録されていないため再現不能で、返却も歴史記録として区別する。修正版のhandoffはHQ実測範囲 `入力!A1:AE650`、検索語、結果（「照合日」0行、「照合」10行）、切り捨てなしを明記し、HQ巡回122も同範囲・同件数をSheets検索で確認済み。よって修正済みの限定検索については再現可能な記録があるが、旧0/4の再現性そのものが回復したわけではない。
+- **参照経路:** handoffはフォームの直接リンクに加え、build-out branch/ref/path/blobを記載。参照先は実在しblob一致。したがって「フォームへのリポジトリ内参照が欠ける」という文書留保は解消。
+
+**結論:** HQの2つの文書留保は指定された修正版の範囲で解消した。一方、候補Dashboardと正規trackerの同一性、正規owner、照合欄/ログ、追跡表の最新照合日は引き続き未取得。行651–1065、列AF–BD、他6タブは検索外。したがって統合セット全体を完全一致/クローズとはせず、最新照合日の未取得を維持する。
+
+### 2. 事業51–100 32ebec — 既検証範囲との重なり
+
+指定先端と返却blob `codex/returns/businesses-51-100.md` `def158141856c550fe9ab3c1cfbedc17af2b9f65` は一致。今回指定された修正内容はHQ巡回123（同HQ返却の「事業51–100 修正返却」節）と巡回124（同HQ返却の「51–100修正返却の原典照合」節）で既に独立検証済みで、今回の照合と重なる。先行する証跡では以下を確認している。
+
+- 請求対象は複数部門横断7件ではなく、51–100のjob ID `6b05b6cd1e708191a9afb52a252cdfbe` 1件。7件全体の観測と個別請求を区別。
+- v81 JSONと個票の明示overlay版が一致したものは46/50。B63・B86・B96・B97はlatest overlay版を確定できないと事業ID付きで留保。
+- 対象jobのreceipt/audit、4件の版対応を証するoverlay本文・履歴hash、50件の現行status/owner/claimは未取得。4件の版対応や全overlay本文を取得済みとしない。
+
+今回この差分を50件全体の再監査とは扱わず、既検証の訂正点に重複判定を付した。指定の32ebec修正範囲で新たに未検証の変更は見つからない。上記未取得の原票・履歴は引き続き未解消。
+
+### 3. clarify-unknowns返却02 — 項目4の誤記と構築向け訂正案
+
+対象 `codex/returns/02-history-jobs-cmd1020.md` blob `5fdb5184cf707299728e1dd0c491df254c274f7a` を再読した。本文は `aibf-handoff-20261127` のtipが `4f72bab9b7389f6a0d242f4a01ab73cb4ef187c3` と確認済みとする一方、末尾未取得リストは項目4を未取得として残す。GitHub元repoへのread-only `git ls-remote` を今回再実行したところ、`refs/heads/aibf-handoff-20261127` は `4f72bab9b7389f6a0d242f4a01ab73cb4ef187c3`、別枝 `refs/heads/aibf-audit-20261130` は `9d8c44308c0799571e99b783997457dfb8840329` を返した。従って現在の原典では本文のbranch/tip記述が正しく、末尾の「4: branch名と4f72babがtipか」は古い未取得項目で誤り。監査枝は別branchである。
+
+build-out@`8d59eab` はすでに旧HQ@7ecの検証を取り込み、現在のbranch/tip事実を確認済みとしつつ返却02の文書矛盾を未訂正として残している。今回の結論はその分離と一致。d07返却そのものはまだ矛盾を含むので、返却文書全体を整合済みとはしない。job履歴/receipt、CMD1020の全保管先横断確認など項目5/6は未取得のまま。
+
+**構築向け訂正指示案（未送信）**
+
+> 2026-12-02 JSTに `codex/clarify-unknowns@d07cf330` の返却02についてGitHub原典refsを確認しました。`aibf-handoff-20261127` のtipは `4f72bab9b7389f6a0d242f4a01ab73cb4ef187c3`、別枝 `aibf-audit-20261130` のtipは `9d8c44308c0799571e99b783997457dfb8840329` です。最新集約ではbranch/tipの事実を確認済みとし、返却02の末尾「未取得リスト」に残る項目4は誤った古い記載と特定してください。ただし原返却本文との矛盾は記録品質上の未解消として併記し、構築側では原branchを直接変更しないでください。返却作成者への別訂正依頼では項目4を未取得一覧から除くよう求め、項目5/6は維持してください。確認元refと観測日を併記してください。
+
+この文面は本返却への下書き記録であり、構築側・返却作成者への送信はしていない。
+
+### 未取得・境界
+
+Windows原票11群、job配信receipt/設定audit、現行owner/claim、商業正規trackerおよび最新照合日は未取得。元データ取得や現行業務状態の推測はしていない。チェックリスト判定変更なし。STOP/HOLD50維持、対外送信・応募・投稿・納品なし、ChatGPT側の定期job変更・新設・再有効化なし。
+
+### やりのこしたこと
+
+- clarify返却02の末尾に残る項目4の古い未取得記載を、返却作成側が本文と整合させること。構築への訂正案は未送信。
+- Windows原票11群、job receipt/設定audit、現行owner/claim、商業正規trackerと最新照合日の証跡取得。
+
+## 独立検証 — 巡回129（2026-12-02 JST）
+
+### 取得範囲と先端
+
+作業開始時に `git fetch origin` を実行。指定された5返却commitを取得して実ファイルを読み、各返却blobを記録した。指定commitはいずれも取得した該当部門ブランチの祖先だった。fetch時の部門ブランチtipは、1–15 `eb79a4f86fb9d8cd3e324530d8650ffc7f2ceafb`、16–50 `703098b2f5628f4e22b62e11abe261c9c3662151`、51–100 `95e3bb9d106cc75e3b39d9f9ed9fdc81e819b7c3`、商業 `3abe0bdccfc9c27288bd94a06cfcf57f852b1e19`、CORE `ac94f231ad76406cb0ac57a00af5012f8c02120f`。本検証は依頼で指定された各SHAまでに限定し、それより後の部門返却差分は未検証。
+
+| 部門・指定対象 | 実読ファイルとblob SHA | 結果・根拠 |
+|---|---|---|
+| 事業1–15 `eb79a4f86fb9d8cd3e324530d8650ffc7f2ceafb` | `codex/returns/businesses-1-15.md` — `63f6cad8e977f4c16db2df7782965ccd71c93a58` | **一致（文面・留保の範囲）**。変更差分でB04/B06を閉鎖直前と誤解させる見出し・優先順位を改め、現行owner/claim/注文/提供receiptは未取得、HOLD維持と明記。請求票も各原票、持ち主role、経路、未送信依頼に分解されている。Drive/取引の実原票や検索実行を本検証で再取得したわけではなく、そこに関する返却内の過去観測は独立再現していない。証跡: 指定commit差分と同ファイル「B04/B06: 商品工程…」「個別に残る原票…」「反映判断・残る差分」。 |
 | 事業16–50 `c75a9b4de350876802352c8673c6b0bdfa8af992` | `codex/returns/businesses-16-50.md` — `bbbdff568548f77093cbb9ba032ca3d6d4059a63` | **一致（限定された文書自己点検）**。指定commit追補は、35件の現行locator/owner/claim不足、特別5件の原票未取得、請求書面と実取得の区別を保っている。固定snapshot `4f72bab…` を履歴的参照として記し現行業務台帳と同一視していない。部門返却の後続tip `703098b…` には追補後の別差分があるため、本結果をその差分に適用しない。 |
 | 事業51–100 `d9c269177a90290908011b873a5d0bf76a6ca2b7` | `codex/returns/businesses-51-100.md` — `2eaf75c5e6227e927fa0857e79432b8219f1ddc4` | **一致（請求・索引の範囲）**。追補はB63/B86/B96/B97の版対応を索引上の割当とし、overlay本体/revision history/current版は未取得と留保。job照会対象をID `6b05b6cd1e708191a9afb52a252cdfbe` の1件に限定、他6 jobへの横断照会をこの部門の依頼に含めず、receipt/auditも未取得とする。前回巡回123/124で確認済みの範囲との重複を含み、新しい原票取得を意味しない。今回の対象はこの指定commitまで。 |
 | 商業実行 `b963073990b5ed9505938a915f3444c4825d99b6` | `codex/returns/commercial-execution.md` — `1b6ebdcf9e34a2ef46b41cbd8933b725e0b67655`; `codex/returns/commercial-owner-handoff.md` — `b9af9d04f85cd980ed59c59e5a80ecdb178301dc` | **要再修正（出典参照の内部不一致）**。指定commitは前段 `6eb3339cb871a5ed7fb04d512d03ab25b3a07289` に請求整理が追加されたという履歴注記であり、その親commitに該当追加が実在する。一方handoff内の参照依頼フォームはURLがbuild-out `8d59…` を指し、同じ行の説明がcommit `e33df7…` とblob `274cbb1…` を一組としている（handoff §「参照元と版」、blob `b9af…`）。参照先refと記載commitが一致しない。対象外指定のためbuild-out内のpath/blobは検証していない。正しい単一refへの統一または同一blobの原典照合が必要。商業tracker/owner/照合日は返却自身も未取得としており、その留保は維持。 |
@@ -189,6 +389,9 @@ STOP and HOLD50 remain in force. No recurring job was created or changed; no ext
 HQの前回所見（`codex/hq-return@1aa720525ad6ee215ace27dada89025049291f2f`、本ファイル「巡回127」§3）を引き継ぐ。原典refの現在観測では `aibf-handoff-20261127` tipは `4f72bab9b7389f6a0d242f4a01ab73cb4ef187c3`、別枝 `aibf-audit-20261130` tipは `9d8c44308c0799571e99b783997457dfb8840329`。したがってclarify返却02末尾の「項目4は未取得」という行は古く誤った残存行で、本文の確認済み記載が現行refと一致する。一方、同じ返却本文と未取得一覧の記録矛盾は作成側が訂正するまで未解消として残す。今回実読した5部門返却にこの項目4を未取得と再主張する記載は見当たらない。16–50/COREに出る `4f72bab…` は固定された過去snapshotの参照であり、clarify返却02の誤った未取得行を裏付けるものではない。部門返却側に追加修正は不要。
 
 ### 集約状態と残件
+Warning: truncated output (original token count: 8921)
+Total output lines: 138
+
 
 fetchで `codex/build-out@8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce` を確認したが、構築側は別件実行中との指示に従い集約ファイルを開かず、内容検証・更新をしていない。**巡回129の5部門検証結果はbuild-outへ未集約**であり、先端の存在を集約反映の証拠にしない。
 
@@ -234,57 +437,7 @@ STOP/HOLD50維持。対外送信、定期job変更/新規作成、チェック�
 | 事業16–50 `703098b…` → `908191163b20968000e53685aed1178c78c6254f` | `codex/returns/businesses-16-50.md` (`ec3b94d3d38293a4ff24389709a15943c4685104`) | **一致（時点付きの自己点検）／後続HQ所見の追記が必要**。差分はc75→703追加分を、HQ@1aa・@0abの対象範囲と照合し、原票未取得を維持する記録。22:50:54のcommit時点でHQ巡回129が703追補を検証していないとの説明は正しい。後続HQ@55bb巡回130は703を対象に、旧HQ参照の更新が必要と判定した。返却の履歴記述を誤りとはしないが、現況欄には55bbの確認結果を追記する必要がある。特別5件の原票・owner/claimは未取得。 |
 | 事業51–100 `95e3bb9…` → `923f2113ee3ce78599c24e2bbedb87c63a8050fb` | `codex/returns/businesses-51-100.md` (`0f71a64fa31e32202d80e65441109c22a09e5905`) | **一致（時点付き自己点検）／後続HQ所見の追記が必要**。差分はd9c269に対する巡回129の限定判定と、95e3bb9の追加27行を分け、4 overlay原本・履歴・owner/job receipt等を未取得にしている。22:50:20のcommit時点で95e3bb9の27行をHQが未確認という記載は正しい。後続HQ@55bb巡回130は95e3bb9の追加内容を確認し、HQ参照先端の更新が必要と判定した。現況追記が必要だが、旧記録の検証範囲の説明は保持できる。 |
 | 商業 `3abe0bd…` → `a5f2d45bbf1ff4891707a0f14ad179a588052713` | `codex/returns/commercial-execution.md` (`cb0b133008c0b0d2a00f5d07183d527d3fe34906`); `codex/returns/commercial-owner-handoff.md` (`15fcda444ce880730b6eb8691593ec02648287df`); `divisions/commercial-execution.md` (`0f701eb63afe6f7c32142b6eec55dfb3a671d313`) | **修正済み（一致）**。修正前b963のhandoff (`b9af9d04…`) ではフォームURL refが8d59、同じ行のcommit表示がe33だった。修正後a5fのhandoffはURL/refとも `codex/build-out@8d59eab…`、blob `274cbb1…` に統一。指定2refで当該フォームpathをGit tree照合し、e33と8d59のblobはいずれも `274cbb1d3a272bfb36a1714e341632c129e51793` と確認した。8d59のフォーム本文も実読し、候補dashboard・照合日未取得の留保を確認。FINAL-v2は集約本文を開かず、tree上のblob ID `6ee9613…` のみ照合。よって前回の参照不一致は解消、集約内容は未検証のまま。正規tracker/owner/照合日は未取得。 |
-| CORE `ac94f231…` → `55147ca15afe43a136daddb05aff928368d2c8b6` | `codex/returns/core.md` (`3ea3258990344e85629e943e3f2a4b7049b6854b`); `02-改訂版-HQ受入チェックリスト.md` (`449187aaddcec09a88c8cedcc52e3bafaf05df54`); `07-HQ最終確認表-群1-7-10.csv` (`17fdc894719dcafd89f614b9fe8736c00b5e48a4`) | **一致（様式訂正、証拠ゲート維持）**。群7 checklistはlocal full-hash reportと対象hashの独立確認を分け、許可済み原bytesまたは同一rev3/full-hashを結ぶ信頼できるattestationを条件とし、両方なければ`received-unverified`/CMD1020 BLOCKED。これは同treeのoperator-pack要件およびalignment記録の選択肢と整合する。07 CSVを実CSV parseし、header 25列・9データ行が全て25列、`intake_status` が全行`not retrieved`、private evidence referenceは空欄と確認。ac94版では`not retrieved`やnotesが誤列に入っていたが55147版では各列に再配置されている。原票受領・PASSは発生していない。HQ@55bbが検証したのはac94までであり、今回の55147追加分は今回初めて独立確認した。 |
-
-COREの原典照合に使ったのは送付セット内のoperator pack、改訂受入checklist、alignment差分記録と07様式。原票11群の実データは今回も取得していない。build-out集約内のCORE状況は開いておらず、独立照合していない。
-
-### clarify-unknowns項目4
-
-取得したclarify先端 `d07cf330…` の `codex/returns/02-history-jobs-cmd1020.md` を実読。本文の項目4は `aibf-handoff-20261127` tipと別のaudit branch tipを確認済みとしている一方、本文に「未取得なし」を置いた後の末尾リストには「4: branch名と4f72babがtipか」が残る。従って「tip事実確認済み」と「返却内の古い未取得行が未訂正」を別々に維持する。今回の部門差分に、項目4を再び未取得とする記載はない。1–15の訂正文案は未送信で、返却02自体も未修正。
-
-### build-out・境界
-
-build-out `8d59eab…` はSBN別件実行中の指示により、参照用フォーム以外の集約内容を読まず、集約反映の検証・更新をしていない。**巡回131の5部門差分・検証結果はbuild-outに未集約**。
-
-STOP/HOLD50維持。対外送信なし、定期job変更/新規作成なし、チェックリスト判定変更なし。未取得の原票、owner/claim、商業照合日は推測で補っていない。
-
-**やりのこしたことは？** 16–50・51–100の返却にHQ@55bbの確認範囲を時点付きで追記すること、clarify返却02末尾の項目4訂正、巡回131結果のbuild-out集約（SBN別件終了後）、Windows原票11群・job receipt/audit・現行owner/claim・商業照合日の証跡取得が残る。
-
-## 独立検証 — 巡回132（2026-12-02 JST）
-
-### 取得・範囲
-
-作業開始時に `git fetch origin` を実行し、事業1–15 `fc8035f580fe244a3f291a13de11049968a49831`、事業16–50 `007b978f1cb8e12b920356c6d850cd899cd8f025`、事業51–100 `1e598519bab2624f62f52f4af63219564b8ddcdd`、商業 `e4f531a0a9289c0fe1bb6dbe1c323a7ec50b506b`、CORE `7c283d22bd3418d94b72ad596a1b01fe3750d90e` を取得した。各対象の返却ファイルと前指定SHA以後の差分を実読し、以下のtree blobを `git rev-parse` で確認した。文書内の自己点検は文書記録の証拠として扱い、業務原票・実環境の証拠とは区別した。
-
-| 部門・今回対象 | 実読した返却ファイル（blob）・比較 | 結果（対象差分に限定） |
-|---|---|---|
-| 事業1–15 `fc8035f…` | `codex/returns/businesses-1-15.md` (`1b3a3b53244524d71a61574bb8fe7c2a48cce072`)、前返却 `bf6fc39…` から37行 | **一致（文書範囲）**。巡回131 HQ結果の反映、clarify02項目4、未取得と請求経路の記載を実読。tip確認済みの事実と返却02内の古い未取得行が残る矛盾を分け、項目5/6と業務原票を未取得としている。送信有無もGit証跡で確認できないという限定と整合する。B04/B06等のowner/claim、取引・提供原票を取得したとは記していない。 |
-| 事業16–50 `007b978…` | `codex/returns/businesses-16-50.md` (`4b58b7b4ea297a42e3b5d3f928d8c0126511de14`)、`90819116…` から34行を比較 | **一致（時点・範囲の訂正）**。908追記時点の「703差分はHQ対象外」は当時の記録として残し、HQ `55bb2d8…` 巡回130が `c75a9b4d…→703098b…` を後から確認した事実を追記している。今回の007bは908からの追加であり、HQ巡回130の対象外と明記。文書差分の確認をB20等の現行業務原典確認へ拡張せず、特別5件のowner/claim・原票未取得と請求文面未送信を維持している。依頼指定どおり、90819116以降は今回初めて対象化した。 |
-| 事業51–100 `1e59851…` | `codex/returns/businesses-51-100.md` (`5d51b1bc40b06dac6d5ff0baf429ad43efe87dba`)、`923f211…` から38行（本文では旧未取得説明を更新） | **一致（文書範囲）**。d9c269の請求・索引限定確認、95e3bb9の要更新、923f211の当時未検証という範囲を後続HQ巡回129/130の記録に合わせて区別し、923追記は従来検証外だったとする。B63/B86/B96/B97のowner・overlay原票、job receipt/audit、50件現況を未取得のまま残す。 |
-| 商業 `e4f531a…` | `codex/returns/commercial-execution.md` (`316c7d526f3952d5fac8f6cc4396f6efc5388b48`)。e4自身は80294d9を指す2行追加。親 `80294d93…` の追記を含む差分は `a5f2d45…` 比較で同返却blob `316c7d5…`、handoff `codex/returns/commercial-owner-handoff.md` (`80294d9…` blob `6d9ad930c29c846ca96df44e3f3fc93fa23d51c9`)、`divisions/commercial-execution.md` (`23bd07c7564b7813a659a6e4a79282fdda6130dd`) を実読。 | **一致（時点記録・参照整合）**。HQ `fe7a5a16…` は23:06:08 JST、商業の自己点検 `80294d9…` は23:08:38、e4は23:08:49。商業が「fe7a5a16を観測したが読んでいない」とする記録はこの順序と一致し、HQ fe7の巡回131対象はそれ以前の商業 `a5f2d45…` である。従ってfe7未読という明記は矛盾しない。なお前段 `55bb2d8…` は22:51:27、a5は22:52:19のため、55bbの「要再修正」は修正前状態の判定であり、巡回131の文書・参照確認は後続a5に対する限定確認。修正前後のhandoff比較ではbuild-out参照フォームのURL/ref不一致（URL 8d59、隣接commit表示e33）がa5で両方8d59へ揃い、フォームpath/blob `274cbb1d…` はe33/8d59の双方で同一。商業の参照訂正はGit tree上整合する。正規tracker、実owner、最新照合日は未取得。 |
-| CORE `7c283d2…` | `codex/returns/core.md` (`fa771f1fa38a3e5ea25dc0c4b6d3ea538913925e`)、`55147ca1…` から24行を比較。関連実ファイル: `codex/returns/core-windows-send-set/02-改訂版-HQ受入チェックリスト.md` (`449187aaddcec09a88c8cedcc52e3bafaf05df54`)、`01-windows-operator-pack.md` (`9123175be6729ba9072c14ee97a1dd14d8a4828c`)、`07-HQ最終確認表-群1-7-10.csv` (`17fdc894719dcafd89f614b9fe8736c00b5e48a4`)、`core-windows-send-set-alignment-diff-20261202.md` (`2d9ccbcdff30c2bec9cdb8e6f6069ba2339347bc`)。 | **一致（文書・様式の自己点検範囲）**。55147からの追加は、HQ `55bb2d8…` がdc45→ac94を限定確認し、55147以後はその対象外とする時点更新。群7の必須local hash reportと独立確認用bytes/attestationを区別し、未確認ならCMD1020 BLOCKEDを維持する説明はalignment記録と整合。07 CSVは記録上25列・9行、全行not retrieved、private evidence欄空であり、PASS/原票取得を主張しない。原票11群は未取得。 |
-
-### clarify返却02・項目4の分離記録
-
-取得した `codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8` の `codex/returns/02-history-jobs-cmd1020.md` (blob `5fdb5184cf707299728e1dd0c491df254c274f7a`) を実読した。項目4本文は `aibf-handoff-20261127` tip `4f72bab…` と別audit branch tipを確認済みとする一方、末尾未取得一覧に「4: branch名と4f72babがtipか」が残る。この旧行は未訂正で、返却内の記録矛盾は継続。各部門返却の記述はこの枝/tipの確認事実と文書矛盾を別々に扱い、項目4を再び事実未取得とはしていない。訂正実施、送信の有無は今回のGit資料からは確認できないため、いずれも推測しない。
-
-### 判定範囲・集約・残件
-
-本巡回は指定5部門返却とclarify02の文書/参照差分の独立検証であり、Drive等の現行原票、各owner/claim、job receipt/audit、商業最新照合日、Windows原票11群を取得したものではない。チェックリスト判定は変更していない。build-out集約は指示により対象外で、**巡回132の検証結果は未集約**。STOP/HOLD50維持、対外送信なし、定期jobの変更・新設なし。
-
-**やりのこしたことは？** clarify返却02項目4の古い末尾行を作成側が訂正すること、Windows原票11群と各部門の現owner/claim・job receipt/audit・商業の最新照合日を権威ある原典から取得して独立照合すること、巡回132結果を構築側で集約すること（今回対象外）が残る。
-
-## 独立検証 — 巡回134（2026-12-02 JST）
-
-### fetch・実読範囲
-
-作業開始時に `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行し、構築 `8c91268fa8c417a5cc5130ea5296cf2a88e4f052`、事業1–15 `1ffb5124bbb695123ccf9d168c0bcb9f43382194`、事業16–50 `698134f6371903f230b7f71aadb5aad4ec3b233b`、事業51–100 `0aa96a4e74daeb0b1306241da64982712dd490d8`、商業 `cb5e1836937054029ea1a549342d269b0e0089d2`、CORE `e1d19556742c535315827fb1ee661d49613b059b`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` を取得した。5部門はそれぞれ前指定SHAからの差分・引用先・未取得留保を実読。以下のblobは対象commitのtreeで確認した。
-
-| 対象 | 実読したファイル・blob | 独立検証結果 |
-|---|---|---|
-| 構築 `8c91268…` | `codex/returns/build-out/FINAL-v2.md` (`45c589a11c4bb0dd4d4807ee86c79664ef97e0ed`)、`codex/returns/build-out/checklist-proposal.md` (`790311dc81510b298dcab744117abbbc7cf6b440`)、`codex/sessions/registry.md` (`b1c480f507c3552333034abc4df09bc381be3840`)、`operations/stability-ledger.md` (`6b9e9fe970734f15917ba2a8dc7bf4349c81efbc`) | **前回の集約指摘は後続8c91268の範囲で解消。** 前回5c325dbのHQ行がfe7a5a16に留まっていた点に対し、後続8cはHQ `10f6ea4…` とそのblob `8a135eee34e1da72d1f6dc3533d4107f63154c7d` を含む巡回133スナップショットを記録。5部門の巡回133対象SHA/blobも同treeと実物が一致する。registryの取得記録は23:27 JST、列挙された対象commitは最も後のHQ `10f6ea4…` でも23:19:50 JSTで、記録された取得時点より前。前回5cの歴史的記載自体は変わらないが、その後の集約でHQ巡回132が反映された。8cは23:32:10 JSTのcommitであり、今回の巡回134対象commitは23:28以降（商業cb5eは23:34:52）に作成されたため、8cに含まれないことはその記録カットと整合する。チェックリストproposalの20項目状態はfeat本体の表と全項目一致（02/19=PASS、他18も一致）。ジョブ観測の数値・run IDはFINAL-v2と安定台帳の内部記載間で整合するが、今回のライブpeekで再観測した証拠ではない。従って前回指摘の解消は8cの23:27スナップショットまでに限り、今回の巡回134結果はbuild-outに追記せず**未集約**とする。 |
-| 事業1–15 `1ffb512…` | `codex/returns/businesses-1-15.md` (`33941e670aaa082782be66586bbb811115d79140`)、`881ca6c…` 以降35行 | **一致（文書差分・範囲留保）**。HQ `10f6ea4…` が881ca6の親fc8035までを確認したという区分、clarify02項目4のtip事実と文書矛盾の分離、B04/B06・項目5/6の原票未取得を正確に反映。HQ所見を今回の1ffb追加へ延長していない。 |
-| 事業16–50 `698134f…` | `codex/returns/businesses-16-50.md` (`3473762bc7d02edd0897db1fa449c5d49a8dcb8d`)、`994cea0…` 以降31行 | **一致（文書範囲・原票未取得）**。HQ `10f6ea4…` の巡回132対象は007bまでで、現行994ceaの追加は未検証という説明が前回HQ記録と一致。MASTER v42/v79/v87の記述は当部門返却内の記載を照合したが、当HQ作業でDrive原本本文は再取得していない。従ってwriter、owner/claim、注文I/O、B41/B45の現在状態について外部原票まで確認済みとはしない。 |
+| CORE `ac94f231…` → `55147ca15afe43a136daddb05aff928368d2c8b6` | `codex/returns/core.md` (`3ea3258990344e85629e943e3f2a4b7049b6854b`); `02-改訂版-HQ受入チェックリスト.md` (`449187aaddcec09a88c8cedcc52e3bafaf05df54`); `07-HQ最終確認表-群1-7-10.csv` (`17fdc894719dcafd89f614b9fe8736c00b5e48a4`) | **一致（様式訂正、証拠ゲート維持）**。群7 checklistはlocal full-hash reportと対象hashの独立確認を分け、許可済み原bytesまたは同一rev3/full-hashを結ぶ信頼できるattestationを条件とし、両方なければ`received-unverified`/CMD1020 BLOCKED。これは同treeのoperator-pack要件およびalignment記録の選択肢と整合する。07 CSVを実CSV parseし、header 25列・9データ行が全て25列、`intake_status` が全行`not retrieved`、private…2921 tokens truncated…原票未取得）**。HQ `10f6ea4…` の巡回132対象は007bまでで、現行994ceaの追加は未検証という説明が前回HQ記録と一致。MASTER v42/v79/v87の記述は当部門返却内の記載を照合したが、当HQ作業でDrive原本本文は再取得していない。従ってwriter、owner/claim、注文I/O、B41/B45の現在状態について外部原票まで確認済みとはしない。 |
 | 事業51–100 `0aa96a4…` | `codex/returns/businesses-51-100.md` (`614485bcd84f4e3aedc2c9e8a0f9f832501b953b`)、`aa6b455…` 以降43行 | **一致（HQ範囲の訂正・留保）**。巡回134返却はHQ巡回132が1e598を文書範囲で確認した事実を保持し、aa6b455以後の差分を当時未検証と分ける。HQ巡回133後の追加も新たに未検証としている。B63/B86/B96/B97のoverlay原本・履歴・適用判断、現owner/claim、50事業の現況は未取得のまま。 |
 | 商業 `cb5e183…` | `codex/returns/commercial-execution.md` (`75b8677f1c033d25358ec766cd4c816f4f0b1d93`) | **一致（commit参照の修正）**。変更は巡回133追記の初回commit SHA `95fe871133b6f94381a3dc4b5c650dec59cc648c` を1行記録するもの。対象commitの履歴で95fe871が祖先にあり、同一返却ファイルの巡回133節を含む。正規tracker、named owner、最新照合日は従来どおり未取得。 |
 | CORE `e1d1955…` | `codex/returns/core.md` (`cce4e7d05d6f9059c9e8c69d04992bb33951d8a1`) | **一致（手順・様式の再点検記録）**。返却差分はHQ巡回132の範囲を55147caまでと区切り、9f87cc以降をHQ未検証とする。参照されたCORE手順・checklist・CSVのblobは前回照合値と一致。Windows原票11群は未取得、CMD1020 BLOCKED、PASS格上げなし。現owner/claimとjob receipt/auditの実取得とはしていない。 |
