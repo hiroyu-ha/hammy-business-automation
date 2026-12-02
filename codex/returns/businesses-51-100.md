@@ -230,11 +230,11 @@ STOP and Commercial HOLD50 remain unchanged. Current B73 spec/owner/claim/source
 
 ### FINAL-v2未取得項目との突合・請求優先順位
 
-比較基準は、作業中の更新差分を確認した最新 `origin/codex/build-out@c9f471bcac4e44da518d3a338807b27f188b3f7b` の `codex/returns/build-out/FINAL-v2.md` およびchecklist proposalです。優先順位は、記録特定性・外部依存数・時間依存性からみた閉鎖までの距離です。実作業時間の見積りではありません。
+比較基準は、作業中の更新差分を確認した最新 `origin/codex/build-out@c9f471bcac4e44da518d3a338807b27f188b3f7b` の `codex/returns/build-out/FINAL-v2.md` およびchecklist proposalです。優先順位は、記録特定性・外部依存数・時間依存性からみた閉鎖までの距離です。実作業時間の見積りではありません。 **次の表は巡回122修正前の時点を記録する履歴**です。jobの現行請求文は後段の改訂版に従い、latest overlay版の未確定4事業は巡回122節に明記しました。
 
 | 優先 | FINAL-v2の51–100関連未取得項目 | 今回パックとの一致/不一致 | 次の請求先と残る距離 |
 |---:|---|---|---|
-| 1 | 未取得#3: 既存7 jobの配達receipt・設定監査履歴（51–100 jobを含む） | **部分一致。** 既存返却は最新run/payload・receipt不足を記録するが、今回の50事業別原典パックに7 jobのexact ID別receiptと設定変更監査ログの依頼行はない。run完了は受領証明ではない。 | HQ/job-system管理者へ既存7 IDをread-onlyで照合し、state・送達status/time/receipt IDと設定監査履歴を返却依頼。既知IDに対する一回の管理画面照会が主な未作業。設定変更・再送はしない。 |
+| 1 | 未取得#3: 複数ライン横断の既存7 job全体の配達receipt・設定監査履歴（そのうち1件が51–100） | **部分一致。** 既存返却は最新run/payload・receipt不足を記録するが、今回の50事業別原典パックに7 jobのexact ID別receiptと設定変更監査ログの依頼行はない。run完了は受領証明ではない。 | HQ/job-system管理者へ既存7 IDをread-onlyで照合し、state・送達status/time/receipt IDと設定監査履歴を返却依頼。既知IDに対する一回の管理画面照会が主な未作業。設定変更・再送はしない。 |
 | 2 | 未取得#1: 現行owner/claimと正規I/O。51–100側はB73現状 | **一致（請求項目）。** B73節はowner custodian・仕様owner・adapter maintainer・claim approver・QA/operatorの分担、旧新OAS/refs/hash/claim/承認/隔離I/Oを特定。**未一致（受領証拠）。** どの現行原票もまだ返却されていない。 | まず台帳custodianに責任者と正規記録場所を解決依頼、次に現行owner/approverから同一版証拠一式を受領。複数記録の版結合と隔離検収が残るためjob receiptより距離が長い。 |
 | 3 | 現行チェックリストitem 08: 51–100を含む全事業で最新進捗・確認日・source・next actionが揃った記録 | **不一致（パック＝請求仕様、item 08＝全件の最新原典）。** 50行表と今回の請求列はあるものの、v81 JSONのas-of日付とmaster追記に基づく進捗indexは、現行の全事業主張と確認日の原典を置換しない。build-out最新proposalはNot retrievedを維持。 | 50事業の既存owner/正規台帳custodianが、各stable keyに対応する最新status・確認日・原典ID/版・次操作/責任者を返す。B73行は上記仕様owner経路を使う。50件分のcurrent-source照合が必要で、単一receiptより依存範囲が広い。 |
 | 4 | checklist item 18 / 部門往復試験: 51–100のsource retrieval・isolated run・repo save・re-retrieval | **不一致。** 今回は読取資料と請求パックを返却しただけで、owner許可下の隔離往復・保存・再取得証跡は作っていない。 | 51–100実行環境の権限ownerが、承認済みテストデータで往復記録を実行・返却。これはB73資料受領後も別の部門環境外部行為。 |
@@ -347,7 +347,7 @@ FINAL-v2の#1/#3/#5/#7、最新proposalのitem 08、checklist item18は今回の
 - **未到達:** v81行/v68/v53参照まで。実環境・現行版の原票未取得。
 
 #### 事業63 — Markdownから業務資料への変換サービス
-- **所在・特定キー:** JSON行63、補足overlay v69 [参照](https://drive.google.com/file/d/1NyRp4oLd9PmtChT7rW7jkFmw3YDvrgvz/view)、v78 [参照](https://drive.google.com/file/d/1kq7ZMbrQQ15y-wjFdes0fRkq0Aa8FQAI/view)。元資料/権利とdoc_convert v2の保管先未記載。
+- **所在・特定キー:** JSON行63、補足overlay v69 [参照](https://drive.google.com/file/d/1NyRp4oLd9PmtChT7rW7jkFmw3YDvrgvz/view)、v78 [参照](https://drive.google.com/file/d/1kq7ZMbrQQ15y-wjFdes0fRkq0Aa8FQAI/view)。元資料/権利とdoc_convert v2の保管先未記載。**HQ巡回122照合:** これらは補足参照であり、v81 JSONのlatest_applicable_overlay版を個票から確定できない。latest版は未確定。
 - **持ち主:** 現行owner/doc_convert owner、元資料権利保管者（氏名未取得）。
 - **請求文面:** 「事業63の現行owner/doc_convert owner様へ。利用権と版/hashが確認できる元資料1件、doc_convert v2の現行版、独立期待値、生成出力の受入記録を同じキーで提示してください。完成品質を合わせた残手動時間と追加QAの増分価値、claim、記録ID/版、確認日もお願いします。資料本文は非公開経路のみで扱い、repoへ複写しないでください。」
 - **全行共通の必須照会:** 【全行必須の転送追記】ご回答時点の最新status/進捗、最後に一次原票を確認した日時と確認者、現行一次原典の正式システム/保管先・path/URL・stable key/record ID・版/hash・更新日時、次アクションと担当をお知らせください。現owner/claim責任者の氏名または業務アカウント、役割、権限根拠、正規原票へのアクセス先も提示してください。現行台帳から特定できない場合は推測せず「未取得」とし、HQ/事業台帳custodianが照会した台帳名・検索範囲・照会日・未到達経路/理由と、次に回答すべき権限者の役割を返してください。原票本文や顧客/個人/案件値は公開repoへ複写せず、承認済み非公開の読み取り専用経路を使用してください。
@@ -508,7 +508,7 @@ FINAL-v2の#1/#3/#5/#7、最新proposalのitem 08、checklist item18は今回の
 - **未到達:** JSON行とv77のsource keyを確認。承認原票・PPTX・QA記録に未到達。
 
 #### 事業86 — アプリストア掲載文の多言語生成
-- **所在・特定キー:** JSON行86、監査 `audit86_v40`（行のsource ID）。権利ある掲載文/承認事実原票locator未記載。
+- **所在・特定キー:** JSON行86、監査 `audit86_v40`（行のsource ID）。権利ある掲載文/承認事実原票locator未記載。**HQ巡回122照合:** 監査source IDのみではv81 JSONのlatest_applicable_overlay版を確定できない。latest版は未確定。
 - **持ち主:** 現行owner、アプリpublisher/承認者、独立意味レビュー担当（氏名未取得）。
 - **請求文面:** 「事業86のowner/publisher様へ。権利が確認できる掲載文・locale・版と承認済み事実宣言の原票IDを提示してください。本文と事実宣言の矛盾（記録上の『最大100件』対10件の例を含む）が素朴検査を通過しないか、本文から独立抽出し根拠付きで確認したレビュー票、実store取込/審査の記録、現claim、同品質レビュー時間、実支払のstatus-only根拠、確認日をお願いします。顧客/アプリ非公開原文を公開repoへ置かないでください。」
 - **全行共通の必須照会:** 【全行必須の転送追記】ご回答時点の最新status/進捗、最後に一次原票を確認した日時と確認者、現行一次原典の正式システム/保管先・path/URL・stable key/record ID・版/hash・更新日時、次アクションと担当をお知らせください。現owner/claim責任者の氏名または業務アカウント、役割、権限根拠、正規原票へのアクセス先も提示してください。現行台帳から特定できない場合は推測せず「未取得」とし、HQ/事業台帳custodianが照会した台帳名・検索範囲・照会日・未到達経路/理由と、次に回答すべき権限者の役割を返してください。原票本文や顧客/個人/案件値は公開repoへ複写せず、承認済み非公開の読み取り専用経路を使用してください。
@@ -578,14 +578,14 @@ FINAL-v2の#1/#3/#5/#7、最新proposalのitem 08、checklist item18は今回の
 - **未到達:** JSON/v78/v80参照まで。購入/配信/ライブ変換原票未取得。
 
 #### 事業96 — AIエージェント用テストデータ生成
-- **所在・特定キー:** JSON行96、監査 `audit96_v26`、queue v34。実行イベント原票locator未記載。
+- **所在・特定キー:** JSON行96、監査 `audit96_v26`、queue v34。実行イベント原票locator未記載。**HQ巡回122照合:** 監査/queueの参照は記録するが、v81 JSONのlatest_applicable_overlay版との対応は個票から確定できない。latest版は未確定。
 - **持ち主:** 現行owner、実行環境/イベントログ保管者、独立受入者（氏名未取得）。
 - **請求文面:** 「事業96の現行owner/実行環境owner様へ。権利が確認できる正規実行イベント原票と独立期待系列のrecord ID/版を提示してください。並列・再試行・障害復旧・許可境界の結果、外部agent実行の有無、既存79/67との同等性、別担当の受入記録を1つのrun keyに結び付けてください。実行していない事象は未実施のまま記載し、支払理由/人手時間/claim/確認日をstatus-onlyで添えてください。新しい実行や外部送信は依頼しません。」
 - **全行共通の必須照会:** 【全行必須の転送追記】ご回答時点の最新status/進捗、最後に一次原票を確認した日時と確認者、現行一次原典の正式システム/保管先・path/URL・stable key/record ID・版/hash・更新日時、次アクションと担当をお知らせください。現owner/claim責任者の氏名または業務アカウント、役割、権限根拠、正規原票へのアクセス先も提示してください。現行台帳から特定できない場合は推測せず「未取得」とし、HQ/事業台帳custodianが照会した台帳名・検索範囲・照会日・未到達経路/理由と、次に回答すべき権限者の役割を返してください。原票本文や顧客/個人/案件値は公開repoへ複写せず、承認済み非公開の読み取り専用経路を使用してください。
 - **未到達:** JSON/audit26/queueまで。実run原票・owner受入未取得。
 
 #### 事業97 — HTMLメールの端末別表示チェック
-- **所在・特定キー:** JSON行97、id97_current_private/root_acceptance等の行source IDs、候補hash/42例の返却記録。実メール端末の原票未記載。
+- **所在・特定キー:** JSON行97、id97_current_private/root_acceptance等の行source IDs、候補hash/42例の返却記録。実メール端末の原票未記載。**HQ巡回122照合:** これらのsource IDには版番号が明示されず、v81 JSONのlatest_applicable_overlay版を個票から確定できない。latest版は未確定。
 - **持ち主:** 現行J/70/62/100 owner、メール端末環境owner（氏名未取得）。
 - **請求文面:** 「事業97の現行owner/端末環境owner様へ。既存root受入候補hashと42例の証跡を現地J/70/62/100の版/claimへ照合した記録IDを提示してください。架空HTML試験と実端末観測を分け、実機/端末・版・theme、link到達、実template展開、OEM/API権利と費用、国内支払/同品質時間の既存証拠をstatus-onlyで示してください。REAL_CLIENT_UNVERIFIED等の限界を保ち、送信や端末試験を新たに実施せず、顧客メール内容は公開repoへ載せないでください。」
 - **全行共通の必須照会:** 【全行必須の転送追記】ご回答時点の最新status/進捗、最後に一次原票を確認した日時と確認者、現行一次原典の正式システム/保管先・path/URL・stable key/record ID・版/hash・更新日時、次アクションと担当をお知らせください。現owner/claim責任者の氏名または業務アカウント、役割、権限根拠、正規原票へのアクセス先も提示してください。現行台帳から特定できない場合は推測せず「未取得」とし、HQ/事業台帳custodianが照会した台帳名・検索範囲・照会日・未到達経路/理由と、次に回答すべき権限者の役割を返してください。原票本文や顧客/個人/案件値は公開repoへ複写せず、承認済み非公開の読み取り専用経路を使用してください。
@@ -622,11 +622,11 @@ FINAL-v2の#1/#3/#5/#7、最新proposalのitem 08、checklist item18は今回の
 - **必要原典:** 11記録群それぞれの原票ID/path、取得日時・run/cycle、完全hash、実行者/権限、許諾範囲、未取得理由。記録群の対応表と読み取り専用のaudit/export。
 - **依頼文面:** 「Windows運用責任者/端末管理台帳custodian様へ。`operations/windows-operator-pack.md` に列挙された11記録群について、既存の実行・監査原票だけを読み取り専用で照合し、各群の正式システム名、正規path/URL、record ID、取得日時、run/cycle、完全hash、実行者roleと権限根拠、status、未取得の場合の検索範囲・照会日・理由を一覧で返してください。新たな実行・設定変更は依頼していません。非公開端末情報や認証情報はrepoに記載せず、公開返却は参照ID/hashとstatus-onlyにしてください。」
 
-#### #3 既存7 jobのdelivery receipt・設定監査
-- **確認できる所在:** `codex/returns/build-out/jobs-dossier.md`、`operations/stability-ledger.md`。51–100群の既知job IDは `6b05b6cd1e708191a9afb52a252cdfbe`。最新build-out FINAL-v2（`origin/codex/build-out@2b3a9d9f44548fdf45d7ed7ceb512c61014fcee4`）が引用する2026-12-02 20:45 JST観測では7件中6 enabled/1 disabled、各IDの最新表示run/result IDは一致、deliveryは7件unknown。peekは最新runのみで全発火を網羅しない。個別管理UIのURL、7 jobのID対応、配達receipt・設定auditは未取得。
-- **請求先:** job管理UI custodian / scheduler administrator（人名・権限者・UI locator未取得。HQ運用台帳custodianへ照会）。
-- **必要原典:** 既存7 jobのstable ID、対象run ID、配達status/time/receiptまたはmessage ID、宛先種別（値は伏せる）、失敗/再送履歴、現設定の監査記録と確認日時。peek/run/payloadはreceiptの代替にしない。
-- **依頼文面:** 「HQ運用台帳custodian様、job管理UI custodian様へ。`codex/returns/build-out/jobs-dossier.md` と `operations/stability-ledger.md` の参照を起点に、既存51–100 job群（既知ID `6b05b6cd1e708191a9afb52a252cdfbe`）に属する7 jobを管理台帳から特定し、各job/runのstable ID、配達結果・時刻・receipt/message ID、失敗/再送状態、現在設定のread-only audit record ID/版/確認日時を返してください。管理UIの正規locatorと回答担当roleも示し、見つからない記録は検索範囲・照会日・理由を記載してください。設定変更、新規job作成、手動再送は依頼していません。宛先やpayload等の非公開値は返却repoへ出さず、status-onlyでお願いします。」
+#### #3 既存jobのdelivery receipt・設定監査
+- **確認できる所在:** `codex/returns/build-out/jobs-dossier.md`、`operations/stability-ledger.md`。当該一覧には複数ラインの既存jobが7件記載されています。ID `6b05b6cd1e708191a9afb52a252cdfbe` はそのうち「51–100 autonomous research」の1件です。最新build-out FINAL-v2（`origin/codex/build-out@3270fc8b95e0153e713a63d229e5a8f4799c2908`）が引用する2026-12-02 20:45 JST観測では7件全体で6 enabled/1 disabled、各IDの最新表示run/result IDは一致、deliveryは7件unknown。peekは最新runのみで全発火を網羅しません。個別管理UIのURL、当該jobの配達receipt・設定auditは未取得。
+- **請求先:** HQ運用台帳custodianおよび当該51–100 jobのjob管理UI custodian / scheduler administrator（人名・権限者・UI locator未取得。HQ運用台帳custodian経由で特定）。7件全体の横断照会先を意味しません。
+- **必要原典:** 51–100 autonomous researchのstable job ID、対象run ID、配達status/time/receiptまたはmessage ID、失敗/再送履歴、現設定のread-only audit record ID/版/確認日時。peek/run/payloadはreceiptの代替にしない。
+- **依頼文面:** 「HQ運用台帳custodian様、51–100 autonomous research（既知ID `6b05b6cd1e708191a9afb52a252cdfbe`）のjob管理UI custodian様へ。`codex/returns/build-out/jobs-dossier.md` と `operations/stability-ledger.md` の該当1件を起点に、このjobだけについて、stable job ID、既存run IDごとの配達結果・時刻・receipt/message ID、失敗/再送状態、現在設定のread-only audit record ID/版/確認日時を返してください。管理UIの正規locatorと回答担当roleも示し、見つからない記録は検索範囲・照会日・理由を記載してください。これは複数ラインにまたがる既存7 job全体の請求ではありません。設定変更、新規job作成、手動再送は依頼していません。宛先やpayload等の非公開値は返却repoへ出さず、status-onlyでお願いします。」
 
 #### #4 Commercial tracker最新照合日（status-only）
 - **確認できる所在:** Drive追跡表の名称 `事業進捗ダッシュボード`。シート/タブ/セル、正規URL、現ownerは未取得。HOLD50の範囲を維持。
@@ -642,9 +642,9 @@ FINAL-v2の#1/#3/#5/#7、最新proposalのitem 08、checklist item18は今回の
 
 #### #6 下流処理の独立重複照合
 - **確認できる所在:** job一覧は `codex/returns/build-out/jobs-dossier.md`。下流の実書込先一覧、各システムの監査画面/path、run-to-business-key mapは未取得。
-- **請求先:** まずjob管理者に既存設定から書込先をread-only特定してもらい、次に各書込先のaudit custodianへ照会（担当者未取得）。
-- **必要原典:** job/run ID、stable business keyまたはidempotency key、適用時刻、書込先audit record ID、duplicate/reject結果、独立照合者/日時。本文データや顧客値は不要。
-- **依頼文面:** 「job管理者様へ。既存51–100 jobの設定/履歴を読み取り専用で確認し、実際の下流書込先システムとそのcustodian role、正規audit locatorを一覧化してください。その後、各書込先custodian様には、既存run IDとstable business key/idempotency key、適用時刻、audit record ID、duplicate/reject結果、独立確認者role/日時を対応付けたstatus-only記録をご提示願います。新規書込・再実行は依頼していません。未特定の書込先や証跡は未取得として理由を添えてください。」
+- **請求先:** まず当該51–100 jobの管理者に既存設定から書込先をread-only特定してもらい、次に書込先audit custodianへ照会（担当者未取得）。
+- **必要原典:** 当該job/run ID、stable business keyまたはidempotency key、適用時刻、書込先audit record ID、duplicate/reject結果、独立照合者/日時。本文データや顧客値は不要。
+- **依頼文面:** 「当該51–100 jobの管理者様へ。job ID `6b05b6cd1e708191a9afb52a252cdfbe` の既存設定/履歴を読み取り専用で確認し、実際の下流書込先システムとそのcustodian role、正規audit locatorを特定してください。その後、当該書込先custodian様には、このjobの既存run IDとstable business key/idempotency key、適用時刻、audit record ID、duplicate/reject結果、独立確認者role/日時を対応付けたstatus-only記録をご提示願います。新規書込・再実行は依頼していません。未特定の書込先や証跡は未取得として理由を添えてください。」
 
 #### #7 後継HQ受入・lane switch・old-chat保全
 - **確認できる所在:** `codex/returns/hq.md` はHQ返却のrepo記録。後継受入・lane switchの認証済み記録システム、旧chat保管庫path、各custodianは未取得。
@@ -666,11 +666,11 @@ FINAL-v2の#1/#3/#5/#7、最新proposalのitem 08、checklist item18は今回の
 
 ### FINAL-v2/チェックリストとの突合と次請求
 
-以下の表は今回の修正前時点のcrosswalkで、後続の修正内容を反映していない履歴です。表中の「未収載」「不足」はその時点の判定であり、現在の依頼文面は直前の「横断未取得項目の完結請求文面」に追加しています。今回の比較基準はbuild-out `FINAL-v2.md` の `origin/codex/build-out@2b3a9d9f44548fdf45d7ed7ceb512c61014fcee4` です。
+以下の表は今回の修正前時点のcrosswalkで、後続の修正内容を反映していない履歴です。表中の「未収載」「不足」はその時点の判定であり、現在の依頼文面は直前の「横断未取得項目の完結請求文面」に追加しています。今回の比較基準はbuild-out `FINAL-v2.md` の `origin/codex/build-out@3270fc8b95e0153e713a63d229e5a8f4799c2908` です。
 
 | 優先 | 未取得項目 | この最終パックとの一致/差分 | 残る請求先・閉じるまでの距離 |
 |---:|---|---|---|
-| 1 | #3 既存7 jobの配達receipt/設定監査 | **一致しない**（50事業パックにjob管理面の具体的照会は含まない）。51–100既存job ID `6b05b6cd1e708191a9afb52a252cdfbe` のrun/payload記録はreceipt/受領証明でない。 | HQ/job管理者から既存IDの配達詳細（status/time/receipt/message ID）と設定auditをread-onlyで取得。容易に照会可能だが、まだ証拠なし。設定変更/再送なし。 |
+| 1 | #3 複数ライン横断の既存7 jobの配達receipt/設定監査 | **一致しない**（50事業パックにjob管理面の具体的照会は含まない）。51–100側の単一job ID `6b05b6cd1e708191a9afb52a252cdfbe` のrun/payload記録はreceipt/受領証明でない。 | HQ/job管理者から既存IDの配達詳細（status/time/receipt/message ID）と設定auditをread-onlyで取得。容易に照会可能だが、まだ証拠なし。設定変更/再送なし。 |
 | 2 | #1 B73現owner/claim/正規I/O（51–100対象） | **依頼先/項目一致、受領証拠なし。** B73専用依頼に現行仕様/ref/adapter/owner/claim/承認/隔離I/Oを含めた。 | 台帳custodianが現ownerと非公開locatorを解決→仕様/adapter/claim/承認者から版を揃えた原票受領→隔離I/O照合。複数owner/記録の依存がありreceiptより遠い。 |
 | 3 | checklist item 08: 50事業の最新進捗/確認日/source/next action | **パックは請求条件を用意、根拠は不一致/未充足。** JSONは2026-11-28 as-of、追記は時点を示すだけで各事業現況の照合原票ではない。item 08はNot retrieved。 | 各行の現owner/台帳custodianから最新status・確認日・source正式ID/版・次操作/責任者を50件分受領し、個別裏取り。距離は広い。 |
 | 4 | #7 下流の独立重複照合 | **未収載。** 事業別packでは既存job runと権威ある書込先のaudit結合を取得しない。 | job managerと各下流書込先custodianがrun ID・安定業務ID/idempotency key・適用時刻・duplicate/rejectを結んだstatus-only証拠を返却。receiptだけでは閉じない。 |
@@ -721,6 +721,14 @@ FINAL-v2の#1/#3/#5/#7、最新proposalのitem 08、checklist item18は今回の
 
 この点検で記録した不足の検討・修正は次の指示待ちです。今回は差分の追記だけで、上記の既存請求パック行、文面、crosswalk、HOLDの状態は変更していません。STOP/HOLD50維持、定期job変更・新規作成なし、対外送信なし。認証情報・個人情報・顧客の非公開情報を追加せず、証跡のない移行済み/完了認定もしていません。
 
+
+## 巡回122 — HQ再検証指摘の修正（2026-12-02 JST）
+
+HQ返却 `codex/hq-return@9af1c3dd44f11d2cfac5a1a7592dcb26465c4e0f` の「独立検証 — 事業51–100新返却」と後続再照合を実読しました。HQは、請求文にある「51–100 job群に属する7 job」という記述が複数ラインのjob一覧と51–100の単一job IDを誤って結合していると指摘しました。返却の#3請求は対象を `51–100 autonomous research` の1件（job ID `6b05b6cd1e708191a9afb52a252cdfbe`）に限定し、7 job全体を請求する文面ではないと明記しました。7件全体のdelivery観測（6 enabled/1 disabled、全7件delivery unknown）は集約観測としてのみ記し、当該1件のreceipt/auditは未取得です。
+
+HQ照合では、v81 JSONの `latest_applicable_overlay.version` と個票の明示的なoverlay版記載が46/50で一致。残る **B63・B86・B96・B97** は個票に記載された補足overlay/監査/queue/source IDだけではlatest overlay版を確定できないため、各票にlatest版「未確定」の注記を追加しました。ID・参照はHQ返却の範囲で記録し、版番号や対応関係を推測していません。50件全件のoverlay本文/履歴版の独立再読を意味せず、これら4件のlatest overlay版は引き続き未確定です。
+
+変更は返却本文と請求文のみです。依頼文面は未送信、job設定変更・新規作成・手動再送なし、STOP/HOLD50維持です。
 
 ## HQ独立検証後の請求パック修正（2026-12-02 JST）
 
