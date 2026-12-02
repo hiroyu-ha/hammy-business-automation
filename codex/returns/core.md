@@ -421,3 +421,35 @@ STOP/HOLD50維持。実機操作、job変更・新設・再送、対外送信な
 Windows原票11群は未取得、CMD1020 BLOCKED、PASS格上げなし。HQ巡回134も、現owner/claim、実業務原票、job live state、delivery receipt/設定auditを今回取得していないと明記している。現build-outのjobs dossierは時点付きread-only記録であり、現在の管理画面・recipient receipt・監査履歴の再確認ではない。STOP/HOLD50維持、実機操作、対外送信、job変更・新設・再有効化・再送なし。
 
 やりのこしたことは？ HQ検証済み上限 `e1d1955…` より後のCORE追記を独立検証すること、Windows原票11群の私有受領後に手順どおり照合すること、現owner/claimと7既存jobのreceipt/auditを認可済み権威sourceでread-only確認することが残る。build-outの巡回134集約は `e1d1955…`/`58f78df…` のcutoffであり、今回CORE `3ed93c7…` とHQ `ed372ac…` の反映有無は別途確認が必要。
+
+## 2026-12-03 — HQ巡回136反映・最新CORE範囲の自己点検（巡回137）
+
+### 取得・HQ原典の所見
+
+`git fetch origin refs/heads/codex/hq-return:refs/remotes/origin/codex/hq-return refs/heads/codex/core-return:refs/remotes/origin/codex/core-return refs/heads/codex/build-out:refs/remotes/origin/codex/build-out` を実行した。取得後のrefはHQ `af20cc66d140f05a5cf73b390bfbc9b14efe05e9`、CORE `47ff0ea6aa0e3a06aefbe0ebe0012826b27636ea`、build-out `63cd1cc475853e546adb5593caed299b5211f48b`。HQ返却 `codex/returns/hq.md` の全770行を実読し、巡回136節を確認した。なお依頼上の「巡回137」に対し、このHQ原典の最新節の表題は「巡回136」であるため、受け取った根拠の番号をそのまま記録する。
+
+HQ巡回136はCORE `3ed93c7df34e3e8ca1e229a07930dbb80c8fba6e` の `codex/returns/core.md` blob `ea6df4292578a854255ac76af4353beea37d0c31` と、52行の巡回135記録を対象に、文書・様式の自己点検として「一致」とした。11群の担当・取得経路一覧、群1/7/10のゲート、未取得/CMD1020 BLOCKEDの記載についての所見であり、Windows原票、live owner/claim、現在job状態の証拠ではない。
+
+### HQ検証済み範囲と未検証範囲
+
+HQが文書・様式上で独立確認したCORE範囲の上限は、従前の巡回134 `e1d1955…` から巡回136の `3ed93c7…` へ更新する。これは `3ed93c7…` のtree・対象記録までの検証である。HQ `af20cc66…` の巡回136節は、後続のCORE `47ff0ea6…` を確認対象としていないため、`3ed93c7…` の後から `47ff0ea6…`、および今回の追記はHQ未検証である。以下の様式照合は今回の部門内read-only自己点検であり、HQの独立判定を延長しない。
+
+HQ巡回136の記載ではbuild-out `9a6aeca…` の巡回134集約はHQ `58f78df…` / CORE `e1d1955…` のcutoff、巡回136結果は未集約と区別されている。今回fetchでbuild-out refが `63cd1cc…` へ進んだことは確認したが、その内容を今回のCORE/HQ巡回136の集約証拠として検査していない。従ってこの追記ではbuild-outへの集約有無を認定しない。
+
+### 受入手順・改訂様式の原典照合
+
+CORE `47ff0ea…` のtreeから、本部受入検証手順05、改訂checklist02、返却様式03、HQ受入記録様式04、最終確認表07、およびoperator pack 01を原文で照合した。各手順の11群別節は群1から11まであり、期待file/形式・hash/size・必須時刻とrun/cycle/execution情報・合格条件・`not retrieved`/未検証条件を記載している。checklistと手順の間に新たな矛盾は見つからない。具体的には、群1は承認済みprivate routeで原bytesを受けてから1fileずつHQ再hash、群3はnative `.evtx`を原票、`.clixml`を別hashのderivative、群7は現地rev3 hash記録と対象hashの独立証拠を区別し、群10はsnapshot/mapping/supporting sourceを別file行にする条件を再確認した。
+
+CSV parseの実測は03が31行（header+30 data）×23列、04が2行（header+1 data）×30列、07が10行（header+9 data）×25列で、全行の列幅はheaderと一致した。03/04/07の受入statusは全て `not retrieved`、07のprivate evidence referenceは空欄である。これは様式の状態の確認に限り、実原票が届いたことや受入判定を意味しない。原典の列定義、1file 1row、群1/7/10の証拠境界に新しい差分は見つからず、statusやPASS条件を変更しない。
+
+### owner/claim・job receipt/auditのread-only照合範囲
+
+**owner/claim:** S01 deployment、queue、receiverそれぞれについて、正規のcurrent register/deployment authorityにあるclaim・責任owner・対象version/scope・effective/update timeをread-onlyで照合する。必要な根拠は認可済みのsource exportまたはreceiptと、そのsource/取得時刻を結ぶprivate reference。現時点では権威source locator、アクセス権、current recordそのものが未取得であり、ownerやclaimの現行値を確認したとはしない。個人名、private path、claim値は公開返却へ転記しない。
+
+**job receipt/audit:** build-out dossierに記録された既存7 automationとCORE対象の既存job/processについて、権威ある管理detail/history/delivery画面またはAPIをread-onlyで照合する範囲は、実job/process IDと状態/effective period、run/execution IDと時刻、delivery先・receipt/delivery ID、configuration/change/deactivation audit、下流の適用operation/idempotency key・時刻・duplicate/rejection記録のrun単位linkageである。管理source locator/権限、完全なrun履歴、recipient receipt、設定audit、下流auditの現在原票は未取得であり、dossierや過去peekだけを現在のlive照合結果としない。jobの作成・変更・有効化・再スケジュール・再送・再実行は行わない。
+
+### 状態・境界
+
+Windows原票11群は未取得のまま、CMD1020はBLOCKED、PASS格上げなし。STOP/HOLD50を維持。対外送信、実機操作、定期jobの変更・新規作成・再送なし。画面下部の古い未送信キュープレビューは開閉・編集・送信せず、そのままにした。
+
+**やりのこしたことは？** Windows原票11群を担当者から承認済みprivate routeで受領し、手順どおりfile単位で照合すること。owner/claimの正規sourceと権限を特定してread-only確認すること。既存jobのreceipt・configuration/deactivation audit・下流activity auditを権威sourceからread-only照合すること。今回のCORE追記後のHQ独立検証、build-outへの最新結果の集約有無確認も残る。未取得項目は推測で埋めず、CMD1020 BLOCKEDを維持する。
