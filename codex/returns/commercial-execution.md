@@ -191,3 +191,24 @@ HQ最新 `codex/hq-return@0ab2f60bce928dce8fc761b8473ce05ecc70de2d`（`codex/ret
 build-out現行refをfetchして `git rev-parse` でフォームpathのblobを確認しました。e33df7aと現行8d59eabの双方で同一blob `274cbb1...` です。よって修正前の不一致はURL refと同じ行に書かれたcommit refの不統一で、フォーム本文/blobの相違ではありません。修正後は一つの現行refに統一されています。handoffの修正を含む最初のcommitは `d2baef8afbf61100952b818cb78841f008f7a247` です。
 
 この参照訂正だけでは正規tracker/owner/照合欄を確定できず、最新照合日も原票・担当者回答がないため未取得です。これらの持ち主は正規tracker ownerまたは権限ある照合ログ担当、取得経路はhandoff記載の候補シートまたは担当者が示す正規表/ログです。推測で補っていません。STOP/HOLD50維持、対外送信なし。
+
+
+## 巡回131 — HQ判定の時点区分と参照訂正の自己照合（2026-12-02 JST）
+
+作業開始時に `git fetch origin` で `codex/hq-return@55bb2d8c1a680496d8bf7b8c5be32a317facede2`、自部門返却 `codex/commercial-return@a5f2d45bbf1ff4891707a0f14ad179a588052713`、および `codex/build-out@8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce` を取得した。HQ `codex/returns/hq.md`（blob `2d654640cf6884d382a8715bf1e5f669fab5968a`、全632行）を先頭から末尾まで実読した。
+
+HQ返却はcommit時刻 `22:51:27 +09:00`。巡回130の商業判定は、旧handoff `b963073...` から `3abe0bd...` への状態を評価し、build-out URL/ref不一致が残るとして「要再修正」としている。訂正commit `a5f2d45bbf1ff4891707a0f14ad179a588052713` の時刻は `22:52:19 +09:00` でHQ判定より後。従ってHQの判定は修正前対象に対する時点記録であり、a5f2d45の修正後handoffを評価した結果として扱わない。HQ本文もa5f2d45を検証したとは記していない。
+
+push前の再fetchではHQ branchが `fe7a5a16feb5568189c3eaeea0fbf8569419401c` へ進んだことを観測した。本記録のHQ読了・時点判定は依頼指定の55bb2d8に限定し、後続fe7a5a1の内容を読了・検証したとはしない。
+
+### 修正後参照の原典照合
+
+| 確認対象 | 修正後の記載 | 原典での実測 | 結果 |
+|---|---|---|---|
+| 参照依頼フォーム | handoffのURLとref表記をともに `codex/build-out@8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce` とし、path `codex/returns/build-out/commercial-reference-request.md`、blob `274cbb1d3a272bfb36a1714e341632c129e51793` を記載 | `8d59...` のpathの実blobは `274cbb1...`。履歴比較用 `e33df7a4336bda8485daa2e1594cbc8ad36c6f65` の同じpathも同blob。8d59は取得したbuild-out先端 | URL/ref/path/blobは整合。URL本文もこのrefで開く対象を指す |
+| FINAL-v2 | `e33df7...` / blob `5f2caa...` を前回照合時点の履歴参照として区別し、現行 `8d59...` / blob `6ee961...` を別記 | 各refの `codex/returns/build-out/FINAL-v2.md` の実blobがそれぞれ記載SHAに一致。8d59は取得先端 | 現行と履歴の区分は原典どおり |
+| 修正後の返却 | handoff blob `15fcda444ce880730b6eb8691593ec02648287df`。本文側 `commercial-execution.md` blob `cb0b133008c0b0d2a00f5d07183d527d3fe34906`。部門状態ページ blob `0f701eb63afe6f7c32142b6eec55dfb3a671d313` | いずれもa5f2d45のtree上で確認 | 同一修正状態を参照 |
+
+以上はGit上の参照経路と文書ラベルの整合確認であり、参照フォームやFINAL-v2に記録された業務原票を新たに取得したものではない。正規tracker、owner、最新照合日は引き続き未取得。STOP/HOLD50維持、対外送信なし、定期job変更・新設なし。
+
+やりのこしたことは？ 正規trackerのownerから原典または照合ログに基づく回答を得て、最新照合日を確認すること（本作業では未取得のまま）。

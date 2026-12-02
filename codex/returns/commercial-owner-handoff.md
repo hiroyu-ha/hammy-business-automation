@@ -182,3 +182,14 @@ HQ返却 `codex/hq-return@0ab2f60bce928dce8fc761b8473ce05ecc70de2d`（`codex/ret
 この参照修正で解消できない業務原票上の項目はありません。正規tracker/owner/最新照合日の状態は本修正の対象外として未取得のまま維持し、持ち主・取得経路の確認票も変えていません。
 
 この巡回130の出典参照訂正を含む最初のコミット: `d2baef8afbf61100952b818cb78841f008f7a247`
+
+
+## 巡回131 — HQ判定の時点区分と自己照合（2026-12-02 JST）
+
+HQ `codex/hq-return@55bb2d8c1a680496d8bf7b8c5be32a317facede2`（`codex/returns/hq.md` blob `2d654640cf6884d382a8715bf1e5f669fab5968a`、全632行読了）は22:51:27 +09:00時点の巡回130判定で、対象はb963073から3abe0bdへの状態だった。修正commit `a5f2d45bbf1ff4891707a0f14ad179a588052713` は22:52:19 +09:00。HQ判定は修正前の状態に対するもので、後続a5f2d45を検証した判定ではない。
+
+後続の再fetchではHQ branchの先端が `fe7a5a16feb5568189c3eaeea0fbf8569419401c` へ進んだことを観測した。この節の読了・判断対象は依頼指定の55bb2d8のみであり、fe7a5a1の内容は未読。
+
+自部門返却 `codex/commercial-return@a5f2d45...` のhandoff blobは `15fcda444ce880730b6eb8691593ec02648287df`。フォームURLとref表示は両方とも `codex/build-out@8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce` を指し、path `codex/returns/build-out/commercial-reference-request.md` のblob `274cbb1d3a272bfb36a1714e341632c129e51793` と一致する。履歴ref `e33df7a4336bda8485daa2e1594cbc8ad36c6f65` にも同path・同blobがあるため、内容は同一でも修正前の参照表記が異なっていたことを確認した。
+
+FINAL-v2は、e33df7aの歴史時点のblob `5f2caa4ef560001aff5190563a553c4b8df7f6f7` と、取得した現行build-out先端8d59eabのblob `6ee9613d7fe7b450dec7c1f29c534f27c560a1a5` を分けて記載している。参照URL/refと版区分は実treeに一致する。正規tracker、owner、最新照合日は未取得のまま。照会未送信、STOP/HOLD50維持。

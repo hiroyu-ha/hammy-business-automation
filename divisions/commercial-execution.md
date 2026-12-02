@@ -203,3 +203,12 @@ public repository; case-level detail stays in the private source systems.
 - Canonical tracker, owner, and latest collation date still require the
   authorized owner or source records. No status was inferred. STOP/HOLD50
   remain active; no external message was sent.
+
+
+### Patrol 131 — HQ timing and citation self-check (2026-12-02 JST)
+
+Read the complete HQ return `codex/hq-return@55bb2d8c1a680496d8bf7b8c5be32a317facede2` (`codex/returns/hq.md`, blob `2d654640cf6884d382a8715bf1e5f669fab5968a`, 632 lines). Its Patrol 130 “needs correction” conclusion was committed at 22:51:27 JST and concerns the pre-correction b963073→3abe0bd handoff. The correction commit `a5f2d45bbf1ff4891707a0f14ad179a588052713` is timestamped 22:52:19 JST, after that conclusion. Do not apply the earlier verdict as an assessment of the later correction; HQ does not claim to have reviewed a5f2d45.
+
+A later fetch observed the HQ branch advanced to `fe7a5a16feb5568189c3eaeea0fbf8569419401c`. This entry's read and time comparison are scoped to the requested 55bb2d8; fe7a5a1 was not read.
+
+At a5f2d45, the commercial handoff uses the same `codex/build-out@8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce` in the form URL and adjacent ref label. The cited form path resolves to blob `274cbb1d3a272bfb36a1714e341632c129e51793` at the current 8d59 tip. The handoff separately labels FINAL-v2 at historical e33df7a/blob `5f2caa4ef560001aff5190563a553c4b8df7f6f7` and current 8d59/blob `6ee9613d7fe7b450dec7c1f29c534f27c560a1a5`; both match their cited path in Git. This confirms citation/version labeling only. Canonical tracker, owner, and latest reconciliation date remain not retrieved. STOP/HOLD50 remain active; no external message was sent.
