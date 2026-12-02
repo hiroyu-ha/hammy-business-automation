@@ -96,3 +96,22 @@ public repository; case-level detail stays in the private source systems.
   unverified. Requests remain drafts and were not sent.
 - STOP and HOLD50 remain active. NEXT_ACTIONS #5 remains open. No case or
   customer data was copied here.
+
+## 2026-12-02 request-pack alignment
+
+- Fetched current branch tips before review: commercial return
+  `f11b3266107f235132116bf747484c13f9c90eea`; build-out
+  `8d9cecf774fe2ab0119d9cc5b0a6c03670d32cab`.
+- Checked both request-pack items against the latest master re-read and
+  build-out FINAL-v2. The master contains operational entries and owner/claim
+  references, but their presence does not establish a consolidated current
+  status for every source. FINAL-v2 still marks current claim/individual
+  originals uncollected.
+- Item 1 (authoritative current source reconciliation and status counts):
+  aligned; no premise correction needed. The draft does not assert that no
+  records exist.
+- Item 2 (latest tracking-sheet collation date only): aligned. The full master
+  read found no such latest date record; FINAL-v2 also leaves it uncollected.
+  A file modification timestamp is not treated as a collation date.
+- No inconsistencies found; alignment recorded. Drafts remain unsent. STOP and
+  HOLD50 remain active; no case information was added.
