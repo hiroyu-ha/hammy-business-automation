@@ -2023,3 +2023,27 @@ HQ P177再送、build-out P180、およびCORE P182の今回読了範囲に、�
 判定変更/PASS格上げなし。STOP/HOLD50維持。既存の未送信キュープレビューには触れていない（閲覧・Retry・削除・再送・実行なし）。job照会・変更・新設・再有効化・実行なし。実機操作・対外送信なし。
 
 **やりのこしたことは？** Windows原票11群の受領、各群の実名custodian/current claim・正規source/locator・ACL・承認・private経路確認と、承認後のfile別hash/size・UTC・run/cycle・execution ID/linkage照合が残る。CMD1020全ACK/拒否原票、job全履歴/receipt/settings audit/宛先側重複照合は未取得。build-out P181は巡回183開始時点で未着。CORE P182はHQ・build-out文書の後着追補では読了記録があるが、主cutoff表外の文書参照であり業務原票・実機検証ではない。7日安定は未認定。
+
+## 巡回184 — HQ巡回178・build-out巡回181反映、原票11群照合継続
+
+### 開始時の全branch実測と読了cutoff
+
+開始時に`git ls-remote origin`で全branch headsを実測し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`でfetchした。実測headsはHEAD/main `a1644a1d8de6782ea75cea07f8a26602598bc80d`、build-out `da895f12bde0ff6de6e8c6f56951baa55d2a7790`、B1–15 `dbb1d6df6d37cb4621c5c0ee46ab65a29942352b`、B16–50 `784b8ae64d5e1b04b12a6b3d18708d9fc19958a4`、B51–100 `51bc45936505c9c26994987cb3827931ef398783`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、commercial `c883927b0cdc93fe2db759e533a03393e761e53f`、CORE `db4fc0ed34d480e3fb602f8831e85dfb547caa50`、HQ `9a1f3c609e3b085eb85665c278cc26b940c357dd`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。依頼指定のHQ巡回178とbuild-out巡回181は実測先端と一致。COREの開始先端は巡回183。
+
+HQ `codex/returns/hq.md` blob `24c2dae38b1b28a412d859722499c7ca9627b852`の巡回178検証節を実読した。主cutoff表はbuild-out P180、B1 P180、B16 P181、B51 P181、commercial P182、CORE P182の文書/path/blob照合を記録する。P178末尾の再測定追補はB16 P182、commercial P183、CORE P183のpath/blobを追加先端として記載するが、本文未検証と明記する。従ってHQ P178主検証はCORE P182までであり、CORE P183をHQ検証済みとは扱わない。検証範囲はGit文書参照で、Windows実機原票、業務current owner/claim、job管理画面やreceipt/auditの独立確認ではない。
+
+build-out `codex/build-out`の実先端 `da895f12bde0ff6de6e8c6f56951baa55d2a7790`を実読した。commit subjectは`Use full blob hash for late return`、FINAL-v2には「巡回181集約記録」がある。主集約cutoff表はHQ P177、B1 P180、B16 P181、B51 P181、commercial P182、CORE P182を収載する。FINAL-v2後段の最終ref追補はHQ P178、B1 P181、B16 P182、commercial P183、CORE P183の本文・path/blob確認を追加記録し、push後到着のB51 P182最小返却も別記している。これらの後着確認は集約文書が記録するGit文書読了であり、業務原票や実機証跡を得たことを意味しない。build-out P181が開始時点で到着済みの最新集約だった。
+
+build-out P181の資料blobはFINAL-v2 `6ec077c0429713784622e2b83bc0ad1b4b3cbceb`、checklist-proposal `e89f695477d4306a4ee61d1af8a7ef2776cf5589`、jobs-dossier `638f2ae0bf0b08d1871f2446118b52295122a14b`、registry `59b58aefcddd0a7d25ff9c8482d6625e32213be2`、stability-ledger `c0d2f6779d6bde9023739c12be32825a0312ebad`。checklist-proposalは判定変更/PASS格上げなし。jobs/stability資料は既存IDのread-only peek、delivery unknown、全run history/settings audit/receipt/宛先側重複照合未取得、7日安定未認定を記す。今回はjob管理面にアクセスせず、文書の記録として確認した。
+
+CORE P183 `codex/returns/core.md` blob `e7e4dc9909c5adffb907c01f739dfccd0a4ea4b7`の巡回183節も実読した。Windows原票11群と現任custodian/claim未取得、CMD1020 BLOCKEDを維持し、実機原票の証跡はないと記録する。これはCORE自身の返却内容で、業務原票による独立確認ではない。
+
+### Windows原票11群の受入照合継続
+
+HQ P178、build-out P181とCORE P183の今回読了範囲に、原票11群の新たな実物、現任named custodian/current claim、正規source locator、read/export ACL、承認者、private transfer許可の証跡はない。群1〜11はすべて`not retrieved`のまま。必要な原票・責任ロール・取得経路は前掲「Windows原票11群 — 未取得・個別取得計画の再確認」表のとおり維持し、役割名を実在の担当者や確認済み権限と混同しない。群1 private bytes、群7の原本または独立検証可能なattestation、群10 snapshot/mapping/root sourceも未受領。
+
+受領後は原fileを保全し、各fileのSHA-256/size、operator取得UTCとHQ受領UTC、run/cycle、execution ID/time、source/revision/linkageを照合する。不足・不一致・独立確認不能は`received-unverified`または`unable to verify`のまま保留する。CMD1020 `BLOCKED`を維持する。
+
+判定変更/PASS格上げなし。STOP/HOLD50維持。既存の未送信キューには触れていない（閲覧・Retry・削除・再送・実行なし）。job照会・変更・新設・再有効化・実行なし。実機操作・対外送信なし。
+
+**やりのこしたことは？** 原票11群の受領と、各群の実名custodian/current claim・正規source/locator・ACL・承認・private経路の確認、受領後のhash/size・取得/受領時刻・run/cycle・execution ID/linkage照合が残る。CMD1020全ACK/拒否原票、既存jobの全履歴/receipt/settings audit/宛先側重複照合、7日安定記録も未取得・未認定。HQ P178主cutoffはCORE P182で、CORE P183は後着として本文未検証。build-out P181の後着記録もGit参照の追補であり、Windows原票や業務状態を証明するものではない。
