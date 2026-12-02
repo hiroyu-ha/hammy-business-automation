@@ -780,3 +780,19 @@ tracker/custodian・現担当・公式照合日の原票は未取得。持ち主
 | 公式最新照合日 | 正規trackerの日付fieldまたは公式照合logの原記録locator・値・timezone・field定義 | 該当field/logの閲覧権限者（custodian確認後） | 正規tracker/公式logをread-onlyで開き、原記録と定義を確認 |
 
 3項目はすべて未取得。人物名、tracker名、照合日を推測しない。照会文は下書きであり送信していない。STOP/HOLD50を維持し、判定変更/PASS格上げ、対外送信・応募・投稿・納品は行わない。やりのこし: 上記3原票の取得と本部照合。
+
+## 巡回178 — HQ検証済み範囲と依頼原票のcutoff更新
+
+HQ巡回173 `3ed62d1be0b92730d9168c536ea79ded6a6d7382`の`codex/returns/hq.md` blob `5f742004f70c8c635831d66cb8cadde957328887`と、構築巡回176 `9dd57ed0547362808d0a47f56205cc9d9afa08a0`のFINAL-v2 blob `4e02ff1cffebd4ca0e6eec995122af261df52dae`・registry blob `e41559050906302421f5c28d28c2534321688912`等を実読した。HQは商業P177 `ead5a4821c298bba3b9b1e5230438eb6b0a7c242`の3 path/blobをbuild-out P176の登録と文書/Git参照範囲で照合済み。これは業務原票の照合ではない。P177返却の実blob: main `c095d78d591d3b8c667bcc18c55aa0ca463f2c33`、handoff `4be999e30d8852028011a72cfd9719c91e51c568`、division `f76cbfdd2bd6e167c8cb7d7634324b660b6a1c2f`。
+
+| 未取得項目 | 要る原票 | 持ち主の役割 | 取得経路／状態 |
+|---|---|---|---|
+| 正規tracker・custodian | 責任/ACL台帳原行、公式tracker登録locator・tab/field/log ID、閲覧権限根拠 | 本部責任分担・ACL台帳管理者、続いてtracker登録管理者 | 台帳と登録原票をread-only照合。未取得。 |
+| 実担当者 | 対象範囲・適用期間付き現行割当原行と変更履歴、根拠locator | 責任表管理者または確認済みcustodian | 責任表の原行・有効期間・履歴をread-only確認。未取得。 |
+| 公式最新照合日 | 日付field/公式log原記録locator・値・timezone・field定義 | 確定trackerのfield/log閲覧権限者 | tracker/公式logをread-only確認。未取得。 |
+
+実名、tracker名、日付は未取得のままとし、推測で補わない。照会文は送信しない。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。やりのこし: 上記3原票の取得と本部照合。
+
+### 巡回178作業中後着 — HQ巡回174
+
+再`ls-remote`/fetchでHQが`ca3b7c283b6565ea8d6cf1b1b49da5c84f610188`へ進み、`codex/returns/hq.md`の巡回174検証節（blob `23db39b80c8f0bdbc5b750829fdbb7d068286697`）を実読した。HQ174は商業P177のmain/handoff/division各blobを構築P176記録と照合して一致とした。文書/Git参照の検証で、tracker・実担当・公式照合日の原票検証ではない。B51 P176は構築P176 cutoff後着・未集約。未取得3項目に必要な原票・持ち主・read-only経路は上表どおり。

@@ -642,3 +642,17 @@ tracker/custodian・実担当・公式照合日は未取得、役割と取得経
 正規tracker/custodianは本部責任・ACL台帳管理者が登録locatorと権限原票から特定する。実担当は責任表管理者/custodianが期間付き割当行・履歴で示す。公式最新照合日は確認済みtrackerのfield/log閲覧権限者が原記録locator、値、timezone、定義を読み取り専用で提示する。3項目とも未取得。照会文は未送信。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信・応募・投稿・納品なし、定期job変更・新設・実行・再送なし。
 
 **やりのこしたことは？** 3項目の原票を持ち主経由で取得し本部が照合すること。HQ173以降および構築176以降のref到着時はcutoffを再確認すること。
+
+## 巡回178 — HQ巡回173・構築巡回176の反映
+
+開始時の全branch実測/fetchでHQ `3ed62d1be0b92730d9168c536ea79ded6a6d7382`、build-out `9dd57ed0547362808d0a47f56205cc9d9afa08a0`、commercial P177 `ead5a4821c298bba3b9b1e5230438eb6b0a7c242`を確認。HQ本文blobは`codex/returns/hq.md` / `5f742004f70c8c635831d66cb8cadde957328887`。HQは商業P177のmain/handoff/division各blob（`c095d78d591d3b8c667bcc18c55aa0ca463f2c33`、`4be999e30d8852028011a72cfd9719c91e51c568`、`f76cbfdd2bd6e167c8cb7d7634324b660b6a1c2f`）が構築176の参照と一致することを文書/path/blob範囲で検証。tracker・担当・照合日や業務原票の検証ではない。HQのB51–100後着P176未集約という追補も商業cutoffと区別する。
+
+構築176のFINAL-v2/registry/checklist/jobs/stabilityを実読。FINAL-v2 blob `4e02ff1cffebd4ca0e6eec995122af261df52dae`、registry `e41559050906302421f5c28d28c2534321688912`、checklist `f860d0bf4cbd5a85d12e8d669b6ac5670b477c34`、jobs `c3075646572296a957e1f87e5e0632233512902c`、stability `3ae9a0bf4ba9a1cdd180cc4eac5466043884577e`。商業P177を後着refとして記録。チェックリスト判定/PASS変更なし。job情報は07:19 JSTの記録であり、時刻不整合とreceipt等未取得を維持。今回job管理面の照会はしていない。
+
+正規tracker/custodianの原票は責任/ACL台帳管理者、実担当の期間付き割当原票は責任表管理者/custodian、公式最新照合日の原記録はtracker確定後のfield/log閲覧権限者が持つ。各原票はread-only経路で取得する。3項目とも未取得で推測なし。照会文送信なし。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし、job変更・新規作成・再有効化なし。
+
+**やりのこしたことは？** 3項目の原票を各持ち主から取得し、本部が照合すること。cutoff後着のB51 P176などは次の集約/検証で確認すること。
+
+### 作業中後着HQ巡回174
+
+push前にHQが`ca3b7c283b6565ea8d6cf1b1b49da5c84f610188`へ進んだことを`ls-remote`/fetchで確認し、巡回174本文を実読した。HQ174も商業P177の3 path/blobと構築P176の登録一致を確認。これは文書/Git参照の照合で、業務原票・tracker・owner・照合日の独立証明ではない。B51 P176は構築P176 cutoff後着・未集約。構築P177は未着。tracker等3項目は未取得のまま。
