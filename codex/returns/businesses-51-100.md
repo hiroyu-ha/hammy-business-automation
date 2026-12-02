@@ -2150,12 +2150,12 @@ HQ巡回165の検証cutoffは構築`c85112062a513bff88b5806294dc9b4e14b69bd6`お
 
 | 資料 | 実読範囲・識別子 | 確認結果 |
 |---|---|---|
-| HQ `codex/returns/hq.md` at `c4d6d10…` / blob `759ba4aac6621c0ad499270b208a5f97418ba369` | 巡回165の独立照合節と作業中再fetchの後着ref表を再読。 | HQ先端は前回から不変で、文書内の最新検証は巡回165。対象は構築`c851120…`と当時の部門ref/path/blobの照合。HQ166検証本文・新しいHQ検証先端はこのrefでは確認できず、未到着として扱う。巡回165の記載も業務原票/current owner/claimの独立確認ではない。 |
+| HQ `codex/returns/hq.md` at `0ba14c7…` / blob `b603956fc34252377a3ec0db7b2b05331543d8de` | 「巡回166 — 部門返却・構築集約の独立文書/Git参照照合」全文（行1618–1655）を実読。 | HQ166は構築`c64b328…`と当時のB51 `78732b5…`/blob `534b484…`を対象に文書・Git ref/path/blobを照合。B51の記載は未取得留保を維持。業務原票/current owner/claim/QA/item08一次recordの検証ではない。 |
 | 構築 `codex/returns/build-out/FINAL-v2.md` at `c64b328…` / blob `940af76027c6780472467174061bbbdd1a045149` | 巡回166集約節（行1240以降）と後着返却表（行1213以降）を実読。 | build-out commit subjectは`Aggregate patrol 166 latest returns`。巡回166集約のcutoffと後着refを区別し、後着として自部門`78732b5…`/path `codex/returns/businesses-51-100.md`/blob `534b4846787afe08742911bb42fe1e0f740f8564`を登録。B63/B86/B96/B97/B73/item08原票未取得・HOLD50維持という自己点検の記載を収載している。これは返却文書の集約で、原票の検収ではない。 |
-| 構築 `codex/sessions/registry.md` at `c64b328…` / blob `6380acbdb8812563d6f11af11cfcb7d9e00970b8` | ファイル末尾を実読し、B51の関連ref記録を検索。 | registry内にB51 `78732b5…` /巡回166の登録は見当たらず、見つかったB51記録は旧ref（`1f707da…`、`0da6ff8…`等）。FINAL-v2の後着表には`78732b5…`があるため、registryとFINAL-v2の反映範囲に差がある。これはregistryの記載差であり、業務原票の取得・検証を意味しない。 |
+| 構築 `codex/sessions/registry.md` at `c64b328…` / blob `9b7a3fb83c57be446d3276e267fba00abe074e10` | ファイル全体（1,215行）を対象に巡回166とB51 `78732b5…`を検索し、関連する最新登録部を実読。 | HQ166とFINAL-v2はregistryにもB51 `78732b5…`が登録されていると記すが、実際のregistry本文では一致する登録を確認できず、B51行は旧ref `1f707da…`/`0da6ff8…`等に留まる。FINAL-v2との記述不一致として記録。業務原票の取得・検証を意味しない。 |
 | 自部門 `codex/returns/businesses-51-100.md` at `78732b5…` / blob `534b4846787afe08742911bb42fe1e0f740f8564` | 巡回166追記とB63/B86/B96/B97/B73/全50件item08の既知locator・必要原票・取得ロール・取得経路表を再読。 | 巡回166で特定した未取得範囲は残存。今回新たに業務原票・現owner/claim証跡が到着した記録はない。 |
 
-HQ165の検証対象cutoffは構築`c851120…`および当時の旧部門refであり、後着のB51 `98b782…`および本自部門`78732b5…`を独立検証したものではない。構築巡回166は自部門`78732b5…`を文書として後着登録しているが、HQ検証済みとはしていない。今回の巡回167追記はHQ・構築の両cutoff後であり、未検証・未集約とする。
+HQ巡回166は、HQ自身の本文に記されたcutoffのとおり構築`c64b328…`と当時のB51 `78732b5…`を文書/Git参照の範囲で照合した。B51 `cccb4a6…`（巡回167）はHQ166の対象ref後着で、今回の返却追記も未検証である。構築FINAL-v2は`78732b5…`を後着登録したと記す一方、同じc64 treeのregistry本文でその登録を確認できない。HQ166の報告・FINAL-v2・registryの間にあるこの文書記録差は解消せず、業務原票の検証に読み替えない。
 
 ### 未取得事項の再確認
 
