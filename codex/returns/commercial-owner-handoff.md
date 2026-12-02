@@ -594,3 +594,9 @@ HQ `7e5b03c47dc968ac9bdda7e600a9304b50d64c1d` の巡回155後着追補と、buil
 ### 作業中に到着した後続cutoff
 
 再fetchでHQ `codex/hq-return@0378f02166d4897d6a64e51a67c0c8e8eafc58d6` とbuild-out `codex/build-out@14026ddc864c8dcd69cdf6c1d41b4ef56ec027a0` を確認・実読。HQ巡回157は現行 `f66c5ac` の3文書を記録しつつHQ未検証と区分。build-out巡回157の最終fetch表は同じ先端・blobを収載。従ってbuild-out集約は反映済み、HQ独立検証は未実施。tracker・担当・公式最新照合日は未取得のまま。照会文は送信しない。
+
+## 巡回158 受け渡し状態（2026-12-03 JST）
+
+HQ `1109531b29150f783da2999134f755def0f1698b` は自部門 `07dec92bfeec04a0dde28d1902a63200bd9a1153` と3文書を参照記録し、取得経路記録は完了証拠ではないと区別。build-outの指定済み完了cutoff `14026ddc864c8dcd69cdf6c1d41b4ef56ec027a0` は `f66c5ac` までを収載し、`07dec92` は未収載。ls-remoteで後続 `3152ccd` を観測したが、巡回158実画面は未完了との指示に基づき完了集約とは扱わない。
+
+未取得事項と経路: 正規tracker/custodianは内部責任分担・アクセス権台帳から役割保持者を特定しlocator/log ID・権限根拠を受領。実担当者は有効日付き担当割当/公式責任表を責任表管理者から取得。最新照合日は正規tracker確定後に欄/log権限者がread-only確認し、source locatorと日付を返す。本部が正規性、割当有効期間、欄定義・timezoneを照合する。いずれも未取得。照会文未送信、STOP/HOLD50維持、判定変更/PASS格上げなし。

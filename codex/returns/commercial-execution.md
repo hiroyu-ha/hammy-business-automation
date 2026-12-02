@@ -1055,3 +1055,31 @@ HQ巡回157は自部門 `f66c5ac` と3文書のpath/blobを掲載したうえで
 tracker・custodian・実担当・公式最新照合日は依然未取得。取得経路は上記表のとおり。照会文未送信、STOP/HOLD50維持、対外送信・応募・投稿・納品なし、job変更・判定変更・PASS格上げなし。
 
 **やりのこしたことは？** HQが `f66c5ac` を独立検証すること。正規tracker/custodian、実担当割当、公式最新照合日の権威原票を所定の持ち主から取得すること。照会文は未送信。
+
+## 巡回158 — HQ検証・build-out cutoffと商業取得経路（2026-12-03 JST）
+
+### 開始時ref・読了範囲
+
+開始時に`git ls-remote origin`で先端を確認してfetchした。指定HQは `1109531b29150f783da2999134f755def0f1698b` と一致。自部門は `07dec92bfeec04a0dde28d1902a63200bd9a1153`。build-outのls-remote先端は指定の巡回157 `14026ddc864c8dcd69cdf6c1d41b4ef56ec027a0` より後の `3152ccdf0782c872c84f3c55369ef6668bc50d88` だった。利用者の実画面状況に従い巡回158は未完了として扱い、`14026dd` を最後に指定された巡回157の完了cutoffとして実読した。`3152ccd`は先端更新が存在する事実のみ記録し、巡回158の完了根拠には用いない。
+
+HQ `codex/returns/hq.md` はblob `f9be7b670ee9834778c7b545e99674aa55a50dc8`。巡回158の独立検証節を全文実読した。build-out `codex/returns/build-out/FINAL-v2.md` はblob `d2d9350575a82df40de2ada7924aff3848b52225`、registry `codex/sessions/registry.md` はblob `b7043aefe9fcaa3f17f40c95273f7497fba66f9c`。指定された巡回157の集約箇所を実読した。HQが今回対象化した自部門 `07dec92` の主返却blobは `0c3825d7ac97f1e7f90c1f0439ace342aee5d8c2`、handoff `fbe94fdfb079829058f83444ebbda5713a73d8cc`、部門ページ `f62394879de7cf959c8a6d2c665f14bbb4736bdb`。今回確認は文書とGit参照の照合で、tracker等の業務原票確認ではない。
+
+### HQ所見・build-out収載との突合
+
+HQ巡回158は `07dec92` と3文書のpath/blobを記録し、前回 `f66c5ac` からの後着差分を読んでいる。HQは、今回の追記が取得経路と未取得留保を記録したもので、完了を示す証拠ではないと区別する。tracker/custodian、実担当者、公式最新照合日は依然未取得。HQ検証は文書/Git参照の確認に限り、業務原票の独立確認ではない。
+
+指定されたbuild-out巡回157 `14026dd` の最終fetch表には商業 `f66c5ac` と当時の3 blobが収載されているが、後続 `07dec92` とそのblobは含まれない。従って、build-outとHQの共通文書/Git cutoffは `f66c5ac` までで、`07dec92` の後着は `14026dd` の完了済み集約には未収載。build-outの実先端 `3152ccd` は巡回158の実画面状態が未完了との指定により、完了済み集約へ繰り上げない。後続ref・集約完了の確認が必要。
+
+### tracker・実担当・公式最新照合日の取得計画
+
+本巡回でDriveやSheetsを新たに照会していない。前回までの限定検索の範囲では、正規tracker・custodian、担当割当、公式照合日の原票は特定できていない。具体的に残る取得物:
+
+| 未取得項目 | 必要な原票・持ち主の役割 | 取得経路／本部が確認する点 |
+|---|---|---|
+| 正規tracker・custodian | 正式tracker登録簿/locator、照合欄・log ID、アクセス権根拠。持ち主は商業tracker custodianまたは公式log閲覧権限者。実名・割当は未取得。 | 本部が内部責任分担・アクセス権台帳で役割保持者を特定し、正式名称・locator・tab/fieldまたはlog ID・権限根拠を取得する。本部は正規性と回答者権限を照合する。 |
+| 実担当者 | 有効期間付き現行担当割当原票または公式責任表。持ち主はtracker custodianまたは責任表管理者。人物・割当は未取得。 | 責任表管理者から担当役割・有効期間・原票参照を取得し、本部が業務範囲・現行性・権限を照合する。Drive owner権限から推定しない。 |
+| 最新照合日 | 正規trackerの公式日付欄または照合log原記録。持ち主は該当欄/logを閲覧できる権限者。日付と原票参照は未取得。 | 正規tracker確定後、権限者がread-onlyで欄/logを確認し、source locatorと日付を返す。本部が欄の意味、基準時刻、timezone、原典権限を確認する。Drive modified時刻や有限範囲の0件では補わない。 |
+
+照会文は既存下書きのみで、送信していない。STOP/HOLD50維持、対外送信・応募・投稿・納品なし、定期job変更・新設・再送なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？** 正規tracker/custodian、実担当割当、公式最新照合日の原票取得。HQによる `07dec92` の業務原票検証は未実施。build-out巡回158の完了と `07dec92` の集約は未確認であり、巡回158を完了扱いしない。
