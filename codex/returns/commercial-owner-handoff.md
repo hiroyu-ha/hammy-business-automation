@@ -85,8 +85,8 @@ owner・claim未取得: __ / 未取得
 ## 参照元と版
 
 - 返却ブランチの既存照会文・請求パック: `codex/returns/commercial-execution.md`（作業開始時点の現行先端 `d6155d4a72eddb5ddf31edae0decc71abad05a8e`、file blob `75d181d4d16b0438be12cd118c7ef2230ee6223c`）。
-- 参照依頼フォーム: [`codex/returns/build-out/commercial-reference-request.md`](https://github.com/hiroyu-ha/hammy-business-automation/blob/8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce/codex/returns/build-out/commercial-reference-request.md)（`codex/build-out@e33df7a4336bda8485daa2e1594cbc8ad36c6f65`、blob `274cbb1d3a272bfb36a1714e341632c129e51793`）。同フォームは候補表名/URLを記載。単独で開く場合はこのリンクまたは上記repo path/refを使用する。
-- 請求パックの最新突合: `codex/build-out@e33df7a4336bda8485daa2e1594cbc8ad36c6f65` の `FINAL-v2.md`、blob `5f2caa4ef560001aff5190563a553c4b8df7f6f7`。最新商業マスターの全文再読では最新照合日の記載なし、照会未送信と記録。
+- 参照依頼フォーム: [`codex/returns/build-out/commercial-reference-request.md`](https://github.com/hiroyu-ha/hammy-business-automation/blob/8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce/codex/returns/build-out/commercial-reference-request.md)（ref `codex/build-out@8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce`、blob `274cbb1d3a272bfb36a1714e341632c129e51793`）。同フォームは候補表名/URLを記載。単独で開く場合はこのリンクまたは上記repo path/refを使用する。
+- 前回照合時点の `FINAL-v2.md`: `codex/build-out@e33df7a4336bda8485daa2e1594cbc8ad36c6f65`、blob `5f2caa4ef560001aff5190563a553c4b8df7f6f7`。現行build-out先端 `8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce` の同ファイルはblob `6ee9613d7fe7b450dec7c1f29c534f27c560a1a5`。最新照合日は未取得、照会未送信。
 - 既存書式の重複を統合し、日付依頼を一行に揃えた。案件情報・顧客情報はこの文書に含めていない。
 
 この受け渡し文書を追加した最初のコミット: `4e69d8dff0df2c82e2fd3faad97a40327ef0aad7`
@@ -166,3 +166,17 @@ HQの最新返却 `codex/hq-return@1aa720525ad6ee215ace27dada89025049291f2f`（`
 本追記で更新したのは持ち主役割と取得経路の記述、およびHQが確認した時点の区別です。正規tracker、ownerの実名、最新照合日、現行状態は更新していません。
 
 このHQ巡回127反映（b7/b963の検証範囲区別と持ち主・経路更新）を追加した最初のコミット: `41f56dcbce65b25d2cbd3bcb4365ebced892db00`
+
+
+## HQ巡回130の出典参照修正 — 2026-12-02
+
+HQ返却 `codex/hq-return@0ab2f60bce928dce8fc761b8473ce05ecc70de2d`（`codex/returns/hq.md` blob `d911f159da9b317b5b103f1aa1411be3f29602a8`）の巡回129商業行が指定した内部不一致を修正しました。
+
+| 対象 | 修正前の参照（b963073時点） | 修正後の参照 |
+|---|---|---|
+| 参照依頼フォーム | handoff path `codex/returns/build-out/commercial-reference-request.md`; URLはbuild-out `8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce`、同じ行のcommit表示は `e33df7a4336bda8485daa2e1594cbc8ad36c6f65`、blob `274cbb1d3a272bfb36a1714e341632c129e51793` | 同じpath; URLとcommit表示をともに `codex/build-out@8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce` に統一; blob `274cbb1d3a272bfb36a1714e341632c129e51793` |
+| build-out FINAL-v2 | 「最新突合」として `codex/build-out@e33df7a4336bda8485daa2e1594cbc8ad36c6f65`、blob `5f2caa4ef560001aff5190563a553c4b8df7f6f7` を掲示 | e33は前回照合時点の参照と明示。現行先端 `8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce`、blob `6ee9613d7fe7b450dec7c1f29c534f27c560a1a5` を現行参照として併記 |
+
+確認根拠: `git rev-parse` でbuild-out `e33df7a...` と現行 `8d59eab...` の同一フォームpathがいずれもblob `274cbb1...` を指すこと、現行 `FINAL-v2.md` がblob `6ee9613...` であることを確認しました。フォーム内容は同一blobですが、修正前記載ではURL refとcommit refが不一致でした。修正後は単一refで開けます。修正前のhandoffは `codex/commercial-return@b963073990b5ed9505938a915f3444c4825d99b6`、path `codex/returns/commercial-owner-handoff.md`、blob `b9af9d04f85cd980ed59c59e5a80ecdb178301dc` です。
+
+この参照修正で解消できない業務原票上の項目はありません。正規tracker/owner/最新照合日の状態は本修正の対象外として未取得のまま維持し、持ち主・取得経路の確認票も変えていません。
