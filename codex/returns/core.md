@@ -1258,3 +1258,46 @@ HQの検証範囲は文書/Git参照に限られ、Windows業務原票や現行�
 現状は原票11群、named custodian/current claim、権威source locator、ACL、private transfer approvalが未取得。CMD1020 `BLOCKED`、STOP/HOLD50維持、判定変更/PASS格上げなし。画面下部の指定未送信キュープレビューは開く・編集・削除・Retry・実行せず、そのままにした。対外送信・応募・投稿・納品、job変更/新設/実行/再送、実機操作なし。
 
 **やりのこしたことは？** 11群ごとの現任担当/claim・権威source・read/export権・private転送承認を確認し、承認済みprivate経路で原票を受領してfile単位のhash・UTC・run/cycle・execution ID・linkageを照合すること。CMD1020の全ACK/拒否原票と既存jobの全履歴/receipt/settings audit/宛先側重複記録は未取得。HQ巡回161・構築巡回161の完了確認は未実施であり、今回のCORE追記も次回検証/集約待ち。
+
+## 巡回162 — HQ巡回161・build-out巡回159反映と原票11群受入照合の継続
+
+### 開始時ref・資料読了
+
+作業開始時に`git ls-remote`を実行してから全branchをfetchし、fetch後refと照合した。HQ `5be3856cb679fd3ed7d52bd1e5045201176ec3f4`、build-out `ee87faea56677c39cf65ad8871b8ee64e390305d`、開始時CORE `e5834c66564ecf23d2a0a2fbc2538f251b52bf6a`。
+
+| 資料 | ref / blob | COREに関する実読内容 |
+|---|---|---|
+| `codex/returns/hq.md` | HQ巡回161 `5be3856…`; blob `a54a238e76826b76168d1360659603bfa90a85ac` | 巡回161全文を実読。追加fetch表でCORE `e5834c6` / blob `865e3309da04c167b1573081e4cd068160aa6861`の巡回161受入gate追記を読み、原票・custodian/current claim・権限/転送承認未取得、CMD1020 BLOCKEDという文書内容を照合。HQの確認は文書/Git参照に限る。 |
+| `codex/returns/hq.md`（作業中後着ref） | `ac542b40f4dc52c1bdfcb5312cf63ed6d0de93ab`; blob `454a0e6bd7a61e51d558062c576c39d3e22a65f8` | 巡回162の追記を実読。開始時cutoffにCORE `e5834c6`を含むが、依頼者はHQ巡回162を並行実行中・未完了と指定しているため、commitの存在を完了証明にしない。Windows原票等の新しい実証は確認できない。 |
+| `codex/returns/build-out/FINAL-v2.md` | build-out巡回159 `ee87fae…`; blob `3fcdf8e3164a1ab50ebd0c7bbcfe38884e455101` | 巡回159集約と最終fetch節を実読。CORE `4b3b6ea`、Windows原票11群・custodian/claim/authority/ACL/private transfer未取得、CMD1020 BLOCKEDを掲載。 |
+| `codex/sessions/registry.md` | 同`ee87fae`; blob `12c5bd34e8badb17c79c4a4f37b268cc6028db67` | 巡回159 cutoffと作業中後着表を実読。`e5834c6`を巡回161到着文書として記録するが、到着commitのみで並行巡回161の完了とはしない。 |
+| `codex/returns/build-out/checklist-proposal.md` | 同`ee87fae`; blob `3e9b9fe2fc3a1fed2f5eecdefb47d7d0a4f0752e` | 判定同期、判定変更/PASS格上げなし、STOP/HOLD50維持を実読。 |
+| `codex/returns/build-out/jobs-dossier.md` | 同`ee87fae`; blob `2841736b57f7d7028ce23f38fa12c53c13b6fa00` | 既存7 IDのread-only照会とlatest-only表示の出典・時刻差を実読。全run history・receipt・settings audit・宛先側重複照合は未取得。今回は照会していない。 |
+| `operations/stability-ledger.md` | 同`ee87fae`; blob `98cc30a8e8433501fdec91f95fa74e59bd80b6c3` | 日時別job表示、未送達/重複未確認、安定未成立を実読。 |
+| 現CORE `codex/returns/core.md` | 開始時`e5834c6`; blob `865e3309da04c167b1573081e4cd068160aa6861` | 巡回161の11群表と受領前/受領後gateを再読。named custodian/current claim、権威locator、ACL/private転送許可、Windows原票は未取得。 |
+
+HQ巡回161 `5be3856`はCORE `e5834c6`を文書上確認し、build-out巡回159 `ee87fae`もその後着返却をref/path/blobと内容要約で記録している。作業中に届いたHQ `ac542b4`の巡回162追記も読み、同じCORE baselineを含む内容を確認した。ただし依頼者の実画面指示ではHQ巡回162と構築巡回161は並行実行中・未完了であるため、ac542のcommit存在を完了とは扱わない。いずれの文書/Git照合も業務原票、Windows実機、現行claim、個別アクセス/転送承認の検証ではない。今回作成するCORE更新はこれらのcutoffより後着となる。
+
+### 受入照合継続—未取得の個別前提
+
+今回、新規のWindows原票、権威source、owner/claim、アクセス許可、private転送承認は到着していない。前節までの群別表を維持し、実名や許可状態を推定せず、以下の再開条件を一件ずつ保留する。
+
+| 群 | 受領開始前に正規sourceで特定するもの | 受領後に原fileごと照合するもの |
+|---:|---|---|
+| 1 | S01 version/deployment owner、manifest/root custodian、read/export権と全配備bytesのprivate transfer承認 | manifestにある全original bytesをfile単位に再hashし、版・file集合・declared/computed SHA-256/sizeを一致確認。 |
+| 2 | stage0 log custodian、canonical log source、既存logの閲覧/export権 | `stage0_runs.jsonl`と自然cycle 2件のrun ID、開始/終了UTC、execution ID、hash/sizeを確認。 |
+| 3 | Windows System/Application channel custodian、保持範囲、native `.evtx` export ACL/転送承認 | 群2と同じcycle範囲のnative `.evtx`をhashしID/UTC linkage確認。`.clixml`は派生fileとして別扱い。 |
+| 4 | diagnostic collectorおよびverify issues/collection/event各source custodian、個別read/export権 | 各原fileを別々にhash/sizeし、run/cycle/execution ID/timeとsourceを照合。 |
+| 5 | failure queue custodian、当時のdeployed source/schema ownerと該当versionへのread権 | 同一failure runのqueue data、完全traceback、当時source、schemaを4原fileで照合。 |
+| 6 | receiver/deployment owner、CMD1020 issuer/verifier log custodian、versionとrefusal logの閲覧承認 | verifier source、deployed version、拒否logをrefusal execution ID/timeで相互link。 |
+| 7 | CMD1020 rev3 custodian、hash record access、raw bytes transfer承認またはattestation issuer/trust authority | target full hashをreport transport hashと分ける。許可されたoriginalを再hashするか同一rev3/full-hash attestationを独立検証。 |
+| 8 | CMD2342 document owner、issuer/hash-calculation owner、current original/計算根拠の別々の閲覧承認 | original、issuer hash/body bytes、byte boundary/例外根拠を別hashし、revision・execution/timeを結合。 |
+| 9 | S01/queue/receiver各owner-claim register custodianと各export権 | current claimを3領域別fileとして受け、effective/update UTC・source・hash/sizeを確認。過去ACKで代替しない。 |
+| 10 | FLEET custodian、existing job admin、process owner、snapshot/mapping/sourceのread-only転送権 | FLEET snapshot、実job/process mapping、裏付けsourceを別file/hashで照合し、scope/effective time/ID/run-cycle/query linkageを確認。jobを操作しない。 |
+| 11 | Windows operator/collectorとmanifest trust-anchor custodian、manifest export/独立trust検証権 | raw manifest/file metadataとtrust anchorを別々に確認し、全file hash、UTC、run/cycle/execution ID/time、集合linkageを検証。 |
+
+全群共通で、正規register/管理sourceから現任custodian・承認権者・有効時点を確認し、対象範囲・read/export・情報分類・restricted保管先・private転送先の承認記録を得るまで取得を開始しない。各raw fileは改変せず、operator取得UTC/HQ受領UTC、run/cycle・execution ID/time（staticは根拠付きN/A）、declared/computed SHA-256/size、revision/effective time、source linkageを1 file 1 rowで記録する。hash・権限・ID linkageのどれかが確認できない場合は`not retrieved`、`received-unverified`または`unable to verify`のまま保留し、PASSにしない。private bytes/pathと個人・認証・顧客非公開情報を公開repoに置かず、opaque referenceと非機微な結果だけを記録する。
+
+現状は原票11群、named custodian/current claim、権威source locator、ACL、private transfer approvalが未取得。CMD1020 `BLOCKED`、STOP/HOLD50維持、判定変更/PASS格上げなし。画面下部の指定未送信キュープレビューは開く・編集・削除・Retry・実行せず、そのままにした。対外送信・応募・投稿・納品、job変更/新設/実行/再送、実機操作なし。
+
+**やりのこしたことは？** 群ごとの現任担当/current claim・権威source・read/export権・private転送承認を権威記録で確認し、承認済みprivate経路で原票を受領してhash・取得/受領UTC・run/cycle・execution ID・linkageを照合すること。CMD1020全ACK/拒否原票、既存jobの全履歴/receipt/settings audit/宛先側重複記録は未取得。HQ巡回162・構築巡回161の完了cutoffと、今回追記の次回HQ検証/build-out集約も未確認である。
