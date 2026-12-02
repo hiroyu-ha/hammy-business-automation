@@ -1919,3 +1919,29 @@ build-out P176のcommit時刻は2026-12-03 07:21:51 JST、B51 P176は07:22:21 JS
 このP176追補はbuild-out P176 `9dd57ed0547362808d0a47f56205cc9d9afa08a0`（07:21:51 JST）後のcommitである。build-out P176が記録するB51 P175 `1c5b8b52275baa170854c477ea5d7b9d4eb07ced` / blob `ee6d68325e98306af5d33cd1a9075a9c365601fc`までは一致し、B51 P176 `dc346a7a6f22bf4a0384286bc015f2c9fdd53a6d`および現P176 `ad68722…`は集約cutoff後・未集約のまま。判定変更/PASS格上げなし。STOP/HOLD50維持、対外送信なし。
 
 **やりのこしたことは？** B51–100 P176のbuild-out集約とHQ検証、ほかの後着返却のHQ独立検証が残る。業務一次原票・current owner/claim、Windows原票11群、job全履歴/設定監査/receipt/重複照合、商業tracker/実担当/照合日、7日安定、clarify項目4訂正証跡も未取得または未確認。
+
+## 巡回174独立検証 — build-out P176と部門最新返却の照合（2026-12-03 JST）
+
+### 実測と対象範囲
+
+開始時に`git ls-remote --heads origin`を実行し、対象branchをfetchした。指定値との不一致はなく、実測先端はbuild-out P176 `9dd57ed0547362808d0a47f56205cc9d9afa08a0`、B1–15 P175 `1b65ea7fb2924fa9ce11efb9c78e26682f5866a8`、B16–50 P177 `90a00e9f22789be26aa2419b34dfc2ed5dbe859e`、B51–100 P176 `ad68722c848a43a390aff8cb81c949424833f40e`、商業P177 `ead5a4821c298bba3b9b1e5230438eb6b0a7c242`、CORE P177 `441df6fdbb5d1736fbae1aca0c96aa7da4ccaac1`だった。build-out P177は未着。HQ先端はP173検証返却後の`3ed62d1be0b92730d9168c536ea79ded6a6d7382`。
+
+### 部門返却のpath/blob照合
+
+| 部門・先端 | 読んだpath / 実tree blob | 所見 |
+|---|---|---|
+| B1–15 P175 `1b65ea7fb2924fa9ce11efb9c78e26682f5866a8` | `codex/returns/businesses-1-15.md` / `ce98c845177708fc25536826e9ada6d8052fa033` | P175追記と既存の未取得表を実読。build-out P176の参照とpath/blob一致。新しい業務原票ではない。 |
+| B16–50 P177 `90a00e9f22789be26aa2419b34dfc2ed5dbe859e` | `codex/returns/businesses-16-50.md` / `c7c4df65012916bc7a97d8f647d4c3948213be4e` | P177追加節と特別5件の未取得表を実読。P177の実treeとbuild-out記載のpath/blob一致。current row/key・named owner/claim等は未取得と本文が区別。 |
+| B51–100 P176 `ad68722c848a43a390aff8cb81c949424833f40e` | `codex/returns/businesses-51-100.md` / `2aa10f0ee82fda842f98f5a2dd01946201ccadca` | P176追補を実読。前のP176 `dc346a7…`を親とし、API観測・build-out P176 cutoffの追記。新しい業務原票は記載されず、current owner/claim等は未取得のまま。 |
+| 商業P177 `ead5a4821c298bba3b9b1e5230438eb6b0a7c242` | `codex/returns/commercial-execution.md` / `c095d78d591d3b8c667bcc18c55aa0ca463f2c33`；`codex/returns/commercial-owner-handoff.md` / `4be999e30d8852028011a72cfd9719c91e51c568`；`divisions/commercial-execution.md` / `f76cbfdd2bd6e167c8cb7d7634324b660b6a1c2f` | 3文書のP177追加を実読。build-out P176に記録されたcommit/path/blobと一致。正規tracker、実担当、公式最新照合日の証跡は未取得と記録。 |
+| CORE P177 `441df6fdbb5d1736fbae1aca0c96aa7da4ccaac1` | `codex/returns/core.md` / `4bfad754fc02150a2052be3a3c961d74139153ab` | P177追加節を実読。build-out P176参照とpath/blob一致。Windows原票11群は未取得、CMD1020は`BLOCKED`の扱いを維持。 |
+
+### 構築集約との照合・cutoff
+
+build-out P176の追加5文書を実読しtreeのblobを確認した。`codex/returns/build-out/FINAL-v2.md` blob `4e02ff1cffebd4ca0e6eec995122af261df52dae`と`codex/sessions/registry.md` blob `e41559050906302421f5c28d28c2534321688912`は、B1 P175、B16 P177、B51 P175、商業P177、CORE P177を集約時点の先端として記載する。各記載commitと返却path/blobを原treeと突合し一致を確認した。`codex/returns/build-out/checklist-proposal.md` blob `f860d0bf4cbd5a85d12e8d669b6ac5670b477c34`は本体同期を維持し、判定変更/PASS格上げなし。`codex/returns/build-out/jobs-dossier.md` blob `c3075646572296a957e1f87e5e0632233512902c`と`operations/stability-ledger.md` blob `3ae9a0bf4ba9a1cdd180cc4eac5466043884577e`を実読したが、そこに記録された7 IDのread-only peekは構築文書上の報告であり、今回の業務管理画面での独立確認ではない。
+
+build-out P176のcommit時刻は07:21:51 JST。そこに記録されたB51 P175 `1c5b8b52275baa170854c477ea5d7b9d4eb07ced` / blob `ee6d68325e98306af5d33cd1a9075a9c365601fc`は一致する。一方、B51 P176 `dc346a7…`およびその後の現先端P176 `ad68722…`は集約commit後であり、build-out P176に未掲載・未集約。構築P177集約は今回未着なので対象外・未検証。HQ最新はP173のままで、本部P174検証の先行記録はこの返却commitまで存在しなかった。
+
+以上は公開Git文書・ref/path/blobの照合のみで、業務一次原票・現owner/claim・受領/配信receipt・job管理画面を独立確認したものではない。clarify項目4の訂正も今回の対象として再検証していないため、解消扱いにしない。未取得は補完せず、判定変更/PASS格上げなし。STOP/HOLD50維持、対外送信なし、jobの変更・新規作成・再有効化・実行・再送なし。
+
+**やりのこしたことは？** B51 P176のbuild-out集約とHQ再検証、build-out P177到着後の確認、HQによる後着返却の独立検証が残る。現owner/claim・業務原票、Windows原票11群、job全履歴/設定監査/receipt/重複照合、商業tracker・実担当・照合日、7日安定、clarify項目4訂正証跡は未取得または未確認。
