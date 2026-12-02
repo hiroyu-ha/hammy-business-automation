@@ -632,3 +632,13 @@ tracker/custodian・実担当・公式照合日は未取得、役割と取得経
 正規tracker/custodian・実担当・公式最新照合日の原票は未取得。持ち主の役割と取得経路は返却本文に具体化。照会文未送信。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし。
 
 **やりのこしたことは？** HQ173の確認、P176後続検証・集約、tracker・担当・照合日の原票取得と本部照合。
+
+## 巡回177 — HQ172・構築175のcutoff追記
+
+開始時に`git ls-remote origin`および全branch fetchを実施。HQ先端`26082fe9629c415c0bde3968360f328439780d34`の`codex/returns/hq.md` blob `1a8c7e1a2fd0fd099fb10d607a4fc08fb6cafd06`で最新の巡回172検証節を実読した。商業P174の文書/path/blob照合までで、業務原票やtracker/担当/照合日の検証ではない。HQ173以降は未着。
+
+構築先端`95489fe5c65c0e982998d3903867b73f669e7b36`の巡回175集約を実読した（FINAL-v2 blob `43112cb0421cdedabee7b0b560f96001ee04eae0`、registry `cb98dd0e1e71ccdf57ded2150ee8a97ea4ea0f09`、checklist `e98d7645b2c02f793fa7178e55ffa14f2a071308`、jobs dossier `729afbccb6a0c0baa994589d1d6d3b1988f34eac`、stability ledger `71047d07a1364d2cc8dcc4e12102bab9745c710d`）。商業P175は構築側の文書参照に登録済みだがHQ172 cutoff後。商業P176はHQ172/構築174 cutoff後着。ジョブ台帳は07:11 JSTの表示不整合・receipt未取得等を記録し、7日安定を認定していない。今回管理画面や業務原票を追加確認していない。
+
+正規tracker/custodianは本部責任・ACL台帳管理者が登録locatorと権限原票から特定する。実担当は責任表管理者/custodianが期間付き割当行・履歴で示す。公式最新照合日は確認済みtrackerのfield/log閲覧権限者が原記録locator、値、timezone、定義を読み取り専用で提示する。3項目とも未取得。照会文は未送信。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信・応募・投稿・納品なし、定期job変更・新設・実行・再送なし。
+
+**やりのこしたことは？** 3項目の原票を持ち主経由で取得し本部が照合すること。HQ173以降および構築176以降のref到着時はcutoffを再確認すること。

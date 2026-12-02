@@ -1447,3 +1447,23 @@ HQ最新ref `26082fe9629c415c0bde3968360f328439780d34`（`codex/returns/hq.md` b
 STOP/HOLD50維持、判定変更・PASS格上げなし。対外送信なし。定期job変更・新規作成・実行・再送なし。
 
 **やりのこしたことは？** HQ173検証の到着確認と実読、P176返却の後続検証・集約、正規tracker/custodian・実担当・公式最新照合日の原票取得と本部照合。
+
+## 巡回177 — HQ172・構築175 cutoffでの確認
+
+### 開始時のref実測と読了範囲
+
+開始時にリポジトリ`/workspace/hammy-business-automation`で`git ls-remote origin`を実行し、全branchをfetchしてremote-tracking refとの一致を確認した。先端はmain `a1644a1d8de6782ea75cea07f8a26602598bc80d`、feat/initial-handover-index `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、build-out `95489fe5c65c0e982998d3903867b73f669e7b36`、businesses-1-15 `1b65ea7fb2924fa9ce11efb9c78e26682f5866a8`、businesses-16-50 `8f3ad87741f3bbfd0ea96042a11e51adb2f015da`、businesses-51-100 `c6aee4306367e0bb0f781f5e27aa21dfd4f2cb56`、clarify-unknowns `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、commercial-return `bb0b442432c8170a5c49d92f6661e0cadd4776f0`、core-return `f24420e25c077ca96308e509150b657ea0ba687d`、hq-return `26082fe9629c415c0bde3968360f328439780d34`。最初にrepo外の`/workspace`で実行した`git ls-remote origin`は「origin does not appear to be a git repository」で失敗し、正しいrepositoryで再実行した。
+
+HQ最新は`26082fe9629c415c0bde3968360f328439780d34`（`codex/returns/hq.md` blob `1a8c7e1a2fd0fd099fb10d607a4fc08fb6cafd06`）。本文の最新検証節（巡回172）を実読した。商業P174 `cc82b8673f7ae25553d71cbb2f587bca28ce025e`の3文書と構築173を文書/path/blobの範囲で照合した記録である。業務原票、tracker、現担当、照合日やreceiptの独立検証ではない。巡回173以降のHQ検証は現在のref・本文では未着。
+
+構築最新は`95489fe5c65c0e982998d3903867b73f669e7b36`（`Aggregate patrol 175 latest returns`）。FINAL-v2 blob `43112cb0421cdedabee7b0b560f96001ee04eae0`、registry `cb98dd0e1e71ccdf57ded2150ee8a97ea4ea0f09`、checklist proposal `e98d7645b2c02f793fa7178e55ffa14f2a071308`、jobs dossier `729afbccb6a0c0baa994589d1d6d3b1988f34eac`、stability ledger `71047d07a1364d2cc8dcc4e12102bab9745c710d`を実読した。FINAL-v2/registry/checklistは商業P175 `67d2d5dc694a4d2e606cd6bf5eeb4c094ff74cd7`の3文書blobをHQ172後着として登録し、P176 `bb0b442432c8170a5c49d92f6661e0cadd4776f0`をHQ172・構築174 cutoff後着とする。構築175本文はB1 P175、B16 P176、B51 P174、商業P176、CORE P176を後着refとして記録し、原票ベースの判定変更/PASS格上げなしを維持する。jobs dossier/stability ledgerは07:11 JST時点の既存7 IDのpeekで、51–100の実行中runと時刻表示不整合、delivery unknown、receipt・全履歴・recipient側重複照合の欠落を記録し、7日安定は未認定。今回、それらの業務原票・管理画面を別途検証していない。
+
+### 商業の検証cutoffと未取得項目
+
+巡回176商業返却`bb0b442432c8170a5c49d92f6661e0cadd4776f0`（main blob `54046d1e9d23ad9fc3a731427e2cf313726938df`、handoff blob `a08294c0ab18c6b708781d1430a1a18004b9be44`、division blob `283f0e484d74391f789b53f367a9fca4922788cc`）は、構築174にP175の3 blob登録があることとP176のcutoff後着を記録している。HQ172が直接照合した商業返却はP174まで。したがってP175は構築175で文書参照登録済みだがHQ172 cutoff後、P176は今回開始時点でHQ・構築双方の後着である。新しい業務原票を得た扱いにはしない。
+
+未取得項目と必要な原票・役割・取得経路を個別に維持する。(1) 正規tracker/custodian: 本部の責任分担・ACL台帳管理者が正規登録と実custodianを確認し、公式locator、tab/field/log ID、閲覧権限根拠を返す。経路は責任/ACL台帳の読み取り確認とtracker登録原票の照合。(2) 実担当者: 責任表管理者または確定後のcustodianが対象範囲・適用期間を含む現行割当行と根拠locatorを提示する。経路は責任表の原行・変更履歴を読み取り確認。(3) 公式最新照合日: 正規trackerが特定された後、該当日付field/logの閲覧権限者が原記録locator、値、timezone、field定義を返す。経路はtracker本体/公式照合ログの読み取り専用確認。3項目すべて未取得で、実名・tracker名・日付は記録しない。照会文は作成済みの下書きのみで、送信していない。
+
+STOP/HOLD50維持。判定変更/PASS格上げなし。対外送信・応募・投稿・納品なし。定期job変更・新設・実行・再送なし。
+
+**やりのこしたことは？** 正規trackerとcustodian、適用期間付き実担当原票、公式最新照合日を裏付ける原記録を各持ち主経由で取得し、本部が照合すること。HQ巡回173以降の検証到着と構築巡回176以降の集約も、到着時に実読・cutoff確認が必要。

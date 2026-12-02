@@ -768,3 +768,15 @@ tracker/custodian・現担当・公式照合日の原票は未取得。持ち主
 構築174 FINAL-v2 `957a6279dcd36ba82234e1a8510fd55d5d6d011e`・registry `e5e5866b2b87654ef2518b80f3b981a3ff20aa19`の該当節を実読。商業P175 `67d2d5d`は3 path/blobがHQ172後着として構築174に登録済み。P176はHQ/構築両cutoff後着。正規tracker/custodian、実担当、公式照合日の原票と取得経路は部門返却に記録。3項目は未取得、照会文送信なし。STOP/HOLD50維持、判定/PASS変更なし、対外送信なし。
 
 **やりのこしたことは？** HQ173到着確認、P176の後続検証/集約、tracker・担当・照合日の原票取得と本部照合。
+
+## 巡回177 — 担当者に渡す未取得原票の明確化
+
+開始時の実refはHQ `26082fe9629c415c0bde3968360f328439780d34`（最新本文は巡回172検証）、構築 `95489fe5c65c0e982998d3903867b73f669e7b36`（巡回175集約）、商業 `bb0b442432c8170a5c49d92f6661e0cadd4776f0`（巡回176返却）。全branchを`git ls-remote`で実測しfetchした。HQ172が文書/path/blobで直接照合した商業返却はP174まで。構築175はP175の文書blobを後着記録し、P176をHQ172・構築174 cutoff後着と区別する。これは業務原票の検証ではない。
+
+| 未取得項目 | 要る原票 | 持ち主の役割 | 取得経路（送信なし） |
+|---|---|---|---|
+| 正規trackerとcustodian | 本部責任/ACL台帳の該当行、公式tracker登録(locator・tab/field/log ID)、権限根拠 | 本部責任分担・ACL台帳管理者。custodianの特定後はtracker登録管理者 | 責任/ACL台帳をread-only確認し、正式登録とlocator/権限原票を突合 |
+| 実担当者 | 対象範囲・適用期間付き現行割当行と変更履歴、根拠locator | 責任表管理者または確認済みcustodian | 責任表の原行と有効期間・変更履歴をread-only確認 |
+| 公式最新照合日 | 正規trackerの日付fieldまたは公式照合logの原記録locator・値・timezone・field定義 | 該当field/logの閲覧権限者（custodian確認後） | 正規tracker/公式logをread-onlyで開き、原記録と定義を確認 |
+
+3項目はすべて未取得。人物名、tracker名、照合日を推測しない。照会文は下書きであり送信していない。STOP/HOLD50を維持し、判定変更/PASS格上げ、対外送信・応募・投稿・納品は行わない。やりのこし: 上記3原票の取得と本部照合。
