@@ -720,3 +720,19 @@ receiptを閉じるには各IDの管理画面で「実行履歴」のrun ID・�
 最終ref時点でB1 P181返却も確認した。同返却も7件の全履歴/receipt/audit未取得の留保を維持しており、今回の既存7 IDのread-only観測を超えるreceipt情報は追加していない。
 
 push後到着のB51 P182最小返却（`51bc45936505c9c26994987cb3827931ef398783`）にもjob receipt/設定監査/全run記録の追加原票はない旨を確認した。jobの観測値は08:45頃の管理面peekだけを維持し、再測定値とは混同しない。
+
+## 2026-12-03 JST read-only再確認（巡回182）
+
+観測時刻 `2026-12-02 23:57 UTC`（JST換算 `2026-12-03 08:57`）。既存7 IDをpeekで個別確認。スケジュール/状態は観測値の表示を転記。設定変更なし。failure=falseのcompleted結果は配信receiptを意味せず、全run履歴や重複不在の証明でもない。
+
+|Job ID|観測状態／次回 JST|最新run ID・予定→開始→終了 JST|結果／配信|
+|---|---|---|---|
+|`6b05b6f47cb88191b5a3e4d7b7536156`|active/enabled、12/03 09:00|`c3b5b8f2-3ffc-8331-b861-48f003a4fccc`: 12/02 21:00 → 20:58:46 → 21:01:52|completed, failure=false / unknown|
+|`6b05b6cd1e708191a9afb52a252cdfbe`|active/enabled、12/03 09:09:49|`6729d6af-f15c-8328-82e9-b3130c6717b2`: 12/03 08:09:49 → 08:10:17 → 08:14:15|completed, failure=false / unknown|
+|`6b0637c0d84c81918b39426079e2bdbe`|finished/disabled、次回なし|`5159a553-8018-8332-a65a-06faa58a1a75`: 11/30 23:00 → 23:01:48 → 23:07:57|completed, failure=false / unknown|
+|`6b0613a89ce081918c5eafe9357893c6`|active/enabled、12/03 09:30|`b45aece3-3484-8326-811a-2f88f4592fda`: 12/02 21:30 → 21:33:15 → 21:37:07|completed, failure=false / unknown|
+|`Automation_ef584e3760788191bc70294b263500b4`|active/enabled、12/04 08:00|`83e1c0da-3b30-8323-96d5-9457fea27f4b`: 12/03 08:00 → 07:59:31 → 08:04:05|completed, failure=false / unknown|
+|`6b05ba93e590819189c44d2e0b766710`|active/enabled、12/03 09:00|`38266c06-2bec-832b-8776-73ec72620f1c`: 12/02 21:00 → 20:58:06 → 21:00:16|completed, failure=false / unknown|
+|`6b05900f418481918dd2d08bec65ef5a`|active/enabled、12/03 09:45|`fd5fb0ed-d124-8323-a6f9-b62577189f1c`: 12/03 08:45 → 08:46:58 → 08:50:32|completed, failure=false / unknown|
+
+receipt・宛先側の適用結果は全件未取得。payload識別子または冪等キーとrun IDを結ぶ比較がなく、重複は独立照合できていない。設定監査の変更者・時刻・変更前後値も未取得。閉じるには各IDの実行履歴詳細（run ID/時刻/result/status）、delivery/receipt detail（receipt ID・宛先・状態）、設定変更履歴および宛先側receipt/payloadキーが必要。今回jobを変更・作成・再有効化していない。

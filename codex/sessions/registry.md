@@ -1527,3 +1527,16 @@ ACK状態は本返却の実読範囲を超えて更新していない。未取�
 追記: 最終再測定後にB1もP181へ前進。`codex/businesses-1-15-return` @ `dbb1d6df6d37cb4621c5c0ee46ab65a29942352b`、`codex/returns/businesses-1-15.md` blob `d0a50d32c66b2dbae7039031a74233a95245d587`。本文を実読し、HQ P178検証cutoff後着として区別した。ACK追加なし。
 
 追記: push後に到着したB51 P182最小返却を確認。`codex/businesses-51-100-return` @ `51bc45936505c9c26994987cb3827931ef398783`、`codex/returns/businesses-51-100-patrol182.md` blob `c40ecdd354fefdf0ce2b58ecf36a2a77a32199a0`。全文実読。GitHub API一覧参照のみの環境だったとの返却記録で、B63/B86/B96/B97/B73/item08の原票・owner/claim・受入証跡は未取得。HOLD50維持。ACK/業務原票取得へ読み替えない。
+
+## 巡回182実読・登録（2026-12-03 JST）
+
+|区分|branch @ commit|実読path @ blob|
+|---|---|---|
+|HQ P178|`codex/hq-return` @ `9a1f3c609e3b085eb85665c278cc26b940c357dd`|`codex/returns/hq.md` @ `24c2dae38b1b28a412d859722499c7ca9627b852`|
+|事業1–15 P181|`codex/businesses-1-15-return` @ `dbb1d6df6d37cb4621c5c0ee46ab65a29942352b`|`codex/returns/businesses-1-15.md` @ `d0a50d32c66b2dbae7039031a74233a95245d587`|
+|事業16–50 P182|`codex/businesses-16-50-return` @ `784b8ae64d5e1b04b12a6b3d18708d9fc19958a4`|`codex/returns/businesses-16-50.md` @ `d0df0520e394fb972395cb9534bca252e6378c4b`|
+|事業51–100 P182|`codex/businesses-51-100-return` @ `51bc45936505c9c26994987cb3827931ef398783`|`codex/returns/businesses-51-100-patrol182.md` @ `c40ecdd354fefdf0ce2b58ecf36a2a77a32199a0`|
+|商業実行 P183|`codex/commercial-return` @ `c883927b0cdc93fe2db759e533a03393e761e53f`|main `1b9f3d842c58c1d25778b51335f1e5226d06dcc4`; handoff `bdd6a65a578f3556e7639f1cdebb5cc208b1af7c`; division `e58fa71e325b1cc2c02fad8974ae340569ecfd38`|
+|CORE P183|`codex/core-return` @ `db4fc0ed34d480e3fb602f8831e85dfb547caa50`|`codex/returns/core.md` @ `e7e4dc9909c5adffb907c01f739dfccd0a4ea4b7`|
+
+HQの独立検証範囲は文書/path/blob参照に限定され、部門返却の応答をHQ検証済みへ拡張しない。新しいACKの実画面証跡は今回確認していない。build-out P181完了先端は `da895f12bde0ff6de6e8c6f56951baa55d2a7790`。STOP/HOLD50維持。

@@ -1815,3 +1815,24 @@ HQのP178検証は既存Git資料を対象とする独立文書検証であり�
 ### push後の最終確認で到着した事業51–100 P182
 
 push後の `ls-remote` で事業51–100が `0dc48adab639e0a43a2d4d0895d27dd6c5b3f3bc` から `51bc45936505c9c26994987cb3827931ef398783` へ前進していたためfetchし、新規文書 `codex/returns/businesses-51-100-patrol182.md` blob `c40ecdd354fefdf0ce2b58ecf36a2a77a32199a0` を全文実読した。本文は巡回182の最小要旨で、作業環境が使えずGitHub APIでbranch一覧を見た旨、HQ P178/構築P180とP181 cutoff後着、B63/B86/B96/B97/B73/item08の正規原票・owner/claim等が未取得であること、HOLD50維持・判定変更なしを記載。これは内容の自己申告であり、原票や現owner/claim、受入証跡の取得ではない。後着として今回登録し、HQ独立検証済みとは扱わない。
+
+## 巡回182集約（2026-12-03 JST）
+
+開始時に `git ls-remote` で対象branchを再測定し、明示refspecでfetchした。今回実読した返却は以下のとおり。先端は依頼に指定されたものと一致した。ただし事業51–100は先端 `0dc48ad...` の後に、push前後の再測定でP182が到着しており、その最新要旨も今回含めた。
+
+|対象|branch tip|path / blob|確認したこと|
+|---|---|---|---|
+|HQ P178|`9a1f3c609e3b085eb85665c278cc26b940c357dd`|`codex/returns/hq.md` / `24c2dae38b1b28a412d859722499c7ca9627b852`|P178の独立検証節。Git上のcommit/ref/path/blobと返却文書を照合した範囲。業務原票の検証ではない。HQの当時のcutoffではbuild-out P180、B1 P180等を扱い、B1 P181やB51 P182は後着。|
+|事業1–15 P181|`dbb1d6df6d37cb4621c5c0ee46ab65a29942352b`|`codex/returns/businesses-1-15.md` / `d0a50d32c66b2dbae7039031a74233a95245d587`|B04/B06 owner/claim、注文から受領までの原票、7 job全履歴/receipt/audit、CMD1020全ACK/全保存先検索の未取得を維持。HQ P178のcutoff後着。|
+|事業16–50 P182|`784b8ae64d5e1b04b12a6b3d18708d9fc19958a4`|`codex/returns/businesses-16-50.md` / `d0df0520e394fb972395cb9534bca252e6378c4b`|B20/B35/B44/B41/B45のcurrent row/key、named owner/claim、本番writer・受付・権限者判断の原票は未取得。HQ P177/構築P180等の文書cutoffを区別。|
+|事業51–100 P182 最小要旨|`51bc45936505c9c26994987cb3827931ef398783`|`codex/returns/businesses-51-100-patrol182.md` / `c40ecdd354fefdf0ce2b58ecf36a2a77a32199a0`|GitHub APIでのbranch観測を記した要旨。B63/B86/B96/B97/B73/item08の原票・owner/claim・受入証跡は未取得。HOLD50維持。HQ P178/構築P180のcutoff後着。|
+|商業実行 P183|`c883927b0cdc93fe2db759e533a03393e761e53f`|`codex/returns/commercial-execution.md` / `1b9f3d842c58c1d25778b51335f1e5226d06dcc4`; `commercial-owner-handoff.md` / `bdd6a65a578f3556e7639f1cdebb5cc208b1af7c`; `divisions/commercial-execution.md` / `e58fa71e325b1cc2c02fad8974ae340569ecfd38`|正規tracker/custodian、実担当、最新照合日は未取得。照会文案は未送信。|
+|CORE P183|`db4fc0ed34d480e3fb602f8831e85dfb547caa50`|`codex/returns/core.md` / `e7e4dc9909c5adffb907c01f739dfccd0a4ea4b7`|Windows原票11群と現custodian/claimは未取得。CMD1020はBLOCKED維持。実機原票なし。|
+
+HQのP178検証はその時点の資料を対象にした文書照合として扱い、今回の部門P181/P182/P183返却をHQ検証済みとは扱わない。build-out P181は巡回181で `da895f12bde0ff6de6e8c6f56951baa55d2a7790` に集約済み。HQ P178文中の「P181未着」は同検証のcutoff時点の記述であり、現在の未集約状態とは区別する。
+
+判定変更・PASS格上げなし。STOP/HOLD50維持。対外送信・応募・投稿・納品なし。定期jobの変更・新設・再有効化なし。
+
+未取得と閉じる情報源: 各事業の現owner/claimと個別原票は正規台帳および原票custodian、Windows原票11群/CMD1020後続原票はWindows実機の承認済み読み取り専用回収と全ACK保管先、job receipt/設定監査/重複照合は7 ID別管理画面履歴と宛先側のreceipt・payload識別子、商業tracker照合日は正規trackerの日付field/公式log、7日安定は連続7日の日次実測、clarify項目4は作成者の訂正commitと修正版本文、事業51–100 P178本文/拒否イベントは元返却branchの実ファイルとGitHub拒否記録が必要。
+
+**やりのこしたことは？** 上記の現owner/claim・事業原票、Windows原票、jobのreceipt/設定監査/独立重複確認、商業tracker照合日、7日安定、clarify項目4訂正、事業51–100 P178原文/拒否証跡は未取得のまま。HQ P178のcutoff後に出た各部門返却に対するHQ独立検証も未確認。

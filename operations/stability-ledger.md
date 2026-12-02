@@ -779,3 +779,14 @@ Daily firing/result collection is only a point-in-time latest-run view, not a co
 ### 2026-12-03 JST 追記 — B51 P182後着文書
 
 push後に到着したGit返却文書を実読した記録。新たなjob ID/runの実測ではないため、当日のjob発火数・receipt・重複・復旧欄に値を補わない。receipt・重複・復旧は未確認、7日安定は未認定。
+
+## 2026-12-03 JST（巡回182時点の実測）
+
+観測時刻: `2026-12-02 23:57:27 UTC`（JST換算 `2026-12-03 08:57:27`）。既存7 job IDをread-onlyで再確認。ジョブ状態・最新run ID・発火/開始/完了は `codex/returns/build-out/jobs-dossier.md` の巡回182節を参照。
+
+- 当日最新runがJST 12/03に発火したもの: `6b05b6cd1e708191a9afb52a252cdfbe` (run `6729d6af-f15c-8328-82e9-b3130c6717b2`, completed/failure=false)、`Automation_ef584e3760788191bc70294b263500b4` (run `83e1c0da-3b30-8323-96d5-9457fea27f4b`, completed/failure=false)、`6b05900f418481918dd2d08bec65ef5a` (run `fd5fb0ed-d124-8323-a6f9-b62577189f1c`, completed/failure=false)。残る4件の最新表示runは12/02または11/30。
+- 結果回収: 管理面のlatest result IDは各latest run IDと一致し、recorded status completed、failure=false。delivery statusは全7件unknown。顧客側の受領・適用結果を意味しない。
+- 重複: run ID以外のpayload/業務冪等キーによる独立比較なし、未確認。
+- 復旧事象: 全履歴/auditを確認していないため未確認。
+
+これは単日の最新表示の観測であり、安定認定ではない。7日連続実測は未充足。過去日を後埋めしていない。job変更なし。
