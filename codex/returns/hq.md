@@ -1540,3 +1540,33 @@ push前の再fetchで、開始時のB1・商業・CORE先端から次のcommit�
 | CORE | `776e5116c0f33ba8a16294a6b7f726761e3f9f7d` / parent `d2d5f1bf6941213a3c30876e89c5c21d37a0137f` / Patrol163 | `codex/returns/core.md` / `b25425cbf0dbde48ee8f9adad132cffdec0322c7` |
 
 これらの後着refは今回未検証として残す。STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信なし。
+
+## 巡回164 — 部門最新返却・構築巡回163集約の独立文書/Git照合
+
+### 開始時の全ブランチ先端・fetch
+
+開始時に`git ls-remote origin`で全branch headsを実測し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`後に確認した。対象refは構築 `c85112062a513bff88b5806294dc9b4e14b69bd6`、前回HQ返却 `e8c094feb8e7ae179fba7b076baf56bf02d282e6`、事業1–15 `4b8ce6c1f5968ba3d4e1790d1c44e958ccfd2346`、事業16–50 `bf1b5c6828a02bc312baa66488e553cf7f1912e3`、事業51–100 `e3a22a836c257bd8af0f547f6f090d499802aa23`、商業 `78aac671fadccb05e2206b992fa5613c3530ea32`、CORE `776e5116c0f33ba8a16294a6b7f726761e3f9f7d`。実測した構築commitは親`39cbe29f509b1472a80b93ee28401993d66e45b4`、subject `Aggregate patrol 163 latest refs`。指定されたHQ `e8c094f`は本巡回の独立検証対象ではなく、完了証拠とも扱わない。
+
+### 構築集約の実読範囲
+
+構築巡回163先端 `c851120…` のFINAL-v2（`codex/returns/build-out/FINAL-v2.md` blob `6d598f74139a41c51df0b8fe205fd0fec3022e3b`）とregistry（`codex/sessions/registry.md` blob `54f91e58c55a212f3b20e41a6b9047872da92db4`）の巡回163 cutoff・後着表を実読した。あわせてchecklist proposal（blob `613861992030bfa18e17339de2be30fc75189b7e`）、jobs dossier（blob `f4e38db5f8f8bdb37f5ace2ed1c5b4414da303e0`）、stability ledger（blob `8dbf0f637fded509732592f4e1bc50262540c655`）の追加記録を確認した。集約文書は最初のcutoffと04:52 JST再fetch後のrefを分けて記録しており、部門後着のcommit/path/blobが以下の実測treeと一致した。巡回163集約commitと記録はGit上に存在するが、Git以外の実行画面やセッション状態はこの検証では観測していないため、処理runの完了までは認定しない。
+
+| 対象 | 実先端と実読path / blob | 本文の巡回番号・集約照合 |
+|---|---|---|
+| 事業1–15 | `4b8ce6c1f5968ba3d4e1790d1c44e958ccfd2346`; `codex/returns/businesses-1-15.md` blob `af6ae466eb44ea25cc2ee93dfd9dc68ad0eb5500` | 本文見出しは巡回163。FINAL/registryの後着行に同SHA・path・blobが一致。文書はB04/B06 owner/claim・注文から受領までの原票、job全履歴/receipt/audit、CMD1020全ACK/全保存先記録を未取得とする。 |
+| 事業16–50 | `bf1b5c6828a02bc312baa66488e553cf7f1912e3`; `codex/returns/businesses-16-50.md` blob `7e86a59bde5ac9fd8df2b52368f242dd8e1282c3` | 本文見出しは巡回163。FINAL/registryに同SHA・path・blobが一致。B20/B35/B44/B41/B45のcurrent row/key、named owner/claim、業務一次原票は未取得と記載。 |
+| 事業51–100 | `e3a22a836c257bd8af0f547f6f090d499802aa23`; `codex/returns/businesses-51-100.md` blob `26827e47d91db4cad9dc6fb6afd55b15a7693544` | 本文見出しは巡回162。FINAL/registryに同SHA・path・blobが一致。B63/B86/B96/B97履歴・採否、B73現行仕様、50件item08一次記録、owner/claim・custodian/locatorは未取得と記載。HOLD50維持。 |
+| 商業実行 | `78aac671fadccb05e2206b992fa5613c3530ea32`; 主文書 `codex/returns/commercial-execution.md` blob `f6231d575b35373f416791aa88e95adecbde3a1c`; handoff `codex/returns/commercial-owner-handoff.md` blob `8bb5f36bed26978343736986991eec945b5da6cb`; division `divisions/commercial-execution.md` blob `0205caec78c113476f6a1ba33b3ac8447866e875` | 本文見出しは巡回162。3 path/blobともFINAL/registryのSHAと一致。正規tracker/custodian、実担当、公式最新照合日は未取得と記載。 |
+| CORE | `776e5116c0f33ba8a16294a6b7f726761e3f9f7d`; `codex/returns/core.md` blob `b25425cbf0dbde48ee8f9adad132cffdec0322c7` | 本文見出しは巡回163。FINAL/registryに同SHA・path・blobが一致。Windows原票11群、current custodian/claim、権威source/ACL/private transfer未取得、CMD1020 BLOCKEDを維持。 |
+
+構築FINAL/registryの開始時スナップショットにはB1 `1355319`、B16 `bf1b5c6`、B51 `b238cec`、商業`feda216`、CORE `d2d5f1b`が記録され、その後着表でB1 `4b8ce6c`、B51 `e3a22a8`、商業`78aac67`、CORE `776e511`へ更新されている。B16は開始時点から`bf1b5c6`で一致する。したがって最新表への反映漏れはこの照合範囲で見つからなかった。これは返却文書・Git参照の完全性だけの確認で、業務原票、current claim/owner、実取引、receipt、受入や成果の独立確認ではない。集約内にある7 jobのpeekやstability記述も構築文書上の記録として扱い、本巡回では再実測していない。
+
+判定変更・PASS格上げなし。STOP/HOLD50維持。対外送信なし。未取得は推測で補っていない。
+
+**やりのこしたことは？** 今回の照合は文書・Git参照に限定され、部門が列記する業務原票/current owner/claim・job receipt/audit・CMD1020全ACK・商業tracker/照合日・CORE Windows原票11群は未取得のまま。構築巡回163については集約commitがGit上にあるが、別の実行画面上のsession完了状態は未確認。HQ巡回163返却`e8c094f`自体も、本巡回では完了扱いせず独立に再検証していない。
+
+### push前再fetchで到着したB16巡回164
+
+再fetchでB16 refが `bf1b5c6828a02bc312baa66488e553cf7f1912e3` から `7ce66f390c44ef0bf229213f1c7a091acf9b9473` に進行した。後着commitの親は`bf1b5c6`、subjectは`Record patrol 164 HQ and build review`、path `codex/returns/businesses-16-50.md` のblobは `841fb1f7e6ea4fe5c0f31c0dad3d2dda1a330cc4`。本文見出しは巡回164。これは今回の開始時対象cutoff後着のため、本文の内容照合・独立検証・build-out収載確認は未実施であり、やりのこしに含める。
+
+最終再fetchではB51 refも `e3a22a836c257bd8af0f547f6f090d499802aa23` から `753dd7bf2c0528c5211cfdfd277cd925687a04c3` へ進行していた。後着commitの親は`e3a22a8`、subjectは`Record patrol 163 HQ and latest build review`、path `codex/returns/businesses-51-100.md` blob `84b32c7420c9e36eaeacbb8256ec8e80d59bae96`。本文見出しは「巡回163相当（巡回164追いつき）」。内容照合・独立検証・build-out収載確認は未実施であり、やりのこしに含める。
