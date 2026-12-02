@@ -176,3 +176,49 @@ STOP and HOLD50 remain in force. No recurring job was created or changed; no ext
 | 7 | 再検証済み | `recovery/README.md` / feat@`fb13eee76a1105f66b6d3efad24e2a083e718981` / `d7d8a6994999ed13909c29b83913db13f6041251` | Windows packとread-only kitの実在パスを参照し、このディレクトリにはREADMEのみと明記。原票は未受領であり、実機作業を完了扱いしていない。実ツリー `recovery/` は本READMEだけ。 |
 
 7ファイルに顧客/個人の原票値、メールアドレス、一般的な認証tokenパターンの明白な記載は見つからなかった（限定的なパターン検査であり、未知形式を含む完全保証ではない）。内容は指定先端と当該ファイルblobにより識別した。チェックリスト本体は変更せず、判定適用は本部判断に残す。STOP/HOLD50は維持し、job変更・新規作成、対外送信、移行/完了の推測は行っていない。
+
+## Checklist item 02 — access-record re-verification pack
+
+作業日: 2026-12-02 JST。冒頭で `git fetch origin` を実行。今回の正とした公開リポジトリ先端は `feat/initial-handover-index@514cb2937abfe97c96c8954e0a4540049bb1ca8c`。この節は証跡・所在・取得範囲の記録であり、項目02の判定を行わない。
+
+### 1. 公開ツリーのパターン走査
+
+対象はfeat@`514cb2937abfe97c96c8954e0a4540049bb1ca8c` のtracked全44ファイル（全てUTF-8テキストとして読取可能）。`git ls-tree -r` で対象pathを列挙し、各blobを読み取り専用で走査した。該当値は出力・転記せず、パターン別hit数のみ集計。
+
+| 分類 | 走査したパターン例 | 該当行 |
+|---|---|---:|
+| 認証情報 | PEM private-key header、GitHub token、OpenAI `sk-` key、Google OAuth `ya29.`/API key `AIza`、AWS access-key、Bearer token、password/secret/API-keyの値代入 | 0 |
+| 個人連絡先 | メール、国内電話（区切りあり/なし）、郵便番号 | 0 |
+| 個人/顧客識別値 | 米国SSN形式、12桁/12–19桁の連続数字、日本の個人番号形式、既知の案件ID例 `388xxx` | 0 |
+
+この走査で上記patternの一致はありませんでした。これは定義した文字列パターンだけの機械走査で、未知形式・難読化/分割・画像内文字・文脈上の氏名/住所などを完全に検出するものではなく、非公開情報が絶対にないとの保証ではありません。公開repo上のDrive IDやcommit/task識別子は資料の参照値として扱い、認証情報とは判定していません。
+
+### 2. Codex環境 hammy-business-automation の画面共有状態
+
+Codex画面を直接確認するため `https://chatgpt.com/codex` をCloud browserで開いたが、画面の応答は **`Domain forbidden`**。Codex環境の画面は描画されず、環境選択、共有者、接続先repo、task一覧/状態、画面上の権限はいずれも今回の画面から確認できなかった。状態を推測で補わない。
+
+画面ではない別の読み取り証跡は以下のとおり。これらは歴史記録/APIの範囲であり、今のCodex環境画面を確認したものではない。
+
+- `ledger/decisions.md`（feat@514、blob `2cef842775997c0c00b33820e1c1c9c1c0e13ca9`）: ownerのworkspace repo決定、誤作成repoの凍結、2026-12-01のCodex Cloud環境作成・公開と最初のtask開始を記録。repository/account接続完了はowner報告条件のまま。
+- `codex/sessions/created-20261202.md`（feat@514、blob `55af24aad4560e2b1f9c2201f3a9b23aa216d09c`）: 6部門taskが hammy-business-automation 環境で作成されたとのsource-side記録、作成時間帯、task URL/ID、作成時に観測したACKを記載。後日の現在状態ではない。
+- `codex/sessions/registry.md`（build-out@`c9f471bcac4e44da518d3a338807b27f188b3f7b`）: source-side task作成記録と、2026-12-02 01:05–01:07 JSTのClaude本部画面観測の伝達記録を保持。文書自身がその画面確認はClaude側の観測でCodexによる独立確認ではないと区別し、後続時点のtask画面は未取得としている。
+
+### 3. アクセス記録の所在一覧
+
+| 記録対象 | 主な所在 | 現在読める証跡/範囲 |
+|---|---|---|
+| workspace repoの決定、公開範囲、誤作成repoの扱い | `ledger/decisions.md`（feat@514 blob `2cef842775997c0c00b33820e1c1c9c1c0e13ca9`） | Owner-confirmed 2026-12-01の決定記録。公開repoと凍結対象を区別。現行GitHub roleの画面証跡ではない。 |
+| repo識別子、公開/非公開区分、初期main HEADの記録 | `manifest/sources.md`（feat@514 blob `b9d363de03451a3a7a28d4264aefa6ed1dc90ef6`） | `hammy-business-automation`をworkspace repoと記録し、作成時のinitial main commitを指す。作成時の記録で、最新HEADを表すものではない。 |
+| 項目02/20の本部判定と理由 | `acceptance/checklist-20.md`（feat@514 blob `967b0440a6622d217a2ac857238c1e1d8b9baba2`） | #02はIn progress。過去のowner/visibility/read-write/main記録と、fresh access-record再確認が必要とのHQ判断を併記。#20もIn progress。今回この判定は変更していない。 |
+| Codex接続時の規則、branchでの書戻し方法 | `codex/README.md`（feat@514 blob `fb2a8d44f605e178d620dc5b596efda1bf927ae6`） | owner確認まで未接続として扱う規則、mainへ直接pushしない規則、公開情報境界を記載。 |
+| 初回の環境/task作成記録 | `codex/sessions/created-20261202.md`（feat@514 blob `55af24aad4560e2b1f9c2201f3a9b23aa216d09c`） | 上記「画面共有状態」欄の範囲。作成時点だけ。 |
+| 既存のrepo接続・アクセス確認履歴 | `codex/returns/hq.md`（codex/hq-return@`797e3884e7a51ade3c6b1789c5808b412382cf13`） | 先行HQ返却内にGit fetch/pushと未取得一覧を記録。今回のこの追記が最新記録となる。 |
+| 画面上のtask一覧・ACK状態に関する過去観測 | `codex/sessions/registry.md`（codex/build-out@`c9f471bcac4e44da518d3a338807b27f188b3f7b`）と`codex/returns/build-out/FINAL-v2.md`（同build-out先端） | 観測時刻・観測者・制約を明示した過去の転記。現在状態は未確認。 |
+| GitHubの現在のrepo属性/権限 | 本再検証時のread-only `github_get_repo` / `github_get_repo_collaborator_permission` 結果、および `git ls-remote` | APIはrepo owner `hiroyu-ha`、visibility `public`、default branch `main`、`hiroyu-ha` のpermission `admin` を返した。`main`の現HEADは `a1644a1d8de6782ea75cea07f8a26602598bc80d`。このAPI権限は当該GitHub APIの範囲で、Codex環境の画面共有/認証状態やbranch protectionを示さない。 |
+| 現在のCodex画面共有状態 | 今回のCloud browserアクセス試行（`https://chatgpt.com/codex`） | `Domain forbidden`で画面読込不可。実際の共有状態・環境選択・task現在状態の記録は未取得。 |
+
+GitHub APIのrepo情報と `git ls-remote` はread-onlyで取得した。repoのbranch protection/rules画面は今回確認していない。Codex画面が見られなかったため、Codex環境内の現在の共有範囲も未取得である。
+
+### 境界
+
+`acceptance/checklist-20.md` は編集していない。今回確認した範囲は証跡・記録場所の整理だけで、項目02の判定変更は本部判断に残す。STOP/HOLD50を維持し、job設定変更/新規作成、対外送信、顧客非公開情報の公開repo記載は行っていない。migration/接続完了は推測していない。
