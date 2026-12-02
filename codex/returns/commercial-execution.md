@@ -1515,3 +1515,9 @@ HQ174は商業P177 `ead5a4821c298bba3b9b1e5230438eb6b0a7c242`（main `c095d78d59
 現時点でも3項目は未取得。実名、tracker名、日付は推測で埋めない。照会文は送信しない。STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信なし。ジョブ変更・新規作成・再有効化なし。
 
 **やりのこしたことは？** 上記3項目の原票を各持ち主経由で取得し本部が照合すること。P178とP177集約後の後着refを次のcutoffで確認すること。
+
+### 巡回179作業中後着 — 構築巡回178集約
+
+P179 push後の再`ls-remote`/fetchで構築が`576484fd630932ff38ecd8a5b43e662f62a82dd8`（巡回178集約）へ進んでいることを確認し、FINAL-v2 blob `c096bba081a07424b34d822b2eb1a6616e3f78ea`、checklist `d582142de8ca1192972087100234421e53c1b9ea`、jobs dossier `683c52f866476d0e5e088d01b9743d96c834471c`、registry `bed295d694e307c75a217a88b924409f9bea4826`、stability ledger `eb82bb995d84172ca0429654964e1bb024c06e46`の新規P178節を実読した。構築178は、HQ174がbuild-out P176 cutoff後着のB51 P176文書/path/blobを確認した範囲と、その後着のB51 P177をHQ未検証とする区別を修正反映している。商業P178は構築177への後着記録があるが、HQ174が検証したP177より後のため、P178はHQ未検証。構築178はB1 P176、B16 P178、B51 P177、CORE P178もHQ174/build-out P176後着として記録する。
+
+構築178のjob dossier/stability台帳は07:47 JST時点の既存ID read-only peek報告で、HQ/15の新runは実行中・結果未着、B51 runはcompleted表示だが予定/開始時刻の順序不整合が継続、全delivery unknownとする。これは構築文書で読んだ観測記録であり、今回の独立管理画面照会ではない。job状態変更なし、7日安定認定なし。未取得のtracker/custodian、期間付き実担当、公式最新照合日については前記の原票・持ち主・read-only経路が引き続き必要で、いずれも未取得。
