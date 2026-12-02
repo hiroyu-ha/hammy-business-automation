@@ -592,3 +592,19 @@ This is a point-in-time latest-run view, not full run history. The 15-business j
 | `6b05900f418481918dd2d08bec65ef5a` | enabled / hourly at :45 | `0390d2a4-33f8-8321-a582-9e9224acf96f`（12/03 06:45 / 06:46:56） | 同上 |
 
 JSTの当日表示runは少なくともB51 hourlyと15事業hourlyの各1件を最新値で確認。B51表示のscheduled/start/completed時刻には順序不整合があるため、成功時刻の解釈は保留し、全run history画面が必要。latest-onlyのため、それ以外の当日発火の有無や網羅性は確定しない。重複は宛先側のstable operation/idempotency key監査を欠くため未確認。閉じる取得物は既存管理画面のrun history（全run ID・予定/開始/終了・状態・result）、settings/audit画面（timezone・RRULE等・変更/無効化履歴）、delivery panel（destination・delivery status・時刻・receipt ID）、recipient側activity（run IDと適用operation key・受領/拒否/重複結果の結合記録）。いずれも読み取り専用。
+
+### 2026-12-03 07:11 JST — 最新7 ID再取得（read-only追補）
+
+2026-12-02 22:11:45 UTC（12/03 07:11:45 JST）時点で既存7 exact IDを各1回peek。6件active/enabled、11月集中jobはfinished/disabled。deliveryは全件unknown。現runのrecorded statusとlatest-result IDを区別する。
+
+| Exact ID | 現状態 / next JST | latest run (scheduled; started; completed) | 結果状態 |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | active / 09:00 | `c3b5b8f2-3ffc-8331-b861-48f003a4fccc` (12/02 21:00; 20:58:46; 21:01:52) | completed、result ID一致、failure=false |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | active / 07:09:49 | `36e77e9d-5f54-8331-b5c3-413c28355989` (12/03 07:09:49; 07:08:53.267259; in progress) | latest resultは前run `949642b3-9be0-8326-8ecb-af609fb62a2a` / 06:08:31 JST。現runの結果未着、時刻の前後順も管理画面で要確認 |
+| `6b0637c0d84c81918b39426079e2bdbe` | finished/disabled / none | `5159a553-8018-8332-a65a-06faa58a1a75` (11/30 23:00; 23:01:48; 23:07:57 JST) | completed、result ID一致、failure=false |
+| `6b0613a89ce081918c5eafe9357893c6` | active / 09:30 | `b45aece3-3484-8326-811a-2f88f4592fda` (12/02 21:30; 21:33:15; 21:37:07) | completed、result ID一致、failure=false |
+| `Automation_ef584e3760788191bc70294b263500b4` | active / 08:00 | `22178f02-ec7c-832b-badd-2929b36229ec` (12/02 08:00; 08:03:43; 08:07:45) | completed、result ID一致、failure=false |
+| `6b05ba93e590819189c44d2e0b766710` | active / 09:00 | `38266c06-2bec-832b-8776-73ec72620f1c` (12/02 21:00; 20:58:06; 21:00:16) | completed、result ID一致、failure=false |
+| `6b05900f418481918dd2d08bec65ef5a` | active / 07:45 | `0390d2a4-33f8-8321-a582-9e9224acf96f` (12/03 06:45; 06:44:57; 06:46:56) | completed、result ID一致、failure=false |
+
+Schedule labels above are JST. The 51–100 in-progress run was scheduled 07:09:49 but displayed started 07:08:53; its latest-result still points to the previous run. Do not treat the previous result as the current run's outcome. The 06:59 JST snapshot's completed run `949642b3…` had scheduled 06:09:49 but start/completion earlier than that scheduled time; this later peek shows a new run still in progress and does not resolve the timestamp anomaly. Needed closure source: existing automation management run-history screen for the exact ID, showing run row, scheduled/start/end/result timestamps and any correction/audit. For receipt and duplicate status still need delivery panel and recipient-side activity joined by run ID and stable operation/idempotency key. No job settings changed.

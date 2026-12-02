@@ -696,3 +696,12 @@ B1巡回159返却（`businesses-1-15-return@036477b2afc2dea92a127ba561d85179ba3e
 - 網羅性・重複: latest-only viewのため当日全発火・全結果は確定しない。7 IDの表示run IDが異なることだけではdownstreamの重複有無を証明しない。recipient receiptおよびrun IDとstable operation/idempotency keyを結ぶ宛先側監査なし、重複未確認。
 - 復旧: peek表示で新たな復旧イベントは確認できない。完全な履歴は未取得のため復旧有無は確定しない。
 - 7日安定: 認定しない。7日連続の全発火・結果回収・receipt・重複独立照合が不足。
+
+### 2026-12-03 07:11 JST — 巡回175集約時の既存7 ID再確認（read-only）
+
+- 時刻・入力: 2026-12-02 22:11:45 UTC（2026-12-03 07:11:45 JST）に既存7 exact IDを各1回peek。6件active/enabled、集中job `6b0637c0d84c81918b39426079e2bdbe`はfinished/disabled。変更・再有効化・手動実行・再送なし。
+- 発火・結果: 15事業job `6b05900f418481918dd2d08bec65ef5a`のrun `0390d2a4-33f8-8321-a582-9e9224acf96f`はscheduled 06:45、completed 06:46:56 JST。51–100 job `6b05b6cd1e708191a9afb52a252cdfbe`は新run `36e77e9d-5f54-8331-b5c3-413c28355989`がscheduled 07:09:49、started 07:08:53.267259、peek時点in_progress、完了時刻/今回resultなし。latest resultは前run `949642b3-9be0-8326-8ecb-af609fb62a2a`のまま。残る5件の最新runはjobs-dossier 07:11表のとおりcompleted表示。
+- 時刻不整合: 51–100の前runは前回peekでscheduled 06:09:49よりstarted/completedが早く表示された。本回は新runのstartedがscheduledより早い表示。既存run-history画面での解決が必要で、前run resultを現run結果に割り当てない。
+- 配信・重複: delivery statusは7件ともunknown。全run履歴、宛先receipt/受領・適用、run IDとstable operation/idempotency keyの照合は未取得。重複未確認。
+- 復旧: latest-only peekから復旧eventは確認できない。履歴全体未取得のため有無は未確定。
+- 7日安定: 認定しない。日々の全発火と結果、receipt、重複独立照合が揃っていない。

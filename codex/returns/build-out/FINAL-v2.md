@@ -1541,3 +1541,17 @@ HQ172は各部門の記載とbuild-out巡回173のref/path/blobを照合した�
 ### 再fetch後着 — 事業1–15巡回174
 
 再`ls-remote`/fetchでB1が`5459ac781689426801377622f833b13d51cb76b9`（親P173 `05db324240f913ca96804909f70a3066815e15ef`）へ進んだ。`codex/returns/businesses-1-15.md` blob `358ececb310aff040011f593b101b7ba4a168f89`の巡回174節を実読した。同節はHQ172がP173 blob `629d23eeb5f75a515a27662f8ee5549683b25715`を照合したこと、B1 P174はHQ172 cutoff後着であることを記録。B04/B06 owner/claim・注文から受領までの原票、7 job全履歴/receipt、CMD1020全ACK/保存先検索完了証跡、clarify項目4訂正commitは引き続き未取得と具体化している。新しい業務原票は確認できず、B1 P174自体はHQ未検証・build-out173未収載。判定・PASS格上げなし。
+
+### 再fetch後着 — B16・商業の巡回176返却
+
+巡回175の指定先端をfetch時に再確認したところ、B16はP176 `8f3ad87741f3bbfd0ea96042a11e51adb2f015da`、商業はP176 `bb0b442432c8170a5c49d92f6661e0cadd4776f0`へ前進していた。B16 `codex/returns/businesses-16-50.md` blob `34c54a012f2251a1d5920856a652be037f3f2a39`、商業の`codex/returns/commercial-execution.md` blob `54046d1e9d23ad9fc3a731427e2cf313726938df`、`codex/returns/commercial-owner-handoff.md` blob `a08294c0ab18c6b708781d1430a1a18004b9be44`、`divisions/commercial-execution.md` blob `283f0e484d74391f789b53f367a9fca4922788cc`の追加節を実読した。
+
+両返却はHQ172 `26082fe…`とbuild-out巡回174 `1e95c111…`を読み、B16 P175 `3d6612b…`と商業P175 `67d2d5d…`がHQ172後着の文書参照としてbuild-out174に記録済みと報告する。P176自身は両cutoff後着で未検証・未集約。追加節に新しい業務原票はなく、B20/B35/B44/B41/B45の個別現行原票・owner/claim、商業の正規tracker・担当者・最新照合日は未取得のまま。HQの文書/Git照合を業務原票確認へ読み替えない。
+
+今回の7 ID再peekでは51–100 jobの新runが進行中で結果未着、前回表示の予定・開始・完了時刻にも順序不整合があった。run-history原典で時刻と結果を照合するまで確定扱いしない。receipt/設定監査/宛先側重複照合と7日安定も引き続き未取得。
+
+### 再fetch後着 — B1巡回175、CORE巡回176
+
+次の再fetchでB1はP175 `1b65ea7fb2924fa9ce11efb9c78e26682f5866a8`（`codex/returns/businesses-1-15.md` blob `ce98c845177708fc25536826e9ada6d8052fa033`）、COREはP176 `f24420e25c077ca96308e509150b657ea0ba687d`（`codex/returns/core.md` blob `e3b6ff819717b53f2314933f4276bcf22b01ea0b`）へ進んでいた。両差分を実読した。B1 P175はHQ172がB1 P173までを照合し、P174/P175が後着であること、B04/B06の現owner/claim・取引原票、job/receipt、CMD1020全ACK、clarify訂正が未取得であることを記録。CORE P176はCORE P175とbuild-out174のcutoffを引き継ぎ、Windows原票11群は`not retrieved`、CMD1020は`BLOCKED`、実機/権限/受領の新原票なしと記録する。どちらもHQ172後着で未検証。業務原票に基づく判定根拠の追加なし。
+
+最新確認点はB1 P175、B16 P176、B51 P174、商業P176、CORE P176、HQ P172である。B16/商業P176とCORE P176、B1 P174/P175はHQ172の照合対象外。STOP/HOLD50維持、判定変更/PASS格上げなし。

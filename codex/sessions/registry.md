@@ -1367,3 +1367,23 @@ HQ171は業務原票の独立検証ではない。build-out172 `3aff763…`で�
 HQ172で未取得のままの事項: 各ラインの現claim・個別原票、Windows原票11群とCMD1020全証跡、ジョブreceipt/設定audit、商業正規trackerと最新照合日、7日安定、重複の独立照合、clarify返却02項目4の訂正commit。P175/174の到着を業務完了やHQ検証済みに読み替えず、未取得を維持。判定変更/PASS格上げなし、STOP/HOLD50維持。
 
 作業中後着: B1巡回174 `5459ac781689426801377622f833b13d51cb76b9` / `codex/returns/businesses-1-15.md` blob `358ececb310aff040011f593b101b7ba4a168f89`。本文を実読。HQ172の照合対象はB1 P173 `05db324…` / blob `629d23e…`までで、P174はHQ172・build-out173 cutoff後。新たな業務原票はなく、B04/B06現owner/claim、取引受領原票、job履歴/receipt、CMD1020 ACK/検索、clarify訂正は未取得。
+
+### 巡回175再fetch後着refの追補（巡回176返却）
+
+HQ先端は巡回172 `26082fe9629c415c0bde3968360f328439780d34`のまま。B1 P174 `5459ac781689426801377622f833b13d51cb76b9`、B51 P174 `c6aee4306367e0bb0f781f5e27aa21dfd4f2cb56`、CORE P175 `d8d69afac1f5e207b8d7b52c2743f905d01d320c`は巡回175指定値と一致し、HQ172 cutoff後着のまま。B16と商業はfetch時にP176へ進行を確認し差分を実読:
+
+| 部門 | 実先端 | 返却path / blob | cutoff状態 |
+|---|---|---|---|
+| 事業16–50 | `8f3ad87741f3bbfd0ea96042a11e51adb2f015da` | `codex/returns/businesses-16-50.md` / `34c54a012f2251a1d5920856a652be037f3f2a39` | P175 `3d6612b…`はHQ172・build-out174の文書参照記録あり。P176は両cutoff後着・HQ未検証。 |
+| 商業実行 | `bb0b442432c8170a5c49d92f6661e0cadd4776f0` | main `codex/returns/commercial-execution.md` / `54046d1e9d23ad9fc3a731427e2cf313726938df`; handoff `codex/returns/commercial-owner-handoff.md` / `a08294c0ab18c6b708781d1430a1a18004b9be44`; division `divisions/commercial-execution.md` / `283f0e484d74391f789b53f367a9fca4922788cc` | P175 `67d2d5d…`はHQ172・build-out174の文書参照記録あり。P176は両cutoff後着・HQ未検証。tracker/owner/latest reconciliation dateは未取得。 |
+
+P176節を実読し、業務原票・owner/claim・tracker日付の新証跡がないことを確認。全返却の検証状態は文書/Git参照に限定し、未取得を保持。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。
+
+#### 再fetch後着 — B1 P175 / CORE P176
+
+| 部門 | 現先端 | path / blob | 読了・検証cutoff |
+|---|---|---|---|
+| 事業1–15 | `1b65ea7fb2924fa9ce11efb9c78e26682f5866a8` | `codex/returns/businesses-1-15.md` / `ce98c845177708fc25536826e9ada6d8052fa033` | P175節を実読。HQ172はP173まで、P174/P175後着・未検証。B04/B06等の原票未取得。 |
+| CORE | `f24420e25c077ca96308e509150b657ea0ba687d` | `codex/returns/core.md` / `e3b6ff819717b53f2314933f4276bcf22b01ea0b` | P176節を実読。HQ172はP174、build-out174はP175まで。P176後着・未検証。Windows原票11群未取得、CMD1020 BLOCKED。 |
+
+現時点の最新先端: HQ `26082fe9629c415c0bde3968360f328439780d34`、B1 `1b65ea7fb2924fa9ce11efb9c78e26682f5866a8`、B16 `8f3ad87741f3bbfd0ea96042a11e51adb2f015da`、B51 `c6aee4306367e0bb0f781f5e27aa21dfd4f2cb56`、商業`bb0b442432c8170a5c49d92f6661e0cadd4776f0`、CORE `f24420e25c077ca96308e509150b657ea0ba687d`。この表は最後の実測ref時点の記録。判定変更/PASS格上げなし。
