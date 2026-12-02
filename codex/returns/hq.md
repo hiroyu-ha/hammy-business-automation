@@ -369,3 +369,15 @@ H1–H6それぞれの依頼文は未送信であり、各票は取得を示す�
 3. 履歴注記付きの旧crosswalkは、最終パック修正前の評価だと明示されている。旧表の「未収載/不足」を現行請求文面の欠落とは誤読しない。一方、文書作成や既存記録の請求はitem 08の判定、item 18の実往復証拠を閉じない。 |
 
 総合判定: **部分一致・要修正**。source indexのGit blobと現行基点の区別、Drive JSONの固定範囲、50票の記載欄、未取得/未送信の留保は整合。#3 jobの対象範囲には不一致があり、Drive overlayの全件本文および現行owner/原票は未検証/未取得。チェックリスト判定は変更しない。STOP/HOLD50を維持し、job変更/新設、対外送信、顧客非公開情報の公開はしていない。
+
+### 本部指示による旧返却差分・最新集約の追加確認（2026-12-02 JST）
+
+再度 `git fetch origin` を実行し、build-outを `e33df7a4336bda8485daa2e1594cbc8ad36c6f65` に更新した。最新 `codex/returns/build-out/FINAL-v2.md` blob `5f2caa4ef560001aff5190563a553c4b8df7f6f7` は、e603752d/返却blob 41790991を追加したと記載し、旧HQ評価 `codex/businesses-51-100-return@5ac50e83964b0a01962841471ba8df3739c2d9d5` が旧返却だけを対象にしたこと、e603752dはHQ未検証だったことを明記していた。旧返却の判定は本再検証へ流用していない。
+
+旧 `5ac50e83964b0a01962841471ba8df3739c2d9d5` の返却blob `762cfc388459735dddba1c2e152062a108ee15c3` と新 `e603752d...` のblob `41790991db70c8ea2a816eb18eb6881edcedd128` を直接diffした結果は `123 insertions(+), 4 deletions(-)`。事業票は旧・新とも50件で、行別JSON参照は50/50が各事業IDと一致。新返却では共通first-hop照会が旧0/50から新50/50へ追加され、現status・原票確認日時・正規locator・owner/claim/権限・次actionを回答基準日付きで求める。さらにWindows11群、既存job receipt/設定監査、商業照合日、7日安定、下流重複、後継HQ/切替/旧chat保管、rules、item18既存往復記録の各依頼文を追加。旧crosswalkは修正前の履歴とラベルされ、新しい請求文と区別されている。未送信・現行原票未取得・実行/受入を認定しない留保は新返却の総括と整合する。Git差分と公開文書で送信実績の有無を独立証明することはできない。
+
+行参照の実読照合ではDrive `20261128_1035_CURRENT_EVIDENCE_51_100_v81.json`（ID `1mTd291GRBglgo7k9pJNtJm3f06djN8ad`、as-of 2026-11-28 10:34:45 JST）の50行IDが51–100であること、各50票の「所在・特定キー」が対応する同じJSON行を示すことを確認した。JSONの `latest_applicable_overlay.version` と票の所在欄に明示されたoverlay versionは46/50で一致。残るB63、B86、B96、B97は補足overlay/監査/queue等の関連source IDを示し、JSONのlatest overlay版を個票の所在欄でそのまま明示していない（B63はsupplemental v69/v78、B86はaudit v40、B96はaudit v26/queue v34、B97は版番号のないsource ID）。これらは別種の関連sourceと記されており直ちに誤引用とは断定しないが、latest overlay版までの完全な一致は個票から確認できない。Drive JSONにGit blob SHAはなく、ID・title・as-of・行内容範囲で照合した。添付overlay 50件全ての本文/歴史revision/content hashは未照合で、Drive indexは今回観測時点でtarget commit後にmodifiedされていたため、各linkがtarget commit時点のどのrevisionを指すかも断定しない。
+
+横断job請求票は追加留保がある。新返却 `codex/returns/businesses-51-100.md` 行629の「51–100 job群に属する7 job」は誤った範囲結合。build-out@e33のjobs dossierは既存7 jobを複数部門に分けて列挙し、引用ID `6b05b6cd1e708191a9afb52a252cdfbe` はそのうち「51–100 autonomous research」1件を指す。依頼対象を当該1件にするか、全体7件にするか明確化が必要。これは旧返却との比較でも新しい横断依頼文に加わった不一致である。
+
+追記後も結論は **部分一致・要修正**。50行の行番号と全行共通の照会は実ファイルで確認した一方、4行はlatest overlay版の明示的な対応付けが未確認、H3のjob範囲に不一致、overlay原典の全件実読と現行業務原票は未取得。チェックリスト判定を変えず、STOP/HOLD50維持、対外送信・job変更/新設なし。
