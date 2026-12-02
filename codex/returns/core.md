@@ -161,3 +161,11 @@ Estimated active time for all listed steps: about 1.7–4.3 hours including opti
 この送付セットは本部の返却として作成した文書・空様式・既存kitの複製で、担当者への外部送信はしていない。実機原票は作成・受領しておらず、11群すべて未取得。Windows scriptは実行していない。STOP、HOLD50、CMD1020 BLOCKEDを維持し、定期jobの作成・変更、機器変更、外部送信は行っていない。
 
 やりのこしたこと: 担当者へ承認済み私有経路で送付し、返送された原票11群に改訂チェックリストを適用すること。現行claim/ownerとjob状態の正規ソースread-only照合も未実施。
+
+## 2026-12-02 — 本部向けWindows原票受入検証手順
+
+作業開始時に `git fetch origin` を実行し、`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` と当時最新の `codex/build-out@4d37d5e89e0f1e079efebee9e66cbf6f8570a1cb` を取得・確認した。原票到着時にHQが使う実務手順を [05-HQ本部受入検証手順.md](core-windows-send-set/05-HQ本部受入検証手順.md) として送付セットに追加した。共通read-only PowerShell hash/sizeコマンドに加えて11群すべてに、期待ファイル形式、hash対象/方法、取得時刻とHQ受領時刻、run/cycle/実行ID、合格基準、「未取得」条件を記した。hash不一致、来歴不足、部分受領、群内ID不一致は区別して扱う。
+
+個人情報・認証情報・顧客/案件情報を含む場合の私有保存、公開repoへのraw file/path/identity等の禁止、公開返却に残せる非機微参照情報も明記した。今回、原票は取得せず、手順を実データに対して実行していない。STOP/HOLD50/CMD1020 BLOCKEDを維持し、定期jobの変更/新規作成、実機操作、対外送信をしていない。
+
+やりのこしたこと: Windows原票11群が到着した後、本手順をprivate originalsと正規sourceに適用すること。担当者への送付、現行claim/ownerとjob状態の正規source read-only照合も未実施。

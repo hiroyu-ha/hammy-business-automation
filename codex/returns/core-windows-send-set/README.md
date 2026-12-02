@@ -8,8 +8,9 @@
 2. [Windowsオペレーターパック](01-windows-operator-pack.md): 必須の実機原票11群。
 3. [改訂版HQ受入チェックリスト](02-改訂版-HQ受入チェックリスト.md): 受領、manifest信頼、UTC取得/受領時刻、run/cycle、bytes hash、判定と不一致処理。
 4. [オペレーター返却様式](03-返却様式.csv): 1原票1行の返却用空CSV。初期状態はすべて `not retrieved`。
-5. [windows-kit/](windows-kit/): build-out固定版から取得した8つの読取専用回収script、README、per-file manifest template。
-6. [HQ受入記録様式](04-HQ受入記録様式.csv): 本部が到着後にpackage/file hash、時刻、信頼基準、判定を記録する空CSV。
+5. [HQ本部受入検証手順](05-HQ本部受入検証手順.md): 共通のhash/sizeコマンドと11群別の形式、metadata、PASS/Not retrieved基準。
+6. [windows-kit/](windows-kit/): build-out固定版から取得した8つの読取専用回収script、README、per-file manifest template。
+7. [HQ受入記録様式](04-HQ受入記録様式.csv): 本部が到着後にpackage/file hash、時刻、信頼基準、判定を記録する空CSV。
 
 ## キットの出典・同一性
 
