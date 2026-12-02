@@ -746,3 +746,69 @@ Dates below distinguish the date of the last source snapshot from the 2026-12-02
 | B50 | Snapshot class is research-only; individual current implementation/transaction evidence is unverified. Current state not retrieved. | 2026-11-27; checked 2026-12-02 | Same CSV, row 51; no newer per-ID source found. | Retrieve current individual source and owner/claim. |
 
 The list accounts for all 35 original IDs. It does not complete item 08: current individual progress, source and next action remain unverified for most IDs, and the exceptions B20/B35/B44/B41/B45 remain open. Keep item 08 **Not retrieved** for the latest build-out acceptance; the current individual progress/date/source/next action set remains incomplete. Do not infer closure, commercial approval, production deployment, revenue, or a current claim from the snapshot, research-only tests, or limited HQ cross-acceptance.
+
+## 2026-12-02 JST — FINAL-v2未取得一覧と請求パックの自己点検差分
+
+### 照合基準
+
+- 作業開始時に `git fetch origin` を実行し、checkout既定refspecが返却branchのみのため、`codex/build-out` を明示refspecでもfetchした。比較基準は `codex/build-out@8d9cecf774fe2ab0119d9cc5b0a6c03670d32cab`、対象返却は `codex/businesses-16-50-return@294bf65e69c0e8f798826bf315b944c19d4a34c7`。build-out先端はfetch後に `git ls-remote` と一致。
+- 最新 `codex/returns/build-out/FINAL-v2.md` の未取得リスト#1は現行owner/claim台帳と正規I/O原票の不足を挙げ、16–50ではB20、B35、B44、B41、B45を明示する。最新6部門集約はitem 08をNot retrievedとし、全事業の最新進捗・確認日・根拠・次アクションが最新原典で揃っていないとしている。
+- 下記は「最終形：未取得35事業の個別請求パック」と先行するsource request matrixの自己点検差分。差分のみ追記し、請求文面やパック本体は変更しない。依頼文があることを原典取得やitem 08解消とは扱わない。
+
+### 差分要約
+
+| 照合点 | 結果 |
+|---|---|
+| FINAL-v2 #1で明示された16–50の5件 | B20、B35、B44、B41、B45すべてに個別請求あり。漏れなし。 |
+| FINAL-v2 item 08（全35事業の最新進捗・確認日・根拠・次アクション） | 全35件に照会文面があるため請求対象には含む。しかし回答と最新原典は未取得で、要件は未充足。Not retrievedを維持。 |
+| パックにあり、FINAL-v2 #1の明示5件にはない | B16–19、B21–34、B36–40、B42–43、B46–50（30件）。#1の名前付き項目だけなら追加範囲だが、item 08の35事業要件に含まれる。B43はsynthetic previewと実事業証跡を分けて請求。 |
+| FINAL-v2の横断未取得#2–7 | Windows原票、7 job receipt/監査履歴、商業照合日、7日安定、レーン切替/HQ受入、重複照合は個別事業の閉鎖請求とは別の横断項目。パックにないが、16–50固有の請求漏れではない。 |
+| 所在・持ち主・必要原典 | 全35件で現行canonical record URL/path・不変IDとnamed owner/claim holderが未特定。パックにはsnapshot locatorと役割（HQ台帳管理者→登録owner）を記載したが、現在の保管場所・個人holderを特定したものではない。個別不足を次表に列挙。 |
+
+### 事業別の不足
+
+「snapshot locator」は固定snapshotのID/物理行であり、現行業務原典の所在を意味しない。現行locatorとnamed holderが未取得である点は全行共通。必要な現行recordもまだ受領していない。
+
+| ID | FINAL-v2との対応 | パックで特定できた所在・holder | まだ特定できない必要原典 |
+|---|---|---|---|
+| B16 | #1明示5件外。item 08対象。 | snapshot ID16/row17、Drive親folder検索。役割holderのみ。 | 現行status ledger、更新日時付き進捗/根拠/次アクション、owner/claim記録。 |
+| B17 | 同上。 | snapshot ID17/row18、Drive親folder検索。役割holderのみ。 | 現行canonical record、更新日時付き進捗/根拠/次アクション、owner/claim記録。 |
+| B18 | 同上。 | snapshot ID18/row19、Drive親folder検索。役割holderのみ。 | 現行canonical record、更新日時付き進捗/根拠/次アクション、owner/claim記録。 |
+| B19 | 同上。 | snapshot ID19/row20、Drive親folder検索。役割holderのみ。 | 現行canonical record、更新日時付き進捗/根拠/次アクション、owner/claim記録。 |
+| B20 | #1明示項目。 | snapshot ID20/row21、v79/v87、QA、dashboard、HQ v42参照先。役割holderのみ。 | deployed writerのrepo/path・version/APIとgrid/上限設定、現owner/claim登録、最終本番appendのaudit、HQ v42で未確定の現行行処分を示す原典。 |
+| B21 | #1明示5件外。item 08対象。 | snapshot ID21/row22、Drive親folder検索。役割holderのみ。 | 現行canonical record、更新日時付き進捗/根拠/次アクション、owner/claim記録。 |
+| B22 | 同上。 | snapshot ID22/row23、Drive親folder検索。役割holderのみ。 | 現行canonical record、更新日時付き進捗/根拠/次アクション、owner/claim記録。 |
+| B23 | 同上。 | snapshot ID23/row24、Drive親folder検索。役割holderのみ。 | 現行canonical record、更新日時付き進捗/根拠/次アクション、owner/claim記録。 |
+| B24 | 同上。 | snapshot ID24/row25、Drive親folder検索。役割holderのみ。 | 現行canonical record、更新日時付き進捗/根拠/次アクション、owner/claim記録。 |
+| B25 | 同上。 | snapshot ID25/row26、Drive親folder検索。役割holderのみ。 | 現行canonical record、更新日時付き進捗/根拠/次アクション、owner/claim記録。 |
+| B26 | 同上。 | snapshot ID26/row27、Drive親folder検索。役割holderのみ。 | 現行canonical record、更新日時付き進捗/根拠/次アクション、owner/claim記録。 |
+| B27 | 同上。 | snapshot ID27/row28、Drive親folder検索。役割holderのみ。 | 現行canonical record、更新日時付き進捗/根拠/次アクション、owner/claim記録。 |
+| B28 | 同上。 | snapshot ID28/row29、Drive親folder検索。役割holderのみ。 | 現行canonical record、更新日時付き進捗/根拠/次アクション、owner/claim記録。 |
+| B29 | 同上。 | snapshot ID29/row30、Drive親folder検索。役割holderのみ。 | 現行canonical record、更新日時付き進捗/根拠/次アクション、owner/claim記録。 |
+| B30 | 同上。 | snapshot ID30/row31、Drive親folder検索。役割holderのみ。 | 現行canonical record、更新日時付き進捗/根拠/次アクション、owner/claim記録。 |
+| B31 | 同上。 | snapshot ID31/row32、Drive親folder検索。役割holderのみ。 | 現行canonical record、更新日時付き進捗/根拠/次アクション、owner/claim記録。 |
+| B32 | 同上。 | snapshot ID32/row33、Drive親folder検索。役割holderのみ。 | 現行canonical record、更新日時付き進捗/根拠/次アクション、owner/claim記録。 |
+| B33 | 同上。 | snapshot ID33/row34、Drive親folder検索。役割holderのみ。 | 現行canonical record、更新日時付き進捗/根拠/次アクション、owner/claim記録。 |
+| B34 | 同上。 | snapshot ID34/row35、Drive親folder検索。役割holderのみ。 | 現行canonical record、更新日時付き進捗/根拠/次アクション、owner/claim記録。 |
+| B35 | #1明示項目。 | snapshot ID35/row36、過去R34・接続reference・recovery handoff、v87。役割holderのみ。 | 正規注文ID・intake endpoint/schema、権利/承認と処理scope、output/destination/receipt/error原典、現owner/claim記録。 |
+| B36 | #1明示5件外。item 08対象。 | snapshot ID36/row37、Drive親folder検索。役割holderのみ。 | 現行canonical record、更新日時付き進捗/根拠/次アクション、owner/claim記録。 |
+| B37 | 同上。 | snapshot ID37/row38、Drive親folder検索。役割holderのみ。 | 現行canonical record、更新日時付き進捗/根拠/次アクション、owner/claim記録。 |
+| B38 | 同上。 | snapshot ID38/row39、Drive親folder検索。役割holderのみ。 | 現行canonical record、更新日時付き進捗/根拠/次アクション、owner/claim記録。 |
+| B39 | 同上。 | snapshot ID39/row40、Drive親folder検索。役割holderのみ。 | 現行canonical record、更新日時付き進捗/根拠/次アクション、owner/claim記録。 |
+| B40 | 同上。 | snapshot ID40/row41、Drive親folder検索。役割holderのみ。 | 現行canonical record、更新日時付き進捗/根拠/次アクション、owner/claim記録。 |
+| B41 | #1明示項目。 | snapshot ID41/row42、歴史index参照・2026-11-26研究note。既存owner/決定者という役割のみ。 | 現行status ledger、判断日/決定者/継続・閉鎖・脱落・移管の根拠。移管時の先owner/claimと受入記録。 |
+| B42 | #1明示5件外。item 08対象。 | snapshot ID42/row43、Drive親folder検索。役割holderのみ。 | 現行canonical record、更新日時付き進捗/根拠/次アクション、owner/claim記録。 |
+| B43 | #1明示5件外。item 08対象。 | snapshot ID43/row44、synthetic ledger previewのsnapshot locator。役割holderのみ。 | 実プロダクト/取引を示すcurrent ledgerとowner/claim、synthetic previewと実状態を区別する原典。 |
+| B44 | #1明示項目。 | snapshot ID44/row45、B35と同じ過去R34/接続/recovery資料、v87。役割holderのみ。 | 正規注文ID・受付input/output・権利/scope・destination/receipt/error原典、現owner/claim記録。 |
+| B45 | #1明示項目。 | snapshot ID45/row46、歴史index参照・2026-11-26研究note。既存owner/決定者という役割のみ。 | 現行status ledger、判断日/決定者/継続・閉鎖・脱落・移管の根拠。移管時の先owner/claimと受入記録。 |
+| B46 | #1明示5件外。item 08対象。 | snapshot ID46/row47、Drive親folder検索。役割holderのみ。 | 現行canonical record、更新日時付き進捗/根拠/次アクション、owner/claim記録。 |
+| B47 | 同上。 | snapshot ID47/row48、Drive親folder検索。役割holderのみ。 | 現行canonical record、更新日時付き進捗/根拠/次アクション、owner/claim記録。 |
+| B48 | 同上。 | snapshot ID48/row49、Drive親folder検索。役割holderのみ。 | 現行canonical record、更新日時付き進捗/根拠/次アクション、owner/claim記録。 |
+| B49 | 同上。 | snapshot ID49/row50、Drive親folder検索。役割holderのみ。 | 現行canonical record、更新日時付き進捗/根拠/次アクション、owner/claim記録。 |
+| B50 | 同上。 | snapshot ID50/row51、Drive親folder検索。役割holderのみ。 | 現行canonical record、更新日時付き進捗/根拠/次アクション、owner/claim記録。 |
+
+### 判定と境界
+
+FINAL-v2 #1に明記された5事業の請求漏れはない。パックはitem 08に対応して35件へ範囲を拡張しているが、回答・最新原典の受領を意味しない。全35件で現行canonical locatorとnamed owner/claim holderが不足。特にB20/35/44/41/45の必要な正規業務原典は未取得。FINAL-v2の横断未取得#2–7は個別事業の閉鎖請求とは別で、本差分では追加請求や変更を行わない。
+
+これはHQ独立検証向けの差分記録であり、請求パック本体は変更していない。請求・対外送信・claim変更・本番書込みなし。STOP/HOLD50維持。定期job変更・新規作成なし。
