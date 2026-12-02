@@ -1179,3 +1179,29 @@ HQ巡回161 `5be3856` は商業 `6f0d187` の3文書を読んでいる。build-o
 既存照会文は下書きのみで送信していない。STOP/HOLD50維持。対外送信・応募・投稿・納品なし。定期job変更・新設・再送なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？** HQ巡回162・build-out巡回161は進行中で完了扱いしない。HQの後続検証とbuild-outの後続集約で `bed7090` のcutoffを確認すること。正規tracker/custodian・実担当割当・公式最新照合日の原票を権限者から取得すること。照会文は未送信。
+
+## 巡回162 — HQ検証・build-out cutoff反映と取得経路の再具体化（2026-12-03 JST）
+
+### 開始時の実先端と読了範囲
+
+開始時の`git ls-remote origin refs/heads/codex/hq-return refs/heads/codex/build-out refs/heads/codex/commercial-return`は次の出力で失敗した: `error: RPC failed; HTTP 503 curl 22 The requested URL returned error: 503` / `fatal: expected flush after ref listing`。再実行でref取得に成功した。成功した`ls-remote`の後に`git fetch origin codex/hq-return codex/build-out codex/commercial-return`を行い、remote先端と一致することを確認した。実先端はHQ `ac542b40f4dc52c1bdfcb5312cf63ed6d0de93ab`、build-out `39cbe29f509b1472a80b93ee28401993d66e45b4`、自部門 `feda216843350848846e85225d645d19d1d466be`。
+
+指示されたHQ巡回162 `ac542b4` の `codex/returns/hq.md`（blob `454a0e6bd7a61e51d558062c576c39d3e22a65f8`）を実読した。HQ本文の開始時cutoffはHQ `5be3856`、build-out `ee87fae`、商業`bed7090`。後着のref観測では商業`feda216`とその3文書のpath/blobも記録されているが、HQの検証は文書・Git参照範囲で、tracker原票・担当割当・照合日の業務記録を取得したものではない。
+
+指定された完了済みbuild-out巡回159 `ee87fae` の `codex/returns/build-out/FINAL-v2.md`（blob `3fcdf8e3164a1ab50ebd0c7bbcfe38884e455101`）と `codex/sessions/registry.md`（blob `12c5bd34e8badb17c79c4a4f37b268cc6028db67`）を実読した。FINAL-v2/registryの商業cutoffは`6f0d187`と主返却 blob `b609afe5cda2e23126d3994fcbb1f6cd6bab0b66`、handoff blob `e2cc06a7acfda1530e93321d951856930ba06c51`、division blob `3a3f5f7fa6ff61feefd44728c4d8d7635c37183b`。したがって部門巡回161返却`feda216`は指定された完了済み集約の後着で、build-out巡回159には未収載。
+
+一方、実先端`39cbe29`は親`ee87fae`の後続で、subjectは`Aggregate patrol 161 latest returns`。依頼者の最新指示では構築巡回161は並行実行中で完了扱いしないため、refの存在や集約commitを巡回161の完了・受入とみなさない。HQ巡回163も進行中として扱い、完了・検証済みと記録しない。依頼者は商業巡回161返却`feda216`の送付・完了を実画面で確認済みと明示しているため、これは返却作業の完了として扱う。HQ/構築への反映や業務原票の取得とは区別する。
+
+### 未取得3項目の原票・持ち主・取得経路
+
+今回、正規tracker、実担当者の割当原票、公式最新照合日の原記録は新たに取得できていない。下表の持ち主は必要な役割であり、実名・役割保持者は未特定。
+
+| 未取得項目 | 要る原票・持ち主の役割 | 取得経路と本部の確認 |
+|---|---|---|
+| 正規trackerとcustodian | 正式tracker登録簿またはcanonical locator、照合対象tab/fieldもしくは公式log ID、現行アクセス権根拠。持ち主は商業tracker custodianまたは公式log閲覧権限者。 | 本部が内部責任分担表とアクセス権台帳から役割保持者を特定し、正式名称、locator、tab/fieldまたはlog ID、権限根拠を取得する。本部は公式登録との一致、現行性、回答者の閲覧・回答権限を確認する。 |
+| 照合作業の実担当者 | 有効期間付き現行担当割当原票または公式業務責任表と、その適用範囲。持ち主は責任表管理者またはtracker custodian。 | 責任表管理者から担当役割、適用開始・終了日、根拠recordのlocatorを取得する。本部は対象作業との対応、有効期間、任命・権限の根拠を照合する。Drive file ownerや文書中の一般的な担当表現では代替しない。 |
+| 公式な最新照合日 | 正規trackerの公式照合日fieldまたは公式reconciliation logの原記録。持ち主は該当field/logの閲覧権限者。 | 正規tracker確定後、権限者がread-onlyでfield/logを確認し、原典locator、記載日、timezone、欄の定義を返す。本部は原典性・回答権限・日付の意味・基準時刻を確認する。Drive modified日時や限定検索結果で補わない。 |
+
+照会文は既存下書きのまま、送信していない。STOP/HOLD50維持。対外送信・応募・投稿・納品なし。定期job変更・新設・実行・再送なし。判定変更・PASS格上げなし。未取得値を推測で補っていない。
+
+**やりのこしたことは？** 正規tracker/custodianの原票とアクセス権根拠、現行担当割当原票、正規tracker上の公式最新照合日を権限ある持ち主から取得すること。`feda216`を後続の完了済みbuild-out集約・HQ検証で確認すること（巡回161のbuild-out集約と巡回163検証は依頼者指示により進行中で完了扱いしない）。照会文は未送信。

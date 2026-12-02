@@ -622,3 +622,15 @@ HQ `1109531b29150f783da2999134f755def0f1698b` は自部門 `07dec92bfeec04a0dde2
 HQ `5be3856` は商業 `6f0d187` の3文書を実読。build-out `ee87fae` も同先端・blobを最終cutoffに収載。商業巡回160返却 `bed7090` は両者より後着で未検証・未集約。HQ巡回162とbuild-out巡回161は実行中との指示に従い完了扱いしない。
 
 tracker原票は未取得。正規tracker/custodianは本部が内部責任/アクセス権台帳から特定し、locator・field/log ID・権限根拠を受領。実担当は責任表管理者から有効期間付き割当recordを受領。最新照合日は正規tracker確定後、閲覧権限者がfield/logをread-only確認し原典locator・日付・timezoneを返す。本部が正規性・適用期間・欄定義を照合する。照会文は送信しない。
+
+## 巡回162 — 持ち主向け依頼の未取得状況更新（2026-12-03 JST）
+
+開始時の`git ls-remote origin refs/heads/codex/hq-return refs/heads/codex/build-out refs/heads/codex/commercial-return`は`error: RPC failed; HTTP 503 curl 22 The requested URL returned error: 503` / `fatal: expected flush after ref listing`で失敗したため再試行し、HQ `ac542b40f4dc52c1bdfcb5312cf63ed6d0de93ab`、build-out `39cbe29f509b1472a80b93ee28401993d66e45b4`、commercial-return `feda216843350848846e85225d645d19d1d466be`をfetch後に照合した。HQ巡回162の`codex/returns/hq.md`（blob `454a0e6bd7a61e51d558062c576c39d3e22a65f8`）および指定cutoff build-out巡回159 `ee87fae`のFINAL-v2（blob `3fcdf8e3164a1ab50ebd0c7bbcfe38884e455101`）とregistry（blob `12c5bd34e8badb17c79c4a4f37b268cc6028db67`）を実読した。
+
+| 必要な返却 | 依頼先の役割 | 求める形式 | 本部が確認すること | 現在の状態 |
+|---|---|---|---|---|
+| 正規tracker・custodian | 内部責任分担/アクセス権台帳の管理者が商業tracker custodianまたは公式log閲覧権限者を特定 | 正式名称、canonical locator、照合対象tab/fieldまたは公式log ID、権限根拠 | 正規登録との一致、locatorの有効性、回答者の閲覧・回答権限 | 未取得。実名・tracker名・locatorなし |
+| 照合作業の実担当 | 現行担当責任表の管理者またはtracker custodian | 有効開始/終了日付き担当割当原票のlocatorと適用範囲 | 対象業務との対応、期間の現行性、権限 | 未取得。担当者名・割当原票なし |
+| 公式最新照合日 | 正規trackerの日付field/logの閲覧権限者 | read-onlyで確認した原典locator、記載日、timezone、field定義 | 原典性、回答権限、日付の意味・基準時刻 | 未取得。日付の推測なし |
+
+実先端`39cbe29`はbuild-out巡回161の集約を名乗る後続refだが、依頼者指示により同巡回は進行中として完了扱いしない。指定された完了済みcutoff `ee87fae` は商業`6f0d187`までを収載し、返却作業完了とユーザー確認済みの`feda216`は後着。HQ巡回163も進行中。照会文は作成済み下書きのみで未送信。STOP/HOLD50維持、対外送信なし、ジョブ変更なし、判定変更・PASS格上げなし。

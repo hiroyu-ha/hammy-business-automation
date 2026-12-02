@@ -506,3 +506,11 @@ HQ `784f249…` は巡回158 `256d629…` と3文書を確認したが、当時�
 ## 巡回161 更新（2026-12-03 JST）
 
 HQ `5be3856` とbuild-out `ee87fae` は商業 `6f0d187` を文書/path/blob範囲で確認・集約。現自部門 `bed7090` は両cutoff後着で未検証・未集約。HQ巡回162とbuild-out巡回161は進行中で、完了扱いしない。正規tracker/custodian・実担当割当・最新照合日は未取得。必要な原票は内部責任/アクセス権台帳、適用期間付き担当責任表、正規tracker field/公式log。役割保持者を本部が特定し、原典locator・権限根拠・日付/timezoneを受領して照合する。照会文未送信、STOP/HOLD50維持、判定変更/PASS格上げなし。
+
+## 巡回162 更新（2026-12-03 JST）
+
+開始時`git ls-remote`を再試行してrefを得てfetchした。HQ `ac542b40f4dc52c1bdfcb5312cf63ed6d0de93ab`、build-out実先端`39cbe29f509b1472a80b93ee28401993d66e45b4`、自部門`feda216843350848846e85225d645d19d1d466be`。HQ巡回162本文と、指定された完了済みbuild-out巡回159 `ee87fae`のFINAL-v2/registryを実読した。指定cutoffのbuild-outは商業`6f0d187`と3文書blobまでを収載し、`feda216`は後着・未収載。実先端`39cbe29`が存在しても、構築巡回161は依頼者指示どおり進行中で完了扱いしない。HQ巡回163も未完了扱い。
+
+正規tracker/custodianは内部責任分担・アクセス権台帳の管理者から役割保持者を特定し、正式locator・tab/field/log ID・権限根拠を取得する。実担当は責任表管理者から有効期間付き現行担当原票を取得する。最新照合日は正規tracker確定後にfield/log閲覧権限者から原典locator・日付・timezone・定義をread-onlyで取得する。各原票と役割保持者は未取得、日付は未取得のまま。照会文は下書きのみで送信していない。
+
+STOP/HOLD50維持、対外送信・応募・投稿・納品なし、定期job変更・新設・実行・再送なし、判定変更・PASS格上げなし。
