@@ -345,3 +345,6 @@ The seven-day window still needs six more consecutive daily records, actual deli
 
 ### Same-day recheck — 2026-12-03 00:26 JST (patrol 137)
 既存7 IDのread-only peek。前回00:12 JST時点の最新run/result IDが同じ表示で、新しいrun/result rowは返されなかった。状態は6 enabled/1 disabled。51–100 IDのlatestはrun f871a704-f00c-8332-b305-3ff1345c0cc6 completed（12/03 00:12:02 JST、failure=false）。この表示だけでは全発火履歴を列挙せず、前回failed runの原因や配信receiptも示さない。7件のdeliveryはunknown。重複はdestination側auditとの結合未実施のため未確認。これは同じ日の補助再確認であり新しい安定日として数えない。job変更・新設・再有効化・手動実行・再送なし。
+
+### Same-day recheck — 2026-12-03 00:40 JST（巡回139）
+既存7 IDをread-onlyで再確認。状態は6 enabled/1 disabled。6件は前回記録のlatest run/result表示を維持。15事業収益化ID 6b05900f418481918dd2d08bec65ef5a は新run 5de971a4-eb70-832d-ab59-b6514ba5ca34を表示: scheduled 00:45、started 00:40:29、status=in_progress、completed/resultなし。latest_resultは旧run 08a5d005-5470-8322-8cfd-51bf58a58e95のままなので、新runの結果とは扱わない。delivery unknown。重複は下流auditとの結合がなく未確認。これは当日内の追加記録で、安定日を新たに数えず、7日安定認定もしない。job変更・新設・再有効化・手動実行・再送なし。

@@ -497,3 +497,24 @@ clarify02項目4のtip確認記載と末尾未取得行の矛盾は続いてお�
 
 ### 未取得の継続
 現claimと各事業の権威ある原票、Windows実機原票11群/CMD1020後続状態、7件のdelivery receiptと設定監査・下流重複の独立照合、商業追跡表の正規所在と最新照合日、7日連続安定記録、clarify02項目4の訂正版、後継HQ受入証跡は未取得。閉じるにはそれぞれ権限ある台帳/owner、私的原票のmanifest、既存job管理画面と受領側receipt/destination audit、商業custodianのstatus-only照合記録、日次実測、clarify作成者の修正版commit、受入責任者の記録が必要。推測で補わない。
+
+## 2026-12-03 JST — 本部巡回139・事業返却の再集約
+
+集約基点 codex/build-out@c8a595836628f63e674e991609de7d4c3d9a8cb2。HQ latestはaf20cc66d140f05a5cf73b390bfbc9b14efe05e9（巡回136）。HQ巡回137は本部申告で実行中・未pushで、fetchでもHQ先端はaf20のまま。従って今回集めた部門返却へのHQ独立検証はありません。部門ごとのtip/blobと範囲は[登録簿](../../sessions/registry.md)。
+
+### 到着返却の内容・cutoff
+- **事業1–15:** 依頼指定の巡回137 e704643は前回除外分として今回対象化し、巡回138 611756も読んだ。両返却はHQ af20が96a04までしか評価していないと記録。B04/B06のowner/claim・正規媒体/注文/提供証跡、既存jobの完全履歴/receipt、CMD1020の発行元と全ACK保管先は未取得。Drive HQ/CORE master全文・メタデータを読んだという部門報告は独立照合結果と区別する。
+- **事業16–50:** 巡回137 cce7dbを読んだ。HQ af20の対象はfdfcb9eまで。B20の文書化された末尾追記ルールを確認したとの部門報告はあるが、配備writer方式、例外権限、現owner/claim、本番auditは未取得。B35/44の受付I/O/receipt、B41/45の現在状態と判断原票も未取得。限定Drive検索での未発見を不存在とはしない。
+- **事業51–100:** 前回対象外の巡回137 365d415と巡回138 228f978を今回確認。HQ af20はf8d8c4dのsubject/refまでで、巡回135本文を未読・未検証と記載。部門のDrive再点検報告では、v81 snapshotは50行・11/28時点でowner/claim欄なし。B63/B86/B96/B97の完全revision/採否decision/current owner-claim、B73の現行specと全$ref・adapter/deploy・claim/I-O、50件の最新item08原票は未取得。B73の記録上の商用HOLDとformal_complete=false等を維持し、HOLD50解除や判定格上げはしない。
+- **商業実行:** ab6b95dを読んだ。HQ af20より後なので未検証。部門は商業masterと候補Dashboardを限定検索したと報告し、照合日・実owner・正規trackerを確定していない。案件値は記載しない。
+- **CORE:** f7448a8の自己点検を読んだ。HQ af20のCORE確認上限は3ed93c7。後続文書・様式点検はHQ未検証。部門が受入手順とCSV様式の寸法・not retrieved状態を照合した報告であり、実機原票の確認ではない。Windows原票11群、current owner/claim、job receipt/auditは未取得。CMD1020 BLOCKED維持。
+
+### clarify項目4
+clarify d07cf330の02返却blob 5fdb5184cf707299728e1dd0c491df254c274f7aは前回と同一。tip確認の本文記載と末尾の項目4未取得行が併存し、訂正commitを確認できない。確認済みという本文の過去記録、文書矛盾、作成者訂正未確認を切り分けた。現branch tipのライブ照合は今回行っていない。
+
+チェックリスト提案はfeat@7c5bc3676093a65d7c60865734f8ca683a3f5dc5に同期し、02/19 PASSを含む現行判定を据置き。原典未取得のため判定変更・PASS格上げなし。STOP/HOLD50維持。
+
+### ジョブと安定台帳の今回実測
+2026-12-03 00:40 JSTに既存7 IDを読み取り専用でpeek。6件enabled、1件disabled。6件のlatest-runは前回の表示を維持。15事業収益化job（6b05900f418481918dd2d08bec65ef5a）については、新run 5de971a4-eb70-832d-ab59-b6514ba5ca34がscheduled 00:45、00:40:29にstarted、status=in_progressで、completed/result本文はまだない。latest_result欄は前run 08a5d005…のまま、deliveryはunknown。run/resultの不一致を成功と見なさない。最新表示のみで全発火歴や非重複を証明しない。job状態の詳細は[jobs dossier](jobs-dossier.md)、同日実測は[stability ledger](../../../operations/stability-ledger.md)。
+
+未取得のまま残るもの: current claimsと権威ある事業原票、Windows原票11群/CMD1020後続証跡、7 jobの配信receipt・完全履歴/設定audit・下流重複結合、商業正規trackerと最新照合日、clarify訂正版、7日安定記録、後継HQ受入。閉鎖にはowner/原典custodianの認可済み台帳/履歴、Windows operatorによるprivate manifest付き原票、job管理画面とrecipient/destination audit、商業custodianのstatus-only照合日、作成者の修正版commit、日々の実測、HQ受入責任者記録が要る。推測で埋めない。

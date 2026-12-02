@@ -582,3 +582,22 @@ HQ af20本文は、974fd7aを58f78dfの実在する直接の子とし、当時�
 clarify codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8 の返却02 blob 5fdb5184cf707299728e1dd0c491df254c274f7a は前回から不変。本文のtip確認事実と末尾の「項目4未取得」行の矛盾は継続し、訂正済みとは扱わない。項目4のtip事実そのものを今回ライブ再取得したわけでもない。
 
 チェックリストは feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5 を基準に据置き（02/19 PASS、その他は本体どおり）。今回の文書点検だけで判定変更/PASS格上げなし。STOP/HOLD50維持、対外送信なし、jobの変更・新設・再有効化なし。
+
+## 2026-12-03 00:40 JST — 本部巡回139・部門返却集約
+
+作業開始時に origin の各対象refを明示fetchし、GitHub ls-remoteと取得後のremote-tracking SHAを照合した。build-out基点は c8a595836628f63e674e991609de7d4c3d9a8cb2。HQの最新取得先端は af20cc66d140f05a5cf73b390bfbc9b14efe05e9（巡回136）。本部からの「巡回137実行中・新先端未push」は依頼文の状態報告であり、GitHubでは引き続きaf20が先端。新しいHQ検証はない。
+
+| 対象・取得先端 | 実読した返却path / blob | 確認と未取得の区分 |
+|---|---|---|
+| HQ af20cc66d140f05a5cf73b390bfbc9b14efe05e9 | codex/returns/hq.md / a9a669e872f633da36aa17c7f8d9baf9f00e7ca4 | 巡回136検証。返却本文では部門巡回137開始前の版・build-out旧snapshotまでが対象。新しい部門巡回137/138結果はHQ独立検証済みではない。974fd7aは58f78dfの実在する子commit、当該時点hq.mdは329行・blob 24d08df41981e1845e450d30e74d37ca81f468b5で不完全、後続復元と区別。clarify02項目4の記録矛盾は訂正未確認。 |
+| 事業1–15 e704643880b9f99b49d40085abb3f8b5bb5e5305（巡回137、前回対象外） | codex/returns/businesses-1-15.md / 70abad82cb406eb147689ae8b9913d379612d20a | 今回併せて読む。HQ af20の検証cutoffは96a04baまででe704は未検証。B04/B06の正規owner/claim・媒体権限・注文/提供receipt、job完全履歴とCMD1020 ACK保管範囲を未取得として、役割・取得経路を記載。 |
+| 事業1–15 611756b15403e346b664a7e42a9d233ae55fde9c（巡回138） | codex/returns/businesses-1-15.md / aa157bf3f5f90083bd70053b09c0ad3e3a2d77c0 | HQ巡回137の先端未到着を前提にした独立自己点検。HQ af20は96a04まで。Drive HQ master v42全文等を読んだとの部門記録だが、現B04/B06 owner・claim・recipientの一意の原票は見つからないと報告。CORE masterと既知資料も全ACK発行元/保管先の完全性を示さず、CMD1020 ACK原本・全検索先は未取得。clarify02項目4の本文と末尾未取得行の矛盾は同一blobで継続、訂正commitなしとの記録。job詳細/全履歴/receiptも未取得。 |
+| 事業16–50 cce7db369e38e4e1a14fe1f938a34b29a1c4f4d8（巡回137） | codex/returns/businesses-16-50.md / 91762ca66900f1385316aad267b28c9fbf8a8da4 | HQ af20の検証上限はfdfcb9eで、現先端75151を検証していない。部門のDrive再確認報告ではB20運用手順に末尾追記・上書き回避の記載があるが、writer実装・例外権限・named owner/claim・本番auditは未取得。B35/B44の正規注文受付I/Oとreceipt、B41/B45の現status決定証拠も未取得。特定Drive検索の範囲内で新しい原票なしとの報告だが、不存在証明ではない。 |
+| 事業51–100 365d415ab4b51f05f806bb2aa5026e205d2afcaa（巡回137、前回対象外） | codex/returns/businesses-51-100.md / aad21847ef23f0c812ef0dd98701d653ab32a883 | HQ巡回136はf8d8c4dのref/subjectのみを記録し、巡回135本文は未読・未検証としていた。部門巡回137はDrive JSON v81（50行、as-of 2026-11-28）、B63/B86/B96/B97 overlay等を再点検した自己報告。JSONにowner/claim欄がなく、revision listは各1 revisionを返した範囲にとどまり、現owner/claim・完全履歴・採否decisionは未取得。B73はformal HOLD / formal_complete=false / production_applied_by_this_work=falseの記録、現行spec束・adapter/deploy・claim・正規I/O未取得。 |
+| 事業51–100 228f9785212c743e8822758f5c52ea26003180d9（巡回138） | codex/returns/businesses-51-100.md / b718fe8fc69cfea7ff967eef8569706fcc10431f | 巡回137自己点検を継承し、HQ未push/未検証を維持。v81のrevision/終端記録を読み直したという部門報告でも、別事業群の終端追補を51–100全件の最新状態とはしない。B63/B86/B96/B97のoverlay履歴・適用判断・owner/claim、B73の完全な現行OpenAPI/$ref/adapter/deploy/owner/claim/I-O、50件の最新item08一次recordはいずれも未取得。STOP/HOLD50維持、判定変更なし。 |
+| 商業実行 ab6b95dd52b8eaaf822eb6fe93e7568fd493c032（巡回137） | codex/returns/commercial-execution.md / 44f2f3494174e7ee3d852e20fd71901d54282448 | HQ af20より後の返却で未検証。HQ af20の現検証は前回版まで。部門記録ではFINAL-v2各版の本文読了主体とcutoffを分離し、商業master・候補Dashboardの限定検索（照合日/担当項目不在との報告）を記載。正規trackerの同一性、実owner、最新照合日、過去0/4検索logは未取得。案件行/個別値は集約しない。 |
+| CORE f7448a82c09e0094d74ff5e1606bbc51229a3b6e（巡回138） | codex/returns/core.md / 5c9a32a6482e45b4790f0931d0e73bed0797356e | HQ af20のCORE検証上限は3ed93c7、後続47ff/f744と巡回138の手順点検はHQ未検証。部門は05受入手順・01 operator pack・02/03/04/07様式の整合を自己点検し、CSV寸法/全intake_status not retrievedを記録。これは様式確認で実機原票受領ではない。S01/queue/receiverの現owner/claimと原票11群、job receipt/full history/audit未取得、CMD1020 BLOCKED、PASSなしを維持。 |
+
+clarify sourceは d07cf33023b5ab6ce59e307b4acc97acbb995cc8 / codex/returns/02-history-jobs-cmd1020.md blob 5fdb5184cf707299728e1dd0c491df254c274f7a。tip確認の本文と末尾の項目4未取得行の併存、およびd07以降に修正commitがないことを確認。本文記載の過去tip事実、文書矛盾、作成者による訂正状況を別々に記録。現在のhama-skills-md tipをこの巡回でライブ再確認していない。
+
+feat checklist sourceは7c5bc3676093a65d7c60865734f8ca683a3f5dc5。提案は本体に同期した状態を保ち、判定変更/PASS格上げなし。全未取得、STOP/HOLD50、対外送信なし、mainへpushなし。今回のsource summariesは部門自身の記録に帰属し、Drive原票を本集約で独立取得したかのようには扱わない。
