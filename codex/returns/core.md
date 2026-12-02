@@ -837,3 +837,41 @@ CORE `ede208a` treeの返却および01–07送付セット原典を再確認し
 03/04/07の空様式と受入基準に変更はない。Windows原票11群は全て`not retrieved`。CMD1020は`BLOCKED`。build-out巡回147の02:25 latest-only job記録は、既存7 IDの当時表示であって完全履歴、送達receipt、recipient確認、設定監査、下流重複照合ではない。今回それらを新たに取得・照合していない。STOP/HOLD50維持、判定変更/PASS格上げなし。既存キューは削除・Retry・その他操作なし。対外送信・応募・投稿・納品なし。mainへpushしない。
 
 **やりのこしたことは？** Windows原票11群の承認済みprivate受領後のfile単位hash/metadata/linkage確認、群1/7/10の個別原票、S01/queue/receiver current owner/claim、CMD1020全ACK/拒否記録、既存7 jobの完全履歴/recipient receipt/settings audit/destination側照合が残る。実名、正規locator、権限、原票は未取得で、推測で補えない。HQ検証はCORE `bd8b5fe` cutoffのため`ede208a`以降は未検証。**
+
+## 巡回150 — HQ巡回148検証の反映と原票11群の自己点検（2026-12-03 JST）
+
+### fetch後のrefとHQの検証cutoff
+
+作業開始時にoriginからHQ・build-out・COREをfetchし、先端を確認した。HQ `codex/hq-return@2ba2f278c063fab713e806d46b56bf00037eb3d1`（`codex/returns/hq.md` blob `0090b1fef135f5900998602bc91f2d87c098609c`）、build-out `codex/build-out@663cabaccadc9afb291687def90748be35df2b67`、CORE `codex/core-return@b690468cf512a69191de40f58718e8a3d7f9b66f`（`core.md` blob `18054d67b5538709c8e17bb35e2342d0794bc112`）。HQ `2ba2f27`巡回148差分44行を全文実読した。
+
+HQ巡回148がCOREについて記録するfetch tipは`fed9c70…`で、「追加節は巡回147」「巡回148返却未到着・未検証」としている。したがって指定のCORE巡回149 `b690468`はHQ 2baの検証対象外である。HQの同巡回で明記された文書/限定検索対象はB16 `7bfcbb6`、B51 `0515d94`、商業 `1c09789`で、これらの所見も後続返却に適用しない。商業のDrive metadataに一般的なowner権限フィールドがあるとの指摘は確認したが、商業の実担当・正規tracker custodian・last editor・current owner/claimや最新照合日を特定する証拠ではない。COREのowner名・受入原票・実機状態を追加するHQ所見はなかった。検索・文書確認を業務原票の取得に読み替えない。
+
+### build-out集約との照合
+
+同時fetchしたbuild-out `663caba`の巡回149最終cutoff表を確認した。同表はCORE `b690468` / blob `18054d67b5538709c8e17bb35e2342d0794bc112`を巡回149返却として既に集約済みと記録する。よって前回の巡回149時点で「現tipはbuild-out未集約」とした記述は、その取得時点の657fbf7/ce00から見た状態であり、現在の663cabaにより更新されている。build-out集約済みとHQ検証済みは別状態で、HQ側ではb690468未検証を維持する。
+
+### 未取得原票11群の原典再照合
+
+`b690468`にある05本部受入手順と06担当/取得経路一覧を01–07送付セットと再照合した。各群に要求物、取得責任の役割、正規取得経路と不足欄が区別されている。責任役割は実担当者の確認を意味しない。実名/current claim、authoritative locator、アクセス許可、原票は未取得である。
+
+| 群 | 要る原票 | 責任役割・正規経路 | なお未取得の具体項目 |
+|---:|---|---|---|
+| 1 | S01 current version/claim、deployment manifest、配備bytes各file | Windows operator + S01 deployment owner。release/version registerとdeployment rootをread-only参照し、許可後private transfer | owner/claim、root locator、transfer許可、manifestと全配備bytes |
+| 2 | `stage0_runs.jsonl`、自然cycle二回分のrun ID・時刻map | Windows run/log custodian。正規stage0 logから既存記録をprivate copy/hash | 元path、実run ID、start/end/timezone |
+| 3 | System/Application native `.evtx`（群2と同一cycle） | Windows event-log custodian/operator。既存channelからnative export | native原本とcycle linkage。`.clixml`は派生物で代替不可 |
+| 4 | verify issues、collection JSON、event/Action evidence原file | diagnostic collector/operator + source owner。正規diagnostic outputを同一run IDでprivate取得 | source locator、execution ID/time、各原file |
+| 5 | 同一failure runのqueue data、完全traceback、当時のdeployed source、schema | Queue/service/source owner + Windows operator。queue/failure storeとdeployment/schema authorityをread-onlyで結合 | failure run `t` ID、owner/claim、locator、4種の原票 |
+| 6 | receiver verifier source、deployed version record、CMD1020 refusal log | Receiver/deployment owner + issuer/verifier owner。version authorityとissuer execution logをIDで結合 | version、refusal execution ID、owner/claim、locator |
+| 7 | CMD1020 rev3のlocal full-hash record、許可時original bytesまたは同revision/full-hashの権威attestation | Windows operator + CMD1020 revision/issuer custodian。正規rev3 sourceと署名/権威記録からprivate取得 | hash record、original/attestation、source locator、transfer classification。根拠不足は未検証、BLOCKED |
+| 8 | CMD2342 current original、issuer hash record/body bytes、byte-boundary/heading exception source | CMD2342 document owner + issuer/hash-calculation owner。current document authorityとissuer recordを別々に取得 | current revision、execution ID/time、body境界根拠 |
+| 9 | S01、queue、receiver各current claim/owner record | 各領域のclaim/owner authority。現行registerからeffective/update UTC付きread-only export/receipt | 3 register locator、実owner/current claim。過去ACKでは代替不可 |
+| 10 | FLEET snapshot、実job/process mapping、mapping support source | FLEET custodian + existing job admin + process owner。snapshot時点と一致するinventory/admin sourceをread-only取得 | snapshot時刻、実ID、source linkage。job/process操作なし |
+| 11 | operator per-file manifest、全file metadata、独立manifest trust anchor | Windows operator/collector。各原票とmanifestをprivate返却し、署名/digest/fixed refを別経路確認。HQは受領UTCと再計算値を記録 | manifest/trust anchor、各fileのUTC/run/cycle/execution・declared hash/size |
+
+受入は全項目の原本・時刻・ID・raw-byte hash/size・linkageが揃った場合のみ判定する。群1は各deployed byteを受領してmanifestと全件再hash、群7は対象原本のfull hashを独立根拠で確かめるまで`received-unverified`、群10はsnapshot/mapping/supporting sourceを別fileで結ぶ。欠落・不一致は`not retrieved`/`unable to verify`で止める。03/04/07は空の受入様式で、原票の到着証拠にはしない。
+
+### 状態とやり残し
+
+Windows原票11群は未取得のまま。CMD1020 `BLOCKED`、判定変更/PASS格上げなし、STOP/HOLD50維持。build-outの保存したlatest-only job表示を完全履歴・配信receipt・設定監査・宛先側重複記録に読み替えず、今回job操作をしていない。既存キューには触れていない。対外送信・応募・投稿・納品なし。mainへpushしない。
+
+**やりのこしたことは？** CORE `b690468`以降のHQ独立検証、Windows原票11群の承認済みprivate受領とfile単位受入照合、各領域のnamed owner/current claim・正規locator・アクセス権確認、CMD1020全ACK/拒否記録、既存jobの全履歴/receipt/settings audit/destination照合が残る。未取得値は推測で補わない。**
