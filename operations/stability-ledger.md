@@ -713,3 +713,20 @@ B1巡回159返却（`businesses-1-15-return@036477b2afc2dea92a127ba561d85179ba3e
 - 残る5件のlatest runはcompleted表示。ID/時刻はjobs-dossier 07:19表。全7でdelivery unknown。管理面のrun history、settings audit、delivery receipt、recipient側の受領/適用/拒否とstable key重複照合は未取得。
 - 重複・復旧: latest-onlyの異なるrun IDはdownstream重複なしの証拠ではない。重複と復旧履歴はいずれも未確認。
 - 安定判定: 7日連続の全発火・結果回収・receipt・重複独立照合が不足するため、安定とは認定しない。job変更/新設/再有効化/手動実行/再送なし。
+## Day 1 actual observation — 2026-12-03 JST, as of 07:34
+
+At approximately 2026-12-03 07:34 JST / 2026-12-02 22:34 UTC, I re-peeked each of the existing seven exact IDs read-only. Six were enabled and the November intensive job was disabled with no next run. Latest returned run/result records:
+
+| ID | State / next JST | Latest run and result | Today's firing visible in latest-only peek |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | enabled / 09:00 | `c3b5b8f2-3ffc-8331-b861-48f003a4fccc`, 12/02 21:00 scheduled, 21:01:52 completed; result ID matches | No 12/03 firing shown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | enabled / 08:09:49 | `36e77e9d-5f54-8331-b5c3-413c28355989`, 12/03 07:09:49 scheduled, 07:08:53 started, 07:12:32 completed; result ID matches | Yes, one latest run; start precedes scheduled time in returned fields |
+| `6b0637c0d84c81918b39426079e2bdbe` | disabled / none | `5159a553-8018-8332-a65a-06faa58a1a75`, 11/30 23:00 scheduled, completed 23:07:57; result ID matches | No; disabled |
+| `6b0613a89ce081918c5eafe9357893c6` | enabled / 09:30 | `b45aece3-3484-8326-811a-2f88f4592fda`, 12/02 21:30 scheduled, completed 21:37:07; result ID matches | No 12/03 firing shown |
+| `Automation_ef584e3760788191bc70294b263500b4` | enabled / 08:00 | `22178f02-ec7c-832b-badd-2929b36229ec`, 12/02 08:00 scheduled, completed 08:07:45; result ID matches | No 12/03 firing shown |
+| `6b05ba93e590819189c44d2e0b766710` | enabled / 09:00 | `38266c06-2bec-832b-8776-73ec72620f1c`, 12/02 21:00 scheduled, completed 21:00:16; result ID matches | No 12/03 firing shown |
+| `6b05900f418481918dd2d08bec65ef5a` | enabled / 07:45 | `0390d2a4-33f8-8321-a582-9e9224acf96f`, 12/03 06:45 scheduled, completed 06:46:56; result ID matches | Yes, one latest run |
+
+Result collection: the peek returned matching run/result IDs for all seven and `completed` status, except the disabled job's historical last run is likewise completed. Delivery is `unknown` for all seven. Latest-only peeks do not enumerate all runs, so the table is not a complete daily firing count. Duplicate check: not independently performed; scheduler run IDs alone do not identify duplicate downstream business applications. Recovery events: no Windows/OS source was available, so not checked. No settings changed. This is a daily observation, not a stability conclusion; seven consecutive daily records are not present.
+
+| 1 | 2026-12-03 | 51–100: `6b05b6cd1e708191a9afb52a252cdfbe` / `36e77e9d-5f54-8331-b5c3-413c28355989`; HQ/15: `6b05900f418481918dd2d08bec65ef5a` / `0390d2a4-33f8-8321-a582-9e9224acf96f` | Matching latest results; delivery unknown | Not independently checked | Not checked | Pending |

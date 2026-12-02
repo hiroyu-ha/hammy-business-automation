@@ -624,3 +624,20 @@ UTC `2026-12-02T22:19:52Z`に既存7 IDを各1回peek。6 ID active/enabled、11
 | `6b05900f418481918dd2d08bec65ef5a` | active / 07:45 | `0390d2a4-33f8-8321-a582-9e9224acf96f`; 12/03 06:45, 06:44:57.029699, 06:46:56.446808 | completed; result ID一致; failure=false |
 
 51–100のrun `36e77e9d…`は07:11 peek時点でin_progress・結果未着、07:19 peek時点でcompleted・result ID一致へ更新。予定07:09:49に対し開始07:08:53の表示順不整合は残る。全run historyの管理画面で確認が必要。delivery receipt/recipient受領・適用、schedule/settings変更audit、stable operation/idempotency keyでの独立重複照合は未取得。latest-only表示は当日全発火を網羅しない。job変更・新設・再有効化・手動実行・再送はしていない。
+## 2026-12-03 07:34 JST — Patrol 177 開始後の既存7 ID再peek（read-only）
+
+Source: each of the seven existing IDs below was individually looked up with `automations_peek(jawbone_id)` at approximately 2026-12-03 07:34 JST / 2026-12-02 22:34 UTC. No creation, enablement, renaming, configuration change, manual run, or resubmission. Times below are JST. The API returns only one latest run/result per ID, not complete run histories.
+
+| Exact ID | State / next scheduled JST | Latest returned run — scheduled / started / completed | Result record / delivery |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` (16–50) | enabled / 12-03 09:00 | `c3b5b8f2-3ffc-8331-b861-48f003a4fccc` — 12-02 21:00 / 20:58:46 / 21:01:52 | completed; result run ID matches; failure=false; delivery unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` (51–100) | enabled / 12-03 08:09:49 | `36e77e9d-5f54-8331-b5c3-413c28355989` — 12-03 07:09:49 / 07:08:53 / 07:12:32 | completed; result run ID matches; failure=false; start displayed before scheduled time; delivery unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` (November intensive) | disabled / none | `5159a553-8018-8332-a65a-06faa58a1a75` — 11-30 23:00 / 23:01:48 / 23:07:57 | completed; result run ID matches; failure=false; delivery unknown |
+| `6b0613a89ce081918c5eafe9357893c6` (CORE) | enabled / 12-03 09:30 | `b45aece3-3484-8326-811a-2f88f4592fda` — 12-02 21:30 / 21:33:15 / 21:37:07 | completed; result run ID matches; failure=false; delivery unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` (skill product) | enabled / 12-03 08:00 | `22178f02-ec7c-832b-badd-2929b36229ec` — 12-02 08:00 / 08:03:43 / 08:07:45 | completed; result run ID matches; failure=false; delivery unknown |
+| `6b05ba93e590819189c44d2e0b766710` (commercial one-off) | enabled / 12-03 09:00 | `38266c06-2bec-832b-8776-73ec72620f1c` — 12-02 21:00 / 20:58:06 / 21:00:16 | completed; result run ID matches; failure=false; delivery unknown |
+| `6b05900f418481918dd2d08bec65ef5a` (HQ / 1–15) | enabled / 12-03 07:45 | `0390d2a4-33f8-8321-a582-9e9224acf96f` — 12-03 06:45 / 06:44:57 / 06:46:56 | completed; result run ID matches; failure=false; delivery unknown |
+
+Cadence as returned by the saved schedule: 16–50 daily 09:00/15:00/21:00 JST with stored date exceptions; 51–100 hourly; November intensive hourly UNTIL 2026-11-30T14:00Z and disabled; CORE daily 09:30/15:30/21:30; skill product daily 08:00; one-off commercial daily 09:00/15:00/21:00; HQ/15 hourly at minute :45. Six enabled, one disabled. At 07:34 JST only the latest visible results for 51–100 and HQ/15 were scheduled on 12/03; the other latest visible runs were 12/02 or earlier. Since this interface is latest-only, this does not establish a complete count of today's firings.
+
+Duplicate reconciliation: not independently possible from these records. Distinct run IDs identify scheduler records only; no authoritative downstream stable operation/idempotency key or applied-operation audit is exposed. Needed source is the destination system's activity/audit row joining exact run ID, stable operation key, application time, and duplicate/rejection result. To resolve 51–100's schedule/start ordering, obtain its management run-history screen and any corrected scheduled/start timestamps or audit. Delivery receipt and schedule/configuration audit remain unavailable; obtain the per-ID delivery/notification detail with recipient, state, timestamp, receipt/reference plus settings audit. Do not infer delivery from completed status.
