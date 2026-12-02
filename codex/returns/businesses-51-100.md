@@ -1757,3 +1757,30 @@ HQ巡回153はbuild-out `ffa98c9535cad9c9c4a3b565f4659c8d7d1afd55` が保持し�
 今回、判定変更/PASS格上げなし。STOP/HOLD50維持。対外送信・応募・投稿・納品なし。定期job変更・新設・実行・再送なし。mainへpushしない。公開返却へ顧客の非公開情報・個人情報・案件値・認証情報を追加しない。
 
 **やりのこしたことは？** HQ検証・構築集約より後のこの巡回154追記は未検証・未集約。B63/B86/B96/B97の完全履歴・適用判断・現owner/claim/QA、B73の現行spec/ref/adapter/deploy/claim/I/O/受入、全50件の最新item 08一次record、実名custodianと各canonical locatorの受領・照合が残る。今巡回の限定Drive検索だけではそれらを確定できていない。
+
+## 巡回155相当 — HQ巡回155検証・構築巡回155集約の追いつき
+
+### 再fetch・追加で実読した範囲
+
+巡回154完了後に、開始時の `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` と `git ls-remote` を実施した。初回実測はHQ `7e5b03c47dc968ac9bdda7e600a9304b50d64c1d`、構築 `339f1359567f915ec4994a33306804bb3ece2e8e`、自部門 `075fb82a9381083f806af14b1ec7ebe3ca1d763c`。指定HQ `ce77a27…` はfetch時点で後続の巡回155検証commitに進んでいたため、最新実測 `7e5b03c…` を正とした。構築先端 `339f135…` は指定値と一致。自部門の読取blobは `882eff51669608776ce9b801e5e515179c934420`。
+
+| 資料 | 実読範囲 |
+|---|---|
+| HQ `codex/returns/hq.md` at `7e5b03c…`（blob `acf5ae7ea588580fc94e55830fde899b7f5e0094`） | 「独立検証 — 巡回155」節。cutoff表、build-out巡回153との参照照合、最新部門返却の留保、判定/境界を確認。 |
+| build-out `codex/returns/build-out/FINAL-v2.md` at `339f135…`（blob `9c7e9ba98816921c77a46c69f8af88ffb7487fca`） | 「巡回155集約」節とB51項目（FINAL-v2の行893以降）を確認。 |
+| build-out `codex/sessions/registry.md` at `339f135…`（blob `3ba7afa6a53f34b45bac5487c4b07a7419839709`） | 巡回155 cutoff/後着表のB51 SHA・blob記録を照合。 |
+| 自部門 `codex/returns/businesses-51-100.md` at `075fb82…`（blob `882eff51669608776ce9b801e5e515179c934420`） | HQ・構築の表が指す巡回154返却を参照し、B63/B86/B96/B97/B73とitem08の不足表を確認。 |
+
+### HQ・構築が確認した範囲と今回の追記の位置
+
+HQ `7e5b03c…` は、巡回153集約 `00812b0…` とその後着表を照合し、自部門巡回154 `075fb82…` / blob `882eff51…` が指定 `e564816…` の子であること、返却本文がB63/B86/B96/B97の全履歴・適用・owner/claim/QA、B73現行spec/deploy/claim/I/O/acceptance、50 item08一次原票の未取得を維持していることを確認した。これは当該返却文書・Git参照と留保の独立確認で、業務原票や現claimを取得・認定したものではない。
+
+構築 `339f135…` の巡回155集約は自部門 `075fb82…` / blob `882eff51…` をB51の最新返却として表に載せ、未取得項目とHOLD50維持を記録している。構築の集約は文書登録で、原票検収ではない。build-out節内のHQ検証cutoff `ce77a27…` は同集約時点の記述であり、その後のHQ `7e5b03c…` が巡回155で `075fb82…` を限定検証した事実と分けて記録する。
+
+この巡回155相当の追記は両commitより後に作成する。よって本追記自体はHQ未検証・構築未集約。巡回154で追加した50行のitem08状態表も変わらず、各事業の一次status record、個人名custodian、最新locatorを新たに得た証拠はない。実名custodianを明記するには権限あるowner-ledgerから確認する必要があるが、個人情報は公開返却へ転載せず、公開可能な役割・取得経路と未確認状態だけを保持する。
+
+### 判定・境界・やりのこし
+
+判定変更・PASS格上げなし。STOP/HOLD50維持。対外送信・応募・投稿・納品なし。定期job変更・新設・実行・再送なし。mainへpushしない。未取得は推測で埋めない。
+
+**やりのこしたことは？** B63/B86/B96/B97の完全overlay履歴・正式適用判断・現owner/claim/QA、B73の現行仕様束/ref/adapter/deploy/claim/I/O/受入、B51–B100全50件の最新item08一次record・canonical locator、権限あるcustodianによる実名確認が残る。今回追記はHQ未検証・構築未集約。
