@@ -1911,3 +1911,11 @@ build-out P176のcommit時刻は2026-12-03 07:21:51 JST、B51 P176は07:22:21 JS
 以上は公開Git上のcommit・文書・path/blobの照合であり、業務原票・現owner/claim・取引や受付・実job管理画面・配信receiptの独立確認ではない。未取得を埋めず、チェックリスト判定変更/PASS格上げなし。STOP/HOLD50維持、定期jobの変更・新設・再有効化・実行・再送、対外送信・応募・投稿・納品なし。
 
 **やりのこしたことは？** B51–100 P176のbuild-outへの集約とHQによる全後着返却の独立検証、HQ巡回173検証の到着確認が残る。現claim・個別業務原票、Windows原票11群、job全履歴/設定監査/配信receipt/宛先重複照合、商業の正規tracker・実担当・最新照合日、7日安定記録、clarify返却02項目4の作成者訂正commitは未取得または未確認。これらは本記録だけでは閉じない。
+
+### push後のB51–100先端追補（cutoff再確認）
+
+前節push後の再`ls-remote`・fetchで、B51–100はP176 `ad68722c848a43a390aff8cb81c949424833f40e`（親 `dc346a7a6f22bf4a0384286bc015f2c9fdd53a6d`、commit時刻2026-12-03 07:25:16 JST）へ進んだことを確認した。`codex/returns/businesses-51-100.md`の実blobは`2aa10f0ee82fda842f98f5a2dd01946201ccadca`。追加節は前のP176返却後のGitHub API観測、build-out P176のcutoff、既取得未取得項目の継続を記録し、新しい業務原票が到着したとは述べていない。今回のshell fetchでtip・path・blobを独立照合した。
+
+このP176追補はbuild-out P176 `9dd57ed0547362808d0a47f56205cc9d9afa08a0`（07:21:51 JST）後のcommitである。build-out P176が記録するB51 P175 `1c5b8b52275baa170854c477ea5d7b9d4eb07ced` / blob `ee6d68325e98306af5d33cd1a9075a9c365601fc`までは一致し、B51 P176 `dc346a7a6f22bf4a0384286bc015f2c9fdd53a6d`および現P176 `ad68722…`は集約cutoff後・未集約のまま。判定変更/PASS格上げなし。STOP/HOLD50維持、対外送信なし。
+
+**やりのこしたことは？** B51–100 P176のbuild-out集約とHQ検証、ほかの後着返却のHQ独立検証が残る。業務一次原票・current owner/claim、Windows原票11群、job全履歴/設定監査/receipt/重複照合、商業tracker/実担当/照合日、7日安定、clarify項目4訂正証跡も未取得または未確認。
