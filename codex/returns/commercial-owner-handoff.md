@@ -732,3 +732,13 @@ HQ169はP169商業f88の3 path/blobを文書/Git参照範囲で検証。build-ou
 構築171 FINAL-v2 `dfa7d020c822631236df8657190bcfdadb46580e`、registry `9ee563f4ca1fcf9e82a18a80864f8b8cfd0bff1e`の該当節を実読。P172商業bff825fの3 blobは構築表に登録済み。HQ169のcutoffはP169 f88まで。P170 edfc/P171 ad813/P172 bffはHQ未検証。今回作成するP173返却は構築171後着・HQ未検証。正規tracker/custodian、担当、照合日の原票は未取得。必要持ち主・取得経路は部門返却に具体化済み。照会文未送信。STOP/HOLD50維持、判定/PASS変更なし。
 
 **やりのこしたことは？** HQ170の確認、P173の後続集約・検証、tracker・担当・照合日の原票取得と本部照合。
+
+## 巡回174 更新 — HQ170・構築172
+
+開始時実測ref: HQ `6c796bc48dc2abc2b99dd1129573a92eb4e74ab5`、build-out `3aff7632859479623562ca3fa8356e31f84b2222`、commercial `0089d96ced17bb018140465d3e217bdad8a64f1e`。HQ `hq.md` blob `81b5f280b2ee53bf356b105006b0e21af6e5227e`のP170検証節を実読。HQ171は未着。
+
+HQ170は商業P172 `bff825f`のmain/handoff/divisionを文書/Git参照範囲で検証。構築172 FINAL-v2 `723e4600683cb6974931ee62db0ee746bf90446e`とregistry `1554cf09a2e179f2e1c4098b4cdc5224e5802c53`はP173 `0089d96`の3 blobを後着表に登録。P173はHQ170後着・未検証、構築172登録済み。P174は今回cutoff後着。
+
+正規tracker/custodian、実担当、公式照合日の原票未取得。必要な持ち主・locator・read-only経路は部門返却に記載。照会文未送信。STOP/HOLD50維持、判定/PASS変更なし、対外送信なし。
+
+**やりのこしたことは？** HQ171確認、P174後続検証・集約、tracker・担当・照合日原票の取得と照合。

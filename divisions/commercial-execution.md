@@ -600,3 +600,11 @@ tracker/custodian、実担当、公式最新照合日の原票は未取得。役
 正規tracker/custodian、現担当、公式最新照合日の原票は未取得。責任分担/ACL台帳管理者、責任表管理者/custodian、日付field/log閲覧権限者からの取得経路を維持する。照会文未送信。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし。
 
 **やりのこしたことは？** HQ170の実読、P173の後続集約/検証、tracker・担当・照合日の原票取得と本部照合。
+
+## 巡回174 更新 — HQ170・構築172 cutoff
+
+開始時実測ref: HQ `6c796bc48dc2abc2b99dd1129573a92eb4e74ab5`、build-out `3aff7632859479623562ca3fa8356e31f84b2222`、commercial `0089d96ced17bb018140465d3e217bdad8a64f1e`。HQ170返却を実読しP170商業bff825fの3 path/blobを文書/Git範囲で照合した。HQ171は未着。構築172 FINAL-v2/registryの後着表にP173 commercial 0089d96と3 blobが登録されている。P173はHQ170未検証、P174は両cutoff後着。
+
+正規tracker/custodian、実担当、公式最新照合日の原票は未取得。持ち主の役割と取得経路は上記のとおり。照会文未送信。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし。
+
+**やりのこしたことは？** HQ171の確認、P174後続集約・検証、tracker・担当・照合日の原票取得と本部照合。
