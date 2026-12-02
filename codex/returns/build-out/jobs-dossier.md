@@ -379,3 +379,33 @@ latestはpeekが返した最新表示で、全発火を網羅するとは限ら�
 | `6b05900f418481918dd2d08bec65ef5a` | enabled・active / 12-03 04:45 | `e2b5620f-13fc-8326-9045-dfe2de5250a3` / completed / 12-02 18:45→18:48:13Z | 04:45枠は次回予定。全履歴/receiptなし |
 
 返却記載ではlatest result/run IDが一致し、`requires_user_action=false`、`is_failure_message=false`。これらのflagは業務成功、送達、recipient受領、重複なしの証明ではない。全件delivery unknown。全run history、設定/無効化監査、destination/status/time/receipt ID、recipient receipt/message ID、宛先側stable business/idempotency keyによる適用/重複/拒否照合は未取得。従って安定、全件発火、重複なしは認定しない。ジョブ操作なし。
+
+## 巡回159 — 2026-12-03 04:08 JST相当の再照会
+
+既存7 exact IDをread-onlyで再peekしたが全応答は`Action completed.`のみで、構造化された設定/run値は返らなかった。この照会から新しい状態・runを確認できない。最も新しい具体的な内容付き記録はB1巡回158返却`60cbf449…`（blob `48f9e869…`）が記した約04:00 JSTのlatest-only peekで、同じく全run履歴ではなくdelivery unknown。したがって当日発火全数、receipt、settings audit、宛先側重複照合は未取得。
+
+## 巡回159 — 2026-12-03 04:12 JST ID別read-only再照会
+
+7 exact IDを再照会し、schedule status・enabled・latest runを確認。取得値は管理APIの応答表示であり、deliveryは全件unknown。予定時刻はJST、run時刻も括弧内にJSTを付記する。
+
+| ID | enabled / schedule | 次回 (JST) | 最新run ID・記録状態・予定/開始/完了 (JST) | delivery |
+|---|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | true / active | 12-03 09:00 | `c3b5b8f2-3ffc-8331-b861-48f003a4fccc` completed; 12-02 21:00 / 20:58:46 / 21:01:52 | unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | true / active | 12-03 05:09:49 | `107f9588-60c0-8322-abbb-b13e144e3045` completed; 12-03 04:09:49 / 04:06:33 / 04:10:24 | unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | false / finished | なし | `5159a553-8018-8332-a65a-06faa58a1a75` completed; 11-30 23:00 / 23:01:48 / 23:07:57 | unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | true / active | 12-03 09:30 | `b45aece3-3484-8326-811a-2f88f4592fda` completed; 12-02 21:30 / 21:33:15 / 21:37:07 | unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | true / active | 12-03 08:00 | `22178f02-ec7c-832b-badd-2929b36229ec` completed; 12-02 08:00 / 08:03:43 / 08:07:45 | unknown |
+| `6b05ba93e590819189c44d2e0b766710` | true / active | 12-03 09:00 | `38266c06-2bec-832b-8776-73ec72620f1c` completed; 12-02 21:00 / 20:58:06 / 21:00:16 | unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | true / active | 12-03 04:45 | `e2b5620f-13fc-8326-9045-dfe2de5250a3` completed; 12-03 03:45 / 03:45:22 / 03:48:13 | unknown |
+
+うち新規に前回peekから更新されたlatest runは51–100部門taskのID `6b05b6cd…` 1件。startedがscheduled時刻より前の表示値をそのまま記録し、解釈を加えていない。`recorded_status=completed`およびfailure/user-action flagは事業成果やrecipient受領を示さない。残る不足: 各job管理画面の全run history（当日全発火、run ID、開始/完了、status/result）、配信receipt/宛先/recipient message ID、settings変更・無効化audit、宛先業務keyによる重複照合。7日安定の証明にはこれらと日次の結果回収記録が必要。確認のみでjob設定・実行・再送は行っていない。
+
+### 04:12 JST再照会と04:09 JST返却表示の時点差
+
+`automations_peek`のID指定read-only再照会（2026-12-03 04:12 JST）は、ID `6b05b6cd1e708191a9afb52a252cdfbe`についてrun `107f9588-60c0-8322-abbb-b13e144e3045`、recorded status `completed`、completed_at `04:10:24 JST`、latest_resultも同run IDと確認した。他6 IDは上表のとおりで、6 active/1 finishedの状態は同じ。この応答は当IDの最新run表示を示すのみ。
+
+B1巡回159返却 `businesses-1-15-return@036477b2afc2dea92a127ba561d85179ba3e05ef` / `codex/returns/businesses-1-15.md` blob `52c50a66ba25779097483c617b76cb95b85de353` は、別の04:09 JST peekでID2がin_progress、completed_atなし、latest_resultが前runのままと記録している。これはpeek時刻の異なる観測として両方保持する。04:12時点ではcompletedの表示に更新しているが、run schedule/startの表示時刻順が不整合だったこと、当日全発火履歴、結果本文の業務妥当性、配信receipt、recipient受領、設定audit、重複は解明されていない。現在の返却文書・APIの表示を成功や配信完了へ読み替えない。
+
+### 後着返却との再突合
+
+最終fetchでHQ `784f249`、B1 `036477b`、B16 `c2c42f5`、B51 `97e85c7`、商業`6f0d187`、CORE `4b3b6ea`を取得。B1巡回159文書は04:09 JST peekで既存ID `6b05b6cd1e708191a9afb52a252cdfbe`のrun `107f9588-60c0-8322-abbb-b13e144e3045`をin_progressと報告。一方、本セッション04:12頃のID指定peekは同じrunをrecorded completed・完了04:10:24 JSTと表示。両観測は取得時点別に維持する。現状のrun表示がcompletedでも、delivery_status unknown、全履歴/receipt/settings audit/recipient receipt/重複照合は未取得である。状態差を成功または送達へ読み替えない。

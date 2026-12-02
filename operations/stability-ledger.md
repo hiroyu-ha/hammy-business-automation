@@ -533,3 +533,28 @@ The seven-day window still needs six more consecutive daily records, actual deli
 - **発火/配信/重複:** 全当日発火数を網羅しない。deliveryは全件unknown。recipient receiptとrun ID+業務keyによる宛先側重複照合なし。全履歴・settings audit未取得。
 - **復旧/変更:** この表だけでは復旧履歴は分からない。jobの作成・変更・再有効化・実行・再送なし。
 - **安定判定:** latest-onlyの部門記録で、全履歴・receipt・重複照合が揃わない。安定日とは認定しない。7日連続記録未成立。STOP/HOLD50維持、対外送信なし。
+### 2026-12-03 04:08 JST相当 — 巡回159・既存7 IDの再照会
+
+- **入力/実測:** 既存7 exact IDをread-only peek。全て`Action completed.`のみで構造化run/設定情報なし。当セッションの最新具体的な返却はB1巡回158文書内の約04:00 JST peek（上記source SHA/blob）で、独立出典として併記済み。
+- **発火/結果:** 04:08照会では追加の発火/結果を確認できない。B1約04:00 latest-only表の表示runはjobs-dossierに列記したが、全履歴とは異なり当日全発火数を示さない。
+- **重複/配信:** delivery unknown、recipient receipt未取得、宛先側run ID+business/idempotency keyの重複監査なし。
+- **復旧/変更:** 今回peek応答から復旧有無は不明。job変更・新設・再有効化・実行・再送なし。STOP/HOLD50維持、対外送信なし。
+- **安定判定:** 当日記録だけでは重複・結果回収の独立証明がなく、7日連続安定は未成立。
+
+### 2026-12-03 04:12 JST — 巡回159の日次実測
+
+- **入力/時刻:** 既存7 exact job IDを管理APIで個別read-only再照会。状態・latest runの取得結果は`codex/returns/build-out/jobs-dossier.md`の巡回159表にID単位で記録。
+- **状態:** 6 IDはenabled/active、集中job `6b0637c0d84c81918b39426079e2bdbe`はdisabled/finished。新規に変化を確認したrunは `6b05b6cd1e708191a9afb52a252cdfbe` のrun `107f9588-60c0-8322-abbb-b13e144e3045`のみ（scheduled 04:09:49、started 04:06:33、completed 04:10:24 JST、記録状態completed）。開始時刻は表示値をそのまま記録した。
+- **当日発火と結果:** 確認できたのは上記latest run 1件。残りIDはlatest runが前日以前であり、今回取得したAPI結果から当日発火なしとは断定できない。全履歴は未取得。
+- **重複:** 未確認。宛先側の業務key/recipient logを含む独立照合がなく、「重複なし」とはしない。
+- **配信/回収:** 全IDのdelivery_statusはunknown。配信receipt、recipient receipt、設定監査は未取得。
+- **復旧/変更:** read-only照会のみ。job作成・変更・再有効化・実行・再送なし。復旧イベントは確認できず、無かったとは判定しない。
+- **7日判定:** 今日の記録は存在するが、発火網羅・結果配信・重複独立照合が不足する。7日連続の安定とは認定しない。
+
+#### 04:09と04:12のID2状態表示差（同日追記）
+
+事業1–15巡回159返却 `036477b2afc2dea92a127ba561d85179ba3e05ef`（`businesses-1-15.md` blob `52c50a66ba25779097483c617b76cb95b85de353`）は04:09 JST peekでjob ID `6b05b6cd1e708191a9afb52a252cdfbe`のrun `107f9588-60c0-8322-abbb-b13e144e3045`を`in_progress`、completed_atなし、latest result ID不一致と記録した。その後04:12 JSTに当セッションが同じIDをread-only再照会し、同じrun IDをrecorded `completed`、completed_at 04:10:24 JST、latest_result ID一致として観測した。観測時刻ごとの差として記録し、時刻順序の不整合やrecipient deliveryを解消したとはしない。全run履歴・receipt・重複照合なし、7日安定未認定。
+
+#### 後着の返却記録との突合
+
+B1巡回159返却（`businesses-1-15-return@036477b2afc2dea92a127ba561d85179ba3e05ef`、blob `52c50a66ba25779097483c617b76cb95b85de353`）の04:09 peekはjob ID `6b05b6cd1e708191a9afb52a252cdfbe` run `107f9588-60c0-8322-abbb-b13e144e3045`をin_progressと報告し、本セッションの04:12頃peekは同じrunをcompleted、04:10:24完了表示として返した。異なる観測時刻を併記する。delivery receipt・recipient受領・全履歴・宛先側重複の独立証跡がないため、この表示差から配信成功、重複なし、安定を認定しない。
