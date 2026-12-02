@@ -956,3 +956,38 @@ clarify先端は前回と同じ `d07cf330…`。返却 `codex/returns/02-history
 STOP・HOLD50を維持。対外送信なし、job変更・新設・実行・再送なし、mainへpushしない。チェックリスト判定変更なし。未取得原票を推測で補わない。
 
 **やりのこしたことは？** 自部門61f0のHQ検証、clarify返却02項目4の作成者訂正と訂正後原典確認、B04/B06 owner/claim・注文/提供証跡、項目5のjob完全履歴/receipt、項目6の発行元と全ACK保管先の原票取得・照合が残る。
+
+## 2026-12-03 JST — 巡回138 独立自己点検（HQ巡回137待ちに依存しない）
+
+### 取得先端と検証範囲
+
+開始時に `git fetch origin` と明示refspecを実行。取得先はHQ `af20cc66d140f05a5cf73b390bfbc9b14efe05e9`、build-out `63cd1cc475853e546adb5593caed299b5211f48b`、自部門 `e704643880b9f99b49d40085abb3f8b5bb5e5305`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、source `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。これらと指定値は一致した。
+
+HQ af20の巡回136は自部門 `96a04ba25917b714a3ce8740ffff6299306d5425`、file blob `57d31db86a85fabe8c084a6300f8736cd82c571b` の巡回135自己点検45行までを対象として記載している。ed372巡回134の自部門対象は `1ffb5124bbb695123ccf9d168c0bcb9f43382194`、blob `33941e670aaa082782be66586bbb811115d79140`。両HQ判定の検証対象は文書/範囲の限定照合であり、業務原票の取得認定ではない。自部門 `61f0ac8…` とその後の `e704643…` はHQ af20の対象として列記されていないため未検証として区別する。HQ巡回137の新返却はこのfetch時点で未到着であり、本点検に依存させない。
+
+### 原典の再確認と未取得項目
+
+公開原典 `feat@7c5bc367…:manifest/drive-sources.md` blob `11460abb7e9d177a36b2107784d78a8da9849d29` にはHQ master ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc` とCORE master ID `1BrpchFKp1W1RZNs2oX1LQLAfMwRpYWWL42OINSQflBA` が記録される。接続Driveのread-only metadata/text retrievalで、HQ文書 `20261128_1645_HQ_MASTER_DELTA_v42_E承認入力結合と取引受入` はmodified `2026-12-02T14:51:54.012Z`、CORE文書 `CORE_MASTER_INDEX_v34_20261128_現地ACK版特定` はmodified `2026-11-30T13:04:15.223Z` と確認した。metadata responseにDrive version値は返らなかった。HQ master全文を取得したが、B04/B06の正規担当者・claim ID/holder・current recipientを証跡付きで特定する一意の割当とlocatorは本点検では確定できなかった。CORE masterもACKの既知範囲・状態記録であり、全発行元/全保管先のACK原票一覧や検索完全性を示さない。Drive原典の私的な案件値は本返却に転記していない。
+
+| 未取得項目 | 必要な原票 | 行為の持ち主 | 取得経路と今回の確認結果 |
+|---|---|---|---|
+| B04 owner・claim・権限/接続 | B04専用owner/claim割当と履歴（ID、holder、対象、排他、期間、状態、STOP条件）、正規媒体account access/connection audit | HQ owner/claim台帳管理者、B04正規媒体account管理者 | Drive HQ master（上記ID・今回取得した文書本文）からB04の確認記載を照合したが、一意の現割当/claim locatorは得られず未取得。次はHQ管理者がB04専用台帳行・履歴を提示し、認可済み私的経路で媒体権限・接続auditをread-only取得する。実名・claim値・locatorは記載しない。 |
+| B04注文・宛先・提供 | 公式商品ID/注文イベント、資格・支払/取消/返金、正規宛先、提供版/hash、媒体掲載/配信audit、recipient受領時刻/receipt | B04注文/取引記録管理者、B04媒体管理者、実提供がある場合のrecipient記録管理者 | HQ台帳でB04のcanonical locatorを先に確定し、注文システムのイベント履歴をread-onlyで照合。提供イベントがある場合だけ同一B04の配信auditとrecipient receiptを結ぶ。Drive masterの記述だけで購入/提供を認定せず、顧客値は公開repoに書かない。 |
+| B06 owner・claim・権限/接続 | B06専用owner/claim割当と履歴、正規媒体account access/connection audit | HQ owner/claim台帳管理者、B06正規媒体account管理者 | Drive HQ masterでB06の記載を確認したが、一意の現割当・claim ID/holderと正規locatorは未確定。HQ管理者がB06専用台帳行・履歴を提示し、認可済み私的経路で媒体権限/接続auditをread-only取得する。B04記録で代替しない。 |
+| B06注文・宛先・提供 | B06公式商品ID/注文・問い合わせイベント、資格・支払/取消/返金、正規宛先、提供版/hash、媒体audit、recipient receipt | B06注文/問い合わせ記録管理者、B06媒体管理者、実提供がある場合のrecipient記録管理者 | B06専用台帳でcanonical locatorを確定後、B06注文/問い合わせ履歴をread-only照合し、提供イベントがあれば同じB06の媒体auditとrecipient receiptを結ぶ。B04の記録を流用しない。 |
+| clarify返却02 項目5（既存7 job） | 各exact IDの現在設定/状態/timezone/cadence/次回、変更audit、全run/result履歴、delivery先・状態・時刻・receipt/message ID、宛先側適用記録 | HQ automation/job管理者（config/run/delivery/audit）、各recipient/destination記録管理者（受領/適用） | build-out `63cd1cc…:codex/returns/build-out/jobs-dossier.md` blob `5dc61ff3d7e0f5d19272bf0f3ff17faadccab575` は12/03 00:12 JSTのread-only snapshotを記録し、6 enabled/1 disabledとする一方、delivery unknown、完全履歴/audit/下流重複照合を未取得としている。これはbuild-out文書の時点観測で今回の直接peekではない。各job管理画面/APIの個別詳細・全履歴・delivery panelとrecipient/destination auditをread-onlyで取得する。設定変更・実行・再送なし。 |
+| clarify返却02 項目6（CMD1020 ACK） | 正規発行記録、全対象部門ACK原本と日時/hash/状態、全保存先一覧・検索範囲/完了記録 | CMD1020正規発行元、各部門ACK保管管理者、HQ/CORE記録管理者 | Drive CORE master（上記ID、modified 2026-11-30）およびCOREの公開受入手順/様式とHQ返却を照合したが、全保存先横断検索の証跡ではない。発行元が対象/正規版を確定し、各保管管理者が権限付きで全ACK格納先をread-only検索して原本・hash・日時・状態を提出。HQ/COREで到達済みの断片から全件や不存在を推定しない。 |
+
+### clarify項目4 作成者訂正状況
+
+`codex/clarify-unknowns@d07cf330…` と `codex/returns/02-history-jobs-cmd1020.md` blob `5fdb5184cf707299728e1dd0c491df254c274f7a` は今回も同じ。返却本文は項目4のtip確認済み・「未取得なし」と記す一方、末尾一覧に項目4「branch名と4f72babがtipか」を残す。Git file historyは親 `4521586…` からd07までで、d07後の作成者訂正commitはない。よって文書訂正は未実施。hama-skills-mdのbranch tipを今回直接再照会しておらず、本文にある過去確認を現在のtip確認として更新しない。Git外での連絡/訂正は未確認。必要な行為は返却作成者が末尾項目4を本文と整合させて訂正し、修正版commitを残すこと。自部門からの連絡・送信なし。
+
+### 結論と境界
+
+検証済み: 指定のHQ判定cutoff（ed372は1ffb、af20は96a）と、61f0/e704が両HQ評価対象外であること。Drive HQ/CORE masterの今回のread-only全文取得・metadata時点と、既知記録の範囲。clarify02の同一blob/branch historyによる項目4訂正未実施。build-out 63cd job dossierの時点限定観測。
+
+未検証/未取得: B04/B06の実owner・claim holder・正規locator・注文/宛先/提供receipt、jobシステムの現在設定・全履歴・recipient/destination receipt、CMD1020発行元と全ACK保管先の完全性、clarify側Git外の訂正/連絡、61f0/e704へのHQ独立検証。Drive master本文取得はこれらの証跡を置き換えない。
+
+STOP・HOLD50を維持。対外送信なし、job変更/新設/実行/再送なし、mainへpushしない。チェックリスト判定変更なし。顧客/個人情報、claim値、Drive本文は公開repoに記載せず、未取得を推測で埋めない。
+
+**やりのこしたことは？** clarify返却02項目4の作成者訂正と訂正後原典確認、B04/B06の実owner/claim・注文/宛先/提供原票、項目5のjob完全履歴/receipt、項目6の全ACK原票・検索完全性確認、そして61f0/e704のHQ評価が残る。
