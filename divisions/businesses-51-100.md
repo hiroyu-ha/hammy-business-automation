@@ -29,3 +29,16 @@ Status as of 2026-12-01, with evidence.
 - STOP/HOLD50 remain in force. No job changes, customer contact, sales,
   or production deployment were made. The current B73 spec/owner/claim,
   job run/delivery receipts, and round-trip evidence remain unverified.
+
+## Checklist 08 source inventory (2026-12-02)
+
+- A 50-row per-business inventory of latest recorded progress, record date,
+  source reference, and next action is in
+  `codex/returns/businesses-51-100.md`. It uses the current Drive v81 master
+  text (modified 2026-12-02 16:15 JST, body through v189) and its linked
+  read-only row JSON (as-of 2026-11-28 10:34 JST). The table separates the
+  row snapshot date from later per-business research log dates; neither is
+  treated as proof of live operation or completion.
+- B73 owner/claim, current adapter version, and complete authorized old/new
+  spec set were not retrieved. The return records the Drive and GitHub
+  search paths and their limits. STOP and HOLD50 remain unchanged.
