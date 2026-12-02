@@ -558,3 +558,34 @@ The seven-day window still needs six more consecutive daily records, actual deli
 #### 後着の返却記録との突合
 
 B1巡回159返却（`businesses-1-15-return@036477b2afc2dea92a127ba561d85179ba3e05ef`、blob `52c50a66ba25779097483c617b76cb95b85de353`）の04:09 peekはjob ID `6b05b6cd1e708191a9afb52a252cdfbe` run `107f9588-60c0-8322-abbb-b13e144e3045`をin_progressと報告し、本セッションの04:12頃peekは同じrunをcompleted、04:10:24完了表示として返した。異なる観測時刻を併記する。delivery receipt・recipient受領・全履歴・宛先側重複の独立証跡がないため、この表示差から配信成功、重複なし、安定を認定しない。
+
+### 2026-12-03 04:26 JST — 巡回161の日次実測
+
+- **入力/状態:** 既存7 exact IDをread-onlyで再照会。6件active/enabled、集中ID `6b0637c0d84c81918b39426079e2bdbe`はfinished/disabled。各latest run ID・状態はjobs-dossierの巡回159/161表と同じ。
+- **発火・結果:** 今回照会で新しいlatest runは確認されず。ただし全run historyではないため、今日の発火がなかったとは言わない。当日全発火・結果は未確定。
+- **配信・重複:** delivery unknown。recipient receiptと宛先側業務keyによる独立重複照合未取得。重複なしとはしない。
+- **復旧・変更:** read-only照会のみ。復旧履歴は不明。jobの新設・変更・再有効化・実行・再送なし。
+- **安定判定:** 本日の観測はあるが発火網羅、配信結果、重複照合が不足する。7日連続安定とは認定しない。
+
+
+### 2026-12-03 04:32 JST — 既存7 job実測の追記
+
+- **入力・状態:** 既存7 exact IDを個別read-only peek。6件enabled/active、集中ID `6b0637c0d84c81918b39426079e2bdbe`はdisabled/finished。各latest run ID/statusは04:26記録から不変（jobs-dossierの04:32表）。
+- **当日発火・結果:** latest-only値では新runなし。ただし全run historyでないため、当日全発火の有無、件数、結果回収状況は未確定。発火なしとはしない。
+- **配信・重複:** delivery全件unknown。delivery/recipient receiptと宛先側business/idempotency keyの独立重複照合は未取得。
+- **復旧・変更:** peekのみ。復旧イベントは確認できず、存在しないとも判定しない。job新設・変更・再有効化・起動・再送なし。
+- **安定判定:** 当日の発火網羅・配信結果・重複照合に不足があり、7日安定とは認定しない。連続7日の記録は未成立。
+
+
+### 2026-12-03 04:36 JST — job情報の更新有無
+
+04:36のgit ref再fetchはジョブ実行面の記録ではないため、新しい発火・結果・重複実測として数えない。ジョブ状態の最新read-only実測は04:32 JSTの既存7 ID照会を維持し、以後のrunを推定しない。重複/receipt未取得、7日安定未認定。
+
+
+### 2026-12-03 04:38 JST — 7 ID実測の再照合
+
+- **入力・状態:** 既存7 exact IDをread-onlyで再peek。6 active/enabled、集中ID `6b0637c0d84c81918b39426079e2bdbe`はfinished/disabled。latest run ID/状態は04:32表から更新なし。B1返却記録にも04:35:49 JSTの別latest-only peekがあり、こちらの04:38観測と同じ最新run表示。
+- **当日発火・結果:** 新しいlatest runなし。ただしlatest-onlyなので当日全発火/結果回収は不確定。発火なしとはしない。
+- **配信・重複:** delivery全件unknown。receipt/recipient receiptと宛先key独立照合は未取得。
+- **復旧・変更:** 参照のみ。復旧履歴不明。job変更・新設・再有効化・起動・再送なし。
+- **7日安定:** 配信・発火網羅・重複照合の証跡不足により認定しない。

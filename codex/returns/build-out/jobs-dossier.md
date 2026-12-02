@@ -409,3 +409,34 @@ B1巡回159返却 `businesses-1-15-return@036477b2afc2dea92a127ba561d85179ba3e05
 ### 後着返却との再突合
 
 最終fetchでHQ `784f249`、B1 `036477b`、B16 `c2c42f5`、B51 `97e85c7`、商業`6f0d187`、CORE `4b3b6ea`を取得。B1巡回159文書は04:09 JST peekで既存ID `6b05b6cd1e708191a9afb52a252cdfbe`のrun `107f9588-60c0-8322-abbb-b13e144e3045`をin_progressと報告。一方、本セッション04:12頃のID指定peekは同じrunをrecorded completed・完了04:10:24 JSTと表示。両観測は取得時点別に維持する。現状のrun表示がcompletedでも、delivery_status unknown、全履歴/receipt/settings audit/recipient receipt/重複照合は未取得である。状態差を成功または送達へ読み替えない。
+
+## 巡回161 — 2026-12-03 04:26 JST read-only ID再照会
+
+既存7 exact IDを1件ずつ再照会。表示状態は前回の巡回159・04:12観測から不変。6件enabled/active、集中ID `6b0637c0d84c81918b39426079e2bdbe` はdisabled/finished。各IDのlatest run ID、recorded status、completed_atは前掲の巡回159表と同一。すべてdelivery unknown。04:26時点で新しいlatest runは取得されなかった。全run history、設定/無効化監査、配信receipt、recipient receipt/message ID、宛先業務keyによる適用/重複照合は未取得。job設定変更・実行・再送なし。
+
+
+## 2026-12-03 04:32 JST — 既存7 job ID再照会
+
+`automations_peek`で既存7 exact IDを個別read-only照会。6件は`enabled=true / active`、集中ID `6b0637c0d84c81918b39426079e2bdbe`のみ`enabled=false / finished`。全latest run IDとrecorded statusは04:26観測と同一で、新しいlatest runなし。時刻は実API値のUTC表記、deliveryは全件unknown。
+
+| exact ID | active? | latest run ID | recorded status / completed_at (UTC) | delivery |
+|---|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | yes | `c3b5b8f2-3ffc-8331-b861-48f003a4fccc` | completed / `2026-12-02T12:01:52.870049Z` | unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | yes | `107f9588-60c0-8322-abbb-b13e144e3045` | completed / `2026-12-02T19:10:24.430632Z` | unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | no | `5159a553-8018-8332-a65a-06faa58a1a75` | completed / `2026-11-30T14:07:57.064694Z` | unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | yes | `b45aece3-3484-8326-811a-2f88f4592fda` | completed / `2026-12-02T12:37:07.667488Z` | unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | yes | `22178f02-ec7c-832b-badd-2929b36229ec` | completed / `2026-12-01T23:07:45.190521Z` | unknown |
+| `6b05ba93e590819189c44d2e0b766710` | yes | `38266c06-2bec-832b-8776-73ec72620f1c` | completed / `2026-12-02T12:00:16.923778Z` | unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | yes | `e2b5620f-13fc-8326-9045-dfe2de5250a3` | completed / `2026-12-02T18:48:13.467173Z` | unknown |
+
+latest-only応答では当日全発火数・結果の網羅、receipt、recipient受領、全run history、settings audit、宛先業務keyによる重複監査を確認できない。発火なし・重複なしとは扱わない。設定変更・新設・再有効化・実行・再送なし。
+
+
+### 2026-12-03 04:36 JST — ジョブ台帳再確認
+
+この追加ref fetch時点では新しいジョブ情報を取得していない。ジョブの最新実測は04:32 JSTの個別peekを保持。返却ブランチの進行はジョブ発火・配信・receiptを示さないため、状態・最新run・deliveryを更新しない。全履歴/receipt/settings audit/宛先側重複は未取得、操作なし。
+
+
+## 2026-12-03 04:38 JST — 7 ID再peek
+
+ID指定のread-only `automations_peek`で既存7件を再照会し、結果は直前04:32表と同じ。6 active/enabled、集中ID `6b0637c0d84c81918b39426079e2bdbe` finished/disabled。各latest run ID/recorded statusに更新はなく、全delivery unknown。B1巡回162文書内の04:35:49 JST peekも同じlatest-only値を報告するが、これは部門側の別観測として扱う。当日全発火、receipt、全run history、settings audit、recipient/重複照合は未取得。発火なしとはしない。job操作なし。

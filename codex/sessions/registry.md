@@ -1078,3 +1078,75 @@ CORE `codex/core-return@4b3b6ea06fa1cecd33aca697f1bfe6586f7f42f3`、`codex/retur
 最終fetchで事業51–100が`1f707da0a48fa360e6bef46a304f43efe48e47df`へ前進。`codex/returns/businesses-51-100.md` blob `7c66585d5f0f4fa6512fa22f8ad236e388cf611a`を実読。巡回159追記はHQ `33047fc`およびbuild-out `3152ccd`の旧cutoffとの差分、B63/86/96/97履歴、B73現行仕様、全50件item08の一次record/owner/claim/locator未取得を明記。HQ巡回160 `784f249`はB51 `97e85c7`までを文書/Git参照として確認したが、このB51 `1f707da`はそのcutoff後着で未検証。HOLD50維持。
 
 したがって集約cutoffをB51 `1f707da0a48fa360e6bef46a304f43efe48e47df` / blob `7c66585d5f0f4fa6512fa22f8ad236e388cf611a`へ更新する。現全cutoff: HQ `784f249`、B1 `036477b`、B16 `c2c42f5`、B51 `1f707da`、商業`6f0d187`、CORE `4b3b6ea`、clarify `d07cf33`。判定変更/PASS格上げなし。
+
+## 巡回161・開始時先端測定と到着返却の区分（2026-12-03 JST）
+
+開始時に実行した`git ls-remote origin`の実測値とfetch後のremote-tracking refを照合した。事業1–15の今回実測値は`6a0af7082900446c5a8cda9d041be41a5ef91ac8`で、fetch後も同値だった。依頼者が伝達した巡回開始時観測`e113c8cec8476691fffda66fd7ac09391331a0af`との差を調べたところ、`e113c8c`は`6a0af70`の親commitであり、originの現在先端ではない。従って本作業の開始時点での実測先端は`6a0af70`。e113の観測は異なる時点の先端として記録し、値を推測・置換しない。
+
+| 対象 | 本作業開始時の実測先端 | path / blob SHA | 状態と読了所見 |
+|---|---|---|---|
+| HQ | `784f24959064b3698311cf5692844becf023d075` | `codex/returns/hq.md` / `12238389988b3f8752ba4cc0e98787dc637b0a35` | 巡回160。build-out `3152ccd`等を文書/Git参照照合。CORE `61824a0`は本文未読。今回の後着をHQ検証済みとは扱わない。 |
+| B1–15 | `6a0af7082900446c5a8cda9d041be41a5ef91ac8` | `codex/returns/businesses-1-15.md` / `72c6d21e64ded1c0e57103276211b696c4aecf69` | 巡回160・post-fetch追記。親`e113c8c`は巡回開始時観測のSHAで現先端ではない。B04/B06 current claim・注文受領・job receipts/audit/CMD1020全ACKは未取得。 |
+| B16–50 | `c2c42f56e8d43830d140e8b59b6a58f6ecb87fb1` | `codex/returns/businesses-16-50.md` / `42d98164490f32933d42f488f3152c5bb7815fc4` | 巡回160。B20/B35/B44/B41/B45のcurrent row/key、named owner/claim、原票未取得。B41/B45はdecision待ち。 |
+| B51–100 | `1f707da0a48fa360e6bef46a304f43efe48e47df` | `codex/returns/businesses-51-100.md` / `7c66585d5f0f4fa6512fa22f8ad236e388cf611a` | 巡回159。B63/86/96/97履歴、B73現行仕様、全50件item08の原票/claim/locator未取得。巡回160は本部報告で並行実行中、未完了扱い。HOLD50。 |
+| 商業実行 | `6f0d1870175853becacb4b7754920b80610f3103` | 主 `codex/returns/commercial-execution.md` / `b609afe5cda2e23126d3994fcbb1f6cd6bab0b66`; handoff / `e2cc06a7acfda1530e93321d951856930ba06c51`; division / `3a3f5f7fa6ff61feefd44728c4d8d7635c37183b` | 巡回159。正規tracker/担当/最新照合日未取得。巡回160は並行実行中、未完了扱い。 |
+| CORE | `4b3b6ea06fa1cecd33aca697f1bfe6586f7f42f3` | `codex/returns/core.md` / `d0d1c8da2fc25842bb7c5be5090a584627de9d54` | 巡回160。原票11群とcustodian/current claim/権威source/ACL/transfer approval未取得、CMD1020 BLOCKED。 |
+| clarify-unknowns | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | `codex/returns/02-history-jobs-cmd1020.md` / `5fdb5184cf707299728e1dd0c491df254c274f7a` | 項目4訂正commitなし。矛盾継続。 |
+
+巡回161のHQ・各部門タスクが並行実行中という依頼情報を保持し、実測先端に巡回161返却はない。B1/B16/COREの巡回160返却は到着・実読済み。B51/商業の現先端は巡回159返却で、巡回160は未完了。HQ巡回161も未完了。どの部門返却も業務原票の独立確認やHQ受入を意味しない。判定変更/PASS格上げなし、STOP/HOLD50維持。
+
+### 作業中の再fetch後着 — B1/B16/CORE巡回161文書
+
+push前の追加`git ls-remote`/`git fetch`で以下の3 branchだけが前進していた。fetch出力はB1 `6a0af70..df417c2`、B16 `c2c42f5..afa2049`、CORE `4b3b6ea..e5834c6`。各新commitを実読した。
+
+| 部門 | 後着commit / parent / blob | 返却内容と状態区分 |
+|---|---|---|
+| B1–15 | `df417c216045c9a6edd3687a001796139a97f29e` / parent `6a0af7082900446c5a8cda9d041be41a5ef91ac8` / `businesses-1-15.md` blob `1d6b4514cdcffc6c45b96834733a8bfdca204164` | 巡回161「HQ巡回160・構築巡回159の反映と自己点検」。e113/6aの差分をcommit ancestryで整理。現返却はB04/B06等の業務原票未取得を維持。返却commitありだが依頼者の巡回161タスク状態は並行実行中で、タスク完了とは扱わない。 |
+| B16–50 | `afa20499f3f6cb825a434bbcf0eaaf9cdd114dce` / parent `c2c42f56e8d43830d140e8b59b6a58f6ecb87fb1` / `businesses-16-50.md` blob `58e88602bf71ddf53b3db46153903046604db590` | 巡回161「HQ and build review」。B20/B35/B44/B41/B45のcurrent owner/claim/一次原票は未取得。返却commit到着は、並行実行中のタスク完了を示さない。 |
+| CORE | `e5834c66564ecf23d2a0a2fbc2538f251b52bf6a` / parent `4b3b6ea06fa1cecd33aca697f1bfe6586f7f42f3` / `core.md` blob `865e3309da04c167b1573081e4cd068160aa6861` | 巡回161の11群受入ゲート継続。原票11群・custodian/current claim・権威source/ACL/private transfer approval未取得、CMD1020 BLOCKED。返却commit到着は部門タスク完了・HQ受入の証明ではない。 |
+
+HQ `784f249`はこの後着commitを検証しておらず、build-out開始cutoff `ee87fae`にも未収載。依頼者の明示に従いHQ巡回161および各部門巡回161を並行実行中・未完了として扱い、これらcommitの到着とタスク完了を区別する。B51巡回160と商業巡回160も引き続き未完了で、最新完了返却はそれぞれ`1f707da`・`6f0d187`。
+
+
+### 巡回161・再fetch後着分の照合（2026-12-03 04:32 JST）
+
+再fetchでHQ、B51、商業の先端更新と、それ以前のB1/B16/CORE後着を照合した。巡回開始時のB1は`6a0af7082900446c5a8cda9d041be41a5ef91ac8`がorigin先端で、`e113c8cec8476691fffda66fd7ac09391331a0af`はその親commit。後着の各commitは下表どおり別時点のrefとして記録する。
+
+| 部門 | 後着先端 / path / blob | 読了内容・留保 |
+|---|---|---|
+| HQ | `5be3856cb679fd3ed7d52bd1e5045201176ec3f4` / `codex/returns/hq.md` / `a54a238e76826b76168d1360659603bfa90a85ac` | 巡回161独立文書/Git参照検証の追加節を実読。cutoffはbuild-out `ee87fae`、B1 `6a0af70`、B16 `c2c42f5`、B51 `1f707da`、商業`6f0d187`、CORE `4b3b6ea`等。`ee87fae`がB1 `6a0af70`を収載しないと記録。確認範囲は文書/ref/path/blob。後着B51・商業巡回160およびB1/B16/CORE巡回161は同HQ cutoff後。 |
+| B51–100 | `0da6ff8355ea14bb0d4b78874d709cceb90d346c` / `codex/returns/businesses-51-100.md` / `8de73535a7b6e3a2fab9a6f279478a09a24aa777` | 巡回160自己点検39行を実読。owner/current claim・個別原票/item08最新record未取得。HOLD50維持。 |
+| 商業 | `bed7090174554682ad0eca9d800521de57e96941` / 主文書 `fa2637ef992d44d0dec3c1125b6e2f3aee883cbd`、handoff `36b02d67b8f82696339c43fdf58cbae660f8ea1b`、部門ページ `3b270c0c89158644d1a12af93105c580eb4cf033` | 3文書の巡回160追記を実読。tracker/custodian、担当、最新照合日は未取得。 |
+| B1/B16/CORE | B1 `df417c216045c9a6edd3687a001796139a97f29e` / blob `1d6b4514cdcffc6c45b96834733a8bfdca204164`; B16 `afa20499f3f6cb825a434bbcf0eaaf9cdd114dce` / blob `58e88602bf71ddf53b3db46153903046604db590`; CORE `e5834c66564ecf23d2a0a2fbc2538f251b52bf6a` / blob `865e3309da04c167b1573081e4cd068160aa6861` | 巡回161追補を実読。B1/B16のcurrent claim・原票未取得、CORE原票11群/CMD1020 BLOCKED維持。 |
+
+取得後のrefはHQ `5be3856`、B1 `df417c2`、B16 `afa2049`、B51 `0da6ff8`、商業`bed7090`、CORE `e5834c6`。本作業開始時のbuild-out cutoffは`ee87fae`で、後着分はその時点では未収載。HQ巡回161および全部門巡回161、B51/商業巡回160は依頼に従い並行中・未完了扱いを維持する。Git文書到着をタスク完了、HQ検証、業務原票の独立確認へ読み替えない。判定変更/PASS格上げなし、STOP/HOLD50維持、対外送信なし。
+
+04:32 JSTに既存7 exact job IDをread-only再照会。6 active/enabled、1 finished/disabled、latest run IDとrecorded statusは04:26観測から不変。delivery全件unknown。当日全発火、全履歴、receipt/settings audit、宛先側重複は未取得。日次実測はjobs-dossier/stability-ledgerに追記。job操作なし。
+
+
+### 04:36 JST 再fetchの追加後着ref
+
+最終同期前の再`ls-remote`/fetchでB16・B51・商業がさらに前進していたため、最新tipの追加行を実読した。いずれも巡回返却文書の到着記録であり、ユーザーが並行実行中とした巡回のタスク完了を示すものとは扱わない。
+
+| 対象 | 最新tip / path / blob | 今回の追記と未取得 |
+|---|---|---|
+| B16–50 | `codex/businesses-16-50-return@cd0dec329f1161e14b3ff13460e45e3a90837ae5` / `codex/returns/businesses-16-50.md` / `ff1f2d34a3563e51df4ff6786ab3234072baa47b` | 巡回162・HQ巡回161および構築巡回159の反映/自己点検を実読。B20/B35/B44/B41/B45のcurrent row/key、named owner/claim、一次原票は未取得。文書内はHQ162・build-out161が並行中と記す。 |
+| B51–100 | `codex/businesses-51-100-return@b238cec87b21ca8ff1e64258e3ffb68a28fa6ba2` / `codex/returns/businesses-51-100.md` / `368f5db88f9432e4ccc4b2d992a899f70ba6c88f` | 巡回161・HQ161/build-out159照合追記を実読。B63/B86/B96/B97履歴、B73仕様、50件item08の最新原票/canonical locator、current owner/claim未取得。HOLD50。 |
+| 商業 | `codex/commercial-return@feda216843350848846e85225d645d19d1d466be` / 主 `codex/returns/commercial-execution.md` blob `1248b9caf04bae7e9bc2b590d971f9c521e1a0f7`; handoff `bd42b26221df96ce04bf4441fd187aa7b38ba99b`; division `a1bc2e0b3ad69340756970edf00ca3abca501a3d` | 巡回161・HQ161/build-out159の文書cutoff突合を3文書で実読。`bed7090`は両方のcutoff後着。tracker/custodian、担当、公式最新照合日は未取得。文書はHQ162/build-out161並行中と記録。 |
+
+この再fetch時点の最新先端はB16 `cd0dec3`、B51 `b238cec`、商業`feda216`。HQ `5be3856`、B1 `df417c2`、CORE `e5834c6`、build-out開始cutoff `ee87fae`、clarify `d07cf33`にこの再照合では変化なし。最新文書の到着を部門/HQセッション完了・業務原票確認・HQ受入としない。判定/PASS変更なし、STOP/HOLD50維持。
+
+
+### 04:37 JST 再fetch — HQ巡回162検証文書の後着
+
+HQ先端が`5be3856`から`ac542b40f4dc52c1bdfcb5312cf63ed6d0de93ab`へ進んだためfetchし、`codex/returns/hq.md` blob `454a0e6bd7a61e51d558062c576c39d3e22a65f8`の巡回162節を実読した。HQ開始cutoffはbuild-out `ee87fae`、B1 `df417c2`、B16 `afa2049`、B51 `0da6ff8`、商業`bed7090`、CORE `e5834c6`。HQは `ee87fae`のref/path/blobを照合し、B1 `df417c2`、B16 `afa2049`、B51 `0da6ff8`、商業`bed7090`、CORE `e5834c6`の各返却はbuild-out cutoffより後着・未収載と記録。文書・Git参照の検証であり、業務原票・live claim・owner・job receipt等ではない。今回の最新tip B16 `cd0dec3`、B51 `b238cec`、商業`feda216`はHQ162 cutoff後着。commit到着は記録するが、指示に従い巡回161/162各タスクの完了扱いへ転用しない。
+
+
+### 04:38 JST 再fetch — CORE巡回162追記
+
+COREが`e5834c6`から`d2d5f1bf6941213a3c30876e89c5c21d37a0137f`へ前進。`codex/returns/core.md` blob `63460c56d45f10cafb30972451549f97bfe19f2a`をfetchして新規43行を実読した。巡回162の開始refはHQ `5be3856`、build-out `ee87fae`、CORE開始時`e5834c6`。HQ `ac542b4`巡回162文書およびbuild-out巡回159の文書参照を引用しつつ、HQ巡回162/構築巡回161は並行中との指示に従い完了とはしない。11群のWindows原票、current custodian/claim、権威source/ACL/private transfer approval未取得、CMD1020 BLOCKEDを維持。今度のCORE巡回162返却も後着で、HQ/build-out検証済みではない。実機操作なし、判定/PASS変更なし、STOP/HOLD50維持。
+
+
+### 04:39 JST 再fetch — B1巡回162返却の追加到着
+
+B1 refが`df417c216045c9a6edd3687a001796139a97f29e`から`1355319024da58e0e9531e7d8535ef4864c55a2d`へ前進。fetch後、`codex/returns/businesses-1-15.md` blob `80c679ae5e05e34209c45bed50b20ba05f11231e`の57行追加を実読した。主題は巡回162のHQ/構築先端照合、B04/B06の現owner/claimと注文→提供→受領に必要な原票経路、clarify項目4の矛盾継続、7 jobの04:35:49 JST latest-only peek、CMD1020 ACK網羅性の必要原票。B04/B06現owner/claim、業務原票、job全履歴/receipt/audit/宛先照合、CMD1020全ACKと全保存先検索証跡は未取得。7 job peekは部門記録でlatest-only、独立receipt/全履歴を示さない。HQ `5be3856`の検証cutoffはB1 `6a0af70`、build-out `ee87fae`のB1 cutoffは`036477b`で、B1 `df417c2`も本返却`1355319`も両cutoff後着。後着documentは記録するが、task完了・HQ検証・業務確認とはしない。EOF
