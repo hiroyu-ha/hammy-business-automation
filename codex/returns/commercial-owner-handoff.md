@@ -676,3 +676,13 @@ HQ165はc851 cutoff時点の商業`61f7e45`を照合し、その旧追記にあ�
 取得経路は維持: (1) 内部責任分担/ACL台帳管理者がtracker custodianを特定し、正式登録locator・tab/field/log ID・権限根拠を返す、(2) 責任表管理者/custodianが有効期間・対象範囲付き担当割当原票を返す、(3) 正規trackerの日付field/log閲覧権限者がread-onlyで原典locator・公式日付・timezone・field定義を返す。本部は正規性、現行性、回答権限、担当期間、日付fieldの意味を確認する。全項目は未取得。照会文は未送信。STOP/HOLD50維持、外部送信なし、判定変更/PASS格上げなし。
 
 **やりのこしたことは？** 実custodian/責任表管理者と3原票（正規tracker登録、現担当割当、公式最新照合日）を特定・取得し本部で照合すること。商業`41484e5`のHQ独立検証も未了。
+
+## 巡回167 更新 — HQ166未着・build-out巡回166
+
+開始時`ls-remote`/明示fetchでHQ `c4d6d10b3e698f3d886621c0e514a308bca42588`、build-out `c64b328102f8db6c8de745a5781a40ed29ea3d28`、商業`31f339f5d75274bc216228497fadc0eb368376a7`を確認。HQ refは前回同じで、取得可能な文書`hq.md` blob `759ba4aac6621c0ad499270b208a5f97418ba369`は巡回165。HQ166文書は未着・未読。build-out巡回166はFINAL-v2 blob `0dfa682bc5bba663d1a72996dd3c22bc024319ce`、registry blob `9b7a3fb83c57be446d3276e267fba00abe074e10`を実読した。
+
+HQ165の旧`61f7e45`へのblob割当逆転指摘は文書/Git参照の不一致。c851 treeでの正しいpath対応はFINAL-v2=`6d598f74139a41c51df0b8fe205fd0fec3022e3`、registry=`54f91e58c55a212f3b20e41a6b9047872da92db4`。商業`41484e5`最新追記とbuild-out166後着表の`31f339f`登録はこの対応を維持するが、旧記述は履歴内に残る。これはHQ166検証や業務原票の確認ではない。
+
+未取得のままの経路: 本部の責任分担/ACL台帳管理者がtracker custodianを特定し、正式登録locator・tab/field/log ID・アクセス根拠を取得する。責任表管理者/custodianが適用期間・範囲付き担当割当を返す。正規trackerの日付field/log閲覧権限者がread-onlyで原典locator・日付・timezone・field定義を返し、本部が正規性・権限・適用期間・日付定義を確認する。tracker、担当者、日付、役割保持者はいずれも未取得。照会文未送信。
+
+**やりのこしたことは？** HQ166返却の到着・読了・反映、実custodian/責任表管理者の特定、正規tracker・担当割当・公式最新照合日の原票取得と照合。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし。
