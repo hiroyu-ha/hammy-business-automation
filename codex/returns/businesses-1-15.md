@@ -923,3 +923,36 @@ clarify原典 `codex/returns/02-history-jobs-cmd1020.md` は上記d07のblob `5f
 STOP・HOLD50を維持。対外送信なし、job変更・新設・実行・再送なし、mainへのpushなし。チェックリスト判定は変更していない。移行・受入・提供・事業完了を主張しない。
 
 **やりのこしたことは？** clarify返却02項目4の作成者側訂正と訂正後原典の確認、B04/B06の実owner/claim・注文/宛先/提供原票、項目5のjob履歴/receipt、項目6の全ACK原票の権限付き取得と照合が残る。HQ検証は `1ffb512…` までの限定評価で、後続の自部門返却差分はHQ未検証。
+
+## 2026-12-03 JST — 本部巡回137 HQ検証範囲・原票請求の再照合
+
+### 取得先端とHQ評価範囲
+
+`git fetch origin` と明示refspecでHQ、自部門、clarify、build-outを取得した。HQ指定SHA `ed372ac026aec5f7806d254e6cad7497e07002d9` は取得済みで、fetch時点の実際のHQ branch先端は後続の `af20cc66d140f05a5cf73b390bfbc9b14efe05e9` だった。ed372はaf20の祖先。指定ed372の `codex/returns/hq.md` 全738行（blob `31dba1a67ad784c87294eef7d4e75e4952010e25`）を通読し、af20の差分32行の巡回136節も照合した。自部門の実際のfetch先端は `codex/businesses-1-15-return@61f0ac8a3686b6f8431b0e16d98270e3020811a6`、clarifyは `codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、build-outは `codex/build-out@63cd1cc475853e546adb5593caed299b5211f48b`。
+
+HQ ed372の巡回134での自部門判定は `1ffb5124bbb695123ccf9d168c0bcb9f43382194` / file blob `33941e670aaa082782be66586bbb811115d79140` の文書差分に限った「一致（文書差分・範囲留保）」。HQ af20の巡回136は自部門 `96a04ba25917b714a3ce8740ffff6299306d5425` / file blob `57d31db86a85fabe8c084a6300f8736cd82c571b` の巡回135自己点検45行を文書として確認したもの。どちらの評価も、現行業務原票や外部owner/claimの取得を認定しない。巡回136節の対象欄は96a04baであり、その後の自部門最新返却 `61f0ac8…`（巡回136追加37行）は明示対象として載っていない。従って61f0ac8以降はHQ未検証として保持し、評価を延長しない。
+
+### B04/B06・clarify02項目5/6の原典再照合
+
+B04/B06の請求項目は最新自部門返却 `61f0ac8…` に記載の内容を再確認した。現時点で正規ID/locatorと個別の実ownerが確定したという証跡はなく、以下は原票を出す役割の指定である。
+
+| 項目 | 未取得の原票 | 次の行為の持ち主 | 取得経路・確認事項 |
+|---|---|---|---|
+| B04 owner/claim/接続 | B04専用の現在owner・権限、claim ID/対象/排他/期間/状態/STOP条件、正規媒体のaccess/接続監査 | HQ owner/claim台帳管理者、B04正規媒体アカウント管理者 | HQ台帳のB04専用行・履歴で正規locatorと担当を確定後、認可済み私的経路から現アカウント権限・接続auditをread-only取得。担当者名・claim値・locator未取得。 |
+| B04注文/提供 | 公式商品IDに紐づく注文イベント、資格・支払/取消/返金、正規宛先、提供版/hash、掲載/配信履歴・recipient receipt | B04注文/取引記録管理者、B04媒体管理者、receiptがある場合のrecipient記録管理者 | B04の正規台帳locator確定後、注文システムのイベント履歴をread-only照合。提供記録がある場合だけ媒体auditとrecipient receiptを突合。顧客値は公開repoに書かない。 |
+| B06 owner/claim/接続 | B06専用の現在owner・権限、claim ID/対象/排他/期間/状態/STOP条件、正規媒体のaccess/接続監査 | HQ owner/claim台帳管理者、B06正規媒体アカウント管理者 | HQ台帳のB06専用行・履歴で正規locator/担当を確定後、認可済み私的経路から現権限・接続auditをread-only取得。B04記録で代替しない。 |
+| B06注文/提供 | B06公式商品IDに紐づく注文/問い合わせイベント、資格・支払/取消/返金、正規宛先、提供版/hash、媒体履歴・recipient receipt | B06注文/問い合わせ記録管理者、B06媒体管理者、receiptがある場合のrecipient記録管理者 | B06専用台帳locator確定後、B06イベント履歴をread-only照合。提供記録がある場合だけB06媒体auditとrecipient receiptを突合。 |
+| clarify02 項目5（既存7 job） | 各IDの詳細な設定/周期/有効状態/次回、完全なrun/result履歴、変更履歴/理由、delivery先・配信時刻・receipt/message ID | HQ automation/job管理者、各recipient/destination記録管理者 | 最新公開出典はbuild-out@`63cd1cc…` の `codex/returns/build-out/jobs-dossier.md` blob `5dc61ff3d7e0f5d19272bf0f3ff17faadccab575`。同記録は12/03 00:12 JSTのID別read-only観測を記す（6 enabled/1 disabled、delivery unknown、履歴/監査/重複結合は未取得）。閉じるには各IDの管理画面/API詳細・全履歴・delivery panelと受領側receiptを照合する。これは記録された時点観測で、今回の直接peekではない。job変更・手動実行・再送なし。 |
+| clarify02 項目6（CMD1020 ACK） | 正規発行記録、各部門のACK原本・日時/hash/状態、全保存先の一覧と検索範囲 | CMD1020正規発行元、各部門ACK保管管理者、HQ/CORE記録管理者 | COREの受入様式/公開送付セットとHQ返却は、既知資料の範囲・未取得を区別するが全保存先の完全性を証明しない。権限付きで発行元と各部門が実際に使う全ACK保管先を横断read-only検索し、原本と一覧/hashを照合する。実名・保存先locator・全件数は未取得。 |
+
+### clarify返却02項目4の訂正状況
+
+clarify先端は前回と同じ `d07cf330…`。返却 `codex/returns/02-history-jobs-cmd1020.md` blob `5fdb5184cf707299728e1dd0c491df254c274f7a` の本文は項目4のbranch/tipを確認済み、「未取得なし」と記す一方、末尾未取得一覧には項目4「branch名と4f72babがtipか」が残る。対象ファイルの作成者側履歴は `4521586…` を親とするd07以降に訂正commitを示していない。よって文書訂正は未実施。今回hama-skills-md側のbranch tip自体は再照会しておらず、項目4の過去確認記録を現在のライブ確認として更新しない。Git外の連絡・訂正有無も不明。自部門から照会・送信はしていない。
+
+### 判定・残る未検証範囲
+
+検証済みは、ed372の巡回134が1ffb512まで、af20の巡回136が96a04baまでを対象にしたこと、clarify d07の項目4記載矛盾と同ファイル訂正commitがないこと、build-out 63cdのjobs dossierに時点付き観測と未取得receipt/auditが記載されていること。未検証/未取得は、自部門61f0のHQ独立評価、B04/B06の実owner/claim・正規locator・注文/宛先/提供原票、job設定の現在値と全履歴/receipt、CMD1020発行元・全ACK保管先の完全性、Git外でのclarify訂正/連絡である。
+
+STOP・HOLD50を維持。対外送信なし、job変更・新設・実行・再送なし、mainへpushしない。チェックリスト判定変更なし。未取得原票を推測で補わない。
+
+**やりのこしたことは？** 自部門61f0のHQ検証、clarify返却02項目4の作成者訂正と訂正後原典確認、B04/B06 owner/claim・注文/提供証跡、項目5のjob完全履歴/receipt、項目6の発行元と全ACK保管先の原票取得・照合が残る。
