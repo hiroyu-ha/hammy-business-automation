@@ -595,3 +595,31 @@ HQ/job-system administratorが、build-out jobs dossierのexact IDを用いて�
 Windows原票11群は未取得、CMD1020 BLOCKED、PASS格上げなし。STOP/HOLD50を維持。対外送信なし、実機操作なし、定期job変更/新規作成/再送なし、mainへ直接pushしない。古い未送信キューには触れていない。
 
 **やりのこしたことは？** Windows原票11群の承認済みprivate受領と手順どおりの照合、S01/queue/receiverのcurrent claim/owner原票取得、既存7 jobの全履歴・receipt・設定/deactivation audit・下流run/key照合が残る。権威source locatorとアクセス権、原票は未取得であり、推測で補わない。HQ巡回137の検証上限 `47ff0ea…` より後のCORE `f7448a8…`、`721d0bc…` と今回追記はHQ独立検証未実施。今回返却のbuild-out集約も未確認であり、CMD1020 BLOCKED・STOP/HOLD50を維持する。
+
+## 2026-12-03 — HQ・build-out巡回記録の継続確認（巡回141）
+
+### HQとbuild-outの再実読・cutoff
+
+HQ `codex/hq-return@2f27fed5bc56f29fbed45d08a044dd4eb0af918d` とbuild-out `codex/build-out@beb6eb2b0c36a645153f8d4a6a3d95a71a7f6ce0` を再取得して実読した。両refは前回確認以降進んでいない。HQ返却804行の巡回137節はCORE `47ff0ea6aa0e3a06aefbe0ebe0012826b27636ea`（core.md blob `e3e7bc03d1c3831e11e61aa40ad95eeb9260841f`）を対象にしている。確認は3ed93c7からの22行にある旧HQ検証cutoff記述がHQ巡回134記録と一致すること、手順・空様式と実機原票の区別、CMD1020 BLOCKEDを維持した文書範囲である。HQのCORE文書検証上限は `47ff0ea…` とする。実原票、live owner/claim、job delivery/auditは対象外。
+
+build-out巡回139はCORE `f7448a8…` までを集約し、HQ `af20cc6…` の巡回136がCORE `3ed93c7…` までを検証した時点の区分を記録する。HQ巡回137の `47ff0ea…` 検証とbuild-out巡回139の `f7448a8…` 集約は、それぞれ異なる後続cutoffとして記録する。今回の作業開始時CORE `f855fccc862474b587aa3ea50098aa8df5b729f0` は両方の後続であり、今回追記もHQ未検証・build-out未集約である。両原典に新しい検証・集約節は見つからなかった。
+
+### 受入手順・様式の原典照合
+
+CORE `f855fccc…` の01 operator pack、02改訂checklist、03返却CSV、04 HQ受入CSV、05本部手順、06未取得原票一覧、07群1/7/10確認表を照合した。各ファイルblobは前回の照合から不変。05の11群別項目は期待原票/形式、raw bytes SHA-256とsize、operator/HQ UTC、run/cycle/execution情報、合格条件とnot retrieved/unable-to-verify処理を定めている。特に群1のprivate bytesとmanifest再hash、群3のnative `.evtx`と`.clixml` derivative分離、群7のlocal rev3 hash記録と同一revision/full-hash boundのoriginal/attestation、群10のFLEET snapshot・mapping・supporting source別行を02/06/07と突き合わせ、不整合なし。
+
+03/04/07の実parseは各30行×23列、1×30、9×25（header除外）で列幅一致。全行の受入状態は `not retrieved`、07のprivate evidence referenceは空欄。文書・空様式の照合のみであり、Windows原票の到着やPASSの証跡ではない。判定変更なし。
+
+### owner/claimの要る原票・取得者・正規経路
+
+対象はS01 deployment（群1/9）、queue（群5/9）、receiver（群6/9）。各々に、current claim/owner、version/scope、effective/update UTCと、該当するcurrent deployment/release、failure/run、issuer refusalの一次記録が必要。責任役割はS01 deployment owner + Windows operator、Queue/service/source owner + Windows operator、Receiver/deployment owner + CMD1020 issuer/verifier owner。取得は各権威register/deployment root/正規failure log/issuer execution logのread-only exportで行い、群1の配備bytesとmanifestは許可済みprivate handoffで受領してHQが再hashする。必要なIDと時刻で記録を結合する。個人名/current claim、system locator、アクセス権、Queue対象failure run ID、Receiver execution ID、群1 bytes移送許可はいずれも未取得で、現owner/claimを確定しない。
+
+### 既存job receipt・履歴・監査・下流記録の取得経路
+
+持ち主の役割はHQ/job-system administrator。build-out `jobs-dossier.md` の7 exact IDを既存job administration UI/APIで個別照会し、detail（ID/title/state/timezone/schedule/next run/audit）、全execution history（run ID・scheduled/start/end/status/result）、delivery panel（destination/status/time/receipt ID）、設定/disable auditをread-only取得する。deliveryはrecipient-side receipt/message IDで確認し、下流重複はdestination systemのactivity/auditでrun ID→stable operation/idempotency key→apply時刻→duplicate/rejection outcomeを結ぶ。受領したexport/receiptは許可範囲でprivate ledgerに保全・hashし、公開repoには値や個人情報を載せない。実locatorとアクセス権、全履歴、delivery/recipient receipt、settings/deactivation audit、下流activityは未取得。dossierの00:40 JST記録（15-business monetisation run `5de971a4…` in_progress/latest_resultが旧run）は時点付き記載なので、現況確認や完了根拠にしない。job変更・新規作成・有効化・再スケジュール・手動run・再送はしない。
+
+### 境界
+
+Windows原票11群は未取得、CMD1020 BLOCKED、PASS格上げなし。STOP/HOLD50を維持。対外送信なし。古い未送信キューには触れていない。mainへ直接pushしない。
+
+**やりのこしたことは？** Windows原票11群の承認済みprivate受領と1fileずつの検証、S01/queue/receiverのcurrent claim/owner一次資料のread-only確認、既存7 jobの全履歴・recipient receipt・設定監査・下流run/key照合が残る。権威sourceのlocatorとアクセス権、実原票は未取得。HQ巡回137の対象 `47ff0ea…` より後のCORE `f7448a8…`、`721d0bc…`、`f855fccc…` と今回追記はHQ未検証、build-outの集約cutoff `f7448a8…` より後の `721d0bc…`、`f855fccc…` と今回追記は未集約である。推測で補わず、CMD1020 BLOCKED・STOP/HOLD50を維持する。
