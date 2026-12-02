@@ -123,7 +123,7 @@ STOP/HOLD50を維持。定期ジョブの変更・新規作成、対外送信、
 - Driveの現行HQマスター `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc` とB04商品マスター `1Yh87B39KAuc06d_xR5U2nXWFZn8k_LgxbEJ6TezwClw` を `google_drive_fetch` で全文取得し、本文全体を検索・関連箇所読了した。商品マスターは752行/111,838文字。HQマスターは一続きの統合履歴で、現行フレームと過去記録を区別して読んだ。B04 ZIP `1g6t9jCgAZtsx13PvR_v4MMOH-2O2yP66` はDriveから取得しファイル名・MIME（ZIP）を確認。アーカイブ内の購入者受領・現在の有効注文・配信receiptはこのZIPからは分からないため、存在自体を提供完了根拠にしない。
 - GitHubの読める資料のうち上記以外で、B04/B06購入者の現在宛先、現owner、現claimを裏付ける原票は今回の取得範囲で確認できなかった。Drive/GitHubの読取拒否ではなく、読めた索引・返却・商品資料に現行の事業別割当/購入イベントが現れないための所在未特定である。未列挙のDrive階層、購入プラットフォーム、実機や別repoに存在しないとは断定しない。
 
-### B04/B06: 閉じる直前の状態（安全上のHOLD維持）
+### B04/B06: 商品工程の確認範囲と未解決ゲート（実取引はHOLD）
 
 商品マスター末尾の最新商品記録（2026-12-02 商品08時枠）では、現媒体内取引・owner/claim・正規API未取得、購入者対応/提供/投稿/配備なしが記録されている。11/30商品16時枠には購入原票・正規接続・現claimなし、提供/投稿/配備の増分0、実利益/入金UNKNOWNとの明示もある。12/2枠は11/30 23:00 UTC以後のDrive限定差分0・Gmail限定検索0件と記載するが、これは検索範囲の観測であり媒体内取引が存在しない証明ではない。現物として読めた過去工程の積み上げはあるが、現在の購入イベントまたは有効な権限の代替にはならない。GitHub `FINAL-v2` もB04/B06および1–15のcurrent claim未取得と一致する。
 
@@ -134,7 +134,7 @@ STOP/HOLD50を維持。定期ジョブの変更・新規作成、対外送信、
 | claim | 有効claim ID、範囲、排他、開始/失効、現在状態、STOP/許可条件の原票なし。 | 同左。B04のclaimを流用しない。 | 各claim管理者がB04/B06ごとの現claim原票を返す。HQ担当がowner/claim対応を照合する。 |
 | 最終提供の立証 | ZIPファイル自体は存在。ただし購入注文、購入資格、現行接続、対象版/hashの正規有料末尾への設置、取得hash、receipt、非購入者非開示の一連の原票なし。 | 商品/本文工程の記録はあるが、現行注文・提供対象・対象版/receiptなし。B04 ZIPは対象外。 | 正規媒体ownerが上記3原票確認後にのみ既存手順を実施し、設置版/hash・提供時刻・購入者取得receipt・非購入者アクセス条件を残す。現時点では誰にも依頼/提供/投稿していない。 |
 
-よって「閉じる直前」は、商品工程の既存素材・手順・受入条件を再確認済みだが、入口となる現行宛先・owner・claimの原票と注文原票が揃っていないHOLD状態である。残る外部行為の担当ロールを上表に分解したが、実際の担当者や送信先は未確認なので推測しない。必要情報が揃うまでB04/B06とも提供・投稿・配備しない。
+この確認は、商品工程の既存素材・手順・受入条件と、今回請求すべき原票群を特定した範囲に限る。取引・提供の閉鎖段階に近いことを示す証拠ではない。現行宛先・owner・claim・注文原票はいずれも揃っておらずHOLDである。残る行為の持ち主は表の担当ロールまでで、実担当者や送信先は原票未確認のため推測しない。必要情報と既存許可が確認されるまでB04/B06とも提供・投稿・配備しない。
 
 ### 残り13事業の裏取りと経路
 
@@ -160,11 +160,11 @@ STOP/HOLD50を維持。定期ジョブの変更・新規作成、対外送信、
 | 商業照合日、7日安定、切替/後継HQ、重複照合 | 対象外・未照合 | FINAL-v2項目4–7は別スコープ。今回の資料では閉じる新原票を取得していないので未取得のまま。 |
 | 事業別パック全体の「閉鎖距離」 | 不一致は確認されず。ただし閉鎖は未達 | パックは事業別の調達項目/ロールを提示する請求設計、FINAL-v2は横断的な未取得一覧。業務原票の受領や項目08 PASSを示すものではない。 |
 
-### 請求優先順位（閉じるまでの距離が近い順）
+### 請求優先順位（探索の具体性・次の原票特定作業の明確さによる順。閉鎖までの距離評価ではない）
 
-順序は原票の有無・現在の手順への距離で決め、受領確度や期限を推測していない。各請求は内部ドラフトで未送信。
+順序は既知の検索キーと次に特定すべき原票の明確さで決める。閉鎖までの距離、受領確度、期限を示す順位ではない。各請求は内部ドラフトで未送信。
 
-1. **B04 — 注文/購入資格・宛先原票、現owner/媒体接続、claimを並行して特定。** 商品・配布ZIP・詳細な受入条件は既に特定されており、現在足りない原票群が明瞭。ただし注文と3要件のいずれも未取得で、提供直前ではなくHOLD。
+1. **B04 — 注文/購入資格・宛先原票、現owner/媒体接続、claimを並行して特定。** 商品関連の検索キーと必要原票群が比較的具体的なため先行照会候補とする。注文と3要件はいずれも未取得であり、提供段階にはない。
 2. **B06 — 注文/問い合わせの実イベント、宛先、B06専用ownerとclaim。** 要件は明確だが、B04より提供物・取引記録の特定度が低い。B04の素材/claimの転用は不可。
 3. **B01/B02 — HQ履歴の既存note/計測locatorを起点に現行記事/取引レコードとowner/claimを解決。** Locator候補がある分、B03/B05より情報探索距離が短いが、現況の裏付けではない。
 4. **B03/B05 — HQ台帳から正規資産ID・現保管者・更新記録を取得。** 歴史的な草稿言及はあるものの、現行IDが未特定。
@@ -491,6 +491,60 @@ Google DriveからHQ master（ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`�
 やりのこしたこと:
 - HQ独立検証結果を受領し、上記差分のうちパック本体で修正する範囲・順序を確定する。
 - 現行owner/claim、各事業の正規原典、B04/B06購入/提供receipt、Windows原票とqueue同一run証拠を持ち主から得る。
+
+## 2026-12-02 JST — HQ最新検証・build-out最新集約との再突合
+
+### 取得・実読範囲
+
+- 作業開始時 `git fetch origin` 成功。`codex/hq-return@98dfd60b5b3051f736bd67ca800d4e82330584cb`、`codex/build-out@8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce`、自部門返却 `codex/businesses-1-15-return@47f30f57b921d13d4558b443fdd2c38a1ff8bf1c` を取得状態の基準とした。
+- HQ `codex/returns/hq.md`（blob `360fa311422b53cc791ebbb096ada8723a651a2d`）は、5部門深掘りのB01–B15評価、H1–H6再検証、および後続巡回でB04/B06・本部共通未取得事項に触れる箇所を実読した。build-out `codex/returns/build-out/FINAL-v2.md`（blob `6ee9613d7fe7b450dec7c1f29c534f27c560a1a5`）は全394行を読み、1–15・項目08・各共通未取得事項・後続集約履歴を照合した。自部門返却のB04/B06票、B01–B15票、Q1–Q3、H1–H6、既存の自己点検・H5訂正を実読した。非公開システムやDriveの新たな原票は取得していない。
+
+### HQ所見と現在ファイルの差
+
+HQの5部門深掘りは、検証対象を旧 `0fcb4703539221c7cde20237aa5c86cf8935da21` と明記し、B04/B06について購入イベント、現宛先、owner、claim、提供receiptがないため、実取引の「閉鎖直前」を裏づける原典がないと判定している。H1–H6再検証は旧 `f5794462…` が対象で、H5の誤パス指摘はその後の `47f30f57…` で修正済み。正しいHQパック参照は `codex/hq-return` の `codex/returns/hq-acceptance-pack.md`、blob `e02dccc132f7c000f720808b2fa8d247c82787c5`。同資料は手順・証跡様式で、実受入・切替記録ではない。
+
+build-out@8d59eabの後続集約は、0fcbに対する「閉鎖証拠不足」と47fのH5パス修正を記録する一方、現行自部門tip `47f30f57…` を新しいHQ独立検証対象とはしていない。HQ@98dfの後続巡回（巡回126。CORE/clarify-unknowns等）もbuild-out本文の最新追記には未集約だが、その巡回に新しいB04/B06原票や47f評価は見当たらない。したがって0fcbに対するHQ評価を47fの全面検証とみなさず、47fのH5修正以外について新たなHQ承認があるとも扱わない。build-outが記録する項目08はNot retrievedであり、本返却でも変更しない。
+
+### B04/B06の請求票自己点検
+
+B04・B06それぞれの個別票には、転送先としての担当ロール、既知locatorとその限界、必要原典、未送信の完成請求文がある。両票とも**宛先/資格、owner/権限・接続、claim/STOPを別項目**とし、注文/問い合わせイベント、支払・取消/返金、対象版/hash、取得receiptを追加要求する。B06にB04のZIPやclaimを流用しない指示もある。文面としては請求票の主要要件が揃っており、不足を補う追加文面は不要と判断した。
+
+ただし、実宛先・実名owner・claim IDや原典locatorは未取得であり、ロール宛の草案が実際に請求可能な連絡先まで確定したことを意味しない。購入/資格イベント、正規媒体接続、提供済みreceiptの証拠もない。従って「請求票が整っている」と「購入者提供が閉鎖直前/許可済み」は別であり、STOP/HOLDと非提供を維持する。
+
+### 個別に残る原票・持ち主・取得経路
+
+| 項目 | 要る原票と具体的フィールド | 原票の持ち主 | 取得経路・現状 |
+|---|---|---|---|
+| B04 宛先/資格 | note等の正規販売先と商品IDを結ぶ現行注文イベント、購入資格、支払・取消/返金状態/時刻、正規提供先の識別 | 注文プラットフォームの取引記録管理者、正規媒体管理者 | HQ現行owner/claim台帳から割当先を特定後、権限ある管理画面/record exportで照合。現在の本人/提供先対応は未取得。 |
+| B04 owner | note/販売アカウントの現owner、権限範囲、接続状態、確認日時 | HQ台帳管理者、当該媒体アカウント管理者 | owner/claim rosterとread-only account access recordを正規私的経路で照合。実名・アカウント権限証跡は未取得。 |
+| B04 claim | B04に有効なclaim ID、対象、排他、開始/失効、現在状態、STOP/許可条件 | HQ claim ledger custodian／claim管理者 | 原台帳のB04行・履歴・更新時刻を取得し、ownerとの対応をHQが照合。未取得。 |
+| B04提供receipt | 承認版/hash、正規有料箇所への配置、購入者資格のアクセス条件、実取得時刻/receipt/hash、非購入者非開示確認 | 正規媒体ownerと取引記録管理者 | 過去に実提供した場合に限り、その権威ある掲載/配信履歴とrecipient receiptを保全先で照合。現記録なし。これは提供実行の依頼ではない。 |
+| B06 宛先/資格 | B06公式商品IDと現行注文/問い合わせイベント、購入/対応資格、支払・取消/返金、正規提供先 | B06注文/問い合わせ記録管理者、正規媒体管理者 | B06専用のowner台帳行で経路を確定してから記録システムの原イベントを照合。B04記録は代用不可。未取得。 |
+| B06 owner | B06担当媒体アカウントowner、権限、接続状態、確認日時 | HQ台帳管理者、B06媒体アカウント管理者 | B06のowner/権限台帳と媒体のread-only access recordを照合。B04担当との同一性は未確認。 |
+| B06 claim | B06専用claim ID、対象、排他、開始/失効、現在状態、STOP/許可条件 | HQ claim ledger custodian／B06 claim管理者 | B06行とclaim履歴を取得し、他事業claimと分離してHQ照合。未取得。 |
+| B06提供receipt | B06固有の提供対象版/hash、設置箇所、資格制御、取得receipt/hashと時刻、非購入者非開示 | B06正規媒体owner、取引記録管理者 | 過去実施の証跡がある場合だけ掲載/配信監査と受領記録を照合。現記録なし。B04 ZIPは対象外。 |
+| B01/B02 現況 | 現行記事/資産IDと過去locatorの対応、最新販売/進捗元イベント、状態/更新時刻、owner/claim、次action | HQ事業台帳管理者、記事/取引原票owner | まず公式事業IDとsource locatorを台帳で特定し、続いて現行媒体・販売履歴を取得。過去記事IDは検索キーのみ。 |
+| B03/B05 現況 | 正本草稿/資産の公式ID・所在・版、現在の処分/利用状態、更新記録、owner/claim | HQ事業台帳管理者、資産保管者 | 台帳で現在locatorと保管者を特定後、資産管理記録/更新履歴を取得。歴史的草稿言及だけでは現況不明。 |
+| B07–B15 ID対応と現況 | 公式ID crosswalk、正規業務システム/locator、最新状態・イベント/更新時刻、owner/claim、次action | HQ事業/owner-claim台帳custodian、各特定後の原典owner | まず公式ID対応表・割当ownerをHQ台帳から取得し、後続で各source ownerに原票請求。現在はID自体が暫定番号でlocatorなし。 |
+| Queue原因・同一run | 同一run IDのqueue record、UTC時刻、error/traceback、入力source locator/hash/schema、host/環境、再試行・拒否状態 | Queue/service管理者、権限あるWindows運用者 | `operations/windows-operator-pack.md` とQ1を照合起点に、既存ログ/Windows原票をread-onlyで権限付き私的経路から取得。run同定可能な原票未取得、再送/実行なし。 |
+| Windows原票11群 | operator pack記載の11群それぞれの原本、取得時刻、run/自然周期、完全hash、manifest | Windows運用者 | 既存のread-only collection/authorized private return経路。pack/kitは手順であり実機原票ではない。11群とも本作業では未取得。 |
+| H1 既存7 job receipt/audit | 各jobの設定監査actor/time、run-to-delivery対応、destination、状態/時刻、receipt/message ID | HQ automation/job administrator、各recipient/destination owner | `jobs-dossier.md` の7 IDを起点に各既存job管理画面・recipient側履歴を照合。receipt/audit未取得。設定は変更しない。 |
+| H2 商業最新照合日 | 正規tracker識別子/版、該当照合日、status-only確認ログ/locator | Commercial owner、tracker管理者 | 正規trackerを本人が確認し、案件内容抜きの照合日・参照のみ返す。候補dashboardとの同一性、最新日とも未取得。 |
+| H3 7日安定 | 実日ごとのjob/run/result、receipt、重複照合、障害/回復記録、受入前提 | HQ stability ledger maintainer、job/recipient owners、Windows運用者 | `operations/stability-ledger.md` を様式として今後の実測だけを日付順に記録。連続7日証拠は未成立、先埋めなし。 |
+| H4 下流重複 | 各書込先の監査行でrun IDをstable business ID/idempotency key、適用時刻、duplicate/rejectと結合 | 各destination system owner、HQ job administrator | 実際の書込先をmappingしてから権威あるactivity/audit recordをread-only取得。destination mapping・重複照合は未取得。 |
+| H5 受入/切替/保管 | 実際の承認/受入記録、切替日時・対象・結果/rollback、認可archive receipt/manifest/retention | 本部承認者、後継HQ受入者、旧会話保管権限者 | 正しい手順様式は `codex/hq-return:codex/returns/hq-acceptance-pack.md`。実記録は別の承認済み保存先から取得する必要があるが、archive locator・receipt未取得。 |
+| H6 branch rules | 現在のactive ruleset、branch適用/継承、required reviews/checks、bypass範囲、時刻とAPI/UI locator | GitHub repository owner/admin | Settings→Rules/Branchesまたは同一対象のread-only API audit。設定画面/API record未取得。 |
+
+Q3の返却票や本請求パックへのACKは依頼書を読んだ/受け取った記録に過ぎず、上表の事業原票、receipt、job監査や実施結果の代用にはならない。すべての請求文面は未送信。
+
+### 反映判断・残る差分
+
+- **この返却に反映済み:** HQの閉鎖証拠不足という指摘に合わせ、「閉じる直前」というB04/B06見出しを未解決ゲートの説明に変更し、優先順位が閉鎖距離を表さないと明記した。H5 pathは既に47fで正規HQ branch/path/blobに直してあり、手順・証跡様式と実受入記録を区別した。
+- **請求票本体の追記不要:** B04/B06の宛先・owner・claim分離と取引/資格/receipt要求は実ファイルで揃っている。足りないのは文面でなく、実担当者・現行権限/claim・正規locator・実注文/提供原票である。
+- **集約側に残る未反映:** build-out@8d59eabは1–15の返却@ea23を歴史経路として掲載し、後段で47fのH5修正を追記しているが、HQ@98dfの最新巡回126そのものは明示的に集約していない。これはbuild-out maintainer側で現行source cutと部門別結果を照合して反映する必要がある。本部の集約ファイルはこのタスクでは変更していない。
+- **判定を維持:** FINAL-v2項目08はNot retrieved。15事業分の最新進捗/確認日/正規原典/次actionを業務原票で確定しておらず、請求パック、Drive masterの履歴、検索票だけで判定を変えない。
+
+STOP/HOLD50維持。対外送信・購入者提供・応募・投稿・納品なし。job変更・新設・再送なし。チェックリスト変更なし。顧客/個人/注文の非公開値・認証情報を公開repoへ記載していない。移行・受入・切替・事業完了を主張しない。
 - FINAL-v2項目3–8（receipt/監査、commercial照合日、7日安定、独立重複照合、後継HQ/レーン切替/チャット保管、branch-protection rules）について、各正規owner・locator・証跡を別途確認する。
 
 
