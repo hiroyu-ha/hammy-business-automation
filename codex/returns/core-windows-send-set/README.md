@@ -1,0 +1,21 @@
+# CORE Windows 実機原票回収 — 送付セット
+
+**担当者の方は最初に [00-表紙・担当者指示.md](00-表紙・担当者指示.md) を読み、同書の順で進めてください。** 本セットは読取専用の回収手順と空様式です。Windows原票11群は未到着であり、ここに原票は含みません。
+
+## 含まれるもの
+
+1. [表紙・担当者指示](00-表紙・担当者指示.md): 何を、どの順で、どの様式で返すか。目安時間と境界。
+2. [Windowsオペレーターパック](01-windows-operator-pack.md): 必須の実機原票11群。
+3. [改訂版HQ受入チェックリスト](02-改訂版-HQ受入チェックリスト.md): 受領、manifest信頼、UTC取得/受領時刻、run/cycle、bytes hash、判定と不一致処理。
+4. [オペレーター返却様式](03-返却様式.csv): 1原票1行の返却用空CSV。初期状態はすべて `not retrieved`。
+5. [windows-kit/](windows-kit/): build-out固定版から取得した8つの読取専用回収script、README、per-file manifest template。
+6. [HQ受入記録様式](04-HQ受入記録様式.csv): 本部が到着後にpackage/file hash、時刻、信頼基準、判定を記録する空CSV。
+
+## キットの出典・同一性
+
+- 要求定義: `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`, `operations/windows-operator-pack.md`, blob `9123175be6729ba9072c14ee97a1dd14d8a4828c`。
+- キット: `codex/build-out@383567ee66d29f8ee1a189bcebc5e419c5ac89d8`, `codex/returns/build-out/windows-kit/`。
+- このパッケージに含めた10 kit filesは全件Git blob IDで固定出典と同一である。
+- `01-windows-operator-pack.md` は指定されたfeature source blobと同一。残りの文書と空様式は本返却で作成。
+
+このセットを使った実機作業・送付はまだ行われていません。担当者が原票を私有経路で返した後、HQが改訂版チェックリストを実際に適用します。

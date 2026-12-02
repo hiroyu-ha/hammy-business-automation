@@ -1,0 +1,2 @@
+package_name,package_sha256,package_bytes,manifest_reference_kind,manifest_reference_value,hq_received_datetime_utc,record_group,record_name,operator_retrieved_datetime_utc,run_or_cycle_id,run_cycle_status,artifact_kind,declared_sha256,computed_sha256,sha256_result,declared_git_blob_sha1,computed_git_blob_sha1,git_blob_result,bytes,expected_bytes,bytes_result,provenance_ref,intake_status,discrepancy_or_next_source
+,,,,,,,,,,,,,,,,,,,,,,not retrieved,

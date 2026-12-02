@@ -151,3 +151,13 @@ Estimated active time for all listed steps: about 1.7–4.3 hours including opti
 - Actual Windows originals remain **Not retrieved**. No PowerShell, diagnostic, or Windows operation was run; no external message was sent; STOP, HOLD50, and CMD1020 BLOCKED remain unchanged.
 
 やりのこしたこと: Windows担当者から11群の実機原票または個別Not retrieved記録を受け取り、本部が実原票の取得日時・run/cycle・SHA-256を照合すること。現行claim/ownerとjob状態の正規ソースread-only照合も未実施。
+
+## 2026-12-02 — Windows担当者向け送付セットと受入チェックリスト改訂
+
+作業開始時に `git fetch origin` を実行し、指定された `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` と `codex/build-out@383567ee66d29f8ee1a189bcebc5e419c5ac89d8` を取得した。送付セットは [core-windows-send-set/](core-windows-send-set/README.md) に整理した。表紙、原票要求一覧、オペレーター回収順、固定版read-only kit、オペレーター返却CSV、改訂版HQチェックリスト、HQ受入記録CSVを一まとまりにしている。8 scripts + README + collector manifestの10ファイルはbuild-out固定版とGit blob IDが一致し、要求packは指定feature先端のblobと一致する。
+
+予行演習の改善点として、operator source retrieval UTCとHQ receipt UTCの分離、static source用の明示N/Aとartifact kind、execution/test出力のrun/test ID・execution timestamp必須化、受領manifestの独立した信頼基準（ピン留めrefまたは承認済み署名/digest）を改訂チェックリストへ反映した。SHA-256とGit blob SHA-1を別比較にし、hash一致とprovenance/linkage合格を分離。不一致、欠落、同一run不成立、比較対象なしの扱いも明示した。
+
+この送付セットは本部の返却として作成した文書・空様式・既存kitの複製で、担当者への外部送信はしていない。実機原票は作成・受領しておらず、11群すべて未取得。Windows scriptは実行していない。STOP、HOLD50、CMD1020 BLOCKEDを維持し、定期jobの作成・変更、機器変更、外部送信は行っていない。
+
+やりのこしたこと: 担当者へ承認済み私有経路で送付し、返送された原票11群に改訂チェックリストを適用すること。現行claim/ownerとjob状態の正規ソースread-only照合も未実施。
