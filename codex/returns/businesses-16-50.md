@@ -823,3 +823,35 @@ HQの事業16–50評価は「一致（限定された自己点検）」。B16�
 自部門への新しい修正指摘はない。HQの限定評価と未取得留保は、この返却の自己点検欄と整合するため、請求パック本体は変更せず、この独立検証結果と限界のみ追記した。現行canonical locator、個人owner/claim holder、特別5件の現行原票は引き続き未取得。
 
 STOP/HOLD50維持。対外送信・本番書込み・claim変更なし。定期job変更・新規作成なし。
+
+
+## 2026-12-02 JST — 自律ループ巡回：HQ 98df / build-out 8d59 との照合
+
+### 取得先端と検証所見
+
+- 開始時に `git fetch origin` と対象refの明示fetchを実行。HQ `codex/hq-return@98dfd60b5b3051f736bd67ca800d4e82330584cb`、build-out `codex/build-out@8d59eabaf8eb9a5d0926b5f1cc0f00c0ccfef5ce`、自部門 `codex/businesses-16-50-return@35fafe279de2fcdc08405f9d8a975301b7092793` を取得し、HQ/build-outはfetch後に `git ls-remote` と一致確認した。
+- HQ返却の巡回126節とcommit diffを読了。HQは自己点検返却 `35fafe27…` を独立検証済みとはしていない。HQが限定一致とした対象は旧返却 `428308a4…`。build-out FINAL-v2も、35fafe27の後続追記は未検証と記録している。従って「HQが現行返却を承認済み」とは記載しない。
+- 最新FINAL-v2 item 1の16–50明示対象はB20、B35、B44、B41、B45。現行owner/claimとcanonical I/O/状態原票が未取得との記載は継続。item 08はB16–B50の最新進捗・確認日・根拠・次アクションが揃わずNot retrieved。既存パックは5件すべてを個別に含み、加えて残る30件にもitem 08用の依頼文を持つ。明示5件の欠落はない。横断未取得#2–7は個別事業の請求ではない。
+- 修正可能な範囲は返却上の時点・検証状態・未取得の正確な記述。今回この節で「HQ対象は428308のみ／35fafe27は未検証」と特定し、以下の具体的な原典・holder・取得経路を個票単位で再確認した。公開ソースのみから現行原典のURL・個人名・claim IDは特定できず、値を補完しない。
+
+### 特別5件の未取得原票・持ち主・取得経路（請求票の完成状態）
+
+以下の経路は、実在を確認できた入口から権限者に現行の正規記録を特定してもらう手順。実際の保管システムや個人holderの名指しは未取得であり、推定しない。各事業の既存個票内「転送用文面（未送信）」は読み取り専用の請求として利用できる。
+
+| ID | 必要な現行原典／閉鎖の判定証跡 | 持ち主（現時点で確認できる役割） | 取得経路と最終請求内容 |
+|---|---|---|---|
+| B20 | 本番writerの実装/配備版（repo/path・version/hash）、実際のSheets API/write call、対象sheet/tabと容量・guard設定、grid拡張ルール、最終本番追記の監査履歴。HQ v42で区分された待ち/再照合行の現処分原典も必要。 | HQのowner/claim台帳管理者が現登録ownerを特定。現行writer/code/config保有者とdashboard/sheet監査管理者が各原典を返す。個人名・claim IDは未取得。 | 既読のdashboard ID `1-GZKgzsssMqKcKkQQQM6GpXBkHB34zm5e6VyUdjajIw`・HQ v42参照から、HQ台帳管理者へ読み取り専用で現ownerを照会→そのownerが実際のdeployed source/config locationと監査画面/記録IDを提示→sheet custodianが最終編集時刻・操作参照を返す。実測にない実装/APIを推測せず、append試験は行わない。 |
+| B35 | 現行の正規注文/受付record、受領時刻、input schema/version、同意・権利・scope、processing/storage/deletion条件、生成output/schema/version、承認済destination、delivery/receipt、訂正・retry記録。 | HQ台帳管理者が既存B35 owner/claimを特定。注文/受付system custodianとdelivery record custodianが各一次記録を返す。named holderとclaimは未取得。 | 読めたR34/connection/recovery記録はcandidateのみ。既存Drive親folder `199LkqlBGDuMejyFhNwTWAUiqNq64NWH1` と履歴候補を入口に、HQがcurrent ownerと正規注文systemを回答→B35 owner/order custodianが安定order IDで入力・権利・scope・処理・出力・receiptを同一取引へ結ぶread-only referencesを返す。現行system/pathはまだ特定されていないのでHQに実URL/path・record IDも依頼する。 |
+| B44 | B35と同じ範囲の、B44自身の正規注文/受付recordからoutput・destination・delivery/receipt、error/retryまでの現行I/O契約。B35資料をB44原典として流用しない。 | HQ台帳管理者が既存B44 owner/claimを特定。B44の注文/受付system custodianとdelivery custodianが一次recordを返す。named holderとclaimは未取得。 | Drive親folderと既読のgrouped R34/connection/recovery docsからHQへ現owner・正規注文systemの所在を照会→B44 ownerがB44固有の安定order IDとschema/version、許諾・receipt等の原典path/record IDを返す。candidate fixture/APIは本番証拠に使わず、実行しない。 |
+| B41 | current status ledgerの現行行/recordと更新時刻、判断日・決定権者・明示status（継続/研究のみ/閉鎖/脱落/移管）、判定基準と一次決定記録。閉鎖/脱落なら決定・effective date・根拠、移管なら先owner/claimと受入record。 | HQ台帳管理者が現在の登録ownerを特定。閉鎖/脱落の場合は権限ある事業決定者が決定原票を提示。個人・claimは未取得。 | 固定snapshot ID41/row42、Drive v17 audit copy `1PCoTNlglhprlirA2LcJjI9Ls_aRh0a20`、研究note `1603mj--qDIraifd1ggAAy5voHSpuAuCO` は入口/履歴に限り現status根拠ではない。HQに現owner/registerとstatus-ledger URL/keyを照会→owner/決定者に上記一次decision recordを要求する。終了か脱落かは未確定のまま。 |
+| B45 | B41と同じく、B45固有のcurrent status ledger、effective date、決定権者、判定基準、閉鎖/脱落決定または移管受入record。 | HQ台帳管理者が現登録ownerを特定。閉鎖/脱落の権限ある決定者が決定原票を提示。個人・claimは未取得。 | 固定snapshot ID45/row46、同Drive v17 audit copyと研究noteは現statusを証明しない。HQにB45 owner/status-ledgerの所在と安定record keyを照会→owner/決定者にB45固有の決定/移管証跡を要求する。終了か脱落かは未確定のまま。 |
+
+### 41/45の区分を確定する受入ゲート
+
+B41/B45の請求票は、status文字列だけでなく「誰が、いつ、何を根拠に、どの基準で」判断したかを必須とする。継続/研究中なら現行ledgerと次action/owner/claim、閉鎖なら承認済みclosure decisionとeffective date、脱落なら脱落条件を満たした一次recordと決定者、移管なら送出側記録・受入側owner/claim・recipient acceptanceを要求する。現在到達可能な資料から、終了/脱落の定義、判定結果、正規status systemは得られていない。回答が「記録なし」の場合も、検索したsystem/query/key・範囲・時刻と次の原典custodianを記録するまで判定しない。
+
+### ループ結果と境界
+
+問い：HQ/build-outの最新記録に、自部門で今すぐ修正できる内容と、外部原票が要る内容は何か。自答：返却の検証時点を修正可能な形で明示した。現行canonical source、owner/claim、B41/B45の状態を確定する一次証拠は外部の権限者保有で、公開repoや固定snapshotからは確定できない。穴探し：role-based holderとsource routeは各IDに列挙したが、実URL/path・named holder・record IDは未取得。これらを推測で埋めず、該当5件の文面で個別に要求する。
+
+5個票の依頼文は最終形の未送信請求であり、原典取得・現owner特定・status決定・item 08解消を示さない。項目08 Not retrieved。チェックリスト判定は変更なし。STOP/HOLD50維持、対外送信・応募・投稿・納品・本番書込みなし。定期job変更・新規作成・再送なし。
