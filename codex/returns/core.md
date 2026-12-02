@@ -1138,3 +1138,38 @@ build-outの同じ巡回156記録は、03:35 JST相当の既存7 job read-only p
 現時点でWindows原票11群、named custodian/current claim、権威locator、ACL、private転送承認はいずれも未取得。CMD1020 `BLOCKED`、STOP/HOLD50維持、判定変更/PASS格上げなし。既存キューには触れていない。定期jobの変更・新設・実行・再送、実機操作、対外送信なし。
 
 **やりのこしたことは？** 11群ごとの実担当者/current claim、権威source locator、read/export権と個別private転送承認を権威sourceで確認し、承認されたprivate経路で原票を受領後、上表のfile単位hash・時刻・run/cycle・execution ID・linkage照合を実施すること。CMD1020の全ACK/拒否原票と既存jobの全履歴/receipt/settings audit/宛先側重複照合も未取得。今回のCORE追記に対するHQ独立検証とbuild-out次回集約も未了。
+
+## 巡回159 — HQ巡回158・build-out巡回157の反映と11群受入ゲート継続
+
+### 開始時fetchと実読範囲
+
+開始時に`git ls-remote origin refs/heads/codex/hq-return refs/heads/codex/build-out refs/heads/codex/core-return`を実行し、その後origin全branchをfetchしてrefを照合した。指定HQは`1109531b29150f783da2999134f755def0f1698b`、指定build-outは`14026ddc864c8dcd69cdf6c1d41b4ef56ec027a0`、開始時COREは`bac3343c8a91e1e94aa0db4c6f4e6140561d8707`。fetch時点のbuild-out先端は既に`3152ccdf0782c872c84f3c55369ef6668bc50d88`（親`14026dd`）だったため、依頼指定の巡回157 cutoffと後着差分を両方読んだ。
+
+| 資料 | commit / blob | 実読範囲とCOREへの所見 |
+|---|---|---|
+| `codex/returns/hq.md` | HQ `1109531b…` / `f9be7b670ee9834778c7b545e99674aa55a50dc8` | 全文、巡回158検証と作業中追補を実読。HQ cutoffはbuild-out `14026dd`とCORE `cc897b1`のpath/blob照合。原票・実担当・ACL/転送承認・実運用の独立確認ではない。CORE `bac3343`はHQ cutoff後着。 |
+| `codex/returns/build-out/FINAL-v2.md` | 指定`14026dd` / `6ffc1ac435f628d23040ada2c43f51c5a93e05d6` | 巡回157集約と最終fetch表を実読。CORE `cc897b1`/blob `aa58af6…`を収載し、11群・custodian/権威source/ACL/転送許可と原票未取得、CMD1020 BLOCKEDを維持。 |
+| `codex/sessions/registry.md` | 指定`14026dd` / `9caf69b74675d31f8ab6162a590bd073b54f7a95` | 巡回157最終ref表を実読。CORE `cc897b1`の登録がpath/blob上の集約cutoff。業務原票検収ではない。 |
+| `codex/returns/build-out/checklist-proposal.md` | 後着`3152ccd` / `3c320927be599152db7f36db02aed047fcd252f3` | 巡回158同期追記を実読。本体判定同期、判定変更0/PASS格上げ0、STOP/HOLD50維持。 |
+| `codex/returns/build-out/jobs-dossier.md` | 後着`3152ccd` / `ed3c8471f9b358460a301c2a9962e26871fe3fbf` | 03:58のread-only peekは詳細なしという記録と、B1のlatest-only peekという別出典を区別。全run history・receipt・settings audit・宛先側重複照合が未取得。 |
+| `codex/sessions/registry.md` | 後着`3152ccd` / `b7043aefe9fcaa3f17f40c95273f7497fba66f9c` | 巡回158最終ref追補を実読。CORE `bac3343`/blob `ffcef2c…`は14026 cutoff後着として記載。 |
+| `operations/stability-ledger.md` | 後着`3152ccd` / `e9d574935cc2dec9340917ab49043544ee9efe71` | peek履歴を出典別に分け、delivery unknown、全履歴・監査未取得、7日安定未成立を確認。 |
+| 現CORE `codex/returns/core.md` | 開始時`bac3343` / `ffcef2cd59260e075f1b71997fa0592cb3a79f4c` | 巡回158の群別前提・1file/1row、UTC・run/cycle・execution ID・hash gateを読み直し。担当名・権限証跡・Windows原票は未取得。 |
+
+### HQ/build-out cutoffと巡回158の状態区分
+
+HQ `1109531`はbuild-out `14026dd`およびCORE `cc897b1`を参照した文書/Git照合を報告している。したがってその検証範囲はCORE `cc897b1`の返却文書に限られ、Windows原票11群、現在のcustodian/claim、ACL、private転送承認、実運用状態を認証しない。指定build-out `14026dd`もCORE `cc897b1`を文書集約しているが同じ制限がある。
+
+fetchで観測したbuild-out `3152ccd`は`14026dd`の子で、Git上は巡回158集約の追記を持つ。文中は、CORE `bac3343`/blob `ffcef2c…`がHQ `1109531`とbuild-out開始cutoff `14026dd`後着で、業務原票確認なし・HQ未検証としている。一方、依頼者の実画面情報では巡回158が実行中・未完了であるため、このGit commitの存在や「集約」表記を巡回158の作業完了証跡に拡張しない。今回の返却も新しいcutoff後の自己点検で、次段のHQ検証・build-out集約は未実施である。
+
+### 11群受入ゲートの継続条件
+
+前節の11群表を維持する。追加の原票・アクセス証跡は今回到着していないため、担当者名、current claim、authority locator、ACL、private転送承認を埋めない。受領開始前に、各群の正規register/管理sourceで現任custodianと承認権者、対象と有効時点、read/export権、classification、保管先・転送先を確認する。承認証跡がない場合は取得を開始せず群・fileごとに`not retrieved`とする。
+
+受領後は承認済みrestricted private経路でraw bytesを保全し、1 file 1 rowでoperator取得UTC/HQ受領UTCを分離、run/cycleとexecution ID/time（static fileは根拠付きN/A）、revision/effective time、宣言SHA-256/sizeとHQ再計算SHA-256/size、authority source linkageを記録する。群1はmanifestだけで合格にせず全deployed bytesをfile単位に再hashする。群7はtransport hashとtarget hashを分け、original再hashまたは同一revision/full-hashに結びつく独立attestationが揃わなければBLOCKEDを維持する。群10はFLEET snapshot、実job/process mapping、根拠sourceを別file/hashで照合する。欠落・無許可・ID/link不一致・hash不一致は個別に`not retrieved`、`received-unverified`、`unable to verify`または不一致として記録し、PASSへ変更しない。
+
+build-out `3152ccd`に記載されたB1 latest-only peekは部門返却由来の別観測であり、全発火・送達・重複の証明ではない。今回COREではjob状態を再照会していない。existing queue・job・実機には触れていない。
+
+Windows原票11群、named custodian/current claim、権威source locator、ACL、private転送承認は引き続き未取得。CMD1020 `BLOCKED`、STOP/HOLD50維持、判定変更/PASS格上げなし。定期jobの変更・新設・実行・再送、実機操作、対外送信なし。既存の未送信キューには触れていない。
+
+**やりのこしたことは？** 11群ごとの実担当/current claim・権威source・read/export権・private転送承認を確認して原票を許可済みprivate経路で受領し、上記のfile単位hash/UTC/run/cycle/execution ID/linkage照合を実施すること。CMD1020全ACK/拒否原票と既存jobの全履歴/receipt/settings audit/宛先側重複照合は未取得。巡回158の実画面上の完了確認、および今回追記に対する次回HQ検証・build-out集約も残る。
