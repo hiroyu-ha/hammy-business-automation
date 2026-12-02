@@ -729,3 +729,47 @@ HQ `746a620`の確認範囲を上記5部門の新しい先端へ拡張しない�
 build-outへのpush直前の再fetchでB1返却が `1fa4ee4…` から `8d89b09e40e535837a1f946af7e4ae7e7b91aace` へ進んでいることを確認し、最新ファイルblob `5831cb19378ef3e417000ce33f564dfb3a17a792` と巡回148追記43行を実読した。他の返却先端、HQ `746a620…`、build-out `ce00c46…`は同fetchで不変。
 
 B1の追記はclarify tip確認と返却02の訂正未実施を分け、B04/B06の限定Drive照合、注文からrecipient receiptまでの未取得、CMD1020全ACK/保存先範囲未取得、7 job latest-only表示とreceipt/audit/重複照合未取得を記録している。HQ独立検証のcutoffはfa7847までであり、8d89b09は未検証。現claim/ownerや業務原票取得の証拠へ拡張しない。
+
+### 02:32 JST cutoff更新 — B16/B51巡回149追補
+
+02:32 JST頃のref再照合で、B16は `17d69c650ccd64b7c8a3412449eacf7a1d924fa1`（`businesses-16-50.md` blob `7884c73d88db339f0f466eedd651a8ee76a88614`）、B51は `3ad125d2d694afe7fdf8042f4f8c17e37b3fdb8f`（`businesses-51-100.md` blob `cab9b681e868e9a77c494ef01f6886d78bdb9a07`）へ前進。両差分を実読し、registryへ完全SHA/blobと反映範囲を追記した。
+
+- **B16巡回149:** HQ `746a6204`の限定検証はB16 `b21031f`まで。現在の巡回149先端はHQ検証対象外。B20本番writer・編集audit・現owner/claim、B35/44の固有受付からreceiptまで、B41/45の権限者decision記録は引き続き未取得。これらの事業状態は判定しない。
+- **B51巡回149:** HQ `746a6204`の確認対象はB51 `45a3e5b`。今回の巡回148差分 `0515d946`および現在tipにHQ所見を延長しない。HQに記載された限定Drive検索/履歴応答は新規に再実行したものではない。B63/86/96/97の全履歴・適用・owner/claim、B73現行spec/ref/adapter/deploy/acceptance、全50事業の最新item08一次記録は未取得のまま。HOLD50を維持。
+
+今回確認したHQ先端 `746a6204`、B1 `8d89b09e`、商業 `1c097895`、CORE `ede208a8`、build-out作業開始時のremote `657fbf70`に追加差分はなかった。部門の自己点検・HQ文書確認のみで判定変更やPASS格上げは行わない。
+
+## 巡回149 最終fetch集約 — 2026-12-03 02:33 JST
+
+### 出典・最新先端
+
+最終fetchで取得し、返却ファイルと追加差分を実読した完全SHA/blobは[登録簿の巡回149最終cutoff表](../../sessions/registry.md)に記録。HQ `746a6204…`、B1 `cdd87afe…`、B16 `17d69c65…`、B51 `3ad125d2…`、商業 `9a543a11…`、CORE `b690468c…`。前回build-out `657fbf7`はB1 `8d89b09`、B16 `b21031f`、B51 `0515d946`、商業 `1c097895`、CORE `ede208a`までを記録しており、最終cutoffの各後発差分は今回新たに集約した。
+
+### 差分の要点
+
+- **HQ:** 巡回147検証の対象cutoffはB1 `fa7847b`、B16 `b21031f`、B51 `45a3e5b`、商業 `a0026f4`、CORE `bd8b5fe`。検索・文書の限定確認であり、現業務原票や全後発tipを独立検証していない。
+- **B1–15:** 巡回149返却はHQの検証cutoffとbuild-out `657fbf7` cutoffを明記。clarify branch/tipの基礎事実は過去のread-only照合で再現したとの記録だが、返却02末尾の古い未取得行を訂正するcommitはなし。B04/B06の現owner/claim・注文/提供/recipient receipt、CMD1020全ACK/全保存先証跡、job完全履歴/receipt/audit/宛先重複記録は未取得。
+- **B16–50:** 巡回149はHQのB16 `b21031f`確認を対象tipとして特定し、現在の `17d69c6`を後続・未検証とする。B20本番writer/編集audit/claim、B35/44の固有受付からreceiptまで、B41/45の権限者decision記録は未取得。
+- **B51–100:** 巡回149はHQ対象 `45a3e5b`および過去の部門tip `0515d946`とのcutoffを区別。現在の `3ad125d`は未検証。B63/B86/B96/B97全履歴・採否/適用/claim/QA、B73現行spec/ref/adapter/deployment/acceptance、全50事業item08一次recordは未取得。HOLD50維持。
+- **商業実行:** 巡回149の有限範囲Sheet検索で候補シートを正規trackerと確定していない。現先端 `9a543a1`はHQ検証対象 `a0026f4`・過去集約にある `1c09789`双方の後続。正規tracker、実担当、最新照合日、owner/claim、過去検索audit未取得。照会文未送信。
+- **CORE:** 巡回149は受入文書の原票群ごとの持ち主/経路と未取得欄を整理。HQ対象 `bd8b5fe`に対し、build-out `657fbf7`は `ede208a`の巡回148記録まで集約済みと確認。current `b690468`はその後続で未集約。Windows原票11群未取得、CMD1020 BLOCKED、全ACK/拒否ログ・owner/claim・job receipt/audit未取得。
+
+### チェックリスト・台帳・境界
+
+チェックリスト提案は本部本体 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`の判定と同期する記録を維持し、今回の判定変更/PASS格上げはなし。既存jobは7つのexact IDをread-only再確認し、6 active/1 finished、latest result completed・delivery unknown。重複の独立照合なし。安定台帳には当日実測を追加したが同日内追記のため日数加算なし、7日連続安定とは認定しない。
+
+STOP/HOLD50維持。job変更・新設・再有効化・改名・実行・再送なし。対外送信・応募・投稿・納品なし。mainへpushなし。顧客・個人・認証情報・公開可否未確認の原票を公開repoへ追加していない。
+
+**やりのこしたことは？** HQによる後発返却への独立検証。部門別の現owner/claim・業務原票、Windows原票11群、CMD1020全ACK、job receipt/settings audit/宛先重複照合、商業の正規trackerと最新照合日、clarify返却02の作成者訂正、7日連続安定記録は未取得または未成立のまま。
+
+### HQ巡回148検証追記（fetch中の後着、2026-12-03 02:35 JST）
+
+作業中にoriginのHQが `746a6204` から `2ba2f278c063fab713e806d46b56bf00037eb3d1`（`hq.md` blob `0090b1fef135f5900998602bc91f2d87c098609c`）へ進んだため、巡回148の独立検証差分44行を実読して関連所見を追記した。746a6204の巡回147検証記録は変更せず、それぞれの対象cutoffを分ける。
+
+HQ 2ba2f27の巡回148文書/検索検証は、B16 `7bfcbb6`、B51 `0515d94`、商業 `1c09789`が対象。これらの確認は、部門自身が巡回149に追加したB16 `17d69c6`、B51 `3ad125d`、商業 `9a543a1`には及ばない。B1 `cdd87af`およびCORE `b690468`の巡回149返却も同検証範囲外。HQの検索結果と文書確認は業務原票やcurrent owner/claimの取得とは区別する。
+
+商業の候補sheet metadataについて、HQは一般的なDrive owner権限フィールドが返った点を確認し、これを「owner情報が全くない」とする表現の過剰さを指摘。一般的なDrive ownerと、商業の実担当・正規tracker custodian・last editor・現owner/claimは同義ではなく、後者は依然未取得。候補sheetの正規性・最新照合日も未確定である。
+
+HQ 2baの検証記録はbuild-out比較cutoffをce00と記載する一方、作業開始時のorigin build-out先端は `657fbf70…`。両者は異なるため、HQ本文の検証時点記述と実際の作業開始refを混同しない。今回の新集約はこの差を記録する。
+
+商業の未取得説明について、HQ巡回148が候補sheetに一般的なDrive owner権限フィールドの存在を記録しているため、「metadataにDrive owner欄も一切ない」とはしない。これは商業担当者・正規tracker custodian・last editor・現owner/claimの証拠ではなく、照合日の根拠にもならない。該当する業務上の担当/正規tracker/最新照合日は未取得を維持する。

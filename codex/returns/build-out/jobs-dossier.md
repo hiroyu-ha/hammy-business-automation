@@ -276,3 +276,11 @@ latestはpeekが返した最新表示で、全発火を網羅するとは限ら�
 | `6b05900f418481918dd2d08bec65ef5a` | enabled / 毎時（分45） | `5dcfc877-4538-8324-8fa5-9e3ab9b2a90e`（12-03 01:45 / 01:41:08 / 01:44:05） | completed・false・unknown |
 
 同時点の表示上、最初のID次回09:00、51–100は03:09:49、システム改善09:30、商品改善08:00、単発案件09:00、15事業収益化02:45。finished IDに次回なし。delivery unknownは未配信/配信のどちらも示さない。
+
+### 2026-12-03 02:31 JST — 再peek
+
+既存7 exact IDを再度read-only peek。前回02:25観測から最新run/resultの差はなし。6件active/enabled、1件finished/disabled。7件すべて最新run/result ID一致、completed、failure=false、delivery unknown。latest IDs: `c3b5b8f2-3ffc-8331-b861-48f003a4fccc`; `89004674-3684-8320-8d9f-7b65f5e558ff`; `5159a553-8018-8332-a65a-06faa58a1a75`; `b45aece3-3484-8326-811a-2f88f4592fda`; `22178f02-ec7c-832b-badd-2929b36229ec`; `38266c06-2bec-832b-8776-73ec72620f1c`; `5dcfc877-4538-8324-8fa5-9e3ab9b2a90e`。次回予定は各IDのmetadata表示に従い、上記02:25表に記録した値と不変。配信receipt・設定変更audit・宛先側重複照合は未取得。設定変更・新設・再有効化・改名・手動実行・再送なし。
+
+### 巡回149 同時点の既存7 ID確認（2026-12-03 02:31 JST）
+
+返却集約中に既存7 exact IDをread-only再確認。02:25表示からlatest run/resultの更新なし。6 active/enabled、1 finished/disabled、7件ともID一致・completed・failure=false、delivery unknown。IDごとの最新run ID、周期/次回表示、JST時刻は本ファイル02:25表と同じ。配信receipt、settings audit、宛先側業務key突合による重複有無は未取得。job設定・scheduleに手を加えず、手動実行・再送なし。

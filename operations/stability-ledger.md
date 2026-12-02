@@ -427,3 +427,15 @@ The seven-day window still needs six more consecutive daily records, actual deli
 - **重複:** 未確認。宛先側の権威activity/auditとrun ID・業務ID/idempotency keyを独立突合していない。
 - **配信/復旧:** 7件のreceiptはunknown/未取得。障害復旧イベントは本peekから確認できず、発生なしと断定しない。job変更・再有効化・手動実行・再送なし。
 - **7日判定:** 同日の追記であり日数加算なし。7日連続の証跡は未成立、安定認定しない。STOP/HOLD50維持、対外送信なし。
+
+### 2026-12-03 02:31 JST — 巡回149開始時点の7 ID再確認
+
+- **入力/時刻:** 7つの既存IDを個別read-only peek。2026-12-03 02:31 JSTごろ。
+- **発火/結果:** latest run/resultは前回02:25時点から更新なし。6 active/enabled、1 finished/disabled。7件ともlatest ID一致・completed・failure=false。12/03に先行確認済みの4 run ID（51–100の `d8dc4b0d…` / `89004674…`、15事業収益化の `5de971a4…` / `5dcfc877…`）を保持。peekは完全履歴でない。
+- **重複:** 未確認。recipient側activity/auditとの独立照合なし。
+- **配信/復旧:** 7件のdelivery unknown、receipt/settings audit未取得。今回peekから新しい復旧事象は観測されず、存在しないとは断定しない。job変更・再有効化・実行・再送なし。
+- **7日判定:** 同日内の再確認であり日数加算なし。7日連続は未成立、安定認定しない。STOP/HOLD50維持、対外送信なし。
+
+### 2026-12-03 02:31 JST — 巡回149集約時の7 ID再確認
+
+既存7 exact IDをpeekし、02:25記録からlatest run/result IDに変化がないことを確認。6件active/enabled、1件finished/disabled。7件とも表示completed・ID一致・failure=false。12/03に観測済みの別run IDは少なくとも4件（51–100の `d8dc4b0d…`・`89004674…`、15事業収益化の `5de971a4…`・`5dcfc877…`）。latest-only表示なので全発火履歴ではない。delivery receiptはunknown、宛先側重複は未確認、settings audit未取得。復旧事象は今回peekで見えず、発生なしとは断定しない。job変更/新設/再有効化/実行/再送なし。これは同日確認であり7日安定日数を増やさず、安定認定しない。STOP/HOLD50維持。

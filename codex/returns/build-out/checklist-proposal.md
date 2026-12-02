@@ -283,3 +283,15 @@ HQ `974fd7a7…` はcommit historyで58f78とa824の間の実在するHQ interme
 ### 02:29 JST cutoff追記
 
 部門返却のB1先端は `codex/businesses-1-15-return@8d89b09e40e535837a1f946af7e4ae7e7b91aace`（返却blob `5831cb19378ef3e417000ce33f564dfb3a17a792`）へ更新。HQ独立検証は同先端を対象としていない。チェックリスト判定は本部本体 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`と同じまま、本巡回で判定変更・PASS格上げなし。
+
+### 2026-12-03 02:32 JST — 巡回149 cutoff
+
+最新ref再確認でB16 `17d69c65`（return blob `7884c73d…`）、B51 `3ad125d2`（return blob `cab9b681…`）の巡回149追補を記録。HQ検証対象はそれぞれ過去tip（B16 `b21031f`、B51 `45a3e5b`）までで、現在tipの独立検証ではない。checklist本体は `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`を参照し、今回の提案判定変更・PASS格上げは0件。
+
+### 巡回149 最終cutoff — 2026-12-03 02:33 JST
+
+登録簿の巡回149最終表にある最新tip/blobを提案の証跡欄へ同期した。HQ検証cutoffは古い部門tipに限定され、今回の後着差分への独立検証ではない。現行本体 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`に対し、今回の提案で判定を変更せず、PASS格上げも0件。各未取得項目は未取得のまま。
+
+### HQ巡回148追記 — 2026-12-03 02:35 JST
+
+HQ `codex/hq-return@2ba2f278c063fab713e806d46b56bf00037eb3d1`（`hq.md` blob `0090b1fef135f5900998602bc91f2d87c098609c`）の後着検証範囲を記録。対象はB16 `7bfcbb6`、B51 `0515d94`、商業 `1c09789`に限られ、各巡回149後着tipおよびB1/CORE後着tipは未検証。本体 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`の判定と同期し、独自判定変更/PASS格上げなし。商業Drive owner metadataと業務責任者情報の区別を反映、商業最新照合日は未取得のまま。

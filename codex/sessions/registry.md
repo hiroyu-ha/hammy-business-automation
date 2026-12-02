@@ -736,3 +736,41 @@ clarify項目4について、HQ返却はprivate元repoのrefをread-only確認�
 ### 巡回147 cutoff更新 — 2026-12-03 02:29 JST
 
 02:28頃の再fetchでB1–15だけ先端が前進（他5返却先端・HQ・build-outは直前表から不変）。新先端 `codex/businesses-1-15-return@8d89b09e40e535837a1f946af7e4ae7e7b91aace`、`codex/returns/businesses-1-15.md` blob `5831cb19378ef3e417000ce33f564dfb3a17a792`。巡回148追記43行を実読。B1はclarify項目4のprivate tip事実を再現確認したが、02返却末尾の矛盾行訂正commitはないと記録。B04/B06 owner/claim・同一注文から受領までの正規原票、CMD1020全ACKは未取得。既存7 IDの最新表示は6 active/1 finished、delivery unknownで、recipient receipt・設定audit・重複照合未取得。これはB1自身の限定自己点検でありHQ独立検証ではない。巡回147表のB1 1fa4ee4は当時の取得cutoff記録として残し、この更新を現先端とする。
+
+### 巡回149・追加fetch差分 — 2026-12-03 02:32 JST
+
+巡回149の対象先端を同じfetch窓で確認したところ、B16とB51だけが巡回148後に前進していたため、最新差分を追加で実読した。HQ・B1・商業・COREは直前の登録先端から変化なし。
+
+| 部門 | 最新先端 | 返却path / blob SHA | 追加確認 |
+|---|---|---|---|
+| 事業16–50 | `17d69c650ccd64b7c8a3412449eacf7a1d924fa1` | `codex/returns/businesses-16-50.md` / `7884c73d88db339f0f466eedd651a8ee76a88614` | 巡回149。HQ `746a6204` はB16 `b21031f`を限定文書/検索確認したのみ。現在のB16 tipは未検証。B20/B35/44/B41/45の現claim・writer/受付/decision原票未取得。 |
+| 事業51–100 | `3ad125d2d694afe7fdf8042f4f8c17e37b3fdb8f` | `codex/returns/businesses-51-100.md` / `cab9b681e868e9a77c494ef01f6886d78bdb9a07` | 巡回149追補。HQ `746a6204` が確認したB51 `45a3e5b`は巡回146で、今回の巡回148 tip `0515d946`にも後続適用しない。B63/86/96/97、B73、50件item08の一次原票未取得。HOLD50維持。 |
+
+B16のHQ検証はDrive検索と返却記述の範囲のみ。B51のHQ検索件数・revision listもHQ返却に記載された限定観測で、今回再実行ではない。両部門の新tipをHQ検証済みとせず、記載された原票留保も維持する。
+
+### 巡回149 最終fetch cutoff — 2026-12-03 02:33 JST
+
+最終再fetchで確認した最新refsは次のとおり。これは今回の集約に使った最終cutoff。コミット時刻が分単位で前後するため、全先端をSHAで固定する。
+
+| 部門 | 最新先端 | 返却path / blob SHA | 実読範囲・結果 |
+|---|---|---|---|
+| HQ | `746a6204f751fa2089504b195f76c0a427310cef` | `codex/returns/hq.md` / `9c74fce46eacaf9e521a6ce2fe1b3684d3866fd6` | 巡回147検証。HQ検証対象はB1 `fa7847b`、B16 `b21031f`、B51 `45a3e5b`、商業 `a0026f4`、CORE `bd8b5fe`、build-out `ce00c46`。文書/限定Drive範囲で、現在返却tipの独立検証ではない。 |
+| 事業1–15 | `cdd87afee2cbd7eb22e3da9c04f1593b682a5bc9` | `codex/returns/businesses-1-15.md` / `642cb83b177dcd7ad51b2076bf3e69658c494c77` | 巡回149。HQ検証cutoffとbuild-out前回cutoffを本文で突合。clarify tip事実は確認済みとしつつ返却02訂正commitなし。B04/B06現owner/claim・注文からrecipient receipt、CMD1020全ACK未取得。 |
+| 事業16–50 | `17d69c650ccd64b7c8a3412449eacf7a1d924fa1` | `codex/returns/businesses-16-50.md` / `7884c73d88db339f0f466eedd651a8ee76a88614` | 巡回149。HQ `746a6204` のB16検証対象 `b21031f` より後続。5事業の現claim・writer/受付/decision原票未取得。 |
+| 事業51–100 | `3ad125d2d694afe7fdf8042f4f8c17e37b3fdb8f` | `codex/returns/businesses-51-100.md` / `cab9b681e868e9a77c494ef01f6886d78bdb9a07` | 巡回149。HQ検証対象 `45a3e5b`、部門巡回148 `0515d946`のいずれよりも後続。B63/86/96/97・B73・全50件item08原票未取得。HOLD50維持。 |
+| 商業実行 | `9a543a11e339d97ec51591214e43d1efd83f00e4` | `codex/returns/commercial-execution.md` / `e4ccd85f81ec55b9e65572c17f8002ea524b2fcc`; `commercial-owner-handoff.md` / `122a56f974a3ca0dd2104011ee0b970c68a7d410`; `divisions/commercial-execution.md` / `253dfbd3e1c636780618052b5bf066de7079e7a2` | 巡回149。HQ対象 `a0026f4`より後続。正規tracker・担当・最新照合日・owner/claim・過去検索audit未取得。有限範囲検索のみ。 |
+| CORE | `b690468cf512a69191de40f58718e8a3d7f9b66f` | `codex/returns/core.md` / `18054d67b5538709c8e17bb35e2342d0794bc112` | 巡回149。HQ対象 `bd8b5fe`より後続。build-out `657fbf7`はCORE `ede208a`までを集約済みと訂正。現tipはまだ集約前。Windows原票11群未取得、CMD1020 BLOCKED。 |
+
+HQ `746a6204`検証では、B16 `b21031f`とB51 `45a3e5b`への限定検索確認、商業 `a0026f4`への限定文書確認、CORE `bd8b5fe`への文書確認を記録。各部門巡回148/149の自己点検をHQの独立検証と扱わない。build-out前回先端 `657fbf7` はB1 `8d89b09`、B16 `b21031f`、B51 `0515d946`、商業 `1c097895`、CORE `ede208a`までの巡回147集約。よって最終cutoffにあるB1 `cdd87af`、B16 `17d69c6`、B51 `3ad125d`、商業 `9a543a1`、CORE `b690468`は今回反映前の新着。
+
+### HQ後着・巡回148独立検証の追加 — 2026-12-03 02:35 JST
+
+作業中の再fetchでHQ先端が指定 `746a6204f751fa2089504b195f76c0a427310cef` から `2ba2f278c063fab713e806d46b56bf00037eb3d1` へ前進していた。新しい `codex/returns/hq.md` blobは `0090b1fef135f5900998602bc91f2d87c098609c`。差分44行の「独立検証 — 巡回148」を全文実読し、巡回149対象に関連する所見を追加する。746a6204の巡回147検証範囲はこれまでの記録どおり保持。
+
+HQ `2ba2f27` の巡回148表・追記が確認対象とするのは、B16 `7bfcbb620f935e1ae5fa8268bdfc5539b1da404c`（blob `430743f857a0af180bb727e17ef6935ffa7266c8`）、B51 `0515d9460fee1933fc52567f3ec00675ddb97d99`（blob `04f3cc9e490b49565c8537ec15d69b9c3ec0971a`）、商業 `1c09789566994715af69e660853755e24f0ea564`（main `d23b40b0b203ef26af278254015e3eef030969ac`、handoff `84175aa84bebdaa101091cdefe42ade90b599e5f`、division `7a58c5facccb485272a9179f5101d4d30a7bc2ca`）。B16/B51の最新tipおよび商業の限定検索を文書・参照範囲で点検。B20等の業務原票、B63/B73の完全履歴/現仕様、商業の正規tracker/担当/照合日を取得したとはしない。B1巡回149 `cdd87af`とCORE巡回149 `b690468`はHQの巡回148対象外。
+
+HQの商業所見は、候補sheetのDrive metadataに一般的なDrive owner権限の項目が返った一方、それが商業の実担当、正規tracker custodian、現owner/claimまたはlast editorを特定するわけではないと区別する。従前の広い「owner metadataなし」という記述はこの範囲で訂正し、業務担当・正規tracker・最新照合日未取得は維持する。HQ返却に記録された限定検索で、今回この担当情報を独立に再取得したのではない。
+
+HQ巡回148時点のbuild-out比較cutoffはHQ返却本文上 `ce00c46`。本部の実画面の説明および当build-out remoteでは開始前から `657fbf7` が存在した。従ってHQ記録が比較したbuild-out cutoffはHQ記録自身の範囲として保存し、現在のbuild-out先端の説明には転用しない。今回集約開始時のorigin build-outは `657fbf70dab47cfb822f5a389b5c5dca74e65fed`。
+
+HQ `2ba2f27`の巡回148検証はB16 `17d69c6`、B51 `3ad125d`、商業 `9a543a1`の後続差分を対象にしていない。これら3 tipおよびB1 `cdd87af`、CORE `b690468`はHQ未検証として保持する。clarify項目4のprivate ref/tip確認記録と返却02の旧未取得行・作成者訂正未実施の区別も継続。
