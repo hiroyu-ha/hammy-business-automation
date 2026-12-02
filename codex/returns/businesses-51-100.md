@@ -1811,3 +1811,34 @@ HQ巡回155 `7e5b03c…` は、build-out `00812b0…`の参照表と後着表を
 STOP/HOLD50維持。対外送信なし。判定変更・PASS格上げなし。定期job変更・新設・実行・再送なし。mainへpushしない。公開返却に個人情報・顧客非公開情報を追加しない。
 
 **やりのこしたことは？** B63/B86/B96/B97の完全履歴・適用判断・current owner/claim/QA、B73の現行仕様束/ref/adapter/deploy/claim/I/O/受入、全50事業の最新item08一次record・canonical locator、権限あるcustodianの実名確認と原票取得が未完了。今回追記自体もHQ未検証・構築未集約。
+
+## 巡回157 — HQ巡回157検証・構築巡回157集約の反映
+
+### 開始時fetchと実読資料
+
+開始時に次の順でrefを再確認した。`git ls-remote origin refs/heads/codex/hq-return refs/heads/codex/build-out refs/heads/codex/businesses-51-100-return`の結果はHQ `0378f02166d4897d6a64e51a67c0c8e8eafc58d6`、構築 `14026ddc864c8dcd69cdf6c1d41b4ef56ec027a0`、自部門 `5d7ce9a05ac95def44d930db8811c63b93719997`。続けてorigin全branchをfetchし、remote-tracking refと再照合した。
+
+| 資料 | 実読範囲 |
+|---|---|
+| HQ `codex/returns/hq.md` at `0378f021…` / blob `2b0f59401ec9346bab4d75c8188eeb2b72d48bab` | 「独立検証 — 巡回157」節（行1241–1287）と最終再fetch追補（行1289–1305）。開始時cutoff、対象SHA/path/blob、B51の検証範囲、後着B51の未検証区分を確認。 |
+| build-out `codex/returns/build-out/FINAL-v2.md` at `14026dd…` / blob `6ffc1ac435f628d23040ada2c43f51c5a93e05d6` | 巡回157集約・最終再fetch追補（行941–966）。 |
+| build-out `codex/sessions/registry.md` at `14026dd…` / blob `9caf69b74675d31f8ab6162a590bd073b54f7a95` | 巡回157最終cutoffにあるB51 SHA/path/blobを確認。 |
+| 自部門 `codex/returns/businesses-51-100.md` at `5d7ce9a…` / blob `5f32d00794c19ec0d9c9abed672a68d9c618ee2b` | 巡回156追記と、それ以前のB63/B86/B96/B97/B73証跡表、B51–B100個別item08表を照合。 |
+
+### HQ検証範囲と構築集約範囲
+
+HQ巡回157の開始時表は自部門 `5326d0c674f3c12da5eae618f695c412ec118854` / blob `7140a1658cb2c20078ff810446605dd901397cda` を対象にし、限定した文書・Git参照と返却記載を確認した。最終再fetch追補には後続の自部門 `5d7ce9a05ac95def44d930db8811c63b93719997` / blob `5f32d00794c19ec0d9c9abed672a68d9c618ee2b` が載るが、HQ本文は同先端をHQ検証・build-out旧cutoff後着と明記している。したがって巡回156返却の記載を今回の巡回156追記や業務原票の認定へ広げない。
+
+構築 `14026dd…` は最終再fetch表に自部門 `5d7ce9a…` / blob `5f32d007…` を掲載し、巡回156返却と未取得項目を集約済み。ここでの「集約済み」は文書・Git参照の収載を示す。HQ独立検証や業務原票の受領を意味しない。今回の巡回157追記はHQ `0378f021…`・構築 `14026dd…`の後に作成するため、現時点で両者未検証・未集約。
+
+### 未取得証跡・取得経路の継続確認
+
+構築最終表のB51記載は前回の個別表と一致し、取得済み原票の追加はない。B63はv81 row 63のoverlay v54と既知補足v78、B86はrow 86のv41とaudit v40、B96はrow 96のindex v43/audit v26/queue v34、B97はrow 97のoverlay/research v50とcode locatorが既知参照として残る。これらは対象版の全revision/hash、正式な採否・適用event、現owner/claim・QAの代用ではない。各不足証跡・責任role・既知Drive locatorは上記巡回154節の対象別表に記録し、今巡回で裏付けが増えていないため未取得のまま維持する。
+
+B73は既読master v81 locatorのみで、現行spec一式と推移的`$ref`、adapter repo/ref/commit、deployment hash/status、claim、権利付きI/O、独立acceptanceを確認できていない。owner-ledgerからspec/API custodian、adapter maintainer、deployment-record owner、claim owner、QA/approverと各canonical locatorを特定し、その後に権限付きprivate Drive/Gitと配備・QA ledgerから版・ID・hash付きでread-only取得する経路を維持する。
+
+item08はB51〜B100の50行をID別に記録した巡回154表が現状の欠落一覧。全件で最新status原票・確認日・canonical record ID/locator/version/hash・next actionの証跡は未取得で、個人名custodianも未確認。v81 JSON（ID `1mTd291GRBglgo7k9pJNtJm3f06djN8ad`、as-of 2026-11-28 10:34:45 JST）は固定snapshotに限られる。HQ/portfolio owner-ledger custodianからowner rosterとstatus system/custodianの正規 locatorを得て、各事業の現owner/record custodianから日時付き原票をread-only受領する。前回個別表の50行はいずれも未特定のままで、今回に実名やlocatorを補っていない。
+
+判定変更・PASS格上げなし。STOP/HOLD50維持。対外送信・応募・投稿・納品なし。job変更・新設・実行・再送なし。mainへpushしない。未取得は推測で補わない。
+
+**やりのこしたことは？** B63/B86/B96/B97の全履歴・正式適用判断・現owner/claim/QA、B73現行spec/ref/adapter/deploy/claim/I/O/acceptance、B51–B100全件の最新item08原票とcanonical locator、権限あるcustodianの実名確認と原票の取得・照合が残る。今回追記自体はHQ未検証・構築未集約。
