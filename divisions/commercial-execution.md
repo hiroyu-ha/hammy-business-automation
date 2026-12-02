@@ -592,3 +592,11 @@ HQ169はP169商業f88を文書/Git範囲で検証し、構築169はf88をFINAL-v
 tracker/custodian、実担当、公式最新照合日の原票は未取得。役割と取得経路は巡回171節のとおり。照会文未送信。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし。
 
 **やりのこしたことは？** P172返却の後続検証・集約、tracker・担当・照合日の原票取得と本部照合。
+
+## 巡回173 更新 — HQ169・構築171 cutoff
+
+開始時のrefはHQ `5e27df714133e719a2da313dd6eaaf604efcd5a0`、build-out `8a7ce846c3f4da223e83af4841e73bdf3a414aba`、commercial `bff825f0442cdaf490656d9bcfa3d37a83d6c372`。HQ最新本文は巡回169、HQ170未着。HQ169は商業P169 f88を文書/Git参照の範囲で照合したが業務原票検証ではない。構築171は商業P172 bff825fと3 path/blobを集約表に記録。P170/P171/P172はHQ169 cutoff後着。今回のP173返却はHQ・構築cutoff後着。
+
+正規tracker/custodian、現担当、公式最新照合日の原票は未取得。責任分担/ACL台帳管理者、責任表管理者/custodian、日付field/log閲覧権限者からの取得経路を維持する。照会文未送信。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし。
+
+**やりのこしたことは？** HQ170の実読、P173の後続集約/検証、tracker・担当・照合日の原票取得と本部照合。

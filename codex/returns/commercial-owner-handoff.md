@@ -724,3 +724,11 @@ HQ169はP169商業f88の3 path/blobを文書/Git参照範囲で検証。build-ou
 正規tracker/custodian、現担当、公式照合日の原票は未取得。役割・取得経路は巡回171節を維持する。照会文未送信。STOP/HOLD50維持、判定/PASS変更なし、対外送信なし。
 
 **やりのこしたことは？** P172返却の後続検証/集約、tracker・担当・照合日原票の取得と本部照合。
+
+## 巡回173 更新 — HQ169・構築171
+
+開始時refを実測・fetch後照合: HQ `5e27df714133e719a2da313dd6eaaf604efcd5a0`、build-out `8a7ce846c3f4da223e83af4841e73bdf3a414aba`、commercial `bff825f0442cdaf490656d9bcfa3d37a83d6c372`。HQ返却`hq.md` blob `7d436b5899ba9cb0007ebc6587a05edd35858d7f`は巡回169が最新でHQ170は未着。HQ169は商業f88を文書/Git参照で照合し、業務原票検証ではない。
+
+構築171 FINAL-v2 `dfa7d020c822631236df8657190bcfdadb46580e`、registry `9ee563f4ca1fcf9e82a18a80864f8b8cfd0bff1e`の該当節を実読。P172商業bff825fの3 blobは構築表に登録済み。HQ169のcutoffはP169 f88まで。P170 edfc/P171 ad813/P172 bffはHQ未検証。今回作成するP173返却は構築171後着・HQ未検証。正規tracker/custodian、担当、照合日の原票は未取得。必要持ち主・取得経路は部門返却に具体化済み。照会文未送信。STOP/HOLD50維持、判定/PASS変更なし。
+
+**やりのこしたことは？** HQ170の確認、P173の後続集約・検証、tracker・担当・照合日の原票取得と本部照合。

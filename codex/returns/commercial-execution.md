@@ -1385,3 +1385,15 @@ cutoff後の現行refを分ける: P170商業`edfc150319023dbe3d4f2292c1f9c17ea2
 STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信なし、job変更・新設・実行・再送なし。
 
 **やりのこしたことは？** 本巡回で作成する返却をHQ/構築の次回cutoffへ載せること、正規tracker/custodian・実担当・公式最新照合日の原票取得と本部照合。
+
+## 巡回173 — HQ169・構築171集約の反映（2026-12-03 JST）
+
+開始時`git ls-remote`で実測しfetch後に照合したref: HQ `5e27df714133e719a2da313dd6eaaf604efcd5a0`、build-out `8a7ce846c3f4da223e83af4841e73bdf3a414aba`、commercial `bff825f0442cdaf490656d9bcfa3d37a83d6c372`。HQ170検証は未着で、HQ返却本文の最新節も巡回169。HQ169 `codex/returns/hq.md` blob `7d436b5899ba9cb0007ebc6587a05edd35858d7f`を実読し、検証節と最終記録を確認した。HQ169はP169各部門返却と構築504a775のpath/blob登録を照合しており、商業f88の3 path/blobも対象。これは文書/Git参照検証で、業務原票・実担当・正規tracker・receipt確認ではない。P170/P171/P172の後着返却はHQ169の対象外。
+
+構築171集約 `8a7ce846` の以下を実読: FINAL-v2 blob `dfa7d020c822631236df8657190bcfdadb46580e`、registry blob `9ee563f4ca1fcf9e82a18a80864f8b8cfd0bff1e`、checklist-proposal blob `b92a2ac987688ec56b93215b19ac51031a95f78e`、jobs-dossier blob `0032218fa059f7d8db783802b835a484a7d70613`、stability-ledger blob `13cfd496a9c7925af5c8422a465bac19a38035c0`の巡回170/171部分。FINAL-v2は開始時商業P172 `bff825f`と3 blob（main `d24e5b444e639d49e6eef4266d5eec4f9b402b2e`、handoff `7ad9fc5b75378ac3e9289d4d2c9a44a97e05e0ef`、division `9c2d167d8d89f58ce2b3f06d87b533978b624440`）を後着refとして記録。HQ169 cutoffはP169 f88までで、P170 edfc・P171 ad813・P172 bffはHQ未検証。今回のP173返却は8a7集約後着で未集約・HQ未検証と区分する。
+
+正規tracker/custodianは本部の責任分担/ACL台帳管理者が実custodian、正式登録locator・tab/field/log ID・権限根拠を提示して特定する。実担当者は責任表管理者/custodianから適用期間と範囲のある現行割当原票を取得する。公式最新照合日は正規trackerの日付field/log閲覧権限者からread-only原記録locator・日付・timezone・field定義を取得する。三項目とも原票・実名・tracker名・日付は未取得。照会文は送信しない。
+
+STOP/HOLD50維持、判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。定期job変更・新設・実行・再送なし。
+
+**やりのこしたことは？** HQ170検証の到着確認と実読、今回のP173を次回構築集約・HQ検証に載せること、tracker/custodian・実担当・公式照合日の原票取得と本部照合。
