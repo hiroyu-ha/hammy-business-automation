@@ -160,3 +160,19 @@ STOP and HOLD50 remain in force. No recurring job was created or changed; no ext
 - 19件の実ファイルでSTOP/HOLD50解除、定期job新設/変更、顧客送信、移行完了を促す変更はしていない。再検証にあたりこれらの操作も行っていない。
 - `acceptance/checklist-20.md` は編集していない。本節は項目19の独立再検証結果・根拠のみであり、チェックリスト状態の適用・変更は本部判断に残す。
 - 元レビューに19パスの明示リストがないため、本節の再現可能な対象定義（7d2b909^の20 tracked pathsからroot README.mdを除く）を明記した。対象定義が本部想定と異なる場合は対象パスの照合が必要。
+
+## 2026-12-02 follow-up — 7件の再修正後確認
+
+指定どおり作業開始時に `git fetch origin` を実行し、`feat/initial-handover-index@fb13eee76a1105f66b6d3efad24e2a083e718981` を取得・照合した。このSHAの7対象ファイルだけを、前回と同じ観点（公開範囲、根拠のないPASS/完了、Not retrievedの完了扱い、Codex接続/移行表現、誤作成repoとの混同、日付/SHA/版/数値整合）で実ファイル再確認した。結果は全7件「再検証済み」。各行に先端SHAとblob SHAを記載する。
+
+| # | 判定 | 証跡（パス / 先端SHA / ファイルblob SHA） | 確認根拠 |
+|---|---|---|---|
+| 1 | 再検証済み | `NEXT_ACTIONS.md` / feat@`fb13eee76a1105f66b6d3efad24e2a083e718981` / `5b7af9b21e687040afd3e16dea8ba6e335e0eccd` | #4は2026-12-02 09:20 JSTのread-only再確認（6 enabled/1 disabled）と旧観測の時点を区別し、receipt/設定監査履歴を残件としている。#7は環境作成・公開と最初のtask開始のみをDone範囲とし、repository/account接続完了と切り分けている。STOP/HOLD、新規job禁止、未取得を完了扱いしない規則も維持。 |
+| 2 | 再検証済み | `divisions/businesses-16-50.md` / feat@`fb13eee76a1105f66b6d3efad24e2a083e718981` / `5dc947343699ed280498330999497e0f04c18df6` | 版レベル照合は完了・事業別差分は未完と分け、B20/B35/B44/B41/B45の個別原票照合へ次アクションを更新。過去QAはhistorical、現在claimは未取得のまま。 |
+| 3 | 再検証済み | `divisions/businesses-51-100.md` / feat@`fb13eee76a1105f66b6d3efad24e2a083e718981` / `23735dbf77c3a397cd4f80c25df80c192b581f2f` | v81対v47のversion-level collation完了と明示し、B73現行spec/owner/claim及びrun/delivery原票を次アクション化。HOLD維持を明記し、過去QAを現在のPASSに転用していない。 |
+| 4 | 再検証済み | `divisions/core.md` / feat@`fb13eee76a1105f66b6d3efad24e2a083e718981` / `77eec7e61fad37e2c72cef9a4811f35caae79ab6` | operator packとbuild-out read-only kitは作成済みと区別し、Windows運用者による11群の実機原票返却が残ると記載。原票到着前は取得済みとしない。 |
+| 5 | 再検証済み | `divisions/hq.md` / feat@`fb13eee76a1105f66b6d3efad24e2a083e718981` / `670d1a52e22e2367b26a017425aa88570c00356b` | v42のversion-level collation完了を示し、queue原因とB04/B06の現行owner/claim等を未取得の次アクションとして区別。STOP、重複実行禁止、未接続の条件を維持。 |
+| 6 | 再検証済み | `ledger/decisions.md` / feat@`fb13eee76a1105f66b6d3efad24e2a083e718981` / `2cef842775997c0c00b33820e1c1c9c1c0e13ca9` | 環境作成/公開・task開始とrepository/account接続完了を明確に分け、後者はowner報告に従うと説明。移行済みとはしていない。workspace repoと誤作成repoの区別、凍結条件、公開範囲も維持。 |
+| 7 | 再検証済み | `recovery/README.md` / feat@`fb13eee76a1105f66b6d3efad24e2a083e718981` / `d7d8a6994999ed13909c29b83913db13f6041251` | Windows packとread-only kitの実在パスを参照し、このディレクトリにはREADMEのみと明記。原票は未受領であり、実機作業を完了扱いしていない。実ツリー `recovery/` は本READMEだけ。 |
+
+7ファイルに顧客/個人の原票値、メールアドレス、一般的な認証tokenパターンの明白な記載は見つからなかった（限定的なパターン検査であり、未知形式を含む完全保証ではない）。内容は指定先端と当該ファイルblobにより識別した。チェックリスト本体は変更せず、判定適用は本部判断に残す。STOP/HOLD50は維持し、job変更・新規作成、対外送信、移行/完了の推測は行っていない。
