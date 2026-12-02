@@ -1775,3 +1775,29 @@ HQと構築の巡回157追記は、B16 `b2e9d42` のcurrent claim・named owner�
 担当者名・現行locator・claimは5件とも未取得。表中のcustodianは必要な原典を特定するための役割であり、現在のnamed ownerが誰かを推測したものではない。請求はまだ送っていない。判定変更・PASS格上げなし。STOP/HOLD50維持。対外送信・応募・投稿・納品、本番書込み、定期job変更・新設・再送なし。
 
 **やりのこしたことは？** 各ledger custodianからB20/B35/B44/B41/B45のcurrent row/key・named ownerを取得し、指名されたwriter/audit、intake/delivery、decision custodianから該当IDの一次原票をread-onlyで回収すること。B41/45の状態は権限者のdecision recordまで決められない。巡回158追記自体はHQ未検証・build-out未集約。
+
+## 2026-12-03 JST — 本部巡回159（HQ巡回158・構築最新refとの照合）
+
+### 開始時fetchと検証cutoff
+
+開始時の `git ls-remote` はHQ `1109531b29150f783da2999134f755def0f1698b`、構築 `3152ccdf0782c872c84f3c55369ef6668bc50d88`、自部門 `8eaeb937fd80b41346dbe8796bd9ccb1342ed925` を返した。各refを明示refspecでfetchし、remote-tracking refとの一致を確認した。依頼指定のbuild-out `14026ddc864c8dcd69cdf6c1d41b4ef56ec027a0`は現先端`3152ccd`の祖先であることを確認し、指定の巡回157集約に加え、fetch時点の後続文書も実読した。
+
+HQ `codex/returns/hq.md` の巡回158本文・最終cutoff追補（blob `f9be7b670ee9834778c7b545e99674aa55a50dc8`）では、主表のB16対象は `b2e9d42`。作業中追補は自部門 `8eaeb93` を追加到着refとして記載するが、HQ検証cutoff後・未検証と区分している。構築 `14026dd` の巡回157集約はB16 `b2e9d42`を収載。fetch時点の構築 `3152ccd` には「巡回158集約」commitとB16 `8eaeb93`を含む後続記録が実在するが、依頼で与えられた実画面状態は巡回158作業中・未完了である。従って、これはGit上の集約文書が存在する証跡としてのみ記録し、巡回158セッションの完了・受入とは扱わない。HQ `1109531`の検証は業務一次原票やnamed owner/claimの確認ではない。
+
+今回追記する巡回159は上記3先端より後着し、現時点でHQ検証・構築集約の対象外。今回実読に含めたbuild-outは指定の `14026dd` 巡回157差分、および後続 `3152ccd` の巡回158節とregistry上のB16 cutoff記載である。FINAL-v2全旧節の再監査ではない。
+
+### 特別5件 — 原典保有者へ求める未取得物
+
+今回のHQ・build-out差分から5件の現行業務原票、current claim、実名付きownerを新規取得できた証跡はない。前回までに到達したCOMMON v79のシート構造記述、B20匿名・非本番QA v76、索引/Overlay候補、返却文書上の記載は現行recordを確定しない。
+
+| 事業 | 未取得の原典・確認項目 | 誰がどの経路で提示するか |
+|---|---|---|
+| **B20** | 現claim ledger row/key・更新時刻・named owner。現配備writerのrepo/ref/path/commit/hash、実API、target sheet/tab/range/guard、本番編集audit ID・時刻・実行主体、過去append/保留項目の処分record。v76は匿名・非本番QAで、本番writer証拠にしない。 | HQ claim-ledger custodianがrow/keyと登録owner、writer/audit custodianのlocatorを提示。登録ownerがwriter custodianを指名し、writer custodianから配備実装/hash、Sheets監査custodianから本番変更履歴をread-onlyで取得。 |
+| **B35** | B35固有IDのcurrent claim event/owner、正規受付request・payload・schema/version/scope、処理output/destination、同一IDのreceipt ID/time、訂正/retry/cancel履歴。 | HQ claim-ledger custodianが現locator/ownerを示し、ownerがintake/delivery system custodianを指名。同一B35 IDで受付からrecipient receiptまでをread-only取得。 |
+| **B44** | B44固有IDのcurrent claim event/owner、正規受付request・input/output schema/version/scope、destination、同一IDのreceipt ID/time、訂正/retry/cancel履歴。B35の記録は代用しない。 | HQ claim-ledger custodianがB44 locator/ownerを示し、ownerがB44 intake/delivery custodianを指名。B44 IDによる受付・出力・recipient receipt記録を取得。 |
+| **B41** | 現status-ledger row/key・更新時刻・named owner/claim、権限者decision ID・決定日・基準・根拠。移管の場合は送出claim、受入claimとacceptance。 | HQ status/claim custodianが現locator/status custodianを特定し、権限あるB41 decision holderが一次recordを提示。終了・脱落・継続はいずれも未判定。 |
+| **B45** | B45固有status row/key・更新時刻・named owner/claim、権限者decision ID・決定日・基準・根拠。移管の場合は双方のclaimとacceptance。 | HQ status/claim custodianがB45 locator/status custodianを特定し、権限あるB45 decision holderが一次recordを提示。B41で代用せず、状態は未判定。 |
+
+上表の役割は必要な証跡の保有者を特定する取得経路であり、named ownerが誰かを確定したものではない。5件のowner名、claim、current original recordは未取得。依頼文・請求文面の送信はしていない。判定変更・PASS格上げなし。STOP/HOLD50維持。対外送信・応募・投稿・納品、本番書込み、定期jobの変更・新設・再送なし。
+
+**やりのこしたことは？** 各ledger custodianから5件のcurrent row/key・named ownerを得て、B20 writer/本番audit、B35/B44受付I/O・receipt、B41/B45権限者decisionと移管記録をread-onlyで取得すること。巡回158についてGit上の集約commitは取得したが、与えられた実画面状態は未完了のため完了扱いしていない。巡回159追記はHQ未検証・構築未集約。
