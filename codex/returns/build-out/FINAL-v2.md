@@ -4112,3 +4112,4 @@ push直前の再`git ls-remote`でB1 `63a3f96f17c9afde940c55212e2d5d88c94d9cf5`�
 #### push後のHQ ref前進（SHA-only・未読）
 
 push後の`git ls-remote`でHQ refがP227 `5463925882fa916abcbf49061aa958787160570a`から`d66ecf3ee5a5b020bef79ce421e56077e6d67522`へ前進したことを観測。本文をfetch/readしていないためSHA-only・今回未集約とし、巡回番号・内容・完了・検証範囲は未確認。push後Build tipは`461aa2ac24a07e7cd1aabe7f778860bc02c64885`。
+最終再測定でHQ refが`d66ecf3ee5a5b020bef79ce421e56077e6d67522`から`2049b1a4d333201751dba1387e4c7e040aaa10c3`へさらに前進していた。後者も本文未読・SHA-only・今回未集約として記録し、内容や検証状態は推定しない。
