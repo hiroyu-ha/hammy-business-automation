@@ -7652,3 +7652,5 @@ HQ P262読了後のref測定ではBuild P252 `991396533b9cda9923f49de984002ba29c
 したがって現在の確認済み範囲は「P269返却がHQ P262に収載・検証対象として記録されている。Build P252にはP269が含まれず、HQ P262もP210・業務原票等の未取得を維持」である。次のBuild集約でP269が対象に含まれるかは未確認。
 
 P270 push後の`git ls-remote --heads origin`では、本部門先端が本commit `22fe393b1e409a59a642783268378bbeb6da5c49`と一致することを確認した。同じ測定で商業refは既読P269 `53236539f80e3ac1853c438e598de1abb4a5bbc2`から`46a3141bf796a02df9ebbbddbab5a67749f5004e`へ前進していた。この商業SHAはpush後観測のため本文/path/blob未読・今回cutoff外であり、巡回番号・内容・完了状態を推測しない。Build P252・HQ P262・本部門P270・B16 P265は同測定で不変。
+
+続く再測定では通常名の事業51–100 branchが `9040160dc8ac1eb0f5e363246f7fa6035beb3700` から `3d9f4785bb8453e65da8999e9e33c773bd9c1d81` へ前進していた。これもSHA-only・本文/path/blob未読・今回cutoff外であり、指定された代替P280とは別に扱う。Build P252、HQ P262、商業 `46a3141bf796a02df9ebbbddbab5a67749f5004e`、CORE `55004c74eaea1982a793ab9e0a8c7516801b2398` はこの測定時に不変。
