@@ -8496,3 +8496,39 @@ STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募
 HQ P273により自部門P280のHQ文書収載は確認できた。一方、Build先端はP265のままで、P265本文のB1「P280」行が実際にはP279のSHA/path/blobを指す不一致は未解消。Build側のP280収載確認はできない。商業P283は現行商業文書内のCORE P288 path誤記を訂正済み、CORE P291はWindows原票11群・CMD1020 `BLOCKED`継続を確認済み（直前の後着追補参照）。
 
 **やりのこしたことは？（巡回281・HQ後着反映後）** Clarify 4訂正commit/private全ref inventory、B04/B06 owner・claimと注文から提供・受領・QA/受入の原票、項目5の7 job全履歴/receipt/宛先側証跡、項目6の全ACK/全保存先検索証跡、item08 B01–B15行別原典・locator・確認日・receipt・custodian、P210訂正原典、Windows原票11群/CMD1020証跡、B51通常名元lane、Build P265のP280 SHA/path/blob不一致を解く訂正または後続正確な収載cutoffの確認が残る。HQ P273のP280文書収載は確認済み。商業P282/CORE P288 path誤記は後続P283現行文書で訂正済みだが、P282 commit treeには誤記が残る。
+
+### 巡回282 — 先端関係・各レーンcutoff・未取得証跡の継続照合（2026-12-04 JST）
+
+作業開始時に全headsを `git ls-remote --heads origin` で実測し、その値から各対象refをfetchした。自部門の開始先端 `2a2a2b2ea4612e31e80122a91e7471618af2f042` は本部提示の巡回281完了SHAと一致した。履歴上、`f855a3088c9cfd57b17f238592e6ea1bf81b5cca` は巡回281の先行commit（parent `a88158890e7bfa2618c6340a801320177b7912c6`）、2a2aは同じ巡回281の後続追補commit（parentがf855）である。`git merge-base --is-ancestor f855… 2a2a…` は成功した。よって両SHAは別巡回ではなく、f855が祖先、2a2aがその後継であり、2a2aが開始時のリモート先端だった。
+
+Git identityは `LPアトリエハマ <lpatorieham@gmail.com>`。この追記は公開返却用であり、顧客・個人・認証情報を含めない。
+
+| cutoff | commit / parent | 実読path — blob | 確認結果・範囲 |
+|---|---|---|---|
+| 自部門P281・先行commit | `f855a3088c9cfd57b17f238592e6ea1bf81b5cca` / `a88158890e7bfa2618c6340a801320177b7912c6` | `codex/returns/businesses-1-15.md` — `c89bab06dc191a10a614898930f590d043436cc2` | 巡回281の先行追記。P210未解消、一次原票・Clarify private inventory等は未取得。|
+| 自部門P281・後続追補／開始tip | `2a2a2b2ea4612e31e80122a91e7471618af2f042` / `f855a3088c9cfd57b17f238592e6ea1bf81b5cca` | `codex/returns/businesses-1-15.md` — `015dbdc2fbc8e9c719c68c484f816d62df3fe3fb` | 巡回281の追補commitであり開始時実測tip。f855の後継であることを履歴・ls-remoteで確認。|
+| HQ P273 | `00beeb881bf678b971d38ab750c1884f0d09ecc8` / `10ef8e47ecf9ee265b3ebb4fce2c5de198002d10` | `codex/returns/hq.md` — `f438a8e4d5b151409a63e1d1f1a809a91ded11da` | 全文・参照cutoffを実読。自部門P280 `a88158890e7bfa2618c6340a801320177b7912c6` とそのpath/blobを記載し、HQの文書上のP280収載は確認。業務原票の取得や完了認定ではない。HQ P274は開始時・終了前再測定とも未着/未読。|
+| Build P266 | `c6cd1ba1849cb62947fdaaae02433cf353231236` / `0eada507aab962249a81ae2014038a68504e7b6c` | `codex/returns/build-out/patrol-266.md` — `82d1b38e582190b3d48ba09b2b9a5f2e09693edc`; `FINAL-v2.md` — `f0788a63a1ae0545c692c26590a8b0e7cf3a14ec`; `checklist-proposal.md` — `f7ea79cbb9193c23c2e8bd3b99a73ae4398fb6cd`; `jobs-dossier.md` — `b0940619c3bbf1c94d6821d9f1815c4f4d957e43`; `codex/sessions/registry.md` — `07d671aa54bcd7a31d30cac5f1cd15a935f66cd3`; `operations/stability-ledger.md` — `d1624f518b807e1c5d33f0c3f34a7ab6d6429bd5` | patrol report and six changed files/diffs read. Its B1 “P280” row points to P279 SHA `47fec2d83db1f3c3376444d7eef25efbb5b81075` and blob `f7530c0395411758c3ccdef316da355ee35e21d8`, not actual P280 `a881588…`; thus Build P266 does not verify B1 P280. It also cuts off at B16 P279, not P280, and does not include B1 P281. P210 and business source evidence remain outstanding. |
+| B16 P280 | `a32642607643691cc249a3247dba6395d7af2d32` / `b8eb0afffb21ff0ef54cf8714017219de5536669` | `codex/returns/businesses-16-50.md` — `1360bf93a73fcc88fe257d633e372b36b66c2c2c` | P280 report read. It does not supply B1 business originals and is a separate lane. |
+| B51–100 alternative P303 | `9aae003aad1c5836c07796b70e61915516dfe5c0` / `12e5c6448c2f2d0c6da0115ff85296e41b68b381` | `codex/returns/businesses-51-100-patrol303.md` — `d35ec60201efcd51485aa4e79b763f28f0c1d96c` | Entire report read. Alternative lane only; normal-name original lane and underlying business originals remain unacquired. |
+| Commercial P284 | `efebf6dc68769c3bde3d8af7b24d8fa2fa5d55e1` / `98d995fb1392c3495d546a4fed0d452d238d7ae9` | `codex/returns/commercial-execution.md` — `76ebae71eb5309e5cb41f055ae5ee6e2c43d2707`; `codex/returns/commercial-owner-handoff.md` — `f74cf40ef00193ebee203740dff67d24767da6cc`; `divisions/commercial-execution.md` — `ae2e55b13f21e24abf49282841d9e9e279b0ef6c` | Start measurement found P284 despite the instruction’s “in progress” forecast; all three documents read at this separate cutoff. Tracker custodian, official comparison date and assignments remain unacquired. |
+| CORE P292 | `d364e2c80e194d0fb4c58635700e947e00401c1d` / `e7d06f020ea3f6e231518c77fbd6408074579b0a` | `codex/returns/core.md` — `c6ae49484ce922c86a67704f6ad261f3cd58b1c4` | Report read. Windows original groups and CMD1020 proof remain unacquired; `BLOCKED` remains. |
+| Clarify current public ref | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | Current public return read. Does not provide author correction commit or complete private-ref inventory. |
+
+**後着・別cutoffの収載状況:** B51代替P303と商業P284もそれぞれ独立してfetchし、上表のとおり実読した。今回のHQ P273はB1 P280をSHA/path/blob付きで参照する。Build P266はP280ラベルとP279のSHA/blobを混在させており、不一致は未解消。したがってHQでの文書収載は確認済み、Buildでの正確なP280収載は未確認である。P282開始時の全heads測定でHQ P274はP273のまま、Build P266は存在し、B16 P280・B51代替P303・商業P284・CORE P292は開始時点で到着済みだった。最終再測定でも自部門tipは巡回281追補の2a2aのまま、HQ P274は未着だった。各観測時点を遡及して混同しない。
+
+**継続する未取得・未解消項目:**
+
+- **Clarify項目4:** 作成者による訂正commit（親・path・blob）とprivate全ref/tipの完全inventory（測定UTC付き）は未取得。公開ブランチ情報をprivate全ref inventoryと扱わない。
+- **B04/B06:** 個別の現owner・有効期間、受諾/失効claim、注文/決済/取消、提供版/hash、recipient receipt、QA/受入原票を同一case/order keyで結ぶ権威記録は未取得。必要なcustodian役割はowner-register管理者、claim管理者、注文記録管理者、提供者、受領記録管理者、QA/受入管理者。公開返却に実名・宛先・顧客キーを書かない。
+- **項目5:** 既存7 jobそれぞれの全schedule/run/change履歴、送達receipt、宛先側accepted/rejected/applied eventと重複照合が未取得。job管理者、配信custodian、宛先監査custodianのread-only原票が必要。job操作は行わない。
+- **項目6:** 全ACK（対象版/hash/結果）、全保存先ref/path、検索scope・UTC・完了記録が未取得。ACK発行/受領者、保存先custodian、検索責任者の原票が必要。
+- **item08 B01–B15:** 各行の一次原典ID/version/hash、正式locator、確認日、receipt、custodianと現owner/claim registerが未取得。
+- **P210:** cutoff不一致を解く訂正commitまたはscope/ref/timezone/測定UTCが一致する権威原典は未取得。未解消のまま扱い、原因推定はしない。
+- **Windows/CMD1020:** Windows原票11群、manifest/native originals、CMD1020 issuer・ACK・receipt・receiver照合が未取得。`BLOCKED`維持。
+- **事業51–100:** 通常名元レーンの独立ref・本文は未取得。代替laneでは補完しない。
+- **収載:** HQでの自部門P280文書収載は確認。Build P266のP280/P279参照不一致を解く訂正原典と、B1 P281/P282を正確に含む後続Build/HQ cutoffは未確認。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル/設定、job/queue変更なし。未取得・未着を推測で埋めていない。
+
+**やりのこしたことは？（巡回282）** Clarify 4訂正commit/private全ref inventory、B04/B06のowner・claim・取引から受領/QAまでの原票、項目5/6全証跡、item08 B01–B15行別原典、P210訂正原典、Windows11群/CMD1020証跡、B51通常名元lane、Build P266のP280/P279不一致を解く権威記録、後続Build cutoffでの正確な収載、HQ P274の到着確認が残る。
