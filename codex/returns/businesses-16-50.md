@@ -7586,3 +7586,71 @@ STOP・HOLD50維持。判定変更なし、PASS格上げなし。未取得原票
 - 35事業のcurrent row/key・確認日・receipt・実名custodian/owner/claim、特別5件の原票、P210訂正原典、clarify/private inventory、B04/B06、checklist 05/06/08、NEXT_ACTIONS #5/#6を権威あるread-only原票から取得・照合する。
 - 既存jobの全履歴/receipt/audit/宛先結果/重複照合/7日安定、Windows原票11群、CMD1020証跡を取得する。CMD1020 `BLOCKED`維持。
 - 事業51–100通常名元レーンref/本文と完了状態を確認する。代替P289では補えない。
+
+## 巡回272 — HQ後着検証・Build cutoff・完了時刻の再照合
+
+### 前任完了と開始時ref
+
+開始時の`git ls-remote --heads origin`で自部門tip `7f1754fe1720930902603e79d7151d9f8a70ccc1`を確認した。巡回271の完了SHAと一致する。開始時に全headsをfetchし、identityは`LPアトリエハマ <lpatorieham@gmail.com>`。開始HEAD authorも同identityだった。
+
+| ref | 開始時tip | 実読資料と照合範囲 |
+|---|---|---|
+| HQ P266 | `1666a6df017bde1b3dec499839141f1056876f1f` | `codex/returns/hq.md` blob `abc91f9f963401d8a87659f5dc84926f1751f750`。P266本文の主cutoffと後着P271の別cutoff記録を分けて実読。|
+| Build P257 | `81e8a0ce61df4ecf659abee521127f35782d335a` | `codex/returns/build-out/patrol-257.md` blob `b43a8369d31649a1fd7ac5d692c22923143d30a1`、`FINAL-v2.md` blob `4ce71635238bdd840643cffc63c426efdfb360d0`、`codex/sessions/registry.md` blob `221186aea12f67784d50ee3ae33673686c76c7b9`。P257 cutoffはB16 P269。後測定のB16 P270等はSHA-only。|
+| 事業1–15 P275 | `ed85d7b41a7d92adfcb1825f050b3bd8989bfe98` | `codex/returns/businesses-1-15.md` blob `01f32fab1c2b19ca632e14d0a3a1eab4ce769972`。P275はP270返却などのGit cutoffを扱うが、B1/B16の業務原票・owner/claimは未取得。|
+| 事業16–50 P271 | `7f1754fe1720930902603e79d7151d9f8a70ccc1` | 前任完了SHAと一致。`codex/returns/businesses-16-50.md` blob `748a0d1a2827aa155091c7a44693a1d72bf6ca5b`を再照合。|
+| 事業51–100代替P289 | `3ff1fd8e445a3f773fbe8f247c18cde273780672` | `codex/returns/businesses-51-100-patrol289.md` blob `7b9a7e562c86f1db1b874a60a5837d863ea4ffcb`。代替laneの最小要旨。通常名元laneの証拠ではない。|
+| 商業P274 | `7640db351ca63d1945de846dbba47ad8a0379944` | execution `e7a693ab22d387bb50fd0e11cbf03c59b59de549`、handoff `4187b275275512b62e89fb1f6303764a8bbff629`、division `9d6e0f4201a81d6578d47c5475559f1133b3af98`。前巡回の実読を再照合。|
+| CORE P280 | `43ae6547d8ab4db2700abf97fa65f567e5bc2cfe` | `codex/returns/core.md` blob `a99f8d9f9f221b1e0ca4629b976061547ce0fa89`。前巡回の実読を再照合。|
+| clarify / feat / main | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / `a1644a1d8de6782ea75cea07f8a26602598bc80d` | 公開tipを測定。private ref inventoryは取得していない。|
+
+### HQ P266とBuild P257でのP270/P271の扱い
+
+HQ P266の本文は、主cutoffでB16 P270 `f8241cd5d38d58004dd6f3e8af7b25c3668833f7`の本文/path/blobを読んだと記録する。また同じHQ返却の後着節では、P270からP271 `7f1754fe1720930902603e79d7151d9f8a70ccc1`へrefが進んだ後に、`codex/returns/businesses-16-50.md` blob `748a0d1a2827aa155091c7a44693a1d72bf6ca5b`を実読したと記録している。従ってP271はHQ P266文書の**後着・追加cutoff**で文書実読された範囲にあるが、HQ P266の当初cutoffへ遡及して混ぜない。HQ返却もGit本文のcutoff照合であり、業務原票の取得を示さない。
+
+Build P257の主cutoffはHQ P265、B1 P274、B16 P269、B51代替P287、商業P273、CORE P279。Build P257の後測定記録はB16 P270・商業P274・CORE P280等をSHA-only、本文未読・集約外と明記している。よってBuild P257はP270/P271を本文/path/blobで収載していない。HQ P266後着のP271確認をBuild確認と混同しない。
+
+事業1–15 P275本文は自身のcutoffとしてB16 P270を扱っている。P275はP271より前のrefであり、B16 P271の検証・業務原票を含む根拠にはならない。B51代替P289も後着の相互参照であり、元laneまたは事業原票ではない。
+
+### 商業P274・CORE P280のGit時刻と画面完了証跡
+
+Git commit metadataは以下のとおりだった。
+
+| 返却 | commit SHA | Git author/committer timestamp | 画面完了時刻 |
+|---|---|---|---|
+| 商業P274 | `7640db351ca63d1945de846dbba47ad8a0379944` | `2026-12-04 04:06:36 +09:00` | 未確認。|
+| CORE P280 | `43ae6547d8ab4db2700abf97fa65f567e5bc2cfe` | `2026-12-04 04:06:43 +09:00` | 未確認。|
+
+これらはcommit時刻で、完了時刻ではない。依頼者から04:10時点で画面上「実行中」と伝えられた。事業1–15 P275（commit `ed85d7b41a7d92adfcb1825f050b3bd8989bfe98`、Git時刻04:16:44 +09:00）の本文は04:08時点でも各Git文書が到着済みであったと報告するが、ネイティブ画面の完了を確認したとは述べていない。代替P289（commit `3ff1fd8e445a3f773fbe8f247c18cde273780672`、04:10:51 +09:00）も04:08の実行中状態とその後のGit本文読了を自己申告している。
+
+作業画面の読み取り確認では、開いているブラウザtabはなく、対象セッションの完了画面・権威ある完了時刻記録を取得できなかった。したがって商業P274・CORE P280は本文/path/blobとGit commit SHA・時刻を照合済みだが、ネイティブ画面完了時刻は未取得のまま。Git到着、commit timestamp、別レーンの自己申告から完了を推定しない。
+
+### 未取得・不一致の再点検
+
+今回のHQ/Build/B1/代替B51/商業/CORE本文に、35事業の現行row/key・確認日・receipt・実名custodian/owner/claimを示す新しい権威原票はなかった。B20匿名QA v76は引き続き非本番で、本番writer/appendの証拠にしない。B41/B45は終了・脱落を判定せず、B35/B44の受付I/O/receiptも未取得である。P210訂正原典・clarify項目4/private全ref inventory・B04/B06・checklist 05/06/08・NEXT_ACTIONS #5/#6・既存job証跡・Windows原票11群/CMD1020も未取得。前段に記載した権威原票、役割、read-only取得経路を維持する。P210は未解消、CMD1020は`BLOCKED`、7日安定は未認定。Driveの新規検索およびjob管理面の新規実測は行っていない。
+
+STOP・HOLD50維持。判定変更なし、PASS格上げなし。本番書込み・対外送信・応募・投稿・納品・job/モデル/設定変更なし。未取得値を推測で埋めず、顧客非公開情報を公開返却に追加していない。
+
+### やりのこしたことは？（巡回272）
+
+- 商業P274・CORE P280のネイティブ画面完了時刻または権威ある完了recordを取得し、上記Git SHAと独立照合する。画面状態が実行中の間は完了扱いにしない。
+- 自部門P272の後続HQ/Build cutoff収載を、次の本文/path/blobで別々に確認する。現時点でHQ P266はP271を後着別cutoffとして実読、Build P257はP270以降をSHA-onlyとして扱う。
+- 35事業のcurrent row/key・確認日・receipt・実名custodian/owner/claimと、B20/B35/B44/B41/B45の本番writer・受付・決定/通知/移管原票を正規custodianのread-only経路で取得・照合する。
+- P210訂正原典、clarify項目4訂正commit/private全ref inventory、B04/B06、checklist 05/06/08、NEXT_ACTIONS #5/#6の根拠原票を取得する。
+- 既存jobの全履歴/receipt/settings audit/宛先event/重複照合/7日安定記録、Windows原票11群、CMD1020 issuer ACK/receiptを取得する。CMD1020 `BLOCKED`を維持する。
+- 事業51–100通常名元laneのref/本文と画面完了状態を確認する。代替P289で元laneを代替しない。
+
+### 読了後に到着した事業51–100代替P290（別cutoff）
+
+ref再測定で代替laneがP289 `3ff1fd8e445a3f773fbe8f247c18cde273780672`からP290 `b66e31d23add80717e43cfdc6a7e76bb9f4b4b6c`へ進んだためfetchし、`codex/returns/businesses-51-100-patrol290.md` blob `0ef4cd965e10a79ca33833fc7775324687c61faf`を全文実読した。P290はHQ P266、B16 P271による代替P289本文の照合、Build P257のcutoff（代替P287まで）とP288のSHA-only後着区分を記録する。通常名元laneのref/返却本文、5事業・item08の現行業務原票とowner/claimは未取得のまま。P290は代替lane本文であり、元laneや業務原票の代わりにしない。これは今回の開始cutoff後の後着である。
+
+作業画面の読み取り確認時、対象セッションを示す開いたブラウザtabは見つからなかった。そのため商業P274・CORE P280について、Git commit時刻を画面完了時刻に読み替えず、画面完了時刻・権威ある完了記録は未確認のままとした。
+
+### やりのこしたことは？（巡回272・後着P290反映後）
+
+- 商業P274・CORE P280の画面完了時刻または権威ある完了recordを取得し、Git SHAと別に照合する。
+- P271のHQ後着確認を踏まえ、後続HQ/Build本文でP272のcutoff収載範囲を確認する。Build P257ではP270以降はSHA-only。
+- 35事業と特別5件の現行row/key・確認日・receipt・実名custodian/owner/claim・業務原票を取得して同一keyで照合する。
+- P210訂正原典、clarify項目4訂正/private inventory、B04/B06、checklist 05/06/08、NEXT_ACTIONS #5/#6の根拠原票を取得する。
+- 既存jobの全履歴・receipt・audit・宛先結果・重複照合・7日安定記録、Windows原票11群、CMD1020 issuer ACK/receiptを取得する。CMD1020 `BLOCKED`維持。
+- 事業51–100通常名元laneのref/本文を取得する。代替P290でも元laneの未取得は解消しない。
