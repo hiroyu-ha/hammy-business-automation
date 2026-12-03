@@ -1300,6 +1300,23 @@ HQ208はP210 FINAL表のcutoff混在と、CORE P217によるP209商業P215 ref�
 - 台帳・tracker・assignment・date field/logの原票をそれぞれの管理者/権限者から非公開read-only取得し、上記の項目を本部が照合すること。
 - P210 cutoff表の修正証跡とCORE P218の訂正に対するHQ再検証を確認すること。構築211は開始時未着だったが後着して実読済み。次回はP212以降を確認する。
 
+## 巡回219 — HQ209・構築212のcutoffと未取得原票
+
+開始時に全headsを`git ls-remote`で実測後fetch。完全なref/identity記録は`codex/returns/commercial-execution.md`巡回219を参照。HQ209 `714ea2ab376330ab2f8a2a699914ca995062eb6e` / `codex/returns/hq.md` blob `4177c053045ea4d3de3f95fe7d31bce3f459fffa`を実読。HQ209は商業P218 `85e0590b5277a143f3c8c36fef866a761f61f954`の3文書を後着cutoffで確認したが、P219は後続。tracker等の業務原票を得た検証ではない。
+
+構築P212 `2c0e31bef39a15facac33dc1d69c0c716bb666d1`の5更新文書を実読。FINAL-v2 blob `3f8b6d939a33746241a2361bc9cedd6e2e6e7014`、checklist `dbd99a13cf0280e688be483c87af250ca97db49b`、jobs dossier `cdfc47269b8710a43b5d54cd6b845542ae3007b9`、registry `bdbeca4a124f61fa0a4a2fdfcb2b9187373fc071`、stability ledger `1a99c4f2c9c8de0ef18d820d5c5d5137b0d36468`。P212はHQ208/商業P217までの旧cutoff。HQ209・商業P218・本巡回P219の検証ではない。構築213は開始時未着・未読。
+
+読了後の再測定でもBuild P212、HQ209、commercial P218は不変、Build213未着。B1 `bb2ac883d1f62fc0f89d92c6fe10bfccab7b786c`は後着refとしてfetch済み・本文未読・巡回番号未確認。
+
+取得・照合仕様: 正規trackerは責任/ACL台帳管理者と登録管理者から根拠行、正式system-of-record locator/tab/view/field schema、ACLを非公開read-only取得し、識別子/scope/登録custodianと実権限を照合する。実担当者はassignment管理者または確定custodianから有効期間・scope付きassignment row、owner/claim、claim根拠、変更/引継ぎ履歴を取得し、対象期間を覆う最新有効行と履歴の一致を照合する。公式最新照合日は正規trackerの定義/timezone付きdate field/valueかreconciliation logを閲覧権限者から取得し、照合日とmodified timestampを区別、scope/timezone/最新eventを照合する。3項目は未取得のまま。名前・日付値・案件値は書かず、照会文は送信しない。
+
+P210 cutoff表不一致は未解消。CORE P217のP209誤対応はCORE P218訂正とHQ209照合で文書上確認済み。STOP/HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。
+
+### やりのこしたことは？
+
+- tracker/ACL登録、期間付きassignment/claim、公式date field/logの原票を各管理者・閲覧権限者から取得し、本部で照合すること。原票・値は未取得。
+- P210 cutoff表不一致の修正証跡、構築213の到着後実読、最新P219に対するHQ独立検証。
+
 ### 巡回218後着追補 — 構築211
 
 開始時build-out P210 `ce6507e83cdb1600ab71382505ccb9ea90b58a60`。作業中の再測定後、P211 `cebd51e3f9e9f0ed761812b5e83de16bd476b4a8`（親P210、`Aggregate patrol 211 source returns`）をfetch・実読した。P211のFINAL-v2 blob `c1a2dc0917bf5fd1247f8a4b5ef605ac5d8b1f14`、checklist `27b10fbcac261d0a475d6da93f3ccf12ea5b7268`、jobs dossier `7e658b721b9c66fd5c4b04778910f2cc5231d4ea`、registry `5416dad15852354b44a0a367fac0a31f1b930acb`、stability ledger `9a1df71ab2a0ed4a45f8e43d16381c408b26e57f`を確認。商業P217 `d6fe74fc72e761c7c85b770eb353c217e019e497`の3文書blobをsource cutoffとして記録。P210 FINAL表のcutoff混在はP211でも未訂正。CORE P217のP209商業ref誤記は後着CORE P218で訂正済みだが、HQ独立再検証は未取得。P211の文書集約は業務原票確認ではない。
