@@ -2155,3 +2155,60 @@ Git文書・ref/path/blob・返却文書の取得範囲と未取得表現を照�
 B16・商業・COREが上記開始時tipからさらに進んでいたため、追加ref/path/blobのみ照合し、本文は未検証として区別する。B16 `784b8ae64d5e1b04b12a6b3d18708d9fc19958a4`（parent `c4796f0f179e395df457690260f6e04dbce11664`）の`codex/returns/businesses-16-50.md` blobは`d0df0520e394fb972395cb9534bca252e6378c4b`。商業 `c883927b0cdc93fe2db759e533a03393e761e53f`（parent `44a61668764ab89cb3034f887efd04b19dddc4b7`）はmain `codex/returns/commercial-execution.md` blob `1b9f3d842c58c1d25778b51335f1e5226d06dcc4`、handoff `codex/returns/commercial-owner-handoff.md` blob `bdd6a65a578f3556e7639f1cdebb5cc208b1af7c`、division `divisions/commercial-execution.md` blob `e58fa71e325b1cc2c02fad8974ae340569ecfd38`。CORE `db4fc0ed34d480e3fb602f8831e85dfb547caa50`（parent `6b349b2e65b50c28d21a05451917491bdb3b9755`）の`codex/returns/core.md` blobは`e7e4dc9909c5adffb907c01f739dfccd0a4ea4b7`。本巡回の本文検証範囲に含めず、P181集約への反映も未確認。
 
 **やりのこしたことは？** 上記3追加tipの本文検証とbuild-out P181集約の到着・照合が残る。前段に記録した原票・未取得項目も未解決。
+
+## 巡回179独立検証 — 部門返却と構築巡回181集約（2026-12-03 JST）
+
+### 開始時の全branch実測・cutoff
+
+開始時に`git ls-remote --heads origin`で全branch headを実測し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`で全branchを取得した。対象の開始時先端はHQ `9a1f3c609e3b085eb85665c278cc26b940c357dd`、build-out `da895f12bde0ff6de6e8c6f56951baa55d2a7790`、B1 `dbb1d6df6d37cb4621c5c0ee46ab65a29942352b`、B16 `784b8ae64d5e1b04b12a6b3d18708d9fc19958a4`、B51 `51bc45936505c9c26994987cb3827931ef398783`、commercial `c883927b0cdc93fe2db759e533a03393e761e53f`、CORE `db4fc0ed34d480e3fb602f8831e85dfb547caa50`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。B51の開始時実測は指示に記された`0dc48ad…`より進んだP182 tipであり、実測を正とした。
+
+構築P181 `da895f12…`は開始時に到着済み。FINAL-v2の該当見出しは「巡回181依頼 — 最終再測定後の先端補正」であり、巡回181更新後の最終ref表・push後到着表を含む。記載をひとまとめにせず、それぞれのcutoffを照合した。
+
+### 読了資料とblob
+
+| 資料 | 実測commit / path / blob |
+|---|---|
+| build-out P181 | `da895f12bde0ff6de6e8c6f56951baa55d2a7790` / `codex/returns/build-out/FINAL-v2.md` / `6ec077c0429713784622e2b83bc0ad1b4b3cbceb` |
+| build-out checklist | 同commit / `codex/returns/build-out/checklist-proposal.md` / `e89f695477d4306a4ee61d1af8a7ef2776cf5589` |
+| build-out jobs dossier | 同commit / `codex/returns/build-out/jobs-dossier.md` / `638f2ae0bf0b08d1871f2446118b52295122a14b` |
+| build-out session registry | 同commit / `codex/sessions/registry.md` / `59b58aefcddd0a7d25ff9c8482d6625e32213be2` |
+| build-out stability ledger | 同commit / `operations/stability-ledger.md` / `c0d2f6779d6bde9023739c12be32825a0312ebad` |
+| B1 P181 | `dbb1d6df6d37cb4621c5c0ee46ab65a29942352b` / `codex/returns/businesses-1-15.md` / `d0a50d32c66b2dbae7039031a74233a95245d587` |
+| B16 P182 | `784b8ae64d5e1b04b12a6b3d18708d9fc19958a4` / `codex/returns/businesses-16-50.md` / `d0df0520e394fb972395cb9534bca252e6378c4b` |
+| B51 P182 latest | `51bc45936505c9c26994987cb3827931ef398783` / `codex/returns/businesses-51-100-patrol182.md` / `c40ecdd354fefdf0ce2b58ecf36a2a77a32199a0` |
+| Commercial P183 | `c883927b0cdc93fe2db759e533a03393e761e53f` / `codex/returns/commercial-execution.md` / `1b9f3d842c58c1d25778b51335f1e5226d06dcc4`; `codex/returns/commercial-owner-handoff.md` / `bdd6a65a578f3556e7639f1cdebb5cc208b1af7c`; `divisions/commercial-execution.md` / `e58fa71e325b1cc2c02fad8974ae340569ecfd38` |
+| CORE P183 | `db4fc0ed34d480e3fb602f8831e85dfb547caa50` / `codex/returns/core.md` / `e7e4dc9909c5adffb907c01f739dfccd0a4ea4b7` |
+
+### 原典照合
+
+build-out P181のFINAL-v2本文と最終ref補正節、checklist proposal、registryを実読した。集約はB1 P181、B16 P182、商業P183、CORE P183の先端・path/blobを表に記載し、その値は各remote treeと一致する。B51については、表のP181最小要旨`0dc48ad…` / `businesses-51-100-patrol181.md` blob `9963171892960c6e23093d9a13e1374e602cd6bb`を記録し、さらに最終確認後に到着したP182 `51bc459…` / `businesses-51-100-patrol182.md` blob `c40ecdd…`を別節に記録する。P182本文とblobも実treeで確認した。フル40桁blobはbuild-outのFINAL-v2/checklist/registry間で一致し、短縮blob表記の残存は今回の該当箇所で認めなかった。
+
+各部門の追加本文を実読した。B1 P181はB04/B06の現owner/claim、注文から受領までの業務原票、job全履歴/receipt/audit、CMD1020全ACK・検索証跡を未取得と記載。B16 P182は特別5件のcurrent row/key・named owner/claim・writer/受付/decision原票を未取得とし、取得経路を役割ベースで説明。B51 P182最小要旨はB63/B86/B96/B97/B73/item08の原票・現owner/claim・受入証跡を未取得とし、巡回178本文と拒否イベントを未取得/未独立確認と記載。Commercial P183は正規tracker・custodian・期間付き担当・公式照合日の未取得と未送信照会文案を記録。CORE P183はWindows原票11群未取得、CMD1020 `BLOCKED`を維持する。これらの記述は文書内容の確認であり、業務原票や実画面を独自取得したものではない。
+
+P181集約の「最終ref再照合」では、HQ P178、B16 P182、Commercial/CORE P183、B1 P181、B51 P181を異なる到着時点として分け、後着B51 P182を追加登録している。この記録と実tree上のtip/path/blobは一致する。したがって、今回の集約は開始時に未着ではなく取得済みであり、依頼SHAの実物とも一致した。ただし集約本文の自己申告やjob peek記録を、業務状態の独立証拠とはしない。Checklist proposalは判定変更/PASS格上げなしを記録。jobs dossier/stability ledgerのread-only/latest-only記載は文書として読み、今回job管理画面、receipt、settings audit、recipient側記録にはアクセスしていない。
+
+### 未取得・判定
+
+Git文書・ref/path/blob・記載範囲の照合結果であり、業務原票の検証ではない。現owner/claim・各業務原票、Windows原票11群、job全履歴・設定監査・配信receipt・宛先側重複照合、商業tracker/実担当/最新照合日、7日安定記録、clarify項目4訂正commit、B51 P178本文とpush拒否イベントは未取得または未確認。判定変更/PASS格上げなし。STOP/HOLD50維持、対外送信なし、jobの変更・新設・再有効化なし。
+
+**やりのこしたことは？** 上記の未取得原票・監査資料の取得と照合が残る。B51 P178本文および拒否イベント、clarify項目4の訂正commit、7日連続安定記録も未確認。
+
+### 作業中の再測定で到着した後続tip（開始cutoff後・本文未検証）
+
+push前に全branchを再fetchしたところ、build-outと4部門が開始時から進んでいた。以下は親・path/blob metadataのみ記録し、本文は今回未読で、独立検証結果に加えない。
+
+| 対象 | 後着tip / parent | path / blob |
+|---|---|---|
+| build-out次集約 | `a6e297c3239dd8577b657a2b5c25d9d44469399d` / `da895f12bde0ff6de6e8c6f56951baa55d2a7790` | `codex/returns/build-out/FINAL-v2.md` / `63b8aa8a8dfc1a30054ea8a15d27ec0f9334a263`; `codex/returns/build-out/checklist-proposal.md` / `7c767c2bf93286d193653675a2e226d2f6d4ba74`; `codex/returns/build-out/jobs-dossier.md` / `4b0e59adf19e3d1a9fb42746aa42fdb87865d91c`; `codex/sessions/registry.md` / `9e837b797c39cf4c96bc8a5fbdce571e53a45ed9`; `operations/stability-ledger.md` / `9ddd97a18200a6f82db0fd2f002cf8501bb609e1` |
+| B1–15 next tip | `26523dda1eab1929e9c3d8aef80554dc392d648a` / `dbb1d6df6d37cb4621c5c0ee46ab65a29942352b` | `codex/returns/businesses-1-15.md` / `e2fde8cd7132f2bb21a679a48acb6a1a0b3d6ca5` |
+| B16–50 next tip | `288aaa0964fef579223faf2e096f4c153e7e2511` / `784b8ae64d5e1b04b12a6b3d18708d9fc19958a4` | `codex/returns/businesses-16-50.md` / `211d772d72f2f4b46af93f42581bd005d7436d58` |
+| Commercial next tip | `9ec75e2cff26f0c1da1b250863985ad119249216` / `c883927b0cdc93fe2db759e533a03393e761e53f` | main `codex/returns/commercial-execution.md` / `864fc7441d5e1a4d9a739cd21e10ea01bd04195d`; handoff `codex/returns/commercial-owner-handoff.md` / `52f8d1701dc4111713a098b0b5129c5a6ab39f8e`; division `divisions/commercial-execution.md` / `1c0c2bc2c57d6f0e4fc856ef61e7daf5f2611291` |
+| CORE next tip | `5c6065f13b08409bf4767ecc2e02e4a03e6e826d` / `db4fc0ed34d480e3fb602f8831e85dfb547caa50` | `codex/returns/core.md` / `62f47aecf87d19aaa3cbed1ae0a6b0a668675406` |
+
+**やりのこしたことは？** 上記後着tip群の本文とbuild-out P182集約の独立検証が残る。前節に列記した未取得の業務原票・claim・Windows/job/商業/安定/clarify資料も未解決。
+
+### push前に確認した追加後着 — B51 P183（本文未検証）
+
+最終ref確認中に事業51–100がP182 `51bc45936505c9c26994987cb3827931ef398783`からP183 `54f91bc1c272cd6a72e0e420fb2480dd5f9c41d3`へ進んだ。親はP182で、新規pathは`codex/returns/businesses-51-100-patrol183.md`、blob `b28ae2c92a79cae748cbd799a8f161c8a7ff828d`。このtipは巡回179の本文検証対象外、本文未読。build-out P181への反映も未確認。
+
+**やりのこしたことは？** B51 P183本文の検証とbuild-out後続集約への反映確認が残る。前記の未取得項目も継続。
