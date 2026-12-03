@@ -6921,3 +6921,46 @@ P210 cutoff表は引き続き**訂正要・未解消**。HQ246、Build238およ�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。ジョブ・モデル・設定変更なし。未取得情報・実名・locatorは推測で補っていない。
 
 **やりのこしたことは？** 上記の原票とowner/custodian情報のread-only取得・照合、P210 cutoff不一致を解く訂正原典の取得、HQ247・Build239の到着後の本文確認、Build238 cutoff後のP256収載確認。
+
+## 巡回258 — HQ247・Build239の実読と未取得事項の更新
+
+### 開始時実測・取得
+
+開始時に`git ls-remote origin`で先端を測定し、その後fetchした。自部門ref `codex/businesses-1-15-return` は `1b5af65f507c391a0d013964401d3517accf7d0d`で、開始時HEADと一致。関係refはHQ `0da8b7d8aa47f07c87f39ab3bbe4c65aef10a008`、Build `593d9025d29140ac08e6eaf36ee848954d807f2d`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。そのほかB16 `ac1da88ceb0fe30aca4545591ebe066537e75655`、B51–100代替 `eca1e7210d9c508461202a73217b9b1f3bb3fedf`、商業 `c6db41cc04a42f235448505933e082061e244d31`、CORE `216e5cfd285f8de80d1b4801c3f82a1dcfa55ff3`を実測した。fetchは成功。HQ247・Build239は開始時refに存在し本文を実読したため未着扱いにしない。別画面の完了表示とは区別する。
+
+作業前にGit identity `LPアトリエハマ <lpatorieham@gmail.com>`を設定し、直前commitのauthor/committerを確認した。
+
+### HQ247検証と自部門P257
+
+HQ247検証commit `0da8b7d8aa47f07c87f39ab3bbe4c65aef10a008`（parent `e4af1017b1cb374f32a7666ce83aeb41ab80b1ee`、subject `Record patrol 247 independent verification`）の`codex/returns/hq.md` blob `90b657e90b2a4a847dc52bb07bf2d3db0997b094`を実読した。HQ247は、P245/P246検証本文とBuild238、部門返却のGit文書・path/blobを照合している。HQ247の後着ref記録では、自部門P257 `1b5af65f507c391a0d013964401d3517accf7d0d`（親P256 `d76df76684c0aaa4965f52994cb901e211b95e74`、`codex/returns/businesses-1-15.md` blob `0b8fa69e70b58c5ed0fa36b684c5a05a513ca20f`）を別cutoffで読み、P255までのHQ/Build cutoff、P256/P257の後続関係、P210未解消、業務原票・owner/claim未取得という記録を照合している。HQ247自身もP257をBuild238 cutoffに遡及して含めていない。
+
+### Build239集約とcutoff
+
+Build239 commit `593d9025d29140ac08e6eaf36ee848954d807f2d`（parent Build238 `fcf50d244b4419dbc648e6778d352134fd4df699`、subject `Aggregate patrol 239 HQ and department returns`）の`codex/returns/build-out/FINAL-v2.md` blob `a57425b4eb66ee18cedaccf17508b3bccbdd87e9`の巡回239節を実読した。更新5文書のblob:
+
+| path | blob SHA |
+|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `a57425b4eb66ee18cedaccf17508b3bccbdd87e9` |
+| `codex/returns/build-out/checklist-proposal.md` | `5ece33e50b715c499763b53c464d290387849c7c` |
+| `codex/returns/build-out/jobs-dossier.md` | `ede7fda220036b47d4d8a09ef7a8fe8d13e6bde8` |
+| `codex/sessions/registry.md` | `2e38811a88f36746789f71257212219903535876` |
+| `operations/stability-ledger.md` | `73a8d2ef855de7ef1d5e7be6d8e0623193669c25` |
+
+Build239開始cutoffはBuild238・HQ246・自部門P256。Build239はP257をcutoffに含めていない。Build239は、P238がB1 P256等を含む集約だったことと、P210不一致が未解消であることを記録している。Buildの表・job/stability文書に新たなjob画面観測、receipt、宛先側照合がない。判定据置・PASS格上げなし。Build集約は文書・Git参照の確認で、業務原票の取得・本番状態の証明ではない。
+
+### P210と継続未取得
+
+P210 cutoff表は引き続き**訂正要・未解消**で、訂正原典は未取得。Build239・HQ247の実読範囲にも訂正commitまたはscope・時刻付き権威原典は確認できず、時点差で解消したとは扱わない。表・判定は変更しない。
+
+今回、新しい業務原票、owner/claim、注文・提供・受領receipt、QA/受入記録は得ていない。次の情報を未取得のまま維持する。
+
+- **clarify項目4:** 作成者側訂正commitとprivate branch/repositoryの全inventory。取得先は返却作成者・private ref管理者。branch/tip一覧、path/blob、矛盾を解く訂正記録をread-onlyで照合する。
+- **B04/B06:** 現owner/claimと有効期間、注文・決済記録、提供artifact/version/hash、受領receipt・時刻、QA/受入。取得先は各正規注文・取引台帳、提供/受領記録、owner registerのcustodian。
+- **項目5:** 既存7 jobの全run/change履歴、delivery receipt、宛先側受信/適用/拒否event、settings audit。取得先は既存job管理者・宛先event audit管理者。今回job管理面peekなし。
+- **項目6:** 全ACK、全保存先/version inventory、検索scope・実施者の役割・時刻・検索完了記録。取得先は保存先およびACK台帳のcustodian。
+- **item08 B01–B15:** 各行の一次record ID/version/hash、正式locator、確認日、receipt、原票上custodian。取得先は各事業のcanonical record/portfolio管理者。
+- **P210:** 訂正commitまたはscope・時刻付きの権威監査原典。取得先はBuild表作成者/HQ記録管理者。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。ジョブ・モデル・設定変更なし。公開repoへ個人情報・顧客非公開情報を追加せず、未取得値を推測で埋めていない。
+
+**やりのこしたことは？** 上記の未取得原票・owner/custodian情報のread-only取得と照合、P210 cutoff不一致を解く訂正原典の取得、HQ247・Build239 cutoff後にあるP257のBuild次回集約への収載確認。
