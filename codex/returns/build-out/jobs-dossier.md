@@ -1583,3 +1583,9 @@ peek測定は21:49:54 JST頃。取得範囲は管理状態・scheduleと各job�
 ## 巡回238 — ジョブ観測の範囲
 
 本巡回はGit返却と文書cutoffの照合で、既存7件のjob管理面をpeekしていない。ID別現在状態/周期、当日run/結果、配信receipt、settings audit、独立重複照合に新しい実測なし。既存7件の過去記録を本日の実測として転記しない。取得するにはID別status/schedule、全run history（run ID・scheduled/start/end・status・business key）、Delivery detail（receipt ID・宛先event）、settings audit（actor/time/old/new）、同一business key/idempotency keyの宛先側event auditが必要。変更・新規作成・再有効化・改名・手動実行・再送なし。
+
+## 巡回239 — ジョブ観測なし
+
+本巡回はGit文書の読了・集約であり、既存7件のjob管理画面/APIを再確認していない。7件のID別状態・周期・当日発火/run結果、delivery receipt、settings audit、宛先側独立重複照合に新しい実測を追加しない。前回値を本日の観測に読み替えない。
+
+照合に必要な情報源は、既存各IDの管理詳細（status/enabled・schedule）、全run history（run ID・予定/開始/終了・status・payload/business key）、Delivery detail（receipt ID・宛先とaccepted/rejected event）、settings audit（actor/time/変更前後）、同一business key/idempotency keyで突合する宛先event audit。新規作成・再有効化・改名・変更・手動実行・再送なし。

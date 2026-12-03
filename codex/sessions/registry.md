@@ -2842,3 +2842,23 @@ HQ P245は指示文の観測時点では実行中/未着と伝達されたが、
 HQ P245 verifies P236 and P263文書/path/blob, while P255/P248/P254/P256 are newer department returns and are not represented as HQ-verified. B1 P255 corrects P254's P243-ref wording. P210 remains訂正要・未解消; no correction source/time-scope authority. Current claims/records, Windows11/CMD1020, job receipts/audits/dedup, tracker reconciliation date, and 7-day operational record remain uncollected. P245 and P263 Build inclusion requires future cutoff review. Details/closure sources in FINAL-v2 P238 section. No judgment changes/PASS upgrades. STOP/HOLD50, no external sends, no job/model/settings changes.
 
 Push前`ls-remote`ではBuild/HQ/B1/B16/B51代替/商業/CORE/featがすべて開始時先端から不変。P238時点で後着SHA-onlyのref前進は観測していない。
+
+## 巡回239 登録（2026-12-03 JST）
+
+開始時`ls-remote`後にfetchしたref: Build P238 `fcf50d244b4419dbc648e6778d352134fd4df699`、HQ P246 `e4af1017b1cb374f32a7666ce83aeb41ab80b1ee`、B1 P256 `d76df76684c0aaa4965f52994cb901e211b95e74`、B16 P249 `ac1da88ceb0fe30aca4545591ebe066537e75655`、B51–100代替P264 `eca1e7210d9c508461202a73217b9b1f3bb3fedf`、商業P255 `c6db41cc04a42f235448505933e082061e244d31`、CORE P257 `216e5cfd285f8de80d1b4801c3f82a1dcfa55ff3`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。
+
+| 返却 | 読了path — blob SHA | cutoff上の扱い |
+|---|---|---|
+| HQ P246 | `codex/returns/hq.md` — `6af45b6e0a68f4e1f5266cdda38b967179725298` | P245検証本文・Build237/238・部門文書のGit参照照合。業務原票確認ではない。 |
+| Build P238 | FINAL-v2 `5a710fb2400098310b83e51394efadac2f50a831`; checklist `961338d66be9a0b810d03984622422a8c71a0308`; jobs `5b1769191b4104dc992fb85e168b5bac2d4bcb36`; registry `1ef641f63a1380ede4f16e34d0e9d9e34d358e25`; stability `e02e4340407dda2bce30fc20ca355666d3954950` | P237の親。Git本文は到着・読了、画面完了報告は独立未確認。 |
+| B1 P256 | `businesses-1-15.md` — `a2ae1e9da5a45301d65f62eea614a5b8a52f0745` | 本文読了。 |
+| B16 P249 | `businesses-16-50.md` — `426e73a4d89be3a1a99f9cef7b4916ad049e05f1` | 本文読了。P248 `3e42889bfdadb412cddd313617bd032bb3423534`が直接親で、P249本文に完全SHA/parent/blobが記載される。 |
+| B51–100代替P264 | `businesses-51-100-patrol264.md` — `cc4201d2dfa221b8ce6dc0c39b7d372e66067f6d` | 最小要旨本文読了。元レーンは未取得・未着。 |
+| 商業P255 | execution `870c2d710a4b0e0ee7d35b8c4db8ff2cf2243415`; owner-handoff `a3a179002e90c62324e4478544f1f6db3e5a4e46`; division `07f1d368cc378c6f71c98beca2531c908d7a19c6` | 3 path読了。tracker/custodian/claim/最新照合日原票未取得。 |
+| CORE P257 | `core.md` — `c64328f40eb2634e1454406b023e94bc53ba448b` | 本文読了。Windows原票11群/CMD1020証跡未取得、BLOCKED維持。 |
+
+履歴再照合: Build P237 `d76b8153e739554169ca007d436b9ec8a52fdd00`は実在し、Build P238の直接親。P237 FINAL-v2本文とB1 P256本文が完全SHAを一致して参照。B16 P248 `3e42889bfdadb412cddd313617bd032bb3423534`は実在し、P249の直接親かつ本文に完全SHA/blob記載。P238 Build cutoffにP248を含む。HQ P245 cutoffはB16 P247まででP248は含まず、HQ検証済みではない。
+
+P210 cutoff表不一致は訂正要・未解消。訂正commitも時点差説明の権威原典も未取得。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。現owner/claim・原票、元B51レーン、Windows原票11群、job receipt/settings audit/独立重複照合、商業tracker/最新照合日、7日安定記録は未取得。詳細と各項目を閉じる情報源はFINAL-v2巡回239節。
+
+巡回239本文照合後の`ls-remote`ではBuild/HQ/featは開始値から不変。部門refsはB1 `1b5af65f507c391a0d013964401d3517accf7d0d`、B16 `8b86187e97dd1e853a86778c58622724bb82fdbe`、B51–100 `e3985f8dae24a5692089a517bea98baade707eb5`、commercial `de21137bb5b61bad7af5fa51ef1883e5911254a1`、CORE `f125949f971299faab18495280bcc180432262e8`へ前進。後着refはSHAのみ観測し本文未読のため本集約cutoffに含めず、巡回番号・完了状態も付していない。

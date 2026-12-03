@@ -976,3 +976,13 @@ B1 P254返却には「HQ P243検証が開始時refに見当たらない」との
 参照本体 `feat/initial-handover-index` @ `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。HQ P245本文commit `20935dd141b58e6ffe6a5f3d096a68faf39efcb8`（`codex/returns/hq.md` blob `de9e53a5f8e1bdba070d3f5668f5d0dd0a5c1043`）と、部門B1 P255/B16 P248/B51代替P263/商業P254/CORE P256の本文path/blobを確認。指示文時点で未着とされたHQ245は、実測開始時のtip `8fee2f1fece30e09ffdd13a961f7260320afb833`に本文commitが含まれており、後着として実読した。HQ P245のcutoff後に到着した部門返却をHQ検証済みとは扱わない。
 
 本体判定に同期し、判定変更0件・PASS格上げ0件。本体は変更していない。P210 cutoff不一致は訂正要・未解消、訂正原典も独立時点差原典も未取得。現claim/原票、Windows11群/CMD1020、job receipt/settings audit/重複、商業tracker/日付、7日安定記録も未取得。STOP/HOLD50維持。詳細・閉じる情報源はFINAL-v2巡回238節。
+
+## 巡回239同期（現行本体判定据置）
+
+参照本体 `feat/initial-handover-index` @ `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。HQ P246 `e4af1017b1cb374f32a7666ce83aeb41ab80b1ee`（`hq.md` blob `6af45b6e0a68f4e1f5266cdda38b967179725298`）、B1 P256 `d76df76684c0aaa4965f52994cb901e211b95e74`、B16 P249 `ac1da88ceb0fe30aca4545591ebe066537e75655`、B51–100代替P264 `eca1e7210d9c508461202a73217b9b1f3bb3fedf`、商業P255 `c6db41cc04a42f235448505933e082061e244d31`、CORE P257 `216e5cfd285f8de80d1b4801c3f82a1dcfa55ff3`を実読し、FINAL-v2巡回239表に各path/blobを記録した。Build P238 `fcf50d244b4419dbc648e6778d352134fd4df699`も実読。Build文書への収載・HQのGit参照照合を業務原票の確認と同一視しない。
+
+Build P237 `d76b8153e739554169ca007d436b9ec8a52fdd00`の実在と親子関係をB1 P256本文・P237 FINAL-v2本文で照合した。B16 P248 `3e42889bfdadb412cddd313617bd032bb3423534`はP249の直接親・本文に記録された中間先端で、P238 Build cutoffに含まれるが、HQ P245 cutoffには含まれない。
+
+20項目の提案状態はfeat本体の判定に同期して据置き。変更0件、PASS格上げ0件。本体checklistは変更していない。P210 cutoff不一致は訂正要・未解消で、訂正commit・権威ある時点差原典とも未取得。STOP/HOLD50維持。現claim/業務原票、元B51–100レーン、Windows原票11群/CMD1020証跡、job receipt/settings audit/独立重複照合、商業trackerの正規参照先と最新照合日、7日安定記録も未取得。閉じる情報源はFINAL-v2巡回239節。
+
+読了後のref再測定でB1/B16/B51–100/商業/COREの各refが開始値から前進していたため、これらはSHAのみ記録し、本提案の読了cutoff外・未読として区別した。提案判定は変更せず、PASS格上げなし。
