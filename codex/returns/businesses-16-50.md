@@ -3205,3 +3205,64 @@ Driveで5件別にcurrent row/key・owner/claimと業務記録を検索した。
 STOP/HOLD50維持。判定変更/PASS格上げなし。対外送信・応募・投稿・納品なし。定期jobの変更・新設・再有効化・実行・再送なし。
 
 **やりのこしたことは？** B20/B35/B44/B41/B45ごとのcurrent row/key・named owner/claim locatorと、B20本番writer/append監査、B35/B44受付I/O/receipt、B41/B45状態判断・移管の原票取得・照合が残る。P194返却はHQ189・構築192のcutoff外で、後続の独立検証も未了。
+
+## 2026-12-03 JST — 本部巡回196（HQ190検証・構築192 cutoff・原票経路再確認）
+
+### 開始時の全branch実測・fetch
+
+開始時に`git ls-remote --heads origin`で全10 branchを実測後、`git fetch origin`を行った。通常fetchでは指定remote-tracking refsが更新されなかったため、HQ・構築・自部門のrefspecを明示fetchし、改めて先端を測定した。開始時と再測定で先端に変化はなかった。
+
+| branch | 開始時・再測定SHA |
+|---|---|
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `codex/build-out` | `4a8fe37eee798ba40b0e1b4adaf86227f3aaa9b7` |
+| `codex/businesses-1-15-return` | `7e1cc660d85c79533c037fd7442459b09c9ce6cb` |
+| `codex/businesses-16-50-return` | `8be9dff93d81263adc71cb18e1a75bdc099d4bf1` |
+| `codex/businesses-51-100-return` | `ef4866ef3945067cde55ddce1ea99f0d7ed9f72e` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `codex/commercial-return` | `125a45cfc013bc3cda9307eb0a608d3c71915a08` |
+| `codex/core-return` | `77dcb8b14ab157c098384d82ed55ceaeda267b37` |
+| `codex/hq-return` | `a87beea7652b27aa054b7df2f163a6c9d343ef5a` |
+
+構築193は開始時に未着で、明示fetch後の再測定でも先端は構築192 `4a8fe37…`のまま。よって構築193は未着・未読として扱い、後着内容を今回の照合範囲へ含めない。
+
+### HQ190と構築192/193の文書cutoff
+
+| 資料 | 実読した版 | 自部門について確認した範囲 |
+|---|---|---|
+| HQ190 | `codex/hq-return` `a87beea7652b27aa054b7df2f163a6c9d343ef5a`、`codex/returns/hq.md` blob `c8cbd5ab9e41c932cb8c160d241b8dc4882e893e`。親HQ189 `a0e1208d2639137816a56473a031cc4557b60892`。 | 巡回190節の比較表を実読。B16 P194 `a46e3fbfe4588f1e068d373d98533a1f5464b4fb` /返却blob `96bcec7058ba945a0b17d0676d468cb0143949db`が文書照合対象として記録され、特別5件のcurrent row/key・named owner/claim・writer/受付/判断原票は未取得と整理されている。これはP194返却文書の検証であり業務原票の照合ではない。 |
+| 構築192 | `codex/build-out` `4a8fe37eee798ba40b0e1b4adaf86227f3aaa9b7`、`codex/returns/build-out/FINAL-v2.md` blob `0d6a6f234153a0550d247d562ec18b309fa6a6b1`。 | 本文の巡回192集約表を実読。B16 P193 `bcc1170e98d72cc80c94f8be9529d0deaf1f0974` /blob `c04a066c39565ed5adee106d3ccab731344bf438`までがcutoff。P194 `a46e3fb…`と本返却P195 `8be9dff…`はcutoff後で未集約。 |
+| 構築193 | 開始時・fetch後の`codex/build-out`先端は上記構築192のまま。 | 指示対象P193集約は未着・未読。HQ190文書の見出しに「構築193集約」とあるが、同節の開始時tip・本文表・P193未着の記載はいずれも構築192。タイトルと本文の差を残し、構築193を読了したとは扱わない。 |
+| 自部門最新P195 | `codex/businesses-16-50-return` `8be9dff93d81263adc71cb18e1a75bdc099d4bf1`、`codex/returns/businesses-16-50.md` blob `2c1c0d2ea1873df2dc29ed6a1da48d421ef18ba2`。 | P195の追加節を実読。HQ190の対象であるP194より後着。P195返却文書はHQ190・構築192のいずれにも含まれない。 |
+
+HQ189ではP193までが対象で、その後着P194は今回のHQ190で文書照合対象となった。構築192はP193までを集約し、P194/P195は後着である。どのcutoffもcurrent business row・named owner/claimの業務記録を確認したことにはならない。
+
+### 特別5件の原票探索・取得先の具体化
+
+Driveで5件別にcurrent row/key・owner/claimおよび業務記録を再検索した。B20検索の結果はHQ master delta v42のメタデータ1件のみ、B35/B44/B41/B45は今回の検索条件で結果なし。v42本文取得は応答が大きく切り詰められたため全文確認できず、現行row/keyやowner/claimを補う根拠にはしない。検索結果なしはDrive全体の不存在を意味しない。
+
+| 事業 | 必要な現行原票 | 取得依頼先の役割・次の経路 | 状態 |
+|---|---|---|---|
+| B20 | current row ID/event key・更新時刻・owner/claim locator。本番writerのrepo/ref/path/commit、稼働API・tab/range・guard・actor、同一keyの本番append/update audit ID・時刻・結果。 | 正規status/claim台帳custodianからlocatorと登録ownerを取得→ownerが示すwriter/配備責任者から稼働版と実行根拠を取得→Sheets監査custodianから同一keyのappend履歴を取得。 | 現行row/key、named owner/claim、本番writer、監査は未取得。v76は匿名非本番QAで本番writerの証拠にしない。 |
+| B35 | B35固有current row/event key・更新時刻・owner/claim locator、受付request/input schemaと版、output/destination、receipt ID/時刻、retry/correction/cancel履歴。 | 正規claim台帳custodianからB35 locator/ownerを取得→登録ownerが示すB35受付/配信記録custodianから同一keyのinput/request、output、receipt、再処理履歴を取得。 | row/key、named owner/claim、受付I/O・receipt未取得。 |
+| B44 | B44固有current row/event key・更新時刻・owner/claim locator、受付request/input schemaと版、output/destination、receipt ID/時刻、retry/correction/cancel履歴。 | 正規claim台帳custodianからB44 locator/ownerを取得→B44受付/配信記録custodianから同一keyのrequest/input、output、receipt、再処理履歴を取得。B35で代用しない。 | row/key、named owner/claim、受付I/O・receipt未取得。 |
+| B41 | current status/claim row/key・更新時刻・named owner、権限者decision ID/date/criteria/理由・根拠原票・正式通知・変更履歴。移管時は送出/受入claimとacceptance。 | 正規status/claim台帳custodianからlocator/owner→権限あるdecision holderから該当IDの判断・通知・履歴→移管記録custodianから送出/受入/受領証跡を取得。 | 終了・脱落・継続のいずれも未判定。状態・移管原票未取得。 |
+| B45 | B45固有current status/claim row/key・更新時刻・named owner、権限者decision ID/date/criteria/理由・根拠原票・正式通知・変更履歴。移管時はB45の送出/受入claimとacceptance。 | 正規status/claim台帳custodianからB45 locator/owner→権限あるdecision holder・移管記録custodianからB45固有の判断・通知・移管証跡を取得。B41で代用しない。 | 終了・脱落・継続のいずれも未判定。状態・移管原票未取得。 |
+
+role名は取得順序を示し、実名のnamed owner/claimを取得した意味ではない。顧客/個人情報は公開repoへ転載しない。請求文面の送信・外部連絡はしていない。
+
+### 境界・残件
+
+STOP/HOLD50維持。判定変更/PASS格上げなし。対外送信・応募・投稿・納品なし。定期jobの変更・新設・再有効化・実行・再送なし。
+
+### push前に再測定した後着ref（cutoff外・本文未読）
+
+差分確認後の`git ls-remote --heads origin`では、開始時からHQと事業51–100の先端が更新されていた。以下はSHAのみの観測で、fetch・本文/path/blob読了はしていないため、P196の検証対象や内容の根拠に含めない。
+
+| branch | 開始時tip | push前再測定 | 扱い |
+|---|---|---|---|
+| `codex/hq-return` | `a87beea7652b27aa054b7df2f163a6c9d343ef5a` | `b962f25e14f06c66ff886073f4145f8110969e88` | 後着・未fetch・未読 |
+| `codex/businesses-51-100-return` | `ef4866ef3945067cde55ddce1ea99f0d7ed9f72e` | `f88f993b8c348ed8e2295fbb25bac4c3cf2b28c5` | 後着・未fetch・未読 |
+
+**やりのこしたことは？** B20/B35/B44/B41/B45ごとのcurrent row/key・named owner/claimと、本番writer/append監査、受付I/O/receipt、状態判断/移管の原票取得・照合が残る。構築193集約は開始時未着・未読。P195返却はHQ190/構築192のcutoff後で、次の独立検証も未了。再測定で見つけたHQおよびB51の後着本文も未読。
