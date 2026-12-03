@@ -3997,3 +3997,51 @@ Gitのローカルidentityは`LPアトリエハマ <lpatorieham@gmail.com>`。�
 責任ロールは特定できた取得先であり、実名の現任者を示さない。照会文は送っていない。顧客・個人・案件値、内部Drive ID/URL、認証情報は記載していない。判定変更・PASS格上げは行わず、STOP/HOLD50を維持する。対外送信・応募・投稿・納品、本番書込み、jobの変更・新規作成・再有効化・再送は行っていない。
 
 **やりのこしたことは？** B20/B35/B44/B41/B45それぞれの現行row/keyとnamed owner/claimを正規台帳custodianから取得し、B20本番writer・append監査、B35/B44受付I/O・receipt、B41/B45の状態判断・通知・移管acceptanceを同一keyで照合すること。構築203の出典・運用上の来歴も未確認。P209はHQ202の検証cutoffと構築204の集約cutoffより後であり、次回以降の照合対象。
+
+## 巡回210 — HQ/構築の到着cutoff再確認と特別5件の次段取り（2026-12-03 JST）
+
+### 開始時実測と到着状況
+
+最初に`git ls-remote --heads origin`と`git ls-remote origin HEAD`を実行し、対象refをすべて実測してから全branchをfetchした。接続・fetchエラーなし。開始時の実測値:
+
+| branch | 開始時tip |
+|---|---|
+| `main` / `HEAD` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `codex/hq-return` | `74e442a7dc7599c525a1793ebf63d89bab283855` |
+| `codex/build-out` | `2f45aae92df05550c5bc45033b8130f2e975c3a1` |
+| `codex/businesses-1-15-return` | `0e71609778d435663f08e607e98dfe3a0ef568f3` |
+| `codex/businesses-16-50-return` | `0a664bc32d85debfc8493c9bb652a1f080ccdd61` |
+| `codex/businesses-51-100-return` | `dce299512e2123d7c4f4984e27a35a41f6e1b505` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `codex/commercial-return` | `5c72597e7c8d1bd5c1b2dec027af067db73c711b` |
+| `codex/core-return` | `0b15d0a629801e0e0d724c8f08a04257aa353bcd` |
+
+HQ202 `74e442a7…`と構築204 `2f45aae9…`は既着で、前回P209の実読対象と同じ先端だったため再fetch・本文再読した。HQ203・構築205へのref前進は観測されず、それぞれの先端はHQ202/構築204のまま。したがって本cutoffではHQ203/構築205は未着・未読。指示上の送信予定を到着証跡とは扱わない。
+
+今回の作業開始時にローカルidentityを`LPアトリエハマ <lpatorieham@gmail.com>`へ設定。commit前に`git log -1 --format='%H%n%an <%ae>%n%cn <%ce>%s'`を確認し、P209先端`0a664bc32d85debfc8493c9bb652a1f080ccdd61`のauthor/committerが同identityであることを確認した。
+
+### 到着済み本文の再照合
+
+| 対象 | 本文・path/blob | 今回確認したcutoffと扱い |
+|---|---|---|
+| HQ202 | `codex/hq-return@74e442a7dc7599c525a1793ebf63d89bab283855`; `codex/returns/hq.md` blob `456769ce95335cb825ab2fe80bcb02d6f86725ab` | P202節を実読。B16–50の検証cutoffはP207 `dcf3cb0abfd8c69882e60100b1688ecf019ef3ff`。P208/P209はcutoff後。文書/Git参照の検証であって事業原票・現行owner/claimの検証ではない。|
+| 構築204 | `codex/build-out@2f45aae92df05550c5bc45033b8130f2e975c3a1`; `codex/returns/build-out/FINAL-v2.md` blob `9e9dc0710e82dab0b66c32b72a6bbe4d74d81fc3e` | P204節を実読。B16–50 P208 `30e1d2c7ddb991f28e8fb46b3df29b1fceb9fa9d`、返却path blob `4a424d1ccb0f5186d5b7adda421b8d8942d95387`が集約cutoff。P209/P210はcutoff後で未集約として扱う。|
+
+構築204のP203由来記述は、Git本文とcommit差分が`1c00052f…`をP203集約と記録することを確認できる範囲に限る。P203の実行画面・session完了報告など出典そのものは未取得で、出典・運用上の来歴は未確認のまま維持する。
+
+### 特別5件 — 未取得項目・持ち主・同一keyでの取得手順
+
+P209で記録した原票パックを再点検した。今回、新しい業務原票またはnamed owner/claimの証拠は得ていない。次に取得する項目と記録の持ち主を次のように固定する。下記は未取得原票の請求準備であり、照会・送信を実施した記録ではない。
+
+| 事業 | 未取得の記録と必要フィールド | 持ち主・取得順 | 照合上の条件 |
+|---|---|---|---|
+| B20 | current status/claim row、event key、更新時刻、named owner/claim locator。writerのrepo/ref/path/commit・配備先・実行主体・API/tab/range/guard。本番append/update audit ID・時刻・結果。 | ①status/claim台帳custodianがcurrent row/keyと登録locatorを提示。②その登録ownerまたはdeployment custodianが本番稼働writer・権限・実行記録を提示。③Sheets監査custodianが同じkeyのappend/update記録を提示。 | 匿名・非本番QA v76をwriter/本番appendの証拠にしない。writerとauditを同一current event keyで結ぶ。|
+| B35 | current claim row/key・更新時刻・named owner locator、受付request/inputとschema/version、output/destination、receipt ID/時刻、retry/correction/cancel・受入結果。 | ①claim台帳custodianがB35専用locatorと登録ownerを提示。②ownerが指定する受付/配信system custodianがrequestからreceipt・訂正/再処理・受入まで提示。 | B35固有keyでI/Oとreceiptを結ぶ。CORE indexやB44の記録で代用しない。|
+| B44 | current claim row/key・更新時刻・named owner locator、受付request/inputとschema/version、output/destination、receipt ID/時刻、retry/correction/cancel・受入結果。 | ①claim台帳custodianがB44専用locatorと登録ownerを提示。②B44 ownerが指定する受付/配信system custodianがB44の入出力・receipt・履歴を提示。 | B44固有keyで連結し、B35と別個の受付/receiptとして照合する。|
+| B41 | current status/claim row/key・登録owner、decision ID/date/authority/criteria/reason、根拠原票、正式通知/変更履歴。移管があれば送出claim・受入claim・acceptance/receipt。 | ①status/claim台帳custodianから現行row/keyとowner locator。②decision-log custodianまたは決裁権限者から決定・根拠・通知記録。③移管記録custodianから送出/受入claim・receipt。 | 「終了」「脱落」「継続」は決裁原票で決める。過去状態の記述だけでは判定しない。全記録を同じB41 keyで結ぶ。|
+| B45 | current status/claim row/key・登録owner、decision ID/date/authority/criteria/reason、根拠原票、正式通知/変更履歴。移管時のB45送出claim・受入claim・acceptance/receipt。 | ①status/claim台帳custodianからB45現行locator/owner。②decision-log custodianまたは決裁権限者から決定・根拠・通知。③移管記録custodianからB45の送受信claim・receipt。 | 「終了」「脱落」「継続」は決裁原票で決める。B41の判断や移管記録で代用しない。全記録を同じB45 keyで結ぶ。|
+
+Named person、current key、receipt、判定原票はいずれも未取得。ロール名はcustodianの役割を示すだけで現任者の実名を示さない。個人・顧客・案件の機微値やDrive内部ID/URLは記載しない。STOP/HOLD50維持。判定変更・PASS格上げなし。対外送信・照会文送信・応募・投稿・納品・本番書込みなし。job変更・新規作成・再有効化・再送なし。
+
+**やりのこしたことは？** HQ203・構築205がrefに到着後、本文とcutoffを実読して別途反映すること。特別5件それぞれの正規current row/key・named owner/claimを取得し、B20 writer/append監査、B35/B44受付I/O/receipt、B41/B45決定・通知・移管acceptanceを同一keyで確認すること。構築203のGit上のP203対応記録は存在するが、その実行画面・session出典は未確認のまま。
