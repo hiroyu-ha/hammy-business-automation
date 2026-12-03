@@ -7314,3 +7314,11 @@ HQ P263はBuild P252 `991396533b9cda9923f49de984002ba29cf52c60`を参照し、B1
 - 既存job全履歴・receipt・settings audit・宛先側結果・重複照合・7日安定記録、Windows原票11群・全ACK/issuer ACKを取得する。CMD1020は`BLOCKED`。
 - B16 P267のHQ検証・Build集約収載を次回cutoffで確認する。HQ P263はP266まで、Build P253はP265までの本文cutoff（P266はSHA-only）である。
 - 事業1–15画面完了状態と事業51–100元レーンref/本文を確認する。代替レーンでは補えない。
+
+### push後に到着した事業51–100代替P283（別cutoff）
+
+直前のpush後`git ls-remote`で代替レーンがP282 `3d9f4785bb8453e65da8999e9e33c773bd9c1d81`からP283 `96dccbfe07f7c93d905ce94a9f8d120c492c1edc`へ前進していたためfetchし、P283本文を実読した。P283のparentはP282、`codex/returns/businesses-51-100-patrol283.md` blobは`90e78bc042ea2c1f5ac2c0eeb84673a5fc609535`。
+
+P283はHQ P263・Build P253と代替P282の照合を記録し、B16 P267 `fa03045722240e776e4f5c20f0571449b9cef429`と後着追記 `a54d5f6f33495e8aef52133fa25713b0b0c7cb9f`のGit本文を読了したと報告する。併せて、5特別事業とitem08全50件の業務原票・現owner/claim・QA/受入は未取得、事業51–100元レーンの独立ref/本文も未取得と記載。これは代替レーン返却の本文記録であり、B16業務原票または元レーン返却の独立確認ではない。P283は本巡回後着の別cutoffとして扱う。
+
+**やりのこしたことは？** B16 P267の業務原票・実名owner/claim・receiptと特別5件の状態証跡、P210訂正原典、clarify項目4等の根拠資料、既存job/Windows/CMD1020の原票取得を継続する。B16 P267の次回HQ/Build収載を確認し、事業51–100元レーンのref/本文も取得する。
