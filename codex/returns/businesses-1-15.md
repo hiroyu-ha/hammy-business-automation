@@ -6531,3 +6531,48 @@ Build P228 `09d8b07a0be5d8380c89aa0f94e0fa487700204d`（parent `a65782c0b560b42a
 - P210 cutoff不一致を解く訂正原典を取得する。
 - HQ235検証とBuild P229集約は開始時未着・未読。後着時に本文とcutoffを実読する。
 - HQ P234の対象cutoffはB1 P246、Build P228の対象cutoffはB1 P245。今回のP247はどちらの本文cutoffにも含まれず、次回検証・集約の収載を確認する。
+
+## 巡回249 — HQ235・Build228・Drive原典の追補
+
+### 先端・完了照合
+
+開始時`git ls-remote`で自部門`fbab26e3dadd8dfa326edc79d2185e526aeaf619`、HQ `1f62259b90d59d7de7c2038382892ececc4f1bed`、Build `09d8b07a0be5d8380c89aa0f94e0fa487700204d`を実測してfetchした。P248先端は本部報告と一致し、parentは`b1c3fa87eb467bd42c65a1214aafd66f70a4d3af`、件名`Record patrol 248 HQ and build review`。P248末尾の完了本文を実読した。
+
+### HQ P235本文とpost-push note
+
+指定HQ先端`1f62259b90d59d7de7c2038382892ececc4f1bed`は検証本文ではなく、P235検証の後続ref note（subject `Record post-push patrol 235 ref advances`）。実検証commitは`f028d92f060e0ef3c4aa2e64c82a3f92aaf5ba88`、parent `bea6e19fb51a43558b58b5868a886f4b068c42fd`、`codex/returns/hq.md` blob `f235182050fffb3e397d45efbd4283ee13fe04cc`。P235本文の部門表はB1 P247を`b1c3fa87eb467bd42c65a1214aafd66f70a4d3af`、`codex/returns/businesses-1-15.md` blob `3aada5d53078c9fbccc2848ff4a4e6b6028a064a`として読了対象に記録している。P235はP247の文書・parent・参照関係を照合したが、業務原票、現在のowner/claim、注文・提供/受領receipt、QA/受入原票の新規取得を示していない。P235後続noteはP247からP248へのref前進をSHA-onlyで記録し、P248本文はP235 cutoff外。従ってP247はHQ P235の文書照合対象、P248は未検証。
+
+### Build P228 cutoff
+
+Build P228 `09d8b07a0be5d8380c89aa0f94e0fa487700204d`のFINAL-v2・checklist-proposal・jobs-dossierを実読。FINAL-v2 blob `ca4ff06e1a9b8b86b38f6e6afcf69e729552fd9a`のB1 cutoffはP245で、P246/P247/P248は未収載。checklist-proposal blob `f25cfa26a603e6ed74d1d51ba2ba1ed95fddd6cf`は判定据置き、PASS格上げなし。jobs-dossier blob `a3b6314dac8793b43ba3d910e1e7719c59db7fd1`は既存7 jobのlatest-run/result metadataのみ。delivery `unknown`で、全履歴・receipt・宛先event・settings audit・重複独立照合は未取得。P228は文書集約で原票受領/QAを証明しない。Build P229は開始時未着・未読。
+
+### Drive read-onlyで確認できた範囲
+
+Google DriveからHQ master v42（`20261128_1645_HQ_MASTER_DELTA_v42_E承認入力結合と取引受入`、更新時刻2026-12-03 12:00:35 UTC）を取得し、関連箇所を確認した。B04について、同masterはB04 v29参照資料を示し、過去の計測定義記録（impressionsとPVを別項目として扱う）を採用している一方、現行購入/売上は不明と記す。これは過去データ定義の確認で、現在の注文・決済・現owner/claim・提供・受領receipt・QA/受入をつなぐ原票ではない。B04 v29文書（`20261128_0345_HQ_MASTER_DELTA_v29_B04私的採用候補`）もread-onlyで取得したが、現行取引の受入証拠としては扱わない。
+
+B06について、v42 masterは旧導線・過去取引・以前のQA記録への参照を含むが、それを現在の購入・提供・受領や現owner/claimの証明に使えない。関連する`20261128_1020_B06_LIVE_ACCEPTANCE_v81.md`（更新時刻2026-11-28 01:19:46 UTC）もread-onlyで確認した。これは先行する導線/受入記録で、今回必要なcurrent claimと注文から受領までのreceipt IDを確認できなかった。したがってB04/B06とも、現在の注文/決済、owner/claim有効期間、提供artifact version、受領receipt、QA/acceptanceを一連で確定できる状態ではない。
+
+item08 B01–B15の正規row locator、各行の最新確認日・receipt・原典custodianを含む一覧は今回のDrive実読では取得できなかった。検索で見つかった`20261130_0216_COMMON_MASTER_INDEX_v79_openrange.md`は名称・内容上16–50用の索引で、B01–B15のlocatorとして流用しない。個別の正規row locatorと全15件の原典照合は引き続き未取得。Drive内の実名・購入者情報・金額・非公開ID/URLは公開返却へ転記していない。
+
+### 未取得を残す個別取得単位
+
+| 対象 | 必要な持ち主の役割とread-only経路 | 閉じるための照合項目 | 今回の状態 |
+|---|---|---|---|
+| clarify項目4 | 文書作成者から訂正commit、private repository管理者/保管者から全ref inventory。許可済みGit refs/history/APIをread-only参照。 | repo/ref名・tip SHA・観測時刻・parent・path/blob/diff。本文の「未取得なし」と末尾未取得リストの不一致を解消。 | 訂正commit・inventoryとも未取得。|
+| B04 | B04注文/決済台帳、現owner/claim台帳、提供/受領ログ、QA/受入記録の各管理者から、B04正規master/原システムをread-only参照。 | 現行order/transaction ID、決済/返金状態・時刻、owner/claim有効期間、artifact version/hash、delivery/receipt ID・受領時刻、QA/acceptance IDと結果。 | 歴史的な計測定義は確認。現行取引と一連の受入原票は未取得。|
+| B06 | B06注文/決済台帳、現owner/claim管理者、提供/受領ログ保管者、QA/受入記録管理者からB06正規原システムをread-only参照。 | B06固有order/transaction ID、決済状態、claim有効期間、提供artifact/version、receiptと受領時刻、現行QA/acceptance ID・結果。 | 先行導線/受入資料を確認。現行取引・claim・receipt一式は未取得。|
+| 項目5 | 既存7 exact job IDの管理者、run/delivery履歴保管者、宛先側event監査者。 | 全run/change ID・時刻/status、stable business ID/idempotency key、delivery receipt ID、受信/適用/拒否event、settings差分。 | latest metadata以外未取得。job操作なし。|
+| 項目6 | ACK/保存先管理者と検索実施者から全保存先一覧・全ACK・検索完了記録をread-only取得。 | ACK ID/hash、query/scope、対象先と一覧version、実施役割/時刻、結果件数、未検索先。 | 未取得。|
+| item08 B01–B15 | HQ master管理者と各行の原票保管者からmaster history・正式row locator・一次原票/receiptをread-only取得。 | 事業ID、source row ID、version/hash、locator、確認日、receipt ID、原票上のcustodian。 | 全15件の完全な一覧と原票照合は未取得。|
+| P210 cutoff | 表作成者/ref管理者と独立監査ログ保管者。 | 訂正commitまたは独立時刻付き原典でcutoff時刻、ref/SHA、parent/diff、監査時刻を照合。 | 原典なし・未解消。|
+
+公開repoには顧客/個人の非公開情報、Driveの非公開ID/URLを記載していない。実名custodian・canonical locatorは公開返却上未記載で、役割から推測しない。対外照会・送信なし。STOP・HOLD50維持、判定変更・PASS格上げなし、設定/model/job変更なし。
+
+### やりのこしたことは？
+
+- clarify項目4の訂正commitとprivate branch inventoryを取得・照合する。
+- B04/B06の現行注文・決済、owner/claim、提供から受領までのreceipt、現行QA/受入原票とcustodianを確認する。
+- 項目5の7 job全履歴・receipt・宛先側証跡・settings audit・独立重複照合、項目6の全ACK・全保存先検索完了証跡を取得する。
+- item08 B01–B15の全行一次原典・正式locator・確認日・receipt・実名custodianを取得する。
+- P210 cutoff不一致を解く訂正原典を取得する。
+- Build P229は開始時未着・未読。HQ P235はP247までの文書照合であり、P248は未検証。次回のHQ/Build本文cutoff収載を確認する。
