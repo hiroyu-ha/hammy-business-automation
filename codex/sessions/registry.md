@@ -2966,3 +2966,20 @@ HQ P251の検証対象はBuild P242と同HQ文書に記された部門先端の�
 HQ P252が検証したのはBuild P243と、HQ本文に記載されたB1 P261/B16 P254/B51代替P270/商業P260/CORE P262のGit文書参照。今回読んだB1 P262/B16 P255/商業P261/CORE P263はHQの該当cutoff後。B51 P270のみHQ記録の先端と一致。今回のBuild集約は開始時P244を基点とする。P210 cutoff表は訂正要・未解消、訂正原典未取得、時点差解消とも認定しない。B51–100元レーンは環境不可・未着。チェックリスト変更0・PASS格上げ0。STOP/HOLD50維持。job管理面未観測、7日安定日数加算なし。未取得と閉じる情報源はFINAL-v2巡回245節。対外送信・job/モデル/設定変更なし。
 
 読了後のref再測定ではB16–50が`87c279032e4883bd0a7f30a1dd33146880f0bfe1`から`bc3357de91a3ebff44265d23ec68c296c9e61dad`、B51–100代替が`9b2a8aafe4d88202effa32288fe04e4357b9b792`から`da4a91ace3dbf23421f963f7fe6768a043781fd8`、商業が`c56626fb8987c4dc210eafde96aab8b806b4f396`から`18bd4c8a1d679a79546cf98cb96b773a22ecdc54`、COREは開始先端`953f2d44c47e3de9df0b48dc1b9e9e76f8e5f896`から、最初の読了後測定で`e3b84fc6c9cb5c95936b5fd7e60f19d52deb8c52`、commit準備時の再測定で`f6ae5a6f52ed51c92adaca155e3ce627b487d00d`へ順に前進。最終測定先端をSHA-only・未読・未検証としてFINAL-v2巡回245節に記録し、巡回番号を推定しない。Build/HQ/B1/featは開始値から不変。
+
+## 巡回246 集約登録（2026-12-04 JST）
+
+開始時`git ls-remote`とfetch実測：Build P245 `607f0e8a2da4d1e42db277a1bdbf8302f1976af1`、HQ P253 `cb097ec6494a6268c62149acf3659c7d8e8fbacd`、B1–15 `0aa2246fa86bc01bf991e118203dab9ad2875957`、B16–50 `1fdcb8a9bc080ce066302445e581307368f61600`、B51–100代替 `da4a91ace3dbf23421f963f7fe6768a043781fd8`、商業 `18bd4c8a1d679a79546cf98cb96b773a22ecdc54`、CORE `f6ae5a6f52ed51c92adaca155e3ce627b487d00d`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。
+
+| 読了ref | commit subject | path — blob SHA |
+|---|---|---|
+| HQ P253 `cb097ec6494a6268c62149acf3659c7d8e8fbacd` | `Record patrol 253 independent verification` | `codex/returns/hq.md` — `122cf3c873ce37e581b86f83e6c735176c1c4170` |
+| B1–15 `0aa2246fa86bc01bf991e118203dab9ad2875957` | `Record patrol 262 HQ and build review` | `codex/returns/businesses-1-15.md` — `3a7787c0556e16d13aef982658e1942325c9b8a0` |
+| B16–50 `1fdcb8a9bc080ce066302445e581307368f61600` | `Record patrol 256 HQ and build cutoffs` | `codex/returns/businesses-16-50.md` — `81bcb2cf778d01c7e220e634fd6e8a33494eda01` |
+| B51–100代替 `da4a91ace3dbf23421f963f7fe6768a043781fd8` | `Add minimal patrol 272 return` | `codex/returns/businesses-51-100-patrol272.md` — `c843d8481bc47acd0f8e6336b8d93a2579e08285` |
+| 商業 `18bd4c8a1d679a79546cf98cb96b773a22ecdc54` | `Record patrol 262 tracker evidence and cutoffs` | execution `codex/returns/commercial-execution.md` — `ae7de911b52036d5ad2b02f3cb8a53be01e07a46`; owner handoff `codex/returns/commercial-owner-handoff.md` — `b55ab3c8a192acb3ee698b15bc710144a912b6d7`; division `divisions/commercial-execution.md` — `1bea48b2144f749afb4f98662511c77fb3788575` |
+| CORE `f6ae5a6f52ed51c92adaca155e3ce627b487d00d` | `Record patrol 265 HQ and build arrival check` | `codex/returns/core.md` — `51c2f520e01ef9537c72f1c78217ec1f5dc3c2a1` |
+
+HQ P253の対象BuildはP244で、Build P245/P246を検証したものではない。B16の現refはcommit subject P256だが本文にP257節を含む。B51–100元レーンは未取得。P210 cutoff表は訂正要・未解消、訂正原典未取得、時点差解消とも認定しない。STOP/HOLD50維持、判定変更・PASS格上げなし。業務原票/claim、Windows原票11群/CMD1020、既存7 jobのreceipt/audit/宛先照合、商業tracker公式最新照合日、7日安定は未取得・未認定。閉じる情報源はFINAL-v2巡回246節に記載。対外送信なし。今回の読了差分にセレブリックス関連の新規作業記載なし。
+
+記録作成中の再測定でHQ refは開始時`cb097ec6494a6268c62149acf3659c7d8e8fbacd`から`4fe07fca8b2147d5f5c0709d2abe6db451658ef3`へ前進。SHAのみ確認し、fetch・本文/path/blob未読、巡回番号・完了状態未確定のため今回cutoff外。その他対象refは不変。
