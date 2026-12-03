@@ -1579,3 +1579,18 @@ HQ208/P210の文書検証で実担当・tracker・dateは確定していない�
 
 - 正規tracker/custodian、実担当者、公式最新照合日の各原票を役割に対応する管理者からread-only取得し、本部で照合すること（未取得）。
 - P210 cutoff表不一致の訂正根拠、構築P213/P214の到着後の実読。
+
+### 巡回221追補 — HQ P211・構築P213のcutoff
+
+開始時に全公開headsを`git ls-remote`で測定しfetchした。HQ P211 `b340ec67229c37217fd76cc9227791a4d1106a2b`の`codex/returns/hq.md` blob `9b6a85ac7b5262b85e4ab92fa5bacd5f27fc72ee`と構築P213 `4a24cbb2dc69e5e60947ff65e42b0f90571e37e4`を実読。構築P213の5更新文書blob: FINAL-v2 `aa68f4ccca67c4b8456fd5ee0a1d19b16a09f948`、checklist `d7e1024756712407bee1b86985f34542bfc34b76`、jobs dossier `f3fc178afdad9592c0a7badda374cf277a320818`、registry `973c6b4a9958bea0cc7ed966d2e76b11f8bc3fe8`、stability ledger `51b741e3094091035990fc80aadd2c73d3198a2d`を実読した。
+
+HQ P211 cutoffには商業P219が含まれ、商業P220は後着でcutoff外。構築P213は後着追補にP220の3文書blobを記すが、HQ P211後着・未検証と区別し、tracker/実担当/公式最新照合日も未取得としている。P210 cutoff表不一致は未解消。構築P213 job記録はdelivery unknownで、receipt/宛先証跡は未取得。単日確認を7日安定とは扱わない。HQ P212・構築P214は開始時未着・未読。
+
+正規trackerには責任/ACL台帳scope行、正式登録/locator/schema、custodian/ACLが必要。実担当者には期間/scope付きassignment、owner/claim根拠ID、変更履歴が必要。公式最新照合日には定義/timezone付きdate field/valueまたはreconciliation/audit eventが必要。取得先は責任/ACL・tracker登録・assignment各管理者と、正規tracker確定後の閲覧権限者。本部は識別子/scope/権限、期間とclaim履歴、dateの意味/timezone/最新eventを照合する。全項目未取得。照会文は送信しない。STOP/HOLD50維持、判定変更なし、対外送信なし。
+
+### やりのこしたことは？
+
+- 3項目の原票取得と本部照合（未取得）。
+- P210 cutoff表の訂正根拠または時点差の説明。
+- HQ P212/構築P214の到着後実読。
+- 業務原票、配信receipt・宛先照合、7日安定、clarify訂正commit/branch inventory。

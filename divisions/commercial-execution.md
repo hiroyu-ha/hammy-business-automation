@@ -1334,3 +1334,13 @@ CORE P218読了後の再測定ではBuild P211 `cebd51e3f9e9f0ed761812b5e83de16b
 正規tracker/custodianの原票は責任・ACL台帳行、正式tracker登録/locator/schema、ACL。実担当の原票は期間とscope付きassignment、owner/claim根拠と変更履歴。照合日は定義/timezone付きdate field/valueまたはreconciliation log。各台帳管理者・登録管理者・確定tracker閲覧権限者からread-onlyで取得し、本部が識別子/scope/権限、期間/claim履歴、dateの意味/timezone/最新eventを照合する。3項目は未取得。名前・案件値・非公開locator・日付値を推測で埋めない。照会文は送信しない。STOP/HOLD50維持、対外送信なし、判定変更なし。
 
 やりのこしたこと：上記3項目の原票取得・本部照合、P210 cutoff表不一致の訂正根拠、構築P213/P214の後着確認。その他の業務原票・job履歴/receipt/audit/recipient照合・7日安定・clarify訂正commit/branch inventoryも未取得。
+
+### 巡回221追補 — HQ P211・構築P213
+
+開始時に全公開headsを`git ls-remote`で実測後fetch。HQ P211 `b340ec67229c37217fd76cc9227791a4d1106a2b`の`codex/returns/hq.md` blob `9b6a85ac7b5262b85e4ab92fa5bacd5f27fc72ee`、構築P213 `4a24cbb2dc69e5e60947ff65e42b0f90571e37e4`を実読した。構築P213更新5文書のblob: FINAL-v2 `aa68f4ccca67c4b8456fd5ee0a1d19b16a09f948`、checklist `d7e1024756712407bee1b86985f34542bfc34b76`、jobs `f3fc178afdad9592c0a7badda374cf277a320818`、registry `973c6b4a9958bea0cc7ed966d2e76b11f8bc3fe8`、stability ledger `51b741e3094091035990fc80aadd2c73d3198a2d`。
+
+HQ P211の商業cutoffはP219。構築P213後着追補は商業P220を別cutoffで示し、HQ P211の検証対象外としている。P210 cutoff表は未解消。jobのdeliveryはunknownで、受領・適用・重複照合や7日安定は未確認。正規tracker/custodian・実担当者・公式最新照合日の原票は未取得。必要原票は責任/ACL台帳と正式tracker登録・ACL、期間付きassignment/claim/変更履歴、定義/timezone付きdate field/valueまたはreconciliation log。取得先は各台帳管理者と確定trackerの閲覧権限者。本部がscope/権限・期間/claim・date意味/timezone/最新eventを確認する。照会文は送信しない。
+
+HQ P212と構築P214は開始時未着・未読。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。
+
+やりのこしたこと：tracker・実担当者・公式照合日の原票取得と本部照合、P210 cutoff表不一致の根拠取得、HQ P212/構築P214の後着確認、業務/job原票とrecipient照合・7日安定・clarify訂正/branch inventory。

@@ -2955,3 +2955,59 @@ HQ210 `codex/returns/hq.md` blob `6036d0aecada813b1309f565eef02e0c300d85bd`の�
 - HQ210が指摘するP210 cutoff表不一致の訂正commitまたは差異を説明する原典は未取得。
 - 構築P213/P214は未着・未読。後着時に別cutoffで確認する。
 - 業務原票、job完全履歴/receipt/設定監査/recipient照合、7日安定、clarify項目4訂正commit・全branch inventoryは未取得。
+
+## 巡回221 — HQ P211・構築P213の実読と未取得原票
+
+### 開始時ref・取得
+
+開始時に`git ls-remote https://github.com/hiroyu-ha/hammy-business-automation.git 'refs/heads/*'`で公開headsを実測し、その後全headsをfetchした。開始時ref:
+
+| branch | SHA |
+|---|---|
+| `codex/build-out` | `4a24cbb2dc69e5e60947ff65e42b0f90571e37e4` |
+| `codex/businesses-1-15-return` | `17c7fdaf20ad97594cf8d4dacc19a0f83fdcec3b` |
+| `codex/businesses-16-50-return` | `2bfaa887939d0475c6114bcc26a335dcba5f53a6` |
+| `codex/businesses-51-100-return` | `bf06de7697605dad273ec9b1fe01fa9eb93ae9eb` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `codex/commercial-return` | `647f80785157eecc14628b5063ae30ff85e12e7e` |
+| `codex/core-return` | `3f3ca1f14528c035f76a115fb02850492fd9cb8e` |
+| `codex/hq-return` | `b340ec67229c37217fd76cc9227791a4d1106a2b` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+
+Repository-local identity is `LPアトリエハマ <lpatorieham@gmail.com>`; before commit, the prior commit author and committer will be checked with `git log`.
+
+### HQ P211と構築P213の文書cutoff
+
+HQ P211 `b340ec67229c37217fd76cc9227791a4d1106a2b`の`codex/returns/hq.md` blob `9b6a85ac7b5262b85e4ab92fa5bacd5f27fc72ee`を実読した。HQ P211の検証cutoffは構築P212、事業1–15 P219、事業16–50 P217のpost-push ref観測、事業51–100代替P221、商業P219、CORE P220。HQ P211はP210 cutoff表の不一致を未解消としており、CORE P218によるP209参照訂正はGit文書のref/path/blob整合として確認している。これは業務原票・tracker・実担当者・公式照合日の独立検証ではない。
+
+構築P213 `4a24cbb2dc69e5e60947ff65e42b0f90571e37e4`は親`2c0e31bef39a15facac33dc1d69c0c716bb666d1`、subject `Aggregate patrol 213 HQ and department returns`。更新された5文書を実読した:
+
+| path | blob SHA | 実読した範囲とcutoff |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `aa68f4ccca67c4b8456fd5ee0a1d19b16a09f948` | P213集約のHQ P209/P210・部門cutoff、P210不一致、P209参照訂正、後着HQ P211/部門追補を実読。HQ P211 cutoff後の商業P220は後着・未検証と明記。|
+| `codex/returns/build-out/checklist-proposal.md` | `d7e1024756712407bee1b86985f34542bfc34b76` | P213同期追記を実読。本体判定同期、item08 Not retrieved。判定変更/PASS格上げなし。|
+| `codex/returns/build-out/jobs-dossier.md` | `f3fc178afdad9592c0a7badda374cf277a320818` | P213 read-only metadata追記を実読。7 ID中active 6・finished/disabled 1、latest run状態とlatest-result ID一致、deliveryは全件unknown。receipt/宛先側受領・適用/拒否、設定監査・重複照合は未取得。|
+| `codex/sessions/registry.md` | `973c6b4a9958bea0cc7ed966d2e76b11f8bc3fe8` | P213 source registryおよびHQ P211・後着商業P220/B1 P220等のcutoff区分を実読。|
+| `operations/stability-ledger.md` | `51b741e3094091035990fc80aadd2c73d3198a2d` | P213の同日read-only refresh追記を実読。7日連続安定の証明ではない。|
+
+P213 FINAL-v2の本体cutoffはHQ P209/P210と部門P219等。後着追補はHQ P211の文書検証cutoffと、HQ P211後に到着した商業P220・CORE P221・B51代替P222・B1 P220を分けて記録する。商業P220はHQ P211の検証対象外として記載され、構築側の文書追読も業務原票の独立確認ではない。P213の同日job観測はmetadataで、delivery unknownを成功扱いせず、7日安定を示さない。
+
+開始時のHQ先端はP211 `b340ec67229c37217fd76cc9227791a4d1106a2b`、構築先端はP213 `4a24cbb2dc69e5e60947ff65e42b0f90571e37e4`。従ってHQ P212および構築P214は未着・未読。到着・内容・完了状態を推測しない。
+
+### 正規tracker・実担当者・公式最新照合日
+
+| 項目 | 要る原票 | 持ち主の役割・取得経路 | 本部の照合 | 状態 |
+|---|---|---|---|---|
+| 正規tracker/custodian | 責任/ACL台帳のscope行、正式system-of-record登録（識別子・locator・tab/view・schema）、custodian/ACL記録 | 責任/ACL台帳管理者、tracker登録管理者から承認済み非公開read-onlyの表示/監査export | 識別子・実体・適用scope・tab/view/schema・登録custodianと実権限の一致 | 未取得 |
+| 実担当者 | scope/有効期間付きassignment現行行、owner/claim欄・根拠ID・変更/引継ぎ履歴 | assignment/責任台帳管理者、または登録で確定したcustodianからread-only取得 | 対象期間/scopeに合う最新有効行、claim根拠と履歴の一致。肩書から推定しない | 未取得 |
+| 公式最新照合日 | date field定義/timezone/value、またはscope・recorded-at・更新履歴を含むreconciliation/audit event | 正規tracker確定後、そのfield/logの閲覧権限者からread-only表示/監査export | 照合日とmodified/created時刻を区別、timezone/scope、最新確定eventを照合 | 未取得 |
+
+3項目とも原票は未取得。照会文は送信しない。氏名、案件値、private locator、日付値を記録しない。STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信・応募・投稿・納品なし、job変更・新設・再有効化・実行・再送なし。
+
+### やりのこしたことは？
+
+- tracker登録/custodian/ACL、期間付き実担当assignment/claim、公式照合日field/logの原票を各管理者・権限者から取得し、本部が条件に沿って照合すること。全て未取得。
+- P210 cutoff表の不一致はHQ P211でも未解消。訂正commitまたは時点差の明示説明を取得すること。
+- HQ P212と構築P214は開始時未着・未読。後着した場合に別cutoffで実読すること。
+- 業務原票、job receipt/settings audit/recipient照合、7日安定、clarify項目4訂正commit・全branch inventoryは未取得。
