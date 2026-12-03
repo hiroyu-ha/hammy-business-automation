@@ -1,3 +1,13 @@
+## 巡回231完了本文・先端SHA照合（巡回232開始時）
+
+開始時`git ls-remote`で実測した`codex/commercial-return`先端は、本部提示の巡回231 SHA `bb47312cc5b55406c127be3fcc177e73c8a56e58`と一致。fetch後HEAD・commit objectも一致し、parentは巡回230 `b732a0cd2c715824c018d06b687e533561bf8090`、subject `Record patrol 231 HQ and build status`、Author/Committer `LPアトリエハマ <lpatorieham@gmail.com>`。tree内の3返却本文を実読しblobを照合した。本部報告の完了時刻18:39:58 JSTは提示値で、独立画面観測とは区別する。
+
+| 巡回231返却本文 | blob SHA |
+|---|---|
+| `codex/returns/commercial-execution.md` | `65e858fa6448568bc5692ce2a3ffc5b67dee32c0` |
+| `codex/returns/commercial-owner-handoff.md` | `8b6f122b7a1c318fa1527506d24dd1952e86d97e` |
+| `divisions/commercial-execution.md` | `164177a9aa73179dcaf6b4f8d0ac51fcf5694ba3` |
+
 ## 巡回230完了本文・先端SHA照合（巡回231開始時）
 
 開始時`git ls-remote`で実測した`codex/commercial-return`先端は、本部提示の巡回230 SHA `b732a0cd2c715824c018d06b687e533561bf8090`と一致。fetch後HEAD・commit objectも一致し、parentは巡回229 `e38edc4b71d7927fd4b2289a49109f7beb69c40b`、subject `Record patrol 230 HQ and build cutoff review`、Author/Committer `LPアトリエハマ <lpatorieham@gmail.com>`。commit treeの3返却本文を実読しblobを照合した。
@@ -3500,3 +3510,32 @@ HQ P220とBuild P220はP210 cutoff表の不一致を未解消とし、訂正comm
 - 正規tracker/custodian・実担当assignment/claim・公式最新照合日の原票取得と本部照合。
 - P210 cutoff不一致の訂正commitまたは独立した時点差原典。
 - Build P221集約の到着後実読、P229に対するBuild側のcutoff確認。
+
+## 巡回232追記 — HQ P221実読・Build P221未着
+
+### 開始cutoffと実読範囲
+
+開始時`git ls-remote --heads origin`を測定してから全headsをfetchした。商業P231 `bb47312cc5b55406c127be3fcc177e73c8a56e58`、HQ P221 `97d54716165f2ca85532e4c149b8688e9432cd92`、Build P220 `9b719394719a63dc1c17f0ad1769dddbd9865b70`。HQ P221は指定SHAで到着済みのため差分本文を実読。Build P221は開始時点でref未着（実先端P220）であり、未着・未読と区別する。
+
+| 対象 | commit / parent | 実読path — blob SHA | 読了範囲・cutoff |
+|---|---|---|---|
+| HQ P221 | `97d54716165f2ca85532e4c149b8688e9432cd92` / HQ P220 `a17f6f16783ad15deb48a4de78c13dad28d4bfe0` | `codex/returns/hq.md` — `74eee9238d307285098906407847a41129ee0ad7` | P220完了SHA/本文一致の照合、Build P220、部門返却のref/path/blob確認、P210未解消を実読。HQ P221のcutoff表に商業P230を記録。今回の商業P231は後着でHQ P221の検証対象外。業務原票監査ではない。|
+| Build P221 | 未着 | — | 開始時`codex/build-out`はP220 `9b719394719a63dc1c17f0ad1769dddbd9865b70`。P221本文・path/blobは未取得・未読。|
+
+HQ P221の文書検証範囲とBuild P221集約を混同しない。前巡回実読済みのHQ/Build P220本文は重複再読していない。HQ P221は商業P230の3文書参照を扱うが、商業P231を検証したとは記していない。
+
+### tracker・custodian・担当・公式照合日の原票取得
+
+3項目は未取得。次の取得経路を維持する。(1) system-of-record登録管理者から正式ID・scope・適用期間・tab/view/schema付き正本登録、責任台帳/ACL管理者から同IDの有効custodian行と実権限監査。(2) assignment台帳管理者から期間付きassignment、owner/claim受諾時点、根拠記録ID、変更/引継ぎ履歴。(3) tracker確定後、field閲覧権限者から公式照合date field定義/ID/timezone/scope/value、必要ならreconciliation/audit-log管理者からevent ID・実施/記録時刻・actor role。本部は登録実体/scope/権限、期間中の有効claimと根拠、日付fieldの意味・timezone・最新確定eventを確認する。取得は承認済み非公開read-only経路、返信はstatus-onlyに限定し、案件値・セル値・個人情報・非公開locatorは記録しない。照会文は送信していない。
+
+### P210 cutoff不一致
+
+HQ P221はP210 cutoff表を未解消として記載し、訂正commitまたは時点差を裏付ける独立一次原典を示していない。Build P221は未着のため今回照合不能。現時点も不一致は未解消、表・判定は変更しない。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし、モデル/設定・定期job変更なし。
+
+最終`git ls-remote`でもBuild先端はP220のまま、Build P221未着。未取得は推測で補完しない。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian、実担当assignment/claim、公式照合日field/eventの原票取得と本部照合。
+- P210 cutoff不一致を閉じる訂正commitまたは独立時点差原典。
+- Build P221到着後の実読とcutoff/参照blob確認。

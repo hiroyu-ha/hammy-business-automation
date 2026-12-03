@@ -1508,3 +1508,17 @@ tracker/custodian・実担当・公式最新照合日は未取得。必要原票
 - 正規tracker/custodian、実担当assignment、公式最新照合日の原票取得と本部照合。
 - P210 cutoff不一致を閉じる訂正commitまたは独立時点差原典。
 - Build P221集約が到着した際の実読・cutoff照合。
+
+## 巡回232追記 — HQ P221・Build P221未着
+
+開始時に巡回231 SHA `bb47312cc5b55406c127be3fcc177e73c8a56e58`を商業`ls-remote`先端・fetch後HEAD・commit treeの3返却本文で照合した。parent P230 `b732a0cd2c715824c018d06b687e533561bf8090`。本部提示の完了時刻18:39:58 JSTは画面観測と区別。
+
+HQ P221 `97d54716165f2ca85532e4c149b8688e9432cd92`（`codex/returns/hq.md` blob `74eee9238d307285098906407847a41129ee0ad7`）を実読。Build P221は未着で、`codex/build-out`はP220 `9b719394719a63dc1c17f0ad1769dddbd9865b70`のまま。HQ P221 cutoffには商業P230が含まれるが、今回商業P231は後着でありHQ検証済みではない。前巡回既読のHQ/Build P220は繰り返し読んでいない。
+
+tracker/custodian・実担当・公式照合日は原票未取得。必要なのはsystem-of-record登録と責任/ACL原行（登録/責任/ACL管理者）、期間付きassignment・claim・根拠/引継ぎ履歴（assignment管理者）、照合date field定義/valueまたはreconciliation event（正規tracker閲覧者・audit log管理者）。承認済み非公開read-only経路で取得し、本部がscope・有効期間・権限・claim・日付定義/timezone・最新eventを照合する。P210不一致はHQ P221で未解消、訂正原典なし。STOP/HOLD50維持、照会文送信・対外送信・判定変更なし。
+
+### やりのこしたことは？
+
+- tracker/custodian、実担当assignment、公式最新照合日の原票取得と本部照合。
+- P210 cutoff不一致の訂正commitまたは独立時点差原典。
+- Build P221到着後の実読とcutoff確認。

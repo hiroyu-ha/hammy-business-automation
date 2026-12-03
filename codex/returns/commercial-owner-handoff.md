@@ -1873,3 +1873,25 @@ P210 cutoff表の不一致はHQ P220・Build P220でも未解消。訂正commit�
 - 3原票の取得と本部照合。
 - P210 cutoff不一致の訂正commitまたは独立時点差原典。
 - Build P221の到着後実読と商業P229 cutoffの確認。
+
+## 巡回232追記 — HQ P221・Build P221到着状況と取得依頼
+
+巡回231 `bb47312cc5b55406c127be3fcc177e73c8a56e58`は開始時商業先端・fetch後HEADに一致。parent P230 `b732a0cd2c715824c018d06b687e533561bf8090`、subject `Record patrol 231 HQ and build status`。3返却本文のblobは主返却の先頭照合表に記録。完了時刻18:39:58 JSTは本部提示値。
+
+HQ P221 `97d54716165f2ca85532e4c149b8688e9432cd92`（parent P220 `a17f6f16783ad15deb48a4de78c13dad28d4bfe0`、`codex/returns/hq.md` blob `74eee9238d307285098906407847a41129ee0ad7`）を実読。本文は商業P230をcutoff refに含む。商業P231はHQ P221開始cutoff後着であり、検証済みと扱わない。Build P221は開始時・最終測定とも未着。Build tip P220 `9b719394719a63dc1c17f0ad1769dddbd9865b70`で停止していたためP220の重複読了はせず、P221本文を推測しない。
+
+| 未取得項目 | 原票・持ち主役割 | 次の取得経路 | 本部照合 |
+|---|---|---|---|
+| 正規tracker/custodian | 正式system-of-record登録（ID/scope/期間/schema/view）と責任台帳・ACL/custodian有効行。登録管理者・責任台帳・ACL管理者 | 正本登録からIDを確定し、同ID/scopeで責任/ACL原簿・有効権限監査をread-only取得 | 登録実体・scope・schema・期間とcustodian/ACLの一致 |
+| 実担当者 | 対象scope/有効期間付きassignment正本、owner/claim受諾、根拠ID、変更・引継ぎ履歴。assignment台帳管理者 | tracker/custodian確定後に該当scope/期間の正本行をread-onlyで取得 | 最新有効assignment、claim受諾、根拠と履歴の連続性 |
+| 公式最新照合日 | field定義/ID/timezone/scope付き日付値、またはreconciliation/audit event（event ID・実施時刻・recorded-at・actor role）。正規tracker閲覧者・log管理者 | 確定trackerから承認済み非公開read-onlyでfieldと必要な履歴を取得 | 照合実施日と更新日時の区別、scope/timezone、最新確定event |
+
+status-only返信は取得可否、非公開原票参照ID/版、scope適合、本部照合要否に限定する。案件値・セル内容・個人情報・認証情報・非公開locatorは公開repoへ転記しない。原票と実担当claim・公式日付は未取得。照会文は送信しない。
+
+HQ P221もP210 cutoff表を未解消とし、訂正commitまたは独立時点差原典は提示していない。Build P221は未着のため照合不能。不一致は未解消のまま、表・判定は変更しない。STOP/HOLD50維持、対外送信・判定変更なし。
+
+### やりのこしたことは？
+
+- 3項目の原票取得と本部照合。
+- P210 cutoff不一致を閉じる訂正commitまたは独立時点差原典。
+- Build P221到着後の実読とcutoff照合。
