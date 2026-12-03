@@ -1132,3 +1132,8 @@ peek時点で6 IDはactive、1 IDはdisabled/finished。最新結果が同じrun
 7件のうち6件がenabled、11月集中枠1件はdisabled/finished。peek返却では7件すべてlast-runとlatest-resultのrun IDが一致し、recorded statusはcompleted、delivery statusはunknown。schedule表示値は保存済み設定の読み出しであり、当日全runを列挙した履歴ではない。7 IDのrun単位のreceipt、配信先、宛先受領/適用/拒否、設定監査履歴、recipient側stable business ID/idempotency keyとの独立重複照合は未取得。run IDの相異やcompletedから重複なし・配信成功を推定しない。jobの変更・新設・改名・再有効化・手動実行・再送なし。
 
 閉じるために必要な管理画面の取得物: ①各IDの詳細設定画面（full ID/title/enabled/timezone/RRULE・例外/次回）と変更履歴のactor・日時・旧新値、②実行履歴全件のrun ID・予定/開始/完了・status・結果ID、③各runの配信詳細（宛先・delivery status・時刻・receipt/message ID）、④recipient権威ログのstable business ID/idempotency key・適用時刻・重複/拒否結果。いずれも未取得。
+## 巡回206 — 既存7 IDのread-only再確認（2026-12-03 14:46 JST）
+
+7 IDを個別にread-only peek。6件enabled、11月集中枠1件disabled/終了・次回なし。前回14:33観測のlatest run/result IDはいずれも不変、表示された配送状態は全件unknown。詳細run ID・時刻はP205表を参照。peek時点で15事業jobのnext runは14:45 JSTを過ぎた表示だった一方、最新runは13:45予定の`cba0e2bd-e830-8330-99c1-e4f4dc8135cc`を返した。14:45枠が発火したかはこのAPI peekだけでは確定できない。実行履歴の新規行・receiptは未取得で、completed/未実行のいずれも推測しない。
+
+独立重複照合、全run history、配信先/receipt、recipient受領・適用・拒否、settings auditは引き続き未取得。閉じるには15事業jobの14:45 execution-history detail（run ID・scheduled/start/end・status/result ID）、delivery detail（recipient、message/receipt ID、時刻・result code）、settings audit（actor/time/変更前後）、recipient権威ログ（stable business ID/idempotency key・適用/重複/拒否結果）が必要。job変更・新設・再有効化・改名・手動実行・再送なし。

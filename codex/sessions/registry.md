@@ -2063,3 +2063,19 @@ HQ先端はP201のままでHQ202は未着・未読。B1のls-remote後にfetch�
 HQ/部門資料は文書参照と自己報告の記録。現claim、個別原票、Windows原票11群、job receipt/settings audit/重複照合、商業tracker最新照合日、7日安定、clarify項目4訂正commitは引き続き未取得。checklist 02/19=PASS・他18項目本体どおり。判定変更なし。STOP/HOLD50維持。
 
 読了後14:36 JSTの再`ls-remote`でHQ `9e1d2efeaf6219058c7009c0bd8e7f3fdf6ca7c0`、事業1–15 `88e1421a51d80ebbf12642fd0f5f4a6f4d742a9b`、事業16–50 `2c206c449bfb08fc1dfaf232c920c1ce3317afab`をSHA-onlyで観測。いずれも今回の実読cutoff後で未fetch/未読、今回集約外。巡回番号・本文・HQ検証状態は推定しない。その他の対象tipは不変。巡回205本体集約commitは`f099828c693d1b37b2ea0b5a67289c1f948389f6`。
+## 巡回206 実測cutoff・読了登録（2026-12-03 JST）
+
+開始時`git ls-remote`実測後fetch。開始tip: build-out `41e098d69fdc1c60be4af7020da104b20dce9903`; HQ `9e1d2efeaf6219058c7009c0bd8e7f3fdf6ca7c0`; B1 `88e1421a51d80ebbf12642fd0f5f4a6f4d742a9b`; B16 `2c206c449bfb08fc1dfaf232c920c1ce3317afab`; B51 `5a7204fd896f6d1dfcc61def625ca30f3d0ca87f`; commercial `31088cef8950f7b530804270bdf9f980fa4206c8`; CORE `e4a9e7e78c219b0c78ab05b4083b3f475e501dc6`; clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`; feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。
+
+| return ref | 実読path — blob | 区分 |
+|---|---|---|
+| HQ `9e1d2efe…` | `codex/returns/hq.md` — `78b5ccb1d2eb9f402d80d85f9b0ec595ce997668` | P203 verification。source cutoffはB1 P209/B16 P209/B51 P208/commercial P211/CORE P212。業務原票照合ではない。|
+| B1 `88e1421a…` | `codex/returns/businesses-1-15.md` — `f87052b51bc9ec5b539901197b89b8efb972b352` | P210。B04/B06等の原票未取得。HQ203/Build205未着は返却時点の記録。|
+| B16 `2c206c44…` | `codex/returns/businesses-16-50.md` — `3cf36c3bfd24113507322a12ca98a91eb3924c6f` | P210。B20/B35/B44/B41/B45原票未取得。HQ blob記載`456769…`は実HQ blob `e9dc071…`と不一致。|
+| B51 `5a7204fd…` | `codex/returns/businesses-51-100-patrol210.md` — `d73021d145aa5678a3719967fc1b78d47237a440`; P209 `86f9b3cc…` `businesses-51-100-patrol209.md` — `680b2dc273c6389a9e195633d3d5150e413a367a` | 代替タスクのP209/P210を実読。前P205未着記録を現在状態から差し替え。B63/B86/B96/B97/B73/item08原票未取得、HOLD50。|
+| commercial `31088cef…` | `commercial-execution.md` — `5eb742e7cb12217be72a6ebe1987ac2473bbc984`; `commercial-owner-handoff.md` — `5ce097d35e13fe5c39f557893128d0f5f1afb2de`; division — `172fbd1ae575d447f4d8f3e7eb77ba0dae566244` | P212を実読。tracker・現担当・最新照合日未取得。|
+| CORE `e4a9e7e7…` | `codex/returns/core.md` — `2194c7496614084e6afe18a19be4d2405672dcb9` | P213を実読。Windows原票未取得・CMD1020 BLOCKED。P205全体集約はGitに存在するため本文中の未確認記載を切り分け。|
+
+P205集約commitは`f099828c693d1b37b2ea0b5a67289c1f948389f6`（P204の子、`Aggregate patrol 205 source returns`）。後着ref記録`41e098d69fdc1c60be4af7020da104b20dce9903`はf099の子。P205の未着状態は当時のcutoffとして保ち、現在のB51 tipはP210へ更新する。HQ203 cutoffを越えるB51 P210・CORE P213等をHQ検証済み扱いしない。判定は02/19 PASS、他18項目本体どおり。STOP/HOLD50維持。
+
+巡回206の本文読了後14:49 JSTの再測定で、B16–50 `79c1e872c134cead56ef98682ed9e55c8d2f628f`、B51–100 `d7f02e20e789d60bdd1e1313d2b20df168cf86b0`へ前進を観測。両refはSHA-only、未fetch/未読、巡回206 cutoff外。巡回・本文・HQ検証状態を推定しない。

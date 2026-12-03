@@ -1064,3 +1064,14 @@ HQ P181のGit文書検証を後着読了。新しいjob発火・run結果・rece
 - **操作:** job新設・変更・改名・再有効化・実行・再送なし。STOP/HOLD50維持。
 
 同日の単日観測であり、7日連続安定とは認定しない。後埋め・先埋めなし。
+### 2026-12-03 JST 巡回206追補（14:46 JST read-only peek）
+
+既存7 IDへread-only peekを実施。詳細とID表は[`jobs-dossier.md`](../codex/returns/build-out/jobs-dossier.md)の巡回205/206を参照。
+
+- **状態/結果:** 6件enabled、11月集中1件disabled。最新run/result IDは前回14:33観測から変化なし、deliveryは全件unknown。
+- **発火:** 15事業jobの次回予定表示が14:45 JSTを過ぎているのに、peekは13:45 runを最新として返した。14:45枠の発火・結果はこの観測では確定できない。履歴/receiptを未取得として記録。
+- **重複:** recipient側stable business ID/idempotency keyとの照合なしで未確認。
+- **復旧:** OS/FLEET証跡とsettings auditがないため未確認。
+- **操作:** job設定変更・新設・再有効化・手動実行・再送なし。STOP/HOLD50維持。
+
+同日の単日観測で、7日連続安定とは認定しない。後埋め・先埋めなし。
