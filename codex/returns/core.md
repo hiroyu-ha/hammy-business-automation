@@ -3442,3 +3442,55 @@ CMD1020 `BLOCKED`維持。STOP/HOLD50維持。判定変更・PASS格上げなし
 - CMD1020の原本・全ACK・全保存先検索と解除判断根拠（`BLOCKED`維持）。
 - job全履歴・receipt・settings audit・宛先側受領/適用/拒否ログ、独立重複照合、7日連続安定の独立証跡。
 - HQ203は開始時未着だったが後着ref `9e1d2efeaf6219058c7009c0bd8e7f3fdf6ca7c0`をfetch・実読済み。構築205として到着した`41e098d…`は後着ref注記であり、P205全体集約は未着・未確認。CORE巡回213はHQ203/構築204 cutoff後。終了時測定では事業51–100も`5a7204fd896f6d1dfcc61def625ca30f3d0ca87f`へ進んでいたが、開始cutoff後のSHA-only観測で本文未読・今回の対象外。
+
+## 巡回214 — HQ203・構築205実読反映、構築206未着区分、受入照合継続（2026-12-03 JST）
+
+### 開始時ref測定・fetch・署名
+
+開始時に`git ls-remote --heads origin`で全branchの先端を実測し、その後`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`を実行。fetch成功。開始cutoff:
+
+| branch | SHA |
+|---|---|
+| `codex/build-out` | `41e098d69fdc1c60be4af7020da104b20dce9903` |
+| `codex/businesses-1-15-return` | `88e1421a51d80ebbf12642fd0f5f4a6f4d742a9b` |
+| `codex/businesses-16-50-return` | `2c206c449bfb08fc1dfaf232c920c1ce3317afab` |
+| `codex/businesses-51-100-return` | `dce299512e2123d7c4f4984e27a35a41f6e1b505` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `codex/commercial-return` | `31088cef8950f7b530804270bdf9f980fa4206c8` |
+| `codex/core-return` | `e4a9e7e78c219b0c78ab05b4083b3f475e501dc6` |
+| `codex/hq-return` | `9e1d2efeaf6219058c7009c0bd8e7f3fdf6ca7c0` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+
+repo-local Git identityを`LPアトリエハマ <lpatorieham@gmail.com>`に設定・確認済み。最初の新規commit前に`git log -1`を確認し、直前のauthor/committerはいずれも同identityだった。
+
+### HQ巡回203検証の実読
+
+`codex/hq-return@9e1d2efeaf6219058c7009c0bd8e7f3fdf6ca7c0`（commit subject `Record patrol 203 independent verification`）の`codex/returns/hq.md` blob `78b5ccb1d2eb9f402d80d85f9b0ec595ce997668`にある巡回203節を実読。HQ203の記録するCORE cutoffは巡回212 `0b15d0a629801e0e0d724c8f08a04257aa353bcd`。今回の巡回213 `e4a9e7e78c219b0c78ab05b4083b3f475e501dc6`はその後続で、HQ203検証済みとは扱わない。HQの検証はGit上の返却文書/path/blobとcutoffの照合であり、Windows原票・owner/claim・job receipt等の業務原票の独立検証ではない。
+
+### 構築巡回205の実読と206未着
+
+開始時build-out tip `41e098d69fdc1c60be4af7020da104b20dce9903`の履歴から、巡回205全体集約commit `f099828c693d1b37b2ea0b5a67289c1f948389f6`（parent `2f45aae92df05550c5bc45033b8130f2e975c3a1`、subject `Aggregate patrol 205 source returns`）を取得・実読した。同集約の対象5資料:
+
+| path | 読了時blob SHA | 確認内容 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `a0a941dbe062e0ada707b684dad6187a5b1f8610` | 巡回205 cutoff表と部門別収載・未取得・後着区分。CORE cutoffはP212。|
+| `codex/returns/build-out/checklist-proposal.md` | `36bbe3fa25aa4d5695861e262ffda31e063d7fa9` | 基準本体同期の記載。判定変更・PASS格上げなし。|
+| `codex/returns/build-out/jobs-dossier.md` | `c9e1363259aab06cf2e85073f350970b50802355` | 巡回205時点の既存7 jobに関するread-only管理metadata報告。receipt、settings audit、宛先側受領/適用/拒否および独立重複照合は未取得。今回のlive確認ではない。|
+| `codex/sessions/registry.md` | `406e85a08272081f4eb29ce8439b61feae292003` | 巡回205の参照cutoffと後着扱い。|
+| `operations/stability-ledger.md` | `0584ba71c62e91122c629c9dc77b28d1a692914a` | 単日観測の記録。7日連続安定の証明ではない。|
+
+開始時tipの先端commit `41e098d69fdc1c60be4af7020da104b20dce9903`は、上記P205集約commitの後続にある`Record post-cutoff patrol 205 refs`注記である。開始時にP205集約自体もその履歴上で読めることを確認した。構築巡回206の集約commit・本文はこの開始cutoffで確認できず、未着・未読として今回の反映対象外。巡回205のCORE cutoffもP212で、CORE P213は構築205集約の検証/収載cutoff後である。
+
+### Windows原票11群の受入照合
+
+今回実読したHQ203と構築205の資料に、新たなWindows実機原票bytes、群別manifest/hash、取得・受領UTC、run/cycle、execution ID、custodian/ACL/private転送承認の独立証跡はない。Windows原票11群はすべて未取得。受領時は承認済みprivate経路とcustodian/アクセス権を確認し、原本bytesのSHA-256・サイズを再算出してmanifestと照合する。取得/受領UTC、run/cycle、execution ID、source/revision/effective time、snapshot/mappingを権威sourceと一件ずつ照合し、不足・不一致・照合不能は未検証として保留する。原票・個人情報・認証情報・顧客非公開情報は公開repoへ入れない。受入れ証跡が揃うまで判定変更・PASS格上げなし。
+
+巡回213は14:39:02に完了、先端`e4a9e7e78c219b0c78ab05b4083b3f475e501dc6`。前巡回指示中の「CORE巡回213は応答未着」は誤記であり、自部門213は完了済みとして扱う。CMD1020 `BLOCKED`維持。STOP/HOLD50維持。既存未送信キューには触れていない。job変更・新設・再有効化・実行・再送、対外送信・応募・投稿・納品なし。
+
+### やりのこしたことは？
+
+- Windows原票11群の原本、custodian/権限/private転送承認、各manifest/hash、取得・受領UTC、run/cycle、execution ID、snapshot/mappingの権威source照合証跡（全11群未取得）。
+- CMD1020解除に必要な原本・全ACK・全保存先検索および判断根拠（現状`BLOCKED`維持）。
+- 既存jobの全run履歴、receipt、settings audit、宛先側受領/適用/拒否、独立重複照合、7日連続安定証跡。
+- 構築206集約は開始cutoff時点で未着・未読。CORE巡回213はHQ203および構築205のP212 cutoff後で、両者の検証対象外。
