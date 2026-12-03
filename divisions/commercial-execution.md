@@ -750,3 +750,9 @@ tracker/custodianには責任/ACL台帳原行、公式登録locator/tab/field/lo
 開始時の全branch実測/fetchでHQ P182 `e74cf4f79b8af4b1875183df46286673fd1bfaee`、build-out P185 `6ef10a53d2ed896073598075ab420729e63d60e5`、commercial P187 `6c65813ef963fe307fb6c0632c0bdd79a2c21e2f`を確認した。HQ P182はP186を主cutoffに含め、P187はその後着。構築P185もP186をcutoffに含め、P187を未読後着として記録している。今回P187の3文書を実読したが、tracker・担当割当・照合日の業務原票を得たものではない。
 
 正規tracker/custodianは本部責任/ACL台帳管理者とtracker登録管理者が責任台帳原行・公式登録locator・権限根拠で示す。実担当者は責任表管理者または確認済みcustodianが適用期間付き割当原行・変更履歴で示す。公式最新照合日は確定trackerのdate field/公式log閲覧権限者が原記録locator・値・timezone・field定義を示す。いずれも読み取り専用経路で取得し、現状3項目とも未取得。照会文は作成済み下書きのみで未送信。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。
+
+### 巡回189追記
+
+開始時の全branch実測/fetchでHQ P183 `839550e0e672ecb9af60de2b0b410b4f6e66e5b6`、build-out P186 `8d650fb54f432fb4ea739a88dfa2a179f4ad66e6`、commercial P187 `6c65813ef963fe307fb6c0632c0bdd79a2c21e2f`を確認した。HQ P183と構築P186はいずれもP187の3文書参照をcutoffへ含め、Git上の記録は本treeと一致する。これは文書参照の整合で、業務原票の確認ではない。
+
+正規tracker/custodianは本部責任/ACL台帳管理者とtracker登録管理者が責任台帳原行・公式登録locator・権限根拠で示す。実担当者は責任表管理者または確認済みcustodianが範囲/適用期間付き割当原行・変更履歴で示す。公式最新照合日は確定trackerのdate field/公式log閲覧権限者が原記録locator・値・timezone・field定義を示す。3項目とも未取得で取得経路は読み取り専用。照会文は下書きのみ・未送信。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。

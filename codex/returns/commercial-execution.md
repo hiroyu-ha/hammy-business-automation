@@ -1729,3 +1729,25 @@ HQ P182 `e74cf4f79b8af4b1875183df46286673fd1bfaee`の`codex/returns/hq.md`（blo
 3項目とも未取得。氏名、tracker識別子、照合日を推測で補わない。照会文は既存下書きのみで未送信。STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信・応募・投稿・納品なし。ジョブ変更・新規作成・再有効化なし。
 
 **やりのこしたことは？** 正規tracker/custodian、期間付き実担当、公式最新照合日の各原票を持ち主から取得し、本部が照合すること。HQ P182と構築P185のcutoff後に当たるP187は今回文書を実読したが、業務原票の独立検証は未実施。
+
+## 巡回189 — HQ183検証・構築186集約の反映
+
+### 開始時実測・読了範囲
+
+開始時に`git ls-remote origin`で全branch先端を実測し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`で全branchをfetchした。開始時先端: main `a1644a1d8de6782ea75cea07f8a26602598bc80d`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、build-out `8d650fb54f432fb4ea739a88dfa2a179f4ad66e6`、businesses-1-15 `9d8193cc756146caa2dd4611ebd8fb85d8f3ff20`、businesses-16-50 `cf10123f2bc87b6e6f6f0388c4a2be9e51fe61ca`、businesses-51-100 `4aeedcb3219ccf2b3d647a3e653e4f3edd5d53b2`、clarify-unknowns `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、commercial-return `5083f0b90da5f8607477ad1a926182ad32488852`、core-return `491be4bfc623eca9d9c7999e3660f616a2a37a2d`、hq-return `839550e0e672ecb9af60de2b0b410b4f6e66e5b6`。
+
+HQ P183 `839550e0e672ecb9af60de2b0b410b4f6e66e5b6`の`codex/returns/hq.md`（blob `59f020c6ac349b28ab0cc3bc97c4804b3e9e3f31`）にある巡回183節を実読した。HQの表は自部門P187 `6c65813ef963fe307fb6c0632c0bdd79a2c21e2f`と、3返却文書のblob（main `9fa0d8153103165272690cde72abbd53d1422b26`、handoff `4a7b683a7bf162a03651e0f8e92f433050d97786`、division `1f02f14abdce039d9f7f42a9dcbfc3f963545958`）を実読対象に記録している。HQ確認はGit上の文書参照と未取得記載の範囲であり、業務原票や正規tracker本体・実担当割当・公式照合日を独立取得した検証ではない。
+
+構築P186 `8d650fb54f432fb4ea739a88dfa2a179f4ad66e6`のFINAL-v2（blob `3b67af72e87368d95ce4683340706bcb2190b773`）、checklist proposal（`025435b0c1865d354db8b04d441ba4bcdbc86b54`）、jobs dossier（`4b181251d2fcade59f6bf732edcce4e5cec551f1`）、registry（`127ddf87d5aa4f33ed45784a08bf481e9cfa8fb5`）、stability ledger（`4a2a0e87ac5d2366a08b45006971652e37cf1415`）を実読した。P186表はcommercial P187をcutoffに含み、HQ P183、build-out P185とともにref/path/blobを登録している。HQ・構築双方の記載と自部門P187のtreeは一致する。これらは文書/Git参照の整合であり、未取得の業務原票を閉じる証拠ではない。checklistは判定変更/PASS格上げなし。jobs/stabilityの既存peek記録は今回job管理画面を確認した結果ではなく、receipt・全履歴・settings audit・宛先側重複照合・7日安定は未取得/未認定。
+
+### 未取得項目ごとの原票・持ち主・取得経路
+
+| 項目 | 必要な原票 | 持ち主の役割 | 取得経路／状態 |
+|---|---|---|---|
+| 正規tracker・custodian | 本部責任/ACL台帳の該当原行、公式tracker登録名/ID・locator、tab/field/log ID、閲覧権限根拠 | 本部責任/ACL台帳管理者がcustodianを特定し、tracker登録管理者が登録原票を提示 | 台帳原行から役割を確認し、公式登録locatorと権限記録をread-onlyで照合する。未取得。 |
+| 実担当者 | 対象範囲と適用期間付きの現行割当原行、変更履歴、根拠locator | 責任表管理者または確認済みcustodian | 現行割当原行・有効期間・履歴をread-onlyで取得して照合する。未取得。 |
+| 公式最新照合日 | 確定trackerの日付fieldまたは公式照合logの原記録locator、値、timezone、field定義 | 正規tracker確定後の該当field/log閲覧権限者 | tracker本体または公式logの該当原記録をread-onlyで取得する。未取得。 |
+
+3項目とも未取得で、氏名・tracker識別子・照合日を推測で補わない。照会文は既存下書きのみで送信していない。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信・応募・投稿・納品なし。ジョブ変更・新規作成・再有効化なし。
+
+**やりのこしたことは？** 正規tracker/custodian、期間付き実担当、公式最新照合日の原票を各持ち主から取得し本部が照合すること。HQ P183と構築P186の文書検証を業務原票確認と混同しないこと。
