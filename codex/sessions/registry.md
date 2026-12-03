@@ -2896,3 +2896,22 @@ P239完了報告SHAは開始時Build refと一致し、実commit subject `Aggreg
 P239 completion tip `593d9025d29140ac08e6eaf36ee848954d807f2d` matched start Build ref; parent P238, subject and 5 path/blob confirmed. HQ P248 cutoff and its post-cutoff added refs are distinguished; Build P240 cutoff does not include B1 P258/B16 P251/B51 P266/commercial P257/CORE P259. P210 is訂正要・未解消, correction/time-scope authority not obtained. Judgment changes/PASS upgrade 0; STOP/HOLD50 maintained; no external sends. Job screen not observed; no stability days added. Details and sources to close each missing item: FINAL-v2 patrol 241 section.
 
 コミット直前のref再測定でB16 `e2bad7a446439d6c7403d1be0f3581f978080ece`、B51–100 `baf815bcf1cb79f63163a01824c3b3993a284bd1`、commercial `aae5829be2de1bd5988d54f7c10aa96eb238e427`、CORE `6103664ee9881324396835e493e7ce84a13b3bbd`へ前進。各値はSHA-only、本文未読・未検証・未集約であり、巡回番号・完了状態を推定しない。Build/HQ/B1/featは開始時から不変。
+
+## 巡回242 登録（2026-12-04 JST）
+
+開始時`git ls-remote`でBuild P241 `efb45cda633536a79392cd2db6a52a8d7cfdcc1c`、HQ P249 `28285cc8fdbb91464601ba2d751b668e539f3fbd`、B1 P259 `9b6455919846c229065579ec59269ad892d3cd3f`、B16 P252 `e2bad7a446439d6c7403d1be0f3581f978080ece`、B51–100代替P267 `baf815bcf1cb79f63163a01824c3b3993a284bd1`、commercial P258 `aae5829be2de1bd5988d54f7c10aa96eb238e427`、CORE P260 `6103664ee9881324396835e493e7ce84a13b3bbd`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`を実測し、各先端を個別fetchした。Git identity `LPアトリエハマ <lpatorieham@gmail.com>`はBuild P241のauthor/committer表示と一致。
+
+| source | read commit | path — blob SHA |
+|---|---|---|
+| HQ P249 | `28285cc8fdbb91464601ba2d751b668e539f3fbd` | `codex/returns/hq.md` — `374360363709c3081a8f8ba1d569389428700d79` |
+| B1–15 P259 | `9b6455919846c229065579ec59269ad892d3cd3f` | `codex/returns/businesses-1-15.md` — `7701c0ce94fd7b11f5ee05fb8573dde4c0c97a56` |
+| B16–50 P252 | `e2bad7a446439d6c7403d1be0f3581f978080ece` | `codex/returns/businesses-16-50.md` — `55c0066ea81e31c6c9a5daeb15d54e4c934a603e` |
+| B51–100代替P267 | `baf815bcf1cb79f63163a01824c3b3993a284bd1` | `codex/returns/businesses-51-100-patrol267.md` — `3ba6cd22c80157dbdc8d086250d5e709f4f6018a` |
+| 商業P258 | `aae5829be2de1bd5988d54f7c10aa96eb238e427` | `codex/returns/commercial-execution.md` — `49896067e88449a53c6f3c3fbd0159ee3bb825a8`; `codex/returns/commercial-owner-handoff.md` — `e77da971d3f4a7282ee3eceb73099999c051973b`; `divisions/commercial-execution.md` — `f697da4ecad411a2549ad54bb1ec586e1caf4c52` |
+| CORE P260 | `6103664ee9881324396835e493e7ce84a13b3bbd` | `codex/returns/core.md` — `fe34a0e0ac7e31debc21b2dea06d8004710d62d7` |
+
+HQ P249のBuild cutoffはP240、当時の部門refはB1 P257/B16 P250/B51代替P265/商業P256/CORE P258。P249はGit文書のpath/blob参照を照合したもので、業務原票・現claim・Windows実機の検証ではない。今回の各部門返却はBuild P240 cutoff後。
+
+P210 cutoff表は訂正要・未解消。訂正commitまたはscope・時刻付き権威原典は今回取得できず、時点差解消とは扱わない。チェックリスト変更0・PASS格上げ0、STOP/HOLD50維持。未取得事項と閉じる情報源は`codex/returns/build-out/FINAL-v2.md`の巡回242節。対外送信なし。ジョブ管理面の実測なし。
+
+読了後の再`git ls-remote`ではBuild/HQ/B1/B16/B51–100代替/商業/CORE/featの先端は開始時から不変。後着refなし。今回の登録cutoffは上表の実読commitに固定した。
