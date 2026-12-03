@@ -2496,3 +2496,51 @@ P51 P187文書には「P186をAPIで観測」とあるが、P187 commitの親は
 これはGit上の文書・ref/path/blob照合であり、業務原票の独立確認ではない。STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信・応募・投稿・納品なし、定期jobの変更・新設・再有効化なし。clarify項目4の訂正commitは未確認。
 
 **やりのこしたことは？** clarify項目4の訂正commit、各部門記載の未取得原票（B04/B06、50件の根拠、Windows原票11群、商業tracker/owner/date、job履歴・receipt・audit・重複照合、CMD1020全ACK等）の取得と本部照合、今回の後着返却の将来build-out集約への反映確認。業務原票は今回取得していない。
+
+## 巡回185 — 構築P188集約と部門最新返却の独立文書照合（2026-12-03 JST）
+
+### 開始時実測とfetch
+
+開始時に`git ls-remote --heads origin`で先端を測定し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`を実行した。開始時の対象refはbuild-out `02489f0f470a1281060621dae3978b01f7f7c70d`、B1–15 `f8b3345b5643467f1d9827d1004c302e7faf0f65`、B16–50 `960446696411b941950d3f91e1dc05c4ad029f78`、B51–100 `26238bfbef10c599c2bb1cec0d2e1db1fff5de1c`、commercial `6499b17e51452fed95f4cc877a2c51a372882efc`、CORE `07ab89080df30de81bd2722829ab90561c319146`、HQ `566a30775bfe88b5b0cc5da99e5d83687742ed0d`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、main `a1644a1d8de6782ea75cea07f8a26602598bc80d`。測定・fetchは成功し一致した。
+
+### 実読資料、path/blob、集約cutoff
+
+| 資料 | commit / path / blob | 照合内容・範囲 |
+|---|---|---|
+| 構築P188集約 | `02489f0f470a1281060621dae3978b01f7f7c70d` / `codex/returns/build-out/FINAL-v2.md` / `ee7ccae5d3f5d80e842339cf34fd8800cf51107d` | 巡回188集約節・cutoff表・未取得欄を実読。集約本文はB1 P188 `f8b3345…`、B16 P188 `6818a2…`、B51 P188 `26238bf…`、commercial P190 `6499b17…`、CORE P189 `9c50862…`を登録。指定されたB16 P189 `9604466…`とCORE P190 `07ab890…`はこのcutoffに含まれない。|
+| checklist proposal | 同commit / `codex/returns/build-out/checklist-proposal.md` / `f54881aaac45133162e0c2de5bde9a75db88c40a` | P188同期節を実読。02/19の本体判定を記載どおり同期し、判定変更・PASS格上げ・本体編集なし。これはHQによる判定変更ではない。|
+| jobs dossier | 同commit / `codex/returns/build-out/jobs-dossier.md` / `d965de7cfdade38d7aca858779148fc6d006ba88` | P188欄を実読。7件のpeek metadataとdelivery `unknown`、全履歴・receipt・settings audit・宛先重複照合未取得を確認。今回job管理画面を照会したものではない。|
+| session registry | 同commit / `codex/sessions/registry.md` / `6dbf8c9bfba482a4d66e2136d39e843d5c250172` | P188登録表を実読。上記の部門tip・path/blobをFINAL-v2と相互照合。B16はP188、COREはP189のcutoffであることを確認。|
+| stability ledger | 同commit / `operations/stability-ledger.md` / `292100407e41058585a42637af685da7ddb16093` | P188当日の単日peek記録を実読。7日連続安定の認定ではない。|
+| 事業1–15 P188 | `f8b3345b5643467f1d9827d1004c302e7faf0f65` / `codex/returns/businesses-1-15.md` / `0a0136100f7c0ceec68f1a29316244f046db0a87` | P188追記とbuild-out登録を照合。B04/B06、job、CMD1020等の原票未取得を維持。|
+| 事業16–50 P189 | `960446696411b941950d3f91e1dc05c4ad029f78` / `codex/returns/businesses-16-50.md` / `b82636aa8ccb003d5a5376b40be693284434457c` | P189追記全文を実読。build-out登録のP188 `6818a2…`より後着。B20/B35/B44/B41/B45のcurrent row/key、named owner/claimとwriter・受付・判断証跡は未取得。|
+| 事業51–100 P188 | `26238bfbef10c599c2bb1cec0d2e1db1fff5de1c` / `codex/returns/businesses-51-100-patrol188.md` / `5571015bca1b64a2e7f5f8501f4c5f9ca39bc656` | 全文を実読しbuild-out登録と一致確認。B63/B86/B96/B97/B73・item08の原票、owner/claim、QA/受入未取得、HOLD50維持。|
+| 商業実行P190 | `6499b17e51452fed95f4cc877a2c51a372882efc` / `codex/returns/commercial-execution.md` / `436acc4a5a373687a083f9ad0a20ede7398da90c`; `codex/returns/commercial-owner-handoff.md` / `84563586478d4d3ea5b4dac862ceb0398abec49a`; `divisions/commercial-execution.md` / `57dc1d2ba213a712bd6de5a87cdc1f671ca2c2ed` | 3文書のP190追記を実読しbuild-out P190登録と照合。tracker/custodian、現担当、公式最新照合日未取得。照会文未送信。|
+| CORE P190 | `07ab89080df30de81bd2722829ab90561c319146` / `codex/returns/core.md` / `8f1963811b2ed428378ceb8a2a542bcd45ad549f` | P190追記を実読。build-out登録のCORE P189 `9c5086…`より後着。Windows原票11群、実担当/custodian・claim等未取得、CMD1020 `BLOCKED`維持。|
+
+cutoff照合では、B1 P188・B51 P188・商業P190はbuild-out P188の登録tipと一致。B16の最新P189とCOREの最新P190は、それぞれbuild-out P188に登録されたP188/P189より後のrefであり、集約済みとは扱わない。集約に現れる`path/blob`の記載はGit tree上の各対象blobと一致した。登録されていない後着本文を集約cutoffへ遡及させない。
+
+### clarify項目4・原票の留保
+
+`codex/clarify-unknowns` tip `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`の`codex/returns/02-history-jobs-cmd1020.md`（blob `5fdb5184cf707299728e1dd0c491df254c274f7a`）も該当箇所と末尾未取得欄を実読した。項目4にはbranch/tip確認済みとの記述があり、末尾未取得欄にはprivate repo全branch/tipを要すると残る。これを解消した作成者訂正commitや追加の権威原典は今回確認できない。どちらを誤りとするか確定せず、矛盾未解消として維持する。
+
+今回の確認はGit上の返却文書、commit/ref/path/blob、集約cutoffの照合であり、各部門の業務原票・private台帳・Windows実機・job管理画面を新規取得した独立確認ではない。STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信・応募・投稿・納品なし、job変更・新規作成・再有効化なし。
+
+**やりのこしたことは？** clarify項目4の矛盾を原典に基づいて訂正するcommit、各部門が列挙する未取得原票とowner/claim、Windows原票11群、job全履歴/settings audit/receipt/宛先重複照合、商業tracker/公式照合日、CMD1020全ACK・全保存先検索完了、7日連続安定記録の取得・検証が残る。B16 P189とCORE P190はbuild-out P188 cutoff後の返却で、次回集約への反映確認も残る。
+
+### 巡回185追補 — 作業中に進んだ部門先端
+
+commit前の再`ls-remote`でB1、B51、商業、COREの先端更新を観測したため、明示refspecでfetchし、差分本文も追加実読した。これは開始時対象と区別する後着分であり、P188集約へ遡及して含めない。
+
+| 後着返却 | commit / path / blob | 実読結果・cutoff |
+|---|---|---|
+| B1 P189 | `81673fcdd30b4d008b5b343e9bf109a7bb1cdf05` / `codex/returns/businesses-1-15.md` / `7560d26fe1e3981dbd869cc246e58cca85dcb869` | P189差分を実読。P188集約が含むB1 P188の後着。B04/B06、job、CMD1020等の原票未取得を維持。|
+| B51 P189 | `569c31d64df060389e85d50ab93bbb6b768aecea` / `codex/returns/businesses-51-100-patrol189.md` / `789582bc166b1077f4bda205cd84dba246dc9214` | 21行要旨全文を実読。B63/B86/B96/B97/B73、item08の一次原票・owner/claim・QA/受入未取得、HOLD50維持。|
+| 商業P191 | `07c70bf202197be9ce4c63593668f8be85b7fb96` / `codex/returns/commercial-execution.md` / `d31edba4c17bd675349eb044033420d6dc6f3ff2`、`codex/returns/commercial-owner-handoff.md` / `e0e8df70e80218358919711ed3e69ccef8f74dae`、`divisions/commercial-execution.md` / `e58aa1acd44c29c4c10ed8e680f3c04b2449ab0e` | P191差分3文書を実読。正規tracker/custodian、適用期間付き現担当、公式照合日は未取得。P188集約のcommercial P190はこのtipより前。|
+| CORE P191 | `d01af3a01213d6b3daaa4469fd11b4c5114aca48` / `codex/returns/core.md` / `d769a8d889136baaf4144b2a9ca55f2e9f55dbee` | P191差分を実読。Windows原票11群、実名custodian/claim/権限/承認証跡未取得、CMD1020 BLOCKED維持。P188集約のCORE P189より後着。|
+
+後着4件もGit文書・未取得申告の確認であり、業務原票の取得や判定変更を意味しない。後着分もSTOP/HOLD50維持、判定変更・PASS格上げなし、job操作・対外送信なし。
+
+### 巡回185追補 — 事業16–50の作業中後着P190
+
+再測定で事業16–50が`0310a3a9a0ddd41e38a200785117338517cb3833`へ前進したため、fetchして差分を実読した。`codex/returns/businesses-16-50.md`のblobは`02292fde63ce2306694b55bba043ef2e7c1d144c`。P190追記はDrive検索の対象・範囲・結果と、B20/B35/B44/B41/B45各々の現行row/key・owner/claim・writer/受付/判断・移管に必要な原票と担当役割を記し、現況原票は未取得、照会は未送信、判定据置きとしている。これはP188集約cutoff外で、業務原票の取得証拠ではない。P190文書も各原票を未取得としているため判定変更なし。
