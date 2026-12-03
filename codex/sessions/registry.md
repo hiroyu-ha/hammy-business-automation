@@ -1559,3 +1559,23 @@ HQの独立検証範囲は文書/path/blob参照に限定され、部門返却�
 ### 追加後着 — B51巡回183
 
 `codex/businesses-51-100-return` @ `54f91bc1c272cd6a72e0e420fb2480dd5f9c41d3`。`codex/returns/businesses-51-100-patrol183.md` blob `b28ae2c92a79cae748cbd799a8f161c8a7ff828d`を全文実読。最小要旨でB63/B86/B96/B97/B73/item08原票・owner/claim/QA受入は未取得、HOLD50維持。
+
+## 巡回183実読・参照登録
+
+- HQ P179 `codex/hq-return` @ `ea9d55bba42260aa04ef9a199ec5b8f9d994aa57` / `codex/returns/hq.md` blob `bdbee7c80dae8f5642e7f45cd9c69e71d046f3f3`。開始時点ではHQ180未着。
+- B1 P182 @ `26523dda1eab1929e9c3d8aef80554dc392d648a` / blob `e2fde8cd7132f2bb21a679a48acb6a1a0b3d6ca5`。
+- B16 P184 @ `be2329661e51b5224ca7888ea88c3a48d34086eb` / blob `17787ac2a55d65cb3d34c4e1783e7e0039354c39`。
+- B51 P183 @ `54f91bc1c272cd6a72e0e420fb2480dd5f9c41d3` / patrol183 blob `b28ae2c92a79cae748cbd799a8f161c8a7ff828d`。
+- Commercial P185 @ `54c3fdbf28629080084c9324e706ba9331f18d12` / blobs `e571b72f83b49752488372dfb183829652506154`, `eeb97eba670bccd17c83c6acb590ffa9957affdc`, `60e406aeeefe7ab5b94000d74b76d78bc1992e6b`。
+- CORE P184 @ `5c6065f13b08409bf4767ecc2e02e4a03e6e826d` / blob `62f47aecf87d19aaa3cbed1ae0a6b0a668675406`。
+
+B51 SHAの訂正を記録: P181=`0dc48adab639e0a43a2d4d0895d27dd6c5b3f3bc`; P182=`51bc45936505c9c26994987cb3827931ef398783`; P183=`54f91bc1c272cd6a72e0e420fb2480dd5f9c41d3`。旧誤記をこの3世代の区別で訂正。ACK新規観測はなし。
+
+### push前再fetchで後着・実読した最新返却
+
+- HQ P180 `codex/hq-return` @ `857855e00178c4152aead84333904de439d676ba` / `codex/returns/hq.md` blob `cea406d607b472230ead2d902ddd93ebb7aec74e`。P180検証節を全文実読。対象は文書/Git参照範囲で、巡回183集約は検証対象外。
+- B1 P183 @ `3df65068a2cd5a6fcd6d9d10fb3044b14fccb1cd` / `codex/returns/businesses-1-15.md` blob `c054efeae5771ff9837674c67a8c38aa84233bae`。
+- B51 P184 @ `aad4bd26bc29231c49173eca2d14189814b8262a` / `codex/returns/businesses-51-100-patrol184.md` blob `f131f66c71544fd1db4343af105167b0a99109af`。
+- CORE P185 @ `76f87763b3b26cc035514a272e353ab23a16c711` / `codex/returns/core.md` blob `dc7be2fccadd1b8dbce69d43cefeb1f1d83a5cf8`。
+
+既に登録したB16 P184・商業P185が今回の観測時点でも先端。部門返却はHQ P180検証済みと扱わない。

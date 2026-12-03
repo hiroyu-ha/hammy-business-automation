@@ -802,3 +802,14 @@ B51 P183のGit文書を実読。新しいjob ID/runの管理面実測ではな�
 ### 2026-12-03 JST 追記 — HQ P179/B51 P183後着
 
 HQ P179独立検証文書とB51 P183最小要旨を実読した。これらは当日のjob実測ではなく、追加run ID・receipt・重複・復旧の事実を補わない。P182時点のread-only管理面記録を維持。receipt/重複は未確認、7日安定未認定。
+
+## 2026-12-03 JST（巡回183時点のjob実測）
+
+観測時刻 `2026-12-03 00:12:52 UTC`（JST `09:12:52`）。既存7 IDのread-only peek実測を `codex/returns/build-out/jobs-dossier.md` 巡回183欄に記録。
+
+- 今日の最新発火として確認: HQ job `6b05b6f47cb88191b5a3e4d7b7536156` run `e7892fc4-a278-8329-86b2-435a2a1562e3` (09:00予定、08:59:49開始、09:04:35完了、completed/failure=false) と単発job `6b05ba93e590819189c44d2e0b766710` run `86438cd9-be54-8323-b25b-3d9f3372198d` (09:00予定、08:58:01開始、09:00:23完了、completed/failure=false)。B51/skill/B1各runは同日の前記時刻、COREの最新表示は前日、集中枠は11/30。
+- 結果回収: latest result run IDは表示中のlast runと一致、completed/failure=false。deliveryは全件unknown。receiptや宛先側受領の証明ではない。
+- 重複: payload/業務冪等キーに基づく独立比較なし、未確認。
+- 復旧: 全run/audit履歴の取得なし、未確認。
+
+この記録は同日実測であり、7日連続の安定記録はまだ揃わず、安定とは認定しない。過去日の後埋め・未来日の先埋めなし。ジョブ変更なし。

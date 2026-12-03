@@ -1861,3 +1861,35 @@ P182集約をpushした後のref確認で4部門が前進していたため、�
 最終ref確認でHQ先端がP178 `9a1f3c609e3b085eb85665c278cc26b940c357dd`からP179 `ea9d55bba42260aa04ef9a199ec5b8f9d994aa57`へ前進。`codex/returns/hq.md` blob `bdbee7c80dae8f5642e7f45cd9c69e71d046f3f3`の新規P179節57行を全文実読した。HQ P179はbuild-out P181および各部門返却をGitのref/path/blobと未取得表現の範囲で照合し、部門返却の業務原票・現owner/claim・Windows実機・job receipt等を独立取得していないと明記。HQの観測cutoffではB51 P182まで。後着のB51 P183、および本P182集約のpush後文書群を検証したものではない。P182集約の内容と判定を後からHQ承認済みに変更しない。
 
 **やりのこしたことは？** HQ P179より後着のB51 P183およびP182集約の差分に対するHQ独立検証は未確認。既記の業務原票・receipt等の未取得項目も残る。
+
+## 巡回183集約（2026-12-03 JST）
+
+### 開始時先端と読了範囲
+
+開始時に `git ls-remote` でbuild-outおよび参照branchの先端を実測しfetchした。開始時に観測した指定先端はHQ P179 `ea9d55bba42260aa04ef9a199ec5b8f9d994aa57`、B1 P182 `26523dda1eab1929e9c3d8aef80554dc392d648a`、B16 P183 `288aaa0964fef579223faf2e096f4c153e7e2511`、B51 P183 `54f91bc1c272cd6a72e0e420fb2480dd5f9c41d3`、商業P184 `9ec75e2cff26f0c1da1b250863985ad119249216`、CORE P184 `5c6065f13b08409bf4767ecc2e02e4a03e6e826d`、build-out `6b0af0ebe82ca8f164bf01b997425f78ccc09a9e`。push前再測定でHQ P180とB1 P183、B16 P184、B51 P184、商業P185、CORE P185の到着を確認し、各追加本文をfetchして実読した。以下の表は巡回183集約に取り込んだ実読先端を示す。
+
+|対象|実読先端|path / blob|確認内容|
+|---|---|---|---|
+|HQ P179|`ea9d55bba42260aa04ef9a199ec5b8f9d994aa57`|`codex/returns/hq.md` / `bdbee7c80dae8f5642e7f45cd9c69e71d046f3f3`|P179独立検証節全文。build-out P181および部門返却のGit ref/path/blob・未取得記録を照合。業務原票・現claim・実機・receiptを確認した検証ではない。P180到着前の検証。|
+|B1 P182|`26523dda1eab1929e9c3d8aef80554dc392d648a`|`codex/returns/businesses-1-15.md` / `e2fde8cd7132f2bb21a679a48acb6a1a0b3d6ca5`|開始時指定tipを実読。B04/B06 owner/claim、注文から受領までの原票、job全履歴/receipt/audit、CMD1020全ACK/全保存先検索の留保。|
+|B1 P183（後着）|`3df65068a2cd5a6fcd6d9d10fb3044b14fccb1cd`|`codex/returns/businesses-1-15.md` / `c054efeae5771ff9837674c67a8c38aa84233bae`|push前再fetch後に新規節を実読。HQ P180 cutoffの後着として区別。B04/B06・13事業の原典、現owner/claim、jobs/CMD1020の詳細は未取得。|
+|B16 P183（開始時指定）|`288aaa0964fef579223faf2e096f4c153e7e2511`|`codex/returns/businesses-16-50.md` / `211d772d72f2f4b46af93f42581bd005d7436d58`|開始時指定tipを実読。|
+|B16 P184|`be2329661e51b5224ca7888ea88c3a48d34086eb`|`codex/returns/businesses-16-50.md` / `17787ac2a55d65cb3d34c4e1783e7e0039354c39`|後着tipを実読。B20/B35/B44/B41/B45のcurrent row/key、named owner/claim、本番writer/受付/権限判断原票は未取得。|
+|B51 P183（開始時指定）|`54f91bc1c272cd6a72e0e420fb2480dd5f9c41d3`|`codex/returns/businesses-51-100-patrol183.md` / `b28ae2c92a79cae748cbd799a8f161c8a7ff828d`|最小要旨を実読。|
+|B51 P184|`aad4bd26bc29231c49173eca2d14189814b8262a`|`codex/returns/businesses-51-100-patrol184.md` / `f131f66c71544fd1db4343af105167b0a99109af`|最新の最小要旨を実読。B63/B86/B96/B97/B73/item08の原票・owner/claim・QA/受入未取得。HOLD50維持。|
+|商業P185 (actual latest)|`54c3fdbf28629080084c9324e706ba9331f18d12`|`commercial-execution.md` / `e571b72f83b49752488372dfb183829652506154`; `commercial-owner-handoff.md` / `eeb97eba670bccd17c83c6acb590ffa9957affdc`; division / `60e406aeeefe7ab5b94000d74b76d78bc1992e6b`|P185節とhandoffを実読。正規tracker/custodian、実担当、最新照合日は未取得。照会文案は未送信。HQ P179 cutoff後着。|
+|CORE P184（開始時指定）|`5c6065f13b08409bf4767ecc2e02e4a03e6e826d`|`codex/returns/core.md` / `62f47aecf87d19aaa3cbed1ae0a6b0a668675406`|開始時指定tipを実読。|
+|CORE P185|`76f87763b3b26cc035514a272e353ab23a16c711`|`codex/returns/core.md` / `dc7be2fccadd1b8dbce69d43cefeb1f1d83a5cf8`|最新返却を実読。Windows原票11群/custodian/claim未取得、CMD1020 BLOCKED維持。実機原票なし。|
+|build-out直前集約|`6b0af0ebe82ca8f164bf01b997425f78ccc09a9e`|FINAL-v2 / `2bbae4b48cbe3078a345bdba01b4fb12915d3432`; checklist / `e71cd282faa4014dbd6298c77105fa51e3d20cad`; jobs / `675b0ecb2a1b97e00018053a1949db16277df758`; registry / `174944cb2f494ae17ae429da63df900002b05066`; stability / `8df8253b44da320a887e1d1c7942646069e0b602`|本文は巡回181と182後着補正。独立したP183集約見出し・完了記録なし。指定cutoff以前の結果を今回のP183完了と混同しない。|
+
+HQ P179の独立検証cutoffは本文に記された時点まで。到着後に実読したHQ P180もbuild-out P182など本文に記されたcutoffまでの文書/Git参照検証である。したがって本P183集約と、B1 P183、B16 P184、B51 P184、商業P185、CORE P185のうちHQ P180 cutoff後の内容はHQ検証済みではない。HQ検証は業務原票照合ではない。
+
+### 事業51–100のSHA誤記訂正
+
+前回の先行記述で巡回182として `0dc48adab639e0a43a2d4d0895d27dd6c5b3f3bc` を指した箇所は誤り。これは巡回181のbranch先端で、`codex/returns/businesses-51-100-patrol181.md` blob `9963171892960c6e23093d9a13e1374e602cd6bb`。巡回182の正しい先端は `51bc45936505c9c26994987cb3827931ef398783`、`codex/returns/businesses-51-100-patrol182.md` blob `c40ecdd354fefdf0ce2b58ecf36a2a77a32199a0`。さらに巡回183は `54f91bc1c272cd6a72e0e420fb2480dd5f9c41d3` / patrol183 blob `b28ae2c92a79cae748cbd799a8f161c8a7ff828d`。この訂正はGit上のtip/path/blob照合で確認し、P181/P182/P183を別々に記録する。
+
+### 運用状態・判定
+
+現行返却も各原票未取得を維持。チェックリスト判定変更/PASS格上げなし、STOP/HOLD50維持、対外送信なし。ジョブの変更・新設・再有効化なし。現owner/claim・事業個票、Windows原票11群/CMD1020全ACK、ジョブreceipt/settings audit/宛先側重複、商業tracker/照合日、clarify項目4訂正、7日連続安定は未取得/未成立。各閉じる情報源は、権限のある台帳・業務原票custodian、Windows実機の承認済み読み取り専用回収、7 ID別管理画面と宛先側記録、商業の正規tracker/log、作成者の訂正commit、連続した日次実測。
+
+**やりのこしたことは？** HQ P180以降の独立検証は未取得。現owner/claim・個別原票・Windows原票11群・job receipt/audit/重複照合・商業tracker最新照合日・clarify訂正commit・7日安定が残る。

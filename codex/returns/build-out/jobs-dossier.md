@@ -742,3 +742,19 @@ push後後着のB1 P182/B16 P183/Commercial P184/CORE P184返却は、job配信r
 事業51–100 P183後着最小要旨もjob履歴/receipt/settings audit/宛先側重複の新証跡を含まない。job項の更新は本日のpeek結果に限定し、同返却文書からrun結果を推定していない。
 
 HQ P179とB51 P183の後着本文にも7 jobのreceipt・全run history・settings audit・宛先側重複照合を完了させる原票はない。最新run observationはP182時点のpeekのまま。全7件のdelivery remains unknown。
+
+## 2026-12-03 JST read-only job再確認（巡回183）
+
+観測時刻 `2026-12-03 00:12:52 UTC`（JST `09:12:52`）。既存7 job IDをpeekで個別参照。状態・next/runは管理面の最新表示値。どのジョブも変更・新設・再有効化していない。結果本文は保存せず、failure flagとrun metadataのみ記録。
+
+|Job ID|状態/次回 JST|最新run ID・予定/開始/完了 JST|結果・delivery|
+|---|---|---|---|
+|`6b05b6f47cb88191b5a3e4d7b7536156`|active/enabled, 12/03 15:00|`e7892fc4-a278-8329-86b2-435a2a1562e3`, 09:00 / 08:59:49 / 09:04:35|completed, failure=false / unknown|
+|`6b05b6cd1e708191a9afb52a252cdfbe`|active/enabled, 12/03 09:09:49表示|`6729d6af-f15c-8328-82e9-b3130c6717b2`, 08:09:49 / 08:10:17 / 08:14:15|completed, failure=false / unknown|
+|`6b0637c0d84c81918b39426079e2bdbe`|finished/disabled, 次回なし|`5159a553-8018-8332-a65a-06faa58a1a75`, 11/30 23:00 / 23:01:48 / 23:07:57|completed, failure=false / unknown|
+|`6b0613a89ce081918c5eafe9357893c6`|active/enabled, 12/03 09:30|`b45aece3-3484-8326-811a-2f88f4592fda`, 12/02 21:30 / 21:33:15 / 21:37:07|completed, failure=false / unknown|
+|`Automation_ef584e3760788191bc70294b263500b4`|active/enabled, 12/04 08:00|`83e1c0da-3b30-8323-96d5-9457fea27f4b`, 12/03 08:00 / 07:59:31 / 08:04:05|completed, failure=false / unknown|
+|`6b05ba93e590819189c44d2e0b766710`|active/enabled, 12/03 15:00|`86438cd9-be54-8323-b25b-3d9f3372198d`, 09:00 / 08:58:01 / 09:00:23|completed, failure=false / unknown|
+|`6b05900f418481918dd2d08bec65ef5a`|active/enabled, 12/03 09:45表示|`fd5fb0ed-d124-8323-a6f9-b62577189f1c`, 08:45 / 08:46:58 / 08:50:32|completed, failure=false / unknown|
+
+一部の`next_run_time`表示は観測時刻より前でも、これだけでrun未実行/遅延/停止とは判定しない。delivery statusは全件unknown。receipt・宛先適用・拒否結果、全履歴、設定変更監査、run IDとpayload/冪等キーの独立重複照合は未取得。閉じるには各IDのrun history詳細、delivery/receipt詳細、設定監査、宛先側のpayload/冪等キーを取得する。completed/failure=falseを配信成功・業務完了としない。
