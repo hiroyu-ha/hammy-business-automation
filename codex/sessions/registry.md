@@ -2746,3 +2746,22 @@ Build `9f4ecf3e493002e8c07d7f918390f475b69fa603`、B1 `8ba793613d9bc7e5cddbf5a34
 - B51代替の開始時tip `66306cc8…`は指定P257より先だった。本文未読・巡回番号未確定としてSHA-only記録し、P257本文は指定SHAから別途読了。元レーン本文は未読。
 - 本文読了後の`ls-remote`でHQ `0571c5d7a5dfc355f4e3354c1e7a0d60b2edf956`、B1 `a734b141641dcc899a0aca6c1bcfc3e20f874fa1`への前進を観測。どちらもSHA-only、未読・未集約。
 - P210 cutoffは訂正要・未解消。訂正commit・独立した時点差原典なし。チェックリスト判定変更/PASS格上げなし。STOP/HOLD50維持。外部送信なし。7 jobへの変更・作成・再有効化なし。
+
+
+## 巡回234 集約（2026-12-03 JST）
+
+巡回233完了SHA `3240b292e3f0608a3caa4bd7a3512041bcb6d044` は開始時 `ls-remote` とHEADに一致（subject `Aggregate patrol 233 HQ and department returns`）。開始時測定後にfetchした。
+
+| ref | 開始時先端 | 実読commit/path/blob |
+|---|---|---|
+| HQ | `11ffe6a2bcfc17f5c968aa6a7fb2f40dc200e2f3`（P241） | P241 `codex/returns/hq.md` `0722e27149037ad6dcfa98c4244accd7fb752b20`; P240 body `d54e6b8063887e7ad4687cb0df8a9fd3ff808c5f` / blob `20a5a4d1cbccaffc0dd9684ebbab445cfb1e4beb` |
+| B1–15 | `14a446d7e20634a4fb4b6f5320ecc0960fdbd6f2` | P252 body `a734b141641dcc899a0aca6c1bcfc3e20f874fa1`, `businesses-1-15.md` blob `5e3dc69bdc7fc581fc9e4ac0bf5b5fdf9c1a6866`; post-push note `14a446d…` blob `568102bc3747aecfeebdcef005939edfd6122598` |
+| B16–50 | `ccf096c5d1807019ee3bdbf2eb7bcfbab390615f` | P244 `businesses-16-50.md` blob `9f1cb4ebaf736ed6261f0e9db8de7e4773df547c` |
+| B51–100 alt | `b7388d09c8b1eddd69f23e3639999cdd55f669b7` | P259 alternate `businesses-51-100-patrol259.md` blob `b158390fc2b4408a808f53b52108d565a819c5c6`; original lane unread |
+| Commercial | `b6dfe36ff216d115bc79d790ca2a97c328ceab10` | P249 `commercial-execution.md` blob `111a68db6ca8afdca90939399d120cd33e05309e`; `commercial-owner-handoff.md` blob `5dc9fe35ec06f60401a2281af08bbc9ad18ed793`; division page blob `a7944720f610e4a3336e1f4ea7e4844c92712dcf` |
+| CORE | `ad3b63600a49eae166783f364f9ba7793c3d425c` | P253 `core.md` blob `ab861fc0bbc74c5ce241b20e5a8f6cb21cfe49b5` |
+| feat | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | checklist source reference only; no edits |
+
+HQ P241 verification cutoff: B1 P252, B16 P243, B51 alternate P258, commercial P249, CORE P253, Build P232. Current B16 P244 and alternate B51 P259 are after HQ cutoff, read as department returns but not HQ-verified. P210 remains correction-required/unresolved: no correction commit and no independent time-stamped source for a time-difference explanation. Checklist item states unchanged, PASS upgrades 0. STOP/HOLD50 unchanged. No external actions; no scheduled-job changes. Full aggregation, source-to-blob mapping and remaining-source owners are recorded in `codex/returns/build-out/FINAL-v2.md`巡回234 section.
+
+読了後のref再測定（2026-12-03 22:17 JST）で商業refが `556210449b23a1e0a77d1eb91efcd08539ffa3da`へ前進していた。開始cutoff後の未読refとしてSHA-only記録し、本文・巡回番号・完了・検証状態は未確認、今回未集約。その他の対象refとbuild-outは測定時に開始値から不変。

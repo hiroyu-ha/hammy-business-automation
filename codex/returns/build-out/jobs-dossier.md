@@ -1554,3 +1554,10 @@ peek測定は21:49:54 JST頃。取得範囲は管理状態・scheduleと各job�
 | `6b05900f418481918dd2d08bec65ef5a` | active/enabled・毎時45分 | 21:45 / 21:44:41 / 21:48:01; `7a50d31b-7f60-8326-b618-f64f1599c57f` | completed、result ID一致。receipt/宛先eventなし、重複未確認。 |
 
 管理状態は6 active/enabled、1 finished/disabled。peekは現在状態と各IDの最新run/result metadataに限定され、当日全発火一覧ではない。必要な追加取得物は、各job管理画面のRun history全件（run ID・scheduled/started/completed・status・payload/stable business ID）、Delivery detailのreceipt ID/宛先、settings auditの変更前後・実施者・時刻、宛先event auditを同一業務keyで突合できる記録。ここから配信成功、全発火、重複なしを推定しない。job作成・変更・再有効化・改名・手動実行・再送なし。
+
+
+## 巡回234 — ジョブ情報の観測範囲
+
+本巡回ではジョブ管理画面/APIをpeekしていない。したがって既存7 IDの現状態、周期、当日発火・run結果、delivery receipt、重複有無について新しい実測を追加しない。前回のread-only観測を本日の新観測に読み替えない。ジョブの作成・変更・再有効化・改名・手動起動・再送なし。
+
+この記録は「観測なし」であり、ジョブが発火しなかった、配信された、重複しなかった、のいずれも意味しない。次回照合に必要な画面取得物は、各既存job IDの管理詳細（現在のenabled/statusとschedule）、Run history全件（run ID、scheduled/start/end、status、payloadまたはstable business ID）、各runのDelivery detail（receipt ID、宛先とaccepted/rejected状態）、settings audit（変更時刻・actor・変更前後値）、宛先event audit（同一業務キー/idempotency key）。これらが揃うまで配信と重複は未確認のまま。

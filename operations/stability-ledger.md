@@ -1393,3 +1393,19 @@ peekはread-only metadataのみで、全run履歴・receipt・宛先側受領/�
 | `6b05900f418481918dd2d08bec65ef5a` | active/enabled | `7a50d31b-7f60-8326-b618-f64f1599c57f` 21:45→21:44:41→21:48:01 | completed | receiptなし、独立重複照合なし |
 
 **重複:** run ID/result IDの一致は見たが、payload識別子・idempotency key・宛先eventとの独立照合は未取得のため未確認。**回収:** completedはrun metadataのみ。delivery receipt・宛先側受領/適用/拒否eventは未取得。**安定:** 7日連続の条件は未成立・未認定。全run history、各Delivery detail/receipt、settings audit、同じbusiness keyの宛先event auditが必要。既存job操作なし。STOP/HOLD50維持、対外送信なし。
+
+
+## 2026-12-03 JST — 巡回234時点の安定記録境界
+
+この巡回では既存ジョブ管理画面の状態・run history・delivery receiptを実測していない。よって当日の発火、結果回収、重複、復旧について新しい日次実測は追加しない。以前の同日観測を再掲・後埋めせず、安定日数も加算しない。
+
+| 観測項目 | 今回の実測 |
+|---|---|
+| 既存job IDの現在状態・周期 | 未観測 |
+| 当日発火run ID・結果 | 未観測 |
+| delivery receipt/宛先受信 | 未観測 |
+| 独立した重複照合 | 未観測 |
+| 復旧イベント | 未観測 |
+| 7日連続の安定判定 | 未認定 |
+
+これは「未観測」であり、発火なし・重複なし・配信成功の意味ではない。続行には既存job管理画面のID別状態、当日を含むRun history、Delivery receipt、宛先event audit、必要なsettings auditが必要。過去日後埋め・未来日先埋めなし。STOP/HOLD50維持。

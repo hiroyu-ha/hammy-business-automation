@@ -931,3 +931,12 @@ feat本体 `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`を参照。HQ P238本体�
 参照本体は `feat/initial-handover-index` @ `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。本提案の項目状態は本体表に合わせたままで、今回の判定変更・PASS格上げは0件。今回の部門返却/HQ文書照合は業務原票や現claim/receiptの代替にならない。P210 cutoff不一致は訂正要・未解消、訂正原典未取得。STOP/HOLD50を維持。
 
 巡回233の根拠commitとblobは `codex/returns/build-out/FINAL-v2.md` の巡回233表を参照。HQ P239のcutoff外の返却はHQ検証済みと扱わず、B51代替の開始時未読tip `66306cc8bf51f5cd0a5c3487b50e2686233618e3`と読了後のHQ/B1前進はSHA-onlyで別途保留。
+
+
+## 巡回234同期（feat本体の判定を据置）
+
+参照本体: `feat/initial-handover-index` @ `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。HQ P241（`codex/returns/hq.md` blob `0722e27149037ad6dcfa98c4244accd7fb752b20`）と部門返却（B1 P252、B16 P244、B51代替P259、商業P249、CORE P253）の本文/blobを実読した。HQ cutoffはB1 P252、B16 P243、B51代替P258、商業P249、CORE P253、Build P232。従ってB16 P244およびB51代替P259は部門返却として読了したがHQ検証範囲外。
+
+今回のGit文書・cutoff照合では業務原票、current owner/claim、受領receipt、Windows実機証跡の新規独立照合を得ていない。20項目の提案状態を本体判定に同期して据え置く。変更0件、PASS格上げ0件。本体checklistは変更していない。P210不一致は訂正要・未解消で、訂正commitも独立時点差原典も未取得。STOP/HOLD50維持。
+
+出典とblob対応、未取得の閉じる情報源は `FINAL-v2.md` の巡回234集約表を参照。未取得の主項目: 現claim/ownerと個別原票、B04/B06、B20・B35/B44・B41/B45、B73/item08、Windows原票11群/CMD1020、ジョブreceipt/settings audit/重複照合、商業trackerの正規所在と最新照合日、clarify項目4訂正、7日安定記録。
