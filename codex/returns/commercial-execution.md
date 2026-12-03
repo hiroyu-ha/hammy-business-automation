@@ -5404,3 +5404,24 @@ STOP・HOLD50維持、判定変更・PASS格上げなし、対外送信・応募
 この後着で、Build P266の文書cutoffはB16 P279までで、B16 P280を含まないことを確認した。B1 P280のBuild行のSHA/path/blob不一致もP266で解消されていない。Build P266は商業P283をcutoff表に記載するが、商業tracker原票・最新照合日の取得を示さない。P210訂正原典、HQ P266/P267参照差、B16 P276/Build P262の作成元訂正、正規tracker/custodian/ACL・assignment/claim・公式date field/latest auditは引き続き未取得。前回のDrive検索4件は候補0件であり、存在不存在の証明とはしない。照会文未送信、STOP・HOLD50維持、判定変更・PASS格上げなし。
 
 **やりのこしたことは？（後着分含む）** tracker原票・custodian/ACL・assignment/claim・公式照合日/auditの取得と本部照合、P210/HQ P266/P267/B16 P276の権威原典、B1 P280 Build参照不一致の訂正、B16 P280と商業P283を扱う後続Build cutoff、各業務原票およびB51通常laneの確認。
+
+### 巡回285 — 継続照合・cutoff記録
+
+開始時の`git ls-remote`で商業P284 `efebf6dc68769c3bde3d8af7b24d8fa2fa5d55e1`、HQ P273 `00beeb881bf678b971d38ab750c1884f0d09ecc8`、Build P266 `c6cd1ba1849cb62947fdaaae02433cf353231236`、B1 P282 `2a2a2b2ea4612e31e80122a91e7471618af2f042`、B16 P280 `a32642607643691cc249a3247dba6395d7af2d32`、B51代替P303 `9aae003aad1c5836c07796b70e61915516dfe5c0`（parent P302 `12e5c6448c2f2d0c6da0115ff85296e41b68b381`）、CORE P292 `d364e2c80e194d0fb4c58635700e947e00401c1d`を測定し、各refからfetchした。git identityは`LPアトリエハマ <lpatorieham@gmail.com>`、直近commitのauthor/committerと一致。HQ P274は開始時未着・未読。
+
+| cutoff | commit | 実読path — blob | 確認範囲 |
+|---|---|---|---|
+| HQ P273 | `00beeb881bf678b971d38ab750c1884f0d09ecc8` | `codex/returns/hq.md` — `f438a8e4d5b151409a63e1d1f1a809a91ded11da` | B16 P279とB1 P280の文書収載をSHA/path/blobで確認。業務原票・owner/claim/receiptの独立証明ではない。|
+| Build P266 | `c6cd1ba1849cb62947fdaaae02433cf353231236` | `codex/returns/build-out/patrol-266.md` — `82d1b38e582190b3d48ba09b2b9a5f2e09693edc`; `FINAL-v2.md` — `f0788a63a1ae0545c692c26590a8b0e7cf3a14ec` | P279を含みP280は未収載。B1 P280行はP279由来のSHA/path/blobを指し不一致。商業P283のcutoff記載はあるがtracker原票の取得ではない。|
+| B1 P281 / P282 | `f855a3088c9cfd57b17f238592e6ea1bf81b5cca` / `2a2a2b2ea4612e31e80122a91e7471618af2f042` | `codex/returns/businesses-1-15.md` — `c89bab06dc191a10a614898930f590d043436cc2` / `015dbdc2fbc8e9c719c68c484f816d62df3fe3fb` | P281 parent本文とP282後着差分を別cutoffで実読。B04/B06等原票未取得。|
+| B16 P280 | `a32642607643691cc249a3247dba6395d7af2d32` | `codex/returns/businesses-16-50.md` — `1360bf93a73fcc88fe257d633e372b36b66c2c2c` | HQ P273のP279収載とBuild P266のP280未収載を区別。業務原票/owner/claim/receipt未取得。|
+| B51代替P303 | `9aae003aad1c5836c07796b70e61915516dfe5c0` (parent P302 `12e5c6448c2f2d0c6da0115ff85296e41b68b381`) | `codex/returns/businesses-51-100-patrol303.md` — `849f884df280e44d527e05add3661d7057d0b98b` | P303本文を実読。代替lane、通常名元laneとitem08の原票/custodian未取得。Build P266未着はP302作成時点の記録。|
+| CORE P292 | `d364e2c80e194d0fb4c58635700e947e00401c1d` | `codex/returns/core.md` — `c6ae49484ce922c86a67704f6ad261f3cd58b1c4` | P292差分を実読。Windows原票11群/CMD1020証拠未取得、`BLOCKED`。Build P266未着も過去cutoff記録。|
+
+商業P283累積文書によるCORE P288 path訂正は確認済み（正path `codex/returns/core.md`、blob `050f2ad3feaaefd012c5920c2da9a965458f19b6`）。P282歴史commitは不変。HQ P274は開始時未着で、その後の再測定でも未着・未読。Drive read-onlyの今回検索（P210原典、tracker/custodian/ACL/date audit、HQ P266/P267参照差、Build P262/B16 P276訂正）は4件とも候補0件。検索範囲内で特定できず、Drive全体に資料がないとの証明ではない。
+
+開始後の再測定ではB1 branchがP282追補commit `dfe08e585b50ca763dd4d854cf25162fdb9e7761`（parent `2a2a2b2ea4612e31e80122a91e7471618af2f042`）へ進んでいたため、別cutoffで実読した。`codex/returns/businesses-1-15.md` blob `9a449b3d0b0ad6c17ec98f80eeee0bf2064cf0e5`。この追補もP210・原票等を未取得とし、P282/CORE P288 path訂正commitを提示しない。これは開始時cutoffを遡及しない。
+
+正規tracker/custodian/ACL、assignment/claim、公式照合日fieldと最新completed audit event、商業の最新照合日は未取得。P210 cutoff原典、HQ P266/P267参照差の同期時点原典、B16 P276/Build P262 blob差の作成元訂正も未取得・未解消。照会文は送信していない。STOP・HOLD50維持、判定変更・PASS格上げなし、対外送信等なし。
+
+**やりのこしたことは？** tracker/custodian/ACL・assignment/claim・公式照合日/audit原票の取得と本部照合、P210/HQ P266/P267/B16 P276/Build P262の権威原典、B1 P280 Build参照不一致の訂正原典、Build後続cutoffでB16 P280収載確認、事業51–100通常名元laneと各業務原票の取得。

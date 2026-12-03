@@ -3014,3 +3014,15 @@ push前に先端前進を再測定し、Build P265 `0eada507aab962249a81ae201403
 Build P266の本文cutoffはHQ P273・B1 P280・B16 P279・商業P283・CORE P291を含むが、B16 P280は含まない。B1 P280のSHA/path/blob参照差も残る。P302/CORE P292が記すBuild P266未着はそれぞれの過去cutoffであり、今回の後着を遡及しない。これらはGit文書収載で、業務原票の確認ではない。P210・HQ P266/P267・B16 P276/Build P262原典、tracker/custodian/ACL/claim/date auditは未取得。公式照合日は未取得のまま、照会文未送信。
 
 **やりのこしたことは？** 正規tracker原票と本部照合、P210/HQ/B16参照差、B1 P280 Build参照差の権威訂正、B16 P280を含む後続Build cutoff、各業務原票・実owner/claimおよびB51通常laneの確認。
+
+### 巡回285 — owner handoff照合更新
+
+開始時に実測した自部門P284 `efebf6dc68769c3bde3d8af7b24d8fa2fa5d55e1`と各関係refをfetchした。HQ P273 `00beeb881bf678b971d38ab750c1884f0d09ecc8` (`codex/returns/hq.md`, blob `f438a8e4d5b151409a63e1d1f1a809a91ded11da`)はB16 P279/B1 P280を文書cutoffとして収載。Build P266 `c6cd1ba1849cb62947fdaaae02433cf353231236` (`patrol-266.md`, blob `82d1b38e582190b3d48ba09b2b9a5f2e09693edc`; `FINAL-v2.md`, blob `f0788a63a1ae0545c692c26590a8b0e7cf3a14ec`)はB16 P279まででP280を含まず、B1 P280行のSHA/path/blob不一致も残る。HQ P274は開始時未着・未読。
+
+別cutoffでB1 P281/P282 (`f855a3088c9cfd57b17f238592e6ea1bf81b5cca` / `c89bab06dc191a10a614898930f590d043436cc2`; `2a2a2b2ea4612e31e80122a91e7471618af2f042` / `015dbdc2fbc8e9c719c68c484f816d62df3fe3fb`)、B16 P280 (`a32642607643691cc249a3247dba6395d7af2d32` / `1360bf93a73fcc88fe257d633e372b36b66c2c2c`)、B51代替P303 (`9aae003aad1c5836c07796b70e61915516dfe5c0`, parent P302 `12e5c6448c2f2d0c6da0115ff85296e41b68b381`; blob `849f884df280e44d527e05add3661d7057d0b98b`)、CORE P292 (`d364e2c80e194d0fb4c58635700e947e00401c1d` / `c6ae49484ce922c86a67704f6ad261f3cd58b1c4`)を別cutoffで実読。各返却の文書cutoffは業務原票、正規owner/claim、receipt/QAの独立取得ではない。B51代替laneは元laneの証拠を補わない。
+
+商業P283の累積文書でP282/CORE P288のpath誤記は修正済み。P210、HQ P266/P267、B16 P276/Build P262、B1 P280参照差は権威原典がなく未解消。Drive read-only検索4件は候補0件（検索範囲内で未特定）。公式照合日field/latest audit、正規tracker/custodian/ACL、assignment/claimの原票と最新照合日は未取得。照会文未送信。
+
+開始後の別cutoffとして、B1のP282追補commit `dfe08e585b50ca763dd4d854cf25162fdb9e7761`（parent `2a2a2b2ea4612e31e80122a91e7471618af2f042`）を実読。`codex/returns/businesses-1-15.md` blob `9a449b3d0b0ad6c17ec98f80eeee0bf2064cf0e5`。原票・公式照合日等は未取得のままで、P282/CORE P288のpath訂正commitは確認できない。開始時cutoffとは区別する。
+
+**やりのこしたことは？** tracker原票と本部照合、P210/HQ/B16/B1参照差の権威訂正、Build後続cutoffのB16 P280収載、各業務原票/owner/claim、B51通常名元laneの確認。
