@@ -2363,3 +2363,46 @@ HQ P180 `857855e00178c4152aead84333904de439d676ba`はbuild-out P182等を含む�
 | CORE P187 | `ae2f38d7b971671c163d71dc329c1ce388a9cdb5` / `codex/returns/core.md` / `f2ce28063d431625ab1fa0a6c2646ff47210eddc` | P187節を実読。Windows原票11群と現custodian/claim未取得、CMD1020 BLOCKEDを維持。HQ181・構築184 cutoff後着。|
 
 これらの後着本文に、未取得原票を取得済みとする証跡は確認できない。P187等の各部門申告は返却文書としての記載確認であり、業務一次原票の独立検証ではない。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。
+
+## 2026-12-03 JST — 巡回183独立検証（構築185集約・部門最新返却）
+
+### 開始時ref実測とfetch
+
+開始時に`git ls-remote --heads origin`で全branch先端を実測し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`を実行した。実測とfetch後のrefは一致した。
+
+| branch | 開始時SHA |
+|---|---|
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `codex/build-out` | `6ef10a53d2ed896073598075ab420729e63d60e5` |
+| `codex/hq-return` | `e74cf4f79b8af4b1875183df46286673fd1bfaee` |
+| `codex/businesses-1-15-return` | `c6fe637968678e31fe7e896f3e8356104837f7fb` |
+| `codex/businesses-16-50-return` | `c89ff97479bae91dcf781b9662f3107b22199af8` |
+| `codex/businesses-51-100-return` | `f8c58c1cc8dbe02386be067b2c166b4c5a9095b1` |
+| `codex/commercial-return` | `6c65813ef963fe307fb6c0632c0bdd79a2c21e2f` |
+| `codex/core-return` | `ae2f38d7b971671c163d71dc329c1ce388a9cdb5` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+
+### 部門返却の実読・blob照合
+
+| 対象 | 先端・実ファイル/blob | 実読した内容と照合結果 |
+|---|---|---|
+| 事業1–15 P185 | `c6fe637968678e31fe7e896f3e8356104837f7fb` / `codex/returns/businesses-1-15.md` / `d55c47534b6bbfbaaec10d6abe020d2acc89ae71` | P185追記を実読。B04/B06の宛先・購入資格、owner/claim、注文から受領までの原票、7 job全履歴/receipt/audit、CMD1020全ACK/全保存先検索を未取得としている。|
+| 事業16–50 P186 | `c89ff97479bae91dcf781b9662f3107b22199af8` / `codex/returns/businesses-16-50.md` / `0ee709a42a9475be1131491cb07695d8d3ff7e29` | P186追記を実読。B20/B35/B44/B41/B45の現行row/key、named owner/claim、本番writer/受付/判断原票は未取得。|
+| 事業51–100 P185 | `f8c58c1cc8dbe02386be067b2c166b4c5a9095b1` / `codex/returns/businesses-51-100-patrol185.md` / `f1ee3e7405bcd93b4ab10be17eb60b6f2c03aa21` | 最小要旨全文を実読。B63/B86/B96/B97/B73/item08の正規原票、owner/claim、QA/受入未取得。文書はHOLD50維持を記録。本文中の当該部門のshell取得失敗申告は同返却の記載として扱い、今回HQが実測・fetchした事実と混同しない。|
+| 商業実行 P187 | `6c65813ef963fe307fb6c0632c0bdd79a2c21e2f` / `codex/returns/commercial-execution.md` / `9fa0d8153103165272690cde72abbd53d1422b26`; `codex/returns/commercial-owner-handoff.md` / `4a7b683a7bf162a03651e0f8e92f433050d97786`; `divisions/commercial-execution.md` / `1f02f14abdce039d9f7f42a9dcbfc3f963545958` | 3文書のP187差分を実読。正規tracker/custodian、期間付き実担当、公式最新照合日は未取得。照会案は未送信。|
+| CORE P187 | `ae2f38d7b971671c163d71dc329c1ce388a9cdb5` / `codex/returns/core.md` / `f2ce28063d431625ab1fa0a6c2646ff47210eddc` | P187節を実読。Windows原票11群/current custodian/claim未取得、CMD1020 BLOCKED維持。|
+
+### 構築P185集約との照合
+
+構築先端`6ef10a53d2ed896073598075ab420729e63d60e5`（subject: `Aggregate patrol 185 returns and cutoff`）の`codex/returns/build-out/FINAL-v2.md` blob `6dd34ccfbdaebcd617f71377c0fc18c133d6fc94`を実読した。P185主表にはHQ P181、B1 P184、B16 P185、B51 P184、商業P186、CORE P186が登録され、ref/path/blobは各branch上の実体と一致する。FINAL-v2の最終cutoff後着表は、HQ P181 `e74cf4f…`、B1 P185 `c6fe637…`、B16 P186 `c89ff97…`、B51 P185 `f8c58c1…`、商業P187 `6c65813…`、CORE P187 `ae2f38d…`をSHAのみで「未読・今回集約対象外」としていた。これらの値は開始時実測と一致し、今回は個別fetchして表の上記範囲を実読した。P185集約への未読後着記載と今回の実読cutoffを混ぜず、P185の当時の記録を後から書き換えた扱いにもしない。
+
+構築補助資料もP185先端で実読: `codex/returns/build-out/checklist-proposal.md` blob `c6c9d3827ef737fd5712e487a74fe8dd8bd2998c`、`codex/returns/build-out/jobs-dossier.md` blob `5fa20515db22a13576f565878b34a413b37c3eb3`、`codex/sessions/registry.md` blob `e5396235f91b1164fc424f465d17ced2581e5e47`、`operations/stability-ledger.md` blob `9dcd217c6ff410ec5c33ca9c2ac99f09844bc104`。checklist proposalは判定変更/PASS格上げなし。jobs dossier・stability ledgerは文書に記録されたread-only peek/安定状況であり、本巡回で管理画面を再照会した結果ではない。delivery receipt・完全履歴・設定audit・宛先側重複の独立照合と7日連続安定は未取得/未認定。
+
+### 検証cutoffと境界
+
+HQ P181 `2e2945d1a56c5f7f75b8c6684fe9d8d5f9cedb0a`の主検証cutoffはbuild-out P183、B1 P183、B16 P184、B51 P184、商業P185、CORE P185。HQ P181追補とbuild-out P185集約には後着refの記録があるが、それだけで当該先端をHQが検証済みにはしない。今回の実読はGit文書、path/blob、および返却に記載された未取得状況の照合であり、業務原票・実画面の独立確認ではない。
+
+現owner/claim、事業原票、Windows原票11群、job全履歴/receipt/settings audit/宛先側重複照合、商業trackerと最新照合日、clarify項目4の訂正commit、7日安定記録は未取得または未認定のまま。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信・応募・投稿・納品なし、定期job変更・新設・再有効化・実行・再送なし。
+
+**やりのこしたことは？** 未取得/未認定の業務原票・owner/claim、Windows原票11群、job receipt/audit/宛先照合、商業tracker/照合日、clarify項目4の訂正commit、7日安定記録が残る。部門新返却の今回文書照合cutoff後の更新があれば、次回ref再測定・fetch・実読が必要。
