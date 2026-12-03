@@ -2803,3 +2803,23 @@ HQ P243本文 cutoffはBuild P234、B1 P252、B16 P245、B51代替P260、商業P
 P235 chronology: initial aggregate `fdfa6f91…` → commercial P251 blob correction `e7e72b2…`; correction source is verified actual P251 tip blobs. P235 original cutoff and post-cutoff corrected final tip are separate. Latest complete SHA and paths are in FINAL-v2巡回236 section.
 
 2026-12-03 23:03 JSTのpush前`ls-remote`ではBuild/HQ/B1/B16/B51代替/商業/CORE/featすべて開始時先端から不変。追加の後着refは未観測。完全SHAはFINAL-v2巡回236節。
+
+
+## 巡回237 集約登録（2026-12-03 JST）
+
+開始時`git ls-remote`: Build `402344be96b05b669d41a213749b10d052ec8c32`（P236完了先端と一致）、HQ `5e7e269b82c4c2ab517b39858b99e4e6db099ef2`、B1 `c62c3b3cb8e61b747635a29a70ce269b1a00d246`、B16 `f34ec6c7db663330440a7a790935a0fdd7cbafd1`、B51代替 `dcd5f8e168af81724e6063d19b76f4a5b75dd559`、商業 `26a2a22bb1bf4043cc49ff7652f4fc381b5dbb97`、CORE `fd8a574aaafb4f83c21e7128610fbef5a4ccebf1`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。
+
+| 対象 | 実読commit / path — blob |
+|---|---|
+| HQ P244 | `5e7e269b82c4c2ab517b39858b99e4e6db099ef2`; `codex/returns/hq.md` `b87abfa61c4dc0a03f008c08e3f4f4e6020fd6de` |
+| B1 P254 | `c62c3b3cb8e61b747635a29a70ce269b1a00d246`; `businesses-1-15.md` `6d46069821a513bb67b156d832122b66bb0d9e01` |
+| B16 P247 | `f34ec6c7db663330440a7a790935a0fdd7cbafd1`; `businesses-16-50.md` `b365e542603e33ef70229b17ab2216b460bc097a` |
+| B51代替P262 | `dcd5f8e168af81724e6063d19b76f4a5b75dd559`; `businesses-51-100-patrol262.md` `45e59010cab24130d345036cf0bead357e5ae250` |
+| Commercial P253 | `26a2a22bb1bf4043cc49ff7652f4fc381b5dbb97`; execution `224d90aaa2d70021ddccf3a11084076c8212db9b`, owner-handoff `35b8f5094393af1ac2b27041bb1b28d1896fdf57`, division `6e7c5afa8ab7d0f536f1ae04c2ed418ae7d05dd7` |
+| CORE P255 | `fd8a574aaafb4f83c21e7128610fbef5a4ccebf1`; `core.md` `ac695de1599bf6add6c23aac99cfc2ecd3d736ff` |
+
+HQ P244はP243検証範囲（Build P234、B1 P252、B16 P245、B51代替P260、商業P251、CORE P253）の文書/Git照合を記録し、業務原票を検証したとは扱わない。P210は訂正要・未解消、訂正commit・独立時点差原典とも未取得。返却は全てP243 cutoff後の部門先端。B1のP243検証ref不在という記述とHQ実commit履歴の矛盾は継続。fetch時にB51代替refがP263相当`a20705de713b071c456f2716ad66aa88c5a4c38d`へ進んでいたが本文未読のためSHA-only後着・未集約。元B51レーンも未着・未読。
+
+判定変更0件・PASS格上げ0件。現owner/claim、個別原票、Windows11群/CMD1020、job receipt/settings audit/重複、商業tracker/最新照合日、P210訂正原典、7日安定は未取得。閉じる情報源と各管理役割は `codex/returns/build-out/FINAL-v2.md` 巡回237節に記録。STOP/HOLD50維持、外部送信なし、job/model/設定変更なし。
+
+2026-12-03 23:20 JSTのpush前`ls-remote`でBuild/HQ/featは開始時値から不変。B1は`caf325c33c702d0e1bf4d4e8ec526ab70cd3a997`、B16は`3e42889bfdadb412cddd313617bd032bb3423534`、B51代替は`a20705de713b071c456f2716ad66aa88c5a4c38d`、商業は`e65bf25b5a14da60a38eb538c4427d3619e27f01`、COREは`3d68dcf3f0781ae8d74e861233085d62fb5992c6`へ開始cutoff後に前進。新tipは本文未読・未検証・未集約のSHA-only後着であり、巡回番号/完了状態は未確認。

@@ -960,3 +960,12 @@ B1 P254返却には「HQ P243検証が開始時refに見当たらない」との
 今回のGit文書照合は業務原票・current owner/claim・receipt・Windows実機証跡の新規独立照合ではない。20項目は現行本体判定に同期して据置き、判定変更0件・PASS格上げ0件。本体checklistは編集していない。P210不一致は訂正要・未解消。訂正commit/独立時点差原典なし。STOP/HOLD50維持。P235 initial aggregate `fdfa6f…`と後着blob correction `e7e72b…`は別commitとして集約記録に区別した。
 
 未取得（閉じる情報源）: current owner/claim・各事業の一次原票はcanonical record custodians、B04/B06・B20・B35/B44・B41/B45は各受付/本番監査custodian、B63/B73/B86/B96/B97とitem08は51–100原票管理者、Windows11群/CMD1020はCORE/実機保管者の承認済み非公開read-only経路、job receipt/settings audit/独立重複は既存job管理画面と宛先audit、商業tracker/dateは登録・ACL/assignment/date-field audit管理者、P210は訂正commitまたは権威監査原典、clarify項目4は訂正commitとbranch/blob inventory、7日安定は日次実測。今回job管理面peekはなく、台帳に新しいジョブ実測は追加していない。
+
+
+## 巡回237同期（本体判定据置）
+
+参照本体 `feat/initial-handover-index` @ `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。HQ P244 `5e7e269b82c4c2ab517b39858b99e4e6db099ef2`（`codex/returns/hq.md` blob `b87abfa61c4dc0a03f008c08e3f4f4e6020fd6de`）と部門返却（B1 P254、B16 P247、B51代替P262、商業P253、CORE P255）の本文/path/blobを確認。HQ P243 cutoff後の部門返却はHQ検証済みと扱わない。fetch後のB51 P263相当`a20705de713b071c456f2716ad66aa88c5a4c38d`は本文未読の後着ref。
+
+現行本体に同期し、チェックリスト判定変更0件・PASS格上げ0件。本体は変更していない。P210 cutoff表は訂正要・未解消で、訂正原典および独立時点差原典は未取得。STOP/HOLD50維持。push前再測定ではB1/B16/B51代替/商業/CORE refが開始cutoff後に前進していたが、新tipはSHA-only・未読・未検証・未集約。各完全SHAはregistry P237記録を参照。
+
+現owner/claimと個別原票は各canonical custodian、B04/B06・B20・B35/B44・B41/B45・B73/item08は各正規system/portfolio管理者の一次記録、Windows11群/CMD1020はCORE実機保管者、job receipt/settings audit/重複は既存job管理画面と宛先event audit、商業tracker/dateは登録・ACL・assignment・date-field audit管理者、P210は訂正commitまたは権威原典、元B51 laneとP263は各refの実本文が必要。7日安定は日ごとの実測が必要。詳細と未取得理由はFINAL-v2巡回237節。
