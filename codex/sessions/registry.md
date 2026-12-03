@@ -1863,3 +1863,32 @@ HQ192 P192のcutoffはB1 `4c00132…`、B16 `361b125…`、B51 `b4f633a…`、�
 既存7 jobは11:40 JSTに個別read-only peek。6 enabled/active、1集中枠はdisabled/finished。latest metadataは全件completed/failure=false、delivery unknown。詳細はjobs dossier巡回195、日次記録はstability ledgerに記載。設定変更・job操作なし。判定変更なし、STOP/HOLD50維持。
 
 巡回195の読了cutoff後、`git ls-remote`で事業1–15の先端`162f8ccc2da8b5a8db7520cce087f4d44d62e3d5`を確認。SHAのみでfetch・本文未読、今回未収載。HQ・他部門・build-outは測定時点で開始cutoffのまま。
+
+## 巡回196 — 実測ref・実読登録（2026-12-03 JST）
+
+開始時`git ls-remote --heads origin`の実測値をcutoffとし、対象枝をfetch後に同一SHAであることを再確認した。開始時未着なし。HQ194は指定SHAと実測一致するが、HQのcutoff表は現行最新返却より古いものを含むため、最新部門返却のHQ検証とは扱わない。
+
+| ref | 開始時commit | 実読path — blob SHA |
+|---|---|---|
+| `codex/hq-return` | `8bd63169c97cda8aad551c74faf939f36f947603` | `codex/returns/hq.md` — `cf2d92cd1bd7ab0cd3357e52bf8fe34675b0043b` |
+| `codex/businesses-1-15-return` | `7e94a48db31c48cd17e5ddad0338794f13fca276` | `codex/returns/businesses-1-15.md` — `7f1c7da907efe0409e1618f033840c0f89d2668b` |
+| `codex/businesses-16-50-return` | `f3c19b43e398f2898eb6a121c66ff2e197511b93` | `codex/returns/businesses-16-50.md` — `271e92c33a92dbbc14182192fa41add4d0d3aa01` |
+| `codex/businesses-51-100-return` | `d1e06cbef3019f425559958daf55237b16ad9065` | `codex/returns/businesses-51-100-patrol198.md` — `40b0ec318835e39d9110717461e8b5573e81273e` |
+| `codex/commercial-return` | `bae8dbedc29df1a5882f4fbb3c8eeb615383a39c` | `codex/returns/commercial-execution.md` — `ca3513be7115aa9164b6b1c0d459790e57d8996a`; `codex/returns/commercial-owner-handoff.md` — `16ce6ad76f378fa0960df9f09a2f32aaa6ebe228`; `divisions/commercial-execution.md` — `3a9365fcf3135e5fca1c8ffddf222ded0198a26c` |
+| `codex/core-return` | `a66b7e86e9e17db86074facea8ed44899db48f0e` | `codex/returns/core.md` — `39d8fb2dca568a77f94c82e0cdfdd7ee58015058` |
+| `codex/clarify-unknowns` (context only) | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | 変化なし。項目4訂正commit未確認、矛盾は未解決 |
+| `feat/initial-handover-index` (checklist baseline) | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 変化なし。本体非編集 |
+
+HQ返却は文書参照/path/blobの確認で、業務原票の独立検証ではない。現行部門返却の詳細・未取得事項は[FINAL-v2巡回196](../returns/build-out/FINAL-v2.md)。
+
+### 巡回196読了cutoff後のref再測定（SHAのみ・未読）
+
+| branch | 読了tip | cutoff後観測tip | 扱い |
+|---|---|---|---|
+| HQ | `8bd63169c97cda8aad551c74faf939f36f947603` | `3667adaf9021bde4c501ed3929877ee3d0011b6f` | 未fetch・未読 |
+| 事業1–15 | `7e94a48db31c48cd17e5ddad0338794f13fca276` | `de33c393e6bf764f5a40b6fbe402dd83fd11ebc7` | 未fetch・未読 |
+| 事業16–50 | `f3c19b43e398f2898eb6a121c66ff2e197511b93` | `8c27983bb5ebd91228216a9e7e4e472bda01f277` | 未fetch・未読 |
+| 事業51–100 | `d1e06cbef3019f425559958daf55237b16ad9065` | `b51a93ffe03b6e883f3a05cb86c7431a0ec6b811` | 未fetch・未読 |
+| CORE | `a66b7e86e9e17db86074facea8ed44899db48f0e` | `ce5d759bb1ceb4311b63c8e0ce608b2e4bcf2556` | 未fetch・未読 |
+
+商業・build-out・clarify・feat・mainは読了cutoffから変化なし。cutoff後SHAの内容は今回の登録・判定に使っていない。

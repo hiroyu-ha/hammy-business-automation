@@ -684,3 +684,7 @@ HQ P183 `839550e0e672ecb9af60de2b0b410b4f6e66e5b6`およびB1 P186 `9d8193cc7561
 ## 巡回195同期（2026-12-03 JST）
 
 基準本体: `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。項目02=PASS、19=PASS、他18項目も本体の現判定を維持する。今回実読したHQ192/193と部門最新返却（B1 `f50a80048df466ecf2ab2b7c1cb207aefa277b9d`、B16 `99a4752baaf55f7e6fa7725a4eae15339e0a872d`、B51 `3708eaeb38de84dfcf14619ad23a4a29e85193d4`、商業 `aad4bb8e79dbf986b6969f2ce14f2137f62cf519`、CORE `5e563390818b3be1fdb2fd9650fe66feff27e672`）はGit文書・参照の照合であり、業務原典の独立確認ではない。判定変更・PASS格上げなし。STOP/HOLD50維持。未取得はFINAL-v2巡回195節の閉じる情報源を参照。
+
+## 巡回196同期（2026-12-03 JST）
+
+基準本体は`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。02=PASS、19=PASS、他18項目も本体記載どおりを維持。今回実読したHQ194および5部門返却は返却文書・Git参照の証跡で、各業務原票の独立照合ではない。判定変更・PASS格上げなし。本体は編集していない。根拠のref/path/blob、未取得項目と閉じる情報源は[FINAL-v2巡回196](FINAL-v2.md)を参照。STOP/HOLD50維持。

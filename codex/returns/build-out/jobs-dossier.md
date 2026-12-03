@@ -951,3 +951,23 @@ delivery receipt、recipient受領/適用/拒否、全run履歴、settings変更
 配信receipt、受領・適用・拒否は未取得。payload/stable business ID/idempotency keyとrecipient logの独立照合をしていないため、重複有無は未確認。設定履歴を閉じるには各IDの「変更履歴」画面のactor・時刻・schedule旧新値、配信結果を閉じるには各runの「配信/通知receipt」画面のreceipt ID・recipient・時刻・result code、重複照合にはrecipient側の同一業務ID/idempotency keyの受信・適用logが必要。peekのmetadataはこの取得物の代替ではない。
 
 新規作成・変更・改名・再有効化・手動run・再送なし。STOP/HOLD50維持。
+
+## 巡回196 — 既存7 ID read-only peek（2026-12-03 11:56:53 JST）
+
+同時刻に既存7 IDを個別に再確認。既存設定・周期を変えず、名称や結果本文は公開台帳へ複製していない。6 IDはenabled/active、集中枠IDはdisabled/finished。周期は前回表示と同じ。最新run/result metadataは各IDで一致し、completed・failure=false。配信statusは7件すべてunknown。これは管理面の最新run metadataであり、run本文・receipt・宛先受領を検収したものではない。
+
+| 既存job ID | 状態 | 周期（管理面表示） | latest run ID | scheduled JST | started–completed JST | metadata |
+|---|---|---|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | enabled / active | 毎日09:00・15:00・21:00 | `e7892fc4-a278-8329-86b2-435a2a1562e3` | 12/03 09:00 | 08:59:49–09:04:35 | completed、failure=false、result ID一致、delivery unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | enabled / active | 毎時（開始分49秒） | `49933766-05a8-8333-908c-8436108a124d` | 12/03 11:09:49 | 11:08:03–11:10:44 | completed、failure=false、result ID一致、delivery unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | disabled / finished | 毎時、11/30 23:00 JST終了 | `5159a553-8018-8332-a65a-06faa58a1a75` | 11/30 23:00 | 23:01:48–23:07:57 | completed、failure=false、result ID一致、delivery unknown。本日発火表示なし |
+| `6b0613a89ce081918c5eafe9357893c6` | enabled / active | 毎日09:30・15:30・21:30 | `e962b313-4790-8332-9d5d-b43afea1a225` | 12/03 09:30 | 09:30:32–09:35:10 | completed、failure=false、result ID一致、delivery unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | enabled / active | 毎日08:00 | `83e1c0da-3b30-8323-96d5-9457fea27f4b` | 12/03 08:00 | 07:59:31–08:04:05 | completed、failure=false、result ID一致、delivery unknown |
+| `6b05ba93e590819189c44d2e0b766710` | enabled / active | 毎日09:00・15:00・21:00 | `86438cd9-be54-8323-b25b-3d9f3372198d` | 12/03 09:00 | 08:58:01–09:00:23 | completed、failure=false、result ID一致、delivery unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | enabled / active | 毎時45分 | `6c529afc-bfb0-832e-9c0b-f3b767f95e87` | 12/03 11:45 | 11:41:31–11:44:04 | completed、failure=false、result ID一致、delivery unknown |
+
+**いま確認できたこと:** IDによる最新状態・周期・最新run時刻と管理metadata。6 active、1 finished/disabled。最新runは6 activeで当日、disabledは11/30最終。各latest result IDはrun IDと同一で、metadataはcompleted/failure=false。
+
+**まだ足りないもの:** 7件の配信receiptとrecipientの受領・適用・拒否、全期間の設定変更監査履歴、独立した重複照合は未取得。run IDが異なることだけでは業務上の重複なしを証明しない。取得に必要な画面値は、(1) 管理画面の各job→各latest run→「配信/通知receipt」でreceipt ID・宛先・受領日時・結果コード、(2) 各jobの「変更履歴/schedule audit」で変更者・変更時刻・旧新設定、(3) recipient側受信・適用・拒否ログの安定業務ID/idempotency keyと対応run ID。3種の情報を同一期間で突合する必要がある。
+
+job設定変更・新規作成・改名・再有効化・手動run・再送なし。STOP/HOLD50維持。対応する単日観測は[安定台帳](../../operations/stability-ledger.md)巡回196欄。
