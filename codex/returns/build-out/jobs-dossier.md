@@ -1286,3 +1286,22 @@ peekのAPIは各IDのlatest run/resultしか返さず、next timeが過ぎたact
 **まだ足りないもの:** 各jobの管理画面Run history（全run ID/予定時刻/開始/終了/status/result ID）、Delivery detail（recipient・message/receipt ID・送信結果・受領/拒否時刻）、Settings audit（周期/宛先/設定のbefore-after・変更者・時刻）、宛先側の受領/適用/拒否event logとstable business/idempotency key。これらを管理者がread-onlyで取得し、runとreceipt/recipient eventを同じ識別子で照合する必要がある。latest summaryから未掲載の過去runや重複なしを推測しない。
 
 操作なし。jobは新設・変更・再有効化・改名・手動実行・再送していない。受信側証跡が揃うまでdeliveryと重複は未確認。
+
+
+## 巡回216 read-only再確認（2026-12-03 17:11 JST頃）
+
+既存7 exact IDだけを読み取り専用peekした。設定変更・新設・再有効化・改名・手動実行・再送なし。時刻はAsia/Tokyo。
+
+| exact job ID | state / cadence | latest run (scheduled / started / completed JST) | result / delivery |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | active / daily 09:00, 15:00, 21:00 | `7ddb5849-c564-832f-ac70-493cdbe8c621` (15:00 / 15:02:48 / 15:06:30) | result ID matches, completed / unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | active / hourly | `add19fb8-7898-8325-ac1b-dbdc15d421af` (17:09:49 / 17:09:16 / not completed; in_progress) | latest result still old run `23b7ac37-af3c-832e-9ec6-0ed1fc5918e3` (16:11:41); mismatch / unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | finished・disabled / ended Nov 30 | `5159a553-8018-8332-a65a-06faa58a1a75` (Nov 30 23:00 / 23:01:48 / 23:07:57) | matches, completed / unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | active / daily 09:30, 15:30, 21:30 | `f4e8dd2f-7184-8324-9981-06418a0f8baa` (15:30 / 15:29 / 15:33:45) | matches, completed / unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | active / daily 08:00 | `83e1c0da-3b30-8323-96d5-9457fea27f4b` (08:00 / 07:59:31 / 08:04:05) | matches, completed / unknown |
+| `6b05ba93e590819189c44d2e0b766710` | active / daily 09:00, 15:00, 21:00 | `1c1eaebe-feb4-8329-bd72-76d97eeae690` (15:00 / 14:59:11 / 15:02:19) | matches, completed / unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | active / hourly :45 | `fd7d6f2a-48d8-8329-8c2b-bd188aa99268` (16:45 / 16:49:05 / 16:52:19) | matches, completed / unknown |
+
+管理metadata時点でactive 6、finished/disabled 1。6件はlatest result ID一致・completed、1件（hourly）はrunがin_progressでresultは旧runのまま。receipt/宛先受領・適用・拒否、全run履歴、設定監査、独立重複照合は未取得。run metadataから配送成功・重複なしを推定しない。閉じる取得物は各IDの管理画面Run history全件（run ID・予定/開始/終了/status/result）、Delivery detail（recipient/status/receiptまたはmessage ID）、Settings audit（前後値・主体・時刻）、宛先側activity/auditでrun IDとstable business ID/idempotency key・適用/重複/拒否を結ぶ記録。
+
+**不足:** hourly jobのin-progress run終端と対応result、7 IDすべてのdelivery receipt/宛先側receipt、全履歴、設定監査、宛先側の重複/適用記録。jobの変更・新設・再有効化・改名・手動実行・再送なし。STOP/HOLD50維持。

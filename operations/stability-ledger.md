@@ -1173,3 +1173,15 @@ clock実測は2026-12-03 06:26 UTC（JST 15:26）。既存7 IDをread-only peek�
 - **Recovery:** no recovery event independently verified; settings audit and OS/FLEET evidence were not obtained in this peek.
 - **Boundary:** no job created, changed, renamed, re-enabled, manually run, or resent. STOP/HOLD50 retained; no external transmission.
 - **Stability:** this is a refresh on the same date, not a second day. Seven consecutive observed days are not established. No backfill or future prefill.
+
+
+## Day 1 refresh — 2026-12-03 JST, approximately 17:11
+
+- **Source/input:** the same seven exact existing IDs in `codex/returns/build-out/jobs-dossier.md`巡回216; individual read-only peeks. No job settings or execution action was submitted.
+- **State:** six active, one finished/disabled. Exact IDs/cadence are in the dossier.
+- **Firing/result:** six latest run records showed completed and matching result IDs. Hourly job `6b05b6cd1e708191a9afb52a252cdfbe` returned run `add19fb8-7898-8325-ac1b-dbdc15d421af` as in_progress with no completion; its latest result still referenced previous run `23b7ac37-af3c-832e-9ec6-0ed1fc5918e3`. Disabled November intensive had no 12/03 firing in its latest metadata.
+- **Delivery/result collection:** delivery remains unknown for all seven. No receipt or recipient acceptance/application/rejection evidence was returned.
+- **Duplicates:** not independently checked; no recipient stable business ID/idempotency-key and applied-event join was available. Do not infer no duplicates.
+- **Recovery:** settings audit and OS/FLEET evidence were not obtained; no recovery event is claimed.
+- **Boundary:** read-only metadata only. No job creation, modification, renaming, reactivation, manual execution or resend. STOP/HOLD50 retained; no external transmission.
+- **Stability:** same calendar day as earlier observations; this is not another day. Seven consecutive observed days are not established. No backfill or future prefill.

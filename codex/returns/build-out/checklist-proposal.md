@@ -786,3 +786,8 @@ HQ P212 `a76208d6e628b71cd451126d5769645b4ae0407b` とB16 P218 `7c1688c2bd8e2ba7
 ### 巡回215後着同期追記（B51代替P226）
 
 B51–100代替P226 `codex/businesses-51-100-return@3787623789428a0e0482e6485c41e4d2ab9d979d` の `codex/returns/businesses-51-100-patrol226.md` blob `c0bcb9fca38ee919d23a3f8ae37a544ba48cc2a3`を実読。P225参照とHQ P213の文書照合が記載される一方、個別原票・owner/claim・元レーンは未取得。判定は項目02/19=PASS、他はfeat本体どおり、08=Not retrievedから変更しない。PASS格上げなし、本体未編集、HOLD50維持。
+
+
+## 巡回216同期（feat本体との照合のみ）
+
+照合元: `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`, `acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`。項目02・19は本部判定PASSを維持。残り18項目も本体の現行判定どおりで、08はNot retrieved。今回のHQ/部門返却は文書/Git参照の照合であり業務原票の独立照合ではないため、判定変更・PASS格上げなし。本体ファイルは変更していない。B16に提示されたP221 SHA `210fd1c...` は実測tipでなくP220の親であることを記録する。P210 cutoff不一致は訂正原典がなく未解消。
