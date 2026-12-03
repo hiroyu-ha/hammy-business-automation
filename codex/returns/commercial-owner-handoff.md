@@ -1129,7 +1129,7 @@ push前ref再測定でHQ・B1・B16・B51の先端前進をSHAのみ観測。い
 
 ## 巡回205 — 持ち主に渡す未取得原票の依頼仕様（下書き・未送信）
 
-HQ198 `codex/hq-return@61e50bdb30af683a5ccc0cc2ec222033ff3cfe2f`と構築199 `codex/build-out@93941cbe490c8f12a4688135391e8813b9e2bd54`を開始時に実測・fetchして実読した。HQ198はcommercial P203 `2ce8a800ccc5ce2c0543d38f2e0e001943a68f17`を文書参照cutoffに含む。構築199もP203を集約表に含むが、その中のHQ197検証cutoffはcommercial P201 `bae8dbed…`である。従ってP203をHQ197の検証済みとは扱わない。今回開始時のcommercial P204 `cb79f7211b1d16746636da97838784107aaeb9ee`は両記録より後。構築P200は開始時未着・未読。今回も業務原票の取得・照会文送信は行っていない。
+HQ198 `codex/hq-return@61e50bdb30af683a5ccc0cc2ec222033ff3cfe2f`と構築199 `codex/build-out@93941cbe490c8f12a4688135391e8813b9e2bd54`を開始時に実測・fetchして実読した。HQ198はcommercial P203 `2ce8a800ccc5ce2c0543d38f2e0e001943a68f17`を文書参照cutoffに含む。構築199もP203を集約表に含むが、その中のHQ197検証cutoffはcommercial P201 `bae8dbed…`である。従ってP203をHQ197の検証済みとは扱わない。巡回206開始時のcommercial P204は`2e04a822c254598b1ed0d0f64109ff530b702dc8`。これはHQ198・構築199のP203 cutoff後だが、後着したHQ199・構築200ではP204が対象として実読・収載されていた。業務原票の追加取得・照会文送信は行っていない。
 
 | 渡す相手（役割） | 必要な返却物（原票） | 返却形式 | 本部が受領後に確認すること | 状態 |
 |---|---|---|---|---|
@@ -1139,4 +1139,8 @@ HQ198 `codex/hq-return@61e50bdb30af683a5ccc0cc2ec222033ff3cfe2f`と構築199 `co
 
 この表は持ち主へ渡す依頼仕様であり、送信していない。実名owner、正規tracker、最新日付は原票で確認できるまで未取得。未取得値を推測で補わない。STOP/HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
 
-**やりのこしたことは？** 3役割から原票を取得し、本部が照合すること。構築P200の後着を別cutoffで確認し、P204収載を実読で判定すること。HQ後続検証のP204対象範囲を確認すること。
+**やりのこしたことは？** 3役割から原票を取得し、本部が照合すること。HQ199・構築200のP204収載確認は巡回206追補に記録済み。
+
+### 巡回206追補 — 後続cutoff
+
+HQ199 `aa48f6bd9651b74c92da54e4e68aec9dcbd8ad55`（`codex/returns/hq.md` blob `17418a8122d072f24e7f846baac70a6c0639ca74`）と構築200 `0cee905b85fa222f67a333faa1c7289f6a06b01f`（`codex/returns/build-out/FINAL-v2.md` blob `0f8f2ad7b46efd206600b04aa7ba6609e1d0050b`）を実読した。HQ198・構築199のcutoffはP203でP204を含まないが、HQ199と構築200のcutoffはP204 `2e04a822c254598b1ed0d0f64109ff530b702dc8`を含む。従ってP204は後続2資料で返却文書として確認済み・集約済み。構築200の記録も、Drive master v35を参照した文書照合にとどまり、公式照合日field/log原票の取得を示していない。正規tracker/custodian、実担当者、最新日付は引き続き未取得。前記の依頼仕様にある3種の原票・持ち主役割・read-only経路を維持する。依頼セットは下書きで送信していない。

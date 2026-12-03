@@ -899,7 +899,7 @@ push前にHQ/B1/B16/B51の先端前進をSHAのみ観測した。後着先端は
 
 ## 巡回205 — 状態・参照cutoff
 
-開始時に`git ls-remote --heads origin`で全branchを実測後fetch。HQ198 `61e50bdb30af683a5ccc0cc2ec222033ff3cfe2f`の`codex/returns/hq.md` blob `97fe52794ae039a67908e375e0b71d81882ecdb9`巡回198節と、構築199 `93941cbe490c8f12a4688135391e8813b9e2bd54`の`codex/returns/build-out/FINAL-v2.md` blob `437ab509d2cc1706de182200dcc78ce27d0e9fac`巡回199節を実読した。両者のcutoff/集約にある商業返却はP203 `2ce8a800ccc5ce2c0543d38f2e0e001943a68f17`。構築199に記されたHQ197検証cutoffは商業P201 `bae8dbed…`であり、P203をHQ197検証済みとしない。開始時商業P204は`cb79f7211b1d16746636da97838784107aaeb9ee`で両記録より後。構築P200は開始時未着・未読。P204はHQ198未検証・構築199未集約。
+開始時に`git ls-remote --heads origin`で全branchを実測後fetch。HQ198 `61e50bdb30af683a5ccc0cc2ec222033ff3cfe2f`の`codex/returns/hq.md` blob `97fe52794ae039a67908e375e0b71d81882ecdb9`巡回198節と、構築199 `93941cbe490c8f12a4688135391e8813b9e2bd54`の`codex/returns/build-out/FINAL-v2.md` blob `437ab509d2cc1706de182200dcc78ce27d0e9fac`巡回199節を実読した。両者のcutoff/集約にある商業返却はP203 `2ce8a800ccc5ce2c0543d38f2e0e001943a68f17`。構築199に記されたHQ197検証cutoffは商業P201 `bae8dbed…`であり、P203をHQ197検証済みとしない。巡回206開始時商業P204は`2e04a822c254598b1ed0d0f64109ff530b702dc8`であり、HQ198・構築199のP203 cutoff後だった。後着したHQ199・構築200のcutoffにはP204が含まれる。P200は巡回206開始時に到着済み・実読済み。
 
 | 未取得 | 必要原票 | 持ち主の役割 | 次のread-only取得経路 | 状態 |
 |---|---|---|---|---|
@@ -909,4 +909,10 @@ push前にHQ/B1/B16/B51の先端前進をSHAのみ観測した。後着先端は
 
 照会文は送信していない。実名・案件値・tracker識別子・照合日は推測で記録しない。STOP/HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
 
-**やりのこしたことは？** 3項目の原票取得と本部照合、構築P200到着後の実読とP204収載確認、HQ後続検証でのP204対象確認。
+**やりのこしたことは？** 3項目の原票取得と本部照合。構築P200の実読・P204収載とHQ199のP204対象確認は巡回206追補に記録済み。
+
+### 巡回206追補 — HQ199・構築200の実読結果
+
+HQ199 `codex/hq-return@aa48f6bd9651b74c92da54e4e68aec9dcbd8ad55`の`codex/returns/hq.md` blob `17418a8122d072f24e7f846baac70a6c0639ca74`と、構築200 `codex/build-out@0cee905b85fa222f67a333faa1c7289f6a06b01f`の`codex/returns/build-out/FINAL-v2.md` blob `0f8f2ad7b46efd206600b04aa7ba6609e1d0050b`を実読した。HQ198・構築199が対象としたP203とはcutoffを分け、HQ199と構築200は商業P204 `2e04a822c254598b1ed0d0f64109ff530b702dc8`をそれぞれ実読・集約対象としている。よってP204の文書照合・集約は後続資料で確認済み。ただしtrackerの正規custodian、実担当者、公式最新照合日の業務原票は未取得。構築200記載のDrive master v35参照も、date field/log原票の取得や最新日確定を示さない。
+
+正規tracker/custodianには責任/ACL台帳の根拠行、正式tracker登録locatorと権限原票が必要。実担当者には期間付き現行割当原行と変更履歴が必要。公式最新照合日には確定trackerの日付fieldまたは公式照合log原記録（locator・値・timezone・定義）が必要。持ち主の役割と取得経路は直前の表どおりで、3項目とも未取得のまま。照会文は送信していない。STOP/HOLD50維持、対外送信なし、判定変更・PASS格上げなし。

@@ -2155,7 +2155,7 @@ push前の`git ls-remote --heads origin`ではHQが開始時`869180ae8aa2079fad7
 
 HQ198 `codex/hq-return@61e50bdb30af683a5ccc0cc2ec222033ff3cfe2f`の`codex/returns/hq.md`（blob `97fe52794ae039a67908e375e0b71d81882ecdb9`）巡回198節を実読した。HQ cutoffはcommercial P203 `2ce8a800ccc5ce2c0543d38f2e0e001943a68f17`を対象とし、その3文書を読んだと記録する。正規tracker/custodian、適用期間付き実担当者、公式最新照合日は未取得。HQ検証はGit文書・参照の照合であり、業務tracker原票の独立確認ではない。開始時P204 `cb79f721…`はHQ198 cutoff後で未検証。
 
-構築199 `codex/build-out@93941cbe490c8f12a4688135391e8813b9e2bd54`の`codex/returns/build-out/FINAL-v2.md`（blob `437ab509d2cc1706de182200dcc78ce27d0e9fac`）巡回199節を実読した。P199集約表もcommercial P203 `2ce8a800…`を収載。埋め込まれたHQ197の商業cutoffはP201 `bae8dbed…`であり、P203収載をHQ197検証済みとは扱わない。P204 `cb79f721…`はP199 cutoff後で未収載。構築P200は開始時のbuild-out先端/treeに存在せず、未着・未読。HQ198と構築199のcutoffを今回P204の検証・集約へ拡張しない。
+構築199 `codex/build-out@93941cbe490c8f12a4688135391e8813b9e2bd54`の`codex/returns/build-out/FINAL-v2.md`（blob `437ab509d2cc1706de182200dcc78ce27d0e9fac`）巡回199節を実読した。P199集約表もcommercial P203 `2ce8a800…`を収載。埋め込まれたHQ197の商業cutoffはP201 `bae8dbed…`であり、P203収載をHQ197検証済みとは扱わない。P204 `cb79f721…`はP199 cutoff後で未収載。構築P200は巡回206開始時には到着していたため、P200節を別cutoffで実読した。HQ198・構築199のP203 cutoffと、後続HQ199・構築200のP204 cutoffを分けて記録する。
 
 自部門P204の3文書は開始時tipのtreeで照合した: `codex/returns/commercial-execution.md` blob `de3287cc2ac27e851d08dfa2b0a281efac9b91cf`、`codex/returns/commercial-owner-handoff.md` blob `f273f0376edfe3441fa89c54955775ef6cdc06bf`、`divisions/commercial-execution.md` blob `bc670c807e96f0c59e46d643d8a8278003914660`。この測定はGit上の先端と文書を示し、業務原票へのアクセスを示さない。
 
@@ -2169,4 +2169,12 @@ HQ198 `codex/hq-return@61e50bdb30af683a5ccc0cc2ec222033ff3cfe2f`の`codex/return
 
 3項目は未取得のまま。照会文は送信していない。STOP/HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。定期jobの変更・新設・再有効化・実行・再送なし。
 
-**やりのこしたことは？** 正規tracker/custodian、実担当者、公式最新照合日の各原票を取得して本部が照合すること。構築P200が到着した後に別cutoffで実読し、P204を含むか確認すること。HQ後続検証でP204が対象になったか確認すること。
+**やりのこしたことは？** 巡回206追補によりHQ199・構築200のP204文書確認は記録済み。残るのは正規tracker/custodian、実担当者、公式最新照合日の原票を取得して本部が照合すること。
+
+### 巡回206追補 — HQ199・構築200の後着読了
+
+巡回206開始時`git ls-remote --heads origin`でHQ `aa48f6bd9651b74c92da54e4e68aec9dcbd8ad55`、構築`0cee905b85fa222f67a333faa1c7289f6a06b01f`を実測し、その後全branchをfetchした。fetch後の先端一致を確認。HQ199の`codex/returns/hq.md` blob `17418a8122d072f24e7f846baac70a6c0639ca74`、構築200の`codex/returns/build-out/FINAL-v2.md` blob `0f8f2ad7b46efd206600b04aa7ba6609e1d0050b`をそれぞれ実読した。
+
+cutoffの差を記録する。HQ198（tip `61e50bdb…`）と構築199（tip `93941cbe…`）では商業P203 `2ce8a800…`が対象で、P204はそのcutoff後だった。一方、HQ199（tip `aa48f6bd…`）はcommercial P204 `2e04a822c254598b1ed0d0f64109ff530b702dc8`の3文書をpath/blob付きで実読し、構築200（tip `0cee905b…`）も同じP204を集約cutoffとして収載している。したがって「P204はHQ未検証・構築未集約」はHQ198/構築199までに限る。HQ199/構築200の文書範囲ではP204が対象として確認された。これはGit返却の独立文書照合・集約の範囲であり、業務tracker原票の取得や照合日そのものの独立確認ではない。
+
+構築200のP204後着扱い・Drive master v35への参照と照合限界も実読した。同記録は正規trackerのdate field/log locatorがなく公式最新照合日を確定できないとしている。これは返却文書の所見として採録し、こちらでDrive原票や最新日を独立取得したとはしない。未取得3項目、必要原票・持ち主役割・取得経路は本返却およびhandoffの直前節どおり。照会文は送信していない。STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信・応募・投稿・納品なし。
