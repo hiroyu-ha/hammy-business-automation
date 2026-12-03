@@ -6594,3 +6594,20 @@ P249返却push後にrefを再測定・fetchしたところ、自部門は`33bcd0
 初回実測時に未着としていたBuild230は、上記追記のpush後、`git ls-remote`で`076642da9e60d279407249b4c37e6915a8af22a6`として到着を確認しfetch・実読した。commit parentはBuild P229 `3567e863480a77e36f5b47400601a21386ecfa9d`、subjectは`Aggregate patrol 230 HQ and department returns`。`codex/returns/build-out/FINAL-v2.md` blob `42112d4935b7f38f5b93a80d0e59829cf408cfdc`、P230節と5更新pathを読了した。
 
 Build P230の部門表はB1 P249 `6444ca4ab84079409687ef5a8a63b1446bf6ce3d` / P248 `fbab26e3dadd8dfa326edc79d2185e526aeaf619`、`codex/returns/businesses-1-15.md` blob `2bb68a41bd0dd0e64a85a1a363873048f559c251`を実読対象として列記している。よってP249はP230集約に文書として収載済み。これはB1 P249の報告とGit path/blobの集約を示し、B04/B06等の業務原票、取引、現owner/claim、受領receipt、QA/受入の独立検証ではない。Build P230開始cutoffのB1 SHAは`6444ca4…`であり、その後の自部門追記commit `33bcd02db1c42bbee007cd85a1d28fd6e1d17bea`はP230集約cutoff外。次回集約で当該追記を扱ったか確認が必要。
+
+### P250先端・残件の再確認
+
+開始時の自部門先端P250 `781b2b8015d9d007e6e03610a77c5943ab98d6f0`（本文blob `d1056fee1d1e4c0eff650d736664484ac86e13e6`）は、HQ P238の検証cutoffであるB1 P249およびBuild P230のB1 P249 cutoffより後着。HQ P238の後続noteはP250 SHAをref前進として記載するが、P250本文・path/blobは未読と明記している。したがってP250もHQ P238検証・Build P230集約の対象外。
+
+Build P231については、開始時`ls-remote`に`9f4ecf3e493002e8c07d7f918390f475b69fa603`があり、commit metadataは`Aggregate patrol 231 HQ and department returns`、parentはP230 `076642da9e60d279407249b4c37e6915a8af22a6`。これはref上のcommit存在だけを確認したもの。指示ではP231は実行中とされているため完了表示の代替にせず、本文/path/blobは未読、今回未反映・未検証として扱う。
+
+未取得のままの項目は次の通りで、今回読了したHQ/Build文書に新しい業務原票・custodian・正規locatorはなかった。
+
+- clarify項目4：訂正commitとprivate branch inventory、本文と末尾未取得リストの矛盾解消。
+- B04/B06：注文/決済原票、現owner/claimと有効期間、提供artifact/version、receipt・受領時刻、QA/受入記録。役割ベースの各台帳/原システム管理者からread-onlyで取得し、実名・locatorは原票で確認する。
+- 項目5：既存7 jobの全run/change履歴、配信receipt、宛先側受信/適用/拒否event、settings audit、独立重複照合。
+- 項目6：全保存先一覧、全ACK、検索scope・実施者・時刻・完了log。
+- item08 B01–B15：一次row ID・version/hash・正式locator・確認日・receipt・原票上のcustodian。
+- P210 cutoff表：訂正commitまたは独立した時刻付き原典。訂正原典は未取得のため不一致は未解消。
+
+STOP・HOLD50維持、判定変更・PASS格上げなし、対外送信・応募・投稿・納品なし。job/model/設定変更なし。
