@@ -4338,3 +4338,7 @@ Driveの取得経路を確認したが、5件のcurrent row/key・named owner/cl
 照会・依頼は送信していない。本番書込みなし。STOP/HOLD50維持、対外送信なし。判定変更・PASS格上げなし。未取得の実名、key、receipt、状態を推測・公開していない。
 
 **やりのこしたことは？** B20/B35/B44/B41/B45のcurrent row/key・named owner/claimと各表の本番writer/受付I/O/receipt/決定/通知/移管原票を正規custodian経路から取得し、同一keyで照合すること。HQ208/構築211が見たB16はP215までで、この巡回で作成するP216返却は未検証。構築211で確認したP210 cutoff表の不一致とCORE P217のP209 source対応誤記は、訂正commitまたは独立説明が未着。
+
+### push後のref再観測（SHA-only）
+
+push後の`git ls-remote`でHQ `714ea2ab376330ab2f8a2a699914ca995062eb6e`、構築 `2c0e31bef39a15facac33dc1d69c0c716bb666d1`、自部門 `26534c8ab1298271ef3ed262207282c477ac2aa0`を観測。HQ/構築の新tipはfetch・本文未読であり、巡回・内容・P216への適用可否を推測しない。今回実読したHQ208 `c905efad…`・構築211 `cebd51e…`とは観測時点を分ける。
