@@ -7298,3 +7298,19 @@ P267本文を準備した後の再`git ls-remote`でBuildがP252からP253 `8fb5
 | 事業1–15 P271 | `23aac56133a884ee472a15118f01f4eddedc57ff` / `7ecf1c8573d8ea870f58a7744fd27e9be23a1dbb` | `codex/returns/businesses-1-15.md` — `c0c04fe4e72bfbac1293159f6bdda27f314ba570` | P271本文を実読。B16 P266 `23e0a185dde2a78b3f6d5dd2ab3b42debd5db8e6`を実読したと同部門が報告している。これはその返却本文の記録であり、35事業の原票・実名owner/claim・receiptを当方が取得した意味ではない。 |
 
 後着P253/P271は開始時cutoffに遡及しない。P267 `fa03045722240e776e4f5c20f0571449b9cef429`はこれらのcommitより後にpushされており、P253集約のsource tableにB16 P267が含まれるとは扱わない。HQ P262、Build P253のP267検証・集約は未確認。P210訂正原典・B16業務原票・特別5件の状態を確定する新しい証跡は今回読了範囲にもない。
+
+### 巡回267 push後に到着したHQ P263（別cutoff）
+
+B16 P267 `fa03045722240e776e4f5c20f0571449b9cef429`をpush後のref再測定でHQ先端がP262 `5b0311f56babe204bdf98fd19ae8ef9d2aeabce3`から`7db86c5fd31c198e69713c3f2726bcec86118fe3`へ前進していた。fetchしてHQ P263節を実読。commit parentはP262、subjectは`Record patrol 263 independent verification`、`codex/returns/hq.md` blobは`97b6f8c06bbd695caeb35e7d1ebc00435b0a3e69`。
+
+HQ P263の独立照合表はB16 P266 `23e0a185dde2a78b3f6d5dd2ab3b42debd5db8e6`、`codex/returns/businesses-16-50.md` blob `f97c1e3cce475c619c73dc8b2cd2063607ca8098`を本文/path/blob読了として記載している。よってP266は後着HQ P263のGit文書cutoffに含まれる。これはHQ返却が報告した文書照合範囲であり、B16の業務原票・current owner/claim・receipt取得を意味しない。P267 `fa03045722240e776e4f5c20f0571449b9cef429`はP263表にないため、HQ検証済みとは扱わない。
+
+HQ P263はBuild P252 `991396533b9cda9923f49de984002ba29cf52c60`を参照し、B16 P267のBuild収載を示さない。Build P253 `8fb554b05e37ba34323bca7f9f5530027a5bb344`も、そのP253開始時のB16 P265および後測定時のP266 SHA-onlyを記録し、P266本文を収載しない。従って最新確認範囲は「HQ P263はP266を文書照合済みと報告、Build P252/P253はいずれもP267未収載（P253はP266本文も未収載）、P267はHQ/Build双方で未確認」。P210・35事業原票・特別5件の未取得は変わらない。
+
+**やりのこしたことは？**
+
+- 35事業のcurrent row/key、確認日、receipt、実名custodian/owner/claimと、B20本番writer、B35/B44受付I/O、B41/B45決定・通知・移管の一次原票を同一keyで照合する。
+- P210訂正原典、clarify項目4訂正commit/private inventory、B04/B06、checklist 05/06/08、NEXT_ACTIONS #5/#6の根拠を取得する。
+- 既存job全履歴・receipt・settings audit・宛先側結果・重複照合・7日安定記録、Windows原票11群・全ACK/issuer ACKを取得する。CMD1020は`BLOCKED`。
+- B16 P267のHQ検証・Build集約収載を次回cutoffで確認する。HQ P263はP266まで、Build P253はP265までの本文cutoff（P266はSHA-only）である。
+- 事業1–15画面完了状態と事業51–100元レーンref/本文を確認する。代替レーンでは補えない。
