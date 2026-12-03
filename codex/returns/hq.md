@@ -5791,3 +5791,7 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 ### 作業中の追加ref前進（pre-push再測定・SHA-only）
 
 再`git ls-remote`ではHQ `8ae89454f04cb73b8ee3a84814ce683d6f2a5f66`、Build `5b6581aca4b6b1034a54ac1dbb2f11be870bbdfc`、B1 `8ba793613d9bc7e5cddbf5a34b089b9878f047c2`、B16 `677db1c3338bd32c6f36727ddbfecc5011595851`、商業`738016c6f6b430037d335f078ba63c47c1283526`、CORE `55340437d9a7a0db24f47b9ecdecc46b70b9e67b`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`が開始時の値から不変。代替レーンのrefは開始時`17997f2331afffcc54f1957651dcd9815a90105e`から`66306cc8bf51f5cd0a5c3487b50e2686233618e3`へ進んでいた。新しい代替レーンtipはSHA-only観測で、本文/path/blob・巡回番号・完了状態を確認していないため未読・未検証として区別し、今回対象のP257より後着の別tipとして扱う。
+
+### push後の事業1–15 ref前進（巡回240 cutoff後・SHA-only）
+
+HQ push後の`git ls-remote`で事業1–15 refが開始時のP251 `8ba793613d9bc7e5cddbf5a34b089b9878f047c2`から`a734b141641dcc899a0aca6c1bcfc3e20f874fa1`へ前進していた。新tipの本文/path/blob・巡回番号・完了状態は未読・未確認で、今回の検証には含めない。Build `5b6581aca4b6b1034a54ac1dbb2f11be870bbdfc`、B16 `677db1c3338bd32c6f36727ddbfecc5011595851`、B51–100代替`66306cc8bf51f5cd0a5c3487b50e2686233618e3`、商業`738016c6f6b430037d335f078ba63c47c1283526`、CORE`55340437d9a7a0db24f47b9ecdecc46b70b9e67b`とHQ `d54e6b8063887e7ad4687cb0df8a9fd3ff808c5f`は同測定時点で不変。事業1–15の後着を完了・検証済みと扱わない。
