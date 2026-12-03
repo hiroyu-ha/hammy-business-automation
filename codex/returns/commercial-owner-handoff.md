@@ -2179,3 +2179,23 @@ P210 cutoff不一致は訂正要・未解消。訂正commit、独立時点差原
 - HQ240・Build233、および進行中各レーンの到着後確認。B51–100元レーンは未読。
 
 開始cutoff後の再`git ls-remote`ではHQ `0571c5d7a5dfc355f4e3354c1e7a0d60b2edf956`およびB1–15 `a734b141641dcc899a0aca6c1bcfc3e20f874fa1`への前進をSHA-onlyで観測した。後着分は本文/path/blobを確認しておらず未読・未検証。その他の上記対象refは再測定時に開始値から不変。巡回番号や完了状態は推定しない。
+
+## 巡回250 — 候補Sheet照合範囲と依頼先の役割
+
+開始時commercial ref `b6dfe36ff216d115bc79d790ca2a97c328ceab10`は巡回249完了SHAと一致。HQ P240検証本文 `d54e6b8063887e7ad4687cb0df8a9fd3ff808c5f`（hq.md blob `20a5a4d1cbccaffc0dd9684ebbab445cfb1e4beb`）とtip note `0571c5d7a5dfc355f4e3354c1e7a0d60b2edf956`（blob `53028d643fd717f89113d74ffb22cdfec05607d0`）を分けて実読。HQ P240はcommercial P248をref観測した一方、本文/path/blobは未読・未検証。Build232 `5b6581aca4b6b1034a54ac1dbb2f11be870bbdfc`のFINAL-v2は商業P247までがcutoffで、P248/P249はその後。Build233は開始時未着。
+
+接続済みDriveから候補Sheet「事業進捗ダッシュボード」のmetadata、タブ、見出しをread-only取得。`入力`の全1065行・56列を`A1:BD850`と`A851:BD1065`に分けて走査し、検索語「照合日」0行、「照合」12行。返却列は日付列だけとし、外部Sheetの行値・案件情報は公開返却に転記していない。`事業別進捗`の`最終更新`と`入力`の日付は見えるが、公式date field定義や確定audit eventではない。metadataで確認できたDrive owner権限は人物の業務roleや現assignmentを示さず、候補Sheetが正規system-of-recordであることも証明しない。公式照合日は未取得。
+
+未取得の各持ち主・取得経路: (1) tracker登録管理者とACL/責任台帳管理者 — 登録ID、scope/期間/schema、custodianと権限記録を承認済み非公開read-onlyで提示; (2) assignment台帳管理者 — 期間/scope付きassignment、claim受諾、根拠IDと変更履歴を同経路で提示; (3) field権限管理者とaudit-log管理者 — 公式date field定義/timezone/scopeと最新確定eventの実施/記録時刻・actor roleを提示。本部はそれぞれ登録・権限、claim根拠/有効期間、日付意味/最新eventを照合する。依頼文の送信はしていない。
+
+P210 cutoff不一致は訂正要・未解消。訂正commit・独立時点差原典・訂正要否根拠は未取得。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし、設定/job変更なし。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian、実担当assignment/claim、公式date field/audit eventの原票取得と本部照合。
+- P210訂正根拠または独立時点差原典を取得し、訂正要否を確定。
+- Build233後着時の実読と、未着レーンの別cutoff確認。
+
+Drive探索は候補Sheet全7タブへ拡張した。各タブの全有効グリッドを対象に、入力は50,000-cell制限内の2範囲に分割。検索「照合日」は全タブ0行。「照合」は入力12、事業別進捗3、節目カレンダー2、他タブ0（計17行）。結果列は日付列Aだけで、案件行値は返却へ保存していない。専用date field/audit eventは確認できず、公式日付未取得を維持する。
+
+push前ref再測定でHQ `11ffe6a2bcfc17f5c968aa6a7fb2f40dc200e2f3`、Build `3240b292e3f0608a3caa4bd7a3512041bcb6d044`、B16 `ccf096c5d1807019ee3bdbf2eb7bcfbab390615f`、B51代替 `b7388d09c8b1eddd69f23e3639999cdd55f669b7`の開始cutoff後前進をSHA-onlyで観測。本文/path/blobと巡回番号・完了状態は未確認。P250読了範囲へ含めない。

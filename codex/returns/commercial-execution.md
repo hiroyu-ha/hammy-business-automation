@@ -4294,3 +4294,46 @@ STOP・HOLD50維持。対外送信・照会文送信・応募・投稿・納品�
 ### 開始cutoff後のref前進（SHA-only）
 
 追記準備中の再`git ls-remote`ではHQ `0571c5d7a5dfc355f4e3354c1e7a0d60b2edf956`、B1–15 `a734b141641dcc899a0aca6c1bcfc3e20f874fa1`を開始時値からの前進として観測した。これらは開始時cutoff後のrefで、今回新たにfetch・本文/path/blob確認をしていないため巡回番号、内容、完了状態は未確認・未検証とする。Build `5b6581aca4b6b1034a54ac1dbb2f11be870bbdfc`、B16 `677db1c3338bd32c6f36727ddbfecc5011595851`、B51代替 `66306cc8bf51f5cd0a5c3487b50e2686233618e3`、commercial `738016c6f6b430037d335f078ba63c47c1283526`、CORE `55340437d9a7a0db24f47b9ecdecc46b70b9e67b`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`はこの再測定で開始値と同じ。
+
+## 巡回250 — 候補trackerのread-only範囲確認
+
+### 開始cutoffとHQ/Build
+
+開始時`git ls-remote`でcommercial `b6dfe36ff216d115bc79d790ca2a97c328ceab10`を確認。これは巡回249完了先端と一致。HQ tip `0571c5d7a5dfc355f4e3354c1e7a0d60b2edf956`には、HQ巡回240検証commit `d54e6b8063887e7ad4687cb0df8a9fd3ff808c5f`（parent `8ae89454f04cb73b8ee3a84814ce683d6f2a5f66`、`codex/returns/hq.md` blob `20a5a4d1cbccaffc0dd9684ebbab445cfb1e4beb`）と後続ref注記（hq.md blob `53028d643fd717f89113d74ffb22cdfec05607d0`）があった。P240本文と注記は区別して読了。HQ P240は商業P248 refを記録するが、本文/path/blobを未読・未検証とする。したがって本部の完了報告と開始refは区別し、P248の独立検証済みとは扱わない。
+
+Build先端はP232 `5b6581aca4b6b1034a54ac1dbb2f11be870bbdfc`のまま。P232 FINAL-v2の商業cutoffはP247、P248はcutoff後。P232の5文書は巡回249節に記載したpath/blobのとおりで、業務原票の照合を証明しない。Build233は開始時refで未着。
+
+### Drive候補Sheetの読取結果
+
+接続済みDriveで候補の「事業進捗ダッシュボード」を検索し、metadataと見出しのみ、read-onlyで確認した。metadataは対象がnative Google Sheetであることと7タブの存在を示す。`入力`と`事業別進捗`の見出しには活動記録の日付・`最終更新`があるが、公式の最新照合日を定義する専用fieldは見当たらない。Drive metadataのowner permissionはuser ownerという区分までで、個人識別・業務上のcustodian/assignmentを裏付ける情報は得られなかった。候補SheetがFINAL-v2のいう正規system-of-recordかも未確認。
+
+検索範囲は`入力!A1:BD850`と`入力!A851:BD1065`（全1065行・56列を2範囲に分割、行全体を走査）で、検索語「照合日」は0行、「照合」は12行。返却列を日付列に限定し、行データ・案件情報は記録していない。部分一致「照合」の行があることは、公式照合date fieldや最新確定audit eventの証明にはならない。Sheetのtimezone metadata・更新時刻も公式照合日の代替にしない。従って公式最新照合日は**未取得**、正規tracker/custodian・実担当者・本部照合も未確定。
+
+### 原票の持ち主と次の取得経路
+
+| 未取得項目 | 次に要る原票 | 提示できる持ち主の役割 | 取得・本部確認 |
+|---|---|---|---|
+| 正規tracker/custodian | system-of-record登録ID、scope/期間/schemaと有効custodian/ACL・責任記録 | tracker登録管理者、およびアクセス/責任台帳管理者 | 承認済み非公開read-onlyで取得し、候補Sheetと登録・権限記録の一致を本部照合 |
+| 実担当者 | 期間・scope付きassignment、claim受諾、根拠記録IDと変更履歴 | assignment台帳管理者 | 承認済み非公開read-onlyで取得し、claim主体・根拠・有効期間を本部照合 |
+| 公式最新照合日 | 公式date fieldの定義/ID/timezone/scopeと最新確定reconciliation/audit event（実施時刻、記録時刻、actor role） | field権限管理者とreconciliation/audit-log管理者 | 承認済み非公開read-onlyで原票取得し、field意味、scope、時刻、最新確定eventを本部照合 |
+
+照会文・共有依頼は送信していない。Driveにアクセスできたのは候補Sheetまでで、保管管理者への権限確認や本部照合は未実施。公開返却へSheet ID、行データ、案件値、個人名は記録していない。
+
+### P210 cutoff不一致・境界
+
+P210 cutoff不一致は**訂正要・未解消**。今回のHQ P240、Build P232、候補Sheet metadata/見出し/範囲検索から訂正commit、独立した時点差の時刻付き原典、訂正要否の根拠は得られなかった。時点差・訂正要否とも未確定で、表・判定は変えない。
+
+STOP・HOLD50維持。対外送信・照会文送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル、設定、定期jobを変更していない。
+
+### やりのこしたことは？
+
+- 正規tracker/custodianと実担当assignment/claimの原票を各管理役割から受領し、本部照合する。
+- 公式照合date fieldと最新確定audit eventを取得し、公式最新照合日を確定する。
+- P210不一致の訂正commitまたは独立時点差原典を取得し、訂正要否を確定する。
+- Build233と、開始cutoff後に到着する返却本文を別cutoffで確認する。
+
+Drive確認の検索範囲補足: 全7タブを読取専用で検索した。`入力`は`A1:BD850`と`A851:BD1065`に分割し、残りは`ダッシュボード!A1:Z1000`、`事業別進捗!A1:AA1000`、`本人の行為待ち!A1:Z1000`、`節目カレンダー!A1:Z1000`、`数字の控え!A1:Z1000`、`使い方・設定!A1:Z1000`。各タブで「照合日」は0行。部分語「照合」は入力12行、事業別進捗3行、節目カレンダー2行、その他0行（計17行）。検索出力は日付列Aのみとし、行値は本書へ転記していない。この結果も正規field定義またはaudit eventを示さず、公式日付未取得の結論は変わらない。
+
+### push前のref前進（開始cutoff後・SHA-only）
+
+push前`git ls-remote`で開始時値からHQ `11ffe6a2bcfc17f5c968aa6a7fb2f40dc200e2f3`、Build `3240b292e3f0608a3caa4bd7a3512041bcb6d044`、B16 `ccf096c5d1807019ee3bdbf2eb7bcfbab390615f`、B51–100代替 `b7388d09c8b1eddd69f23e3639999cdd55f669b7`への前進を観測。いずれも今回の開始cutoff後のSHA-onlyで、fetch・本文/path/blob読了はしておらず、巡回番号・内容・完了/検証状態は未確認。P250本文へ遡及適用しない。commercialは`b6dfe36ff216d115bc79d790ca2a97c328ceab10`のまま。B1 `14a446d7e20634a4fb4b6f5320ecc0960fdbd6f2`、CORE `ad3b63600a49eae166783f364f9ba7793c3d425c`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`は再測定時に開始値から不変。

@@ -1800,3 +1800,23 @@ HQ240、Build233、B1 P252、B16 P243、CORE P253は開始時未着・未読。B
 - HQ240/Build233と開始時未着の各レーンの後着実読。B51–100元レーンは未読のまま。
 
 開始cutoff後の再`git ls-remote`ではHQ先端`0571c5d7a5dfc355f4e3354c1e7a0d60b2edf956`、B1先端`a734b141641dcc899a0aca6c1bcfc3e20f874fa1`をSHA-onlyで観測した。後着本文は未読・未検証とし、今回の開始cutoffに遡及適用しない。Build・B16・B51代替・commercial・CORE・featは再測定時に開始値から不変。
+
+## 巡回250 — 候補trackerの確認と未取得区分
+
+開始時のcommercial `ls-remote`は巡回249完了SHA `b6dfe36ff216d115bc79d790ca2a97c328ceab10`と一致。HQ240本文 `d54e6b8063887e7ad4687cb0df8a9fd3ff808c5f`（`codex/returns/hq.md` blob `20a5a4d1cbccaffc0dd9684ebbab445cfb1e4beb`）と後続tip注記 `0571c5d7a5dfc355f4e3354c1e7a0d60b2edf956`を分けて読了。HQ240はcommercial P248 refを記録するが、本文/path/blobは未読・未検証。Build232 FINAL-v2 blob `04e17905091db8e23aa9716fe95b953f3d137a2b`のcutoffはcommercial P247で、Build233は開始時未着。
+
+Drive候補「事業進捗ダッシュボード」のmetadata・見出しはread-only確認済み。`事業別進捗`には`最終更新`、`入力`には活動ログの日付列があるが、公式照合日の専用fieldは確認できない。`入力!A1:BD850`と`A851:BD1065`を全行検索し、「照合日」0行、「照合」12行。出力列は日付列のみで走査し、Sheet行・案件値は記録していない。候補Sheetの正規登録、custodian、実担当claim、公式date field/eventは未取得。Drive上のowner権限だけでは業務上のcustodianやassignmentを確定できず、公式最新照合日は未取得。
+
+次の原票と持ち主: tracker登録ID/scope/schemaとcustodian/ACLは登録・責任台帳管理者、期間付きassignment/claim・根拠/変更履歴はassignment台帳管理者、公式date field/timezone/scopeと最新確定eventはfield権限者/audit-log管理者から、承認済み非公開read-only経路で取得。本部がscope/権限、claim有効性、date fieldの意味と最新eventを照合する。照会文は送信していない。
+
+P210 cutoff不一致は訂正要・未解消。訂正commit・独立時点差原典・訂正要否根拠は今回未取得。STOP・HOLD50維持、対外送信なし、判定変更/PASS格上げなし、設定/job変更なし。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian・実担当claim・公式照合日の原票取得と本部照合。
+- P210 cutoff不一致の根拠取得と訂正要否確定。
+- Build233・開始時未着レーンの後着実読。
+
+Drive候補Sheetは全7タブを検索済み（入力は`A1:BD850`/`A851:BD1065`、その他は各有効グリッド全体）。「照合日」0行、「照合」入力12・事業別進捗3・節目カレンダー2・他4タブ0。出力は日付列のみ、行値や案件情報は保存していない。公式field/audit eventもcustodian/assignment証跡もなく、公式最新照合日は未取得。
+
+push前のref再測定ではHQ/Build/B16/B51代替の各tipが開始cutoff後に進んでいた（HQ `11ffe6a2bcfc17f5c968aa6a7fb2f40dc200e2f3`、Build `3240b292e3f0608a3caa4bd7a3512041bcb6d044`、B16 `ccf096c5d1807019ee3bdbf2eb7bcfbab390615f`、B51代替 `b7388d09c8b1eddd69f23e3639999cdd55f669b7`）。SHA-onlyで未fetch・未読・未検証。巡回番号や完了は未確認で、本巡回cutoff外。
