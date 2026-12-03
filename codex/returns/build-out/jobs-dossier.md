@@ -933,3 +933,21 @@ delivery receipt、recipient受領/適用/拒否、全run履歴、settings変更
 各run IDと時刻は管理面のlatest metadataのみを確認した。run本文・配信receipt・recipient受領/適用は未取得。run IDが異なることだけで業務上の重複なしとは判定できない。重複の独立照合には、各ジョブのpayload識別子/stable business ID/idempotency keyとrecipient側の受信・適用・拒否ログを同一時間範囲で並べた監査画面が必要。設定履歴を閉じるには各IDの「変更履歴」画面でschedule/settings変更者・変更時刻・旧新値が必要。receiptには「配信/通知」画面の個別run receipt ID、宛先、受領時刻、結果コードが必要。いずれも未取得。
 
 ジョブの変更・新規作成・改名・再有効化・手動実行・再送なし。STOP/HOLD50維持。
+
+## 巡回195 — 既存7 ID read-only peek（2026-12-03 11:40 JST）
+
+個別`automations_peek`で2026-12-03 02:40:29 UTC（11:40:29 JST）に取得。名称・prompt・run本文は台帳へ複製せず。6件enabled/active、集中枠`6b0637c0d84c81918b39426079e2bdbe`はdisabled/finished。全7件のlatest result run IDはlast run IDと一致し、metadataはcompleted/failure=false、delivery statusは7件ともunknown。
+
+| job ID | enabled/status | schedule概要 | last run ID | scheduled JST | started–completed JST | result/delivery |
+|---|---|---|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | true/active | 毎日09/15/21時 | `e7892fc4-a278-8329-86b2-435a2a1562e3` | 12/03 09:00 | 08:59:49–09:04:35 | completed, failure=false, ID一致; unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | true/active | 毎時 | `49933766-05a8-8333-908c-8436108a124d` | 12/03 11:09:49 | 11:08:03–11:10:44 | completed, failure=false, ID一致; unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | false/finished | 毎時、11/30 23時で終了 | `5159a553-8018-8332-a65a-06faa58a1a75` | 11/30 23:00 | 23:01:48–23:07:57 | completed, failure=false, ID一致; unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | true/active | 毎日09:30/15:30/21:30 | `e962b313-4790-8332-9d5d-b43afea1a225` | 12/03 09:30 | 09:30:32–09:35:10 | completed, failure=false, ID一致; unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | true/active | 毎日08時 | `83e1c0da-3b30-8323-96d5-9457fea27f4b` | 12/03 08:00 | 07:59:31–08:04:05 | completed, failure=false, ID一致; unknown |
+| `6b05ba93e590819189c44d2e0b766710` | true/active | 毎日09/15/21時 | `86438cd9-be54-8323-b25b-3d9f3372198d` | 12/03 09:00 | 08:58:01–09:00:23 | completed, failure=false, ID一致; unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | true/active | 毎時45分 | `57258190-bc04-8323-8b7e-2f6e72a48f26` | 12/03 10:45 | 10:47:54–10:50:28 | completed, failure=false, ID一致; unknown |
+
+配信receipt、受領・適用・拒否は未取得。payload/stable business ID/idempotency keyとrecipient logの独立照合をしていないため、重複有無は未確認。設定履歴を閉じるには各IDの「変更履歴」画面のactor・時刻・schedule旧新値、配信結果を閉じるには各runの「配信/通知receipt」画面のreceipt ID・recipient・時刻・result code、重複照合にはrecipient側の同一業務ID/idempotency keyの受信・適用logが必要。peekのmetadataはこの取得物の代替ではない。
+
+新規作成・変更・改名・再有効化・手動run・再送なし。STOP/HOLD50維持。

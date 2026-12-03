@@ -1842,3 +1842,24 @@ HQ P189本文が記すB51 `3358f823…` と開始時実測B51 P193 `d404d136…`
 前回未読の後着refとして記録されたHQ `b962f25e14f06c66ff886073f4145f8110969e88` とB51 `f88f993b8c348ed8e2295fbb25bac4c3cf2b28c5`は、今回取得して本文を実読。いずれも現先端の祖先としての履歴であり、現在のcutoffは上記最新tipとする。チェックリストはfeat本体7c5…と同期し、判定変更なし。STOP/HOLD50維持。
 
 巡回194追記の本文確定後、push前`git ls-remote`でHQ `af2ea8f87b7ef382c30d7f40a32a022d2ea99834`、事業1–15 `f50a80048df466ecf2ab2b7c1cb207aefa277b9d`、CORE `900840ce4fc4799238f771b5b45004c3a287cd5e`へのref前進を確認。SHAのみの観測で本文はfetch・未読。巡回194 cutoffの対象には含めない。
+
+## 巡回195 集約登録（2026-12-03 JST）
+
+作業branch `codex/build-out`。開始tip `2a61e67e15e761f53b38edec10c0956a26542967`。開始時に全branch `git ls-remote --heads origin`で測定後、対象branchを明示refspecでfetchし、同一先端を再確認した。HQ192の指定SHAは最新HQ193の祖先だったためHQ192と最新HQ193を別々に実読した。cutoff後refの扱いはFINAL-v2巡回195末尾を参照。
+
+| 対象 | 実読commit | 実読path — blob SHA | 要点 |
+|---|---|---|---|
+| HQ P192 | `af2ea8f87b7ef382c30d7f40a32a022d2ea99834` | `codex/returns/hq.md` — `49b4c211bc5e9fb7ad0306d387ada7567c9990ec` | 文書上のref/path/blob照合。原票・実機の検証ではない。|
+| HQ P193 current | `930f03288ebbfc375919133d759427953106534e` | `codex/returns/hq.md` — `62598753bbd5201c416e8e968623a549400dbe70` | P193 ref表はB1/B16/B51の3 tipと一致。商業・COREは今回開始時tipより前。書面照合の範囲に限定。|
+| B1–15 P196 | `f50a80048df466ecf2ab2b7c1cb207aefa277b9d` | `codex/returns/businesses-1-15.md` — `3f6a99c553f21da213105a32475a4508d434a98e` | B04/B06の正規受付・現owner/claim・注文/受領・job/CMD1020原票未取得。|
+| B16–50 P198 | `99a4752baaf55f7e6fa7725a4eae15339e0a872d` | `codex/returns/businesses-16-50.md` — `b2b12d37c9d502fb5812f3d8db008d4ba5f5135b` | B20/B35/B44/B41/B45のrow/key・owner/claim/writer/受付/decision原票未取得。|
+| B51–100 P197 | `3708eaeb38de84dfcf14619ad23a4a29e85193d4` | `codex/returns/businesses-51-100-patrol197.md` — `2f18597683da8e689f4d6e22a0846de49e0c1263` | B63/B86/B96/B97/B73、項目08の原票/owner/claim/QA未取得。HOLD50。|
+| Commercial P199 | `aad4bb8e79dbf986b6969f2ce14f2137f62cf519` | main `codex/returns/commercial-execution.md` — `7feeeaafcd88c87bf77ca6759fcf15d57f8f8f98`; handoff `codex/returns/commercial-owner-handoff.md` — `75b990637633977233cf875f08825b9d916437db`; division `divisions/commercial-execution.md` — `428dd3f40e9b6de297ee8348b1c72f89a167ca88` | 正規tracker/custodian、現担当、公式照合日未取得。|
+| CORE P199 | `5e563390818b3be1fdb2fd9650fe66feff27e672` | `codex/returns/core.md` — `662792636c44b915e85fc5a721d7da3fdba318ab` | Windows原票11群未取得、CMD1020 BLOCKED。|
+| build-out P194 baseline | `2a61e67e15e761f53b38edec10c0956a26542967` | FINAL `6c56a15fee6f4ccddffb9646b6575a6336eccbc1`; checklist `358c4478f6c4939a9612afda505e642c1278b252`; jobs `613814ed36959e948328f074f278590d84efb153`; registry `5db61909b3394d2510769a7eefdbdd979d38f5ac`; stability `37459176ed333cf7ee9bfd9bb4a762a82ff60298` | P194 cutoff・補助資料を実読。新しいP195のcutoff本文は今回作成する。|
+
+HQ192 P192のcutoffはB1 `4c00132…`、B16 `361b125…`、B51 `b4f633a…`、商業`cd72fd…`、CORE`526031…`。いずれも今回開始時のtipより前。HQ最新P193のcutoffはB1 `f50a800…`、B16 `99a4752…`、B51 `3708eae…`と一致するが、商業`aaa5c331…`とCORE`900840…`は本巡回開始時のP199先端より前。今回の5返却すべてをHQ独立検証済みとは扱わない。いずれもGit文書のref/path/blob確認に限定し、業務原票の検証ではない。
+
+既存7 jobは11:40 JSTに個別read-only peek。6 enabled/active、1集中枠はdisabled/finished。latest metadataは全件completed/failure=false、delivery unknown。詳細はjobs dossier巡回195、日次記録はstability ledgerに記載。設定変更・job操作なし。判定変更なし、STOP/HOLD50維持。
+
+巡回195の読了cutoff後、`git ls-remote`で事業1–15の先端`162f8ccc2da8b5a8db7520cce087f4d44d62e3d5`を確認。SHAのみでfetch・本文未読、今回未収載。HQ・他部門・build-outは測定時点で開始cutoffのまま。

@@ -925,3 +925,15 @@ HQ P181のGit文書検証を後着読了。新しいjob発火・run結果・rece
 - 変更: 既存jobの設定変更・新設・改名・再有効化・手動起動・再送なし。
 
 当日1回の観測のみ。7日連続の安定記録は未充足で、安定とは認定しない。過去日の後埋め・未来日の先埋めなし。STOP/HOLD50維持。
+
+### 2026-12-03 JST — 巡回195当日再測定（11:40:29 JST）
+
+同日11:40:29 JSTに既存7 job IDを個別read-only peekした。6件enabled/active、集中枠ID `6b0637c0d84c81918b39426079e2bdbe`はdisabled/finished。latest run/result IDと時刻はjobs-dossier巡回195表を参照する。
+
+- 発火: 6 IDの最新run表示は12/03。disabledの1 IDの最終run表示は11/30。
+- 結果: latest resultとlast runのID一致、管理metadataはcompleted・failure=false。全7件delivery unknownで、receipt、宛先受領・適用・拒否は未取得。
+- 重複: run IDだけでは業務重複を判定できない。安定業務ID/idempotency keyとrecipient側logの独立照合なし、未確認。
+- 復旧: peekに個別復旧event表示なし。全run履歴/settings audit未取得につき復旧事象なしとは認定しない。
+- 操作: 設定変更・新設・改名・再有効化・手動起動・再送なし。
+
+当日観測の追加であり、7日連続の安定記録は未充足。過去日後埋め・未来日先埋めなし。安定とは認定しない。STOP/HOLD50維持。
