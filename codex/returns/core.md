@@ -8110,3 +8110,50 @@ STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募
 - CMD1020の根拠原本または適合attestation、issuer ACK/receipt、refusal原票、receiver側独立確認を取得する。取得まで`BLOCKED`を維持する。
 - P210 cutoff訂正原典、owner/claim権威register、既存7 jobの履歴・receipt・audit・宛先記録・重複確認、7日安定のread-only証跡を取得する。
 - HQ/Build後続cutoffにCORE P285が収載されたか、到着する本文/path/blobで過去cutoffと分けて確認する。
+
+## 巡回287 — Windows原票11群の受入照合継続
+
+### 巡回286完了SHA・開始refの照合
+
+作業開始時に指定URLで`git ls-remote`を実行して先端を実測し、その先端をfetchした。`codex/core-return`は`4aa46383fb26ec3167fbb893e13bf3dc94a172b9`で、本部報告の巡回286完了SHAと一致。P286のparentは`68543567df7f17520029c7caaf0361327212fd01`、`codex/returns/core.md` blobは`767506342099a1c2f69a87e1cb986876d28bad87`。P286本文を実読し、11群未取得、CMD1020 `BLOCKED`、未送信キュー不操作を再確認した。
+
+| ref | 開始時実測先端 | 実読path — blob | 文書cutoff |
+|---|---|---|---|
+| CORE P286 | `4aa46383fb26ec3167fbb893e13bf3dc94a172b9` | `codex/returns/core.md` — `767506342099a1c2f69a87e1cb986876d28bad87` | P286本文を読了。11群未取得、CMD1020 `BLOCKED`。|
+| HQ P270 | `1bc03e122758390067ae807cb599b201eb1e98c9` | `codex/returns/hq.md` — `6a3646735088bf918eb5dff586c91627d543fe25` | P270追記を実読。開始時CORE P285と、本文読了後のCORE P286を後着別cutoffとして区別。P269の先行検証cutoffへP286を遡及させない。|
+| Build P261 | `18c5e91ff7795e90810068e5c7b6d57d66401cc4` | `codex/returns/build-out/patrol-261.md` — `7f5f330a98df8ac1750fef601863ecb48c17569f` | source tableのCORE cutoffはP284。P285/P286はP261のcutoff後で、P261に遡及収載しない。P262は開始時未着。|
+| B51–100代替P295 | `a65c8f41e242ad9104e151e97decbaa6515c15c8` | `codex/returns/businesses-51-100-patrol295.md` — `84adca3ddb92720115d4dc31e857663cb77f839a` | P295最小返却を実読。元laneと業務原票は未取得。|
+
+HQ P269（先行cutoff）はCORE P283等を扱い、Build P261のsource tableはCORE P284を扱う。HQ P270は開始時CORE P285、P286は同巡回中の後着として別記する。よってCORE P285/P286はBuild P261へ含めず、P286もHQ P269の元cutoffへ遡及させない。HQ/Buildの文書cutoffの確認は、実機原票の受領や独立検証とは異なる。
+
+### 原票11群・関連証跡の状態
+
+今回実読したCORE P286、HQ P270、Build P261、B51代替P295に、新しいWindows native original、private bytes受領receipt、群別manifest、適合attestationまたは受領側再hashは提示されていない。群別計画はP285節の表に従い、群01〜11をすべて未取得のまま維持する。
+
+| 群 | 今回の状態 |
+|---:|---|
+| 1 | 未取得。S01現行version/manifest/deployed bytesなし。|
+| 2 | 未取得。`stage0_runs.jsonl`と自然cycle/run境界なし。|
+| 3 | 未取得。System/Application native `.evtx`なし。|
+| 4 | 未取得。verify issues、collection JSON、event/Action evidence原本なし。|
+| 5 | 未取得。同一failure runのqueue data、traceback、deployed source、schemaなし。|
+| 6 | 未取得。receiver verifier/versionとCMD1020 refusal execution原票なし。|
+| 7 | 未取得。CMD1020 rev3 local hash記録と原本または適合attestationなし。|
+| 8 | 未取得。CMD2342 original、issuer hash/body/boundary evidenceなし。|
+| 9 | 未取得。S01/queue/receiverのcurrent owner/claim記録なし。|
+| 10 | 未取得。FLEET snapshot、実job/process mapping、supporting sourceなし。|
+| 11 | 未取得。file単位manifest・取得UTC/run-cycle/execution ID/hash/sizeとprivate受領記録なし。|
+
+原本が到着したら、custodian・権限・承認済private転送を先に確認する。各fileを1行で登録し、受領側でSHA-256とsizeを再計算、取得UTC・run/cycle・execution IDを権威原記録と照合する。欠落、余分/重複、hash/size差、別run、権威source不明は保留しPASSへ格上げしない。実値がない項目は空欄/未取得とし、推定値を入れない。raw bytes、個人/顧客情報、認証情報、private path/locatorは公開返却に書かない。
+
+CMD1020の根拠原本または適合attestation、issuer ACK/receipt、refusal execution原票、receiver側独立確認は未取得で、`BLOCKED`を維持する。P210訂正原典、owner/claim権威register、既存7 jobの履歴・receipt・監査・宛先記録・独立重複照合、7日安定のread-only証跡も未取得。今回job/queue画面やAPIを調査しておらず、job・未送信キューには触れていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル・設定・job変更なし。未取得・未着を推測で埋めない。
+
+### やりのこしたことは？（巡回287）
+
+- Windows原票11群をprivate受領し、群別hash・size・取得UTC・run/cycle・execution IDを独立照合する。
+- CMD1020の根拠原本または適合attestation、issuer ACK/receipt、refusal原票、receiver側確認を取得する。取得までは`BLOCKED`を維持する。
+- P210 cutoff訂正原典とowner/claim権威registerを取得する。
+- 既存7 jobの全履歴・receipt・監査・宛先記録・重複照合、7日安定証跡をread-onlyで取得する。
+- Build P262到着後に本文/path/blobを確認する。P261のCORE cutoff P284、HQ P269の先行cutoff、HQ P270のCORE P285開始cutoff/P286後着cutoffを混同しない。
