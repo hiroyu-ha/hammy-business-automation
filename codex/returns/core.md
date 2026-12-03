@@ -2962,3 +2962,48 @@ HQ197、構築198、CORE P203の読了範囲に新しい実機原票、原票別
 CMD1020 `BLOCKED`維持。STOP/HOLD50維持。判定変更/PASS格上げなし。既存の未送信キューに触れず、jobの照会・変更・新設・再有効化・実行・再送、実機操作、対外送信・応募・投稿・納品なし。
 
 **やりのこしたことは？** Windows原票11群と群別の権威custodian/ACL/承認済みprivate経路、CMD1020原本/attestation・全ACK・全保存先検索、job全履歴/receipt/settings audit/宛先側独立照合、7日連続安定証跡が未取得。構築199は開始時未着・未読。CORE P203および本P204返却に対する次回HQ検証・構築集約も未確認。B16のWorking表示終了時刻もGitからは確認できない。
+
+## 巡回205 — HQ198・構築199の実読反映、Windows原票受入照合継続（2026-12-03 JST）
+
+### 開始時のref実測・fetch
+
+開始時に`git ls-remote --heads origin`で全branchを実測し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`を実行した。fetch後のremote refsは実測と一致した。関係する先端は以下。
+
+| branch | 開始時先端 |
+|---|---|
+| `codex/hq-return` | `61e50bdb30af683a5ccc0cc2ec222033ff3cfe2f` |
+| `codex/build-out` | `93941cbe490c8f12a4688135391e8813b9e2bd54` |
+| `codex/core-return` | `c51d0adb6b6879534db3a6b756c1000b6b9c485f` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `codex/businesses-1-15-return` | `da24363f230e5f5d9168717b6d8b4e9e1c47a805` |
+| `codex/businesses-16-50-return` | `cd34159a83731456276b77123f6c6d1ffc8a517b` |
+| `codex/businesses-51-100-return` | `194a0251aff297346d62376b3e2f1d7b92d0d507` |
+| `codex/commercial-return` | `cb79f7211b1d16746636da97838784107aaeb9ee` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+
+HQ tip subjectは`Record patrol 198 independent verification`。構築 tip subjectは`Aggregate patrol 199 source returns`で、要求されたHQ198・構築199は到着済みとして実読した。構築200は開始時のref/treeに存在せず未着・未読。後着したとしても本記録に遡及して内容を補わない。
+
+### 実読した資料とcutoff
+
+| 資料 | commit / path — blob SHA | 実読範囲・COREの扱い |
+|---|---|---|
+| HQ巡回198 | `61e50bdb30af683a5ccc0cc2ec222033ff3cfe2f` / `codex/returns/hq.md` — `97fe52794ae039a67908e375e0b71d81882ecdb9` | 巡回198節を実読。開始時refs、5部門返却のpath/blobと未取得事項、構築198集約の照合、clarify項目4の記録を確認。HQのCORE cutoffはP203（`22e68aee…`、blob `923a16dd…`）。今回のCORE P204（`c51d0adb…`）はcutoff後であり、HQ198検証済みとしない。HQのGit文書照合は実機原票の検証ではない。|
+| 構築巡回199 FINAL | `93941cbe490c8f12a4688135391e8813b9e2bd54` / `codex/returns/build-out/FINAL-v2.md` — `437ab509d2cc1706de182200dcc78ce27d0e9fac` | 巡回199節、cutoff表、HQ197参照cutoff、5部門path/blob、未取得・境界、読了後ref再測定を実読。CORE cutoffはP203 `22e68aee…` / blob `923a16dd…`。P204は集約後の返却であり未収載・未検証。構築200は開始時未着・未読。|
+| 構築199 checklist proposal | 同commit / `codex/returns/build-out/checklist-proposal.md` — `9c0fbddcf189ebb1ac6b0c5d376f6d358a7a540b` | P199同期記録を実読。提案と本体判定を区別し、判定変更/PASS格上げなし。|
+| 構築199 jobs dossier | 同commit / `codex/returns/build-out/jobs-dossier.md` — `d0ac8624a300d9a153b05cf8c513fa1a69f8ce74` | P199の既存7 ID read-only peek記録を実読。status/result等のmetadataに限られ、delivery unknown。全履歴/settings audit/receipt/宛先受領・適用・拒否/重複の独立照合は未取得。今回ライブjob画面は照会していない。|
+| 構築199 registry | 同commit / `codex/sessions/registry.md` — `4cc54bb4999c1b00d9aff704a0ecb9ba73c237a6` | P199のcutoff/ref記録と後着SHAのみの扱いを実読。ref先端のみから本文・完了を推測しない。|
+| 構築199 stability ledger | 同commit / `operations/stability-ledger.md` — `a60cac3288e18e21bf2bb6f2dd3670e2e12efe60` | 単日観測を実読。7日連続安定・配信成功・重複なしの証拠ではない。|
+| CORE開始時返却 | `c51d0adb6b6879534db3a6b756c1000b6b9c485f` / `codex/returns/core.md` — `fd0d870bdb06776deadc1632b9d6f8d3f49e37e0` | P204節を確認。原票11群未取得、CMD1020 BLOCKED、STOP/HOLD50維持。|
+
+HQ198はその文書cutoffでCORE P203を参照し、構築199もCORE P203を集約cutoffとしている。これらは記載された文書・Git tree間の照合であり、Windows原票11群の受領、private bytesの再hash、実機実行、job配信・受領、CMD1020解除を証明しない。構築199本文の各部門cutoffはB1 P201 `9cc7498f…`、B16 P201 `1ee7dc74…`、B51 P201 `d3a9a7d5…`、商業P203 `2ce8a800…`、CORE P203 `22e68aee…`。開始時に観測した各部門refは別cutoffであり、後着/未収載を構築199の検証済み扱いにしない。HQ198が参照する構築198と、今回実読した構築199も区別する。
+
+### Windows原票11群の受入照合継続
+
+今回実読資料には新しいWindows実機原票、群別manifest/hash、取得UTC/run/cycle/execution ID/time、権威source locator、custodian/ACL/private転送承認の原証跡はない。群1〜11はすべて`not retrieved`、CMD1020は`BLOCKED`を維持する。直前までのCORE返却に記載した群別の必要原票と受入条件を継続し、担当者名・権限・所在・到着を推測で追加しない。
+
+到着時はprivate保全されたbytesを基準に宣言値と再計算SHA-256/sizeを比較し、取得UTC・本部受領UTC、run/cycle、execution ID/time、source/revision/effective time/linkageを照合する。必須情報不足、hash不一致、権威sourceでの照合不能は`received-unverified`または`unable to verify`で保留する。個人情報・認証情報・顧客非公開値・原bytesは公開repoへ入れず、非機微な参照情報だけを記録する。合格・稼働・配信・CMD1020解除は認定しない。
+
+STOP/HOLD50維持。CMD1020 `BLOCKED`維持。判定変更/PASS格上げなし。既存の未送信キュー・プレビューに触れていない。ジョブの照会・変更・新設・再有効化・実行・再送、実機操作、対外送信・応募・投稿・納品なし。
+
+**やりのこしたことは？** Windows原票11群と群別権威custodian/ACL/private転送承認・取得manifest/hash/run情報が未取得。CMD1020原本/attestation・全ACK・全保存先検索、job全履歴/receipt/settings audit/宛先側独立照合、7日連続安定証跡も未取得。構築200は開始時未着・未読。CORE P204に対するHQ検証・構築集約は未確認で、開始時に後着/進行中だった部門返却の内容も今回のcutoff外である。
