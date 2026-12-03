@@ -2860,3 +2860,13 @@ STOP・HOLD50維持、判定変更・PASS格上げなし、対外送信なし。
 #### 後着cutoff — 事業51–100代替P291
 
 事業51–100代替refの後着P291 `a98069e32a9b47fbdf65710207600ec0cf72aaef`、`codex/returns/businesses-51-100-patrol291.md` blob `efb6af04d2a64458248415e21112398beeac2e21`を実読した。P291はBuild P258と代替P289を参照し、P290はSHA-only、元レーン・業務原票は未取得と記す。代替lane情報で商業tracker原票を補うことはできず、既存cutoffに遡及しない。
+
+### 巡回277 — owner handoff継続照合
+
+巡回276完了本文を実読し、開始時の自部門 `git ls-remote`先端 `61bcf8cb0384cf470835ef585a727733945dcc72`と完了SHAが一致することを確認した。関係文書のcutoffを混ぜずに再照合した結果、Build P259（`a4e1a2ba004a13d60e477cc3c9cb3f53ce8a80e7`、`codex/returns/build-out/patrol-259.md` blob `2464588b15715e0674e6e3ebb275cf08f4e1d0ed`）は商業P275までをsource cutoffに含み、P276は含まない。HQ P268（`9ca1a245fadc67ed2667b59ca89ccfd3191b2e07`、`codex/returns/hq.md` blob `049cc6f4155e8a2708ed413b5b426198b4b340ed`）は別cutoffで、B51代替P292（`8e839c45c73c75897284942e094d1562331121a5`、`codex/returns/businesses-51-100-patrol292.md` blob `3f2d6d44bc17d289e831865afffe8804264a828f`）に記載されたHQ P266とHQ P267の参照差を示す。これはGit文書参照の差で、根拠原典による解消ではない。B16 P273（`c5185031878300ca5c3c100fcc6b57e87c01bc1c`、`codex/returns/businesses-16-50.md` blob `62502f8ce2278369f7c814376bb1dd7f67553ac9`）とB1 P276（`a053ea3c0a93ad37945aa77b75685fcb1a380104`、`codex/returns/businesses-1-15.md` blob `43989fd6c3166574e71c8c0f18cfd1fb3d8a99c6`）にも正規trackerの原票・current assignment/accepted claimはない。各SHA・path・blobはそれぞれのrefのcutoffとして読了。
+
+担当者handoffを確定するには、owner-register管理者から対象scope・有効期間・assignment event IDと、担当者の受諾/失効claim recordをread-only取得し、本部が同一scope・期間で照合する必要がある。tracker registry/schema/ACLはtracker custodian、公式日付field定義と最新completed audit eventは監査管理者から取得する。これらの実名・locator・照合日は未取得で、推測していない。P210は作表者/HQ記録管理者の訂正commitまたは条件を揃えた独立時点記録が見つからず、訂正要・未解消。
+
+照会文は送信していない。STOP・HOLD50維持、判定変更・PASS格上げなし、対外送信・応募・投稿・納品なし。モデル・設定・job変更なし。
+
+**やりのこしたことは？** tracker registry/schema/ACL、assignmentとaccepted/revoked claim、公式date field/latest completed audit eventの原票取得・本部照合、およびP210訂正根拠の取得。P276のHQ/Build後続cutoff収載も本文/path/blobで確認する。

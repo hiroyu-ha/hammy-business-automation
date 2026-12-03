@@ -2193,3 +2193,15 @@ STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募
 #### 後着cutoff — 事業51–100代替P291
 
 事業51–100代替refがP290からP291 `a98069e32a9b47fbdf65710207600ec0cf72aaef`へ進んだため、`codex/returns/businesses-51-100-patrol291.md` blob `efb6af04d2a64458248415e21112398beeac2e21`を別cutoffで読んだ。Build P258と代替P289の文書参照、P290はSHA-only、元レーン・業務原票未取得を確認。商業tracker原票の取得にはならない。
+
+### 巡回277 — 未取得・不一致の継続照合（2026-12-04 JST）
+
+巡回276完了本文を実読し、開始時実測の自部門先端 `61bcf8cb0384cf470835ef585a727733945dcc72`と一致を確認。HQ P268（`9ca1a245fadc67ed2667b59ca89ccfd3191b2e07`、`codex/returns/hq.md` blob `049cc6f4155e8a2708ed413b5b426198b4b340ed`）とBuild P259（`a4e1a2ba004a13d60e477cc3c9cb3f53ce8a80e7`、`codex/returns/build-out/patrol-259.md` blob `2464588b15715e0674e6e3ebb275cf08f4e1d0ed`）を実読した。Build P259のsource cutoffは商業P275まででP276を含まない。HQ P268は独立した別cutoffであり、P276を検証済みとする根拠ではない。
+
+追加でB16 P273（commit `c5185031878300ca5c3c100fcc6b57e87c01bc1c`、`codex/returns/businesses-16-50.md` blob `62502f8ce2278369f7c814376bb1dd7f67553ac9`）、B1 P276（commit `a053ea3c0a93ad37945aa77b75685fcb1a380104`、`codex/returns/businesses-1-15.md` blob `43989fd6c3166574e71c8c0f18cfd1fb3d8a99c6`）、B51代替P292（commit `8e839c45c73c75897284942e094d1562331121a5`、`codex/returns/businesses-51-100-patrol292.md` blob `3f2d6d44bc17d289e831865afffe8804264a828f`）を別cutoffで実読。B51 P292はHQ P266とHQ P267の参照差を記すが、訂正commitや独立時点原典を提示せず、元レーン・業務原票の代替にもならない。
+
+追跡表の最新照合日は引き続き未取得。正規tracker registry/schema/ACL・custodianはtracker管理者から、assignment有効期間と受諾/失効claimはowner-register管理者から、公式照合日field定義と最新completed audit eventは監査管理者から、それぞれ承認済みread-only原票として取得し、本部がscope・有効期間・event IDを突合する必要がある。P210 cutoff表は訂正要・未解消。作表者/HQ記録管理者の訂正commit・差替原典、またはscope/ref/timezone/測定時刻が揃った独立の権威時点記録をまだ取得していない。照会文は送信していない。
+
+STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。モデル・設定・job変更なし。
+
+**やりのこしたことは？** 正規tracker・custodian/ACL、実assignment/claim、公式照合日field/latest audit eventの原票取得と本部照合、P210訂正根拠の取得、次のHQ/Build cutoffで商業P276収載をpath/blobまで確認すること。

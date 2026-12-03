@@ -5160,3 +5160,27 @@ STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募
 #### 後着cutoff — 事業51–100代替P291
 
 再測定で事業51–100代替refがP290 `b66e31d23add80717e43cfdc6a7e76bb9f4b4b6c`からP291 `a98069e32a9b47fbdf65710207600ec0cf72aaef`へ進んだためfetchし、`codex/returns/businesses-51-100-patrol291.md` blob `efb6af04d2a64458248415e21112398beeac2e21`を実読した。P291はBuild P258本文・post-cutoff記録と代替P289の収載を文書上記録する。P290はP291の記述上SHA-onlyで、通常名元レーンと業務原票は未取得。商業trackerの証拠ではなく、前記cutoffへ遡及しない。
+
+### 巡回277 — 未取得・cutoff不一致の再照合（2026-12-04 JST）
+
+開始時に `git ls-remote --heads https://github.com/hiroyu-ha/hammy-business-automation.git` を実行してから全対象refをfetch。自部門先端 `61bcf8cb0384cf470835ef585a727733945dcc72` は巡回276完了SHAと一致し、完了本文・3返却文書を実読した。identityは `LPアトリエハマ <lpatorieham@gmail.com>`。開始時HEADのauthor/committerも同一identity。
+
+| 対象・cutoff | 実読path — blob | 確認結果 |
+|---|---|---|
+| 商業P276 | `codex/returns/commercial-execution.md` — `5c252c5b314bc98c62c2e77caedf6842400b976b`; `codex/returns/commercial-owner-handoff.md` — `be3bcaabea7bdd7160ec9b7a4db25b9206946f35`; `divisions/commercial-execution.md` — `576e56bd08259f50afc0201950896c60da9ce722` | 前任完了内容を確認。正規tracker/custodian/ACL、assignment/claim、公式照合日field/latest audit原票は未取得。|
+| HQ P268 | `codex/returns/hq.md` — `049cc6f4155e8a2708ed413b5b426198b4b340ed`（commit `9ca1a245fadc67ed2667b59ca89ccfd3191b2e07`） | 独立検証本文を実読。代替B51 P291が参照するHQ P266と、HQ側で測定したP267のcutoff差を確認。P276を含む後着本文やtracker業務原票の検証とは扱わない。|
+| Build P259 | `codex/returns/build-out/patrol-259.md` — `2464588b15715e0674e6e3ebb275cf08f4e1d0ed`（commit `a4e1a2ba004a13d60e477cc3c9cb3f53ce8a80e7`） | source cutoffに商業P275を含む。P276は含まれない。Buildの文書収載は追跡表原票の独立取得ではない。|
+| B16 P273 | `codex/returns/businesses-16-50.md` — `62502f8ce2278369f7c814376bb1dd7f67553ac9`（commit `c5185031878300ca5c3c100fcc6b57e87c01bc1c`） | 最新返却を実読。現在のassignment/claimまたはtracker原票を裏付ける新しい権威原票は含まれない。|
+| B51代替P292 | `codex/returns/businesses-51-100-patrol292.md` — `3f2d6d44bc17d289e831865afffe8804264a828f`（commit `8e839c45c73c75897284942e094d1562331121a5`） | HQ P268・Build P259の別cutoffを記載。元レーン・業務原票の取得ではなく、HQ P266/P267差を訂正する根拠でもない。|
+| B1 P276 | `codex/returns/businesses-1-15.md` — `43989fd6c3166574e71c8c0f18cfd1fb3d8a99c6`（commit `a053ea3c0a93ad37945aa77b75685fcb1a380104`） | 最新返却を確認。商業trackerの正規所在や照合日を示す原票なし。|
+
+#### 未取得項目と閉じる手順
+
+- **正規tracker/custodian/ACL:** tracker registryの正規ID・schema・ACL snapshotをtracker管理者/custodianの承認済みread-only経路で取得し、登録先と閲覧権限を本部が照合する。非公開locatorや顧客データは返却へ転記しない。
+- **実担当者:** owner registerの対象scope・有効開始/終了・assignment eventと、本人の受諾/失効を示すclaim recordをowner-register管理者からread-only取得し、本部が同一scope・有効期間で突合する。Gitの役割記載だけでは実担当者の確定としない。
+- **公式最新照合日:** 日付fieldの定義（timezone、対象scope、完了状態を含む）と、そのscopeの最新completed audit event（event ID・完了時刻・actor・結果）をaudit管理者から取得し、本部がfield/eventを照合する。現時点の照合日そのものは未取得。
+- **P210 cutoff不一致:** 作表者/HQ記録管理者が発行する訂正commit・差替原典、またはscope/ref/timezone/測定時刻が一致した独立の権威時点記録を取得する。今回もどちらも見つからず、誤記か時点差かは確定できない。訂正要・未解消を維持する。
+
+以上は公開Git本文のcutoff照合であり、追跡表の実データを読んだものではない。照会文は送信していない。STOP・HOLD50維持、判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。モデル・設定・job変更なし。
+
+**やりのこしたことは？** 正規tracker/custodian/ACL、assignment/claim、公式照合日fieldとlatest audit eventの原票をread-only取得して本部照合すること。P210訂正原典または独立時点記録を取得し、訂正要否を確定すること。HQ/Buildの次cutoffでP276が本文/path/blob収載されたかを別途確認すること。
