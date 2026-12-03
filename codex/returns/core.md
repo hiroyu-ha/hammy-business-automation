@@ -3494,3 +3494,59 @@ repo-local Git identityを`LPアトリエハマ <lpatorieham@gmail.com>`に設�
 - CMD1020解除に必要な原本・全ACK・全保存先検索および判断根拠（現状`BLOCKED`維持）。
 - 既存jobの全run履歴、receipt、settings audit、宛先側受領/適用/拒否、独立重複照合、7日連続安定証跡。
 - 構築206集約は開始cutoff時点で未着・未読。CORE巡回213はHQ203および構築205のP212 cutoff後で、両者の検証対象外。
+
+## 巡回215 — HQ205・構築207実読反映、構築208未着区分、受入照合継続（2026-12-03 JST）
+
+### 開始時ref測定・fetch
+
+開始時に`git ls-remote --heads origin`で全branchを測定し、直後に`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`を実行。fetch成功。開始時cutoff:
+
+| branch | SHA |
+|---|---|
+| `codex/build-out` | `c7f3a2864b2800489b83e2bdf0cd1b93b6dc5e23` |
+| `codex/businesses-1-15-return` | `8f4d92ff2a17d4c10cfd7bb01a9866f4f5a1aebf` |
+| `codex/businesses-16-50-return` | `5ece1ccb1bcd11b115192468abd77a28a91d4723` |
+| `codex/businesses-51-100-return` | `e3e5d5a4db8cdce732fb172a07330cd085acf6d9` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `codex/commercial-return` | `b29590a3b9206f47789204796134afc2d2aa8f55` |
+| `codex/core-return` | `c2fe7ee20d86ff10cf7e25842d57420c8bfcfee6` |
+| `codex/hq-return` | `2b7ba7c3369047345c6173bbae2f751e1da028dd` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+
+repo-local Git identityを`LPアトリエハマ <lpatorieham@gmail.com>`に設定。最初の新規commit前に`git log -1`で直前commitのauthor/committerを確認し、両方とも同identityだった。
+
+### HQ巡回205検証の実読
+
+`codex/hq-return@2b7ba7c3369047345c6173bbae2f751e1da028dd`（subject `Record patrol 205 independent verification`）の`codex/returns/hq.md` blob `fb344a858d415144292ee1592097ad5633af576f`にある巡回205節・追加diffを実読した。HQ205本文の部門cutoff表はCORE P214 `c2fe7ee20d86ff10cf7e25842d57420c8bfcfee6`を含む。したがって今回の新規CORE P215返却はHQ205のcutoff後であり、HQ205検証済みとは扱わない。HQ205はGit上の返却文書/ref/path/blob照合で、Windows実機原票やowner/claim、job receipt/宛先ログの独立照合ではない。
+
+### 構築巡回207集約の実読
+
+開始時のbuild-out先端`c7f3a2864b2800489b83e2bdf0cd1b93b6dc5e23`はsubject `Aggregate patrol 207 source returns`、parent `239fa35868847f063bc266fb7518983b802c37fc`。コミット差分の全5資料を実読した。
+
+| path | blob SHA | 実読範囲 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `8574b16adf791487db41acb9813f7b6b9cd2c6ce` | 巡回207 cutoff・部門path/blob・P206/P207時点区分。CORE P214をcutoffとして含む。|
+| `codex/returns/build-out/checklist-proposal.md` | `5df990f5f9bee0d486c3477d30cdea0448e82a1c` | 基準本体同期。02/19=PASS、他18項目は本体どおり。項目08はNot retrieved。判定変更なし。|
+| `codex/returns/build-out/jobs-dossier.md` | `252519bc98297963fcfc45f7d45ec55cb70f996f` | 既存7 IDの巡回207時点read-only peek記録。delivery status unknown、receipt/監査/recipient照合未取得。今回のlive確認ではない。|
+| `codex/sessions/registry.md` | `2fcfada1fc05d32e89373c2db8c80c2b06d1e3d5` | 巡回207 cutoffとsource返却登録。|
+| `operations/stability-ledger.md` | `02ccf3f70adebbee3bc19352bbe398630901e4ef` | 単日read-only記録。7日連続安定の証明ではない。|
+
+構築207本文のCORE収載cutoffはP214であり、本巡回CORE P215はその後続。P207は文書とGit参照の集約で、業務原票の受領・真正性や売上/配信の実績を証明しない。P206の補助集約と後着ref注記も区別して記録されている。
+
+### 構築巡回208の到着確認
+
+開始時の`ls-remote`ではbuild-out先端がP207 `c7f3a2864b2800489b83e2bdf0cd1b93b6dc5e23`。fetch後もP207が先端だった。読了後に`ls-remote`でbuild-out・HQ・COREを再測定し、build-outは引き続き`c7f3a2864b2800489b83e2bdf0cd1b93b6dc5e23`、HQは`2b7ba7c3369047345c6173bbae2f751e1da028dd`、COREは`c2fe7ee20d86ff10cf7e25842d57420c8bfcfee6`。そのため構築208集約は確認できず、未着・未読として今回収載しない。到着時刻・内容は推測しない。
+
+### Windows原票11群の受入照合
+
+今回実読したHQ205・構築207に、新しいWindows実機原票bytes、群別manifest/hash、取得・受領UTC、run/cycle、execution ID、custodian/権限/private転送承認の独立証跡はない。11群は引き続きすべて未取得。受領時は承認済みprivate経路・custodian/ACLを確認し、保全した原本bytesからSHA-256とサイズを再計算してmanifestと照合する。取得/受領UTC、run/cycle、execution ID、source/revision/effective time、snapshot/mappingを権威sourceと一件ずつ照合し、不足・不一致・照合不能は未検証のまま保留する。原票、個人情報、認証情報、顧客非公開情報は公開repoへ入れない。
+
+CMD1020 `BLOCKED`維持。STOP/HOLD50維持。判定変更・PASS格上げなし。未送信キュープレビューには触れていない。job変更・新設・再有効化・実行・再送、対外送信・応募・投稿・納品なし。
+
+### やりのこしたことは？
+
+- Windows原票11群の原本、custodian/権限/private転送承認、群別manifest/hash、取得・受領UTC、run/cycle、execution ID、snapshot/mappingの権威source照合証跡（全11群未取得）。
+- CMD1020の原本・全ACK・全保存先検索および解除根拠（`BLOCKED`維持）。
+- job全run履歴、receipt、settings audit、宛先側受領/適用/拒否、独立重複照合、7日連続安定証跡。
+- 構築208集約は開始時・読了後とも未着・未読。今回のCORE P215はHQ205/構築207のP214 cutoff後。
