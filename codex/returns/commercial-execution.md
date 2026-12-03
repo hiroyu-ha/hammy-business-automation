@@ -1,3 +1,13 @@
+## 巡回234完了本文・先端SHA照合（巡回235開始時）
+
+開始時`git ls-remote`で実測した`codex/commercial-return`先端と本部提示の巡回234 SHA `ad22022372b5a642a186f089a8fcd9be67b5fe89`が一致し、fetch後HEAD・commitも一致。parentはP233 `0a808acd1dc1f00b28b63359853cb655f3af7b5b`、subject `Record patrol 234 HQ and build review`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`。P234の完了本文（commit末尾の巡回234追記）と3返却本文のtree/blobを実読照合した。完了時刻19:10:43 JSTは本部提示値として記録し、commit時刻19:10:17 JSTと区別する。
+
+| 巡回234返却本文 | blob SHA |
+|---|---|
+| `codex/returns/commercial-execution.md` | `6028e0b26b3e288c398858db2fa8b15e2be7e91e` |
+| `codex/returns/commercial-owner-handoff.md` | `8a6e3631d91bba02b32c57502eac46dae85f1433` |
+| `divisions/commercial-execution.md` | `4ffd0e927b0f90a8eb10942abd2c437893795533` |
+
 ## 巡回233完了本文・先端SHA照合（巡回234開始時）
 
 開始時`git ls-remote`の`codex/commercial-return`先端と巡回233の完了SHA `0a808acd1dc1f00b28b63359853cb655f3af7b5b`が一致し、fetch後HEADとcommitも同一。parent `da1f2cdf1a7bafae9a38fad06a1184da05211acd`、subject `Record patrol 233 HQ and build cutoff`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`。commit treeの返却本文3件を開いてblobを照合した。完了時刻19:02:35 JSTは本部提示値として記録し、commit時刻19:02:18 JSTと区別する。
@@ -3588,16 +3598,20 @@ STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし、モ�
 - P210 cutoff表を訂正するcommitまたは独立した時点差原典。
 - Build222集約の到着後に本文・cutoff・source path/blobを照合する。
 
-## 巡回234追記 — HQ P223・Build P222の実読とcutoff分離
+## 巡回235追記 — P234完了照合・HQ P224/Build P222/実測Build P223
 
 ### 完了照合・開始時ref
 
-上記のとおりP233の完了本文・SHA・返却tree/blobを実読照合した。開始時`git ls-remote`後にfetchした先端は商業P233 `0a808acd1dc1f00b28b63359853cb655f3af7b5b`、HQ P223 `c08f9107cb99b940c1612cdcc816f89c48390f39`、Build P222 `36d1bb0b5bad84760a41c2393828510a3de2b963`。HQ223の時点表と、後着したBuild222集約の実測・内部cutoffを混同しない。
+上記のとおり巡回234の完了本文・SHA・返却tree/blobを実読照合した。環境起動後に最初に成功した`git ls-remote`で確認した先端は商業P234 `ad22022372b5a642a186f089a8fcd9be67b5fe89`、HQ P224 `6c29d6e1211f9d05a47ccfd492cca7d93f3a5c06`、Build P223 `2c85c772c015dd28b79b1129241da70637206b76`。指示文ではBuild223は実行中・未着想定だったが、実測時点ではP223 commitが公開済みだったため、未着とは記録しない。P222の内部cutoff、P223の公開到着、HQ224のcutoffを分けて扱う。
 
 | 対象 | commit / parent | 実読path — blob SHA | 実読内容・cutoff |
 |---|---|---|---|
-| HQ P223 | `c08f9107cb99b940c1612cdcc816f89c48390f39` / HQ P222 `313af90412f69885bc8e728e042845a56b327b63` | `codex/returns/hq.md` — `d3503cefd4a709fe276f40a1da201227d69bba7c` | P222の完了本文・SHA・path/blob、各レーンの公開ref・読了状態、P210不一致を実読。HQのcutoff表では商業P232まで。P233をHQ検証済みと扱わない。Build tipはHQの観測時点でP220、P221/P222は未着・未読と記録。文書/Git検証であり業務原票の照合ではない。|
-| Build P222集約 | `36d1bb0b5bad84760a41c2393828510a3de2b963` / `9b719394719a63dc1c17f0ad1769dddbd9865b70` | `codex/returns/build-out/FINAL-v2.md` — `643b1f5806684ef45a1c828741b44d5810a9efc8`; `codex/returns/build-out/checklist-proposal.md` — `2375c8c9dcd2bc27d12dbc14b6912c4ed0c694b5`; `codex/returns/build-out/jobs-dossier.md` — `98acb699690eef36320f64694bf60bbbe9c8e9bc`; `codex/sessions/registry.md` — `db102ac954bec801ce8f5cefa718ab321f325507`; `operations/stability-ledger.md` — `1023aaaf86af02c845fe52e5c6ec9d0876cf27a4` | 5変更ファイルのP222追記を実読。集約内の初回cutoffではBuild P220、P221/P222未着と記録し、HQ P223後着再測定ではBuild P220のまま。商業P232の3文書を参照し、tracker/custodian・担当claim・公式照合日原票未取得、P210訂正要・未解消を維持。集約commit P222の到着と、集約本文が報告する過去cutoffの範囲を分ける。|
+| HQ P224 | `6c29d6e1211f9d05a47ccfd492cca7d93f3a5c06` / HQ P223 `c08f9107cb99b940c1612cdcc816f89c48390f39` | `codex/returns/hq.md` — `a4623e56851bd6b792942e892d41fcd6f415bd55` | 完了時刻19:16:19 JSTは本部提示値。P223完了本文/SHA/path/blobを実読。主cutoffは商業P233・Build P222。後着追補では商業P234が読まれているが、HQ P224の商業検証対象外と明記。Build P222とHQ cutoff時点の各返却を文書/Git参照として確認し、業務原票は未照合。P210訂正要・未解消。|
+| Build P222集約（指定対象） | `36d1bb0b5bad84760a41c2393828510a3de2b963` / `9b719394719a63dc1c17f0ad1769dddbd9865b70` | `codex/returns/build-out/FINAL-v2.md` — `643b1f5806684ef45a1c828741b44d5810a9efc8`; `codex/returns/build-out/checklist-proposal.md` — `2375c8c9dcd2bc27d12dbc14b6912c4ed0c694b5`; `codex/returns/build-out/jobs-dossier.md` — `98acb699690eef36320f64694bf60bbbe9c8e9bc`; `codex/sessions/registry.md` — `db102ac954bec801ce8f5cefa718ab321f325507`; `operations/stability-ledger.md` — `1023aaaf86af02c845fe52e5c6ec9d0876cf27a4` | 完了時刻19:02:38 JSTは本部提示値。5変更ファイルのP222追記を実読。集約内の初回cutoffではBuild P220、P221/P222未着と記録し、HQ P223後着再測定でもBuild P220のままとする。商業P232の3文書を参照し、tracker/custodian・担当claim・公式照合日原票未取得、P210訂正要・未解消を維持。P222集約commitの公開到着と、その本文が報告する過去cutoffの範囲を分ける。|
+
+### Build P223の到着状態と追加cutoff確認
+
+指定時の想定（実行中・未着）と異なり、環境起動後の最初の成功した先端測定ではBuild P223が公開済みだったため、到着状態を実測に基づいて記録し、追補を実読した。Build P223 `2c85c772c015dd28b79b1129241da70637206b76`（親Build P222 `36d1bb0b5bad84760a41c2393828510a3de2b963`、subject `Aggregate patrol 223 latest HQ and department returns`、commit日時19:17:05 JST）。差分の5文書を読了: `codex/returns/build-out/FINAL-v2.md` blob `d12775cd85a584c439c3423df8871adec9767ae8`; `codex/returns/build-out/checklist-proposal.md` blob `97d0c0cff961851f96bec331e6a67852b782681e`; `codex/returns/build-out/jobs-dossier.md` blob `e008e99d8dad3d909ba94d02e782915836c5e2a0`; `codex/sessions/registry.md` blob `fa277f74551b6f7042b120224924806a42731efa`; `operations/stability-ledger.md` blob `d0d78c2f008d822e99fe8228eeec22abaedefa28`。FINAL-v2のP223 cutoffにはHQ P223・Build P222・商業P234を記録し、後着HQ P224も別cutoffで実読している。HQ P224の商業cutoffはP233であり、現行P234はHQ検証済みではない。Build P223はP234を取り込んでいるが、これは文書/Git集約であって業務原票検証ではない。tracker/custodian、実担当claim、公式照合日の原票未取得とP210訂正要・未解消を維持している。
 
 ### 商業の未取得原票・持ち主・取得経路
 
@@ -3605,9 +3619,10 @@ STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし、モ�
 
 ### P210 cutoff不一致・境界
 
-HQ P223とBuild P222集約の双方でP210 cutoff表の不一致は訂正要・未解消。訂正commit、または独立した時点差を立証する一次原典は両本文で確認できなかった。表と判定は変更しない。STOP/HOLD50を維持し、対外送信なし、判定変更/PASS格上げなし、未取得は推測で補わない。モデル・設定・定期jobは変更していない。
+HQ P224およびBuild P222/P223の各本文でP210 cutoff表の不一致は訂正要・未解消。訂正commit、または独立した時点差を立証する一次原典は確認できなかった。表と判定は変更しない。STOP/HOLD50を維持し、対外送信なし、判定変更/PASS格上げなし、未取得は推測で補わない。モデル・設定・定期jobは変更していない。
 
 ### やりのこしたことは？
 
 - 正規tracker/custodian、実担当assignment/claim、公式最新照合日の原票取得と本部照合。
 - P210 cutoff表の訂正commitまたは独立時点差原典を取得し、不一致を解消する。
+- Build P223は実測・実読済み。次回以降Build/HQ先端が進んだ場合は、その新しいcutoffと未検証返却の取り込みを確認する。

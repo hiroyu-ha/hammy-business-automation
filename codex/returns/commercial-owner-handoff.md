@@ -1938,3 +1938,20 @@ P210 cutoff不一致は訂正要・未解消。HQ P223およびBuild P222本文�
 
 - 3原票の取得と本部照合。
 - P210 cutoff不一致を閉じる訂正commitまたは独立した時点差原典。
+
+## 巡回235追記 — P234完了照合、HQ P224・Build P222/P223のcutoff
+
+巡回234 SHA `ad22022372b5a642a186f089a8fcd9be67b5fe89`は開始時のcommercial先端・fetch後HEADと一致。`codex/returns/commercial-execution.md` blob `6028e0b26b3e288c398858db2fa8b15e2be7e91e`、owner-handoff blob `8a6e3631d91bba02b32c57502eac46dae85f1433`、division blob `4ffd0e927b0f90a8eb10942abd2c437893795533`を実読し照合。完了時刻19:10:43 JSTは本部提示値。
+
+HQ P224 `6c29d6e1211f9d05a47ccfd492cca7d93f3a5c06` / `codex/returns/hq.md` blob `a4623e56851bd6b792942e892d41fcd6f415bd55`を実読。主cutoffの商業はP233。HQ224記録内の後着cutoffも実読し、P234はHQ検証対象外と区別した。指定対象Build P222 `36d1bb0b5bad84760a41c2393828510a3de2b963`を実読し、親P220・5変更文書を照合。Build P222が記す基準cutoffはBuild P220で、P221/P222の内容は当該cutoffでは未着として書かれていた。これはP222集約commitの公開到着とは別の内部時点記録。
+
+指示ではBuild P223は開始時に実行中・未着想定だったが、環境起動後に最初に成功した`ls-remote`はBuild P223 `2c85c772c015dd28b79b1129241da70637206b76`を示した。実測時点では公開済みのため、未着とは記録しない。P223の5差分文書も実読し、FINAL-v2が商業P234を取り込み、HQ P224の後着検証cutoffは商業P233であることを区別した。Build P223の文書集約は業務原票・顧客情報の検証を示さない。
+
+正規tracker/custodian、実担当者、公式最新照合日は未取得。登録管理者・責任台帳/ACL管理者から登録ID/scope/期間/schemaとcustodian/権限監査、assignment台帳管理者から有効期間付きassignment/claim/根拠/履歴、tracker確定後にfield閲覧者/audit log管理者から公式date field定義と最新reconciliation eventを承認済み非公開read-onlyで取得し、本部がscope・有効権限・claim・日付定義/timezoneを確認する。照会文は送信せず、案件値・個人情報・セル値・認証情報・非公開locatorを記録しない。
+
+P210 cutoff不一致は訂正要・未解消。HQ224とBuild P222/P223に訂正commitまたは独立した時点差原典はなかった。STOP/HOLD50維持。対外送信なし、判定変更/PASS格上げなし、モデル/設定/job変更なし。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian、実担当assignment/claim、公式最新照合日の原票取得と本部照合。
+- P210 cutoff不一致を閉じる訂正commitまたは独立した時点差原典。
