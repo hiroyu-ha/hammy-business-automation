@@ -1880,3 +1880,12 @@ P210 cutoff不一致の内容を特定したが、処置は**訂正要・未解�
 P210不一致は訂正要・未解消のまま。開始cutoff欄（B1/B16 P214、B51代替・商業・CORE P216）と実読表（B1/B16/B51 P212、商業/CORE P214）が食い違う。HQ245/Build237に訂正commitや独立したscope・時刻付き権威原典はなく、訂正要否は未確定。表・判定は据置き。tracker/custodian、実assignment/claim、公式照合日field/latest eventも未取得で、本巡回に新原票・owner回答はない。持ち主・経路・確認点はhandoff巡回255を参照。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし、設定/job変更なし。
 
 やりのこし: 正規tracker/custodian・assignment/claim・公式日付原票の取得と本部照合、P210不一致の権威原典/訂正根拠取得とHQ判断、次回cutoffでP254のHQ/Build収載確認。
+## 巡回256 — HQ246/Build238、tracker未取得とP210処置
+
+開始時commercial先端`c6db41cc04a42f235448505933e082061e244d31`はP255完了先端と一致。HQ246 `e4af1017b1cb374f32a7666ce83aeb41ab80b1ee`（hq.md blob `6af45b6e0a68f4e1f5266cdda38b967179725298`）とBuild238 `fcf50d244b4419dbc648e6778d352134fd4df699`（FINAL-v2 blob `5a710fb2400098310b83e51394efadac2f50a831`）を実読。HQ246は商業P254の3 path/blobを文書/Git参照として照合。Build237 cutoffはP253でP254を含まず、Build238はP254を収載する。業務原票検証とは区別する。HQ247・Build239は開始時未着・未読。
+
+正規tracker/custodian、実assignment/claim、公式照合日fieldと最新audit eventは未取得。本巡回で新しい原票や担当者回答はない。必要原票・持ち主・取得経路・本部照合点は`codex/returns/commercial-owner-handoff.md`の巡回256表を参照。
+
+P210は訂正要・未解消。開始cutoff（B1/B16 P214、B51代替/商業/CORE P216）と実読表（B1/B16/B51 P212、商業/CORE P214）の不一致に訂正根拠またはscope/時刻付き権威原典はなく、時点差とも確定できない。表・判定は変更しない。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし、job/モデル/設定変更なし。
+
+やりのこし: tracker/custodian・assignment/claim・公式照合日原票取得と本部照合、P210不一致の訂正根拠・訂正要否の確定、HQ247/Build239到着後の実読とP254以降のcutoff確認。

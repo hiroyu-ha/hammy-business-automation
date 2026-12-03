@@ -2316,3 +2316,28 @@ STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。
 - 上記3項目の原票取得と本部照合。
 - P210訂正根拠の取得と訂正要否の確定。
 - HQ245/Build237 cutoff後の商業P254収載確認。
+## 巡回256 — HQ246/Build238確認と原票請求の継続
+
+開始時commercial tip `c6db41cc04a42f235448505933e082061e244d31`はP255完了先端と一致。HQ P246 commit `e4af1017b1cb374f32a7666ce83aeb41ab80b1ee` / `codex/returns/hq.md` blob `6af45b6e0a68f4e1f5266cdda38b967179725298`とBuild P238 commit `fcf50d244b4419dbc648e6778d352134fd4df699` / FINAL-v2 blob `5a710fb2400098310b83e51394efadac2f50a831`を実読。HQ P246は商業P254の3返却path/blobを文書/Git参照として照合。Build P237 cutoffは商業P253のためP254を含まず、Build P238はP254を収載する。いずれも業務原票の確認とは区別する。HQ247・Build239は実測refに未着・未読。
+
+### 未取得原票ごとの持ち主・経路・本部照合
+
+| 項目 | 必要原票 | 持ち主・取得経路 | 本部の確認点 |
+|---|---|---|---|
+| 正規tracker/custodian | system-of-record登録ID、scope/schema、有効期間、custodian指定、ACL/責任台帳履歴 | tracker登録管理者とACL・責任台帳管理者から承認済み非公開read-onlyで取得 | 登録ID/対象scope、期間、custodian指定と実権限 |
+| 実担当者 | scope/期間付きassignment、claim受諾event、根拠ID、変更・解除履歴 | assignment台帳/workflow管理者から正規tracker確認後にread-only取得 | actor role、対象、受諾状態、根拠、有効期間 |
+| 公式最新照合日 | date field ID/定義、実施日と更新日の区分、timezone/scope、最新確定event ID・実施/記録時刻・actor role・結果 | field権限管理者とreconciliation/audit-log管理者から正規tracker確認後にread-only取得 | field意味、timezone/scope、最新event選定、実施時刻と記録時刻の区分 |
+
+本巡回で原票・権限記録・担当者回答は新規取得していないため、3項目は未取得・本部未照合。候補Sheetの検索は正規登録/公式date eventの証跡ではない。依頼文は送信していない。
+
+### P210 cutoff不一致
+
+訂正要・未解消。開始cutoff欄（B1/B16 P214、B51代替・商業・CORE P216）と実読表（B1/B16/B51 P212、商業/CORE P214）の不一致について、HQ246/Build238の実読範囲でも訂正commitやscope/時刻付き権威原典は未取得。表を変更せず、時点差とも認定しない。
+
+STOP・HOLD50維持。対外送信なし。判定変更/PASS格上げなし。
+
+### やりのこしたことは？
+
+- tracker/custodian/ACL、assignment/claim、公式date field/latest eventの原票取得と本部照合。
+- P210の訂正根拠または独立した時点履歴を取得し訂正要否を確定。
+- HQ247・Build239の到着後、本文を別cutoffで読み、商業P254以降を確認。

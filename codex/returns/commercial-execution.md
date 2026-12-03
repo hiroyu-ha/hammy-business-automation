@@ -4477,3 +4477,26 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 - 正規tracker/custodian・ACL、実assignment/claim、公式date fieldと最新確定audit eventの原票を取得し本部照合する。
 - P210表の不一致を解く訂正commitまたはscope・時刻付き権威原典を取得し、HQ照合で訂正要否を確定する。
 - HQ245/Build237 cutoff後の商業P254収載を次の集約・検証で確認する。他部門refは本巡回ではSHAのみで本文未読。
+## 巡回256 — HQ246/Build238 cutoffと未取得項目
+
+開始時`git ls-remote`でcommercial `c6db41cc04a42f235448505933e082061e244d31`を実測し巡回255完了SHAと一致。関係ref: HQ `e4af1017b1cb374f32a7666ce83aeb41ab80b1ee`、Build `fcf50d244b4419dbc648e6778d352134fd4df699`、B1–15 `d76df76684c0aaa4965f52994cb901e211b95e74`、B16–50 `ac1da88ceb0fe30aca4545591ebe066537e75655`、B51–100代替 `eca1e7210d9c508461202a73217b9b1f3bb3fedf`、CORE `216e5cfd285f8de80d1b4801c3f82a1dcfa55ff3`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。実測後にfetch。HQ247とBuild239は対象ref上に存在せず、未着・未読として区別する。
+
+HQ P246 commit `e4af1017b1cb374f32a7666ce83aeb41ab80b1ee`の`codex/returns/hq.md` blob `6af45b6e0a68f4e1f5266cdda38b967179725298`を実読。P245本文commitとその後続注記を分けて確認し、P210を訂正要・未解消とする記録を確認。Build P238の`codex/returns/build-out/FINAL-v2.md` blob `5a710fb2400098310b83e51394efadac2f50a831`を実読。P238 cutoffに商業P254が記録されている。P238は文書/Git参照の集約で、商業原票・custodian・実claim・照合eventの独立証明ではない。
+
+HQ P246本文は商業P254の3返却path/blobを実読・照合している（文書/Git参照の検証で、業務原票の独立検証ではない）。一方、Build P237のcutoffはcommercial P253でP254を含まず、Build P238がP254を文書として収載した。HQ246によるP254文書照合、Build237の旧cutoff、Build238の後着集約を分ける。HQ247・Build239は開始時未着で、この記録へ内容を推測補完しない。
+
+### tracker・担当・公式照合日の原票
+
+正規tracker/custodian、現assignment/claim、公式date field定義と最新確定audit eventは未取得。本巡回で新たなDrive原票、権限情報、担当者回答は取得していない。前巡回の候補Sheet全7タブ検索は探索証跡であって、正規登録や公式照合日を確定しない。必要原票・持ち主役割・承認済み非公開read-only経路・本部の照合点はhandoff巡回256表に具体化する。問い合わせ文は送信していない。
+
+### P210 cutoff不一致の処置
+
+**訂正要・未解消。** 開始cutoff欄（B1/B16 P214、B51代替・商業・CORE P216）と「部門返却の実読」表（B1/B16/B51 P212、商業/CORE P214）の不一致は、Build P238でも未解消として記録。HQ246にも訂正commitまたはscope/時刻付き権威原典の取得記録はない。訂正根拠・妥当な時点差を示す原票は未取得で、表・判定は変更しない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル・設定・job変更なし。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian・ACL、実assignment/claim、公式date fieldと最新eventの原票を取得し本部照合する。
+- P210不一致の訂正commitまたはscope・時刻付き権威原典を取得し、HQ照合で訂正要否を確定する。
+- HQ247とBuild239は開始時未着。後着時に本文/path/blobを別cutoffで確認し、商業P254以降の収載・検証範囲を分けて記録する。
