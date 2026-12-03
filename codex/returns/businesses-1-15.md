@@ -3634,3 +3634,59 @@ HQ187の追補はP191文書を後着として読んだ証跡で、P192を含ま�
 STOP/HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。jobの新設・変更・再有効化・実行・再送なし。未取得情報・顧客非公開情報・個人情報・認証情報は推測または公開repoへ記載していない。
 
 **やりのこしたことは？** clarify02項目4の作成者訂正commit、B04/B06の購入者・recipient・現owner・claim・注文から受領までの原票、7 jobの全履歴/settings audit/配信receipt/宛先側照合、CMD1020の全ACKと全保存先検索完了証跡は未取得。構築P191集約も開始時未着で、今回P192がHQ検証・構築集約に収載されたかは未確認。
+
+## 巡回193 — HQ188・構築191の実読反映と未取得証跡の自己点検（2026-12-03 JST）
+
+### 開始時の全branch先端測定・fetch
+
+開始時に `git ls-remote --heads origin` で全branchを実測し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行した。実測結果:
+
+| branch | 開始時先端SHA |
+|---|---|
+| `codex/build-out` | `886f6f36d6ec1cc4633f1d6b2e77176b5807b198` |
+| `codex/businesses-1-15-return` | `ed4c3398eae06476c45d12b1931d2a5347d18703` |
+| `codex/businesses-16-50-return` | `bcc1170e98d72cc80c94f8be9529d0deaf1f0974` |
+| `codex/businesses-51-100-return` | `3358f823a3f7ff2c54cc027edecd53996b6da64a` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `codex/commercial-return` | `98089f3cca781c8af61e1fc71eb5850e0bc05c82` |
+| `codex/core-return` | `e1e2277527ac7ccec0ea0f10f52b2c044f8c90ee` |
+| `codex/hq-return` | `d1ad924e310b43e92af41659c2d4764ea9e9a005` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+
+指定HQ188 tipと一致。構築先端は巡回191集約のcommit subject `Aggregate patrol 191 department returns`。どちらもfetch後のremote-tracking refと一致した。
+
+### HQ188・構築191で確認できたcutoff
+
+| 原典 | 実読位置・Git identity | 確認結果と限界 |
+|---|---|---|
+| HQ188 `codex/hq-return@d1ad924e310b43e92af41659c2d4764ea9e9a005` | `codex/returns/hq.md` blob `ce24182eb04ba81cc4e0b0f8ae330ec081f715c6`（親からの追記差分44行、巡回188節全体） | HQ188の実読表は自部門P191 `8b13a275b655bf7c00c60c05348b059f7cabe553`、`codex/returns/businesses-1-15.md` blob `bec563ae1dbee19f6335ec096358f62823a68da2` を含む。文書・ref/path/blob照合であり、業務原票の検証ではない。P192の本追記はcutoff後でHQ188の対象外。HQ188自身はclarify項目4の訂正commitを今回確認していないと明記している。|
+| 構築191 `codex/build-out@886f6f36d6ec1cc4633f1d6b2e77176b5807b198` | `codex/returns/build-out/FINAL-v2.md` blob `3627d70d5c7615a5d383ee6a180e2f872c34a339`、巡回191集約節。補助資料: checklist `codex/returns/build-out/checklist-proposal.md` blob `ae0fc3219419064054038e65be33e315a0b50438`、jobs dossier `codex/returns/build-out/jobs-dossier.md` blob `20c5b5a6f61aac447245adfcb74f217cc9598949`、registry `codex/sessions/registry.md` blob `75176954dd386c2611ba3817072891643978a247`、stability `operations/stability-ledger.md` blob `83397bb67acc2242a4c20986328c387c865af1a9` | FINAL-v2の巡回191 cutoff表は自部門P191 `8b13a275…` とそのpath/blobを収載し、実treeと一致。自部門P192 `ed4c339…` は集約後の先端で、今回時点の収載は確認できない。checklistは判定据置き。jobs dossierのrun metadataは配信受領証跡ではなく、全履歴/settings audit/宛先側receipt・重複照合は未取得。stability記録は7日連続安定の証明ではない。 |
+
+HQ188の文書照合と構築191のcutoffは自部門P191までで一致する。今回の返却への独立HQ検証および構築192集約への収載は未確認。Git文書を読んだことを、購入者提供・取引・job配信・CMD1020の業務原票確認と同一視しない。
+
+### clarify項目4・B04/B06・項目5/6の未取得項目
+
+| 項目 | 必要な原票・特定情報 | 行為の持ち主 | 次に試す取得経路・現状 |
+|---|---|---|---|
+| clarify返却02項目4の訂正 | 「GitHub APIで確認した公開branch/tip」と「private repo全branch/tipは未取得」の範囲を分けて記す訂正文、修正版全文と訂正commit | clarify返却02の作成者 | 開始時tip `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` の `codex/returns/02-history-jobs-cmd1020.md`（blob `5fdb5184cf707299728e1dd0c491df254c274f7a`）と対象pathの履歴を再読。履歴にあるのは同ファイルの追加とtip確認更新で、末尾の「全branch/tip未取得」を整理する別訂正commitは確認できず。作成者側の文書訂正は未取得。|
+| B04購入者・宛先 | 商品/記事ID、stable order ID、購入資格、正規recipient、決済・取消・返金の状態と時刻が結び付く取引行 | B04取引台帳custodian、recipient記録custodian | 両custodianからB04専用の正規private locatorを取得し、同一order IDでread-only突合する。locator、購入者、recipient、資格、取引状態は未取得。 |
+| B04現owner | current権限者、担当scope/有効期間、引継ぎ履歴、access audit | HQ owner台帳custodian、B04 account custodian | HQ owner台帳のB04候補行を入口に正規locatorを特定し、current row/history/auditをread-only照合する。実ownerと権限原票は未取得。 |
+| B04 claim | claim ID/holder、対象・排他範囲、発効/失効、現在状態、STOP/許可条件、割当履歴 | HQ claim台帳custodian、claim管理者 | B04専用claim row/historyを正規private locatorから取得して確認する。claimとholderは未取得。 |
+| B04注文→提供→受領 | 同一order IDの注文・決済/取消/返金event、提供version/hash、宛先・配信時刻/status/receipt、recipientの受領記録と時刻 | B04取引custodian、媒体/配信custodian、recipient記録custodian | 各custodianの正規locatorから同じstable order IDを連結する。注文から受領までを通す原票は未取得。 |
+| B06購入者・宛先 | B06商品/記事ID、stable order ID、購入資格、正規recipient、決済・取消・返金の状態と時刻 | B06取引台帳custodian、recipient記録custodian | B06専用locatorを取得してread-only突合する。B04の情報を代用せず、現物は未取得。 |
+| B06現owner | current権限者、担当scope/有効期間、引継ぎ履歴、access audit | HQ owner台帳custodian、B06 account custodian | HQ owner台帳のB06候補行を入口に正規locatorを特定しcurrent row/history/auditを照合する。実owner・権限原票は未取得。 |
+| B06 claim | B06 claim ID/holder、対象・排他範囲、発効/失効、状態、STOP/許可条件、割当履歴 | HQ claim台帳custodian、claim管理者 | B06専用claim row/historyを正規private locatorから取得。B04 claimの流用はしない。未取得。 |
+| B06注文→提供→受領 | B06の同一order IDによる注文・決済/取消/返金event、提供version/hash、宛先・配信時刻/status/receipt、recipient受領記録 | B06取引custodian、媒体/配信custodian、recipient記録custodian | B06各locatorの原票を同一stable order IDで結合する。注文から受領までの原票は未取得。 |
+| 項目5・7 jobの全履歴/配信 | 各7 IDの全run履歴、schedule/timezoneおよび作成/変更/停止audit、run別宛先・delivery・時刻・receipt、recipientの受領/適用/拒否、run IDとstable business ID/idempotency keyの照合 | automation管理者、各delivery custodian、recipient記録custodian | 構築191 `jobs-dossier.md` の7既存IDごとに、管理面/APIの全run history・settings audit・delivery detailをread-only取得し、宛先の権威ログと照合する。dossierはlatest-run metadataの記録にとどまり全履歴・receiptは未取得。jobの変更・実行・再送はしない。 |
+| 項目6・CMD1020の全ACKと全保存先検索 | 対象版/hash・発行時刻・全recipient、recipient別ACK ID/hash/status/timestamp、実使用した保存先の全リスト、検索範囲/期間/権限/実施時刻/完了結果、全件突合 | 正規issuer、各recipient ACK custodian、HQ/CORE記録custodian | issuerから対象版・宛先母集団・実使用保存先一覧を得る。各custodianがその全保存先をprivate read-only検索し、ACKと検索完了記録を返す。原票は未取得でCMD1020 `BLOCKED`を維持。 |
+
+### 判定・境界
+
+STOP/HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。定期jobの新設・変更・再有効化・手動実行・再送なし。未取得情報、個人情報、顧客非公開情報、認証情報を推測で補っていない。
+
+**やりのこしたことは？** clarify項目4の作成者訂正文、B04/B06の購入者・recipient・owner・claim・注文から受領までの一次原票、7 jobの全履歴/settings audit/配信receipt/宛先照合、CMD1020全ACK・全保存先検索完了記録は未取得。自部門P192へのHQ独立検証と構築192集約への収載も未確認。
+
+### 作業中に進んだ参照先
+
+作業中の再fetch・`git ls-remote`でHQ先端が指定・開始時の`d1ad924e310b43e92af41659c2d4764ea9e9a005`から`a0e1208d2639137816a56473a031cc4557b60892`へ、B51先端が`3358f823a3f7ff2c54cc027edecd53996b6da64a`から`d404d136b00dd6092b0df91a4027a7aa14a32581`へ進んだことを観測した。これら後着tipの本文は今回未読であり、巡回193のHQ188・構築191 cutoffに遡及して含めない。
