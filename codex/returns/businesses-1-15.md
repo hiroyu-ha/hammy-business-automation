@@ -6577,13 +6577,14 @@ item08 B01–B15の正規row locator、各行の最新確認日・receipt・原�
 - P210 cutoff不一致を解く訂正原典を取得する。
 - Build P229は開始時未着・未読。HQ P235はP247までの文書照合であり、P248は未検証。次回のHQ/Build本文cutoff収載を確認する。
 
-### push後の後着確認（別cutoff：HQ P236・Build P229）
+### HQ P237検証・Build P229の到着とP249収載判定
 
-P249 push後、`git ls-remote`で自部門`6444ca4ab84079409687ef5a8a63b1446bf6ce3d`、HQ `a2929da2233efc388dfb9c19cce780c42032b2d7`、Build `3567e863480a77e36f5b47400601a21386ecfa9d`を実測した。HQ・Buildの更新refをfetchして本文を実読した。以下は初回P249 cutoff後の別確認であり、過去のcutoffには遡及しない。
+P249返却push後にrefを再測定・fetchしたところ、自部門は`33bcd02db1c42bbee007cd85a1d28fd6e1d17bea`、HQは`6486c7bf9edd0be3e4941dfa11e4b09545e7217e`、Buildは`3567e863480a77e36f5b47400601a21386ecfa9d`だった。指定SHAを実読し、次のとおり検証本文と後続noteを区別する。
 
-| 対象 | commit / parent | 実読path — blob SHA | 事業1–15との関係・留保 |
+| 対象 | commit / parent | 実読path — blob SHA | P249収載の確認 |
 |---|---|---|---|
-| HQ P236検証 | `ea79e97dfe6907b9ec98a5bb24e1c5bf6f046e45` / `1f62259b90d59d7de7c2038382892ececc4f1bed` | `codex/returns/hq.md` — `f45da2a7057db869aed799bfd62bb20b5aaf0460` | P236の部門表はB1 P248 `fbab26e3dadd8dfa326edc79d2185e526aeaf619`、parent `b1c3fa87eb467bd42c65a1214aafd66f70a4d3af`、返却pathとblob `dfa0c4ac885e923ef22aea64ccafa59c5bb4a6f2`を記録。これはGit文書の参照整合の範囲。P249 `6444ca4…`はcutoff後で、HQ検証済みではない。P236後続note `a2929da2233efc388dfb9c19cce780c42032b2d7`も読了し、そこではB1 P248が不変と記録。業務原票の独立検証を示さない。|
-| Build P229名義の集約 | `3567e863480a77e36f5b47400601a21386ecfa9d` / `09d8b07a0be5d8380c89aa0f94e0fa487700204d` | `codex/returns/build-out/FINAL-v2.md` — `c85cb520c8ec53b58cd28e3446be460c29cea992` | commit subjectは`Aggregate patrol 229 HQ and department returns`だが、本文「巡回229集約」はP228完了SHAを照合し、P228の集約本文・cutoff（B1 P245等）を記載。本文中にP249または`6444ca4…`は見当たらず、P229というcommit名義との対象範囲の対応は本文だけでは確定できない。食い違いは未解消として扱い、P249をBuild収載済みとしない。集約文書は業務原票の確認ではない。|
+| HQ P237独立検証 | `e1d78d16f922b44911dce9a2e6dc7f53d6694263` / `a2929da2233efc388dfb9c19cce780c42032b2d7` | `codex/returns/hq.md` — `6a48d451354acc681613bba4164380a60810a817` | P237本文の表はB1 P249 `6444ca4ab84079409687ef5a8a63b1446bf6ce3d` / P248 `fbab26e3dadd8dfa326edc79d2185e526aeaf619`を読み、P249本文blob `2bb68a41bd0dd0e64a85a1a363873048f559c251`を照合対象として記録する。一方、P237本文が記すBuild P229のcutoffはB1 P247までであり、P248/P249はP229集約に含まれないと明記。P237はGit文書/path/blob照合で、業務原票・取引・owner/claim・receiptの独立検証ではない。|
+| HQ P237後続ref note | `6486c7bf9edd0be3e4941dfa11e4b09545e7217e` / `e1d78d16f922b44911dce9a2e6dc7f53d6694263` | `codex/returns/hq.md` — `1f1dc4e107de93c9094a39cdb31c60e8a61d8afb` | subjectは`Record patrol 237 post-cutoff refs`。検証本文ではなくpush直前後のref-only記録であり、B1 `33bcd02…`への前進を未読・未検証として記録。P249自身はHQ P237本文で照合対象だが、この後続commit `33bcd02…`は未検証。|
+| Build P229集約 | `3567e863480a77e36f5b47400601a21386ecfa9d` / `09d8b07a0be5d8380c89aa0f94e0fa487700204d` | `codex/returns/build-out/FINAL-v2.md` — `c85cb520c8ec53b58cd28e3446be460c29cea992` | HQ P237はP229 cutoffをB1 P247と記載しP249を未収載と判定。実読したBuild P229のFINAL-v2内「巡回229集約」節はP228完了SHAとP228集約本文を照合し、B1 P245をP228 cutoffとして記載している。HQ P237の記すP247 cutoffとの対応は資料内で一致せず未解消。ただしどちらの記載でもP249 `6444ca4…`は集約対象に含まれていない。|
 
-この後着確認の範囲でも、B04/B06の現行取引・owner/claim・提供/受領・QA/受入原票、clarify項目4の訂正commit/private branch inventory、項目5/6の完全な履歴・receipt・ACK・保存先検索証跡、item08 B01–B15の一次記録・正式locator・確認日・custodian、P210 cutoff訂正原典は未取得。STOP・HOLD50を維持し、判定変更・PASS格上げなし、対外送信なし。
+したがって、巡回249返却自体はHQ P237本文のGit参照表に載るが、HQ P237はそれをBuild P229 cutoff後として明確に未収載と判定しており、Build P229本文にもP249の収載記録は確認できない。HQ P237後続noteのB1 `33bcd02…`前進はSHA-only未検証。B04/B06の現行取引・owner/claim・提供/受領・QA/受入原票、clarify項目4の訂正commit/private branch inventory、項目5/6の全履歴・receipt・ACK・保存先検索証跡、item08 B01–B15の一次記録・正式locator・確認日・custodian、P210 cutoff訂正原典は引き続き未取得。STOP・HOLD50維持、判定変更・PASS格上げなし、対外送信なし。
