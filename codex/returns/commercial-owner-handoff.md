@@ -2519,3 +2519,21 @@ P247はHQ P254およびcommercial P262を今回cutoffに記録し、P210不一�
 ### 商業マスターv35の全文検索範囲
 
 Driveの商業マスターv35全文をread-onlyで読み、正規system-of-record/canonical tracker、custodian、assignment/claim、公式最新照合日、date-field定義、最新audit eventに関する語・記載を探索した。確認できる原票・定義・権限付き照合eventを特定できなかった。汎用的な担当者記述やDashboardのfile-owner権限から、特定の業務custodianまたは実担当claimを推定しない。照合日fieldの根拠も見つからず、最新照合日は未取得。マスターの案件値・顧客名・個人情報は記録に含めない。
+
+## 巡回264 — 原票請求セットと取得・照合手順（未送信）
+
+開始時の自部門refはP263 `e8c48f9b09026c4bd1c0bb29d95e4240bdece73e`で報告SHAと一致。HQ P255 `10e86be77807ab6bc96bcdba88fd76b8e6096f2a`とBuild P247 `e4201660392313f5bb23ec9221a53a5fe84063b0`を実読した。HQ P255のref表はSHA-onlyで、Build P247の本文はHQ側のP255 cutoffで未読扱い。今回こちらがBuild P247を実読したことはHQ検証を意味しない。Build P247 FINAL-v2 blob `6d5139e9dacb38841ce29a0150416363739e2bc6`のcutoffは商業P262。P263はBuild P247 cutoff後。HQ P254は前巡回で別途実読済みで、HQ P255のSHA-only観測と統合しない。
+
+| 未取得項目 | 持ち主（役割） | 必要な原票・請求内容（送信しない下書き） | 取得経路 | 本部の照合 |
+|---|---|---|---|---|
+| 正規trackerとcustodian/ACL | 事業進捗trackerのsystem-of-record登録管理者、およびアクセス/責任台帳のcustodian | 正式なtracker登録ID・正規所在参照、適用対象と有効期間、custodian役割、ACL/責任台帳の該当原行。顧客行データは不要 | 管理者が承認済みread-only経路で登録・ACL原票を提示。公開repoへ非公開URLや個人名を写さず、識別子は本部の管理環境で照合 | HQが登録ID・scope・期間とcustodian/ACLの整合、候補sheetのowner表示との区別を確認 |
+| 実担当者/claim | assignment/workflow ledgerの管理者と、対象業務の権限ある記録保持者 | 対象scope・有効期間、担当actorの役割、明示的claim受諾event ID・時刻・状態、取消/差替えevent。氏名・案件keyは公開repoに不要 | assignment台帳とworkflow audit eventをread-onlyで原票取得。本人確認が必要な場合も公開repoに記録せず本部管理環境へ | HQが担当scope・期間、受諾の有効状態、取消/後続eventの有無を照合。単なる記載名・ファイルownerはclaim証拠にしない |
+| 公式最新照合日 | schema/field管理者およびtracker reconciliation/audit log管理者 | 公式date field IDと定義、timezone、scope、実行日/記録日/更新日の意味、最新の完了reconciliation event ID・実行/記録時刻・actor role・outcome | 正規trackerのfield/schemaと監査ログをread-onlyで取得。値は原票確認のみ。公開repoに案件値や顧客情報を写さない | HQがfield意味とtimezoneを確認後、同一scopeの完了eventを並べ、最新event選択を再現。汎用更新日を代用しない |
+| P210 cutoff表の不一致 | P210表作成者およびBuild記録/版管理責任者 | 表の訂正commitまたは訂正判断の原記録。なければ全欄について元ref、scope定義、測定日時/timezone、採用cutoffを併記した独立原本。本文側はB1/B16 P214・B51代替/商業/CORE P216、同表はB1/B16/B51 P212・商業/CORE P214 | 版管理log/commitと当時のscope別観測記録をread-onlyで取得。照会文は作成のみ、送信しない | HQがcommit差分または同一scope・同一時刻基準の原記録から誤記か独立時点差かを判定。根拠なしに表を直さず、現状は訂正要・未解消 |
+
+候補Drive sheetのfile-owner権限、マスターv35の汎用日付列、Git文書内のowner記述は、上記の正規登録・ACL・accepted claim・公式eventの代替証拠にならない。今回もtracker、実担当claim、公式最新照合日は未取得。個人名・案件情報・顧客情報・認証情報は公開記録へ含めない。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。
+
+### やりのこしたことは？
+
+- 表の各役割からread-only原票を取得し、本部が3項目とP210の原因を照合すること。依頼文面は下書き済みだが未送信。
+- P210訂正原典またはscope・timezone・測定時刻付き独立原本が得られるまで訂正要・未解消を維持。

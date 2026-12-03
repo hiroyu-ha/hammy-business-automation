@@ -4647,3 +4647,23 @@ Driveの商業マスターv35を全文取得し、system-of-record/canonical tra
 ### 作業開始後に到着したBuild P247
 
 再測定でBuild P247 `e4201660392313f5bb23ec9221a53a5fe84063b0`（parent P246 `2577abbc585a13f69bf3124ad64f4fe270f8ebb5`）を観測し、fetchしてFINAL-v2 blob `6d5139e9dacb38841ce29a0150416363739e2bc6`と更新文書を実読した。P247はHQ P254・commercial P262を今回の集約cutoffに含め、公式tracker/照合日原票とP210訂正原典は未取得と記録する。開始時P246と後着P247を別cutoffとして扱い、HQ P255は最終測定でも未着。
+
+## 巡回264 — HQ P255・Build P247と未取得原票
+
+開始時`git ls-remote`でcommercial先端`e8c48f9b09026c4bd1c0bb29d95e4240bdece73e`を確認し、巡回263報告SHAと一致した。parentはP262 `18bd4c8a1d679a79546cf98cb96b773a22ecdc54`。HQ先端P255 `10e86be77807ab6bc96bcdba88fd76b8e6096f2a`、Build P247 `e4201660392313f5bb23ec9221a53a5fe84063b0`をfetchし実読した。開始時実測refは読了後も同じ。
+
+HQ P255 `codex/returns/hq.md` blob `9e94b70abaf03ebf64a5cd027cb15fbe24c24e34`のpush後ref表はSHA-onlyの測定記録。Build P247のrefを掲げているが、HQ P255自身はBuild P247本文を未読・未検証と明記する。これはHQ観測時点の履歴として保持する。今回Build P247の本文を別途実読したことは、HQによる独立検証を意味しない。HQ P254は前巡回で実読済み（`codex/returns/hq.md` blob `c94b6f6df6d39195a8b823b4a94f6123fc37e2c9`）；その検証範囲とBuild P247のcutoffは混同しない。
+
+Build P247 parentはP246 `2577abbc585a13f69bf3124ad64f4fe270f8ebb5`。更新文書を実読：FINAL-v2 blob `6d5139e9dacb38841ce29a0150416363739e2bc6`、checklist proposal `599a026763944c3b2232a429f778624816eea23a`、jobs dossier `e70bcecffac459d5a3e46c0f48a7f88b8f4348b8`、registry `b0a1e48382cda820ba2034543571472978e45903`、stability ledger `3177ad5f4f1824367ff91ede4cadfe2b36697b95`。FINAL-v2の集約cutoffはHQ P254・商業P262までで、商業P263は含まれない。Build P247もP210不一致を訂正要・未解消、商業tracker/custodian・担当claim・公式照合日原票を未取得としている。文書path/blob照合は業務原票や実claimの検証ではない。
+
+P263時点の商業返却3文書は execution blob `3b248d819b275f63a8790571f22d0750ee2ab635`、owner handoff blob `5cbf50ba286088257df3b5d703e1981ba27fc27`、division page blob `c5ee9bf756bf1051b04330bbb1d75a3db2fb4682`。これらとHQ/Build記録から権威あるtracker登録・ACL、適用期間付き実assignment/claim、公式date field/latest audit eventは取得できていない。Drive候補のfile-owner権限や汎用「日付/最終更新/測定日」列を、業務custodian・担当claim・公式照合日とみなさない。実績値、案件名、顧客情報は記録しない。
+
+P210 source commit `ce6507e83cdb1600ab71382505ccb9ea90b58a60`のFINAL-v2 blob `6d0e9914177a19619afd2c2c1f7c7d544a12f51d`とregistry blob `b1dcd616749e04aece9b7f9348a9ddb5a618348b`を再照合した。FINAL-v2の本文側cutoffはB1/B16 P214、B51代替・商業・CORE P216を示す一方、同文書のcutoff表はB1/B16/B51 P212、商業/CORE P214を示す。訂正commit、表作成者の訂正根拠、各欄のscopeと測定時刻を同時に示す権威原本は、読了したGit文書範囲で未取得。時点差とも認定せず、P210は訂正要・未解消のまま。
+
+取得依頼セット（下書きのみ。送信なし）は[commercial-owner-handoff.md](commercial-owner-handoff.md)巡回264節に、原票、保持する役割、読み取り取得経路、HQ照合点を項目別に記録した。STOP/HOLD50維持。照会文送信・対外送信・応募・投稿・納品なし。判定変更・PASS格上げ、モデル/設定/job変更なし。
+
+### やりのこしたことは？
+
+- 正規tracker登録・custodian/ACL原票、実担当者の期間付きassignment/accepted claim、公式照合date field定義と最新完了audit eventを各管理役割からread-only取得し、本部照合。
+- P210表作成者/Build記録管理者の訂正commitまたはscope・timezone・測定時刻付き原本を取得し、不一致の原因と訂正要否を確定。
+- 商業P263を含む後続HQ独立検証・Build集約cutoffを確認。HQ P255のSHA-only記録自体は本文検証として扱わない。

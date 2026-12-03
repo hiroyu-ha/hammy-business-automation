@@ -1951,3 +1951,13 @@ P210 cutoff不一致は訂正要・未解消。訂正根拠または独立時点
 やりのこし: tracker/custodian・assignment/claim・公式照合日の権威原票取得と本部照合; P210訂正根拠または独立時点差原典の取得・訂正要否確定; commercial P262以降の後続HQ/Build cutoff確認。
 
 作業中の再測定でBuildがP246からP247 `e4201660392313f5bb23ec9221a53a5fe84063b0`（parent P246）へ進み、更新5文書をfetch・実読した。P247のFINAL-v2 blobは`6d5139e9dacb38841ce29a0150416363739e2bc6`。後着P247もcommercial P262をcutoffに記録し、tracker最新照合日・P210訂正原典未取得を維持。開始時P246とは別cutoffに記録し、最終再測定ではHQ P255未着。
+
+## 巡回264 — HQ/Build cutoffと部門未取得項目
+
+開始時`git ls-remote`のcommercial P263 `e8c48f9b09026c4bd1c0bb29d95e4240bdece73e`は前巡回報告先端と一致。HQ P255 `10e86be77807ab6bc96bcdba88fd76b8e6096f2a`とBuild P247 `e4201660392313f5bb23ec9221a53a5fe84063b0`をfetch・実読した。HQ P255 `codex/returns/hq.md` blob `9e94b70abaf03ebf64a5cd027cb15fbe24c24e34`はpush後のSHA-only ref表で、Build P247本文は当該HQ cutoffでは未読・未検証。Build P247 FINAL-v2 blob `6d5139e9dacb38841ce29a0150416363739e2bc6`ほか更新4文書を実読し、Build集約cutoffはHQ P254およびcommercial P262まで。P263は未集約。HQ P254は前巡回の実読範囲として保持する。
+
+Build P247もP210 cutoff表不一致を訂正要・未解消とし、正規tracker/custodian、現担当者assignment/claim、公式照合日field/latest audit eventを未取得としている。Drive商業マスターv35の既読範囲と候補sheetのfile-owner metadataだけではこれらを確定できない。P210本文cutoff（B1/B16 P214、B51代替/商業/CORE P216）とcutoff表（B1/B16/B51 P212、商業/CORE P214）の矛盾について、訂正commitまたはscope・timezone・測定時刻付き原典は未取得。時点差とも推定せず、訂正要・未解消を維持する。
+
+持ち主役割ごとの原票・read-only取得経路・本部照合点は`codex/returns/commercial-owner-handoff.md`巡回264表に記録。STOP/HOLD50維持、照会文/対外送信なし、判定変更/PASS格上げなし、定期job/model/settings変更なし。
+
+やりのこし: 正規tracker/custodian ACL、実assignment/claim、公式date field/latest audit eventの原票取得と本部照合; P210訂正原典または独立時点差記録の取得・訂正要否確定; commercial P263を含む後続HQ/Build cutoff確認。
