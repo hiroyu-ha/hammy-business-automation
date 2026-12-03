@@ -3236,3 +3236,8 @@ P258 push後の再測定でB16 ref `e68bfa8795936f28f2742cac748ba4b3db6270e9`へ
 P210訂正要・未解消、clarify項目4未解消、判定変更0/PASS格上げ0、STOP/HOLD50維持。返却SHA/path/blobのGit照合は業務原票やネイティブ完了画面の独立確認を意味しない。
 
 作業中・読了後の再測定でB51代替は開始時P292 tip `8e839c45c73c75897284942e094d1562331121a5`から`c79e318d381fa51cc96ea88e373feb871c4fce0a`へ、COREはP283 `d5af278e8c123c3ded8f5052391650782bfaca4b`から`4b1d206a8759db999ce7ba16345c5a0278b145d2`へ前進。SHA-only、未fetch・未読・未検証、今回cutoff外。巡回番号/完了状態は推定しない。他の対象refは測定時点で開始値不変。
+
+
+## 巡回261 source registry（2026-12-04 JST）
+
+開始時と読了後に`git ls-remote`でBuild P260 `da26c6675aebe318b4dbbce721a285416c784a0c`、HQ P269 `fafb848964e3bb298ce71faf5c7bda3bc463cb85`、事業1–15 P277 `5280cb4676de022bef28f0102bf225b9ef51f42e`、事業16–50 P275 `f12d8f09075173e65f0b8c2937c522db591e7e7f`、事業51–100代替P294 `e9dab2081daf1b163af28996f9981ff121c1f0d7`、商業P277 `292de99352636def66c9d6b139a9bf42eb6e50d6`、CORE P284 `4b1d206a8759db999ce7ba16345c5a0278b145d2`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`を確認しfetchした。Build P260は前巡回完了SHAに一致。各部門の実読path・full blob SHA・未取得は[巡回261記録](../returns/build-out/patrol-261.md)に記載。Checklist blobは`dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`、公開clarify本文blobは`5fdb5184cf707299728e1dd0c491df254c274f7a`。P210未解消、clarify項目4未解消、owner/claim・原票・job receipt/audit・Windows原票・商業tracker等は未取得。判定変更・PASS格上げなし。

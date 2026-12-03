@@ -5368,3 +5368,12 @@ P210 cutoff表は訂正要・未解消。clarify項目4の矛盾も未解消。�
 20項目は本体`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / checklist blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`どおり据置き（PASS 01/02/03/19、Difference found 05、In progress 04/09/10/11/12/16/17/18/20、Not retrieved 06/07/08/13/14/15）。判定変更0・PASS格上げ0、本体編集なし。Job管理面の再測定なし、安定日数加算なし。STOP/HOLD50維持。対外送信・job変更なし。
 
 読了後の再測定ではB51代替が`c79e318d381fa51cc96ea88e373feb871c4fce0a`、COREが`4b1d206a8759db999ce7ba16345c5a0278b145d2`へ前進した。SHA-onlyで、本文未読・未検証・本cutoff外。巡回番号や完了状態を付けず、集約対象には含めていない。
+
+
+## 巡回261集約（2026-12-04 JST）
+
+開始時にBuild P260完了SHA `da26c6675aebe318b4dbbce721a285416c784a0c`と一致を確認。HQ P269 `fafb848964e3bb298ce71faf5c7bda3bc463cb85`、事業1–15 P277 `5280cb4676de022bef28f0102bf225b9ef51f42e`、事業16–50 P275 `f12d8f09075173e65f0b8c2937c522db591e7e7f`、事業51–100代替P294 `e9dab2081daf1b163af28996f9981ff121c1f0d7`、商業P277 `292de99352636def66c9d6b139a9bf42eb6e50d6`、CORE P284 `4b1d206a8759db999ce7ba16345c5a0278b145d2`を本文/path/blobまで照合。個別原票・owner/claim取得とは扱わない。出典・留保は[巡回261](patrol-261.md)と[登録簿](../../sessions/registry.md)。
+
+P210 cutoff表は訂正要・未解消、clarify項目4は矛盾未解消。現owner/claim・業務原票、事業51–100元lane、Windows原票11群/CMD1020 issuer ACK、既存7 jobの現在値・receipt・設定監査・独立重複照合、商業tracker正規所在/最新照合日、7日安定はいずれも未取得・未認定。閉じる情報源は巡回261記録に記載。
+
+現行本体`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / checklist blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`に対し20項目据置き。変更0、PASS格上げ0、本体編集なし。job管理面は本巡回未測定、安定日数加算なし。STOP/HOLD50維持、対外送信・job変更なし。詳細は[巡回261記録](patrol-261.md)。
