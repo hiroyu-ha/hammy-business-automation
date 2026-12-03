@@ -4403,3 +4403,7 @@ HQ209および構築212のB16 cutoffはP215であり、current row/key・named o
 記載したcustodianは取得先の役割で、実名ownerではない。照会/依頼は送っていない。非公開情報を公開返却へ転記しない。STOP/HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品、本番書込み、job変更・新設・再有効化・実行・再送なし。
 
 **やりのこしたことは？** 構築213は開始時未着・未読。B20/B35/B44/B41/B45すべての現行row/key・named owner/claimおよび同一keyの本番writer/受付I/O/receipt/決定/通知/移管原票を正規custodian経路から取得して照合すること。HQ209/構築212はP215返却までで、この巡回のP217返却は未検証。HQ master v42とv79、B20 v76、B35/B44過去受付資料からは5件を閉じる現行証跡連鎖は成立しない。P210 cutoff表の混在は未訂正。
+
+### push後のref再観測（SHA-only）
+
+P217 push後の`git ls-remote`ではHQ `6b9a4a28df3ffe12fde6ed2ff99b6a05716a2066`、構築`2c0e31bef39a15facac33dc1d69c0c716bb666d1`、自部門`f26d1e6c501e1de4b0fcf066bc32d00625653b3e`を観測した。HQの後着tipはfetch・本文未読であり巡回番号・内容を推定しない。構築213は引き続き未着・未読。
