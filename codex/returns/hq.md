@@ -6126,3 +6126,7 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 ### 実読cutoff後のref前進（pre-push、SHA-only）
 
 再`git ls-remote`では事業1–15が開始時`c62c3b3cb8e61b747635a29a70ce269b1a00d246`から`caf325c33c702d0e1bf4d4e8ec526ab70cd3a997`、事業16–50が`f34ec6c7db663330440a7a790935a0fdd7cbafd1`から`3e42889bfdadb412cddd313617bd032bb3423534`、商業が`26a2a22bb1bf4043cc49ff7652f4fc381b5dbb97`から`e65bf25b5a14da60a38eb538c4427d3619e27f01`、COREが`fd8a574aaafb4f83c21e7128610fbef5a4ccebf1`から`3d68dcf3f0781ae8d74e861233085d62fb5992c6`へ進んでいた。これらの新refはSHA-onlyで、本文/path/blob・巡回番号・完了状態を確認していないため、本巡回の実読cutoff外・未検証・未集約として記録する。Build`402344be96b05b669d41a213749b10d052ec8c32`、B51代替P263`a20705de713b071c456f2716ad66aa88c5a4c38d`、HQ`5e7e269b82c4c2ab517b39858b99e4e6db099ef2`、feat`7c5bc3676093a65d7c60865734f8ca683a3f5dc5`は開始時から不変。
+
+### push後の後着ref（SHA-only）
+
+push後の再`git ls-remote`でBuild refは、push前再測定値`402344be96b05b669d41a213749b10d052ec8c32`から`d76b8153e739554169ca007d436b9ec8a52fdd00`へ進んでいた。新tipは未fetch・本文/path/blob未読で、巡回番号・完了状態・集約範囲は未確認。開始cutoff時点ではBuild P236 `402344…`でP237は未着だった。後着refを今回の検証やP237完了の証拠に含めない。ほかの関係refはpush前再測定値から不変。
