@@ -4407,3 +4407,66 @@ HQ209および構築212のB16 cutoffはP215であり、current row/key・named o
 ### push後のref再観測（SHA-only）
 
 P217 push後の`git ls-remote`ではHQ `6b9a4a28df3ffe12fde6ed2ff99b6a05716a2066`、構築`2c0e31bef39a15facac33dc1d69c0c716bb666d1`、自部門`f26d1e6c501e1de4b0fcf066bc32d00625653b3e`を観測した。HQの後着tipはfetch・本文未読であり巡回番号・内容を推定しない。構築213は引き続き未着・未読。
+
+## 巡回218 — HQ P211・構築P213反映と特別5件の未取得証跡（2026-12-03 JST）
+
+### 開始時の先端測定・取得
+
+開始時に`git ls-remote --heads https://github.com/hiroyu-ha/hammy-business-automation.git`で公開branch先端を実測し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`を実行した。接続・fetchは成功。開始cutoffの主な先端は次のとおり。
+
+| branch | 開始時先端 |
+|---|---|
+| `codex/businesses-16-50-return` | `2bfaa887939d0475c6114bcc26a335dcba5f53a6` |
+| `codex/hq-return` | `b340ec67229c37217fd76cc9227791a4d1106a2b`（HQ P211）|
+| `codex/build-out` | `4a24cbb2dc69e5e60947ff65e42b0f90571e37e4`（構築P213）|
+| `codex/businesses-1-15-return` | `17c7fdaf20ad97594cf8d4dacc19a0f83fdcec3b` |
+| `codex/businesses-51-100-return` | `bf06de7697605dad273ec9b1fe01fa9eb93ae9eb` |
+| `codex/commercial-return` | `4a55322ddbea4979849f533b3f5a3eacd7dc9bca` |
+| `codex/core-return` | `40bee2b98a2130d355cbe3ddc81896aac0443182` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+
+指定のHQ P211・構築P213は開始cutoffで到着済み。HQ P212および構築P214は先端・参照先とも確認できず、開始時点で未着・未読。未着の本文・完了状態は推測していない。
+
+### HQ P211の実読と検証範囲
+
+HQ `b340ec67229c37217fd76cc9227791a4d1106a2b`（親`6b9a4a28df3ffe12fde6ed2ff99b6a05716a2066`、`Record patrol 211 independent verification`）の`codex/returns/hq.md`を読了し、tree上のblob `9b6a85ac7b5262b85e4ab92fa5bacd5f27fc72ee`を照合した。
+
+HQ P211の文書検証cutoffには、build-out P212、B1 P219、B16のP217 post-push ref観測（本返却先端`2bfaa887…`）、B51代替P221、商業P219、CORE P220が記載される。B16 P217はSHA-onlyの先端観測として扱われ、業務原票を新たに提示したものではない。従ってHQ P211が確認したのは指定Git文書・参照の範囲であり、B20/B35/B44/B41/B45のcurrent row/key、named owner/claim、本番writer・受付receipt・決定/移管原票を確認したことにはならない。HQのP210 cutoff表不一致は未解消のまま。CORE P209参照は文書上の訂正とref/path/blob照合の記録であり、業務原票確認とは区別する。
+
+### 構築P213の実読と範囲
+
+構築`4a24cbb2dc69e5e60947ff65e42b0f90571e37e4`（親`2c0e31bef39a15facac33dc1d69c0c716bb666d1`、`Aggregate patrol 213 HQ and department returns`）で次の5資料を実読し、commit tree上のblobを照合した。
+
+| path | blob SHA |
+|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `aa68f4ccca67c4b8456fd5ee0a1d19b16a09f948` |
+| `codex/returns/build-out/checklist-proposal.md` | `d7e1024756712407bee1b86985f34542bfc34b76` |
+| `codex/returns/build-out/jobs-dossier.md` | `f3fc178afdad9592c0a7badda374cf277a320818` |
+| `codex/sessions/registry.md` | `973c6b4a9958bea0cc7ed966d2e76b11f8bc3fe8` |
+| `operations/stability-ledger.md` | `51b741e3094091035990fc80aadd2c73d3198a2d` |
+
+FINAL-v2のP213節とP211後着追補では、HQ P211のcutoff、P210 cutoff表の未解消、各部門文書の範囲と業務原票の限界を確認した。B16についてはP217のpost-push ref観測がHQ P211 cutoff内に記載される一方、P218（本追記）はその後続で、P213本文のcutoff記載には収載されていない。構築の文書集約・path/blob一致を、業務原票の独立確認またはHQ検証済みと読み替えない。
+
+checklist proposalは項目02/19 PASS、他18項目は本体どおり、項目08 Not retrievedを維持。判定変更・PASS格上げなし。jobs dossierは7件の最新run metadataのdelivery statusが全件unknownで、recipient receipt・適用・重複照合の証拠ではない。stability ledgerは同日観測であり7日安定の証明ではない。jobの変更・新設・再有効化・実行・再送なし。
+
+### 特別5件 — 現行row/key・owner/claim・業務原票
+
+既存のDrive確認記録とB16返却文書で到達できる範囲を再点検した。v79 masterと過去資料の記載は、今回のcurrent row/keyまたはnamed owner/claimの独立証拠にはならない。実名、顧客情報、案件値、private locatorは転載しない。必要custodianは役割として示し、人物名を推測しない。
+
+| 事業 | 閉じるために必要な原票（同一keyで照合） | 原票を出す持ち主・取得経路 | 現時点 |
+|---|---|---|---|
+| B20 | 正規claim/status台帳のcurrent row ID・event key・更新時刻・named owner/locator。稼働writerのrepo/ref/path/commit・deployment・実行主体/権限・API/tab/range/guard。本番append/update audit ID・時刻・対象key・結果。 | claim台帳custodian → 台帳に登録されたowner/deployment custodian → Sheets監査custodian。current keyと同じkeyでwriter実行と本番変更監査を照合。 | row/key・named owner/claim・本番writer/追記方法/監査は未取得。Drive v76は匿名の非本番QAで、本番writer証拠ではない。|
+| B35 | B35専用claim row/key・更新時刻・named owner/locator。正規受付request/input・schema/version、output/destination、receipt ID/時刻、retry/correction/cancel履歴、acceptance。 | claim台帳custodian → B35登録owner → owner指定の受付system custodian。requestからoutput・receipt・acceptanceまでB35の同一keyで取得。 | current row/key・owner/claim・受付I/O・receipt/受入原票は未取得。過去の受付資料は現行receiptを証明しない。|
+| B44 | B44専用claim row/key・更新時刻・named owner/locator。正規受付request/input・schema/version、output/destination、receipt ID/時刻、retry/correction/cancel履歴、acceptance。 | claim台帳custodian → B44登録owner → owner指定の受付system custodian。同一B44 keyで入力から受入まで追跡。 | current row/key・owner/claim・受付I/O・receipt/受入原票は未取得。B35とは別key/receiptで照合する。|
+| B41 | B41専用status/claim row/key・named owner/locator。decision ID/date/authority/criteria/reasonと根拠原票、正式notice/history。移管がある場合は送出claim、受入claim、acceptance/receipt。 | status/claim台帳custodian → decision-log custodian/決裁権限者 → 通知・移管記録custodian。同一B41 keyで決定から通知・移管受領まで取得。 | 終了/脱落/継続の現況、決定根拠、通知と移管受入証跡は未取得。状態を確定していない。|
+| B45 | B45専用status/claim row/key・named owner/locator。decision ID/date/authority/criteria/reasonと根拠原票、正式notice/history。移管がある場合は送出claim、受入claim、acceptance/receipt。 | status/claim台帳custodian → decision-log custodian/決裁権限者 → 通知・移管記録custodian。同一B45 keyで決定から通知・移管受領まで取得。 | 終了/脱落/継続の現況、決定根拠、通知と移管受入証跡は未取得。B41の記録で代用しない。|
+
+ここで示した持ち主は取得先の役割であり、named ownerの確認ではない。請求・照会は送信していない。未取得の理由は、到達済みGit資料が返却・集約文書で、正規業務台帳や各システムの同一keyのwriter/receipt/decision/transfer原票を含まないため。v79・B20 v76・B35/B44の過去資料からその欠落を推測で補わない。
+
+### 境界と残件
+
+STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信なし。顧客の非公開情報・個人情報・認証情報・private locatorを追記していない。本番書込み、job変更・新設・再有効化・実行・再送なし。
+
+**やりのこしたことは？** HQ P212・構築P214が未着だった開始cutoff以後の到着確認と、到着後の実読・cutoff区分。B20/B35/B44/B41/B45それぞれのcurrent row/key・named owner/claimと、同一keyの業務原票（B20 writer/本番追記監査、B35/B44受付I/O・receipt、B41/B45決定・通知・移管受領）の正規custodianからの取得・照合。いずれも未取得のままで、状態判定やPASSへ変更していない。
