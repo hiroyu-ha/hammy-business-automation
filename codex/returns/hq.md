@@ -6721,3 +6721,20 @@ Build P246表が記録する過去cutoff（B1 P262、B16 P255、代替B51 P270�
 チェックリスト本体・判定は変更せず、PASS格上げなし。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。job・モデル・設定変更なし。顧客非公開情報、個人情報、認証情報、案件値を公開返却に追加していない。
 
 **やりのこしたことは？** P210 cutoff表の訂正原典、事業別現owner/claimと業務原票、事業51–100元レーンの独立ref/本文、Windows原票11群/CMD1020 ACK、既存7 jobの全履歴/receipt/settings audit/宛先側照合、商業trackerの公式最新照合日、7日安定記録、clarify項目4の訂正commit/private全ref inventoryを各権限者のread-only経路で取得・照合すること。Build P247は未着・未読。作業開始後にSHA-onlyで観測したB1・B51代替・COREの後着先端は、別cutoffで本文/path/blobを実読すること。
+
+### push後のref再測定（SHA-only）
+
+HQ P255 push後の`git ls-remote --heads origin`再測定で、branch先端を確認した。開始cutoffから前進したrefを含む全値は以下のとおり。今回の追加測定では新しいrefをfetchしておらず、本文/path/blob未読・未検証である。巡回番号や完了状態を推定しない。
+
+| branch | 開始cutoff | push後実測 | 扱い |
+|---|---|---|---|
+| `codex/hq-return` | `4fe07fca8b2147d5f5c0709d2abe6db451658ef3` | `adcadeae80b2b1e9f81a36c1e4a84ef6a2376104` | 本巡回返却のpush先端を確認。|
+| `codex/build-out` | `2577abbc585a13f69bf3124ad64f4fe270f8ebb5` | `e4201660392313f5bb23ec9221a53a5fe84063b0` | SHA-only。開始時はP246でP247未着、push後の先端の巡回番号・本文は未確認。|
+| `codex/businesses-1-15-return` | `6818dd64c8978d76226299e4fa25211237031eae` | `cc66cea8c8fc704f90254469dd19a6192a389320` | SHA-only・未読。|
+| `codex/businesses-16-50-return` | `1fdcb8a9bc080ce066302445e581307368f61600` | `d92a3d60d416267ef398ef7ba5cc96681081dc76` | SHA-only・未読。|
+| `codex/businesses-51-100-return`（代替） | `da4a91ace3dbf23421f963f7fe6768a043781fd8` | `209f7edb8cfbd28cc24c61dcef22608d8f43051b` | SHA-only・未読。|
+| `codex/commercial-return` | `18bd4c8a1d679a79546cf98cb96b773a22ecdc54` | `e8c48f9b09026c4bd1c0bb29d95e4240bdece73e` | SHA-only・未読。|
+| `codex/core-return` | `f6ae5a6f52ed51c92adaca155e3ce627b487d00d` | `92eb60a4c9c14e5fec41e9ec812711e3f4ed4b0d` | SHA-only・未読。|
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 不変。|
+
+これら後着refの本文照合は次回に残す。Build P247については、開始時未着を維持する一方、push後にBuild先端が進んだ事実だけでは巡回247と特定できないため、到着確認は未確定とする。
