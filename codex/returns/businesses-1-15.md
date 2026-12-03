@@ -4686,11 +4686,11 @@ clarify現ref`codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8`�
 
 | 原典 | 実読したcommit/path — blob | B1–15のcutoffと確認範囲 |
 |---|---|---|
-| HQ205 | codex/hq-return@2b7ba7c3369047345c6173bbae2f751e1da028dd; codex/returns/hq.md — fb344a858d415144292ee1592097ad5633af576f | 巡回205の部門別読了表はB1 P211 a34dcc877078d75cf4fdec71e226948cd6a2f3a2／codex/returns/businesses-1-15.md blob dda03a38ea82863f645134029354f4b2527a697dを記載。HQ文書が確認したのは返却・cutoff・未取得状況で、B04/B06等の業務原票自体ではない。|
-| 構築207 | codex/build-out@c7f3a2864b2800489b83e2bdf0cd1b93b6dc5e23; codex/returns/build-out/FINAL-v2.md — 8574b16adf791487db41acb9813f7b6b9cd2c6ce; checklist-proposal.md — 5df990f5f9bee0d486c3477d30cdea0448e82a1c; jobs-dossier.md — 252519bc98297963fcfc45f7d45ec55cb70f996f; codex/sessions/registry.md — 2fcfada1fc05d32e89373c2db8c80c2b06d1e3d5; operations/stability-ledger.md — 02ccf3f70adebbee3bc19352bbe398630901e4ef | P207 cutoff table includes B1 P211 a34dcc… (B1 return blob dda03a…). P207 is an aggregation of Git documents/path/blob references, not underlying transaction/receipt evidence. Checklist keeps item08 Not retrieved; 02/19=PASS and other states unchanged. Jobs dossier says deliveries remain unknown; a peek is not recipient proof. |
-| 構築208 | codex/build-out | 開始時tipはP207集約のまま。P208は未着・未読。内容や収載範囲は推定しない。 |
+| HQ206 | codex/hq-return@ec1ed52ee7b4084db1d0c347f9326787810f484f; codex/returns/hq.md — c3a08d278139d39d28e98e6ce6a1d088086fe28e | P206の部門返却表はB1 P212 8f4d92ff2a17d4c10cfd7bb01a9866f4f5a1aebf／codex/returns/businesses-1-15.md blob 8ffda367476a90ee57dc0722c2d281e856d8f584を実読対象として記載。返却/cutoff/未取得の文書確認であり、B04/B06等の業務原票確認ではない。|
+| 構築208 | codex/build-out@cb27031ad8cd11399a30aee2e4528e4a4b1f31dc; FINAL-v2 — 0c4d38564256b7363b030b13a8aac677e983eae7; checklist-proposal — 80d245fcd6786521c45902d24433dcc250d449f9; jobs-dossier — f7d4234d4562996504cadaefbddcb0383197bfa2; registry — 6510947a8d4148f982ca146af300898e97590a80; stability-ledger — fb86b89404f1e1dc24c5c207fd36a364831ca359 | P208 cutoff table includes B1 P212 8f4d92ff… / path blob 8ffda367…. This is Git document/path/blob aggregation, not proof of underlying transactions or receipts. Checklist leaves item08 Not retrieved and existing judgments unchanged. P208 jobs dossier still distinguishes completed run metadata from unknown delivery/recipient evidence. |
+| 構築209 | codex/build-out | 開始時tipはP208 aggregate cb27031…のまま。P209は開始時未着・未読。内容・収載範囲は推測しない。 |
 
-HQ205・構築207の両方で読めるB1 cutoffはP211まで。今回の自部門先端P212 8f4d92ff2a17d4c10cfd7bb01a9866f4f5a1aebf（同pathの開始時blob 8ffda367476a90ee57dc0722c2d281e856d8f584）は後続で、HQ検証済み・構築収載済みとは扱わない。構築207の既存job peekは管理metadataのみ。配信receipt、recipient受領/適用、設定監査、同一business ID/idempotency keyでの重複照合、7日安定証跡の代替にはならない。今回job操作なし。
+HQ206と構築208で読めるB1 cutoffはP212まで。今回の自部門先端P213 b03b3e8d46a98ecaed103becd49233607d1843b0（同pathの開始時blob 0cb7fae9a16dcb596971f5ae0b48af450a8a86b0）は後続で、HQ206の検証・構築208の集約に含まれない。構築208の既存job peekは管理metadataのみ。全run履歴、配信receipt、recipient受領/適用、設定監査、同一business ID/idempotency keyでの重複照合、7日安定証跡の代替にはならない。今回job操作なし。
 
 ### 継続未取得の原票・持ち主・取得経路
 
@@ -4709,4 +4709,4 @@ HQ205・構築207の両方で読めるB1 cutoffはP211まで。今回の自部�
 
 構築207のchecklist提案を確認したが本体判定は変更しない。判定変更・PASS格上げなし。STOP・HOLD50維持。対外送信・応募・投稿・納品・照会文送信なし。非公開顧客情報・個人情報・認証情報なし。定期jobの変更・新設・再有効化・実行・再送なし。
 
-**やりのこしたことは？** 構築208は開始時未着・未読。B1 P212はHQ205/構築207 cutoff後で未検証・未集約。clarify項目4の作成者訂正commitと全private branch/tip inventory、B04/B06の購入者・宛先・owner/claim・注文から受領までの一次証跡、項目5の7 job全履歴・receipt・設定監査・recipient照合、項目6の全ACK・全保存先検索証跡、item08の15事業分原票は未取得。これらは指定custodianからread-onlyで取得し照合する必要がある。
+**やりのこしたことは？** 構築209は開始時未着・未読。B1 P213はHQ206/構築208 cutoff後で未検証・未集約。clarify項目4の作成者訂正commitと全private branch/tip inventory、B04/B06の購入者・宛先・owner/claim・注文から受領までの一次証跡、項目5の7 job全履歴・receipt・設定監査・recipient照合、項目6の全ACK・全保存先検索証跡、item08の15事業分原票は未取得。これらは指定custodianからread-onlyで取得し照合する必要がある。
