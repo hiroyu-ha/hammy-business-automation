@@ -5195,3 +5195,7 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。モデル�
 - 部門別の業務原票・owner/claim・receipt・受入証拠、B51–100元レーンの本文、商業trackerと最新照合日原票。
 - Windows原票11群、CMD1020のACK/保存先検索/解除根拠、job履歴/receipt/設定監査/宛先側確認/独立重複照合/7日安定記録。
 - P226集約で、今回後着の部門返却が収載されたかの次回確認。
+
+### 巡回230 push後のref前進（SHA-only・未読）
+
+検証記録push後の`git ls-remote`でB51–100代替refが`613798e00114854ffbf07426d3dfe59be5f91629`、CORE refが`d6358ddb8049d94c56b05280a049c7d4ba9ccb38`へ前進したことを観測した。両方とも今回の読了cutoff後のSHA-only値で、本文・path/blob・巡回番号・完了状態を未確認とする。既読P246相当/P242へ遡及適用しない。その他の測定ref（Build `a2393321be1ed24f7f116c842004c49028d2bb0c`、B1 `693159f3ee932ec2419999af87347c2792490d05`、B16 `b03aeb039ee93a7b4991f8be6e988e4ef452262c`、商業 `89a787fdd3a80f4e0aa403ff9259f0d819fed2bb`）はこの再測定時点で不変だった。
