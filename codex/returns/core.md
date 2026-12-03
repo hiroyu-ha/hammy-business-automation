@@ -2453,6 +2453,48 @@ STOP/HOLD50維持。判定変更/PASS格上げなし。既存の未送信キュ�
 
 編集後・push前に`git ls-remote --heads origin`を再実行。HQは`a8773d87cb3bcf3b66a0239f1cbd979d3e8c83ab`、build-outは`19e6b96e9eb1588ff878a403ed9529871d193757`、COREは`dea79f8b02908a6017705a99a881cccb03bb3729`のまま。B51は`3358f823a3f7ff2c54cc027edecd53996b6da64a`、commercialは`98089f3cca781c8af61e1fc71eb5850e0bc05c82`へ進んだことを観測したが、この再測定後着refはfetch・本文未読であり本巡回の読了対象に含めない。巡回番号・内容は推定しない。
 
+## 巡回196 — HQ189検証・構築192集約の反映、Windows原票受入照合継続（2026-12-03 JST）
+
+### 開始時実測とfetch
+
+開始時に`git ls-remote --heads origin`で全10 branchを実測し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`を実行。fetch後の各refは開始時測定と一致した。先端: CORE `7dedcbb2f11d19d0068f2792056e4a0e1ff59bbc`、HQ `a0e1208d2639137816a56473a031cc4557b60892`、build-out `4a8fe37eee798ba40b0e1b4adaf86227f3aaa9b7`、B1 `5160c92487e1075533b2850f6de2765530a8de7d`、B16 `a46e3fbfe4588f1e068d373d98533a1f5464b4fb`、B51 `d404d136b00dd6092b0df91a4027a7aa14a32581`、commercial `8bed97f35803aec0032cd62b8c2e3de490a60348`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、main `a1644a1d8de6782ea75cea07f8a26602598bc80d`。本部のCORE指定SHA `7dedcbb…`と一致。
+
+### HQ189・構築192の実読とcutoff
+
+| 資料 | commit / path / blob | 読了範囲・確認したcutoff |
+|---|---|---|
+| HQ巡回189 | `a0e1208d2639137816a56473a031cc4557b60892` / `codex/returns/hq.md` / `dc3ee82fdfb4eb75aee5e899887f88df95fe8a91` | `# 巡回189`の開始時ref、返却path/blob表、未取得・境界を実読。HQ189はCORE P194（`e1e227…`）の文書を読み、Windows原票11群・custodian/ACL/private経路・CMD1020証跡未取得、BLOCKED維持の申告を記録する。開始時COREは指定tip `7dedcbb…`（本巡回P195）で、HQ189のcutoffより後。文書検証は業務原票の独立確認ではない。|
+| 構築巡回192 FINAL-v2 | `4a8fe37eee798ba40b0e1b4adaf86227f3aaa9b7` / `codex/returns/build-out/FINAL-v2.md` / `0d6a6f234153a0550d247d562ec18b309fa6a6b1` | 巡回192集約と収載表、未取得一覧、cutoff後ref表を実読。build-outは開始時にP192集約（subject `Aggregate patrol 192 source returns`）。同集約はHQ P189およびCORE P194を対象文書として登録する。開始時CORE P195と本P196追記はP192 cutoff後で、今回の内容を集約済みとはしない。|
+| checklist proposal | 同commit / `codex/returns/build-out/checklist-proposal.md` / `c290db2795779e57cd2e5997e5dd97b240c56cf3` | 巡回191までの同期記録を読了。判定変更/PASS格上げなし。P192による原票判定の更新とは扱わない。|
+| jobs dossier | 同commit / `codex/returns/build-out/jobs-dossier.md` / `20c5b5a6f61aac447245adfcb74f217cc9598949` | 巡回191 peek履歴を読了。7 IDの最新表示に限る文書記録でdelivery unknown。全履歴、receipt、settings audit、宛先側独立重複照合は未取得。今回job画面の照会なし。|
+| session registry | 同commit / `codex/sessions/registry.md` / `0e67500fa94a0c7a6935e224482d1f16a0ff2095` | 巡回192の登録表とcutoff後先端表を読了。|
+| stability ledger | 同commit / `operations/stability-ledger.md` / `83397bb67acc2242a4c20986328c387c865af1a9` | 単日記録を読了。連続7日安定の独立証跡ではない。|
+| CORE開始時返却 | `7dedcbb2f11d19d0068f2792056e4a0e1ff59bbc` / `codex/returns/core.md` / `000cd3106a59ea0f349ed74e23596aa4a27c7934` | 最新返却P195までを読了。Windows原票11群未取得、CMD1020 BLOCKED、STOP/HOLD50維持を確認。|
+
+HQ189はCORE P194、構築192もCORE P194を文書cutoffとしている。両者にCORE P195・P196は含まれず、HQ189/構築192の検証済み範囲は業務原票・実機確認を意味しない。構築192は開始時に到着済み・実読済みであり、P192未着とは記録しない。
+
+### Windows原票11群の受入照合継続
+
+読了したHQ189・構築192・CORE P195の範囲に原票の新規受領、個別hash、取得時刻/run/cycle/execution ID、custodian/current claim、source locator、ACL、private転送承認の証跡はない。以下11群はすべて`not retrieved`を維持する。担当・権限・経路は前回同様、必要な確認事項であり、実名や許可済み状態を推測しない。
+
+| 群 | 必要原票・受領後の照合 | 今回確認できなかった入口証跡 |
+|---:|---|---|
+| 1 | deployment private bytes一式。manifest/revision・集合・個別size/SHA-256をprivate受領物から再照合 | version owner/manifest custodian、locator、ACL、承認者とprivate経路 |
+| 2 | `stage0_runs.jsonl`・cycle別原log。hash、run/cycle、取得UTC、execution ID/time | log custodian、canonical store、対象期間とexport権 |
+| 3 | native System/Application `.evtx`原本とhash/cycle。`.clixml`等の派生形式とは区別 | event log custodian、保持期間、native export権、private承認 |
+| 4 | diagnostics collector/issues/collection/event原file。1 file 1 rowでhash/source/run/cycle/execution/time/linkage | source別custodian、各locator、read/export ACL |
+| 5 | failure queue、完全traceback、発生時deployed source/schema。hashをfailure run/version/UTCへ結合 | queue custodian、当時source/schema owner、version別read権 |
+| 6 | receiver/deployment記録、CMD1020 issuer/verifier source/version/refusal log。hashとexecution ID/time照合 | receiver owner、issuer/verifier log custodian、export承認 |
+| 7 | CMD1020 rev3原本bytesまたは独立検証可能attestation/trust chain。原本SHA-256再計算、attestation revision/hash/権限/signature chainを権威source照合 | 原本/hash-report custodianまたはissuer/trust authority、private承認・署名検証権 |
+| 8 | CMD2342原本・issuer hash/body bytes・byte-boundary・例外根拠。revision/hash/byte範囲/execution/timeを連結 | document owner、issuer/hash計算担当、read/export許可 |
+| 9 | S01/queue/receiver current owner-claim registers。領域別hash、source/effective UTC照合 | 各register custodian、record単位export ACL |
+| 10 | FLEET snapshot、実mapping、mapping root source。別hash、scope/effective time、run/cycleまたは根拠付きN/A、query/execution ID/time | snapshot custodian、既存job admin、process owner、read-only権とprivate承認 |
+| 11 | operator export manifest/metadata、trust anchor。別hash、file集合、取得UTC/run/cycle/execution/time、signature/digest/fixed-ref | operator/collector、trust-anchor custodian、export ACLと独立検証権 |
+
+受領後はraw fileを保全し、宣言hashと再計算SHA-256/size、operator取得UTC/本部受領UTC、run/cycle、execution ID/time、source/revision/effective time/linkage、検証者・方法を記録。不一致・欠落・独立検証不能は`received-unverified`または`unable to verify`として保留する。個人情報・認証情報・顧客非公開情報は公開repoに置かず、非機微な参照情報だけを記録する。CMD1020は`BLOCKED`維持。job変更・新設・再有効化・実行・再送、既存キュー操作、実機操作、対外送信・応募・投稿・納品なし。STOP/HOLD50維持、判定変更/PASS格上げなし。
+
+**やりのこしたことは？** Windows原票11群と各群のcustodian/権限/承認済みprivate経路、CMD1020原本/attestation・ACK・全保存先検索、job全履歴/receipt/audit/宛先側照合、7日安定の独立記録が未取得。CORE P195および本P196追記に対する次回HQ検証・構築集約も未確認。
+
 ## 巡回195 — HQ188検証・構築191集約の反映、Windows原票受入照合継続（2026-12-03 JST）
 
 ### 開始時の先端実測・fetch
