@@ -2587,3 +2587,19 @@ HQ P222はBuild P221/222を未着と記録し、実測でもBuild P220。指定�
 #### HQ後着P224検証（別cutoff）
 
 HQ P224 `6c29d6e1211f9d05a47ccfd492cca7d93f3a5c06`（parent HQ P223 `c08f9107cb99b940c1612cdcc816f89c48390f39`、`codex/returns/hq.md` blob `a4623e56851bd6b792942e892d41fcd6f415bd55`）を後着fetch後に実読。P223完了先端/path/blobを照合し、Build P222およびHQ cutoff時点の部門返却をGit文書参照として検証。HQ P224 cutoffはB1 P235、B16 P228、代替B51 P239、商業P233、CORE P235。現在の部門先端P236/P229/P240/P234/P236はcutoff後でHQ検証済みではない。P210不一致は訂正要・未解消、判定変更なし。
+
+## 巡回224実読cutoff（2026-12-03）
+
+巡回223完了SHA `2c85c772c015dd28b79b1129241da70637206b76`を実読し、開始時build-out先端・fetch後HEADと一致確認。P223の5変更ファイルとblobはFINAL-v2の巡回224冒頭に記録。
+
+開始時の公開refと本文状態：HQ P224 `6c29d6e1211f9d05a47ccfd492cca7d93f3a5c06`を読了、B1 P236 `f10eb7db4bcf5fd686591626468c7122abe0b1ee`読了、B16 P230 `c6d5d9698136d31f6e999cf1c76195868e76b72f`読了、代替B51 P241 `9795bf37df6aa548a0c43486d3cd7934266ac7aa`（指定P240から前進）を読了、商業P234 `ad22022372b5a642a186f089a8fcd9be67b5fe89`読了、CORE P236 `7f983e900ad0c89d022dce182a87971f59e17ba9`読了。HQ P225・Build P224は初回cutoffで未着。HQ P224の検証cutoff（B1 P235/B16 P228/代替B51 P239/商業P233/CORE P235）後に出た先端をHQ検証済みとは扱わない。P210訂正原典なし・未解消。
+
+### 巡回224作業中後着（HQ P225・B1 P237）
+
+最終ref再測定で後着を確認し、fetch後に実読。HQ P225 `9e4dc8a4decbe7adb1168681b0bc4e937bbcb82e` / parent `6c29d6e1211f9d05a47ccfd492cca7d93f3a5c06` / `codex/returns/hq.md` blob `3c3858a00796913783863c1732da74b6315302d3`。HQはBuild P223およびB1 P236・B16 P230・B51 P240・商業P234を文書/Git参照で検証し、B51 P241を後着として実読。CORE P236はHQ文書ではSHA-only・本文未読。HQ P210 cutoff不一致は訂正原典なし・未解消。
+
+B1 P237 `cebf380afbe80ed5516c3320928cae32b6991bbe` / parent B1 P236 `f10eb7db4bcf5fd686591626468c7122abe0b1ee` / `codex/returns/businesses-1-15.md` blob `5c57b8f2694dd228a17b70335b3abe416f94e376`を実読。P237はHQ P225 cutoff後でありHQ検証済みではない。業務原票・現claim等の未取得は継続。HQ P226・Build P224は今回初回cutoffでは未着。P210未解消、判定変更なし.
+
+#### 読了後前進ref（SHA-only）
+
+最後の`git ls-remote`でB16 `bc1cec0e6da4974efd17de8444b4c0fe84cd8970`、代替B51 `c894796a8ca16d613e0f5e4ff1a3bf9fbedf19c1`、商業 `1ebf86e6e6e9530af07240398d70037e88333997`、CORE `49f631e8be41339e2be4efa59a74a84275be101a`を観測。いずれも本文未読・今回未集約であり、巡回番号・完了状態・内容を未確認として残す。BuildはP223、featは`7c5bc3676093a65d7c60865734f8ca683a3f5dc5`のまま。

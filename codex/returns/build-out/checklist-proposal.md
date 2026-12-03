@@ -862,3 +862,13 @@ CORE P236 `7f983e900ad0c89d022dce182a87971f59e17ba9` / `codex/returns/core.md` b
 ### HQ P224後着検証（cutoff区分）
 
 HQ P224 `6c29d6e1211f9d05a47ccfd492cca7d93f3a5c06` / `codex/returns/hq.md` blob `a4623e56851bd6b792942e892d41fcd6f415bd55`を実読。Build P222とHQ cutoff時点の返却文書/Git参照を照合した記録。HQ cutoffはB1 P235、B16 P228、代替B51 P239、商業P233、CORE P235。現行実測の各P236/P229/P240/P234/P236はHQ検証の対象外。業務原票照合ではないため本体判定は同期状態を維持し、判定変更・PASS格上げなし。P210訂正原典なし・未解消。
+
+## 巡回224チェックリスト同期
+
+巡回223完了SHA `2c85c772c015dd28b79b1129241da70637206b76`は開始時build-out先端と一致。HQ P224 `6c29d6e1211f9d05a47ccfd492cca7d93f3a5`は後続全文・blob `a4623e56851bd6b792942e892d41fcd6f415bd55`を実読。部門はB1 P236、B16 P230、B51代替P241、商業P234、CORE P236の各文書を実読済み。HQ P224 cutoff後着の部門返却はHQ検証済みとはしない。文書参照の照合のみで、業務原票照合ではない。P210不一致は訂正要・未解消。判定変更・PASS格上げなし。STOP/HOLD50維持。
+
+### 巡回224作業中後着同期（HQ P225・B1 P237）
+
+HQ P225 `9e4dc8a4decbe7adb1168681b0bc4e937bbcb82e`（`codex/returns/hq.md` blob `3c3858a00796913783863c1732da74b6315302d3`）とB1 P237 `cebf380afbe80ed5516c3320928cae32b6991bbe`（`codex/returns/businesses-1-15.md` blob `5c57b8f2694dd228a17b70335b3abe416f94e376`）を後着実読した。HQは文書/Git参照を検証したが業務原票照合ではない。B1 P237はHQ P225 cutoff後。現行本体feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`の判定を変更せず、PASS格上げなし。本体ファイルは編集していない。P210 cutoff不一致は訂正原典なし・未解消。STOP/HOLD50維持.
+
+最後の`git ls-remote`でB16 `bc1cec0e6da4974efd17de8444b4c0fe84cd8970`、代替B51 `c894796a8ca16d613e0f5e4ff1a3bf9fbedf19c1`、商業 `1ebf86e6e6e9530af07240398d70037e88333997`、CORE `49f631e8be41339e2be4efa59a74a84275be101a`への前進をSHA-onlyで観測。本文未読のため提案判定には用いず、現行本体判定を維持する。
