@@ -5661,3 +5661,7 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 - 事業51–100元レーンは未読。代替レーンで代用しない。
 - 現行owner/claim・業務原票、receipt、QA/受入、Windows原票11群、jobの全履歴/receipt/settings audit/宛先側照合/独立重複照合、商業tracker・公式最新照合日、7日安定記録は未取得。
 - P210 cutoff表の訂正根拠を取得し、訂正要否を確定する。
+
+### push直前のref前進（SHA-only・今回未読）
+
+push直前の再測定では事業1–15 `781b2b8015d9d007e6e03610a77c5943ab98d6f0`、事業16–50 `047c1c96dc5c4d0497baff24912e675d3f39697f`、事業51–100 `90c5d80c62acd84132be2ce73c1921174997e538`へ進んでいた。今回実読したtipより後のrefのため、本文・path/blob・巡回番号・完了状態は未確認、未読・未検証として区別する。Build `076642da9e60d279407249b4c37e6915a8af22a6`、商業`ba150b87af89a35f0a95d370e17f3f0a8e8ef164`、CORE`0290f2d8fd075cdb9d06731ba4b7e28b8972e375`はpush直前の測定で不変。HQはpush直前`6486c7bf9edd0be3e4941dfa11e4b09545e7217e`。
