@@ -2101,3 +2101,22 @@ HQ204 is documentation/Git verification only; no source department should be sho
 ### 巡回207読了後の先端再測定（2026-12-03 15:58 JST）
 
 `git ls-remote --heads https://github.com/hiroyu-ha/hammy-business-automation.git`で測定。B1–15 `8f4d92ff2a17d4c10cfd7bb01a9866f4f5a1aebf`、B16–50 `5ece1ccb1bcd11b115192468abd77a28a91d4723`、B51–100 `e3e5d5a4db8cdce732fb172a07330cd085acf6d9`、commercial `b29590a3b9206f47789204796134afc2d2aa8f55`は巡回207開始cutoff後に前進。SHA-only観測で未fetch・未読のため今回の収載対象外。巡回番号・内容・HQ検証状態は未確定。HQ `75095d834cc588503d24c60cf41ad832b0311297`、CORE `c2fe7ee20d86ff10cf7e25842d57420c8bfcfee6`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`は不変。build-outは再測定時点でpush前tip `239fa35868847f063bc266fb7518983b802c37fc`。
+
+## 巡回208 実測cutoff・本文読了登録（2026-12-03 JST）
+
+開始時に指定GitHub URLの`git ls-remote --heads`を実行し、全headをfetch。build-out `c7f3a2864b2800489b83e2bdf0cd1b93b6dc5e23`、HQ `2b7ba7c3369047345c6173bbae2f751e1da028dd`、B1–15 `8f4d92ff2a17d4c10cfd7bb01a9866f4f5a1aebf`、B16–50 `5ece1ccb1bcd11b115192468abd77a28a91d4723`、B51–100 `e3e5d5a4db8cdce732fb172a07330cd085acf6d9`、commercial `b29590a3b9206f47789204796134afc2d2aa8f55`、CORE `c2fe7ee20d86ff10cf7e25842d57420c8bfcfee6`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。
+
+| source commit | 実読path — blob | cutoff/区分 |
+|---|---|---|
+| HQ P205 `2b7ba7c3369047345c6173bbae2f751e1da028dd` | `codex/returns/hq.md` — `fb344a858d415144292ee1592097ad5633af576f` | P205節。P205 aggregate `f099828…`の収載参照を照合。HQ自身のbuild cutoffは`239fa358…`。P207はその後続でHQ検証外。|
+| B1–15 P212 `8f4d92ff2a17d4c10cfd7bb01a9866f4f5a1aebf` | `codex/returns/businesses-1-15.md` — `8ffda367476a90ee57dc0722c2d281e856d8f584` | 15事業のitem08原票、B04/B06のbuyer/recipient/claim/receipt、clarify訂正未取得。|
+| B16–50 P212 `5ece1ccb1bcd11b115192468abd77a28a91d4723` | `codex/returns/businesses-16-50.md` — `5bfa5337710b54f1414e152e9a0911304c6d502f` | B20/B35/B44/B41/B45のcurrent row/claimと対応原票未取得。|
+| B51–100 P212 `e3e5d5a4db8cdce732fb172a07330cd085acf6d9` | `codex/returns/businesses-51-100-patrol212.md` — `851d265f0a8a5c142d86a4203c21b3afe550a906` | 代替レーンの最小要旨。B63/B86/B96/B97/B73/item08一次原票未取得、HOLD50。|
+| Commercial P214 `b29590a3b9206f47789204796134afc2d2aa8f55` | `commercial-execution.md` — `50a5fa65ecbe48a9799e930310fb1cac41519fb8`; `commercial-owner-handoff.md` — `2bf1e8a1df818eff4369a3cad91129ace559d0bf`; division — `83f9a54bbaaaddb680f63ffeddaeff48f60e8122` | tracker/owner/official latest reconciliation date remain unacquired; no external inquiry sent.|
+| CORE P214 `c2fe7ee20d86ff10cf7e25842d57420c8bfcfee6` | `codex/returns/core.md` — `149f83475ad1aaf2fab12774e43d0e0598965a89` | Windows originals 11 groups and CMD1020 ACK/search proof missing; BLOCKED.|
+
+P207 had recorded B1/B16/B51/commercial tips as post-read SHA-only. They were the exact P208 starting tips above and are now fetched/read. HQ P205 independently verifies P205's document/path/blob references but does not verify P207 or claim operational originals. No checklist status changes; STOP/HOLD50 retained.
+
+### 巡回208読了後ref再測定（2026-12-03 15:15 JST、SHA-only）
+
+指定URLの`git ls-remote --heads`で測定。B1–15 `b03b3e8d46a98ecaed103becd49233607d1843b0`、B16–50 `768058e8de1c674e4bbd76bfbf83dd9212f9573b`、B51–100 `33909270f5fb7efe195e0ce85cfc267cf49408e4`、commercial `8d4ffc47e3a141e1a24e3e6a36d92d3f9c67b185`、CORE `2e8d9c1bd28277d5d1b32a748fed77d7bfff3869`は開始cutoffより後着。SHA-only、未fetch・未読。巡回番号、本文、HQ検証状態を推測せず、今回集約へ含めない。HQ `2b7ba7c3369047345c6173bbae2f751e1da028dd`、clarify、featは不変。build-outは測定時に`c7f3a2864b2800489b83e2bdf0cd1b93b6dc5e23`。

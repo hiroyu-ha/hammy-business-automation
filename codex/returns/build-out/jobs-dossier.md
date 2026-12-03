@@ -1154,3 +1154,19 @@ peek時点で6 IDはactive、1 IDはdisabled/finished。最新結果が同じrun
 peekのAPIは各IDのlatest run/resultしか返さず、next timeが過ぎたactive IDの後続runが表示されないものがある。表示されないrunを未発火・成功・失敗のいずれとも断定しない。全run履歴、14:45以降など時刻超過runの実行detail、7 IDのdelivery receipt、settings audit、recipient側受領/適用/拒否、stable business ID/idempotency key独立重複照合は未取得。
 
 閉じるために要る管理画面の取得物: 各IDの全execution history（run ID/scheduled/start/end/status/result ID）、各runのdelivery detail（recipient・receipt/message ID・時刻・result code）、設定変更履歴（actor/time/旧新値）、recipient権威ログ（business ID/idempotency key・適用/重複/拒否）を同期間で照合する。job設定変更・新設・改名・再有効化・手動実行・再送なし。
+
+## 巡回208 — 既存7 ID read-only peek（2026-12-03 15:12 JST / 06:12 UTC）
+
+既存IDのみ個別peek。設定変更・実行・再送なし。APIが返した最新run/resultはすべてstatus `completed`、run IDとlatest-result run IDが一致。delivery statusは全件`unknown`。次回時刻が未来のIDはその次回予定であり、これだけで後続runの全履歴を意味しない。
+
+| exact ID | state / next (JST) | latest run (JST scheduled / start–complete) | result match / delivery |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | enabled / 21:00 | `7ddb5849-c564-832f-ac70-493cdbe8c621` (15:00 / 15:02:48–15:06:30) | yes / unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | enabled / 16:09:49 | `4df1ca45-823c-8323-be95-ed1831ccf8d0` (15:09:49 / 15:05:28–15:10:36) | yes / unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | disabled, finished / none | `5159a553-8018-8332-a65a-06faa58a1a75` (11/30 23:00 / 23:01:48–23:07:57) | yes / unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | enabled / 15:30 | `e962b313-4790-8332-9d5d-b43afea1a225` (09:30 / 09:30:32–09:35:10) | yes / unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | enabled / 12/04 08:00 | `83e1c0da-3b30-8323-96d5-9457fea27f4b` (12/03 08:00 / 07:59:31–08:04:05) | yes / unknown |
+| `6b05ba93e590819189c44d2e0b766710` | enabled / 21:00 | `1c1eaebe-feb4-8329-bd72-76d97eeae690` (15:00 / 14:59:11–15:02:19) | yes / unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | enabled / 15:45 | `86867689-c478-8327-9a99-95f7d663d754` (14:45 / 14:49:06–14:51:42) | yes / unknown |
+
+管理画面の全run history、runごとのdelivery receipt/宛先、設定変更履歴、recipient権威ログ（stable business ID/idempotency key、受領/適用/拒否）を未取得。従って重複は独立照合できず未確認。OS/FLEET復旧証跡も未確認。閉じるには各IDの全execution historyとdelivery detail、settings audit、同期間・同IDのrecipientログを得て照合する。enabled 6、disabled/finished 1という設定状態は変更していない。
