@@ -1770,3 +1770,21 @@ Automations peekで既存IDを指定して確認。status/schedule/latest run me
 | `6b05900f418481918dd2d08bec65ef5a` | true / active | hourly at :45 | `f19027ff-2ef8-8330-bf99-22baf333944b`（12/04 05:45→05:44:40） | completed、failure=false、delivery unknown |
 
 管理APIで見た現在状態は6 active・1 disabled/finished。これは7 jobの業務上の正常稼働、宛先受領、重複なしを意味しない。receipt/設定監査/宛先event/重複は未取得で、7日安定は未認定。閉じるには既存IDごとのschedule変更audit（actor/time/before-after）、全run結果とdelivery receipt、recipient accepted/rejected event、宛先側同一business/idempotency key eventが必要。作成・再有効化・改名・変更・手動実行・再送はしていない。全記録は[`patrol-265.md`](patrol-265.md)。
+
+## 巡回266 — 既存7 IDのread-only再測定（2026-12-04 06:13 JST頃）
+
+既存IDのみをAutomations peekで読み取った。作成・再有効化・改名・変更・手動実行・再送はしていない。予定時刻と完了が異なるrunはAPI metadataの記載をそのまま示し、理由を推測しない。result payloadの業務内容は転記していない。
+
+| Job ID | status / schedule | 観測したlatest run | 受領・監査・留保 |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | enabled / active; daily 09:00, 15:00, 21:00 JST | `ef94e423-0210-8323-8c6e-830414e1aa15`; 12/03 21:00予定、21:00:53完了 | completed, failure=false; delivery unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | enabled / active; hourly | current `17b0cf5f-2f34-832c-866e-41b40ab19fe2`; 12/04 06:09:49予定、06:13:13開始、peek時in_progress。前run `e169258f-7a30-8321-baa7-c667ef76c0cf`は05:12:39完了でlatest resultとcurrent last runが不一致 | current結果未確定、delivery unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | disabled / finished; hourly, through 11/30 | `5159a553-8018-8332-a65a-06faa58a1a75`; 11/30 23:00予定、23:07:57完了 | completed, failure=false; delivery unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | enabled / active; daily 09:30, 15:30, 21:30 JST | `e42b0ed3-5cc4-832c-9a7a-eba7f5c23c00`; 12/03 21:30予定、21:34:55完了 | completed, failure=false; delivery unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | enabled / active; daily 08:00 JST | `83e1c0da-3b30-8323-96d5-9457fea27f4b`; 12/03 08:00予定、08:04:05完了 | completed, failure=false; delivery unknown |
+| `6b05ba93e590819189c44d2e0b766710` | enabled / active; daily 09:00, 15:00, 21:00 JST | `2f77fa2d-afb8-8331-957c-673c935fb082`; 12/03 21:00予定、20:57:31完了 | completed, failure=false; delivery unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | enabled / active; hourly at :45 | `f19027ff-2ef8-8330-bf99-22baf333944b`; 12/04 05:45予定、05:44:40完了 | completed, failure=false; delivery unknown |
+
+管理API上は6 active・1 finished/disabled。今回のpeek時点では一つのhourly runが進行中で、そのrunに対応するlatest resultはまだ一致していない。他6件のlatest metadataも業務上の正常結果や当日全発火の網羅性を証明しない。全7件のdelivery statusはunknown。配信receipt、settings/change audit（actor/time/before-after）、宛先accepted/rejected/applied event、同一business/idempotency keyでの独立重複照合は未取得。これらは未取得であり、receipt不在の推測や重複なし認定はしない。
+
+閉じる取得物：既存7 IDごとのmanagement detail（enabled/status、schedule/history）、当日を含む全runのrun ID・scheduled/start/end/status/result/business key、各delivery detailのreceipt IDと宛先event、settings audit actor/time/before-after、宛先側の同一key event audit。7日安定は日ごとの全job発火/result・受領・重複・復旧記録が連続でそろうまで未認定。詳細とcutoffは[patrol-266.md](patrol-266.md)。

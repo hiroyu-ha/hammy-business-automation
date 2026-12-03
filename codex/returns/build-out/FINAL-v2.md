@@ -5434,3 +5434,15 @@ P210 cutoff表は訂正原典なし・未解消。B16 P276/Build P262のblob参�
 Driveの読取専用検索ではP210/Build P262訂正原典、7 job receipt/settings audit、正規商業tracker/latest照合日の資料を特定できなかった。CMD1020関連のDrive検索は歴史的文書のmetadata候補のみ。取得本文はなく、issuer ACK/receipt/receiver照合の証拠にはならない。Windows原票11群・CMD1020は未取得、`BLOCKED`維持。現owner/claim・個別業務原票・B51通常名laneも未取得。STOP/HOLD50維持、判定変更0、PASS格上げ0、本体checklist未編集、job変更・対外送信なし。全出典・次の閉じる情報源は[`patrol-265.md`](patrol-265.md)。
 
 **やりのこしたことは？** P210訂正原典、B16 P276 blob訂正元、商業P282 path訂正元、clarify #4訂正/private inventory、部門owner/claimと業務原票、B51通常lane、Windows原票11群/CMD1020 ACK、7 job receipt/settings audit/宛先event/重複照合・7日安定、商業tracker正規所在/最新照合日、未着5部門返却が残る。
+
+## 巡回266追補（2026-12-04 JST）
+
+巡回265完了先端`0eada507aab962249a81ae2014038a68504e7b6c`を開始時`ls-remote`で確認。HQ P273、B1 P280、B16 P279、B51代替P300、商業P283、CORE P291の返却を実読。後着B1 P281/P282、B16 P280とB51代替P301も別cutoffでfetch・実読した。commit/path/blob、内容、未取得と閉じる情報源は[巡回266記録](patrol-266.md)に記載。
+
+現状：P210訂正原典なし・未解消。B16 P279はP277 summaryのBuild P262 blobを訂正したが、P276/Build P263の作成元不一致は未解消。B16 P280後着本文でも上流訂正原典は未取得と記録。商業P283はCORE P288 path誤記を現行3文書で訂正。Clarify #4訂正commit/private全ref inventory、owner/claimと業務原票、B51通常名元レーン、Windows原票11群/CMD1020証跡、job receipt/settings監査/宛先event/独立重複照合、商業tracker正規所在と公式最新照合日は未取得。
+
+既存7 jobの06:13 JST頃read-only peekでは6 active・1 finished/disabled、hourlyの1件がin_progress、配信statusは全件unknown。7日安定の実測条件が揃わず、安定日不算入。STOP・HOLD50維持、CMD1020 `BLOCKED`維持。checklist本体は変更していない。
+
+現行本体`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`の判定に提案を同期し、PASS `01/02/03/19`、Difference found `05`、In progress `04/09/10/11/12/16/17/18/20`、Not retrieved `06/07/08/13/14/15`を据置き。変更0、PASS格上げ0。本体checklist編集なし。対外送信なし、job変更なし。
+
+**やりのこしたことは？** P210訂正原典、B16 P276/Build P263参照元の訂正commit、Clarify #4訂正/private inventory、各部門のowner/claimと業務原票、B51通常名元レーン、Windows原票11群/CMD1020 ACK・receipt・receiver照合、7 jobの配信receipt/設定監査/宛先重複照合と7日連続記録、商業trackerの正規所在/公式最新照合日、事業16–50 P280は後着cutoffで本文を実読した。取得先と担当役割は[patrol-266.md](patrol-266.md)参照。

@@ -1801,3 +1801,18 @@ API上のlatest resultはlast-run IDと一致し、recorded statusは7件ともc
 | 安定日算入 | なし |
 
 取得を閉じる情報源：各IDの全run履歴と結果payload、delivery receipt、settings audit、宛先側recipient event・idempotency-key監査。job管理者・配信監査custodian・宛先custodianからread-only取得する。操作・再送なし。STOP/HOLD50維持。
+
+## 2026-12-04 JST — 巡回266（部分観測、安定日不算入）
+
+06:13 JST頃、既存7 job IDの管理APIをread-only peekで再確認した。6件はactive/enabled、1件はdisabled/finished（hourly履歴は11/30まで）。1件のhourly run（ID `6b05b6cd1e708191a9afb52a252cdfbe`、run `17b0cf5f-2f34-832c-866e-41b40ab19fe2`）は06:09:49 JST予定、06:13:13開始でpeek時点in_progress。latest result metadataは前run `e169258f-7a30-8321-baa7-c667ef76c0cf`の05:12:39完了でcurrent runと一致しない。前run結果を今回のrunの成功扱いにはしていない。残り6件にもrun metadataはあるが、当日全発火・完了の網羅性は確認していない。
+
+| 日次項目 | 2026-12-04の実測 |
+|---|---|
+| 既存jobのID・状態 | 7 IDを再確認。6 active/enabled、1 disabled/finished。詳細は[`jobs-dossier.md`](../codex/returns/build-out/jobs-dossier.md)巡回266表。 |
+| 発火と結果 | latest run metadataをID別に取得。1件はin_progress、直前runのresultと不一致。他6件の当日全run結果は未確認。 |
+| 配信receipt・宛先結果 | 7件ともdelivery unknown。receipt/accepted-rejected-applied event未取得。 |
+| 独立重複照合 | 未確認。宛先側の同一business/idempotency key event未取得。 |
+| 復旧の出来事 | 未取得。復旧なしとは判断しない。 |
+| 安定日算入 | なし。7日連続安定は未認定。 |
+
+次に閉じる情報源：各既存IDの全run履歴とdelivery detail/receipt、settings audit（actor/time/before-after）、宛先側accepted/rejected/applied eventとidempotency-key auditを、job管理者・配信監査custodian・宛先custodianからread-onlyで取得する。設定変更・再実行・再送はしていない。STOP/HOLD50維持。

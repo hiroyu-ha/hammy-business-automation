@@ -3334,3 +3334,22 @@ P210未解消。P276参照blob差未解消。現行checklist判定は据置き�
 | checklist source | feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | `checklist-20.md` `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` | 読取照合のみ。判定据置き。 |
 
 Drive読取専用検索の取得状態と、既存job 7件の管理API peekは巡回265記録に記載した。外部原本は内容を公開リポジトリへ複製していない。未着と部門taskの未応答は同義にしない。
+
+## 巡回266 集約登録（2026-12-04 JST）
+
+開始時Build先端`0eada507aab962249a81ae2014038a68504e7b6c`と一致。対象refを`ls-remote`で再測定後fetchし、path/blob本文を実読した。出典と留保の詳細は[巡回266記録](../returns/build-out/patrol-266.md)。
+
+| ref/cutoff | commit SHA | 実読path — blob SHA | 状態 |
+|---|---|---|---|
+| HQ P273 | `00beeb881bf678b971d38ab750c1884f0d09ecc8` | `codex/returns/hq.md` — `f438a8e4d5b151409a63e1d1f1a809a91ded11da` | Git先端で実読。P210訂正原典・Clarify #4/private inventory等未取得。タスク画面状態は未確認。 |
+| 事業1–15 P280 | `a88158890e7bfa2618c6340a801320177b7912c6` | `codex/returns/businesses-1-15.md` — `a7983c30e0972de9182fe9b459082c9cbfaf5f43` | 実読。owner/claim・個別原票等未取得。 |
+| 事業16–50 P279 | `b8eb0afffb21ff0ef54cf8714017219de5536669` | `codex/returns/businesses-16-50.md` — `18990cce73420e19231dedd536acae9f9787fd1d` | 実読。P277表の参照は修正、P276/Build P263差の作成元訂正は未取得。 |
+| 事業51–100代替P300 | `a4af10c7c351011aaba316012bd48456a7cccc98` | `codex/returns/businesses-51-100-patrol300.md` — `9d58d842b4f578f14575b0ac09b15d19c2bc65ee` | 実読。通常名元レーン・原票未取得、HOLD50維持。 |
+| 商業P283 | `98d995fb1392c3495d546a4fed0d452d238d7ae9` | execution `a064a7ecccfcafaefde8c93f443f835358021453`; handoff `3b45304a85e941f2dba8801e09d9a423bec21b31`; division `66aaba897ecf7ccb3089acdc4abc8d5de62e9e72` | 3文書実読。CORE P288 pathは現行P283で訂正済み。tracker正規所在・公式最新照合日は未取得。 |
+| CORE P291 | `e7d06f020ea3f6e231518c77fbd6408074579b0a` | `codex/returns/core.md` — `03b05e174e4d6918779a397f6007b2daa772a3ff` | 実読。Windows原票11群/CMD1020証跡未取得、`BLOCKED`維持。 |
+| Clarify | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | tip実測。項目4訂正commit/private全ref inventory未取得。 |
+| checklist本体 | feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | `acceptance/checklist-20.md` — `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` | 読取のみ。判定据置き。 |
+
+後着refを別cutoffでfetch・実読した。事業1–15 P281 `f855a3088c9cfd57b17f238592e6ea1bf81b5cca`（`businesses-1-15.md` blob `c89bab06dc191a10a614898930f590d043436cc2`）、同P282追補 `2a2a2b2ea4612e31e80122a91e7471618af2f042`（blob `015dbdc2fbc8e9c719c68c484f816d62df3fe3fb`）、事業16–50 P280 `a32642607643691cc249a3247dba6395d7af2d32`（`businesses-16-50.md` blob `1360bf93a73fcc88fe257d633e372b36b66c2c2c`）、事業51–100代替P301 `06ed41cb9af09a22c9d8259647f24b7b5bc707de`（`businesses-51-100-patrol301.md` blob `380537ba058a2e10c4c746131aba7b6ef1243ba1`）。各cutoffの内容は[巡回266記録](../returns/build-out/patrol-266.md)。現refsを再測定した時点で、指定P281/P301および後続P282/P280本文はGit上で読了済み。ref/本文の未着は部門タスク無応答を意味しない。
+
+既存7 jobは06:13 JST頃read-only peek。6 active・1 finished/disabled、1 active hourly runはin_progress、全件delivery unknown。receipt・settings audit・宛先event・独立重複照合未取得。安定日不算入。STOP/HOLD50維持、判定変更0・PASS格上げ0、対外送信なし、job変更なし。P210、B16 P276/Build P263、Clarify #4、owner/claim・業務原票、Windows11群/CMD1020、商業tracker正規所在/日付、7日安定の未取得は継続。[patrol-266.md](../returns/build-out/patrol-266.md)、[`jobs-dossier.md`](../returns/build-out/jobs-dossier.md)を参照。
