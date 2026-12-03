@@ -7566,3 +7566,23 @@ STOP・HOLD50維持。判定変更なし、PASS格上げなし。本番書込み
 +- 既存job全履歴・receipt・settings audit・宛先event・重複照合・7日安定記録、Windows原票11群、CMD1020 issuer ACK/receiptを取得する。CMD1020 `BLOCKED`を維持する。
 +- 後続HQ/Build本文で本巡回P270を収載するか、また後着の事業1–15 P274・B51代替P288・商業P274・CORE P280を各cutoff別に収載するか確認する。
 +- 事業51–100通常名元lane ref/本文とネイティブ完了状態を確認する。代替P288では補えない。
+
+### Build P257の後着記録と商業P274・CORE P280の時刻区分
+
+Build refは開始時のP256 `bf715bcd9f8a24c1066e3e22f02c0e28359efe5d`から、読了後にP257集約 `bc2330958d7968f12fd620502761adf4e853fb1c`へ進み、その後のBuild tipは`81e8a0ce61df4ecf659abee521127f35782d335a`となっていた。最新tipで`codex/returns/build-out/patrol-257.md` blob `b43a8369d31649a1fd7ac5d692c22923143d30a1`、`FINAL-v2.md` blob `4ce71635238bdd840643cffc63c426efdfb360d0`、`codex/sessions/registry.md` blob `221186aea12f67784d50ee3ae33673686c76c7b9`を実読した。P257のsource cutoffはHQ P265、B1 P274、B16 P269、B51代替P287、商業P273、CORE P279。P257読了後の記録はB16 P270 `f8241cd5d38d58004dd6f3e8af7b25c3668833f7`、商業P274 `7640db351ca63d1945de846dbba47ad8a0379944`、CORE P280 `43ae6547d8ab4db2700abf97fa65f567e5bc2cfe`をSHA-onlyとして挙げ、本文未読・未検証・集約外と区別している。Build P257は、P270返却の文書cutoff検証ではない。
+
+#### 商業P274・CORE P280の完了時刻とSHA
+
+Git上では商業P274はcommit `7640db351ca63d1945de846dbba47ad8a0379944`、parent `628fbc130f2015241f2f90974f3a1e691142b9af`、commit author/committer timestamp `2026-12-04 04:06:36 +09:00`。CORE P280はcommit `43ae6547d8ab4db2700abf97fa65f567e5bc2cfe`、parent `8e183fdbcf25b60e2a4aa4aae85cfdf28bc75208`、commit author/committer timestamp `2026-12-04 04:06:43 +09:00`。両方の本文・path/blobは前節の別cutoffとして実読済みである。
+
+これらの時刻はGit commit metadataであり、ネイティブ画面のタスク完了時刻ではない。事業51–100代替P289本文（commit `3ff1fd8e445a3f773fbe8f247c18cde273780672`、path `codex/returns/businesses-51-100-patrol289.md`、blob `7b9a7e562c86f1db1b874a60a5837d863ea4ffcb`）は「04:08時点でP274/P280等が実行中」と自己記載しつつ、Git本文を読んだと報告している。依頼者からも04:10画面では実行中との観測が伝達されている。よって本記録では実文書がGitに存在し読めた事実と、タスク画面上の完了時刻を区別し、完了時刻は未確認とする。前巡回の「別cutoffで実読」はGit本文の読了を指し、画面完了の証跡とはしない。
+
+STOP・HOLD50維持。判定変更なし、PASS格上げなし。未取得原票は引き続き未取得。モデル・設定・jobは変更していない。
+
+### やりのこしたことは？（巡回271）
+
+- 商業P274・CORE P280について、画面上の完了表示または権威ある完了記録と時刻が得られた場合に、各Git SHAと別々に照合する。今回確認できたのは本文とcommit timestampまでで、完了時刻の証跡は未確認。
+- 次のHQ/Build本文で本巡回P271がどのcutoffに収載されたか確認する。Build P257はB16 P269までをcutoffとしP270をSHA-onlyとしている。
+- 35事業のcurrent row/key・確認日・receipt・実名custodian/owner/claim、特別5件の原票、P210訂正原典、clarify/private inventory、B04/B06、checklist 05/06/08、NEXT_ACTIONS #5/#6を権威あるread-only原票から取得・照合する。
+- 既存jobの全履歴/receipt/audit/宛先結果/重複照合/7日安定、Windows原票11群、CMD1020証跡を取得する。CMD1020 `BLOCKED`維持。
+- 事業51–100通常名元レーンref/本文と完了状態を確認する。代替P289では補えない。
