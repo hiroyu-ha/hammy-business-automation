@@ -796,3 +796,13 @@ tracker/custodianには責任/ACL台帳原行、公式登録locator/tab/field/lo
 STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信・応募・投稿・納品なし、job変更・新規作成・再有効化なし。
 
 **やりのこしたことは？** 3項目の原票取得と本部照合、構築191到着後のP192収載状態の確認。
+
+## 巡回195 — HQ188・構築191の照合
+
+開始時に全branch先端を`git ls-remote --heads origin`で実測してからfetchした。HQ188 `d1ad924e310b43e92af41659c2d4764ea9e9a005`（`codex/returns/hq.md` blob `ce24182eb04ba81cc4e0b0f8ae330ec081f715c6`）と構築191 `886f6f36d6ec1cc4633f1d6b2e77176b5807b198`（FINAL-v2 blob `3627d70d5c7615a5d383ee6a180e2f872c34a339`）を実読した。両cutoffは商業P193 `bb13323caa01aa883fb764d2b38741b0ba9b3c11`。自部門P194 `98089f3cca781c8af61e1fc71eb5850e0bc05c82`は後着で、構築191の未読ref表に記載されている。構築191は開始時到着・実読済み。
+
+正規tracker/custodianは本部責任/ACL台帳原行とtracker登録管理者の登録・locator・権限記録が要る。実担当は責任表管理者または確認済みcustodianの範囲・適用期間付き現行割当原行と履歴が要る。公式最新照合日は確定trackerのfield/log閲覧権限者によるlocator・値・timezone・field定義付き原記録が要る。3項目とも未取得で、各持ち主役割からread-onlyで取得して本部が照合する経路を更新した。照会文は送信しない。
+
+STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信・応募・投稿・納品なし、job変更・新設・再有効化なし。
+
+**やりのこしたことは？** 3項目の原票取得と本部照合、P194のHQ検証、および次回集約でのP194収載確認。

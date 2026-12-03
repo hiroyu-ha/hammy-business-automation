@@ -1014,3 +1014,17 @@ HQ186 `d0529176a2d1a0d2350b1d3ec9ec99551e064253`（`codex/returns/hq.md` blob `5
 照会文は下書きのまま未送信。案件値・顧客情報・個人情報は返却に含めない。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。
 
 **やりのこしたことは？** 3項目の原票取得と本部照合、および構築P191集約到着後の後着ref収載確認。
+
+## 巡回195 — HQ188・構築191のcutoffと依頼原票
+
+HQ188 `d1ad924e310b43e92af41659c2d4764ea9e9a005`（`codex/returns/hq.md` blob `ce24182eb04ba81cc4e0b0f8ae330ec081f715c6`）と構築191 `886f6f36d6ec1cc4633f1d6b2e77176b5807b198`のFINAL-v2（`codex/returns/build-out/FINAL-v2.md` blob `3627d70d5c7615a5d383ee6a180e2f872c34a339`）を実読。両方のcutoffは商業P193 `bb13323caa01aa883fb764d2b38741b0ba9b3c11`。今回開始先端P194 `98089f3cca781c8af61e1fc71eb5850e0bc05c82`はHQ188 cutoff後であり、構築191の未読後着ref表にも記載されている。構築191は未着ではなく到着・実読済み。
+
+未取得の請求項目は次の3点で維持する。
+
+1. **正規tracker/custodian:** 本部責任/ACL台帳管理者の根拠原行とtracker登録管理者の正式ID・locator・対象tab/field/log・権限記録。台帳→登録台帳の順にread-only照合。未取得。
+2. **実担当者:** 責任表管理者または確認済みcustodianから対象範囲・適用期間付き現行割当原行、履歴、根拠locatorを取得しread-only照合。未取得。
+3. **公式最新照合日:** 正規tracker確定後、field/log閲覧権限者から該当date field/公式logのlocator・値・timezone・field定義をread-onlyで取得。未取得。
+
+照会文は下書きのみで未送信。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。
+
+**やりのこしたことは？** 3項目の原票取得・本部照合、P194に対するHQ検証、次回build-out集約でP194が収載されるかの確認。
