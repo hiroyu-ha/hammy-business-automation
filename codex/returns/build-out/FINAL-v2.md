@@ -5490,3 +5490,16 @@ Build P269完了SHA `df79ece16842ee44765a098a115daa757b8543bf`を開始時`ls-re
 Checklist提案はfeat本体`7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`に同期据置き。PASS `01/02/03/19`、Difference found `05`、In progress `04/09/10/11/12/16/17/18/20`、Not retrieved `06/07/08/13/14/15`。判定変更0、PASS格上げ0、本体未編集。STOP・HOLD50維持、CMD1020 `BLOCKED`。対外送信なし。
 
 **やりのこしたことは？** P210と参照差の訂正原典、Clarify #4訂正/private ref inventory、owner/claimと個別原票、B51通常lane、Windows11群/CMD1020証跡、7 jobの全履歴・receipt・設定監査・宛先重複照合と7日安定、商業tracker正本・公式照合日が残る。
+
+
+## 巡回271 集約（2026-12-04 JST）
+
+巡回270報告SHA `13cf883d733c9e01c3e50504672183e025976265`は開始時の`ls-remote`と一致。各レーンの現先端を実測・fetchし、HQ P277、事業1–15 P288、事業16–50 P287、事業51–100代替P314と後着P315、商業P291、CORE P295の本文を実読した。HQ P277は依頼文の巡回308 cutoffでは未確認だったが、本巡回の開始時には到着しており別cutoffとして読了。CORE P296は開始時未着でP295が最新実測。ref・parent・path/blobは[巡回271記録](patrol-271.md)と[登録簿](../../sessions/registry.md)。
+
+B16 P287はP303/P304の件名・本文番号は一致と訂正する一方、P304内のP303 blob参照不一致を別件として残す。Commercial P291は追跡表候補の情報を追記するが、正規tracker/公式照合日・custodian・current claimの確定には至らない。HQ・部門返却は文書/Git参照の検証範囲であり、業務原票の独立確認ではない。P210 cutoff訂正原典、B1 P283 parent、B16 P276/Build P262 blob、Clarify #4/private全ref inventory、各部門owner/claim・原票、B51通常lane、Windows原票11群/CMD1020証跡は未取得のまま。
+
+既存7 IDのread-only peekでは6件active/enabled、1件finished/disabled。スキル商品の最新runは観測時in_progressでlatest result IDと不一致、delivery statusは全件unknown。全履歴/receipt/settings audit/宛先event/独立重複照合は未取得で、7日安定は未認定。既存ジョブは変更していない。Checklistはfeat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`に同期据置き。PASS `01/02/03/19`、Difference found `05`、In progress `04/09/10/11/12/16/17/18/20`、Not retrieved `06/07/08/13/14/15`。変更0、PASS格上げ0、本体未編集。STOP/HOLD50維持、CMD1020 `BLOCKED`、対外送信なし。
+
+**やりのこしたことは？** P210/Clarify/参照差の訂正原典とprivate ref inventory、current owner/claimと業務原票、B51通常lane、Windows原票11群/CMD1020 issuer/receiver証跡、既存7 job全履歴/receipt/audit/宛先側重複照合、商業trackerの正規所在と公式照合日、7日連続安定記録が残る。
+
+巡回271 cutoff後、事業16–50 P288 `df13da42dd96847d9ecd33c2c0d59b7e21bb0d34`（`codex/returns/businesses-16-50.md` blob `468b3bc4f37ad4e248072c4a9e882ba38d85a624`）を別cutoffで実読した。P288本文はP287がBuild P270/HQ P277のcutoff表に未収載と記録し、P210・P283 parent・P303/P304 blobの訂正原典未取得を継続。返却本文の自己記録でありHQ独立検証ではなく、原票・owner/claim・receipt/QAも新規取得なし。詳細は[巡回271記録](patrol-271.md)。

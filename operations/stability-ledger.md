@@ -1864,3 +1864,20 @@ API上のlatest resultはlast-run IDと一致し、recorded statusは7件ともc
 | 7日安定 | 日数加算なし。連続記録・全履歴・receipt・独立重複照合が不足し未認定。|
 
 job/queueの変更・再有効化・手動実行・再送なし。詳細ID・周期と閉じる情報源は[`jobs-dossier.md`](../codex/returns/build-out/jobs-dossier.md)。
+
+
+## 2026-12-04 JST — 巡回271（08:04:39 JST頃、部分観測・安定日不算入）
+
+情報源：既存7 Automations IDへのread-only peek。管理状態は6 enabled/active、1 disabled/finished。latest-run metadataで5件completed、1件in_progress、終了済み1件completed。下表はその時点でAPIが返した最新runであり、全run履歴ではない。
+
+| 既存ID | 状態・当日最新metadata | 配信/結果留保 |
+|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | active; run `ef94e423-0210-8323-8c6e-830414e1aa15`、12/03 21:00 JST予定、20:56:06–21:00:53 completed | delivery unknown、receipt未取得 |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | active; run `fb1838d8-3f28-8323-b8f1-538ae784e288`、12/04 07:09:49予定、07:07:42–07:11:26 completed | delivery unknown、receipt未取得 |
+| `6b0637c0d84c81918b39426079e2bdbe` | finished/disabled; run `5159a553-8018-8332-a65a-06faa58a1a75`、11/30 23:00予定、23:01:48–23:07:57 completed | delivery unknown、receipt未取得 |
+| `6b0613a89ce081918c5eafe9357893c6` | active; run `e42b0ed3-5cc4-832c-9a7a-eba7f5c23c00`、12/03 21:30予定、21:26:02–21:34:55 completed | delivery unknown、receipt未取得 |
+| `Automation_ef584e3760788191bc70294b263500b4` | active; run `010aa6f5-1a9c-832f-aea5-3f660d5e6cb8`、12/04 08:00予定、08:03:36時点in_progress | latest-resultは旧ID `83e1c0da-3b30-8323-96d5-9457fea27f4b`のまま。今回結果未回収、delivery unknown |
+| `6b05ba93e590819189c44d2e0b766710` | active; run `2f77fa2d-afb8-8331-957c-673c935fb082`、12/03 21:00予定、20:55:15–20:57:31 completed | delivery unknown、receipt未取得 |
+| `6b05900f418481918dd2d08bec65ef5a` | active; run `41a1b53a-1ab0-8332-8288-8ec74d42c105`、12/04 07:45予定、07:44:24–07:48:34 completed | delivery unknown、receipt未取得 |
+
+**重複・復旧:** payload/business ID/idempotency keyと宛先event、全設定履歴を取得できず独立照合不能。run IDが一致するものがあっても、二重処理がないことの証拠にはならない。復旧eventも未取得で、復旧なしとは判定しない。**安定:** 部分metadata観測であり、安定日には算入しない。7日連続安定は未認定。**閉じる情報源:** 7 IDの全run history/result、個別delivery receipt、settings audit、宛先accepted/rejected/applied eventと同一business/idempotency keyの監査原票。**境界:** job/queueの設定・周期・状態を変更せず、手動実行/再送なし。STOP/HOLD50維持。

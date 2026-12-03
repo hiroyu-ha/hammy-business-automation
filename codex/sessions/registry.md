@@ -3413,3 +3413,29 @@ P210 cutoffは訂正要・未解消。P283 parent、B16 P276/Build P262、B51番
 ### 巡回270 cutoff後着 — 事業1–15 P288（2026-12-04 JST）
 
 `ls-remote`で後着を確認して本文/diffを実読。`codex/businesses-1-15-return@d4707c5165a15870b4ffaaa61e5f0d4f4c93d8f8`、parent `a59dc5dd29c2b7bf478947e6590af6b224e729ab`、`codex/returns/businesses-1-15.md` blob `3947d97276e8385e9a917a70adede20b52e774b1`。P288自己点検でP286 HQ収載は確認済み、Build後続収載は未確認と記録。業務原票・現owner/claimの独立確認ではない。Strong14対象の新規作業記載なし。詳細は[巡回270](../returns/build-out/patrol-270.md)。
+
+
+## 巡回271 registry update（2026-12-04 JST）
+
+開始時Build先端`13cf883d733c9e01c3e50504672183e025976265`は巡回270報告SHAと一致。開始時の各branch先端を再測定・fetchし本文path/blobまで照合した。依頼文の巡回308 cutoffではHQ P277/CORE P296が未確認だったが、本巡回の開始実測ではHQ P277がすでに存在し本文を実読できた。これは後着cutoff。COREはP295のまま、P296本文は未着。詳細・出典は[巡回271記録](../returns/build-out/patrol-271.md)。
+
+| ref | commit / parent | 実読path — blob SHA | cutoffと状態 |
+|---|---|---|---|
+| HQ P277 | `670076484094d573ec9accfb0a520a81ef99247f` / `918953aed0223794d36313a0581d2e4fdac1c546` | `hq.md` — `81c40b617ae68aadb5bc5160f9d612518b705f38` | 依頼時は未読・実行中。今回実測後着として実読。文書照合のみ。|
+| 事業1–15 P288 | `d4707c5165a15870b4ffaaa61e5f0d4f4c93d8f8` / `a59dc5dd29c2b7bf478947e6590af6b224e729ab` | `businesses-1-15.md` — `3947d97276e8385e9a917a70adede20b52e774b1` | 完了返却を実読。部門自己点検の範囲。|
+| 事業16–50 P287 | `529dceee6cb12d5baf3ae79404e11c7986ebd019` / `d0274053ada1bcc20978b33201e4cb956e3dc0b2` | `businesses-16-50.md` — `05d8f2673180f72d9cb228fa48132a8eee332515` | 完了返却を実読。番号訂正と残存blob不一致を分離。|
+| 事業51–100代替 P314 | `baad1eaf7487d088e5eef3e9b66c988f60bfe135` / `2f1b7ed295dfe628bcb712fc0f41eeee73207a47` | `businesses-51-100-patrol314.md` — `e865821ffa5566e52fb2071e57c30fb243428282` | 代替laneの本文確認。通常lane未取得。|
+| 商業P291 | `d8fddad5a00d6551bde842ecf50dfdd0ee3fbede` / `296d7857f4d1c8b425af5c07e7af1ef5f4a2b8f6` | execution `cc6b6be0d6fb56ed2420bfbfb18a2635949099a6`; owner `f7137c6cb7a0371b6eea2884af7b72804690b6a0`; division `bbdc68db82dcd00d5ab1536ec3df6d45945853c2` | 3文書差分を実読。正規tracker・公式照合日未取得。|
+| CORE P295 | `73ebe8fa2560e3004c712ed9ad0dc064136f6264` / `fd7807fbedbfde0873a1bbe5f5ccab58c0f0503c` | `core.md` — `2b1425a08e0f45d41c29a39a804aa97686fe767a` | 最新実測。Windows/CMD1020原票未取得、BLOCKED。P296未着。|
+| Clarify / feat | Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`; feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | clarify blob `5fdb5184cf707299728e1dd0c491df254c274f7a`; checklist blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` | 先端不変。#4矛盾/private ref全件inventory未取得。Checklist据置き。|
+
+既存7 jobを2026-12-04 08:04 JST頃にread-only peek。6 enabled/active、1 disabled/finished。5 latest runはcompleted、スキル商品IDの最新runはin_progressでresult IDが古いまま、終了済み1件は過去のcompleted。deliveryは全件unknown。全履歴/receipt/settings audit/宛先event/独立重複照合は未取得。7日安定未認定。ジョブ変更なし。
+
+
+### 巡回271 cutoff後着 — 事業51–100代替P315（2026-12-04 JST）
+
+`ls-remote`で後着を検出し、`codex/businesses-51-100-return@d09dd800cac5f2a1b9f6453e5a1c7a0c7b3b9b8c` / parent `baad1eaf7487d088e5eef3e9b66c988f60bfe135`をfetchして実読。`codex/returns/businesses-51-100-patrol315.md` blob `e63fd65ce68af10952dfb88248947735ee5f3c7e`。P314 blobとBuild P270へのP314収載を文書上確認。P308/P309/P311着信原典、5事業/item08原票・owner/claim/QA、P299収載、通常laneは未取得。Strong14対象の新規作業記載なし。詳細は[巡回271](../returns/build-out/patrol-271.md)。
+
+### 巡回271 cutoff後着 — 事業16–50 P288（2026-12-04 JST）
+
+最終ref再測定でB16 P287からP288へ前進していたため、commit `df13da42dd96847d9ecd33c2c0d59b7e21bb0d34`（parent `529dceee6cb12d5baf3ae79404e11c7986ebd019`）をfetchして差分を実読。`codex/returns/businesses-16-50.md` blob `468b3bc4f37ad4e248072c4a9e882ba38d85a624`。P288返却本文はP287がBuild P270/HQ P277表に未収載と記録。P304内P303 blob、P283 parent、P210 cutoffの訂正原典および業務原票・owner/claim・receipt/QAは未取得。これは部門返却本文の自己記録で、HQ独立検証ではない。詳細は[巡回271](../returns/build-out/patrol-271.md)。
