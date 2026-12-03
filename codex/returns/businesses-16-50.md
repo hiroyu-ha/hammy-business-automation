@@ -4660,3 +4660,70 @@ HQ P214 `10aedbcd7602436aaca68fa06372e61a3be1773a`（親P213 `7f880096fef1624b21
 - P210 cutoff表の訂正原典、Windows原票11群、CMD1020全ACK/全保存先検索/解除証跡、7 jobの履歴・receipt・settings audit・recipient側結果、独立7日安定証跡を取得すること。
 - 商業tracker・実担当・公式照合日の原票と、clarify項目4の全branch/tip inventory・訂正文書を取得して差分を解消すること。
 - いずれも本巡回では未取得。外部への請求・照会は送信していない。
+
+## 巡回223 — HQ P214・構築P217反映、P218等の到着確認（2026-12-03 JST）
+
+### 冒頭照合：巡回222の完了本文と先端SHA
+
+本部の巡回222完了報告SHA `cae1ec8f9ea2f8d5ab4c19c5be0e6b4cb5d52539` を、開始時の再試行`git ls-remote`で観測した自部門先端およびfetch後のcommitと照合し、一致を確認した。commit subjectは `Record patrol 222 HQ and build review`、親はP221 `5370fc98c355386effc6506fb0847a5be85ffd3a`。本部報告の完了時刻は2026-12-03 17:26:00であり、SHAの一致を確認した。時刻は本部完了報告の照合値で、commit timestampと同一視しない。
+
+### 開始時測定・一時接続エラー・fetch
+
+開始時の最初の`git ls-remote`は接続timeoutで失敗した。実行結果は以下のとおり（出力をそのまま記録）：
+
+```text
+remote: upstream connect error or disconnect/reset before headers. reset reason: connection timeout
+fatal: unable to access 'https://github.com/hiroyu-ha/hammy-business-automation.git/': The requested URL returned error: 503
+```
+
+同じrefを直ちに再測定し成功。実測した先端から`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`を実行し成功した。開始時・fetch後ともHQはP214 `10aedbcd7602436aaca68fa06372e61a3be1773a`、構築はP217 `2a8fed76918c6f37dc1f07ff2856cb9c912174d6`、自部門はP222 `cae1ec8f9ea2f8d5ab4c19c5be0e6b4cb5d52539`。HQ P215と構築P218はこの実測では未着で、本文未読として扱う。
+
+### 指定資料の実読とcutoff
+
+HQ P214 `10aedbcd7602436aaca68fa06372e61a3be1773a`、`codex/returns/hq.md` blob `428b77470e0ba56a6a9713db6c411c4cafa87a9b`を実読。前巡回P222に記録した確認範囲を原文と再照合した。HQ P214はP213完了記録、構築P215と部門返却のpath/blob・cutoffを記録した文書/Git参照検証であり、B20/B35/B44/B41/B45の業務原票、current row/key、named owner/claimを独立確認したものではない。P210 cutoff表は訂正要・未解消。Windows原票11群、CMD1020、job receipt、7日安定、商業tracker、clarify訂正資料も未取得のまま。
+
+構築P217 `2a8fed76918c6f37dc1f07ff2856cb9c912174d6`（親P216 `01ab26163975b115e6aa2dda52a2f422b95c11ee`、subject `Aggregate patrol 217 HQ and department returns`）の更新5資料を差分で実読し、tree path/blobと照合した。
+
+| path | P217 blob SHA | 今回読んだ内容 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `887fc52f32a170ad826db64b2e816288b51615e4` | P217開始cutoff、HQ P214・B16 P221等の文書範囲、P210不一致、後着refの扱い |
+| `codex/returns/build-out/checklist-proposal.md` | `fe1a57ba913343c3872d0878d28a70aba6ce8590` | 02/19 PASS・他18項目据置・08 Not retrieved。判定変更なし |
+| `codex/returns/build-out/jobs-dossier.md` | `225b62d8a53806a87a19839beb5a6012affca5f7` | 既存7 IDのread-only metadata。6件active、1件finished/disabled、delivery全件unknown |
+| `codex/sessions/registry.md` | `ea72672cf9f480e385a2bd2ba6063cebf42bd157` | P217 cutoff/source登録とP217後着refを本文未読とする区別 |
+| `operations/stability-ledger.md` | `615d3c28ffaf3c7f38887adbea972fd1a9d1a110` | 同日観測で7日安定の証明ではないこと |
+
+P217 FINAL-v2の開始cutoffはHQ P214・B16 P221等で、B16 P222 `cae1ec8...`はP217の最終測定で後着SHA-onlyとして記録され、本文/blob未読だった。本巡回ではP222の実測先端と返却本文を読んだが、これはP217本文に遡及追加しない。したがってP217はP222の検証済み集約ではない。HQ P214はP221の文書を参照するが、P222以降を対象にしていない。両方とも業務原票確認の代わりではない。
+
+P217 jobs-dossierには17:23 JST頃のread-only peekとして、active 6・finished/disabled 1、最新run/result一致・completedの記録とdelivery unknownが載る。hourly runが同日17:11時点のin_progressから17:22:26にcompletedへ変化した記録もmetadataとして確認した。receipt、宛先側の受領・適用・拒否、全履歴、settings audit、独立重複照合は未取得。これは今回のjob操作ではなくP217文書の読了であり、今回もjobを変更・作成・再有効化・実行・再送していない。同日のstability記録は7日連続安定を示さない。
+
+### 作業中後着のHQ P215（別cutoffで実読）
+
+最初の測定ではHQ P214だったが、作業中の`git ls-remote`でHQ先端がP215 `b24582b9c8e3846aca81f73c9eac66405d6041a`へ進んだことを確認し、fetchして本文を実読した。P215は親HQ P214 `10aedbcd7602436aaca68fa06372e61a3be1773a`、subject `Record patrol 215 independent verification`、path `codex/returns/hq.md`、blob `0d9396d3667a5076628cfcef58f1fbe05a98267a`。P215は構築P217の5文書と部門返却のpath/blobを照合し、B16 P222 commit `cae1ec8f9ea2f8d5ab4c19c5be0e6b4cb5d52539`・返却path `codex/returns/businesses-16-50.md`・blob `694d57c4dcef917933842917470937653ef91e4a`を対象に記載している。この後着HQ検証はP222のGit文書参照・cutoffを対象に追加するが、特別5件のcurrent row/key・named owner/claim・本番/受付/決定/移管原票を取得したものではない。P210不一致、Windows/CMD1020/job/7日安定等の留保を維持し、判定変更なし。
+
+HQ P215の開始cutoffは構築P217・B16 P222。構築P218は再測定でも先端`2a8fed76918c6f37dc1f07ff2856cb9c912174d6`のままで、P218本文は未着・未読。従ってHQ P215の文書照合を構築P218の検証済み記録とは扱わない。作業開始時のP215未着予想と、作業中の到着後実読を時点別に区別する。
+
+この追記前の最終`git ls-remote`ではHQ P215、構築P217、自部門P222は上記SHAのまま。事業1–15 branchだけは開始時/fetch後の`3901492052ad97cfa91d9cc26cfa5cb3b6b15cac`から`a63f3fa884ec15571e089c98ff1f24207d36e122`へ先端が進んだため、SHA-onlyの後着観測とし、本文未読・今回対象外に区別する。他の関係refに新たな前進は観測していない。
+
+### 特別5件・横断項目の継続確認
+
+P222で定義した取得要件を維持する。HQ P214と構築P217の今回読了範囲から、各件のcurrent row/key・named owner/claim、本番writer監査、受付I/O/receipt、decision/notice/transfer原票を新たに得た事実はない。
+
+| 対象 | 今回も未取得の原票 | 次の持ち主役割・read-only取得経路 |
+|---|---|---|
+| B20 | 現行claim row/event key・登録owner、配備writer/ref/commitと実行主体/権限、本番シートappend/update audit | claim台帳custodian→登録owner/deployment custodian→Sheets監査custodian。全記録をB20同一keyで照合。v76は匿名非本番QAで本番writerの証拠にしない。 |
+| B35 | B35 current row/key・登録owner、受付request/input・schema・output・receipt・受入/訂正履歴 | claim台帳custodian→B35登録owner→受付system custodian。B35専用keyでrequestからacceptanceまで取得。 |
+| B44 | B44 current row/key・登録owner、B44固有受付I/O・receipt・受入/訂正履歴 | claim台帳custodian→B44登録owner→受付system custodian。B35と別key・別ログで取得。 |
+| B41 | B41 status/claim key・登録owner、根拠付き決定・正式通知、移管時の受入claim/receipt | status/claim台帳custodian→decision-log custodian/決裁権限者→通知/移管custodian。終了・脱落・継続は証跡取得まで未判定。 |
+| B45 | B45 status/claim key・登録owner、根拠付き決定・正式通知、移管時の受入claim/receipt | status/claim台帳custodian→decision-log custodian/決裁権限者→通知/移管custodian。B41から独立して取得し、終了・脱落・継続は未判定。 |
+
+横断項目はP222記載どおり、P210 cutoff訂正原典、Windows原票11群のbytes/hash/manifest/実行・snapshot対応、CMD1020の発行・全ACK・全保存先検索・解除証跡、7 jobの全履歴/delivery receipt/settings audit/宛先側ログ、7日連続安定証跡、商業tracker/実担当/公式照合日、clarify項目4の訂正とprivate repo全branch/tip inventoryが未取得。いずれも必要原票・役割・read-only経路はP222に列挙済みで、本巡回で新たな取得事実はない。P210は訂正原典がないため未解消のまま。未取得は推測で埋めず、顧客非公開情報・個人情報・認証情報を公開返却へ転載していない。
+
+### 境界・やりのこしたこと
+
+今回の確認は返却文書・Git commit/path/blob・cutoffの照合。原票や実運用の独立監査ではない。STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。モデル・設定およびChatGPT定期jobの変更・新規作成・再有効化なし。
+
+**やりのこしたことは？**
+
+- HQ P215検証は作業中に後着し、fetch・実読済み（B16 P222の返却path/blobまでの文書照合）。構築P218集約は再測定時も未着・未読であり、到着後に本文をfetchして読む。
+- B20/B35/B44/B41/B45それぞれの現行row/key・named owner/claimと本番writer監査・受付receipt・決定/通知/移管原票を正規custodian経路から取得し、同一keyで照合すること。B41/B45の状態判断も未確定。
+- P210 cutoff訂正原典、Windows原票11群、CMD1020全ACK/保存先検索/解除根拠、7 jobのreceipt/履歴/settings audit/宛先側結果、独立7日安定、商業tracker等、clarify項目4の訂正・private branch inventoryはいずれも未取得。
