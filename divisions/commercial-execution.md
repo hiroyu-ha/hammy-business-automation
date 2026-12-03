@@ -1784,3 +1784,19 @@ P210 cutoff不一致は訂正要・未解消。訂正commit、時点差原典、
 - P210 cutoff不一致の根拠・訂正要否。
 - P246のHQ独立検証。P247はBuild231 cutoff後。
 - 未着ラウンドの後着確認とB51 P257相当の本文/完了確認。
+
+## 巡回249 — HQ239/Build232・tracker未取得状態
+
+開始時`git ls-remote`/fetchでcommercial先端`738016c6f6b430037d335f078ba63c47c1283526`を実測し、巡回248完了SHAと一致。HQ239本文commit `40e9ab70b5bd81564fb7fbe23ea6df3d48b632fa`（hq.md blob `6180275f9f1eac0e0300d9ba57bc3ea42e88fdcf`）はP247 commercial refを観測しつつ本文/path/blobを未読・未検証と記録。指定HQ先端`8ae89454f04cb73b8ee3a84814ce683d6f2a5f66`は後続ref note（blob `331e55ee7884f46ecd9294509a6aed07fc2ee6b4`）。Build232 `5b6581aca4b6b1034a54ac1dbb2f11be870bbdfc`のFINAL-v2 blob `04e17905091db8e23aa9716fe95b953f3d137a2b`を含む5文書を実読。Build232の商業cutoffはP247でP248は対象外。Buildの集約表記をHQ検証や原票照合とみなさない。
+
+正規tracker/custodian登録・ACL、現行assignment/claim、公式照合日field定義と最新確定audit eventは未取得。本部照合未実施。必要原票の管理役割はtracker登録・ACL/責任台帳管理者、assignment台帳管理者、date-field権限者/audit-log管理者。承認済みread-only経路で原票を取得し、本部が登録識別子/scope/期間/権限、claim根拠と有効期間、field意味/timezone・最新eventを照合する。照会文は送信していない。
+
+HQ240、Build233、B1 P252、B16 P243、CORE P253は開始時未着・未読。B51–100代替refは存在したが本文・完了状態未確認、元レーンは未読。P210 cutoff不一致は訂正要・未解消で、訂正要否は未確定。STOP・HOLD50維持、対外送信なし、判定変更/PASS格上げなし、設定/job変更なし。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian、実担当assignment/claim、公式最新照合日原票の取得・本部照合。
+- P210不一致の訂正commitまたは独立時点差原典を取得し、訂正要否を確定。
+- HQ240/Build233と開始時未着の各レーンの後着実読。B51–100元レーンは未読のまま。
+
+開始cutoff後の再`git ls-remote`ではHQ先端`0571c5d7a5dfc355f4e3354c1e7a0d60b2edf956`、B1先端`a734b141641dcc899a0aca6c1bcfc3e20f874fa1`をSHA-onlyで観測した。後着本文は未読・未検証とし、今回の開始cutoffに遡及適用しない。Build・B16・B51代替・commercial・CORE・featは再測定時に開始値から不変。

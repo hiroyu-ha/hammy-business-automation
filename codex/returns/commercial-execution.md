@@ -4244,3 +4244,53 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 - P246はHQ238本文で未読・未検証。HQの独立検証に必要な商業3文書の読了確認。
 - P247はBuild231のcutoff後で未集約・未検証。
 - HQ239・Build232・B1 P251・B16 P242・CORE P252は開始時未着。B51 P257相当はref存在、本文と画面完了状態未確認。
+
+## 巡回249 — HQ239検証・Build232集約の実読と未取得事項
+
+### 開始時の完了先端と対象ref
+
+開始時`git ls-remote`後に測定値からfetchした。商業先端`738016c6f6b430037d335f078ba63c47c1283526`は本部提示の巡回248完了SHAと一致。これはGit ref照合であり、本部の画面表示時刻を独立測定したものではない。開始時ref: HQ `8ae89454f04cb73b8ee3a84814ce683d6f2a5f66`、Build `5b6581aca4b6b1034a54ac1dbb2f11be870bbdfc`、B1 `8ba793613d9bc7e5cddbf5a34b089b9878f047c2`、B16 `677db1c3338bd32c6f36727ddbfecc5011595851`、B51–100代替 `66306cc8bf51f5cd0a5c3487b50e2686233618e3`、CORE `55340437d9a7a0db24f47b9ecdecc46b70b9e67b`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。
+
+### HQ巡回239検証
+
+HQ検証本文はcommit `40e9ab70b5bd81564fb7fbe23ea6df3d48b632fa`（parent `5abd6cf86ec765a879f510a8aa6b8c7f0bff57ac`、author/commit時刻21:50:49 JST）、`codex/returns/hq.md` blob `6180275f9f1eac0e0300d9ba57bc3ea42e88fdcf`。指定HQ tip `8ae89454f04cb73b8ee3a84814ce683d6f2a5f66`は本文の子にある後続ref注記で、同path blob `331e55ee7884f46ecd9294509a6aed07fc2ee6b4`。本文とnoteを区別して読了した。
+
+HQ239本文はBuild230記載cutoffと部門返却を照合し、商業P247のrefは観測済みだが、商業3文書本文/path/blobは未読・未検証と明記する。従ってP247はHQ239の独立検証対象として成立していない。P248はP247より後でありHQ239 cutoff後。HQ240は開始時refに未着。
+
+### Build巡回232集約
+
+Build commit `5b6581aca4b6b1034a54ac1dbb2f11be870bbdfc`（parent `9f4ecf3e493002e8c07d7f918390f475b69fa603`、author/commit時刻21:54:26 JST）とFINAL-v2を実読。実読path/blob: `codex/returns/build-out/FINAL-v2.md` `04e17905091db8e23aa9716fe95b953f3d137a2b`; `commercial-execution-handover.md` `487903d74d92d4acba1042bef712baa6c8286683`; `round-trip-commercial.md` `140ce9a965bb7b238b126c03769cd828f0c7a750`; `source-indexes/commercial.md` `3a2e1ce6161547d886ff1738a4b7bd61df9320ea`; `verification.md` `db03661634d153924d39e1265cd5aac2aa61259b`。
+
+Build232 FINAL-v2の商業cutoffはP247で、商業P247のexecution/handoff/division blob（`40f7ff9d5e166d62571564208fff5a9bf7109e96` / `fcdb0875bed67752ad4b3548ad47b19b43ea505a` / `a6f10588126bed1422165bd5ae8978f56d20789e`）を集約表に記載する。これはBuild側の文書集約cutoffの記録で、HQ239の独立検証や業務原票の検証を意味しない。またP248はP247 cutoff後でBuild232に未収載。Build233は開始時refに未着。
+
+### 開始時点の未着・未読
+
+HQ240、Build233、B1 P252、B16 P243、CORE P253は、開始時ref/commit subjectで到着を確認できず、未着・未読として扱う。B51–100代替ref `66306cc8…`は開始時に観測したが本文を読んでいないため、内容・完了状態は未確認。元のB51–100レーンは指示どおり未読で、代替返却で代用しない。ref存在だけで完了とは扱わない。
+
+### 正規tracker・実担当・公式照合日
+
+いずれも原票未取得・本部照合未実施。必要物・持ち主の役割・取得経路を次のとおり維持する。
+
+| 項目 | 要る原票 | 持ち主の役割と取得経路 | 本部照合 |
+|---|---|---|---|
+| 正規tracker/custodian | system-of-record登録（登録ID、scope、適用期間、schema/tab）と現行custodian/ACL・責任記録 | tracker登録管理者、およびACL/責任台帳管理者が承認済みread-only経路で提示 | 登録ID、対象scope/期間、schema、custodianと権限の一致 |
+| 実担当者 | 現行assignment、owner/claim受諾、根拠record ID、scope、開始/終了・変更履歴 | assignment台帳管理者が承認済みread-only経路で提示 | claim主体、根拠、scope/期間、有効性と最新性 |
+| 公式最新照合日 | date field定義（意味、field ID、timezone、scope）と最新確定reconciliation/audit event（実施時刻、記録時刻、actor role） | field権限管理者およびreconciliation/audit-log管理者が承認済みread-only経路で提示 | 日付の意味、timezone、対象scope、実施/記録時刻、最新確定event |
+
+候補Sheetの表示名・自由記述・更新時刻だけでは上記原票を代替できない。照会文は送信していない。
+
+### P210 cutoff不一致・境界
+
+P210 cutoff不一致は**訂正要・未解消**。今回実読したHQ239、Build232、commercial P248返却の範囲で、訂正commit、独立した時点差を示す時刻付き原典、訂正要否を確定する根拠を確認できなかった。したがって訂正要否は未確定で、表・判定は変更しない。別保管先に原典がないとは断定しない。
+
+STOP・HOLD50維持。対外送信・照会文送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル/設定/定期ジョブの変更・新規作成・再有効化なし。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian、実担当assignment/claim、公式照合日fieldと最新audit eventの原票取得・本部照合。
+- P210不一致を解く訂正commitまたは独立時点差原典を取得し、訂正要否を確定する。
+- HQ240・Build233および進行中レーンの到着後本文確認。B51–100元レーンは未読のまま。
+
+### 開始cutoff後のref前進（SHA-only）
+
+追記準備中の再`git ls-remote`ではHQ `0571c5d7a5dfc355f4e3354c1e7a0d60b2edf956`、B1–15 `a734b141641dcc899a0aca6c1bcfc3e20f874fa1`を開始時値からの前進として観測した。これらは開始時cutoff後のrefで、今回新たにfetch・本文/path/blob確認をしていないため巡回番号、内容、完了状態は未確認・未検証とする。Build `5b6581aca4b6b1034a54ac1dbb2f11be870bbdfc`、B16 `677db1c3338bd32c6f36727ddbfecc5011595851`、B51代替 `66306cc8bf51f5cd0a5c3487b50e2686233618e3`、commercial `738016c6f6b430037d335f078ba63c47c1283526`、CORE `55340437d9a7a0db24f47b9ecdecc46b70b9e67b`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`はこの再測定で開始値と同じ。

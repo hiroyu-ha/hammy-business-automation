@@ -2161,3 +2161,21 @@ tracker/custodian登録・ACL、実担当assignment/claim、公式照合日field
 - P210不一致の訂正根拠・時点差原典と訂正要否。
 - HQによるP246独立検証、Build231 cutoff後のP247集約。
 - 進行中レーンの未読本文/完了状態確認。B51 P257相当はGit ref存在のみで本文未読。
+
+## 巡回249 — HQ239/Build232 cutoffとowner引継ぎ
+
+開始時`git ls-remote`後にfetch。commercial `738016c6f6b430037d335f078ba63c47c1283526`は提示された巡回248完了SHAと一致した。HQ239検証本文`40e9ab70b5bd81564fb7fbe23ea6df3d48b632fa`（`codex/returns/hq.md` blob `6180275f9f1eac0e0300d9ba57bc3ea42e88fdcf`）と指定tipの後続note `8ae89454f04cb73b8ee3a84814ce683d6f2a5f66`（blob `331e55ee7884f46ecd9294509a6aed07fc2ee6b4`）を分けて実読。HQ239は商業P247 refを見たが3返却本文/path/blobを未読・未検証と記録。P248はHQ239 cutoff後。
+
+Build232 `5b6581aca4b6b1034a54ac1dbb2f11be870bbdfc`（parent `9f4ecf3e493002e8c07d7f918390f475b69fa603`）とFINAL-v2および商業関連4文書を読了。FINAL-v2 blob `04e17905091db8e23aa9716fe95b953f3d137a2b`、handover `487903d74d92d4acba1042bef712baa6c8286683`、round-trip `140ce9a965bb7b238b126c03769cd828f0c7a750`、source index `3a2e1ce6161547d886ff1738a4b7bd61df9320ea`、verification `db03661634d153924d39e1265cd5aac2aa61259b`。FINAL-v2の商業cutoffはP247であり、Build側の集約表記はHQ独立検証・業務原票確認の証拠ではない。P248はBuild232 cutoff後。Build233は開始時未着。
+
+正規tracker/custodian・ACL、実担当assignment/claim、公式照合日field定義と最新確定audit eventは未取得。本部照合未実施。各原票はそれぞれtracker登録/ACL管理者、assignment台帳管理者、date-field権限者/audit-log管理者が承認済みread-only経路で提示し、本部が登録ID・scope/期間・権限、claim根拠/有効期間、field意味/timezone・最新eventを照合する。案件値や顧客情報は記録しない。照会文は送信していない。
+
+P210 cutoff不一致は訂正要・未解消。訂正commit、独立時点差原典、訂正要否の確定根拠なし。表・判定据置き。STOP・HOLD50維持、対外送信なし、判定変更/PASS格上げなし、job/設定変更なし。
+
+### やりのこしたことは？
+
+- 上記3種の原票取得と本部照合。
+- P210 cutoff不一致の訂正根拠または独立時点差原典の取得と訂正要否確定。
+- HQ240・Build233、および進行中各レーンの到着後確認。B51–100元レーンは未読。
+
+開始cutoff後の再`git ls-remote`ではHQ `0571c5d7a5dfc355f4e3354c1e7a0d60b2edf956`およびB1–15 `a734b141641dcc899a0aca6c1bcfc3e20f874fa1`への前進をSHA-onlyで観測した。後着分は本文/path/blobを確認しておらず未読・未検証。その他の上記対象refは再測定時に開始値から不変。巡回番号や完了状態は推定しない。
