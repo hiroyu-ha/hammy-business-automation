@@ -5602,6 +5602,8 @@ STOP・HOLD50維持。対外送信なし。本番書込みなし。判定変更�
 - 35事業の現行業務原票・原票確認日・receipt・実名custodian/owner/claimを取得・照合する。
 - 特別5件について上記に挙げたwriter監査、受付I/O/receipt、decision/notice/transfer証跡を正規custodian経路から取得する。B41/B45の状態判断は証拠取得後。
 - P210訂正原典、clarify項目4の訂正根拠/private branch inventory、B04/B06現行原票を取得する。
+
+
 - P235はHQ P231検証とBuild P227 cutoffの後である。次回のHQ検証・Build集約で含まれるか、本文/path/blobとcutoffを別々に確認する。
 
 ## 巡回237 — HQ P232検証・構築P227集約と原票未取得状況
@@ -5796,3 +5798,74 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品・本番書込み�
 - 35事業の現行原票・原票確認日・receipt・実名custodian。特別5件の本番writer監査、受付I/O/receipt、decision/notice/transfer原票。
 - P210訂正原典、14日分の業務更新run/audit/receipt、clarify項目4の訂正根拠/private branch inventory。
 - B04/B06原票、checklist 05/06/08の一次資料、NEXT_ACTIONS #5/#6の原典。
+
+## 巡回239 — HQ P233/P234の検証範囲・Build P228実読・原票状況
+
+### 巡回238の完了照合
+
+巡回238の完了本文と自部門返却を実読した。報告SHA `d78c61b07cdcc077e46a6b1754845056ec9863c9`は開始時の`git ls-remote`自部門先端と一致。commitはparent `7454dab0da91d0f787a007b640751a194aafd833`、subject `Record patrol 238 HQ build and source evidence`、返却blob `7fd41603a834db084cfe19054e7e6efe4402b64e`。
+
+### 開始時refと対象の区分
+
+開始時にrefを再測定してからfetchした。
+
+| ref | 開始時SHA | 本巡回の扱い |
+|---|---|---|
+| `codex/businesses-16-50-return` | `d78c61b07cdcc077e46a6b1754845056ec9863c9` | 巡回238完了を照合 |
+| `codex/hq-return` | `bea6e19fb51a43558b58b5868a886f4b068c42fd` | HQ234本文を実読。開始後にHQ235 ref追記が到着したため別cutoffで読了 |
+| `codex/build-out` | `09d8b07a0be5d8380c89aa0f94e0fa487700204d` | Build228本文を実読。開始後にBuild229が到着したため別cutoffで読了 |
+
+### HQ P233/P234の読了範囲とcutoff
+
+前巡回の未読項目だったHQ233本文を今回実読した。HQ233 commit `e7bba3bc1066dc0d2000a4424d963ae845239343`の`codex/returns/hq.md` blobは`5e3d258a53b6884922be4a00bfea0f00aba8d451`。同検証cutoffはB16巡回236であり、P237/P238の検証を示さない。
+
+HQ234 tip `bea6e19fb51a43558b58b5868a886f4b068c42fd`を実読した。検証本文commit `cbe4791e4197b089e72ea7dc523c629203f72052`の`hq.md` blobは`f30e3b872b935f3312b14c484977cdcd6e5d951f`で、明記されたB16 cutoffはP237（返却blob `1b0b988b7ebae661d2c131992df223e6ecd01165`）。P238のcommit時刻はHQ234検証commitより後であり、P238はHQ234検証範囲外。HQ234先端に含まれる後続のref記録blob `5e3a5e6ad08af9696d9ff444b47326cf8b516038`も確認した。初回測定後に到着したHQ235 tip `1f62259b90d59d7de7c2038382892ececc4f1bed`も別cutoffで読んだ。commit subjectは`Record post-push patrol 235 ref advances`、parent `f028d92f060e0ef3c4aa2e64c82a3f92aaf5ba88`、`hq.md` blob `845f605e96c093681fc5e3ae46532cf8e09937ae`。追加本文はpush後ref advanceのSHA-only noteで、B16はP238から不変。独立検証本文や新しいB16検証cutoffではないため、HQ234のP237 cutoffを更新しない。
+
+HQのcutoff検証は返却文書と記載範囲の検証であり、業務原票、現行owner/claim、receiptを独立取得したことを意味しない。
+
+### Build P227/P228の実読とcutoff
+
+Build P227の既読5文書のblobはFINAL-v2 `47cdae7c1d3efb87bdbd8ba274dc4803b1e01f85`、checklist `611900f5eb4b4a4adcf6ed3559e1819e995ac912`、jobs dossier `8e2fcb7a6c032f7f055acf1156d0c301b2f41418`、session registry `3ea883bff0e1277e3f3cba61d7726057e13a562f`、stability ledger `d4f511abe8b5662c4091357f94c75a1b91e79b94`。P227のB16 cutoffはP234。
+
+Build P228は指示時点では未着見込みだったが、開始時refに到着済みだったため本文を実読した。commit `09d8b07a0be5d8380c89aa0f94e0fa487700204d`の更新文書は次のとおり。
+
+| path | blob SHA | 読めた範囲 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `ca4ff06e1a9b8b86b38f6e6afcf69e729552fd9a` | 集約cutoffはB16 P236。HQ P232 cutoffのB16 P235より後の文書を含む。 |
+| `codex/returns/build-out/checklist-proposal.md` | `f25cfa26a603e6ed74d1d51ba2ba1ed95fddd6cf` | checklist提案同期。判定変更・PASS格上げなし。 |
+| `codex/returns/build-out/jobs-dossier.md` | `a3b6314dac8793b43ba3d910e1e7719c59db7fd1` | 7 jobのmetadata記録。delivery/receipt等は未取得。 |
+| `codex/sessions/registry.md` | `6713b9e117a1fbd38ed0537f5d2e73288afd4d55` | 集約ref/cutoff記録。業務原票取得の証明ではない。 |
+| `operations/stability-ledger.md` | `718532c7e7d325cfb1efd6f3452a8668f3981763` | 同日peekで7日安定は未成立。 |
+
+Build229は開始時には未着だったが、巡回中の再測定で到着したため別cutoffとして実読した。tip `3567e863480a77e36f5b47400601a21386ecfa9d`、parent `09d8b07a0be5d8380c89aa0f94e0fa487700204d`、subject `Aggregate patrol 229 HQ and department returns`。FINAL-v2、checklist proposal、jobs dossier、session registry、stability ledgerの5更新文書を実読した。 blobはFINAL-v2 `c85cb520c8ec53b58cd28e3446be460c29cea992`、checklist proposal `37b0e12c833ee026bcf6c5933797b9767964f19b`、jobs dossier `604231d07b034ad824e367f6413e1d052569c97f`、session registry `9c9c1959494a61c071e782236ad28c4a0e5fe029`、stability ledger `6afa54a9d59e7dbf5c65d7f58b1513c2055d2f83`。FINAL-v2はB16 P238返却を集約表に記録する一方、HQ P234のcutoff P237と区別し、P238をHQ検証済みとは扱っていない。HQ本文中の巡回番号P233/P234表記とP210 cutoff不一致は未解消。jobsは7件のmetadata再確認でdelivery unknown・receipt未取得・独立重複照合なし、7日安定未成立。checklist判定据置、PASS格上げなし。Build集約はGit返却のcutoff記録であり、業務原票取得の証明ではない。
+
+### 35事業・特別5件と横断原典
+
+今回のHQ/Build文書は返却の検証範囲・cutoffを示すもので、35事業の現行業務原票、確認日、receipt、実名custodian/owner/claimを新たに示すものではない。返却・集約のcommit時刻を原票確認日として扱わない。
+
+| 対象 | 取得済み | 未取得原典・持ち主役割・取得経路 |
+|---|---|---|
+| B20 | v79 masterにproduction dashboardの参照と、v76匿名・非本番QAの区別がある。Google Drive metadataで「事業進捗ダッシュボード」とタブ名を確認。metadata更新時刻は業務row確認日ではない。 | 現行row/key、named owner/claim、本番writer/API actor・権限・変更監査、append receipt。production sheet custodian、writer/API audit custodian、owner/claim register custodianから、同一keyでread-only照合。v76は本番writer証拠にしない。 |
+| B35/B44 | v79親フォルダの限定検索でB35は古いmasterとv76候補のみ、B44候補なし。 | 現行受付request/response、入力/出力/返却先、receipt ID/時刻、key、claim、決定/通知原票。受付system custodian、原票保管者、owner/claim register custodianからrequest ID/keyで取得。検索結果の不在はDrive全体の不在を意味しない。 |
+| B41/B45 | 今回の限定Drive検索で現行判定原票は特定できず。 | 終了/脱落/継続を確定するdecision ID/日付/決定者、通知receipt、移管元/先と受領時刻、current key/owner/claim。decision record custodian、notice receipt管理者、transfer custodian、owner/claim register custodianからread-only時系列照合。状態は未判定。 |
+| 残る30事業（B16–19、B21–34、B36–40、B42–43、B46–50） | 既存のP237個別行とBuild P228のcutoff参照。 | canonical record custodianからcurrent row/key、進捗、確認日時、next action、receiptを、owner register custodianからnamed owner/claimを各IDで取得。旧候補資料やsynthetic previewは現行実績に使わない。 |
+| P210 cutoff | 過去返却に不一致・未解消の記録。 | P210作成者/HQ record custodianから原表と訂正commit（parent/path/blob/cutoff/ref SHA）または独立timestamp付きauditをread-only取得。訂正原典なしのため未解消。 |
+| clarify item 4/private refs | 今回のDrive検索では根拠・inventoryを確認できず。 | private repo custodianから全ref/tip一覧、訂正作成者から根拠とsource commitを取得。 |
+| B04/B06 | Driveの限定検索結果はHQ/CORE要約資料で、個別の現行原票ではない。 | owner/claim register custodianと正規order/media/receipt custodianからcurrent key、状態、確認日時、receiptをstatus-onlyで照合。 |
+
+Driveで確認したのはマスター本文、対象フォルダの検索結果、B20シートのmetadataと見出し範囲に限る。B20の特定row/claimやwriter監査を確認したとは扱わない。検索結果の限定性を超えて「原票が存在しない」と推定しない。顧客情報、個人情報、案件値、認証情報、private locatorは返却へ転載していない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品・本番書込みなし。判定変更・PASS格上げなし。モデル・設定・job操作なし。
+
+### やりのこしたことは？
+
+- 35事業の現行原票・確認日・receipt・実名custodian/owner/claimを、正規のread-only経路で取得し同一ID/keyで照合する。
+- B20本番writer監査・append receipt、B35/B44受付I/O・receipt、B41/B45の決定・通知・移管証跡を取得する。B41/B45の状態は証跡取得後に判定する。
+- P210訂正原典、clarify項目4の訂正根拠/private branch inventory、B04/B06現行原票を取得する。
+- Build229は開始後の到着分を実読済み。HQ235はSHA-onlyの後着ref追記を読了したが、独立検証本文・新cutoffは確認できていない。
+
+### 巡回中の後着ref
+
+初回実読後の`git ls-remote`再測定でBuild `3567e863480a77e36f5b47400601a21386ecfa9d`、HQ `1f62259b90d59d7de7c2038382892ececc4f1bed`を観測しfetchした。両方とも初回cutoff後の到着。Build229本文は実読済み。HQ235はref advance noteのみで独立検証本文なし。再測定時、自部門refは`d78c61b07cdcc077e46a6b1754845056ec9863c9`のまま。
+
+さらに再測定でHQ `a2929da2233efc388dfb9c19cce780c42032b2d7`が到着していたためfetchして差分を読んだ。subjectは`Record post-push patrol 236 ref advances`、parent `ea79e97dfe6907b9ec98a5bb24e1c5bf6f046e45`、`hq.md` blob `4e376e95d650461820c434cd77b8cc2c653fcbe4`。これはBuild229等のref advanceを記録するSHA-only noteで、B16 P238は不変と記す。HQ検証本文・新しいB16 cutoffは含まれず、P238のHQ検証を意味しない。最終再測定のrefは自部門`d78c61b07cdcc077e46a6b1754845056ec9863c9`、HQ `a2929da2233efc388dfb9c19cce780c42032b2d7`、Build `3567e863480a77e36f5b47400601a21386ecfa9d`。
