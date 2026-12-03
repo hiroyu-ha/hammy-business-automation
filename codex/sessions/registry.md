@@ -3365,3 +3365,24 @@ Checklist本体feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / blob `dd1b16165
 開始時の`ls-remote`でBuild `d6ba795efc4308ec4b947f8d2d3d4772fa8e9017`を確認。HQ P273・B1 P283・B16 P282・B51代替P306・Commercial P286・CORE P294の本文を実読し、Clarify/featは前回先端から不変。作業中後着としてB16 P283 `beb05a98e91295fba3a4523b88963a1a6eb3fb09`、B51代替P307 `9880d91b1b4939e5f31059f3f1b8416ad3c47811`も別cutoffで実読。path/blob、cutoff差、未取得と閉じる情報源は[巡回268記録](../returns/build-out/patrol-268.md)。最終`ls-remote`（06:56 JST頃）までHQ P273、B1 P283、Commercial P286、CORE P294、Build P267、Clarify、featは同値。
 
 Checklist本体feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`を同期読取。20項目判定変更0、PASS格上げ0、本体編集なし。P210、Clarify #4/private全ref inventory、現owner/claimと業務原票、B51元lane、Windows11群/CMD1020、既存7 job証跡/7日安定、商業trackerの正規所在/公式照合日は未取得。P307はP306内のB16/CORE番号誤りを訂正したが、P303/P304 blob・件名不一致は未解消。STOP/HOLD50維持、対外送信なし、job変更なし。
+
+## 巡回269 registry update（2026-12-04 JST）
+
+開始時Build tip `7691feea87e25bac397dc67930d18ac7bd16e710` は前回P268完了SHAと一致。公開GitHubの各最新先端を`ls-remote`で再測定・fetchし、本文差分を実読。出典ref・commit・parent・blob、読了範囲、未取得事項は[巡回269記録](../returns/build-out/patrol-269.md)。
+
+| ref | 先端 / parent | 実読path — blob | 返却記録の範囲 |
+|---|---|---|---|
+| HQ | `c5f6cb0f0f66544735aec5c332d1cd7c0d204d5c` / `aa71947aa22c7d0c6608868091cdf8b2641f0e9e` | `hq.md` — `1d6735b74a620c9fab4a247fdec9a44d8553ee23` | P275の独立照合本文・複数cutoff。B1 P283 parent誤記を未解消と記録。 |
+| 事業1–15 | `e1954e28c0ec5688705804f4f3b218fcf94f95a4` / `5c82f172fc872b2db251aee896b7de8487b08bf3` | `businesses-1-15.md` — `ef62a1de4c8c2cc12a2036de26b66ce2b6d250f9` | P285文書差分。業務原票・current owner/claim未取得。 |
+| 事業16–50 | `3491b83aa0c07cdc584b93a364b22fffd6e96486` / `beb05a98e91295fba3a4523b88963a1a6eb3fb09` | `businesses-16-50.md` — `199dd9db2d2265427fed96146a03627d974fda14` | P284文書差分。事業別原票・owner/claim/receipt/QA未取得。 |
+| 事業51–100（代替） | `9aa1677ba9061474bd13876582b3f658857d9ec2` / `a2227b6bd013a68bd8d6bb0dd852bd9e23cfdc7f` | `businesses-51-100-patrol310.md` — `528ab72e1ebab74058a3e02a836524f74185ebbc` | P310最小要旨のみ。通常lane、item08全50件の原票・owner/claim未取得。 |
+| 商業 | `665970517a723f22231da3c72e4c4d0e2cacf909` / `3e633288168250ad95461ec2b1030e2c96a9da32` | execution `2306c7415c98b9da2266a6404f98e05020c540b7`; owner handoff `2b5f40e2b0834bd7ae9363b2c453c60ff3091d2a`; division `9d8e65ec50a5a57db4a1835d6a59b1a7fab28798` | P287でP286のcutoff説明を後続文書上訂正。正規tracker・custodian・公式最新照合日は未取得。 |
+| CORE | `73ebe8fa2560e3004c712ed9ad0dc064136f6264` / `fd7807fbedbfde0873a1bbe5f5ccab58c0f0503c` | `core.md` — `2b1425a08e0f45d41c29a39a804aa97686fe767a` | P295。Windows原票11群/CMD1020のissuer・実行/拒否・receiver証跡未取得、`BLOCKED`。 |
+| Clarify | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / `ccc8589c4e5fc772719e2d57dea8f46864193343` | `02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | tip不変。項目4内矛盾とprivate全ref inventory未取得。 |
+| Checklist source | `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | `acceptance/checklist-20.md` — `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` | 読取照合のみ。判定変更なし。 |
+
+本部返却P275はその文書が明記したcutoffに限る検証で、今回実読した各部門tip全ての独立検証とはしない。P210 cutoff表は訂正要・未解消で、権威訂正原典なし。Commercial P286のBuild P267/B16 P280説明はP287文書上訂正されたが元commitは不変。B1 P283 parent誤記、Clarify #4の矛盾、B16 P276/Build P262とB51 P303/P304参照差は未解消。
+
+既存jobのread-only peek（2026-12-04 07:18 JST頃）：6件enabled/active、1件disabled/finished、latest resultは各latest runと一致しcompleted/failure=false、delivery statusは全件unknown。12/04 latest-run metadataは2 ID分だけ確認できた。全run、receipt、settings audit、宛先側eventと独立重複照合は未取得。安定日数は加算せず、7日安定未認定。
+
+Checklistはfeat本体/blobに同期据置き：PASS `01/02/03/19`、Difference found `05`、In progress `04/09/10/11/12/16/17/18/20`、Not retrieved `06/07/08/13/14/15`。判定変更0、PASS格上げ0。本体未編集。STOP・HOLD50およびCMD1020 `BLOCKED`維持。強化14対象差分にセレブリックス関連の新規作業記載なし。

@@ -5466,3 +5466,15 @@ STOP/HOLD50およびCMD1020 `BLOCKED`を維持。対外送信なし。定期job�
 本体checklistは現行feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`に同期し判定据置き。変更0、PASS格上げ0。本体は編集していない。read-only job peekは今回データを返さず、状態・発火結果を更新できる新実測なし。STOP/HOLD50維持、対外送信なし、job/queue・モデル・設定変更なし。
 
 **やりのこしたことは？** P210訂正原典、Clarify #4訂正/private ref inventory、部門のcurrent owner/claimと業務原票、B51元lane、Windows原票11群/CMD1020正式証跡、7 jobの全run/receipt/audit/宛先側重複照合と7日安定、商業tracker正規所在・公式照合日、Build/Commercial/B51参照差の訂正原典、HQ P274の到着が残る。
+
+## 巡回269 集約（2026-12-04 JST）
+
+Build P268完了先端`7691feea87e25bac397dc67930d18ac7bd16e710`を開始時`ls-remote`で照合し、HQ P275、事業1–15 P285、事業16–50 P284、事業51–100代替P310、商業P287、CORE P295の返却を実読した。各commit/parent/path/blobと文書のcutoff範囲は[巡回269記録](patrol-269.md)。Clarify tip・feat checklistは前回から不変。部門返却はHQ検証済みと扱わず、B51代替は通常laneの証拠にしない。
+
+P287でCommercial P286のBuild P267/B16 P280 cutoff説明が文書上訂正されたが、元commitは不変で権威同期記録は未取得。B1 P283の誤parent欄、P210 cutoff表、Clarify項目4、P276/Build P262とP303/P304の参照差は未解消。セレブリックス関連の新規作業記載は6部門の今回差分に見つからなかった。
+
+既存7 jobを2026-12-04 07:18 JST頃にread-only peek。6 enabled/active、1 disabled/finished。全latest resultは該当latest runと一致してcompleted/failure=false、delivery unknown。12/04分のlatest-run metadataは2 ID（07:11頃、06:44頃）で見えたが、全run履歴/receipt/宛先側eventはなく、重複を独立照合できていない。安定日数は加算せず、7日安定は未認定。
+
+Checklist proposalはfeat本体`7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`に同期据置き：PASS `01/02/03/19`、Difference found `05`、In progress `04/09/10/11/12/16/17/18/20`、Not retrieved `06/07/08/13/14/15`。判定変更0、PASS格上げ0、本体checklist未編集。STOP・HOLD50維持、CMD1020 `BLOCKED`維持。顧客送信等なし。詳細と閉じる情報源は[巡回269記録](patrol-269.md)。
+
+**やりのこしたことは？** P210・Clarify項目4・参照差の作成元原典、owner/claimと業務原票、B51通常lane、Windows原票11群/CMD1020、既存7 jobのreceipt/audit/宛先重複照合・7日安定、商業tracker正本と最新照合日の取得が残る。

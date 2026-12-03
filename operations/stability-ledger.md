@@ -1835,3 +1835,18 @@ API上のlatest resultはlast-run IDと一致し、recorded statusは7件ともc
 - STOP/HOLD50維持。job/queueの作成・変更・再有効化・実行・再送なし。
 
 次に必要なread-only原票：既存7 IDの全run履歴、各delivery receipt、settings audit（actor/time/before-after）、宛先accepted/rejected/applied eventと同一business/idempotency key監査。日別に実測できたものだけ記録し、後埋め・先埋めはしない。
+
+## 2026-12-04 JST — 巡回269（7 job metadataの部分観測）
+
+情報源：既存7 automation IDに対するread-only Automations peek、2026-12-04 07:18 JST頃。ID別latest run/result metadataを取得したが全run履歴ではない。管理面では6件enabled/active、1件disabled/finished。07:18頃より前のlatest run metadataに当日分として見えるのは2 ID（J2 07:09:49、J7 06:45 JST）。他5 IDのlatest記録は12/03以前または11/30。これを当日全発火の網羅としない。
+
+| 日次観測欄 | 2026-12-04の確認 |
+|---|---|
+| job ID・状態 | 既存7 IDを再確認。6 enabled/active、1 disabled/finished。ID別周期・run IDは[`jobs-dossier.md`](../codex/returns/build-out/jobs-dossier.md)の巡回269表。 |
+| 当日発火と結果 | latest metadataにJ2 `fb1838d8-3f28-8323-b8f1-538ae784e288`（07:09:49予定、07:07:42–07:11:26）とJ7 `e1a912c5-daac-8327-bbb9-bccc28bb562a`（06:45予定、06:41:53–06:44:10）の2件がrecorded completed。全run履歴の回収ではない。 |
+| 配信receipt・受信結果 | delivery statusは7件すべてunknown。receipt・宛先accepted/rejected/applied event未取得。 |
+| 重複の有無 | 独立照合できていない。宛先側同一業務/idempotency key監査がないため「重複なし」とはしない。 |
+| 復旧の出来事 | 復旧event未取得。復旧なしとは判断しない。 |
+| 安定日算入 | なし。発火履歴の完全性、receipt、重複、復旧記録が揃わず、7日連続安定は未認定。 |
+
+この照会中、定期ジョブ・queueの作成/変更/再有効化/改名/手動実行/再送なし。STOP・HOLD50維持。後埋め・先埋めなし。閉じる情報源は各IDのrun history/result、delivery receipt、settings audit、宛先側eventと同一key監査で、管理者・配信custodian・宛先custodianからread-only取得する。[巡回269記録](../codex/returns/build-out/patrol-269.md)。

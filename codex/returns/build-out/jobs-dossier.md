@@ -1798,3 +1798,21 @@ Automations peekで既存IDを指定して確認。status/schedule/latest run me
 ## 巡回268 read-only照会
 
 全7件の既存automation IDを指定してpeekしたが、各応答は汎用`Action completed`のみで、構造化された状態・schedule・last-run・delivery metadataは取得できなかった。したがってこの巡回では既存jobの状態、発火/結果、receipt、重複、復旧の新たな実測を加えていない。前巡回の観測を今回の測定として流用しない。jobの作成・変更・再有効化・改名・手動実行・再送なし。7日安定は引き続き未認定。取得に必要な管理画面の各ID別status/schedule、全run一覧、delivery receipt、settings audit（actor/time/before-after）、宛先accepted/rejected/applied eventと同一business/idempotency key履歴は[巡回268記録](patrol-268.md)に記載。
+
+## 巡回269 — 既存7 IDの read-only peek（2026-12-04 07:18 JST頃）
+
+情報源：既存7件を指定したAutomations peekの構造化metadata。runのcontent payloadは読了・転載対象にせず、公開記録へ内容を複製していない。ID・状態・周期は既存dossierの登録と現管理metadataで照合。作成、変更、再有効化、改名、手動実行、再送なし。
+
+| Job ID | 状態 / 次回予定（JST） | latest run metadata | result / delivery | 留保 |
+|---|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | enabled / active; daily 09:00,15:00,21:00; 12/04 09:00 | `ef94e423-0210-8323-8c6e-830414e1aa15`; 12/03 21:00予定・20:56:06開始・21:00:53完了 | run一致; completed, failure=false; delivery unknown | 最新metadataのみ。 |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | enabled / active; hourly; 12/04 08:09:49 | `fb1838d8-3f28-8323-b8f1-538ae784e288`; 12/04 07:09:49予定・07:07:42開始・07:11:26完了 | run一致; completed, failure=false; delivery unknown | 全履歴ではない。 |
+| `6b0637c0d84c81918b39426079e2bdbe` | disabled / finished; no next run | `5159a553-8018-8332-a65a-06faa58a1a75`; 11/30 23:00予定・23:01:48開始・23:07:57完了 | run一致; completed, failure=false; delivery unknown | 最終記録は11/30 23:00Z。 |
+| `6b0613a89ce081918c5eafe9357893c6` | enabled / active; daily 09:30,15:30,21:30; 12/04 09:30 | `e42b0ed3-5cc4-832c-9a7a-eba7f5c23c00`; 12/03 21:30予定・21:26:02開始・21:34:55完了 | run一致; completed, failure=false; delivery unknown | 当日全発火の網羅性は未確認。 |
+| `Automation_ef584e3760788191bc70294b263500b4` | enabled / active; daily 08:00; 12/04 08:00 | `83e1c0da-3b30-8323-96d5-9457fea27f4b`; 12/03 08:00予定・07:59:31開始・08:04:05完了 | run一致; completed, failure=false; delivery unknown | 当日全発火の網羅性は未確認。 |
+| `6b05ba93e590819189c44d2e0b766710` | enabled / active; daily 09:00,15:00,21:00; 12/04 09:00 | `2f77fa2d-afb8-8331-957c-673c935fb082`; 12/03 21:00予定・20:55:15開始・20:57:31完了 | run一致; completed, failure=false; delivery unknown | 当日全発火の網羅性は未確認。 |
+| `6b05900f418481918dd2d08bec65ef5a` | enabled / active; hourly at :45; 12/04 07:45 | `e1a912c5-daac-8327-bbb9-bccc28bb562a`; 12/04 06:45予定・06:41:53開始・06:44:10完了 | run一致; completed, failure=false; delivery unknown | latest resultは当該runと一致。 |
+
+観測時点で6件active/enabled、1件finished/disabled。12/04日のlatest-run metadataがあるのはJ2とJ7の2 IDであり、全run履歴・当日全発火ではない。receipt、宛先accepted/rejected/applied event、settings/change audit、同一業務/idempotency keyによる独立重複照合、復旧記録は未取得。「completed」や`failure=false`を配信・業務成功・受領と読み替えない。7日安定は未認定。
+
+閉じる取得物：既存7 IDごとの全run履歴と結果、各delivery receipt、settings audit（actor/time/before-after）、宛先側eventおよび同一業務key監査を管理者・配信custodian・宛先custodianからread-onlyで得ること。ジョブ設定・状態・周期・queueに手を加えない。
