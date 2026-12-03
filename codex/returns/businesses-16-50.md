@@ -3837,3 +3837,65 @@ HQ200のB16参照はP203、HQ201はP204。構築201はP203、構築202はP204。
 STOP/HOLD50維持。判定変更・PASS格上げなし。対外送信・投稿・応募・納品なし。job変更・新設・再有効化・実行・再送なし。
 
 **やりのこしたことは？** B20/B35/B44/B41/B45のcurrent row/key・named owner/claim locatorと、それぞれの必要原票を正規custodianから取得し、同一keyで照合すること。特にB20 production writer/append audit、B35/B44のintake I/O/receipt、B41/B45の状態決定と移管acceptanceは未取得。P205はHQ201・構築202 cutoff後。
+
+## 2026-12-03 UTC — 本部巡回207（HQ201・構築202反映／特別5件の再確認）
+
+### 開始時の実測・fetch cutoff
+
+作業開始時に`git ls-remote origin`を実行し、成功した。実測値は下表。`git fetch origin refs/heads/feat/initial-handover-index:refs/remotes/origin/feat/initial-handover-index refs/heads/codex/build-out:refs/remotes/origin/codex/build-out refs/heads/codex/hq-return:refs/remotes/origin/codex/hq-return refs/heads/codex/businesses-16-50-return:refs/remotes/origin/codex/businesses-16-50-return`も成功し、HQと自部門refはそのSHAのまま、build-outは実測tipまで取得した。
+
+| branch | 開始時実測SHA |
+|---|---|
+| `main` / `HEAD` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `codex/hq-return` | `ef5c236207f5a0bd0706f0d7de3da65d87f73311` |
+| `codex/build-out` | `1c00052f4b7b4a13c1c27d6f57ae9f27e3a86714` |
+| `codex/businesses-16-50-return` | `f3f4ef1ca45baf2f329622c7907719edc4d8c5c7` |
+| `codex/businesses-1-15-return` | `b65c480abb3ed50842912d1dde9b1b44c7c7e079` |
+| `codex/businesses-51-100-return` | `8e24410fe117bee3dabab002818b0bd30f52297a` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `codex/commercial-return` | `1fd8521a9777d76986aa8ee7a61c3644834fc76f` |
+| `codex/core-return` | `76b6110eee9f7903aca098966184704793155bfe` |
+
+本部指示の返却先表記`codex/business-16-50`に一致するrefはなく、実在する自部門ref `codex/businesses-16-50-return` を更新対象とした。P205/P206の完了記録後の先端としてP206 `f3f4ef1…`を実読基点にした。
+
+本部の13:53時点の観測では構築203が未着とされた。今回の開始時`ls-remote`ではbuild-out tipがすでに`1c00052…`まで進んでいたが、指定 cutoff に従い、内容確認と反映の上限を構築202 `e02a60fb0325a6605e044baa8432a33b98d34952` とした。P203の本文は読んでいない。HQ202は開始時のHQ tipがHQ201 `ef5c236…`であり、未着・未送信として扱い、対象外とした。SHAやcommit subjectだけでは未読本文の内容を判断しない。
+
+### HQ201と構築202の実読範囲・cutoff
+
+| 資料 | 実読した文書・blob | B16に関するcutoffと限界 |
+|---|---|---|
+| HQ201 `codex/hq-return@ef5c236207f5a0bd0706f0d7de3da65d87f73311` | `codex/returns/hq.md` — `ed61fe4eacce933f9f5a418877867e04fef1d0bd`。巡回201節を実読。 | HQ201の文書照合cutoffはB16 P204 `77668c59514d0d53c759a3662a2cc267d41f3d0a`（返却blob `96d7652ff34e22103c8dff2c5982a45e6519e312`）。今回のP206 `f3f4ef1…`および本追記P207は後続で、HQ検証済みではない。HQはGit返却本文・path/blob・cutoffを確認したもので、B20等の業務原票を独立取得した検証ではない。 |
+| 構築202 `codex/build-out@e02a60fb0325a6605e044baa8432a33b98d34952` | `codex/returns/build-out/FINAL-v2.md` — `4620c43fbd4b70c0ab50569c74adb4d7a231816d`。巡回202の集約節を実読。 | 構築202はB16 P204 `77668c…` / blob `96d765…`を収載。P206 `f3f4ef1…`とP207は202のcutoff後。構築集約の文書照合も、現行row/key・named owner/claim等の業務原票取得を意味しない。 |
+
+HQ201の他部門cutoffは、B1–15 P204、B51–100 P204、商業P206、CORE P206、構築P201。構築202のcutoffは、B1–15/B16–50/B51–100 P204、商業/CORE P206。今回のP206以降をどちらも検証済みまたは集約済みとは扱わない。
+
+構築203は、本部の13:53観測では未着と報告された。今回の開始時にはbuild-outがP203と思われる後続refへ進んでいたが、指示どおりその本文を読まず、本巡回の反映範囲にも含めなかった。HQ202は今回の開始時にもrefがなく、未着・未読である。
+
+### Drive原典の読み取り専用再確認
+
+Driveの読み取り専用検索・取得で、16–50 master v79、HQ master delta v42、51–100 audit overlay v81、CORE master v34を確認した。v79本文のB20/B35/B44/B41/B45完全コード検索は全件0件だった。HQ v42にはB20/B35/B44への言及、CORE v34にはB20/B35/B44への言及、overlay v81にはB44への言及が見つかったが、これらはmaster/indexの言及であり、対象事業の「現在有効な」原票と同じrow/keyに結び付く確認ではない。検索対象文書内の語句の有無であり、Drive全体に原票がないとの証明ではない。HQ v42/CORE v34の言及にowner/claim/row-keyという語が出ても、現行性・named owner/claimの実名・正規current row locatorを独立照合できなかった。B41/B45は確認したv42/v81/v34の本文検索でコードに一致する記載を得られなかったが、これも不存在証明ではない。
+
+B20の「事業20 待ち日数ネイティブ検収 v76」は開いて確認した。これは匿名・非本番のQA資料で、本番変更をしていないテスト記録である。production writer、現行本番row/key、実名owner/claim、本番append監査の証拠にはしない。事業進捗ダッシュボードの該当タブも確認したが、特別5件の現行row/keyを示す業務台帳として同定できなかった。B35/B44/B41/B45のコード検索は、無関係なフォルダ・汎用ファイル等を含み、該当事業のcurrent row/keyやclaimを確定できる結果ではなかった。検索タイトルや更新日だけで現況を推定していない。
+
+公開返却には、Driveの内部file ID/URL、セル値、実名、顧客情報、個人情報、案件値、認証情報を記載しない。確認したのは原典候補の所在・版・検索結果の範囲までであり、一次業務行や現claimの値は未取得として維持する。
+
+### 特別5件：未取得項目と次に必要な証跡・取得経路
+
+以下の「持ち主」は取得依頼先として必要な役割名であり、実名・現任者を確認した意味ではない。依頼文は送信していない。
+
+| 事業 | 確認できた範囲 | 未取得の原票・閉鎖条件 | 次に求める持ち主と経路 |
+|---|---|---|---|
+| B20 | v42/CORE index上にB20関連の記述がある。v76は匿名・非本番QAであることを確認。 | 正規current row ID/event key・更新日時・claim locator・named owner/claim。実稼働writerのrepo/ref/path/commit・配備版・実行主体・API/tab/range/guard。該当keyの本番append/update監査ID・時刻・結果。 | 正規status/claim台帳custodianから現行row/keyと登録owner/claim locatorを取得。登録ownerまたはwriter/配備custodianから稼働版・権限・実行記録を取得し、Sheets監査custodianのappend/update logを同じkeyで照合する。v76では代用しない。 |
+| B35 | HQ v42/CORE indexの検索でB35関連記述を確認したが、current rowの確認には至らず。 | B35固有current row/event key・更新時刻・named owner/claim locator。正規受付request/input・schema版・処理output/destination・receipt ID/時刻、retry/correction/cancel/受入結果。 | 正規claim台帳custodianからB35固有locatorと登録ownerを取得。そのownerが示す受付/配信system custodianから、同一keyのinput・output・receipt・再処理履歴を取得して照合する。 |
+| B44 | HQ v42/CORE v34/overlay v81にB44関連の検索記載があるが、正規current rowや受付証跡としては未照合。 | B44固有current row/event key・更新時刻・named owner/claim locator。受付request/input・schema版・output/destination・receipt ID/時刻・訂正/再処理・受入結果。 | 正規claim台帳custodianからB44固有locator・登録ownerを別途取得し、B44受付/配信system custodianから同一keyの入出力・receipt・履歴を取得する。B35の記録を流用しない。 |
+| B41 | 今回読んだマスター/overlayにB41現行原票を特定できる一致記載なし。 | current status/claim row/key・更新日時・登録owner。終了/脱落/継続を決めた権限者のdecision ID/date/criteria/reason、根拠原票、正式通知/履歴。移管を主張する場合は送出claim・受入claim・acceptance/receipt。 | 正規status/claim台帳custodianからB41 locatorと登録ownerを取得。decision IDを持つ権限者または決裁記録custodianから決定・根拠・通知履歴を得て、移管記録custodianの送出/受入証跡を同一keyで突合する。 |
+| B45 | 今回読んだマスター/overlayにB45現行原票を特定できる一致記載なし。 | B45固有current status/claim row/key・更新日時・登録owner。終了/脱落/継続のdecision ID/date/criteria/reasonと根拠・通知履歴。移管時のB45固有送出claim・受入claim・receipt。 | 正規台帳custodianからB45 locatorと登録ownerを取得。B45の決裁記録custodianから判断原票を、移管記録custodianからB45同一keyの送受信・受領証跡を取得する。B41で代用しない。 |
+
+**状態判定**：5件すべてcurrent row/keyと実名owner/claimは未確認。B20 production writer/append監査、B35/B44受付I/O/receipt、B41/B45の終了・脱落判定原票と移管acceptanceは未取得。終了・脱落・移行・完了の判定は変更しない。
+
+### 境界・未着・残件
+
+STOP・HOLD50を維持。対外送信・応募・投稿・納品・本番書込みなし。判定変更・PASS格上げなし。job変更・新規作成・再有効化・実行・再送なし。HQ202は未着・未読。構築203は本部13:53観測では未着であり、今回の開始時実測では後続refが現れたものの本文未読・本巡回の反映範囲外。構築202までを実読範囲とした。
+
+**やりのこしたことは？** B20/B35/B44/B41/B45のcurrent row/key・named owner/claimを、正規台帳custodianから実名と出典 locator付きで取得すること。B20 writer/本番append監査、B35/B44受付I/O/receipt、B41/B45の現行判断・通知・移管acceptanceを各事業の同一keyで照合すること。HQ202は未着、構築203本文は未読で次巡回対象。以上を取得・照合するまで各項目は未完了。
