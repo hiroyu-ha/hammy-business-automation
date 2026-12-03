@@ -3159,3 +3159,7 @@ HQ203の独立検証cutoffはB1 P209、B16 P209、B51 P208、商業P211、CORE P
 ### 読了後ref再測定（2026-12-03 14:49 JST、SHA-only）
 
 実読cutoff後の`git ls-remote --heads origin`でB16–50 `79c1e872c134cead56ef98682ed9e55c8d2f628f`、B51–100 `d7f02e20e789d60bdd1e1313d2b20df168cf86b0`を観測。どちらも開始時に実読した先端より後のrefで、fetch・本文読了はしていない。巡回番号、内容、HQ検証状態は推測せず、巡回206集約へ後付けしない。その他の対象tipとbuild-out開始tipは不変。
+
+### 追補ref再測定（2026-12-03 14:50 JST、SHA-only）
+
+push後のref再測定で、事業1–15が開始時のP210 `88e1421a51d80ebbf12642fd0f5f4a6f4d742a9b`から`a34dcc877078d75cf4fdec71e226948cd6a2f3a2`へ前進していた。新tipは未fetch・未読であり、巡回206集約には含めない。その他のsource tipは14:49測定と同じ。build-outのpush先端は追補後に再確認する。

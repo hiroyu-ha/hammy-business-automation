@@ -2079,3 +2079,5 @@ HQ/部門資料は文書参照と自己報告の記録。現claim、個別原票
 P205集約commitは`f099828c693d1b37b2ea0b5a67289c1f948389f6`（P204の子、`Aggregate patrol 205 source returns`）。後着ref記録`41e098d69fdc1c60be4af7020da104b20dce9903`はf099の子。P205の未着状態は当時のcutoffとして保ち、現在のB51 tipはP210へ更新する。HQ203 cutoffを越えるB51 P210・CORE P213等をHQ検証済み扱いしない。判定は02/19 PASS、他18項目本体どおり。STOP/HOLD50維持。
 
 巡回206の本文読了後14:49 JSTの再測定で、B16–50 `79c1e872c134cead56ef98682ed9e55c8d2f628f`、B51–100 `d7f02e20e789d60bdd1e1313d2b20df168cf86b0`へ前進を観測。両refはSHA-only、未fetch/未読、巡回206 cutoff外。巡回・本文・HQ検証状態を推定しない。
+
+push後14:50 JSTにB1–15 `a34dcc877078d75cf4fdec71e226948cd6a2f3a2`を追加観測。SHA-only、未fetch/未読、巡回206 cutoff外。既存のP210実読範囲に後付けしない。
