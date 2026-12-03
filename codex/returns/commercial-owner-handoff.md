@@ -2146,3 +2146,18 @@ Build P229 `3567e863480a77e36f5b47400601a21386ecfa9d` FINAL-v2 blob `c85cb520c8e
 - 3項目の原票取得と本部照合。
 - P210不一致の訂正根拠または独立時点差原典の取得。
 - P246のHQ検証とBuild230完了画面状態の確認。
+
+## 巡回248追記 — P246検証状態と原票取得
+
+P247完了SHA `2f1d428828b9230b0542a282f987c7ef4922ade2`は開始時refに一致。HQ238本文 `24ea9822516ef02023d284de68b3da77d96c516a`（hq.md blob `a8e89dae3ef0b946de67de3002e60bdb161e2b5c`）はP246のrefを記録する一方、商業文書本文/path/blobを未読としている。したがってP246はHQの独立検証未成立。HQ tip `5abd6cf86ec765a879f510a8aa6b8c7f0bff57ac`は後続注記。
+
+Build231 `9f4ecf3e493002e8c07d7f918390f475b69fa603` FINAL-v2 blob `4b97be81e63a1e2f92cb789d6aeaa59e10cf3009`は商業P246の3返却文書を集約cutoffとして記載。Build231はP247を収載せず、P246の文書集約をHQ検証に読み替えない。P230完了画面は本部提示により確認済み（21:34:06 JST、Git author時刻とは区別）。
+
+tracker/custodian登録・ACL、実担当assignment/claim、公式照合日field・最新確定eventは未取得。必要原票、所管役割、承認済みread-only取得経路と本部照合はexecutionの巡回248表を参照。P210 cutoff不一致は訂正要・未解消。照会文送信なし、STOP・HOLD50維持、対外送信・判定変更・PASS格上げなし。
+
+### やりのこしたことは？
+
+- 上記3項目の原票取得と本部照合。
+- P210不一致の訂正根拠・時点差原典と訂正要否。
+- HQによるP246独立検証、Build231 cutoff後のP247集約。
+- 進行中レーンの未読本文/完了状態確認。B51 P257相当はGit ref存在のみで本文未読。

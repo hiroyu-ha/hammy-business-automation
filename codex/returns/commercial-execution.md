@@ -4202,3 +4202,45 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 - P210 cutoff不一致の訂正commitまたは独立時点差原典の取得と訂正要否確定。
 - HQ P237 cutoff後となるP246のHQ独立検証。
 - Build230の画面上の完了状態・時刻の確認（GitのP230集約commitと区別）。
+
+## 巡回248 — HQ238検証・Build231集約のcutoff照合
+
+### P247完了先端と開始時ref
+
+開始時`git ls-remote`で測定後に全origin refをfetch。commercial `2f1d428828b9230b0542a282f987c7ef4922ade2`は本部提示のP247完了SHAと一致（提示完了時刻21:43:07 JST、Git author時刻21:42:58+09:00）。先端commit parentはP246 `ba150b87af89a35f0a95d370e17f3f0a8e8ef164`、subject `Record patrol 247 cutoff and tracker evidence status`。P247の3返却blob: execution `40f7ff9d5e166d62571564208fff5a9bf7109e96`; handoff `fcdb0875bed67752ad4b3548ad47b19b43ea505a`; division `a6f10588126bed1422165bd5ae8978f56d20789e`。
+
+開始時refはcommercial `2f1d428828b9230b0542a282f987c7ef4922ade2`; HQ `5abd6cf86ec765a879f510a8aa6b8c7f0bff57ac`; Build `9f4ecf3e493002e8c07d7f918390f475b69fa603`; feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`; B1 `781b2b8015d9d007e6e03610a77c5943ab98d6f0`; B16 `047c1c96dc5c4d0497baff24912e675d3f39697f`; B51 alternative `17997f2331afffcc54f1957651dcd9815a90105e`; CORE `18bcb319d9478849fb5355f0d44b2cbb26105e17`。
+
+### HQ238：P246の独立検証状態
+
+HQ238検証本文はcommit `24ea9822516ef02023d284de68b3da77d96c516a`（`codex/returns/hq.md` blob `a8e89dae3ef0b946de67de3002e60bdb161e2b5c`）。指定HQ tip `5abd6cf86ec765a879f510a8aa6b8c7f0bff57ac`は本文commitの後続ref記録（同path blob `527957a27a77e6db28a992d7ac12ce276a376c6f`）。HQ238本文のP246行はref tip `ba150b87…`を確認しつつ、商業3文書の本文/path/blobは「未読」とし、画面のLoading状態を理由に独立照合対象から外している。したがってP246は**HQ238で独立検証されていない**。P246がBuild231に収載されていることをHQ独立検証に読み替えない。
+
+### Build231とP246/P247の関係
+
+Build231 commit `9f4ecf3e493002e8c07d7f918390f475b69fa603`（parent Build230 `076642da9e60d279407249b4c37e6915a8af22a6`、Git author時刻21:44:08+09:00）を実読。本部提示完了時刻21:44:15 JSTとは区別。5更新path/blob: FINAL-v2 `4b97be81e63a1e2f92cb789d6aeaa59e10cf3009`; checklist `f6e89e649a3ef3a97694b3c8a3d24893a52daf5c`; jobs dossier `45aa0412ee053e6518f0421030e9f3431e803878`; session registry `047414376e1a89f1ad4f8b9f9e33d28a25229920`; stability ledger `5b1297295f98ce0019c2ff145e68ba30bfbe3411`。
+
+Build231 FINAL-v2のcutoff行にはHQ P237、商業P246が含まれ、商業P246の3 path/blobはexecution `5ace4b2b979438c8a3b23bf8604857922efe3d9e`; handoff `642a0e1ac5c0fad021e1bdfb44b3ac19a0b1df73`; division `edea3d43f316b809ddd4a2c9bf5e29fde928937e`。よってP246はBuild231の文書集約に含まれるが、Build側記載はHQ238の独立検証ではない。現在のP247先端はBuild231の商業cutoff P246より後で、P247は未集約・未検証。Build231の対象先端はHQ P237であってHQ P238ではない。
+
+P247終了時のユーザー提示画面確認によれば、Build230集約`076642da9e60d279407249b4c37e6915a8af22a6`は21:34:06 JSTに完了表示を確認済み。この画面確認で前回の残件を解消として記録する（Git author時刻21:33:58+09:00とは別記録）。
+
+### 後続の実行中ラウンドと到着区分
+
+開始時refと先端commit subjectを確認。HQ tipはP238 post-cutoff noteで、P239検証refは未到着。Build tipはP231集約で、P232集約refは未到着。B1 tip subjectは`Record late patrol 230 aggregate review`でありP251返却本文とは確認できず、B16 tip subjectは`Record patrol 241 cutoff and source status`でP242は未到着。CORE tip subjectは`Record patrol 251 HQ237 and build230 review`でP252は未到着。B51代替tip `17997f2331afffcc54f1957651dcd9815a90105e`のsubjectは`Add minimal patrol 257 return`でP257相当のrefは存在するが、本文は本巡回の対象外として未読、画面完了・最終内容も未確認。従ってB51はGit ref不存在とはせず、作業中/完了状態未確認として保留する。すべての未読文書を検証済み・完了とみなさない。
+
+### tracker・実担当・最新照合日
+
+正規tracker/custodian登録とACL、実担当の有効assignment/claim、公式照合日field定義と最新確定audit eventは未取得。本部照合も未実施。必要原票は正規登録ID・scope/期間・schemaと有効custodian/ACL、期間付きassignmentとclaim受諾・根拠履歴、公式date fieldの意味/timezone/scopeと最新確定reconciliation event。取得責任はtracker登録管理者、ACL/責任台帳管理者、assignment台帳管理者、field権限者・audit-log管理者。承認済みread-onlyで各原票を取得し、本部が識別子・scope・期間・権限・claim・timezone・最新eventを照合する。Drive候補Sheetの自由記述/所有者/編集時刻は代替しない。照会文は送信していない。案件値なし。
+
+### P210 cutoff不一致
+
+P210 cutoff表は**訂正要・未解消**。HQ238とBuild231の実読範囲に、訂正commit、独立した時点差の時刻付き原典、訂正要否を確定する証跡はない。訂正要否は原典待ちで確定しておらず、表・判定を変更しない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル、設定、定期job変更なし。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian、実担当assignment/claim、公式照合日のfield定義/audit event原票取得と本部照合。
+- P210 cutoff不一致の訂正commitまたは独立時点差原典を取得し、訂正要否を確定する。
+- P246はHQ238本文で未読・未検証。HQの独立検証に必要な商業3文書の読了確認。
+- P247はBuild231のcutoff後で未集約・未検証。
+- HQ239・Build232・B1 P251・B16 P242・CORE P252は開始時未着。B51 P257相当はref存在、本文と画面完了状態未確認。

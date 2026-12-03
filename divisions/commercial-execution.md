@@ -1763,3 +1763,24 @@ Build P229 `3567e863480a77e36f5b47400601a21386ecfa9d`と5更新文書を実読�
 - tracker/custodian・実担当・公式照合日の各原票と本部照合。
 - P210不一致の訂正根拠または独立時点差原典。
 - P246のHQ独立検証、およびBuild230実画面の完了状態確認。
+
+## 巡回248 — HQ238/Build231 cutoffと商業未取得事項
+
+開始時`git ls-remote`/fetchでcommercial `2f1d428828b9230b0542a282f987c7ef4922ade2`、HQ `5abd6cf86ec765a879f510a8aa6b8c7f0bff57ac`、Build `9f4ecf3e493002e8c07d7f918390f475b69fa603`を測定。P247完了SHAはcommercial先端と一致。P247返却3 blob: execution `40f7ff9d5e166d62571564208fff5a9bf7109e96`; handoff `fcdb0875bed67752ad4b3548ad47b19b43ea505a`; division `a6f10588126bed1422165bd5ae8978f56d20789e`。
+
+HQ238検証commit `24ea9822516ef02023d284de68b3da77d96c516a`（hq.md blob `a8e89dae3ef0b946de67de3002e60bdb161e2b5c`）はP246商業refを観測したが、商業本文/path/blobは未読と記録。したがってP246はHQ独立検証されていない。HQ先端`5abd6cf86ec765a879f510a8aa6b8c7f0bff57ac`は後続注記（blob `527957a27a77e6db28a992d7ac12ce276a376c6f`）。
+
+Build231 `9f4ecf3e493002e8c07d7f918390f475b69fa603`（FINAL-v2 blob `4b97be81e63a1e2f92cb789d6aeaa59e10cf3009`、parent Build230 `076642da9e60d279407249b4c37e6915a8af22a6`）を実読。Build231 cutoffはHQ P237、商業P246。P246の3返却文書は集約表に含まれるがHQ独立検証ではない。P247先端はBuild231 cutoff後。Build230完了画面は本部提示の確認（21:34:06 JST）を記録し、Git時刻21:33:58+09:00と区別する。
+
+開始時点でHQ239、Build232、B1 P251、B16 P242、CORE P252の各指定ラウンドはremote tipのsubject/refに見当たらず、未着・未読として扱う。B51代替tip `17997f2331afffcc54f1957651dcd9815a90105e`は`Add minimal patrol 257 return` subjectのrefが存在するものの本文未読・完了画面未確認。したがってrefの有無と業務上の完了判定を分ける。
+
+正規tracker/custodian原票、実担当assignment/claim、公式照合日field・最新確定eventは未取得。本部照合未実施。取得物はsystem-of-record登録とACL/責任記録、期間/scope付きassignment/claim履歴、date-field定義/timezone/scopeと監査event。持ち主役割はtracker登録、ACL/責任台帳、assignment台帳、field権限/audit-log各管理者。承認済みread-only経路で取得し、本部が登録・権限・期間・claim・timezone・最新eventを照合する。
+
+P210 cutoff不一致は訂正要・未解消。訂正commit、時点差原典、訂正要否証拠なし。STOP・HOLD50維持、対外送信・判定変更・PASS格上げなし。
+
+### やりのこしたことは？
+
+- tracker/custodian、実担当、公式照合日の原票取得と本部照合。
+- P210 cutoff不一致の根拠・訂正要否。
+- P246のHQ独立検証。P247はBuild231 cutoff後。
+- 未着ラウンドの後着確認とB51 P257相当の本文/完了確認。
