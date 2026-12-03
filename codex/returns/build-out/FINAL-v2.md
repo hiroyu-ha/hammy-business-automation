@@ -5280,3 +5280,13 @@ clarify項目4の公開返却は本文に「不足なし」に相当する確認
 P210訂正原典、現owner/claimと業務原票、事業51–100元レーン本文およびitem08/B73原典、Windows原票11群/CMD1020 ACK、7 job receipt/設定監査/独立重複照合、商業tracker正規所在と最新照合日、clarify項目4訂正/private全ref inventory、7日連続安定記録が未取得・未認定。必要な情報源は上記の各正規custodian/管理者が持つ承認済みread-only原本/export。
 
 コミット準備中の追加`git ls-remote origin`では事業16–50が開始時P261 `2288cfd2bae9197f01bc4937028282ad61142db5`から`ed7e0b313a4c681ebc937fda36e797539dd27511`、COREが開始時P269 `f9403871f20db96c4ce3f4db3a5dc47b31964011`から`e921cc2c59dd1bd546e54c99bcfd877528043c8a`へ前進。これらはSHA-onlyで追加fetch・本文/path/blob未読、今回cutoff外・未検証・未集約。Build/HQ/B1/B51代替/clarify/商業/featは当該再測定で不変。商業の後着 `cc7a19371f8d61861c89ceaedd6185dbc2021947`も引き続き未読・未検証。
+
+
+## 巡回251 集約（2026-12-04 JST）
+
+前任P250 `94f2ba483d0a65d616f8075d8c06fcd402e4d33e`（2026-12-04 02:10:22 JST）の完了本文と先端を照合し、一致を確認した。開始時refはHQ P258 `e089580ecee8b37279c644ba7192eef6ecc0c85b`、事業1–15 P266 `95f3f147de339c8496f28c7c00c2455dd56ea526`、事業16–50 P262 `ed7e0b313a4c681ebc937fda36e797539dd27511`、事業51–100代替P276 `ba889507a9bf6ed7fe44d17a2ddaf93280ddc5d6`、商業P266 `cc7a19371f8d61861c89ceaedd6185dbc2021947`、CORE P270 `e921cc2c59dd1bd546e54c99bcfd877528043c8a`。B51代替は作業中にP277 `187c7bab44d0eba652d10244353c4211174bd85f`へ進み、別cutoffでfetch・実読した。path/blobと未取得一覧は[`patrol-251.md`](patrol-251.md)。
+
+今回実読した差分にセレブリックス関連の新規作業記載は見つからなかった（読了差分に限る）。P210 cutoff表は訂正要・未解消、clarify項目4の矛盾も未解消。業務原票・現owner/claim、B51元レーン/B73・item08原典、Windows原票11群/CMD1020 ACK、7 job receipt/audit/重複照合、商業tracker最新照合日、7日安定は未取得・未認定。判定変更0、PASS格上げ0。本体checklist、job、モデル、設定に変更なし。STOP/HOLD50維持、対外送信なし。
+
+
+P251実読後・コミット前の`ls-remote`でHQ `e089580ecee8b37279c644ba7192eef6ecc0c85b`→`41fd3de65977160ba73f94bd5a7321c7032d2052`、B1 `95f3f147de339c8496f28c7c00c2455dd56ea526`→`88b89c608fe9c25aa29f03017b2e770e3b2ff245`、B16 `ed7e0b313a4c681ebc937fda36e797539dd27511`→`d2792f374ef74ebf29a870255e5d6b4916222fb7`、商業 `cc7a19371f8d61861c89ceaedd6185dbc2021947`→`12471a5bffb996eab432ed9451d5de1a090657c9`、CORE `e921cc2c59dd1bd546e54c99bcfd877528043c8a`→`c3385500e0e5985a0ef7d6fc0dd05cd576cc8b44`をSHA-onlyで確認。これら後測定tipは未fetch・本文/path/blob未読、今回cutoff外・未検証・未集約。B51代替P277とBuild/clarify/featは不変。詳細は`patrol-251.md`。

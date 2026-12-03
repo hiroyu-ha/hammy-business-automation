@@ -1651,3 +1651,8 @@ HQ/部門Git返却とBuild P239/P240本文を読んだが、既存7 jobの管理
 今回の対象はGit文書とref/tree/blobの読了で、既存7 jobの管理画面/API、各IDのstatus/schedule、run history、delivery receipt、settings audit、宛先eventは観測していない。状態・周期・最新結果・発火・配信・重複に実測値を加えず、未観測を「発火なし」「成功」「重複なし」と解釈しない。jobの新規作成・再有効化・改名・変更・手動実行・再送なし。
 
 閉じるために必要なread-only取得物は既存7 IDごとのmanagement detail（enabled/status・schedule）、run history（run ID・予定/開始/終了時刻・status/result・stable business key）、delivery detail（receipt ID・宛先accepted/rejected event）、settings audit（actor・時刻・変更前後）、同じbusiness/idempotency keyで結べる宛先event audit。独立した重複照合・7日連続安定は未取得・未認定。
+
+
+## 巡回251 — 既存7 jobの新規実測なし
+
+今回読了したのはGit上のHQ/部門返却とpath/blobであり、既存7 jobの管理画面/API、各IDのstatus/schedule、全run history、delivery receipt、settings audit、宛先eventは観測していない。状態・周期・最新結果・当日発火・配信・重複を補記せず、未観測を成功/未発火/重複なしと解釈しない。作成・再有効化・改名・変更・手動実行・再送なし。閉じる取得物は既存7 IDごとのstatus/schedule、全run（run ID・時刻・result・business key）、delivery receipt/宛先accepted-rejected event、settings audit、同一keyによる宛先event audit。receipt・設定監査・独立重複照合は未取得。

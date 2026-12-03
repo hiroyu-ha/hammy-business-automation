@@ -3062,3 +3062,13 @@ HQ P258の文書検証ではBuild P249とその追記5文書を後着別cutoff�
 読了後の`git ls-remote origin`では商業refが開始時P265 `741b9cf43e1c9f44ba2feff1d7bc0e24e6dac502`から`cc7a19371f8d61861c89ceaedd6185dbc2021947`へ前進。他のBuild/HQ/B1/B16/B51/CORE/clarify/featは開始値不変。商業の後着SHAは追加fetch・本文/path/blob未読で、今回未検証・未集約。巡回番号や完了状態は付与しない。
 
 コミット準備中の再測定ではB16 ref `2288cfd2bae9197f01bc4937028282ad61142db5`→`ed7e0b313a4c681ebc937fda36e797539dd27511`、CORE `f9403871f20db96c4ce3f4db3a5dc47b31964011`→`e921cc2c59dd1bd546e54c99bcfd877528043c8a`へ前進。新先端はSHA-onlyで未fetch・未読・cutoff外。Build/HQ/B1/B51/clarify/commercial/featは前回測定から不変。商業 `cc7a19371f8d61861c89ceaedd6185dbc2021947`も未読。
+
+
+## 巡回251 集約出典・cutoff（2026-12-04 JST）
+
+P250完了本文/先端 `94f2ba483d0a65d616f8075d8c06fcd402e4d33e` を照合し一致。開始時`git ls-remote`後に実測SHAからfetchした。HQ P258 `e089580ecee8b37279c644ba7192eef6ecc0c85b` / `codex/returns/hq.md` blob `beeacee4e83c549d01236af76f023331a163ce19`、B1 P266 `95f3f147de339c8496f28c7c00c2455dd56ea526` / `businesses-1-15.md` blob `b8e8714c7a3544753630266c29eac31c8a9257bd`、B16 P262 `ed7e0b313a4c681ebc937fda36e797539dd27511` / `businesses-16-50.md` blob `650f6c11c46701841dfa57eec9830af37a6403a0`、B51代替P276 `ba889507a9bf6ed7fe44d17a2ddaf93280ddc5d6` / `businesses-51-100-patrol276.md` blob `f4284319fa02d1a896c17db46a8d7c627342b2c3`、商業P266 `cc7a19371f8d61861c89ceaedd6185dbc2021947` / execution `5f9a092109039c9a061233c1990a4dc65419298d`, handoff `d1b3ad6ee7188d09759b813383cca9e0f9ad0b45`, division `29e743d22bb83e90561370b4a38b6244862f7dc1`、CORE P270 `e921cc2c59dd1bd546e54c99bcfd877528043c8a` / `core.md` blob `350c7edb80c17264454969b4db64d9a6ac4e4063`を実読。
+
+開始後にB51代替P277 `187c7bab44d0eba652d10244353c4211174bd85f`（parent P276）をfetchし、`codex/returns/businesses-51-100-patrol277.md` blob `8d2e3f2231bcfd3d5227763ad311ae9a7a350f3f`を別cutoffで実読した。最終ref再測定では他対象の先端は不変。P210訂正要・未解消、clarify項目4矛盾未解消、判定変更0/PASS格上げ0、STOP/HOLD50維持、job/モデル/設定変更なし、対外送信なし。job画面未観測のため安定未認定。今回の差分にセレブリックス関連の新規作業記載なし。詳細は`codex/returns/build-out/patrol-251.md`。
+
+
+実読後・コミット前の`git ls-remote`でref再前進をSHA-only観測。HQ `e089580ecee8b37279c644ba7192eef6ecc0c85b`→`41fd3de65977160ba73f94bd5a7321c7032d2052`、B1 `95f3f147de339c8496f28c7c00c2455dd56ea526`→`88b89c608fe9c25aa29f03017b2e770e3b2ff245`、B16 `ed7e0b313a4c681ebc937fda36e797539dd27511`→`d2792f374ef74ebf29a870255e5d6b4916222fb7`、商業`cc7a19371f8d61861c89ceaedd6185dbc2021947`→`12471a5bffb996eab432ed9451d5de1a090657c9`、CORE `e921cc2c59dd1bd546e54c99bcfd877528043c8a`→`c3385500e0e5985a0ef7d6fc0dd05cd576cc8b44`。各後測定tipは未fetch・本文未読・未検証・今回未集約。B51代替P277 `187c7bab44d0eba652d10244353c4211174bd85f`、Build P250、clarify、featは不変。次回cutoffで本文照合する。

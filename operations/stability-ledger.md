@@ -1653,3 +1653,19 @@ HQ/部門/BuildのGit文書を実読したが、既存7 jobの運用画面/API�
 | 7日連続安定 | 未認定 |
 
 未観測は発火なし・成功・重複なしを意味しない。閉じる情報源は既存7 job ID別のstatus/schedule・run history・delivery receipt・settings audit・宛先event audit。STOP/HOLD50維持、job操作なし。
+
+
+## 2026-12-04 JST — 巡回251の観測境界
+
+今回確認したのはGit文書・ref/path/blobであり、job管理画面/APIやWindows実機運用面ではない。既存7 job IDのstatus/schedule再確認、当日発火/run結果、delivery receipt/宛先event、独立重複照合、復旧eventはすべて未観測。未観測は発火なし・配信成功・重複なしを意味しない。後埋め・先埋めなし。
+
+| 観測項目 | 巡回251 |
+|---|---|
+| 既存7 IDのstatus/schedule | 未観測 |
+| 当日発火/run結果 | 未観測 |
+| receipt/宛先event | 未観測 |
+| 独立重複照合 | 未観測 |
+| 復旧event | 未観測 |
+| 7日連続安定 | 未認定 |
+
+閉じる情報源は既存7 job IDごとの管理画面/API detail・schedule・全run履歴・delivery receipt・settings audit・同一business/idempotency keyの宛先event audit。STOP/HOLD50維持、job操作なし。

@@ -1062,3 +1062,11 @@ P249本文読了後の再測定でHQ、事業1–15、事業16–50、事業51�
 20項目の提案判定は現行本体へ同期して据置き。変更0、PASS格上げ0。本体 `acceptance/checklist-20.md` は編集しない。P210不一致は訂正要・未解消、訂正原典未取得、時点差解消とも認定しない。STOP/HOLD50維持。業務原票・現owner/claim、B51元レーン、Windows11群/CMD1020 ACK、7 job receipt/監査/宛先重複照合、商業tracker最新照合日、clarify項目4訂正/private全ref inventory、7日安定は未取得・未認定。閉じる情報源はFINAL-v2巡回250節。
 
 コミット準備中にB16・COREのrefがさらに前進（B16 `ed7e0b313a4c681ebc937fda36e797539dd27511`、CORE `e921cc2c59dd1bd546e54c99bcfd877528043c8a`）した。両SHAは未fetch・本文未読で今回cutoff外。商業後着 `cc7a19371f8d61861c89ceaedd6185dbc2021947`も未読。詳細はFINAL-v2巡回250節。判定据置き。
+
+
+## 巡回251同期（本体判定据置）
+
+現行本体参照 `feat/initial-handover-index` @ `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`（`acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`）。提案判定は現行本体に同期して据置き。変更0、PASS格上げ0。本体は編集しない。P210不一致は訂正要・未解消、clarify項目4矛盾も未解消。STOP/HOLD50維持。詳細なcutoff・未取得は[`patrol-251.md`](patrol-251.md)とFINAL-v2巡回251節に記録。
+
+
+P251後測定のHQ/B1/B16/商業/CORE前進refはSHA-onlyで未読のため、今回の提案根拠・判定へ加えていない。先端SHAとcutoffは`patrol-251.md`参照。提案据置き。
