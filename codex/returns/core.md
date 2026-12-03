@@ -7905,3 +7905,60 @@ STOP・HOLD50維持。CMD1020 `BLOCKED`。判定変更・PASS格上げなし。�
 - owner/claim権威register、既存7 jobの全履歴・receipt・監査・宛先照合・重複確認・7日安定証跡をread-onlyで取得する。
 - HQ/Buildの後続cutoffにCORE P282がどの範囲で収載されるか、本文/path/blobで別々に確認する。CORE P281を過去cutoffへ遡及させない。
 - 事業51–100通常名元レーンの権威ref/本文と原票を取得する。代替P291は元レーンの証拠ではない。
+
+## 巡回283 — Windows原票11群の受入照合継続
+
+### 巡回282本文・SHAの照合
+
+開始時に指定URLで`git ls-remote`を行い、各対象refを実測後にfetchした。`codex/core-return`先端`1dfeaa524355885aa2b153ff4cac8d5fc50fff5c`は本部報告の巡回282完了SHAと一致する。P282はparent P281 `9e56273725e6f9819ce2b0f527f60b78e67e841a`、`codex/returns/core.md` blob `761880009c250028fa8fb5e820bb7d4c20222548`。P282本文を読み、前回の完了SHA・本文の一致と、11群未取得・CMD1020 `BLOCKED`の継続を確認した。
+
+### 最新文書の実測・読了範囲
+
+| ref | 開始時実測先端 | 実読path — blob | 読了範囲・cutoff |
+|---|---|---|---|
+| `codex/core-return` | `1dfeaa524355885aa2b153ff4cac8d5fc50fff5c` | `codex/returns/core.md` — `761880009c250028fa8fb5e820bb7d4c20222548` | P282全文を実読。原票未取得、`BLOCKED`継続。|
+| `codex/hq-return` | `9ca1a245fadc67ed2667b59ca89ccfd3191b2e07` | `codex/returns/hq.md` — `049cc6f4155e8a2708ed413b5b426198b4b340ed` | HQ P268を実読。P291/P282のHQ P266記載と、HQ側で実測したP267を別cutoffとして指摘。P282はHQ文書内の後着別cutoffとして記録され、業務原票検証ではない。|
+| `codex/build-out` | `a4e1a2ba004a13d60e477cc3c9cb3f53ce8a80e7` | `codex/returns/build-out/patrol-259.md` — `2464588b15715e0674e6e3ebb275cf08f4e1d0ed` | Build P259本文を実読。source表のCORE cutoffはP281。P282はP259の集約対象に含まれない。|
+| `codex/businesses-1-15-return` | `ed85d7b41a7d92adfcb1825f050b3bd8989bfe98` | `codex/returns/businesses-1-15.md` — `01f32fab1c2b19ca632e14d0a3a1eab4ce769972` | P275から先端不変。既読範囲を参照し、業務原票の取得とは扱わない。|
+| `codex/businesses-16-50-return` | `c5185031878300ca5c3c100fcc6b57e87c01bc1c` | `codex/returns/businesses-16-50.md` — `62502f8ce2278369f7c814376bb1dd7f67553ac9` | P273本文を実読。owner/claim・業務原票・P210原典等の未取得を継続記録。|
+| `codex/businesses-51-100-return`（代替） | `8e839c45c73c75897284942e094d1562331121a5` | `codex/returns/businesses-51-100-patrol292.md` — `3f2d6d44bc17d289e831865afffe8804264a828f` | P292本文を実読。HQ P268、Build P259、P291参照を確認。元レーンref/本文・業務原票は未取得。代替laneの記録として扱う。|
+| `codex/commercial-return` | `61bcf8cb0384cf470835ef585a727733945dcc72` | `codex/returns/commercial-execution.md` — `5c252c5b314bc98c62c2e77caedf6842400b976b` | P276本文を実読。tracker/custodian/claim/公式日付・audit原票は未取得。|
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | 公開refのみ | private ref inventoryの取得・不存在確認ではない。|
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 固定ref | 変更なし。|
+
+HQ P268が記録したCORE P282は同文書の後着cutoffであり、HQ P268の主cutoff・P259のBuild cutoffへ混ぜない。Build P259はCORE P281までをsource表に記録し、P282はその後着。HQ P268の文書/path/blob読了もP282の未取得原票を補うものではない。P291とP282が記すHQ P266はHQ側の開始時実測P267と食い違う。今回も訂正原文は確認できていないため、差分は未解消の文書cutoff不一致として保持し、旧cutoffを書き換えない。
+
+### Windows原票11群とCMD1020の状態
+
+今回読んだCORE/HQ/Build/各部門返却には、新しいWindows native original、群別manifest、private bytes受領receipt、適合attestation、受領側の再hash結果は提示されていない。群01〜群11を全行未取得として維持する。SHA-256、byte size、取得UTC、run/cycle、execution ID、custodian、権限、private locatorは実資料がないため記入しない。原票受領後に群ごとにhash/size・時刻・run/cycle・execution IDを照合し、不一致・欠落・再確認不能は保留とする。
+
+CMD1020の根拠原本または適合attestation、issuer ACK/receipt、refusal execution原票およびreceiver側確認も未取得であり、`BLOCKED`を維持する。P210 cutoff不一致の訂正原典、owner/claim権威register、既存7 jobの全履歴・receipt・設定監査・宛先event・独立重複照合、7日安定証跡も未取得。本巡回で既存キュー・jobには触れていない。
+
+| 未取得項目 | 必要な証跡・持ち主の役割・取得経路 | 状態 |
+|---|---|---|
+| Windows原票群01–11 | 群別native originalと1ファイル1行manifest（SHA-256/size/取得UTC/runまたはcycle/execution ID）。各群の原本custodianまたはWindows log管理者から承認済private read-only経路で受領し、receiver verifierが再hash | 全11群未取得。新規受領なし。|
+| CMD1020 | issuerの根拠原本または適合attestation、issuer ACK/receipt、refusal execution原票とreceiver側独立照合。issuer・Windows担当・receiver verifierの権威記録を承認済read-only経路で取得 | 未取得、`BLOCKED`維持。|
+| P210 cutoff不一致 | 作表者/HQ記録管理者の訂正commit・差替原典、またはscope/ref/timezone/測定時刻を揃えた権威時点記録 | 未取得、未解消。誤記・時点差いずれとも断定しない。|
+| owner/claim | canonical owner registerとclaim受諾/失効/有効期間・対象ID履歴。register管理者/canonical custodianからread-only export | 未取得。人名・権限を推測しない。|
+| 既存7 job・7日安定 | job ID別全run/change履歴、設定監査、delivery receipt、宛先accepted/rejected/applied event、業務/idempotency key照合と連続日次記録。job管理者と配信/宛先監査custodianのread-only原記録 | 未取得。job操作・日数加算・安定認定なし。|
+| 事業51–100通常名元レーン | 元レーンの権威ref/本文と行別canonical record・owner/claim・QA/受入。元レーン管理者・事業custodianからread-only取得 | 未取得。代替P292では補えない。|
+
+STOP・HOLD50維持。CMD1020 `BLOCKED`。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。job・モデル・設定変更なし。未取得を推測で埋めず、既存キューには触れていない。顧客非公開情報、個人情報、認証情報、private bytes/locatorは返却へ追加していない。
+
+### やりのこしたことは？（巡回283）
+
+- Windows原票11群のnative original/private受領証跡/manifestを取得し、群ごとのhash・size・取得UTC・run/cycle・execution IDを独立照合する。
+- CMD1020根拠原本または適合attestation、issuer ACK/receipt、refusal原票、receiver側照合を取得する。取得までは`BLOCKED`。
+- P210 cutoff不一致の訂正原典または同条件の権威時点記録を取得し照合する。
+- owner/claim権威register、既存7 jobの全履歴・receipt・監査・宛先照合・重複確認、7日安定のread-only証跡を取得する。
+- P291/P282のHQ P266記載とHQ P267実測のcutoff不一致を、作成元の訂正本文・権威時点記録で解消する。P282とP281のcutoffは混ぜない。
+- HQ/Build後続cutoffでCORE P282がどこまで収載されたか、本文/path/blobで別々に確認する。Build P259のCORE cutoffはP281。
+- 事業51–100通常名元レーンの権威ref/本文と原票を取得する。代替P292は元レーン証拠ではない。
+
+### 事業1–15 P276の後着本文（別cutoff）
+
+作業中の再測定で事業1–15先端がP275 `ed85d7b41a7d92adfcb1825f050b3bd8989bfe98`からP276 `a053ea3c0a93ad37945aa77b75685fcb1a380104`へ進んだためfetchし、parent P275、`codex/returns/businesses-1-15.md` blob `43989fd6c3166574e71c8c0f18cfd1fb3d8a99c6`を読んだ。P276本文はP275と、その後着のHQ P267・Build P259・B16 P273・B51代替P292・商業P276・CORE P282を別cutoffとして記録する。Build P259はB1 P275を文書cutoffに収載する一方、B1 P276はその後着でありP259へ遡及しない。P276本文でもB04/B06・item08・owner/claim・receipt/QA等の業務原票は未取得、判定据置きとされる。これは作業中に到着した別cutoffのGit返却確認であり、Windows原票や業務一次記録の取得ではない。
+
+### 事業16–50 P274の後着本文（別cutoff）
+
+作業中の再測定で事業16–50先端がP273 `c5185031878300ca5c3c100fcc6b57e87c01bc1c`からP274 `2bd221bb350ad708b4ff104efbd383ba8f59d590`へ進んだためfetchし、parent P273、`codex/returns/businesses-16-50.md` blob `67ebf17faeb0f90b300fd4d6dba27782f567ce24`を実読した。P274はHQ P268とBuild P259にB16 P272が記録されていること、P273以降がそれらの既存cutoffに遡及しないことを区別し、35事業のowner/claim・業務原票・receipt等は未取得、P210未解消、Windows/CMD1020原票未取得を継続している。これは開始cutoff後の文書確認であり、Build P259やHQ P268への収載・独立検証とは扱わない。
