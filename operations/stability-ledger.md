@@ -962,3 +962,16 @@ HQ P181のGit文書検証を後着読了。新しいjob発火・run結果・rece
 - 操作: 既存jobの設定変更・新設・改名・再有効化・手動実行・再送なし。
 
 当日の単日実測であり、7日連続安定とは認定しない。過去日後埋め・未来日先埋めなし。STOP/HOLD50維持。
+
+### 2026-12-03 JST 追記 — 巡回198 read-only実測（12:17:21 JST）
+
+既存7 IDを個別read-only peekで再確認。各ID・周期・latest run ID/時刻は[`jobs-dossier.md`](../codex/returns/build-out/jobs-dossier.md)巡回198表。
+
+- 状態: 6件enabled/active、集中枠`6b0637c0d84c81918b39426079e2bdbe`はdisabled/finished。
+- 発火/結果: hourly ID`6b05b6cd1e708191a9afb52a252cdfbe`の当日latest runが`05f45f8d-2b9c-832a-9c72-93c686e38daf`（予定12:09:49 JST、開始12:07:16、完了12:11:46）。他6件のlatest runは前回P197観測から変化なし。全7件latest result ID一致、completed/failure=false、delivery unknown。
+- 結果回収: 管理metadataのみ。本文、配信receipt、宛先受領/適用/拒否は未取得。
+- 重複: 安定業務ID/idempotency keyとrecipient側ログの独立突合なし、未確認。
+- 復旧/監査: 全run履歴とsettings audit未取得。peek metadataのみから復旧の有無を判定しない。
+- 操作: 設定変更・新設・改名・再有効化・手動実行・再送なし。
+
+12/03の単日観測であり、7日連続安定とは認定しない。過去日後埋め・未来日先埋めなし。STOP/HOLD50維持。

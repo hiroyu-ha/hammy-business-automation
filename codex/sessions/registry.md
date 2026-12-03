@@ -1924,3 +1924,23 @@ HQ195のcutoff表はB1 `7e94a48…`、B16 `f3c19b4…`、B51 `d1e06cb…`、商�
 | B51–100 | `b51a93ffe03b6e883f3a05cb86c7431a0ec6b811` | `710e667baf8920f45db1996419c75e9d5f70f88c` | 未読 |
 | 商業 | `bae8dbedc29df1a5882f4fbb3c8eeb615383a39c` | `8d439e780c7dcd42f93ce42fc6b6369583b79533` | 未読 |
 | CORE | `ce5d759bb1ceb4311b63c8e0ce608b2e4bcf2556` | `b133a3f5c5fac391abac9c0b533e3b05ed14fb9f` | 未読 |
+
+## 巡回198 — 実測ref・HQ196・部門最新返却登録（2026-12-03 JST）
+
+開始時`git ls-remote`と明示fetch後の再測定値は一致。主なcutoff: build-out `2e970b32472238fb562f5155d758c03d20aa2c2b`; HQ `fd45dd3ccbbc12eb152fdbc879c0d4c1753b7764`; B1 `aa68cdad1e6e85c506a131af4fefd243dbcc3572`; B16 `1ee7dc741cf58e554a22594fb9c59424d7f9f6ba`; B51 `710e667baf8920f45db1996419c75e9d5f70f88c`; commercial `8d439e780c7dcd42f93ce42fc6b6369583b79533`; CORE `b133a3f5c5fac391abac9c0b533e3b05ed14fb9f`.
+
+| 対象 | commit / path — blob SHA | cutoff/実読所見 |
+|---|---|---|
+| HQ196 | `fd45dd3ccbbc12eb152fdbc879c0d4c1753b7764` / `codex/returns/hq.md` — `c973aed3ebfd0580a2b819d4ce0fac455e0d4cd1` | P196節全文。文書cutoffはB1 P199 `de33c39…`、B16 P200 `8c27983…`、B51 P199 `b51a93f…`、商業P201 `bae8dbe…`、CORE P201 `ce5d759…`。現行5 tipはすべてcutoff後。業務原票の検証とは扱わない。|
+| B1 P200 | `aa68cdad1e6e85c506a131af4fefd243dbcc3572` / `codex/returns/businesses-1-15.md` — `d663a37f920e2384e302860113b7156d9736fb67` | B04/B06・job/CMD1020原票未取得。|
+| B16 P201 | `1ee7dc741cf58e554a22594fb9c59424d7f9f6ba` / `codex/returns/businesses-16-50.md` — `9d041841b22eefcb1f3a63f3eb66301117529ee4` | 特別5件のrow/key・owner/claim・writer/受付/判断/移管原票未取得。|
+| B51 P200 | `710e667baf8920f45db1996419c75e9d5f70f88c` / `codex/returns/businesses-51-100-patrol200.md` — `be96cadc1db67a12cccab6f5b5705402b9661427` | B63/B86/B96/B97/B73・item08原票未取得、HOLD50。|
+| Commercial P202 | `8d439e780c7dcd42f93ce42fc6b6369583b79533` / main — `3905899de39c2a21cd1ee82171218b964d06ef85`; handoff — `7709b4bcc07a4f5eefc43f76192a82f856a412ef`; division — `4e4b440f45a03c0a6cbe2a3b2c67e1c44865fce0` | 正規tracker/current owner/公式最新照合日未取得。|
+| CORE P202 | `b133a3f5c5fac391abac9c0b533e3b05ed14fb9f` / `codex/returns/core.md` — `bd35ea21b040121604cc35891b14fffb14e3dc25` | Windows原票11群/CMD1020 ACK・全保存先検索未取得。BLOCKED。|
+| feat checklist | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / `acceptance/checklist-20.md` — `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` | 02/19 PASS、他18は現状を維持。本体非編集。|
+
+開始cutoffでの未着返却なし。HQ196は上表の過去tipを文書照合しており、今回最新部門返却は未検証と明示。HQ197/B1 P201/B51 P201/商業P203/CORE P203は開始時送信済み実行中との本部報告だが、ref/treeに返却commitは未着。B16 P202は12:14時点未送信との本部報告で、開始tipはP201のまま。未着・未送信・実行中を区別する。詳細と残件は[FINAL-v2巡回198](../returns/build-out/FINAL-v2.md)。
+
+### 巡回198後着ref cutoff（push前のread-only ls-remote）
+
+巡回198開始cutoff後、push前のref測定でHQ `869180ae8aa2079fad749dd63ede5f73fc047a4a`、事業1–15 `9cc7498f98846393faa39a41639e6cba5510bcf2`、事業51–100 `d3a9a7d5bf7ea69420af673a9cc1741173f4b7c1`、商業 `2ce8a800ccc5ce2c0543d38f2e0e001943a68f17`、CORE `22e68aeece9b011327fb78a7940f7ba5258d5de3` を観測。いずれもcutoff後の先端で本文未読・未fetchのため巡回198集約に含めない。事業16–50は `1ee7dc741cf58e554a22594fb9c59424d7f9f6ba` のまま。clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、main `a1644a1d8de6782ea75cea07f8a26602598bc80d` も変化なし。ref先端の観測はタスク完了・ACK・本文内容の証拠ではない。

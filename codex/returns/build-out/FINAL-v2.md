@@ -2596,3 +2596,89 @@ HQ195の本文には当時の構築先端がP195でP196/P197が未着と記録�
 | `codex/businesses-51-100-return` | `b51a93ffe03b6e883f3a05cb86c7431a0ec6b811` | `710e667baf8920f45db1996419c75e9d5f70f88c` | cutoff後・未fetch・未読 |
 | `codex/commercial-return` | `bae8dbedc29df1a5882f4fbb3c8eeb615383a39c` | `8d439e780c7dcd42f93ce42fc6b6369583b79533` | cutoff後・未fetch・未読 |
 | `codex/core-return` | `ce5d759bb1ceb4311b63c8e0ce608b2e4bcf2556` | `b133a3f5c5fac391abac9c0b533e3b05ed14fb9f` | cutoff後・未fetch・未読 |
+
+## 巡回198 集約（2026-12-03 JST）
+
+### 開始時実測・fetch cutoff
+
+開始時の`git ls-remote --heads origin`実測値は本部提示の12:10頃の値と一致。以下のrefを明示fetchし、fetch後の再測定で一致を確認した。全5部門とHQの先端を開始cutoffとして実読した。
+
+| branch | 開始時tip |
+|---|---|
+| `codex/build-out` | `2e970b32472238fb562f5155d758c03d20aa2c2b` |
+| `codex/hq-return` | `fd45dd3ccbbc12eb152fdbc879c0d4c1753b7764` |
+| `codex/businesses-1-15-return` | `aa68cdad1e6e85c506a131af4fefd243dbcc3572` |
+| `codex/businesses-16-50-return` | `1ee7dc741cf58e554a22594fb9c59424d7f9f6ba` |
+| `codex/businesses-51-100-return` | `710e667baf8920f45db1996419c75e9d5f70f88c` |
+| `codex/commercial-return` | `8d439e780c7dcd42f93ce42fc6b6369583b79533` |
+| `codex/core-return` | `b133a3f5c5fac391abac9c0b533e3b05ed14fb9f` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+
+### HQ196独立検証の実読とcutoff
+
+`codex/hq-return@fd45dd3ccbbc12eb152fdbc879c0d4c1753b7764`（`Record patrol 196 independent source review`）の`codex/returns/hq.md` blob `c973aed3ebfd0580a2b819d4ce0fac455e0d4cd1`、P196節を実読した。HQ196の文書cutoffは、B1 P199 `de33c393…`、B16 P200 `8c27983…`、B51 P199 `b51a93f…`、商業P201 `bae8dbe…`、CORE P201 `ce5d759…`。今回の先端は全5枝でその後に進んでいるため、今回の最新返却をHQ196検証済みとは扱わない。HQ196はbuild-out P196 `6057251…`を実読し、P197を未着と記録している。P197はその後`2e970b3…`へpush済みであり、この違いは別cutoffの記録として両立する。
+
+HQ196の照合はGit上の返却参照・path/blobの文書確認で、各部門の業務原票・Windows実機・tracker/recipientの独立確認ではない。
+
+### 部門返却の実読（commit・path・blob・確認範囲）
+
+| 部門 | 実読commitとpath — blob SHA | 文書上確認できたこと・未取得 |
+|---|---|---|
+| 事業1–15 P200 | `aa68cdad1e6e85c506a131af4fefd243dbcc3572` — `codex/returns/businesses-1-15.md` blob `d663a37f920e2384e302860113b7156d9736fb67` | P200節全文差分を実読。HQ195/B1 P198・構築P196/B1 P198・自部門P199のcutoffを区別。B04/B06の購入者・宛先・現owner/claim・注文から受領の原票、7 job履歴/settings audit/receipt/recipient照合、CMD1020全ACK/全保存先検索は未取得。今回新たな業務原票照会はなし。|
+| 事業16–50 P201 | `1ee7dc741cf58e554a22594fb9c59424d7f9f6ba` — `codex/returns/businesses-16-50.md` blob `9d041841b22eefcb1f3a63f3eb66301117529ee4` | P201全文を実読。B20の検索結果はメタデータのみで本番writer/append証跡ではない。B35/B44の検索ヒットは適格な受付原票と確認されず、B41/B45の過去状態文書は現行の権限者判断ではない。5件のcurrent row/key・実名owner/claim・本番writer/受付/receipt・判断/移管原票は未取得。P202は12:14時点で未送信との本部報告、開始cutoffにもP202 commitなし。|
+| 事業51–100 P200 | `710e667baf8920f45db1996419c75e9d5f70f88c` — `codex/returns/businesses-51-100-patrol200.md` blob `be96cadc1db67a12cccab6f5b5705402b9661427` | P200最小要旨全文を実読。B63/B86/B96/B97/B73の原票・owner/claim・QA/受入、item08全50件の一次記録/custodianは未取得。HOLD50維持。|
+| 商業実行 P202 | `8d439e780c7dcd42f93ce42fc6b6369583b79533` — `codex/returns/commercial-execution.md` blob `3905899de39c2a21cd1ee82171218b964d06ef85`; `codex/returns/commercial-owner-handoff.md` blob `7709b4bcc07a4f5eefc43f76192a82f856a412ef`; `divisions/commercial-execution.md` blob `4e4b440f45a03c0a6cbe2a3b2c67e1c44865fce0` | 3文書のP202を実読。trackerの正規所在/custodian、現担当、公式な最新照合日は未取得。照会文は未送信。案件値は記載していない。|
+| CORE P202 | `b133a3f5c5fac391abac9c0b533e3b05ed14fb9f` — `codex/returns/core.md` blob `bd35ea21b040121604cc35891b14fffb14e3dc25` | P202節全文を実読。Windows原票11群、custodian/ACL/private経路、CMD1020の原本・ACK・全保存先検索は未取得。`BLOCKED`、STOP/HOLD50維持。実機作業や解除を示す証跡なし。|
+
+各返却ファイルのpath/blobを該当branch tipのGit treeで照合した。自己申告の記載を業務原票の独立証明に拡張しない。開始cutoffに返却本文の未着はなかった。
+
+### HQから伝達された未着・進行中の巡回
+
+以下は本部からの送信・画面状況報告であり、開始cutoffのGit refにも新しい返却commitはなかった。未着・実行中・未送信を区別し、本文を推定しない。
+
+| 次巡回 | 開始時の報告状態 | 開始時ref/扱い |
+|---|---|---|
+| HQ P197 | 巡回203開始時に送信済み・実行中 | HQ tipはP196 `fd45dd3…`。P197返却未着・未読。|
+| B1–15 P201 | 巡回203開始時に送信済み・実行中 | tipはP200 `aa68cda…`。P201返却未着・未読。|
+| B51–100 P201 | 巡回203開始時に送信済み・実行中 | tipはP200 `710e667…`。P201返却未着・未読。|
+| 商業 P203 | 巡回203開始時に送信済み・実行中 | tipはP202 `8d439e7…`。P203返却未着・未読。|
+| CORE P203 | 巡回203開始時に送信済み・実行中 | tipはP202 `b133a3f…`。P203返却未着・未読。|
+| B16–50 P202 | 12:14時点で未送信との報告（P201がWorking表示） | tipはP201 `1ee7dc7…`。P202 commit未着。未送信と未着を混同しない。|
+
+これらの進行状態は本部の画面確認報告として記録し、こちらがタスク画面を直接観測したとはしない。
+
+### チェックリストと既存jobの日次観測
+
+現行本体`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、`acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`を参照。02=PASS、19=PASS、他18項目は本体記載どおり。判定変更/PASS格上げなし、本体編集なし。
+
+2026-12-03 12:17:21 JSTに既存7 job IDをread-only peekで再確認。6件enabled/active、集中枠`6b0637c0d84c81918b39426079e2bdbe`はdisabled/finished。各latest result IDはlast run IDと一致、metadataはcompleted/failure=false、delivery unknown。Hourly ID`6b05b6cd1e708191a9afb52a252cdfbe`のlatest runは`05f45f8d-2b9c-832a-9c72-93c686e38daf`（予定12:09:49、開始12:07:16、完了12:11:46 JST）へ更新。他6 IDのlatest runはjobs-dossier P197表どおりで変化なし。本文結果、receipt、宛先受領/適用/拒否、設定監査、独立重複照合は未取得。操作なし。詳細は[jobs-dossier P198](jobs-dossier.md)、単日観測は[安定台帳P198](../../operations/stability-ledger.md)。7日連続の安定とは認定しない。
+
+### 継続未取得リスト
+
+- 現owner/claimと各部門原票：B04/B06の購入者・正規宛先・注文/受領、B20/B35/B44/B41/B45の現行行・writer/受付/判断・移管、B63/B86/B96/B97/B73とitem08全50件の一次記録/QA。必要情報源は正規claim/status台帳、各取引・受付・変更・受領・QAのcustodian原票と権限付きlocator。
+- Windows原票11群とCMD1020：実機operator/issuerのprivate読取専用回収物、取得UTC/run/cycle/hash、発行元/署名根拠、全ACK/保存先検索の完了証拠。CMD1020はBLOCKEDのまま。
+- 7 job: 各runの配信receipt/宛先・受領日時・結果コード、変更履歴/schedule audit、recipient側の安定業務ID/idempotency keyと受信/適用/拒否ログ。job metadataだけでは配信や重複の有無は確定しない。
+- 商業: trackerの正規名称・所在・custodian/current owner・最新照合日。必要情報源は責任/ACL台帳原行、tracker登録locator、公式date fieldまたは照合log。案件内容は公開repoへ複製しない。
+- 継続条件: 7日連続の日次実測、後継HQ受入記録、clarify項目4の作成者訂正commit。clarify先端`d07cf33023b5ab6ce59e307b4acc97acbb995cc8`は不変で、矛盾未解消。
+
+STOP/HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job変更・新設・再有効化・手動実行・再送なし。未取得を完了扱いしない。
+
+### 巡回198 読了後・push前のref再測定
+
+読了cutoff後の`git ls-remote --heads origin`で以下の前進を観測。追加tipはSHAのみで、fetchせず本文未読のため今回の集約に含めない。HQ/部門の進行中巡回について、開始cutoffでは返却ref未着だったことと、その後のtip前進は別記録である。
+
+| branch | 巡回198開始cutoff | push前観測tip | 今回の扱い |
+|---|---|---|---|
+| `codex/hq-return` | `fd45dd3ccbbc12eb152fdbc879c0d4c1753b7764` | `869180ae8aa2079fad749dd63ede5f73fc047a4a` | cutoff後・未fetch・未読 |
+| `codex/businesses-1-15-return` | `aa68cdad1e6e85c506a131af4fefd243dbcc3572` | `9cc7498f98846393faa39a41639e6cba5510bcf2` | cutoff後・未fetch・未読 |
+| `codex/businesses-16-50-return` | `1ee7dc741cf58e554a22594fb9c59424d7f9f6ba` | 同じ | 先端の前進なし |
+| `codex/businesses-51-100-return` | `710e667baf8920f45db1996419c75e9d5f70f88c` | `d3a9a7d5bf7ea69420af673a9cc1741173f4b7c1` | cutoff後・未fetch・未読 |
+| `codex/commercial-return` | `8d439e780c7dcd42f93ce42fc6b6369583b79533` | `2ce8a800ccc5ce2c0543d38f2e0e001943a68f17` | cutoff後・未fetch・未読 |
+| `codex/core-return` | `b133a3f5c5fac391abac9c0b533e3b05ed14fb9f` | `22e68aeece9b011327fb78a7940f7ba5258d5de3` | cutoff後・未fetch・未読 |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | 同じ | 先端の前進なし。項目4の訂正commitなし。|
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 同じ | 先端の前進なし。|
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` | 同じ | 先端の前進なし。|
+
+この後着観測だけでは、該当する巡回の完了、返却内容、HQ独立検証の有無を確定しない。次回は各refを再fetchして本文とpath/blobを実読する。
