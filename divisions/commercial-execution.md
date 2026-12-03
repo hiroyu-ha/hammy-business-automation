@@ -1190,3 +1190,66 @@ CORE巡回213は未着ではなく、完了時刻は本部訂正による2026-12
 - 上の3原票を役割で指定した持ち主からread-onlyで取得し、本部が照合すること。照会文は未送信。
 - 構築208の到着を次回実測で確認すること。
 - CORE P213の完了時刻は本部訂正として記録済みだが、画面上の完了時刻は独立観測していない。
+
+## 巡回216 — HQ206・構築208の反映と未取得原票
+
+### 開始時の先端測定・fetch・identity
+
+開始時に指定GitHub URLへ`git ls-remote --heads`を実行し、全測定refをfetchした。成功。開始時tip:
+
+| branch | SHA |
+|---|---|
+| `codex/build-out` | `cb27031ad8cd11399a30aee2e4528e4a4b1f31dc` |
+| `codex/businesses-1-15-return` | `b03b3e8d46a98ecaed103becd49233607d1843b0` |
+| `codex/businesses-16-50-return` | `768058e8de1c674e4bbd76bfbf83dd9212f9573b` |
+| `codex/businesses-51-100-return` | `33909270f5fb7efe195e0ce85cfc267cf49408e4` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `codex/commercial-return` | `8d4ffc47e3a141e1a24e3e6a36d92d3f9c67b185` |
+| `codex/core-return` | `2e8d9c1bd28277d5d1b32a748fed77d7bfff3869` |
+| `codex/hq-return` | `ec1ed52ee7b4084db1d0c347f9326787810f484f` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+
+Git identityは`LPアトリエハマ <lpatorieham@gmail.com>`。最初のcommit前に`git log`で直前HEADのauthor/committerが両方とも指定identityであることを確認した。
+
+### HQ206検証
+
+`codex/hq-return@ec1ed52ee7b4084db1d0c347f9326787810f484f`（subject `Record patrol 206 independent verification`）を実読した。`codex/returns/hq.md` blobは`c3a08d278139d39d28e98e6ce6a1d088086fe28e`。巡回206節のcutoff表は商業P214 `b29590a3…`、CORE P214 `c2fe7ee…`を含み、今回の自部門P215はHQ206検証後続・未検証である。HQ206は返却文書/path/blobとcutoffを確認する文書検証で、正規tracker/custodian、現担当、公式最新照合日field/logを示す業務原票の取得ではない。本部提示のHQ完了時刻15:17:06は指定情報として扱い、画面完了を本環境で独立観測したとはしない。
+
+### 構築208集約と209未着
+
+構築先端`cb27031ad8cd11399a30aee2e4528e4a4b1f31dc`はparent `c7f3a2864b2800489b83e2bdf0cd1b93b6dc5e23`、subject `Aggregate patrol 208 source returns`。`FINAL-v2.md`のP208節を読み、同commitの変更5ファイルを実読した。対象blobと確認範囲:
+
+| path | blob SHA | 確認範囲 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `0c4d38564256b7363b030b13a8aac677e983eae7` | P208 cutoff表、前段HQ205/P207の時点区分、部門返却path/blob、未取得・境界。|
+| `codex/returns/build-out/checklist-proposal.md` | `80d245fcd6786521c45902d24433dcc250d449f9` | 本体判定との同期記録。判定変更・PASS格上げなし。|
+| `codex/returns/build-out/jobs-dossier.md` | `f7d4234d4562996504cadaefbddcb0383197bfa2` | 既存7 jobのread-only結果と未取得receipt/audit/recipient証跡。|
+| `codex/sessions/registry.md` | `6510947a8d4148f982ca146af300898e97590a80` | P208 cutoff/refの登録。|
+| `operations/stability-ledger.md` | `fb86b89404f1e1dc24c5c207fd36a364831ca359` | 観測の範囲。単日記録を7日安定とは扱わない。|
+
+Build208は開始cutoffとしてB1 P212、B16 P212、B51代替P212、商業P214、CORE P214を参照する。商業P215 `8d4ffc47…`はBuild208 cutoff後で、同集約に収載されたとは扱わない。HQ206側の商業cutoffもP214で、P215は検証範囲外。構築209は開始時の`ls-remote`先端にも、取得したFINAL本文にも存在せず、未着・未読。内容・cutoffを推測しない。本部提示のBuild208完了時刻15:16:25は指定情報として記録し、画面を本環境で独立観測したとはしない。
+
+### CORE P213の訂正状態
+
+CORE P213は「応答未着」ではなく、2026-12-03 14:39:02完了・先端`e4a9e7e78c219b0c78ab05b4083b3f475e501dc6`。HQ205/206およびBuild207/208の履歴にこのP213 refが記載され、今回開始時CORE tip `2e8d9c1…`は後続refである。本部による訂正を維持し、以前の誤記は歴史的記録として残す。14:39:02は本部提供情報であり、画面時刻を独立観測したとはしない。
+
+### 正規tracker・実担当者・公式最新照合日
+
+| 未取得項目 | 要る原票 | 持ち主の役割 | 取得経路と本部確認 | 状態 |
+|---|---|---|---|---|
+| 正規tracker/custodian | 責任/ACL台帳の根拠行、正式tracker登録(locator/tab/field/log)、閲覧ACL | 責任/ACL台帳管理者、tracker登録管理者 | 非公開read-onlyで原行・登録・ACLを取得し、対象scope、locator、custodianの一致を本部確認 | 未取得 |
+| 実担当者 | scope・適用期間付き現行assignment、owner/claim欄、変更履歴 | 責任表管理者、または原票で確定するcustodian | 対象行と履歴をread-onlyで取得し、適用scope/期間・claim根拠を本部確認 | 未取得 |
+| 公式最新照合日 | 正規trackerの公式date fieldまたはreconciliation log（field定義、値、timezone、記録時点） | 確定trackerの該当field/log閲覧権限者 | tracker/logをread-onlyで取得し、定義・timezone・最新値を本部確認 | 未取得 |
+
+HQ206/Build208の文書照合は上記の業務原票を提示しない。tracker名、custodian/実担当者名、公式照合日は未取得のまま。照会文は送信していない。STOP/HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。定期jobの変更・新規作成・再有効化・実行・再送なし。
+
+### 読了後refの時点差
+
+作業中の再測定として`git ls-remote https://github.com/hiroyu-ha/hammy-business-automation.git 'refs/heads/*'`を再試行したが、先端取得に失敗した。実行出力全文: `fatal: could not read Username for 'https://github.com': No such device or address`。この再試行ではrefを得られず、代替の最新測定もできなかった。したがって上の開始時refを今回の確定cutoffとし、それ以後の更新有無は未確認とする。開始時測定・fetchは成功しており、構築209は開始時点で未着・未読だった。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian、実担当者、公式最新照合日の原票を持ち主の役割に沿ってread-only取得し、本部が照合すること。照会文は未送信。
+- 構築209の到着を次回実測し、本文cutoffを確認すること。
+- 作業中に前進したB1・B16・B51・COREのrefはSHA-onlyで、本文未読。
