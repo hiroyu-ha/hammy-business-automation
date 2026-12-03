@@ -7144,3 +7144,65 @@ Build250 jobs dossier/stability ledgerも既存7 jobの実運用画面・receipt
 - P210の訂正commit/差替え原典またはscope/ref/timezone/測定時刻付き権威原記録を取得する。
 - owner/claim原票、既存7 jobの全履歴/receipt/settings audit/宛先event、および7日連続安定の独立原記録を、記載した各custodian/管理者からread-onlyで取得する。
 - 本文未読の後続refはSHA-onlyのまま今回cutoff外。次回は最新refを再測定し、到着した原文の範囲を新cutoffで読む。
+
+## 巡回273 — P272照合、HQ261・Build251 cutoff再確認、受入証跡の継続
+
+### 開始時実測・前任照合
+
+開始時の`git ls-remote --heads origin`でCOREは`23e028f721710f7a308c11c862b3c6ffd579f1d6`。本部指定の巡回272完了SHAと一致した。CORE P272のcommit subjectは`Record patrol 272 evidence and cutoff review`、`codex/returns/core.md` blobは`01b965dfdd92b7aebe57e88f6f7a8d6728e75e15`（開始時branch treeで確認）。fetch後、同じ先端を再測定した。
+
+| ref | 開始時の実先端 | 読了・cutoffの扱い |
+|---|---|---|
+| CORE | `23e028f721710f7a308c11c862b3c6ffd579f1d6` | P272のcommit/path/blobを照合。 |
+| HQ | `4086f8b2467bcd59b2e669a9c2d8be1531eeb78f` | P261本文を実読。HQ文書自身のCORE表はP271を参照。従ってP272のHQ P261検証は確認できない。 |
+| Build | `1a74274a6eb6a4ced10d74f4f04bea0c5cbff474` | P251を前巡回の別cutoffとして維持。P252はref未着。P251のCORE cutoffはP270。 |
+| B1–15 | `ff1284f3b05c6aff9de6e1fce1e265879c121eae` | P268、前巡回のcutoffを維持。 |
+| B16–50 | `6e0abb9e7d409e3fc44b5fd2ab1588c3070d5e09` | P264、前巡回のcutoffを維持。 |
+| B51–100代替 | `3e4748c684d94a33870d346ea81a6da9a1e803b7` | 新しいP280を実読。元レーンref/本文は未取得。 |
+| Commercial | `47a911f0ed7b74048dbed8a9316994d30cffed23` | P268、前巡回のcutoffを維持。 |
+| clarify | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | 公開ref不変。private全ref inventory未取得。 |
+| feat | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 変更なし。 |
+
+前任P272はcore-return先端と一致。HQ P261・Build P251・事業51–100 P280をそれぞれ別cutoffとして扱う。HQ P261は本文でCORE P271を読了対象として挙げており、P272を検証済みとは記載していない。Build P251はP270 cutoffのままでP272を含まない。Build P252は今回開始時点で未着・未読。refの存在・文書上の言及を、実機原票やHQ/Buildによる検証済み認定と読み替えない。
+
+### 今回新たに実読した資料とsource境界
+
+| 資料 | commit / parent、path — blob | 実読した範囲と判断 |
+|---|---|---|
+| HQ P261 | `4086f8b2467bcd59b2e669a9c2d8be1531eeb78f` / parent `efc67654559247d178592312ce53a0b79a2af1b6`。`codex/returns/hq.md` — `915caa0723c7656ab9497e8ac15e77a469064e94`。 | P261全追記を実読。HQはDriveでCMD1020 revision 3本文と実行主体ACK記録4件をread-only取得したと報告し、4件とも`BLOCKED`、issuer確認済みACKではないと分類。これはHQ返却に記された取得結果であり、このCORE作業でDrive原票を独立取得・再確認したものではない。 |
+| Build P251 | `1a74274a6eb6a4ced10d74f4f04bea0c5cbff474`。前巡回記録の6文書、path/blobとP270 cutoffを維持。 | P251のCORE収載cutoff外。Build P252は未着。 |
+| 事業51–100代替 P280 | `3e4748c684d94a33870d346ea81a6da9a1e803b7`。`codex/returns/businesses-51-100-patrol280.md` — `ac59dd30bdf743365cc9e3e962d1b697850f7489`。 | 19行の新規追記を実読。HQ261到着・P279照合、P210訂正原典未取得、Build P252未着を報告。B63/B86/B96/B97/B73/item08の必要原票・役割を再掲するが、一次原票や現owner/claimの受領証拠とはしない。P279 path/blob `codex/returns/businesses-51-100-patrol279.md` / `f020212f146ca9c022a827573c020848ef006645`との参照整合を確認。 |
+
+HQ P261はDrive検索で11群native原本、1ファイル1行manifest、群別hash/size/UTC/run/cycle/execution ID、receiver verifier記録を見つけられなかったと報告し、検索範囲外の保存先全体の不存在までは断定していない。またP210訂正原典、owner/claim register、7 jobのreceipt/settings audit/宛先event等も検索で特定できなかったと記録する。CORE側はその報告をsource付きで反映するに留め、Drive検索を今回独立に再実行したとは主張しない。HQが得た4件の実行主体ACKはissuer ACKやnative原票の代替にはならない。
+
+### Windows原票11群・CMD1020受入状態
+
+今回取得・実読したGit資料には、新たなnative Windows原票、承認済みprivate transfer receipt、群別manifest/hash、適合attestation、独立再hash、CMD1020 issuer ACKは含まれない。HQ P261のDrive報告も11群原本・receiver verifierを未取得としている。Windows実機、private受領先、issuer/receiver管理画面には本巡回でアクセスしていない。したがって11群すべて未取得のまま、CMD1020は`BLOCKED`を維持する。必要原本・担当役割・権威source・受領後の照合条件はP272の11行表を引き継ぎ、担当者名・アクセス権・許可済みprivate経路・hash・取得時刻・run/cycle・execution IDを推測で埋めない。
+
+P210 cutoff不一致は未解消。P210表作成者/HQ記録管理者から、該当scope/ref/timezone/測定時刻を示す訂正commit・差替え原典を得て両cutoffを照合するまで表・判定は変更しない。owner/claimのcanonical register、既存7 jobの全履歴・receipt・設定監査・宛先側event、7日連続安定証跡も未取得。各権威管理者からread-onlyで取得し、同一key・ID・時刻で照合する必要がある。job管理画面/APIを観測しておらず、job操作も行っていない。
+
+Drive connectorを読み取り専用で検索し、CMD1020に関する実行主体ACK記録4件の本文を確認した。4件ともBLOCKEDで変更なし、issuer確認済みACKではない。これは実行側記録であり、CMD1020の根拠原本・issuer ACKやWindows原票11群の代替にしない。native EVTX/CLIXMLを含む検索語では該当原票が返らず、他の広い検索語の結果は今回の原票受入に結び付くものと確認できなかったため未取得のまま。Drive ID、URL、機微な本文・値は公開返却へ転記しない。
+
+### 読了後に到着した事業レーンref（別cutoff）
+
+開始後の再測定で事業1–15は`1c506099e0493fe379a628503889d81831fcd6a7`、事業16–50は`dab82ddfb6c047cd21d16eb040fb314cb3846e72`、商業は`53236539f80e3ac1853c438e598de1abb4a5bbc2`へ前進した。各branchをfetchして追加差分を確認した。
+
+| ref | 追加読了対象 | path — blob（親commit） | CORE受入との関係 |
+|---|---|---|---|
+| B1–15 P269 | `1c506099e0493fe379a628503889d81831fcd6a7` | `codex/returns/businesses-1-15.md` — `252bc9ce6311ba8c0c949eff31b2da5792e26ffb`（parent `ff1284f3b05c6aff9de6e1fce1e265879c121eae`） | P210、B04/B06、owner/claim、receipt/QA等の未取得を維持。Windows native原票・private receipt・CMD1020 issuer ACKが到着した証拠は差分から確認できない。 |
+| B16–50 P265 | `dab82ddfb6c047cd21d16eb040fb314cb3846e72` | `codex/returns/businesses-16-50.md` — `d1d58c1e23cdd2a82c078d3fcdf2682490435bac`（parent `6e0abb9e7d409e3fc44b5fd2ab1588c3070d5e09`） | 事業原票/owner/claim取得の限定的な記述を分けて読み、COREのWindows原票11群やCMD1020に関するnative evidenceとして扱えるものは確認できない。 |
+| Commercial P269 | `53236539f80e3ac1853c438e598de1abb4a5bbc2` | `codex/returns/commercial-execution.md` — `d29f1d1c67a834255c0dd64b3342031289a50d7e`; `codex/returns/commercial-owner-handoff.md` — `750bf9d03cd16658c98e38db822653ecd68b02d2`; `divisions/commercial-execution.md` — `bcef83cba07adacb70d1ebbac18e334b5c612e8b`（parent `47a911f0ed7b74048dbed8a9316994d30cffed23`） | tracker・assignment/claim・公式照合日・P210訂正原典の未取得継続を確認。Windows原票やCMD1020 issuer ACKの到着を示す記録なし。 |
+
+これらはCORE P273開始cutoff後に読了した独立refで、前回のHQ P261・Build P251 cutoffへ遡及収載しない。P273のref再測定時点でHQ P261、Build P251、CORE P272は先端不変。Build P252は未着・未読のまま。各事業レーン文書は独自の未取得状況の記録であり、CORE受入原票の代替にはならない。
+
+### 判定・境界
+
+STOP/HOLD50維持。CMD1020 `BLOCKED`。判定変更なし、PASS格上げなし。対外送信・応募・投稿・納品なし。既存の未送信キューには触れていない。job・モデル・設定変更なし。個人情報・認証情報・顧客非公開情報・private bytesを公開返却に記録していない。
+
+### やりのこしたことは？
+
+- Windows原票11群と承認済みprivate受領証跡を群別に取得し、原本・hash/size/UTC/run/cycle/execution IDを独立照合する。現状全11群未取得。
+- CMD1020原本/hash reportまたは適合attestation、issuer ACKを取得・独立照合する。取得までは`BLOCKED`。
+- P210 cutoff不一致を解消する訂正commit/差替え原典を取得し、同一scope/ref/timezone/測定時刻で照合する。
+- owner/claim原票、既存7 jobの履歴・receipt・監査・宛先側eventと7日連続安定証跡を各権威管理者からread-onlyで取得する。
+- Build P252が到着した場合、P251とは別cutoffで本文/path/blobを確認する。事業51–100の元レーンref/本文も未取得のまま。
