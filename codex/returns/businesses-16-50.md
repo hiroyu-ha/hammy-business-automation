@@ -8518,3 +8518,43 @@ STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募
 STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品、本番書込、job/queue・モデル・設定変更なし。
 
 **やりのこしたことは？（巡回291）** P290の後続HQ/Build cutoff収載（Build P271・HQ P278では未収載、次cutoff未着）、P287の独立HQ本文検証、参照差の訂正原典、特別5件と全35事業の業務原票/current owner/claim/receipt/QA、Clarify #4・B04/B06・checklist/NEXT_ACTIONS原典、job・Windows/CMD1020・商業tracker・B51通常lane証跡の取得と照合、過去Codex側`ls-remote`認証失敗の具体的記録確認が残る。
+
+## 巡回292 — P291の後続cutoff・P287 HQ記録の確認
+
+### 自部門先端
+
+開始時`git ls-remote --heads origin refs/heads/codex/businesses-16-50-return`は`46af3425e55fe36af4deda51e171c5c86686e041`で、前回巡回291の報告SHAと一致。開始時のidentityは`LPアトリエハマ <lpatorieham@gmail.com>`。HEADのsubject・author/committerもidentityと一致した。P291 `46af3425e55fe36af4deda51e171c5c86686e041`はP290 `b951cd6ed38e72826f3caf4d1f10afeb21d37e65`を直接の親とし、`codex/returns/businesses-16-50.md` blobは`7c5bb29a3b909ba17760a181f1bff0aa7685fc66`。前回記録の親子・blob値を再確認した。
+
+### 後続HQ・Build cutoff
+
+開始時の関係refからfetchし、該当するcutoff本文とP291の完全SHA `46af3425e55fe36af4deda51e171c5c86686e041`／blob `7c5bb29a3b909ba17760a181f1bff0aa7685fc66`を照合した。
+
+| lane / cutoff | commit / parent | 実読path — blob | P291確認 |
+|---|---|---|---|
+| HQ P279 | `2fc2db03b3e4599767b0391333cc82181cb9a6bf` / P278 `ac850fec4de2ce7dec0215c679ac08a44d9a5cd4` | `codex/returns/hq.md` — `02403e7f9b1a85212b4dc81b2fb8c6afbde54a92` | P279のcutoff表にB16 P291 commit、parent P290 `b951cd6…`、同pathとblob `7c5bb29…`を明記。P291差分33行を実読した旨も記載。HQ文書への収載・記載照合は確認済み。業務原票・owner/claim・receipt/QA検証ではない。|
+| Build P271 | `1932f8a757a094001c1439e38748f7c61530243e` / P270 `13cf883d733c9e01c3e50504672183e025976265` | `codex/returns/build-out/patrol-271.md` — `4fac1749adf9385a7798cbe342c90c278f8f7e68`; `FINAL-v2.md` — `272423a109d480052f6e5cd9527d064811547657` | 開始時も再測定時もP271のまま。P271文書・tree内にP291完全SHA/blobの記載を確認できず、P291はこのBuild cutoffに未収載。P272以降は未着・未読。|
+
+したがって、前回の「後続HQ cutoff未着」は現時点の観測で更新する。HQ P279ではP291の文書収載が確認済み、BuildではP271が最新のままでP291未収載、次のBuild cutoffは未着。後着cutoffは過去cutoffへ遡及しない。
+
+### 他レーンの同時点cutoff
+
+| lane / cutoff | commit / parent | 実読path — blob | P291確認 |
+|---|---|---|---|
+| 事業1–15 P291 | `b712b469a0dc37b2c44c40f04318ce9961f87fdf` / P290 `896a19559fd8d29d50e402170e5ed31141551f32` | `codex/returns/businesses-1-15.md` — `4f0a4088f39962c4b38bf11dc85b057593c8e336` | 本文にB16 P291のSHA・parent・path/blobを記載し、文書収載を確認。業務原票を追加取得したものではない。|
+| B51代替P318 | `44927a5dee8024474d219a66ee4f9fa4060c1083` / P317 `c03d381ac85559931b448db5b3b0f5f827abcaa5` | `codex/returns/businesses-51-100-patrol318.md` — `de0e6d68f344e7d0b903c862717cc98c4094aa45` | P291 SHA/blobの完全参照なし。代替laneであり通常laneを示さない。|
+| Commercial P293 | `debb82e5b0c252f3550fe4e6705540eae7f897db` / P292 `e1cff5f9fbdf03d837ef310de26b0653983d2fec` | `commercial-execution.md` — `985251ccb651965dca2665555e37d8437a96dacc`; `commercial-owner-handoff.md` — `7f088fc45913ff69046f2855374c6de7f29c0b54`; `divisions/commercial-execution.md` — `206368d63c5d8ebd417ccc51642744d612726530` | P291 SHA/blobの完全参照なし。|
+| CORE P296 | `400610cf85428b502942670cb13b4d6f096fb8a1` / P295 `73ebe8fa2560e3004c712ed9ad0dc064136f6264` | `codex/returns/core.md` — `e9bdbf66d0d2587399f61e48baa538099d1d2590` | P291 SHA/blobの完全参照なし。|
+
+再測定後にB51代替refがP318からP319へ進んだので、別cutoffとしてfetch・実読した。P319 `51e4b8b72b526908f8ba6b99f28e83d52643cb6a` / parent P318 `44927a5dee8024474d219a66ee4f9fa4060c1083`、`codex/returns/businesses-51-100-patrol319.md` blob `793ebcd154a09a52c3d313b853d7a0780d23c7c5`。P319本文は、HQ P279・B1 P291・B16 P291・Commercial P293の文書がB51 P318を参照したと記すが、B16 P291の完全SHA/blobを示さず、P291の完全SHA/blob検索でも一致しなかった。これはB51代替lane上の文書cutoffに限る。
+
+### P287のHQ本文記録の確認
+
+HQ P277 `670076484094d573ec9accfb0a520a81ef99247f`の`codex/returns/hq.md` blob `81c40b617ae68aadb5bc5160f9d612518b705f38`には、B16 P287 commit `529dceee6cb12d5baf3ae79404e11c7986ebd019`、parent P286 `d0274053ada1bcc20978b33201e4cb956e3dc0b2`、返却path、blob `05d8f2673180f72d9cb228fa48132a8eee332515`を載せ、「P287差分を実読」と記録している。この行はHQ P277本文に存在し、HQ P278・P279の累積本文にも保持される。従ってP287のHQ文書上の独立した差分読了記録は確認できた。ただしHQ P279の新規追記はこのP287行を改めて追加したものではなく、HQ P277の既存記録を継承している。業務原票、current owner/claim、receipt/QAの検証は未取得であり、そちらまで独立確認済みとは扱わない。
+
+### 継続未取得・境界
+
+P210・B1 P283 parent・B16 P276/Build P262 blob・B51 P304/P303 blobなどの訂正原典、特別5件と全35事業の現行原票/owner/claim/receipt/QA、Clarify #4とprivate ref inventory、B04/B06・checklist・NEXT_ACTIONSの根拠、既存job履歴/receipt/audit/宛先側照合/7日安定、Windows 11群/CMD1020、商業tracker、B51通常laneの証跡は今回新規取得していない。過去のCodex側`ls-remote`認証失敗の具体出力・時刻・影響refも確認できず未解消。限定した公開ref内に参照がないことを、別/private refに原典がない証明とはしない。
+
+STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品、本番書込、job/queue・モデル・設定変更なし。未取得は推測で補っていない。
+
+**やりのこしたことは？（巡回292）** P287のHQ文書読了記録（P277）は確認済みだが、P287の業務原票・owner/claim・receipt/QAは未取得。P291はHQ P279とB1 P291で文書収載確認済み、Build P271では未収載でP272以降未着。P210等の訂正原典、特別5件と全35事業の業務原票、Clarify #4・B04/B06・checklist/NEXT_ACTIONS原典、job・Windows/CMD1020・商業tracker・B51通常laneの証跡、過去の認証失敗記録が引き続き残る。
