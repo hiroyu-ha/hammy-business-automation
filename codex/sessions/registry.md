@@ -2879,3 +2879,20 @@ P210 cutoff表不一致は訂正要・未解消。訂正commitも時点差説明
 P239完了報告SHAは開始時Build refと一致し、実commit subject `Aggregate patrol 239 HQ and department returns`、parent P238。HQ P247の主cutoffと同本文の後着追記を分離。B1 P257/B16 P250/B51 alt P265/commercial P256/CORE P258の本文は読了したが、Build P238のcutoff後。Build P239を基準に本集約で後続返却を記録した。P210 cutoff表不一致は訂正要・未解消で、訂正commitも権威ある時点差原典も未取得。判定変更/PASS格上げなし、STOP/HOLD50維持、対外送信なし。ジョブ管理画面未観測、安定日数追加なし。詳細・未取得を閉じる情報源はFINAL-v2巡回240節。
 
 コミット直前の再測定ではB1 `51d5686ca4de905f7c7bfc341f082d53a90e3c15`、B51–100 `7110fd2fe54fb493c50da0f0c9398610e161f827`へ開始/読了時先端後に前進。これらは本巡回本文未読・未検証・未集約のSHA-only後着で、巡回番号・完了状態は不明。Build/HQ/B16/commercial/CORE/featは開始時から不変。
+
+## 巡回241 登録（2026-12-04 JST）
+
+開始時`ls-remote`で測定し、全枝一括fetchのHTTP 503後、各ref指定でfetchを再試行して成功。開始時先端: Build P240 `2739d22d24645fc711f8f66b96a597a8a83ade22`、HQ P248 `a0d77e1354e926f721ed88907267ee3766158fb5`、B1 P258 `51d5686ca4de905f7c7bfc341f082d53a90e3c15`、B16 P251 `1edb7e8e5879028e62e2e9762fa4288bb28f0e48`、B51–100代替P266 `7110fd2fe54fb493c50da0f0c9398610e161f827`、commercial P257 `7887a4c1a8154db82e3731733ac4c433b567a4c5`、CORE P259 `20671f52b21071944a4f292a4f3fefac274c97a6`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。
+
+| source | path — blob SHA |
+|---|---|
+| HQ P248 | `codex/returns/hq.md` — `ef20329165376492d689b178abfa0cf048f7fa2b` |
+| B1 P258 | `codex/returns/businesses-1-15.md` — `ab95dab6b3995623ef7cf50a997283797a53af78` |
+| B16 P251 | `codex/returns/businesses-16-50.md` — `450cdf9d3881e1fa7015be6c9a042d655fcd0ae4` |
+| B51–100 alt P266 | `codex/returns/businesses-51-100-patrol266.md` — `12baf5d8cca4de012c40305564da4c88f9a29c71` |
+| commercial P257 | execution `c817528d4fa77d256bc0879d092fbe8f0e10b658`; owner-handoff `4fc13706eec26c405241ece4e8d83691f796c166`; division `8e76676b25f5474033f8a30816c6964ed8c1d92f` |
+| CORE P259 | `codex/returns/core.md` — `facfbf40f5cb453e4b29c2136dfa1a49486d4a08` |
+
+P239 completion tip `593d9025d29140ac08e6eaf36ee848954d807f2d` matched start Build ref; parent P238, subject and 5 path/blob confirmed. HQ P248 cutoff and its post-cutoff added refs are distinguished; Build P240 cutoff does not include B1 P258/B16 P251/B51 P266/commercial P257/CORE P259. P210 is訂正要・未解消, correction/time-scope authority not obtained. Judgment changes/PASS upgrade 0; STOP/HOLD50 maintained; no external sends. Job screen not observed; no stability days added. Details and sources to close each missing item: FINAL-v2 patrol 241 section.
+
+コミット直前のref再測定でB16 `e2bad7a446439d6c7403d1be0f3581f978080ece`、B51–100 `baf815bcf1cb79f63163a01824c3b3993a284bd1`、commercial `aae5829be2de1bd5988d54f7c10aa96eb238e427`、CORE `6103664ee9881324396835e493e7ce84a13b3bbd`へ前進。各値はSHA-only、本文未読・未検証・未集約であり、巡回番号・完了状態を推定しない。Build/HQ/B1/featは開始時から不変。

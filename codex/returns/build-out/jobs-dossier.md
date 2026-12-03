@@ -1593,3 +1593,7 @@ peek測定は21:49:54 JST頃。取得範囲は管理状態・scheduleと各job�
 ## 巡回240 — ジョブ管理面の観測なし
 
 本巡回はGit上のHQ・部門返却を読了したが、既存7件のjob管理画面/APIはpeekしていない。状態・周期、当日発火/run結果、delivery receipt、settings audit、宛先側独立重複照合に新しい実測はない。過去値を今回の測定に読み替えない。必要取得物はID別status/schedule、全run history（run ID・予定/開始/終了・status・business key）、Delivery detail（receipt ID・宛先受領/拒否event）、settings audit（actor/time/変更前後）、同一business key/idempotency keyの宛先event audit。ジョブ新規作成・再有効化・改名・変更・手動実行・再送なし。
+
+## 巡回241 — 既存ジョブ観測なし
+
+HQ/部門Git返却とBuild P239/P240本文を読んだが、既存7 jobの管理画面/APIはpeekしていない。ID別状態・周期、run、delivery receipt、settings audit、宛先側独立重複照合に新しい実測なし。必要取得物は各既存IDのstatus/schedule、全run history（run ID・予定/開始/終了・status・business key）、Delivery detail（receipt ID・宛先受領/拒否event）、settings audit（actor/time/変更前後値）、同一business key/idempotency keyの宛先event audit。新規作成・再有効化・改名・変更・手動実行・再送なし。

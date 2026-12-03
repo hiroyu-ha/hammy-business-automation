@@ -994,3 +994,11 @@ Build P237 `d76b8153e739554169ca007d436b9ec8a52fdd00`の実在と親子関係を
 提案判定はfeat本体に同期して据置き。変更0件・PASS格上げ0件。本体checklistは変更しない。HQのGit文書検証は業務原票やowner/claimの検証ではない。P210 cutoff不一致は訂正要・未解消、訂正原典未取得。STOP/HOLD50維持。業務原票、現owner/claim、元B51レーン、Windows原票11群/CMD1020、job receipt/settings audit/独立重複照合、商業tracker最新照合日、7日安定記録は未取得。閉じる情報源はFINAL-v2巡回240節。
 
 コミット直前のref確認でB1とB51–100が読了cutoff後に前進。新先端はSHAのみ記録し、本文未読・未検証・未集約として今回の提案根拠に含めない。
+
+## 巡回241同期（現行本体判定据置）
+
+参照本体 `feat/initial-handover-index` @ `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。HQ P248、B1 P258、B16 P251、代替B51 P266、商業P257、CORE P259の実読先端とpath/blobをFINAL-v2巡回241節に記録した。P239完了SHA `593d9025d29140ac08e6eaf36ee848954d807f2d`は開始時Build先端と一致し、P240 `2739d22d24645fc711f8f66b96a597a8a83ade22`は開始cutoff後に到着・本文確認した。
+
+提案判定は本体に同期して据置き、変更0件・PASS格上げ0件。本体checklistは変更しない。HQ検証・Git集約は業務原票、owner/claim、receipt、実機証跡の独立確認ではない。P210 cutoff不一致は訂正要・未解消、訂正原典未取得。STOP/HOLD50維持。現claim・個別原票、元B51レーン、Windows原票11群/CMD1020、job receipt/settings audit/宛先側独立重複照合、商業tracker最新照合日、7日安定は未取得。閉じる情報源はFINAL-v2巡回241節。
+
+コミット直前、B16/B51–100/商業/CORE refsの前進をSHAのみ観測。新先端の本文は未読のため今回cutoff・提案根拠外とし、判定は変更しない。
