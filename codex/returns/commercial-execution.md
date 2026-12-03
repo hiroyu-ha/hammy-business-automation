@@ -4613,3 +4613,17 @@ P260 treeの返却blobは execution `fc261cb1fb6464b61450a6237c22d0d854dc8238`�
 #### 巡回244 Build集約の後着読了
 
 開始後の再測定でBuild P244 `be9644221c30188f875e3d93d8529c9be39ab857`を観測し、fetchして本文を追加実読した（parent P243 `a814b6bba0b2e93a7e552e41ba25ab1b44ef649c`）。FINAL-v2 blob `7f4e665a74b9718962a4c7f9aa90942f15be83cc`はHQ P251の検証範囲がBuild P242までである区別、商業P260の3 path/blob、P210不一致未解消を記録する。Build P244の後着実読をP243開始cutoffと混同しない。tracker/custodian・assignment・公式照合日も未取得のまま。
+
+## 巡回262 — HQ252／Build244とtracker確認
+
+巡回261報告SHA `c56626fb8987c4dc210eafde96aab8b806b4f396`は今回開始時の商業refと一致し、commit parentはP260 `dc986870a9d8e7b9420bfe9fc84043bd77880a06`。開始時`git ls-remote`では商業P261 `c56626fb8987c4dc210eafde96aab8b806b4f396`、HQ P252 `f89c232b59d716ab5d8717a3195be3262c953b35`、Build P244 `be9644221c30188f875e3d93d8529c9be39ab857`。指定されたHQ P253・Build P245は開始時ref先端に存在せず未着。HQ P252の`codex/returns/hq.md` blob `7987c861f52425a24d1e229108a84b38511b8232`を実読し、Build P243とP260を含む部門返却の文書/path/blob照合、P210不一致の未解消を確認した。Build P244（FINAL-v2 blob `7f4e665a74b9718962a4c7f9aa90942f15be83cc`）は前巡回で実読済み、今回は再fetchし、P260の3文書・HQ P251とBuild P243のcutoff区別・P210未解消を再確認。HQ252・Build244の記録は業務原票の独立検証ではない。
+
+Drive候補シートの読み取り専用メタデータにはDrive上のowner権限があるが、業務上のcustodian指定またはassignmentを示す情報は確認できない。見出し上の「最終更新」「日付」「測定日」は公式照合日と定義されていない。別の権威的な正規tracker登録・ACL・実assignment/claim・公式date field/latest audit event原票は未取得。個人情報・案件値を記録していない。公式最新照合日は引き続き未取得。
+
+P210 cutoff不一致は訂正要・未解消。訂正commitまたはscope・時刻付き権威原典なし。照会文送信なし。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし、モデル・設定・job変更なし。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian・ACL、実担当者assignment/claim、公式date field/latest audit event原票の取得と本部照合。
+- P210不一致の訂正根拠または独立時点差原典を取得し、訂正要否を確定。
+- HQ P253・Build P245が到着した後に本文を読み、別cutoffとして反映。
