@@ -6588,3 +6588,9 @@ P249返却push後にrefを再測定・fetchしたところ、自部門は`33bcd0
 | Build P229集約 | `3567e863480a77e36f5b47400601a21386ecfa9d` / `09d8b07a0be5d8380c89aa0f94e0fa487700204d` | `codex/returns/build-out/FINAL-v2.md` — `c85cb520c8ec53b58cd28e3446be460c29cea992` | HQ P237はP229 cutoffをB1 P247と記載しP249を未収載と判定。実読したBuild P229のFINAL-v2内「巡回229集約」節はP228完了SHAとP228集約本文を照合し、B1 P245をP228 cutoffとして記載している。HQ P237の記すP247 cutoffとの対応は資料内で一致せず未解消。ただしどちらの記載でもP249 `6444ca4…`は集約対象に含まれていない。|
 
 したがって、巡回249返却自体はHQ P237本文のGit参照表に載るが、HQ P237はそれをBuild P229 cutoff後として明確に未収載と判定しており、Build P229本文にもP249の収載記録は確認できない。HQ P237後続noteのB1 `33bcd02…`前進はSHA-only未検証。B04/B06の現行取引・owner/claim・提供/受領・QA/受入原票、clarify項目4の訂正commit/private branch inventory、項目5/6の全履歴・receipt・ACK・保存先検索証跡、item08 B01–B15の一次記録・正式locator・確認日・custodian、P210 cutoff訂正原典は引き続き未取得。STOP・HOLD50維持、判定変更・PASS格上げなし、対外送信なし。
+
+### push後の後着：構築P230集約
+
+初回実測時に未着としていたBuild230は、上記追記のpush後、`git ls-remote`で`076642da9e60d279407249b4c37e6915a8af22a6`として到着を確認しfetch・実読した。commit parentはBuild P229 `3567e863480a77e36f5b47400601a21386ecfa9d`、subjectは`Aggregate patrol 230 HQ and department returns`。`codex/returns/build-out/FINAL-v2.md` blob `42112d4935b7f38f5b93a80d0e59829cf408cfdc`、P230節と5更新pathを読了した。
+
+Build P230の部門表はB1 P249 `6444ca4ab84079409687ef5a8a63b1446bf6ce3d` / P248 `fbab26e3dadd8dfa326edc79d2185e526aeaf619`、`codex/returns/businesses-1-15.md` blob `2bb68a41bd0dd0e64a85a1a363873048f559c251`を実読対象として列記している。よってP249はP230集約に文書として収載済み。これはB1 P249の報告とGit path/blobの集約を示し、B04/B06等の業務原票、取引、現owner/claim、受領receipt、QA/受入の独立検証ではない。Build P230開始cutoffのB1 SHAは`6444ca4…`であり、その後の自部門追記commit `33bcd02db1c42bbee007cd85a1d28fd6e1d17bea`はP230集約cutoff外。次回集約で当該追記を扱ったか確認が必要。
