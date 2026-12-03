@@ -960,3 +960,11 @@ HQ巡回177 `462bf0060aea9015e9991294a0824ccb9f1e82d0`の`codex/returns/hq.md` b
 正規tracker/custodian、実担当、公式最新照合日は未取得。必要原票は(1)責任/ACL台帳の原行とtracker公式登録・権限記録、(2)範囲/適用期間付き現行割当原行と変更履歴、(3)確定trackerのdate field/公式log原記録（locator・値・timezone・field定義）。持ち主は順に本部責任/ACL台帳管理者とtracker登録管理者、責任表管理者または確認済みcustodian、正規trackerの該当field/log閲覧権限者。各取得は読み取り専用。すべて未取得、推測なし。照会文は下書きのみで未送信。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。
 
 **やりのこしたことは？** 3項目の原票を持ち主から受領し本部が照合すること。
+
+## 巡回190 — 依頼セットの最新状態
+
+開始時の全branch測定/fetchでHQ P183 `839550e0e672ecb9af60de2b0b410b4f6e66e5b6`、build-out P187 `56d8a120918fd0e54a879606bbe0372f0982b53d`、自部門P189 `f1ce25296eb6b004e198381b5a9e606c4f450cd6`を確認。HQ P183 cutoffは商業P187、構築P187集約はP188を収載しP189を未読後着としていた。今回P189の3文書を実読した。いずれもGit文書の照合で、業務原票の確認ではない。
+
+正規tracker/custodian、実担当、公式最新照合日は未取得。必要原票と持ち主は、(1)本部責任/ACL台帳原行・公式tracker登録/権限記録を本部責任/ACL台帳管理者とtracker登録管理者、(2)適用期間付き現行割当原行・履歴を責任表管理者または確認済みcustodian、(3)確定trackerのdate field/公式log原記録（locator・値・timezone・field定義）を該当閲覧権限者から、それぞれ読み取り専用で取得する。すべて未取得。照会文は下書きのみで未送信。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。
+
+**やりのこしたことは？** 3項目の原票を持ち主から取得し、本部が照合すること。
