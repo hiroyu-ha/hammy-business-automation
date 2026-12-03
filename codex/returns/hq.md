@@ -3488,3 +3488,46 @@ clarify項目4は`codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc
 判定変更・PASS格上げなし。STOP/HOLD50維持。対外送信・投稿・応募・納品なし。定期jobの変更・新規作成・再有効化・実行・再送なし。
 
 **やりのこしたことは？** 構築P202は開始時未着。読了後に前進したbuild-out tipは未fetch・未読で巡回番号も不明のため、次回に取得し、P202かどうかと部門P204/P206の収載を確認する。読了後に前進した4部門先端も次回本文照合が必要。事業別の業務原票/owner/claim/QA/受入、Windows原票11群、CMD1020全ACKと全保存先検索、7 jobのreceipt/audit/宛先側重複照合、商業tracker・実担当・公式最新照合日、7日安定記録は未取得。clarify項目4の訂正commitも未確認。
+
+## 巡回202 独立検証（2026-12-03）
+
+### 開始時のref実測と読了範囲
+
+開始時に`git ls-remote origin refs/heads/...`で自部門・関係ブランチを実測し、そのrefをfetchして確認した。いずれも取得成功。指示送信時に示されたtipと異なるものは、以下の開始時実測tipを今回の検証基準とする。構築P203集約は開始時点ですでに存在し、未着ではなかった。
+
+| 対象 | 開始時tip（実測・fetch） | 実読した返却pathとblob | 今回の範囲 |
+|---|---|---|---|
+| HQ | `ef5c236207f5a0bd0706f0d7de3da65d87f73311` | `codex/returns/hq.md`（追記前 blob `ed61fe4eacce933f9f5a418877867e04fef1d0bd`） | 既存検証履歴と今回の追記先を確認 |
+| 構築 P203 | `1c00052f4b7b4a13c1c27d6f57ae9f27e3a86714` | `codex/returns/build-out/FINAL-v2.md` `5b9ce62d69c350528a36b9d512f0108dc2e78873`; `codex/returns/build-out/checklist-proposal.md` `9a42a6fa0b25e30e714de56c2dab4bdb78914f9f`; `codex/returns/build-out/jobs-dossier.md` `6dbf847e663ef664b923bf561e55121b01a1c324`; `codex/sessions/registry.md` `e81952b9f7bd315250a8d5120d8c149f5f9353ff`; `operations/stability-ledger.md` `035fac29cd50ca459df22975aedf3b02a80c6d9f` | 集約本文・cutoff表および関連記録を実読 |
+| 事業1–15 P207 | `24f6aefb6e236fb21afcd26ebbcd1e19b42efe88` | `codex/returns/businesses-1-15.md` `7090b94e89c05e915ba1c1afb6a6e78bc534fd7b` | 最新追記とP203 cutoffとの差を確認 |
+| 事業16–50 P207 | `dcf3cb0abfd8c69882e60100b1688ecf019ef3ff` | `codex/returns/businesses-16-50.md` `7781f9de8d246e74f48525ce088189593b00ec2c` | 最新追記とP203 cutoffとの差を確認 |
+| 事業51–100 P208 | `dce299512e2123d7c4f4984e27a35a41f6e1b505` | `codex/returns/businesses-51-100-patrol208.md` `d825cc6be1c841a796f88016ee71414a9671a8f8` | 返却全文（22行）を実読。記載の以前の接続失敗/API代替は返却者の履歴記述として扱う |
+| 商業 P209 | `03b5722d34c2a07b8cd0068e363aefae04de772a` | `codex/returns/commercial-execution.md` `a5a02a7e7405211b7d16ce0efb995b583550a263`; `codex/returns/commercial-owner-handoff.md` `9ee150bb13773bb3222492dbfe1304c0fbe31250`; `divisions/commercial-execution.md` `e5c231b2e2a30a3205ccde397ea1ae58db57e27e` | 最新追記とP203 cutoffとの差を確認 |
+| CORE P210 | `9a6f01c80519b921b00f444b7a7d79666b72fa4e` | `codex/returns/core.md` `f2cab5ce80c2460e5cdf687fcf826b694d7163b5` | 最新追記とP203 cutoffとの差を確認 |
+| clarify | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | `codex/returns/02-history-jobs-cmd1020.md` `5fdb5184cf707299728e1dd0c491df254c274f7a` | 項目4の現状を確認 |
+| 原典manifest | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 指定path/blobを含む参照を必要箇所で照合 | 業務原票取得の証拠としては扱わない |
+
+### P203集約のcutoffを原典照合
+
+P203 `FINAL-v2.md`の集約cutoff表に記された各返却のcommit/path/blobを、各commitの`path` blobと照合し一致を確認した。
+
+| 部門 | P203集約が記録するcutoff | P203 cutoffのpath / blob | 開始時の現行tipとの関係 |
+|---|---|---|---|
+| 事業1–15 | P206 `b65c480abb3ed50842912d1dde9b1b44c7c7e079` | `codex/returns/businesses-1-15.md` / `e06ef15e88996782fce979f1398ae750a3406831` | 現行P207が後続 |
+| 事業16–50 | P205 `47267be42a19cec3227555050d71dda3c9691eab` | `codex/returns/businesses-16-50.md` / `14c550456a7294056505dce93e9ba6a67a425c5e` | 現行P207が後続 |
+| 事業51–100 | P205 `30915cfd56c3165ce7c93b92371b4685080d2463` | `codex/returns/businesses-51-100-patrol205.md` / `2bd7a542008377f138c7ae1b5a77deac51d465a1` | 現行P208が後続 |
+| 商業 | P208 `1fd8521a9777d76986aa8ee7a61c3644834fc76f` | `commercial-execution.md` / `9c5601baff7f7588895c2aa24052b1c6a658ee49`; `commercial-owner-handoff.md` / `2a164a0d15e47047edabe08e08ab60ffee4ea792`; `divisions/commercial-execution.md` / `aad8af2821f2d1ed14198aa7de3e5968a9be9776` | 現行P209が後続 |
+| CORE | P208 `76b6110eee9f7903aca098966184704793155bfe` | `codex/returns/core.md` / `1b5e70a13f251b1c027616a223be712ea53be009` | 現行P210が後続 |
+
+この比較から、P203集約本文に実在するcutoffは検証できた一方、開始時の最新5部門返却の追記はそのcutoffより後である。したがってP203の記録だけを根拠に、今回の最新返却が集約に取り込まれた、またはHQによる検証を受けたとは扱わない。P203集約そのものは開始時に取得し実読済み。指示送信時点での未着見込みとは異なる開始時観測である。
+
+### 文書上の確認結果と範囲
+
+- 5部門すべてで、今回実測したtipの返却本文・指定path/blobを確認した。上表のP203 cutoff path/blobも実物と一致した。部門の最新追記は、それぞれ自身が記す前回cutoff・未取得・次の作業範囲を示す文書記録として読んだ。P203と各部門のcutoffが異なる点を、原票での事実確認や業務成果の確認に読み替えていない。
+- P203はP201のHQ返却および各部門cutoffを記録する集約である。P203の周辺文書では、jobの状態記録はメタデータであり配信receipt・設定監査・宛先側重複確認の証跡ではないこと、安定記録は単日で7日記録ではないことが明記されている。これらを本番配信や安定稼働の証明とは扱わない。
+- 事業1–15/16–50/51–100、商業、COREの文書を読んだ範囲での突合であり、売上・取引などの業務原票、Windows原票11群、現在owner/claim、商業trackerの最新照合日、job receipt/audit、顧客側宛先、7日安定記録を外部から取得して独立確認したものではない。
+- clarify返却02は本文と末尾の未取得記述が併存する。今回の参照でも訂正commitによる解消を確認していないため、項目4の矛盾は未解消のままとする。
+
+文書/Git参照の独立照合であり業務原票の独立確認ではない。チェックリスト判定変更・PASS格上げなし。STOP・HOLD50維持。対外送信・投稿・応募・納品なし。定期jobの変更・新規作成・再有効化・実行なし。
+
+**やりのこしたことは？** 未取得の業務原票・現owner/claim・Windows原票11群・job receiptと設定監査履歴・宛先側重複照合・商業の最新照合日・7日安定記録の取得と照合。clarify項目4の文書矛盾は訂正commitを確認できるまで未解消。P203 cutoffより後の今回の部門最新返却を構築集約へ反映したかの確認も未実施。
