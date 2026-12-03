@@ -2733,3 +2733,20 @@ P210本文開始cutoff欄（B1/B16 P214、B51代替/商業/CORE P216）と同文
 同じ再fetchで事業16–50 P269 `3861319e933357d341b996ccbfef2d79dc6894f0` / parent P268 `a54d5f6f33495e8aef52133fa25713b0b0c7cb9f`、`codex/returns/businesses-16-50.md` blob `bea4aa665058e31880de89384e6c21f433057686`を実読し、さらに後着したP283記録 `993a6c2371ce357eee3135f1cd6776ec834c1cea` / parent P269、同path blob `595dcb4f0f53d4ad3522a9c602e81ed863a75587`も確認した。別cutoffとして扱い、事業51–100元laneの独立ref/本文は未取得のまま。
 
 **やりのこしたことは？** tracker等の権威原票取得・本部照合、P210処置確定、商業P271/CORE P276の次回HQ/Build収載確認、画面完了状態と元laneの確認。
+
+## 巡回272追記 — 未取得原票と後着cutoff
+
+開始時に商業P271 `a6ed65cea563fec6a90d5636f33f54f98526e660`を`ls-remote`で確認し、前回報告SHAと一致。HQ P263 `7db86c5fd31c198e69713c3f2726bcec86118fe3`、Build P253 `8fb554b05e37ba34323bca7f9f5530027a5bb344`、CORE P276 `f93ac6fa049d75454fa88fc51afd4dd2f064a30c`は前巡回後着分として既読済みで、開始時先端に変化なし。これらのcutoffでは商業P271のHQ検証・Build集約は未確認。
+
+事業51–100代替P284 `ac897581b6af56a89e3c73043e9149974822971e`（parent P283 `96dccbfe07f7c93d905ce94a9f8d120c492c1edc`）を今回新たに実読した。path `codex/returns/businesses-51-100-patrol284.md`、blob `22757f70bc2c7aa67480d5b3393cc96c561cf5ef`。本文は商業P271・CORE P276の返却を読了したと記し、tracker/custodian/claim/date、Windows原票などは引き続き未取得としている。これは代替レーンの文書記録であって、原票の独立確認ではない。事業51–100通常名元laneは引き続き未取得。
+
+| 未取得項目 | 必要原票 | 持ち主の役割・承認済み取得経路 | 本部確認 |
+|---|---|---|---|
+| 正規tracker/custodian/ACL | registry ID/schema/scope、custodian指定と有効期間、ACL/責任台帳履歴 | tracker registry管理者・ACL責任台帳管理者からread-only原本/export | 正規性、scope、期間、権限が一致するか |
+| 実担当者 | 同scope assignment、有效期間、accepted/revoked claim event履歴とactor role | workflow/assignment ledger管理者からread-only監査履歴 | 現行scopeと有効期間で受諾済みか、後続取消/差替がないか |
+| 公式最新照合日 | date-field ID/意味/timezone、同scope最新completed audit event ID/時刻/outcome | schema/field管理者とreconciliation audit custodianからread-only原本 | 最新完了eventを再現できるか。汎用更新日時は代用しない |
+| P210不一致 | 訂正commit/履歴、またはscope/ref/timezone/測定時刻が揃う独立原記録 | 表作成者/HQ記録管理者から当時原本とversion historyをread-only取得 | 不一致が訂正対象か時点差かを根拠付きで確定 |
+
+これらの原票・実名担当者・認可済み具体locatorはいずれも未取得。P210は訂正要・未解消を維持する。照会文は送信していない。STOP/HOLD50維持、対外送信なし、判定/PASS変更なし。
+
+**やりのこしたことは？** 上記原票の取得と本部照合、P210処置確定、商業P271の後続HQ/Build収載確認、事業1–15画面完了状態と事業51–100元laneの確認。

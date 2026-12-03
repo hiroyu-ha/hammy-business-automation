@@ -4984,3 +4984,36 @@ STOP・HOLD50維持、判定変更なし、PASS格上げなし。対外送信・
 後着した事業16–50 P269 `3861319e933357d341b996ccbfef2d79dc6894f0` / parent P268 `a54d5f6f33495e8aef52133fa25713b0b0c7cb9f`（`codex/returns/businesses-16-50.md` blob `bea4aa665058e31880de89384e6c21f433057686`）も別cutoffで実読。P269はHQ P263がB16 P266を文書照合対象とした記録とBuild P253のB16 cutoffを区別し、P267以後は当該cutoffに含まれないと記している。後着B16 P283追記 `993a6c2371ce357eee3135f1cd6776ec834c1cea` / parent `3861319e933357d341b996ccbfef2d79dc6894f0`、同path blob `595dcb4f0f53d4ad3522a9c602e81ed863a75587`も読了。代替P283は元レーン本文を代替しない。
 
 **やりのこしたことは？** 正規tracker/custodian/ACL・assignment/claim・公式date-field/audit原票およびP210訂正根拠の取得と本部照合、商業P271およびCORE P276の次回HQ/Build収載確認、事業1–15画面完了状態と事業51–100元レーンの確認。
+
+## 巡回272 — 後着確認と未取得事項の継続
+
+### 開始時先端・既読範囲
+
+開始時の`git ls-remote --heads origin`後に全ブランチをfetch。自部門P271 `a6ed65cea563fec6a90d5636f33f54f98526e660`は前回報告の完了SHAと一致した。開始時の返却3文書blobはexecution `3bd4db5fcfeb5d2ec8235f69566044d86832548d`、handoff `dfda0225aefe7557b67386f25698bba0a80adc12`、division `1f1dd73bc871a9bc73b3c3cd60c367ad5fd056ed`。
+
+| ref | 開始時実測先端 | 本文・path/blobの範囲 |
+|---|---|---|
+| commercial-return | P271 `a6ed65cea563fec6a90d5636f33f54f98526e660` | 指示SHA一致。返却3文書を読了。 |
+| hq-return | P263 `7db86c5fd31c198e69713c3f2726bcec86118fe3` | 前巡回の後着読了範囲。現先端不変、HQ P264以降は未着。 |
+| build-out | P253 `8fb554b05e37ba34323bca7f9f5530027a5bb344` | 前巡回の後着読了範囲。現先端不変、Build P254以降は未着。 |
+| businesses-1-15 | P271 `23aac56133a884ee472a15118f01f4eddedc57ff` | P271本文/path/blobは既読。ネイティブ完了画面は未確認。 |
+| businesses-16-50 | P283 follow-up `993a6c2371ce357eee3135f1cd6776ec834c1cea` | P267、a54d follow-up、P269、P283追記の後着cutoffを既読。 |
+| businesses-51-100 alternative | P284 `ac897581b6af56a89e3c73043e9149974822971e` | `codex/returns/businesses-51-100-patrol284.md` blob `22757f70bc2c7aa67480d5b3393cc96c561cf5ef`を本文/path/blob照合。通常名元laneは未取得。 |
+| core-return | P276 `f93ac6fa049d75454fa88fc51afd4dd2f064a30c` | 前巡回の後着読了範囲。`codex/returns/core.md` blob `5104e4ce86ae97b539597095e5d6ad067cbbac22`。CORE P277以降は未着。 |
+
+事業51–100代替P284は前回P283 `96dccbfe07f7c93d905ce94a9f8d120c492c1edc`を親とし、前巡回に読んだP271商業・CORE P276の文書状態を再記録している。HQ P263/Build P253の先端は開始時も不変で、商業P271を検証・集約した後続本文は今回未着。P284の内容は代替部門文書の記載であり、元laneやtracker/業務原票の独立取得ではない。
+
+### 追跡原票と未解決事項
+
+正規tracker/custodian/ACL、実担当者の期間付きassignment/accepted claim、公式照合日field定義・timezoneおよび同scopeの最新completed audit eventは引き続き未取得。前巡回で記録したDrive候補sheetの全セル検索（8指定範囲、「照合日」一致0件）はその候補範囲に限られ、別tracker・範囲外・監査ログ全体の不存在を意味しない。担当者・照合日を推測や更新日時で補わない。
+
+P210 cutoff差は訂正要・未解消。Build P210の開始cutoff欄（B1/B16 P214、B51代替/商業/CORE P216）と同文書実読表（B1/B16/B51 P212、商業/CORE P214）の差について、訂正commit/履歴またはscope/ref/timezone/測定時刻の揃う独立権威原典は取得できていない。表・判定は変更しない。
+
+照会文は送信していない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。ジョブ・モデル・設定変更なし。
+
+### やりのこしたことは？
+
+- tracker registry/schema・custodian/ACL履歴、実assignment/accepted claim履歴、公式date-field/timezoneとlatest completed audit eventを承認済みread-only原票から取得し、本部照合する。
+- P210の訂正commit/改訂履歴または条件が揃った独立時点差原典を取得し、訂正要否を確定する。
+- 商業P271のHQ/Build後続検証・集約cutoffを到着後に本文/path/blobで確認する。
+- 事業1–15の画面完了状態と事業51–100通常名元laneのref/本文を確認する。代替P284で元laneを補わない。
