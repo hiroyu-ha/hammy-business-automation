@@ -3000,3 +3000,21 @@ HQ P253の対象BuildはP244で、Build P245/P246を検証したものではな�
 HQ P254 cutoffはBuild P245/B1 P262ほか。開始時B1 P263はcutoff後でHQ検証対象外。B51–100元レーンは未取得。P210 cutoff不一致は訂正要・未解消（訂正原典なし、時点差とも未認定）。job画面の実測なし。チェックリスト判定変更0/PASS格上げ0。STOP/HOLD50維持。根拠・未取得閉鎖情報源は `codex/returns/build-out/FINAL-v2.md` 巡回247節。
 
 読了cutoff後の再`git ls-remote`では事業1–15 `cc66cea8c8fc704f90254469dd19a6192a389320`、事業16–50 `d92a3d60d416267ef398ef7ba5cc96681081dc76`、事業51–100 ref `209f7edb8cfbd28cc24c61dcef22608d8f43051b`、CORE `92eb60a4c9c14e5fec41e9ec812711e3f4ed4b0d`へ前進。SHAのみの観測で、内容・path/blob・巡回番号・完了状態は未確認。今回cutoff外・未読・未検証。Build/HQ/商業/featは開始値不変。
+
+## 巡回248 集約出典・cutoff（2026-12-04 JST）
+
+開始時`git ls-remote`/fetch：Build P247 `e4201660392313f5bb23ec9221a53a5fe84063b0`、HQ tip `10e86be77807ab6bc96bcdba88fd76b8e6096f2a`、事業1–15 P264 `cc66cea8c8fc704f90254469dd19a6192a389320`、事業16–50 P258 `d92a3d60d416267ef398ef7ba5cc96681081dc76`、事業51–100代替P273 `209f7edb8cfbd28cc24c61dcef22608d8f43051b`、商業P263 `e8c48f9b09026c4bd1c0bb29d95e4240bdece73e`、CORE P266 `92eb60a4c9c14e5fec41e9ec812711e3f4ed4b0d`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。
+
+| source | commit — path / blob SHA |
+|---|---|
+| HQ P255 | `adcadeae80b2b1e9f81a36c1e4a84ef6a2376104` — `codex/returns/hq.md` / `065b795ccae18f5730b5be1fbbe4861779630476` |
+| HQ P255 post-push ref-note tip | `10e86be77807ab6bc96bcdba88fd76b8e6096f2a` — same path / `9e94b70abaf03ebf64a5cd027cb15fbe24c24e34` |
+| B1 P264 | `cc66cea8c8fc704f90254469dd19a6192a389320` — `codex/returns/businesses-1-15.md` / `d67b4ab7bc57fed7bec3cf5ec526609b6a1ec5bd` |
+| B16 P258 | `d92a3d60d416267ef398ef7ba5cc96681081dc76` — `codex/returns/businesses-16-50.md` / `e521ade752f9ac82ae5360a8810a9282e90c9d1e` |
+| B51–100 alt P273 | `209f7edb8cfbd28cc24c61dcef22608d8f43051b` — `codex/returns/businesses-51-100-patrol273.md` / `e02a3a4110e43ee9dfb3051a0cb2efacc627f99b` |
+| Commercial P263 | `e8c48f9b09026c4bd1c0bb29d95e4240bdece73e` — `commercial-execution.md` / `3b248d819b275f63a8790571f22d0750ee2ab635`; `commercial-owner-handoff.md` / `5cbf50ba286088257df3b5d703e1981ba27fc27d`; `divisions/commercial-execution.md` / `c5ee9bf756bf1051b04330bbb1d75a3db2fb4682` |
+| CORE P266 | `92eb60a4c9c14e5fec41e9ec812711e3f4ed4b0d` — `codex/returns/core.md` / `18f4cf09132f00d78bcf9f2fac25136251eb4358` |
+
+HQ P255はBuild P246を文書照合。HQの追記tip 10e86beはpost-push refのSHA-only一覧でBuild P247未検証と記録。上記の最新部門返却はHQ P255 cutoff後。P210訂正要・未解消、訂正原典なし、時点差解消とも認定しない。判定変更0/PASS格上げ0、STOP/HOLD50維持。job管理画面の新規実測なし・7日安定日数の加算なし。セレブリックス関連の新規作業差分なし。
+
+読了後の再`git ls-remote`で、事業16–50 `8f64e3ce526669bbb5971b77b1399c9aef730687`、事業51–100代替ref `dc7fc49b171c4963b32b0dc599cb6ddd055eee74`、CORE `5e350c7964d64868ce31bf3fb1bdbd75a00fdf20`へ前進を確認。先端SHAのみで追加fetch・本文/path/blob未読。今回cutoff外・未検証、巡回番号と完了状態は未確定。Build/HQ/B1/商業/featは開始値不変。
