@@ -1521,3 +1521,19 @@ receipt、全run履歴、設定監査、宛先側受領/適用/拒否記録、�
 | `6b05900f418481918dd2d08bec65ef5a` | active/enabled・毎時45分 | 20:45 / 20:48:08 / 20:50:26 | `e07ab646-b650-832f-a084-b4abb39a5ed1` | result ID一致・completed。delivery receiptなし、重複未確認 |
 
 **不足:** peekで得たのは現在状態とlatest-run/result metadataで、当日の全発火一覧ではない。全run history画面のrun ID・予定/発火/終了時刻・status・payload/business key、各runのDelivery detailにあるreceipt IDと配送先、settings/audit historyの変更者・変更前後値、配送先event audit（同じstable business ID/idempotency key）を取得し、重複有無と配信を独立に照合する必要がある。結果がcompletedでもreceiptや受領を推定しない。run/jobへの変更・再有効化・作成・改名・手動実行・再送は行っていない。
+
+## 巡回232 read-only確認（2026-12-03 21:50 JST）
+
+既存7 exact IDに対するpeekで得た最新metadata。全件のlatest-result run IDはlatest-run IDと一致し、status completed、failure=false。これはrun metadataであり、delivery成功を示さない。6件active/enabled、1件finished/disabled。時刻はUTCからJSTに換算。
+
+| exact job ID | 状態・周期 | 最新run（予定 / 開始 / 終了 JST） | run ID | delivery/重複 |
+|---|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | active・日次09:00/15:00/21:00 | 21:00 / 20:56:06 / 21:00:53 | `ef94e423-0210-8323-8c6e-830414e1aa15` | receiptなし・重複未確認 |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | active・毎時 | 21:09:49 / 21:09:57 / 21:15:56 | `0ebecae8-cde4-832b-9fc0-e170a7ef30bc` | receiptなし・重複未確認 |
+| `6b0637c0d84c81918b39426079e2bdbe` | finished/disabled・終了済 | 11/30 23:00 / 23:01:48 / 23:07:57 | `5159a553-8018-8332-a65a-06faa58a1a75` | 12/03実行は最新peekで観測せず。全履歴なし |
+| `6b0613a89ce081918c5eafe9357893c6` | active・日次09:30/15:30/21:30 | 21:30 / 21:26:02 / 21:34:55 | `e42b0ed3-5cc4-832c-9a7a-eba7f5c23c00` | receiptなし・重複未確認 |
+| `Automation_ef584e3760788191bc70294b263500b4` | active・日次08:00 | 08:00 / 07:59:31 / 08:04:05 | `83e1c0da-3b30-8323-96d5-9457fea27f4b` | receiptなし・重複未確認 |
+| `6b05ba93e590819189c44d2e0b766710` | active・日次09:00/15:00/21:00 | 21:00 / 20:55:15 / 20:57:31 | `2f77fa2d-afb8-8331-957c-673c935fb082` | receiptなし・重複未確認 |
+| `6b05900f418481918dd2d08bec65ef5a` | active・毎時45分 | 21:45 / 21:44:41 / 21:48:01 | `7a50d31b-7f60-8326-b618-f64f1599c57f` | receiptなし・重複未確認 |
+
+peek測定は21:49:54 JST頃。取得範囲は管理状態・scheduleと各jobの最新run/resultのみ。当日全run history、delivery receipt/宛先、settings audit、stable business ID/idempotency keyを含む全payloadと宛先側event auditの突合は未取得。したがって配信成否、当日全発火、重複の有無は未確認。独立照合に必要なのは各job管理画面のRun history全件とDelivery detailのreceipt ID、settings auditの変更前後値、宛先event audit（同一業務キー）。ジョブの変更・新規作成・再有効化・改名・手動実行・再送なし。
