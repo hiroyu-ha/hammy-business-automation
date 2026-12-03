@@ -2032,3 +2032,41 @@ HQ P182の独立検証は、今回の各部門先端より前の文書cutoffで�
 |CORE|`ae2f38d7b971671c163d71dc329c1ce388a9cdb5`|`491be4bfc623eca9d9c7999e3660f616a2a37a2d`|
 
 次回は各refを再fetchして本文/path/blobを実読してから集約する。ref前進だけから状態や業務原票を推定しない。
+
+## 巡回187集約（2026-12-03 JST）
+
+### 開始cutoffと実読資料
+
+開始時に`git ls-remote --heads origin`で全branch先端を測定し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`を実施した。指定SHAは実測と一致。開始先端: build-out `8d650fb54f432fb4ea739a88dfa2a179f4ad66e6`、HQ `839550e0e672ecb9af60de2b0b410b4f6e66e5b6`、B1–15 `9d8193cc756146caa2dd4611ebd8fb85d8f3ff20`、B16–50 `cf10123f2bc87b6e6f6f0388c4a2be9e51fe61ca`、B51–100 `4aeedcb3219ccf2b3d647a3e653e4f3edd5d53b2`、commercial `5083f0b90da5f8607477ad1a926182ad32488852`、CORE `491be4bfc623eca9d9c7999e3660f616a2a37a2d`。clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、main `a1644a1d8de6782ea75cea07f8a26602598bc80d`も同時に測定した。
+
+| 対象 | branch先端 / 実読path / blob SHA | 本文確認とcutoff |
+|---|---|---|
+| HQ巡回183 | `839550e0e672ecb9af60de2b0b410b4f6e66e5b6` / `codex/returns/hq.md` / `59f020c6ac349b28ab0cc3bc97c4804b3e9e3f31` | P183検証節を実読。Git文書のcutoffはbuild-out P185、B1 P185、B16 P186、B51 P185、commercial P187、CORE P187。業務原票の検証ではない。|
+| B1–15巡回186 | `9d8193cc756146caa2dd4611ebd8fb85d8f3ff20` / `codex/returns/businesses-1-15.md` / `2d0d2fc12492f54e38f21481a785458840b43331` | P186追加79行を実読。B04/B06 owner/claim・購入資格・注文から受領までの原票、7 job全履歴/receipt/audit、CMD1020全ACKと全保存先検索は未取得。clarify項目4の矛盾も訂正commit未確認。HQ P183 cutoffのB1 P185より後着。|
+| B16–50巡回187 | `cf10123f2bc87b6e6f6f0388c4a2be9e51fe61ca` / `codex/returns/businesses-16-50.md` / `c15869b57ad564cf00e2606b5ea6d76feb9e225b` | P187節を実読。B20のcurrent row/owner/claim、本番writer・追記監査、B35/B44受付I/O/receipt、B41/B45のstatus判断・移管証跡は未取得。HQ P183の文書cutoffはB16 P186までで、今回P187はその後着。|
+| B51–100巡回186 | `4aeedcb3219ccf2b3d647a3e653e4f3edd5d53b2` / `codex/returns/businesses-51-100-patrol186.md` / `f1ee3e7405bcd93b4ab10be17eb60b6f2c03aa21` | 21行の最小要旨全文を実読。B63/B86/B96/B97/B73の原票・owner/claim・QA/受入、item08全50件の一次記録/custodianは未取得。返却自身はAPI観測を申告し、実行環境のls-remote/fetchを行えていないと記載。こちらは開始時にGitで先端を実測/fetch済み。HOLD50維持。|
+| 商業巡回188 | `5083f0b90da5f8607477ad1a926182ad32488852` / `codex/returns/commercial-execution.md` / `8df7cd9a9f3c7170ee1e35786a62f2ee3bfdd147`; `codex/returns/commercial-owner-handoff.md` / `c465eb08fe560c05fbff1d8c9fd2e12a63217984` ; `divisions/commercial-execution.md` / `c9c03128b17d16702f4d444c901c336256bcbe27` | main返却P188差分とhandoff/division追記を実読。正規tracker/custodian、適用期間付き実担当、公式最新照合日は未取得。照会は既存下書きのまま未送信。HQ P183 cutoffはcommercial P187まで。|
+| CORE巡回188 | `491be4bfc623eca9d9c7999e3660f616a2a37a2d` / `codex/returns/core.md` / `49dfb31eb9219972920ea0cd0a975c93e009a819` | P188追加34行を実読。Windows原票11群、実名custodian/current claim、正規source/ACL/承認は未取得。CMD1020 `BLOCKED`維持。HQ P183 cutoffはCORE P187まで。|
+
+HQ P183の文書検証は対象時点の返却参照に限られ、今回P186/P187/P188の各部門返却をHQ検証済みとはしない。HQ P183が確認した旧cutoff先端の文書参照と、業務原票の取得を混同しない。各返却を読んでも未取得原票の状態は変わらない。
+
+### 未取得・判定
+
+未取得のまま維持: 全ラインの現claim・業務個別原票、B04/B06のowner・宛先・注文/受領、B20/B35/B44/B41/B45の本番/受付/判断証跡、B63/B86/B96/B97/B73/item08の原票、Windows原票11群、CMD1020全ACKと全保存先検索完了、jobの全run履歴・settings audit・delivery receipt・宛先側重複照合、商業trackerの正規locator・最新照合日、clarify項目4の作成者訂正commit、7日連続安定記録。閉じる情報源は各項目の正規台帳custodian/業務原票、Windows操作者の読み取り専用回収、7 ID別の管理画面履歴/配信/監査とrecipient側receipt・冪等キー記録、商業担当の公式tracker/log、clarify作成者の訂正commit、連日実測記録。推測で補わない。
++
++チェックリスト判定は変更せず、PASS格上げなし。STOP/HOLD50維持、外部送信・応募・投稿・納品なし。ジョブ変更・作成・再有効化・手動実行・再送なし。
++
++**やりのこしたことは？** 上記の未取得原票・claim・Windows11群・CMD1020証跡・job receipt/audit/独立重複照合・商業tracker照合日・clarify訂正commitの取得と、7日連続安定記録が残る。今回の新部門返却に対するHQ独立検証も未着/未確認。
+
+### 作業中の後着ref — 未fetch/未読、巡回187対象外
+
+最終`git ls-remote --heads origin`で、開始時cutoff後のref前進を観測した。新refは未fetch・未読のため、本文/path/blob/変更内容を推定せず、今回の集約対象へ含めない。
+
+|branch|巡回187の読了cutoff|最終測定の後着ref（未読）|
+|---|---|---|
+|事業16–50|`cf10123f2bc87b6e6f6f0388c4a2be9e51fe61ca`|`6818a2ccfa692d65d1b2898b96466a04dd7f2f18`|
+|事業51–100|`4aeedcb3219ccf2b3d647a3e653e4f3edd5d53b2`|`3d5752470aeb96e0aec416fb59d0b73be820a7c5`|
+|商業実行|`5083f0b90da5f8607477ad1a926182ad32488852`|`f1ce25296eb6b004e198381b5a9e606c4f450cd6`|
+|CORE|`491be4bfc623eca9d9c7999e3660f616a2a37a2d`|`9c50862307702c832a998705b428963dccf9b8a1`|
+
+次回の再測定後にfetchし、本文/path/blobを実読して照合する。HQ `839550e0…`、B1 `9d8193cc…`、build-out `8d650fb…`はこの測定では変化なし。

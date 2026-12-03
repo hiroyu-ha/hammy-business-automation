@@ -1645,3 +1645,29 @@ HQ P182は今回5部門の先端を検証対象に含まず、業務原票の独
 |B51–100|`f8c58c1cc8dbe02386be067b2c166b4c5a9095b1`|`4aeedcb3219ccf2b3d647a3e653e4f3edd5d53b2`|
 |商業|`6c65813ef963fe307fb6c0632c0bdd79a2c21e2f`|`5083f0b90da5f8607477ad1a926182ad32488852`|
 |CORE|`ae2f38d7b971671c163d71dc329c1ce388a9cdb5`|`491be4bfc623eca9d9c7999e3660f616a2a37a2d`|
+
+## 巡回187 ref/path/blob登録（2026-12-03 JST）
+
+開始時`git ls-remote --heads origin`・全branch fetchで対象先端を実測。build-outは`8d650fb54f432fb4ea739a88dfa2a179f4ad66e6`から開始。本文cutoffとblob:
+
+|対象先端|path / blob SHA|実読範囲・未取得|
+|---|---|---|
+|HQ P183 `839550e0e672ecb9af60de2b0b410b4f6e66e5b6`|`codex/returns/hq.md` / `59f020c6ac349b28ab0cc3bc97c4804b3e9e3f31`|P183の参照cutoffはbuild P185・各部門B1 P185/B16 P186/B51 P185/commercial P187/CORE P187。文書/Git参照の検証。|
+|B1 P186 `9d8193cc756146caa2dd4611ebd8fb85d8f3ff20`|`codex/returns/businesses-1-15.md` / `2d0d2fc12492f54e38f21481a785458840b43331`|79行追記。B04/B06・job・CMD1020原票等未取得。|
+|B16 P187 `cf10123f2bc87b6e6f6f0388c4a2be9e51fe61ca`|`codex/returns/businesses-16-50.md` / `c15869b57ad564cf00e2606b5ea6d76feb9e225b`|49行追記。B20/B35/B44/B41/B45の原票/owner/claim未取得。|
+|B51 P186 `4aeedcb3219ccf2b3d647a3e653e4f3edd5d53b2`|`codex/returns/businesses-51-100-patrol186.md` / `f1ee3e7405bcd93b4ab10be17eb60b6f2c03aa21`|21行最小要旨全文。B63/B86/B96/B97/B73/item08原票未取得、HOLD50維持。|
+|Commercial P188 `5083f0b90da5f8607477ad1a926182ad32488852`|`codex/returns/commercial-execution.md` / `8df7cd9a9f3c7170ee1e35786a62f2ee3bfdd147`; `codex/returns/commercial-owner-handoff.md` / `c465eb08fe560c05fbff1d8c9fd2e12a63217984`; `divisions/commercial-execution.md` / `c9c03128b17d16702f4d444c901c336256bcbe27`|3文書を実読。tracker/担当/公式照合日未取得。handoff/divisionのblobは短縮形表記。|
+|CORE P188 `491be4bfc623eca9d9c7999e3660f616a2a37a2d`|`codex/returns/core.md` / `49dfb31eb9219972920ea0cd0a975c93e009a819`|34行追記。Windows原票11群未取得、CMD1020 BLOCKED。|
+
+HQ P183はGit文書上、今回の各先端より一世代前までのcutoff。今回の新しい部門返却をHQ検証済みとはしない。判定変更なし、STOP/HOLD50維持。
+
+### 巡回187 cutoff後の未読ref
+
+最終`ls-remote`で次の前進を観測したが、新refは未fetch・未読。今回の登録表・判定には含めず、次回本文/path/blobの照合対象とする。
+
+|対象|今回読了先端|後着ref（未読）|
+|---|---|---|
+|B16–50|`cf10123f2bc87b6e6f6f0388c4a2be9e51fe61ca`|`6818a2ccfa692d65d1b2898b96466a04dd7f2f18`|
+|B51–100|`4aeedcb3219ccf2b3d647a3e653e4f3edd5d53b2`|`3d5752470aeb96e0aec416fb59d0b73be820a7c5`|
+|commercial|`5083f0b90da5f8607477ad1a926182ad32488852`|`f1ce25296eb6b004e198381b5a9e606c4f450cd6`|
+|CORE|`491be4bfc623eca9d9c7999e3660f616a2a37a2d`|`9c50862307702c832a998705b428963dccf9b8a1`|
