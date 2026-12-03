@@ -2255,3 +2255,57 @@ build-outのP181/182資料は、P181集約表から後着部門tipを補正し�
 B16と商業が開始時tipの後にさらに進んだため、ref/path/blobを確認し、本文は未検証として記録する。B16 `be2329661e51b5224ca7888ea88c3a48d34086eb`（parent `288aaa0964fef579223faf2e096f4c153e7e2511`）の`codex/returns/businesses-16-50.md` blobは`17787ac2a55d65cb3d34c4e1783e7e0039354c39`。Commercial `54c3fdbf28629080084c9324e706ba9331f18d12`（parent `9ec75e2cff26f0c1da1b250863985ad119249216`）はmain `codex/returns/commercial-execution.md` blob `e571b72f83b49752488372dfb183829652506154`、handoff `codex/returns/commercial-owner-handoff.md` blob `eeb97eba670bccd17c83c6acb590ffa9957affdc`、division `divisions/commercial-execution.md` blob `60e406aeeefe7ab5b94000d74b76d78bc1992e6b`。この2追加tipの本文は今回読了範囲外で、P183集約への反映も未確認。
 
 **やりのこしたことは？** B16/商業のcutoff後着本文、build-out後続集約、UI状態の実画面確認と各未取得原票の照合が残る。
+
+## 2026-12-03 JST — 巡回181独立検証（開始時最新返却・構築集約の照合）
+
+### 開始時の全branch実測とfetch
+
+開始時に`git ls-remote --heads origin`で全branchを実測し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`で取得した。開始時の対象先端は次のとおり。
+
+| branch | 開始時SHA |
+|---|---|
+| `codex/hq-return` | `857855e00178c4152aead84333904de439d676ba` |
+| `codex/build-out` | `6d51846ba7934828513a0ff52377079a6ee613cd` |
+| `codex/businesses-1-15-return` | `3df65068a2cd5a6fcd6d9d10fb3044b14fccb1cd` |
+| `codex/businesses-16-50-return` | `be2329661e51b5224ca7888ea88c3a48d34086eb` |
+| `codex/businesses-51-100-return` | `aad4bd26bc29231c49173eca2d14189814b8262a` |
+| `codex/commercial-return` | `54c3fdbf28629080084c9324e706ba9331f18d12` |
+| `codex/core-return` | `76f87763b3b26cc035514a272e353ab23a16c711` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+
+### 実読資料とref/path/blob照合
+
+| 対象 | 開始時先端・path・blob | 実読結果 |
+|---|---|---|
+| 事業1–15 | `3df65068a2cd5a6fcd6d9d10fb3044b14fccb1cd` / `codex/returns/businesses-1-15.md` / `c054efeae5771ff9837674c67a8c38aa84233bae` | P183返却を実読。B04/B06のowner/claim・取引原票、13事業の現行原典、job全履歴/receipt/audit、CMD1020 ACK・全保存先検索等は未取得としている。取得済みを示す根拠とは扱わない。|
+| 事業16–50 | `be2329661e51b5224ca7888ea88c3a48d34086eb` / `codex/returns/businesses-16-50.md` / `17787ac2a55d65cb3d34c4e1783e7e0039354c39` | P184返却を実読。B20/B35/B44/B41/B45のcurrent row/key、named owner/claim、本番writer、受付/receipt、権限者判断原票は未取得。|
+| 事業51–100 | `aad4bd26bc29231c49173eca2d14189814b8262a` / `codex/returns/businesses-51-100-patrol184.md` / `f131f66c71544fd1db4343af105167b0a99109af` | P184最小要旨を全文実読。B63/B86/B96/B97/B73/item08の原票、owner/claim、QA/受入は未取得。HOLD50維持の記載。|
+| 商業実行 | `54c3fdbf28629080084c9324e706ba9331f18d12` / `codex/returns/commercial-execution.md` / `e571b72f83b49752488372dfb183829652506154`; `codex/returns/commercial-owner-handoff.md` / `eeb97eba670bccd17c83c6acb590ffa9957affdc`; `divisions/commercial-execution.md` / `60e406aeeefe7ab5b94000d74b76d78bc1992e6b` | P185返却3ファイルを実読。正規tracker/custodian、期間付き実担当、公式最新照合日は未取得。照会文案は未送信。|
+| CORE | `76f87763b3b26cc035514a272e353ab23a16c711` / `codex/returns/core.md` / `dc7be2fccadd1b8dbce69d43cefeb1f1d83a5cf8` | P185返却を実読。Windows原票11群/custodian/claim未取得、CMD1020 BLOCKEDを維持。実機原票取得の証跡ではない。|
+| 構築 | `6d51846ba7934828513a0ff52377079a6ee613cd` / `codex/returns/build-out/FINAL-v2.md` / `2bbae4b48cbe3078a345bdba01b4fb12915d3432` | commit subjectは`Aggregate patrol 183 latest returns`で、本文見出しも「巡回183集約」。指定の巡回184集約はこの先端で確認できず、未着/未確認として区別する。P183集約節と後着一覧を実読した。|
+| 構築補助記録 | 同commit / `codex/returns/build-out/checklist-proposal.md` / `e71cd282faa4014dbd6298c77105fa51e3d20cad`; `codex/returns/build-out/jobs-dossier.md` / `675b0ecb2a1b97e00018053a1949db16277df758`; `codex/sessions/registry.md` / `174944cb2f494ae17ae429da63df900002b05066`; `operations/stability-ledger.md` / `8df8253b44da320a887e1d1c7942646069e0b602` | P183同期・後着ref記録・job/stability記載を実読。本文に記録されたread-only peekは今回のjob管理面確認ではない。delivery receipt、設定監査、全履歴、宛先側重複照合、7日安定の独立確認として扱わない。|
+
+P183集約の後着表に記録されたB1 P183、B16 P184、B51 P184、商業P185、CORE P185のpath/blobは、上表の各実ファイルのblobと一致した。構築側のref/path/blob登録と文書内容は照合できたが、業務原票の正しさや原票の実在性までは確認していない。巡回184と明示された構築集約の到着は確認できなかった。
+
+### 作業中のref前進とcutoff
+
+作業中の再`git ls-remote`でB16が`a68c7fb6cd82c48b6316ef1644cb7a3c9a2f0aad`、COREが`b1fef021f624d15a8b1f43c2b6d93ffe89580d2b`へ前進しているのを観測した。全branch再fetchの試行はHTTP 503（`error: RPC failed; HTTP 503 curl 22 The requested URL returned error: 503`、`fatal: expected 'acknowledgments'`）で失敗したが、対象2 branchの個別fetchは成功した。後着B16 P185のblobは`0a86d58be0c4f0c7c063dbaf5015c18d690564a1`、CORE P186のblobは`5376745d5b98bb4ec056b3a2f5d7688497b5a795`。両ファイルも実読し、B16の5件の現行原票未取得、COREのWindows原票未取得/CMD1020 BLOCKEDの記載を確認した。これらは作業中後着として区別し、開始時cutoffへ遡及させない。追加後着は今回の基準時点で未確認。
+
+### 判定と残る未取得
+
+今回の確認は公開repo上のGit参照・返却文書・blobの照合であり、業務原票/実画面の独立確認ではない。現owner/claim、事業原票、Windows原票11群、job全履歴・receipt・設定監査・宛先側重複照合、商業trackerと最新照合日、7日安定記録は未取得または未認定のまま。clarify-unknowns返却02項目4の矛盾も訂正commitを確認しておらず未解消として維持する。STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信・応募・投稿・納品なし。ジョブの変更・新設・再有効化・実行・再送なし。
+
+**やりのこしたことは？** 巡回184と明示されたbuild-out集約の到着後確認と、その集約cutoffに含まれない後着返却の照合が残る。未取得/未認定の業務原票、現owner/claim、Windows原票11群、job履歴/receipt/audit/宛先照合、商業tracker/照合日、7日安定、clarify項目4訂正commitも残る。
+
+### 追補 — 作業中に後着したB1 P184・商業P186
+
+最終前の`git ls-remote --heads origin`でB1と商業のref前進を観測し、2 branchを個別fetchして本文を実読した。以下は開始時cutoff後の資料である。
+
+| 対象 | 後着先端・path・blob | 実読結果 |
+|---|---|---|
+| 事業1–15 P184 | `6f79d514aaaaa231b0b049faa9f3ba9d248f0ee6` / `codex/returns/businesses-1-15.md` / `10be2cf632914962fbda0c768300548aaec85e79` | 項目5/6等を含む追記を実読。既存7 jobの全履歴・設定audit・delivery receipt・宛先照合、CMD1020全ACK・全保存先検索は未取得。P184本文を業務原票取得とは扱わない。|
+| 商業実行 P186 | `5f16d68e200951decfa2270fcccaf843070e59b6` / `codex/returns/commercial-execution.md` / `e6a2f10cbda5713245184d21725767428c059cb5`; `codex/returns/commercial-owner-handoff.md` / `892cfaccfc5ce12c5e51fb2d73e53565609c54ef`; `divisions/commercial-execution.md` / `f8cbd0561979e6048aa46f824a273c586f3aace9` | P186検証節、handoffとdivision追記を実読。正規tracker/custodian、実担当、公式最新照合日は引き続き未取得。照会文案は未送信。|
+
+これらの後着分はこの追補で文書として実読したが、開始時cutoffおよび構築P183集約へ遡及追加しない。build-out refは最後の再測定でも`6d51846ba7934828513a0ff52377079a6ee613cd`のまま。巡回184集約は依然確認できず、未着/未確認の扱いを維持する。未取得原票の状態、STOP/HOLD50、判定変更なし、対外送信なしの境界も維持する。
