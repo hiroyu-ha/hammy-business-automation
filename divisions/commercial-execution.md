@@ -1344,3 +1344,13 @@ HQ P211の商業cutoffはP219。構築P213後着追補は商業P220を別cutoff�
 HQ P212と構築P214は開始時未着・未読。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。
 
 やりのこしたこと：tracker・実担当者・公式照合日の原票取得と本部照合、P210 cutoff表不一致の根拠取得、HQ P212/構築P214の後着確認、業務/job原票とrecipient照合・7日安定・clarify訂正/branch inventory。
+
+### 巡回222追補 — HQ P212・構築P213の実読
+
+開始時全headsの実測後にfetch。HQ P212 `a76208d6e628b71cd451126d5769645b4ae0407b`の`codex/returns/hq.md` blob `73f1e64c95e6e8fbe3968a9a6b7d7ba7bbb16b0e`、構築P213 `4a24cbb2dc69e5e60947ff65e42b0f90571e37e4`を実読。構築P213更新文書blob: FINAL-v2 `aa68f4ccca67c4b8456fd5ee0a1d19b16a09f948`、checklist `d7e1024756712407bee1b86985f34542bfc34b76`、jobs `f3fc178afdad9592c0a7badda374cf277a320818`、registry `973c6b4a9958bea0cc7ed966d2e76b11f8bc3fe8`、stability `51b741e3094091035990fc80aadd2c73d3198a2d`。
+
+HQ P212の商業P220 cutoffと後着商業P221を分ける。構築P213も商業P220をHQ P211 cutoff後、商業P221をP213 cutoff後とする。文書参照の確認であり業務原票の独立確認ではない。P210 cutoff表不一致は未解消。job delivery unknown、recipient証跡未取得、同日記録は7日安定を証明しない。正規tracker・実担当者・公式照合日は未取得。必要原票: 責任/ACL台帳行とtracker正式登録/ACL、期間付きassignmentとowner/claim・変更履歴、定義/timezone付きdate field/valueまたはreconciliation log。各管理者・確定trackerの閲覧権限者からread-onlyで取得し、本部が識別子/scope/権限、期間/claim、date意味/timezone/最新eventを照合する。
+
+開始時はHQ P212・構築P213を取得。HQ P213・構築P214/P215は未着・未読。照会文は送信しない。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。
+
+やりのこしたこと：tracker等3項目の原票取得・本部照合、P210 cutoff表不一致の原典、構築P214/P215後着確認、業務・job原票/recipient照合・7日安定、B51元レーン、Windows/CMD1020、clarify訂正/branch inventory。
