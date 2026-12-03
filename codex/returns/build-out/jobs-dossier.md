@@ -867,3 +867,19 @@ job作成・変更・再有効化・手動実行・再送なし。
 | `6b05900f418481918dd2d08bec65ef5a` | active; hourly at :45 | `6db57e5f-9670-832c-ad61-7aa79c24e9fc` | 09:45 / 09:49:17 / 09:52:07 | completed / unknown |
 
 配信receipt・recipient受領/適用/拒否、全run履歴、schedule/settings変更auditは未取得。run IDと安定業務ID/idempotency keyをrecipient記録に結ぶ独立照合ができないため、重複は未確認。必要画面は7 ID別の「実行履歴」run詳細、「配信/通知」receipt欄、「変更履歴」schedule監査、およびrecipient側の業務ID・receipt・適用結果を含む権威監査。ジョブ新規作成・変更・再有効化・手動実行・再送なし。
+
+## 巡回190 — 既存7 ID read-only再確認（2026-12-03 10:31 JST）
+
+各IDへ個別peekし、設定・最新run metadataのみを取得した。scheduleは表示された周期の要約。6件active/enabled、集中枠1件はfinished/disabled。全7件でlatest result run IDとlast run IDが一致し、recorded statusはcompleted、failure flagはfalse。配信statusは全件unknown。結果本文は検収していないため、completedは配信・受領・業務処理完了を示さない。
+
+| Job ID | 状態 | 周期 | latest run ID | 予定 / 開始 / 完了（JST） | metadata / delivery |
+|---|---|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | enabled / active | 毎日09:00・15:00・21:00 | `e7892fc4-a278-8329-86b2-435a2a1562e3` | 09:00 / 08:59:49 / 09:04:35 | completed, failure=false / unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | enabled / active | 毎時 | `f74abb3d-1598-8328-8e85-8d13ea95839c` | 10:09:49 / 10:08:07 / 10:11:41 | completed, failure=false / unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | disabled / finished | 毎時、11/30 23:00 JSTまで | `5159a553-8018-8332-a65a-06faa58a1a75` | 11/30 23:00 / 23:01:48 / 23:07:57 | completed, failure=false / unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | enabled / active | 毎日09:30・15:30・21:30 | `e962b313-4790-8332-9d5d-b43afea1a225` | 09:30 / 09:30:32 / 09:35:10 | completed, failure=false / unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | enabled / active | 毎日08:00 | `83e1c0da-3b30-8323-96d5-9457fea27f4b` | 08:00 / 07:59:31 / 08:04:05 | completed, failure=false / unknown |
+| `6b05ba93e590819189c44d2e0b766710` | enabled / active | 毎日09:00・15:00・21:00 | `86438cd9-be54-8323-b25b-3d9f3372198d` | 09:00 / 08:58:01 / 09:00:23 | completed, failure=false / unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | enabled / active | 毎時45分 | `6db57e5f-9670-832c-ad61-7aa79c24e9fc` | 09:45 / 09:49:17 / 09:52:07 | completed, failure=false / unknown |
+
+Run details and latest result metadata were peeked at `2026-12-03 10:31 JST`; the table records only IDs, schedule summary and state/timestamps. No settings audit, complete history, delivery receipt, recipient acceptance/application/rejection, or payload/idempotency-key correlation was obtained. Independent duplicate verification remains unavailable. To close: per-ID management view `Run history` with all run IDs and timestamps; `Delivery/notifications` detail containing recipient, delivery state, receipt/message ID; `Change history` for schedule/settings; recipient-side authoritative audit with stable business ID/idempotency key and receipt/application/rejection outcome. No job was created, modified, renamed, resumed, manually run, or resent.

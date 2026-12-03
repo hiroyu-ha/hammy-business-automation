@@ -1727,3 +1727,32 @@ HQ P183はGit文書上、今回の各先端より一世代前までのcutoff。�
 | `codex/businesses-51-100-return` | `569c31d64df060389e85d50ab93bbb6b768aecea` | 未fetch・未読 |
 | `codex/commercial-return` | `07c70bf202197be9ce4c63593668f8be85b7fb96` | 未fetch・未読 |
 | `codex/core-return` | `d01af3a01213d6b3daaa4469fd11b4c5114aca48` | 未fetch・未読 |
+
+## 巡回190 — HQ/部門返却のref・blob登録（2026-12-03 JST）
+
+開始時に`git ls-remote --heads origin`で先端を実測し、全branchをfetch。build-out開始先端`45cd493ee70815910165d325987b9db4b8bb98f6`。指定refは全て開始時実測値と一致。実読範囲とblob:
+
+| 対象 | commit SHA | path — blob SHA | 範囲・留保 |
+|---|---|---|---|
+| HQ P185 | `e9f1f5c1754c0120ea290e220f1414ba173f8e4a` | `codex/returns/hq.md` — `b6e4bf0b70cc6069c06a3271484683b58bd83e05` | P185全文。Git文書/path/blob検証。cutoffはB1 P188、B16 P189、B51 P188、commercial P190、CORE P190。業務原票検証ではない。|
+| B1–15 P189 | `81673fcdd30b4d008b5b343e9bf109a7bb1cdf05` | `codex/returns/businesses-1-15.md` — `7560d26fe1e3981dbd869cc246e58cca85dcb869` | P189追記。B04/B06の正規受付・owner/claim・注文/受領原票等は未取得。|
+| B16–50 P190 | `0310a3a9a0ddd41e38a200785117338517cb3833` | `codex/returns/businesses-16-50.md` — `02292fde63ce2306694b55bba043ef2e7c1d144c` | B20/B35/44/B41/45のcurrent row/key、owner/claim、writer/受付/判断原票は未取得。|
+| B51–100 P189 | `569c31d64df060389e85d50ab93bbb6b768aecea` | `codex/returns/businesses-51-100-patrol189.md` — `789582bc166b1077f4bda205cd84dba246dc9214` | 要旨全文。B63/86/96/97/B73と項目08原典・owner/claim・QA未取得。HOLD50。|
+| 商業P191 | `07c70bf202197be9ce4c63593668f8be85b7fb96` | `codex/returns/commercial-execution.md` — `d31edba4c17bd675349eb044033420d6dc6f3ff2`; `codex/returns/commercial-owner-handoff.md` — `e0e8df70e80218358919711ed3e69ccef8f74dae`; `divisions/commercial-execution.md` — `e58aa1acd44c29c4c10ed8e680f3c04b2449ab0e` | 3文書のP191追記。正規tracker/current owner/最新照合日は未取得、照会未送信。|
+| CORE P191 | `d01af3a01213d6b3daaa4469fd11b4c5114aca48` | `codex/returns/core.md` — `d769a8d889136baaf4144b2a9ca55f2e9f55dbee` | P191全文。Windows原票11群・custodian/ACL/承認経路未取得、CMD1020 BLOCKED。|
+| clarify返却02 | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | 項目4のtip確認記述と末尾未取得の矛盾を再読。訂正commitなし、未解消。|
+
+HQ P185は上記の過去cutoffにおけるGit文書検証。各部門の今回先端はHQ cutoff後のものを含み、HQ検証済みとしない。各返却文書の記録は業務原票の取得を意味しない。
+
+### 巡回190 cutoff後に観測した未読ref（2026-12-03 10:35 JST）
+
+`git ls-remote --heads origin`で次の更新を観測。refのみ記録し、fetch/本文読了はしていない。今回の集約cutoff外。
+
+| branch | tip SHA | 状態 |
+|---|---|---|
+| HQ | `d0529176a2d1a0d2350b1d3ec9ec99551e064253` | 未読後着 |
+| B1–15 | `f991e1a372d5fd7fc7a8719ef3257ab5a1c76957` | 未読後着 |
+| B16–50 | `63c4a42a0c847832509b4f5ab11d7fa71ab719dc` | 未読後着 |
+| B51–100 | `294de27ee32c15c8ea6daa0402ed4d007572cf61` | 未読後着 |
+| commercial | `78b6a99e989acbff967a40ee81c3bd97d15aa763` | 未読後着 |
+| CORE | `e5a1f82eb3a23dad14a2858989cf09d590cf2eba` | 未読後着 |
