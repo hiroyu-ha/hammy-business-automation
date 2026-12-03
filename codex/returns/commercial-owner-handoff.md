@@ -1144,3 +1144,17 @@ HQ198 `codex/hq-return@61e50bdb30af683a5ccc0cc2ec222033ff3cfe2f`と構築199 `co
 ### 巡回206追補 — 後続cutoff
 
 HQ199 `aa48f6bd9651b74c92da54e4e68aec9dcbd8ad55`（`codex/returns/hq.md` blob `17418a8122d072f24e7f846baac70a6c0639ca74`）と構築200 `0cee905b85fa222f67a333faa1c7289f6a06b01f`（`codex/returns/build-out/FINAL-v2.md` blob `0f8f2ad7b46efd206600b04aa7ba6609e1d0050b`）を実読した。HQ198・構築199のcutoffはP203でP204を含まないが、HQ199と構築200のcutoffはP204 `2e04a822c254598b1ed0d0f64109ff530b702dc8`を含む。従ってP204は後続2資料で返却文書として確認済み・集約済み。構築200の記録も、Drive master v35を参照した文書照合にとどまり、公式照合日field/log原票の取得を示していない。正規tracker/custodian、実担当者、最新日付は引き続き未取得。前記の依頼仕様にある3種の原票・持ち主役割・read-only経路を維持する。依頼セットは下書きで送信していない。
+
+## 巡回207 — 原票請求先・返却形式の更新（下書き・未送信）
+
+開始時に全branchを`git ls-remote --heads origin`で測定後fetchし、指定資料を実読した。HQ199 `aa48f6bd9651b74c92da54e4e68aec9dcbd8ad55`（hq.md blob `17418a8122d072f24e7f846baac70a6c0639ca74`）と構築200 `0cee905b85fa222f67a333faa1c7289f6a06b01f`（FINAL-v2 blob `0f8f2ad7b46efd206600b04aa7ba6609e1d0050b`）のcommercial cutoffはP204 `cb79f721…`。HQ200 `72851480fe2878d1ac09718dc4d5ca04c77c1f4d`（hq.md blob `1ed48f6d189630f41a471d685946080591be1b14`）と構築201 `1b72ee6028204f30cce96deab677d589174b1f59`（FINAL-v2 blob `e9c60b0e981c90228e6f119b64ffdadaa56df6b4`）のcommercial cutoffはP205 `2e04a822…`。現在の自部門P206 `56194582…`はHQ200/構築201後で、未検証・未集約として区別する。P200/201は到着済み・実読済みであり、未着扱いではない。
+
+| 誰に（役割） | 要求する原票・owner/claim | 返却形式 | 本部が確認する点 | 状態 |
+|---|---|---|---|---|
+| HQ責任/ACL台帳管理者、tracker登録管理者 | custodian根拠原行、正式tracker登録名称/ID/locator、対象tab/field/log、閲覧権限ACL原票 | 非公開read-only参照。公開repoには顧客・案件値、実名、locatorを転載せず、原票種別と取得状況のみ記録 | 責任台帳上のscope/custodian、正式登録locator、ACLと対象範囲の一致 | 未取得 |
+| 責任表管理者、または原票で特定されたcustodian | scopeと適用期間つき現行割当原行、owner/claim欄、変更履歴・根拠locator | 現行行と履歴をread-onlyで提示。個人名・案件値は公開返却へ転記しない | owner/claimの適用範囲・有効期間・変更履歴が一致し、実担当者を原票で特定できるか | 未取得 |
+| 正規tracker確定後のdate field/log閲覧権限者 | 公式date fieldまたはreconciliation log原記録（locator、値、timezone、field定義、記録時点） | 非公開read-only提示。値は原票確認まで公開返却へ書かない | 対象が公式最新照合日であること、field定義/timezone/記録時点の整合 | 未取得 |
+
+P205返却が未取得としている事項と構築201のsource-read限界に沿った依頼仕様。役割から実名ownerを推定せず、照会文・請求文は送信しない。STOP/HOLD50維持、対外送信・投稿なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？** 3役割から原票を得て本部照合すること、P206をHQ200の後続検証・構築201後続集約で確認すること。

@@ -2178,3 +2178,45 @@ HQ198 `codex/hq-return@61e50bdb30af683a5ccc0cc2ec222033ff3cfe2f`の`codex/return
 cutoffの差を記録する。HQ198（tip `61e50bdb…`）と構築199（tip `93941cbe…`）では商業P203 `2ce8a800…`が対象で、P204はそのcutoff後だった。一方、HQ199（tip `aa48f6bd…`）はcommercial P204 `2e04a822c254598b1ed0d0f64109ff530b702dc8`の3文書をpath/blob付きで実読し、構築200（tip `0cee905b…`）も同じP204を集約cutoffとして収載している。したがって「P204はHQ未検証・構築未集約」はHQ198/構築199までに限る。HQ199/構築200の文書範囲ではP204が対象として確認された。これはGit返却の独立文書照合・集約の範囲であり、業務tracker原票の取得や照合日そのものの独立確認ではない。
 
 構築200のP204後着扱い・Drive master v35への参照と照合限界も実読した。同記録は正規trackerのdate field/log locatorがなく公式最新照合日を確定できないとしている。これは返却文書の所見として採録し、こちらでDrive原票や最新日を独立取得したとはしない。未取得3項目、必要原票・持ち主役割・取得経路は本返却およびhandoffの直前節どおり。照会文は送信していない。STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信・応募・投稿・納品なし。
+
+## 巡回207 — HQ199/200・構築200/201の実読反映
+
+### 開始時実測と読了資料
+
+開始時に`git ls-remote --heads origin`で全branchを実測し、その先端から`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`を実行した。接続エラーはなく、fetch後refと一致した。
+
+| branch | 巡回207開始tip |
+|---|---|
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `codex/build-out` | `1b72ee6028204f30cce96deab677d589174b1f59` |
+| `codex/hq-return` | `72851480fe2878d1ac09718dc4d5ca04c77c1f4d` |
+| `codex/businesses-1-15-return` | `a13c739834cce8570dcbcf1209456a292c2d9c4b` |
+| `codex/businesses-16-50-return` | `77668c59514d0d53c759a3662a2cc267d41f3d0a` |
+| `codex/businesses-51-100-return` | `d03a8c2957e4ae51fdda0a1504cde383a8837631` |
+| `codex/commercial-return` | `561945826b5c8e6ff656774bf46a5bcc213076c8` |
+| `codex/core-return` | `ca65d8cb3d2709ed78de6008e1057aaca8d75004` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+
+実読した記録は次のとおり。
+
+| source | ref・path — blob | commercial cutoffと読了範囲 |
+|---|---|---|
+| HQ199 | `codex/hq-return@aa48f6bd9651b74c92da54e4e68aec9dcbd8ad55` / `codex/returns/hq.md` — `17418a8122d072f24e7f846baac70a6c0639ca74` | commercial P204 `cb79f721…`の3返却文書を読了。HQ199はP204より後の現行P206を含まない。Drive master v35を読んだとの記録はあるが、原票と正規row/locatorに対応できず、公式照合日は独立確認できないとの留保。|
+| HQ200 | `codex/hq-return@72851480fe2878d1ac09718dc4d5ca04c77c1f4d` / `codex/returns/hq.md` — `1ed48f6d189630f41a471d685946080591be1b14` | commercial P205 `2e04a822…`の3文書を実読。tracker・custodian・実担当・公式最新照合日の業務原票は未取得としている。現行P206 `56194582…`はHQ200 cutoff後。|
+| 構築200 | `codex/build-out@0cee905b85fa222f67a333faa1c7289f6a06b01f` / `codex/returns/build-out/FINAL-v2.md` — `0f8f2ad7b46efd206600b04aa7ba6609e1d0050b` | commercial P204 `cb79f721…`を集約表に収載。開始時にあった最新P205を含まないcutoff。|
+| 構築201 | `codex/build-out@1b72ee6028204f30cce96deab677d589174b1f59` / `codex/returns/build-out/FINAL-v2.md` — `e9c60b0e981c90228e6f119b64ffdadaa56df6b4` | commercial P205 `2e04a822…`の3返却文書を収載し、HQ199の検証cutoffはP204 `cb79f721…`と区別。現行P206は構築201 cutoff後。|
+
+従って、HQ199・構築200の対象はP204、HQ200・構築201の対象はP205である。巡回207開始時の自部門P206 `561945826b5c8e6ff656774bf46a5bcc213076c8`（`codex/returns/commercial-execution.md` blob `9271e5ee809239ee190aa2f0aa2afa5c0dcddbbd`、`codex/returns/commercial-owner-handoff.md` blob `f22c0f7036c2fe17159516a419a0796e62380f1f`、`divisions/commercial-execution.md` blob `bada7a6ba5ed0c2c2501efc47bb34fedc0334da5`）はそれら4資料すべてのcutoff後である。したがってP206はHQ200未検証・構築201未集約として扱う。これはcutoffの差の記録であり、P205の記載を業務原票の独立確認と同一視しない。
+
+### 未取得項目ごとの原票・owner/claim・取得経路
+
+| 項目 | 要る原票・owner/claim | 持ち主の役割 | 具体的なread-only取得方法／本部照合 | 状態 |
+|---|---|---|---|---|
+| 正規tracker/custodian | HQ責任・ACL台帳のcustodian根拠原行、正式tracker登録の名称/ID/locatorと対象tab・field・log、ACL権限原票 | 責任/ACL台帳管理者、tracker登録管理者 | まず責任台帳の根拠原行でcustodian役割とscopeを確認し、次に正式登録台帳からtracker locatorを取得、ACL原票と対象tab/logをread-onlyで突合。本部は登録情報・権限・範囲が一致するか確認する。公開返却にはlocatorや案件行を転記しない。未取得。|
+| 実担当者 | 対象範囲・有効期間付きcurrent assignment原行、owner/claim欄、変更履歴と根拠locator | 責任表管理者、または原票で特定されたcustodian | 責任表の対象scopeの現行行・有効期間・変更履歴をread-only取得し、owner/claimがいつから有効かを本部が照合する。氏名は原票を確認するまで記録しない。未取得。|
+| 公式最新照合日 | 正規trackerの定義済みdate field、または公式reconciliation logの原記録（locator、値、timezone、field定義、記録時点） | 確定trackerの該当field/log閲覧権限者 | trackerをread-onlyで開き、該当fieldと公式logを参照。値・timezone・定義・最新記録時刻を本部が突合する。原票が得られるまで日付は未取得。|
+
+3項目は未取得のまま。依頼セットは下書きのみで、照会文は送信しない。STOP/HOLD50維持、対外送信・投稿なし、判定変更・PASS格上げなし。定期job変更・新規作成・再有効化・実行・再送なし。
+
+**やりのこしたことは？** P206をHQ200の次回検証・構築201以降の次集約で実読照合すること。上記3項目の原票とowner/claimを持ち主から取得し、本部が照合すること。

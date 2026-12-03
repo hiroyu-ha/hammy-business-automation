@@ -916,3 +916,17 @@ push前にHQ/B1/B16/B51の先端前進をSHAのみ観測した。後着先端は
 HQ199 `codex/hq-return@aa48f6bd9651b74c92da54e4e68aec9dcbd8ad55`の`codex/returns/hq.md` blob `17418a8122d072f24e7f846baac70a6c0639ca74`と、構築200 `codex/build-out@0cee905b85fa222f67a333faa1c7289f6a06b01f`の`codex/returns/build-out/FINAL-v2.md` blob `0f8f2ad7b46efd206600b04aa7ba6609e1d0050b`を実読した。HQ198・構築199が対象としたP203とはcutoffを分け、HQ199と構築200は商業P204 `2e04a822c254598b1ed0d0f64109ff530b702dc8`をそれぞれ実読・集約対象としている。よってP204の文書照合・集約は後続資料で確認済み。ただしtrackerの正規custodian、実担当者、公式最新照合日の業務原票は未取得。構築200記載のDrive master v35参照も、date field/log原票の取得や最新日確定を示さない。
 
 正規tracker/custodianには責任/ACL台帳の根拠行、正式tracker登録locatorと権限原票が必要。実担当者には期間付き現行割当原行と変更履歴が必要。公式最新照合日には確定trackerの日付fieldまたは公式照合log原記録（locator・値・timezone・定義）が必要。持ち主の役割と取得経路は直前の表どおりで、3項目とも未取得のまま。照会文は送信していない。STOP/HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
+
+## 巡回207 — HQ/構築cutoffと未取得項目
+
+開始時`ls-remote`実測・fetchは成功。HQ199 `codex/hq-return@aa48f6bd9651b74c92da54e4e68aec9dcbd8ad55`（hq.md blob `17418a8122d072f24e7f846baac70a6c0639ca74`）と構築200 `codex/build-out@0cee905b85fa222f67a333faa1c7289f6a06b01f`（FINAL-v2 blob `0f8f2ad7b46efd206600b04aa7ba6609e1d0050b`）を実読。両者の商業cutoffはP204 `cb79f721…`。HQ200 `codex/hq-return@72851480fe2878d1ac09718dc4d5ca04c77c1f4d`（hq.md blob `1ed48f6d189630f41a471d685946080591be1b14`）と構築201 `codex/build-out@1b72ee6028204f30cce96deab677d589174b1f59`（FINAL-v2 blob `e9c60b0e981c90228e6f119b64ffdadaa56df6b4`）も実読し、両者はP205 `2e04a822…`を対象に含むと確認した。自部門P206 `561945826b5c8e6ff656774bf46a5bcc213076c8`は後続であり、HQ200未検証・構築201未集約。
+
+| 未取得 | 必要な原票・owner/claim | 持ち主の役割 | 次のread-only取得経路 | 状態 |
+|---|---|---|---|---|
+| 正規tracker/custodian | HQ責任/ACL台帳の根拠行、tracker正式登録/locator/tab/field/log、ACL原票 | 責任/ACL台帳管理者、tracker登録管理者 | 台帳原行からscope/custodianを特定し、正式登録・ACLとtracker対象範囲を突合 | 未取得 |
+| 実担当者 | scope/期間つき現行割当原行、owner/claim欄、変更履歴・根拠locator | 責任表管理者、または原票で確認されたcustodian | 現行行と履歴をread-only取得し、適用期間・scopeを本部確認 | 未取得 |
+| 公式最新照合日 | 正規trackerのdate fieldまたは公式log原記録（locator/値/timezone/定義/記録時点） | 確定trackerの該当field/log閲覧権限者 | trackerとlogをread-onlyで参照し、本部が値・定義・timezone・最新性を照合 | 未取得 |
+
+HQ199はDrive master参照・文書検索を記すが、正規row/key/locatorに対応付けられず業務原票と照合日を確定していない。構築200/201の記録も原票の独立取得を意味しない。照会文は送信しない。STOP/HOLD50維持、対外送信・投稿なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？** 3項目の原票取得と本部照合、P206のHQ・構築次回cutoffでの実読確認。
