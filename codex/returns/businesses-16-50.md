@@ -6063,3 +6063,68 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品・本番書込み�
 - B20本番writer監査/append receipt、B35/B44受付I/O・receipt、B41/B45決定/通知/移管証跡を取得する。B41/B45の状態は取得後に判定する。
 - P210訂正原典、clarify項目4の訂正根拠/private branch inventory、B04/B06の現行原票を取得する。
 - 商業P248・CORE P252は、本部提示上未着・未読。到着後に別cutoffで本文を確認する。
+
+## 巡回244 — HQ P240・Build P233最新cutoffと未取得証跡の継続
+
+### 開始時照合
+
+開始時`git ls-remote`（2026-12-03 22:10 JST頃）でB16 `8c497c5112477f0b75d1ffe2d7cc3e3596679dfd`を観測。本部提示のP243完了先端と一致した。P243 commit parentはP242 `677db1c3338bd32c6f36727ddbfecc5011595851`、author/committerはLPアトリエハマ `<lpatorieham@gmail.com>`、subjectは`Record patrol 243 HQ and build cutoff review`。Git commit時刻22:06:01 JSTと、本部報告完了時刻22:06:05 JSTは別値で記録する。作業時のGit identityと直前commitの署名も指定どおり確認した。
+
+| branch | 開始時先端 | 実読・確認範囲 |
+|---|---|---|
+| `codex/businesses-16-50-return` | `8c497c5112477f0b75d1ffe2d7cc3e3596679dfd` | P243完了commit、parent、return path/blobを照合 |
+| `codex/hq-return` | `0571c5d7a5dfc355f4e3354c1e7a0d60b2edf956` | P240独立検証本文とその後続ref注記を確認。本文commitは`d54e6b8063887e7ad4687cb0df8a9fd3ff808c5f`、parent `8ae89454f04cb73b8ee3a84814ce683d6f2a5f66`、`codex/returns/hq.md` P240本文blob `20a5a4d1cbccaffc0dd9684ebbab445cfb1e4beb`、tip注記blob `53028d643fd717f89113d74ffb22cdfec05607d0` |
+| `codex/build-out` | `3240b292e3f0608a3caa4bd7a3512041bcb6d044` | Build P233集約commit（parent P232 `5b6581aca4b6b1034a54ac1dbb2f11be870bbdfc`）と全5変更path/blobを実読 |
+| `codex/commercial-return` | `b6dfe36ff216d115bc79d790ca2a97c328ceab10` | refのみ測定。本文は今回の依頼対象外で実読していない |
+| `codex/core-return` | `ad3b63600a49eae166783f364f9ba7793c3d425c` | refのみ測定。本文は今回の依頼対象外で実読していない |
+
+他の測定ref: B1 `14a446d7e20634a4fb4b6f5320ecc0960fdbd6f2`、B51 `b7388d09c8b1eddd69f23e3639999cdd55f669b7`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。これらは先端測定であり、今回の本文実読対象ではない。
+
+### HQ P240とBuild P233のB16範囲
+
+HQ P240検証表はB16 P242 `677db1c3338bd32c6f36727ddbfecc5011595851`、parent P241 `047c1c96dc5c4d0497baff24912e675d3f39697f`、return blob `ca375d6f98c72d6c40f37a4e183a2c240660d83a`を照合している。これはGit文書・参照の独立確認で、業務原票・現行row/key・owner/claim・receiptを検証したものではない。HQ P240には今回のB16 P243 `8c497c5112477f0b75d1ffe2d7cc3e3596679dfd`の収載記載がない。
+
+Build P233 commit `3240b292e3f0608a3caa4bd7a3512041bcb6d044`（parent P232 `5b6581aca4b6b1034a54ac1dbb2f11be870bbdfc`、subject `Aggregate patrol 233 HQ and department returns`、commit時刻22:09 JST）の新規5 pathを読んだ。
+
+| path | P233 blob | B16との関連 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `4bd79aa4bd6e6bb7573d305542cd43e7c8ee7a88` | 集約cutoff表はB16 P242 `677db1c…` / parent P241 / blob `ca375d…`。P243 SHA・blob・cutoffの収載記載はない |
+| `codex/returns/build-out/checklist-proposal.md` | `cbccd18dd38e1ee57b0adc5bbe3a7c8a2931197c` | 判定据置・PASS格上げなしを記録 |
+| `codex/returns/build-out/jobs-dossier.md` | `7d89dd9022f1590b99e4cc19bd15e6ac43780d1e` | 既存7 jobのread-only最新run metadata追記。receipt・宛先event・全履歴・settings auditは未取得と記録 |
+| `codex/sessions/registry.md` | `db6ecfdc1a0f07449da39c65010b3b54a01d3c11` | P233のcutoff登録 |
+| `operations/stability-ledger.md` | `c66937377f2c34dc629997fd0595e1c329265b31` | 同日観測追記、7日安定を認定せず |
+
+P243のB16 commit時刻（22:06:01 JST）がBuild P233の時刻（22:09 JST）より前でも、それだけではBuildの入力snapshotにP243が到着・読了していたとは証明できない。P233本文で明記されたB16 cutoffはP242であり、P243の収載は未確認として扱う。巡回244開始時点ではHQ P240とBuild P233の両方で確認された最終B16 SHAはP242だった。作業中に後着したHQ P241がP243を検証したため、現在は「HQ P241でP243の文書/Git参照を検証済み、Build P233 cutoffはP242、次のBuild集約へのP243収載は未確認」というcutoff区分に更新する。
+
+### 未取得項目 — 取得物・保管責任者の役割・read-only経路
+
+前回のDrive read-only検索で見つかったのはmaster index v79と、匿名・非本番QAと題されたB20 v76のみ。今回それらを再検索・再取得していない。B20 v76は引き続き本番writerの証拠にしない。以下の役割名は取得を依頼すべき責任者の職務で、実名custodianやclaimではない。
+
+| 対象 | 要る原票と照合キー | 依頼先の役割・取得経路 | 現状 |
+|---|---|---|---|
+| 35事業全件 | canonical current row/key、状態・確認日時・次action、receipt ID、named owner/claim register。事業IDと原票の同一keyで突合 | 各事業のcanonical record custodianとowner/claim register管理者に、既存の承認済read-only exportまたは監査閲覧経路を依頼 | 現行原票・receipt・実名custodian/owner/claimは未取得 |
+| B20 | 本番シートcurrent row/key、writer identity/権限、時刻付きappend event・監査ログ・receipt。row/key一致で照合 | production sheet custodian、writer/API監査管理者、owner register管理者から既存read-only監査exportを取得 | v76は匿名QA/非本番のみ。production writer・append receipt・named claim未取得 |
+| B35・B44 | 受付request/response・I/O payload metadata・受領先・receipt ID/時刻、current row/key、claim register | 受付system custodian・receipt管理者・owner register管理者から既存request audit/receipt read-only exportを取得 | I/O・receipt・named claim未取得 |
+| B41・B45 | 現行decision recordと決裁参照、通知送信/受領receipt、移管元/先受領証跡、current keyとowner/claim | decision-record custodian、通知receipt保管者、移管元/先record custodianから既存audit・受領記録をread-onlyで取得 | 終了/脱落/継続は未判定。decision・notice・transfer証跡とnamed claim未取得 |
+| P210 cutoff | 表の訂正commit（parent/path/blob、時刻、ref SHA）または時点差を説明する時刻付き独立原典 | P210作成者またはHQ record custodianの既存revision/audit historyをread-only閲覧 | 訂正原典なし・不一致未解消 |
+| clarify項目4/private branches、B04/B06 | 項目4訂正の根拠commitとref inventory。B04/B06 current transaction/order record、owner claim、QA/receipt | private repo custodianのread-only ref inventory、B04/B06 record・order・receipt custodianの既存記録export | 未取得 |
+
+今回Driveの追加検索、業務原票へのアクセス、外部者への連絡・依頼はしていない。P243に記録済みの過去検索結果を今回の新規取得として扱わず、原票が存在しないとも推測しない。
+
+### 境界と次回確認
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品・本番書込みなし。判定変更・PASS格上げなし。モデル・設定・job変更なし。HQ P240とBuild P233でのP242文書検証・集約と、P243の次回収載確認は区別する。
+
+### やりのこしたことは？
+
+- P243（`8c497c5112477f0b75d1ffe2d7cc3e3596679dfd`）を次回HQ検証・Build集約で本文/path/blob/cutoffまで確認する。
+- 35事業のcurrent row/key・確認日時・receipt・named custodian/owner/claimを正規read-only経路で取得して照合する。
+- B20 production writer/append監査とreceipt、B35/B44受付I/O/receipt、B41/B45 decision/notice/transfer証跡を取得する。B41/B45の状態は原票が揃うまで判定しない。
+- P210訂正原典、clarify項目4の訂正根拠/private branch inventory、B04/B06の現行原票を取得する。
+- HQ P240/Build P233が検証・集約したのはP242まで。今回P243返却の検証cutoffと次回集約への反映は未確認。
+
+### 作業中に後着したHQ P241検証（別cutoff）
+
+巡回244開始時のHQ tipはP240後続注記 `0571c5d7a5dfc355f4e3354c1e7a0d60b2edf956`。作業中の再`ls-remote`でHQが `11ffe6a2bcfc17f5c968aa6a7fb2f40dc200e2f3`へ前進したため、後着分をfetchして実読した。commit subject `Record patrol 241 independent verification`、parentは `0571c5d7a5dfc355f4e3354c1e7a0d60b2edf956`、時刻22:11:46 JST、`codex/returns/hq.md` blob `0722e27149037ad6dcfa98c4244accd7fb752b20`。HQ P241の検証表はB16 P243 `8c497c5112477f0b75d1ffe2d7cc3e3596679dfd`、parent P242 `677db1c3338bd32c6f36727ddbfecc5011595851`、`codex/returns/businesses-16-50.md` blob `4558e1ae4a5e4dfdecfe077c8084b41d242fae40`を記載し、Git文書/path/blobを照合している。これはHQ P241によるP243の文書/Git参照検証として記録する。業務原票・current row/key・owner/claim・receiptを独立取得した検証ではない。
+
+後着HQ P241はBuild P233のcutoffを書き換えない。Build P233はB16 P242を収載範囲として明記しており、P243の収載は確認できない。次のBuild集約でP243が収載されたか、本文/path/blob/cutoffを確認する。HQ P241自身のcutoff範囲を越える後続返却は、含まれると推測しない。
