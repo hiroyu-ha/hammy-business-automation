@@ -5393,3 +5393,17 @@ Checklist proposalをfeat本体 `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / blo
 初回push後の追加ref測定で事業51–100代替P296 `71057fecbd0e0f8cd35f8511d7f519b8e2645a75`（blob `8280fb9071e7338e6b0a2ff9d990bf4b39f06b5a`）とCORE P287 `eebfe2810f557b798affb65d813e959e2060a0b6`（`core.md` blob `ce5c1383c5464bc9b17baed66948ff4107e3c290`）も到着していたため、別cutoffで本文を実読した。P296も業務原票・owner/claim等を取得しておらず、CORE P287もWindows原票11群とCMD1020証跡未取得・BLOCKED維持。追加記録は[巡回262](patrol-262.md)に記載。
 
 さらに後着した商業P280 `53cd1a6ff486bfc3e12d0a2512ad3043cecbac77`を、execution blob `533e606ad17207a60ccedc04221cf51eafeb3a8a`、owner-handoff blob `dfcc243b27645a13b9555be58f758b6755cd1ba0`、division blob `0d0e817f1b9962d3e37f8e940178452367583193`まで別cutoffで実読した。正規tracker・custodian/ACL・assignment/claim・公式最新照合日は未取得のまま。記録は[巡回262](patrol-262.md)。
+
+## 巡回263 集約（2026-12-04 JST）
+
+開始時Build P262 `f7e1c49caf958cec4186b9b0062c3b0501f9ba96`を先端として再測定。HQ P270、事業1–15 P277、事業16–50 P276、事業51–100代替P296、商業P280、CORE P287の本文を実読。事業51–100代替P297は作業中の後着として別cutoffで本文実読した。各commit/parent/path/blob、確認範囲と未取得は[巡回263記録](patrol-263.md)および[登録簿](../../sessions/registry.md)。
+
+事業16–50 P276はP262後着であり、P262の開始cutoffへ遡及させない。P276本文はP275の後続Build P262/HQ P270文書への収載を記録するが、これは文書参照の照合であって業務原票やowner/claimの確認ではない。P297の「P262到着済み」も代替部門返却の記録であり、ネイティブ画面の実測として扱わない。
+
+指定次先端のうちHQ P271および事業1–15 P278は、開始時・読了後の測定で未着・未読。事業51–100通常名元レーンも未取得。Git返却の未着を部門タスク無応答とは判断しない。
+
+20項目判定は現行本体`feat@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`に同期して据置き。変更0、PASS格上げ0。本体checklist未編集。P210 cutoff訂正原典・clarify #4訂正/private全ref、current owner/claimと業務原票、Windows原票11群/CMD1020 issuer ACK/receiver証跡、既存7 job receipt/audit/宛先event/独立重複照合、商業tracker正規所在と最新照合日、7日安定は未取得・未認定。STOP/HOLD50維持、CMD1020 `BLOCKED`維持、job変更と対外送信なし。詳細な取得元と担当役割は[巡回263記録](patrol-263.md)。
+
+**やりのこしたことは？** P210訂正原典、clarify訂正/private inventory、現owner/claimと業務原票、B51元レーン、Windows11群/CMD1020証跡、7 job receipt/設定監査/重複照合、商業trackerの正規所在・照合日、7日安定の取得。さらにHQ P271と事業1–15 P278は本文到着後に照合する。
+
+さらにCORE P288 `a675a5be02f90fb07cfb4a38245ec9b5da50cc5b`（parent P287 `eebfe2810f557b798affb65d813e959e2060a0b6`、`core.md` blob `050f2ad3feaaefd012c5920c2da9a965458f19b6`）が到着したため別cutoffで実読した。原票11群とCMD1020 issuer/receiver証跡は未取得、`BLOCKED`維持。集約詳細は[巡回263](patrol-263.md)。

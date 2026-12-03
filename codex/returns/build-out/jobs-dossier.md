@@ -1743,3 +1743,7 @@ run metadataは業務成功・配信・宛先適用の証拠ではない。recei
 本巡回で既存7 jobのID別status/enabled・schedule・当日全run結果を管理画面/APIから再確認していない。配信receipt、settings audit、宛先accepted/rejected event、復旧event、独立重複照合も未取得である。過去peekを今回の値として流用しない。未観測を未発火・成功・重複なしと解釈しない。7日連続安定は未認定。本巡回でjobの作成・再有効化・改名・設定変更・手動実行・再送はしていない。
 
 閉じるために必要な取得物は既知7 IDそれぞれの管理画面detail（status/enabled、周期・schedule履歴）、当日を含む全run履歴（run ID、scheduled/start/end、status/result、business/idempotency key）、delivery detail（receipt ID、宛先accepted/rejected event）、settings audit（actor/time/before-after）、宛先側同一keyのevent audit。独立重複照合は宛先側の権威あるeventが必要。既存ID一覧と過去時点値は本書の上記記録を参照し、現在値としては扱わない。
+
+## 巡回263 — job管理面未測定
+
+本巡回では既存7 jobのID別status/enabled・schedule、当日全run、delivery receipt、settings audit、宛先event、重複照合を管理面/APIから取得していない。未観測を発火なし・成功・配信済み・重複なしとは扱わない。過去peekを現在値として流用しない。7日連続安定は未認定。取得すべき画面値は各既知IDのstatus/schedule、全run ID・時刻・result、receipt/recipient accepted-rejected event、settings audit actor/time/before-after、同一business/idempotency keyの宛先eventであり、独立重複照合には宛先側記録が必要。ジョブの作成・再有効化・変更・手動実行・再送なし。

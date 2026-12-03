@@ -3276,3 +3276,24 @@ P210訂正要・未解消、clarify項目4未解消、判定変更0/PASS格上�
 ### 巡回262 後着商業P280
 
 初回集約・その後着追記の後に商業refがP280へ前進したため、同cutoffをfetchして3文書を実読した。commit `53cd1a6ff486bfc3e12d0a2512ad3043cecbac77` / parent `fea52db5179c10aad69ec189e06f5ef7fa846ba1`。`codex/returns/commercial-execution.md` blob `533e606ad17207a60ccedc04221cf51eafeb3a8a`、`codex/returns/commercial-owner-handoff.md` blob `dfcc243b27645a13b9555be58f758b6755cd1ba0`、`divisions/commercial-execution.md` blob `0d0e817f1b9962d3e37f8e940178452367583193`。tracker正規所在/custodian/ACL、assignment/accepted claim、公式最新照合日は未取得。P210とHQ P266/P267参照差は未解消。詳細は[patrol-262.md](../returns/build-out/patrol-262.md)。
+
+## 巡回263 集約登録（2026-12-04 JST）
+
+開始時Build P262 `f7e1c49caf958cec4186b9b0062c3b0501f9ba96`を再測定。各refと本文/path/blobを[巡回263記録](../returns/build-out/patrol-263.md)へ記録した。
+
+| lane | tip / parent | 実読path — blob SHA | 状態 |
+|---|---|---|---|
+| HQ P270 | `1bc03e122758390067ae807cb599b201eb1e98c9` / `fafb848964e3bb298ce71faf5c7bda3bc463cb85` | `codex/returns/hq.md` `6a3646735088bf918eb5dff586c91627d543fe25` | 実読。P210原典・clarify訂正未取得。P271未着。 |
+| 事業1–15 P277 | `5280cb4676de022bef28f0102bf225b9ef51f42e` / `a053ea3c0a93ad37945aa77b75685fcb1a380104` | `codex/returns/businesses-1-15.md` `fcf8c7c189373f6b6a4b17e565e758a02f7432f4` | 実読。現owner/claim・業務原票未取得。P278未着。 |
+| 事業16–50 P276 | `ce63b7b90c907124eb21d557ee359cfbf703f70d` / `f12d8f09075173e65f0b8c2937c522db591e7e7f` | `codex/returns/businesses-16-50.md` `485447285913c915cd2bcfaa5e973e8a5ff6906c` | 新規到着分91行を実読。特別案件原票・owner/claim未取得。 |
+| 事業51–100代替 P296 | `71057fecbd0e0f8cd35f8511d7f519b8e2645a75` / `a65c8f41e242ad9104e151e97decbaa6515c15c8` | `codex/returns/businesses-51-100-patrol296.md` `8280fb9071e7338e6b0a2ff9d990bf4b39f06b5a` | 実読。元レーン・事業原票未取得。 |
+| 商業P280 | `53cd1a6ff486bfc3e12d0a2512ad3043cecbac77` / `fea52db5179c10aad69ec189e06f5ef7fa846ba1` | execution `533e606ad17207a60ccedc04221cf51eafeb3a8a`; handoff `dfcc243b27645a13b9555be58f758b6755cd1ba0`; division `0d0e817f1b9962d3e37f8e940178452367583193` | 3文書実読。tracker/claim/照合日未取得。 |
+| CORE P287 | `eebfe2810f557b798affb65d813e959e2060a0b6` / `4aa46383fb26ec3167fbb893e13bf3dc94a172b9` | `codex/returns/core.md` `ce5c1383c5464bc9b17baed66948ff4107e3c290` | 実読。11群・CMD1020未取得、BLOCKED。 |
+| B51代替P297（後着） | `fdb96b3f65b514c5b88445ed2e4d13871e5b5d8c` / `71057fecbd0e0f8cd35f8511d7f519b8e2645a75` | `codex/returns/businesses-51-100-patrol297.md` `98e895107fdf87e1b0967d6007dfea4cf0945777` | 作業中に到着し別cutoffで実読。元レーン・5事業原票・item08全50行未取得。 |
+| feat / clarify | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | checklist `acceptance/checklist-20.md` `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`; clarify `codex/returns/02-history-jobs-cmd1020.md` `5fdb5184cf707299728e1dd0c491df254c274f7a` | 読取のみ。判定変更なし。 |
+
+P210訂正要・未解消。clarify #4未解消。現owner/claim、業務原票、Windows11群/CMD1020、7 job receipts/settings audit/独立重複照合、商業tracker照合日、7日安定は未取得・未認定。事業51–100通常名元レーン未着。STOP/HOLD50維持、判定変更0/PASS格上げ0、本体checklist未編集、job変更・対外送信なし。
+
+### 巡回263後着 — CORE P288
+
+COREがP287から進んだ後着を個別fetchし、別cutoffで実読した。commit `a675a5be02f90fb07cfb4a38245ec9b5da50cc5b` / parent `eebfe2810f557b798affb65d813e959e2060a0b6`、`codex/returns/core.md` blob `050f2ad3feaaefd012c5920c2da9a965458f19b6`。P288本文はWindows原票11群とCMD1020 issuer/receiver証跡を未取得とし、`BLOCKED`を維持。実機原票の受領ではない。詳細は[巡回263](../returns/build-out/patrol-263.md)。
