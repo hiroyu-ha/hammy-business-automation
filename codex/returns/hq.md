@@ -6564,3 +6564,55 @@ P243 cutoff後の各部門返却を今回実読し、P243へ遡及収載済み�
 ### 作業中に前進したref（SHA-only・本cutoff外）
 
 コミット準備時の再`git ls-remote`では、開始時Build P243 `a814b6bba0b2e93a7e552e41ba25ab1b44ef649c`から`be9644221c30188f875e3d93d8529c9be39ab857`へ、B1 P261 `fade6e0734de43aa77e74185e2e9b8cfd9b56a35`から`0aa2246fa86bc01bf991e118203dab9ad2875957`へ、B16 P254 `2ff79cb9066f3c3c13b2e996acb1ca189aa927ce`から`87c279032e4883bd0a7f30a1dd33146880f0bfe1`へ、CORE P262 `00941fec21ad4e6889fe5844fe1f31c443dcf4e1`から`953f2d44c47e3de9df0b48dc1b9e9e76f8e5f896`へ前進していた。B51代替 `9b2a8aafe4d88202effa32288fe04e4357b9b792`、商業 `dc986870a9d8e7b9420bfe9fc84043bd77880a06`、HQ `0ecaa0c9acd00e2cd8b699a94a93ad7a887e3474`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`は開始値から不変。これらの後着SHAは本文/path/blob未読・未検証として扱う。Build P244は開始時未着だったが、再測定時にはref `be9644221c30188f875e3d93d8529c9be39ab857`を観測したため、開始cutoffには含めず未読・未検証の後着とする。巡回番号・完了状態は推測しない。
+
+## 巡回253 — Build P244と部門最新返却の独立文書照合
+
+### 開始時実測と先端
+
+開始時に`git ls-remote https://github.com/hiroyu-ha/hammy-business-automation.git`を実行し、測定した先端をfetchした。HQはP252 `f89c232b59d716ab5d8717a3195be3262c953b35`（parent `0ecaa0c9acd00e2cd8b699a94a93ad7a887e3474`、`codex/returns/hq.md` blob `7987c861f52425a24d1e229108a84b38511b8232`）で、P252完了報告SHAと一致した。BuildはP244 `be9644221c30188f875e3d93d8529c9be39ab857`、parent P243 `a814b6bba0b2e93a7e552e41ba25ab1b44ef649c`、subject `Aggregate patrol 244 HQ and department returns`。Build P245は開始時refに存在せず、未着・未読。
+
+開始時に実測した部門最新refは以下。依頼に挙げられたSHAより前進していた場合は実先端を正として、報告SHAと区別した。
+
+| 部門 | 開始時実先端・親 | 実読path — blob SHA | 独立照合の結果・cutoff |
+|---|---|---|---|
+| 事業1–15 | P262 `0aa2246fa86bc01bf991e118203dab9ad2875957`、parent P261 `fade6e0734de43aa77e74185e2e9b8cfd9b56a35` | `codex/returns/businesses-1-15.md` — `3a7787c0556e16d13aef982658e1942325c9b8a0` | parent/path/blob一致。P210訂正原典、現owner/claim、業務原票・receipt/QAは未取得との留保を確認。Build P244のP261 cutoffより後続。 |
+| 事業16–50 | P255 `87c279032e4883bd0a7f30a1dd33146880f0bfe1`、parent P254 `2ff79cb9066f3c3c13b2e996acb1ca189aa927ce` | `codex/returns/businesses-16-50.md` — `a4463f63107c44f1dd18e5ce414b7dc5485f0df1` | parent/path/blob一致。P210未解消、35事業の現行row/key・業務原票・owner/claim未取得を確認。Build P244のP254 cutoffより後続。 |
+| 事業51–100（代替） | P272 `da4a91ace3dbf23421f963f7fe6768a043781fd8`、parent P271 `4be01a82be39192db766edc23d4673beec7d7fdc` | `codex/returns/businesses-51-100-patrol272.md` — `c843d8481bc47acd0f8e6336b8d93a2579e08285` | parent/path/blob一致。最小返却はP270/P271とBuild P244のcutoffを区別し、5事業/item08の一次原票・元レーンref/本文が未取得とする。Build P244 cutoffは代替P269で、P270以降は後続。元レーンは未着・未読。 |
+| 商業実行 | P262 `18bd4c8a1d679a79546cf98cb96b773a22ecdc54`、parent P261 `c56626fb8987c4dc210eafde96aab8b806b4f396` | `codex/returns/commercial-execution.md` — `ae7de911b52036d5ad2b02f3cb8a53be01e07a46`; `codex/returns/commercial-owner-handoff.md` — `b55ab3c8a192acb3ee698b15bc710144a912b6d7`; `divisions/commercial-execution.md` — `1bea48b2144f749afb4f98662511c77fb3788575` | 3 path/blob一致。P262のDrive file-owner表示は業務custodian/assignmentの根拠ではなく、正規tracker・公式date field/latest audit eventは未取得。Build P244のP260 cutoffより後続。 |
+| CORE | P263 `953f2d44c47e3de9df0b48dc1b9e9e76f8e5f896`、parent P262 `00941fec21ad4e6889fe5844fe1f31c443dcf4e1` | `codex/returns/core.md` — `858a21fb4168c5d06ecc7797a44e5a298052dfb9` | parent/path/blob一致。Windows原票11群とCMD1020 issuer ACK未取得、`BLOCKED`維持。7 job履歴/receipt/設定監査/宛先側照合・7日安定も未取得。Build P244のP262 cutoffより後続。 |
+
+これはGit上の返却本文・parent・path/blob・cutoffの照合であり、業務原票、取引実績、実運用や受入の独立確認ではない。
+
+### Build P244の集約原典とcutoff
+
+Build P244のFINAL-v2、checklist proposal、jobs dossier、registry、stability ledgerを実読し、次のpath/blobをP244のcommit treeで確認した。
+
+| Build P244文書 | blob SHA |
+|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `7f4e665a74b9718962a4c7f9aa90942f15be83cc` |
+| `codex/returns/build-out/checklist-proposal.md` | `c234d24f9bdd07bb1db6cc967573d98db785c86c` |
+| `codex/returns/build-out/jobs-dossier.md` | `913dc1823ff7bd925303d1768a26ec074112698c` |
+| `codex/sessions/registry.md` | `421a8dbee7eaba806b40586a17ed5f330aa8cc6a` |
+| `operations/stability-ledger.md` | `78ab4c0946a7a723c05f57f027917652322b60bf` |
+
+P244のcutoffはHQ P251、事業1–15 P261、事業16–50 P254、代替事業51–100 P269、商業P260、CORE P262。参照されたcutoff commit/path/blobをGit treeで照合し、P244の記載と一致した。代替B51 P269 path/blobは`codex/returns/businesses-51-100-patrol269.md` / `560e74a006371111ab31a4a5c8038d6130764f21`。商業P260は`codex/returns/commercial-execution.md` / `fc261cb1fb6464b61450a6237c22d0d854dc8238`、`codex/returns/commercial-owner-handoff.md` / `12f19af295f14035366379b3d047860ea2c86a22`、`divisions/commercial-execution.md` / `340ca003ac3c52b37bef420ff902eb4fb953419e`。HQ P251のpath/blobは`codex/returns/hq.md` / `430d67c78aeb9931ef2874933654ea6ef562e441`。
+
+P244に含まれるB16 P254のP241/P242 blob-to-path訂正もBuild commit treeで再照合した。P241の5 path（FINAL-v2 `46442cd16c824822e10c8f651dfcf37a66002ed7`、checklist `f581fbf84b77b243006e1917275fff4e236438c7`、jobs `06bd72e38e75c81e1561707688d05e2a2a2f5d10`、registry `27073797fa91d9ee37badedd344bbbeb2d183462`、stability `4dfed1cf706783f369af9ee8a36e2734aa6c6609`）とP242の5 path（FINAL-v2 `9f878072e59e01453cee1bc9dd9038ef9a57b7b3`、checklist `ce9839ea9db3d6f2b5eba9bea412a2a906957fa1`、jobs `c2b90ebaf55401fa1118e45d6f145a17881bb312`、registry `b8245360fd59cf2ae6282b3cb2e43e6550ab0dfa`、stability `adbbce165fea5e38bf32796c189e6dd1d87fa429`）の対応は訂正後の記載と一致した。これは過去のblob/path対応を直したもので、業務原票の照合ではない。
+
+開始時の最新部門先端はP244の収載版より後続であり、P244へ遡及収載しない。P245は開始時未着・未読として扱う。
+
+### P210 cutoff表の訂正要否
+
+**訂正要・未解消。訂正原典未取得。時点差による解消とも認定しない。** P210元commit `ce6507e83cdb1600ab71382505ccb9ea90b58a60`のFINAL-v2 blob `6d0e9914177a19619afd2c2c1f7c7d544a12f51d`とregistry blob `b1dcd616749e04aece9b7f9348a9ddb5a618348b`を確認した。同FINAL-v2の開始cutoff欄（B1/B16 P214、代替B51・商業・CORE P216）と同文書の実読欄（B1/B16/B51 P212、商業/CORE P214）の巡回値が一致しない。P244および今回実読した部門返却にも訂正commitまたはscope・測定時刻付き権威原典はない。表・判定は変更しない。
+
+### 判定・境界・未取得
+
+Build P244提案とfeat本体の判定は据置き。判定変更0件・PASS格上げ0件。本体checklistは編集しない。STOP/HOLD50維持。対外送信・応募・投稿・納品なし。job・モデル・設定の変更なし。本巡回ではjob管理画面/run historyを新規観測していないため、receipt、settings audit、宛先側独立重複照合、7日安定の証跡・日数は追加しない。顧客非公開情報、個人情報、認証情報を返却に記載していない。
+
+未取得事項は、事業原票と現owner/claim、事業51–100元レーンの正規ref/本文、Windows原票11群とCMD1020 issuer ACK、既存7 jobのID別全履歴/receipt/settings audit/宛先側照合、7日連続安定記録、正規商業tracker/custodian/ACL・期間付きassignment/claim・公式最新照合日、P210訂正原典。各業務canonical custodian/owner register、元レーン正規ref、CORE実機原票保管者とissuer、job管理者と宛先event監査管理者、tracker/schema・audit管理者、P210表作成者/HQ記録管理者の読み取り専用原記録が閉じる情報源となる。
+
+**やりのこしたことは？** P210訂正原典、事業原票・現owner/claim、事業51–100元レーン、Windows原票11群/CMD1020 ACK、7 job receipt/settings audit/宛先側照合、7日安定記録、商業trackerと公式最新照合日の権威原票が未取得。Build P245は開始時未着のため、後着した場合は別cutoffで本文実読・照合する。
+
+### 読了後のref前進（SHA-only・今回cutoff外）
+
+読了後の`git ls-remote`再測定で、Buildは開始時P244 `be9644221c30188f875e3d93d8529c9be39ab857`から`607f0e8a2da4d1e42db277a1bdbf8302f1976af1`へ、事業16–50は開始時P255 `87c279032e4883bd0a7f30a1dd33146880f0bfe1`から`bc3357de91a3ebff44265d23ec68c296c9e61dad`へ、COREは開始時P263 `953f2d44c47e3de9df0b48dc1b9e9e76f8e5f896`から`f6ae5a6f52ed51c92adaca155e3ce627b487d00d`へ前進していた。各SHAは開始後に観測したref値のみであり、追加fetch・本文/path/blob読了はしていない。巡回番号・完了状態を付与せず、今回cutoff外・未検証・未集約として区別する。Build P245が開始時未着だったことは変わらないが、この後着先端の巡回番号・内容は本記録では確定しない。
