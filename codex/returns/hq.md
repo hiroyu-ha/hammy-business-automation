@@ -5128,3 +5128,17 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。モデル�
 - P210 cutoff表の訂正commitまたは独立した時刻付き原典の取得。
 - Windows原票11群、CMD1020の原本/ACK/解除根拠、job履歴/receipt/settings audit/宛先側照合/独立重複照合/7日安定記録、商業trackerと最新照合日原票。
 - P226完了本文とSHAの対応を示す一次記録。
+
+### 巡回229 push後の後着ref（本文未読・未検証）
+
+検証結果のpush後に`git ls-remote`を再実測したところ、部門refがさらに前進していた。今回の本文実読cutoff後のSHA-only観測として記録し、巡回番号・内容・完了状態・path/blob・業務証跡は推測しない。
+
+| ref | push後観測SHA | 扱い |
+|---|---|---|
+| `codex/businesses-1-15-return` | `3a64430470b1581858e12cdbe9c18a61da22036d` | 後着、未fetch/未読/未検証 |
+| `codex/businesses-16-50-return` | `b03aeb039ee93a7b4991f8be6e988e4ef452262c` | 後着、未fetch/未読/未検証 |
+| `codex/businesses-51-100-return` | `4a6e06a03992fe37b93de286a7861d8feaf28abf` | 後着、未fetch/未読/未検証 |
+| `codex/commercial-return` | `89a787fdd3a80f4e0aa403ff9259f0d819fed2bb` | 後着、未fetch/未読/未検証 |
+| `codex/core-return` | `961e35d018d70aeb77cf0818cb5873e76bc500d7` | 後着、未fetch/未読/未検証 |
+
+同じ最終測定でBuildは`eb390d6c8ebfbecac3e5e705ba5a72555ea52b3d`、HQは本記録push前の`104e6ceb6d80361c0e0c686cd0b11e59ddcc06ef`だった。P225 aggregate本文は上記の部分読了区分のまま。
