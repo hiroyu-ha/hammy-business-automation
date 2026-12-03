@@ -7813,3 +7813,49 @@ STOP・HOLD50維持。CMD1020 `BLOCKED`。判定変更・PASS格上げなし。�
 - 既存7 jobの全履歴/receipt/settings audit/宛先event/重複照合と、7日安定をread-onlyで確かめる。
 - HQ/Build後続cutoffでCORE P279を収載・検証するかを別々の本文/path/blobで確認する。現読了HQ P265/Build P256のcutoffはP278まで。
 - 事業51–100通常名元laneのref/本文・原票を取得する。代替P288は代替にならない。
+
+## 巡回281 — Windows原票11群の受入照合継続
+
+### 開始時の先端・前回完了SHA
+
+開始時に`git ls-remote --heads origin`で対象refを実測し、その先端をfetchした。`codex/core-return`は`43ae6547d8ab4db2700abf97fa65f567e5bc2cfe`で、本部報告の巡回280完了SHAと一致。P280 commitのparentは`8e183fdbcf25b60e2a4aa4aae85cfdf28bc75208`、`codex/returns/core.md` blobは`a99f8d9f9f221b1e0ca4629b976061547ce0fa89`。前回の本文・SHA照合を確認した。以下は公開Git上の文書ref・commit・path/blob読了の記録であり、実機の稼働、業務原票、権限者の実在、または画面上の作業完了を認定しない。
+
+| ref | 開始時実測先端 | 実読path — blob | 読了・cutoffの扱い |
+|---|---|---|---|
+| `codex/core-return` | `43ae6547d8ab4db2700abf97fa65f567e5bc2cfe` | `codex/returns/core.md` — `a99f8d9f9f221b1e0ca4629b976061547ce0fa89` | P280の本文と本部完了SHAを照合。Windows原票11群は未取得、CMD1020は`BLOCKED`。|
+| `codex/hq-return` | `1666a6df017bde1b3dec499839141f1056876f1f` | `codex/returns/hq.md` — `abc91f9f963401d8a87659f5dc84926f1751f750` | HQ P266を実読。主cutoffの表はBuild P256/CORE P278まで。CORE P280は別の後着文書として同じ返却内に記録され、P280差分の実読・未取得状態を確認している。後着分を主cutoffへ遡及しない。|
+| `codex/build-out` | `81e8a0ce61df4ecf659abee521127f35782d335a` | `codex/returns/build-out/patrol-257.md` — `b43a8369d31649a1fd7ac5d692c22923143d30a1` | P257集約本文を実読。source cutoffのCOREはP279。P280はP257後着のSHA-only記録であり、本文・path/blobを伴うP257集約対象ではない。|
+| `codex/businesses-1-15-return` | `ed85d7b41a7d92adfcb1825f050b3bd8989bfe98` | `codex/returns/businesses-1-15.md` — `01f32fab1c2b19ca632e14d0a3a1eab4ce769972` | P275本文末尾を実読。B04/B06・owner/claim・item08等の一次原票未取得の記載。|
+| `codex/businesses-16-50-return` | `7f1754fe1720930902603e79d7151d9f8a70ccc1` | `codex/returns/businesses-16-50.md` — `748a0d1a2827aa155091c7a44693a1d72bf6ca5b` | P271本文を実読。P210訂正原典、現owner/claim、業務原票、job/Windows/CMD1020証跡の未取得を継続。|
+| `codex/businesses-51-100-return`（代替） | `b66e31d23add80717e43cfdc6a7e76bb9f4b4b6c` | `codex/returns/businesses-51-100-patrol290.md` — `0ef4cd965e10a79ca33833fc7775324687c61faf` | P290の17行本文を実読。P289等の文書参照、代替レーンであること、元レーンと業務原票が未取得であることを確認。通常名元レーンの証拠にはしない。|
+| `codex/commercial-return` | `7640db351ca63d1945de846dbba47ad8a0379944` | `codex/returns/commercial-execution.md` — `e7a693ab22d387bb50fd0e11cbf03c59b59de549`（同返却内owner-handoff/divisionも既読） | P274の既読範囲を確認。正規tracker・custodian/ACL・assignment/claim・公式照合日/audit原票は未取得。|
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | 先端refのみ | 公開refを測定・fetch。private ref inventoryや未取得資料の不存在確認ではない。|
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 固定refを測定・fetch | 固定ツリーを変更していない。|
+
+HQ P266の主cutoff（Build P256およびその表のCORE P278）と、同文書が後着として読んだCORE P280を別cutoffとして記録する。Build P257のcutoffもCORE P279であり、P280のSHA-only後着参照はP280本文をBuildが集約・検証した証跡ではない。HQ P266が後着P280を文書上確認したことも、Windows原票やCMD1020根拠を独立検証したことにはならない。部門返却の自己申告は業務原票の代用にならない。
+
+### 11群の受入照合
+
+今回の開始時実測および上記本文の読了範囲で、新しいWindows実機原票、群別manifest、private bytes受領receipt、適合attestation、受領側の再hash結果は見つからなかった。P280に記録した既存の群別表を継続し、群01〜群11の全行を未取得とする。実値が提示されていないSHA-256、byte size、取得UTC、run/cycle、execution ID、custodian名、権限、private locatorは補完・推測しない。受領後は群ごとに原本とmanifestを対応させ、hash/sizeとUTC/run/cycle/execution IDを独立照合する。不一致・欠落・独立照合不能は保留とし、判定を変更しない。
+
+CMD1020の根拠原本または適合attestation、issuer ACK/receipt、refusal execution原票、receiver側確認は未取得。`BLOCKED`を維持する。P210 cutoff不一致の訂正原典も未取得で未解消。既存7 jobの全履歴・receipt・設定監査・宛先event・独立重複照合と7日安定の権威証跡、owner/claim権威registerも未取得。本巡回ではjobを閲覧・操作していない。
+
+| 未取得項目 | 必要な証跡・持ち主の役割・取得経路 | 今回の状態 |
+|---|---|---|
+| Windows原票群01–11 | 群別native originalと1ファイル1行manifest（SHA-256/size/取得UTC/runまたはcycle/execution ID）。各群の原本custodianまたはWindows log管理者から承認済private read-only経路で受領し、receiver verifierが再hash | 11群すべて未取得。新規原票受領なし。|
+| CMD1020 | issuerの根拠原本または要件適合attestation、issuer ACK/receipt、refusal execution原票、receiver側独立照合。issuer・Windows担当・receiver verifierの権威記録を承認済read-only経路で取得 | 未取得、`BLOCKED`維持。|
+| P210 cutoff | 表作成者/HQ記録管理者による訂正commit・差替原典、またはscope/ref/timezone/測定時刻を揃えた権威時点記録 | 未取得、不一致未解消。|
+| owner/claim | canonical owner registerとclaim受諾/失効/有効期間・対象ID履歴。register管理者または各canonical custodianからread-only export | 未取得。担当者名を推測しない。|
+| 既存7 job・7日安定 | job ID別全run/change履歴、設定監査、delivery receipt、宛先accepted/rejected/applied event、同一業務/idempotency key照合、連続日次記録。job管理者と配信/宛先監査custodianのread-only原記録 | 未取得。job操作・日数加算・安定認定なし。|
+| 事業51–100元レーン | 通常名元レーンの権威ref/本文、および行別canonical record・owner/claim・QA/受入。元レーン管理者と事業custodianからread-only取得 | 未取得。代替P290では代替できない。|
+
+STOP・HOLD50維持。CMD1020 `BLOCKED`。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。既存キューには触れていない。job・モデル・設定変更なし。顧客非公開情報、個人情報、認証情報、private bytes/locatorは返却に含めない。
+
+### やりのこしたことは？（巡回281）
+
+- Windows原票11群すべての原本/private受領証跡/manifestを受領し、群別hash・size・取得UTC・run/cycle・execution IDを独立照合する。
+- CMD1020の根拠原本または適合attestation、issuer ACK/receipt、refusal原票、receiver側照合を取得する。取得までは`BLOCKED`。
+- P210 cutoff不一致の訂正原典を取得して照合する。
+- owner/claim権威register、および既存7 jobの全履歴・receipt・設定監査・宛先event・独立重複照合と7日安定のread-only証跡を取得する。
+- HQ/Buildの後続cutoffでCORE P281がどの範囲に収載されるか、本文/path/blobで別々に確認する。P280を含む既読cutoffへ遡及させない。
+- 事業51–100通常名元レーンの権威ref/本文を取得する。代替P290を元レーンと扱わない。
