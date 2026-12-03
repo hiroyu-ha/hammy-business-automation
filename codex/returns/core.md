@@ -2132,3 +2132,37 @@ HQ巡回181の主表はCORE P185までを対象とし、CORE P186は同節内の
 既存の未送信キュープレビューには触れていない（閲覧・Retry・削除・再送・実行なし）。job照会・変更・新設・再有効化・手動実行・再送、実機操作、対外送信・応募・投稿・納品なし。
 
 **やりのこしたことは？** Windows原票11群と各群の実名custodian/current claim・権威source/locator・ACL・承認・private経路の証跡確認、受領後のfile別hash/size・時刻・run/cycle・execution ID/linkage照合が残る。CMD1020関連原票も未取得でBLOCKEDのまま。CORE P187以降に対するHQ独立検証・build-out集約、既存jobのcomplete history/receipt/settings audit/宛先側重複照合、7日連続安定の独立証跡も未取得・未確認。
+
+## 巡回188 — HQ巡回182・build-out巡回185反映、Windows原票11群受入照合継続
+
+### 開始時全branch実測・読了資料
+
+開始時に`git ls-remote origin`で全branch先端を測定し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`を実行した。実測値はHEAD/main `a1644a1d8de6782ea75cea07f8a26602598bc80d`、build-out `6ef10a53d2ed896073598075ab420729e63d60e5`、B1–15 `c6fe637968678e31fe7e896f3e8356104837f7fb`、B16–50 `c89ff97479bae91dcf781b9662f3107b22199af8`、B51–100 `f8c58c1cc8dbe02386be067b2c166b4c5a9095b1`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、commercial `6c65813ef963fe307fb6c0632c0bdd79a2c21e2f`、CORE `ae2f38d7b971671c163d71dc329c1ce388a9cdb5`、HQ `e74cf4f79b8af4b1875183df46286673fd1bfaee`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。指定されたHQ P182・build-out P185は開始時先端と一致。
+
+| 実読資料 | commit / path / blob | 確認範囲 |
+|---|---|---|
+| HQ巡回182 | `e74cf4f79b8af4b1875183df46286673fd1bfaee` / `codex/returns/hq.md` / `7b394f402830b47d43e140826a1d962e32c19235` | P182独立検証節を全文実読。build-out P184および部門P184–P186等の当時のref/path/blob・未取得記録を照合。業務原票・実機・現owner/claim・job receipt/auditの独立取得ではない。|
+| build-out巡回185 FINAL-v2 | `6ef10a53d2ed896073598075ab420729e63d60e5` / `codex/returns/build-out/FINAL-v2.md` / `6dd34ccfbdaebcd617f71377c0fc18c133d6fc94` | P185集約節全文を実読。主cutoffと最終ref観測の後着/未読表を区別。開始時に読了登録されるCOREはP186で、CORE P187は同文書末尾で未読tipとして列挙されていた。|
+| build-out checklist | 同commit / `codex/returns/build-out/checklist-proposal.md` / `c6c9d3827ef737fd5712e487a74fe8dd8bd2998c` | 判定同期・未読後着注記を実読。判定変更/PASS格上げなし。|
+| build-out jobs dossier | 同commit / `codex/returns/build-out/jobs-dossier.md` / `5fa20515db22a13576f565878b34a413b37c3eb3` | P185時点の既存job観測記録を実読。文書上delivery unknown、receipt・全履歴・settings audit・宛先側重複照合は未取得。今回job管理面は照会していない。|
+| build-out session registry | 同commit / `codex/sessions/registry.md` / `e5396235f91b1164fc424f465d17ced2581e5e47` | P185参照先端とcutoff後着記録を実読。|
+| build-out stability ledger | 同commit / `operations/stability-ledger.md` / `9dcd217c6ff410ec5c33ca9c2ac99f09844bc104` | P185の安定性・job記録を実読。文書記載の7日連続安定は未認定。|
+| CORE巡回187 | `ae2f38d7b971671c163d71dc329c1ce388a9cdb5` / `codex/returns/core.md` / `f2ce28063d431625ab1fa0a6c2646ff47210eddc` | 直前返却を実読。Windows原票11群/custodian/claim未取得、CMD1020 BLOCKED維持。|
+
+HQ P182は当時のcutoffでCORE P186等を文書照合した記録であり、CORE P187・今回のP188を同検証済みにしない。build-out P185の本体表もCORE P186まで。末尾の最終ref表はHQ P182、CORE P187を「未読・今回集約対象外」としてSHAのみ記録し、path/blob・本文未確認としていた。上記のcutoffを混同せず、後着文書の読了を業務原票の取得とは扱わない。
+
+### 作業中に到着したHQ巡回183
+
+開始時のHQ P182からrefが進んだため再測定し、`codex/hq-return` `839550e0e672ecb9af60de2b0b410b4f6e66e5b6`をfetchした。commit subjectは`Record patrol 183 independent verification`。`codex/returns/hq.md` blob `59f020c6ac349b28ab0cc3bc97c4804b3e9e3f31`の新規P183節を実読した。P183の主検証表はbuild-out P185、B1 P185、B16 P186、B51 P185、商業P187、CORE P187の文書ref/path/blobを対象に記載する。よってCORE P187はHQ P183の文書照合cutoff内だが、業務原票・実機・owner/claim・job receipt/auditの独立取得ではない。今回のCORE P188はHQ P183 cutoff後着で未検証。HQ P182の当初cutoff記録は上書きせず、P183を別到着の最新検証として記録する。
+
+build-out P185の「最終ref確認後の後着未読」表にあったHQ P182・CORE P187は、その時点では未読として正しく記録されていた。今回それらの実先端本文をfetch/実読し、HQ P183がさらに到着した事実も別記する。build-out P185自体は依然実先端で、巡回186集約は今回の実測では未着・未確認。本文にない集約番号や原票を補わない。
+
+### Windows原票11群の受入照合
+
+HQ P182/P183、build-out P185のFINAL-v2/checklist/jobs/registry/stability資料およびCORE P187の今回読了範囲に、新しいWindows実機原票、実名custodian/current claim、権威source locator、read/export ACL、private転送承認の証跡はない。群1〜11はすべて`not retrieved`。既存の群別取得計画に記載された必要原票・責任ロール・取得経路を維持し、役割名を実担当者や確認済み権限とみなさない。群1 private bytes、群7の原本または独立検証可能なattestation、群10 snapshot/mapping/root sourceは未受領。
+
+受領後は原fileを保全してfile単位SHA-256/size、operator取得UTC・本部受領UTC、run/cycle、execution ID/time、source/revision/linkageを照合する。不足・不一致・独立確認不能は`received-unverified`または`unable to verify`で保留する。今回は原票到着・受入判定なし。CMD1020 `BLOCKED`を維持し、判定変更/PASS格上げなし。STOP/HOLD50維持。
+
+既存の未送信キュープレビューには触れていない（閲覧・Retry・削除・再送・実行なし）。job照会・変更・新設・再有効化・手動実行・再送、実機操作、対外送信・応募・投稿・納品なし。
+
+**やりのこしたことは？** Windows原票11群、各群の実名custodian/current claim・正規source/locator・ACL・承認・private経路の証跡確認と、受領後のfile別hash/size・取得/受領時刻・run/cycle・execution ID/linkage照合が残る。CMD1020関連原票も未取得でBLOCKEDのまま。CORE P188に対するHQ独立検証・次のbuild-out集約、既存jobの全履歴/receipt/settings audit/宛先側重複照合、7日連続安定の独立証跡も未取得・未確認。
