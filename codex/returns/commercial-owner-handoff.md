@@ -1000,3 +1000,17 @@ HQ186 `d0529176a2d1a0d2350b1d3ec9ec99551e064253`（`codex/returns/hq.md` blob `5
 **やりのこしたことは？** 3件の原票を各役割の持ち主から取得し本部が照合すること。P192を含む後着refが次の構築集約に収載されるか確認すること。
 
 作業中再fetchでHQが`a8773d87cb3bcf3b66a0239f1cbd979d3e8c83ab`（P187、`codex/returns/hq.md` blob `e1614733953ddec7a63137ed5f83135eb0b6e6da`）へ進んだことを検知。開始時指定のHQ186とは別の後着refであり、P187本文は本巡回の検証済み対象に含めない。
+
+## 巡回194 — HQ187・構築190のcutoffと請求項目
+
+開始時実測/fetchでHQ187 `a8773d87cb3bcf3b66a0239f1cbd979d3e8c83ab`（`codex/returns/hq.md` blob `e1614733953ddec7a63137ed5f83135eb0b6e6da`）と構築190 `19e6b96e9eb1588ff878a403ed9529871d193757`を確認し、HQ187の該当節と構築FINAL-v2（blob `d574d1046f9b5e22e4358ca0df284b5e36cfbeed`）を実読した。HQ187追補は商業P192と3文書の実読を記録し、構築P190は商業P191までをcutoffに含めてP192を後着未読としている。開始時に構築P191先端はなく、未着として扱う。
+
+持ち主へ渡す未取得原票の請求内容:
+
+1. **正規tracker/custodian:** 本部責任/ACL台帳管理者はcustodian役割が分かる該当原行を、tracker登録管理者は正式登録ID・locator・対象tab/field/log・権限原票を提示。責任台帳から登録台帳の順にread-onlyで確認。未取得。
+2. **実担当者:** 責任表管理者または確認済みcustodianが、対象範囲と適用期間付き現行割当原行、変更履歴、根拠locatorを提示。責任表原典からread-onlyで確認。未取得。
+3. **公式最新照合日:** tracker確定後、field/log閲覧権限者が該当日付fieldまたは公式logのlocator・値・timezone・field定義を提示。tracker本体とlogからread-onlyで確認。未取得。
+
+照会文は下書きのまま未送信。案件値・顧客情報・個人情報は返却に含めない。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。
+
+**やりのこしたことは？** 3項目の原票取得と本部照合、および構築P191集約到着後の後着ref収載確認。

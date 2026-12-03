@@ -1849,3 +1849,25 @@ HQ P186 `d0529176a2d1a0d2350b1d3ec9ec99551e064253`の`codex/returns/hq.md`（blo
 ### 作業中後着refの区別
 
 追記準備中の再fetchでHQ先端が`a8773d87cb3bcf3b66a0239f1cbd979d3e8c83ab`（commit subject: `Record patrol 187 independent verification`）へ進んだことを確認した。`codex/returns/hq.md` blobは`e1614733953ddec7a63137ed5f83135eb0b6e6da`。これは開始時実測のHQ186より後着。今回は指定されたHQ186を実読対象とし、後着HQ187の本文を通読・検証済みとは扱わず、本巡回のcutoff外として残す。
+
+## 巡回194 — HQ187・構築190 cutoffの反映
+
+### 開始時実測・読了範囲
+
+作業開始時、正しいrepositoryで`git ls-remote --heads origin`を実行し、全branch先端を測定した後に`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`を実行した。開始時先端: main `a1644a1d8de6782ea75cea07f8a26602598bc80d`、feat/initial-handover-index `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、build-out `19e6b96e9eb1588ff878a403ed9529871d193757`、businesses-1-15 `8b13a275b655bf7c00c60c05348b059f7cabe553`、businesses-16-50 `c73c72aaf69f99dab6cbe0ba92787c2a6557c86b`、businesses-51-100 `165215f31956e0c54e293db24b2a07ded573bc46`、clarify-unknowns `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、commercial-return `bb13323caa01aa883fb764d2b38741b0ba9b3c11`、core-return `dea79f8b02908a6017705a99a881cccb03bb3729`、hq-return `a8773d87cb3bcf3b66a0239f1cbd979d3e8c83ab`。
+
+HQ187 `a8773d87cb3bcf3b66a0239f1cbd979d3e8c83ab`の`codex/returns/hq.md`（blob `e1614733953ddec7a63137ed5f83135eb0b6e6da`）の巡回187節を実読した。HQの同節にはcommercial P192 `78b6a99e989acbff967a40ee81c3bd97d15aa763`と3文書blob（main `fc4742fd94a151f9924ac762f08aa7aedc9b1e77`、handoff `be7acbe4c5fa2c81ec6c116e81463e12a77fd852`、division `f4408946ab90f5b15917b4e5661acd0855fae0c1`）の実読が記録されている。HQ追補は作業中に構築P190が到着したとも記録しており、HQ187主cutoff時点と後着追補を区別している。HQの確認はGit返却文書の参照確認で、商業業務原票を独立取得した証拠ではない。
+
+構築P190 `19e6b96e9eb1588ff878a403ed9529871d193757`（subject `Aggregate patrol 190 returns`）の`codex/returns/build-out/FINAL-v2.md`（blob `d574d1046f9b5e22e4358ca0df284b5e36cfbeed`）を実読した。cutoffは商業P191 `07c70bf202197be9ce4c63593668f8be85b7fb96`で、P192は当時のcutoff後未読ref表に記載される。今回の開始時点でも構築先端はP190であり、巡回191集約は到着していない。P191を本文読了・集約済みと扱わない。HQ187が後着追補でP192を読んだ記載と、構築P190の当時の後着未読記録は異なる資料cutoffであり、矛盾ではない。
+
+### 未取得項目 — 原票・持ち主・次に試す経路
+
+| 項目 | 必要な原票 | 持ち主の役割 | 次に試す読み取り経路・状態 |
+|---|---|---|---|
+| 正規tracker・custodian | 本部責任/ACL台帳の該当原行、正式tracker登録証跡（登録ID・locator・tab/field/log ID）、閲覧権限根拠 | 本部責任/ACL台帳管理者とtracker登録管理者 | 先に責任/ACL台帳原行からcustodian役割を確かめ、次に正式tracker登録台帳と権限原票をread-onlyで照合する。未取得。|
+| 実担当者 | 対象範囲・適用期間付き現行割当原行、変更履歴、根拠locator | 責任表管理者または原票で確認されたcustodian | 現行割当と変更履歴を責任表原典からread-onlyで取得し、有効期間と対象範囲を照合する。未取得。|
+| 公式最新照合日 | 確定trackerの日付fieldまたは公式照合logの原記録（locator・値・timezone・field定義） | 確定trackerの該当field/log閲覧権限者 | tracker本体と公式logをread-onlyで確認し、定義とtimezoneを含む原記録を本部が照合する。未取得。|
+
+tracker/custodian、実担当者、公式最新照合日はすべて未取得。氏名・識別子・案件値・日付を推測で埋めない。照会文は下書きのみで送信していない。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信・応募・投稿・納品なし、job変更・新規作成・再有効化なし。
+
+**やりのこしたことは？** 3項目の原票を持ち主から読み取り専用で取得し、本部が照合すること。構築P191集約の到着後にP192を含む後着refの収載状態を確認すること。
