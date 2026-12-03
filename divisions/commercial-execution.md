@@ -896,3 +896,17 @@ STOP/HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？** 3項目の原票取得と本部照合、構築P199到着後の確認、HQ後続検証の対象確認。
 push前にHQ/B1/B16/B51の先端前進をSHAのみ観測した。後着先端はfetch・本文未読のため今回cutoffへ含めない。build-out P198・商業P203は不変。
+
+## 巡回205 — 状態・参照cutoff
+
+開始時に`git ls-remote --heads origin`で全branchを実測後fetch。HQ198 `61e50bdb30af683a5ccc0cc2ec222033ff3cfe2f`の`codex/returns/hq.md` blob `97fe52794ae039a67908e375e0b71d81882ecdb9`巡回198節と、構築199 `93941cbe490c8f12a4688135391e8813b9e2bd54`の`codex/returns/build-out/FINAL-v2.md` blob `437ab509d2cc1706de182200dcc78ce27d0e9fac`巡回199節を実読した。両者のcutoff/集約にある商業返却はP203 `2ce8a800ccc5ce2c0543d38f2e0e001943a68f17`。構築199に記されたHQ197検証cutoffは商業P201 `bae8dbed…`であり、P203をHQ197検証済みとしない。開始時商業P204は`cb79f7211b1d16746636da97838784107aaeb9ee`で両記録より後。構築P200は開始時未着・未読。P204はHQ198未検証・構築199未集約。
+
+| 未取得 | 必要原票 | 持ち主の役割 | 次のread-only取得経路 | 状態 |
+|---|---|---|---|---|
+| 正規tracker・custodian | 責任/ACL台帳根拠行、正式tracker登録ID/locator/tab/field/log、閲覧権限原票 | 責任/ACL台帳管理者、tracker登録管理者 | 責任原行でcustodian役割を確認し、登録台帳とACLを突合 | 未取得 |
+| 実担当者 | 対象範囲・適用期間付き現行割当原行、変更履歴 | 責任表管理者または原票で確認されたcustodian | 現行行・有効期間・履歴をread-only取得し、本部が範囲を照合 | 未取得 |
+| 公式最新照合日 | 正規trackerの日付field/公式log原記録（locator・値・timezone・定義） | 確定trackerのfield/log閲覧権限者 | trackerと公式logをread-onlyで取得し、本部が値と定義を照合 | 未取得 |
+
+照会文は送信していない。実名・案件値・tracker識別子・照合日は推測で記録しない。STOP/HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？** 3項目の原票取得と本部照合、構築P200到着後の実読とP204収載確認、HQ後続検証でのP204対象確認。

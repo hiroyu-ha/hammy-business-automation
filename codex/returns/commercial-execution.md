@@ -2133,3 +2133,40 @@ HQ197の検証対象cutoffは開始時商業P202 `8d439e780c7dcd42f93ce42fc6b636
 ### push前の後着ref観測（SHAのみ）
 
 push前の`git ls-remote --heads origin`ではHQが開始時`869180ae8aa2079fad749dd63ede5f73fc047a4a`から`61e50bdb30af683a5ccc0cc2ec222033ff3cfe2f`へ進んでいた。B1 `da24363f230e5f5d9168717b6d8b4e9e1c47a805`、B16 `cd34159a83731456276b77123f6c6d1ffc8a517b`、B51 `194a0251aff297346d62376b3e2f1d7b92d0d507`も開始cutoff後の先端。いずれもこの再測定ではSHAのみで、fetch・本文未読。巡回番号や内容を推定せず今回cutoffには含めない。build-outは開始時P198 `e560aea9dabad1dc7f7669b603a31b94ca761c42`のまま。商業P203も`2ce8a800ccc5ce2c0543d38f2e0e001943a68f17`のまま。
+
+## 巡回205 — HQ198・構築199の反映
+
+### 開始時の実測・読了範囲
+
+開始時に`git ls-remote --heads origin`で全branch先端を測定し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`で取得した。fetch後の対象refは開始時測定と一致し、接続エラーはなかった。
+
+| branch | 開始時tip |
+|---|---|
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `codex/build-out` | `93941cbe490c8f12a4688135391e8813b9e2bd54` |
+| `codex/hq-return` | `61e50bdb30af683a5ccc0cc2ec222033ff3cfe2f` |
+| `codex/businesses-1-15-return` | `da24363f230e5f5d9168717b6d8b4e9e1c47a805` |
+| `codex/businesses-16-50-return` | `cd34159a83731456276b77123f6c6d1ffc8a517b` |
+| `codex/businesses-51-100-return` | `194a0251aff297346d62376b3e2f1d7b92d0d507` |
+| `codex/commercial-return` | `cb79f7211b1d16746636da97838784107aaeb9ee` |
+| `codex/core-return` | `c51d0adb6b6879534db3a6b756c1000b6b9c485f` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+
+HQ198 `codex/hq-return@61e50bdb30af683a5ccc0cc2ec222033ff3cfe2f`の`codex/returns/hq.md`（blob `97fe52794ae039a67908e375e0b71d81882ecdb9`）巡回198節を実読した。HQ cutoffはcommercial P203 `2ce8a800ccc5ce2c0543d38f2e0e001943a68f17`を対象とし、その3文書を読んだと記録する。正規tracker/custodian、適用期間付き実担当者、公式最新照合日は未取得。HQ検証はGit文書・参照の照合であり、業務tracker原票の独立確認ではない。開始時P204 `cb79f721…`はHQ198 cutoff後で未検証。
+
+構築199 `codex/build-out@93941cbe490c8f12a4688135391e8813b9e2bd54`の`codex/returns/build-out/FINAL-v2.md`（blob `437ab509d2cc1706de182200dcc78ce27d0e9fac`）巡回199節を実読した。P199集約表もcommercial P203 `2ce8a800…`を収載。埋め込まれたHQ197の商業cutoffはP201 `bae8dbed…`であり、P203収載をHQ197検証済みとは扱わない。P204 `cb79f721…`はP199 cutoff後で未収載。構築P200は開始時のbuild-out先端/treeに存在せず、未着・未読。HQ198と構築199のcutoffを今回P204の検証・集約へ拡張しない。
+
+自部門P204の3文書は開始時tipのtreeで照合した: `codex/returns/commercial-execution.md` blob `de3287cc2ac27e851d08dfa2b0a281efac9b91cf`、`codex/returns/commercial-owner-handoff.md` blob `f273f0376edfe3441fa89c54955775ef6cdc06bf`、`divisions/commercial-execution.md` blob `bc670c807e96f0c59e46d643d8a8278003914660`。この測定はGit上の先端と文書を示し、業務原票へのアクセスを示さない。
+
+### 未取得項目 — 必要な原票・持ち主・取得経路
+
+| 項目 | 必要な原票 | 持ち主の役割（実名・個人は未確認） | 次のread-only取得経路と本部確認 |
+|---|---|---|---|
+| 正規tracker・custodian | 責任/ACL台帳の根拠行、正式tracker登録ID・locator・対象tab/field/log、閲覧権限原票 | 責任/ACL台帳管理者、tracker登録管理者 | 台帳の該当原行からcustodian役割を確認し、正式登録locatorとACL原票を照合する。いずれも未取得。案件値や識別子を記録しない。|
+| 実担当者 | 対象範囲・適用期間付き現行割当原行、変更履歴、根拠locator | 責任表管理者、または原票で確認されたcustodian | 責任表の現行行・有効期間・変更履歴をread-only取得し、本部が割当範囲と適用期間を照合する。未取得。実名は推測しない。|
+| 公式最新照合日 | 正規tracker確定後の日付fieldまたは公式照合log原記録（locator・値・timezone・field定義） | 確定trackerの該当field/log閲覧権限者 | tracker本体と公式logをread-only取得し、本部が値・定義・timezone・最新性を照合する。未取得。日付は未記録のまま。|
+
+3項目は未取得のまま。照会文は送信していない。STOP/HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。定期jobの変更・新設・再有効化・実行・再送なし。
+
+**やりのこしたことは？** 正規tracker/custodian、実担当者、公式最新照合日の各原票を取得して本部が照合すること。構築P200が到着した後に別cutoffで実読し、P204を含むか確認すること。HQ後続検証でP204が対象になったか確認すること。
