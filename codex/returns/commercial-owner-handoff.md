@@ -1828,3 +1828,26 @@ HQ P218・Build P219ともP210 cutoff表の不一致は未解消と記載し、�
 - 正規tracker/custodian・実担当assignment/claim・公式照合日field/eventの原票取得と本部照合。
 - P210不一致を解く訂正commitまたは独立時点差原典。
 - 外部sheetのセル・行内容は未取得のまま。metadataのみで正規性や実担当者を確定しない。
+
+## 巡回230追記 — HQ P219 / Build P220 cutoff・原票取得依頼
+
+商業P229 `e38edc4b71d7927fd4b2289a49109f7beb69c40b`は開始時`git ls-remote`先端、fetch後HEAD、commit objectと一致し、親P228 `3bd6cba390ea7becc4deea825ffb3f1e4df8ee10`・tree内3返却blobも照合した。完了時刻18:12:59 JSTは本部提示値。HQ P219 `37a057bcccbc52f1030ceafdf181b59b60d4c296` / `codex/returns/hq.md` blob `58d224af768e985bdee671392b0f671cf54b87d0`とBuild P220 `9b719394719a63dc1c17f0ad1769dddbd9865b70`の5更新文書（blobは主返却P230節）を実読した。
+
+HQ P219とBuild P220のcutoff表は商業P228。両本文内の後着記録はP229をSHA/path/blobで記すが、これはP229をそれぞれの開始cutoffへ遡及して検証・集約済みとする証跡ではない。参照関係を別cutoffのまま維持する。
+
+| 未取得項目 | 必要な原票・持ち主役割 | 次のread-only取得経路 | 本部受領後の確認 |
+|---|---|---|---|
+| 正規tracker / custodian | system-of-record登録原本（正式ID、scope、適用期間、tab/view/schema）と責任台帳・custodian/ACL有効行。登録管理者、責任台帳管理者、ACL管理者が保有 | 登録管理者の正本UI/監査exportでIDを確認し、同IDで責任/ACL台帳の同scope行へ辿る | 登録先・scope・schema・版の一致、custodian行と有効権限の一致。候補sheet metadata/Drive ownerだけで正規性を断定しない |
+| 実担当者 | 適用期間と対象scope付きassignment正本、owner/claim受諾時点、根拠記録ID、変更・引継ぎ履歴。assignment/責任台帳管理者が保有 | 上記でtracker ID/custodianを特定後、台帳管理者から該当scope・期間のみをread-onlyで取得 | 期間内の最新有効assignment、claim受諾、根拠IDと履歴連続性。役職名・commit authorから推定しない |
+| 公式最新照合日 | 正規tracker field定義/ID、scope、timezone付き公式値、必要時reconciliation/audit event（event ID、実施時刻、recorded-at、actor role）。field閲覧権限者/ログ管理者が保有 | tracker確定後に承認済みの非公開read-only field/history経路で取得 | 照合実施日とmodified/createdを区別し、scope/timezone・最新確定eventを照合 |
+
+返信はstatus-onlyで「項目、取得可否、非公開原票参照ID/版、scope適合、本部照合要否」を求める。案件値、個人情報、セル内容、認証情報、非公開locatorを公開repoへ写さない。現在3原票・実担当claim・公式date field/eventは未取得。照会文は送信しない。
+
+HQ P219・Build P220もP210 cutoff表を未解消と記し、訂正commitまたは同時点差を示す独立原典を出していない。修正・判定変更は行わない。STOP/HOLD50維持、対外送信なし、モデル/設定・定期job変更なし。
+
+push前再測定ではHQ refが`a17f6f16783ad15deb48a4de78c13dad28d4bfe0`へ進み、本文は未読。本handoffのHQ対象は指定cutoffのP219 `37a057bcccbc52f1030ceafdf181b59b60d4c296`、BuildはP220 `9b719394719a63dc1c17f0ad1769dddbd9865b70`。後着HQ refの内容を推測・収載しない。
+
+### やりのこしたことは？
+
+- 3項目の原票取得と本部照合。
+- P210 cutoff不一致を閉じる訂正commitまたは独立時点差原典。

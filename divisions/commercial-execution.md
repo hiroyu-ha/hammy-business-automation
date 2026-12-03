@@ -1479,3 +1479,18 @@ Drive metadataで「事業進捗ダッシュボード」候補と`入力`・`事
 - 正規tracker/custodian、実担当assignment/claim、公式照合日field/eventの原票取得と本部照合。
 - P210不一致を解く訂正commitまたは独立時点差原典。
 - 外部sheetセル値は未取得のまま。公開repoへは記録しない。
+
+## 巡回230追記 — HQ P219・構築P220
+
+開始時に`git ls-remote`で商業P229 `e38edc4b71d7927fd4b2289a49109f7beb69c40b`を実測し、fetch後HEAD・commit object・3文書blobと照合した。親はP228 `3bd6cba390ea7becc4deea825ffb3f1e4df8ee10`。報告された18:12:59 JSTは本部提示値で、Gitの完了時刻観測とは区別する。
+
+HQ P219 `37a057bcccbc52f1030ceafdf181b59b60d4c296`の`codex/returns/hq.md` blob `58d224af768e985bdee671392b0f671cf54b87d0`と、Build P220 `9b719394719a63dc1c17f0ad1769dddbd9865b70`のFINAL-v2/checklist/jobs/registry/stability 5文書を実読。HQ/Buildの商業cutoffはP228で、P229は後着として列記される。P229をcutoff内で検証・集約済みとは扱わない。P210 cutoff不一致は双方で未解消、訂正commit/独立時点差原典なし。
+
+tracker・custodian・実担当・公式照合日はいずれも原票未取得。必要原票と持ち主は、正規tracker登録と責任/ACL台帳（登録・責任・ACL管理者）、期間付きassignment/claim・根拠/引継ぎ履歴（assignment台帳管理者）、照合date field定義/valueまたはreconciliation event（確定trackerのfield閲覧権限者・audit log管理者）。承認済み非公開read-only経路から取得し、本部はscope・有効期間・実権限・claim受諾・日付の意味/timezone・最新eventを照合する。セル値や案件値は取得・記録していない。照会文は送信しない。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし、モデル/設定・定期job変更なし。
+
+push前再測定ではHQ refが`a17f6f16783ad15deb48a4de78c13dad28d4bfe0`へ進んだが、本文は未読。本記録の実読cutoffは指定HQ P219・Build P220のままで、後着HQ refを読了扱いしない。
+
+### やりのこしたことは？
+
+- 上記3項目の原票取得と本部照合。
+- P210 cutoff表不一致を解消する訂正commitまたは独立時点差原典。
