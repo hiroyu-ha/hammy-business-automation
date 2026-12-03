@@ -2003,3 +2003,29 @@ HQ192節の自己申告cutoff表はHQ `31cdc7…`、商業 `cd72fd872a9940482a19
 3項目とも未取得。氏名・案件値・tracker識別子・日付を推測で補わない。照会文は既存下書きのみで未送信。STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信・応募・投稿・納品なし、job変更・新設・再有効化・実行・再送なし。
 
 **やりのこしたことは？** 正規tracker/custodian、実担当者、公式最新照合日の各原票を持ち主から取得して本部が照合すること。構築P195とHQ次回検証は未着のため、到着後に別cutoffで実読・照合すること。
+
+## 巡回200 — HQ193と構築最新cutoffの反映
+
+### 開始時実測・実読範囲
+
+開始時に`git ls-remote --heads origin`で全branchの先端を実測し、全branchをfetchした。重要な実測値はHQ `930f03288ebbfc375919133d759427953106534e`（P193）、build-out `2a61e67e15e761f53b38edec10c0956a26542967`（P194）、commercial `aad4bb8e79dbf986b6969f2ce14f2137f62cf519`（P199）。HQ返却`codex/returns/hq.md` blob `62598753bbd5201c416e8e968623a549400dbe70`のP193節を実読した。
+
+HQ193は商業P198 `aaa5c331af088697b6e4a72d250c3fd1e90e9e68`の3文書を読んだと記録し、正規tracker/custodian、期間付き現担当、公式最新照合日は未取得と記載。Git文書/path/blobと返却の未取得記載の確認であり、業務原票の独立確認ではない。今回の商業P199 `aad4bb8…`はHQ193 cutoffより後であり、HQ検証済みとしない。
+
+構築P195・P196の本文は開始時に未着・未読。実測build-out先端はP194 `2a61e67…`のままで、その`codex/returns/build-out/FINAL-v2.md` blob `6c56a15fee6f4ccddffb9646b6575a6336eccbc1`を再確認した。P194の集約表は商業P198を収載し、P199は収載していない。したがって構築195/196は「未着・未読」、P194は「実読済みだがP199未収載」と区別する。
+
+### 未取得項目の取得経路
+
+| 項目 | 要る原票 | 持ち主の役割 | 次のread-only取得経路・状態 |
+|---|---|---|---|
+| 正規tracker・custodian | 本部責任/ACL台帳の根拠行、正式tracker登録ID・locator・対象tab/field/log、閲覧権限根拠 | 責任/ACL台帳管理者とtracker登録管理者 | 台帳原行からcustodian役割を確定し、正式登録とACL原票をread-onlyで照合する。未取得。|
+| 実担当者 | 対象範囲・適用期間付き現行割当原行、変更履歴、根拠locator | 責任表管理者、または原票で確認されたcustodian | 責任表の現行行・有効期間・変更履歴をread-only取得する。未取得。|
+| 公式最新照合日 | 確定trackerの日付fieldまたは公式照合logの原記録（locator・値・timezone・field定義） | 確定trackerの該当field/log閲覧権限者 | tracker本体と公式logをread-only取得し、本部が値・定義・timezoneを照合する。未取得。|
+
+照会文は既存下書きのみで送信していない。案件値・個人名・tracker識別子・日付を推測で補わない。STOP/HOLD50維持、対外送信なし、判定変更・PASS格上げなし、ジョブ変更・新設・再有効化・実行・再送なし。
+
+**やりのこしたことは？** 上記3項目の原票を持ち主から取得し、本部が照合すること。構築P195/196が到着したら別cutoffで実読し、商業P199の収載有無を確認すること。HQの後続検証も到着後に別途実読すること。
+
+### 追記後のref観測（本文未読）
+
+push前の`git ls-remote --heads origin`でbuild-outが開始時P194 `2a61e67e15e761f53b38edec10c0956a26542967`から`d18cc109b3bf7882054fc112b0d32a6b49eb0d67`へ進んだことを観測した。このSHAは本追記時点でfetch・本文未読のため、巡回番号やP195/196のいずれかとは推定せず、今回の実読cutoffへ含めない。HQ先端は`930f03288ebbfc375919133d759427953106534e`、商業先端は`aad4bb8e79dbf986b6969f2ce14f2137f62cf519`のまま。

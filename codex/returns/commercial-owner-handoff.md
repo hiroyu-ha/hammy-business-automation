@@ -1082,3 +1082,13 @@ HQ191 `31cdc7a5e1cadd0b7e5b34539551cbd70e419b40`（`codex/returns/hq.md` blob `5
 作業中に後着build-out P194 `2a61e67e15e761f53b38edec10c0956a26542967`をfetchしてFINAL-v2（blob `6c56a15fee6f4ccddffb9646b6575a6336eccbc1`）を実読。構築P194 cutoffは商業P198 `aaa5c…`を含むがHQ191まで。P195は未着・未読。正規tracker/custodian、実担当者、公式最新照合日は未取得のまま。必要原票・持ち主の役割・取得経路は主返却の巡回199節に記録。照会文は送信しない。STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信なし。
 
 **やりのこしたことは？** 3項目の原票取得と本部照合、構築P195およびHQ次回検証の後着確認。
+
+## 巡回200 — HQ/構築cutoff更新
+
+開始時実測・fetch: HQ P193 `930f03288ebbfc375919133d759427953106534e`、build-out P194 `2a61e67e15e761f53b38edec10c0956a26542967`、商業P199 `aad4bb8e79dbf986b6969f2ce14f2137f62cf519`。HQ193（hq.md blob `62598753bbd5201c416e8e968623a549400dbe70`）は商業P198 `aaa5c…`までの文書照合。商業P199は未検証。構築P194（FINAL-v2 blob `6c56a15fee6f4ccddffb9646b6575a6336eccbc1`）は商業P198を収載。P195/P196は開始時未着・未読。
+
+正規tracker/custodian、実担当者、公式最新照合日は未取得。要る原票・持ち主の役割・read-only取得経路は主返却の巡回200節に記録した。照会文は送信せず、STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信なし。
+
+**やりのこしたことは？** 3項目の原票取得と本部照合、構築P195/196およびHQ後続検証の到着後確認。
+
+push前のref再測定ではbuild-outが`d18cc109b3bf7882054fc112b0d32a6b49eb0d67`へ進んだ。SHAのみでfetch・本文未読のため巡回番号は推定せず、本巡回のcutoffへ含めない。
