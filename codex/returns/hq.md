@@ -2742,7 +2742,7 @@ STOP/HOLD50維持。判定変更・PASS格上げなし。対外送信・応募�
 
 ## 開始時実測・cutoff
 
-開始時に`git ls-remote --heads origin`を実行して先端を実測し、その後`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`を実施した。fetch後のremote-tracking refは測定値と一致した。実測先端: build-out `4a8fe37eee798ba40b0e1b4adaf86227f3aaa9b7`、HQ `a0e1208d2639137816a56473a031cc4557b60892`、B1–15 `5160c92487e1075533b2850f6de2765530a8de7d`、B16–50 `a46e3fbfe4588f1e068d373d98533a1f5464b4fb`、B51–100 `d404d136b00dd6092b0df91a4027a7aa14a32581`、commercial `8bed97f35803aec0032cd62b8c2e3de490a60348`、CORE `7dedcbb2f11d19d0068f2792056e4a0e1ff59bbc`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、main `a1644a1d8de6782ea75cea07f8a26602598bc80d`。本部指定の開始時HQ `a0e1208…`とも一致。
+開始時に`git ls-remote --heads origin`を実行して先端を実測し、その後`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`を実施した。fetch後のremote-tracking refは測定値と一致した。実測先端: build-out `4a8fe37eee798ba40b0e1b4adaf86227f3aaa9b7`、HQ `a87beea7652b27aa054b7df2f163a6c9d343ef5a`、B1–15 `5160c92487e1075533b2850f6de2765530a8de7d`、B16–50 `a46e3fbfe4588f1e068d373d98533a1f5464b4fb`、B51–100 `d404d136b00dd6092b0df91a4027a7aa14a32581`、commercial `8bed97f35803aec0032cd62b8c2e3de490a60348`、CORE `7dedcbb2f11d19d0068f2792056e4a0e1ff59bbc`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、main `a1644a1d8de6782ea75cea07f8a26602598bc80d`。本部指定の開始時HQ `a87beea…`と一致。
 
 build-out先端のsubjectは`Aggregate patrol 192 source returns`。依頼対象のP193集約は開始時未着。P192は実読したが、後続P193集約を読了済み・集約済みとは扱わない。
 
@@ -2750,7 +2750,7 @@ build-out先端のsubjectは`Aggregate patrol 192 source returns`。依頼対象
 
 | 資料 | commit | 実読path — blob SHA | 結果・範囲 |
 |---|---|---|---|
-| HQ現先端（参照確認） | `a0e1208d2639137816a56473a031cc4557b60892` | `codex/returns/hq.md` — `dc3ee82fdfb4eb75aee5e899887f88df95fe8a91` | HQ文書内のP189節と、同文書が指定するHQ P188 `d1ad924…` を含む範囲を確認。HQ P189はB51 `3358f823…` を読了参照とするが、開始時のB51はP193 `d404d136…`。後者への検証済みとは読み替えない。|
+| HQ開始時tip（参照確認） | `a87beea7652b27aa054b7df2f163a6c9d343ef5a` | `codex/returns/hq.md` — `c8cbd5ab9e41c932cb8c160d241b8dc4882e893e` | HQ P190節を実読。そこに記録された前回cutoff/後着観測は当時の記録であり、今回の最新部門tipの検証根拠に流用しない。今回の部門返却および構築P192/P193のcutoffは本節で独立に照合。|
 | 事業1–15（P193） | `5160c92487e1075533b2850f6de2765530a8de7d` | `codex/returns/businesses-1-15.md` — `6339e082449339ecb74b104ef224e6ec04620bea` | P193節全文を実読。B04/B06の購入者・recipient・owner/claim・注文から受領までの原票、job/CMD1020証跡は未取得として継続。指定ref/path/blobは実ファイルと一致。|
 | 事業16–50（P194） | `a46e3fbfe4588f1e068d373d98533a1f5464b4fb` | `codex/returns/businesses-16-50.md` — `96bcec7058ba945a0b17d0676d468cb0143949db` | P194節と未取得経路を実読。B20/B35/B44/B41/B45のcurrent row/key、named owner/claim、writer/受付/decision原票未取得。指定ref/path/blob一致。|
 | 事業51–100（P193） | `d404d136b00dd6092b0df91a4027a7aa14a32581` | `codex/returns/businesses-51-100-patrol193.md` — `e4d59e00390c8805c8f9c223ca0b5a2b3191a839` | 最小要旨全文を実読。B63/B86/B96/B97/B73・item08全50件の一次原票、owner/claim、QA/受入未取得。文書のshell接続エラー申告は当HQでの成功したls-remote/fetch観測と異なる環境記録として区別。指定ref/path/blob一致。|
