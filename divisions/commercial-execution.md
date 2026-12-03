@@ -2037,3 +2037,17 @@ Drive候補ダッシュボードの7タブを指定範囲でread-only検索し�
 やりのこし：正規tracker/custodian・実assignment/claim・公式照合日eventの原票取得と本部照合；P210不一致の訂正原典取得と処置確定；Build P252到着後の別cutoff確認。
 
 後続`git ls-remote`ではHQ/CORE/事業1–15 refの前進を確認したが、開始cutoff後のSHA-only観測として扱い、本巡回の実読範囲には含めない。Build P251は不変でP252は未着。
+
+## 巡回270 — cutoff分離と原票自己点検
+
+巡回269完了SHA `53236539f80e3ac1853c438e598de1abb4a5bbc2`を開始時`ls-remote`と照合し、3返却文書の本文/blobを実読した。開始時にHQ P261 `4086f8b2467bcd59b2e669a9c2d8be1531eeb78f`、Build P252 `991396533b9cda9923f49de984002ba29cf52c60`、B16 P265 `dab82ddfb6c047cd21d16eb040fb314cb3846e72`、CORE P273 `10f397c9dd220bc3745bed3c1df4b2ad1c113612`、B51代替P280 `3e4748c684d94a33870d346ea81a6da9a1e803b7`、B1 P269 `1c506099e0493fe379a628503889d81831fcd6a7`はGit先端で到着済み。全件の本文/path/blobを確認し、B1 P269のみ画面上の完了状態は未確認として区別。HQ P262は開始時ref未到着。
+
+Build P250（商業P265 cutoff）、P251（P266 cutoff、P267はSHA-only後測定）とP252（商業P267/P268を後着別cutoffとして読了）はそれぞれ別記録。P252に商業P268は収載されているが、本巡回の商業P269はそのcutoff後で、HQ検証/Build集約の収載は未確認。
+
+Drive候補dashboardの7タブ・8実測範囲をread-onlyで再走査し、全範囲の全セルを「照合日」で検索、返却列のみAに制限した。完全一致0件。P269の「列A検索」という記述は範囲の説明として不正確なため、本節で全範囲走査だった旨を訂正する。説明上の集約表や汎用更新日は公式date-field/audit eventではない。P210/正規tracker/custodian/dateのmetadata検索から権威原票は得られなかった。正規tracker・custodian/ACL、実assignment/claim、公式最新照合date-field/latest completed eventは未取得。P210は本文開始欄と実読表が不一致で訂正要・未解消。表・判定を変更しない。
+
+必要原票、担当役割、read-only取得経路と本部照合点はowner-handoff巡回270表を更新。STOP/HOLD50維持、対外送信・応募・投稿・納品なし、判定/PASS変更なし、job/model/settings変更なし、照会文送信なし。
+
+やりのこし：正規tracker/ACL・実assignment/claim・公式date-field/latest audit原票の取得と本部照合；P210訂正原典と処置確定；商業P269の後続HQ/Build収載確認；B1 P269画面完了状態の確認（Git本文/path/blobは読了済み）。
+
+作業中に後着したHQ P262 `5b0311f56babe204bdf98fd19ae8ef9d2aeabce3`の本文/path/blobも別cutoffで実読し、P210・tracker/公式照合日は未取得の扱いを確認。後のref測定でCORE `55004c74eaea1982a793ab9e0a8c7516801b2398`、B51代替 `9040160dc8ac1eb0f5e363246f7fa6035beb3700` はSHA-only・未読として区別。Build P252は開始時の実測先端であり、未着ではない。
