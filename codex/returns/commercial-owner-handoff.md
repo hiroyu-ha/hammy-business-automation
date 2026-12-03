@@ -1679,3 +1679,31 @@ HQ P213 `7f880096fef1624b213b7ab5fd7378bf7d6fe547`の`codex/returns/hq.md` blob 
 - 3項目の原票取得および本部照合（未取得）。
 - HQ P214・構築P216の後着確認、P210 cutoff表不一致を解く訂正commit/原典。
 - B1後着ref本文、業務原票、job/recipient証跡と7日安定、B51元レーン、Windows/CMD1020、clarify訂正/branch inventory。
+
+## 巡回226追補 — HQ P214・構築P216と未取得原票
+
+### 巡回225完了SHAの照合
+
+巡回225完了報告SHA `47a575113f1354848aa4367be5116c6dc80093ae`は開始時`git ls-remote`の商業先端とfetch後HEADに一致。parentは`f6aca2edab9ef7f7c5b4f43835e75884b4f94202`、commit subjectは`Record patrol 225 HQ and build review`。commit treeに本書等のP225追記があることを確認した。
+
+### HQ P214と構築P216のcutoff
+
+HQ P214 `10aedbcd7602436aaca68fa06372e61a3be1773a`の`codex/returns/hq.md` blob `428b77470e0ba56a6a9713db6c411c4cafa87a9b`を実読。HQ P213からの追記として構築P215・各返却のref/path/blob文書照合を記すが、業務原票は未取得。本文はP213/P215を報告内cutoffとし、測定時にHQ P214は未着とする。今回の実先端P214はその後着として時点を分ける。P214が自身を独立検証したとは推測しない。P210 cutoff表は訂正要・未解消。
+
+構築P216 `01ab26163975b115e6aa2dda52a2f422b95c11ee`の5文書を実読。P215との差分はP216集約と後着refのcutoff登録。P216はHQ P214を未着と記録する時点の集約であり、HQ P214検証の反映済みとは扱わない。商業P225もP216 cutoff後着。checklist判定は据置き、jobs delivery unknown、7日安定の証明なし。P210表不一致は継続。後着構築P217 `2a8fed76918c6f37dc1f07ff2856cb9c912174d6`はP216をparentとするcommitとしてfetchしたが、本文は未読・本cutoff対象外。
+
+### 未取得原票：持ち主・取得経路・照合
+
+| 項目 | 原票と持ち主の役割 | 取得経路と本部照合 | 状態 |
+|---|---|---|---|
+| 正規tracker/custodian | scope付き責任/ACL台帳行、正式system-of-record登録（ID、適用版、tab/view/schema）、custodian/ACL。責任台帳・tracker登録・ACLの各管理者 | 登録管理者指定の正本画面または監査exportをread-only取得し、登録IDから対象scope/view/ACLへ接続。本部が実体・適用版・schema・記録custodianと実権限を照合 | 未取得 |
+| 実担当者 | 有効期間付きassignment、owner/claim受諾欄、根拠ID、変更/引継ぎ履歴。assignment台帳管理者、原票で確定したcustodian | 正式台帳からscope/期間を限定したread-only履歴を取得。本部が最新有効行、claim受諾、履歴連続性を確認 | 未取得 |
+| 公式最新照合日 | 公式date field定義・scope/timezone/value、またはreconciliation/audit eventとrecorded-at・変更履歴。tracker閲覧権限者、監査ログ管理者 | 確定trackerのfield表示またはscope限定read-only audit export。本部が実施日とmodified/created、timezone、最新確定eventを照合 | 未取得 |
+
+照会文は作成のみで未送信。値や原票は公開返却に転記しない。STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信なし、モデル/設定・定期job変更なし。
+
+### やりのこしたことは？
+
+- 上記3項目の原票取得と本部照合（未取得）。
+- HQ P214の記載cutoffと現在先端の時点差を解釈できる追加証跡（必要な場合）、P210表を解消する原典。
+- HQ/構築cutoff後の後着ref本文、業務原票、job/recipient証跡、7日安定、Windows/CMD1020、B51元レーン、clarify訂正/branch inventory。
