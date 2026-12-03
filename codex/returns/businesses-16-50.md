@@ -4882,3 +4882,45 @@ P222で定義した取得要件を維持する。HQ P214と構築P217の今回�
 - HQ P215検証は作業中に後着し、fetch・実読済み（B16 P222の返却path/blobまでの文書照合）。構築P218集約は再測定時も未着・未読であり、到着後に本文をfetchして読む。
 - B20/B35/B44/B41/B45それぞれの現行row/key・named owner/claimと本番writer監査・受付receipt・決定/通知/移管原票を正規custodian経路から取得し、同一keyで照合すること。B41/B45の状態判断も未確定。
 - P210 cutoff訂正原典、Windows原票11群、CMD1020全ACK/保存先検索/解除根拠、7 jobのreceipt/履歴/settings audit/宛先側結果、独立7日安定、商業tracker等、clarify項目4の訂正・private branch inventoryはいずれも未取得。
+
+## 巡回226 — HQ P217/P218・構築P219反映と特別5件の取得状況
+
+### 巡回225の完了本文と先端SHAの照合
+
+本部提示の巡回225完了SHA `37d8a70aec3cefc87fa48cb407312fefb8f8400d` は、開始時の`git ls-remote`で観測した`codex/businesses-16-50-return`先端およびfetch後のrefと一致した。commit parentは`3310b0fd1e96da0c2bcbf5287c753f2b9ae5a2b9`、subject `Record patrol 225 HQ and build review`。`codex/returns/businesses-16-50.md` blob `63fc32ac7301fa73923f44f85dae05ba8b993adc`を実読し、完了本文・SHA・path/blobの一致を確認した。
+
+### 開始時測定、fetch、実読cutoff
+
+開始時に`git ls-remote --heads origin`で実測し、全heads fetchを行った。最初のfetchはHTTP 503（`error: RPC failed; HTTP 503 curl 22 The requested URL returned error: 503`、`fatal: expected 'acknowledgments'`）で失敗したが、同じ全heads fetchを再試行して成功した。開始時の実測tipはHQ P218 `8be60f148decbf806b04a0eb511bbeafc1a068de`、Build P219 `81c5c74dddddd3c7a41b3c6d49b8cda278f1e412`、B16 P225 `37d8a70aec3cefc87fa48cb407312fefb8f8400d`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。このcutoff時点でHQ P218、Build P219は到着済み。HQ P218が前段として扱うHQ P217 `e9641107b114a7c35e336e17abd8e97f77d2ee59`も実読した。P210不一致は訂正原典が確認できず未解消のまま。
+
+| 資料 | commit / parent | 実読path — blob | 確認範囲／留保 |
+|---|---|---|---|
+| HQ P217 | `e9641107b114a7c35e336e17abd8e97f77d2ee59` / P216 `7f664a1ae329cf5049b69176e31016a374337ca9` | `codex/returns/hq.md` — `b41741ce8d9373e1a21e09eb3360bd3a152dfa18` | P217節を実読。P218が前段として照合する範囲を確認。|
+| HQ P218 | `8be60f148decbf806b04a0eb511bbeafc1a068de` / P217 `e9641107b114a7c35e336e17abd8e97f77d2ee59` | `codex/returns/hq.md` — `94b5fdb3787f0ae7cbf4226325d9e2947c3ef28d` | P218 cutoff表を実読。B16 P224までが記載範囲でP225は対象外。業務原票の独立検証ではない。|
+| Build P219 | `81c5c74dddddd3c7a41b3c6d49b8cda278f1e412` / P218 `698d9fdbfe97a12d7d77530fdd29116c4a9388fd` | `codex/returns/build-out/FINAL-v2.md` — `d33d52707a0f318557d7dc5877bbcd29fe91a811`; `codex/returns/build-out/checklist-proposal.md` — `e0783616f1cc1cb06b6180c96284e29249ebded9`; `codex/returns/build-out/jobs-dossier.md` — `27307027e94727f3f7d93982328f0f29ef67a453`; `codex/sessions/registry.md` — `0ecdf4c427a8c3b3f7689ccae8e5d656805b623e`; `operations/stability-ledger.md` — `f73c52ce0f97675d647bb5ac68c305c1816ef82d` | 5文書のP219追補・cutoff・状態記載を実読。P219本文のB16 cutoffはP224でP225は含まれない。checklistの08はNot retrievedを維持。P210不一致も未解消。|
+| B16 P225 | `37d8a70aec3cefc87fa48cb407312fefb8f8400d` / P224 `3310b0fd1e96da0c2bcbf5287c753f2b9ae5a2b9` | `codex/returns/businesses-16-50.md` — `63fc32ac7301fa73923f44f85dae05ba8b993adc` | 完了照合を再実施。HQ P218/Build P219より新しいtipで、両者の検証・集約対象には含まれない。|
+
+Build P219のFINAL-v2はchecklist項目08をNot retrievedのままとし、判定変更なし。開始時にBuild P220は未着・未読だった。HQ P218とBuild P219のcutoffはB16 P224までであり、B16 P225は今回実読したHQ/Build文書による検証済みとは扱わない。
+
+### 特別5件 — 取得できた資料と未取得の原票
+
+Drive接続先をread-only検索し、B20、B35、B44、B41、B45について現行row/key・claim・writer・receipt・decisionを探した。検索ヒットと個別原票取得を分けて記録する。顧客・個人情報、非公開値、row内容は公開返却へ転載しない。
+
+| 件 | 今回取得できた資料 | 未取得・正規holderに必要な証跡 | 次の取得経路／照合点 |
+|---|---|---|---|
+| B20 | Driveに匿名・非本番QAシート「事業20 待ち日数ネイティブ検収 v76（匿名・非本番）」を確認。更新表示は2026-12-03 06:05:53.751Z。QA資料のみで、本番writer・本番追記の証拠ではない。 | 現行本番row/key、named owner/claim、本番writerの実行主体・実行IDと権限、対象rowの前後状態、追記監査ログ、エラー/再試行/重複監査は未取得。 | 本番シート管理者・監査ログcustodianから対象key限定のread-only exportを受領。row key、writer principal/run ID、時刻、before/after、監査eventを突合する。QA資料と本番記録は別物として扱う。|
+| B35 | Drive検索で共通マスター索引等の集約文書を確認。B35固有の現行受付receiptやrow/key原票ではない。 | 現行受付row/key、受付I/O、送信元/受付先、receipt ID・時刻、named owner/claim、受理後の決定/通知記録は未取得。 | 受付システムcustodianから該当keyのread-only request/responseとreceipt、現行台帳row、担当claimを取得し、request ID・receipt ID・時刻・状態遷移を照合する。|
+| B44 | Drive検索でCORE等の集約マスター参照を確認。B44固有の受付receiptや現行row/key原票ではない。 | 現行受付row/key、受付I/O、receipt、named owner/claim、決定/通知原票は未取得。 | 受付システムcustodianと台帳管理者から同一business key/request IDのread-only入出力・receipt・現行row・担当claimを取得し、受付・反映・通知の時系列を照合する。|
+| B41 | 今回の検索でB41固有の終了/脱落判定原票は取得できず。 | 現行row/key、named owner/claim、終了または脱落を示す承認済み決定記録、通知receipt、移管/引継ぎ記録は未取得。現状の終了/脱落は判定不能。 | 決裁記録custodian、通知記録管理者、移管先責任者から対象keyに結び付く決定・送達receipt・移管受領記録をread-only取得。決定状態、通知receipt、移管元/先と受領日時を照合する。|
+| B45 | 今回の検索でB45固有の終了/脱落判定原票は取得できず。 | 現行row/key、named owner/claim、承認済み決定記録、通知receipt、移管/引継ぎ記録は未取得。現状の終了/脱落は判定不能。 | 決裁記録custodian、通知記録管理者、移管先責任者から対象keyに結び付く決定・送達receipt・移管受領記録をread-only取得。決定状態と通知/移管証跡を同一keyで照合する。|
+
+Drive検索は文書タイトル/索引の検索であり、正規システム全体の不存在証明ではない。5件いずれもnamed owner/claimを原票で確認できていない。STOP・HOLD50維持、判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。モデル・設定・定期jobの変更、新設、再有効化なし。
+
+### やりのこしたことは？
+
+- HQ/Buildのcutoff後であるB16 P225について、後続HQ・Buildでの独立文書検証が必要。今回のHQ P218/Build P219本文cutoffはB16 P224まで。
+- Build P220の到着後実読。巡回226開始時は未着・未読。
+- B20本番current row/key、named owner/claim、本番writerと追記監査ログの正規custodian export。
+- B35/B44の現行row/key、受付request/response・receipt、named owner/claim、決定/通知原票。
+- B41/B45の現行row/key、named owner/claim、終了/脱落の決裁原票、通知receipt、移管受領証跡。現状判定は未確定。
+- P210 cutoff表の訂正原典または同時点差を裏付ける独立証跡。取得までは不一致未解消。
