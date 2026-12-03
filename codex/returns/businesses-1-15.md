@@ -6649,6 +6649,34 @@ P210 cutoff表の処置は**未解消**。HQ239、Build230の本文と今回確�
 
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル・設定・job操作なし。
 
+## 巡回252 push後の後着確認 — HQ240・Build232
+
+### HQ240の後着本文とcutoff
+
+巡回252本体commit `a734b141641dcc899a0aca6c1bcfc3e20f874fa1` をpushした後、再測定でHQ先端が `d54e6b8063887e7ad4687cb0df8a9fd3ff808c5f` から `0571c5d7a5dfc355f4e3354c1e7a0d60b2edf956` へ進んだことを観測した。初回fetchはHTTP 503（`upstream connect error ... connection timeout`）で取得できず、再測定後のfetchは成功。`0571…` はP240検証commit `d54e6b8063887e7ad4687cb0df8a9fd3ff808c5f`（parent `8ae89454f04cb73b8ee3a84814ce683d6f2a5f66`）の後続ref noteで、note時点の `codex/returns/hq.md` blobは `53028d643fd717f89113d74ffb22cdfec05607d0`。P240検証本文もnote経由で実読した。
+
+HQ P240はB1 P251 `8ba793613d9bc7e5cddbf5a34b089b9878f047c2` と同返却path blob `7fd9092575bd38204f5c16322a0c949819d4ce68` を文書照合対象に記録し、巡回252返却 `a734b141641dcc899a0aca6c1bcfc3e20f874fa1` はその検証cutoff後のrefとして区別している。これはGit文書・cutoff照合であり、B04/B06の現行取引や業務原票の独立検証ではない。
+
+### Build232の後着本文・path読了
+
+Build先端 `5b6581aca4b6b1034a54ac1dbb2f11be870bbdfc` はP232名義の集約commit（parent P231 `9f4ecf3e493002e8c07d7f918390f475b69fa603`）。当初指示の「実行中・本文未読」と、Git ref上でcommitが存在することを混同しないよう、当初cutoffでは未読として扱った。HQ P240後着本文にBuild232の収載cutoffと5変更pathが記載されているため、その後にBuild232の差分を直接読了した。UI完了表示は確認していない。P231を独立に再検証・完了認定したものではない。
+
+| Build232 path | blob | 今回読めた範囲 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `04e17905091db8e23aa9716fe95b953f3d137a2b` | P232集約cutoffはHQ P238、B1 P250、B16 P241、B51–100代替P257、商業P247、CORE P251。B1 P251および本返却P252は集約cutoff外。本文上の業務原票未取得・P210不一致未解消を確認。|
+| `codex/returns/build-out/checklist-proposal.md` | `33864aa6c4b0695cb6315e4311b118c777253611` | 判定据置、PASS格上げなし。|
+| `codex/returns/build-out/jobs-dossier.md` | `1c2e903edcbb304ff6606b9cf5667c8506eb662f` | 既存7 jobのread-only latest-run metadata記録。全履歴、delivery receipt、宛先側照合、settings auditは未取得。|
+| `codex/sessions/registry.md` | `2c19b5505bc816e57762562fbfa41888d33ceacd` | 集約cutoffと後着refの区分。|
+| `operations/stability-ledger.md` | `7f7182fe61d3ffacaee67577206001d40fe4e45f` | read-only観測を記録。7日安定は認定していない。|
+
+Build232の集約文書に記録された部門返却の存在は、個別業務原票・owner/claim・receipt・受入の独立確認ではない。P232本文・HQ P240本文とも、UI完了表示をこちらで観測した証拠とは区別する。
+
+### 未解消事項の再確認
+
+P210 cutoff不一致は未解消。HQ P240・Build232のFINAL-v2/checklistおよび今回確認した返却範囲に訂正commitまたは独立した時刻付き訂正原典は見当たらず、今回の読了範囲では訂正原典未取得。別の保管先にも存在しないとは断定しない。表・判定は変更していない。
+
+clarify項目4の訂正commit/private branch全inventory、B04/B06の現行取引・owner/claim・注文から提供/受領までの原票・QA/受入、項目5の7 job全履歴・delivery receipt・宛先側event/settings audit、項目6の全ACK・全保存先と検索完了証跡、item08 B01–B15の一次row・正規locator・確認日・receipt・custodianは新たに取得できず未取得のまま。実名・所在は推測で補わない。商業P248・CORE P252は今回の指示範囲で本文未読のまま。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし、job/model/設定変更なし。
+
 ## 巡回252 — HQ239・Build230反映と原票未取得の再確認
 
 ### 巡回251先端照合と開始時ref
