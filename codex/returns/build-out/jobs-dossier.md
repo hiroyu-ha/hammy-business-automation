@@ -1747,3 +1747,9 @@ run metadataは業務成功・配信・宛先適用の証拠ではない。recei
 ## 巡回263 — job管理面未測定
 
 本巡回では既存7 jobのID別status/enabled・schedule、当日全run、delivery receipt、settings audit、宛先event、重複照合を管理面/APIから取得していない。未観測を発火なし・成功・配信済み・重複なしとは扱わない。過去peekを現在値として流用しない。7日連続安定は未認定。取得すべき画面値は各既知IDのstatus/schedule、全run ID・時刻・result、receipt/recipient accepted-rejected event、settings audit actor/time/before-after、同一business/idempotency keyの宛先eventであり、独立重複照合には宛先側記録が必要。ジョブの作成・再有効化・変更・手動実行・再送なし。
+
+## 巡回264 — 管理面未測定
+
+本巡回はGit返却差分を照合した。既存7 jobの個別管理画面/APIは再確認しておらず、ID別の現在status/enabled・周期・最新run、当日発火・結果、delivery receipt、settings audit、宛先event、重複の独立照合は未測定。未観測を発火なし・成功・配信済み・重複なしとは扱わない。jobの作成・再有効化・改名・変更・手動実行・再送なし。
+
+閉じるために必要な取得物は既知7 IDごとのmanagement detail（status/enabled、schedule/history）、当日を含む全run（run ID・時刻・result・stable business/idempotency key）、delivery receipt IDと宛先accepted/rejected event、settings audit（actor/time/before-after）、宛先側同一key event auditである。job管理者、配信監査custodian、宛先監査custodianのread-only原記録が必要。独立重複照合には宛先側の権威あるeventが必要。

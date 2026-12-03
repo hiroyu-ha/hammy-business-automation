@@ -1768,3 +1768,18 @@ Git返却文書の確認のみ。既存7 jobのID別状態・周期、当日発�
 | 安定日算入 | なし |
 
 取得先は既存7 IDの管理詳細・schedule・当日run履歴・delivery/recipient receipt・settings audit・宛先側同一key event。後埋め・先埋めなし。STOP/HOLD50維持、ジョブ変更なし。
+
+## 2026-12-04 JST — 巡回264（安定日不算入）
+
+本巡回ではGit上の返却を実読したが、既存7 jobの管理面を開かず、ID別状態・周期、当日発火/run結果、delivery receipt、宛先event、重複の独立照合、復旧eventを実測していない。実測未取得であり、発火なし・成功・配信済み・重複なしを意味しない。日次安定記録に算入せず、7日連続安定は未認定。後埋め・先埋めなし。
+
+| 日次項目 | 巡回264の実測 |
+|---|---|
+| 既存7 jobのID別状態・周期 | 未測定 |
+| 当日発火・run結果 | 未測定 |
+| delivery receipt / 宛先結果 | 未取得 |
+| 重複の独立照合 | 未取得 |
+| 復旧event | 未取得 |
+| 安定日算入 | なし |
+
+閉じる情報源：既存7 IDのmanagement detail/status/schedule、当日全run履歴、receiptと宛先event、settings audit、同一business/idempotency keyの宛先監査記録。ジョブ操作なし。STOP/HOLD50維持。

@@ -1133,3 +1133,11 @@ P251後測定のHQ/B1/B16/商業/CORE前進refはSHA-onlyで未読のため、�
 同期元は `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / checklist blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`。今回の返却本文は原典・業務運用画面の未取得を継続しており、提案判定を変える根拠は確認できなかった。PASS 01/02/03/19、Difference found 05、In progress 04/09/10/11/12/16/17/18/20、Not retrieved 06/07/08/13/14/15を据置き。判定変更0、PASS格上げ0。本体は編集していない。出典と留保は[巡回263記録](patrol-263.md)。
 
 後着CORE P288 `a675a5be02f90fb07cfb4a38245ec9b5da50cc5b` / `codex/returns/core.md` blob `050f2ad3feaaefd012c5920c2da9a965458f19b6`を別cutoffで実読したが、Windows原票/CMD1020証跡の未取得が継続しており、判定根拠の追加はない。提案判定は現行本体に据置き、変更0/PASS格上げ0。本体checklist未編集。
+
+## 巡回264 同期（判定据置き）
+
+同期元は `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / `acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`。HQ P271・事業1–15 P278・事業16–50 P277・事業51–100代替P298・商業P281・CORE P288の文書差分を読んだが、業務原票・現owner/claim・運用画面の新規取得は確認できなかった。提案状態は本体と同期して据置き：PASS `01/02/03/19`、Difference found `05`、In progress `04/09/10/11/12/16/17/18/20`、Not retrieved `06/07/08/13/14/15`。変更0、PASS格上げ0。本体checklistは編集していない。cutoff、訂正事項、未取得と閉じる情報源は[巡回264](patrol-264.md)。
+
+追加cutoffとして事業1–15 P279、商業P282、CORE P289の差分も実読した。P279/P282/P289の文書追加は業務原票・current owner/claim・運用画面の新取得を示さず、提案状態を変更しない。現行本体に同期して据置き、判定変更0/PASS格上げ0、本体編集なし。P282内のCORE P288 path不一致も文書参照の訂正待ちであり、checklist判定を変える根拠ではない。詳細は[巡回264](patrol-264.md)。
+
+事業16–50 P278の後着差分も読了したが、記載は過去返却と公開Git参照のcutoff確認で、業務原票・owner/claimの新取得ではない。判定・提案は変更せず、現行本体へ同期したまま据置く。

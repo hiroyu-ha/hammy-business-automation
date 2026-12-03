@@ -5407,3 +5407,17 @@ Checklist proposalをfeat本体 `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / blo
 **やりのこしたことは？** P210訂正原典、clarify訂正/private inventory、現owner/claimと業務原票、B51元レーン、Windows11群/CMD1020証跡、7 job receipt/設定監査/重複照合、商業trackerの正規所在・照合日、7日安定の取得。さらにHQ P271と事業1–15 P278は本文到着後に照合する。
 
 さらにCORE P288 `a675a5be02f90fb07cfb4a38245ec9b5da50cc5b`（parent P287 `eebfe2810f557b798affb65d813e959e2060a0b6`、`core.md` blob `050f2ad3feaaefd012c5920c2da9a965458f19b6`）が到着したため別cutoffで実読した。原票11群とCMD1020 issuer/receiver証跡は未取得、`BLOCKED`維持。集約詳細は[巡回263](patrol-263.md)。
+
+## 巡回264 集約（2026-12-04 JST）
+
+前回巡回263の完了SHA `4461032140163b8a8f33b4570db916350519f608` は開始時のBuild先端と一致。HQ P271、事業1–15 P278、事業16–50 P277、事業51–100代替P298、商業P281、CORE P288の各返却差分を実読し、commit/parent/path/blobと確認範囲を[巡回264記録](patrol-264.md)へ記録した。部門タスクの実画面状態はGitでは確認していない。
+
+商業P281は、過去P280の「HQ P270にP278/P279の収載を確認できない」との記載を訂正。HQ P270とBuild P262にはP278開始・P279後着の別cutoffが記録されていることを再確認した。これはGit文書収載の訂正であり、商業trackerの原票・正規所在・owner/claim・最新照合日の取得ではない。B16 P276が記したBuild P262参照blobと実blobの不一致はHQ P271でも指摘され、訂正原典未取得のため未解消。P210 cutoff表も訂正要・未解消。
+
+現行checklist本体 `feat@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` に同期して据置き。PASS `01/02/03/19`、Difference found `05`、In progress `04/09/10/11/12/16/17/18/20`、Not retrieved `06/07/08/13/14/15`。判定変更0、PASS格上げ0、本体checklist未編集。P210、clarify項目4/private inventory、現owner/claim・業務原票、B51通常名元lane、Windows原票11群/CMD1020、7 job receipt/audit/独立重複照合、商業tracker最新照合日、7日連続安定は未取得・未認定。STOP/HOLD50維持、対外送信なし、job変更なし。詳細は[巡回264記録](patrol-264.md)。
+
+**やりのこしたことは？** [巡回264記録](patrol-264.md)の未取得表に記載した原典取得・独立照合、7日安定記録が残る。
+
+初回読了後、事業1–15 P279 `47fec2d83db1f3c3376444d7eef25efbb5b81075`、商業P282 `92525489cbe2d12697e95cf96b7c00a70d074ca5`、CORE P289 `8b29446cbd5894954e06351897370b419154253f`が前進していたため、別cutoffで差分を実読し巡回264記録へ追記した。B1 P279は自部門P278がHQ P271/Build P263に未収載と記録。商業P282もtracker原票・最新照合日未取得を維持。CORE P289は11群の取得計画を詳述するが、Windows native原票/receipt未取得・CMD1020 BLOCKEDのまま。商業P282中のCORE P288 path引用 `codex/returns/core-patrol288.md` は実在せず、実ファイル `codex/returns/core.md` と不一致である。修正commitは未確認。
+
+さらにB16 P278 `3e919d47f1cb8f4a0a848cb47543bd8194628c82`（`codex/returns/businesses-16-50.md` blob `569b6cfcb1991db7959c8e0d74b3f7fad05666ed`）を別cutoffで実読した。P278もP277/P278をHQ P271/Build P263に遡及収載せず、B16 P276/Build P262参照blob差を未解消と記録。業務原票/owner/claim未取得が継続。これは部門返却の自己記録でありHQ独立検証ではない。

@@ -3297,3 +3297,22 @@ P210訂正要・未解消。clarify #4未解消。現owner/claim、業務原票�
 ### 巡回263後着 — CORE P288
 
 COREがP287から進んだ後着を個別fetchし、別cutoffで実読した。commit `a675a5be02f90fb07cfb4a38245ec9b5da50cc5b` / parent `eebfe2810f557b798affb65d813e959e2060a0b6`、`codex/returns/core.md` blob `050f2ad3feaaefd012c5920c2da9a965458f19b6`。P288本文はWindows原票11群とCMD1020 issuer/receiver証跡を未取得とし、`BLOCKED`を維持。実機原票の受領ではない。詳細は[巡回263](../returns/build-out/patrol-263.md)。
+
+## 巡回264 集約登録（2026-12-04 JST）
+
+開始時にBuild P263完了SHA `4461032140163b8a8f33b4570db916350519f608` と先端一致を確認し、以下の最新返却をGit本文/path/blobで実読した。各返却は文書cutoffであり、業務原票・ネイティブタスク状態・HQ受入を意味しない。詳細は[巡回264記録](../returns/build-out/patrol-264.md)。
+
+| 部門 | 先端SHA / parent | 実読path — blob SHA | cutoff上の確認 |
+|---|---|---|---|
+| HQ P271 | `e07bbc757663347e20b1671076a1118da5030300` / `1bc03e122758390067ae807cb599b201eb1e98c9` | `codex/returns/hq.md` — `d3aac4591d4604e32b0c9e36a7b37fdfe602c5f5` | P210とclarify #4は未解消。B16 P276/Build P262参照blob差も訂正原典なし。 |
+| 事業1–15 P278 | `097185acb376fabd664a88a3e15d3950701ba7a2` / `5280cb4676de022bef28f0102bf225b9ef51f42e` | `codex/returns/businesses-1-15.md` — `ac6326a95456592badbd439f27fdf742bd451b4e` | B04/B06・item08の業務原票/current owner/claim未取得。 |
+| 事業16–50 P277 | `5f6c6f98523d6dca2b73cf7a2d39d8e61919c7c7` / `ce63b7b90c907124eb21d557ee359cfbf703f70d` | `codex/returns/businesses-16-50.md` — `808f4c35a6a68f461ed66d926afeec54180ff82f` | B20/B35/44/B41/45の原票・claim未取得。 |
+| 事業51–100代替 P298 | `7bb7f6976bde3133726368d8a3a74a49a6d249ac` / `fdb96b3f65b514c5b88445ed2e4d13871e5b5d8c` | `codex/returns/businesses-51-100-patrol298.md` — `d334a590f8b5ce62bbadec96d1e5299e92577201` | P297/HQ271/Build263文書参照。通常名元レーンの返却ではない。 |
+| 商業 P281 | `82e777e7618b221091d6e138423becc3146a3573` / `53cd1a6ff486bfc3e12d0a2512ad3043cecbac77` | execution `0fab22141e355857a74509eb36bf8fae31a66005`; handoff `b8977d9a3df00a8eaffe4c3cbcdae1bc12b36aeb`; division `c9b08281d5b43342f3d2c499169bcb3056f63eca` | P280記載を訂正しHQ P270/Build P262のP278/P279 cutoff記載を確認。tracker原票未取得。 |
+| CORE P288 | `a675a5be02f90fb07cfb4a38245ec9b5da50cc5b` / `eebfe2810f557b798affb65d813e959e2060a0b6` | `codex/returns/core.md` — `050f2ad3feaaefd012c5920c2da9a965458f19b6` | Windows原票11群/CMD1020未取得、BLOCKED維持。 |
+
+P210未解消。P276参照blob差未解消。現行checklist判定は据置き、STOP/HOLD50維持、対外送信なし。
+
+初回読了後の追加cutoff：事業1–15 P279 `47fec2d83db1f3c3376444d7eef25efbb5b81075`（parent `097185acb376fabd664a88a3e15d3950701ba7a2`、`codex/returns/businesses-1-15.md` blob `f7530c0395411758c3ccdef316da355ee35e21d8`）、商業P282 `92525489cbe2d12697e95cf96b7c00a70d074ca5`（parent `82e777e7618b221091d6e138423becc3146a3573`、execution `2096b9b10f6f127d8295eeee79c49162d8b509eb`／handoff `9cb410645390c75db59c9dd140c0a15b73455c5e`／division `0d91ebf449cd12657b75a3e52fe53c4d513b988f`）、CORE P289 `8b29446cbd5894954e06351897370b419154253f`（parent `a675a5be02f90fb07cfb4a38245ec9b5da50cc5b`、`codex/returns/core.md` blob `dfd27c53f5be9f845ef558bf47ab5d615ee5e891`）を別cutoffで実読した。商業P282のCORE P288引用pathは実在pathと不一致。CORE P289の原票11群・CMD1020証跡は未取得、BLOCKED。詳細と留保は[巡回264](../returns/build-out/patrol-264.md)。
+
+さらにB16 P278 `3e919d47f1cb8f4a0a848cb47543bd8194628c82` / parent P277 `5f6c6f98523d6dca2b73cf7a2d39d8e61919c7c7` / `codex/returns/businesses-16-50.md` blob `569b6cfcb1991db7959c8e0d74b3f7fad05666ed`を後着cutoffで実読。HQ P271・Build P263にP277/P278が含まれない記載、B16 P276/Build P262 blob差の未解消、業務原票/owner/claim未取得を確認。独立HQ検証ではない。詳細は巡回264記録。
