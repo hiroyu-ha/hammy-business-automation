@@ -8012,3 +8012,54 @@ STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募
 - P210 cutoff訂正原典を取得し、既存不一致の照合を続ける。
 - owner/claim権威register、既存7 jobの履歴・receipt・audit・宛先記録・重複確認、7日安定のread-only証跡を取得する。
 - HQ/Buildの後続cutoffにP282/P283が収載されたか、到着した本文/path/blobで過去cutoffと分けて確認する。HQ P266/P267の記載不一致は訂正原典が得られるまで未解消とする。
+
+## 巡回285 — Windows原票11群の受入照合継続
+
+### 巡回284完了・開始refの照合
+
+開始時に指定URLの`git ls-remote`で全対象refを実測してからfetchした。CORE先端`4b1d206a8759db999ce7ba16345c5a0278b145d2`は本部報告の巡回284完了SHAと一致。P284 parentは`d5af278e8c123c3ded8f5052391650782bfaca4b`、`codex/returns/core.md` blobは`8d423ddf360c0a0b6fe15a7a43d927b9f2d3a990`。P284本文を実読し、群01–11すべて未取得、CMD1020 `BLOCKED`、判定据置き、未送信キュー不操作を確認した。
+
+| ref | 開始時先端 | 今回実読した資料 — blob | cutoffの扱い |
+|---|---|---|---|
+| CORE | `4b1d206a8759db999ce7ba16345c5a0278b145d2` | `codex/returns/core.md` — `8d423ddf360c0a0b6fe15a7a43d927b9f2d3a990` | P284本文・群別受入表を実読。|
+| HQ | `fafb848964e3bb298ce71faf5c7bda3bc463cb85` | `codex/returns/hq.md` — `21464ed6a9a3ac0150824202bd1418e753517d17` | P269追記62行を実読。P269が記すHQ P268/Build P259/CORE P283等の文書cutoffにP284は含まれない。|
+| Build | `da26c6675aebe318b4dbbce721a285416c784a0c` | `codex/returns/build-out/patrol-260.md` — `1ae6f30b90a3e0f8f69624798a891466c994a122` | P260のsource cutoffはHQ P268、CORE P283等。P284は後着で、遡及収載しない。|
+| 事業1–15 | `5280cb4676de022bef28f0102bf225b9ef51f42e` | `codex/returns/businesses-1-15.md` — `fcf8c7c189373f6b6a4b17e565e758a02f7432f4` | P277。P284とは別文書cutoff。|
+| 事業16–50 | `f12d8f09075173e65f0b8c2937c522db591e7e7f` | `codex/returns/businesses-16-50.md` — `6ec852e3225117b51f9e5169b39545417059a4cf` | P275。P284とは別文書cutoff。|
+| 事業51–100（代替lane） | `e9dab2081daf1b163af28996f9981ff121c1f0d7` / parent `c79e318d381fa51cc96ea88e373feb871c4fce0a` | `codex/returns/businesses-51-100-patrol294.md` — `1ba77014f6aebb58d15e537411388d93f540b9fa` | P294はP293後着の最小返却。元laneの証明ではない。|
+| 商業 | `292de99352636def66c9d6b139a9bf42eb6e50d6` | P277のexecution/owner-handoff/division各文書（前巡回記録のblobを参照） | CORE P284やWindows原票の受領を示すものではない。|
+| clarify | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | 公開ref | private全ref inventoryは未取得。|
+| feat固定ref | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 変更なし | 固定treeは変更していない。|
+
+HQ P269の追記はBuild P259、CORE P283等を別cutoffで確認した文書であり、P284を検証済みとする記述ではない。Build P260のsource tableもCORE P283までを含む。これらは文書収載範囲の差で、Windows実機原票の受領・hash照合を証明しない。P210 cutoff不一致およびHQ P266/P267参照差についても、今回読んだ本文に訂正原典はない。
+
+### 原票11群の受入状態
+
+P284の群別計画と今回読んだrefを照合した。新しいWindows native original、private bytes受領receipt、群別manifest、適合attestation、receiver再hash結果は提示されていない。担当者名、実custodian、権限、private locator、hash、size、取得UTC、run/cycle、execution IDを補わない。
+
+| 群 | 今回の状態 |
+|---:|---|
+| 1 | 未取得。S01 version/manifestとdeployed original bytesなし。|
+| 2 | 未取得。`stage0_runs.jsonl`と自然cycle/run境界の原本なし。|
+| 3 | 未取得。System/Application native `.evtx`なし。|
+| 4 | 未取得。verify issues、collection JSON、event/Action evidence原本なし。|
+| 5 | 未取得。同一failure runのqueue data、traceback、deployed source、schemaなし。|
+| 6 | 未取得。receiver verifier/versionとCMD1020 refusal execution原票なし。|
+| 7 | 未取得。CMD1020 rev3 local hash記録と原本または適合attestationなし。|
+| 8 | 未取得。CMD2342 original、issuer hash/body/boundary evidenceなし。|
+| 9 | 未取得。S01/queue/receiverのcurrent owner/claim記録なし。|
+| 10 | 未取得。FLEET snapshot、実job/process mapping、supporting sourceなし。|
+| 11 | 未取得。file単位manifest・取得UTC/run-cycle/execution ID/hash/sizeとprivate受領記録なし。|
+
+受領後はP284の群別計画に従い、custodian・権限・承認済private転送を確認し、1file/1行で記録する。受領側でhash/sizeを再計算し、取得UTC・run/cycle・execution IDを権威原記録と照合する。欠落、余分/重複、hash/size差、別run、権威source不明は保留し、判定を上げない。raw bytes、個人/顧客情報、認証情報、private path/locatorは公開返却に記載しない。
+
+CMD1020根拠原本または適合attestation、issuer ACK/receipt、refusal execution原票、receiver側独立確認は未取得であり`BLOCKED`を維持する。P210訂正原典、owner/claim権威register、既存7 jobの全履歴/receipt/設定監査/宛先event/独立重複照合、7日安定証跡も未取得。job状態のread-only実測を今回行っておらず、job・queue操作もしていない。
+
+STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。モデル・設定変更なし。既存の未送信キューには触れていない。
+
+### やりのこしたことは？（巡回285）
+
+- 原票11群すべてのnative original/private受領receipt/manifest取得と、群別hash・size・取得UTC・run/cycle・execution IDの独立照合。
+- CMD1020根拠原本または適合attestation、issuer ACK/receipt、refusal原票とreceiver独立確認の取得。取得まで`BLOCKED`。
+- P210 cutoff訂正原典、owner/claim権威register、既存7 jobの履歴・receipt・audit・宛先記録・重複照合、7日安定のread-only証跡取得。
+- HQ P269/Build P260後のcutoffでCORE P284が収載・検証対象になったか、到着した本文/path/blobで確認する。過去cutoffへ遡及しない。
