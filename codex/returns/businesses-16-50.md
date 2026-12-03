@@ -6340,3 +6340,52 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品・本番書込み�
 - B20本番writer/append監査、B35/B44受付I/O/receipt、B41/B45決定・通知・移管証跡を取得する。B41/B45の終了/脱落/継続状態は未判定。
 - P210 cutoff訂正原典、clarify項目4の訂正根拠/private branch inventory、B04/B06現行原票を取得する。
 - 本巡回ではjob管理面をpeekしていない。既存jobのrun history・delivery receipt・宛先側照合・7日安定記録は未取得・未認定。
+
+
+## 巡回250 — HQ P246・Build P238とP248中間先端の照合（2026-12-03 JST）
+
+### 前回完了先端の照合
+
+開始時`git ls-remote`のB16先端`ac1da88ceb0fe30aca4545591ebe066537e75655`は、本部提示の巡回249完了SHAと一致した。P249のparentはP248 `3e42889bfdadb412cddd313617bd032bb3423534`、path `codex/returns/businesses-16-50.md` のblobは`426e73a4d89be3a1a99f9cef7b4916ad049e05f1`。
+
+### 開始時refと実読資料
+
+開始時に関係refを`git ls-remote origin`で実測し、その値からfetchした。B16 `ac1da88ceb0fe30aca4545591ebe066537e75655`、HQ `e4af1017b1cb374f32a7666ce83aeb41ab80b1ee`、Build `fcf50d244b4419dbc648e6778d352134fd4df699`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。HQ247とBuild239は開始時refに現れず、本文未着・未読として区別する。その他の関係refも測定したが、下表以外は本文読了とは扱わない。
+
+| 資料 | commit・path — blob | 確認範囲 |
+|---|---|---|
+| HQ巡回246 | `e4af1017b1cb374f32a7666ce83aeb41ab80b1ee`; `codex/returns/hq.md` blob `6af45b6e0a68f4e1f5266cdda38b967179725298` | HQ P245本文・Build P237/P238・部門返却cutoffを含むP246本文を実読。P248はBuild P238の表に記載される一方、HQ P245検証cutoffとは分けられている。 |
+| Build巡回238 | `fcf50d244b4419dbc648e6778d352134fd4df699`; `FINAL-v2.md` blob `5a710fb2400098310b83e51394efadac2f50a831`; `checklist-proposal.md` blob `961338d66be9a0b810d03984622422a8c71a0308`; `jobs-dossier.md` blob `5b1769191b4104dc992fb85e168b5bac2d4bcb36`; `codex/sessions/registry.md` blob `1ef641f63a1380ede4f16e34d0e9d9e34d358e25`; `operations/stability-ledger.md` blob `e02e4340407dda2bce30fc20ca355666d3954950` | 5 pathを実読。cutoff表、P210状態、判定据置き、job/安定性の観測有無を確認。 |
+| B16巡回248完了commit | `3e42889bfdadb412cddd313617bd032bb3423534`; `codex/returns/businesses-16-50.md` blob `5d25b52c876ebf53c221fe629d9f0fdf07da9ebf` | P248本文を実読し、親P247・本文中のcutoff/取得経路を照合。 |
+| B16巡回249完了commit | `ac1da88ceb0fe30aca4545591ebe066537e75655`; `codex/returns/businesses-16-50.md` blob `426e73a4d89be3a1a99f9cef7b4916ad049e05f1` | P249本文を実読。P248のSHA/path/blobを記録してBuild238収載とHQ検証範囲を分離している。 |
+
+### P248中間先端SHAの確認範囲
+
+P248返却本文自体には、同じcommitの生成後SHA `3e42889…` の自己記載はない。本文は前回P247等を記録する。したがって、P248の完了SHAは本文内の自己申告ではなく、開始時`ls-remote`の実測、P248 commit object（parent P247、author `LPアトリエハマ <lpatorieham@gmail.com>`、path/blob上記）と、その子であるP249のparentで確認した。これは返却commitの同一性・中間先端の確認である。
+
+HQ P246本文は、HQ P245検証の対象cutoffがB16 P247であることと、Build P238の表にB16 P248が記載されることを区別している。よってP248はHQ P245の検証済み対象ではない。HQ P246がP248の文書/path/blobとBuild238のcutoff記録を照合したことは記録されるが、業務原票・実名owner/claim・receiptを独立確認した意味ではない。
+
+Build P238 FINAL-v2はB16 P248を明示的にcutoff収載している。P237はP247まででP248は未収載、後着のP238ではP248が収載済み。Build238の記載もGit文書/path/blobの集約で、業務原票の検証ではない。P238のchecklist提案は判定据置、変更0、PASS格上げ0。jobs dossier/stability ledgerには本巡回の新規job実測、receipt確認、7日安定の認定はない。
+
+### P210 cutoff不一致の処置
+
+**訂正要・未解消を維持。** HQ P246、Build P238とも、P210 cutoff表を訂正するcommitまたはscope・時刻付きの独立権威原典を示していない。Build P238もP210を未解消としている。表の不一致の原因や正当な時点差は確定しておらず、訂正済み・解消済みとは扱わない。表・判定は変更しない。
+
+### 未取得項目と境界
+
+HQ/Buildの文書実読によって業務原票は新たに得られていない。35事業の現行row/key・原票確認日・receipt・実名custodian/owner/claimは未取得のまま。B20では本番sheetのcurrent row/key、writer identity/権限、時刻付きappend監査・receiptが必要で、匿名QA v76は本番writer証拠ではない。B35/B44は受付request/response・I/O・receipt・claim register、B41/B45は決定/決裁・通知receipt・移管元/先の受領証跡・current claimが必要であり、終了/脱落/継続は未判定。取得役割と承認済みread-only経路は前節の個別表どおりで、役割名を実名custodianとして扱わない。P210訂正原典、clarify項目4/private branch inventory、B04/B06原票も未取得。Drive・業務システム・job管理面への新規照会/peekなし。顧客非公開情報の転載なし。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品・本番書込みなし。判定変更・PASS格上げなし。job・モデル・設定の変更なし。
+
+### やりのこしたこと
+
+- P248をHQ P246が独立検証済みとすることはできない。後続HQ検証でcutoff範囲を確認する。
+- 35事業の現行原票・確認日・receipt・実名custodian/owner/claimを取得して同一keyで照合する。
+- B20本番writer/append監査、B35/B44受付I/O/receipt、B41/B45決定・通知・移管証跡を正規custodianから取得し、B41/B45の状態を証跡で判定する。
+- P210訂正原典、clarify項目4の訂正根拠/private branch inventory、B04/B06現行原票を取得する。
+- HQ247・Build239は開始時未着・未読。後着があれば次回に本文/path/blobとcutoffを確認する。
+- 既存jobのrun history/receipt/宛先側重複照合と7日安定記録は未取得・未認定。
+
+### push前ref再測定
+
+再`git ls-remote`ではB16 `ac1da88ceb0fe30aca4545591ebe066537e75655`、HQ `e4af1017b1cb374f32a7666ce83aeb41ab80b1ee`、Build `fcf50d244b4419dbc648e6778d352134fd4df699`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`は開始時から不変。HQ247/Build239も先端に現れず、未着・未読のまま。B1は`d76df76684c0aaa4965f52994cb901e211b95e74`から`1b5af65f507c391a0d013964401d3517accf7d0d`、B51–100代替は`eca1e7210d9c508461202a73217b9b1f3bb3fedf`から`e3985f8dae24a5692089a517bea98baade707eb5`へ前進していた。これらは本巡回で未fetch・未読のSHA-only後着とし、内容・巡回番号・完了状態を推定せず、今回の照合対象/cutoffに含めない。
