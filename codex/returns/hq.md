@@ -6006,3 +6006,7 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品・本番書込み�
 ### push後の後着ref（巡回243 cutoff後・SHA-only）
 
 HQ push後の`git ls-remote`でB1 `14a446d7e20634a4fb4b6f5320ecc0960fdbd6f2`から`100d7c8102c4e6c667984fddfef33485c76cd7c3`、B16 `0d661a027a2fe6a81025bde4417c2f5a40c83950`から`b984cc82023a2c55eb8152f71beb4417c0529d3e`、商業`23d86aa2795affa97e2ac2d2d44efc4f9100f0f6`から`4286aa3ed5fbd6ae1d1117b46e3fa3aa2af0da50`への前進を観測した。新tipの本文/path/blob、巡回番号、完了状態は未確認で、未読・未検証・未集約として区別する。今回のcutoffへ遡及適用しない。Build `87f9df4fa23d21818f8fbbb3402e3e92baf6fed9`、B51–100代替`af4f45fdd9f37ce804267627875f9ea0f0586dd6`、CORE`4c28c78dcce089d4fce0b5ea713a913b4b71de0e`、feat`7c5bc3676093a65d7c60865734f8ca683a3f5dc5`は同測定で直前値から不変。HQはpush後の実測値を別途確認する。
+
+### 最終ref確認で観測したBuild後着（巡回243 cutoff後・SHA-only）
+
+直前のpush後に`git ls-remote`を再測定し、Build refがP234 `87f9df4fa23d21818f8fbbb3402e3e92baf6fed9`から`fdfa6f91b619c9a65c314560dce0af41fc185ecf`へ前進していた。新tipの本文/path/blob、巡回番号、完了状態は未読・未確認であり、P234の後着として記録する。今回の検証に含めず、完了・集約済みとも扱わない。B1 `100d7c8102c4e6c667984fddfef33485c76cd7c3`、B16 `b984cc82023a2c55eb8152f71beb4417c0529d3e`、B51代替`af4f45fdd9f37ce804267627875f9ea0f0586dd6`、商業`4286aa3ed5fbd6ae1d1117b46e3fa3aa2af0da50`、CORE`4c28c78dcce089d4fce0b5ea713a913b4b71de0e`は同測定時のref。後着本文はいずれも未読のまま。
