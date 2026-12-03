@@ -1220,3 +1220,15 @@ clock実測は2026-12-03 06:26 UTC（JST 15:26）。既存7 IDをread-only peek�
 - **Recovery:** no settings audit or OS/FLEET evidence obtained; no recovery event claimed.
 - **Boundary:** read-only peek only. No job create/change/rename/reactivation/manual execution/resend. STOP/HOLD50 retained; no external transmission.
 - **Stability:** this is another observation on the same calendar day, not a second stable day. Seven consecutive days are not established. No backfill or future prefill.
+
+## Day 1 refresh — 2026-12-03 JST, approximately 18:08
+
+- **Source/input:** read-only peek of the same seven exact existing job IDs. Latest run/result IDs and statuses are recorded in [`jobs-dossier.md` patrol 220](../codex/returns/build-out/jobs-dossier.md).
+- **State and firing/results:** six active/enabled, one finished/disabled. Each latest run ID matched its latest result ID and recorded `completed`; no newer run than the 17:54 JST observation was returned.
+- **Delivery:** unknown for all seven. No receipt or recipient-side received/applied/rejected evidence was available.
+- **Duplicates:** not independently verified; no joined recipient-side business ID/idempotency evidence.
+- **Recovery:** settings audit and OS/FLEET recovery evidence not obtained; no recovery event claimed.
+- **Boundary:** read-only peek. No job creation, change, rename, reactivation, manual run, or resend. STOP/HOLD50 retained; no external transmission.
+- **Stability:** same calendar day, no additional stable day. Seven consecutive days are not established. No backfill or future prefill.
+
+- **Follow-up within 2026-12-03:** A later read-only peek during patrol 220 returned the same seven job states and latest run/result IDs as the approximately 18:08 JST observation above; no new firing or recovery event was observed in the returned metadata. Delivery remained unknown, duplicate checking remained unverified. This is still the same calendar day and does not add a stable day.

@@ -2531,3 +2531,26 @@ HQ P217は部門返却に関する文書/Git参照を記録するが、原票・
 ### cutoff後のCORE先端（未読）
 
 最終再測定でCORE refがP230 `a2976acd9a6843a122720b0ee85456a21266b408`から`232e49bdab31bc503f39c4189c0965133edf1be7`へ進んだことを確認。P219の後着・未読refとしてSHAのみ記録し、返却本文/blobは未確認・未集約。
+
+## 巡回220 ref・本文登録
+
+巡回219完了SHA `81c5c74dddddd3c7a41b3c6d49b8cda278f1e412`は開始時`codex/build-out`先端およびfetch後HEADと一致。巡回220開始時のrefを再測定し、到着済み本文を以下の通り実読した。
+
+| ref / commit | path — blob SHA | cutoff・確認状態 |
+|---|---|---|
+| HQ P218 `8be60f148decbf806b04a0eb511bbeafc1a068de` (parent `e9641107b114a7c35e336e17abd8e97f77d2ee59`) | `codex/returns/hq.md` — `94b5fdb3787f0ae7cbf4226325d9e2947c3ef28d` | P217完了照合とBuild P218/部門文書参照の検証を読了。原票監査ではない。P210未解消。|
+| CORE P231 `232e49bdab31bc503f39c4189c0965133edf1be7` (parent `a2976acd9a6843a122720b0ee85456a21266b408`) | `codex/returns/core.md` — `90127c254c48c6fa067b723939690f8a18c0b087` | 全文実読。原票11群、CMD1020/job証拠の取得条件を記載。原票自体は未取得。|
+| 事業51–100代替P234 `38de5cf303afed009de1cb4f1354582126288e65` (parent `844ded7244911c02a8e6b8d128de4755a34580eb`) | `codex/returns/businesses-51-100-patrol234.md` — `eb7e15a1a2b949c6adc1e01a8146268d7dbce972` | 後着最小要旨を実読。HQ P218/Build P219参照の記載。UI完了時刻と元レーン・業務原票は未確認/未取得。|
+
+開始refでユーザー指定のB1 P230、B16 P226、商業P229、CORE P232は未着。開始時の最新available refsは各々B1 P229 `d6d8394301ca812d6ccbb4d0977545c7cdc57695`、B16 P225 `37d8a70aec3cefc87fa48cb407312fefb8f8400d`、商業P228 `3bd6cba390ea7becc4deea825ffb3f1e4df8ee10`、CORE P231 `232e49bdab31bc503f39c4189c0965133edf1be7`。B1/B16/商業については本巡回では新規返却本文を追加読了していない。B51元レーンは環境不可のため未読。判定変更なし。
+
+### P220後着実読：B1 P230・CORE P232
+
+ref再測定/fetchで到着を確認し、次の返却本文を実読した。
+
+| ref / parent | path — blob SHA | 状態 |
+|---|---|---|
+| B1 P230 `11c261fed43b4e8b9ebd13e71af9ea7ccec22526` / `d6d8394301ca812d6ccbb4d0977545c7cdc57695` | `codex/returns/businesses-1-15.md` — `9db57531a6fc70a26db517b59f2aac3269bed048` | HQ P218 cutoff後。文書cutoffと原票/現owner/claim/receiptの未取得を読了。HQ検証済みではない。|
+| CORE P232 `88e7fe7b1cab8bd31a3c86a16b464a89109c0e7c` / `232e49bdab31bc503f39c4189c0965133edf1be7` | `codex/returns/core.md` — `19489bf1c755d5295238200c28c8de2f6e24dd3c` | HQ P218後着。原票11群・CMD1020・job証跡の未取得留保を実読。原票受領とは認定しない。|
+
+後着B1 P230/CORE P232は本登録のcutoff更新であり、当初の未着だったユーザー指定P230/P232は到着後実読した。B16 P226と商業P229は最後の測定でもref未着（B16 P225、商業P228が最新）。判定変更なし。

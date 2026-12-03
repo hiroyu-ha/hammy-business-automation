@@ -1363,3 +1363,21 @@ STOP/HOLD50維持。ジョブ操作なし。
 前回17:33観測の`:45` run `fd7d6f2a-48d8-8329-8c2b-bd188aa99268`に代わり、今回metadataはrun `d42b7ae6-f48c-8320-b3c6-4265fa856541`を最新として返した。delivery `unknown`なので送達成功/不成功を判定しない。receipt・全履歴・settings audit・宛先側受領/適用/拒否・独立重複照合に必要な宛先stable business ID/idempotency keyは未取得。独立照合には、管理画面Delivery detailのreceipt IDと宛先側の同一message/run/business ID付き受信/適用event logを突合する必要がある。
 
 読み取りpeekのみ。既存IDに対する設定変更・作成・再有効化・改名・手動実行・再送なし。STOP/HOLD50維持。latest-run metadataのみでは7日安定・配信成功・重複なしと認定しない。
+
+## 巡回220 read-only再確認（2026-12-03、約18:08 JST）
+
+既存の7 exact IDを`automations.peek(jawbone_id)`で再確認した。設定変更・run-now・再送なし。
+
+| exact ID | state | 最新run ID = result run ID | run status | delivery |
+|---|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | active/enabled | `7ddb5849-c564-832f-ac70-493cdbe8c621` | completed | unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | active/enabled | `add19fb8-7898-8325-ac1b-dbdc15d421af` | completed | unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | finished/disabled | `5159a553-8018-8332-a65a-06faa58a1a75` | completed | unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | active/enabled | `f4e8dd2f-7184-8324-9981-06418a0f8baa` | completed | unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | active/enabled | `83e1c0da-3b30-8323-96d5-9457fea27f4b` | completed | unknown |
+| `6b05ba93e590819189c44d2e0b766710` | active/enabled | `1c1eaebe-feb4-8329-bd72-76d97eeae690` | completed | unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | active/enabled | `d42b7ae6-f48c-8320-b3c6-4265fa856541` | completed | unknown |
+
+この時点で6 active/enabled、1 finished/disabled。7件ともlast-run IDとlatest-result run IDが一致しcompleted。deliveryは全件unknownで、送達・宛先受領・業務適用・重複なしは証明されない。7件すべての最新runは前回P219記録と同一。個別receipt、全run履歴、settings audit、宛先側の同一IDイベントは引き続き未取得。独立重複照合と7日安定記録も未取得。読み取りのみで、定期jobの変更・新設・再有効化・手動実行・再送はしていない。
+
+P220後着時のpeekでも、7件の状態・最新run/result ID・delivery statusは巡回219の観測と同一だった。read-onlyの現況確認であり履歴・receipt・recipient-side evidenceは未取得のまま。ジョブ変更・新規作成・再有効化・手動実行・再送なし。

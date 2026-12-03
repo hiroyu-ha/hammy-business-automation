@@ -834,3 +834,9 @@ B16 P225 `37d8a70aec3cefc87fa48cb407312fefb8f8400d`とB51代替P233 `844ded72449
 事業1–15 P229 `d6d8394301ca812d6ccbb4d0977545c7cdc57695`（返却blob `b70331d17a45553b22f0561e69ae13a8907b698d`）を追加実読したが、文書参照の追補であり業務原票照合ではない。HQ P217 cutoffのP227より後着でHQ検証済みではないため、本体判定・本提案の状態に変更なし。項目08原典、各事業の現owner/claim等は未取得のまま。
 
 最終再測定後、CORE refは`232e49bdab31bc503f39c4189c0965133edf1be7`へ前進したが、今回cutoff後のため本文未読・未検証としてSHAのみ記録し、提案判定の根拠には含めない。
+
+## 巡回220同期（判定据置）
+
+HQ P218 `8be60f148decbf806b04a0eb511bbeafc1a068de`、CORE P231 `232e49bdab31bc503f39c4189c0965133edf1be7`とblob `90127c254c48c6fa067b723939690f8a18c0b087`、事業51–100代替P234 `38de5cf303afed009de1cb4f1354582126288e65`とblob `eb7e15a1a2b949c6adc1e01a8146268d7dbce972`を実読。確認範囲は文書・Git参照であり原票照合ではない。B1 P230、B16 P226、商業P229、CORE P232の新返却は開始時未着。チェックリスト本体feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`の判定に変更なし。PASS格上げなし。P210 cutoff表不一致は訂正commit/独立時点原典がなく未解消。STOP/HOLD50維持。
+
+後着B1 P230 `11c261fed43b4e8b9ebd13e71af9ea7ccec22526`（blob `9db57531a6fc70a26db517b59f2aac3269bed048`）とCORE P232 `88e7fe7b1cab8bd31a3c86a16b464a89109c0e7c`（blob `19489bf1c755d5295238200c28c8de2f6e24dd3c`）を実読した。いずれもHQ P218後着の文書返却で、業務原票による判定根拠ではない。提案状態と本体判定は据置き。PASS格上げなし。P210 cutoff表不一致は未解消。
