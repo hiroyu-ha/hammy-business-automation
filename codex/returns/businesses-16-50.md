@@ -8220,3 +8220,42 @@ Build P267本文はB16 P280をSHA/path/blob付きで収載する一方、Commerc
 さらに再測定で代替refがP306からP307へ進んだため、P307を別cutoffでfetch・実読した。commit `9880d91b1b4939e5f31059f3f1b8416ad3c47811` / parent P306 `94561836202b5de1e3cc5fa0e1a833d9f403aa92`、subject「Add minimal patrol 307 return」、本文見出しP307、path `codex/returns/businesses-51-100-patrol307.md`、blob `d8504ba59198d2463828e361f6b58fd1190c57fc`。P307はP306がB16 SHA `99b89b…`をP282、CORE SHA `24c425…`をP294と呼んだ番号誤りを明示し、B16 P281・CORE P293と訂正している。またP306本文blob `c78bd63b…`は実treeと一致と記録する。したがってこれら2箇所は後続のB51返却で番号訂正が記録されたが、P306の原文commit自体は変更されていない。P303/P304の先行件名・本文不一致の作成元訂正とは別件であり、そちらは未解消。
 
 P307本文も「代替レーン」と明記し、通常名元laneや個別業務原票を代替しない。P307が先に記録するBuild P267/HQ P273のcutoff範囲を、独立した業務証跡やHQ P274到着の証拠にはしない。
+
+## 巡回284 — 最新ref・cutoff・未取得項目の継続照合
+
+### 開始時の実測と前任照合
+
+開始時に`git ls-remote --heads https://github.com/hiroyu-ha/hammy-business-automation.git`を実行し、対象headsをfetchした。自部門の実測先端`beb05a98e91295fba3a4523b88963a1a6eb3fb09`は、前任巡回283の完了SHAと一致する。開始時の自部門commit subjectは`Record patrol 283 cross-lane reconciliation`、本文節は巡回283で一致。identityは`LPアトリエハマ <lpatorieham@gmail.com>`、作業前のHEAD author/committerも同一identityであることを確認した。
+
+### 読んだ資料と範囲
+
+| lane / cutoff | commit / parent | 実読path — blob SHA | 照合結果・限界 |
+|---|---|---|---|
+| 自部門 P283（開始時） | `beb05a98e91295fba3a4523b88963a1a6eb3fb09` / P282 `c883043765bdf817bfcf8dc08c96c5b44ee5f234` | `codex/returns/businesses-16-50.md` — `9c148190d52040df60518765c9313310521f4621` | 完了SHAと一致。commit subjectとP283本文節が一致することを再確認。 |
+| Build P268 | `7691feea87e25bac397dc67930d18ac7bd16e710` / P267 `d6ba795efc4308ec4b947f8d2d3d4772fa8e9017` | `codex/returns/build-out/patrol-268.md` — `ade69a90a38e37b882f8f10e3211f0d9fdf65efd`; `codex/returns/build-out/FINAL-v2.md` — `76cd696523aab34e2960c8fc5cb5dcb01ce26e22` | commit subject「Aggregate patrol 268 returns and ledgers」と本文見出しP268は一致。本文のcutoff表はB16 P282を記載し、P283は記載しない。P283をP268 cutoff収載と扱わない。|
+| HQ P274 | `aa71947aa22c7d0c6608868091cdf8b2641f0e9e` / P273 `00beeb881bf678b971d38ab750c1884f0d09ecc8` | `codex/returns/hq.md` — `4ae4477e07e3435daedaf5dbd329fac81fa5af2d` | commit subjectとP274節を確認。P274の当初cutoffと後着追補を分けて読む。当初表と後着追補は異なるcutoffであり、後着追補には自部門P283のSHA/path/blobが載るが、本文は業務原票の検証ではない。|
+| 事業1–15 P285 | `e1954e28c0ec5688705804f4f3b218fcf94f95a4` / `5c82f172fc872b2db251aee896b7de8487b08bf3` | `codex/returns/businesses-1-15.md` — `ef62a1de4c8c2cc12a2036de26b66ce2b6d250f9` | 参照用に末尾節を実読。commit subjectはP285だが、同commit末尾の本文見出しは「巡回284」。番号差はこのlaneの記載として残し、B16巡回番号へ転用しない。|
+| 事業51–100代替 P309 | `a2227b6bd013a68bd8d6bb0dd852bd9e23cfdc7f` / P308 `de586c805ea9d8f0beb7af04ee1e1ff03420dfe4` | `codex/returns/businesses-51-100-patrol309.md` — `502abed0981c3517cc97b36ebb43d8ac257148fd` | commit subject・P309見出し・parentを照合。代替laneの記録であり、通常名元laneや業務原票の代わりではない。|
+| 商業 P287 | `665970517a723f22231da3c72e4c4d0e2cacf909` / P286 `3e633288168250ad95461ec2b1030e2c96a9da32` | `codex/returns/commercial-execution.md` — `2306c7415c98b9da2266a6404f98e05020c540b7`; `codex/returns/commercial-owner-handoff.md` — `2b5f40e2b0834bd7ae9363b2c453c60ff3091d2a`; `divisions/commercial-execution.md` — `9d8e65ec50a5a57db4a1835d6a59b1a7fab28798` | 3文書のP287差分を読了。現行累積本文では、Build P267/B16 P280 cutoffに関するP286の説明を訂正している。P286の履歴commit自体は不変。同期時刻・scopeを示す独立権威記録は未取得。tracker・current owner/claim・公式照合日原票も未取得。|
+| CORE P295 | `73ebe8fa2560e3004c712ed9ad0dc064136f6264` / P294 `fd7807fbedbfde0873a1bbe5f5ccab58c0f0503c` | `codex/returns/core.md` — `2b1425a08e0f45d41c29a39a804aa97686fe767a` | commit subject・P295差分を確認。Windows原票11群、receipt/manifest、CMD1020の正式issuer/実行/receiver証跡は未取得、`BLOCKED`維持。文書を読んだことは実機原票の取得を意味しない。|
+
+### 差分と未解消点
+
+- **P283親SHAの誤記:** 自部門P283の実parentはP282 `c883043765bdf817bfcf8dc08c96c5b44ee5f234`。一方、Build P268のB1 P283行とHQ P274の後着追補に記されたB1 P283親SHA `2a2a2b2ea4612e31e80122a91e7471618af2f042`は、実commit `45b83ed4de91b05ce98562038352f598fbfc189a`のparentではない。実parentは`dfe08e585b50ca763dd4d854cf25162fdb9e7761`。SHA/path/blobの文書収載と親子関係の正確さを分け、HQ/Buildの親欄を訂正する作成元証跡は未取得として残す。
+- **P283の収載cutoff:** Build P268本文表のB16 cutoffはP282で、P283の行はない。HQ P274の当初cutoffも後着追補と分ける。HQファイル後着追補にP283のSHA/path/blobが載ることは確認したが、HQの独立検証範囲をその記載以上に広げない。
+- **Build/CommercialのP280説明:** Commercial P287の現行累積本文でP286のcutoff説明は訂正済み。これは文書上の訂正であり、P286履歴commitは変わらず、Build P267とCommercial間のscope・測定時刻の権威原票は未取得。
+- **番号/参照差:** B51 P303/P304の件名・本文番号差およびP302/P303 blob差の作成元訂正原典は未取得。P306/P307で報告されたB16/CORE番号の後続訂正とは別問題。B51代替P309を通常名元laneの証拠と扱わない。
+- **業務証拠:** 本巡回で新たな事業別原票、current row/key、named owner/claim、receipt/QAを取得していない。B20本番writer・追記監査、B35/B44受付I/O・receipt、B41/B45決定・通知・移管証跡も未取得のまま。B20 v76の匿名非本番QAは本番writerの証拠ではない。
+- **その他の未取得:** P210 cutoff訂正原典、Clarify項目4訂正commit/private全ref inventory、B04/B06の現行原票、checklist 05/06/08とNEXT_ACTIONS #5/#6の原典、既存7 jobの全履歴・receipt・settings audit・宛先照合・独立重複照合・7日安定証跡、Windows原票11群/CMD1020、商業trackerの正規登録/担当claim/公式照合日原票は未取得。本文や限定検索を原票の代わりにしない。
+
+この巡回で確認した範囲は公開Gitのref、本文、path、blob、親commitと記載cutoff。新たな業務原票や外部画面完了証跡は取得していない。STOP・HOLD50維持、判定変更なし・PASS格上げなし、対外送信・応募・投稿・納品なし。job/queue、モデル・設定は変更せず、顧客非公開情報・個人情報・認証情報を追加していない。
+
+**やりのこしたことは？（巡回284）** P210訂正原典、Clarify項目4の訂正commit/private ref全件inventory、HQ P274/Build P268のB1 P283親SHA誤記を解消する作成元証跡、Build P268後続cutoffにおけるB16 P283の収載確認、全35事業と特別5件の現行原票・owner/claim・receipt/QA、B04/B06・checklist 05/06/08・NEXT_ACTIONS #5/#6の根拠、7 job証跡と7日安定記録、Windows原票11群/CMD1020、商業tracker正本・担当claim・照合日、B51通常名元laneおよびP303/P304参照訂正原典の取得・照合が残る。
+
+### 追測定後のHQ P275
+
+push前の再`git ls-remote`でHQ refが`aa71947aa22c7d0c6608868091cdf8b2641f0e9e`（P274）から`c5f6cb0f0f66544735aec5c332d1cd7c0d204d5c`（P275）へ前進していたため、そのSHAをfetchし差分を実読した。P275 parentはP274。`codex/returns/hq.md`のblobは`1d6735b74a620c9fab4a247fdec9a44d8553ee23`。commit subject「Record patrol 275 independent verification」と追加本文の巡回275見出しは一致する。
+
+P275追記はP274の先行cutoffと後着cutoffを分ける既存記録を引き継ぎ、B1 P283親欄の不一致を未解消として再記録している。P275の到着はこの巡回で確認したが、B16巡回284はまだ未pushであり、HQ P275に本巡回の返却が含まれるとは扱わない。P275差分に新たな事業別業務原票、owner/claim、receipt/QAの取得は確認できない。
+
+**追測定後のやりのこしたことは？** B1 P283のparent訂正原典、P275より後のHQ検証cutoffで本巡回返却の収載を確認すること、Buildの後続cutoffでB16 P283を確認すること、事業原票・owner/claim・receipt等の未取得資料、P210/Clarify/各種参照差の訂正原典、7 job・Windows/CMD1020・商業tracker・B51通常laneの証跡取得と照合が残る。
