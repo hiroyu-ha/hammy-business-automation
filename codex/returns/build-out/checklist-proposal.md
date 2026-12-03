@@ -878,3 +878,5 @@ HQ P225 `9e4dc8a4decbe7adb1168681b0bc4e937bbcb82e`（`codex/returns/hq.md` blob 
 HQ P227 `5463925882fa916abcbf49061aa958787160570a`と部門返却B1 P239 `2a0b3226669afbfdb2f4101588e3f94e87ba7649`、B16 P232 `957a55e39959bf39a1d6afa28cc06a7470e52e42`、B51代替P243 `a07881ffacea0dfe627b8f43bfe9e33ebc7a9e6e`、商業P237 `ed876c29b37bb936f9596f3e1f1109991a6f03f4`、CORE P239 `1f590a76b5444997d3e68f3db54894521fec4b71`の本文とblobを照合し、内容はFINAL-v2に記録した。いずれも業務原票の独立照合を示さず、HQ P227 cutoffより後の部門返却はHQ検証済みではない。現行feat本体 `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`の判定・提案状態を維持。本体は編集せず、PASS格上げ・判定変更なし。P210 cutoff表は訂正要・未解消。STOP/HOLD50維持。
 
 Push直前のref再測定で、事業1–15・16–50・51–100代替・商業・COREの5枝が前進していた。各tipはFINAL-v2/registryのSHA-only表に記録し、本文未読のため提案判定には利用せず、現行本体判定を維持する。
+
+push後にHQ refが`d66ecf3ee5a5b020bef79ce421e56077e6d67522`へ前進したことをSHA-onlyで観測。本文未読のため提案判定には反映せず、現行本体判定を維持する。
