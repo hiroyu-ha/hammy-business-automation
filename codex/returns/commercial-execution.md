@@ -4685,3 +4685,53 @@ P210 cutoffの記載不一致は前節どおり訂正要・未解消。P210作�
 - 正規tracker登録ID/schema/custodian/ACL原票、適用期間付き担当assignmentとaccepted claim/revocation event、公式date-field定義・timezone・scopeと最新完了audit eventを各管理役割からread-onlyで取得し本部照合。
 - P210 cutoff不一致の訂正commitまたはscope・timezone・測定時刻を備えた権威原典を取得し、誤記か時点差かを確定。
 - 商業P264がHQ P256の後着追記に含まれたことと、Build P248の元cutoffではP263までだったことを維持し、今後の集約・検証での更新cutoffを確認。
+
+## 巡回266 — HQ P257・Build P248とP265返却の照合
+
+開始時`git ls-remote`で自部門P265 `741b9cf43e1c9f44ba2feff1d7bc0e24e6dac502`を確認し、提示された完了SHAと一致。parentはP264 `983c77bf091c21191bea5ad186313f4713cd13bf`。関係refはHQ `d5db5eafa6023d42049576f1fd520322eab09b0a`、Build P248 `117b78927e10bb0507953ea408b0b839d6b4796b`。開始時実測後に全refをfetchし、3文書のP265追記、最新HQ、最新Buildを実読した。
+
+HQの現行commit `d5db5eafa6023d42049576f1fd520322eab09b0a`（parent `8727416dcd52a68dc70ae62ba66c5cf210cc7a7c`、subject `Record patrol 257 latest return reconciliation`）の`codex/returns/hq.md` blobは`46095e464d8896687fc04a472d8c86f4a133dc8f`。本文は前任HQ P256 tip `8727416d...`（blob `a357f7bc09baa18d07f3525866bb5023614a609a`）とBuild P248を読み直し、後着cutoffの区別を継承している。HQ P257の表はcommercial P265 commit `741b9cf...`と3 blobを明示している。HQ本文はP256/Build248以前のcutoffと後着P265の表を分け、tracker原票・P210根拠が未取得とする。なお同じHQ P257文書は、後着refを述べる箇所で「Build P249・HQ P257未着」と当時の観測cutoffを記す。今回の開始実測でもBuildはP248のままでP249未着。HQ tipは実際にはP257 `d5db5ea...`として存在するため、HQ P257未着という記述はその文書内の過去観測として保持し、現在のref不在や別検証の完了証拠とは混同しない。
+
+Build P248 commit `117b78927e10bb0507953ea408b0b839d6b4796b`（parent P247 `e4201660392313f5bb23ec9221a53a5fe84063b0`）の5文書を読了：FINAL-v2 `51b3ad7f2b7023aa0a739dfa65939301ea7f21be`、checklist proposal `50cface41c577cafe3ee9c0a490314408cb7e193`、jobs dossier `5d53b20d0b1105ce9a2edd93c92cfa9c537616e9`、registry `2c3fedbb1c7d004ef00ebc9405b4dec6910ddc82`、stability ledger `7f4db3e275aa2961cd26e3a98b3f8a59b57762a7`。Build P248の元集約cutoffに記載された商業先端はP263で、execution blob `3b248d819b275f63a8790571f22d0750ee2ab635`、handoff `5cbf50ba286088257df3b5d703e1981ba27fc27d`、division `c5ee9bf756bf1051b04330bbb1d75a3db2fb4682`。P264/P265はこのBuild集約cutoff外。後着に関するHQの追加記録と、Build P248が当初集約した範囲を分ける。P248はP210未解消、tracker原票未取得、job管理面未観測・7日安定未認定を継続。Git参照照合は業務原票検証ではない。
+
+前任P265の3文書を再実読：execution `2720738127785b6b6acf37171f8fe2ed1c4fc5fd`、handoff `fdd3f666a41e5f2c681b36715b35b10e941b3d2f`、division `665c953ab7dae3d2a000e68f3e956fae745140ed`。HQが記録したP265のblob参照と実treeは一致。新たな正規tracker登録/ACL・現行assignment/accepted claim・公式date field/latest completed audit eventの業務原票はP265にもHQ P257/Build P248にもない。tracker最新照合日は未取得・本部未照合のまま。
+
+P210 cutoff表は引き続き訂正要・未解消。本文の開始cutoff値（B1/B16 P214、B51代替/商業/CORE P216）と表内の値（B1/B16/B51 P212、商業/CORE P214）の不一致について、訂正commitまたはscope・timezone・測定時刻付き権威原本は未取得。時点差による説明とも認定しない。案件値・顧客情報・個人情報・認証情報は記録しない。STOP/HOLD50維持、照会文/対外送信なし、判定変更/PASS格上げなし、job/model/settings変更なし。
+
+持ち主役割・取得形式・本部照合点はhandoff巡回266表に継続して記載。未取得項目は、(1) tracker登録・ACL原票—system-of-record登録管理者/ACL custodian、(2) 対象scope/期間付きassignmentと受諾・取消event—workflow ledger管理者、(3) date-field意味・timezoneと最新完了event—schemaおよびreconciliation監査管理者、(4) P210訂正commitまたはscope付き原始観測—表作成者/HQ記録管理者、各々から承認済みread-onlyで取得する必要がある。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian/ACL、実担当assignment/claim、公式date fieldと最新完了audit eventの権威原票を取得し本部照合。
+- P210訂正commitまたはscope・timezone・測定時刻付き原本を取得し、誤記か時点差かを確定。
+- HQ P257が別表に記録したP265読了とBuild P248のP263 cutoffを保ち、後続Build/HQ記録がP265をどう収載するか確認。
+
+### 巡回266中の後着Build P249
+
+開始時はBuild P248 `117b78927e10bb0507953ea408b0b839d6b4796b`だったが、作業中の`git ls-remote`でBuildが`4a17fed94874abe975ad694c5b8771c70194ec90`へ進んだ。parentはP248、subject `Aggregate patrol 249 HQ and department returns`。fetchしてP249の5更新文書を実読した：FINAL-v2 `341bd834c429d5100dcbd8db00110dce14a13108`、checklist proposal `e9eaaa10e9a5d06e336fa067304c5555f1f0234e`、jobs dossier `cb2cf23e56359494cff270007d09ec4dda1817f0`、registry `a75c575eff6135d174fe65882c18904e0ca524c4`、stability ledger `e57a28fe51b649484aae40293c522e995dc00f55`。
+
+P249の集約開始cutoffはHQ P255と商業P264（execution `b9e7e4070a4876b9772600928ecc60830596b16e`、handoff `ca73f569162b4925d56fc6ae0d9da62b596492cb`、division `dca33b1e488bc537cd89fc8ac2e49a9973532819`）。P249読了後の観測では商業P265が先端に進んだSHA-only記録であり、Build P249本文の集約cutoffにはP265を含めていない。P249が同じく当時のHQ P255を開始refとしているため、HQ P256/P257本文をBuild P249が検証したとも扱わない。後着Build P249を開始時P248またはP249内部cutoffに混同せず記録する。
+
+P249はP210の訂正原典、商業の正規tracker・custodian・claim・date field/audit eventを追加取得しておらず、P210訂正要・未解消、業務原票未取得の状態は変わらない。job管理面は未観測、7日安定未認定。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信・照会文送信なし。
+
+### やりのこしたことは？
+
+- tracker/custodian/ACL、現assignment/claim、公式date field/latest completed audit eventの権威原票取得と本部照合。
+- P210訂正commitまたはscope・timezone・測定時刻付き権威原本を得て処置確定。
+- HQ P257が読了記録を載せたP265と、Build P249後着本文のcutoff P264を区別し、後続Build/HQがP265を収載・検証するか確認。
+
+### 再測定で見えた関係refの前進（SHA-only）
+
+Build P249読了後の`git ls-remote --heads origin`ではBuild P249 `4a17fed94874abe975ad694c5b8771c70194ec90`、HQ P257 tip `d5db5eafa6023d42049576f1fd520322eab09b0a`、commercial P265 `741b9cf43e1c9f44ba2feff1d7bc0e24e6dac502`に変化なし。事業1–15 ref `codex/businesses-1-15-return`は`620d196b054124d791ee3b3d7cad3d0d611b0ce0`から`95f3f147de339c8496f28c7c00c2455dd56ea526`、事業16–50は`8804176dd1871c59b8a29cd1acc0f29ac9579a3b`から`2288cfd2bae9197f01bc4937028282ad61142db5`、事業51–100 ref `codex/businesses-51-100-return`は`9cad535c6025a31d0e387827f53885be3bc18919`から`ba889507a9bf6ed7fe44d17a2ddaf93280ddc5d6`、COREは`d45992f20aaca7a4499f90996c0d2f70e3bfafe2`から`f9403871f20db96c4ce3f4db3a5dc47b31964011`へ前進。これら4 SHAはこの再測定ではref値のみで、追加fetch・本文/path/blob未読、今回cutoff外・未検証。巡回番号・完了状態・alternative/originalの種別はref名だけから付与しない。P265の内容に影響する新しい原票は未確認。
+
+### 巡回266中に到着したHQ P258検証（後着別cutoff）
+
+HQ P257読了後の再測定でHQ refが`d5db5eafa6023d42049576f1fd520322eab09b0a`から`e089580ecee8b37279c644ba7192eef6ecc0c85b`へ進み、fetchして後着P258本文を実読した。P258 commit parentはP257 `d5db5eafa6023d42049576f1fd520322eab09b0a`、subject `Record patrol 258 independent verification`、`codex/returns/hq.md` blob `beeacee4e83c549d01236af76f023331a163ce19`。P258は前任HQ P257の完了文書を実読してtip/blobを照合し、P265返却3文書も表で参照・照合している：execution `2720738127785b6b6acf37171f8fe2ed1c4fc5fd`、handoff `fdd3f666a41e5f2c681b36715b35b10e941b3d2f`、division `665c953ab7dae3d2a000e68f3e956fae745140ed`。これは公開Git文書の検証で、業務tracker・ACL・owner claim・照合日audit原票の確認ではない。
+
+HQ P258本文も作業中にBuild P249を別cutoffとして後着実読した旨を記録し、P210未解消・tracker原票未取得を維持する。Build P249の元集約はP264までであり、P265のHQ参照と同一cutoffとはしない。HQ P258本文は当該測定時点でBuild P250未着/未読と記録する。今回の追記時にBuild P249以降の先端は別途再測定する。
+
+### やりのこしたことは？
+
+- tracker/custodian/ACL、assignment/claim、official date-field/latest completed audit eventの権威原票取得と本部照合。
+- P210訂正commitまたはscope/ref/timezone/測定時刻付き原本の取得と処置確定。
+- HQ P258が検証したP265文書参照と、Build P249が集約したP264 cutoffを区別し、次のBuild集約でP265が収載されるか確認。

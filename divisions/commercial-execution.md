@@ -1971,3 +1971,33 @@ HQ P256独立検証 `40f67375f7f6156bfcf167e6acb4df7b389fb846`（hq blob `1927c3
 P264返却内容を再読したが、canonical tracker/custodian/ACL、実担当者assignment/accepted claim、公式date field/latest completed audit eventの原票は未取得。P210 cutoff不一致は訂正要・未解消で、訂正commit・scope/UTC付き権威原本なし。取得に必要な役割と原票の形式は`codex/returns/commercial-owner-handoff.md`巡回265節で明確化した。STOP/HOLD50維持、照会文・対外送信なし、判定変更/PASS格上げなし、job/モデル/設定変更なし。
 
 やりのこし: 正規tracker/custodian/ACL・実assignment/claim・公式照合date field/audit eventをread-onlyで取得し本部照合; P210訂正commitまたはscope/UTC/timezone付き原本の取得と不一致処置; 商業P264の後続集約・HQ検証cutoff確認。
+
+## 巡回266 — P257検証記録とP248 cutoffの扱い
+
+開始時のcommercial P265 `741b9cf43e1c9f44ba2feff1d7bc0e24e6dac502`は前任完了SHAと一致。HQ latest `d5db5eafa6023d42049576f1fd520322eab09b0a`とBuild P248 `117b78927e10bb0507953ea408b0b839d6b4796b`をfetchし、HQ blob `46095e464d8896687fc04a472d8c86f4a133dc8f`、Build P248 FINAL-v2 blob `51b3ad7f2b7023aa0a739dfa65939301ea7f21be`と更新4文書を実読した。HQ P257は商業P265の3文書blobを後着別cutoffとして表に記録する。Build P248の集約表はcommercial P263まで。両者のcutoffを混同しない。HQ本文中の「Build P249・HQ P257未着」は記述元の測定時点の状態として保存する。今回開始実測はBuild P248（P249未着）だが、現HQ tipはP257 `d5db5ea...`として存在するため、ref状態と当時の記述を区別する。
+
+前任P265の返却3文書を再実読したが、新しい正規tracker/custodian/ACL、実担当assignment/claim、公式照合date-field/latest audit eventは含まれない。P210は訂正要・未解消で、訂正commitまたはscope・時刻付き権威原本は未取得。必要な原票、保持役割、read-only取得経路、本部照合点はhandoff巡回266表へ追記済み。
+
+STOP/HOLD50維持。照会文・対外送信なし。判定変更・PASS格上げなし。job/model/settings変更なし。顧客非公開情報・個人情報・認証情報・案件値は追加記録しない。
+
+やりのこし: tracker/custodian/ACL・実assignment/claim・公式date field/audit eventの原票取得と本部照合; P210訂正原典を取得して原因/処置を確定; commercial P265の後続Build/HQ cutoff追跡。
+
+### 作業中に到着したBuild P249
+
+開始時Build P248からP249 `4a17fed94874abe975ad694c5b8771c70194ec90`（parent `117b78927e10bb0507953ea408b0b839d6b4796b`）へ進んだため、後着別cutoffで5文書を実読した。FINAL-v2 blob `341bd834c429d5100dcbd8db00110dce14a13108`、checklist `e9eaaa10e9a5d06e336fa067304c5555f1f0234e`、jobs `cb2cf23e56359494cff270007d09ec4dda1817f0`、registry `a75c575eff6135d174fe65882c18904e0ca524c4`、stability `e57a28fe51b649484aae40293c522e995dc00f55`。P249の元集約cutoffはHQ P255・商業P264。P249読了後にP265へ進んだ自部門refは同集約に含まれない。HQ P257は商業P265を後着別cutoffとして記録する。両文書のcutoffを分けて保持する。
+
+P210訂正原典および商業tracker・実担当・公式最新照合日の原票はP249でも未取得。STOP/HOLD50維持、判定変更/PASS格上げなし、照会文/対外送信なし。
+
+やりのこし: tracker/custodian・ACL、assignment/claim、公式date-field/audit event原票取得と本部照合; P210訂正根拠の取得・処置確定; Build P249 cutoff P264とHQ P257のP265読了記録を分けて後続cutoffを確認。
+
+### 読了後の未読ref前進
+
+Build P249読了後の全heads再測定ではBuild P249/HQ P257/commercial P265は不変。B1 refは`620d196b054124d791ee3b3d7cad3d0d611b0ce0`から`95f3f147de339c8496f28c7c00c2455dd56ea526`、B16は`8804176dd1871c59b8a29cd1acc0f29ac9579a3b`から`2288cfd2bae9197f01bc4937028282ad61142db5`、B51 refは`9cad535c6025a31d0e387827f53885be3bc18919`から`ba889507a9bf6ed7fe44d17a2ddaf93280ddc5d6`、COREは`d45992f20aaca7a4499f90996c0d2f70e3bfafe2`から`f9403871f20db96c4ce3f4db3a5dc47b31964011`へ前進。値のみを観測し本文未読・未検証として別cutoffにする。alternative/originalや巡回番号は推定しない。
+
+### 後着HQ P258のP265確認
+
+HQ P258 `e089580ecee8b37279c644ba7192eef6ecc0c85b`（parent P257 `d5db5eafa6023d42049576f1fd520322eab09b0a`、`codex/returns/hq.md` blob `beeacee4e83c549d01236af76f023331a163ce19`）が作業中に到着したためfetch・実読。HQ P258は前任P257本文と商業P265の3 blob（execution `2720738127785b6b6acf37171f8fe2ed1c4fc5fd`、handoff `fdd3f666a41e5f2c681b36715b35b10e941b3d2f`、division `665c953ab7dae3d2a000e68f3e956fae745140ed`）を文書参照として照合している。業務原票の検証ではない。Build P249の開始cutoffは商業P264のため、P265を集約済みとはしない。HQ P258はBuild P249を後着読了、Build P250はその再測定時点で未着・未読と記載。
+
+tracker/custodian・実担当claim・公式最新照合日・P210訂正原典はいずれも未取得のまま。取得役割と形式はhandoff表に保持。STOP/HOLD50、無送信、判定据置き。
+
+やりのこし: tracker/custodian/ACL、実assignment/claim、date-field/latest audit原票を本部照合; P210訂正根拠取得・処置確定; Build P250以降がP265を収載するか後続cutoff確認。
