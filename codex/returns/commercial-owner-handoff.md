@@ -2237,3 +2237,31 @@ P210 cutoff不一致は訂正要・未解消。根拠原典未取得。STOP/HOLD
 - HQ242/Build234 cutoff後のP251収載確認。
 
 push前`git ls-remote`ではB1 `100d7c8102c4e6c667984fddfef33485c76cd7c3`、B16 `b984cc82023a2c55eb8152f71beb4417c0529d3e`、B51代替`af4f45fdd9f37ce804267627875f9ea0f0586dd6`、CORE `4c28c78dcce089d4fce0b5ea713a913b4b71de0e`への開始cutoff後前進を観測。SHA-onlyで本文/path/blob・巡回番号・完了未確認。P252読了範囲に含めない。
+
+## 巡回253 — tracker・owner・照合日 原票請求要件の更新
+
+開始時に`git ls-remote`で商業`4286aa3ed5fbd6ae1d1117b46e3fa3aa2af0da50`を実測しP252完了先端と一致。HQ P243検証commit `3bf2df9893c25781bae9a80013d1b7665585629b`（`codex/returns/hq.md` blob `4ce4a626125ffdc53d5ef302f97269ed043f2e44`）を実読し、商業P251/Build P234のcutoff、tracker/assignment/official date未取得、P210未解消を確認。HQ tip `22788b8ad03cd839f7890e82bc432a9e355ba9cb`はBuild P235の後着SHA注記。
+
+Build P235 `fdfa6f91b619c9a65c314560dce0af41fc185ecf`を実読。現Build tip `e7e72b2df2544dfd29a5b617fe5c1d87519e0a87`のFINAL-v2 blob `90d378059b126394136506d854ed63133770fe6f`はP251 handoff/divisionのblob訂正を含む。P235集約cutoffとHQ P243検証cutoffは異なるため混同しない。報告SHAの差異は提示文字列がなく照合対象を推測しない。開始時の実ref上にP243/P235資料があるため、いずれも到着済みとして本文を読了。先端の後続注記だけを根拠に巡回番号や検証範囲を増やしていない。
+
+### 未取得項目別の原票・持ち主・経路・本部照合
+
+| 項目 | 要る原票（最小範囲） | 持ち主の役割 | 取得経路 | 本部が照合する点 |
+|---|---|---|---|---|
+| 正規tracker/custodian | system-of-record登録原本のID、対象scope/schema、有効期間、custodian指定、ACL/責任台帳の該当履歴 | tracker登録管理者、およびACL・責任台帳管理者 | 承認済み非公開read-onlyで登録台帳と権限監査を取得。候補SheetのDrive owner権限だけで代替しない | 登録IDと対象scopeの一致、custodian指定期間、実権限と台帳の一致 |
+| 実担当者 | 対象scope/期間付きassignment、claim受諾event、根拠ID、変更・解除履歴 | assignment台帳/workflow管理者 | 正規tracker特定後、承認済み非公開read-onlyで当該assignmentとaudit履歴を取得 | actorの役割、対象scope、受諾状態、開始/終了時刻、根拠と有効性 |
+| 公式最新照合日 | 公式date fieldのID/定義（照合実施日か更新日か）、timezone/scope、最新の確定照合event（event ID、実施時刻、記録時刻、actor role、結果/status） | tracker field権限管理者とreconciliation/audit-log管理者 | 正規tracker確定後、field dictionaryと最新event/audit logを承認済み非公開read-onlyで取得 | date fieldの意味、timezone、対象scope、最新の確定eventの選定、実施日と記録日を混同していないか |
+
+候補Sheetの全7タブ検索は前巡回までに実施済み（入力`A1:BD850`と`A851:BD1065`、他6タブ全有効グリッド。「照合日」0件、「照合」17件）。これは探索範囲の記録であり、原票・正規登録・owner・claim・公式照合日を閉じない。本巡回で新しい原票や権限付き回答は得ていないため、3項目は未取得・本部照合未実施。依頼文は作成済み記録のみ、送信していない。
+
+### P210 cutoff不一致
+
+訂正要・未解消。HQ P243とBuild P235の読了範囲に、訂正commitまたは独立したscope/時刻付き原典はない。表作成者/HQが保持する訂正commit（parent/path/blob/ref）か権威ある監査原典を、承認済みread-onlyで得る必要がある。訂正要否はその照合後に確定する。時点差を推測せず表・判定は変更しない。
+
+STOP・HOLD50維持。対外送信なし。判定変更/PASS格上げなし。未取得は未取得のまま。
+
+### やりのこしたことは？
+
+- tracker登録/custodian・ACLの正本と、実assignment/claimの履歴を各管理役割から取得し本部照合。
+- 公式日付field定義と最新確定audit eventをfield/audit管理者から取得し本部照合。
+- P210訂正根拠または独立時点差原典を取得し訂正要否を確定。

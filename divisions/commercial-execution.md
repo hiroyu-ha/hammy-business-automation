@@ -1856,3 +1856,11 @@ P210 cutoff不一致は訂正要・未解消。STOP/HOLD50維持、対外送信�
 - HQ242/Build234 cutoff後のP251収載確認。
 
 push前のref再測定ではB1 `100d7c8102c4e6c667984fddfef33485c76cd7c3`、B16 `b984cc82023a2c55eb8152f71beb4417c0529d3e`、B51代替`af4f45fdd9f37ce804267627875f9ea0f0586dd6`、CORE `4c28c78dcce089d4fce0b5ea713a913b4b71de0e`に前進。本文/path/blob未読で巡回番号・完了状態を推測せず、開始cutoff外とした。
+
+## 巡回253記録
+
+開始時の`git ls-remote`でcommercial `4286aa3ed5fbd6ae1d1117b46e3fa3aa2af0da50`を実測しP252完了SHAと一致。HQ P243本文はcommit `3bf2df9893c25781bae9a80013d1b7665585629b` / `codex/returns/hq.md` blob `4ce4a626125ffdc53d5ef302f97269ed043f2e44`を実読。HQ先端`22788b8ad03cd839f7890e82bc432a9e355ba9cb`は後続のBuild P235 ref注記。Build P235集約`fdfa6f91b619c9a65c314560dce0af41fc185ecf`を実読し、現先端`e7e72b2df2544dfd29a5b617fe5c1d87519e0a87`のFINAL-v2 blob `90d378059b126394136506d854ed63133770fe6f`でP251のhand-off/division blob訂正を確認した。P243検証cutoffとP235集約cutoffを分けて扱う。提示された報告SHAがないため不一致値は推測しない。`d07cf33023b5ab6ce59e307b4acc97acbb995cc8`はclarify refで商業先端ではない。
+
+正規tracker/custodian、実担当assignment/claim、公式照合日fieldと最新確定audit eventは未取得。本巡回では新しいDrive原票や担当者回答は得ていない。前巡回までの候補Sheet全タブ探索（「照合日」0、「照合」17行）は候補探索にとどまり、正規原票の代わりにしない。必要な原票・持ち主役割・承認済み非公開read-only経路・本部照合項目は`codex/returns/commercial-owner-handoff.md`の巡回253表を参照。P210 cutoff不一致は訂正要・未解消で、訂正根拠/独立時点差原典なし。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし、job/モデル/設定変更なし。
+
+やりのこし: 正規tracker/custodianとassignment/claimの原票取得・本部照合、公式照合日field/audit event取得・本部照合、P210訂正根拠の取得と訂正要否確定。

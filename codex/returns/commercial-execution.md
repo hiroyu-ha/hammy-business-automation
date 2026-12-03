@@ -4419,3 +4419,23 @@ STOP・HOLD50維持。対外送信・照会文送信・応募・投稿・納品�
 ### push前ref前進（開始cutoff後・SHA-only）
 
 push前`git ls-remote`でB1 `100d7c8102c4e6c667984fddfef33485c76cd7c3`、B16 `b984cc82023a2c55eb8152f71beb4417c0529d3e`、B51–100代替 `af4f45fdd9f37ce804267627875f9ea0f0586dd6`、CORE `4c28c78dcce089d4fce0b5ea713a913b4b71de0e`への開始cutoff後の前進を観測。いずれも本文/path/blob未読で巡回番号・完了状態・内容は未確認。開始cutoffへ遡及適用しない。HQ `03ae3d48f532476238185e2fc61a809ec80672e8`、Build `87f9df4fa23d21818f8fbbb3402e3e92baf6fed9`、commercial `23d86aa2795affa97e2ac2d2d44efc4f9100f0f6`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`は開始時refと不変。
+
+## 巡回253 — 現行ref・到着済みHQ/構築本文・未取得原票
+
+開始時`git ls-remote`で商業先端`4286aa3ed5fbd6ae1d1117b46e3fa3aa2af0da50`を実測し、巡回252完了SHAと一致。提示値`d07cf33023b5ab6ce59e307b4acc97acbb995cc8`は別ref `codex/clarify-unknowns`の先端で、商業ではない。実測後に全refをfetchした。関係refの開始時値: HQ `22788b8ad03cd839f7890e82bc432a9e355ba9cb`、Build `e7e72b2df2544dfd29a5b617fe5c1d87519e0a87`、B1–15 `100d7c8102c4e6c667984fddfef33485c76cd7c3`、B16–50 `b984cc82023a2c55eb8152f71beb4417c0529d3e`、B51–100 `dcd5f8e168af81724e6063d19b76f4a5b75dd559`、CORE `4c28c78dcce089d4fce0b5ea713a913b4b71de0e`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。本巡回ではHQ・Build以外のrefはSHAのみで、本文未読・未検証。
+
+HQ P243検証commit `3bf2df9893c25781bae9a80013d1b7665585629b`（parent `03ae3d48f532476238185e2fc61a809ec80672e8`、`codex/returns/hq.md` blob `4ce4a626125ffdc53d5ef302f97269ed043f2e44`）を実読。P243は商業P251およびBuild P234までを文書cutoffとして記録し、P210訂正根拠なし・未解消、tracker/custodian・assignment/claim・公式date field/audit event未取得を継続。現HQ tip `22788b8ad03cd839f7890e82bc432a9e355ba9cb`は同検証後の注記commitで、Build P235 SHAを後着refとして記録するもの。検証本文と後着注記を区別した。
+
+Build P235集約commit `fdfa6f91b619c9a65c314560dce0af41fc185ecf`（parent P234 `87f9df4fa23d21818f8fbbb3402e3e92baf6fed9`）を実読。現在のBuild tip `e7e72b2df2544dfd29a5b617fe5c1d87519e0a87`はFINAL-v2の商業P251 handoff/division blobを訂正した後続commitであり、最新FINAL-v2 blobは`90d378059b126394136506d854ed63133770fe6f`。P235のcutoff記録はHQ P242、商業P251等の文書参照で、HQ P243検証とは別の時点・資料。Build集約の存在は業務原票や実担当claimの独立検証を意味しない。したがって、指示文中に特定の報告SHAがないため不一致値を推測せず、実refと実commit/blobを確認できた範囲を正とする。未到着扱いにはしない。
+
+tracker等の原票は今回も未取得。前巡回までのDrive候補Sheet全7タブ検索（入力`A1:BD850`/`A851:BD1065`、他6タブ全グリッド、「照合日」0行、「照合」計17行）は候補内検索であり、正規性や公式日付を証明しない。本巡回ではDrive上の追加原票・権限記録・owner回答を取得していない。閉じるために要る原票と役割・経路は下記のhandoff記録に具体化したまま、未取得を維持する。
+
+P210 cutoff表は訂正要・未解消。訂正commit（parent/path/blob/ref）またはscopeと時刻を持つ独立した権威原典は、今回読んだHQ P243・Build P235にもない。訂正要否を確定できず、表・判定は据置き。
+
+STOP・HOLD50維持。対外送信・照会文送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル・設定・job変更なし。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian、現assignment/claim、公式照合日fieldと最新確定audit eventの原票を、各管理役割から承認済み非公開read-only経路で取得し、本部が照合する。
+- P210 cutoff不一致の訂正commitまたは独立時点差原典を取得し、訂正要否を確定する。
+- HQ P243/Build P235以後の未読refと他部門refは、次回cutoffで本文/path/blobを確認する（今回開始時はSHAのみ）。
