@@ -2205,3 +2205,17 @@ STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募
 STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。モデル・設定・job変更なし。
 
 **やりのこしたことは？** 正規tracker・custodian/ACL、実assignment/claim、公式照合日field/latest audit eventの原票取得と本部照合、P210訂正根拠の取得、次のHQ/Build cutoffで商業P276収載をpath/blobまで確認すること。
+
+### 巡回278 — 継続照合・未取得の具体化（2026-12-04 JST）
+
+開始時に`git ls-remote --heads`を測定してからfetch。自部門先端`292de99352636def66c9d6b139a9bf42eb6e50d6`は巡回277完了SHAと一致し、直近ログidentityは`LPアトリエハマ <lpatorieham@gmail.com>`。巡回277の3返却文書を実読した。
+
+最新cutoffでHQ P269 `fafb848964e3bb298ce71faf5c7bda3bc463cb85`（`codex/returns/hq.md` blob `21464ed6a9a3ac0150824202bd1418e753517d17`）およびBuild P260 `da26c6675aebe318b4dbbce721a285416c784a0`（`codex/returns/build-out/patrol-260.md` blob `1ae6f30b90a3e0f8f69624798a891466c994a122`）を実読。Build P260 source tableに商業P277が含まれることを確認した。したがって「Build後続cutoffでP277が収載されたか」は文書上確認済み。集約収載は追跡表原票や公式照合日を得たことではない。P276はBuild P259のcutoff外だったが、P260のsource cutoffはP277を指定している。
+
+B1 P277、B16 P275、B51代替P294、CORE P284もそれぞれ別cutoffで読了し、本文/path/blobを確認した。B51 P294が記すHQ P266/P267の違いは異なる観測時点という説明だが、同期時刻付き原測定ログ・作成元訂正commitは見当たらない。説明の記載だけで差を解消済みとしない。P210 cutoff不一致も訂正commit・差替原典・条件一致の独立記録なしで未解消。
+
+商業の公式最新照合日は未取得。閉じるために必要なものは、①tracker管理者/custodianのregistry正規ID・schema・ACL snapshot、②owner-register管理者の対象scope別有効assignment eventと受諾/失効claim、③監査管理者の公式日付field定義と同scope最新completed audit event（event ID・actor・時刻・結果）、④P210表の作表者/HQ記録管理者による訂正commitまたはscope/ref/timezone/測定時刻の揃った権威時点記録。いずれも承認済みread-only経路で受領し、本部が照合する。locator・顧客値・担当者名は推測/公開しない。
+
+STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。照会文送信なし。job・モデル・設定変更なし。
+
+**やりのこしたことは？** tracker正規情報・現assignment/accepted claim・公式最新照合日/auditの原票を取得して本部照合すること、P210不一致とHQ P266/P267差の権威原典を取得して処置を確定すること。

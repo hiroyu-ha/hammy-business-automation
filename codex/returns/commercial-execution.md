@@ -5184,3 +5184,29 @@ STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募
 以上は公開Git本文のcutoff照合であり、追跡表の実データを読んだものではない。照会文は送信していない。STOP・HOLD50維持、判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。モデル・設定・job変更なし。
 
 **やりのこしたことは？** 正規tracker/custodian/ACL、assignment/claim、公式照合日fieldとlatest audit eventの原票をread-only取得して本部照合すること。P210訂正原典または独立時点記録を取得し、訂正要否を確定すること。HQ/Buildの次cutoffでP276が本文/path/blob収載されたかを別途確認すること。
+
+### 巡回278 — 商業返却の継続照合（2026-12-04 JST）
+
+開始時に指定URLの`git ls-remote --heads`を測定してからfetchした。自部門先端`292de99352636def66c9d6b139a9bf42eb6e50d6`は巡回277完了SHAと一致。作業開始時のidentityは`LPアトリエハマ <lpatorieham@gmail.com>`で、直近ログのauthor/committerも一致。巡回277完了本文と3返却文書を実読した。
+
+| cutoff | ref / path — blob | 今回確認した範囲 |
+|---|---|---|
+| 自部門P277 | `292de99352636def66c9d6b139a9bf42eb6e50d6`; execution `codex/returns/commercial-execution.md` — `fb06ea7b944198e55c2341402e5ded66b3438086`; handoff — `0d500711176dd9c220d1a52de987bfacd2066256`; division — `3e8a32eff1baa5bd2fb98e4da2d95b734262b4c0` | 前任完了記録・参照範囲を確認。tracker実データは取得していない。|
+| HQ P269 | `fafb848964e3bb298ce71faf5c7bda3bc463cb85`; `codex/returns/hq.md` — `21464ed6a9a3ac0150824202bd1418e753517d17` | 最新検証本文を実読。Build P260とP277等の別cutoffを記載するが、業務tracker原票の取得ではない。|
+| Build P260 | `da26c6675aebe318b4dbbce721a285416c784a0c`; `codex/returns/build-out/patrol-260.md` — `1ae6f30b90a3e0f8f69624798a891466c994a122`; `FINAL-v2.md` — `595f60472a2a5b3fcf418454cd0fc98899391499` | source cutoff表が商業P277を含むことを実読。前回の「P276のBuild収載確認」はP277を含むP260の文書cutoffによって解消。ただしtracker原票の確認ではない。|
+| B1 P277 | `5280cb4676de022bef28f0102bf225b9ef51f42e`; `codex/returns/businesses-1-15.md` — `fcf8c7c189373f6b6a4b17e565e758a02f7432f4` | P277はBuild P260後着と記録。新しい商業tracker原票なし。|
+| B16 P275 | `f12d8f09075173e65f0b8c2937c522db591e7e7f`; `codex/returns/businesses-16-50.md` — `6ec852e3225117b51f9e5169b39545417059a4cf` | 最新追記を実読。assignment/claimや追跡表の権威原票なし。|
+| B51代替P294 | `e9dab2081daf1b163af28996f9981ff121c1f0d7`; `codex/returns/businesses-51-100-patrol294.md` — `1ba77014f6aebb58d15e537411388d93f540b9fa` | P293・Build P260・HQ P268等を別cutoffで記録。元レーンと業務原票は未取得。|
+| CORE P284 | `4b1d206a8759db999ce7ba16345c5a0278b145d2`; `codex/returns/core.md` — `8d423ddf360c0a0b6fe15a7a43d927b9f2d3a990` | 未取得・`BLOCKED`継続の別cutoff。tracker原票を示さない。|
+
+#### 未取得・不一致の処置
+
+- **公式最新照合日:** 未取得。候補日をGit返却から推定しない。閉じるには監査管理者から、日付fieldの定義（対象scope/timezone/完了状態）と同scopeの最新completed audit event（event ID、actor、完了時刻、結果）をread-only取得し、本部が照合する。
+- **正規tracker/custodian/ACL:** 未取得。tracker管理者/custodianが持つregistryの正規ID・schema・ACL snapshotを承認済みread-only経路で取得し、本部が正規所在と閲覧範囲を確認する。
+- **実担当者:** 未取得。owner-register管理者からscope別の有効期間付きassignment eventと担当者の受諾/失効claimをread-only取得し、本部が同一scope・期間で突合する。返却にある役割名は個人の現在assignment/受諾証拠ではない。
+- **P210 cutoff不一致:** 訂正commit・差替原典・同じscope/ref/timezone/測定時刻を持つ権威時点記録は今回の読了文書にもない。作表者/HQ記録管理者の訂正または独立原典を取得するまで訂正要・未解消とし、誤記/時点差を確定しない。
+- **HQ P266/P267参照差:** B51代替P294等の後続文書は別cutoff観測として説明しているが、独立した同期時刻付き測定ログまたは作成元訂正commitは未取得。文書上の説明を権威原典による解消としない。
+
+照会文は送信していない。STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。job・モデル・設定変更なし。顧客非公開情報を追記していない。
+
+**やりのこしたことは？** trackerのregistry/ACL、assignment/accepted claim、公式日付fieldと最新audit eventの原票取得・本部照合、P210訂正根拠の取得と処置確定、HQ P266/P267差を解く同期時刻付き原記録または訂正commitの取得が残る。照会文の送信は行わない。

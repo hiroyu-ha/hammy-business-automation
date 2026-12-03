@@ -2870,3 +2870,15 @@ STOP・HOLD50維持、判定変更・PASS格上げなし、対外送信なし。
 照会文は送信していない。STOP・HOLD50維持、判定変更・PASS格上げなし、対外送信・応募・投稿・納品なし。モデル・設定・job変更なし。
 
 **やりのこしたことは？** tracker registry/schema/ACL、assignmentとaccepted/revoked claim、公式date field/latest completed audit eventの原票取得・本部照合、およびP210訂正根拠の取得。P276のHQ/Build後続cutoff収載も本文/path/blobで確認する。
+
+### 巡回278 — owner/custodian引継ぎの継続照合
+
+開始時の自部門先端`292de99352636def66c9d6b139a9bf42eb6e50d6`は巡回277完了SHAと一致。指定identityと直近ログ署名を確認した。最新Git cutoffはHQ P269 `fafb848964e3bb298ce71faf5c7bda3bc463cb85`（`codex/returns/hq.md` blob `21464ed6a9a3ac0150824202bd1418e753517d17`）、Build P260 `da26c6675aebe318b4dbbce721a285416c784a0`（`codex/returns/build-out/patrol-260.md` blob `1ae6f30b90a3e0f8f69624798a891466c994a122`）。Build P260のsource tableに商業P277が記載されるため、Buildによる文書cutoff収載は確認できた。これはP277記録の集約であり、正規trackerの原票・custodian・実担当者を独立照合したことを意味しない。
+
+B1 P277（`5280cb4676de022bef28f0102bf225b9ef51f42e`、`codex/returns/businesses-1-15.md` blob `fcf8c7c189373f6b6a4b17e565e758a02f7432f4`）、B16 P275（`f12d8f09075173e65f0b8c2937c522db591e7e7f`、`codex/returns/businesses-16-50.md` blob `6ec852e3225117b51f9e5169b39545417059a4cf`）、B51代替P294（`e9dab2081daf1b163af28996f9981ff121c1f0d7`、`codex/returns/businesses-51-100-patrol294.md` blob `1ba77014f6aebb58d15e537411388d93f540b9fa`）、CORE P284（`4b1d206a8759db999ce7ba16345c5a0278b145d2`、`codex/returns/core.md` blob `8d423ddf360c0a0b6fe15a7a43d927b9f2d3a990`）も個別cutoffとして実読した。これらは商業trackerのcustodian/ACLまたは担当者の受諾claimを証明する原票を提示しない。B51は代替laneで元laneを補完しない。
+
+handoffを閉じるには、owner-register管理者からscope・有効期間・assignment event IDと受諾/失効claimをread-only取得し、本部が同一scope/期間で照合する。正規tracker登録・schema・ACLはtracker管理者/custodian、公式日付field定義と最新completed audit eventは監査管理者から取得する。実担当者名、正規locator、公式最新照合日は未取得であり推測しない。P210の訂正commit・差替原典・同条件の独立時点記録も未取得で訂正要・未解消。HQ P266/P267差も後続文書にcutoff説明はあるが、同期した権威測定ログや作成元訂正は未取得。
+
+照会文は送信していない。STOP・HOLD50維持、判定変更・PASS格上げなし、対外送信・応募・投稿・納品なし。job・モデル・設定変更なし。
+
+**やりのこしたことは？** owner assignment/受諾claim、tracker registry/ACL、公式日付field/latest audit eventの原票取得と本部照合、P210原典とHQ参照差の権威記録取得。
