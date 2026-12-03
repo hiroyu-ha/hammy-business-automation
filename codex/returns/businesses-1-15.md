@@ -5762,3 +5762,35 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 - 項目5の7 job全履歴・receipt・宛先側照合・settings audit、項目6の全ACK・全保存先検索完了証跡。
 - item08 B01–B15の最新一次row・正式locator・確認日・receipt・custodian。
 - P210 cutoff表不一致を解く訂正commitまたは独立時刻付き原典。
+
+## 巡回235 — HQ222検証の反映、構築222未着確認、原票状況の更新
+
+### 冒頭照合：巡回234完了本文と先端SHA
+
+巡回234完了報告SHA `8588185860f8fb14cc9d3f1c04df5916fff1e726` は開始時 `git ls-remote` の事業1–15先端と一致した。commit parentはP233 `bbc6a6730e36f581f29711296160a313a55b7dd7`、subjectは `Record patrol 234 HQ review and source status`。返却 `codex/returns/businesses-1-15.md` のP234節を実読し、完了報告のSHAと実先端の一致を確認した。完了時刻18:44:47 JSTは本部報告値として記録し、commit時刻と混同しない。
+
+### 開始時測定と到着状況
+
+開始時に `git ls-remote --heads origin` で全branchを実測してfetchした。B1 `8588185860f8fb14cc9d3f1c04df5916fff1e726`、HQ `313af90412f69885bc8e728e042845a56b327b63`、Build `9b719394719a63dc1c17f0ad1769dddbd9865b70`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。HQ222は指定SHAで到着済み。BuildはP220のまま、P221/P222は開始時・再測定時に公開refへ現れず、未着・未読。指示どおりBuild P220を再読していない。
+
+### HQ222検証の実読結果
+
+HQ222 `313af90412f69885bc8e728e042845a56b327b63`（parent HQ221 `97d54716165f2ca85532e4c149b8688e9432cd92`、subject `Record patrol 222 independent verification`）の `codex/returns/hq.md` 追補全文を実読した。blob `9e83e18bbbfe8eeee811a9449792bdd8c198c774`。HQ222はHQ221完了SHA/path/blobを照合し、B1 P233、B16 P228、B51代替P237、商業P231、CORE P234を文書参照として確認。作業中の別cutoffでB1 P234・B51代替P238・商業P232・CORE P235も後着実読として記録している。これは返却本文・Git参照の確認で、業務原票の確認ではない。
+
+HQ222もBuild P220 `9b719394719a63dc1c17f0ad1769dddbd9865b70`を観測し、Build P221/P222を未着・未読としている。HQ222で確認した部門先端のうちB1 P234はHQ222の基本cutoff後着として区別されている。今回作成するP235はHQ222が検証済みとは扱わない。P210 cutoff表不一致は訂正要・未解消で、HQ222や到着済み部門返却にも訂正commitまたは独立した時刻付き原典は提示されていない。
+
+### 未取得項目の継続確認
+
+clarify項目4、B04/B06、項目5/6、item08は前節記載の役割別read-only経路と照合条件で継続する。今回、private branch inventoryや項目4の訂正commit、B04/B06の注文・提供・受領・QA/受入原票、現owner/claim台帳、7 jobの全履歴/receipt/宛先event、全ACK/全保存先検索証跡、B01–B15の一次row・正規locator・確認日・receipt・実名custodianは新たに得られていない。文書の未取得申告を原票取得済みに読み替えず、実名・locator・claimを推定しない。各原票の取得主体は台帳・ログの権限あるcustodian/管理者であり、照合キーとread-only経路は巡回234表のとおり。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得は推測で補っていない。モデル・設定・ChatGPT定期jobに変更なし。
+
+### やりのこしたことは？
+
+- Build P221/P222集約の公開ref到着後に実読し、B1 P234/P235を含む各sourceのcutoff/path/blobを照合する（本巡回の最終確認でもBuild P220、P221/P222未着）。
+- B1 P235を対象とするHQ検証・Build集約の後続収載を確認する。
+- clarify項目4の作成者訂正commitとprivate repo全branch/tip inventoryを取得し、本文と末尾未取得リストの矛盾を解消する。
+- B04/B06各々の注文から受領・QA/受入までの原票、現owner/claim履歴、実名custodian・正規locatorを取得する。
+- 項目5の7 job全履歴・receipt・宛先側照合・settings audit、項目6の全ACK・全保存先検索完了証跡を取得する。
+- item08 B01–B15の最新一次row・正式locator・確認日・receipt・実名custodianを取得する。
+- P210 cutoff表不一致を解く訂正commitまたは独立時刻付き原典を取得する。
