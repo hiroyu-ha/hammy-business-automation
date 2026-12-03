@@ -1009,3 +1009,21 @@ job変更・新設・改名・再有効化・手動実行・再送なし。STOP/
 確認は管理metadataのみ。Hourly IDのlatest runだけが前回から更新。他6件は前回P197表と同じlatest run。配信receipt/宛先受領・適用・拒否、全履歴/settings auditは未取得。重複有無はrun IDだけでは判定できない。閉じるには、各runの「配信/通知receipt」画面でreceipt ID・宛先・時刻・結果コード、各jobの「変更履歴/schedule audit」で変更者・時刻・旧新値、recipient側で安定業務ID/idempotency keyと受信/適用/拒否ログを照合する必要がある。
 
 設定変更・新設・改名・再有効化・手動実行・再送なし。STOP/HOLD50維持。
+
+## 巡回199 — 既存7 ID read-only peek（2026-12-03 12:34 JST時点）
+
+管理画面のread-only peekで7 IDの状態と最新runを再確認した。6件はenabled/active、集中枠はdisabled/finished。全件でlatest result IDとlast run IDが一致し、recorded status=`completed`、failure message=false、delivery=`unknown`。run内容全文・配信receiptを独立確認した記録ではない。
+
+| ID | enabled / schedule status | 周期 | latest run ID (= result ID) | scheduled JST | started–completed JST | delivery |
+|---|---|---|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | yes / active | 毎日09:00・15:00・21:00 | `e7892fc4-a278-8329-86b2-435a2a1562e3` | 12/03 09:00 | 08:59:49–09:04:35 | unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | yes / active | 毎時（分49） | `05f45f8d-2b9c-832a-9c72-93c686e38daf` | 12/03 12:09:49 | 12:07:16–12:11:46 | unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | no / finished | 毎時、11/30 23:00終了 | `5159a553-8018-8332-a65a-06faa58a1a75` | 11/30 23:00 | 23:01:48–23:07:57 | unknown（本日発火なし）|
+| `6b0613a89ce081918c5eafe9357893c6` | yes / active | 毎日09:30・15:30・21:30 | `e962b313-4790-8332-9d5d-b43afea1a225` | 12/03 09:30 | 09:30:32–09:35:10 | unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | yes / active | 毎日08:00 | `83e1c0da-3b30-8323-96d5-9457fea27f4b` | 12/03 08:00 | 07:59:31–08:04:05 | unknown |
+| `6b05ba93e590819189c44d2e0b766710` | yes / active | 毎日09:00・15:00・21:00 | `86438cd9-be54-8323-b25b-3d9f3372198d` | 12/03 09:00 | 08:58:01–09:00:23 | unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | yes / active | 毎時45分 | `6c529afc-bfb0-832e-9c0b-f3b767f95e87` | 12/03 11:45 | 11:41:31–11:44:04 | unknown |
+
+本日発火分の記録状態はcompleted/failure message=falseだが、これはrunの管理metadata。receipt、宛先受領/適用/拒否、全run履歴、設定監査は未取得。run ID・時刻のみでは重複の有無を独立判定できず未確認。独立照合には各runのdelivery/notification receipt画面（receipt ID、宛先、受領時刻、結果コード）、各IDのschedule/settings audit（変更者・時刻・旧新設定）、recipient側の安定業務ID/idempotency key付き受信・適用・拒否ログが必要。
+
+設定変更・新設・改名・再有効化・手動実行・再送なし。STOP/HOLD50維持。

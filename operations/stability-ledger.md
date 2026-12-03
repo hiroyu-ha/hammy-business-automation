@@ -975,3 +975,16 @@ HQ P181のGit文書検証を後着読了。新しいjob発火・run結果・rece
 - 操作: 設定変更・新設・改名・再有効化・手動実行・再送なし。
 
 12/03の単日観測であり、7日連続安定とは認定しない。過去日後埋め・未来日先埋めなし。STOP/HOLD50維持。
+
+### 2026-12-03 JST 追記 — 巡回199 read-only実測（12:34 JST時点）
+
+既存7 IDを管理面peekで確認。個別ID、周期、latest run ID、発火時刻、metadata結果は[`jobs-dossier.md`](../codex/returns/build-out/jobs-dossier.md)巡回199表に記録。
+
+- 状態: 6件enabled/active。集中枠`6b0637c0d84c81918b39426079e2bdbe`はdisabled/finishedで、本日発火なし。
+- 当日発火と結果: 今日のlast runがある6件は、1) `6b05b6f47cb88191b5a3e4d7b7536156` run `e7892fc4-a278-8329-86b2-435a2a1562e3` 09:00予定、08:59:49–09:04:35、2) `6b05b6cd1e708191a9afb52a252cdfbe` run `05f45f8d-2b9c-832a-9c72-93c686e38daf` 12:09:49予定、12:07:16–12:11:46、3) `6b0613a89ce081918c5eafe9357893c6` run `e962b313-4790-8332-9d5d-b43afea1a225` 09:30予定、09:30:32–09:35:10、4) `Automation_ef584e3760788191bc70294b263500b4` run `83e1c0da-3b30-8323-96d5-9457fea27f4b` 08:00予定、07:59:31–08:04:05、5) `6b05ba93e590819189c44d2e0b766710` run `86438cd9-be54-8323-b25b-3d9f3372198d` 09:00予定、08:58:01–09:00:23、6) `6b05900f418481918dd2d08bec65ef5a` run `6c529afc-bfb0-832e-9c0b-f3b767f95e87` 11:45予定、11:41:31–11:44:04。全6件は管理metadataでrecorded status completed、failure message=false、latest result ID一致。
+- 結果回収: 管理metadataまで。本文結果や配信receipt、宛先受領/適用/拒否は未確認。delivery unknown。
+- 重複: recipient側の安定業務ID/idempotency key・受信ログとの独立突合なし。未確認。
+- 復旧の出来事: metadataのみでは復旧や設定変更を確定できない。全run履歴/settings audit未取得。
+- 操作: 新規作成・設定変更・改名・再有効化・手動実行・再送なし。
+
+これは12/03の単日read-only観測であり、7日連続安定とは認定しない。過去日の後埋め・未来日の先埋めなし。STOP/HOLD50維持。
