@@ -7094,3 +7094,72 @@ clarify公開ref `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` の `codex/returns/0
 - 既存7 jobのID別status/schedule/run/receipt/settings audit/宛先eventと独立重複照合、および7日連続安定記録。
 - 商業trackerの正規所在/custodian/ACLと最新照合audit。
 - clarify項目4の訂正commitとprivate全ref/tip inventory。
+
+## 巡回261 独立検証（2026-12-04 JST）
+
+### 前任P260と開始cutoff
+
+前任HQ P260のcommit `efc67654559247d178592312ce53a0b79a2af1b6`（parent `41fd3de65977160ba73f94bd5a7321c7032d2052`、subject `Record patrol 260 independent verification`）を確認。`codex/returns/hq.md` blobは `4ab1d090f8401d7175cb14be91e463a355cada5b`。開始時`git ls-remote`でHQ先端はこのSHAと一致し、identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+開始時に全headを実測してからfetchした。構築P252は未着見込みとの指示だったが、実測でもBuild先端はP251のまま。指定P250/P251は前回巡回260で別cutoffとして実読済み。今回開始時の関係refは次のとおり。
+
+| ref | 開始時実測先端 | 状態 |
+|---|---|---|
+| `codex/hq-return` | P260 `efc67654559247d178592312ce53a0b79a2af1b6` | 前任返却と一致 |
+| `codex/build-out` | P251 `1a74274a6eb6a4ced10d74f4f04bea0c5cbff474` | P252は未着。P251は前回別cutoffで読了済み |
+| `codex/businesses-1-15-return` | P268 `ff1284f3b05c6aff9de6e1fce1e265879c121eae` | 今回本文・差分を実読 |
+| `codex/businesses-16-50-return` | P264 `6e0abb9e7d409e3fc44b5fd2ab1588c3070d5e09` | 前回巡回260の後着cutoffで読了済み |
+| `codex/businesses-51-100-return` | 代替P278 `8ecca3c6fc5e605eb71788a1587d329b2e82cb06` | 前回巡回260の後着cutoffで読了済み。元レーンref/本文は未取得 |
+| `codex/commercial-return` | P268 `47a911f0ed7b74048dbed8a9316994d30cffed23` | 前回巡回260の後着cutoffで読了済み |
+| `codex/core-return` | P271 `c3385500e0e5985a0ef7d6fc0dd05cd576cc8b44` | 今回本文・差分を実読 |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | 公開ref不変。private全ref一覧なし |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 判定本体を変更せず |
+
+### 新規指定返却の実読
+
+| 対象 | commit / parent | 実読path — blob | 独立確認の範囲と残り |
+|---|---|---|---|
+| 事業1–15 P268 | `ff1284f3b05c6aff9de6e1fce1e265879c121eae` / `88b89c608fe9c25aa29f03017b2e770e3b2ff245` | `codex/returns/businesses-1-15.md` — `103b8a89e94d8e6050bfe5cbab88b1fbc0150eba` | P268差分を全文確認。HQ P259・Build P250/P251とB51代替P277/P278を別cutoffで記す。Drive検索で見つかった候補/集約資料を、現行注文・owner/claim・購入者receiptの原票とは扱っていない。P267/P268からB04/B06の現行取引証跡、item08 B01–B15の行別原票は確定できない。 |
+| CORE P271 | `c3385500e0e5985a0ef7d6fc0dd05cd576cc8b44` / `e921cc2c59dd1bd546e54c99bcfd877528043c8a` | `codex/returns/core.md` — `fddcfdd8848a9128427998386b4088400394c83b` | P271差分を実読。P270 blob欄の訂正、HQ P258/Build P250の旧cutoff区分、11群の必要受入資料、CMD1020 `BLOCKED` を確認。P271本文はWindows実機原票の受領・独立hash検証を示さない。 |
+
+P268は自部門P267、HQ P259、Build P250/P251を記録しており、今回のHQ P260やBuild P252を読んだ証拠ではない。CORE P271もHQ P258/Build P250のcutoffを記載している。各返却の記述・自己申告を業務原票の取得や本番完了へ読み替えない。P260で読了済みのB16 P264、B51代替P278、商業P268は前回記録のcutoffのまま維持し、今回新たに来た本文として重複計上しない。
+
+開始後の再測定で事業51–100代替refがP278 `8ecca3c6fc5e605eb71788a1587d329b2e82cb06`からP279 `d981511f16b40feadbf58ed1e26b9e1d18db1dd2`へ前進した。P279（parent P278、subject `Add minimal patrol 279 return`）をfetchし、`codex/returns/businesses-51-100-patrol279.md` blob `f020212f146ca9c022a827573c020848ef006645`を実読。P279はHQ P260、事業1–15 P268、事業16–50 P264、商業P268、CORE P271のpath/blob参照とcutoffを列記し、Build P252は未着、元レーンref/本文も未取得と記す。P279自身は代替返却であり、原票取得やBuild P252集約を証明しない。これは開始cutoff後の別cutoffで、上表の開始時先端を置き換えない。
+
+### Driveの読み取り取得と原票境界
+
+読み取り専用のDrive検索と取得を行った。取得できたものは、CMD1020のrevision 3本文と、3部門および旧MUSEの実行主体ACK記録4件。4件はいずれも `BLOCKED`、反映なし・ファイル/queue変更なしと記録され、理由には承認欄の不一致または `verified_issuer=false` が含まれる。これは実行側の受領/拒否記録であり、issuerが検証済みと確認したACKではない。CMD本文の「発行済み」記録も、issuer ACK・他実行主体の受領や実適用を証明しない。機微な文面・Drive ID・private URL・hashは公開返却へ転載しない。
+
+Windows原票11群のネイティブ原本、1ファイル1行manifest、群別hash/size/UTC/run/cycle/execution ID、receiver-side verifier実行記録は今回取得できなかった。Drive検索は対象artifactを返さず、Git内のCORE/集約文書にも受領済み原本の裏付けはない。ただし検索結果なしは、Driveや他の権威保存先全体に原本が存在しないことの証明ではない。各群は未取得のまま。CMD1020 issuer ACKも未取得、`BLOCKED`維持。
+
+Drive検索でP210の訂正原典、clarify項目4のprivate全ref inventory、各部門の現在の権威owner/claim register、現行B04/B06注文・決済・受領/QA原票、商業trackerの正規登録と最新完了照合audit、既存7 jobのID別receipt/settings audit/宛先eventは特定できなかった。検索結果には過去の作業ログ、候補/QA文書、統合インデックスが含まれたが、これらを現行の権威原票と同一視しない。検索範囲外の保存先に存在しないとは断定しない。
+
+### 未取得項目と閉じる情報源・必要な行為
+
+| 未取得 | 閉じる情報源 | 必要な行為（役割） | 今回の状態 |
+|---|---|---|---|
+| P210 cutoff表の訂正 | 訂正commitまたは同一scope/ref/timezone/測定時刻の権威原記録 | 表作成者/HQ記録管理者が元表・修正履歴を提示し、両cutoff欄の根拠を照合 | 訂正要・未解消。Drive検索で原典未特定 |
+| clarify項目4 | 公開返却訂正commitとprivate全branch/ref/tipの時刻付きinventory | clarify返却作成者とprivate Git/ref管理者が訂正文・完全inventoryを取得可能なread-only経路で提示 | 矛盾未解消。公開refは不変、private inventory未取得 |
+| B04/B06、全事業のowner/claim・業務原票・receipt・QA | canonical owner/claim registerの有効期間履歴、事業別一次order/case row、同一keyのpayment/request/response/receipt/QA/受入event | owner register custodian、事業record custodian、決済/提供/receipt/QA記録管理者が同一keyでread-only export | 現行owner/claim、一次取引原票、receipt/QA未取得。実名ownerは推測しない |
+| Windows 11群/CMD1020 issuer ACK | 11群のnative logs/source bytes、承認済private受領receipt、manifest、receiver verifier・issuerの完全hash/署名付き結果 | 各原本custodian、Windows実行/log管理者、CMD1020 issuer/receiver verifier担当が群別原本をread-only提供し、受領側でhash/size/識別子を照合 | 11群未取得。実行ACK 4件はBLOCKEDで代用不可。issuer ACKなし、CMD1020 BLOCKED |
+| 既存7 job証跡・重複照合・7日安定 | 各job IDのstatus/schedule/全run、delivery receipt、settings audit、宛先accepted/rejected event、同一business/idempotency keyの照合、日別連続記録 | 既存job管理者、配信/設定監査者、宛先event監査者が管理面/APIと宛先側からread-only export | 管理面を観測していない。証跡未取得、7日安定未認定。job操作なし |
+| 商業trackerと最新照合記録 | system-of-record登録/schema、custodian/ACL履歴、日付field定義/timezone、latest completed audit event | tracker登録/ACL管理者、workflow/assignment管理者、schema・reconciliation audit管理者がread-only原票を提示 | Drive検索で正規tracker/最新完了eventを特定できず。最新照合日は未取得 |
+| 事業51–100元レーン | 元レーンの独立ref、返却本文、行別原票/locator | 元レーンのGit管理者と各事業のcanonical record custodianが元レーンを復旧/提示 | 代替P278のみ読了。元レーンref/本文は未取得 |
+| item08 B01–B15 / 51–100 | 事業ID別master row、一次record ID/version/hash、正式locator、確認日、custodian/owner/claim | portfolio台帳管理者と各事業のcanonical custodianが行別read-only exportを提示 | 1–15の15行、51–100の50行とも一次原典未取得 |
+
+P210は現行の記録どおり訂正要・未解消。clarify項目4は公開文書の「不足なし」趣旨と末尾未取得行の矛盾を解消する訂正commitがなく、private ref一覧も未取得。判断を確定しない。
+
+### 判定・境界
+
+20項目の判定変更0、PASS格上げ0。本体 `acceptance/checklist-20.md` は変更しない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。既存job、モデル、設定に変更なし。Driveを読み取り検索したのみで、発行・配信・ファイル更新・共有変更はしていない。公開返却に顧客非公開情報・個人情報・認証情報・private URL/IDを転載していない。
+
+### やりのこしたことは？
+
+- P210訂正原典とclarify項目4の訂正commit/private全ref inventoryを取得する。
+- 各部門の現owner/claim、業務原票、receipt、QAをcanonical custodianからread-onlyで取得・照合する。
+- Windows原票11群とCMD1020 issuer ACKを取得し、群別hash/manifestとreceiver側検証を独立照合する。今回取得できた4件は実行側ACKで全てBLOCKEDのため、issuer ACK/11群の代替にならない。
+- 既存7 jobの全履歴/receipt/settings audit/宛先event、独立重複照合、7日安定の日次記録を取得する。
+- 商業trackerの正規所在/custodian/ACLと公式最新照合auditを取得する。
+- 事業51–100元レーンのrefと本文、item08の行別原典を確認する。
+- Build P252は開始時未着。到着後、別cutoffで本文/path/blobを照合する。
+- 後着の事業51–100代替P279本文は今回読了したが、元レーンref/本文・業務原票は未取得のまま。
