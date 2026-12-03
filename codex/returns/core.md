@@ -4557,3 +4557,7 @@ STOP/HOLD50維持。既存未送信キューには触れていない。対外送
 - CMD1020群6/7原票/attestation、issuer refusal log、全ACK・全保管先検索・解除権限者の判断原典は未取得。BLOCKED維持。
 - 既存7 jobの期間全体run history、各run delivery receipt、settings/schedule audit、recipient側受領/適用/拒否と重複照合、7連続暦日の安定証跡は未取得。
 - P210 cutoff表の訂正原典、各部門の現owner/claimと業務原票、B51元レーン、商業trackerの権威情報/照合日、clarify項目4訂正等の未取得項目。
+
+### 巡回232 commit直前の再測定cutoff
+
+P219/P220判定と未読refを取り違えないよう、commit直前にも全headsを`git ls-remote`で再測定しfetchした。構築はP219 `81c5c74dddddd3c7a41b3c6d49b8cda278f1e412`のまま、P220は未着。HQはP218 `8be60f148decbf806b04a0eb511bbeafc1a068de`のまま。COREは開始時P231 `232e49bdab31bc503f39c4189c0965133edf1be7`で変化なし。B1は`11c261fed43b4e8b9ebd13e71af9ea7ccec22526`、B51代替は`38de5cf303afed009de1cb4f1354582126288e65`へ進んでいたが、本文/path/blobは本巡回で未読。B16はP225 `37d8a70aec3cefc87fa48cb407312fefb8f8400d`のまま。この後着観測はSHA-only・未検証として内容を収載しない。
