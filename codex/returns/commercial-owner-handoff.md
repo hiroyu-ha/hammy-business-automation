@@ -1324,3 +1324,115 @@ tracker・custodian・実担当者・日付の実値は原票に届いておら�
 - 上記3項目の原票を役割で示した持ち主からread-onlyで取得し、本部が照合すること。照会文は未送信。
 - 構築207の到着を次回の実測で確認すること。今回の最新build refはP206後着ref注記まで。
 - CORE P213の完了時刻は本部訂正に基づき記録したが、独立した画面証跡は未取得。
+
+## 巡回215 — HQ205・構築207/208 cutoff、未取得項目とCORE訂正
+
+### 開始時実測・fetch・署名
+
+開始時に`git ls-remote https://github.com/hiroyu-ha/hammy-business-automation.git 'refs/heads/*'`で全対象refを測定し、同じURLから全headsをfetchした。成功。開始時tip:
+
+| branch | SHA |
+|---|---|
+| `codex/build-out` | `c7f3a2864b2800489b83e2bdf0cd1b93b6dc5e23` |
+| `codex/businesses-1-15-return` | `8f4d92ff2a17d4c10cfd7bb01a9866f4f5a1aebf` |
+| `codex/businesses-16-50-return` | `5ece1ccb1bcd11b115192468abd77a28a91d4723` |
+| `codex/businesses-51-100-return` | `c25dfdb157b109060a5831565843fe146da27920` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `codex/commercial-return` | `b29590a3b9206f47789204796134afc2d2aa8f55` |
+| `codex/core-return` | `c2fe7ee20d86ff10cf7e25842d57420c8bfcfee6` |
+| `codex/hq-return` | `2b7ba7c3369047345c6173bbae2f751e1da028dd` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+
+Repo-local Git identity is `LPアトリエハマ <lpatorieham@gmail.com>`. Before this turn's first commit, `git log` showed the current HEAD author and committer matched that identity.
+
+### HQ205実読
+
+`codex/hq-return@2b7ba7c3369047345c6173bbae2f751e1da028dd`（subject `Record patrol 205 independent verification`）の`codex/returns/hq.md` blob `fb344a858d415144292ee1592097ad5633af576f`にある巡回205節を実読した。HQ205のsource cutoffは商業P213、CORE P214、build-out P206 post-cutoff-ref commit `239fa35868847f063bc266fb7518983b802c37fc`等。HQ205は文書・path/blob・Drive master/indexの照合であり、tracker/custodian、現担当者、公式最新照合日field/logの業務原票確認ではない。HQ205本文の「Build206未着」はHQ205自身の開始cutoff時点の記録として保持し、今回開始時に既に到着していたBuild207とは時点を分ける。
+
+### 構築207実読、208未着
+
+開始時のbuild tip `c7f3a2864b2800489b83e2bdf0cd1b93b6dc5e23`はparent `239fa35868847f063bc266fb7518983b802c37fc`、subject `Aggregate patrol 207 source returns`。`codex/returns/build-out/FINAL-v2.md` blob `8574b16adf791487db41acb9813f7b6b9cd2c6ce`の巡回207節と、同commitが更新した5ファイルの記録を実読した。cutoff節は今回開始時の全ref実測と一致し、前のP206集約・未取得範囲・STOP/HOLD50維持を引き継ぐ。P207はGit文書・path/blobの集約であり、業務原票取得や販売・受領の証明ではない。
+
+Build208は開始時のbuild tip `c7f3a…`にも取得したFINAL-v2本文にも存在せず、未着・未読として区別する。未着分の内容やcutoffを推測しない。構築207で更新された`checklist-proposal.md`も02/19=PASS、他18項目は本体どおりで、判定変更・PASS格上げなし。
+
+### CORE巡回213訂正
+
+CORE P213は未着ではない。本部訂正による完了時刻は2026-12-03 14:39:02、先端は`e4a9e7e78c219b0c78ab05b4083b3f475e501dc6`。HQ205本文はCORE P214をその先端に後続するcutoffとして記録し、構築207本文もP213を以前の未着誤記の訂正対象としている。今回の開始時CORE tipは後続`c2fe7ee20d86ff10cf7e25842d57420c8bfcfee6`。完了時刻は本部提供情報であり、この環境で画面を独立観測したとは扱わない。履歴上の誤った「応答未着」記述は過去記録として残し、本追記で訂正する。
+
+### 正規tracker・担当者・公式照合日
+
+| 未取得項目 | 必要な原票 | 持ち主の役割 | 取得経路・本部確認 | 状態 |
+|---|---|---|---|---|
+| 正規tracker/custodian | 責任/ACL台帳の根拠行、正式tracker登録(locator/tab/field/log)、閲覧ACL | 責任/ACL台帳管理者、tracker登録管理者 | 非公開read-onlyで根拠行・登録・ACLを提示し、scope・locator・custodianの一致を本部照合 | 未取得 |
+| 実担当者 | scope・適用期間付き現行assignment、owner/claim欄、変更履歴 | 責任表管理者、または原票で確定するcustodian | 対象行と履歴をread-onlyで提示し、scope・期間・claim根拠を本部照合 | 未取得 |
+| 公式最新照合日 | 正規trackerの日付fieldまたはreconciliation log（field定義、値、timezone、記録時点） | 確定trackerのfield/log閲覧権限者 | tracker/logをread-only提示し、定義・timezone・最新値を本部照合 | 未取得 |
+
+tracker名、実custodian/担当者、公式日付は原票未取得のまま。案件値・顧客情報は記載していない。照会文は送信していない。STOP/HOLD50維持。対外送信・応募・投稿・納品なし。定期job変更・新規作成・再有効化・実行・再送なし。判定変更・PASS格上げなし。
+
+### やりのこしたことは？
+
+- 上表の3原票を持ち主の役割からread-onlyで取得し、本部照合すること。照会文は未送信。
+- 構築208の到着を次回の`ls-remote`と本文で確認すること。
+- CORE P213の14:39:02完了は本部提供の訂正として記録済み。画面上の完了時刻は本環境で独立確認していない。
+
+## 巡回215 — HQ205・構築207の反映、208未着、原票請求項目
+
+### 開始時ref・取得・identity
+
+開始時に指定URLへ`git ls-remote`を実行し、表示された全headsをfetchした。fetch成功。開始時の先端は次のとおり。
+
+| branch | SHA |
+|---|---|
+| `codex/build-out` | `c7f3a2864b2800489b83e2bdf0cd1b93b6dc5e23` |
+| `codex/businesses-1-15-return` | `8f4d92ff2a17d4c10cfd7bb01a9866f4f5a1aebf` |
+| `codex/businesses-16-50-return` | `5ece1ccb1bcd11b115192468abd77a28a91d4723` |
+| `codex/businesses-51-100-return` | `c25dfdb157b109060a5831565843fe146da27920` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `codex/commercial-return` | `b29590a3b9206f47789204796134afc2d2aa8f55` |
+| `codex/core-return` | `c2fe7ee20d86ff10cf7e25842d57420c8bfcfee6` |
+| `codex/hq-return` | `2b7ba7c3369047345c6173bbae2f751e1da028dd` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+
+Repo-local identityは`LPアトリエハマ <lpatorieham@gmail.com>`。今回の初回コミット前の`git log`でHEADのauthor/committerが指定値であることを確認した。
+
+### HQ205検証の実読
+
+`codex/hq-return@2b7ba7c3369047345c6173bbae2f751e1da028dd`（`Record patrol 205 independent verification`）の`codex/returns/hq.md` blob `fb344a858d415144292ee1592097ad5633af576f`から巡回205節を実読した。HQ205の検証cutoff表は商業P213 (`0705b2a…`)、CORE P214 (`c2fe7ee…`)を含む。HQ205の確認は文書/path/blobとDrive master/indexの整合確認で、正規tracker/custodian、現担当assignment、公式最新照合日field/logの業務原票を取得・照合した証拠ではない。HQ205が「構築206未着」と記すのはHQ205の開始cutoff時点の状態であり、P206後着のrefは前回作業時に既に到着、今回開始時には構築207まで前進している。異なる時点を混同しない。
+
+### 構築207を実読、208は未着
+
+`codex/build-out@c7f3a2864b2800489b83e2bdf0cd1b93b6dc5e23`は開始時build tip `239fa35868847f063bc266fb7518983b802c37fc`の子で、subjectは`Aggregate patrol 207 source returns`。`codex/returns/build-out/FINAL-v2.md` blob `8574b16adf791487db41acb9813f7b6b9cd2c6ce`のP207節を実読し、そこに記載の開始時cutoffと当turnの`ls-remote`を突合した。commitは次の5 pathを更新しており、各P207追記を読んだ。
+
+| 更新path | blob SHA | 範囲 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `8574b16adf791487db41acb9813f7b6b9cd2c6ce` | P207 cutoff、source path/blob、P206/P207の時点区分、未取得。|
+| `codex/returns/build-out/checklist-proposal.md` | `5df990f5f9bee0d486c3477d30cdea0448e82a1c` | 02/19=PASS、他18項目と項目08 Not retrieved、判定不変更。|
+| `codex/returns/build-out/jobs-dossier.md` | `252519bc98297963fcfc45f7d45ec55cb70f996f` | 既存7 jobのread-only peek、delivery unknown、receipt/audit/recipient証跡不足。|
+| `codex/sessions/registry.md` | `2fcfada1fc05d32e89373c2db8c80c2b06d1e3d5` | P207 cutoff/ref registry。|
+| `operations/stability-ledger.md` | `02ccf3f70adebbee3bc19352bbe398630901e4ef` | 単日観測であり7日連続安定の証明ではない。|
+
+P207集約はGit文書/path/blob cutoffsに限る。業務原票の取得・売上・納品・受領は認定しない。HQ205の検証cutoffとBuild207のより後の集約cutoffは別物として記録する。構築208は開始時のbuild tipにも取得済みFINAL本文にも存在せず未着・未読。内容を推測しない。
+
+### CORE P213訂正の再掲
+
+CORE巡回213は未着ではなく、完了時刻は本部訂正による2026-12-03 14:39:02、先端は`e4a9e7e78c219b0c78ab05b4083b3f475e501dc6`。HQ205とBuild207はいずれもCORE P213をsource history/cutoffとして記録しており、今回のCORE先端`c2fe7ee20d86ff10cf7e25842d57420c8bfcfee6`もその後続。14:39:02は本部提供情報として扱い、この環境で画面を独立観測したとはしない。以前の「P213応答未着」は誤認としてこの追記で訂正し、過去記述自体は履歴として保持する。
+
+### 未取得の正規tracker・owner・日付
+
+| 欲しい事実 | 要る原票 | 持ち主の役割 | 取得・本部照合 | 状態 |
+|---|---|---|---|---|
+| 正規trackerとcustodian | 責任/ACL台帳の根拠行、正式登録(locator/tab/field/log)、閲覧ACL | 責任/ACL台帳管理者、tracker登録管理者 | 非公開read-onlyで根拠行・登録・ACLを取得しscope/locator/custodian一致を本部照合 | 未取得 |
+| 実担当者 | scope・適用期間付きassignment原行、owner/claim欄、変更履歴 | 責任表管理者、または原票で確定したcustodian | 対象行と履歴をread-only提示し、scope・期間・claim根拠を本部照合 | 未取得 |
+| 公式最新照合日 | 正規tracker date fieldまたはreconciliation log（field定義、値、timezone、記録時点） | 確定trackerのfield/log閲覧権限者 | tracker/logをread-only提示し、定義・timezone・最新値を本部照合 | 未取得 |
+
+正規tracker名・custodian名・実担当者名・最新日付は原票がないため未取得のまま。案件値・顧客情報は書かない。照会文は送信していない。STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信・応募・投稿・納品なし、job変更・新設・再有効化なし。
+
+作業中の再`ls-remote`ではB16 `768058e8de1c674e4bbd76bfbf83dd9212f9573b`、B51 `33909270f5fb7efe195e0ce85cfc267cf49408e4`、CORE `2e8d9c1bd28277d5d1b32a748fed77d7bfff3869`が開始時refから前進していた。いずれもSHA-onlyであり、今回のHQ205/Build207 cutoffへ追加せず本文も未読。build-outは`c7f3a2864b2800489b83e2bdf0cd1b93b6dc5e23`、HQは`2b7ba7c3369047345c6173bbae2f751e1da028dd`のまま。
+
+### やりのこしたことは？
+
+- 上の3原票を役割で指定した持ち主からread-onlyで取得し、本部が照合すること。照会文は未送信。
+- 構築208の到着を次回実測で確認すること。
+- CORE P213の完了時刻は本部訂正として記録済みだが、画面上の完了時刻は独立観測していない。
