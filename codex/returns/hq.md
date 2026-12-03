@@ -5437,3 +5437,7 @@ STOP・HOLD50を維持。対外送信・応募・投稿・納品なし。判定�
 - 事業51–100元レーンは未読。代替レーンの記録を元レーンの検証に読み替えない。
 - 部門ごとの業務原票、現claim/owner、receipt・監査履歴・受入証跡、Windows原票11群とCMD1020解除根拠、商業の最新照合日原票、job delivery/receipt/settings audit、独立重複照合、7日安定記録は未取得。
 - P210 cutoff表の不一致を解く訂正commitまたは独立した時刻付き原典を取得する。
+
+### push後のref前進（SHA-only・本文未読）
+
+本巡回記録をpush後の`git ls-remote`で、事業51–100代替refが開始時の`6d3a42aeffd3a4bb960a05fd40882cb3946cc1ec`から`dcf88449f821c5c2ab26cea0bc8c6be692e12a72`へ前進したことを観測した。新先端はSHA-only測定で、本文・path/blob・巡回番号・完了状態は未確認。巡回234の検証範囲に遡及適用せず、未読・未検証として扱う。その他の対象refはこの再測定では開始時値から変化なし。
