@@ -3035,6 +3035,8 @@ P213 FINAL-v2の本体cutoffはHQ P209/P210と部門P219等。後着追補はHQ 
 | `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
 | `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
 
+開始時のB51代替ref `91e278a23b42ae277b12d2c29e8d22a305f1f322`はfetch中に`3787623789428a0e0482e6485c41e4d2ab9d979d`へ進んだ。後者はref/fetchのみで本文を実読しておらず、巡回番号と内容は未確認のためこのcutoffに含めない。開始後の再測定でもHQ P213 `7f880096fef1624b213b7ab5fd7378bf7d6fe547`・構築P214 `c1bbeaecbb9bcbc9faaa0127f1768e2f7a86f01f`・自部門P223 `b4f973665573fe50aedfe8fb20c8b642e5d928b7`は不変。HQ P214と構築P215は未着・未読。
+
 設定済みrepo-local identityは`LPアトリエハマ <lpatorieham@gmail.com>`。commit直前に`git log`で直前commitのauthor/committerを確認する。
 
 ### HQ P212検証
@@ -3112,3 +3114,36 @@ P214自身のcutoffではHQ P211と構築P213を含み、HQ P212と商業P221・
 - P210 cutoff表不一致の訂正commitまたは時点差を説明する原典。
 - HQ P213と構築P215の到着後実読。
 - B1 P220完了本文の独立照合、B51元レーンref/本文、業務原票/current owner/claim、job receipt/settings audit/recipient照合、7日安定、Windows原票11群、CMD1020証跡、clarify項目4訂正commit/全branch inventory。
+
+## 巡回224 — HQ P213検証と構築P214 cutoffの差分
+
+### HQ P213の実読範囲
+
+HQ P213 `7f880096fef1624b213b7ab5fd7378bf7d6fe547`（親`a76208d6e628b71cd451126d5769645b4ae0407b`、subject `Record patrol 213 independent verification`）の`codex/returns/hq.md` blob `65ee41f888e8a1da2f3b2a90a42093e97ce04625`を実読した。HQ本文は前回HQ P212の完了SHA/本文を照合し、一致と記録する。P210 cutoff表はHQ P213でも訂正要・未解消。
+
+HQ P213が示す構築P214/部門の文書cutoffと既読HQ P212/構築P214との差は次のとおり:
+
+- 構築P214は既読。HQ P213はP214の開始cutoffに加えて、後着のHQ P212・商業P221・CORE P222・B16 P218等を別cutoffとして記録する。P214自身は商業P222等を後着一覧に登録するが、登録はHQによる検証の代わりではない。
+- HQ P213の部門照合表では商業P222を、3文書のref/path/blobがP214 registryと一致する文書検証対象として記載し、tracker/custodian・owner/claim・公式照合日と業務原票は未取得としている。これはHQ P212の商業P220 cutoffからの後続分の文書照合。
+- HQ P212が未照合としていた事業1–15 P220完了本文について、HQ P213はP220 SHAをP221の親/refと突合し、path/blobも確認したと記録する。ただし注文/受領等の業務原票を確認したわけではない。
+- HQ P213は事業16–50 P219等の後続cutoffも記載。B51元レーンは独立refを測定できず、代替レーンで補完しない。作業中のB51 P225は後着・実読扱いだが、HQ213のP214/P215検証cutoffと混同しない。
+- P214 checklistは基準本体に同期、02/19 PASS・他項目据置・08 Not retrieved。P214 jobsはdelivery unknown、receipt/recipient照合未取得。stabilityは同日で、7日安定を示さない。
+
+HQ P213はP214/P215を対象とする旨の見出しを持つが、その本文の測定cutoffではbuild-outはP214で止まり、P215は未着・未読。HQ P213自体のcutoffからP215の実読があったとは推測しない。今回開始時の実測でもHQはP213、build-outはP214。HQ P214および構築P215は未着・未読。
+
+### 原票の取得経路と照合条件の具体化
+
+| 取得対象 | 先に要る原票 | 持ち主の役割 | read-only取得経路 | 本部が照合する項目 | 状態 |
+|---|---|---|---|---|---|
+| 正規trackerとcustodian | 対象scopeを含む責任台帳の現行行、正式system-of-record登録（識別子・版/適用日・tab/view/schemaの定義）、該当ACL/custodian記録 | 責任台帳の管理者、system-of-record登録管理者、ACLの管理者 | 登録管理者が指定した正本UIからのread-only表示または監査export。まず正式登録のtracker識別子で対象を固定し、その後に該当scopeのview/ACLを取得 | 登録識別子と実体の一致、記録の有効時点、scope、view/schema、custodianと実アクセス権の一致 | 未取得 |
+| 実担当者 | scope・有効開始/終了がある現行assignment行、owner/claim受諾欄と根拠ID、直近の変更/引継ぎ履歴 | assignment/責任台帳管理者。custodianは正式登録とACLで同定後の取得補助者 | 責任台帳の正本から対象scope/期間を限定したread-only履歴出力。owner名の転記は原票照合後のみ | 対象scope/期間に適用される最新の有効行、claim受諾の証跡、変更履歴と根拠IDの連続性。役割名・記載者・commit authorだけでは担当確定としない | 未取得 |
+| 公式最新照合日 | 正規trackerの照合日field定義、対象scopeのfield値とtimezone、または照合eventの記録時刻・対象範囲・更新履歴を含むaudit/reconciliation log | 正規tracker登録後のfield/log閲覧権限者、必要に応じ監査ログ管理者 | 確定trackerの公式fieldをread-only表示。値を追跡できない場合は該当scopeの監査eventをread-only export | fieldの意味が照合実施日であること、modified/created timestampとの区別、timezone/scope、履歴上の最新確定event | 未取得 |
+
+3件とも原票未取得。ファイルに氏名、tracker locator、案件値、日付値、認証情報は記録しない。持ち主への照会文は送信しない。原票の所在や実名ownerを推定しない。
+
+### やりのこしたことは？
+
+- tracker登録・ACL/custodian、現行assignment/claim履歴、公式date fieldまたはreconciliation eventの原票取得と本部照合（未取得）。
+- P210 cutoff表不一致を直すcommitまたは時点差を説明する原典。
+- HQ P214および構築P215の後着実読。
+- 業務原票、job receipt・全履歴・settings audit・recipient側重複照合、7日安定、B51元レーン、Windows/CMD1020証跡、clarify項目4訂正commit・全branch inventory。

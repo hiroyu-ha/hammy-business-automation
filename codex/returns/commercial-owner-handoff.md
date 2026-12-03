@@ -1616,11 +1616,26 @@ HQ P212 cutoffには商業P220が含まれる一方、商業P221は後着追補�
 
 HQ P212 cutoffに商業P220を含む。商業P221はHQ P212の後着検証として記録され、tracker/owner/date原票は未取得。Build P214も商業P222を後着として登録するが、それ自体はHQ検証ではない。P210表不一致は未解消。P214 jobs metadataはdelivery unknown、receipt/recipient照合未取得、stabilityは同日観測に留まる。
 
-HQ P213および構築P215は開始時と作業中再測定で未着・未読。正規tracker/custodianは責任/ACL台帳行・正式登録・locator/schema・ACLが必要、実担当者は期間付きassignmentとowner/claim・履歴、公式照合日は定義/timezone付きfield/valueまたはreconciliation logが必要。各管理者・確定trackerの閲覧権限者からread-onlyで取得し、本部がscope/権限、期間/claim、date意味/timezone/最新eventを照合する。全項目未取得。照会文は送信しない。STOP/HOLD50維持、対外送信なし、判定変更なし。
+HQ P214は未着・未読。構築P215も開始時と作業中再測定で未着・未読。正規tracker/custodianは責任/ACL台帳行・正式登録・locator/schema・ACLが必要、実担当者は期間付きassignmentとowner/claim・履歴、公式照合日は定義/timezone付きfield/valueまたはreconciliation logが必要。各管理者・確定trackerの閲覧権限者からread-onlyで取得し、本部がscope/権限、期間/claim、date意味/timezone/最新eventを照合する。全項目未取得。照会文は送信しない。STOP/HOLD50維持、対外送信なし、判定変更なし。
 
 ### やりのこしたことは？
 
 - tracker・custodian・実担当者・照合日の原票を各管理者から取得し、本部が照合すること（未取得）。
 - P210 cutoff表の訂正根拠または時点差説明。
-- HQ P213/構築P215の後着実読。
+- HQ P214/構築P215の後着実読。
 - 業務原票、B1 P220完了本文の独立照合、B51元レーン、job receipt/recipient照合・7日安定、Windows/CMD1020、clarify訂正/branch inventory。
+
+### 巡回224追補 — HQ P213とcutoff差分
+
+HQ P213 `7f880096fef1624b213b7ab5fd7378bf7d6fe547`の`codex/returns/hq.md` blob `65ee41f888e8a1da2f3b2a90a42093e97ce04625`を実読。HQ P213本文はHQ P212の完了SHA/本文一致を記録する。HQ P213の商業文書cutoffはP222で、商業3文書ref/path/blobの一致をP214 registryとも照合したとする。これはHQ P212でのP220 cutoffからの文書検証追加であり、tracker/custodian・owner/claim・公式照合日や業務原票を検証したものではない。HQ P212の既読範囲からP221/P222が後続。P210 cutoff表不一致は未解消。
+
+構築P214の5文書は前回実読済みで、P214追加後着表に商業P222がある。HQ P213はその商業P222を独立文書検証の対象に含めるが、構築P215は未着・未読。HQ P213の実測cutoffでbuild-outはP214のため、P215実読を主張しない。P214 job情報はdelivery unknown、receipt・recipient照合なし、stabilityは単日。
+
+取得経路をさらに具体化: trackerは正式登録管理者から識別子・適用版・tab/view/schemaを含むread-only登録表示を得た後、責任/ACL台帳管理者の現行scope行とACL記録を取得し、本部が実体・scope・custodian権限を突合する。担当者は責任台帳管理者から期間付きassignment、owner/claim受諾欄、根拠ID、変更履歴のread-only履歴を得て、本部が対象scope/期間に有効な最新行を照合する。最新照合日は確定trackerのfield閲覧権限者から定義/timezone付きfield値、取得できない場合は監査ログ管理者からscope・記録時刻・更新履歴付きreconciliation eventをread-onlyで取得し、本部がmodified日と区別して確認する。全原票未取得、照会文未送信。氏名・locator・値は公開返却に記録しない。
+
+### やりのこしたことは？
+
+- 上記3件の正本原票を各管理者/閲覧権限者から取得し、本部がscope・権限・期間・timezone・最新eventを照合すること（未取得）。
+- P210 cutoff表不一致の訂正commitまたは差異説明。
+- HQ P214/構築P215後着確認。
+- 業務原票、job/recipient証跡・7日安定、B51元レーン、Windows/CMD1020、clarify訂正/branch inventory。

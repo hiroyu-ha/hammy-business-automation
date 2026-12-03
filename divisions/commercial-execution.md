@@ -1361,6 +1361,14 @@ HQ P212 `a76208d6e628b71cd451126d5769645b4ae0407b` / `codex/returns/hq.md` blob 
 
 正規tracker/custodianには責任/ACL台帳行・正式tracker登録/locator/schema/ACL、実担当者には期間付きassignment・owner/claim根拠と履歴、公式照合日には定義/timezone付きdate field/valueまたはreconciliation logが必要。各台帳管理者・登録管理者・確定trackerの閲覧権限者からread-only取得し、本部がscope/権限、期間/claim、date意味/timezone/最新eventを確認する。すべて未取得。照会文は送信しない。
 
-HQ P213と構築P215は開始時・作業中再測定とも未着・未読。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。
+HQ P214と構築P215は開始時・作業中再測定とも未着・未読。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。
 
 やりのこしたこと：tracker等の原票取得と本部照合、P210表不一致の根拠、HQ P213/構築P215後着実読、B1 P220本文照合、業務原票とrecipient/job証跡・7日安定、B51元レーン、Windows/CMD1020、clarify訂正/branch inventory。
+
+### 巡回224追補 — HQ P213とcutoff差
+
+HQ P213 `7f880096fef1624b213b7ab5fd7378bf7d6fe547` / `codex/returns/hq.md` blob `65ee41f888e8a1da2f3b2a90a42093e97ce04625`を実読した。HQ P213はHQ P212完了SHA/本文一致を記録し、商業P222の3文書ref/path/blobをP214 registryと照合したと記す。HQ P212の商業cutoff P220に対する後続の文書検証であり、業務原票・tracker・owner/照合日の検証ではない。P210表不一致は未解消。HQ P213の測定cutoffで構築先端はP214、構築P215は未着・未読。
+
+正規trackerは登録管理者のread-only登録記録（ID、適用版、tab/view/schema）と責任/ACL管理者の現行scope行・ACLを組み合わせ、本部が実体/scope/custodian権限を照合する。実担当者は責任台帳管理者の期間付きassignment、owner/claim受諾欄、根拠ID、変更履歴を取得し、対象期間に有効な最新行を照合する。公式照合日は確定trackerの閲覧権限者から定義/timezone付きfield値、または監査ログ管理者からscope・時刻・更新履歴付きreconciliation eventをread-onlyで取得し、modified timestampと区別する。3項目とも未取得。照会文は送信しない。
+
+HQ P214・構築P215の到着後実読、P210表不一致の訂正根拠、業務原票/recipient証跡、7日安定、B51元レーン、Windows/CMD1020、clarify訂正/branch inventoryは残る。STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信なし。
