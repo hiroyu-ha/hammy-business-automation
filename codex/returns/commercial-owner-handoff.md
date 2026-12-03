@@ -2369,3 +2369,17 @@ STOP・HOLD50維持。対外送信なし。判定変更/PASS格上げなし。
 照会文は送信していない。P210 cutoff不一致は訂正要・未解消で、HQ P248/Build P240でも訂正commitまたはscope・時刻付き権威原典を確認できない。STOP・HOLD50維持、対外送信なし、判定変更/PASS格上げなし。
 
 やりのこし: 3項目の原票取得・本部照合、P210の訂正根拠取得・訂正要否確定。
+
+## 巡回259 — 受け渡し依頼項目の現状
+
+開始時に自部門P258 `aae5829be2de1bd5988d54f7c10aa96eb238e427`、HQ P249 `28285cc8fdbb91464601ba2d751b668e539f3fbd`、Build P241 `efb45cda633536a79392cd2db6a52a8d7cfdcc1c`等を実測してfetch。HQ P249の`codex/returns/hq.md` blob `374360363709c3081a8f8ba1d569389428700d79`とBuild P241のFINAL-v2 blob `46442cd16c824822e10c8f651dfcf37a66002ed7`を実読した。HQ P249は商業P257の3 path/blobをGit文書として照合し、Build P241は商業P257を後続返却として記録、Build P240 cutoffはP256。商業P258は両文書のcutoff後なので、検証済み・集約済み扱いにしない。業務原票の検証とは区別する。
+
+| 未取得項目 | 必要原票 | 持ち主の役割・取得経路 | 本部照合点 | 現状 |
+|---|---|---|---|---|
+| 正規tracker/custodian | system-of-record登録ID、scope/schema、有効期間、custodian指定、ACL/責任台帳履歴 | tracker登録管理者、ACL・責任台帳管理者の承認済み非公開read-only | 登録ID、対象scope/期間、指定custodianと実権限 | 未取得・未照合 |
+| 実担当者 | scope/期間付きassignment、claim受諾event、根拠ID、変更・解除履歴 | assignment台帳/workflow管理者。正規tracker特定後にread-only | actor role、scope、受諾状態、根拠、有効期間 | 未取得・未照合 |
+| 公式最新照合日 | date field ID/定義、実施日/更新日の区分、timezone/scope、最新確定audit event ID・実施/記録時刻・actor role・結果 | field権限管理者とreconciliation/audit-log管理者。正規tracker特定後にread-only | field意味、timezone/scope、最新event、実施時刻と記録時刻の区別 | 未取得・未照合 |
+
+新たな原票・担当者回答・ACL記録は取得していない。候補Sheet・Git返却は上記原票の代替証拠にしない。P210 cutoff不一致は訂正要・未解消で、HQ P249/Build P241からも訂正commitやscope・時刻付き権威原典は確認できない。照会文は送信していない。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし。
+
+やりのこし: 3項目の原票取得・本部照合、P210の訂正根拠取得・訂正要否確定、商業P258の後続cutoff確認。
