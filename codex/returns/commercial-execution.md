@@ -2465,3 +2465,54 @@ tracker名・custodian名・実担当者名・最新照合日は原票未取得�
 - 正規tracker/custodian、実担当者、公式最新照合日の上記原票を権限ある持ち主からread-onlyで取得し、本部照合すること。照会文は未送信。
 - 構築206全体集約は後着で実読済み。次回はそれ以降の集約到着を実測して確認すること。P205全体集約f099も開始時先端の祖先として読了済み。
 - CORE巡回213は本部訂正とGit先端で完了SHAを確認したが、完了時刻の画面証跡は本環境では独立確認していない。
+
+## 巡回214 — HQ204・構築206/207のcutoffとCORE訂正
+
+### 開始時実測・fetch
+
+作業開始時に`git ls-remote https://github.com/hiroyu-ha/hammy-business-automation.git 'refs/heads/*'`を実行して全対象refを実測し、同じURLから全branchをfetchした。成功。開始時tip:
+
+| branch | SHA |
+|---|---|
+| `codex/build-out` | `239fa35868847f063bc266fb7518983b802c37fc` |
+| `codex/businesses-1-15-return` | `a34dcc877078d75cf4fdec71e226948cd6a2f3a2` |
+| `codex/businesses-16-50-return` | `79c1e872c134cead56ef98682ed9e55c8d2f628f` |
+| `codex/businesses-51-100-return` | `d7f02e20e789d60bdd1e1313d2b20df168cf86b0` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `codex/commercial-return` | `0705b2ad120559e16a5e8de8fcda5d840b510e4b` |
+| `codex/core-return` | `c2fe7ee20d86ff10cf7e25842d57420c8bfcfee6` |
+| `codex/hq-return` | `75095d834cc588503d24c60cf41ad832b0311297` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+
+Repo Git identity was set to `LPアトリエハマ <lpatorieham@gmail.com>`. Before this turn's first commit, `git log` showed HEAD author and committer matching that identity.
+
+### HQ204実読
+
+HQ `codex/hq-return@75095d834cc588503d24c60cf41ad832b0311297` is commit `Record patrol 204 independent verification`, parent `9e1d2efeaf6219058c7009c0bd8e7f3fdf6ca7c0`. I read `codex/returns/hq.md`, blob `de1f55202c30317914f67974731c641d5eb8094f`, through the full P204 section. HQ204's cutoff table lists the commercial P212 and CORE P213 documents; its verification is document/path/blob and Drive master/index reconciliation, not independent acquisition of the tracker, current assignment, official collation-date field/log, or commercial source records. HQ204's own section records that Build206 was not yet available at its cutoff; that historical statement is distinct from the later build ref measured below.
+
+### 構築206到着・207未着
+
+At start, build-out tip `239fa35868847f063bc266fb7518983b802c37fc` has subject `Record patrol 206 post-cutoff ref` and parent `5e8316332e5469bab9b886aa21deaa1ce1d1fb1f`. That parent is `Aggregate patrol 206 source returns`, parent `41e098d69fdc1c60be4af7020da104b20dce9903`. I read the P206 aggregation in `codex/returns/build-out/FINAL-v2.md`, blob `95e99c21b65a6fd8423349d75228ce378c92914e`, and the current post-cutoff-ref note in `FINAL-v2.md`, blob `645749691da8958414e2e22fa53d10aba2a56f5e`, plus `codex/sessions/registry.md`, blob `2b4a806ba796d69bb8df7f4650f95e3a4945bf26`.
+
+The P206 aggregate records HQ203 and commercial P212, and includes CORE P213 `e4a9e7e78c219b0c78ab05b4083b3f475e501dc6` as a document cutoff. HQ204's verification cutoff likewise includes CORE P213. This confirms document inclusion only; it does not independently prove the CORE chat completion timestamp or the underlying commercial originals. The latest build commit is still a P206 post-cutoff-ref note; no P207 aggregate heading/commit is present in the fetched latest tree. P207 is therefore unarrived/unread as of this measurement. Do not infer P207 content.
+
+### CORE P213の誤認訂正
+
+前回の別送文にあった「CORE巡回213は応答未着」という前提は誤認として訂正する。本部訂正ではCORE P213は2026-12-03 14:39:02完了、先端`e4a9e7e78c219b0c78ab05b4083b3f475e501dc6`。同SHAはHQ204とBuild206の文書cutoffにも記載されている。今回開始時のCORE tipは後続`c2fe7ee20d86ff10cf7e25842d57420c8bfcfee6`で、Git ancestry確認により`e4a9e7e…`がその祖先であることも確認した。完了時刻は本部提供値であり、画面をこの環境で独立観測したとは記録しない。過去の誤記は履歴として残し、本追記で訂正する。
+
+### tracker・実担当者・公式日付
+
+| 未取得項目 | 要る原票 | 持ち主の役割 | 取得経路・本部照合 | 状態 |
+|---|---|---|---|---|
+| 正規tracker/custodian | 責任/ACL台帳根拠行、正式tracker登録(locator/tab/field/log)、閲覧ACL | 責任/ACL台帳管理者、tracker登録管理者 | 非公開read-onlyで根拠行・登録・ACLを提示し、scope・locator・custodianを本部が照合 | 未取得 |
+| 実担当者 | scope・適用期間つき現行assignment、owner/claim欄、変更履歴 | 責任表管理者、または原票で確定するcustodian | 対象行と履歴をread-onlyで提示し、scope/期間/claim根拠を本部照合 | 未取得 |
+| 公式最新照合日 | 正規trackerの公式date fieldまたはreconciliation log（定義、値、timezone、記録時点） | 確定trackerのfield/log閲覧権限者 | tracker/logをread-only提示し、定義・timezone・最新値を本部照合 | 未取得 |
+
+tracker・custodian・実担当者・日付の実値は原票に届いておらず未取得。照会文は送信していない。STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信・応募・投稿・納品なし、job変更なし。
+
+### やりのこしたことは？
+
+- 上記3項目の原票を役割で示した持ち主からread-onlyで取得し、本部が照合すること。照会文は未送信。
+- 構築207の到着を次回の実測で確認すること。今回の最新build refはP206後着ref注記まで。
+- CORE P213の完了時刻は本部訂正に基づき記録したが、独立した画面証跡は未取得。
