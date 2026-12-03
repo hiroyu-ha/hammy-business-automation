@@ -774,3 +774,15 @@ HQ P212 `a76208d6e628b71cd451126d5769645b4ae0407b` とB16 P218 `7c1688c2bd8e2ba7
 後着P224/P222/P223（B51代替／商業／CORE）も実読した。いずれもHQ P212のcutoff後の文書であり、業務原票照合ではない。チェックリストの項目02・19=PASS、他18項目はfeat本体どおり、08 Not retrievedを維持。判定変更・PASS格上げなし。本体未編集。STOP/HOLD50維持。
 
 最終先端再測定でB1 `372816a39b366506c778560a89e7b46c04e104c2`への前進をSHA-onlyで観測したが、本文未読・巡回番号未確定のため同期対象外。P220完了本文の照合は次回扱い。
+
+## 巡回215同期確認（判定変更なし）
+
+照合元は`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、`acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`。本提案は項目02・19=PASS、他18項目は本体の現行判定どおり、08=Not retrievedを維持する。HQ P212、B1 P221/P222、B16 P219/P220、B51代替P224/P225、商業P222/P223、CORE P223の文書読了は、業務原票の独立照合ではない。判定変更・PASS格上げなし。本体は編集していない。P210 cutoff表の不一致は訂正commit/時点差原典が未取得のため未解消。Build P215・B1 P223・B16 P221・B51 P227・商業P224はその測定時点で未着・未読。HQ P213とCORE P224は作業中後着として別途実読。STOP/HOLD50維持。詳細なcommit/path/blob・未取得は[FINAL-v2巡回215](FINAL-v2.md)と[registry巡回215](../../sessions/registry.md)。
+
+### 巡回215後着同期追記（HQ P213・CORE P224）
+
+作業中後着HQ P213 (`codex/hq-return@7f880096fef1624b213b7ab5fd7378bf7d6fe547`, `codex/returns/hq.md` blob `65ee41f888e8a1da2f3b2a90a42093e97ce04625`) とCORE P224 (`codex/core-return@47d9eb4faf4471d1269a393cddbf7fe49da5a421`, `codex/returns/core.md` blob `03737d8efa2d00aadca1b649d512e5032319fced`)を実読した。文書/Git参照の検証記録であり、業務原票・Windows原票の新規確認ではない。feat本体 `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`に同期した判定を維持し、02/19=PASS、他18項目は現行本体どおり、08=Not retrieved。判定変更・PASS格上げなし。本体未編集。P210 cutoff不一致はHQ P213でも未解消。STOP/HOLD50維持。
+
+### 巡回215後着同期追記（B51代替P226）
+
+B51–100代替P226 `codex/businesses-51-100-return@3787623789428a0e0482e6485c41e4d2ab9d979d` の `codex/returns/businesses-51-100-patrol226.md` blob `c0bcb9fca38ee919d23a3f8ae37a544ba48cc2a3`を実読。P225参照とHQ P213の文書照合が記載される一方、個別原票・owner/claim・元レーンは未取得。判定は項目02/19=PASS、他はfeat本体どおり、08=Not retrievedから変更しない。PASS格上げなし、本体未編集、HOLD50維持。

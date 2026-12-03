@@ -1266,3 +1266,23 @@ peekのAPIは各IDのlatest run/resultしか返さず、next timeが過ぎたact
 | `6b05900f418481918dd2d08bec65ef5a` | active / hourly :45 | `e96a669b-b6bc-8332-94c4-c0218ac96b7b` | 15:45 / 15:45:49 / 15:49:22 | yes / completed / unknown |
 
 管理画面metadata上はactive 6、finished/disabled 1。delivery receipt、全run履歴、settings audit、recipient側の受領/適用/拒否、stable business ID/idempotency keyと適用ログによる独立重複照合は未取得。completedを配送成功と読み替えず、重複なしとも判断しない。次回の閉鎖情報源は各jobの管理画面Run history / Delivery detailと設定監査画面、recipient側のreceipt/applied-event log。設定変更等は行っていない。
+
+## 巡回215 read-only再確認（2026-12-03 16:52 JST頃）
+
+既存7 IDのみを個別read-only peek。jobの作成・変更・改名・再有効化・実行・再送なし。Cadenceは管理画面metadataの表示を要約。時刻はAsia/Tokyo。
+
+| exact job ID | 状態 / 周期 | latest run ID — scheduled / started / completed | result ID / status | delivery |
+|---|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | active / 毎日09:00・15:00・21:00 | `7ddb5849-c564-832f-ac70-493cdbe8c621` — 15:00 / 15:02:48 / 15:06:30 | 一致 / completed | unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | active / hourly | `23b7ac37-af3c-832e-9ec6-0ed1fc5918e3` — 16:09:49 / 16:05:39 / 16:11:41 | 一致 / completed | unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | finished・disabled / 終了済み | `5159a553-8018-8332-a65a-06faa58a1a75` — 11/30 23:00 / 23:01:48 / 23:07:57 | 一致 / completed | unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | active / 毎日09:30・15:30・21:30 | `f4e8dd2f-7184-8324-9981-06418a0f8baa` — 15:30 / 15:29:00 / 15:33:45 | 一致 / completed | unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | active / 毎日08:00 | `83e1c0da-3b30-8323-96d5-9457fea27f4b` — 12/03 08:00 / 07:59:31 / 08:04:05 | 一致 / completed | unknown |
+| `6b05ba93e590819189c44d2e0b766710` | active / 毎日09:00・15:00・21:00 | `1c1eaebe-feb4-8329-bd72-76d97eeae690` — 15:00 / 14:59:11 / 15:02:19 | 一致 / completed | unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | active / hourly :45 | `fd7d6f2a-48d8-8329-8c2b-bd188aa99268` — 16:45 / 16:49:05 / 未完了（in_progress） | 不一致。latest resultは旧run `e96a669b-b6bc-8332-94c4-c0218ac96b7b`（15:45 run） | unknown |
+
+この時点の管理metadataはactive 6、finished/disabled 1。6件はlatest run/result ID一致でcompleted、hourly :45 jobは最新runがin_progressで完了時刻なし、latest resultは前runのまま。result metadataの有無はrecipientへの配送receipt・受領・適用を証明しない。deliveryは全件unknown。独立した重複の有無も未確認。
+
+**まだ足りないもの:** 各jobの管理画面Run history（全run ID/予定時刻/開始/終了/status/result ID）、Delivery detail（recipient・message/receipt ID・送信結果・受領/拒否時刻）、Settings audit（周期/宛先/設定のbefore-after・変更者・時刻）、宛先側の受領/適用/拒否event logとstable business/idempotency key。これらを管理者がread-onlyで取得し、runとreceipt/recipient eventを同じ識別子で照合する必要がある。latest summaryから未掲載の過去runや重複なしを推測しない。
+
+操作なし。jobは新設・変更・再有効化・改名・手動実行・再送していない。受信側証跡が揃うまでdeliveryと重複は未確認。

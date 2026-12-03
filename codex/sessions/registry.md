@@ -2285,3 +2285,47 @@ feat本体 `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`を基準に同期。02/19 
 ### 読了cutoff後の先端観測（2026-12-03 16:45 JST）
 
 最終確認の`git ls-remote`ではbuild-out `4a24cbb2dc69e5e60947ff65e42b0f90571e37e4`、HQ `a76208d6e628b71cd451126d5769645b4ae0407b`、B1 `372816a39b366506c778560a89e7b46c04e104c2`、B16 `7c1688c2bd8e2ba72d753afe755b1ae7dae64dde`、B51代替`91e278a23b42ae277b12d2c29e8d22a305f1f322`、商業`c1cf18160dc603eaec5c6e033fd3d0a9f3132a52`、CORE `1ece8b71cc7b12aed6befc3b88cfc13ebaf29004`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`を観測。B1は実読済みP220 `17c7fdaf20ad97594cf8d4dacc19a0f83fdcec3b`から前進したが、この最終測定ではSHAのみで本文・巡回番号未読のため今回対象へ含めない。P220完了本文照合は本部指定どおり次回扱いを維持。各後着の実読cutoffおよびP212検証範囲は上記記録どおり。
+
+## 巡回215 source registry（2026-12-03 JST）
+
+### 巡回214完了本文と先端
+
+本部報告P214完了SHA `c1bbeaecbb9bcbc9faaa0127f1768e2f7a86f01f`は開始時の`ls-remote` build-out tipと一致。commit subject `Aggregate patrol 214 HQ and department returns`、parent `4a24cbb2dc69e5e60947ff65e42b0f90571e37e`。P214本文の変更先5件（FINAL-v2、checklist-proposal、jobs-dossier、registry、stability-ledger）を照合した。
+
+### 実読ref / path / blob
+
+開始時`git ls-remote origin`後の全branch fetchは成功。HQ P212、B1 P221、B16 P219、B51代替P224、Commercial P222、CORE P223を開始cutoff資料として読了。B51 P225は開始時すでに検出され実読。再測定でCommercial P223、最終再測定でB1 P222とB16 P220が後着し、各本文をfetch・実読した。
+
+| Source | Commit | Path — blob SHA | 読了内容・cutoff |
+|---|---|---|---|
+| HQ P212 | `a76208d6e628b71cd451126d5769645b4ae0407b` | `codex/returns/hq.md` — `73f1e64c95e6e8fbe3968a9a6b7d7ba7bbb16b0e` | 読了。P210 cutoff表不一致は未解消。HQ P213未着/未読。|
+| B1 P221 | `372816a39b366506c778560a89e7b46c04e104c2` | `codex/returns/businesses-1-15.md` — `f42ed5afb04cac6832368b843195e557110ea308` | 読了。P220完了本文/先端の一致をこの返却が記録。|
+| B1 P222 | `f20995a35c9ccf6e7a6f7a65a5295877ce15dd8b` | `codex/returns/businesses-1-15.md` — `c6445918a23f3673ccb731171f5cb753a8bccce0` | 作業中後着・実読。P221完了本文/先端およびHQ P212/Build P213/P214文書参照を記録。B04/B06・owner/claim・item08原票等は未取得。HQ P212 cutoff後。|
+| B16 P219 | `ac4c54f2059bf09e2ea20d56f7779ef7b1514486` | `codex/returns/businesses-16-50.md` — `38d735cc61450214f59da6fc8bb2fe1ef57d88c9` | 読了。B20/B35/B44/B41/B45の現row/key・owner/claim・業務原票未取得。|
+| B16 P220 | `210fd1c9a4bd1a8410b11a5ea89a9bf85f8c0e92` | `codex/returns/businesses-16-50.md` — `6ea62cca334202c3f43cd335e7a08480db052c5e` | 作業中後着・実読。P219とHQ P212/Build P214を文書cutoffとして点検し、特別5件原票の未取得を維持。HQ P212 cutoff後。|
+| B51–100 alternative P224 | `91e278a23b42ae277b12d2c29e8d22a305f1f322` | `codex/returns/businesses-51-100-patrol224.md` — `0bd6e783a80aaa78d3bb93fb264bb85985fd29b5` | 読了。元レーンref/本文・業務原票・owner/claim未取得。|
+| B51–100 alternative P225 | `646e83d54adbd79465597197c51760e073b9636b` | `codex/returns/businesses-51-100-patrol225.md` — `9a6444403fbc0bbaf9faf8d388a00362d4a26c55` | 開始時後着として実読。P224参照を記録、原票未取得・HOLD50維持。HQ P212 cutoff後。|
+| Commercial P222 | `c1cf18160dc603eaec5c6e033fd3d0a9f3132a52` | `codex/returns/commercial-execution.md` — `4763553e4852e23e2973bc68d61cd6eed5ce7614`; `codex/returns/commercial-owner-handoff.md` — `95f92ca7a0d8df7685713000cbd2f47d58d6b180`; `divisions/commercial-execution.md` — `8363713c6379a6178a663083cee350868ffceb81` | 読了。tracker名/所在、owner/custodian、最新照合日未取得。|
+| Commercial P223 | `b4f973665573fe50aedfe8fb20c8b642e5d928b7` | `codex/returns/commercial-execution.md` — `292c83ce3f98ec68291bcb0287910f751824b957`; `codex/returns/commercial-owner-handoff.md` — `a2e7290a022e61a2b7399a1db9dd441311c812f2`; `divisions/commercial-execution.md` — `08b267954a982d6fa5067d65de12d53b6881dea4` | 作業中後着・実読。P222完了参照、HQ P212/Build P214文書照合。tracker/owner/公式日未取得。HQ P212 cutoff後。|
+| CORE P223 | `1ece8b71cc7b12aed6befc3b88cfc13ebaf29004` | `codex/returns/core.md` — `fe1fa78745293f4fa94129173de94b2557c76717` | 読了。Windows原票11群未取得、CMD1020 BLOCKED、P210不一致未解消。|
+
+HQ P212のcutoff後に到着した部門返却は、HQ検証済みとは登録していない。P210 cutoff表不一致は訂正commit/時点差原典がなく未解消。
+
+### 未着・job・checklist
+
+途中の測定で未着だったHQ P213とCORE P224は、後着後にfetch・実読し、別cutoffで登録した（下記追補）。最終実読cutoffで未着・未読はBuild P215、B1 P223、B16 P221、B51代替P227、Commercial P224。既存7 jobの16:52 JST頃のread-only観測は`jobs-dossier.md`巡回215に記録。6 runはcompleted/result ID一致、1 runはin_progressでlatest resultは旧run。delivery receipt、全履歴、設定監査、recipient側event/重複照合は未取得。日次台帳は同日の実測追記のみで7日安定と認定しない。feat基準`7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、項目02/19 PASS・他は本体どおり、08 Not retrieved。判定変更/PASS格上げなし。本体未編集。STOP/HOLD50維持。job操作・外部送信なし。
+
+### 作業中後着 — HQ P213 / CORE P224
+
+最終再測定での前進を検知後、fetchして本文を実読。開始cutoffの未着とは分ける。
+
+| Source | Commit | Path — blob SHA | 読了範囲 / 留保 |
+|---|---|---|---|
+| HQ P213 | `7f880096fef1624b213b7ab5fd7378bf7d6fe547` | `codex/returns/hq.md` — `65ee41f888e8a1da2f3b2a90a42093e97ce04625` | P212完了本文/先端とBuild P214/部門文書参照の独立照合を記録。P210 cutoff不一致未解消。文書照合のみ。|
+| CORE P224 | `47d9eb4faf4471d1269a393cddbf7fe49da5a421` | `codex/returns/core.md` — `03737d8efa2d00aadca1b649d512e5032319fced` | P223完了本文/先端、HQ P212/Build P214参照を記録。Windows原票11群、CMD1020その他の業務原票は未取得。|
+
+HQ P213とCORE P224は開始cutoff後の後着として記録し、開始時の実読cutoffへ遡及させない。最新再測定時点で未着・未読はBuild P215、B1 P223、B16 P221、B51代替P226、commercial P224。
+
+### 作業中後着 — B51–100代替P226
+
+最終再測定で前進したB51代替P226をfetchし、最小要旨全文を読了。commit `3787623789428a0e0482e6485c41e4d2ab9d979d`（parent `646e83d54adbd79465597197c51760e073b9636b`、subject `Add minimal patrol 226 return`）、path `codex/returns/businesses-51-100-patrol226.md`、blob `c0bcb9fca38ee919d23a3f8ae37a544ba48cc2a3`。P225完了本文/先端とHQ P213参照を返却内で確認したとの記録。構築P215はこの返却時点でも未着。B63/B86/B96/B97/B73、item08全50件、現owner/claim、元レーン・業務原票は未取得。HOLD50維持。P226はHQの文書参照確認を記録した文書であり、新たな原票独立検証とは扱わない。最終cutoff時点で未着・未読はBuild P215、B1 P223、B16 P221、B51代替P227、Commercial P224。

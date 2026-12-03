@@ -1162,3 +1162,14 @@ clock実測は2026-12-03 06:26 UTC（JST 15:26）。既存7 IDをread-only peek�
 - **Recovery:** not independently checked in OS/FLEET or settings audit sources during this peek; no recovery event is claimed.
 - **Boundaries:** no job created, re-enabled, renamed, changed, manually run, or resent. STOP/HOLD50 retained; no external transmission.
 - **Stability:** same calendar day as earlier entries. This remains one observed day, not seven consecutive days. No backfill or future prefill.
+
+## Day 1 refresh — 2026-12-03 JST, as of approximately 16:52
+
+- **Source/input:** the same seven exact existing job IDs in `codex/returns/build-out/jobs-dossier.md`巡回215; seven individual read-only metadata peeks. No job configuration or execution action was submitted.
+- **State by ID:** six IDs returned active; the November intensive returned finished/disabled. Exact IDs and cadences are in the referenced dossier entry.
+- **Firing/result:** six latest-run records had result IDs matching run IDs and returned `completed`. The hourly :45 job `6b05900f418481918dd2d08bec65ef5a` instead returned latest run `fd7d6f2a-48d8-8329-8c2b-bd188aa99268` (scheduled 16:45, started 16:49:05 JST) as `in_progress`, with no completion time. Its latest result still refers to older run `e96a669b-b6bc-8332-94c4-c0218ac96b7b`; the run/result IDs therefore do not match at this observation. The disabled job's latest run remains 11/30.
+- **Result collection/delivery:** latest metadata was returned for six completed runs; this does not establish recipient delivery or acceptance. Delivery remains `unknown` for all seven; no delivery receipt, recipient acceptance/application/rejection was obtained.
+- **Duplicates:** independently unverified. Recipient-side stable business ID/idempotency key and applied-event evidence are still needed; do not infer no duplicates.
+- **Recovery:** no recovery event independently verified; settings audit and OS/FLEET evidence were not obtained in this peek.
+- **Boundary:** no job created, changed, renamed, re-enabled, manually run, or resent. STOP/HOLD50 retained; no external transmission.
+- **Stability:** this is a refresh on the same date, not a second day. Seven consecutive observed days are not established. No backfill or future prefill.
