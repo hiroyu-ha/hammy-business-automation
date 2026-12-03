@@ -3183,3 +3183,19 @@ P256読了後のref再測定ではBuild/HQ/B1/B16/商業/featは開始時tipか�
 開始cutoff後のref再測定ではBuild/HQ/B1/B16/商業/CORE/featは不変。B51代替はP287から`ae2bbd9b83d2ba1e8f69dd5f51d2703f34dc391f`へ前進。SHA-only・本文未読・未検証・本cutoff外として記録し、番号/完了状態を推定しない。HQ P265/B1 P274のGit文書存在は実測済みだが、ネイティブタスク画面の完了状態は独立確認していない。P210訂正要・未解消、clarify項目4未解消、判定変更0/PASS格上げ0、STOP/HOLD50維持。jobの管理面実測なし。対外送信なし。
 
 P257集約push後のref再測定で事業16–50 `f8241cd5d38d58004dd6f3e8af7b25c3668833f7`、商業 `7640db351ca63d1945de846dbba47ad8a0379944`、CORE `43ae6547d8ab4db2700abf97fa65f567e5bc2cfe`への前進をSHA-onlyで観測。本文/path/blob未読・未検証、P257 cutoff外として次cutoffに回す。HQ/B1/B51代替/featは直前実測から不変。詳細は[`patrol-257.md`](../returns/build-out/patrol-257.md)。
+
+## 巡回258 source registry（2026-12-04 JST）
+
+開始Build先端`81e8a0ce61df4ecf659abee521127f35782d335a`はP257完了SHAと一致。各refの開始時実測SHAからfetchして本文/path/blobを照合した。cutoffと未取得の閉じる情報源は[patrol-258.md](../returns/build-out/patrol-258.md)。
+
+| lane | 開始時tip / parent | 実読path — blob SHA | 範囲・留保 |
+|---|---|---|---|
+| HQ P266 | `1666a6df017bde1b3dec499839141f1056876f1f` / P265 `46465fba4fb8fe4217b759a35a9c583d15b3662a` | `codex/returns/hq.md` — `abc91f9f963401d8a87659f5dc84926f1751f750` | Build P256/P257等の文書cutoff照合。原票の独立検証ではない。 |
+| 事業1–15 P275 | `ed85d7b41a7d92adfcb1825f050b3bd8989bfe98` / P274 `9b9b94186ed07485477222ec05f66d15446da39f` | `codex/returns/businesses-1-15.md` — `01f32fab1c2b19ca632e14d0a3a1eab4ce769972` | 本文読了。業務原票/owner/claim/receipt/QA未取得。 |
+| 事業16–50 P271 | `7f1754fe1720930902603e79d7151d9f8a70ccc1` / P270 `f8241cd5d38d58004dd6f3e8af7b25c3668833f7` | `codex/returns/businesses-16-50.md` — `748a0d1a2827aa155091c7a44693a1d72bf6ca5b` | 本文読了。35事業原票・現owner/claim未取得。 |
+| 事業51–100代替P289 | `3ff1fd8e445a3f773fbe8f247c18cde273780672` / P288 `ae2bbd9b83d2ba1e8f69dd5f51d2703f34dc391f` | `codex/returns/businesses-51-100-patrol289.md` — `7b9a7e562c86f1db1b874a60a5837d863ea4ffcb` | 17行読了。通常名元レーンとは別。 |
+| 商業P274 | `7640db351ca63d1945de846dbba47ad8a0379944` / P273 `628fbc130f2015241f2f90974f3a1e691142b9af` | execution `e7a693ab22d387bb50fd0e11cbf03c59b59de549`; owner handoff `4187b275275512b62e89fb1f6303764a8bbff629`; division `9d6e0f4201a81d6578d47c5475559f1133b3af98` | 3文書読了。tracker正規所在/claim/最新照合日未取得。 |
+| CORE P280 | `43ae6547d8ab4db2700abf97fa65f567e5bc2cfe` / P279 `8e183fdbcf25b60e2a4aa4aae85cfdf28bc75208` | `codex/returns/core.md` — `a99f8d9f9f221b1e0ca4629b976061547ce0fa89` | 本文読了。Windows11群/CMD1020 ACK未取得、BLOCKED。 |
+| checklist | `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | `acceptance/checklist-20.md` — `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` | 判定参照のみ、本体未編集。 |
+
+読了後の再測定でB51代替refはP289から`b66e31d23add80717e43cfdc6a7e76bb9f4b4b6c`へ進んだ。SHA-only、本文未読・未検証・本cutoff外として記録し、番号を推定しない。その他の開始時refは不変。P210訂正要・未解消、clarify項目4未解消、判定変更0/PASS格上げ0、STOP/HOLD50維持。job状態の新規測定なし。

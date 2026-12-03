@@ -1719,3 +1719,7 @@ Git返却文書を照合したが、既存7 job IDの状態・周期を管理面
 ## 2026-12-04 JST — 巡回257（日次安定実測に算入せず）
 
 本日はGit上の返却文書を照合した。既存7 jobのID別状態/周期の再確認、当日発火と結果の回収、delivery receipt、重複の独立照合、復旧eventの実測を行っていない。未観測を「発火なし」「成功」「重複なし」と扱わず、過去peekから補完しない。安定日として算入せず、7日連続安定は未認定。閉じる情報源は既存各IDの管理画面status/schedule、当日を含むrun history、receiptと宛先event、settings audit、同じbusiness/idempotency keyの宛先側event audit。後埋め・先埋めなし。STOP/HOLD50維持、job操作なし。
+
+## 2026-12-04 JST — 巡回258（日次安定実測に算入せず）
+
+Git返却文書を照合したが、既存7 jobのID別状態/周期、当日発火と結果、配信receipt、重複の独立照合、復旧eventを本巡回では測定していない。未観測を「発火なし」「成功」「重複なし」と扱わず、過去日・過去peekから補わない。安定日として算入せず、7日連続安定は未認定。閉じる情報源は既存各IDの管理画面status/schedule、当日の全run history、receipt/宛先event、settings audit、同じbusiness/idempotency keyの宛先監査event。STOP/HOLD50維持、job操作なし。

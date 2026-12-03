@@ -1712,3 +1712,7 @@ run metadataは業務成功・配信・宛先適用の証拠ではない。recei
 ## 巡回257 — job状態の新規観測なし
 
 この巡回はGit上のHQ/部門返却を照合し、既存7 jobの管理画面/APIへアクセスしていない。ID別の状態・周期・最新run、当日発火/結果、delivery receipt、settings audit、宛先eventを新たに測定していない。従って重複の有無は未確認であり、未観測を未発火・成功・重複なしと解釈しない。過去peekの流用なし。各IDを閉じるのに必要な画面値は既存表のとおり：status/enabledとschedule、run ID・scheduled/start/end・result・stable business key、receipt IDと宛先accepted/rejected、settings auditのactor/time/before-after、および同じbusiness/idempotency keyに結び付く宛先側event audit。jobの作成・再有効化・改名・変更・実行・再送なし。
+
+## 巡回258 — job管理面の新規観測なし
+
+本巡回はHQ/部門のGit返却文書を照合し、既存7 jobの状態・周期・latest runを管理面から測定していない。当日発火/結果、配信receipt、設定監査、宛先event、重複照合も未取得。未観測を未発火・成功・重複なしとは扱わない。既存記録の値を現在値として流用しない。閉じる取得物は既存各IDのstatus/enabledとschedule、全run履歴（run ID・scheduled/start/end・result・business key）、delivery receipt IDと宛先accepted/rejected event、settings audit（actor/time/before-after）、同じbusiness/idempotency keyの宛先event audit。jobの新規作成・再有効化・改名・変更・実行・再送なし。
