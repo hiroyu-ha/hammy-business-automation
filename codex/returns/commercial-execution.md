@@ -4103,3 +4103,32 @@ STOP・HOLD50維持。対外送信・照会送信・応募・投稿・納品な�
 - Build228の到着後、本文・path/blob・商業cutoffを実読する。
 - 正規tracker/custodian、実担当者、公式最新照合日の原票を各持ち主の役割から取得し、本部が照合する。
 - P210 cutoff不一致の訂正commitまたは独立時点差原典を取得し、訂正要否を根拠付きで確定する。
+
+## 巡回245 — tracker原票の到達範囲・未取得区分
+
+### 巡回244完了先端の照合
+
+巡回244の本部報告SHA `d25bda61cd2a3283e1845c9f3ae76b2aa0ea1f2c` は開始時の`git ls-remote`、fetch後HEAD、commit objectと一致した。parentはP243 `70c9b69085abec468661c747910c6bc4d46b3769`、subject `Record patrol 244 HQ and build cutoffs`。P244返却treeの3 blobはexecution `6b215860fd9efafa164018bf30aeb7280198c876`、handoff `eb372ee1790f10f3b0a3c515990ba899b61daba3`、division `ea6691d21b50039b7217713585cdca0b655463b4`。本部提示完了時刻20:49:28 JSTとGit commit時刻20:48:54 JSTを区別する。
+
+### Drive原票への read-only 到達確認
+
+Google Drive検索で「事業進捗ダッシュボード」というnative Google Sheetを特定し、ファイルmetadata（modified `2026-12-03T07:50:56.821Z`）と7タブの構造を取得した。列見出しの確認対象は`事業別進捗!A1:AA1`、`入力!A2:BD2`、`本人の行為待ち!A1:Z1`、`節目カレンダー!A1:Z1`、`数字の控え!A1:Z1`。値・行番号・案件固有情報は公開返却へ転記していない。`事業別進捗`の列見出しにある`最終更新`・週次列と、`数字の控え`の`測定日`は確認したが、これらは公式照合日と定義されていない。`入力`にも公式照合日・custodian・実担当者を示す専用列は確認できなかった。Drive上の変更時刻、自由記述にある日付、週次snapshotから公式最新照合日を推定しない。
+
+`照合`語の検索範囲は`事業別進捗!A1:AB1000`、`入力!A1:BB890`・`入力!A891:BB1065`、`本人の行為待ち!A1:Z1000`、`節目カレンダー!A1:Z1000`、`数字の控え!A1:Z1000`、`使い方・設定!A1:Z1000`。自由記述の一致は確認したが、公式・最新照合日を定義する列/記録は特定できず、内容や値は返却に転記しない。
+
+Drive上の商業マスターv35も文書metadata上の更新時刻`2026-12-03T11:57:00.754Z`を確認し、tracker/owner/照合日を対象に記載を検索したが、公式最新照合日をfield定義と確定eventに結びつける原票は確認できなかった。したがって対象シート候補への閲覧経路は到達したが、正規system-of-record登録・custodianと、現在の実担当assignment/claimを示す原票は未取得。Driveファイル所有権/更新者は業務上のcustodianや担当claimを証明しない。公式最新照合日は未取得のまま。今回のSheet内容は公開repoに記録していない。
+
+| 未取得項目 | 残る原票 | 持ち主の役割・取得経路 | 本部照合 |
+|---|---|---|---|
+| 正規tracker/custodian | system-of-record登録（ID、scope、適用期間、tab/schema）と有効custodian/権限記録 | tracker登録管理者およびACL/責任台帳管理者から承認済み非公開read-onlyで取得 | 候補Sheetが正規記録か、登録・期間・scope・custodian権限が一致するか。|
+| 実担当者 | 対象期間/scope付きassignment、owner/claim受諾、根拠記録ID、変更・引継ぎ履歴 | assignment台帳管理者から承認済み非公開read-onlyで取得 | 最新の有効claimと根拠・期間・scopeの一致。候補Sheetの編集権限で代用しない。|
+| 公式最新照合日 | field定義/ID/timezone/scopeおよび最新reconciliation/audit event（実施時刻、記録時刻、actor role） | tracker field閲覧権限者とreconciliation/audit-log管理者から承認済み非公開read-onlyで取得 | 実施日と更新日時、timezone、対象scope内の最終確定eventを照合。|
+
+P210 cutoff表は**訂正要・未解消**のまま。今回のDrive/返却文書確認から訂正commit、独立時点差原典、訂正要否の確定証跡は得られていない。照会文の送信、対外送信、応募、投稿、納品、判定変更・PASS格上げ、job/設定変更は行っていない。STOP・HOLD50を維持する。
+
+### やりのこしたことは？
+
+- 正規tracker登録・custodianの原票を役割保有者から取得し、本部がscope・期間・権限を照合する。
+- 現在の実担当assignment/claim原票を取得して本部照合する。
+- 公式最新照合日をfield definitionとreconciliation/audit eventで取得・検証する。Drive更新日時や自由記述の日付は代用しない。
+- P210 cutoff不一致を解く訂正commitまたは独立時点差原典を取得し、訂正要否を確定する。

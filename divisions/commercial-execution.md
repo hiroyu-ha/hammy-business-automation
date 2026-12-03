@@ -10,6 +10,15 @@
 
 STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。未取得は推測で埋めない。モデル・設定・定期job変更なし。
 
+## 巡回245 — tracker原票への到達確認（2026-12-03 JST）
+
+- 巡回244完了先端`d25bda61cd2a3283e1845c9f3ae76b2aa0ea1f2c`を開始時`ls-remote`・fetch後HEAD・commitで照合。返却3文書のP244 blobはexecution `6b215860fd9efafa164018bf30aeb7280198c876`、handoff `eb372ee1790f10f3b0a3c515990ba899b61daba3`、division `ea6691d21b50039b7217713585cdca0b655463b4`。
+- Google Driveで「事業進捗ダッシュボード」Sheetのmetadataとタブ/列見出しをread-only確認（対象range・検索語はcommercial-executionの巡回245節）。`最終更新`、週次snapshot、`測定日`は公式照合日と立証されず、正規custodian・現担当assignmentの専用列も確認できなかった。自由記述の日付は公式/latestと紐づかず、外部Sheetの値・案件情報は返却へ転記していない。
+- Sheet候補は特定したが、正規system-of-record登録・custodian、実担当claim、公式最新照合日は未取得。要る原票・持ち主役割・取得経路・本部照合はcommercial-executionの巡回245節に記録。照会文は送信していない。
+- P210 cutoff不一致は訂正要・未解消。訂正commit、独立時点差原典、訂正要否の証跡は未取得。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job・設定変更なし。
+
 Status as of 2026-12-01, with evidence. No customer data is stored in this
 public repository; case-level detail stays in the private source systems.
 
