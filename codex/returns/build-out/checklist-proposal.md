@@ -799,3 +799,18 @@ feat本体 `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` の `acceptance/checklist-
 
 
 P217実読cutoff後のref前進: B16 `cae1ec8f9ea2f8d5ab4c19c5be0e6b4cb5d52539`、B51代替 `b588670f899923443f0c7c1637c7e7c5a0345da6`、CORE `e4a95889bc668fd506a2ebf9acf3a62c244bee84`。SHA-only観測で本文・blob未読のため本提案には判定反映なし。
+
+
+## 巡回218同期確認
+
+照合元は`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、`acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`。02/19=PASS、他18項目は本体現行判定どおり（08=Not retrieved）。HQ P214・B1 P225・B16 P222・B51代替P229・商業P226・CORE P227の実読は文書/Git参照に限り、業務原票照合による判定変更ではない。判定変更・PASS格上げなし。本体未編集。P210 cutoff表の不一致は訂正原典なしで未解消。
+
+### P218作業中の後着同期（判定維持）
+
+HQ P215 `b24582b9c8e3846aca81f73c9eac66405d6041a4`（`codex/returns/hq.md` blob `0d9396d3667a5076628cfcef58f1fbe05a98267a`）が初回cutoff後に到着し、本文を実読。Build P217および当時の部門文書のGit/path/blob照合であり、業務原票検証ではない。続いてB1 P226追補 `c843a7409d5e7b4a3623d2e2abc12349fac16a86`（blob `5580d00a24c182545a10a5f41c15328238004ff7`）、B16 P223 `04fee190ebd9768f58389c12e84811b8cd016eb3`（blob `7082c9a1eb9325f247bf55c844b168b428d5a597`）、B51代替P230 `03800e055d46fa9006d462b9648b4c0a378397da`（blob `d441e15bb7872479386082aca24e4bfd5d2b31c8`）も後着後に実読した。HQ P215のcutoffはそれぞれB1 P225、B16 P222、B51代替P229までであり、これら後着の新tipはHQ検証済みとは扱わない。商業P226・CORE P227は後着再測定でも不変。
+
+同期判定はfeat本体`7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、`acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`どおり。02/19=PASS、他18項目は現行本体どおり、08=Not retrieved。変更・PASS格上げなし。本体未編集。P210 cutoff表不一致は訂正commit/時点差原典がなく未解消。STOP/HOLD50維持。
+
+### 後着再同期（商業P227・CORE P228）
+
+商業P227 `45ff6d848fbe97bb54ce134f4817463b4e91ddd6`（3返却文書）とCORE P228 `10f3d24427572a2ec9ec2c9d3131b085777811f0`を後着後に実読。HQ P215の文書cutoff後の返却であり、原票の独立照合ではない。feat本体`7c5bc3676093a65d7c60865734f8ca683a3f5dc5`の項目02/19=PASS、他18項目は現行判定どおり（08=Not retrieved）を維持し、判定変更・PASS格上げなし。本体未編集。P210 cutoff表の不一致は未解消。STOP/HOLD50維持。

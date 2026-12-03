@@ -1326,3 +1326,22 @@ active 6、finished/disabled 1。巡回216の17:11観測ではhourly job `add19f
 **まだ足りないもの:** 全run履歴、delivery detail/receipt・message ID、recipient受領/適用/拒否ログ、settings audit、stable business ID/idempotency keyに基づく独立重複照合。閉じる情報源は各IDの管理画面Run history、Delivery detail、Settings/audit画面と、宛先側の権威event/audit。status unknownを成功・重複なしと扱わない。
 
 ジョブの変更・作成・再有効化・改名・手動実行・再送なし。STOP/HOLD50維持。
+
+
+## 巡回218 read-only再確認（2026-12-03 17:33 JST頃）
+
+既存7 exact IDを個別read-only peekした。管理metadata上6件active、1件finished/disabled。7件すべてlatest run/result ID一致・status completed。delivery statusは全件unknown。job変更・新設・再有効化・改名・手動実行・再送はしていない。
+
+| exact ID | status / cadence | latest run — scheduled / started / completed JST | result match / delivery |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | active / 日次09:00・15:00・21:00 | `7ddb5849-c564-832f-ac70-493cdbe8c621` — 15:00 / 15:02:48 / 15:06:30 | yes, completed / unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | active / 毎時 | `add19fb8-7898-8325-ac1b-dbdc15d421af` — 17:09:49 / 17:16:51 / 17:22:26 | yes, completed / unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | finished・disabled / 11/30終了 | `5159a553-8018-8332-a65a-06faa58a1a75` — 11/30 23:00 / 23:01:48 / 23:07:57 | yes, completed / unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | active / 日次09:30・15:30・21:30 | `f4e8dd2f-7184-8324-9981-06418a0f8baa` — 15:30 / 15:29 / 15:33:45 | yes, completed / unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | active / 日次08:00 | `83e1c0da-3b30-8323-96d5-9457fea27f4b` — 12/03 08:00 / 07:59:31 / 08:04:05 | yes, completed / unknown |
+| `6b05ba93e590819189c44d2e0b766710` | active / 日次09:00・15:00・21:00 | `1c1eaebe-feb4-8329-bd72-76d97eeae690` — 15:00 / 14:59:11 / 15:02:19 | yes, completed / unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | active / 毎時45分 | `fd7d6f2a-48d8-8329-8c2b-bd188aa99268` — 16:45 / 16:49:05 / 16:52:19 | yes, completed / unknown |
+
+前回（P217の17:23頃）in_progressだった`add19fb8-7898-8325-ac1b-dbdc15d421af`は、今回もcompleted・result ID一致。metadata上の終了は17:22:26 JST。配送receipt・宛先受領/適用/拒否ログ・全run履歴・settings audit・stable business ID/idempotency keyによる独立重複照合は未取得。completedを配送成功/重複なしと解釈しない。閉鎖には各job管理画面Run history全件、Delivery detail (recipient/status/receipt ID)、Settings audit (before/after/actor/time)、宛先側の対応event/auditが必要。
+
+STOP/HOLD50維持。ジョブ操作なし。
