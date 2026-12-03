@@ -4342,3 +4342,64 @@ Driveの取得経路を確認したが、5件のcurrent row/key・named owner/cl
 ### push後のref再観測（SHA-only）
 
 push後の`git ls-remote`でHQ `714ea2ab376330ab2f8a2a699914ca995062eb6e`、構築 `2c0e31bef39a15facac33dc1d69c0c716bb666d1`、自部門 `26534c8ab1298271ef3ed262207282c477ac2aa0`を観測。HQ/構築の新tipはfetch・本文未読であり、巡回・内容・P216への適用可否を推測しない。今回実読したHQ208 `c905efad…`・構築211 `cebd51e…`とは観測時点を分ける。
+
+## 巡回217 — HQ209・構築212反映と特別5件の原票経路継続（2026-12-03 JST）
+
+### 開始時実測・fetch・署名
+
+指定repositoryへ`git ls-remote --heads`とHEADを実行してrefを実測後、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`でfetchした。成功。開始cutoff:
+
+| ref | 開始時tip |
+|---|---|
+| `HEAD` / `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `codex/hq-return` | `714ea2ab376330ab2f8a2a699914ca995062eb6e` |
+| `codex/build-out` | `2c0e31bef39a15facac33dc1d69c0c716bb666d1` |
+| `codex/businesses-1-15-return` | `86db194300d45271aa7bde995137f259c11e4fa9` |
+| `codex/businesses-16-50-return` | `e1b1adf0082b3f9a834fa4024cc927ad7da25c61` |
+| `codex/businesses-51-100-return` | `6727f642e9f3daf56c7eeb40c8b77c7b82ad116c` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `codex/commercial-return` | `85e0590b5277a143f3c8c36fef866a761f61f954` |
+| `codex/core-return` | `add45c135efcc4a0519aba2c6847160ba358067a` |
+
+repo-local identityを`LPアトリエハマ <lpatorieham@gmail.com>`に設定する。commit前に直前P216の署名を`git log -1`で確認する。
+
+### HQ209・構築212/213の読了cutoff
+
+| 対象 | commit / path — blob | B16に関する確認と限界 |
+|---|---|---|
+| HQ209独立検証 | `codex/hq-return@714ea2ab376330ab2f8a2a699914ca995062eb6e`（parent `c905efad292fce01a243ba2539c4b255016689a4`）、`codex/returns/hq.md` blob `4177c053045ea4d3de3f95fe7d31bce3f459fffa` | P209追補を実読。HQ209のB16対象はP215 `41d370ba312f2c2ecd402d31d2ea0a4d35d08e1d`、返却blob `8dd9fa97efd91fb9d6aae794c1e91b2d0540e83a`。現開始tip P216はHQ209のcutoff後で未検証。P215の確認はGit文書/path/blobの範囲で、業務原票・本番writer・受付receipt・決定/移管の証明ではない。|
+| 構築212集約 | `codex/build-out@2c0e31bef39a15facac33dc1d69c0c716bb666d1`（parent P211 `cebd51e3f9e9f0ed761812b5e83de16bd476b4a8`）、`codex/returns/build-out/FINAL-v2.md` blob `3f8b6d939a33746241a2361bc9cedd6e2e6e7014` | P212 cutoff表とP210/P211の履歴追記を実読。P212 B16 cutoffはP215 `41d370ba…`で、P216は未収載。P210 FINAL-v2 cutoff表の不一致は未解消として継続。CORE P209参照誤記はCORE P218の文書訂正をP212が記録するが、業務原票の訂正ではない。|
+| 構築213 | 開始時build-out先端はP212 `2c0e31bef39a15facac33dc1d69c0c716bb666d1` | P213の別tip/本文は開始時未着。fetch結果にもP213はなく、未着・未読として扱う。|
+
+実読後に`git ls-remote`を再実行した時点でもHQ `714ea2ab…`、構築`2c0e31be…`、B16 `e1b1adf…`のまま。P213は未着・未読のまま確認した。
+
+構築212で更新された他の4ファイルも追記を実読した。checklist proposal blob `dbd99a13cf0280e688be483c87af250ca97db49b`は項目02/19 PASS、他18項目据置、08 Not retrieved。jobs dossier blob `cdfc47269b8710a43b5d54cd6b845542ae3007b9`は既存7 IDのread-only最新run metadataでdeliveryはunknown、全履歴/receipt/settings audit/宛先照合は未取得。registry blob `bdbeca4a124f61fa0a4a2fdfcb2b9187373fc071`はP212 cutoff登録。stability ledger blob `1a99c4f2c9c8de0ef18d820d5c5d5137b0d36468`は単日観測であり7日安定を証明しない。job変更・新設・再有効化・実行・再送なし。
+
+### Driveの追加到達確認（読み取りのみ）
+
+個別原票を探すためDriveのタイトル/metadata検索と限定した内容確認を実施。顧客・個人情報・案件値・内部Drive ID/URLを返却へ転記しない。
+
+| 対象 | 到達した資料 | 今回確認できた範囲 / 限界 |
+|---|---|---|
+| B20/B35/B44 | `20261128_1645_HQ_MASTER_DELTA_v42_E承認入力結合と取引受入`（Drive modified `2026-12-03 06:48 UTC`） | 文書内容を取得し事業識別子の限定走査をした。B20/B35/B44の記載はあるが、この走査だけでは個別row/key・named owner/claim・受入receiptが実原票と同一keyで成立すると認定できない。未取得を維持し、内容や人名/IDを転載しない。|
+| B20 | `事業20 待ち日数ネイティブ検収 v76（匿名・非本番）`（Drive modified `2026-12-03 06:05 UTC`） | v76のQA資料は匿名・非本番。production writer、本番append監査、named owner/claimの証拠として扱わない。実データ・行ID・数値・sheet IDは非掲載。|
+| B35/B44 | `20261125_1913_35_44_R34_週次レポート受付月次検収_v1.md`（11/25 modified）、`20261128_1100_16_50_35_44_接続資料_REFERENCE_v1.md`（11/28 modified）、`20261129_EXPANSION35_RECOVERY_HANDOFF.md`（11/29 modified） | これらは過去の受付/接続資料。現行専用key、named owner、対象期間の正規I/O・receipt・acceptanceを一意に閉じる現行原票とは確認できない。B35/B44は別key・別receiptで照合する。|
+| B41/B45 | 事業識別子によるDrive metadata検索 | 正規status/claim台帳や現行decision/notice/transfer receiptと確定できる候補は今回の検索では特定できなかった。不存在の証明ではない。現状は未取得。|
+| 16–50 master | `20261130_0216_COMMON_MASTER_INDEX_v79_openrange.md`（manifest所載、modified `2026-11-29 17:44 UTC`） | 既存v79の内容取得日12/01は版/構造・collation記録である。12/03 current row/key・named owner/claimの証拠や個別原票に置換しない。|
+
+### 特別5件 — 現行row/key・owner/claimを閉じる証跡連鎖
+
+HQ209および構築212のB16 cutoffはP215であり、current row/key・named owner/claimまたは業務原票を新たに提示していない。Driveの上記資料も同一keyの現行証跡連鎖としては不十分。未取得は推測で埋めず、次のcustodian順を明記する。
+
+| 事業 | 必要な正規原票・合格する照合 | 取得の持ち主と順序 | 現在の未取得 |
+|---|---|---|---|
+| B20 | 正規status/claim current row ID・event key・更新時刻・named owner/locator。実配備writer repo/ref/path/commit、deployment、実行主体/権限、API・tab/range・guard。本番append/update監査ID・時刻・対象key・結果。 | ①claim台帳custodianがcurrent row/keyとowner locatorを提示 ②登録owner/deployment custodianがwriter・実行主体・許可範囲を提示 ③Sheets監査custodianが同じevent keyの本番変更を提示。3原票を期間/key一致で照合。 | current row/key・named owner/claim・writer・権限/書込方法・本番監査は未取得。匿名v76は除外。|
+| B35 | B35専用current claim row/key・更新時刻・named owner/locator。受付request/input・schema/version、output/destination、receipt ID/時刻、retry/correction/cancel履歴、acceptance。 | ①正規claim台帳custodian ②B35登録owner ③owner指定受付system custodianからrequest→output→receipt→acceptanceを同じB35 keyで取得。 | row/key・owner/claim・正規I/O・receipt/acceptance未取得。|
+| B44 | B44専用current claim row/key・更新時刻・named owner/locator。受付request/input・schema/version、output/destination、receipt ID/時刻、retry/correction/cancel履歴、acceptance。 | ①正規claim台帳custodian ②B44登録owner ③owner指定受付system custodianからrequest→output→receipt→acceptanceを同じB44 keyで取得。 | row/key・owner/claim・正規I/O・receipt/acceptance未取得。B35とは別key/receipt。|
+| B41 | B41専用current status/claim row/key・named owner/locator。decision ID/date/authority/criteria/reason、根拠原票、正式notice/history。移管時の送出claim・受入claim・受領acceptance/receipt。 | ①status/claim台帳custodian ②decision-log custodian/決裁権限者 ③通知/移管記録custodianから同じB41 keyを追って取得。 | 終了/脱落/継続のcurrent判定、根拠、正式通知、移管受入receipt未取得。|
+| B45 | B45専用current status/claim row/key・named owner/locator。decision ID/date/authority/criteria/reason、根拠原票、正式notice/history。移管時のB45送出claim・受入claim・受領acceptance/receipt。 | ①status/claim台帳custodian ②decision-log custodian/決裁権限者 ③通知/移管記録custodianから同じB45 keyを追って取得。 | 終了/脱落/継続のcurrent判定、根拠、正式通知、移管受入receipt未取得。B41の記録で代用しない。|
+
+記載したcustodianは取得先の役割で、実名ownerではない。照会/依頼は送っていない。非公開情報を公開返却へ転記しない。STOP/HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品、本番書込み、job変更・新設・再有効化・実行・再送なし。
+
+**やりのこしたことは？** 構築213は開始時未着・未読。B20/B35/B44/B41/B45すべての現行row/key・named owner/claimおよび同一keyの本番writer/受付I/O/receipt/決定/通知/移管原票を正規custodian経路から取得して照合すること。HQ209/構築212はP215返却までで、この巡回のP217返却は未検証。HQ master v42とv79、B20 v76、B35/B44過去受付資料からは5件を閉じる現行証跡連鎖は成立しない。P210 cutoff表の混在は未訂正。
