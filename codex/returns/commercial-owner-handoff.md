@@ -2800,3 +2800,19 @@ Build P255 `c3408fb9eb51ccf293b23c693165b00ec19c7c81`の`codex/returns/build-out
 CORE P278 `addcf4ca4d7b2bfff23d28915b36e3da8b6dec77` / parent P277 `2a540d535511e3c5e7ea939611c5728be71ac1e1`、`codex/returns/core.md` blob `5ebc9999f3511dd91d5067929ec083da4856f510`を実読した。P278はWindows原票11群・private receipt/manifest/attestation/issuer ACKを未取得、CMD1020 `BLOCKED`、P210不一致未解消とする。これは追跡表原票ではなく、HQ P264/Build P255のcutoff後の別文書である。
 
 **やりのこしたことは？** tracker/owner/date原票とP210原典の取得・本部照合、商業P271/P272のHQ検証、B1 P273/B16 P269/CORE P278の後続cutoff収載、B51元laneとネイティブ完了状態の確認。
+
+### 巡回274開始cutoffと追跡表照合
+
+開始時の商業先端はP273 `628fbc130f2015241f2f90974f3a1e691142b9af`で前任完了SHAと一致。開始後に測定・fetchしたHQ P265 `46465fba4fb8fe4217b759a35a9c583d15b3662a`（parent P264、`codex/returns/hq.md` blob `e1b87463eb2df533c92bd3edafcd3f09e02f0ef5`）とBuild P256 `bf715bcd9f8a24c1066e3e22f02c0e28359efe5d`（parent P255、`codex/returns/build-out/patrol-256.md` blob `e7b2fda6eb90dd26f5e28878ab4c682379eb1eb0`）を実読した。両文書とも商業P273の3返却文書を文書cutoffに含めるが、tracker/custodian/ACL、現assignment/claim、公式date-field/latest auditの原票は示していない。したがって追跡表の照合日と実担当者は未取得のまま。
+
+後着cutoffとしてB1 P274 `9b9b94186ed07485477222ec05f66d15446da39f`（`codex/returns/businesses-1-15.md` blob `38568f8e4bd72e4ee30d12209f1c0b57a7ef1e13`）、B51代替P287 `a35168a4fe6a509aec048c482e51200fd76a2689`（`codex/returns/businesses-51-100-patrol287.md` blob `150d69f265220d0f55cbf1f8100169b0bd1b896f`）、CORE P279 `8e183fdbcf25b60e2a4aa4aae85cfdf28bc75208`（`codex/returns/core.md` blob `44a85e2e433d43574f5ded7377806f674a343866`）も本文/path/blob照合した。各文書とも業務原票は未取得、P210未解消（COREのCMD1020は`BLOCKED`）。B51は代替laneであり元laneの証拠としない。
+
+P210 cutoff不一致は訂正commit・同条件の独立時点原典がなく未解消。Drive新規照合なし。照会文未送信、STOP/HOLD50維持、判定/PASS変更なし、対外送信なし。
+
+**やりのこしたことは？** tracker・owner/date/auditの権威原票取得と本部照合、P210処置確定、B1 P274/B51 P287/CORE P279の後続cutoff収載、B51元laneとネイティブ完了状態の確認。
+
+### 事業51–100代替P288後着確認
+
+代替P288 `ae2bbd9b83d2ba1e8f69dd5f51d2703f34dc391f` / parent P287 `a35168a4fe6a509aec048c482e51200fd76a2689`、`codex/returns/businesses-51-100-patrol288.md` blob `f51308ebcde4b542ebe54abae0faf720c6ac485b`を実読した。P288はHQ P265/Build P256/B1 P274の文書cutoffを記録し、元laneと事業原票・owner/claim・QA/受入は未取得、P210は訂正要・未解消とする。代替lane文書は追跡表原票の証拠を補わない。
+
+**やりのこしたことは？** tracker等の権威原票とP210訂正原典の取得・本部照合、商業P273の後続HQ/Build cutoff確認、B1/B16/CORE/B51代替の後続収載、B51元laneとネイティブ完了状態の確認。
