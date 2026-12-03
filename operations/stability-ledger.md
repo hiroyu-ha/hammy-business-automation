@@ -1376,3 +1376,20 @@ peekはread-only metadataのみで、全run履歴・receipt・宛先側受領/�
 | `6b05900f418481918dd2d08bec65ef5a` | active | `7a50d31b-7f60-8326-b618-f64f1599c57f` 21:45→21:44:41→21:48:01 | completed | receipt未取得、独立重複照合なし |
 
 **結果回収:** 各最新run/result metadataのID一致とcompleted表示を確認。**重複:** payload/business ID/idempotency key、delivery receipt IDと宛先側eventの突合資料なし。**復旧:** peekで復旧eventを観測せず。全履歴は未取得。**安定:** 当日追加観測のみ、7日連続安定と認定しない。次に必要な原票はjobs-dossier巡回232に記載。job操作なし。STOP/HOLD50維持、対外送信なし。
+
+
+## 2026-12-03 JST — 巡回233 read-only日次追記（22:02頃）
+
+同日の追加観測であり、安定日数は増やさない。既存7 exact IDを再peekした。下表は各jobのlatest run欄に見えた発火・結果状態。終了済みの集中jobは当日発火をpeekで確認せず、完了を全履歴から否定したわけではない。
+
+| job ID | 状態 | peekの最新run（予定→開始→終了 JST） | 結果 | receipt・重複 |
+|---|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | active/enabled | `ef94e423-0210-8323-8c6e-830414e1aa15` 21:00→20:56:06→21:00:53 | completed | receiptなし、独立重複照合なし |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | active/enabled | `0ebecae8-cde4-832b-9fc0-e170a7ef30bc` 21:09:49→21:09:57→21:15:56 | completed | receiptなし、独立重複照合なし |
+| `6b0637c0d84c81918b39426079e2bdbe` | finished/disabled | 12/03 runはpeekで観測せず。最新record `5159a553-8018-8332-a65a-06faa58a1a75`は11/30 23:00→23:01:48→23:07:57 | completed（過去日） | 当日全履歴/receiptなし。重複未確認 |
+| `6b0613a89ce081918c5eafe9357893c6` | active/enabled | `e42b0ed3-5cc4-832c-9a7a-eba7f5c23c00` 21:30→21:26:02→21:34:55 | completed | receiptなし、独立重複照合なし |
+| `Automation_ef584e3760788191bc70294b263500b4` | active/enabled | `83e1c0da-3b30-8323-96d5-9457fea27f4b` 08:00→07:59:31→08:04:05 | completed | receiptなし、独立重複照合なし |
+| `6b05ba93e590819189c44d2e0b766710` | active/enabled | `2f77fa2d-afb8-8331-957c-673c935fb082` 21:00→20:55:15→20:57:31 | completed | receiptなし、独立重複照合なし |
+| `6b05900f418481918dd2d08bec65ef5a` | active/enabled | `7a50d31b-7f60-8326-b618-f64f1599c57f` 21:45→21:44:41→21:48:01 | completed | receiptなし、独立重複照合なし |
+
+**重複:** run ID/result IDの一致は見たが、payload識別子・idempotency key・宛先eventとの独立照合は未取得のため未確認。**回収:** completedはrun metadataのみ。delivery receipt・宛先側受領/適用/拒否eventは未取得。**安定:** 7日連続の条件は未成立・未認定。全run history、各Delivery detail/receipt、settings audit、同じbusiness keyの宛先event auditが必要。既存job操作なし。STOP/HOLD50維持、対外送信なし。

@@ -2736,3 +2736,13 @@ Build tipは開始時から`076642da9e60d279407249b4c37e6915a8af22a6`で不変�
 
 ### 巡回232コミット直前の追加ref測定（SHA-only）
 Build `9f4ecf3e493002e8c07d7f918390f475b69fa603`、B1 `8ba793613d9bc7e5cddbf5a34b089b9878f047c2`、B51代替`17997f2331afffcc54f1957651dcd9815a90105e`、feat`7c5bc3676093a65d7c60865734f8ca683a3f5dc5`は直前測定で不変。HQ `8ae89454f04cb73b8ee3a84814ce683d6f2a5f66`、B16 `677db1c3338bd32c6f36727ddbfecc5011595851`、商業`738016c6f6b430037d335f078ba63c47c1283526`、CORE`55340437d9a7a0db24f47b9ecdecc46b70b9e67b`への追加ref前進を測定。いずれも今回本文未読・未fetch・未集約。内容・巡回番号・完了・独立検証状態は未確定。
+
+
+## 巡回233 集約登録（2026-12-03 JST）
+
+- 巡回232完了先端 `5b6581aca4b6b1034a54ac1dbb2f11be870bbdfc` は開始時 `ls-remote` とHEADに一致。subject `Aggregate patrol 232 HQ and department returns`、parent `9f4ecf3e493002e8c07d7f918390f475b69fa603`。
+- 開始時ref: HQ `8ae89454f04cb73b8ee3a84814ce683d6f2a5f66`; B1–15 `8ba793613d9bc7e5cddbf5a34b089b9878f047c2`; B16–50 `677db1c3338bd32c6f36727ddbfecc5011595851`; B51–100 alt `66306cc8bf51f5cd0a5c3487b50e2686233618e3`; commercial `738016c6f6b430037d335f078ba63c47c1283526`; CORE `55340437d9a7a0db24f47b9ecdecc46b70b9e67b`; feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。
+- 実読対象とpath/blobはFINAL-v2の巡回233表に記録。HQ P239検証本文 `40e9ab70b5bd81564fb7fbe23ea6df3d48b632fa` (`hq.md` blob `331e55ee7884f46ecd9294509a6aed07fc2ee6b4`) と指定tipのpost-push note `8ae89454f04cb73b8ee3a84814ce683d6f2a5f66` (`hq.md` blob `6180275f9f1eac0e0300d9ba57bc3ea42e88fdcf`) を区別して読了。B1 P251 `8ba79361…` blob `7fd9092575bd38204f5c16322a0c949819d4ce68`; B16 P242 `677db1c…` blob `ca375d6f98c72d6c40f37a4e183a2c240660d83a`; B51代替P257 `17997f23…` blob `a5e5c7f89ba6bd9a97d4c4a9c54d52c82b697bce`; commercial P248 3 blobs `516df16b9f0e3f5464a4263c8eece4bf3a4a229c` / `cfce846356394ed729c5f0908b66f4308101240e` / `7f9fa2244ae7163940615405783637eddfeba41f`; CORE P252 `55340437…` blob `bea394ded4b4729e9e9945baebf854c380beef6e`。
+- B51代替の開始時tip `66306cc8…`は指定P257より先だった。本文未読・巡回番号未確定としてSHA-only記録し、P257本文は指定SHAから別途読了。元レーン本文は未読。
+- 本文読了後の`ls-remote`でHQ `0571c5d7a5dfc355f4e3354c1e7a0d60b2edf956`、B1 `a734b141641dcc899a0aca6c1bcfc3e20f874fa1`への前進を観測。どちらもSHA-only、未読・未集約。
+- P210 cutoffは訂正要・未解消。訂正commit・独立した時点差原典なし。チェックリスト判定変更/PASS格上げなし。STOP/HOLD50維持。外部送信なし。7 jobへの変更・作成・再有効化なし。

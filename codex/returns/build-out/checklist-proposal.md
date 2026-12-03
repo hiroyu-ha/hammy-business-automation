@@ -924,3 +924,10 @@ feat参照先は `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`（開始時ls-remote
 feat本体 `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`を参照。HQ P238本体・後続note、B1 P250本文/後続確認、B16 P241、B51代替P256/P257、商業P247、CORE P251をGit本文/blobまで確認。P257は開始時refに存在したため実読したが、UI完了状態までは別途確認していない。これらは文書・cutoff照合で、業務原票/current owner/claim/receipt/Windows実機を独立確認しない。B1はfetch中に進んだ`8ba793613d9bc7e5cddbf5a34b089b9878f047c2`をSHA-onlyで未読と区分。B16 P240がBuild230に含まれるかはHQ P238も未確定としており、そのまま留保。P210 cutoff不一致は訂正要・未解消、時点差未確定、訂正原典なし。判定変更・PASS格上げなし。STOP/HOLD50維持。本体表は変更していない。
 
 コミット直前の`ls-remote`でHQ/B16/商業/COREがそれぞれ `8ae89454f04cb73b8ee3a84814ce683d6f2a5f66` / `677db1c3338bd32c6f36727ddbfecc5011595851` / `738016c6f6b430037d335f078ba63c47c1283526` / `55340437d9a7a0db24f47b9ecdecc46b70b9e67b`へ進んでいた。本文未読・未fetch・未集約として区別し、今回の判定に利用しない。
+
+
+## 巡回233同期（feat本体参照・判定据置）
+
+参照本体は `feat/initial-handover-index` @ `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。本提案の項目状態は本体表に合わせたままで、今回の判定変更・PASS格上げは0件。今回の部門返却/HQ文書照合は業務原票や現claim/receiptの代替にならない。P210 cutoff不一致は訂正要・未解消、訂正原典未取得。STOP/HOLD50を維持。
+
+巡回233の根拠commitとblobは `codex/returns/build-out/FINAL-v2.md` の巡回233表を参照。HQ P239のcutoff外の返却はHQ検証済みと扱わず、B51代替の開始時未読tip `66306cc8bf51f5cd0a5c3487b50e2686233618e3`と読了後のHQ/B1前進はSHA-onlyで別途保留。
