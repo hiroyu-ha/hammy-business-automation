@@ -3024,3 +3024,62 @@ current owner/claimと各部門業務原票、B04/B06・B20/B35/B44/B41/B45・B6
 STOP/HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。定期jobの変更・新設・再有効化・実行・再送なし。顧客非公開情報・個人情報・認証情報・未取得の値を追記していない。
 
 **やりのこしたことは？** 構築P196集約の到着後、別cutoffで実読し、現部門tipが収載されるか照合すること。clarify返却02作成者の項目4訂正commitを確認すること。各部門の未取得原票・owner/claim、Windows/CMD1020証跡、job receipt/audit/宛先照合、7日安定記録の取得と照合が残る。
+
+## 巡回195 — 部門最新返却・構築集約の独立文書照合（2026-12-03 JST）
+
+### 開始時実測・取得cutoff
+
+作業開始時に`git ls-remote --heads origin`で先端を実測し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`を実行した。fetch後の対象refは開始時実測と一致した。以降はこの開始時cutoffを基準にし、後着の資料は遡及して含めない。
+
+| branch | 開始時SHA |
+|---|---|
+| `codex/hq-return` | `8bd63169c97cda8aad551c74faf939f36f947603` |
+| `codex/build-out` | `d18cc109b3bf7882054fc112b0d32a6b49eb0d67` |
+| `codex/businesses-1-15-return` | `7e94a48db31c48cd17e5ddad0338794f13fca276` |
+| `codex/businesses-16-50-return` | `f3c19b43e398f2898eb6a121c66ff2e197511b93` |
+| `codex/businesses-51-100-return` | `d1e06cbef3019f425559958daf55237b16ad9065` |
+| `codex/commercial-return` | `bae8dbedc29df1a5882f4fbb3c8eeb615383a39c` |
+| `codex/core-return` | `a66b7e86e9e17db86074facea8ed44899db48f0e` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+
+本部提示の前回SHAより進んでいたrefは、`ls-remote`実測とfetch先端の一致を確認したうえで最新返却として扱った。開始時のbuild-out先端は巡回195集約。巡回196・197の集約はこの先端/treeに見つからず、いずれも開始時未着・未読とした。
+
+### 部門返却の実読とref/path/blob照合
+
+| 部門・開始時返却先端 | 実読path — blob SHA | 文書上確認した範囲 |
+|---|---|---|
+| 事業1–15 `7e94a48db31c48cd17e5ddad0338794f13fca276` | `codex/returns/businesses-1-15.md` — `7f1c7da907efe0409e1618f033840c0f89d2668b` | 先端の返却を実読。B04/B06の現owner/claim・注文から提供/受領までの権威原票、job完全履歴/receipt/audit、CMD1020の全ACK・全保存先検索は未取得と記載。今回先端にある返却範囲の文書照合で、業務原票を独立取得したものではない。|
+| 事業16–50 `f3c19b43e398f2898eb6a121c66ff2e197511b93` | `codex/returns/businesses-16-50.md` — `271e92c33a92dbbc14182192fa41add4d0d3aa01` | P199返却を実読。特別5件のcurrent row/key、named owner/claim、本番writer・受付I/O/receipt・権限者判断/移管原票は未取得との記載。|
+| 事業51–100 `d1e06cbef3019f425559958daf55237b16ad9065` | `codex/returns/businesses-51-100-patrol198.md` — `40b0ec318835e39d9110717461e8b5573e81273e` | 巡回198の最小要旨全文を実読。B63/B86/B96/B97/B73の原票・owner/claim・QA/受入とitem08全50件の一次記録/custodianは未取得、HOLD50維持との記載。|
+| 商業実行 `bae8dbedc29df1a5882f4fbb3c8eeb615383a39c` | `codex/returns/commercial-execution.md` — `ca3513be7115aa9164b6b1c0d459790e57d8996a`; `codex/returns/commercial-owner-handoff.md` — `16ce6ad76f378fa0960df9f09a2f32aaa6ebe228`; `divisions/commercial-execution.md` — `3a9365fcf3135e5fca1c8ffddf222ded0198a26c` | 最新返却3文書を実読。正規tracker/custodian、期間付き現担当、公式最新照合日は未取得。照会文は下書きのみ・未送信との記載。|
+| CORE `a66b7e86e9e17db86074facea8ed44899db48f0e` | `codex/returns/core.md` — `39d8fb2dca568a77f94c82e0cdfdd7ee58015058` | P200までを実読。Windows原票11群、実名custodian/ACL/private経路、CMD1020原本/attestation/ACK/全保存先検索は未取得、`BLOCKED`・STOP/HOLD50維持との記載。|
+
+各先端における上記path/blobの一致をGit treeで確認した。これはGit上の返却文書と参照の照合であり、取引・Windows・job管理面などの業務原票の独立確認ではない。各部門の自己申告を原票の存在または不存在の外部確定に拡張しない。
+
+### 構築巡回195集約と未着の196・197
+
+`codex/build-out@d18cc109b3bf7882054fc112b0d32a6b49eb0d67`（subject `Aggregate patrol 195 source returns and verification`）を実読した。
+
+| path — blob SHA | 読了範囲・照合結果 |
+|---|---|
+| `codex/returns/build-out/FINAL-v2.md` — `68a743acb24ace7727fb6b540e908bd2b64787d1` | 巡回195本文、cutoff表、未取得・境界を実読。cutoffはB1 P196 `f50a80048df466ecf2ab2b7c1cb207aefa277b9d`、B16 P198 `99a4752baaf55f7e6fa7725a4eae15339e0a872d`、B51 P197 `3708eaeb38de84dfcf14619ad23a4a29e85193d4`、商業P199 `aad4bb8e79dbf986b6969f2ce14f2137f62cf519`、CORE P199 `5e563390818b3be1fdb2fd9650fe66feff27e672`。今回実測の各部門先端はこれらcutoffより後であり、今回実読した5先端のいずれも巡回195 cutoffに収載された先端ではない。|
+| `codex/returns/build-out/checklist-proposal.md` — `09a05f101ecd62a4bd103082c15a6a21f17f2607` | 巡回195同期部を実読。提案文書は参照する本体判定に同期しているが、本巡回では本体も提案も変更しない。判定変更・PASS格上げなし。|
+| `codex/returns/build-out/jobs-dossier.md` — `6bf1b06cd08f345ac179cbfd70b9cd2971eec3fa` | 巡回195の既存job peek記録と未取得欄を実読。記録上のmetadata/peekはreceipt、全履歴/settings audit、宛先側受領・適用・拒否、独立重複照合を証明しない。今回ライブのjob画面は照会していない。|
+| `codex/sessions/registry.md` — `08a20f1ccdba8e4f258b5aca9d7f3ca9e389670b` | 巡回195のcutoff登録・後着扱いを実読。cutoff後の部門先端を巡回195へ遡及収載しない。|
+| `operations/stability-ledger.md` — `26ca30c9ccf845f4c67518fa8011cc27d7c50bff` | 巡回195の観測記録を実読。単日観測は7日連続安定の証拠ではない。|
+
+構築先端はP195であり、P196・P197集約は開始時にref/tree上で確認できず未着・未読。P195本文に記載されたcutoffを、今回の部門最新先端の集約・検証完了とみなさない。P196/P197が後着しても本cutoffには遡及追加しない。
+
+### clarify返却02・項目4
+
+`codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8` の `codex/returns/02-history-jobs-cmd1020.md`（blob `5fdb5184cf707299728e1dd0c491df254c274f7a`）を実読した。項目4本文はGitHub branches APIで指定branch/tipを確認済み・「未取得なし」と記す一方、末尾未取得リストはbranch名/tipとprivate repo全branch/tipを未取得としている。同じ文書内の矛盾を切り分ける訂正commitはこの先端にない。矛盾は未訂正・未解消のまま記録し、解消扱いしない。
+
+### 未取得と境界
+
+現owner/claim・各部門業務原票、B04/B06・特別5件・B63等の現行row/keyや取引/受付/QA/判断原票、item08一次記録、商業tracker/現担当/最新照合日、Windows原票11群とcustodian/ACL/private経路、CMD1020原本/ACK/全保存先検索、job全履歴/receipt/settings audit/宛先側独立重複照合、7日連続安定記録は引き続き未取得。既存返却に書かれた役割名は、実名ownerや正規locatorを確定する証拠ではない。
+
+STOP/HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。定期jobの変更・新設・再有効化・実行・再送なし。顧客非公開情報・個人情報・認証情報・未取得値を追加していない。
+
+**やりのこしたことは？** 構築196・197の到着後、別cutoffで全文実読し、今回の部門先端が収載されたか照合すること。clarify返却02作成者の項目4訂正commitを確認すること。各部門の未取得原票・owner/claim、Windows/CMD1020証跡、job receipt/audit/宛先側照合、商業最新照合日、7日安定記録の取得・照合が残る。
