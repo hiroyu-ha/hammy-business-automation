@@ -8428,3 +8428,98 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 - 既存7 jobの全履歴・receipt・監査・宛先記録・独立重複照合、および7日安定証跡を権威sourceからread-onlyで取得する。job・キュー操作はしない。
 - Build P266、HQ P274、Commercial P284および事業51–100元laneの到着・本文を後続cutoffで確認する。元lane P209再送の状態は本部提示情報以上の独立確認が残る。
 - B16 P276 / Build P262 blob参照差の訂正原典を取得し、上流差分を再照合する。
+
+## 巡回293 — 最新cutoffと受入未取得事項の継続記録
+
+### 前任・開始時先端の照合
+
+巡回292完了SHA `d364e2c80e194d0fb4c58635700e947e00401c1d` は、開始時の `codex/core-return` 先端と一致した。巡回292の本文差分を `codex/returns/core.md`（P292 tree blob `c6ae49484ce922c86a67704f6ad261f3cd58b1c4`）から実読し、原票11群未取得、CMD1020 `BLOCKED`、P210/owner-claim/7 job証跡未取得、Commercial P282 pathのP283後続修正、B16 P276/Build P262 blob差の未解消を引き継いだ。
+
+作業開始時に `git ls-remote origin 'refs/heads/codex/*'` で先端を再測定し、列挙された対象refをfetchした。依頼文の「HQ P274・Commercial P284は実行中」という見込みに対し、Git上の実測は異なるため、ref実測を正として別cutoffに分ける。
+
+| branch/cutoff | 開始時実測commit（parent） | 実読path — blob SHA | 巡回293の扱い |
+|---|---|---|---|
+| CORE P292 | `d364e2c80e194d0fb4c58635700e947e00401c1d` (`e7d06f020ea3f6e231518c77fbd6408074579b0a`) | `codex/returns/core.md` — `c6ae49484ce922c86a67704f6ad261f3cd58b1c4` | 前任本文を実読。開始先端一致。|
+| Build P266 | `c6cd1ba1849cb62947fdaaae02433cf353231236` (`0eada507aab962249a81ae2014038a68504e7b6c`) | `codex/returns/build-out/patrol-266.md` — `82d1b38e582190b3d48ba09b2b9a5f2e09693edc`; `codex/returns/build-out/FINAL-v2.md` — `f0788a63a1ae0545c692c26590a8b0e7cf3a14ec`; `checklist-proposal.md` — `f7ea79cbb9193c23c2e8bd3b99a73ae4398fb6cd`; `jobs-dossier.md` — `b0940619c3bbf1c94d6821d9f1815c4f4d957e43`; `codex/sessions/registry.md` — `07d671aa54bcd7a31d30cac5f1cd15a935f66cd3`; `operations/stability-ledger.md` — `d1624f518b807e1c5d33f0c3f34a7ab6d6429bd5` | P266本文と関連5文書を実読。Build P266の本文cutoffはCORE P291、B1 P280、B16 P279、Commercial P283までで、B16 P280は未収載。依頼時の未着見込みに対し、開始時refには到着済み。|
+| HQ P273 | `00beeb881bf678b971d38ab750c1884f0d09ecc8` (`10ef8e47ecf9ee265b3ebb4fce2c5de198002d10`) | `codex/returns/hq.md` — `f438a8e4d5b151409a63e1d1f1a809a91ded11da` | P273を再確認。P274は開始時の実測refに無く、未着・未読。HQ P273のCORE P291/B16 P279収載は文書cutoffであり原票検証ではない。|
+| Businesses 1–15 P282 | `2a2a2b2ea4612e31e80122a91e7471618af2f042` (`f855a3088c9cfd57b17f238592e6ea1bf81b5cca`) | `codex/returns/businesses-1-15.md` — `015dbdc2fbc8e9c719c68c484f816d62df3fe3fb` | P292実測時から先端不変。前回読了cutoffを維持。|
+| Businesses 16–50 P280 | `a32642607643691cc249a3247dba6395d7af2d32` (`b8eb0afffb21ff0ef54cf8714017219de5536669`) | `codex/returns/businesses-16-50.md` — `1360bf93a73fcc88fe257d633e372b36b66c2c2c` | P292実測時から先端不変。Build P266はP279までで、P280を含まない。|
+| Businesses 51–100 alternative P302 | `12e5c6448c2f2d0c6da0115ff85296e41b68b381` (`06ed41cb9af09a22c9d8259647f24b7b5bc707de`) | `codex/returns/businesses-51-100-patrol302.md` — `d35ec60201efcd51485aa4e79b763f28f0c1d96c` | P302を実読。代替laneであり通常名元laneやその原票を代替しない。元lane P209再送・push未完了は本部提示情報で、独立ref/bodyは今回も取得できず。|
+| Commercial P284 | `efebf6dc68769c3bde3d8af7b24d8fa2fa5d55e1` (`98d995fb1392c3495d546a4fed0d452d238d7ae9`) | `codex/returns/commercial-execution.md` — `76ebae71eb5309e5cb41f055ae5ee6e2c43d2707`; `codex/returns/commercial-owner-handoff.md` — `f74cf40ef00193ebee203740dff67d24767da6cc`; `divisions/commercial-execution.md` — `ae2e55b13f21e24abf49282841d9e9e279b0ef6c` | P284の3文書を実読。依頼時の実行中見込みとは異なり、開始時Git refでは到着済み。P283で訂正したCORE P288 pathは累積文書上で維持。tracker/custodian/ACL/owner claim/公式照合日auditの原票は未取得。|
+| Clarify | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | `codex/returns/02-history-jobs-cmd1020.md` はこのtipに存在 | 先端の前進なし。P210訂正原典・Clarify項目4訂正commit/private inventoryは未取得のまま。|
+
+表の「実読」はGitにある返却本文とpath/blobの確認を意味する。実機原票、private transfer、Driveの原典、job管理面をこの巡回で直接取得した意味ではない。HQ P274はGit ref未着・未読。Commercial P284は到着済みで実読した。各レーンのGit tipはタスク画面上の実行状態を証明しない。
+
+### Build P266の過去job観測と巡回293のread-only再照会
+
+Build P266の `patrol-266.md` と `jobs-dossier.md` は、同巡回が2026-12-04 06:13 JST頃に既存IDを指定してAutomations metadataをread-only peekした、と報告している。その文書の記載範囲では、6件がactive、1件がdisabled/finished、hourlyの1件はpeek時にin-progressで、最新resultはその前runを指し一致していなかった。7件のdelivery statusはunknownでreceiptなし、settings/change audit、宛先accepted/rejected/applied event、独立重複照合、7日連続安定証跡は未取得と記録されている。この情報はBuild P266の過去cutoffとして保持する。巡回293では同じ既存7 IDをAutomations peekで別途read-only照会し、次表へ最新run metadataを記録した。既存job・未送信キューの設定/状態変更、手動実行、再送は行っていない。
+
+### 原票11群とCMD1020の受入状況
+
+CORE P292、Build P266、HQ P273、Commercial P284および代替P302の該当cutoffから、新しいWindows原票bytes、private受領manifest/receipt、CMD1020適合attestation/issuer ACK、receiver側再hash記録を確認できなかった。公開repo上で確認できないものを存在しないと断定せず、受入状況は未取得のまま維持する。
+
+| 群 | 到着時に必要な原本と照合項目 | 状態 |
+|---:|---|---|
+| 1 | S01 deployment/version manifestと列挙済みprivate deployed bytes。file別SHA-256・size・取得UTC・run/cycle・execution ID、receiver再hash | 未取得。|
+| 2 | `stage0_runs.jsonl`と自然cycle 2件のrun境界/実行識別情報 | 未取得。|
+| 3 | 対象期間のWindows System/Application native `.evtx` | 未取得。|
+| 4 | verify issue原文、collection JSON、event/Action evidence原本 | 未取得。|
+| 5 | 同一failure runのqueue data、full traceback、deployed source bytes、schema | 未取得。|
+| 6 | receiver verifier/deployed version、CMD1020 refusal execution原票 | 未取得。|
+| 7 | CMD1020 rev3 local full SHA-256記録と原本または適合attestation | 指令原本はDriveで取得・hash照合済み。Windows側local full SHA/実行原本または適合attestationは未取得。CMD1020 `BLOCKED`。|
+| 8 | CMD2342 original、issuer hash/body bytes、境界exception evidence | 未取得。|
+| 9 | S01/queue/receiverのcurrent owner/claim権威記録 | 未取得。|
+| 10 | FLEET snapshot、aggregate→実job/process mappingと根拠source | 未取得。|
+| 11 | 上記file別manifestとprivate受領receipt（hash/size/UTC/run-cycle/execution ID） | 未取得。receiver側再計算なし。|
+
+受領後はcustodian・権限・private転送承認を確認し、受領側でfile単位SHA-256/sizeを再計算して、UTC/run-cycle/execution IDを権威sourceへ照合する。欠落、重複、別run、hash/size不一致、issuer/receiver証跡欠落または権威source不明なら保留する。raw bytes、個人/顧客情報、認証情報、private locatorは公開repoへ書かない。CMD1020の適合attestation、正式issuer ACK/receipt、refusal execution記録とreceiver側独立確認が揃うまで`BLOCKED`を維持し、判定変更・PASS格上げはしない。
+
+### DriveでのCMD1020原指令・ACK文書のread-only確認
+
+CORE Master Index v34（2026-11-30更新とDrive metadataに表示）の参照先をたどり、Driveの読み取り専用でCMD1020 rev3指令原本と、1–15・16–50・51–100・旧MUSE各実行主体の4つのACK文書を取得・読了した。private Drive ID/URL・権限者情報はこの公開返却へ転載しない。
+
+| source | file hash / size | 内容の照合結果 |
+|---|---|---|
+| `CMD_20261128_1020_01.md` rev3（指令原本） | SHA-256 `71d57d3814116e32139d66c993886393d7f7c12fb050110a094c3766bbe20c6f` / 6,768 bytes | Drive metadataのchecksumはCORE Master Indexの記録と一致。本文状態は`ISSUED`、HQ受領済み、他実行主体のACK未確認とする。これは指令文の原本であって、Windows上の実行・拒否原票や配備済みverifierを示さない。|
+| 1–15 実行主体ACK v1（11/28） | SHA-256 `62246413fa27993769b0e215cbe1bf2925f7e174724d0516b4ab6587100a0d82` / 444 bytes | 本文は`BLOCKED`、変更ファイル/queueなし。本人承認文言が要件に合わず不適用との記録。|
+| 16–50 実行主体ACK v1（11/28） | SHA-256 `6a998b5f91d60981cc5b7458ff5dbb44a29ed3433e9dc4b0f16de14582f195c6` / 426 bytes | 本文は`BLOCKED`、変更ファイル/queueなし。承認文言とissuer verificationの不適合を記録。|
+| 51–100 実行主体ACK v1（11/28） | SHA-256 `e5970a6776ac84dde3b0cae1e37803f34a72cdf33f674ffd1f13efa6fd13639c` / 416 bytes | 本文は`BLOCKED`、変更ファイル/queueなし。issuer verification falseを記録。|
+| 旧MUSE実行主体ACK v1（11/28） | SHA-256 `f3022803fb46b1ec055a17a0e01323103a5b5fdfc3e8d0ab8016c9ce2be15461` / 436 bytes | 本文は`BLOCKED`、変更ファイル/queueなし。承認文言とissuer verificationの不適合を記録。|
+
+ACKは既存の受領/適用判定を記録した文書で、すべて不適用・BLOCKEDである。正式な発行者attestation/ACK、Windows側refusal execution原票、receiver verifier/deployed versionによる独立確認にはならない。従って指令原本の所在・integrity照合は前進したが、CMD1020受入gateは満たさず`BLOCKED`を維持する。併せたDrive検索では`stage0_runs.jsonl`、Windows native `.evtx`、P210訂正原典の個別原票は特定できなかった。検索結果は限定queryの範囲のみで、全Drive不存在の証明ではない。
+
+### 既存7 jobのread-only metadata照合
+
+Build P266のjobs dossierにある既存7 IDを参照し、Automations peekで各IDの記録metadataのみを再取得した。job設定・schedule・有効状態を変更せず、runを起動せず、result本文は開かず、未送信キューにも触れていない。時刻はAPIが返したUTC。行番号J1–J7は巡回293の照合表内だけの識別子である。
+
+| 照合行 | Build dossier上の周期 | APIの状態 | latest run metadata | delivery / 未取得 |
+|---|---|---|---|---|
+| J1 | daily 09:00/15:00/21:00 JST | enabled / active | 2026-12-03T12:00:00Z予定、11:56:06Z開始、12:00:53Z完了 | completed・failure=false、delivery unknown。receiptなし。|
+| J2 | hourly | enabled / active | 2026-12-03T21:09:49Z予定、21:13:13Z開始、21:15:44Z完了 | completed・failure=false、delivery unknown。Build P266の06:13 JST時点in_progress記録より後のpeekでは完了metadata。receiptなし。|
+| J3 | hourly（11/30終了） | disabled / finished | 2026-11-30T14:00:00Z予定、14:01:48Z開始、14:07:57Z完了 | completed・failure=false、delivery unknown。停止actor/timeのauditなし。|
+| J4 | daily 09:30/15:30/21:30 JST | enabled / active | 2026-12-03T12:30:00Z予定、12:26:02Z開始、12:34:55Z完了 | completed・failure=false、delivery unknown。receiptなし。|
+| J5 | daily 08:00 JST | enabled / active | 2026-12-02T23:00:00Z予定、22:59:31Z開始、23:04:05Z完了 | completed・failure=false、delivery unknown。receiptなし。|
+| J6 | daily 09:00/15:00/21:00 JST | enabled / active | 2026-12-03T12:00:00Z予定、11:55:15Z開始、11:57:31Z完了 | completed・failure=false、delivery unknown。予定時刻より前に開始した理由のauditなし。|
+| J7 | hourly at :45 | enabled / active | 2026-12-03T20:45:00Z予定、20:41:44Z開始、20:44:40Z完了 | completed・failure=false、delivery unknown。予定時刻より前に開始した理由のauditなし。|
+
+この照合は各IDのlatest run/result metadataのみ。全履歴、delivery receipt、settings/change audit、recipient accepted/rejected/applied event、独立した重複照合、7日連続安定の基準を満たす記録は依然未取得・未認定。`failure=false`や`completed`は配信・業務成功・宛先受領を意味しない。
+
+併せてDrive検索で見つかった `20261128_CORE_restore_QA_HQ_DELTA_v1` と `CORE_20261128_crossstate_restore_checkpoint_v1`（metadata更新はいずれも2026-12-03 12:34 UTC頃）を読み、S01のWindows実機原票未取得、自然2周期/queue現地原票未取得という報告を確認した。これらは状況報告で、原票自体ではない。`stage0_runs.jsonl`、Windows native `.evtx`、P210 cutoff訂正原典、owner/claim権威registerの個別原本を示す直接結果は、今回の限定Drive検索では見つからなかった。検索範囲外も含む不存在の証明とはしない。
+
+### 差分・未取得事項
+
+- P210 cutoff不一致の訂正原典と、scope/ref/timezone/測定UTCを揃えた権威記録は未取得・未解消。
+- B16 P276 / Build P262のblob参照差は未解消。Build P266文書とB16 P280まで再確認したが、P276/Build P262作成元の訂正原典・訂正commitは確認できない。B16 P279によるP277表の局所修正を上流差分の解消とは扱わない。
+- Commercial P282のCORE P288誤pathはP283累積文書で実path `codex/returns/core.md` に訂正済み。P282当時のcommit treeは変わらない。P284も後続文書の訂正を含むが、tracker業務証跡の取得を意味しない。
+- 事業51–100通常名元laneは今回のref列挙で見つからず、P209再送・push未完了は本部提示情報以上の独立確認なし。代替P302は元laneの証明ではない。
+- Windows原票11群とprivate transfer/manifest、CMD1020の適合attestation・正式issuer ACK・refusal execution原票・receiver側独立確認、owner/claim権威原票、P210原典、7 jobのreceipt/audit/宛先event/独立重複照合/7日安定証跡はいずれも未取得。CMD1020指令原本と4つの過去ACK文書はDriveで確認したが、全てBLOCKED/不適用でgateを満たさない。今回7 jobのlatest metadataは取得したが、履歴/receipt/audit等の不足を埋めない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。既存キューとjobには触れていない。未取得・未着は推測で埋めていない。モデル・設定変更なし。
+
+### やりのこしたことは？（巡回293）
+
+- Windows原票11群とprivate manifest/receiptを承認済みprivate経路で受領し、群別hash・size・取得UTC・run/cycle・execution IDを受領側で照合する。
+- CMD1020は指令原本と4つの過去ACK文書を確認済み。適合attestation、正式issuer ACK/receipt、refusal execution原票、receiver側独立確認は取得する。揃うまで`BLOCKED`を維持する。
+- P210訂正原典、owner/claim権威記録、既知のblob/path差分の作成元訂正原典を取得する。
+- 既存7 jobの全履歴・receipt・設定監査・宛先event・独立重複照合・7日安定証跡を権威sourceからread-onlyで取得する。今回確認したのはlatest metadataだけ。job/queueは変更・実行しない。
+- HQ P274と事業51–100通常名元laneは到着後に別cutoffで確認する。Build P266、Commercial P284、代替P302は本巡回で実読済み。
