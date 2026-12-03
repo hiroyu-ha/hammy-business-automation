@@ -1654,3 +1654,23 @@ P210 cutoff不一致は訂正要・未解消。訂正commitまたは独立時点
 - P210不一致の訂正根拠または独立時点差原典。
 - Build P226完了本文の実読とP225 cutoffとの差の確認。
 - 商業P239の後続HQ/Buildへの収載確認。
+
+
+## 巡回241 — 状態
+
+P240完了SHA `71a03588954bc5cf447d76c21943104ca827b606`は開始時の商業ref・fetch後HEADに一致。P240本文と返却3文書blobを照合した。
+
+HQ P230の実検証本文は`554add18289f68a1371606a7ac09384eb7bc8ae9`（`codex/returns/hq.md` blob `62fce1ab88fd59a54b74d7d646b78b0f720c5d99`）。指定先端`fdd73aa152d0909d7376ac65e716a823737be145`は後続注記（hq.md blob `7ac569487dfaca0b975794afaaeec6b52966d4e1`）。P230 cutoffは商業P239で、P240は後着。
+
+Build P226 `a2393321be1ed24f7f116c842004c49028d2bb0c`と5更新path/blobを実読。主cutoffは商業P239でP240は後着。HQ231/Build227は開始時未着・未読。
+
+正規tracker/custodian・実担当者・公式最新照合日は未取得。必要原票は正規登録と権限台帳、scope/期間付きassignment/claim/履歴、公式date fieldと必要時audit event。取得役割はsystem-of-record登録管理者・責任台帳/ACL管理者・assignment台帳管理者・field/audit管理者。承認済みprivate read-only経路で取得し、本部がscope、期間、権限、根拠、日付意味/timezone/latest eventを照合する。案件値等は記録しない。照会文は未送信。
+
+P210 cutoff不一致は訂正要・未解消。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし、モデル/設定/job変更なし。
+
+### やりのこしたことは？
+
+- tracker/custodian・実担当者・公式最新照合日の原票取得と本部照合。
+- P210不一致の訂正根拠または独立時点差原典。
+- HQ231/Build227の到着後実読。
+- P240返却の後続cutoffへの収載・検証確認。

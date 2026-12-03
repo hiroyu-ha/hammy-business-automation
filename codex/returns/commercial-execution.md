@@ -1,3 +1,13 @@
+## 巡回240完了本文・先端SHA照合（巡回241開始時）
+
+開始時`git ls-remote`の`codex/commercial-return`先端`71a03588954bc5cf447d76c21943104ca827b606`は、本部提示の巡回240完了SHAと一致し、fetch後HEAD/commitも一致した。親はP239 `89a787fdd3a80f4e0aa403ff9259f0d819fed2bb`、subject `Record patrol 240 HQ and build cutoffs`、author/committerは`LPアトリエハマ <lpatorieham@gmail.com>`。P240完了本文を実読し、P239からの前進とSHA記載を確認した。本部提示完了時刻20:20:02 JSTとGit commit時刻20:19:31 JSTは区別する。
+
+| 巡回240返却文書 | blob SHA |
+|---|---|
+| `codex/returns/commercial-execution.md` | `98ab09674520806efe86d29e988232f97bbf7cbc` |
+| `codex/returns/commercial-owner-handoff.md` | `80cbddb2c18cebf6146745883bc7387f43ab6177` |
+| `divisions/commercial-execution.md` | `80ab48058e061c99a01032eb71d0e7d01d16d031` |
+
 ## 巡回239完了本文・先端SHA照合（巡回240開始時）
 
 開始時`git ls-remote`で実測した`codex/commercial-return`先端`89a787fdd3a80f4e0aa403ff9259f0d819fed2bb`は、本部提示の巡回239完了SHAと一致し、fetch後HEAD/commitも一致した。親はP238 `c8387f9e4a3eca98b913be0d558d58dd3ca66591`、subjectは`Record patrol 239 HQ and build cutoffs`、author/committerは`LPアトリエハマ <lpatorieham@gmail.com>`。巡回239追記本文を実読し、P238完了・前進の記載と先端SHAの一致を確認した。完了時刻20:05:23 JSTは本部提示値、commit時刻20:04:57 JSTはGit値として区別する。
@@ -3858,3 +3868,55 @@ STOP・HOLD50維持。対外送信・問い合わせ送信なし。判定変更�
 - P210 cutoff不一致を解消する訂正commitまたは独立時点差原典を取得し、訂正要否を根拠付きで確定する。
 - Build P226の完了本文を取得して実読し、本文・ref・集約範囲を照合する。現時点では完了本文未読。
 - 商業P239をHQ/Buildの後続cutoffで実際に読了・収載した証跡を確認する。
+
+
+## 巡回241追記 — HQ P230・構築P226の実読とcutoff
+
+### 開始時refと受領区分
+
+作業開始時`git ls-remote --heads origin codex/commercial-return codex/hq-return codex/build-out feat/initial-handover-index`を実行し、その値からfetchした。商業`71a03588954bc5cf447d76c21943104ca827b606`、HQ `fdd73aa152d0909d7376ac65e716a823737be145`、Build `a2393321be1ed24f7f116c842004c49028d2bb0c`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。HQ231とBuild227は本部指示上送信中。開始時の該当branch先端はHQ `fdd73a…`、Build `a23933…`のままで、後続本文は未着・未読として区別する。
+
+### HQ P230検証本文とP230後続注記
+
+指定されたHQ SHA `fdd73aa152d0909d7376ac65e716a823737be145`は、commit subjectが`Record post-cutoff refs for patrol 230`の後続注記であり、HQ P230の検証本文そのものではない。P230本文は親 `554add18289f68a1371606a7ac09384eb7bc8ae9`（親 `9771832c16c73a8aa367223a9eab0157702bf615`、subject `Record patrol 230 independent verification`）で、`codex/returns/hq.md` blobは`62fce1ab88fd59a54b74d7d646b78b0f720c5d99`。指定後続注記`fdd73a…`の同path blobは`7ac569487dfaca0b975794afaaeec6b52966d4e1`。両方をそれぞれ実読した。
+
+HQ P230の表では商業P239 `89a787fdd3a80f4e0aa403ff9259f0d819fed2bb`とexecution `071eeabc984bcca9064c4a7612e13f0cbdda6ea9`、owner-handoff `cd501db459204fc0934c31429ebbd4f978b6ac6f`、division `10f402216e3b101c30d14cfd1d00da778df88c29`が文書cutoffとして記録される。したがってP240返却 `71a035…`はP230検証cutoff後であり、HQ P230に検証済みとして含まれない。P230本文はP210を訂正要・未解消とし、業務原票を独立確認したとは扱っていない。後続注記はcutoff後に観測したrefを追記するもので、P240を本文検証した証跡ではない。
+
+### Build P226集約
+
+Build P226は`a2393321be1ed24f7f116c842004c49028d2bb0c`（親`eb390d6c8ebfbecac3e5e705ba5a72555ea52b3d`、subject `Aggregate patrol 226 HQ and department returns`、Git時刻20:10:03 JST）。本部提示の完了時刻20:10:29 JSTとは区別する。commit差分とFINAL-v2 P226節を実読し、変更5文書のtree blobと照合した。
+
+| P226集約で実読したpath | blob SHA |
+|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `e6d963f2f20bf826d4573bd4cc07646060032623` |
+| `codex/returns/build-out/checklist-proposal.md` | `18d70ff684e969d5caa37ea92c68daff05e9edda` |
+| `codex/returns/build-out/jobs-dossier.md` | `5b809c9b783221232b0730260b418fae423827c2` |
+| `codex/sessions/registry.md` | `0fb80f5a49adfc103ba1c1326eb5c6ec09c1be15` |
+| `operations/stability-ledger.md` | `e363cc33e77ffb83eb750c20d9a19a3dab65f3ea` |
+
+P226 FINAL-v2およびregistryの商業cutoffはP239で、source commitは`89a787fdd3a80f4e0aa403ff9259f0d819fed2bb`、3文書blobはP239 source treeのexecution `071eeabc984bcca9064c4a7612e13f0cbdda6ea9`、owner-handoff `cd501db459204fc0934c31429ebbd4f978b6ac6f`、division `10f402216e3b101c30d14cfd1d00da778df88c29`と一致する。Build P226はP239のGit返却を集約したが、P240 `71a035…`はP226 commit後のため含まれない。checklist-proposalは本体判定を変更せずPASS格上げなしと記録。jobs-dossier/stability-ledgerは既存7 jobのread-only metadata観測でdelivery `unknown`、receipt等未取得、同日観測のみで7日連続安定未立証、job操作なしと記録する。これらはシステム業務原票の独立照合を意味しない。
+
+### tracker/custodian・実担当者・公式最新照合日
+
+正規tracker/custodian、実担当者、公式最新照合日の原票はいずれも未取得。最新照合日そのものは推測で記入しない。照会文を送信していない。必要原票・責任主体・本部の照合点は次のとおり。
+
+| 項目 | 必要な原票 | 持ち主の役割 | 取得経路と本部照合 |
+|---|---|---|---|
+| 正規tracker/custodian | system-of-record正式登録（canonical ID、scope、期間、tab/view/schema）と責任台帳の有効custodian行・ACL権限監査 | system-of-record登録管理者、責任台帳/ACL管理者 | 承認済み非公開read-onlyで原票取得。HQが登録ID・scope・期間・実権限の一致を確認。|
+| 実担当者 | 対象scope/期間のassignment正本、owner/claim受諾時点、根拠記録ID、変更・引継ぎ履歴 | assignment台帳管理者 | 承認済み非公開read-onlyで取得。HQが期間内の有効assignment/claimと根拠・履歴を照合。|
+| 公式最新照合日 | 正規tracker確定後の日付field定義/ID/timezone/scope/value。必要に応じaudit/reconciliation event ID、実施時刻、記録時刻、actor role | tracker field閲覧権限者、audit/reconciliation-log管理者 | 承認済み非公開read-onlyで取得。HQが実施日と更新日時の意味、timezone、scope内の最新確定eventを照合。|
+
+公開返却に案件値、顧客/個人情報、セル値、認証情報、非公開locatorは含めない。原票の取得・照合までは3項目すべて未取得。
+
+### P210 cutoff不一致
+
+HQ P230本文とBuild P226集約資料で、P210 cutoff表の訂正commit、独立した時点差を示す時刻付き原典、または独立した時点差説明を確認できない。状態は**訂正要・未解消**。外部原典の不存在は推定しない。訂正根拠が得られるまでcutoff表・判定を変更せず、PASS格上げもしない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル/設定/ChatGPT定期ジョブの変更・新規作成・再有効化なし。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian、実担当assignment/claim、公式最新照合日の原票を各持ち主の役割から取得し、本部が照合する。
+- P210不一致を解消する訂正commitまたは独立時点差原典を得て、訂正要否を根拠付きで確定する。
+- HQ231検証・Build227集約が到着後、本文/path/blobとcutoffを実読確認する。開始時は未着・未読。
+- P240返却 `71a035…`がHQ/Buildの後続cutoffに収載・検証されたか確認する。

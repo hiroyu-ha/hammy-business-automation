@@ -2049,3 +2049,19 @@ P210 cutoff表は**訂正要・未解消**。訂正commitまたは独立時点�
 - P210 cutoff不一致の訂正根拠または独立時点差原典。
 - Build P226完了本文の実読と集約範囲照合。
 - 商業P239の後続HQ/Build検証・集約への収載確認。
+
+
+## 巡回241 — HQ/構築cutoff・未取得項目
+
+- P240完了本文SHA `71a03588954bc5cf447d76c21943104ca827b606`は開始時refとfetch後HEADに一致。P239からの前進を確認。返却blob: execution `98ab09674520806efe86d29e988232f97bbf7cbc`、handoff `80cbddb2c18cebf6146745883bc7387f43ab6177`、division `80ab48058e061c99a01032eb71d0e7d01d16d031`。
+- 指定HQ `fdd73aa152d0909d7376ac65e716a823737be145`はP230後続注記（hq.md blob `7ac569487dfaca0b975794afaaeec6b52966d4e1`）。HQ P230検証本文は親 `554add18289f68a1371606a7ac09384eb7bc8ae9`（blob `62fce1ab88fd59a54b74d7d646b78b0f720c5d99`）。いずれも実読。P230 cutoff商業P239、P240は後着。
+- Build P226 `a2393321be1ed24f7f116c842004c49028d2bb0c`を実読、5 path/blobはcommercial-executionの巡回241節に記録。Build cutoff商業P239。P240はP226後。
+- HQ231/Build227は開始時のrefに未着、本文未読。
+- tracker/custodian、実担当者、最新照合日は未取得。原票・持ち主の役割・read-only取得経路・HQ照合点はcommercial-executionの巡回241節を参照。問い合わせ送信なし。
+- P210 cutoffは訂正要・未解消。訂正commit/独立時点差原典なし。
+
+### やりのこしたことは？
+
+- 3項目の原票取得と本部照合。
+- P210 cutoff不一致を解く一次根拠。
+- HQ231/Build227到着後の実読とP240 cutoff確認。
