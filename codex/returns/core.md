@@ -8607,3 +8607,79 @@ STOP・HOLD50維持。CMD1020 `BLOCKED`維持。判定変更0・PASS格上げ0�
 - P210訂正原典、Clarify項目4の権威inventory、owner/claim・業務原票、既存7 jobの全履歴/receipt/audit/宛先照合/7日安定証跡をread-onlyで取得する。
 - Commercial P286対Build P267 cutoff差の権威同期記録、B16 P276/Build P262およびB51 P303/P304の作成元訂正原典を確認する。
 - 事業51–100通常laneのref/本文を代替laneと分けて取得し、HQ/Buildの後続cutoff（Build P268等）を到着後に実読する。
+
+## 巡回296 — Windows原票受入照合の継続とcutoff訂正
+
+### 開始時ref・fetch
+
+最初の`git ls-remote`はHTTPS認証で失敗し、出力は `fatal: could not read Username for 'https://github.com': No such device or address`。その後、同じシェルで再測定した`git ls-remote origin 'refs/heads/codex/*'`は成功し、その値から`git fetch origin '+refs/heads/codex/*:refs/remotes/origin/codex/*'`を実行した。fetchは成功。作業開始時CORE先端は依頼のP295 `73ebe8fa2560e3004c712ed9ad0dc064136f6264`、親P294 `fd7807fbedbfde0873a1bbe5f5ccab58c0f0503c`と一致。fetch後の作業treeはclean、`git log -1`はauthor/committerとも `LPアトリエハマ <lpatorieham@gmail.com>`。この実行ではローカルGitの認証接続が復旧したため、GitHub API書込みは使用していない。
+
+開始時に実測したref：
+
+| branch | SHA |
+|---|---|
+| `codex/core-return` | `73ebe8fa2560e3004c712ed9ad0dc064136f6264` |
+| `codex/hq-return` | `ac850fec4de2ce7dec0215c679ac08a44d9a5cd4` |
+| `codex/build-out` | `1932f8a757a094001c1439e38748f7c61530243e` |
+| `codex/businesses-1-15-return` | `32d39f03cbbdf8c997438a6d805edce9082b9eb9` |
+| `codex/businesses-16-50-return` | `fb926e04405722850b58ef2651efc9b6a14019d9` |
+| `codex/businesses-51-100-return` | `0c98711ea7ead91a8431aa2e201283f179d0d1e9` |
+| `codex/commercial-return` | `e1cff5f9fbdf03d837ef310de26b0653983d2fec` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+
+### 最新の返却cutoffで読めた範囲
+
+各refのcommit graph、本文差分、path/blobを確認した。累積文書は巨大なため、HQ P278・B1/B16 P289・Commercial P292は当該commit差分と末尾の巡回記録を読了範囲とする。Build P271の集約本文、B51 P316の追記、CORE P295の全文は取得して読んだ。
+
+| lane | commit / parent | 実読path — blob | この巡回で確認した範囲 |
+|---|---|---|---|
+| CORE P295 | `73ebe8fa2560e3004c712ed9ad0dc064136f6264` / P294 `fd7807fbedbfde0873a1bbe5f5ccab58c0f0503c` | `codex/returns/core.md` — `2b1425a08e0f45d41c29a39a804aa97686fe767a` | P295全文と前回の未取得・BLOCKED記録を確認。 |
+| HQ P278 | `ac850fec4de2ce7dec0215c679ac08a44d9a5cd4` / P277 `670076484094d573ec9accfb0a520a81ef99247f` | `codex/returns/hq.md` — `d9f1906e21e2192065b077140d0d8ca7c72505d9` | P278差分・末尾cutoffを確認。HQはCORE P295を明示的に収載し、11群とCMD1020 issuer/実行/receiver証跡未取得、`BLOCKED`と記録。P295の独立機械証跡ではない。|
+| Build P271 | `1932f8a757a094001c1439e38748f7c61530243e` / P270 `13cf883d733c9e01c3e50504672183e025976265` | `codex/returns/build-out/patrol-271.md` — `4fac1749adf9385a7798cbe342c90c278f8f7e68` | 集約本文を読了。CORE P295を最新実測として記載。Windows 11群、hash/size/UTC/run-cycle/receipt、CMD1020 issuer・実行/拒否・receiver証跡は未取得。P296は当該cutoffに未着。既存7 jobについてはBuild文書上のread-only peekを記載し、全履歴/receipt/audit等や7日安定は未取得・未認定。 |
+| 事業1–15 P289 | `32d39f03cbbdf8c997438a6d805edce9082b9eb9` / P288 `d4707c5165a15870b4ffaaa61e5f0d4f4c93d8f8` | `codex/returns/businesses-1-15.md` — `7d092da5cd9a20456214e5c3954f16b28f126d92` | P289差分を実読。P283 parent訂正原典と個別業務原票/owner/claimは未取得のまま。 |
+| 事業16–50 P289 | `fb926e04405722850b58ef2651efc9b6a14019d9` / P288 `df13da42dd96847d9ecd33c2c0d59b7e21bb0d34` | `codex/returns/businesses-16-50.md` — `540245cde6093fe3e37464e6eeb3a9d9153cf9e9` | P289差分を実読。P210、P283 parent、B16 P276/Build P262 blob・P304/P303 blobの訂正原典と個別業務原票/owner/claimは未取得。 |
+| 事業51–100 P316（代替返却） | `0c98711ea7ead91a8431aa2e201283f179d0d1e9` / P315 `d09dd800cac5f2a1b9f6453e5a1c7a0c7b3b9b8c` | `codex/returns/businesses-51-100-patrol316.md` — `0ffba8a914945a83b206bfb4a458805b04e92535` | P316追記を実読。5事業とitem08全50件の原票/owner/claim/QA未取得。代替返却は通常laneの証拠でない。 |
+| 商業P292 | `e1cff5f9fbdf03d837ef310de26b0653983d2fec` / P291 `d8fddad5a00d6551bde842ecf50dfdd0ee3fbede` | `codex/returns/commercial-execution.md` — `aa12d17139a0e505b050cf92a239bfb39f775468`（同commitのowner-handoff/division文書も差分確認） | P292の差分を実読。正規tracker/custodian/ACL、現owner/claim、公式照合日・auditは未取得。 |
+
+HQ P278とBuild P271はCORE P295を文書上収載している。Build P271のcutoff後に到着したCORE P296は両文書に含まれない。今回読んだHQ/Build文書は返却の記載・cutoffの確認であり、Windows実機原票・配備・受入の独立証拠ではない。
+
+### 事業1–15 P283の親SHA欄を訂正
+
+Git commit graphで事業1–15 P283 `45b83ed4de91b05ce98562038352f598fbfc189a` の実parentはP282 `dfe08e585b50ca763dd4d854cf25162fdb9e7761`。このP282の親が `2a2a2b2ea4612e31e80122a91e7471618af2f042` である。CORE P295、HQ P274、Build P268に記載されたP283のparent `2a2a…` は一世代前で誤りだった。P283のcommit SHA、path `codex/returns/businesses-1-15.md`、blob `0af78a8c86da6282a9826bd9f13952620b42166f` は一致し、誤りはparent欄のみ。P283の親実測を訂正する作成元原典は引き続き未取得であり、過去commitは書き換えない。HQ P278/Build P271はP283親の作成元訂正原典を提示していない。
+
+### Windows原票11群の受入状態
+
+この巡回ではWindows実機へアクセスしておらず、新しい原票bytes、private manifest/receipt、receiver側再hash結果を受領していない。11群はすべて未取得のまま。取得UTC、SHA-256、size、run/cycle、execution IDは未記録で、推測で補っていない。以下の役割/sourceは到着時に確認する対象であり、実名custodian・権限・private転送先が確認済みという意味ではない。
+
+| 群 | 受領時に必要な原本・照合先 | 取得を担う役割と経路（未確認） | 今回の結果 |
+|---:|---|---|---|
+| 1 | S01 deployment/version manifestと対象deployed bytes | deployment custodian/operator、配備root/manifest。承認private転送後、受領側再hash | 未取得。 |
+| 2 | `stage0_runs.jsonl`と既存の自然cycle 2件 | Windows host/task custodian、既存run記録 | 未取得。cycleを起動して補わない。 |
+| 3 | 対象cycleのSystem/Application native `.evtx` | 対象hostのevent-log custodian、元EVTXと既存時間境界 | 未取得。 |
+| 4 | verify issue原文、collection JSON、対応Event/Action evidence | verifier/diagnostic operator、元issueと対応execution ID | 未取得。 |
+| 5 | 同一failure runのqueue data、完全traceback、deployed source、schema | queue/service custodian、同一run IDで結ばれたsystem records | 未取得。 |
+| 6 | receiver verifier source/deployed versionとissuer拒否execution log | receiver verifier custodianとissuer operator、各側の元ログ | 未取得。 |
+| 7 | CMD1020 rev3 local full SHA-256原本または適合attestation | Windows operatorとCMD1020 issuer、正式bytes/発行記録 | 未取得。CMD1020 `BLOCKED`。 |
+| 8 | CMD2342原本、issuer宣言hashとbody boundary根拠 | CMD2342 issuer/custodian、原本・計算入力 | 未取得。境界は推定しない。 |
+| 9 | S01/queue/receiverのcurrent owner/claim、有効期間と受諾 | 各asset ownerと権威claim-register custodian | 未取得。人名/claimは推測しない。 |
+| 10 | FLEET snapshotとaggregate→実job/process mapping | FLEET/Windows管理者、snapshot時刻と実機mapping | 未取得。 |
+| 11 | 群別manifestとprivate transfer/receiver receipt | 送信元・受領側custodian、転送auditとreceiver再hash記録 | 未取得。 |
+
+受領時にcustodian・権限・承認private経路を確認し、1ファイル単位でSHA-256/sizeを再計算、取得UTC/run-cycle/execution ID/snapshot/mappingと権威sourceを照合する。不一致、欠落、重複、別run、権威source不明、issuerまたはreceiver証跡不足は保留。raw/private bytesやprivate locatorは公開repoに置かない。
+
+### 未取得・不変条件
+
+- CMD1020は `BLOCKED` 維持。適合attestation、正式issuer ACK、拒否execution原票、receiver側独立確認は新規取得なし。過去返却に記録された指令/旧ACKは今回の受領物として数えない。
+- P210 cutoff不一致の訂正原典は未取得・未解消。scope/ref/timezone/測定UTCがそろった権威記録が必要。
+- owner/claimの権威register、有効期間・受諾記録は未取得。
+- 既存7 jobの全履歴・receipt・設定監査・宛先記録・独立重複照合・7日安定証跡は本巡回では新規read-only取得していない。Build P271の文書記載を新規job照会とは扱わない。
+- 既存未送信キューにはアクセス・操作していない。
+- STOP・HOLD50維持、判定変更0、PASS格上げ0。対外送信・応募・投稿・納品なし。job、モデル、設定は変更なし。個人情報・認証情報・顧客非公開情報を追加していない。
+
+### やりのこしたことは？
+
+- Windows原票11群とprivate manifest/receiptを、権限確認済みcustodianから受領し、群別hash・size・UTC・run/cycle・execution ID・snapshot/mappingを照合する。
+- CMD1020適合attestation、issuer ACK、拒否execution原票、receiver独立確認を取得する。取得まではBLOCKEDを維持する。
+- P210訂正原典、owner/claim権威記録、既存7 jobの全履歴/receipt/監査/宛先記録/独立重複照合/7日安定証跡を取得する。
+- P283 parent誤記について、HQ/Buildの訂正状況と作成元原典の有無を次cutoffで確認する。CORE側では本追記に記録済み。
+- CORE P296を含む後続HQ/Build検証・集約cutoffを別々に再実測・確認する。
