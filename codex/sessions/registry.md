@@ -3217,3 +3217,22 @@ P258 push後の再測定でB16 ref `e68bfa8795936f28f2742cac748ba4b3db6270e9`へ
 | checklist | `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | `acceptance/checklist-20.md` — `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` | 読取のみ、判定据置き。 |
 
 読了後の`ls-remote`でHQは`185f9ea34ab75e0acd594edf65418a59376c4cef`、B51代替は`a98069e32a9b47fbdf65710207600ec0cf72aaef`へ前進。SHA-only、未fetch・未読・未検証、本cutoff外。巡回番号や完了状態を付与しない。P210訂正要・未解消、clarify項目4未解消、判定変更0/PASS格上げ0、STOP/HOLD50維持。
+
+
+## 巡回260 source registry（2026-12-04 JST）
+
+開始時`git ls-remote`とfetchで、Build P259 `a4e1a2ba004a13d60e477cc3c9cb3f53ce8a80e7`、HQ P268 `9ca1a245fadc67ed2667b59ca89ccfd3191b2e07`、B1 P276 `a053ea3c0a93ad37945aa77b75685fcb1a380104`、B16 P274 `2bd221bb350ad708b4ff104efbd383ba8f59d590`、B51代替P292 `8e839c45c73c75897284942e094d1562331121a5`、商業P277 `292de99352636def66c9d6b139a9bf42eb6e50d6`、CORE P283 `d5af278e8c123c3ded8f5052391650782bfaca4b`を確認。各本文/path/blobと未取得は[`patrol-260.md`](../returns/build-out/patrol-260.md)に記録。
+
+| lane | 実測commit / parent | 実読path — blob | 状態 |
+|---|---|---|---|
+| HQ P268 | `9ca1a245fadc67ed2667b59ca89ccfd3191b2e07` / `185f9ea34ab75e0acd594edf65418a59376c4cef` | `codex/returns/hq.md` — `049cc6f4155e8a2708ed413b5b426198b4b340ed` | P291/P282のHQ P266参照とHQ実測P267の差を記録。訂正原典なし。|
+| 事業1–15 P276 | `a053ea3c0a93ad37945aa77b75685fcb1a380104` / `ed85d7b41a7d92adfcb1825f050b3bd8989bfe98` | `codex/returns/businesses-1-15.md` — `43989fd6c3166574e71c8c0f18cfd1fb3d8a99c6` | B04/B06等の業務原票・owner/claim未取得。|
+| 事業16–50 P274 | `2bd221bb350ad708b4ff104efbd383ba8f59d590` / `c5185031878300ca5c3c100fcc6b57e87c01bc1c` | `codex/returns/businesses-16-50.md` — `67ebf17faeb0f90b300fd4d6dba27782f567ce24` | B16 P273/P274はHQ P268/Build P259のB16 P272 cutoffに遡及しない。業務原票未取得。|
+| 事業51–100代替P292 | `8e839c45c73c75897284942e094d1562331121a5` / `a98069e32a9b47fbdf65710207600ec0cf72aaef` | `codex/returns/businesses-51-100-patrol292.md` — `3f2d6d44bc17d289e831865afffe8804264a828f` | 最小要旨読了。通常名元lane未取得。|
+| 商業P277 | `292de99352636def66c9d6b139a9bf42eb6e50d6` / `61bcf8cb0384cf470835ef585a727733945dcc72` | execution `fb06ea7b944198e55c2341402e5ded66b3438086`; handoff `0d500711176dd9c220d1a52de987bfacd2066256`; division `3e8a32eff1baa5bd2fb98e4da2d95b734262b4c0` | 3文書読了。正規tracker/現claim/最新照合日未取得。|
+| CORE P283 | `d5af278e8c123c3ded8f5052391650782bfaca4b` / `1dfeaa524355885aa2b153ff4cac8d5fc50fff5c` | `codex/returns/core.md` — `ce0ed173d5411b04b93da200126c1c9dad034d64` | Windows原票11群/CMD1020 issuer ACK未取得、BLOCKED。|
+| checklist | `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | `acceptance/checklist-20.md` — `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` | 読取のみ、判定据置き。|
+
+P210訂正要・未解消、clarify項目4未解消、判定変更0/PASS格上げ0、STOP/HOLD50維持。返却SHA/path/blobのGit照合は業務原票やネイティブ完了画面の独立確認を意味しない。
+
+作業中・読了後の再測定でB51代替は開始時P292 tip `8e839c45c73c75897284942e094d1562331121a5`から`c79e318d381fa51cc96ea88e373feb871c4fce0a`へ、COREはP283 `d5af278e8c123c3ded8f5052391650782bfaca4b`から`4b1d206a8759db999ce7ba16345c5a0278b145d2`へ前進。SHA-only、未fetch・未読・未検証、今回cutoff外。巡回番号/完了状態は推定しない。他の対象refは測定時点で開始値不変。

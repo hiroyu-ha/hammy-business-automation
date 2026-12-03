@@ -5357,3 +5357,14 @@ P258 push後にBuild先端`625cf227ca53f576c7a99a20984a5df8f0bc20d1`を`ls-remot
 P210 cutoff表は訂正要・未解消（訂正原典なし、時点差の認定なし）。現owner/claim、各部門の個別業務原票、B51–100元lane、Windows原票11群、CMD1020 issuer ACK/根拠原本、既存7 jobのreceipt/設定監査/独立重複照合、商業trackerの正規所在・最新照合日、clarify項目4訂正/private ref inventory、7日連続安定はいずれも未取得。各々の必要情報源は巡回259記録に列挙。
 
 20項目は本体`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / `acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`の現行表示に同期して据置き。判定変更0、PASS格上げ0。本体は編集していない。ジョブ状態は管理面で再測定しておらず、安定台帳の日数に算入なし。STOP/HOLD50維持、job変更・対外送信等なし。詳細は[巡回259](patrol-259.md)。
+
+
+## 巡回260集約（2026-12-04 JST）
+
+開始時に前任巡回259完了 `a4e1a2ba004a13d60e477cc3c9cb3f53ce8a80e7`を再測定して一致を確認。HQ P268、事業1–15 P276、事業16–50 P274、事業51–100代替P292、商業P277、CORE P283をcommit/path/blob単位で実読し、登録簿と[`patrol-260.md`](patrol-260.md)に記録した。HQ P268は文書cutoffの独立照合であり、各部門の現行業務原票やclaimを検証済みとは扱わない。P291/P282のHQ P266参照とHQでのP267実測の差は訂正原典なしで未解消。Build P259での各cutoff以降の返却は過去cutoffへ遡及させない。
+
+P210 cutoff表は訂正要・未解消。clarify項目4の矛盾も未解消。現owner/claim、個別業務原票、事業51–100元lane、Windows原票11群、CMD1020根拠/ACK/receiver照合、7 job receipt/settings audit/宛先event/独立重複照合、商業tracker正規所在・最新照合日、7日安定は未取得。必要情報源と閉じる役割は巡回260記録に列挙。
+
+20項目は本体`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / checklist blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`どおり据置き（PASS 01/02/03/19、Difference found 05、In progress 04/09/10/11/12/16/17/18/20、Not retrieved 06/07/08/13/14/15）。判定変更0・PASS格上げ0、本体編集なし。Job管理面の再測定なし、安定日数加算なし。STOP/HOLD50維持。対外送信・job変更なし。
+
+読了後の再測定ではB51代替が`c79e318d381fa51cc96ea88e373feb871c4fce0a`、COREが`4b1d206a8759db999ce7ba16345c5a0278b145d2`へ前進した。SHA-onlyで、本文未読・未検証・本cutoff外。巡回番号や完了状態を付けず、集約対象には含めていない。
