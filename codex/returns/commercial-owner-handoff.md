@@ -2537,3 +2537,24 @@ Driveの商業マスターv35全文をread-onlyで読み、正規system-of-recor
 
 - 表の各役割からread-only原票を取得し、本部が3項目とP210の原因を照合すること。依頼文面は下書き済みだが未送信。
 - P210訂正原典またはscope・timezone・測定時刻付き独立原本が得られるまで訂正要・未解消を維持。
+
+## 巡回265 — 最新HQ/Build読了cutoffと原票請求の継続
+
+開始時`git ls-remote`でcommercial P264 `983c77bf091c21191bea5ad186313f4713cd13bf`（P263 `e8c48f9b09026c4bd1c0bb29d95e4240bdece73e`の子）を確認。HQ tip `8727416dcd52a68dc70ae62ba66c5cf210cc7a7c`、Build P248 `117b78927e10bb0507953ea408b0b839d6b4796b`をfetchし実読した。
+
+| 出典 | 実読文書/blob | cutoffと留保 |
+|---|---|---|
+| HQ P256独立検証 `40f67375f7f6156bfcf167e6acb4df7b389fb846` | `codex/returns/hq.md` blob `1927c3c8d94a4576ddc8369ea47f781f5b5c5a60` | Build P247およびその開始時部門refを対象にした独立文書照合。P210未解消・業務原票未取得を維持。P248/P264の元検証cutoffではない。|
+| HQ最新tip `8727416dcd52a68dc70ae62ba66c5cf210cc7a7c` | `codex/returns/hq.md` blob `a357f7bc09baa18d07f3525866bb5023614a609a` | P256後着追記にBuild P248と商業P264の追加実読記録。元cutoffと後着追記は別扱い。|
+| Build P248 `117b78927e10bb0507953ea408b0b839d6b4796b` | FINAL-v2 `51b3ad7f2b7023aa0a739dfa65939301ea7f21be`; checklist `50cface41c577cafe3ee9c0a490314408cb7e193`; jobs `5d53b20d0b1105ce9a2edd93c92cfa9c537616e9`; registry `2c3fedbb1c7d004ef00ebc9405b4dec6910ddc82`; stability `7f4db3e275aa2961cd26e3a98b3f8a59b57762a7` | P248元cutoffは商業P263の3 blob。P264は含まれない。tracker原票未取得、P210未解消、job管理面未観測・7日安定未認定。|
+| Commercial P264 `983c77bf091c21191bea5ad186313f4713cd13bf` | execution `b9e7e4070a4876b9772600928ecc60830596b16e`; handoff `ca73f569162b4925d56fc6ae0d9da62b596492cb`; division `dca33b1e488bc537cd89fc8ac2e49a9973532819` | 3文書を再読。権威tracker登録/ACL、実assignment/accepted claim、公式date field/audit eventの原票は追加されておらず、未取得。|
+
+前節の依頼セットは現状の取得要求として維持する。取得時に受領するデータ形式も明確化する：tracker登録/ACLは適用期間を含むread-only exportまたは署名/監査識別子付き原本、assignmentは対象scope・有効期間・accepted/取消eventを含むledger export、公式照合日はschema/field定義とtimezoneを添えた完了event一覧（event ID、実行時刻、記録時刻、actor role、結果）。公開repoへ個人名・顧客値・非公開URL・原票bytesは転記しない。HQは同一scope・期間・event IDで選定を再現し、file-ownerやsheet更新時刻を代替証拠にしない。
+
+P210の不一致も未解消。作成者/記録管理者が発行した訂正commitまたは同一scope別のrefと測定UTC/timezoneを載せた独立原本が必要。HQ P256/Build P248にも該当原本なし。照会文は送信していない。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし。
+
+### やりのこしたことは？
+
+- tracker/custodian・ACL、現assignment/claim、公式date-fieldと最新完了audit eventの権威原票を各管理役割からread-only取得し、本部照合。
+- P210表作成者/記録管理者の訂正commitまたはscope/UTC・timezone付き原本を取得し、処置を確定。
+- Build P248元cutoff後のcommercial P264を次のBuild集約へ、HQ P256後着読了後の検証対象として正しく区別・追記する。

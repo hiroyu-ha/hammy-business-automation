@@ -1961,3 +1961,13 @@ Build P247もP210 cutoff表不一致を訂正要・未解消とし、正規track
 持ち主役割ごとの原票・read-only取得経路・本部照合点は`codex/returns/commercial-owner-handoff.md`巡回264表に記録。STOP/HOLD50維持、照会文/対外送信なし、判定変更/PASS格上げなし、定期job/model/settings変更なし。
 
 やりのこし: 正規tracker/custodian ACL、実assignment/claim、公式date field/latest audit eventの原票取得と本部照合; P210訂正原典または独立時点差記録の取得・訂正要否確定; commercial P263を含む後続HQ/Build cutoff確認。
+
+## 巡回265 — 最新集約と検証のcutoff差
+
+開始時の自部門先端P264 `983c77bf091c21191bea5ad186313f4713cd13bf`は提示されたP264完了SHAと一致し、parentはP263 `e8c48f9b09026c4bd1c0bb29d95e4240bdece73e`。HQ最新tip `8727416dcd52a68dc70ae62ba66c5cf210cc7a7c`とBuild P248 `117b78927e10bb0507953ea408b0b839d6b4796b`をfetch・実読した。
+
+HQ P256独立検証 `40f67375f7f6156bfcf167e6acb4df7b389fb846`（hq blob `1927c3c8d94a4576ddc8369ea47f781f5b5c5a60`）はBuild P247 cutoffと部門文書を照合。HQ最新tip blob `a357f7bc09baa18d07f3525866bb5023614a609a`には後着追記があり、Build P248とcommercial P264を後着別cutoffとして実読済みと記録する。Build P248（parent P247 `e4201660392313f5bb23ec9221a53a5fe84063b0`）のFINAL-v2 blob `51b3ad7f2b7023aa0a739dfa65939301ea7f21be`ほか4更新文書も読了。Build P248元集約はHQ P255・commercial P263までを含み、P264は含まない。HQ P256後着追記はP264実読を追記した別時点記録である。これらはGit文書の照合で、Tracker等の業務原票検証とは区別する。
+
+P264返却内容を再読したが、canonical tracker/custodian/ACL、実担当者assignment/accepted claim、公式date field/latest completed audit eventの原票は未取得。P210 cutoff不一致は訂正要・未解消で、訂正commit・scope/UTC付き権威原本なし。取得に必要な役割と原票の形式は`codex/returns/commercial-owner-handoff.md`巡回265節で明確化した。STOP/HOLD50維持、照会文・対外送信なし、判定変更/PASS格上げなし、job/モデル/設定変更なし。
+
+やりのこし: 正規tracker/custodian/ACL・実assignment/claim・公式照合date field/audit eventをread-onlyで取得し本部照合; P210訂正commitまたはscope/UTC/timezone付き原本の取得と不一致処置; 商業P264の後続集約・HQ検証cutoff確認。

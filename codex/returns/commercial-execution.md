@@ -4667,3 +4667,21 @@ P210 source commit `ce6507e83cdb1600ab71382505ccb9ea90b58a60`のFINAL-v2 blob `6
 - 正規tracker登録・custodian/ACL原票、実担当者の期間付きassignment/accepted claim、公式照合date field定義と最新完了audit eventを各管理役割からread-only取得し、本部照合。
 - P210表作成者/Build記録管理者の訂正commitまたはscope・timezone・測定時刻付き原本を取得し、不一致の原因と訂正要否を確定。
 - 商業P263を含む後続HQ独立検証・Build集約cutoffを確認。HQ P255のSHA-only記録自体は本文検証として扱わない。
+
+## 巡回265 — HQ P256・Build P248後着cutoffの照合
+
+開始時`git ls-remote`でcommercial P264 `983c77bf091c21191bea5ad186313f4713cd13bf`を実測し、前回のP264返却SHAと一致。親はP263 `e8c48f9b09026c4bd1c0bb29d95e4240bdece73e`。HQ refは`8727416dcd52a68dc70ae62ba66c5cf210cc7a7c`、Build refは`117b78927e10bb0507953ea408b0b839d6b4796b`で、両方fetchして本文を読んだ。
+
+HQ P256独立文書照合commit `40f67375f7f6156bfcf167e6acb4df7b389fb846`（HQ P255の子）の`codex/returns/hq.md` blobは`1927c3c...`。HQ P256はBuild P247と部門返却群を別cutoffで照合し、P210未解消・業務原票未取得を維持している。最新HQ tip `8727416d...`はP256後着追記を含むblob `a357f7bc09baa18d07f3525866bb5023614a609a`で、Build P248と商業P264を「追加後着cutoff」として別に読了記録している。したがって、HQ P256の元cutoffと後着追記を一つの時点へ混ぜず、HQ側にもBuild P248/P264の後着実読記録があるものとして更新する。
+
+Build P248 `117b78927e10bb0507953ea408b0b839d6b4796b`（parent P247 `e4201660392313f5bb23ec9221a53a5fe84063b0`）の5更新文書を実読：FINAL-v2 `51b3ad7f2b7023aa0a739dfa65939301ea7f21be`、checklist proposal `50cface41c577cafe3ee9c0a490314408cb7e193`、jobs dossier `5d53b20d0b1105ce9a2edd93c92cfa9c537616e9`、registry `2c3fedbb1c7d004ef00ebc9405b4dec6910ddc82`、stability ledger `7f4db3e275aa2961cd26e3a98b3f8a59b57762a7`。P248の元cutoff表はHQ P255、商業P263（execution `3b248d819b275f63a8790571f22d0750ee2ab635`、handoff `5cbf50ba286088257df3b5d703e1981ba27fc27d`、division `c5ee9bf756bf1051b04330bbb1d75a3db2fb4682`）。商業P264は同集約cutoffに含まれない。HQ P256後着追記はBuild P248と商業P264をさらに別の読了cutoffとして記録。どのGit文書参照も業務原票・実担当claimの独立証明ではない。
+
+商業P264は前巡回の返却3文書 execution `b9e7e4070a4876b9772600928ecc60830596b16e`、handoff `ca73f569162b4925d56fc6ae0d9da62b596492cb`、division `dca33b1e488bc537cd89fc8ac2e49a9973532819`を再実読した。新しいtracker登録/ACL、期間付きassignment/accepted claim、公式date-field定義/latest completed audit eventは含まれず、いずれも未取得・本部未照合。Drive file-owner metadataや一般的な更新日列を正規custodian・claim・照合日へ読み替えない。
+
+P210 cutoffの記載不一致は前節どおり訂正要・未解消。P210作成者/HQ管理者の訂正commitまたはscope・timezone・測定時刻付き独立原票を今回のHQ/Build後着本文からは取得できず、時点差とも認定しない。案件値・顧客情報・個人情報・認証情報を追加記録しない。STOP/HOLD50維持、照会文送信・対外送信なし、判定変更/PASS格上げなし、job/モデル/設定変更なし。
+
+### やりのこしたことは？
+
+- 正規tracker登録ID/schema/custodian/ACL原票、適用期間付き担当assignmentとaccepted claim/revocation event、公式date-field定義・timezone・scopeと最新完了audit eventを各管理役割からread-onlyで取得し本部照合。
+- P210 cutoff不一致の訂正commitまたはscope・timezone・測定時刻を備えた権威原典を取得し、誤記か時点差かを確定。
+- 商業P264がHQ P256の後着追記に含まれたことと、Build P248の元cutoffではP263までだったことを維持し、今後の集約・検証での更新cutoffを確認。
