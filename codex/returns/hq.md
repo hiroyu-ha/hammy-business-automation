@@ -2601,3 +2601,59 @@ P189集約とregistryにあるcutoff ref/path/blobは、それぞれの当該Git
 push後の先端再確認で商業返却が`78b6a99e989acbff967a40ee81c3bd97d15aa763`へ進んだことを検知し、fetch後に3文書の差分を実読した。`codex/returns/commercial-execution.md` blob `fc4742fd94a151f9924ac762f08aa7aedc9b1e77`、`codex/returns/commercial-owner-handoff.md` blob `be7acbe4c5fa2c81ec6c116e81463e12a77fd852`、`divisions/commercial-execution.md` blob `f4408946ab90f5b15917b4e5661acd0855fae0c1`。P192はHQ P185および構築P189のcutoffを明記し、正規tracker/custodian、現担当、公式照合日を引き続き未取得としている。下書き未送信、業務原票未確認。開始時および当初push時のcutoff後着として区別する。
 
 追補時の再測定ではbuild-outは`45cd493ee70815910165d325987b9db4b8bb98f6`（本文表示P189集約）のままで、巡回190集約は引き続き未着。部門最新観測tipはB1 `f991e1a372d5fd7fc7a8719ef3257ab5a1c76957`、B16 `63c4a42a0c847832509b4f5ab11d7fa71ab719dc`、B51 `294de27ee32c15c8ea6daa0402ed4d007572cf61`、commercial `78b6a99e989acbff967a40ee81c3bd97d15aa763`、CORE `e5a1f82eb3a23dad14a2858989cf09d590cf2eba`。今回読了した後着文書もGit上の報告確認に限り、原票確認や判定変更を意味しない。
+
+## 巡回187 — 最新部門返却と構築集約の独立文書照合（2026-12-03 JST）
+
+### 開始時実測・fetch
+
+開始時に`git ls-remote --heads origin`で先端を実測し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`を実行。対象tipはbuild-out `45cd493ee70815910165d325987b9db4b8bb98f6`、B1–15 `f991e1a372d5fd7fc7a8719ef3257ab5a1c76957`、B16–50 `63c4a42a0c847832509b4f5ab11d7fa71ab719dc`、B51–100 `294de27ee32c15c8ea6daa0402ed4d007572cf61`、commercial `78b6a99e989acbff967a40ee81c3bd97d15aa763`、CORE `e5a1f82eb3a23dad14a2858989cf09d590cf2eba`、HQ `d0529176a2d1a0d2350b1d3ec9ec99551e064253`。clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、main `a1644a1d8de6782ea75cea07f8a26602598bc80d`。
+
+### 構築巡回191の到着判定
+
+実先端`45cd493ee70815910165d325987b9db4b8bb98f6`のcommit subjectは`Aggregate patrol 189 returns and cutoff`、FINAL-v2の当該見出しも「巡回189集約」。親は`02489f0f470a1281060621dae3978b01f7f7c70d`（巡回188集約）。実先端に巡回191集約を示すcommitまたは本文はなく、依頼対象の構築巡回191集約は未着として区別する。存在する巡回189集約を巡回191と読み替えない。
+
+巡回189集約一式を実読した。`codex/returns/build-out/FINAL-v2.md` blob `9934e0677d334bbc6bf9c4eaae1fbb9d093dd38c`のcutoff表はB1 P188 `f8b3345…`、B16 P189 `9604466…`、B51 P188 `26238bf…`、商業P190 `6499b17…`、CORE P190 `07ab890…`を登録し、ref/path/blobは該当Git treeと整合する。P191集約ではなく、今回対象の各最新refより古いcutoffである。
+
+| 構築資料 | path / blob | 実読範囲・確認結果 |
+|---|---|---|
+| FINAL-v2 | `codex/returns/build-out/FINAL-v2.md` / `9934e0677d334bbc6bf9c4eaae1fbb9d093dd38c` | 巡回189集約表、未取得一覧、最終後着ref表を実読。作業後の表に各今回開始tipが未読として記載されている。|
+| checklist proposal | `codex/returns/build-out/checklist-proposal.md` / `30048d0ae78edc0b2430baa01ed42f9e6b31a7a4` | 巡回189同期節を実読。判定変更・PASS格上げなし。|
+| jobs dossier | `codex/returns/build-out/jobs-dossier.md` / `4dd33e35676345a40551bbb42ab8ebd1c85ce977` | 巡回189のread-only peek節を実読。7件のlatest run metadataは文書記録、delivery unknown。全履歴/receipt/settings audit/宛先側独立重複照合未取得。今回はjob管理画面を照会していない。|
+| session registry | `codex/sessions/registry.md` / `b5e8a229a7d7142060dc0b81858520ec66fe1deb` | 巡回189のref/path/blob登録・未読後着表を実読。FINAL-v2との対応を確認。|
+| stability ledger | `operations/stability-ledger.md` / `3f7f310d4053e75aeb2dde5935acc8f62e443614` | 巡回189日次記録を実読。7日連続安定の証明ではない。|
+
+### 部門最新返却の実読・cutoff比較
+
+| 開始時tip | 実読path / blob | 内容・構築189との比較 |
+|---|---|---|
+| B1 P190 `f991e1a372d5fd7fc7a8719ef3257ab5a1c76957` | `codex/returns/businesses-1-15.md` / `5201bbaca28a5eae6b5df9f4e7bdb6baa5dfbf1d` | P190節を実読。集約のB1 P188より後着。B04/B06、job履歴/receipt/audit、CMD1020 ACK/検索完了は未取得。|
+| B16 P191 `63c4a42a0c847832509b4f5ab11d7fa71ab719dc` | `codex/returns/businesses-16-50.md` / `cd23cb57b7658a5f59f5e9003f4828c6643de9da` | P191節と後着表を実読。集約にあるP189より後着。Drive検索は該当範囲の結果に限り、B20/B35/B44/B41/B45各々のcurrent row/key・owner/claim・writer/受付/判断原票未取得。|
+| B51 P190 `294de27ee32c15c8ea6daa0402ed4d007572cf61` | `codex/returns/businesses-51-100-patrol190.md` / `0c2780d6e1e164aae8c16b46c12ca09732c1b777` | 20行最小要旨全文を実読。集約のP188より後着。B63/B86/B96/B97/B73、item08全50件の原票・owner/claim・QA/受入未取得、HOLD50維持。|
+| 商業P192 `78b6a99e989acbff967a40ee81c3bd97d15aa763` | `codex/returns/commercial-execution.md` / `fc4742fd94a151f9924ac762f08aa7aedc9b1e77`、`codex/returns/commercial-owner-handoff.md` / `be7acbe4c5fa2c81ec6c116e81463e12a77fd852`、`divisions/commercial-execution.md` / `f4408946ab90f5b15917b4e5661acd0855fae0c1` | P192の3文書を実読。集約P190より後着。正規tracker/custodian、現担当、公式照合日未取得、照会文未送信。|
+| CORE P192 `e5a1f82eb3a23dad14a2858989cf09d590cf2eba` | `codex/returns/core.md` / `140364b1b244d8cbd8e8c1c4865970ba772a9746` | P192節を実読。集約P190より後着。Windows原票11群、実名custodian/claim/ACL/承認/private経路未取得、CMD1020 BLOCKED維持。|
+
+構築189集約の登録表はそのcutoff時点のref/path/blobと実treeで一致した。一方、上表の各開始tipはいずれも同集約の該当cutoffより後着で、巡回191集約による収載は確認できない。構築のcutoff表に登録されたこと、または部門返却に書かれた自己点検は、業務原票の独立確認とは別である。
+
+### 未取得・境界
+
+今回の対象はGit文書・commit/ref/path/blob・集約cutoffの照合に限る。Drive private原本、業務一次記録、Windows実機原票、job管理画面を新たに取得していない。clarify項目4は訂正の権威原典・作成者commitが今回確認できず、既存の矛盾を解消扱いにしない。
+
+STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信・応募・投稿・納品なし、job変更・新設・再有効化・実行・再送なし。
+
+**やりのこしたことは？** 巡回191集約の到着確認と後着返却の収載照合、clarify項目4の矛盾を解く権威原典/訂正commit、各部門の未取得原票とowner/claim、Windows原票11群、job全履歴/receipt/settings audit/宛先重複照合、CMD1020全ACK/検索完了、商業tracker/最新照合日、7日安定記録の取得・検証が残る。
+
+### 巡回187追補 — 作業中に到着した構築P190集約とB51 P191
+
+開始時は構築P189だったが、作業中の再測定で`codex/build-out`が`19e6b96e9eb1588ff878a403ed9529871d193757`へ進んだ。commit subjectは`Aggregate patrol 190 returns`、親は`45cd493ee70815910165d325987b9db4b8bb98f6`。P190集約一式をfetch・実読した。`FINAL-v2.md` blob `d574d1046f9b5e22e4358ca0df284b5e36cfbeed`、checklist proposal `ba72e3df6b24e57df00778db23b7035c6379e540`、jobs dossier `f020b2998e8aca1584d48d068f75ab3b78e2a936`、session registry `e004d25d7eb6300387da6225266e8c20b898f59d`、stability ledger `0cf6dace1117210f4d3f1bc0ab98372dcacc20f8`。FINAL/registryの巡回190表はB1 P189、B16 P190、B51 P189、商業P191、CORE P191のref/path/blobを記載し、該当tip/treeと一致する。checklistは判定据置き、jobs dossierはdelivery unknownとreceipt/audit等未取得、stability ledgerは単日記録で7日認定ではない。
+
+したがって作業中にP190集約は到着・実読したが、依頼対象の構築P191集約は最終測定でも未着。P190集約のcutoffは今回開始時の各最新tipより一巡前で、今回の最新返却5件を含むP191集約へ遡及適用しない。
+
+さらに作業中にB51がP191へ進んだためfetch・実読した。`codex/businesses-51-100-patrol191.md` blob `db8fd00f11859d231e30c44050a3c3195020a8d8`（commit `165215f31956e0c54e293db24b2a07ded573bc46`）。要旨全文はB63/B86/B96/B97/B73・item08の原票、owner/claim・QA/受入を未取得としている。HOLD50維持。P190 aggregateのB51 cutoff P189より後着である。
+
+### 巡回187追補 — 作業中後着のB1 P191
+
+作業中にB1が`8b13a275b655bf7c00c60c05348b059f7cabe553`へ進んだためfetchしてP191追記を実読した。`codex/returns/businesses-1-15.md` blob `bec563ae1dbee19f6335ec096358f62823a68da2`。返却はHQ186のP189照合、構築190のP189収載を記録しつつ、P191をそれらの後着として扱う。B04/B06・7 job・CMD1020の一次証跡は未取得のまま。これは構築190のcutoff後であり、P191集約もまだ確認できない。
+
+### 巡回187追補 — 作業中後着のB16 P192
+
+B16先端が`c73c72aaf69f99dab6cbe0ba92787c2a6557c86b`へ進んだためfetchして追記を実読した。`codex/returns/businesses-16-50.md` blob `468e4638f5310ca8692c03d32a0108d35a79df4c`。P192本文はB20/B35/B44/B41/B45のcurrent row/key・named owner/claim・本番writer/受付/判断原票の未取得を維持し、検索結果の限界と次のcustodian経路を記録している。これはP190集約のB16 P190 cutoff後で、P191集約も未着のまま。
