@@ -1533,3 +1533,18 @@ HQ/部門のGit文書は読了したが、job管理画面・当日run履歴・de
 | 7日安定判定 | 未認定 |
 
 未観測は発火なし・配信成功・重複なしを意味しない。必要な情報源は既存job管理画面のID別status/schedule、当日run history、Delivery receipt、settings audit、宛先event audit。後埋め・先埋めなし。STOP/HOLD50維持、ジョブ操作なし。
+
+## 2026-12-04 JST — 巡回243集約の観測境界
+
+Git返却を読了したが、job管理画面・当日run履歴・delivery receipt・宛先eventは観測していない。日次実測は加えず、7日安定の日数も進めない。
+
+| 観測項目 | 2026-12-04 |
+|---|---|
+| 既存job IDの状態・周期 | 未観測 |
+| 当日発火・結果回収 | 未観測 |
+| delivery receipt/宛先event | 未観測 |
+| 独立した重複照合 | 未観測 |
+| 復旧event | 未観測 |
+| 7日安定判定 | 未認定 |
+
+未観測は発火なし・配信成功・重複なしを意味しない。必要情報源は既存job管理画面のID別status/schedule、当日run history、Delivery receipt、settings audit、宛先event audit。後埋め・先埋めなし。STOP/HOLD50維持、ジョブ操作なし。

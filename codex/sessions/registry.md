@@ -2915,3 +2915,20 @@ HQ P249のBuild cutoffはP240、当時の部門refはB1 P257/B16 P250/B51代替P
 P210 cutoff表は訂正要・未解消。訂正commitまたはscope・時刻付き権威原典は今回取得できず、時点差解消とは扱わない。チェックリスト変更0・PASS格上げ0、STOP/HOLD50維持。未取得事項と閉じる情報源は`codex/returns/build-out/FINAL-v2.md`の巡回242節。対外送信なし。ジョブ管理面の実測なし。
 
 読了後の再`git ls-remote`ではBuild/HQ/B1/B16/B51–100代替/商業/CORE/featの先端は開始時から不変。後着refなし。今回の登録cutoffは上表の実読commitに固定した。
+
+## 巡回243 登録（2026-12-04 JST）
+
+開始時`git ls-remote`でBuild P242 `eb15aa1cdd30b85ddcd0ee26cdaa67494278bab5`、HQ P250 `92ed62f6c76ee85044634ea96e5d8f9c7231c489`、B1 P260 `c290bba5c4864b1e878138af58852f15b1032462`、B16 P253 `ed0a8bde18fe19bf60c166d4ca532fa4ab6cfdea`、B51–100代替P268 `f97bf9352c3ff1647e457f3615b3a2a70580292d`、commercial P259 `8815ea110ed060802dbda24f832bb7fe96e3f32f`、CORE P261 `694122145fb04126e7e55dee640c60c09ad4bf66`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`を実測しfetchした。作業前Git identity `LPアトリエハマ <lpatorieham@gmail.com>`はBuild P242のauthor/committerと一致。
+
+| source | read commit | path — blob SHA |
+|---|---|---|
+| HQ P250 | `92ed62f6c76ee85044634ea96e5d8f9c7231c489` | `codex/returns/hq.md` — `34329a37fd1ce6eb572d58ee96f90b19ccb2a1a2` |
+| B1–15 P260 | `c290bba5c4864b1e878138af58852f15b1032462` | `codex/returns/businesses-1-15.md` — `a496b88c205ff9bc676bd54bd773a67fadd124be` |
+| B16–50 P253 | `ed0a8bde18fe19bf60c166d4ca532fa4ab6cfdea` | `codex/returns/businesses-16-50.md` — `ddc521b311072807c465152bcd112359a8715123` |
+| B51–100代替P268 | `f97bf9352c3ff1647e457f3615b3a2a70580292d` | `codex/returns/businesses-51-100-patrol268.md` — `46571c68acabd90c917c58449ecbdad3cc67e3d7` |
+| 商業P259 | `8815ea110ed060802dbda24f832bb7fe96e3f32f` | `codex/returns/commercial-execution.md` — `7f35b85e8e38f55e40d551d6ba2ce6a73d211500`; owner handoff — `5f296cadec275d5e67fbb78784e6d7bd3e0341f0`; `divisions/commercial-execution.md` — `19defd01f7ede7fc83ef55852a5946d2f20aa53e` |
+| CORE P261 | `694122145fb04126e7e55dee640c60c09ad4bf66` | `codex/returns/core.md` — `49eef4024135f315a6c4e97331d2c0e9f503fffb` |
+
+HQ P250はBuild P241と当時の部門返却ref/path/blobをGit文書として照合。Build P242は開始時点の自ブランチであり、HQ P250の検証対象とは区別した。部門返却の個別原票・current claim・受領を証明するものではない。P210 cutoff表不一致は訂正要・未解消、訂正原典未取得。チェックリスト変更0・PASS格上げ0、STOP/HOLD50維持。ジョブ管理面の新実測なし。その他未取得と閉じる情報源はFINAL-v2巡回243節に記録。
+
+コミット準備時の再`git ls-remote`でB1–15 `fade6e0734de43aa77e74185e2e9b8cfd9b56a35`、B16–50 `2ff79cb9066f3c3c13b2e996acb1ca189aa927ce`、B51–100 `1c86b280e0c230f2307dd077d6d69401a4e09c77`、商業 `dc986870a9d8e7b9420bfe9fc84043bd77880a06`、CORE `00941fec21ad4e6889fe5844fe1f31c443dcf4e1`へ開始後のref前進を確認。SHA-onlyで記録し、各refは未fetch・本文未読・未検証・今回cutoff外。巡回番号・完了状態は不明のまま。

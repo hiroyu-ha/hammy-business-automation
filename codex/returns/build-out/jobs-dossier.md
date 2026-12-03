@@ -1603,3 +1603,9 @@ HQ/部門Git返却とBuild P239/P240本文を読んだが、既存7 jobの管理
 本巡回ではHQ/部門Git返却を読了したが、既存7件のjob管理画面/API、run history、delivery detail、settings audit、宛先eventを観測していない。ID別の現在状態・周期・当日発火と結果・receipt・重複有無について新しい測定値は追加しない。過去の記録値を本日の実測に読み替えない。ジョブの新規作成・再有効化・改名・変更・手動実行・再送はしていない。
 
 閉じるために必要な取得物：既存各job IDの管理詳細（enabled/statusとschedule）、全run history（run ID・予定/開始/終了・status・payloadまたはstable business ID）、各runのDelivery detail（receipt ID・宛先のaccepted/rejected event）、settings audit（変更前後・actor・時刻）、同一business key/idempotency keyで突合できる宛先event audit。未取得であり、配信成功・全発火・重複なしとは推定しない。
+
+## 巡回243 — job管理面の観測なし
+
+本巡回ではHQ/部門Git返却を読了したが、既存7件のjob管理画面/API、run history、delivery detail、settings audit、宛先eventを観測していない。ID別の現在状態・周期・当日発火と結果・receipt・重複有無について新しい測定値は追加しない。過去記録を本日の実測に読み替えない。ジョブの新規作成・再有効化・改名・変更・手動実行・再送はしていない。
+
+閉じるために必要な取得物：各既存job IDの管理詳細（enabled/statusとschedule）、全run history（run ID・予定/開始/終了・status・payload/stable business ID）、各runのDelivery detail（receipt ID・宛先accepted/rejected event）、settings audit（変更前後・actor・時刻）、同じbusiness key/idempotency keyで突合できる宛先event audit。未取得であり、配信成功・全発火・重複なしとは推定しない。

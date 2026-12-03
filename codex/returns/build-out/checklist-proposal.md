@@ -1008,3 +1008,9 @@ Build P237 `d76b8153e739554169ca007d436b9ec8a52fdd00`の実在と親子関係を
 参照本体 `feat/initial-handover-index` @ `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。HQ P249とB1 P259/B16 P252/B51–100代替P267/商業P258/CORE P260を本文・path/blobまで実読し、詳細をFINAL-v2巡回242節とregistry巡回242に記録した。HQ P249はBuild P240 cutoffまでのGit文書参照照合で、今回の後続部門返却を検証済みとするものではない。
 
 20項目は本体の現行判定に同期して据置き、今回の提案判定変更0件・PASS格上げ0件。本体checklistは編集していない。P210 cutoff表は訂正要・未解消、訂正原典なし。STOP/HOLD50維持。現claim・業務原票、Windows原票11群/CMD1020、job receipt/settings audit/独立重複照合、商業tracker最新照合日、7日安定は未取得・未認定。閉じる情報源はFINAL-v2巡回242節。
+
+## 巡回243同期（本体判定据置）
+
+参照本体 `feat/initial-handover-index` @ `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。HQ P250とB1 P260/B16 P253/B51–100代替P268/商業P259/CORE P261を本文・path/blobまで確認し、FINAL-v2巡回243節およびregistry巡回243に記録した。HQ P250はBuild P241までの文書照合で、開始時Build P242を検証したものではない。
+
+20項目は本体判定に同期して据置き、提案判定変更0件・PASS格上げ0件。本体checklistは編集しない。P210 cutoff表は訂正要・未解消、訂正原典未取得。STOP/HOLD50維持。現claim・業務原票、Windows原票11群/CMD1020、job receipt/settings audit/宛先側重複照合、商業tracker最新照合日、7日安定は未取得・未認定。閉じる情報源はFINAL-v2巡回243節。

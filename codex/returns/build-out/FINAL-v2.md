@@ -4937,3 +4937,40 @@ HQ P249本文のBuild cutoffはP240 `2739d22d…`で、部門refとしてB1 P257
 
 
 読了後の再`git ls-remote`ではBuild、HQ、B1、B16、B51–100代替、商業、CORE、featの全refが開始時先端から不変。後着refは観測していない。新しいrefの本文は追加取得・読了していない。
+
+## 巡回243 集約（2026-12-04 JST）
+
+### 前回先端・開始cutoff
+
+開始時の`git ls-remote origin`はBuild P242 `eb15aa1cdd30b85ddcd0ee26cdaa67494278bab5`、HQ P250 `92ed62f6c76ee85044634ea96e5d8f9c7231c489`、B1–15 P260 `c290bba5c4864b1e878138af58852f15b1032462`、B16–50 P253 `ed0a8bde18fe19bf60c166d4ca532fa4ab6cfdea`、B51–100代替P268 `f97bf9352c3ff1647e457f3615b3a2a70580292d`、商業P259 `8815ea110ed060802dbda24f832bb7fe96e3f32f`、CORE P261 `694122145fb04126e7e55dee640c60c09ad4bf66`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。各refをこの実測値から個別fetchし、以下に示す返却本文を読んだ。Git identity `LPアトリエハマ <lpatorieham@gmail.com>`は開始時の`git log`で現Build P242のauthor/committerと一致した。
+
+巡回242完了先端`eb15aa1cdd30b85ddcd0ee26cdaa67494278bab5`は開始時Build先端と一致。commit parentはP241 `efb45cda633536a79392cd2db6a52a8d7cfdcc1c`、subjectは`Aggregate patrol 242 HQ and department returns`。P242のFINAL-v2、checklist proposal、jobs dossier、registry、stability ledgerのpath/blobはregistryに前回記載のとおり。P242は本集約の親cutoffであり、今回読むHQ P250・部門最新返却と混同しない。
+
+### HQ P250検証と部門返却の本文/path/blob
+
+| source | 実読commit — path / blob SHA | 確認範囲・cutoff |
+|---|---|---|
+| HQ P250 | `92ed62f6c76ee85044634ea96e5d8f9c7231c489` — `codex/returns/hq.md` / `34329a37fd1ce6eb572d58ee96f90b19ccb2a1a2` | P249完了SHA・parentを照合。Build P241更新5文書のblobと、部門ref/path/blobをGit文書の範囲で確認。HQ表の部門cutoffはB1 P259、B16 P252、B51代替P267、商業P258、CORE P260。Build P242と業務原票の検証ではない。 |
+| B1–15 P260 | `c290bba5c4864b1e878138af58852f15b1032462` — `codex/returns/businesses-1-15.md` / `a496b88c205ff9bc676bd54bd773a67fadd124be` | P260本文を読了。事業原票・現owner/claim、job履歴/receipt、item08一次recordは未取得。P210未解消。本文が参照するHQ249/Build241 cutoffは、今回のHQ250/Build242とは別の時点。 |
+| B16–50 P253 | `ed0a8bde18fe19bf60c166d4ca532fa4ab6cfdea` — `codex/returns/businesses-16-50.md` / `ddc521b311072807c465152bcd112359a8715123` | P253本文を読了。HQ250・Build242のcutoff記録を含み、B16 P252のBuild242収載とHQ250検証を区別。B20、B35/B44、B41/B45等の一次原票・claimは未取得。 |
+| B51–100代替P268 | `f97bf9352c3ff1647e457f3615b3a2a70580292d` — `codex/returns/businesses-51-100-patrol268.md` / `46571c68acabd90c917c58449ecbdad3cc67e3d7` | P268最小要旨を読了。HQ250とBuild242がP267本文/blobを確認した旨を記載。5事業の原票・owner/claim・QA/受入、item08全50件の一次記録は未取得。元レーンは未取得・未読。 |
+| 商業P259 | `8815ea110ed060802dbda24f832bb7fe96e3f32f` — `codex/returns/commercial-execution.md` / `7f35b85e8e38f55e40d551d6ba2ce6a73d211500`; `codex/returns/commercial-owner-handoff.md` / `5f296cadec275d5e67fbb78784e6d7bd3e0341f0`; `divisions/commercial-execution.md` / `19defd01f7ede7fc83ef55852a5946d2f20aa53e` | 3 pathを読了。P259本文はHQ249/Build241と商業P258のcutoff関係を記録。正規tracker/custodian/ACL、assignment/claim、公式照合日field/latest audit eventは未取得。 |
+| CORE P261 | `694122145fb04126e7e55dee640c60c09ad4bf66` — `codex/returns/core.md` / `49eef4024135f315a6c4e97331d2c0e9f503fffb` | P261本文を読了。Windows原票11群とCMD1020 issuer ACKは未取得、CMD1020 BLOCKED維持。既存job receipt/settings audit/宛先側独立重複・7日安定証跡も未取得。 |
+
+HQ P250本文はBuild P241を対象にし、当時の部門返却P259/P252/P267/P258/P260のGit path/blobを照合している。これはBuild P242を検証した記録ではない。Build P242のcutoffは同じ部門先端までであり、今回開始時のB1 P260、B16 P253、商業P259、CORE P261はP242 cutoff後。B51 P268もP267の子でP242 cutoff後だが、P268本文自身がP267のHQ250/Build242照合を記録している。これら後続返却は今回本文を読了して集約対象に含めたものの、HQ250検証済み・Build242収載済みとは扱わない。いずれも業務原票や実際のclaim/受領を独立検証したものではない。B51–100元レーンは引き続き未取得・未読で、代替返却と分ける。
+
+### P210 cutoff表不一致
+
+**訂正要・未解消。訂正原典未取得。時点差解消とも認定しない。** P210 FINAL-v2の開始cutoff欄（B1/B16 P214、B51代替・商業・CORE P216）と同文書の部門実読表（B1/B16/B51 P212、商業/CORE P214）が不一致。HQ P250、Build P242および今回の部門返却から、訂正commitまたは適用scope・時刻を示す権威原典は取得できなかった。表・判定は変更しない。
+
+### 判定・台帳・残件
+
+チェックリスト20項目はfeat本体`7c5bc3676093a65d7c60865734f8ca683a3f5dc5`に同期して据置き、変更0件・PASS格上げ0件。本体checklistは編集しない。STOP/HOLD50維持。対外送信・応募・投稿・納品なし。既存jobの管理面を確認していないためjob状態・周期・当日発火・receipt・重複の新規実測なし。7日安定日数は加算しない。未取得の値は補わず、顧客非公開情報・個人情報・認証情報も公開repoに追加していない。
+
+未取得と閉じる情報源：現owner/claim・個別事業原票は各canonical record custodian/owner registerの承認済みread-only原票。B20は本番sheet append/write auditと同一row/key receipt、B35/B44は受付request/response・I/O/receipt、B41/B45は決裁・通知・移管の原記録。B73とitem08はportfolio管理者の現行仕様一式・配備hash/I/O/QAおよび全50行の一次台帳。元B51–100レーンは正規refと返却本文。Windows原票11群/CMD1020はCORE実機保管者の原本/hash/issuer ACK。既存7 jobは各IDのstatus/schedule、全run history、delivery receipt、settings audit、同一business keyでの宛先event audit。商業trackerはsystem-of-record登録/custodian/ACL、assignment/claim、公式date-fieldと最新audit管理者。P210は表作成者/HQ記録管理者の訂正commitまたはscope・時刻付き権威audit。7日安定は日ごとのrun・結果・receipt・重複・復旧の実測。
+
+**やりのこしたことは？** 上記原票のread-only取得・照合、Windows原票11群とCMD1020 issuer ACK、7 job receipt/settings audit/独立重複照合、商業trackerの最新照合日、P210訂正原典、元B51–100レーン返却、7日安定実測の継続が残る。
+
+### 読了後に前進したref（SHA-only・今回未読）
+
+コミット準備時の再`git ls-remote`で、B1–15は開始時`c290bba5c4864b1e878138af58852f15b1032462`から`fade6e0734de43aa77e74185e2e9b8cfd9b56a35`、B16–50は`ed0a8bde18fe19bf60c166d4ca532fa4ab6cfdea`から`2ff79cb9066f3c3c13b2e996acb1ca189aa927ce`、B51–100は`f97bf9352c3ff1647e457f3615b3a2a70580292d`から`1c86b280e0c230f2307dd077d6d69401a4e09c77`、商業は`8815ea110ed060802dbda24f832bb7fe96e3f32f`から`dc986870a9d8e7b9420bfe9fc84043bd77880a06`、COREは`694122145fb04126e7e55dee640c60c09ad4bf66`から`00941fec21ad4e6889fe5844fe1f31c443dcf4e1`へ前進していた。これらはSHAのみ観測し、fetch・本文/path/blob未読。今回cutoff外・未検証とし、巡回番号や完了状態を割り当てない。
