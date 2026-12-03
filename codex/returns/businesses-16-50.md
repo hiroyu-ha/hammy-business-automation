@@ -6585,3 +6585,46 @@ P210 cutoff不一致は訂正原典未取得・未解消のまま。Build P242�
 - P210訂正原典、clarify項目4の訂正根拠とprivate branch inventory、B04/B06、checklist 05/06/08、NEXT_ACTIONS #5/#6の一次資料を取得する。
 - 既存jobのID別履歴、receipt、settings audit、宛先側重複照合と7日安定記録を、変更を伴わないread-only経路で取得する。
 - B16 P253が後続HQ検証・Build集約の各cutoffに含まれるか、次回refを実測して確認する。
+
+## 巡回255 — HQ P251・Build P243の実読とP253 cutoff確認（2026-12-04 JST）
+
+### 開始時実測・fetch
+
+開始時`git ls-remote origin`でB16 P254 `2ff79cb9066f3c3c13b2e996acb1ca189aa927ce`、HQ P251 `0ecaa0c9acd00e2cd8b699a94a93ad7a887e3474`、Build P243 `a814b6bba0b2e93a7e552e41ba25ab1b44ef649c`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`を測定し、その先端からfetchした。B16 P254は前回完了SHAと一致。HQ P251のparentはHQ P250 `92ed62f6c76ee85044634ea96e5d8f9c7231c489`、Build P243のparentはBuild P242 `eb15aa1cdd30b85ddcd0ee26cdaa67494278bab5`。
+
+他の開始時測定ref：B1–15 `fade6e0734de43aa77e74185e2e9b8cfd9b56a35`、B51–100代替`1c86b280e0c230f2307dd077d6d69401a4e09c77`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、商業`dc986870a9d8e7b9420bfe9fc84043bd77880a06`、CORE `00941fec21ad4e6889fe5844fe1f31c443dcf4e1`。先端測定のみで本文を読んだとは扱わない。
+
+### 今回実読した本文と範囲
+
+| source | commit — path / blob | 読めた範囲 |
+|---|---|---|
+| HQ P251 | `0ecaa0c9acd00e2cd8b699a94a93ad7a887e3474` — `codex/returns/hq.md` / `430d67c78aeb9931ef2874933654ea6ef562e441` | P251独立検証節を実読。P250完了照合、Build P242、各返却の開始時ref/path/blob、未取得境界とP210状態を確認。B16 P253を検証対象として記録。 |
+| Build P243 FINAL-v2 | `a814b6bba0b2e93a7e552e41ba25ab1b44ef649c` — `codex/returns/build-out/FINAL-v2.md` / `cc269beb6ded400680e59786281366cd15d8eaa3` | P243集約節を実読。HQ P250とB16 P253を含む各返却の参照、P210・未取得事項、後着refの区分を確認。 |
+| Build P243 checklist proposal | 同commit — `codex/returns/build-out/checklist-proposal.md` / `7f1f0b8dbcdcd1f1a4aaa35c10c14ce38bb5005b` | 判定据置き・変更0・PASS格上げ0を確認。 |
+| Build P243 jobs dossier | 同commit — `codex/returns/build-out/jobs-dossier.md` / `cb0c250da2a17b2a9c8347b6ab2e789d3f12d638` | job状態・run・receipt・宛先側確認が未観測である範囲を確認。 |
+| Build P243 registry | 同commit — `codex/sessions/registry.md` / `b32263015f537eccff9efca9f68068612dfc1913` | 取得先端、登録されたcutoffと資料範囲を確認。 |
+| Build P243 stability ledger | 同commit — `operations/stability-ledger.md` / `4bf5fe5709421e7a144541bb70099d9f23cbbed7` | 新たなjob実測・7日安定認定の有無を確認。 |
+| B16 P253 | `ed0a8bde18fe19bf60c166d4ca532fa4ab6cfdea` — `codex/returns/businesses-16-50.md` / `ddc521b311072807c465152bcd112359a8715123` | P253返却本文を再照合。P252の子。業務原票・現行owner/claimの取得記録なし。 |
+
+### HQ検証cutoffとBuild集約cutoffの区別
+
+HQ P251はBuild P242とB16 P253を含む開始時部門refを文書上で照合している。よってB16 P253はHQ P251のGit文書検証cutoffに含まれる。ただしHQ P251はBuild P242を対象にした検証であり、Build P243を検証したものではない。またHQのpath/blob照合は業務原票、現行named owner/claim、receipt、実際の処理を独立に証明しない。
+
+Build P243はB16 P253を集約cutoffとして記載するが、Build P243のHQ refはHQ P250である。したがってB16 P253はBuild P243に含まれ、HQ P251検証はBuild P243に含まれない。前巡回で記録したHQ P250・Build P242 cutoff（B16 P252まで）からの変化はこのとおり。今回の開始時自部門先端P254はHQ P251/Build P243双方のB16 P253 cutoffより後続で、未検証・未集約。現時点では「B16 P253の文書cutoff収載」を確認しただけで、業務原票回収や完了を意味しない。
+
+Build P243の提案は判定据置き、変更0・PASS格上げ0。本巡回でもchecklist、本番シート、job、モデル、設定を変更しない。P210 cutoff表不一致は訂正原典未取得・未解消。時点差で解消したとは扱わない。job管理画面、全run history、delivery receipt、settings audit、宛先側eventを今回実測しておらず、7日安定日数を加えない。
+
+### 未取得項目の継続記録
+
+今回のHQ/Build/B16 Git本文実読で業務原票は新規取得していない。B16–B50全35事業についてcurrent row/key、原票確認日、receipt、実名custodian/owner/claimは未取得。各項目の必要原票・保有役割・読み取り専用取得経路は巡回254節の表のとおり。特に、B20は本番sheet current row/keyとwriter/API監査log・append receiptを同一IDで照合する必要があり、匿名QA v76は本番writerの証拠にしない。B35/B44は受付request/response・I/O field・receipt・claim register、B41/B45は決裁原票・通知receipt・移管元/先引渡し受領記録が要る。B41/B45の終了/脱落/継続は証跡未取得のため未判定。残る30事業も個別のcanonical key/row、確認日、source ID、claim有効期間を各custodianのread-only exportで照合する必要がある。
+
+P210の訂正commitまたはscope・ref・path/blob・測定時刻のある権威訂正原典、clarify項目4の訂正根拠/private branch inventory、B04/B06とchecklist 05/06/08およびNEXT_ACTIONS #5/#6の判定を支える現行原票も未取得。既存jobのID別全履歴・receipt・settings audit・宛先event照合と7日安定証跡も未取得・未認定。Driveや業務システムの原票に対する新たなreadは行っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品・本番書込みなし。判定変更0件・PASS格上げ0件。顧客の非公開情報・個人情報・認証情報は返却に転載していない。
+
+### やりのこしたこと
+
+- B16–B50の現行row/key・原票確認日・receipt・実名custodian/owner/claimを正規custodian経路から取得し、同一keyで照合する。特別5件の指定業務原票、B41/B45の状態判定証跡も未取得。
+- P210訂正原典、clarify項目4の訂正根拠/private branch inventory、B04/B06、checklist 05/06/08、NEXT_ACTIONS #5/#6の現行原票を取得する。
+- 既存jobのID別履歴・receipt・settings audit・宛先event重複照合・7日安定証跡をread-onlyで取得する。
+- B16 P254が後続HQ検証・Build集約のcutoffに収載されるか、次回先端を実測して確認する。
