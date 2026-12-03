@@ -3326,3 +3326,47 @@ HQ `a9d2555…`のP207節に記載された開始cutoffの部門tipsはB1 P213 `
 - 後継HQ受入：後継HQ自身の明示受入記録と切替証明。7日安定の代替にはならない。
 
 **やりのこしたことは？** 上記未取得はすべて残る。さらにB51/COREの測定後先端は内容未読で、元レーンも独立ref未取得。判定・PASS昇格はしていない。
+
+## 巡回211 — HQ208検証・5部門最新返却の集約（2026-12-03 JST）
+
+### 開始時の実測・fetch
+
+開始時の `git ls-remote --heads origin` の実測後、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行し、成功した。cutoff: build-out P210 `ce6507e83cdb1600ab71382505ccb9ea90b58a60`、HQ208 `c905efad292fce01a243ba2539c4b255016689a4`、B1–15 P215 `9a7b9fbd65d3ad74efb9e2381a234a759042587f`、B16–50 P215 `41d370ba312f2c2ecd402d31d2ea0a4d35d08e1d`、B51–100代替P217 `596c95f701281c06f8b70da89e0942e752c34b40`、商業P217 `d6fe74fc72e761c7c85b770eb353c217e019e497`、CORE P217 `34e82d866f8b02dcef627d64c80b2dc35d1f7d39`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。ユーザー指示時点ではHQ208が実行中と伝達されていたが、開始時測定ではすでに到着済みだった。
+
+### 返却本文・blob SHA
+
+| 対象 | 実読commit — path — blob SHA | 確認できたこと / 未取得 |
+|---|---|---|
+| HQ208 | `c905efad292fce01a243ba2539c4b255016689a4` — `codex/returns/hq.md` — `16bfdcbebfa8190da9b767fcd64bcf79fc2235cb` | P208独立検証追補を実読。P210のref実測・registry登録は実在するがFINAL-v2の「部門返却の実読」表は旧cutoffで、開始cutoffと不一致。P209 source tableとCORE P217の巡回/SHA対応にも不一致を記録。両不一致とも未訂正。|
+| B1–15 P215 | `9a7b9fbd65d3ad74efb9e2381a234a759042587f` — `codex/returns/businesses-1-15.md` — `b672df553a8f1413aa601d3fb830f67b80462cf1` | P215節を実読。B04/B06購入・受領・owner/claim、item08各事業、job/CMD1020原票未取得。P209 P213との先後は各記録時点を分ける。|
+| B16–50 P215 | `41d370ba312f2c2ecd402d31d2ea0a4d35d08e1d` — `codex/returns/businesses-16-50.md` — `8dd9fa97efd91fb9d6aae794c1e91b2d0540e83a` | P215節を実読。B20/B35/B44/B41/B45のcurrent row/key、owner/claim、本番writer・受付・decision・移管原票未取得。|
+| B51–100代替P217 | `596c95f701281c06f8b70da89e0942e752c34b40` — `codex/returns/businesses-51-100-patrol217.md` — `c221986694f00438e61769b70b49cc4571be274b` | 20行の最小要旨を全文実読。B63/B86/B96/B97/B73・item08全50件の原票、owner/claim、QA/受入未取得。元レーンは本部報告上停止中、独立ref/本文未取得。|
+| 商業P217 | `d6fe74fc72e761c7c85b770eb353c217e019e497` — `codex/returns/commercial-execution.md` — `3a9d041ff85774f98e17f6bd9edf5847587dddf7`; `codex/returns/commercial-owner-handoff.md` — `d702a897792957882e841a01abad2ab44eba1a31`; `divisions/commercial-execution.md` — `9f663fb1cd3b3c1fa9def36ab60821fb0127b9e8` | 3文書のP217追記を実読。正規tracker名・所在・custodian/担当・最新照合日は未取得。案件情報は複製しない。|
+| CORE P217 | `34e82d866f8b02dcef627d64c80b2dc35d1f7d39` — `codex/returns/core.md` — `8d30038862c00a4863c2363b944ad1fc2a69cbbc` | P217差分を実読。Windows原票11群、CMD1020全ACK/保存先検索、job receipt/settings audit/宛先照合は未取得。P209部門SHAと巡回番号の紐づけに誤りがあり、HQ208も不一致として記録。未訂正。|
+
+各パスのblobは当該commit treeで解決して一致を確認した。HQ208は、B1 P214・商業P216・CORE P216のSHAが最初の測定時にfetchできなかった履歴、その後のref到着とCORE P217を区別している。今回の開始cutoffでは指定tipはすべて実在し、各本文を取得・読了した。
+
+### HQ208の検証と、未訂正の二つの不一致
+
+HQ208 `c905efad…` はP210 `ce6507e…`の開始時ref登録が実測と一致する一方、P210 `FINAL-v2.md`の部門実読表が別の旧cutoffを記載し、同じP210開始cutoffと時点混在しているため「集約の完全性は同ファイルだけでは確定できない」と記録している。P210開始cutoffはB1 P214 `421338ae…`、B16 P214 `f53c5d34…`、B51代替P216 `48b3a409…`、商業P216 `7e567c31…`、CORE P216 `f59b4fc…`。P210内の実読表にあるB1 P212 `8f4d92ff…`、B16 P212 `5ece1ccb…`、B51 P212 `e3e5d5a4…`、商業P214 `b29590a3…`、CORE P214 `c2fe7ee…`は実在する旧refだが、P210開始cutoffの返却ではない。registryはP210開始refsとpath/blobを登録している。今回、過去のP210本文表を訂正せず、不一致をHQ指摘として記録する。
+
+別件として、CORE P217はP209部門source表をB1 P213=`421338ae…`、B16 P213=`f53c5d34…`、B51 P214=`48b3a409…`、商業P215=`7e567c31…`、CORE P215=`f59b4fc…`と紐づける。しかしcommit subject/parentおよび本文見出しではそれぞれB1 P214、B16 P214、B51 P216、商業P216、CORE P216である。P209実物の正しいsource refsはB1 P213 `b03b3e8…`、B16 P213 `768058e…`、B51代替P214 `33909270…`、商業P215 `8d4ffc47…`、CORE P215 `2e8d9c1…`（各path/blobはregistryに全記録）。HQ208もこの不一致を記録中。訂正commit・訂正指示の証跡は今回確認できないため、CORE P217の誤った紐づけは未訂正とする。
+
+### 判定・境界
+
+基準 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。checklist proposalは本体判定に同期し、今回の判定変更・PASS格上げなし。本体未編集。STOP/HOLD50維持。対外送信・応募・投稿・納品なし。定期jobの変更・新設・改名・再有効化・実行・再送なし。返却文書の検証は業務原票の検証と異なる。
+
+### 未取得リストと閉じる情報源
+
+- P210 cutoff表の不一致：P210作成者またはHQから、同時点の実読source tableを修正したcommit/path/blobか、差異を明記した独立説明記録を取得。本記録では修正済みとしない。
+- CORE P217のP209参照誤記：CORE返却作成者の訂正commitと訂正後のpath/blob、およびHQの再照合記録。現在は訂正なし。
+- 現行owner/claim・各業務原票：各部門の正規owner/claim台帳custodianと個別原票custodianから対象key・適用期間付きで取得。
+- Windows原票11群、CMD1020 ACK・全保存先検索：実機担当者・正規issuer/recipientから、承認済みprivate経路で原本とhash/取得日時/runまたはcycleを取得。CMD1020は`BLOCKED`のまま。
+- 7定期jobのreceipt/設定監査/重複照合：各IDの管理画面全run history、delivery detail/receipt、settings audit、recipient側のstable business ID/idempotency keyと受領・適用・拒否ログ。
+- 商業tracker：tracker管理者/正規登録custodianから名称・参照所在・date field定義・timezone付き最新照合値をread-only取得。案件内容は公開repoへ複製しない。
+- 7日安定：同一job IDの状態・発火・結果・recipient確認・重複検査を日次で7日間実測。後埋め・先埋めなし。
+- clarify項目4：作成者の訂正commitと全private branch/tip inventory。
+- B51元レーン：本部報告の停止SHA `dce299512e2123d7c4f4984e27a35a41f6e1b505`に対応する独立branch名/refと本文、または元環境の担当者による原本返却。
+- 後継HQ受入：後継HQの明示受入と切替証明。7日安定の代替にはしない。
+
+**やりのこしたことは？** 上記の未取得項目すべて。加えてP210 cutoff表とCORE P217のP209対応誤記は未訂正であり、訂正証跡が必要。STOP/HOLD50と全判定を維持した。

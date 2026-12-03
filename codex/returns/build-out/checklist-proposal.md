@@ -742,3 +742,7 @@ HQ P183 `839550e0e672ecb9af60de2b0b410b4f6e66e5b6`およびB1 P186 `9d8193cc7561
 ## 巡回210 同期確認（2026-12-03 JST）
 
 基準 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。本巡回は部門返却文書のcutoff/path/blobと現行の未取得記録を照合したが、業務原票の新規取得はないため判定変更・PASS格上げを提案しない。02/19は本体どおりPASS、残り18項目は本体どおり、項目08はNot retrievedのまま。STOP/HOLD50維持。本体 `acceptance/checklist-20.md` は未編集。出典の返却commit/blobおよび各部門の留保は[FINAL-v2巡回210](FINAL-v2.md)。
+
+## 巡回211 同期確認（2026-12-03 JST）
+
+基準 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。今回読了したHQ208・5部門返却はGit文書の参照とcutoffの検証であり、業務原票の新規確認ではない。判定変更・PASS格上げなし。02/19は現行本体どおりPASS、他18項目も本体判定を維持し、項目08はNot retrievedのまま。本体は未編集。HQ208が指摘したP210 FINAL-v2のcutoff表不一致とCORE P217のP209 source SHA/巡回番号不一致は未訂正として記録し、判定変更の根拠にしない。詳細は[FINAL-v2巡回211](FINAL-v2.md)。STOP/HOLD50維持。

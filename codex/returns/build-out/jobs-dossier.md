@@ -1202,3 +1202,19 @@ peekのAPIは各IDのlatest run/resultしか返さず、next timeが過ぎたact
 | `6b05900f418481918dd2d08bec65ef5a` | active / 毎時45分 / 15:45 | `86867689-c478-8327-9a99-95f7d663d754`・14:45 / 14:49:06 / 14:51:42 | completed、latest-result run ID一致 | unknown |
 
 この観測で管理metadata上のactiveは6、finished/disabledは1。今日のlatest run表示はactive 6件にあり、集中jobは11/30が最新。run status=completedはrecipientへの配送receipt・受領・適用を意味しない。全件delivery status `unknown`。重複はrecipient側stable business ID/idempotency keyおよび適用ログを独立照合できず未確認。実run history・delivery detail/receipt・settings auditが未取得。ここから7日安定を認定しない。
+
+## 巡回211 read-only再確認（2026-12-03 15:50 JST / 06:50 UTC）
+
+既存の同じ7 IDのみ `automations_peek(jawbone_id)` で個別read-only確認。構成変更・実行・再送・改名・新設・再有効化なし。
+
+| exact ID | state / cadence / next (JST) | latest run — scheduled / started / completed (JST) | status / result match / delivery |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | active / 毎日09:00・15:00・21:00 / 21:00 | `7ddb5849-c564-832f-ac70-493cdbe8c621` — 15:00 / 15:02:48 / 15:06:30 | completed / yes / unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | active / hourly / 16:09:49 | `4df1ca45-823c-8323-be95-ed1831ccf8d0` — 15:09:49 / 15:05:28 / 15:10:36 | completed / yes / unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | finished・disabled / 11/30終了 | `5159a553-8018-8332-a65a-06faa58a1a75` — 11/30 23:00 / 23:01:48 / 23:07:57 | completed / yes / unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | active / 毎日09:30・15:30・21:30 / 21:30 | `f4e8dd2f-7184-8324-9981-06418a0f8baa` — 15:30 / 15:29:00 / 15:33:45 | completed / yes / unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | active / 毎日08:00 / 12/04 08:00 | `83e1c0da-3b30-8323-96d5-9457fea27f4b` — 12/03 08:00 / 07:59:31 / 08:04:05 | completed / yes / unknown |
+| `6b05ba93e590819189c44d2e0b766710` | active / 毎日09:00・15:00・21:00 / 21:00 | `1c1eaebe-feb4-8329-bd72-76d97eeae690` — 15:00 / 14:59:11 / 15:02:19 | completed / yes / unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | active / 毎時45分 / 16:45 | `e96a669b-b6bc-8332-94c4-c0218ac96b7b` — 15:45 / 15:45:49 / 15:49:22 | completed / yes / unknown |
+
+管理画面metadata上はactive 6、finished/disabled 1。active各IDのlatest runは12/03でcompletedと返るが、これは全履歴の取得ではなく、配送receipt・宛先側の受領/適用証明ではない。deliveryは全7件`unknown`。recipient側stable business ID/idempotency key・適用ログがないため、重複の有無も未確認。設定監査と全run historyも未取得。
