@@ -6752,3 +6752,47 @@ P210 cutoff不一致は未解消で訂正原典未取得。CMD1020根拠原本�
 - CMD1020根拠原本とissuer ACKを取得するまでBLOCKEDを維持する。
 - P210 cutoff不一致を解く訂正commitまたはscope・時刻付き権威原典を取得する。
 - 既存7 jobのstatus/schedule、全run history、receipt、settings audit、同一business keyの宛先event auditをread-onlyで照合し、7日安定の独立証跡を取得する。
+
+## 巡回266（本部見出し「巡回270第2ラウンド／次は巡回266」）— HQ254・Build246実読とWindows原票受入継続
+
+### 開始時先端・前巡回照合
+
+開始時に`git ls-remote origin`で先端を実測し、その値からfetchした。CORE `f6ae5a6f52ed51c92adaca155e3ce627b487d00d`は巡回265完了SHAと一致。HQ `4fe07fca8b2147d5f5c0709d2abe6db451658ef3`、Build `2577abbc585a13f69bf3124ad64f4fe270f8ebb5`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`を実測した。Git identityは`LPアトリエハマ <lpatorieham@gmail.com>`で、開始時HEADのauthor/committerと一致。
+
+指定のHQ254・Build246はいずれも開始時到着済みであり、commit差分と更新文書を実読した。
+
+| 対象 | commit・親 | 実読path — blob SHA | cutoff・読了範囲 |
+|---|---|---|---|
+| HQ254 | `4fe07fca8b2147d5f5c0709d2abe6db451658ef3`、親`cb097ec6494a6268c62149acf3659c7d8e8fbacd` | `codex/returns/hq.md` — `c94b6f6df6d39195a8b823b4a94f6123fc37e2c9` | HQ254の独立照合追記を実読。Build P245と部門返却を参照し、CORE P265本文/blobを記録する一方、CORE cutoffはP263としてP265を後続扱い。 |
+| Build246 | `2577abbc585a13f69bf3124ad64f4fe270f8ebb5`、親`607f0e8a2da4d1e42db277a1bdbf8302f1976af1` | `codex/returns/build-out/FINAL-v2.md` — `c0222847798f9943bd82c33851afc628e22687d0`; `codex/returns/build-out/checklist-proposal.md` — `2d8dffbb7e87ebd4685b26d831dbc65491d25324`; `codex/returns/build-out/jobs-dossier.md` — `9c17ef2e657390f6c3fa44446b4c5930d3250842`; `codex/sessions/registry.md` — `5f4bddc26e95459b3d100b3b421248fd75f4097e`; `operations/stability-ledger.md` — `2e9070a45043b3f7af6eb814502d559789789dc0` | Build246の5更新ファイルを実読。集約cutoffはHQ P253、CORE P263。job管理面の新規実測なし、7日安定未認定、P210 cutoff不一致未解消。 |
+
+よって現CORE P265はHQ254の文書に記載されているが、HQ254自身が検証cutoff後としており、検証済みとは扱わない。Build246はHQ253・CORE P263までの集約であり、HQ254・CORE P265はその後続。Git本文・path/blob照合はWindows実機原票や業務運用の独立検証ではない。
+
+### Windows原票11群の受領確認
+
+今回読了したCORE・HQ254・Build246のGit記録範囲では、新しいWindows原本、承認済みprivate受領receipt、原本bytesまたは有効attestation、独立再hashの到着記録を確認しなかった。群1〜11は未取得のまま。具体的な担当者名、許可、取得日時、run/cycle、execution ID、hashは推測で補わない。担当役割・権威source・private取得経路は既存の群別受入表を維持する。
+
+| 群 | 未取得の原票 | 到着後の必須照合 |
+|---:|---|---|
+| 1 | claim/manifest、配備bytes、private受領receipt | custodian・転送承認、独立SHA-256/size、UTC・run/cycle・execution ID |
+| 2 | canonical run記録 | 原本ログとUTC・run/cycle・execution ID |
+| 3 | native System/Application `.evtx` | native形式、hash、対象run/cycle・execution ID |
+| 4 | verify-issues/collection/event/Action原file | 原file hash、取得日時・run/cycle・execution ID |
+| 5 | queue data、完全traceback、deployed source/schema | failure run・配備版・source/schema・hashの対応 |
+| 6 | receiver verifier/version、拒否execution | verifier版、execution ID、CMD1020拒否結果 |
+| 7 | CMD1020 hash report、原本bytesまたは権威attestation | 独立再hash、またはissuer・対象・hash・時刻・検証根拠 |
+| 8 | CMD2342原本、issuer hash/body、byte-boundary根拠 | 原本/hash/body/provenance/boundaryの一致 |
+| 9 | owner claim、effective/update履歴 | canonical owner registerと権威監査履歴 |
+| 10 | FLEET snapshot、aggregate-to-actual mapping・根拠source | snapshot時点、実体mapping、根拠source |
+| 11 | file単位manifest・付帯情報 | 1ファイル1行のSHA-256、size、UTC、run/cycle、execution ID、trust reference |
+
+不足・不一致は未検証として保留し、判定を変更しない。CMD1020は`BLOCKED`維持。個人情報、認証情報、顧客非公開情報、private原票bytesは公開repoへ記載しない。既存の未送信キューには触れていない。
+
+### 未解決事項・境界
+
+P210 cutoff不一致は未解消で、訂正原典未取得。CMD1020根拠原本・issuer ACK未取得。既存7 jobの全履歴・receipt・設定監査・宛先側独立照合と7日安定の独立証跡も未取得/未認定。この巡回でjob管理面は観測していない。STOP/HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし、job/モデル/設定変更なし。
+
+- Windows原票11群それぞれの承認済みprivate経路から原票またはattestationを受領し、群別に照合する。
+- CMD1020根拠原本とissuer ACKを取得するまではBLOCKEDを維持する。
+- P210 cutoff表を訂正するcommitまたはscope・時刻付き権威原典を取得する。
+- 既存7 jobのstatus/schedule、全run history、receipt、settings audit、同一business keyでの宛先event auditをread-onlyで照合し、7日安定の独立証跡を取得する。
