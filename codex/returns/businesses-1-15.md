@@ -5894,6 +5894,57 @@ Build224はP237を後着として収載するが、B1 P238およびP239は対象
 - clarify項目4訂正/private refs、B04/B06原票とowner/claim、項目5の全履歴/receipt/settings audit/宛先照合、項目6の全ACK/全保存先検索証跡、item08 B01–B15一次原典・locator・確認日・receipt・custodianは未取得。
 - P210 cutoff不一致を解く訂正commitまたは独立した時刻付き原典は未取得。
 
+## 巡回241 — HQ228返却・Build224再照合、Build225未読の明示
+
+### 冒頭照合：巡回240完了本文・SHAと前進
+
+作業開始時の`git ls-remote`で自部門先端は`63a3f96f17c9afde940c55212e2d5d88c94d9cf5`。本部報告の巡回240完了SHAと一致した。commit parentはP239 `2a0b3226669afbfdb2f4101588e3f94e87ba7649`、subject `Record patrol 240 HQ and build review`、`codex/returns/businesses-1-15.md` blob `598132e62d1f2e00e00094f881bf38c49fd574a3`。P239完了本文の追記を実読し、P238→P239の先端前進とP240の開始先端をGit履歴で確認した。完了時刻は本部提示の記録値とし、Gitだけで画面時刻を認定しない。
+
+### 開始時ref再測定
+
+開始時`git ls-remote --heads origin`で自部門、HQ、Build、clarify refを実測してfetchした。B1 P240 `63a3f96f17c9afde940c55212e2d5d88c94d9cf5`、HQ `2049b1a4d333201751dba1387e4c7e040aaa10c3`、Build `eb390d6c8ebfbecac3e5e705ba5a72555ea52b3d`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。Build P224 `cf2e38bef68dd95e655a31170faaeac656b43a34`も指定どおりfetchして実読した。Build P225 SHAはrefに到着していたが、本文は本部指示どおり未読・未確認として扱い、fetch・収載確認をしていない。作業中およびpush前の再測定でもBuild先端は`eb390d6c8ebfbecac3e5e705ba5a72555ea52b3d`のままで、後着の別SHAは観測しなかった。
+
+### HQ228として指定されたcommitの実読範囲
+
+HQ先端`2049b1a4d333201751dba1387e4c7e040aaa10c3`（parent `d66ecf3ee5a5b020bef79ce421e56077e6d67522`、subject `Note post-cutoff build ref for patrol 228`）の差分`codex/returns/hq.md`を実読した。追加部分は「巡回228本文のcutoff後」の4行のみで、HQ228検証の独立した巡回節・自部門P240の検証は含まれない。記録はHQ側のpush後ls-remoteでBuild SHA `461aa2ac24a07e7cd1aabe7f778860bc02c64885`をSHA-only観測したとするが、巡回番号・Build225との対応・本文/path/blob・集約内容は未確認としている。今回開始時に実測したBuild先端は別SHA `eb390d6c8ebfbecac3e5e705ba5a72555ea52b3d`。両観測を統合・推測せず、HQ228指定commitはpost-cutoff note、Build225はref到着・本文未読、と区別する。HQのGit差分のみでB1 P240の独立検証済みとは扱わない。
+
+### Build P224集約の再実読
+
+Build P224 `cf2e38bef68dd95e655a31170faaeac656b43a34`（parent P223 `2c85c772c015dd28b79b1129241da70637206b76`、subject `Aggregate patrol 224 HQ and department returns`）の5文書を再実読し、blobを照合した。
+
+| path | blob SHA | 確認内容・範囲 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `e841711abbee3b261099e6cb98362da9a67db384` | 初回cutoffはHQ P224、B1 P236、B16 P230、B51代替P240、商業P234、CORE P236。後着HQ P225、B1 P237、B51 P241を別記。B1 P238以降はそのcutoffに含まれない。P210不一致は未解消。|
+| `codex/returns/build-out/checklist-proposal.md` | `7c0d38d3f3b2e11ae0076d1969a7bac6188f33b4` | P224同期記録、判定据置き・PASS格上げなしを確認。|
+| `codex/returns/build-out/jobs-dossier.md` | `d23414d872d0e7bf809f0d2cebca42a746f9b8c1` | 集約記録は7 job（6 active/enabled、1 finished/disabled）、run/result一致・completed、delivery unknown。全履歴・receipt・宛先側event・settings audit・独立重複照合は未取得。今回job操作なし。|
+| `codex/sessions/registry.md` | `f27217db03a316434f81f13cbf43e33548c0823f` | P224開始cutoffとHQ225/B1 P237等の後着の区別。|
+| `operations/stability-ledger.md` | `20cc8e8058ba029ab8805581ae5492b3a5c395ba` | 同日peekは7日安定を立証しないとの記録。|
+
+Build P224が記録するのは文書/Git参照とcutoffであり、B04/B06の注文・受領・QA/受入や各部門のowner/claimの一次原票を検証したものではない。B1 P240はP224 cutoffより後であり、P224集約済みとは扱わない。
+
+### 未取得原票・持ち主役割・読み取り専用経路
+
+HQ228/Build224の読了から業務原票、現owner/claim、実名custodian、正規locator、receiptの新規取得はなかった。前巡回の具体化を維持し、項目ごとに次の提出役割と照合値を明示する。
+
+| 項目 | 要る原票 | 提出する役割 | read-only経路・照合値 |
+|---|---|---|---|
+| clarify 4 | 作成者訂正commitとprivate repo全ref/tip inventory（repo識別子・ref・SHA・観測時刻） | clarify作成者、private repo管理者/保管者 | private Gitのrefs/APIとcommit履歴を読み取り専用で取得。公開文面と訂正diffを照合。|
+| B04 | 注文/購入、決済/返金、artifact版/hash、提供・受領receipt、QA/受入、現owner/claim履歴 | B04取引記録・owner台帳・claim台帳・QA記録の各保管役割 | 正規master locatorと各原システムのread-only履歴で注文/取引ID、artifact hash、receipt ID、受入ID、owner/claimの有効時刻を結合。|
+| B06 | B06固有の同一証跡一式とowner/claim履歴 | B06取引記録・owner台帳・claim台帳・QA記録の各保管役割 | B06注文/取引IDから正規master・原システム履歴をread-only取得。B04情報から類推しない。|
+| 項目5 | 7 jobの全run/change履歴、配信receipt、宛先側照合、settings audit | job管理/監査ログ保管者、配信ログ保管者、宛先側受領記録保管者 | 既存job IDをキーにread-only履歴・receipt・設定監査を取得し、run/result ID、宛先、delivery event、時刻、変更差分を照合。job操作なし。|
+| 項目6 | 全ACKと全保存先の検索完了証跡 | ACK/保存先管理者、検索実施者 | read-only保存先検索ログからACK ID、scope/query、保存先一覧、実行者役割、完了時刻、結果を照合。|
+| item08 B01–B15 | 事業別の最新一次row、正式locator、確認日、receipt、実名custodian | HQ master管理者および各原票保管者 | master version/historyとrow単位locatorをread-onlyで取得。事業ID・source ID・version/hash・確認時刻・receipt IDを照合し、欠落rowは個別に残す。|
+| P210 | cutoff表の訂正commit、または差異を示す独立時刻付き原典 | P210表作成者、該当ref保管者/監査ログ管理者 | Git履歴と独立ref監査時刻をread-only取得し、cutoff時刻・ref名・SHA・表記載値を比較。|
+
+実名custodianと正規locatorはいずれも未取得であり、役割名を個人名に置き換えない。請求・照会は送信していない。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし、未取得は推測で補わない。モデル・設定は変更せず、ChatGPT定期jobの変更・作成・削除もしていない。
+
+### やりのこしたことは？
+
+- HQ228指定SHAは独立した検証節ではなくpost-cutoff Build ref note。HQ側の巡回228検証本文が別途あるか、到着後に実読する。
+- Build225 `eb390d6c8ebfbecac3e5e705ba5a72555ea52b3d`は開始時refに存在するが、本文・path/blobは未読。次回、指示どおり本文確認可能な状態で読了し、P240収載cutoffを照合する。
+- clarify項目4の訂正commit/private inventory、B04/B06の取引・owner/claim・QA/受入原票、項目5/6の全履歴/receipt/ACK/検索証跡、item08 B01–B15一次原典・locator・確認日・receipt・custodianは未取得。
+- P210 cutoff表不一致を解く訂正commitまたは独立時刻付き原典は未取得。
+
 ### 作業中後着 — HQ P227の本文確認（別cutoff）
 
 巡回239の作業中、`git ls-remote`でHQ先端が開始時P226 `ad2ac62d971928320d99a3b9b0c0242e41709be7`からP227 `5463925882fa916abcbf49061aa958787160570a`へ進んだことを観測し、明示fetchして`codex/returns/hq.md`の後着差分を実読した。P227のparentはP226、subjectは`Record patrol 227 independent verification`。P227はB1 P238 `523a7804a8e8f92cbe51ffaa176f9882f3129942`の返却文を読了し、B1 P237完了SHA/先端の照合とHQ P225/Build P223のcutoffを記録している。一方、P227のcutoffではBuild P224・B16 P231・CORE P238はref SHAのみで本文未読としており、Build P224について今回のP227が内容を検証したとは扱わない。今回の当部門作業ではBuild P224の5文書を別途読了したが、それはHQ P227のcutoff後の追加確認である。P227も業務原票・owner/claim・receipt取得の証明ではない。P210不一致は未解消。
