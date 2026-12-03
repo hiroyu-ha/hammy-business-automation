@@ -1014,3 +1014,11 @@ Build P237 `d76b8153e739554169ca007d436b9ec8a52fdd00`の実在と親子関係を
 参照本体 `feat/initial-handover-index` @ `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。HQ P250とB1 P260/B16 P253/B51–100代替P268/商業P259/CORE P261を本文・path/blobまで確認し、FINAL-v2巡回243節およびregistry巡回243に記録した。HQ P250はBuild P241までの文書照合で、開始時Build P242を検証したものではない。
 
 20項目は本体判定に同期して据置き、提案判定変更0件・PASS格上げ0件。本体checklistは編集しない。P210 cutoff表は訂正要・未解消、訂正原典未取得。STOP/HOLD50維持。現claim・業務原票、Windows原票11群/CMD1020、job receipt/settings audit/宛先側重複照合、商業tracker最新照合日、7日安定は未取得・未認定。閉じる情報源はFINAL-v2巡回243節。
+
+## 巡回244同期（現行本体判定据置）
+
+参照本体 `feat/initial-handover-index` @ `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。HQ P251と部門P261/P254/P269相当/P260/P262の本文・path/blobを実読し、cutoffと未取得をFINAL-v2巡回244節・registry巡回244に記録した。HQ P251はBuild P242までの文書参照検証であり、Build P243や業務原票の独立検証ではない。B16 P254に記録されたP253のBuild P241/P242 blob-to-path対応訂正は内容に反映し、過去の訂正commit・cutoff結論とは区別した。
+
+提案判定は本体の現行判定に同期して据置き。変更0件・PASS格上げ0件。本体checklistは編集しない。P210 cutoff表不一致は訂正要・未解消、訂正原典未取得、時点差解消とも認定しない。STOP/HOLD50維持。現claim/個別原票、B51–100元レーン、Windows原票11群/CMD1020、job receipt/settings audit/独立重複照合、商業tracker最新照合日、7日安定は未取得・未認定。閉じる情報源はFINAL-v2巡回244節。対外送信なし。
+
+読了後の再測定でB1–15/B16–50/B51–100代替/COREのrefが前進。SHAのみをregistry・FINAL-v2に記録し、本文未読・cutoff外のため提案判定の根拠に含めない。

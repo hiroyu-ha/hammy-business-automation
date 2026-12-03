@@ -4974,3 +4974,49 @@ HQ P250本文はBuild P241を対象にし、当時の部門返却P259/P252/P267/
 ### 読了後に前進したref（SHA-only・今回未読）
 
 コミット準備時の再`git ls-remote`で、B1–15は開始時`c290bba5c4864b1e878138af58852f15b1032462`から`fade6e0734de43aa77e74185e2e9b8cfd9b56a35`、B16–50は`ed0a8bde18fe19bf60c166d4ca532fa4ab6cfdea`から`2ff79cb9066f3c3c13b2e996acb1ca189aa927ce`、B51–100は`f97bf9352c3ff1647e457f3615b3a2a70580292d`から`1c86b280e0c230f2307dd077d6d69401a4e09c77`、商業は`8815ea110ed060802dbda24f832bb7fe96e3f32f`から`dc986870a9d8e7b9420bfe9fc84043bd77880a06`、COREは`694122145fb04126e7e55dee640c60c09ad4bf66`から`00941fec21ad4e6889fe5844fe1f31c443dcf4e1`へ前進していた。これらはSHAのみ観測し、fetch・本文/path/blob未読。今回cutoff外・未検証とし、巡回番号や完了状態を割り当てない。
+
+## 巡回244 集約（2026-12-04 JST）
+
+### 開始時cutoff・P243先端照合
+
+開始時`git ls-remote origin`でBuildはP243 `a814b6bba0b2e93a7e552e41ba25ab1b44ef649c`、HQはP251 `0ecaa0c9acd00e2cd8b699a94a93ad7a887e3474`、事業1–15はP261 `fade6e0734de43aa77e74185e2e9b8cfd9b56a35`、事業16–50はP254 `2ff79cb9066f3c3c13b2e996acb1ca189aa927ce`、事業51–100代替はP269相当 `1c86b280e0c230f2307dd077d6d69401a4e09c77`、商業はP260 `dc986870a9d8e7b9420bfe9fc84043bd77880a06`、COREはP262 `00941fec21ad4e6889fe5844fe1f31c443dcf4e1`、featは`7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。指定された5部門先端は全て一致。HQは前回記録のP250からP251へ進んでいたため、P251の実測先端をfetchして実読した。
+
+Build P243のcommit `a814b6bba0b2e93a7e552e41ba25ab1b44ef649c`は開始時Build先端と一致し、parentはP242 `eb15aa1cdd30b85ddcd0ee26cdaa67494278bab5`、subjectは`Aggregate patrol 243 HQ and department returns`。本集約はこのP243の後続commitである。Git identity `LPアトリエハマ <lpatorieham@gmail.com>`は作業前HEADのauthor/committerと一致した。
+
+### HQ検証と返却本文の実読記録
+
+| source | 実読commit | path — blob SHA | cutoff・確認範囲 |
+|---|---|---|---|
+| HQ P251 | `0ecaa0c9acd00e2cd8b699a94a93ad7a887e3474` | `codex/returns/hq.md` — `430d67c78aeb9931ef2874933654ea6ef562e441` | HQの独立検証節を実読。Build P242の5文書と、その時点の部門返却ref/path/blobのGit参照を確認。HQ P251の検証範囲はBuild P242までで、Build P243はHQ本文上未着。業務原票を検証したものではない。 |
+| 事業1–15 P261 | `fade6e0734de43aa77e74185e2e9b8cfd9b56a35` | `codex/returns/businesses-1-15.md` — `8f7ee6edbeed7a20d36f4ea60908ed3b21bbcfd3` | P261本文を実読。個別原票、現owner/claim、job履歴・receipt、item08一次記録は未取得。P210不一致は未解消。 |
+| 事業16–50 P254 | `2ff79cb9066f3c3c13b2e996acb1ca189aa927ce` | `codex/returns/businesses-16-50.md` — `66746bd000760ea3d60eddacc6aa731421c26bd4` | P254本文を実読。P253でのBuild P241/P242 blob-to-path誤対応をP254内で修正したと記録。訂正後の対応はBuild P241のFINAL `46442cd16c824822e10c8f651dfcf37a66002ed7`、checklist `f581fbf84b77b243006e1917275fff4e236438c7`、jobs `06bd72e38e75c81e1561707688d05e2a2a2f5d10`、registry `27073797fa91d9ee37badedd344bbbeb2d183462`、stability `4dfed1cf706783f369af9ee8a36e2734aa6c6609`。P242はFINAL `9f878072e59e01453cee1bc9dd9038ef9a57b7b3`、checklist `ce9839ea9db3d6f2b5eba9bea412a2a906957fa1`、jobs `c2b90ebaf55401fa1118e45d6f145a17881bb312`、registry `b8245360fd59cf2ae6282b3cb2e43e6550ab0dfa`、stability `adbbce165fea5e38bf32796c189e6dd1d87fa429`。これはblob/path対応の訂正であり、commit・本文・cutoff結論の変更ではない。業務原票と現owner/claimは未取得。 |
+| 事業51–100代替 P269相当 | `1c86b280e0c230f2307dd077d6d69401a4e09c77` | `codex/returns/businesses-51-100-patrol269.md` — `560e74a006371111ab31a4a5c8038d6130764f21` | 最小返却を実読。HQ P251/Build P242 cutoffと自身の後続位置、未取得原票を確認。元レーンは環境不可・未着として別扱い。 |
+| 商業 P260 | `dc986870a9d8e7b9420bfe9fc84043bd77880a06` | `codex/returns/commercial-execution.md` — `fc261cb1fb6464b61450a6237c22d0d854dc8238`; `codex/returns/commercial-owner-handoff.md` — `12f19af295f14035366379b3d047860ea2c86a22`; `divisions/commercial-execution.md` — `340ca003ac3c52b37bef420ff902eb4fb953419e` | 3文書を実読。P259までのHQ/Build cutoffとの関係、正規tracker/custodian/ACL・assignment/claim・最新公式照合日は未取得であることを確認。 |
+| CORE P262 | `00941fec21ad4e6889fe5844fe1f31c443dcf4e1` | `codex/returns/core.md` — `257e906fced395a7607ab59aaa1ca04fe1f4ebfd` | P262本文を実読。Windows原票11群とCMD1020原票/issuer ACK未取得、CMD1020 `BLOCKED`維持。job receipt/settings audit/宛先側重複・7日安定証跡も未取得。 |
+
+HQ P251はBuild P242と部門返却のGit上の文書・参照先を検証している。P251のcutoff記載ではBuild P243は未着であり、HQ P251をBuild P243検証済みとは扱わない。一方、今回の開始時にはBuild P243が実在する先端として測定されたため、本集約でP243を進める。HQによるGit ref/path/blob確認を業務原票、実運用、所有者claim、配信receipt、実機証跡の独立確認に読み替えない。
+
+### P210 cutoff表不一致
+
+**訂正要・未解消。訂正commit/原典未取得。時点差による解消とも認定しない。** P210 FINAL-v2の開始cutoff欄（B1/B16 P214、B51代替・商業・CORE P216）と同文書の部門実読表（B1/B16/B51 P212、商業/CORE P214）の値は不一致。HQ P251と今回実読した部門返却からも、訂正commitまたはscope・時刻を示す権威原典は取得できなかった。表は直さず、判定にも反映しない。
+
+### 判定・台帳・未取得
+
+チェックリスト20項目はfeat本体`7c5bc3676093a65d7c60865734f8ca683a3f5dc5`に同期して据置き、提案判定変更0件・PASS格上げ0件。本体checklistは編集しない。STOP/HOLD50維持。対外送信・応募・投稿・納品なし。既存jobの管理画面/APIを今回観測していないためID別状態・周期・当日run/結果・receipt・設定監査・独立重複の新規実測なし。安定日数は加算しない。モデル・設定・job変更なし。
+
+未取得と閉じる情報源：各事業の現owner/claim・原票はcanonical record custodian/owner registerの承認済みread-only原票。B20は本番sheet append/write auditと同一row/key receipt、B35/B44は受付request/response・I/O・receipt、B41/B45は決裁・通知・移管の原記録、B73/item08は管理者の現行仕様一式・配備hash/I/O/QA・一次台帳。B51–100元レーンは正規refと返却本文。Windows原票11群/CMD1020はCORE実機保管者の承認済み非公開原本・hash・issuer ACK。既存7 jobは各IDのstatus/schedule、全run history、delivery receipt、settings audit、同一business keyでの宛先event audit。商業trackerはsystem-of-record登録/custodian/ACL、assignment/claim、公式date-fieldと最新audit管理者。P210は表作成者/HQ記録管理者の訂正commitまたはscope・時刻付き権威audit。7日安定は日別run・結果・receipt・重複・復旧の実測。非公開原本は本リポジトリへ複製しない。
+
+**やりのこしたことは？** 上記の原票と現claim、B51–100元レーン、Windows11群/CMD1020証跡、job receipt/settings audit/宛先側独立重複照合、商業tracker最新照合日、P210訂正原典、7日安定記録が未取得・未完了。各項目を閉じる情報源は直前の未取得一覧に記載した。
+
+### 読了後に前進したref（SHA-only・今回未読）
+
+各本文の読了後、commit前の`git ls-remote`再測定で次の先端前進を観測した。値だけを記録し、追加fetch・本文/path/blob確認はしていないため、今回cutoff外・未読・未検証・未集約とする。巡回番号や完了状態は付与しない。
+
+| branch | 今回読了した開始先端 | 読了後の実測先端 | 状態 |
+|---|---|---|---|
+| `codex/businesses-1-15-return` | `fade6e0734de43aa77e74185e2e9b8cfd9b56a35` | `0aa2246fa86bc01bf991e118203dab9ad2875957` | SHA-only、未読 |
+| `codex/businesses-16-50-return` | `2ff79cb9066f3c3c13b2e996acb1ca189aa927ce` | `87c279032e4883bd0a7f30a1dd33146880f0bfe1` | SHA-only、未読 |
+| `codex/businesses-51-100-return` | `1c86b280e0c230f2307dd077d6d69401a4e09c77` | `9b2a8aafe4d88202effa32288fe04e4357b9b792` | SHA-only、未読。元レーン未着 |
+| `codex/core-return` | `00941fec21ad4e6889fe5844fe1f31c443dcf4e1` | `953f2d44c47e3de9df0b48dc1b9e9e76f8e5f896` | SHA-only、未読 |
+
+商業・HQ・feat・Buildはこの再測定時点では開始先端から変化を観測しなかった。上記未読先端の内容は今回の集約に含めない。
