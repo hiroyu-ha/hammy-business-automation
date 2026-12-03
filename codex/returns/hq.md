@@ -2595,3 +2595,9 @@ P189集約とregistryにあるcutoff ref/path/blobは、それぞれの当該Git
 | CORE P192 `e5a1f82eb3a23dad14a2858989cf09d590cf2eba` | `codex/returns/core.md` / `140364b1b244d8cbd8e8c1c4865970ba772a9746` | P192追記を実読。Windows原票11群・custodian/claim/ACL/承認等未取得、CMD1020 BLOCKED維持。CORE P191から後着。|
 
 後着文書も業務原票の新規取得を示さない。判定変更/PASS格上げなし、STOP/HOLD50維持、対外送信なし、job変更・新設・再有効化なし。
+
+### 巡回186追補 — push後に到着した商業P192
+
+push後の先端再確認で商業返却が`78b6a99e989acbff967a40ee81c3bd97d15aa763`へ進んだことを検知し、fetch後に3文書の差分を実読した。`codex/returns/commercial-execution.md` blob `fc4742fd94a151f9924ac762f08aa7aedc9b1e77`、`codex/returns/commercial-owner-handoff.md` blob `be7acbe4c5fa2c81ec6c116e81463e12a77fd852`、`divisions/commercial-execution.md` blob `f4408946ab90f5b15917b4e5661acd0855fae0c1`。P192はHQ P185および構築P189のcutoffを明記し、正規tracker/custodian、現担当、公式照合日を引き続き未取得としている。下書き未送信、業務原票未確認。開始時および当初push時のcutoff後着として区別する。
+
+追補時の再測定ではbuild-outは`45cd493ee70815910165d325987b9db4b8bb98f6`（本文表示P189集約）のままで、巡回190集約は引き続き未着。部門最新観測tipはB1 `f991e1a372d5fd7fc7a8719ef3257ab5a1c76957`、B16 `63c4a42a0c847832509b4f5ab11d7fa71ab719dc`、B51 `294de27ee32c15c8ea6daa0402ed4d007572cf61`、commercial `78b6a99e989acbff967a40ee81c3bd97d15aa763`、CORE `e5a1f82eb3a23dad14a2858989cf09d590cf2eba`。今回読了した後着文書もGit上の報告確認に限り、原票確認や判定変更を意味しない。
