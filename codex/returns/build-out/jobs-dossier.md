@@ -1568,3 +1568,8 @@ peek測定は21:49:54 JST頃。取得範囲は管理状態・scheduleと各job�
 本巡回はHQ/部門のGit返却集約で、既存7件のjob管理画面/APIを再peekしていない。したがって各IDの現在状態、周期、当日発火・結果、配信receipt、独立重複有無について新しい測定値を追加しない。過去に記録したlatest-run値を今回の観測として転記しない。
 
 配信/重複を閉じる取得物は、各既存jobの管理詳細（exact ID、enabled/status、schedule）、全run history（run ID、予定/開始/終了、status、payload/business ID）、各run delivery detail（receipt ID、宛先とaccepted/rejected event）、settings audit（変更者・時刻・変更前後）、同じbusiness ID/idempotency keyで対応する宛先event audit。全てread-onlyで取得する。ジョブ操作なし。
+
+
+## 巡回236 — ジョブ実測の範囲
+
+本巡回はGit返却と文書cutoffの集約で、既存job管理画面/APIはpeekしていない。7 IDの現在状態・周期、当日発火・結果、配信receipt、設定監査、重複有無の新規実測はない。過去記録から現在状態を推定しない。追加確認には既存job詳細（ID/status/schedule）、全run history（run ID・予定/開始/終了・status・payload/business key）、Delivery detail（receipt ID・宛先event）、settings audit（actor/time/old/new）および同一business ID/idempotency keyでの宛先event監査が必要。ジョブの作成・変更・再有効化・改名・実行・再送なし。

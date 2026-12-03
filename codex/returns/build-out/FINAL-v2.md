@@ -4627,3 +4627,74 @@ P245・P260・商業P251は開始時点の最新部門返却として本文を�
 ### P235内blob値の追訂
 
 P235 commitの初版では商業P251のhandoff/divisionに親P250のblob値を記していた。指定P251 tip `23d86aa2795affa97e2ac2d2d44efc4f9100f0f6`から`git rev-parse <tip>:<path>`で各blobを再取得し、上のP251行を最新blob `2551d8e763d2776993c6376c587609e7ac249edd`（owner-handoff）と`4b8bf699fc82e82841e25679f399ab4572ac3306`（division）に訂正した。execution blob `931834ca3f97f54c3f603099e3c7ac61f77d7d25`は一致を再確認した。
+
+
+## 巡回236 集約（2026-12-03 JST）
+
+### 開始時の完了先端とP235後着pushの区別
+
+開始時`git ls-remote`で`codex/build-out`は`e7e72b2df2544dfd29a5b617fe5c1d87519e0a87`、HEADと一致した。これはP235最終訂正先端。巡回235の履歴は2段階で、最初の集約commitは`fdfa6f91b619c9a65c314560dce0af41fc185ecf`（parent P234 `87f9df4fa23d21818f8fbbb3402e3e92baf6fed9`、commit時刻22:40:47 JST）、後続の訂正commitは`e7e72b2df2544dfd29a5b617fe5c1d87519e0a87`（parent `fdfa6f91…`、22:41:55 JST）。訂正は商業P251のowner-handoffとdivisionページのblob参照を実先端の値に修正したもの。P235巡回中の初回cutoff `fdfa6f91…` より後に訂正pushが到着し、最終先端が`e7e72b2…`になった経緯を、初回集約と後着訂正として区別する。現在の開始時refは最終訂正を含む。
+
+### 開始時の実測refとfetch
+
+対象branchを開始時に`git ls-remote`で測定し、その値をfetchした。
+
+| branch | 開始時tip |
+|---|---|
+| build-out | `e7e72b2df2544dfd29a5b617fe5c1d87519e0a87` |
+| HQ | `22788b8ad03cd839f7890e82bc432a9e355ba9cb` |
+| 事業1–15 | `c62c3b3cb8e61b747635a29a70ce269b1a00d246` |
+| 事業16–50 | `f34ec6c7db663330440a7a790935a0fdd7cbafd1` |
+| 事業51–100（代替） | `dcd5f8e168af81724e6063d19b76f4a5b75dd559` |
+| 商業実行 | `26a2a22bb1bf4043cc49ff7652f4fc381b5dbb97` |
+| CORE | `fd8a574aaafb4f83c21e7128610fbef5a4ccebf1` |
+| feat | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+
+### HQ巡回243本文・後続注記
+
+実検証本文はcommit `3bf2df9893c25781bae9a80013d1b7665585629b`（parent HQ P242 `03ae3d48f532476238185e2fc61a809ec80672e8`、subject `Record patrol 243 independent verification`）、`codex/returns/hq.md` blob `4ce4a626125ffdc53d5ef302f97269ed043f2e44`。ユーザー指定のHQ tip `22788b8ad03cd839f7890e82bc432a9e355ba9cb`は本文commitではなく、後続注記2件を含むref先端である。その連鎖はP243本文 `3bf2df…` → 注記 `e3fe0f92aa96415fbdb002be8db9c9529aaf01b9`（hq.md blob `38398cd868dc5f597b28d22524adb9a17421e878`）→ 注記tip `22788b…`（blob `7f1fcb9f7de6e9be126077e1dc9999cce2d50bc7`）。P243本文はBuild P234、B1 P252、B16 P245、B51–100代替P260、商業P251、CORE P253をGit文書cutoffとして照合した。本文と後続ref注記を分け、業務原票確認とは扱わない。
+
+**ref記述の相違:** B1 P254本文（commit `c62c3b3cb8e61b747635a29a70ce269b1a00d246`、`businesses-1-15.md` blob `6d46069821a513bb67b156d832122b66bb0d9e01`）は、P243実検証が開始時ref履歴に見当たらない旨を記す。一方、HQ tip `22788b…`のcommit ancestryには`3bf2df…`があり、そのcommit objectのsubjectは`Record patrol 243 independent verification`、parentはP242 `03ae3d…`、hq.mdに独立検証本文を持つ。したがってGit原典ではP243検証commitが存在し本文も読了済み。B1 P254のその記述とは不一致として残し、B1側の自己記述をHQ commit履歴より優先しない。HQ tipの末尾commit `22788…`自体は後続ref注記である。
+
+### 到着済み部門最新返却：path/blobと内容
+
+| 対象 | commit / parent | 実読path — blob SHA | 範囲と留保 |
+|---|---|---|---|
+| 事業1–15 P254 | `c62c3b3cb8e61b747635a29a70ce269b1a00d246` / `100d7c8102c4e6c667984fddfef33485c76cd7c3` | `codex/returns/businesses-1-15.md` — `6d46069821a513bb67b156d832122b66bb0d9e01` | P254本文を実読。P235訂正後のBuild tip/blobとcutoffを記録し、B04/B06の原票、現owner/claim、item08一次行/receipt等は未取得。P243不在の説明は実commit ancestry/subjectと矛盾するため、未解消の記述不一致として上記に記録。P254自体はHQ P243 cutoffの後続。 |
+| 事業16–50 P247 | `f34ec6c7db663330440a7a790935a0fdd7cbafd1` / `b984cc82023a2c55eb8152f71beb4417c0529d3e` | `codex/returns/businesses-16-50.md` — `b365e542603e33ef70229b17ab2216b460bc097a` | P247追記を実読。HQ P243はB16 P245までを文書照合しP246/P247は後続。35事業の現row/key、receipt、owner/claimとB20/B35/B44/B41/B45の一次資料は未取得。 |
+| 事業51–100代替P262相当 | `dcd5f8e168af81724e6063d19b76f4a5b75dd559` / `af4f45fdd9f37ce804267627875f9ea0f0586dd6` | `codex/returns/businesses-51-100-patrol262.md` — `45e59010cab24130d345036cf0bead357e5ae250` | 最小要旨を実読。HQ P243/Build P235とP260 cutoffを記載。原票、B63/B73/B86/B96/B97の適用/QA/受入、item08全50件、owner/claimは未取得。元レーンの返却は未着・未読。 |
+| 商業P253 | `26a2a22bb1bf4043cc49ff7652f4fc381b5dbb97` / `4286aa3ed5fbd6ae1d1117b46e3fa3aa2af0da50` | `commercial-execution.md` — `224d90aaa2d70021ddccf3a11084076c8212db9b`; `commercial-owner-handoff.md` — `35b8f5094393af1ac2b27041bb1b28d1896fdf57`; `divisions/commercial-execution.md` — `6e7c5afa8ab7d0f536f1ae04c2ed418ae7d05dd7` | 3 pathを実読。tracker正規登録、custodian/ACL、current assignment/claim、公式照合日field/audit eventは未取得。案件値の複製なし。P251はHQ P243 cutoff内、P253は後続返却。 |
+| CORE P255 | `fd8a574aaafb4f83c21e7128610fbef5a4ccebf1` / `4c28c78dcce089d4fce0b5ea713a913b4b71de0e` | `codex/returns/core.md` — `ac695de1599bf6add6c23aac99cfc2ecd3d736ff` | P255本文を実読。Windows原票11群、CMD1020後状態/issuer ACKは未取得。P255はHQ P243 cutoff P253の後続。 |
+
+P243のGit文書検証cutoffは、B1 P252、B16 P245、代替B51 P260、商業P251、CORE P253、Build P234。今回実読したB1 P254、B16 P247、代替B51 P262、商業P253、CORE P255は部門返却として本文を確認したが、そのうちcutoffを越えたものをHQ検証済みとは扱わない。元の事業51–100レーンは未着/未読で、代替laneで補った扱いにしない。
+
+### P235の集約・後着訂正履歴
+
+P235集約commit `fdfa6f91b619c9a65c314560dce0af41fc185ecf`はP234の子で、時刻22:40:47 JST。後続訂正commit `e7e72b2df2544dfd29a5b617fe5c1d87519e0a87`はfdfaの子で、22:41:55 JST。訂正対象は商業P251のowner-handoffとdivision blob参照。最終 tip `e7e72b2…`時点のBuild path/blob: FINAL-v2 `90d378059b126394136506d854ed63133770fe6f`、checklist proposal `03ed6524fb4bdc0b439887751445ca54f946e191`、jobs dossier `8ab2f28d7c07b3f8f14b4634971ef3a19f2146af`、registry `60453d210647b4e6c47c6b281ddd0c4a1537bfe0`、stability ledger `8e3e616a99fb0c43a2deb3aae66866b36e548af5`।P235 initial cutoff `fdfa6f91…`と後着訂正`e7e72b2…`は別々に記録し、現在の開始時測定は訂正後tipと一致した。
+
+### P210 cutoff表の処置
+
+**訂正要・未解消。** HQ P243、Build P235初版・訂正版、各部門返却の今回読了範囲に訂正commitまたは独立した時刻/scope付き時点差原典を確認できなかった。訂正原典は未取得。時点差とも解消済みとも扱わず、表・判定は変更しない。
+
+### 境界と未取得リスト
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル・設定・定期job変更なし。本巡回でjob管理面は再peekしていないため、新しい発火・配信・重複実測はない。
+
+- P210 cutoff表を閉じる訂正commitまたは権威ある時刻/scope付き監査原典：表作成者/HQ記録保管者からread-onlyで取得。
+- 現owner/claim・個別業務原票・receipt：各canonical business record custodian/owner register管理者から承認済read-onlyで取得。
+- B04/B06、B20、B35/B44、B41/B45：受付I/O、writer/append audit、決定・通知・移管記録とreceiptを該当system custodianから取得。
+- B63/B73/B86/B96/B97、item08全50件：現行仕様/配備hash、版適用、QA/受入、一次行・正規locator・custodianを事業51–100原票管理者から取得。
+- Windows実機原票11群、CMD1020後状態/issuer ACK：CORE/実機保管者から承認済み安全な非公開経路で取得。原票は公開repoへ置かない。
+- ジョブreceipt、settings audit、全run history、独立重複照合：既存job管理画面と宛先event auditを同一business keyで照合。今回は未peek。
+- 商業trackerの正規所在/custodian/ACL、現assignment/claim、公式照合日field/latest event：商業マスターと権限/audit管理者の承認済read-only原票。
+- clarify項目4の矛盾：訂正commitとbranch/blobの独立inventory。未訂正なら未解消。
+- 7日安定記録：日々の実測発火・結果回収・重複照合・復旧記録が必要。今回日数を加算しない。
+- P254本文内のHQ P243不在との説明：Git commit ancestry/subjectと記述が不一致のため、必要ならB1担当が修正文または根拠commitで訂正する。今回、部門返却の訂正依頼は送信していない。
+
+### cutoff後ref前進（pre-push再測定、SHA-only）
+
+下記の再`ls-remote`で開始値から前進したrefは、本文/path/blob・巡回番号・完了状態を今回確認していないため、SHA-only・未読・未検証・未集約とする。新refを今回cutoffへ遡及適用しない。未前進refもこの記録に完全値を記載。
+
+### push前の再測定（2026-12-03 23:03 JST）
+
+再`git ls-remote`では開始時値からref前進なし: Build `e7e72b2df2544dfd29a5b617fe5c1d87519e0a87`、HQ `22788b8ad03cd839f7890e82bc432a9e355ba9cb`、B1 `c62c3b3cb8e61b747635a29a70ce269b1a00d246`、B16 `f34ec6c7db663330440a7a790935a0fdd7cbafd1`、B51代替 `dcd5f8e168af81724e6063d19b76f4a5b75dd559`、商業 `26a2a22bb1bf4043cc49ff7652f4fc381b5dbb97`、CORE `fd8a574aaafb4f83c21e7128610fbef5a4ccebf1`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。追加の未読refは観測していない。

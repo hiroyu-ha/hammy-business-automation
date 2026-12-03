@@ -2783,3 +2783,23 @@ P210 cutoff表は訂正要・未解消。訂正commit、時点差を示す独立
 
 
 2026-12-03 22:39 JSTのpush前`ls-remote`ではB51–100代替が `af4f45fdd9f37ce804267627875f9ea0f0586dd6`、COREが `4c28c78dcce089d4fce0b5ea713a913b4b71de0e`へ前進。開始cutoff後・本文未読・今回未集約のSHA-only ref。HQ/Build/B1/B16/商業/featは開始時先端から不変。
+
+## 巡回236 集約登録（2026-12-03 JST）
+
+開始時`ls-remote`: Build `e7e72b2df2544dfd29a5b617fe5c1d87519e0a87`（P235最終訂正先端）、HQ `22788b8ad03cd839f7890e82bc432a9e355ba9cb`、B1 `c62c3b3cb8e61b747635a29a70ce269b1a00d246`、B16 `f34ec6c7db663330440a7a790935a0fdd7cbafd1`、B51代替 `dcd5f8e168af81724e6063d19b76f4a5b75dd559`、商業 `26a2a22bb1bf4043cc49ff7652f4fc381b5dbb97`、CORE `fd8a574aaafb4f83c21e7128610fbef5a4ccebf1`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。P235最初のaggregateは `fdfa6f91b619c9a65c314560dce0af41fc185ecf`、blob訂正後のfinal tipは `e7e72b2df2544dfd29a5b617fe5c1d87519e0a87`。後着訂正を別commitとして記録し、P235 cutoffと混同しない。
+
+| 内容 | 実読source/path — blob |
+|---|---|
+| HQ P243 verification body | `3bf2df9893c25781bae9a80013d1b7665585629b`, parent P242 `03ae3d48f532476238185e2fc61a809ec80672e8`; `codex/returns/hq.md` blob `4ce4a626125ffdc53d5ef302f97269ed043f2e44` |
+| HQ後続note | `e3fe0f92aa96415fbdb002be8db9c9529aaf01b9` blob `38398cd868dc5f597b28d22524adb9a17421e878`; latest tip `22788b8ad03cd839f7890e82bc432a9e355ba9cb` blob `7f1fcb9f7de6e9be126077e1dc9999cce2d50bc7` |
+| B1 P254 | `c62c3b3cb8e61b747635a29a70ce269b1a00d246`, parent `100d7c8102c4e6c667984fddfef33485c76cd7c3`, `businesses-1-15.md` blob `6d46069821a513bb67b156d832122b66bb0d9e01` |
+| B16 P247 | `f34ec6c7db663330440a7a790935a0fdd7cbafd1`, parent `b984cc82023a2c55eb8152f71beb4417c0529d3e`, `businesses-16-50.md` blob `b365e542603e33ef70229b17ab2216b460bc097a` |
+| B51–100代替P262 | `dcd5f8e168af81724e6063d19b76f4a5b75dd559`, parent `af4f45fdd9f37ce804267627875f9ea0f0586dd6`, `businesses-51-100-patrol262.md` blob `45e59010cab24130d345036cf0bead357e5ae250` |
+| 商業P253 | `26a2a22bb1bf4043cc49ff7652f4fc381b5dbb97`, execution blob `224d90aaa2d70021ddccf3a11084076c8212db9b`, handoff `35b8f5094393af1ac2b27041bb1b28d1896fdf57`, division `6e7c5afa8ab7d0f536f1ae04c2ed418ae7d05dd7` |
+| CORE P255 | `fd8a574aaafb4f83c21e7128610fbef5a4ccebf1`, parent `4c28c78dcce089d4fce0b5ea713a913b4b71de0e`, `core.md` blob `ac695de1599bf6add6c23aac99cfc2ecd3d736ff` |
+
+HQ P243本文 cutoffはBuild P234、B1 P252、B16 P245、B51代替P260、商業P251、CORE P253。今回の部門先端から後続する返却はHQ検証済みと扱わない。元B51–100レーンは未着/未読、代替返却だけ実読。P210は訂正要・未解消。訂正commit・時点差原典なし。P254本文が「P243 verificationがrefにない」と記述する一方、Git ancestryにはP243本文commit `3bf2df…`がありsubjectもindependent verificationであるため、記述不一致を記録してcommit履歴を基準に切り分けた。STOP/HOLD50維持。判定変更・PASS格上げなし。対外送信なし。
+
+P235 chronology: initial aggregate `fdfa6f91…` → commercial P251 blob correction `e7e72b2…`; correction source is verified actual P251 tip blobs. P235 original cutoff and post-cutoff corrected final tip are separate. Latest complete SHA and paths are in FINAL-v2巡回236 section.
+
+2026-12-03 23:03 JSTのpush前`ls-remote`ではBuild/HQ/B1/B16/B51代替/商業/CORE/featすべて開始時先端から不変。追加の後着refは未観測。完全SHAはFINAL-v2巡回236節。

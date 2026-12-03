@@ -949,3 +949,14 @@ feat本体 `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`を参照。HQ P238本体�
 今回、新規に業務原票・owner/claim・receipt・Windows実機証跡を独立照合していない。現行本体に同期して20項目の提案状態を据置き、変更0件・PASS格上げ0件。本体は編集していない。P210 cutoff不一致は訂正要・未解消で、訂正原典も独立時点差原典も未取得。STOP/HOLD50維持。
 
 項目に関係する未取得と閉じる情報源：現claim/業務原票は各部門のcanonical record custodian、B04/B06・B20・B35/B44・B41/B45・B73の個別原票は各system/監査管理者、Windows11群とCMD1020はCOREの安全な実機原票受領、ジョブreceipt/設定監査/重複は既存job管理画面と宛先audit、商業tracker/dateは登録・権限・audit管理者、P210とclarify項目4は訂正commitまたは権威ある監査履歴、7日安定は日々の実測記録が必要。詳細はFINAL-v2巡回235節。
+
+
+## 巡回236同期（feat本体判定据置）
+
+参照本体 `feat/initial-handover-index` @ `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。HQ巡回243本文commit `3bf2df9893c25781bae9a80013d1b7665585629b`（hq.md blob `4ce4a626125ffdc53d5ef302f97269ed043f2e44`）と後続note tip `22788b8ad03cd839f7890e82bc432a9e355ba9cb`を分けて実読。部門返却B1 P254、B16 P247、B51代替P262、商業P253、CORE P255を本文/path/blobまで確認した。HQ P243 cutoffはB1 P252、B16 P245、代替B51 P260、商業P251、CORE P253、Build P234。今回の後続部門返却をHQ検証済みとは扱わない。元B51–100レーンは未着・未読。
+
+B1 P254返却には「HQ P243検証が開始時refに見当たらない」との説明があるが、実HQ tipのancestryにはcommit `3bf2df…`（subject `Record patrol 243 independent verification`、parent P242）が存在し、P243本文blobも確認できた。自己報告との不一致として記録し、HQ commit本文に基づきcutoffを区別した。
+
+今回のGit文書照合は業務原票・current owner/claim・receipt・Windows実機証跡の新規独立照合ではない。20項目は現行本体判定に同期して据置き、判定変更0件・PASS格上げ0件。本体checklistは編集していない。P210不一致は訂正要・未解消。訂正commit/独立時点差原典なし。STOP/HOLD50維持。P235 initial aggregate `fdfa6f…`と後着blob correction `e7e72b…`は別commitとして集約記録に区別した。
+
+未取得（閉じる情報源）: current owner/claim・各事業の一次原票はcanonical record custodians、B04/B06・B20・B35/B44・B41/B45は各受付/本番監査custodian、B63/B73/B86/B96/B97とitem08は51–100原票管理者、Windows11群/CMD1020はCORE/実機保管者の承認済み非公開read-only経路、job receipt/settings audit/独立重複は既存job管理画面と宛先audit、商業tracker/dateは登録・ACL/assignment/date-field audit管理者、P210は訂正commitまたは権威監査原典、clarify項目4は訂正commitとbranch/blob inventory、7日安定は日次実測。今回job管理面peekはなく、台帳に新しいジョブ実測は追加していない。
