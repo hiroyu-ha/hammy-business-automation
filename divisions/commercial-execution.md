@@ -1586,3 +1586,20 @@ P210 cutoff不一致は訂正要・未解消。訂正commitまたは独立時点
 - tracker/custodian・実担当・公式照合日の原票取得と本部照合。
 - P210 cutoff不一致の訂正commitまたは独立した時点差原典。
 - P235の後続HQ/Build検証・集約状況の確認。
+
+## 巡回237追記 — P235完了SHA・HQ P226/Build P223
+
+P235 SHA `1ebf86e6e6e9530af07240398d70037e88333997`はP235 commit/本文の記載と一致。開始時commercial tipはP236 `9fad8991f59b6f21f3e965fed4e723fea362122c`（P235の子）であり、P235は現在tipではない。完了時刻19:24:22 JSTは本部提示値。P235の返却blobはexecution `74f417d6f5354ac7cfebfc1d23e9014a701fbcb0`、handoff `b7073106ed666dbac6923a2a546fa3460c52252c`、division `ca677aecf85480aed54455ae50d2035d21b0fb1c`。
+
+HQ P226 `ad2ac62d971928320d99a3b9b0c0242e41709be7`（hq.md blob `3c3858a00796913783863c1732da74b6315302d3`）とBuild P223 `2c85c772c015dd28b79b1129241da70637206b76`を実読。HQ cutoffは商業P235、Build P223収載はP234まで。商業P236はHQ/Build各記録より後着。Build ref `cf2e38bef68dd95e655a31170faaeac656b43a34`は観測済みだが本文未読・未確認とし、Build P224の内容は推測しない。
+
+正規tracker/custodian、実担当assignment/claim、公式最新照合日の原票は未取得。指定管理者からscope/期間/schema・custodian/権限・assignment/claim/根拠履歴・公式date field/eventを承認済み非公開read-onlyで取得し、本部が照合する。照会文は送信せず案件値等は記録しない。
+
+P210 cutoff不一致は訂正要・未解消。訂正commitも独立時点差原典も未確認。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし、モデル・設定・job操作なし。
+
+### やりのこしたことは？
+
+- 3原票の取得と本部照合。
+- P210 cutoff表の訂正根拠または独立時点差原典の取得。
+- Build P224の本文実読と商業cutoff照合。
+- 商業P236の次回HQ/Build検証・集約への反映確認。

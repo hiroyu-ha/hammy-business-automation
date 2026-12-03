@@ -1971,3 +1971,22 @@ P210 cutoff不一致は訂正要・未解消。HQ P225/Build P223に訂正commit
 - 3原票の取得と本部照合。
 - P210 cutoff不一致を解消する訂正commitまたは独立時点差原典。
 - P235が後続HQ/Build cutoffに含まれたかの確認。
+
+## 巡回237追記 — P235完了SHA・HQ P226/Build P223と未読P224
+
+P235報告SHA `1ebf86e6e6e9530af07240398d70037e88333997`はcommit自身と本文内SHAで一致し、P234の子として確認。P236開始時のcommercial tipは子commit `9fad8991f59b6f21f3e965fed4e723fea362122c`のため、P235はそのcutoffの先端ではない。P235完了時刻19:24:22 JSTは提示値。3 P235 blob: execution `74f417d6f5354ac7cfebfc1d23e9014a701fbcb0`, handoff `b7073106ed666dbac6923a2a546fa3460c52252c`, division `ca677aecf85480aed54455ae50d2035d21b0fb1c`。
+
+HQ P226 `ad2ac62d971928320d99a3b9b0c0242e41709be7` / `codex/returns/hq.md` blob `3c3858a00796913783863c1732da74b6315302d3`を実読。P225完了先端との照合と当該cutoffで商業P235・Build P223を参照していることを確認。P236は後着でHQ検証対象外。Build P223 `2c85c772c015dd28b79b1129241da70637206b76`の5変更文書も実読済みで、集約表は商業P234まで。P235/P236は後着で、P223収載・検証を示さない。
+
+Build refは`ls-remote`で`cf2e38bef68dd95e655a31170faaeac656b43a34`まで前進していたが、本文は未読・blob未確認。指示に従い内容を推測せず、Build P224の実読・cutoff確認を未完了として残す。
+
+tracker/custodian・実担当claim・公式照合日原票は未取得。登録管理者/責任台帳・ACL管理者、assignment台帳管理者、tracker特定後のfield閲覧者/audit log管理者が持つ正本を承認済み非公開read-onlyで取得し、本部がscope・権限・期間・claim・根拠・timezone・最新eventを確認する。案件値等は記録せず、照会文は送信しない。
+
+P210 cutoff不一致は訂正要・未解消。HQ P226/Build P223に訂正commitまたは独立した時点差原典は提示されない。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし、モデル/設定/job変更なし。
+
+### やりのこしたことは？
+
+- tracker/custodian、実担当assignment/claim、公式最新照合日の原票取得と本部照合。
+- P210 cutoff不一致の訂正commitまたは独立時点差原典。
+- Build P224 refの実読と商業cutoff照合。
+- 商業P236の次回HQ/Build検証・集約反映。
