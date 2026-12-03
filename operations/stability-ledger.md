@@ -1816,3 +1816,13 @@ API上のlatest resultはlast-run IDと一致し、recorded statusは7件ともc
 | 安定日算入 | なし。7日連続安定は未認定。 |
 
 次に閉じる情報源：各既存IDの全run履歴とdelivery detail/receipt、settings audit（actor/time/before-after）、宛先側accepted/rejected/applied eventとidempotency-key auditを、job管理者・配信監査custodian・宛先custodianからread-onlyで取得する。設定変更・再実行・再送はしていない。STOP/HOLD50維持。
+
+## 2026-12-04 JST（巡回267・当日read-only観測）
+
+- 既存7 jobのIDと管理状態を再確認：6 active/enabled、1 disabled/finished。新規作成・変更・再有効化・手動実行なし。
+- 当日run metadataで確認できたもの：HQ ID `6b05900f418481918dd2d08bec65ef5a` — scheduled 05:45、started 05:41:44、completed 05:44:40 JST。B51 ID `6b05b6cd1e708191a9afb52a252cdfbe` — scheduled 06:09:49、started 06:13:13、completed 06:15:44 JST。
+- 上記2件のdelivery statusを含め、全7件の管理API delivery statusは`unknown`。受取側receipt/結果は未取得。重複は宛先側eventで独立照合できていない。復旧事象の有無も未確認。
+- 7日安定の算入：なし。これは当日のrun metadata観測だけであり、全jobの発火・結果・受領・重複・復旧を確認できないため。
+- STOP/HOLD50維持。payloadは記録せず、外部送信・job変更なし。
+
+閉じる情報源：7 IDの全run履歴・各delivery receipt、settings audit（actor/time/before-after）、宛先側accepted/rejected/applied eventと同一business/idempotency key監査を、管理者・配信custodian・宛先custodianからread-onlyで取得する。7日分は日次で追記し、過去日の後埋め・未来日の先埋めはしない。

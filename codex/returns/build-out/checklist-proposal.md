@@ -1154,3 +1154,7 @@ P251後測定のHQ/B1/B16/商業/CORE前進refはSHA-onlyで未読のため、�
 #### 巡回266後着同期 — B1 P281/P282・B16 P280・B51代替P301
 
 後着cutoffで実読した事業1–15 P281 `f855a3088c9cfd57b17f238592e6ea1bf81b5cca` / blob `c89bab06dc191a10a614898930f590d043436cc2`、B1 P282 `2a2a2b2ea4612e31e80122a91e7471618af2f042` / blob `015dbdc2fbc8e9c719c68c484f816d62df3fe3fb`、事業16–50 P280 `a32642607643691cc249a3247dba6395d7af2d32` / blob `1360bf93a73fcc88fe257d633e372b36b66c2c2c`、B51代替P301 `06ed41cb9af09a22c9d8259647f24b7b5bc707de` / blob `380537ba058a2e10c4c746131aba7b6ef1243ba1`。この追加文書群も業務原票・現owner/claim・job receipts/settings audit・Windows実機原票・商業tracker原典を新規取得していない。判定を変える根拠はなく、本体判定への同期を継続。PASS `01/02/03/19`、Difference found `05`、In progress `04/09/10/11/12/16/17/18/20`、Not retrieved `06/07/08/13/14/15`。変更0、PASS格上げ0、本体checklist編集なし。出典・未取得の閉じ方は[巡回266記録](patrol-266.md)。
+
+## 巡回267同期（現行本体判定据置き）
+
+同期元は`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、本体blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`。HQ P273、事業1–15 P282、事業16–50 P280、事業51–100代替P303、商業P284、CORE P292の返却は実読したが、判定を変更する原典証拠は得ていない。20項目を現行本体と同一に維持する：PASS `01/02/03/19`、Difference found `05`、In progress `04/09/10/11/12/16/17/18/20`、Not retrieved `06/07/08/13/14/15`。変更0、PASS格上げ0。本体checklistは編集していない。返却本文/blobおよび留保は[巡回267集約](patrol-267.md)。

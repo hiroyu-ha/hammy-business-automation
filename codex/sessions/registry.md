@@ -3353,3 +3353,9 @@ Drive読取専用検索の取得状態と、既存job 7件の管理API peekは�
 後着refを別cutoffでfetch・実読した。事業1–15 P281 `f855a3088c9cfd57b17f238592e6ea1bf81b5cca`（`businesses-1-15.md` blob `c89bab06dc191a10a614898930f590d043436cc2`）、同P282追補 `2a2a2b2ea4612e31e80122a91e7471618af2f042`（blob `015dbdc2fbc8e9c719c68c484f816d62df3fe3fb`）、事業16–50 P280 `a32642607643691cc249a3247dba6395d7af2d32`（`businesses-16-50.md` blob `1360bf93a73fcc88fe257d633e372b36b66c2c2c`）、事業51–100代替P301 `06ed41cb9af09a22c9d8259647f24b7b5bc707de`（`businesses-51-100-patrol301.md` blob `380537ba058a2e10c4c746131aba7b6ef1243ba1`）。各cutoffの内容は[巡回266記録](../returns/build-out/patrol-266.md)。現refsを再測定した時点で、指定P281/P301および後続P282/P280本文はGit上で読了済み。ref/本文の未着は部門タスク無応答を意味しない。
 
 既存7 jobは06:13 JST頃read-only peek。6 active・1 finished/disabled、1 active hourly runはin_progress、全件delivery unknown。receipt・settings audit・宛先event・独立重複照合未取得。安定日不算入。STOP/HOLD50維持、判定変更0・PASS格上げ0、対外送信なし、job変更なし。P210、B16 P276/Build P263、Clarify #4、owner/claim・業務原票、Windows11群/CMD1020、商業tracker正規所在/日付、7日安定の未取得は継続。[patrol-266.md](../returns/build-out/patrol-266.md)、[`jobs-dossier.md`](../returns/build-out/jobs-dossier.md)を参照。
+
+## 巡回267 集約登録（2026-12-04 JST）
+
+開始時Build先端`c6cd1ba1849cb62947fdaaae02433cf353231236`。06:31 JST頃の`ls-remote`でrefを実測し、返却本文とblobをfetch・実読した。最新tipとpath/blob・cutoff・未取得は[巡回267記録](../returns/build-out/patrol-267.md)。対象はHQ P273、事業1–15 P282、事業16–50 P280、事業51–100代替P303、商業P284、CORE P292、clarify tipおよびfeat checklist。HQ P274は開始時Git ref未着。商業P284はGitに存在したがタスク画面の完了状態は未確認。通常名B51 laneは未取得。
+
+Checklist本体feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`を読取照合し、全20項目据置き（変更0、PASS格上げ0）。強化14差分にはセレブリックス関連の新規作業記載なし。P210訂正原典、Clarify #4矛盾/private全ref inventory、各部門owner/claimと業務原票、Windows11群/CMD1020証跡、7 job receipt/settings audit/宛先重複照合・7日安定、商業tracker正規所在/公式照合日は未取得。STOP/HOLD50維持。対外送信なし。job変更なし。モデル・設定変更なし。

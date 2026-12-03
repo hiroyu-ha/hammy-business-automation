@@ -5446,3 +5446,13 @@ Driveの読取専用検索ではP210/Build P262訂正原典、7 job receipt/sett
 現行本体`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`の判定に提案を同期し、PASS `01/02/03/19`、Difference found `05`、In progress `04/09/10/11/12/16/17/18/20`、Not retrieved `06/07/08/13/14/15`を据置き。変更0、PASS格上げ0。本体checklist編集なし。対外送信なし、job変更なし。
 
 **やりのこしたことは？** P210訂正原典、B16 P276/Build P263参照元の訂正commit、Clarify #4訂正/private inventory、各部門のowner/claimと業務原票、B51通常名元レーン、Windows原票11群/CMD1020 ACK・receipt・receiver照合、7 jobの配信receipt/設定監査/宛先重複照合と7日連続記録、商業trackerの正規所在/公式最新照合日、事業16–50 P280は後着cutoffで本文を実読した。取得先と担当役割は[patrol-266.md](patrol-266.md)参照。
+
+## 巡回267集約（2026-12-04 06:31 JST cutoff）
+
+`codex/build-out`開始先端は`c6cd1ba1849cb62947fdaaae02433cf353231236`。HQ P273、事業1–15 P282、事業16–50 P280、事業51–100代替P303、商業P284、CORE P292の返却本文を各refからfetchし実読した。実測先端、親、本文path/blob、範囲と留保は[巡回267記録](patrol-267.md)。HQ P274は開始時ref未着。商業P284はGit上で実読できたが、部門タスク画面上の完了状態は未確認。事業51–100は代替レーンのみで通常名元レーンは未取得。
+
+現行checklist本体`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`を読取照合し、20項目の判定は据置き、変更0・PASS格上げ0。本体は編集していない。強化14差分にセレブリックス関連の新規作業記載はなかった。P210訂正原典、Clarify項目4の文書内矛盾とprivate全ref inventory、現owner/claimと業務原票、Windows原票11群/CMD1020 ACK、7 jobのreceipt・設定監査・宛先側重複照合、商業tracker正規所在と公式最新照合日、7日連続安定記録は未取得または未成立のまま。job管理APIは既存7 IDだけread-onlyで確認し、6件active・1件disabled/finished、deliveryは全件unknown。API上のrun `completed` は配信受領や業務成功を証明しない。
+
+STOP/HOLD50およびCMD1020 `BLOCKED`を維持。対外送信なし。定期jobの作成・変更・再有効化なし。未取得の閉じる情報源は[巡回267記録](patrol-267.md)に項目別で記載。
+
+**やりのこしたことは？** P210訂正原典、Clarify項目4の訂正とprivate全ref inventory、各部門の現owner/claimと個別原票、B51通常名元レーン、Windows原票11群とCMD1020発行元ACK・receipt・receiver照合、既存7 jobの全run/receipt/settings audit/宛先側重複照合、商業trackerの正規所在と公式照合日、7日連続安定記録、HQ P274の本文と商業task画面状態の確認が残る。
