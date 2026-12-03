@@ -3039,3 +3039,26 @@ HQ P255の検証対象はBuild P246。post-push記録はBuild P247などをSHA-o
 P249本文読了後の`git ls-remote origin`（コミット前再測定）ではHQ `10e86be77807ab6bc96bcdba88fd76b8e6096f2a`→`8727416dcd52a68dc70ae62ba66c5cf210cc7a7c`、B1 `cc66cea8c8fc704f90254469dd19a6192a389320`→`620d196b054124d791ee3b3d7cad3d0d611b0ce0`、B16 `8f64e3ce526669bbb5971b77b1399c9aef730687`→`8804176dd1871c59b8a29cd1acc0f29ac9579a3b`、B51代替 `dc7fc49b171c4963b32b0dc599cb6ddd055eee74`→`9cad535c6025a31d0e387827f53885be3bc18919`、商業 `983c77bf091c21191bea5ad186313f4713cd13bf`→`741b9cf43e1c9f44ba2feff1d7bc0e24e6dac502`へ前進を確認。これらはSHA-onlyで追加fetch・本文/path/blob未読のcutoff外。CORE/Build/featは開始時値から不変。P210 cutoff不一致は訂正要・未解消、判定変更/PASS格上げなし、STOP/HOLD50維持。
 
 コミット直前の追加`git ls-remote origin`ではHQが`8727416dcd52a68dc70ae62ba66c5cf210cc7a7c`から`d5db5eafa6023d42049576f1fd520322eab09b0a`、事業51–100元レーンrefが新たに`ba889507a9bf6ed7fe44d17a2ddaf93280ddc5d6`、COREが`5e350c7964d64868ce31bf3fb1bdbd75a00fdf20`から`d45992f20aaca7a4499f90996c0d2f70e3bfafe2`へ前進したこともSHA-onlyで観測。先の再測定で確認したB1/B16/B51代替/商業の先端と併せ、これらは追加fetch・本文/path/blob未読で今回未集約・未検証。元レーンがrefとして観測できても返却本文を読んでいないため未取得のまま扱う。
+
+## 巡回250 集約出典・cutoff（2026-12-04 JST）
+
+開始時`git ls-remote`/fetch：Build P249 `4a17fed94874abe975ad694c5b8771c70194ec90`、HQ P258 `e089580ecee8b37279c644ba7192eef6ecc0c85b`、事業1–15 P266 `95f3f147de339c8496f28c7c00c2455dd56ea526`、事業16–50 P261 `2288cfd2bae9197f01bc4937028282ad61142db5`、事業51–100返却ref/P276代替本文 `ba889507a9bf6ed7fe44d17a2ddaf93280ddc5d6`、商業P265 `741b9cf43e1c9f44ba2feff1d7bc0e24e6dac502`、CORE P269 `f9403871f20db96c4ce3f4db3a5dc47b31964011`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。先端からfetch後、commit treeのblobを確認して各差分を読んだ。
+
+| 参照 | commit — path / blob | cutoffと確認事項 |
+|---|---|---|
+| P249 Build | `4a17fed94874abe975ad694c5b8771c70194ec90` parent P248 `117b78927e10bb0507953ea408b0b839d6b4796b` | FINAL-v2 `341bd834c429d5100dcbd8db00110dce14a13108`; proposal `e9eaaa10e9a5d06e336fa067304c5555f1f0234e`; jobs `cb2cf23e56359494cff270007d09ec4dda1817f0`; registry `a75c575eff6135d174fe65882c18904e0ca524c4`; stability `e57a28fe51b649484aae40293c522e995dc00f55`。完了本文と5つの追記を実読。 |
+| HQ P258 | `e089580ecee8b37279c644ba7192eef6ecc0c85b` parent `d5db5eafa6023d42049576f1fd520322eab09b0a` | `codex/returns/hq.md` / `beeacee4e83c549d01236af76f023331a163ce19`。P257とP249文書をcutoff別に実読・照合。業務原票検証ではない。 |
+| B1 P266 | `95f3f147de339c8496f28c7c00c2455dd56ea526` parent `620d196b054124d791ee3b3d7cad3d0d611b0ce0` | `codex/returns/businesses-1-15.md` / `b8e8714c7a3544753630266c29eac31c8a9257bd`。B04/B06、item08、owner/claim、receipt/QAは未取得。 |
+| B16 P261 | `2288cfd2bae9197f01bc4937028282ad61142db5` parent `8804176dd1871c59b8a29cd1acc0f29ac9579a3b` | `codex/returns/businesses-16-50.md` / `eb95c2f2378e4d28e9f8bd669b6b6fc1f855a771`。B20/B35/B44/B41/B45、35事業のcurrent row/owner/claim原票未取得。 |
+| B51–100 P276代替 | `ba889507a9bf6ed7fe44d17a2ddaf93280ddc5d6` parent P275 `9cad535c6025a31d0e387827f53885be3bc18919` | `codex/returns/businesses-51-100-patrol276.md` / `f4284319fa02d1a896c17db46a8d7c627342b2c3`。最小要旨全文を実読。元レーン本文は確認していない。 |
+| Commercial P265 | `741b9cf43e1c9f44ba2feff1d7bc0e24e6dac502` parent P264 `983c77bf091c21191bea5ad186313f4713cd13bf` | execution `2720738127785b6b6acf37171f8fe2ed1c4fc5fd`; owner handoff `fdd3f666a41e5f2c681b36715b35b10e941b3d2f`; division `665c953ab7dae3d2a000e68f3e956fae745140ed`。3 path読了、tracker/custodian/claim/date audit未取得。 |
+| CORE P269 | `f9403871f20db96c4ce3f4db3a5dc47b31964011` parent P268 `d45992f20aaca7a4499f90996c0d2f70e3bfafe2` | `codex/returns/core.md` / `f66458939fe0074fa4eafdaf6eb31c3cc67566ee`。Windows11群/CMD1020 ACK、job原票未取得。 |
+| clarify | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`（tip不変） | `codex/returns/02-history-jobs-cmd1020.md` / `5fdb5184cf707299728e1dd0c491df254c274f7a`。項目4矛盾継続、訂正commit/private inventoryなし。 |
+
+HQ P258の文書検証ではBuild P249とその追記5文書を後着別cutoffとしてfetch・実読し、path/blobと参照を照合している。一方、業務master・Drive原票・実claim・Windows実機・job管理面・receipt/recipient監査は見ていない。HQの元cutoffと後着追読を混ぜず、P249の部門cutoffを今回P250時点の最新refに拡張しない。P210 cutoff表は訂正要・未解消、訂正原典なし、時点差解消とも認定しない。
+
+判定変更0・PASS格上げ0。STOP/HOLD50維持。本体チェックリスト・job・モデル・設定の変更、対外送信・応募・投稿・納品なし。原票は各権限者のread-only経路を必要とし、公開repoへ非公開情報を写さない。
+
+読了後の`git ls-remote origin`では商業refが開始時P265 `741b9cf43e1c9f44ba2feff1d7bc0e24e6dac502`から`cc7a19371f8d61861c89ceaedd6185dbc2021947`へ前進。他のBuild/HQ/B1/B16/B51/CORE/clarify/featは開始値不変。商業の後着SHAは追加fetch・本文/path/blob未読で、今回未検証・未集約。巡回番号や完了状態は付与しない。
+
+コミット準備中の再測定ではB16 ref `2288cfd2bae9197f01bc4937028282ad61142db5`→`ed7e0b313a4c681ebc937fda36e797539dd27511`、CORE `f9403871f20db96c4ce3f4db3a5dc47b31964011`→`e921cc2c59dd1bd546e54c99bcfd877528043c8a`へ前進。新先端はSHA-onlyで未fetch・未読・cutoff外。Build/HQ/B1/B51/clarify/commercial/featは前回測定から不変。商業 `cc7a19371f8d61861c89ceaedd6185dbc2021947`も未読。

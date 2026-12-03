@@ -5232,3 +5232,51 @@ P210訂正原典、現owner/claimと事業原票、B20/B35/B44/B41/B45/B73/item0
 追読後の再`git ls-remote origin`では事業16–50 `8f64e3ce526669bbb5971b77b1399c9aef730687`から`8f64e3ce526669bbb5971b77b1399c9aef730687`（開始先端から変化なしの確認）、事業51–100代替 `dc7fc49b171c4963b32b0dc599cb6ddd055eee74`から`dc7fc49b171c4963b32b0dc599cb6ddd055eee74`（変化なし）、CORE `5e350c7964d64868ce31bf3fb1bdbd75a00fdf20`から`5e350c7964d64868ce31bf3fb1bdbd75a00fdf20`（変化なし）、商業 `983c77bf091c21191bea5ad186313f4713cd13bf`から`983c77bf091c21191bea5ad186313f4713cd13bf`（変化なし）を確認した。その他Build/HQ/B1/featも開始値不変。新たな未読前進はなかった。
 
 コミット直前の追加`git ls-remote origin`ではHQが`8727416dcd52a68dc70ae62ba66c5cf210cc7a7c`から`d5db5eafa6023d42049576f1fd520322eab09b0a`、事業51–100元レーンrefが新たに`ba889507a9bf6ed7fe44d17a2ddaf93280ddc5d6`、COREが`5e350c7964d64868ce31bf3fb1bdbd75a00fdf20`から`d45992f20aaca7a4499f90996c0d2f70e3bfafe2`へ前進したこともSHA-onlyで観測。先の再測定で確認したB1/B16/B51代替/商業の先端と併せ、これらは追加fetch・本文/path/blob未読で今回未集約・未検証。元レーンがrefとして観測できても返却本文を読んでいないため未取得のまま扱う。
+
+## 巡回250 集約（2026-12-04 JST）
+
+### 前任P249本文と開始cutoff
+
+前任の完了commit `4a17fed94874abe975ad694c5b8771c70194ec90`（parent Build P248 `117b78927e10bb0507953ea408b0b839d6b4796b`、subject `Aggregate patrol 249 HQ and department returns`）を実読した。P249はFINAL-v2 blob `341bd834c429d5100dcbd8db00110dce14a13108`、checklist proposal `e9eaaa10e9a5d06e336fa067304c5555f1f0234e`、jobs dossier `cb2cf23e56359494cff270007d09ec4dda1817f0`、registry `a75c575eff6135d174fe65882c18904e0ca524c4`、stability ledger `e57a28fe51b649484aae40293c522e995dc00f55`を更新。P210不一致未解消、判定据置き、job管理面未観測、7日安定未認定を確認した。
+
+開始時に`git ls-remote origin`を実測し、そのSHAからfetchした。Build P249 `4a17fed94874abe975ad694c5b8771c70194ec90`、HQ P258 `e089580ecee8b37279c644ba7192eef6ecc0c85b`、事業1–15 P266 `95f3f147de339c8496f28c7c00c2455dd56ea526`、事業16–50 P261 `2288cfd2bae9197f01bc4937028282ad61142db5`、事業51–100返却ref P276（代替返却本文）`ba889507a9bf6ed7fe44d17a2ddaf93280ddc5d6`、商業P265 `741b9cf43e1c9f44ba2feff1d7bc0e24e6dac502`、CORE P269 `f9403871f20db96c4ce3f4db3a5dc47b31964011`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。全対象をfetchできた。
+
+### 実読対象とblob
+
+| 出典 | commit・親・subject | 実読path — blob SHA | 確認範囲・留保 |
+|---|---|---|---|
+| Build P249 | `4a17fed94874abe975ad694c5b8771c70194ec90`、parent `117b78927e10bb0507953ea408b0b839d6b4796b` | FINAL-v2 `341bd834c429d5100dcbd8db00110dce14a13108`; proposal `e9eaaa10e9a5d06e336fa067304c5555f1f0234e`; jobs `cb2cf23e56359494cff270007d09ec4dda1817f0`; registry `a75c575eff6135d174fe65882c18904e0ca524c4`; stability `e57a28fe51b649484aae40293c522e995dc00f55` | P249本文および更新した5文書を実読。P249内の部門cutoffと実在blobを照合。P249は本巡回の最新部門先端ではない。 |
+| HQ P258 | `e089580ecee8b37279c644ba7192eef6ecc0c85b`、parent `d5db5eafa6023d42049576f1fd520322eab09b0a`、`Record patrol 258 independent verification` | `codex/returns/hq.md` — `beeacee4e83c549d01236af76f023331a163ce19` | P257完了記録を確認後、文書/path/blobの検証範囲を追記。元検証cutoffと作業中の後着別cutoffを分離。業務master・Drive原票・job管理面・Windows実機・receipt/recipient監査は参照していない。 |
+| 事業1–15 P266 | `95f3f147de339c8496f28c7c00c2455dd56ea526`、parent P265 `620d196b054124d791ee3b3d7cad3d0d611b0ce0`、`Record patrol 266 HQ and build cutoffs` | `codex/returns/businesses-1-15.md` — `b8e8714c7a3544753630266c29eac31c8a9257bd` | P266追記57行を実読。B04/B06、item08、現owner/claim、receipt/QAの原票取得は確認できない。 |
+| 事業16–50 P261 | `2288cfd2bae9197f01bc4937028282ad61142db5`、parent P260 `8804176dd1871c59b8a29cd1acc0f29ac9579a3b`、`Record patrol 261 HQ and build cutoffs` | `codex/returns/businesses-16-50.md` — `eb95c2f2378e4d28e9f8bd669b6b6fc1f855a771` | P261追記を実読。B20本番append監査、B35/B44受付I/O/receipt、B41/B45決定・通知・移管原票、35事業のcurrent row/owner/claim未取得。 |
+| 事業51–100 P276（代替レーンの最小要旨） | `ba889507a9bf6ed7fe44d17a2ddaf93280ddc5d6`、parent P275 `9cad535c6025a31d0e387827f53885be3bc18919`、`Add minimal patrol 276 return` | `codex/returns/businesses-51-100-patrol276.md` — `f4284319fa02d1a896c17db46a8d7c627342b2c3` | 19行の返却本文を全文実読。B63/B86/B96/B97/B73・item08全50行の原票、owner/claim、QA/受入は未取得。原レーンの独立返却本文を得た証拠ではない。 |
+| 商業P265 | `741b9cf43e1c9f44ba2feff1d7bc0e24e6dac502`、parent P264 `983c77bf091c21191bea5ad186313f4713cd13bf`、`Record patrol 265 HQ and build cutoffs` | `codex/returns/commercial-execution.md` — `2720738127785b6b6acf37171f8fe2ed1c4fc5fd`; `codex/returns/commercial-owner-handoff.md` — `fdd3f666a41e5f2c681b36715b35b10e941b3d2f`; `divisions/commercial-execution.md` — `665c953ab7dae3d2a000e68f3e956fae745140ed` | 3文書の追加分を実読。trackerの正規所在/custodian/ACL、期間付きassignment/accepted claim、公式照合date fieldと最新auditは未取得。依頼文は未送信。 |
+| CORE P269 | `f9403871f20db96c4ce3f4db3a5dc47b31964011`、parent P268 `d45992f20aaca7a4499f90996c0d2f70e3bfafe2`、`Record patrol 269 HQ and build aggregation review` | `codex/returns/core.md` — `f66458939fe0074fa4eafdaf6eb31c3cc67566ee` | P269追記を実読。Windows原票11群、CMD1020 issuer ACKは未取得で、`BLOCKED`維持。7 jobの履歴/receipt/audit・7日安定の新規実測なし。 |
+| clarify公開ref | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`（今回先端不変） | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | 項目4本文の確認済み主張と末尾未取得行の矛盾を確認。訂正commit/private全ref inventoryなし。 |
+
+### HQ検証とBuild P249のcutoff
+
+HQ P258はP257返却を親子・blobで照合したうえで、開始cutoff（Build P248、HQ P257、B1 P265、B16 P260、B51代替P276、商業P265、CORE P268、clarify d07cf330、feat 7c5bc367）を記録している。HQの本文はBuild P249到着後に同SHAをfetchして実読し、P249の5更新ファイルのblobを照合した別cutoffも記す。これはP249記録の文書/path/blob確認であり、業務原票、実claim、実機運用の確認ではない。
+
+HQ P258の主検証cutoffと後着追読を混ぜない。P249の開始表はB1 P264/B16 P259/B51代替P274/商業P264/CORE P267であり、P250開始時に実測したB1 P266/B16 P261/B51 P276/商業P265/CORE P269とは異なる。P249末尾にある開始後のref観測はその時点のSHA-only記録であり、今回開始時にfetchして本文を読んだcommitとは別である。HQ P258もWindows・業務原票未取得を維持する。
+
+### 未取得の具体化・P210・clarify
+
+P210 cutoff表は**訂正要・未解消**。本文側cutoff（B1/B16 P214、B51代替・商業・CORE P216）と同文書内実読表（B1/B16/B51 P212、商業/CORE P214）が一致しない。P249、HQ P258、今回読んだ部門返却に訂正commit、scope/timezone/測定時刻を持つ権威原典はなく、時点差解消とも認定しない。閉じるには表作成者/HQ記録管理者の訂正commitまたは同一scope・ref・時刻基準の独立原記録が必要。
+
+clarify項目4の公開返却は本文に「不足なし」に相当する確認済み記載を残す一方、末尾にprivate全ref/tip確認を未取得として併記。現在見える公開tip `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`にも訂正commitはなく、この本文内矛盾は未解消。private全ref inventoryは公開refだけでは確定できず未取得。必要なのはprivate repo/ref管理者の測定時刻付き全ref一覧と返却作成者の訂正commit。
+
+- **業務原票・現owner/claim:** canonical owner register/custodianの有効期間付きread-only履歴と、B04/B06、B20/B35/B44/B41/B45、B63/B73/B86/B96/B97等の同一case keyのrecord/event/receipt/QA。
+- **事業51–100:** P276は代替返却である。5事業とitem08全50行の業務原票・行別locator/版/確認日/custodian、および元レーンの独立refと本文は未取得。
+- **Windows/CMD1020:** 11群それぞれの実機保管者/issuerが持つ原本または要件適合attestation、受領receipt、hash/size/UTC/run/cycle/execution ID。CMD1020原票とissuer ACKが到着するまで`BLOCKED`。
+- **既存7 job:** ID別management status/schedule、全run、delivery receipt、settings audit、同一business/idempotency keyで結ぶ宛先event audit。独立した重複照合は未取得。
+- **商業tracker:** 正規tracker登録/schema、custodian/ACL、期間付きassignment/accepted claim、公式date fieldと最新完了audit event。最新照合日は未取得。
+- **7日安定:** 日別ID別発火・run結果・receipt・重複・復旧の実測。未観測を成功/未発火/重複なしと扱わない。
+
+チェックリスト提案はfeat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`の本体判定に同期して据置き、判定変更0・PASS格上げ0。本体は変更しない。STOP/HOLD50維持。job/モデル/設定変更、対外送信・応募・投稿・納品なし。既存7 jobの状態・周期・run・receipt・設定監査・独立重複照合を管理画面/APIから実測していないため安定日数を加算しない。
+
+### やりのこしたことは？
+
+P210訂正原典、現owner/claimと業務原票、事業51–100元レーン本文およびitem08/B73原典、Windows原票11群/CMD1020 ACK、7 job receipt/設定監査/独立重複照合、商業tracker正規所在と最新照合日、clarify項目4訂正/private全ref inventory、7日連続安定記録が未取得・未認定。必要な情報源は上記の各正規custodian/管理者が持つ承認済みread-only原本/export。
+
+コミット準備中の追加`git ls-remote origin`では事業16–50が開始時P261 `2288cfd2bae9197f01bc4937028282ad61142db5`から`ed7e0b313a4c681ebc937fda36e797539dd27511`、COREが開始時P269 `f9403871f20db96c4ce3f4db3a5dc47b31964011`から`e921cc2c59dd1bd546e54c99bcfd877528043c8a`へ前進。これらはSHA-onlyで追加fetch・本文/path/blob未読、今回cutoff外・未検証・未集約。Build/HQ/B1/B51代替/clarify/商業/featは当該再測定で不変。商業の後着 `cc7a19371f8d61861c89ceaedd6185dbc2021947`も引き続き未読・未検証。

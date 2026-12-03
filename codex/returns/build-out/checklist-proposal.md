@@ -1054,3 +1054,11 @@ P249本文読了後の再測定でHQ、事業1–15、事業16–50、事業51�
 参照本体 `feat/initial-handover-index` @ `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。HQ P255の独立検証（Build P246 cutoff）とpost-push SHA-only ref記録、B1 P264/B16 P259/B51代替P274/商業P264/CORE P267の実読ref・path/blobはFINAL-v2巡回249節に登録した。Build P247本文はHQ P255の検証対象ではなく、Build P248は今回未着・未読。P248本文読了後に先端が前進した部門refはSHA-only/未読として別記録。
 
 20項目の提案判定は本体へ同期して据置き。変更0、PASS格上げ0。本体 `acceptance/checklist-20.md` は変更しない。P210 cutoff不一致は訂正要・未解消、訂正原典未取得、時点差解消とも認定しない。STOP/HOLD50維持。業務原票・現claim、B51元レーン、Windows11群/CMD1020 ACK、job receipt/settings audit/宛先重複照合、商業tracker最新照合日、clarify項目4訂正/private inventory、7日安定は未取得・未認定。閉じる情報源はFINAL-v2巡回249節。
+
+## 巡回250同期（本体判定据置）
+
+参照本体 `feat/initial-handover-index` @ `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。HQ P258とBuild P249、事業1–15 P266/16–50 P261/51–100代替P276/商業P265/CORE P269の実読cutoffとpath/blobはFINAL-v2巡回250節に登録した。HQ P258はP249を後着別cutoffとして文書照合したが、業務原票・実claim・実機/receiptの検証ではない。読了後に商業refがさらに前進したSHAは未読・未検証として分離。
+
+20項目の提案判定は現行本体へ同期して据置き。変更0、PASS格上げ0。本体 `acceptance/checklist-20.md` は編集しない。P210不一致は訂正要・未解消、訂正原典未取得、時点差解消とも認定しない。STOP/HOLD50維持。業務原票・現owner/claim、B51元レーン、Windows11群/CMD1020 ACK、7 job receipt/監査/宛先重複照合、商業tracker最新照合日、clarify項目4訂正/private全ref inventory、7日安定は未取得・未認定。閉じる情報源はFINAL-v2巡回250節。
+
+コミット準備中にB16・COREのrefがさらに前進（B16 `ed7e0b313a4c681ebc937fda36e797539dd27511`、CORE `e921cc2c59dd1bd546e54c99bcfd877528043c8a`）した。両SHAは未fetch・本文未読で今回cutoff外。商業後着 `cc7a19371f8d61861c89ceaedd6185dbc2021947`も未読。詳細はFINAL-v2巡回250節。判定据置き。
