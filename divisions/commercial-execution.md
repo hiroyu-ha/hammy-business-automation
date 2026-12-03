@@ -1538,3 +1538,18 @@ P210 cutoff不一致はHQ P222でも未解消、訂正根拠・独立時点差�
 - 3原票の取得と本部照合。
 - P210 cutoff不一致を閉じる訂正commitまたは独立時点差原典。
 - Build222到着後の実読・cutoff確認。
+
+## 巡回234追記 — P233完了照合・HQ P223/Build P222反映
+
+巡回233 SHA `0a808acd1dc1f00b28b63359853cb655f3af7b5b`は開始時商業先端とfetch後HEADに一致。返却3文書のblobも照合済み。完了時刻19:02:35 JSTは本部提示値。
+
+HQ P223 `c08f9107cb99b940c1612cdcc816f89c48390f39`（hq.md blob `d3503cefd4a709fe276f40a1da201227d69bba7c`）を実読。HQ cutoffでは商業P232まででP233は検証対象外。HQのBuild観測はP220でP221/P222未着。Build P222集約 `36d1bb0b5bad84760a41c2393828510a3de2b963`も後着実読。FINAL-v2 blob `643b1f5806684ef45a1c828741b44d5810a9efc8`、checklist `2375c8c9dcd2bc27d12dbc14b6912c4ed0c694b5`、jobs `98acb699690eef36320f64694bf60bbbe9c8e9bc`、registry `db102ac954bec801ce8f5cefa718ab321f325507`、stability-ledger `1023aaaf86af02c845fe52e5c6ec9d0876cf27a4`。Build本文の報告cutoffとP222集約commitの公開を区別。Build側も商業P232の参照でありP233検証ではない。
+
+正規tracker/custodian・実担当者・公式最新照合日の原票は未取得。登録管理者/責任台帳/ACL管理者から正本登録・custodian行・権限監査、assignment台帳管理者から期間付きassignment/claim/根拠/引継ぎ、tracker確定後にfield閲覧者/audit log管理者から公式date field定義と最新reconciliation eventを承認済み非公開read-onlyで取得し、本部がscope・権限・期間・claim・日付の意味/timezoneを照合する。案件値・個人情報・セル値・認証情報・非公開locatorは記録しない。照会文は送信していない。
+
+P210 cutoff不一致はHQ223/Build222双方で訂正要・未解消。訂正commitも独立時点差原典も未確認。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし、モデル/設定/job変更なし。
+
+### やりのこしたことは？
+
+- tracker/custodian、実担当assignment/claim、公式照合日field/eventの原票取得と本部照合。
+- P210 cutoff不一致を解消する訂正commitまたは独立時点差原典。

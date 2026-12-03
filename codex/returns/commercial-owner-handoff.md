@@ -1917,3 +1917,24 @@ P210 cutoff表は訂正要・未解消。HQ P222にも訂正commit/独立時点�
 - 正規tracker/custodian、実担当assignment/claim、公式照合日の原票取得と本部照合。
 - P210 cutoff不一致の訂正commitまたは独立した時点差原典。
 - Build222到着後の実読と商業cutoffの確認。
+
+## 巡回234追記 — P233完了照合・HQ P223/Build P222 cutoff
+
+巡回233 SHA `0a808acd1dc1f00b28b63359853cb655f3af7b5b`は開始時commercial `ls-remote`先端・fetch後HEADと一致。commit treeの返却3文書blob（commercial-execution `1d0eb40f63dd56782a4ee9100fb435627812ff6a`、owner-handoff `7b945cc9ee2e19239fb9d02d8592f5c1aed48671`、division `d8441060abafdfc8b56f7d3fdcc960a8552b5d76`）を実読照合。完了時刻19:02:35 JSTは本部提示値。
+
+HQ P223 `c08f9107cb99b940c1612cdcc816f89c48390f39` / `codex/returns/hq.md` blob `d3503cefd4a709fe276f40a1da201227d69bba7c`を実読。HQ cutoffの商業参照はP232。Build観測はP220で、P221/P222未着・未読。後着Build P222 `36d1bb0b5bad84760a41c2393828510a3de2b963`を実読（FINAL-v2 blob `643b1f5806684ef45a1c828741b44d5810a9efc8`、checklist blob `2375c8c9dcd2bc27d12dbc14b6912c4ed0c694b5`、jobs blob `98acb699690eef36320f64694bf60bbbe9c8e9bc`、registry blob `db102ac954bec801ce8f5cefa718ab321f325507`、stability-ledger blob `1023aaaf86af02c845fe52e5c6ec9d0876cf27a4`）。Build集約内の初回・後着cutoffでもBuild P220を基準とし、HQ P223のcutoff記録とBuild P222集約の到着を区別する。両方とも商業P232の3文書参照で、P233のHQ検証を示さない。
+
+| 未取得原票 | 取得先の役割・要求内容 | 取得後の本部照合 |
+|---|---|---|
+| 正規tracker/custodian | system-of-record登録管理者の正式ID/scope/適用期間/tab-view/schema、責任台帳・ACL管理者のcustodian有効行/権限監査 | 登録とscope/schema/期間、custodian・実権限の一致 |
+| 実担当者 | assignment台帳管理者の期間付き正本、owner/claim受諾時点、根拠ID、変更・引継ぎ履歴 | 最新有効assignmentと受諾claim、根拠・履歴の連続性 |
+| 公式最新照合日 | tracker確定後、field閲覧権限者のdate field定義/ID/timezone/scope/value。必要時audit log管理者のevent ID・実施/記録時刻・actor role | 実施日と更新日時の区別、scope/timezone、最新確定event |
+
+取得経路はいずれも承認済み非公開read-only。3原票は未取得、案件値・個人情報・セル値・認証情報・非公開locatorは記録しない。照会文は送信しない。
+
+P210 cutoff不一致は訂正要・未解消。HQ P223およびBuild P222本文に訂正commitまたは独立時点差原典はない。STOP/HOLD50維持。対外送信なし、判定変更/PASS格上げなし、モデル/設定/job変更なし。
+
+### やりのこしたことは？
+
+- 3原票の取得と本部照合。
+- P210 cutoff不一致を閉じる訂正commitまたは独立した時点差原典。
