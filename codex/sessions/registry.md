@@ -1997,3 +1997,20 @@ HQ199は文書cutoff上の検証で、今回実読した後続返却を検証済
 ジョブの巡回201 read-only再確認は[jobs-dossier](../returns/build-out/jobs-dossier.md)と[安定台帳](../../operations/stability-ledger.md)参照。7件のstatus/latest result metadataは記録したが、delivery unknownのままで、配信receipt・settings audit・重複の独立確認ではない。チェックリスト02/19 PASS、他18項目は現行本体どおり。判定変更・PASS格上げなし。STOP/HOLD50維持。
 
 読了後・push前の`git ls-remote`でHQ `72851480fe2878d1ac09718dc4d5ca04c77c1f4d`、B1–15 `a13c739834cce8570dcbcf1209456a292c2d9c4b`、B16–50 `77668c59514d0d53c759a3662a2cc267d41f3d0a`、B51–100 `d03a8c2957e4ae51fdda0a1504cde383a8837631`、商業 `561945826b5c8e6ff656774bf46a5bcc213076c8`、CORE `ca65d8cb3d2709ed78de6008e1057aaca8d75004`への前進を観測した。SHAのみの再測定でfetch・本文未読のためP201には収載しない。build-out `0cee905b85fa222f67a333faa1c7289f6a06b01f`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`は不変。
+
+## 巡回202 集約cutoff（2026-12-03 JST）
+
+開始時に`git ls-remote`で実測後、各refをfetchし、path/blobを対象先端treeで照合した。
+
+| 対象 | tip | 実読path — blob SHA | 確認内容と範囲 |
+|---|---|---|---|
+| HQ200 | `72851480fe2878d1ac09718dc4d5ca04c77c1f4d` | `codex/returns/hq.md` — `1ed48f6d189630f41a471d685946080591be1b14` | HQ200のP200文書照合。HQ200 cutoffはB1/B16/B51 P203、commercial/CORE P205。今回の後続tipを検証していない。業務原票独立検証ではない。|
+| B1–15 P204 | `a13c739834cce8570dcbcf1209456a292c2d9c4b` | `codex/returns/businesses-1-15.md` — `f4b610945a1739276a3ef4794ec24bfd371753e9` | B04/B06、7 jobs、CMD1020の一次原票未取得。clarify末尾矛盾も未解消。|
+| B16–50 P204 | `77668c59514d0d53c759a3662a2cc267d41f3d0a` | `codex/returns/businesses-16-50.md` — `96d7652ff34e22103c8dff2c5982a45e6519e312` | B20/B35/B44/B41/B45のcurrent row/key、owner/claim・writer/receipt/decision原票未取得。metadata/検索hit/過去文書は原票証明に不採用。|
+| B51–100 P204 | `d03a8c2957e4ae51fdda0a1504cde383a8837631` | `codex/returns/businesses-51-100-patrol204.md` — `7fa1e316a04c9e5b15ab18040bf54a8e132d8957` | 21行最小要旨。B63/B86/B96/B97/B73、item08全50件の一次原票/custodian未取得。HOLD50。|
+| Commercial P206 | `561945826b5c8e6ff656774bf46a5bcc213076c8` | `codex/returns/commercial-execution.md` — `9271e5ee809239ee190aa2f0aa2afa5c0dcddbbd`; `codex/returns/commercial-owner-handoff.md` — `f22c0f7036c2fe17159516a419a0796e62380f1f`; `divisions/commercial-execution.md` — `bada7a6ba5ed0c2c2501efc47bb34fedc0334da5` | P204がHQ199/P200の後続資料で確認された旨を追記。tracker原票/正規owner/最新日未取得、照会未送信。|
+| CORE P206 | `ca65d8cb3d2709ed78de6008e1057aaca8d75004` | `codex/returns/core.md` — `0eaf71a48b88779e7466b01e8771b29ec9bd1ac0` | Windows原票11群・CMD1020・job evidence未取得、`BLOCKED`。HQ200/P200 cutoff P205後続。|
+
+HQ200文書検証のcutoffと最新部門tipを分離した。P204/P206はHQ200検証済み、P200収載済みとは扱わない。clarify項目4は指定tipの本文記載、全branch一覧の未取得、末尾の矛盾文を別々に記録。矛盾訂正commitは未取得。ジョブ・安定台帳は巡回202追記を参照。チェックリスト02/19 PASS、他18項目は本体どおり維持し、判定変更・PASS格上げなし。STOP/HOLD50維持。
+
+読了後の再`git ls-remote`でB1–15 `5bc78d40525820273aa0a4c0fc78081fd183e557`、B51–100 `30915cfd56c3165ce7c93b92371b4685080d2463`、commercial `eb1795f436e024ebe111b8a8088c1036fce70a95`、CORE `eba616ff1bfb1fdbbd6a9792c5d017d92ee2d023`を観測。開始時に読んだtipの後続refだが、未fetch・未読のため巡回202 cutoffに追加しない。HQ/build-out/B16/clarify/featは不変。
