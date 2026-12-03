@@ -1685,3 +1685,25 @@ HQ P180 `857855e00178c4152aead84333904de439d676ba`の`codex/returns/hq.md` blob 
 3項目とも未取得。氏名、tracker名、日付は推測しない。照会文案はhandoffに作成済みで未送信。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし。
 
 **やりのこしたことは？** 3項目の原票を持ち主から取得し本部が照合すること。HQ P180 cutoff後着の商業P185に対するHQ独立検証の確認が残る。
+
+## 巡回187 — HQ181検証・構築184集約の反映
+
+### 開始時の実測・読了範囲
+
+開始時に`git ls-remote origin`で全branchを実測し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`を実行した。開始時先端はmain `a1644a1d8de6782ea75cea07f8a26602598bc80d`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、build-out `e015d2008ac6bc26eb7ad6692f2ab6bff09e90ad`、businesses-1-15 `6f79d514aaaaa231b0b049faa9f3ba9d248f0ee6`、businesses-16-50 `a68c7fb6cd82c48b6316ef1644cb7a3c9a2f0aad`、businesses-51-100 `aad4bd26bc29231c49173eca2d14189814b8262a`、clarify-unknowns `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、commercial-return `5f16d68e200951decfa2270fcccaf843070e59b6`、core-return `b1fef021f624d15a8b1f43c2b6d93ffe89580d2b`、hq-return `2e2945d1a56c5f7f75b8c6684fe9d8d5f9cedb0a`。fetch後に指定HQ/build-out refが別SHAへ前進した記録はない。
+
+HQ巡回181 `2e2945d1a56c5f7f75b8c6684fe9d8d5f9cedb0a`の`codex/returns/hq.md`（blob `a1e75d49ea3b56f3c56009a88fc8e2d29a0aeaeb`）を読み、P181主cutoffの表と後着追補を確認した。主表の商業対象はP185で、P186はHQ文書内で作業中の後着として別記されている。HQ記録が照合するのはGit上のref/path/blob・返却記述であり、tracker本体、ACL/責任原票、実担当の割当原票、公式照合日の原記録を取得した検証ではない。
+
+構築巡回184 `e015d2008ac6bc26eb7ad6692f2ab6bff09e90ad`のFINAL-v2（blob `0cfa306a166789bcc22dc0854708a8d48e7c7879`）、checklist proposal（`b37be63cc49a13a568b9daca0cf067116678f274`）、jobs dossier（`1dcb90a8a1acabc1d69de7501cb25ba17a904313`）、registry（`64dd7935a1ebb00d411754b69976575706f5b77e`）、stability ledger（`f14f05b9f323de8ec3d23e60a1fa9469b5073b33`）を実読した。FINAL-v2主cutoffの商業P185と、後着表に記録された商業P186を区別する。FINAL-v2はHQ P181も後着として別途記録しており、いずれも文書/Git参照の記録であって業務原票の独立検証ではない。job記録も集約文書内のread-only確認記載であり、今回ジョブ管理画面を照会していない。判定変更・PASS格上げなし。
+
+### 未取得項目ごとの原票・持ち主・取得経路
+
+| 項目 | 必要な原票 | 持ち主の役割 | 取得経路と現状 |
+|---|---|---|---|
+| 正規tracker・custodian | 本部責任/ACL台帳の該当原行、trackerの正式登録名/ID・公式locator、対象tab/field/log ID、閲覧権限根拠 | 本部責任/ACL台帳の管理者がcustodianを特定し、tracker登録管理者が登録原票を提示 | 台帳原行から役割を確認し、公式登録locatorと権限記録を読み取り専用で照合する。未取得。 |
+| 実担当者 | 対象範囲・適用期間付きの現行割当原行、変更履歴、根拠locator | 責任表管理者または確認済みcustodian | 現行割当原行・有効期間・変更履歴を読み取り専用で取得し照合する。未取得。 |
+| 公式最新照合日 | 確定した正規trackerの日付fieldまたは公式照合logの原記録locator、値、timezone、field定義 | 正規tracker確定後の該当field/log閲覧権限者 | tracker本体または公式logの原記録を読み取り専用で取得する。未取得。 |
+
+照会文は既存下書きのまま、送信していない。値・氏名・tracker識別子は未取得のまま推測で補わない。STOP/HOLD50維持、対外送信・応募・投稿・納品なし、ジョブ変更・新規作成・再有効化なし。
+
+**やりのこしたことは？** 正規tracker/custodian、期間付き実担当、公式最新照合日の各原票を持ち主から取得して本部が照合すること。HQ181・build-out184のGit文書検証を業務原票の確認と混同しないこと。
