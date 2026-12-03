@@ -2573,3 +2573,17 @@ HQ P222はBuild P221/222を未着と記録し、実測でもBuild P220。指定�
 #### 巡回222後着ref（2026-12-03 19:00 JST再測定）
 
 初回cutoff後に先端が進んだHQ・B1・B51代替は別cutoffとして実読した。HQ P223 `c08f9107cb99b940c1612cdcc816f89c48390f39` (`codex/returns/hq.md`, blob `d3503cefd4a709fe276f40a1da201227d69bba7c`)、B1 P235 `22af1c9d7edb894b6e14e78a600544a30994905c` (`codex/returns/businesses-1-15.md`, blob `e98354d74b4ecd4539d64d003b4385e5d98c5281`)、B51代替P239 `fc69512307fde2033df651cf964e18ecb18c4ae0` (`codex/returns/businesses-51-100-patrol239.md`, blob `59619ce7e3e0d389056d99137c699f9ffe09f86f`)。後着本文も原票取得を立証せず、HQ文書cutoff後の返却はHQ検証済みとしない。B16 P228、商業P232は不変。Build P220、P221/P222未着。CORE SHA `b86a29c97bcb3f0023320837d425b82a330e2807`のみ記録し本文未読。P210不一致は訂正要・未解消。判定変更なし。
+
+#### 巡回223・開始時実測ref（2026-12-03）
+
+先端を再測定・fetchし、到着済みの最新返却を実読した。Build P222 `36d1bb0b5bad84760a41c2393828510a3de2b963`（巡回222完了本文SHAと開始時tip一致）。HQ P223 `c08f9107cb99b940c1612cdcc816f89c48390f39`, B1 P236 `f10eb7db4bcf5fd686591626468c7122abe0b1ee`, B16 P229 `8119814b4d1886f978db1e7f2ca1f81738566a6d`, B51代替P240 `4f6f0f2c203c621af3cacb31d7c53045cb924272`, commercial P234 `ad22022372b5a642a186f089a8fcd9be67b5fe89`, CORE P235 `618ba6e82c4c44901149cf6a0626cd01fa567d0e`。各blobと確認範囲・留保は`codex/returns/build-out/FINAL-v2.md`巡回223表を参照。P221個別先端は観測せず。HQ初期cutoff後の部門返却はHQ検証済みでない。P210訂正原典なし・未解消。CORE本文は今回読めたため実読対象に変更したが、HQ P223の検証はSHA-onlyである。
+
+本部からの最新活動連絡では、今回の集約が最新活動で、SBN・ダスキン・NTT西日本・J-オイルミルズ・MJH・PXT・セレブリックス関連作業はなかったとの申告。これは本部報告の出典付き記録である。
+
+#### CORE後着P236（別cutoff）
+
+最終ref再測定でCORE `7f983e900ad0c89d022dce182a87971f59e17ba9`（P235 `618ba6e82c4c44901149cf6a0626cd01fa567d0e`の子）が到着。`codex/returns/core.md` blob `f6de1b49430440415e0725bf780e81ff5e8c062c`を実読。Windows原票11群は未取得、CMD1020 BLOCKED、P210訂正原典なし・未解消。HQ P223/Build P222 cutoff後のため、未検証・未集約として次回確認に残す。UI上の完了時刻は独立確認していない。
+
+#### HQ後着P224検証（別cutoff）
+
+HQ P224 `6c29d6e1211f9d05a47ccfd492cca7d93f3a5c06`（parent HQ P223 `c08f9107cb99b940c1612cdcc816f89c48390f39`、`codex/returns/hq.md` blob `a4623e56851bd6b792942e892d41fcd6f415bd55`）を後着fetch後に実読。P223完了先端/path/blobを照合し、Build P222およびHQ cutoff時点の部門返却をGit文書参照として検証。HQ P224 cutoffはB1 P235、B16 P228、代替B51 P239、商業P233、CORE P235。現在の部門先端P236/P229/P240/P234/P236はcutoff後でHQ検証済みではない。P210不一致は訂正要・未解消、判定変更なし。
