@@ -1620,3 +1620,19 @@ P210 cutoff不一致は訂正要・未解消。訂正commit/独立時点差原�
 - P210 cutoff不一致を解消する訂正根拠または独立時点差原典。
 - Build P225の本文実読・商業cutoff確認。
 - 商業P237が後続HQ/Build cutoffに含まれたかの確認。
+
+## 巡回239追記 — cutoff・取得未完了事項
+
+巡回238完了SHA `c8387f9e4a3eca98b913be0d558d58dd3ca66591`は開始時の商業先端と一致し、P237 `ed876c29b37bb936f9596f3e1f1109991a6f03f4`から前進。P238の3返却blobは本部報告・commit treeと照合済み。HQ P228本体は`d66ecf3ee5a5b020bef79ce421e56077e6d67522`（HQ本文blob `1a75b32e0cae3a7e820c0ec7a68db1ffdb5616ef`）、後続ref注記は`2049b1a4d333201751dba1387e4c7e040aaa10c3`（blob `c1bb4caa65e0b32917e2f71c918565c24b77ce1f`）。HQの商業cutoffはP236。P237/P238は後着。
+
+Build P224 `cf2e38bef68dd95e655a31170faaeac656b43a34`のFINAL-v2（blob `e841711abbee3b261099e6cb98362da9a67db384`）ほか5変更blobを実読・tree照合。Build P224の主cutoffは商業P234で、P238は未収載。Build P225先端SHA `eb390d6c8ebfbecac3e5e705ba5a72555ea52b3d`は到着済みだが、本巡回では本文未読・未確認のまま。
+
+正規tracker/custodian、実担当者、公式最新照合日は未取得。必要原票は、(1) system-of-record登録管理者の正式ID/scope/期間/tab-view-schema登録と責任台帳/ACL管理者の同ID custodian・権限記録、(2) assignment台帳管理者の期間付きassignment/claim・根拠ID・履歴、(3) tracker field閲覧権限者の照合日field定義/値/timezone/scopeと必要時のaudit event。非公開read-only経路で本部が原票照合する。P210 cutoff不一致も訂正要・未解消で、訂正commitまたは独立した時点差原典は未確認。
+
+STOP/HOLD50維持。対外送信なし。判定変更・PASS格上げなし。未取得は推測で補わない。モデル・設定・定期jobの変更/作成/削除/再有効化なし。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian、実担当assignment/claim、公式最新照合日の原票取得と本部照合。
+- P210不一致を解消する訂正根拠または独立時点差原典。
+- Build P225の本文読了と、商業P238の後続cutoffへの収載確認。

@@ -2007,3 +2007,28 @@ P210 cutoff不一致は訂正要・未解消。HQ P227とBuild P224に訂正comm
 - P210 cutoff不一致を解消する訂正commitまたは独立時点差原典。
 - Build P225の実読と商業cutoff確認。
 - 商業P237の後続HQ/Build検証・集約への反映確認。
+
+## 巡回239追記 — 受け渡し状況
+
+- P238完了SHA `c8387f9e4a3eca98b913be0d558d58dd3ca66591`は開始時commercial先端と一致し、parent P237から前進。完了報告19:47:14 JSTとcommit時刻19:46:52 JSTは区別済み。
+- HQ P228本体 `d66ecf3ee5a5b020bef79ce421e56077e6d67522`（`codex/returns/hq.md` blob `1a75b32e0cae3a7e820c0ec7a68db1ffdb5616ef`）と追補 `2049b1a4d333201751dba1387e4c7e040aaa10c3`（blob `c1bb4caa65e0b32917e2f71c918565c24b77ce1f`）を実読。P228の商業文書cutoffはP236。P237/P238は後着。指定追補は後続Build refをSHA-onlyで記録したもの。
+- Build P224 `cf2e38bef68dd95e655a31170faaeac656b43a34`のFINAL-v2および5変更blobを実読/tree照合。主cutoffは商業P234（3返却blobとsource tree一致）。P238は含まれない。
+- Build先端P225 SHA `eb390d6c8ebfbecac3e5e705ba5a72555ea52b3d`はrefで到着を確認したが、本文は本巡回で未読。未確認として維持し、P225収載内容を推測しない。
+
+### 本部へ依頼する原票と確認点（未取得）
+
+| 項目 | 原票を持つ役割 | 取得経路 | 本部の照合点 |
+|---|---|---|---|
+| 正規tracker/custodian | system-of-record登録管理者、責任台帳/ACL管理者 | 正式ID・scope・適用期間・tab/view/schema付き登録原本、同IDのcustodian有効行・実権限監査を承認済み非公開read-onlyで取得 | 登録実体とscope、custodian行と実権限が一致するか |
+| 実担当者 | assignment台帳管理者 | 対象scope/期間の正本assignment、owner/claim受諾時点、根拠記録ID、変更・引継ぎ履歴 | 期間内の最新有効assignment/claimと根拠が揃うか |
+| 公式最新照合日 | tracker field閲覧権限者、必要時audit/reconciliation-log管理者 | field定義/ID/timezone/scope/valueと、必要ならevent ID・実施/記録時刻・actor roleをread-only取得 | 照合実施日と更新日時の区別、timezone、scope内の最新確定event |
+
+返却は「項目／取得可否／非公開原票参照ID・版／scope適合／本部照合要否」の状態情報に限る。案件値・セル値・顧客/個人情報・認証情報・非公開locatorを公開repoへ含めない。照会文は送信しない。
+
+P210 cutoff表は**訂正要・未解消**。訂正commitまたは独立時点差原典は今回のHQ/Build実読資料では確認できない。STOP/HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
+
+### やりのこしたことは？
+
+- 上記3原票の取得と本部照合。
+- P210不一致の訂正根拠または独立時点差原典。
+- Build P225本文の実読、およびP238を含む後続HQ/Build cutoffの確認。
