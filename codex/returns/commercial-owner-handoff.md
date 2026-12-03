@@ -2065,3 +2065,20 @@ P210 cutoff表は**訂正要・未解消**。訂正commitまたは独立時点�
 - 3項目の原票取得と本部照合。
 - P210 cutoff不一致を解く一次根拠。
 - HQ231/Build227到着後の実読とP240 cutoff確認。
+
+
+## 巡回242 — HQ/Build cutoffと未取得項目
+
+- P241 SHA `71f51af5192a8340028e9d7406d6bc915eeed05f`は本部提示値・開始時commercial ls-remote・fetch後HEAD・commit objectで一致。P241返却本文は実読したが自身のfull SHAを本文中に再掲してはいないため、文字列一致とは区別。3文書blobはexecution `4a1edf43db8bcd49ec410524f00ab5424d30349b`、handoff `5b7d012bb1478a132fc44cb4aa440696088fa239`、division `ea0182d5ea6fd36c63fc77cd55fe09909f46012e`。
+- HQ P230本文は `554add18289f68a1371606a7ac09384eb7bc8ae9`（hq.md blob `62fce1ab88fd59a54b74d7d646b78b0f720c5d99`）、指定SHA `fdd73aa152d0909d7376ac65e716a823737be145`は後続注記（hq.md blob `7ac569487dfaca0b975794afaaeec6b52966d4e1`）。双方を実読。商業cutoffはP239。
+- Build P226 `a2393321be1ed24f7f116c842004c49028d2bb0c`と5更新path/blobを実読。商業cutoff P239。P240は後着。
+- 開始時HQ231・Build227は未着・未読。fetch中に観測したHQ ref `01317712339db287065eb128d0b810d426c7898d`はcutoff後・SHA-only・本文未読。Build227未着。
+- tracker/custodian、実担当者、公式最新照合日は未取得。必要原票、持ち主役割、取得経路、本部照合点はcommercial-executionの巡回242節に記録。照会文送信なし。
+- P210不一致は訂正要・未解消。STOP/HOLD50維持、対外送信・判定変更なし。
+
+### やりのこしたことは？
+
+- 3種の原票取得と本部照合。
+- P210不一致を解消する訂正根拠または独立時点差原典。
+- HQ231の後着本文とBuild227の到着後実読。
+- P240の後続HQ/Build cutoffへの収載確認。

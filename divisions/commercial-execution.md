@@ -1674,3 +1674,23 @@ P210 cutoff不一致は訂正要・未解消。STOP/HOLD50維持、対外送信�
 - P210不一致の訂正根拠または独立時点差原典。
 - HQ231/Build227の到着後実読。
 - P240返却の後続cutoffへの収載・検証確認。
+
+
+## 巡回242 — 状態
+
+P241完了SHA `71f51af5192a8340028e9d7406d6bc915eeed05f`は本部提示値・開始時ref/fetch後HEAD・commit objectで一致し、P241更新本文と返却3 blobを確認した（本文は自己SHAを再掲していない）。
+
+HQ P230実検証本文 `554add18289f68a1371606a7ac09384eb7bc8ae9`（hq.md blob `62fce1ab88fd59a54b74d7d646b78b0f720c5d99`）と指定された後続注記 `fdd73aa152d0909d7376ac65e716a823737be145`（blob `7ac569487dfaca0b975794afaaeec6b52966d4e1`）を実読。P230商業cutoffはP239。
+
+Build P226 `a2393321be1ed24f7f116c842004c49028d2bb0c`とFINAL-v2等5文書を実読。Build cutoffもP239で、P240は後着。HQ231/Build227開始時未着・未読。fetch中に進んだHQ ref `01317712339db287065eb128d0b810d426c7898d`は開始cutoff後・本文未読。
+
+正規tracker/custodian、実担当者、公式最新照合日は未取得。要る原票は正規登録/custodian・ACL、期間/scope付きassignment/claim/履歴、公式日付field/timezone/scope/valueと必要なaudit event。持ち主の役割は登録管理者、ACL/責任台帳管理者、assignment台帳管理者、field/audit管理者。承認済み非公開read-only経路で取得後、本部がID/scope/権限、期間・claim根拠、実施日と更新日時・timezone・最新eventを照合する。照会文は送信しない。
+
+P210 cutoff不一致は訂正要・未解消。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし、モデル/設定/job変更なし。
+
+### やりのこしたことは？
+
+- tracker/custodian・実担当者・公式最新照合日の原票取得と本部照合。
+- P210不一致を解く訂正根拠または独立時点差原典。
+- HQ231の後着本文、Build227集約の到着後実読。
+- P240返却の次回cutoff収載確認。
