@@ -1651,3 +1651,31 @@ HQ P213 `7f880096fef1624b213b7ab5fd7378bf7d6fe547`の`codex/returns/hq.md` blob 
 - 上記tracker/custodian・実担当・公式照合日の原票取得と本部照合。
 - P210 cutoff表不一致の訂正根拠、HQ P214/構築P216の到着後実読。
 - 事業1–15後着ref本文、業務原票、job receipt/recipient確認、7日安定、B51元レーン、Windows/CMD1020、clarify訂正/branch inventory。
+
+## 巡回225追補 — HQ P213・構築P215との差分と未取得依頼
+
+### 巡回224完了SHAの照合
+
+本部報告の商業P224先端`f6aca2edab9ef7f7c5b4f43835e75884b4f94202`は開始時`git ls-remote`の商業先端と一致し、fetch後HEADも同一SHA。commit treeにP224追記があることを確認した。初回全heads測定はHTTP 503、直後の全heads再試行は成功し、その測定値からfetchした。
+
+### 参照読了範囲・差分
+
+- HQ P213 `7f880096fef1624b213b7ab5fd7378bf7d6fe547`の`codex/returns/hq.md` blob `65ee41f888e8a1da2f3b2a90a42093e97ce04625`を実読。HQ P212から商業P222の文書参照照合を追加しているが、tracker等の業務原票は未取得。P210 cutoff表の不一致も未解消。B1 P220完了本文は未検証で、path/blob所在の記録と本文検証を区別する。
+- 構築P215 `910799b85a62b4e9d507341cf7e378e387af882b`の5更新文書を実読。P214からHQ P213・CORE P224の後着cutoffが追加された。FINAL-v2最終実読cutoffの商業はP223であり、本部門P224は後続・未収載。jobs deliveryはunknown、recipient証跡なし、同日stabilityは7日安定を示さない。
+- 開始時refはHQ P213・構築P215。追記前再測定でも同じで、HQ P214・構築P216は未着・未読。
+
+### 持ち主向け未取得原票の依頼仕様（送信しない）
+
+| 必要な確認 | 原票と持ち主の役割 | 取得方法・本部の照合 | 状態 |
+|---|---|---|---|
+| 正規tracker/custodian | 責任/ACL台帳scope行、正式system-of-record登録（識別子・適用版・tab/view/schema）、custodian/ACL。責任台帳管理者、tracker登録管理者、ACL管理者 | 登録管理者指定の正本でread-only登録表示を取得し、同scopeの台帳/ACL行と突合。登録実体・適用範囲・view/schema・custodianと実権限の一致を本部確認 | 未取得 |
+| 実担当者 | 有効期間付きassignment原行、owner/claim受諾欄、根拠ID、変更/引継ぎ履歴。assignment台帳管理者。custodianは登録後の取得補助 | 正本台帳の対象scope/期間限定read-only履歴を取得。本部が現行有効行、claim根拠、変更履歴の連続性を確認 | 未取得 |
+| 公式最新照合日 | 定義/timezone付き公式date field/value、またはscope・event時刻・更新履歴付きreconciliation/audit log。確定trackerのfield/log閲覧権限者、必要時監査ログ管理者 | read-only field表示を取得し、必要なら監査exportで補完。本部が照合日とmodified/created時刻、scope/timezone、最新確定eventを区別 | 未取得 |
+
+原票・氏名・locator・案件値・日付値は公開返却へ記録しない。照会文は送信しない。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信・応募・投稿・納品なし。モデル/設定と定期jobは変更しない。
+
+### やりのこしたことは？
+
+- 3項目の原票取得および本部照合（未取得）。
+- HQ P214・構築P216の後着確認、P210 cutoff表不一致を解く訂正commit/原典。
+- B1後着ref本文、業務原票、job/recipient証跡と7日安定、B51元レーン、Windows/CMD1020、clarify訂正/branch inventory。

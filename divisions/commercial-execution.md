@@ -1380,3 +1380,21 @@ HQ P214・構築P215の到着後実読、P210表不一致の訂正根拠、業�
 事業1–15のrefは`77cc3b816a1a56189f11094906e722c469e318d0`へ進んだsha-only後着で、fetchしたが本文未読・巡回番号未確認。P215 cutoffには含めない。HQ P214/構築P216は未着・未読。tracker等の3項目は原票未取得で、詳細な持ち主役割・read-only取得先・本部照合条件は上記記録どおり。STOP/HOLD50維持、判定変更なし、対外送信なし。
 
 やりのこしたこと：tracker/custodian・実担当・公式照合日の原票取得と本部照合、P210表の訂正根拠、HQ P214/構築P216後着確認、B1後着refの本文、業務/job/recipient証跡、7日安定、B51元レーン、Windows/CMD1020、clarify訂正/branch inventory。
+
+## 巡回225追記 — HQ P213・構築P215 cutoffと未取得原票
+
+本部報告の巡回224完了SHA `f6aca2edab9ef7f7c5b4f43835e75884b4f94202`は開始時`git ls-remote`の商業先端およびfetch後HEADと一致し、commit treeでP224追記を確認した。初回全heads照会はHTTP 503、再試行で全heads取得・fetchに成功した。
+
+HQ P213 `7f880096fef1624b213b7ab5fd7378bf7d6fe547` / `codex/returns/hq.md` blob `65ee41f888e8a1da2f3b2a90a42093e97ce04625`を実読。HQ P212から商業P222の文書参照照合が追加されているが、業務原票は未取得。B1 P220完了本文もHQ本文で未検証と区別され、path/blob参照の記載のみでは本文検証にならない。P210 cutoff表不一致は未解消。
+
+構築P215 `910799b85a62b4e9d507341cf7e378e387af882b`のFINAL-v2 `5b242b01f994535afd0e526b40dd0cf85617e1cb`ほか更新5文書を実読。P214からHQ P213/CORE P224後着cutoffが追記された。P215最終実読cutoffの商業はP223で、商業P224は後続・未収載。jobs deliveryはunknown、受領証跡なし、同日stabilityのみで7日安定の証明なし。
+
+開始時および追記前再測定でHQ先端P213、構築先端P215。HQ P214と構築P216は未着・未読。正規tracker/custodianは正式登録・責任/ACL原行と適用scope、実担当者は期間付きassignment/claimと変更履歴、公式最新照合日は定義/timezone付きfieldまたはreconciliation/audit eventが必要。取得先の役割はtracker登録・責任/ACL・assignmentの各管理者、確定trackerのfield/log閲覧権限者。承認済み非公開read-only経路から取得し、本部が登録実体/scope/ACL、期間/claim根拠、照合日fieldの意味・timezone・最新eventを照合する。全項目未取得。案件値・氏名・非公開locator・日付値は記録せず、照会文も送信しない。
+
+STOP/HOLD50維持。判定変更/PASS格上げなし。対外送信なし。モデル/設定変更なし。定期jobの変更・新設・再有効化なし。
+
+### やりのこしたことは？
+
+- tracker/custodian、実担当者、公式最新照合日の原票取得と本部照合（未取得）。
+- HQ P214/構築P216の後着確認、P210 cutoff表の訂正根拠。
+- 業務原票、job/recipient証跡・7日安定、B1後着本文、B51元レーン、Windows/CMD1020、clarify訂正/branch inventory。
