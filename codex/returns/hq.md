@@ -5045,3 +5045,42 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 - P210 cutoff表の訂正commitまたは独立時点原典。
 - B51–100元レーン、各部門の業務原票・現owner/claim、Windows原票11群、job receipt・settings audit・宛先照合・7日安定記録。
 - 商業trackerの正規所在・custodian・担当claim・公式照合日の原票、clarify項目4の訂正commitとprivate ref inventory。
+
+## 巡回228 — 独立文書・Git参照照合
+
+### 巡回227完了SHA・本文の照合
+
+開始時の`git ls-remote`で`codex/hq-return`は`5463925882fa916abcbf49061aa958787160570a`を指し、指示にある巡回227完了SHAと一致した。commit objectはparent `ad2ac62d971928320d99a3b9b0c0242e41709be7`、subject `Record patrol 227 independent verification`、`codex/returns/hq.md` blob `f9b579954cb7bacbbe35bae2418fa91b098f0ed1`。P227節を実読し、同節がP226完了本文とSHAの対応をGit返却本文上で確認できなかったと記録していることを確認した。これはP227先端とP227節の照合であり、P226の対応問題を解消した証拠ではない。P226 commit `ad2ac62d971928320d99a3b9b0c0242e41709be7`の差分も確認したところ、既存のP225節を更新しており独立したP226節は確認できなかった。よってP226対応は未確認のまま。
+
+### 開始時cutoffと後続refの区別
+
+最初の`git ls-remote`実測ではHQ `5463925882fa916abcbf49061aa958787160570a`、Build `cf2e38bef68dd95e655a31170faaeac656b43a34`、B1 `63a3f96f17c9afde940c55212e2d5d88c94d9cf5`、B16 `957a55e39959bf39a1d6afa28cc06a7470e52e42`、商業 `ed876c29b37bb936f9596f3e1f1109991a6f03f4`、CORE `1f590a76b5444997d3e68f3db54894521fec4b71`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。最初のref指定にB51代替ブランチ名が含まれておらず、B51は同時点の`ls-remote`で測定できていない。指示対象のB51 P243 commitはローカルobjectとtreeから別途実読し、ref先端との一致は主張しない。
+
+後の`git ls-remote --heads origin`ではB1 `63a3f96f17c9afde940c55212e2d5d88c94d9cf5`、B16 `da856a65c01f47bb8b7dd303989157cbd91a84db`、B51 `af1840282ad671e1b3ff0b212d163e20142c3fa2`、商業 `c8387f9e4a3eca98b913be0d558d58dd3ca66591`、CORE `f46d44d6a88fea4ea0583d92469ed41dc5899653`への前進を観測した。Build `cf2e38bef68dd95e655a31170faaeac656b43a34`、HQ `5463925882fa916abcbf49061aa958787160570a`、feat、clarifyは不変。B1の前進先fetchはHTTP 503（`upstream connect error or disconnect/reset before headers. reset reason: connection timeout`）、続いて対象SHAを取得する際は`remote error: upload-pack: not our ref`となり、いずれも本文取得できなかった。後着refの本文・path/blobは未読として区別し、指定された旧SHAの検証に流用しない。
+
+### 原典照合（Git文書・path/blob）
+
+| 対象 | commit / parent | 実読path — blob SHA | 結果・範囲 |
+|---|---|---|---|
+| Build P224 | `cf2e38bef68dd95e655a31170faaeac656b43a34` / P223 `2c85c772c015dd28b79b1129241da70637206b76` | `codex/returns/build-out/FINAL-v2.md` — `e841711abbee3b261099e6cb98362da9a67db384`; `codex/returns/build-out/checklist-proposal.md` — `7c0d38d3f3b2e11ae0076d1969a7bac6188f33b4`; `codex/returns/build-out/jobs-dossier.md` — `d23414d872d0e7bf809f0d2cebca42a746f9b8c1`; `codex/sessions/registry.md` — `f27217db03a316434f81f13cbf43e33548c0823f`; `operations/stability-ledger.md` — `20cc8e8058ba029ab8805581ae5492b3a5c395ba` | 5 changed files and commit diff read; P224 aggregate's initial cutoff reports B1 P236, B16 P230, B51 alternative P240, commercial P234, CORE P236. Subsequent HQ P225/B1 P237/B51 P241 are separately identified as post-cutoff. P210 remains unresolved. Build P225 was absent at the later `ls-remote` measurement; no P225 text was read. This is aggregate-document verification, not business-original verification. |
+| B1, designated P239 | `2a0b3226669afbfdb2f4101588e3f94e87ba7649` / P238 `523a7804a8e8f92cbe51ffaa176f9882f3129942` | `codex/returns/businesses-1-15.md` — `96ad3868a3dc3fc9871ec983be465f0e4096ce49` | P239 diff read. It records P238 completion SHA/parent and states Build P224 was read by that lane after P227's older cutoff; P239 itself remains documentation of source inventory, not proof of item08/current owner/claim, receipt or underlying business originals. P239 was not the B1 ref returned by the first `ls-remote`; B1's measured ref was already `63a3…`. Later B1 tip remained `63a3…`, but fetch failed as described above. |
+| B16 P232 | `957a55e39959bf39a1d6afa28cc06a7470e52e42` / P231 `bc1cec0e6da4974efd17de8444b4c0fe84cd8970` | `codex/returns/businesses-16-50.md` — `2dd33e293401459e1ae9eacb39819de20a9c910d` | P232 diff read. It inventories 35 businesses but states item08/source originals, current owner/claim, receipt and named custodian were not newly obtained. It reports P210 correction source absent. Later measured B16 tip `da856…` was not fetched/read. |
+| B51–100 alternative, designated P243 | `a07881ffacea0dfe627b8f43bfe9e33ebc7a9e6e` / P242 `c894796a8ca16d613e0f5e4ff1a3bf9fbedf19c1` | `codex/returns/businesses-51-100-patrol243.md` — `6084627447fd7ce12283cea749ea2d9ee8010f87` | Minimal P243 return read. Its body distinguishes P241/P242 refs and says original records, B63/B86/B96/B97/B73 evidence, current owner/claim and item08 source records remain uncollected; Build P224 had been SHA-only at that lane's earlier cutoff. Current branch tip was not measured by the first command; later `ls-remote` reported `af184…`, not fetched/read. Original/primary B51–100 lane remains unavailable/unread. |
+| Commercial P237 | `ed876c29b37bb936f9596f3e1f1109991a6f03f4` / P236 `9fad8991f59b6f21f3e965fed4e723fea362122c` | `codex/returns/commercial-execution.md` — `8e61187364f2fdc3038d7d07fd095ad505216785`; `codex/returns/commercial-owner-handoff.md` — `621d1475483fb8b1dfe77ca8b44194dd7ddeac81`; `divisions/commercial-execution.md` — `df151ba884f493e449e20013a4172a1d997f6980` | All three diffs read. P237 documents P235 completion reconciliation and HQ P226/Build P223; Build P224 was then described as unread in the commercial lane's cutoff. Our separate reading of Build P224 confirms that its own table only reaches commercial P234, so P237 is not shown as included there. Tracker/custodian, current owner claim and official latest reconciliation-date original remain unavailable. Later tip `c838…` not fetched/read. |
+| CORE P239 | `1f590a76b5444997d3e68f3db54894521fec4b71` / P238 `56c15c726f7f5262e830bd506961289cd365313c` | `codex/returns/core.md` — `dfa44c77625d6f6d4fa45345a69fd7bf0ae5fe6f` | P239 diff read. It reconciles P237/P238 Git references and records Windows original-evidence groups as not retrieved; it does not establish those originals, CMD1020 release/ACK, or job receipts. Later CORE tip `f46…` not fetched/read. |
+
+The path/blob values above were read from the named commits' trees; their changed-file diffs were opened. Each return's claims about absent originals are treated as claims recorded in those documents, not independent proof that no originals exist elsewhere. Build P224's job metadata records delivery as unknown and lacks receipts/settings audit/recipient-side confirmation; seven-day stability is not established by the same-day observations. No job operation was performed.
+
+### P210 cutoff table
+
+**訂正要・未解消。** The P224 aggregate and the read department documents continue to say no correction commit or independent, time-stamped source establishing the discrepancy was retrieved. No correction source was found in this read set. This does not establish that no source exists outside the inspected Git documents. Checklist decisions are unchanged; no PASS upgrade.
+
+STOP/HOLD50 maintained. No external communication, application, posting or delivery. No model/settings/job changes. Unretrieved facts remain unfilled.
+
+### やりのこしたことは？
+
+- P226 completion-body ↔ SHA correspondence remains unconfirmed in the Git return body; a correction/source record is still needed.
+- Fetch and read the later B1/B16/B51/commercial/CORE refs observed after the initial cutoff (`63a3…`, `da856…`, `af184…`, `c838…`, `f46…`); they remain unverified. Build P225 also remains unobserved/unread.
+- Read the primary B51–100 lane if it becomes available; current review covered only the alternative return object.
+- Obtain independent source for the P210 cutoff discrepancy; it remains unresolved.
+- Business originals, current owner/claim, receipts, Windows evidence, commercial tracker/date records, job receipts/audits and seven-day stability remain unverified/unretrieved as applicable; this work verified Git documents and refs only.
