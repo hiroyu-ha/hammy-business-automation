@@ -2001,3 +2001,17 @@ HQ P258 `e089580ecee8b37279c644ba7192eef6ecc0c85b`（parent P257 `d5db5eafa6023d
 tracker/custodian・実担当claim・公式最新照合日・P210訂正原典はいずれも未取得のまま。取得役割と形式はhandoff表に保持。STOP/HOLD50、無送信、判定据置き。
 
 やりのこし: tracker/custodian/ACL、実assignment/claim、date-field/latest audit原票を本部照合; P210訂正根拠取得・処置確定; Build P250以降がP265を収載するか後続cutoff確認。
+
+## 巡回267 — HQ P258・Build P250読了と原票請求
+
+開始時の自部門先端P266 `cc7a19371f8d61861c89ceaedd6185dbc2021947`は指定完了SHAと一致。HQ P258 `e089580ecee8b37279c644ba7192eef6ecc0c85b`のblob `beeacee4e83c549d01236af76f023331a163ce19`、Build P250 `94f2ba483d0a65d616f8075d8c06fcd402e4d33e`のFINAL-v2 blob `686ffbd473895f4e4d36ce4e4b64877bcb9e2b0a`と4関連更新文書、前任P266の3返却blobを実読した。HQ P258はP265をGit文書として照合し、Build P250の集約cutoffも商業P265。今回のP266はBuild250の対象外。HQ P259/Build P251は開始時に未着で別扱いとした。
+
+tracker/custodian・ACL原票、実assignment/claim event、公式date-field/latest completed auditは引き続き未取得。候補sheetのfile-owner/汎用日付列やGit返却から推定しない。P210 cutoff不一致は訂正要・未解消で、訂正commit・scope/timezone/測定時刻付き原典なし。必要な原票・管理役割・read-only経路・本部照合点をhandoff巡回267表で具体化した。
+
+STOP/HOLD50維持。照会文/対外送信なし、判定変更・PASS格上げなし、job/model/settings変更なし。顧客非公開情報・個人情報・案件値・認証情報は記録しない。
+
+やりのこし: tracker/custodian/ACL・assignment/claim・official date field/audit eventの原票取得と本部照合; P210訂正根拠取得と処置確定; 未着だったHQ P259/Build P251の後着cutoff確認。
+
+### 編集後ref状態
+
+再測定でもHQ P258、Build P250、自部門P266の各先端は開始時値から不変。HQ P259とBuild P251は未着・未読として扱う。事業51–100 refだけ`ba889507a9bf6ed7fe44d17a2ddaf93280ddc5d6`から`187c7bab44d0eba652d10244353c4211174bd85f`へ進んだが、SHA-only未読のため今回対象外。

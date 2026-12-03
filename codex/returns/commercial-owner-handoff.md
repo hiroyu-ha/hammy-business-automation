@@ -2608,3 +2608,34 @@ P258本文ではBuild P249を後着別cutoffとして読了、Build P250はそ�
 - tracker/custodian/ACL・assignment/claim・date field/audit eventの各read-only権威原票を取得し、本部照合。
 - P210表作成者/HQ記録管理者の訂正原典を取得し、原因/処置を確定。
 - Build P249 cutoff P264とHQ P258によるP265文書読了を分け、Build P250以降の後続cutoffを確認。
+
+## 巡回267 — tracker/owner/date原票の未取得を継続
+
+開始時`git ls-remote --heads origin`で自部門P266 `cc7a19371f8d61861c89ceaedd6185dbc2021947`は依頼提示SHAと一致。HQ P258 `e089580ecee8b37279c644ba7192eef6ecc0c85b`とBuild P250 `94f2ba483d0a65d616f8075d8c06fcd402e4d33e`は到着済みとしてfetch・実読。HQ P259/Build P251は開始時ref未着で、本巡回cutoff外とした。
+
+| 出典 | 読了path/blob | commercial範囲と留保 |
+|---|---|---|
+| HQ P258 | `codex/returns/hq.md` / `beeacee4e83c549d01236af76f023331a163ce19` | P257完了記録・Build P249後着cutoffを読了。commercial P265の3 blobをGit文書として参照照合。業務原票の検証ではない。 |
+| Build P250 | FINAL-v2 `686ffbd473895f4e4d36ce4e4b64877bcb9e2b0a`; checklist `9f9f624794c6a58a4a1f3e51c61044f9dfeaedef`; jobs `3f3aafb57b5c85a21652c96fc35552a9dbd82745`; registry `835bf3be579a1b6b6725ef3b58530d52f0449b31`; stability `410b909cb9ff0b6a4bd14d62899e8a3fc38e72c6` | 5更新文書を読了。集約対象commercialはP265。今回自部門P266は対象外。P210未解消、業務原票・tracker未取得、job実測/7日安定なし。 |
+| 前任 commercial P266 | execution `5f9a092109039c9a061233c1990a4dc65419298d`; handoff `d1b3ad6ee7188d09759b813383cca9e0f9ad0b45`; division `29e743d22bb83e90561370b4a38b6244862f7dc1` | 3文書を読了。P265との親子とP258/P250 cutoffを分離。新しいtracker/claim/date原票は記録されていない。 |
+
+各項目の取得要求・役割・read-only経路・HQ照合点を次の表に再整理し、送信しない下書きとして保持する。
+
+| 未取得項目 | 必要な原票・最小情報 | 原票の持ち主役割 | 取得経路 | HQ照合点 |
+|---|---|---|---|---|
+| 正規tracker/custodian | system-of-record登録ID、schema/scope、有効期間、custodian指定、ACL/責任台帳の履歴 | tracker registry管理者、ACL/責任台帳custodian | 承認済みread-only exportまたは監査ID付き原本。顧客行は含めず、内部locatorは非公開経路 | 登録IDが正規trackerを指すか、期間とACL権限が一致するか。file-owner表示では代用不可 |
+| 実担当者/claim | scopeと有効期間、actor role、accepted claim event ID/時刻、取消・差替event | assignment/workflow ledger管理者、当該記録custodian | ledger/audit eventのread-only原本。本人の記録が必要でも氏名等は公開repo外 | 対象・期間・受諾状態が現行か、後続取消がないかをevent履歴で再現 |
+| 公式最新照合日 | date-field ID/定義、scope、timezone、実施/記録/更新日の意味、最新completed event ID・実行/記録時刻・actor role・outcome | schema/field管理者、reconciliation/audit log管理者 | field/schemaと最新完了eventのread-only一覧。汎用updated timestampのみは不可 | 同一scopeの完了eventから最新値選定を再現。sheet更新日とは区別 |
+| P210 cutoff不一致 | 訂正commit/判断記録、または各表欄のsource ref・scope・測定日時/timezone付き権威原記録 | P210表作成者、HQ/build record管理者 | version-control log・当時の観測原票をread-only取得 | 本文開始cutoffと同文書内表の差が誤記か独立時点差か判断。証拠まで訂正要・未解消を維持 |
+
+P210の記録差は以下のまま：本文の開始cutoff欄はB1/B16 P214、B51代替・商業・CORE P216、同文書の実読表はB1/B16/B51 P212、商業/CORE P214。訂正根拠がないため「時点差」とも断定しない。公開repoにtracker private locator、顧客データ、個人名、認証情報や原票bytesを載せない。依頼文は下書きだけで送信しない。STOP/HOLD50、判定/PASS、job/モデル/設定は据置き。
+
+### やりのこしたことは？
+
+- tracker registry/ACL、現assignment/claim、公式date-field/audit eventを持つ各管理役割から原票を取得し、本部がscope/期間/eventで照合。
+- P210作成者/HQ記録管理者から訂正commitまたはscope/timezone/測定時刻付き原本を取得。
+- HQ P259/Build P251が開始時未着であるcutoffを維持し、後着したら別cutoffとして読む。
+
+### 編集後ref再測定
+
+再`git ls-remote --heads origin`でもHQ P258 `e089580ecee8b37279c644ba7192eef6ecc0c85b`、Build P250 `94f2ba483d0a65d616f8075d8c06fcd402e4d33e`、commercial P266 `cc7a19371f8d61861c89ceaedd6185dbc2021947`は不変。HQ P259/Build P251は未着・未読のまま。事業51–100 refは`ba889507a9bf6ed7fe44d17a2ddaf93280ddc5d6`から`187c7bab44d0eba652d10244353c4211174bd85f`へ進んだがSHA-only。本文未読のため別cutoff・未検証として扱い、巡回/レーン種別を推定しない。
