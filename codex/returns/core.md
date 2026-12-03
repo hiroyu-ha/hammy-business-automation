@@ -5647,3 +5647,69 @@ STOP・HOLD50維持。既存未送信キュー1件に触れていない（Retry�
 - P210 cutoff表の訂正commitまたは独立時刻原典。
 - 既存7 jobの全履歴・receipt・監査・宛先側照合・独立重複照合・7日安定証跡。
 - 部門ごとの業務原票・owner/claim・receipt、B51–100元レーン、商業tracker/custodian/公式照合日原票。
+
+## 巡回247 — P246完了照合、HQ233検証の反映、Build228未読区分
+
+### 冒頭照合：巡回246完了本文と先端SHA
+
+本巡回開始時に`git ls-remote`で測定した`codex/core-return`先端は`59da6c63a4565b2a6e1db12cd3ce49662f1d3fad`で、本部提示の巡回246完了SHAと40桁一致した。先端commit subjectは`Record patrol 246 HQ232 and build227 review`。そのcommitの`codex/returns/core.md`内巡回246節を実読し、P245完了照合、HQ232/Build227のcutoff、11群未取得、CMD1020 BLOCKED、残件の記録を確認した。
+
+### 開始時実測とfetch範囲
+
+開始時`git ls-remote`の出力は次のとおり。観測先端をfetchして確認した。
+
+| ref | 開始時SHA | 読み取り状態 |
+|---|---|---|
+| `codex/core-return` | `59da6c63a4565b2a6e1db12cd3ce49662f1d3fad` | P246完了SHAと一致、本文実読 |
+| `codex/hq-return` | `3e7837043975a24f44f21e6119e17a23775255ea` | HQ P233検証本文の後にref追補あり。本文と追補を区別して実読 |
+| `codex/build-out` | `09d8b07a0be5d8380c89aa0f94e0fa487700204d` | 先端SHAを観測。指示どおり画面本文を開けておらず、P228集約は未読 |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 参照先端を再測定。今回の返却では追加の資料読了を主張しない |
+
+### HQ巡回233検証の反映
+
+HQ先端`3e7837043975a24f44f21e6119e17a23775255ea`はHQ P233検証commit `e7bba3bc1066dc0d2000a4424d963ae845239343`の後続ref追補である。HQ P233本文（`codex/returns/hq.md` blob `5e3d258a53b6884922be4a00bfea0f00aba8d451`）と追補（blob `4dabf506de339bd7e9e15575717ac103d23ba277`）をそれぞれ読んだ。
+
+HQ P233本文はCORE P245 `f420165274bede4df76cf9a68f756290f395df3d`（`codex/returns/core.md` blob `2a146de03f02cb5f89d7ca17bc7aba741e47cb35`）の完了SHA・parent・本文を照合し、返却文書の記載範囲を検証対象としている。併せてBuild P227の5ファイル差分/cutoffと各部門返却を対照し、P210 cutoff表の訂正原典が読了範囲にないこと等を未解消としている。これはGit上の返却・参照の検証であり、Windows原票やprivate receipt、CMD1020解除根拠、job実行結果の独立証明ではない。
+
+HQ P233本文のCORE cutoffはP245までであり、本巡回開始時点のCORE P246 `59da6c63a4565b2a6e1db12cd3ce49662f1d3fad`は対象外。後続ref追補もCORE P245の`f420165...`をSHA-onlyで記録しており、P246本文を検証した記録ではない。したがってP246はHQ未検証として区別する。HQ P234は今回確認したHQ先端に未着・未読。
+
+### 構築P227 cutoffとP228未読
+
+Build P227 `a65782c0b560b42ad43dfa662a136e90640c24ae`の5ファイル差分はP245の実読記録を参照し、COREの収載cutoffはP242 `e449a5daaac86a4fb02a9bbae7e97af0d04918dd`までと確認した。P245/P246はBuild P227 cutoff後で、集約本文の確認対象ではない。P227は文書集約であり、業務原票の取得や実機検証の代わりにはならない。
+
+Build P228については先端SHA `09d8b07a0be5d8380c89aa0f94e0fa487700204d`を実測したが、指定のとおり「Loading chat…」で本文未読として扱う。commit本文、path/blob、巡回番号、集約cutoffの内容は確認していないため、P228の指摘・集約結果を推測して本返却へ反映しない。
+
+### Windows原票11群 — 今回の受入状態
+
+今回の作業入力にWindows実機原票、承認済みprivate受領物、transfer receipt、独立再hashは含まれていない。従って、今回確認した返却/Git資料の範囲では11群すべて未取得。外部の保管先全体に存在しないとは断定しない。必要原本・担当役割・権威source/private取得経路・欠落/不一致時の扱いを1群ずつ維持する。実担当者名、source locator、権限/ACL、private転送承認は証跡未提示のため未確認。
+
+| 群 | 必要な原本 | 担当役割（個人名・割当は未確認） | 権威sourceとprivate取得経路 | 未取得・不一致時の扱い |
+|---:|---|---|---|---|
+| 1 | S01 current version/claim、deployed manifest、manifestが列挙する配備original bytes全件 | S01 deployment owner、manifest/root custodian、Windows operator | 正規deployment/release authorityをread-only確認し、転送許可・ACL確認後にrestricted private handoff | 未取得。bytesごとのSHA-256/size/version/scopeがmanifestに一致するまで保留。公開repoへbytesを置かない。|
+| 2 | canonical `stage0_runs.jsonl`、自然2 cycleのrun IDとUTC境界 | stage0 run/log custodian、canonical log-store admin | 既存canonical log storeからread-only copy/hashとcycle mapをprivate受領 | 未取得。cycle/ID/境界または自然実行の証跡が欠ければ保留。実行を起こして補わない。|
+| 3 | 同じ2 cycleのSystem/Application native `.evtx` | Windows event-log custodian/export authority | 既存event channelからread-only exportし承認済みrestricted routeで受領 | 未取得。`.clixml`は`.evtx`の代替にしない。形式・期間・cycle不一致は保留。|
+| 4 | verify-issues原文、collection JSON、event/Action evidence各原file | diagnostic collector、各evidence source custodian | canonical diagnostic outputと原source custodianから同一run証拠をprivate取得 | 未取得。run/cycle・execution ID/timeと結び付かない証拠は検証不能として保留。|
+| 5 | 同一failure runのqueue data、完全traceback、当時のdeployed source bytes、queue schema | queue/service custodian、deployment/source owner、Windows operator | failure logおよびrelease/source/schema authorityからread-only/private取得 | 未取得。4点が同一run/versionに結び付かない、traceback欠落/切詰め、schema不一致なら保留。|
+| 6 | receiver verifier sourceとdeployed version記録、CMD1020 issuerの拒否execution log | receiver/deployment owner、CMD1020 issuer/verifier custodian | 正規version authorityと既存issuer execution recordからprivate取得 | 未取得。拒否execution ID/timeまたはdeployed identityが欠落・不一致ならBLOCKEDのまま保留。|
+| 7 | CMD1020 rev3 full local SHA-256 report、およびoriginal bytesまたは独立検証可能attestation | Windows operator、hash-report custodian、attestation issuer/trust authority | reportを承認済みprivate routeで受領。原本bytesは転送許可後、attestationは権威issuerから取得 | 未取得。report hashとtarget hashは別。許可済み原本再hashまたは同revision/full-hashを結ぶ独立attestationまでBLOCKED。|
+| 8 | CMD2342 current original bytes、issuer hash/body bytes、byte-boundary例外根拠 | CMD2342 document custodian、issuer/hash-calculation owner | 正規文書authorityおよびissuer計算/execution recordからprivate取得 | 未取得。hash/境界/ID/time根拠が欠落・不一致なら保留し、本文境界を推測しない。|
+| 9 | S01/queue/receiver各current owner-claimとeffective/update UTC | 各system owner-claim register custodian | 権威registerから認可read-only export/status receiptをprivate受領 | 未取得。claim ID/source/effective timeが揃わなければ未取得。実名はprivate recordに限定。|
+| 10 | FLEET source snapshot、aggregate→actual job/process mapping、mappingごとの根拠source | FLEET custodian、既存job administrator、process owner | 権威snapshot・既存inventory/admin sourceからread-only/private取得 | 未取得。snapshot・mapping・根拠sourceを別々にhash/ID/effective time照合。job/processを起動・変更しない。|
+| 11 | per-file manifest、取得UTC、run/cycle・execution ID/time、declared hash/size、独立trust reference | Windows operator/collector、manifest trust-anchor custodian | manifestと対象file一式を承認済みprivate routeで受領 | 未取得。1 file/1 row、hash/size/UTC/ID/trust referenceに欠落や不一致があれば未検証。自己申告だけで合格にしない。|
+
+取得日時・run/cycle・execution ID・hash/sizeの実値は原票未着のため記録なし。群1/7/10はf3fc改訂様式どおり、private bytes・独立attestation・snapshot/mapping/sourceを別個に照合する。CMD1020 `BLOCKED`を維持し、判定変更・PASS格上げなし。個人情報・認証情報・顧客非公開情報・原bytesを公開repoへ入れない。
+
+既存7 jobの全履歴・receipt・settings audit・宛先側受領/適用/拒否・独立重複照合・7日安定証跡、P210 cutoff表の訂正原典は今回も未取得。ジョブ操作なし。
+
+### 境界と未完了事項
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。既存未送信キュー1件には触れていない（Retry・削除・再送・実行なし）。判定変更・PASS格上げなし。モデル・設定・定期jobの変更/新規作成/再有効化なし。
+
+### やりのこしたことは？
+
+- Windows原票11群を担当・権限・private route確認後に受領し、file hash/size/取得UTC/run-cycle/execution IDを照合する。CMD1020の原本/attestation・拒否execution・ACK・保存先・解除根拠が揃うまでBLOCKED維持。
+- 構築P228は先端SHAのみ観測し本文未読。本文/path/blobとCORE cutoffの読了は未実施。
+- CORE P246はHQ P233（P245まで）・Build P227（P242まで）の文書cutoff後で、独立検証・集約の対象確認が必要。
+- P226完了本文とSHAの対応を示す一次根拠、P210 cutoff表の訂正commitまたは独立時刻原典。
+- 既存7 jobの全履歴・receipt・監査・宛先側照合・独立重複照合・7日安定証跡。
+- 部門個別業務原票、owner/claim/receipt、B51–100元レーン、商業tracker/custodian/公式照合日原票。
