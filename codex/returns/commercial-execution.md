@@ -2077,3 +2077,27 @@ HQ195節の開始cutoffはHQ194 `8bd6316…`、構築195 `d18cc10…`、商業P2
 ### push前の後着ref観測
 
 push前の`git ls-remote --heads origin`ではHQが開始時`3667adaf9021bde4c501ed3929877ee3d0011b6f`から`fd45dd3ccbbc12eb152fdbc879c0d4c1753b7764`へ進んでいた。SHAのみの観測でfetch・本文未読。巡回番号や内容を推定せず、今回のcutoffへ含めない。build-outはP196 `6057251bfac738be738d2e29f57a74d48887573d`のまま。
+
+## 巡回203 — HQ196・構築197 cutoffの反映
+
+### 開始時実測と読了範囲
+
+開始時`git ls-remote --heads origin`実測後、全branchをfetchした。最初のfetchは`error: RPC failed; HTTP 503 curl 22 The requested URL returned error: 503`および`fatal: expected flush after ref listing`で失敗。直後の再試行は成功し、refを取得した。重要先端はHQ196 `fd45dd3ccbbc12eb152fdbc879c0d4c1753b7764`、構築197 `2e970b32472238fb562f5155d758c03d20aa2c2b`、商業P202 `8d439e780c7dcd42f93ce42fc6b6369583b79533`。HQ本文`codex/returns/hq.md` blob `c973aed3ebfd0580a2b819d4ce0fac455e0d4cd1`のP196節、構築`codex/returns/build-out/FINAL-v2.md` blob `919dacb05cedee41efc3d02886400202552febf8`のP197節を実読した。
+
+HQ196と構築P197のcutoff表はいずれも商業P201 `bae8dbedc29df1a5882f4fbb3c8eeb615383a39c`を対象に含む。両者の文書照合はtrackerの業務原票・ACL・現担当割当を独立取得したものではない。今回のP202 `8d439e7…`は両cutoffより後であり、HQ未検証・構築未集約。構築198は開始時の実測先端・取得treeになく、未着・未読。
+
+開始時の事業16–50 refは`1ee7dc741cf58e554a22594fb9c59424d7f9f6ba`。commit/refとして観測したが、本部報告では12:12時点もWorking表示が残り完了時刻不確定。完了をこのSHAのみで認定しない。構築P197 cutoffは1ee7の先行tip `8c27983bb5ebd91228216a9e7e4e472bda01f277`を記載しており、新しい報告分を集約済みとはしない。
+
+### 自部門P202と未取得3項目
+
+開始時の自部門P202三文書を実読した: `codex/returns/commercial-execution.md` blob `3905899de39c2a21cd1ee82171218b964d06ef85`、`codex/returns/commercial-owner-handoff.md` blob `7709b4bcc07a4f5eefc43f76192a82f856a412ef`、`divisions/commercial-execution.md` blob `4e4b440f45a03c0a6cbe2a3b2c67e1c44865fce0`。正規tracker/custodian、実担当者、公式最新照合日は引き続き未取得。
+
+| 項目 | 必要な原票 | 持ち主の役割 | 次に試すread-only取得経路 |
+|---|---|---|---|
+| 正規tracker・custodian | 本部責任/ACL台帳の根拠原行、正式tracker登録（ID・locator・対象tab/field/log）、閲覧権限根拠 | 責任/ACL台帳管理者、tracker登録管理者 | 台帳の原行でcustodian役割を確認し、登録台帳locatorとACL根拠をread-only照合する。未取得。|
+| 実担当者 | 対象範囲・適用期間付き現行割当原行、変更履歴、根拠locator | 責任表管理者、または原票で確認されたcustodian | 責任表の現行行・有効期間・変更履歴をread-onlyで取得する。未取得。|
+| 公式最新照合日 | 正規trackerのdate fieldまたは公式照合log原記録（locator・値・timezone・field定義） | 確定trackerの該当field/log閲覧権限者 | tracker本体と公式logをread-only取得し、本部が値・定義・timezoneを照合する。未取得。|
+
+案件値・個人名・tracker識別子・日付は推測で補わない。照会文は送信しない。STOP/HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし、定期job変更・新設・再有効化・実行・再送なし。
+
+**やりのこしたことは？** 3項目の原票取得と本部照合、構築198の到着後実読・P202収載確認、HQ後続検証の到着後実読、B16 `1ee7dc…`作業の完了時刻と実画面完了証跡の確認。

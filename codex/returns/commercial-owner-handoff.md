@@ -1109,3 +1109,11 @@ push前のref再測定ではbuild-outが`d18cc109b3bf7882054fc112b0d32a6b49eb0d6
 
 **やりのこしたことは？** 3項目の原票取得と本部照合、構築P197およびHQ後続検証の後着確認。
 push前にHQ `fd45dd3ccbbc12eb152fdbc879c0d4c1753b7764`への前進をSHAのみ観測した。未fetch・未読の後着refとして今回cutoffから除外する。
+
+## 巡回203 — HQ/構築cutoff更新
+
+開始時実測・fetch再試行後の先端: HQ196 `fd45dd3ccbbc12eb152fdbc879c0d4c1753b7764`（hq.md blob `c973aed3ebfd0580a2b819d4ce0fac455e0d4cd1`）、構築197 `2e970b32472238fb562f5155d758c03d20aa2c2b`（FINAL-v2 blob `919dacb05cedee41efc3d02886400202552febf8`）、商業P202 `8d439e780c7dcd42f93ce42fc6b6369583b79533`。最初のfetchはHTTP 503で失敗し、直後のfetch再試行は成功。HQ196と構築P197は商業P201 `bae8dbe…`までを対象に含み、P202は後続。構築198は未着・未読。
+
+事業16–50 ref `1ee7dc741cf58e554a22594fb9c59424d7f9f6ba`は存在するが、画面のWorking表示が残ったとの本部報告があり完了時刻未確定。完了とは認定しない。正規tracker/custodian、実担当者、公式照合日は未取得。必要原票・持ち主役割・取得経路は主返却の巡回203節に記録。STOP/HOLD50維持、照会文送信なし。
+
+**やりのこしたことは？** 3項目の原票取得と本部照合、構築198とHQ後続検証の実読、B16返却の完了証跡確認。
