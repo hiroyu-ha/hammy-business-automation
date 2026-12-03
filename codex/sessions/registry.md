@@ -2061,3 +2061,5 @@ HQ先端はP201のままでHQ202は未着・未読。B1のls-remote後にfetch�
 本部送信時点の「商業P211・CORE P212実行中」は開始時のGit実測cutoffでは既に新tipとして公開され本文を読めたため、未着扱いから実読扱いに訂正。B51–100はdce299…から前進せず新返却未着。HQ202検証cutoffを越えた返却をHQ検証済みと表示しない。
 
 HQ/部門資料は文書参照と自己報告の記録。現claim、個別原票、Windows原票11群、job receipt/settings audit/重複照合、商業tracker最新照合日、7日安定、clarify項目4訂正commitは引き続き未取得。checklist 02/19=PASS・他18項目本体どおり。判定変更なし。STOP/HOLD50維持。
+
+読了後14:36 JSTの再`ls-remote`でHQ `9e1d2efeaf6219058c7009c0bd8e7f3fdf6ca7c0`、事業1–15 `88e1421a51d80ebbf12642fd0f5f4a6f4d742a9b`、事業16–50 `2c206c449bfb08fc1dfaf232c920c1ce3317afab`をSHA-onlyで観測。いずれも今回の実読cutoff後で未fetch/未読、今回集約外。巡回番号・本文・HQ検証状態は推定しない。その他の対象tipは不変。巡回205本体集約commitは`f099828c693d1b37b2ea0b5a67289c1f948389f6`。

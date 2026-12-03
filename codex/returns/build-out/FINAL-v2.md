@@ -3117,3 +3117,7 @@ registry、jobs-dossier、stability-ledger、checklist proposalを本巡回で�
 ### 継続未取得
 
 現claimと個別原票（B04/B06、B20/B35/B44/B41/B45、B73および他の該当事業）、Windows原票11群、CMD1020のACK/保存先検索証拠、既存7 jobのreceipt/settings audit/宛先照合・独立重複照合、商業tracker名・所在・最新照合日の原票、7日連続安定、clarify項目4の訂正commitと全branch/tip原票、後継HQの受入は未取得。必要な取得元は各正規台帳/実機custodian、Automation管理画面とrecipient権威ログ、商業tracker管理者、clarify作成者とprivate repo custodian、後継HQの受入記録。未取得は推測で補わない。STOP/HOLD50維持。対外送信・応募・投稿・納品なし。
+
+### 読了後ref再測定（2026-12-03 14:36 JST、SHA-only）
+
+push後の`git ls-remote --heads origin`で全対象先端を再測定。HQは`9e1d2efeaf6219058c7009c0bd8e7f3fdf6ca7c0`、事業1–15は`88e1421a51d80ebbf12642fd0f5f4a6f4d742a9b`、事業16–50は`2c206c449bfb08fc1dfaf232c920c1ce3317afab`へ、今回読了cutoff後に前進していた。本文を取得・読了していないため、巡回番号・内容・HQ検証状態は記録せず、今回集約には含めない。B51–100 `dce299…`、商業`5c725…`、CORE`0b15…`、clarify、featは不変。build-outのpush先端は`f099828c693d1b37b2ea0b5a67289c1f948389f6`。
