@@ -3882,3 +3882,39 @@ HQ P211・構築P213の読了後に全headsを再測定した。HQはP211 `b340e
 - P210 FINAL-v2 cutoff表の訂正commitまたはcutoff差を明示する説明記録。
 - job全履歴・delivery receipt・settings audit・宛先側受領/適用/拒否・重複照合、独立7日安定証跡。
 - 各部門の業務原票・現行owner/claim、B51元レーン、商業trackerの正規情報と公式最新照合日、clarify項目4訂正・全branch inventory、後継HQ受入。
+
+## 巡回223 — HQ P212・構築P214/215到着確認（2026-12-03 JST）
+
+### 巡回222完了本文と先端SHAの照合
+
+巡回222の完了本文は、HQ P211・構築P213を実読し、原票11群未取得、CMD1020 `BLOCKED`維持、STOP/HOLD50維持、判定変更なし、返却をpushした新先端`40bee2b98a2130d355cbe3ddc81896aac0443182`と報告している。今回開始時のremote先端は同SHA、fetch後のlocal `HEAD`も同SHA、subjectは`Record patrol 222 HQ and build review`。従って完了本文とGit先端は一致し、返却pushを確認した。
+
+### 開始時実測・fetch・identity
+
+開始時に`git ls-remote --heads origin`で全headsを再測定し、その測定cutoffから`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`を実行、成功した。開始時refs: build-out `4a24cbb2dc69e5e60947ff65e42b0f90571e37e4`、B1–15 `17c7fdaf20ad97594cf8d4dacc19a0f83fdcec3b`、B16–50 `7c1688c2bd8e2ba72d753afe755b1ae7dae64dde`、B51–100代替 `bf06de7697605dad273ec9b1fe01fa9eb93ae9eb`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、commercial `4a55322ddbea4979849f533b3f5a3eacd7dc9bca`、CORE `40bee2b98a2130d355cbe3ddc81896aac0443182`、HQ `a76208d6e628b71cd451126d5769645b4ae0407b`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、main `a1644a1d8de6782ea75cea07f8a26602598bc80d`。repo-local git identityを`LPアトリエハマ <lpatorieham@gmail.com>`に設定し、最初の今回commit前の`git log -1`でauthor/committerを確認した。
+
+### HQ P212検証の実読
+
+開始時HQ先端はP212 `a76208d6e628b71cd451126d5769645b4ae0407b`（parent P211 `b340ec67229c37217fd76cc9227791a4d1106a2b`、subject `Record patrol 212 independent verification`）。`codex/returns/hq.md` blob `73f1e64c95e6e8fbe3968a9a6b7d7ba7bbb16b0e`のP212追補を実読した。HQ P212は構築P213と後着部門返却のGit文書/path/blobを照合しており、P210 FINAL-v2のcutoff表の不一致は未解消として維持する。CORE P218のP209 source訂正は文書ref/path/blob上で一致する旨を確認している。HQ P212の検証も業務原票、Windows実機原票、配信receiptの独立確認ではない。
+
+### 構築P214/215の到着状況
+
+開始時のbuild-out先端はP213 `4a24cbb2dc69e5e60947ff65e42b0f90571e37e4`。P213の5資料は前巡回で読了済みで、P213はHQ P209/P210と部門cutoffを扱い、P210不一致を未解消としていた。今回のHQ P212読了後の再`ls-remote`・fetchでもbuild-outはP213のまま。構築P214/P215は開始時・読了後とも未着・未読として記録し、内容・cutoffを推測しない。HQ P212は開始時未着と伝達された後に実測済みの到着分として読了した。
+
+### Windows原票11群・CMD1020の受入照合
+
+HQ P212にもWindows原票11群の実原本bytes、承認済みprivate受領、custodian/ACL、manifest/hash、取得日時、run/cycle、execution ID、snapshot/mappingの新しい証跡はない。11群は未取得。到着したらprivate経路/受領権限とcustodianを確認し、原本bytesのSHA-256とsizeを再計算してmanifestに照合し、日時・run/cycle・execution ID・snapshot/mappingを権威sourceに照合する。不足・不一致・照合不能は未検証として保留する。個人情報・認証情報・顧客非公開情報・原票bytesは公開repoへ入れない。CMD1020 `BLOCKED`維持。STOP/HOLD50維持、判定変更・PASS格上げなし。既存の未送信キューには触れていない。対外送信・job操作なし。
+
+### 読了後の先端・未取得
+
+HQ P212読了後の再測定でHQはP212 `a76208d6e628b71cd451126d5769645b4ae0407b`、build-outはP213 `4a24cbb2dc69e5e60947ff65e42b0f90571e37e4`のまま。HQ P213、構築P214/P215は未着・未読。B51–100代替が開始値`bf06de7697605dad273ec9b1fe01fa9eb93ae9eb`から`91e278a23b42ae277b12d2c29e8d22a305f1f322`へ進んだためSHA-only後着として観測。本文は読んでおらず、今回の対象外・未検証として区別する。
+
+### やりのこしたことは？
+
+- 構築P214/P215およびHQ P213は未着・未読。到着後にcutoffを再測定し実読する。
+- Windows原票11群の原本bytes、承認済みprivate受領・custodian/権限、manifest/hash、取得/受領UTC、run/cycle、execution ID、snapshot/mappingの権威source照合（全群未取得）。
+- CMD1020関連原票、全ACK、全保存先検索、解除根拠（BLOCKED維持）。
+- P210 FINAL-v2 cutoff表の訂正commitまたは差異を明示する説明記録。
+- job全履歴・delivery receipt・settings audit・recipient側受領/適用/拒否・重複照合、独立7日安定証跡。
+- 各部門の業務原票・現行owner/claim、B51元レーン、商業trackerの正規情報と公式最新照合日、clarify項目4訂正・全branch inventory、後継HQ受入。
+- B51–100代替の後着SHA `91e278a23b42ae277b12d2c29e8d22a305f1f322` の本文確認（SHA-only観測）。
