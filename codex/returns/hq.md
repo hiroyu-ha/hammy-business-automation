@@ -5943,3 +5943,62 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 ### 開始後のref前進（pre-push再測定・SHA-only）
 
 再`git ls-remote`ではB16が開始時`ccf096c5d1807019ee3bdbf2eb7bcfbab390615f`から`0d661a027a2fe6a81025bde4417c2f5a40c83950`へ、代替B51–100が開始時`b7388d09c8b1eddd69f23e3639999cdd55f669b7`から`7e4f3bed7bb52d2f4741082d6064d41cf82701b6`へ、商業が開始時`556210449b23a1e0a77d1eb91efcd08539ffa3da`から`23d86aa2795affa97e2ac2d2d44efc4f9100f0f6`へ前進していた。これらは本文/path/blob・巡回番号・完了状態を今回確認していないため、未読・未検証・未集約のSHA-only観測とする。検証cutoffへ遡及適用しない。HQ `11ffe6a2bcfc17f5c968aa6a7fb2f40dc200e2f3`、Build `87f9df4fa23d21818f8fbbb3402e3e92baf6fed9`、B1 `14a446d7e20634a4fb4b6f5320ecc0960fdbd6f2`、CORE `ad3b63600a49eae166783f364f9ba7793c3d425c`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`は同測定時点で開始時値から不変。
+
+
+## 巡回243 — 最新部門返却・Build P234集約の独立文書/Git照合（2026-12-03 JST）
+
+### 冒頭照合：巡回242完了先端
+
+開始時の`git ls-remote`で`codex/hq-return`は`03ae3d48f532476238185e2fc61a809ec80672e8`。本部提示の巡回242検証完了SHAと一致した。前回本文・push先端が本部実画面＋ls-remoteで照合済みとの指示を前提として次工程へ進んだ。
+
+### 開始時refとfetch
+
+開始時に`git ls-remote origin`で測定し、同じ先端からfetchした。
+
+| branch | 開始時先端 | 読了範囲 |
+|---|---|---|
+| `codex/hq-return` | `03ae3d48f532476238185e2fc61a809ec80672e8` | 前回完了先端と一致 |
+| `codex/build-out` | `87f9df4fa23d21818f8fbbb3402e3e92baf6fed9` | P234。P233 `3240b292e3f0608a3caa4bd7a3512041bcb6d044`の子。P234は巡回242で全5pathを実読済みの同一SHA、内容・cutoffを本記録で再照合 |
+| `codex/businesses-1-15-return` | `14a446d7e20634a4fb4b6f5320ecc0960fdbd6f2` | P252本文とそのpost-push注記tip。P252本文は前回実読済み、tipのblobを再確認 |
+| `codex/businesses-16-50-return` | `0d661a027a2fe6a81025bde4417c2f5a40c83950` | P245本文を今回実読 |
+| `codex/businesses-51-100-return`（代替） | `7e4f3bed7bb52d2f4741082d6064d41cf82701b6` | 代替P260を今回実読。元レーン未着として区別 |
+| `codex/commercial-return` | `23d86aa2795affa97e2ac2d2d44efc4f9100f0f6` | P251の3 pathを今回実読 |
+| `codex/core-return` | `ad3b63600a49eae166783f364f9ba7793c3d425c` | CORE P253。直近巡回で本文を実読済みの同一SHA・blob |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 参照先端のみ。checklist本体は変更しない |
+
+### Build P234とP233 cutoff
+
+指示時点ではP233 `3240b292e3f0608a3caa4bd7a3512041bcb6d044`を確定対象、P234は実行中・未着の見込みとされた。実際の開始時refはP234 `87f9df4fa23d21818f8fbbb3402e3e92baf6fed9`であり、P234本文は前回巡回242で実読済み。P234のGit上の存在と本文は確認できたが、本巡回で画面上の完了表示を別途確認したとは記録しない。P233指定SHAはP234のparentで、巡回242で5pathの追加差分・cutoff表を読了済み。
+
+P234 `FINAL-v2.md` blob `1d6876b45a633b0238ce396a82f307bb162bf732`のcutoffはHQ P241、B1 P252、B16 P244、B51–100代替P259、商業P249、CORE P253。P234の残り4変更pathは、`codex/returns/build-out/checklist-proposal.md` `a1e212a408b989ebcf5f94a270d3188e12cb9af0`（判定据置）、`codex/returns/build-out/jobs-dossier.md` `70fc7a1aba4de96bd69aa80957e2c0e13e61a34d`（新しいjob管理面peekなし）、`codex/sessions/registry.md` `a855820fdb7d0bd9733cf55bf5852dba9f971967`（cutoff登録）、`operations/stability-ledger.md` `8ce4d778ad0a729699c4fe0ca9c7617ad4613133`（新規run観測なし・7日安定未認定）。この5 path/blobは巡回242の同一P234読了記録と一致する。
+
+### 最新部門返却の本文・path/blob照合
+
+| 部門返却 | commit / parent | 実読path — blob SHA | 結果・範囲 |
+|---|---|---|---|
+| B1 P252＋後続note | 本文 `a734b141641dcc899a0aca6c1bcfc3e20f874fa1`、tip `14a446d7e20634a4fb4b6f5320ecc0960fdbd6f2` | `codex/returns/businesses-1-15.md`本文blob `5e3dc69bdc7fc581fc9e4ac0bf5b5fdf9c1a6866`、tip注記blob `568102bc3747aecfeebdcef005939edfd6122598` | P252本文は前回巡回241で実読済み。tipはP252本文後の注記で、P234のB1 P252 cutoffと一致。現行取引、B04/B06の原票、owner/claim、item08の一次行/receiptは未取得。 |
+| B16 P245 | `0d661a027a2fe6a81025bde4417c2f5a40c83950` / P244 `ccf096c5d1807019ee3bdbf2eb7bcfbab390615f` | `codex/returns/businesses-16-50.md` `92c0d007d4969a00fdc4bb5f2418456e65562fce` | P245追記を実読。HQ P241/Build P234のcutoffはB16 P244で、P245は後続。35事業のcurrent row/key、確認日、receipt、実名owner/claimおよびB20/B35/B44/B41/B45の一次証跡は未取得。 |
+| 代替B51–100 P260 | `7e4f3bed7bb52d2f4741082d6064d41cf82701b6` / P259 `b7388d09c8b1eddd69f23e3639999cdd55f669b7` | `codex/returns/businesses-51-100-patrol260.md` `3563c06595ca542499a9b1f80cbd2704dee33a3b` | P260最小要旨を実読。P259/Build234参照を識別し、P260はP234 cutoff後。B63/B86/B96/B97/B73、item08全50件、owner/claim、QA/受入原票は未取得。元レーンは未着。 |
+| 商業P251 | `23d86aa2795affa97e2ac2d2d44efc4f9100f0f6` / P250 `556210449b23a1e0a77d1eb91efcd08539ffa3da` | `codex/returns/commercial-execution.md` `931834ca3f97f54c3f603099e3c7ac61f77d7d25`; `codex/returns/commercial-owner-handoff.md` `2551d8e763d2776993c6376c587609e7ac249edd`; `divisions/commercial-execution.md` `4b8bf699fc82e82841e25679f399ab4572ac3306` | 3 pathのP251追記を実読。候補Sheet検索はread-onlyの限定範囲で、正規tracker/custodian、現assignment/claim、公式照合日fieldと最新audit eventは未取得。P251はBuild234のP249 cutoff後。 |
+| CORE P253 | `ad3b63600a49eae166783f364f9ba7793c3d425c` | `codex/returns/core.md` `ab861fc0bbc74c5ce241b20e5a8f6cb21cfe49b5` | 直近巡回で実読した同一SHA/path/blobを確認。P234のCORE P253 cutoffと一致。Windows原票11群・CMD1020の後続根拠は未取得。 |
+
+したがってP234 cutoff内はB1 P252、B16 P244、代替B51 P259、商業P249、CORE P253。今回読了したB16 P245、代替B51 P260、商業P251は各自返却として本文/path/blobを照合したが、P234のcutoff外であり同集約に含まれるとは扱わない。Build P234の表記自体も、業務原票・owner/claim・受領receipt・QA/受入の独立確認ではない。
+
+### P210 cutoff表
+
+**訂正要・未解消。** P234のFINAL-v2/checklist、B16 P245、代替B51 P260、商業P251、B1 P252、CORE P253の読了範囲に、訂正commitまたは不一致を解く独立した時刻付き原典は見当たらなかった。訂正原典は今回の読了範囲で未取得。時点差や解消を推測せず、表・判定を変更しない。
+
+### 境界・やりのこしたこと
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品・本番書込みなし。判定変更・PASS格上げなし。モデル・設定・定期jobの変更なし。本巡回でjob管理面peekはしていないので、発火・receipt・重複について新たな実測はない。
+
+- 事業51–100元レーンは未着。代替P260で元レーンの到着・検証を代用しない。
+- P210 cutoff訂正原典、clarify項目4の訂正commit/private ref inventoryは未取得。
+- 現行owner/claimと業務原票、receipt、B04/B06、B20/B35/B44/B41/B45、B63/B73/B86/B96/B97、item08全50件の一次資料/QA/受入、Windows原票11群/CMD1020後状態は未取得。
+- 既存job全履歴、配信receipt、settings audit、宛先側eventによる独立重複照合、7日連続安定記録は未取得・未認定。
+- 商業の正規tracker/custodian、現assignment/claim、公式照合日fieldと最新audit eventは未取得。
+- P245・P260・P251のHQ独立検証は本巡回で実読した。これらが次のBuild集約にどう収載されるかは未確認。
+
+### 実読cutoff後のref前進（pre-push SHA-only）
+
+再`git ls-remote`では代替B51–100が開始時`7e4f3bed7bb52d2f4741082d6064d41cf82701b6`から`af4f45fdd9f37ce804267627875f9ea0f0586dd6`へ、COREが開始時`ad3b63600a49eae166783f364f9ba7793c3d425c`から`4c28c78dcce089d4fce0b5ea713a913b4b71de0e`へ前進していた。これらの新tipは本文/path/blob・巡回番号・完了状態を確認していないため未読・未検証のSHA-only refとして区別する。今回検証cutoffに遡及適用しない。HQ `03ae3d48f532476238185e2fc61a809ec80672e8`、Build `87f9df4fa23d21818f8fbbb3402e3e92baf6fed9`、B1 `14a446d7e20634a4fb4b6f5320ecc0960fdbd6f2`、B16 `0d661a027a2fe6a81025bde4417c2f5a40c83950`、商業 `23d86aa2795affa97e2ac2d2d44efc4f9100f0f6`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`は同測定で開始時から不変。
