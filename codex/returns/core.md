@@ -3550,3 +3550,59 @@ CMD1020 `BLOCKED`維持。STOP/HOLD50維持。判定変更・PASS格上げなし
 - CMD1020の原本・全ACK・全保存先検索および解除根拠（`BLOCKED`維持）。
 - job全run履歴、receipt、settings audit、宛先側受領/適用/拒否、独立重複照合、7日連続安定証跡。
 - 構築208集約は開始時・読了後とも未着・未読。今回のCORE P215はHQ205/構築207のP214 cutoff後。
+
+## 巡回216 — HQ206・構築208実読反映、構築209未着区分、受入照合継続（2026-12-03 JST）
+
+### 開始時ref測定・fetch
+
+開始時に`git ls-remote --heads origin`で全branchを測定し、直後に`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`を実行。fetch成功。開始時cutoff:
+
+| branch | SHA |
+|---|---|
+| `codex/build-out` | `cb27031ad8cd11399a30aee2e4528e4a4b1f31dc` |
+| `codex/businesses-1-15-return` | `b03b3e8d46a98ecaed103becd49233607d1843b0` |
+| `codex/businesses-16-50-return` | `768058e8de1c674e4bbd76bfbf83dd9212f9573b` |
+| `codex/businesses-51-100-return` | `33909270f5fb7efe195e0ce85cfc267cf49408e4` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `codex/commercial-return` | `8d4ffc47e3a141e1a24e3e6a36d92d3f9c67b185` |
+| `codex/core-return` | `2e8d9c1bd28277d5d1b32a748fed77d7bfff3869` |
+| `codex/hq-return` | `ec1ed52ee7b4084db1d0c347f9326787810f484f` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+
+repo-local Git identityを`LPアトリエハマ <lpatorieham@gmail.com>`に設定。最初の新規commit前に`git log -1`で直前commitのauthor/committerを確認し、両方とも同identityだった。
+
+### HQ巡回206検証の実読
+
+`codex/hq-return@ec1ed52ee7b4084db1d0c347f9326787810f484f`（subject `Record patrol 206 independent verification`）の`codex/returns/hq.md` blob `c3a08d278139d39d28e98e6ce6a1d088086fe28e`にある巡回206節と追加diffを実読した。HQ206はP205検証および各source cutoffを記録し、業務原票・売上/取引・recipient受領の独立検証とは区別している。CORE P214に関する記録はHQ206本文のcutoff/ref表に含まれるため、今回のCORE P216返却はその後続でHQ206検証済みとは扱わない。
+
+### 構築巡回208集約の実読
+
+開始時build-out tip `cb27031ad8cd11399a30aee2e4528e4a4b1f31dc`（subject `Aggregate patrol 208 source returns`、parent `c7f3a2864b2800489b83e2bdf0cd1b93b6dc5e23`）の巡回208差分5資料を実読した。
+
+| path | blob SHA | 実読範囲 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `0c4d38564256b7363b030b13a8aac677e983eae7` | 巡回208 cutoff・HQ205とP207の時点区分・部門別cutoff・未取得。CORE P214をcutoffとしておりP216は後続。|
+| `codex/returns/build-out/checklist-proposal.md` | `80d245fcd6786521c45902d24433dcc250d449f9` | 基準本体同期。項目08 Not retrieved、判定変更なし。|
+| `codex/returns/build-out/jobs-dossier.md` | `f7d4234d4562996504cadaefbddcb0383197bfa2` | 既存7 IDのP208時点read-only peek。run metadataは記録されるがdelivery statusはunknown、receipt/設定監査/宛先側照合は未取得。今回のlive確認ではない。|
+| `codex/sessions/registry.md` | `6510947a8d4148f982ca146af300898e97590a80` | P208 cutoffおよびsource返却登録。|
+| `operations/stability-ledger.md` | `fb86b89404f1e1dc24c5c207fd36a364831ca359` | 単日観測の記録。7日連続安定の証明ではない。|
+
+構築208のcutoff表は開始時に測定したB1–15 P212、B16–50 P212、B51–100代替P212、商業P214、CORE P214を含む。返却文書を集約cutoffに含むことは、業務原票の真正性・実行完了・売上・配信成功を確認した意味ではない。チェックリスト項目08はNot retrievedのまま、判定変更・PASS格上げなし。
+
+### 構築巡回209の到着確認
+
+開始時に測定したbuild-out tipはP208 `cb27031ad8cd11399a30aee2e4528e4a4b1f31dc`で、fetch後も同じだった。実読後の`git ls-remote`再測定でもbuild-outは`cb27031ad8cd11399a30aee2e4528e4a4b1f31dc`のまま。したがって構築209は今回の開始cutoffおよび読了後測定で未着・未読として記録し、内容・cutoffを推測しない。
+
+### Windows原票11群の受入照合
+
+今回実読したHQ206・構築208に、新しいWindows実機原票bytes、11群別manifest/hash、取得・受領UTC、run/cycle、execution ID、custodian/権限/private転送承認の独立証跡はない。11群は未取得のまま。到着時は承認済みprivate経路とcustodian/ACLを確認し、保全した原本bytesのSHA-256とsizeを再計算してmanifestと照合する。取得/受領UTC、run/cycle、execution ID、source/revision/effective time、snapshot/mappingを権威sourceと一件ずつ照合し、不足・不一致・照合不能は未検証のまま保留する。原票・個人情報・認証情報・顧客非公開情報は公開repoへ入れない。
+
+CMD1020 `BLOCKED`維持。STOP/HOLD50維持。判定変更・PASS格上げなし。既存の未送信キュープレビューには触れていない。job変更・新設・再有効化・実行・再送、対外送信・応募・投稿・納品なし。
+
+### やりのこしたことは？
+
+- Windows原票11群の実原本、custodian/権限/private転送承認、各manifest/hash、取得・受領UTC、run/cycle、execution IDおよびsnapshot/mappingの権威source照合証跡（全11群未取得）。
+- CMD1020の原本・全ACK・全保存先検索および解除判断根拠（`BLOCKED`維持）。
+- job全run履歴、receipt、settings audit、宛先側受領/適用/拒否、独立重複照合、7日連続安定の独立証跡。
+- 構築209は開始cutoff・読了後のいずれも未着・未読。今回のCORE P216はHQ206および構築208のCORE P214 cutoff後。
