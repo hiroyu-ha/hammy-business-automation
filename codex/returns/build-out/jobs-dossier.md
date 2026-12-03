@@ -779,3 +779,23 @@ HQ P179とB51 P183の後着本文にも7 jobのreceipt・全run history・settin
 初回cutoff後着のB1 P184/B16 P185/商業P186/CORE P186の本文も読了したが、既存jobについてrun ID・receipt・宛先のpayload/冪等キー照合結果の新しい独立証跡は含まれない。前記09:23 JST read-only peekを当日管理面の最新記録として維持し、deliveryは7件ともunknown、重複未確認。
 
 HQ P181 `2e2945d1a56c5f7f75b8c6684fe9d8d5f9cedb0a` / blob `a1e75d49ea3b56f3c56009a88fc8e2d29a0aeaeb`の後着検証節を実読した。job管理面の新しいrun/receipt/auditや宛先側重複の原票は記録されていない。巡回184 peekの7 ID・最新run記録およびdelivery unknownは維持。
+
+## 2026-12-03 JST read-only peek再確認（巡回185）
+
+観測時刻は概ね `09:36 JST`。既存7 job IDを個別peekし、状態・latest run/result metadataを再取得。どのjobも変更・新設・再有効化・手動実行・再送なし。記録上のcompleted/failure=falseはdeliveryや業務成果を証明しない。
+
+|Job ID|状態/次回JST|latest run ID・予定/開始/完了JST|result metadata / delivery|
+|---|---|---|---|
+|`6b05b6f47cb88191b5a3e4d7b7536156`|active/enabled、12/03 15:00|`e7892fc4-a278-8329-86b2-435a2a1562e3`、09:00 / 08:59:49 / 09:04:35|completed, failure=false / unknown|
+|`6b05b6cd1e708191a9afb52a252cdfbe`|active/enabled、12/03 10:09:49|`22fec970-d2c4-8331-9dba-23b0c62c706a`、09:09:49 / 09:13:22 / 09:16:48|completed, failure=false / unknown|
+|`6b0637c0d84c81918b39426079e2bdbe`|finished/disabled、次回なし|`5159a553-8018-8332-a65a-06faa58a1a75`、11/30 23:00 / 23:01:48 / 23:07:57|completed, failure=false / unknown|
+|`6b0613a89ce081918c5eafe9357893c6`|active/enabled、12/03 15:30|`e962b313-4790-8332-9d5d-b43afea1a225`、09:30 / 09:30:32 / 09:35:10|completed, failure=false / unknown|
+|`Automation_ef584e3760788191bc70294b263500b4`|active/enabled、12/04 08:00|`83e1c0da-3b30-8323-96d5-9457fea27f4b`、12/03 08:00 / 07:59:31 / 08:04:05|completed, failure=false / unknown|
+|`6b05ba93e590819189c44d2e0b766710`|active/enabled、12/03 15:00|`86438cd9-be54-8323-b25b-3d9f3372198d`、09:00 / 08:58:01 / 09:00:23|completed, failure=false / unknown|
+|`6b05900f418481918dd2d08bec65ef5a`|active/enabled、12/03 09:45|`fd5fb0ed-d124-8323-a6f9-b62577189f1c`、08:45 / 08:46:58 / 08:50:32|completed, failure=false / unknown|
+
+全7件でlatest resultとlast runのIDは一致し、delivery statusはunknown。run本文の業務検収、receipt、宛先適用/拒否、settings audit、全履歴は未取得。payload識別子/冪等キーと宛先ログの独立比較がなく、重複は未確認。閉じるには7 IDの個別run-history・delivery/receipt・settings auditと宛先側payload/冪等キー・受領/適用ログが必要。
+
+今回読んだ部門返却・HQ P181にも7 jobの配信receiptや重複独立照合結果はない。metadata以外から推定せず、未取得を維持する。
+
+最終ref測定で部門/HQ branch先端の更新を観測したが、新tip本文は未読・今回未収載。Git refの更新はjob発火、delivery、結果回収の証跡ではなく、7 IDのpeek記録に影響を与えない。

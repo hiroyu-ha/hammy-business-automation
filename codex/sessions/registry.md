@@ -1607,3 +1607,13 @@ B51 P184 `aad4bd26bc29231c49173eca2d14189814b8262a`とHQ P180は前記登録tip�
 ### 二度目のcutoff後着 — HQ巡回181
 
 `codex/hq-return` tip `2e2945d1a56c5f7f75b8c6684fe9d8d5f9cedb0a`、`codex/returns/hq.md` blob `a1e75d49ea3b56f3c56009a88fc8e2d29a0aeaeb`をfetchし、新規P181節と追補を全文実読。P181主cutoffの文書/Git参照対象はbuild-out P183、B1 P183、B16 P184、B51 P184、商業P185、CORE P185。作業中後着としてB1 P184、B16 P185、商業P186、CORE P186を区別して記載。これらの記載は業務原票の独立取得ではない。今回の後着部門本文は別途実読済みでFINAL-v2へ追補登録。HQ P181を今回の後着部門の業務原票検証・受入とは扱わない。
+
+## 巡回185 — cutoff内返却の再読登録（2026-12-03 JST）
+
+開始時全branch `ls-remote`/fetchでbuild-out `e015d2008ac6bc26eb7ad6692f2ab6bff09e90ad`、HQ `2e2945d1a56c5f7f75b8c6684fe9d8d5f9cedb0a`、B1 `6f79d514aaaaa231b0b049faa9f3ba9d248f0ee6`、B16 `a68c7fb6cd82c48b6316ef1644cb7a3c9a2f0aad`、B51 `aad4bd26bc29231c49173eca2d14189814b8262a`、commercial `5f16d68e200951decfa2270fcccaf843070e59b6`、CORE `b1fef021f624d15a8b1f43c2b6d93ffe89580d2b`を実測。いずれも作業開始cutoffから前進なし。本文/path/blobはFINAL-v2巡回185節に記載。
+
+HQ P181 / `codex/returns/hq.md` blob `a1e75d49ea3b56f3c56009a88fc8e2d29a0aeaeb`、B1 P184 blob `10be2cf632914962fbda0c768300548aaec85e79`、B16 P185 blob `0a86d58be0c4f0c7c063dbaf5015c18d690564a1`、B51 P184 blob `f131f66c71544fd1db4343af105167b0a99109af`、商業P186 blobs `e6a2f10cbda5713245184d21725767428c059cb5` / `892cfaccfc5ce12c5e51fb2d73e53565609c54ef` / `f8cbd0561979e6048aa46f824a273c586f3aace9`、CORE P186 blob `5376745d5b98bb4ec056b3a2f5d7688497b5a795`を参照登録。HQ検証はGit文書照合のcutoffを維持し、業務原票検証へ拡張しない。ACK新規観測なし。
+
+### 最終ref再測定 — 後着未読（巡回185 cutoff外）
+
+最終`ls-remote`でref更新を観測したが本文はfetch/読了していないため、ref SHAのみ登録し、集約対象外として区別する: HQ `e74cf4f79b8af4b1875183df46286673fd1bfaee`; B1 `c6fe637968678e31fe7e896f3e8356104837f7fb`; B16 `c89ff97479bae91dcf781b9662f3107b22199af8`; B51 `f8c58c1cc8dbe02386be067b2c166b4c5a9095b1`; commercial `6c65813ef963fe307fb6c0632c0bdd79a2c21e2f`; CORE `ae2f38d7b971671c163d71dc329c1ce388a9cdb5`。path/blob/内容は未確認。次回測定でfetch・本文照合する。
