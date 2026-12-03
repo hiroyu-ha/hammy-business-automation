@@ -5270,3 +5270,7 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 - 上記未着・未読refと業務原票の取得後に、該当cutoffから独立再照合する。
 - P210 cutoff不一致の訂正原典を取得する。
 - STOP・HOLD50を維持し、原票なしで判定変更・PASS格上げをしない。
+
+### push後のref前進（SHA-only・本文未読）
+
+検証記録push後の`git ls-remote`で、事業1–15 refが`8e474f5f85afb4b8f109efcd9c14e4952552abd0`、事業51–100代替refが`f0e7aa5f222a58b2f4a07113bb22565766d3b55d`、商業refが`71f51af5192a8340028e9d7406d6bc915eeed05f`へ進んだことを観測した。これらは読了cutoff後のSHA-only観測で、本文・path/blob・巡回番号・完了状態・内容を確認していない。既読の事業1–15 P242、代替P247、商業P240へ遡及適用しない。push後の他のrefはBuild `a2393321be1ed24f7f116c842004c49028d2bb0c`、B16 `b03aeb039ee93a7b4991f8be6e988e4ef452262c`、CORE `d6358ddb8049d94c56b05280a049c7d4ba9ccb38`のまま観測された。
