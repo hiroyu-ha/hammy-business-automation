@@ -5394,3 +5394,7 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 - B04/B06、B20/B35/B44/B41/B45など事業別原票、現owner/claim、receiptと受入資料を取得・照合する。
 - 商業の正規tracker/custodian、実担当claim、公式最新照合日原票、Windows原票11群、CMD1020解除根拠、job履歴/receipt/settings audit/宛先側結果/独立重複照合/7日安定記録を確認する。
 - P210 cutoff不一致を解く訂正commitまたは独立した時刻付き原典を取得する。
+
+### push後のref前進（SHA-only・本文未読）
+
+巡回233検証push後の`git ls-remote`で、事業1–15 `4a1c39d0d572c06da106d53fba67b97157b2fd8b`、事業16–50 `7454dab0da91d0f787a007b640751a194aafd833`、事業51–100 `6d3a42aeffd3a4bb960a05fd40882cb3946cc1ec`へのref前進を観測した。今回の実読cutoff後のSHA-only観測であり、本文・path/blob・巡回番号・完了状態は未確認。未読・未検証として分け、今回の照合へ遡及適用しない。push後のBuild `a65782c0b560b42ad43dfa662a136e90640c24ae`、商業 `70c9b69085abec468661c747910c6bc4d46b3769`、CORE `f420165274bede4df76cf9a68f756290f395df3d`は不変。
