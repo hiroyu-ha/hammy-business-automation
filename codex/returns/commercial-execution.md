@@ -1975,3 +1975,31 @@ HQ191 `31cdc7a5e1cadd0b7e5b34539551cbd70e419b40`（subject `Record patrol 191 in
 3項目とも未取得。氏名、案件値、tracker識別子、日付を推測で補わない。照会文は下書きのみで送信していない。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信・応募・投稿・納品なし、job変更・新設・再有効化なし。
 
 **やりのこしたことは？** 3項目の原票を各持ち主から取得し本部が照合すること。商業P197に対するHQ独立検証と次回build-out cutoffへの収載確認、構築194到着後の本文実読が残る。
+
+## 巡回199 — HQ192・構築194 cutoffの反映
+
+### 開始時実測と取得範囲
+
+開始時に`git ls-remote --heads origin`で全branchを実測し、全branchをfetchした。開始時の重要refはHQ `af2ea8f87b7ef382c30d7f40a32a022d2ea99834`、build-out `5b915b5928c35b86e3208826c3e01fe46782f1a0`、commercial `aaa5c331af088697b6e4a72d250c3fd1e90e9e68`。本部提示のHQ `31cdc7a5e1cadd0b7e5b34539551cbd70e419b40` は実測時には最新でなく、HQ191を記録した先行commitだった。HQ192は当初refetch後に得た最新commitであり、その`codex/returns/hq.md` blob `49b4c211bc5e9fb7ad0306d387ada7567c9990ec`の巡回192節を実読した。
+
+HQ192節の自己申告cutoff表はHQ `31cdc7…`、商業 `cd72fd872a9940482a195384f8386c38e09e704d`（P197）を対象にし、商業3文書のref/path/blob照合と未取得申告を確認した範囲に限る。最新照合日・正規tracker・実担当者は未取得のままとされ、tracker原票の独立確認ではない。これはHQ192の文書照合内容であり、今回開始時の商業P198 `aaa5c…`をHQが検証したという意味ではない。提示SHA `31cdc7…` と実測HQ192 `af2ea8…` はそれぞれP191 cutoffとP192 commitとして区別する。
+
+### 構築集約と後着
+
+開始時のbuild-out `5b915b5928c35b86e3208826c3e01fe46782f1a0`（P193）の`FINAL-v2.md` blob `41ae69934742a0e75ae0f85405bce3c4d1393a9e`を実読した。主集約表はP192 cutoffのままで、商業P194 `98089f3…`等を記載。P193差分はjob peek・作業後ref記録であり、新しい部門集約表ではない。P194/P195はこの開始時点では未着・未読。
+
+作業中のref再測定とfetchでbuild-outが`2a61e67e15e761f53b38edec10c0956a26542967`（P194、subject `Aggregate patrol 194 returns and daily job observation`）へ進んだことを確認し、後着P194の`FINAL-v2.md` blob `6c56a15fee6f4ccddffb9646b6575a6336eccbc1`を実読した。P194本文の開始cutoffはHQ191 `31cdc7…`、商業P198 `aaa5c…`。よって構築P194は商業P198の文書追記を集約対象に含むが、HQ192の後着検証は含まない。P195は実測・取得したrefに存在せず、未着・未読として扱う。P194本文の自己申告をtrackerの業務原票取得や独立照合とはみなさない。
+
+### 自部門返却と未取得項目
+
+開始時の商業P198三文書を実読した: `codex/returns/commercial-execution.md` blob `565dbd2f9592199380aea1af7e58b87ae9bb8d0d`、`codex/returns/commercial-owner-handoff.md` blob `33d9c7ed5b034f638e0a761f9b745d430d45ffdb`、`divisions/commercial-execution.md` blob `3f95f656631235ccc02775065b2ecdf1d173e94b`。いずれも正規tracker/custodian、実担当者、公式最新照合日を未取得としている。
+
+| 未取得項目 | 要る原票 | 持ち主の役割 | 次に試すread-only経路 |
+|---|---|---|---|
+| 正規tracker・custodian | 本部責任/ACL台帳の根拠行、正式tracker登録（ID・locator・対象tab/field/log）、閲覧権限根拠 | 責任/ACL台帳管理者、tracker登録管理者 | 責任/ACL台帳原行でcustodian役割を特定し、tracker登録台帳とACL原票をread-only照合する。|
+| 実担当者 | 対象範囲・適用期間付き現行割当原行、変更履歴、根拠locator | 責任表管理者、または原票で確認されたcustodian | 責任表の現行行・有効期間・変更履歴をread-onlyで取得する。|
+| 公式最新照合日 | 正規trackerの日付fieldまたは公式照合logの原記録（locator・値・timezone・field定義） | 確定trackerのfield/log閲覧権限者 | tracker本体と公式logをread-onlyで取得し、本部が値・定義・timezoneを照合する。|
+
+3項目とも未取得。氏名・案件値・tracker識別子・日付を推測で補わない。照会文は既存下書きのみで未送信。STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信・応募・投稿・納品なし、job変更・新設・再有効化・実行・再送なし。
+
+**やりのこしたことは？** 正規tracker/custodian、実担当者、公式最新照合日の各原票を持ち主から取得して本部が照合すること。構築P195とHQ次回検証は未着のため、到着後に別cutoffで実読・照合すること。
