@@ -1137,3 +1137,20 @@ peek時点で6 IDはactive、1 IDはdisabled/finished。最新結果が同じrun
 7 IDを個別にread-only peek。6件enabled、11月集中枠1件disabled/終了・次回なし。前回14:33観測のlatest run/result IDはいずれも不変、表示された配送状態は全件unknown。詳細run ID・時刻はP205表を参照。peek時点で15事業jobのnext runは14:45 JSTを過ぎた表示だった一方、最新runは13:45予定の`cba0e2bd-e830-8330-99c1-e4f4dc8135cc`を返した。14:45枠が発火したかはこのAPI peekだけでは確定できない。実行履歴の新規行・receiptは未取得で、completed/未実行のいずれも推測しない。
 
 独立重複照合、全run history、配信先/receipt、recipient受領・適用・拒否、settings auditは引き続き未取得。閉じるには15事業jobの14:45 execution-history detail（run ID・scheduled/start/end・status/result ID）、delivery detail（recipient、message/receipt ID、時刻・result code）、settings audit（actor/time/変更前後）、recipient権威ログ（stable business ID/idempotency key・適用/重複/拒否結果）が必要。job変更・新設・再有効化・改名・手動実行・再送なし。
+## 巡回207 — 既存7 IDのread-only再確認（2026-12-03 15:57 JST）
+
+7 IDを個別read-only peek。6件enabled、11月集中1件disabled。7件すべてdelivery statusはunknown。過去の表示結果から業務受領・配信成功を推定しない。今回のpeek返却値:
+
+| job ID | state / next (JST) | latest run / status / result match |
+|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | enabled / 15:00（peek時点で経過） | `e7892fc4-a278-8329-86b2-435a2a1562e3`、12/03 09:00予定、09:04:35 completed、一致 |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | enabled / 15:09:49（経過） | `d39f5a9f-56d4-832c-b260-43992acb8282`、14:09:49予定、14:14:37 completed、一致 |
+| `6b0637c0d84c81918b39426079e2bdbe` | disabled / nextなし | `5159a553-8018-8332-a65a-06faa58a1a75`、11/30 23:00予定、23:07:57 completed、一致 |
+| `6b0613a89ce081918c5eafe9357893c6` | enabled / 15:30（経過） | `e962b313-4790-8332-9d5d-b43afea1a225`、12/03 09:30予定、09:35:10 completed、一致 |
+| `Automation_ef584e3760788191bc70294b263500b4` | enabled / 12/04 08:00 | `83e1c0da-3b30-8323-96d5-9457fea27f4b`、12/03 08:00枠はpeekに出ず、返却latestは12/02 08:00 run completed、一致 |
+| `6b05ba93e590819189c44d2e0b766710` | enabled / 15:00（経過） | `86438cd9-be54-8323-b25b-3d9f3372198d`、12/03 09:00予定、09:00:23 completed、一致 |
+| `6b05900f418481918dd2d08bec65ef5a` | enabled / 15:45（経過） | `86867689-c478-8327-9a99-95f7d663d754`、12/03 14:45予定、14:49:06–14:51:42 completed、一致 |
+
+peekのAPIは各IDのlatest run/resultしか返さず、next timeが過ぎたactive IDの後続runが表示されないものがある。表示されないrunを未発火・成功・失敗のいずれとも断定しない。全run履歴、14:45以降など時刻超過runの実行detail、7 IDのdelivery receipt、settings audit、recipient側受領/適用/拒否、stable business ID/idempotency key独立重複照合は未取得。
+
+閉じるために要る管理画面の取得物: 各IDの全execution history（run ID/scheduled/start/end/status/result ID）、各runのdelivery detail（recipient・receipt/message ID・時刻・result code）、設定変更履歴（actor/time/旧新値）、recipient権威ログ（business ID/idempotency key・適用/重複/拒否）を同期間で照合する。job設定変更・新設・改名・再有効化・手動実行・再送なし。

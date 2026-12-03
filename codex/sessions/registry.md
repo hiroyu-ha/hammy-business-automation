@@ -2081,3 +2081,23 @@ P205集約commitは`f099828c693d1b37b2ea0b5a67289c1f948389f6`（P204の子、`Ag
 巡回206の本文読了後14:49 JSTの再測定で、B16–50 `79c1e872c134cead56ef98682ed9e55c8d2f628f`、B51–100 `d7f02e20e789d60bdd1e1313d2b20df168cf86b0`へ前進を観測。両refはSHA-only、未fetch/未読、巡回206 cutoff外。巡回・本文・HQ検証状態を推定しない。
 
 push後14:50 JSTにB1–15 `a34dcc877078d75cf4fdec71e226948cd6a2f3a2`を追加観測。SHA-only、未fetch/未読、巡回206 cutoff外。既存のP210実読範囲に後付けしない。
+## 巡回207 実測cutoffと返却登録（2026-12-03 JST）
+
+開始時`ls-remote`後fetch。build-out開始tip `239fa35868847f063bc266fb7518983b802c37fc`; HQ204 `75095d834cc588503d24c60cf41ad832b0311297`; B1 P211 `a34dcc877078d75cf4fdec71e226948cd6a2f3a2`; B16 P211 `79c1e872c134cead56ef98682ed9e55c8d2f628f`; B51 P211 `d7f02e20e789d60bdd1e1313d2b20df168cf86b0`; commercial P213 `0705b2ad120559e16a5e8de8fcda5d840b510e4b`; CORE P214 `c2fe7ee20d86ff10cf7e25842d57420c8bfcfee6`; clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`; feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`.
+
+| source | path — blob SHA | result / scope |
+|---|---|---|
+| HQ204 | `codex/returns/hq.md` — `de1f55202c30317914f67974731c641d5eb8094f` | P204 verification cutoff B1 P210/B16 P210/B51 P210/commercial P212/CORE P213. Current later returns outside cutoff.|
+| B1 P211 | `codex/returns/businesses-1-15.md` — `dda03a38ea82863f645134029354f4b2527a697d` | item08 Not retrieved; current rows/originals/owner claim missing.|
+| B16 P211 | `codex/returns/businesses-16-50.md` — `9fd87c37232e313a3d277803469025dfc1ddfc73` | B20/35/44/41/45 originals and owner/claim missing; prior HQ/Build blob inversion corrected in documentation.|
+| B51 P211 | `codex/returns/businesses-51-100-patrol211.md` — `321cc1da0314f37457f2175e7f72650ee6b9a019` | replacement after P205 unarrived and P206 P210; underlying originals remain missing/HOLD50.|
+| commercial P213 | `commercial-execution.md` — `0994d5d721511d036268dc2445060a96b7a8493c`; `commercial-owner-handoff.md` — `817d1a2c5e6d122ef5f3308c40fe3a52e9a5ee76`; division — `3a6bea39bb52c028402346e0a75e4c95481ad39f` | CORE P213 prior unarrived premise corrected; tracker/date/owner originals missing.|
+| CORE P214 | `codex/returns/core.md` — `149f83475ad1aaf2fab12774e43d0e0598965a89` | P214 tip existed at actual Git cutoff despite supplied UI in-progress note. Read text; screen completion itself not independently observed. `BLOCKED`/Windows unknowns maintained.|
+
+P205 aggregate is commit `f099828c693d1b37b2ea0b5a67289c1f948389f6` and exists as ancestor of P205 post-ref note `41e098d…`. P206 aggregate is `5e8316332e5469bab9b886aa21deaa1ce1d1fb1f`; current build-out `239fa…` is its post-cutoff ref note. P206 after-read refs B16/B51 were read and recorded here as current source returns; new P207 material is beyond P206 cutoff. P205/206 historic B51 unread or old-tip notes remain time-bounded history, not current status.
+
+HQ204 is documentation/Git verification only; no source department should be shown verified beyond its listed cutoff. CORE P213 `e4a9…` was completed at 14:39:02 per HQ correction and branch history, not unarrived; at P207 start CORE had already advanced to P214. Task screen completion time is not independently confirmed. Criteria remain 02/19 PASS, other 18 as current feat, item08 Not retrieved. No changes. STOP/HOLD50.
+
+### 巡回207読了後の先端再測定（2026-12-03 15:58 JST）
+
+`git ls-remote --heads https://github.com/hiroyu-ha/hammy-business-automation.git`で測定。B1–15 `8f4d92ff2a17d4c10cfd7bb01a9866f4f5a1aebf`、B16–50 `5ece1ccb1bcd11b115192468abd77a28a91d4723`、B51–100 `e3e5d5a4db8cdce732fb172a07330cd085acf6d9`、commercial `b29590a3b9206f47789204796134afc2d2aa8f55`は巡回207開始cutoff後に前進。SHA-only観測で未fetch・未読のため今回の収載対象外。巡回番号・内容・HQ検証状態は未確定。HQ `75095d834cc588503d24c60cf41ad832b0311297`、CORE `c2fe7ee20d86ff10cf7e25842d57420c8bfcfee6`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`は不変。build-outは再測定時点でpush前tip `239fa35868847f063bc266fb7518983b802c37fc`。
