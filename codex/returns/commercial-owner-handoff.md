@@ -984,3 +984,19 @@ HQ巡回177 `462bf0060aea9015e9991294a0824ccb9f1e82d0`の`codex/returns/hq.md` b
 未取得の原票と持ち主: 正規tracker/custodianは本部責任/ACL台帳管理者とtracker登録管理者が責任台帳原行・公式登録・権限記録で特定する。実担当は責任表管理者または確認済みcustodianが範囲・適用期間付き現行割当原行と変更履歴で示す。公式最新照合日は確定trackerの該当field/log閲覧権限者が原記録locator・値・timezone・定義を提示する。取得はすべて読み取り専用で、現状3項目とも未取得。照会文は下書きのみで未送信。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。
 
 **やりのこしたことは？** 3項目の原票を持ち主から取得し、本部が照合すること。
+
+## 巡回193 — 持ち主向け依頼セットの未取得状態
+
+HQ186 `d0529176a2d1a0d2350b1d3ec9ec99551e064253`（`codex/returns/hq.md` blob `51ec8f5233559828d61f7b71a7d9c61faf578f1f`）を実読。HQの作業後追補には商業P192 `78b6a99e989acbff967a40ee81c3bd97d15aa763`の3文書参照が記録されている。構築P190 `19e6b96e9eb1588ff878a403ed9529871d193757`のFINAL-v2（`codex/returns/build-out/FINAL-v2.md` blob `d574d1046f9b5e22e4358ca0df284b5e36cfbeed`）も実読。商業P191をcutoffに含み、P192をcutoff後未読refとしている。P190集約は開始時に到着済みであり、未着ではない。
+
+現在の請求パックに足す取得指定:
+
+1. **正規trackerとcustodian** — 本部責任/ACL台帳管理者はcustodian根拠を含む該当原行を、tracker登録管理者は正式登録名/ID、公式locator、対象tab/field/log IDおよび権限根拠を提示。まず責任/ACL台帳、次にtracker登録台帳を読み取り専用で照合する。未取得。
+2. **実担当者** — 責任表管理者または原票で確認されたcustodianが、対象範囲・適用期間付き現行割当行と変更履歴・根拠locatorを提示。責任表原票から読み取り専用で確認する。未取得。
+3. **公式最新照合日** — tracker確定後、該当field/log閲覧権限者が日付fieldまたは公式照合logのlocator・値・timezone・field定義を提示。tracker本体と公式logを読み取り専用で照合する。未取得。
+
+照会文は下書きのみで未送信。公開返却には案件値・顧客情報・個人名・認証情報を追加しない。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。
+
+**やりのこしたことは？** 3件の原票を各役割の持ち主から取得し本部が照合すること。P192を含む後着refが次の構築集約に収載されるか確認すること。
+
+作業中再fetchでHQが`a8773d87cb3bcf3b66a0239f1cbd979d3e8c83ab`（P187、`codex/returns/hq.md` blob `e1614733953ddec7a63137ed5f83135eb0b6e6da`）へ進んだことを検知。開始時指定のHQ186とは別の後着refであり、P187本文は本巡回の検証済み対象に含めない。

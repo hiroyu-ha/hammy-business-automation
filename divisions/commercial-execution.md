@@ -774,3 +774,15 @@ tracker/custodianには責任/ACL台帳原行、公式登録locator/tab/field/lo
 開始時に全branchを`ls-remote`測定してからfetchし、HQ P185 `e9f1f5c1754c0120ea290e220f1414ba173f8e4a`、build-out P189 `45cd493ee70815910165d325987b9db4b8bb98f6`、commercial P191 `07c70bf202197be9ce4c63593668f8be85b7fb96`を確認した。HQ P185は商業P190を主cutoffに含め、P191は後着追補で実読した記録。構築P189はP190をcutoffに含め、P191を当時未読後着としている。今回P191の3文書を実読したが、業務原票取得ではない。
 
 正規tracker/custodianは本部責任/ACL台帳管理者とtracker登録管理者が台帳原行・公式locator・権限根拠で示す。実担当は責任表管理者または確認済みcustodianが範囲・適用期間付き割当原行と変更履歴で示す。公式最新照合日は確定trackerのdate field/log閲覧権限者が原記録locator・値・timezone・field定義で示す。3項目とも未取得、取得は読み取り専用。照会文は未送信。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。
+
+## 巡回193 — cutoff・未取得経路の更新
+
+開始時に`git ls-remote --heads origin`で全branch先端を実測後、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`を実行した。HQはP186 `d0529176a2d1a0d2350b1d3ec9ec99551e064253`（`codex/returns/hq.md` blob `51ec8f5233559828d61f7b71a7d9c61faf578f1f`）、構築はP190 `19e6b96e9eb1588ff878a403ed9529871d193757`（FINAL-v2 blob `d574d1046f9b5e22e4358ca0df284b5e36cfbeed`）を実読した。HQ186追補には商業P192が記録されている。構築190は商業P191をcutoffに含め、商業P192 `78b6a99e989acbff967a40ee81c3bd97d15aa763`をcutoff後未読としている。この二つは各資料の時点と範囲を分けて扱う。
+
+正規tracker/custodianは本部責任/ACL台帳管理者の該当原行とtracker登録管理者の正式登録・locator・権限原票を、責任台帳から登録台帳の順にread-onlyで確認する。実担当者は責任表管理者または確認済みcustodianが対象範囲・適用期間付き現行割当原行・変更履歴を提示する。公式最新照合日は確定trackerのfield/log閲覧権限者が原記録locator・値・timezone・field定義を提示し、tracker本体と公式logをread-onlyで照合する。3項目とも未取得。
+
+照会文は作成済み下書きのみで未送信。案件値を含めず、STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信・応募・投稿・納品なし、ジョブ変更・新規作成・再有効化なし。
+
+**やりのこしたことは？** 3項目の原票を持ち主から取得して本部が照合すること。構築の次回集約にP192が収載されるか確認すること。
+
+作業中再fetchでHQ先端が`a8773d87cb3bcf3b66a0239f1cbd979d3e8c83ab`（P187、`codex/returns/hq.md` blob `e1614733953ddec7a63137ed5f83135eb0b6e6da`）に更新された。開始時に指定・実測したHQ186より後着のため、P187本文は今回の検証対象外として区別する。
