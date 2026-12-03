@@ -4844,3 +4844,44 @@ P210 FINAL-v2の「開始cutoff」はB1 P214 `421338ae05f00b58898fa032b54474ff14
 判定変更・PASS格上げなし。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。job変更・新設・再有効化・実行・再送なし。
 
 **やりのこしたことは？** 自部門P216に対する次回HQ検証・構築集約、P210のcutoff不一致の訂正または説明原典、`aec9ad…` の由来確認が残る。clarify項目4の訂正commit/branch inventory、B04/B06のowner・claim・注文から受領までの原票、項目5の7 job全履歴・receipt・設定監査・宛先照合、項目6の全ACK/全保存先検索証跡、item08の15事業分最新原票・確認日は未取得。
+
+## 巡回218 — HQ209反映、構築212/213未着区分、原票ゲート再照合（2026-12-03 JST）
+
+### 開始時ref実測・fetch・identity
+
+開始時 `git ls-remote --heads https://github.com/hiroyu-ha/hammy-business-automation.git` を実行し、その結果を先端としてから全branchをfetch。測定・fetchは成功。関係branchの開始時tipは、HQ `714ea2ab376330ab2f8a2a699914ca995062eb6e`、構築 `cebd51e3f9e9f0ed761812b5e83de16bd476b4a8`、自部門 `86db194300d45271aa7bde995137f259c11e4fa9`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。全branch先端は開始時に測定・fetch済み。
+
+repo-local Git identityを作業開始時に `LPアトリエハマ <lpatorieham@gmail.com>` に設定。最初の新規commit前に `git log -1` でauthor/committerの両方が指定値であることを確認した。
+
+### HQ209と構築の読了範囲
+
+| 原典 | 読んだpath — blob SHA | B1–15のcutoff/所見 |
+|---|---|---|
+| HQ209 `codex/hq-return@714ea2ab376330ab2f8a2a699914ca995062eb6e`（parent HQ208 `c905efad…`、subject `Record patrol 209 independent verification`） | `codex/returns/hq.md` — `4177c053045ea4d3de3f95fe7d31bce3f459fffa` | HQ209の部門表はB1 P216 `ee94f467a0035a4617626538187a6caca065d98d`／`codex/returns/businesses-1-15.md` blob `2df8ef8f2a1d7c90b674f4425fe2a9fa3495b2c7`を実読対象とする。文書中の後着追読節ではB1 P217 `86db194300d45271aa7bde995137f259c11e4fa9`／同path blob `2f72cfaae4db59760bc98c0b9ffdad3704be2f9b`も実読と記録。P217は本巡回開始tipと一致する。HQの確認はP217追記・path/blob・cutoff記載の文書照合で、B04/B06取引原票、current owner/claim、配信receipt、CMD1020実ACK、item08事業原票の確認ではない。|
+| 構築211 `codex/build-out@cebd51e3f9e9f0ed761812b5e83de16bd476b4a8`（subject `Aggregate patrol 211 source returns`） | FINAL-v2 `c1a2dc0917bf5fd1247f8a4b5ef605ac5d8b1f14`; checklist `27b10fbcac261d0a475d6da93f3ccf12ea5b7268`; jobs `7e658b721b9c66fd5c4b04778910f2cc5231d4ea`; registry `5416dad15852354b44a0a367fac0a31f1b930acb`; stability `9a1df71ab2a0ed4a45f8e43d16381c408b26e57f` | 構築211の5文書を前回巡回で読了し、今回tipが同じことを再確認。P211 source cutoff B1 P215 `9a7b9fbd65d3ad74efb9e2381a234a759042587f`／path blob `b672df553a8f1413aa601d3fb830f67b80462cf1`であり、今回B1 P217は含まれない。checklist item08 Not retrieved。job delivery unknown・全履歴/receipt/audit/recipient照合未取得。stabilityは単日で7日安定を証明しない。 |
+| 構築212/213 | 開始時の `codex/build-out` refを確認 | 開始時先端がP211 `cebd51e3…`のため、P212・P213はref・本文とも未着・未読。開始cutoffには収載しない。 |
+| 構築212（開始後の後着） | `codex/build-out@2c0e31bef39a15facac33dc1d69c0c716bb666d1`（親P211 `cebd51e3…`、subject `Aggregate patrol 212 source returns`）；FINAL-v2 `3f8b6d939a33746241a2361bc9cedd6e2e6e7014`; checklist `dbd99a13cf0280e688be483c87af250ca97db49b`; jobs `cdfc47269b8710a43b5d54cd6b845542ae3007b9`; registry `bdbeca4a124f61fa0a4a2fdfcb2b9187373fc071`; stability `1a99c4f2c9c8de0ef18d820d5c5d5137b0d36468` | 追記作業中の再測定後にP212が到着したため別cutoffでfetchし5文書を実読。P212の開始cutoffはB1 P216 `ee94f467…`。P217 `86db194…`はP212文書内で読了後SHA-onlyとして扱われ、本文未読。checklist item08 Not retrieved、job delivery unknown、stabilityは単日。P213は未着。 |
+| 自部門開始時文書 | `codex/returns/businesses-1-15.md` — P217 tip `86db194300d45271aa7bde995137f259c11e4fa9`、blob `2f72cfaae4db59760bc98c0b9ffdad3704be2f9b` | HQ209が後着追読した文書と開始時自部門tipが一致。構築211のP215 cutoffより後。文書追読を業務原票取得と同一視しない。 |
+
+HQ209のcutoffは初期検証表のB1 P216に加え、本文後段でP217を後着追読している。従って本巡回開始時B1 P217はHQ209本文で文書として読まれているが、本文が各業務原票を独立照合した証拠はない。構築212は開始時未着だったが、作業中の再測定で後着し、B1 P216をcutoffに含む5文書を別枠で実読した。構築212自身のP217 SHA-onlyは本文未読の記録である。構築213は最新再測定時にも未着・未読のため開始cutoff/後着読了範囲のいずれにも含めず、内容・完了状態を補わない。
+
+### 継続未取得項目の請求対象・role・照合項目
+
+今回のHQ209本文と構築211のcutoffを照合しても、新たな業務原票の取得はなかった。取得先roleと照合条件を再確認し、以下の未取得を維持する。
+
+| 対象 | 取得が必要な一次資料とフィールド | 取得先の役割／次の経路 | 独立照合条件 | 状態 |
+|---|---|---|---|---|
+| clarify-unknowns返却02項目4 | 作成者訂正commit SHA、parent・before/after diff、path/blob、全private branch名/tip/取得時刻一覧 | 返却作成者から訂正履歴、private repo custodianからbranch inventoryをread-only取得 | 本文既知tipと末尾未取得行の矛盾がdiffで実際に解消し、inventory内のrefと観測時刻が結び付くこと | clarify tip `d07cf330…`。訂正commit/inventory未取得。 |
+| B04取引・宛先・提供・受領 | 商品/article IDとversion、stable order ID、購入資格、正規recipient ID、payment/cancel/refund event、delivery対象hash、receipt/message ID、受領event ID/時刻 | B04取引台帳custodian、recipient記録custodian、媒体/配信custodian | 同じorder IDで資格・recipient・支払状態・版/hash・receipt・受領を結び、取消/返金や誤宛先を確認 | 原票未取得。購入者・宛先は推測しない。 |
+| B04 owner/claim | owner台帳current row ID/holder/scope/権限/有効期間/access・移管audit。別のclaim ID/holder/scope/status/有効期間/STOP・提供条件/history | HQ owner台帳custodian、B04媒体account custodian、HQ claim台帳custodian | 別原票間で対象B04・権限・期間・許可条件が一致し、提供時点に有効であること | 実owner・claim・正規locator未取得。 |
+| B06取引・宛先・提供・受領 | B06固有商品/article ID/version、stable order ID、購入/問い合わせ資格、recipient ID、payment/cancel/refund event、delivery対象hash、receipt、受領event/時刻 | B06取引台帳custodian、recipient記録custodian、媒体/配信custodian | B06内で同一order IDによる資格から受領までの連結。B04の記録は流用しない | 原票未取得。 |
+| B06 owner/claim | B06 owner row/holder/scope/権限/有効期間/access・移管audit、別のclaim ID/holder/scope/status/期間/STOP・許可条件/history | HQ owner台帳custodian、B06媒体account custodian、HQ claim台帳custodian | B06対象に限定したownerとclaimがそれぞれ有効で、条件が矛盾しないこと | 実owner・claim・正規locator未取得。 |
+| 項目5・7 job | 7 IDの全run一覧、timezone/RRULE・変更監査、run/result ID/status/time、宛先・delivery/message receipt/result code、recipientの受領/適用/拒否event、business/idempotency key | Automation管理者から全履歴・settings audit・delivery detail、delivery custodianとrecipient権威ログcustodianから対向記録 | 7 ID別に予定runと実行履歴を照合し、各runをreceipt・宛先側eventへ結合。completed metadata単独で成功/無重複としない | 全履歴・receipt・audit・recipient照合未取得。delivery unknown。操作なし。 |
+| 項目6・CMD1020 | 対象版/hash・issuer/発行時刻、recipient母集団、各ACKのID/hash/status/time、全使用保存先、検索期間/権限/実施時刻/結果/完了者 | 正規issuer、各recipient ACK custodian、HQ/CORE記録custodian | recipient一覧とACKを照合し、全保存先の検索coverageと結果を完了者・時刻付きで確認 | 全ACK・全保存先検索証跡未取得。`BLOCKED`維持。 |
+| item08 B01–B15 | 公式ID対応表、各事業current row/latest status event、source system/record ID/version/private locator、更新/確認時刻とTZ、根拠receipt、next action/担当role/開始条件、owner/claim/STOP | HQ status/claim台帳custodianからID mapping/current row/event key、各事業の原典system custodianから更新履歴・receipt | 15件それぞれを公式IDで原典へ逆引きし、latest event・確認時刻・next actionの対象が一致 | checklistはNot retrieved。15件の原票・確認日は未取得。HOLD50維持。 |
+
+取得先のroleは役割区分であり実名ownerの確認ではない。private locator・顧客/個人情報・注文key・認証情報を公開返却に記載しない。
+
+判定変更・PASS格上げなし。STOP・HOLD50維持。対外送信・応募・投稿・納品・照会文送信なし。定期jobの変更・新設・再有効化・実行・再送なし。
+
+**やりのこしたことは？** 構築212は後着実読済みだがP212の開始cutoffはB1 P216で、P217は同文書内でSHA-only/未読。構築213は未着・未読。自部門P217はHQ209が別枠で後着追読した一方、構築212には本文未読として残る。P210 cutoff表不一致の訂正commit/説明原典と`aec9ad…`由来の確認、clarify項目4の訂正commit/全branch inventory、B04/B06のowner・claim・購入/提供/受領一次原票、項目5の7 job全履歴/receipt/settings audit/recipient照合、項目6の全ACK/全保存先検索証跡、item08の15事業分current row/原典/確認日は未取得。
