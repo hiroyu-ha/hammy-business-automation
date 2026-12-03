@@ -3872,3 +3872,51 @@ STOP/HOLD50維持。判定変更・PASS格上げなし。対外送信・応募�
 STOP/HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。jobの変更・新規作成・再有効化・手動実行・再送なし。非公開情報・個人情報・認証情報・未取得値は推測して記載していない。
 
 **やりのこしたことは？** clarify項目4の作成者訂正、B04/B06の購入者・宛先・owner・claim・注文から受領までの原票、7 jobの全履歴/settings audit/receipt/宛先照合、CMD1020全ACK・全保存先検索完了証跡は未取得。構築195は開始時未着・未読。自部門P197は今回追記後の新tipで、HQ検証および構築の後続cutoffへの収載確認が残る。
+
+## 巡回198 — HQ193/194・構築195の反映と未取得原票の再整理（2026-12-03 JST）
+
+### 開始時実測・fetch cutoff
+
+作業開始時に `git ls-remote --heads origin` で全branchを測定し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'` で取得した。自部門P197 `162f8ccc2da8b5a8db7520cce087f4d44d62e3d5`、HQ P194 `8bd63169c97cda8aad551c74faf939f36f947603`、構築P195 `d18cc109b3bf7882054fc112b0d32a6b49eb0d67` が開始時tip。HQ193 `930f03288ebbfc375919133d759427953106534e` はHQ194の祖先で含まれ、構築196は開始時tipにも履歴にも存在せず未着・未読。ほかの全headも実測・fetch済み。
+
+| branch | 開始時先端SHA |
+|---|---|
+| `codex/build-out` | `d18cc109b3bf7882054fc112b0d32a6b49eb0d67` |
+| `codex/businesses-1-15-return` | `162f8ccc2da8b5a8db7520cce087f4d44d62e3d5` |
+| `codex/businesses-16-50-return` | `f3c19b43e398f2898eb6a121c66ff2e197511b93` |
+| `codex/businesses-51-100-return` | `3708eaeb38de84dfcf14619ad23a4a29e85193d4` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `codex/commercial-return` | `92960eb410cfe94da1c58a9798f8369444afd40e` |
+| `codex/core-return` | `a66b7e86e9e17db86074facea8ed44899db48f0e` |
+| `codex/hq-return` | `8bd63169c97cda8aad551c74faf939f36f947603` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+
+### HQ193/194・構築195の読了結果と今回cutoff
+
+| 原典 | 読了した実物・結果 |
+|---|---|
+| HQ193（指定）/HQ194（開始時最新） | `codex/hq-return@8bd63169c97cda8aad551c74faf939f36f947603` の `codex/returns/hq.md` blob `cf2d92cd1bd7ab0cd3357e52bf8fe34675b0043b` を読了。HQ193節は現tipの祖先。HQ193は開始時自部門P196をref/path/blob照合し未取得申告を確認、HQ194は自部門P197 `162f8ccc…` と返却blob `16f7a25ebf0e7927beed1d17a6cd0e6bfb4f548f` を照合。いずれも文書照合で、取引原票・owner/claim・job/CMD1020原票を独立取得した検証ではない。今回追記するP198はHQ194 cutoff後。|
+| 構築195 | `codex/build-out@d18cc109b3bf7882054fc112b0d32a6b49eb0d67`（`Aggregate patrol 195 source returns and verification`）を実読。FINAL-v2 blob `68a743acb24ace7727fb6b540e908bd2b64787d1` のP195節・開始時表・cutoff・未取得・境界を確認。自部門P197 `162f8ccc…` がcutoff表に含まれる。補助資料: checklist proposal `09a05f101ecd62a4bd103082c15a6a21f17f2607`、jobs dossier `6bf1b06cd08f345ac179cbfd70b9cd2971eec3fa`、registry `08a20f1ccdba8e4f258b5aca9d7f3ca9e389670b`、stability ledger `26ca30c9ccf845f4c67518fa8011cc27d7c50bff` のP195記載を実読。cutoff登録は文書集約であり原票取得ではない。|
+| 構築196 | 開始時build tipはP195 `d18cc109…`。P196 commit/集約は開始時未着・未読。後着分を今回の読了対象に遡及追加しない。|
+| clarify返却02・項目4 | `codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8` の `codex/returns/02-history-jobs-cmd1020.md` blob `5fdb5184cf707299728e1dd0c491df254c274f7a` を再読。公開APIでの特定branch/tip確認とprivate全branch/tip未取得の範囲を分ける訂正commitは見当たらず、本文と末尾未取得欄の不一致は未解消。|
+
+構築195 dossierのP195 peek記録は7 IDの最新run metadataを対象にし、6件active、集中枠`6b0637c0d84c81918b39426079e2bdbe`はdisabled/finished、delivery statusは全件unknown。これはGit内の記録を読んだ結果であり、本巡回でjob画面を照会した結果ではない。全run履歴、設定audit、receipt、宛先側の受領/適用/拒否、stable business ID/idempotency keyによる独立重複照合は未取得。単日の観測は7日安定の証拠ではない。checklistは既存判定を維持しPASS格上げなし。
+
+### 未取得原票ごとの持ち主・次の取得経路
+
+| 項目 | 必要な原票・閉じる条件 | 持ち主・次に試す取得経路（read-only） |
+|---|---|---|
+| clarify項目4 | 公開APIで確認したbranch/tipの範囲、private全branch/tipの未取得範囲、作成者訂正本文・commit | clarify返却02作成者が範囲を切り分けて訂正commitを作成。`codex/clarify-unknowns` の同path history/diff/full textを再照合する。現在のtip/blobに訂正は未確認。|
+| B04/B06購入者・宛先 | 商品/記事ID、stable order ID、購入資格、正規recipient、決済/取消/返金statusと時刻の結合記録 | 各取引台帳custodian・recipient記録custodianから事業別正規private locatorを受け、同一order IDで突合。購入者・宛先・資格・状態未取得。|
+| B04/B06 current owner | 現権限者、担当scope/有効期間、引継ぎhistory、access audit | HQ owner台帳custodian・各account custodianからcurrent row/history/auditと正規locatorをread-only確認。実owner未取得。|
+| B04/B06 claim | claim ID/holder、対象範囲、発効/失効、状態、STOP/許可条件、割当履歴 | HQ claim台帳custodian・claim管理者から事業別claim row/historyと正規locatorを取得し照合。claim/holder未取得。|
+| B04/B06注文→提供→受領 | 同一order IDの注文・決済event、提供version/hash、宛先・配信時刻/status/receipt、recipient受領記録 | 各取引custodian、媒体/配信custodian、recipient記録custodianが正規原票をstable IDで結合。連結原票未取得。|
+| 項目5・7 job全履歴/配信 | 7 IDの全run history、schedule/timezone・作成変更停止audit、run別宛先/配信時刻/receipt、recipient受領/適用/拒否、stable business ID/idempotency key照合 | automation管理者から管理面/APIの全履歴・settings audit・delivery detailをread-only取得し、delivery custodianとrecipient権威ログを照合。job操作なし、全履歴/receipt未取得。|
+| 項目6・CMD1020全ACK/検索 | 対象版/hash・発行時刻・recipient母集団、ACK ID/hash/status/time、実使用全保存先、検索範囲/期間/権限/実施時刻/完了結果 | 正規issuerが版・宛先母集団・保存先一覧を提示し、recipient ACK custodianおよびHQ/CORE記録custodianが各保存先の検索結果・ACK全件証跡を返す。原票未取得、`BLOCKED`維持。|
+
+今回、Drive業務原票、Windows実機、job管理画面、recipient側ログへの新規照会はしていない。返却資料上のcustodian役割は実名ownerや正規locatorを確定する証拠ではない。
+
+STOP/HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。jobの変更・新規作成・再有効化・手動実行・再送なし。顧客非公開情報・個人情報・認証情報・未取得値は推測で補っていない。
+
+**やりのこしたことは？** clarify項目4の作成者訂正、B04/B06の購入者・宛先・owner・claim・注文から受領までの原票、7 jobの全履歴/audit/receipt/宛先照合、CMD1020全ACK・全保存先検索完了証跡は未取得。構築196は開始時未着・未読。自部門P198は今回追記後の新tipであり、HQ検証・構築後続集約への収載確認が残る。
