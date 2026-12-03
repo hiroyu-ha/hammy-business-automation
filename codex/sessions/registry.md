@@ -3316,3 +3316,21 @@ P210未解消。P276参照blob差未解消。現行checklist判定は据置き�
 初回読了後の追加cutoff：事業1–15 P279 `47fec2d83db1f3c3376444d7eef25efbb5b81075`（parent `097185acb376fabd664a88a3e15d3950701ba7a2`、`codex/returns/businesses-1-15.md` blob `f7530c0395411758c3ccdef316da355ee35e21d8`）、商業P282 `92525489cbe2d12697e95cf96b7c00a70d074ca5`（parent `82e777e7618b221091d6e138423becc3146a3573`、execution `2096b9b10f6f127d8295eeee79c49162d8b509eb`／handoff `9cb410645390c75db59c9dd140c0a15b73455c5e`／division `0d91ebf449cd12657b75a3e52fe53c4d513b988f`）、CORE P289 `8b29446cbd5894954e06351897370b419154253f`（parent `a675a5be02f90fb07cfb4a38245ec9b5da50cc5b`、`codex/returns/core.md` blob `dfd27c53f5be9f845ef558bf47ab5d615ee5e891`）を別cutoffで実読した。商業P282のCORE P288引用pathは実在pathと不一致。CORE P289の原票11群・CMD1020証跡は未取得、BLOCKED。詳細と留保は[巡回264](../returns/build-out/patrol-264.md)。
 
 さらにB16 P278 `3e919d47f1cb8f4a0a848cb47543bd8194628c82` / parent P277 `5f6c6f98523d6dca2b73cf7a2d39d8e61919c7c7` / `codex/returns/businesses-16-50.md` blob `569b6cfcb1991db7959c8e0d74b3f7fad05666ed`を後着cutoffで実読。HQ P271・Build P263にP277/P278が含まれない記載、B16 P276/Build P262 blob差の未解消、業務原票/owner/claim未取得を確認。独立HQ検証ではない。詳細は巡回264記録。
+
+
+## 巡回265 registry update（2026-12-04 JST）
+
+開始時に`git ls-remote`で実測後fetch。Build P264 `1c961775f6cb6b9487666684896ea0f8555e1909`と一致。出典ref/cutoff、commit、blob、読了範囲は[`patrol-265.md`](../returns/build-out/patrol-265.md)に全件記録。
+
+| ref | cutoff / commit SHA | 実読本文blob | 状態 |
+|---|---|---|---|
+| HQ | P272 `10ef8e47ecf9ee265b3ebb4fce2c5de198002d10` | `hq.md` `6654faea306fab209291164a373ab57f0cbee6a1` | 実読。P210訂正なし、B16 P276 blob不一致未解消。 |
+| 事業1–15 | P279 `47fec2d83db1f3c3376444d7eef25efbb5b81075` | `businesses-1-15.md` `f7530c0395411758c3ccdef316da355ee35e21d8` | 現先端実読。P280未着。 |
+| 事業16–50 | P278 `3e919d47f1cb8f4a0a848cb47543bd8194628c82` | `businesses-16-50.md` `569b6cfcb1991db7959c8e0d74b3f7fad05666ed` | 現先端実読。P279未着。 |
+| 事業51–100代替 | P298 `7bb7f6976bde3133726368d8a3a74a49a6d249ac` | `businesses-51-100-patrol298.md` `d334a590f8b5ce62bbadec96d1e5299e92577201` | 現先端実読。代替P299・通常lane未取得。 |
+| 商業 | P282 `92525489cbe2d12697e95cf96b7c00a70d074ca5` | `commercial-execution.md` `2096b9b10f6f127d8295eeee79c49162d8b509eb`; handoff `9cb410645390c75db59c9dd140c0a15b73455c5e`; division `0d91ebf449cd12657b75a3e52fe53c4d513b988f` | 現先端実読。P283未着。正規tracker未取得。 |
+| CORE | P289 `8b29446cbd5894954e06351897370b419154253f` | `core.md` `dfd27c53f5be9f845ef558bf47ab5d615ee5e891` | 現先端実読。P290未着。11群・CMD1020 ACK未取得。 |
+| clarify | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | `02-history-jobs-cmd1020.md` `5fdb5184cf707299728e1dd0c491df254c274f7a` | 実読。項目4本文矛盾・private inventory未解消。 |
+| checklist source | feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | `checklist-20.md` `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` | 読取照合のみ。判定据置き。 |
+
+Drive読取専用検索の取得状態と、既存job 7件の管理API peekは巡回265記録に記載した。外部原本は内容を公開リポジトリへ複製していない。未着と部門taskの未応答は同義にしない。

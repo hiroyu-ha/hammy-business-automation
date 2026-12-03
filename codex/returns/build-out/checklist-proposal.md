@@ -1141,3 +1141,8 @@ P251後測定のHQ/B1/B16/商業/CORE前進refはSHA-onlyで未読のため、�
 追加cutoffとして事業1–15 P279、商業P282、CORE P289の差分も実読した。P279/P282/P289の文書追加は業務原票・current owner/claim・運用画面の新取得を示さず、提案状態を変更しない。現行本体に同期して据置き、判定変更0/PASS格上げ0、本体編集なし。P282内のCORE P288 path不一致も文書参照の訂正待ちであり、checklist判定を変える根拠ではない。詳細は[巡回264](patrol-264.md)。
 
 事業16–50 P278の後着差分も読了したが、記載は過去返却と公開Git参照のcutoff確認で、業務原票・owner/claimの新取得ではない。判定・提案は変更せず、現行本体へ同期したまま据置く。
+
+
+## 巡回265 同期（現行本体据置き）
+
+同期元は`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、`acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`。HQ P272・5部門の現在先端をGit path/blobまで照合したが、未取得の業務原票を閉じる新証跡は確認できなかった。現行判定に同期し、PASS `01/02/03/19`、Difference found `05`、In progress `04/09/10/11/12/16/17/18/20`、Not retrieved `06/07/08/13/14/15`を据置き。判定変更0、PASS格上げ0。本体checklistは編集していない。P210、blob/path訂正原典、clarify項目4、業務原票・owner/claim、Windows/CMD1020、job receipt/audit/重複、tracker照合日、7日安定、P280/P279/P299/P283/P290返却は未取得または未着。取得先は[`patrol-265.md`](patrol-265.md)。

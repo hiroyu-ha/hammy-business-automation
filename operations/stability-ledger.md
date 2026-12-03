@@ -1783,3 +1783,21 @@ Git返却文書の確認のみ。既存7 jobのID別状態・周期、当日発�
 | 安定日算入 | なし |
 
 閉じる情報源：既存7 IDのmanagement detail/status/schedule、当日全run履歴、receiptと宛先event、settings audit、同一business/idempotency keyの宛先監査記録。ジョブ操作なし。STOP/HOLD50維持。
+
+
+## 2026-12-04 JST — 巡回265（部分的なID/run metadata確認、安定日不算入）
+
+05:57 JST頃に既存7 IDを読み取り専用Automations peekで再確認。管理API上の状態は6 active・1 disabled/finished。最新記録runでは、今日（12/04）に完了metadataが見えるのはID `6b05b6cd1e708191a9afb52a252cdfbe`（run `e169258f-7a30-8321-baa7-c667ef76c0cf`、05:09:49予定/05:12:39完了）とID `6b05900f418481918dd2d08bec65ef5a`（run `f19027ff-2ef8-8330-bf99-22baf333944b`、05:45予定/05:44:40完了）。残る5件の最新記録runは12/03以前、またはfinished jobの11/30記録。これはAPIのlatest recordであり、他の経路での未記録実行がないとの保証ではない。
+
+API上のlatest resultはlast-run IDと一致し、recorded statusは7件ともcompleted、failure flag=false。ただし結果payloadの意味内容と原票適用は本台帳へ転載・認定していない。delivery_statusは全件unknown。receipt、宛先accepted/rejected event、settings audit、独立重複照合、復旧eventはいずれも未取得（復旧が無かったとの意味ではない）。従って本日記録は部分観測であり、安定日数に算入しない。7日連続安定は未認定。
+
+| 今日の観測欄 | 実測 |
+|---|---|
+| ID別状態・周期 | 7 IDを再確認。6 active、1 disabled/finished。個別周期と最新runは`jobs-dossier.md`巡回265表参照。 |
+| 当日発火・結果 | latest-run metadataで2件の12/04完了を確認。7件全ての当日全run/result回収ではない。 |
+| 配信receipt・受信結果 | unknown / 未取得 |
+| 重複の独立照合 | 未確認（宛先側同一key eventなし） |
+| 復旧の出来事 | 未取得 |
+| 安定日算入 | なし |
+
+取得を閉じる情報源：各IDの全run履歴と結果payload、delivery receipt、settings audit、宛先側recipient event・idempotency-key監査。job管理者・配信監査custodian・宛先custodianからread-only取得する。操作・再送なし。STOP/HOLD50維持。

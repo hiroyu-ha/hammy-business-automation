@@ -5421,3 +5421,16 @@ Checklist proposalをfeat本体 `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / blo
 初回読了後、事業1–15 P279 `47fec2d83db1f3c3376444d7eef25efbb5b81075`、商業P282 `92525489cbe2d12697e95cf96b7c00a70d074ca5`、CORE P289 `8b29446cbd5894954e06351897370b419154253f`が前進していたため、別cutoffで差分を実読し巡回264記録へ追記した。B1 P279は自部門P278がHQ P271/Build P263に未収載と記録。商業P282もtracker原票・最新照合日未取得を維持。CORE P289は11群の取得計画を詳述するが、Windows native原票/receipt未取得・CMD1020 BLOCKEDのまま。商業P282中のCORE P288 path引用 `codex/returns/core-patrol288.md` は実在せず、実ファイル `codex/returns/core.md` と不一致である。修正commitは未確認。
 
 さらにB16 P278 `3e919d47f1cb8f4a0a848cb47543bd8194628c82`（`codex/returns/businesses-16-50.md` blob `569b6cfcb1991db7959c8e0d74b3f7fad05666ed`）を別cutoffで実読した。P278もP277/P278をHQ P271/Build P263に遡及収載せず、B16 P276/Build P262参照blob差を未解消と記録。業務原票/owner/claim未取得が継続。これは部門返却の自己記録でありHQ独立検証ではない。
+
+
+## 巡回265（2026-12-04 JST）— HQ P272・現行branch・既存job metadata
+
+前回Build P264 `1c961775f6cb6b9487666684896ea0f8555e1909`を開始時`ls-remote`で照合。HQ P272 `10ef8e47ecf9ee265b3ebb4fce2c5de198002d10`の`hq.md` blob `6654faea306fab209291164a373ab57f0cbee6a1`を実読し、B1 P279 `47fec2d83db1f3c3376444d7eef25efbb5b81075`、B16 P278 `3e919d47f1cb8f4a0a848cb47543bd8194628c82`、B51代替P298 `7bb7f6976bde3133726368d8a3a74a49a6d249ac`、商業P282 `92525489cbe2d12697e95cf96b7c00a70d074ca5`、CORE P289 `8b29446cbd5894954e06351897370b419154253f`も開始時先端から実読・blob照合した。指定されたB1 P280/B16 P279/B51代替P299/商業P283/CORE P290は開始時Git先端に未着。これは部門taskの稼働有無を示さない。
+
+P210 cutoff表は訂正原典なし・未解消。B16 P276/Build P262のblob参照も、旧Build commit `62c7c421591922698d76d4475dd0e228da66d1a6`のblob `ce6b06d0df94ffc08cf8538e047eff88bd324b09`と、P262 commit `f7e1c49caf958cec4186b9b0062c3b0501f9ba96`の実blob `3cf9a48313103000169a81e786e8d40540892708`が異なる。作成元訂正は未取得。clarify項目4は公開文書内の「確認済み」と末尾「未取得」が併存し、訂正commit/private全ref inventory未取得。商業P282のCORE P288 path誤記も元の訂正commitが未取得。
+
+既存7 jobはread-only peekで6 active・1 disabled/finished、基準周期と最終run ID・時刻・API上のcompleted metadataを取得した（詳細は[`jobs-dossier.md`](jobs-dossier.md)および[`patrol-265.md`](patrol-265.md)）。全件delivery statusはunknown、settings audit・宛先event・独立重複照合は未取得。今日のrun結果payloadの業務内容は公開repoに転載していないため、7日安定は未認定で安定台帳にも日数を算入していない。
+
+Driveの読取専用検索ではP210/Build P262訂正原典、7 job receipt/settings audit、正規商業tracker/latest照合日の資料を特定できなかった。CMD1020関連のDrive検索は歴史的文書のmetadata候補のみ。取得本文はなく、issuer ACK/receipt/receiver照合の証拠にはならない。Windows原票11群・CMD1020は未取得、`BLOCKED`維持。現owner/claim・個別業務原票・B51通常名laneも未取得。STOP/HOLD50維持、判定変更0、PASS格上げ0、本体checklist未編集、job変更・対外送信なし。全出典・次の閉じる情報源は[`patrol-265.md`](patrol-265.md)。
+
+**やりのこしたことは？** P210訂正原典、B16 P276 blob訂正元、商業P282 path訂正元、clarify #4訂正/private inventory、部門owner/claimと業務原票、B51通常lane、Windows原票11群/CMD1020 ACK、7 job receipt/settings audit/宛先event/重複照合・7日安定、商業tracker正規所在/最新照合日、未着5部門返却が残る。

@@ -1753,3 +1753,20 @@ run metadataは業務成功・配信・宛先適用の証拠ではない。recei
 本巡回はGit返却差分を照合した。既存7 jobの個別管理画面/APIは再確認しておらず、ID別の現在status/enabled・周期・最新run、当日発火・結果、delivery receipt、settings audit、宛先event、重複の独立照合は未測定。未観測を発火なし・成功・配信済み・重複なしとは扱わない。jobの作成・再有効化・改名・変更・手動実行・再送なし。
 
 閉じるために必要な取得物は既知7 IDごとのmanagement detail（status/enabled、schedule/history）、当日を含む全run（run ID・時刻・result・stable business/idempotency key）、delivery receipt IDと宛先accepted/rejected event、settings audit（actor/time/before-after）、宛先側同一key event auditである。job管理者、配信監査custodian、宛先監査custodianのread-only原記録が必要。独立重複照合には宛先側の権威あるeventが必要。
+
+
+## 巡回265 — 既存7件 read-only peek（2026-12-04 05:57 JST頃）
+
+Automations peekで既存IDを指定して確認。status/schedule/latest run metadataは読めた。各last-runはAPI上`completed`、最新結果run IDはlast-run IDと一致し、failure flag=false。結果payloadの業務内容は公開記録に転載しない。全件の`delivery_status=unknown`。peekにsettings audit・recipient event・宛先側idempotency監査はなく、独立重複照合はできていない。下の周期はRRULEの基本周期。履歴に残る過去RDATE/EXDATEは設定変更監査の代わりにならない。
+
+| ID | enabled / schedule status | 基本周期 | latest run ID（JST予定→完了） | result metadata / receipt |
+|---|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | true / active | daily 09:00, 15:00, 21:00 | `ef94e423-0210-8323-8c6e-830414e1aa15`（12/03 21:00→21:00:53） | completed、failure=false、delivery unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | true / active | hourly | `e169258f-7a30-8321-baa7-c667ef76c0cf`（12/04 05:09:49→05:12:39） | completed、failure=false、delivery unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | false / finished | hourly、UNTIL 11/30 | `5159a553-8018-8332-a65a-06faa58a1a75`（11/30 23:00→23:07:57） | completed、failure=false、delivery unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | true / active | daily 09:30, 15:30, 21:30 | `e42b0ed3-5cc4-832c-9a7a-eba7f5c23c00`（12/03 21:30→21:34:55） | completed、failure=false、delivery unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | true / active | daily 08:00 | `83e1c0da-3b30-8323-96d5-9457fea27f4b`（12/03 08:00→08:04:05） | completed、failure=false、delivery unknown |
+| `6b05ba93e590819189c44d2e0b766710` | true / active | daily 09:00, 15:00, 21:00 | `2f77fa2d-afb8-8331-957c-673c935fb082`（12/03 21:00→20:57:31） | completed、failure=false、delivery unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | true / active | hourly at :45 | `f19027ff-2ef8-8330-bf99-22baf333944b`（12/04 05:45→05:44:40） | completed、failure=false、delivery unknown |
+
+管理APIで見た現在状態は6 active・1 disabled/finished。これは7 jobの業務上の正常稼働、宛先受領、重複なしを意味しない。receipt/設定監査/宛先event/重複は未取得で、7日安定は未認定。閉じるには既存IDごとのschedule変更audit（actor/time/before-after）、全run結果とdelivery receipt、recipient accepted/rejected event、宛先側同一business/idempotency key eventが必要。作成・再有効化・改名・変更・手動実行・再送はしていない。全記録は[`patrol-265.md`](patrol-265.md)。
