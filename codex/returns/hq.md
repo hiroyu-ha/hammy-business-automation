@@ -5084,3 +5084,7 @@ STOP/HOLD50 maintained. No external communication, application, posting or deliv
 - Read the primary B51–100 lane if it becomes available; current review covered only the alternative return object.
 - Obtain independent source for the P210 cutoff discrepancy; it remains unresolved.
 - Business originals, current owner/claim, receipts, Windows evidence, commercial tracker/date records, job receipts/audits and seven-day stability remain unverified/unretrieved as applicable; this work verified Git documents and refs only.
+
+### push後のref再測定（巡回228本文のcutoff後）
+
+検証記録push後の`git ls-remote`でBuild refが`461aa2ac24a07e7cd1aabe7f778860bc02c64885`へ進んでいることを観測した。これは上記初回cutoff後のSHA-only観測で、fetch・本文・path/blob未確認。巡回番号、内容、Build P225との対応、収載対象は未確認であり、検証済みとして扱わない。部門の後着refも前記のとおり未読。
