@@ -5498,3 +5498,11 @@ P218開始cutoffではHQ P214、B1 P225、B16 P222、B51代替P229、商業P226�
 - item08のB01–B15最新原典row、確認日、receipt。
 - P210 cutoff不一致を解く訂正原典。
 - 今回の返却P227に対するHQ検証・構築集約への収載確認。
+
+### HQ216後着実読（別cutoff）
+
+開始時の本部指定どおりHQ216の到着を確認し、commit `7f664a1ae329cf5049b69176e31016a374337ca9`（親 `b24582b9c8e3846aca81f73c9eac66405d6041a4`、subject `Record patrol 216 independent verification`）をfetchして実読した。`codex/returns/hq.md` blob `4356aff5245b69aa5d4de11cd57dc83a47dd01a8` の巡回216追補を差分全文で確認。HQ215完了本文/先端との照合を記録し、開始時の構築P217・部門cutoffと各返却path/blobを照合している。業務原票・現owner/claim・QA/受入recordを新たに提示したものではない。
+
+HQ216のB1 P226（`c843a7409d5e7b4a3623d2e2abc12349fac16a86`、blob `5580d00a24c182545a10a5f41c15328238004ff7`）は本文/path/blobを参照している。B1 P227（`09ae0f64efcb9939935754fd3f6a47977dba1f61`、blob `57857bc6c86376009588195eab25bc5688a0a31b`）は後着としてP218 cutoff後に区別されており、HQ216検証済みとは扱わない。HQ216自身のcutoffでは構築P217、P218/P219未着。今回のP228はHQ216・Build218各cutoffより後のため、まだHQ検証・構築集約済みではない。P210 cutoff表は訂正要・未解消のまま。
+
+実名custodian、B04/B06の現owner/claim、取引/QA/受入一次record、item08の正規locator・一次row・確認日・receiptは取得できたものがない。前節に書いた持ち主の役割とread-only経路は取得依頼仕様に留まり、担当実名や正規locatorを裏付けない。今回読了できたのはHQ/Buildおよび自部門のGit文書とそこに記載されたcutoff/blobのみ。
