@@ -1783,3 +1783,32 @@ HQ P187の主cutoff表は今回の部門先端より前の世代を対象にし�
 | B51–100 | `3358f823a3f7ff2c54cc027edecd53996b6da64a` | 未fetch・未読 |
 | commercial | `98089f3cca781c8af61e1fc71eb5850e0bc05c82` | 未fetch・未読 |
 | CORE | `e1e2277527ac7ccec0ea0f10f52b2c044f8c90ee` | 未fetch・未読 |
+
+## 巡回192 — HQ・部門返却実測登録（2026-12-03 JST）
+
+開始時 `git ls-remote --heads origin` 後fetch。作業branch `codex/build-out` の開始tip `886f6f36d6ec1cc4633f1d6b2e77176b5807b198`。HQ指定P188 `d1ad924e310b43e92af41659c2d4764ea9e9a005` は現HQ先端ではなく、その親。実測現HQ tipはP189 `a0e1208d2639137816a56473a031cc4557b60892`。HQ本文blobは指定P188 `ce24182eb04ba81cc4e0b0f8ae330ec081f715c6`、現P189 `dc3ee82fdfb4eb75aee5e899887f88df95fe8a91`。
+
+| 部門 | 開始時tip | 実読path — blob | 実読事項・留保 |
+|---|---|---|---|
+| 事業1–15 | `ed4c3398eae06476c45d12b1931d2a5347d18703` | `codex/returns/businesses-1-15.md` — `408bb1963dfb58f215b2e0ffb06d59e6494286db` | P192。B04/B06一次記録・owner/claim、job receipt/audit、CMD1020証跡未取得。|
+| 事業16–50 | `bcc1170e98d72cc80c94f8be9529d0deaf1f0974` | `codex/returns/businesses-16-50.md` — `c04a066c39565ed5adee106d3ccab731344bf438` | P193。特別5件のrow/key・owner/claim・writer/受付/判断原票未取得。|
+| 事業51–100 | `d404d136b00dd6092b0df91a4027a7aa14a32581` | `codex/returns/businesses-51-100-patrol193.md` — `e4d59e00390c8805c8f9c223ca0b5a2b3191a839` | P193要旨。B63/B86/B96/B97/B73とitem08原票未取得、HOLD50。指定 `3358f823…` は現在tipではなく一つ前。|
+| 商業 | `98089f3cca781c8af61e1fc71eb5850e0bc05c82` | `commercial-execution.md` — `fecb83aaef8b07b867bf589408d52c5205b67695`; `commercial-owner-handoff.md` — `a096e8938ec06934d023572f14313539367ad905`; `divisions/commercial-execution.md` — `c420322bda998cad35380d36978d170db02cddc4` | P194。正規tracker/current担当/最新照合日未取得、照会未送信。|
+| CORE | `e1e2277527ac7ccec0ea0f10f52b2c044f8c90ee` | `codex/returns/core.md` — `7ae03c8db5fe39e0daf4c3ad4256d67432d92728` | P194。Windows11群とCMD1020原票/ACK/検索未取得、BLOCKED。|
+
+HQ P189本文が記すB51 `3358f823…` と開始時実測B51 P193 `d404d136…` は別cutoff。今回のB51新先端はHQ P189の独立検証対象外。HQ本文にある環境接続不可は返却側の観測記録であり、この環境のls-remote/fetch成功とは矛盾解消済みとせず、観測面を区別して保存。
+
+構築P190本文のbranch表記を再照合。`45cd493ee70815910165d325987b9db4b8bb98f6` は `codex/build-out` の先端として記載され、現 `feat/initial-handover-index` tip `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` とは別。Git object/ancestor関係でも45cdはbuild-out履歴にあり、feat先端は7c5のまま。P190に「feat=45cd」という記載はなく、branch名の読み違いと判明。
+
+チェックリスト判定変更/PASS格上げなし。job/stabilityについて本巡回でライブpeekを追加していない。各未取得原票の取得元・役割は `FINAL-v2.md` の未取得表と各部門返却を参照。STOP/HOLD50維持、対外送信なし、job操作なし。
+
+### 巡回192 cutoff後ref再測定（先端のみ・未読）
+
+実読cutoff後の `git ls-remote --heads origin` でB1/B16/commercial/COREが前進。以下はSHAのみ記録。fetch・実読なし、巡回番号・内容推定なし、巡回192収載外。
+
+| branch | 観測tip | 扱い |
+|---|---|---|
+| B1–15 | `5160c92487e1075533b2850f6de2765530a8de7d` | cutoff後・未fetch/未読 |
+| B16–50 | `a46e3fbfe4588f1e068d373d98533a1f5464b4fb` | cutoff後・未fetch/未読 |
+| commercial | `8bed97f35803aec0032cd62b8c2e3de490a60348` | cutoff後・未fetch/未読 |
+| CORE | `7dedcbb2f11d19d0068f2792056e4a0e1ff59bbc` | cutoff後・未fetch/未読 |
