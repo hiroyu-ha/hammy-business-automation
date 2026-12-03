@@ -1639,3 +1639,15 @@ HQ P213 `7f880096fef1624b213b7ab5fd7378bf7d6fe547`の`codex/returns/hq.md` blob 
 - P210 cutoff表不一致の訂正commitまたは差異説明。
 - HQ P214/構築P215後着確認。
 - 業務原票、job/recipient証跡・7日安定、B51元レーン、Windows/CMD1020、clarify訂正/branch inventory。
+
+### 巡回224後着追補 — 構築P215
+
+返却更新中に構築P215 `910799b85a62b4e9d507341cf7e378e387af882b`が到着したためfetchして5更新文書を実読。FINAL-v2 `5b242b01f994535afd0e526b40dd0cf85617e1cb`、checklist `9e513b7edca1f27c939e6423b21e9c1d50506be1`、jobs dossier `8a5740044bb00a4412a5dea0de006471ff1ed0f0`、registry `e4bef1df65e2e36aec056f5d37a549725d1cad49`、stability ledger `165368390d64c0e83642d5dd71c52d787fd162f2`。P215はHQ P213/CORE P224を後着追補に含む。最終実読cutoffの商業refはP223で、本巡回の商業P224は後続・未収載。P210表不一致は未解消。jobはdelivery unknown、recipient証跡なし、同日観測のみ。
+
+未取得tracker項目の取得仕様は上段のとおり: 登録管理者からID・適用版・tab/view/schema、責任/ACL管理者からscope/custodian/権限行、assignment管理者から有効期間付きowner/claimと変更履歴、確定tracker閲覧権限者または監査ログ管理者から定義/timezone付きdate fieldまたはreconciliation eventをread-only取得し、本部が実体/scope/権限・期間・claim・date意味/timezone/最新eventを照合する。全原票未取得。照会文は送信しない。
+
+### やりのこしたことは？
+
+- 上記tracker/custodian・実担当・公式照合日の原票取得と本部照合。
+- P210 cutoff表不一致の訂正根拠、HQ P214/構築P216の到着後実読。
+- 事業1–15後着ref本文、業務原票、job receipt/recipient確認、7日安定、B51元レーン、Windows/CMD1020、clarify訂正/branch inventory。

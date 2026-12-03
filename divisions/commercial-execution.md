@@ -1372,3 +1372,11 @@ HQ P213 `7f880096fef1624b213b7ab5fd7378bf7d6fe547` / `codex/returns/hq.md` blob 
 正規trackerは登録管理者のread-only登録記録（ID、適用版、tab/view/schema）と責任/ACL管理者の現行scope行・ACLを組み合わせ、本部が実体/scope/custodian権限を照合する。実担当者は責任台帳管理者の期間付きassignment、owner/claim受諾欄、根拠ID、変更履歴を取得し、対象期間に有効な最新行を照合する。公式照合日は確定trackerの閲覧権限者から定義/timezone付きfield値、または監査ログ管理者からscope・時刻・更新履歴付きreconciliation eventをread-onlyで取得し、modified timestampと区別する。3項目とも未取得。照会文は送信しない。
 
 HQ P214・構築P215の到着後実読、P210表不一致の訂正根拠、業務原票/recipient証跡、7日安定、B51元レーン、Windows/CMD1020、clarify訂正/branch inventoryは残る。STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信なし。
+
+### 巡回224後着追補 — 構築P215
+
+更新中に構築P215 `910799b85a62b4e9d507341cf7e378e387af882b`が到着し、5更新文書を実読した。FINAL-v2 `5b242b01f994535afd0e526b40dd0cf85617e1cb`、checklist `9e513b7edca1f27c939e6423b21e9c1d50506be1`、jobs `8a5740044bb00a4412a5dea0de006471ff1ed0f0`、registry `e4bef1df65e2e36aec056f5d37a549725d1cad49`、stability `165368390d64c0e83642d5dd71c52d787fd162f2`。P215はHQ P213/CORE P224を後着cutoffで分ける。P215 final source cutoffの商業はP223であり、今回の商業P224は未収載。P210表不一致は未解消、delivery unknown、recipient証跡なし、7日安定未証明。
+
+事業1–15のrefは`77cc3b816a1a56189f11094906e722c469e318d0`へ進んだsha-only後着で、fetchしたが本文未読・巡回番号未確認。P215 cutoffには含めない。HQ P214/構築P216は未着・未読。tracker等の3項目は原票未取得で、詳細な持ち主役割・read-only取得先・本部照合条件は上記記録どおり。STOP/HOLD50維持、判定変更なし、対外送信なし。
+
+やりのこしたこと：tracker/custodian・実担当・公式照合日の原票取得と本部照合、P210表の訂正根拠、HQ P214/構築P216後着確認、B1後着refの本文、業務/job/recipient証跡、7日安定、B51元レーン、Windows/CMD1020、clarify訂正/branch inventory。

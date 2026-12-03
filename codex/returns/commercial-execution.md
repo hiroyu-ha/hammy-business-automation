@@ -3147,3 +3147,21 @@ HQ P213はP214/P215を対象とする旨の見出しを持つが、その本文�
 - P210 cutoff表不一致を直すcommitまたは時点差を説明する原典。
 - HQ P214および構築P215の後着実読。
 - 業務原票、job receipt・全履歴・settings audit・recipient側重複照合、7日安定、B51元レーン、Windows/CMD1020証跡、clarify項目4訂正commit・全branch inventory。
+
+### 巡回224後着追補 — 構築P215（別cutoff）
+
+巡回224の初回cutoffでは構築P214だったが、返却更新中の再測定で`codex/build-out`がP215 `910799b85a62b4e9d507341cf7e378e387af882b`へ前進。refをfetchしP215 commit（parent P214 `c1bbeaecbb9bcbc9faaa0127f1768e2f7a86f01f`、subject `Aggregate patrol 215 HQ and department returns`）の5更新文書を実読した:
+
+| path | blob SHA | 確認範囲 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `5b242b01f994535afd0e526b40dd0cf85617e1cb` | P215 cutoff・後着区分、HQ P213/CORE P224、各部門cutoff、P210不一致、未取得。最終実読cutoffはbuild P214・HQ P213・B1 P222・B16 P220・B51代替P225・商業P223・CORE P224。P216等は含まない。|
+| `codex/returns/build-out/checklist-proposal.md` | `9e513b7edca1f27c939e6423b21e9c1d50506be1` | 基準判定維持、item08 Not retrieved、判定変更/PASS格上げなし。|
+| `codex/returns/build-out/jobs-dossier.md` | `8a5740044bb00a4412a5dea0de006471ff1ed0f0` | 16:52 JST頃の7 job peek。6件completed/result ID一致、1件in_progress・latest resultは前run、deliveryは全件unknown。受領receipt/recipient証跡・全履歴/設定監査/重複照合なし。|
+| `codex/sessions/registry.md` | `e4bef1df65e2e36aec056f5d37a549725d1cad49` | HQ P213、B1/B16/B51/商業/COREのcutoffと後着参照を登録。|
+| `operations/stability-ledger.md` | `165368390d64c0e83642d5dd71c52d787fd162f2` | 同日refresh。7日連続安定の証明ではない。|
+
+P215はHQ P213・CORE P224を後着追補として含むが、B1 P220完了照合等の限界も維持する。P215の商業cutoffはP223。今回の商業P224はP215開始後着かつ最終cutoff外で、P215に集約・検証済みとしない。P215の後着欄はB51 P226まで記録するが、元レーン/業務原票は未取得。P210 cutoff表の不一致は未解消。job記録はread-onlyで、delivery unknown・recipient evidence未取得。設定変更・実行・再送なし。
+
+作業中に事業1–15 refも`77cc3b816a1a56189f11094906e722c469e318d0`へ前進した。後着refをfetchしたが本文は未読・巡回番号未確認で、本cutoffに含めない。HQ P213 `7f880096fef1624b213b7ab5fd7378bf7d6fe547`、構築P215 `910799b85a62b4e9d507341cf7e378e387af882b`、自部門P223 `b4f973665573fe50aedfe8fb20c8b642e5d928b7`はこの追補後の再測定でも不変。
+
+**やりのこしたことは？** tracker/custodian、実担当、公式照合日の原票と本部照合、P210不一致の訂正根拠、HQ P214/構築P216後着確認、B1後着refの本文読了、業務原票・job/recipient証跡・7日安定、B51元レーン、Windows/CMD1020、clarify訂正/branch inventoryが残る。
