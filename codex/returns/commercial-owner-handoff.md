@@ -2265,3 +2265,27 @@ STOP・HOLD50維持。対外送信なし。判定変更/PASS格上げなし。�
 - tracker登録/custodian・ACLの正本と、実assignment/claimの履歴を各管理役割から取得し本部照合。
 - 公式日付field定義と最新確定audit eventをfield/audit管理者から取得し本部照合。
 - P210訂正根拠または独立時点差原典を取得し訂正要否を確定。
+## 巡回254 — 原票請求要件とP210不一致の処置記録
+
+開始時commercial tip `26a2a22bb1bf4043cc49ff7652f4fc381b5dbb97`は巡回253完了SHAと一致。HQ P244 commit `5e7e269b82c4c2ab517b39858b99e4e6db099ef2` / `codex/returns/hq.md` blob `b87abfa61c4dc0a03f008c08e3f4f4e6020fd6de`とBuild P236 commit `402344be96b05b669d41a213749b10d052ec8c32` / `FINAL-v2.md` blob `162490fbfff1d8c0f443ed7e700d817351369d63`を実読。Build P236の部門cutoffは商業P253。HQ P243の商業cutoff P251とは別時点で、P253をHQ P243検証済みとは扱わない。
+
+### P210 cutoff表 — 内容特定、処置は未解消
+
+HQ P244が参照したBuild FINAL-v2 P210 blob `6d0e9914177a19619afd2c2c1f7c7d544a12f51d`の内部で、開始cutoff欄はB1 P214 / B16 P214 / B51代替P216 / 商業P216 / CORE P216。一方、「部門返却の実読」表はB1・B16・B51をP212、商業・COREをP214とする。読了表の値は宣言cutoff欄より旧い。P210 registry blob `b1dcd616749e04aece9b7f9348a9ddb5a618348b`は開始時ref/path/blobを記録しているが、どちらの表が正しいかは決めない。HQ P244とBuild P236の確認範囲には訂正commitも、正当な時点差を示すscope・時刻付き権威原典もない。処置は**訂正要・未解消**。誤記を公開返却から書き換えたり、時点差で解消したと推定したりしない。要るものは、訂正commitの親・path・blob・refと適用時刻、または表作成者/HQ保管者が提示する原典のrevision/time/scope履歴。HQがその根拠を両欄に照合してから訂正要否を確定する。
+
+### tracker・担当・公式日付の未取得原票
+
+| 未取得項目 | 要る原票 | 持ち主の役割と取得経路 | 本部確認 |
+|---|---|---|---|
+| 正規tracker/custodian | system-of-recordの登録ID、scope/schema、有効期間、custodian指定、ACL/責任台帳履歴 | tracker登録管理者とACL・責任台帳管理者から、承認済み非公開read-onlyで登録台帳/権限履歴 | 登録ID・scope・期間とcustodian権限の一致 |
+| 実担当者 | scope/期間付きassignment、claim受諾event、根拠ID、変更/解除履歴 | assignment台帳またはworkflow auditの管理者から、正規tracker確定後にread-only取得 | actor role、対象、受諾状態、根拠、有効期間 |
+| 公式最新照合日 | date field ID/定義、照合日と更新日の区別、timezone/scope、最新確定event ID・実施時刻・記録時刻・actor role・結果 | field権限管理者およびreconciliation/audit-log管理者から、正規tracker確定後にread-only取得 | field意味・timezone・scope、最新event選定、実施/記録時刻の区別 |
+
+候補Sheetの全タブ検索（前巡回までの記録）は探索証跡であって、登録原本・custodian・assignment/claim・公式date field/eventではない。本巡回で新原票やowner回答を取得しておらず、本部照合も未実施。照会文は送信していない。
+
+STOP・HOLD50維持。対外送信なし。判定変更/PASS格上げなし。未取得は未取得のまま。
+
+### やりのこしたことは？
+
+- tracker登録/custodian/ACL、現assignment/claim、公式date fieldと最新eventの原票を各管理役割から承認済みread-onlyで取得し、本部照合する。
+- P210のcutoff表不一致を解く訂正commitまたは権威ある時点履歴を取得し、HQが訂正要否を確定する。

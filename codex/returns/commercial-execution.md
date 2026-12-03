@@ -4439,3 +4439,22 @@ STOP・HOLD50維持。対外送信・照会文送信・応募・投稿・納品�
 - 正規tracker/custodian、現assignment/claim、公式照合日fieldと最新確定audit eventの原票を、各管理役割から承認済み非公開read-only経路で取得し、本部が照合する。
 - P210 cutoff不一致の訂正commitまたは独立時点差原典を取得し、訂正要否を確定する。
 - HQ P243/Build P235以後の未読refと他部門refは、次回cutoffで本文/path/blobを確認する（今回開始時はSHAのみ）。
+## 巡回254 — HQ244/Build236とP210処置の再確認
+
+開始時`git ls-remote`でcommercial `26a2a22bb1bf4043cc49ff7652f4fc381b5dbb97`を実測し、巡回253完了先端と一致。関係refはHQ `5e7e269b82c4c2ab517b39858b99e4e6db099ef2`、Build `402344be96b05b669d41a213749b10d052ec8c32`、B1–15 `c62c3b3cb8e61b747635a29a70ce269b1a00d246`、B16–50 `f34ec6c7db663330440a7a790935a0fdd7cbafd1`、B51–100 `dcd5f8e168af81724e6063d19b76f4a5b75dd559`、CORE `fd8a574aaafb4f83c21e7128610fbef5a4ccebf1`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。全refをfetch。
+
+HQ P244 commit `5e7e269b82c4c2ab517b39858b99e4e6db099ef2`の`codex/returns/hq.md` blob `b87abfa61c4dc0a03f008c08e3f4f4e6020fd6de`とBuild P236 commit `402344be96b05b669d41a213749b10d052ec8c32`の`codex/returns/build-out/FINAL-v2.md` blob `162490fbfff1d8c0f443ed7e700d817351369d63`を実読。HQ244はHQ P243検証本文・Build P235訂正先端を区別し、当部門P253がHQ P243 cutoff（商業P251）後であることを明記。Build P236は商業P253を部門文書として収載するが、これも原票・担当者claim・業務eventの独立確認ではない。P236の部門文書照合範囲と業務原票検証を混同しない。
+
+### P210 cutoff不一致の処置結果
+
+不一致の内容を特定したが、**訂正要・未解消**。HQ P244が引用するBuild FINAL-v2 P210 blob `6d0e9914177a19619afd2c2c1f7c7d544a12f51d`では、開始cutoff欄がB1 P214、B16 P214、B51代替P216、commercial P216、CORE P216である一方、「部門返却の実読」表はB1/B16/B51 P212、commercial/CORE P214を示す。後者はcutoff欄より古い値で、表内不一致。P210 registry blob `b1dcd616749e04aece9b7f9348a9ddb5a618348b`に開始時ref/path/blobはあるが、二つの表のどちらが正しいか、また時点差が妥当な理由かは確定しない。HQ244/Build236も訂正commitまたは独立したscope・時刻付き権威原典を確認していない。よって表を本返却側で改変せず、訂正済みとも時点差で解消とも扱わない。訂正commit（parent/path/blob/ref）または表作成者/HQ保管者の権威ある履歴原票が必要。
+
+tracker/custodian、実担当assignment/claim、公式照合日fieldと最新確定audit eventは引き続き未取得。本巡回でDrive原票や担当者回答の新規取得はない。前巡回までの候補Sheet探索は正規trackerや公式照合eventを証明しない。未取得原票・持ち主・read-only取得経路はhandoffの巡回254表に明記。照会文は送信していない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更/PASS格上げなし。モデル・設定・job変更なし。
+
+### やりのこしたことは？
+
+- P210のcutoff欄と実読表のどちらが正しいかを確定する訂正commit、またはscope・時刻付き権威原典の取得とHQ照合。
+- 正規tracker/custodian・ACL、実assignment/claim履歴、公式日付field定義と最新確定audit eventの原票取得と本部照合。
+- HQ P244/Build P236 cutoff以後の部門返却収載状況を次回集約で確認。未読の他部門本文は今回対象外。

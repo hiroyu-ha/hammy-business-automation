@@ -1864,3 +1864,12 @@ push前のref再測定ではB1 `100d7c8102c4e6c667984fddfef33485c76cd7c3`、B16 
 正規tracker/custodian、実担当assignment/claim、公式照合日fieldと最新確定audit eventは未取得。本巡回では新しいDrive原票や担当者回答は得ていない。前巡回までの候補Sheet全タブ探索（「照合日」0、「照合」17行）は候補探索にとどまり、正規原票の代わりにしない。必要な原票・持ち主役割・承認済み非公開read-only経路・本部照合項目は`codex/returns/commercial-owner-handoff.md`の巡回253表を参照。P210 cutoff不一致は訂正要・未解消で、訂正根拠/独立時点差原典なし。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし、job/モデル/設定変更なし。
 
 やりのこし: 正規tracker/custodianとassignment/claimの原票取得・本部照合、公式照合日field/audit event取得・本部照合、P210訂正根拠の取得と訂正要否確定。
+## 巡回254 — HQ244/Build236、P210処置
+
+開始時commercial先端`26a2a22bb1bf4043cc49ff7652f4fc381b5dbb97`は巡回253完了SHAと一致。HQ244 `5e7e269b82c4c2ab517b39858b99e4e6db099ef2`（`hq.md` blob `b87abfa61c4dc0a03f008c08e3f4f4e6020fd6de`）とBuild236 `402344be96b05b669d41a213749b10d052ec8c32`（FINAL-v2 blob `162490fbfff1d8c0f443ed7e700d817351369d63`）を実読した。Build236は当部門P253を文書として収載。HQ P243の商業cutoffはP251なので、P253はHQ P243検証済みではない。
+
+P210 cutoff不一致の内容を特定したが、処置は**訂正要・未解消**。FINAL-v2 P210 blob `6d0e9914177a19619afd2c2c1f7c7d544a12f51d`では開始cutoff欄がB1/B16 P214、B51代替/商業/CORE P216。一方「部門返却の実読」表はB1/B16/B51 P212、商業/CORE P214。P210 registry blob `b1dcd616749e04aece9b7f9348a9ddb5a618348b`の開始ref/path/blob記録だけでは差を解消しない。訂正commitまたはscope・時刻付き原典はHQ244/Build236で未確認。表を推測で直さず、時点差とも扱わない。
+
+正規tracker/custodian、実assignment/claim、公式照合日field/latest audit eventの原票は未取得。本巡回で新たなDrive原票/owner回答なし。必要原票・持ち主の役割・read-only取得経路・本部確認事項は`codex/returns/commercial-owner-handoff.md`の巡回254表を参照。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし、job/モデル/設定変更なし。
+
+やりのこし: P210 cutoff差を解く訂正原典の取得とHQ照合、tracker/custodian・assignment/claim・公式照合日原票の取得と本部照合、次回のHQ/Build cutoff確認。
