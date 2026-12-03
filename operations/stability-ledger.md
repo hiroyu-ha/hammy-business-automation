@@ -1142,3 +1142,13 @@ clock実測は2026-12-03 06:26 UTC（JST 15:26）。既存7 IDをread-only peek�
 - **Recovery:** no recovery event verified. The automation metadata does not provide settings-audit history or Windows/OS evidence.
 - **Boundaries:** read-only peek only; no job creation, modification, renaming, reactivation, manual execution or resend. STOP/HOLD50 retained; no external transmission.
 - **Stability:** this is a same-day refresh, not another day. Only one calendar day is represented; seven consecutive days are not established. No backfill or future prefill.
+
+## Day 1 refresh — 2026-12-03 JST, as of 16:18 (07:18 UTC)
+
+- Source: individually fetched read-only `automations_peek` responses for the exact seven IDs in `codex/returns/build-out/jobs-dossier.md`巡回213. No settings, run, or delivery action was submitted.
+- State: six active, one finished/disabled. Latest run and latest-result run IDs matched for all seven; all returned recorded status `completed`. The disabled intensive's latest run remains 11/30. Exact IDs/run IDs and times are recorded in `jobs-dossier.md`巡回213.
+- Result collection: delivery status is `unknown` for all seven. No receipt or recipient acceptance/application/rejection evidence was returned.
+- Duplicates: independently unverified; no recipient stable business ID/idempotency key and applied-event log was available.
+- Recovery: no new recovery evidence was returned; settings audit and Windows/OS evidence remain uncollected.
+- Boundary: read-only metadata checks only. No job creation/change/rename/reactivation/manual run/resend. STOP/HOLD50 retained; no external transmission.
+- Stability: same calendar day as earlier observations; this is not another stable day. Seven consecutive days are not established. No backfill or future prefill.

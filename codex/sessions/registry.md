@@ -2196,3 +2196,40 @@ P210 FINAL-v2内にも別の不一致がある。P210開始cutoffのB1 P214 `421
 - 読了後再測定ではB1–15が `86db194300d45271aa7bde995137f259c11e4fa9`、B51–100代替が `6d66e1e69ed00dc3aef408735516e73035f360fc`へ前進。SHA-only、未fetch・未読、本巡回対象外。HQ `c905efad…`、B16 `41d370ba…`、商業`d6fe74fc…`、CORE`24aedb56…`、clarify、featは開始cutoffから不変。
 
 詳細・未取得の閉じ方は [`FINAL-v2.md`](../returns/build-out/FINAL-v2.md) 巡回212節に記載。
+
+## 巡回213 source registry（2026-12-03 JST）
+
+開始時に`git ls-remote`で先端を実測後fetchし、作業中に前進したtipも再fetchして本文を読んだ。開始cutoff: build-out P212 `2c0e31bef39a15facac33dc1d69c0c716bb666d1`、HQ P209 `714ea2ab376330ab2f8a2a699914ca995062eb6e`、B1 P218 `bb2ac883d1f62fc0f89d92c6fe10bfccab7b786c`、B16 P216 `e1b1adf0082b3f9a834fa4024cc927ad7da25c61`、B51–100代替P220 `6727f642e9f3daf56c7eeb40c8b77c7b82ad116c`、commercial P219 `bcc7bdaafef561a0b69018e80b21cb0515c822a7`、CORE P219 `add45c135efcc4a0519aba2c6847160ba358067a`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。
+
+| 返却 | 実読commit — path — blob SHA | cutoff上の状態 |
+|---|---|---|
+| HQ P209 | `714ea2ab376330ab2f8a2a699914ca995062eb6e` — `codex/returns/hq.md` — `4177c053045ea4d3de3f95fe7d31bce3f459fffa` | 開始時tip。P209/CORE P218のref照合を記録。|
+| HQ P210 | `6b9a4a28df3ffe12fde6ed2ff99b6a05716a2066` — `codex/returns/hq.md` — `6036d0aecada813b1309f565eef02e0c300d85bd` | 開始後後着・追加fetch/実読。P210 cutoff表は未解消。|
+| B1–15 P219 | `b9293f4f21e5b1334d997095052bd6f9b8078973` — `codex/returns/businesses-1-15.md` — `f4dfc490caac97abc9410bbce1bd7ed6a380cfdd` | 開始後後着・実読。HQ210 cutoff後。|
+| B16–50 P217 post-push観測 | `2bfaa887939d0475c6114bcc26a335dcba5f53a6` — `codex/returns/businesses-16-50.md` — `a6d8c93c1561e59b412569526b60bf845a8fba29` | 開始後後着・実読。P217 post-push ref観測を含むが、新規業務原票なし。|
+| B51–100代替P221 | `7b2faff72061a9737c5b96f6b738a07989d749e0` — `codex/returns/businesses-51-100-patrol221.md` — `a654facf768efb794cbcb6bb51476a5cc4225c64` | 開始後後着・最小要旨全文実読。元レーンは独立ref/本文未取得。|
+| Commercial P219 | `bcc7bdaafef561a0b69018e80b21cb0515c822a7` — `codex/returns/commercial-execution.md` `766a8010044e716ff6dae98bc2621c75f8bd7930`; `codex/returns/commercial-owner-handoff.md` `3664608f9f4dc6e7385b36d40c50e7fa13e4b96b`; `divisions/commercial-execution.md` `c4bdc5f1044976d142dbc26198cfda3357a05759` | 開始時tip。正規tracker/current owner/公式最新照合日未取得。|
+| CORE P220 | `b1b66f1793b5c47c466c652f30a3441331e643f9` — `codex/returns/core.md` — `687b33feeb5d060e09132899a894d8451dd48af0` | 開始後後着・実読。Windows11群未取得、CMD1020 BLOCKED。|
+
+HQ P210 cutoffはB1 P218、B16 P216、B51代替P220、commercial P219、CORE P219。したがってB1 P219、B16 P217/P218、B51 P221、CORE P220はHQ P210検証対象外。CORE P209参照訂正はCORE P218 `24aedb56653e48d7f2b1ba18f48ddaef0c66c748` / `codex/returns/core.md` blob `237715dcf138458e29fb220011f35f05ed67062f`に記録され、HQ P209とP210は元P209のGit ref/path/blob整合を確認した。これは文書参照訂正の検証で、実業務原票の検証ではない。
+
+P210 FINAL-v2の開始cutoffと本文中の実読表の部門SHAに時点差がある。HQ P209/P210・構築P212も未解消として記録。訂正commitまたは時点差の明示説明は未取得。P210の履歴表を削除・書換えせず、状態は「訂正要・未解消」。
+
+基準feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。判定変更・PASS格上げなし、STOP/HOLD50維持。対外送信なし。既存job変更・新設・再有効化なし。
+
+### 巡回213後着追補（HQ P211および3返却）
+
+HQ P211 `b340ec67229c37217fd76cc9227791a4d1106a2b` — `codex/returns/hq.md` blob `9b6a85ac7b5262b85e4ab92fa5bacd5f27fc72ee`を実読。検証cutoffはB1 P219、B16 P217 post-push観測 (`2bfaa887939d0475c6114bcc26a335dcba5f53a6`)、B51代替P221、商業P219、CORE P220、build-out P212。P210 cutoff表は未解消、CORE P218/P209参照は文書ref/path/blob整合を確認。
+
+| 追加後着返却 | 実読commit — path — blob SHA | 状態 |
+|---|---|---|
+| B51–100代替P222 | `5ca1acfb5b15eb5c2afc292232b9971f7411855f` — `codex/returns/businesses-51-100-patrol222.md` — `e987c12312b043f8a9afbc9a39e50d6c619a171d` | HQ P211 cutoff後。元レーンref/本文・業務原票未取得。|
+| Commercial P220 | `647f80785157eecc14628b5063ae30ff85e12e7e` — `codex/returns/commercial-execution.md` `276e9617f46f1f3929d8f2e14df178d79af6e6d4`; handoff `f9570b3810cde37dfb554e3734e10b4e6a021eba`; `divisions/commercial-execution.md` `c0230e1e3f4a1eb7343b562b5116e25426156e37` | tracker・実担当・公式最新照合日は未取得。HQ P211 cutoff後。|
+| CORE P221 | `3f3ca1f14528c035f76a115fb02850492fd9cb8e` — `codex/returns/core.md` — `a968121124f9894fe047742a87de3130bc7bd0d2` | Windows原票11群未取得、CMD1020 BLOCKED、job証跡未取得。HQ P211 cutoff後。|
+
+2026-12-03 16:22 JST再測定の後着先端を全てfetchして実読した。CORE P209 ref訂正はCORE P218に記録、HQ P209/P210/P211の文書検証記録あり。P210 FINAL-v2 cutoff表は訂正要・未解消のまま。build-out P213は未着・未読。STOP/HOLD50維持、判定変更なし。
+
+### 巡回213最終追補 — B1–15 P220
+
+B1–15 `codex/businesses-1-15-return@17c7fdaf20ad97594cf8d4dacc19a0f83fdcec3b` — `codex/returns/businesses-1-15.md` blob `90035ca2f2b5997f5570d4190ab09a3c11ee5bd4`を開始後後着として実読。HQ P211 cutoff後。P210表不一致、B04/B06・job/CMD1020・item08の原票未取得を維持。2026-12-03 16:25 JST再測定の最新先端はHQ P211 `b340ec67229c37217fd76cc9227791a4d1106a2b`、B1 P220 `17c7fdaf20ad97594cf8d4dacc19a0f83fdcec3b`、B16 P217 post-push観測 `2bfaa887939d0475c6114bcc26a335dcba5f53a6`、B51代替P222 `5ca1acfb5b15eb5c2afc292232b9971f7411855f`、商業P220 `647f80785157eecc14628b5063ae30ff85e12e7e`、CORE P221 `3f3ca1f14528c035f76a115fb02850492fd9cb8e`、build-out P212 `2c0e31bef39a15facac33dc1d69c0c716bb666d1`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。全返却SHAをfetchし、該当追補を実読した。
+最終push直前の2026-12-03 16:26 JST `git ls-remote`でも、上記16:25再測定の全refは不変だった。

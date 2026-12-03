@@ -750,3 +750,15 @@ HQ P183 `839550e0e672ecb9af60de2b0b410b4f6e66e5b6`およびB1 P186 `9d8193cc7561
 ## 巡回211 同期確認（2026-12-03 JST）
 
 基準 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。今回読了したHQ208・5部門返却はGit文書の参照とcutoffの検証であり、業務原票の新規確認ではない。判定変更・PASS格上げなし。02/19は現行本体どおりPASS、他18項目も本体判定を維持し、項目08はNot retrievedのまま。本体は未編集。HQ208が指摘したP210 FINAL-v2のcutoff表不一致とCORE P217のP209 source SHA/巡回番号不一致は未訂正として記録し、判定変更の根拠にしない。詳細は[FINAL-v2巡回211](FINAL-v2.md)。STOP/HOLD50維持。
+
+## 巡回213同期確認（2026-12-03 JST）
+
+基準本体は`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。今回実読したHQ P209/P210と各部門返却はGit文書の参照・cutoff確認であり、業務原票の新しい独立照合ではない。項目02・19はPASS、他18項目は本体判定どおり、項目08はNot retrievedのまま。判定変更・PASS格上げなし。本体`acceptance/checklist-20.md`は変更していない。P210 cutoff表の不一致は未解消。CORE P217/P209参照誤記はCORE P218の文書訂正とHQ P209/P210によるref/path/blob照合を確認したが、これを業務原票の確認とはしない。STOP・HOLD50維持。詳細なcutoff/path/blobと未取得は[FINAL-v2巡回213](FINAL-v2.md)および[registry巡回213](../../sessions/registry.md)。
+
+### 巡回213後着追補（2026-12-03 JST）
+
+HQ P211と後着B51 P222・commercial P220・CORE P221を実読した。全て文書/Git参照と返却自己記録で、業務原票の独立照合ではない。基準本体`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`の判定を維持（02/19 PASS、他18項目は本体どおり、08 Not retrieved）。判定変更・PASS格上げなし。本体未編集。HQ P211 cutoff後の後着返却をHQ検証済みと扱わない。P210 cutoff表の不一致は未解消。CORE P209参照はCORE P218訂正とHQ文書照合済み。詳細は[FINAL-v2巡回213追補](FINAL-v2.md)・[registry巡回213追補](../../sessions/registry.md)。STOP/HOLD50維持。
+
+### B1–15 P220後着同期確認（2026-12-03 JST）
+
+B1 P220 `17c7fdaf20ad97594cf8d4dacc19a0f83fdcec3b` / `codex/returns/businesses-1-15.md` blob `90035ca2f2b5997f5570d4190ab09a3c11ee5bd4`を実読した。HQ P211 cutoff後の部門返却で、業務原票の独立確認ではない。基準feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`に判定を同期維持。02/19=PASS、他18項目は本体どおり、08=Not retrieved。判定変更・PASS格上げなし。本体未編集。P210 cutoff表不一致は未解消、STOP/HOLD50維持。詳細は[FINAL-v2巡回213 P220追補](FINAL-v2.md)。

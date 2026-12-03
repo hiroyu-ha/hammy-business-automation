@@ -1234,3 +1234,19 @@ peekのAPIは各IDのlatest run/resultしか返さず、next timeが過ぎたact
 | `6b05900f418481918dd2d08bec65ef5a` | active / 毎時45分 / 16:45 | `e96a669b-b6bc-8332-94c4-c0218ac96b7b` — 15:45 / 15:45:49 / 15:49:22 | completed / yes / unknown |
 
 管理画面metadata上はactive 6、finished/disabled 1。active各IDのlatest runは12/03でcompletedと返るが、これは全履歴の取得ではなく、配送receipt・宛先側の受領/適用証明ではない。deliveryは全7件`unknown`。recipient側stable business ID/idempotency key・適用ログがないため、重複の有無も未確認。設定監査と全run historyも未取得。
+
+## 巡回213 read-only再確認（2026-12-03 16:18 JST）
+
+既存7 IDだけを個別`automations_peek`で再確認。状態変更・新設・再有効化・改名・手動実行・再送はしていない。時刻はAsia/Tokyo。最新runとlatest-result run IDは7件すべて一致し、記録状態はcompleted。これらはlatest metadataであって全履歴ではない。
+
+| exact job ID | 管理状態 | latest run ID | scheduled / started / completed (JST) | latest result / delivery |
+|---|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | active | `7ddb5849-c564-832f-ac70-493cdbe8c621` | 15:00 / 15:02:48 / 15:06:30 | completed / unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | active | `23b7ac37-af3c-832e-9ec6-0ed1fc5918e3` | 16:09:49 / 16:05:39 / 16:11:41 | completed / unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | finished・disabled | `5159a553-8018-8332-a65a-06faa58a1a75` | 11/30 23:00 / 23:01:48 / 23:07:57 | completed / unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | active | `f4e8dd2f-7184-8324-9981-06418a0f8baa` | 15:30 / 15:29:00 / 15:33:45 | completed / unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | active | `83e1c0da-3b30-8323-96d5-9457fea27f4b` | 12/03 08:00 / 07:59:31 / 08:04:05 | completed / unknown |
+| `6b05ba93e590819189c44d2e0b766710` | active | `1c1eaebe-feb4-8329-bd72-76d97eeae690` | 15:00 / 14:59:11 / 15:02:19 | completed / unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | active | `e96a669b-b6bc-8332-94c4-c0218ac96b7b` | 15:45 / 15:45:49 / 15:49:22 | completed / unknown |
+
+管理状態はactive 6、finished・disabled 1。受信・適用・拒否のrecipient側ログ、各runのdelivery receipt、settings audit、stable business ID/idempotency keyによる独立重複照合は未取得。delivery unknownを成功や重複なしへ読み替えない。7日連続の安定認定なし。
