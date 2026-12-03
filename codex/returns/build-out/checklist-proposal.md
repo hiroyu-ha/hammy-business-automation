@@ -913,3 +913,8 @@ feat参照先は `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`（開始時ls-remote
 ## 巡回230提案同期（判定据置）
 
 本体参照feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`を維持。HQ P236本文・後続注記と、B1 P249、B16 P239、B51代替P255、商業P246、CORE P249のpath/blobをFINAL-v2およびregistryに記録した。今回の返却は文書と参照の記録で、業務原票・現claim/owner・delivery receipt・Windows実機証跡を新たに独立照合したものではない。HQ検証cutoff後の返却をHQ検証済みとして扱わない。20項目の判定は本体に同期して据置き、項目変更・PASS格上げなし。本体ファイルは編集していない。P210不一致は訂正要・未解消、訂正原典なし。STOP/HOLD50維持。
+
+
+## 巡回231同期（判定据置）
+
+現行本体はfeat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。HQ P237検証本体と後続ref注記、B1 P249本文・post-push注記、B16 P240、B51代替P255・P256注記、商業P246、CORE P250をGit blobまで照合した。各返却は文書/Git参照の証拠であり、業務原票・current owner/claim・receipt・Windows実機証跡を独立確認していない。B1 P250はfetch時後着refのSHAのみで本文未読。P210 cutoff不一致は訂正要・未解消、訂正原典なし、時点差未確定。判定変更・PASS格上げなし。本体表は編集していない。STOP/HOLD50維持。

@@ -2712,3 +2712,16 @@ HQ P236本文の文書cutoffはB1 P248、B16 P238、B51代替P253相当、商業
 ### 巡回230読了後のref測定（SHA-only）
 
 2026-12-03 21:33 JST頃の再`git ls-remote`でHQ `6486c7bf9edd0be3e4941dfa11e4b09545e7217e`、B1 `33bcd02db1c42bbee007cd85a1d28fd6e1d17bea`、B16 `44946659476617d431bdc42681403fec54da9aa8`、CORE `0290f2d8fd075cdb9d06731ba4b7e28b8972e375`へのref前進を確認。開始時に読了したHQ P236/指定後続注記、B1 P249、B16 P239、CORE P249より後着。各後着refはSHA-only、未fetch・未読・未集約。内容、巡回番号、完了/検証は推測しない。Build `3567e863480a77e36f5b47400601a21386ecfa9d`、B51代替`0e1ac9598ea4d594647a7d2aa6a746ac8d34bcf0`、商業`ba150b87af89a35f0a95d370e17f3f0a8e8ef164`、feat`7c5bc3676093a65d7c60865734f8ca683a3f5dc5`は不変。
+
+
+## 巡回231 返却集約の登録（2026-12-03 JST）
+
+- P230完了: `076642da9e60d279407249b4c37e6915a8af22a6`。開始時`ls-remote`とHEADが一致。
+- 開始時cutoff: HQ `6486c7bf9edd0be3e4941dfa11e4b09545e7217e`（検証本体`e1d78d16f922b44911dce9a2e6dc7f53d6694263`、blob `6a48d451354acc681613bba4164380a60810a817`。tip注記blob `1f1dc4e107de93c9094a39cdb31c60e8a61d8afb`）、B1 P249 payload `6444ca4ab84079409687ef5a8a63b1446bf6ce3d`（blob `2bb68a41bd0dd0e64a85a1a363873048f559c251`）と最終ref注記`33bcd02db1c42bbee007cd85a1d28fd6e1d17bea`（blob `ba5ffe9451349f26c42bffaa3c04c4a3578813a4`）、B16 P240 `44946659476617d431bdc42681403fec54da9aa8`（blob `225c6cae6c2ac174a25030499798bb14101f0ca9`）、B51 alt P255 `0e1ac9598ea4d594647a7d2aa6a746ac8d34bcf0`（blob `eb7be7304e159d86c33af29b50a3cf1f48c4ac77`）およびP256後続注記`90c5d80c62acd84132be2ce73c1921174997e538`（`codex/returns/businesses-51-100-patrol256.md` blob `f1db7cdb7c11ac6977f83385c10c909ba1cee1db`）、商業P246 `ba150b87af89a35f0a95d370e17f3f0a8e8ef164`（3 path/blobはFINAL-v2記載）、CORE P250 `0290f2d8fd075cdb9d06731ba4b7e28b8972e375`（blob `c8fc667813f64882c3b3891d32276fb2dab1a879`）、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。
+- HQ P237 cutoffはB1 P248/B16 P238/B51 alt P253/商業P245/CORE P248/Build P228。今回の部門返却をHQ検証済みと扱わない。B1 P249本文push 6444…と後続ref注記33bcd…を分離して記録。
+- fetch時B1 tipは`fcddc75e7d56eac3518c5b66262e379dcb1cdf17`へ進行済み（P250と報告された後着ref）。本文未読、今回未集約。B51開始tip 90c5…はP256注記であり、P255返却と注記を別々に記録・実読。元レーン未読。
+- P210 cutoff表は訂正要・未解消。訂正commitなし、時点差の原典なし。
+- 既存7ジョブread-only peekのrun-stateと7日安定同日記録はFINAL-v2 / jobs-dossier / stability-ledger巡回231参照。判定変更なし。STOP/HOLD50維持。対外送信なし。
+
+### 巡回231 作業中の追加ref測定（21:40 JST、SHA-only）
+Build tipは開始時から`076642da9e60d279407249b4c37e6915a8af22a6`で不変。HQ `5abd6cf86ec765a879f510a8aa6b8c7f0bff57ac`、B1 `781b2b8015d9d007e6e03610a77c5943ab98d6f0`、B16 `047c1c96dc5c4d0497baff24912e675d3f39697f`、商業`2f1d428828b9230b0542a282f987c7ef4922ade2`、CORE `18bcb319d9478849fb5355f0d44b2cbb26105e17`へ前進を観測。B1はfetch後の`fcddc75e7d56eac3518c5b66262e379dcb1cdf17`からも前進。新tipは未読・未集約で、巡回番号/本文/完了を推定しない。B51代替`90c5d80c62acd84132be2ce73c1921174997e538`、feat`7c5bc3676093a65d7c60865734f8ca683a3f5dc5`は開始時から不変。

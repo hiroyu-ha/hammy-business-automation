@@ -1344,3 +1344,19 @@ peekはread-only metadataのみで、全run履歴・receipt・宛先側受領/�
 | `6b05900f418481918dd2d08bec65ef5a` | active/enabled | `e07ab646-b650-832f-a084-b4abb39a5ed1` 20:45 / 20:48:08 / 20:50:26 | completed; delivery unknown | 未確認 |
 
 管理状態は6 active/enabled、1 finished/disabled。scheduled_for/start/endはautomation metadataからJST換算。completedはrun記録上の結果で、配信成功を意味しない。全run履歴、receipt、宛先側受領/適用/拒否event、設定監査、payload/stable business ID/idempotency keyの照合資料は未取得。したがって当日の全発火・重複なし・配信成功は独立確認できない。復旧eventは今回peekでは見えなかったが、復旧履歴全体を確認したとは扱わない。7日連続安定とは認定しない。job変更・新規作成・再有効化・手動実行・再送なし。STOP/HOLD50維持、対外送信なし。
+
+## 2026-12-03 JST — 巡回231 read-only日次観測（21:40頃）
+
+既存7 job IDを管理metadataで再確認。run欄は最新run/resultの観測で、当日の全run履歴ではない。6件active/enabled、1件finished/disabled。発火runは最新metadataに見える範囲のみ記載する。
+
+| job ID | 状態 | 今日の最新run（JST、予定→開始→終了） | run結果 | 重複・receipt |
+|---|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | active | `ef94e423-0210-8323-8c6e-830414e1aa15` 21:00→20:56:06→21:00:53 | completed | receipt未取得、独立照合できず |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | active | `0ebecae8-cde4-832b-9fc0-e170a7ef30bc` 21:09:49→21:09:57→21:15:56 | completed | receipt未取得、独立照合できず |
+| `6b0637c0d84c81918b39426079e2bdbe` | finished/disabled | 今日のrunはpeekで観測せず。最新recordは11/30 23:00→23:01:48→23:07:57 | completed（過去日） | 12/03発火を全履歴から確認できず。重複未確認 |
+| `6b0613a89ce081918c5eafe9357893c6` | active | `e42b0ed3-5cc4-832c-9a7a-eba7f5c23c00` 21:30→21:26:02→21:34:55 | completed | receipt未取得、独立照合できず |
+| `Automation_ef584e3760788191bc70294b263500b4` | active | `83e1c0da-3b30-8323-96d5-9457fea27f4b` 08:00→07:59:31→08:04:05 | completed | receipt未取得、独立照合できず |
+| `6b05ba93e590819189c44d2e0b766710` | active | `2f77fa2d-afb8-8331-957c-673c935fb082` 21:00→20:55:15→20:57:31 | completed | receipt未取得、独立照合できず |
+| `6b05900f418481918dd2d08bec65ef5a` | active | `e07ab646-b650-832f-a084-b4abb39a5ed1` 20:45→20:48:08→20:50:26 | completed | receipt未取得、独立照合できず |
+
+**結果回収:** latest-run/resultのID一致とcompleted状態は確認。deliveryは未取得。**重複:** payload/business ID/idempotency keyとdelivery receiptを宛先側event auditへつなぐ証跡がないため未確認。**復旧:** 今回のpeekに復旧eventはなく、全履歴も未取得。**安定性:** 今日の1日分の部分観測として記録。7日連続安定とは認定しない。必要な次情報は各job管理画面のRun history全件、Delivery detail/receipt、settings audit、同一業務キーの宛先event audit。jobs-dossier巡回231にIDごとの詳細を併記。job操作なし、STOP/HOLD50維持、対外送信なし。

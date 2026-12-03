@@ -4375,3 +4375,49 @@ feat本体参照`7c5bc3676093a65d7c60865734f8ca683a3f5dc5`を維持。checklist�
 ### 読了後のref前進（SHA-only・未読）
 
 実読後の再`git ls-remote`（2026-12-03 21:33 JST頃）では、HQ `a2929da2233efc388dfb9c19cce780c42032b2d7`→`6486c7bf9edd0be3e4941dfa11e4b09545e7217e`、B1 `6444ca4ab84079409687ef5a8a63b1446bf6ce3d`→`33bcd02db1c42bbee007cd85a1d28fd6e1d17bea`、B16 `5de3ef8a2003d5a91ac789fec2536567c69e1789`→`44946659476617d431bdc42681403fec54da9aa8`、CORE `f8d51ec30a187869b275585c8cc97fab827702c9`→`0290f2d8fd075cdb9d06731ba4b7e28b8972e375`へのref前進を観測した。Build `3567e863480a77e36f5b47400601a21386ecfa9d`、B51代替`0e1ac9598ea4d594647a7d2aa6a746ac8d34bcf0`、商業`ba150b87af89a35f0a95d370e17f3f0a8e8ef164`、feat`7c5bc3676093a65d7c60865734f8ca683a3f5dc5`は同再測定では不変。前進分は初回読了cutoff後のrefのみで、fetchも本文/path/blob読了もしていない。巡回番号、完了状態、内容、検証範囲は不明で、今回未集約・未検証。
+
+
+## 巡回231集約 — HQ P237・部門P249/P240/P255/P246/P250（2026-12-03 JST）
+
+### 巡回230完了の照合
+開始時の`git ls-remote`で`codex/build-out`先端は`076642da9e60d279407249b4c37e6915a8af22a6`であり、開始時HEADと一致。既存commit subjectは`Aggregate patrol 230 HQ and department returns`、parentは`3567e863480a77e36f5b47400601a21386ecfa9d`。P230の記録本文・更新対象5ファイルを実読済み。今回の開始cutoffはこの先端。
+
+### 開始時の測定と実読範囲
+開始時に`git ls-remote`し、その後`fetch origin '+refs/heads/*:refs/remotes/origin/*'`を行った。開始時tip: Build `076642da9e60d279407249b4c37e6915a8af22a6`、HQ `6486c7bf9edd0be3e4941dfa11e4b09545e7217e`、事業1–15 `33bcd02db1c42bbee007cd85a1d28fd6e1d17bea`、事業16–50 `44946659476617d431bdc42681403fec54da9aa8`、事業51–100代替 `90c5d80c62acd84132be2ce73c1921174997e538`、商業 `ba150b87af89a35f0a95d370e17f3f0a8e8ef164`、CORE `0290f2d8fd075cdb9d06731ba4b7e28b8972e375`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。
+
+| 返却 | 実読commit / parent | path — blob SHA | 確認できたこと／未取得 |
+|---|---|---|---|
+| HQ P237検証本体 | `e1d78d16f922b44911dce9a2e6dc7f53d6694263` / `a2929da2233efc388dfb9c19cce780c42032b2d7` | `codex/returns/hq.md` — `6a48d451354acc681613bba4164380a60810a817` | P237本文を実読。文書/Git参照の照合と過去cutoffを記載。業務原票・current claim・receipt・実機証跡の独立確認ではない。tip `6486c7bf…`は同検証の後続ref注記（同path blob `1f1dc4e107de93c9094a39cdb31c60e8a61d8afb`）で、検証本体として扱わない。|
+| 事業1–15 P249最終返却 | 本文 `6444ca4ab84079409687ef5a8a63b1446bf6ce3d` / `fbab26e3dadd8dfa326edc79d2185e526aeaf619`、post-push注記tip `33bcd02db1c42bbee007cd85a1d28fd6e1d17bea` | `codex/returns/businesses-1-15.md` — 本文blob `2bb68a41bd0dd0e64a85a1a363873048f559c251`、注記blob `ba5ffe9451349f26c42bffaa3c04c4a3578813a4` | 6444はP249の本文push、33bcdはその後のref/cutoff注記。両者を区別して読了。B04/B06の現行取引・owner/claim・QA/receipt、項目08の全一次記録は未取得。P249はHQ P237記載cutoff外。|
+| 事業16–50 P240 | `44946659476617d431bdc42681403fec54da9aa8` / `5de3ef8a2003d5a91ac789fec2536567c69e1789` | `codex/returns/businesses-16-50.md` — `225c6cae6c2ac174a25030499798bb14101f0ca9` | 35事業のrow/key・確認日・receipt・custodian/claimの裏取り未取得。B20 writer/audit、B35/B44受付I/O、B41/B45のdecision/notice/transfer原票未取得。P210不一致を解く原典なし。HQ P237の実読cutoff後。|
+| 事業51–100代替 P255 | `0e1ac9598ea4d594647a7d2aa6a746ac8d34bcf0` / `fe49486b28617b22b00c9b009e76b1dfcbbb9bdc` | `codex/returns/businesses-51-100-patrol255.md` — `eb7be7304e159d86c33af29b50a3cf1f48c4ac77` | B63/B86/B96/B97/B73等の業務原票、現owner/claim、QA・受入未取得。元レーンは未読。HOLD50維持。|
+| 事業51–100 P256後続注記 | `90c5d80c62acd84132be2ce73c1921174997e538` / `dd063e855779cee871e6429c9aba851c9f2633b5` | `codex/returns/businesses-51-100-patrol256.md` — 同ファイルの注記を実読 | P255の読了後refとして開始時に観測。P255返却と構築P230のref更新のみを記録し、業務原票取得を示さない。P255本文とP256注記を別扱いにした。|
+| 商業P246 | `ba150b87af89a35f0a95d370e17f3f0a8e8ef164` / `3a24b7655d8116c1c34d6c89350338f4df603c54` | `codex/returns/commercial-execution.md` — `5ace4b2b979438c8a3b23bf8604857922efe3d9e`; `codex/returns/commercial-owner-handoff.md` — `642a0e1ac5c0fad021e1bdfb44b3ac19a0b1df73`; `divisions/commercial-execution.md` — `edea3d43f316b809ddd4a2c9bf5e29fde928937e` | 正規tracker/custodian、現owner/claim、最新照合日原票未取得。案件値は転記していない。|
+| CORE P250 | `0290f2d8fd075cdb9d06731ba4b7e28b8972e375` / `f8d51ec30a187869b275585c8cc97fab827702c9` | `codex/returns/core.md` — `c8fc667813f64882c3b3891d32276fb2dab1a879` | Windows原票11群未取得、CMD1020 BLOCKED維持・ACK/後状態未取得。job receipt・設定監査・独立重複照合も未取得。|
+
+HQ P237本文が記載するcutoffはB1 P248、B16 P238、B51代替P253、商業P245、CORE P248、Build P228。今回の対象部門先端は同文書の独立検証cutoff後であり、HQ検証済みとはしない。HQ P237の指定tipに付いたref注記を独立検証本体と混同しない。
+
+### P210 cutoff表
+**訂正要・未解消。時点差とは確定できず、訂正原典も未取得。** 今回実読した文書に訂正commitまたは時刻付き独立説明原典はない。表を独自修正せず、未解消として維持する。
+
+### 既存7ジョブ・安定台帳
+2026-12-03 21:40 JST頃、既存の7 exact IDをread-only peekで再確認。6件はactive/enabled、1件はfinished/disabled。最新run metadataは全件でrun IDとlatest-result IDが一致し、recorded statusはcompleted、failure flag=false。ただしdelivery statusは不明で、receiptや宛先側記録なし。周回時刻はschedule metadataからの周期表示、run時刻はUTCをJSTへ換算したもの。全run履歴ではない。ID・周期・run detailは`jobs-dossier.md`巡回231に記録。payload識別子/idempotency keyとreceiptを宛先event auditへ結ぶ情報がなく、独立重複照合はできない。安定台帳には同日観測を追記するが7日連続とは認定しない。
+
+### 判定・活動範囲
+feat本体tip `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`を参照し、チェックリスト判定は変更しない。PASS格上げなし。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。jobの作成・変更・改名・再有効化・手動実行なし。今回のP237・部門返却の差分に、セレブリックス関連の新たな作業記載は確認できず、最新活動は本集約である。
+
+### 読了後のref前進（SHA-only・未読）
+fetch時にB1は開始時`33bcd02db1c42bbee007cd85a1d28fd6e1d17bea`から`fcddc75e7d56eac3518c5b66262e379dcb1cdf17`へ進んでいた。P250とされる実先端だが本文/path/blobは読まず今回未集約。開始時B51 tip `90c5d80c62acd84132be2ce73c1921174997e538`はP256 post-push注記であり、そのP256注記も読了した。B51元レーンは未読。
+
+### やりのこしたことは？
+- 現owner/claimと事業別一次原票（B04/B06、B20、B35/B44、B41/B45、B73およびitem08一覧）を正規保管者から取得。
+- B51–100元レーンの本文、Windows原票11群、CMD1020 BLOCKED後の状態/ACK原票を取得。
+- 7ジョブの配信receipt、設定監査、全run履歴と宛先側event auditを取得し、安定重複を独立照合。
+- 商業trackerの正規所在・ownerと最新照合日原票を取得。
+- P210 cutoff表不一致の訂正commitまたは時点差を示す独立時刻付き原典を取得。
+- 7日連続の安定記録を実測で継続。
+- B1 P250後着tip `fcddc75e7d56eac3518c5b66262e379dcb1cdf17`はSHA-onlyで未読・未集約。
+
+### 作業中の追加ref前進（2026-12-03 21:40 JST測定・SHA-only）
+
+再`ls-remote`ではBuildは開始値`076642da9e60d279407249b4c37e6915a8af22a6`のまま。開始時からHQ `5abd6cf86ec765a879f510a8aa6b8c7f0bff57ac`、B1 `781b2b8015d9d007e6e03610a77c5943ab98d6f0`（fetch後に観測した`fcddc75e7d56eac3518c5b66262e379dcb1cdf17`からも前進）、B16 `047c1c96dc5c4d0497baff24912e675d3f39697f`、商業 `2f1d428828b9230b0542a282f987c7ef4922ade2`、CORE `18bcb319d9478849fb5355f0d44b2cbb26105e17`へ前進していた。B51代替 `90c5d80c62acd84132be2ce73c1921174997e538`とfeat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`は開始値から不変。これら新しいtipの本文/path/blob・巡回番号・完了状態は今回未読・未確認で、今回未集約とする。
