@@ -1305,3 +1305,24 @@ peekのAPIは各IDのlatest run/resultしか返さず、next timeが過ぎたact
 管理metadata時点でactive 6、finished/disabled 1。6件はlatest result ID一致・completed、1件（hourly）はrunがin_progressでresultは旧runのまま。receipt/宛先受領・適用・拒否、全run履歴、設定監査、独立重複照合は未取得。run metadataから配送成功・重複なしを推定しない。閉じる取得物は各IDの管理画面Run history全件（run ID・予定/開始/終了/status/result）、Delivery detail（recipient/status/receiptまたはmessage ID）、Settings audit（前後値・主体・時刻）、宛先側activity/auditでrun IDとstable business ID/idempotency key・適用/重複/拒否を結ぶ記録。
 
 **不足:** hourly jobのin-progress run終端と対応result、7 IDすべてのdelivery receipt/宛先側receipt、全履歴、設定監査、宛先側の重複/適用記録。jobの変更・新設・再有効化・改名・手動実行・再送なし。STOP/HOLD50維持。
+
+
+## 巡回217 read-only再確認（2026-12-03 17:23 JST頃）
+
+同じ既存7 IDのみをread-only peek。設定変更・新設・再有効化・改名・手動起動・再送はしていない。UTC管理値をJSTへ換算。
+
+| exact ID | 管理状態 / 周期 | latest run ID (予定 / 開始 / 終了 JST) | latest result照合 / delivery |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | active / 日次09:00・15:00・21:00 | `7ddb5849-c564-832f-ac70-493cdbe8c621` (15:00 / 15:02:48 / 15:06:30) | run ID一致、completed / unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | active / hourly | `add19fb8-7898-8325-ac1b-dbdc15d421af` (17:09:49 / 17:16:51 / 17:22:26) | run ID一致、completed / unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | finished・disabled / 11/30終了 | `5159a553-8018-8332-a65a-06faa58a1a75` (11/30 23:00 / 23:01:48 / 23:07:57) | run ID一致、completed / unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | active / 日次09:30・15:30・21:30 | `f4e8dd2f-7184-8324-9981-06418a0f8baa` (15:30 / 15:29 / 15:33:45) | run ID一致、completed / unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | active / 日次08:00 | `83e1c0da-3b30-8323-96d5-9457fea27f4b` (12/03 08:00 / 07:59:31 / 08:04:05) | run ID一致、completed / unknown |
+| `6b05ba93e590819189c44d2e0b766710` | active / 日次09:00・15:00・21:00 | `1c1eaebe-feb4-8329-bd72-76d97eeae690` (15:00 / 14:59:11 / 15:02:19) | run ID一致、completed / unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | active / hourly :45 | `fd7d6f2a-48d8-8329-8c2b-bd188aa99268` (16:45 / 16:49:05 / 16:52:19) | run ID一致、completed / unknown |
+
+active 6、finished/disabled 1。巡回216の17:11観測ではhourly job `add19fb8-7898-8325-ac1b-dbdc15d421af`がin_progress、resultは前回runのままだったが、今回の17:23頃のpeekでは同runのcompleted時刻17:22:26、latest result ID一致を返した。これは完了状態のmetadataでありrecipientへの配信・受領を示さない。
+
+**まだ足りないもの:** 全run履歴、delivery detail/receipt・message ID、recipient受領/適用/拒否ログ、settings audit、stable business ID/idempotency keyに基づく独立重複照合。閉じる情報源は各IDの管理画面Run history、Delivery detail、Settings/audit画面と、宛先側の権威event/audit。status unknownを成功・重複なしと扱わない。
+
+ジョブの変更・作成・再有効化・改名・手動実行・再送なし。STOP/HOLD50維持。

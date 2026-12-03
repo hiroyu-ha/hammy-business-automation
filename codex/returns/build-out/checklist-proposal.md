@@ -791,3 +791,11 @@ B51–100代替P226 `codex/businesses-51-100-return@3787623789428a0e0482e6485c41
 ## 巡回216同期（feat本体との照合のみ）
 
 照合元: `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`, `acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`。項目02・19は本部判定PASSを維持。残り18項目も本体の現行判定どおりで、08はNot retrieved。今回のHQ/部門返却は文書/Git参照の照合であり業務原票の独立照合ではないため、判定変更・PASS格上げなし。本体ファイルは変更していない。B16に提示されたP221 SHA `210fd1c...` は実測tipでなくP220の親であることを記録する。P210 cutoff不一致は訂正原典がなく未解消。
+
+
+## 巡回217同期確認（本体判定維持）
+
+feat本体 `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` の `acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` を基準に同期を確認。項目02・19=PASS、他18項目は本体現行のまま（08=Not retrieved）。HQ P214はBuild P215/部門のGit文書参照を確認したもので、業務原票の独立確認ではない。新たな原典照合がないため判定変更・PASS格上げなし。本体未編集。P210 cutoff表の不一致は訂正commit/時点差原典なしで未解消。
+
+
+P217実読cutoff後のref前進: B16 `cae1ec8f9ea2f8d5ab4c19c5be0e6b4cb5d52539`、B51代替 `b588670f899923443f0c7c1637c7e7c5a0345da6`、CORE `e4a95889bc668fd506a2ebf9acf3a62c244bee84`。SHA-only観測で本文・blob未読のため本提案には判定反映なし。
