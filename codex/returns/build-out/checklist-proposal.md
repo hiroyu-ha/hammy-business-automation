@@ -940,3 +940,12 @@ feat本体 `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`を参照。HQ P238本体�
 今回のGit文書・cutoff照合では業務原票、current owner/claim、受領receipt、Windows実機証跡の新規独立照合を得ていない。20項目の提案状態を本体判定に同期して据え置く。変更0件、PASS格上げ0件。本体checklistは変更していない。P210不一致は訂正要・未解消で、訂正commitも独立時点差原典も未取得。STOP/HOLD50維持。
 
 出典とblob対応、未取得の閉じる情報源は `FINAL-v2.md` の巡回234集約表を参照。未取得の主項目: 現claim/ownerと個別原票、B04/B06、B20・B35/B44・B41/B45、B73/item08、Windows原票11群/CMD1020、ジョブreceipt/settings audit/重複照合、商業trackerの正規所在と最新照合日、clarify項目4訂正、7日安定記録。
+
+
+## 巡回235同期（feat本体判定を据置）
+
+参照本体 `feat/initial-handover-index` @ `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。HQ P242を実読し、その文書cutoff（Build P234、B1 P252、B16 P244、代替B51 P259、商業P250、CORE P253）と今回の部門返却を分離した。B16 P245、代替B51 P260、商業P251は本文実読済みだがHQ P242 cutoff後で、HQ検証済みではない。B1 P252とCORE P253はHQ cutoff内。
+
+今回、新規に業務原票・owner/claim・receipt・Windows実機証跡を独立照合していない。現行本体に同期して20項目の提案状態を据置き、変更0件・PASS格上げ0件。本体は編集していない。P210 cutoff不一致は訂正要・未解消で、訂正原典も独立時点差原典も未取得。STOP/HOLD50維持。
+
+項目に関係する未取得と閉じる情報源：現claim/業務原票は各部門のcanonical record custodian、B04/B06・B20・B35/B44・B41/B45・B73の個別原票は各system/監査管理者、Windows11群とCMD1020はCOREの安全な実機原票受領、ジョブreceipt/設定監査/重複は既存job管理画面と宛先audit、商業tracker/dateは登録・権限・audit管理者、P210とclarify項目4は訂正commitまたは権威ある監査履歴、7日安定は日々の実測記録が必要。詳細はFINAL-v2巡回235節。

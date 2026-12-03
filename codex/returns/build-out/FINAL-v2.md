@@ -4562,3 +4562,63 @@ P210 cutoff表は**訂正要・未解消**。今回読んだHQ P240/P241と各�
 ### 実読cutoff後のref前進（22:17 JST、SHA-only）
 
 追加`git ls-remote`で商業refが開始時のP249 `b6dfe36ff216d115bc79d790ca2a97c328ceab10`から `556210449b23a1e0a77d1eb91efcd08539ffa3da`へ前進していることを観測した。新refをfetch・本文/path/blob確認していないため、内容、巡回番号、完了状態は不明で未読・未集約・HQ未検証として扱う。Buildは開始時のP233 `3240b292e3f0608a3caa4bd7a3512041bcb6d044`のまま。HQ、B1、B16、B51代替、CORE、featは開始時refから不変。
+
+
+## 巡回235 集約（2026-12-03 JST）
+
+### 巡回234完了先端の照合
+
+開始時の`git ls-remote`でbuild-out先端は `87f9df4fa23d21818f8fbbb3402e3e92baf6fed9`。巡回234完了SHAおよびローカルHEADと一致した。巡回234完了時刻は本部提示の22:20:34 JST、commit subjectは`Aggregate patrol 234 HQ and department returns`として照合。
+
+### 開始時refとHQ P242
+
+対象refを開始時に`git ls-remote`で測定し、その値をfetchした。
+
+| 対象 | 開始時tip |
+|---|---|
+| build-out | `87f9df4fa23d21818f8fbbb3402e3e92baf6fed9` |
+| HQ | `03ae3d48f532476238185e2fc61a809ec80672e8` |
+| 事業1–15 | `14a446d7e20634a4fb4b6f5320ecc0960fdbd6f2` |
+| 事業16–50 | `0d661a027a2fe6a81025bde4417c2f5a40c83950` |
+| 事業51–100代替 | `7e4f3bed7bb52d2f4741082d6064d41cf82701b6` |
+| 商業実行 | `23d86aa2795affa97e2ac2d2d44efc4f9100f0f6` |
+| CORE | `ad3b63600a49eae166783f364f9ba7793c3d425c` |
+| feat | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+
+HQ P242検証commit `03ae3d48f532476238185e2fc61a809ec80672e8`（parent `11ffe6a2bcfc17f5c968aa6a7fb2f40dc200e2f3`、`codex/returns/hq.md` blob `87874ba89b4833e853943c75ccbd1d7be2486f84`）の本文を実読した。HQ P241本文は親commit `11ffe6a…`、blob `0722e271…`として履歴・refも確認済み。P242が記録したGit文書検証cutoffはBuild P234 `87f9df4…`、B1 P252 `14a446d…`、B16 P244 `ccf096c…`、B51–100代替P259 `b7388d0…`、商業P250 `5562104…`、CORE P253 `ad3b636…`。これはGit文書・path/blobとcutoffの確認で、顧客/業務原票や実機・配信の独立証明ではない。
+
+### 最新部門返却の本文/path/blob
+
+| 対象 | 実読commit・path — blob | 読めたこと／未取得 |
+|---|---|---|
+| 事業1–15 P252 | 本文 `a734b141641dcc899a0aca6c1bcfc3e20f874fa1` / `codex/returns/businesses-1-15.md` blob `5e3dc69bdc7fc581fc9e4ac0bf5b5fdf9c1a6866`; tip post-push注記 `14a446d7e20634a4fb4b6f5320ecc0960fdbd6f2` /同path blob `568102bc3747aecfeebdcef005939edfd6122598` | P252本文とtipの追補を区別。HQ P242 cutoffに含まれる。B04/B06の現行受付I/O、取引・owner/claim/receipt、item08一次行等は未取得。 |
+| 事業16–50 P245 | `0d661a027a2fe6a81025bde4417c2f5a40c83950` / `codex/returns/businesses-16-50.md` blob `92c0d007d4969a00fdc4bb5f2418456e65562fce` | P245本文を実読。HQ P242が参照するのはP244までで、P245は後続。B20本番writer/audit、B35/B44受付I/O、B41/B45決定・通知・移管、35事業現行row/key・owner/claim/receiptは未取得。 |
+| 事業51–100代替P260相当 | `7e4f3bed7bb52d2f4741082d6064d41cf82701b6` / `codex/returns/businesses-51-100-patrol260.md` blob `3563c06595ca542499a9b1f80cbd2704dee33a3b` | 最小要旨を実読。HQ P242 cutoffは代替P259までで、P260は後続。B63/B86/B96/B97/B73の原票・適用/QA/受入、item08全50件、owner/claim、元レーンは未取得/未読。 |
+| 商業P251 | `23d86aa2795affa97e2ac2d2d44efc4f9100f0f6` / `codex/returns/commercial-execution.md` blob `931834ca3f97f54c3f603099e3c7ac61f77d7d25`; `codex/returns/commercial-owner-handoff.md` blob `ed33b72c046621b9b46a179b9896b05f6ef59a12`; `divisions/commercial-execution.md` blob `61f9ac00a7aa8538fec3a43686cef28318243714` | 3 pathを実読。HQ P242 cutoffは商業P250まで、P251は後続。候補Sheet内の検索結果は公式照合日の根拠ではない。正規tracker/custodian、現assignment/claim、公式日付fieldとaudit eventは未取得。案件行値は記録していない。 |
+| CORE P253 | `ad3b63600a49eae166783f364f9ba7793c3d425c` / `codex/returns/core.md` blob `ab861fc0bbc74c5ce241b20e5a8f6cb21cfe49b5` | P253本文65行を再確認。HQ P242 cutoffにもCORE P253が含まれる。Windows実機原票11群とCMD1020後状態/issuer ACKは未取得。 |
+
+P245・P260・商業P251は開始時点の最新部門返却として本文を読んだが、HQ P242 cutoff後でありHQ検証済みとは扱わない。B1 P252とCORE P253はHQ P242 cutoffに記録される。事業51–100元レーンは未着/未確認として扱い、代替レーンの返却で代用しない。P251のDrive検索は候補Sheetの限定検索で、案件記録を公開repoへ移していない。
+
+### P210 cutoff表の処置
+
+**訂正要・未解消。** HQ P242、Build P234、今回の部門返却本文の実読範囲で、訂正commit、または時点差を確定する独立した時刻付き原典は見つからなかった。訂正原典は未取得。時点差とも解消済みとも記録しない。表と判定は変更していない。
+
+### 受入・判定・境界
+
+本体参照はfeat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。原典照合に基づく判定変更なし、PASS格上げ0件。本体checklistは変更せず、提案は現行本体判定に据置き。STOP・HOLD50維持。対外送信、応募、投稿、納品なし。定期job・モデル・設定の変更なし。本巡回ではjob管理画面を再peekしていないので新規job観測なし。
+
+### 未取得リストと閉じる情報源
+
+- **P210 cutoff不一致:** HQ/表作成者が保持する訂正commit（parent/path/blob/ref）または権威ある時刻・適用範囲付き監査原典。これをHQが照合するまで未解消。
+- **現claim・事業別原票:** 各canonical business record、現在のowner/claim・有効期間・根拠ID・receipt。各部門の原票custodian/owner registerから承認済read-only取得。
+- **B04/B06、B20、B35/B44、B41/B45:** 受付I/Oとreceipt、本番追記writer/append audit、決定・通知・移管記録。該当受付/本番記録/監査のcustodianから承認済read-only取得。
+- **B63/B73/B86/B96/B97とitem08:** 現行仕様/配備hash、版適用、QA/独立受入、全対象の一次row・locator・確認日・custodian。事業51–100の原票管理者から取得。代替元レーン本文は未着。
+- **Windows原票11群・CMD1020:** 実機回収キットの原票・manifest/hash、CMD1020後状態とissuer ACK。CORE/実機保管者から安全な非公開経路で取得し、公開repoへ原票を複製しない。
+- **ジョブ配信receipt・設定監査・重複照合:** 既存job管理画面の全run history、各run delivery receipt/宛先event、設定変更履歴、同一business ID/idempotency keyの宛先audit。今回は再peekなし。
+- **商業trackerと最新照合日:** system-of-record登録ID/scope、custodian/ACL、assignment/claim、公式date field定義と最新audit event。商業マスターと権限管理者の承認済read-only証跡。候補Sheetの検索だけでは閉じない。
+- **clarify項目4:** 訂正commitおよびbranch-tipと全対象blobのinventory。矛盾が残る限り未解消。
+- **7日安定記録:** 7日分の実測発火・結果・receipt/重複照合・復旧記録。今回の集約は新しいrun測定を含まず、日数を足さない。
+
+### 集約cutoff後のref前進（push前、SHA-only）
+
+2026-12-03 22:39 JSTの`git ls-remote`再測定では、B51–100代替が開始時 `7e4f3bed7bb52d2f4741082d6064d41cf82701b6` から `af4f45fdd9f37ce804267627875f9ea0f0586dd6` へ、COREが開始時 `ad3b63600a49eae166783f364f9ba7793c3d425c` から `4c28c78dcce089d4fce0b5ea713a913b4b71de0e` へ前進していた。これらは本文・path/blob・巡回番号・完了表示を今回確認していないため、未読・未検証・未集約のSHA-only観測とし、今回cutoffへ遡及適用しない。HQ `03ae3d48f532476238185e2fc61a809ec80672e8`、Build `87f9df4fa23d21818f8fbbb3402e3e92baf6fed9`、B1 `14a446d7e20634a4fb4b6f5320ecc0960fdbd6f2`、B16 `0d661a027a2fe6a81025bde4417c2f5a40c83950`、商業 `23d86aa2795affa97e2ac2d2d44efc4f9100f0f6`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` は同測定時点で開始時先端と不変。
