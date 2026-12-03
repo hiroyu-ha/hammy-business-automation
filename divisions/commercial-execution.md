@@ -1354,3 +1354,13 @@ HQ P212の商業P220 cutoffと後着商業P221を分ける。構築P213も商業
 開始時はHQ P212・構築P213を取得。HQ P213・構築P214/P215は未着・未読。照会文は送信しない。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。
 
 やりのこしたこと：tracker等3項目の原票取得・本部照合、P210 cutoff表不一致の原典、構築P214/P215後着確認、業務・job原票/recipient照合・7日安定、B51元レーン、Windows/CMD1020、clarify訂正/branch inventory。
+
+### 巡回223追補 — HQ P212・構築P214
+
+HQ P212 `a76208d6e628b71cd451126d5769645b4ae0407b` / `codex/returns/hq.md` blob `73f1e64c95e6e8fbe3968a9a6b7d7ba7bbb16b0e`と構築P214 `c1bbeaecbb9bcbc9faaa0127f1768e2f7a86f01f`を実読。構築P214の更新文書blob: FINAL-v2 `1833328b8d3371f0dc889d13c5ea474ac74916a8`、checklist `43d834dae9cc690c6a84a2311cbd505e9b65c0ce`、jobs `3266089e421ecd275cbdb3cd7715e2047df88506`、registry `1764800b84b334a9c7469ae200708cc0e33bb483`、stability `7cefa94a8d718e1d0aa8d106d4f8287a9d24ba2f`。HQ P212は商業P220をcutoffに含め、P221を後着検証として分ける。構築P214の後着商業P222 ref登録はHQ検証済みを意味しない。P210 cutoff表不一致は未解消。job delivery unknown、recipient証跡なし、同日観測は7日安定を証明しない。
+
+正規tracker/custodianには責任/ACL台帳行・正式tracker登録/locator/schema/ACL、実担当者には期間付きassignment・owner/claim根拠と履歴、公式照合日には定義/timezone付きdate field/valueまたはreconciliation logが必要。各台帳管理者・登録管理者・確定trackerの閲覧権限者からread-only取得し、本部がscope/権限、期間/claim、date意味/timezone/最新eventを確認する。すべて未取得。照会文は送信しない。
+
+HQ P213と構築P215は開始時・作業中再測定とも未着・未読。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。
+
+やりのこしたこと：tracker等の原票取得と本部照合、P210表不一致の根拠、HQ P213/構築P215後着実読、B1 P220本文照合、業務原票とrecipient/job証跡・7日安定、B51元レーン、Windows/CMD1020、clarify訂正/branch inventory。
