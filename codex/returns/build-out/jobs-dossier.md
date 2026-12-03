@@ -1010,6 +1010,24 @@ job変更・新設・改名・再有効化・手動実行・再送なし。STOP/
 
 設定変更・新設・改名・再有効化・手動実行・再送なし。STOP/HOLD50維持。
 
+## 巡回201 — 既存7 IDのread-only再確認（2026-12-03 12:56 JST）
+
+各IDを管理面でpeek。`last_run`と`latest_result.run_id`が全7件で一致し、recorded status=`completed`、failure message=false。全件delivery=`unknown`。時刻はAsia/Tokyoへ換算。前回巡回200の12:49観測で進行中だったjob 7のrunは、今回観測時に完了へ更新されていた。設定変更・手動実行等は行っていない。
+
+| ID | active/finished | 周期 | 最新run (= result run) | 予定 | 開始–完了 JST | delivery |
+|---|---|---|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | active | 毎日09:00/15:00/21:00 | `e7892fc4-a278-8329-86b2-435a2a1562e3` | 12/03 09:00 | 08:59:49–09:04:35 | unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | active | 毎時49分 | `05f45f8d-2b9c-832a-9c72-93c686e38daf` | 12/03 12:09:49 | 12:07:16–12:11:46 | unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | finished/disabled | 毎時、11/30終了 | `5159a553-8018-8332-a65a-06faa58a1a75` | 11/30 23:00 | 23:01:48–23:07:57 | unknown（当日発火なし）|
+| `6b0613a89ce081918c5eafe9357893c6` | active | 毎日09:30/15:30/21:30 | `e962b313-4790-8332-9d5d-b43afea1a225` | 12/03 09:30 | 09:30:32–09:35:10 | unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | active | 毎日08:00 | `83e1c0da-3b30-8323-96d5-9457fea27f4b` | 12/03 08:00 | 07:59:31–08:04:05 | unknown |
+| `6b05ba93e590819189c44d2e0b766710` | active | 毎日09:00/15:00/21:00 | `86438cd9-be54-8323-b25b-3d9f3372198d` | 12/03 09:00 | 08:58:01–09:00:23 | unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | active | 毎時45分 | `4bba3bcd-5c8c-8325-b1dd-3b38b088428e` | 12/03 12:45 | 12:47:55–12:50:51 | unknown |
+
+これは管理metadataの再確認で、run本文の業務結果を独立評価したものではない。配信receipt ID・宛先・受領/適用/拒否結果、全run履歴とsettings audit、stable business ID/idempotency keyを使った宛先側独立重複照合は未取得。したがって「completed」から配信成功や重複なしを推定しない。追加取得に必要なのは、各runのreceipt/detail画面、各jobのsettings audit（変更者・時刻・旧新値）、recipient側の安定業務ID/idempotency key付き受信/適用/拒否ログ。
+
+新規job作成・変更・改名・再有効化・手動run・再送なし。STOP/HOLD50維持。
+
 ## 巡回200 — 既存7 ID read-only peek（2026-12-03 12:49 JST時点）
 
 個別IDのpeek結果。6件enabled/active、集中枠はdisabled/finished。6件（うち集中枠の最終runを含む）はlatest result IDとlast run IDが一致し、recorded status completed・failure message=false。残る事業1–15 IDはlast runが別IDで進行中のため、前runのlatest_resultを当runへ流用しない。全7件delivery unknown。

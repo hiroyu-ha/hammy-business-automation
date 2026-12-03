@@ -1002,3 +1002,16 @@ HQ P181のGit文書検証を後着読了。新しいjob発火・run結果・rece
 - 操作: 新規作成・設定変更・改名・再有効化・手動実行・再送なし。
 
 12/03の単日観測。7日連続安定とは認定しない。過去日の後埋め・未来日の先埋めなし。STOP/HOLD50維持。
+
+### 2026-12-03 JST 巡回201 追加実測（12:56 JST）
+
+既存7 IDをread-onlyで再peekした。実測run ID・周期・予定/開始/完了時刻は[`jobs-dossier.md`](../codex/returns/build-out/jobs-dossier.md)「巡回201」に記録。
+
+- 発火/結果: 6件activeのうち本日peek時までに該当する最新run metadataは5件 completed（ID `6b05b6f47cb88191b5a3e4d7b7536156`、`6b05b6cd1e708191a9afb52a252cdfbe`、`6b0613a89ce081918c5eafe9357893c6`、`Automation_ef584e3760788191bc70294b263500b4`、`6b05ba93e590819189c44d2e0b766710`）。毎時45分ID `6b05900f418481918dd2d08bec65ef5a`の12:45 runも12:50:51までにcompleted。集中枠`6b0637c0d84c81918b39426079e2bdbe`はfinished/disabledで当日発火なし。
+- 前回観測との差: 12:49 peekでin_progressだった12:45 run `4bba3bcd-5c8c-8325-b1dd-3b38b088428e`は今回completedと観測。全7 IDでlast-run IDとlatest-result IDが一致、failure message=false。
+- 結果回収: 管理metadataまで。delivery receipt、宛先受領/適用/拒否は全件unknown。
+- 重複: 宛先側安定業務ID/idempotency keyと受信ログの独立照合なし。未確認。
+- 復旧の出来事: settings auditと全履歴未取得のため、復旧/変更の有無を断定しない。
+- 操作: 新規作成・設定変更・改名・再有効化・手動実行・再送なし。
+
+12/03の追加単日観測であり、7日連続安定とは認定しない。過去日の後埋め・未来日の先埋めなし。STOP/HOLD50維持。
