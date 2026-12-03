@@ -3241,3 +3241,23 @@ P210訂正要・未解消、clarify項目4未解消、判定変更0/PASS格上�
 ## 巡回261 source registry（2026-12-04 JST）
 
 開始時と読了後に`git ls-remote`でBuild P260 `da26c6675aebe318b4dbbce721a285416c784a0c`、HQ P269 `fafb848964e3bb298ce71faf5c7bda3bc463cb85`、事業1–15 P277 `5280cb4676de022bef28f0102bf225b9ef51f42e`、事業16–50 P275 `f12d8f09075173e65f0b8c2937c522db591e7e7f`、事業51–100代替P294 `e9dab2081daf1b163af28996f9981ff121c1f0d7`、商業P277 `292de99352636def66c9d6b139a9bf42eb6e50d6`、CORE P284 `4b1d206a8759db999ce7ba16345c5a0278b145d2`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`を確認しfetchした。Build P260は前巡回完了SHAに一致。各部門の実読path・full blob SHA・未取得は[巡回261記録](../returns/build-out/patrol-261.md)に記載。Checklist blobは`dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`、公開clarify本文blobは`5fdb5184cf707299728e1dd0c491df254c274f7a`。P210未解消、clarify項目4未解消、owner/claim・原票・job receipt/audit・Windows原票・商業tracker等は未取得。判定変更・PASS格上げなし。
+
+## 巡回262 集約登録（2026-12-04 JST）
+
+記録先: `codex/build-out`。開始時Build P261 `18c5e91ff7795e90810068e5c7b6d57d66401cc4`を`ls-remote`で確認し、fetch後に本文/path/blobを照合した。全cutoffと未取得は[`patrol-262.md`](../returns/build-out/patrol-262.md)に集約。
+
+| ref/cutoff | commit SHA / parent | 実読path — blob SHA | 取得状態 |
+|---|---|---|---|
+| HQ P269（開始時） | `fafb848964e3bb298ce71faf5c7bda3bc463cb85` / `9ca1a245fadc67ed2667b59ca89ccfd3191b2e07` | `codex/returns/hq.md` `21464ed6a9a3ac0150824202bd1418e753517d17` | 実読。P210訂正原典なし・未解消。 |
+| 事業1–15 P277 | `5280cb4676de022bef28f0102bf225b9ef51f42e` / `a053ea3c0a93ad37945aa77b75685fcb1a380104` | `codex/returns/businesses-1-15.md` `fcf8c7c189373f6b6a4b17e565e758a02f7432f4` | 実読。業務原票/現claim未取得。 |
+| 事業16–50 P275 | `f12d8f09075173e65f0b8c2937c522db591e7e7f` / `2bd221bb350ad708b4ff104efbd383ba8f59d590` | `codex/returns/businesses-16-50.md` `6ec852e3225117b51f9e5169b39545417059a4cf` | 実読。B20本番append、B35/44 I/O、B41/45現状態など未取得。 |
+| 事業51–100代替 P294（開始時） | `e9dab2081daf1b163af28996f9981ff121c1f0d7` / `c79e318d381fa51cc96ea88e373feb871c4fce0a` | `codex/returns/businesses-51-100-patrol294.md` `1ba77014f6aebb58d15e537411388d93f540b9fa` | 実読。元レーン未取得。 |
+| 商業 P278（開始時） | `55627ead4acb45db68251a9f1b31df0ce0f988d0` / `292de99352636def66c9d6b139a9bf42eb6e50d6` | execution `787e88c7854e3c90d935d50715b4312484a0ed86`; handoff `9914fa4dca78eaeb05210404d21473543388d47a`; division `3b096304592059abbb2cc0e0c5d759207350959f` | 3文書実読。trackerの正規所在/最新日未取得。 |
+| CORE P285（開始時） | `68543567df7f17520029c7caaf0361327212fd01` / `4b1d206a8759db999ce7ba16345c5a0278b145d2` | `codex/returns/core.md` `a79e9e3d40a90e12b48b5623b82166493eac0c55` | 実読。Windows原票11群/CMD1020 ACK未取得、BLOCKED。 |
+| 事業51–100代替 P295（後着） | `a65c8f41e242ad9104e151e97decbaa6515c15c8` / `e9dab2081daf1b163af28996f9981ff121c1f0d7` | `codex/returns/businesses-51-100-patrol295.md` `84adca3ddb92720115d4dc31e857663cb77f839a` | 別cutoffで実読。元lane/項目08原票未取得。 |
+| CORE P286（後着） | `4aa46383fb26ec3167fbb893e13bf3dc94a172b9` / `68543567df7f17520029c7caaf0361327212fd01` | `codex/returns/core.md` `767506342099a1c2f69a87e1cb986876d28bad87` | 別cutoffで実読。11群原票未取得、CMD1020 BLOCKED。 |
+| 商業 P279（後着） | `fea52db5179c10aad69ec189e06f5ef7fa846ba1` / `55627ead4acb45db68251a9f1b31df0ce0f988d0` | execution `58cc0d0a2b5e1c05ff6a5f984417ed34cb52654c`; handoff `99da42a476eb3c90ed22b75cb2452648d84dda5c`; division `ecddfcd8a48857b8de98d409253d2a6b6bd6b49d` | 3文書を別cutoffで実読。正規tracker/claim/最新照合日未取得。 |
+| HQ P270（後着） | `1bc03e122758390067ae807cb599b201eb1e98c9` / `fafb848964e3bb298ce71faf5c7bda3bc463cb85` | `codex/returns/hq.md` `6a3646735088bf918eb5dff586c91627d543fe25` | 36行追加を別cutoffで実読。HQ本文ではBuild P262未着と記録。 |
+| feat checklist / clarify | feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`; clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | checklist `acceptance/checklist-20.md` `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`; clarify return `codex/returns/02-history-jobs-cmd1020.md` `5fdb5184cf707299728e1dd0c491df254c274f7a` | 読取のみ。項目4矛盾/private全ref inventory未解消。 |
+
+開始時未着のHQ P270/P271、事業1–15 P278、事業16–50 P276はGit refで確認できず、未着・未読。後着で読了したHQ P270・事業51–100代替P295・商業P279・CORE P286を開始cutoffに遡及しない。Checklist 20項目の判定変更0、PASS格上げ0。本体未編集。job管理面は未測定、安定日数は加算しない。STOP/HOLD50維持、対外送信・job変更なし。

@@ -5377,3 +5377,15 @@ P210 cutoff表は訂正要・未解消。clarify項目4の矛盾も未解消。�
 P210 cutoff表は訂正要・未解消、clarify項目4は矛盾未解消。現owner/claim・業務原票、事業51–100元lane、Windows原票11群/CMD1020 issuer ACK、既存7 jobの現在値・receipt・設定監査・独立重複照合、商業tracker正規所在/最新照合日、7日安定はいずれも未取得・未認定。閉じる情報源は巡回261記録に記載。
 
 現行本体`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / checklist blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`に対し20項目据置き。変更0、PASS格上げ0、本体編集なし。job管理面は本巡回未測定、安定日数加算なし。STOP/HOLD50維持、対外送信・job変更なし。詳細は[巡回261記録](patrol-261.md)。
+
+## 巡回262 集約（2026-12-04 JST）
+
+開始時のBuild P261 `18c5e91ff7795e90810068e5c7b6d57d66401cc4`をGit先端として確認。HQ P269、事業1–15 P277、事業16–50 P275、事業51–100代替P294、商業P278、CORE P285を実読した。作業中に到着した事業51–100代替P295、商業P279、CORE P286とHQ P270は、再測定・fetch後に別cutoffとして本文を実読。P261/P269の元cutoffへ遡及していない。各commit・parent・path・blobと読了範囲は[巡回262記録](patrol-262.md)および[登録簿](../../sessions/registry.md)参照。
+
+指定されたHQ P270/P271、事業1–15 P278、事業16–50 P276は開始時のrefとして未着で、読了後の測定でも確認できなかったものは未着・未読として区別した。HQ P270は後着し実読、HQ P271は未着。事業51–100通常名元レーンは未取得で、代替返却は元レーンを代替しない。部門返却・HQ文書検証は業務原票やネイティブ実行画面の確認ではない。
+
+P210 cutoff表は訂正要・未解消（訂正原典なし、時点差認定なし）。clarify項目4の矛盾も訂正commit未確認で未解消、private全ref inventoryは未取得。owner/claimと業務原票、B20本番追記、B35/44受付I/O、B41/45状態根拠、Windows原票11群、CMD1020 issuer ACK/receiver照合、既存7 jobの現在値・receipt・設定監査・宛先event・独立重複照合、商業trackerの正規所在/最新照合日、7日連続安定は未取得・未認定。取得が必要な正規情報源と行為者は[巡回262記録](patrol-262.md)に明記。
+
+Checklist proposalをfeat本体 `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`に同期して据置き。判定変更0、PASS格上げ0。本体checklistは編集していない。job管理面の実測なし、7日安定台帳の日数加算なし。STOP/HOLD50維持、CMD1020 BLOCKED維持。ジョブ変更なし、対外送信等なし。
+
+**やりのこしたことは？** P210訂正原典、clarify訂正/private inventory、現owner/claimと業務原票、B51通常名元レーン、Windows11群/CMD1020証跡、7 job receipt/settings audit/独立重複照合、商業tracker正規所在と最新照合日、7日連続安定、未着のHQ P271・事業1–15 P278・事業16–50 P276の本文照合、部門タスク画面の実状態確認。

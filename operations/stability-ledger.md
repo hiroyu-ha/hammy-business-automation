@@ -1738,3 +1738,18 @@ Git返却文書を照合したが、既存7 jobのID別状態/周期、当日発
 ## 2026-12-04 JST — 巡回261（日次安定実測に算入せず）
 
 本巡回はGit返却を照合し、既存7 job IDの管理画面status/周期を再確認していない。当日発火とrun結果、delivery receipt、settings audit、宛先event、重複の独立照合、復旧eventも未取得である。未観測を「発火なし」「成功」「重複なし」と扱わず、過去peekから補わない。安定日として算入せず、7日連続安定は未認定。必要な取得物は既知7 IDのstatus/schedule、当日を含むrun history、receipt/宛先event、settings audit、同じbusiness/idempotency keyの宛先event audit。後埋め・先埋めなし。STOP/HOLD50維持、job操作なし。
+
+## 2026-12-04 JST — 巡回262（実測なし、安定日不算入）
+
+Git上のHQ・部門返却は読んだが、既存7 jobのID別状態・周期、当日発火とrun結果、delivery receipt、settings audit、宛先event、独立重複照合、復旧eventを本巡回では測定していない。したがって未観測であり、発火なし・成功・配信済み・重複なしとは判定しない。7日安定の日数に算入しない。過去peekから補完せず、後埋め・先埋めもしない。
+
+| 日次項目 | 巡回262の実測 |
+|---|---|
+| 既存7 jobのID別status/周期 | 未測定 |
+| 当日発火・run結果 | 未測定 |
+| delivery receipt / 宛先結果 | 未取得 |
+| 重複の独立照合 | 未取得 |
+| 復旧event | 未取得 |
+| 7日連続安定 | 未認定 |
+
+取得元は既存7 IDの管理画面/API detail・schedule・当日全run履歴・delivery receipt・settings audit・宛先側同一business/idempotency key event。job変更なし、STOP/HOLD50維持。

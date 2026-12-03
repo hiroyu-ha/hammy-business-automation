@@ -1117,3 +1117,9 @@ P251後測定のHQ/B1/B16/商業/CORE前進refはSHA-onlyで未読のため、�
 ## 巡回261 — 20項目判定同期（据置き）
 
 現行本体`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、`acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`を読取照合。PASS `01/02/03/19`、Difference found `05`、In progress `04/09/10/11/12/16/17/18/20`、Not retrieved `06/07/08/13/14/15`を据置き。変更0、PASS格上げ0。本体は編集しない。今回の返却文書は業務原票ではなく、owner/claim・P210訂正原典・Windows原票・job receipt/audit/重複照合等は未取得。詳細と閉じる情報源は[巡回261記録](patrol-261.md)。
+
+## 巡回262 同期（判定変更なし）
+
+参照本体は `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、`acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`。巡回262では各返却文書のGit path/blobを照合したが、未取得の業務原票や運用画面は確認できなかった。したがって20項目の提案判定は現行本体と同じく据置き（PASS 01/02/03/19、Difference found 05、In progress 04/09/10/11/12/16/17/18/20、Not retrieved 06/07/08/13/14/15）。判定変更0、PASS格上げ0。本体ファイルは編集していない。
+
+出典・未取得の詳細は[巡回262記録](patrol-262.md)と[登録簿](../../sessions/registry.md)。P210 cutoff表とclarify項目4は未解消。current owner/claim、事業51–100元lane、Windows原票11群/CMD1020 ACK、既存7 jobのreceipt/設定監査/独立重複照合、商業tracker最新照合日、7日安定は未取得・未認定。後着資料は別cutoffで記録し、開始時未着 refを遡及して読了扱いにしない。
