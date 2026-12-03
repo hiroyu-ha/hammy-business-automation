@@ -1540,3 +1540,22 @@ ACK状態は本返却の実読範囲を超えて更新していない。未取�
 |CORE P183|`codex/core-return` @ `db4fc0ed34d480e3fb602f8831e85dfb547caa50`|`codex/returns/core.md` @ `e7e4dc9909c5adffb907c01f739dfccd0a4ea4b7`|
 
 HQの独立検証範囲は文書/path/blob参照に限定され、部門返却の応答をHQ検証済みへ拡張しない。新しいACKの実画面証跡は今回確認していない。build-out P181完了先端は `da895f12bde0ff6de6e8c6f56951baa55d2a7790`。STOP/HOLD50維持。
+
+## 巡回182 push後の後着（実読）
+
+- B1 P182: `codex/businesses-1-15-return` @ `26523dda1eab1929e9c3d8aef80554dc392d648a`; `codex/returns/businesses-1-15.md` blob `e2fde8cd7132f2bb21a679a48acb6a1a0b3d6ca5`。
+- B16 P183: `codex/businesses-16-50-return` @ `288aaa0964fef579223faf2e096f4c153e7e2511`; blob `211d772d72f2f4b46af93f42581bd005d7436d58`。
+- Commercial P184: `codex/commercial-return` @ `9ec75e2cff26f0c1da1b250863985ad119249216`; blobs `864fc7441d5e1a4d9a739cd21e10ea01bd04195d`, `52f8d1701dc4111713a098b0b5129c5a6ab39f8e`, `1c0c2bc2c57d6f0e4fc856ef61e7daf5f2611291`。
+- CORE P184: `codex/core-return` @ `5c6065f13b08409bf4767ecc2e02e4a03e6e826d`; blob `62f47aecf87d19aaa3cbed1ae0a6b0a668675406`。
+
+各新返却の追加本文を実読し、主cutoff後着としてFINAL-v2へ記録した。ACKを新たに確認したものではなく、HQ独立検証済みでもない。
+
+追記: 事業51–100 P183最小要旨が後着。`codex/businesses-51-100-return` @ `54f91bc1c272cd6a72e0e420fb2480dd5f9c41d3`、`codex/returns/businesses-51-100-patrol183.md` blob `b28ae2c92a79cae748cbd799a8f161c8a7ff828d`。全文実読。原票/owner/claim/QA/受入未取得、HOLD50維持。API観測の要旨であり、独立原票検証やHQ検証を意味しない。
+
+### 追加後着 — HQ巡回179
+
+`codex/hq-return` @ `ea9d55bba42260aa04ef9a199ec5b8f9d994aa57`。`codex/returns/hq.md` blob `bdbee7c80dae8f5642e7f45cd9c69e71d046f3f3`のP179節を全文実読。Git参照/文書範囲の独立照合で、業務原票確認ではない。HQのcutoff後のB51 P183および今回のbuild-out P182後着は検証対象外。
+
+### 追加後着 — B51巡回183
+
+`codex/businesses-51-100-return` @ `54f91bc1c272cd6a72e0e420fb2480dd5f9c41d3`。`codex/returns/businesses-51-100-patrol183.md` blob `b28ae2c92a79cae748cbd799a8f161c8a7ff828d`を全文実読。最小要旨でB63/B86/B96/B97/B73/item08原票・owner/claim/QA受入は未取得、HOLD50維持。

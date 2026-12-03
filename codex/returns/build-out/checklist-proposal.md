@@ -598,3 +598,13 @@ HQ P176 d98918c98c2b5f1b5f3cc9cdd66d489f7dfb01f3（codex/returns/hq.md blob d10a
 ## 巡回182同期（2026-12-03 JST）
 
 HQ P178および部門P181/P182/P183返却を実読したが、業務原票・current owner/claimを新規取得した返却はなかった。チェックリスト判定は変更せず、PASS格上げ提案なし。STOP/HOLD50維持。HQの文書検証を部門返却や一次原票の独立確認として扱わない。参照先端とblobはFINAL-v2巡回182節およびregistryに完全形で記録。
+
+### push後後着分の同期注記
+
+B1 P182、B16 P183、Commercial P184、CORE P184の追加返却本文を実読。内容は未取得原票・現owner/claimの留保を維持しており、提案判定への新しい一次証拠なし。判定変更/PASS格上げなし。HQ独立検証の有無とcutoffはFINAL-v2の後着表を参照。
+
+追記: 事業51–100 P183最小要旨 (`54f91bc1c272cd6a72e0e420fb2480dd5f9c41d3`, blob `b28ae2c92a79cae748cbd799a8f161c8a7ff828d`) をpush後後着として全文実読。事業原票・owner/claim等の未取得は継続し、判定変更/PASS格上げなし、HOLD50維持。
+
+### 追加後着の検証・要旨
+
+HQ P179 `ea9d55bba42260aa04ef9a199ec5b8f9d994aa57` / blob `bdbee7c80dae8f5642e7f45cd9c69e71d046f3f3`を実読。検証は文書/Git参照の範囲で、今回の業務原票を新たに確認したものではない。B51 P183 `54f91bc1c272cd6a72e0e420fb2480dd5f9c41d3` / blob `b28ae2c92a79cae748cbd799a8f161c8a7ff828d`も実読したが、原票は未取得。今回もチェックリスト判定変更/PASS格上げなし。

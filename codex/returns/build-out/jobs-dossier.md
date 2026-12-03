@@ -736,3 +736,9 @@ push後到着のB51 P182最小返却（`51bc45936505c9c26994987cb3827931ef398783
 |`6b05900f418481918dd2d08bec65ef5a`|active/enabled、12/03 09:45|`fd5fb0ed-d124-8323-a6f9-b62577189f1c`: 12/03 08:45 → 08:46:58 → 08:50:32|completed, failure=false / unknown|
 
 receipt・宛先側の適用結果は全件未取得。payload識別子または冪等キーとrun IDを結ぶ比較がなく、重複は独立照合できていない。設定監査の変更者・時刻・変更前後値も未取得。閉じるには各IDの実行履歴詳細（run ID/時刻/result/status）、delivery/receipt detail（receipt ID・宛先・状態）、設定変更履歴および宛先側receipt/payloadキーが必要。今回jobを変更・作成・再有効化していない。
+
+push後後着のB1 P182/B16 P183/Commercial P184/CORE P184返却は、job配信receipt・全履歴・設定監査・宛先側重複を確定する新しい原票を示していない。P182作成時に既存7 IDを個別peekした状態を本日の最新read-only観測として保持し、後着文書から更新・推定していない。
+
+事業51–100 P183後着最小要旨もjob履歴/receipt/settings audit/宛先側重複の新証跡を含まない。job項の更新は本日のpeek結果に限定し、同返却文書からrun結果を推定していない。
+
+HQ P179とB51 P183の後着本文にも7 jobのreceipt・全run history・settings audit・宛先側重複照合を完了させる原票はない。最新run observationはP182時点のpeekのまま。全7件のdelivery remains unknown。
