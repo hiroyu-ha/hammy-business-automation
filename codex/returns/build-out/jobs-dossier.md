@@ -1615,3 +1615,9 @@ HQ/部門Git返却とBuild P239/P240本文を読んだが、既存7 jobの管理
 本巡回はHQ・部門Git返却の実読集約で、既存7件のjob管理画面/API、run history、delivery receipt、settings audit、宛先eventを観測していない。各IDの現在状態・周期、当日発火/run結果、配信receipt、設定監査、独立重複有無に新しい実測値は追加しない。過去記録を今回の測定として転記しない。ジョブの新規作成・再有効化・改名・変更・手動実行・再送なし。
 
 未取得を閉じるには、各既存IDの管理詳細（enabled/status・schedule）、全run history（run ID・予定/開始/終了・status・payload/stable business key）、各runのDelivery detail（receipt ID・宛先accepted/rejected event）、settings audit（actor・時刻・変更前後）、同一business key/idempotency keyでの宛先event auditが必要。これらをread-onlyで取得する。独立重複照合と7日安定記録は未完了。
+
+## 巡回245 — job管理面の観測なし
+
+本巡回はHQ検証・部門Git返却の実読と集約で、既存7件のjob管理画面/API、当日run history、delivery detail、settings audit、宛先eventを観測していない。各IDの現在状態・周期、当日発火/結果、配信receipt、設定監査、宛先側独立重複照合に新しい測定値はない。過去記録から今回の観測値を補わない。jobの作成・変更・再有効化・改名・手動実行・再送なし。
+
+取得が必要なもの：既存7 IDそれぞれのmanagement detail（enabled/status・schedule）、全run history（run ID・scheduled/start/end・status・payloadまたはstable business key）、各runのdelivery detail（receipt ID・宛先accepted/rejected event）、settings audit（actor・時刻・変更前後）、同一business key/idempotency keyに対応する宛先event audit。read-only取得後に独立重複照合と日ごとの安定記録を行う。

@@ -2949,3 +2949,20 @@ HQ P250はBuild P241と当時の部門返却ref/path/blobをGit文書として�
 HQ P251の検証対象はBuild P242と同HQ文書に記された部門先端の文書参照で、Build P243はHQ検証時点で未着。各部門返却の実読を今回集約に記録するが、業務原票の独立検証とは扱わない。B16 P254の前回blob/path対応誤記訂正はFINAL-v2巡回244節に正しい対応を記録。P210 cutoff表は訂正要・未解消、訂正原典未取得、時点差解消とも認定しない。B51–100元レーンは環境不可・未着。チェックリスト変更0・PASS格上げ0。STOP/HOLD50維持。job管理面の当日測定なし、安定日数加算なし。未取得および閉じる情報源はFINAL-v2巡回244節。対外送信・応募・投稿・納品、job/モデル/設定変更なし。
 
 読了後の再`git ls-remote`では事業1–15 `fade6e0734de43aa77e74185e2e9b8cfd9b56a35`から`0aa2246fa86bc01bf991e118203dab9ad2875957`、事業16–50 `2ff79cb9066f3c3c13b2e996acb1ca189aa927ce`から`87c279032e4883bd0a7f30a1dd33146880f0bfe1`、事業51–100 `1c86b280e0c230f2307dd077d6d69401a4e09c77`から`9b2a8aafe4d88202effa32288fe04e4357b9b792`、CORE `00941fec21ad4e6889fe5844fe1f31c443dcf4e1`から`953f2d44c47e3de9df0b48dc1b9e9e76f8e5f896`へ前進。SHA-onlyで記録し、fetch/本文/path/blob未読・今回cutoff外・未検証。巡回番号や完了状態は割り当てない。商業/HQ/featは開始先端不変。
+
+## 巡回245 集約登録（2026-12-04 JST）
+
+開始時`git ls-remote origin`：Build P244 `be9644221c30188f875e3d93d8529c9be39ab857`、HQ P252 `f89c232b59d716ab5d8717a3195be3262c953b35`、B1–15 P262 `0aa2246fa86bc01bf991e118203dab9ad2875957`、B16–50 P255 `87c279032e4883bd0a7f30a1dd33146880f0bfe1`、B51–100代替P270 `9b2a8aafe4d88202effa32288fe04e4357b9b792`、商業P261 `c56626fb8987c4dc210eafde96aab8b806b4f396`、CORE P263 `953f2d44c47e3de9df0b48dc1b9e9e76f8e5f896`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。HQ指定先端と一致。Build P244 parentはP243 `a814b6bba0b2e93a7e552e41ba25ab1b44ef649c`。identityはLPアトリエハマ `<lpatorieham@gmail.com>`。
+
+| 読了対象 | commit | path — blob SHA |
+|---|---|---|
+| HQ P252 | `f89c232b59d716ab5d8717a3195be3262c953b35` | `codex/returns/hq.md` — `7987c861f52425a24d1e229108a84b38511b8232` |
+| B1–15 P262 | `0aa2246fa86bc01bf991e118203dab9ad2875957` | `codex/returns/businesses-1-15.md` — `3a7787c0556e16d13aef982658e1942325c9b8a0` |
+| B16–50 P255 | `87c279032e4883bd0a7f30a1dd33146880f0bfe1` | `codex/returns/businesses-16-50.md` — `a4463f63107c44f1dd18e5ce414b7dc5485f0df1` |
+| B51–100代替P270 | `9b2a8aafe4d88202effa32288fe04e4357b9b792` | `codex/returns/businesses-51-100-patrol270.md` — `25e1ad79a86ab4d789d2d6fe1e9832440f573b0c` |
+| 商業P261 | `c56626fb8987c4dc210eafde96aab8b806b4f396` | execution `codex/returns/commercial-execution.md` — `2017ce344674f5d0c51c0abffd5841f4a49029bc`; owner-handoff `codex/returns/commercial-owner-handoff.md` — `9d4368b1066c7f3caf81530ef2ce6549e3b8aa18`; division `divisions/commercial-execution.md` — `850d30025cba071c7f8719988c3097b2e870f99e` |
+| CORE P263 | `953f2d44c47e3de9df0b48dc1b9e9e76f8e5f896` | `codex/returns/core.md` — `858a21fb4168c5d06ecc7797a44e5a298052dfb9` |
+
+HQ P252が検証したのはBuild P243と、HQ本文に記載されたB1 P261/B16 P254/B51代替P270/商業P260/CORE P262のGit文書参照。今回読んだB1 P262/B16 P255/商業P261/CORE P263はHQの該当cutoff後。B51 P270のみHQ記録の先端と一致。今回のBuild集約は開始時P244を基点とする。P210 cutoff表は訂正要・未解消、訂正原典未取得、時点差解消とも認定しない。B51–100元レーンは環境不可・未着。チェックリスト変更0・PASS格上げ0。STOP/HOLD50維持。job管理面未観測、7日安定日数加算なし。未取得と閉じる情報源はFINAL-v2巡回245節。対外送信・job/モデル/設定変更なし。
+
+読了後のref再測定ではB16–50が`87c279032e4883bd0a7f30a1dd33146880f0bfe1`から`bc3357de91a3ebff44265d23ec68c296c9e61dad`、B51–100代替が`9b2a8aafe4d88202effa32288fe04e4357b9b792`から`da4a91ace3dbf23421f963f7fe6768a043781fd8`、商業が`c56626fb8987c4dc210eafde96aab8b806b4f396`から`18bd4c8a1d679a79546cf98cb96b773a22ecdc54`、COREは開始先端`953f2d44c47e3de9df0b48dc1b9e9e76f8e5f896`から、最初の読了後測定で`e3b84fc6c9cb5c95936b5fd7e60f19d52deb8c52`、commit準備時の再測定で`f6ae5a6f52ed51c92adaca155e3ce627b487d00d`へ順に前進。最終測定先端をSHA-only・未読・未検証としてFINAL-v2巡回245節に記録し、巡回番号を推定しない。Build/HQ/B1/featは開始値から不変。
