@@ -5608,3 +5608,56 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 ### push直前の後着ref（巡回237の実読cutoff後・SHA-only）
 
 push直前の再`ls-remote`で事業1–15 `33bcd02db1c42bbee007cd85a1d28fd6e1d17bea`、事業16–50 `44946659476617d431bdc42681403fec54da9aa8`、CORE `0290f2d8fd075cdb9d06731ba4b7e28b8972e375`への前進を観測した。いずれも巡回237で実読した各tipより後で、今回は本文/path/blob/巡回番号/完了状態を確認していないため未読・未検証として区別する。Build `3567e863480a77e36f5b47400601a21386ecfa9d`、B51代替`0e1ac9598ea4d594647a7d2aa6a746ac8d34bcf0`、商業`ba150b87af89a35f0a95d370e17f3f0a8e8ef164`はpush直前測定で不変。HQはpush直前`a2929da2233efc388dfb9c19cce780c42032b2d7`。
+
+## 巡回238 — 部門返却・構築集約の独立文書/Git照合（2026-12-03 JST）
+
+### 冒頭照合：巡回237完了先端
+
+`git ls-remote origin`の最初の試行はHTTP 503でref一覧を得られなかった（`RPC failed; HTTP 503 curl 22`、`expected flush after ref listing`）。明示URL `https://github.com/hiroyu-ha/hammy-business-automation.git` で再測定してfetchしたところ、開始時HQ tipは`6486c7bf9edd0be3e4941dfa11e4b09545e7217e`で、本部提示の巡回237完了SHAと一致した。これは巡回237検証commit`e1d78d16f922b44911dce9a2e6dc7f53d6694263`の子のpost-cutoff note。親検証本文の`codex/returns/hq.md` blobは`f45da2a7057db869aed799bfd62bb20b5aaf0460`、先端note blobは`4e376e95d650461820c434cd77b8cc2c653fcbe4`。作業開始時のrefと完了SHAのGit一致を確認した。UI完了時刻自体は独立観測していない。
+
+### 開始時ref再測定・到着状態
+
+最初の失敗後、明示URLで再測定した先端をfetchした。実測値はHQ `6486c7bf9edd0be3e4941dfa11e4b09545e7217e`、build-out `076642da9e60d279407249b4c37e6915a8af22a6`、事業1–15 `33bcd02db1c42bbee007cd85a1d28fd6e1d17bea`、事業16–50 `44946659476617d431bdc42681403fec54da9aa8`、事業51–100代替 `dd063e855779cee871e6429c9aba851c9f2633b5`、商業`ba150b87af89a35f0a95d370e17f3f0a8e8ef164`、CORE`0290f2d8fd075cdb9d06731ba4b7e28b8972e375`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。
+
+指示ではbuild-out P229を最新、P230を実行中・未着としていたが、開始時の公開Git refにはP230のcommit`076642da9e60d279407249b4c37e6915a8af22a6`（parent P229 `3567e863480a77e36f5b47400601a21386ecfa9d`、subject `Aggregate patrol 230 HQ and department returns`、commit time 21:33:58 JST）が既に存在した。よってP230をref上「未着」とは扱わず、その追加本文を実読した。画面上の別個の完了表示は確認していない。
+
+### P230集約本文・変更5path
+
+P230の追加本文および全5変更path/blobを実読した。
+
+| path | P230 blob | 読了内容 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `42112d4935b7f38f5b93a80d0e59829cf408cfdc` | P229完了SHA・parent照合、開始ref、部門/HQ cutoff表、P210未解消、未取得事項とjob-peek記録。 |
+| `codex/returns/build-out/checklist-proposal.md` | `a84722e6469c9abe82bfb1612e408afca38e4f9d` | 判定据置き、PASS格上げなし、P210訂正原典なしの記録。 |
+| `codex/returns/build-out/jobs-dossier.md` | `f70652fbd32958a3f034dccaa01fcf4016311f75` | 既存7 IDのread-only観測記載。これは構築側の自己申告であり、本HQがjob管理面を独立照会した結果ではない。receipt・settings audit・独立重複証拠は未取得と記録。 |
+| `codex/sessions/registry.md` | `3ab9e780856f11ab8315e19af11440be9602d103` | P230のcutoff・参照SHA・後着区分。 |
+| `operations/stability-ledger.md` | `db63e2f2f5a596db99485a9e7dde576916988d20` | 同日read-only peek、run in_progressとdelivery unknown、7日安定未成立の記載。 |
+
+P230のFINAL-v2は、HQ P236、B1 P249、B16 P239、B51–100代替P255、商業P246、CORE P249を自らの集約対象として記載している。これらはP230文書のcutoff記録として確認した。現refとの関係は下記のとおりで、集約の主張を最新全ref検証済みとは読み替えない。
+
+### 部門本文/path/blob・ref照合
+
+| 対象 | 読了commit / parent | 実読path — blob SHA | 照合結果・留保 |
+|---|---|---|---|
+| 事業1–15 P249本体 | `6444ca4ab84079409687ef5a8a63b1446bf6ce3d` / `fbab26e3dadd8dfa326edc79d2185e526aeaf619` | `codex/returns/businesses-1-15.md` `2bb68a41bd0dd0e64a85a1a363873048f559c251` | P249本文とcutoffを確認。refの現tip `33bcd02…`はその子の追記であり同path blob `ba5ffe9451349f26c42bffaa3c04c4a3578813a4`。追記はP236/Build229後着参照を記載し、P249本体のSHA/blobを識別する。Build230は本体P249を表に載せるがpost-push noteは別commit。現在のref-history上の関係は一致。業務原票未取得。|
+| 事業16–50 P240 | `44946659476617d431bdc42681403fec54da9aa8` / `5de3ef8a2003d5a91ac789fec2536567c69e1789` | `codex/returns/businesses-16-50.md` `225c6cae6c2ac174a25030499798bb14101f0ca9` | P240のcutoff訂正追記を実読。HQ P236検証本文のcutoffはP238で、P239は後着と明記。P240はBuild P229の本文/P239 cutoffを後から補足する記録で、35事業のrow/key・owner/claim・receipt、特別5件の原票を新たに取得したとはしていない。P230の集約表はB16 P239のままでP240を記載しておらず、今回のB16 P240はBuild230に収載されたと確認できない。P240 commit timeは21:24:53 JST、Build230 commit timeは21:33:58 JSTだが、各refがBuild作成時に公開済みだった時刻の原典はないため、原因は断定しない。|
+| 事業51–100代替P255 | `0e1ac9598ea4d594647a7d2aa6a746ac8d34bcf0` / P254 `fe49486b28617b22b00c9b009e76b1dfcbbb9bdc` | `codex/returns/businesses-51-100-patrol255.md` `eb7be7304e159d86c33af29b50a3cf1f48c4ac77` | P255最小要旨とP254親・Build229収載P252/後着SHA-onlyの記録を実読。B63/B86/B96/B97/B73、item08全50件、現claim/QA/受入原票は未取得。 |
+| 事業51–100代替P256（開始時tip） | `dd063e855779cee871e6429c9aba851c9f2633b5` / P255 `0e1ac9598ea4d594647a7d2aa6a746ac8d34bcf0` | `codex/returns/businesses-51-100-patrol256.md` `7f5b5eaa07fa3944d1c291d8599cd97478ff5104` | P256最小要旨を実読。P255先端/blob照合、HQ237とBuild229のcutoff、P255はBuild229範囲外、元レーン未読、業務原票未取得を記録。P256 commit time 21:34:28 JSTはBuild230 commitより後。P256をBuild230収載済みとは扱わない。|
+| 商業 P246 | ref tip `ba150b87af89a35f0a95d370e17f3f0a8e8ef164` | 今回は本文・path/blob未読 | 指示どおり「Loading chat…」状態のため本文は未読として扱う。ref SHAは公開Gitで観測され、ref不存在ではない。Build230がP246を集約対象として記載するが、商業返却そのものを今回独立照合したとは扱わない。 |
+| CORE P250（開始時tip） | ref tip `0290f2d8fd075cdb9d06731ba4b7e28b8972e375` | 今回は本文・path/blob未読 | 指示どおり「Couldn't load messages」のため本文は未読。ref SHAは公開Gitで観測され、ref不存在ではない。Build230はCORE P249を集約対象として記載するが、P250を含む本文照合は未実施。 |
+
+P230が部門P249/P239/P255/P246/P249を収載対象と記すことと、現在のbranch tipが同じであることを分けた。B1ではpost-push noteが後続、B16ではP240がP230表にない、B51ではP256がBuild230より後、商業・COREはユーザー指定の画面未読制約で本文検証なし。事業51–100元レーンの本文も未読。業務一次原票・receipt・現owner/claim・実機証拠を独立検証したものではない。
+
+### P210 cutoff表
+
+**訂正要・未解消。** P230のchecklist proposal、FINAL-v2の該当記録、および今回実読した部門返却に、訂正commitまたは不一致を解く独立時刻付き原典は確認できなかった。訂正原典は今回の読了範囲で未取得。別保管先に存在しないとは断定しない。表・判定は変更しない。
+
+### 境界・やりのこしたこと
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル、設定、定期jobの変更・新規作成・再有効化なし。job情報はP230の記載を文書として読んだだけで、今回独立peekはしていない。
+
+- Build230のB16 P239 cutoffと現在のP240返却の差について、集約作成時のref snapshot/registry原票で収載範囲を確認する。
+- 商業P246とCORE P250はrefが見えたが指示どおり本文未読。画面復旧後にpath/blobと記載範囲を照合する。
+- 事業51–100元レーンは未読。代替レーンで代用しない。
+- 現行owner/claim・業務原票、receipt、QA/受入、Windows原票11群、jobの全履歴/receipt/settings audit/宛先側照合/独立重複照合、商業tracker・公式最新照合日、7日安定記録は未取得。
+- P210 cutoff表の訂正根拠を取得し、訂正要否を確定する。
