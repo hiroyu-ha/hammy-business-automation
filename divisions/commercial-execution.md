@@ -1912,8 +1912,16 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 
 ## 巡回259 — 状態更新
 
-開始時実測・fetchしたHQ P249 `28285cc8fdbb91464601ba2d751b668e539f3fbd`（`hq.md` blob `374360363709c3081a8f8ba1d569389428700d79`）とBuild P241 `efb45cda633536a79392cd2db6a52a8d7cfdcc1c`（FINAL-v2 blob `46442cd16c824822e10c8f651dfcf37a66002ed7`）を実読。HQ P249は商業P257の3返却blobを文書として照合し、Build P241も商業P257を記録する。商業P258は両者のcutoff後である。原票照合とは区別する。
+開始時実測・fetchしたHQ P249 `28285cc8fdbb91464601ba2d751b668e539f3fbd`（`hq.md` blob `374360363709c3081a8f8ba1d569389428700d79`）とBuild P241 `efb45cda633536a79392cd2db6a52a8d7cfdcc1c`（FINAL-v2 blob `46442cd16c824822e10c8f651dfcf37a66002ed7`）を実読。HQ P249は商業P258の3返却blobを文書として照合し、Build P241 cutoffは商業P257でP258は後続である。商業P259は両者のcutoff後。原票照合とは区別する。
 
 正規tracker/custodian、実担当者assignment/claim、公式照合日field/latest audit eventは未取得・本部未照合。必要原票、持ち主役割、read-only取得経路はhandoff巡回259表に記録。P210 cutoff不一致は訂正要・未解消。照会文は送信していない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更/PASS格上げなし、モデル・設定・job変更なし。
 
 やりのこし: tracker/custodian・assignment/claim・公式照合日原票の取得と本部照合、P210不一致の根拠取得と訂正要否確定、商業P258の後続cutoff収載確認。
+
+## 巡回260 — 状態更新
+
+開始時実測・fetchしたHQ P250 `92ed62f6c76ee85044634ea96e5d8f9c7231c489`（`hq.md` blob `34329a37fd1ce6eb572d58ee96f90b19ccb2a1a2`）とBuild P242 `eb15aa1cdd30b85ddcd0ee26cdaa67494278bab5`（FINAL-v2 blob `9f878072e59e01453cee1bc9dd9038ef9a57b7b3`）を実読。両文書は商業P258の3 path/blobをcutoff内に記録し、開始時の商業P259はcutoff後。これはGit参照確認で業務原票確認ではない。
+
+tracker/custodian、実担当者assignment/claim、公式照合日field/latest audit eventは未取得・本部未照合。必要原票・持ち主役割・承認済みread-only取得経路はhandoff巡回260表に記録。P210 cutoff不一致は訂正要・未解消。照会文は送信していない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更/PASS格上げなし、モデル・設定・job変更なし。
+
+やりのこし: tracker/custodian・assignment/claim・公式照合日原票取得と本部照合、P210不一致の根拠取得・訂正要否確定、商業P259の後続cutoff収載確認。

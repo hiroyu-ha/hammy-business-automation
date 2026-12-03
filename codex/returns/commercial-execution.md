@@ -4550,11 +4550,11 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 
 開始時`git ls-remote`で商業P258 `aae5829be2de1bd5988d54f7c10aa96eb238e427`、HQ P249 `28285cc8fdbb91464601ba2d751b668e539f3fbd`、Build P241 `efb45cda633536a79392cd2db6a52a8d7cfdcc1c`を含む関係refを実測し、同じ先端からfetchした。指定HQ・Build本文は両方到着済みで実読した。
 
-HQ P249 commit `28285cc8fdbb91464601ba2d751b668e539f3fbd`の`codex/returns/hq.md` blob `374360363709c3081a8f8ba1d569389428700d79`を確認。HQ P249はHQ P248の完了先端との一致を記録し、Build P240および開始時の部門返却をGit文書・ref/path/blob範囲で照合している。商業P257の3返却blob（実行 `c817528d4fa77d256bc0879d092fbe8f0e10b658`、handoff `4fc13706eec26c405241ece4e8d83691f796c166`、division `8e76676b25f5474033f8a30816c6964ed8c1d92f`）は記載とGit objectが一致する。HQ本文はP257をP240 cutoff P256より後の返却として区別している。
+HQ P249 commit `28285cc8fdbb91464601ba2d751b668e539f3fbd`の`codex/returns/hq.md` blob `374360363709c3081a8f8ba1d569389428700d79`を確認。HQ P249はHQ P248の完了先端との一致を記録し、Build P240および開始時の部門返却をGit文書・ref/path/blob範囲で照合している。商業P258の3返却blob（実行 `49896067e88449a53c6f3c3fbd0159ee3bb825a8`、handoff `e77da971d3f4a7282ee3eceb73099999c051973b`、division `f697da4ecad411a2549ad54bb1ec586e1caf4c52f`）は記載とGit objectが一致する。HQ P249本文は商業P258を直接読了範囲に含めているが、Build P241 cutoff P257の後続として区別している。
 
-Build P241 commit `efb45cda633536a79392cd2db6a52a8d7cfdcc1c`のFINAL-v2 blob `46442cd16c824822e10c8f651dfcf37a66002ed7`を実読。Build P241はP240の完了SHA/parentと更新path/blobを記録し、P240 cutoff P256に対して商業P257の3 blobを後続の最新返却として記載する。記載値は商業P257 commitのtreeと一致した。Build P241とHQ P249の読了はGit文書の照合であり、業務trackerや担当者claim、照合event原票の検証ではない。
+Build P241 commit `efb45cda633536a79392cd2db6a52a8d7cfdcc1c`のFINAL-v2 blob `46442cd16c824822e10c8f651dfcf37a66002ed7`を実読。Build P241はP240の完了SHA/parentと更新path/blobを記録し、Build cutoff P257を示す。商業P258はそのcutoff後。Build P241とHQ P249の読了はGit文書の照合であり、業務trackerや担当者claim、照合event原票の検証ではない。
 
-本巡回開始時の商業P258はP257の子で、HQ P249/Build P241の開始時cutoff表に含まれない。従ってP258本文の内容は両文書で検証・集約済みとは扱わない。P258に追記した原票要件は前巡回と同じであり、新たな原票・権限記録・担当者回答は未取得。
+本巡回開始時の商業P259はP258の子で、HQ P249/Build P241の開始cutoff表に含まれない。P258はHQ P249の文書読了対象だがBuild P241 cutoff外。P259の内容は両文書で検証・集約済みとは扱わない。P258までの原票要件から更新はなく、新たな原票・権限記録・担当者回答は未取得。
 
 ### 未取得原票と持ち主・取得経路
 
@@ -4571,3 +4571,27 @@ P210 cutoff不一致は**訂正要・未解消**。HQ P249とBuild P241にも訂
 - 正規tracker/custodian・ACL、実assignment/claim、公式date field・最新audit eventの原票取得と本部照合。
 - P210 cutoff不一致の訂正根拠またはscope・時刻付き権威原典の取得、訂正要否の確定。
 - 商業P258の後続HQ検証・Build集約への収載を、次回の該当cutoffで確認。
+
+## 巡回260 — HQ250・Build242の照合と原票請求状態
+
+作業開始時の`git ls-remote`で商業P259 `8815ea110ed060802dbda24f832bb7fe96e3f32f`、HQ P250 `92ed62f6c76ee85044634ea96e5d8f9c7231c489`、Build P242 `eb15aa1cdd30b85ddcd0ee26cdaa67494278bab5`を含む関係refを実測し、その先端からfetchした。
+
+HQ P250の`codex/returns/hq.md` blob `34329a37fd1ce6eb572d58ee96f90b19ccb2a1a2`とBuild P242の`codex/returns/build-out/FINAL-v2.md` blob `9f878072e59e01453cee1bc9dd9038ef9a57b7b3`を実読。HQ P250はHQ P249を前回検証として照合し、Build P241を含む開始時返却をGit文書として検証する。Build P242はHQ P249・Build P241と開始時各返却を記録・参照する。両文書の商業cutoffはP258で、実行 `49896067e88449a53c6f3c3fbd0159ee3bb825a8`、owner handoff `e77da971d3f4a7282ee3eceb73099999c051973b`、division `f697da4ecad411a2549ad54bb1ec586e1caf4c52`の3 blobが実在するP258 treeと一致した。開始時の商業P259はP258の子であり、HQ P250/Build P242のcutoff後として区別する。これらはGit文書の照合で、業務原票確認ではない。
+
+### tracker・実担当者・公式最新照合日の未取得内容
+
+新しいtracker登録・ACL、assignment/claim、照合日field/audit原票、担当者回答は今回取得していない。3項目とも未取得・本部未照合を維持する。
+
+| 未取得項目 | 閉じるために必要な原票 | 持ち主の役割・取得経路 | 本部の照合点 |
+|---|---|---|---|
+| 正規tracker/custodian | system-of-record登録ID、scope/schema、有効期間、custodian指定、ACL/責任台帳履歴 | tracker登録管理者、ACL・責任台帳管理者から承認済み非公開read-only | 登録ID/scope/期間、custodian指定と有効権限の一致 |
+| 実担当者 | 対象scope・期間付きassignment、claim受諾event、根拠ID、変更/解除履歴 | assignment台帳/workflow管理者からtracker特定後にread-only | actor role、対象scope、claim状態、根拠、有効期間 |
+| 公式最新照合日 | date field ID/意味、実施日と更新日の区別、timezone/scope、最新確定audit event ID・実施/記録時刻・actor role・結果 | field権限管理者、reconciliation/audit-log管理者からtracker特定後にread-only | field定義、scope/timezone、最新確定event、実施と記録時刻の区別 |
+
+P210 cutoff表は**訂正要・未解消**。HQ P250/Build P242にも訂正commitまたはscope・時刻付き権威原典はなく、時点差による解消とも確定できない。表・判定は変更しない。照会文は送信していない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル・設定・job変更なし。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian・ACL、実assignment/claim、公式date field・最新確定audit eventの原票取得と本部照合。
+- P210不一致の訂正commitまたはscope・時刻付き権威原典の取得、訂正要否の確定。
+- 商業P259の後続HQ検証・Build集約への収載確認。
