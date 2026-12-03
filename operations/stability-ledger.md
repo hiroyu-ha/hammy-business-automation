@@ -813,3 +813,18 @@ HQ P179独立検証文書とB51 P183最小要旨を実読した。これらは�
 - 復旧: 全run/audit履歴の取得なし、未確認。
 
 この記録は同日実測であり、7日連続の安定記録はまだ揃わず、安定とは認定しない。過去日の後埋め・未来日の先埋めなし。ジョブ変更なし。
+
+### 2026-12-03 JST 追記 — 巡回184の当日job再実測
+
+観測時刻は概ね `09:23 JST`。既存7 IDのread-only peekをjobs-dossier巡回184欄へ記録。今日のrunとして管理面で観測したもの: job `6b05b6f47cb88191b5a3e4d7b7536156` / run `e7892fc4-a278-8329-86b2-435a2a1562e3`（09:00予定、08:59:49開始、09:04:35完了）、job `6b05b6cd1e708191a9afb52a252cdfbe` / run `22fec970-d2c4-8331-9dba-23b0c62c706a`（09:09:49予定、09:13:22開始、09:16:48完了）、job `6b05ba93e590819189c44d2e0b766710` / run `86438cd9-be54-8323-b25b-3d9f3372198d`（09:00予定、08:58:01開始、09:00:23完了）。いずれも管理metadataはcompleted・failure=falseで、delivery statusはunknown。その他4件は前掲jobs-dossierの最新run表示を維持。
+
+結果回収はlatest resultとlast runのID一致および結果metadataの存在まで。配信receipt/宛先受領は未取得。重複はpayload/冪等キーを宛先ログと突合しておらず未確認。復旧・設定変更auditも未確認。従って7日安定とは認定しない。これは本日の実測のみで、過去日の後埋め・未来日の先埋めなし。STOP/HOLD50維持、job変更なし。
+
+
+### 2026-12-03 JST 追記 — 巡回184 cutoff後着返却
+
+初回ref測定後に到着したB1 P184、B16 P185、商業P186、CORE P186のGit差分を実読した。いずれも既存jobの新しい発火・result metadata・delivery receiptを示す原票ではないため、09:23 JSTの7 ID peek記録に追加runを加えていない。重複・receiptは未確認、7日安定未認定。STOP/HOLD50維持、job変更なし。
+
+### 2026-12-03 JST 追記 — HQ巡回181後着
+
+HQ P181のGit文書検証を後着読了。新しいjob発火・run結果・receipt・重複照合の管理面証跡ではないため、当日の実測値は増やさない。7 IDのdelivery/重複は未確認、7日連続安定未認定。STOP/HOLD50維持、job変更なし。

@@ -617,3 +617,16 @@ HQ P179および各部門最新本文を確認したが、チェックリスト�
 ### 巡回183後着先端同期
 
 P183集約中に再fetchして実読した後着: HQ P180 `857855e00178c4152aead84333904de439d676ba` / `codex/returns/hq.md` blob `cea406d607b472230ead2d902ddd93ebb7aec74e`、B1 P183 `3df65068a2cd5a6fcd6d9d10fb3044b14fccb1cd` / `businesses-1-15.md` blob `c054efeae5771ff9837674c67a8c38aa84233bae`、B51 P184 `aad4bd26bc29231c49173eca2d14189814b8262a` / `businesses-51-100-patrol184.md` blob `f131f66c71544fd1db4343af105167b0a99109af`、CORE P185 `76f87763b3b26cc035514a272e353ab23a16c711` / `core.md` blob `dc7be2fccadd1b8dbce69d43cefeb1f1d83a5cf8`。B16 P184および商業P185は上記登録先端のまま。これらの文書追加はチェックリスト項目の原典照合とはならないため、判定変更・PASS格上げなし。STOP/HOLD50維持。
+
+## 巡回184同期（2026-12-03 JST）
+
+HQ P180と各部門の現行先端を再fetchし本文を再読した。すべての部門refは巡回183時点で登録したものと同じで、新しい先端差分はない。HQ P180のcutoff後に出たB1 P183、B16 P184、B51 P184、商業P185、CORE P185も読んだが、返却本文に記載された未取得原票を取得したものではない。今回もチェックリスト項目の判定変更・PASS格上げなし。STOP/HOLD50維持。ref/path/blobはFINAL-v2巡回184節とregistry巡回184節に記載。
+
+
+### 巡回184 cutoff後着の返却確認
+
+初回ref測定後に到着したB1 P184 `6f79d514aaaaa231b0b049faa9f3ba9d248f0ee6` / blob `10be2cf632914962fbda0c768300548aaec85e79`、B16 P185 `a68c7fb6cd82c48b6316ef1644cb7a3c9a2f0aad` / blob `0a86d58be0c4f0c7c063dbaf5015c18d690564a1`、商業P186 `5f16d68e200951decfa2270fcccaf843070e59b6` / 3 blobs `e6a2f10cbda5713245184d21725767428c059cb5`, `892cfaccfc5ce12c5e51fb2d73e53565609c54ef`, `f8cbd0561979e6048aa46f824a273c586f3aace9`、CORE P186 `b1fef021f624d15a8b1f43c2b6d93ffe89580d2b` / blob `5376745d5b98bb4ec056b3a2f5d7688497b5a795`をfetchして本文読了。文書/参照更新であり未取得原票の解消ではない。今回も判定変更/PASS格上げなし、STOP/HOLD50維持。後着登録はFINAL-v2・registryの巡回184追補を参照。
+
+### HQ巡回181後着の確認
+
+HQ `codex/hq-return` @ `2e2945d1a56c5f7f75b8c6684fe9d8d5f9cedb0a` / `codex/returns/hq.md` blob `a1e75d49ea3b56f3c56009a88fc8e2d29a0aeaeb`の新規P181節と追補を実読。Git文書参照の検証範囲で、業務原票の取得ではない。後着部門返却も本文実読したが、新しい原典照合に基づくチェックリスト判定根拠は確認されないため、変更/PASS格上げなし。STOP/HOLD50維持。

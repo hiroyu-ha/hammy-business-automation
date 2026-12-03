@@ -1579,3 +1579,31 @@ B51 SHAの訂正を記録: P181=`0dc48adab639e0a43a2d4d0895d27dd6c5b3f3bc`; P182
 - CORE P185 @ `76f87763b3b26cc035514a272e353ab23a16c711` / `codex/returns/core.md` blob `dc7be2fccadd1b8dbce69d43cefeb1f1d83a5cf8`。
 
 既に登録したB16 P184・商業P185が今回の観測時点でも先端。部門返却はHQ P180検証済みと扱わない。
+
+## 巡回184 — 最新先端の再読登録（2026-12-03 JST）
+
+開始時`git ls-remote --heads origin`・fetch後の実測値を登録。以下のSHAは巡回183で登録した先端から変化なし。各commitの本文を再読し、blob値もcommit:pathで再確認した。いずれも新しい業務原票の取得ではない。
+
+- HQ P180 `857855e00178c4152aead84333904de439d676ba`: `codex/returns/hq.md` blob `cea406d607b472230ead2d902ddd93ebb7aec74e`。文書/Git参照検証。P183集約は検証範囲外。
+- B1 P183 `3df65068a2cd5a6fcd6d9d10fb3044b14fccb1cd`: `codex/returns/businesses-1-15.md` blob `c054efeae5771ff9837674c67a8c38aa84233bae`。
+- B16 P184 `be2329661e51b5224ca7888ea88c3a48d34086eb`: `codex/returns/businesses-16-50.md` blob `17787ac2a55d65cb3d34c4e1783e7e0039354c39`。
+- B51 P184 `aad4bd26bc29231c49173eca2d14189814b8262a`: `codex/returns/businesses-51-100-patrol184.md` blob `f131f66c71544fd1db4343af105167b0a99109af`。
+- 商業P185 `54c3fdbf28629080084c9324e706ba9331f18d12`: main blob `e571b72f83b49752488372dfb183829652506154`; handoff blob `eeb97eba670bccd17c83c6acb590ffa9957affdc`; division blob `60e406aeeefe7ab5b94000d74b76d78bc1992e6b`。
+- CORE P185 `76f87763b3b26cc035514a272e353ab23a16c711`: `codex/returns/core.md` blob `dc7be2fccadd1b8dbce69d43cefeb1f1d83a5cf8`。
+
+P183で記録したB51 SHA列の訂正（P181 `0dc48ada…`、P182 `51bc4593…`、P183 `54f91bc1…`）は維持。今回それより後のB51 P184を登録。ACK新規観測なし。STOP/HOLD50維持。
+
+### 初回cutoff後の実読返却（巡回184追補）
+
+二度目の`ls-remote`で前進を確認し、fetch・diff本文実読後に登録。HQ P180/build-out P183のcutoffとは区別する。
+
+- B1 P184 `codex/businesses-1-15-return` @ `6f79d514aaaaa231b0b049faa9f3ba9d248f0ee6` / `codex/returns/businesses-1-15.md` blob `10be2cf632914962fbda0c768300548aaec85e79`。
+- B16 P185 `codex/businesses-16-50-return` @ `a68c7fb6cd82c48b6316ef1644cb7a3c9a2f0aad` / blob `0a86d58be0c4f0c7c063dbaf5015c18d690564a1`。
+- 商業P186 `codex/commercial-return` @ `5f16d68e200951decfa2270fcccaf843070e59b6` / main `e6a2f10cbda5713245184d21725767428c059cb5`; handoff `892cfaccfc5ce12c5e51fb2d73e53565609c54ef`; division `f8cbd0561979e6048aa46f824a273c586f3aace9`。
+- CORE P186 `codex/core-return` @ `b1fef021f624d15a8b1f43c2b6d93ffe89580d2b` / `codex/returns/core.md` blob `5376745d5b98bb4ec056b3a2f5d7688497b5a795`。
+
+B51 P184 `aad4bd26bc29231c49173eca2d14189814b8262a`とHQ P180は前記登録tipから変化なし。新ACKなし。後着返却はHQ P180検証済みとは扱わない。
+
+### 二度目のcutoff後着 — HQ巡回181
+
+`codex/hq-return` tip `2e2945d1a56c5f7f75b8c6684fe9d8d5f9cedb0a`、`codex/returns/hq.md` blob `a1e75d49ea3b56f3c56009a88fc8e2d29a0aeaeb`をfetchし、新規P181節と追補を全文実読。P181主cutoffの文書/Git参照対象はbuild-out P183、B1 P183、B16 P184、B51 P184、商業P185、CORE P185。作業中後着としてB1 P184、B16 P185、商業P186、CORE P186を区別して記載。これらの記載は業務原票の独立取得ではない。今回の後着部門本文は別途実読済みでFINAL-v2へ追補登録。HQ P181を今回の後着部門の業務原票検証・受入とは扱わない。

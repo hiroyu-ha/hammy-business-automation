@@ -758,3 +758,24 @@ HQ P179とB51 P183の後着本文にも7 jobのreceipt・全run history・settin
 |`6b05900f418481918dd2d08bec65ef5a`|active/enabled, 12/03 09:45表示|`fd5fb0ed-d124-8323-a6f9-b62577189f1c`, 08:45 / 08:46:58 / 08:50:32|completed, failure=false / unknown|
 
 一部の`next_run_time`表示は観測時刻より前でも、これだけでrun未実行/遅延/停止とは判定しない。delivery statusは全件unknown。receipt・宛先適用・拒否結果、全履歴、設定変更監査、run IDとpayload/冪等キーの独立重複照合は未取得。閉じるには各IDのrun history詳細、delivery/receipt詳細、設定監査、宛先側のpayload/冪等キーを取得する。completed/failure=falseを配信成功・業務完了としない。
+
+## 2026-12-03 JST read-only peek再確認（巡回184）
+
+観測時刻は概ね `2026-12-03 09:23 JST`。既存7 job IDを個別peek。どのjobも変更・新設・再有効化・手動実行・再送なし。記録するのは管理面の状態とlatest run/result metadataであり、`completed`と`failure=false`を業務成功・配信成功とはしない。
+
+|Job ID|状態/次回JST|latest run ID・予定/開始/完了JST|管理面結果・delivery|
+|---|---|---|---|
+|`6b05b6f47cb88191b5a3e4d7b7536156`|active/enabled、12/03 15:00|`e7892fc4-a278-8329-86b2-435a2a1562e3`、09:00 / 08:59:49 / 09:04:35|completed、failure=false、delivery unknown|
+|`6b05b6cd1e708191a9afb52a252cdfbe`|active/enabled、12/03 10:09:49|`22fec970-d2c4-8331-9dba-23b0c62c706a`、09:09:49 / 09:13:22 / 09:16:48|completed、failure=false、delivery unknown|
+|`6b0637c0d84c81918b39426079e2bdbe`|finished/disabled、次回なし|`5159a553-8018-8332-a65a-06faa58a1a75`、11/30 23:00 / 23:01:48 / 23:07:57|completed、failure=false、delivery unknown|
+|`6b0613a89ce081918c5eafe9357893c6`|active/enabled、12/03 09:30|`b45aece3-3484-8326-811a-2f88f4592fda`、12/02 21:30 / 21:33:15 / 21:37:07|completed、failure=false、delivery unknown|
+|`Automation_ef584e3760788191bc70294b263500b4`|active/enabled、12/04 08:00|`83e1c0da-3b30-8323-96d5-9457fea27f4b`、12/03 08:00 / 07:59:31 / 08:04:05|completed、failure=false、delivery unknown|
+|`6b05ba93e590819189c44d2e0b766710`|active/enabled、12/03 15:00|`86438cd9-be54-8323-b25b-3d9f3372198d`、09:00 / 08:58:01 / 09:00:23|completed、failure=false、delivery unknown|
+|`6b05900f418481918dd2d08bec65ef5a`|active/enabled、12/03 09:45|`fd5fb0ed-d124-8323-a6f9-b62577189f1c`、08:45 / 08:46:58 / 08:50:32|completed、failure=false、delivery unknown|
+
+2番のlatest runは前回peek時の08:09枠から `22fec970…` へ更新されており、実行結果は管理metadata上completed・failure=false。全7件のlatest_result run IDはlast_run IDと一致した。本文内容の業務検収、delivery receipt、宛先での適用/拒否、全run history、schedule変更auditは未取得。payload識別子/冪等キーを使った宛先側照合もないため、重複の有無は未確認。取得に必要なものは、7 IDそれぞれのrun-history詳細・delivery/receipt詳細・設定変更履歴と、宛先側payload/idempotency-key/受領ログ。既存jobの変更なし。
+
+
+初回cutoff後着のB1 P184/B16 P185/商業P186/CORE P186の本文も読了したが、既存jobについてrun ID・receipt・宛先のpayload/冪等キー照合結果の新しい独立証跡は含まれない。前記09:23 JST read-only peekを当日管理面の最新記録として維持し、deliveryは7件ともunknown、重複未確認。
+
+HQ P181 `2e2945d1a56c5f7f75b8c6684fe9d8d5f9cedb0a` / blob `a1e75d49ea3b56f3c56009a88fc8e2d29a0aeaeb`の後着検証節を実読した。job管理面の新しいrun/receipt/auditや宛先側重複の原票は記録されていない。巡回184 peekの7 ID・最新run記録およびdelivery unknownは維持。
