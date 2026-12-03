@@ -5083,3 +5083,27 @@ STOP・HOLD50維持。既存の未送信キューには触れず、表示・編�
 HQ P225のCORE P236記録はref SHA-onlyで本文/blob未確認と明記している。今回GitからP236本文を読んだこととは別であり、HQ P225がP236内容を検証済みとは扱わない。HQ P225はBuild P223を確認範囲に含むが、CORE P236の本文読了は証明しない。したがって現在のcutoff区分は、HQ P224 cutoff=CORE P235、HQ P225 cutoff=CORE P236 ref SHA-only、Build P223=CORE P236本文の後着記録、今回のCORE P237追記=HQ/Build未検証である。P210 cutoff表の訂正原典はHQ P225でも示されず、訂正要・未解消のまま。
 
 このHQ P225は開始cutoff後着の独立検証記録として反映し、未着という開始時の報告は遡及修正しない。
+
+### push前後に到着したBuild P224集約（別cutoff）
+
+開始時実測ではBuild P223 `2c85c772c015dd28b79b1129241da70637206b76`が先端で、Build P224は未着・未読だった。P237をpushする前のref再測定でBuild P224 `cf2e38bef68dd95e655a31170faaeac656b43a34`（parent P223 `2c85c772c015dd28b79b1129241da70637206b76`、subject `Aggregate patrol 224 HQ and department returns`、commit時刻`2026-12-03T19:27:44+09:00`）が到着していたためfetchし、5ファイル差分を実読した。開始時の未着記録はそのcutoffの観測として維持する。
+
+| Build P224 path | blob SHA | 今回実読した範囲 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `e841711abbee3b261099e6cb98362da9a67db384` | P223完了SHAと先端、P224の開始cutoff、HQ P224/部門返却表、後着HQ P225/B1 P237、CORE P237のSHA-only最終観測を照合。開始cutoffはCORE P236であり、P237本文は集約していない。|
+| `codex/returns/build-out/checklist-proposal.md` | `7c0d38d3f3b2e11ae0076d1969a7bac6188f33b4` | 現行featとの同期、HQ P224/P225・B1 P237の後着記録を実読。判定変更・PASS格上げなし、P210不一致は未解消。|
+| `codex/returns/build-out/jobs-dossier.md` | `d23414d872d0e7bf809f0d2cebca42a746f9b8c1` | 既存7 jobの同日read-only metadata記録。run/result ID一致、completed、delivery unknown。全履歴・receipt・監査・宛先結果・独立重複証拠は未取得。今回live確認ではない。|
+| `codex/sessions/registry.md` | `f27217db03a316434f81f13cbf43e33548c0823f` | 開始時・後着時のref、cutoff、P237のSHA-only観測を照合。|
+| `operations/stability-ledger.md` | `20cc8e8058ba029ab8805581ae5492b3a5c395ba` | 同日peekでは7日連続安定を立証しない。job操作なしとの記録。|
+
+Build P224の開始cutoff表はCORE P236本文を含み、CORE P236 blob `f6de1b49430440415e0725bf780e81ff5e8c062c`と一致する。後着表はHQ P225とB1 P237を別cutoffで記載する。Build P224末尾の後着ref表はCORE P237 `49f631e8be41339e2be4efa59a74a84275be101a`をSHA-only/本文未読としており、今回のP237本文を読んだことにはならない。また、この末尾記録は後続の本CORE P238追記を当然には含まない。Build P224のGit文書集約は原票11群、CMD1020の原本/attestation、現owner/claim、job実receipt/recipient evidenceの取得ではない。未取得は未取得のまま、判定変更・PASS格上げなし。
+
+Build P224による受領範囲はBuild P223の上位cutoffとして記録し、HQ P225のCORE P236 SHA-only検証とBuild P224のCORE P236本文参照を区別する。CORE P237についてはBuild P224がref SHAだけ観測し、本文未読・未集約。HQ P225もCORE P236本文を検証しておらず、本巡回のCORE P237返却は両者の検証cutoff外である。
+
+### やりのこしたことは？（Build P224後着反映後）
+
+- HQ P225はCORE P236をSHA-only、Build P224はCORE P237をSHA-onlyとしている。次のHQ検証でCORE P236/P237の本文照合範囲を確認し、Build集約でもCORE P237本文を確認する。
+- Windows原票11群の原本・群別hash/時刻/run/cycle/execution ID、各実担当・アクセス許可・承認済みprivate取得経路を確認する。現時点で全11群未取得。
+- CMD1020原本またはattestation、issuer拒否/ACK・保存先検索・解除根拠を取得するまでBLOCKEDを維持する。
+- 既存7 jobの全履歴、receipt、設定監査、宛先側照合、独立重複確認、7日安定証跡を権威sourceからread-only確認する。
+- P210 cutoff表の訂正commitまたは独立時刻原典を取得して不一致を解消する。
