@@ -2029,3 +2029,25 @@ HQ193は商業P198 `aaa5c331af088697b6e4a72d250c3fd1e90e9e68`の3文書を読ん
 ### 追記後のref観測（本文未読）
 
 push前の`git ls-remote --heads origin`でbuild-outが開始時P194 `2a61e67e15e761f53b38edec10c0956a26542967`から`d18cc109b3bf7882054fc112b0d32a6b49eb0d67`へ進んだことを観測した。このSHAは本追記時点でfetch・本文未読のため、巡回番号やP195/196のいずれかとは推定せず、今回の実読cutoffへ含めない。HQ先端は`930f03288ebbfc375919133d759427953106534e`、商業先端は`aad4bb8e79dbf986b6969f2ce14f2137f62cf519`のまま。
+
+## 巡回201 — HQ194・構築195 cutoffの反映
+
+### 開始時実測と参照資料
+
+開始時に`git ls-remote --heads origin`で全branchを実測し、全branchをfetchした。対象refはHQ194 `8bd63169c97cda8aad551c74faf939f36f947603`（`codex/returns/hq.md` blob `cf2d92cd1bd7ab0cd3357e52bf8fe34675b0043b`）、構築195 `d18cc109b3bf7882054fc112b0d32a6b49eb0d67`（`FINAL-v2.md` blob `68a743acb24ace7727fb6b540e908bd2b64787d1`）、商業P200 `92960eb410cfe94da1c58a9798f8369444afd40e`。
+
+HQ194の独立文書照合節を実読した。HQ194は商業P199 `aad4bb8e79dbf986b6969f2ce14f2137f62cf519`の3文書を確認し、正規tracker/custodian、実担当者、公式最新照合日を未取得と報告している。これはGit文書・ref/path/blob・未取得記載の照合であり、業務tracker原票の独立確認ではない。現行P200は対象cutoff後で、HQ検証済みではない。
+
+構築P195のFINAL-v2巡回195節と関連cutoff・未取得・境界を実読した。P195は商業P199 `aad4bb8…`を収載している。P196／P197集約は開始時のbuild-out先端にも本文にもなく、未着・未読。P195がP199までを収載することをP200収載と読み替えない。
+
+### 未取得項目ごとの原票・持ち主・取得経路
+
+| 項目 | 必要な原票 | 持ち主の役割 | 次に試すread-only経路・状態 |
+|---|---|---|---|
+| 正規tracker・custodian | HQ責任/ACL台帳の根拠原行、正式tracker登録ID・locator・対象tab/field/log、閲覧権限根拠 | 責任/ACL台帳管理者、tracker登録管理者 | 責任/ACL原行でcustodian役割を特定後、tracker登録台帳とACL原票を照合する。未取得。|
+| 実担当者 | 対象範囲と適用期間付き現行割当原行、変更履歴、根拠locator | 責任表管理者、または原票で確認されたcustodian | 責任表の現行行・有効期間・変更履歴を取得し、適用範囲を照合する。未取得。|
+| 公式最新照合日 | 正規trackerの日付fieldまたは公式照合logの原記録（locator・値・timezone・field定義） | 確定trackerの該当field/log閲覧権限者 | 正規trackerと公式logをread-onlyで確認し、本部が原記録の値・定義・timezoneを照合する。未取得。|
+
+いずれも未取得。案件値、個人名、tracker識別子、照合日を推測で埋めない。照会文は既存下書きのみで送信していない。STOP/HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし、定期job変更・新設・再有効化・実行・再送なし。
+
+**やりのこしたことは？** 3項目の原票を各持ち主から取得し、本部が照合すること。構築P196/P197が到着したら別cutoffで実読し、P200の収載有無を確認すること。HQ次回検証も後着後に実読すること。
