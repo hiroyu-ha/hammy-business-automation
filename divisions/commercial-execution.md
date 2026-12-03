@@ -1838,3 +1838,21 @@ P210 cutoff不一致は訂正要・未解消。訂正根拠/独立時点差原�
 - HQ241/Build234 cutoff後のP250収載・後着未読ref確認。
 
 push前のref再測定でB16 `0d661a027a2fe6a81025bde4417c2f5a40c83950`、B51代替`7e4f3bed7bb52d2f4741082d6064d41cf82701b6`への前進をSHA-only観測。本文未読・未検証で、巡回番号・完了状態は推定しない。
+
+## 巡回252 — 開始ref差異・最新検証cutoff
+
+開始時`codex/commercial-return`の先端は`23d86aa2795affa97e2ac2d2d44efc4f9100f0f6`で、巡回251完了SHAと一致。提示された差異SHA `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`は別ref `codex/clarify-unknowns`の先端であり、商業refではない。
+
+HQ P242 `03ae3d48f532476238185e2fc61a809ec80672e8`とBuild P234 `87f9df4fa23d21818f8fbbb3402e3e92baf6fed9`を実読。HQ P242はP250返却3文書の参照と未取得状態を記録する。Build234 cutoffはcommercial P249でP251はcutoff後・未収載。
+
+候補Sheet全7タブを再検索し、「照合日」0行、「照合」17行。入力は`A1:BD850`と`A851:BD1065`、他タブは有効グリッド全体。結果列を日付列に限り、案件値は記録していない。正規tracker/custodian、実担当assignment/claim、公式日付field/latest audit eventはいずれも未取得。持ち主役割はtracker登録・ACL管理、assignment台帳管理、field権限・audit-log管理。承認済み非公開read-only経路で原票を得て本部が照合する。照会文なし。
+
+P210 cutoff不一致は訂正要・未解消。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし、設定/job変更なし。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian・実担当claim・公式照合日の原票と本部照合。
+- P210訂正根拠または独立時点差原典の取得、訂正要否確定。
+- HQ242/Build234 cutoff後のP251収載確認。
+
+push前のref再測定ではB1 `100d7c8102c4e6c667984fddfef33485c76cd7c3`、B16 `b984cc82023a2c55eb8152f71beb4417c0529d3e`、B51代替`af4f45fdd9f37ce804267627875f9ea0f0586dd6`、CORE `4c28c78dcce089d4fce0b5ea713a913b4b71de0e`に前進。本文/path/blob未読で巡回番号・完了状態を推測せず、開始cutoff外とした。

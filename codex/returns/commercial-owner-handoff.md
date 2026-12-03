@@ -2217,3 +2217,23 @@ P210 cutoff不一致は訂正要・未解消。訂正commit/独立時点差原�
 - P250のHQ241/Build234後続cutoff確認。
 
 push前`git ls-remote`でB16 `0d661a027a2fe6a81025bde4417c2f5a40c83950`とB51代替`7e4f3bed7bb52d2f4741082d6064d41cf82701b6`への前進をSHA-onlyで観測。本文/path/blob未読・未検証で、巡回番号と完了状態は未確認。P251 cutoff外。
+
+## 巡回252 — SHA差異確認・HQ242/Build234 cutoff更新
+
+開始時のcommercial ref `23d86aa2795affa97e2ac2d2d44efc4f9100f0f6`は巡回251完了SHAと一致。差異として提示された`d07cf33023b5ab6ce59e307b4acc97acbb995cc8`は`codex/clarify-unknowns`先端と一致し、別branchだった。
+
+HQ P242 `03ae3d48f532476238185e2fc61a809ec80672e8`（hq.md blob `87874ba89b4833e853943c75ccbd1d7be2486f84`）を実読し、商業P250の3返却文書を文書参照範囲で確認。正規tracker/custodian、実claim、公式照合日原票は未取得とする記載を確認。Build P234 `87f9df4fa23d21818f8fbbb3402e3e92baf6fed9` FINAL-v2 blob `1d6876b45a633b0238ce396a82f307bb162bf732`も実読。cutoffは商業P249で、現在のP251はその後。
+
+Drive候補Sheet全7タブのread-only検索結果: 「照合日」0行、「照合」入力12、事業別進捗3、節目カレンダー2、他4タブ0。入力全範囲は`A1:BD850`/`A851:BD1065`に分割。返却は日付列のみで、案件行値は保存していない。検索ヒットや「最終更新」は公式date field/audit eventを裏付けない。正規性・custodian・assignment/claim・最新照合日は未確定。
+
+必要原票/持ち主: tracker登録とcustodian/ACLは登録・アクセス責任台帳管理者、現assignment/claimと変更履歴はassignment台帳管理者、公式date field/timezone/scopeと最新確定eventはfield権限者/audit-log管理者。承認済み非公開read-onlyで提示し、本部が登録・権限・主体・有効期間・eventを照合する。照会文は送信していない。
+
+P210 cutoff不一致は訂正要・未解消。根拠原典未取得。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし、設定/job変更なし。
+
+### やりのこしたことは？
+
+- tracker/custodian・実担当claim・公式照合日field/eventの原票取得と本部照合。
+- P210不一致の訂正根拠取得と訂正要否確定。
+- HQ242/Build234 cutoff後のP251収載確認。
+
+push前`git ls-remote`ではB1 `100d7c8102c4e6c667984fddfef33485c76cd7c3`、B16 `b984cc82023a2c55eb8152f71beb4417c0529d3e`、B51代替`af4f45fdd9f37ce804267627875f9ea0f0586dd6`、CORE `4c28c78dcce089d4fce0b5ea713a913b4b71de0e`への開始cutoff後前進を観測。SHA-onlyで本文/path/blob・巡回番号・完了未確認。P252読了範囲に含めない。
