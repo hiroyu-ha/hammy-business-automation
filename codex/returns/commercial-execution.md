@@ -2337,7 +2337,9 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 
 **やりのこしたことは？** HQ202の到着後本文を実読すること。構築204の到着を再確認すること。1c00052…がP203完了成果かは画面完了報告が取れず未確定のため、画面・本文双方の証跡で確定すること。正規tracker/custodian、適用期間付き担当者、公式照合日原票を取得し本部照合すること。
 
-## 巡回211 — HQ202・構築204の実読とcutoff更新
+## 巡回211記録の巡回212時点補正
+
+以下のHQ202・構築204の読了事項は巡回212開始時に取得した新証拠による追記であり、巡回211時点で読了済みだったという意味ではない。巡回212の開始先端と読了範囲は後段に独立して記録する。
 
 ### 開始時の全branch測定とfetch
 
@@ -2360,10 +2362,10 @@ Git identityは`LPアトリエハマ <lpatorieham@gmail.com>`。直近コミッ�
 
 ### HQ202・構築204本文
 
-- HQ202: `codex/hq-return@74e442a7dc7599c525a1793ebf63d89bab283855`、`codex/returns/hq.md` blob `e9dc0710e82dab0b66c32b72a6bbe4d74d81fc3e` の巡回202独立検証節を実読。HQ本文は自部門P209を実読対象とし、構築P203が開始時点で存在したこと、P203内部の商業cutoff P208よりP209が後続であることを区別している。これはGit文書・cutoffの検証で、業務trackerやowner/date原票の取得ではない。
+- HQ202: `codex/hq-return@74e442a7dc7599c525a1793ebf63d89bab283855`、`codex/returns/hq.md` blob `e9dc0710e82dab0b66c32b72a6bbe4d74d81fc3e` の巡回202独立検証節を実読。HQ本文のref表は自部門P209を記録し、P203集約内cutoff P208と区別している。これはGit文書・cutoffの検証で、業務trackerやowner/date原票の取得ではない。
 - 構築204: `codex/build-out@2f45aae92df05550c5bc45033b8130f2e975c3a1`、`codex/returns/build-out/FINAL-v2.md` blob `456769ce95335cb825ab2fe80bcb02d6f86725ab` の巡回204節を実読。本文は`1c00052f4b7b4a13c1c27d6f57ae9f27e3a86714`の差分とP203節、追記された5ファイルを照合し、同SHAをP203集約と特定した。Git本文上の出典同定は巡回210時点の保留から解消した。
 - ただし本部条件にある構築画面の完了報告は本環境で確認できていない（画面一覧に構築アプリ・開いた構築画面なし）。画面証跡を独立に読んだとは記録せず、`1c00052…`の画面状態/完了時刻は未取得のままとする。本文での出典同定と画面での完了証跡を混同しない。
-- HQ202の確認対象は自部門P209。構築204の確認対象も自部門P209で、同本文が記す内包P203集約の商業cutoffはP208。今回の自部門P210はどちらのcutoffにも含まれず、検証・集約済みとは扱わない。
+- 構築204のsource表も自部門P209を記録し、内包P203集約の商業cutoffをP208としている。同文書内のHQ検証cutoffはHQ201/P206であり、P209はHQ検証範囲外。今回の自部門P211はHQ202のP209 refおよび構築204のP209 sourceより後続で、検証・集約済みとは扱わない。
 
 ### 商業の未取得項目と境界
 
@@ -2375,4 +2377,44 @@ Git identityは`LPアトリエハマ <lpatorieham@gmail.com>`。直近コミッ�
 
 3項目はいずれも未取得。氏名・案件値・日付を推測していない。照会文は下書きのまま未送信。STOP/HOLD50維持、対外送信なし、判定変更・PASS格上げなし、job変更・新規作成・再有効化なし。
 
-**やりのこしたことは？** 構築画面のP203完了報告の取得とGit本文との照合、正規tracker/custodian・適用期間付き実担当者・公式最新照合日の各原票取得と本部照合。自部門P210以降を含む後続HQ検証・構築集約の到着確認も必要。
+この節を記した直後の最初の再測定ではHQ・構築・商業refは開始時から不変だった。その後の再測定でHQ203/Build205が到着し、追加fetch・実読した（下の巡回212節）。事業1–15は`88e1421a51d80ebbf12642fd0f5f4a6f4d742a9b`、事業16–50は`2c206c449bfb08fc1dfaf232c920c1ce3317afab`へ前進していたが、本巡回のcutoff後のためfetch/実読せず未収載。
+
+**やりのこしたことは？** HQ203・構築205はこの後の再測定で到着・実読。残るのは構築画面のP203完了報告の取得とGit本文との照合、正規tracker/custodian・適用期間付き実担当者・公式最新照合日の各原票取得と本部照合。
+
+## 巡回212 — HQ/構築の到着cutoffと未取得項目
+
+### 開始時の全先端実測・fetch
+
+`git ls-remote --heads origin`で全branchを実測し、実測refをfetchした。接続エラーなし。指定Git identityを設定し、最初のコミット前に`git log`でHEAD署名（author/committerとも`LPアトリエハマ <lpatorieham@gmail.com>`）を確認した。
+
+| branch | 開始時SHA |
+|---|---|
+| `codex/build-out` | `2f45aae92df05550c5bc45033b8130f2e975c3a1` |
+| `codex/businesses-1-15-return` | `0e71609778d435663f08e607e98dfe3a0ef568f3` |
+| `codex/businesses-16-50-return` | `0a664bc32d85debfc8493c9bb652a1f080ccdd61` |
+| `codex/businesses-51-100-return` | `dce299512e2123d7c4f4984e27a35a41f6e1b505` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `codex/commercial-return` | `5c72597e7c8d1bd5c1b2dec027af067db73c711b` |
+| `codex/core-return` | `0b15d0a629801e0e0d724c8f08a04257aa353bcd` |
+| `codex/hq-return` | `74e442a7dc7599c525a1793ebf63d89bab283855` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+
+### 到着順・実読内容・未着
+
+- HQ202 `codex/hq-return@74e442a7dc7599c525a1793ebf63d89bab283855`: `codex/returns/hq.md` blob `e9dc0710e82dab0b66c32b72a6bbe4d74d81fc3e` の巡回202節を実読。本文のref表は商業P209を記録し、P203集約内の商業cutoff P208と区別する。業務tracker・担当・照合日の原票を確認したものではない。
+- HQ203: 開始時refには未着だったが、締め前の再測定で`9e1d2efeaf6219058c7009c0bd8e7f3fdf6ca7c0`が到着。`codex/returns/hq.md` blob `78b5ccb1d2eb9f402d80d85f9b0ec595ce997668`の巡回203節をfetchして実読。表は自部門P211の3文書をpath/blob付きで記録する一方、HQ202までの検証cutoffは商業P209としてP211を後続扱い。HQ203がP211文書を読んだ事実と、業務tracker等の原票検証は区別する。
+- 構築204 `codex/build-out@2f45aae92df05550c5bc45033b8130f2e975c3a1`: `codex/returns/build-out/FINAL-v2.md` blob `456769ce95335cb825ab2fe80bcb02d6f86725ab` の巡回204節を実読。source表に商業P209を記録し、内包P203集約の商業cutoffはP208。P204文書に記載されたHQ検証cutoffはHQ201/P206なので、P209は当該HQ検証の対象外。P204本文は`1c00052f4b7b4a13c1c27d6f57ae9f27e3a86714`のdiff/bodyと5ファイルを照合し、同SHAをP203集約と特定した。
+- 構築205: 開始時refには未着だったが、締め前の再測定で`41e098d69fdc1c60be4af7020da104b20dce9903`が到着。`codex/returns/build-out/FINAL-v2.md` blob `f099828c693d1b37b2ea0b5a67289c1f948389f6`の巡回205節をfetchして実読。P205集約表は自部門P211と3文書blobを含むため、文書/Git cutoff上はP211が構築集約に収載された。これは業務tracker・owner/date原票の独立確認ではない。
+- 1c00052のP203出典はBuild204本文によりGit記録上特定できた。一方、依頼にあった構築画面の完了報告はこの環境で未確認（画面一覧に構築アプリ/ウィンドウなし、Chromeはタブなし）。画面完了証跡・完了時刻は未取得のままとする。
+- 本巡回の自部門開始tipはP211 `5c72597e…`。HQ203の文書表にP211の読了記録があり、Build205集約表にもP211が含まれる。ただしHQ202の検証cutoffはP209のままでP211はHQ202検証後続。HQ203/Build205の文書上の収載は、業務原票の独立検証ではない。
+
+締め前の再測定では事業1–15/16–50が先に前進。さらにHQ203/Build205も到着し、追加fetchして本文を実読した。最終測定では事業1–15 `88e1421a51d80ebbf12642fd0f5f4a6f4d742a9b`、事業16–50 `2c206c449bfb08fc1dfaf232c920c1ce3317afab`、事業51–100 `5a7204fd896f6d1dfcc61def625ca30f3d0ca87f`、CORE `e4a9e7e78c219b0c78ab05b4083b3f475e501dc6`へ前進していた。これらはcutoff後SHAのためfetch/実読せず未収載。
+
+### tracker・担当者・日付
+
+正規tracker/custodianには責任・ACL台帳根拠行、正式tracker登録(locator/tab/field/log)、閲覧ACL原票が必要。持ち主は台帳管理者・tracker登録管理者、取得は非公開read-only提示経由。実担当者にはscope・適用期間付きassignment、owner/claim欄、変更履歴が必要。持ち主は責任表管理者または原票で確定したcustodian。公式最新照合日には正規tracker date fieldまたは照合log（定義・値・timezone・記録時点）が必要で、持ち主は確定trackerのfield/log閲覧権限者。いずれも取得後に本部がscope・期間・定義・最新値を照合する。3項目とも未取得で、値・氏名を推測していない。
+
+STOP/HOLD50維持。照会文・対外送信なし。判定変更・PASS格上げなし。job変更なし。
+
+**やりのこしたことは？** HQ203/構築205は到着・実読・P211文書収載を記録済み。残るのは構築画面のP203完了報告を取得してGit本文と照合すること、tracker/custodian・適用期間付き実担当者・公式最新照合日の原票を取得して本部照合すること。P211後続分のHQ検証・構築集約も到着時に確認すること。
