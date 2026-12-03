@@ -2776,7 +2776,7 @@ HQ P241 verification cutoff: B1 P252, B16 P243, B51 alternate P258, commercial P
 | B1 P252 | body `a734b141641dcc899a0aca6c1bcfc3e20f874fa1` / `businesses-1-15.md` `5e3dc69bdc7fc581fc9e4ac0bf5b5fdf9c1a6866`; tip note `14a446d7e20634a4fb4b6f5320ecc0960fdbd6f2` / blob `568102bc3747aecfeebdcef005939edfd6122598` | P252はcutoff内。bodyとpost-push注記を区別 |
 | B16 P245 | `0d661a027a2fe6a81025bde4417c2f5a40c83950`, `businesses-16-50.md` blob `92c0d007d4969a00fdc4bb5f2418456e65562fce` | P244 cutoff後。部門返却として読了、HQ未検証 |
 | B51–100代替P260相当 | `7e4f3bed7bb52d2f4741082d6064d41cf82701b6`, `businesses-51-100-patrol260.md` blob `3563c06595ca542499a9b1f80cbd2704dee33a3b` | P259 cutoff後。代替本文のみ。元レーン未着/未読 |
-| 商業P251 | `23d86aa2795affa97e2ac2d2d44efc4f9100f0f6`, execution blob `931834ca3f97f54c3f603099e3c7ac61f77d7d25`, handoff `ed33b72c046621b9b46a179b9896b05f6ef59a12`, division `61f9ac00a7aa8538fec3a43686cef28318243714` | HQ cutoff P250後。tracker現行原票と公式照合日は未取得 |
+| 商業P251 | `23d86aa2795affa97e2ac2d2d44efc4f9100f0f6`, execution blob `931834ca3f97f54c3f603099e3c7ac61f77d7d25`, handoff `2551d8e763d2776993c6376c587609e7ac249edd`, division `4b8bf699fc82e82841e25679f399ab4572ac3306` | HQ cutoff P250後。tracker現行原票と公式照合日は未取得 |
 | CORE P253 | `ad3b63600a49eae166783f364f9ba7793c3d425c`, `core.md` blob `ab861fc0bbc74c5ce241b20e5a8f6cb21cfe49b5` | cutoff内。Windows原票11群/CMD1020後状態は未取得 |
 
 P210 cutoff表は訂正要・未解消。訂正commit、時点差を示す独立時刻付き原典とも未取得。判定変更・PASS格上げなし。STOP/HOLD50維持、対外送信なし、job/モデル/設定変更なし。今回の出典、未取得と閉じる情報源は `codex/returns/build-out/FINAL-v2.md` の巡回235節に記録。

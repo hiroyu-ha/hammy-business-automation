@@ -4594,7 +4594,7 @@ HQ P242検証commit `03ae3d48f532476238185e2fc61a809ec80672e8`（parent `11ffe6a
 | 事業1–15 P252 | 本文 `a734b141641dcc899a0aca6c1bcfc3e20f874fa1` / `codex/returns/businesses-1-15.md` blob `5e3dc69bdc7fc581fc9e4ac0bf5b5fdf9c1a6866`; tip post-push注記 `14a446d7e20634a4fb4b6f5320ecc0960fdbd6f2` /同path blob `568102bc3747aecfeebdcef005939edfd6122598` | P252本文とtipの追補を区別。HQ P242 cutoffに含まれる。B04/B06の現行受付I/O、取引・owner/claim/receipt、item08一次行等は未取得。 |
 | 事業16–50 P245 | `0d661a027a2fe6a81025bde4417c2f5a40c83950` / `codex/returns/businesses-16-50.md` blob `92c0d007d4969a00fdc4bb5f2418456e65562fce` | P245本文を実読。HQ P242が参照するのはP244までで、P245は後続。B20本番writer/audit、B35/B44受付I/O、B41/B45決定・通知・移管、35事業現行row/key・owner/claim/receiptは未取得。 |
 | 事業51–100代替P260相当 | `7e4f3bed7bb52d2f4741082d6064d41cf82701b6` / `codex/returns/businesses-51-100-patrol260.md` blob `3563c06595ca542499a9b1f80cbd2704dee33a3b` | 最小要旨を実読。HQ P242 cutoffは代替P259までで、P260は後続。B63/B86/B96/B97/B73の原票・適用/QA/受入、item08全50件、owner/claim、元レーンは未取得/未読。 |
-| 商業P251 | `23d86aa2795affa97e2ac2d2d44efc4f9100f0f6` / `codex/returns/commercial-execution.md` blob `931834ca3f97f54c3f603099e3c7ac61f77d7d25`; `codex/returns/commercial-owner-handoff.md` blob `ed33b72c046621b9b46a179b9896b05f6ef59a12`; `divisions/commercial-execution.md` blob `61f9ac00a7aa8538fec3a43686cef28318243714` | 3 pathを実読。HQ P242 cutoffは商業P250まで、P251は後続。候補Sheet内の検索結果は公式照合日の根拠ではない。正規tracker/custodian、現assignment/claim、公式日付fieldとaudit eventは未取得。案件行値は記録していない。 |
+| 商業P251 | `23d86aa2795affa97e2ac2d2d44efc4f9100f0f6` / `codex/returns/commercial-execution.md` blob `931834ca3f97f54c3f603099e3c7ac61f77d7d25`; `codex/returns/commercial-owner-handoff.md` blob `2551d8e763d2776993c6376c587609e7ac249edd`; `divisions/commercial-execution.md` blob `4b8bf699fc82e82841e25679f399ab4572ac3306` | 3 pathを実読。HQ P242 cutoffは商業P250まで、P251は後続。候補Sheet内の検索結果は公式照合日の根拠ではない。正規tracker/custodian、現assignment/claim、公式日付fieldとaudit eventは未取得。案件行値は記録していない。 |
 | CORE P253 | `ad3b63600a49eae166783f364f9ba7793c3d425c` / `codex/returns/core.md` blob `ab861fc0bbc74c5ce241b20e5a8f6cb21cfe49b5` | P253本文65行を再確認。HQ P242 cutoffにもCORE P253が含まれる。Windows実機原票11群とCMD1020後状態/issuer ACKは未取得。 |
 
 P245・P260・商業P251は開始時点の最新部門返却として本文を読んだが、HQ P242 cutoff後でありHQ検証済みとは扱わない。B1 P252とCORE P253はHQ P242 cutoffに記録される。事業51–100元レーンは未着/未確認として扱い、代替レーンの返却で代用しない。P251のDrive検索は候補Sheetの限定検索で、案件記録を公開repoへ移していない。
@@ -4622,3 +4622,8 @@ P245・P260・商業P251は開始時点の最新部門返却として本文を�
 ### 集約cutoff後のref前進（push前、SHA-only）
 
 2026-12-03 22:39 JSTの`git ls-remote`再測定では、B51–100代替が開始時 `7e4f3bed7bb52d2f4741082d6064d41cf82701b6` から `af4f45fdd9f37ce804267627875f9ea0f0586dd6` へ、COREが開始時 `ad3b63600a49eae166783f364f9ba7793c3d425c` から `4c28c78dcce089d4fce0b5ea713a913b4b71de0e` へ前進していた。これらは本文・path/blob・巡回番号・完了表示を今回確認していないため、未読・未検証・未集約のSHA-only観測とし、今回cutoffへ遡及適用しない。HQ `03ae3d48f532476238185e2fc61a809ec80672e8`、Build `87f9df4fa23d21818f8fbbb3402e3e92baf6fed9`、B1 `14a446d7e20634a4fb4b6f5320ecc0960fdbd6f2`、B16 `0d661a027a2fe6a81025bde4417c2f5a40c83950`、商業 `23d86aa2795affa97e2ac2d2d44efc4f9100f0f6`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` は同測定時点で開始時先端と不変。
+
+
+### P235内blob値の追訂
+
+P235 commitの初版では商業P251のhandoff/divisionに親P250のblob値を記していた。指定P251 tip `23d86aa2795affa97e2ac2d2d44efc4f9100f0f6`から`git rev-parse <tip>:<path>`で各blobを再取得し、上のP251行を最新blob `2551d8e763d2776993c6376c587609e7ac249edd`（owner-handoff）と`4b8bf699fc82e82841e25679f399ab4572ac3306`（division）に訂正した。execution blob `931834ca3f97f54c3f603099e3c7ac61f77d7d25`は一致を再確認した。
