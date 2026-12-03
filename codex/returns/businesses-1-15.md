@@ -4937,3 +4937,65 @@ HQ210のpath blob `6036d0aecada813b1309f565eef02e0c300d85bd` はcommit treeの�
 P210のcutoff表不一致は未解消。clarify項目4訂正、B04/B06取引・owner/claim証跡、job全履歴/receipt、CMD1020全ACKと保存先検索、item08原票は未取得のまま。P212はP216までの集約、HQ210は自部門P218以降を対象とした検証ではない。構築P213未着・未読。判定変更・PASS格上げなし。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。job変更・新規作成・再有効化・実行・再送なし。顧客情報、個人情報、認証情報、非公開locatorを公開返却へ記載していない。
 
 **やりのこしたことは？** 構築P213の到着後実読と本巡回P218返却に対する後続HQ検証/構築集約の確認。P210 cutoff表を訂正するcommitまたは差異説明原典。clarify項目4訂正commit・全branch inventory、B04/B06の現行owner/claim・購入から受領までの一次原票、項目5の7 job全履歴/receipt/settings audit/recipient照合、項目6の全ACK/全保存先検索証跡、item08の15事業分最新原票・確認日。未取得は推測で補わない。
+
+## 巡回220 — HQ210/211・構築212 cutoff確認と未取得原票の再点検（2026-12-03 JST）
+
+### 巡回219完了本文と先端SHAの冒頭照合
+
+前巡回の完了本文は、P219返却を更新してpushし、リモート新先端を `b9293f4f21e5b1334d997095052bd6f9b8078973` と確認した、という内容だった。今回開始時の `git ls-remote --heads` が示した自部門tipも `b9293f4f21e5b1334d997095052bd6f9b8078973` で一致。`git show`でcommit subject `Record patrol 219 HQ and build evidence review`、親 `bb2ac883d1f62fc0f89d92c6fe10bfccab7b786c`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、返却path `codex/returns/businesses-1-15.md` のblob `f4dfc490caac97abc9410bbce1bd7ed6a380cfdd`を確認し、P219追記の存在まで照合した。完了本文とGit上の先端SHAは一致している。
+
+### 開始時の全branch測定・fetch・Git identity
+
+開始時に `git ls-remote --heads https://github.com/hiroyu-ha/hammy-business-automation.git` を実行し、その後 `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行、成功。開始時の関係tipはHQ `b340ec67229c37217fd76cc9227791a4d1106a2b`（P211）、build-out `2c0e31bef39a15facac33dc1d69c0c716bb666d1`（P212）、自部門 `b9293f4f21e5b1334d997095052bd6f9b8078973`（P219）、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。開始時にHQ210より後のHQ211が既に先端であり、構築213/214は先端から確認できなかった。
+
+作業開始時にrepo-local identityを `LPアトリエハマ <lpatorieham@gmail.com>` に設定した。最初の新規commit前に `git log -1` で直前commitのauthor/committerが両方指定値であることを確認した。
+
+### HQ210と最新HQ211の実読
+
+| cutoff | commit / path — blob SHA | B1–15に関する実読範囲 |
+|---|---|---|
+| 指示対象HQ210 | `codex/hq-return@6b9a4a28df3ffe12fde6ed2ff99b6a05716a2066`（親HQ209 `714ea2ab…`）/ `codex/returns/hq.md` — `6036d0aecada813b1309f565eef02e0c300d85bd` | HQ210独立検証追補を実読。HQ209記載のCORE P218によるP209参照訂正を原典tableに照合した旨、P210 cutoff開始refとFINAL-v2実読表の不一致は未解消であること、業務原票・current owner/claim・job全証跡等が未取得であることを確認。HQ210はP218以降の自部門返却を検証したものではない。 |
+| 開始時最新HQ211 | `codex/hq-return@b340ec67229c37217fd76cc9227791a4d1106a2b`（親HQ210 `6b9a4a28…`）/ `codex/returns/hq.md` — `9b6a85ac7b5262b85e4ab92fa5bacd5f27fc72ee` | HQ211の検証追補を実読。source表にB1 P219 `b9293f4f21e5b1334d997095052bd6f9b8078973`、同返却path blob `f4dfc490caac97abc9410bbce1bd7ed6a380cfdd`を記載し、P219を文書として照合している。B04/B06業務原票・現owner/claim・item08原票等は未取得のまま。これは文書参照の照合で、原票確認ではない。 |
+
+HQ210は一度の再測定で後着したが、今回の開始時点ではHQ211が最新tip。両文書を別commitとして読み、P219検証をHQ211の記録範囲として反映した。P219を業務原票検証済み、または判定変更済みとは扱わない。
+
+### 構築213/214の到着状況と最後に実読できた集約
+
+開始時 `ls-remote` とfetchではbuild-out先端はP212 `2c0e31bef39a15facac33dc1d69c0c716bb666d1`。読了後の再測定でも同じで、指定された構築213/214のcommit・本文は未着・未読。どちらの内容も補っていない。P212を後続P213/214と取り違えない。
+
+取得済み最後の集約P212の次の5資料を実読し、path/blobを対象commitのtreeで照合した。
+
+| P212実読path — blob | 確認範囲 |
+|---|---|
+| `codex/returns/build-out/FINAL-v2.md` — `3f8b6d939a33746241a2361bc9cedd6e2e6e7014` | P212のB1 cutoffはP216 `ee94f467a0035a4617626538187a6caca065d98d`。P217 `86db194…`はSHA-only/本文未読として記録。P212 cutoffは本自部門P219を含まない。P210の開始時ref表と別cutoffを記した実読表との不一致は未解消と再記録。 |
+| `codex/returns/build-out/checklist-proposal.md` — `dbd99a13cf0280e688be483c87af250ca97db49b` | checklistは本体判定同期、item08はNot retrieved。判定変更・PASS格上げなし。 |
+| `codex/returns/build-out/jobs-dossier.md` — `cdfc47269b8710a43b5d54cd6b845542ae3007b9` | 既存7 IDの最新run metadata。delivery unknown。全run履歴、run別receipt、settings audit、recipient側受領/適用/拒否照合は未取得。 |
+| `codex/sessions/registry.md` — `bdbeca4a124f61fa0a4a2fdfcb2b9187373fc071` | P212の開始ref/source登録。登録はP212 cutoffの記録であり、後続P219の収載証明ではない。 |
+| `operations/stability-ledger.md` — `1a99c4f2c9c8de0ef18d820d5c5d5137b0d36468` | 単日記録で、連続7日安定を証明しない。 |
+
+P210 cutoffの開始refとFINAL-v2内の「部門返却の実読」表には異なる時点のrefが混在している。P212 FINAL-v2およびHQ210もこの不一致を未解消と記録する。今回、P210の訂正commitまたは時点差の独立説明原典は得られず、訂正要否あり・未解消を維持する。registryに開始refがあるだけではFINAL-v2の表の不一致を解消しない。
+
+### clarify項目4、B04/B06、項目5/6、item08の未取得原票と照合順
+
+clarify branchは `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` と測定された。訂正commitが到着した証拠はなく、項目4は未取得。B04/B06ほかの未取得を閉じるには、以下の原票をrole別に得て突合する必要がある。役割名は custodian の区分であり、個人の実名ownerが判明したという意味ではない。
+
+| 対象 | 必要原票・必須フィールド | 取得先の役割と経路 | 照合条件／現在状態 |
+|---|---|---|---|
+| clarify返却02・項目4 | 訂正commit SHA/parent、前後diff、path/blob、全private branch名/tip/取得時刻一覧 | 返却作成者から訂正履歴を取得。private repo custodianから全branch inventoryをread-only取得。 | 本文のtip事実と末尾「未取得」行の矛盾がdiffで解消し、全refに測定時刻が結び付くこと。訂正commit・inventory未取得。 |
+| B04購入・提供・受領 | B04商品/記事ID・version、stable order ID、購入資格、正規recipient ID、決済/取消/返金event、提供hash、delivery/message receipt、受領event/time | B04取引台帳custodian、recipient台帳custodian、媒体/配信custodianから該当event原票。 | 同じorder IDで資格→宛先→支払状態→提供版/hash→配信receipt→受領を結ぶ。取消/返金・誤宛先も照合。原票未取得。 |
+| B04現owner/claim | owner current-row ID/holder/scope/権限/有効期間/access・移管audit。別個のclaim ID/holder/scope/status/期間/STOP・提供条件/history | HQ owner台帳custodian、B04 account custodian、HQ claim台帳custodianから個別原票。 | ownerとclaimは別々に確認し、対象・期間・許可条件が注文/媒体に合致すること。実owner/claim/locator未取得。 |
+| B06購入・提供・受領 | B06固有商品/記事ID・version、stable order ID、資格、recipient ID、決済/取消/返金event、提供hash、receipt、受領event/time | B06取引台帳custodian、recipient台帳custodian、媒体/配信custodian。 | B06固有order IDで資格から受領までを結び、B04の原票を流用しない。原票未取得。 |
+| B06現owner/claim | B06 owner current-row/holder/scope/権限/期間/access・移管audit、および別個のclaim ID/holder/scope/status/期間/STOP・提供条件/history | HQ owner台帳custodian、B06 account custodian、HQ claim台帳custodian。 | B06に適用されるownerとclaimを別原票で確認し、提供時点の有効性と条件を照合。実owner/claim/locator未取得。 |
+| 項目5・7 job | 7 ID全run履歴、timezone/RRULE、設定変更actor/time/before-after、run/result ID、宛先、delivery/message receipt/result code、recipient側受領/適用/拒否event、stable business/idempotency key | Automation管理者からexecution history/settings audit、delivery custodianからreceipt、recipient権威ログcustodianから対向eventをread-only取得。 | run IDとreceipt・宛先・recipient eventを同じ業務keyで接続し、欠落runも一覧化。`completed`だけで配送・無重複を認定しない。全履歴/receipt/audit/recipient照合未取得、delivery unknown。job操作なし。 |
+| 項目6・CMD1020 | issuer/version/hash/発行時刻、recipient母集団、全ACK ID/hash/status/time、全保存先、検索期間/範囲/権限/実施時刻/結果/完了者 | 正規issuer、各recipient ACK custodian、HQ/CORE記録custodianから原本と全保存先検索記録を取得。 | recipient母集団をACKに全件対応させ、全保存先の検索scopeと完了証跡を揃える。全ACK/検索証跡未取得、`BLOCKED`維持。 |
+| item08・B01–B15 | 公式ID対応表、各事業current row/latest event、source system/record ID/version、確認日時+timezone、receipt、次action/担当role/開始条件、owner/claim/STOP条件 | HQ status/claim台帳custodianからmapping/current row/event key、各原典system custodianから更新履歴とreceiptを取得。private locatorは非公開経路内のみ。 | 15件を公式IDから原典へ逆引きし、最新event・確認日・次actionの対象が一致すること。Not retrieved。15事業分の現行原票・確認日未取得。 |
+
+個人情報、顧客情報、注文キー、認証情報、private locatorは公開返却に記載しない。取得先の実名・現owner・claimが未取得であることは維持する。
+
+### 判定・境界・残件
+
+読了後に再度 `git ls-remote --heads` を実行した。build-out `2c0e31bef39a15facac33dc1d69c0c716bb666d1`、HQ `b340ec67229c37217fd76cc9227791a4d1106a2b`、自部門 `b9293f4f21e5b1334d997095052bd6f9b8078973`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`で開始値から不変。従って構築P213/214は最終測定時も未着・未読。後続の自部門push後SHAはこの読了cutoffと区別して最後に報告する。
+
+HQ211はP219文書を検証範囲に含めるが、業務原票の確認ではない。HQ210のCORE参照訂正確認も文書照合に限る。構築P212はP216 cutoff、P213/P214は未着・未読。P210 cutoff表の不一致は未解消。判定変更・PASS格上げなし。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ジョブの変更・新規作成・再有効化・実行・再送なし。
+
+**やりのこしたことは？** 構築P213/214の到着後実読。P210 cutoff表を訂正するcommitまたは差異を説明する独立原典。clarify項目4の訂正commit/全branch inventory、B04/B06の現行owner・claim・購入から受領までの原票、項目5の7 job全履歴・receipt・設定監査・宛先側照合、項目6の全ACK/全保存先検索証跡、item08の15事業分の最新原票・確認日。これらは未取得のままである。
