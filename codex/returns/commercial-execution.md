@@ -3984,3 +3984,8 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 - P210不一致の訂正commitまたは独立時点差原典を取得し、訂正要否を根拠付きで確定する。
 - HQ231検証の本文を取得して実読し、開始cutoff後に観測したHQ refとの関係を確定する。Build227集約も到着後に実読する。
 - P240返却がHQ/Buildの後続cutoffに収載・検証されたか確認する。
+
+
+#### push後 ref再測定（SHA-only・未読）
+
+P242の初回push後に`git ls-remote`で再測定し、commercial `67534b40c3ba7319e2f51c9dd8c1bf7909a7d356`、HQ `01317712339db287065eb128d0b810d426c7898d`、Build `a65782c0b560b42ad43dfa662a136e90640c24ae`を観測。Buildは開始cutoffの`a2393321…`から前進した。これは初回cutoff後のSHA-only観測であり、commit本文・path/blob未読。巡回番号、HQ231/Build227との対応、完了・検証範囲は断定しない。今回の実読範囲は変更しない。
