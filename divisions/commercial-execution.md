@@ -1636,3 +1636,21 @@ STOP/HOLD50維持。対外送信なし。判定変更・PASS格上げなし。�
 - 正規tracker/custodian、実担当assignment/claim、公式最新照合日の原票取得と本部照合。
 - P210不一致を解消する訂正根拠または独立時点差原典。
 - Build P225の本文読了と、商業P238の後続cutoffへの収載確認。
+
+
+## 巡回240 — 状態
+
+P239完了SHA `89a787fdd3a80f4e0aa403ff9259f0d819fed2bb`は開始時ref/commit本文と一致。HQ P229本体は `104e6ceb6d80361c0e0c686cd0b11e59ddcc06ef`（`hq.md` blob `26dfa6037f87332cea24d5c9539e4e9744cc0097`）を実読し、商業cutoffがP238であることを確認。後続HQ ref `9771832c16c73a8aa367223a9eab0157702bf615`にはP239のSHA-only記録があるが、P239本文検証ではない。
+
+Build P225 aggregate `461aa2ac24a07e7cd1aabe7f778860bc02c64885`とFINAL-v2等5変更path/blobを実読。主cutoffは商業P237、P238は後続SHA-only。Build開始時先端`a2393321be1ed24f7f116c842004c49028d2bb0c`は測定したが、P226完了本文は未読・未確認。
+
+正規tracker/custodian、実担当者、公式最新照合日は未取得。必要原票はsystem-of-record登録/custodian・ACL、期間付きassignment/claim/履歴、公式date field/timezone/scopeと必要時audit event。取得元は各台帳・field/audit管理者。承認済み非公開read-only経路で取得後、本部がscope・権限・期間・claim根拠・日付field意味/timezone/最新eventを照合する。案件値等を公開記録せず、照会は送信しない。
+
+P210 cutoff不一致は訂正要・未解消。訂正commitまたは独立時点差原典未取得。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし、モデル/設定/job変更なし。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian・実担当者・公式最新照合日の原票取得と本部照合。
+- P210不一致の訂正根拠または独立時点差原典。
+- Build P226完了本文の実読とP225 cutoffとの差の確認。
+- 商業P239の後続HQ/Buildへの収載確認。

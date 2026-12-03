@@ -2032,3 +2032,20 @@ P210 cutoff表は**訂正要・未解消**。訂正commitまたは独立時点�
 - 上記3原票の取得と本部照合。
 - P210不一致の訂正根拠または独立時点差原典。
 - Build P225本文の実読、およびP238を含む後続HQ/Build cutoffの確認。
+
+
+## 巡回240 — 依頼セット・cutoff更新
+
+- P239完了本文SHA `89a787fdd3a80f4e0aa403ff9259f0d819fed2bb`は開始時`ls-remote`、fetch後HEAD、commit bodyと一致。親P238、返却3文書blobはexecution `071eeabc984bcca9064c4a7612e13f0cbdda6ea9`、handoff `cd501db459204fc0934c31429ebbd4f978b6ac6f`、division `10f402216e3b101c30d14cfd1d00da778df88c29`。完了時刻20:05:23 JSTは本部提示値。
+- HQ P229本体 `104e6ceb6d80361c0e0c686cd0b11e59ddcc06ef`（hq.md blob `26dfa6037f87332cea24d5c9539e4e9744cc0097`）を実読。商業cutoffはP238であり、P239は後続ref注記 `9771832c16c73a8aa367223a9eab0157702bf615`にSHA-only。HQ本文検証済みとは扱わない。
+- 構築P225集約 `461aa2ac24a07e7cd1aabe7f778860bc02c64885`と5変更文書を実読。主cutoff商業P237、3返却blobは execution `8e611…`, handoff `621d…`, division `df151…`。P238は別のSHA-only後続観測。指定ref `eb390…`は最終注記commitで、aggregate自体ではない。
+- 開始時Build ref `a2393321be1ed24f7f116c842004c49028d2bb0c`。P226完了本文は未読・未確認として分離し、内容を収載しない。
+- tracker/custodian、実担当者、公式最新照合日は未取得。原票・役割・承認済みprivate read-only経路・HQ照合条件はcommercial-executionの巡回240節を参照。送信なし。
+- P210 cutoff不一致は訂正要・未解消。訂正commitまたは独立した時点差原典未確認。
+
+### やりのこしたことは？
+
+- 3種の原票取得と本部照合。
+- P210 cutoff不一致の訂正根拠または独立時点差原典。
+- Build P226完了本文の実読と集約範囲照合。
+- 商業P239の後続HQ/Build検証・集約への収載確認。
