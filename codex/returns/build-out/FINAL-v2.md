@@ -5389,3 +5389,5 @@ P210 cutoff表は訂正要・未解消（訂正原典なし、時点差認定な
 Checklist proposalをfeat本体 `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`に同期して据置き。判定変更0、PASS格上げ0。本体checklistは編集していない。job管理面の実測なし、7日安定台帳の日数加算なし。STOP/HOLD50維持、CMD1020 BLOCKED維持。ジョブ変更なし、対外送信等なし。
 
 **やりのこしたことは？** P210訂正原典、clarify訂正/private inventory、現owner/claimと業務原票、B51通常名元レーン、Windows11群/CMD1020証跡、7 job receipt/settings audit/独立重複照合、商業tracker正規所在と最新照合日、7日連続安定、未着のHQ P271・事業1–15 P278・事業16–50 P276の本文照合、部門タスク画面の実状態確認。
+
+初回push後の追加ref測定で事業51–100代替P296 `71057fecbd0e0f8cd35f8511d7f519b8e2645a75`（blob `8280fb9071e7338e6b0a2ff9d990bf4b39f06b5a`）とCORE P287 `eebfe2810f557b798affb65d813e959e2060a0b6`（`core.md` blob `ce5c1383c5464bc9b17baed66948ff4107e3c290`）も到着していたため、別cutoffで本文を実読した。P296も業務原票・owner/claim等を取得しておらず、CORE P287もWindows原票11群とCMD1020証跡未取得・BLOCKED維持。追加記録は[巡回262](patrol-262.md)に記載。

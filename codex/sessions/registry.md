@@ -3261,3 +3261,14 @@ P210訂正要・未解消、clarify項目4未解消、判定変更0/PASS格上�
 | feat checklist / clarify | feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`; clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | checklist `acceptance/checklist-20.md` `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`; clarify return `codex/returns/02-history-jobs-cmd1020.md` `5fdb5184cf707299728e1dd0c491df254c274f7a` | 読取のみ。項目4矛盾/private全ref inventory未解消。 |
 
 開始時未着のHQ P270/P271、事業1–15 P278、事業16–50 P276はGit refで確認できず、未着・未読。後着で読了したHQ P270・事業51–100代替P295・商業P279・CORE P286を開始cutoffに遡及しない。Checklist 20項目の判定変更0、PASS格上げ0。本体未編集。job管理面は未測定、安定日数は加算しない。STOP/HOLD50維持、対外送信・job変更なし。
+
+### 巡回262後着追記（初回push後の追加cutoff）
+
+初回Build push後の`ls-remote`で前進を確認し、下記をfetchして本文を別cutoffで実読した。SHA-only記録のままではない。詳細は[patrol-262.md](../returns/build-out/patrol-262.md)。
+
+| ref | commit / parent | 実読path — blob | 状態 |
+|---|---|---|---|
+| 事業51–100代替 P296 | `71057fecbd0e0f8cd35f8511d7f519b8e2645a75` / `a65c8f41e242ad9104e151e97decbaa6515c15c8` | `codex/returns/businesses-51-100-patrol296.md` `8280fb9071e7338e6b0a2ff9d990bf4b39f06b5a` | 本文全読。5事業/item08全50原票、owner/claim、QA/受入、元レーン未取得。 |
+| CORE P287 | `eebfe2810f557b798affb65d813e959e2060a0b6` / `4aa46383fb26ec3167fbb893e13bf3dc94a172b9` | `codex/returns/core.md` `ce5c1383c5464bc9b17baed66948ff4107e3c290` | P287追加本文を実読。Windows原票11群、CMD1020 issuer/receiver証跡未取得、BLOCKED維持。 |
+
+この追加cutoffの後の測定で確認したBuild tipは初回P262集約`5f52fbbb5304d927199f36c1b535c2290152970c`。部門返却はHQ P270 `1bc03e122758390067ae807cb599b201eb1e98c9`、B1 P277 `5280cb4676de022bef28f0102bf225b9ef51f42e`、B16 P275 `f12d8f09075173e65f0b8c2937c522db591e7e7f`、B51代替P296 `71057fecbd0e0f8cd35f8511d7f519b8e2645a75`、商業P279 `fea52db5179c10aad69ec189e06f5ef7fa846ba1`、CORE P287 `eebfe2810f557b798affb65d813e959e2060a0b6`。後着後に追加前進があれば、本文未読・未検証として次cutoffに分ける。

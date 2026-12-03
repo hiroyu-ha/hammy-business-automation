@@ -57,3 +57,14 @@ HQ P271、事業1–15 P278、事業16–50 P276は、開始時に該当先端�
 | 部門タスクの実行状態 | 未確認 | ネイティブタスク画面の実測。Git返却の未着だけからタスク非応答とは判断しない。 |
 
 **やりのこしたことは？** 上記の未取得原典と実画面証跡の取得・照合、P262集約の到着後読了、7日連続の安定記録が残る。
+
+## push後に到着し、追加cutoffで実読した返却
+
+初回集約push後の`ls-remote`で事業51–100代替とCOREの先端前進を確認したため、本文をfetchして別cutoffで読んだ。初回集約cutoffへ遡及していない。
+
+| ref | commit / parent | 実読path — blob | 内容・留保 |
+|---|---|---|---|
+| 事業51–100代替 P296 | `71057fecbd0e0f8cd35f8511d7f519b8e2645a75` / `a65c8f41e242ad9104e151e97decbaa6515c15c8` | `codex/returns/businesses-51-100-patrol296.md` `8280fb9071e7338e6b0a2ff9d990bf4b39f06b5a` | P296本文を全読。HQ P270がP294開始cutoffとP295後着を分けて確認した旨、Build P262はその文書作成時にも未着との記録。5事業・item08全50件の一次原票/現owner/claim/QA・受入、通常名元laneは未取得。 |
+| CORE P287 | `eebfe2810f557b798affb65d813e959e2060a0b6` / `4aa46383fb26ec3167fbb893e13bf3dc94a172b9` | `codex/returns/core.md` `ce5c1383c5464bc9b17baed66948ff4107e3c290` | 47行の追加を実読。P286本文確認を繰り返し、Windows原票群1–11、CMD1020原本/issuer ACK/receipt/receiver照合、manifest未取得。CMD1020 `BLOCKED`維持。P210原典、owner/claim、7 job証跡・7日安定も未取得。 |
+
+再測定で確認したBuildは本記録の初回集約commit `5f52fbbb5304d927199f36c1b535c2290152970c`。同時点の最新部門tipはB51代替P296 `71057fecbd0e0f8cd35f8511d7f519b8e2645a75`、CORE P287 `eebfe2810f557b798affb65d813e959e2060a0b6`。今回の追加実読差分でも、STOP/HOLD50、CMD1020 BLOCKED、判定据置き、job/外部操作なしを維持する。
