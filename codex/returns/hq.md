@@ -3199,3 +3199,70 @@ STOP/HOLD50維持。対外送信・応募・投稿・納品なし。判定変更
 STOP/HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。定期jobの変更・新設・再有効化・実行・再送なし。顧客非公開情報・個人情報・認証情報・未取得値を追加していない。
 
 **やりのこしたことは？** 構築P198集約の到着後に別cutoffで全文実読し、部門のその時点の先端が収載されているか照合すること。B16の画面上のWorking終了時刻は未確認。clarify項目4の作成者訂正commit、各部門の未取得原票/owner/claim、Windows/CMD1020証跡、job receipt/audit/宛先照合、商業最新照合日、7日安定記録の取得・照合が残る。
+
+## 巡回198 — 部門最新返却・構築最新集約の独立文書照合（2026-12-03 JST）
+
+### 開始時実測とfetch cutoff
+
+開始時に`git ls-remote --heads origin`を実行し、対象refを実測後に`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`で取得した。fetch後のrefと実測値は一致した。実測は本部が12:20頃に提示した値と一致し、build-outだけは12:20時点のP197から後着したP198へ進んでいた。
+
+| branch | 開始時実測tip |
+|---|---|
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `codex/build-out` | `e560aea9dabad1dc7f7669b603a31b94ca761c42` |
+| `codex/hq-return` | `869180ae8aa2079fad749dd63ede5f73fc047a4a` |
+| `codex/businesses-1-15-return` | `9cc7498f98846393faa39a41639e6cba5510bcf2` |
+| `codex/businesses-16-50-return` | `1ee7dc741cf58e554a22594fb9c59424d7f9f6ba` |
+| `codex/businesses-51-100-return` | `d3a9a7d5bf7ea69420af673a9cc1741173f4b7c1` |
+| `codex/commercial-return` | `2ce8a800ccc5ce2c0543d38f2e0e001943a68f17` |
+| `codex/core-return` | `22e68aeece9b011327fb78a7940f7ba5258d5de3` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+
+P198は開始cutoffで到着済み・実読済み。P199は開始cutoffの先端/treeに存在せず、未着・未読として扱う。P198のcommit subjectは`Aggregate patrol 198 returns`、親は`2e970b32472238fb562f5155d758c03d20aa2c2b`（P197）。
+
+### 部門返却のpath/blobと実読範囲
+
+| 部門・実読tip | 実読path — blob SHA | 文書上の所見・未取得の範囲 |
+|---|---|---|
+| 事業1–15 P201 `9cc7498f98846393faa39a41639e6cba5510bcf2` | `codex/returns/businesses-1-15.md` — `3d3893597a54db9e23f39a857c7f076f6cd3b679` | 末尾のP201節・cutoff表と未取得欄を実読。現owner/claim、B04/B06の注文・購入資格・recipient・受領原票、job履歴/receipt/audit、CMD1020全ACK・全保存先検索は未取得と記録。|
+| 事業16–50 P201 `1ee7dc741cf58e554a22594fb9c59424d7f9f6ba` | `codex/returns/businesses-16-50.md` — `9d041841b22eefcb1f3a63f3eb66301117529ee4` | P201節を実読。B20/B35/B44/B41/B45のcurrent row/key、named owner/claim、本番writer/受付I/O/receipt、権限者判断・移管原票は未取得。文書は未取得の区別を維持。12:10:44の画面完了時刻は本部提供情報として扱い、このGit本文から独立測定したとはしない。|
+| 事業51–100 P201 `d3a9a7d5bf7ea69420af673a9cc1741173f4b7c1` | `codex/returns/businesses-51-100-patrol201.md` — `cc965215505f0f3753c020185657affd40d806bd` | P201最小要旨を全文実読。B63/B86/B96/B97/B73の原票・owner/claim・QA/受入、item08全50件の一次記録・custodianは未取得と記録。HOLD50維持。|
+| 商業実行 P203 `2ce8a800ccc5ce2c0543d38f2e0e001943a68f17` | `codex/returns/commercial-execution.md` — `c0b93892bf57128ca0e8137cc29740f50f50569e`; `codex/returns/commercial-owner-handoff.md` — `3f0f6e52031fb48d31fd0439a88d81453c29bc98`; `divisions/commercial-execution.md` — `206c37b52af5eddbaa0403cc03c1ba44341a7ff1` | 3文書のP203追記を実読。正規tracker/custodian、適用期間付き現担当、公式最新照合日は未取得。照会文は下書きで未送信、案件値を記載しないとの留保を確認。|
+| CORE P203 `22e68aeece9b011327fb78a7940f7ba5258d5de3` | `codex/returns/core.md` — `923a16dd653dcf33652ce1ccd8370dee4d6f0617` | P203節を実読。Windows原票11群、custodian/ACL/private経路、CMD1020原本・ACK・全保存先検索は未取得。`BLOCKED`、STOP/HOLD50維持。|
+
+各ファイルのblobはそれぞれの実測tipのtreeで照合した。返却資料の実読は業務原票、Windows実機、商業tracker、recipient側ログの独立確認ではない。自己申告を原票の存在・不存在の確定に拡張しない。
+
+### 構築P198集約のcutoff・内容照合
+
+`codex/build-out@e560aea9dabad1dc7f7669b603a31b94ca761c42`を実読。`FINAL-v2.md`のP198節と補助資料を読み、path/blobをtreeで照合した。
+
+| path — blob SHA | 実読範囲と照合結果 |
+|---|---|
+| `codex/returns/build-out/FINAL-v2.md` — `25aae1d350881ccbb9c99e9044348e7238c365fd` | P198のcutoff、HQ196の参照cutoff、部門cutoff、未取得・境界・後着の取扱いを実読。P198の表はB1 P200 `aa68cdad…`、B16 P201 `1ee7dc74…`、B51 P200 `710e667b…`、商業P202 `8d439e78…`、CORE P202 `b133a3f5…`を記録。今回開始時の最新先端はB1 P201、B16 P201、B51 P201、商業P203、CORE P203。したがってB16以外の4部門はP198本文のcutoffより後の返却が既に開始時refにあり、その後着分はP198に収載済みともHQ検証済みとも扱わない。HQ196の参照cutoffは別記録として区別。|
+| `codex/returns/build-out/checklist-proposal.md` — `25d371eb03bdcd6cdc5cc554276434e922f66bb2` | P198同期追記を実読。本体の判定変更/PASS格上げをこの検証で行わないことを確認。|
+| `codex/returns/build-out/jobs-dossier.md` — `95a4209219582e21f1efac9be6d3e2f66d33ac24` | P198の既存7 ID read-only metadata記録を実読。6件enabled/active、1件disabled/finished、latest metadataはcompleted/failure=false、delivery unknown。receipt・全履歴/settings audit・recipient受領/適用/拒否・独立重複照合は未取得。今回ライブ管理画面は照会していない。|
+| `codex/sessions/registry.md` — `a79a960c284e76643a9b8134bbfda48daf7c0500` | P198 cutoff/ref登録とcutoff後SHAのみ記録の区別を実読。|
+| `operations/stability-ledger.md` — `8e5e49976b9d8531acc3b8f8c69d8924b2a878cf` | P198単日peek記録を実読。7日連続安定・配信成功・重複なしの証拠ではない。|
+
+P198集約はその記載cutoffに沿ったP198本文として確認した。開始時点の最新部門tipすべてを含む最新集約とは扱わない。構築P199は未着・未読。
+
+### 読了後の先端再測定（SHAのみ・本文未読）
+
+実読後の`git ls-remote --heads origin`でB1とB51の先端前進を観測した。開始cutoff後のrefであり、fetch・本文/path/blobの読了をしていないので本巡回の対象外。build-outは`e560aea9…`のまま（P199は引き続き未着）、他refも開始cutoffから変化なし。SHAから巡回番号や内容を推定しない。
+
+| branch | 読了cutoff | 後着観測tip | 扱い |
+|---|---|---|---|
+| `codex/businesses-1-15-return` | `9cc7498f98846393faa39a41639e6cba5510bcf2` | `da24363f230e5f5d9168717b6d8b4e9e1c47a805` | cutoff後・未fetch・未読 |
+| `codex/businesses-51-100-return` | `d3a9a7d5bf7ea69420af673a9cc1741173f4b7c1` | `194a0251aff297346d62376b3e2f1d7b92d0d507` | cutoff後・未fetch・未読 |
+
+### clarify返却02・項目4
+
+`codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8`の`codex/returns/02-history-jobs-cmd1020.md`（blob `5fdb5184cf707299728e1dd0c491df254c274f7a`）を実読し、同pathへのtip commit差分を確認した。commit `d07cf330…`は`Clarify fixed history branch and tip`で、確認対象のbranch `aibf-handoff-20261127`とtip `4f72bab…`、別branch `aibf-audit-20261130`とtip `9d8c443…`を明記し、末尾ではprivate repoの全branch/tip一覧を未取得としている。以前の「対象branch/tip自体が未特定」という記述は修正され、指定されたbranch/tipと全branch一覧の未取得を区別できる。項目4の範囲の曖昧さはこの訂正commitで解消したと記録する。一方、全branch/tip一覧の取得自体は未取得のままで、全履歴の完全性は認定しない。
+
+### 継続未取得・境界
+
+現owner/claimと各部門業務原票、B04/B06の取引・受領連結、特別5件のrow/key・writer/受付/判断/移管、B63等とitem08の一次記録、Windows原票11群・CMD1020全ACK/保存先検索、job全履歴/receipt/settings audit/recipient照合、商業tracker・現担当・公式最新照合日、7日連続安定記録は未取得。要る持ち主・閉じる情報源は各部門返却とP198集約に記載された範囲に限る。役割名から実名ownerや正規locatorを推測しない。
+
+STOP/HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。定期jobの変更・新設・再有効化・実行・再送なし。顧客非公開情報・個人情報・認証情報・未取得値を追加していない。
+
+**やりのこしたことは？** 構築P199集約の到着後、別cutoffで全文・収載部門ref/path/blobを実読すること。P198 cutoff後の部門返却がその集約でどう扱われたかは未確認。各部門の未取得原票/owner/claim、Windows/CMD1020証跡、job receipt/audit/宛先側照合、商業最新照合日、7日連続安定記録は未取得。clarify項目4の対象branch/tipと全branch一覧は分けて記録し、全branch一覧の取得は未完了。
