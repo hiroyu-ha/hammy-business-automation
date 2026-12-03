@@ -25,6 +25,22 @@ The 2026-11-30 02:16 Drive peek and same-day final check reported seven enabled.
 ## Still needed to close
 For each ID, the management detail screen must show full ID, title, enabled/paused state, timezone, full DTSTART/RRULE/RDATE/EXDATE, next run, and modification/audit history. The execution-history row must show run ID, scheduled/start/end times, status, and full result. The delivery/notification panel must show destination, delivery state, timestamp, and receipt/reference. For the disabled intensive job, capture the disabled state and UNTIL/deactivation audit. Recipient-side receipt or message ID is needed to establish receipt. Do not alter any setting.
 
+## 巡回212 — 2026-12-03 16:00 JST read-only peek
+
+既存IDを各1回 `automations_peek(jawbone_id)` で読み取った。実行・設定操作なし。時刻はツール返却のUTCをJSTへ換算。run IDとlatest-result run IDは7件すべて一致し、返却statusはcompleted。ただしdelivery_statusは全件unknownであり、配信成功、受領、適用を示さない。
+
+| exact ID | 状態 / 周期 / 次回 (JST) | latest run ID / 予定・開始・完了 (JST) | 取得できた結果状態 |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | active / 毎日09:00・15:00・21:00 / 21:00 | `7ddb5849-c564-832f-ac70-493cdbe8c621` / 15:00・15:02:48・15:06:30 | completed、failure message=false、latest-result ID一致、delivery unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | active / 毎時49分 / 16:09:49 | `4df1ca45-823c-8323-be95-ed1831ccf8d0` / 15:09:49・15:05:28・15:10:36 | completed、failure message=false、latest-result ID一致、delivery unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | finished/disabled / 毎時（11/30 23:00 JST終了）/ 次回なし | `5159a553-8018-8332-a65a-06faa58a1a75` / 11/30 23:00・23:01:48・23:07:57 | completed、failure message=false、latest-result ID一致、delivery unknown。本日発火なし |
+| `6b0613a89ce081918c5eafe9357893c6` | active / 毎日09:30・15:30・21:30 / 21:30 | `f4e8dd2f-7184-8324-9981-06418a0f8baa` / 15:30・15:29:00・15:33:45 | completed、failure message=false、latest-result ID一致、delivery unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | active / 毎日08:00 / 12/04 08:00 | `83e1c0da-3b30-8323-96d5-9457fea27f4b` / 12/03 08:00・07:59:31・08:04:05 | completed、failure message=false、latest-result ID一致、delivery unknown |
+| `6b05ba93e590819189c44d2e0b766710` | active / 毎日09:00・15:00・21:00 / 21:00 | `1c1eaebe-feb4-8329-bd72-76d97eeae690` / 15:00・14:59:11・15:02:19 | completed、failure message=false、latest-result ID一致、delivery unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | active / 毎時45分 / 16:45 | `e96a669b-b6bc-8332-94c4-c0218ac96b7b` / 15:45・15:45:49・15:49:22 | completed、failure message=false、latest-result ID一致、delivery unknown |
+
+このpeekは最新の返却metadataだけで、全run履歴、recipient receipt、設定監査履歴、重複有無、独立復旧証拠は取得していない。重複は未確認。各管理画面から必要な取得物は従前どおり: job詳細のexact ID/title/enabled/timezone/full schedule/next run、変更履歴; execution historyの全run ID/予定・開始・終了/status/result; delivery panelのdestination/state/time/receipt; recipient側stable business IDまたはidempotency keyと受領/適用/拒否ログ。disabled intensiveはdisable/終了日時を示すauditも必要。7日安定とは認定しない。
+
 
 ## 2026-12-02 00:51 JST 再peek（同じ7 ID）
 各IDで同じ最新run IDが返り、run statusは全件 `completed`。現在 `enabled=true` は6件、`enabled=false` は11月集中1件。次回予定は16–50 09:00、51–100 01:09:49、CORE 09:30、スキル商品08:00、単発案件09:00、15事業収益化01:45 JST。11月集中は次回なし。時刻はいずれもAsia/Tokyo。
