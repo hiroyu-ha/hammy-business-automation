@@ -1522,3 +1522,19 @@ tracker/custodian・実担当・公式照合日は原票未取得。必要なの
 - tracker/custodian、実担当assignment、公式最新照合日の原票取得と本部照合。
 - P210 cutoff不一致の訂正commitまたは独立時点差原典。
 - Build P221到着後の実読とcutoff確認。
+
+## 巡回233追記 — HQ P222・Build222未着
+
+巡回232 SHA `da1f2cdf1a7bafae9a38fad06a1184da05211acd`は開始時商業先端、fetch後HEAD、返却3文書と一致。完了時刻18:46:12 JSTは本部提示値。
+
+HQ P222 `313af90412f69885bc8e728e042845a56b327b63`の`codex/returns/hq.md` blob `9e83e18bbbfe8eeee811a9449792bdd8c198c774`を実読。HQ P222の文書cutoffに商業P231が含まれる。Build P221は今回対象外。Build222は開始時の公開先端P220から到着せず、未着・未読。P220文書は前巡回で読了済み。
+
+tracker/custodian、実担当、公式最新照合日の原票は未取得。system-of-record登録と責任/ACL台帳（登録/責任/ACL管理者）、期間付きassignment/claim/根拠/引継ぎ履歴（assignment管理者）、公式date field定義/valueまたはreconciliation event（field閲覧者/audit log管理者）が必要。承認済み非公開read-only経路を使い、本部はscope/権限、期間内claim、日付意味/timezone/最新eventを照合する。照会文は送信せず、案件値やsheetセル値は記録しない。
+
+P210 cutoff不一致はHQ P222でも未解消、訂正根拠・独立時点差原典なし。Build222は未着のため未確認。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし、モデル/設定/job変更なし。
+
+### やりのこしたことは？
+
+- 3原票の取得と本部照合。
+- P210 cutoff不一致を閉じる訂正commitまたは独立時点差原典。
+- Build222到着後の実読・cutoff確認。

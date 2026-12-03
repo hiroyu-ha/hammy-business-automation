@@ -1895,3 +1895,25 @@ HQ P221もP210 cutoff表を未解消とし、訂正commitまたは独立時点�
 - 3項目の原票取得と本部照合。
 - P210 cutoff不一致を閉じる訂正commitまたは独立時点差原典。
 - Build P221到着後の実読とcutoff照合。
+
+## 巡回233追記 — HQ P222実読・Build222未着・原票請求経路
+
+巡回232 `da1f2cdf1a7bafae9a38fad06a1184da05211acd`は開始時商業先端・fetch後HEADに一致し、返却3文書の本文/blobも照合した。完了時刻18:46:12 JSTは本部提示値。
+
+HQ P222 `313af90412f69885bc8e728e042845a56b327b63`（親P221 `97d54716165f2ca85532e4c149b8688e9432cd92`、`codex/returns/hq.md` blob `9e83e18bbbfe8eeee811a9449792bdd8c198c774`）を実読。HQ P222のcutoffでは商業P231を含む。Build先端はP220 `9b719394719a63dc1c17f0ad1769dddbd9865b70`で、P221は依頼条件どおり対象外、Build222は開始時未着・未読。Build P220は前巡回既読のため重複確認していない。
+
+| 項目 | 要る原票・持ち主役割 | read-only取得経路 | 本部の確認 |
+|---|---|---|---|
+| 正規tracker/custodian | 正式system-of-record登録（ID/scope/適用期間/tab-view/schema）、責任台帳/custodian有効行、ACL権限監査。登録管理者、責任台帳管理者、ACL管理者 | 正本登録を基点に同ID・同scopeの責任/ACL原簿を取得 | 登録・scope・schema・期間とcustodian/有効権限の一致 |
+| 実担当者 | 適用期間付きassignment正本、owner/claim受諾時点、根拠ID、変更/引継ぎ履歴。assignment台帳管理者 | tracker IDとcustodian確定後に対象scope/期間の正本履歴を取得 | 最新有効assignment、受諾claim、根拠と履歴の連続性 |
+| 公式最新照合日 | field定義/ID/timezone/scope付き公式値、またはreconciliation/audit event（event ID、実施/記録時刻、actor role）。field閲覧権限者/log管理者 | 正規trackerの確定後、承認済み非公開read-only経路でfield/historyを取得 | 照合実施日と更新日時の区別、scope/timezone、最新確定event |
+
+3原票とも未取得。返信はstatus-onlyで取得可否・非公開原票参照ID/版・scope適合・本部照合要否を記録し、案件値・個人情報・sheetセル値・認証情報・非公開locatorは公開しない。照会文は送信しない。
+
+P210 cutoff表は訂正要・未解消。HQ P222にも訂正commit/独立時点差原典は提示されず、Build222は未着のため確認不能。表・判定は変更しない。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし、設定/job変更なし。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian、実担当assignment/claim、公式照合日の原票取得と本部照合。
+- P210 cutoff不一致の訂正commitまたは独立した時点差原典。
+- Build222到着後の実読と商業cutoffの確認。
