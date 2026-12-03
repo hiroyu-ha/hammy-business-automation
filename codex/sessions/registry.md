@@ -2603,3 +2603,24 @@ B1 P237 `cebf380afbe80ed5516c3320928cae32b6991bbe` / parent B1 P236 `f10eb7db4bc
 #### 読了後前進ref（SHA-only）
 
 最後の`git ls-remote`でB16 `bc1cec0e6da4974efd17de8444b4c0fe84cd8970`、代替B51 `c894796a8ca16d613e0f5e4ff1a3bf9fbedf19c1`、商業 `1ebf86e6e6e9530af07240398d70037e88333997`、CORE `49f631e8be41339e2be4efa59a74a84275be101a`を観測。いずれも本文未読・今回未集約であり、巡回番号・完了状態・内容を未確認として残す。BuildはP223、featは`7c5bc3676093a65d7c60865734f8ca683a3f5dc5`のまま。
+
+## 巡回225実読cutoff（2026-12-03）
+
+巡回224完了SHA `cf2e38bef68dd95e655a31170faaeac656b43a34`を開始時Build先端・fetch後HEADと照合し一致確認。P224はP223 `2c85c772c015dd28b79b1129241da70637206b76`の子。P224差分に列挙名称が出る箇所は「関連作業ではなかった」という否定的な最新活動記録であり、作業実施とは解釈しない。今回実読した6部門差分には列挙名称の言及なし。
+
+開始時ref: HQ P227 `5463925882fa916abcbf49061aa958787160570a`、B1 P239 `2a0b3226669afbfdb2f4101588e3f94e87ba7649`、B16 P232 `957a55e39959bf39a1d6afa28cc06a7470e52e42`、代替B51 P243 `a07881ffacea0dfe627b8f43bfe9e33ebc7a9e6e`、商業P237 `ed876c29b37bb936f9596f3e1f1109991a6f03f4`、CORE P239 `1f590a76b5444997d3e68f3db54894521fec4b71`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。全て開始時実測と指定SHA一致。
+
+| target | commit / parent | path — blob SHA |
+|---|---|---|
+| HQ P227 | `5463925882fa916abcbf49061aa958787160570a` / `ad2ac62d971928320d99a3b9b0c0242e41709be7` | `codex/returns/hq.md` — `f9b579954cb7bacbbe35bae2418fa91b098f0ed1` |
+| B1 P239 | `2a0b3226669afbfdb2f4101588e3f94e87ba7649` / `523a7804a8e8f92cbe51ffaa176f9882f3129942` | `codex/returns/businesses-1-15.md` — `96ad3868a3dc3fc9871ec983be465f0e4096ce49` |
+| B16 P232 | `957a55e39959bf39a1d6afa28cc06a7470e52e42` / `bc1cec0e6da4974efd17de8444b4c0fe84cd8970` | `codex/returns/businesses-16-50.md` — `2dd33e293401459e1ae9eacb39819de20a9c910d` |
+| B51–100 alternate P243 | `a07881ffacea0dfe627b8f43bfe9e33ebc7a9e6e` / `c894796a8ca16d613e0f5e4ff1a3bf9fbedf19c1` | `codex/returns/businesses-51-100-patrol243.md` — `6084627447fd7ce12283cea749ea2d9ee8010f87` |
+| Commercial P237 | `ed876c29b37bb936f9596f3e1f1109991a6f03f4` / `9fad8991f59b6f21f3e965fed4e723fea362122c` | `codex/returns/commercial-execution.md` — `8e61187364f2fdc3038d7d07fd095ad505216785`; `codex/returns/commercial-owner-handoff.md` — `621d1475483fb8b1dfe77ca8b44194dd7ddeac81`; `divisions/commercial-execution.md` — `df151ba884f493e449e20013a4172a1d997f6980` |
+| CORE P239 | `1f590a76b5444997d3e68f3db54894521fec4b71` / `56c15c726f7f5262e830bd506961289cd365313c` | `codex/returns/core.md` — `dfa44c77625d6f6d4fa45345a69fd7bf0ae5fe6f` |
+
+HQ P227 read P223, B1 P238, B51 P242 and commercial P236; B16 P231, CORE P238, Build P224 were recorded ref-only/body unread. Thus the five department tips read in this aggregation are beyond the HQ P227 department cutoff (B16/CORE were not body verified there). Original business claims remain unverified. P210 remains correction-required/unresolved; no checklist decision changes. Later advances, if any, are SHA-only unless separately read.
+
+### Push直前の後着ref（SHA-only）
+
+B1 `63a3f96f17c9afde940c55212e2d5d88c94d9cf5`、B16 `da856a65c01f47bb8b7dd303989157cbd91a84db`、B51代替 `af1840282ad671e1b3ff0b212d163e20142c3fa2`、商業 `c8387f9e4a3eca98b913be0d558d58dd3ca66591`、CORE `f46d44d6a88fea4ea0583d92469ed41dc5899653`をpush前ls-remoteで観測。本文未読・今回未集約。巡回番号/内容/完了/HQ検証状態は未確認。HQ P227、Build P224、feat tipは変化なし。

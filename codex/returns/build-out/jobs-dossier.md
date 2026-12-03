@@ -1429,3 +1429,9 @@ metadataのみで、delivery receipt/recipient受領・適用・拒否・独立�
 | `6b05900f418481918dd2d08bec65ef5a` | active | `f8574eec-be78-832b-9c59-7bdf8b7cfc9f` | completed | unknown |
 
 No run history, receipt, settings audit, recipient-side application/rejection or independent duplicate evidence was exposed by this metadata peek. Do not infer delivery or no duplicates. No configuration/run action was submitted.
+
+## 巡回225 read-only peek — 2026-12-03 約19:44 JST
+
+同じ既存7 exact IDのみをread-only再確認。6件active/enabled、1件finished/disabled。前回約19:21 JST観測以後にlatest run/result IDの変化なし。各行の最新結果は`completed`、deliveryはすべて`unknown`。run ID一覧は前節の7件と同じ：`7ddb5849-c564-832f-ac70-493cdbe8c621`、`f53e3e94-92dc-8329-8bfe-21132c18e37e`、`5159a553-8018-8332-a65a-06faa58a1a75`、`f4e8dd2f-7184-8324-9981-06418a0f8baa`、`83e1c0da-3b30-8323-96d5-9457fea27f4b`、`1c1eaebe-feb4-8329-bd72-76d97eeae690`、`f8574eec-be78-832b-9c59-7bdf8b7cfc9f`。
+
+receipt、全run履歴、設定監査、宛先側受領/適用/拒否記録、独立重複照合は未取得。metadataだけから配信成功・重複なしとは結論しない。ジョブ変更・新規作成・再有効化・手動実行・再送なし。

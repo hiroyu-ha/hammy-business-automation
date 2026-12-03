@@ -872,3 +872,9 @@ HQ P224 `6c29d6e1211f9d05a47ccfd492cca7d93f3a5c06` / `codex/returns/hq.md` blob 
 HQ P225 `9e4dc8a4decbe7adb1168681b0bc4e937bbcb82e`（`codex/returns/hq.md` blob `3c3858a00796913783863c1732da74b6315302d3`）とB1 P237 `cebf380afbe80ed5516c3320928cae32b6991bbe`（`codex/returns/businesses-1-15.md` blob `5c57b8f2694dd228a17b70335b3abe416f94e376`）を後着実読した。HQは文書/Git参照を検証したが業務原票照合ではない。B1 P237はHQ P225 cutoff後。現行本体feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`の判定を変更せず、PASS格上げなし。本体ファイルは編集していない。P210 cutoff不一致は訂正原典なし・未解消。STOP/HOLD50維持.
 
 最後の`git ls-remote`でB16 `bc1cec0e6da4974efd17de8444b4c0fe84cd8970`、代替B51 `c894796a8ca16d613e0f5e4ff1a3bf9fbedf19c1`、商業 `1ebf86e6e6e9530af07240398d70037e88333997`、CORE `49f631e8be41339e2be4efa59a74a84275be101a`への前進をSHA-onlyで観測。本文未読のため提案判定には用いず、現行本体判定を維持する。
+
+## 巡回225同期（判定据置）
+
+HQ P227 `5463925882fa916abcbf49061aa958787160570a`と部門返却B1 P239 `2a0b3226669afbfdb2f4101588e3f94e87ba7649`、B16 P232 `957a55e39959bf39a1d6afa28cc06a7470e52e42`、B51代替P243 `a07881ffacea0dfe627b8f43bfe9e33ebc7a9e6e`、商業P237 `ed876c29b37bb936f9596f3e1f1109991a6f03f4`、CORE P239 `1f590a76b5444997d3e68f3db54894521fec4b71`の本文とblobを照合し、内容はFINAL-v2に記録した。いずれも業務原票の独立照合を示さず、HQ P227 cutoffより後の部門返却はHQ検証済みではない。現行feat本体 `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`の判定・提案状態を維持。本体は編集せず、PASS格上げ・判定変更なし。P210 cutoff表は訂正要・未解消。STOP/HOLD50維持。
+
+Push直前のref再測定で、事業1–15・16–50・51–100代替・商業・COREの5枝が前進していた。各tipはFINAL-v2/registryのSHA-only表に記録し、本文未読のため提案判定には利用せず、現行本体判定を維持する。
