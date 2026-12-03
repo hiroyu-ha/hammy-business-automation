@@ -8483,3 +8483,16 @@ STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募
 以上の後着で、商業P283はpath誤記を現行文書内で訂正したため、残件は「P282歴史記載の誤りをP283が訂正した証跡の維持」とし、訂正自体はP283で確認済みに更新する。Build P265のP280表示/SHA不一致は変わらず、P280収載は未確認。HQ P273・Build P266は今回の最新再測定でも未着・未読。B04/B06原票、Clarify 4のprivate inventory、項目5/6、item08、P210訂正原典、Windows/CMD1020、B51通常名元laneは依然未取得。
 
 **やりのこしたことは？（巡回281・最終cutoff）** Clarify 4訂正commit/private全ref inventory、B04/B06 owner・claim・注文から受領/QAまでの原票、項目5/6全証跡、item08 B01–B15一次原典、P210訂正原典、Windows原票11群/CMD1020証跡、B51通常名元lane、Build P265のP280行不一致を解く権威資料、およびP280を一貫して載せた後続HQ/Build cutoffの確認が残る。商業P282/CORE P288 path差はP283現行文書で訂正済みだが、P282の歴史的本文はそのまま。
+
+### push後に到着したHQ P273・B51代替P301（独立cutoff）
+
+巡回281返却のpush後に行った再測定で、HQがP272からP273へ、事業51–100代替laneがP300からP301へ進んでいたため、fetchして別cutoffとして実読した。自部門push時点の状態を遡及変更しない。
+
+| 後着cutoff | commit / parent | 実読path — blob | 照合結果 |
+|---|---|---|---|
+| HQ P273 | `00beeb881bf678b971d38ab750c1884f0d09ecc8` / P272 `10ef8e47ecf9ee265b3ebb4fce2c5de198002d10` | `codex/returns/hq.md` — `f438a8e4d5b151409a63e1d1f1a809a91ded11da` | P273追記を実読。開始cutoffの表に自部門P280 `a88158890e7bfa2618c6340a801320177b7912c6` / `codex/returns/businesses-1-15.md` blob `a7983c30e0972de9182fe9b459082c9cbfaf5f43` を記録しているため、HQ P273の文書上のP280参照・収載を確認。HQ P273本文自身がP210、Clarify #4/private refs、業務原票/owner/claim、7 job証跡等は未取得とし、P280のB04/B06原票未取得も記録する。これは返却文書の独立検証cutoffで、業務一次原票の取得や事業完了の証明ではない。|
+| B51–100代替P301 | `06ed41cb9af09a22c9d8259647f24b7b5bc707de` / P300 `a4af10c7c351011aaba316012bd48456a7cccc98` | `codex/returns/businesses-51-100-patrol301.md` — `380537ba058a2e10c4c746131aba7b6ef1243ba1` | 17行の最小返却を全読。本文はHQ P273、商業P283、CORE P291を後着cutoffとして収載したと記す一方、自部門P281とB16 P280は同レーンの開始時点で未着とする。これは代替レーンの文書cutoffであり、通常名元laneやB01–B15業務原票の証拠ではない。|
+
+HQ P273により自部門P280のHQ文書収載は確認できた。一方、Build先端はP265のままで、P265本文のB1「P280」行が実際にはP279のSHA/path/blobを指す不一致は未解消。Build側のP280収載確認はできない。商業P283は現行商業文書内のCORE P288 path誤記を訂正済み、CORE P291はWindows原票11群・CMD1020 `BLOCKED`継続を確認済み（直前の後着追補参照）。
+
+**やりのこしたことは？（巡回281・HQ後着反映後）** Clarify 4訂正commit/private全ref inventory、B04/B06 owner・claimと注文から提供・受領・QA/受入の原票、項目5の7 job全履歴/receipt/宛先側証跡、項目6の全ACK/全保存先検索証跡、item08 B01–B15行別原典・locator・確認日・receipt・custodian、P210訂正原典、Windows原票11群/CMD1020証跡、B51通常名元lane、Build P265のP280 SHA/path/blob不一致を解く訂正または後続正確な収載cutoffの確認が残る。HQ P273のP280文書収載は確認済み。商業P282/CORE P288 path誤記は後続P283現行文書で訂正済みだが、P282 commit treeには誤記が残る。
