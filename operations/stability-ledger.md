@@ -836,3 +836,13 @@ HQ P181のGit文書検証を後着読了。新しいjob発火・run結果・rece
 重複はpayload/業務冪等キーと宛先側記録の独立比較をしておらず未確認。復旧・設定変更auditも未確認。過去日後埋め・未来日先埋めなし。7日安定とは認定しない。job変更なし、STOP/HOLD50維持。
 
 最終Git ref測定で後着返却先端を観測したが本文は未読。これらのrefはjobの発火/結果/receipt/重複/復旧実測ではないため、当日安定台帳の計測値には加えず、7日安定認定もしない。
+
+### 2026-12-03 JST（巡回186時点の当日実測）
+
+観測時刻: 約09:45 JST。既存7 job IDを読み取り専用peekで再確認。状態と各latest run/result metadataは`codex/returns/build-out/jobs-dossier.md`巡回186節に記録した。6件active/enabled、1件finished/disabled（ID `6b0637c0d84c81918b39426079e2bdbe`）。12/03のlatest run表示がある6件は同節のrun IDと時刻のとおり。disabledの1件のlatest runは11/30であり、本日発火は確認していない。
+
+- 結果回収: 各latest result IDはlast run IDと一致し、メタデータはcompleted/failure=false。runの出力本文や業務上の受領は検収していない。delivery statusは全7件unknownでreceipt未確認。
+- 重複: payload/業務冪等キーと宛先記録の独立照合をしていないため未確認。
+- 復旧・設定変更: 全履歴と設定auditを取得していないため未確認。新規作成・変更・再有効化・手動実行・再送なし。
+
+これは当日一回の実測であり、7日連続記録は未充足、安定とは認定しない。過去日の後埋め・未来日の先埋めなし。

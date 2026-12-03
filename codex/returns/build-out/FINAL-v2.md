@@ -1992,3 +1992,43 @@ commitを行う前の最終`git ls-remote --heads origin`で以下のref更新�
 最終測定でもbuild-outは`e015d2008ac6bc26eb7ad6692f2ab6bff09e90ad`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、main `a1644a1d8de6782ea75cea07f8a26602598bc80d`のまま。上記6後着先端の本文・path/blobは今回検証していない。内容・状態・判定を推測しない。次回は最新ref再測定、fetch、commit/path/blobと本文を読んでから統合する。
 
 **やりのこしたことは？** 上記6後着先端の本文取得と実読、今回読了cutoffへの差分照合が残る。既掲の未取得原票・監査・claim・tracker・安定記録も残る。
+
+## 巡回186集約（2026-12-03 JST）
+
+### 開始cutoffと参照先
+
+開始時に`git ls-remote --heads origin`で全headを再測定し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`を実施。今回の指定先端はいずれも実測値と一致した。自branchは`codex/build-out`、開始先端`6ef10a53d2ed896073598075ab420729e63d60e5`。
+
+| 対象 | branch先端 | 実読path / blob SHA | 実読したこと・境界 |
+|---|---|---|---|
+| 経営HQ P182 | `codex/hq-return` `e74cf4f79b8af4b1875183df46286673fd1bfaee` | `codex/returns/hq.md` / `7b394f402830b47d43e140826a1d962e32c19235` | P182独立検証節を実読。記載された照合対象はbuild-out P184、B1 P184、B16 P185、B51 P184、商業P186、CORE P186のGit文書/path/blobで、今回のB1 P185/B16 P186/B51 P185/商業P187/CORE P187はそのcutoff後。返却文書参照の照合を業務原票の確認とは扱わない。|
+| 事業1–15 P185 | `codex/businesses-1-15-return` `c6fe637968678e31fe7e896f3e8356104837f7fb` | `codex/returns/businesses-1-15.md` / `d55c47534b6bbfbaaec10d6abe020d2acc89ae71` | P185節全文を実読。B04/B06 owner/claim・注文から受領までの原票、既存7 job全履歴/receipt/audit、CMD1020全ACK/保存先検索は未取得。clarify項目4の矛盾も訂正commit未確認。|
+| 事業16–50 P186 | `codex/businesses-16-50-return` `c89ff97479bae91dcf781b9662f3107b22199af8` | `codex/returns/businesses-16-50.md` / `0ee709a42a9475be1131491cb07695d8d3ff7e29` | P186節全文を実読。B20本番writer/追記監査、B35/B44受付I/Oとclaim、B41/B45の現状・判断記録、5事業の現owner/claimは未取得。終了・対象外・移管等の判断はしない。|
+| 事業51–100 P185 | `codex/businesses-51-100-return` `f8c58c1cc8dbe02386be067b2c166b4c5a9095b1` | `codex/returns/businesses-51-100-patrol185.md` / `f1ee3e7405bcd93b4ab10be17eb60b6f2c03aa21` | 最小要旨全文を実読。B63/B86/B96/B97/B73/item08の原票、owner/claim、QA/受入証跡は未取得。HOLD50維持。|
+| 商業実行 P187 | `codex/commercial-return` `6c65813ef963fe307fb6c0632c0bdd79a2c21e2f` | `codex/returns/commercial-execution.md` / `9fa0d8153103165272690cde72abbd53d1422b26`; `codex/returns/commercial-owner-handoff.md` / `4a7b683a7bf162a03651e0f8e92f433050d97786`; `divisions/commercial-execution.md` / `1f02f14abdce039d9f7f42a9dcbfc3f963545958` | P187追記と関連3文書の該当差分を実読。正規tracker/custodian、現担当、最新公式照合日は未取得。照会文案は未送信。|
+| CORE P187 | `codex/core-return` `ae2f38d7b971671c163d71dc329c1ce388a9cdb5` | `codex/returns/core.md` / `f2ce28063d431625ab1fa0a6c2646ff47210eddc` | 追加28行を実読。節の基準はHQ181/build-out184で、本文自身がCORE P187はそのcutoff外・未検証と記す。従ってこれは今回P187の独立検証ではない。Windows原票11群未取得、CMD1020 `BLOCKED`維持。|
+
+### 集約判断と未取得
+
+HQ P182の独立検証は、今回の各部門先端より前の文書cutoffである。よって本表の5部門返却をHQ検証済みとは記録しない。CORE P187返却に付された検証節も、本文上はHQ181/build-out184をcutoffとし、自身のP187をそのcutoff外と明記している。各返却はGit上の記述を読んだもので、記載された業務原票を取得したことにはならない。チェックリスト判定は変更せず、PASSへの格上げなし。既存STOP・HOLD50を維持する。
+
+未取得のまま残すもの: 各ラインの現claimと個別原票（特にB04/B06、B20/B35/B44/B41/B45、B63/B86/B96/B97/B73/item08）、Windows原票11群、CMD1020全ACK・全保存先検索証跡、7 jobの全run履歴・設定監査・配信receipt・宛先側重複照合、商業trackerの正規参照先/最新照合日、7日連続安定記録、clarify項目4の作成者訂正commit。各項目を閉じるには、該当する正規業務台帳・担当custodianの原票、Windows操作者からの読み取り専用回収、job管理画面のrun/delivery/settings audit詳細と宛先側receipt・冪等キー記録、商業担当の正規tracker照合記録、日次実測の連続記録、clarify作成者の訂正commitが必要。推測で補わない。
+
+7件の既存jobは読み取り専用peekを実施し、詳細をjobs-dossier追記に記録した。変更・作成・再有効化・実行・再送なし。receiptは不明、重複は独立照合できていない。安定は認定しない。
+
+**やりのこしたことは？** 上記の未取得原票・claim・Windows原票11群・CMD1020全ACK・job receipt/audit/重複照合・商業tracker照合日・clarify訂正commitの取得、および7日連続安定の記録が残る。今回の部門返却に対するHQ独立検証も未確認。
+
+### 最終ref再測定 — cutoff後着・未fetch/未読（巡回186対象外）
+
+本文読了後の`git ls-remote --heads origin`で、開始cutoff後に次のref前進を観測した。今回は新tipをfetch・読了していないため、巡回186の内容・検証・判定へ含めない。path/blobと変更内容は未確認。
+
+|branch|今回読了したcutoff|最終測定のref（未読）|
+|---|---|---|
+|HQ|`e74cf4f79b8af4b1875183df46286673fd1bfaee`|`839550e0e672ecb9af60de2b0b410b4f6e66e5b6`|
+|事業1–15|`c6fe637968678e31fe7e896f3e8356104837f7fb`|`9d8193cc756146caa2dd4611ebd8fb85d8f3ff20`|
+|事業16–50|`c89ff97479bae91dcf781b9662f3107b22199af8`|`cf10123f2bc87b6e6f6f0388c4a2be9e51fe61ca`|
+|事業51–100|`f8c58c1cc8dbe02386be067b2c166b4c5a9095b1`|`4aeedcb3219ccf2b3d647a3e653e4f3edd5d53b2`|
+|商業実行|`6c65813ef963fe307fb6c0632c0bdd79a2c21e2f`|`5083f0b90da5f8607477ad1a926182ad32488852`|
+|CORE|`ae2f38d7b971671c163d71dc329c1ce388a9cdb5`|`491be4bfc623eca9d9c7999e3660f616a2a37a2d`|
+
+次回は各refを再fetchして本文/path/blobを実読してから集約する。ref前進だけから状態や業務原票を推定しない。

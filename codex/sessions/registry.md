@@ -1617,3 +1617,31 @@ HQ P181 / `codex/returns/hq.md` blob `a1e75d49ea3b56f3c56009a88fc8e2d29a0aeaeb`�
 ### 最終ref再測定 — 後着未読（巡回185 cutoff外）
 
 最終`ls-remote`でref更新を観測したが本文はfetch/読了していないため、ref SHAのみ登録し、集約対象外として区別する: HQ `e74cf4f79b8af4b1875183df46286673fd1bfaee`; B1 `c6fe637968678e31fe7e896f3e8356104837f7fb`; B16 `c89ff97479bae91dcf781b9662f3107b22199af8`; B51 `f8c58c1cc8dbe02386be067b2c166b4c5a9095b1`; commercial `6c65813ef963fe307fb6c0632c0bdd79a2c21e2f`; CORE `ae2f38d7b971671c163d71dc329c1ce388a9cdb5`。path/blob/内容は未確認。次回測定でfetch・本文照合する。
+
+## 巡回186 ref/path/blob登録（2026-12-03 JST）
+
+開始時`git ls-remote --heads origin`と全branch fetchで次の指定先端を実測し、本文を読了。自branchの基点は`codex/build-out@6ef10a53d2ed896073598075ab420729e63d60e5`。
+
+|対象|branch先端|path / blob SHA|読了範囲|
+|---|---|---|---|
+|HQ P182|`e74cf4f79b8af4b1875183df46286673fd1bfaee`|`codex/returns/hq.md` / `7b394f402830b47d43e140826a1d962e32c19235`|P182独立検証節。今回の部門tipより古いGit文書cutoff。|
+|B1–15 P185|`c6fe637968678e31fe7e896f3e8356104837f7fb`|`codex/returns/businesses-1-15.md` / `d55c47534b6bbfbaaec10d6abe020d2acc89ae71`|P185節。業務原票は新規取得なし。|
+|B16–50 P186|`c89ff97479bae91dcf781b9662f3107b22199af8`|`codex/returns/businesses-16-50.md` / `0ee709a42a9475be1131491cb07695d8d3ff7e29`|P186節。特別5事業の原票・current owner/claimは未取得。|
+|B51–100 P185|`f8c58c1cc8dbe02386be067b2c166b4c5a9095b1`|`codex/returns/businesses-51-100-patrol185.md` / `f1ee3e7405bcd93b4ab10be17eb60b6f2c03aa21`|最小要旨全文。原票未取得、HOLD50維持。|
+|Commercial P187|`6c65813ef963fe307fb6c0632c0bdd79a2c21e2f`|`codex/returns/commercial-execution.md` / `9fa0d8153103165272690cde72abbd53d1422b26`; `codex/returns/commercial-owner-handoff.md` / `4a7b683a7bf162a03651e0f8e92f433050d97786`; `divisions/commercial-execution.md` / `1f02f14abdce039d9f7f42a9dcbfc3f963545958`|3文書のP187関連箇所。正規tracker/owner/照合日未取得。|
+|CORE P187|`ae2f38d7b971671c163d71dc329c1ce388a9cdb5`|`codex/returns/core.md` / `f2ce28063d431625ab1fa0a6c2646ff47210eddc`|P187節。原票11群未取得、CMD1020 BLOCKED。|
+
+HQ P182は今回5部門の先端を検証対象に含まず、業務原票の独立検証とも異なる。判定変更なし。HOLD50・STOP維持。後着refが最終測定で観測された場合は、本文未読分をこの登録へ混在させず、cutoff後着として別記する。
+
+### 巡回186 cutoff後の未読ref（最終ls-remote観測）
+
+読了後のref再測定で以下の更新を観測。新tipは未fetch・未読であり、上記の登録・判定には含めない。path/blobと本文は次回確認する。
+
+|対象|今回の読了先端|後着ref（未読）|
+|---|---|---|
+|HQ|`e74cf4f79b8af4b1875183df46286673fd1bfaee`|`839550e0e672ecb9af60de2b0b410b4f6e66e5b6`|
+|B1–15|`c6fe637968678e31fe7e896f3e8356104837f7fb`|`9d8193cc756146caa2dd4611ebd8fb85d8f3ff20`|
+|B16–50|`c89ff97479bae91dcf781b9662f3107b22199af8`|`cf10123f2bc87b6e6f6f0388c4a2be9e51fe61ca`|
+|B51–100|`f8c58c1cc8dbe02386be067b2c166b4c5a9095b1`|`4aeedcb3219ccf2b3d647a3e653e4f3edd5d53b2`|
+|商業|`6c65813ef963fe307fb6c0632c0bdd79a2c21e2f`|`5083f0b90da5f8607477ad1a926182ad32488852`|
+|CORE|`ae2f38d7b971671c163d71dc329c1ce388a9cdb5`|`491be4bfc623eca9d9c7999e3660f616a2a37a2d`|

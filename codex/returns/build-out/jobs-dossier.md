@@ -799,3 +799,19 @@ HQ P181 `2e2945d1a56c5f7f75b8c6684fe9d8d5f9cedb0a` / blob `a1e75d49ea3b56f3c5600
 今回読んだ部門返却・HQ P181にも7 jobの配信receiptや重複独立照合結果はない。metadata以外から推定せず、未取得を維持する。
 
 最終ref測定で部門/HQ branch先端の更新を観測したが、新tip本文は未読・今回未収載。Git refの更新はjob発火、delivery、結果回収の証跡ではなく、7 IDのpeek記録に影響を与えない。
+
+## 2026-12-03 JST read-only peek再確認（巡回186）
+
+観測時刻は約09:45 JST。7件の既存IDへ個別peekし、状態およびlast run/latest resultのメタデータを再取得。各行のlast run IDとlatest result run_idは一致した。本文結果はここでは検収しておらず、`completed`かつ`failure=false`は配信receipt・宛先受領・業務完了を意味しない。
+
+|Job ID|状態|latest run ID・予定/開始/完了（JST）|表示結果 / delivery|
+|---|---|---|---|
+|`6b05b6f47cb88191b5a3e4d7b7536156`|active/enabled|`e7892fc4-a278-8329-86b2-435a2a1562e3`・09:00 / 08:59:49 / 09:04:35|completed、failure=false / unknown|
+|`6b05b6cd1e708191a9afb52a252cdfbe`|active/enabled|`22fec970-d2c4-8331-9dba-23b0c62c706a`・09:09:49 / 09:13:22 / 09:16:48|completed、failure=false / unknown|
+|`6b0637c0d84c81918b39426079e2bdbe`|finished/disabled|`5159a553-8018-8332-a65a-06faa58a1a75`・11/30 23:00 / 23:01:48 / 23:07:57|completed、failure=false / unknown|
+|`6b0613a89ce081918c5eafe9357893c6`|active/enabled|`e962b313-4790-8332-9d5d-b43afea1a225`・09:30 / 09:30:32 / 09:35:10|completed、failure=false / unknown|
+|`Automation_ef584e3760788191bc70294b263500b4`|active/enabled|`83e1c0da-3b30-8323-96d5-9457fea27f4b`・08:00 / 07:59:31 / 08:04:05|completed、failure=false / unknown|
+|`6b05ba93e590819189c44d2e0b766710`|active/enabled|`86438cd9-be54-8323-b25b-3d9f3372198d`・09:00 / 08:58:01 / 09:00:23|completed、failure=false / unknown|
+|`6b05900f418481918dd2d08bec65ef5a`|active/enabled|`fd5fb0ed-d124-8323-a6f9-b62577189f1c`・08:45 / 08:46:58 / 08:50:32|completed、failure=false / unknown|
+
+現時点で6件active/enabled、1件finished/disabled。これは本peek時点の状態だけであり、設定監査履歴・過去状態遷移を示さない。12/03のlatest run表示は6件で、finishedの1件に12/03発火なし。delivery receipt・宛先の適用/拒否記録・全run履歴・設定監査・payload/業務冪等キーと宛先側記録による重複の独立照合は未取得。閉じるには7 ID別の管理画面run history/delivery detail/schedule変更履歴と、recipient側のreceipt・適用結果・payload/idempotency key監査記録が必要。新規作成・変更・再有効化・手動run・再送なし。
