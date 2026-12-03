@@ -969,3 +969,10 @@ B1 P254返却には「HQ P243検証が開始時refに見当たらない」との
 現行本体に同期し、チェックリスト判定変更0件・PASS格上げ0件。本体は変更していない。P210 cutoff表は訂正要・未解消で、訂正原典および独立時点差原典は未取得。STOP/HOLD50維持。push前再測定ではB1/B16/B51代替/商業/CORE refが開始cutoff後に前進していたが、新tipはSHA-only・未読・未検証・未集約。各完全SHAはregistry P237記録を参照。
 
 現owner/claimと個別原票は各canonical custodian、B04/B06・B20・B35/B44・B41/B45・B73/item08は各正規system/portfolio管理者の一次記録、Windows11群/CMD1020はCORE実機保管者、job receipt/settings audit/重複は既存job管理画面と宛先event audit、商業tracker/dateは登録・ACL・assignment・date-field audit管理者、P210は訂正commitまたは権威原典、元B51 laneとP263は各refの実本文が必要。7日安定は日ごとの実測が必要。詳細と未取得理由はFINAL-v2巡回237節。
+
+
+## 巡回238同期（現行本体判定据置）
+
+参照本体 `feat/initial-handover-index` @ `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。HQ P245本文commit `20935dd141b58e6ffe6a5f3d096a68faf39efcb8`（`codex/returns/hq.md` blob `de9e53a5f8e1bdba070d3f5668f5d0dd0a5c1043`）と、部門B1 P255/B16 P248/B51代替P263/商業P254/CORE P256の本文path/blobを確認。指示文時点で未着とされたHQ245は、実測開始時のtip `8fee2f1fece30e09ffdd13a961f7260320afb833`に本文commitが含まれており、後着として実読した。HQ P245のcutoff後に到着した部門返却をHQ検証済みとは扱わない。
+
+本体判定に同期し、判定変更0件・PASS格上げ0件。本体は変更していない。P210 cutoff不一致は訂正要・未解消、訂正原典も独立時点差原典も未取得。現claim/原票、Windows11群/CMD1020、job receipt/settings audit/重複、商業tracker/日付、7日安定記録も未取得。STOP/HOLD50維持。詳細・閉じる情報源はFINAL-v2巡回238節。

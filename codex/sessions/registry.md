@@ -2823,3 +2823,22 @@ HQ P244はP243検証範囲（Build P234、B1 P252、B16 P245、B51代替P260、�
 判定変更0件・PASS格上げ0件。現owner/claim、個別原票、Windows11群/CMD1020、job receipt/settings audit/重複、商業tracker/最新照合日、P210訂正原典、7日安定は未取得。閉じる情報源と各管理役割は `codex/returns/build-out/FINAL-v2.md` 巡回237節に記録。STOP/HOLD50維持、外部送信なし、job/model/設定変更なし。
 
 2026-12-03 23:20 JSTのpush前`ls-remote`でBuild/HQ/featは開始時値から不変。B1は`caf325c33c702d0e1bf4d4e8ec526ab70cd3a997`、B16は`3e42889bfdadb412cddd313617bd032bb3423534`、B51代替は`a20705de713b071c456f2716ad66aa88c5a4c38d`、商業は`e65bf25b5a14da60a38eb538c4427d3619e27f01`、COREは`3d68dcf3f0781ae8d74e861233085d62fb5992c6`へ開始cutoff後に前進。新tipは本文未読・未検証・未集約のSHA-only後着であり、巡回番号/完了状態は未確認。
+
+
+## 巡回238 集約登録（2026-12-03 JST）
+
+開始時`ls-remote`: Build `d76b8153e739554169ca007d436b9ec8a52fdd00`、HQ tip `8fee2f1fece30e09ffdd13a961f7260320afb833`、B1 `caf325c33c702d0e1bf4d4e8ec526ab70cd3a997`、B16 `3e42889bfdadb412cddd313617bd032bb3423534`、B51代替 `a20705de713b071c456f2716ad66aa88c5a4c38d`、商業 `e65bf25b5a14da60a38eb538c4427d3619e27f01`、CORE `3d68dcf3f0781ae8d74e861233085d62fb5992c6`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。Build先端は前回P237報告SHAと一致。
+
+HQ P245は指示文の観測時点では実行中/未着と伝達されたが、今回の開始時refには後着済み。verification body commit `20935dd141b58e6ffe6a5f3d096a68faf39efcb8`（parent P244 `5e7e269b82c4c2ab517b39858b99e4e6db099ef2`）、`hq.md` blob `de9e53a5f8e1bdba070d3f5668f5d0dd0a5c1043`。tip `8fee…`はpost-push note、`hq.md` blob `3bcca1cbd19a85e6aad38b77789350d8fb5f196f`。指示時点の未着と開始時点の到着・実読を別観測として扱う。
+
+| 部門返却 | tip/path — blob |
+|---|---|
+| B1 P255 | `caf325c33c702d0e1bf4d4e8ec526ab70cd3a997`; `businesses-1-15.md` `0a029c386b8ede0b653b892bf630d7007c3e5888` |
+| B16 P248 | `3e42889bfdadb412cddd313617bd032bb3423534`; `businesses-16-50.md` `5d25b52c876ebf53c221fe629d9f0fdf07da9ebf` |
+| B51–100代替 P263 | `a20705de713b071c456f2716ad66aa88c5a4c38d`; `businesses-51-100-patrol263.md` `4cba68d1a2987c6daae4f9ce22a8f42fa35eb1da` |
+| Commercial P254 | `e65bf25b5a14da60a38eb538c4427d3619e27f01`; execution `95b1a9c125809296331caecec78a77bc10e78ccb`, handoff `6136d5373d80ac64ba2a063e3591ad0129203035`, division `c46ec525f81ea89db9eb9497ec767e6860747e34` |
+| CORE P256 | `3d68dcf3f0781ae8d74e861233085d62fb5992c6`; `core.md` `8d56161dbfc4deb9db5cbd894d71f845e9cfdb35` |
+
+HQ P245 verifies P236 and P263文書/path/blob, while P255/P248/P254/P256 are newer department returns and are not represented as HQ-verified. B1 P255 corrects P254's P243-ref wording. P210 remains訂正要・未解消; no correction source/time-scope authority. Current claims/records, Windows11/CMD1020, job receipts/audits/dedup, tracker reconciliation date, and 7-day operational record remain uncollected. P245 and P263 Build inclusion requires future cutoff review. Details/closure sources in FINAL-v2 P238 section. No judgment changes/PASS upgrades. STOP/HOLD50, no external sends, no job/model/settings changes.
+
+Push前`ls-remote`ではBuild/HQ/B1/B16/B51代替/商業/CORE/featがすべて開始時先端から不変。P238時点で後着SHA-onlyのref前進は観測していない。
