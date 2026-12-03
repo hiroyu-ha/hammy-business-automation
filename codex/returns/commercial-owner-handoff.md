@@ -2085,3 +2085,18 @@ P210 cutoff表は**訂正要・未解消**。訂正commitまたは独立時点�
 
 
 P242初回push後の測定ではBuild refが`a65782c0b560b42ad43dfa662a136e90640c24ae`へ前進。本文未読・SHA-onlyで、巡回番号/完了状態は未確認。P242初回cutoff外として後続確認に残す。
+
+
+## 巡回243 — HQ231/Build227 cutoffと依頼事項
+
+- 巡回242の完了SHA `4ad3fae547e54a46dc5371eef0086a88cc2597d1`は開始時ls-remote・fetch後HEADと一致。返却最終tipの3 blobはexecution `426b2f4164e55c5eb0696f6ece8c4816438516c9`、handoff `35b96c6b52084f891dd5fe65b5b83c751226a281`、division `1d6b111a0067ee508bf20e0304aa8c4c984be2a0`。
+- HQ P231検証本体 `2adff85c2d0c5c509aa862bd25d34712726ebd3f`（hq.md blob `28838250a7b336e4b2b41e55b5546beda0258b52`）と指定ref注記 `01317712339db287065eb128d0b810d426c7898d`（hq.md blob `ec508d9be6470e22f37f78b79f07df8ae54d94ff`）を実読。HQ cutoff commercial P240。
+- Build P227 `a65782c0b560b42ad43dfa662a136e90640c24ae`と5変更文書を実読。Build cutoff commercial P240。P242は後着。
+- tracker/custodian、実担当者、最新照合日の原票は未取得。必要原票・持ち主役割・経路・本部照合はcommercial-executionのP243節。問い合わせ送信なし。
+- P210 cutoff不一致は訂正要・未解消。根拠なしで表・判定を変えない。
+
+### やりのこしたことは？
+
+- 上記3原票の取得と本部照合。
+- P210不一致を解消する訂正commitまたは独立時点差原典。
+- 商業P242の次回HQ/Build検証・集約確認。

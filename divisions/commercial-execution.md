@@ -1697,3 +1697,22 @@ P210 cutoff不一致は訂正要・未解消。STOP/HOLD50維持、対外送信�
 
 
 P242初回push後、Build ref `a65782c0b560b42ad43dfa662a136e90640c24ae`をSHA-onlyで観測。本文未読、巡回番号・完了状態未確認。初回cutoffには遡及適用しない。
+
+
+## 巡回243 — 状態
+
+P242最終SHA `4ad3fae547e54a46dc5371eef0086a88cc2597d1`は開始時ref/fetch後HEADと一致。親は一次返却記録commit `67534b40c3ba7319e2f51c9dd8c1bf7909a7d356`。最終tip返却blobはexecution `426b2f4164e55c5eb0696f6ece8c4816438516c9`、handoff `35b96c6b52084f891dd5fe65b5b83c751226a281`、division `1d6b111a0067ee508bf20e0304aa8c4c984be2a0`。
+
+HQ P231検証本体 `2adff85c2d0c5c509aa862bd25d34712726ebd3f`（hq.md blob `28838250a7b336e4b2b41e55b5546beda0258b52`）と後続注記 `01317712339db287065eb128d0b810d426c7898d`（blob `ec508d9be6470e22f37f78b79f07df8ae54d94ff`）を実読。商業cutoffはP240。
+
+Build P227 `a65782c0b560b42ad43dfa662a136e90640c24ae`と変更5 path/blobを実読。商業cutoffはP240でP242は後着。
+
+tracker/custodian・実担当者・公式最新照合日は未取得。必要原票は正規登録/custodian・ACL、期間付きassignment/claim/履歴、公式date field/timezone/scope/valueと必要なaudit event。取得役割は登録管理者、責任台帳/ACL管理者、assignment台帳管理者、field/audit管理者。承認済み非公開read-onlyで取得し、本部はscope・期間・権限・claim根拠・日付の意味/timezone/最新eventを照合する。照会文は送信しない。
+
+P210 cutoff不一致は訂正要・未解消。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし、モデル/設定/job変更なし。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian・実担当者・公式最新照合日の原票取得と本部照合。
+- P210不一致を解く訂正commitまたは独立時点差原典。
+- 商業P242の後続HQ/Build cutoffへの収載・検証確認。
