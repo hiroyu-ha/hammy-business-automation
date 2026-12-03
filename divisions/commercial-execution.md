@@ -808,3 +808,13 @@ STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信・応募・�
 **やりのこしたことは？** 3項目の原票取得と本部照合、P194のHQ検証、および次回集約でのP194収載確認。
 
 push直前の`git ls-remote`でHQ先端の後着`a0e1208d2639137816a56473a031cc4557b60892`を観測した。開始時のHQ188 `d1ad924e310b43e92af41659c2d4764ea9e9a005`とは分け、後着本文は本巡回でfetch/実読していない。内容・巡回番号は未確認。
+
+## 巡回196 — HQ189・構築192 cutoff反映
+
+開始時に`git ls-remote --heads origin`で全先端を測定後fetch。HQ189 `a0e1208d2639137816a56473a031cc4557b60892`（`codex/returns/hq.md` blob `dc3ee82fdfb4eb75aee5e899887f88df95fe8a91`）を実読した。HQ189の商業対象はP194 `98089f3cca781c8af61e1fc71eb5850e0bc05c82`。構築192 `4a8fe37eee798ba40b0e1b4adaf86227f3aaa9b7`のFINAL-v2（blob `0d6a6f234153a0550d247d562ec18b309fa6a6b1`）も実読し、cutoffの商業先端は同じP194。P195 `8bed97f35803aec0032cd62b8c2e3de490a60348`は構築192のcutoff後未読refで、P192自体は到着・実読済み。
+
+正規tracker/custodianには責任/ACL台帳原行、正式tracker登録ID・locator・tab/field/logと権限記録が必要。実担当者には対象範囲・適用期間付き現行割当原行と履歴が必要。公式最新照合日には正規trackerのdate field/公式log原記録（locator・値・timezone・定義）が必要。持ち主はそれぞれ責任/ACL台帳管理者・tracker登録管理者、責任表管理者または確認済みcustodian、該当tracker field/log閲覧権限者。3項目とも未取得で、これらの原典からread-only取得して本部照合する経路を記録した。照会文は送信していない。
+
+STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信・応募・投稿・納品なし、job変更・新設・再有効化なし。
+
+**やりのこしたことは？** 3原票の取得・本部照合、P195に対するHQ検証、P195の次回集約への収載確認。
