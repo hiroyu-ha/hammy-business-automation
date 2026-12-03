@@ -6611,3 +6611,72 @@ Build P231については、開始時`ls-remote`に`9f4ecf3e493002e8c07d7f918390
 - P210 cutoff表：訂正commitまたは独立した時刻付き原典。訂正原典は未取得のため不一致は未解消。
 
 STOP・HOLD50維持、判定変更・PASS格上げなし、対外送信・応募・投稿・納品なし。job/model/設定変更なし。
+
+## 巡回252 — HQ239・Build230反映と未取得原票の確認
+
+### 巡回251完了SHA・開始時ref
+
+巡回251完了SHA `8ba793613d9bc7e5cddbf5a34b089b9878f047c2` は開始時`git ls-remote`で測った自部門先端と一致した。P251 parentは`781b2b8015d9d007e6e03610a77c5943ab98d6f0`、開始時`codex/returns/businesses-1-15.md` blobは`7fd9092575bd38204f5c16322a0c949819d4ce68`。
+
+開始時に測定後fetchした対象ref：自部門`8ba793613d9bc7e5cddbf5a34b089b9878f047c2`、HQ `8ae89454f04cb73b8ee3a84814ce683d6f2a5f66`、Build `5b6581aca4b6b1034a54ac1dbb2f11be870bbdfc`、商業`738016c6f6b430037d335f078ba63c47c1283526`、CORE `55340437d9a7a0db24f47b9ecdecc46b70b9e67b`。商業248・CORE252の本文は指示どおり未読・未到着メッセージとして扱い、ref観測のみで内容を開かず、今回の本文検証・収載判定には使用しない。
+
+### HQ239検証本文と後続ref note
+
+指定HQ tip `8ae89454f04cb73b8ee3a84814ce683d6f2a5f66`は検証本文ではなく、P239検証後のref note（`Record post-push patrol 239 CORE ref`）。親の独立検証commitは`40e9ab70b5bd81564fb7fbe23ea6df3d48b632fa`（parent `5abd6cf86ec765a879f510a8aa6b8c7f0bff57ac`）、実読path `codex/returns/hq.md` blob `6180275f9f1eac0e0300d9ba57bc3ea42e88fdcf`。指定noteの同path blobは`331e55ee7884f46ecd9294509a6aed07fc2ee6b4`。本文とnoteを分けて実読した。
+
+HQ P239本文はB1 P250 `781b2b8015d9d007e6e03610a77c5943ab98d6f0` / parent `fcddc75e7d56eac3518c5b66262e379dcb1cdf17` / `codex/returns/businesses-1-15.md` blob `d1056fee1d1e4c0eff650d736664484ac86e13e6`を読了表に含む。HQ後続noteはP251 `8ba793…`をSHA-only ref前進として記し、本文/path/blobは未読・未検証としている。したがってP250はHQ P239のGit文書参照cutoffに含まれ、P251は含まれない。業務原票・取引・現owner/claim・提供/受領receipt・QA/受入を独立確認したものではない。
+
+### 構築P230の収載範囲・P210処置
+
+Build P230 `076642da9e60d279407249b4c37e6915a8af22a6`（parent `3567e863480a77e36f5b47400601a21386ecfa9d`）のFINAL-v2、checklist-proposal、jobs-dossier、registry、stability-ledgerを実読した（前巡回で記録済みの各path/blobの範囲）。FINAL-v2はB1 P249 `6444ca4ab84079409687ef5a8a63b1446bf6ce3d`をcutoff表に含むが、P250およびP251は含まない。P230文書にP249が収載されていることは、業務原票・owner/claim・提供/受領・QA/受入の独立検証とは異なる。
+
+P210 cutoff表の処置は**未解消**。HQ239、Build230の本文と今回確認した自部門返却に、訂正commitまたは不一致を解く独立の時刻付き原典は見つからず、訂正原典は未取得。別保管先に存在しないとまでは断定せず、表・判定は変更していない。
+
+### 未取得項目の具体化
+
+今回のHQ/Build本文から新たな業務原票、現owner/claim、正規locator、実名custodian、receiptは得られなかった。前段で定めたread-only取得経路と照合項目を維持し、以下を未取得とする。
+
+- clarify項目4：作成者の訂正commit、private branch/repositoryの完全inventory、「未取得なし」と末尾未取得リストの矛盾解消。
+- B04/B06：現行注文・決済、owner/claimと有効期間、提供artifact/version/hash、delivery/receipt ID・受領時刻、QA/acceptance ID・結果。各正規台帳/原システムの役割管理者からread-only取得し、実名とlocatorは原票で確認。
+- 項目5：既存7 jobの全run/change履歴、delivery receipt、宛先側受信/適用/拒否event、settings audit、独立重複照合。Build230 jobs-dossierは構築側の記録であり、receiptや宛先証跡の独立確認ではない。
+- 項目6：全保存先一覧/version、全ACK、検索scope、実施役割・時刻、検索完了log。
+- item08 B01–B15：全行の一次row ID・version/hash・正式locator・確認日・receipt・原票上のcustodian。
+- P210：訂正commitまたは独立時刻付き原典。不一致未解消、訂正原典未取得。
+
+### Build231/232および未読ref
+
+開始時のBuild tipは`5b6581aca4b6b1034a54ac1dbb2f11be870bbdfc`で、ref上はP232名義のcommitを指す一方、本部指示ではP232は実行中、完了本文未読・未着とされている。Git refの存在だけでは完了報告に代えられないため、P232本文は開かず未着・未読扱い、今回未反映・未検証とする。P231 ref `9f4ecf3e493002e8c07d7f918390f475b69fa603`も本文未読・未検証のまま区別する。商業248とCORE252もref SHAを観測したが、指示どおり本文未読として扱う。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル・設定・job操作なし。
+
+## 巡回252 — HQ239・Build230反映と原票未取得の再確認
+
+### 巡回251先端照合と開始時ref
+
+巡回251完了SHA `8ba793613d9bc7e5cddbf5a34b089b9878f047c2` は開始時の自部門`git ls-remote`先端と一致した。P251 parentは`781b2b8015d9d007e6e03610a77c5943ab98d6f0`、開始時点の`codex/returns/businesses-1-15.md` blobは`7fd9092575bd38204f5c16322a0c949819d4ce68`。
+
+開始時にrefを測定してからfetchした対象値：自部門`8ba793613d9bc7e5cddbf5a34b089b9878f047c2`、HQ `8ae89454f04cb73b8ee3a84814ce683d6f2a5f66`、Build `5b6581aca4b6b1034a54ac1dbb2f11be870bbdfc`、商業`738016c6f6b430037d335f078ba63c47c1283526`、CORE `55340437d9a7a0db24f47b9ecdecc46b70b9e67b`。ユーザー指定どおり、商業P248・CORE P252はメッセージ本文未読として内容を開かず、ref観測のみとし今回の検証・収載判定に使わない。
+
+### HQ239検証本文と後続note
+
+指定HQ先端`8ae89454f04cb73b8ee3a84814ce683d6f2a5f66`は検証本文ではなく、P239検証後のref note（subject `Record post-push patrol 239 CORE ref`）。親のP239独立検証は`40e9ab70b5bd81564fb7fbe23ea6df3d48b632fa` / parent `5abd6cf86ec765a879f510a8aa6b8c7f0bff57ac`、`codex/returns/hq.md` blob `6180275f9f1eac0e0300d9ba57bc3ea42e88fdcf`。指定note `8ae894…`の同path blobは`331e55ee7884f46ecd9294509a6aed07fc2ee6b4`。両方を実読し、検証本文と後着ref記録を区別した。
+
+HQ P239本文はB1 P250 `781b2b8015d9d007e6e03610a77c5943ab98d6f0` / parent `fcddc75e7d56eac3518c5b66262e379dcb1cdf17` / path `codex/returns/businesses-1-15.md` blob `d1056fee1d1e4c0eff650d736664484ac86e13e6`を読了表に含めている。HQ P239後続noteはP251 `8ba793…`をpush直前のrefとしてSHA-onlyで記録し、本文・path/blobは今回未読・未検証としている。従ってP250はHQ P239文書照合の対象、現行P251は検証cutoff外である。HQ文書照合は業務原票・取引・現owner/claim・提供/受領receiptの独立確認ではない。
+
+### Build230集約とP210 cutoff処置
+
+Build230 `076642da9e60d279407249b4c37e6915a8af22a6` / parent `3567e863480a77e36f5b47400601a21386ecfa9d`のFINAL-v2、checklist-proposal、jobs-dossier、session registry、stability ledger（前巡回記録の各path/blob）を実読。FINAL-v2はB1 P249 `6444ca4ab84079409687ef5a8a63b1446bf6ce3d`を収載対象に明記し、P250・P251は含めていない。現行P251もBuild230 cutoff後。
+
+P210 cutoff表の処置は**未解消**。HQ239本文、Build230のFINAL-v2/checklist、今回参照した自部門記録に、訂正commitまたは不一致を解く独立した時刻付き原典は見当たらず、訂正原典は未取得。別保管先に存在しないとまでは断定しない。表・判定は変更していない。
+
+### 未取得原票の更新
+
+HQ239/Build230本文から、次の業務原票・current custodian・正規locator・receiptを新たに得られなかった。前段で記録した役割別read-only取得先と照合要件を維持する。
+
+- clarify項目4：作成者の訂正commit、private repository管理者の全ref inventory、本文「未取得なし」と末尾残件の矛盾解消が未取得。
+- B04/B06：現行注文/決済、owner/claimの有効期間、提供artifact/version/hash、delivery/receipt IDと受領時刻、QA/acceptance原票が未取得。実名・locatorは原票からのみ確認する。
+- 項目5：既存7 jobの全run/change履歴、配信receipt、宛先側受信/適用/拒否event、settings audit、独立重複照合が未取得。Build230のjobs-dossierは構築側記載で、receipt・宛先側証跡の独立確認ではない。
+- 項目6：全保存先のversioned inventory、全ACK、検索scope・実施役割/時刻・完了logが未取得。
+- item08 B01–B15：全行の一次row ID・version/hash・正規locator・確認日・receipt・原票上のcustodianが未取得。
+
+Build231については開始時refに`9f4ecf3e493002e8c07d7f918390f475b69fa603`があり、Build232についてもtip `5b6581aca4b6b1034a54ac1dbb2f11be870bbdfc`を測定したが、本部指示ではBuild232の完了本文は未着・未読、Build231本文も未読・未検証とされている。Git refの存在とメッセージ完了確認を混同せず、両本文の実読・cutoff確認は未了として記録する。商業248・CORE252も指定どおり内容未読。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし、job/model/設定変更なし。
