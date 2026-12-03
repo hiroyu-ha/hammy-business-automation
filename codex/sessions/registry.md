@@ -3181,3 +3181,5 @@ P256読了後のref再測定ではBuild/HQ/B1/B16/商業/featは開始時tipか�
 | checklist | `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | `acceptance/checklist-20.md` — `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` | 現判定参照。原本・提案とも判定変更なし。 |
 
 開始cutoff後のref再測定ではBuild/HQ/B1/B16/商業/CORE/featは不変。B51代替はP287から`ae2bbd9b83d2ba1e8f69dd5f51d2703f34dc391f`へ前進。SHA-only・本文未読・未検証・本cutoff外として記録し、番号/完了状態を推定しない。HQ P265/B1 P274のGit文書存在は実測済みだが、ネイティブタスク画面の完了状態は独立確認していない。P210訂正要・未解消、clarify項目4未解消、判定変更0/PASS格上げ0、STOP/HOLD50維持。jobの管理面実測なし。対外送信なし。
+
+P257集約push後のref再測定で事業16–50 `f8241cd5d38d58004dd6f3e8af7b25c3668833f7`、商業 `7640db351ca63d1945de846dbba47ad8a0379944`、CORE `43ae6547d8ab4db2700abf97fa65f567e5bc2cfe`への前進をSHA-onlyで観測。本文/path/blob未読・未検証、P257 cutoff外として次cutoffに回す。HQ/B1/B51代替/featは直前実測から不変。詳細は[`patrol-257.md`](../returns/build-out/patrol-257.md)。

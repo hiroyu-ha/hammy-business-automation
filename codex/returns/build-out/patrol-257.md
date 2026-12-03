@@ -77,3 +77,7 @@ HQ P265と事業1–15 P274は、本部の04:01観測では実行中と伝達さ
 | Not retrieved | 06, 07, 08, 13, 14, 15 | 据置き。権威原票を取得していない。 |
 
 合計20項目。判定の変更なし、PASSへの格上げなし。上記は`acceptance/checklist-20.md`の実測blobを転記した同期表で、独自判断ではない。
+
+## push後のref再測定（後着・未読）
+
+P257集約commit `bc2330958d7968f12fd620502761adf4e853fb1c`をpushした後の`git ls-remote`ではBuild先端が同SHAで確認できた。一方、事業16–50は読了P269 `a6b9bdc02190af7f5668a230c9e38403129f94e0`から`f8241cd5d38d58004dd6f3e8af7b25c3668833f7`、商業は読了P273 `628fbc130f2015241f2f90974f3a1e691142b9af`から`7640db351ca63d1945de846dbba47ad8a0379944`、COREは読了P279 `8e183fdbcf25b60e2a4aa4aae85cfdf28bc75208`から`43ae6547d8ab4db2700abf97fa65f567e5bc2cfe`へ前進していた。これらはSHA-onlyの観測で、本文/path/blob未読・未検証・本巡回cutoff外。巡回番号・完了時刻を推定しない。HQ P265 `46465fba4fb8fe4217b759a35a9c583d15b3662a`、事業1–15 P274 `9b9b94186ed07485477222ec05f66d15446da39f`、B51代替 `ae2bbd9b83d2ba1e8f69dd5f51d2703f34dc391f`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`はこの測定で不変。各後着refは次cutoffの実読対象とする。

@@ -5338,3 +5338,5 @@ Build P256完了SHA `bf715bcd9f8a24c1066e3e22f02c0e28359efe5d`は開始時`ls-re
 判定変更0、PASS格上げ0。本体checklistは編集せず現行feat@`7c5bc3676093a65d7c60865734f8ca683a3f5dc5`（blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`）と提案の判定を据置き。P210 cutoff不一致は訂正要・未解消（訂正原典なし、時点差未認定）、clarify項目4は未解消。現owner/claim・個別業務原票、B51元レーン、Windows原票11群/CMD1020 issuer ACK、7 jobのreceipt/settings audit/独立重複照合、商業tracker正規所在と最新照合日、7日安定は未取得。各項目を閉じる情報源は[patrol-257.md](patrol-257.md)に記録。
 
 本巡回はjob管理面を測定していないため、job台帳の状態・周期・latest runは更新せず、安定台帳に安定日を加算しない。STOP/HOLD50維持。job変更・新規作成・再有効化・実行・再送なし。対外送信・応募・投稿・納品なし。案件内容・private原票なし。全記録は[巡回257記録](patrol-257.md)。
+
+P257集約commitのpush後再測定ではBuild tipが`bc2330958d7968f12fd620502761adf4e853fb1c`と一致。事業16–50 `f8241cd5d38d58004dd6f3e8af7b25c3668833f7`、商業 `7640db351ca63d1945de846dbba47ad8a0379944`、CORE `43ae6547d8ab4db2700abf97fa65f567e5bc2cfe`はP257読了後に前進したSHA-only refで、本文未読・未検証・集約外。詳細は[巡回257記録](patrol-257.md)。
