@@ -1271,3 +1271,13 @@ clock実測は2026-12-03 06:26 UTC（JST 15:26）。既存7 IDをread-only peek�
 - **Recovery:** no settings audit or OS/FLEET recovery evidence retrieved; no recovery event claimed.
 - **Boundary:** read-only metadata peek. No job create/change/rename/reactivation/manual run/resend; STOP/HOLD50 retained, no external transmission.
 - **Stability:** same calendar day, no additional stable day. Seven consecutive days remain unestablished. No backfill or future prefill.
+
+## Day 1 refresh — 2026-12-03 JST, approximately 20:06
+
+- **Input:** read-only peek on the same seven existing exact automation IDs; see [`jobs-dossier.md` patrol 226](../codex/returns/build-out/jobs-dossier.md).
+- **State/results:** six active/enabled and one finished/disabled. The hourly-45 ID `6b05900f418481918dd2d08bec65ef5a` has latest run `0e8887c6-0c0c-8324-b31c-7e5864415412` (scheduled 19:45, started 19:46:05, completed 19:48:32 JST); other six IDs/results unchanged. All seven recorded `completed`.
+- **Delivery:** unknown on all seven; no receipt or recipient-side received/applied/rejected event available.
+- **Duplicates:** independently unverified; no recipient stable-ID/idempotency join obtained.
+- **Recovery:** settings audit and OS/FLEET recovery evidence not retrieved; no recovery event claimed.
+- **Boundary:** read-only metadata peek. No job create/change/rename/reactivation/manual run/resend; STOP/HOLD50 retained, no external transmission.
+- **Stability:** same calendar date; no additional stable day. Seven consecutive days remain unestablished. No backfill or future prefill.

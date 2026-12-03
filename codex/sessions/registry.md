@@ -2627,3 +2627,23 @@ B1 `63a3f96f17c9afde940c55212e2d5d88c94d9cf5`、B16 `da856a65c01f47bb8b7dd303989
 
 push後にHQ `d66ecf3ee5a5b020bef79ce421e56077e6d67522`への前進を観測。本文未読・今回未集約、巡回番号/内容/検証状態未確認。push後Build tip `461aa2ac24a07e7cd1aabe7f778860bc02c64885`。
 最終再測定でHQ refはさらに`2049b1a4d333201751dba1387e4c7e040aaa10c3`へ進んでいた。本文未読・今回未集約。巡回番号・内容・検証状態は未確認。
+
+## 巡回226実読cutoff（2026-12-03）
+
+巡回225報告SHA `eb390d6c8ebfbecac3e5e705ba5a72555ea52b3d`は開始時Build remote先端と一致。今回の実読で、P224におけるセレブリックス関連の言及は「今回の活動ではない」という否定的記録のみで、P225の最新活動差分および今回の6つのHQ/部門差分には該当記載なし。
+
+開始時先端はFINAL-v2の巡回226節に表記。HQ P228本体 `d66ecf3ee5a5b020bef79ce421e56077e6d67522` / `codex/returns/hq.md` blob `1a75b32e0cae3a7e820c0ec7a68db1ffdb5616ef`と、HQ tip note `2049b1a4d333201751dba1387e4c7e040aaa10c3` / blob `c1bb4caa65e0b32917e2f71c918565c24b77ce1f`を実読。HQ P229はrefなし・未着・未読。
+
+| return | commit / parent | path — blob |
+|---|---|---|
+| B1 P241 | `3a64430470b1581858e12cdbe9c18a61da22036d` / `63a3f96f17c9afde940c55212e2d5d88c94d9cf5` | `codex/returns/businesses-1-15.md` — `2d61fa95110cbadf250b25124a2070ef73c45c35` |
+| B16 P234 | `b03aeb039ee93a7b4991f8be6e988e4ef452262c` / `da856a65c01f47bb8b7dd303989157cbd91a84db` | `codex/returns/businesses-16-50.md` — `bbd1b37f17675d5ea6730dfdb4ae2b103f602fc8` |
+| B51–100 alt P245 | `3e719c1b3d543462b7c38ebd1d7edb1ee3653277` / `af1840282ad671e1b3ff0b212d163e20142c3fa2` | `codex/returns/businesses-51-100-patrol245.md` — `aa9c487fd0ba2979bf7b21411b567471fe578712` |
+| Commercial P239 | `89a787fdd3a80f4e0aa403ff9259f0d819fed2bb` / `c8387f9e4a3eca98b913be0d558d58dd3ca66591` | execution `071eeabc984bcca9064c4a7612e13f0cbdda6ea9`; owner handoff `cd501db459204fc0934c31429ebbd4f978b6ac6f`; division `10f402216e3b101c30d14cfd1d00da778df88c29` |
+| CORE P241 | `961e35d018d70aeb77cf0818cb5873e76bc500d7` / `f46d44d6a88fea4ea0583d92469ed41dc5899653` | `codex/returns/core.md` — `65346904b6641de7563178b21b557ae165b0b562` |
+
+HQ P228 cutoff: B1 P239, B16 P232, B51 alt P243, commercial P237, CORE P239; Build P224 ref/cutoff was included as described in HQ body. Each of this run's department tips is later than that document cutoff. P229 absent at start. P210 correction original absent/unresolved. Full summaries and evidence scope in FINAL-v2 patrol 226.
+
+#### 実読cutoff後のref前進（SHA-only・未読）
+
+push前の最終`git ls-remote`でHQ `9771832c16c73a8aa367223a9eab0157702bf615`、B51–100代替 `4a6e06a03992fe37b93de286a7861d8feaf28abf`、CORE `e449a5daaac86a4fb02a9bbae7e97af0d04918dd`への前進を確認。初回cutoffで読了した先端より後着のrefである。fetch・本文読了なし、SHA-only・今回未集約とする。巡回番号・内容・完了状態・検証範囲を推測しない。HQ P229が今回の実読cutoff内にあったとは扱わない。
