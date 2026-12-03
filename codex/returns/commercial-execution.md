@@ -1797,3 +1797,27 @@ HQ巡回184 `566a30775bfe88b5b0cc5da99e5d83687742ed0d`の`codex/returns/hq.md`�
 3項目は未取得のまま。氏名、tracker識別子、日付を推測で埋めない。照会文は既存下書きのみで未送信。STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信・応募・投稿・納品なし。ジョブ変更・新規作成・再有効化なし。
 
 **やりのこしたことは？** 3項目の原票を各持ち主から取得して本部が照合すること。HQ184の主cutoffより後に到着したP190について、HQ文書は追補実読を記録するが業務原票の独立確認ではない。
+
+## 巡回192 — HQ185検証・構築189集約の反映
+
+### 開始時の全branch実測・読了範囲
+
+開始時に`git ls-remote origin`で全branchを実測し、その後`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`で全branchをfetchした。開始時先端: main `a1644a1d8de6782ea75cea07f8a26602598bc80d`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、build-out `45cd493ee70815910165d325987b9db4b8bb98f6`、businesses-1-15 `81673fcdd30b4d008b5b343e9bf109a7bb1cdf05`、businesses-16-50 `0310a3a9a0ddd41e38a200785117338517cb3833`、businesses-51-100 `569c31d64df060389e85d50ab93bbb6b768aecea`、clarify-unknowns `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、commercial-return `07c70bf202197be9ce4c63593668f8be85b7fb96`、core-return `d01af3a01213d6b3daaa4469fd11b4c5114aca48`、hq-return `e9f1f5c1754c0120ea290e220f1414ba173f8e4a`。指定HQ185と構築189の先端は実測と一致した。
+
+HQ巡回185 `e9f1f5c1754c0120ea290e220f1414ba173f8e4a`の`codex/returns/hq.md`（blob `b6e4bf0b70cc6069c06a3271484683b58bd83e05`）を実読した。本文の主cutoff表・検証対象は商業P190 `6499b17e51452fed95f4cc877a2c51a372882efc`で、HQは返却文書とbuild-out P188のref/path/blobを照合し、商業の正規tracker/現担当/公式最新照合日の原票は未取得としている。HQ185の作業後追補では商業P191 `07c70bf202197be9ce4c63593668f8be85b7fb96`の3文書も後着として実読したと記録される。主cutoff P190と、追補で読まれたP191を分ける。これはGit文書参照の検証であり、業務原票を独立取得したものではない。
+
+構築巡回189 `45cd493ee70815910165d325987b9db4b8bb98f6`のFINAL-v2（blob `9934e0677d334bbc6bf9c4eaae1fbb9d093dd38c`）を実読した。P189の集約cutoffには商業P190が含まれ、最終再測定の後着表には商業P191 `07c70bf202197be9ce4c63593668f8be85b7fb96`を未読として記録する。これはP189の当時のcutoff記録であり、後から読了へ遡及修正しない。今回、P191の`codex/returns/commercial-execution.md`（blob `d31edba4c17bd675349eb044033420d6dc6f3ff2`）、`codex/returns/commercial-owner-handoff.md`（blob `e0e8df70e80218358919711ed3e69ccef8f74dae`）、`divisions/commercial-execution.md`（blob `e58aa1acd44c29c4c10ed8e680f3c04b2449ab0e`）を実読した。P191も3項目を未取得とし、照会文は未送信。参照cutoffと今回読了した後着を区別し、業務原票取得とは扱わない。
+
+構築FINAL-v2は商業の正規tracker/公式照合日を未取得とし、担当者から公式tracker/logを案件値なしで受け取ることを閉鎖経路に挙げる。チェックリストの判定変更/PASS格上げなし。job記載は集約文書内の既存記録で、今回job管理画面・receipt・settings audit・宛先側重複記録を確認していない。STOP/HOLD50維持。
+
+### 未取得3項目の原票・持ち主・取得経路
+
+| 項目 | 必要な原票 | 持ち主の役割 | 取得経路／状態 |
+|---|---|---|---|
+| 正規tracker・custodian | 本部責任/ACL台帳の該当原行、正式tracker登録名/ID・公式locator、対象tab/field/log ID、閲覧権限根拠 | 本部責任/ACL台帳管理者がcustodianを特定し、tracker登録管理者が登録原票を提示 | 台帳原行から役割を確認し、公式登録locator・権限記録を読み取り専用で照合する。未取得。 |
+| 実担当者 | 対象範囲と適用期間付き現行割当原行、変更履歴、根拠locator | 責任表管理者または確認済みcustodian | 現行割当原行・有効期間・変更履歴を読み取り専用で取得・照合する。未取得。 |
+| 公式最新照合日 | 確定trackerの日付fieldまたは公式照合logの原記録locator、値、timezone、field定義 | 正規tracker確定後の該当field/log閲覧権限者 | tracker本体または公式logから該当原記録を読み取り専用で取得する。未取得。 |
+
+3項目とも未取得のまま。氏名、tracker識別子、日付を推測で補わない。照会文は既存下書きのみで送信していない。STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信・応募・投稿・納品なし、ジョブ変更・新規作成・再有効化なし。
+
+**やりのこしたことは？** 3項目の原票を各持ち主から取得し、本部が照合すること。HQ185のP191追補と構築189のP191未読cutoffを混同しないこと。
