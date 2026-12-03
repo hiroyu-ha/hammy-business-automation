@@ -8558,3 +8558,34 @@ P210・B1 P283 parent・B16 P276/Build P262 blob・B51 P304/P303 blobなどの�
 STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品、本番書込、job/queue・モデル・設定変更なし。未取得は推測で補っていない。
 
 **やりのこしたことは？（巡回292）** P287のHQ文書読了記録（P277）は確認済みだが、P287の業務原票・owner/claim・receipt/QAは未取得。P291はHQ P279とB1 P291で文書収載確認済み、Build P271では未収載でP272以降未着。P210等の訂正原典、特別5件と全35事業の業務原票、Clarify #4・B04/B06・checklist/NEXT_ACTIONS原典、job・Windows/CMD1020・商業tracker・B51通常laneの証跡、過去の認証失敗記録が引き続き残る。
+
+## 巡回293 — P292の後続cutoff収載確認
+
+### 開始SHAとP292の親子/blob
+
+開始時`git ls-remote`で自部門先端`f20236a58b9cf92fb705a5cc7f4e80424416f8f8`を再測定し、巡回292報告SHAと一致した。P292 commit subjectは`Record patrol 292 HQ cutoff reconciliation`、parentはP291 `46af3425e55fe36af4deda51e171c5c86686e041`、返却path `codex/returns/businesses-16-50.md`のblobは`9d627be1068b76ebc18838818b34ae44c97438dd`。P291からの差分は同一pathへの巡回292節40行追加で削除なし。開始HEADのauthor/committerおよび設定identityは`LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### P292の後続cutoff
+
+開始時のrefからfetchし、P292の完全SHAと返却blobを各cutoff本文で検索した。HQ・Buildはそれぞれ別の到着状態として記録する。
+
+| lane / cutoff | commit / parent | 実読path — blob | P292収載確認 |
+|---|---|---|---|
+| HQ P279 | `2fc2db03b3e4599767b0391333cc82181cb9a6bf` / P278 `ac850fec4de2ce7dec0215c679ac08a44d9a5cd4` | `codex/returns/hq.md` — `02403e7f9b1a85212b4dc81b2fb8c6afbde54a92` | P279はB16 P291を後着行として記録するが、P292のSHA/blobは本文にない。P292はこのHQ cutoffに未収載。P280は未着・未読。|
+| Build P271 | `1932f8a757a094001c1439e38748f7c61530243e` / P270 `13cf883d733c9e01c3e50504672183e025976265` | `codex/returns/build-out/patrol-271.md` — `4fac1749adf9385a7798cbe342c90c278f8f7e68`; `FINAL-v2.md` — `272423a109d480052f6e5cd9527d064811547657` | P271主cutoff・確認済み後着記録にP292の完全SHA/blobはない。P272本文は開始時未着・未読。|
+| Commercial P294 | `d178bc0fda947d54b631e5034fbf7848ee55cdd4` / P293 `debb82e5b0c252f3550fe4e6705540eae7f897db` | `commercial-execution.md` — `eff14cb904c415e0ae04147f9c5c73f55427dd7e`; `commercial-owner-handoff.md` — `2b99263bc322bc8dc56049fcfbefb61840af8e4c`; `divisions/commercial-execution.md` — `0339884a65176fd91acb5c723e421b6a3cf85539` | 3文書すべてにB16 P292 SHA `f20236…`、parent P291、返却path、blob `9d627…`、40行差分の記録あり。Commercial P294は開始時実測で到着済み。文書収載・ref/blob記載の確認であり、業務原票やtracker/owner/claimの独立検証ではない。|
+| 事業1–15 P291 | `b712b469a0dc37b2c44c40f04318ce9961f87fdf` / P290 `896a19559fd8d29d50e402170e5ed31141551f32` | `codex/returns/businesses-1-15.md` — `4f0a4088f39962c4b38bf11dc85b057593c8e336` | P292 SHA/blobの完全参照なし。|
+| B51代替P319 | `51e4b8b72b526908f8ba6b99f28e83d52643cb6a` / P318 `44927a5dee8024474d219a66ee4f9fa4060c1083` | `codex/returns/businesses-51-100-patrol319.md` — `793ebcd154a09a52c3d313b853d7a0780d23c7c5` | P292 SHA/blobの完全参照なし。通常laneではない。|
+| CORE P296 | `400610cf85428b502942670cb13b4d6f096fb8a1` / P295 `73ebe8fa2560e3004c712ed9ad0dc064136f6264` | `codex/returns/core.md` — `e9bdbf66d0d2587399f61e48baa538099d1d2590` | P292 SHA/blobの完全参照なし。|
+
+開始時にCommercial refは本部想定のP293からP294へ進んでいたため、P294の3文書を到着済みcutoffとして読んだ。作業中の再測定ではB51代替refがP319からP320へ進んだのでP320も後着cutoffとしてfetch・実読した。P320 `6a060963377c196540886efa9c91115492a329d9` / parent P319 `51e4b8b72b526908f8ba6b99f28e83d52643cb6a`、`codex/returns/businesses-51-100-patrol320.md` blob `3d9025bce3e992eba9b1e4480a047bf5d03f23e6`。P320本文はB16 P292の完全commit SHAを参照するが返却blobのSHAを併記しないため、SHA/path/blob一式の照合とは区別する。P319・P320はいずれも代替laneのcutoff。
+
+結論として、P292はCommercial P294でcommit/parent/path/blobまで収載されている。HQ P279・Build P271ではP292未収載。HQ P280・Build P272は後続ref未着・本文未読のため判定保留。P287の独立HQ文書読了記録は前回確認どおりHQ P277に存在し、P292作業で新たな独立P287検証は実施していない。後続文書の収載は業務原票、current owner/claim、receipt/QAの検証とは別である。
+
+### 未取得・境界
+
+本巡回で新たに照合したのはGit commit・parent・返却path/blobとcutoff文書の記載。P210、B1 P283 parent、P304/P303 blobなどの訂正原典、特別5件と全35事業の現行原票/owner/claim/receipt/QA、Clarify #4・B04/B06・checklist・NEXT_ACTIONSの根拠原票、job/Windows/CMD1020・商業tracker・B51通常lane証跡は取得していない。過去のCodex側`ls-remote`認証失敗の具体的出力・影響refも未確認。限定した公開ref上での不在を、別/private refに原典がない証明とはしない。
+
+STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品、本番書込、job/queue・モデル・設定変更なし。未取得は推測で補っていない。
+
+**やりのこしたことは？（巡回293）** P292のBuild後続cutoff収載（Build P271に未収載、P272本文未着）とHQ P280の確認、P210等の参照差訂正原典、特別5件と全35事業の業務原票/current owner/claim/receipt/QA、Clarify #4・B04/B06・checklist/NEXT_ACTIONS原典、job・Windows/CMD1020・商業tracker・B51通常lane証跡、過去のCodex側認証失敗の具体記録が残る。P292はCommercial P294で文書収載を確認したが、業務証跡の独立検証ではない。
