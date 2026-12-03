@@ -1442,3 +1442,17 @@ STOP/HOLD50維持、判定変更/PASS格上げなし。対外送信なし。モ�
 最終再測定でもBuild P217が先端で、P218は未着・未読。最終測定のB1/B16/CORE ref前進はSHAのみで、該当本文は今回未読。P210 cutoff表の訂正根拠または時点差説明は未確認のため未解消。正規tracker/custodian、実担当者、公式最新照合日の必要原票・持ち主役割・read-only取得経路は商業返却handoffの巡回227追補に具体化したが、3項目とも原票未取得。照会文は未送信。
 
 STOP/HOLD50維持。判定変更/PASS格上げなし。対外送信なし。やりのこしたこと：3原票取得と本部照合、P210不一致の根拠取得、Build P218後着読了、refのみ確認した3ブランチ本文の読了。
+
+## 巡回228追記 — HQ P215・Build P218の実読cutoff
+
+巡回227完了SHA `45ff6d848fbe97bb54ce134f4817463b4e91ddd6`は開始時実測の商業先端・fetch後HEADに一致。P227の完了本文とSHAを照合した。
+
+HQ P215 `b24582b9c8e3846aca81f73c9eac66405d6041a4`の`codex/returns/hq.md` blob `0d9396d3667a5076628cfcef58f1fbe05a98267a`を読み、P214の先端/本文照合、Build P217と部門返却の文書cutoffを確認した。これはHQ報告本文の確認であり、業務原票の独立照合ではない。Build P218 `698d9fdbfe97a12d7d77530fdd29116c4a9388fd`はP217を親とするaggregate commit。FINAL-v2 `5621f46b3f2a95f168a23faaa1aea3a72d513f9c`、checklist `c8ae7904a794c619c8c95f471386283b4b457edd`、jobs `6d8e5bbaa8f9433883ca80d6afa54d55cae951e8`、registry `adc1cece3ccf1e112ff2273a77e9262e2dee514e`、stability ledger `af2154ae6396ed24c08c6bf5a4b40e6aa8be901e`の更新本文を実読した。Build文書内もP210不一致未解消、checklist据置き、業務/配送原票未取得・7日安定未証明を記録。
+
+HQ P216とBuild P219は開始時refに未着・未読。Build P218をP219に読み替えない。HQ P215のcutoff後にある本部門P227もHQ検証済みと推測しない。tracker・実担当者・公式最新照合日の必要原票、持ち主の役割、取得経路と本部照合点はhandoff巡回228追補に具体化したが、全て原票未取得。照会文は送信しない。
+
+作業中の再測定でHQ P216 `7f664a1ae329cf5049b69176e31016a374337ca9`が到着。parent P215 `b24582b9c8e3846aca81f73c9eac66405d6041a4`、`codex/returns/hq.md` blob `4356aff5245b69aa5d4de11cd57dc83a47dd01a8`の本文を実読した。P216はHQ P215完了照合とP217/P218・後着部門refの文書cutoffを報告しており、業務原票の独立検証ではない。商業P227のHQ P216による独立本文/path/blob検証は確認できず、検証済みとは扱わない。Build P219は最終測定でも未着・未読。
+
+P210 cutoff表の不一致は訂正根拠・独立時点差なしで未解消。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。
+
+やりのこしたこと：tracker/custodian・実担当者・公式最新照合日の原票取得と本部照合、P210不一致の根拠、Build P219の到着後実読。HQ P216は作業中に後着し実読済み。

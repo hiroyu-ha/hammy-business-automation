@@ -1749,3 +1749,38 @@ P210 cutoff表は訂正根拠・独立時点差が確認できず未解消。STO
 P210 cutoff表は訂正証跡/時点差の説明なしで未解消。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。
 
 やりのこしたこと：3原票の取得と本部照合、P210不一致の根拠、Build P218到着後の実読、refのみ確認したB1/B16/COREの最新本文読了。
+
+## 巡回228追補 — 持ち主向け原票依頼仕様とcutoff更新
+
+本部報告の巡回227 SHA `45ff6d848fbe97bb54ce134f4817463b4e91ddd6`は開始時の商業先端・fetch後HEADと一致。parentは`ab4544c9df694de0acb3d4e78127609d8430ea42`、subject `Record patrol 227 HQ and build review`。P227の本書blob `a2640364ab2178a2a41458f78da06f0c1e2ca1ab`が完了返却に含まれることを確認した。
+
+HQ P215 `b24582b9c8e3846aca81f73c9eac66405d6041a4` / `codex/returns/hq.md` blob `0d9396d3667a5076628cfcef58f1fbe05a98267a`は開始cutoffで到着済みのため本文を再読した。P214 SHA/本文、Build P217と部門returnの文書参照・cutoffを記録する内容。業務原票・現custodian/claim・公式照合日を独立確認した証跡ではない。Build P218 `698d9fdbfe97a12d7d77530fdd29116c4a9388fd`はP217をparentとする集約で、以下5文書を実読した。
+
+| Build P218の資料 | blob SHA | 読了したポイント |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `5621f46b3f2a95f168a23faaa1aea3a72d513f9c` | P217照合、source cutoff、P210未解消、後着refの区別、未取得項目。|
+| `codex/returns/build-out/checklist-proposal.md` | `c8ae7904a794c619c8c95f471386283b4b457edd` | 本体checklist同期。02/19 PASS・08 Not retrieved、判定据置き。|
+| `codex/returns/build-out/jobs-dossier.md` | `6d8e5bbaa8f9433883ca80d6afa54d55cae951e8` | 既存jobのread-only状態・delivery unknown・receipt未取得を記すBuild文書。今回のこちらのjob操作ではない。|
+| `codex/sessions/registry.md` | `adc1cece3ccf1e112ff2273a77e9262e2dee514e` | cutoff/ref/path/blobと未読範囲。|
+| `operations/stability-ledger.md` | `af2154ae6396ed24c08c6bf5a4b40e6aa8be901e` | 当日観測のみで連続7日未証明、delivery・重複証跡なし。|
+
+開始時の対象はHQ P215・Build P218。HQ P216・Build P219は未着・未読で、P218をP219扱いしない。HQ P215 cutoff後の商業P227をHQ検証済みと推測しない。P210 cutoff表は訂正根拠/独立時点差がなく未解消。
+
+作業中の再測定ではHQ P216 `7f664a1ae329cf5049b69176e31016a374337ca9`が到着したためfetchし、`codex/returns/hq.md` blob `4356aff5245b69aa5d4de11cd57dc83a47dd01a8`を実読した。parentはP215 `b24582b9c8e3846aca81f73c9eac66405d6041a4`。P216本文はP215完了照合とP217/P218および部門返却の文書cutoff・path/blob照合を記す。これはHQの報告本文の確認で、業務原票検証ではない。商業P227がHQ P216で独立検証済みとは確認できない。Build P219は同じ再測定でも未着・未読。
+
+### 未取得原票の持ち主・依頼項目・本部確認
+
+| 未取得項目 | 原票を出す役割・取得先 | read-onlyで求めるもの | 本部が照合すること |
+|---|---|---|---|
+| 正規tracker/custodian | system-of-record登録管理者→責任台帳/ACL管理者 | 正式system ID、scope、適用期間、tab/view/schemaの登録原票。登録IDで同scopeの責任/custodian行と実権限監査へ接続 | 登録実体・scope・適用版と実view/schema、custodian記録と有効ACLの一致 |
+| 実担当者 | assignment台帳管理者（登録確定後にcustodianが取得先を案内） | scopeと期間を限定した正本assignment履歴、owner/claim、受諾時点、根拠ID、変更/引継ぎ履歴 | 対象期間の最新有効行、claim受諾、根拠と履歴の連続性 |
+| 公式最新照合日 | tracker field閲覧権限者、必要時reconciliation/audit log管理者 | field定義/ID/timezone/scopeと値。履歴時はevent ID、実施時刻、recorded-at、actor role | 照合実施日と更新日時を区別し、scope/timezoneと最新確定eventを確認 |
+
+依頼の返信は項目・取得可否・非公開原票参照ID/版・scope適合・本部照合要否のstatus-only。原票/参照IDや個人・案件情報を公開repoへ転記しない。承認済み非公開read-only経路を前提とし、原票が出ない場合は未取得を維持。照会文は作成のみで送信していない。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし、モデル/設定/定期job変更なし。
+
+### やりのこしたことは？
+
+- 3原票の取得と本部照合（未取得）。
+- P210 cutoff表の訂正commitまたは時点差の独立原典。
+- Build P219は最終再測定でも未着・未読。到着後に本文を確認。
+- HQ P216は作業中に後着・実読済み。商業P227がHQ検証済みかを示す独立本文根拠はない。
