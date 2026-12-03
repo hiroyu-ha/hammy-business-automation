@@ -1494,3 +1494,17 @@ push前再測定ではHQ refが`a17f6f16783ad15deb48a4de78c13dad28d4bfe0`へ進�
 
 - 上記3項目の原票取得と本部照合。
 - P210 cutoff表不一致を解消する訂正commitまたは独立時点差原典。
+
+## 巡回231追記 — HQ P220・Build P221未着
+
+開始時に巡回230完了SHA `b732a0cd2c715824c018d06b687e533561bf8090`を`ls-remote`先端・fetch後HEAD・commit treeの返却3文書と照合した。本部提示の完了時刻18:29:38 JSTは画面独立観測とは区別する。
+
+HQ P220 `a17f6f16783ad15deb48a4de78c13dad28d4bfe0`の返却本文（`codex/returns/hq.md` blob `79dc4fa531cf005bfa1dde43d871e7b881e6adaa`）とBuild P220 `9b719394719a63dc1c17f0ad1769dddbd9865b70`の更新5文書を実読。HQ P220の文書検証cutoffには商業P229が含まれるが、Build P220の集約cutoffは商業P228で、P229は含まれない。Build P221は開始時も最終測定も未着・未読。
+
+tracker/custodian・実担当・公式最新照合日は未取得。必要原票はsystem-of-record登録と責任/ACL台帳（登録/責任/ACL管理者）、期間付きassignment・claim・根拠/引継ぎ履歴（assignment管理者）、照合date field定義/valueまたはreconciliation event（正規trackerの閲覧者/監査log管理者）。承認済み非公開read-onlyで取得し、本部が登録scope/権限、claim期間と根拠、日付fieldの意味/timezone/最新eventを照合する。外部sheetのセル値は取得・記録しない。P210不一致はHQ/Buildとも未解消で訂正原典なし。STOP/HOLD50維持、対外送信なし、判定変更なし。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian、実担当assignment、公式最新照合日の原票取得と本部照合。
+- P210 cutoff不一致を閉じる訂正commitまたは独立時点差原典。
+- Build P221集約が到着した際の実読・cutoff照合。

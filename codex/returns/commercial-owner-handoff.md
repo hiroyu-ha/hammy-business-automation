@@ -1851,3 +1851,25 @@ push前再測定ではHQ refが`a17f6f16783ad15deb48a4de78c13dad28d4bfe0`へ進�
 
 - 3項目の原票取得と本部照合。
 - P210 cutoff不一致を閉じる訂正commitまたは独立時点差原典。
+
+## 巡回231追記 — HQ P220・Build P221未着と原票取得依頼
+
+開始時の商業先端P230 `b732a0cd2c715824c018d06b687e533561bf8090`は、本部提示SHA・fetch後HEADと一致し、commit treeにある返却3文書の本文・blobを照合した。本部報告完了時刻18:29:38 JSTは提示情報として記録。
+
+HQ P220 `a17f6f16783ad15deb48a4de78c13dad28d4bfe0`（parent P219 `37a057bcccbc52f1030ceafdf181b59b60d4c296`、`codex/returns/hq.md` blob `79dc4fa531cf005bfa1dde43d871e7b881e6adaa`）を実読した。HQ P220は商業P229の3返却文書のpath/blobを検証対象に含める。Build P220 `9b719394719a63dc1c17f0ad1769dddbd9865b70`の5文書も実読。Build P220のcutoffは商業P228でありP229を含まない。開始時・最終測定ともBuild先端はP220のままで、Build P221は未着・未読。
+
+| 未取得項目 | 必要原票・保有役割 | 次のread-only経路 | 本部の照合 |
+|---|---|---|---|
+| 正規tracker/custodian | system-of-record登録（正式ID、対象scope、適用期間、tab/view/schema）、責任台帳/custodian有効行、ACL実権限監査。登録管理者・責任台帳管理者・ACL管理者が保有 | 正本登録でsystem IDを特定し、同ID・同scopeで責任/ACL台帳へ接続 | 登録先・scope・schema・版、custodian記録と有効権限の一致。候補sheet名やDrive ownerだけでは断定しない |
+| 実担当者 | scope/期間付きassignment正本、owner/claim受諾時点、根拠ID、変更・引継ぎ履歴。assignment台帳管理者が保有 | tracker ID/custodian確定後、当該台帳から該当scope・期間だけを取得 | 対象期間内の最新有効行、本人claim受諾、根拠と履歴の連続性 |
+| 公式最新照合日 | field定義/ID/timezone/scope付き公式値、必要時reconciliation/audit event（event ID、実施/記録時刻、actor role）。正規tracker閲覧者とlog管理者が保有 | 確定trackerから承認済み非公開read-onlyでfield/historyを取得 | 照合実施日とmodified/createdの区別、scope/timezone、最新確定event |
+
+status-only返信に取得可否、非公開原票参照ID/版、scope適合、本部照合要否を含める。案件値・個人情報・セル値・認証情報・非公開locatorは公開repoへ書かない。3原票と実担当claim・公式日付は未取得、照会文は送信しない。
+
+P210 cutoff表の不一致はHQ P220・Build P220でも未解消。訂正commitも独立した時点差原典も見つからず、表・判定は変更しない。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし、モデル/設定/定期job変更なし。
+
+### やりのこしたことは？
+
+- 3原票の取得と本部照合。
+- P210 cutoff不一致の訂正commitまたは独立時点差原典。
+- Build P221の到着後実読と商業P229 cutoffの確認。
