@@ -1820,3 +1820,21 @@ P210 cutoff不一致は訂正要・未解消。訂正commit・独立時点差原
 Drive候補Sheetは全7タブを検索済み（入力は`A1:BD850`/`A851:BD1065`、その他は各有効グリッド全体）。「照合日」0行、「照合」入力12・事業別進捗3・節目カレンダー2・他4タブ0。出力は日付列のみ、行値や案件情報は保存していない。公式field/audit eventもcustodian/assignment証跡もなく、公式最新照合日は未取得。
 
 push前のref再測定ではHQ/Build/B16/B51代替の各tipが開始cutoff後に進んでいた（HQ `11ffe6a2bcfc17f5c968aa6a7fb2f40dc200e2f3`、Build `3240b292e3f0608a3caa4bd7a3512041bcb6d044`、B16 `ccf096c5d1807019ee3bdbf2eb7bcfbab390615f`、B51代替 `b7388d09c8b1eddd69f23e3639999cdd55f669b7`）。SHA-onlyで未fetch・未読・未検証。巡回番号や完了は未確認で、本巡回cutoff外。
+
+## 巡回251 — HQ241/Build234とtrackerの未取得状態
+
+開始時commercial先端 `556210449b23a1e0a77d1eb91efcd08539ffa3da`は巡回250完了先端と一致。HQ P241検証本文`11ffe6a2bcfc17f5c968aa6a7fb2f40dc200e2f3`（hq.md blob `0722e27149037ad6dcfa98c4244accd7fb752b20`）とBuild P234集約`87f9df4fa23d21818f8fbbb3402e3e92baf6fed9`（FINAL-v2 blob `1d6876b45a633b0238ce396a82f307bb162bf732`）を実読。両cutoffはcommercial P249。P250はcutoff後であり、文書集約・参照照合を業務原票の検証に読み替えない。
+
+Drive候補Sheetの全7タブを再検索し、「照合日」0行、「照合」計17行（入力12、事業別進捗3、節目カレンダー2、他4タブ0）。入力は2範囲`A1:BD850`と`A851:BD1065`、他タブは全有効グリッド。検索結果は日付列のみで、案件行値を公開記録に含めていない。日付ログ/最終更新表示は公式照合日ではない。正規tracker、custodian、実担当assignment/claim、公式date field/audit eventは未取得。
+
+要る原票と持ち主の役割: system-of-record登録とcustodian/ACLは登録・責任台帳管理者、現assignment/claimと根拠履歴はassignment台帳管理者、公式date fieldと最新確定eventはfield権限・audit-log管理者。承認済み非公開read-onlyで取得後、本部が登録識別子/scope/期間/権限、claim有効性、field意味/timezone/eventを照合する。照会文は未送信。
+
+P210 cutoff不一致は訂正要・未解消。訂正根拠/独立時点差原典は未取得。STOP・HOLD50維持、対外送信なし、判定変更/PASS格上げなし、設定/job変更なし。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian・実担当assignment/claim・公式照合日field/audit eventの原票取得と本部照合。
+- P210不一致の原典取得と訂正要否確定。
+- HQ241/Build234 cutoff後のP250収載・後着未読ref確認。
+
+push前のref再測定でB16 `0d661a027a2fe6a81025bde4417c2f5a40c83950`、B51代替`7e4f3bed7bb52d2f4741082d6064d41cf82701b6`への前進をSHA-only観測。本文未読・未検証で、巡回番号・完了状態は推定しない。

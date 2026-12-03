@@ -4337,3 +4337,45 @@ Drive確認の検索範囲補足: 全7タブを読取専用で検索した。`�
 ### push前のref前進（開始cutoff後・SHA-only）
 
 push前`git ls-remote`で開始時値からHQ `11ffe6a2bcfc17f5c968aa6a7fb2f40dc200e2f3`、Build `3240b292e3f0608a3caa4bd7a3512041bcb6d044`、B16 `ccf096c5d1807019ee3bdbf2eb7bcfbab390615f`、B51–100代替 `b7388d09c8b1eddd69f23e3639999cdd55f669b7`への前進を観測。いずれも今回の開始cutoff後のSHA-onlyで、fetch・本文/path/blob読了はしておらず、巡回番号・内容・完了/検証状態は未確認。P250本文へ遡及適用しない。commercialは`b6dfe36ff216d115bc79d790ca2a97c328ceab10`のまま。B1 `14a446d7e20634a4fb4b6f5320ecc0960fdbd6f2`、CORE `ad3b63600a49eae166783f364f9ba7793c3d425c`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`は再測定時に開始値から不変。
+
+## 巡回251 — HQ241/Build234 cutoffとtracker原票の継続確認
+
+### 開始時ref・巡回250先端
+
+開始時に`git ls-remote`を実行し、出力先端からfetchした。commercial `556210449b23a1e0a77d1eb91efcd08539ffa3da`は本部提示の巡回250完了SHAと一致した。関係ref: HQ `11ffe6a2bcfc17f5c968aa6a7fb2f40dc200e2f3`、Build `87f9df4fa23d21818f8fbbb3402e3e92baf6fed9`、B1 `14a446d7e20634a4fb4b6f5320ecc0960fdbd6f2`、B16 `ccf096c5d1807019ee3bdbf2eb7bcfbab390615f`、B51–100代替 `b7388d09c8b1eddd69f23e3639999cdd55f669b7`、CORE `ad3b63600a49eae166783f364f9ba7793c3d425c`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。
+
+### HQ P241・Build P234の読了と商業cutoff
+
+HQ P241検証commit `11ffe6a2bcfc17f5c968aa6a7fb2f40dc200e2f3`（parent `0571c5d7a5dfc355f4e3354c1e7a0d60b2edf956`、`codex/returns/hq.md` blob `0722e27149037ad6dcfa98c4244accd7fb752b20`）を実読。HQ本文のcutoffは商業P249 `b6dfe36ff216d115bc79d790ca2a97c328ceab10`。商業P249の3文書blob（execution `111a68db6ca8afdca90939399d120cd33e05309e`、handoff `5dc9fe35ec06f60401a2281af08bbc9ad18ed793`、division `a7944720f610e4a3336e1f4ea7e4844c92712dcf`）をHQ文書内の参照として確認した。これは文書/Git参照の照合で、業務原票や現owner/claimの検証ではない。P250はHQ P241 cutoff後。
+
+Build P234 commit `87f9df4fa23d21818f8fbbb3402e3e92baf6fed9`（`Aggregate patrol 234 HQ and department returns`）を実読。親はBuild P233 `3240b292e3f0608a3caa4bd7a3512041bcb6d044`。5変更path/blob: `codex/returns/build-out/FINAL-v2.md` `1d6876b45a633b0238ce396a82f307bb162bf732`; `checklist-proposal.md` `a1e212a408b989ebcf5f94a270d3188e12cb9af0`; `jobs-dossier.md` `70fc7a1aba4de96bd69aa80957e2c0e13e61a34d`; `codex/sessions/registry.md` `a855820fdb7d0bd9733cf55bf5852dba9f971967`; `operations/stability-ledger.md` `8ce4d778ad0a729699c4fe0ca9c7617ad4613133`。P234はHQ P241・商業P249等をcutoffとして記録し、P250はcutoff後。Build集約の記載はHQ検証や業務原票照合を意味しない。
+
+### 候補Sheetの再検索結果
+
+前回特定したDrive候補「事業進捗ダッシュボード」をread-onlyで再検索した。全7タブの有効範囲を対象に、「照合日」は全タブ0行、「照合」は`入力`12行、`事業別進捗`3行、`節目カレンダー`2行、他タブ0行（計17行）。`入力`は`A1:BD850`と`A851:BD1065`に分け、他の6タブは全グリッドを検索した。返却列は日付列Aのみで、案件行値は保存していない。前回確認した見出しには活動ログ日付と`最終更新`があるが、公式照合date field定義や監査eventは見当たらない。Drive metadataのowner権限はユーザーowner区分までで業務custodian/実担当を特定できず、このSheetが正規system-of-recordである根拠も未取得。metadata更新時刻は照合日として扱わない。
+
+したがって、正規tracker/custodian、実担当assignment/claim、公式最新照合日はいずれも未取得のまま。候補Sheetの検索ヒットは公式照合日を示さない。
+
+| 未取得 | 要る原票 | 取得を担う役割と本部確認 |
+|---|---|---|
+| 正規tracker/custodian | system-of-record登録ID、scope/期間/schema、現行custodian/ACL・責任記録 | tracker登録管理者とACL/責任台帳管理者が承認済み非公開read-onlyで提示。本部が識別子、適用範囲、権限を照合 |
+| 実担当者 | 有効期間/scope付きassignment、owner/claim受諾、根拠IDと変更履歴 | assignment台帳管理者が承認済み非公開read-onlyで提示。本部が主体、根拠、期間、有効性を照合 |
+| 公式最新照合日 | 公式date field定義（意味、field ID、timezone、scope）と最新確定reconciliation/audit event（実施時刻、記録時刻、actor role） | field権限管理者とaudit-log管理者が承認済み非公開read-onlyで提示。本部がfield意味と最新eventを照合 |
+
+照会文は送信していない。候補Sheetの行値、案件情報、個人識別情報は返却へ記録していない。
+
+### P210 cutoff・境界
+
+P210 cutoff不一致は**訂正要・未解消**。HQ P241、Build P234、候補Sheetの読取範囲に訂正commit、独立時点差原典、訂正要否の確定根拠はなかった。時点差とは確定せず、P210表・判定は変更しない。
+
+STOP・HOLD50維持。対外送信・照会文送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル/設定/定期jobの変更・新規作成・再有効化なし。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian、実担当assignment/claim、公式date fieldと最新audit eventの原票取得・本部照合。
+- P210不一致の訂正commitまたは独立時点差原典を取得し、訂正要否を確定。
+- P250はHQ P241/Build P234のcutoff後。次の独立cutoffへの収載状況と未読後着refの本文を確認。
+
+### push前ref前進（開始cutoff後・SHA-only）
+
+push前`git ls-remote`でB16 `0d661a027a2fe6a81025bde4417c2f5a40c83950`、B51–100代替 `7e4f3bed7bb52d2f4741082d6064d41cf82701b6`を開始時refからの前進として観測。本文/path/blobは未取得で、内容・巡回番号・完了状態は未確認。今回の読了cutoffに含めない。Build `87f9df4fa23d21818f8fbbb3402e3e92baf6fed9`、HQ `11ffe6a2bcfc17f5c968aa6a7fb2f40dc200e2f3`、B1 `14a446d7e20634a4fb4b6f5320ecc0960fdbd6f2`、commercial `556210449b23a1e0a77d1eb91efcd08539ffa3da`、CORE `ad3b63600a49eae166783f364f9ba7793c3d425c`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`は再測定時に開始値から不変。
