@@ -3072,3 +3072,24 @@ P250完了本文/先端 `94f2ba483d0a65d616f8075d8c06fcd402e4d33e` を照合し�
 
 
 実読後・コミット前の`git ls-remote`でref再前進をSHA-only観測。HQ `e089580ecee8b37279c644ba7192eef6ecc0c85b`→`41fd3de65977160ba73f94bd5a7321c7032d2052`、B1 `95f3f147de339c8496f28c7c00c2455dd56ea526`→`88b89c608fe9c25aa29f03017b2e770e3b2ff245`、B16 `ed7e0b313a4c681ebc937fda36e797539dd27511`→`d2792f374ef74ebf29a870255e5d6b4916222fb7`、商業`cc7a19371f8d61861c89ceaedd6185dbc2021947`→`12471a5bffb996eab432ed9451d5de1a090657c9`、CORE `e921cc2c59dd1bd546e54c99bcfd877528043c8a`→`c3385500e0e5985a0ef7d6fc0dd05cd576cc8b44`。各後測定tipは未fetch・本文未読・未検証・今回未集約。B51代替P277 `187c7bab44d0eba652d10244353c4211174bd85f`、Build P250、clarify、featは不変。次回cutoffで本文照合する。
+
+
+## 巡回252 cutoff registry（2026-12-04 JST）
+
+Build開始先端 `1a74274a6eb6a4ced10d74f4f04bea0c5cbff474`。実読対象とblobは `codex/returns/build-out/patrol-252.md` に登録。
+
+| lane/cutoff | commit SHA | path — blob SHA | state |
+|---|---|---|---|
+| HQ P259 (P251後測定ref) | `41fd3de65977160ba73f94bd5a7321c7032d2052` | `codex/returns/hq.md` — `ab856076e76479a5cedff63d7a38f1fbe9230a95` | 本文読了・別cutoff |
+| B1–15 P267 (P251後測定ref) | `88b89c608fe9c25aa29f03017b2e770e3b2ff245` | `codex/returns/businesses-1-15.md` — `88892d95277728c932787bf7838cde9856ed45a0` | 本文読了・別cutoff |
+| B16–50 P263 (P251後測定ref) | `d2792f374ef74ebf29a870255e5d6b4916222fb7` | `codex/returns/businesses-16-50.md` — `b842b577530f4549f59b4a504a42c6c19c5e9301` | 本文読了・別cutoff |
+| B16–50 P264 | `6e0abb9e7d409e3fc44b5fd2ab1588c3070d5e09` | `codex/returns/businesses-16-50.md` — `717a6d5dd6c06b1f0821af8ef28596d80e17e6b1` | 本文読了・別cutoff |
+| B51–100 alt P278 | `8ecca3c6fc5e605eb71788a1587d329b2e82cb06` | `codex/returns/businesses-51-100-patrol278.md` — `5875adb1187d44158cd76ea41a3438a81daf0200` | 最小要旨読了・別cutoff |
+| Commercial P267 | `12471a5bffb996eab432ed9451d5de1a090657c9` | `commercial-execution.md` — `6d073b4461986f77538058303dfc129e41902cb0`; `commercial-owner-handoff.md` — `532e83163265a1a912a7440268c91d424d702aff`; `divisions/commercial-execution.md` — `6fa5bbbc5b459dc9885fe0433115d08d1ec6368d` | 本文読了・別cutoff |
+| Commercial P268 | `47a911f0ed7b74048dbed8a9316994d30cffed23` | `commercial-execution.md` — `b4a9be02f80273c465802a7fd2ae9f9ba4c04878`; `commercial-owner-handoff.md` — `b828324ba72ee54f5af6c78768d8aff474355057`; `divisions/commercial-execution.md` — `52bb2d35556472c10f1a482d62f8d20b65dae0fa` | 本文読了・別cutoff |
+| CORE P271 | `c3385500e0e5985a0ef7d6fc0dd05cd576cc8b44` | `codex/returns/core.md` — `fddcfdd8848a9128427998386b4088400394c83b` | 本文読了・P251後測定refと別cutoff |
+| clarify | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | ref不変・矛盾継続 |
+| feat checklist | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | `acceptance/checklist-20.md` — `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` | 本体参照のみ・未編集 |
+| B1–15 P268 | `ff1284f3b05c6aff9de6e1fce1e265879c121eae` | body/blob not read | 指示時進行中扱い。ref観測は記録、本文未読・完了未確認 |
+
+post-read `ls-remote` SHA-only refs: HQ `4086f8b2467bcd59b2e669a9c2d8be1531eeb78f`, B51 alt `d981511f16b40feadbf58ed1e26b9e1d18db1dd2`, CORE `23e028f721710f7a308c11c862b3c6ffd579f1d6`。これらは今回未読・未検証。

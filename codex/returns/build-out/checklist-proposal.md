@@ -1070,3 +1070,8 @@ P249本文読了後の再測定でHQ、事業1–15、事業16–50、事業51�
 
 
 P251後測定のHQ/B1/B16/商業/CORE前進refはSHA-onlyで未読のため、今回の提案根拠・判定へ加えていない。先端SHAとcutoffは`patrol-251.md`参照。提案据置き。
+
+
+## 巡回252同期（本体判定据置）
+
+本体参照 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、`acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` を参照して同期確認。20項目の提案判定に変更なし、PASS格上げなし。本体checklistは編集しない。HQ/部門返却の文書照合だけで原典未取得項目を進めない。詳細は[`patrol-252.md`](patrol-252.md)。

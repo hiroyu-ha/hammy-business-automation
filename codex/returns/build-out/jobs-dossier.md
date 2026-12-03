@@ -1656,3 +1656,22 @@ HQ/部門Git返却とBuild P239/P240本文を読んだが、既存7 jobの管理
 ## 巡回251 — 既存7 jobの新規実測なし
 
 今回読了したのはGit上のHQ/部門返却とpath/blobであり、既存7 jobの管理画面/API、各IDのstatus/schedule、全run history、delivery receipt、settings audit、宛先eventは観測していない。状態・周期・最新結果・当日発火・配信・重複を補記せず、未観測を成功/未発火/重複なしと解釈しない。作成・再有効化・改名・変更・手動実行・再送なし。閉じる取得物は既存7 IDごとのstatus/schedule、全run（run ID・時刻・result・business key）、delivery receipt/宛先accepted-rejected event、settings audit、同一keyによる宛先event audit。receipt・設定監査・独立重複照合は未取得。
+
+
+## 巡回252 — 既存7 automation peek（read-only、2026-12-04 02:48 JST）
+
+`automations_peek`を既知のIDごとに読み取り専用で照会。画面/結果本文やtask prompt/titleは保存せず、status/schedule/run metadataのみを転記する。現時点で6件がenabled/active、集中job 1件がdisabled/finished。全7件のdelivery_statusは`unknown`。`result.failure=false`等のrun metadataはタスク本文の意味や宛先受領を示さない。
+
+| Job ID | 現状態・周期（JST） | latest run / run id / 状態 | 結果取得境界 |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | enabled; 毎日09:00/15:00/21:00 | `ef94e423-0210-8323-8c6e-830414e1aa15`; 12/03 21:00 scheduled、21:00:53終了、completed | delivery unknown。結果本文・receipt・settings audit未取得 |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | enabled; hourly at :09:49 | `375f432c-dffc-8326-95da-dd7d1cecc530`; 12/04 02:09:49 scheduled、02:14:42終了、completed | delivery unknown。結果本文・receipt・settings audit未取得 |
+| `6b0637c0d84c81918b39426079e2bdbe` | disabled; finished、hourly seriesは11/30まで | `5159a553-8018-8332-a65a-06faa58a1a75`; 11/30 23:00 scheduled、23:07:57終了、completed | delivery unknown。設定変更履歴・停止actor/time未取得 |
+| `6b0613a89ce081918c5eafe9357893c6` | enabled; 毎日09:30/15:30/21:30 | `e42b0ed3-5cc4-832c-9a7a-eba7f5c23c00`; 12/03 21:30 scheduled、21:34:55終了、completed | delivery unknown。結果本文・receipt・settings audit未取得 |
+| `Automation_ef584e3760788191bc70294b263500b4` | enabled; 毎日08:00 | `83e1c0da-3b30-8323-96d5-9457fea27f4b`; 12/03 08:00 scheduled、08:04:05終了、completed | delivery unknown。結果本文・receipt・settings audit未取得 |
+| `6b05ba93e590819189c44d2e0b766710` | enabled; 毎日09:00/15:00/21:00 | `2f77fa2d-afb8-8331-957c-673c935fb082`; 12/03 21:00 scheduled、20:55:15開始、20:57:31終了、completed | scheduled timeより先に開始した値を記録。原因未確認。delivery unknown、receipt/audit未取得 |
+| `6b05900f418481918dd2d08bec65ef5a` | enabled; hourly at :45 | current run `9f613ac5-04d8-8321-b499-709a1f727c00`; 12/04 02:45 scheduled、02:48:06開始、peek 02:48:26時点in_progress | 当日結果未確定。前回completed run `3290ed69-f0d0-832a-abda-1f899ab65faf`は12/04 01:45 scheduled、01:47:20終了。delivery unknown |
+
+最新runのメタデータ状態は7件取得したが、配信結果本文は取得していない。既存runについて、recipient receipt、accepted/rejected event、same idempotency/business keyの宛先記録がないため重複を独立照合できない。`settings audit`（actor/time/before/after）も未取得。2件の当日runのうち1件はcompleted metadata、1件はin_progress as-of peek; これを継続稼働の成功判定には使わない。
+
+必要な管理画面/API取得物：各ID detailのenabled/statusとschedule history、全run一覧のrun ID/scheduled/start/end/status/result、各run delivery detailのreceipt ID/宛先/accepted-rejected event、settings audit actor/time/before-after、宛先event auditの同一idempotency/business key。新規作成・再有効化・改名・変更・手動実行・再送はしていない。

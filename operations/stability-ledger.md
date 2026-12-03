@@ -1669,3 +1669,20 @@ HQ/部門/BuildのGit文書を実読したが、既存7 jobの運用画面/API�
 | 7日連続安定 | 未認定 |
 
 閉じる情報源は既存7 job IDごとの管理画面/API detail・schedule・全run履歴・delivery receipt・settings audit・同一business/idempotency keyの宛先event audit。STOP/HOLD50維持、job操作なし。
+
+
+## 2026-12-04 JST — 巡回252（既存7件のread-only peek）
+
+観測時刻 02:48:26 JST。IDごとのautomation metadataを読み取り専用で再確認した。これは今日の部分記録であり、7日安定認定ではない。
+
+| Job ID | 当日発火・結果 | 重複 | 備考 |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | peekのlatest-run欄は12/03 runを表示（当日全履歴未照合）。latest completedは12/03 21:00:53 JST、run `ef94e423-0210-8323-8c6e-830414e1aa15` | 未確認 | enabled、毎日09/15/21。receipt unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | 12/04 02:09:49 scheduled、02:14:42にcompleted、run `375f432c-dffc-8326-95da-dd7d1cecc530` | 未確認 | enabled、毎時:09:49。receipt unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | peekで最新runは11/30 23:07:57 completed（当日全履歴未照合）、run `5159a553-8018-8332-a65a-06faa58a1a75` | 未確認 | disabled/finished。停止履歴未取得 |
+| `6b0613a89ce081918c5eafe9357893c6` | peekのlatest-run欄は12/03 runを表示（当日全履歴未照合）。latest completedは12/03 21:34:55 JST、run `e42b0ed3-5cc4-832c-9a7a-eba7f5c23c00` | 未確認 | enabled、毎日09:30/15:30/21:30。receipt unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | peekのlatest-run欄は12/03 runを表示（当日全履歴未照合）。latest completedは12/03 08:04:05 JST、run `83e1c0da-3b30-8323-96d5-9457fea27f4b` | 未確認 | enabled、毎日08:00。receipt unknown |
+| `6b05ba93e590819189c44d2e0b766710` | peekのlatest-run欄は12/03 runを表示（当日全履歴未照合）。latest completedは12/03 20:57:31 JST、run `2f77fa2d-afb8-8331-957c-673c935fb082` | 未確認 | enabled、毎日09/15/21。scheduled 21:00より先に開始、理由不明。receipt unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | 12/04 02:45 scheduled、02:48:06に開始、観測時点in_progress。run `9f613ac5-04d8-8321-b499-709a1f727c00` | 未確認 | enabled、毎時:45。current run result/receipt unknown |
+
+「当日全履歴未照合」はpeek時点のlatest-run欄が示す範囲を超えて発火の有無を断定しないという意味であり、配送なしやlog欠落の不存在を保証しない。run結果内容を開いておらず、`delivery_status=unknown`。独立重複照合なし。復旧eventは観測なし（未取得）。今日の実測証跡はこのmetadata snapshotのみ。閉じるには各jobの管理詳細・run履歴、delivery receipt、settings audit、宛先側accepted/rejected eventと同一business/idempotency keyの監査記録が必要。過去日の後埋め・未来日の先埋めなし。7日連続安定は未認定。STOP/HOLD50維持、job操作なし。

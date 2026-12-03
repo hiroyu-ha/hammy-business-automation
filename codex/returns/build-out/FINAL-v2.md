@@ -5290,3 +5290,16 @@ P210訂正原典、現owner/claimと業務原票、事業51–100元レーン本
 
 
 P251実読後・コミット前の`ls-remote`でHQ `e089580ecee8b37279c644ba7192eef6ecc0c85b`→`41fd3de65977160ba73f94bd5a7321c7032d2052`、B1 `95f3f147de339c8496f28c7c00c2455dd56ea526`→`88b89c608fe9c25aa29f03017b2e770e3b2ff245`、B16 `ed7e0b313a4c681ebc937fda36e797539dd27511`→`d2792f374ef74ebf29a870255e5d6b4916222fb7`、商業 `cc7a19371f8d61861c89ceaedd6185dbc2021947`→`12471a5bffb996eab432ed9451d5de1a090657c9`、CORE `e921cc2c59dd1bd546e54c99bcfd877528043c8a`→`c3385500e0e5985a0ef7d6fc0dd05cd576cc8b44`をSHA-onlyで確認。これら後測定tipは未fetch・本文/path/blob未読、今回cutoff外・未検証・未集約。B51代替P277とBuild/clarify/featは不変。詳細は`patrol-251.md`。
+
+
+## 巡回252 集約（2026-12-04 JST）
+
+P251 Build `1a74274a6eb6a4ced10d74f4f04bea0c5cbff474` は開始時`git ls-remote`と一致。P251後測定SHA-onlyだったHQ P259 `41fd3de65977160ba73f94bd5a7321c7032d2052`、B1 P267 `88b89c608fe9c25aa29f03017b2e770e3b2ff245`、B16 P263 `d2792f374ef74ebf29a870255e5d6b4916222fb7`、商業P267 `12471a5bffb996eab432ed9451d5de1a090657c9`、CORE P271 `c3385500e0e5985a0ef7d6fc0dd05cd576cc8b44`を別cutoffで本文/path/blob照合した。依頼指定のHQ P260 `efc67654559247d178592312ce53a0b79a2af1b6`、B16 P264 `6e0abb9e7d409e3fc44b5fd2ab1588c3070d5e09`、B51代替P278 `8ecca3c6fc5e605eb71788a1587d329b2e82cb06`、商業P268 `47a911f0ed7b74048dbed8a9316994d30cffed23`、CORE P271 `c3385500e0e5985a0ef7d6fc0dd05cd576cc8b44`も実読。対象commit/path/blob、各返却の主張範囲と未取得、post-read SHA-only、P210/clarify/Windows/commercial/jobsの証跡範囲は[`patrol-252.md`](patrol-252.md)。
+
+事業1–15 P268のref SHA `ff1284f3b05c6aff9de6e1fce1e265879c121eae`は開始時に観測したが、依頼時点で進行中・未着とされたため本文を読まず、完了・検証済み扱いにしない。読了後にHQ `4086f8b2467bcd59b2e669a9c2d8be1531eeb78f`、B51代替 `d981511f16b40feadbf58ed1e26b9e1d18db1dd2`、CORE `23e028f721710f7a308c11c862b3c6ffd579f1d6`へ前進したrefはSHA-only、未読・未検証として残す。
+
+P210 cutoff表は訂正要・未解消、訂正原典なし。clarify項目4の公開文書矛盾は未解消。Windows原票11群とCMD1020 ACKは未取得、`BLOCKED`維持。既存7 automationはread-only peekで6 active/1 finished-disabled、最新run metadataを確認したがdelivery unknownのまま。receipt・settings audit・独立重複照合は未取得。商業tracker正規所在・最新照合日も未取得。7日安定未認定。
+
+現行feat本体 `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`の判定へ提案を同期して据置き、変更0・PASS格上げ0。本体checklist、job/設定、STOP/HOLD50に変更なし。対外送信なし。
+
+やりのこし：P210訂正原典、clarify訂正と対象private inventory、Windows原票11群/CMD1020 ACK、job receipt/audit/独立重複照合、commercial tracker最新照合日、current owner/claimと個別原票、7日安定、B1 P268本文、HQ261/B51 P279/CORE後測定refの本文照合。閉じる情報源・必要な行為者は[`patrol-252.md`](patrol-252.md)に記載。
