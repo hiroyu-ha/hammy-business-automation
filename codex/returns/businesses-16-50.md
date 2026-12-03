@@ -6233,3 +6233,56 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品・本番書込み�
 - B20の本番writer/append audit・receipt、B35/B44の受付I/O・receipt、B41/B45のdecision/notice/transfer証跡取得。B41/B45の状態は原票が揃うまで未判定。
 - P210訂正原典、clarify項目4の訂正根拠/private branch inventory、B04/B06現行原票の取得。
 - 今回ジョブ管理面の観測なし。receipt・宛先側結果・重複確認・7日連続安定証跡は未取得・未認定。
+
+## 巡回247 — HQ P243・Build P235照合とP246のcutoff（2026-12-03 JST）
+
+### 前回完了先端の照合
+
+開始時`git ls-remote`で`codex/businesses-16-50-return`は`b984cc82023a2c55eb8152f71beb4417c0529d3e`。本部提示の巡回246完了SHAと一致した。対象pathは`codex/returns/businesses-16-50.md`、P246時点のblobは`82009866ae763a756e7178a1556a573b2a61daaa`。開始時のGit identityは`LPアトリエハマ <lpatorieham@gmail.com>`、直近commitのauthorも同一だった。
+
+### 開始時ref・読了cutoff
+
+| branch | 開始時`ls-remote`先端 | 読了・確認範囲 |
+|---|---|---|
+| B16 | `b984cc82023a2c55eb8152f71beb4417c0529d3e` | P246完了先端と一致。上記path/blobを確認 |
+| HQ | `22788b8ad03cd839f7890e82bc432a9e355ba9cb` | 巡回243独立検証commit `3bf2df9893c25781bae9a80013d1b7665585629b` と後続ref注記を読了。検証本文path `codex/returns/hq.md`、blob `4ce4a626125ffdc53d5ef302f97269ed043f2e44` |
+| Build | `e7e72b2df2544dfd29a5b617fe5c1d87519e0a87` | 巡回235集約 `fdfa6f91b619c9a65c314560dce0af41fc185ecf` とその後続訂正tipを読了。tipの`codex/returns/build-out/FINAL-v2.md` blob `90d378059b126394136506d854ed63133770fe6f` |
+| feat | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 先端測定のみ。判定・checklistは変更していない |
+
+その他の関係refも開始時に測定したが、今回のHQ/Build cutoff照合に使ったのは上記3返却先とfeatである。測定したrefの実読と業務原票の取得は区別する。
+
+### HQ P243の検証範囲とP246
+
+HQ巡回243の検証本文と後続ref注記を区別して読んだ。検証本文はB16 P245（commit `0d661a027a2fe6a81025bde4417c2f5a40c83950`、return blob `92c0d007d4969a00fdc4bb5f2418456e65562fce`）をGit文書/path/blobの範囲で照合している。後続のref注記はB16 P246 `b984cc82023a2c55eb8152f71beb4417c0529d3e`をSHA参照として記録しているが、P246本文を照合した検証ではない。よってP246はHQ P243の独立検証cutoff外で、未検証として扱う。これらはGit文書参照の確認であり、業務原票・current row/key・現owner/claim・receiptの独立確認ではない。
+
+### Build P235集約と後続訂正
+
+Build P235の実集約commitは`fdfa6f91b619c9a65c314560dce0af41fc185ecf`（parent P234 `87f9df4fa23d21818f8fbbb3402e3e92baf6fed9`）。同commitの`FINAL-v2.md` cutoff表はB16 P245を収載対象とし、P246は含まない。したがってP246の次回Build集約への収載確認は未了。
+
+開始時Build tip `e7e72b2df2544dfd29a5b617fe5c1d87519e0a87`はP235集約commitの子で、`FINAL-v2.md`とregistryの商業blob参照を訂正した後続commitだった。訂正差分を実読したがB16 P245/P246 cutoffを進める変更ではない。最新tipのFINAL-v2 blob `90d378059b126394136506d854ed63133770fe6f`でも、P235 cutoff後のB16 P246は収載されていない。Build文書の集約表記は部門返却の文書統合を示すもので、業務原票や実owner/claimを独立検証した証跡とは扱わない。
+
+### P210 cutoff不一致の今回処置
+
+Build P235 FINAL-v2ではP210は引き続き「訂正要・未解消」。今回読了したHQ P243本文・後続注記、Build P235集約・後続訂正のいずれにも、訂正commitまたは不一致を解く独立時刻付き権威原典は確認できなかった。処置は「未解消を維持」。訂正・時点差の認定、表・判定の変更は行っていない。
+
+### 業務原票・owner/claimの取得状況
+
+今回のGit文書読了で現行業務原票は新たに得られていない。35事業のcurrent row/key、確認日、receipt、実名custodian/owner/claimは未取得。特別5件についても現況は変わらず、必要な一次資料と正規保管者の役割はP246の表に示したとおりで、実名owner/claimを特定したものではない。
+
+- **B20:** production sheetのcurrent row/key、writer identity/権限、時刻付きappend event・audit log・receiptをproduction sheet custodianとwriter/API監査管理者の既存read-only exportから同一keyで照合する。現行本番証跡・claimは未取得。匿名QA v76は本番writer証拠にしない。
+- **B35/B44:** 受付request/responseとI/O、receipt ID/時刻、current key、claim registerを受付system custodian・receipt管理者・owner register管理者の既存記録からread-only取得する。未取得。
+- **B41/B45:** 決定・決裁参照、通知receipt、移管元/先の受領証跡、current key/claimを各記録custodianからread-only取得する。未取得のため終了/脱落/継続の状態は未判定。
+- **全35事業:** 各canonical record custodianとowner register管理者の承認済read-only exportから、current row/key・状態・原票確認時刻・next action・receipt・owner/claimを同一事業keyで照合する。いずれも個別原票・実名custodian/claimは未取得。
+
+これらの持ち主は役割名であり、実名の特定や連絡先への照会を意味しない。本巡回でDrive・業務システム・job管理画面の新規照会/peekはしていない。顧客情報を返却へ転載していない。
+
+### 判定・境界・やりのこしたこと
+
+P246のHQ検証cutoffは未到達、Build P235の収載cutoffも未到達。P210不一致は未解消のまま。STOP・HOLD50維持、判定変更・PASS格上げなし。対外送信・応募・投稿・納品・本番書込みなし。モデル・設定・ジョブの変更なし。
+
+- P246本文を対象としたHQ独立検証の到着・実読と、検証cutoffの確認。
+- B16 P246の次回Build集約への収載確認（本文/path/blob/cutoffの照合）。
+- 35事業の現行row/key・原票確認日・receipt・実名custodian/owner/claimの取得と同一key照合。
+- B20本番writer/append audit/receipt、B35/B44受付I/O/receipt、B41/B45決定・通知・移管証跡の取得。未取得のためB41/B45状態は未判定。
+- P210 cutoff訂正commitまたは独立時刻付き権威原典の取得。P210は訂正要・未解消。
+- P246既記載のclarify項目4/private branch inventory、B04/B06現行原票等も未取得のまま。
