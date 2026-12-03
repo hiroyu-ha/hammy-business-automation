@@ -68,3 +68,13 @@ HQ P271、事業1–15 P278、事業16–50 P276は、開始時に該当先端�
 | CORE P287 | `eebfe2810f557b798affb65d813e959e2060a0b6` / `4aa46383fb26ec3167fbb893e13bf3dc94a172b9` | `codex/returns/core.md` `ce5c1383c5464bc9b17baed66948ff4107e3c290` | 47行の追加を実読。P286本文確認を繰り返し、Windows原票群1–11、CMD1020原本/issuer ACK/receipt/receiver照合、manifest未取得。CMD1020 `BLOCKED`維持。P210原典、owner/claim、7 job証跡・7日安定も未取得。 |
 
 再測定で確認したBuildは本記録の初回集約commit `5f52fbbb5304d927199f36c1b535c2290152970c`。同時点の最新部門tipはB51代替P296 `71057fecbd0e0f8cd35f8511d7f519b8e2645a75`、CORE P287 `eebfe2810f557b798affb65d813e959e2060a0b6`。今回の追加実読差分でも、STOP/HOLD50、CMD1020 BLOCKED、判定据置き、job/外部操作なしを維持する。
+
+## さらに後着した商業P280（別cutoff）
+
+再測定後に商業refがP279から前進したため、取得して3文書の追記を実読した。これはP279より後の別cutoffである。
+
+| commit / parent | path — blob SHA | 実読結果 |
+|---|---|---|
+| `53cd1a6ff486bfc3e12d0a2512ad3043cecbac77` / `fea52db5179c10aad69ec189e06f5ef7fa846ba1` | `codex/returns/commercial-execution.md` `533e606ad17207a60ccedc04221cf51eafeb3a8a`; `codex/returns/commercial-owner-handoff.md` `dfcc243b27645a13b9555be58f758b6755cd1ba0`; `divisions/commercial-execution.md` `0d0e817f1b9962d3e37f8e940178452367583193` | P280追記を各文書で実読。P279/Build P261/HQ P270とのcutoff差を明示。正規tracker registry/schema/ACL、custodian、assignment/accepted claim、公式最新照合日のauditは未取得。P210・HQ参照差は未解消。照会送信なし。 |
+
+このcutoffを読んだ後の再測定でBuildは初回集約`5f52fbbb5304d927199f36c1b535c2290152970c`、B51代替P296 `71057fecbd0e0f8cd35f8511d7f519b8e2645a75`、CORE P287 `eebfe2810f557b798affb65d813e959e2060a0b6`、商業P280 `53cd1a6ff486bfc3e12d0a2512ad3043cecbac77`。他の参照値は本追加測定で変更なし。後続前進は本文未読として次cutoffへ分ける。

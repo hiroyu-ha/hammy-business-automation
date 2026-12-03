@@ -5391,3 +5391,5 @@ Checklist proposalをfeat本体 `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / blo
 **やりのこしたことは？** P210訂正原典、clarify訂正/private inventory、現owner/claimと業務原票、B51通常名元レーン、Windows11群/CMD1020証跡、7 job receipt/settings audit/独立重複照合、商業tracker正規所在と最新照合日、7日連続安定、未着のHQ P271・事業1–15 P278・事業16–50 P276の本文照合、部門タスク画面の実状態確認。
 
 初回push後の追加ref測定で事業51–100代替P296 `71057fecbd0e0f8cd35f8511d7f519b8e2645a75`（blob `8280fb9071e7338e6b0a2ff9d990bf4b39f06b5a`）とCORE P287 `eebfe2810f557b798affb65d813e959e2060a0b6`（`core.md` blob `ce5c1383c5464bc9b17baed66948ff4107e3c290`）も到着していたため、別cutoffで本文を実読した。P296も業務原票・owner/claim等を取得しておらず、CORE P287もWindows原票11群とCMD1020証跡未取得・BLOCKED維持。追加記録は[巡回262](patrol-262.md)に記載。
+
+さらに後着した商業P280 `53cd1a6ff486bfc3e12d0a2512ad3043cecbac77`を、execution blob `533e606ad17207a60ccedc04221cf51eafeb3a8a`、owner-handoff blob `dfcc243b27645a13b9555be58f758b6755cd1ba0`、division blob `0d0e817f1b9962d3e37f8e940178452367583193`まで別cutoffで実読した。正規tracker・custodian/ACL・assignment/claim・公式最新照合日は未取得のまま。記録は[巡回262](patrol-262.md)。

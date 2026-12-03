@@ -3272,3 +3272,7 @@ P210訂正要・未解消、clarify項目4未解消、判定変更0/PASS格上�
 | CORE P287 | `eebfe2810f557b798affb65d813e959e2060a0b6` / `4aa46383fb26ec3167fbb893e13bf3dc94a172b9` | `codex/returns/core.md` `ce5c1383c5464bc9b17baed66948ff4107e3c290` | P287追加本文を実読。Windows原票11群、CMD1020 issuer/receiver証跡未取得、BLOCKED維持。 |
 
 この追加cutoffの後の測定で確認したBuild tipは初回P262集約`5f52fbbb5304d927199f36c1b535c2290152970c`。部門返却はHQ P270 `1bc03e122758390067ae807cb599b201eb1e98c9`、B1 P277 `5280cb4676de022bef28f0102bf225b9ef51f42e`、B16 P275 `f12d8f09075173e65f0b8c2937c522db591e7e7f`、B51代替P296 `71057fecbd0e0f8cd35f8511d7f519b8e2645a75`、商業P279 `fea52db5179c10aad69ec189e06f5ef7fa846ba1`、CORE P287 `eebfe2810f557b798affb65d813e959e2060a0b6`。後着後に追加前進があれば、本文未読・未検証として次cutoffに分ける。
+
+### 巡回262 後着商業P280
+
+初回集約・その後着追記の後に商業refがP280へ前進したため、同cutoffをfetchして3文書を実読した。commit `53cd1a6ff486bfc3e12d0a2512ad3043cecbac77` / parent `fea52db5179c10aad69ec189e06f5ef7fa846ba1`。`codex/returns/commercial-execution.md` blob `533e606ad17207a60ccedc04221cf51eafeb3a8a`、`codex/returns/commercial-owner-handoff.md` blob `dfcc243b27645a13b9555be58f758b6755cd1ba0`、`divisions/commercial-execution.md` blob `0d0e817f1b9962d3e37f8e940178452367583193`。tracker正規所在/custodian/ACL、assignment/accepted claim、公式最新照合日は未取得。P210とHQ P266/P267参照差は未解消。詳細は[patrol-262.md](../returns/build-out/patrol-262.md)。

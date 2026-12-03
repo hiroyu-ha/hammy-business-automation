@@ -1125,3 +1125,5 @@ P251後測定のHQ/B1/B16/商業/CORE前進refはSHA-onlyで未読のため、�
 出典・未取得の詳細は[巡回262記録](patrol-262.md)と[登録簿](../../sessions/registry.md)。P210 cutoff表とclarify項目4は未解消。current owner/claim、事業51–100元lane、Windows原票11群/CMD1020 ACK、既存7 jobのreceipt/設定監査/独立重複照合、商業tracker最新照合日、7日安定は未取得・未認定。後着資料は別cutoffで記録し、開始時未着 refを遡及して読了扱いにしない。
 
 巡回262の初回push後に到着した事業51–100代替P296 `71057fecbd0e0f8cd35f8511d7f519b8e2645a75`（blob `8280fb9071e7338e6b0a2ff9d990bf4b39f06b5a`）およびCORE P287 `eebfe2810f557b798affb65d813e959e2060a0b6`（blob `ce5c1383c5464bc9b17baed66948ff4107e3c290`）を追加cutoffで実読した。いずれも業務原票・受入証跡を含まず、判定を動かす根拠は確認されなかったため、提案は引き続き本体判定に同期据置き、変更0/PASS格上げ0。本体checklistは未編集。
+
+さらに後着の商業P280 `53cd1a6ff486bfc3e12d0a2512ad3043cecbac77`に含まれる3文書（execution `533e606ad17207a60ccedc04221cf51eafeb3a8a`、owner-handoff `dfcc243b27645a13b9555be58f758b6755cd1ba0`、division `0d0e817f1b9962d3e37f8e940178452367583193`）を追加cutoffで実読した。正規trackerや業務原票を取得した証拠はなく、20判定の同期据置きは変更なし・PASS格上げなし。本体checklist未編集。
