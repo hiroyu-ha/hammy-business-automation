@@ -5060,7 +5060,7 @@ Build P222 `36d1bb0b5bad84760a41c2393828510a3de2b963`はBuild P223の親で、P2
 
 ### 状態・未解消事項
 
-- HQ225は開始時refに未着・未読。Build223は開始時refに到着済みであり、CORE P236をその後着節で記録している。HQ224の検証cutoffはP235のままなので、P236はHQ検証済みではない。
+- HQ225は開始cutoffでは未着だったが、作業中後着し実読済み。HQ225はCORE P236をSHA-only扱いで、P236本文を検証していない。Build223は開始時refに到着済みで、CORE P236を後着節に記録している。
 - Windows原票11群、現custodian実名、現在のsource locator、アクセス権、private取得承認は未取得。CMD1020の発行・拒否・ACK・全保存先検索・解除権限者の判断原典も未取得。`BLOCKED`維持。
 - P210 cutoff表の訂正commitまたは独立した時刻付き原典は未取得。訂正要・未解消。
 - 既存7 jobの全run履歴、receipt、設定監査、recipient-side受領/適用/拒否、独立重複照合、7日連続安定証跡は未取得。今回jobを照会・変更していない。
@@ -5069,12 +5069,12 @@ STOP・HOLD50維持。既存の未送信キューには触れず、表示・編�
 
 ### やりのこしたことは？
 
-- HQ225が公開されたら本文を読み、CORE P236の検証cutoffを確認する。
+- 次のHQ検証が公開されたらCORE P236本文が検証対象・実読範囲に入ったか確認する。
 - Windows原票11群を、実担当者・権限・承認済みprivate経路を確認したうえで受領し、群別hash/時刻/run-cycle/execution ID照合を行う。
 - CMD1020の原本またはattestation、拒否・ACK・保存先検索・解除根拠を取得するまでBLOCKEDを維持する。
 - 既存7 jobの全履歴・receipt・設定監査・宛先側照合・独立重複確認・7日安定証跡を権威sourceからread-onlyで確認する。
 - P210 cutoff表の訂正原典を取得して不一致を解消する。
-- HQ224はCORE P236より前のcutoff。Build223はP236の別cutoff後着記録があるため、次回は両者の検証/集約範囲を個別に照合する。
+- HQ224はCORE P235まで、後着HQ225はCORE P236をSHA-only、Build223はCORE P236本文を後着節で参照。次回も各cutoffと確認深度を分けて照合する。
 
 ### 作業中後着のHQ P225検証（別cutoff）
 
