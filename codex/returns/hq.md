@@ -5604,3 +5604,7 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 - 商業の正式tracker/custodian、実担当claim、公式最新照合日の原票を取得して照合する。
 - P210 cutoff表の訂正commitまたは独立した時刻付き原典を取得し、不一致の訂正要否を確定する。
 - clarify項目4の矛盾は今回のref-only測定で訂正されていないと確認した範囲に限る。新たな原典調査・訂正判定は未実施。
+
+### push直前の後着ref（巡回237の実読cutoff後・SHA-only）
+
+push直前の再`ls-remote`で事業1–15 `33bcd02db1c42bbee007cd85a1d28fd6e1d17bea`、事業16–50 `44946659476617d431bdc42681403fec54da9aa8`、CORE `0290f2d8fd075cdb9d06731ba4b7e28b8972e375`への前進を観測した。いずれも巡回237で実読した各tipより後で、今回は本文/path/blob/巡回番号/完了状態を確認していないため未読・未検証として区別する。Build `3567e863480a77e36f5b47400601a21386ecfa9d`、B51代替`0e1ac9598ea4d594647a7d2aa6a746ac8d34bcf0`、商業`ba150b87af89a35f0a95d370e17f3f0a8e8ef164`はpush直前測定で不変。HQはpush直前`a2929da2233efc388dfb9c19cce780c42032b2d7`。
