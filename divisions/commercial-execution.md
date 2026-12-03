@@ -2153,3 +2153,19 @@ CORE P278 `addcf4ca4d7b2bfff23d28915b36e3da8b6dec77` / parent P277、`codex/retu
 代替P288 `ae2bbd9b83d2ba1e8f69dd5f51d2703f34dc391f` / parent P287、`codex/returns/businesses-51-100-patrol288.md` blob `f51308ebcde4b542ebe54abae0faf720c6ac485b`を実読した。元lane・業務原票・owner/claim・QA/受入は未取得、P210不一致は訂正要・未解消。代替laneはこれらの原票の代替にならない。
 
 **やりのこしたことは？** tracker・claim・date/audit原票とP210原典の取得・本部照合、商業P273の後続HQ/Build cutoff確認、B1/B16/CORE/B51の次cutoff確認、B51元laneとネイティブ完了状態の確認。
+### 巡回275 継続照合記録（2026-12-04 JST）
+
+開始時の自部門先端 `7640db351ca63d1945de846dbba47ad8a0379944` は巡回274完了SHAと一致。開始時 `git ls-remote` の値からfetchし、Git返却本文・path・blobを照合した。
+
+- HQ P266 `1666a6df017bde1b3dec499839141f1056876f1f`、`codex/returns/hq.md` blob `abc91f9f963401d8a87659f5dc84926f1751f750`：商業P274の3文書を参照したGit記録を確認。業務tracker原票の取得ではない。
+- Build P257 aggregate `bc2330958d7968f12fd620502761adf4e853fb1c`、`codex/returns/build-out/patrol-257.md` blob `7bfa9c2c9033be3d3fae5ad22f42d7ee48f097bc`：source cutoffは商業P273まで。P257後cutoff記録 `81e8a0ce61df4ecf659abee521127f35782d335a`、同path blob `b43a8369d31649a1fd7ac5d692c22923143d30a1` では商業P274はSHA-only。よってP274本文のBuild収載は未確認。
+- 商業P274の `codex/returns/commercial-execution.md` blob `e7a693ab22d387bb50fd0e11cbf03c59b59de549`、`codex/returns/commercial-owner-handoff.md` blob `4187b275275512b62e89fb1f6303764a8bbff629`、このファイルの当時blob `9d6e0f4201a81d6578d47c5475559f1133b3af98` を確認。
+- 後続の他部門文書としてB1 P275、B16 P271、B51代替P290、CORE P280のGit本文を確認した。本文/path/blobは上記返却ファイルに記載。代替laneは元laneを代替しない。これらから商業の正規tracker原票は取得されていない。
+
+正規tracker/custodian/ACL、実担当者の有効なassignment/claim、公式照合日fieldとlatest completed audit eventは未取得のまま。追跡表の最新照合日は未取得で、推測値を置いていない。P210 cutoff不一致は訂正要・未解消（訂正commitまたは同条件の独立時点差原典なし）。照会文は送信していない。
+
+次に閉じるため必要なもの：tracker registry/schemaとACL（tracker custodian/管理者のread-only記録）、assignment/受諾claimの有効期間と履歴（owner register管理者）、公式日付field定義と同scope最新completed audit event（監査管理者）、P210の訂正commitまたはscope/ref/timezone/測定時刻の揃う原時点記録（作表者/HQ記録管理者）。
+
+STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。モデル・設定変更なし。
+
+**やりのこしたことは？** tracker/custodian/ACL・assignment/claim・公式最新照合日/auditの原票取得と本部照合、P210訂正原典の取得と処置確定、Build後続集約で商業P274の本文/path/blob収載確認。

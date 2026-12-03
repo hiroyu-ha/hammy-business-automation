@@ -2816,3 +2816,20 @@ P210 cutoff不一致は訂正commit・同条件の独立時点原典がなく未
 代替P288 `ae2bbd9b83d2ba1e8f69dd5f51d2703f34dc391f` / parent P287 `a35168a4fe6a509aec048c482e51200fd76a2689`、`codex/returns/businesses-51-100-patrol288.md` blob `f51308ebcde4b542ebe54abae0faf720c6ac485b`を実読した。P288はHQ P265/Build P256/B1 P274の文書cutoffを記録し、元laneと事業原票・owner/claim・QA/受入は未取得、P210は訂正要・未解消とする。代替lane文書は追跡表原票の証拠を補わない。
 
 **やりのこしたことは？** tracker等の権威原票とP210訂正原典の取得・本部照合、商業P273の後続HQ/Build cutoff確認、B1/B16/CORE/B51代替の後続収載、B51元laneとネイティブ完了状態の確認。
+### 巡回275 — 継続照合（2026-12-04 JST）
+
+開始時 `git ls-remote --heads origin` の自部門先端 `7640db351ca63d1945de846dbba47ad8a0379944` は巡回274完了SHAと一致。identityは `LPアトリエハマ <lpatorieham@gmail.com>`。開始時の前任返却3文書を読んだうえで、関係cutoffを別々に確認した。
+
+| 対象 | commit / path — blob | cutoff上の確認 |
+|---|---|---|
+| HQ P266 | `1666a6df017bde1b3dec499839141f1056876f1f`; `codex/returns/hq.md` — `abc91f9f963401d8a87659f5dc84926f1751f750` | HQ文書が商業P274の3文書を参照する記録を照合。これはGit文書の検証で、tracker原票の確認ではない。 |
+| Build P257集約 | `bc2330958d7968f12fd620502761adf4e853fb1c`; `codex/returns/build-out/patrol-257.md` — `7bfa9c2c9033be3d3fae5ad22f42d7ee48f097bc` | 商業P273までがsource cutoff。P274は含まれない。 |
+| Build post-cutoff記録 | `81e8a0ce61df4ecf659abee521127f35782d335a`; 同path — `b43a8369d31649a1fd7ac5d692c22923143d30a1` | P274 SHA-only後着記録。P274本文の集約収載を意味しない。 |
+| 商業P274 3文書 | `7640db351ca63d1945de846dbba47ad8a0379944`; execution `e7a693ab22d387bb50fd0e11cbf03c59b59de549`、handoff `4187b275275512b62e89fb1f6303764a8bbff629`、division `9d6e0f4201a81d6578d47c5475559f1133b3af98` | 前任文書のpath/blobとrefを再確認。正規tracker/custodian、ACL、assignment/claim、公式日付field・audit原票は未取得。 |
+| 他部門の読了cutoff | B1 P275 `ed85d7b41a7d92adfcb1825f050b3bd8989bfe98` / `01f32fab1c2b19ca632e14d0a3a1eab4ce769972`; B16 P271 `7f1754fe1720930902603e79d7151d9f8a70ccc1` / `748a0d1a2827aa155091c7a44693a1d72bf6ca5b`; B51代替P290 `b66e31d23add80717e43cfdc6a7e76bb9f4b4b6c` / `0ef4cd965e10a79ca33833fc7775324687c61faf`; CORE P280 `43ae6547d8ab4db2700abf97fa65f567e5bc2cfe` / `a99f8d9f9f221b1e0ca4629b976061547ce0fa89` | Git返却文書を読了。いずれも商業trackerの原票を含む取得証拠ではない。B51は代替laneで元laneとは別。 |
+
+公式最新照合日、正規trackerの所在・custodian/ACL、担当者assignmentと受諾claim、公式日付field/latest completed audit eventは未取得。日付を推測・転記していない。P210は訂正要・未解消（訂正原典・同条件の時点差記録なし）。必要原票はtracker registry/schema・ACL、owner registerの有効期間/受諾履歴、date-field定義・最新完了audit record、P210作表者/HQ記録管理者の訂正commitまたは同条件の原時点record。照会文は送信していない。
+
+STOP・HOLD50維持、判定変更・PASS格上げなし、対外送信なし。
+
+**やりのこしたことは？** 上記の正規原票をread-onlyで取得して本部照合すること、P210不一致を原典で処置すること、Build後続cutoffでP274の本文/path/blob収載を確認すること。
