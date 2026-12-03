@@ -2336,3 +2336,43 @@ STOP・HOLD50維持。対外送信、応募、投稿、納品、定期jobの変�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。定期job変更・新規作成・再有効化なし。Git identityは依頼どおり `LPアトリエハマ <lpatorieham@gmail.com>` に設定した。
 
 **やりのこしたことは？** HQ202の到着後本文を実読すること。構築204の到着を再確認すること。1c00052…がP203完了成果かは画面完了報告が取れず未確定のため、画面・本文双方の証跡で確定すること。正規tracker/custodian、適用期間付き担当者、公式照合日原票を取得し本部照合すること。
+
+## 巡回211 — HQ202・構築204の実読とcutoff更新
+
+### 開始時の全branch測定とfetch
+
+開始時に`git ls-remote --heads origin`で全branchを実測し、そのrefをfetchした。接続エラーなし。開始時の全先端:
+
+| branch | SHA |
+|---|---|
+| `codex/build-out` | `2f45aae92df05550c5bc45033b8130f2e975c3a1` |
+| `codex/businesses-1-15-return` | `5c5ca43fdaa4095a6e8fbb0a6d12e985e526c799` |
+| `codex/businesses-16-50-return` | `30e1d2c7ddb991f28e8fb46b3df29b1fceb9fa9d` |
+| `codex/businesses-51-100-return` | `dce299512e2123d7c4f4984e27a35a41f6e1b505` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `codex/commercial-return` | `a8696dcb83fc4ffed40b57b9b493b29110013112` |
+| `codex/core-return` | `19085f63230b39028514dc5cd7feb1f036bafea4` |
+| `codex/hq-return` | `74e442a7dc7599c525a1793ebf63d89bab283855` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+
+Git identityは`LPアトリエハマ <lpatorieham@gmail.com>`。直近コミット`a8696dcb83fc4ffed40b57b9b493b29110013112`のauthor/committerも指定値と一致した。
+
+### HQ202・構築204本文
+
+- HQ202: `codex/hq-return@74e442a7dc7599c525a1793ebf63d89bab283855`、`codex/returns/hq.md` blob `e9dc0710e82dab0b66c32b72a6bbe4d74d81fc3e` の巡回202独立検証節を実読。HQ本文は自部門P209を実読対象とし、構築P203が開始時点で存在したこと、P203内部の商業cutoff P208よりP209が後続であることを区別している。これはGit文書・cutoffの検証で、業務trackerやowner/date原票の取得ではない。
+- 構築204: `codex/build-out@2f45aae92df05550c5bc45033b8130f2e975c3a1`、`codex/returns/build-out/FINAL-v2.md` blob `456769ce95335cb825ab2fe80bcb02d6f86725ab` の巡回204節を実読。本文は`1c00052f4b7b4a13c1c27d6f57ae9f27e3a86714`の差分とP203節、追記された5ファイルを照合し、同SHAをP203集約と特定した。Git本文上の出典同定は巡回210時点の保留から解消した。
+- ただし本部条件にある構築画面の完了報告は本環境で確認できていない（画面一覧に構築アプリ・開いた構築画面なし）。画面証跡を独立に読んだとは記録せず、`1c00052…`の画面状態/完了時刻は未取得のままとする。本文での出典同定と画面での完了証跡を混同しない。
+- HQ202の確認対象は自部門P209。構築204の確認対象も自部門P209で、同本文が記す内包P203集約の商業cutoffはP208。今回の自部門P210はどちらのcutoffにも含まれず、検証・集約済みとは扱わない。
+
+### 商業の未取得項目と境界
+
+正規tracker/custodianには責任・ACL台帳の根拠行、正式tracker登録(locator・tab/field/log)と閲覧ACLが必要。持ち主は責任/ACL台帳管理者・tracker登録管理者、取得経路は非公開read-onlyで台帳/登録/ACLを取得し本部が相互照合する。
+
+実担当者には対象scope・適用期間付きassignment、owner/claim欄と変更履歴が必要。持ち主は責任表管理者または原票で確認したcustodian、取得経路は対象行と履歴をread-onlyで受けてscope/期間/claimを本部照合する。
+
+公式最新照合日には正規trackerの日付fieldまたは照合log（field定義、日付値、timezone、記録時点）が必要。持ち主は確定trackerのfield/log閲覧権限者、取得経路は原票をread-onlyで提示し本部が定義・timezone・最新値を確認する。
+
+3項目はいずれも未取得。氏名・案件値・日付を推測していない。照会文は下書きのまま未送信。STOP/HOLD50維持、対外送信なし、判定変更・PASS格上げなし、job変更・新規作成・再有効化なし。
+
+**やりのこしたことは？** 構築画面のP203完了報告の取得とGit本文との照合、正規tracker/custodian・適用期間付き実担当者・公式最新照合日の各原票取得と本部照合。自部門P210以降を含む後続HQ検証・構築集約の到着確認も必要。

@@ -963,3 +963,11 @@ HQ199はDrive master参照・文書検索を記すが、正規row/key/locatorに
 - 正規tracker/custodian、実担当者、公式照合日は未取得。必要原票・役割・read-only経路を主返却/handoffに再記録。照会文は未送信。STOP/HOLD50維持、対外送信なし、判定/PASS変更なし、job変更なし。
 
 **やりのこしたことは？** HQ202/構築204の到着確認、1c00052…の構築画面完了証跡を得て本文cutoffと照合、3項目の原票を取得して本部照合。
+
+## 巡回211 — HQ202/構築204反映
+
+- `codex/hq-return@74e442a7dc7599c525a1793ebf63d89bab283855`（`codex/returns/hq.md` blob `e9dc0710e82dab0b66c32b72a6bbe4d74d81fc3e`）の巡回202節を実読。HQ文書は自部門P209を対象refとして記録しているが、tracker/owner/公式日付の業務原票を確認したものではない。P210はHQ202文書より後続。
+- `codex/build-out@2f45aae92df05550c5bc45033b8130f2e975c3a1`（FINAL-v2 blob `456769ce95335cb825ab2fe80bcb02d6f86725ab`）の巡回204節を実読。P204本文は自部門P209をcutoffに実読し、内包するP203集約の商業cutoffはP208と記録。Git本文が`1c00052…`をP203集約として差分・本文照合したことも確認。別途求められた構築画面の完了報告はこの環境で未確認のため、画面証跡は未取得と区別する。自部門P210はP204 cutoff後。
+- 正規tracker/custodianの台帳・登録・ACL、実担当のassignment/claim/履歴、公式最新照合日のfield/logはいずれも未取得。持ち主の役割とread-only取得経路は主返却・handoffに記録済み。照会文未送信、STOP/HOLD50維持、対外送信・判定変更なし。
+
+**やりのこしたことは？** 構築画面完了証跡、tracker・実担当・公式照合日の原票を得て本部照合すること。次回、P209/P210以降に対応する検証・集約cutoffも確認すること。
