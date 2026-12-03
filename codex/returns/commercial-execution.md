@@ -4458,3 +4458,22 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 - P210のcutoff欄と実読表のどちらが正しいかを確定する訂正commit、またはscope・時刻付き権威原典の取得とHQ照合。
 - 正規tracker/custodian・ACL、実assignment/claim履歴、公式日付field定義と最新確定audit eventの原票取得と本部照合。
 - HQ P244/Build P236 cutoff以後の部門返却収載状況を次回集約で確認。未読の他部門本文は今回対象外。
+## 巡回255 — HQ245/Build237 cutoffと未取得原票の更新
+
+開始時`git ls-remote`でcommercial `e65bf25b5a14da60a38eb538c4427d3619e27f01`を実測し巡回254完了SHAと一致。関係refはHQ `8fee2f1fece30e09ffdd13a961f7260320afb833`、Build `d76b8153e739554169ca007d436b9ec8a52fdd00`、B1–15 `caf325c33c702d0e1bf4d4e8ec526ab70cd3a997`、B16–50 `3e42889bfdadb412cddd313617bd032bb3423534`、B51–100代替 `a20705de713b071c456f2716ad66aa88c5a4c38d`、CORE `3d68dcf3f0781ae8d74e861233085d62fb5992c6`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。実測後にfetch。
+
+HQ245 verification commit `20935dd141b58e6ffe6a5f3d096a68faf39efcb8`（parent HQ244 `5e7e269b82c4c2ab517b39858b99e4e6db099ef2`、`codex/returns/hq.md` blob `de9e53a5f8e1bdba070d3f5668f5d0dd0a5c1043`）を実読。開始時のHQ tip `8fee2f1fece30e09ffdd13a961f7260320afb833`はP245検証後のBuild P237 ref注記で、同path tip blob `3bcca1cbd19a85e6aad38b77789350d8fb5f196f`。指示ではHQ245実行中・未着の見込みだったが、実測refの履歴にP245本文が既に存在したため未着扱いにはしない。HQ245はHQ244とBuild P236、商業P253を文書cutoffとして照合。今回の商業P254はHQ245 cutoff後であり、検証済みとは扱わない。
+
+Build P237集約commit `d76b8153e739554169ca007d436b9ec8a52fdd00`（parent P236 `402344be96b05b669d41a213749b10d052ec8c32`）のFINAL-v2 blob `14b852cd5b9822536d9d6e33dcd3c55d76e9212b`を実読。cutoffはHQ P244、商業P253等。P237はP236内のP210不一致を未解消として継続記録し、本体判定据置・PASS格上げなし。Build文書への収載は実務原票・owner/claim・receiptの独立検証ではない。商業P254はBuild P237 cutoff後。
+
+P210処置は引き続き**訂正要・未解消**。不一致の具体的内容と根拠blob（FINAL-v2 P210 `6d0e9914177a19619afd2c2c1f7c7d544a12f51d`、registry `b1dcd616749e04aece9b7f9348a9ddb5a618348b`）は巡回254節のとおり。HQ245/Build237にも訂正commitまたは正当な時点差を示すscope・時刻付き権威原典はなく、新たな解消証跡は得ていない。表・判定を変更しない。
+
+正規tracker/custodian、実担当者のassignment/claim、公式照合日field/latest確定audit eventは未取得のまま。本巡回で新しいDrive原票、権限記録、担当者回答は得ていない。候補Sheet検索の記録は原票の代わりにならない。必要原票・持ち主の役割・承認済みread-only経路・本部照合点はhandoff巡回254表を継承する。問い合わせ文は送信していない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル・設定・job変更なし。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian・ACL、実assignment/claim、公式date fieldと最新確定audit eventの原票を取得し本部照合する。
+- P210表の不一致を解く訂正commitまたはscope・時刻付き権威原典を取得し、HQ照合で訂正要否を確定する。
+- HQ245/Build237 cutoff後の商業P254収載を次の集約・検証で確認する。他部門refは本巡回ではSHAのみで本文未読。

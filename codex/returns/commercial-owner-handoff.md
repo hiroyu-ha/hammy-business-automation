@@ -2289,3 +2289,30 @@ STOP・HOLD50維持。対外送信なし。判定変更/PASS格上げなし。�
 
 - tracker登録/custodian/ACL、現assignment/claim、公式date fieldと最新eventの原票を各管理役割から承認済みread-onlyで取得し、本部照合する。
 - P210のcutoff表不一致を解く訂正commitまたは権威ある時点履歴を取得し、HQが訂正要否を確定する。
+## 巡回255 — owner/tracker/date原票の状況とHQ/Build cutoff
+
+開始時commercial先端`e65bf25b5a14da60a38eb538c4427d3619e27f01`はP254完了SHAと一致。HQ P245本文commit `20935dd141b58e6ffe6a5f3d096a68faf39efcb8`（`codex/returns/hq.md` blob `de9e53a5f8e1bdba070d3f5668f5d0dd0a5c1043`）を実読。現在のHQ tip `8fee2f1fece30e09ffdd13a961f7260320afb833`はその後のBuild237 ref注記。指示時点の未着見込みと異なり、実測refの祖先にP245本文があったため到着済み・実読として扱う。HQ P245 cutoffは商業P253、P254は後続。
+
+Build P237 `d76b8153e739554169ca007d436b9ec8a52fdd00` / FINAL-v2 blob `14b852cd5b9822536d9d6e33dcd3c55d76e9212b`を実読。P237 cutoffはHQ P244・商業P253等。P210未解消を継続し、P254はBuild P237後。
+
+### P210 cutoff不一致の処置
+
+**訂正要・未解消。** 既知の食い違いは、FINAL-v2 P210 blob `6d0e9914177a19619afd2c2c1f7c7d544a12f51d`の開始cutoff欄（B1/B16 P214、B51代替/商業/CORE P216）と、同文書の「部門返却の実読」表（B1/B16/B51 P212、商業/CORE P214）の不一致。registry blob `b1dcd616749e04aece9b7f9348a9ddb5a618348b`は開始ref/path/blobを記録するが、どちらが正かは確定しない。HQ245・Build237でも訂正commitや独立したscope・時刻付き権威原典は確認されず、P254時点から処置に進展なし。表を修正したり、時点差で解消したと扱ったりしない。
+
+### 未取得の原票と照合担当
+
+| 項目 | 必要原票 | 持ち主・取得経路 | 本部の照合点 |
+|---|---|---|---|
+| 正規tracker/custodian | system-of-record登録ID、scope/schema、有効期間、custodian指定、ACL/責任台帳履歴 | tracker登録管理者およびACL・責任台帳管理者から承認済み非公開read-only | 登録ID、適用scope/期間、custodian指定と実権限 |
+| 実担当者 | scope/期間付きassignment、claim受諾event、根拠ID、変更・解除履歴 | assignment台帳/workflow管理者から正規tracker特定後にread-only | actor role、対象scope、claim状態、根拠、有効期間 |
+| 公式最新照合日 | date field ID/定義、照合日と更新日の区別、timezone/scope、最新確定event ID・実施/記録時刻・actor role・結果 | field権限管理者とreconciliation/audit-log管理者から正規tracker特定後にread-only | field意味、timezone/scope、最新event、実施日と記録日の区別 |
+
+本巡回で新しいDrive原票・権限記録・owner回答を取得していないため、各項目は未取得・本部未照合。前巡回までの候補Sheet検索はsystem-of-record登録や公式eventを証明しない。問い合わせ文は送信していない。
+
+STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。
+
+### やりのこしたことは？
+
+- 上記3項目の原票取得と本部照合。
+- P210訂正根拠の取得と訂正要否の確定。
+- HQ245/Build237 cutoff後の商業P254収載確認。

@@ -1873,3 +1873,10 @@ P210 cutoff不一致の内容を特定したが、処置は**訂正要・未解�
 正規tracker/custodian、実assignment/claim、公式照合日field/latest audit eventの原票は未取得。本巡回で新たなDrive原票/owner回答なし。必要原票・持ち主の役割・read-only取得経路・本部確認事項は`codex/returns/commercial-owner-handoff.md`の巡回254表を参照。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし、job/モデル/設定変更なし。
 
 やりのこし: P210 cutoff差を解く訂正原典の取得とHQ照合、tracker/custodian・assignment/claim・公式照合日原票の取得と本部照合、次回のHQ/Build cutoff確認。
+## 巡回255 — HQ245/Build237と未取得状態
+
+開始時commercial先端`e65bf25b5a14da60a38eb538c4427d3619e27f01`はP254完了SHAと一致。HQ P245検証commit `20935dd141b58e6ffe6a5f3d096a68faf39efcb8` / `hq.md` blob `de9e53a5f8e1bdba070d3f5668f5d0dd0a5c1043`を実読。開始時のHQ先端`8fee2f1fece30e09ffdd13a961f7260320afb833`は後続ref注記で、P245本文は実測ref上に到着済みだった。HQ cutoff commercial P253の後に当部門P254があるため、P254をHQ検証済みと扱わない。Build P237 `d76b8153e739554169ca007d436b9ec8a52fdd00` / FINAL-v2 blob `14b852cd5b9822536d9d6e33dcd3c55d76e9212b`も実読し、cutoff commercial P253を確認。P254はBuild237後。
+
+P210不一致は訂正要・未解消のまま。開始cutoff欄（B1/B16 P214、B51代替・商業・CORE P216）と実読表（B1/B16/B51 P212、商業/CORE P214）が食い違う。HQ245/Build237に訂正commitや独立したscope・時刻付き権威原典はなく、訂正要否は未確定。表・判定は据置き。tracker/custodian、実assignment/claim、公式照合日field/latest eventも未取得で、本巡回に新原票・owner回答はない。持ち主・経路・確認点はhandoff巡回255を参照。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし、設定/job変更なし。
+
+やりのこし: 正規tracker/custodian・assignment/claim・公式日付原票の取得と本部照合、P210不一致の権威原典/訂正根拠取得とHQ判断、次回cutoffでP254のHQ/Build収載確認。
