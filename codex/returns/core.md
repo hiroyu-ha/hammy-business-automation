@@ -4832,3 +4832,95 @@ push前の`git ls-remote --heads origin`再測定ではHQ P221 `97d54716165f2ca8
 ### 追加穴探し・最新残件
 
 HQ P221が確認したのはP234 returnのGit tree。原本11群が`not retrieved`のままなのは変わらず、群1/7/10の最終表9行にも受領データはなく全行Not retrieved。Build P221/P222はこの再測定で未着。P210 cutoff表の独立訂正原典、claim register、既存job実receipt/宛先側独立記録、7日証跡も依然未取得で、前記の取得役割・経路からのread-only/private証拠待ち。
+
+## 巡回235 — 自律ループ完了照合、HQ P222反映、原票11群受入継続
+
+### 冒頭照合：前回完了本文と先端SHA
+
+本部の完了本文「自律思考型ループ完了（`b86a29c97bcb3f0023320837d425b82a330e2807`、2026-12-03 18:46:29完了）」を、開始時`git ls-remote`、fetch後の`HEAD`および`codex/core-return`先端と突合し、SHA一致を確認した。対象commitはparent `1f7cc54a2ea8427084bd1d0fee264cc994887f97`、subject `Reflect HQ patrol 221 and verify CORE intake gates`。前段の巡回234完了本文「巡回234（`1f7cc54a2ea8427084bd1d0fee264cc994887f97`、2026-12-03 18:29:26完了）」も同じcommitに一致し、P234がP235の親であることを確認した。完了時刻は本部提示値との照合であり、Git commit時刻と同一とは主張しない。
+
+### 開始時実測・fetch・読了cutoff
+
+開始時に`git ls-remote --heads origin`を実行し、そのrefsをfetchした。開始時のCOREはP235 `b86a29c97bcb3f0023320837d425b82a330e2807`、HQはP222 `313af90412f69885bc8e728e042845a56b327b63`、構築はP220 `9b719394719a63dc1c17f0ad1769dddbd9865b70`。部門ほかの開始refはB1 `8588185860f8fb14cc9d3f1c04df5916fff1e726`、B16 `da2d73c7284bb05f6f28b4ad17b1c8d8d8c9976b`、B51代替 `0528e77ab69961027ed42e82681571850006050f`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、商業 `da1f2cdf1a7bafae9a38fad06a1184da05211acd`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、main `a1644a1d8de6782ea75cea07f8a26602598bc80d`。
+
+| 対象 | 実測commit | 読了path/blob | 読了結果・cutoff |
+|---|---|---|---|
+| HQ P222 | `313af90412f69885bc8e728e042845a56b327b63`、parent `97d54716165f2ca85532e4c149b8688e9432cd92`、`Record patrol 222 independent verification`、Git commit時刻`2026-12-03T18:47:29+09:00`（本部提示完了時刻18:47:47） | `codex/returns/hq.md` blob `9e83e18bbbfe8eeee811a9449792bdd8c198c774` | 指示のHQ222完了先端と開始refが一致。P221完了照合、各部門文書参照、Build P221/P222不在、P210不一致未解消を含む追補全文を実読。|
+| 構築開始時P220 | `9b719394719a63dc1c17f0ad1769dddbd9865b70` | P220関連5資料は前巡回の実読記録参照 | 今回の指示対象Build P222は開始時未着。Build P221もrefに無く未着。内容・集約範囲は推測で補わず、未読として除外。|
+| CORE P235 | `b86a29c97bcb3f0023320837d425b82a330e2807` | `codex/returns/core.md` blob `12e92812b1d2e2b18fa8b25b50a50df73fbf7cd9` | HQ P221でP234まで検証済み、P235は当時のcutoff後として記録済み。P235の文書内容を再確認した。|
+
+HQ P222開始cutoffはCORE P234である。追補本文では開始後のB1 P234、B51代替P238、商業P232、CORE P235を別cutoffで実読し、特にCORE P235 blob `12e92812b1d2e2b18fa8b25b50a50df73fbf7cd9`を記載している。これによりCORE P235の文書/path/blobはHQ P222内の後着確認範囲に含まれるが、今回の新規CORE P236追記はHQ P222の後着であり未検証。HQの照合は返却文書/Git参照で、実機原票・private転送receipt・job実receipt・owner/claim現況を確認した証明ではない。
+
+Build P222は開始時の`codex/build-out`先端P220以降に存在せず、ref未着・本文未読。Build P221も未着とし、未読の内容・CORE収載状況を推定しない。P220の既読cutoffは前巡回の記録どおりCORE P232までの範囲であり、P235を含むとしない。
+
+### HQ P222のCORE関連所見と反映
+
+HQ P222はP221によるCORE P234文書照合、P235の後着文書読了、Windows原票11群・CMD1020・job evidenceの未取得記録を継承している。P235はCORE返却のhash/table consistencyと既知未取得条件を記録し、新しい原票・private transfer・独立hash・receipt evidenceを提供していない。P210 cutoff表の訂正要/未解消も維持され、訂正commitまたは差異時点の独立原典は到着していない。Build P221/P222はHQ P222時点で未着。これらは今回の返却に反映し、判定を変えない。
+
+HQ P126の「10/10結果自体は934に既記載」という訂正はCORE P126記録に既反映で、今回も未反映扱いに戻さない。clarify項目4の本文と未取得一覧の矛盾、P210 cutoff表不一致は他部門の原典訂正がないため未解消のまま残す。
+
+### Windows原票11群 — 個別受入項目、責任役割、source、private route
+
+新しいWindows原票/受領receipt/再hashは到着していないため11群すべて`not retrieved`。責任役割は役割名であり、実名current custodian/claimやアクセス権が確認済みという意味ではない。source locator・read/export ACL・private transfer承認も未確認。
+
+| 群 | 要る原本 | 持ち主の役割 | 権威source・private取得経路 | 未取得/不一致時の扱い |
+|---:|---|---|---|---|
+| 1 | S01 current version/claim record、deployed manifest、列挙された配備original bytes全件 | S01 deployment owner、manifest/root custodian、Windows operator | current deployment/release authorityからread-only照合し、承認済みrestricted private handoffでmanifestとbytesを受領。exact locator/承認未取得。 | bytes/manifest/version/承認が欠ければ`not retrieved`または`received-unverified`。全file SHA-256/sizeとscope一致まで合格にしない。|
+| 2 | 元`stage0_runs.jsonl`、自然cycle 2件のrun IDとUTC境界 | Windows stage0 run/log custodian、canonical log-store管理者 | 既存canonical logからread-only copy/hashしcycle mapとともにprivate転送。 | 2周期未満、ID/境界なし、自然実行の根拠不明は未取得。強制runを作らない。|
+| 3 | 同じ2 cycleのSystem/Application native `.evtx` | Windows event-log custodian/export authority | 既存event channelからread-only exportしrestricted private経路で転送。 | `.clixml`のみは`.evtx`未取得。native形式/期間/cycle対応が不足なら未取得。|
+| 4 | verify issues原文、collection JSON、event/Action evidence各原file | diagnostic collectorと各証拠sourceのcustodian | canonical diagnostic output/original sourceから同一run原票をprivate取得。 | file/hash/linkage、run/cycle・execution ID/timeが原記録で結べない場合`unable to verify`。|
+| 5 | 同一failure runのqueue data、完全traceback、当時のdeployed source bytes、queue schema | queue/service custodian、source/deployment owner、Windows operator | failure run/log、当時のrelease/source authority、schema authorityからread-only/private取得。 | 4点が同一run/versionに結ばれない、traceback欠落/切詰めは保留。|
+| 6 | receiver verifier source、deployed version記録、CMD1020 issuer拒否execution log | receiver/deployment owner、CMD1020 issuer/verifier custodian | 正規version authorityおよびissuerの既存execution recordをprivate取得。 | refusal execution ID/timeまたはdeployed identityが欠落・不一致なら未取得。|
+| 7 | CMD1020 rev3 full local SHA-256 report、およびoriginal bytesか独立検証可能attestation | Windows operator、CMD1020 revision/hash-report custodian、attestation issuer/trust authority | hash reportを承認済みprivate routeで取得。original bytesは許可時のみprivate転送、代替attestationは権威issuerから取得。 | report-file hashとtarget hashを分離。許可済み原本再hashまたは同一rev3/full-hash attestationの信頼確認ができなければ`received-unverified`、BLOCKED維持。|
+| 8 | CMD2342 current original bytes、issuer hash/body bytes、byte-boundary例外根拠 | CMD2342 document custodian、issuer/hash-calculation owner | current document authorityとissuerの計算/execution recordをprivate取得。 | hash/byte境界/ID/time根拠不足なら未取得。body境界を推測しない。|
+| 9 | S01/queue/receiver各current owner-claimとeffective/update UTC | 各systemのowner/claim register custodian | 権威registerから認可read-only export/status receiptをprivate受領。 | 3対象のclaim ID/source/effective timeのいずれか不明なら未取得。実名はprivate recordに限定。|
+| 10 | FLEET source snapshot、aggregate→actual job/process mapping、mappingごとの根拠source | FLEET custodian、既存job administrator、process owner | 権威snapshotと既存job/process inventory/admin sourceをread-only/private取得。 | snapshot/mapping/corroborating sourceを別file・別hashで照合。一意ID/effective timeの根拠なしは未取得。job/processを起動・変更しない。|
+| 11 | operator/package per-file manifest、取得UTC、run/cycle・execution ID/time、declared hashes/bytes、independent trust reference | Windows operator/collector、manifest trust-anchor custodian | 原manifestとfile群を承認済みprivate routeで取得。 | 1 file/1 row、hash/size/UTC/実ID/trust reference欠落は未取得/未検証。自己申告manifestだけで合格にしない。|
+
+### 群1・7・10最終確認表の継続状態
+
+前回記録の改訂様式f3fc（03/04/05）と後続07表の照合結果を維持する。07 CSVは1a–1c、7a–7c、10a–10cの9確認行、全25列で各行整列し、全行`not retrieved`。今回HQ P222にもprivate raw bytes、CMD1020 original/attestation、FLEET snapshot/mapping/corroboration sourceは見当たらない。ゆえに1cはmanifest列挙ごとの許可済みbytesが必要、7b/7cはoriginal bytes再hashか同一rev3/full-hashの信頼attestationのどちらかで独立照合が必要、10a/10b/10cはsnapshot・実mapping・個別根拠sourceをそれぞれ必要とする基準を維持する。日時、run/cycle、execution ID、declared/computed hash/size欄は証拠到着まで空欄とし、いずれもPASSにしない。
+
+全11群のprivate source locator・実担当者・read/export ACL・転送承認は未取得。raw bytes/private path、個人情報、認証情報、顧客非公開情報は公開repoに追加していない。CMD1020 `BLOCKED`、STOP/HOLD50維持。既存未送信キューに触れていない。jobの変更・新設・再有効化・実行・再送なし。対外送信・応募・投稿・納品なし。モデル・設定変更なし。判定変更/PASS格上げなし。
+
+### やりのこしたことは？
+
+- Build P221/P222のref到着後に本文・cutoff・CORE path/blobを確認する。現時点はP220まで実読、221/222は未着・未読。
+- Windows原票11群の原本とgroup別metadata/hash/source linkageを承認済みprivate経路で受領する。named custodian/current claim、source locator、read/export ACL、transfer authorizationも未取得。
+- CMD1020群6/7の拒否execution原票、原本/attestation、全ACK/保存先検索、解除権限者の判断原典。BLOCKEDを維持する。
+- 既存7 jobの全run history・per-run receipt・settings audit・recipient受領/適用/拒否/重複照合、7日連続安定証跡。
+- P210 cutoff表の訂正commitまたは時刻付き独立原典、clarify項目4の訂正commit/private ref inventory。
+- CORE P236となる今回追記はHQ P222が本文上で記録したCORE P235より後着で、build-out P220 cutoffより後着。次回HQ検証/Build集約で確認する。
+
+### commit前再測定cutoff
+
+差分確定前に`git ls-remote --heads origin`を再実行しfetchした。BuildはP220 `9b719394719a63dc1c17f0ad1769dddbd9865b70`のまま、HQはP222 `313af90412f69885bc8e728e042845a56b327b63`、COREはP235 `b86a29c97bcb3f0023320837d425b82a330e2807`のまま。Build P221/P222はrefに未着・未読。B1 `22af1c9d7edb894b6e14e78a600544a30994905c`、B51代替`fc69512307fde2033df651cf964e18ecb18c4ae0`へ前進を観測したが、両本文は今回未読でSHA-only・今回の根拠外とする。B16 `da2d73c7284bb05f6f28b4ad17b1c8d8d8c9976b`、commercial `da1f2cdf1a7bafae9a38fad06a1184da05211acd`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、main `a1644a1d8de6782ea75cea07f8a26602598bc80d`。この後着refは内容を推定・反映しない。
+
+### 作業中後着のHQ P223
+
+commit前fetchでHQ P223 `c08f9107cb99b940c1612cdcc816f89c48390f39`（parent HQ P222 `313af90412f69885bc8e728e042845a56b327b63`、subject `Record patrol 223 independent verification`、`2026-12-03T19:00:18+09:00`）が後着したため、`codex/returns/hq.md` blob `d3503cefd4a709fe276f40a1da201227d69bba7c`の差分全文を実読した。P223はP222の完了本文・SHA/path/blobを一致と確認し、開始時Build P220、CORE P235を記録。Build P221/P222は未着。P223本文ではCORE P235はSHA-only観測・本文/path/blob未読として区別されている。
+
+HQ P222 commit本文には、初期cutoff CORE P234とは別にP235を後着文書として読んだ表とpath/blobが存在する。一方、HQ P223のCORE P235記載はSHA-onlyで、P235の本文検証を独立に主張していない。cutoffとその後着記録の違いを保ち、P223をP235正式検証の証明には使わない。いずれも今回作成中のCORE P236追記を対象にしておらず、本追記は未検証。
+
+### 作業中後着の構築P222
+
+さらに再測定・fetchでBuild P220からP222へ進んだため、P221は独立published refとして確認されず、P222の全変更文書を実読した。
+
+| source | 実測値 |
+|---|---|
+| Build P222 | `36d1bb0b5bad84760a41c2393828510a3de2b963`、parent P220 `9b719394719a63dc1c17f0ad1769dddbd9865b70`、subject `Aggregate patrol 222 HQ and department returns`、commit時刻`2026-12-03T19:02:24+09:00` |
+| FINAL-v2 | blob `643b1f5806684ef45a1c828741b44d5810a9efc8` |
+| checklist-proposal | blob `2375c8c9dcd2bc27d12dbc14b6912c4ed0c694b5` |
+| jobs-dossier | blob `98acb699690eef36320f64694bf60bbbe9c8e9bc` |
+| registry | blob `db102ac954bec801ce8f5cefa718ab321f325507` |
+| stability-ledger | blob `1023aaaf86af02c845fe52e5c6ec9d0876cf27a4` |
+
+Build P222は本部からの巡回220完了SHA `9b719394719a63dc1c17f0ad1769dddbd9865b70`と先端の一致を確認し、HQ P222のcutoff、B1 P234、B16 P228、B51代替P238、商業P232、CORE ref P235を収載している。ただし同じFINAL-v2のCORE行はP235をSHA-only、本文/path/blob未確認としており、CORE内容を読了・集約したとは扱っていない。HQ P222本文に記録されたpost-cutoff P235の読了記載とは別扱いにし、Build側の集約結果は「CORE P235のref観測のみ」とする。P221は別途公開されておらず、P222がBuild最新ref。現在のCORE追記はBuild P222のcutoff後着で、未集約。
+
+Build P222 checklistは判定据置き、PASS格上げなし、P210訂正原典なしと記録。jobs dossier/ledgerは同日18:57頃の既存7 ID read-only metadata（6 active/enabled、1 finished/disabled、latest run/result一致、completed、delivery unknown）で、2つのhourly run IDが更新されたとの記録を含む。これはBuild文書にある他者のread-only観測であり、今回のlive checkではない。receipt、全履歴、settings audit、recipient-side受領/適用/拒否・重複照合は未取得で、同日の観測は7日安定を証明しない。jobは今回操作していない。
+
+### 構築P222到着後の残件更新
+
+Build P222到着により「Build P221/P222未着」は初回・作業中の先行cutoffに限る。本節時点ではP222を実読済み、P221の独立refは未確認。Build P222はCORE P235本文を含まずSHA-onlyで、CORE P236今回追記も未集約。HQ P223はP235をSHA-only、HQ P222の別cutoff表はP235の後着読了記載を持つため、この違いを併記し、内容検証の範囲を混同しない。P210表不一致、原票11群未取得、CMD1020 BLOCKED、job receipt/audit/宛先照合・7日安定の未取得は変わらない。
+
+最終再`git ls-remote`後にfetchしたrefはHQ P223 `c08f9107cb99b940c1612cdcc816f89c48390f39`、Build P222 `36d1bb0b5bad84760a41c2393828510a3de2b963`、CORE P235 `b86a29c97bcb3f0023320837d425b82a330e2807`で不変。これらのcutoff後に作成する本返却をHQ検証済み・Build集約済みとは扱わない。
