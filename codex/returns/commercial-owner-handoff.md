@@ -2882,3 +2882,15 @@ handoffを閉じるには、owner-register管理者からscope・有効期間・
 照会文は送信していない。STOP・HOLD50維持、判定変更・PASS格上げなし、対外送信・応募・投稿・納品なし。job・モデル・設定変更なし。
 
 **やりのこしたことは？** owner assignment/受諾claim、tracker registry/ACL、公式日付field/latest audit eventの原票取得と本部照合、P210原典とHQ参照差の権威記録取得。
+
+### 巡回279 — owner/custodian handoffの継続照合
+
+開始時の自部門先端`55627ead4acb45db68251a9f1b31df0ce0f988d0`は巡回278完了SHAと一致。P278の実読path/blobはexecution `787e88c7854e3c90d935d50715b4312484a0ed86`、本handoff `9914fa4dca78eaeb05210404d21473543388d47a`、division `3b096304592059abbb2cc0e0c5d759207350959f`。identityは`LPアトリエハマ <lpatorieham@gmail.com>`。
+
+Build P261 `18c5e91ff7795e90810068e5c7b6d57d66401cc4`（`codex/returns/build-out/patrol-261.md` blob `7f5f330a98df8ac1750fef601863ecb48c17569f`、FINAL-v2 blob `03bc38438ff070677615a8ddc6547b84f926a558`）のcutoff表は商業P277までで、P278を含まない。HQ P269 `fafb848964e3bb298ce71faf5c7bda3bc463cb85`（`codex/returns/hq.md` blob `21464ed6a9a3ac0150824202bd1418e753517d17`）も最新本文として別cutoffで読了したが、P278の収載や業務tracker原票を示さない。CORE P285 `68543567df7f17520029c7caaf0361327212fd01`（`codex/returns/core.md` blob `a79e9e3d40a90e12b48b5623b82166493eac0c55`）も後着別cutoffであり商業のcustodian/claim証拠ではない。
+
+現担当handoffを確定するため、owner-register管理者からscope・有効期間・assignment event IDと本人のaccepted/revoked claimを取得し、本部が同一scope・期間で照合する必要がある。正規tracker registry/schema/ACLはtracker custodianから、公式照合日field定義とlatest completed audit eventは監査管理者からread-onlyで取得する。全項目未取得であり、役割名から担当者を推測しない。P210の訂正commit/差替原典または同条件の権威時点記録も未取得で、訂正要・未解消。HQ P266/P267参照差も後続文書の異時点説明のみで、同期ログ・訂正commitがないため未解消。
+
+照会文は送信していない。STOP・HOLD50維持、判定変更・PASS格上げなし、対外送信・応募・投稿・納品なし。モデル・設定・job変更なし。
+
+**やりのこしたことは？** assignmentと受諾claim、正規tracker/custodian/ACL、公式日付field/auditの原票取得・本部照合、P210/HQ参照差の原典取得、Build/HQ後続cutoffでP278収載を確認すること。

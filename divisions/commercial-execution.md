@@ -2219,3 +2219,15 @@ B1 P277、B16 P275、B51代替P294、CORE P284もそれぞれ別cutoffで読了�
 STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。照会文送信なし。job・モデル・設定変更なし。
 
 **やりのこしたことは？** tracker正規情報・現assignment/accepted claim・公式最新照合日/auditの原票を取得して本部照合すること、P210不一致とHQ P266/P267差の権威原典を取得して処置を確定すること。
+
+### 巡回279 — cutoff・未取得項目の継続照合（2026-12-04 JST）
+
+開始時に`git ls-remote --heads`で先端を測定してからfetch。自部門先端`55627ead4acb45db68251a9f1b31df0ce0f988d0`は巡回278完了SHAと一致。identityは`LPアトリエハマ <lpatorieham@gmail.com>`。
+
+自部門P278（execution blob `787e88c7854e3c90d935d50715b4312484a0ed86`、handoff blob `9914fa4dca78eaeb05210404d21473543388d47a`、division blob `3b096304592059abbb2cc0e0c5d759207350959f`）とBuild P261 `18c5e91ff7795e90810068e5c7b6d57d66401cc4`（`patrol-261.md` blob `7f5f330a98df8ac1750fef601863ecb48c17569f`、FINAL-v2 blob `03bc38438ff070677615a8ddc6547b84f926a558`）、HQ P269 `fafb848964e3bb298ce71faf5c7bda3bc463cb85`（`codex/returns/hq.md` blob `21464ed6a9a3ac0150824202bd1418e753517d17`）を別cutoffで実読した。Build P261は商業P277をsource cutoffに含むがP278は含まず、HQ P269にもP278の収載確認はない。CORE P285（`68543567df7f17520029c7caaf0361327212fd01`、`codex/returns/core.md` blob `a79e9e3d40a90e12b48b5623b82166493eac0c55`）は別cutoffで確認した。いずれも業務tracker原票ではない。
+
+商業の最新照合日、正規tracker/custodian/ACL、実担当者のassignment/claimはいずれも未取得。公式日付を返却文書から補わない。必要な原票はtracker管理者のregistry/schema/ACL snapshot、owner-register管理者の有効期間付きassignmentと受諾/失効claim、監査管理者のdate-field定義と同scope最新completed audit event。P210は訂正commit・差替原典または条件一致の権威時点記録を確認できず訂正要・未解消。HQ P266/P267の参照差も同期測定ログ・作成元訂正がなく未解消。照会文は送信していない。
+
+STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。モデル・設定・job変更なし。
+
+**やりのこしたことは？** tracker/custodian/ACL・assignment/claim・公式日付/auditの原票取得と本部照合、P210とHQ参照差の権威原典取得、後続HQ/Build cutoffでP278の本文収載確認。

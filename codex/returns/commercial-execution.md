@@ -5210,3 +5210,26 @@ STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募
 照会文は送信していない。STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。job・モデル・設定変更なし。顧客非公開情報を追記していない。
 
 **やりのこしたことは？** trackerのregistry/ACL、assignment/accepted claim、公式日付fieldと最新audit eventの原票取得・本部照合、P210訂正根拠の取得と処置確定、HQ P266/P267差を解く同期時刻付き原記録または訂正commitの取得が残る。照会文の送信は行わない。
+
+### 巡回279 — 継続cutoff照合（2026-12-04 JST）
+
+開始時に`git ls-remote --heads https://github.com/hiroyu-ha/hammy-business-automation.git`を実行し、測定後にfetchした。自部門先端`55627ead4acb45db68251a9f1b31df0ce0f988d0`は巡回278完了SHAと一致。開始時のGit identityは`LPアトリエハマ <lpatorieham@gmail.com>`。直近commitのauthor/committerも同一identity。巡回278完了本文と自部門3文書を実読した。
+
+| cutoff | commit / 実読path — blob | 確認結果 |
+|---|---|---|
+| 商業P278 | `55627ead4acb45db68251a9f1b31df0ce0f988d0`; execution `codex/returns/commercial-execution.md` — `787e88c7854e3c90d935d50715b4312484a0ed86`; handoff — `9914fa4dca78eaeb05210404d21473543388d47a`; division — `3b096304592059abbb2cc0e0c5d759207350959f` | 完了本文と既存の未取得一覧を再読。tracker原票、custodian、assignment/claim、公式照合日はいずれも提示されていない。|
+| Build P261 | `18c5e91ff7795e90810068e5c7b6d57d66401cc4`; `codex/returns/build-out/patrol-261.md` — `7f5f330a98df8ac1750fef601863ecb48c17569f`; `FINAL-v2.md` — `03bc38438ff070677615a8ddc6547b84f926a558` | source cutoff表は商業P277まで。商業P278はP261 cutoff外。P277の文書収載は確認済みだが、P278のBuild収載・追跡表原票取得とはしない。|
+| HQ P269 | `fafb848964e3bb298ce71faf5c7bda3bc463cb85`; `codex/returns/hq.md` — `21464ed6a9a3ac0150824202bd1418e753517d17` | 最新HQ本文を再読。P277/Build P260等の別cutoffと未取得を記録。P278の収載確認、tracker原票取得、公式日付確定の記載なし。|
+| CORE P285 | `68543567df7f17520029c7caaf0361327212fd01`; `codex/returns/core.md` — `a79e9e3d40a90e12b48b5623b82166493eac0c55` | 後続CORE返却を別cutoffで実読。Windows/CMD1020など既知未取得の継続で、商業tracker証拠ではない。|
+
+#### 未取得を閉じるための原票
+
+- **正規tracker/custodian/ACL:** tracker管理者またはcustodianのregistry（正規ID、schema、ACL snapshot）をread-onlyで取得し、本部が正規所在とscopeを確認する。まだ未取得。
+- **実担当者 assignment/claim:** owner-register管理者のscope別assignment event（有効開始/終了、event ID）と担当者の受諾/失効claim recordをread-onlyで取得し、本部が期間・scopeを突合する。実担当者はまだ特定できていない。
+- **公式最新照合日:** 監査管理者から日付field定義（timezone、対象scope、完了状態）と同scopeの最新completed audit event（event ID、actor、完了時刻、結果）を取得し、本部が照合する。日付そのものは未取得。
+- **P210 cutoff不一致:** 表作成者/HQ記録管理者の訂正commit・差替原典、またはscope/ref/timezone/測定時刻が一致する権威時点recordが必要。今回も取得できず、訂正要・未解消。誤記か時点差かを推定しない。
+- **HQ P266/P267参照差:** 後続文書は異なる測定cutoffの説明を記載するが、同期したls-remote測定ログや作成元訂正commitは未取得。説明だけで解消扱いにしない。
+
+照会文は送信していない。STOP・HOLD50維持、判定変更・PASS格上げなし、対外送信・応募・投稿・納品なし。モデル・設定・job変更なし。
+
+**やりのこしたことは？** 正規tracker・custodian/ACL・assignment/claim・公式照合日/auditの原票をread-only取得して本部照合すること。P210およびHQ参照差の権威原典を取得すること。Build/HQ後続cutoffで商業P278が収載されるか本文/path/blobで確認すること。
