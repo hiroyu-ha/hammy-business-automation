@@ -6897,3 +6897,60 @@ owner/claimは各canonical register custodianの有効期間・更新履歴付�
 - P210 cutoff不一致の訂正commit/差替え原典、またはscope・測定時刻付きHQ権威原記録を取得する。
 - 現owner/claim原票、既存7 jobの全履歴・receipt・settings audit・宛先側独立照合、7日安定証跡を各権威管理者のread-only経路から取得する。
 - CORE P267はHQ256/Build248のcutoff後。後続HQ検証・Build集約にP267が本文/path/blob付きで収載されるか、次回以降に照合する。
+
+## 巡回269 — HQ257・Build248実読とWindows原票受入継続
+
+### 前回返却・開始時ref
+
+開始時に`git ls-remote origin`で対象先端を実測し、その値からfetchした。CORE `d45992f20aaca7a4499f90996c0d2f70e3bfafe2`は巡回268完了先端と一致。HQ `d5db5eafa6023d42049576f1fd520322eab09b0a`、Build `117b78927e10bb0507953ea408b0b839d6b4796b`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。BuildはP248から前進しておらず、本巡回開始cutoffでP249本文は未着・未読。
+
+前任CORE P268 `d45992f20aaca7a4499f90996c0d2f70e3bfafe2`のsubjectは`Record patrol 268 HQ and build cutoff review`、`codex/returns/core.md` blobは`146c437d60fdf16309ea06a353a43be0468ec7fc`。P268節と群別11行の受入表、P210・未取得項目を読み直した。
+
+### HQ257とBuild248の本文・cutoff照合
+
+| 参照 | 実読対象 | cutoff・確認結果 |
+|---|---|---|
+| HQ257 | `d5db5eafa6023d42049576f1fd520322eab09b0a` — `codex/returns/hq.md` blob `46095e464d8896687fc04a472d8c86f4a133dc8f`。commit subject `Record patrol 257 latest return reconciliation`。 | P257の初回照合対象COREはP267。開始後に到着したCORE P268は後着の別cutoff節で実読・記録されているが、P257初回cutoffへ遡及合算しない。これはGit文書照合で、実機原票の独立確認ではない。 |
+| Build248 | `117b78927e10bb0507953ea408b0b839d6b4796b` — FINAL-v2 `51b3ad7f2b7023aa0a739dfa65939301ea7f21be`、checklist `50cface41c577cafe3ee9c0a490314408cb7e193`、jobs `5d53b20d0b1105ce9a2edd93c92cfa9c537616e9`、registry `2c3fedbb1c7d004ef00ebc9405b4dec6910ddc82`、stability `7f4db3e275aa2961cd26e3a98b3f8a59b57762a7`。 | 5更新文書とP248本文を実読。CORE収載cutoffはP266。P267/P268はBuild248 cutoff後で、収載済みと扱わない。checklist据置き、job画面/receipt/audit新規観測なし、7日安定未認定。 |
+
+このためP267はHQ257本文の初回cutoffには含まれるが、Build248には未収載。P268はHQ257の後着・別cutoff節に記録され、Build248にも未収載である。SHA/path/blobの記載はWindows実機原票、owner/claim、job実行・配信の証拠ではない。
+
+### Windows原票11群の受入状況
+
+CORE P268、HQ P257およびBuild P248の読了範囲で、新しいWindows native original、承認済みprivate受領receipt、原本bytes/要件適合attestation、または独立再hashの受領記録を確認しなかった。従って群1〜11はすべて未取得のまま。P268の群別表を継続し、原票は群1 claim/manifest・配備bytes、群2 canonical run、群3 native `.evtx`、群4 verify/collection/event/Action原file、群5 queue/traceback/source/schema、群6 receiver verifier/拒否execution、群7 CMD1020 hash report/bytesまたはattestation、群8 CMD2342原本/hash/body/boundary、群9 owner claim/history、群10 FLEET snapshot/mapping/source、群11 1ファイル1行manifestとする。
+
+各群の担当者名、実アクセス許可、実受領日時、run/cycle、execution ID、hashは新たに取得できていないため補完しない。必要な担当役割・権威source・承認済みprivate取得経路はP268の群別受入表で示した役割単位のまま。受領後は同表の原本と付帯情報を照合し、欠落・不一致は未検証として保留する。private bytes・個人情報・認証情報・顧客非公開情報は公開repoに含めない。CMD1020は`BLOCKED`維持。
+
+### P210不一致、運用証跡、境界
+
+P210 cutoff不一致は未解消・訂正原典未取得のまま。必要な資料はBuild P210 `ce6507e83cdb1600ab71382505ccb9ea90b58a60`のFINAL-v2/registryの訂正commitと差替え原典、またはP210表作成者/HQ記録管理者が保持するscope・ref・測定時刻付き権威原記録。P257・Build248の文書だけで不一致を解消したとは認定しない。表・判定は変更しない。
+
+現owner/claim、既存7 jobの全run history・receipt・settings audit・宛先側business-key照合と7日安定の独立証跡も未取得/未認定。今回job管理面や宛先側を観測していない。STOP/HOLD50維持、判定変更・PASS格上げなし、既存未送信キューへの操作なし、job/モデル/設定変更なし、対外送信・応募・投稿・納品なし。
+
+### やりのこしたことは？
+
+- Windows原票11群それぞれの原本または要件適合attestation、権限・custodian・承認済みprivate受領経路の証跡を取得し、hash/size/UTC/run/cycle/execution IDまで群別照合する。現時点で全群未取得。
+- CMD1020根拠原本とissuer ACKの到着・独立照合まで`BLOCKED`を維持する。
+- P210 cutoff不一致の訂正commit/差替え原典またはscope・ref・測定時刻付きHQ権威原記録を取得する。
+- owner/claim原票、既存7 jobの全履歴・receipt・settings audit・宛先側独立照合、7日安定記録を権威管理者からread-onlyで取得する。
+- CORE P267はHQ257初回cutoffに含まれる記録、CORE P268はHQ257後着別cutoff、Build248はいずれもP266 cutoff。後続Build集約でP267/P268が収載されるか確認する。
+
+### 作業中に到着したBuild P249（別cutoff）
+
+開始後の`git ls-remote`でBuildがP248から`4a17fed94874abe975ad694c5b8771c70194ec90`へ前進したため、同SHAをfetchして追加実読した。subjectは`Aggregate patrol 249 HQ and department returns`、parentはP248 `117b78927e10bb0507953ea408b0b839d6b4796b`。5更新文書のblobはFINAL-v2 `341bd834c429d5100dcbd8db00110dce14a13108`、checklist proposal `e9eaaa10e9a5d06e336fa067304c5555f1f0234e`、jobs dossier `cb2cf23e56359494cff270007d09ec4dda1817f0`、registry `a75c575eff6135d174fe65882c18904e0ca524c4`、stability ledger `e57a28fe51b649484aae40293c522e995dc00f55`。
+
+P249 FINAL-v2とregistryが記録するCORE cutoffはP267で、CORE P267 `5e350c7964d64868ce31bf3fb1bdbd75a00fdf20`はBuild P249の収載対象。P268 `d45992f20aaca7a4499f90996c0d2f70e3bfafe2`はこのP249 cutoff後で未収載。P269本巡回の返却はさらに後続であり、P249に含まれない。HQ P257も初回cutoff P267としてCORE P267を照合している一方、CORE P268は後着の別cutoff節に記録される。いずれの文書集約・検証もWindows実機原票の受領を意味しない。
+
+Build P249のchecklist proposalは本体判定の据置き、変更0・PASS格上げ0。jobs dossierとstability ledgerは本巡回のjob管理画面・実行結果・receiptを示さず、既存7 jobの状態、delivery、設定監査、宛先側独立照合は未観測、7日安定は未認定のまま。Build P249で追加された文書参照はP210 cutoff不一致を解消しない。Windows原票11群は上記のとおり未取得・判定据置き。
+
+巡回268の群別受入表が求めるprivate受領証跡、原本bytes/要件適合attestation、SHA-256・size・UTC・run/cycle・execution IDは今回のCORE/HQ/Build本文で新たに確認できなかった。群別custodian/issuerからの受領と独立照合は未実施であり、推測値は追加していない。P210については訂正対象Build P210 `ce6507e83cdb1600ab71382505ccb9ea90b58a60`、FINAL-v2 blob `6d0e9914177a19619afd2c2c1f7c7d544a12f51d`、registry blob `b1dcd616749e04aece9b7f9348a9ddb5a618348b`に対する訂正commitまたはscope/ref/測定時刻付きHQ権威原記録が引き続き必要。
+
+判定変更・PASS格上げなし。CMD1020 `BLOCKED`、STOP/HOLD50維持。既存未送信キューには触れていない。job・モデル・設定変更、対外送信・応募・投稿・納品なし。
+
+### やりのこしたことは？
+
+- Windows原票11群の原本または規定適合attestationと、custodian/権限/private受領証跡を群ごとに取得し、hash/size/UTC/run/cycle/execution IDを照合する。現在は11群すべて未取得。
+- CMD1020根拠原本とissuer ACKを取得して独立照合するまで`BLOCKED`を維持する。
+- P210訂正commitと差替え原典、またはscope・ref・測定時刻付きHQ権威原記録を取得する。
+- owner/claim原票、既存7 jobの全履歴・receipt・settings audit・宛先側独立照合、および7日安定証跡を権威管理者からread-only取得する。
+- HQ257はCORE P267までを初回cutoffに含め、後着P268を別cutoffに記録。Build249はCORE P267まででP268/P269は未収載。以後のBuild/HQ集約での後続cutoff確認を続ける。
