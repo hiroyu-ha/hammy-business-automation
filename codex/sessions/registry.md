@@ -3359,3 +3359,9 @@ Drive読取専用検索の取得状態と、既存job 7件の管理API peekは�
 開始時Build先端`c6cd1ba1849cb62947fdaaae02433cf353231236`。06:31 JST頃の`ls-remote`でrefを実測し、返却本文とblobをfetch・実読した。最新tipとpath/blob・cutoff・未取得は[巡回267記録](../returns/build-out/patrol-267.md)。対象はHQ P273、事業1–15 P282、事業16–50 P280、事業51–100代替P303、商業P284、CORE P292、clarify tipおよびfeat checklist。HQ P274は開始時Git ref未着。商業P284はGitに存在したがタスク画面の完了状態は未確認。通常名B51 laneは未取得。
 
 Checklist本体feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`を読取照合し、全20項目据置き（変更0、PASS格上げ0）。強化14差分にはセレブリックス関連の新規作業記載なし。P210訂正原典、Clarify #4矛盾/private全ref inventory、各部門owner/claimと業務原票、Windows11群/CMD1020証跡、7 job receipt/settings audit/宛先重複照合・7日安定、商業tracker正規所在/公式照合日は未取得。STOP/HOLD50維持。対外送信なし。job変更なし。モデル・設定変更なし。
+
+## 巡回268 集約登録（2026-12-04 JST）
+
+開始時の`ls-remote`でBuild `d6ba795efc4308ec4b947f8d2d3d4772fa8e9017`を確認。HQ P273・B1 P283・B16 P282・B51代替P306・Commercial P286・CORE P294の本文を実読し、Clarify/featは前回先端から不変。作業中後着としてB16 P283 `beb05a98e91295fba3a4523b88963a1a6eb3fb09`、B51代替P307 `9880d91b1b4939e5f31059f3f1b8416ad3c47811`も別cutoffで実読。path/blob、cutoff差、未取得と閉じる情報源は[巡回268記録](../returns/build-out/patrol-268.md)。最終`ls-remote`（06:56 JST頃）までHQ P273、B1 P283、Commercial P286、CORE P294、Build P267、Clarify、featは同値。
+
+Checklist本体feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`を同期読取。20項目判定変更0、PASS格上げ0、本体編集なし。P210、Clarify #4/private全ref inventory、現owner/claimと業務原票、B51元lane、Windows11群/CMD1020、既存7 job証跡/7日安定、商業trackerの正規所在/公式照合日は未取得。P307はP306内のB16/CORE番号誤りを訂正したが、P303/P304 blob・件名不一致は未解消。STOP/HOLD50維持、対外送信なし、job変更なし。

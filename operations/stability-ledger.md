@@ -1826,3 +1826,12 @@ API上のlatest resultはlast-run IDと一致し、recorded statusは7件ともc
 - STOP/HOLD50維持。payloadは記録せず、外部送信・job変更なし。
 
 閉じる情報源：7 IDの全run履歴・各delivery receipt、settings audit（actor/time/before-after）、宛先側accepted/rejected/applied eventと同一business/idempotency key監査を、管理者・配信custodian・宛先custodianからread-onlyで取得する。7日分は日次で追記し、過去日の後埋め・未来日の先埋めはしない。
+
+## 2026-12-04 JST（巡回268・追加観測）
+
+- 既存7 automation IDに対するread-only peekを個別に試した。応答は汎用`Action completed`のみで、構造化されたstatus/run/delivery metadataなし。
+- 当日発火・run結果・配信receipt・宛先結果・重複・復旧の新しい実測は得られず、いずれも未確認。これを「発火なし」「重複なし」「復旧なし」と扱わない。
+- 7日安定の算入なし。前巡回のmetadataを当日新規測定へ流用していない。
+- STOP/HOLD50維持。job/queueの作成・変更・再有効化・実行・再送なし。
+
+次に必要なread-only原票：既存7 IDの全run履歴、各delivery receipt、settings audit（actor/time/before-after）、宛先accepted/rejected/applied eventと同一business/idempotency key監査。日別に実測できたものだけ記録し、後埋め・先埋めはしない。

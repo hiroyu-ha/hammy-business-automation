@@ -1794,3 +1794,7 @@ Automations peekで既存IDを指定して確認。status/schedule/latest run me
 既存7 IDだけを管理APIで確認し、作成・変更・再有効化・改名・手動実行・再送は行っていない。観測時点は6件enabled/active、1件disabled/finished。全7件のlast-run metadataは`completed`、対応するlatest-result run IDと一致し、delivery statusは全件`unknown`。12/04 JSTのlast-runはHQ ID `6b05900f418481918dd2d08bec65ef5a`（scheduled 05:45、started 05:41:44、completed 05:44:40）とB51 ID `6b05b6cd1e708191a9afb52a252cdfbe`（scheduled 06:09:49、started 06:13:13、completed 06:15:44）。他5件の最新runは12/03または11/30。これは全run履歴ではなく、`completed`/`failure=false`は受信receipt・業務成功を意味しない。payloadは記録へ転載していない。
 
 配信receipt、settings/change audit、宛先accepted/rejected/applied event、同一business/idempotency keyによる独立重複照合、復旧記録は未取得。7日安定は未認定。閉じる情報源・担当役割は[巡回267記録](patrol-267.md)。
+
+## 巡回268 read-only照会
+
+全7件の既存automation IDを指定してpeekしたが、各応答は汎用`Action completed`のみで、構造化された状態・schedule・last-run・delivery metadataは取得できなかった。したがってこの巡回では既存jobの状態、発火/結果、receipt、重複、復旧の新たな実測を加えていない。前巡回の観測を今回の測定として流用しない。jobの作成・変更・再有効化・改名・手動実行・再送なし。7日安定は引き続き未認定。取得に必要な管理画面の各ID別status/schedule、全run一覧、delivery receipt、settings audit（actor/time/before-after）、宛先accepted/rejected/applied eventと同一business/idempotency key履歴は[巡回268記録](patrol-268.md)に記載。

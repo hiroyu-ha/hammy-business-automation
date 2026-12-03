@@ -5456,3 +5456,13 @@ Driveの読取専用検索ではP210/Build P262訂正原典、7 job receipt/sett
 STOP/HOLD50およびCMD1020 `BLOCKED`を維持。対外送信なし。定期jobの作成・変更・再有効化なし。未取得の閉じる情報源は[巡回267記録](patrol-267.md)に項目別で記載。
 
 **やりのこしたことは？** P210訂正原典、Clarify項目4の訂正とprivate全ref inventory、各部門の現owner/claimと個別原票、B51通常名元レーン、Windows原票11群とCMD1020発行元ACK・receipt・receiver照合、既存7 jobの全run/receipt/settings audit/宛先側重複照合、商業trackerの正規所在と公式照合日、7日連続安定記録、HQ P274の本文と商業task画面状態の確認が残る。
+
+## 巡回268（強化14）
+
+開始時に各refを`ls-remote`測定後fetchし、最新返却を実読した。HQ P273、事業1–15 P283、事業16–50 P282、事業51–100代替P306、商業P286、CORE P294。Clarify tipとfeat checklistは前回cutoffから不変。作業中に進んだB16 P283・B51代替P307は後着cutoffとして別途実読。実測SHA・parent・path/blobと照合結果は[巡回268記録](patrol-268.md)。最終測定は06:56 JST頃。強化14の差分にセレブリックス関連新規作業記載なし。
+
+商業P286は「事業進捗ダッシュボード」をtracker候補としてmetadata/タブ/限定ヘッダーを確認したと返却に記すが、正規custodian/ACLや公式照合日fieldは未確定。Build P267本文表はB16 P280を含む一方、Commercial P286はP267 cutoffに含まれないとし、cutoff説明差は未解消。B51 P307はP306のB16/CORE番号ずれを訂正した後続記録。P303/P304旧番号・blob差、P210、Clarify #4/private inventory、各部門owner/claim・個別原票、通常名B51 lane、Windows11群/CMD1020、7 job receipt/audit/宛先重複照合・7日安定、商業trackerの正規情報は未取得。CMD1020 `BLOCKED`を維持。
+
+本体checklistは現行feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`に同期し判定据置き。変更0、PASS格上げ0。本体は編集していない。read-only job peekは今回データを返さず、状態・発火結果を更新できる新実測なし。STOP/HOLD50維持、対外送信なし、job/queue・モデル・設定変更なし。
+
+**やりのこしたことは？** P210訂正原典、Clarify #4訂正/private ref inventory、部門のcurrent owner/claimと業務原票、B51元lane、Windows原票11群/CMD1020正式証跡、7 jobの全run/receipt/audit/宛先側重複照合と7日安定、商業tracker正規所在・公式照合日、Build/Commercial/B51参照差の訂正原典、HQ P274の到着が残る。
