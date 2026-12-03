@@ -1488,3 +1488,18 @@ peekはread-only metadataのみで、全run履歴・receipt・宛先側受領/�
 | 7日安定判定 | 未認定 |
 
 未観測は発火なし・配信成功・重複なしを意味しない。必要なのは既存job ID別status/schedule、当日run history、Delivery receipt、settings audit、宛先event audit。後埋め・先埋めなし。STOP/HOLD50維持、ジョブ変更なし。
+
+## 2026-12-03 JST — 巡回240集約の観測境界
+
+HQ・部門のGit文書は実読したが、ジョブ管理画面・run履歴・delivery receipt・宛先eventの当日実測はしていない。日次実測は追加せず、7日安定の日数を進めない。
+
+| 観測項目 | 今回 |
+|---|---|
+| 既存job IDの状態・周期 | 未観測 |
+| 当日発火・結果回収 | 未観測 |
+| delivery receipt/宛先event | 未観測 |
+| 独立した重複照合 | 未観測 |
+| 復旧event | 未観測 |
+| 7日安定判定 | 未認定 |
+
+未観測は発火なし・配信成功・重複なしを意味しない。次の情報源は既存jobのID別管理詳細、当日run history、Delivery receipt、settings audit、宛先event audit。後埋め・先埋めなし。STOP/HOLD50維持、ジョブ変更なし。

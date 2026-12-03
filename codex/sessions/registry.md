@@ -2862,3 +2862,20 @@ Push前`ls-remote`ではBuild/HQ/B1/B16/B51代替/商業/CORE/featがすべて�
 P210 cutoff表不一致は訂正要・未解消。訂正commitも時点差説明の権威原典も未取得。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。現owner/claim・原票、元B51レーン、Windows原票11群、job receipt/settings audit/独立重複照合、商業tracker/最新照合日、7日安定記録は未取得。詳細と各項目を閉じる情報源はFINAL-v2巡回239節。
 
 巡回239本文照合後の`ls-remote`ではBuild/HQ/featは開始値から不変。部門refsはB1 `1b5af65f507c391a0d013964401d3517accf7d0d`、B16 `8b86187e97dd1e853a86778c58622724bb82fdbe`、B51–100 `e3985f8dae24a5692089a517bea98baade707eb5`、commercial `de21137bb5b61bad7af5fa51ef1883e5911254a1`、CORE `f125949f971299faab18495280bcc180432262e8`へ前進。後着refはSHAのみ観測し本文未読のため本集約cutoffに含めず、巡回番号・完了状態も付していない。
+
+## 巡回240 登録（2026-12-03 JST）
+
+開始時`ls-remote`・fetch後の実読先端: Build P239 `593d9025d29140ac08e6eaf36ee848954d807f2d`、HQ P247 `0da8b7d8aa47f07c87f39ab3bbe4c65aef10a008`、B1 P257 `1b5af65f507c391a0d013964401d3517accf7d0d`、B16 P250 `8b86187e97dd1e853a86778c58622724bb82fdbe`、B51–100代替P265 `e3985f8dae24a5692089a517bea98baade707eb5`、商業P256 `de21137bb5b61bad7af5fa51ef1883e5911254a1`、CORE P258 `f125949f971299faab18495280bcc180432262e8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。
+
+| source | 実読path — blob SHA |
+|---|---|
+| HQ P247 | `codex/returns/hq.md` — `90b657e90b2a4a847dc52bb07bf2d3db0997b094` |
+| B1 P257 | `codex/returns/businesses-1-15.md` — `0b8fa69e70b58c5ed0fa36b684c5a05a513ca20f` |
+| B16 P250 | `codex/returns/businesses-16-50.md` — `d3893b9ab7d6733532b4a6afa704093d99d0cf9c` |
+| B51–100 alt P265 | `codex/returns/businesses-51-100-patrol265.md` — `8f17420ef59ae24959def6ac4baf7d65d49e6537` |
+| commercial P256 | execution `5f92ab1f2bae1bbffb7cd0f090174f2a24ca2491`; owner handoff `7df615c1fde861c5a9619c3d7307a8f13212d3c3`; division `0b27233f540e463cf66c9a1de1b2e03fd29323a1` |
+| CORE P258 | `codex/returns/core.md` — `987840cf211ac326bfbc65f658aad4a6d68a8af8` |
+
+P239完了報告SHAは開始時Build refと一致し、実commit subject `Aggregate patrol 239 HQ and department returns`、parent P238。HQ P247の主cutoffと同本文の後着追記を分離。B1 P257/B16 P250/B51 alt P265/commercial P256/CORE P258の本文は読了したが、Build P238のcutoff後。Build P239を基準に本集約で後続返却を記録した。P210 cutoff表不一致は訂正要・未解消で、訂正commitも権威ある時点差原典も未取得。判定変更/PASS格上げなし、STOP/HOLD50維持、対外送信なし。ジョブ管理画面未観測、安定日数追加なし。詳細・未取得を閉じる情報源はFINAL-v2巡回240節。
+
+コミット直前の再測定ではB1 `51d5686ca4de905f7c7bfc341f082d53a90e3c15`、B51–100 `7110fd2fe54fb493c50da0f0c9398610e161f827`へ開始/読了時先端後に前進。これらは本巡回本文未読・未検証・未集約のSHA-only後着で、巡回番号・完了状態は不明。Build/HQ/B16/commercial/CORE/featは開始時から不変。

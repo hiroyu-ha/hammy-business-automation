@@ -986,3 +986,11 @@ Build P237 `d76b8153e739554169ca007d436b9ec8a52fdd00`の実在と親子関係を
 20項目の提案状態はfeat本体の判定に同期して据置き。変更0件、PASS格上げ0件。本体checklistは変更していない。P210 cutoff不一致は訂正要・未解消で、訂正commit・権威ある時点差原典とも未取得。STOP/HOLD50維持。現claim/業務原票、元B51–100レーン、Windows原票11群/CMD1020証跡、job receipt/settings audit/独立重複照合、商業trackerの正規参照先と最新照合日、7日安定記録も未取得。閉じる情報源はFINAL-v2巡回239節。
 
 読了後のref再測定でB1/B16/B51–100/商業/COREの各refが開始値から前進していたため、これらはSHAのみ記録し、本提案の読了cutoff外・未読として区別した。提案判定は変更せず、PASS格上げなし。
+
+## 巡回240同期（現行本体判定据置）
+
+参照本体 `feat/initial-handover-index` @ `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。HQ P247 `0da8b7d8aa47f07c87f39ab3bbe4c65aef10a008`、B1 P257 `1b5af65f507c391a0d013964401d3517accf7d0d`、B16 P250 `8b86187e97dd1e853a86778c58622724bb82fdbe`、B51–100代替P265 `e3985f8dae24a5692089a517bea98baade707eb5`、商業P256 `de21137bb5b61bad7af5fa51ef1883e5911254a1`、CORE P258 `f125949f971299faab18495280bcc180432262e8`の返却本文/path/blobをFINAL-v2巡回240節へ記録した。Build P239は`593d9025d29140ac08e6eaf36ee848954d807f2d`で前回報告と開始時実測が一致。
+
+提案判定はfeat本体に同期して据置き。変更0件・PASS格上げ0件。本体checklistは変更しない。HQのGit文書検証は業務原票やowner/claimの検証ではない。P210 cutoff不一致は訂正要・未解消、訂正原典未取得。STOP/HOLD50維持。業務原票、現owner/claim、元B51レーン、Windows原票11群/CMD1020、job receipt/settings audit/独立重複照合、商業tracker最新照合日、7日安定記録は未取得。閉じる情報源はFINAL-v2巡回240節。
+
+コミット直前のref確認でB1とB51–100が読了cutoff後に前進。新先端はSHAのみ記録し、本文未読・未検証・未集約として今回の提案根拠に含めない。
