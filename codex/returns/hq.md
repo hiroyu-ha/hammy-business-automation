@@ -6413,3 +6413,49 @@ Build P240 registryの参照先は、B1 P257 (`1b5af65f507c391a0d013964401d3517a
 コミット準備中の再`git ls-remote`では、開始時のBuild P240 `2739d22d24645fc711f8f66b96a597a8a83ade22`からBuild `efb45cda633536a79392cd2db6a52a8d7cfdcc1c`へ前進していた。Git commit subjectは`Aggregate patrol 241 HQ and department returns`、parentはP240であり、開始時には未着だったP241の到着を示すが、今回のP249検証ではP241のファイル本文・path/blobを読んでいないため、未読・未検証として区別する。
 
 同じ再測定でB1 `9b6455919846c229065579ec59269ad892d3cd3f`（parent `51d5686ca4de905f7c7bfc341f082d53a90e3c15`）、B16 `e2bad7a446439d6c7403d1be0f3581f978080ece`（parent `1edb7e8e5879028e62e2e9762fa4288bb28f0e48`）、商業 `aae5829be2de1bd5988d54f7c10aa96eb238e427`（parent `7887a4c1a8154db82e3731733ac4c433b567a4c5`）、CORE `6103664ee9881324396835e493e7ce84a13b3bbd`（parent `20671f52b21071944a4f292a4f3fefac274c97a6`）にも開始後のref前進があった。これらは本節の再測定でSHAとcommit subject/parentのみ確認し、本文/path/blobは未読であり、今回検証cutoff外・未検証とする。B51代替は再測定時も`baf815bcf1cb79f63163a01824c3b3993a284bd1`のまま。後着本文をP249の開始時最新返却として扱わない。
+
+## 巡回250 独立検証（Build P241・部門最新返却）
+
+### 巡回249完了照合
+
+巡回249の報告先端 `28285cc8fdbb91464601ba2d751b668e539f3fbd` は開始時の`git ls-remote`で`codex/hq-return`先端と一致した。commit subjectは`Record patrol 249 independent verification`、parentはHQ P248 `a0d77e1354e926f721ed88907267ee3766158fb5`、`codex/returns/hq.md` blobは`374360363709c3081a8f8ba1d569389428700d79`。巡回249本文を実読し、完了報告SHA・ref・commitの一致を確認した。
+
+### 開始時の実測とP241集約
+
+開始時に`git ls-remote`で測定後に各refをfetchした。HQ P249 `28285cc8fdbb91464601ba2d751b668e539f3fbd`、Build P241 `efb45cda633536a79392cd2db6a52a8d7cfdcc1c`、B1–15 P259 `9b6455919846c229065579ec59269ad892d3cd3f`、B16–50 P252 `e2bad7a446439d6c7403d1be0f3581f978080ece`、B51–100代替P267 `baf815bcf1cb79f63163a01824c3b3993a284bd1`、商業P258 `aae5829be2de1bd5988d54f7c10aa96eb238e427`、CORE P260 `6103664ee9881324396835e493e7ce84a13b3bbd`、clarify-unknowns `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。
+
+Build P241はP240 `2739d22d24645fc711f8f66b96a597a8a83ade22`をparentとし、subjectは`Aggregate patrol 241 HQ and department returns`。P241で更新したpath/blobは以下。Build P241のFINAL-v2とregistryを実読し、P241がP240の報告・先端照合を記し、HQ P248と指定部門返却を参照していることを確認した。
+
+| Build P241更新path | blob SHA |
+|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `46442cd16c824822e10c8f651dfcf37a66002ed7` |
+| `codex/returns/build-out/checklist-proposal.md` | `f581fbf84b77b243006e1917275fff4e236438c7` |
+| `codex/returns/build-out/jobs-dossier.md` | `06bd72e38e75c81e1561707688d05e2a2a2f5d10` |
+| `codex/sessions/registry.md` | `27073797fa91d9ee37badedd344bbbeb2d183462` |
+| `operations/stability-ledger.md` | `4dfed1cf706783f369af9ee8a36e2734aa6c6609` |
+
+Build P241のregistryは次のcutoff refsとpath/blobを列挙しており、対象commitから照合した。HQ P248 `a0d77e1354e926f721ed88907267ee3766158fb5`、`hq.md` blob `ef20329165376492d689b178abfa0cf048f7fa2b`; B1 P258 `51d5686ca4de905f7c7bfc341f082d53a90e3c15`, `businesses-1-15.md` blob `ab95dab6b3995623ef7cf50a997283797a53af78`; B16 P251 `1edb7e8e5879028e62e2e9762fa4288bb28f0e48`, `businesses-16-50.md` blob `450cdf9d3881e1fa7015be6c9a042d655fcd0ae4`; B51–100代替P266 `7110fd2fe54fb493c50da0f0c9398610e161f827`, `businesses-51-100-patrol266.md` blob `12baf5d8cca4de012c40305564da4c88f9a29c71`; commercial P257 `7887a4c1a8154db82e3731733ac4c433b567a4c5`, execution `c817528d4fa77d256bc0879d092fbe8f0e10b658`, owner-handoff `4fc13706eec26c405241ece4e8d83691f796c166`, division `8e76676b25f5474033f8a30816c6964ed8c1d92f`; CORE P259 `20671f52b21071944a4f292a4f3fefac274c97a6`, `core.md` blob `facfbf40f5cb453e4b29c2136dfa1a49486d4a08`。Git object、path、blobとP241 registry記載は一致した。
+
+### 部門最新返却とBuild cutoffの差
+
+| 開始時最新ref | 実読path — blob SHA | 照合結果／未取得の範囲 |
+|---|---|---|
+| B1–15 P259 `9b6455919846c229065579ec59269ad892d3cd3f` | `codex/returns/businesses-1-15.md` — `7701c0ce94fd7b11f5ee05fb8573dde4c0c97a56` | P258の子commit。Build P241 cutoffのP258後続。返却はP210未解消を維持し、業務原票・current owner/claim等を未取得としている。 |
+| B16–50 P252 `e2bad7a446439d6c7403d1be0f3581f978080ece` | `codex/returns/businesses-16-50.md` — `55c0066ea81e31c6c9a5daeb15d54e4c934a603e` | P251の子commit。Build P241 cutoffのP251後続。P210訂正原典・現行row/key・owner/claim・指定業務の一次記録が未取得の状態を維持。 |
+| B51–100代替P267 `baf815bcf1cb79f63163a01824c3b3993a284bd1` | `codex/returns/businesses-51-100-patrol267.md` — `3ba6cd22c80157dbdc8d086250d5e709f4f6018a` | P266の子commit。Build P241 cutoffのP266後続。最小要旨であり、5事業の原票・QA/受入、item08全50行の一次記録・locator・custodianは未取得。元B51–100レーンは未取得・未読。 |
+| 商業P258 `aae5829be2de1bd5988d54f7c10aa96eb238e427` | `codex/returns/commercial-execution.md` — `49896067e88449a53c6f3c3fbd0159ee3bb825a8`; `codex/returns/commercial-owner-handoff.md` — `e77da971d3f4a7282ee3eceb73099999c051973b`; `divisions/commercial-execution.md` — `f697da4ecad411a2549ad54bb1ec586e1caf4c52` | P257の子commit。Build P241 cutoffのP257後続。tracker/custodian/ACL、assignment/claim、公式照合日fieldと最新audit eventは未取得。 |
+| CORE P260 `6103664ee9881324396835e493e7ce84a13b3bbd` | `codex/returns/core.md` — `fe34a0e0ac7e31debc21b2dea06d8004710d62d7` | P259の子commit。Build P241 cutoffのP259後続。Windows原票11群/CMD1020 issuer ACK未取得、BLOCKED維持。 |
+
+Build P241 cutoffはB1 P258、B16 P251、B51代替P266、商業P257、CORE P259であり、上表のP259/P252/P267/P258/P260をBuild P241へ遡及収載しない。P241のregistry上ではP249 HQ完了本文も未収載である。Git文書の確認は、業務原票・実取引・担当者claim・receipt・Windows実機証跡の独立確認を意味しない。
+
+### P210 cutoff表と判定
+
+**訂正要・未解消。訂正原典未取得。時点差解消とは認定しない。** P210 FINAL-v2 blob `6d0e9914177a19619afd2c2c1f7c7d544a12f51d`の開始cutoff欄（B1/B16 P214、B51代替・商業・CORE P216）と、同文書の部門実読表（B1/B16/B51 P212、商業/CORE P214）が不一致。registry blob `b1dcd616749e04aece9b7f9348a9ddb5a618348b`はref/path/blobの登録で、訂正根拠ではない。Build P241と部門最新返却からも訂正commitまたはscope・時刻付き権威原典を確認できず、表・判定は変更しない。
+
+判定変更・PASS格上げなし。本体checklistは変更なし。STOP/HOLD50維持。対外送信・応募・投稿・納品、job・モデル・設定変更なし。job管理画面・receipt・settings audit・宛先側独立重複照合は今回未観測、7日安定日数は加算しない。公開repoに顧客非公開情報・個人情報・認証情報を記載していない。
+
+やりのこし：P210訂正原典、事業一次原票/current owner/claim、商業trackerの権限・assignment・確定日audit、Windows原票11群/CMD1020 issuer ACK、job receipt/settings audit/宛先重複照合、7日安定記録、B51–100元レーン返却の取得・照合。Build P242は開始時未着・未読である。
+
+### コミット準備時の後着
+
+コミット前の再`git ls-remote`では、開始時Build P241 `efb45cda633536a79392cd2db6a52a8d7cfdcc1c`からBuild `eb15aa1cdd30b85ddcd0ee26cdaa67494278bab5`へ前進し、他の対象refは開始値のままだった。P242はP241をparentとし、commit subjectは`Aggregate patrol 242 HQ and department returns`。この後着P242はSHA・subject・parentのみ確認し、本文/path/blobは未読のため、本巡回の検証対象外・未検証として残す。
