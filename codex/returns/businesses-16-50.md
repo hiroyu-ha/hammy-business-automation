@@ -178,7 +178,7 @@ Priority below is by **evidence distance** (what is already established and how 
 
 The ranking does not change any scope or claim. If the source holders cannot produce an original or cannot identify its custodian, record the exact source path and retrieval result and keep the item open. STOP and HOLD50 remain in force; no new jobs, production writes, external communications, or customer data were created or transmitted. Item 08 remains **Not retrieved**; no closure, sale, deployment, migration, or completion is asserted.
 
-+## 最終形：未取得35事業の個別請求パック（2026-12-02 JST）
+## 最終形：未取得35事業の個別請求パック（2026-12-02 JST）
 
 ### 現行取得・記録の確定範囲
 
@@ -7286,3 +7286,15 @@ STOP・HOLD50維持。判定変更0、PASS格上げ0。対外送信・応募・�
 - 既存jobの全履歴・receipt・settings audit・宛先結果・重複照合・7日安定記録、Windows原票11群・全ACK/issuer ACKを取得する。CMD1020は`BLOCKED`。
 - B16 P266完了本文・blobが次回HQ検証とBuild集約に含まれるかを確認する。現時点のHQ P262はP265、Build P252はP264までで、P266収載は未確認。Build P253は開始時未着。
 - 事業1–15の画面完了状態と事業51–100元レーンref/本文は未確認。代替レーンで補わない。
+
+### 巡回267作業中に後着したBuild P253・事業1–15 P271（別cutoff）
+
+P267本文を準備した後の再`git ls-remote`でBuildがP252からP253 `8fb554b05e37ba34323bca7f9f5530027a5bb344`へ、事業1–15がP270追記からP271 `23aac56133a884ee472a15118f01f4eddedc57ff`へ進んでいた。後着refをfetchし、各返却の本文・path/blobを追加cutoffとして確認した。
+
+| 資料 | commit / parent | 実読path — blob | 読了範囲・境界 |
+|---|---|---|---|
+| Build P253 | `8fb554b05e37ba34323bca7f9f5530027a5bb344` / P252 `991396533b9cda9923f49de984002ba29cf52c60` | `codex/returns/build-out/patrol-253.md` — `b4aa2f6ce4a7e38bff5f10a783db4064a7e9bd70` | P253本文を実読。P253開始時B16はP265で、P266は未着。P253自身の読了後ref tableもB16 P266 `23e0a185dde2a78b3f6d5dd2ab3b42debd5db8e6`をSHA-only観測・未fetchとする。従ってP266本文/path/blobをP253が読了・集約したとは扱わない。 |
+| Build P253 — supporting docs | 同上 | `codex/returns/build-out/FINAL-v2.md` — `faae89a9adfa83102a82eb9f521ce10258108777`; `codex/returns/build-out/checklist-proposal.md` — `ba5537b7aa76f4cc0bc9e7cb3a566a541eab3fd5`; `codex/returns/build-out/jobs-dossier.md` — `d1679584f1caf8c494451594f02c8b6e39dfebf1`; `codex/sessions/registry.md` — `a4db269a246a7a759dd39d17ce474c02dcdaea3c`; `operations/stability-ledger.md` — `4c1a987d54271672567df429dbb122f3efad4597` | 5 supporting filesのtree/path/blobを確認。これらはP253集約・管理記録で、B16業務原票やowner/claim/receiptの代替ではない。 |
+| 事業1–15 P271 | `23aac56133a884ee472a15118f01f4eddedc57ff` / `7ecf1c8573d8ea870f58a7744fd27e9be23a1dbb` | `codex/returns/businesses-1-15.md` — `c0c04fe4e72bfbac1293159f6bdda27f314ba570` | P271本文を実読。B16 P266 `23e0a185dde2a78b3f6d5dd2ab3b42debd5db8e6`を実読したと同部門が報告している。これはその返却本文の記録であり、35事業の原票・実名owner/claim・receiptを当方が取得した意味ではない。 |
+
+後着P253/P271は開始時cutoffに遡及しない。P267 `fa03045722240e776e4f5c20f0571449b9cef429`はこれらのcommitより後にpushされており、P253集約のsource tableにB16 P267が含まれるとは扱わない。HQ P262、Build P253のP267検証・集約は未確認。P210訂正原典・B16業務原票・特別5件の状態を確定する新しい証跡は今回読了範囲にもない。
