@@ -5451,3 +5451,11 @@ HQ214は親P213 `7f880096fef1624b213b7ab5fd7378bf7d6fe547`、subject `Record pat
 - B01–B15各事業の最新原典row・確認日・receipt（item08）。
 - P210 cutoff不一致を解く訂正commitまたは独立した時刻付き原典。
 - 今回の返却に対するHQ検証と構築集約への収載確認。
+
+### HQ215後着実読（別cutoff・追補）
+
+P226の初回push後に再測定/fetchしたところ、HQ先端はP214からP215へ進んでいた。HQ P215 commit `b24582b9c8e3846aca81f73c9eac66405d6041a4`（親 `10aedbcd7602436aaca68fa06372e61a3be1773a`、subject `Record patrol 215 independent verification`）を実読。`codex/returns/hq.md` blob `0d9396d3667a5076628cfcef58f1fbe05a98267a` の巡回215追補全文を差分で確認した。
+
+HQ215はP214完了先端の照合、構築P217と部門返却の文書cutoff/path/blob照合、およびP210 cutoff表不一致が訂正原典なしで未解消であることを記録している。HQ215の集約表にある自部門cutoffはP225（`3901492052ad97cfa91d9cc26cfa5cb3b6b15cac`）であり、今回の自部門P226はHQ215の作成後のため検証済みではない。HQ215は業務原票、B04/B06のowner/claim、項目5のreceipt、項目6の全ACK、item08原典を新たに提示していない。したがって未取得状態・STOP/HOLD50・判定据置を維持する。HQ215後着分の再測定時点で構築はP217 `2a8fed76918c6f37dc1f07ff2856cb9c912174d6`のまま、P218は未着・未読。
+
+本追補はHQ215の後着文書cutoffを記録するもので、今回返却をHQ検証済みまたは構築集約済みとは扱わない。
