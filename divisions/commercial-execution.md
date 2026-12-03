@@ -930,3 +930,17 @@ HQ199 `codex/hq-return@aa48f6bd9651b74c92da54e4e68aec9dcbd8ad55`の`codex/return
 HQ199はDrive master参照・文書検索を記すが、正規row/key/locatorに対応付けられず業務原票と照合日を確定していない。構築200/201の記録も原票の独立取得を意味しない。照会文は送信しない。STOP/HOLD50維持、対外送信・投稿なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？** 3項目の原票取得と本部照合、P206のHQ・構築次回cutoffでの実読確認。
+
+## 巡回208 — 最新cutoffと未取得項目
+
+開始時に`git ls-remote --heads origin`で実測後fetch。HQ200 `codex/hq-return@72851480fe2878d1ac09718dc4d5ca04c77c1f4d`（hq.md blob `1ed48f6d189630f41a471d685946080591be1b14`）を実読し、商業P205 `2e04a822…`がcutoffと確認。HQ201は開始時ref/treeに存在せず未着・未読。構築201 `codex/build-out@1b72ee6028204f30cce96deab677d589174b1f59`（FINAL-v2 blob `e9c60b0e981c90228e6f119b64ffdadaa56df6b4`）はP205を、構築202 `codex/build-out@e02a60fb0325a6605e044baa8432a33b98d34952`（FINAL-v2 blob `4620c43fbd4b70c0ab50569c74adb4d7a231816d`）はP206 `56194582…`を収載している。現自部門P207 `eb1795f436e024ebe111b8a8088c1036fce70a95`はHQ201未検証・構築202未集約。
+
+| 未取得項目 | 必要な原票 | 持ち主の役割 | read-only取得方法と本部確認 | 状態 |
+|---|---|---|---|---|
+| 正規tracker/custodian | 責任/ACL台帳根拠行、正式tracker登録名・ID/locator・tab/field/log、ACL | 責任/ACL台帳管理者、tracker登録管理者 | 台帳原行でscope/custodian役割を確認後、登録locator・ACL・対象tab/logを突合 | 未取得 |
+| 実担当者 | scope/期間付き現行割当原行、owner/claim欄、変更履歴 | 責任表管理者、または原票で確定したcustodian | 現行行と履歴を取得し、有効期間・owner/claim・対象範囲を照合 | 未取得 |
+| 公式最新照合日 | tracker date fieldまたは公式log原記録（locator、値、timezone、定義、記録時点） | 確定trackerの該当field/log閲覧権限者 | trackerとlogをread-onlyで参照し、値・定義・timezone・最新性を照合 | 未取得 |
+
+文書cutoffの確認は業務原票の確認ではない。照会文は送信しない。STOP/HOLD50維持、対外送信・投稿なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？** HQ201の到着後実読、P207のHQ検証・構築次回集約確認、3項目の原票取得と本部照合。

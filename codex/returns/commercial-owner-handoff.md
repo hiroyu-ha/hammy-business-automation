@@ -1158,3 +1158,17 @@ HQ199 `aa48f6bd9651b74c92da54e4e68aec9dcbd8ad55`（`codex/returns/hq.md` blob `1
 P205返却が未取得としている事項と構築201のsource-read限界に沿った依頼仕様。役割から実名ownerを推定せず、照会文・請求文は送信しない。STOP/HOLD50維持、対外送信・投稿なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？** 3役割から原票を得て本部照合すること、P206をHQ200の後続検証・構築201後続集約で確認すること。
+
+## 巡回208 — 未取得原票の受け渡し仕様（未送信）
+
+開始時`ls-remote`とfetchは成功。HQ200 `72851480fe2878d1ac09718dc4d5ca04c77c1f4d`（hq.md blob `1ed48f6d189630f41a471d685946080591be1b14`）のcommercial cutoffはP205 `2e04a822…`。HQ201は開始時未着・未読。構築201 `1b72ee6028204f30cce96deab677d589174b1f59`（FINAL-v2 blob `e9c60b0e981c90228e6f119b64ffdadaa56df6b4`）はP205、構築202 `e02a60fb0325a6605e044baa8432a33b98d34952`（FINAL-v2 blob `4620c43fbd4b70c0ab50569c74adb4d7a231816d`）はP206 `56194582…`を収載。現在の自部門P207 `eb1795f436e024ebe111b8a8088c1036fce70a95`は後続で未検証・未集約。
+
+| 誰に（役割） | 必要な原票・claim | 返却形式 | 本部が受領後に確認すること | 状態 |
+|---|---|---|---|---|
+| 責任/ACL台帳管理者、tracker登録管理者 | custodian根拠の責任台帳原行、正式tracker登録名/ID/locator、対象tab/field/log、ACL原票 | 非公開read-only提示。公開返却へ個人名・案件値・locatorを載せない | custodian役割、scope、正規登録locator、ACL・対象tab/logの一致 | 未取得 |
+| 責任表管理者、または原票で特定したcustodian | scope/適用期間付き現行割当原行、owner/claim欄、変更履歴・根拠locator | 現行行と変更履歴をread-only提示。公開repoへ実名や案件値を転記しない | owner/claimのscope、有効期間、履歴が一致し実担当者を確認できるか | 未取得 |
+| 正規tracker確定後のdate field/log閲覧権限者 | 公式date fieldまたはreconciliation log原記録（locator、値、timezone、field定義、記録時点） | 非公開read-only提示。公開返却には原票確認前の日付を書かない | 記録が公式最新照合日であること、field定義・timezone・記録時点がtrackerと一致すること | 未取得 |
+
+照会・請求の送信はしない。役割から実名ownerを推測しない。P207は構築202未集約、HQ201は開始時未着・未読。STOP/HOLD50維持、対外送信・投稿なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？** 3役割から原票を得て本部照合すること、HQ201後着後のP207検証確認、構築次回集約でのP207収載確認。

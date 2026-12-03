@@ -2220,3 +2220,44 @@ cutoffの差を記録する。HQ198（tip `61e50bdb…`）と構築199（tip `93
 3項目は未取得のまま。依頼セットは下書きのみで、照会文は送信しない。STOP/HOLD50維持、対外送信・投稿なし、判定変更・PASS格上げなし。定期job変更・新規作成・再有効化・実行・再送なし。
 
 **やりのこしたことは？** P206をHQ200の次回検証・構築201以降の次集約で実読照合すること。上記3項目の原票とowner/claimを持ち主から取得し、本部が照合すること。
+
+## 巡回208 — HQ/構築cutoff更新
+
+### 開始時実測・取得範囲
+
+開始時に`git ls-remote --heads origin`で全branch先端を実測し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`で取得した。通信エラーはなかった。fetch後先端は測定値と一致した。
+
+| branch | 巡回208開始tip |
+|---|---|
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `codex/build-out` | `e02a60fb0325a6605e044baa8432a33b98d34952` |
+| `codex/hq-return` | `72851480fe2878d1ac09718dc4d5ca04c77c1f4d` |
+| `codex/businesses-1-15-return` | `5bc78d40525820273aa0a4c0fc78081fd183e557` |
+| `codex/businesses-16-50-return` | `77668c59514d0d53c759a3662a2cc267d41f3d0a` |
+| `codex/businesses-51-100-return` | `30915cfd56c3165ce7c93b92371b4685080d2463` |
+| `codex/commercial-return` | `eb1795f436e024ebe111b8a8088c1036fce70a95` |
+| `codex/core-return` | `eba616ff1bfb1fdbbd6a9792c5d017d92ee2d023` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+
+HQ200 `codex/hq-return@72851480fe2878d1ac09718dc4d5ca04c77c1f4d`（`codex/returns/hq.md` blob `1ed48f6d189630f41a471d685946080591be1b14`）を実読した。HQ200のcommercial cutoffはP205 `2e04a822c254598b1ed0d0f64109ff530b702dc8`。HQ先端は開始時もこのSHAで、subjectは`Record patrol 200 independent source review`。HQ201のcommit・本文は開始時ref/treeで見つからず、未着・未読。
+
+構築201 `codex/build-out@1b72ee6028204f30cce96deab677d589174b1f59`（FINAL-v2 blob `e9c60b0e981c90228e6f119b64ffdadaa56df6b4`）と、後着済み構築202 `codex/build-out@e02a60fb0325a6605e044baa8432a33b98d34952`（FINAL-v2 blob `4620c43fbd4b70c0ab50569c74adb4d7a231816d`）の該当節を実読した。構築201はcommercial P205を収載。構築202はcommercial P206 `561945826b5c8e6ff656774bf46a5bcc213076c8`の3文書を収載し、HQ200/P200 cutoffと後続部門tipの違いを記録している。現自部門tip P207 `eb1795f436e024ebe111b8a8088c1036fce70a95`は構築202 cutoff後で未集約。従ってP206の集約は確認済み、P207は未集約。
+
+| P207の現在文書 | blob SHA（開始時tipのtree） |
+|---|---|
+| `codex/returns/commercial-execution.md` | `178f0ec9aa0408b971d246cad898a7db77c528ef` |
+| `codex/returns/commercial-owner-handoff.md` | `6e42f831db327d3e82624a5f0edfbec2aaae9d06` |
+| `divisions/commercial-execution.md` | `403fb95f8d020387c0b5df0b83d4d807269fd317` |
+
+### 最新cutoffで残る未取得項目・取得方法
+
+| 項目 | 必要原票・owner/claim | 持ち主の役割 | 次に試すread-only取得経路／本部の確認 | 状態 |
+|---|---|---|---|---|
+| 正規tracker・custodian | 責任/ACL台帳のcustodian根拠原行、正式tracker登録名称/ID/locator、対象tab・field・log、ACL権限原票 | 責任/ACL台帳管理者、tracker登録管理者 | 責任台帳の根拠行でscopeとcustodian役割を確認し、登録台帳のlocatorを取得。ACL原票と実際の対象tab/logの対応をread-onlyで照合する。 | 未取得 |
+| 実担当者 | 対象scopeと適用期間付き現行assignment原行、owner/claim欄、変更履歴・根拠locator | 責任表管理者、または原票で確定したcustodian | 現行割当原行と履歴をread-only取得し、有効期間・scope・owner/claimの対応を本部が照合する。実名は原票確認まで記録しない。 | 未取得 |
+| 公式最新照合日 | 正規trackerの定義済み日付field、または公式reconciliation log原記録（locator、値、timezone、field定義、記録時点） | 確定trackerの該当field/log閲覧権限者 | trackerをread-onlyで開きdate fieldと公式logを確認。値・timezone・定義・記録時点を本部が照合する。最新日そのものは原票確認まで未取得。 | 未取得 |
+
+HQ200と構築201/202の文書確認は業務原票の取得・真正性の証明ではない。HQ201は未着・未読。P207は構築202 cutoff後で未集約。照会文は送信していない。STOP/HOLD50維持、対外送信・投稿なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？** HQ201到着後に実読しP207の検証範囲を確認すること。P207を構築の次回集約で確認すること。3項目の原票とowner/claimを持ち主から取得し、本部が照合すること。
