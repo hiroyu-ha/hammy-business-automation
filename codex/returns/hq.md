@@ -5493,3 +5493,7 @@ STOP・HOLD50を維持。対外送信・応募・投稿・納品なし。判定�
 - 商業tracker/custodian、実担当claim、公式最新照合日原票は未取得。P245商業返却は開始時未着・未読として区別した。
 - 既存7 jobの全履歴・配信receipt・宛先側受領/適用/拒否・settings audit・独立重複照合・7日安定記録は未取得。
 - P210 cutoff表の不一致を解く訂正commitまたは独立した時刻付き原典を取得する。
+
+### push後のref前進（SHA-only・本文未読）
+
+巡回235記録をpush後の`git ls-remote`で、B1 `b1c3fa87eb467bd42c65a1214aafd66f70a4d3af`→`fbab26e3dadd8dfa326edc79d2185e526aeaf619`、B16 `d78c61b07cdcc077e46a6b1754845056ec9863c9`→`d78c61b07cdcc077e46a6b1754845056ec9863c9`（不変）、B51代替 `dcf88449f821c5c2ab26cea0bc8c6be692e12a72`→`c4d7acba49e21bde6ea1d1bfd4def0913db36b71`、商業 `d25bda61cd2a3283e1845c9f3ae76b2aa0ea1f2c`→`3a24b7655d8116c1c34d6c89350338f4df603c54`、CORE `3fb9ad930d815c94cbc81c6b88a0fbeea3a3ff69`→`4d6b46f830a196aeb11a6447cf1a6d83476ef791`へのref前進を観測した。これらはpush後のSHA-only値で、本文・path/blob・巡回番号・完了状態は未確認。巡回235の実読cutoffに遡及適用せず、未読・未検証として扱う。Build `09d8b07a0be5d8380c89aa0f94e0fa487700204d`、HQ push先端`f028d92f060e0ef3c4aa2e64c82a3f92aaf5ba88`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`はこの測定では不変。
