@@ -2690,3 +2690,25 @@ P232のHQ実検証commitは`edc3b28…`、指定された`70c326…`はその子
 ### push準備中の後着ref再測定（約21:15 JST、SHA-only）
 
 Build P228は`09d8b07a0be5d8380c89aa0f94e0fa487700204d`のまま。HQ `1f62259b90d59d7de7c2038382892ececc4f1bed`、B1 `fbab26e3dadd8dfa326edc79d2185e526aeaf619`、B16 `d78c61b07cdcc077e46a6b1754845056ec9863c9`、B51–100 `fe49486b28617b22b00c9b009e76b1dfcbbb9bdc`、商業 `3a24b7655d8116c1c34d6c89350338f4df603c54`、CORE `4d6b46f830a196aeb11a6447cf1a6d83476ef791`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`を`ls-remote`で測定。読了cutoff後のref前進をSHAだけで記録し、本文を未読のため未集約。
+
+## 巡回230集約（2026-12-03 JST）
+
+巡回229完了SHA `3567e863480a77e36f5b47400601a21386ecfa9d` は開始時のbuild-out `ls-remote`およびHEADと一致。parent `a65782c0b560b42ad43dfa662a136e90640c24ae`、subject `Aggregate patrol 229 HQ and department returns`。開始時の実測ref: HQ `a2929da2233efc388dfb9c19cce780c42032b2d7`; B1 `6444ca4ab84079409687ef5a8a63b1446bf6ce3d`; B16 `5de3ef8a2003d5a91ac789fec2536567c69e1789`; B51代替 `0e1ac9598ea4d594647a7d2aa6a746ac8d34bcf0`; commercial `ba150b87af89a35f0a95d370e17f3f0a8e8ef164`; CORE `f8d51ec30a187869b275585c8cc97fab827702c9`; feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。
+
+| 対象 | 実読commit / parent | 実読path — blob SHA |
+|---|---|---|
+| HQ P236検証本体 | `ea79e97dfe6907b9ec98a5bb24e1c5bf6f046e45` / `1f62259b90d59d7de7c2038382892ececc4f1bed` | `codex/returns/hq.md` — `f45da2a7057db869aed799bfd62bb20b5aaf0460` |
+| HQ P236後続ref注記 | `a2929da2233efc388dfb9c19cce780c42032b2d7` / `ea79e97dfe6907b9ec98a5bb24e1c5bf6f046e45` | `codex/returns/hq.md` — `4e376e95d650461820c434cd77b8cc2c653fcbe4` |
+| B1 P249 | `6444ca4ab84079409687ef5a8a63b1446bf6ce3d` / `fbab26e3dadd8dfa326edc79d2185e526aeaf619` | `codex/returns/businesses-1-15.md` — `2bb68a41bd0dd0e64a85a1a363873048f559c251` |
+| B16 P239 | `5de3ef8a2003d5a91ac789fec2536567c69e1789` / `d78c61b07cdcc077e46a6b1754845056ec9863c9` | `codex/returns/businesses-16-50.md` — `c5be3d5783b3abc93b67fd4fbf8dc16d935363ed` |
+| B51–100 alt P255 | `0e1ac9598ea4d594647a7d2aa6a746ac8d34bcf0` / `fe49486b28617b22b00c9b009e76b1dfcbbb9bdc` | `codex/returns/businesses-51-100-patrol255.md` — `eb7be7304e159d86c33af29b50a3cf1f48c4ac77` |
+| 商業P246 | `ba150b87af89a35f0a95d370e17f3f0a8e8ef164` / `3a24b7655d8116c1c34d6c89350338f4df603c54` | execution `5ace4b2b979438c8a3b23bf8604857922efe3d9e`; handoff `642a0e1ac5c0fad021e1bdfb44b3ac19a0b1df73`; division `edea3d43f316b809ddd4a2c9bf5e29fde928937e` |
+| CORE P249 | `f8d51ec30a187869b275585c8cc97fab827702c9` / `4d6b46f830a196aeb11a6447cf1a6d83476ef791` | `codex/returns/core.md` — `b2e5be1196bbbb732f1f0f6065ba05746b53450e` |
+
+HQ P236本文の文書cutoffはB1 P248、B16 P238、B51代替P253相当、商業P245、CORE P248、Build P228。今回読んだ各部門tipはその後続なのでHQ検証済みではない。HQ P236後続noteはBuild P229、B51 P254、CORE P249をSHA-onlyで記録する。HQ237は初回cutoff時未着・未読。P210訂正commit/独立時点差原典なし・未解消。事業51–100元レーン未読。原票・claim・receipt・Windows11群は未取得。判定・PASS格上げなし。STOP/HOLD50維持。
+
+同時刻のread-only automation peekは既存7 exact IDのみ。6 active/enabled、1 finished/disabled。daily09:30/15:30/21:30 IDでrun `e42b0ed3-5cc4-832c-9a7a-eba7f5c23c00`が21:26 JST開始・in_progress。delivery receipt/重複照合なし。状態詳細はjobs dossierとstability ledgerに記録。セレブリックス関連の新しい作業記載は今回読了差分では確認しなかった。
+
+### 巡回230読了後のref測定（SHA-only）
+
+2026-12-03 21:33 JST頃の再`git ls-remote`でHQ `6486c7bf9edd0be3e4941dfa11e4b09545e7217e`、B1 `33bcd02db1c42bbee007cd85a1d28fd6e1d17bea`、B16 `44946659476617d431bdc42681403fec54da9aa8`、CORE `0290f2d8fd075cdb9d06731ba4b7e28b8972e375`へのref前進を確認。開始時に読了したHQ P236/指定後続注記、B1 P249、B16 P239、CORE P249より後着。各後着refはSHA-only、未fetch・未読・未集約。内容、巡回番号、完了/検証は推測しない。Build `3567e863480a77e36f5b47400601a21386ecfa9d`、B51代替`0e1ac9598ea4d594647a7d2aa6a746ac8d34bcf0`、商業`ba150b87af89a35f0a95d370e17f3f0a8e8ef164`、feat`7c5bc3676093a65d7c60865734f8ca683a3f5dc5`は不変。

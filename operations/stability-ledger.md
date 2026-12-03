@@ -1328,3 +1328,19 @@ peekはread-only metadataのみで、全run履歴・receipt・宛先側受領/�
 | `6b05900f418481918dd2d08bec65ef5a` | active/enabled | `e07ab646-b650-832f-a084-b4abb39a5ed1` 20:45 / 20:48:08 / 20:50:26 | completed; latest-result ID一致; delivery unknown | 独立照合なし。receipt/宛先event未取得 |
 
 **重複:** 全run履歴、payload/stable business ID/idempotency key、delivery receipt ID、宛先側受信/適用/拒否eventを同一キーで結ぶ証跡は未取得。重複の有無は未確認。**復旧:** このpeekでは当日復旧eventを観測していないが、復旧履歴全体を確認したことにはならない。**安定性:** 同じ暦日の追加観測で、7日連続安定を認定しない。**境界:** jobの作成・変更・改名・再有効化・手動run・再送はしていない。STOP/HOLD50維持、外部送信なし。
+
+## 2026-12-03 JST — 巡回230 read-only観測（21:27）
+
+同一暦日の追加観測であり、安定日数は増えない。実測は既存7 exact IDへのread-only peekのみ。周期と全metadataは[`jobs-dossier.md`巡回230](../codex/returns/build-out/jobs-dossier.md)に記録。
+
+| job ID | 状態 | peekで見えた最新run（予定/開始/完了 JST） | 結果・receipt | 重複 |
+|---|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | active/enabled | `ef94e423-0210-8323-8c6e-830414e1aa15` 21:00 / 20:56:06 / 21:00:53 | completed; delivery unknown | 未確認 |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | active/enabled | `0ebecae8-cde4-832b-9fc0-e170a7ef30bc` 21:09:49 / 21:09:57 / 21:15:56 | completed; delivery unknown | 未確認 |
+| `6b0637c0d84c81918b39426079e2bdbe` | finished/disabled | peek上は12/03 runを確認せず。最新record `5159a553-8018-8332-a65a-06faa58a1a75`は11/30 23:01:48 / 23:07:57 | completed; delivery unknown | 未確認 |
+| `6b0613a89ce081918c5eafe9357893c6` | active/enabled | `e42b0ed3-5cc4-832c-9a7a-eba7f5c23c00` 21:30予定 / 21:26:02開始 / 完了なし | **in_progress**。最新resultは旧run `f4e8dd2f-7184-8324-9981-06418a0f8baa`。新run結果/receipt未取得 | 未確認 |
+| `Automation_ef584e3760788191bc70294b263500b4` | active/enabled | `83e1c0da-3b30-8323-96d5-9457fea27f4b` 08:00 / 07:59:31 / 08:04:05 | completed; delivery unknown | 未確認 |
+| `6b05ba93e590819189c44d2e0b766710` | active/enabled | `2f77fa2d-afb8-8331-957c-673c935fb082` 21:00 / 20:55:15 / 20:57:31 | completed; delivery unknown | 未確認 |
+| `6b05900f418481918dd2d08bec65ef5a` | active/enabled | `e07ab646-b650-832f-a084-b4abb39a5ed1` 20:45 / 20:48:08 / 20:50:26 | completed; delivery unknown | 未確認 |
+
+管理状態は6 active/enabled、1 finished/disabled。scheduled_for/start/endはautomation metadataからJST換算。completedはrun記録上の結果で、配信成功を意味しない。全run履歴、receipt、宛先側受領/適用/拒否event、設定監査、payload/stable business ID/idempotency keyの照合資料は未取得。したがって当日の全発火・重複なし・配信成功は独立確認できない。復旧eventは今回peekでは見えなかったが、復旧履歴全体を確認したとは扱わない。7日連続安定とは認定しない。job変更・新規作成・再有効化・手動実行・再送なし。STOP/HOLD50維持、対外送信なし。
