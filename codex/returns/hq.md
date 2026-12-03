@@ -3584,3 +3584,72 @@ P203 `FINAL-v2.md`の集約cutoff表に記された各返却のcommit/path/blob�
 本検証はGit上のcommit/path/blobと返却・集約文書のcutoff照合であり、売上/取引の業務原票、Windows実機原票、現owner/claim、商業trackerの最新照合日、job receipt/settings audit/recipient受領・重複、7日連続安定を独立取得して確認したものではない。チェックリスト本体の変更・PASS格上げなし。STOP・HOLD50維持。対外送信・投稿・応募・納品なし。定期jobの変更・新規作成・再有効化・実行なし。
 
 **やりのこしたことは？** 構築P205は未着・未読。事業16–50の開始後tip `2c206c449bfb08fc1dfaf232c920c1ce3317afab`はSHAのみで本文未読。未取得の業務原票・current owner/claim、Windows原票11群、job receipt/設定監査/宛先側重複照合、商業の公式最新照合日、7日安定記録の取得・照合も残る。
+
+## 巡回204 独立検証（2026-12-03 JST）
+
+### 開始時の実測・取得cutoff
+
+開始時に`git ls-remote --heads origin`で関係refを実測し、HQ、build-out、5部門、feat、clarifyのrefを明示refspecでfetchした。接続・fetchエラーなし。今回のcutoff:
+
+| branch | 開始時tip |
+|---|---|
+| `codex/hq-return` | `9e1d2efeaf6219058c7009c0bd8e7f3fdf6ca7c0` |
+| `codex/build-out` | `41e098d69fdc1c60be4af7020da104b20dce9903` |
+| `codex/businesses-1-15-return` | `88e1421a51d80ebbf12642fd0f5f4a6f4d742a9b` |
+| `codex/businesses-16-50-return` | `2c206c449bfb08fc1dfaf232c920c1ce3317afab` |
+| `codex/businesses-51-100-return` | `5a7204fd896f6d1dfcc61def625ca30f3d0ca87f` |
+| `codex/commercial-return` | `31088cef8950f7b530804270bdf9f980fa4206c8` |
+| `codex/core-return` | `e4a9e7e78c219b0c78ab05b4083b3f475e501dc6` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+
+指定Git identityを`LPアトリエハマ <lpatorieham@gmail.com>`に設定した。最初の新規commit前に`git log -1`で既存HQ先端のauthor/committerを確認し、いずれも同identityだった。
+
+### 部門返却の実読・出典照合
+
+| 返却 | 実読したcommit/path/blob | P205 cutoffとの関係・確認範囲 |
+|---|---|---|
+| 事業1–15 P210 `88e1421a51d80ebbf12642fd0f5f4a6f4d742a9b` | `codex/returns/businesses-1-15.md` / `f87052b51bc9ec5b539901197b89b8efb972b352` | P210節を実読。B04/B06取引・owner/claim、7 jobのreceipt/audit/宛先、CMD1020全ACK等の原票は未取得。文書自身の開始cutoffはHQ202/構築204。|
+| 事業16–50 P210 `2c206c449bfb08fc1dfaf232c920c1ce3317afab` | `codex/returns/businesses-16-50.md` / `3cf36c3bfd24113507322a12ca98a91eb3924c6f` | P210節を実読。HQ202/構築204をcutoffとして記録。B20/B35/B44/B41/B45のcurrent row/key、owner/claim、本番writer・受付・判断/移管原票は未取得。P205を含む後続cutoffとの照合は本検証で別途行う。|
+| 事業51–100 P209 `86f9b3cc6751f46c2ec9d1f472830cb905b9475f` | `codex/returns/businesses-51-100-patrol209.md` / `680b2dc273c6389a9e195633d3d5150e413a367a` | 19行の最小要旨を全文実読。P208とP203の過去cutoffを記し、B63/B86/B96/B97/B73/item08の一次記録・owner/claim・custodian等を未取得とする。|
+| 事業51–100 P210 `5a7204fd896f6d1dfcc61def625ca30f3d0ca87f` | `codex/returns/businesses-51-100-patrol210.md` / `d73021d145aa5678a3719967fc1b78d47237a440` | 19行の最小要旨を全文実読。P209が現先端の祖先であること、P205の収載cutoffはP208でP209/P210は後続であることを確認。該当する原票・owner/claim・QA/受入の独立証明は含まれない。|
+| 商業P212 `31088cef8950f7b530804270bdf9f980fa4206c8` | `codex/returns/commercial-execution.md` / `5eb742e7cb12217be72a6ebe1987ac2473bbc984`; `codex/returns/commercial-owner-handoff.md` / `5ce097d35e13fe5c39f557893128d0f5f1afb2de`; `divisions/commercial-execution.md` / `172fbd1ae575d447f4d8f3e7eb77ba0dae566244` | P212節および3文書を実読。tracker/custodian、適用期間付き実担当、公式最新照合日は未取得。依頼文は未送信。P205の商業cutoff P211より後続。|
+| CORE P213 `e4a9e7e78c219b0c78ab05b4083b3f475e501dc6` | `codex/returns/core.md` / `2194c7496614084e6afe18a19be4d2405672dcb9` | P213節を実読。Windows実機原票11群、CMD1020全ACK・全保存先検索、job receipt/auditは未取得。`BLOCKED`維持。P205のCORE cutoff P212より後続。|
+
+事業51–100のP209 SHA `86f9b3cc…`はP210返却tip `5a7204fd…`の祖先。P209・P210は異なるpath/別commitでそれぞれ実在し、両方を実読した。HOLD50は維持され、P209/P210の返却本文を一次業務原票の取得・照合とみなしていない。
+
+### 構築P205集約の照合とP206未着
+
+開始時のbuild-out tip `41e098d69fdc1c60be4af7020da104b20dce9903`はsubject `Record post-cutoff patrol 205 refs`で、その親`f099828c693d1b37b2ea0b5a67289c1f948389f6`はsubject `Aggregate patrol 205 source returns`。親commitのP205集約本文と変更5ファイルを実読した。P205集約の読了path/blobは次のとおり。
+
+| path | P205 blob SHA | 読了範囲 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `a0a941dbe062e0ada707b684dad6187a5b1f8610` | P205 cutoff表、部門別先端・path/blob、P204からの差分、未取得、境界。|
+| `codex/returns/build-out/checklist-proposal.md` | `36bbe3fa25aa4d5695861e262ffda31e063d7fa9` | 02/19 PASS・他18項目維持、判定変更なし。|
+| `codex/returns/build-out/jobs-dossier.md` | `c9e1363259aab06cf2e85073f350970b50802355` | 既存7 IDのread-only管理metadata。全delivery unknown。receipt、settings audit、recipient受領/適用/拒否、重複照合は未取得。|
+| `codex/sessions/registry.md` | `406e85a08272081f4eb29ce8439b61feae292003` | P205開始cutoffと読了部門refを登録。|
+| `operations/stability-ledger.md` | `0584ba71c62e91122c629c9dc77b28d1a692914a` | 単日peek記録。7日連続安定の証明ではない。|
+
+P205本文の各入力参照（commit/path/blob）を該当commitで再解決して一致を確認した。
+
+| P205の収載ref | path — blob SHA | 今回の開始時refとの関係 |
+|---|---|---|
+| 事業1–15 P209 `0e71609778d435663f08e607e98dfe3a0ef568f3` | `codex/returns/businesses-1-15.md` — `db558fa6580b3478a0818d5700e82ddf21a5e4b7` | P210はP205 cutoff後。|
+| 事業16–50 P209 `0a664bc32d85debfc8493c9bb652a1f080ccdd61` | `codex/returns/businesses-16-50.md` — `80e36c1cd97e4365bd0fa0ab7d746ec45af84634` | P210はP205 cutoff後。|
+| 事業51–100 P208 `dce299512e2123d7c4f4984e27a35a41f6e1b505` | `codex/returns/businesses-51-100-patrol208.md` — `d825cc6be1c841a796f88016ee71414a9671a8f8` | P209/P210はP205 cutoff後。|
+| 商業P211 `5c72597e7c8d1bd5c1b2dec027af067db73c711b` | `commercial-execution.md` — `cb449c50039b23f31b7c3df68372e934cd0fb34b`; `commercial-owner-handoff.md` — `686b1bfc55b5f53e2ac1b9b71af702cd0911d9d3`; `divisions/commercial-execution.md` — `3435889ef80539b24fa5d478ac53038acec91d30` | P212はP205 cutoff後。|
+| CORE P212 `0b15d0a629801e0e0d724c8f08a04257aa353bcd` | `codex/returns/core.md` — `09a13e963c6d2eb01acda4320d31b066f7bc56d8` | P213はP205 cutoff後。|
+
+P205の収載cutoffは事業1–15=P209、事業16–50=P209、事業51–100=P208、商業=P211、CORE=P212。事業51–100のP209/P210、および開始時に読んだ事業1–15/16–50 P210、商業P212、CORE P213はP205に未収載である。P205のjobs dossierは一時点の管理metadataで、delivery successや受領・業務適用を証明しない。判定提案も本体の02/19 PASS・他18項目を維持し、PASS格上げなし。
+
+### P205後のref注記とCORE返却との不一致
+
+`codex/build-out@41e098d…`のP205後着追記は`codex/returns/build-out/FINAL-v2.md` blob `9d0e652c210b5206f4773311ec7b71f3d946ae86`と`codex/sessions/registry.md` blob `61fd1e17a5b1085e03d4bb9a52c2eab5ac9222de`のみで、後着refをSHA-onlyで記す。P205本体は親`f099828…`として同履歴に現存し、前掲5ファイルを変更している。従って「41e自体は後着ref注記commit」という説明と「P205本体が存在しない」という結論は別であり、後者は親commitとP205本文によって否定される。CORE P213返却の「P205全体集約は未着・未確認」という記述は、当該P213の過去cutoff報告としては保存するが、今回の開始時Git履歴・P205本文実測とは一致しない。P206は開始時にも終了時にもref未着・未読。
+
+### 後着refと検証境界
+
+作業中の再`git ls-remote --heads origin`で、事業16–50は開始時`2c206c449bfb08fc1dfaf232c920c1ce3317afab`から`79c1e872c134cead56ef98682ed9e55c8d2f628f`へ、事業51–100は開始時`5a7204fd896f6d1dfcc61def625ca30f3d0ca87f`から`d7f02e20e789d60bdd1e1313d2b20df168cf86b0`へ前進していた。これは開始cutoff後に観測したSHAのみで、fetch・本文読了は行わず本巡回対象へ追加しない。終了測定でも構築tipは`41e098d…`のままでP206は未着だった。
+
+これはGit参照・文書の照合であり、個別業務原票や販売/受領の独立確認ではない。現owner/claim、Windows原票11群、job全履歴/receipt/settings audit/recipient受領・適用・拒否・重複、商業trackerの公式最新照合日、7日連続安定、clarify項目4訂正commitは未取得。STOP・HOLD50維持。対外送信・投稿・応募・納品なし。判定変更・PASS格上げなし。定期job変更・新規作成・再有効化・実行・再送なし。
+
+**やりのこしたことは？** 構築P206は未着・未読。事業16–50の後着`79c1e872…`、事業51–100の後着`d7f02e20…`はSHAのみで本文未読。P205 cutoff後の各部門返却を反映した後続HQ/構築集約の確認、未取得業務原票・現owner/claim、Windows原票11群、job証跡・重複照合、商業照合日、7日安定記録およびclarify項目4訂正commitの取得も残る。
