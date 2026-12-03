@@ -2132,3 +2132,17 @@ P210 cutoff不一致は訂正要・未解消。訂正commit/独立時点差原�
 - 正規tracker/custodian、実担当assignment/claim、公式照合日field/audit eventの原票取得と本部照合。
 - P210不一致の訂正根拠または独立時点差原典と訂正要否の確認。
 - Build229の後着本文確認（別cutoff）。
+
+## 巡回247追記 — cutoff状態と未取得原票
+
+巡回246完了SHA `ba150b87af89a35f0a95d370e17f3f0a8e8ef164`は開始時ls-remoteのcommercial先端と一致（本文の完了時刻21:22:19 JST、Git author時刻21:22:00+09:00）。HQ P237検証本文は`e1d78d16f922b44911dce9a2e6dc7f53d6694263`（hq.md blob `6a48d451354acc681613bba4164380a60810a817`）、先端`6486c7bf9edd0be3e4941dfa11e4b09545e7217e`は後続ref記録。HQ cutoffはcommercial P245までで、P246は未検証。
+
+Build P229 `3567e863480a77e36f5b47400601a21386ecfa9d` FINAL-v2 blob `c85cb520c8ec53b58cd28e3446be460c29cea992` のcommercial cutoffはP244であり、P246は未収載。開始時にBuild P230 commit `076642da9e60d279407249b4c37e6915a8af22a6`（FINAL-v2 blob `42112d4935b7f38f5b93a80d0e59829cf408cfdc`）もremote tipとして実在し、同FINAL-v2はP246を文書参照として収載。したがってP230を未着とはしない。完了画面・時刻は別途未確認。P230収載もHQ検証や業務原票照合ではない。
+
+正規tracker/custodian、実担当の有効assignment/claim、公式照合日field/audit eventは未取得。原票の持ち主役割と承認済みread-only経路は前巡回の3項目表のとおり。本部照合も未実施。P210 cutoffは訂正要・未解消。訂正原典・時点差証拠・訂正要否の確定根拠なし。照会文は送信していない。STOP・HOLD50維持、対外送信・判定変更・PASS格上げなし。
+
+### やりのこしたことは？
+
+- 3項目の原票取得と本部照合。
+- P210不一致の訂正根拠または独立時点差原典の取得。
+- P246のHQ検証とBuild230完了画面状態の確認。
