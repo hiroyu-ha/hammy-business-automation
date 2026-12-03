@@ -8797,3 +8797,46 @@ STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募
 P269の開始cutoffはB1 P285で、本部/Buildの読了記録はB1 P286後続検証を確認していない。P312の代替レーン記録と商業P290も業務原票を新規取得したものではない。7 jobのpeekは本巡回で再実行していない。STOP・HOLD50維持、判定変更・PASS格上げなし、対外送信・応募・投稿・納品なし。job/queue/model/settings変更なし。
 
 **やりのこしたことは？（巡回287）** 上表のClarify/B04/B06/項目5/6/item08/P210/Windows/CMD1020/B51通常laneの原票取得と照合、P283 parent・P303/P304・P302/P303の訂正原典取得、Build/HQ後続cutoffにおける自部門P286の収載確認が残る。
+
+## 巡回288 — 自部門自己点検・後着refの照合
+
+### 開始時の測定と実読範囲
+
+開始時`git ls-remote`で自部門先端`a59dc5dd29c2b7bf478947e6590af6b224e729ab`を確認。巡回287完了SHAと一致した。開始時のidentityは`LPアトリエハマ <lpatorieham@gmail.com>`。対象headsを明示fetchし、ref・親・本文path/blobを照合した。今回の確認はGit返却とDriveの限定read-only検索であり、案件原票の独立監査ではない。
+
+| lane / cutoff | commit / parent | 実読path — blob | 確認範囲・留保 |
+|---|---|---|---|
+| 自部門 P287 | `a59dc5dd29c2b7bf478947e6590af6b224e729ab` / P286 `45ec52839a69db818f400d9083679392c72add0c` | `codex/returns/businesses-1-15.md` — `a675af48936019f2bd2410d6ea31d345323aa492` | 巡回287追記を確認。P283 parent欄の誤記、未取得のままの業務原票、P286後続収載の未確認を継承。 |
+| HQ P276 | `918953aed0223794d36313a0581d2e4fdac1c546` / P275 `c5f6cb0f0f66544735aec5c332d1cd7c0d204d5c` | `codex/returns/hq.md` — `3b8372f9dea0e1da6af8586a86bb2015cdf8baea` | P276追加差分を読了。自部門P286のSHA/path/blobを明記した文書検証を確認。P287は対象外。owner/claimや業務原票の検証ではない。 |
+| Build P269 | `df79ece16842ee44765a098a115daa757b8543bf` / P268 `7691feea87e25bac397dc67930d18ac7bd16e710` | `codex/returns/build-out/patrol-269.md` — `5a96adde8807ba00468209068cbe41738b128647`; `FINAL-v2.md` — `f77228a36230f2208fafc24fba1b2f563eb378b7` | cutoff表は自部門P285。FINAL-v2のP269集約はP285を記し、P287の収載は確認できない。別laneの文書cutoffであり、今回の自部門先端には遡及しない。 |
+| 事業16–50 P286 | `d0274053ada1bcc20978b33201e4cb956e3dc0b2` / P285 `de23ab52ed95aa3b33eba8ed498e4d65b4b2f3b9` | `codex/returns/businesses-16-50.md` — `4379466a1bb1d5c9190b06572e56afe183d530e3` | P286差分を読了。HQ P276・自部門P287・B51 P313を文書cutoffとして扱う。P276/Build P262 blob差等の訂正原典は未取得。 |
+| B51–100代替 P313 | `2f1b7ed295dfe628bcb712fc0f41eeee73207a47` / P312 `dcf2062b7956dea5c1f103aa96fb8744c15a4202` | `codex/returns/businesses-51-100-patrol313.md` — `12904493eb66d651083bebb69e3ea638ef43b160` | 開始時ls-remoteで確認し実読。HQ P276・自部門P287・商業P290の記載SHAとP312本文blobを突合したと記録。P313は代替laneであり通常元lane/業務原票ではない。 |
+| 商業 P290 | `296d7857f4d1c8b425af5c07e7af1ef5f4a2b8f6` / P289 `b0e6f5871d7d592f93c0d4ca4fa6ca56da987f59` | `codex/returns/commercial-execution.md` — `e3be08ce9c94a0dedd945308d8a6d372890fb74d`; `commercial-owner-handoff.md` — `2b926b84b20c3407776945f060d276619d09f6db`; `divisions/commercial-execution.md` — `5a15bfb073af9659520c4eb887b92a9277a1f774` | P290三文書の追記を読了。P312をBuild P269/HQ P276 cutoff後として区別。tracker・owner/claim・公式照合日の原票は未取得。 |
+| CORE P295 | `73ebe8fa2560e3004c712ed9ad0dc064136f6264` / P294 `fd7807fbedbfde0873a1bbe5f5ccab58c0f0503c` | `codex/returns/core.md` — `2b1425a08e0f45d41c29a39a804aa97686fe767a` | P295記載を確認。Windows原票11群とCMD1020 issuer/実行/receiver証跡は未取得、`BLOCKED`維持。 |
+| Clarify / feat | Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`; feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | Clarify `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a`; `acceptance/checklist-20.md` — `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` | Clarify公開refは不変。項目4のtip記載と「未取得なし」行は矛盾し、private全ref inventoryも未取得。Checklist参照のみで判定変更なし。 |
+
+### 追測定後のB51 P314
+
+二回目の`git ls-remote`でB51代替refがP313からP314へ進んだことを確認し、P314を別cutoffとしてfetch・実読した。P314 `baad1eaf7487d088e5eef3e9b66c988f60bfe135` / P313 `2f1b7ed295dfe628bcb712fc0f41eeee73207a47`、`codex/returns/businesses-51-100-patrol314.md` blob `e865821ffa5566e52fb2071e57c30fb243428282`。P314はP313、CORE P295、B16 P286を読むが、P210原典・参照差の訂正原典・通常元lane・5事業とitem08全50件の原票は未取得と記録している。代替laneのcutoffであり、通常laneの収載・業務完了を示さない。
+
+### cutoff修正と未取得項目の閉じ方
+
+- **収載状況の修正:** 巡回287の残件に「P286の後続HQ/Build収載確認」とあった。今回、HQ P276本文で自部門P286のSHA/path/blob記載を確認したため、P286のHQ文書収載は確認済み。Build P269の本文表/FINAL-v2は自部門P285までで、P286/P287を含む後続Build cutoffは未到着・未確認。現在の自部門P287はHQ P276/Build P269の記録範囲後であり、後続収載は未確認のまま。
+- **P283 parent誤記:** 自部門P283実parentは`dfe08e585b50ca763dd4d854cf25162fdb9e7761`。HQ P274とBuild P268のparent表記`2a2a2b2…`との不一致を解く訂正原典・作成元commitは未取得。P286/P287もSHA/path/blobと実parentを区別し、文書言及だけでは訂正済みにしない。
+- **Build/Commercial cutoff:** Build P267表のB16 P280収載とCommercial P286の反対説明は、Commercial P287以降の累積文書で説明訂正済み。履歴commitとscope/ref/測定UTCの権威記録は別問題で、訂正原典未取得。
+- **Drive限定検索:** HQマスター候補のmetadata/語句をread-onlyで確認したが、B04/B06の案件ごとの正規locator・owner/claim・注文/提供/受領receipt・QA/受入を一体で照合する原票一式は特定できなかった。検索結果やマスター中の言及は原票の代用にせず、B04/B06は未取得維持。顧客値・個人名・Drive識別子は公開返却へ記載しない。
+
+| 未取得項目 | 必要な取得先の役割と記録 | 読み取り専用の次手・閉じる条件 |
+|---|---|---|
+| Clarify項目4 | private repository owner/maintainer: 全branch/tag/ref/tip inventory、測定UTC、作成者の訂正commit | refs API等で全scope/OIDを一覧化し、section 4と末尾未取得行の矛盾を直したcommitと本文を照合。 |
+| B04/B06 | 調達・取引台帳custodian、案件owner、購入者側の受領/QA custodian | 同じ案件keyでcurrent owner有効期間・accepted claim、注文/契約/取消・支払状態、提供版/hash、recipient receipt、QA結果、受入/拒否を突合。実名や案件値は公開返却に出さない。 |
+| 項目5・7 job | job管理者、配信custodian、宛先custodian | 既存7 IDの全run履歴、schedule/settings監査、delivery receipt、宛先accepted/rejected/applied event、同一業務keyの重複照合をread-onlyで取得。設定・状態は触らない。 |
+| 項目6 ACK | 正式issuer/receiverと各repository/storage custodian | 全ACKの対象版/hash・時刻・結果を突合し、全保存先の検索範囲・条件・UTC・結果件数付き完了証跡を得る。 |
+| item08 B01–B15 | 各事業台帳custodian、portfolio/locator管理者 | 15行ごとに一次record ID・版/hash・正式locator・確認日・receipt・実名custodianを私的原票で対応付け、欠番/重複/版差を行別に記録。 |
+| P210 cutoff | P210記載の作成者と測定ログcustodian | 訂正commit、またはscope/ref集合/timezone/測定UTCを揃えた権威ls-remote/log原典を取得。現状は未解消。 |
+| Windows 11群/CMD1020 | Windows operator/custodian、issuer、receiver側custodian | 11群native原票、manifest/hash/size/取得UTC/run/receipt、CMD1020 issuer ACK・実行/拒否原票・receiver照合を取得。`BLOCKED`維持。 |
+| B51元lane・参照差 | 通常lane repo owner、P303/P304・P302/P303文書maintainer | 通常ref/本文を代替laneと別に取得し、P303/P304番号差・P302/P303 blob差の作成元訂正commitまたは時点記録を照合。 |
+
+この巡回で案件業務原票・現owner/claim・receipt/QAは新規取得していない。7 jobのread-only peekは本巡回では実施していない。STOP・HOLD50維持、判定変更・PASS格上げなし、対外送信・応募・投稿・納品なし。job/queue/model/settings変更なし。
+
+**やりのこしたことは？（巡回288）** Clarify項目4の訂正commit/private全ref inventory、B04/B06の案件原票・owner/claim・注文から受領/QA、項目5/6全履歴・receipt・ACK検索証跡、item08 B01–B15行別原典、P210訂正原典、Windows原票11群/CMD1020、B51通常元lane、P283 parent欄とP303/P304・P302/P303参照差の作成元訂正、Build P269より後のP287収載確認が残る。
