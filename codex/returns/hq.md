@@ -6002,3 +6002,7 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品・本番書込み�
 ### 実読cutoff後のref前進（pre-push SHA-only）
 
 再`git ls-remote`では代替B51–100が開始時`7e4f3bed7bb52d2f4741082d6064d41cf82701b6`から`af4f45fdd9f37ce804267627875f9ea0f0586dd6`へ、COREが開始時`ad3b63600a49eae166783f364f9ba7793c3d425c`から`4c28c78dcce089d4fce0b5ea713a913b4b71de0e`へ前進していた。これらの新tipは本文/path/blob・巡回番号・完了状態を確認していないため未読・未検証のSHA-only refとして区別する。今回検証cutoffに遡及適用しない。HQ `03ae3d48f532476238185e2fc61a809ec80672e8`、Build `87f9df4fa23d21818f8fbbb3402e3e92baf6fed9`、B1 `14a446d7e20634a4fb4b6f5320ecc0960fdbd6f2`、B16 `0d661a027a2fe6a81025bde4417c2f5a40c83950`、商業 `23d86aa2795affa97e2ac2d2d44efc4f9100f0f6`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`は同測定で開始時から不変。
+
+### push後の後着ref（巡回243 cutoff後・SHA-only）
+
+HQ push後の`git ls-remote`でB1 `14a446d7e20634a4fb4b6f5320ecc0960fdbd6f2`から`100d7c8102c4e6c667984fddfef33485c76cd7c3`、B16 `0d661a027a2fe6a81025bde4417c2f5a40c83950`から`b984cc82023a2c55eb8152f71beb4417c0529d3e`、商業`23d86aa2795affa97e2ac2d2d44efc4f9100f0f6`から`4286aa3ed5fbd6ae1d1117b46e3fa3aa2af0da50`への前進を観測した。新tipの本文/path/blob、巡回番号、完了状態は未確認で、未読・未検証・未集約として区別する。今回のcutoffへ遡及適用しない。Build `87f9df4fa23d21818f8fbbb3402e3e92baf6fed9`、B51–100代替`af4f45fdd9f37ce804267627875f9ea0f0586dd6`、CORE`4c28c78dcce089d4fce0b5ea713a913b4b71de0e`、feat`7c5bc3676093a65d7c60865734f8ca683a3f5dc5`は同測定で直前値から不変。HQはpush後の実測値を別途確認する。
