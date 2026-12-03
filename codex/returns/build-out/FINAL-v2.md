@@ -5308,3 +5308,11 @@ P210 cutoff表は訂正要・未解消、訂正原典なし。clarify項目4の�
 ## 巡回253 集約（2026-12-04 JST）
 
 開始Build P252 `991396533b9cda9923f49de984002ba29cf52c60`を照合。HQ P262、事業1–15 P268/P269/P270、事業16–50 P265、事業51–100代替P281、商業P270、CORE P274を別cutoffで本文/path/blob確認した。指定P266は未着。後測定でB1/B16/B51代替が進んだrefはSHA-only・未読として区分。P210訂正原典、clarify訂正、Windows原票11群/CMD1020 ACK、jobs receipt/audit/独立重複、tracker正規所在/最新日、現owner/claim、B51元レーン、7日安定は未取得・未認定のまま。既存7件peekは6 active/1 disabled、delivery unknown。判定変更なし。詳細は[`patrol-253.md`](patrol-253.md)。
+
+## 巡回254同期
+
+前回P253完了SHA `8fb554b05e37ba34323bca7f9f5530027a5bb344` と開始時Build先端の一致を確認。HQ P263、事業1–15 P271、事業16–50のP283参照追記、事業51–100代替P283、商業P271、CORE P276のGit本文/path/blobを実読した。commit・blob、確認範囲と留保は[`patrol-254.md`](patrol-254.md)。
+
+商業P271は候補sheetの指定8範囲で「照合日」一致0行を記録するが、正規trackerの特定や最新照合日の確定を示さない。CORE P276とHQ P263はいずれもWindows原票11群/CMD1020 issuer ACK未取得、CMD1020 `BLOCKED`を維持。P210訂正原典、現owner/claim・業務原票、7 job receipt/settings audit/宛先照合/独立重複照合、clarify項目4訂正commit/private全ref inventory、7日安定は未取得・未認定。事業51–100元レーン未取得。読了後に前進した事業51–100代替・事業1–15・商業・CORE各refはSHA-onlyで未読・未検証。
+
+Checklist提案はfeat本体 `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` に同期据置き、変更0・PASS格上げ0。本体checklist、STOP/HOLD50、job設定は変更していない。今回live job実測なしのため安定日数は加算しない。

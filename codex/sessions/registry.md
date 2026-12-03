@@ -3113,3 +3113,18 @@ post-read `ls-remote` SHA-only refs: HQ `4086f8b2467bcd59b2e669a9c2d8be1531eeb78
 | feat checklist | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | `acceptance/checklist-20.md` — `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` | 本体参照のみ、未編集。 |
 
 最終後測定SHA-only refs: B1 `7ecf1c8573d8ea870f58a7744fd27e9be23a1dbb`, B16 `23e0a185dde2a78b3f6d5dd2ab3b42debd5db8e6`, B51代替 `3d9f4785bb8453e65da8999e9e33c773bd9c1d81`。これらはfetch/本文未読、P253 cutoff外。
+
+## 巡回254 cutoff registry（2026-12-04 JST）
+
+開始Build P253 `8fb554b05e37ba34323bca7f9f5530027a5bb344`。各返却のcommit/path/blobと未取得範囲は[`patrol-254.md`](../returns/build-out/patrol-254.md)。
+
+| lane | commit SHA | path — blob SHA | state |
+|---|---|---|---|
+| HQ P263 | `7db86c5fd31c198e69713c3f2726bcec86118fe3` | `codex/returns/hq.md` — `97b6f8c06bbd695caeb35e7d1ebc00435b0a3e69` | 本文読了。CORE P275文書参照。原票取得ではない。 |
+| B1–15 P271 | `23aac56133a884ee472a15118f01f4eddedc57ff` | `codex/returns/businesses-1-15.md` — `c0c04fe4e72bfbac1293159f6bdda27f314ba570` | 本文読了。現owner/claim・一次原票未取得。 |
+| B16–50 P283参照追記 | `993a6c2371ce357eee3135f1cd6776ec834c1cea` | `codex/returns/businesses-16-50.md` — `595dcb4f0f53d4ad3522a9c602e81ed863a75587` | 代替P283 cutoff追記読了。業務原票ではない。 |
+| B51–100代替P283 | `96dccbfe07f7c93d905ce94a9f8d120c492c1edc` | `codex/returns/businesses-51-100-patrol283.md` — `90e78bc042ea2c1f5ac2c0eeb84673a5fc609535` | 最小要旨読了。元レーン/業務原票未取得。 |
+| Commercial P271 | `a6ed65cea563fec6a90d5636f33f54f98526e660` | execution — `3bd4db5fcfeb5d2ec8235f69566044d86832548d`; owner handoff — `dfda0225aefe7557b67386f25698bba0a80adc12`; division — `1f1dd73bc871a9bc73b3c3cd60c367ad5fd056ed` | 3文書読了。指定8範囲で照合日一致0行。tracker/date未取得。 |
+| CORE P276 | `f93ac6fa049d75454fa88fc51afd4dd2f064a30c` | `codex/returns/core.md` — `5104e4ce86ae97b539597095e5d6ad067cbbac22` | 本文読了。Windows原票11群/CMD1020 ACK未取得、BLOCKED。 |
+
+実読後のSHA-only先端：事業51–100代替 `ac897581b6af56a89e3c73043e9149974822971e`、事業1–15 `ba39a9b65f81b8ae47b23aed2e25dbc16a93f907`、商業 `43b6f7cf0065ade662ad2bb55f47fef367a91ae1`、CORE `2a540d535511e3c5e7ea939611c5728be71ac1e1`。未fetch・未読・未検証・本cutoff外。巡回番号・内容・完了状態は付けない。

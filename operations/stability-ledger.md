@@ -1703,3 +1703,7 @@ HQ/部門/BuildのGit文書を実読したが、既存7 jobの運用画面/API�
 | `6b05900f418481918dd2d08bec65ef5a` | `9f613ac5-04d8-8321-b499-709a1f727c00` 12/04 02:45 scheduled; 02:48:06開始; 02:52:05 completed | 独立照合なし | enabled hourly :45; receiptなし |
 
 Peekで6件active/enabled・1件disabled/finished、全件delivery unknown。run result本文、全run履歴、receipt、settings audit、宛先event、復旧eventは未取得。未観測を「発火なし」「成功」「重複なし」と解釈しない。日次の完全な発火・受領・重複ログが足りず、7日連続安定は未認定。取得に必要な画面/API値・役割は`jobs-dossier.md`巡回253表と`patrol-253.md`に記録。作成・再有効化・改名・変更・実行・再送なし。STOP/HOLD50維持。
+
+## 2026-12-04 JST — 巡回254（安定日数への算入なし）
+
+本巡回では既存job IDの再測定、当日全発火/結果の回収、宛先receipt、独立重複照合を実施していない。部門返却本文だけからこれらを推定せず、本日分の安定実測行としては算入しない。同日内の過去peekを新しい日次証拠として流用しない。復旧eventは未確認であり「なし」とは判定しない。7日連続安定は未認定。job操作・対外送信なし。

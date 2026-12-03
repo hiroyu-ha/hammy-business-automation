@@ -1692,3 +1692,7 @@ HQ/部門Git返却とBuild P239/P240本文を読んだが、既存7 jobの管理
 | `6b05900f418481918dd2d08bec65ef5a` | active, enabled; hourly :45 | `9f613ac5-04d8-8321-b499-709a1f727c00`; 12/04 02:45 scheduled, 02:48:06開始, 02:52:05 completed | receipt/settings audit/recipient event未取得 |
 
 run metadataは業務成功・配信・宛先適用の証拠ではない。receipt・設定監査・recipient accepted/rejected eventがないため独立重複照合はできない。前回in_progressのrunは今回peekでcompleted metadataになっただけで、7日安定認定にはならない。既存jobの変更・手動実行・再送なし。取得物の具体的な必要項目は[`patrol-253.md`](patrol-253.md)。
+
+## 巡回254 — 部門返却の証跡確認
+
+2026-12-04の本巡回では既存job管理面を再照会していない。今回の部門返却本文から7件のdelivery receipt、settings/change audit、宛先accepted/rejected event、安定keyの重複照合は確認できなかった。巡回253のpeekは過去時点のmetadataのままとし、現在の状態・結果へ流用しない。全履歴・receipt・audit・宛先event・独立重複照合は引き続き未取得。jobの新規作成・再有効化・改名・変更・実行・再送なし。
