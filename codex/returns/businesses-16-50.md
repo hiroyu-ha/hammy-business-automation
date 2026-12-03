@@ -8007,3 +8007,83 @@ P210 cutoff表の訂正原典、clarify項目4の訂正根拠とprivate branch i
 STOP・HOLD50を維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品、本番書込み、job変更なし。未取得を推測で補わず、未着refは実測cutoffと区別する。顧客の非公開情報・個人情報・認証情報は転載しない。
 
 **やりのこしたことは？（巡回279）** 35事業と特別5件の業務原票/current row・named owner/claim/receiptの取得と照合、P210訂正原典、clarify項目4/private inventory、B04/B06・checklist・NEXT_ACTIONS原票、job履歴等と7日安定証跡、Windows 11群/CMD1020、商業tracker、B51通常名元laneの取得が残る。P276およびBuild P263の上流blob訂正commit、Build P265の後着本文も未確認。
+
+## 巡回280 — cutoff・節番号・未取得原票の継続照合
+
+### 開始時実測と前任返却
+
+今回の最初の`git ls-remote --heads https://github.com/hiroyu-ha/hammy-business-automation.git`では、自部門`codex/businesses-16-50-return`は`b8eb0afffb21ff0ef54cf8714017219de5536669`で巡回279完了SHAと一致した。開始時の関係refはBuild P265 `0eada507aab962249a81ae2014038a68504e7b6c`、HQ P272 `10ef8e47ecf9ee265b3ebb4fce2c5de198002d10`、B1 P280 `a88158890e7bfa2618c6340a801320177b7912c6`、B51代替P299 `17eb43a00fae21ae08d2b3bdb7d5a2da97edb787`、商業P282 `92525489cbe2d12697e95cf96b7c00a70d074ca5`、CORE P290 `a56cb7ff521544357858fc73deeef81aeee44e39`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。HEADのauthor/committerと設定identityは`LPアトリエハマ <lpatorieham@gmail.com>`。実測SHAからfetchした。
+
+指示文ではBuild P265・HQ P273・商業P283が未着見込みとされていたが、開始時の実測でBuild P265は既に先端にあり、HQはP272、商業はP282が先端だった。P265は開始cutoffですでに到着済みとして実読した。P273/P283は開始時refに存在せず未着・未読。指示時点の見込みと今回のGit実測時点を混同しない。
+
+### 実読refとsubject／本文節番号の照合
+
+| ref | commit — parent | 実読path — blob | subject・本文・確認範囲 |
+|---|---|---|---|
+| B16 P279（前任） | `b8eb0afffb21ff0ef54cf8714017219de5536669` — P278 `3e919d47f1cb8f4a0a848cb47543bd8194628c82` | `codex/returns/businesses-16-50.md` — `18990cce73420e19231dedd536acae9f9787fd1d` | subject `Record patrol 279 cutoff and evidence audit`、本文`巡回279`で一致。前回完了先端・未取得一覧を再読。|
+| Build P265 | `0eada507aab962249a81ae2014038a68504e7b6c` — `1c961775f6cb6b9487666684896ea0f8555e1909` | `patrol-265.md` — `5b98aed61026485fdf0f3c40fe4e6bed119447f8`; `FINAL-v2.md` — `8bbaa0a6999ea7697e64078efa8a5715eee847da`; `checklist-proposal.md` — `6dec26c3166fa818891d7bb7141602cf4de6aeaf`; `jobs-dossier.md` — `3e3b21968f7d6684a70cffc45f9bb4c72adf841e`; `codex/sessions/registry.md` — `c099a895165af155a1287ad2bef1fc7a91624f84`; `operations/stability-ledger.md` — `0f68692e933f8ea3fbecc11cf188c6d6125b93a2` | subject `Aggregate patrol 265 evidence and open items`、主文`巡回265`で一致。P265本文と更新6文書の関連記載を実読。P265自身の開始cutoffにB16 P278を置き、B16 P279はその測定時点で未着と記す。P279後着cutoffはP265本文にない。FINAL-v2も同じcutoffを要約。|
+| HQ P272 | `10ef8e47ecf9ee265b3ebb4fce2c5de198002d10` — `e07bbc757663347e20b1671076a1118da5030300` | `codex/returns/hq.md` — `6654faea306fab209291164a373ab57f0cbee6a1` | subject `Record patrol 272 independent verification`、本文`巡回272`で一致。初回cutoffと後着表を照合。初回表はB16 P277、後着表はB16 P278を記録するがB16 P279は記録しない。P279の独立HQ検証は確認できない。|
+| B1 P280（別レーン） | `a88158890e7bfa2618c6340a801320177b7912c6` — `47fec2d83db1f3c3376444d7eef25efbb5b81075` | `codex/returns/businesses-1-15.md` — `a7983c30e0972de9182fe9b459082c9cbfaf5f43` | subject `Record patrol 280 cutoff reconciliation`、本文`巡回280`で一致。B04/B06等の原票未取得を継続。P279・P280はB1 laneの番号であり、B16 P279の証拠にしない。B1本文が引用するB16 P278と自部門P279を区別。|
+| B51代替P299（別レーン） | `17eb43a00fae21ae08d2b3bdb7d5a2da97edb787` — `7bb7f6976bde3133726368d8a3a74a49a6d249ac` | `codex/returns/businesses-51-100-patrol299.md` — `e3d282abfcadfdf3b42d3f3ba7ae4ecb2e92caa3` | subject `Add minimal patrol 299 return`、本文冒頭`巡回299`で一致。P265未着という記述はP299自身の測定時点に限る。今回の開始実測ではP265が既に先端。B51の業務原票・current owner/claim未取得、通常名元lane未着。|
+| 商業P282（別レーン） | `92525489cbe2d12697e95cf96b7c00a70d074ca5` — `82e777e7618b221091d6e138423becc3146a3573` | `commercial-execution.md` — `2096b9b10f6f127d8295eeee79c49162d8b509eb`; `commercial-owner-handoff.md` — `9cb410645390c75db59c9dd140c0a15b73455c5e`; `divisions/commercial-execution.md` — `0d91ebf449cd12657b75a3e52fe53c4d513b988f` | commit subjectとcommercial本文の巡回282節は一致。正規tracker、custodian/ACL、現assignment/claim、公式照合日audit未取得。P282が引用するCORE P288 path表記差は未訂正。|
+| CORE P290（別レーン） | `a56cb7ff521544357858fc73deeef81aeee44e39` — `8b29446cbd5894954e06351897370b419154253f` | `codex/returns/core.md` — `96971c0c97ce85d42c60cfe4bab0a5090e90ffd8` | subject `Record patrol 290 Windows intake review`、本文`巡回290`で一致。Windows原票11群とCMD1020証跡未取得、`BLOCKED`維持。|
+
+commit subjectと該当本文節番号の不一致は上記refでは確認しなかった。これらの文書照合は業務原票の独立確認ではない。
+
+### B16 P279の後続cutoff収載
+
+P265本文の開始cutoff表はB16 P278を記載し、B16 P279を未着としている。P265の終端まで調べたがP279後着のcutoff表はない。HQ P272本文もB16 P278までの後着記録で止まり、P279は含まない。B1 P280の本文はHQ P272がB1 P279を参照したと記すが、これはB1 laneでありB16 P279収載とは異なる。したがってB16 P279の後続Build集約・HQ検証への収載は今回未確認。Build P266、HQ P273、commercial P283も開始時未着。
+
+### 未取得原典の再探索と範囲
+
+読み取り専用Google Drive検索を`B20 production writer append audit owner claim`、`B35 B44 intake I/O receipt claim`、`B41 B45 decision notice transfer close drop evidence`、`P210 cutoff correction`で実施した。検索結果はB20でHQ master index候補1件、B35/B44でCORE master index候補1件のみで、個別業務原票/current owner/claim/receiptは取得できなかった。B41/B45とP210訂正原典の検索結果は0件。検索結果は候補探索に限られ、Drive全体に原票が存在しないことの証明ではない。候補indexのmetadata/contentを一次原票として扱わず、公開返却に業務値・個人情報・private locatorを転載しない。
+
+35事業のcurrent row/key・確認日・receipt・実名custodian/owner/accepted claimと業務原票は引き続き未取得。特別5件は、B20本番writer/追記監査・owner/claim、B35/B44正規受付I/O・receipt・claim、B41/B45決定・通知・移管記録と終了/脱落の判定原票を取得できていない。B20 v76は匿名の非本番QAであり、本番writer証拠にしない。必要情報源・取得者の役割・read-only経路は本書の前回未取得一覧を維持する。
+
+P210 cutoff訂正原典、clarify項目4の訂正commit/private全ref inventory、B04/B06現行原票、checklist 05/06/08、NEXT_ACTIONS #5/#6根拠、既存7 jobの履歴/receipt/settings audit/宛先側結果/独立重複照合/7日安定証跡、Windows原票11群とCMD1020全ACK/receipt/receiver照合、商業tracker正規所在/owner/公式照合日、B51通常名元laneも未取得。Build P262 blob参照はB16 P277の表で実blobへ直したが、B16 P276原記載・Build P263側の訂正commitは今回も未取得。商業P282/CORE P288のpath不一致も作成元訂正未取得。
+
+STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品、本番書込み、job/queue変更なし。未取得・未着を推測で補っていない。モデル・設定は変更していない。
+
+**やりのこしたことは？（巡回280）** B16 P279の後続HQ/Build収載確認、35事業と特別5件の業務原票/current owner/claim/receipt照合、P210訂正原典、clarify項目4/private inventory、B04/B06・checklist・NEXT_ACTIONS原典、job/Windows/CMD1020証跡、商業tracker、B51通常名元lane、Build P262 blobおよびCommercial P282/CORE P288 path訂正元の取得が残る。Build P266・HQ P273・commercial P283は開始時未着で、到着後に別cutoffとして本文確認する。
+
+#### 後着cutoff追記 — B51 P300・商業P283・CORE P291
+
+初回開始実測後、次の再測定でB51代替`a4af10c7c351011aaba316012bd48456a7cccc98`、商業`98d995fb1392c3495d546a4fed0d452d238d7ae9`、CORE `e7d06f020ea3f6e231518c77fbd6408074579b0a`への前進を観測し、fetchして各別cutoffを実読した。これらを開始時cutoffへ遡及していない。
+
+| 後着ref | commit — parent | 実読path — blob | subject／節・範囲 |
+|---|---|---|---|
+| B51代替P300 | `a4af10c7c351011aaba316012bd48456a7cccc98` — P299 `17eb43a00fae21ae08d2b3bdb7d5a2da97edb787` | `codex/returns/businesses-51-100-patrol300.md` — `9d58d842b4f578f14575b0ac09b15d19c2bc65ee` | subject `Add minimal patrol 300 return`と本文冒頭P300で一致。P300はB16 P279等を後着文書として読む一方、業務原票/owner/claim/QAは未取得。通常名元lane未取得。Build P265の未着はP300自身の過去cutoffとしてのみ記録。|
+| 商業P283 | `98d995fb1392c3495d546a4fed0d452d238d7ae9` — P282 `92525489cbe2d12697e95cf96b7c00a70d074ca5` | `codex/returns/commercial-execution.md` — `a064a7ecccfcafaefde8c93f443f835358021453`; `codex/returns/commercial-owner-handoff.md` — `3b45304a85e941f2dba8801e09d9a423bec21b31`; `divisions/commercial-execution.md` — `66aaba897ecf7ccb3089acdc4abc8d5de62e9e72` | subject `Record patrol 283 commercial reconciliation`とexecution文書のP283節で一致。P283追補はB16 P279 `b8eb...` / `businesses-16-50.md` blob `18990c...`を別cutoffとして記載し、P277参照訂正とP276上流不一致を区別。tracker正規registry/custodian/ACL、assignment/claim、公式照合日audit未取得。|
+| CORE P291 | `e7d06f020ea3f6e231518c77fbd6408074579b0a` — P290 `a56cb7ff521544357858fc73deeef81aeee44e39` | `codex/returns/core.md` — `03b05e174e4d6918779a397f6007b2daa772a3ff` | subject `Record patrol 291 Windows intake review`と本文`巡回291`で一致。P290を前任 cutoffとして再読し、Build P265/HQ P272/各部門refを別cutoff表に記載。Windows原票11群未取得、CMD1020 `BLOCKED`、job/未送信キュー変更なし。|
+
+商業P283とCORE P291はB16 P279を自レーンの別cutoff表に載せているが、これは返却文書の相互参照であり、HQの独立検証やBuild集約ではない。P279後続のHQ検証・Build集約は引き続き未確認。開始時に未着だったCommercial P283は再測定後に到着して実読済みのため、未着一覧から除外する。B51 P300が記す「Build P265未着」「Commercial P283未着」は当該P300作成時点の記録で、現在の実測refとは測定時点が異なる。
+
+この後着分も、35事業・特別5件の現行業務原票、named owner/accepted claim、receiptを新規に提供していない。P210訂正原典、clarify項目4訂正/private全ref inventory、B04/B06、checklist 05/06/08、NEXT_ACTIONS #5/#6、既存job証跡と7日安定、Windows原票11群/CMD1020、商業tracker、B51通常名元lane、P276/Build P262上流訂正commit、Commercial P282/CORE P288 path訂正commitは未取得・未解消のまま。
+
+**後着分を含めたやりのこしたことは？（巡回280）** B16 P279のHQ/Build収載確認、Build P266/HQ P273本文の到着後確認、35事業と特別5件の業務原票/current owner/claim/receipt照合、P210・clarify・B04/B06等の根拠取得、job/Windows/CMD1020証跡、商業tracker・B51通常名元lane、P276/Build P262およびCommercial P282/CORE P288の訂正原典が残る。
+
+#### 後着cutoff追記 — HQ P273・事業1–15 P281・事業51–100代替P301
+
+さらに後の`git ls-remote`でHQ P273、事業1–15 P281、事業51–100代替P301が先端に現れていたためfetchし、各cutoffを別々に実読した。先の測定時点での未着記録は遡及変更しない。
+
+| ref | commit / parent | 実読path — blob SHA | subject・節番号・確認範囲 |
+|---|---|---|---|
+| HQ P273 | `00beeb881bf678b971d38ab750c1884f0d09ecc8` / P272 `10ef8e47ecf9ee265b3ebb4fce2c5de198002d10` | `codex/returns/hq.md` — `f438a8e4d5b151409a63e1d1f1a809a91ded11da` | subject `Record patrol 273 independent verification`、本文の巡回273節で一致。本文cutoff表はB16 P279 `b8eb0afffb21ff0ef54cf8714017219de5536669`とpath `codex/returns/businesses-16-50.md`、blob `18990cce73420e19231dedd536acae9f9787fd1d`を明示している。従ってP279のHQ文書cutoffへの収載とP273本文の検証対象化を確認。P279の業務原票・named owner/claim・receipt/QAをHQが独立取得した証拠ではない。|
+| 事業1–15 P281（別レーン） | `f855a3088c9cfd57b17f238592e6ea1bf81b5cca` / P280 `a88158890e7bfa2618c6340a801320177b7912c6` | `codex/returns/businesses-1-15.md` — `c89bab06dc191a10a614898930f590d043436cc2` | subject `Record patrol 281 cutoff reconciliation`、本文に巡回281節があることを確認。B1レーンの後続返却であり、B16 P279の独立した業務原票・owner/claim証拠ではない。B04/B06等の一次原票は同返却でも未取得。|
+| 事業51–100代替P301（別レーン） | `06ed41cb9af09a22c9d8259647f24b7b5bc707de` / P300 `a4af10c7c351011aaba316012bd48456a7cccc98` | `codex/returns/businesses-51-100-patrol301.md` — `380537ba058a2e10c4c746131aba7b6ef1243ba1` | subject `Add minimal patrol 301 return`と本文冒頭の巡回301で一致。代替laneの文書で、通常名元lane・行別原票・owner/claim・QAの代わりにはならない。|
+
+**収載差の更新:** HQ P273の本文はB16 P279をSHA・path・blobで指しているため、「P279の後続HQ検証・収載は未確認」という前回までの残件は、公開Git文書上の範囲に限り解消した。HQ検証のcutoff範囲を確認したことと、実際の業務原票/current owner/claim/receiptの独立照合は別であり、後者は未取得のまま。Build P265は引き続き先行cutoffがP278で、P279のBuild集約は未確認。Build P266もこの後着読了時点では未着・未読。
+
+STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品、本番書込み、job/queue/model/settings変更なし。顧客の非公開情報・個人情報・認証情報は記載していない。未取得・未着は推測で補っていない。
+
+**やりのこしたことは？（巡回280・最終cutoff）** BuildによるB16 P279の後続集約とBuild P266本文の確認、35事業・特別5件の現行業務原票/current row・named owner/claim/receipt・QA、P210訂正原典、clarify項目4訂正commit/private全ref inventory、B04/B06・checklist 05/06/08・NEXT_ACTIONS #5/#6の根拠原票、既存job履歴/receipt/settings audit/宛先照合/重複確認/7日安定、Windows原票11群/CMD1020証跡、商業tracker正規原票、事業51–100通常名元lane、Build P262 blob差の上流訂正commit、Commercial P282/CORE P288 path差の作成元記録。
+
+#### 追加cutoff — 事業1–15 P282
+
+再測定後に事業1–15がP281からP282へ進んだためfetchし、別cutoffとして実読した。
+
+| ref | commit / parent | 実読path — blob SHA | subject・節番号・範囲 |
+|---|---|---|---|
+| 事業1–15 P282（別レーン） | `2a2a2b2ea4612e31e80122a91e7471618af2f042` / P281 `f855a3088c9cfd57b17f238592e6ea1bf81b5cca` | `codex/returns/businesses-1-15.md` — `015dbdc2fbc8e9c719c68c484f816d62df3fe3fb` | subject `Add post-push cutoff observations to patrol 281`。差分はP281返却後のHQ P273・B51代替P301の観測節を加えている。これはB1レーンの後着報告で、B16の業務原票やowner/claimの確認ではない。|
+
+P282の後着節はHQ P273のP280参照とB51代替P301を記録する。HQ P273本文はB16 P279のSHA/path/blobも別に明示しているため、本部の自部門P279収載確認に用いた根拠はHQ P273自身のcommit本文であり、B1 P282の記載だけに依存していない。B1 P282もB04/B06の原票未取得を継続記録している。
