@@ -7020,3 +7020,47 @@ STOP・HOLD50維持。判定変更0、PASS格上げ0。対外送信・応募・�
 - P210訂正原典、clarify item 4の訂正根拠とprivate全branch/tip inventory、B04/B06、checklist 05/06/08、NEXT_ACTIONS #5/#6の根拠原票を取得する。
 - 既存jobの全履歴・receipt・settings audit・宛先側照合・重複照合と7日安定記録を取得する。
 - HQ P259・Build P251の本文を後着時に実読し、P263返却が後続cutoffに含まれるか確認する。
+
+## 巡回264 — HQ P259・Build P250/P251・P263返却のcutoff追記（2026-12-04 JST）
+
+### 開始時refと前任P263の照合
+
+開始時に`git ls-remote https://github.com/hiroyu-ha/hammy-business-automation.git`で測定してからfetchした。B16 `d2792f374ef74ebf29a870255e5d6b4916222fb7`、HQ `41fd3de65977160ba73f94bd5a7321c7032d2052`、Build `1a74274a6eb6a4ced10d74f4f04bea0c5cbff474`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。前任B16 P263は本部確認SHAと一致し、親P262 `ed7e0b313a4c681ebc937fda36e797539dd27511`、subject `Record patrol 263 source and cutoff review`、path `codex/returns/businesses-16-50.md`のblob `b842b577530f4549f59b4a504a42c6c19c5e9301`。Git identityはLPアトリエハマ `<lpatorieham@gmail.com>`。
+
+### 実読した指定原典
+
+| 資料 | commit — path / blob | 読了内容と限界 |
+|---|---|---|
+| HQ P259 | `41fd3de65977160ba73f94bd5a7321c7032d2052` — `codex/returns/hq.md` / `ab856076e76479a5cedff63d7a38f1fbe9230a95` | P259節を全文実読。開始cutoffはBuild P250・B16 P262。Build P250の文書/tree/blob照合を記録するが、業務原票・Drive原本・運用画面・実owner/claimの確認ではない。 |
+| Build P250 | `94f2ba483d0a65d616f8075d8c06fcd402e4d33e` — FINAL-v2 `686ffbd473895f4e4d36ce4e4b64877bcb9e2b0a`、checklist `9f9f624794c6a58a4a1f3e51c61044f9dfeaedef`、jobs `3f3aafb57b5c85a21652c96fc35552a9dbd82745`、registry `835bf3be579a1b6b6725ef3b58530d52f0449b31`、stability `410b909cb9ff0b6a4bd14d62899e8a3fc38e72c6` | 5更新文書の本文・tree/blobを照合。P250のB16 cutoffはP261、P262/P263は対象外。判定据置き、job履歴/receipt/settings audit/宛先event未観測、7日安定未認定。 |
+| Build P251（指示後にref到着済み） | `1a74274a6eb6a4ced10d74f4f04bea0c5cbff474` — `codex/returns/build-out/patrol-251.md` / `acedfd824ba515736ac85c70bc366f27bdb11a1c` | P251の集約記録を全文実読。指示送信時は進行中との説明だったが、今回開始時のls-remoteでは先端に到着していた。P251のB16開始cutoffはP262。P263はP251読了後のref前進としてSHA-onlyで記録され、P251の本文/path/blob確認・集約対象ではない。 |
+| 前任B16 P263 | `d2792f374ef74ebf29a870255e5d6b4916222fb7` — `codex/returns/businesses-16-50.md` / `b842b577530f4549f59b4a504a42c6c19c5e9301` | P263節全文を実読。業務原票、現row/key、receipt、実名owner/claimは未取得。 |
+
+### cutoffと到着時点の訂正
+
+P264開始時の観測ではHQ P259とBuild P251の両方が既にref先端にあった。したがってP263記録中の「開始時未着」は、その前巡回P263の時点を指す履歴として残し、今回時点で未着とはしない。HQ P259の文書cutoffはB16 P262、Build P250の集約cutoffはB16 P261、Build P251の集約cutoffはB16 P262。いずれもP263の本文を含まない。Build P251自身もP263を読了後のSHA-only refとして区別している。よって今回の実読はHQ P259/Build P250/P251の文書とcutoffの確認であり、B16 P263がHQ検証済みまたはBuild集約済みになったことを意味しない。次回のHQ/Build本文でP264の収載を改めて確認する。
+
+### 未取得原票と取得先の継続
+
+今回もDrive/業務systemから原票の新規取得はない。実名owner/claimは推測せず、以下は正規custodianが許可するread-only取得要件として記録する。
+
+| 対象 | 要る原票・照合キー | 持ち主の役割と取得経路 | 状態 |
+|---|---|---|---|
+| B20 | 本番sheetのcurrent row/key・履歴、writer/API principal/permission、append監査event、receipt・結果時刻 | sheet custodian、writer/API監査管理者、receipt管理者から同一keyで原記録/export | 未取得。匿名QA v76は非本番で本番writer証拠ではない。 |
+| B35/B44 | request/case key、受付request/response・I/O schema、accepted/rejected event、receipt ID/時刻、期間付きclaim | 各受付system custodian、receipt管理者、owner register管理者から同一keyのread-only原票 | 未取得。 |
+| B41/B45 | case key、決定eventと権限者、通知送達record/receipt、移管元handoff・移管先受領event、claim履歴 | decision/通知/移管記録custodianとowner register管理者から原票 | 未取得。終了/脱落/継続は未確定。 |
+| その他30事業・35事業全体 | current row/key/status、canonical source ID、確認日・next action、receipt/event、owner/claim有効期間 | 各事業record custodian、owner register管理者から事業別read-only export | 未取得。35事業の現行行・確認日・receipt・実名custodian/owner/claimを未照合。 |
+| P210 cutoff | 訂正commitまたはscope/ref/path/blob/timezone/測定時刻を持つ権威原典 | 表作成者/HQ記録管理者からread-only訂正根拠 | 未取得。訂正要・未解消。 |
+| clarify item 4 | 本文矛盾の訂正根拠、private全branch/tip inventory | clarify記録管理者、private repo/Git管理者から訂正commitと完全inventory | 未取得。矛盾未解消。 |
+| B04/B06、checklist 05/06/08、NEXT_ACTIONS #5/#6 | 現行canonical record、根拠原票、確認日、receipt | 各業務/checklist canonical custodianからread-only原票 | 未取得。 |
+| 既存job群 | ID別status/schedule、全run/receipt、settings audit、宛先event、同一key重複照合、7日安定記録 | job管理者、receipt/settings監査管理者、宛先event監査者からread-only履歴 | 未取得。画面/全履歴は未観測、安定日数は加算しない。 |
+
+P210不一致は訂正要・未解消のまま維持。判定変更0、PASS格上げ0。STOP・HOLD50維持。対外送信・応募・投稿・納品・本番書込みなし。モデル・設定・jobは変更していない。顧客非公開情報・個人情報・認証情報を返却に転載していない。
+
+### やりのこしたことは？
+
+- 35事業のcurrent row/key・確認日・receipt・実名custodian/owner/claimを取得して同一keyで照合する。
+- B20本番writer/append監査、B35/B44受付I/O・receipt、B41/B45決定・通知・移管証跡を取得し、状態を原票で確定する。
+- P210訂正原典、clarify項目4/private全branch・tip inventoryと訂正commit、B04/B06、checklist 05/06/08、NEXT_ACTIONS #5/#6の根拠原票を取得する。
+- 既存jobの全履歴・receipt・settings audit・宛先側照合/重複照合と7日安定記録を取得する。
+- P264返却が次回HQ検証・Build集約cutoffに含まれるか、後続本文・path/blobで確認する。
