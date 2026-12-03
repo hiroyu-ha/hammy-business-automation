@@ -6961,7 +6961,7 @@ Build P249のchecklist proposalは本体判定の据置き、変更0・PASS格�
 
 開始時`git ls-remote origin`で測定し、その値からfetchした。CORE tip `f9403871f20db96c4ce3f4db3a5dc47b31964011`は巡回269完了SHAと一致。HQ `e089580ecee8b37279c644ba7192eef6ecc0c85b`、Build `4a17fed94874abe975ad694c5b8771c70194ec90`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。
 
-前任CORE P269はcommit `f9403871f20db96c4ce3f4db3a5dc47b31964011`（subject `Record patrol 269 HQ and build aggregation review`）、`codex/returns/core.md` blob `?`。P269本文を読了し、HQ257/Build249 cutoff、群別Windows受入の未取得、CMD1020 BLOCKED、P210不一致、owner/job証跡の記録を確認した。
+前任CORE P269はcommit `f9403871f20db96c4ce3f4db3a5dc47b31964011`（subject `Record patrol 269 HQ and build aggregation review`）、`codex/returns/core.md` blob `f66458939fe0074fa4eafdaf6eb31c3cc67566ee`。P269本文を読了し、HQ257/Build249 cutoff、群別Windows受入の未取得、CMD1020 BLOCKED、P210不一致、owner/job証跡の記録を確認した。
 
 ### HQ258・Build249の実読とcutoff判定
 
@@ -7013,3 +7013,63 @@ P210 cutoff不一致は未解消・訂正原典未取得。対象はBuild P210 `
 本文読了後の`git ls-remote --heads origin`で、事業1–15 refがP265先端`620d196b054124d791ee3b3d7cad3d0d611b0ce0`から`95f3f147de339c8496f28c7c00c2455dd56ea526`、事業16–50がP260先端`8804176dd1871c59b8a29cd1acc0f29ac9579a3b`から`2288cfd2bae9197f01bc4937028282ad61142db5`、商業がP265先端`741b9cf43e1c9f44ba2feff1d7bc0e24e6dac502`から`cc7a19371f8d61861c89ceaedd6185dbc2021947`へ前進したことをSHA-onlyで観測した。各新refは本文未読・未検証・今回未収載であり、巡回番号や完了状態を推測しない。今回開始時のHQ P258、Build P249、CORE P269、B51代替、clarify、featはこの再測定で変化なし。後着3refの本文/path/blob確認は次回cutoffに残す。
 
 コミット準備時の再`git ls-remote`で事業16–50 refが先のSHA-only観測`2288cfd2bae9197f01bc4937028282ad61142db5`から`ed7e0b313a4c681ebc937fda36e797539dd27511`へさらに前進した。これもSHA-only・本文未読・未検証・今回未収載として区別する。巡回番号・完了状態は割り当てない。
+
+## 巡回271 — HQ258・Build250のcutoff照合とWindows原票受入継続
+
+### 前任返却と開始時の実測
+
+開始時に`git ls-remote origin`で先端を測定してから、対象refをfetchした。開始時CORE先端`e921cc2c59dd1bd546e54c99bcfd877528043c8a`は巡回270完了SHAと一致。前任P270 commitの`codex/returns/core.md` blobは`350c7edb80c17264454969b4db64d9a6ac4e4063`。HQ P258は`e089580ecee8b37279c644ba7192eef6ecc0c85b`、Build P250は`94f2ba483d0a65d616f8075d8c06fcd402e4d33e`。初回測定のCORE P270、HQ P258、Build P250および取得した文書の範囲を基準cutoffとする。前段P269本文に残っていたblob欄の`?`は、本節の実tree照合で値を確認し訂正した。
+
+### HQ258・Build250の実読記録とcutoff
+
+| 出典 | 実読したcommit/path — blob | CORE収載・検証cutoff |
+|---|---|---|
+| HQ P258 | `e089580ecee8b37279c644ba7192eef6ecc0c85b`、親`d5db5eafa6023d42049576f1fd520322eab09b0a`、subject `Record patrol 258 independent verification`。`codex/returns/hq.md` — `beeacee4e83c549d01236af76f023331a163ce19`。 | 開始ref表のCOREはP268 `d45992f20aaca7a4499f90996c0d2f70e3bfafe2`。CORE P269 `f9403871f20db96c4ce3f4db3a5dc47b`およびP270はHQ P258のこの初回cutoffより後で、HQ258の初回検証対象に含まれない。HQ文書のGit参照照合は実機原票・運用の独立確認ではない。 |
+| Build P250 | `94f2ba483d0a65d616f8075d8c06fcd402e4d33e`、親Build P249 `4a17fed94874abe975ad694c5b8771c70194ec90`、subject `Aggregate patrol 250 HQ and department returns`。FINAL-v2 `686ffbd473895f4e4d36ce4e4b64877bcb9e2b0a`、checklist proposal `9f9f624794c6a58a4a1f3e51c61044f9dfeaedef`、jobs dossier `3f3aafb57b5c85a21652c96fc35552a9dbd82745`、`codex/sessions/registry.md` `835bf3be579a1b6b6725ef3b58530d52f0449b31`、`operations/stability-ledger.md` `410b909cb9ff0b6a4bd14d62899e8a3fc38e72c6`。 | Build P250の集約表・registryはCORE P269 `f9403871f20db96c4ce3f4db3a5dc47b`までを対象refとして記録。P268はその履歴上の前段であり、集約cutoffはP269。CORE P270 `e921cc2c59dd1bd546e54c99bcfd877528043c8a`はBuild250本文中でcutoff後のSHA-only前進として記録され、本文未読・今回未集約・未検証。 |
+
+HQ258本文の初回測定表、Build250のFINAL-v2・checklist・jobs dossier・registry・stability ledgerを実読した。Build250はHQ258と各部門返却の文書・Git参照をまとめているが、Windows実機、業務master、job管理面や受領receiptを実査したものではない。Build250でP269が収載されたことは、Windows原票到着またはCMD1020解除の証拠にならない。P270をBuild250に遡及して含めない。
+
+### Windows原票11群・CMD1020の受入状況
+
+HQ258、Build250、前任P270の読了範囲に、11群のnative original、承認済みprivate transfer receipt、要件適合attestation、独立再hashを示す新しい受領記録は見当たらなかった。今回Windows実機やprivate受領先を観測していないため、到着の有無を外部で独立確認したとは主張しない。部門返却内の現状記録は群1〜11すべて未取得であり、この巡回も未取得のまま維持する。CMD1020は`BLOCKED`。判定変更・PASS格上げなし。
+
+受領時に閉じるものと行為が必要な役割を、前任P268の11行受入表を引き継いで次のとおり具体化する。実担当者名、実アクセス権限、private経路の承認、取得日時、run/cycle、execution ID、hashは引き続き未取得で、役割名を実担当者と読み替えない。
+
+| 群 | 必要な原本／到着後照合 | 原本を出す役割・権威source | 未取得・不一致時 |
+|---:|---|---|---|
+| 1 | claim/manifest、配備bytes、private受領receipt。原本bytesのSHA-256/sizeとUTC、run/cycle、execution IDを受領側で再hash照合。 | bytes custodianとprivate transfer承認者。承認済みprivate転送receiptおよび保管元原本。 | private承認・receipt・bytesのどれかがなければ未取得。hash等不一致は隔離して未検証。bytesは公開repoへ入れない。 |
+| 2 | canonical run原本とrun/cycle・execution ID・取得UTC。 | Windows実行担当とログ保管者。canonical run log。 | metadata/原本がない、またはrun識別子が対応しなければ未検証。 |
+| 3 | native System/Application `.evtx`原本、hash・run metadata。 | Windows event log保管者。native形式のevent log export。 | `.evtx`原本欠落、形式変換のみ、hash/時刻不一致は未取得または未検証。 |
+| 4 | verify-issues/collection/event/Actionの各原fileと各file hash/metadata。 | 検証・収集担当および各ログ保管者。 | いずれかの原file欠落や一括値しかない場合は群単位で未検証。 |
+| 5 | queue data、完全traceback、配備source/schemaと対応hash。 | 実行・配備担当、queue/error log/source管理者。 | run IDに結べない、source/schemaの版が不明、tracebackが途中なら未検証。 |
+| 6 | receiver verifier/version、拒否execution原本・receiver側監査。 | CMD1020 receiver/issuerとverifier管理者。 | 受信側記録や実行識別がなければ未取得。送信側だけの記録では代替しない。 |
+| 7 | CMD1020 hash report、原本bytes、またはissuer・対象・hash・時刻・basisを特定する有効attestation。 | 原本custodianとCMD1020 issuer。 | 原本または要件適合attestationと独立照合が揃うまで`BLOCKED`。 |
+| 8 | CMD2342原本、issuer hash/body、byte boundary/provenance根拠。 | CMD2342 issuerと原本保管者。 | body/boundary/原本の対応が証明できない場合未検証。 |
+| 9 | owner claim、effective date、変更履歴と監査記録。 | canonical owner register custodianと変更監査管理者。 | claimの対象・期間・更新履歴が欠ければcurrent owner認定なし。 |
+| 10 | FLEET snapshot、actual-to-aggregate mapping、根拠sourceと版。 | FLEET snapshot/source管理者とmapping作成者。 | snapshot時点またはmapping根拠が不明なら対応関係未検証。 |
+| 11 | 1ファイル1行manifest。各原票のSHA-256/size/UTC/run/cycle/execution ID/trust ref。 | manifest作成者と原票custodian。 | 行欠落・原票との値不一致があれば該当群は未検証。 |
+
+全群共通で、受領は承認済みprivate read-only経路に限定し、取得日時（UTC）、run/cycle、execution ID、原票単位のhash/sizeと出典を残す。個人情報、認証情報、顧客非公開情報、private bytesを公開repoへ入れず、公開返却には非機微な参照情報のみを記録する。未取得・形式違い・欠落・不一致は推測補完せず未検証として保持し、判定変更を行わない。
+
+### owner/claim、job証跡、P210原典の未取得具体化
+
+| 未取得項目 | 必要なread-only原票 | 提示・権威sourceの役割／経路 | 今回の状態 |
+|---|---|---|---|
+| owner/claim | canonical owner registerの対象key、effective interval、current claim、変更履歴/audit event。返却上のclaimと照合できる識別子・取得時刻を含む。 | owner register custodianと変更監査管理者が、承認済みread-only exportで提示。 | 原票未取得。担当者名・ACLは確認できず未認定。 |
+| 既存7 job | 7 IDそれぞれのstatus/schedule、全run history（run ID・予定/開始/終了・status/result）、delivery receipt、settings audit（actor/time/before-after）、宛先event。 | job管理者、receipt/settings監査者、宛先event監査者が各権威画面/APIからread-only取得。宛先側は同一business/idempotency keyで結ぶ。 | 今回job画面/APIを観測していない。全履歴・receipt・audit・宛先照合未取得。job操作なし。 |
+| 7日安定 | 日別・job ID別の発火/非発火の記録、run結果、receipt、宛先event、重複/復旧記録。 | 既存job管理者と宛先監査管理者が日次原記録をread-onlyで提示し、期間の連続性と欠測を照合。 | 独立日次証跡未取得。7日安定は未認定。未観測を無発火・成功・重複なしと解釈しない。 |
+| P210 cutoff不一致 | Build P210 `ce6507e83cdb1600ab71382505ccb9ea90b58a60`のFINAL-v2 blob `6d0e9914177a19619afd2c2c1f7c7d544a12f51d`とregistry blob `b1dcd616749e04aece9b7f9348a9ddb5a618348b`の訂正commit/差替え原典、または同一scope/ref/timezone/測定時刻の権威原記録。 | 表作成者またはHQ記録管理者が訂正履歴・正式差替えを提示。 | HQ258/Build250にも訂正原典なし。開始cutoffと同文書内実読表の不一致は未解消。表・判定を変えない。 |
+
+Build250 jobs dossier/stability ledgerも既存7 jobの実運用画面・receipt/auditの新規観測を含まず、7日安定を認定していない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、チェックリスト判定変更/PASS格上げなし、job・モデル・設定変更なし。既存未送信キューには触れていない。
+
+### 実読後のref前進（SHA-only、今回cutoff外）
+
+開始後の`git ls-remote --heads origin`で、HQは開始時P258 `e089580ecee8b37279c644ba7192eef6ecc0c85b`から`41fd3de65977160ba73f94bd5a7321c7032d2052`へ、事業16–50は開始時`2288cfd2bae9197f01bc4937028282ad61142db5`から`ed7e0b313a4c681ebc937fda36e797539dd27511`を経て`d2792f374ef74ebf29a870255e5d6b4916222fb7`へ前進したことをSHA-onlyで再測定した。これら新tipは追加fetch・本文/path/blob未読で、今回cutoff外・未検証・未収載。巡回番号や完了状態を割り当てない。BuildはP250 `94f2ba483d0a65d616f8075d8c06fcd402e4d33e`、COREはP270 `e921cc2c59dd1bd546e54c99bcfd877528043c8a`のまま。この後着HQ先端をHQ258本文の代替や読了済み扱いにしない。
+
+### やりのこしたことは？
+
+- Windows原票11群（上表の原本・担当役割・権威source）とprivate受領承認/receiptを実際に受領し、hash・size・UTC・run/cycle・execution IDを1群ずつ照合する。現状11群すべて未取得。
+- CMD1020の原本/hash reportまたは要件適合attestationとissuer ACKを取得・独立照合するまで`BLOCKED`を維持する。
+- P210の訂正commit/差替え原典またはscope/ref/timezone/測定時刻付き権威原記録を取得する。
+- owner/claim原票、既存7 jobの全履歴/receipt/settings audit/宛先event、および7日連続安定の独立原記録を、記載した各custodian/管理者からread-onlyで取得する。
+- 本文未読の後続refはSHA-onlyのまま今回cutoff外。次回は最新refを再測定し、到着した原文の範囲を新cutoffで読む。
