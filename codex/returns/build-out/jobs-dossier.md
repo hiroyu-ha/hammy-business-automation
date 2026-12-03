@@ -1115,3 +1115,20 @@ job変更・新設・改名・再有効化・手動実行・再送なし。STOP/
 peek時点で6 IDはactive、1 IDはdisabled/finished。最新結果が同じrun IDだったのは完了runのみ。毎時:49のrunはin_progressで、以前のrun結果を新runの結果に読み替えていない。すべてのdelivery statusはunknown。run metadataやID/時刻だけでは重複を独立照合できず、重複は未確認。
 
 閉じるための取得物: 各管理画面のrun「配信/通知」detail（receipt ID、宛先、送信/受領時刻、result code）、各jobの「変更履歴」（actor、時刻、schedule/settingsの旧新値）、recipient側の安定business ID/idempotency key別の受信・適用・拒否ログを同一期間で照合する。全run履歴も必要。これら未取得。jobの変更・新設・改名・再有効化・手動実行・再送なし。STOP/HOLD50維持。
+## 巡回205 — 既存7 ID read-only peek（2026-12-03 14:33 JST）
+
+取得時刻: 2026-12-03 14:33 JST / 05:33 UTC。既存7 IDを個別にpeekし、title、enabled、next run、latest run、result run ID、delivery statusを再取得。schedule設定は変更していない。状態・時刻は表示された管理metadataであり、受領や業務適用の証明ではない。
+
+| job / exact ID | 状態・周期・次回（JST） | latest run（予定／開始／完了、JST） | result一致 / 配送 |
+|---|---|---|---|
+| 追加35事業の自律研究 `6b05b6f47cb88191b5a3e4d7b7536156` | enabled、毎日09/15/21時、次15:00 | `e7892fc4-a278-8329-86b2-435a2a1562e3`（09:00／08:59:49／09:04:35）completed | run ID一致、delivery unknown |
+| AI事業51〜100 自律研究 `6b05b6cd1e708191a9afb52a252cdfbe` | enabled、毎時、次15:09:49 | `d39f5a9f-56d4-832c-b260-43992acb8282`（14:09:49／14:10:05／14:14:37）completed | run ID一致、delivery unknown |
+| 11月集中・資産開発 `6b0637c0d84c81918b39426079e2bdbe` | disabled、終了済み、次回なし | `5159a553-8018-8332-a65a-06faa58a1a75`（11/30 23:00／23:01:48／23:07:57）completed | run ID一致、delivery unknown |
+| システム駆動の継続改善 `6b0613a89ce081918c5eafe9357893c6` | enabled、毎日09:30/15:30/21:30、次15:30 | `e962b313-4790-8332-9d5d-b43afea1a225`（09:30／09:30:32／09:35:10）completed | run ID一致、delivery unknown |
+| スキル商品の企画・販売改善 `Automation_ef584e3760788191bc70294b263500b4` | enabled、毎日08:00、次12/04 08:00 | `83e1c0da-3b30-8323-96d5-9457fea27f4b`（08:00／07:59:31／08:04:05）completed | run ID一致、delivery unknown |
+| 単発案件の応募・納品を進める `6b05ba93e590819189c44d2e0b766710` | enabled、毎日09/15/21時、次15:00 | `86438cd9-be54-8323-b25b-3d9f3372198d`（09:00／08:58:01／09:00:23）completed | run ID一致、delivery unknown |
+| 15事業の収益化推進 `6b05900f418481918dd2d08bec65ef5a` | enabled、毎時:45、次14:45 | `cba0e2bd-e830-8330-99c1-e4f4dc8135cc`（13:45／13:48:57／13:52:37）completed | run ID一致、delivery unknown |
+
+7件のうち6件がenabled、11月集中枠1件はdisabled/finished。peek返却では7件すべてlast-runとlatest-resultのrun IDが一致し、recorded statusはcompleted、delivery statusはunknown。schedule表示値は保存済み設定の読み出しであり、当日全runを列挙した履歴ではない。7 IDのrun単位のreceipt、配信先、宛先受領/適用/拒否、設定監査履歴、recipient側stable business ID/idempotency keyとの独立重複照合は未取得。run IDの相異やcompletedから重複なし・配信成功を推定しない。jobの変更・新設・改名・再有効化・手動実行・再送なし。
+
+閉じるために必要な管理画面の取得物: ①各IDの詳細設定画面（full ID/title/enabled/timezone/RRULE・例外/次回）と変更履歴のactor・日時・旧新値、②実行履歴全件のrun ID・予定/開始/完了・status・結果ID、③各runの配信詳細（宛先・delivery status・時刻・receipt/message ID）、④recipient権威ログのstable business ID/idempotency key・適用時刻・重複/拒否結果。いずれも未取得。

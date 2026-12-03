@@ -1053,3 +1053,14 @@ HQ P181のGit文書検証を後着読了。新しいjob発火・run結果・rece
 - **操作:** 新規作成、設定変更、改名、再有効化、手動実行、再送なし。STOP/HOLD50維持。
 
 これは12/03単日の観測。7日連続安定とは認定しない。後埋め・先埋めなし。
+### 2026-12-03 JST 巡回205追加実測（14:33 JST）
+
+2026-12-03 14:33 JST / 05:33 UTCに既存7 job IDを個別read-only peek。状態、周期表示、次回、latest run/result ID、予定・開始・完了時刻、recorded status、delivery statusを取得。詳細は[`jobs-dossier.md`](../codex/returns/build-out/jobs-dossier.md)巡回205。設定変更・手動実行なし。
+
+- **状態・発火結果:** 6 ID enabled、11月集中jobはdisabled/finished。6 enabledの最新表示runとdisabled jobの最終runはいずれもcompletedで、各result run IDはrun IDと一致。配送statusは7 IDすべてunknown。今回のpeekは各IDの最新1 run/resultであり、当日の全発火件数を確定する全run履歴ではない。
+- **重複:** 各job内の最新run/result ID一致を確認したが、業務処理の重複有無は独立未確認。recipient側stable business ID/idempotency keyと適用監査ログが必要。
+- **結果回収:** 管理metadataまで。receipt、受領・適用・拒否の宛先側証跡なし。
+- **復旧:** settings audit・OS/FLEET原票未取得のため未確認。
+- **操作:** job新設・変更・改名・再有効化・実行・再送なし。STOP/HOLD50維持。
+
+同日の単日観測であり、7日連続安定とは認定しない。後埋め・先埋めなし。

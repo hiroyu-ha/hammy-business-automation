@@ -3087,3 +3087,33 @@ HQ tipはef5c236のまま、最新返却本文の見出しも巡回201。HQ201�
 | `codex/core-return` | `9a6f01c80519b921b00f444b7a7d79666b72fa4e` | `19085f63230b39028514dc5cd7feb1f036bafea4` | 後着・SHA-only、未fetch/未読。|
 | `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | 同一 | 変化なし。|
 | `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 同一 | 変化なし。|
+## 巡回205集約（2026-12-03 JST）
+
+### 実測cutoff・署名
+
+開始時に`git ls-remote --heads origin`で全branchを再測定し、そのrefをfetchした。接続エラーなし。自branch `codex/build-out` は `2f45aae92df05550c5bc45033b8130f2e975c3a1`。基準本体 `feat/initial-handover-index` は `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。開始時の実測はHQ `74e442a7dc7599c525a1793ebf63d89bab283855`、事業1–15 `0e71609778d435663f08e607e98dfe3a0ef568f3`、事業16–50 `0a664bc32d85debfc8493c9bb652a1f080ccdd61`、事業51–100 `dce299512e2123d7c4f4984e27a35a41f6e1b505`、商業 `5c72597e7c8d1bd5c1b2dec027af067db73c711b`、CORE `0b15d0a629801e0e0d724c8f08a04257aa353bcd`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。
+
+ローカルGit identityを`LPアトリエハマ <lpatorieham@gmail.com>`に設定済みであることを確認し、新規commit前に`git log`で直前のauthor/committerも同一と確認した。
+
+| 部門 | 実読した先端・path・blob | cutoff/状態 |
+|---|---|---|
+| HQ | `codex/hq-return@74e442a7dc7599c525a1793ebf63d89bab283855`; `codex/returns/hq.md` blob `e9dc0710e82dab0b66c32b72a6bbe4d74d81fc3e` | 巡回202検証。文書/Git参照の検証で、業務原票の取得ではない。HQの部門cutoffはB1 P207 `24f6aef…`、B16 P207 `dcf3cb0…`、B51 P208 `dce2995…`、商業P209 `03b5722…`、CORE P210 `9a6f01c…`。|
+| 事業1–15 | `codex/businesses-1-15-return@0e71609778d435663f08e607e98dfe3a0ef568f3`; `codex/returns/businesses-1-15.md` blob `db558fa6580b3478a0818d5700e82ddf21a5e4b7` | P209返却を実読。P207/HQ cutoff後。返却本文は「HQ202未着」と記載するが、今回開始時のHQ先端74e442…の実測と不一致。時点差として切り分け、当該記述を現在の状態に採用しない。B04/B06の正規購入・宛先・owner/claim・注文から受領までの原票は引き続き未取得。|
+| 事業16–50 | `codex/businesses-16-50-return@0a664bc32d85debfc8493c9bb652a1f080ccdd61`; `codex/returns/businesses-16-50.md` blob `80e36c1cd97e4365bd0fa0ab7d746ec45af84634` | P209返却。HQ cutoff P207、構築204 cutoff P208より後。B20/B35/B44/B41/B45は現行row/key・named owner/claim・本番/受付/決定原票が未取得。v76 QA等の過去記録を本番証拠とみなさない。返却文中のHQ `codex/returns/hq.md` blob表記 `456769…`は実測したHQ tip上のblob `e9dc071…`と一致せず、blob誤記として保留。|
+| 事業51–100 | tip `dce299512e2123d7c4f4984e27a35a41f6e1b505`（前回と不変）; `codex/returns/businesses-51-100-patrol208.md` blob `d825cc6be1c841a796f88016ee71414a9671a8f8` | 新しいpushなし。既読の22行要旨だけが現時点の参照。HQ/P204のP208文書cutoffに含まれるが個別業務原票・claimの検証ではない。今回の新規返却は未着。HOLD50維持。|
+| 商業実行 | `codex/commercial-return@5c72597e7c8d1bd5c1b2dec027af067db73c711b`; `codex/returns/commercial-execution.md` blob `cb449c50039b23f31b7c3df68372e934cd0fb34b`; `codex/returns/commercial-owner-handoff.md` blob `686b1bfc55b5f53e2ac1b9b71af702cd0911d9d3`; `divisions/commercial-execution.md` blob `3435889ef80539b24fa5d478ac53038acec91d30` | P211本文を実読。HQ202商業cutoff P209、構築204 cutoff P208より後。tracker/custodian、適用期間付き現担当、公式最新照合日未取得。依頼文は下書きで未送信。|
+| CORE | `codex/core-return@0b15d0a629801e0e0d724c8f08a04257aa353bcd`; `codex/returns/core.md` blob `09a13e963c6d2eb01acda4320d31b066f7bc56d8` | P212本文を実読。HQ202/構築204 cutoff CORE P210より後。Windows実機原票11群は未取得。CMD1020 `BLOCKED`を維持。|
+
+本部からの開始時画面報告では商業P211とCORE P212が実行中とされたが、実際の開始時`ls-remote`では上記commitが既にbranch先端で、両返却本文も取得・実読できたため、未着扱いにはしない。事業51–100は同tipのままなので未着/未pushとして扱う。到着時刻・run状態をSHAやcommit時刻から創作しない。
+
+HQ202が確認した範囲はGit文書と参照cutoffまでであり、今回のB1 P209、B16 P209、商業P211、CORE P212は検証cutoff後。B51 P208は同じ文書tipだが、業務原票まで検証済みとはしない。P203については先行P204本文とcommit親・subject・diff照合でGit上の集約commitとして確定している。これは実行画面の完了観測や入力原票の真正性の証明ではない。
+
+### 台帳・判定
+
+registry、jobs-dossier、stability-ledger、checklist proposalを本巡回で追記した。項目判定は`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`に同期し、02/19=PASS、他18項目は本体記載のまま。判定変更・PASS格上げなし。本体ファイルは編集していない。
+
+2026-12-03 14:33 JSTの既存7 jobのread-only peekは6件enabled、11月集中1件disabled、最新runは表示上すべてcompletedでrun IDとlatest-result IDが一致、全delivery status unknown。詳細はjobs-dossier巡回205。重複の独立照合、receipt、settings audit、宛先受領・適用・拒否ログは未取得。job変更・新設・改名・再有効化・実行・再送なし。安定台帳へ同日の実測を追記したが7日連続安定とは認定しない。
+
+### 継続未取得
+
+現claimと個別原票（B04/B06、B20/B35/B44/B41/B45、B73および他の該当事業）、Windows原票11群、CMD1020のACK/保存先検索証拠、既存7 jobのreceipt/settings audit/宛先照合・独立重複照合、商業tracker名・所在・最新照合日の原票、7日連続安定、clarify項目4の訂正commitと全branch/tip原票、後継HQの受入は未取得。必要な取得元は各正規台帳/実機custodian、Automation管理画面とrecipient権威ログ、商業tracker管理者、clarify作成者とprivate repo custodian、後継HQの受入記録。未取得は推測で補わない。STOP/HOLD50維持。対外送信・応募・投稿・納品なし。

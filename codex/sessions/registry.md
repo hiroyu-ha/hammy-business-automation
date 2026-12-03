@@ -2045,3 +2045,19 @@ clarifyはcodex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8（code
 HQ先端はP201のままでHQ202は未着・未読。B1のls-remote後にfetchで観測された`5c5ca43fdaa4095a6e8fbb0a6d12e985e526c799`はcutoff後着として未読/未収載。判定は02/19=PASS、他18項目本体どおり、変更なし。STOP/HOLD50維持。jobs/stabilityの単日read-only peekは各台帳を参照。
 
 読了後14:18 JSTの`git ls-remote`でHQ `74e442a7dc7599c525a1793ebf63d89bab283855`、B1 `5c5ca43fdaa4095a6e8fbb0a6d12e985e526c799`、commercial `a8696dcb83fc4ffed40b57b9b493b29110013112`、CORE `19085f63230b39028514dc5cd7feb1f036bafea4`への前進をSHA-onlyで観測。追加fetch/本文読了なし。巡回番号、HQ202該当性、内容、HQ検証状態は未確認。P204 cutoffへ追加しない。B16/B51/feat/clarify/build-outはこの再測定では不変。
+## 巡回205 cutoff・部門返却登録（2026-12-03 JST）
+
+開始時にorigin各branchを`git ls-remote`で実測しfetch。自branch開始tip `2f45aae92df05550c5bc45033b8130f2e975c3a1`、feat本体 `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。identity `LPアトリエハマ <lpatorieham@gmail.com>`を設定確認し、commit直前の`git log`でも署名一致を確認した。
+
+| branch / tip | 読了path — blob SHA | 状態・HQ cutoff |
+|---|---|---|
+| `codex/hq-return` `74e442a7dc7599c525a1793ebf63d89bab283855` | `codex/returns/hq.md` — `e9dc0710e82dab0b66c32b72a6bbe4d74d81fc3e` | 巡回202独立文書検証。業務原票の照合ではない。|
+| `codex/businesses-1-15-return` `0e71609778d435663f08e607e98dfe3a0ef568f3` | `codex/returns/businesses-1-15.md` — `db558fa6580b3478a0818d5700e82ddf21a5e4b7` | P209実読。HQ202/P207 cutoff後。本文のHQ未着記載は今回実測と時点不一致。B04/B06原票未取得。|
+| `codex/businesses-16-50-return` `0a664bc32d85debfc8493c9bb652a1f080ccdd61` | `codex/returns/businesses-16-50.md` — `80e36c1cd97e4365bd0fa0ab7d746ec45af84634` | P209実読。HQ P207・構築P208後。B20/35/44/41/45は原票・owner/claim未取得。本文内のHQ blob表記不一致あり。|
+| `codex/businesses-51-100-return` `dce299512e2123d7c4f4984e27a35a41f6e1b505` | `codex/returns/businesses-51-100-patrol208.md` — `d825cc6be1c841a796f88016ee71414a9671a8f8` | 先端不変。既読P208最小要旨。今回新返却は未着。HQ/P204 P208文書cutoffと一致するが業務原票は未検証。HOLD50。|
+| `codex/commercial-return` `5c72597e7c8d1bd5c1b2dec027af067db73c711b` | `commercial-execution.md` — `cb449c50039b23f31b7c3df68372e934cd0fb34b`; `commercial-owner-handoff.md` — `686b1bfc55b5f53e2ac1b9b71af702cd0911d9d3`; `divisions/commercial-execution.md` — `3435889ef80539b24fa5d478ac53038acec91d30` | P211実読。HQ P209以降。商業trackerの最新照合日未取得。|
+| `codex/core-return` `0b15d0a629801e0e0d724c8f08a04257aa353bcd` | `codex/returns/core.md` — `09a13e963c6d2eb01acda4320d31b066f7bc56d8` | P212実読。HQ/構築P210以降。Windows原票11群未取得、CMD1020 BLOCKED。|
+
+本部送信時点の「商業P211・CORE P212実行中」は開始時のGit実測cutoffでは既に新tipとして公開され本文を読めたため、未着扱いから実読扱いに訂正。B51–100はdce299…から前進せず新返却未着。HQ202検証cutoffを越えた返却をHQ検証済みと表示しない。
+
+HQ/部門資料は文書参照と自己報告の記録。現claim、個別原票、Windows原票11群、job receipt/settings audit/重複照合、商業tracker最新照合日、7日安定、clarify項目4訂正commitは引き続き未取得。checklist 02/19=PASS・他18項目本体どおり。判定変更なし。STOP/HOLD50維持。
