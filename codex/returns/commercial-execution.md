@@ -4780,3 +4780,45 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 - 正規tracker/custodian/ACL、実担当者assignment/claim、公式最新照合日fieldとlatest completed audit eventの原票取得および本部照合（未取得）。
 - P210の訂正原典を取得し、不一致の訂正要否を確定（未解消）。
 - 必要な原票は各管理役割から承認済みread-only経路で取得する。照会文は未送信。
+
+## 巡回269 — 既読cutoffの分離と権威原票のread-only自己点検
+
+### 前任完了と開始時の実測
+
+巡回268の完了本文・commit・先端を照合した。開始時 `git ls-remote --heads origin` の自部門先端は `47a911f0ed7b74048dbed8a9316994d30cffed23` で、巡回268完了SHAと一致。開始時の関係先端はHQ `efc67654559247d178592312ce53a0b79a2af1b6`、Build `1a74274a6eb6a4ced10d74f4f04bea0c5cbff474`、事業16–50 `6e0abb9e7d409e3fc44b5fd2ab1588c3070d5e09`、CORE `c3385500e0e5985a0ef7d6fc0dd05cd576cc8b44`、事業1–15 `ff1284f3b05c6aff9de6e1fce1e265879c121eae`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。全heads測定後にfetchした。
+
+前回のBuild P250とP251は別cutoffとして維持する。P251 `1a74274a6eb6a4ced10d74f4f04bea0c5cbff474` はP250 `94f2ba483d0a65d616f8075d8c06fcd402e4d33e` の子で、前回読了した6文書のうち `patrol-251.md` はblob `acedfd824ba515736ac85c70bc366f27bdb11a1c`。その本文の集約cutoffは商業P266、P267は読了後のSHA-only観測であり本文/path/blobの検証・集約対象ではない。P250の商業cutoffはP265で、P251と混同しない。今回の開始先端にBuild P252はなく、P251先端のままだった。したがってP252は開始時未着・未読として記録する。
+
+### 指定された他レーン返却の実読
+
+| 対象 | commit / parent | 実読path — blob | 今回確認した範囲 |
+|---|---|---|---|
+| HQ P260 | `efc67654559247d178592312ce53a0b79a2af1b6` / `41fd3de65977160ba73f94bd5a7321c7032d2052` | `codex/returns/hq.md` — `4ab1d090f8401d7175cb14be91e463a355cada5b` | P260本文・diffを実読。P210不一致、tracker/custodian・assignment・公式日付eventの原票は未取得との扱い。 |
+| 事業16–50 P264 | `6e0abb9e7d409e3fc44b5fd2ab1588c3070d5e09` / `d2792f374ef74ebf29a870255e5d6b4916222fb7` | `codex/returns/businesses-16-50.md` — `717a6d5dd6c06b1f0821af8ef28596d80e17e6b1` | P264本文・diffを実読。Build P250/P251 cutoffとP264自身を別扱いし、業務原票/現claimの取得とはしていない。 |
+| CORE P271 | `c3385500e0e5985a0ef7d6fc0dd05cd576cc8b44` / `e921cc2c59dd1bd546e54c99bcfd877528043c8a` | `codex/returns/core.md` — `fddcfdd8848a9128427998386b4088400394c83b` | P271本文・diffを実読。P210未解消、原票未取得、STOP/HOLDの記録を確認。 |
+| 事業1–15 P268 | `ff1284f3b05c6aff9de6e1fce1e265879c121eae` / `88b89c608fe9c25aa29f03017b2e770e3b2ff245` | `codex/returns/businesses-1-15.md` — `103b8a89e94d8e6050bfe5cbab88b1fbc0150eba` | P268本文・diffを実読。原票、現assignment/claim、receipt/QAを新たに取得した証跡はない。 |
+| 自部門P268 | `47a911f0ed7b74048dbed8a9316994d30cffed23` / `12471a5bffb996eab432ed9451d5de1a090657c9` | execution `codex/returns/commercial-execution.md` — `b4a9be02f80273c465802a7fd2ae9f9ba4c04878`; handoff `codex/returns/commercial-owner-handoff.md` — `b828324ba72ee54f5af6c78768d8aff474355057`; division `divisions/commercial-execution.md` — `52bb2d35556472c10f1a482d62f8d20b65dae0fa` | 前任3文書を開始先端・treeで照合。P268はHQ P259/Build P250・P251のcutoffを区別し、公式日付は未取得としている。 |
+
+これらは各部門のGit返却文書の実読範囲であり、業務原票や管理画面の独立検証ではない。指定されたBuild P252は開始時にref未着。後の測定でHQ/CORE refが進んだ場合も、その観測時点を開始cutoffと混同せず、未読refを検証済みに数えない。
+
+### tracker・assignment・照合日・P210のread-only確認
+
+Driveのread-only検索で、候補の「事業進捗ダッシュボード」シートを7タブ全て読み取り確認した。対象範囲は `ダッシュボード` A1:Z1000、`事業別進捗` A1:AA1000、`入力` A1:BD850とA851:BD1065、`本人の行為待ち` A1:Z1000、`節目カレンダー` A1:Z1000、`数字の控え` A1:Z1000、`使い方・設定` A1:Z1000。公開返却に値を転記せず、列A内で検索語「照合日」を走査した結果は全7タブで0件。「照合」の一般的な言及はあったが、公式fieldの定義や最新完了audit eventを示すものとは確認できない。説明タブは当該ダッシュボードを要約とし、原票は事業別台帳・一次記録とする旨を示す。Driveの更新時刻や汎用 `最終更新` を公式照合日と読み替えない。
+
+既知の商業マスターv35本文もread-onlyで確認したが、正規tracker、custodian、assignment/claim、公式照合日field/最新audit、P210訂正を確定する原票はそこから取得できなかった。Driveのメタデータ検索でP210 cutoff表の該当原典も特定できなかった。検索結果なしは、Driveや他の保存先全体に原典が存在しない証明ではない。現時点で、tracker登録/schema・custodian/ACL、期間付き実assignmentとaccepted claim event、公式date-field ID/定義/timezoneおよび最新completed audit eventはいずれも未取得。最新照合日は未取得のまま。
+
+P210は**訂正要・未解消**を維持する。Build P210本文の開始cutoff欄（B1/B16 P214、B51代替/商業/CORE P216）と、同文書内実読表（B1/B16/B51 P212、商業/CORE P214）に記載差がある。訂正commit、訂正履歴、またはscope/ref/timezone/測定時刻を揃えた独立権威原記録を取得できていない。誤記・時点差いずれとも確定しない。表も判定も変更しない。
+
+閉じる原票と役割はhandoffに維持： (1) tracker registry/schemaとcustodian/ACL履歴―tracker登録/ACL管理者、(2) scope・有効期間付きassignmentとaccepted/revoked claim履歴―workflow管理者、(3) date-field定義/timezoneと最新completed audit event―schema/reconciliation監査管理者、(4) P210訂正commitまたはscope/ref/timezone/測定時刻付き原記録―表作成者/HQ記録管理者。いずれも承認済みread-only経路から取得し、受領後に本部がscope・期間・event・timezoneを照合する必要がある。照会文は送信していない。
+
+### 判定と境界
+
+STOP・HOLD50維持。判定変更なし、PASS格上げなし。対外送信・応募・投稿・納品なし。ジョブ、モデル、設定を変更していない。顧客非公開情報・個人情報・案件値・認証情報・private locatorは返却に記載していない。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian/ACL、実assignment/claim、公式照合date-field/latest audit eventの権威原票を承認済みread-only経路で取得し、本部照合する。
+- P210訂正commitまたはscope/ref/timezone/測定時刻付き原本を取得し、不一致の訂正要否を確定する。
+- Build P252は開始時未着・未読。到着した場合、P250/P251とは別cutoffで本文/path/blobを照合する。
+
+コミット前の後続`git ls-remote`ではHQが `4086f8b2467bcd59b2e669a9c2d8be1531eeb78f`、COREが `23e028f721710f7a308c11c862b3c6ffd579f1d6`、事業1–15が `1c506099e0493fe379a628503889d81831fcd6a7` へ前進していた。これは開始cutoff後のref観測であり、この巡回の本文/path/blob実読・照合には加えていない。Buildは `1a74274a6eb6a4ced10d74f4f04bea0c5cbff474` のままでP252は未着。

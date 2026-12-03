@@ -2658,3 +2658,22 @@ P210は現時点でも訂正要・未解消。本文開始cutoffはB1/B16 P214�
 ### やりのこしたことは？
 
 tracker登録/custodian/ACL、現assignment/claim、公式date field/latest completed audit event、P210訂正根拠の原票が未取得。各持ち主役割からread-onlyで取得後、本部がscope・期間・event・timezoneを照合する。依頼文送信はしていない。
+
+## 巡回269 — 原票受領・本部照合の未完了項目更新
+
+巡回268完了SHA `47a911f0ed7b74048dbed8a9316994d30cffed23` は開始時の自部門refと一致。開始時測定ではHQ P260 `efc67654559247d178592312ce53a0b79a2af1b6`、Build P251 `1a74274a6eb6a4ced10d74f4f04bea0c5cbff474`、事業16–50 P264 `6e0abb9e7d409e3fc44b5fd2ab1588c3070d5e09`、CORE P271 `c3385500e0e5985a0ef7d6fc0dd05cd576cc8b44`、事業1–15 P268 `ff1284f3b05c6aff9de6e1fce1e265879c121eae` が到着済み。各本文・path/blobを照合した。Build P252は開始時Build先端がP251であり未着・未読。P250とP251は別cutoffで、P251の集約cutoffは商業P266、P267はSHA-only後着観測であり、集約/本文検証とは扱わない。
+
+| 未取得 | 閉じるために要る原票 | 持ち主の役割・承認済みread-only経路 | 本部の照合項目 | 状態 |
+|---|---|---|---|---|
+| 正規tracker/custodian | system-of-record登録ID、schema/scope、custodian指定、ACLと適用期間履歴 | tracker registry管理者、ACL/責任台帳管理者から監査ID付きread-only export | 登録IDの正規性、scope・有効期間・ACLの対応。Drive file-owner表示は代用しない | 未取得 |
+| 実担当者assignment/claim | 対象scope・有効期間、actor role、accepted claim event ID/時刻、後続の取消・差替履歴 | workflow/assignment ledger管理者と記録custodianからread-only event履歴 | claimが当該scope・期間で有効か、後続eventがないか | 未取得。実名・実担当者を推測しない |
+| 公式最新照合日 | date-field ID/意味/scope/timezone、最新completed audit event ID・時刻・actor role・outcome | schema/field管理者、reconciliation監査管理者からfield定義と完了event原本 | 同一scopeの完了eventから最新日を再現。汎用更新時刻は採用しない | 未取得。日付は空欄/未取得のまま |
+| P210不一致の処置 | 訂正commit/履歴、またはscope/ref/timezone/測定時刻を揃えた独立権威原記録 | 表作成者/HQ記録管理者から版管理履歴・当時の原記録をread-only取得 | 二つのcutoff記載が誤記か時点差か、各値の根拠が同じscopeか | 訂正要・未解消 |
+
+Drive候補シートの7タブを列A・指定範囲でread-only検索した。全タブの「照合日」完全語検索は0件。「照合」の一般記載だけではfield定義/audit証跡にならない。説明タブはdashboardを要約とし、原票を事業別台帳/一次記録と位置付けていたため、同sheetを正規trackerと認定しない。商業マスターv35からも正規tracker/custodian/claim/date field/latest auditまたはP210訂正原典は取得できなかった。これらの検索は候補資料の範囲に限り、他保存先に原票がないことを示さない。
+
+Build P210のcutoff差は未解消。本文の開始cutoff欄（B1/B16 P214、B51代替/商業/CORE P216）と同文書実読表（B1/B16/B51 P212、商業/CORE P214）が一致しない。訂正原典も同一scope/ref/timezone/測定時刻の独立時点差記録も取得していないため、誤記・時点差を決めつけず、表と判定は据え置く。照会文は未送信。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし、job/model/settings変更なし。
+
+やりのこし：tracker/custodian/ACL、実assignment/claim、公式date-field/latest completed audit eventを持つ権威原票の取得と本部照合；P210訂正原典または独立時点差原典の取得と処置確定；Build P252が到着した場合の別cutoff実読。
+
+コミット前の後続`git ls-remote`ではHQ `4086f8b2467bcd59b2e669a9c2d8be1531eeb78f`、CORE `23e028f721710f7a308c11c862b3c6ffd579f1d6`、事業1–15 `1c506099e0493fe379a628503889d81831fcd6a7` へのref前進をSHA-onlyで観測した。開始時cutoffに遡及せず、後続本文の検証にも含めない。BuildはP251 `1a74274a6eb6a4ced10d74f4f04bea0c5cbff474`のままで、P252は未着。

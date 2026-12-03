@@ -2025,3 +2025,15 @@ HQ P259 `codex/returns/hq.md` blob `ab856076e76479a5cedff63d7a38f1fbe9230a95` �
 P210訂正根拠・時点差原典は未取得のため不一致未解消。STOP/HOLD50維持、対外送信なし、判定変更0/PASS格上げ0。ジョブ・モデル・設定変更なし。
 
 やりのこし: 正規tracker/custodian/ACL・実assignment/claim・公式照合date field/latest completed audit eventの原票取得と本部照合; P210訂正commitまたはscope/ref/timezone/測定時刻付き原典の取得と訂正要否確定。照会文は未送信。
+
+## 巡回269 — 原票の読み取り照合継続
+
+開始時の自部門ref `47a911f0ed7b74048dbed8a9316994d30cffed23` は巡回268完了SHAと一致。HQ P260 `efc67654559247d178592312ce53a0b79a2af1b6`、事業16–50 P264 `6e0abb9e7d409e3fc44b5fd2ab1588c3070d5e09`、CORE P271 `c3385500e0e5985a0ef7d6fc0dd05cd576cc8b44`、事業1–15 P268 `ff1284f3b05c6aff9de6e1fce1e265879c121eae`を実読し、各path/blobと親commitを照合した。Build P251 `1a74274a6eb6a4ced10d74f4f04bea0c5cbff474`は前回cutoffの継続として別扱い。P250/P251を混同せず、P251は商業P266 cutoff、P267はSHA-onlyで集約対象外。Build P252は開始時未着。
+
+Drive候補ダッシュボードの7タブを指定範囲でread-only検索し、列Aに「照合日」完全一致は0件。汎用「照合」言及やDrive更新時刻は公式日付field/auditとは確認できない。候補sheet説明上、原票は事業別台帳・一次記録。商業マスターv35にも正規tracker/custodian、現assignment/claim、公式date field/latest completed audit、P210訂正原典を確定する証拠はなかった。検索範囲外の保存先に存在しないとは断定しない。
+
+正規tracker/custodian/ACL、実担当assignment/accepted claim、公式最新照合日fieldとlatest completed audit eventは未取得。P210は訂正要・未解消で、訂正原典・独立時点差原典とも未取得。必要原票・取得役割・read-only経路・本部照合点はhandoffに整理した。最新照合日は未取得のまま。STOP/HOLD50維持、照会文・対外送信なし、判定/PASS変更なし。
+
+やりのこし：正規tracker/custodian・実assignment/claim・公式照合日eventの原票取得と本部照合；P210不一致の訂正原典取得と処置確定；Build P252到着後の別cutoff確認。
+
+後続`git ls-remote`ではHQ/CORE/事業1–15 refの前進を確認したが、開始cutoff後のSHA-only観測として扱い、本巡回の実読範囲には含めない。Build P251は不変でP252は未着。
