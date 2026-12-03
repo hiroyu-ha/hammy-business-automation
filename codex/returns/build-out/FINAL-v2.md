@@ -5322,3 +5322,11 @@ Checklist提案はfeat本体 `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` に同�
 巡回254完了`696acd342682951853de1dd4b456dc91177a645e`を開始時Build tipと照合。HQ P263、事業1–15 P272、事業16–50 P268、事業51–100代替P285相当、商業P272、CORE P277の各返却をcommit/path/blob単位で実読した。HQ264は開始時未着。読了後にHQ tipが`f47d9eb94fc7dc43627942a155fd67f739666ebc`へ前進したがSHA-onlyで本文未読・未検証、番号を推定せず今回cutoff外とした。部門返却はHQ検証済みと扱わない。詳細は[巡回255記録](patrol-255.md)と[登録簿](../../sessions/registry.md)を参照。
 
 判定変更0、PASS格上げ0。本体checklistは編集せず、提案は本体判定と同期したまま。P210 cutoff不一致は訂正要・未解消、訂正原典なし、時点差認定なし。現claim/業務原票、51–100元レーン、Windows原票11群/CMD1020 ACK、7 jobsのreceipt/settings audit/独立重複照合、商業tracker最新照合日、clarify項目4訂正/private inventory、7日安定は未取得。STOP/HOLD50維持。外部送信等およびjob操作なし。
+
+## 2026-12-04 JST — 巡回256 集約
+
+P255完了SHA c3408fb9eb51ccf293b23c693165b00ec19c7c81と本文を確認し、開始時Build tipと照合した。開始時の最新返却はHQ P264、事業1–15 P273、事業16–50 P269、事業51–100代替P286、商業P273、CORE P278。各本文/path/blobを読了し、[巡回256記録](patrol-256.md)と[登録簿](../../sessions/registry.md)にcutoffを記載。
+
+HQ264は文書検証の範囲で実読し、P277のCORE文書を別cutoffで確認したという記録を確認。HQ P265とB1 P274は開始時refに未着。代替B51 P286のGit commitは存在し本文を読了したが、並行タスクのネイティブ完了状態は未確認。部門返却はHQ検証済みと扱わない。
+
+Checklist本体は未編集。判定変更0/PASS格上げ0。P210 cutoff表不一致は訂正要・未解消、訂正原典なし、時点差認定なし。clarify項目4も未解消。各部門の現claim/業務原票、B51通常名元レーン、Windows原票11群・CMD1020 ACK、既存7 jobのreceipt/audit/独立重複照合、商業tracker最新照合日、7日連続安定は未取得。ジョブ状態の新規測定はなく、安定台帳の日数を加算していない。STOP/HOLD50維持、job操作・対外送信なし。

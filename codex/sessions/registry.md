@@ -3146,3 +3146,22 @@ Build開始tip `696acd342682951853de1dd4b456dc91177a645e`（P254）。詳細な�
 | checklist source | `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | `acceptance/checklist-20.md` — `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` | 参照のみ、未編集。 |
 
 読了後のls-remoteでBuildは不変、HQは`7db86c5fd31c198e69713c3f2726bcec86118fe3`から`f47d9eb94fc7dc43627942a155fd67f739666ebc`へ前進。後測定refはSHA-only、未fetch・未読・未検証でP255 cutoff外。巡回番号/完了状態を割り当てない。P210不一致は訂正要・未解消、判定変更0/PASS格上げ0、STOP/HOLD50維持。
+
+## 巡回256 cutoff registry（2026-12-04 JST）
+
+Build開始tip P255 c3408fb9eb51ccf293b23c693165b00ec19c7c81。前任本文とSHAを実読照合。出典・未取得の閉じる情報源は[patrol-256.md](../returns/build-out/patrol-256.md)。
+
+| lane | 開始時実測commit SHA | 実読path — blob SHA | 状態 |
+|---|---|---|---|
+| HQ P264 | f47d9eb94fc7dc43627942a155fd67f739666ebc | codex/returns/hq.md — f26f6b6e50ee1ab85f3930b1f049fac68720a6d7 | 本文読了。P265は未着。P264の文書検証範囲と業務原票未取得を区別。 |
+| 事業1–15 P273 | d034434a64b0d4e4549c7ba5fa4854fba388ac2d | codex/returns/businesses-1-15.md — 285a899dcb75feb1cc25a2b4efb04417a2624283 | 本文読了。P274未着、owner/claimと業務原票未取得。 |
+| 事業16–50 P269 | a6b9bdc02190af7f5668a230c9e38403129f94e0 | codex/returns/businesses-16-50.md — 9a2ef884a8cd6fc33a53c136e7f04bf6b8932c10 | 本文読了。35事業原票とowner/claim未取得。 |
+| 事業51–100代替P286 | f030aa189ef6c7eb6017851cb0b290b3edb2f922 | codex/returns/businesses-51-100-patrol286.md — a7fe7defee56143877df04f09bbdfae1677f273a | Git本文読了。Git上のcommit存在は確認、ネイティブtask完了状態は未確認。元レーン未取得。 |
+| 商業P273 | 628fbc130f2015241f2f90974f3a1e691142b9af | execution 4ac98cc2f09cc64bc5b587dcffeac6e566ab456b; owner handoff c66feac10f8f83794c11a3d35c7384c26ed292bd; division dc0a829a3383c8aebda9adde9b101a9f21dbdfb9 | 3文書を実読。正規tracker/date/claim未取得。 |
+| CORE P278 | addcf4ca4d7b2bfff23d28915b36e3da8b6dec77 | codex/returns/core.md — 5ebc9999f3511dd91d5067929ec083da4856f510 | 本文読了。11群/CMD1020未取得、BLOCKED。 |
+| Build P255前任 | c3408fb9eb51ccf293b23c693165b00ec19c7c81 | codex/returns/build-out/patrol-255.md — 546046dbc2bb76c2dd2e01365db6af1dc6f1c51b | 本文・先端照合。 |
+| feat checklist | 7c5bc3676093a65d7c60865734f8ca683a3f5dc5 | acceptance/checklist-20.md — dd1b16165bcaf1d9b6c787953464a0cf4548dd1e | 判定参照のみ、未編集。 |
+
+HQ P265・B1 P274は開始時refに未着。B51代替P286本文は存在・読了しているが、ユーザー伝達の並行中状態をネイティブUIで確認していないためtask completionは未確認。現claim、業務原票、Windows原票11群、CMD1020 ACK、jobs receipt/audit/重複照合、商業tracker最新日、P210原典、clarify訂正、7日安定は未取得。STOP/HOLD50維持、判定/PASS変更なし。
+
+P256読了後のref再測定ではBuild/HQ/B1/B16/商業/featは開始時tipから不変。B51代替refはP286 f030aa189ef6c7eb6017851cb0b290b3edb2f922からa35168a4fe6a509aec048c482e51200fd76a2689、COREはP278 addcf4ca4d7b2bfff23d28915b36e3da8b6dec77から8e183fdbcf25b60e2a4aa4aae85cfdf28bc75208へ前進。いずれもSHA-onlyで未fetch・未読・未検証、P256 cutoff外。巡回番号・完了状態は推定しない。

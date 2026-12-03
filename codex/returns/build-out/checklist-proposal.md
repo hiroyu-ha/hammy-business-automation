@@ -1088,3 +1088,7 @@ P251後測定のHQ/B1/B16/商業/CORE前進refはSHA-onlyで未読のため、�
 ## 巡回255 — 証跡同期（判定据え置き）
 
 本体 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` の `acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` を参照。今回の提案では状態列を変更せず、本体と同期したままにする。判定変更0、PASS格上げ0。HQ P263および部門返却の文書照合は業務原票の独立照合ではない。HQ264は未着、読了後に観測したHQ tipはSHA-only・未読。現owner/claim、個別原票、Windows11群/CMD1020 ACK、job receipt/audit/独立重複照合、商業tracker最新照合日、7日安定はいずれも未取得。出典commit/path/blobと閉じる情報源は[patrol-255.md](patrol-255.md)に記録。
+
+## 巡回256 — 証跡同期（判定据え置き）
+
+本体参照 feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5 の acceptance/checklist-20.md blob dd1b16165bcaf1d9b6c787953464a0cf4548dd1e。P256で読了したHQ P264・各部門返却はGit文書照合で、権威業務原票の取得ではない。現行状態列からの変更なし、判定変更0・PASS格上げ0。HQ P265/B1 P274は未着。B51代替P286はGit本文読了だがタスク画面上の状態未確認。未取得・未解消事項と出典は[patrol-256.md](patrol-256.md)。
