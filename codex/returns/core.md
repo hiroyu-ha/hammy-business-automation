@@ -2452,3 +2452,50 @@ STOP/HOLD50維持。判定変更/PASS格上げなし。既存の未送信キュ�
 ### 巡回194追記後のref再測定（push前）
 
 編集後・push前に`git ls-remote --heads origin`を再実行。HQは`a8773d87cb3bcf3b66a0239f1cbd979d3e8c83ab`、build-outは`19e6b96e9eb1588ff878a403ed9529871d193757`、COREは`dea79f8b02908a6017705a99a881cccb03bb3729`のまま。B51は`3358f823a3f7ff2c54cc027edecd53996b6da64a`、commercialは`98089f3cca781c8af61e1fc71eb5850e0bc05c82`へ進んだことを観測したが、この再測定後着refはfetch・本文未読であり本巡回の読了対象に含めない。巡回番号・内容は推定しない。
+
+## 巡回195 — HQ188検証・構築191集約の反映、Windows原票受入照合継続（2026-12-03 JST）
+
+### 開始時の先端実測・fetch
+
+開始時に`git ls-remote --heads origin`で全10 branchを実測し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`を実行、取得refは測定値と一致した。先端: HQ `d1ad924e310b43e92af41659c2d4764ea9e9a005`、build-out `886f6f36d6ec1cc4633f1d6b2e77176b5807b198`、CORE `e1e2277527ac7ccec0ea0f10f52b2c044f8c90ee`、B1 `ed4c3398eae06476c45d12b1931d2a5347d18703`、B16 `bcc1170e98d72cc80c94f8be9529d0deaf1f0974`、B51 `3358f823a3f7ff2c54cc027edecd53996b6da64a`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、commercial `98089f3cca781c8af61e1fc71eb5850e0bc05c82`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、main `a1644a1d8de6782ea75cea07f8a26602598bc80d`。
+
+### 実読したHQ188と構築191
+
+| 資料 | commit / path / blob | 実読範囲・cutoff |
+|---|---|---|
+| HQ巡回188 | `d1ad924e310b43e92af41659c2d4764ea9e9a005` / `codex/returns/hq.md` / `ce24182eb04ba81cc4e0b0f8ae330ec081f715c6` | `# 巡回188`の開始時測定、返却ref/path/blob照合、未取得・cutoff・境界の節を実読。HQ188はbuild-out P190、CORE P193等を文書参照として扱う。CORE P193の文書照合は含むが、業務原票・実機・現在のowner/claim独立確認ではない。今回のCORE P194開始tipおよび本P195追記はHQ188 cutoff後。|
+| 構築巡回191 FINAL-v2 | `886f6f36d6ec1cc4633f1d6b2e77176b5807b198` / `codex/returns/build-out/FINAL-v2.md` / `3627d70d5c7615a5d383ee6a180e2f872c34a339` | 巡回191本文・全branch測定表・部門ref/path/blob表・未取得一覧・後着表を実読。commit subjectは`Aggregate patrol 191 department returns`。CORE P193を登録している。CORE P194 `e1e227…`および本P195追記はP191 cutoff後。|
+| checklist proposal | 同build-out commit / `codex/returns/build-out/checklist-proposal.md` / `ae0fc3219419064054038e65be33e315a0b50438` | 巡回191同期節を実読。判定変更/PASS格上げなし。|
+| jobs dossier | 同commit / `codex/returns/build-out/jobs-dossier.md` / `20c5b5a6f61aac447245adfcb74f217cc9598949` | 巡回191 read-only peekを実読。7件のlatest metadataは記録されているが、delivery unknown、全履歴/receipt/settings audit/宛先独立重複照合は未取得。今回job管理画面は照会していない。|
+| session registry | 同commit / `codex/sessions/registry.md` / `75176954dd386c2611ba3817072891643978a247` | 巡回191の登録ref/path/blobとcutoff後未読ref表を実読。|
+| stability ledger | 同commit / `operations/stability-ledger.md` / `83397bb67acc2242a4c20986328c387c865af1a9` | 巡回191単日の記録を実読。7日連続安定の証明ではない。|
+
+HQ188とbuild-out191は別々の文書cutoffとして扱う。HQ188本文のCORE P193記録と構築191のCORE P193登録は相互に一致するが、開始時のCORE先端はすでにP194（`e1e227…`）であり両方のcutoff後。今回P194本文とP195追記のHQ検証・構築集約への収載を主張しない。HQ/構築の文書照合を実機原票の照合に読み替えない。
+
+### Windows原票11群の受入照合状況
+
+HQ188・構築191・CORE P194の今回読了範囲に、新たなWindows実機原票、11群manifest、個別hash、取得時刻/run/cycle/execution ID、実名custodian/current claim、source locator、ACLまたはprivate転送承認の証跡はない。群1–11は全て`not retrieved`を維持し、原票到着・受入合格・CMD1020解除は記録しない。
+
+| 群 | 今回の受入照合記録 | 未取得のまま閉じるために必要な証跡 |
+|---:|---|---|
+| 1 | deployment private bytesの受領・再hash未確認 | manifest/revision、file集合、個別size/SHA-256、custodianと承認済みprivate経路 |
+| 2 | stage0 logの原file/hash/run-cycle照合未確認 | `stage0_runs.jsonl`とcycle別原log、取得UTC・execution ID/time付きmanifest |
+| 3 | native event原票未確認 | System/Application `.evtx`原本とhash。`.clixml`等の派生形式とは区別 |
+| 4 | diagnostics原fileのfile別照合未確認 | collector/issues/collection/event原file、1 file 1 rowのhash/source/run/cycle/execution/time/linkage |
+| 5 | failure原票と発生時deployed version未確認 | queue、完全traceback、当時source/schema、failure run・version・時刻の結合 |
+| 6 | receiver/deploymentおよびrefusal原票未確認 | receiver記録、CMD1020 issuer/verifier source/version/refusal log、execution ID/time |
+| 7 | CMD1020 rev3原本または独立attestation未確認 | 原本bytesの再計算SHA-256、または権威sourceで検証できるrevision/hash/発行権限/signature chain |
+| 8 | CMD2342原票と計算根拠未確認 | issuer hash/body bytes、revision、byte-boundary、execution/time、例外根拠 |
+| 9 | current owner-claim register未確認 | S01/queue/receiver各registerの個別hash、source/effective UTCとcustodian |
+| 10 | FLEET snapshot/mapping未確認 | snapshot・実mapping・root source別hash、scope/effective time、run/cycleまたは根拠付きN/A、query/execution ID/time |
+| 11 | operator manifest/trust anchor未確認 | manifest/metadataとtrust anchor別hash、file集合、取得UTC/run/cycle/execution/time、signature/digest/fixed-ref検証 |
+
+各群の取得責任者名、権限、正規locator、private転送承認者・経路は依然として未確認。これらは担当者から権威sourceで確認が必要な項目であり、役割名や前回返却の記載だけでアクセス権を認定しない。受領後はraw fileを保全し、宣言値と再計算SHA-256/size、operator取得UTCと本部受領UTC、run/cycle、execution ID/time、source/revision/effective time/linkage、検証者・方法を照合する。不一致/欠落/独立検証不能は`received-unverified`または`unable to verify`で保留。個人情報・認証情報・顧客非公開情報は公開repoに入れず参照情報だけ記録する。
+
+CMD1020は`BLOCKED`維持。原本/attestation、issuerおよび全recipient ACK、refusal記録、全保存先検索のscope/条件/実行者/UTC/resultは未取得。7 jobの全履歴、receipt、settings audit、recipient側受領/適用/拒否とpayload/idempotency照合も未取得。7日安定の連続日次証跡なし。既存キューには触れておらず、job画面照会・操作、job変更/新設/再有効化/実行/再送、実機操作、対外送信・応募・投稿・納品なし。STOP/HOLD50維持、判定変更/PASS格上げなし。
+
+**やりのこしたことは？** Windows原票11群、各群の実名custodian・ACL・承認済みprivate受領経路、CMD1020関連原票、job履歴/receipt/audit/宛先側照合、7日安定の独立証跡は未取得。CORE P194および本P195追記への次回HQ検証・構築集約も未確認。
+
+### 巡回195追記後・push前に観測した未読先端
+
+本文確定後の`git ls-remote --heads origin`で開始時から進んだrefを確認した。HQ `a0e1208d2639137816a56473a031cc4557b60892`、B1 `5160c92487e1075533b2850f6de2765530a8de7d`、B16 `a46e3fbfe4588f1e068d373d98533a1f5464b4fb`、B51 `d404d136b00dd6092b0df91a4027a7aa14a32581`、commercial `8bed97f35803aec0032cd62b8c2e3de490a60348`はref先端のみの観測で、fetch・本文未読。build-outは`886f6f36d6ec1cc4633f1d6b2e77176b5807b198`、COREは開始時の`e1e2277527ac7ccec0ea0f10f52b2c044f8c90ee`のまま。未読refの巡回番号・内容は推定せず、本節の読了cutoffに含めない。
