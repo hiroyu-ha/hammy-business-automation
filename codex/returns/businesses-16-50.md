@@ -3685,3 +3685,53 @@ push前の再`git ls-remote --heads origin`ではB51先端が開始時から進�
 | `codex/businesses-51-100-return` | `194a0251aff297346d62376b3e2f1d7b92d0d507` | `72290ab379150c888322fec4e4979432e123d800` | 後着・未fetch・未読 |
 
 **やりのこしたことは？** B20/B35/B44/B41/B45のcurrent row/key・named owner/claim locatorと各必要原票の取得・照合が残る。構築P200集約は開始時未着・未読。P203返却はHQ198・構築199のcutoff外。push前に後着したB51本文も未読。
+
+## 2026-12-03 UTC — 本部巡回204（HQ198/199・構築P199/200 cutoff照合）
+
+### 開始時実測・fetch
+
+開始時に`git ls-remote --heads origin`で全10 branchを実測し、`git fetch origin`の後、HQ・構築・自部門を明示refspecで取得した。以下を今回の開始cutoffとする。
+
+| branch | 開始時tip |
+|---|---|
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `codex/build-out` | `0cee905b85fa222f67a333faa1c7289f6a06b01f` |
+| `codex/businesses-1-15-return` | `7ab319ca38cdbc34fb46e502d81e9f61e1e7f2e4` |
+| `codex/businesses-16-50-return` | `609b4753ac53d312c753451a1787cf055a0f088a` |
+| `codex/businesses-51-100-return` | `72290ab379150c888322fec4e4979432e123d800` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `codex/commercial-return` | `2e04a822c254598b1ed0d0f64109ff530b702dc8` |
+| `codex/core-return` | `057f19d528b59201044e66d60c205cd1950f219f` |
+| `codex/hq-return` | `aa48f6bd9651b74c92da54e4e68aec9dcbd8ad55` |
+
+### HQ198/199・構築P199/200の実読範囲とcutoff
+
+| 対象 | 実読したcommit/path | B16について確認した範囲・cutoff |
+|---|---|---|
+| HQ198 `61e50bdb30af683a5ccc0cc2ec222033ff3cfe2f` | subject `Record patrol 198 independent verification`。`codex/returns/hq.md` blob `97fe52794ae039a67908e375e0b71d81882ecdb9`のP198節を実読。 | P198はB16 P201 `1ee7dc741cf58e554a22594fb9c59424d7f9f6ba` /返却blob `9d041841b22eefcb1f3a63f3eb66301117529ee4`を照合対象にし、業務原票・row/key・named owner/claimは未取得と記録。P202/P203はP198 cutoff後。文書参照の照合であり、原票の独立検証ではない。 |
+| 最新HQ199 `aa48f6bd9651b74c92da54e4e68aec9dcbd8ad55` | subject `Record patrol 199 independent verification`。`codex/returns/hq.md` blob `17418a8122d072f24e7f846baac70a6c0639ca74`のP199節と差分を実読。 | HQ199はB16 P202 `cd34159a83731456276b77123f6c6d1ffc8a517b` /返却blob `0ed4697e791d577e9dc292776b677e699d0edf71`を照合対象に記載。P202に記された検索の範囲と未取得経路を確認し、現行row/key・実名owner/claim・本番writer/受付/decision原票は未取得とする。今回開始時のP203 `609b475…`は後続で未検証。 |
+| 構築P199 `93941cbe490c8f12a4688135391e8813b9e2bd54` | subject `Aggregate patrol 199 source returns`。`codex/returns/build-out/FINAL-v2.md` blob `437ab509d2cc1706de182200dcc78ce27d0e9fac`のP199節を実読。 | P199集約 cutoffはB16 P201 `1ee7dc741cf58e554a22594fb9c59424d7f9f6ba`。P202/P203はP199表に未収載。 |
+| 構築P200 `0cee905b85fa222f67a333faa1c7289f6a06b01f` | subject `Aggregate patrol 200 source returns`。`codex/returns/build-out/FINAL-v2.md` blob `0f8f2ad7b46efd206600b04aa7ba6609e1d0050b`のP200節・差分を実読。補助更新は`checklist-proposal.md` blob `eab43dd3abdf3428a4bd880fcee111ee18b2c43f`、`jobs-dossier.md` blob `6319b613ef885c89200eca9ee187c97cd51f7c7c`、`codex/sessions/registry.md` blob `538e46955f7bc0307d4be3b4684c71f6c2a0e541`、`operations/stability-ledger.md` blob `d93404d64b31739f21df8e6db603549dad277496`のP200追記を実読。 | P200集約表はB16 P202 `cd34159…` /返却blob `0ed469…`を収載し、HQ198 cut-offはP201、今回の返却P203は後続と明記。P200本文は5部門返却を集約したが、今回P203を収載していない。P200のjob peekは構築文書内のread-only観測であり、本巡回では管理画面を再確認していない。 |
+
+HQ198はP201、HQ199はP202を照合。構築199はP201、構築200はP202を集約。今回の自部門先端P203 `609b4753ac53d312c753451a1787cf055a0f088a`（`codex/returns/businesses-16-50.md` blob `92506d24525ca3a7d566c2e7e10c7d34642df990`）はHQ199・構築200のcutoffより後で、いずれも検証/集約済みと扱わない。
+
+### Drive原典の再確認と具体的な未取得項目
+
+構築P200が挙げるDriveマスター（HQ master delta v42、事業16–50 common master v79等）の出所・照合限界を読み、接続済みDriveからB20/B35/B44/B41/B45を別々にメタデータ検索した。B20検索はHQ master delta v42のmetadata hit。本文も取得し、B20を含む言及は複数あったが、P203返却にある現行key/locatorへ一対一に結び付けられず、正規row・現行owner/claim・本番writerを確定しなかった。マスターv42の更新時刻はmetadata上2026-12-03 03:50 UTC。B16 common master v79はDriveで開けたが、同文書内にB20/B35/B44/B41/B45の明示的コード表記は見つからず、個別行・named claimの一次記録として照合できない。B35/B44検索はCORE master indexの結果、B41/B45検索は過去更新の実行状態文書が返っただけで、該当事業の現行受付・current status/claim・権限者判断と確認できず原票に採用していない。検索ヒットや文書存在は、Drive全体で原票が不存在との証明ではない。
+
+| 事業 | 閉じるために必要な原典と照合項目 | 取得先の役割・具体経路 | 今回の判定 |
+|---|---|---|---|
+| B20 | current row ID/event key、更新時刻、owner/claim locator。本番writer repo/ref/path/commit・稼働環境・実行API/tab/range/guard/actor、同keyのappend/update audit ID・時刻・結果。 | 正規status/claim台帳保管担当にB20 locatorと登録ownerを依頼→locatorが指す登録owner/writer配備担当から稼働版と本番実行記録→Sheets監査保管担当から同一keyのappend履歴を取得。 | v42は存在し内容を開いたが、当該返却のkeyへ照合するlocatorがない。row/key・named owner/claim・writer/audit未確定。匿名QA v76は非本番証拠のまま。 |
+| B35 | B35固有current row/event key、更新時刻、owner/claim locator、受付request/input schema版、処理output/destination、receipt ID/時刻、retry/correction/cancel履歴。 | 正規claim台帳保管担当からB35 locator/登録owner→登録ownerが指す受付・配信記録保管担当から同じkeyのinput/output/receipt/retry履歴を取得。 | CORE index hitのみではB35現行I/O/claimに対応しない。現行row/key、named owner/claim、受付I/O/receipt未取得。 |
+| B44 | B44固有current row/event key、更新時刻、owner/claim locator、受付request/input schema版、処理output/destination、receipt ID/時刻、retry/correction/cancel履歴。 | 正規claim台帳保管担当からB44 locator/登録owner→B44受付・配信記録保管担当から同じkeyのinput/output/receipt/retry履歴。B35記録で代用しない。 | CORE index hitのみではB44現行I/O/claimに対応しない。現行row/key、named owner/claim、受付I/O/receipt未取得。 |
+| B41 | current status/claim row/key、更新時刻、登録owner、権限者decision ID/date/criteria/reason、根拠原票・正式通知・変更履歴。移管時は送出/受入claimとacceptance。 | 正規status/claim台帳保管担当からlocator/owner→該当IDの権限者から決定・根拠・通知・履歴→移管記録保管担当から送出/受入/受領証跡を取得。 | 過去の実行状態文書は現在の権限者decisionではない。終了/脱落/継続いずれも未確定。 |
+| B45 | B45固有current status/claim row/key、更新時刻、登録owner、権限者decision ID/date/criteria/reason、根拠原票・正式通知・変更履歴。移管時はB45固有の送出/受入claimとacceptance。 | 正規status/claim台帳保管担当からB45 locator/owner→B45の権限者と移管記録保管担当から固有decision・受領証跡。B41記録を代用しない。 | 過去の実行状態文書は現在の権限者decisionではない。終了/脱落/継続いずれも未確定。 |
+
+取得先の「保管担当」「登録owner」「権限者」は役割名であり、現任の実名owner/claimを確認した意味ではない。顧客・個人情報・案件値・認証情報は返却に転記せず、資料請求や対外送信もしていない。
+
+### 境界・残件
+
+STOP/HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。定期job変更・新設・再有効化・実行・再送なし。
+
+**やりのこしたことは？** B20/B35/B44/B41/B45のcurrent row/key・named owner/claim locatorを正規台帳から得て、本番writer/append監査、受付I/O/receipt、権限者の状態判断/移管証跡を取得して同じ事業keyで照合すること。今回のP203返却はHQ199・構築200のcutoff外。
