@@ -1096,3 +1096,22 @@ job変更・新設・改名・再有効化・手動実行・再送なし。STOP/
 | 6b05900f418481918dd2d08bec65ef5a | enabled / active | 毎時45分 | 4bba3bcd-5c8c-8325-b1dd-3b38b088428e | 12/03 12:45 / 12:47:55 / 12:50:51 | completed、failure=false、ID一致、delivery unknown |
 
 独立照合可能性：run IDと時刻だけでは業務上の重複有無を判定できない。必要なのは管理画面の各run「配信/通知」詳細（receipt ID、宛先、配信/受領時刻、結果コード）、各job「変更履歴」（変更者、時刻、周期/設定の旧新値）、および受信側の安定業務ID/idempotency key別受信・適用・拒否ログを同一期間で照合できる画面または監査エクスポート。receipt・settings audit・recipient log未取得、重複は未確認。run総数や復旧事象をpeekから推定しない。
+
+
+## 巡回204 — 既存7 ID read-only peek（2026-12-03 JST、14:11–14:14頃）
+
+既存7 IDをread-onlyで個別peek。設定変更・新規作成・改名・再有効化・手動実行・再送なし。時刻はJST。peekの管理metadataであり、配信の成否・宛先受領・業務適用を示すものではない。
+
+| 既存job ID | status / cycle | latest run ID | scheduled / started / completed | observed result | delivery |
+|---|---|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | active、毎日09:00/15:00/21:00 | `e7892fc4-a278-8329-86b2-435a2a1562e3` | 12/03 09:00 / 08:59:49 / 09:04:35 | completed、failure=false、latest-result ID一致 | unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | active、毎時:49 | `d39f5a9f-56d4-832c-b260-43992acb8282` | 12/03 14:09:49 / 14:10:05 / 未完了 | in_progress。直前latest resultは`59cc0dd9-1fa4-8321-96cd-b4ecbdf930bc`（前run、12/03 13:09:49枠）のままで、新runの結果なし | unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | disabled/finished、毎時、11/30 23:00 JST終了 | `5159a553-8018-8332-a65a-06faa58a1a75` | 11/30 23:00 / 23:01:48 / 23:07:57 | completed、failure=false、latest-result ID一致。本日発火なし | unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | active、毎日09:30/15:30/21:30 | `e962b313-4790-8332-9d5d-b43afea1a225` | 12/03 09:30 / 09:30:32 / 09:35:10 | completed、failure=false、latest-result ID一致 | unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | active、毎日08:00 | `83e1c0da-3b30-8323-96d5-9457fea27f4b` | 12/03 08:00 / 07:59:31 / 08:04:05 | completed、failure=false、latest-result ID一致 | unknown |
+| `6b05ba93e590819189c44d2e0b766710` | active、毎日09:00/15:00/21:00 | `86438cd9-be54-8323-b25b-3d9f3372198d` | 12/03 09:00 / 08:58:01 / 09:00:23 | completed、failure=false、latest-result ID一致 | unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | active、毎時:45 | `cba0e2bd-e830-8330-99c1-e4f4dc8135cc` | 12/03 13:45 / 13:48:57 / 13:52:37 | completed、failure=false、latest-result ID一致 | unknown |
+
+peek時点で6 IDはactive、1 IDはdisabled/finished。最新結果が同じrun IDだったのは完了runのみ。毎時:49のrunはin_progressで、以前のrun結果を新runの結果に読み替えていない。すべてのdelivery statusはunknown。run metadataやID/時刻だけでは重複を独立照合できず、重複は未確認。
+
+閉じるための取得物: 各管理画面のrun「配信/通知」detail（receipt ID、宛先、送信/受領時刻、result code）、各jobの「変更履歴」（actor、時刻、schedule/settingsの旧新値）、recipient側の安定business ID/idempotency key別の受信・適用・拒否ログを同一期間で照合する。全run履歴も必要。これら未取得。jobの変更・新設・改名・再有効化・手動実行・再送なし。STOP/HOLD50維持。

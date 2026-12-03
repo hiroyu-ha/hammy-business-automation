@@ -2032,3 +2032,16 @@ clarifyはcodex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8（code
 
 
 巡回203読了後13:39 JSTのls-remote再測定では、B16–50がf3f4ef1ca45baf2f329622c7907719edc4d8c5c7、B51–100がd2c2b0c47b1439ed59e886fd466aff89ef51d9b9へ前進。どちらも開始cutoff後着、SHA-onlyで本文未読・未集約。build-out開始tipは不変。詳細はFINAL-v2巡回203。
+
+
+## 巡回204 集約記録（2026-12-03 JST）
+
+自レーンP203成果を実commitで照合: `codex/build-out@1c00052f4b7b4a13c1c27d6f57ae9f27e3a86714`、parent `e02a60fb0325a6605e044baa8432a33b98d34952`、subject `Aggregate patrol 203 source returns`。FINAL-v2、checklist proposal、jobs dossier、registry、stability ledgerの5変更がP203追記と一致。
+
+開始cutoff: build-out `1c00052f4b7b4a13c1c27d6f57ae9f27e3a86714`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、HQ `ef5c236207f5a0bd0706f0d7de3da65d87f73311`、B1 `24f6aefb6e236fb21afcd26ebbcd1e19b42efe88`、B16 `30e1d2c7ddb991f28e8fb46b3df29b1fceb9fa9d`、B51 `dce299512e2123d7c4f4984e27a35a41f6e1b505`、commercial `03b5722d34c2a07b8cd0068e363aefae04de772a`、CORE `9a6f01c80519b921b00f444b7a7d79666b72fa4e`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。B16指定値dcf3…は実測tip 30e1…の親。HQ202はref上未着。
+
+読了path/blob: HQ `codex/returns/hq.md` `ed61fe4eacce933f9f5a418877867e04fef1d0bd`（latest P201）；B1 `codex/returns/businesses-1-15.md` `7090b94e89c05e915ba1c1afb6a6e78bc534fd7b`（P207）；B16 `codex/returns/businesses-16-50.md` `4a424d1ccb0f5186d5b7adda421b8d8942d95387`（P208）；B51 `codex/returns/businesses-51-100-patrol208.md` `d825cc6be1c841a796f88016ee71414a9671a8f8`（22行要旨）；commercial `codex/returns/commercial-execution.md` `a5a02a7e7405211b7d16ce0efb995b583550a263`、`commercial-owner-handoff.md` `9ee150bb13773bb3222492dbfe1304c0fbe31250`、`divisions/commercial-execution.md` `e5c231b2e2a30a3205ccde397ea1ae58db57e27e`（P209）；CORE `codex/returns/core.md` `f2cab5ce80c2460e5cdf687fcf826b694d7163b5`（P210）。各返却の文書cutoffと現原票の独立確認を区別。詳細と未取得は[FINAL-v2巡回204](../returns/build-out/FINAL-v2.md)。
+
+HQ先端はP201のままでHQ202は未着・未読。B1のls-remote後にfetchで観測された`5c5ca43fdaa4095a6e8fbb0a6d12e985e526c799`はcutoff後着として未読/未収載。判定は02/19=PASS、他18項目本体どおり、変更なし。STOP/HOLD50維持。jobs/stabilityの単日read-only peekは各台帳を参照。
+
+読了後14:18 JSTの`git ls-remote`でHQ `74e442a7dc7599c525a1793ebf63d89bab283855`、B1 `5c5ca43fdaa4095a6e8fbb0a6d12e985e526c799`、commercial `a8696dcb83fc4ffed40b57b9b493b29110013112`、CORE `19085f63230b39028514dc5cd7feb1f036bafea4`への前進をSHA-onlyで観測。追加fetch/本文読了なし。巡回番号、HQ202該当性、内容、HQ検証状態は未確認。P204 cutoffへ追加しない。B16/B51/feat/clarify/build-outはこの再測定では不変。

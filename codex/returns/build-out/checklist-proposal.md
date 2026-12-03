@@ -717,3 +717,7 @@ HQ P183 `839550e0e672ecb9af60de2b0b410b4f6e66e5b6`およびB1 P186 `9d8193cc7561
 ## 巡回203 同期確認（2026-12-03 JST）
 
 現行本体feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5との同期を確認。項目02・19はPASS、他18項目は本体の現行判定どおり。HQ201のcutoffはP204/P206までの文書照合であり、今回の部門最新返却・業務原票の独立検証ではないため判定変更・PASS格上げなし。本体ファイルは編集していない。返却path/blobと未取得範囲はFINAL-v2巡回203。
+
+## 巡回204 同期（2026-12-03 JST）
+
+基準本体は`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。項目02/19=PASS、他18項目も本体判定どおり維持。HQ tipはP201のままでHQ202未着。各部門返却の文書実読は原票の独立照合ではないため、判定変更・PASS格上げなし。本体は編集していない。詳細なref cutoff/blobと未取得は[FINAL-v2巡回204](FINAL-v2.md)。STOP/HOLD50維持。
