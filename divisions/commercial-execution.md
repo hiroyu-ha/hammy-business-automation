@@ -2231,3 +2231,14 @@ STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募
 STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。モデル・設定・job変更なし。
 
 **やりのこしたことは？** tracker/custodian/ACL・assignment/claim・公式日付/auditの原票取得と本部照合、P210とHQ参照差の権威原典取得、後続HQ/Build cutoffでP278の本文収載確認。
+
+
+### 巡回280 — 商業cutoffの継続確認
+
+開始時に `git ls-remote --heads` を測定してからfetchし、商業P279先端 `fea52db5179c10aad69ec189e06f5ef7fa846ba1` を確認した。P279のこのdivision文書blobは `ecddfcd8a48857b8de98d409253d2a6b6bd6b49d`。同cutoffのexecution blob `58cc0d0a2b5e1c05ff6a5f984417ed34cb52654c`、owner-handoff blob `99da42a476eb3c90ed22b75cb2452648d84dda5c`も別文書として照合した。
+
+Build P261（`18c5e91ff7795e90810068e5c7b6d57d66401cc4`、`codex/returns/build-out/patrol-261.md` blob `7f5f330a98df8ac1750fef601863ecb48c17569f`）のsource cutoffは商業P277でP278/P279を含まない。HQ P270（`1bc03e122758390067ae807cb599b201eb1e98c9`、`codex/returns/hq.md` blob `6a3646735088bf918eb5dff586c91627d543fe25`）にもP278/P279の収載確認はない。後続cutoffでの収載は今回確認できず、未確認として残す。これらGit文書の確認は追跡表原票取得を意味しない。
+
+正規tracker/custodian/ACL、実担当者assignment/claim、公式照合日fieldと最新audit eventは未取得のまま。tracker管理者、owner-register管理者、監査管理者からそれぞれ承認済みread-only原票を得て本部照合する必要がある。P210不一致は訂正要・未解消、HQ P266/P267参照差も同期時点ログ・訂正commit未取得のため未解消。照会文は送信していない。STOP・HOLD50維持、判定変更・PASS格上げなし、対外送信・応募・投稿・納品なし。モデル・設定・job変更なし。
+
+**やりのこしたことは？** tracker/custodian/ACL・assignment/claim・最新照合日/auditの原票取得、本部照合、P210およびHQ P266/P267差の権威原典取得、後続HQ/Build cutoffでP278/P279の本文/path/blob収載を確認すること。

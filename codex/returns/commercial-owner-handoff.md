@@ -2894,3 +2894,14 @@ Build P261 `18c5e91ff7795e90810068e5c7b6d57d66401cc4`（`codex/returns/build-out
 照会文は送信していない。STOP・HOLD50維持、判定変更・PASS格上げなし、対外送信・応募・投稿・納品なし。モデル・設定・job変更なし。
 
 **やりのこしたことは？** assignmentと受諾claim、正規tracker/custodian/ACL、公式日付field/auditの原票取得・本部照合、P210/HQ参照差の原典取得、Build/HQ後続cutoffでP278収載を確認すること。
+
+
+### 巡回280 — owner/custodian handoffのcutoff照合
+
+開始時の商業先端 `fea52db5179c10aad69ec189e06f5ef7fa846ba1` は巡回279完了SHAと一致。P279の実読blobは本handoff `99da42a476eb3c90ed22b75cb2452648d84dda5c`（同commitのexecution `58cc0d0a2b5e1c05ff6a5f984417ed34cb52654c`、division `ecddfcd8a48857b8de98d409253d2a6b6bd6b49d`）。HQ P270は `1bc03e122758390067ae807cb599b201eb1e98c9` / `codex/returns/hq.md` blob `6a3646735088bf918eb5dff586c91627d543fe25`、Build P261は `18c5e91ff7795e90810068e5c7b6d57d66401cc4` / `codex/returns/build-out/patrol-261.md` blob `7f5f330a98df8ac1750fef601863ecb48c17569f`（FINAL-v2 blob `03bc38438ff070677615a8ddc6547b84f926a558`）。Build P261 cutoffは商業P277でP278/P279を含まない。HQ P270にもP278/P279の収載を確認できなかった。今回到着済みの後続HQ/Build cutoffは確認できず、両cutoffは分けて扱う。
+
+tracker正規registry/schema/ACL snapshotとcustodianはtracker管理者から、scope・有効期間付きassignment eventと担当者のaccepted/revoked claimはowner-register管理者から、公式date-field定義と同scope最新completed audit eventは監査管理者からread-only取得し、本部が照合する。現時点で全て未取得で、実担当者と最新照合日は未確定。P210 cutoff不一致とHQ P266/P267参照差は訂正commit・同期時点の権威原記録がなく未解消。照会文は送信していない。
+
+STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。モデル・設定・job変更なし。
+
+**やりのこしたことは？** tracker/custodian/ACL・assignment/claim・公式照合日/auditの原票取得と本部照合、P210/HQ参照差の権威原典取得、後続HQ/Build cutoffの本文/path/blobでP278/P279収載を確認すること。

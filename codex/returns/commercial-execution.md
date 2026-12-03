@@ -5233,3 +5233,23 @@ STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募
 照会文は送信していない。STOP・HOLD50維持、判定変更・PASS格上げなし、対外送信・応募・投稿・納品なし。モデル・設定・job変更なし。
 
 **やりのこしたことは？** 正規tracker・custodian/ACL・assignment/claim・公式照合日/auditの原票をread-only取得して本部照合すること。P210およびHQ参照差の権威原典を取得すること。Build/HQ後続cutoffで商業P278が収載されるか本文/path/blobで確認すること。
+
+
+### 巡回280 — 後続cutoffと未取得原票の照合（2026-12-04 JST）
+
+開始時に `git ls-remote --heads` を測定してからfetchした。自部門先端 `fea52db5179c10aad69ec189e06f5ef7fa846ba1` は巡回279完了SHAと一致。巡回279の自部門3文書を再読した。
+
+| cutoff | commit / 実読path — blob | 確認結果 |
+|---|---|---|
+| 商業P279 | `fea52db5179c10aad69ec189e06f5ef7fa846ba1`; `codex/returns/commercial-execution.md` — `58cc0d0a2b5e1c05ff6a5f984417ed34cb52654c`; `codex/returns/commercial-owner-handoff.md` — `99da42a476eb3c90ed22b75cb2452648d84dda5c`; `divisions/commercial-execution.md` — `ecddfcd8a48857b8de98d409253d2a6b6bd6b49d` | P279の未取得一覧と前回cutoffを照合。tracker原票、custodian/ACL、assignment/claim、公式照合日/auditは未提示。|
+| Build P261 | `18c5e91ff7795e90810068e5c7b6d57d66401cc4`; `codex/returns/build-out/patrol-261.md` — `7f5f330a98df8ac1750fef601863ecb48c17569f`; `FINAL-v2.md` — `03bc38438ff070677615a8ddc6547b84f926a558` | source cutoffは商業P277まで。P278/P279は未収載。後続Build集約は今回の測定cutoffに未到着。|
+| HQ P270 | `1bc03e122758390067ae807cb599b201eb1e98c9`; `codex/returns/hq.md` — `6a3646735088bf918eb5dff586c91627d543fe25` | P270本文を実読。P278/P279の本文/path/blob収載を確認できず、tracker原票取得や照合日確定の記録もない。HQ別cutoffでありBuild P261に遡及しない。|
+| CORE P286（別cutoff） | `4aa46383fb26ec3167fbb893e13bf3dc94a172b9`; `codex/returns/core.md` — `767506342099a1c2f69a87e1cb986876d28bad87` | P282後着記録等を含む別cutoffを実読。商業tracker原票・照合日の証拠ではない。|
+
+HQ/Buildで今回読めた最新cutoffはそれぞれP270/P261であり、いずれも商業P278/P279を本文収載した証拠にならない。P210 cutoff不一致は訂正commit・差替原典または条件一致の独立権威時点記録が未取得のため訂正要・未解消。HQ P266/P267参照差も同期測定ログまたは作成元訂正commitがなく未解消。
+
+正規tracker/custodian/ACLはtracker管理者のregistry・schema・ACL snapshot、実担当者はowner-register管理者のscope別assignment eventと本人のaccepted/revoked claim、公式照合日は監査管理者のdate-field定義と同scope最新completed audit eventをread-onlyで取得し、本部が照合する必要がある。いずれも未取得。照合日を推測で補っていない。照会文は送信していない。
+
+STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。モデル・設定・job変更なし。
+
+**やりのこしたことは？** 正規tracker/custodian/ACL、assignment/claim、公式照合日field/auditの原票取得と本部照合、P210およびHQ P266/P267差の権威原典取得、後続HQ/Build cutoffでP278/P279が収載されたかの本文/path/blob確認が残る。
