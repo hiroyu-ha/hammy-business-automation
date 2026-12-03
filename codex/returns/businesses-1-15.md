@@ -8391,3 +8391,43 @@ push直前の再測定では、Build P263 4461032140163b8a8f33b4570db916350519f6
 STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。未取得は推測で埋めていない。モデル・設定・job/queue変更なし。
 
 **やりのこしたことは？** 上記の原票（Clarify 4訂正/private refs、B04/B06 owner/claim/取引・提供・受領・QA、項目5/6全証跡、item08 B01–B15、P210訂正原典、Windows/CMD1020）を権威custodianのread-only経路から取得して照合すること、通常名B51 laneを取得すること、自部門P278を収載した後続HQ/Build cutoffを本文/path/blobで確認すること。
+
+
+### 巡回280 — HQ/Build cutoff・未取得証跡の継続照合（2026-12-04 JST）
+
+作業開始時に `git ls-remote --heads origin` で全公開headsを実測してからfetchした。自部門先端 `47fec2d83db1f3c3376444d7eef25efbb5b81075` は巡回279完了SHAと一致。作業開始時に `LPアトリエハマ <lpatorieham@gmail.com>` をGit identityとして設定・確認し、HEADのauthor/committerも同一identityだった。
+
+| 開始時ref / cutoff | commit / parent | 実読path — blob | 確認範囲・留保 |
+|---|---|---|---|
+| Build P264 | `1c961775f6cb6b9487666684896ea0f8555e1909` / P263 `4461032140163b8a8f33b4570db916350519f608` | `codex/returns/build-out/patrol-264.md` — `32af9c75111f7bccb54daa0b8bc2d643cea645b9`; `FINAL-v2.md` — `6817d323f803210212317ba76969d97d66ecef5b`; `checklist-proposal.md` — `7dee3dee049213287280b36121ed1c00fe71bf2c`; `jobs-dossier.md` — `a5dee32b7790f5d0f168b8a1fab3418e11413400`; `codex/sessions/registry.md` — `bec2142a16cb5aa672ef0cc9a0c8a58db9e576cd`; `operations/stability-ledger.md` — `c0d30128d7dd25ce06674a158a3ccf5fc56c75c7` | P264本文と変更6ファイルを実読。開始cutoffに自部門P278/B16 P277/B51代替P298/商業P281/CORE P288を置き、各後着cutoffを分離。未取得一覧、判定据置き・変更0/PASS格上げ0、job安定未認定を確認。|
+| HQ P272 | `10ef8e47ecf9ee265b3ebb4fce2c5de198002d10` / P271 `e07bbc757663347e20b1671076a1118da5030300` | `codex/returns/hq.md` — `6654faea306fab209291164a373ab57f0cbee6a1` | P272追記を実読。HQのcutoff表は自部門P279 `47fec2d83db1f3c3376444d7eef25efbb5b81075`（返却blob `f7530c0395411758c3ccdef316da355ee35e21d8`）を参照し、P279追記を読了対象としている。これは自部門P279返却本文のHQ cutoff収載確認であり、B04/B06業務原票や現owner/claim/receipt/QAの独立証明ではない。|
+| B16 P278 | `3e919d47f1cb8f4a0a848cb47543bd8194628c82` / P277 `5f6c6f98523d6dca2b73cf7a2d39d8e61919c7c7` | `codex/returns/businesses-16-50.md` — `569b6cfcb1991db7959c8e0d74b3f7fad05666ed` | 追加差分を実読。B16 P276が引用するBuild P262 blobとBuild P262 tip上の実blobの不一致を未解消として維持。業務原票/current owner/claim/receiptは未取得。|
+| 商業P282 | `92525489cbe2d12697e95cf96b7c00a70d074ca5` / P281 `82e777e7618b221091d6e138423becc3146a3573` | `codex/returns/commercial-execution.md` — `2096b9b10f6f127d8295eeee79c49162d8b509eb`; `codex/returns/commercial-owner-handoff.md` — `9cb410645390c75db59c9dd140c0a15b73455c5e`; `divisions/commercial-execution.md` — `0d91ebf449cd12657b75a3e52fe53c4d513b988f` | P282の3文書追記を実読。正規tracker/custodian/ACL、current assignment/claim、公式照合日/auditは未取得。CORE P288のpath引用誤りも訂正commit未確認。|
+| CORE P289 | `8b29446cbd5894954e06351897370b419154253f` / P288 `a675a5be02f90fb07cfb4a38245ec9b5da50cc5b` | `codex/returns/core.md` — `dfd27c53f5be9f845ef558bf47ab5d615ee5e891` | P289追記を実読。Windows原票11群、manifest、CMD1020 issuer ACK/receipt/receiver照合は未取得、`BLOCKED`維持。必要証跡の詳細化は取得完了ではない。|
+| B51–100代替P298 | `7bb7f6976bde3133726368d8a3a74a49a6d249ac` / P297 `fdb96b3f65b514c5b88445ed2e4d13871e5b5d8c` | `codex/returns/businesses-51-100-patrol298.md` — `d334a590f8b5ce62bbadec96d1e5299e92577201` | P298本文を全読。通常名元レーンと5事業/item08原票未取得。代替レーンで補わない。|
+
+#### 自部門P278/P279とHQ/Buildへの収載状況
+
+レーン番号をSHA・branch名・pathで区別する。Build P264の開始cutoffに自部門P278 `097185acb376fabd664a88a3e15d3950701ba7a2` / `codex/returns/businesses-1-15.md` blob `ac6326a95456592badbd439f27fdf742bd451b4e` が明記されており、自部門P278のBuild文書cutoff収載を確認した。HQ P272のcutoffには自部門P279 `47fec2d83db1f3c3376444d7eef25efbb5b81075` / 同path blob `f7530c0395411758c3ccdef316da355ee35e21d8` が記載され、P279返却本文が読了対象とされている。P279はP278の子commitであるため、HQ P272 cutoffは自部門P278以降の返却を文書上参照する。いずれも文書cutoffの確認であって業務原票・取引・owner/claim・受領/QAを検証したものではない。
+
+HQ P272開始表に記載されたB16はP277であり、B16 P278は未収載。Build P264開始表もB16 P277まででB16 P278は未収載。BuildはP264以降にP265へ前進しておらず、Build P265の完了本文は未着・未読である。商業P282とCORE P289は作業中の別cutoffであり、Build P264/HQ P272の開始cutoffへ遡及しない。
+
+#### 関連参照差・原典未取得
+
+- B16 P276が引用するBuild P262 `patrol-262.md` blob `ce6b06d0df94ffc08cf8538e047eff88bd324b09` はP262の親commit上のblobであり、Build P262 tip `f7e1c49caf958cec4186b9b0062c3b0501f9ba96` 上の実blobは `3cf9a48313103000169a81e786e8d40540892708`。B16 P278、HQ P272、Build P264にも作成元の訂正commitはなく、不一致は未解消。実物のpath/blob対応はGit treeで確認したが、過去の記載の原因は推定しない。
+- 商業P282はCORE P288を `codex/returns/core-patrol288.md` と参照するが、そのpathはP288 commitに存在せず、同じblob `050f2ad3feaaefd012c5920c2da9a965458f19b6` は `codex/returns/core.md` にある。商業作成元の訂正commitは今回確認できず、path不一致は未解消。
+- P210 cutoff不一致は訂正commit・差替原典・scope/ref/timezone/測定UTCが揃う権威時点記録なし。未解消を維持し、誤記/時点差のいずれとも認定しない。
+- Clarify項目4のscope訂正commit、private全refs/tips inventory、本文scopeと末尾未取得一覧の関係も未取得・未解消。
+
+#### B04/B06ほか継続未取得
+
+- **B04/B06:** 各事業ごとに、正規宛先、現ownerと有効期間付きassignment、受諾/失効claim、注文/決済・取消、提供版/hash、受領receipt、QA/受入を同一case/order keyで結ぶ原票が未取得。必要な原票custodianはowner-register管理者、claim管理者、販売/注文記録custodian、提供者、recipient側記録管理者、QA/受入管理者。承認済みread-only記録で受け、同一key・scope・有効時刻・対象版を照合する。実名、顧客宛先、private locatorは公開返却へ書かない。
++- **項目5・7 jobs:** job管理者の7 ID別schedule/run/change履歴、配信receipt custodianの配信記録、宛先監査custodianのaccepted/rejected/applied eventと独立重複照合が未取得。job操作は行わない。
++- **項目6:** ACK発行者/受領者の全ACK（対象版/hash/結果）、保存先custodianの全ref/path inventory、検索責任者のscope/UTC/検索完了logが未取得。
++- **item08 B01–B15:** portfolio台帳custodianの15行versioned master rowと各行の一次原典ID/version/hash、正規locator、確認日、receipt、現owner/claim registerが未取得。
++- **Windows/CMD1020:** 11群native originals/manifest、CMD1020 issuer根拠・ACK/receipt、receiver verifierの独立照合は未取得。`BLOCKED`維持。
++- **事業51–100:** 通常名元laneの独立ref/本文は未取得。P298は代替返却。
++
++Checklist・判定は据置き、PASS格上げなし。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。job/queue/model/settings変更なし。取得できていない原票を推測で補っていない。
++
++**やりのこしたことは？（巡回280）** Clarify項目4の訂正commit/private全ref inventory、B04/B06のowner/claimと注文からQA/受入までの原票、項目5の7 job履歴/receipt/宛先証跡、項目6の全ACK/保存先検索証跡、item08 B01–B15の原典、P210訂正原典、Windows原票11群/CMD1020証跡、B51通常名元lane、B16 P276/Build P262 blob不一致と商業P282/CORE P288 path不一致の作成元訂正、Build P265到着後の本文確認が残る。
