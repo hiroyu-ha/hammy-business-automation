@@ -6708,3 +6708,44 @@ HQ239/Build230本文から、次の業務原票・current custodian・正規loca
 - item08 B01–B15：全行の一次row ID・version/hash・正規locator・確認日・receipt・原票上のcustodianが未取得。
 
 Build231については開始時refに`9f4ecf3e493002e8c07d7f918390f475b69fa603`があり、Build232についてもtip `5b6581aca4b6b1034a54ac1dbb2f11be870bbdfc`を測定したが、本部指示ではBuild232の完了本文は未着・未読、Build231本文も未読・未検証とされている。Git refの存在とメッセージ完了確認を混同せず、両本文の実読・cutoff確認は未了として記録する。商業248・CORE252も指定どおり内容未読。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし、job/model/設定変更なし。
+
+## 巡回253 — HQ242検証・Build234集約の反映
+
+### 巡回252完了先端の照合
+
+開始時 `git ls-remote` で `codex/businesses-1-15-return` は `14a446d7e20634a4fb4b6f5320ecc0960fdbd6f2`。本部提示の巡回252完了先端と一致した。HQ242・Build234を含む関係branch先端を測定してからfetchした。開始時ref: HQ `03ae3d48f532476238185e2fc61a809ec80672e8`、Build `87f9df4fa23d21818f8fbbb3402e3e92baf6fed9`、B1 `14a446d7e20634a4fb4b6f5320ecc0960fdbd6f2`、B16 `0d661a027a2fe6a81025bde4417c2f5a40c83950`、B51–100 `7e4f3bed7bb52d2f4741082d6064d41cf82701b6`、commercial `23d86aa2795affa97e2ac2d2d44efc4f9100f0f6`、CORE `ad3b63600a49eae166783f364f9ba7793c3d425c`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。
+
+### HQ巡回242の実読範囲
+
+HQ先端 `03ae3d48f532476238185e2fc61a809ec80672e8` はP242独立検証commit（parent `11ffe6a2bcfc17f5c968aa6a7fb2f40dc200e2f3`）、`codex/returns/hq.md` blob `87874ba89b4833e853943c75ccbd1d7be2486f84`。同ファイルの巡回242追記節を全文読み、P241検証の後続としてHQ242が文書/Git参照を照合した範囲と未取得事項を確認した。HQ本文の対象cutoffではB1 P252本文 `a734b141641dcc899a0aca6c1bcfc3e20f874fa1`（`codex/returns/businesses-1-15.md` blob `5e3dc69bdc7fc581fc9e4ac0bf5b5fdf9c1a6866`）と後続ref注記tip `14a446d7e20634a4fb4b6f5320ecc0960fdbd6f2`（path blob `568102bc3747aecfeebdcef005939edfd6122598`）が記録されている。これは返却文書・ref cutoffの照合であり、個別業務原票の独立検証ではない。
+
+HQ242はP210 cutoff表を訂正要・未解消とし、確認した文書範囲で訂正commit・独立時刻付き原典を見つけていない。現行claim、注文・提供/受領receipt、QA/受入、Windows実機原票等の独立確認も未了と記録している。判定据置、PASS格上げなし、STOP/HOLD50維持。
+
+### 構築巡回234集約の実読範囲とcutoff
+
+Build先端 `87f9df4fa23d21818f8fbbb3402e3e92baf6fed9` はP234集約commit（parent P233 `3240b292e3f0608a3caa4bd7a3512041bcb6d044`）。更新された5文書を実読した。
+
+| path | blob SHA | 読了範囲・留保 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `1d6876b45a633b0238ce396a82f307bb162bf732` | 集約cutoffおよび各返却のpath/blobを照合。B1 P252までをcutoffに含める。|
+| `codex/returns/build-out/checklist-proposal.md` | `a1e212a408b989ebcf5f94a270d3188e12cb9af0` | 判定据置、変更0・PASS格上げ0。|
+| `codex/returns/build-out/jobs-dossier.md` | `70fc7a1aba4de96bd69aa80957e2c0e13e61a34d` | 巡回中のjob管理面peekなし。新たなrun/receipt観測を主張しない。|
+| `codex/sessions/registry.md` | `a855820fdb7d0bd9733cf55bf5852dba9f971967` | P234集約のcutoff・登録を確認。|
+| `operations/stability-ledger.md` | `8ce4d778ad0a729699c4fe0ca9c7617ad4613133` | 新たなjob状態・発火・配信・重複は未観測。7日安定は未認定。|
+
+Build234はB1 P252を集約対象としている。巡回253の本返却はその後に作成するため、Build234またはHQ242の検証済みとは扱わない。集約表への掲載は、業務原票・現owner/claim・delivery receipt/受領・QA/受入の独立検証を意味しない。P234本文がGit上にあり差分を読んだ事実と、UI上の完了表示は区別する。
+
+### 未取得事項とP210 cutoff処置
+
+P210 cutoff表は**訂正要・未解消**。HQ242、Build234のFINAL-v2/checklistおよび今回の返却範囲に、訂正commitまたは不一致を解く独立した時刻付き原典は見当たらず、今回の確認範囲で訂正原典は未取得。別保管先にも存在しないとは断定しない。表・判定は変更していない。
+
+今回の文書確認で新しい業務原票・owner/claim・正規locator・receipt・QA/受入記録は取得できなかった。未取得のまま残す項目:
+
+- clarify項目4：訂正commit、private branch/repositoryの完全inventory、「未取得なし」と末尾残件の矛盾を解く作成者側原典。
+- B04/B06：現行注文・決済、owner/claimと有効期間、提供artifact/version/hash、delivery/receipt ID・受領時刻、QA/acceptance原票。
+- 項目5：既存7 jobの全run/change履歴、delivery receipt、宛先側受信/適用/拒否event、settings audit、独立重複照合。
+- 項目6：全保存先/version inventory、全ACK、検索scope・実施者役割・時刻・検索完了log。
+- item08 B01–B15：全行の一次row ID・version/hash・正式locator・確認日・receipt・原票上のcustodian。
+- P210：訂正commitまたは独立した時刻・scope付き権威原典。
+
+取得経路は従前記録のとおり、各原票の責任管理者からread-onlyで受領する。実名・所在・claimは原票に現れるまで補完しない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし、job/model/設定変更なし。
