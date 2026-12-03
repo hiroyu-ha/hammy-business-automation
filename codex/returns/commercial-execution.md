@@ -5519,3 +5519,27 @@ Read-onlyで確認できた追跡表候補の列見出しは汎用「最終更�
 原票取得の継続：read-onlyのDrive metadata検索で`P210 cutoff authority`、`B1 P283 parent SHA audit`、`commercial tracker custodian ACL official reconciliation date`を検索したが、いずれも該当文書は0件。前回の候補シートの限定ヘッダー確認でも公式照合日field定義は得られていない。正規tracker/custodian/ACL、assignment/claim、latest completed audit eventおよび公式最新照合日は未取得のまま。検索0件を原典不存在の証明とはしない。P210、HQ/Build P266/P267の時点同期根拠、B16 P276/Build P262作成元訂正、B51通常名laneと各業務原票も未取得。顧客・個人・認証情報・sheet行データは記録していない。照会文未送信、STOP・HOLD50維持、判定変更・PASS格上げなし、対外送信なし。
 
 **やりのこしたことは？** 正規tracker/custodian/ACL・assignment/claim・公式照合日field/latest auditの原票取得と本部照合、P210/HQ/Build/B16参照差およびP283 parent誤記の作成元訂正、Build P267/Commercial P286 cutoff差の権威時点記録、B51通常名laneと各業務原票の確認。
+
+
+### 巡回290 — tracker照合の継続
+
+開始時`git ls-remote`で商業先端`b0e6f5871d7d592f93c0d4ca4fa6ca56da987f59`を実測し、巡回289完了SHAと一致。fetch後の関係ref・実読path/blobは次のとおり。HQ P275 `c5f6cb0f0f66544735aec5c332d1cd7c0d204d5c` — `codex/returns/hq.md` blob `1d6735b74a620c9fab4a247fdec9a44d8553ee23`、Build P269 `df79ece16842ee44765a098a115daa757b8543bf` — `codex/returns/build-out/patrol-269.md` blob `5a96adde8807ba00468209068cbe41738b128647`、B1 P286 `45ec52839a69db818f400d9083679392c72add0c` — `codex/returns/businesses-1-15.md` blob `02cdcad9621d0052ab8473acbab6c5954d668a75`、B16 P285 `de23ab52ed95aa3b33eba8ed498e4d65b4b2f3b9` — `codex/returns/businesses-16-50.md` blob `ce8d09a626634e3fffd533153f15c859bacb24ae`、B51代替P311 `c36137a7d3f977d2479738a7e42d70db2b97d544` — `codex/returns/businesses-51-100-patrol311.md` blob `a0a39052fd3f4384437560c071b14f6bcf9988d1`、CORE P295 `73ebe8fa2560e3004c712ed9ad0dc064136f6264` — `codex/returns/core.md` blob `2b1425a08e0f45d41c29a39a804aa97686fe767a`。
+
+| cutoffsを分ける根拠 | 確認範囲 |
+|---|---|
+| Build P269 | 本文の開始表は商業P287・HQ P274・B1 P285・B16 P283・B51代替P309・CORE P295まで。商業P288以降、HQ P275以降、B16 P285、B51 P310/P311は後着refとして同一cutoffに混ぜない。|
+| HQ P275 / B1 P286 | P283の実commit `45b83ed4de91b05ce98562038352f598fbfc189a` の実parentは`dfe08e585b50ca763dd4d854cf25162fdb9e7761`。HQ P274/P275およびBuild P268のparent欄は異なるとB1 P286で指摘され、作成元訂正記録は未取得。SHA/path/blobの文書収載とparent関係を分ける。|
+| B16 P285 / B51代替P311 | それぞれ後着のcutoffを実読。Build P269・HQ P275にB16 P285やB51 P311が収載されているとは扱わない。代替P311は通常名元laneや個別原票の代わりにならない。|
+
+Build P266のB1 P280行の実ref/path/blob一致とBuild P267のB16 P280収載は確認済み。Build P267の表とCommercial P286のcutoff説明の食い違いは残る。B1 P286/B16 P285も訂正元の時点記録を提示しておらず、P210 cutoff訂正原典、B16 P276/Build P262作成元差、通常名B51 lane・業務原票も未取得。
+
+Driveのread-only metadata検索を継続した。`P210 cutoff source correction`、`B1 P283 parent SHA audit`は0件。`owner claim acceptance commercial`は5件返ったが、候補タイトルにtracker/custodian/owner/claim/assignmentに該当する文書・シートはなかった。検索範囲内で原典を特定できず、存在しない証明とはしない。前回の限定ヘッダー確認でも汎用「最終更新」等以外に公式照合日field定義は得られていない。正規tracker/custodian/ACL、assignment/claim、最新audit event、公式最新照合日は未取得のまま。候補表の行・識別子・案件値は公開返却に記録していない。
+
+照会文は送信していない。STOP・HOLD50維持、判定変更・PASS格上げなし、対外送信・応募・投稿・納品なし。
+
+**やりのこしたことは？** 正規tracker/custodian/ACL・assignment/claim・公式日付field/latest audit原票の取得と本部照合、P210およびP283 parent/Build P267・Commercial P286/B16 P276/Build P262の権威訂正原典、B51通常名laneと各業務原票の確認。
+
+
+#### 追測定後の別cutoff — B51代替P312
+
+巡回290の作業中にB51代替refがP311からP312へ前進したため、P312 `dcf2062b7956dea5c1f103aa96fb8744c15a4202`（parent P311 `c36137a7d3f977d2479738a7e42d70db2b97d544`）をfetchし、`codex/returns/businesses-51-100-patrol312.md` blob `c89b46d41cce4385a1f43014ce428ddfab77ab96`の最小要旨を実読した。P312本文は業務原票・owner/claim・QA/受入を新規取得していないとし、P210・残存参照差・通常名元laneも未取得とする。これは開始時P311 cutoffの後着であり、Build P269/HQ P275や現在の商業P290への収載確認ではない。
