@@ -6749,3 +6749,39 @@ P210 cutoff表は**訂正要・未解消**。HQ242、Build234のFINAL-v2/checkli
 - P210：訂正commitまたは独立した時刻・scope付き権威原典。
 
 取得経路は従前記録のとおり、各原票の責任管理者からread-onlyで受領する。実名・所在・claimは原票に現れるまで補完しない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし、job/model/設定変更なし。
+
+## 巡回254 — 到着済みHQ/Build文書のcutoff照合
+
+### 巡回253先端・開始時ref
+
+開始時の`git ls-remote`で自部門先端は`100d7c8102c4e6c667984fddfef33485c76cd7c3`。本部提示の巡回253完了SHAと一致した。HQ243・Build235については報告SHA不一致のため、本部が次指示を未送信と明記していた。refの実測結果を優先し、本文・親子関係を確認して到着済み文書と未着/未確認を分けた。
+
+開始時ref（測定後fetch）: HQ `22788b8ad03cd839f7890e82bc432a9e355ba9cb`、Build `e7e72b2df2544dfd29a5b617fe5c1d87519e0a87`、B1 `100d7c8102c4e6c667984fddfef33485c76cd7c3`、B16 `b984cc82023a2c55eb8152f71beb4417c0529d3e`、B51–100 `af4f45fdd9f37ce804267627875f9ea0f0586dd6`、commercial `4286aa3ed5fbd6ae1d1117b46e3fa3aa2af0da50`、CORE `4c28c78dcce089d4fce0b5ea713a913b4b71de0e`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。
+
+### HQの到着状態と最新検証
+
+HQ ref `22788b8…`は、P243の独立検証commitではなく、P242検証`03ae3d48f532476238185e2fc61a809ec80672e8`を祖先に持つpost-push ref注記群のtip。親子関係は`22788b8…` → `e3fe0f92aa96415fbdb002be8db9c9529aaf01b9`（subject `Record post-push patrol 243 build ref`）→ `3bf2df9893c25781bae9a80013d1b7665585629b`（subject `Record post-push patrol 243 refs`）→ P242検証`03ae3d48…`。従って、今回到着して読めた最新の独立HQ検証はP242。P243検証は開始時のref履歴に見当たらず、完了扱いにしない。
+
+P242の`codex/returns/hq.md` blob `87874ba89b4833e853943c75ccbd1d7be2486f84`とpost-push note tipの同path blob `7f1fcb9f7de6e9be126077e1dc9999cce2d50bc7`を照合・読了した。P242の記録上、B1 P252 `14a446d7e20634a4fb4b6f5320ecc0960fdbd6f2`がcutoff内。HQ文書照合は業務原票・取引・現owner/claim・receiptの独立検証ではない。
+
+### Build235集約と訂正note
+
+Build tip `e7e72b2df2544dfd29a5b617fe5c1d87519e0a87`は、P235集約`fdfa6f91b619c9a65c314560dce0af41fc185ecf`（parent P234 `87f9df4fa23d21818f8fbbb3402e3e92baf6fed9`）の後続blob-correction commit。P235の5更新文書と後続訂正差分を実読した。tip時点の変更文書/blobは次のとおり:
+
+| path | tip blob SHA | 確認範囲 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `90d378059b126394136506d854ed63133770fe6f` | P235 cutoff、部門ref/path/blob、未取得項目、P210未解消の記載。後続訂正で商業P251のblob参照を修正。|
+| `codex/returns/build-out/checklist-proposal.md` | `03ed6524fb4bdc0b439887751445ca54f946e191` | 現行本体判定を据置き、変更0・PASS格上げ0。|
+| `codex/returns/build-out/jobs-dossier.md` | `8ab2f28d7c07b3f8f14b4634971ef3a19f2146af` | 既存jobの記録。集約中にjob管理面の新規peekなし。|
+| `codex/sessions/registry.md` | `60453d210647b4e6c47c6b281ddd0c4a1537bfe0` | P235集約・後続blob訂正の登録。|
+| `operations/stability-ledger.md` | `8e3e616a99fb0c43a2deb3aae66866b36e548af5` | 新規run/receipt/重複照合を観測した記録ではなく、7日安定は未認定。|
+
+P235の集約cutoffはHQ P242、B1 P252、B16 P245、B51–100代替P260、商業P251、CORE P253。B1 P252は集約対象として記載される一方、今回の巡回254返却は後発でcutoff外。集約への掲載を業務原票・owner/claim・注文/提供/受領・QA/受入の検証とは扱わない。P235の後続訂正は商業P251のhandoff/division blob参照およびregistry記録を訂正したもの。B1の事業原票について新しい確認を加える変更ではない。
+
+### 未取得項目・P210の再確認
+
+P210 cutoff不一致は**訂正要・未解消**。HQ P242とBuild P235/correctionの読了範囲で訂正commitまたは独立した時刻・scope付き訂正原典は確認できず、訂正原典は未取得。時点差や解消を推測せず、表・判定は変更していない。
+
+本巡回で業務原票を新規取得できなかった。clarify項目4の訂正commit/private branch inventory、B04/B06の現owner/claim・現行取引と注文から提供/受領までの原票・QA/受入、項目5の既存7 job全履歴/receipt/宛先側照合、項目6の全ACK/全保存先検索証跡、item08 B01–B15の一次原典/正規locator/確認日/receipt/custodianは引き続き未取得。実名・所在を推測で補完しない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job・モデル・設定の変更なし。
