@@ -2661,3 +2661,17 @@ push前の最終`git ls-remote`でHQ `9771832c16c73a8aa367223a9eab0157702bf615`�
 ### 巡回227作業中ref前進（push直前測定、本文未読）
 
 HQ `01317712339db287065eb128d0b810d426c7898d`、B1 `8e474f5f85afb4b8f109efcd9c14e4952552abd0`、B51代替 `f0e7aa5f222a58b2f4a07113bb22565766d3b55d`、商業 `71f51af5192a8340028e9d7406d6bc915eeed05f`、CORE `323bd085960ab3cd7ba3587b82e6bc2449843ce2`へ前進をls-remoteで観測。初回cutoff後のSHA-onlyで、本文/path/blob/巡回番号/完了状態未確認・今回未集約。B16 `b03aeb039ee93a7b4991f8be6e988e4ef452262c`およびfeat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`は不変。
+
+
+## 巡回228集約cutoff（2026-12-03 JST）
+
+巡回227完了SHA `a65782c0b560b42ad43dfa662a136e90640c24ae`は開始時build-out remote先端・HEADに一致。開始時にfetchしたref: HQ `70c3266389f530074b699182c62715188e7782f8`、B1 `d2c6c65aebfc3ceecde57a26354451c09b84aef9`、B16 `edfb6d67096472cf0fa46913b491ccb9ac99f804`、B51 alt `838b142753e91ce9adc0c08df21cc7c24af86402`、商業 `70c9b69085abec468661c747910c6bc4d46b3769`、CORE `f420165274bede4df76cf9a68f756290f395df3d`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。
+
+実読: HQ P232本文 `edc3b28b85fee1072f92c745f4d437391f936c0c` / `codex/returns/hq.md` blob `72da5631b865bed618d751dbaee8343a217a78c6`、指定tip note `70c326…` / blob `943c7cf5938f2e36596588f4a0b34faea4a4f3b5`; B1 P245 `d2c6c65…` / `codex/returns/businesses-1-15.md` blob `f32cd6d8e4a25e10a3fa0cd33512a2f03832c614`; B16 P236 `edfb6d6…` / `codex/returns/businesses-16-50.md` blob `bc04aaa0890caaa8c9ba960570b603d49e2f2d12`; B51代替P250 `838b142…` / `codex/returns/businesses-51-100-patrol250.md` blob `256ec2bd7bf1a8145b9914b17111513ae034ef1a`; commercial P243 `70c9b690…` (execution `89726305efd18aa0eeb7178e1bb600d6b1e901df`, handoff `b20635ff8129a50daeeeb927b7be8cfa0b353cbd`, division `223234f7a34e786459db84d0464e5a38408678bf`); CORE P245 `f420165…` / `codex/returns/core.md` blob `2a146de03f02cb5f89d7ca17bc7aba741e47cb35`.
+
+P232のHQ実検証commitは`edc3b28…`、指定された`70c326…`はその子のpost-push ref note。両者のpath/blobを分けて実読。HQ cutoffはB1 P243、B16 P235、B51代替P249、商業P242、CORE P244、Build P227で、今回の部門対象版はいずれも後続。よってHQ検証済みとは扱わない。P210は訂正要・未解消、業務原票未取得、判定据置・PASS格上げなし。元レーン51–100は未読。
+
+
+### 巡回228実読後ref前進（push前測定、SHA-only）
+
+2026-12-03 約20:44 JSTの`git ls-remote`でHQ `3e7837043975a24f44f21e6119e17a23775255ea`、B1 `4a1c39d0d572c06da106d53fba67b97157b2fd8b`、B16 `7454dab0da91d0f787a007b640751a194aafd833`、B51–100 `6d3a42aeffd3a4bb960a05fd40882cb3946cc1ec`、CORE `59da6c63a4565b2a6e1db12cd3ce49662f1d3fad`への前進を観測。初回読了後のrefのみ、未fetch/未読・未集約。内容・巡回番号・完了/検証状態は不明。Commercial `70c9b69085abec468661c747910c6bc4d46b3769`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`は不変。

@@ -897,3 +897,11 @@ HQ P228本体/後続注記およびB1 P241、B16 P234、B51代替P245、商業P2
 
 
 巡回227の読了後、push直前ls-remoteでHQ/B1/B51代替/商業/COREのref前進をSHA-onlyで観測した。FINAL-v2・registryに全SHAを記録したが、本文未読のため提案判定には使わず、今回未集約。B16・featは不変。本体判定同期は開始cutoffのfeat tipに対して行い、独自判定変更なし。
+
+
+## 巡回228同期（2026-12-03）
+
+feat参照先は `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`（開始時ls-remote）。HQ P232本文・tip noteと、B1 P245、B16 P236、B51代替P250、商業P243、CORE P245を実読し、path/blobとcutoffをFINAL-v2/registryに記録。HQ P232の検証cutoffはB1 P243、B16 P235、代替P249、商業P242、CORE P244、Build P227。今回各部門対象はその後の返却で、HQ検証済みではない。業務原票の新規取得は確認できない。したがって20項目の判定・提案は変更せず、PASS格上げなし。P210 cutoff表は訂正要・未解消。STOP・HOLD50維持。
+
+
+今回の実読後、HQ/B1/B16/B51–100/COREにref前進を`ls-remote`で観測した。各SHAはFINAL-v2とregistryに記録し、本文未読・今回未集約として扱う。更新差分を判定へ使用せず、feat tip `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`の判定を据え置く。

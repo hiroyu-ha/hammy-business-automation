@@ -1456,3 +1456,20 @@ receipt、全run履歴、設定監査、宛先側受領/適用/拒否記録、�
 | `6b05900f418481918dd2d08bec65ef5a` | active/enabled・毎時45分 | `0e8887c6-0c0c-8324-b31c-7e5864415412`（19:45→19:46:05→19:48:32） | ID一致・completed・delivery unknown | 未確認 |
 
 取得範囲は管理metadataの現状態と最新run/resultのみ。全run履歴、個別配信receipt、宛先側同一run/business ID event、設定監査履歴は未取得。重複照合には、Run history全件のrun ID・発火時刻とstable business ID/idempotency key、およびDelivery detailのreceipt IDを、宛先側受信/適用event auditと突合できる原票が必要。7日安定は別途日次観測を要する。
+
+
+## 巡回228 read-only再確認（2026-12-03 20:44 JST）
+
+既存7 exact IDをpeekで読み取った。新規作成、再有効化、変更、改名、手動実行、再送なし。UTCのrun metadataをJSTへ換算。latest run IDとlatest-result IDは全件一致、recorded statusは全件`completed`、deliveryは全件`unknown`。
+
+| exact job ID | 状態・周期 | 最新run ID（予定→開始→完了 JST） | result/delivery |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | active/enabled・日次09:00/15:00/21:00 | `7ddb5849-c564-832f-ac70-493cdbe8c621`（15:00→15:02:48→15:06:30） | ID一致/completed/unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | active/enabled・毎時 | `06837b76-0268-8320-8bc5-1e22492a0434`（20:09:49→20:09:50→20:15:05） | ID一致/completed/unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | finished/disabled | `5159a553-8018-8332-a65a-06faa58a1a75`（11/30 23:00→23:01:48→23:07:57） | ID一致/completed/unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | active/enabled・日次09:30/15:30/21:30 | `f4e8dd2f-7184-8324-9981-06418a0f8baa`（15:30→15:29:00→15:33:45） | ID一致/completed/unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | active/enabled・日次08:00 | `83e1c0da-3b30-8323-96d5-9457fea27f4b`（12/03 08:00→07:59:31→08:04:05） | ID一致/completed/unknown |
+| `6b05ba93e590819189c44d2e0b766710` | active/enabled・日次09:00/15:00/21:00 | `1c1eaebe-feb4-8329-bd72-76d97eeae690`（15:00→14:59:11→15:02:19） | ID一致/completed/unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | active/enabled・毎時45分 | `0e8887c6-0c0c-8324-b31c-7e5864415412`（19:45→19:46:05→19:48:32） | ID一致/completed/unknown |
+
+管理状態は6 active/enabled、1 finished/disabled。取得範囲は現在状態・schedule・各最新run/result metadataのみ。全履歴、配信receipt、宛先側受領/適用/拒否、設定監査、stable business ID/idempotency keyによる重複独立照合は未取得。重複確認にはRun history全件のrun ID/発火時刻/payload識別子とDelivery detailのreceipt IDを、同じID付き宛先event auditと突合する必要がある。run `completed`を配信成功と解釈しない。
