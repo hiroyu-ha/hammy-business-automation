@@ -2014,3 +2014,21 @@ HQ199は文書cutoff上の検証で、今回実読した後続返却を検証済
 HQ200文書検証のcutoffと最新部門tipを分離した。P204/P206はHQ200検証済み、P200収載済みとは扱わない。clarify項目4は指定tipの本文記載、全branch一覧の未取得、末尾の矛盾文を別々に記録。矛盾訂正commitは未取得。ジョブ・安定台帳は巡回202追記を参照。チェックリスト02/19 PASS、他18項目は本体どおり維持し、判定変更・PASS格上げなし。STOP/HOLD50維持。
 
 読了後の再`git ls-remote`でB1–15 `5bc78d40525820273aa0a4c0fc78081fd183e557`、B51–100 `30915cfd56c3165ce7c93b92371b4685080d2463`、commercial `eb1795f436e024ebe111b8a8088c1036fce70a95`、CORE `eba616ff1bfb1fdbbd6a9792c5d017d92ee2d023`を観測。開始時に読んだtipの後続refだが、未fetch・未読のため巡回202 cutoffに追加しない。HQ/build-out/B16/clarify/featは不変。
+
+
+## 巡回203 集約記録（2026-12-03 JST）
+
+開始時git ls-remoteとfetchで取得したcutoff。build-out開始tip e02a60fb0325a6605e044baa8432a33b98d34952。HQ201は指示送信時未着とされたが開始時にはef5c236207f5a0bd0706f0d7de3da65d87f73311で到着し、codex/returns/hq.md blob ed61fe4eacce933f9f5a418877867e04fef1d0bdを読了。HQ201 cutoffはbuild-out P201、B1/B16/B51 P204、商業/CORE P206。今回の部門先端はHQ検証済みとしない。
+
+| 返却branch | 実測tip | 読了path — blob SHA | 区分 |
+|---|---|---|---|
+| codex/businesses-1-15-return | b65c480abb3ed50842912d1dde9b1b44c7c7e079 | codex/returns/businesses-1-15.md — e06ef15e88996782fce979f1398ae750a3406831 | 読了、原票未取得 |
+| codex/businesses-16-50-return | 47267be42a19cec3227555050d71dda3c9691eab | codex/returns/businesses-16-50.md — 14c550456a7294056505dce93e9ba6a67a425c5e | 読了、原票未取得 |
+| codex/businesses-51-100-return | 30915cfd56c3165ce7c93b92371b4685080d2463 | codex/returns/businesses-51-100-patrol205.md — 2bd7a542008377f138c7ae1b5a77deac51d465a1 | 最小要旨読了。送信時UI未読報告とは区別。HOLD50 |
+| codex/commercial-return | 1fd8521a9777d76986aa8ee7a61c3644834fc76f | codex/returns/commercial-execution.md — 9c5601baff7f7588895c2aa24052b1c6a658ee49; handoff — 2a164a0d15e47047edabe08e08ab60ffee4ea792; division — aad8af2821f2d1ed14198aa7de3e5968a9be9776 | 3文書読了、tracker/date未取得 |
+| codex/core-return | 76b6110eee9f7903aca098966184704793155bfe | codex/returns/core.md — 1b5e70a13f251b1c027616a223be712ea53be009 | 読了、Windows原票未取得、CMD1020 BLOCKED |
+
+clarifyはcodex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8（codex/returns/02-history-jobs-cmd1020.md blob 5fdb5184cf707299728e1dd0c491df254c274f7a）で変更なし。項目4矛盾と訂正commit未取得を維持。feat本体は7c5bc3676093a65d7c60865734f8ca683a3f5dc5。詳細はFINAL-v2巡回203。
+
+
+巡回203読了後13:39 JSTのls-remote再測定では、B16–50がf3f4ef1ca45baf2f329622c7907719edc4d8c5c7、B51–100がd2c2b0c47b1439ed59e886fd466aff89ef51d9b9へ前進。どちらも開始cutoff後着、SHA-onlyで本文未読・未集約。build-out開始tipは不変。詳細はFINAL-v2巡回203。

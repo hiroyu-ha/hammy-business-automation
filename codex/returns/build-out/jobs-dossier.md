@@ -1079,3 +1079,20 @@ job変更・新設・改名・再有効化・手動実行・再送なし。STOP/
 本日発火分の記録状態はcompleted/failure message=falseだが、これはrunの管理metadata。receipt、宛先受領/適用/拒否、全run履歴、設定監査は未取得。run ID・時刻のみでは重複の有無を独立判定できず未確認。独立照合には各runのdelivery/notification receipt画面（receipt ID、宛先、受領時刻、結果コード）、各IDのschedule/settings audit（変更者・時刻・旧新設定）、recipient側の安定業務ID/idempotency key付き受信・適用・拒否ログが必要。
 
 設定変更・新設・改名・再有効化・手動実行・再送なし。STOP/HOLD50維持。
+
+
+## 巡回203 — 既存7 ID read-only peek（2026-12-03 13:30 JST）
+
+既存7 IDを個別peekで再確認。設定変更・作成・再有効化・手動実行・再送なし。全件latest result IDはlast run IDと一致し、recorded status=completed、failure message=false、delivery status=unknown。これは管理metadataであり、run本文や配信receiptの確認ではない。
+
+| 既存job ID | 状態 | 周期 | latest run ID | 予定 / 開始 / 完了（JST） | metadata |
+|---|---|---|---|---|---|
+| 6b05b6f47cb88191b5a3e4d7b7536156 | enabled / active | 毎日09:00・15:00・21:00 | e7892fc4-a278-8329-86b2-435a2a1562e3 | 12/03 09:00 / 08:59:49 / 09:04:35 | completed、failure=false、ID一致、delivery unknown |
+| 6b05b6cd1e708191a9afb52a252cdfbe | enabled / active | 毎時（開始分49秒） | 59cc0dd9-1fa4-8321-96cd-b4ecbdf930bc | 12/03 13:09:49 / 13:07:44 / 13:10:37 | completed、failure=false、ID一致、delivery unknown |
+| 6b0637c0d84c81918b39426079e2bdbe | disabled / finished | 毎時、11/30 23:00 JST終了 | 5159a553-8018-8332-a65a-06faa58a1a75 | 11/30 23:00 / 23:01:48 / 23:07:57 | completed、failure=false、ID一致、delivery unknown。本日発火なし |
+| 6b0613a89ce081918c5eafe9357893c6 | enabled / active | 毎日09:30・15:30・21:30 | e962b313-4790-8332-9d5d-b43afea1a225 | 12/03 09:30 / 09:30:32 / 09:35:10 | completed、failure=false、ID一致、delivery unknown |
+| Automation_ef584e3760788191bc70294b263500b4 | enabled / active | 毎日08:00 | 83e1c0da-3b30-8323-96d5-9457fea27f4b | 12/03 08:00 / 07:59:31 / 08:04:05 | completed、failure=false、ID一致、delivery unknown |
+| 6b05ba93e590819189c44d2e0b766710 | enabled / active | 毎日09:00・15:00・21:00 | 86438cd9-be54-8323-b25b-3d9f3372198d | 12/03 09:00 / 08:58:01 / 09:00:23 | completed、failure=false、ID一致、delivery unknown |
+| 6b05900f418481918dd2d08bec65ef5a | enabled / active | 毎時45分 | 4bba3bcd-5c8c-8325-b1dd-3b38b088428e | 12/03 12:45 / 12:47:55 / 12:50:51 | completed、failure=false、ID一致、delivery unknown |
+
+独立照合可能性：run IDと時刻だけでは業務上の重複有無を判定できない。必要なのは管理画面の各run「配信/通知」詳細（receipt ID、宛先、配信/受領時刻、結果コード）、各job「変更履歴」（変更者、時刻、周期/設定の旧新値）、および受信側の安定業務ID/idempotency key別受信・適用・拒否ログを同一期間で照合できる画面または監査エクスポート。receipt・settings audit・recipient log未取得、重複は未確認。run総数や復旧事象をpeekから推定しない。

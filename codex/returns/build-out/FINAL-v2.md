@@ -2970,3 +2970,44 @@ HQ198の説明は、`codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb99
 - 7日連続安定記録、後継HQ受入、clarify項目4の末尾矛盾訂正commit。いずれも未取得/未成立。
 
 STOP/HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得は推測で埋めない。『移行済み』扱いなし。
+
+## 巡回203 集約（2026-12-03 JST）
+
+### 開始時の実測・取得cutoff
+
+開始時にgit ls-remote originで各関係refを実測し、その後同じrefをfetchした。接続エラーなし。build-outは本巡回開始時 e02a60fb0325a6605e044baa8432a33b98d34952。featは7c5bc3676093a65d7c60865734f8ca683a3f5dc5。
+
+| branch | 実測tip | path — blob SHA | 実読・範囲 |
+|---|---|---|---|
+| HQ | codex/hq-return@ef5c236207f5a0bd0706f0d7de3da65d87f73311 | codex/returns/hq.md — ed61fe4eacce933f9f5a418877867e04fef1d0bd | 巡回201節を実読。Git参照・返却文書の限定照合であり、業務原票の独立取得ではない。|
+| 事業1–15 | codex/businesses-1-15-return@b65c480abb3ed50842912d1dde9b1b44c7c7e079 | codex/returns/businesses-1-15.md — e06ef15e88996782fce979f1398ae750a3406831 | 巡回206追記を実読。B04/B06・7 job・CMD1020の個別原票は未取得。|
+| 事業16–50 | codex/businesses-16-50-return@47267be42a19cec3227555050d71dda3c9691eab | codex/returns/businesses-16-50.md — 14c550456a7294056505dce93e9ba6a67a425c5e | 巡回205追記を実読。B20/B35/B44/B41/B45のcurrent row/key、owner/claim、本番writer/受付/決定・移管原票は未取得。|
+| 事業51–100 | codex/businesses-51-100-return@30915cfd56c3165ce7c93b92371b4685080d2463 | codex/returns/businesses-51-100-patrol205.md — 2bd7a542008377f138c7ae1b5a77deac51d465a1 | 21行の最小要旨を実読。GitHub API代替測定の記録。B63/B86/B96/B97/B73とitem08全50件の原票・owner/claim・QA/受入は未取得。HOLD50維持。|
+| 商業実行 | codex/commercial-return@1fd8521a9777d76986aa8ee7a61c3644834fc76f | codex/returns/commercial-execution.md — 9c5601baff7f7588895c2aa24052b1c6a658ee49; codex/returns/commercial-owner-handoff.md — 2a164a0d15e47047edabe08e08ab60ffee4ea792; divisions/commercial-execution.md — aad8af2821f2d1ed14198aa7de3e5968a9be9776 | 巡回208追記・引継ぎ・部門ページを実読。正規tracker/custodian、現担当、公式最新照合日は未取得。照会未送信。|
+| CORE | codex/core-return@76b6110eee9f7903aca098966184704793155bfe | codex/returns/core.md — 1b5e70a13f251b1c027616a223be712ea53be009 | 巡回208追記を実読。Windows実機原票11群未取得、CMD1020 BLOCKED維持。|
+| clarify-unknowns | codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8 | codex/returns/02-history-jobs-cmd1020.md — 5fdb5184cf707299728e1dd0c491df254c274f7a | tip記載と末尾未取得行の矛盾が継続。訂正commit・private全branch/tip inventory未取得。|
+
+### HQ201のcutoffと後着区分
+
+本部指示送信時にはHQ201は実行中・未着とされた。今回の開始時測定ではHQ先端がef5c236207f5a0bd0706f0d7de3da65d87f73311へ進んでおり、fetchして本文を読了した。Git commit日時は2026-12-03T13:21:25+09:00だが、これは画面上の完了時刻を独立確認した値ではない。HQ201本文の検証cutoffはbuild-out P201、B1–15 P204、B16–50 P204、B51–100 P204、商業P206、CORE P206。今回読んだ各部門の後続先端はHQ201の検証対象外。HQ201は文書/Git参照の照合であり、Windows原票・業務台帳・配信receipt・owner/claim原票を確認したものではない。
+
+本巡回開始時の構築P202 e02a60fb0325a6605e044baa8432a33b98d34952について、codex/returns/build-out/FINAL-v2.md blob 4620c43fbd4b70c0ab50569c74adb4d7a231816d、checklist proposal 1691c514b6ca994ffca3b6d9143105ab3921a676、jobs dossier 356e0c2cde6e35e97271678fa7709eae1d0a9bb8、registry 3e9c0ba5d8fe81cbfeb93cc23abfc6017deb22fe、stability ledger d816379c1c3cb0626ba862d8a83f23846b52a548を実読した。P202 cutoffはB1/B16/B51 P204、商業/CORE P206で、今回の先端はいずれも後続。P202の読了後ref表ではSHA-onlyだったが、今回はGit先端から本文とblobを取得して実読した。B51は送信時に画面Loadingと報告され、P202では30915...が未検証refだったが、今回開始時Git refで実在・取得し最小要旨を読んだ。これはタスク会話本文の読了を意味しない。
+
+### 判定・未取得・境界
+
+基準本体はfeat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5。項目02・19はPASS、他18項目は本体の現行判定を維持する。返却文書の実読は業務原典の独立照合ではないため判定変更・PASS格上げなし。本体は編集していない。現claim/個別原票、Windows原票11群、CMD1020 ACK/全保存先検索、job receipt・settings audit・宛先照合/重複検証、商業正規trackerと最新照合日、7日安定、後継HQ受入は継続未取得。clarify項目4の矛盾は未解消。STOP/HOLD50維持。対外送信・応募・投稿・納品なし。job新規作成・変更・再有効化・手動実行・再送なし。
+
+### 読了後のref状態
+
+このcutoffは開始時実測refに固定した。最終git ls-remote後に進んだrefはSHAだけを記し、未fetch/未読なら本巡回に収載しない。
+
+| branch | 開始時tip | 読了後tip（13:39 JST） | 扱い |
+|---|---|---|---|
+| build-out | e02a60fb0325a6605e044baa8432a33b98d34952 | e02a60fb0325a6605e044baa8432a33b98d34952 | 不変 |
+| HQ | ef5c236207f5a0bd0706f0d7de3da65d87f73311 | ef5c236207f5a0bd0706f0d7de3da65d87f73311 | 不変 |
+| B1–15 | b65c480abb3ed50842912d1dde9b1b44c7c7e079 | b65c480abb3ed50842912d1dde9b1b44c7c7e079 | 不変 |
+| B16–50 | 47267be42a19cec3227555050d71dda3c9691eab | f3f4ef1ca45baf2f329622c7907719edc4d8c5c7 | cutoff後着・SHA-only、未fetch・未読 |
+| B51–100 | 30915cfd56c3165ce7c93b92371b4685080d2463 | d2c2b0c47b1439ed59e886fd466aff89ef51d9b9 | cutoff後着・SHA-only、未fetch・未読 |
+| commercial | 1fd8521a9777d76986aa8ee7a61c3644834fc76f | 1fd8521a9777d76986aa8ee7a61c3644834fc76f | 不変 |
+| CORE | 76b6110eee9f7903aca098966184704793155bfe | 76b6110eee9f7903aca098966184704793155bfe | 不変 |
+| clarify | d07cf33023b5ab6ce59e307b4acc97acbb995cc8 | d07cf33023b5ab6ce59e307b4acc97acbb995cc8 | 不変 |
