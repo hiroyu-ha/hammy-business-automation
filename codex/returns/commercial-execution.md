@@ -2051,3 +2051,29 @@ HQ194の独立文書照合節を実読した。HQ194は商業P199 `aad4bb8e79dbf
 いずれも未取得。案件値、個人名、tracker識別子、照合日を推測で埋めない。照会文は既存下書きのみで送信していない。STOP/HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし、定期job変更・新設・再有効化・実行・再送なし。
 
 **やりのこしたことは？** 3項目の原票を各持ち主から取得し、本部が照合すること。構築P196/P197が到着したら別cutoffで実読し、P200の収載有無を確認すること。HQ次回検証も後着後に実読すること。
+
+## 巡回202 — HQ195・構築196 cutoffの反映
+
+### 開始時実測と読了資料
+
+開始時`git ls-remote --heads origin`で全先端を実測し、全branchをfetchした。重要な先端はHQ195 `3667adaf9021bde4c501ed3929877ee3d0011b6f`（`codex/returns/hq.md` blob `cf2d92cd1bd7ab0cd3357e52bf8fe34675b0043b`）、構築196 `6057251bfac738be738d2e29f57a74d48887573d`（`codex/returns/build-out/FINAL-v2.md` blob `68a743acb24ace7727fb6b540e908bd2b64787d1`）、自部門P201 `bae8dbedc29df1a5882f4fbb3c8eeb615383a39c`。HQ195節と構築196集約節を実読した。構築197は開始時のref/treeに存在せず未着・未読。
+
+HQ195節の開始cutoffはHQ194 `8bd6316…`、構築195 `d18cc10…`、商業P201 `bae8dbe…`。よってHQ195はP201のGit文書照合対象だが、業務tracker原票は未取得である。構築196の開始cutoffも商業P201 `bae8dbe…`を収載する。両資料とも自部門P202 `92960eb…`を含まず、P202はHQ未検証・build未集約。構築197が同時進行中との本部情報に対して、開始時実測もbuild-out P196で一致し、P197は未着だった。未着を後から推定で埋めない。
+
+構築196 FINAL-v2は未取得項目、境界および後着refの扱いも実読した。文書照合は返却とrefの整合範囲に限られ、業務tracker本体・ACL・担当割当原票を独立取得したものではない。
+
+### 未取得項目 — 必要原票・持ち主・次経路
+
+| 項目 | 要る原票 | 持ち主の役割 | 次に試すread-only経路・状態 |
+|---|---|---|---|
+| 正規tracker・custodian | HQ責任/ACL台帳の根拠行、正式tracker登録ID・locator・対象tab/field/log、閲覧権限根拠 | 責任/ACL台帳管理者、tracker登録管理者 | 責任/ACL台帳原行からcustodian役割を確認し、登録台帳のlocatorとACL根拠を照合する。未取得。|
+| 実担当者 | 対象範囲・適用期間付き現行割当原行、変更履歴、根拠locator | 責任表管理者、または原票で確認されたcustodian | 責任表の現行行・有効期間・変更履歴をread-onlyで取得し、割当範囲を照合する。未取得。|
+| 公式最新照合日 | 正規trackerの日付fieldまたは公式照合log原記録（locator・値・timezone・field定義） | 確定trackerの該当field/log閲覧権限者 | tracker本体と公式logをread-only取得し、本部が値・定義・timezoneを照合する。未取得。|
+
+3項目とも未取得。氏名・案件値・tracker識別子・日付を推測しない。照会文は既存下書きのみで送信なし。STOP/HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし、job変更・新設・再有効化・実行・再送なし。
+
+**やりのこしたことは？** tracker/custodian、実担当者、公式最新照合日の原票を取得して本部が照合すること。構築P197の到着後、別cutoffで実読しP202の収載有無を確認すること。HQ後続検証も到着後に別途読むこと。
+
+### push前の後着ref観測
+
+push前の`git ls-remote --heads origin`ではHQが開始時`3667adaf9021bde4c501ed3929877ee3d0011b6f`から`fd45dd3ccbbc12eb152fdbc879c0d4c1753b7764`へ進んでいた。SHAのみの観測でfetch・本文未読。巡回番号や内容を推定せず、今回のcutoffへ含めない。build-outはP196 `6057251bfac738be738d2e29f57a74d48887573d`のまま。
