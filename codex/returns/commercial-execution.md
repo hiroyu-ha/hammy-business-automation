@@ -2761,5 +2761,96 @@ tracker名・custodian名・実担当者名・照合日は原票がないため�
 ### やりのこしたことは？
 
 - 正規tracker/custodian、実担当者、公式最新照合日の原票を各役割の持ち主からread-only取得し、本部が照合すること。照会文は未送信。
-- 構築210は開始時未着・未読。次回ref測定で到着を確認し、到着後に本文を実読すること。
+- 構築210は開始時未着だったが、後着P210を本文実読済み。次回はP212以降の到着をrefで確認すること。
 - 各業務原票/current owner・claim、7 jobの全履歴/receipt/settings audit/recipient照合、7日連続安定、clarify項目4の訂正commitと全branch inventory、後継HQ受入は未取得。今回のHQ/Build文書検証で取得済みとは扱わない。
+
+## 巡回218 — HQ208・構築210の反映と原票取得仕様
+
+### 開始時実測、fetch、identity
+
+作業開始時に`git ls-remote https://github.com/hiroyu-ha/hammy-business-automation.git 'refs/heads/*'`で先端を実測し、その後`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`を実行。両方成功。開始時ref:
+
+| branch | SHA |
+|---|---|
+| `codex/build-out` | `ce6507e83cdb1600ab71382505ccb9ea90b58a60` |
+| `codex/businesses-1-15-return` | `9a7b9fbd65d3ad74efb9e2381a234a759042587f` |
+| `codex/businesses-16-50-return` | `41d370ba312f2c2ecd402d31d2ea0a4d35d08e1d` |
+| `codex/businesses-51-100-return` | `596c95f701281c06f8b70da89e0942e752c34b40` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `codex/commercial-return` | `d6fe74fc72e761c7c85b770eb353c217e019e497` |
+| `codex/core-return` | `34e82d866f8b02dcef627d64c80b2dc35d1f7d39` |
+| `codex/hq-return` | `c905efad292fce01a243ba2539c4b255016689a4` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+
+repo-local Git identityは`LPアトリエハマ <lpatorieham@gmail.com>`に設定。最初の今回commit前の`git log -1`で、直前commitのauthor/committerが指定identityと一致することを確認した。
+
+### HQ巡回207/208の実読と適用範囲
+
+HQ207は巡回217記録どおり実読済み。今回、HQ最新`codex/hq-return@c905efad292fce01a243ba2539c4b255016689a4`（parent `a9d2555b0d17df17710569dcb1df5c42edf036f2`、subject `Record patrol 208 independent verification`）の`codex/returns/hq.md` blob `16bfdcbebfa8190da9b767fcd64bcf79fc2235cb`も実読した。
+
+HQ208の当初cutoffではHQ先端はP207、Build先端はP209 `ca1e97fecf9a8dd46e6b4dac1b73acfef5b319b0`、商業はP215 `8d4ffc47e3a141e1a24e3e6a36d92d3f9c67b185`で、P210はその時点で未着。後着追補はBuild P210 `ce6507e83cdb1600ab71382505ccb9ea90b58a60`をfetch・実読し、さらに商業P217 `d6fe74fc72e761c7c85b770eb353c217e019e497`の以下3文書を実読したと記録する:
+
+| 商業P217 path | HQ208記載blob SHA |
+|---|---|
+| `codex/returns/commercial-execution.md` | `3a9d041ff85774f98e17f6bd9edf5847587dddf7` |
+| `codex/returns/commercial-owner-handoff.md` | `d702a897792957882e841a01abad2ab44eba1a31` |
+| `divisions/commercial-execution.md` | `9f663fb1cd3b3c1fa9def36ab60821fb0127b9e8` |
+
+これらはHQ208がP217のpath/blobとP215 cutoffの記載を照合した範囲。今回追加するP218は後続で、HQ検証済みではない。HQ208もtracker/owner/dateの業務原票を提示せず、公式trackerの実体や実担当者・最新照合日を取得済みに変えない。
+
+### 構築210の実読、211未着、cutoff不一致
+
+開始時Build先端`ce6507e83cdb1600ab71382505ccb9ea90b58a60`は親P209 `ca1e97fecf9a8dd46e6b4dac1b73acfef5b319b0`、subject `Aggregate patrol 210 source returns`。P210は開始cutoffに商業P216 `7e567c31b0c1f9ceeb31f3f066fd1b7726803fd9`を記録する一方、同じFINAL-v2内の「部門返却の実読」表は商業P214 `b29590a3b9206f47789204796134afc2d2aa8f55`とその3 blob（本書`50a5fa65ecbe48a9799e930310fb1cac41519fb8`、handoff `2bf1e8a1df818eff4369a3cad91129ace559d0bf`、部門ページ`83f9a54bbaaaddb680f63ffeddaeff48f60e8122`）を掲載する。これはP210開始cutoffとの不一致。registryは開始cutoffの商業P216と正しい3 blob（`e4f12d575b3ced7b2f5405a35b376a197061e41b`、`811745ce96717b9b2c384c7b69fabed6f26a9b32`、`ee95a01e6207981a4c3a830cdc3e7f728a054059`）を登録しており、FINAL-v2の該当表だけではcutoff全体の反映を確認できない。HQ208もこの混在を指摘。ここではBuild文書自体を改変せず、矛盾として記録する。
+
+P210の更新5文書を実読:
+
+| path | blob SHA | 確認した範囲 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `6d0e9914177a19619afd2c2c1f7c7d544a12f51d` | 開始refと本文cutoff表、P207/P210後着、未取得。不一致箇所を特定。|
+| `codex/returns/build-out/checklist-proposal.md` | `1e73751e7ac8139e471e654c8e73f172bf1bf6ee` | 02/19 PASS、他18項目本体どおり、項目08 Not retrieved。判定変更なし。|
+| `codex/returns/build-out/jobs-dossier.md` | `5c55fd1cb5d0fa6b3b209ae746365f843a7a7373` | 15:39 JST既存7 IDのread-only latest run。delivery unknown、全履歴/receipt/audit/recipient照合未取得。|
+| `codex/sessions/registry.md` | `b1dcd616749e04aece9b7f9348a9ddb5a618348b` | P210 cutoffとpath/blob登録。商業P216の開始refと3 blobを照合。|
+| `operations/stability-ledger.md` | `68b6ed2566760fbe30b3073a3b910ee49a1d1720` | 15:39 JSTの単日記録。7日安定の証明ではない。|
+
+CORE P217のP209参照にも不一致があった。HQ208はP209の正しい商業sourceをP215 `8d4ffc47…`とする一方、CORE P217はP209表の商業P215として`7e567c31…`（commit実体は商業P216）を挙げていた。後着CORE P218 `24aedb56653e48d7f2b1ba18f48ddaef0c66c748`の`codex/returns/core.md` blob `237715dcf138458e29fb220011f35f05ed67062f`を実読し、誤記を明示的にsupersedeする訂正とP209 FINAL-v2/source treeに一致する参照を確認した。P217本文は履歴として保持し、訂正済みとはCORE P218で区別する。P218はHQ208 cutoff後のrefであり、HQ独立再検証は未取得。
+
+P210 FINAL-v2が「P210部門cutoff」と「実読部門返却表」を取り違えた可能性はあるが、理由は証跡から確定できない。従って混在不一致のままとし、解消済みとはしない。構築211は開始時のls-remote先端に存在せず未着・未読。P210当時の未着記録を現在へ遡及せず、本巡回の開始cutoff時点の状態として分ける。
+
+### 未取得原票、取得先、照合条件
+
+| 確認対象 | 必要な原票・具体的な取得先 | 本部で照合する項目 | 状態 |
+|---|---|---|---|
+| 正規trackerとcustodian | 責任/ACL台帳の該当根拠行、正式tracker登録またはsystem-of-record registryのlocator、tab/view・field定義、閲覧ACL。取得先は責任/ACL台帳管理者およびtracker登録管理者。 | 登録された正式識別子が実際のtrackerと一致するか、対象範囲・locator・tab/fieldが合うか、記録上のcustodianとACL上の閲覧/管理権限者が一致するか。 | 未取得 |
+| 実担当者 | 該当scope・適用期間を持つ責任/assignment台帳の原行、owner/claim欄、変更履歴（effective-from/toと更新記録を含む）。取得先は責任表/assignment台帳管理者、または前項原票で確定したcustodian。 | 対象scopeと有効期間が今回確認対象に重なるか、owner/claimが有効期間中の最新行か、変更履歴が現行行を支持するか。役割名だけでは実担当者と認定しない。 | 未取得 |
+| 公式最新照合日 | 正規tracker上の公式reconciliation date field（定義/意味/ timezone付き）とその値、または当該trackerのreconciliation log/audit原行（recorded-at、対象scope、更新履歴を含む）。取得先は確定trackerの該当field/log閲覧権限者。 | fieldが照合日を示しmodified/created timestampと混同されていないか、値のtimezone・対象scopeが明確か、公式log上で最も新しい確定記録か。原票が示す値だけを記録する。 | 未取得 |
+
+原票は公開repoに複製せず、承認された非公開read-only経路から取得し、本部で突合する。正規tracker名、custodian/実担当者の名前、最新照合日の値は引き続き未取得。照会文は送信しない。STOP/HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
+
+### やりのこしたことは？
+
+- tracker登録/ACLの原行、期間付きassignment/claimと変更履歴、公式date fieldまたはreconciliation logを該当する台帳管理者・custodianから非公開read-only取得し、上記項目を本部で照合すること。全て未取得。
+- P210 FINAL-v2の開始cutoffと部門返却表の不一致は未修正。構築211も未訂正として記録している。
+- CORE P217のP209誤対応はCORE P218で訂正済みでsource treeとの一致も確認したが、HQ独立再検証は未取得。
+- 構築211は開始時未着だったが後着・実読済み。次回はP212以降の到着を測定する。
+- 業務一次原票、job全履歴/receipt/設定監査/recipient照合、7日安定、clarify項目4訂正commit・branch inventory、後継HQ受入は未取得。
+
+### 巡回218後着追補 — 構築211集約
+
+巡回218開始時のbuild-out tipはP210 `ce6507e83cdb1600ab71382505ccb9ea90b58a60`で、P211は未着・未読だった。作業中の再`ls-remote`でbuild-outが`cebd51e3f9e9f0ed761812b5e83de16bd476b4a8`へ進んだのを観測し、全headsを再fetchしてP211を後着cutoffとして実読した。P211 commitは親`ce6507e83cdb1600ab71382505ccb9ea90b58a60`、subject `Aggregate patrol 211 source returns`。開始cutoffの未着記録と、後着後の読了を混同しない。
+
+P211の5更新ファイル:
+
+| path | blob SHA | 確認範囲 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `c1a2dc0917bf5fd1247f8a4b5ef605ac5d8b1f14` | P211 source cutoff、HQ208検証範囲、P210表の時点混在、CORE P217のP209 ref不一致、未取得。|
+| `codex/returns/build-out/checklist-proposal.md` | `27b10fbcac261d0a475d6da93f3ccf12ea5b7268` | HQ208・5部門返却は文書cutoffの検証。判定/PASS格上げなし、STOP/HOLD50。|
+| `codex/returns/build-out/jobs-dossier.md` | `7e658b721b9c66fd5c4b04778910f2cc5231d4ea` | 既存7 IDのread-only peek。delivery unknown、全履歴・receipt・設定監査・recipient照合なし。|
+| `codex/sessions/registry.md` | `5416dad15852354b44a0a367fac0a31f1b930acb` | P211 source registry。商業P217の3 blobを記録し、CORE P217のP209参照不一致も未訂正で記載。|
+| `operations/stability-ledger.md` | `9a1df71ab2a0ed4a45f8e43d16381c408b26e57f` | 単日観測。delivery/recipient確認なし、7日安定の証明ではない。|
+
+P211のsource tableはHQ208 `c905efad292fce01a243ba2539c4b255016689a4`、商業P217 `d6fe74fc72e761c7c85b770eb353c217e019e497`（本書blob `3a9d041ff85774f98e17f6bd9edf5847587dddf7`、handoff `d702a897792957882e841a01abad2ab44eba1a31`、部門ページ`9f663fb1cd3b3c1fa9def36ab60821fb0127b9e8`）等をcutoffとしている。P211は文書/Git参照の集約で、trackerや業務原票を新規取得したものではない。P210 FINAL-v2の旧cutoff行はP211でも訂正されていない。CORE P217の誤記は後着CORE P218で訂正済みだが、HQ独立再検証は未取得。
+
+P211実読後にも`git ls-remote`を再実測し、Build P211 `cebd51e3f9e9f0ed761812b5e83de16bd476b4a8`、HQ208 `c905efad292fce01a243ba2539c4b255016689a4`、commercial P217 `d6fe74fc72e761c7c85b770eb353c217e019e497`は不変、Build212は未着だった。B1 `ee94f467a0035a4617626538187a6caca065d98d`とB51代替`cabe80f2ea48f37a2d66947b53b950ab3deead09`は初回cutoff後に進んでいたrefで、再fetch済みだが本文未読・巡回番号未確認のため今回cutoff外。B16 `41d370ba312f2c2ecd402d31d2ea0a4d35d08e1d`、CORE `34e82d866f8b02dcef627d64c80b2dc35d1f7d39`、clarify・featは再測定でも開始時から不変。各後着refの内容は推測しない。
+
+この後さらに全headsを再測定したところ、Build `cebd51e3f9e9f0ed761812b5e83de16bd476b4a8`、HQ `c905efad292fce01a243ba2539c4b255016689a4`、commercial `d6fe74fc72e761c7c85b770eb353c217e019e497`は不変で、Build212は未着。COREは`24aedb56653e48d7f2b1ba18f48ddaef0c66c748`へ進んでおり、fetch・実読してP209 source対応の訂正を確認した。B1は`86db194300d45271aa7bde995137f259c11e4fa9`、B51代替は`6d66e1e69ed00dc3aef408735516e73035f360fc`へさらに進んだrefをSHA-onlyで観測し、再fetchしたが本文未読・巡回番号未確認のため今回cutoff外。
