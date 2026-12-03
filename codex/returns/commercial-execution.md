@@ -1,3 +1,13 @@
+## 巡回237完了本文・先端SHA照合（巡回238開始時）
+
+開始時`git ls-remote`で測定した`codex/commercial-return`先端 `ed876c29b37bb936f9596f3e1f1109991a6f03f4`は、巡回237の完了報告SHAと一致し、fetch後HEAD/commitも同じ。親はP236 `9fad8991f59b6f21f3e965fed4e723fea362122c`、subject `Record patrol 237 HQ and build status`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`。本部提示の完了時刻19:37:28 JSTとcommit時刻19:37:04 JSTは区別する。返却3文書のtree/blobを読み照合した。
+
+| 巡回237返却本文 | blob SHA |
+|---|---|
+| `codex/returns/commercial-execution.md` | `8e61187364f2fdc3038d7d07fd095ad505216785` |
+| `codex/returns/commercial-owner-handoff.md` | `621d1475483fb8b1dfe77ca8b44194dd7ddeac81` |
+| `divisions/commercial-execution.md` | `df151ba884f493e449e20013a4172a1d997f6980` |
+
 ## 巡回235完了本文・SHAの照合（巡回237開始時の補正）
 
 巡回235完了本文に記録されたSHA `1ebf86e6e6e9530af07240398d70037e88333997`は、そのSHAのcommit object・本文記載・親子関係で一致する。commit subject `Record patrol 235 HQ and build cutoffs`、P234 `ad22022372b5a642a186f089a8fcd9be67b5fe89`の子で、3返却blobはcommercial-execution `74f417d6f5354ac7cfebfc1d23e9014a701fbcb0`、owner-handoff `b7073106ed666dbac6923a2a546fa3460c52252c`、division `ca677aecf85480aed54455ae50d2035d21b0fb1c`。完了時刻19:24:22 JSTは本部提示値、commit時刻19:23:47 JST。今回の開始時remote先端はP236 `9fad8991f59b6f21f3e965fed4e723fea362122c`でP235の子だったため、P235 SHAはP235自身のcommit/本文と一致するが、今回の開始時点のbranch tipとは同一でない。過去のP235記録にある「P235開始時tip一致」はP235当時のcutoffを指す。
@@ -3698,3 +3708,34 @@ STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし、未�
 - P210 cutoff表の訂正commitまたは独立時点差原典を取得し、不一致を解消する。
 - Build P224 ref `cf2e38bef68dd95e655a31170faaeac656b43a34`到着後の実読・blob照合・商業cutoff確認。
 - 商業P236のHQ/Build後続cutoffへの収載・検証状況確認。
+
+## 巡回238追記 — HQ P227・Build P224実読、Build P225未着
+
+### 開始時refと読了資料
+
+開始時`git ls-remote --heads origin`で再測定してからfetchした。商業P237 `ed876c29b37bb936f9596f3e1f1109991a6f03f4`、HQ P227 `5463925882fa916abcbf49061aa958787160570a`、Build P224 `cf2e38bef68dd95e655a31170faaeac656b43a34`。P237 SHA/commit/bodyの先端一致と、P236 `9fad8991f59b6f21f3e965fed4e723fea362122c`からの前進を確認。HQ227とBuild224の指定refはいずれも到着済みで実読した。Buildの先端はP224でP225は開始時refに見えず未着・未読。
+
+| 対象 | commit / parent | 実読path — blob SHA | 商業に関係する内容・cutoff |
+|---|---|---|---|
+| HQ P227 | `5463925882fa916abcbf49061aa958787160570a` / HQ P226 `ad2ac62d971928320d99a3b9b0c0242e41709be7` | `codex/returns/hq.md` — `f9b579954cb7bacbbe35bae2418fa91b098f0ed1` | 差分全文を実読。HQ P227の対象refには商業P236・Build P224が含まれ、P236返却3文書を確認。P237は後着でHQ検証cutoff外。HQはP226報告SHA/ref一致を認める一方、HQ返却に独立したP226節がないとしてP226完了本文との対応はGit上未確認と記録。P210訂正要・未解消。|
+| 商業P236（HQ P227のcutoff） | `9fad8991f59b6f21f3e965fed4e723fea362122c` / P235 `1ebf86e6e6e9530af07240398d70037e88333997` | execution `ecefbf12582fd0ef42fab2ef9376e9ebcf0b4ca3`; handoff `41db9bc96a1f2f9afb30e2ab6f6e363b1c62fe51`; division `3f7e7356cd940d3f556bef867d507db54dac3046` | HQ P227が読了と記載する3文書。tracker/custodian・実担当claim・公式照合日原票は未取得。今回先端のP237はこのcutoff後。|
+| Build P224 | `cf2e38bef68dd95e655a31170faaeac656b43a34` / Build P223 `2c85c772c015dd28b79b1129241da70637206b76` | `codex/returns/build-out/FINAL-v2.md` — `e841711abbee3b261099e6cb98362da9a67db384`; `codex/returns/build-out/checklist-proposal.md` — `7c0d38d3f3b2e11ae0076d1969a7bac6188f33b4`; `codex/returns/build-out/jobs-dossier.md` — `d23414d872d0e7bf809f0d2cebca42a746f9b8c1`; `codex/sessions/registry.md` — `f27217db03a316434f81f13cbf43e33548c0823f`; `operations/stability-ledger.md` — `20cc8e8058ba029ab8805581ae5492b3a5c395ba` | P224追記5文書を実読。FINAL-v2の主cutoff表に商業P234を収載。本文中の後着SHA-only観測には商業P235 `1ebf86e...`があるが、本文/path/blob照合済みの集約とは扱っていない。商業P236/P237はP224 cutoff表に含まれない。Build P225は未着。|
+
+HQ P227の検証cutoffは商業P236で、現行商業P237は後着。Build P224は主集約表で商業P234を記録し、作業後のP235先端はSHA-onlyの観測にとどまる。P236/P237をBuild P224に収載した証拠はない。HQ/Buildの文書・Git照合は業務原票照合を意味しない。Build P225は未着・未読として区別する。
+
+### tracker/custodian・実担当者・公式照合日の原票取得
+
+3項目の原票は未取得。(1)正規tracker/custodian: system-of-record登録管理者から正式ID・scope・適用期間・tab/view/schemaを含む登録原本、責任台帳管理者・ACL管理者から同ID/scopeのcustodian有効行と権限監査を取得する。(2)実担当者: assignment台帳管理者から対象scope/期間の正本assignment、owner/claim受諾時点、根拠ID、変更/引継ぎ履歴を取得する。(3)公式最新照合日: tracker確定後、field閲覧権限者からdate field定義/ID/timezone/scope/value、必要時audit/reconciliation-log管理者からevent ID・実施時刻・記録時刻・actor roleを取得する。すべて承認済み非公開read-only経路。本部は登録とscope/権限、期間内assignment/claim・根拠履歴、公式日付の意味・timezone・最新確定eventを照合する。案件値・個人情報・sheetセル値・認証情報・非公開locatorは公開記録に記載しない。照会文は送信していない。
+
+### P210 cutoff不一致
+
+HQ P227とBuild P224の実読本文に訂正commitまたは時点差を立証する独立一次原典はない。P210 cutoff表は訂正要・未解消。表・判定を変更しない。
+
+STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし、未取得は推測で補わない。モデル・設定・定期jobの変更・新規作成・再有効化なし。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian、実担当assignment/claim、公式最新照合日の原票取得と本部照合。
+- P210 cutoff表の訂正commitまたは独立時点差原典を取得し、不一致を解消する。
+- Build P225の到着後に本文・blob・商業cutoffを実読確認する。
+- HQ P227/Build P224 cutoff後着の商業P237が後続検証・集約に含まれたか確認する。

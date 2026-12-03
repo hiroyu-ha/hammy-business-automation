@@ -1990,3 +1990,20 @@ P210 cutoff不一致は訂正要・未解消。HQ P226/Build P223に訂正commit
 - P210 cutoff不一致の訂正commitまたは独立時点差原典。
 - Build P224 refの実読と商業cutoff照合。
 - 商業P236の次回HQ/Build検証・集約反映。
+
+## 巡回238追記 — P237完了照合・HQ P227/Build P224
+
+巡回237 SHA `ed876c29b37bb936f9596f3e1f1109991a6f03f4`は開始時`ls-remote`先端・fetch後HEAD/commitと一致。parent P236 `9fad8991f59b6f21f3e965fed4e723fea362122c`、subject `Record patrol 237 HQ and build status`。3返却blobはexecution `8e61187364f2fdc3038d7d07fd095ad505216785`、handoff `621d1475483fb8b1dfe77ca8b44194dd7ddeac81`、division `df151ba884f493e449e20013a4172a1d997f6980`。完了時刻19:37:28 JSTは本部提示値。
+
+HQ P227 `5463925882fa916abcbf49061aa958787160570a` / `codex/returns/hq.md` blob `f9b579954cb7bacbbe35bae2418fa91b098f0ed1`を実読。HQ cutoffは商業P236・Build P224。HQはP226 ref/SHAの一致を確認する一方、P226節が返却本文にないため完了本文とのGit対応は未確認と指摘。P237はHQ cutoff後着。Build P224 `cf2e38bef68dd95e655a31170faaeac656b43a34`を実読し、5文書blob（FINAL-v2 `e841711abbee3b261099e6cb98362da9a67db384`、checklist `7c0d38d3f3b2e11ae0076d1969a7bac6188f33b4`、jobs `d23414d872d0e7bf809f0d2cebca42a746f9b8c1`、registry `f27217db03a316434f81f13cbf43e33548c0823f`、stability `20cc8e8058ba029ab8805581ae5492b3a5c395ba`）。Build main table cutoffは商業P234、後着P235はSHA-only記載。P236/P237はP224へ収載されたとは確認できない。Build P225はref未着・未読。
+
+tracker/custodian・実担当claim・公式最新照合日は原票未取得。登録管理者・責任台帳/ACL管理者から正式登録と有効custodian/権限、assignment台帳管理者から期間付きassignment・claim・根拠・引継ぎ履歴、正規tracker確定後のfield閲覧者/audit log管理者からdate fieldと最新eventを承認済み非公開read-only経路で取得する。本部はscope/権限・期間/claim・日付定義/timezoneを照合する。案件値等は公開記録せず、照会文は送信しない。
+
+P210 cutoff不一致は訂正要・未解消。HQ P227とBuild P224に訂正commitまたは独立時点差原典なし。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし、モデル/設定/job変更・新規作成・再有効化なし。
+
+### やりのこしたことは？
+
+- 3原票の取得と本部照合。
+- P210 cutoff不一致を解消する訂正commitまたは独立時点差原典。
+- Build P225の実読と商業cutoff確認。
+- 商業P237の後続HQ/Build検証・集約への反映確認。
