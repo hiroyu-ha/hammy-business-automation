@@ -6212,6 +6212,80 @@ P210 cutoff不一致は**未解消**。HQ242・Build234の読了範囲に訂正c
 - B51–100元レーン本文は未読。代替レーンの返却を元レーンに読み替えない。
 - 既存7 jobの全run履歴、delivery receipt、設定監査、宛先側event/重複照合、7日安定証跡は未取得・未認定。必要時に権威sourceでread-only確認する。
 
+## 巡回257 — HQ244/245・Build237の読了とWindows原票照合
+
+### 開始時測定・前回先端
+
+開始時に `git ls-remote` でrefを測定し、その後remote refsをfetchした。巡回256完了SHA `3d68dcf3f0781ae8d74e861233085d62fb5992c6` はCORE開始時refと一致。指定HQ244・Build237先端もそれぞれ開始時の実測値と一致した。
+
+| ref | 開始時先端 | 実読対象 |
+|---|---|---|
+| `codex/core-return` | `3d68dcf3f0781ae8d74e861233085d62fb5992c6` | 巡回256完了返却。 |
+| `codex/hq-return` | `8fee2f1fece30e09ffdd13a961f7260320afb833` | HQ244本文、HQ245本文と後続ref追記を履歴から実読。 |
+| `codex/build-out` | `d76b8153e739554169ca007d436b9ec8a52fdd00` | Build237集約本文5 path。 |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 固定ツリー参照。判定を変更しない。 |
+
+### HQ244・HQ245の本文と実際の到着
+
+指定HQ244検証はcommit `5e7e269b82c4c2ab517b39858b99e4e6db099ef2`、`codex/returns/hq.md` blob `b87abfa61c4dc0a03f008c08e3f4f4e6020fd6de`として実読した。
+
+指示文ではHQ245が開始時実行中・未着とされていたが、実測したHQ先端`8fee2f1fece30e09ffdd13a961f7260320afb833`のancestryにはHQ245検証commit `20935dd141b58e6ffe6a5f3d096a68faf39efcb8`（`Record patrol 245 independent verification`）が存在し、その `codex/returns/hq.md` blob `de9e53a5f8e1bdba070d3f5668f5d0dd0a5c1043`も実読できた。先端`8fee2f1...`自体はP245後のBuild-ref注記（同path blob `3bcca1cbd19a85e6aad38b77789350d8fb5f196f`）である。このため、本巡回のref測定時点ではHQ245本文はGit上到着済み・読了であり、「未着」という想定と食い違うことを記録する。Git上のcommit/body確認は画面のWorking表示解除や業務原票確認と同一視しない。
+
+HQ245本文はHQ244完了ref、Build236、部門返却cutoffを独立に照合し、Windows/業務原票を確認したとはしていない。HQ245のCORE対象cutoffはP255までで、今回のCORE P256返却は後続であり、HQ244/245の検証済み対象とは扱わない。HQ245後続注記がBuild237をref前進として記した時点ではSHA-onlyだったが、今回はBuild237本文を別途取得し読了した。
+
+### Build237集約本文
+
+Build先端 `d76b8153e739554169ca007d436b9ec8a52fdd00`（`Aggregate patrol 237 HQ and department returns`、parent P236 `402344be96b05b669d41a213749b10d052ec8c32`）の5変更pathを実読した。
+
+| path | blob SHA | 読了範囲 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `14b852cd5b9822536d9d6e33dcd3c55d76e9212b` | P237集約cutoffと出典refを読了。 |
+| `codex/returns/build-out/checklist-proposal.md` | `ae8e4f57bf64e901ebd6eee461a9d25002bb207a` | 本体判定据置き、変更・PASS格上げなし。 |
+| `codex/returns/build-out/jobs-dossier.md` | `b3cd834c3bb46ac181c14bbe28adb1f45d3c6060` | 今回のjob管理面peekなし。 |
+| `codex/sessions/registry.md` | `74204df520c9054cb803649cc294837a6ced4254` | cutoff・ref記録。 |
+| `operations/stability-ledger.md` | `392c0593e754db0acb41d607ae99caf72b1b2eb6` | 新しいjob安定性実測なし。 |
+
+Build237の集約cutoffはHQ P244、B1 P254、B16 P247、B51–100代替P262、商業P253、CORE P255。今回のCORE P256はcutoff後で未集約。HQ245もBuild237の集約cutoff後であり、Build237に含めない。Build237の文書集約は、原票・実担当claim・receipt・実機証跡の独立検証を意味しない。Build237本文は今回job management面をpeekしておらず、run/receipt/宛先eventの新しい実測なし。
+
+### Windows原票11群
+
+今回読了したHQ244/245、Build237、開始時CORE返却に、新しいWindows原票、承認済みprivate receipt、対象original bytesの独立再hashは確認できなかった。**11群すべて未取得**。前回までの各群別要件表を維持し、取得値・担当者名・権限・実機状態を推測しない。
+
+| 群 | 必要証跡の要点 | 今回の状態 |
+|---:|---|---|
+| 1 | S01 claim/manifestと列挙された配備original bytes | 未取得。private転送承認・receipt・独立hashなし。 |
+| 2 | canonical `stage0_runs.jsonl`、自然run/cycle・UTC | 未取得。 |
+| 3 | 同一run/cycleのSystem/Application native `.evtx` | 未取得。 |
+| 4 | verify-issues原文、collection JSON、event/Action原file | 未取得。 |
+| 5 | failure-run queue data、完全traceback、deployed source/schema | 未取得。 |
+| 6 | receiver verifier source/version、CMD1020拒否execution record | 未取得。 |
+| 7 | CMD1020 hash reportとoriginal bytesまたは権威attestation | 未取得。BLOCKED維持。 |
+| 8 | CMD2342原本、issuer hash/body、byte-boundary根拠 | 未取得。 |
+| 9 | S01/queue/receiver current owner-claimとeffective/update時刻 | 未取得。 |
+| 10 | FLEET snapshot、aggregate-to-actual mapping、根拠source | 未取得。 |
+| 11 | fileごとのmanifest、取得UTC/run-cycle/execution ID/hash/size/trust ref | 未取得。 |
+
+取得後はcustodian・実担当・権限・承認済みprivate経路を確認し、1ファイル1行のhash/size/UTC/run/cycle/execution ID/sourceを照合する。欠落・不一致は未検証で保留する。原票・顧客非公開情報・個人情報・認証情報は公開repoへ置かない。CMD1020は`BLOCKED`維持。判定変更・PASS格上げなし。
+
+### P210 cutoff不一致・境界
+
+P210 cutoff表は**訂正要・未解消**。HQ244/245・Build236/237の読了資料に、訂正commitまたは不一致を説明する独立したscope・時刻付き権威原典は確認できず、訂正原典は未取得。時点差・解消済みと推測せず、表・判定を変更しない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。既存未送信キュー1件には触れていない（Retry・削除・再送・実行なし）。job・モデル・設定変更なし。
+
+### やりのこしたこと
+
+- Windows原票11群と承認済みprivate受領証跡を取得し、ファイル単位で照合する。
+- CMD1020のissuer拒否execution・後続状態・ACK証跡を取得する。
+- P210 cutoff不一致を解く訂正原典を取得する。
+- P256はHQ244/245・Build237 cutoff後。後続検証・集約での扱いは未確認。
+- 既存7 jobの全履歴・delivery receipt・設定監査・宛先照合・独立重複照合・7日安定証跡は未取得・未認定。必要時に権威sourceからread-only確認する。
+- HQ245について本部が見ていた「実行中・未着」と実測Git先端に含まれる検証commitの差は、UI完了状態とは区別して必要なら照合する。
+
+### push前の追加ref測定（cutoff後・SHA-only）
+
+push前の再`git ls-remote`でBuild refが開始時P237 `d76b8153e739554169ca007d436b9ec8a52fdd00`から`fcf50d244b4419dbc648e6778d352134fd4df699`へ前進していた。新tipはこの測定後にfetch・本文/path/blob確認していない。巡回番号、完了状態、集約cutoffは不明のため、未読・未検証・未集約のSHA-only後着として分け、今回の実読cutoffに含めない。CORE `3d68dcf3f0781ae8d74e861233085d62fb5992c6`、HQ `8fee2f1fece30e09ffdd13a961f7260320afb833`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`はこの追加測定で開始値から不変。
+
 ## 巡回256 — HQ244・Build236実読とWindows原票受入継続
 
 ### 開始時refと巡回255先端
