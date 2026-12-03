@@ -6147,3 +6147,67 @@ CMD1020は`BLOCKED`維持。判定変更・PASS格上げなし。P210 cutoff不�
 - B1–15 P252、B16–50 P243、商業P249の返却は開始時未着。B51–100元レーンは未読。
 - HQ240・Build233は開始時未着で未読。P252のHQ検証・Build集約本文は今回のcutoff内で未確認。
 - 既存7 jobの全履歴・receipt・settings audit・宛先側照合・独立重複照合・7日安定証跡は権威sourceでread-only確認が必要。
+
+## 巡回254 — HQ242・Build234照合とWindows原票の受入状態
+
+### 開始時ref・前回完了先端
+
+開始時に `git ls-remote` で対象refを測定し、その後全remote branchをfetchした。巡回253完了先端 `ad3b63600a49eae166783f364f9ba7793c3d425c` は開始時CORE refと一致した。
+
+| ref | 開始時先端 | 読了対象・扱い |
+|---|---|---|
+| `codex/core-return` | `ad3b63600a49eae166783f364f9ba7793c3d425c` | 巡回253。今回の追記前の先端。 |
+| `codex/hq-return` | `03ae3d48f532476238185e2fc61a809ec80672e8` | HQ巡回242検証本文。 |
+| `codex/build-out` | `87f9df4fa23d21818f8fbbb3402e3e92baf6fed9` | Build巡回234集約本文。P234 commitはP233 `3240b292e3f0608a3caa4bd7a3512041bcb6d044`の子。 |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 固定ツリー参照。判定は変更しない。 |
+
+### HQ242検証の範囲
+
+HQ先端 `03ae3d48f532476238185e2fc61a809ec80672e8` の `codex/returns/hq.md` blob `87874ba89b4833e853943c75ccbd1d7be2486f84` を実読した（commit subject: `Record patrol 242 independent verification`）。HQ242はHQ241先端との一致を記録し、Build P233/P234と部門返却のGit文書・path/blob・cutoffを照合している。CORE P253はcommit `ad3b63600a49eae166783f364f9ba7793c3d425c`、`codex/returns/core.md` blob `ab861fc0bbc74c5ce241b20e5a8f6cb21cfe49b5`として確認対象に記載される。HQはGit文書の参照整合を確認したもので、Windows原票、CMD1020実行/拒否ログ、issuer ACK、実機状態の独立証跡を確認したものではない。
+
+HQ242本文が示すBuild P234 cutoffはHQ P241、B1–15 P252、B16–50 P244、B51–100代替P259、商業P249、CORE P253。B16 P244・代替B51 P259はHQ241 cutoff後であり、HQ242の独立文書照合対象にはなってもHQ241に遡って検証済みとはならない。B51–100元レーンは引き続き未読。
+
+### Build234集約の範囲
+
+Build先端 `87f9df4fa23d21818f8fbbb3402e3e92baf6fed9`（`Aggregate patrol 234 HQ and department returns`、parent P233 `3240b292e3f0608a3caa4bd7a3512041bcb6d044`）の変更5 pathを実読した。
+
+| path | P234 blob | 読了内容 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `1d6876b45a633b0238ce396a82f307bb162bf732` | P234集約cutoffと返却別SHA/path/blob、P210未解消を確認。 |
+| `codex/returns/build-out/checklist-proposal.md` | `a1e212a408b989ebcf5f94a270d3188e12cb9af0` | feat参照、判定据置・変更0・PASS格上げ0。 |
+| `codex/returns/build-out/jobs-dossier.md` | `70fc7a1aba4de96bd69aa80957e2c0e13e61a34d` | 今巡回のjob管理面peekなし。今回の新しいrun/receipt実測ではない。 |
+| `codex/sessions/registry.md` | `a855820fdb7d0bd9733cf55bf5852dba9f971967` | P234集約登録と返却cutoff。 |
+| `operations/stability-ledger.md` | `8ce4d778ad0a729699c4fe0ca9c7617ad4613133` | 今巡回の状態・発火・配信・重複は未観測、7日安定未認定。 |
+
+P234の集約表はCORE P253を含む。従ってP253はBuild234に文書として集約済みであり、HQ242もCORE P253のpath/blobを読んでいる。一方、Windows原票の到着、CMD1020の解除根拠、ジョブのreceiptや宛先側適用を示す証明ではない。Build本文に記載された過去のjob metadataも本巡回のread-only実測とは扱わない。
+
+### Windows原票11群の受入照合
+
+今回のHQ242・Build234本文およびCORE返却のGit読了範囲に、新たなWindows原票、承認済みprivate受領receipt、対象原本の独立再hashはなかった。**11群すべて未取得**で、値を補完しない。前回巡回253の個別表（各群の必要原本、担当役割、権威source/private経路、不一致時の扱い）を維持し、今回も以下の11群すべてに取得証拠なしと記録する。
+
+| 群 | 受入対象の要点 | 今回の状態 |
+|---:|---|---|
+| 1 | S01 claim/manifestとmanifestに列挙された配備original bytes | 未取得。private受渡し・許可・file単位hashなし。 |
+| 2 | canonical `stage0_runs.jsonl`、自然run/cycle記録 | 未取得。 |
+| 3 | 同じrun/cycleのSystem/Application native `.evtx` | 未取得。別形式を代替扱いしない。 |
+| 4 | verify-issues原文、collection JSON、event/Action原file | 未取得。 |
+| 5 | 同一failure runのqueue data、完全traceback、deployed source/schema | 未取得。 |
+| 6 | receiver verifier source/version、CMD1020 issuer拒否execution log | 未取得。 |
+| 7 | CMD1020 rev3 hash reportとoriginal bytesまたは権威attestation | 未取得。BLOCKED維持。 |
+| 8 | CMD2342 original bytes、issuer hash/body、byte-boundary根拠 | 未取得。 |
+| 9 | S01/queue/receiverの有効なowner-claimとeffective/update時刻 | 未取得。 |
+| 10 | FLEET snapshot、aggregate→実job/process mappingと根拠source | 未取得。 |
+| 11 | 1ファイル1行のmanifest、取得UTC/run-cycle/execution ID/hash/size/trust reference | 未取得。 |
+
+受領後は承認済みprivate経路とcustodian/権限を確認し、1 file/1 rowでSHA-256・size・取得UTC・run/cycle・execution ID・trust/source referenceを照合する。欠落や不一致は未検証として保留し、個人情報・認証情報・顧客非公開情報・原bytesは公開repoへ置かない。CMD1020は`BLOCKED`を維持し、判定変更・PASS格上げなし。
+
+### P210 cutoffと境界
+
+P210 cutoff不一致は**未解消**。HQ242・Build234の読了範囲に訂正commitまたは時点差を示す独立した時刻付き原典は確認できず、訂正原典は未取得。cutoff表・判定を変更しない。STOP/HOLD50維持。対外送信・応募・投稿・納品なし。既存未送信キューに触れず（Retry・削除・編集・再送・実行なし）。job操作・モデル/設定変更なし。
+
+### やりのこしたこと
+
+- Windows原票11群の原本、private受領receipt、実担当・権限・権威source・転送承認を取得し、1ファイル単位で照合する。
+- CMD1020をBLOCKEDから変更する証拠、P210 cutoff訂正の権威原典を取得する。
+- B51–100元レーン本文は未読。代替レーンの返却を元レーンに読み替えない。
+- 既存7 jobの全run履歴、delivery receipt、設定監査、宛先側event/重複照合、7日安定証跡は未取得・未認定。必要時に権威sourceでread-only確認する。
