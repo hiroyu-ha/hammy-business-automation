@@ -1311,3 +1311,20 @@ clock実測は2026-12-03 06:26 UTC（JST 15:26）。既存7 IDをread-only peek�
 | `6b05900f418481918dd2d08bec65ef5a` | active/enabled | `0e8887c6-0c0c-8324-b31c-7e5864415412` 発火19:46:05、完了19:48:32 | completed, delivery unknown | 未確認 |
 
 peekはread-only metadataのみで、全run履歴・receipt・宛先側受領/適用記録は未取得。独立重複照合はできていない。今日のrun記録がないjobの発火を推定しない。7日連続安定とは認定しない。STOP/HOLD50維持、job操作なし。
+
+
+## 2026-12-03 JST — 巡回229 read-only観測（21:07）
+
+**実測範囲:** 既存7 job IDを再peekした。下表は最新run/result metadataであり、本日の全発火履歴ではない。recorded `completed`とdelivery `unknown`を分ける。配信の成功・失敗、宛先側受領/適用、重複なしは確認していない。
+
+| job ID | 状態（IDで再確認） | metadataの最新run（予定/開始/完了 JST） | 記録結果 | 重複・receipt |
+|---|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | active/enabled | `ef94e423-0210-8323-8c6e-830414e1aa15` 21:00 / 20:56:06 / 21:00:53 | completed; latest-result ID一致; delivery unknown | 独立照合なし。receipt/宛先event未取得 |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | active/enabled | `06837b76-0268-8320-8bc5-1e22492a0434` 20:09:49 / 20:09:50 / 20:15:05 | completed; latest-result ID一致; delivery unknown | 独立照合なし。receipt/宛先event未取得 |
+| `6b0637c0d84c81918b39426079e2bdbe` | finished/disabled | 12/03当日runはpeekで観測せず。最新recordは11/30 23:00 / 23:01:48 / 23:07:57 | `5159a553-8018-8332-a65a-06faa58a1a75` completed; delivery unknown | 独立照合なし |
+| `6b0613a89ce081918c5eafe9357893c6` | active/enabled | `f4e8dd2f-7184-8324-9981-06418a0f8baa` 15:30 / 15:29:00 / 15:33:45 | completed; latest-result ID一致; delivery unknown | 独立照合なし。receipt/宛先event未取得 |
+| `Automation_ef584e3760788191bc70294b263500b4` | active/enabled | `83e1c0da-3b30-8323-96d5-9457fea27f4b` 08:00 / 07:59:31 / 08:04:05 | completed; latest-result ID一致; delivery unknown | 独立照合なし。receipt/宛先event未取得 |
+| `6b05ba93e590819189c44d2e0b766710` | active/enabled | `2f77fa2d-afb8-8331-957c-673c935fb082` 21:00 / 20:55:15 / 20:57:31 | completed; latest-result ID一致; delivery unknown | 独立照合なし。receipt/宛先event未取得 |
+| `6b05900f418481918dd2d08bec65ef5a` | active/enabled | `e07ab646-b650-832f-a084-b4abb39a5ed1` 20:45 / 20:48:08 / 20:50:26 | completed; latest-result ID一致; delivery unknown | 独立照合なし。receipt/宛先event未取得 |
+
+**重複:** 全run履歴、payload/stable business ID/idempotency key、delivery receipt ID、宛先側受信/適用/拒否eventを同一キーで結ぶ証跡は未取得。重複の有無は未確認。**復旧:** このpeekでは当日復旧eventを観測していないが、復旧履歴全体を確認したことにはならない。**安定性:** 同じ暦日の追加観測で、7日連続安定を認定しない。**境界:** jobの作成・変更・改名・再有効化・手動run・再送はしていない。STOP/HOLD50維持、外部送信なし。

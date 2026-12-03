@@ -1473,3 +1473,19 @@ receipt、全run履歴、設定監査、宛先側受領/適用/拒否記録、�
 | `6b05900f418481918dd2d08bec65ef5a` | active/enabled・毎時45分 | `0e8887c6-0c0c-8324-b31c-7e5864415412`（19:45→19:46:05→19:48:32） | ID一致/completed/unknown |
 
 管理状態は6 active/enabled、1 finished/disabled。取得範囲は現在状態・schedule・各最新run/result metadataのみ。全履歴、配信receipt、宛先側受領/適用/拒否、設定監査、stable business ID/idempotency keyによる重複独立照合は未取得。重複確認にはRun history全件のrun ID/発火時刻/payload識別子とDelivery detailのreceipt IDを、同じID付き宛先event auditと突合する必要がある。run `completed`を配信成功と解釈しない。
+
+## 巡回229 read-only再確認（2026-12-03 21:07 JST）
+
+既存の7 exact IDのみをpeekで再確認した。作成、変更、改名、再有効化、手動実行、再送はしていない。管理metadata上の状態はactive 6件、finished/disabled 1件。最新runとlatest-resultのrun IDは各jobで一致し、recorded statusは`completed`、delivery statusは`unknown`。以下の実行時刻はmetadataをJSTに換算したもの。latest result本文は業務個別値を複製しないため転記せず、deliveryを成功扱いしない。
+
+| exact job ID | 状態・周期 | 最新run ID（予定→開始→完了 JST） | result照合 | 配信・独立重複 |
+|---|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | active/enabled・日次09:00/15:00/21:00 | `ef94e423-0210-8323-8c6e-830414e1aa15`（21:00→20:56:06→21:00:53） | run ID一致、completed、failure=false | delivery unknown、receiptなし、重複未確認 |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | active/enabled・毎時 | `06837b76-0268-8320-8bc5-1e22492a0434`（20:09:49→20:09:50→20:15:05） | run ID一致、completed、failure=false | delivery unknown、receiptなし、重複未確認 |
+| `6b0637c0d84c81918b39426079e2bdbe` | finished/disabled・終了済 | `5159a553-8018-8332-a65a-06faa58a1a75`（11/30 23:00→23:01:48→23:07:57） | run ID一致、completed、failure=false。最終runは過去日 | delivery unknown、receiptなし、重複未確認 |
+| `6b0613a89ce081918c5eafe9357893c6` | active/enabled・日次09:30/15:30/21:30 | `f4e8dd2f-7184-8324-9981-06418a0f8baa`（15:30→15:29:00→15:33:45） | run ID一致、completed、failure=false | delivery unknown、receiptなし、重複未確認 |
+| `Automation_ef584e3760788191bc70294b263500b4` | active/enabled・日次08:00 | `83e1c0da-3b30-8323-96d5-9457fea27f4b`（12/03 08:00→07:59:31→08:04:05） | run ID一致、completed、failure=false | delivery unknown、receiptなし、重複未確認 |
+| `6b05ba93e590819189c44d2e0b766710` | active/enabled・日次09:00/15:00/21:00 | `2f77fa2d-afb8-8331-957c-673c935fb082`（21:00→20:55:15→20:57:31） | run ID一致、completed、failure=false | delivery unknown、receiptなし、重複未確認 |
+| `6b05900f418481918dd2d08bec65ef5a` | active/enabled・毎時45分 | `e07ab646-b650-832f-a084-b4abb39a5ed1`（20:45→20:48:08→20:50:26） | run ID一致、completed、failure=false | delivery unknown、receiptなし、重複未確認 |
+
+これは21:07 JST時点の最新run/result metadataで、全履歴や全当日発火を示さない。特に21:07以降の予定runは今回未観測。配信receipt、設定監査履歴、宛先側受信/適用/拒否イベント、stable business ID/idempotency keyの照合資料は未取得。重複は独立確認できず、7日連続安定も未成立。独立重複照合には、全run historyのrun ID・時刻・payload識別子およびdelivery detailのreceipt IDと、宛先側event auditを同一業務キーで突合した画面/出力が必要。STOP/HOLD50維持、操作なし。
