@@ -1955,3 +1955,19 @@ P210 cutoff不一致は訂正要・未解消。HQ224とBuild P222/P223に訂正c
 
 - 正規tracker/custodian、実担当assignment/claim、公式最新照合日の原票取得と本部照合。
 - P210 cutoff不一致を閉じる訂正commitまたは独立した時点差原典。
+
+## 巡回236追記 — P235完了照合・HQ P225/Build P223
+
+巡回235 SHA `1ebf86e6e6e9530af07240398d70037e88333997`は開始時commercial先端・fetch後HEADと一致。parent P234 `ad22022372b5a642a186f089a8fcd9be67b5fe89`、subject `Record patrol 235 HQ and build cutoffs`。返却3文書blobを照合: execution `74f417d6f5354ac7cfebfc1d23e9014a701fbcb0`、handoff `b7073106ed666dbac6923a2a546fa3460c52252c`、division `ca677aecf85480aed54455ae50d2035d21b0fb1c`。完了時刻19:24:22 JSTは本部提示値。
+
+HQ P225 `9e4dc8a4decbe7adb1168681b0bc4e937bbcb82e` / `codex/returns/hq.md` blob `3c3858a00796913783863c1732da74b6315302d3`を実読。P224完了SHA/path/blob一致を確認。HQの商業cutoffはP234、Build P223。P235は両文書の後着で各cutoffの検証対象外。Build P223 `2c85c772c015dd28b79b1129241da70637206b76`を実読（FINAL-v2 `d12775cd85a584c439c3423df8871adec9767ae8`、checklist `97d0c0cff961851f96bec331e6a67852b782681e`、jobs `e008e99d8dad3d909ba94d02e782915836c5e2a0`、registry `fa277f74551b6f7042b120224924806a42731efa`、stability-ledger `d0d78c2f008d822e99fe8228eeec22abaedefa28`）。BuildはP234を参照するがP235を集約済みとは示さない。どちらも業務原票の実査ではない。
+
+tracker/custodian、実担当者、公式最新照合日は未取得。system-of-record登録管理者（登録ID/scope/期間/schema）、責任台帳・ACL管理者（custodian有効行/権限監査）、assignment台帳管理者（期間付きassignment/claim/根拠/引継ぎ履歴）、正規tracker確定後のfield閲覧者/audit log管理者（date field定義/valueと最新event）が持つ原票を、承認済み非公開read-only経路で取得する。本部はscope・有効権限・期間・claim・日付定義/timezone・最新確定eventを照合する。案件値等は公開記録せず、照会文も送信しない。
+
+P210 cutoff不一致は訂正要・未解消。HQ P225/Build P223に訂正commitも独立した時点差原典もない。STOP/HOLD50維持。対外送信なし、判定変更/PASS格上げなし、モデル/設定/定期job変更・新規作成・再有効化なし。
+
+### やりのこしたことは？
+
+- 3原票の取得と本部照合。
+- P210 cutoff不一致を解消する訂正commitまたは独立時点差原典。
+- P235が後続HQ/Build cutoffに含まれたかの確認。

@@ -1570,3 +1570,19 @@ P210 cutoff表は訂正要・未解消。HQ224、Build P222/P223で訂正commit�
 
 - tracker/custodian、実担当assignment/claim、公式照合日の原票取得と本部照合。
 - P210 cutoff不一致を解消する訂正commitまたは独立時点差原典。
+
+## 巡回236追記 — P235完了照合・HQ P225/Build P223反映
+
+巡回235 SHA `1ebf86e6e6e9530af07240398d70037e88333997`は開始時先端とfetch後HEADに一致し、3返却文書のblobを照合。完了時刻19:24:22 JSTは本部提示値。
+
+HQ P225 `9e4dc8a4decbe7adb1168681b0bc4e937bbcb82e`（hq.md blob `3c3858a00796913783863c1732da74b6315302d3`）とBuild P223 `2c85c772c015dd28b79b1129241da70637206b76`（親Build P222）を実読。HQ cutoffは商業P234・Build P223で、商業P235は後着。Build P223も商業P234を収載するがP235は含めていない。HQ/Buildの文書照合は業務原票検証ではない。
+
+tracker/custodian・実担当claim・公式最新照合日の原票は未取得。登録管理者・責任台帳/ACL管理者、assignment台帳管理者、tracker確定後のfield閲覧者/audit log管理者から、正式ID/scope/期間/schema、custodian/権限行、assignment/claim/根拠履歴、date field定義・最新eventを承認済み非公開read-onlyで取得し、本部がscope・有効性・timezone等を照合する。案件値・個人情報・セル値・認証情報・非公開locatorは記録しない。照会文送信なし。
+
+P210 cutoff不一致は訂正要・未解消。訂正commitまたは独立時点差原典なし。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし、モデル/設定/job変更・新規作成・再有効化なし。
+
+### やりのこしたことは？
+
+- tracker/custodian・実担当・公式照合日の原票取得と本部照合。
+- P210 cutoff不一致の訂正commitまたは独立した時点差原典。
+- P235の後続HQ/Build検証・集約状況の確認。
