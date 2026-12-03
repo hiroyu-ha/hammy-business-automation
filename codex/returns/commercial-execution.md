@@ -4526,3 +4526,22 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 - 正規tracker/custodian、実assignment/claim、公式照合date fieldと最新確定audit eventの原票取得・本部照合。
 - P210不一致の訂正根拠またはscope・時刻付き独立原典を取得し、訂正要否を確定。
 - P256のHQ/Build集約・検証への後続収載を、次回の該当文書cutoffで確認。
+
+## 巡回258 — HQ248/Build240反映と未取得状態
+
+開始時`git ls-remote`で商業`7887a4c1a8154db82e3731733ac4c433b567a4c5`（P257完了SHA）、HQ `a0d77e1354e926f721ed88907267ee3766158fb5`、Build `2739d22d24645fc711f8f66b96a597a8a83ade22`を実測し、その先端からfetchした。HQ P248のcommitは`a0d77e1354e926f721ed88907267ee3766158fb5`、`codex/returns/hq.md` blob `ef20329165376492d689b178abfa0cf048f7fa2b`。Build P240のcommitは`2739d22d24645fc711f8f66b96a597a8a83ade22`、`codex/returns/build-out/FINAL-v2.md` blob `440b8585baffef2b74adb88c4241512ff2e009f4`。いずれも本文・記載範囲を実読した。
+
+HQ P248はP247完了本文とSHAの一致を記録し、Build P239 cutoffと部門返却をGit文書として照合している。商業P256の3 path/blob（commercial-execution `5f92ab1f2bae1bbffb7cd0f090174f2a24ca2491`、commercial-owner-handoff `7df615c1fde861c5a9619c3d7307a8f13212d3c3`、division page `0b27233f540e463cf66c9a1de1b2e03fd29323a1`）をHQ P248記載とP256 commit treeで照合した。Build P240 FINAL-v2もP240 cutoffとして商業P256と同じ3 blobを記録する。これでP256のBuild収載とHQ側の文書照合は確認できた。これはGit文書・blobの一致であり、業務tracker・assignment・照合eventの原票検証ではない。
+
+### tracker・実担当者・公式照合日
+
+今回もsystem-of-record登録、custodian/ACL、実assignment/claim、date field定義および最新確定audit eventの原票・担当者回答は取得していない。未取得・本部未照合を維持する。必要原票、持ち主役割、取得経路と本部確認点は本ファイル前節および`codex/returns/commercial-owner-handoff.md`巡回258表のとおり。照会文は送信していない。
+
+P210 cutoff表は引き続き**訂正要・未解消**。HQ P248およびBuild P240にも訂正commitまたはscope・時刻付き権威原典は記載されず、時点差を確定できない。表・判定は変更しない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル・設定・job変更なし。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian、実assignment/claim、公式date fieldと最新確定audit eventの原票取得・本部照合。
+- P210不一致の訂正commitまたはscope・時刻付き権威原典の取得と訂正要否の確定。

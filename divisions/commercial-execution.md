@@ -1899,3 +1899,13 @@ P210は訂正要・未解消。開始cutoff（B1/B16 P214、B51代替/商業/COR
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。設定/job変更なし。
 
 やりのこし: tracker/custodian・担当claim・公式照合日原票の取得と本部照合、P210不一致の原典取得と訂正要否確定、商業P256の後続cutoff収載・検証の確認。
+
+## 巡回258 — 状態更新
+
+開始時実測・fetchしたHQ P248 `a0d77e1354e926f721ed88907267ee3766158fb5`（`hq.md` blob `ef20329165376492d689b178abfa0cf048f7fa2b`）とBuild P240 `2739d22d24645fc711f8f66b96a597a8a83ade22`（FINAL-v2 blob `440b8585baffef2b74adb88c4241512ff2e009f4`）を実読。HQ P248は商業P256の3返却path/blobをGit文書として照合し、Build P240 cutoff表もP256を収載している。業務原票の確認ではない。
+
+tracker/custodian、実担当者assignment/claim、公式照合日field/latest audit eventの原票は未取得・本部未照合。必要な原票・持ち主役割・承認済みread-only取得経路はhandoff巡回258表に記録。照会文は送信していない。P210 cutoff不一致は訂正要・未解消で、訂正原典または独立時点差原典を確認できない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル・設定・job変更なし。
+
+やりのこし: tracker/custodian・assignment/claim・公式照合日原票の取得と本部照合、P210不一致の根拠取得と訂正要否確定。
