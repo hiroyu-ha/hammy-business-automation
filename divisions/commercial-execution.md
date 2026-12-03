@@ -1416,3 +1416,29 @@ STOP/HOLD50維持。判定変更/PASS格上げなし。照会文は作成のみ�
 - 正規tracker/custodian、実担当者、公式最新照合日の原票取得と本部照合（未取得）。
 - HQ P214の記載cutoffと現在先端の時点差を解釈できる追加証跡（必要な場合）、P210 cutoff表の訂正根拠/時点差原典。
 - P216・HQ P214 cutoff後の後着資料本文、業務原票、job/recipient証跡・全履歴・設定監査・独立重複照合、7日安定、Windows/CMD1020、B51元レーン、clarify訂正/branch inventory。
+
+## 巡回227追記 — HQ P214・構築P217 cutoffと未取得原票
+
+巡回226報告SHA `ab4544c9df694de0acb3d4e78127609d8430ea42`は開始時商業先端・fetch後HEADと一致し、P226追記がtreeにあることを照合した。
+
+HQ P214 `10aedbcd7602436aaca68fa06372e61a3be1773a` / `codex/returns/hq.md` blob `428b77470e0ba56a6a9713db6c411c4cafa87a9b`を再読。HQ P213/構築P215時点までの文書ref/path/blob照合で、tracker/owner/dateや業務原票の検証ではない。P210 cutoff表は訂正要・未解消。
+
+構築P217 `2a8fed76918c6f37dc1f07ff2856cb9c912174d6`の5更新文書を実読。P217 cutoffにはHQ P214、Build P216、商業P225があり、本部門P226は後続。jobsはdelivery unknownでrecipient receipt等は未取得、同日記録は7日安定の証明でない。P210不一致は継続、checklist判定は据置き。開始時HQ P215・構築P218は未着・未読。
+
+未取得を閉じる順序: (1) system-of-record登録管理者の有効日/scope/正式ID/tab-view/schema付き原票をread-only取得、(2)登録IDから責任/ACL台帳管理者のcustodian/実権限行を特定、(3) assignment管理者のscope/有効期間/owner claim/受諾時点/根拠ID/変更履歴を取得、(4)正規tracker確定後、field閲覧権限者または監査ログ管理者から照合日field定義/timezone/valueまたはevent ID/実施時刻/recorded-at/actor roleを取得。各段階で、本部は登録実体・scope・ACL、担当行・claim証跡、公式照合日の意味と最新eventを照合する。すべて未取得。照会文は作成のみ、送信しない。個人名・顧客情報・案件値・非公開locator・日付値を公開repoへ書かない。
+
+STOP/HOLD50維持、判定変更/PASS格上げなし。対外送信なし。モデル/設定・ChatGPT定期jobの変更/新設/再有効化なし。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian、実担当者、公式最新照合日の原票取得・本部照合。
+- HQ P215・構築P218の後着確認、P210 cutoff表の訂正commitまたは独立時点差証拠。
+- P217 cutoff後の各branch本文、業務原票、job/recipient証跡と7日安定、Windows/CMD1020、B51元レーン、clarify訂正/branch inventory。
+
+### 巡回227後着追補 — HQ P215 / Build P218 cutoff
+
+開始時に実測したHQ P214 `10aedbcd7602436aaca68fa06372e61a3be1773a`とBuild P217 `2a8fed76918c6f37dc1f07ff2856cb9c912174d6`をfetchして実読。作業中に到着したHQ P215 `b24582b9c8e3846aca81f73c9eac66405d6041a4`（parent `10aedbcd7602436aaca68fa06372e61a3be1773a`）の`codex/returns/hq.md` blob `0d9396d3667a5076628cfcef58f1fbe05a98267a`も実読した。HQ P215はP214の完了SHA/本文照合とBuild P217および後着部門refを報告している。これらはHQ報告本文での記載として扱い、tracker・担当者・日付の業務原票確認とは扱わない。
+
+最終再測定でもBuild P217が先端で、P218は未着・未読。最終測定のB1/B16/CORE ref前進はSHAのみで、該当本文は今回未読。P210 cutoff表の訂正根拠または時点差説明は未確認のため未解消。正規tracker/custodian、実担当者、公式最新照合日の必要原票・持ち主役割・read-only取得経路は商業返却handoffの巡回227追補に具体化したが、3項目とも原票未取得。照会文は未送信。
+
+STOP/HOLD50維持。判定変更/PASS格上げなし。対外送信なし。やりのこしたこと：3原票取得と本部照合、P210不一致の根拠取得、Build P218後着読了、refのみ確認した3ブランチ本文の読了。
