@@ -2983,3 +2983,20 @@ HQ P252が検証したのはBuild P243と、HQ本文に記載されたB1 P261/B1
 HQ P253の対象BuildはP244で、Build P245/P246を検証したものではない。B16の現refはcommit subject P256だが本文にP257節を含む。B51–100元レーンは未取得。P210 cutoff表は訂正要・未解消、訂正原典未取得、時点差解消とも認定しない。STOP/HOLD50維持、判定変更・PASS格上げなし。業務原票/claim、Windows原票11群/CMD1020、既存7 jobのreceipt/audit/宛先照合、商業tracker公式最新照合日、7日安定は未取得・未認定。閉じる情報源はFINAL-v2巡回246節に記載。対外送信なし。今回の読了差分にセレブリックス関連の新規作業記載なし。
 
 記録作成中の再測定でHQ refは開始時`cb097ec6494a6268c62149acf3659c7d8e8fbacd`から`4fe07fca8b2147d5f5c0709d2abe6db451658ef3`へ前進。SHAのみ確認し、fetch・本文/path/blob未読、巡回番号・完了状態未確定のため今回cutoff外。その他対象refは不変。
+
+## 巡回247 集約出典（2026-12-04 JST）
+
+開始時 `git ls-remote` 測定・fetch値：Build P246 `2577abbc585a13f69bf3124ad64f4fe270f8ebb5`、HQ `4fe07fca8b2147d5f5c0709d2abe6db451658ef3`、事業1–15 `6818dd64c8978d76226299e4fa25211237031eae`、事業16–50 `1fdcb8a9bc080ce066302445e581307368f61600`、事業51–100代替 `da4a91ace3dbf23421f963f7fe6768a043781fd8`、商業 `18bd4c8a1d679a79546cf98cb96b773a22ecdc54`、CORE `f6ae5a6f52ed51c92adaca155e3ce627b487d00d`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。
+
+| ref | commit subject | 実読path — blob SHA |
+|---|---|---|
+| HQ P254 `4fe07fca8b2147d5f5c0709d2abe6db451658ef3` | `Record patrol 254 independent verification` | `codex/returns/hq.md` — `c94b6f6df6d39195a8b823b4a94f6123fc37e2c9` |
+| 事業1–15 P263 `6818dd64c8978d76226299e4fa25211237031eae` | `Record patrol 263 HQ and build reconciliation` | `codex/returns/businesses-1-15.md` — `769d0a6a5f0b9110fc3f395f7097954c51d81061` |
+| 事業16–50 P257 `1fdcb8a9bc080ce066302445e581307368f61600` | `Record patrol 257 HQ and build evidence` | `codex/returns/businesses-16-50.md` — `81bcb2cf778d01c7e220e634fd6e8a33494eda01` |
+| 事業51–100代替P272 `da4a91ace3dbf23421f963f7fe6768a043781fd8` | `Add minimal patrol 272 return` | `codex/returns/businesses-51-100-patrol272.md` — `c843d8481bc47acd0f8e6336b8d93a2579e08285` |
+| 商業P262 `18bd4c8a1d679a79546cf98cb96b773a22ecdc54` | `Record patrol 262 tracker evidence and cutoffs` | `codex/returns/commercial-execution.md` — `ae7de911b52036d5ad2b02f3cb8a53be01e07a46`; `codex/returns/commercial-owner-handoff.md` — `b55ab3c8a192acb3ee698b15bc710144a912b6d7`; `divisions/commercial-execution.md` — `1bea48b2144f749afb4f98662511c77fb3788575` |
+| CORE P265 `f6ae5a6f52ed51c92adaca155e3ce627b487d00d` | `Record patrol 265 HQ and build arrival check` | `codex/returns/core.md` — `51c2f520e01ef9537c72f1c78217ec1f5dc3c2a1` |
+
+HQ P254 cutoffはBuild P245/B1 P262ほか。開始時B1 P263はcutoff後でHQ検証対象外。B51–100元レーンは未取得。P210 cutoff不一致は訂正要・未解消（訂正原典なし、時点差とも未認定）。job画面の実測なし。チェックリスト判定変更0/PASS格上げ0。STOP/HOLD50維持。根拠・未取得閉鎖情報源は `codex/returns/build-out/FINAL-v2.md` 巡回247節。
+
+読了cutoff後の再`git ls-remote`では事業1–15 `cc66cea8c8fc704f90254469dd19a6192a389320`、事業16–50 `d92a3d60d416267ef398ef7ba5cc96681081dc76`、事業51–100 ref `209f7edb8cfbd28cc24c61dcef22608d8f43051b`、CORE `92eb60a4c9c14e5fec41e9ec812711e3f4ed4b0d`へ前進。SHAのみの観測で、内容・path/blob・巡回番号・完了状態は未確認。今回cutoff外・未読・未検証。Build/HQ/商業/featは開始値不変。
