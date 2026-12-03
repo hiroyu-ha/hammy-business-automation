@@ -2299,3 +2299,40 @@ trackerの現物・custodian・実担当者・公式照合日は未取得のま�
 STOP・HOLD50維持。対外送信、応募、投稿、納品、定期jobの変更/新規作成/再有効化なし。判定変更・PASS格上げなし。未取得は推測で埋めない。
 
 **やりのこしたことは？** 正規tracker/custodianの登録・ACL原票、適用期間付き現担当割当、公式日付field/logを各持ち主から取得し、本部が照合すること。自部門P208はHQ201と構築202のP206 cutoff後で、検証・集約は未了。構築203は本巡回開始時の実測で存在したが、依頼範囲上の照合対象には含めていないため、次回の明示cutoffでP203の取扱いを確定すること。
+
+## 巡回210 — HQ201・構築202 cutoff再確認と構築203完了留保
+
+### 開始時実測・fetch
+
+開始時 `git ls-remote --heads origin` で全branch先端を実測し、関係branchを明示refspecでfetchした。接続エラーなし。関係先端:
+
+| branch | 開始時tip | 読了/扱い |
+|---|---|---|
+| `codex/commercial-return` | `03b5722d34c2a07b8cd0068e363aefae04de772a` | 自部門開始先端（巡回209） |
+| `codex/hq-return` | `ef5c236207f5a0bd0706f0d7de3da65d87f73311` | HQ201を実読。HQ202先端は未到着 |
+| `codex/build-out` | `1c00052f4b7b4a13c1c27d6f57ae9f27e3a86714` | 同refが最新。commit subjectは`Aggregate patrol 203 source returns`、committer timestampは2026-12-03 13:40:28 +09:00。P203本文は存在するが画面完了報告を取得できず、成果の同定・完了は未確定 |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 基準ref |
+
+### 実読したGit本文と範囲
+
+- HQ201: `codex/hq-return@ef5c236207f5a0bd0706f0d7de3da65d87f73311` の `codex/returns/hq.md` blob `ed61fe4eacce933f9f5a418877867e04fef1d0bd` の巡回201節を実読。商業の検証cutoffはP206 `561945826b5c8e6ff656774bf46a5bcc213076c8`。これは文書/Git参照の照合で、業務tracker、owner/claim、公式日付field/log原票の独立取得ではない。
+- 構築202: `codex/build-out@e02a60fb0325a6605e044baa8432a33b98d34952` の `codex/returns/build-out/FINAL-v2.md` blob `4620c43fbd4b70c0ab50569c74adb4d7a231816d` の巡回202節を実読。商業cutoffはP206 `561945826b5c8e6ff656774bf46a5bcc213076c8`。HQ201と構築202のcutoffは一致し、開始時の自部門P209より前。
+- 構築203候補ref: 現在の `codex/build-out@1c00052f4b7b4a13c1c27d6f57ae9f27e3a86714` の `FINAL-v2.md` blob `5b9ce62d69c350528a36b9d512f0108dc2e78873` の巡回203節全文を読んだ。commit subjectと本文はP203を名乗り、開始cutoff e02a60…等を記す。一方、本部指示では構築画面の完了報告も確認条件とされているが、画面一覧には構築アプリも開いたタブもなく、完了報告を確認できなかった。ゆえに「1c00052…が構築P203の完了成果」とは確定しない。Git本文上のP203記載があることと、画面完了の証跡がないことを分ける。
+
+本部の14:05観測は、HQ202未送信/未着、構築203/204未完了/未着としていた。今回の実測ではHQ先端はef5c236…のまま（HQ202なし）、構築先端は1c00052…で、既にP203節を含むGit commitが見える。したがって「構築203本文が未着」とは記録しない。14:05の画面観測と本巡回時のGit測定に相違がある。構築204の先端/本文は観測できず未着・未読。P203完了を画面確認できないため、P203成果としてのcutoff適用も未確定とする。
+
+### 自部門のcutoffと未取得項目
+
+開始時の3文書は `codex/returns/commercial-execution.md` blob `a5a02a7e7405211b7d16ce0efb995b583550a263`、`codex/returns/commercial-owner-handoff.md` blob `9ee150bb13773bb3222492dbfe1304c0fbe31250`、`divisions/commercial-execution.md` blob `e5c231b2e2a30a3205ccde397ea1ae58db57e27e`。それらに記録済みの自部門先端はP209であり、HQ201/構築202が示すP206より後続。HQ202検証は未着。構築203はGit上に対応節があるが画面完了未確認、構築204は未着・未読。いずれも自部門P209を検証/集約済みとは扱わない。
+
+| 未取得項目 | 要る原票 | 持ち主の役割 | 取得経路・本部の照合 | 状態 |
+|---|---|---|---|---|
+| 正規tracker・custodian | 責任/ACL台帳の根拠行、正式tracker登録、対象tab/field/log、閲覧ACL原票 | 責任/ACL台帳管理者、tracker登録管理者 | 台帳でscopeとcustodianを確認し、正式locator・ACL・実trackerをread-only照合 | 未取得 |
+| 実担当者 | 対象scope・適用期間付き現行assignment、owner/claim欄、変更履歴 | 責任表管理者、または原票で確認したcustodian | 現行行と履歴をread-onlyで取得し、有効期間・担当範囲・claimを本部が確認 | 未取得 |
+| 公式最新照合日 | 正規trackerの日付fieldまたは公式照合log（field定義、値、timezone、記録時点） | 確定trackerのfield/log閲覧権限者 | tracker本体と公式logをread-only参照し、定義・timezone・最新値を本部照合 | 未取得 |
+
+いずれも未取得のまま。日付・人名・案件情報を推測で補わない。照会文は下書きのみで送信しない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。定期job変更・新規作成・再有効化なし。Git identityは依頼どおり `LPアトリエハマ <lpatorieham@gmail.com>` に設定した。
+
+**やりのこしたことは？** HQ202の到着後本文を実読すること。構築204の到着を再確認すること。1c00052…がP203完了成果かは画面完了報告が取れず未確定のため、画面・本文双方の証跡で確定すること。正規tracker/custodian、適用期間付き担当者、公式照合日原票を取得し本部照合すること。

@@ -954,3 +954,12 @@ HQ199はDrive master参照・文書検索を記すが、正規row/key/locatorに
 - STOP/HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。定期job変更・新規作成なし。
 
 **やりのこしたことは？** 正規tracker・custodian・実担当者・公式照合日の原票を取得して本部照合すること。次回cutoffでP203の集約とP208返却の検証状態を確認すること。
+
+## 巡回210 — HQ/構築cutoffと完了証跡
+
+- 開始時`git ls-remote --heads origin`、関係ref fetch成功。商業 `03b5722d34c2a07b8cd0068e363aefae04de772a`、HQ `ef5c236207f5a0bd0706f0d7de3da65d87f73311`、構築 `1c00052f4b7b4a13c1c27d6f57ae9f27e3a86714`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。Git identity: LPアトリエハマ <lpatorieham@gmail.com>。
+- HQ201の`hq.md`巡回201節（blob `ed61fe4eacce933f9f5a418877867e04fef1d0bd`）と構築202の`FINAL-v2.md`巡回202節（blob `4620c43fbd4b70c0ab50569c74adb4d7a231816d`）を実読。両者の商業cutoffはP206で、自部門P209は対象外。HQ202は未着。
+- 現構築先端1c00052…の`FINAL-v2.md`（blob `5b9ce62d69c350528a36b9d512f0108dc2e78873`）にP203節がありcommit subjectもAggregate patrol 203。だが構築画面の完了報告を確認できないため、P203の完了成果と確定しない。14:05本部観測時の未着状態とはGit実測が異なる。構築204は未着・未読。
+- 正規tracker/custodian、実担当者、公式照合日は未取得。必要原票・役割・read-only経路を主返却/handoffに再記録。照会文は未送信。STOP/HOLD50維持、対外送信なし、判定/PASS変更なし、job変更なし。
+
+**やりのこしたことは？** HQ202/構築204の到着確認、1c00052…の構築画面完了証跡を得て本文cutoffと照合、3項目の原票を取得して本部照合。
