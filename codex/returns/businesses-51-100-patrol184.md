@@ -1,0 +1,20 @@
+# 事業51–100 返却追記 — 巡回184（最小要旨）
+
+## 実読範囲・cutoff
+- 開始時の `git ls-remote --heads origin` は試行したが実行環境がなく失敗。出力: `No usable execution environment is available. Wait for an environment to become available before using this tool.` shell fetchは未実施。GitHub APIのbranch一覧で全10先端を確認した。
+- 確認できた先端は、自部門巡回183、HQ巡回179、構築巡回182。最終ref再確認でも変化なし。HQ巡回180は未着。
+- HQ巡回179の検証はGit文書・ref/path/blob・未取得記載の照合。B51巡回182までの文書範囲で、業務原票・現owner/claim・実画面・receiptの独立確認ではない。
+- 構築巡回182のFINAL-v2等を実読。B51巡回183は集約後の後着返却として本文・blobを確認した旨が記載されている。これは文書登録であって、HQ検証や業務原票確認ではない。HQ巡回179より後着のB51巡回183はHQ検証済みと扱わない。
+
+## 未取得原票と取得経路
+- B63: overlay全版履歴・採否/適用、現owner/claim、QA。overlay custodianとowner台帳管理者が示す正規locatorから、権限付きread-onlyで取得。
+- B86: overlay履歴・適用、現owner/claim、semantic QA・独立受入。overlay custodian/owner台帳管理者から正規QA・受入記録の所在を得て取得。
+- B96: index/audit/queue対応表、全版履歴・追補採否/適用、現owner/claim・受入結果。matrix/overlay custodianとowner台帳管理者が指定する正規実行・受入記録から取得。
+- B97: overlay/research履歴・採否/適用、現owner/claim・private受入。overlay custodian/owner台帳管理者が示す権限付きprivate記録から取得。
+- B73: 現行specと推移的参照、adapter/依存、配備、現owner/claim、I/O、QA/受入。owner台帳管理者に担当・正規locatorを特定してもらい、権限付きspec/Git・配備・QA原票から取得。
+- item08全50件: 各事業の最新進捗・確認日・一次記録・正規locator/version/hash・次action・owner/custodian。HQ/portfolio owner台帳管理者からowner一覧・custodianを確認し、各事業の正規記録からread-only取得。
+
+実名custodian、原票、現owner/claimはいずれも未取得。人名・値・locatorは推測していない。照会・外部送信なし。
+STOP/HOLD50維持。判定変更/PASS格上げなし。job変更なし。対外送信・応募・投稿・納品なし。
+
+**やりのこしたことは？** 上記5事業群の原票・現owner/claim・QA/受入証跡とitem08全50件の一次記録/custodian取得、HQ巡回180の到着後確認が残る。
