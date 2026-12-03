@@ -5001,3 +5001,47 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。モデル�
 - B51元レーン、各部門の現owner/claimと業務原票、Windows原票11群、CMD1020のACK/保管先/解除証跡。
 - 既存7 jobのreceipt、settings audit、recipient側照合、独立重複照合、7日安定記録。
 - 商業trackerの正規所在・custodian・担当claim・公式照合日原票、clarify項目4の訂正commitとprivate ref inventory。
+
+## 巡回227 — 部門返却・構築集約の独立文書照合
+
+### 冒頭照合：巡回226の報告SHAと返却本文
+
+開始時`git ls-remote`で`codex/hq-return`先端`ad2ac62d971928320d99a3b9b0c0242e41709be7`を実測し、指定された巡回226報告SHAと一致した。commit parentはP225 `9e4dc8a4decbe7adb1168681b0bc4e937bbcb82e`、subject `Record patrol 226 independent verification`、path `codex/returns/hq.md` blob `df06c5dc22f1cf9d5ed6346dd38f4973d615b554`。ただし、P226 commit差分とその時点の返却本文を実読したところ、本文には独立した「巡回226」節がなく、既存P225節の記述変更のみだった。従ってGit先端SHAの一致は確認できたが、巡回226の完了本文とSHAの対応はリポジトリ上で確認できず、完了本文の証跡不足として記録する。会話中の前回完了報告はGit返却本文とは分ける。
+
+### 開始時実測と本文確認範囲
+
+作業開始時に`git ls-remote --heads origin`で各対象refを再測定してfetchした。HQ P226 `ad2ac62d971928320d99a3b9b0c0242e41709be7`、Build P224 ref `cf2e38bef68dd95e655a31170faaeac656b43a34`、事業1–15 P238 `523a7804a8e8f92cbe51ffaa176f9882f3129942`、事業16–50 ref `bc1cec0e6da4974efd17de8444b4c0fe84cd8970`、事業51–100代替P242 `c894796a8ca16d613e0f5e4ff1a3bf9fbedf19c1`、商業P236 `9fad8991f59b6f21f3e965fed4e723fea362122c`、CORE ref `56c15c726f7f5262e830bd506961289cd365313c`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。
+
+指示上、事業16–50 P231・CORE P238・Build P224は開始時にref SHAだけ前進し本文未確認とされていたため、これらの本文/path/blobは読んでいない。ref SHAは測定したが、検証上は本文未到着・未読として扱う。読了したのは、指示により確認可能とされたB1 P238、代替B51 P242、商業P236の本文とBuild P223の前回既読記録までである。実画面一覧は本巡回では取得しておらず、Git ref以外の画面到着状態は独立確認していない。
+
+| 対象 | commit / parent | 実読path — blob SHA | 独立照合結果・留保 |
+|---|---|---|---|
+| 事業1–15 P238 | `523a7804a8e8f92cbe51ffaa176f9882f3129942` / P237 `cebf380afbe80ed5516c3320928cae32b6991bbe` | `codex/returns/businesses-1-15.md` — `bd454b1714f8add06e37b1f9f55cafc68016c7e3` | P238追記を実読。P237完了SHA・先端との一致、HQ P225/Build P223の当時cutoff、Build P224に関する同返却内の記述を区別した。業務原票・現owner/claim・item08の最新一次記録・receiptの取得を示すものではない。Build P224は今回本文未読のため、同返却が参照するP224内容を独立確認していない。|
+| 事業16–50 P231 | ref SHA `bc1cec0e6da4974efd17de8444b4c0fe84cd8970`のみ | **本文・blob未読** | 指示どおりrefのみ測定。本文未確認として未検証にする。|
+| 事業51–100代替P242 | `c894796a8ca16d613e0f5e4ff1a3bf9fbedf19c1` / P241 `9795bf37df6aa548a0c43486d3cd7934266ac7aa` | `codex/returns/businesses-51-100-patrol242.md` — `2c48f372c7e758328eeb218ba4aa438d73e62ba7` | P242最小要旨を実読。P241 SHA/path/blobとHQ P225、Build P223を参照し、個別原票・5事業のowner/claim・QA/受入・元レーンは未取得とする。P242自身のBuild P224未着はP242の過去cutoffの記載として扱い、今回の開始時に測定したBuild P224 refとは区別した。|
+| 商業P236 | `9fad8991f59b6f21f3e965fed4e723fea362122c` / P235 `1ebf86e6e6e9530af07240398d70037e88333997` | `codex/returns/commercial-execution.md` — `ecefbf12582fd0ef42fab2ef9376e9ebcf0b4ca3`; `codex/returns/commercial-owner-handoff.md` — `41db9bc96a1f2f9afb30e2ab6f6e363b1c62fe51`; `divisions/commercial-execution.md` — `3f7e7356cd940d3f556bef867d507db54dac3046` | 3文書のP236追記を実読。P235完了照合とHQ P225/Build P223 cutoffを区別し、tracker/custodian・実担当claim・公式照合日の原票は未取得と記録。P236はBuild P223とHQ P225のcutoff後である。|
+| CORE P238 | ref SHA `56c15c726f7f5262e830bd506961289cd365313c`のみ | **本文・blob未読** | 指示どおりrefのみ測定。本文未確認として未検証にする。Windows原票等について新しい取得事実を推測しない。|
+| Build P224 | ref SHA `cf2e38bef68dd95e655a31170faaeac656b43a34`のみ | **本文・blob未読** | 指示どおりrefのみ測定。本文未確認として未検証にする。直近の読了済み集約はBuild P223 `2c85c772c015dd28b79b1129241da70637206b76`。|
+
+### 開始cutoff後のref前進
+
+commit前の再`git ls-remote`では、事業51–100 refが開始時P242 `c894796a8ca16d613e0f5e4ff1a3bf9fbedf19c1`から`a07881ffacea0dfe627b8f43bfe9e33ebc7a9e6e`へ進んでいた。これは開始後のSHA-only観測であり、fetch・本文/path/blob確認はしていない。P242開始cutoffの検証結果とは混ぜず、内容を推測しない。
+
+### Build P223に関する既読記録
+
+本巡回でBuild P224本文を確認していない。直近の既読Build P223の5文書は巡回226記録のblob表にある。P223のFINAL-v2はB1 P236、B16 P229、代替B51 P240、商業P234、CORE P235（SHA-only）をcutoffとして示し、後着CORE P236・HQ P224は別記している。これはBuild P223自身の記載範囲であり、今回のP238/P231/P242/P236/P238返却の集約を示すものではない。Build P224のref SHA測定だけで、その本文や収載状態を確認済みとはしない。
+
+### P210 cutoff表
+
+P210 cutoff表は訂正要・未解消。今回実読した部門返却および既読Build P223の記録から、訂正commitまたは差異時点を立証する独立原典は確認できない。Build P224・B16 P231・CORE P238は本文未読のため、これらに訂正原典があるかも未確認。訂正済みとは記録せず、表・チェックリスト判定を変更しない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル・設定・ChatGPT定期jobの変更、新規作成、再有効化なし。未取得を推測で補っていない。
+
+### やりのこしたことは？
+
+- 巡回226の独立した返却本文がGit返却にないため、完了本文と先端SHAの対応を補う一次記録。
+- 作業開始後にSHA-onlyで観測した事業51–100の新先端 `a07881ffacea0dfe627b8f43bfe9e33ebc7a9e6e` の本文/path/blob確認。
+- Build P224、事業16–50 P231、CORE P238の未読本文・path/blobと収載範囲の照合。
+- P210 cutoff表の訂正commitまたは独立時点原典。
+- B51–100元レーン、各部門の業務原票・現owner/claim、Windows原票11群、job receipt・settings audit・宛先照合・7日安定記録。
+- 商業trackerの正規所在・custodian・担当claim・公式照合日の原票、clarify項目4の訂正commitとprivate ref inventory。
