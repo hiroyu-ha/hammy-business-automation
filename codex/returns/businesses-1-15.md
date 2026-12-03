@@ -7421,3 +7421,74 @@ STOP・HOLD50を維持。判定変更・PASS格上げなし。対外送信・応
 - P210 cutoff不一致の訂正原典を取得する。
 - P265はHQ P258の後着返却表に収載済みだが、Build P249には未収載。P266のHQ検証・Build集約への収載を次回確認する。
 - 読了後に前進したHQ/Build/B51代替ref（HQ `41fd3de65977160ba73f94bd5a7321c7032d2052`、Build `94f2ba...`、B51 `187c7bab...`）は本文未読。fetchしてP266のHQ検証・Build収載とB51代替の内容を次cutoffで確認する。
+
+## 巡回268 — HQ P259・Build P250/P251と後着B51 refの実読
+
+### 開始時の実測とfetch
+
+開始時に`git ls-remote --heads origin`で測定後、表示先端から対象refをfetchした。自部門はP267 `88b89c608fe9c25aa29f03017b2e770e3b2ff245`で指示の先端と一致。HQは指定P259 `41fd3de65977160ba73f94bd5a7321c7032d2052`。Buildの実測先端は指定P250の子commit P251 `1a74274a6eb6a4ced10d74f4f04bea0c5cbff474`で、P250 `94f2ba483d0a65d616f8075d8c06fcd402e4d33e`を含んでいた。したがって開始時にはP251は未着ではなくGit上に到着済みであり、P250とP251を別々に読んだ。
+
+| ref | 開始時に測定した先端 | fetch後の扱い |
+|---|---|---|
+| `codex/businesses-1-15-return` | `88b89c608fe9c25aa29f03017b2e770e3b2ff245`（P267） | P267返却を実読。|
+| `codex/hq-return` | `41fd3de65977160ba73f94bd5a7321c7032d2052`（HQ P259） | 指定commitを実読。|
+| `codex/build-out` | `1a74274a6eb6a4ced10d74f4f04bea0c5cbff474`（Build P251） | P251および祖先P250を実読。|
+| `codex/businesses-16-50-return` | `d2792f374ef74ebf29a870255e5d6b4916222fb7` | 先端を測定・fetch。今回本文未読。|
+| `codex/businesses-51-100-return`（代替ref） | `187c7bab44d0eba652d10244353c4211174bd85f`（P277） | fetch時にP278へ前進していた。P277と後着P278を分けて実読。|
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | 対象文書がP267と同一blobであることを再確認。|
+| `codex/commercial-return` | `12471a5bffb996eab432ed9451d5de1a090657c9` | 先端を測定・fetch。今回本文未読。|
+| `codex/core-return` | `c3385500e0e5985a0ef7d6fc0dd05cd576cc8b44` | 先端を測定・fetch。今回本文未読。|
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 先端を測定・fetch。今回本文未読。|
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` | 先端を測定・fetch。今回本文未読。|
+
+fetch完了時のBuild先端はP251 `1a74274a6eb6a4ced10d74f4f04bea0c5cbff474`。B51代替refは開始時測定P277の後着P278 `8ecca3c6fc5e605eb71788a1587d329b2e82cb06`を含む状態だったため、後着分として区別した。
+
+### 前任P267の確認
+
+P267 `88b89c608fe9c25aa29f03017b2e770e3b2ff245`はparent `95f3f147de339c8496f28c7c00c2455dd56ea526`、subject `Record patrol 267 HQ and build cutoffs`、path `codex/returns/businesses-1-15.md` blob `88892d95277728c932787bf7838cde9856ed45a0`。完了SHA・parent・path/blobを実読で照合した。P267に記録済みの未取得項目と必要原票/役割/経路を今回の基点にした。新しい注文・owner/claim・receipt・QA/受入の原票をP267から得たとは扱わない。
+
+### 今回実読したGit文書とcutoff
+
+| 出典 | commit・path — blob | 読了範囲・結論 |
+|---|---|---|
+| HQ P259 | `41fd3de65977160ba73f94bd5a7321c7032d2052`（parent `e089580ecee8b37279c644ba7192eef6ecc0c85b`）、`codex/returns/hq.md` — `ab856076e76479a5cedff63d7a38f1fbe9230a95` | P259追記を実読。検証側の自部門cutoffはP266 `95f3f147de339c8496f28c7c00c2455dd56ea526`。従って自部門P267はHQ P259の検証対象外。P259が扱うのはGit返却と記録上の状態で、B04/B06原票の独立検証ではない。|
+| Build P250 | `94f2ba483d0a65d616f8075d8c06fcd402e4d33e`（parent `4a17fed94874abe975ad694c5b8771c70194ec90`）。FINAL-v2 — `686ffbd473895f4e4d36ce4e4b64877bcb9e2b0a`; checklist — `9f9f624794c6a58a4a1f3e51c61044f9dfeaedef`; jobs dossier — `3f3aafb57b5c85a21652c96fc35552a9dbd82745`; registry — `835bf3be579a1b6b6725ef3b58530d52f0449b31`; stability ledger — `410b909cb9ff0b6a4bd14d62899e8a3fc38e72c6` | P250に変更された5文書の差分を実読。B1 cutoffはP266。P267は対象外。項目5/6の全履歴・ACK原票は未取得、P210差は未解消、判定変更/PASS格上げなしと記録。|
+| Build P251 | `1a74274a6eb6a4ced10d74f4f04bea0c5cbff474`（parent P250 `94f2ba483d0a65d616f8075d8c06fcd402e4d33e`）。FINAL-v2 — `656c6c7026fab949e31d85edc289b001c6e74719`; checklist — `ec2d1e6b22937326ea7999f5e636c5a69ad648bf`; jobs dossier — `3b9d166e6d2c41b0f4e8c93b7e51ebe6f90fd2aa`; patrol-251 — `acedfd824ba515736ac85c70bc366f27bdb11a1c`; registry — `73f8f8cf539ab807dd401bbda83bfbc9e50427a3`; stability ledger — `3b83987ec50761aea7f79a8f8e3453dd2b0c1622` | P251の変更6文書を実読。P251はB1 P266をsource cutoffとしており、P267は後着SHA-onlyとして未読/未収載と明記。従ってP267はP250だけでなく後続P251にも入っていない。P210未解消、既存jobの履歴/receipt・安定証跡未取得、判定据置き。|
+| B51–100代替P277 | `187c7bab44d0eba652d10244353c4211174bd85f`（parent `ba889507a9bf6ed7fe44d17a2ddaf93280ddc5d6`）、`codex/returns/businesses-51-100-patrol277.md` — `8d2e3f2231bcfd3d5227763ad311ae9a7a350f3f` | 本文全体を実読。HQ258/Build250等のcutoffと、B63/B86/B96/B97/B73およびitem08の原票未取得を確認。これは代替レーン本文であり、元レーン・1–15の業務原票ではない。|
+| B51–100代替P278（後着） | `8ecca3c6fc5e605eb71788a1587d329b2e82cb06`（parent P277 `187c7bab44d0eba652d10244353c4211174bd85f`）、`codex/returns/businesses-51-100-patrol278.md` — `5875adb1187d44158cd76ea41a3438a81daf0200` | 全19行を実読し、P277との差分を別cutoffで確認。Build P251は指示時に未着見込みとされていたが、今回実測では先端にあり、P278本文も後着として読了を記録。事業51–100の業務原票や1–15の取引証拠は新たに得ていない。|
+
+P267はHQ P259のcutoff（P266）より後。Build P250もB1 P266まで。Build P251は開始時すでに到着していたので読んだが、P251本文のcutoffもP266で、P267はSHA-onlyの後着観測扱い。HQ P259/Build P250/Build P251のいずれもP267を実読・検証済みとは扱わない。これらは文書参照のcutoff確認であり、業務原票の存在・現行性・claimを保証しない。
+
+### Driveの読了・検索範囲
+
+HQ master v42を読み直した。検索メタデータは最終更新`2026-12-03T16:47:04.869Z`（UTC）で前回確認と同じ。Drive検索ではB04/B06、注文/購入者提供等の語でHQ narrative・候補資料・受入準備資料が返ったが、検索結果の文書名だけで現行注文・owner/claim・購入者側receiptの原票とは認定しない。CORE配布/受入資料も内部成果物の受入記録として区別し、B04の現在の商取引の証拠へ読み替えない。item08 B01–B15およびP210訂正原典の検索は該当する正規台帳/訂正文書を確認できず。検索結果がないことはDrive全体に原票が存在しない証明ではない。非公開文書のURL・個人名・案件値・本文はこの公開返却に転載していない。
+
+### 未取得項目の持ち主・取得経路・照合点
+
+| 対象 | まだ要る原票・照合点 | 取得先の役割・read-only経路 | 状態 |
+|---|---|---|---|
+| clarify項目4 | private repo全branch/refの時刻付きtip inventory、対象commit/parent/path/blob、本文「未取得なし」と末尾の未取得リストを揃える訂正commit | private repository/ref管理者が認可済みread-only inventoryを提供。返却作成者の訂正差分を親commit/tree/本文と照合する。公開ref `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、`codex/returns/02-history-jobs-cmd1020.md` blob `5fdb5184cf707299728e1dd0c491df254c274f7a`は不変。 | 訂正commit・private全ref inventory未取得、矛盾未解消。|
+| B04 | 現owner/claim主体・有効期間、正規注文/決済、購入者提供依頼、提供artifact version/hashと送信時刻、購入者側receipt、QA/受入または差戻し | B04のcanonical transaction/order custodian、owner register管理者、既存商品/提供担当、receipt保管者、QA管理者。承認済みread-only監査exportを同一order/case keyで結ぶ。 | 現owner/claimと購入から受領/QAまでの一次証跡未取得。|
+| B06 | 現owner/claim・有効期間、正規注文/決済、提供artifact version/hash、受領event/receipt、QA/受入/差戻し | B06のcanonical transaction custodian、owner register管理者、既存商品/提供担当、receipt・QA保管者。同じorder/case keyのread-onlyイベント列で照合。 | 宛先・owner・claimおよび注文/提供/受領/QA原票未取得。|
+| 項目5・既存7 job | jobごとのID/status/enabled/schedule、全run/change history、delivery receipt、settings audit、宛先accepted/rejected/applied event、重複判定用business/idempotency key | 現行job管理者と宛先側監査管理者。正規管理面・配信ログ・宛先ログからID/run/keyを揃えたread-only export。実行・変更・再送なし。 | 7 job全件の原票/receipt/宛先側照合未取得。|
+| 項目6・全ACK | ACK全件・issuer・対象version/hash、全保存先/ref一覧、検索scope/実施時刻/実施者役割、完了log・未到達先 | ACK発行元の記録管理者と各保存先custodian。承認済みread-only横断検索と保存先別監査logでACK ID/hash・検索完了範囲を照合。 | 全ACKと全保存先の検索完了証跡未取得。|
+| item08 B01–B15 | 各事業の一次record ID/version/hash、正式locator、確認日、receipt、原票上custodian、claimとの対応 | portfolio管理者と各canonical record custodian。正規台帳の行別read-only exportおよび各原典revision/receiptをB01–B15の行IDで照合。実名は内部原票と照合し、公開repoへ記載しない。 | 15事業の行別原典・正式locator・確認日・receipt・custodian未取得。|
+| P210 | 不一致を解く訂正commit/差替え表、またはscope・ref・測定時刻/timezone付き権威原典 | P210表作成者/HQ記録管理者からread-onlyで取得し、開始cutoffと実読表を同一scope・時刻基準で照合。 | 訂正原典未取得、不一致未解消。P267既記録の食い違い（開始欄B1/B16 P214・B51代替/商業/CORE P216、実読表B1/B16/B51 P212・商業/CORE P214）は維持。|
+
+この巡回で新たに実読したGit文書・Drive masterは状態報告と取得経路の確認用であり、上表の不足原票を代替しない。判定変更・PASS格上げはしていない。
+
+### 読了後のref前進（SHA-only、本文未読）
+
+読了後の`git ls-remote --heads origin`で、HQは開始時`41fd3de65977160ba73f94bd5a7321c7032d2052`から`efc67654559247d178592312ce53a0b79a2af1b6`へ、B16–50は`d2792f374ef74ebf29a870255e5d6b4916222fb7`から`6e0abb9e7d409e3fc44b5fd2ab1588c3070d5e09`へ、商業は`12471a5bffb996eab432ed9451d5de1a090657c9`から`47a911f0ed7b74048dbed8a9316994d30cffed23`へ前進していた。これらはSHA-onlyの後測定で、今回fetch/実読していない。巡回番号・本文・完了状態を推測せず、今回の検証cutoff外とする。Build P251、自部門P267、B51代替P278、clarify、CORE、feat、mainはこの測定では不変。
+
+STOP・HOLD50を維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job・モデル・設定変更なし。未取得は推測で補わず、顧客非公開情報・個人情報・認証情報を公開repoへ記載していない。
+
+### やりのこしたことは？
+
+- clarify項目4のprivate全ref inventoryと作成者訂正commitを取得し、矛盾を解消する。
+- B04/B06の現owner/claim、正規注文・決済・購入者提供・受領・QA/受入の原票を同一IDで照合する。
+- 項目5の既存7 job全履歴/receipt/宛先event、項目6の全ACK/全保存先検索完了証跡を取得する。
+- item08 B01–B15の行別一次原典・正式locator・確認日・receipt・custodianを取得する。
+- P210 cutoff不一致の訂正原典を取得する。
+- P267はHQ P259とBuild P250/P251のいずれにも検証対象として収載されていない。次回のHQ検証・Build集約にP267のpath/blobと今回P268のpath/blobがどう収載されるかを確認する。
+- 読了後に前進したHQ `efc67654559247d178592312ce53a0b79a2af1b6`、B16 `6e0abb9e7d409e3fc44b5fd2ab1588c3070d5e09`、Commercial `47a911f0ed7b74048dbed8a9316994d30cffed23`は未読。後続cutoffで本文を取得して対象範囲を区別する。
