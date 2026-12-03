@@ -5046,3 +5046,116 @@ HQ P220はB16 P226 `7a5debcffe598c7208dff3f3335e9df5d69ddf45`のpath/blobを照�
 - HQ P220が読了したのはB16 P226の返却文書参照まで。B20/B35/B44/B41/B45の業務原票とnamed owner/claimは未取得。
 - Build P221は後着時にも未着・未読。Build P220 cutoff後の返却を含む後続集約は未確認。
 - P210訂正原典、Windows原票11群の原本/manifest/hash・run/snapshot対応、CMD1020発行/ACK/全保存先検索/解除決裁、既存7 jobの全履歴・receipt・settings audit・宛先event/重複照合、日付連続7日分のrun/receipt/設定証跡、商業tracker登録/ACL/assignment/公式照合event、clarify項目4訂正commitとprivate全branch inventoryは各custodianからのread-only取得待ち。詳細な持ち主役割・照合点は直前の「横断未取得項目」表に記載済みで、未取得のまま。
+
+## 巡回229 — HQ P222読了、Build P222未着、35事業・横断未取得一覧
+
+### 冒頭照合：巡回228完了本文と先端SHA
+
+本部提示の巡回228完了SHA `da2d73c7284bb05f6f28b4ad17b1c8d8d8c9976b` は、開始時の`git ls-remote --heads origin`で観測しfetchした`codex/businesses-16-50-return`先端と一致した。commit parentはP227 `ca40b3c0d4de030ad3e01e31cf129642306a8a62`、subject `Record patrol 228 HQ and build review`、対象pathは`codex/returns/businesses-16-50.md`、P228時点のblobは`6585f18ab5facc7cbe3186765b587fb318cc3f21`。P228完了本文を実読し、提示SHA・branch tip・path/blobの一致を確認した。18:41:48 JSTは本部提示の完了時刻として記録し、Gitログだけから画面上の完了時刻まで独立確認したとはしない。
+
+### 開始cutoffと実読範囲
+
+開始時に`git ls-remote --heads origin`で全headsを測定し、観測したheadsをfetchした。対象refは次のとおり。
+
+| 対象 | 開始時先端 | 判定 |
+|---|---|---|
+| `codex/businesses-16-50-return` | `da2d73c7284bb05f6f28b4ad17b1c8d8d8c9976b` | P228完了本文を実読、先端一致 |
+| `codex/hq-return` | `313af90412f69885bc8e728e042845a56b327b63` | HQ P222を実読 |
+| `codex/build-out` | `9b719394719a63dc1c17f0ad1769dddbd9865b70` | Build P220が先端。Build P221/P222は未着・未読 |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | checklistの参照tip |
+
+HQ P222 `313af90412f69885bc8e728e042845a56b327b63`（parent HQ P221 `97d54716165f2ca85532e4c149b8688e9432cd92`、subject `Record patrol 222 independent verification`）の`codex/returns/hq.md` blob `9e83e18bbbfe8eeee811a9449792bdd8c198c774`を実読した。HQ P222はB16 P228の返却path/blobをcutoff資料として取り上げる一方、業務原票・現行row/key・named owner/claimは取得済みとせず、P210不一致、Windows/CMD1020/job/receipt/7日安定、商業tracker、clarify訂正資料も未取得としている。これはHQ返却とGit参照の確認であり、事業原票の独立検証ではない。
+
+Buildの開始時refはP220のまま。P220以前の既読内容を新たなP222反映と混同しない。Build P221は本部指示のとおり今回の対象から除外し、Build P222も開始cutoffに存在しなかったため未着・未読として記録する。後着があれば別cutoffで追記する。
+
+### 35事業別：確認日・receipt・named custodianの照合台帳
+
+この表の「確認日」は原票の確認日であり、今回のGit/Drive検索日（2026-12-03）とは別である。Git返却、検索metadata、固定snapshot、試験記録は現行原票receiptの代替にしない。全件について公開repoには顧客名・案件値・私的source locator・認証情報を転載していない。
+
+各固定snapshot rowの内容と分類は前回までに読んだ2026-11-27 snapshot（P228の既読表では2026-12-02確認）を参照した。今回2026-12-03に同private snapshot自体を再fetchしたとは記録しない。P229で行ったのは返却文書・HQ P222・Drive検索metadataの確認で、35件の現行原票・receipt・実名custodianの確認ではない。
+
+| 事業 | 最後に到達できた進捗と識別子 | 現行原票・原票確認日・receipt | 実名custodian | 未取得原票と次の取得経路 |
+|---|---|---|---|---|
+| B16 | 固定snapshot `BUSINESS_FLOW_101_v1.csv` row 17（2026-11-27）。Research-only分類。個別現行更新なし。 | 未取得。今回の検索日は2026-12-03だが、原票確認日・receipt IDはない。 | 未取得。現owner/claim台帳の管理者と個別記録者の役割のみ。 | 正規owner/claim台帳管理者からnamed holderと現行記録locatorをread-onlyで受け、同一IDの最新進捗・確認日・根拠・次action・receiptを照合。 |
+| B17 | 同CSV row 18（2026-11-27）。Research-only、個別現行更新なし。 | 未取得。原票確認日・receiptなし。 | 未取得。役割経路のみ。 | B16と同じ手順でB17固有の現在記録・更新日・receiptを取得。 |
+| B18 | 同CSV row 19（2026-11-27）。Research-only、個別現行更新なし。 | 未取得。原票確認日・receiptなし。 | 未取得。役割経路のみ。 | B18固有の正規台帳・owner/claim・更新証跡をread-only取得し同一ID照合。 |
+| B19 | 同CSV row 20（2026-11-27）。Research-only、個別現行更新なし。 | 未取得。原票確認日・receiptなし。 | 未取得。役割経路のみ。 | B19固有の正規台帳・owner/claim・更新証跡をread-only取得し同一ID照合。 |
+| B20 | 同CSV row 21に加えDrive v79/v87、HQ v42への参照と匿名・非本番v76 QA資料。v76は本番writer証拠ではない。HQ v42は2026-12-03 18:50 JST時点のDrive metadata検索候補だが、個別本番recordの確認とはしていない。 | 現行production row/key、append audit、write receiptは未取得。原票確認日なし。 | 未取得。production sheet custodian、writer/API custodian、監査記録管理者、owner/claim台帳管理者の役割のみ。 | 権限ある各custodianから現行row/key・本番writer/API/権限・run/actor・変更前後・時刻・監査event・receipt、現owner/claimをprivate read-only経路で取得し、同一keyで突合。 |
+| B21 | 同CSV row 22（2026-11-27）。Research-only、個別現行更新なし。 | 未取得。原票確認日・receiptなし。 | 未取得。役割経路のみ。 | B21の正規owner/claim台帳管理者からnamed holderと現在の正規記録・更新・receiptをread-only取得。 |
+| B22 | 同CSV row 23（2026-11-27）。Research-only、個別現行更新なし。 | 未取得。原票確認日・receiptなし。 | 未取得。役割経路のみ。 | B22固有の正規記録・owner/claim・日付付き更新・receiptを取得しIDで突合。 |
+| B23 | 同CSV row 24（2026-11-27）。Research-only、個別現行更新なし。 | 未取得。原票確認日・receiptなし。 | 未取得。役割経路のみ。 | B23固有の正規記録・owner/claim・日付付き更新・receiptを取得しIDで突合。 |
+| B24 | 同CSV row 25（2026-11-27）。Research-only、個別現行更新なし。 | 未取得。原票確認日・receiptなし。 | 未取得。役割経路のみ。 | B24固有の正規記録・owner/claim・日付付き更新・receiptを取得しIDで突合。 |
+| B25 | 同CSV row 26（2026-11-27）。Research-only、個別現行更新なし。 | 未取得。原票確認日・receiptなし。 | 未取得。役割経路のみ。 | B25固有の正規記録・owner/claim・日付付き更新・receiptを取得しIDで突合。 |
+| B26 | 同CSV row 27（2026-11-27）。Research-only、個別現行更新なし。 | 未取得。原票確認日・receiptなし。 | 未取得。役割経路のみ。 | B26固有の正規記録・owner/claim・日付付き更新・receiptを取得しIDで突合。 |
+| B27 | 同CSV row 28（2026-11-27）。Research-only、個別現行更新なし。 | 未取得。原票確認日・receiptなし。 | 未取得。役割経路のみ。 | B27固有の正規記録・owner/claim・日付付き更新・receiptを取得しIDで突合。 |
+| B28 | 同CSV row 29（2026-11-27）。Research-only、個別現行更新なし。 | 未取得。原票確認日・receiptなし。 | 未取得。役割経路のみ。 | B28固有の正規記録・owner/claim・日付付き更新・receiptを取得しIDで突合。 |
+| B29 | 同CSV row 30（2026-11-27）。Research-only、個別現行更新なし。 | 未取得。原票確認日・receiptなし。 | 未取得。役割経路のみ。 | B29固有の正規記録・owner/claim・日付付き更新・receiptを取得しIDで突合。 |
+| B30 | 同CSV row 31（2026-11-27）。Research-only、個別現行更新なし。 | 未取得。原票確認日・receiptなし。 | 未取得。役割経路のみ。 | B30固有の正規記録・owner/claim・日付付き更新・receiptを取得しIDで突合。 |
+| B31 | 同CSV row 32（2026-11-27）。Research-only、個別現行更新なし。 | 未取得。原票確認日・receiptなし。 | 未取得。役割経路のみ。 | B31固有の正規記録・owner/claim・日付付き更新・receiptを取得しIDで突合。 |
+| B32 | 同CSV row 33（2026-11-27）。Research-only、個別現行更新なし。 | 未取得。原票確認日・receiptなし。 | 未取得。役割経路のみ。 | B32固有の正規記録・owner/claim・日付付き更新・receiptを取得しIDで突合。 |
+| B33 | 同CSV row 34（2026-11-27）。Research-only、個別現行更新なし。 | 未取得。原票確認日・receiptなし。 | 未取得。役割経路のみ。 | B33固有の正規記録・owner/claim・日付付き更新・receiptを取得しIDで突合。 |
+| B34 | 同CSV row 35（2026-11-27）。Research-only、個別現行更新なし。 | 未取得。原票確認日・receiptなし。 | 未取得。役割経路のみ。 | B34固有の正規記録・owner/claim・日付付き更新・receiptを取得しIDで突合。 |
+| B35 | 同CSV row 36はresearch/common-report candidate。旧grouped 35/44資料とv87は現行I/O/claimを確定しない。 | 現行受付request/response、target/output、receipt、row/key未取得。原票確認日なし。 | 未取得。受付system custodian、source record keeper、owner/claim台帳管理者の役割のみ。 | 受付管理者と現ownerから許可された入力・出力先、受付/返却記録、receipt ID/時刻、current row/key、claim、決定/通知記録をprivate read-only取得しrequest IDで結合。 |
+| B36 | 同CSV row 37（2026-11-27）。Research-only、個別現行更新なし。 | 未取得。原票確認日・receiptなし。 | 未取得。役割経路のみ。 | B36固有の正規記録・owner/claim・日付付き更新・receiptをread-only取得。 |
+| B37 | 同CSV row 38（2026-11-27）。Research-only、個別現行更新なし。 | 未取得。原票確認日・receiptなし。 | 未取得。役割経路のみ。 | B37固有の正規記録・owner/claim・日付付き更新・receiptをread-only取得。 |
+| B38 | 同CSV row 39（2026-11-27）。Research-only、個別現行更新なし。 | 未取得。原票確認日・receiptなし。 | 未取得。役割経路のみ。 | B38固有の正規記録・owner/claim・日付付き更新・receiptをread-only取得。 |
+| B39 | 同CSV row 40（2026-11-27）。Research-only、個別現行更新なし。 | 未取得。原票確認日・receiptなし。 | 未取得。役割経路のみ。 | B39固有の正規記録・owner/claim・日付付き更新・receiptをread-only取得。 |
+| B40 | 同CSV row 41（2026-11-27）。Research-only、個別現行更新なし。 | 未取得。原票確認日・receiptなし。 | 未取得。役割経路のみ。 | B40固有の正規記録・owner/claim・日付付き更新・receiptをread-only取得。 |
+| B41 | 同CSV row 42、2026-11-26 research note。これは現行状態の根拠ではない。終了/脱落/継続は未判定。 | 現行decision, notice/receipt, transfer/acceptance, current row/key未取得。原票確認日なし。 | 未取得。決裁記録、通知receipt、移管元/先、owner/claim台帳のcustodian役割のみ。 | 各custodianから日付・決定者・decision ID・送達receipt・移管元/先と受領時刻・現owner/claimをread-only取得し、同一business keyの時系列で照合。 |
+| B42 | 同CSV row 43（2026-11-27）。Research-only、個別現行更新なし。 | 未取得。原票確認日・receiptなし。 | 未取得。役割経路のみ。 | B42固有の正規記録・owner/claim・日付付き更新・receiptをread-only取得。 |
+| B43 | 同CSV row 44はsynthetic ledger preview。実事業の収益・現在進捗とは区別する。 | 実取引/製品の正規記録・current row/key・receipt未取得。原票確認日なし。 | 未取得。正規ledger ownerおよびclaim台帳管理者の役割のみ。 | 実データの正規ledgerとowner/claimをcustodianからread-only取得し、synthetic previewと分離して同一ID照合。 |
+| B44 | 同CSV row 45および歴史的grouped 35/44資料。現行受付I/O/claimを確定しない。 | 現行request/response、入力・出力・返却先、receipt、row/key未取得。原票確認日なし。 | 未取得。受付system custodian、source record keeper、owner/claim台帳管理者の役割のみ。 | B35と同じ項目をB44固有に取得し、request ID・同一keyで受付から反映までをread-only照合。 |
+| B45 | 同CSV row 46、2026-11-26 research note。現行状態の根拠ではない。終了/脱落/継続は未判定。 | 現行decision, notice/receipt, transfer/acceptance, current row/key未取得。原票確認日なし。 | 未取得。決裁記録、通知receipt、移管元/先、owner/claim台帳のcustodian役割のみ。 | B41と同じ証跡をB45固有に取得し、business key・decision ID・送達receipt・移管受領を照合。 |
+| B46 | 同CSV row 47（2026-11-27）。Research-only、個別現行更新なし。 | 未取得。原票確認日・receiptなし。 | 未取得。役割経路のみ。 | B46固有の正規記録・owner/claim・日付付き更新・receiptをread-only取得。 |
+| B47 | 同CSV row 48（2026-11-27）。Research-only、個別現行更新なし。 | 未取得。原票確認日・receiptなし。 | 未取得。役割経路のみ。 | B47固有の正規記録・owner/claim・日付付き更新・receiptをread-only取得。 |
+| B48 | 同CSV row 49（2026-11-27）。Research-only、個別現行更新なし。 | 未取得。原票確認日・receiptなし。 | 未取得。役割経路のみ。 | B48固有の正規記録・owner/claim・日付付き更新・receiptをread-only取得。 |
+| B49 | 同CSV row 50（2026-11-27）。Research-only、個別現行更新なし。 | 未取得。原票確認日・receiptなし。 | 未取得。役割経路のみ。 | B49固有の正規記録・owner/claim・日付付き更新・receiptをread-only取得。 |
+| B50 | 同CSV row 51（2026-11-27）。Research-only、個別現行更新なし。 | 未取得。原票確認日・receiptなし。 | 未取得。役割経路のみ。 | B50固有の正規記録・owner/claim・日付付き更新・receiptをread-only取得。 |
+
+通常30件は同一templateの繰り返しだが、各IDの照合対象は別々に維持する。Driveのmetadata検索で候補文書が返ること、または検索結果がないことは、当該事業原票の存在・不存在を証明しない。実名custodian・原票確認日・receiptが未取得のままの全35件は、最新進捗・確認日・原典・次actionを完全に確定しておらず、checklist item 08は現行featの`Not retrieved`を維持する。
+
+### 指示対象の横断未取得原典と責任経路
+
+| 対象 | 要る原典・識別項目 | 持ち主（実名は未取得）と取得経路 | 2026-12-03時点 |
+|---|---|---|---|
+| P210 cutoff表 | P210原表と訂正commit（path/blob/parent/cutoff時刻/ref SHA）または同じ時刻のrefを示す独立Git/audit record。 | P210作成者とHQ記録custodianから訂正前後と時点記録をprivate read-only取得し、各SHAがその時点で存在した証拠と表を照合。 | 訂正原典未取得、二表の不一致は未解消。 |
+| 過去2週間の更新作業の実行証跡 | 各作業の実行者/claim、対象key、開始・終了日時、source/target、変更前後またはhash、run/decision ID、結果とreceipt。 | 各業務の実行ownerとsource-system audit custodianから、2026-11-19〜12-03の原run履歴・監査履歴・receiptをread-only取得し、対象keyごとに結合。 | 返却branchは2026-12-01〜12-03に124 commitを記録しているが、Git履歴は公開返却文書の編集記録であり、2026-11-19〜11-30を含む業務実行や各事業原票の更新を証明しない。今回のDrive metadata検索で見えた集約文書の更新日時も運用実行証跡ではない。14日分の業務run/audit/receiptは未取得。 |
+| clarify項目4とprivate branch inventory | 全private branch/ref/tip一覧、対象handoff tipの記録、項目4の訂正文書・出典commit。 | private repo custodianからref一覧をread-only取得し、訂正作成者から訂正文書と出典を受領。tip・本文・SHAの対応を別々に照合。 | inventory・訂正根拠未取得。返却内の「未取得なし」と全branch inventory要求の不整合は未解消。 |
+| B04 | 正規の現行商品/投稿/注文source、現owner/claim、receiptを結び付ける安定ID、最新の公開/購入状態と確認日時。 | 現owner/claim台帳管理者と正規媒体/注文record custodianからstatus-onlyでread-only取得し、注文IDと投稿/receiptを結合。 | Git/Drive集約記録は業務原票ではない。今回、現行claimと新規の正規購入・公開receiptを確認していない。 |
+| B06 | 正規入口・現行商品/注文/提供record、owner/claim、request/recipient receiptと最新確認日時。 | 現行業務ownerおよび媒体/取引/受領system custodianからread-only取得し、同一注文/業務keyで入口から受領まで照合。 | current canonical source/claim/receiptの本巡回新証拠なし。 |
+| acceptance item 05 | Drive既知source全文・添付・version/revision履歴と、35事業全件の行単位差分/出典。 | Drive各source custodianとcontent collation担当からread-onlyで対象revision本文・添付manifestを受け、snapshotと同一行/IDごとに突合。 | checklistは`Difference found`。版metadata/aggregate文書だけでは行単位の全35件照合にならず、未完了。 |
+| acceptance item 06 | 44 GOAL/89 WBSの現行全ID、進捗、日時、根拠、owner/claim、次actionと、関連記録。 | HQ goal/WBS registry custodianおよび各事業記録ownerからread-onlyで現行registryと紐づく一次recordを取得。 | checklistは`Not retrieved`。全44/89の原票対照・実名担当は未取得。 |
+| NEXT_ACTIONS #5 / acceptance item 13 | 商業system-of-record/trackerの登録識別子・view/schema/version・ACL・期間付きassignment/claim履歴・公式照合日fieldと監査event。 | tracker/ACL/assignment管理者と公式照合log custodianからstatus-onlyでread-only取得し、照合日・担当・scopeを照合。 | 正規tracker・実担当claim・公式最新照合日原票未取得。ファイルmetadataの更新日で代用しない。 |
+| NEXT_ACTIONS #6 / acceptance item 18 | 各部門が実行したisolated round-tripの入力・出力・run ID、取得時刻、hash、再取得・recovery結果。 | 各部門の実行ownerと保管先custodianから承認済みprivate経路で原本/manifestを取得し、各段階のhashを照合。 | 返却やファイル索引は全実行環境の回収・再取得証明ではない。16–50の独立実行原票も未取得。 |
+| acceptance item 08（16–50） | 35 IDそれぞれの最新進捗、原票確認日、canonical source locator/version、次action、owner/claim、receipt（該当時）。 | 35件それぞれのnamed business ownerと正規記録custodianをowner/claim台帳から特定し、同一keyのrecordをprivate read-only取得。 | 全35件の現行記録は揃わず、`Not retrieved`を維持。 |
+
+### 境界
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。本番書込みなし。判定変更・PASS格上げなし。未取得を推測で補わない。モデル/設定・ChatGPT定期jobの変更・新規作成・再有効化なし。未着Build P221/P222は未読のまま区別した。顧客・個人・案件値・認証情報およびprivate Drive locatorは返却へ記載していない。
+
+### やりのこしたことは？
+
+- 全35事業のcurrent row/key・最新進捗・原票確認日・receipt・実名custodian。特別5件はB20本番writer/append監査、B35/B44受付I/O/receipt、B41/B45のdecision/notice/transfer原票と状態判定も未取得。
+- P210 cutoff表の訂正原典、2026-11-19〜12-03の業務更新run/audit/receipt、clarify項目4の訂正・private branch inventory、B04/B06の現行正規原票・owner/claim/receipt。
+- checklist item 05のDrive本文・添付・行単位diff、item 06の全44 GOAL/89 WBS原票、item 08全35件の最新record、NEXT_ACTIONS #5の正規tracker/公式照合日、#6の独立round-trip証跡。
+- Build P221/P222は開始時未着・未読。HQ P222は返却/Git参照の確認であり、業務原票を独立検証したものではない。
+
+### 作業中後着cutoff：Build P222（P220集約の後着）
+
+追記中の再測定でBuildがP220 `9b719394719a63dc1c17f0ad1769dddbd9865b70`からP222 `36d1bb0b5bad84760a41c2393828510a3de2b963`へ進んだことを観測し、fetch後にP222を実読した。parentはP220、subjectは`Aggregate patrol 222 HQ and department returns`、commit時刻は2026-12-03 19:02:24 JST。P221はこの履歴に含まれず、今回の範囲にも含めない。
+
+| P222で読んだpath | blob SHA | 確認したcutoffと未取得留保 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `643b1f5806684ef45a1c828741b44d5810a9efc8` | P222集約表と後着欄を実読。B16 P228返却文書を参照するが、特別5件の現行業務原票・named owner/claimは未取得。item 08 `Not retrieved`、P210不一致は訂正原典なしで未解消。 |
+| `codex/returns/build-out/checklist-proposal.md` | `2375c8c9dcd2bc27d12dbc14b6912c4ed0c694b5` | 20項目の本体同期・判定欄を確認。item 08は`Not retrieved`。文書/返却の照合は業務原票ではなく、今回判定を変更しない。 |
+| `codex/returns/build-out/jobs-dossier.md` | `98acb699690eef36320f64694bf60bbbe9c8e9bc` | P222の既存job metadata peek追記を確認。receipt・recipient側結果・設定audit・独立重複照合は未取得。 |
+| `codex/sessions/registry.md` | `db102ac954bec801ce8f5cefa718ab321f325507` | P222の対象ref/cutoff登録を確認。部門返却の文書参照で、受入や原票取得ではない。 |
+| `operations/stability-ledger.md` | `1023aaaf86af02c845fe52e5c6ec9d0876cf27a4` | 同日read-only job peek、delivery unknown、7日連続安定未証明の追記を確認。 |
+
+Build P222は今回の開始cutoffより後着のため、上記は別cutoffでの追記である。後着内容も35件のcurrent row/key・原票確認日・receipt・実名custodianを取得したものではない。後着ref測定でHQ P223 `c08f9107cb99b940c1612cdcc816f89c48390f39`も観測したが、今回の指定対象は完了済みHQ P222であるため、P223本文は未読・未反映として区別する。
+
+### やりのこしたことは？（後着cutoff後）
+
+- 全35事業の現行原票、原票確認日、receipt、実名custodianと、特別5件の個別業務証跡。
+- P210訂正原典、14日分の業務実行ログ、clarify項目4/private branch inventory、B04/B06の現行record、acceptance item 05/06/08の原票、NEXT_ACTIONS #5/#6の原典。
+- HQ P223はrefのみ観測し本文未読。Build P221は未着・未読のまま。Build P222後着文書のcutoffは記録したが、独立した業務原票確認ではない。
