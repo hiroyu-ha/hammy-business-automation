@@ -831,3 +831,22 @@ HQ P181 `2e2945d1a56c5f7f75b8c6684fe9d8d5f9cedb0a` / blob `a1e75d49ea3b56f3c5600
 |`6b05900f418481918dd2d08bec65ef5a`|active/enabled|`6db57e5f-9670-832c-ad61-7aa79c24e9fc`・09:45 / 09:49:17 / 09:52:07|completed, failure=false / unknown|
 
 現時点6件active/enabled、1件finished/disabled。12/03に最新run表示があるのは6 ID。receipt・recipient側の適用/拒否結果、全run履歴、schedule/settings変更audit、payload/業務冪等キーと宛先ログによる重複独立照合は未取得。閉じるには7 ID別run history、delivery/receipt詳細、settings auditと宛先側receipt・適用/拒否・冪等キー監査記録が必要。新規作成・変更・再有効化・手動実行・再送なし。
+
+
+## 巡回188 — 既存7 IDのpeek（2026-12-03 10:07:55 JST）
+
+read-only `automations_peek`を既存IDごとに実行。周期・status・latest run/result metadataだけを記録。ジョブ本文・payloadは公開repoに複製しない。latest resultのIDは各行のrun IDと一致。全7件delivery=`unknown`であり、completed/failure=falseは受領や業務完了を示さない。
+
+| ID | enabled/status | 周期（設定表示の要約） | latest run ID | 予定 / 開始 / 完了（JST） | result |
+|---|---|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | enabled / active | 毎日09:00・15:00・21:00 | `e7892fc4-a278-8329-86b2-435a2a1562e3` | 09:00 / 08:59:49 / 09:04:35 | completed, failure=false; delivery unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | enabled / active | 毎時 | `22fec970-d2c4-8331-9dba-23b0c62c706a` | 09:09:49 / 09:13:22 / 09:16:48 | completed, failure=false; delivery unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | disabled / finished | 毎時、終了期限11/30 23:00 JST | `5159a553-8018-8332-a65a-06faa58a1a75` | 11/30 23:00 / 23:01:48 / 23:07:57 | completed, failure=false; delivery unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | enabled / active | 毎日09:30・15:30・21:30 | `e962b313-4790-8332-9d5d-b43afea1a225` | 09:30 / 09:30:32 / 09:35:10 | completed, failure=false; delivery unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | enabled / active | 毎日08:00 | `83e1c0da-3b30-8323-96d5-9457fea27f4b` | 08:00 / 07:59:31 / 08:04:05 | completed, failure=false; delivery unknown |
+| `6b05ba93e590819189c44d2e0b766710` | enabled / active | 毎日09:00・15:00・21:00 | `86438cd9-be54-8323-b25b-3d9f3372198d` | 09:00 / 08:58:01 / 09:00:23 | completed, failure=false; delivery unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | enabled / active | 毎時45分 | `6db57e5f-9670-832c-ad61-7aa79c24e9fc` | 09:45 / 09:49:17 / 09:52:07 | completed, failure=false; delivery unknown |
+
+このpeekは最新表示runのみ。全履歴、各run送信先/receipt、schedule/settings変更audit、宛先での適用/拒否は未取得。run IDとpayload/業務idempotency keyを結ぶ権威あるrecipient側活動/監査記録が未取得のため、独立した重複照合は不可能。閉じるには7 ID別の管理画面「実行履歴」run詳細・「配信/通知」receipt欄・「変更履歴」schedule監査、およびrecipient側の受領/適用ログと安定業務ID/idempotency keyの対応記録が必要。
+
+job作成・変更・再有効化・手動実行・再送なし。

@@ -2070,3 +2070,70 @@ HQ P183の文書検証は対象時点の返却参照に限られ、今回P186/P1
 |CORE|`491be4bfc623eca9d9c7999e3660f616a2a37a2d`|`9c50862307702c832a998705b428963dccf9b8a1`|
 
 次回の再測定後にfetchし、本文/path/blobを実読して照合する。HQ `839550e0…`、B1 `9d8193cc…`、build-out `8d650fb…`はこの測定では変化なし。
+
+
+## 巡回188集約（2026-12-03 JST）
+
+### cutoff・実読したGit返却
+
+開始時に対象refを`git ls-remote`で実測し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`後に比較しました。自branchは`codex/build-out@56d8a120918fd0e54a879606bbe0372f0982b53d`でした。指定された一部部門refは開始時点ですでに前進していたため、開始時の実測先端を正としました。下記は開始時に得たGit文書の実読で、部門タスク会話のACK確認ではありません。
+
+| 対象 | 実測tip / commit | 実読ファイルとblob | 確認できたこと・留保 |
+|---|---|---|---|
+| 経営HQ P183 | `839550e0e672ecb9af60de2b0b410b4f6e66e5b6` | `codex/returns/hq.md` `59f020c6ac349b28ab0cc3bc97c4804b3e9e3f31` | P183検証節を確認。文書参照の検証cutoffに含まれる各部門先端は原票の独立確認を意味しない。HQ P184は作業中と伝達され、開始時のbranch tipに新commitなし。P184本文は未着・未読。 |
+| 事業1–15 P188 | `f8b3345b5643467f1d9827d1004c302e7faf0f65` | `codex/returns/businesses-1-15.md` `0a0136100f7c0ceec68f1a29316244f046db0a87` | 依頼記載のP187 `fa04f575…`より開始時tipが前進。P188追記を実読。B04/B06の受付・owner/claim・注文から受領までの原票、7 job履歴/receipt/audit、CMD1020全ACKと全保存先検索は引き続き未取得。P188へのHQ独立検証は未確認。 |
+| 事業16–50 P188 | `6818a2ccfa692d65d1b2898b96466a04dd7f2f18` | `codex/returns/businesses-16-50.md` `81a293b6d268350bce201226c385143aa845e28d` | P188追記を実読。B20の現row/owner/claim・本番writer/append監査、B35/44の現claim・受付I/O/receipt、B41/45の状態判断・移管証跡は未取得。P188へのHQ独立検証は未確認。 |
+| 事業51–100 P188 | `26238bfbef10c599c2bb1cec0d2e1db1fff5de1c` | `codex/returns/businesses-51-100-patrol188.md` `5571015bca1b64a2e7f5f8501f4c5f9ca39bc656` | P188最小要旨を全文実読。B63/86/96/97/73と項目08全50件の一次原票、current owner/claim、QA/受入は未取得。HOLD50維持。P188へのHQ独立検証は未確認。 |
+| 商業実行 P190 | `6499b17e51452fed95f4cc877a2c51a372882efc` | `codex/returns/commercial-execution.md` `436acc4a5a373687a083f9ad0a20ede7398da90c`; `codex/returns/commercial-owner-handoff.md` `84563586478d4d3ea5b4dac862ceb0398abec49a`; `divisions/commercial-execution.md` `57dc1d2ba213a712bd6de5a87cdc1f671ca2c2ed` | 依頼記載P189より開始時tipが前進。P190の3文書を実読。正規tracker/custodian、適用期間つき実担当、公式最新照合日は未取得。照会文は下書きのみ・未送信。HQ P183の商業文書cutoffはP187、P190の独立検証ではない。 |
+| CORE P189（Git ref） | `9c50862307702c832a998705b428963dccf9b8a1` | `codex/returns/core.md` `f63c2bdbae638749a81a82b18ecaf01ab283ec39` | Git上のP189追記を実読。Windows原票11群は未取得、CMD1020はBLOCKED維持。別途伝達された「タスク画面で返却メッセージを読み込めず、未送信キューが残る」は会話/ACKとして未確認。Git commitの存在とタスク応答の到達を同一視しない。HQ P183 cutoff後の本文。 |
+
+このcutoff時点では、HQ P183が参照した返却、各部門tip、build-out P187の範囲を区別しています。HQの文書/Git参照検証を業務原票の独立確認に読み替えていません。作業中に開始時refからさらに前進したものがあれば、そのtipを未読の後着として別記し、この節の読了対象へ追加しません。
+
+### 既存7ジョブのID指定read-only再確認（10:07 JST）
+
+2026-12-03 01:07:55 UTC（10:07:55 JST）に、既存7 IDをそれぞれpeekしました。以下のschedule・run/resultはpeek表示値をJSTに換算した記録です。`completed / failure=false`は配信receipt、宛先受領、業務上の成功を意味しません。7件のdelivery statusはすべて`unknown`です。
+
+| Job ID | 状態・周期（peek表示） | 最新run（予定／開始／完了 JST） | 結果表示・delivery |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | enabled・毎日09/15/21時 | `e7892fc4-a278-8329-86b2-435a2a1562e3`（09:00／08:59:49／09:04:35） | completed, failure=false / unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | enabled・毎時 | `22fec970-d2c4-8331-9dba-23b0c62c706a`（09:09:49／09:13:22／09:16:48） | completed, failure=false / unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | disabled・終了済み（毎時、11/30 23時が最終表示） | `5159a553-8018-8332-a65a-06faa58a1a75`（11/30 23:00／23:01:48／23:07:57） | completed, failure=false / unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | enabled・毎日09:30/15:30/21:30 | `e962b313-4790-8332-9d5d-b43afea1a225`（09:30／09:30:32／09:35:10） | completed, failure=false / unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | enabled・毎日08時 | `83e1c0da-3b30-8323-96d5-9457fea27f4b`（08:00／07:59:31／08:04:05） | completed, failure=false / unknown |
+| `6b05ba93e590819189c44d2e0b766710` | enabled・毎日09/15/21時 | `86438cd9-be54-8323-b25b-3d9f3372198d`（09:00／08:58:01／09:00:23） | completed, failure=false / unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | enabled・毎時45分 | `6db57e5f-9670-832c-ad61-7aa79c24e9fc`（09:45／09:49:17／09:52:07） | completed, failure=false / unknown |
+
+この時点の表示は6件enabled、1件disabled/finished。run record内のlatest_result IDは各latest runと一致。受信・配信receipt、recipient適用/拒否記録、設定監査履歴、全run履歴はpeekから確認できていません。各宛先の業務ID/idempotency keyとrun/payloadを結ぶ独立ログもないため、重複の有無は未確認です。重複確認を閉じる情報源は、既存の各処理先にある権威ある監査/活動履歴（run ID、業務ID/idempotency key、適用時刻、重複/拒否結果が結合できるもの）です。
+
+### 未取得リスト（維持）
+
+| 項目 | いま確認できたこと | 未取得と閉じる情報源 |
+|---|---|---|
+| 現行claim・個別業務原票 | Git返却は取得経路・未取得状態を報告。現claim/一次記録そのものの取得なし。 | 各事業の権威あるcurrent owner/claim台帳と正規受付/出力/更新履歴を、担当custodianからread-onlyで取得。特にB04/B06、B20、B35/44、B41/45、B63/86/96/97/73。 |
+| Windows原票11群・CMD1020 | CORE Git本文は未取得を再記載。実機由来原票は今回取得なし。CMD1020 `BLOCKED`。 | 権限あるWindows運用者が回収キットを読み取り専用で実行し、各原票の取得時刻/runまたは周期/SHA-256つきmanifestと、CMD1020のissuer・全recipient・ACK/検索完了証跡を返却。 |
+| 7 jobのreceipt・設定監査 | 既存7 IDの状態/latest runは上記のとおり。receipt unknown。 | 各IDの管理画面にある配信詳細（宛先、時刻、status、receipt/message ID）、schedule/設定変更audit、recipientの受領/適用/拒否ログ。 |
+| 重複の独立照合 | latest-run peekだけでは比較不能。 | 各書込み先の権威監査記録でrun IDと安定業務ID/idempotency key、適用時刻、重複結果を突合。 |
+| 商業trackerの最新照合日 | P190も日付・正規tracker原票を提示していない。 | 正規tracker確定後、その日付fieldまたは公式照合logを閲覧できる担当者が、名前/所在/版・照合日だけをstatus-onlyで記録。案件値は持ち込まない。 |
+| clarify項目4の訂正commit | 今回の対象範囲で作成者訂正を確認していない。 | `codex/clarify-unknowns`の新tip、該当ファイル全文・差分・commit historyで矛盾が訂正された証跡。 |
+| 7日連続安定・後継HQ受入 | 今日の単日peekを記録。安定認定なし。後継HQ受入未確認。 | 今後の日別run/receipt/重複/復旧実測と後継HQ本人の受入記録。過去日後埋め・未来日先埋めなし。 |
+| HQ P184・CORE task応答 | HQ P184は開始時未着。CORE Git P189は存在するが画面メッセージの読み込み/送信状態は未確認。 | HQ P184のcommitと本文、COREタスク画面の送信済み返却・ACKを確認できる本部側実画面または追記記録。 |
+
+STOPとHOLD50は維持。チェックリスト判定変更・PASS格上げなし。jobの新規作成・変更・再有効化・手動実行・再送なし。対外送信・応募・投稿・納品なし。
+
+**やりのこしたことは？** 上表の未取得項目、HQ P184本文、COREタスクメッセージの到達確認、7日記録の継続が残っています。
+
+
+### cutoff後に観測した未読ref（2026-12-03 01:11:23–01:11:24 UTC）
+
+作業内容を書き終えた後の`git ls-remote`でHQとCOREが開始時tipから進んでいることを観測しました。後着分はfetch・実読せず、この巡回の本文集約には含めません。巡回番号や返却内容はSHAから推定しません。
+
+| branch | cutoff後観測tip | 扱い |
+|---|---|---|
+| `codex/hq-return` | `566a30775bfe88b5b0cc5da99e5d83687742ed0d` | 未fetch・未読。開始時のP184作業中との伝達と同一返却かは未確認。 |
+| `codex/core-return` | `07ab89080df30de81bd2722829ab90561c319146` | 未fetch・未読。タスク画面メッセージが未読/未送信queueとの伝達も解消確認なし。 |
+
+
+
+### 参照のみのDrive照会
+
+read-only検索で非公開Driveの資料候補を確認。`20261128_0345_HQ_MASTER_DELTA_v29_B04私的採用候補`（更新 `2026-12-03 08:03:24 JST`）、`20261128_1645_HQ_MASTER_DELTA_v42_E承認入力結合と取引受入`（version表示なし、更新 `2026-12-03 09:51:26 JST`）、`20261128_1705_COMMERCIAL_MASTER_INDEX_v35_選定期限追補`（更新 `2026-12-03 09:51:44 JST`）。HQ v42はテキストをread-onlyで確認したが、公開記録には非公開のclaim値・個人名・案件値を複製しない。Drive側の記載からも正規current claim/ownerの業務原票として独立確定できていないため、未取得状態を維持。v29/v35は候補文書のmetadata確認のみで本文取得扱いにしない。

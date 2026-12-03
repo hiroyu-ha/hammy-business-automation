@@ -856,3 +856,16 @@ HQ P181のGit文書検証を後着読了。新しいjob発火・run結果・rece
 - 復旧・設定変更: 全履歴/settings audit未取得のため未確認。ジョブ変更・新規作成・再有効化・手動実行・再送なし。
 
 当日実測の追記であり、過去日の後埋め・未来日の先埋めなし。7日連続は未充足で、安定とは認定しない。
+
+
+## 2026-12-03 JST — 巡回188の当日実測（10:07:55 JST）
+
+7件の既存IDをread-onlyで再確認した。観測時刻は`2026-12-03 01:07:55 UTC`。状態・周期・latest run/resultは`codex/returns/build-out/jobs-dossier.md`巡回188欄を参照。
+
+- 状態: 6件active/enabled、集中枠1件はfinished/disabled。
+- 当日最新run表示と結果metadata: 6件で12/03 runが表示され、各latest_result IDはrun IDと一致、completed/failure=false。disabledのjobの最新runは11/30。
+- receipt/結果の回収: 配信状態は7件ともunknown。recipient receipt・受領/適用/拒否は未確認。
+- 重複: payload/安定業務ID/idempotency keyと宛先側ログの独立突合はできておらず、未確認。
+- 復旧・設定監査: 全履歴と設定auditは取得しておらず、未確認。
+
+これは今日の一点観測のみ。7日連続の安定認定はしない。過去日の後埋め・未来日の先埋めなし。ジョブ変更・新規作成・再有効化・手動実行・再送なし。

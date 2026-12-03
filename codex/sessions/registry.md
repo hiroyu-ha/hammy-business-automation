@@ -1671,3 +1671,29 @@ HQ P183はGit文書上、今回の各先端より一世代前までのcutoff。�
 |B51–100|`4aeedcb3219ccf2b3d647a3e653e4f3edd5d53b2`|`3d5752470aeb96e0aec416fb59d0b73be820a7c5`|
 |commercial|`5083f0b90da5f8607477ad1a926182ad32488852`|`f1ce25296eb6b004e198381b5a9e606c4f450cd6`|
 |CORE|`491be4bfc623eca9d9c7999e3660f616a2a37a2d`|`9c50862307702c832a998705b428963dccf9b8a1`|
+
+
+## 巡回188 — 開始時実測tip・返却ファイル登録
+
+開始時のref測定でHQ P183、事業1–15 P188、事業16–50 P188、事業51–100 P188、商業P190、CORE P189を取得。指定されていたB1 P187、B51 P187、商業P189のrefから開始時点ですでに前進していたため実測tipを採用。以下のファイルをGit上で読了し、blobを登録した。これは各タスクの会話応答・ACKの観測ではない。
+
+| 部門 | branch / tip SHA | path — blob SHA | 状態と留保 |
+|---|---|---|---|
+| 経営HQ | `codex/hq-return` / `839550e0e672ecb9af60de2b0b410b4f6e66e5b6` | `codex/returns/hq.md` — `59f020c6ac349b28ab0cc3bc97c4804b3e9e3f31` | P183検証節を実読。P184は伝達上実行中で、開始時tipに未着・本文未読。P183は文書/Git参照範囲。 |
+| 事業1–15 | `codex/businesses-1-15-return` / `f8b3345b5643467f1d9827d1004c302e7faf0f65` | `codex/returns/businesses-1-15.md` — `0a0136100f7c0ceec68f1a29316244f046db0a87` | 指定P187 `fa04f575…`より前進。P188追記実読、HQ検証未確認。 |
+| 事業16–50 | `codex/businesses-16-50-return` / `6818a2ccfa692d65d1b2898b96466a04dd7f2f18` | `codex/returns/businesses-16-50.md` — `81a293b6d268350bce201226c385143aa845e28d` | P188追記実読、特別5件の原票は未取得、HQ検証未確認。 |
+| 事業51–100 | `codex/businesses-51-100-return` / `26238bfbef10c599c2bb1cec0d2e1db1fff5de1c` | `codex/returns/businesses-51-100-patrol188.md` — `5571015bca1b64a2e7f5f8501f4c5f9ca39bc656` | 指定P187 `3d575247…`より前進。P188最小要旨実読、HOLD50維持、HQ検証未確認。 |
+| 商業実行 | `codex/commercial-return` / `6499b17e51452fed95f4cc877a2c51a372882efc` | `codex/returns/commercial-execution.md` — `436acc4a5a373687a083f9ad0a20ede7398da90c`; `codex/returns/commercial-owner-handoff.md` — `84563586478d4d3ea5b4dac862ceb0398abec49a`; `divisions/commercial-execution.md` — `57dc1d2ba213a712bd6de5a87cdc1f671ca2c2ed` | 指定P189 `f1ce2529…`より前進。P190 3文書実読。tracker・実担当・最新照合日は未取得。 |
+| CORE | `codex/core-return` / `9c50862307702c832a998705b428963dccf9b8a1` | `codex/returns/core.md` — `f63c2bdbae638749a81a82b18ecaf01ab283ec39` | Git上のP189追記を実読。ただし別途伝達された画面メッセージ未読/未送信queueのため、タスク応答到達・ACKは未確認。Windows原票未取得、CMD1020 BLOCKED。 |
+
+ジョブpeek実測（2026-12-03 10:07:55 JST）を同日の安定台帳・jobs dossierへ記録した。6件active、1件finished/disabled。7件全てdelivery `unknown`。重複未確認。変更・新規作成・再有効化・手動実行・再送なし。チェックリスト提案はfeat先端`7c5bc3676093a65d7c60865734f8ca683a3f5dc5`に同期した判定を据置き、独自判定変更なし。
+
+
+### cutoff後に観測した未読ref（2026-12-03 01:11:23–01:11:24 UTC）
+
+作業内容を書き終えた後の`git ls-remote`でHQとCOREが開始時tipから進んでいることを観測しました。後着分はfetch・実読せず、この巡回の本文集約には含めません。巡回番号や返却内容はSHAから推定しません。
+
+| branch | cutoff後観測tip | 扱い |
+|---|---|---|
+| `codex/hq-return` | `566a30775bfe88b5b0cc5da99e5d83687742ed0d` | 未fetch・未読。開始時のP184作業中との伝達と同一返却かは未確認。 |
+| `codex/core-return` | `07ab89080df30de81bd2722829ab90561c319146` | 未fetch・未読。タスク画面メッセージが未読/未送信queueとの伝達も解消確認なし。 |
