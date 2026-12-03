@@ -7650,3 +7650,5 @@ HQ P262はBuild P252が記録した既存7 automationを03:00 JSTにread-onlyで
 HQ P262読了後のref測定ではBuild P252 `991396533b9cda9923f49de984002ba29cf52c60`、本部門P269 `1c506099e0493fe379a628503889d81831fcd6a7`、B16 P265 `dab82ddfb6c047cd21d16eb040fb314cb3846e72`、商業P269 `53236539f80e3ac1853c438e598de1abb4a5bbc2`は変化なし。B51通常branch `9040160dc8ac1eb0f5e363246f7fa6035beb3700`とCORE P273 `10f397c9dd220bc3745bed3c1df4b2ad1c113612`からの前進はSHA-onlyで確認したが、本文/path/blob未読のため今回cutoff外とする。
 
 したがって現在の確認済み範囲は「P269返却がHQ P262に収載・検証対象として記録されている。Build P252にはP269が含まれず、HQ P262もP210・業務原票等の未取得を維持」である。次のBuild集約でP269が対象に含まれるかは未確認。
+
+P270 push後の`git ls-remote --heads origin`では、本部門先端が本commit `22fe393b1e409a59a642783268378bbeb6da5c49`と一致することを確認した。同じ測定で商業refは既読P269 `53236539f80e3ac1853c438e598de1abb4a5bbc2`から`46a3141bf796a02df9ebbbddbab5a67749f5004e`へ前進していた。この商業SHAはpush後観測のため本文/path/blob未読・今回cutoff外であり、巡回番号・内容・完了状態を推測しない。Build P252・HQ P262・本部門P270・B16 P265は同測定で不変。
