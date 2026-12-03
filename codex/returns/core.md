@@ -4655,3 +4655,74 @@ STOP/HOLD50維持。既存の未送信キューには触れていない。対外
 ### 巡回233 push前再測定の後着cutoff
 
 push前の`git ls-remote`でもBuild P220 `9b719394719a63dc1c17f0ad1769dddbd9865b70`、HQ P218 `8be60f148decbf806b04a0eb511bbeafc1a068de`、CORE P232 `88e7fe7b1cab8bd31a3c86a16b464a89109c0e7c`のままで、HQ P219/Build P221は未着。B1は`2ad315016baa49348b8abdc3956904a8f55948b7`、B51代替は`fcbf3aec1a5aa58521ece92dfa0eb7ab94e8424c`へ進んでいたが、本文未読のSHA-only観測として留保し、内容は本返却へ収載しない。
+
+## 巡回234 — P233完了照合、HQ P219・構築P220実読、原票11群受入継続
+
+### 巡回233完了本文・先端SHAの一致確認
+
+本部報告の巡回233完了本文は「巡回233完了（`8b73a149bfd3979b86be10001a37dda2550ab059`、2026-12-03 18:16:59完了）」とする。前回CORE返却のcommit本文を実読すると、commit `8b73a149bfd3979b86be10001a37dda2550ab059`（parent `88e7fe7b1cab8bd31a3c86a16b464a89109c0e7c`、subject `Record patrol 233 HQ and build review`）であり、同commitの`codex/returns/core.md` blobは`fcbef0f9e1c0fd98ef0b8de511b24bdd15c81627`。巡回234開始時の`git ls-remote` CORE先端、fetch後HEAD、上記commit SHAは一致した。
+
+### 開始時実測・fetch cutoff
+
+作業開始時に`git ls-remote --heads origin`で全headsを再測定してfetchした。開始cutoffは次のとおり。
+
+| branch | 開始時SHA |
+|---|---|
+| `codex/build-out` | `9b719394719a63dc1c17f0ad1769dddbd9865b70` |
+| `codex/businesses-1-15-return` | `2ad315016baa49348b8abdc3956904a8f55948b7` |
+| `codex/businesses-16-50-return` | `7a5debcffe598c7208dff3f3335e9df5d69ddf45` |
+| `codex/businesses-51-100-return` | `fcbf3aec1a5aa58521ece92dfa0eb7ab94e8424c` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `codex/commercial-return` | `e38edc4b71d7927fd4b2289a49109f7beb69c40b` |
+| `codex/core-return` | `8b73a149bfd3979b86be10001a37dda2550ab059` |
+| `codex/hq-return` | `8be60f148decbf806b04a0eb511bbeafc1a068de` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+
+構築P220は開始cutoffに到着済みだったので実読した。HQ P219は開始cutoffのrefにはまだ無く、開始時点では未着だった。巡回作業中に後着したHQ P219は別cutoffとしてfetchし、下記の範囲を実読した。P232で既読のHQ P218・構築P219は重複確認を簡潔にし、今回の新規資料はP220と後着HQ P219に限定した。
+
+### 構築P220の実読範囲
+
+構築P220 commit `9b719394719a63dc1c17f0ad1769dddbd9865b70`（parent P219 `81c5c74dddddd3c7a41b3c6d49b8cda278f1e412`、subject `Aggregate patrol 220 HQ and department returns`）の変更文書5件を実読した。各path/blobは前節「巡回233」のP220実読表に記録したSHAと一致することを再確認した。
+
+P220のFINAL-v2は文書照合cutoffとP210 cutoff表の不一致未解消を記録し、checklistは02/19のみPASS、08をNot retrievedとして他の判定を維持する。jobs dossierは既存7 jobの過去時点metadata（latest run/result ID一致・completed、delivery unknown）のみで、run履歴全体、receipt、設定監査、宛先側受領証跡を含まない。stability ledgerにも同一暦日の観測しかなく、7日安定証明はない。したがって、P220の文書集約は実機原票の到着やCMD1020の解除根拠ではなく、判定変更の根拠にしない。P220のcutoffはHQ P218等であり、後着HQ P219はP220集約に含まれたとは扱わない。
+
+### HQ P219の後着・実読範囲
+
+HQ P219は開始後に`codex/hq-return`へ到着したため、開始cutoffとは分離して実読した。
+
+| item | 実測値 |
+|---|---|
+| commit | `37a057bcccbc52f1030ceafdf181b59b60d4c296` |
+| parent | `8be60f148decbf806b04a0eb511bbeafc1a068de`（HQ P218）|
+| subject / author | `Record patrol 219 independent verification` / LPアトリエハマ `<lpatorieham@gmail.com>` |
+| changed return path / blob | `codex/returns/hq.md` / `58d224af768e985bdee671392b0f671cf54b87d0` |
+| commit time | `2026-12-03T18:19:28+09:00` |
+
+本文はHQ P218の完了本文・先端と参照path/blobを確認し、P219開始cutoffがCORE P231（`232e49bdab31bc503f39c4189c0965133edf1be7`）までであることを示す。CORE P232/P233はそのcutoffより後でありHQ検証済みとは扱わない。文書・Git参照の照合であって、Windows原票やjob実機証跡の確認ではない。P210 cutoff表の不一致は訂正原典なしで未解消のまま。従ってHQ P219の到着は受入判定を変えず、CMD1020はBLOCKEDのままとする。
+
+### 原票11群の受入照合継続
+
+巡回233の群別表にある11群それぞれの必要原本、担当役割、権威source、承認済みprivate取得経路、欠落・不一致時の扱いを継続適用する。今回の開始cutoff/後着資料にも実機原票、private transfer receipt、原本bytes、独立再hash結果は含まれないため、11群すべて未取得のまま。役割記載は取得責任の種類であり、named custodian/current claim、source locator、アクセス許可を実証したものではない。
+
+群1はS01 current version・deployed manifestと列挙全fileのprivate original bytes、群2は元`stage0_runs.jsonl`と2自然cycleのID/UTC範囲、群3は同じcycleのSystem/Application native `.evtx`、群4はverify issues/collection JSON/event/Action原fileをそれぞれ要する。群5は同一failure runのqueue data・full traceback・当時のdeployed source bytes・schema、群6はreceiver verifier source/versionとCMD1020 issuer拒否execution log、群7はrev3 hash reportと許可済みoriginal bytesまたは独立検証可能なissuer attestationを要する。群8はCMD2342 bytes・issuer hash/body boundary根拠、群9はS01/queue/receiverのcurrent claimとeffective/update時刻、群10はFLEET snapshotとaggregate→実job/process mappingの権威source、群11は1 file/1 row package/per-file manifestとhash/size・取得時刻・run/cycle・execution ID・独立trust referenceを要する。各群の詳細な担当役割とprivate routeは直前の群別表に記録済みであり、実担当やlocatorは未確定のまま。
+
+各原本は取得者のUTC取得時刻とHQ受領UTCを分け、SHA-256/sizeをfile単位で再計算し、原本のrun/cycle・execution ID/timeへ結ぶ。archiveと内包fileは別hash。受領前に原本を正規化・再serializeしない。個人情報、認証情報、顧客/案件情報、private path、原票bytesは公開返却へ入れず、非機微な参照情報だけを記録する。未着・欠損・権限/source不明・hash/ID不一致は`not retrieved`/`unable to verify`/`received-unverified`で保持し、PASSへ格上げしない。
+
+### CMD1020、既存job、7日安定、P210
+
+CMD1020群6/7の原本・attestation・issuer拒否ログ、原典、全ACK/全保存先検索、解除権限者の判断原典は未取得。BLOCKED解除根拠はないためCMD1020 `BLOCKED`を維持する。既存7 jobの全期間run history、各run delivery receipt、settings/schedule audit、宛先側受領/適用/拒否・重複照合も未取得。P220のmetadataは過去の記載値でありcurrent live stateではない。7日連続安定は同一7 IDの各暦日について独立したrun/receipt/宛先・audit照合が必要で、今回の記録は証明に用いない。P210 cutoff表の訂正原典も未取得で、不一致未解消。
+
+STOP/HOLD50維持。既存未送信キューには触れていない。対外送信・応募・投稿・納品なし。jobの変更・新設・再有効化・実行・再送なし。モデル・設定変更なし。判定変更・PASS格上げなし。未取得は推測で補っていない。
+
+### やりのこしたことは？
+
+- Windows原票11群すべてのprivate受領と群別hash/時刻/ID/snapshot/mapping照合。各群のnamed custodian/current claim、権威source locator、アクセス・転送承認も未取得。
+- CMD1020群6/7の原票またはattestation・issuer refusal log、原典、全ACK/保存先検索、解除権限者の根拠記録。BLOCKEDを維持する。
+- 既存7 jobの全履歴・per-run receipt・設定監査・宛先側受領/適用/拒否・重複照合と独立した7日安定証跡。
+- P210 cutoff表の訂正原典、部門別のcurrent owner/claim・業務原票、B51元レーン、商業trackerの権威情報/照合日、clarify項目4訂正等の未取得資料。
+- HQ P219が検証したCORE範囲はP231まで。CORE P232/P233と本巡回追記はHQ検証対象外。構築P220の文書cutoffにも本巡回追記は含まれず、後続集約は別途照合が必要。
+
+### commit前の再測定cutoff
+
+commit前に`git ls-remote --heads origin`を再実行してfetchした。COREはP233 `8b73a149bfd3979b86be10001a37dda2550ab059`のままで競合更新なし。BuildはP220 `9b719394719a63dc1c17f0ad1769dddbd9865b70`のまま。HQはP219 `37a057bcccbc52f1030ceafdf181b59b60d4c296`から、別の後着HQ P220 `a17f6f16783ad15deb48a4de78c13dad28d4bfe0`へ進んでいた。HQ P220は本指示対象外としてSHA・commit metadataのみ確認し、本文未読・今回の反映範囲外とする。事業1–15は`bae95a70d5e27beb61dc9fecb63d302ec0a6f98c`、事業51–100は`31e1330cf1e688847f63c10ad7027da2af261744`へ進んでいたが新本文は未読で、今回の返却に含めない。残る観測値は事業16–50 `7a5debcffe598c7208dff3f3335e9df5d69ddf45`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、商業`e38edc4b71d7927fd4b2289a49109f7beb69c40b`、feat`7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、main`a1644a1d8de6782ea75cea07f8a26602598bc80d`。この後着情報は内容の根拠として扱わない。
