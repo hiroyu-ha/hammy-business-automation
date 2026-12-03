@@ -762,3 +762,9 @@ tracker/custodianには責任/ACL台帳原行、公式登録locator/tab/field/lo
 開始時の全branch実測/fetchでHQ P183 `839550e0e672ecb9af60de2b0b410b4f6e66e5b6`、build-out P187 `56d8a120918fd0e54a879606bbe0372f0982b53d`、commercial P189 `f1ce25296eb6b004e198381b5a9e606c4f450cd6`を確認した。HQ P183の商業cutoffはP187、構築P187集約はP188を収載しP189を後着未読としていた。今回P189の3文書を実読し、いずれもGit上の返却記載であることを確認した。業務原票は未取得。
 
 正規tracker/custodianは本部責任/ACL台帳管理者・tracker登録管理者が台帳原行、公式locator、権限記録で示す。実担当は責任表管理者または確認済みcustodianが範囲・適用期間付き現行割当と変更履歴で示す。公式最新照合日は正規trackerの該当field/log閲覧権限者が原記録locator・値・timezone・field定義を提示する。3項目とも未取得で、取得経路は読み取り専用。照会文は未送信。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。
+
+### 巡回191追記
+
+開始時に全branchを`ls-remote`測定/fetchし、HQ P184 `566a30775bfe88b5b0cc5da99e5d83687742ed0d`、build-out P188 `02489f0f470a1281060621dae3978b01f7f7c70d`、commercial P190 `6499b17e51452fed95f4cc877a2c51a372882efc`を確認した。HQ P184は主cutoffの商業P188と、後着追補で実読したP190を分けて記載。構築P188はP190の3文書をcutoffに含めており、blob参照は本treeと一致する。これらはGit文書の照合であり、業務原票確認ではない。
+
+正規tracker/custodianは本部責任/ACL台帳管理者・tracker登録管理者が台帳原行、公式locator、権限根拠で示す。実担当は責任表管理者または確認済みcustodianが範囲・適用期間付き現行割当原行と変更履歴で示す。公式最新照合日は確定trackerのdate field/公式log閲覧権限者が原記録locator・値・timezone・field定義を提示する。3項目とも未取得、取得経路は読み取り専用。照会文は下書きのみで未送信。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。
