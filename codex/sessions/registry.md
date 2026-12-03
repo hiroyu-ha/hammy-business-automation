@@ -1892,3 +1892,35 @@ HQ返却は文書参照/path/blobの確認で、業務原票の独立検証で�
 | CORE | `a66b7e86e9e17db86074facea8ed44899db48f0e` | `ce5d759bb1ceb4311b63c8e0ce608b2e4bcf2556` | 未fetch・未読 |
 
 商業・build-out・clarify・feat・mainは読了cutoffから変化なし。cutoff後SHAの内容は今回の登録・判定に使っていない。
+
+## 巡回197 — 実測ref・P196状態・最新返却実読登録（2026-12-03 JST）
+
+最初の`git ls-remote`は503で失敗。直後の再試行が成功し、その結果をcutoffとした。明示refspecでfetchし、refが再測定値と一致した。cutoffに未着はなし。
+
+P196: build-out `6057251bfac738be738d2e29f57a74d48887573d` / `codex/returns/build-out/FINAL-v2.md` blob `0d769fb77ef3795918f0c912fa585a560aed72a7`にP196集約本文1節を確認。本部が伝達した巡回202画面実読は「指示1件、完了本文1件、二重送信確認なし」。後者は本部からの画面観測報告として区別し、こちらで画面を見たとはしない。
+
+| ref | 開始cutoff tip | 実読path — blob SHA / 備考 |
+|---|---|---|
+| `codex/hq-return` | `3667adaf9021bde4c501ed3929877ee3d0011b6f` | `codex/returns/hq.md` — `75caa555d32c35439d7747d20aac604fdbb49a63`、HQ P195。|
+| `codex/businesses-1-15-return` | `de33c393e6bf764f5a40b6fbe402dd83fd11ebc7` | `codex/returns/businesses-1-15.md` — `1756e211256916caf9e1b4cf35dca174b9dc9feb`、P199。|
+| `codex/businesses-16-50-return` | `8c27983bb5ebd91228216a9e7e4e472bda01f277` | `codex/returns/businesses-16-50.md` — `c786972ec6f711e7c2dcb17912137e0b9c8be182`、P200。|
+| `codex/businesses-51-100-return` | `b51a93ffe03b6e883f3a05cb86c7431a0ec6b811` | `codex/returns/businesses-51-100-patrol199.md` — `5302f94988b429d2514cab3a2dfa6bb24ed94a4b`、P199最小要旨。|
+| `codex/commercial-return` | `bae8dbedc29df1a5882f4fbb3c8eeb615383a39c` | main — `ca3513be7115aa9164b6b1c0d459790e57d8996a`; handoff — `16ce6ad76f378fa0960df9f09a2f32aaa6ebe228`; division — `3a9365fcf3135e5fca1c8ffddf222ded0198a26c`。P201。|
+| `codex/core-return` | `ce5d759bb1ceb4311b63c8e0ce608b2e4bcf2556` | `codex/returns/core.md` — `bc46c48fbbfbedcc5266eec05b95e86da99cd5c2`、P201。|
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | `acceptance/checklist-20.md` — `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`。本体非編集。|
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | 先端不変。項目4矛盾は訂正commitなし・未解消。|
+
+HQ195のcutoff表はB1 `7e94a48…`、B16 `f3c19b4…`、B51 `d1e06cb…`、商業`bae8dbe…`、CORE `a66b7e8…`。現在は商業のみ同先端、他4部門は今回cutoffより古い。したがってHQ195は商業返却のGit文書参照を照合した記録として扱い、最新4返却やP196集約自体の独立検証とは扱わない。業務原票を独立確認したものでもない。詳細・未取得は[FINAL-v2巡回197](../returns/build-out/FINAL-v2.md)。
+
+### 巡回197読了cutoff後（push前・SHAのみ未読）
+
+最終ref測定でHQおよび部門5枝が前進。本文をfetch/readしていないので次巡回で独立cutoffを設定する。build-out・clarify・feat・mainは変化なし。
+
+| branch | 読了tip | cutoff後tip | 扱い |
+|---|---|---|---|
+| HQ | `3667adaf9021bde4c501ed3929877ee3d0011b6f` | `fd45dd3ccbbc12eb152fdbc879c0d4c1753b7764` | 未読 |
+| B1–15 | `de33c393e6bf764f5a40b6fbe402dd83fd11ebc7` | `aa68cdad1e6e85c506a131af4fefd243dbcc3572` | 未読 |
+| B16–50 | `8c27983bb5ebd91228216a9e7e4e472bda01f277` | `1ee7dc741cf58e554a22594fb9c59424d7f9f6ba` | 未読 |
+| B51–100 | `b51a93ffe03b6e883f3a05cb86c7431a0ec6b811` | `710e667baf8920f45db1996419c75e9d5f70f88c` | 未読 |
+| 商業 | `bae8dbedc29df1a5882f4fbb3c8eeb615383a39c` | `8d439e780c7dcd42f93ce42fc6b6369583b79533` | 未読 |
+| CORE | `ce5d759bb1ceb4311b63c8e0ce608b2e4bcf2556` | `b133a3f5c5fac391abac9c0b533e3b05ed14fb9f` | 未読 |
