@@ -2647,3 +2647,17 @@ HQ P228 cutoff: B1 P239, B16 P232, B51 alt P243, commercial P237, CORE P239; Bui
 #### 実読cutoff後のref前進（SHA-only・未読）
 
 push前の最終`git ls-remote`でHQ `9771832c16c73a8aa367223a9eab0157702bf615`、B51–100代替 `4a6e06a03992fe37b93de286a7861d8feaf28abf`、CORE `e449a5daaac86a4fb02a9bbae7e97af0d04918dd`への前進を確認。初回cutoffで読了した先端より後着のrefである。fetch・本文読了なし、SHA-only・今回未集約とする。巡回番号・内容・完了状態・検証範囲を推測しない。HQ P229が今回の実読cutoff内にあったとは扱わない。
+
+
+## 巡回227集約cutoff（2026-12-03 JST）
+
+- 巡回226完了SHA `a2393321be1ed24f7f116c842004c49028d2bb0c` は開始時の`codex/build-out` ls-remote先端・HEADと一致。既存FINAL-v2巡回226記録とcommit subject `Aggregate patrol 226 HQ and department returns` を照合。
+- 開始時ref: HQ `fdd73aa152d0909d7376ac65e716a823737be145`; B1 `693159f3ee932ec2419999af87347c2792490d05`; B16 `b03aeb039ee93a7b4991f8be6e988e4ef452262c`; B51 alt `613798e00114854ffbf07426d3dfe59be5f91629`; commercial `71a03588954bc5cf447d76c21943104ca827b606`; CORE `d6358ddb8049d94c56b05280a049c7d4ba9ccb38`; feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`.
+- 実読: HQ P230本文 `554add18289f68a1371606a7ac09384eb7bc8ae9` / `codex/returns/hq.md` blob `62fce1ab88fd59a54b74d7d646b78b0f720c5d99`、HQ後着ref注記 `fdd73…` / blob `7ac569487dfaca0b975794afaaeec6b52966d4e1`、B1 P242 `693159…` / `codex/returns/businesses-1-15.md` blob `34eb4273c7a35f04a6a662063737905a0864d053`、B16 P234 `b03aeb…` / `codex/returns/businesses-16-50.md` blob `bbd1b37f17675d5ea6730dfdb4ae2b103f602fc8`、B51代替P247 `613798…` / `codex/returns/businesses-51-100-patrol247.md` blob `1891ccbd4eb80fab545457e96aabb43f90973942`、商業P240 `71a035…`（execution blob `98ab09674520806efe86d29e988232f97bbf7cbc`; owner-handoff blob `80cbddb2c18cebf6146745883bc7387f43ab6177`; division blob `80ab48058e061c99a01032eb71d0e7d01d16d031`）、CORE P242 `e449a5…` / `codex/returns/core.md` blob `143024ba8f3d2fe1e4a634abb1d2df73a3c8b773`。
+- B16 P235は開始時未着・未読。CORE P243は画面上未確認の報告を維持するが、開始時ls-remoteはP243名義先端`d6358ddb8049d94c56b05280a049c7d4ba9ccb38`を示した。commit metadataのみ確認、本文/path/blob未読・未集約。P242指定本文は読了。
+- P210 cutoff表は訂正要・未解消、訂正commit/独立時点差原典なし。判定・PASS格上げなし。STOP/HOLD50維持。対外送信なし。定期jobの変更なし。
+
+
+### 巡回227作業中ref前進（push直前測定、本文未読）
+
+HQ `01317712339db287065eb128d0b810d426c7898d`、B1 `8e474f5f85afb4b8f109efcd9c14e4952552abd0`、B51代替 `f0e7aa5f222a58b2f4a07113bb22565766d3b55d`、商業 `71f51af5192a8340028e9d7406d6bc915eeed05f`、CORE `323bd085960ab3cd7ba3587b82e6bc2449843ce2`へ前進をls-remoteで観測。初回cutoff後のSHA-onlyで、本文/path/blob/巡回番号/完了状態未確認・今回未集約。B16 `b03aeb039ee93a7b4991f8be6e988e4ef452262c`およびfeat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`は不変。

@@ -887,3 +887,13 @@ push後にHQ refが`d66ecf3ee5a5b020bef79ce421e56077e6d67522`へ前進したこ�
 HQ P228本体/後続注記およびB1 P241、B16 P234、B51代替P245、商業P239、CORE P241の本文/blob実読結果はFINAL-v2とregistryに記録。今回各部門返却はHQ P228 cutoffより後で、業務原票の独立照合ではない。現行feat本体 `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` の判定を維持し、項目判定・提案を変更しない。PASS格上げなし。本体ファイル未編集。P210 cutoff不一致は訂正要・未解消。STOP/HOLD50維持。
 
 最終再測定でHQ/B51代替/CORE refが前進した（SHAはFINAL-v2/registryに記録）。後着本文は未読のため提案判定には使用せず、現行判定を維持する。
+
+
+## 巡回227同期（2026-12-03）
+
+現行本体として開始時に観測したfeat tipは `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。HQ P230 `554add18289f68a1371606a7ac09384eb7bc8ae9` と、B1 P242 `693159f3ee932ec2419999af87347c2792490d05`、B16 P234 `b03aeb039ee93a7b4991f8be6e988e4ef452262c`、B51代替P247 `613798e00114854ffbf07426d3dfe59be5f91629`、商業P240 `71a03588954bc5cf447d76c21943104ca827b606`、CORE P242 `e449a5daaac86a4fb02a9bbae7e97af0d04918dd` の指定本文を実読した。CORE P243のGit refは開始時先端に存在したが、本文未読。B16 P235は未着・未読。
+
+今回の追加資料はGit文書参照・cutoffの報告で、業務原票、現claim、受領receipt、Windows実機原票の新規取得を確認しない。よって20項目の判定・提案をこの集約で変更しない。PASS格上げ0件。STOP・HOLD50維持。P210 cutoff不一致は訂正原典なし・未解消であり、時点差とも確定しない。
+
+
+巡回227の読了後、push直前ls-remoteでHQ/B1/B51代替/商業/COREのref前進をSHA-onlyで観測した。FINAL-v2・registryに全SHAを記録したが、本文未読のため提案判定には使わず、今回未集約。B16・featは不変。本体判定同期は開始cutoffのfeat tipに対して行い、独自判定変更なし。

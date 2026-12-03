@@ -1439,3 +1439,20 @@ receipt、全run履歴、設定監査、宛先側受領/適用/拒否記録、�
 ## 巡回226 read-only peek — 2026-12-03 約20:06 JST
 
 既存7 exact job IDを再確認。6件active/enabled、1件finished/disabled。全7件latest run IDとlatest-result IDが一致、recorded status `completed`、delivery `unknown`。前回19:44観測後、hourly-45 ID `6b05900f418481918dd2d08bec65ef5a`だけrunが`0e8887c6-0c0c-8324-b31c-7e5864415412`に更新（scheduled 19:45 JST、started 19:46:05 JST、completed 19:48:32 JST）。他6件は前節のrun ID不変。receipt、全履歴、設定監査、宛先側受領/適用/拒否記録、独立重複照合は未取得。配信成功・重複なしとは推定しない。ジョブ操作なし。
+
+
+## 巡回227 read-only再確認（2026-12-03 20:24 JST）
+
+既存7 exact IDのみをpeekで照会。状態変更、作成、再有効化、改名、手動実行、再送はしていない。時刻はUTCのrun metadataをJSTへ換算。last-runとlatest-resultのrun IDは各IDで一致し、7件とも記録status `completed`、`delivery_status=unknown`。これはrunの記録結果であり、配信・相手側の受領/適用/拒否・重複なしを意味しない。
+
+| exact job ID | 管理状態・周期 | 最新run ID（予定→開始→完了 JST） | latest result | 独立重複確認 |
+|---|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | active/enabled・毎日09:00/15:00/21:00 | `7ddb5849-c564-832f-ac70-493cdbe8c621`（15:00→15:02:48→15:06:30） | ID一致・completed・delivery unknown | 未確認 |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | active/enabled・毎時 | `06837b76-0268-8320-8bc5-1e22492a0434`（20:09:49→20:09:50→20:15:05） | ID一致・completed・delivery unknown | 未確認 |
+| `6b0637c0d84c81918b39426079e2bdbe` | finished/disabled・終了済み | `5159a553-8018-8332-a65a-06faa58a1a75`（11/30 23:00→23:01:48→23:07:57） | ID一致・completed・delivery unknown | 未確認 |
+| `6b0613a89ce081918c5eafe9357893c6` | active/enabled・毎日09:30/15:30/21:30 | `f4e8dd2f-7184-8324-9981-06418a0f8baa`（15:30→15:29:00→15:33:45） | ID一致・completed・delivery unknown | 未確認 |
+| `Automation_ef584e3760788191bc70294b263500b4` | active/enabled・毎日08:00 | `83e1c0da-3b30-8323-96d5-9457fea27f4b`（12/03 08:00→07:59:31→08:04:05） | ID一致・completed・delivery unknown | 未確認 |
+| `6b05ba93e590819189c44d2e0b766710` | active/enabled・毎日09:00/15:00/21:00 | `1c1eaebe-feb4-8329-bd72-76d97eeae690`（15:00→14:59:11→15:02:19） | ID一致・completed・delivery unknown | 未確認 |
+| `6b05900f418481918dd2d08bec65ef5a` | active/enabled・毎時45分 | `0e8887c6-0c0c-8324-b31c-7e5864415412`（19:45→19:46:05→19:48:32） | ID一致・completed・delivery unknown | 未確認 |
+
+取得範囲は管理metadataの現状態と最新run/resultのみ。全run履歴、個別配信receipt、宛先側同一run/business ID event、設定監査履歴は未取得。重複照合には、Run history全件のrun ID・発火時刻とstable business ID/idempotency key、およびDelivery detailのreceipt IDを、宛先側受信/適用event auditと突合できる原票が必要。7日安定は別途日次観測を要する。

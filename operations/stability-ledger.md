@@ -1281,3 +1281,18 @@ clock実測は2026-12-03 06:26 UTC（JST 15:26）。既存7 IDをread-only peek�
 - **Recovery:** settings audit and OS/FLEET recovery evidence not retrieved; no recovery event claimed.
 - **Boundary:** read-only metadata peek. No job create/change/rename/reactivation/manual run/resend; STOP/HOLD50 retained, no external transmission.
 - **Stability:** same calendar date; no additional stable day. Seven consecutive days remain unestablished. No backfill or future prefill.
+
+
+## 2026-12-03 JST — 巡回227 read-only観測（20:24）
+
+| job ID | 状態再確認 | 本日peekで得た最新run（JST） | 結果 | 重複 |
+|---|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | active/enabled | `7ddb5849-c564-832f-ac70-493cdbe8c621` 発火15:02:48、完了15:06:30 | completed / delivery unknown | 未確認。独立重複照合に必要なreceiptと宛先eventなし |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | active/enabled | `06837b76-0268-8320-8bc5-1e22492a0434` 発火20:09:50、完了20:15:05 | completed / delivery unknown | 未確認。独立重複照合に必要なreceiptと宛先eventなし |
+| `6b0637c0d84c81918b39426079e2bdbe` | finished/disabled | `5159a553-8018-8332-a65a-06faa58a1a75` 発火11/30 23:01:48、完了23:07:57 | completed / delivery unknown（過去run） | 未確認 |
+| `6b0613a89ce081918c5eafe9357893c6` | active/enabled | `f4e8dd2f-7184-8324-9981-06418a0f8baa` 発火15:29、完了15:33:45 | completed / delivery unknown | 未確認 |
+| `Automation_ef584e3760788191bc70294b263500b4` | active/enabled | `83e1c0da-3b30-8323-96d5-9457fea27f4b` 発火12/03 07:59:31、完了08:04:05 | completed / delivery unknown | 未確認 |
+| `6b05ba93e590819189c44d2e0b766710` | active/enabled | `1c1eaebe-feb4-8329-bd72-76d97eeae690` 発火14:59:11、完了15:02:19 | completed / delivery unknown | 未確認 |
+| `6b05900f418481918dd2d08bec65ef5a` | active/enabled | `0e8887c6-0c0c-8324-b31c-7e5864415412` 発火19:46:05、完了19:48:32 | completed / delivery unknown | 未確認 |
+
+観測は既存IDへのread-only peekのみ。全run履歴・配信receipt・宛先側受領/適用記録がないため、各jobの全発火、重複なし、配信成功は独立確認できていない。今日のrun metadataが無いjobについて本日の発火を推定しない。復旧イベントの新規報告は確認していない。7日連続の安定とは認定しない。STOP/HOLD50維持、job変更・新規作成・再有効化・手動実行なし。
