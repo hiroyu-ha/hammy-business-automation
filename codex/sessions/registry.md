@@ -1697,3 +1697,33 @@ HQ P183はGit文書上、今回の各先端より一世代前までのcutoff。�
 |---|---|---|
 | `codex/hq-return` | `566a30775bfe88b5b0cc5da99e5d83687742ed0d` | 未fetch・未読。開始時のP184作業中との伝達と同一返却かは未確認。 |
 | `codex/core-return` | `07ab89080df30de81bd2722829ab90561c319146` | 未fetch・未読。タスク画面メッセージが未読/未送信queueとの伝達も解消確認なし。 |
+
+
+## 巡回189 — HQ184・部門先端のref/path/blob登録
+
+開始時に全branchを`git ls-remote --heads origin`で実測し、fetchした。開始時build-out tipは`02489f0f470a1281060621dae3978b01f7f7c70d`。
+
+| 部門 | branch先端 | 実読ファイル — blob | cutoff/所見 |
+|---|---|---|---|
+| 経営HQ | `codex/hq-return@566a30775bfe88b5b0cc5da99e5d83687742ed0d` | `codex/returns/hq.md` — `0f9c4b1a708eee2010fcc0fb16058021136787c6` | P184節を実読。Git文書照合。B16 P189・CORE P190はcutoff後。|
+| 事業1–15 | `codex/businesses-1-15-return@f8b3345b5643467f1d9827d1004c302e7faf0f65` | `codex/returns/businesses-1-15.md` — `0a0136100f7c0ceec68f1a29316244f046db0a87` | P188追記を読了。B04/B06等の原票未取得。|
+| 事業16–50 | `codex/businesses-16-50-return@960446696411b941950d3f91e1dc05c4ad029f78` | `codex/returns/businesses-16-50.md` — `b82636aa8ccb003d5a5376b40be693284434457c` | P189追記を読了。5事業のcurrent row/claim等未取得。|
+| 事業51–100 | `codex/businesses-51-100-return@26238bfbef10c599c2bb1cec0d2e1db1fff5de1c` | `codex/returns/businesses-51-100-patrol188.md` — `5571015bca1b64a2e7f5f8501f4c5f9ca39bc656` | P188要旨を読了。HOLD50、原票未取得。|
+| 商業実行 | `codex/commercial-return@6499b17e51452fed95f4cc877a2c51a372882efc` | `codex/returns/commercial-execution.md` — `436acc4a5a373687a083f9ad0a20ede7398da90c`; `codex/returns/commercial-owner-handoff.md` — `84563586478d4d3ea5b4dac862ceb0398abec49a`; `divisions/commercial-execution.md` — `57dc1d2ba213a712bd6de5a87cdc1f671ca2c2ed` | P190の3文書を読了。tracker・実担当・照合日未取得。|
+| CORE | `codex/core-return@07ab89080df30de81bd2722829ab90561c319146` | `codex/returns/core.md` — `8f1963811b2ed428378ceb8a2a542bcd45ad549f` | P190追記を読了。Windows原票未取得、CMD1020 BLOCKED。Git文書はタスク画面ACKの証拠ではない。|
+
+前回集約末尾に後着未読として記録したHQ `566a3077…`とCORE `07ab8908…`は今回fetch・実読済み。今回新たな後着refがあれば、SHAのみを別表に記録し本文cutoffに混ぜない。チェックリスト本体は書き換えず、提案はfeat現行判定に同期して据置き。
+
+
+### 作業後の再測定で見つけた未読後着ref（2026-12-03 10:25:12–10:25:13 JST）
+
+本文cutoff後の`git ls-remote --heads origin`で全6部門branchが開始時から前進したことを観測しました。後着分はfetch・実読せず、巡回番号や内容をSHAから推定せず、今回の集約対象に含めません。
+
+| branch | cutoff後tip | 扱い |
+|---|---|---|
+| `codex/hq-return` | `e9f1f5c1754c0120ea290e220f1414ba173f8e4a` | 未fetch・未読 |
+| `codex/businesses-1-15-return` | `81673fcdd30b4d008b5b343e9bf109a7bb1cdf05` | 未fetch・未読 |
+| `codex/businesses-16-50-return` | `0310a3a9a0ddd41e38a200785117338517cb3833` | 未fetch・未読 |
+| `codex/businesses-51-100-return` | `569c31d64df060389e85d50ab93bbb6b768aecea` | 未fetch・未読 |
+| `codex/commercial-return` | `07c70bf202197be9ce4c63593668f8be85b7fb96` | 未fetch・未読 |
+| `codex/core-return` | `d01af3a01213d6b3daaa4469fd11b4c5114aca48` | 未fetch・未読 |

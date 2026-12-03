@@ -850,3 +850,20 @@ read-only `automations_peek`を既存IDごとに実行。周期・status・lates
 このpeekは最新表示runのみ。全履歴、各run送信先/receipt、schedule/settings変更audit、宛先での適用/拒否は未取得。run IDとpayload/業務idempotency keyを結ぶ権威あるrecipient側活動/監査記録が未取得のため、独立した重複照合は不可能。閉じるには7 ID別の管理画面「実行履歴」run詳細・「配信/通知」receipt欄・「変更履歴」schedule監査、およびrecipient側の受領/適用ログと安定業務ID/idempotency keyの対応記録が必要。
 
 job作成・変更・再有効化・手動実行・再送なし。
+
+
+## 巡回189 — 既存7 ID read-only peek（2026-12-03 10:22:43–10:22:44 JST）
+
+既存job IDごとに`automations_peek`を実施。job設定は変更していない。時刻はpeekのUTC表示をJST換算。6件active/enabled、集中jobはfinished/disabled。statusはlatest run metadataであり、配信・業務成功の証明ではない。
+
+| Job ID | status / schedule | latest run ID | 予定 / 開始 / 完了 JST | run status / delivery |
+|---|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | active; daily 09/15/21 | `e7892fc4-a278-8329-86b2-435a2a1562e3` | 09:00 / 08:59:49 / 09:04:35 | completed / unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | active; hourly | `f74abb3d-1598-8328-8e85-8d13ea95839c` | 10:09:49 / 10:08:07 / 10:11:41 | completed / unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | finished/disabled; hourly through 11/30 23:00 | `5159a553-8018-8332-a65a-06faa58a1a75` | 11/30 23:00 / 23:01:48 / 23:07:57 | completed / unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | active; daily 09:30/15:30/21:30 | `e962b313-4790-8332-9d5d-b43afea1a225` | 09:30 / 09:30:32 / 09:35:10 | completed / unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | active; daily 08:00 | `83e1c0da-3b30-8323-96d5-9457fea27f4b` | 08:00 / 07:59:31 / 08:04:05 | completed / unknown |
+| `6b05ba93e590819189c44d2e0b766710` | active; daily 09/15/21 | `86438cd9-be54-8323-b25b-3d9f3372198d` | 09:00 / 08:58:01 / 09:00:23 | completed / unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | active; hourly at :45 | `6db57e5f-9670-832c-ad61-7aa79c24e9fc` | 09:45 / 09:49:17 / 09:52:07 | completed / unknown |
+
+配信receipt・recipient受領/適用/拒否、全run履歴、schedule/settings変更auditは未取得。run IDと安定業務ID/idempotency keyをrecipient記録に結ぶ独立照合ができないため、重複は未確認。必要画面は7 ID別の「実行履歴」run詳細、「配信/通知」receipt欄、「変更履歴」schedule監査、およびrecipient側の業務ID・receipt・適用結果を含む権威監査。ジョブ新規作成・変更・再有効化・手動実行・再送なし。
