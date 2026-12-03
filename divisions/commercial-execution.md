@@ -730,3 +730,11 @@ tracker/custodianには責任/ACL台帳原行、公式登録locator/tab/field/lo
 正規tracker/custodianには責任/ACL台帳原行、tracker正式登録とlocator、tab/field/log ID、権限根拠が必要（持ち主: 本部責任/ACL台帳管理者およびtracker登録管理者）。実担当は範囲・適用期間付き割当原行と履歴を責任表管理者または確認済みcustodianから取得。公式最新照合日は確認済みtrackerの日付field/公式logのlocator・値・timezone・定義を閲覧権限者から取得する。すべてread-only。3項目未取得、推測なし。照会文案のみ作成し送信しない。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし。
 
 **やりのこしたことは？** 3原票の取得と本部照合、商業P184に対するHQ独立検証、P183集約の到着確認。
+
+## 巡回186 — HQ180・構築183と未取得原票
+
+開始時に全branchを`ls-remote`測定/fetch。HQ P180 `857855e00178c4152aead84333904de439d676ba`、build-out P183 `6d51846ba7934828513a0ff52377079a6ee613cd`、commercial P185 `54c3fdbf28629080084c9324e706ba9331f18d12`を確認した。HQ返却blob `cea406d607b472230ead2d902ddd93ebb7aec74e`、構築FINAL-v2 blob `f4e88cd228313c316db4a6d42aed0a0affb5e7e1`および併記資料を実読。HQ P180 cutoffは商業P184で、P185は後着。Build-out P183はP185をref/path/blobとして登録するが業務原票の確認ではない。
+
+正規tracker/custodianには本部責任/ACL台帳原行、正式登録locator、tab/field/log IDと閲覧権限根拠が要る。台帳管理者がcustodianを特定し、tracker登録管理者が登録原票を示す。実担当者は責任表管理者または確認済みcustodianが対象範囲・適用期間付き割当行と変更履歴で示す。公式最新照合日は確定trackerのdate field/公式log権限者が原記録locator・値・timezone・field定義とともにread-onlyで提示する。3項目未取得、推測なし。照会文は作成のみ・未送信。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし。
+
+**やりのこしたことは？** 3項目の原票取得と本部照合、商業P185に対するHQ独立検証の確認。
