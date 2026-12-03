@@ -5794,3 +5794,49 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 - 項目5の7 job全履歴・receipt・宛先側照合・settings audit、項目6の全ACK・全保存先検索完了証跡を取得する。
 - item08 B01–B15の最新一次row・正式locator・確認日・receipt・実名custodianを取得する。
 - P210 cutoff表不一致を解く訂正commitまたは独立時刻付き原典を取得する。
+
+## 巡回236 — HQ223実読、構築P222集約の実読、未取得原票の継続確認
+
+### 冒頭照合：巡回235完了本文と先端SHA
+
+巡回235の完了報告SHA `22af1c9d7edb894b6e14e78a600544a30994905c` は開始時 `git ls-remote` の事業1–15先端と一致した。対象commit parentはP234 `8588185860f8fb14cc9d3f1c04df5916fff1e726`、subject `Record patrol 235 HQ review and source status`、`codex/returns/businesses-1-15.md` blob `e98354d74b4ecd4539d64d003b4385e5d98c5281`。P235本文末尾の巡回235節とcommit/treeを実読し、完了SHA・実先端の一致を確認した。報告された完了時刻18:58:06 JSTは本部提示値として記録し、Git commit時刻とは区別する。
+
+### 開始時ref実測と到着状態
+
+開始時に `git ls-remote --heads origin` で全refを実測し、その値からfetchした。主要ref: B1 P235 `22af1c9d7edb894b6e14e78a600544a30994905c`、HQ P223 `c08f9107cb99b940c1612cdcc816f89c48390f39`、Build P222 `36d1bb0b5bad84760a41c2393828510a3de2b963`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。Build P222は到着済みで実読対象。HQ指定P223も到着済み。したがって、構築222を未着として扱わない。Build P221は独立refとして現れず、P222の親はP220 `9b719394719a63dc1c17f0ad1769dddbd9865b70`。
+
+### HQ223検証の実読
+
+HQ223 `c08f9107cb99b940c1612cdcc816f89c48390f39`（parent HQ222 `313af90412f69885bc8e728e042845a56b327b63`、subject `Record patrol 223 independent verification`）の `codex/returns/hq.md` 追補全文を実読した。blob `d3503cefd4a709fe276f40a1da201227d69bba7c`。HQ223はHQ222の完了SHA/path/blobを照合し、当初cutoff時点でB1 P234、Build P220、B16 P228、B51代替P238、商業P232、CORE P235を観測したと記録。B1 P235は同文書の後着再測定追補で別cutoffとして読了し、HQ223の当初検証cutoff後着としている。よってB1 P235（今回開始時先端）はHQ223検証済みとは扱わず、今回のP236も対象外。HQ223はBuild P221/P222をその観測時点で未着としていたが、今回の開始測定ではP222到着を確認した。後から得たBuild文書の状態とHQ223当初cutoffを混同しない。
+
+### 構築P222集約の実読
+
+Build P222 `36d1bb0b5bad84760a41c2393828510a3de2b963`（parent Build P220 `9b719394719a63dc1c17f0ad1769dddbd9865b70`、subject `Aggregate patrol 222 HQ and department returns`）の5更新文書を実読し、commit treeのblobを照合した。
+
+| Build P222 path | blob SHA | 読了範囲と留保 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `643b1f5806684ef45a1c828741b44d5810a9efc8` | P220完了SHAの照合、P222の開始cutoff、HQ P222/各部門のcutoffを実読。開始cutoffはB1 P234、HQ P222、B16 P228、B51代替P238、商業P232、CORE ref P235。後着追補ではHQ P223、B1 P235、B51代替P239を別cutoffで記録。P210 cutoff不一致は訂正原典なし・未解消。|
+| `codex/returns/build-out/checklist-proposal.md` | `2375c8c9dcd2bc27d12dbc14b6912c4ed0c694b5` | 巡回222同期と後着同期の記録を実読。現行feat本体同期、判定変更・PASS格上げなし。 |
+| `codex/returns/build-out/jobs-dossier.md` | `98acb699690eef36320f64694bf60bbbe9c8e9bc` | 同日read-only peekの文書記録を実読。7件は6 active/enabled、1 finished/disabled、latest run/result ID一致・completed、delivery unknown。2件のrun更新を記録するがreceipt・宛先側event・全履歴・settings audit・独立重複照合は未取得。この集約文書の観測記載であり、本巡回でjobを操作・照会した証跡ではない。|
+| `codex/sessions/registry.md` | `db102ac954bec801ce8f5cefa718ab321f325507` | P222の初回cutoffと後着再測定を区別したregistryを実読。Build P221/P222は初回観測では未着、後続のP222 commitがこの集約であることを確認。|
+| `operations/stability-ledger.md` | `1023aaaf86af02c845fe52e5c6ec9d0876cf27a4` | 約18:57 JSTの同日peekを実読。7日連続安定は未証明。job変更・新規作成・再有効化・手動実行・再送なしとの集約記録。|
+
+P222の本文にある当初cutoffと、後着refの追補は別々に扱う。P235はBuild P222の後着項目として記録されており、P222の開始cutoffに遡及していない。集約文書のjob peek記述は原票receiptや宛先側受領の証明ではない。P210 cutoff表不一致は訂正commitまたは独立時刻付き原典がなく未解消。チェックリスト判定の変更はない。
+
+### clarify項目4および未取得業務原票
+
+clarify公開refは開始時 `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`で、`codex/returns/02-history-jobs-cmd1020.md` blobは `5fdb5184cf707299728e1dd0c491df254c274f7a`。現行文面には項目4本文「未取得なし」と末尾のprivate repo全branch/tip未取得が併存する。今回確認できたref上に矛盾を解く訂正commitはない。必要なのはprivate repo管理者/保管者が出すrepo識別子・全refとtip SHA・観測時刻を含むread-only inventoryと訂正commitである。
+
+B04/B06の注文・決済/返金・提供version/hash・送信receipt・相手側受領/拒否event・QA/受入記録、別々の現owner/claim台帳履歴、実名custodian/正式locatorは未取得。項目5の7 job全run/delivery/receipt/settings audit/宛先event、項目6の全ACKと全保存先検索完了記録、item08 B01–B15最新master row/更新履歴/正式locator/version/hash/確認日時/receipt/実名custodianも未取得。取得主体は巡回234表のとおり、権限ある各台帳・ログ保管者またはHQ/master管理者で、既存記録の読み取り専用取得が必要。今回取得したのはGit文書と集約の参照情報だけであり、顧客取引や実名・正規locatorは推測で埋めていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル・設定・ChatGPT側定期jobの変更、新規作成、再有効化なし。
+
+### やりのこしたことは？
+
+- Build P222は到着・実読済み。後続Build集約にB1 P236を含む本返却が収載されるか確認する。
+- HQ223の当初cutoffはB1 P234。今回開始時B1 P235および本返却P236に対する後続HQ検証を確認する。
+- clarify項目4の訂正commitとprivate repo全branch/tip inventoryを取得し、本文/末尾の矛盾を解消する。
+- B04/B06の個別注文から受領・QA/受入までの原票、現owner/claim台帳履歴、実名custodian・正式locatorを取得する。
+- 項目5の7 job全履歴・receipt・宛先側照合・settings audit、項目6の全ACK・全保存先検索完了証跡を取得する。
+- item08 B01–B15の最新一次原典・正式locator・確認日・receipt・実名custodianを取得する。
+- P210 cutoff不一致を解く訂正commitまたは独立した時刻付き原典を取得する。
