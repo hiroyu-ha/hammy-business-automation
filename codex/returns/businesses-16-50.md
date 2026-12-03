@@ -7695,3 +7695,42 @@ STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募
 - P210訂正原典、clarify項目4訂正commit/private全ref inventory、B04/B06、checklist 05/06/08、NEXT_ACTIONS #5/#6の根拠原票を取得する。
 - 既存jobの全履歴・receipt・settings audit・宛先event・独立重複照合・7日安定記録、Windows原票11群、CMD1020 issuer ACK/receiptを取得する。CMD1020 `BLOCKED`を維持する。
 - 事業51–100の通常名元レーンref/本文を取得する。代替P291で補わない。
+
+## 巡回274 — 巡回273本文・未取得項目の再照合
+
+### 前任完了SHAと開始cutoff
+
+作業開始時に指定URLの`git ls-remote --heads`を実行してから全headsをfetchした。自部門先端は`c5185031878300ca5c3c100fcc6b57e87c01bc1c`で、巡回273完了SHAと一致。前任本文を実読し、P273記載の開始cutoffと留保を確認した。自部門P273のpathは`codex/returns/businesses-16-50.md`、blob `62502f8ce2278369f7c814376bb1dd7f67553ac9`。
+
+| ref | 開始時tip | 実読資料 — blob | 照合結果 |
+|---|---|---|---|
+| 自部門 | `c5185031878300ca5c3c100fcc6b57e87c01bc1c` | `codex/returns/businesses-16-50.md` — `62502f8ce2278369f7c814376bb1dd7f67553ac9` | P273完了SHAと一致。P274/P280のGit時刻と画面完了時刻を区別し、画面完了時刻は未確認と記録。|
+| HQ P268 | `9ca1a245fadc67ed2667b59ca89ccfd3191b2e07` | `codex/returns/hq.md` — `049cc6f4155e8a2708ed413b5b426198b4b340ed` | P268本文を実読。対象表はB16 P272を参照。P273はその後着で、HQ P268の収載を確認できない。|
+| Build P259 | `a4e1a2ba004a13d60e477cc3c9cb3f53ce8a80e7`（parent `c8ccf4d8eaa4ccc5eae842785c1e4c19a53c9011`） | `codex/returns/build-out/patrol-259.md` — `2464588b15715e0674e6e3ebb275cf08f4e1d0ed` | P259本文を実読。source tableはB16 P272を記載し、P273の本文/path/blob収載は確認できない。P273をBuild確認済みとは扱わない。|
+| 商業P276 | `61bcf8cb0384cf470835ef585a727733945dcc72` | `codex/returns/commercial-execution.md` — `5c252c5b314bc98c62c2e77caedf6842400b976b` | P276差分を実読。正規tracker/custodian/ACL、現claim、公式照合日/audit原票は未取得。P274/P280の画面完了時刻を示す記録は確認できない。|
+| CORE P282 | `1dfeaa524355885aa2b153ff4cac8d5fc50fff5c` | `codex/returns/core.md` — `761880009c250028fa8fb5e820bb7d4c20222548` | P282差分を実読。Windows原票11群、CMD1020 issuer ACK/receipt等未取得、`BLOCKED`維持。P280完了画面時刻の証拠は確認できない。|
+| 事業51–100代替P291 | `a98069e32a9b47fbdf65710207600ec0cf72aaef` | `codex/returns/businesses-51-100-patrol291.md` — `efb6af04d2a64458248415e21112398beeac2e21` | P291を実読。HQ P266という記載は今回実測したHQ P268と一致せず、元lane/原票の証拠も未取得。|
+
+HQ P268の対象表とBuild P259のsource tableで確認できた自部門cutoffはP272まで。両文書にP273本文/path/blobの照合は見つからないため、P273は未収載・未検証として記録する。これは本文cutoffの観測であり、P273完了が拒否・失敗したという判定ではない。巡回番号・時刻だけで別cutoffへ遡及させない。
+
+### 未取得・不一致の更新
+
+- 巡回273本文は、35事業の現行row/key・確認日・receipt・実名custodian/owner/claimと特別5件の業務原票に新規取得がないと記録している。今回実読したHQ P268、Build P259、商業P276、CORE P282、代替P291にも、それらの権威原票を取得した証拠は見つからない。未取得は継続。
+- B20 v76は匿名の非本番QA資料で、本番writer/append監査の証拠にはしない。B35/B44受付I/O・receipt、B41/B45決定・通知・移管証跡、owner/claimは未取得。終了か脱落かも判定しない。
+- P210 cutoff不一致は訂正commit・差替原典・同条件の権威時点記録がなく未解消。clarify項目4の本文と未取得一覧の矛盾、private全ref/tip inventoryも未解消・未取得。
+- B04/B06、checklist 05/06/08、NEXT_ACTIONS #5/#6の原典、既存job全履歴・receipt・settings audit・宛先event・独立重複照合・7日安定証跡、Windows原票11群、CMD1020 issuer ACK/receiptは未取得。CMD1020 `BLOCKED`、7日安定未認定を維持。
+- P291とP282の記録にはHQ P266との参照があるが、今回実測・実読したHQ先端はP268。P291/P282本文中のHQ先端記載との不一致は残り、訂正本文は確認できない。P268本文/path/blobの照合は原票や画面状態の独立確認ではない。
+- 商業P274・CORE P280の画面完了時刻は未確認のまま。Git時刻（P274 04:06:36、P280 04:06:43 JST）はcommit metadataであり、完了画面を示さない。現巡回でも対象セッションの画面完了記録は取得できなかった。
+
+各未取得資料に必要な持ち主の役割と読み取り専用取得経路は前巡回までの個別表のとおり継続する。必要なのは、各canonical custodian/owner register管理者からの現行row/key・claim履歴・業務原票・receipt/QA、表作成者/HQ記録管理者からのP210訂正原典、private repository管理者からの承認済み全ref inventory、job/配信/宛先監査custodianからの全履歴とreceipt/audit、Windows原本custodian・CMD1020 issuer・receiver verifierからの群別原票/manifest/ACK/照合記録である。実名やprivate locatorは未取得のまま推測しない。
+
+STOP・HOLD50維持。判定変更・PASS格上げなし。本番書込み・対外送信・応募・投稿・納品なし。未着と未取得を区別し、推測で補っていない。
+
+### やりのこしたことは？（巡回274）
+
+- HQ P268・Build P259の後続cutoffでP273本文/path/blobが収載されるか確認する。
+- P291/P282のHQ P266参照不一致を、作成元の訂正本文で解消する。P274/P280の画面完了時刻または権威ある完了記録も取得してGit時刻と別に照合する。
+- 35事業と特別5件のcurrent row/key・確認日・receipt・named owner/claim・業務原票を正規custodianから取得し、同一keyで照合する。B20のv76は非本番QAのまま扱う。
+- P210訂正原典、clarify項目4訂正commit/private全ref inventory、B04/B06、checklist 05/06/08、NEXT_ACTIONS #5/#6の根拠原票を取得する。
+- 既存jobの全履歴・receipt・audit・宛先event・独立重複照合・7日安定記録、Windows原票11群、CMD1020 issuer ACK/receiptを取得する。CMD1020 `BLOCKED`を維持する。
+- 事業51–100の通常名元レーンref/本文を取得する。代替P291で補わない。
