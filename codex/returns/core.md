@@ -3820,8 +3820,20 @@ P212はP210 FINAL-v2 cutoff表の不一致を未解消として記録し、CORE 
 - 7 jobの全履歴・receipt・settings audit・recipient側受領/適用/拒否・重複確認、独立7日安定証跡。
 - 各部門の業務原票/現行owner・claim、B51元レーン、商業trackerの正規情報・照合日、clarify項目4訂正と全branch inventory、後継HQ受入。
 
+### HQ210後着と読了後の確定cutoff
+
+HQ210は巡回220の開始時点では未着だったが、構築212読了後の再測定で`codex/hq-return`が`6b9a4a28df3ffe12fde6ed2ff99b6a05716a2066`（parent `714ea2ab376330ab2f8a2a699914ca995062eb6e`、subject `Record patrol 210 independent verification`）へ進んだため、fetchして`codex/returns/hq.md`を実読した。blob SHA `6036d0aecada813b1309f565eef02e0c300d85bd`。HQ210はP210 cutoff表の不一致を未解消と確認し、CORE P218のP209参照訂正がP209原典のsource refs/path/blobと一致することを独立照合している。確認対象は文書参照で、業務原票・実機原票ではない。読了後の`ls-remote`・fetchでもHQ210が最新だった。
+
+構築212は開始cutoffで到着済み、5資料実読済み。構築213は開始時、P212読了後、HQ210読了後の各再測定で未着・未読だった。build-out先端は`2c0e31bef39a15facac33dc1d69c0c716bb666d1`（P212）。P212内のHQ209未着記述はP212自身のcutoffとして扱い、本巡回の開始時にはHQ209が到着済みだった事実と分ける。
+
 ### HQ210後着追補・読了後cutoff
 
 HQ210は巡回220の開始時点では未着だったが、その後の`git ls-remote`で`codex/hq-return`が`6b9a4a28df3ffe12fde6ed2ff99b6a05716a2066`（parent `714ea2ab376330ab2f8a2a699914ca995062eb6e`、subject `Record patrol 210 independent verification`）へ進んだためfetchし、`codex/returns/hq.md`を実読した。blob SHAは`6036d0aecada813b1309f565eef02e0c300d85bd`。HQ210はP210 cutoff表の不一致が未解消であること、CORE P218のP209参照訂正が原典ref/path/blobと一致し、文書上訂正済みであることを確認している。これは文書参照の照合で、業務・実機原票の確認ではない。後読の再測定でもHQ先端は同SHAだった。
 
 構築212は開始時すでに到着済みで5資料を実読した。構築213は開始時未着であり、P212読了後およびHQ210読了後の再測定でもbuild-outは`2c0e31bef39a15facac33dc1d69c0c716bb666d1`（P212）のまま、213は未着・未読。P212が自身のcutoffでHQ209を未着としている記載は当時の表明で、今回の開始時にはHQ209が到着済みだったという観測と分けている。
+
+### HQ211後着の別cutoff
+
+HQ210の読了後に`ls-remote`でHQ211 `b340ec67229c37217fd76cc9227791a4d1106a2b`（parent HQ210、subject `Record patrol 211 independent verification`）を後着として観測し、fetch・追補を実読した。`codex/returns/hq.md` blob `9b6a85ac7b5262b85e4ab92fa5bacd5f27fc72ee`。HQ211は自身のcutoffでCORE P220などを照合し、P210 cutoff表の不一致は未解消、CORE P218のP209参照訂正は原典と整合と記録している。これは今回の開始時HQ210 tipに遡及しない別測定であり、文書参照の検証に限る。
+
+HQ211読了後の再測定でもHQ先端`b340ec67229c37217fd76cc9227791a4d1106a2b`、build-out先端P212 `2c0e31bef39a15facac33dc1d69c0c716bb666d1`。構築213/214は各測定時点で未着・未読。内容を推測で補っていない。
