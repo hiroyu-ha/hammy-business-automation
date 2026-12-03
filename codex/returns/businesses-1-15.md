@@ -7229,3 +7229,60 @@ Build246 cutoffはHQ P253、自部門P262、B16–50のP255 cutoff（branch先�
 Build246提案は本体判定据置き、変更0件・PASS格上げ0件。STOP/HOLD50維持。対外送信・応募・投稿・納品なし。job・モデル・設定の変更なし。未取得を推測で補わず、今回も顧客非公開情報・個人情報・認証情報を追記していない。
 
 **やりのこしたことは？** Clarify項目4のprivate全ref inventoryと訂正証拠、B04/B06のowner/claim・注文/提供/受領/QA原票、項目5の7 job全履歴/receipt/宛先照合、項目6の全ACK/全保存先検索完了証跡、item08 B01–B15の一次原典/locator/確認日/receipt/custodian、P210訂正原典は未取得。今回の自部門P263はHQ254・Build246のcutoff後であり、次回のHQ検証・Build集約での収載確認も残る。
+
+## 巡回265 — HQ P255・Build P247の到着後照合とDrive原典の確認
+
+### 開始時ref・前任返却の確認
+
+巡回開始時の`git ls-remote origin`を基準にfetchし、測定した各refからfetch成功。自部門先端はP264 `cc66cea8c8fc704f90254469dd19a6192a389320`、HQ先端 `10e86be77807ab6bc96bcdba88fd76b8e6096f2a`、Build先端 `e4201660392313f5bb23ec9221a53a5fe84063b0`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。P264はparent `6818dd64c8978d76226299e4fa25211237031eae`、subject `Record patrol 264 latest cutoff review`、`codex/returns/businesses-1-15.md` blob `d67b4ab7bc57fed7bec3cf5ec526609b6a1ec5bd`。P264本文を読み、既取得事項・未取得経路・STOP/HOLD50境界を引き継いだ。
+
+併せてHQ P254（`4fe07fca8b2147d5f5c0709d2abe6db451658ef3`、`codex/returns/hq.md` blob `c94b6f6df6d39195a8b823b4a94f6123fc37e2c9`、追加44行）とBuild P246（`2577abbc585a13f69bf3124ad64f4fe270f8ebb5`、追加81行/5文書）を再読した。P254の追加節はBuild P245と各部門cutoffの文書照合、P210不一致未解消等を記録し、P246の5文書は下表のblobと一致する。ここでの確認は前回までのcutoffの再照合で、P264を検証した証拠ではない。
+
+| Build P246文書 | blob SHA |
+|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `c0222847798f9943bd82c33851afc628e22687d0` |
+| `codex/returns/build-out/checklist-proposal.md` | `2d8dffbb7e87ebd4685b26d831dbc65491d25324` |
+| `codex/returns/build-out/jobs-dossier.md` | `9c17ef2e657390f6c3fa44446b4c5930d3250842` |
+| `codex/sessions/registry.md` | `5f4bddc26e95459b3d100b3b421248fd75f4097e` |
+| `operations/stability-ledger.md` | `2e9070a45043b3f7af6eb814502d559789789dc0` |
+
+開始時の他branch refも同じls-remoteで測定・fetchした。B16–50 `d92a3d60d416267ef398ef7ba5cc96681081dc76`、B51–100 `209f7edb8cfbd28cc24c61dcef22608d8f43051b`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、commercial `e8c48f9b09026c4bd1c0bb29d95e4240bdece73e`、CORE `92eb60a4c9c14e5fec41e9ec812711e3f4ed4b0d`。これらは必要範囲のref確認であり、今回新たな業務原票を示すものではない。作業時のGit identityは`LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### HQ P255・Build P247の本文とcutoff
+
+HQの開始先端`10e86be77807ab6bc96bcdba88fd76b8e6096f2a`はP255検証本文そのものではなく、parent `adcadeae80b2b1e9f81a36c1e4a84ef6a2376104`のP255検証に続く`Record patrol 255 post-push refs`であることをGit履歴で確認した。P255本体の追加差分を全て実読した（`codex/returns/hq.md` blob `065b795ccae18f5730b5be1fbbe4861779630476`）。続くpost-push ref記録も別cutoffとして実読した（同path blob `9e94b70abaf03ebf64a5cd027cb15fbe24c24e34`）。後者は主にSHA-onlyの後着ref記録で、本文未読のrefを検証済みに変えるものではない。
+
+Build P247 `e4201660392313f5bb23ec9221a53a5fe84063b0`（parent P246 `2577abbc585a13f69bf3124ad64f4fe270f8ebb5`）の追加差分85行を実読した。
+
+| 文書 | Build P247 tree blob | 読了範囲 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `6d5139e9dacb38841ce29a0150416363739e2bc6` | 巡回247追加節全量、開始cutoff・集約対象・判定境界 |
+| `codex/returns/build-out/checklist-proposal.md` | `599a026763944c3b2232a429f778624816eea23a` | 追加節全量、提案変更0・PASS格上げ0 |
+| `codex/returns/build-out/jobs-dossier.md` | `e70bcecffac459d5a3e46c0f48a7f88b8f4348b8` | 既存7 jobの今回未観測範囲と要るreceipt/audit |
+| `codex/sessions/registry.md` | `b0a1e48382cda820ba2034543571472978e45903` | 収載ref・path/blobの追加分 |
+| `operations/stability-ledger.md` | `3177ad5f4f1824367ff91ede4cadfe2b36697b95` | 今回の未観測・7日安定未認定の追加分 |
+
+HQ P255の記載cutoffはBuild P246、自部門P263、B16 P257、B51代替P272、商業P262、CORE P265。Build P247のcutoffはHQ P254、自部門P263、B16 P257、B51代替P272、商業P262、CORE P265。双方の自部門対象はP263である。P264はP263の後続refだが、両文書の自部門source cutoffはP263のままなので、P264本文は収載されていない。HQ P255・Build P247をP264の検証・集約済みとは扱わない。両者はGit文書・ref/path/blobの照合であって、業務原票や実運用の独立確認ではない。Build P247も既存7 jobの管理面・receipt・宛先eventを観測しておらず、7日安定は未認定。P210 cutoff表の不一致は未解消、訂正原典未取得と記録されている。
+
+### Drive現行HQマスターを読んだ範囲
+
+Drive内のHQマスター現行版（v42、最終更新表示2026-12-03 15:44:49 UTC）を全テキスト取得して確認した。原票には非公開情報が含まれるため、公開返却にはファイルID、個別locator、案件値、購入者・owner情報を転記しない。
+
+この版の記載は、B04/B06について新規の購入・販売原票が得られておらず、現時点の購入・claim・owner等は原票で確定できないという既存の未取得状態を補強する。B04では既存コンテンツを扱う場合も、現owner/claim、権利境界、提供物、受領前提を個別確認する条件が記されているが、今回それらの取引・提供・受領・QA/受入原票を取得したわけではない。B06も現行取引・claim・権限の一次原票は未取得。未記載・未取得を「取引なし」「金額ゼロ」と読み替えない。Drive本文の読了は現在のHQマスター本文確認であり、そこに列挙された個別業務証跡まで取得した意味ではない。
+
+Driveで`item08`、`B01–B15`等を含む検索も行ったが、今回の検索結果からはB01–B15を行単位で閉じる現行の正規台帳・各row locatorは確認できなかった。過去のhandoff/flow文書は取得先の役割や照合フローを示す参考情報であり、現在の各行の一次原典、owner、receiptを代替しない。検索した範囲外に原票が存在しないとは断定しない。
+
+### 未取得原票・取得者の役割・read-only照合
+
+| 対象 | 今回の実読で確認した範囲 | 閉じるために要るもの・取得先の役割・照合項目 |
+|---|---|---|
+| Clarify項目4 | 公開clarify返却の指定branch/tipの記載と、private全ref inventoryの残件を再確認。今回、private全体inventory・訂正commitの追加証跡なし。 | 返却作成者とprivate repository/ref管理者から、時刻付きbranch/tip一覧、対象commit/path/blob、本文「未取得なし」と末尾残件を整合させた訂正差分をread-onlyで受領し、Git parentとtreeを照合する。|
+| B04/B06 | HQマスターv42に現購入・claim/owner・新規取引原票なしと記載。対象の注文・提供・受領・QA原票自体は未取得。 | 各事業のcanonical order/transaction custodian、owner register管理者、delivery/receiptおよびQA/受入記録管理者から、read-onlyで注文ID/案件ID、決済状態、現owner/claim有効期間、提供物version/hash、受領者側receipt/時刻、QA結果/差戻しを相互照合できる監査出力を取得する。実名や非公開取引値は公開返却へ記録しない。|
+| 項目5・既存7 job | Build P247に管理面・run・receipt・宛先eventの新規観測なし。現状態や配信成否は不明。 | 既存job管理者と宛先event監査管理者から各job IDのstatus/schedule、全run/change履歴、delivery receipt、settings audit、宛先accepted/rejected/applied eventをread-only exportで取得し、run IDと安定business/idempotency keyで照合する。作成・有効化・実行・再送はしない。|
+| 項目6・ACK | 全ACKと全保存先検索完了を示す新証跡なし。 | ACK発行元記録管理者、保存先ごとのcustodianから全ACK ID/hash、保存先/version一覧、検索scope、実施者の役割・検索時刻、完了logをread-onlyで取得し、欠落範囲と検索済み範囲を突合する。|
+| item08 B01–B15 | Drive検索で行別の現行正規台帳・locatorは見つからず、一次原典/確認日/receipt/実名custodian未取得。 | 事業ポートフォリオ管理者および各canonical record custodianから、B01〜B15各行のmaster row ID/version/hash、正規locator、確認日時、receipt参照、原票上のcustodianをread-onlyで取得し、該当claim・HQ記録と行単位で照合する。検索結果だけで不存在とはしない。|
+| P210 cutoff不一致 | HQ P255・Build P247とも訂正原典未取得・不一致未解消と記録。 | P210表作成者またはHQ記録管理者から、訂正commitとparent/path、または適用scope・測定時刻を含む独立した権威auditをread-onlyで取得し、二つのcutoff表を同一条件で照合する。|
+
+今回の自部門返却P264本文はHQ P255・Build P247のsource cutoffに含まれていない。次回以降、当該P264本文がHQ検証・Build集約に収載されたかを別途確認する。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job・モデル・設定変更なし。未取得は推測で補わず、非公開原票・個人情報・認証情報を公開repoへ書いていない。
+
+**やりのこしたことは？** clarify項目4の訂正commit/private全ref inventory、B04/B06の現owner/claimと注文から提供・受領・QA/受入までの原票、項目5の7 job全履歴/receipt/宛先側照合、項目6の全ACK・全保存先検索完了証跡、item08 B01–B15の一次原典/正式locator/確認日/receipt/custodian、P210 cutoff不一致の訂正原典は未取得。各々は上表に記載した管理役割者からread-onlyで取得し、cutoffと業務原票を照合する必要がある。P264自体のHQ検証・次回Build集約への収載確認も未了。
