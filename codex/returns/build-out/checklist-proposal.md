@@ -672,3 +672,7 @@ HQ P183 `839550e0e672ecb9af60de2b0b410b4f6e66e5b6`およびB1 P186 `9d8193cc7561
 基準本体は引き続き `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。巡回192では判定を変更せず、PASS格上げなし。提案状態は本体同期のまま。HQ P188指定refは実測現HQ P189の祖先であり、現先端P189を別に読んだ。事業51–100の指定P192 SHAに対し実測先端はP193 `d404d136b00dd6092b0df91a4027a7aa14a32581`。詳細なref/path/blobと未取得は[FINAL-v2巡回192](FINAL-v2.md)・[registry巡回192](../../sessions/registry.md)。構築P190の45cdはbuild-out SHAで、feat先端は7c5のままと照合した。業務原票の未取得は継続。STOP/HOLD50維持。
 
 作業後ref測定ではB1/B16/commercial/COREが進んでいたが、内容は未fetch・未読で今回の根拠に含めていない。SHA-only cutoff記録は[FINAL-v2巡回192](FINAL-v2.md)・[registry巡回192](../../sessions/registry.md)。
+
+巡回193の追加read-only job peekはlatest-run metadataのみで、delivery/宛先受領/重複の原典証拠ではないため、チェックリスト判定に反映せず、現行本体との同期状態を維持する。日次記録は[安定台帳](../../operations/stability-ledger.md)を参照。
+
+作業後にHQ/B51先端が進んだrefはSHAのみ未読としてcutoff後表へ記録。内容を判定根拠にしていない。

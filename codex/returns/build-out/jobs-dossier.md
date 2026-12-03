@@ -899,3 +899,19 @@ Run details and latest result metadata were peeked at `2026-12-03 10:31 JST`; th
 | `6b05900f418481918dd2d08bec65ef5a` | enabled/active | 毎時45分 | `6db57e5f-9670-832c-ad61-7aa79c24e9fc` | 09:45 / 09:49:17 / 09:52:07 | completed, failure=false / unknown |
 
 delivery receipt、宛先受領/適用/拒否、全run履歴、schedule/settings変更audit、payload/idempotency keyと宛先側logによる重複照合はいずれも未取得。閉じる取得物は7 ID別「実行履歴」run詳細、各「配信/通知」receipt（recipient/status/time/message ID）、各「変更履歴」設定audit、recipient側のstable business ID/idempotency keyと受領/適用/拒否log。新規作成・変更・改名・再有効化・手動実行・再送なし。
+
+## 巡回193 — 当日7 ID read-only peek（2026-12-03 11:18 JST）
+
+既存IDを個別peek。以下の時刻はJST。`last run`と`latest result`のID一致、recorded status completed、failure=falseを確認。各latest result本文は集約に複製していない。delivery statusは全件unknown。
+
+| Job ID | 状態 | 周期 | latest run ID | 予定 / 開始 / 完了（JST） | result metadata / delivery |
+|---|---|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | enabled / active | 毎日09:00・15:00・21:00 | `e7892fc4-a278-8329-86b2-435a2a1562e3` | 12/03 09:00 / 12/03 08:59:49 / 09:04:35 | completed, failure=false / unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | enabled / active | 毎時 | `49933766-05a8-8333-908c-8436108a124d` | 12/03 11:09:49 / 11:08:03 / 11:10:44 | completed, failure=false / unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | disabled / finished | 毎時、11/30 23:00 JSTまで | `5159a553-8018-8332-a65a-06faa58a1a75` | 11/30 23:00 / 23:01:48 / 23:07:57 | completed, failure=false / unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | enabled / active | 毎日09:30・15:30・21:30 | `e962b313-4790-8332-9d5d-b43afea1a225` | 12/03 09:30 / 09:30:32 / 09:35:10 | completed, failure=false / unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | enabled / active | 毎日08:00 | `83e1c0da-3b30-8323-96d5-9457fea27f4b` | 12/03 08:00 / 07:59:31 / 08:04:05 | completed, failure=false / unknown |
+| `6b05ba93e590819189c44d2e0b766710` | enabled / active | 毎日09:00・15:00・21:00 | `86438cd9-be54-8323-b25b-3d9f3372198d` | 12/03 09:00 / 08:58:01 / 09:00:23 | completed, failure=false / unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | enabled / active | 毎時45分 | `57258190-bc04-8323-8b7e-2f6e72a48f26` | 12/03 10:45 / 10:47:54 / 10:50:28 | completed, failure=false / unknown |
+
+delivery receipt、recipient受領/適用/拒否、全run履歴、settings変更auditはいずれも未取得。7件のrun IDが相互に異なることは観測できるが、payload・stable business ID/idempotency keyと宛先側ログを結ぶ独立重複照合は未実施で未確認。復旧事象の有無も全履歴なしには断定できない。読み取り専用peekのみ。jobの作成・変更・改名・再有効化・手動実行・再送なし。

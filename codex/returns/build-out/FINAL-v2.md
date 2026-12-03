@@ -2317,7 +2317,7 @@ HQ P189が文書内で報告するB51 tip `3358f823…` と、今回の開始時
 
 ### 未取得と境界
 
-current owner/claimと各業務原票、B04/B06・B20/B35/B44/B41/B45・B63/B86/B96/B97/B73・item08の原典、Windows原票11群、CMD1020 ACK/検索完了証跡、job全履歴/receipt/settings audit/宛先側独立重複照合、商業trackerと最新照合日、7日安定は未取得/未成立。各々の閉じる情報源は本FINALの既存未取得表と各部門返却に記録した。今回jobs/stabilityのライブ観測は追加していない。既存7 jobの変更・新規作成・再有効化・実行・再送なし。
+current owner/claimと各業務原票、B04/B06・B20/B35/B44/B41/B45・B63/B86/B96/B97/B73・item08の原典、Windows原票11群、CMD1020 ACK/検索完了証跡、job全履歴/receipt/settings audit/宛先側独立重複照合、商業trackerと最新照合日、7日安定は未取得/未成立。各々の閉じる情報源は本FINALの既存未取得表と各部門返却に記録した。その後、2026-12-03 11:18 JSTに既存7 jobをread-only peekし、jobs-dossierとstability ledgerへ当日メタデータを記録した。既存7 jobの変更・新規作成・再有効化・実行・再送なし。
 
 STOP/HOLD50維持。対外送信・応募・投稿・納品なし。判定変更/PASS格上げなし。公開repoへ顧客・個人情報・認証情報・非公開原本を追加していない。
 
@@ -2333,3 +2333,16 @@ STOP/HOLD50維持。対外送信・応募・投稿・納品なし。判定変更
 | `codex/businesses-16-50-return` | `bcc1170e98d72cc80c94f8be9529d0deaf1f0974` | `a46e3fbfe4588f1e068d373d98533a1f5464b4fb` | cutoff後、未fetch・未読 |
 | `codex/commercial-return` | `98089f3cca781c8af61e1fc71eb5850e0bc05c82` | `8bed97f35803aec0032cd62b8c2e3de490a60348` | cutoff後、未fetch・未読 |
 | `codex/core-return` | `e1e2277527ac7ccec0ea0f10f52b2c044f8c90ee` | `7dedcbb2f11d19d0068f2792056e4a0e1ff59bbc` | cutoff後、未fetch・未読 |
+
+### 当日7 jobのread-only peek（2026-12-03 11:18 JST）
+
+返却文書の読了後、既存7 IDを個別peekした。6件はenabled/active、集中job `6b0637c0d84c81918b39426079e2bdbe` はdisabled/finished。各latest result IDはlast run IDと一致し、metadataはcompleted・failure=false、delivery statusは7件ともunknown。記録は[`jobs-dossier.md`](jobs-dossier.md)と[`stability-ledger.md`](../../operations/stability-ledger.md)にある。本文結果を公開集約へ転記せず、recipient受領・適用・重複の独立検証はしていない。設定変更・新設・再有効化・手動実行・再送なし。単日観測であり、7日安定とは認定しない。
+
+### 巡回193 作業後のref再測定（未読cutoff）
+
+job peekと記録追記後の `git ls-remote --heads origin` でHQとB51の先端前進を観測。いずれもSHAのみで、fetch・本文実読なし。今回の開始cutoffへ遡及収載しない。
+
+| branch | 開始時tip | 作業後観測tip | 扱い |
+|---|---|---|---|
+| `codex/hq-return` | `a87beea7652b27aa054b7df2f163a6c9d343ef5a` | `b962f25e14f06c66ff886073f4145f8110969e88` | 後着、未fetch・未読 |
+| `codex/businesses-51-100-return` | `ef4866ef3945067cde55ddce1ea99f0d7ed9f72e` | `f88f993b8c348ed8e2295fbb25bac4c3cf2b28c5` | 後着、未fetch・未読 |

@@ -1812,3 +1812,16 @@ HQ P189本文が記すB51 `3358f823…` と開始時実測B51 P193 `d404d136…`
 | B16–50 | `a46e3fbfe4588f1e068d373d98533a1f5464b4fb` | cutoff後・未fetch/未読 |
 | commercial | `8bed97f35803aec0032cd62b8c2e3de490a60348` | cutoff後・未fetch/未読 |
 | CORE | `7dedcbb2f11d19d0068f2792056e4a0e1ff59bbc` | cutoff後・未fetch/未読 |
+
+### 巡回193補記 — 7 job read-only観測
+
+2026-12-03 11:18 JSTに既存7 IDを個別peek。6 active/enabled、集中ID `6b0637c0d84c81918b39426079e2bdbe` はdisabled/finished。last runとlatest result ID一致、metadata completed/failure=false、delivery unknown。job ID/run ID/時刻と未取得は`codex/returns/build-out/jobs-dossier.md`および`operations/stability-ledger.md`へ記録。重複の独立照合・receipt/settings auditは未取得。job設定変更なし。
+
+### 巡回193 作業後のref（先端のみ・未読）
+
+最終 `git ls-remote` でHQとB51が開始時cutoff後に前進。SHAのみ記録し、fetch/実読せず今回対象に含めない。
+
+| branch | observed tip | status |
+|---|---|---|
+| HQ | `b962f25e14f06c66ff886073f4145f8110969e88` | 後着・未fetch/未読 |
+| B51–100 | `f88f993b8c348ed8e2295fbb25bac4c3cf2b28c5` | 後着・未fetch/未読 |
