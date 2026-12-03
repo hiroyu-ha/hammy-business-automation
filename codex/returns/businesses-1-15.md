@@ -4548,3 +4548,61 @@ custodian表記は役割であり、実名のownerや正規locatorを確認し�
 この返却P210はHQ202検証cutoff（自部門P207）および構築204 cutoff（自部門P207）より後なので、HQ検証済み・構築集約済みとは扱わない。次回、後続HQ/build-outの実在ref・本文・cutoff表で収載を確認する。
 
 **やりのこしたことは？** HQ203・構築205は今回開始時に未着。clarify項目4の作成者訂正commitと全branch/tip原票、B04/B06それぞれの購入者/宛先/現owner/claim/注文から受領までの原票、7 jobの全履歴/settings audit/receipt/recipient照合、CMD1020全ACK・全保存先検索完了証跡は未取得。P210返却のHQ検証・次回構築集約での収載確認もこれから。P203出典の完了報告は未確認のまま。
+
+## 巡回211 — HQ203・構築205実読反映、item08と項目4の再突合（2026-12-03 JST）
+
+### 開始時先端・取得範囲
+
+開始時に`git ls-remote --heads origin`で全headを実測し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`を実行。両方成功。開始時のref一覧は下記。repo-local identityは`LPアトリエハマ <lpatorieham@gmail.com>`で、直前先端を`git log`で確認した。
+
+| branch | 開始時tip |
+|---|---|
+| `codex/build-out` | `41e098d69fdc1c60be4af7020da104b20dce9903` |
+| `codex/businesses-1-15-return` | `88e1421a51d80ebbf12642fd0f5f4a6f4d742a9b` |
+| `codex/businesses-16-50-return` | `2c206c449bfb08fc1dfaf232c920c1ce3317afab` |
+| `codex/businesses-51-100-return` | `5a7204fd896f6d1dfcc61def625ca30f3d0ca87f` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `codex/commercial-return` | `31088cef8950f7b530804270bdf9f980fa4206c8` |
+| `codex/core-return` | `e4a9e7e78c219b0c78ab05b4083b3f475e501dc6` |
+| `codex/hq-return` | `9e1d2efeaf6219058c7009c0bd8e7f3fdf6ca7c0` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+
+自部門P210 `88e1421a…`は前巡回完了SHAと一致。fetch後も当該refは開始実測値のままだった。
+
+| 資料 | 実読ref・path — blob SHA | cutoff・確認事項 |
+|---|---|---|
+| HQ巡回203 | `codex/hq-return@9e1d2efeaf6219058c7009c0bd8e7f3fdf6ca7c0`、`codex/returns/hq.md` — `78b5ccb1d2eb9f402d80d85f9b0ec595ce997668` | 巡回203節と部門cutoff表を実読。自部門の検証対象はP209 `0e71609778d435663f08e607e98dfe3a0ef568f3`／返却blob `db558fa6580b3478a0818d5700e82ddf21a5e4b7`。現P210は後続で、HQ203検証済みではない。確認はGit文書/path/blobに限られ、業務原票の独立検証ではない。|
+| 構築巡回205 | `codex/build-out@f099828c693d1b37b2ea0b5a67289c1f948389f6`（開始時tip `41e098d69fdc1c60be4af7020da104b20dce9903`の親・集約本体）、`codex/returns/build-out/FINAL-v2.md` — `a0a941dbe062e0ada707b684dad6187a5b1f8610`; `checklist-proposal.md` — `36bbe3fa25aa4d5695861e262ffda31e063d7fa9`; `jobs-dossier.md` — `c9e1363259aab06cf2e85073f350970b50802355`; `codex/sessions/registry.md` — `406e85a08272081f4eb29ce8439b61feae292003`; `operations/stability-ledger.md` — `0584ba71c62e91122c629c9dc77b28d1a692914a`. | P205 cutoff表は自部門P209 `0e716097…`／blob `db558fa…`。現P210は後続で未収載。checklist提案は02/19=PASS・他18項目は本体同期、判定変更なし。jobs dossierとstability ledgerはP205の単日metadataで、配信成否・7日安定の証明ではない。|
+| 構築205の後着ref記録 | `codex/build-out@41e098d69fdc1c60be4af7020da104b20dce9903`、FINAL-v2 — `9d0e652c210b5206f4773311ec7b71f3d946ae86`; `codex/sessions/registry.md` — `61fd1e17a5b1085e03d4bb9a52c2eab5ac9222de` | subjectは`Record post-cutoff patrol 205 refs`。FINAL-v2とregistryに読了後ref測定の追記があるが、新しい集約cutoffではない。巡回206集約はref上未着・未読。|
+
+### HQ203・構築205の自部門所見とitem08
+
+HQ203と構築205はそれぞれ自部門P209をcutoffとしており、巡回211の自部門P210返却は両方の評価・収載範囲外。したがって本返却の新規記述を検証済み・集約済みとはしない。
+
+項目08は`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`の判定に従い`Not retrieved`のまま。事業1–15の各事業について閉じるのに必要なものは、対応関係を確定した事業ID、最新進捗イベントと状態、原典の正規locator/レコードIDと版、確認日（時刻帯込み）、根拠event/receipt、次actionと担当role/開始条件、現owner/claimとSTOP条件。今回読んだHQ203・構築205はP209のGit返却を収載するだけで、P210以後の現況レコードを補わず、上記を15事業分の原票で確定していない。以前の項目08表は2026-12-02の限られた資料照合結果・現況未取得記録として扱い、今回の確認日に更新したり、本番状態へ拡張しない。B07–B15の仮ラベルは公式ID対応表と照合されるまで仮のまま。次の経路はHQ事業別status/claim台帳のcustodianからID対応表と個別current row/event key/private locatorを取得し、各rowの原典custodianから更新履歴・確認日・次actionの裏付けをread-onlyで結ぶこと。
+
+構築205 FINAL-v2は横断残件にも「item08各50事業の一次記録/custodian未取得」と記載する。これは業務原票の不存在証明ではない。HOLD50は維持する。
+
+### clarify項目4の訂正状態 — 原文との再照合
+
+巡回210追記では「本文・末尾の矛盾と訂正commit未確認が継続」とまとめていた。今回、現ref`codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8`の`codex/returns/02-history-jobs-cmd1020.md`（blob `5fdb5184cf707299728e1dd0c491df254c274f7a`）全文を再読したところ、本文は`aibf-handoff-20261127`のtip `4f72bab9b7389f6a0d242f4a01ab73cb4ef187c3`と別branch `aibf-audit-20261130`のtip `9d8c44308c0799571e99b783997457dfb8840329`を明記し、確認対象tip自体は特定されていた。一方、同ファイル末尾の「未取得」一覧は4についてbranch名と`4f72bab…`の確認を再び要求しており、本文との食い違いが残る。従って正確な状態は「指定branch/tipは本文に記載・確認済みと報告されている。全private branch/tip一覧は未取得。末尾の古い未取得行を作成者が訂正したcommitは現行path historyで確認できない」。この説明でP210の過大な「訂正未確認」表現を補正するが、作成者による文書全体の訂正完了とは扱わない。
+
+### B04/B06、項目5/6の未取得・次経路
+
+| 対象 | 要る原票 | 持ち主と次の取得経路 | 巡回211時点 |
+|---|---|---|---|
+| B04購入者・宛先・注文→提供→受領 | B04固有の商品/版、stable order ID、購入資格、正規recipient ID、決済/取消/返金event、提供版/hash、配信status/receipt、受領eventを同一注文IDでつなぐ記録。 | B04取引台帳custodianとrecipient記録custodianに正規private locatorを依頼し、媒体/配信custodianのreceiptを同IDでread-only結合。 | 全て未取得。宛先推測・提供なし。|
+| B04現owner・claim | owner current row・scope・有効期間・引継ぎ/access audit。別にclaim ID/holder/scope/発効失効/status/提供条件/history。 | HQ owner台帳custodian・B04 account custodian、およびHQ claim台帳custodianからB04別row/history/locatorを得て別々に照合。 | 実名owner・claim・正規locator未取得。|
+| B06購入者・宛先・注文→提供→受領 | B06固有の商品/版、stable order ID、購入資格、正規recipient ID、決済/取消/返金event、提供版/hash、配信status/receipt、受領eventを同一注文IDでつなぐ記録。 | B06取引台帳custodian・recipient記録custodian・媒体/配信custodianにB06固有locatorを求め同order IDで結合。 | 全て未取得。B04記録で代用しない。|
+| B06現owner・claim | B06 owner current row・scope・有効期間・引継ぎ/access audit。別にclaim ID/holder/scope/発効失効/status/提供条件/history。 | HQ owner台帳custodian・B06 account custodian、およびHQ claim台帳custodianからB06別row/history/locatorを取得。 | 実名owner・claim・正規locator未取得。|
+| 項目5・既存7 job | 7 ID全run履歴、schedule/timezone、設定変更/停止audit、run別宛先/delivery/receipt、受領/適用/拒否、stable business ID/idempotency keyの重複照合。 | Automation管理者が管理画面/APIのread-only全履歴・settings audit・delivery detailを提供。delivery custodianと各recipient権威ログcustodianが同期間・同IDで突合。 | 構築205記録のpeekは単日metadata。全履歴、receipt、宛先側照合、7日連続安定証跡は未取得。job操作なし。|
+| 項目6・CMD1020 | 対象版/hash・発行時刻・issuer、recipient全数、ACK別ID/hash/status/time、実使用全保存先、検索範囲/期間/権限/時刻/完了結果。 | 正規issuerが版とrecipient母集団・保存先一覧を示し、各recipient ACK custodianとHQ/CORE記録custodianが全保存先を検索し完了証跡を提出。 | 全ACK・全保存先検索完了証跡は未取得。`BLOCKED`のまま。|
+
+役割名は取得上の持ち主区分であり実名ownerの確認ではない。Drive/Windows/recipient原票への新規照会は行わず、非公開値を公開返却に加えていない。
+
+### 境界・後着区分
+
+開始時refでは構築205集約`f099828c…`を実読でき、先端`41e098d…`はその後のP205後着ref記録とcommit diffで確認した。P206集約は未着・未読。HQ203は到着・実読済みだが、現返却P210はHQ203 cutoff=P209より後。基準featは`7c5bc3676093a65d7c60865734f8ca683a3f5dc5`で、判定変更・PASS格上げなし。STOP/HOLD50維持。対外送信・応募・投稿・納品・照会文送信なし。job変更・新規作成・再有効化・実行・再送なし。
+
+**やりのこしたことは？** HQ203・構築205はいずれも自部門P209までで、P210の検証/集約確認が残る。構築206は開始時未着。item08の15事業分最新状態・確認日・正規原典locator・次actionを原票で埋めること、B04/B06のowner/claim/注文から受領までの原票、7 job全履歴/receipt/settings audit/recipient照合、CMD1020全ACK・全保存先検索証跡を取得することも未完了。clarify項目4はbranch/tipは本文にあり、全branch/tip inventoryと末尾未取得行の作成者訂正commitが未取得/未確認。
