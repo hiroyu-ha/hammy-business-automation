@@ -1092,3 +1092,9 @@ P251後測定のHQ/B1/B16/商業/CORE前進refはSHA-onlyで未読のため、�
 ## 巡回256 — 証跡同期（判定据え置き）
 
 本体参照 feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5 の acceptance/checklist-20.md blob dd1b16165bcaf1d9b6c787953464a0cf4548dd1e。P256で読了したHQ P264・各部門返却はGit文書照合で、権威業務原票の取得ではない。現行状態列からの変更なし、判定変更0・PASS格上げ0。HQ P265/B1 P274は未着。B51代替P286はGit本文読了だがタスク画面上の状態未確認。未取得・未解消事項と出典は[patrol-256.md](patrol-256.md)。
+
+## 巡回257 — 20項目判定同期（据置き）
+
+現行本体 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` の `acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`を参照。今回のHQ/部門返却は公開Git文書のcutoff照合であり、業務原票の独立取得を示さないため、20項目の判定を全て現行本体どおり据置き（変更0、PASS格上げ0）。本体checklistは編集しない。返却本文・blob・未取得の閉じる情報源は[patrol-257.md](patrol-257.md)。P210は訂正要・未解消、clarify項目4は未解消。STOP/HOLD50維持。
+
+巡回257の現行本体判定一覧を再照合：PASS 01/02/03/19、Difference found 05、In progress 04/09/10/11/12/16/17/18/20、Not retrieved 06/07/08/13/14/15。全20件を据置き、変更0・PASS格上げ0。本体参照SHA/blobと理由は[巡回257記録](patrol-257.md)。
