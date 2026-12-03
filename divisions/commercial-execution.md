@@ -944,3 +944,13 @@ HQ199はDrive master参照・文書検索を記すが、正規row/key/locatorに
 文書cutoffの確認は業務原票の確認ではない。照会文は送信しない。STOP/HOLD50維持、対外送信・投稿なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？** HQ201の到着後実読、P207のHQ検証・構築次回集約確認、3項目の原票取得と本部照合。
+
+## 巡回209 — HQ201 / 構築202 cutoff再確認
+
+- 開始時の `git ls-remote --heads origin` とfetchに成功。自部門 `codex/commercial-return`=`1fd8521a9777d76986aa8ee7a61c3644834fc76f`、HQ=`ef5c236207f5a0bd0706f0d7de3da65d87f73311`、構築先端=`1c00052f4b7b4a13c1c27d6f57ae9f27e3a86714`、feat=`7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。
+- HQ201 `codex/returns/hq.md` blob `ed61fe4eacce933f9f5a418877867e04fef1d0bd` の巡回201節全文と、構築202 `codex/returns/build-out/FINAL-v2.md` blob `4620c43fbd4b70c0ab50569c74adb4d7a231816d` の巡回202節全文を実読した。両cutoffとも商業P206 `561945826b5c8e6ff656774bf46a5bcc213076c8`。自部門P208は後続で、未検証/未集約。
+- 13:53の本部観測は構築203実行中・未着だったが、本巡回開始の実測先端 `1c00052…` はcommit subject `Aggregate patrol 203 source returns`、commit timestamp 13:40 +09:00で、P203節の存在を示した。このため203を「未着」と記さない。依頼の反映cutoffは202のためP203内容は結論に使用していない。表示時点間の差は要再確認。
+- 正規tracker/custodian、実担当者、公式最新照合日は引き続き未取得。必要原票・持ち主役割・取得経路は返却本文とhandoffへ追記済み。照会文は未送信。
+- STOP/HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。定期job変更・新規作成なし。
+
+**やりのこしたことは？** 正規tracker・custodian・実担当者・公式照合日の原票を取得して本部照合すること。次回cutoffでP203の集約とP208返却の検証状態を確認すること。

@@ -2261,3 +2261,41 @@ HQ200 `codex/hq-return@72851480fe2878d1ac09718dc4d5ca04c77c1f4d`（`codex/return
 HQ200と構築201/202の文書確認は業務原票の取得・真正性の証明ではない。HQ201は未着・未読。P207は構築202 cutoff後で未集約。照会文は送信していない。STOP/HOLD50維持、対外送信・投稿なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？** HQ201到着後に実読しP207の検証範囲を確認すること。P207を構築の次回集約で確認すること。3項目の原票とowner/claimを持ち主から取得し、本部が照合すること。
+
+## 巡回209 — HQ201検証・構築202集約の反映
+
+### 開始時の実測・取得範囲
+
+開始時に `git ls-remote --heads origin` を実行し、全branch先端の実測に成功した。関係refを明示refspecでfetchし、取得後の先端を確認した。
+
+| branch | 開始時の実測先端 | 扱い |
+|---|---|---|
+| `codex/commercial-return` | `1fd8521a9777d76986aa8ee7a61c3644834fc76f` | 本返却の開始先端 |
+| `codex/hq-return` | `ef5c236207f5a0bd0706f0d7de3da65d87f73311` | HQ巡回201検証を実読 |
+| `codex/build-out` | `1c00052f4b7b4a13c1c27d6f57ae9f27e3a86714` | ls-remote時点の最新先端。commit subjectはAggregate patrol 203、committer timestampは2026-12-03 13:40:28 +09:00。下記のcutoff相違を参照 |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 基準branch |
+
+実読資料:
+
+- HQ `codex/hq-return@ef5c236207f5a0bd0706f0d7de3da65d87f73311` の `codex/returns/hq.md`（blob `ed61fe4eacce933f9f5a418877867e04fef1d0bd`）から巡回201節全文（同ファイル内の該当節）を実読。HQ201の商業文書cutoffはP206 `561945826b5c8e6ff656774bf46a5bcc213076c8`。HQ201は返却・Git参照の文書照合で、tracker原票、実担当者、公式日付field/logの独立取得ではない。
+- 構築 `codex/build-out@e02a60fb0325a6605e044baa8432a33b98d34952` の `codex/returns/build-out/FINAL-v2.md`（blob `4620c43fbd4b70c0ab50569c74adb4d7a231816d`）から巡回202節全文を実読。構築202の商業cutoffもP206 `561945826b5c8e6ff656774bf46a5bcc213076c8`。この返却から確認したのはFINAL-v2の当該節であり、構築の補助文書や各原票を読了したとはしない。
+
+本部からの13:53時点観測では構築203は実行中・未着とされた。一方、本巡回開始時の `ls-remote` は構築203を含む `1c00052…` を返し、そのcommit subject・時刻およびFINAL-v2の巡回203見出しも確認できた。したがって本巡回では「構築203未着」とは記録しない。時点の異なる観測間に差があるため、依頼どおりの反映範囲は構築202で止め、203の内容はこの巡回の所見・照合結論には使わない。203を未読とは主張しない（先端・見出し・cutoff記載を識別する範囲を見た）。正確な公開/完了時刻はcommit timestampだけでは確定しない。
+
+### 自部門返却との照合
+
+開始時の自部門3文書は、`codex/returns/commercial-execution.md` blob `9c5601baff7f7588895c2aa24052b1c6a658ee49`、`codex/returns/commercial-owner-handoff.md` blob `2a164a0d15e47047edabe08e08ab60ffee4ea792`、`divisions/commercial-execution.md` blob `aad8af2821f2d1ed14198aa7de3e5968a9be9776`。巡回208記録ではHQ200がP205を検証、構築202がP206を集約したcutoffとしている。今回実読したHQ201もP206、構築202もP206で一致する。現在の自部門開始先端はP208であり、P206より後続のためHQ201検証済み・構築202集約済みとは扱わない。これはcutoff一致の文書確認で、業務原票の確認ではない。
+
+### 未取得項目 — 要る原票・持ち主・次の取得経路
+
+| 項目 | 要る原票 | 持ち主の役割 | 次のread-only取得経路・本部照合 | 状態 |
+|---|---|---|---|---|
+| 正規tracker・custodian | 責任/ACL台帳の根拠行、正式tracker登録行（名称・locator・対象tab/field/log）、閲覧権限原票 | 責任/ACL台帳管理者、tracker登録管理者 | 責任行からcustodian役割とscopeを特定し、登録locator・ACL・実trackerの対象tab/logを照合 | 未取得 |
+| 実担当者 | 対象scope・適用期間付きの現行割当行、owner/claim欄、変更履歴と根拠locator | 責任表管理者、または原票で確認したcustodian | 現行割当と履歴をread-onlyで取得し、scope・有効期間・claimの一致を本部が確認 | 未取得 |
+| 公式最新照合日 | 正規trackerの日付fieldまたは公式照合log原記録（field定義、値、timezone、記録時点） | 確定trackerの該当field/log閲覧権限者 | tracker本体と公式logをread-onlyで参照し、date fieldの意味・timezone・最新記録を本部が照合 | 未取得 |
+
+trackerの現物・custodian・実担当者・公式照合日は未取得のまま。原票が返るまでは日付・氏名・案件情報を補わない。依頼文は下書きのままで送信しない。
+
+STOP・HOLD50維持。対外送信、応募、投稿、納品、定期jobの変更/新規作成/再有効化なし。判定変更・PASS格上げなし。未取得は推測で埋めない。
+
+**やりのこしたことは？** 正規tracker/custodianの登録・ACL原票、適用期間付き現担当割当、公式日付field/logを各持ち主から取得し、本部が照合すること。自部門P208はHQ201と構築202のP206 cutoff後で、検証・集約は未了。構築203は本巡回開始時の実測で存在したが、依頼範囲上の照合対象には含めていないため、次回の明示cutoffでP203の取扱いを確定すること。
