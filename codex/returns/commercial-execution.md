@@ -4595,3 +4595,21 @@ P210 cutoff表は**訂正要・未解消**。HQ P250/Build P242にも訂正commi
 - 正規tracker/custodian・ACL、実assignment/claim、公式date field・最新確定audit eventの原票取得と本部照合。
 - P210不一致の訂正commitまたはscope・時刻付き権威原典の取得、訂正要否の確定。
 - 商業P259の後続HQ検証・Build集約への収載確認。
+
+## 巡回261 — HQ251／Build243とtracker候補の確認
+
+開始時の`git ls-remote origin`で商業P260 `dc986870a9d8e7b9420bfe9fc84043bd77880a06`、HQ P251 `0ecaa0c9acd00e2cd8b699a94a93ad7a887e3474`、Build P243 `a814b6bba0b2e93a7e552e41ba25ab1b44ef649c`を含む対象refを再測定し、その状態からfetchした。HQ P251の`codex/returns/hq.md` blob `430d67c78aeb9931ef2874933654ea6ef562e441`とBuild P243の`codex/returns/build-out/FINAL-v2.md` blob `cc269beb6ded400680e59786281366cd15d8eaa3`を実読。両文書は商業P259（`8815ea110ed060802dbda24f832bb7fe96e3f32f`）の返却3文書をpath/blobで記録し、P259をP258 cutoffの後続として区別する。今回開始時の商業P260はP259の子であり、上記HQ/Buildの記録範囲より後のrefとして分ける。Git文書の参照照合は業務原票や実claimの独立検証ではない。
+
+P260 treeの返却blobは execution `fc261cb1fb6464b61450a6237c22d0d854dc8238`、owner handoff `12f19af295f14035366379b3d047860ea2c86a22`、division `340ca003ac3c52b37bef420ff902eb4fb953419e`。この更新ではDrive上の候補スプレッドシートを読み取り専用で探索し、メタデータと関連タブの見出しのみを確認した。一般的な「最終更新」「日付」「測定日」欄は見えたが、公式照合日を定義するfield仕様・確定audit event・custodian権限は確認できない。候補を正規trackerとは認定せず、案件行データ・案件値は記録していない。公式最新照合日は未取得のまま。
+
+正規tracker/custodian・ACL、実assignment/claim、公式date field/latest audit eventの原票と本部照合、およびP210 cutoff不一致の訂正根拠または独立時点差原典は引き続き未取得。P210は訂正要・未解消。STOP・HOLD50維持、照会文送信なし、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし、モデル・設定・job変更なし。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian・ACL、実担当者assignment/claim、公式date fieldと最新確定audit eventの原票取得および本部照合。
+- P210 cutoff不一致の訂正根拠またはscope・時刻付き独立原典を取得し、訂正要否を確定。
+- 商業P260以降のHQ検証・Build集約の後続cutoff確認。
+
+#### 巡回244 Build集約の後着読了
+
+開始後の再測定でBuild P244 `be9644221c30188f875e3d93d8529c9be39ab857`を観測し、fetchして本文を追加実読した（parent P243 `a814b6bba0b2e93a7e552e41ba25ab1b44ef649c`）。FINAL-v2 blob `7f4e665a74b9718962a4c7f9aa90942f15be83cc`はHQ P251の検証範囲がBuild P242までである区別、商業P260の3 path/blob、P210不一致未解消を記録する。Build P244の後着実読をP243開始cutoffと混同しない。tracker/custodian・assignment・公式照合日も未取得のまま。

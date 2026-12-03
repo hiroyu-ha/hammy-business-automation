@@ -1925,3 +1925,15 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 tracker/custodian、実担当者assignment/claim、公式照合日field/latest audit eventは未取得・本部未照合。必要原票・持ち主役割・承認済みread-only取得経路はhandoff巡回260表に記録。P210 cutoff不一致は訂正要・未解消。照会文は送信していない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更/PASS格上げなし、モデル・設定・job変更なし。
 
 やりのこし: tracker/custodian・assignment/claim・公式照合日原票取得と本部照合、P210不一致の根拠取得・訂正要否確定、商業P259の後続cutoff収載確認。
+
+## 巡回261 — 状態更新
+
+開始時`git ls-remote`実測・fetch: commercial P260 `dc986870a9d8e7b9420bfe9fc84043bd77880a06`; HQ P251 `0ecaa0c9acd00e2cd8b699a94a93ad7a887e3474`; Build P243 `a814b6bba0b2e93a7e552e41ba25ab1b44ef649c`. HQ `codex/returns/hq.md` blob `430d67c78aeb9931ef2874933654ea6ef562e441`、Build `codex/returns/build-out/FINAL-v2.md` blob `cc269beb6ded400680e59786281366cd15d8eaa3`を実読。HQ/Build文書上の商業P259はP258 cutoff後の文書refとして扱い、今回開始時P260はその次のrefと区別。業務原票の照合とはしない。
+
+Drive候補スプレッドシートは読み取り専用でメタデータと関連タブの見出しに限定して確認。見出しの汎用「日付」「最終更新」「測定日」から公式照合日を確定することはできず、候補の正規tracker性・custodian/ACL・最新確定audit eventも未取得。案件行データを返却に記録していない。正規tracker/custodian・assignment/claim・公式date field/audit eventの必要原票、持ち主役割、取得経路、本部照合点は`codex/returns/commercial-owner-handoff.md`巡回261節に記載。
+
+P210 cutoff不一致は訂正要・未解消。訂正根拠または独立時点差原典なし。照会文は送信していない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし、モデル・設定・job変更なし。
+
+やりのこし: tracker/custodian・ACL、assignment/claim、公式照合日field/audit eventの原票取得と本部照合; P210訂正原典または時点差原典の取得と訂正要否確定; commercial P260の後続HQ検証・Build集約cutoff確認。
+
+開始後の後着Build P244 `be9644221c30188f875e3d93d8529c9be39ab857`（parent P243 `a814b6bba0b2e93a7e552e41ba25ab1b44ef649c`）を再測定後にfetchし、FINAL-v2 `7f4e665a74b9718962a4c7f9aa90942f15be83cc`ほか更新文書を実読。P244は商業P260のpath/blobを記録し、P210不一致を訂正要・未解消、tracker原票を未取得としている。後着分として別cutoffで反映し、開始時HQ251/Build243の状態とは混同しない。
