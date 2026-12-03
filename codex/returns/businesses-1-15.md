@@ -3318,3 +3318,69 @@ HQ P183の対象は自部門P185までであり、自部門P186/P187をHQ検証�
 今回実読したのはHQ/構築/clarify/自部門のGit上の返却文書とcutoff、path/blob参照であり、Driveの非公開原票や業務システムの一次証跡を新規取得していない。STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。定期jobの変更・新設・再有効化・手動実行・再送なし。
 
 **やりのこしたことは？** clarify項目4の作成者訂正commit、B04/B06の宛先・owner・claim・注文からrecipient受領までの一次原票、7 jobの全run履歴/settings audit/delivery receipt/宛先適用と重複照合、CMD1020の全ACK・全保存先検索完了証跡は未取得。今回追記した自部門P187に対するHQ独立検証と、次回build-out集約への収載も未確認。
+
+## 巡回188 — HQ183・構築187 cutoff照合と未取得項目の更新（2026-12-03 JST）
+
+### 開始時ref測定・fetch
+
+開始時に `git ls-remote --heads origin` で全branch先端を測定し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行した。fetchは成功し、対象先端は一致した。
+
+| branch | 開始時先端 |
+|---|---|
+| `codex/businesses-1-15-return` | `fa04f575f3ea1fbbf24e3671495346cff124a75a`（P187）|
+| `codex/hq-return` | `839550e0e672ecb9af60de2b0b410b4f6e66e5b6`（P183）|
+| `codex/build-out` | `56d8a120918fd0e54a879606bbe0372f0982b53d`（P187）|
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `codex/businesses-16-50-return` | `6818a2ccfa692d65d1b2898b96466a04dd7f2f18` |
+| `codex/businesses-51-100-return` | `3d5752470aeb96e0aec416fb59d0b73be820a7c5` |
+| `codex/commercial-return` | `f1ce25296eb6b004e198381b5a9e606c4f450cd6` |
+| `codex/core-return` | `9c50862307702c832a998705b428963dccf9b8a1` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+
+### 実読した資料とcutoff
+
+| 資料 | path / blob | 反映範囲・留保 |
+|---|---|---|
+| HQ P183 | `codex/returns/hq.md` / `59f020c6ac349b28ab0cc3bc97c4804b3e9e3f31`、commit `839550e0e672ecb9af60de2b0b410b4f6e66e5b6` | P183の独立検証節を再読。文書cutoffは自部門P185 `c6fe637…`。巡回187返却 `fa04f575…` は対象外で、HQによる今回返却の検証は未確認。B04/B06原票、owner/claim、注文から受領まで、job receipt/audit、CMD1020全ACK・全検索完了は未取得の扱い。 |
+| 構築P187 | `codex/returns/build-out/FINAL-v2.md` / `9841fed49b8166d57a5f690ef611f1c0898a0156`、commit `56d8a120918fd0e54a879606bbe0372f0982b53d` | P187集約節とcutoff表を実読。表には自部門P186 `9d8193…` / blob `2d0d2fc…` までを登録。現返却P187 `fa04f575…` / blob `fada63bd…` は集約後のため未収載。次回集約で収載されるかは未確認。 |
+| 構築P187 checklist | `codex/returns/build-out/checklist-proposal.md` / `e03ec15d5c325e0f453c9d7a4f4f5cf902999e0f` | P187同期節を実読。判定変更・PASS格上げなし、STOP/HOLD50維持。 |
+| 構築P187 jobs dossier | `codex/returns/build-out/jobs-dossier.md` / `33ac70016abf92fc6e777ee6167593693f40897c` | P187のread-only peek追記を実読。7件すべてdelivery unknown。6件目以外はP186記録と同じrun ID、job `6b05900f…` は `fd5fb0ed…` から `6db57e5f-9670-832c-ad61-7aa79c24e9fc` へlatest run表示が更新。文書記載の観測で、本巡回のjob管理画面再観測ではない。 |
+| 構築P187 registry / stability | `codex/sessions/registry.md` / `3f7fa45fd23be92ca3a150059e8a7522304fe9ce`、`operations/stability-ledger.md` / `820c9d165c106cbfc1f7ccdae6e7296acd2f4354` | P187の参照登録・安定記録を確認。これらは一次業務原票やdelivery receiptを新規に取得した証拠ではない。 |
+| clarify02 | `codex/returns/02-history-jobs-cmd1020.md` / `5fdb5184cf707299728e1dd0c491df254c274f7a`、tip `d07cf330…` | 項目4の確認範囲と末尾未取得欄の矛盾を直した作成者commitはこのtipまでに確認できない。|
+
+構築P187自身がHQ P183のcutoffを自部門P185と記録している。よってP187返却 `fa04f575…` はHQ183の検証対象ではない。構築P187はP186返却 `9d8193…` までを集約した文書であり、P187返却の収載確認にはならない。HQ検証と構築集約の範囲を混同せず、今回返却はHQ未検証・構築未収載として記録する。
+
+### 未取得項目の持ち主・取得経路の再確認
+
+下記の各原票は今回のGit文書実読でも取得されていない。既掲巡回187のB04/B06個別8項目、項目6の全ACK/検索記録の要件は維持。巡回188で変わった観測は構築P187 dossier上のjob 7のlatest run表示のみであり、delivery statusは変わらずunknown。
+
+| 未取得項目 | 必要な原票 | 持ち主 | 取得経路・現在の状態 |
+|---|---|---|---|
+| clarify02項目4訂正 | 確認範囲・観測時点・見えないprivate範囲を整合させた訂正文、修正後全文、変更commit | clarify02返却作成者 | `codex/clarify-unknowns` 次tipを再fetchし、同pathのhistory/diff/全文で訂正を確認。tip `d07cf330…` では未訂正。|
+| B04/B06 recipient/購入資格 | 商品ID・stable order ID・資格・recipient対応、支払/取消/返金状態 | 各事業の取引台帳custodianとrecipient記録custodian | B04/B06各々の正規private locatorを持ち主から受け取りread-only照合。宛先・資格とも未取得。|
+| B04/B06現owner | 現account権限者、権限期間・範囲、引継ぎ/access audit | HQ owner台帳custodianと各事業account custodian | HQ候補rowから事業別locatorを確定し、current row/history/auditを照合。実owner未取得。|
+| B04/B06 claim | claim ID/holder、対象と排他範囲、有効期間・状態、STOP/許可条件、割当履歴 | HQ claim台帳custodian・claim管理者 | 事業別claim row/historyを正規locatorから取得。claim値・holder未取得、相互流用なし。|
+| B04/B06注文から受領 | 同一order IDの注文・決済/取消返金event、提供version/hash、宛先、delivery/time/receipt、recipient受領時刻/記録 | 取引custodian、媒体/配信custodian、recipient記録custodian | 各custodianの正規private locatorで同じstable order IDを連結。両事業とも未取得。|
+| 項目5 7 job全履歴・配信 | 全run履歴、schedule/timezoneと作成/変更/停止audit、各runの宛先・delivery・receipt、recipient適用/拒否、payload/idempotency keyによる重複監査 | automation管理者、各delivery custodian、recipient記録custodian | 既存管理面/APIのread-only履歴・settings audit・delivery detailとrecipient権威ログを7 ID別に照合。全履歴/audit/receiptは未取得、job操作なし。|
+| 項目6 CMD1020全ACK・検索完了 | 対象version/hash、発行時刻、全recipient母集団、recipient別ACK ID/hash/status/timestamps、全実使用保存先、検索範囲/期間/権限/実施時刻/完了結果、全件照合 | 正規issuer、各recipient ACK custodian、HQ/CORE記録custodian | issuerが版とrecipient一覧を特定し、各custodianが実使用全保存先をprivate read-only検索してACKと完了記録を提示。全数/全保存先証跡未取得、`BLOCKED`維持。|
+
+### 項目5 — 構築P187 dossierに記録された最新run表示
+
+| Job ID | P187 dossierのlatest run ID | delivery |
+|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | `e7892fc4-a278-8329-86b2-435a2a1562e3` | unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | `22fec970-d2c4-8331-9dba-23b0c62c706a` | unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | `5159a553-8018-8332-a65a-06faa58a1a75` | unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | `e962b313-4790-8332-9d5d-b43afea1a225` | unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | `83e1c0da-3b30-8323-96d5-9457fea27f4b` | unknown |
+| `6b05ba93e590819189c44d2e0b766710` | `86438cd9-be54-8323-b25b-3d9f3372198d` | unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | `6db57e5f-9670-832c-ad61-7aa79c24e9fc` | unknown |
+
+この表は構築P187文書の報告値であり、再実測値とは称さない。`completed`/`failure=false`表示もdelivery成功・業務完了の証明ではない。
+
+### 判定・やり残し
+
+STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。job変更・新設・再有効化・手動実行・再送なし。
+
+**やりのこしたことは？** clarify02項目4の作成者訂正、B04/B06のrecipient・現owner・claim・注文から受領までの原票、7 job全履歴/settings audit/receipt/recipient適用・重複照合、CMD1020全ACK・全保存先の検索完了証跡は未取得です。自部門P187に対するHQ独立検証と、次回build-out集約への収載も未確認です。
