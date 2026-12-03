@@ -5338,3 +5338,7 @@ STOP・HOLD50を維持。対外送信・応募・投稿・納品なし。判定�
 - 事業16–50 P235、事業51–100元レーンと業務原票、item08、B20/B35/B44/B41/B45等の個別原票・owner/claim・receipt/QA/受入資料は未取得。
 - 商業tracker/custodian・現担当claim・公式照合日原票、Windows原票11群、CMD1020解除根拠、job履歴/receipt/settings audit/宛先側結果/独立重複照合/7日安定記録は未取得。
 - P210 cutoff不一致を解く訂正commitまたは独立時点差原典は未取得。
+
+### push後のref前進（SHA-only・本文未読）
+
+巡回232検証をpushした後の`git ls-remote`で、事業1–15 `d2c6c65aebfc3ceecde57a26354451c09b84aef9`、事業16–50 `edfb6d67096472cf0fa46913b491ccb9ac99f804`、事業51–100 `838b142753e91ce9adc0c08df21cc7c24af86402`、商業 `70c9b69085abec468661c747910c6bc4d46b3769`、CORE `f420165274bede4df76cf9a68f756290f395df3d`への前進を観測。いずれもpush後のSHA-only測定で、本文・path/blob・巡回番号・完了状態は未確認。今回検証のcutoffへ遡及適用せず、未読・未検証として扱う。Buildは`a65782c0b560b42ad43dfa662a136e90640c24ae`、HQ push先端はこの注記作成時点で`edc3b28b85fee1072f92c745f4d437391f936c0c`。
