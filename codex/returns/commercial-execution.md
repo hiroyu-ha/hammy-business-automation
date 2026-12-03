@@ -4132,3 +4132,42 @@ P210 cutoff表は**訂正要・未解消**のまま。今回のDrive/返却文�
 - 現在の実担当assignment/claim原票を取得して本部照合する。
 - 公式最新照合日をfield definitionとreconciliation/audit eventで取得・検証する。Drive更新日時や自由記述の日付は代用しない。
 - P210 cutoff不一致を解く訂正commitまたは独立時点差原典を取得し、訂正要否を確定する。
+
+## 巡回246 — P245完了照合・HQ235/Build228 cutoff・追跡原票
+
+### P245完了と開始時ref
+
+P245完了SHA `3a24b7655d8116c1c34d6c89350338f4df603c54` は、巡回246開始時の`git ls-remote`とfetch後の`codex/commercial-return` HEADで一致。commitは親`d25bda61cd2a3283e1845c9f3ae76b2aa0ea1f2c`、subject `Record patrol 245 tracker source findings`、tree内の3返却blobはexecution `a65add2f78fa50c8c8f2bb281ed110bea817c8e0`、handoff `65f2e78dfe1db6f785636739a85d9272724f3c86`、division `4b76b0a3e0a2362d64edaaab68b53d3415747864`。本部提示の完了時刻09:09:28とGit commit時刻21:08:55+09:00は別の記録であり、同一時刻として扱わない。
+
+開始時に実測した関係ref: `codex/commercial-return`=`3a24b7655d8116c1c34d6c89350338f4df603c54`; `codex/hq-return`=`1f62259b90d59d7de7c2038382892ececc4f1bed`; `codex/build-out`=`09d8b07a0be5d8380c89aa0f94e0fa487700204d`; `feat/initial-handover-index`=`7c5bc3676093a65d7c60865734f8ca683a3f5dc5`. これらをfetchし、到着済みrefを基準に確認した。
+
+### HQ235とBuild228の読み取りcutoff
+
+- HQ指定SHA `1f62259b90d59d7de7c2038382892ececc4f1bed`はP235検証本文ではなく、後続ref記録（subject `Record post-push patrol 235 ref advances`）。P235検証本文はcommit `f028d92f060e0ef3c4aa2e64c82a3f92aaf5ba88`、`codex/returns/hq.md` blob `f235182050fffb3e397d45efbd4283ee13fe04cc`。両方を区別して実読した。HQ本文の商業cutoffはP244で、P245は検証範囲外。HQ記録ではP210 cutoff不一致は未解消。
+- Build228 commit `09d8b07a0be5d8380c89aa0f94e0fa487700204d`を実読。変更文書とblob: `codex/returns/build-out/FINAL-v2.md` `ca4ff06e1a9b8b86b38f6e6afcf69e729552fd9a`; `codex/returns/build-out/checklist-proposal.md` `f25cfa26a603e6ed74d1d51ba2ba1ed95fddd6cf`; `codex/returns/build-out/jobs-dossier.md` `a3b6314dac8793b43ba3d910e1e7719c59db7fd1`; `codex/sessions/registry.md` `6713b9e117a1fbd38ed0537f5d2e73288afd4d55`; `operations/stability-ledger.md` `718532c7e7d325cfb1efd6f3452a8668f3981763`。FINAL-v2の商業cutoffはP243。P245はBuild228の集約・検証範囲外。Build228の提案は判定維持で、PASS格上げなし。開始時refにBuild229の到着はなく、未着・未読として扱う。
+
+### tracker・担当・照合日：取得範囲と残る原票
+
+Drive上の「事業進捗ダッシュボード」候補Sheetと商業マスターv35をread-onlyで再確認。Sheet metadata更新時刻は`2026-12-03T07:50:56.821Z`、マスターv35のmetadata更新時刻は`2026-12-03T11:57:00.754Z`で、P245確認値からの変更は見えていない。検索語は`担当`、`owner`、`custodian`。対象は既存のP245記録に列挙した各タブ・範囲に限る。担当を含む自由記述は権限・期間・対象scope付きの正式claimを証明せず、Sheet所有者/編集権限も業務上のcustodianを証明しない。セル値、行番号、案件情報はこの公開返却に記録していない。専用の正規tracker登録/custodian記録、実担当の有効assignment/claim、公式照合日fieldと確定eventは未取得。検索で見つからなかったことを、別の非公開台帳が存在しない証拠とはしない。
+
+| 未取得項目 | 要る原票 | 持ち主の役割・安全な取得経路 | 本部が照合する点 |
+|---|---|---|---|
+| 正規tracker・custodian | system-of-record登録（識別子、適用scope・期間、schema/tab）と有効custodian/ACL・責任記録 | tracker登録管理者とACL/責任台帳管理者が、承認済みread-only経路で原票を提示 | 候補Sheetと登録識別子、scope、期間、権限が一致するか |
+| 実担当者 | 現在有効なassignmentとowner/claim受諾、根拠記録ID、scope・開始/終了・変更履歴 | assignment台帳の管理者が、承認済みread-only経路で該当範囲の原票を提示 | claim主体・根拠・適用scope/期間・最新性が一致するか |
+| 公式最新照合日 | 公式date field定義（意味、ID、timezone、scope）と対象scopeの最新確定reconciliation/audit event（実施日時、記録日時、actor role） | tracker field権限管理者とreconciliation/audit-log管理者が、承認済みread-only経路で原票を提示 | 日付の意味、timezone、対象scope、実施時刻と記録時刻、最新の確定eventが一致するか |
+
+現時点で取得できたのは候補Sheetの存在・構造と表示metadataまで。正規tracker/custodian、実担当者、公式最新照合日はすべて未取得のまま。本部照合も未実施。照会文は送信していない。
+
+### P210 cutoff不一致
+
+P210 cutoff表は**訂正要・未解消**。今回読んだHQ235/Build228および候補原票から、訂正根拠となる訂正commit、独立した時点差を示す原典、または不一致の訂正要否を確定する証跡は得ていない。訂正値や理由を推測せず、表・判定は変更しない。
+
+STOP・HOLD50を維持。対外送信・照会文送信・応募・投稿・納品、判定変更・PASS格上げ、モデル/設定/job変更は行っていない。
+
+### やりのこしたことは？
+
+- 正規tracker登録とcustodian/ACLの原票を所管者から取得し、本部照合する。
+- 実担当の有効assignment/claim原票を取得し、本部照合する。
+- 公式照合日field定義と対象scopeの最新確定audit eventを取得し、本部照合する。
+- P210 cutoff不一致の訂正commitまたは独立時点差原典を取得し、訂正要否を確定する。
+- Build229は開始時refで未着・未読。後着時に別cutoffとして本文確認する。

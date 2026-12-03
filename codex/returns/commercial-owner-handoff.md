@@ -2118,3 +2118,17 @@ P242初回push後の測定ではBuild refが`a65782c0b560b42ad43dfa662a136e90640
 - 上記3原票の取得と本部照合。
 - P210不一致を解消する訂正commitまたは独立時点差原典。
 - 商業P242の次回HQ/Build検証・集約確認。
+
+## 巡回246追記 — source cutoff・未取得原票
+
+P245完了SHA `3a24b7655d8116c1c34d6c89350338f4df603c54` は巡回246開始時のls-remoteとfetch後HEADに一致。HQ P235本文は`f028d92f060e0ef3c4aa2e64c82a3f92aaf5ba88`（hq.md blob `f235182050fffb3e397d45efbd4283ee13fe04cc`）、指定された`1f62259b90d59d7de7c2038382892ececc4f1bed`は後続ref記録。HQ cutoff commercial P244。Build228 `09d8b07a0be5d8380c89aa0f94e0fa487700204d`を実読し、FINAL-v2 blob `ca4ff06e1a9b8b86b38f6e6afcf69e729552fd9a`のcommercial cutoffはP243。P245は両方のcutoff外。Build229は開始時未着・未読。
+
+追跡表候補Sheetと商業マスターv35のread-only metadata/構造は再確認したが、専用の正規登録/custodian、期間付き実担当assignment/claim、公式照合日fieldと最新確定eventは未取得。必要原票、持ち主役割、承認済みread-only取得経路および本部照合条件は`codex/returns/commercial-execution.md`巡回246表のとおり。Drive所有者・編集権限、自由記述、更新日時はこれらの代替証拠にしない。案件値は記録していない。照会文は送信していない。
+
+P210 cutoff不一致は訂正要・未解消。訂正commit/独立時点差原典なし、訂正要否の根拠未取得。STOP・HOLD50維持。対外送信なし、判定変更/PASS格上げなし。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian、実担当assignment/claim、公式照合日field/audit eventの原票取得と本部照合。
+- P210不一致の訂正根拠または独立時点差原典と訂正要否の確認。
+- Build229の後着本文確認（別cutoff）。

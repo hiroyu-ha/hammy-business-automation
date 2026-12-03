@@ -1735,3 +1735,17 @@ P210 cutoff不一致は訂正要・未解消。STOP/HOLD50維持、対外送信�
 - 正規tracker/custodian・実担当者・公式最新照合日の原票取得と本部照合。
 - P210不一致を解く訂正commitまたは独立時点差原典。
 - 商業P242の後続HQ/Build cutoffへの収載・検証確認。
+
+## 巡回246 — cutoffと未取得事項の引継ぎ
+
+巡回245完了SHA `3a24b7655d8116c1c34d6c89350338f4df603c54`は巡回246開始時ls-remote・fetch後HEADと一致。HQ235検証本文`f028d92f060e0ef3c4aa2e64c82a3f92aaf5ba88`（hq.md blob `f235182050fffb3e397d45efbd4283ee13fe04cc`）を実読。指定SHA `1f62259b90d59d7de7c2038382892ececc4f1bed`は後続ref記録であり本文と区別。HQ商業cutoff P244。Build228 `09d8b07a0be5d8380c89aa0f94e0fa487700204d`と5変更文書を実読、FINAL-v2 blob `ca4ff06e1a9b8b86b38f6e6afcf69e729552fd9a`の商業cutoffはP243。P245は対象外。Build229は開始時未着・未読。
+
+正規tracker/custodian、実担当assignment/claim、公式照合日fieldと最新確定eventはいずれも未取得。原票と取得責任はそれぞれtracker登録・ACL/責任台帳管理、assignment台帳管理、field権限・audit-log管理。承認済みread-only経路で原票を得て、本部が識別子・scope・期間・権限・claim根拠・timezone・確定eventを照合する。候補Sheetの自由記述、編集権限、最終更新時刻で補わない。案件値は記録せず、照会文は送信していない。
+
+P210 cutoff不一致は訂正要・未解消。訂正commit、独立時点差原典、訂正要否の確定根拠がないため、推測で修正しない。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし。
+
+### やりのこしたことは？
+
+- 上記3種の原票を取得し本部照合する。
+- P210 cutoff不一致の訂正根拠または独立時点差原典を取得し、訂正要否を確定する。
+- Build229後着時に本文を別cutoffで確認する。
