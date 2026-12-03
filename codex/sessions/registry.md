@@ -2139,3 +2139,20 @@ HQ206 verification cutoff: B1 P212/B16 P212/B51 alt P212/commercial P214/CORE P2
 ### 巡回209読了後の先端再測定（2026-12-03 15:28 JST、SHA-only）
 
 `git ls-remote --heads`成功測定。B51–100代替refが開始cutoff`33909270f5fb7efe195e0ce85cfc267cf49408e4`から`85553466f18a105667098f4395d8427cd1091bb0`へ前進。SHA-only、未fetch・未読、今回cutoff外。HQ/B1/B16/commercial/CORE/clarify/featおよびbuild-outは開始tipから不変。元レーンdce299…に一致するheadは全heads再測定でも確認できず、branch名と返却本文は未取得。
+
+## 巡回210 集約登録（2026-12-03 JST）
+
+開始時の `git ls-remote --heads origin` 実測値をcutoffとし、その後 `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実施した。測定対象は build-out `ca1e97fecf9a8dd46e6b4dac1b73acfef5b319b0`、HQ `a9d2555b0d17df17710569dcb1df5c42edf036f2`、B1–15 `421338ae05f00b58898fa032b54474ff14fb9dee`、B16–50 `f53c5d34dc90ebb4807e7f503956c56cb8d8a5b9`、B51–100代替 `48b3a409aa88131b4cab428cc4a72ca29f894286`、商業 `7e567c31b0c1f9ceeb31f3f066fd1b7726803fd9`、CORE `f59b4fc0f1baa2adee3f413fc0c9d16d5315d2e2`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。すべての対象SHAを指定branchで確認した。fetch中にB51先端が `596c95f701281c06f8b70da89e0942e752c34b40` へ進んだため、開始cutoffのP216 `48b3…`だけを読了対象とし、後着SHAは未読として記録する。読了後の再測定ではCOREも `34e82d866f8b02dcef627d64c80b2dc35d1f7d39` へ進んでいたため同様にSHA-only・未読。
+
+| 区分 | branch / commit | 実読ファイル — blob SHA | 登録内容 |
+|---|---|---|---|
+| HQ | `codex/hq-return@a9d2555b0d17df17710569dcb1df5c42edf036f2` | `codex/returns/hq.md` — `fb61cc68b5ed7bdfb897fc6087c476ab616d6057` | 巡回207検証のcutoffと後着区分を確認。文書・Git path/blobの照合で、業務原票や今回の後続返却を包括的に検証したものではない。|
+| 事業1–15 | `codex/businesses-1-15-return@421338ae05f00b58898fa032b54474ff14fb9dee` | `codex/returns/businesses-1-15.md` — `b8f0da1944749c42689e56ccc0bba510d531eec0` | P214のHQ206/構築208 cutoff更新。B04/B06・owner/claim・receipt・項目08原票は未取得のまま。|
+| 事業16–50 | `codex/businesses-16-50-return@f53c5d34dc90ebb4807e7f503956c56cb8d8a5b9` | `codex/returns/businesses-16-50.md` — `93208b691dad88b9210354e4c800a0442b87f5f7` | P214のHQ206・構築208 cutoff、B20/B35/B44/B41/B45の取得先と照合条件を確認。現行row/key・owner/claim・本番/受付/決裁/移管原票は未取得。|
+| 事業51–100 | `codex/businesses-51-100-return@48b3a409aa88131b4cab428cc4a72ca29f894286`（代替P216） | `codex/returns/businesses-51-100-patrol216.md` — `52fc8d23406d17ae8ace75f0dfd6a00edd354069` | 最小要旨を全文実読。既知のP209収載照合と原票未取得対象を確認。元レーンは指定SHA `dce299512e2123d7c4f4984e27a35a41f6e1b505`との本部報告のみ。|
+| 商業実行 | `codex/commercial-return@7e567c31b0c1f9ceeb31f3f066fd1b7726803fd9` | `codex/returns/commercial-execution.md` — `e4f12d575b3ced7b2f5405a35b376a197061e41b`; `codex/returns/commercial-owner-handoff.md` — `811745ce96717b9b2c384c7b69fabed6f26a9b32`; `divisions/commercial-execution.md` — `ee95a01e6207981a4c3a830cdc3e7f728a054059` | P216の3資料を実読。追跡表の正規名・所在・owner・最新照合日は引き続き未取得。案件内容は転記していない。|
+| CORE | `codex/core-return@f59b4fc0f1baa2adee3f413fc0c9d16d5315d2e2` | `codex/returns/core.md` — `dfa5fdcc38d1e096c1e4b044b9e08c5885a1f26a` | P216のHQ206/構築208参照、CMD1020 `BLOCKED`、Windows原票11群未取得を確認。|
+
+「ローカルcommitでpush未完了」とされたB1–15 `421338…`、商業 `7e567…`、CORE `f59b4…` は、開始時の `ls-remote` で各返却branchの実先端として観測され、fetchでも取得できた。よってこの観測cutoffでは未着ではない。申告時点との差は測定時点を分け、原因を推定しない。開始後に進んだB51 `596c95…` とCORE `34e82d…`はSHAのみ記録・本文未読で集約対象外。B51元レーンの独立branch名・本文は取得していない。
+
+HQ207の独立検証はHQ返却自身の記載cutoffを越えて遡及適用しない。現在の返却文書は実読したが、最新の部門返却に対するHQ独立検証は別証跡がない限り未確認とする。業務原票の取得・照合を示すものではない。STOP/HOLD50を維持し、判定変更なし。

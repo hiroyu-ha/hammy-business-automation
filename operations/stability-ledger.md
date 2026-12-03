@@ -1110,3 +1110,14 @@ clock実測は2026-12-03 06:26 UTC（JST 15:26）。既存7 IDをread-only peek�
 - **操作:** read-only peekのみ。job変更・新設・再有効化・手動起動・再送なし。STOP/HOLD50維持。
 
 単日の観測であり、7日連続安定とは認定しない。未取得の配信/履歴/recipient照合を成功扱いしない。
+
+## Day 1 actual observation — 2026-12-03 JST, as of 15:39 (06:39 UTC)
+
+- **Information source:** existing seven exact job IDs in `codex/returns/build-out/jobs-dossier.md`; seven separate read-only `automations_peek(jawbone_id)` responses at this observation time. No configuration or execution action was issued.
+- **Observed state:** six IDs returned active; the November intensive returned finished/disabled with no next run. Exact IDs, cadence, latest run IDs and timestamps are recorded in the巡回210 section of `jobs-dossier.md`.
+- **Fired/result metadata:** all six active IDs had a latest run scheduled for 2026-12-03 JST and returned `recorded_status=completed`, with latest-result run ID matching latest-run ID. The finished/disabled ID's latest run remains 2026-11-30 and is not counted as a 12/03 firing. These are latest-run metadata only; the complete history was not retrieved.
+- **Result collection:** result metadata was returned for each latest run, but that does not establish recipient delivery, receipt, acceptance or application. `delivery_status=unknown` for all seven.
+- **Duplicates:** independently unverified. No recipient-side stable business ID/idempotency-key plus applied-event log was available; therefore this record does not assert “no duplicates.”
+- **Recovery events:** no recovery event was independently observed in this read-only peek; OS/FLEET evidence and settings audit were not obtained.
+- **Boundary:** no job created, changed, renamed, re-enabled, manually run or resent. STOP/HOLD50 retained. No external transmission.
+- **Stability status:** one observed day only. Seven consecutive days have not been established. Do not backfill missed days or prefill future days.

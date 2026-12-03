@@ -3286,3 +3286,43 @@ HQ206の検証対象P207表はB1/B16/B51 P211、商業P213、CORE P214。P208開
 ### 読了後ref再測定（SHA-only）
 
 2026-12-03 15:28 JSTの再測定は認証プロンプトを抑止した`git ls-remote`で成功。事業51–100代替ブランチのみ開始cutoff `33909270f5fb7efe195e0ce85cfc267cf49408e4`から`85553466f18a105667098f4395d8427cd1091bb0`へ前進をSHA-onlyで観測。新tipはfetch・本文未読のため本巡回対象外。HQ `ec1ed52ee7b4084db1d0c347f9326787810f484f`、B1 `b03b3e8d46a98ecaed103becd49233607d1843b0`、B16 `768058e8de1c674e4bbd76bfbf83dd9212f9573b`、商業`8d4ffc47e3a141e1a24e3e6a36d92d3f9c67b185`、CORE `2e8d9c1bd28277d5d1b32a748fed77d7bfff3869`、clarify、featは不変。build-outはpush前tip `cb27031ad8cd11399a30aee2e4528e4a4b1f31dc`。元レーンSHA `dce299512e2123d7c4f4984e27a35a41f6e1b505`に一致するheadは再測定したheadsにもなく、元レーン名/本文は未取得のまま。
+
+## 巡回210 — HQ207・部門返却のcutoff集約（2026-12-03 JST）
+
+### 開始実測と取得範囲
+
+`git ls-remote --heads origin`で次を実測後、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`を実施した。開始cutoff: build-out `ca1e97fecf9a8dd46e6b4dac1b73acfef5b319b0`、HQ `a9d2555b0d17df17710569dcb1df5c42edf036f2`、B1–15 `421338ae05f00b58898fa032b54474ff14fb9dee`、B16–50 `f53c5d34dc90ebb4807e7f503956c56cb8d8a5b9`、B51–100代替 `48b3a409aa88131b4cab428cc4a72ca29f894286`、商業 `7e567c31b0c1f9ceeb31f3f066fd1b7726803fd9`、CORE `f59b4fc0f1baa2adee3f413fc0c9d16d5315d2e2`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。ls-remoteで報告された「未push」B1・商業・CORE SHAは、その時点ではすでにリモートbranch tipとして実在し、fetchできた。報告時点との食い違いは観測時点差として記録し、push時刻や原因を推測しない。
+
+| source | 実読commit — path — blob SHA | 確認できたこと / 未取得 |
+|---|---|---|
+| HQ P207 | `a9d2555b0d17df17710569dcb1df5c42edf036f2` — `codex/returns/hq.md` — `fb61cc68b5ed7bdfb897fc6087c476ab616d6057` | P207独立検証本文のcutoff、P208/P209の文書参照照合、後着の区別を読了。確認対象はGit文書・path/blobの参照整合。売上/配信/顧客業務の原票確認ではなく、今回の後続tipの検証完了ともみなさない。|
+| B1–15 P214 | `421338ae05f00b58898fa032b54474ff14fb9dee` — `codex/returns/businesses-1-15.md` — `b8f0da1944749c42689e56ccc0bba510d531eec0` | HQ206/構築208 cutoffの訂正を実読。B04/B06の現owner/claim・購入/宛先/注文/receipt、項目08の15事業原票は未取得。7 job・CMD1020・clarify項目4の原票も未取得。|
+| B16–50 P214 | `f53c5d34dc90ebb4807e7f503956c56cb8d8a5b9` — `codex/returns/businesses-16-50.md` — `93208b691dad88b9210354e4c800a0442b87f5f7` | P214追記を実読。B20/B35/B44/B41/B45の原票種類、取得順、同一keyの照合条件が明示されるが、current row/key・named owner/claim・production writer・受付receipt・正式決定/移管受入は未取得。P208/P209未着という記述は当時の返却cutoffで、現在のbuild-out状況へ遡及させない。|
+| B51–100代替P216 | `48b3a409aa88131b4cab428cc4a72ca29f894286` — `codex/returns/businesses-51-100-patrol216.md` — `52fc8d23406d17ae8ace75f0dfd6a00edd354069` | 19行の最小要旨を実読。B63/B86/B96/B97/B73の版・適用・QA/受入とowner/claim、item08全50件の一次記録・locator/custodianは未取得。P209が代替P214を収載したとの記録は既存集約と合う。元レーンは本部報告の停止状態を維持し、指定SHA `dce299512e2123d7c4f4984e27a35a41f6e1b505`の原文/独立refは未取得。|
+| 商業P216 | `7e567c31b0c1f9ceeb31f3f066fd1b7726803fd9` — `codex/returns/commercial-execution.md` — `e4f12d575b3ced7b2f5405a35b376a197061e41b`; `codex/returns/commercial-owner-handoff.md` — `811745ce96717b9b2c384c7b69fabed6f26a9b32`; `divisions/commercial-execution.md` — `ee95a01e6207981a4c3a830cdc3e7f728a054059` | 3資料のP216追記を実読。正規tracker名・所在・custodian/現担当・公式最新照合日は未取得。案件値や顧客情報は記録しない。|
+| CORE P216 | `f59b4fc0f1baa2adee3f413fc0c9d16d5315d2e2` — `codex/returns/core.md` — `dfa5fdcc38d1e096c1e4b044b9e08c5885a1f26a` | 56行の追記を実読。CMD1020 `BLOCKED`維持、Windows原票11群・job履歴/receipt/settings audit/宛先側照合未取得。HQ206/構築208のP214 cutoff以降で、HQ207検証済みとは扱わない。|
+
+各tipからtree entryを引いて上記blob SHAを確認し、本文を読んだ。B51先端は開始時実測 `48b3…` の後、fetch中に `596c95f701281c06f8b70da89e0942e752c34b40`へ前進していることを確認。読了後測定時のCORE先端も `34e82d866f8b02dcef627d64c80b2dc35d1f7d39`へ前進。両方ともSHA-onlyで、後着本文は未読・今回cutoff外。元レーンB51は提供されたdce SHAのまま環境不可との本部報告を保持するが、独立branch名と本文は未取得。
+
+### HQ検証の適用範囲
+
+HQ `a9d2555…`のP207節に記載された開始cutoffの部門tipsはB1 P213 `b03b3e8d46a98ecaed103becd49233607d1843b0`、B16 P213 `768058e8de1c674e4bbd76bfbf83dd9212f9573b`、B51代替P214 `33909270f5fb7efe195e0ce85cfc267cf49408e4`、商業P215 `8d4ffc47e3a141e1a24e3e6a36d92d3f9c67b185`、CORE P215 `2e8d9c1bd28277d5d1b32a748fed77d7bfff3869`。同節でP208 aggregateの記載refs/path/blob一致を確認し、P209到着後の追補ではP209資料と代替P216（`48b3a409aa88131b4cab428cc4a72ca29f894286`）の文書参照を分けて記録している。これらはGit文書/path/blobの検証記録である。HQ P207は今回読み込んだB1 P214/B16 P214/商業P216/CORE P216を検証していない。P51 P216の追加検証も、P207追補にあるのはP209文書参照との一致であり、業務原票の検証ではない。HQ検証はrecipient receipt、現行owner/claim、本番適用、実機実行の確認ではない。各部門返却が最新tipまで「HQ検証済み」かは、当該tip/path/blobを明示するHQの後続独立検証が確認できないため未確認。
+
+### チェックリスト・安全境界
+
+基準は `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。checklist proposalは現行本体の判定をそのまま維持し、本体ファイルは変更しない。判定変更・PASS格上げなし。項目08はNot retrievedを維持。STOPおよび研究部門HOLD50を維持。定期jobは既存IDのread-only peekのみで、新設・変更・改名・再有効化・手動実行・再送なし。対外送信・応募・投稿・納品なし。公開repoに顧客の非公開原票・個人情報・認証情報・案件値を複製していない。
+
+### 未取得リスト（閉じる証拠源）
+
+- 現行owner/claim・業務原票：各部門の正規owner/claim台帳custodianと個別原票custodianから、適用期間・対象key付きのread-only原本を取得する。
+- B04/B06、B20/B35/B44/B41/B45、B63/B86/B96/B97/B73、item08各事業の一次証跡：記載された購入/本番append/受付receipt/決定・移管/適用QA等の正規system監査・受入記録とclaim台帳原行。
+- Windows原票11群およびCMD1020 ACK/保存先：実機担当者から承認済みprivate経路で原本bytes・取得UTC・run/cycle・execution ID・完全hash manifestを受領。CMD1020は全ACKと全保存先検索、解除根拠を取得するまでBLOCKED。
+- 既存7 jobの配信receipt・設定監査・重複照合：各jobのAutomation管理画面にある全execution history、各runのdelivery detail/receipt、設定変更履歴、recipient側のstable business ID/idempotency keyと受領/適用/拒否ログ。
+- 商業tracker最新照合日：商業trackerの管理者/正規登録custodianから正式な名称・所在参照・date field定義・timezone付き最新値をread-only取得。案件データは公開repoへ置かない。
+- 7日連続安定：各日の同一job ID状態・発火・結果・recipient照合・重複検査を連続7日間、日次で実測。未記録日を後埋めしない。
+- B51–100元レーン：元環境のbranch名と当該先端のGitHub ref/本文、または担当者からの原本返却。現状はdce SHAの本部報告のみ。
+- B51/CORE後着tips：B51 `596c95f701281c06f8b70da89e0942e752c34b40`、CORE `34e82d866f8b02dcef627d64c80b2dc35d1f7d39`はSHA-only。次巡回で当該refをfetchし、path/blobと本文を実読する。
+- clarify項目4：全private branch/tip inventoryと作成者訂正commit、矛盾する未取得行を解消した原文。
+- 後継HQ受入：後継HQ自身の明示受入記録と切替証明。7日安定の代替にはならない。
+
+**やりのこしたことは？** 上記未取得はすべて残る。さらにB51/COREの測定後先端は内容未読で、元レーンも独立ref未取得。判定・PASS昇格はしていない。
