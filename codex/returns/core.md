@@ -6597,3 +6597,36 @@ P210 cutoff不一致はHQ249・Build241の実読範囲でも訂正原典が確�
 - P210 cutoff不一致を解く訂正commitまたはscope/時刻付きの権威原典を取得する。
 - 既存7 jobの全履歴・receipt・設定監査・宛先側照合と、7日安定の独立証跡を取得する。
 - 開始時refはHQ250・Build242まで進んでいた。指定されたHQ249/Build241の実読範囲を超える後続commitの完全な本文差分確認は次回確認事項として残す。
+
+## 巡回262（本部見出し「巡回267／次は巡回262」）— Windows原票11群の受領継続確認
+
+### 開始時refと受領記録の確認
+
+開始時 `git ls-remote origin` の実測は CORE `694122145fb04126e7e55dee640c60c09ad4bf66`、HQ `92ed62f6c76ee85044634ea96e5d8f9c7231c489`、Build `eb15aa1cdd30b85ddcd0ee26cdaa67494278bab5`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。COREは巡回261の完了SHAと一致した。これらのrefを測定後にfetchした。HQ/Buildの先端は前回と同一で、新しいHQ/Build commitはこの開始測定では観測しなかった。
+
+前回CORE P261返却と、参照可能なHQ/Build返却記録を確認した範囲では、新規Windows原票、承認済みprivate受領receipt、対応するoriginal bytes/attestation、独立再hashの到着を示す新しいGit記録は見つからなかった。これは確認した返却文書の範囲に限る。原票11群すべて未取得継続で、未取得・未着を推定で補完しない。必要な担当役割、権威source、承認済みprivate取得経路は巡回258の群別表を維持する。
+
+| 群 | 今回の記録上の受領状態 | 受領後の必須照合 |
+|---:|---|---|
+| 1 | S01 claim/manifest、配備bytes、private receiptの到着記録なし | 転送承認、独立SHA-256、size、取得UTC、run/cycle、execution ID |
+| 2 | canonical run記録の到着記録なし | UTC、run/cycle、execution IDと原本ログの一致 |
+| 3 | native System/Application `.evtx`の到着記録なし | native原本、hash、対象run範囲の一致 |
+| 4 | verify-issues/collection/event/Action原fileの到着記録なし | 原file hash、run/cycle、execution IDの一致 |
+| 5 | queue data/完全traceback/deployed source/schemaの到着記録なし | 同一failure run、配備版、hashの紐付け |
+| 6 | receiver verifier/version・CMD1020拒否executionの到着記録なし | verifier版、execution ID、拒否結果の対応 |
+| 7 | CMD1020 hash reportと原本bytes/権威attestationの到着記録なし | 独立再hash、またはattestationのissuer・対象・hash・時刻・検証根拠 |
+| 8 | CMD2342原本・issuer hash/body・byte-boundary根拠の到着記録なし | 原本、hash/body/provenance/boundaryの一致 |
+| 9 | owner claim・effective/update履歴の到着記録なし | canonical owner registerと権威監査履歴 |
+| 10 | FLEET snapshot・aggregate-to-actual mapping/sourceの到着記録なし | snapshot時点、実体mapping、根拠sourceの一致 |
+| 11 | file単位manifestと付帯情報の到着記録なし | SHA-256、size、取得UTC、run/cycle、execution ID、trust referenceの突合 |
+
+原本や必須付帯情報の不足・不一致は未検証として保留し、判定を変更しない。CMD1020は`BLOCKED`維持。既存の未送信キューには触れていない。原票、個人情報、認証情報、顧客非公開情報は公開repoに入れない。
+
+### 継続事項・境界
+
+P210 cutoff不一致は未解消で、訂正原典未取得。既存7 jobの全履歴・receipt・設定監査・宛先側独立照合・7日安定証跡も未取得/未認定。今回job管理画面のread-only確認は行っていない。STOP/HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし、job/モデル/設定変更なし。
+
+- 群1〜11の各担当custodian・権限・private転送承認を確認し、原本または有効attestationを受領してhash等を照合する。
+- CMD1020の根拠原本・issuer ACKを取得する。到着まではBLOCKEDを維持する。
+- P210 cutoff不一致を解く訂正commitまたはscope/時刻付き権威原典を取得する。
+- 既存7 jobの全履歴・receipt・設定監査・宛先側照合および7日安定の独立証跡を取得する。
