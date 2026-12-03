@@ -5478,3 +5478,15 @@ P287でCommercial P286のBuild P267/B16 P280 cutoff説明が文書上訂正さ�
 Checklist proposalはfeat本体`7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`に同期据置き：PASS `01/02/03/19`、Difference found `05`、In progress `04/09/10/11/12/16/17/18/20`、Not retrieved `06/07/08/13/14/15`。判定変更0、PASS格上げ0、本体checklist未編集。STOP・HOLD50維持、CMD1020 `BLOCKED`維持。顧客送信等なし。詳細と閉じる情報源は[巡回269記録](patrol-269.md)。
 
 **やりのこしたことは？** P210・Clarify項目4・参照差の作成元原典、owner/claimと業務原票、B51通常lane、Windows原票11群/CMD1020、既存7 jobのreceipt/audit/宛先重複照合・7日安定、商業tracker正本と最新照合日の取得が残る。
+
+## 巡回270 集約（2026-12-04 JST）
+
+Build P269完了SHA `df79ece16842ee44765a098a115daa757b8543bf`を開始時`ls-remote`で確認し、HQ P276、事業1–15 P286と後着P287、事業16–50 P285、B51代替P312、商業P290、CORE P295を実読した。ref/parent/path/blobとcutoffは[巡回270記録](patrol-270.md)。
+
+更新点：HQのGit参照再確認でBuild P266/B1 P280行は一致し、過去の不一致記載は誤りと確認。ただしscope/測定時点の同期原典は未取得。P267/B16 P280に関するCommercial P286の説明は後続文書で訂正されているが、履歴と権威時点記録は別。B1 P283 parent差、B16 P276/Build P262 blob差、P210 cutoff、Clarify #4矛盾、B51参照差は未解消または訂正原典未取得。開始後後着のB1 P287と後着P288、B16 P286、B51代替P313/P314も別cutoffで実読し、HQ/Buildの独立検証済みとは扱わない。B51は代替laneのみ。P314はP313 blobの文書参照整合を記録する内容で、原票・owner/claim/QAは未取得。B1 P288の自己点検はP286のHQ文書収載を確認したが、Build後続収載と業務原票の独立確認は未取得。
+
+既存7 jobを07:40 JST頃にread-only peekで再確認。前回と同一latest run/result ID、6 enabled/active・1 disabled/finished、delivery unknown。J2/J7に12/04のlatest metadataがあるが全発火/全履歴ではない。receipt・設定監査・宛先event・独立重複照合なし。7日安定に日数は加えず、ジョブ・queue変更なし。
+
+Checklist提案はfeat本体`7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`に同期据置き。PASS `01/02/03/19`、Difference found `05`、In progress `04/09/10/11/12/16/17/18/20`、Not retrieved `06/07/08/13/14/15`。判定変更0、PASS格上げ0、本体未編集。STOP・HOLD50維持、CMD1020 `BLOCKED`。対外送信なし。
+
+**やりのこしたことは？** P210と参照差の訂正原典、Clarify #4訂正/private ref inventory、owner/claimと個別原票、B51通常lane、Windows11群/CMD1020証跡、7 jobの全履歴・receipt・設定監査・宛先重複照合と7日安定、商業tracker正本・公式照合日が残る。

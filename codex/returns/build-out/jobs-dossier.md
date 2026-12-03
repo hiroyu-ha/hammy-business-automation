@@ -1816,3 +1816,7 @@ Automations peekで既存IDを指定して確認。status/schedule/latest run me
 観測時点で6件active/enabled、1件finished/disabled。12/04日のlatest-run metadataがあるのはJ2とJ7の2 IDであり、全run履歴・当日全発火ではない。receipt、宛先accepted/rejected/applied event、settings/change audit、同一業務/idempotency keyによる独立重複照合、復旧記録は未取得。「completed」や`failure=false`を配信・業務成功・受領と読み替えない。7日安定は未認定。
 
 閉じる取得物：既存7 IDごとの全run履歴と結果、各delivery receipt、settings audit（actor/time/before-after）、宛先側eventおよび同一業務key監査を管理者・配信custodian・宛先custodianからread-onlyで得ること。ジョブ設定・状態・周期・queueに手を加えない。
+
+## 巡回270 — 既存7 IDの再確認（2026-12-04 07:40 JST頃）
+
+既存IDをread-onlyで再peek。前回観測と同じlast-run/result IDが返り、状態は6 enabled/active・1 disabled/finished、delivery statusは全件`unknown`。12/04 JST latest metadataはJ2 (`fb1838d8-3f28-8323-b8f1-538ae784e288`, scheduled 07:09:49, 07:07:42–07:11:26)とJ7 (`e1a912c5-daac-8327-bbb9-bccc28bb562a`, scheduled 06:45, 06:41:53–06:44:10)の2件。ほか5 IDのlatest runは12/03以前または11/30。run/result statusはcompleted・failure=falseだが、全履歴/当日全発火、配信成功を示さない。receipt、settings audit、宛先accepted/rejected/applied event、独立重複照合は未取得。新しい発火はこの再peekで確認できず、重複なしとは判断しない。7日安定は未認定。状態変更、手動実行、再送なし。

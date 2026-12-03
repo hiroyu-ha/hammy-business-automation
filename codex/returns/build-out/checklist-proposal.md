@@ -1168,3 +1168,10 @@ P251後測定のHQ/B1/B16/商業/CORE前進refはSHA-onlyで未読のため、�
 同期基準：`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`, `acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`。今回のHQ/部門返却はGit文書のcutoff・参照・留保を増やしたが、判定を変える新たな業務原票・独立受入証跡は得ていない。したがって20項目は本体の現行判定に同期して維持する：PASS `01/02/03/19`、Difference found `05`、In progress `04/09/10/11/12/16/17/18/20`、Not retrieved `06/07/08/13/14/15`。変更0、PASS格上げ0。本体checklistは変更しない。
 
 今回の出典、commit・parent・blob、各未取得事項の閉じる情報源は[巡回269記録](patrol-269.md)と[登録簿](../../sessions/registry.md)。P210訂正原典、Clarify項目4の矛盾訂正とprivate全ref inventory、各部門owner/claim・業務原票、B51通常lane、Windows原票11群/CMD1020、7 job receipt/audit/宛先独立重複照合と7日安定、商業tracker正本・最新照合日は未取得のまま。
+
+## 巡回270証跡同期（判定据置き）
+
+参照元はfeat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / `acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`。今回のGit本文照合・後続文書の訂正記録は、新しい業務原票や受入証跡ではない。20項目を本体判定に同期して据置き：PASS `01/02/03/19`、Difference found `05`、In progress `04/09/10/11/12/16/17/18/20`、Not retrieved `06/07/08/13/14/15`。変更0、PASS格上げ0。本体未編集。巡回270の詳細、閉じる情報源とcutoffは[集約記録](patrol-270.md)、[登録簿](../../sessions/registry.md)。
+
+
+注：巡回270のcutoffと後着B1 P288・B51 P314を含む証跡は[巡回270記録](patrol-270.md)に同期済み。提案判定は上記のとおり現行本体と同一で、判定変更なし。

@@ -3386,3 +3386,30 @@ Checklist本体feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / blob `dd1b16165
 既存jobのread-only peek（2026-12-04 07:18 JST頃）：6件enabled/active、1件disabled/finished、latest resultは各latest runと一致しcompleted/failure=false、delivery statusは全件unknown。12/04 latest-run metadataは2 ID分だけ確認できた。全run、receipt、settings audit、宛先側eventと独立重複照合は未取得。安定日数は加算せず、7日安定未認定。
 
 Checklistはfeat本体/blobに同期据置き：PASS `01/02/03/19`、Difference found `05`、In progress `04/09/10/11/12/16/17/18/20`、Not retrieved `06/07/08/13/14/15`。判定変更0、PASS格上げ0。本体未編集。STOP・HOLD50およびCMD1020 `BLOCKED`維持。強化14対象差分にセレブリックス関連の新規作業記載なし。
+
+## 巡回270 registry update（2026-12-04 JST）
+
+開始時Build tip `df79ece16842ee44765a098a115daa757b8543bf`は巡回269完了SHAと一致。対象の最新refを`ls-remote`・fetchし、下記本文を実読。B1 P287は開始後後着として別cutoffでfetch・読了。各blob、scope、未取得は[巡回270記録](../returns/build-out/patrol-270.md)。
+
+| ref | commit / parent | 実読path — blob SHA | 状態 |
+|---|---|---|---|
+| HQ P276 | `918953aed0223794d36313a0581d2e4fdac1c546` / `c5f6cb0f0f66544735aec5c332d1cd7c0d204d5c` | `hq.md` — `3b8372f9dea0e1da6af8586a86bb2015cdf8baea` | Build P266/B1 P280行一致を確認。HQ旧記載は誤り。業務原票ではない。|
+| B1 P286 → 後着P287 | `45ec52839a69db818f400d9083679392c72add0c` / `e1954e28c0ec5688705804f4f3b218fcf94f95a4`; `a59dc5dd29c2b7bf478947e6590af6b224e729ab` / `45ec52839a69db818f400d9083679392c72add0c` | `businesses-1-15.md` — `02cdcad9621d0052ab8473acbab6c5954d668a75`; later blob `a675af48936019f2bd2410d6ea31d345323aa492` | P283 parent差・業務原票未取得継続。P287は開始後の別cutoff。|
+| B16 P285 | `de23ab52ed95aa3b33eba8ed498e4d65b4b2f3b9` / `3491b83aa0c07cdc584b93a364b22fffd6e96486` | `businesses-16-50.md` — `ce8d09a626634e3fffd533153f15c859bacb24ae` | P276/Build P262 blob訂正原典未取得。|
+| B16 P286（後着） | `d0274053ada1bcc20978b33201e4cb956e3dc0b2` / `de23ab52ed95aa3b33eba8ed498e4d65b4b2f3b9` | `businesses-16-50.md` — `4379466a1bb1d5c9190b06572e56afe183d530e3` | P285/HQ P276参照cutoffを読了。P286はHQ P276後着。業務原票等未取得。|
+| B51代替P312 | `dcf2062b7956dea5c1f103aa96fb8744c15a4202` / `c36137a7d3f977d2479738a7e42d70db2b97d544` | `businesses-51-100-patrol312.md` — `c89b46d41cce4385a1f43014ce428ddfab77ab96` | 要旨を読了。通常laneは未取得。|
+| B51代替P313（後着） | `2f1b7ed295dfe628bcb712fc0f41eeee73207a47` / `dcf2062b7956dea5c1f103aa96fb8744c15a4202` | `businesses-51-100-patrol313.md` — `12904493eb66d651083bebb69e3ea638ef43b160` | 要旨を読了。HQ P276/B1 P287/Commercial P290の参照cutoff。通常lane・業務原票未取得。|
+| 商業P290 | `296d7857f4d1c8b425af5c07e7af1ef5f4a2b8f6` / `b0e6f5871d7d592f93c0d4ca4fa6ca56da987f59` | execution `e3be08ce9c94a0dedd945308d8a6d372890fb74d`; owner `2b926b84b20c3407776945f060d276619d09f6db`; division `5a15bfb073af9659520c4eb887b92a9277a1f774` | P286 cutoff説明はP287以降の文書訂正あり。同期原典・正規tracker未取得。|
+| CORE P295 | `73ebe8fa2560e3004c712ed9ad0dc064136f6264` / `fd7807fbedbfde0873a1bbe5f5ccab58c0f0503c` | `core.md` — `2b1425a08e0f45d41c29a39a804aa97686fe767a` | Windows11群/CMD1020 issuer・実行・receiver証跡未取得、`BLOCKED`。|
+| Clarify / feat | Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`; feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | clarify `5fdb5184cf707299728e1dd0c491df254c274f7a`; checklist `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` | refs不変。Clarify #4矛盾/private inventory未取得。Checklist参照のみ。|
+
+P210 cutoffは訂正要・未解消。P283 parent、B16 P276/Build P262、B51番号/blob差は作成元原典なし。B16 P286/B51代替P313はHQ P276後着として別cutoffにした。job peekは07:40 JST頃、状態・run IDに前回からの変化なし。Checklistは本体と同期し判定変更0/PASS格上げ0。STOP・HOLD50、CMD1020 `BLOCKED`維持。強化14対象の新規作業記載なし。
+
+
+### 巡回270 cutoff後着 — 事業51–100代替P314（2026-12-04 JST）
+
+`ls-remote`でprecommit後着を確認し、`codex/businesses-51-100-return@baad1eaf7487d088e5eef3e9b66c988f60bfe135`（parent `2f1b7ed295dfe628bcb712fc0f41eeee73207a47`）をfetchして本文を実読。`codex/returns/businesses-51-100-patrol314.md` blob `e865821ffa5566e52fb2071e57c30fb243428282`。P313 blobの参照整合・CORE P295参照を記す。通常lane、業務原票、owner/claim、QAは未取得。詳細は[巡回270](../returns/build-out/patrol-270.md)。
+
+### 巡回270 cutoff後着 — 事業1–15 P288（2026-12-04 JST）
+
+`ls-remote`で後着を確認して本文/diffを実読。`codex/businesses-1-15-return@d4707c5165a15870b4ffaaa61e5f0d4f4c93d8f8`、parent `a59dc5dd29c2b7bf478947e6590af6b224e729ab`、`codex/returns/businesses-1-15.md` blob `3947d97276e8385e9a917a70adede20b52e774b1`。P288自己点検でP286 HQ収載は確認済み、Build後続収載は未確認と記録。業務原票・現owner/claimの独立確認ではない。Strong14対象の新規作業記載なし。詳細は[巡回270](../returns/build-out/patrol-270.md)。

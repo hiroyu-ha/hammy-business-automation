@@ -1850,3 +1850,17 @@ API上のlatest resultはlast-run IDと一致し、recorded statusは7件ともc
 | 安定日算入 | なし。発火履歴の完全性、receipt、重複、復旧記録が揃わず、7日連続安定は未認定。 |
 
 この照会中、定期ジョブ・queueの作成/変更/再有効化/改名/手動実行/再送なし。STOP・HOLD50維持。後埋め・先埋めなし。閉じる情報源は各IDのrun history/result、delivery receipt、settings audit、宛先側eventと同一key監査で、管理者・配信custodian・宛先custodianからread-only取得する。[巡回269記録](../codex/returns/build-out/patrol-269.md)。
+
+### 2026-12-04 JST — 巡回270の再観測（07:40頃）
+
+7つの既存IDをread-onlyでpeekし、状態6 enabled/active・1 disabled/finished、latest run/result ID一致、delivery unknownを再確認。12/04 JST latest metadataはJ2（scheduled 07:09:49、07:07:42開始、07:11:26完了）とJ7（scheduled 06:45、06:41:53開始、06:44:10完了）。これは07:40頃の観測であり、全履歴・全発火を示さない。前回P269観測から新しいrun IDは確認されなかった。
+
+| 日次欄 | 07:40 JST時点 |
+|---|---|
+| 発火と結果 | 最新メタデータ上の当日2件はJ2 `fb1838d8-3f28-8323-b8f1-538ae784e288`、J7 `e1a912c5-daac-8327-bbb9-bccc28bb562a`。双方completed/failure=false。全当日発火は未確認。|
+| 配信結果 | 7件のdelivery statusはunknown。receipt/宛先eventなし。|
+| 重複 | 宛先側の同一業務key照合なし。独立確認不能で「なし」とは記録しない。|
+| 復旧 | 新たな復旧eventは確認されず。ただし履歴未取得のため、復旧なしとは断定しない。|
+| 7日安定 | 日数加算なし。連続記録・全履歴・receipt・独立重複照合が不足し未認定。|
+
+job/queueの変更・再有効化・手動実行・再送なし。詳細ID・周期と閉じる情報源は[`jobs-dossier.md`](../codex/returns/build-out/jobs-dossier.md)。
