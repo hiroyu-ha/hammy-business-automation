@@ -5997,3 +5997,69 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品・本番書込み�
 - 35事業の現行原票・原票確認日・receipt・実名custodian/owner/claimを取得し、同一ID/keyで照合する。
 - B20 writer監査/append receipt、B35/B44 intake I/O/receipt、B41/B45 decision/notice/transfer証跡を取得する。状態判定は原票取得後。
 - P210訂正原典、clarify項目4の訂正根拠/private branch inventory、B04/B06の現行原票を取得する。
+
+## 巡回243 — HQ P239検証・Build P232集約とP241/P242の収載範囲
+
+### 冒頭照合：巡回242完了先端
+
+本部報告の巡回242完了SHA `677db1c3338bd32c6f36727ddbfecc5011595851`は、巡回243開始時の`ls-remote`で観測したB16先端と一致した。commit parentはP241 `047c1c96dc5c4d0497baff24912e675d3f39697f`、subject `Record patrol 242 source and cutoff review`、返却pathは`codex/returns/businesses-16-50.md`、blobは`ca375d6f98c72d6c40f37a4e183a2c240660d83a`。Git commit時刻21:48:09 JSTと本部報告完了時刻21:48:20 JSTは別々の値として記録する。identityはLPアトリエハマ `<lpatorieham@gmail.com>`。
+
+### 開始時refと読了対象
+
+開始時に`git ls-remote`で対象3refを再測定し、その先端からfetchした。
+
+| branch | 開始時先端 | 確認範囲 |
+|---|---|---|
+| `codex/businesses-16-50-return` | `677db1c3338bd32c6f36727ddbfecc5011595851` | 巡回242完了SHA・親・path/blobを確認 |
+| `codex/hq-return` | `8ae89454f04cb73b8ee3a84814ce683d6f2a5f66` | P239検証本体の親commitと、指定tipの後続ref注記を区別して実読 |
+| `codex/build-out` | `5b6581aca4b6b1034a54ac1dbb2f11be870bbdfc` | Build P232本文と5変更pathを実読 |
+
+HQ P239の指定SHA `8ae89454…` は実体上、subject `Record post-push patrol 239 CORE ref` の注記commitであり、検証本文そのものではない。親`40e9ab70b5bd81564fb7fbe23ea6df3d48b632fa`（subject `Record patrol 239 independent verification`、parent `5abd6cf86ec765a879f510a8aa6b8c7f0bff57ac`）がP239検証本文。`codex/returns/hq.md`の検証本文blobは`6180275f9f1eac0e0300d9ba57bc3ea42e88fdcf`、指定tipの後続注記blobは`331e55ee7884f46ecd9294509a6aed07fc2ee6b4`。両方を読み、指定SHAを検証本文と誤認しないよう区別した。
+
+Build P232のcommit `5b6581aca4b6b1034a54ac1dbb2f11be870bbdfc` はparent P231 `9f4ecf3e493002e8c07d7f918390f475b69fa603`、subject `Aggregate patrol 232 HQ and department returns`。FINAL-v2 blob `04e17905091db8e23aa9716fe95b953f3d137a2b`、checklist blob `33864aa6c4b0695cb6315e4311b118c777253611`、jobs dossier blob `1c2e903edcbb304ff6606b9cf5667c8506eb662f`、session registry blob `2c19b5505bc816e57762562fbfa41888d33ceacd`、stability ledger blob `7f7182fe61d3ffacaee67577206001d40fe4e45f`を実読した。
+
+### P241とP242の独立検証・集約の区別
+
+| B16返却 | HQ検証 | Build集約 | 読み取り結果 |
+|---|---|---|---|
+| P241 `047c1c96dc5c4d0497baff24912e675d3f39697f` | HQ P239本文にcommit・parent・path/blob付きで収載 | Build P232 FINAL-v2のB16 cutoffにP241として記載 | HQ/Buildの文書・Git参照確認の範囲で照合済み。業務原票の独立受入ではない |
+| P242 `677db1c3338bd32c6f36727ddbfecc5011595851` | HQ P239本文cutoffには含まれず、P239後着注記ではSHAのみ。作業中に到着したHQ P240検証がP242本文/path/blobを照合 | Build P232のB16 cutoffはP241。P242の収載記載・path/blob照合はなく、P232 cutoff外 | HQ P240の独立文書/Git検証は後着分で確認済み。Build P233への収載は未確認 |
+
+HQ P239検証表はB16 P241（parent P240 `44946659476617d431bdc42681403fec54da9aa8`、return blob `5095a9330ae04cc819a0eab599246d15a8c6bb39`）を照合している。HQ P239のpost-push注記は後にB16 refがP242 `677db1c…`へ進んだことをSHA-onlyで記録する。P242はHQ P239 cutoffでは未検証だったが、作業中に後着したHQ P240検証では本文/path/blobまで照合された。
+
+Build P232のFINAL-v2は集約対象のB16 cutoffをP241として記録する。P242を収載した記載・path/blob照合はないため、P242はP232 cutoff外。P242作成時刻とBuild commit時刻の比較だけで当時のref到着・閲覧を推定しない。HQ P240は後着・実読済みでP242を検証対象に含むが、Build P233は本巡回の再測定時にも未到着。P242の次回Build収載は未確認のまま別cutoffで追う。
+
+### 作業中に後着したHQ P240検証
+
+初回開始時点ではHQ先端はP239後続注記 `8ae89454f04cb73b8ee3a84814ce683d6f2a5f66`。作業中の再`ls-remote`でHQが `0571c5d7a5dfc355f4e3354c1e7a0d60b2edf956`へ前進したため、後着分を別cutoffでfetch・実読した。tipの親`d54e6b8063887e7ad4687cb0df8a9fd3ff808c5f`はsubject `Record patrol 240 independent verification`、parent `8ae89454f04cb73b8ee3a84814ce683d6f2a5f66`、commit時刻21:59:56 JST。`codex/returns/hq.md`のP240本文blobは`20a5a4d1cbccaffc0dd9684ebbab445cfb1e4beb`。tip `0571c5d…`はP240検証後のref注記（subject `Record post-push patrol 240 B1 ref`、`hq.md` blob `53028d643fd717f89113d74ffb22cdfec05607d0`）で、注記も実読した。
+
+HQ P240の検証表はB16 P242 `677db1c3338bd32c6f36727ddbfecc5011595851`、parent P241 `047c1c96dc5c4d0497baff24912e675d3f39697f`、return blob `ca375d6f98c72d6c40f37a4e183a2c240660d83a`を記載し本文を照合している。これはP242返却の文書/Git参照の独立検証であり、業務原票、current owner/claim、receiptの独立取得ではない。従って現在確認できた範囲は、P241がHQ P239・Build P232、P242が後着HQ P240のみ。Build P233のP242収載は再`ls-remote`時点で未着・未確認。
+
+### Drive検索で確認できた範囲
+
+Google Driveを読み取り専用で検索した。`20261130_0216_COMMON_MASTER_INDEX_v79_openrange.md`（更新時刻は検索結果上2026-11-29）と、タイトル上「事業20 待ち日数ネイティブ検収 v76（匿名・非本番）」のシート（検索結果上2026-12-03更新）を確認した。v79は過去の索引・状況記録であり、現時点のrow/key・named owner/claim・本番writer監査・append receiptの代替原票にはならない。v76は匿名QA/非本番のため、本番writerや本番追記の証拠として扱わない。顧客値、個人情報、Drive ID、直接リンク、非公開locatorは返却へ転記していない。
+
+B20の本番writer/append auditを探す語で検索したが、返却に使える本番監査・receiptの原票は確認できなかった。B35/B44/B41/B45の受付・決定・移管原票とnamed owner/claimも、実施した検索結果からは確認できていない。検索結果に現れなかったことは、原票が存在しないことの証明ではない。検索は網羅的なDrive inventoryではない。
+
+| 対象 | 未取得の原典・次のread-only経路 | 状態 |
+|---|---|---|
+| B20 | production sheet custodianからcurrent row/keyとowner/claim register。writer/API audit custodianからactor・権限・変更時刻・append event/receiptを取得し同一key照合 | 未取得。v76匿名QAは非本番 |
+| B35/B44 | 受付system custodian/原票保管者からrequest/response、入出力・返却先、receipt ID/時刻。owner register custodianからnamed claimを取得し同一request/keyで照合 | 未取得 |
+| B41/B45 | decision-record custodian、notice receipt管理者、transfer元/先custodianから決定・通知・移管受領記録を取得しcurrent key/owner claimと照合 | 未取得。終了/脱落/継続は未判定 |
+| 残る30事業 | 各canonical record custodianからcurrent row/key、状態、確認日時、next action、receipt。owner register custodianからnamed owner/claim | 未取得 |
+| P210 | 作成者/HQ record custodianから訂正commit（parent/path/blob/cutoff/ref SHA）または時刻付き独立audit | 訂正原典未取得。不一致未解消 |
+| clarify項目4/private inventory、B04/B06 | private repo custodianから全ref/tip inventoryと項目4の根拠commit。B04/B06のowner register/order/media/receipt custodianから現行状態の原票 | 未取得 |
+
+### 未着・未読の区分と境界
+
+構築P232は開始時refに到着していたため本文を読了。HQ P239は指定tipとその親検証本文を読了。次のHQ P240・Build P233は開始時の対象先端に存在せず、次回の検証/集約本文としては未到着。商業P248・CORE P252は本部提示上メッセージ未読・未着であり、本文を読んでいない（今回の開始時測定はこの2refを含めていないため、そのメッセージ状態は本部提示に基づく）。P241/P242の独立検証と、次のHQ/Buildへの収載確認は混同しない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品・本番書込みなし。判定変更・PASS格上げなし。モデル・設定・定期job操作なし。
+
+### やりのこしたことは？
+
+- P242のHQ P240独立文書/Git検証は後着分で確認済み。Build P233は未着のため、次回集約への収載を本文/path/blob/cutoffで確認する。
+- 35事業のcurrent row/key、確認日、receipt、named custodian/owner/claimを正規read-only経路で取得し照合する。
+- B20本番writer監査/append receipt、B35/B44受付I/O・receipt、B41/B45決定/通知/移管証跡を取得する。B41/B45の状態は取得後に判定する。
+- P210訂正原典、clarify項目4の訂正根拠/private branch inventory、B04/B06の現行原票を取得する。
+- 商業P248・CORE P252は、本部提示上未着・未読。到着後に別cutoffで本文を確認する。
