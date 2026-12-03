@@ -8680,3 +8680,31 @@ HQ P274の自部門P283収載はSHA/path/blobレベルで確認できたが、pa
 Build P268の実読表はB1 P283 SHA/path/blobを記載する一方parent値が誤っているため、P283の完全な親子関係まで正しく収載したとは認定しない。Build P268ではB1 P283のSHA/path/blobの文書収載だけを確認した。CORE P295もCORE返却の未取得・BLOCKED継続を示し、HQ検証やWindows業務証跡へ読み替えない。
 
 **やりのこしたことは？（巡回284・最新Build P268/CORE P295 cutoff）** HQ P274・Build P268双方にあるB1 P283の誤parent表記を解く権威記録、Clarify項目4の訂正commit/private全ref inventory、B04/B06の現owner・claimと注文から受領/QAまでの原票、項目5/6全証跡、item08 B01–B15一次原典、P210訂正原典、Windows原票11群/CMD1020証跡（BLOCKED維持）、B51通常名元laneの権威ref/原票、P303/P304番号・blob差の作成元訂正、Build P268後続cutoffによる正確な親子収載確認が残る。Commercial P286の現行累積文書上のcutoff誤記はP287で訂正済み。
+
+## 巡回285 — 最新cutoffと残件の継続照合
+
+### 開始時の先端・fetch
+
+開始時に`git ls-remote --heads origin`を実行し、先端を再測定してからfetchした。自部門refは巡回284完了SHA `5c82f172fc872b2db251aee896b7de8487b08bf3` と一致。自部門の開始本文は `codex/returns/businesses-1-15.md` — blob `7a05823dc56acc006ec3047a651a9c25ec74b1c5`。identityは`LPアトリエハマ <lpatorieham@gmail.com>`。通常の`git fetch origin`では既定refspecのため他laneのtracking refは更新されず、対象refsを明示したfetchを追加して、開始時に測定したSHAを取得した。
+
+| lane / cutoff | 開始時先端 / parent | 実読path — blob | 確認結果・留保 |
+|---|---|---|---|
+| 自部門P284 | `5c82f172fc872b2db251aee896b7de8487b08bf3` / P283 `45b83ed4de91b05ce98562038352f598fbfc189a` | `codex/returns/businesses-1-15.md` — `7a05823dc56acc006ec3047a651a9c25ec74b1c5` | 開始時先端と前巡回完了SHAが一致。P284記録を再読し、前巡回cutoff後の事項を引き継ぐ。|
+| Build P268 | `7691feea87e25bac397dc67930d18ac7bd16e710` / P267 `d6ba795efc4308ec4b947f8d2d3d4772fa8e9017` | `codex/returns/build-out/patrol-268.md` — `ade69a90a38e37b882f8f10e3211f0d9fdf65efd`; `FINAL-v2.md` — `76cd696523aab34e2960c8fc5cb5dcb01ce26e22` | P268 cutoff表と関連FINAL-v2差分を確認。自部門P283のSHA/path/blobを記載する一方、parentは`2a2a2b2…`とされ実parent `dfe08e585b50ca763dd4d854cf25162fdb9e7761`と不一致。P268測定時点のHQはP273であり、後着HQ P274とは別cutoff。|
+| HQ P274 | `aa71947aa22c7d0c6608868091cdf8b2641f0e9e` / P273 `00beeb881bf678b971d38ab750c1884f0d09ecc8` | `codex/returns/hq.md` — `4ae4477e07e3435daedaf5dbd329fac81fa5af2d` | P274追補を確認。自部門P283のSHA/path/blobは記載するがparent欄は`2a2a2b2…`で実parentと不一致。SHA/path/blob収載は確認、親子関係までの一致は保留。|
+| 事業16–50 P283 | `beb05a98e91295fba3a4523b88963a1a6eb3fb09` / P282 `c883043765bdf817bfcf8dc08c96c5b44ee5f234` | `codex/returns/businesses-16-50.md` — `9c148190d52040df60518765c9313310521f4621` | P283差分を確認。Build P267のB16 P280表記とCommercial P286の差を再掲。後続Commercial P287によるP286訂正は別cutoff。B16のowner/claim・業務原票は未取得。|
+| 事業51–100代替P309 | `a2227b6bd013a68bd8d6bb0dd852bd9e23cfdc7f` / P308 `de586c805ea9d8f0beb7af04ee1e1ff03420dfe4` | `codex/returns/businesses-51-100-patrol309.md` — `502abed0981c3517cc97b36ebb43d8ac257148fd` | P309最小要旨を実読。P308 parent一致、Build P268・HQ P274到着分を読んだとの記録、P299 Build収載は未確認とする。代替laneであり、通常元lane・item08全50行の業務原票/owner/claimを証明しない。|
+| Commercial P287 | `665970517a723f22231da3c72e4c4d0e2cacf909` / P286 `3e633288168250ad95461ec2b1030e2c96a9da32` | `codex/returns/commercial-execution.md` — `2306c7415c98b9da2266a6404f98e05020c540b7`; `codex/returns/commercial-owner-handoff.md` — `2b5f40e2b0834bd7ae9363b2c453c60ff3091d2a`; `divisions/commercial-execution.md` — `9d8e65ec50a5a57db4a1835d6a59b1a7fab28798` | P287変更を確認。P286のBuild P267/B16 P280 cutoff誤記はP287でBuild P267本文表に基づき訂正済み。P286履歴commitは不変。tracker正規custodian/ACL・現owner/claim・公式照合日の原票は未取得。|
+| CORE P295 | `73ebe8fa2560e3004c712ed9ad0dc064136f6264` / P294 `fd7807fbedbfde0873a1bbe5f5ccab58c0f0503c` | `codex/returns/core.md` — `2b1425a08e0f45d41c29a39a804aa97686fe767a` | P295追記を確認。Windows原票11群・manifest/receipt・CMD1020のissuer/実行/receiver証跡未取得、`BLOCKED`維持。CORE返却の記載は今回の原票取得ではない。|
+| Clarify公開ref | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / `ccc8589c4e5fc772719e2d57dea8f46864193343` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | ref・path・blob不変。項目4本文と末尾未取得の矛盾は継続。訂正commit/private全ref inventory未取得。|
+
+### 差分整理
+
+- **P283 parent欄:** 自部門P283の実親は`dfe08e585b50ca763dd4d854cf25162fdb9e7761`。HQ P274とBuild P268はいずれもP283 SHA/path/blobを載せるがparentを`2a2a2b2…`と記載する。両返却の記載誤りを訂正する作成元commit・時点原典は未取得。後続の文章が正しいparentを言い直すだけでは原記載の訂正証跡としない。
+- **Build/Commercial P280差:** Build P267本文はB16 P280 SHA/parent/path/blobを明記。Commercial P286の反対記述は後続P287で訂正され、現行商業累積文書では文書レベルの差は修正済み。P286歴史commitは変更されていない。独立したscope/ref/測定UTCの権威同期記録は未取得。
+- **B51参照差:** P306のB16/CORE番号ずれは後続P307で訂正された。P303/P304の件名・本文番号差とP302/P303 blob差の作成元訂正は依然未確認。P309も代替laneで、通常レーン取得とは扱わない。
+- **未解消原票:** B04/B06の現owner・claim・注文から受領・QA/受入までの原票、項目5の7 job全履歴/receipt/宛先照合、項目6の全ACK/全保存先検索証跡、item08 B01–B15の行別原典・locator・確認日・receipt・custodian、P210訂正原典、Windows原票11群/CMD1020の正式証跡は未取得。未着・検索未発見を不存在の証明にしない。
+
+今回確認したのは公開Gitのref・文書・path・blobと既存記録のcutoff説明。業務原票、owner/claim、顧客工程・受領・売上の独立確認はしていない。STOP・HOLD50維持、判定変更0・PASS格上げ0、対外送信・応募・投稿・納品なし。job/queue・model・settings変更なし。個人情報、認証情報、顧客非公開情報を追記していない。
+
+**やりのこしたことは？（巡回285）** HQ P274・Build P268のB1 P283 parent欄を訂正する権威原典、Clarify項目4の訂正commit/private全ref inventory、B04/B06のowner・claim・注文から受領/QAまでの原票、項目5/6の全証跡、item08 B01–B15一次原典、P210訂正原典、Windows原票11群/CMD1020証跡（BLOCKED維持）、事業51–100通常レーンの権威ref・原票、P303/P304番号/blob差の作成元訂正、7 job全履歴/receipt/宛先照合が残る。
