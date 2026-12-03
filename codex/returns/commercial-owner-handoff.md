@@ -2470,3 +2470,52 @@ P210 cutoff表は訂正要・未解消。HQ P252・Build P244から訂正commit�
 - 正規tracker/custodian・ACL、実担当assignment/claim、公式date field/latest audit eventを各責任者の原票で確定し、本部照合。
 - P210不一致の訂正commitまたはscope/時刻付き独立原典を取得し、訂正要否確定。
 - 未着のHQ P253・Build P245を、到着後に別cutoffで実読・反映。
+
+## 巡回263 — HQ254・Build246実読と原票取得状況
+
+作業開始時に全対象ブランチを`git ls-remote`で測定しfetchした。commercial P262 `18bd4c8a1d679a79546cf98cb96b773a22ecdc54`、HQ P254 `4fe07fca8b2147d5f5c0709d2abe6db451658ef3`、Build P246 `2577abbc585a13f69bf3124ad64f4fe270f8ebb5`を実測。直前のP262報告SHAはcommercialの開始時先端と一致した。依頼対象HQ P254・Build P246は到着済みなので実読対象に含めた。
+
+| 読了文書 | commit | path — blob SHA | cutoff・所見 |
+|---|---|---|---|
+| HQ P254 | `4fe07fca8b2147d5f5c0709d2abe6db451658ef3` | `codex/returns/hq.md` — `c94b6f6df6d39195a8b823b4a94f6123fc37e2c9` | parent HQ P253。Build P245を独立文書照合。商業P262の3 path/blobを確認。業務原票の実検証ではない。 |
+| Build P246 | `2577abbc585a13f69bf3124ad64f4fe270f8ebb5` | `codex/returns/build-out/FINAL-v2.md` — `c0222847798f9943bd82c33851afc628e22687d0` | parent Build P245。HQ P253およびcutoff部門返却を集約し、商業P262をcutoffとして記録。P210未解消、tracker日付原票未取得。 |
+| Build P246 | 同上 | checklist proposal — `2d8dffbb7e87ebd4685b26d831dbc65491d25324`; jobs dossier — `9c17ef2e657390f6c3fa44446b4c5930d3250842`; registry — `5f4bddc26e95459b3d100b3b421248fd75f4097e`; stability ledger — `2e9070a45043b3f7af6eb814502d559789789dc0` | 更新分を読了。判定・PASS据置き、job管理面は未観測、7日安定未認定。 |
+| commercial P262 | `18bd4c8a1d679a79546cf98cb96b773a22ecdc54` | execution — `ae7de911b52036d5ad2b02f3cb8a53be01e07a46`; owner handoff — `b55ab3c8a192acb3ee698b15bc710144a912b6d7`; division — `1bea48b2144f749afb4f98662511c77fb3788575` | 本巡回開始時refと一致。P262の報告内容を今回の実測・本部照合済み業務原票と誤認しない。 |
+
+HQ P254の検証cutoffはBuild P245。Build P246はHQ P253とcommercial P262を含む自身の集約。各path/blob・parent/subjectを照合したが、いずれも業務原票、現在のowner/claim、実際の顧客状態を独立に確認したものではない。
+
+### 商業マスター・trackerの追加確認
+
+Drive上の商業マスターv35全文を読み、正規tracker登録、custodian/ACL、assignment/claim、公式照合日field定義、最新確定audit eventを示す原票・定義が得られるか確認したが、特定できなかった。Drive検索で表示された関連文書候補やDashboardのfile-owner権限は、正規tracker登録・業務custodian・実assignmentの証明ではない。Dashboard内の「最終更新」「日付」「測定日」も公式照合日として扱わない。Driveの非公開本文から案件値・顧客名・個人識別子を公開repoへ転記していない。
+
+| 未取得項目 | 原票と持ち主の役割・取得経路 | HQが照合する点 | 現状 |
+|---|---|---|---|
+| 正規tracker/custodian | system-of-record登録台帳管理者から登録ID/scope/schema/期間、ACL・責任台帳管理者からcustodian指定と権限履歴を承認済みprivate read-only取得 | canonical登録の存在、対象scope/期間、custodianと有効ACLの一致 | 未取得。Drive上のファイル所有権しか確認できず、業務custodian未確定 |
+| 実担当者 | tracker確定後、assignment/workflow台帳管理者から期間/scope付きassignment、本人claim受諾event、根拠ID、変更・解除履歴をread-only取得 | actor role、scope、受諾状態、根拠、有効期間、解除/変更 | 未取得。ファイル編集権限やmaster上の一般的担当者記述では代用しない |
+| 公式最新照合日 | field/schema管理者から公式date field ID/定義/timezone/scope、reconciliation/audit-log管理者から最新確定event ID・実施/記録時刻・actor role・結果をread-only取得 | 実施日と更新日、timezone、対象scope、最新確定eventの選択根拠 | 未取得。Drive modified timeや汎用日付列を流用しない |
+
+P210 cutoff表は訂正要・未解消。HQ P254・Build P246・商業master v35から訂正commit、訂正意思の原記録、またはscope・時刻付き独立時点差原典を確定できなかった。照会文は送信していない。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信・応募・投稿・納品なし、未取得値は補完しない。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian・ACLの登録原票、実担当者assignment/claim原票、公式date field/latest audit eventを取得し本部照合。
+- P210不一致の訂正根拠またはscope/時刻付き独立原典を取得して訂正要否を確定。
+- 商業P262の後続HQ検証・Build集約cutoffを確認。
+
+### 作業中に後着したBuild P247
+
+開始時はBuild P246 `2577abbc585a13f69bf3124ad64f4fe270f8ebb5`だったが、作業中の再`git ls-remote`でBuild P247 `e4201660392313f5bb23ec9221a53a5fe84063b0`（parent P246）への前進を確認し、fetchして後着分の更新本文を実読した。更新文書blobは次のとおり。
+
+| P247文書 | blob SHA |
+|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `6d5139e9dacb38841ce29a0150416363739e2bc6` |
+| `codex/returns/build-out/checklist-proposal.md` | `599a026763944c3b2232a429f778624816eea23a` |
+| `codex/returns/build-out/jobs-dossier.md` | `e70bcecffac459d5a3e46c0f48a7f88b8f4348b8` |
+| `codex/sessions/registry.md` | `b0a1e48382cda820ba2034543571472978e45903` |
+| `operations/stability-ledger.md` | `3177ad5f4f1824367ff91ede4cadfe2b36697b95` |
+
+P247はHQ P254およびcommercial P262を今回cutoffに記録し、P210不一致を訂正要・未解消、tracker/公式照合日原票未取得とする。判定は据置き、job管理面未観測・7日安定未認定。P247をP246開始時cutoffへ遡及せず、独立した後着refとして本節に記録した。最終`git ls-remote`でもBuild P247・HQ P254・commercial P262が先端であり、HQ P255は未着。P247のGit文書参照確認も業務原票や実claimの独立確認ではない。
+
+### 商業マスターv35の全文検索範囲
+
+Driveの商業マスターv35全文をread-onlyで読み、正規system-of-record/canonical tracker、custodian、assignment/claim、公式最新照合日、date-field定義、最新audit eventに関する語・記載を探索した。確認できる原票・定義・権限付き照合eventを特定できなかった。汎用的な担当者記述やDashboardのfile-owner権限から、特定の業務custodianまたは実担当claimを推定しない。照合日fieldの根拠も見つからず、最新照合日は未取得。マスターの案件値・顧客名・個人情報は記録に含めない。

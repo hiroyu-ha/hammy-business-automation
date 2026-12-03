@@ -1943,3 +1943,11 @@ P210 cutoff不一致は訂正要・未解消。訂正根拠または独立時点
 巡回261報告SHA `c56626fb8987c4dc210eafde96aab8b806b4f396`は開始時commercial refと一致（parent P260 `dc986870a9d8e7b9420bfe9fc84043bd77880a06`）。開始時実測後fetch: commercial P261 `c56626fb8987c4dc210eafde96aab8b806b4f396`、HQ P252 `f89c232b59d716ab5d8717a3195be3262c953b35`、Build P244 `be9644221c30188f875e3d93d8529c9be39ab857`。HQ252 `codex/returns/hq.md` blob `7987c861f52425a24d1e229108a84b38511b8232`を読了。Build244のFINAL-v2 blob `7f4e665a74b9718962a4c7f9aa90942f15be83cc`ほか5更新文書は前巡回で実読済み、今回再fetchして照合。HQ P253・Build P245は開始時未着として区別。Drive候補のfile owner権限は確認できたが業務custodian/assignmentを証明せず、公式照合日field/audit eventも未取得。P210不一致は訂正要・未解消。STOP/HOLD50維持、対外送信・照会文送信なし、判定変更/PASS格上げなし。
 
 やりのこし: tracker/custodian・assignment/claim・公式日付field/audit event原票の取得と本部照合; P210訂正根拠/独立時点差原典の取得と訂正要否確定; HQ P253・Build P245の後着確認と別cutoff読了。
+
+## 巡回263 — 状態更新
+
+開始時実測後fetch: commercial P262 `18bd4c8a1d679a79546cf98cb96b773a22ecdc54`、HQ P254 `4fe07fca8b2147d5f5c0709d2abe6db451658ef3`、Build P246 `2577abbc585a13f69bf3124ad64f4fe270f8ebb5`。前回P262報告先端と開始時refは一致。HQ `codex/returns/hq.md` blob `c94b6f6df6d39195a8b823b4a94f6123fc37e2c9`、Build FINAL-v2 blob `c0222847798f9943bd82c33851afc628e22687d0`と関連更新文書を実読。HQ254はBuild245とcommercial P262の文書参照を確認、Build246集約cutoffはcommercial P262。Drive商業master v35を読み直したが、正規tracker/custodian・assignment/claim・公式照合日field/audit eventの原票は確定できず、最新照合日は未取得。P210不一致は訂正要・未解消。照会文送信なし。STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信なし。
+
+やりのこし: tracker/custodian・assignment/claim・公式照合日の権威原票取得と本部照合; P210訂正根拠または独立時点差原典の取得・訂正要否確定; commercial P262以降の後続HQ/Build cutoff確認。
+
+作業中の再測定でBuildがP246からP247 `e4201660392313f5bb23ec9221a53a5fe84063b0`（parent P246）へ進み、更新5文書をfetch・実読した。P247のFINAL-v2 blobは`6d5139e9dacb38841ce29a0150416363739e2bc6`。後着P247もcommercial P262をcutoffに記録し、tracker最新照合日・P210訂正原典未取得を維持。開始時P246とは別cutoffに記録し、最終再測定ではHQ P255未着。

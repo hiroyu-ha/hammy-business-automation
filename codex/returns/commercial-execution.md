@@ -4627,3 +4627,23 @@ P210 cutoff不一致は訂正要・未解消。訂正commitまたはscope・時�
 - 正規tracker/custodian・ACL、実担当者assignment/claim、公式date field/latest audit event原票の取得と本部照合。
 - P210不一致の訂正根拠または独立時点差原典を取得し、訂正要否を確定。
 - HQ P253・Build P245が到着した後に本文を読み、別cutoffとして反映。
+
+## 巡回263 — HQ254／Build246と商業原票の照合
+
+開始時の`git ls-remote`実測・fetchでcommercial P262 `18bd4c8a1d679a79546cf98cb96b773a22ecdc54`、HQ P254 `4fe07fca8b2147d5f5c0709d2abe6db451658ef3`、Build P246 `2577abbc585a13f69bf3124ad64f4fe270f8ebb5`を確認した。前回P262報告先端`18bd4c8a...`は開始時refと一致。HQ P254 `codex/returns/hq.md` blob `c94b6f6df6d39195a8b823b4a94f6123fc37e2c9`とBuild P246 `codex/returns/build-out/FINAL-v2.md` blob `c0222847798f9943bd82c33851afc628e22687d0`を実読し、Build P246のchecklist proposal `2d8dffbb7e87ebd4685b26d831dbc65491d25324`、jobs dossier `9c17ef2e657390f6c3fa44446b4c5930d3250842`、registry `5f4bddc26e95459b3d100b3b421248fd75f4097e`、stability ledger `2e9070a45043b3f7af6eb814502d559789789dc0`の更新分も読んだ。
+
+HQ P254はBuild P245 `607f0e8a2da4d1e42db277a1bdbf8302f1976af1`を検証対象とし、商業P262の3 path/blobを後続refとして確認している。Build P246の集約cutoffは商業P262。Build P246文書もP210 cutoff不一致を訂正要・未解消、商業tracker/公式照合日を未取得と記す。HQのP262文書参照照合とBuildのP262収載はGit記録の確認であり、業務原票・担当者の実claimを独立検証したものではない。
+
+Driveの商業マスターv35を全文取得し、system-of-record/canonical tracker、custodian、assignment/claim、公式照合日field、確定audit eventに関する記載を対象に確認したが、これらを確定する原票・定義は特定できなかった。候補DashboardのDrive metadataに表示されるfile-owner権限も業務custodian/claimとは別。案件・顧客の詳細値は本返却に転記していない。公式最新照合日は引き続き未取得。
+
+正規tracker/custodian・ACL原票、期間付き実assignment/claim、公式date field定義と最新確定audit event、およびP210不一致の訂正commitまたはscope・時刻付き権威原典はいずれも未取得。P210は訂正要・未解消。照会文送信なし。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更/PASS格上げなし、モデル・設定・job変更なし。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian・ACL、担当者assignment/claim、公式date field/latest audit eventの権威原票を取得し本部照合。
+- P210 cutoff不一致の訂正根拠または独立したscope・時刻付き原典を取得し、訂正要否確定。
+- 商業P262以降の後続HQ検証・Build集約cutoffを確認。
+
+### 作業開始後に到着したBuild P247
+
+再測定でBuild P247 `e4201660392313f5bb23ec9221a53a5fe84063b0`（parent P246 `2577abbc585a13f69bf3124ad64f4fe270f8ebb5`）を観測し、fetchしてFINAL-v2 blob `6d5139e9dacb38841ce29a0150416363739e2bc6`と更新文書を実読した。P247はHQ P254・commercial P262を今回の集約cutoffに含め、公式tracker/照合日原票とP210訂正原典は未取得と記録する。開始時P246と後着P247を別cutoffとして扱い、HQ P255は最終測定でも未着。
