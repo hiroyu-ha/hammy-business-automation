@@ -2249,3 +2249,53 @@ job照合に必要なのは既存7 IDそれぞれの全run履歴、schedule/sett
 判定変更/PASS格上げなし。STOP/HOLD50維持。既存未送信キューには触れていない（閲覧・Retry・削除・再送・実行なし）。job変更・新設・再有効化・手動実行・再送、実機操作、対外送信・応募・投稿・納品なし。
 
 **やりのこしたことは？** Windows原票11群の実物、実名担当・権限・正規locator・承認済みprivate経路、各file hash/size/UTC/run-cycle/execution linkageの証跡が残る。CMD1020 rev3/attestation・全ACK/refusal・全保存先検索記録、7 jobの全履歴/receipt/settings audit/宛先重複照合、7日連続安定の独立記録も未取得。CORE P189に対するHQ検証・次集約も未確認。
+
+## 巡回191 — HQ巡回184・build-out巡回188反映、Windows原票11群受入照合継続
+
+### 開始時の全branch実測とfetch
+
+開始時に`git ls-remote --heads origin`で全10 branchを実測し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`を実施した。実測先端はmain `a1644a1d8de6782ea75cea07f8a26602598bc80d`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、HQ `566a30775bfe88b5b0cc5da99e5d83687742ed0d`、build-out `02489f0f470a1281060621dae3978b01f7f7c70d`、CORE `07ab89080df30de81bd2722829ab90561c319146`、B1 `f8b3345b5643467f1d9827d1004c302e7faf0f65`、B16 `960446696411b941950d3f91e1dc05c4ad029f78`、B51 `26238bfbef10c599c2bb1cec0d2e1db1fff5de1c`、commercial `6499b17e51452fed95f4cc877a2c51a372882efc`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。HQ184とbuild-out188は依頼記載のSHAと一致し、CORE開始tipは巡回190完了SHAと一致。
+
+| 実読資料 | commit / path / blob | 読了範囲・cutoff |
+|---|---|---|
+| HQ巡回184 | `566a30775bfe88b5b0cc5da99e5d83687742ed0d` / `codex/returns/hq.md` / `0f9c4b1a708eee2010fcc0fb16058021136787c6` | P184独立検証節および後着表を実読。主表はCORE P188まで、後着表はCORE P189までのGit文書/path/blob照合。業務原票、実機、現在のowner/claim、job receipt/auditの独立取得ではない。P190以降は対象外。|
+| build-out巡回188 | `02489f0f470a1281060621dae3978b01f7f7c70d` / `codex/returns/build-out/FINAL-v2.md` / `ee7ccae5d3f5d80e842339cf34fd8800cf51107d` | P188集約節を実読。主表はCORE P189までを記録。P190は未収載・cutoff外。|
+| checklist proposal | 同build-out commit / `codex/returns/build-out/checklist-proposal.md` / `f54881aaac45133162e0c2de5bde9a75db88c40a` | P188同期節を実読。本体判定の独自変更・PASS格上げなし。|
+| jobs dossier | 同build-out commit / `codex/returns/build-out/jobs-dossier.md` / `d965de7cfdade38d7aca858779148fc6d006ba88` | P188の既存7 ID read-only peek記録を実読。全履歴、delivery receipt、settings audit、recipientの受領/適用/拒否、独立重複照合は未取得とされる。今回は管理面にアクセスしていない。|
+| session registry | 同build-out commit / `codex/sessions/registry.md` / `6dbf8c9bfba482a4d66e2136d39e843d5c250172` | P188の返却登録・cutoff情報を実読。|
+| stability ledger | 同build-out commit / `operations/stability-ledger.md` / `292100407e41058585a42637af685da7ddb16093` | P188当日一点観測を実読。7日連続安定の証明ではない。|
+| CORE巡回190 | `07ab89080df30de81bd2722829ab90561c319146` / `codex/returns/core.md` / `8f1963811b2ed428378ceb8a2a542bcd45ad549f` | P190返却を実読。原票11群未取得、CMD1020 BLOCKED、群別取得役割・照合要件を維持。|
+
+HQ P184の主検証cutoff CORE P188と、後着表のCORE P189を分離する。build-out P188はCORE P189を登録しているが、HQ P184でCORE P190は未検証、build-out P188でもP190はcutoff外である。返却ファイルのref/path/blob一致や文書上の未取得申告は、原票や運用結果の証拠ではない。HQ P184またはbuild-out P188が今回のCORE P191返却を検証したとは扱わない。
+
+### Windows原票11群 — 受入状態・責任ロール・経路
+
+今回の読了資料にも新たなWindows実機原票、実名custodian、current claim、権威source locator、read/export ACL、承認者、private転送許可の証跡はない。11群すべて`not retrieved`のまま。P190の群別要件を引き継ぎ、受領前に実名担当・権限・source・private経路を確認する。
+
+| 群 | 必要な原票 | 受領元に確認する責任ロール／アクセス証跡 | 受領時の必須照合 |
+|---:|---|---|---|
+| 1 | S01 manifest/revisionが指す配備private bytes全件 | version/deployment ownerとmanifest/root custodian、正規release locator、read/export ACL、承認者・private受領先 | revision・file集合、各file sizeとSHA-256再計算 |
+| 2 | `stage0_runs.jsonl`と対応cycleの原log | stage0 log custodian・canonical store管理者、read/export ACL | file hash、run/cycle、開始終了UTC、execution ID/time |
+| 3 | Windows System/Application native `.evtx` | event-log custodian、保持範囲・native export権・転送承認 | EVTX hashとcycle。`.clixml`は別形式の派生物として扱う |
+| 4 | diagnostic collector、issues/collection/event source原file | 各source custodian、locatorとsource別read/export権 | 1 file 1 row、file hash/source/run/cycle/execution/time/linkage |
+| 5 | failure queue、完全traceback、発生時のdeployed source/schema | queue custodianと当時versionのsource/schema owner、version別read権 | 個別hash・failure run・当時version・取得時刻の結合 |
+| 6 | receiver/deployment記録、CMD1020 issuer/verifier source/version/refusal log | receiver/deployment ownerとissuer/verifier log custodian、閲覧/export承認 | file別hash、refusal execution ID/timeへの結合 |
+| 7 | CMD1020 rev3原本bytesまたは独立検証可能なattestation/trust chain | 原本/hash-report custodian、またはissuer/trust authority、private転送承認または署名検証権 | 原本SHA-256再計算。attestationのrev・full hash・発行権限・signature chainを別権威sourceで確認 |
+| 8 | CMD2342原本、issuer hash/body bytes、byte-boundary/例外根拠 | document ownerとissuer/hash計算担当、原本・計算根拠それぞれのread/export権 | 別file hash、revision、境界、execution/time、例外根拠 |
+| 9 | S01/queue/receiver各current owner-claim register | 各register custodian、record単位export権 | 3領域別hash、source/effective-update UTC。過去ACKで代用しない |
+| 10 | FLEET snapshot、実mapping、mapping根拠source | snapshot custodian、既存job admin、process owner、read-only export権とprivate転送承認 | 3項目別hash、scope/effective time、run/cycleまたは根拠つきstatic N/A、query/execution ID/time |
+| 11 | operator export manifest/metadata、manifest trust anchor | operator/collectorとtrust-anchor custodian、export ACL・独立signature/digest/fixed-ref検証権 | manifestとtrust anchor別hash、file集合、取得UTC、run/cycle、execution/time、source linkage |
+
+ここで挙げたのは確認すべき役割であって、実名担当者や実際の権限・承認が確認済みという意味ではない。受領後は原fileを保全し、declared/computed SHA-256・size、operator取得UTC・本部受領UTC、run/cycle、execution ID/time、source/revision/effective time/linkage、検証者・方法を記録する。不一致・不足・独立確認不能は`received-unverified`または`unable to verify`として保留する。個人情報・認証情報等が含まれる原票は公開repoに置かず、許可されたprivate保管で管理し、公開返却には非機微な参照情報だけを記す。
+
+### CMD1020、jobs、7日安定
+
+CMD1020は`BLOCKED`維持。rev3原本またはattestation/trust chain、issuer/recipient ACK一式、refusal原票、対象範囲・検索条件・実行者・UTC・結果を含む全保存先検索記録は未取得。custodian実名、権威locator、権限と転送承認も未確認。証跡なしに判定を変えない。
+
+既存7 jobの全run履歴、schedule/settings audit、各run結果とdelivery receipt、recipient側受領/適用/拒否ログ、payload/idempotency keyによる重複突合は未取得。権限を持つjob管理者・recipient監査custodian、正規source/locator、read-only許可の確認が必要。build-out P188 dossierに記載されたpeekは同文書内の履歴であり、本巡回で再照会した結果ではない。jobの閲覧・変更・実行は行っていない。
+
+7日安定は、定義済み条件・対象ID・UTC日付・観測値・sourceを備えた連続7日分の日次記録が未取得で、未認定。観測責任者・権威source・保管先も未確認。欠測日の後埋めや将来日の先埋めはしない。
+
+判定変更/PASS格上げなし。STOP/HOLD50維持。既存の未送信キューには触れていない（閲覧・Retry・削除・再送・実行なし）。job変更・新設・再有効化・手動実行・再送、実機操作、対外送信・応募・投稿・納品なし。
+
+**やりのこしたことは？** Windows原票11群、実名担当・権限・source locator・承認済みprivate経路、CMD1020原票、jobの全履歴/receipt/audit/宛先側照合、7日安定の独立記録が未取得。CORE P190以降へのHQ検証とbuild-out後続集約も未確認。
