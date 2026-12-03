@@ -2418,3 +2418,50 @@ Git identityは`LPアトリエハマ <lpatorieham@gmail.com>`。直近コミッ�
 STOP/HOLD50維持。照会文・対外送信なし。判定変更・PASS格上げなし。job変更なし。
 
 **やりのこしたことは？** HQ203/構築205は到着・実読・P211文書収載を記録済み。残るのは構築画面のP203完了報告を取得してGit本文と照合すること、tracker/custodian・適用期間付き実担当者・公式最新照合日の原票を取得して本部照合すること。P211後続分のHQ検証・構築集約も到着時に確認すること。
+
+## 巡回213追記 — 到着cutoff・CORE訂正・未取得項目
+
+### 開始時実測と読了範囲
+
+開始時に`git ls-remote --heads origin`で全headを実測し、そのrefを`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`で取得した。fetch成功。開始時tip:
+
+| branch | SHA |
+|---|---|
+| `codex/build-out` | `41e098d69fdc1c60be4af7020da104b20dce9903` |
+| `codex/businesses-1-15-return` | `88e1421a51d80ebbf12642fd0f5f4a6f4d742a9b` |
+| `codex/businesses-16-50-return` | `2c206c449bfb08fc1dfaf232c920c1ce3317afab` |
+| `codex/businesses-51-100-return` | `d7f02e20e789d60bdd1e1313d2b20df168cf86b0` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `codex/commercial-return` | `31088cef8950f7b530804270bdf9f980fa4206c8` |
+| `codex/core-return` | `e4a9e7e78c219b0c78ab05b4083b3f475e501dc6` |
+| `codex/hq-return` | `9e1d2efeaf6219058c7009c0bd8e7f3fdf6ca7c0` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+
+HQ203 `codex/hq-return@9e1d2efeaf6219058c7009c0bd8e7f3fdf6ca7c0`の`codex/returns/hq.md`（blob `78b5ccb1d2eb9f402d80d85f9b0ec595ce997668`）巡回203節を実読した。これはHQの文書・cutoff検証であり、tracker等の業務原票取得ではない。
+
+開始時の構築先端`41e098d69fdc1c60be4af7020da104b20dce9903`はcommit `Record post-cutoff patrol 205 refs`で、親は`f099828c693d1b37b2ea0b5a67289c1f948389f6`（`Aggregate patrol 205 source returns`）。親commitはP204 `2f45aae92df05550c5bc45033b8130f2e975c3a1`の子であり、P205全体集約は開始時点で到着済みだった。`41e098d…`自体の差分は`codex/returns/build-out/FINAL-v2.md`（blob `9d0e652c210b5206f4773311ec7b71f3d946ae86`）と`codex/sessions/registry.md`（blob `61fd1e17a5b1085e03d4bb9a52c2eab5ac9222de`）への後着ref注記6行のみ。したがって「P205全体集約f099の読了」と「後着ref注記commit 41eの読了」を分けて記録する。
+
+構築206は最初の測定後に到着した。後続`ls-remote`でbuild-out `5e8316332e5469bab9b886aa21deaa1ce1d1fb1f`を観測しfetch・実読した。これは親`41e098d…`、subject `Aggregate patrol 206 source returns`の集約commitで、`codex/returns/build-out/FINAL-v2.md` blob `95e99c21b65a6fd8423349d75228ce378c92914e`の「巡回206集約」節を読んだ。表にはHQ203 `9e1d2…`、商業P212 `31088…`、CORE P213 `e4a9…`などの文書cutoffが含まれる。HQ203の検証cutoffはCORE P212までで、CORE P213はHQ検証後続。一方、構築206はCORE P213の返却文書を収載対象として記録している。これは文書/Git収載の確認で、CORE画面完了時刻や業務原票の独立証明ではない。続いて最新build tip `239fa35868847f063bc266fb7518983b802c37fc`（`Record patrol 206 post-cutoff ref`、親`5e831…`）も観測し、その`FINAL-v2.md` blob `645749691da8958414e2e22fa53d10aba2a56f5e`の後着ref注記を読んだ。これはP206集約後のref注記であり、新たなP206集約ではない。
+
+最終前の全head再測定ではHQが`75095d834cc588503d24c60cf41ad832b0311297`、COREが`c2fe7ee20d86ff10cf7e25842d57420c8bfcfee6`へ進んでいた。いずれも今回開始cutoff後のSHA-only観測で、本文はfetch・実読していない。巡回番号や内容、検証対象は推定せず本記録に含めない。商業返却先端は開始時のまま`31088cef8950f7b530804270bdf9f980fa4206c8`だった。
+
+### CORE巡回213の誤記訂正
+
+前記録にCORE巡回213を「応答未着」とした記述があれば訂正する。本部訂正による完了時刻は2026-12-03 14:39:02、先端SHAは`e4a9e7e78c219b0c78ab05b4083b3f475e501dc6`。このSHAは今回の開始時`ls-remote`でも`codex/core-return`の実先端として確認した。完了時刻は本部提供情報であり、この作業環境では画面を独立観測していない。CORE文書のcutoff・本文を今回の対象として独立に検証したという意味ではない。
+
+### tracker・担当・公式日付
+
+| 未取得項目 | 必要な原票 | 持ち主の役割 | read-only取得経路と本部確認 | 状態 |
+|---|---|---|---|---|
+| 正規tracker/custodian | 責任/ACL台帳の根拠行、tracker正式登録(locator/tab/field/log)、閲覧ACL | 責任/ACL台帳管理者、tracker登録管理者 | 非公開read-onlyで根拠行・登録・ACLを取得し、対象scope/locator/custodianの一致を本部確認 | 未取得 |
+| 実担当者 | scope・適用期間付き現行assignment、owner/claim欄、変更履歴 | 責任表管理者、または原票で確定したcustodian | 対象行と履歴をread-only提示し、本部がscope・期間・claim根拠を確認 | 未取得 |
+| 公式最新照合日 | 正規trackerの公式date fieldまたはreconciliation log（field定義、値、timezone、記録時点） | 確定trackerのfield/log閲覧権限者 | tracker/log原票をread-only提示し、本部が定義・timezone・最新値を照合 | 未取得 |
+
+tracker名・custodian名・実担当者名・最新照合日は原票未取得のため不明のまま。顧客・案件値は記録しない。照会文は送信していない。STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信・応募・投稿・納品なし、job変更なし。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian、実担当者、公式最新照合日の上記原票を権限ある持ち主からread-onlyで取得し、本部照合すること。照会文は未送信。
+- 構築206全体集約は後着で実読済み。次回はそれ以降の集約到着を実測して確認すること。P205全体集約f099も開始時先端の祖先として読了済み。
+- CORE巡回213は本部訂正とGit先端で完了SHAを確認したが、完了時刻の画面証跡は本環境では独立確認していない。
