@@ -4757,3 +4757,26 @@ tracker等を閉じる資料の役割と要求形式はhandoff巡回267表に記
 ### 巡回267の編集後ref再測定
 
 編集後の`git ls-remote --heads origin`でもHQ `e089580ecee8b37279c644ba7192eef6ecc0c85b`、Build `94f2ba483d0a65d616f8075d8c06fcd402e4d33e`、自部門P266 `cc7a19371f8d61861c89ceaedd6185dbc2021947`は開始値から不変。従ってHQ P259/Build P251は再測定時点でもref未着・本文未読。事業51–100 ref `codex/businesses-51-100-return`は開始時`ba889507a9bf6ed7fe44d17a2ddaf93280ddc5d6`から`187c7bab44d0eba652d10244353c4211174bd85f`へ前進したが、SHA-onlyで内容未fetch・未読、今回cutoff外。巡回番号・代替/元レーンの種別は割り当てない。
+
+## 巡回268 — HQ P259・Build P250/P251・前任返却の照合
+
+開始時に `git ls-remote --heads origin` でrefを再測定し、その後 `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` を実行。商業先端 `12471a5bffb996eab432ed9451d5de1a090657c9` は前任巡回267の完了先端と一致。HEADの親は `cc7a19371f8d61861c89ceaedd6185dbc2021947`。開始時の関係refはHQ `41fd3de65977160ba73f94bd5a7321c7032d2052`、Build `1a74274a6eb6a4ced10d74f4f04bea0c5cbff474`。指定Build P250 `94f2ba483d0a65d616f8075d8c06fcd402e4d33e` はBuild P251の親で到着済み。指示上はBuild P251を並行実行中・未着見込みとしていたが、実測refは既にP251だったため、未着扱いせず両方を別cutoffで実読した。
+
+- **前任 commercial P267:** `12471a5bffb996eab432ed9451d5de1a090657c9`（親 `cc7a19371f8d61861c89ceaedd6185dbc2021947`）。`codex/returns/commercial-execution.md` blob `6d073b4461986f77538058303dfc129e41902cb0`、`codex/returns/commercial-owner-handoff.md` blob `532e83163265a1a912a7440268c91d424d702aff`、`divisions/commercial-execution.md` blob `6fa5bbbc5b459dc9885fe0433115d08d1ec6368d`を実読。P267はHQ P258・Build P250との文書cutoffを記録し、tracker正規登録/custodian/ACL、担当assignment/accepted claim、公式date-fieldとlatest auditの原票を未取得としている。
+- **HQ P259:** commit `41fd3de65977160ba73f94bd5a7321c7032d2052`（親 `e089580ecee8b37279c644ba7192eef6ecc0c85b`、`Record patrol 259 independent verification`）、`codex/returns/hq.md` blob `ab856076e76479a5cedff63d7a38f1fbe9230a95`を実読。HQ P259はBuild P250を別cutoffで読んだと記録し、P210表を訂正要・未解消、正規tracker/custodian、current claim、date-field/latest audit、業務原票を未取得としている。Git文書とtree参照の検証であり、trackerや業務原票を直接確認した証跡ではない。
+- **Build P250:** commit `94f2ba483d0a65d616f8075d8c06fcd402e4d33e`（親 `4a17fed94874abe975ad694c5b8771c70194ec90`）。FINAL-v2 `686ffbd473895f4e4d36ce4e4b64877bcb9e2b0a`、checklist proposal `9f9f624794c6a58a4a1f3e51c61044f9dfeaedef`、jobs dossier `3f3aafb57b5c85a21652c96fc35552a9dbd82745`、registry `835bf3be579a1b6b6725ef3b58530d52f0449b31`、stability ledger `410b909cb9ff0b6a4bd14d62899e8a3fc38e72c6`を実読。集約cutoffの商業はP265で、本巡回開始時のP267は含まれない。
+- **Build P251:** commit `1a74274a6eb6a4ced10d74f4f04bea0c5cbff474`（親は指定P250、subject `Aggregate patrol 251 HQ and department returns`）。`patrol-251.md` blob `acedfd824ba515736ac85c70bc366f27bdb11a1c`と、FINAL-v2 `656c6c7026fab949e31d85edc289b001c6e74719`、checklist proposal `ec2d1e6b22937326ea7999f5e636c5a69ad648bf`、jobs dossier `3b9d166e6d2c41b0f4e8c93b7e51ebe6f90fd2aa`、registry `73f8f8cf539ab807dd401bbda83bfbc9e50427a3`、stability ledger `3b83987ec50761aea7f79a8f8e3453dd2b0c1622`を実読。P251の開始cutoff表にある商業はP266。P251読了後のref前進欄ではP267 `12471a5bffb996eab432ed9451d5de1a090657c9`をSHA-onlyで記録し、未fetch・未読・未検証・未集約としている。従ってP251はP267の本文を検証・集約した証拠にはならない。今回のP267実読は本巡回の別cutoff。
+
+三出典とも、商業の正規tracker、custodian/ACL、現担当assignment/accepted claim、公式な照合日fieldと最新確定audit eventを示す原票を追加取得していない。**公式最新照合日は未取得のまま**で、日付を推測・転記しない。照会文の送信は行っていない。
+
+P210 cutoff表は引き続き**訂正要・未解消**。本文側開始cutoff（B1/B16 P214、B51代替・商業・CORE P216）と同一文書内の実読表（B1/B16/B51 P212、商業/CORE P214）が一致しない。P210訂正commitも、scope/ref/timezone/測定時刻付き独立原典も確認できず、時点差とは認定しない。
+
+閉じるための取得物・責任役割・read-only経路はhandoffに継続記録する。要点は、(1) tracker registry/schemaとcustodian/ACL履歴（tracker登録・ACL管理者）、(2) scope/有効期間・accepted/revoked claim eventを含むassignment ledger（workflow管理者）、(3) date-field ID/定義/timezoneと最新completed audit event ID・時刻・actor role・outcome（schema/audit管理者）、(4) P210の訂正commitまたはscope/ref/timezone/測定時刻が揃う原記録（表作成者/HQ記録管理者）。必要な記録は承認済みread-only経路で受領し、本部がscope・期間・eventを照合する。送信はしない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更0、PASS格上げ0。ジョブ・モデル・設定は変更せず、非公開情報や案件値は公開返却に記載しない。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian/ACL、実担当者assignment/claim、公式最新照合日fieldとlatest completed audit eventの原票取得および本部照合（未取得）。
+- P210の訂正原典を取得し、不一致の訂正要否を確定（未解消）。
+- 必要な原票は各管理役割から承認済みread-only経路で取得する。照会文は未送信。

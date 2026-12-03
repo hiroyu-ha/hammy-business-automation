@@ -2639,3 +2639,22 @@ P210の記録差は以下のまま：本文の開始cutoff欄はB1/B16 P214、B5
 ### 編集後ref再測定
 
 再`git ls-remote --heads origin`でもHQ P258 `e089580ecee8b37279c644ba7192eef6ecc0c85b`、Build P250 `94f2ba483d0a65d616f8075d8c06fcd402e4d33e`、commercial P266 `cc7a19371f8d61861c89ceaedd6185dbc2021947`は不変。HQ P259/Build P251は未着・未読のまま。事業51–100 refは`ba889507a9bf6ed7fe44d17a2ddaf93280ddc5d6`から`187c7bab44d0eba652d10244353c4211174bd85f`へ進んだがSHA-only。本文未読のため別cutoff・未検証として扱い、巡回/レーン種別を推定しない。
+
+## 巡回268 — 原票請求セットとcutoffの更新（送信なし）
+
+前任P267（`12471a5bffb996eab432ed9451d5de1a090657c9`）の完了返却3文書を実読した。開始時の自部門refとP267 SHAは一致。HQ P259 `41fd3de65977160ba73f94bd5a7321c7032d2052`（`codex/returns/hq.md` blob `ab856076e76479a5cedff63d7a38f1fbe9230a95`）、Build P250 `94f2ba483d0a65d616f8075d8c06fcd402e4d33e`（5更新文書）、Build P251 `1a74274a6eb6a4ced10d74f4f04bea0c5cbff474`（6更新文書）をそれぞれ実読した。Build P251は指示時点の予測と異なり開始時refに存在した。P250とP251を混同せず記録し、P251自身の開始cutoffは商業P266、読了後に観測した商業P267はSHA-only・未読・未検証・未集約であった。今回のP267本文は別途実読済みだが、P251のcutoffへ遡及しない。
+
+| 未取得項目 | 要る原票・返却形式 | 持ち主の役割 | 承認済み取得経路 | 本部が照合する点 |
+|---|---|---|---|---|
+| 正規tracker/custodian | system-of-record登録ID、schema/scope、適用期間、custodian指定、ACL/責任台帳の履歴を含むread-only export | tracker registry管理者、ACL/責任台帳custodian | 監査ID付き原本またはread-only export。顧客行やprivate locatorを公開repoへ持ち込まない | 登録IDが正規trackerを指すか、scope/期間/ACLが一致するか。Drive file-owner表示は代用しない |
+| 実担当者/claim | 対象scope、有効期間、actor role、accepted claim event ID/時刻、取消・差替eventを含むledger/audit原本 | assignment/workflow ledger管理者、記録custodian | 承認済みread-only ledger/API export。個人名は公開repo外で扱う | claimが現行scope・期間で有効か、後続の取消/差替がないかをevent履歴で再現 |
+| 公式最新照合日 | date-field ID/定義、scope、timezone、実施日/記録日/更新日の意味、同scopeの最新completed event ID・時刻・actor role・outcome | schema/field管理者、reconciliation/audit log管理者 | field schemaと完了event一覧のread-only原本 | 同一scopeの完了eventから最新値を再現。汎用modified日やsheet更新日は不可 |
+| P210 cutoff不一致 | 原表の訂正commit/判断記録、または各欄のsource ref・scope・測定時刻/timezoneが揃う原記録 | P210表作成者、HQ/build記録管理者 | version-control historyと当時の原観測記録をread-only取得 | 本文cutoffと実読表の差が誤記か独立時点差か。証拠が揃うまで訂正要・未解消 |
+
+P210は現時点でも訂正要・未解消。本文開始cutoffはB1/B16 P214、B51代替・商業・CORE P216、同文書実読表はB1/B16/B51 P212、商業/CORE P214。HQ P259・Build P250/P251から訂正原典は得られていない。時点差の説明を作らない。
+
+最新照合日は原票未取得のため空欄/未取得のまま。照会文は送信しない。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし。
+
+### やりのこしたことは？
+
+tracker登録/custodian/ACL、現assignment/claim、公式date field/latest completed audit event、P210訂正根拠の原票が未取得。各持ち主役割からread-onlyで取得後、本部がscope・期間・event・timezoneを照合する。依頼文送信はしていない。

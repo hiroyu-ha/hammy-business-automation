@@ -2015,3 +2015,13 @@ STOP/HOLD50維持。照会文/対外送信なし、判定変更・PASS格上げ�
 ### 編集後ref状態
 
 再測定でもHQ P258、Build P250、自部門P266の各先端は開始時値から不変。HQ P259とBuild P251は未着・未読として扱う。事業51–100 refだけ`ba889507a9bf6ed7fe44d17a2ddaf93280ddc5d6`から`187c7bab44d0eba652d10244353c4211174bd85f`へ進んだが、SHA-only未読のため今回対象外。
+
+## 巡回268 — HQ/Build cutoffと未取得原票
+
+開始時の自部門先端 `12471a5bffb996eab432ed9451d5de1a090657c9` は前任P267完了SHAと一致。HQ P259 `41fd3de65977160ba73f94bd5a7321c7032d2052` とBuild P250 `94f2ba483d0a65d616f8075d8c06fcd402e4d33e` を実読。実測したBuild先端はP251 `1a74274a6eb6a4ced10d74f4f04bea0c5cbff474`で、指示にあった「未着見込み」とは異なり開始時に到着済みだったため、P251も別cutoffとして実読した。P251の商業開始cutoffはP266で、P267は読了後にSHA-only観測と記録されている。今回P267返却（execution `6d073b4461986f77538058303dfc129e41902cb0`、handoff `532e83163265a1a912a7440268c91d424d702aff`、division `6fa5bbbc5b459dc9885fe0433115d08d1ec6368d`）を直接確認したが、P251の集約対象に遡及しない。
+
+HQ P259 `codex/returns/hq.md` blob `ab856076e76479a5cedff63d7a38f1fbe9230a95` は、P210不一致を訂正要・未解消とし、商業tracker/custodian・現claim・公式date field/latest audit原票を未取得としている。Build P250の5文書とP251の追記も同じく業務原票の取得を示さない。正規tracker、実担当者、公式最新照合日は未取得のまま。照会文は送信していない。
+
+P210訂正根拠・時点差原典は未取得のため不一致未解消。STOP/HOLD50維持、対外送信なし、判定変更0/PASS格上げ0。ジョブ・モデル・設定変更なし。
+
+やりのこし: 正規tracker/custodian/ACL・実assignment/claim・公式照合date field/latest completed audit eventの原票取得と本部照合; P210訂正commitまたはscope/ref/timezone/測定時刻付き原典の取得と訂正要否確定。照会文は未送信。
