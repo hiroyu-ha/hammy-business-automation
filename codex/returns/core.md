@@ -2343,3 +2343,58 @@ CMD1020は`BLOCKED`維持。原本/attestation、issuerと全recipientのACK、r
 判定変更/PASS格上げなし。STOP/HOLD50維持。既存未送信キューには触れていない（閲覧・Retry・削除・再送・実行なし）。job照会/変更/新設/再有効化/実行、実機操作、対外送信・応募・投稿・納品なし。
 
 **やりのこしたことは？** Windows原票11群と各々の担当者・ACL・承認済みprivate経路の証跡、CMD1020関連原票、job履歴/receipt/audit/宛先側照合、7日安定の独立記録が未取得。CORE P191返却と今回のP192追記へのHQ検証、および次のbuild-out集約は未確認。
+
+## 巡回193 — HQ指定ref・build-out巡回190反映、Windows原票11群受入照合継続
+
+### 開始時実測と読了cutoff
+
+開始時に`git ls-remote --heads origin`で全10 branchを実測し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`を実施した。先端はHQ `d0529176a2d1a0d2350b1d3ec9ec99551e064253`、build-out `19e6b96e9eb1588ff878a403ed9529871d193757`、CORE `e5a1f82eb3a23dad14a2858989cf09d590cf2eba`、B1 `f991e1a372d5fd7fc7a8719ef3257ab5a1c76957`、B16 `63c4a42a0c847832509b4f5ab11d7fa71ab719dc`、B51 `294de27ee32c15c8ea6daa0402ed4d007572cf61`、commercial `78b6a99e989acbff967a40ee81c3bd97d15aa763`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、main `a1644a1d8de6782ea75cea07f8a26602598bc80d`。
+
+| 資料 | commit / path / blob | 読了範囲・扱い |
+|---|---|---|
+| HQ指定ref（依頼上「巡回186検証」） | `d0529176a2d1a0d2350b1d3ec9ec99551e064253` / `codex/returns/hq.md` / `51ec8f5233559828d61f7b71a7d9c61faf578f1f` | 指定SHAの実ファイルを読了。文書の最新独立検証節は「巡回185」で、巡回186見出しはこのファイル内に確認できない。P185 cutoffはCORE P190まで。同commit subjectは「Record late commercial patrol 192 return」で、後着商業P192追記も確認。SHAとパスは実在するが、指定された「HQ186」とは文書上の巡回表示が一致しないため、巡回186検証とは呼ばず、P185文書とcutoffとして記録する。|
+| build-out巡回190 | `19e6b96e9eb1588ff878a403ed9529871d193757` / `codex/returns/build-out/FINAL-v2.md` / `d574d1046f9b5e22e4358ca0df284b5e36cfbeed` | `## 巡回190`節・cutoff・未取得・後着ref表を実読。commit subjectも`Aggregate patrol 190 returns`。したがってP190は未着ではなく到着・読了済み。|
+| checklist proposal | 同build-out commit / `codex/returns/build-out/checklist-proposal.md` / `ba72e3df6b24e57df00778db23b7035c6379e540` | P190同期を実読。判定変更・PASS格上げなし。|
+| jobs dossier | 同build-out commit / `codex/returns/build-out/jobs-dossier.md` / `f020b2998e8aca1584d48d068f75ab3b78e2a936` | P190のread-only peek欄を実読。delivery unknown、全履歴/receipt/settings audit/宛先側重複照合未取得。今回、job管理画面は照会していない。|
+| session registry | 同build-out commit / `codex/sessions/registry.md` / `e004d25d7eb6300387da6225266e8c20b898f59d` | P190登録・cutoff/post-cutoff refを実読。|
+| stability ledger | 同build-out commit / `operations/stability-ledger.md` / `0cf6dace1117210f4d3f1bc0ab98372dcacc20f8` | P190日次記録を実読。7日連続安定の証明ではない。|
+| CORE巡回192（開始tip） | `e5a1f82eb3a23dad14a2858989cf09d590cf2eba` / `codex/returns/core.md` / `140364b1b244d8cbd8e8c1c4865970ba772a9746` | P192節を読了。Windows原票11群未取得、CMD1020 BLOCKED、STOP/HOLD50維持。|
+
+P185 HQの文書cutoffにCORE P190までが含まれるがCORE P191/P192および今回のP193追記は含まれず、HQ検証済みとはしない。build-out P190の主表はCORE P191までを集約し、そのcutoff後にCORE P192を未読refとして記録している。P192本文を読んだのは今回開始時であり、build-out P190に遡って集約済みとはしない。今回は条件どおりbuild-out P190を読了し、未着扱いとはしていない。
+
+### 11群受入照合の継続
+
+今回読了した資料にWindows実機原票、実名担当、current claim、正規source locator、read/export ACL、private転送承認の新しい証跡はない。各群は引き続き`not retrieved`。以下の責任者欄は取得先に確認すべき役割であり、確認済みの実名・権限・許可を示さない。
+
+| 群 | 必要原票 | 取得元の責任ロール・確認ゲート | 受領後の最低照合 |
+|---:|---|---|---|
+| 1 | S01 manifest/revision指定のdeployment private bytes一式 | deployment/version owner、manifest/root custodian、locator、read/export ACL、private受領承認 | revision/file集合、file別size・再計算SHA-256 |
+| 2 | `stage0_runs.jsonl`とcycle別原log | stage0 log custodian、canonical store管理者、export許可 | hash、run/cycle、取得UTC、execution ID/time |
+| 3 | native System/Application `.evtx` | event log custodian、保持範囲、native export権、private transfer承認 | native EVTX hash/cycle照合。`.clixml`は別の派生形式 |
+| 4 | diagnostic collector、issues/collection/event原file | source別custodian、locator、read/export ACL | 1 file 1 rowでhash/source/run/cycle/execution/time/linkage |
+| 5 | failure queue、完全traceback、発生時点deployed source/schema | queue custodian、当時のsource/schema owner、version別read権 | 個別hashとfailure run・version・UTCを結合 |
+| 6 | receiver/deployment記録、CMD1020 issuer/verifier source/version/refusal log | receiver owner、issuer/verifier log custodian、export承認 | hash、refusal execution ID/timeとの整合 |
+| 7 | CMD1020 rev3原本bytesまたは独立検証可能attestation/trust chain | 原本/hash-report custodianまたはissuer/trust authority、private transfer/署名検証権 | 原本full SHA-256再計算。attestationのrevision/hash/発行権限/signature chainを独立source照合 |
+| 8 | CMD2342原本、issuer hash/body bytes、byte-boundary/例外根拠 | document owner、issuer/hash計算担当、read/export許可 | 別々のhash、revision、byte範囲、execution/time、例外根拠 |
+| 9 | S01/queue/receiver current owner-claim registers | 各register custodian、record別export ACL | source/effective UTC/size/hashを領域別照合。過去ACKは不可 |
+| 10 | FLEET snapshot、実mapping、mapping root source | snapshot custodian、既存job admin、process owner、read-only export/承認済みprivate経路 | 別hash、scope/effective time、run/cycleまたは根拠付きN/A、query/execution ID/time |
+| 11 | operator export manifest/metadata、trust anchor | operator/collector、trust-anchor custodian、export ACL・独立signature/digest/fixed-ref検証権 | manifest/anchor別hash、file集合、取得UTC、run/cycle、execution/time/linkage |
+
+実名担当、source locator、ACL、承認者、private保管先・転送経路は未確認。受領時はraw fileを保全し、declared/computed SHA-256・size、operator取得UTC/本部受領UTC、run/cycle、execution ID/time、source/revision/effective time/linkage、検証者/方法を記録する。欠落・不一致・独立検証不能は`received-unverified`または`unable to verify`とする。機微情報を公開repoに入れず、非機微な参照情報のみ記録する。受領・合格は今回確認されていない。
+
+CMD1020は`BLOCKED`維持。rev3原本/attestation、issuerと全recipient ACK、refusal原票、全保存先検索のscope/条件/実行者/UTC/resultは未取得。jobは既存7 IDの全履歴、receipt、settings audit、recipient側受領/適用/拒否・payload/idempotency照合が未取得。7日安定の連続記録・担当者・権威sourceも未取得。P190 dossierのread-only記録は今回の管理画面照会ではない。
+
+判定変更/PASS格上げなし。STOP/HOLD50維持。既存未送信キューには触れていない（閲覧・Retry・削除・再送・実行なし）。jobの閲覧・変更・新設・再有効化・手動実行・再送、実機操作、対外送信・応募・投稿・納品なし。
+
+**やりのこしたことは？** Windows原票11群と各々の実名担当・権限・承認済みprivate経路、CMD1020関連原票、job履歴/receipt/audit/宛先側照合、7日安定の独立記録が未取得。HQ指定ref内の「巡回186」表示との不一致は未解消であり、CORE P191/P192/P193へのHQ検証・次の構築集約も未確認。
+
+### 作業後再測定の後着先端（本文未読・巡回193のcutoff外）
+
+追記後の`git ls-remote --heads origin`でHQおよびB1/B16/B51が開始時から前進していることを確認した。以下はref先端のみの観測であり、fetch・本文読了していない。巡回番号、検証内容、業務状態をSHAから推定せず、本節の読了対象・cutoffに含めない。
+
+| branch | 巡回193開始時 | 作業後の観測先端 | 扱い |
+|---|---|---|---|
+| HQ | `d0529176a2d1a0d2350b1d3ec9ec99551e064253` | `a8773d87cb3bcf3b66a0239f1cbd979d3e8c83ab` | cutoff後・未fetch/未読 |
+| B1 | `f991e1a372d5fd7fc7a8719ef3257ab5a1c76957` | `8b13a275b655bf7c00c60c05348b059f7cabe553` | cutoff後・未fetch/未読 |
+| B16 | `63c4a42a0c847832509b4f5ab11d7fa71ab719dc` | `c73c72aaf69f99dab6cbe0ba92787c2a6557c86b` | cutoff後・未fetch/未読 |
+| B51 | `294de27ee32c15c8ea6daa0402ed4d007572cf61` | `165215f31956e0c54e293db24b2a07ded573bc46` | cutoff後・未fetch/未読 |
