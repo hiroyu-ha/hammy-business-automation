@@ -1756,3 +1756,30 @@ HQ P185は上記の過去cutoffにおけるGit文書検証。各部門の今回�
 | B51–100 | `294de27ee32c15c8ea6daa0402ed4d007572cf61` | 未読後着 |
 | commercial | `78b6a99e989acbff967a40ee81c3bd97d15aa763` | 未読後着 |
 | CORE | `e5a1f82eb3a23dad14a2858989cf09d590cf2eba` | 未読後着 |
+
+## 巡回191 — HQ・5部門返却 ref/path/blob 登録（2026-12-03 JST）
+
+開始時に`git ls-remote --heads origin`で全branch先端を実測し、全branchをfetch。build-out開始tipは`19e6b96e9eb1588ff878a403ed9529871d193757`。依頼指定値と一致した。返却本文・cutoffとblob:
+
+| 部門 | commit SHA | path — blob SHA | 実読範囲・留保 |
+|---|---|---|---|
+| HQ P187 | `a8773d87cb3bcf3b66a0239f1cbd979d3e8c83ab` | `codex/returns/hq.md` — `e1614733953ddec7a63137ed5f83135eb0b6e6da` | 主検証節・追補を読了。Git参照/path/blob検証であり、業務原票検証とはしない。|
+| 事業1–15 P191 | `8b13a275b655bf7c00c60c05348b059f7cabe553` | `codex/returns/businesses-1-15.md` — `bec563ae1dbee19f6335ec096358f62823a68da2` | B04/B06原票、current owner/claim、job/CMD1020証跡は未取得。|
+| 事業16–50 P192 | `c73c72aaf69f99dab6cbe0ba92787c2a6557c86b` | `codex/returns/businesses-16-50.md` — `468e4638f5310ca8692c03d32a0108d35a79df4c` | B20/B35/44/B41/45のcurrent source/owner/claim/writer証跡は未取得。|
+| 事業51–100 P191 | `165215f31956e0c54e293db24b2a07ded573bc46` | `codex/returns/businesses-51-100-patrol191.md` — `db8fd00f11859d231e30c44050a3c3195020a8d8` | 原典・owner/claim・QA未取得。HOLD50。|
+| 商業P193 | `bb13323caa01aa883fb764d2b38741b0ba9b3c11` | `codex/returns/commercial-execution.md` — `b12c4ca1a334768c56a221c70ffb761fa0d2598c`; `codex/returns/commercial-owner-handoff.md` — `9f7331bb638a937043a0c46d4d99fb0d974a3593`; `divisions/commercial-execution.md` — `be7fc036021b68a8a7352313c5d8deb28e150348` | 3文書P193を読了。tracker/current owner/照合日未取得、下書き未送信。|
+| CORE P193 | `dea79f8b02908a6017705a99a881cccb03bb3729` | `codex/returns/core.md` — `736a2c2e6caccc67f70b7c377200cc9ee10e09fd` | Windows原票11群未取得、CMD1020 BLOCKED。|
+| clarify02 | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | 項目4の矛盾再確認。訂正commitなし。|
+
+HQ P187の主cutoff表は今回の部門先端より前の世代を対象にしている。追補は一部後着文書に触れるが、業務原票や現行claimの確認ではない。未取得を閉じず、判定変更/PASS格上げなし。
+
+### 巡回191 cutoff後ref（2026-12-03 10:48 JST・本文未読）
+
+最後の`git ls-remote --heads origin`で進んだrefを記録。いずれもfetch/実読しておらず、巡回191の収載対象外。
+
+| branch | observed tip | status |
+|---|---|---|
+| B16–50 | `bcc1170e98d72cc80c94f8be9529d0deaf1f0974` | 未fetch・未読 |
+| B51–100 | `3358f823a3f7ff2c54cc027edecd53996b6da64a` | 未fetch・未読 |
+| commercial | `98089f3cca781c8af61e1fc71eb5850e0bc05c82` | 未fetch・未読 |
+| CORE | `e1e2277527ac7ccec0ea0f10f52b2c044f8c90ee` | 未fetch・未読 |

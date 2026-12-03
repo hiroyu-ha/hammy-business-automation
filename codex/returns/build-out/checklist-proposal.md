@@ -660,3 +660,9 @@ HQ P183 `839550e0e672ecb9af60de2b0b410b4f6e66e5b6`およびB1 P186 `9d8193cc7561
 ## 巡回190同期（2026-12-03 JST）
 
 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`の`acceptance/checklist-20.md`（blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`）を再読。02=PASS、19=PASS、他18項目は本体記載どおりと照合した。提案の状態列は本体へ同期し、判定変更・PASS格上げなし。本体ファイルは変更していない。HQ P185と部門返却はGit文書/path/blobの記録であり、業務原票の新しい根拠ではない。参照cutoff・未取得一覧は[FINAL-v2巡回190](FINAL-v2.md)および[registry巡回190](../../sessions/registry.md)を参照。STOP/HOLD50維持。
+
+## 巡回191同期（2026-12-03 JST）
+
+`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`の`acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`を再確認。02=PASS、19=PASS、他18項目は本体記載どおり。提案の状態は本体へ同期したままで、判定変更・PASS格上げはない。本体ファイルは変更していない。HQ P187と部門返却はGit文書参照であり、業務原票の新しい根拠ではない。未取得一覧は[FINAL-v2巡回191](FINAL-v2.md)、ref/path/blobは[registry巡回191](../../sessions/registry.md)を参照。STOP/HOLD50維持。
+
+巡回191のcutoff後、B16/B51/commercial/COREのref更新をSHA-onlyで観測したが、fetch・本文読了していないため判定同期の根拠に含めていない。未読refは[FINAL-v2](FINAL-v2.md)と[registry](../../sessions/registry.md)に分けて記録。
