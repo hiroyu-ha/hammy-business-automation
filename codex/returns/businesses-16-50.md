@@ -6642,6 +6642,7 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品・本番書込み�
 | source | commit — path / blob | 読めた範囲 |
 |---|---|---|
 | HQ P252 | `f89c232b59d716ab5d8717a3195be3262c953b35` — `codex/returns/hq.md` / `7987c861f52425a24d1e229108a84b38511b8232` | P252検証節全文を実読。P251完了照合、Build P243、開始時部門ref/path/blob、未取得・P210の記載を確認。B16 P254を検証対象として記載。 |
+| HQ P253（作業中の後着・追加実読） | `cb097ec6494a6268c62149acf3659c7d8e8fbacd` — `codex/returns/hq.md` / `122cf3c873ce37e581b86f83e6c735176c1c4170` | P253節全文を実読。Build P244と部門latest返却を文書照合。B16 P255を読み、Build P244 cutoff P254の後続として区別。Build P245はHQ P253の開始時に未着・未読との記載。 |
 | Build P244 FINAL-v2 | `be9644221c30188f875e3d93d8529c9be39ab857` — `codex/returns/build-out/FINAL-v2.md` / `7f4e665a74b9718962a4c7f9aa90942f15be83cc` | P244集約節を実読。HQ P251およびB16 P254のcutoff、収載表、P210・未取得の状態を確認。 |
 | Build P244 checklist proposal | 同commit — `codex/returns/build-out/checklist-proposal.md` / `c234d24f9bdd07bb1db6cc967573d98db785c86c` | 判定据置き・変更0・PASS格上げ0を確認。 |
 | Build P244 jobs dossier | 同commit — `codex/returns/build-out/jobs-dossier.md` / `913dc1823ff7bd925303d1768a26ec074112698c` | job/run/receipt/宛先eventに関する観測境界を確認。 |
@@ -6677,3 +6678,53 @@ P210 cutoff表は訂正原典未取得・未解消のまま。Build P244の提�
 - P210訂正原典、clarify項目4/private branch inventory、B04/B06、checklist 05/06/08、NEXT_ACTIONS #5/#6の原典を取得する。
 - 既存jobの全履歴・receipt・設定監査・宛先側重複照合と7日安定記録を取得する。
 - B16 P255が後続HQ検証・Build集約cutoffに収載されるか、次回先端を実測して確認する。
+
+## 巡回257 — HQ P252未着分の区別・Build P245実読・P255収載確認（2026-12-04 JST）
+
+### 開始時先端と到着状況
+
+開始時`git ls-remote origin`でB16 P256 `bc3357de91a3ebff44265d23ec68c296c9e61dad`、HQ P252 `f89c232b59d716ab5d8717a3195be3262c953b35`、Build P245 `607f0e8a2da4d1e42db277a1bdbf8302f1976af1`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`を実測してからfetchした。B16 P256は巡回256完了SHAと一致。HQ refは前回と同じP252であり、指定されたHQ253は開始時未着・未読。Build P245は到着済みで、P244 `be9644221c30188f875e3d93d8529c9be39ab857`をparentとするcommitとして実読した。
+
+他の開始時測定ref：B1–15 `0aa2246fa86bc01bf991e118203dab9ad2875957`、B51–100代替`da4a91ace3dbf23421f963f7fe6768a043781fd8`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、商業`18bd4c8a1d679a79546cf98cb96b773a22ecdc54`、CORE `f6ae5a6f52ed51c92adaca155e3ce627b487d00d`。これらは先端測定のみで、本文を読んだとは扱わない。
+
+### 実読したHQ・Build・B16文書
+
+| source | commit — path / blob | 読めた範囲 |
+|---|---|---|
+| HQ P252 | `f89c232b59d716ab5d8717a3195be3262c953b35` — `codex/returns/hq.md` / `7987c861f52425a24d1e229108a84b38511b8232` | P252検証本文を再実読。検証対象Build P243、B16 P254、P210未解消を確認。P255とBuild P245は同本文のcutoff後。 |
+| Build P245 FINAL-v2 | `607f0e8a2da4d1e42db277a1bdbf8302f1976af1` — `codex/returns/build-out/FINAL-v2.md` / `2fdd2dd4953b60aaeb702799f144349bb65def91` | P245集約節を実読。HQ P252・B16 P255等の開始ref/path/blobと、P244からのcutoff差を確認。 |
+| Build P245 checklist proposal | 同commit — `codex/returns/build-out/checklist-proposal.md` / `c155df98f56a49ac0a95e540777ba24329b70275` | 据置き・変更0・PASS格上げ0を確認。 |
+| Build P245 jobs dossier | 同commit — `codex/returns/build-out/jobs-dossier.md` / `0460ece2d211dbae046f98ad4dc0d040ea46cd07` | 既存jobの実行・receipt・宛先結果に関する観測境界を確認。 |
+| Build P245 registry | 同commit — `codex/sessions/registry.md` / `2cac8dc4cb0582ac60b3e2623a90fcf791420f8c` | 開始refs、登録対象とcutoffを確認。 |
+| Build P245 stability ledger | 同commit — `operations/stability-ledger.md` / `dd7a3833f21ba5f71488c2e8259a20e382872486` | 新規job日次実測・7日安定認定の有無を確認。 |
+| B16 P255 | `87c279032e4883bd0a7f30a1dd33146880f0bfe1` — `codex/returns/businesses-16-50.md` / `a4463f63107c44f1dd18e5ce414b7dc5485f0df1` | P255返却を再読。Build P245の集約cutoffに含まれるが、業務原票・named owner/claimの新規取得記録はない。 |
+| B16 P256 | `bc3357de91a3ebff44265d23ec68c296c9e61dad` — `codex/returns/businesses-16-50.md` / `6b89bc16d60910a1c855325492d2dc626447d9e0` | 今回開始時の自部門先端。巡回256節を実読。HQ253は未着として区別し、Build244収載・未取得原票の記録を確認。 |
+
+### cutoffの差と未着扱い
+
+開始時点ではHQ refはP252で、HQ253は未着・未読として区別した。その後の再測定でHQ P253 `cb097ec6494a6268c62149acf3659c7d8e8fbacd`を観測し、fetchして全文を実読した。HQ P252本文はBuild P243とB16 P254を検証範囲としている。後着HQ P253本文はBuild P244およびB16 P255を文書照合し、P255をBuild P244のP254 cutoff後続と区別している。Build P245はHQ P253の開始時にも未着・未読であり、HQ P253がBuild P245を検証したとは扱わない。
+
+Build P245 FINAL-v2はHQ P252とB16 P255を集約cutoffとしている。したがってP255はBuild P245に文書として収載されているが、HQ P252検証cutoffはP254でP255を含まない。後着HQ P253はBuild P244/P255を照合しているものの、Build P245を対象にした検証ではない。Build245の収載はGit返却のpath/blob照合であり、P255が記す業務原票、現在のrow/key、receipt、現owner/claimを独立確認したものではない。今回作成するP257返却は、HQ P252/P253およびBuild P245の各文書cutoff後として扱う。
+
+Build P245の提案は据置き・判定変更0・PASS格上げ0。P210 cutoff表不一致は訂正原典未取得・未解消のまま。今回はDrive/業務原票、job管理面、run history、receipt、宛先eventを追加で取得していない。7日安定日数も加算しない。本体checklist・業務シート・job・モデル・設定を変更せず、STOP・HOLD50を維持。対外送信・応募・投稿・納品・本番書込みなし。顧客の非公開情報・個人情報・認証情報を返却へ転載していない。
+
+### 未取得項目の引継ぎ
+
+35事業（B16–B50）の現行row/key、原票確認日、receipt、named custodian/owner/claimを確定する業務原票は引き続き未取得。役割名だけで実名ownerやclaimを推定しない。各原票の持ち主と読み取り専用経路は巡回256節の表に整理した。特別5件は下記原票を同じbusiness key・event IDでつなげて照合する必要がある。
+
+| 対象 | 要る原票と照合キー | 保有役割／経路 | 状態 |
+|---|---|---|---|
+| B20 | 本番sheet current row/key・変更履歴、writer/API principalとpermission、append audit、receipt・結果時刻 | 本番sheet custodianとwriter/API監査管理者の承認済みread-only export | 未取得。匿名QA v76は本番writerの証拠ではない。 |
+| B35・B44 | request/case key、受付request/responseとI/O schema、accepted/rejected receipt IDと時刻、owner/claim effective date | 各受付system custodian、receipt管理者、owner register管理者のread-only原票 | 未取得。 |
+| B41・B45 | current case key、状態を決めた決裁event、通知記録と送達receipt、移管元handoffと移管先受領event、claim履歴 | decision-record custodian、通知保管者、移管元/先record custodianのread-only原票 | 未取得。終了/脱落/継続は未判定。 |
+| 残る30事業 | current row/key、status、確認日時、next action、source ID/blob、receiptとclaim effective interval | 各canonical record custodian・owner register管理者の承認済みread-only export | 全件未取得。 |
+
+そのほかP210訂正commitまたはscope/ref/path/blob/時刻を含む権威監査原典、clarify項目4の訂正原文/private branch inventory、B04/B06およびchecklist 05/06/08・NEXT_ACTIONS #5/#6の判定根拠、既存jobのID別全履歴/receipt/settings audit/宛先event/同一key重複照合/7日連続証跡は未取得。持ち主は各原典管理者、Git組織管理者、canonical system custodian、既存job管理者。すべて承認済みread-only exportが必要で、今回それらのシステムへのアクセスはしていない。
+
+### やりのこしたこと
+
+- B16–B50の35事業すべてについて現行row/key・確認日・receipt・実名custodian/owner/claimを取得して同一keyで照合する。
+- B20本番writer/append監査、B35/B44受付I/O/receipt、B41/B45決裁・通知・移管証跡を取得する。B41/B45の状態は未判定。
+- P210訂正原典、clarify項目4/private branch inventory、B04/B06、checklist 05/06/08、NEXT_ACTIONS #5/#6の原典を取得する。
+- 既存jobの履歴・receipt・settings audit・宛先側重複照合・7日安定記録をread-onlyで取得する。
+- HQ253は開始時未着だったが、作業中の後着refをfetch・全文実読済み。P257返却が次回HQ検証・Build集約の各cutoffに収載されるか確認する。
