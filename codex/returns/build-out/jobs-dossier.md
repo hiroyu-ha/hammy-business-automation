@@ -1170,3 +1170,19 @@ peekのAPIは各IDのlatest run/resultしか返さず、next timeが過ぎたact
 | `6b05900f418481918dd2d08bec65ef5a` | enabled / 15:45 | `86867689-c478-8327-9a99-95f7d663d754` (14:45 / 14:49:06–14:51:42) | yes / unknown |
 
 管理画面の全run history、runごとのdelivery receipt/宛先、設定変更履歴、recipient権威ログ（stable business ID/idempotency key、受領/適用/拒否）を未取得。従って重複は独立照合できず未確認。OS/FLEET復旧証跡も未確認。閉じるには各IDの全execution historyとdelivery detail、settings audit、同期間・同IDのrecipientログを得て照合する。enabled 6、disabled/finished 1という設定状態は変更していない。
+
+## 巡回209 — 既存7 ID read-only peek（2026-12-03 15:26 JST / 06:26 UTC）
+
+既存7 IDを個別peek。設定・実行の変更なし。返却latest runは全件`completed`でlatest-result run IDが一致、deliveryは全件`unknown`。6件active、11月集中1件finished/disabled。各ID・最新runの詳細は次のとおり（時刻JST）。
+
+| exact ID | state / next | latest run (scheduled / started / completed) | run/result match / delivery |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | active / 21:00 | `7ddb5849-c564-832f-ac70-493cdbe8c621` (15:00 / 15:02:48 / 15:06:30) | yes / unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | active / 16:09:49 | `4df1ca45-823c-8323-be95-ed1831ccf8d0` (15:09:49 / 15:05:28 / 15:10:36) | yes / unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | finished/disabled / none | `5159a553-8018-8332-a65a-06faa58a1a75` (11/30 23:00 / 23:01:48 / 23:07:57) | yes / unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | active / 15:30 | `e962b313-4790-8332-9d5d-b43afea1a225` (09:30 / 09:30:32 / 09:35:10) | yes / unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | active / 12/04 08:00 | `83e1c0da-3b30-8323-96d5-9457fea27f4b` (12/03 08:00 / 07:59:31 / 08:04:05) | yes / unknown |
+| `6b05ba93e590819189c44d2e0b766710` | active / 21:00 | `1c1eaebe-feb4-8329-bd72-76d97eeae690` (15:00 / 14:59:11 / 15:02:19) | yes / unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | active / 15:45 | `86867689-c478-8327-9a99-95f7d663d754` (14:45 / 14:49:06 / 14:51:42) | yes / unknown |
+
+このpeekは各IDのlatest runのみ。全run history、run別delivery receipt/recipient、settings audit、recipient側stable business ID/idempotency keyによる重複照合は未取得のため、配送成功・無重複は確認できない。OS/FLEET復旧証跡も未確認。閉じるには全execution history、各runのdelivery detailとreceipt、設定変更履歴、同期間recipient側受領/適用/拒否ログが必要。既存jobは変更・再実行していない。

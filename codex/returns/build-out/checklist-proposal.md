@@ -734,3 +734,7 @@ HQ P183 `839550e0e672ecb9af60de2b0b410b4f6e66e5b6`およびB1 P186 `9d8193cc7561
 ## 巡回208同期記録（2026-12-03 JST）
 
 基準は`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。本巡回では判定を変更せず、本体判定との同期状態を維持する。項目08はNot retrievedのまま。HQ P205はP205 Git文書cutoffの検証であり、P212/P214部門返却や業務原票の確認ではない。STOP/HOLD50維持。詳細は[FINAL-v2巡回208](FINAL-v2.md)。
+
+## 巡回209同期記録（2026-12-03 JST）
+
+`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`に判定を同期。本巡回で判定変更・PASS格上げなし。項目02/19は本体どおりPASS、他18項目は本体どおり、項目08 Not retrieved。HQ206は文書/path/blobのcutoff検証であり、今回の後続返却の業務原票確認ではない。STOP/HOLD50維持。詳細は[FINAL-v2巡回209](FINAL-v2.md)。

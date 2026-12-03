@@ -1098,3 +1098,15 @@ clock実測は2026-12-03 06:12 UTC（JST 15:12）。既存7 IDをread-only peek�
 - **操作:** 既存IDのpeekのみ。変更・新設・再有効化・手動起動・再送なし。STOP/HOLD50維持。
 
 本日の単日観測であり、7日連続安定とは認定しない。全履歴とrecipient照合が揃うまで安定の判定は保留。
+
+### 2026-12-03 JST 巡回209追補（15:26 read-only peek）
+
+clock実測は2026-12-03 06:26 UTC（JST 15:26）。既存7 IDをread-only peekし、latest run/result・状態・次回と不足は[`jobs-dossier.md`](../codex/returns/build-out/jobs-dossier.md)巡回209に記録。
+
+- **発火・結果:** 6件active、1件finished/disabled。返却されたlatest run/resultは全7件でID一致・status completed。6 activeのlatest runはいずれも12/03 JSTの記録。管理metadataは全run履歴ではない。
+- **重複:** recipient側business ID/idempotency keyと適用ログ未照合、未確認。
+- **復旧:** settings auditとOS/FLEET証跡未取得、未確認。
+- **配信:** 7件全てdelivery status unknown。receipt・受領・適用の証跡なし。
+- **操作:** read-only peekのみ。job変更・新設・再有効化・手動起動・再送なし。STOP/HOLD50維持。
+
+単日の観測であり、7日連続安定とは認定しない。未取得の配信/履歴/recipient照合を成功扱いしない。

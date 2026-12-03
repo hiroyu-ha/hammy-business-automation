@@ -2120,3 +2120,22 @@ P207 had recorded B1/B16/B51/commercial tips as post-read SHA-only. They were th
 ### 巡回208読了後ref再測定（2026-12-03 15:15 JST、SHA-only）
 
 指定URLの`git ls-remote --heads`で測定。B1–15 `b03b3e8d46a98ecaed103becd49233607d1843b0`、B16–50 `768058e8de1c674e4bbd76bfbf83dd9212f9573b`、B51–100 `33909270f5fb7efe195e0ce85cfc267cf49408e4`、commercial `8d4ffc47e3a141e1a24e3e6a36d92d3f9c67b185`、CORE `2e8d9c1bd28277d5d1b32a748fed77d7bfff3869`は開始cutoffより後着。SHA-only、未fetch・未読。巡回番号、本文、HQ検証状態を推測せず、今回集約へ含めない。HQ `2b7ba7c3369047345c6173bbae2f751e1da028dd`、clarify、featは不変。build-outは測定時に`c7f3a2864b2800489b83e2bdf0cd1b93b6dc5e23`。
+
+## 巡回209 実測cutoff・読了返却登録（2026-12-03 JST）
+
+開始時`git ls-remote`実測後にfetch。build-out `cb27031ad8cd11399a30aee2e4528e4a4b1f31dc`、HQ206 `ec1ed52ee7b4084db1d0c347f9326787810f484f`、B1–15 P213 `b03b3e8d46a98ecaed103becd49233607d1843b0`、B16–50 P213 `768058e8de1c674e4bbd76bfbf83dd9212f9573b`、B51–100代替P214 `33909270f5fb7efe195e0ce85cfc267cf49408e4`、商業P215 `8d4ffc47e3a141e1a24e3e6a36d92d3f9c67b185`、CORE P215 `2e8d9c1bd28277d5d1b32a748fed77d7bfff3869`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。
+
+| source | 実読path — blob SHA | 判明した範囲 |
+|---|---|---|
+| HQ206 | `codex/returns/hq.md` — `c3a08d278139d39d28e98e6ce6a1d088086fe28e` | P207 refsと当時のP212/P214文書をpath/blob照合。CORE P214 screen完了14:50:57をHQ実画面確認として報告。業務原票確認ではない。|
+| B1 P213 | `codex/returns/businesses-1-15.md` — `0cb7fae9a16dcb596971f5ae0b48af450a8a86b0` | B04/B06、項目08、7 job、CMD1020、clarifyは未取得。|
+| B16 P213 | `codex/returns/businesses-16-50.md` — `567913461140e14df384e025399c628926c1a376` | B20/B35/B44/B41/B45の現行row/key、owner/claim、業務原票未取得。|
+| B51 alt P214 | `codex/returns/businesses-51-100-patrol214.md` — `bfa6cba0932dab024581e63f477fec6c6843c3eb` | B63/B86/B96/B97/B73とitem08全50件の一次原票・owner/claim未取得。元レーン dce299…は別途未着。|
+| Commercial P215 | `commercial-execution.md` — `4690c07ebc133100d2da5dfe87a3c87929724015`; handoff — `f0c6d8ada7d330134df12fadf2f0473260385d35`; division — `25f16d24dc9f46814a85726157d16563d415ffa0` | 正規tracker/owner/latest date未取得。照会文未送信。|
+| CORE P215 | `codex/returns/core.md` — `1bbb93c586799414b402a1c56a05ce3d00c909fe` | Windows原票11群未取得、CMD1020 BLOCKED。|
+
+HQ206 verification cutoff: B1 P212/B16 P212/B51 alt P212/commercial P214/CORE P214; latest P213/P214/P215 branch tips above are later and not HQ206-verified. P207 cutoff checks are document/path/blob only. Build-out P208 base is `cb27031…`.元レーンの先端/branch body was not in the measured refs; keep it not arrived. STOP/HOLD50; no verdict change.
+
+### 巡回209読了後の先端再測定（2026-12-03 15:28 JST、SHA-only）
+
+`git ls-remote --heads`成功測定。B51–100代替refが開始cutoff`33909270f5fb7efe195e0ce85cfc267cf49408e4`から`85553466f18a105667098f4395d8427cd1091bb0`へ前進。SHA-only、未fetch・未読、今回cutoff外。HQ/B1/B16/commercial/CORE/clarify/featおよびbuild-outは開始tipから不変。元レーンdce299…に一致するheadは全heads再測定でも確認できず、branch名と返却本文は未取得。
