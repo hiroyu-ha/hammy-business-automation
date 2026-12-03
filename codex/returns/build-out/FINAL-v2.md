@@ -5346,3 +5346,5 @@ P257集約commitのpush後再測定ではBuild tipが`bc2330958d7968f12fd6205027
 開始時Build tip `81e8a0ce61df4ecf659abee521127f35782d335a`はP257完了SHAと一致。HQ P266 `1666a6df017bde1b3dec499839141f1056876f1f`、事業1–15 P275 `ed85d7b41a7d92adfcb1825f050b3bd8989bfe98`、事業16–50 P271 `7f1754fe1720930902603e79d7151d9f8a70ccc1`、事業51–100代替P289 `3ff1fd8e445a3f773fbe8f247c18cde273780672`、商業P274 `7640db351ca63d1945de846dbba47ad8a0379944`、CORE P280 `43ae6547d8ab4db2700abf97fa65f567e5bc2cfe`の返却を実読し、blob SHAを記録した。HQ検証は文書cutoffの照合であり、最新部門返却すべてをHQ検証済みとは扱わない。読了後にB51代替refが`b66e31d23add80717e43cfdc6a7e76bb9f4b4b6c`へ進んだがSHA-only・本文未読・未検証。
 
 20項目の判定変更0、PASS格上げ0。本体checklist未編集。現owner/claim、業務原票、B51元レーン、Windows原票11群/CMD1020 ACK、7 job receipt/settings audit/独立重複照合、商業tracker正規所在と最新照合日、P210訂正原典、clarify項目4訂正/private全ref inventory、7日連続安定は未取得・未認定。詳細と閉じる情報源は[patrol-258.md](patrol-258.md)。本巡回ではjob管理面のID別再測定をしていないため安定台帳の日数を加算しない。STOP/HOLD50維持、対外送信なし、job変更なし。
+
+P258 push後にBuild先端`625cf227ca53f576c7a99a20984a5df8f0bc20d1`を`ls-remote`で確認。事業16–50の`e68bfa8795936f28f2742cac748ba4b3db6270e9`は読了後のSHA-only前進で本文未読・未検証、P258 cutoff外として次回照合対象に残す。[巡回258記録](patrol-258.md)参照。

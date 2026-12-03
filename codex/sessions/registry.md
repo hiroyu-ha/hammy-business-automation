@@ -3199,3 +3199,5 @@ P257集約push後のref再測定で事業16–50 `f8241cd5d38d58004dd6f3e8af7b25
 | checklist | `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | `acceptance/checklist-20.md` — `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` | 判定参照のみ、本体未編集。 |
 
 読了後の再測定でB51代替refはP289から`b66e31d23add80717e43cfdc6a7e76bb9f4b4b6c`へ進んだ。SHA-only、本文未読・未検証・本cutoff外として記録し、番号を推定しない。その他の開始時refは不変。P210訂正要・未解消、clarify項目4未解消、判定変更0/PASS格上げ0、STOP/HOLD50維持。job状態の新規測定なし。
+
+P258 push後の再測定でB16 ref `e68bfa8795936f28f2742cac748ba4b3db6270e9`への前進をSHA-onlyで確認。本文/path/blob未読・未検証、巡回番号未推定、P258 cutoff外。詳細は[patrol-258.md](../returns/build-out/patrol-258.md)。

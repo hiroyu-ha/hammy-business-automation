@@ -66,3 +66,7 @@ STOP・HOLD50維持。判定変更0、PASS格上げ0。job新規作成・再有�
 ## 読了後のref再測定
 
 本文読了後に`git ls-remote origin`で再測定した。Build `81e8a0ce61df4ecf659abee521127f35782d335a`、HQ `1666a6df017bde1b3dec499839141f1056876f1f`、B1 `ed85d7b41a7d92adfcb1825f050b3bd8989bfe98`、B16 `7f1754fe1720930902603e79d7151d9f8a70ccc1`、商業`7640db351ca63d1945de846dbba47ad8a0379944`、CORE `43ae6547d8ab4db2700abf97fa65f567e5bc2cfe`、feat`7c5bc3676093a65d7c60865734f8ca683a3f5dc5`は開始時から不変。B51代替refだけが読了P289 `3ff1fd8e445a3f773fbe8f247c18cde273780672`から`b66e31d23add80717e43cfdc6a7e76bb9f4b4b6c`へ前進。後者はSHA-onlyで本文/path/blob未読、巡回番号も完了状態も未推定、本集約cutoff外。
+
+## push後のref再測定（後着・未読）
+
+P258集約をpushした後の`git ls-remote origin`ではBuild先端`625cf227ca53f576c7a99a20984a5df8f0bc20d1`を確認した。事業16–50 refは読了P271 `7f1754fe1720930902603e79d7151d9f8a70ccc1`から`e68bfa8795936f28f2742cac748ba4b3db6270e9`へ前進していた。SHA-onlyの観測で本文/path/blob未読・未検証、本cutoff外。巡回番号・完了状態は推定しない。次cutoffで本文確認する。
