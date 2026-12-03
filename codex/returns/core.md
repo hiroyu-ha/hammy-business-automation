@@ -3606,3 +3606,66 @@ CMD1020 `BLOCKED`維持。STOP/HOLD50維持。判定変更・PASS格上げなし
 - CMD1020の原本・全ACK・全保存先検索および解除判断根拠（`BLOCKED`維持）。
 - job全run履歴、receipt、settings audit、宛先側受領/適用/拒否、独立重複照合、7日連続安定の独立証跡。
 - 構築209は開始cutoff・読了後のいずれも未着・未読。今回のCORE P216はHQ206および構築208のCORE P214 cutoff後。
+
+## 巡回217 — 先行commit push・HQ207/構築209実読反映、構築210未着区分（2026-12-03 JST）
+
+### 先行commit pushと開始時測定
+
+指示どおり最初にローカルcommit `f59b4fc0f1baa2adee3f413fc0c9d16d5315d2e2`を`codex/core-return`へpush再試行し、成功した。Git出力:
+
+```text
+To https://github.com/hiroyu-ha/hammy-business-automation.git
+   2e8d9c1..f59b4fc  f59b4fc0f1baa2adee3f413fc0c9d16d5315d2e2 -> codex/core-return
+```
+
+その後、開始時に`git ls-remote --heads origin`で全branch先端を測定し、実測cutoffからfetchした。fetch成功。
+
+| branch | 開始時SHA |
+|---|---|
+| `codex/build-out` | `ca1e97fecf9a8dd46e6b4dac1b73acfef5b319b0` |
+| `codex/businesses-1-15-return` | `421338ae05f00b58898fa032b54474ff14fb9dee` |
+| `codex/businesses-16-50-return` | `f53c5d34dc90ebb4807e7f503956c56cb8d8a5b9` |
+| `codex/businesses-51-100-return` | `48b3a409aa88131b4cab428cc4a72ca29f894286` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `codex/commercial-return` | `7e567c31b0c1f9ceeb31f3f066fd1b7726803fd9` |
+| `codex/core-return` | `f59b4fc0f1baa2adee3f413fc0c9d16d5315d2e2` |
+| `codex/hq-return` | `a9d2555b0d17df17710569dcb1df5c42edf036f2` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+
+repo-local Git identityを`LPアトリエハマ <lpatorieham@gmail.com>`に設定し、commit前の`git log -1`で直前commit author/committerを確認。両方とも指定identity。
+
+### HQ巡回207検証の実読
+
+`codex/hq-return@a9d2555b0d17df17710569dcb1df5c42edf036f2`（subject `Record patrol 207 independent verification`）の`codex/returns/hq.md` blob `fb61cc68b5ed7bdfb897fc6087c476ab616d6057`にある巡回207節を実読した。HQ207の部門path/blob表はCORE P215 `2e8d9c1bd28277d5d1b32a748fed77d7bfff3869`までを対象としており、今回CORE P216先端`f59b4fc0f1baa2adee3f413fc0c9d16d5315d2e2`はそのcutoff後。HQ207の確認は文書/Git参照の照合であり業務原票・Windows原票・recipient receiptの独立検証ではない。
+
+### 構築巡回209集約の実読
+
+開始時build-out `ca1e97fecf9a8dd46e6b4dac1b73acfef5b319b0`（parent `cb27031ad8cd11399a30aee2e4528e4a4b1f31dc`、subject `Aggregate patrol 209 source returns`）の巡回209差分5資料を実読した。
+
+| path | blob SHA | 実読範囲 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `c79f4d813eed9c9912809383ffd9e3da73aae651` | P209 cutoff表と部門別path/blob、P208との時点関係、未取得。CORE P215までをcutoffとし今回P216は後続。|
+| `codex/returns/build-out/checklist-proposal.md` | `45bc691ec22cd02daefc6d621ce6f3dceab978cb` | 基準本体と判定同期。02/19=PASS、他18項目本体どおり、項目08 Not retrieved。判定変更なし。|
+| `codex/returns/build-out/jobs-dossier.md` | `549a8bb7ba91a408276aca5612e25e87b16781cf` | 既存7 IDのP209時点read-only peek。latest run/result ID一致とのmetadata記録、全delivery unknown。全run履歴・receipt・settings audit・recipient照合は未取得。今回のlive確認ではない。|
+| `codex/sessions/registry.md` | `65ff2e77e5f999dbee4b86621a89e5da9c405cfa` | P209 cutoff/source registration.|
+| `operations/stability-ledger.md` | `b8644810755e041fe860c5e724aed99dd36182e5` | 単日観測。7日連続安定の証明ではない。|
+
+P209の部門source表はB1 P213 `421338ae05f00b58898fa032b54474ff14fb9dee`、B16 P213 `f53c5d34dc90ebb4807e7f503956c56cb8d8a5b9`、B51代替P214 `48b3a409aa88131b4cab428cc4a72ca29f894286`、商業P215 `7e567c31b0c1f9ceeb31f3f066fd1b7726803fd9`、CORE P215 `f59b4fc0f1baa2adee3f413fc0c9d16d5315d2e2`を記録し、P209本文とsource treeのpath/blobを一致確認したと記録する。これらのGit文書cutoffは業務実績や原票の証明ではない。チェックリスト本体は変更していない。
+
+### 構築巡回210の到着区分
+
+開始時build-out tipはP209 `ca1e97fecf9a8dd46e6b4dac1b73acfef5b319b0`。fetch後も同tipで、読了後の`git ls-remote`再測定でもbuild-outは`ca1e97fecf9a8dd46e6b4dac1b73acfef5b319b0`のまま。したがって構築210は開始cutoff・読了後の双方で未着・未読とし、内容やcutoffを推測せず今回の反映対象外とする。
+
+### Windows原票11群の受入照合
+
+HQ207・構築209の今回実読資料に、新しいWindows原票bytes、群別manifest/hash、取得・受領UTC、run/cycle、execution ID、custodian/権限/private転送承認の独立証跡はない。Windows原票11群は全て未取得。到着時は承認済みprivate経路・custodian/ACLを確認し、原本bytesからSHA-256とsizeを再計算してmanifestと照合する。取得/受領UTC、run/cycle、execution ID、source/revision/effective time、snapshot/mappingを権威sourceと一件ずつ照合する。不足・不一致・照合不能は未検証のまま保留し、個人情報・認証情報・顧客非公開情報・原票bytesを公開repoへ入れない。
+
+CMD1020 `BLOCKED`維持。STOP/HOLD50維持。判定変更・PASS格上げなし。既存の未送信キューには触れていない。job変更・新設・再有効化・実行・再送、対外送信・応募・投稿・納品なし。
+
+### やりのこしたことは？
+
+- Windows原票11群の原本、custodian/権限/private転送承認、各manifest/hash、取得・受領UTC、run/cycle、execution ID、snapshot/mappingの権威source照合証跡（全11群未取得）。
+- CMD1020の原本・全ACK・全保存先検索および解除根拠（`BLOCKED`維持）。
+- job全run履歴、receipt、settings audit、宛先側受領/適用/拒否、独立重複照合、7日連続安定の独立証跡。
+- 構築210集約は開始時・読了後とも未着・未読。今回のCORE P216はHQ207/構築209のCORE P215 cutoff後。
