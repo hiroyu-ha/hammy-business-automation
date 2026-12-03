@@ -1499,3 +1499,32 @@ HQ206/Build208の文書照合は上記の業務原票を提示しない。tracke
 - 正規tracker/custodian、実担当者、公式最新照合日の原票を持ち主の役割に沿ってread-only取得し、本部が照合すること。照会文は未送信。
 - 構築209の到着を次回実測し、本文cutoffを確認すること。
 - 作業中に前進したB1・B16・B51・COREのrefはSHA-onlyで、本文未読。
+
+## 巡回217 — push再試行、HQ207・構築209反映
+
+### 既存commitのpush再試行と開始時ref
+
+依頼どおり最初に`git push origin 7e567c31b0c1f9ceeb31f3f066fd1b7726803fd9:refs/heads/codex/commercial-return`を再試行し、成功した。出力全文:
+
+```text
+To https://github.com/hiroyu-ha/hammy-business-automation.git
+   8d4ffc4..7e567c3  7e567c31b0c1f9ceeb31f3f066fd1b7726803fd9 -> codex/commercial-return
+```
+
+開始時に`git ls-remote`で全headsを実測・fetchした。全ref、Git identity、直前commit署名は`codex/returns/commercial-execution.md`の巡回217開始時記録のとおり。開始時tipはbuild-out P209 `ca1e97fecf9a8dd46e6b4dac1b73acfef5b319b0`、HQ P207 `a9d2555b0d17df17710569dcb1df5c42edf036f2`、commercial P216 `7e567c31b0c1f9ceeb31f3f066fd1b7726803fd9`。
+
+### 参照文書の検証範囲
+
+HQ P207 `codex/returns/hq.md` blob `fb61cc68b5ed7bdfb897fc6087c476ab616d6057`を実読。HQの商業cutoff P215 `8d4ffc47e3a141e1a24e3e6a36d92d3f9c67b185`に記載されたhandoff path/blobは本書を`f0c6d8ada7d330134df12fadf2f0473260385d35`としている。今回のP216は後続でHQ207の検証範囲外。HQ検証は文書/Git参照の確認で、担当者やtrackerの業務原票の確認ではない。
+
+構築P209 `codex/returns/build-out/FINAL-v2.md` blob `c79f4d813eed9c9912809383ffd9e3da73aae651`を含む5更新ファイルを実読した。P209の商業cutoffはP215で、本書・部門ページ・handoffの3 blobを記録。P216は後続で未収載。関連path/blob: checklist proposal `45bc691ec22cd02daefc6d621ce6f3dceab978cb`、jobs dossier `549a8bb7ba91a408276aca5612e25e87b16781cf`、registry `65ff2e77e5f999dbee4b86621a89e5da9c405cfa`、stability ledger `b8644810755e041fe860c5e724aed99dd36182e5`。checklistは02/19 PASS・他18項目据置、job delivery statusはunknown、安定台帳は単日観測。構築210は開始時未着・未読。
+
+正規tracker/custodianは責任/ACL台帳の根拠行・正式登録・閲覧ACLを責任/ACL台帳管理者とtracker登録管理者からread-only取得する必要がある。実担当者は期間付きassignment/owner-claim欄と変更履歴を責任表管理者または原票で確定したcustodianから取得する必要がある。公式最新照合日は正規trackerの定義付きdate fieldまたはreconciliation logを該当閲覧権限者から取得する必要がある。いずれも未取得で、名前や日付を補っていない。照会文は未送信。STOP/HOLD50維持、判定変更・PASS格上げなし、対外送信等なし。
+
+追記作業中の`git ls-remote`ではHQ・build-out・commercial先端は開始cutoffから不変、構築210も未着。B1 `9a7b9fbd65d3ad74efb9e2381a234a759042587f`、B16 `41d370ba312f2c2ecd402d31d2ea0a4d35d08e1d`、B51代替`596c95f701281c06f8b70da89e0942e752c34b40`、CORE `34e82d866f8b02dcef627d64c80b2dc35d1f7d39`の各後着refはSHA-onlyで未読。巡回番号や内容は推定せず、今回cutoffへ含めない。
+
+### やりのこしたことは？
+
+- 上記3項目の原票を持ち主の役割に応じてread-only取得し、本部が照合すること。tracker/custodian、実担当者、公式最新照合日は未取得。
+- 構築210は開始時未着・未読。次回到着確認後に実読すること。
+- 本書の対象案件値は記録していない。業務原票と実際のtracker/dateは未確認。

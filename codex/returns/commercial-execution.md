@@ -2691,3 +2691,75 @@ HQ206/Build208の文書照合は上記の業務原票を提示しない。tracke
 - 正規tracker/custodian、実担当者、公式最新照合日の原票を持ち主の役割に沿ってread-only取得し、本部が照合すること。照会文は未送信。
 - 構築209の到着を次回実測し、本文cutoffを確認すること。
 - 作業中に前進したB1・B16・B51・COREのrefはSHA-onlyで、本文未読。
+
+## 巡回217 — push再試行、HQ207・構築209反映
+
+### 既存commitのpush再試行と開始時ref
+
+依頼どおり最初に`git push origin 7e567c31b0c1f9ceeb31f3f066fd1b7726803fd9:refs/heads/codex/commercial-return`を再試行し、成功した。出力全文:
+
+```text
+To https://github.com/hiroyu-ha/hammy-business-automation.git
+   8d4ffc4..7e567c3  7e567c31b0c1f9ceeb31f3f066fd1b7726803fd9 -> codex/commercial-return
+```
+
+従ってP216のpushは成功し、当該refは`7e567c31b0c1f9ceeb31f3f066fd1b7726803fd9`となった。開始時に`git ls-remote https://github.com/hiroyu-ha/hammy-business-automation.git 'refs/heads/*'`を実行し、その後全headsをfetchした。接続成功。開始時実測:
+
+| branch | SHA |
+|---|---|
+| `codex/build-out` | `ca1e97fecf9a8dd46e6b4dac1b73acfef5b319b0` |
+| `codex/businesses-1-15-return` | `421338ae05f00b58898fa032b54474ff14fb9dee` |
+| `codex/businesses-16-50-return` | `f53c5d34dc90ebb4807e7f503956c56cb8d8a5b9` |
+| `codex/businesses-51-100-return` | `48b3a409aa88131b4cab428cc4a72ca29f894286` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `codex/commercial-return` | `7e567c31b0c1f9ceeb31f3f066fd1b7726803fd9` |
+| `codex/core-return` | `f59b4fc0f1baa2adee3f413fc0c9d16d5315d2e2` |
+| `codex/hq-return` | `a9d2555b0d17df17710569dcb1df5c42edf036f2` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+
+Git identityは`LPアトリエハマ <lpatorieham@gmail.com>`。変更前の`git log -1`で直前commitのauthor/committerがこのidentityであることを確認した。
+
+### HQ巡回207検証の実読
+
+`codex/hq-return@a9d2555b0d17df17710569dcb1df5c42edf036f2`の`codex/returns/hq.md`（blob `fb61cc68b5ed7bdfb897fc6087c476ab616d6057`）を実読した。巡回207節は商業P215 `8d4ffc47e3a141e1a24e3e6a36d92d3f9c67b185`の3文書を対象とし、以下のpath/blobを記録している:
+
+| path | blob SHA |
+|---|---|
+| `codex/returns/commercial-execution.md` | `4690c07ebc133100d2da5dfe87a3c87929724015` |
+| `codex/returns/commercial-owner-handoff.md` | `f0c6d8ada7d330134df12fadf2f0473260385d35` |
+| `divisions/commercial-execution.md` | `25f16d24dc9f46814a85726157d16563d415ffa0` |
+
+HQ207は返却文書とGit参照の整合確認で、正規tracker/custodian、適用期間付き実担当者、公式最新照合日の業務原票を取得した検証ではない。HQ207の商業cutoffはP215であり、今回開始時のP216 `7e567c31…`は後続・未検証として区別する。P216がHQ207の検証済みだとは扱わない。
+
+### 構築巡回209集約の実読、210未着
+
+`codex/build-out@ca1e97fecf9a8dd46e6b4dac1b73acfef5b319b0`（親`cb27031ad8cd11399a30aee2e4528e4a4b1f31dc`、subject `Aggregate patrol 209 source returns`）を実読した。P209本文は開始cutoffの商業P215 `8d4ffc47…`と3文書のpath/blobを記録し、今回のP216はそのcutoffより後続で未収載。集約の確認範囲は返却文書・Git参照であり、業務原票確認ではない。
+
+| 更新path | blob SHA | 実読した範囲 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `c79f4d813eed9c9912809383ffd9e3da73aae651` | P209開始cutoff、HQ206と各返却のcutoff、後着分、未取得範囲。|
+| `codex/returns/build-out/checklist-proposal.md` | `45bc691ec22cd02daefc6d621ce6f3dceab978cb` | 基準本体との同期。02/19=PASS、他18項目と項目08 Not retrievedを維持。判定変更なし。|
+| `codex/returns/build-out/jobs-dossier.md` | `549a8bb7ba91a408276aca5612e25e87b16781cf` | 既存7 IDのread-only latest-run peek。全7件のdelivery statusはunknown。|
+| `codex/sessions/registry.md` | `65ff2e77e5f999dbee4b86621a89e5da9c405cfa` | P209 cutoffとsource refs。|
+| `operations/stability-ledger.md` | `b8644810755e041fe860c5e724aed99dd36182e5` | 単日のread-only観測。7日安定の証明ではない。|
+
+jobs-dossierは全run履歴、delivery receipt、設定監査、recipient権威ログ・重複照合を未取得としている。job操作は行わず、配信成功・非重複を認定しない。P209本文の事業・HQ・商業・CORE参照はGit文書のcutoffとして読む。構築210は開始時`ls-remote`に存在せず未着・未読。巡回番号や内容を推測で補わない。
+
+### 未取得のtracker・担当・日付
+
+| 項目 | 必要な原票 | 持ち主の役割・取得経路 | 状態 |
+|---|---|---|---|
+| 正規tracker/custodian | 責任/ACL台帳の根拠行、正式tracker登録（locator/tab/field/log）、閲覧ACL | 責任/ACL台帳管理者とtracker登録管理者から、非公開read-onlyで根拠行・登録・ACLを取得し、本部がscope/locator/custodianを照合 | 未取得 |
+| 実担当者 | scopeと適用期間付きassignment原行、owner/claim欄、変更履歴 | 責任表管理者、または原票で確定したcustodianから対象行と履歴をread-only取得し、本部がscope/期間/claim根拠を照合 | 未取得 |
+| 公式最新照合日 | 正規trackerの公式date fieldまたはreconciliation log（field定義、値、timezone、記録時点） | 確定したtrackerの該当field/log閲覧権限者からread-only取得し、本部が定義・timezone・最新値を照合 | 未取得 |
+
+tracker名・custodian名・実担当者名・照合日は原票がないため未取得のまま。既存照会文は送信していない。STOP/HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。job変更・新設・再有効化・実行・再送なし。
+
+追記作業中に`git ls-remote`を再測定したところ、HQ `a9d2555b0d17df17710569dcb1df5c42edf036f2`、build-out `ca1e97fecf9a8dd46e6b4dac1b73acfef5b319b0`、commercial `7e567c31b0c1f9ceeb31f3f066fd1b7726803fd9`は開始cutoffから不変で、構築210は引き続き未着。B1 `9a7b9fbd65d3ad74efb9e2381a234a759042587f`、B16 `41d370ba312f2c2ecd402d31d2ea0a4d35d08e1d`、B51代替`596c95f701281c06f8b70da89e0942e752c34b40`、CORE `34e82d866f8b02dcef627d64c80b2dc35d1f7d39`へ進んだrefはSHA-onlyで未fetch・未読。内容・巡回番号を推定せず、今回の検証cutoffには加えない。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian、実担当者、公式最新照合日の原票を各役割の持ち主からread-only取得し、本部が照合すること。照会文は未送信。
+- 構築210は開始時未着・未読。次回ref測定で到着を確認し、到着後に本文を実読すること。
+- 各業務原票/current owner・claim、7 jobの全履歴/receipt/settings audit/recipient照合、7日連続安定、clarify項目4の訂正commitと全branch inventory、後継HQ受入は未取得。今回のHQ/Build文書検証で取得済みとは扱わない。
