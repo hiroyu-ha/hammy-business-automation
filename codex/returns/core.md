@@ -4328,3 +4328,60 @@ STOP/HOLD50維持。既存の未送信キューには触れていない。対外
 - CMD1020の原典・全ACK・保存先検索・解除根拠（BLOCKED維持）。
 - job receipt・全履歴・settings audit・recipient側受領/適用/拒否・独立重複照合と7日連続安定証跡。
 - P210 cutoff表の訂正原典、各部門の業務原票と現owner/claim、B51元レーン、商業trackerの正規情報/照合日、clarify項目4の訂正など既存未取得事項。
+
+## 巡回230 — HQ P216・構築P218の実読、P219未着cutoff、原票11群受入継続
+
+### 巡回229完了本文と先端SHAの照合
+
+本部提示の巡回229完了本文は「巡回229完了（`4f146272abaedf35107090b53c873537568e41c8`、2026-12-03 17:48:22完了）」とする。開始時の`git ls-remote`で測定した`codex/core-return`先端は同じ40桁SHAで、fetch後のローカルHEADも一致した。commit subjectは`Record patrol 229 HQ and build review`。完了本文とref/HEADの照合は一致。
+
+### 開始時測定とfetch cutoff
+
+最初の`git ls-remote origin`試行は`/workspace`がGit worktree外だったため失敗した。その後`/workspace/hammy-business-automation`をworktreeと確認し、同worktreeから`git ls-remote --heads origin`を実行して全headsを測定し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`を実行した。測定結果は以下。COREは巡回229先端、HQはP216、構築はP218。P219はこのcutoffでref未着。
+
+| branch | 開始時SHA |
+|---|---|
+| `codex/build-out` | `698d9fdbfe97a12d7d77530fdd29116c4a9388fd` |
+| `codex/businesses-1-15-return` | `09ae0f64efcb9939935754fd3f6a47977dba1f61` |
+| `codex/businesses-16-50-return` | `3310b0fd1e96da0c2bcbf5287c753f2b9ae5a2b9` |
+| `codex/businesses-51-100-return` | `5a43c83e6ecf3b458bb439a033d210965a689c78` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `codex/commercial-return` | `3bd6cba390ea7becc4deea825ffb3f1e4df8ee10` |
+| `codex/core-return` | `4f146272abaedf35107090b53c873537568e41c8` |
+| `codex/hq-return` | `7f664a1ae329cf5049b69176e31016a374337ca9` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+
+### HQ P216と構築P218の実読範囲
+
+HQ P216 commit `7f664a1ae329cf5049b69176e31016a374337ca9`（parent P215 `b24582b9c8e3846aca81f73c9eac66405d6041a4`、path `codex/returns/hq.md`、blob `4356aff5245b69aa5d4de11cd57dc83a47dd01a8`）のP215との差分本文を実読した。P215完了照合、構築P217・当時の部門返却の文書/path/blob検証、およびP210 cutoff表不一致が訂正原典なしで未解消との記載を確認。これはGit文書の検証範囲であり、Windows原票・業務原票・job receiptを独立検証したものではない。
+
+構築P218 commit `698d9fdbfe97a12d7d77530fdd29116c4a9388fd`（parent P217 `2a8fed76918c6f37dc1f07ff2856cb9c912174d6`）について、5つの変更ファイルをcommit treeのblobと照合して実読した。
+
+| path | blob SHA | 読了範囲と留保 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `5621f46b3f2a95f168a23faaa1aea3a72d513f9c` | P217完了SHA/親/本文照合、集約cutoffと後着refの区別、P210 cutoff不一致未解消、P218集約要旨を読了。|
+| `codex/returns/build-out/checklist-proposal.md` | `c8ae7904a794c619c8c95f471386283b4b457edd` | feat本体同期案を読了。02/19=PASS、他18項目据置、08 Not retrieved。判定変更・PASS格上げなし。|
+| `codex/returns/build-out/jobs-dossier.md` | `6d8e5bbaa8f9433883ca80d6afa54d55cae951e8` | P218 read-only metadata集約を読了。記録上7件completed/result一致、deliveryは全件unknown。全履歴・receipt・recipient側適用は未取得。これは返却文書の内容で、本巡回のjob peekではない。|
+| `codex/sessions/registry.md` | `adc1cece3ccf1e112ff2273a77e9262e2dee514e` | P218 cutoff/source registryとcutoff後着refの分離を読了。|
+| `operations/stability-ledger.md` | `af2154ae6396ed24c08c6bf5a4b40e6aa8be901e` | P218記載は同日metadata観測で、7日連続安定の証明ではないことを確認。|
+
+P218の返却は文書集約であり、その記載だけから原票到着・送達・下流適用・無重複を認定しない。P210 cutoff表の不一致も訂正原典または時点差の独立証拠がなく未解消。
+
+### 構築P219の到着状況
+
+開始時およびcommit前の再測定で`codex/build-out`はP218 `698d9fdbfe97a12d7d77530fdd29116c4a9388fd`のまま、P219はref未着・未読。内容を推測せず、本返却のP218読了範囲へ混ぜない。commit前の再測定では事業1–15返却refが`09ae0f64efcb9939935754fd3f6a47977dba1f61`から`fcaf1c2b71f261f8d56db0cdf324ba83e4c06930`へ進んだこともSHA-onlyで観測したが、その新tip本文は未読で、本返却の照合・集約範囲外とする。
+
+### Windows原票11群・CMD1020
+
+Windows実機原票11群は今回も到着を確認できず、11群とも未取得。受領後に必要な証跡は、各群のcustodian/取得権限とprivate転送承認、private経路での原本bytes受領、取得・受領時刻（UTC）、run/cycleおよびexecution ID、同一原本のSHA-256/size再計算とmanifest/attestation照合、snapshot/mappingの権威sourceとの照合である。欠落・不一致・権威sourceへアクセスできない場合は未検証/未取得として保留する。原票bytes、個人情報、認証情報、顧客非公開情報は公開repoへ置かず、許可済みprivate保管先の参照情報だけを記録する。新しい実機証跡は得ていない。CMD1020は`BLOCKED`維持、判定変更・PASS格上げなし。
+
+STOP/HOLD50維持。既存の未送信キューには触れていない。対外送信・応募・投稿・納品なし。jobの変更・新設・再有効化・実行・再送なし。モデル・設定変更なし。
+
+### やりのこしたことは？
+
+- 構築P219は開始時およびcommit前再測定で未着・未読なら、その後の到着cutoffで実読する。
+- Windows原票11群（原本bytes、custodian/権限、private受領承認、hash/manifest、取得日時、run/cycle、execution ID、snapshot/mapping権威source照合）は全群未取得。
+- CMD1020の原典、全ACK、保管先検索、解除証跡は未取得。BLOCKEDを維持する。
+- 既存jobの全履歴、receipt、settings audit、宛先側受領/適用/拒否ログ、独立重複照合および7日連続安定証跡は未取得。
+- P210 cutoff表の訂正原典、各事業の現owner/claimと業務原票、B51元レーン、商業trackerの正規情報・照合日、clarify項目4訂正等の既存未取得事項。
