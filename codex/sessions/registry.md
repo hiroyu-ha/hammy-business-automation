@@ -3201,3 +3201,19 @@ P257集約push後のref再測定で事業16–50 `f8241cd5d38d58004dd6f3e8af7b25
 読了後の再測定でB51代替refはP289から`b66e31d23add80717e43cfdc6a7e76bb9f4b4b6c`へ進んだ。SHA-only、本文未読・未検証・本cutoff外として記録し、番号を推定しない。その他の開始時refは不変。P210訂正要・未解消、clarify項目4未解消、判定変更0/PASS格上げ0、STOP/HOLD50維持。job状態の新規測定なし。
 
 P258 push後の再測定でB16 ref `e68bfa8795936f28f2742cac748ba4b3db6270e9`への前進をSHA-onlyで確認。本文/path/blob未読・未検証、巡回番号未推定、P258 cutoff外。詳細は[patrol-258.md](../returns/build-out/patrol-258.md)。
+
+## 巡回259 source registry（2026-12-04 JST）
+
+開始時に`git ls-remote https://github.com/hiroyu-ha/hammy-business-automation.git`を実測。Build P258 `c8ccf4d8eaa4ccc5eae842785c1e4c19a53c9011`は巡回258完了SHAと一致。取得した先端からfetchして本文/path/blobを照合した。詳細と未取得の閉じる情報源は[`patrol-259.md`](../returns/build-out/patrol-259.md)。
+
+| lane | 開始時先端 / parent | 実読path — blob SHA | 状態 |
+|---|---|---|---|
+| HQ P266 | `1666a6df017bde1b3dec499839141f1056876f1f` / `46465fba4fb8fe4217b759a35a9c583d15b3662a` | `codex/returns/hq.md` — `abc91f9f963401d8a87659f5dc84926f1751f750` | 前巡回と同一blobを再確認。文書cutoffのみ。 |
+| 事業1–15 P275 | `ed85d7b41a7d92adfcb1825f050b3bd8989bfe98` / `9b9b94186ed07485477222ec05f66d15446da39f` | `codex/returns/businesses-1-15.md` — `01f32fab1c2b19ca632e14d0a3a1eab4ce769972` | 前巡回と同一blobを再確認。業務原票/現claim未取得。 |
+| 事業16–50 P272 | `e68bfa8795936f28f2742cac748ba4b3db6270e9` / `7f1754fe1720930902603e79d7151d9f8a70ccc1` | `codex/returns/businesses-16-50.md` — `79901d1359373117e8de463ab136f6db55e430ed` | 追記を含む本文読了。35事業の原票・現owner/claim等は未取得。 |
+| 事業51–100代替P290 | `b66e31d23add80717e43cfdc6a7e76bb9f4b4b6c` / `3ff1fd8e445a3f773fbe8f247c18cde273780672` | `codex/returns/businesses-51-100-patrol290.md` — `0ef4cd965e10a79ca33833fc7775324687c61faf` | 17行の代替lane本文読了。元lane/原票を代替しない。 |
+| 商業P275 | `509a2855d885c17a3e0bfd84bc8b730ecf1f6a38` / `7640db351ca63d1945de846dbba47ad8a0379944` | `commercial-execution.md` — `1af79ebcb8e16a3aba9d768ccf01ec5160906b8c`; `commercial-owner-handoff.md` — `a7574465fda137558b0e60b69febd55c9c051b1a`; `divisions/commercial-execution.md` — `2240b0a45db96f3ea2ac88c1ebe62c9e28ef1151` | 3文書読了。tracker/claim/最新照合日未取得。 |
+| CORE P281 | `9e56273725e6f9819ce2b0f527f60b78e67e841a` / `43ae6547d8ab4db2700abf97fa65f567e5bc2cfe` | `codex/returns/core.md` — `9427cdcf71b419ba160cf15d877d5895c26d3ef6` | 本文読了。Windows原票11群・CMD1020 issuer ACK未取得、BLOCKED維持。 |
+| checklist | `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | `acceptance/checklist-20.md` — `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` | 読取のみ、判定据置き。 |
+
+読了後の`ls-remote`でHQは`185f9ea34ab75e0acd594edf65418a59376c4cef`、B51代替は`a98069e32a9b47fbdf65710207600ec0cf72aaef`へ前進。SHA-only、未fetch・未読・未検証、本cutoff外。巡回番号や完了状態を付与しない。P210訂正要・未解消、clarify項目4未解消、判定変更0/PASS格上げ0、STOP/HOLD50維持。

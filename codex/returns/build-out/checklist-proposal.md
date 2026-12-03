@@ -1102,3 +1102,8 @@ P251後測定のHQ/B1/B16/商業/CORE前進refはSHA-onlyで未読のため、�
 ## 巡回258 — 20項目判定同期（据置き）
 
 現行本体 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / `acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`を再照合。PASS 01/02/03/19、Difference found 05、In progress 04/09/10/11/12/16/17/18/20、Not retrieved 06/07/08/13/14/15を据置き。変更0、PASS格上げ0。本体は編集していない。HQ/部門返却はGit文書であり業務原票の取得ではない。詳細は[patrol-258.md](patrol-258.md)。
+
+
+## 巡回259 — 20項目判定同期（据置き）
+
+現行本体`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、`acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`を読取照合。PASS `01/02/03/19`、Difference found `05`、In progress `04/09/10/11/12/16/17/18/20`、Not retrieved `06/07/08/13/14/15`をそのまま同期した。変更0、PASS格上げ0。本体checklistは編集していない。今回のHQ/部門返却は文書証跡で、業務原票・現claimの取得ではない。根拠・未取得の閉じる情報源は[巡回259記録](patrol-259.md)。

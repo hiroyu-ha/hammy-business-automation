@@ -5348,3 +5348,12 @@ P257集約commitのpush後再測定ではBuild tipが`bc2330958d7968f12fd6205027
 20項目の判定変更0、PASS格上げ0。本体checklist未編集。現owner/claim、業務原票、B51元レーン、Windows原票11群/CMD1020 ACK、7 job receipt/settings audit/独立重複照合、商業tracker正規所在と最新照合日、P210訂正原典、clarify項目4訂正/private全ref inventory、7日連続安定は未取得・未認定。詳細と閉じる情報源は[patrol-258.md](patrol-258.md)。本巡回ではjob管理面のID別再測定をしていないため安定台帳の日数を加算しない。STOP/HOLD50維持、対外送信なし、job変更なし。
 
 P258 push後にBuild先端`625cf227ca53f576c7a99a20984a5df8f0bc20d1`を`ls-remote`で確認。事業16–50の`e68bfa8795936f28f2742cac748ba4b3db6270e9`は読了後のSHA-only前進で本文未読・未検証、P258 cutoff外として次回照合対象に残す。[巡回258記録](patrol-258.md)参照。
+
+
+## 巡回259集約（2026-12-04 JST）
+
+巡回258完了 `c8ccf4d8eaa4ccc5eae842785c1e4c19a53c9011`を開始時`ls-remote`で照合し一致。HQ P266、事業1–15 P275、事業16–50 P272、事業51–100代替P290、商業P275、CORE P281の開始時返却を本文/path/blobまで確認し、出典・親commit・未取得の閉じる情報源は[`patrol-259.md`](patrol-259.md)と[登録簿](../../sessions/registry.md)へ記録した。HQの検証はGit文書cutoffであり、今回の全返却または業務原票の独立検証とは扱わない。読了後にHQとB51代替refが前進したSHAは記録したが、本文未読・未検証として本cutoffから除外。
+
+P210 cutoff表は訂正要・未解消（訂正原典なし、時点差の認定なし）。現owner/claim、各部門の個別業務原票、B51–100元lane、Windows原票11群、CMD1020 issuer ACK/根拠原本、既存7 jobのreceipt/設定監査/独立重複照合、商業trackerの正規所在・最新照合日、clarify項目4訂正/private ref inventory、7日連続安定はいずれも未取得。各々の必要情報源は巡回259記録に列挙。
+
+20項目は本体`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / `acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`の現行表示に同期して据置き。判定変更0、PASS格上げ0。本体は編集していない。ジョブ状態は管理面で再測定しておらず、安定台帳の日数に算入なし。STOP/HOLD50維持、job変更・対外送信等なし。詳細は[巡回259](patrol-259.md)。
