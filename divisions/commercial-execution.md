@@ -2275,3 +2275,16 @@ B51代替P297 `fdb96b3f65b514c5b88445ed2e4d13871e5b5d8c` / `codex/returns/busine
 この追記後の追加cutoffでも、tracker/custodian/ACL・assignment/claim・公式照合日/auditは未取得。P210/HQ P266/P267の原典およびB16 P276/Build P262のblob参照差は未解消。P278/P279は先行のHQ P270/P271とBuild P262/P263で文書収載を確認済み、P281以降は後続集約待ち。STOP・HOLD50維持、判定据置き、対外送信なし。
 
 **やりのこしたことは？** trackerの正規原票取得と本部照合、P210/HQ参照差/B16 blob差の訂正原典取得、P281の後続HQ/Build cutoff確認が残る。
+
+
+### 巡回282 — 状態照合
+
+開始時 `git ls-remote` で測定した商業先端 `82e777e7618b221091d6e138423becc3146a3573` は巡回281完了SHAと一致。HQ P271 (`e07bbc757663347e20b1671076a1118da5030300`; `codex/returns/hq.md` blob `d3aac4591d4604e32b0c9e36a7b37fdfe602c5f5`) とBuild P263 (`4461032140163b8a8f33b4570db916350519f608`; `codex/returns/build-out/patrol-263.md` blob `3cc60a67239e72034cd53e625ccc27730ecc0e8f`; FINAL-v2 blob `c4fa963759ef82a180ce5d1e9cda66a66eb66cde`)を実読。HQのP278/P279記載とBuildの商業P280 cutoffを確認し、両cutoffともP281を含まない。
+
+別cutoffの到着資料：B1 P278 `097185acb376fabd664a88a3e15d3950701ba7a2` / `codex/returns/businesses-1-15.md` blob `ac6326a95456592badbd439f27fdf742bd451b4e`、B16 P277 `5f6c6f98523d6dca2b73cf7a2d39d8e61919c7c7` / `codex/returns/businesses-16-50.md` blob `808f4c35a6a68f461ed66d926afeec54180ff82f`、B51代替P297 `fdb96b3f65b514c5b88445ed2e4d13871e5b5d8c` / `codex/returns/businesses-51-100-patrol297.md` blob `98e895107fdf87e1b0967d6007dfea4cf0945777`、CORE P288 `a675a5be02f90fb07cfb4a38245ec9b5da50cc5b` / `codex/returns/core.md` blob `050f2ad3feaaefd012c5920c2da9a965458f19b6`を実読。代替lane・部門返却はtrackerの一次原票や公式照合日の証明ではない。
+
+正規tracker registry/schema/custodian/ACL、実担当者のassignment/accepted claim、公式照合日field定義と最新completed audit eventは未取得。要るread-only原票と持ち主役割は、tracker管理者の権限台帳、owner-register管理者のscope・有効期間付きassignment/claim event、監査管理者のfield定義および同scope audit log。本部が受領後scope・時刻・同一対象性を照合する。照会文は送信しておらず、最新照合日は推測していない。
+
+P210 cutoff訂正原典、HQ P266/P267参照差の権威資料、およびB16 P276/Build P262のpath/blob不一致の根拠は未取得・未解消。STOP・HOLD50維持、判定変更・PASS格上げなし、対外送信・応募・投稿・納品なし。
+
+**やりのこしたことは？** 正規tracker・custodian/ACL・assignment/claim・公式照合日/audit原票の取得と本部照合、P210/HQ参照差/B16 blob差の権威原典確認、後続HQ/BuildでP281/P282収載の確認。
