@@ -1696,3 +1696,9 @@ run metadataは業務成功・配信・宛先適用の証拠ではない。recei
 ## 巡回254 — 部門返却の証跡確認
 
 2026-12-04の本巡回では既存job管理面を再照会していない。今回の部門返却本文から7件のdelivery receipt、settings/change audit、宛先accepted/rejected event、安定keyの重複照合は確認できなかった。巡回253のpeekは過去時点のmetadataのままとし、現在の状態・結果へ流用しない。全履歴・receipt・audit・宛先event・独立重複照合は引き続き未取得。jobの新規作成・再有効化・改名・変更・実行・再送なし。
+
+## 巡回255 — 新規ジョブ観測なし
+
+この巡回で読んだのはGit上のHQ/部門返却文書とrefであり、既存7 jobの管理画面/API、IDごとの状態・周期・最新run、receipt、settings audit、宛先eventを観測していない。過去peekを現在値として流用しない。発火/配信/重複有無を補わず、delivery receipt・設定監査・独立重複照合は未取得。jobの新規作成・再有効化・改名・変更・手動実行・再送なし。
+
+閉じる取得物: 既存各IDのmanagement detail（enabled/status・schedule/history）、全run履歴（run ID、scheduled/start/end、result、stable business key）、delivery detail（receipt ID、宛先accepted/rejected event）、settings audit（actor/time/before-after）、同一business/idempotency keyで結べる宛先event audit。独立重複照合には宛先側の権威あるeventが必要。

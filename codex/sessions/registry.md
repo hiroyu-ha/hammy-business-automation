@@ -3130,3 +3130,19 @@ post-read `ls-remote` SHA-only refs: HQ `4086f8b2467bcd59b2e669a9c2d8be1531eeb78
 実読後のSHA-only先端：事業51–100代替 `ac897581b6af56a89e3c73043e9149974822971e`、事業1–15 `ba39a9b65f81b8ae47b23aed2e25dbc16a93f907`、商業 `43b6f7cf0065ade662ad2bb55f47fef367a91ae1`、CORE `2a540d535511e3c5e7ea939611c5728be71ac1e1`。未fetch・未読・未検証・本cutoff外。巡回番号・内容・完了状態は付けない。
 
 P254 push後の再測定で事業16–50が`bd262b3a7ff4b8cc2c0a36a6b714562e8e2e52d9`へ前進。SHA-only、未fetch・未読・未検証、今回cutoff外。
+
+## 巡回255 cutoff registry（2026-12-04 JST）
+
+Build開始tip `696acd342682951853de1dd4b456dc91177a645e`（P254）。詳細な照合結果と未取得の閉じる情報源は[`patrol-255.md`](../returns/build-out/patrol-255.md)。
+
+| lane | 開始時commit SHA | 実読path — blob SHA | 状態 |
+|---|---|---|---|
+| HQ P263 | `7db86c5fd31c198e69713c3f2726bcec86118fe3` | `codex/returns/hq.md` — `97b6f8c06bbd695caeb35e7d1ebc00435b0a3e69` | 本文読了。HQ264は開始時未着。 |
+| 事業1–15 P272 | `ba39a9b65f81b8ae47b23aed2e25dbc16a93f907` | `codex/returns/businesses-1-15.md` — `3f1efcbd333044721682af63a4ba4a11b3cdebd9` | 本文読了。owner/claim・業務原票未取得。 |
+| 事業16–50 P268 | `bd262b3a7ff4b8cc2c0a36a6b714562e8e2e52d9` | `codex/returns/businesses-16-50.md` — `8119417f1e4b91ed82650a7018064b6e84829840` | 本文読了。P16/P268の範囲内。原票未取得。 |
+| 事業51–100代替P285相当 | `0d977d8c52578a44d1a2de0bd696f036ae7e131f` | `codex/returns/businesses-51-100-patrol285.md` — `b7bc92ab7bee0d82c472a788c61f33d9ab37dfa7` | 最小要旨読了。元レーン未着/未取得。 |
+| 商業P272 | `43b6f7cf0065ade662ad2bb55f47fef367a91ae1` | execution `20155b39b55a84d370e0803cf0bec8a6b077a008`; handoff `ce8e7dad8d7b07fd2b9e0476683fc6a2c9100c5d`; division `5cb428508d46c5f342ff35d67d0017ebee1af3e8` | 3文書読了。正規tracker/最新照合日未取得。 |
+| CORE P277 | `2a540d535511e3c5e7ea939611c5728be71ac1e1` | `codex/returns/core.md` — `a84d9d9a6bc4c5aa80f55888124cfacd20e5398a` | 本文読了。Windows原票/CMD1020 ACK未取得、BLOCKED維持。 |
+| checklist source | `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | `acceptance/checklist-20.md` — `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` | 参照のみ、未編集。 |
+
+読了後のls-remoteでBuildは不変、HQは`7db86c5fd31c198e69713c3f2726bcec86118fe3`から`f47d9eb94fc7dc43627942a155fd67f739666ebc`へ前進。後測定refはSHA-only、未fetch・未読・未検証でP255 cutoff外。巡回番号/完了状態を割り当てない。P210不一致は訂正要・未解消、判定変更0/PASS格上げ0、STOP/HOLD50維持。

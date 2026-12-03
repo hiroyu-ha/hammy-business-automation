@@ -5316,3 +5316,9 @@ P210 cutoff表は訂正要・未解消、訂正原典なし。clarify項目4の�
 商業P271は候補sheetの指定8範囲で「照合日」一致0行を記録するが、正規trackerの特定や最新照合日の確定を示さない。CORE P276とHQ P263はいずれもWindows原票11群/CMD1020 issuer ACK未取得、CMD1020 `BLOCKED`を維持。P210訂正原典、現owner/claim・業務原票、7 job receipt/settings audit/宛先照合/独立重複照合、clarify項目4訂正commit/private全ref inventory、7日安定は未取得・未認定。事業51–100元レーン未取得。読了後に前進した事業51–100代替・事業1–15・商業・CORE各refはSHA-onlyで未読・未検証。
 
 Checklist提案はfeat本体 `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` に同期据置き、変更0・PASS格上げ0。本体checklist、STOP/HOLD50、job設定は変更していない。今回live job実測なしのため安定日数は加算しない。
+
+## 2026-12-04 JST — 巡回255部門返却集約
+
+巡回254完了`696acd342682951853de1dd4b456dc91177a645e`を開始時Build tipと照合。HQ P263、事業1–15 P272、事業16–50 P268、事業51–100代替P285相当、商業P272、CORE P277の各返却をcommit/path/blob単位で実読した。HQ264は開始時未着。読了後にHQ tipが`f47d9eb94fc7dc43627942a155fd67f739666ebc`へ前進したがSHA-onlyで本文未読・未検証、番号を推定せず今回cutoff外とした。部門返却はHQ検証済みと扱わない。詳細は[巡回255記録](patrol-255.md)と[登録簿](../../sessions/registry.md)を参照。
+
+判定変更0、PASS格上げ0。本体checklistは編集せず、提案は本体判定と同期したまま。P210 cutoff不一致は訂正要・未解消、訂正原典なし、時点差認定なし。現claim/業務原票、51–100元レーン、Windows原票11群/CMD1020 ACK、7 jobsのreceipt/settings audit/独立重複照合、商業tracker最新照合日、clarify項目4訂正/private inventory、7日安定は未取得。STOP/HOLD50維持。外部送信等およびjob操作なし。

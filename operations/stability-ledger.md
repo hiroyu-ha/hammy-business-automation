@@ -1707,3 +1707,7 @@ Peekで6件active/enabled・1件disabled/finished、全件delivery unknown。run
 ## 2026-12-04 JST — 巡回254（安定日数への算入なし）
 
 本巡回では既存job IDの再測定、当日全発火/結果の回収、宛先receipt、独立重複照合を実施していない。部門返却本文だけからこれらを推定せず、本日分の安定実測行としては算入しない。同日内の過去peekを新しい日次証拠として流用しない。復旧eventは未確認であり「なし」とは判定しない。7日連続安定は未認定。job操作・対外送信なし。
+
+## 2026-12-04 JST — 巡回255
+
+Git返却文書を照合した日。既存7 job IDの状態/周期の再確認、当日全発火と結果の回収、receipt確認、独立重複照合、復旧event確認は本巡回で実施していない。未観測は発火なし・成功・重複なしを意味しない。安定日として算入せず、7日連続安定は未認定。閉じる情報源は既存各IDの管理画面status/schedule、当日を含むrun history、delivery receipt、settings audit、宛先event audit。後埋め・先埋めなし。STOP/HOLD50維持、job操作なし。
