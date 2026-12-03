@@ -5720,3 +5720,7 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 ## push直前refの後着確認（巡回239検証cutoff後）
 
 push前の再`git ls-remote`（2026-12-03 JST）ではHQ `5abd6cf86ec765a879f510a8aa6b8c7f0bff57ac`、Build `9f4ecf3e493002e8c07d7f918390f475b69fa603`、B1 `8ba793613d9bc7e5cddbf5a34b089b9878f047c2`、B16 `677db1c3338bd32c6f36727ddbfecc5011595851`、B51–100 `17997f2331afffcc54f1957651dcd9815a90105e`、商業 `2f1d428828b9230b0542a282f987c7ef4922ade2`、CORE `18bcb319d9478849fb5355f0d44b2cbb26105e17`を観測した。HQ/商業/COREは開始時refと不変。Build P231相当とB1/B16/B51–100の前進refは開始時cutoff後で、今回本文/path/blob/巡回番号を読んでいないため未読・未検証とする。これらを完了・検証済みとは扱わない。
+
+### push後のref前進（巡回239本文cutoff後・SHA-only）
+
+巡回239記録をpush後に`git ls-remote`で再測定したところ、CORE refは開始時・push直前の`18bcb319d9478849fb5355f0d44b2cbb26105e17`から`55340437d9a7a0db24f47b9ecdecc46b70b9e67b`へ前進していた。新refの本文、path/blob、巡回番号、完了状態は未読・未確認であり、今回の検証に含めない。Build `9f4ecf3e493002e8c07d7f918390f475b69fa603`、B1 `8ba793613d9bc7e5cddbf5a34b089b9878f047c2`、B16 `677db1c3338bd32c6f36727ddbfecc5011595851`、B51–100 `17997f2331afffcc54f1957651dcd9815a90105e`、商業`2f1d428828b9230b0542a282f987c7ef4922ade2`、HQ `40e9ab70b5bd81564fb7fbe23ea6df3d48b632fa`は同測定で観測したref。後着refを完了・検証済みとは扱わない。
