@@ -4053,3 +4053,53 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 - P210 cutoff不一致の訂正commitまたは独立時点差原典を取得し、訂正要否を根拠付きで確定する。
 - HQ P231・Build P227 cutoff後の商業P242の次回検証・集約収載を確認する。
 - push後にrefがさらに前進していれば、SHA-only観測と本文実読の範囲を分けて記録する。
+
+## 巡回243完了SHA照合（巡回244開始時）
+
+本部が報告した巡回243完了先端`70c9b69085abec468661c747910c6bc4d46b3769`は、巡回244開始時に再試行で成功した`git ls-remote`の`codex/commercial-return`先端、およびfetch後HEAD・commit objectと一致した。commitのparentは`4ad3fae547e54a46dc5371eef0086a88cc2597d1`、subjectは`Record patrol 243 HQ and build cutoffs`。巡回243本文とtree内の返却3文書を実読・照合した。完了時刻20:37:46 JSTは本部提示値、commit時刻20:37:26 JSTはGit記録として区別する。
+
+巡回244開始時の最初の`git ls-remote`はHTTP 503 timeoutで失敗した（`remote: upstream connect error or disconnect/reset before headers. reset reason: connection timeout` / `fatal: unable to access 'https://github.com/hiroyu-ha/hammy-business-automation.git/': The requested URL returned error: 503`）。再試行は成功し、測定した先端から全remote refsをfetchした。再試行時の関連先端：commercial `70c9b69085abec468661c747910c6bc4d46b3769`、HQ `70c3266389f530074b699182c62715188e7782f8`、Build `a65782c0b560b42ad43dfa662a136e90640c24ae`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。
+
+巡回243返却treeのblob：execution `89726305efd18aa0eeb7178e1bb600d6b1e901df`、owner-handoff `b20635ff8129a50daeeeb927b7be8cfa0b353cbd`、division `223234f7a34e786459db84d0464e5a38408678bf`。
+
+## 巡回244 — HQ/Build cutoff・原票取得経路
+
+### HQ P232の本文と後続ref記録
+
+指定HQ SHA `70c3266389f530074b699182c62715188e7782f8`はsubject `Record post-push patrol 232 ref advances`の後続記録で、HQ検証本文そのものではない。これを本文と混同しない。先行するHQ P232検証本文`edc3b28b85fee1072f92c745f4d437391f936c0c`（parent `01317712339db287065eb128d0b810d426c7898d`、subject `Record patrol 232 independent verification`）を実読し、`codex/returns/hq.md` blob `72da5631b865bed618d751dbaee8343a217a78c6`を照合した。指定SHAの後続ref注記も実読し、同path blob `943c7cf5938f2e36596588f4a0b34faea4a4f3b5`を確認した。HQ P232本文はHQ P231検証、Build P227、商業P242等をcutoffとして記録しており、今回の商業P243を検証した記録ではない。
+
+### Build P227の本文・収載範囲
+
+Build P227 `a65782c0b560b42ad43dfa662a136e90640c24ae`（parent `a2393321be1ed24f7f116c842004c49028d2bb0c`、subject `Aggregate patrol 227 HQ and department returns`）の差分5文書を実読し、tree/blobを確認した。
+
+| 実読path | blob SHA | 範囲 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `47cdae7c1d3efb87bdbd8ba274dc4803b1e01f85` | P227 cutoffと部門表。商業cutoffはP240 `71a03588954bc5cf447d76c21943104ca827b606`（execution `98ab09674520806efe86d29e988232f97bbf7cbc`、handoff `80cbddb2c18cebf6146745883bc7387f43ab6177`、division `80ab48058e061c99a01032eb71d0e7d01d16d031`）。P243はP227後着であり収載・検証済みではない。|
+| `codex/returns/build-out/checklist-proposal.md` | `611900f5eb4b4a4adcf6ed3559e1819e995ac912` | 判定維持、判定変更・PASS格上げなし。|
+| `codex/returns/build-out/jobs-dossier.md` | `8e2fcb7a6c032f7f055acf1156d0c301b2f41418` | 既存jobの記録。delivery unknown、receipt等未取得。|
+| `codex/sessions/registry.md` | `3ea883bff0e1277e3f3cba61d7726057e13a562f` | 集約cutoff/ref一覧。|
+| `operations/stability-ledger.md` | `d4f511abe8b5662c4091357f94c75a1b91e79b94` | 7日安定未成立、job操作なしの記録。|
+
+開始時Build refはP227のまま。Build228は本指示送信時点で並行実行中と指定され、開始時refにも到着していない。本文未読・未集約として区別する。HQ/BuildのGit記録照合はtracker業務原票の独立確認ではない。
+
+### 未取得の原票・持ち主・取得経路
+
+正規tracker/custodian、現在の実担当者、公式最新照合日は引き続き未取得。照会文は送信していない。案件値は記録しない。
+
+| 未取得項目 | 要る原票 | 持ち主の役割 | 取得経路と本部照合 |
+|---|---|---|---|
+| 正規tracker/custodian | system-of-record登録（canonical ID・scope・適用期間・tab/view/schema）、有効custodian記録、ACL/権限監査 | system-of-record登録管理者、責任台帳・ACL管理者 | 承認済み非公開read-only経路で取得。本部が登録ID・scope・期間・custodianと権限の一致を確認。|
+| 実担当者 | 対象scope/期間付きassignment正本、owner/claim受諾時点・根拠ID、変更/引継ぎ履歴 | assignment台帳管理者 | 承認済み非公開read-only経路で取得。本部が対象期間の最新有効claimと根拠・履歴を確認。|
+| 公式最新照合日 | 正規tracker確定後の日付field定義/ID/timezone/scope/value、必要なreconciliation/audit event（event ID、実施時刻、記録時刻、actor role） | tracker field閲覧権限者、audit/reconciliation-log管理者 | 承認済み非公開read-only経路で取得。本部が実施日と更新日時、timezone、scope内の最新確定eventを区別して照合。|
+
+### P210 cutoff表不一致
+
+**訂正要・未解消。** HQ P232、Build P227、および今回実読範囲で訂正commit、差異を独立に裏付ける時刻付き原典、訂正要否を決める根拠は確認できなかった。これは他の保管先に原典がないことの証明ではなく、独立時点差とも確定していない。根拠取得まで表・判定は変更しない。
+
+STOP・HOLD50維持。対外送信・照会送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得は推測で埋めない。モデル・設定・定期jobの変更なし。
+
+### やりのこしたことは？
+
+- Build228の到着後、本文・path/blob・商業cutoffを実読する。
+- 正規tracker/custodian、実担当者、公式最新照合日の原票を各持ち主の役割から取得し、本部が照合する。
+- P210 cutoff不一致の訂正commitまたは独立時点差原典を取得し、訂正要否を根拠付きで確定する。

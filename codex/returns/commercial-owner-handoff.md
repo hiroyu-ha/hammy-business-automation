@@ -1,5 +1,15 @@
 # 商業実行：持ち主向け依頼セット（統合版）
 
+## 巡回244追記（Git cutoffと未取得依頼）
+
+巡回243完了先端`70c9b69085abec468661c747910c6bc4d46b3769`は巡回244開始時の商業`git ls-remote`およびfetch後HEADと一致。返却3文書blobはexecution `89726305efd18aa0eeb7178e1bb600d6b1e901df`、本handoff `b20635ff8129a50daeeeb927b7be8cfa0b353cbd`、division `223234f7a34e786459db84d0464e5a38408678bf`。
+
+HQ指定SHA `70c3266389f530074b699182c62715188e7782f8`はHQ P232後続ref注記（`codex/returns/hq.md` blob `943c7cf5938f2e36596588f4a0b34faea4a4f3b5`）。HQ P232検証本文は親の`edc3b28b85fee1072f92c745f4d437391f936c0c`（hq.md blob `72da5631b865bed618d751dbaee8343a217a78c6`）。Build P227 `a65782c0b560b42ad43dfa662a136e90640c24ae`のFINAL-v2 blob `47cdae7c1d3efb87bdbd8ba274dc4803b1e01f85`は商業P240（`71a03588954bc5cf447d76c21943104ca827b606`）までを収載。P243はそのcutoff後。Build228は開始時未着・未読。
+
+依頼セットは下書きのまま。未取得の正規tracker/custodian、実担当者、公式最新照合日は、commercial-execution巡回244節記載の原票・持ち主の役割・承認済み非公開read-only経路で確認する。返答は案件値なしのstatus-onlyとし、本部がID/scope/期間/権限、owner claim根拠、照合日と更新日時/timezoneの区別を確認する。送信しない。
+
+P210 cutoff不一致は訂正要・未解消。訂正commit、独立した時点差原典、訂正要否の根拠は今回のGit文書読了範囲で確認できず、外部原典の不存在は推定しない。
+
 更新日: 2026-12-02
 返却ブランチ: `codex/commercial-return`
 状態: 下書き・受け渡し準備のみ。送信していない。

@@ -1,5 +1,15 @@
 # Commercial execution (former MUSE business)
 
+## 巡回244 更新（2026-12-03 JST）
+
+- 巡回243完了先端`70c9b69085abec468661c747910c6bc4d46b3769`は巡回244開始時の商業refとfetch後HEADに一致。3返却blob：execution `89726305efd18aa0eeb7178e1bb600d6b1e901df`、handoff `b20635ff8129a50daeeeb927b7be8cfa0b353cbd`、この部門ページ `223234f7a34e786459db84d0464e5a38408678bf`。
+- HQ P232本文は`edc3b28b85fee1072f92c745f4d437391f936c0c`（hq.md blob `72da5631b865bed618d751dbaee8343a217a78c6`）。指定SHA `70c3266389f530074b699182c62715188e7782f8`は後続ref注記（blob `943c7cf5938f2e36596588f4a0b34faea4a4f3b5`）であり、両者を区別して実読。
+- Build P227 `a65782c0b560b42ad43dfa662a136e90640c24ae`を5文書で実読。FINAL-v2は商業P240までを収載し、P243はcutoff後。Build228は開始時未着・未読。
+- 正規tracker/custodian、実担当者、公式最新照合日は未取得。必要原票・持ち主役割・取得経路・本部照合は返却の巡回244節に記録。案件値は含めず、照会文は送信しない。
+- P210 cutoff不一致は訂正要・未解消。訂正根拠・独立時点差原典・訂正要否の証明は読了範囲で未取得。判定変更なし。
+
+STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。未取得は推測で埋めない。モデル・設定・定期job変更なし。
+
 Status as of 2026-12-01, with evidence. No customer data is stored in this
 public repository; case-level detail stays in the private source systems.
 
