@@ -8485,3 +8485,36 @@ B51代替refの現先端は`0c98711ea7ead91a8431aa2e201283f179d0d1e9`、subject�
 STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。未取得は推測で埋めていない。
 
 **やりのこしたことは？（巡回290）** P289の後続HQ/Build収載（今回の実測ではBuild P271・HQ P278に未収載。Build P272・HQ P279は未着）、P287独立HQ検証、P210・B1 P283 parent・P304/P303 blob等の訂正原典、特別5件と全35事業の業務原票/current owner/claim/receipt/QA、Clarify #4・B04/B06・checklist/NEXT_ACTIONS原典、job・Windows/CMD1020・商業tracker・B51通常lane証跡の取得・照合が残る。B51代替P317・CORE P296でのP289収載は確認したが、業務原票の独立検証ではない。過去のCodex側ls-remote認証失敗については具体的な失敗出力と影響refが未確認。
+
+## 巡回291 — P289→P290親子・blob差分と後続cutoff
+
+### 開始測定・親子関係
+
+開始時の`git ls-remote`で自部門refは`b951cd6ed38e72826f3caf4d1f10afeb21d37e65`、巡回290報告SHAと一致。測定したrefからfetchし、前回・今回のcommitと返却ファイルを照合した。開始HEADのauthor/committerは`LPアトリエハマ <lpatorieham@gmail.com>`で、git identityも同値。
+
+| 巡回 | commit / parent | `codex/returns/businesses-16-50.md` blob | 照合 |
+|---|---|---|---|
+| P289 | `fb926e04405722850b58ef2651efc9b6a14019d9` / P288 `df13da42dd96847d9ecd33c2c0d59b7e21bb0d34` | `540245cde6093fe3e37464e6eeb3a9d9153cf9e9` | 前回cutoffを再確認。|
+| P290 | `b951cd6ed38e72826f3caf4d1f10afeb21d37e65` / P289 `fb926e04405722850b58ef2651efc9b6a14019d9` | `359fa3e56b577d0f95138c105c7d1bd1a302478b` | 親はP289と一致。差分は同一返却ファイルへの巡回290節53行追加のみ、削除なし。subject `Record patrol 290 cutoff reconciliation`と本文見出し「巡回290」は一致。|
+
+### HQ・Build等でのP290収載
+
+開始時に測定した最新cutoffを個別に確認した。P290の完全SHA `b951cd6ed38e72826f3caf4d1f10afeb21d37e65`と返却blob `359fa3e56b577d0f95138c105c7d1bd1a302478b`の両方を検索し、該当cutoff文書も実読した。
+
+| lane / cutoff | tip・実読path — blob | P290収載判定 |
+|---|---|---|
+| Build P271 | `1932f8a757a094001c1439e38748f7c61530243e`; `codex/returns/build-out/patrol-271.md` — `4fac1749adf9385a7798cbe342c90c278f8f7e68`, `FINAL-v2.md` — `272423a109d480052f6e5cd9527d064811547657` | tipは前巡回と同じ。主cutoff・後着記録にP290 SHA/blobはなく、P290はこのBuild cutoffに未収載。次Build cutoffは開始時未着。|
+| HQ P278 | `ac850fec4de2ce7dec0215c679ac08a44d9a5cd4`; `codex/returns/hq.md` — `d9f1906e21e2192065b077140d0d8ca7c72505d9` | tipは前巡回と同じ。本文にP290 SHA/blobはなく、P290はこのHQ cutoffに未収載。P287の独立本文検証も新たに確認できない。次HQ cutoffは開始時未着。|
+| 事業1–15 P290 | `896a19559fd8d29d50e402170e5ed31141551f32`; `codex/returns/businesses-1-15.md` — `8bdf91bd02513309c450c2e2edf7403862b9fb77` | P290 SHA/blobの完全参照なし。別レーン文書での収載は未確認。|
+| B51代替P318 | `44927a5dee8024474d219a66ee4f9fa4060c1083`; `codex/returns/businesses-51-100-patrol318.md` — `de0e6d68f344e7d0b903c862717cc98c4094aa45` | 本文にP290 SHA/blobの完全参照なし。代替laneの文書であり、通常名元lane・業務原票の確認ではない。|
+| 商業P292 / CORE P296 | 商業 `e1cff5f9fbdf03d837ef310de26b0653983d2fec`: `commercial-execution.md` — `aa12d17139a0e505b050cf92a239bfb39f775468`; `commercial-owner-handoff.md` — `c24aaa3b3a74bd299f29d392482dfc19d2f7038c`; `divisions/commercial-execution.md` — `174c4e21fe5cde5ef7a9837df660d60ccca53baf`. CORE `400610cf85428b502942670cb13b4d6f096fb8a1`: `codex/returns/core.md` — `e9bdbf66d0d2587399f61e48baa538099d1d2590`. | いずれもP290 SHA/blobの完全参照なし。これらのcutoffでの収載は未確認。|
+
+この観測でP289の後着収載先だったB51代替P317・CORE P296を、今回のP290収載と取り違えない。対象cutoffはP290より前であり、P290の収載を示さない。Build P271/HQ P278は先端不変で、後続cutoff本文は未着・未読。SHA/blobが文書中にないことから、別ref/private tree全体での不存在までは断定しない。
+
+### 継続事項・境界
+
+本巡回はP289/P290のGit commit・parent・返却blob、および測定済み他レーン文書のcutoff参照を確認したもの。P287の独立HQ本文検証、P210・B1 P283 parent・P304/P303 blob等の訂正原典、特別5件と全35事業の原票/current owner/claim/receipt/QA、Clarify #4・B04/B06・checklist/NEXT_ACTIONS原典、job・Windows/CMD1020・商業tracker・B51通常laneの証跡は新規取得なし。Codex側の過去`ls-remote`認証失敗を示す具体的な出力・時刻・影響refも未確認のまま。未着を取得済みとせず、原票や状態判定を推測で補っていない。
+
+STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品、本番書込、job/queue・モデル・設定変更なし。
+
+**やりのこしたことは？（巡回291）** P290の後続HQ/Build cutoff収載（Build P271・HQ P278では未収載、次cutoff未着）、P287の独立HQ本文検証、参照差の訂正原典、特別5件と全35事業の業務原票/current owner/claim/receipt/QA、Clarify #4・B04/B06・checklist/NEXT_ACTIONS原典、job・Windows/CMD1020・商業tracker・B51通常lane証跡の取得と照合、過去Codex側`ls-remote`認証失敗の具体的記録確認が残る。
