@@ -1324,3 +1324,13 @@ P210 cutoff表不一致は未解消。CORE P217のP209誤対応はCORE P218訂�
 P211後着により開始時の未着・未読状態とは別に実読済みと記録する。P211実読後の再測定ではBuild P211 `cebd51e3f9e9f0ed761812b5e83de16bd476b4a8`、HQ208 `c905efad292fce01a243ba2539c4b255016689a4`、commercial P217 `d6fe74fc72e761c7c85b770eb353c217e019e497`は不変、Build212未着。B1 `ee94f467a0035a4617626538187a6caca065d98d`とB51 `cabe80f2ea48f37a2d66947b53b950ab3deead09`は後着refとしてfetch済み・本文未読・巡回番号未確認。CORE P218 `24aedb56653e48d7f2b1ba18f48ddaef0c66c748`は後着後にfetch・本文実読し、P209商業ref訂正を確認した。tracker登録・ACL原行、期間付きassignment/claim原行と履歴、定義/timezone付き公式date fieldまたはreconciliation logは依然未取得。取得先と照合条件は上段に記載。照会文は送信しない。
 
 CORE P218読了後の再測定ではBuild P211 `cebd51e3f9e9f0ed761812b5e83de16bd476b4a8`・HQ208 `c905efad292fce01a243ba2539c4b255016689a4`・commercial P217 `d6fe74fc72e761c7c85b770eb353c217e019e497`が不変、Build212は未着。B1 `86db194300d45271aa7bde995137f259c11e4fa9`とB51 `6d66e1e69ed00dc3aef408735516e73035f360fc`のrefはfetch済みだが本文未読・巡回番号未確認。
+
+### 巡回220追補 — HQ210・構築P212と未取得事項
+
+`git ls-remote`による開始時および作業中のref測定は不変。HQ210は`6b9a4a28df3ffe12fde6ed2ff99b6a05716a2066`、構築P212は`2c0e31bef39a15facac33dc1d69c0c716bb666d1`。HQ210 `codex/returns/hq.md` blob `6036d0aecada813b1309f565eef02e0c300d85bd`を実読し、商業P218の3文書参照を文書cutoffとして確認した。P219は未収載・未検証。HQ210でもP210 cutoff表の不一致は未解消。CORE P209参照訂正は文書上確認済みだが、業務原票の照合を意味しない。
+
+構築P212の5文書を実読: FINAL-v2 `3f8b6d939a33746241a2361bc9cedd6e2e6e7014`、checklist `dbd99a13cf0280e688be483c87af250ca97db49b`、jobs dossier `cdfc47269b8710a43b5d54cd6b845542ae3007b9`、registry `bdbeca4a124f61fa0a4a2fdfcb2b9187373fc071`、stability ledger `1a99c4f2c9c8de0ef18d820d5c5d5137b0d36468`。P212 cutoffはHQ208/商業P217であり、HQ210/商業P219を検証したものではない。構築P213/P214は未着・未読。
+
+正規tracker/custodianの原票は責任・ACL台帳行、正式tracker登録/locator/schema、ACL。実担当の原票は期間とscope付きassignment、owner/claim根拠と変更履歴。照合日は定義/timezone付きdate field/valueまたはreconciliation log。各台帳管理者・登録管理者・確定tracker閲覧権限者からread-onlyで取得し、本部が識別子/scope/権限、期間/claim履歴、dateの意味/timezone/最新eventを照合する。3項目は未取得。名前・案件値・非公開locator・日付値を推測で埋めない。照会文は送信しない。STOP/HOLD50維持、対外送信なし、判定変更なし。
+
+やりのこしたこと：上記3項目の原票取得・本部照合、P210 cutoff表不一致の訂正根拠、構築P213/P214の後着確認。その他の業務原票・job履歴/receipt/audit/recipient照合・7日安定・clarify訂正commit/branch inventoryも未取得。

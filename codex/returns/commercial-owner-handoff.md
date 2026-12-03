@@ -1566,3 +1566,16 @@ HQ208/P210の文書検証で実担当・tracker・dateは確定していない�
 開始時の「P211未着」は当時の測定値として保持し、後着後はP211読了済みへ更新。P211実読後の再測定ではBuild P211 `cebd51e3f9e9f0ed761812b5e83de16bd476b4a8`、HQ208 `c905efad292fce01a243ba2539c4b255016689a4`、commercial P217 `d6fe74fc72e761c7c85b770eb353c217e019e497`は不変、Build212未着。B1 `ee94f467a0035a4617626538187a6caca065d98d`とB51 `cabe80f2ea48f37a2d66947b53b950ab3deead09`の後着refはfetch済み・本文未読・巡回番号未確認である。tracker/custodian・実担当・公式照合日は未取得。原票の取得先と照合条件は上段の3項目別指定どおりで、照会文送信はしていない。
 
 さらに後の再測定ではBuild P211・HQ208・commercial P217は不変、Build212は未着。CORE P218 `24aedb56653e48d7f2b1ba18f48ddaef0c66c748`へ進んだrefはfetch・実読し、P209商業P215の正しい対応を確認した。B1 `86db194300d45271aa7bde995137f259c11e4fa9`とB51 `6d66e1e69ed00dc3aef408735516e73035f360fc`はさらに後着し、SHA-only確認・fetch済みだが本文未読・巡回番号未確認。
+
+### 巡回220追補 — HQ210・構築P212のcutoff
+
+開始時および作業中再測定で`codex/hq-return` `6b9a4a28df3ffe12fde6ed2ff99b6a05716a2066`、`codex/build-out` `2c0e31bef39a15facac33dc1d69c0c716bb666d1`を確認しfetch・実読した。HQ210 `codex/returns/hq.md` blob `6036d0aecada813b1309f565eef02e0c300d85bd`は商業P218の3文書blob（本書`d20025b030c537ebc191ec0913a945ec6e002848`、本handoff`fcb8d508a117bf2343465fe2f14de79519b3a46a`、部門ページ`a4b9afa6a0af20c2ed1f3e001d94ac8807f10972`）を文書確認対象として記録する。P219はHQ210のcutoff後で未検証。P210 cutoff表の不一致はHQ210でも未解消。CORE P209参照訂正はCORE P218とHQ209の文書照合で確認されるが、業務原票の検証ではない。
+
+構築P212のFINAL-v2 blob `3f8b6d939a33746241a2361bc9cedd6e2e6e7014`、checklist `dbd99a13cf0280e688be483c87af250ca97db49b`、jobs dossier `cdfc47269b8710a43b5d54cd6b845542ae3007b9`、registry `bdbeca4a124f61fa0a4a2fdfcb2b9187373fc071`、stability ledger `1a99c4f2c9c8de0ef18d820d5c5d5137b0d36468`を実読。P212 cutoffはHQ208/商業P217で、HQ209/HQ210・商業P218/P219を含まない。P213/P214は開始時・再測定とも未着・未読。
+
+正規tracker/custodianには責任・ACL台帳の根拠行、tracker登録/locator/schema、ACLが必要。実担当者には期間/scope付きassignment、owner/claim根拠ID、変更履歴が必要。公式最新照合日にはfield定義/timezone付きdate valueまたはreconciliation/audit eventが必要。取得先はそれぞれ台帳管理者・登録管理者・確定後のtracker閲覧権限者。全て未取得のまま。本部は識別子/scope/権限、期間とclaim履歴、dateの意味/timezone/最新eventを照合する。照会文は送信しない。STOP/HOLD50維持、対外送信なし、判定変更なし。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian、実担当者、公式最新照合日の各原票を役割に対応する管理者からread-only取得し、本部で照合すること（未取得）。
+- P210 cutoff表不一致の訂正根拠、構築P213/P214の到着後の実読。
