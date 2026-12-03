@@ -3324,3 +3324,59 @@ CMD1020 `BLOCKED`。STOP/HOLD50維持。判定変更・PASS格上げなし。既
 - CMD1020の原本・全ACK・全保存先検索および解除判断根拠（BLOCKED維持）。
 - job全run履歴、receipt、settings audit、宛先側受領/適用/拒否ログ、独立重複照合、7日連続安定証跡。
 - HQ202と構築204は未着・未読。事業1–15 P208は開始後に到着確認・実読済み。部門返却の業務原票は引き続き未取得。
+
+## 巡回212 — HQ202・構築204の実読反映と受入照合継続（2026-12-03 JST）
+
+### 開始時先端・取得
+
+開始時に`git ls-remote --heads origin`で全branch先端を実測し、続けて`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`でfetchした。成功。開始時tip:
+
+| branch | SHA |
+|---|---|
+| `codex/build-out` | `2f45aae92df05550c5bc45033b8130f2e975c3a1` |
+| `codex/businesses-1-15-return` | `5c5ca43fdaa4095a6e8fbb0a6d12e985e526c799` |
+| `codex/businesses-16-50-return` | `30e1d2c7ddb991f28e8fb46b3df29b1fceb9fa9d` |
+| `codex/businesses-51-100-return` | `dce299512e2123d7c4f4984e27a35a41f6e1b505` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `codex/commercial-return` | `a8696dcb83fc4ffed40b57b9b493b29110013112` |
+| `codex/core-return` | `19085f63230b39028514dc5cd7feb1f036bafea4` |
+| `codex/hq-return` | `74e442a7dc7599c525a1793ebf63d89bab283855` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+
+ローカルGit identityは`LPアトリエハマ <lpatorieham@gmail.com>`。commit前に直近履歴を`git log`で確認し、先行commit `19085f6`のauthorがこのidentityであることを確認した。
+
+### HQ202検証の実読
+
+`codex/hq-return@74e442a7dc7599c525a1793ebf63d89bab283855`（subject `Record patrol 202 independent verification`）の`codex/returns/hq.md`（blob `e9dc0710e82dab0b66c32b72a6bbe4d74d81fc3e`）から巡回202節の全追加行を実読した。HQ202の同節が記録するcutoffは、構築P203 `1c00052f…`、事業1–15 P207 `24f6aef…`、事業16–50 P207 `dcf3cb0…`、事業51–100 P208 `dce2995…`、商業P209 `03b5722…`、CORE P210 `9a6f01c…`。したがって本追記（CORE巡回212）はHQ202の検証対象外。HQ202は返却本文とGit path/blobの検証であり、Windows実機原票、owner/claim台帳、job receiptや宛先側の独立原票を取得したことにはならない。
+
+### 構築204の実読・P203出典の区分
+
+`codex/build-out@2f45aae92df05550c5bc45033b8130f2e975c3a1`（subject `Aggregate patrol 204 source returns`、親`1c00052f4b7b4a13c1c27d6f57ae9f27e3a86714`）の追加差分と集約節を実読した。
+
+| path | blob SHA | 実読範囲 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `456769ce95335cb825ab2fe80bcb02d6f86725ab` | P204節全体。親1c00052のsubject・parent・差分5ファイルを照合し、Git上ではP203集約commitに対応すると確認。P204のcutoff表、部門別path/blob、未取得・後着の区分も確認。|
+| `codex/returns/build-out/checklist-proposal.md` | `3c09c3988721b09c7f4f0f88b5a73fb2d7e97945` | 判定同期。変更・PASS格上げなし。|
+| `codex/returns/build-out/jobs-dossier.md` | `206a2dad09fec0e044354e6861c8854cb8b88bb3` | P204に記録された既存7 jobの過去read-only peek。1件in_progress等は文書に記録された時点の管理metadataで、本巡回のlive状態照会ではない。delivery unknown、receipt/settings audit/宛先照合未取得。|
+| `codex/sessions/registry.md` | `7ecb23d8043767fad2ed2506372bc35509fc1c2d` | P204のcutoffとref登録。|
+| `operations/stability-ledger.md` | `38167589b1acec8acb49bfc53371261a88ef93b0` | 単日のread-only観測。7日安定の証明ではない。|
+
+14:18の開始参考値時点ではP203出典が未確認だった、という記録は当時の観測として保持する。その後に到着したP204本文と、Git上の親・subject・変更path/差分を直接照合した結果、`1c00052f…`がP203集約commitであることは現在確認できた。一方、各入力原票の真正性、集約の業務上の完全性、画面上の完了状態を独立確認したわけではない。P204のcutoffはCORE P210 `9a6f01c…`であり、本巡回212は後続。構築204はHQ202より先に測定したcutoffを持ち、P204本文のHQ refはHQ201 `ef5c236…`であるため、HQ202検証済みの集約とは扱わない。
+
+### HQ・構築のcutoffに対する現行範囲
+
+HQ202はCORE P210を検証cutoffとしている。構築204のFINALもCORE P210を集約cutoffとしている。どちらも現在作成中のCORE P212本文や、Windows実機原票11群を含まない。HQ202内の部門別cutoffと構築204内の部門別cutoffは異なる場合があるため、各文書固有のref表を混ぜずに扱う。P204の集約表はB1–15 P207、B16–50 P208、B51–100 P208、商業P209、CORE P210を収載対象としているが、これは文書cutoffであって各部門の個別業務claim成立証拠ではない。現在のcommercial先端`a8696dcb…`もP204の商業cutoff `03b5722…`より後続で、今回は本文未読・未検証。
+
+### Windows原票11群の受入照合
+
+今回実読したHQ202・構築204に新しいWindows実機原票bytes、群別manifest/hash、取得・受領UTC、run/cycle、execution ID、custodian/ACL/private受領承認の独立原証跡はない。11群すべて未取得のまま。到着時は承認済みprivate経路・権限を確認し、保全した原本bytesからSHA-256とサイズを再算出してmanifest値を照合する。取得/受領時刻、run/cycle、execution ID、source/revision/effective time、snapshot/mappingを権威sourceと1件ずつ照合する。不足・不一致・照合不能は未検証で保留し、判定を変えない。個人情報・認証情報・顧客非公開情報・原bytesは公開repoへ入れない。
+
+CMD1020 `BLOCKED`維持。STOP/HOLD50維持。判定変更・PASS格上げなし。job変更・新規作成・再有効化・実行・再送なし。既存の未送信キュープレビューには触れていない。対外送信・照会文送信・応募・投稿・納品なし。
+
+### やりのこしたことは？
+
+- Windows原票11群の原本、custodian/権限/private受領承認、群別manifest/hash、取得・受領UTC、run/cycle、execution ID、権威source照合証跡。
+- CMD1020の原本・全ACK・全保存先検索と解除判断根拠（`BLOCKED`維持）。
+- job全履歴、runごとのreceipt、settings audit、宛先側受領/適用/拒否ログ、独立重複照合、7日連続安定の独立証跡。
+- HQ202はCORE P210までの文書検証、構築204はCORE P210までの文書集約。今回のCORE P212本文はどちらにも未収載。HQ202に到着していない後続検証・構築205以降は次回cutoffで確認する。
