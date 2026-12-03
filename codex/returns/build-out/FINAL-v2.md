@@ -5303,3 +5303,8 @@ P210 cutoff表は訂正要・未解消、訂正原典なし。clarify項目4の�
 現行feat本体 `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`の判定へ提案を同期して据置き、変更0・PASS格上げ0。本体checklist、job/設定、STOP/HOLD50に変更なし。対外送信なし。
 
 やりのこし：P210訂正原典、clarify訂正と対象private inventory、Windows原票11群/CMD1020 ACK、job receipt/audit/独立重複照合、commercial tracker最新照合日、current owner/claimと個別原票、7日安定、B1 P268本文、HQ261/B51 P279/CORE後測定refの本文照合。閉じる情報源・必要な行為者は[`patrol-252.md`](patrol-252.md)に記載。
+
+
+## 巡回253 集約（2026-12-04 JST）
+
+開始Build P252 `991396533b9cda9923f49de984002ba29cf52c60`を照合。HQ P262、事業1–15 P268/P269/P270、事業16–50 P265、事業51–100代替P281、商業P270、CORE P274を別cutoffで本文/path/blob確認した。指定P266は未着。後測定でB1/B16/B51代替が進んだrefはSHA-only・未読として区分。P210訂正原典、clarify訂正、Windows原票11群/CMD1020 ACK、jobs receipt/audit/独立重複、tracker正規所在/最新日、現owner/claim、B51元レーン、7日安定は未取得・未認定のまま。既存7件peekは6 active/1 disabled、delivery unknown。判定変更なし。詳細は[`patrol-253.md`](patrol-253.md)。

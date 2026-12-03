@@ -1075,3 +1075,8 @@ P251後測定のHQ/B1/B16/商業/CORE前進refはSHA-onlyで未読のため、�
 ## 巡回252同期（本体判定据置）
 
 本体参照 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、`acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` を参照して同期確認。20項目の提案判定に変更なし、PASS格上げなし。本体checklistは編集しない。HQ/部門返却の文書照合だけで原典未取得項目を進めない。詳細は[`patrol-252.md`](patrol-252.md)。
+
+
+## 巡回253同期 — 本体判定据置
+
+参照本体 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、`acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`。今回の文書返却照合と運用metadataのみでは未取得原票を閉じず、提案判定を据置き。判定変更0、PASS格上げ0、本体は未編集。根拠cutoffと残る未取得は[`patrol-253.md`](patrol-253.md)。

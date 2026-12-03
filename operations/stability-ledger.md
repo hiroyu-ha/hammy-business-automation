@@ -1686,3 +1686,20 @@ HQ/部門/BuildのGit文書を実読したが、既存7 jobの運用画面/API�
 | `6b05900f418481918dd2d08bec65ef5a` | 12/04 02:45 scheduled、02:48:06に開始、観測時点in_progress。run `9f613ac5-04d8-8321-b499-709a1f727c00` | 未確認 | enabled、毎時:45。current run result/receipt unknown |
 
 「当日全履歴未照合」はpeek時点のlatest-run欄が示す範囲を超えて発火の有無を断定しないという意味であり、配送なしやlog欠落の不存在を保証しない。run結果内容を開いておらず、`delivery_status=unknown`。独立重複照合なし。復旧eventは観測なし（未取得）。今日の実測証跡はこのmetadata snapshotのみ。閉じるには各jobの管理詳細・run履歴、delivery receipt、settings audit、宛先側accepted/rejected eventと同一business/idempotency keyの監査記録が必要。過去日の後埋め・未来日の先埋めなし。7日連続安定は未認定。STOP/HOLD50維持、job操作なし。
+
+
+## 2026-12-04 JST — 巡回253（既存7件のread-only peek）
+
+観測時刻は03:10頃 JST（UTC clock 18:10:46頃）。IDごとのlatest-run metadataを照合。前回02:48頃にin_progressだったhourly runは03:10頃にcompleted metadataとなった。これは同日2回目の部分観測であり、7日安定の連続日数を増やさない。
+
+| Job ID | 12/04時点でpeekが示したrun | 重複 | 備考 |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | latest `ef94e423-0210-8323-8c6e-830414e1aa15` 12/03 21:00:53 completed | 独立照合なし | enabled daily 09/15/21; delivery unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | `e56e6f7d-aa7c-8331-bb0d-c400ed3479aa` 12/04 03:09:49 scheduled; 03:05:14開始; 03:08:37 completed | 独立照合なし | enabled hourly :09:49; receiptなし |
+| `6b0637c0d84c81918b39426079e2bdbe` | `5159a553-8018-8332-a65a-06faa58a1a75` 11/30 23:07:57 completed | 独立照合なし | disabled/finished; stop audit未取得 |
+| `6b0613a89ce081918c5eafe9357893c6` | latest `e42b0ed3-5cc4-832c-9a7a-eba7f5c23c00` 12/03 21:34:55 completed | 独立照合なし | enabled daily 09:30/15:30/21:30; receiptなし |
+| `Automation_ef584e3760788191bc70294b263500b4` | latest `83e1c0da-3b30-8323-96d5-9457fea27f4b` 12/03 08:04:05 completed | 独立照合なし | enabled daily 08:00; receiptなし |
+| `6b05ba93e590819189c44d2e0b766710` | latest `2f77fa2d-afb8-8331-957c-673c935fb082` 12/03 20:57:31 completed | 独立照合なし | enabled daily 09/15/21; starts before scheduled time, reason unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | `9f613ac5-04d8-8321-b499-709a1f727c00` 12/04 02:45 scheduled; 02:48:06開始; 02:52:05 completed | 独立照合なし | enabled hourly :45; receiptなし |
+
+Peekで6件active/enabled・1件disabled/finished、全件delivery unknown。run result本文、全run履歴、receipt、settings audit、宛先event、復旧eventは未取得。未観測を「発火なし」「成功」「重複なし」と解釈しない。日次の完全な発火・受領・重複ログが足りず、7日連続安定は未認定。取得に必要な画面/API値・役割は`jobs-dossier.md`巡回253表と`patrol-253.md`に記録。作成・再有効化・改名・変更・実行・再送なし。STOP/HOLD50維持。

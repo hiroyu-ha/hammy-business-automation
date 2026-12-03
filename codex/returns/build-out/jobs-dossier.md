@@ -1675,3 +1675,20 @@ HQ/部門Git返却とBuild P239/P240本文を読んだが、既存7 jobの管理
 最新runのメタデータ状態は7件取得したが、配信結果本文は取得していない。既存runについて、recipient receipt、accepted/rejected event、same idempotency/business keyの宛先記録がないため重複を独立照合できない。`settings audit`（actor/time/before/after）も未取得。2件の当日runのうち1件はcompleted metadata、1件はin_progress as-of peek; これを継続稼働の成功判定には使わない。
 
 必要な管理画面/API取得物：各ID detailのenabled/statusとschedule history、全run一覧のrun ID/scheduled/start/end/status/result、各run delivery detailのreceipt ID/宛先/accepted-rejected event、settings audit actor/time/before-after、宛先event auditの同一idempotency/business key。新規作成・再有効化・改名・変更・手動実行・再送はしていない。
+
+
+## 巡回253 — 既存7 automation read-only peek（2026-12-04 03:10頃 JST）
+
+取得面: `automations_peek`に既知7 IDを指定。prompt/title/result本文は読まず、status/schedule/latest run metadataのみ取得。6件enabled/active、1件disabled/finished。全件`delivery_status=unknown`。
+
+| Job ID | 状態・周期 | latest run ID・状態（JST） | 配信/監査 |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | active, enabled; daily 09/15/21 | `ef94e423-0210-8323-8c6e-830414e1aa15`; 12/03 21:00 scheduled, 20:56頃開始, 21:00:53 completed | receipt/settings audit/recipient event未取得 |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | active, enabled; hourly :09:49 | `e56e6f7d-aa7c-8331-bb0d-c400ed3479aa`; 12/04 03:09:49 scheduled, 03:05:14開始, 03:08:37 completed | delivery unknown、scheduled前開始の理由未取得 |
+| `6b0637c0d84c81918b39426079e2bdbe` | finished, disabled; hourly through 11/30 | `5159a553-8018-8332-a65a-06faa58a1a75`; 11/30 23:00 scheduled, 23:01:48開始, 23:07:57 completed | stop actor/time・receipt未取得 |
+| `6b0613a89ce081918c5eafe9357893c6` | active, enabled; daily 09:30/15:30/21:30 | `e42b0ed3-5cc4-832c-9a7a-eba7f5c23c00`; 12/03 21:30 scheduled, 21:26:02開始, 21:34:55 completed | receipt/settings audit/recipient event未取得 |
+| `Automation_ef584e3760788191bc70294b263500b4` | active, enabled; daily 08:00 | `83e1c0da-3b30-8323-96d5-9457fea27f4b`; 12/03 08:00 scheduled, 07:59:31開始, 08:04:05 completed | receipt/settings audit/recipient event未取得 |
+| `6b05ba93e590819189c44d2e0b766710` | active, enabled; daily 09/15/21 | `2f77fa2d-afb8-8331-957c-673c935fb082`; 12/03 21:00 scheduled, 20:55:15開始, 20:57:31 completed | scheduled前開始の理由未取得; receipt/auditなし |
+| `6b05900f418481918dd2d08bec65ef5a` | active, enabled; hourly :45 | `9f613ac5-04d8-8321-b499-709a1f727c00`; 12/04 02:45 scheduled, 02:48:06開始, 02:52:05 completed | receipt/settings audit/recipient event未取得 |
+
+run metadataは業務成功・配信・宛先適用の証拠ではない。receipt・設定監査・recipient accepted/rejected eventがないため独立重複照合はできない。前回in_progressのrunは今回peekでcompleted metadataになっただけで、7日安定認定にはならない。既存jobの変更・手動実行・再送なし。取得物の具体的な必要項目は[`patrol-253.md`](patrol-253.md)。

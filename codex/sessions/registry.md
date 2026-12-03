@@ -3093,3 +3093,23 @@ Build開始先端 `1a74274a6eb6a4ced10d74f4f04bea0c5cbff474`。実読対象とbl
 | B1–15 P268 | `ff1284f3b05c6aff9de6e1fce1e265879c121eae` | body/blob not read | 指示時進行中扱い。ref観測は記録、本文未読・完了未確認 |
 
 post-read `ls-remote` SHA-only refs: HQ `4086f8b2467bcd59b2e669a9c2d8be1531eeb78f`, B51 alt `d981511f16b40feadbf58ed1e26b9e1d18db1dd2`, CORE `23e028f721710f7a308c11c862b3c6ffd579f1d6`。これらは今回未読・未検証。
+
+
+## 巡回253 cutoff registry（2026-12-04 JST）
+
+開始Build P252 `991396533b9cda9923f49de984002ba29cf52c60`。全返却先のcommit、parent、読了path/blob、未着/post-read SHA-only区分は[`codex/returns/build-out/patrol-253.md`](../returns/build-out/patrol-253.md)に記録。
+
+| lane | commit SHA | path — blob SHA | state |
+|---|---|---|---|
+| HQ P262 | `5b0311f56babe204bdf98fd19ae8ef9d2aeabce3` | `codex/returns/hq.md` — `f9675c15e2b67ce77374e272d641b44392977169` | Git本文読了。03:06頃のUI実行中との報告と別時点。 |
+| B1–15 P268 | `ff1284f3b05c6aff9de6e1fce1e265879c121eae` | `codex/returns/businesses-1-15.md` — `103b8a89e94d8e6050bfe5cbab88b1fbc0150eba` | 本文読了。 |
+| B1–15 P269 | `1c506099e0493fe379a628503889d81831fcd6a7` | same path — `252bc9ce6311ba8c0c949eff31b2da5792e26ffb` | 本文読了。 |
+| B1–15 P270 | `22fe393b1e409a59a642783268378bbeb6da5c49` | same path — `57a01c2731df7a13940d6ff70cd2e797d3f10948` | 本文読了、03:06 checkpointより後のcommit。 |
+| B16–50 P265 | `dab82ddfb6c047cd21d16eb040fb314cb3846e72` | `codex/returns/businesses-16-50.md` — `d1d58c1e23cdd2a82c078d3fcdf2682490435bac` | 本文読了。P266未着。 |
+| B51–100 alt P281 | `9040160dc8ac1eb0f5e363246f7fa6035beb3700` | `codex/returns/businesses-51-100-patrol281.md` — `d63ab4307c3a3606b289ea1e329dd653b76551b4` | 最小要旨読了。元レーン未取得。 |
+| Commercial P270 | `46a3141bf796a02df9ebbbddbab5a67749f5004e` | execution — `f6080e4f6ae08ebfc58c62b31229c1e6180616b4`; owner handoff — `513c6002a6a63c5ffdf9441cc582ac98e1f2dca5`; division — `db8bdf16a221c566b7defd90365169cea543060c` | 3本文読了。 |
+| CORE P274 | `55004c74eaea1982a793ab9e0a8c7516801b2398` | `codex/returns/core.md` — `8b2a7a686ce7409234e3cf14719869f250c12945` | 本文読了、11群/CMD1020未取得、BLOCKED。 |
+| clarify | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | ref/文書不変、矛盾未解消。 |
+| feat checklist | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | `acceptance/checklist-20.md` — `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e` | 本体参照のみ、未編集。 |
+
+最終後測定SHA-only refs: B1 `7ecf1c8573d8ea870f58a7744fd27e9be23a1dbb`, B16 `23e0a185dde2a78b3f6d5dd2ab3b42debd5db8e6`, B51代替 `3d9f4785bb8453e65da8999e9e33c773bd9c1d81`。これらはfetch/本文未読、P253 cutoff外。
