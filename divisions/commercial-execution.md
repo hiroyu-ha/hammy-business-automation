@@ -1456,3 +1456,26 @@ HQ P216とBuild P219は開始時refに未着・未読。Build P218をP219に読�
 P210 cutoff表の不一致は訂正根拠・独立時点差なしで未解消。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。
 
 やりのこしたこと：tracker/custodian・実担当者・公式最新照合日の原票取得と本部照合、P210不一致の根拠、Build P219の到着後実読。HQ P216は作業中に後着し実読済み。
+
+## 巡回229追記 — P228完了照合・HQ P217・原票経路
+
+巡回228 SHA `3bd6cba390ea7becc4deea825ffb3f1e4df8ee10`は開始時の`ls-remote`商業先端・fetch後HEADと一致し、P227 parentを持つcommit本文の3文書追記を照合した。
+
+HQ P217 `e9641107b114a7c35e336e17abd8e97f77d2ee59`（`codex/returns/hq.md` blob `b41741ce8d9373e1a21e09eb3360bd3a152dfa18`）とBuild P218 `698d9fdbfe97a12d7d77530fdd29116c4a9388fd`の5文書を実読した。HQ・構築ともP210 cutoff不一致を未解消とし、訂正根拠または独立時点差原典は示していない。利用可能なGit履歴でも訂正commit/独立証跡は見つからず、不一致は未解消のまま。
+
+Drive metadataで「事業進捗ダッシュボード」候補と`入力`・`事業別進捗`等のタブを確認したが、セル値やdate fieldは読んでいない。metadataから正規tracker・custodian・実担当・公式照合日を確定しない。原票取得の役割・順番と本部確認点はhandoff巡回229追補に記した。3項目とも未取得、照会文は未送信。外部sheet内容は公開repoに記録しない。
+
+初回cutoff時点とその直後の再測定ではBuild P219は未着・未読だった。その後の到着・実読は次節に別cutoffで記録する。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。
+
+やりのこしたこと：tracker/custodian・担当claim・照合日原票と本部照合、P210不一致を解く記録、Build P219到着後の実読。
+## 巡回229後着追補 — HQ P218・Build P219
+
+巡回228完了SHA `3bd6cba390ea7becc4deea825ffb3f1e4df8ee10`は開始時の商業`git ls-remote`先端およびfetch後HEADと一致した。開始cutoffはHQ P217 `e9641107b114a7c35e336e17abd8e97f77d2ee59`、Build P218 `698d9fdbfe97a12d7d77530fdd29116c4a9388fd`。作業中の再測定で到着したHQ P218 `8be60f148decbf806b04a0eb511bbeafc1a068de`（`codex/returns/hq.md` blob `94b5fdb3787f0ae7cbf4226325d9e2947c3ef28d`）とBuild P219 `81c5c74dddddd3c7a41b3c6d49b8cda278f1e412`を別cutoffで実読した。Build P219の5文書とblobは主返却巡回229後着節に記録。
+
+後着本文もP210 cutoff表の不一致を未解消とし、訂正commitまたは独立時点差原典を示していない。tracker/custodian・実担当者・公式最新照合日の原票は未取得。Driveは候補sheetのmetadataのみで、セル値・date fieldは未読、正規性や担当を確定しない。必要な原票、持ち主の役割、read-only取得経路、本部照合点はhandoff巡回229に記録した。STOP/HOLD50維持、判定変更/PASS格上げなし、照会文送信なし。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian、実担当assignment/claim、公式照合日field/eventの原票取得と本部照合。
+- P210不一致を解く訂正commitまたは独立時点差原典。
+- 外部sheetセル値は未取得のまま。公開repoへは記録しない。

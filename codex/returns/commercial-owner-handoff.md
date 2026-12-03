@@ -1784,3 +1784,47 @@ HQ P215 `b24582b9c8e3846aca81f73c9eac66405d6041a4` / `codex/returns/hq.md` blob 
 - P210 cutoff表の訂正commitまたは時点差の独立原典。
 - Build P219は最終再測定でも未着・未読。到着後に本文を確認。
 - HQ P216は作業中に後着・実読済み。商業P227がHQ検証済みかを示す独立本文根拠はない。
+
+## 巡回229追補 — 原票取得順・P210根拠確認
+
+本部報告のP228 SHA `3bd6cba390ea7becc4deea825ffb3f1e4df8ee10`は開始時商業先端・fetch後HEADと一致。parentはP227 `45ff6d848fbe97bb54ce134f4817463b4e91ddd6`、subject `Record patrol 228 HQ and build review`。本書のP228 blobは`2636723ffee64961fb9d1daf4add9cfed4846c65`。
+
+HQ P217 `e9641107b114a7c35e336e17abd8e97f77d2ee59` / `codex/returns/hq.md` blob `b41741ce8d9373e1a21e09eb3360bd3a152dfa18`を実読。Build P218 `698d9fdbfe97a12d7d77530fdd29116c4a9388fd`はP217 parentで、5更新文書を実読済み（blobは前節に列記）。HQ P217・Build P218ともP210不一致を未解消と記し、訂正commitまたは独立時点差原典を提示していない。利用可能なGit履歴でもP210 cutoff SHA・訂正記述を検索したが、不一致を解消する一次記録は見つからなかった。HQの表分析は異なるref時点の混在を説明する診断であり、独立した時点証跡ではない。未解消を維持し、表や判定を変更しない。
+
+Drive metadata検索で既知の「事業進捗ダッシュボード」候補と`入力`・`事業別進捗`等のtab metadataを確認したが、セル値・行内容・照合日fieldは読み取っていない。title/metadataだけでは正規trackerや実custodianを確定できない。外部sheet内容は公開repoへ記録しない。
+
+| 順序 | 必要な原票 | 持ち主の役割と取得経路 | 本部照合後の判定条件 |
+|---|---|---|---|
+| 1. 正規tracker/custodian | system-of-record登録（正式ID、scope、適用期間、data domain、tab/view/schema）、責任台帳、custodian/ACL行 | 登録管理者の正本UIまたは監査export。登録IDから責任台帳・ACL管理者の同scope権限記録へ辿る | 実システム・scope・有効版/view/schema、custodian記録とACL実権限が一致するか。タイトル/Drive ownerだけで決めない |
+| 2. 実担当者 | 期間付きassignment、owner/claim受諾欄、claim時点、根拠ID、変更/引継ぎ履歴 | 責任/assignment台帳管理者のscope/期間限定read-only履歴。登録確定後のcustodianは保管先案内 | 最新の有効assignment、claim受諾の証跡、根拠と履歴の連続性。役職名やcommit authorは根拠にしない |
+| 3. 公式最新照合日 | 公式date field定義/ID/timezone/scope値、またはreconciliation event ID・実施/記録時刻・actor role・履歴 | 確定trackerの閲覧権限者。履歴が必要な場合はaudit/reconciliation log管理者からread-only export | 実施日をmodified/createdから区別し、scope/timezoneと最新確定eventを確定 |
+
+受領後の共有はstatus-only（項目、取得可否、非公開原票参照ID/版、scope適合、本部照合要否）。案件値・個人情報・認証情報・外部sheetセル内容や非公開locatorは公開しない。照会文は作成のみで未送信。3項目は原票未取得・本部未照合のまま。
+
+Build P219はこの節のcutoffまで未着・未読。その後の再測定で到着したため、末尾に後着実読cutoffを追記する。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。
+
+### やりのこしたことは？
+
+- tracker/custodian・実担当者・公式最新照合日の原票取得と本部照合。
+- P210不一致を解く訂正根拠または独立時点差原典。
+- Build P219の到着後実読。
+
+## 巡回229後着追補 — HQ P218・Build P219実読
+
+開始cutoff時HQはP217、BuildはP218だった。その後HQ P218 `8be60f148decbf806b04a0eb511bbeafc1a068de`（parent `e9641107b114a7c35e336e17abd8e97f77d2ee59`、`codex/returns/hq.md` blob `94b5fdb3787f0ae7cbf4226325d9e2947c3ef28d`）とBuild P219 `81c5c74dddddd3c7a41b3c6d49b8cda278f1e412`（parent `698d9fdbfe97a12d7d77530fdd29116c4a9388fd`）が到着し本文を実読した。
+
+| Build P219 path | blob SHA | 確認した内容 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `d33d52707a0f318557d7dc5877bbcd29fe91a811` | P218完了照合、HQ216/部門cutoff、P210未解消と未取得項目。|
+| `codex/returns/build-out/checklist-proposal.md` | `e0783616f1cc1cb06b6180c96284e29249ebded9` | Checklist据置き、判定変更なし。|
+| `codex/returns/build-out/jobs-dossier.md` | `27307027e94727f3f7d93982328f0f29ef67a453` | Buildに記録されたread-only metadata、delivery unknown/receipt未取得。こちらのjob操作ではない。|
+| `codex/sessions/registry.md` | `0ecdf4c427a8c3b3f7689ccae8e5d656805b623e` | P219 cutoff/参照refと未読範囲。|
+| `operations/stability-ledger.md` | `f73c52ce0f97675d647bb5ac68c305c1816ef82d` | 1日観測、連続7日安定未証明。|
+
+HQ P218・Build P219ともP210 cutoff表の不一致は未解消と記載し、訂正commitや独立時点差原典を提示していない。HQのref時点混在という説明は診断であり、矛盾を解く独立記録ではない。Build P219の記述も訂正根拠にはならず、表・判定は変更しない。
+
+### 後着反映後の残件
+
+- 正規tracker/custodian・実担当assignment/claim・公式照合日field/eventの原票取得と本部照合。
+- P210不一致を解く訂正commitまたは独立時点差原典。
+- 外部sheetのセル・行内容は未取得のまま。metadataのみで正規性や実担当者を確定しない。
