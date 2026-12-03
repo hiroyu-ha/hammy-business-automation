@@ -1184,3 +1184,35 @@ P251後測定のHQ/B1/B16/商業/CORE前進refはSHA-onlyで未読のため、�
 巡回271 cutoff後着の事業51–100代替P315も読了。P314のBuild P270文書収載は確認できるが、業務原票・owner/claim/受入証跡を含まないため、20項目判定は据え置き。詳細は[巡回271記録](patrol-271.md)。
 
 さらに事業16–50 P288後着（commit `df13da42dd96847d9ecd33c2c0d59b7e21bb0d34`、本文blob `468b3bc4f37ad4e248072c4a9e882ba38d85a624`）を実読。P287のBuild P270/HQ P277表への未収載と参照訂正原典未取得を返却本文上で確認したが、独立原典証拠ではない。判定根拠は増えておらず、提案状態は本体に同期して据置き。変更0、PASS格上げ0。本体未編集。出典と留保は[巡回271記録](patrol-271.md)。
+
+## 巡回272 — 後着返却を踏まえた現行本体同期
+
+同期先はfeat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / checklist blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`。HQ P279、事業1–15 P291、事業16–50 P292、事業51–100代替P319の後着文書を読了した。文書/Git参照の照合は業務原票・独立受入証跡ではない。Commercial P293のcutoff説明更新もP210原典を補わない。現行20項目の状態は本体どおり維持：PASS `01/02/03/19`、Difference found `05`、In progress `04/09/10/11/12/16/17/18/20`、Not retrieved `06/07/08/13/14/15`。判定変更0、PASS格上げ0、本体未編集。blob詳細と未取得は[巡回272記録](patrol-272.md)・[FINAL-v2](FINAL-v2.md)。
+
+## 巡回272 — 現行本体との同期（判定据置き）
+
+同期元は`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、`acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`。20項目の現行statusを読み直し、次のとおり本体と一致していることを確認した。今回の部門文書/Git参照とjob metadataは独立した業務原票や受入証拠でないため、独自判定・格上げはしていない。
+
+| # | 本体status | 巡回272の扱い |
+|---|---|---|
+| 01 | PASS | 据置き |
+| 02 | PASS | 据置き |
+| 03 | PASS | 据置き |
+| 04 | In progress | 据置き |
+| 05 | Difference found | 据置き |
+| 06–08 | Not retrieved | 据置き |
+| 09–12 | In progress | 据置き |
+| 13–15 | Not retrieved | 据置き |
+| 16–18 | In progress | 据置き |
+| 19 | PASS | 据置き |
+| 20 | In progress | 据置き |
+
+判定変更0、PASS格上げ0。本体checklistは編集していない。返却先端の証跡と未取得項目は[巡回272記録](patrol-272.md)、[登録簿](../../sessions/registry.md)に記載。STOP/HOLD50、CMD1020 `BLOCKED`維持。
+
+### 巡回272 後着 — 商業P294（判定据置き）
+
+Commercial P294 `d178bc0fda947d54b631e5034fbf7848ee55cdd4`の3返却文書を読了した。追跡表の限定read-only確認を記すが、P294の返却記録は公式照合日・完了auditや原票の独立証明ではない。現行本体statusに同期据置き：PASS `01/02/03/19`、Difference found `05`、In progress `04/09/10/11/12/16/17/18/20`、Not retrieved `06/07/08/13/14/15`。判定変更0、PASS格上げ0、本体未編集。blob・留保は[巡回272記録](patrol-272.md)。
+
+### 巡回272 後着 — B51代替P320（判定据置き）
+
+B51代替P320 `6a060963377c196540886efa9c91115492a329d9` / blob `3d9025bce3e992eba9b1e4480a047bf5d03f23e6`を実読。P320本文が報告するB16 P292/Commercial P294内のP319文書参照一致は業務原票や独立受入証跡ではない。現行本体判定を同期して据置き、判定変更0・PASS格上げ0、本体未編集。詳細は[巡回272記録](patrol-272.md)。

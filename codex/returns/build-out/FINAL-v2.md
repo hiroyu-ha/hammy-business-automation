@@ -5503,3 +5503,35 @@ B16 P287はP303/P304の件名・本文番号は一致と訂正する一方、P30
 **やりのこしたことは？** P210/Clarify/参照差の訂正原典とprivate ref inventory、current owner/claimと業務原票、B51通常lane、Windows原票11群/CMD1020 issuer/receiver証跡、既存7 job全履歴/receipt/audit/宛先側重複照合、商業trackerの正規所在と公式照合日、7日連続安定記録が残る。
 
 巡回271 cutoff後、事業16–50 P288 `df13da42dd96847d9ecd33c2c0d59b7e21bb0d34`（`codex/returns/businesses-16-50.md` blob `468b3bc4f37ad4e248072c4a9e882ba38d85a624`）を別cutoffで実読した。P288本文はP287がBuild P270/HQ P277のcutoff表に未収載と記録し、P210・P283 parent・P303/P304 blobの訂正原典未取得を継続。返却本文の自己記録でありHQ独立検証ではなく、原票・owner/claim・receipt/QAも新規取得なし。詳細は[巡回271記録](patrol-271.md)。
+
+## 巡回272（2026-12-04 JST）
+
+巡回271の完了先端`1932f8a757a094001c1439e38748f7c61530243e`は開始時`ls-remote`と一致し、完了本文の記録も照合した。各部門の開始cutoff、commit/parent/path/blobと後着のB16 P291・商業P293は[巡回272記録](patrol-272.md)に分けて記載した。開始時の主要返却はHQ P278 `ac850fec4de2ce7dec0215c679ac08a44d9a5cd4`、B1 P290 `896a19559fd8d29d50e402170e5ed31141551f32`、B16 P290 `b951cd6ed38e72826f3caf4d1f10afeb21d37e65`、B51代替P318 `44927a5dee8024474d219a66ee4f9fa4060c1083`、商業P292 `e1cff5f9fbdf03d837ef310de26b0653983d2fec`、CORE P296 `400610cf85428b502942670cb13b4d6f096fb8a1`。再測定でB16 P291 `46af3425e55fe36af4deda51e171c5c86686e041`と商業P293 `debb82e5b0c252f3550fe4e6705540eae7f897db`への前進を確認し、各文書の差分を別cutoffとして読了した。
+
+HQ P278の文書検証範囲を、後着部門P290/P291/P293のHQ検証済みとは扱わない。P283の実parentはCORE P296記載とGit graphでP282 `dfe08e585b50ca763dd4d854cf25162fdb9e7761`と確認したが、過去parent誤記を発生させた原典・訂正commitは未取得。P210 cutoffは訂正原典なし・時点差証明なしで未解消。B16 P276/Build P262 blob差、B51 P304内P303 blob参照差、Clarify #4/private全ref inventoryも未解消。商業P293のBuild P270 cutoff訂正説明は実物のBuild P270表・後着欄と整合するが、当時の同期測定原典がないため他文書の異なる記録を確定訂正しない。
+
+既存7 jobのread-only metadata観測（08:38 JST頃）は6件active/enabled・1件disabled/finished、delivery status全件unknown。全run history、receipt、settings audit、宛先側event、独立重複照合は未取得。安定台帳への安定日算入なし、7日連続安定は未認定。CMD1020 `BLOCKED`、STOP/HOLD50を維持。チェックリスト本体`feat@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`のstatusに提案を同期し、判定変更0・PASS格上げ0、本体未編集。job/queue・モデル/設定変更なし、対外送信なし。
+
+**やりのこしたことは？（巡回272）** P210原典、B1 P283 parentの訂正元、B16 P276/Build P262 blob訂正原典、B51 P304/P303 blob訂正原典、Clarify #4訂正/private ref inventory、各部門の現owner/claimと業務原票、B51通常lane、Windows原票11群/CMD1020 issuer・実行・receiver記録、7 job全履歴/receipt/設定監査/宛先独立重複照合、商業tracker正規所在と公式照合日、7日連続安定記録が残る。CORE P296本文は今回実読済み。
+
+### 巡回272 後着cutoff追記
+
+08:41 JST頃の再`ls-remote`でHQ P279 `2fc2db03b3e4599767b0391333cc82181cb9a6bf`、事業1–15 P291 `b712b469a0dc37b2c44c40f04318ce9961f87fdf`、事業16–50 P292 `f20236a58b9cf92fb705a5cc7f4e80424416f8f8`、事業51–100代替P319 `51e4b8b72b526908f8ba6b99f28e83d52643cb6a`を検出し、各返却本文を別cutoffで実読した。商業P293 `debb82e5b0c252f3550fe4e6705540eae7f897db`とCORE P296 `400610cf85428b502942670cb13b4d6f096fb8a1`は再測定時に先端不変。commit parent・本文blob・確認範囲と留保は[巡回272記録](patrol-272.md)および[登録簿](../../sessions/registry.md)。
+
+HQ P279はB16 P291のcommit/parent/path/blobを文書上照合したが、業務原票の独立検証ではない。B1 P291もB16 P291参照を記録。B16 P292はHQ P279を含む後続の文書照合を記録。B51 P319は複数レーンからB51 P318への参照があったとする一方、本文でB16 P291の完全SHA/blobを確認できず、その交差参照は未裏付け。これらの後着記録から現owner/claim、一次業務原票、受領receiptは得られていない。
+
+P210 cutoffは訂正原典も時点差を証明する権威記録も未取得で、未解消のまま。Commercial P293のBuild P270開始cutoff説明はBuild P270実物と一致するよう更新されているが、歴史的な同期ref/scope/timezoneの原記録がないため、他 cutoff 記録の訂正根拠とはしない。商業trackerの正規所在・公式最新照合日も未取得。Checklistは現行feat本体に同期据置き：PASS `01/02/03/19`、Difference found `05`、In progress `04/09/10/11/12/16/17/18/20`、Not retrieved `06/07/08/13/14/15`。判定変更0、PASS格上げ0、本体未編集。STOP/HOLD50維持、CMD1020 `BLOCKED`。後着cutoff読了後08:53頃に既存7 jobをread-onlyで再peekしたが、全履歴・receipt・宛先側記録がなく、この日は安定日へ加算していない。詳細は[jobs-dossier](jobs-dossier.md)と[安定台帳](../../../operations/stability-ledger.md)。
+
+**やりのこしたことは？** P210 cutoffとB1 P283/B16 P276・Build P262/B51 P304・P303の訂正原典、Clarify #4訂正commit/private全ref inventory、各部門の現owner/claimと業務原票、B51通常lane、Windows原票11群・CMD1020のissuer/実行/receiver証跡、既存7 job全履歴・receipt・設定監査・宛先側独立重複照合、商業tracker正規所在と公式照合日、7日連続安定記録が残る。B51 P319内のB16 P291参照の完全SHA/blob裏付けも要確認。
+
+### 巡回272 後着cutoff追記 — 商業P294
+
+再測定で商業実行はP294 `d178bc0fda947d54b631e5034fbf7848ee55cdd4`（parent P293 `debb82e5b0c252f3550fe4e6705540eae7f897db`）へ前進していたため、返却3文書の差分・本文を実読した。blobは`commercial-execution.md` `eff14cb904c415e0ae04147f9c5c73f55427dd7e`、`commercial-owner-handoff.md` `2b99263bc322bc8dc56049fcfbefb61840af8e4c`、`divisions/commercial-execution.md` `0339884a65176fd91acb5c723e421b6a3cf85539`。詳細は[巡回272記録](patrol-272.md)・[登録簿](../../sessions/registry.md)。
+
+P294返却本文は追跡表に対するread-onlyの限定確認を記録し、表示更新/測定値が公式照合日・完了audit eventを証明しないと留保する。本件でその原票を独立再取得したものではない。正規tracker・custodian/完全ACL、実担当assignment/claim、公式照合日field・最新audit event原票は未取得のまま。P294もP210訂正原典や既往blob/parent不一致の元原典を提示していない。Build P272以降へのP292/P293/P294収載は未確認で、HQまたはCommercial返却で代用しない。判定変更0・PASS格上げ0、STOP/HOLD50維持、CMD1020 `BLOCKED`。
+
+**やりのこしたことは？** P210 cutoff、B1 P283 parent、B16 P276/Build P262とB51 P304/P303の訂正原典、Clarify #4/private ref inventory、owner/claim・個別業務原票、B51通常lane、Windows原票11群/CMD1020証跡、7 jobの全履歴/receipt/settings audit/宛先側独立重複照合と7日安定、商業trackerの正規所在・custodian/ACL・公式照合日と最新audit原票、Build P272以後のcutoff照合が残る。B51 P319内のB16 P291完全SHA/blob参照も未裏付け。
+
+### 巡回272 後着cutoff追記 — B51代替P320
+
+再測定でB51代替P320 `6a060963377c196540886efa9c91115492a329d9`（parent P319 `51e4b8b72b526908f8ba6b99f28e83d52643cb6a`）を検出して本文を実読。`businesses-51-100-patrol320.md` blob `3d9025bce3e992eba9b1e4480a047bf5d03f23e6`。P320返却はB16 P292・Commercial P294の本文内にあるP319 commit/parent/path/blob参照が実物と一致したと記録する。HQ P279/B1 P291/CORE P296/Build P271にはP319収載を確認できず、Build P272本文は未着と同返却が記録する。これはP320の自己報告範囲であり、今回これら各本文を再読して独立照合したことや業務原票照合を意味しない。B51通常lane・業務原票・owner/claim/QAは未取得。判定変更0・PASS格上げ0。

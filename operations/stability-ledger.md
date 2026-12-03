@@ -1881,3 +1881,39 @@ job/queueの変更・再有効化・手動実行・再送なし。詳細ID・周
 | `6b05900f418481918dd2d08bec65ef5a` | active; run `41a1b53a-1ab0-8332-8288-8ec74d42c105`、12/04 07:45予定、07:44:24–07:48:34 completed | delivery unknown、receipt未取得 |
 
 **重複・復旧:** payload/business ID/idempotency keyと宛先event、全設定履歴を取得できず独立照合不能。run IDが一致するものがあっても、二重処理がないことの証拠にはならない。復旧eventも未取得で、復旧なしとは判定しない。**安定:** 部分metadata観測であり、安定日には算入しない。7日連続安定は未認定。**閉じる情報源:** 7 IDの全run history/result、個別delivery receipt、settings audit、宛先accepted/rejected/applied eventと同一business/idempotency keyの監査原票。**境界:** job/queueの設定・周期・状態を変更せず、手動実行/再送なし。STOP/HOLD50維持。
+
+## 2026-12-04 JST — 巡回272（08:38頃、部分実測・安定日不算入）
+
+情報源：既存7 automation IDへのread-only peek。全件のlatest-run metadataを再確認した。管理状態は6件active/enabled、1件disabled/finished。run metadata上は7件ともcompleted、各latest result IDとrun IDの一致を確認した。これは全当日発火の履歴ではなく、配信・受領・業務成功を示すものでもない。
+
+| 既存ID | 当日/最新run実測 | 配信・重複・復旧の状態 |
+|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | `ef94e423-0210-8323-8c6e-830414e1aa15`、12/03 21:00予定、20:56:06開始〜21:00:53完了 | delivery unknown、receipt未取得。|
+| `6b05b6cd1e708191a9afb52a252cdfbe` | `271576e0-7794-832e-8373-ccfedf34b634`、12/04 08:09:49予定、08:07:17開始〜08:10:37完了 | delivery unknown、receipt未取得。|
+| `6b0637c0d84c81918b39426079e2bdbe` | `5159a553-8018-8332-a65a-06faa58a1a75`、11/30 23:00予定、23:01:48開始〜23:07:57完了 | finished/disabled。delivery unknown、receipt未取得。|
+| `6b0613a89ce081918c5eafe9357893c6` | `e42b0ed3-5cc4-832c-9a7a-eba7f5c23c00`、12/03 21:30予定、21:26:02開始〜21:34:55完了 | delivery unknown、receipt未取得。|
+| `Automation_ef584e3760788191bc70294b263500b4` | `010aa6f5-1a9c-832f-aea5-3f660d5e6cb8`、12/04 08:00予定、08:03:36開始〜08:07:09完了 | 08:04頃はin_progressだったが、08:38頃のpeekでcompleted/result ID一致を確認。delivery unknown。|
+| `6b05ba93e590819189c44d2e0b766710` | `2f77fa2d-afb8-8331-957c-673c935fb082`、12/03 21:00予定、20:55:15開始〜20:57:31完了 | delivery unknown、receipt未取得。|
+| `6b05900f418481918dd2d08bec65ef5a` | `41a1b53a-1ab0-8332-8288-8ec74d42c105`、12/04 07:45予定、07:44:24開始〜07:48:34完了 | delivery unknown、receipt未取得。|
+
+**重複:** run/result ID一致は宛先側の独立重複照合ではない。宛先eventと同一業務/idempotency keyの照合が未取得のため、重複有無は未確認。**復旧:** 全event履歴を取得できず、復旧の有無も未確認。**7日安定:** 当日の部分metadataだけで、全発火・receipt・復旧・宛先側重複証跡が揃っていないため、この日は安定日として加算しない。7日連続は未認定。**境界:** 定期job/queueの変更・新規作成・再有効化・手動実行・再送なし。STOP/HOLD50維持。
+
+閉じる取得物は、各IDの全run history/result、配信receipt、actor/time/before-afterを含むsettings audit、宛先accepted/rejected/applied event、同一業務key/idempotency監査。これらを管理者・配信custodian・宛先custodianからread-onlyで取得する。後埋め・先埋めは行わない。
+
+## 2026-12-04 JST — 巡回272（08:53頃、read-only再実測・安定日不算入）
+
+既存7 automation IDを個別peekで再測定。6件active/enabled、1件finished/disabled。API上のlatest runは7件ともcompletedでlatest resultのrun ID一致。これは各IDの最新run metadataであり、当日全発火一覧、配信成功、業務適用の記録ではない。配信状態は7件すべてunknown。
+
+| ID | 最新run ID / 予定・開始・終了（JST） | 結果/配送・重複 |
+|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | `ef94e423-0210-8323-8c6e-830414e1aa15` / 12/03 21:00・20:56:06・21:00:53 | completed、result一致、delivery unknown、receiptなし |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | `271576e0-7794-832e-8373-ccfedf34b634` / 12/04 08:09:49・08:07:17・08:10:37 | completed、result一致、delivery unknown、receiptなし |
+| `6b0637c0d84c81918b39426079e2bdbe` | `5159a553-8018-8332-a65a-06faa58a1a75` / 11/30 23:00・23:01:48・23:07:57 | finished/disabled、過去run completed、delivery unknown、receiptなし |
+| `6b0613a89ce081918c5eafe9357893c6` | `e42b0ed3-5cc4-832c-9a7a-eba7f5c23c00` / 12/03 21:30・21:26:02・21:34:55 | completed、result一致、delivery unknown、receiptなし |
+| `Automation_ef584e3760788191bc70294b263500b4` | `010aa6f5-1a9c-832f-aea5-3f660d5e6cb8` / 12/04 08:00・08:03:36・08:07:09 | completed、result一致、delivery unknown、receiptなし |
+| `6b05ba93e590819189c44d2e0b766710` | `2f77fa2d-afb8-8331-957c-673c935fb082` / 12/03 21:00・20:55:15・20:57:31 | completed、result一致、delivery unknown、receiptなし |
+| `6b05900f418481918dd2d08bec65ef5a` | `15afb504-febc-8329-aec0-caf73caa02ab` / 12/04 08:45・08:47:20・08:50:16 | completed、result一致、delivery unknown、receiptなし |
+
+**当日発火/結果:** peekで確認できた当日予定run metadataは上表の12/04 08:00、08:09:49、08:45分。前者2件は08:53時点で完了、08:45枠も同時点で完了表示だった。これは当日全発火・全結果の完全性を証明しない。**重複:** run ID一致以外に宛先event/同一business keyを照合できず、独立した重複有無は未確認。**復旧:** 全event未取得のため未確認。**7日安定:** receipt・settings audit・宛先側の独立照合がなく、この日は安定日として加算しない。STOP/HOLD50を維持し、job/queue設定変更・手動実行・再送なし。
+
+閉じる情報源：既存7 IDそれぞれの全run history/result、配信custodianのdelivery receipt、actor/time/before-afterを含むsettings audit、宛先custodianのaccepted/rejected/applied eventと同一業務/idempotency-key台帳。

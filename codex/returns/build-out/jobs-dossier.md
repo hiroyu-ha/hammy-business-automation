@@ -1839,3 +1839,35 @@ Automations peekを既知の7 IDに対して読取専用で実行。状態は6�
 API metadataではrun結果IDと最新run IDが6件で一致し、スキル商品のrunはin_progressと古いlatest-result IDが併存。run本文・receipt・settings/change audit・宛先側accepted/rejected/applied event・同一業務keyの独立重複照合は未取得。これにより当日全発火や配送成功を認定せず、重複なしとも判断しない。7日安定は未認定。
 
 次に閉じる取得物は、各IDの完全なrun history/result、当日全発火範囲、delivery receipt、settings audit（actor/time/before-after）、宛先側eventおよび同一business/idempotency-key監査。作成・変更・再有効化・改名・手動実行・再送は行っていない。STOP/HOLD50維持。
+
+## 巡回272 — 2026-12-04 08:38 JST頃 read-only peek
+
+既知の7 IDを再確認。状態は6件active/enabled、1件disabled/finished。最新run metadataは7件ともcompletedでlatest result IDとの一致を確認した。ただし全発火の網羅ではない。delivery statusは全7件`unknown`。今回のpeekはrun/status metadataのみで、payload本文は公開記録へ転記しない。
+
+| exact ID | 最新run ID / 時刻（JST） | 観測結果 |
+|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | `ef94e423-0210-8323-8c6e-830414e1aa15` / 12/03 21:00予定、20:56:06開始、21:00:53完了 | completed、result ID一致、delivery unknown。|
+| `6b05b6cd1e708191a9afb52a252cdfbe` | `271576e0-7794-832e-8373-ccfedf34b634` / 12/04 08:09:49予定、08:07:17開始、08:10:37完了 | completed、result ID一致、delivery unknown。|
+| `6b0637c0d84c81918b39426079e2bdbe` | `5159a553-8018-8332-a65a-06faa58a1a75` / 11/30 23:00予定、23:01:48開始、23:07:57完了 | finished/disabled、過去run completed、result ID一致、delivery unknown。|
+| `6b0613a89ce081918c5eafe9357893c6` | `e42b0ed3-5cc4-832c-9a7a-eba7f5c23c00` / 12/03 21:30予定、21:26:02開始、21:34:55完了 | completed、result ID一致、delivery unknown。|
+| `Automation_ef584e3760788191bc70294b263500b4` | `010aa6f5-1a9c-832f-aea5-3f660d5e6cb8` / 12/04 08:00予定、08:03:36開始、08:07:09完了 | completed、result ID一致、delivery unknown。08:04時点の`in_progress`記録はその時点の観測として残し、後のpeekで完了を確認。|
+| `6b05ba93e590819189c44d2e0b766710` | `2f77fa2d-afb8-8331-957c-673c935fb082` / 12/03 21:00予定、20:55:15開始、20:57:31完了 | completed、result ID一致、delivery unknown。|
+| `6b05900f418481918dd2d08bec65ef5a` | `41a1b53a-1ab0-8332-8288-8ec74d42c105` / 12/04 07:45予定、07:44:24開始、07:48:34完了 | completed、result ID一致、delivery unknown。|
+
+この一覧はAPIの各ID latest-run metadataであり、全run履歴/全発火、配信受領、実業務の成功を証明しない。全run/result、配信receipt、settings audit、宛先accepted/rejected/applied event、同一業務/idempotency keyの独立照合は未取得。ID/run IDの一致だけから「重複なし」とは判断しない。7日安定は未認定。状態・周期・queueの変更、手動実行、再送なし。閉じる情報源は各ID管理履歴、配信custodianのreceipt、宛先custodianのイベントと同一業務key監査。
+
+## 巡回272 — 2026-12-04 08:53 JST頃 read-only再確認
+
+同じ既存7 IDを個別peekで再確認。6件active/enabled、1件finished/disabled。7件のlatest-run metadataはいずれも`completed`でresult run IDとlatest run IDが一致した。deliveryは全7件`unknown`。run payload本文は公開記録へ転載しない。以下は運用状態・run識別子・時刻のみの観測である。
+
+| ID | 状態 | latest run ID / scheduled / start–end（JST） | delivery |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | active | `ef94e423-0210-8323-8c6e-830414e1aa15` / 12/03 21:00 / 20:56:06–21:00:53 | unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | active | `271576e0-7794-832e-8373-ccfedf34b634` / 12/04 08:09:49 / 08:07:17–08:10:37 | unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | finished/disabled | `5159a553-8018-8332-a65a-06faa58a1a75` / 11/30 23:00 / 23:01:48–23:07:57 | unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | active | `e42b0ed3-5cc4-832c-9a7a-eba7f5c23c00` / 12/03 21:30 / 21:26:02–21:34:55 | unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | active | `010aa6f5-1a9c-832f-aea5-3f660d5e6cb8` / 12/04 08:00 / 08:03:36–08:07:09 | unknown |
+| `6b05ba93e590819189c44d2e0b766710` | active | `2f77fa2d-afb8-8331-957c-673c935fb082` / 12/03 21:00 / 20:55:15–20:57:31 | unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | active | `15afb504-febc-8329-aec0-caf73caa02ab` / 12/04 08:45 / 08:47:20–08:50:16 | unknown |
+
+This is a point-in-time latest-run peek, not full history or proof of all daily firings. Receipt, settings audit, destination-side accepted/rejected/applied event, and independent duplicate comparison remain unavailable. Therefore no duplicate-free determination and no stable day added; seven-day stability remains unrecognized. No task, schedule, state, or queue was changed; no manual run/retry or external delivery was initiated.
