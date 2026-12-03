@@ -762,3 +762,15 @@ HQ P211と後着B51 P222・commercial P220・CORE P221を実読した。全て�
 ### B1–15 P220後着同期確認（2026-12-03 JST）
 
 B1 P220 `17c7fdaf20ad97594cf8d4dacc19a0f83fdcec3b` / `codex/returns/businesses-1-15.md` blob `90035ca2f2b5997f5570d4190ab09a3c11ee5bd4`を実読した。HQ P211 cutoff後の部門返却で、業務原票の独立確認ではない。基準feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`に判定を同期維持。02/19=PASS、他18項目は本体どおり、08=Not retrieved。判定変更・PASS格上げなし。本体未編集。P210 cutoff表不一致は未解消、STOP/HOLD50維持。詳細は[FINAL-v2巡回213 P220追補](FINAL-v2.md)。
+
+## 巡回214同期確認（2026-12-03 JST）
+
+基準は`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。02・19=PASS、他18項目は本体どおり、08=Not retrievedを維持。HQ P211と部門の文書/Git参照を読了したが、業務原票の新規独立照合ではないため判定変更・PASS格上げなし。本体は未編集。B1 P220完了本文の独立照合は次回扱い。商業P221・CORE P222は作業中後着で、HQ P211 cutoff外。P210 cutoff表不一致は未解消。STOP/HOLD50維持。詳細は[FINAL-v2巡回214](FINAL-v2.md)。
+
+### 巡回214後着同期追記（2026-12-03 JST）
+
+HQ P212 `a76208d6e628b71cd451126d5769645b4ae0407b` とB16 P218 `7c1688c2bd8e2ba72d753afe755b1ae7dae64dde` は作業中に後着し、文書照合として読了。HQ P212はP210 cutoff不一致を未解消とし、B1 P220完了本文は未照合と明記。B16 P218も業務原票・current row/key・owner/claim未取得。02・19=PASS、他18項目は現行本体どおり、08 Not retrieved。判定変更・PASS格上げなし。本体未編集。HQ P212の後着を業務原票の検証済みとは扱わない。
+
+後着P224/P222/P223（B51代替／商業／CORE）も実読した。いずれもHQ P212のcutoff後の文書であり、業務原票照合ではない。チェックリストの項目02・19=PASS、他18項目はfeat本体どおり、08 Not retrievedを維持。判定変更・PASS格上げなし。本体未編集。STOP/HOLD50維持。
+
+最終先端再測定でB1 `372816a39b366506c778560a89e7b46c04e104c2`への前進をSHA-onlyで観測したが、本文未読・巡回番号未確定のため同期対象外。P220完了本文の照合は次回扱い。

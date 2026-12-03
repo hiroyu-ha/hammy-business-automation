@@ -1250,3 +1250,19 @@ peekのAPIは各IDのlatest run/resultしか返さず、next timeが過ぎたact
 | `6b05900f418481918dd2d08bec65ef5a` | active | `e96a669b-b6bc-8332-94c4-c0218ac96b7b` | 15:45 / 15:45:49 / 15:49:22 | completed / unknown |
 
 管理状態はactive 6、finished・disabled 1。受信・適用・拒否のrecipient側ログ、各runのdelivery receipt、settings audit、stable business ID/idempotency keyによる独立重複照合は未取得。delivery unknownを成功や重複なしへ読み替えない。7日連続の安定認定なし。
+
+## 巡回214 read-only再確認（2026-12-03 16:35 JST）
+
+既存7 IDをそれぞれ`automations_peek(jawbone_id)`で読み取り専用確認。ジョブの新規作成、再有効化、改名、設定変更、手動実行、再送なし。最新run/resultの記録値を下表に限定して記録する（content本文は公開台帳に転載しない）。時刻はAsia/Tokyo。
+
+| exact job ID | state / cadence | latest run ID | scheduled / started / completed | result ID一致・status / delivery |
+|---|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | active / 毎日09:00・15:00・21:00 | `7ddb5849-c564-832f-ac70-493cdbe8c621` | 15:00 / 15:02:48 / 15:06:30 | yes / completed / unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | active / hourly | `23b7ac37-af3c-832e-9ec6-0ed1fc5918e3` | 16:09:49 / 16:05:39 / 16:11:41 | yes / completed / unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | finished・disabled / 11/30終了 | `5159a553-8018-8332-a65a-06faa58a1a75` | 11/30 23:00 / 23:01:48 / 23:07:57 | yes / completed / unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | active / 毎日09:30・15:30・21:30 | `f4e8dd2f-7184-8324-9981-06418a0f8baa` | 15:30 / 15:29:00 / 15:33:45 | yes / completed / unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | active / 毎日08:00 | `83e1c0da-3b30-8323-96d5-9457fea27f4b` | 12/03 08:00 / 07:59:31 / 08:04:05 | yes / completed / unknown |
+| `6b05ba93e590819189c44d2e0b766710` | active / 毎日09:00・15:00・21:00 | `1c1eaebe-feb4-8329-bd72-76d97eeae690` | 15:00 / 14:59:11 / 15:02:19 | yes / completed / unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | active / hourly :45 | `e96a669b-b6bc-8332-94c4-c0218ac96b7b` | 15:45 / 15:45:49 / 15:49:22 | yes / completed / unknown |
+
+管理画面metadata上はactive 6、finished/disabled 1。delivery receipt、全run履歴、settings audit、recipient側の受領/適用/拒否、stable business ID/idempotency keyと適用ログによる独立重複照合は未取得。completedを配送成功と読み替えず、重複なしとも判断しない。次回の閉鎖情報源は各jobの管理画面Run history / Delivery detailと設定監査画面、recipient側のreceipt/applied-event log。設定変更等は行っていない。
