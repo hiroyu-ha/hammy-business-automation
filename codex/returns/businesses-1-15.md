@@ -7190,3 +7190,42 @@ HQ252はBuild243と当時の部門ref（自部門P261 `fade6e0734de43aa77e74185e
 Build244/245とHQ252/254はいずれも、本体判定変更・PASS格上げを支持する新しい業務原票を提供していない。STOP/HOLD50維持。対外送信・応募・投稿・納品なし。定期jobの作成・変更・再有効化・手動実行・再送なし。モデル・設定変更なし。
 
 **やりのこしたことは？** clarify項目4のprivate全ref inventoryと訂正有無、B04/B06の現owner/claimから注文・提供・受領・QA/受入までの原票、項目5の7 job全履歴/receipt/宛先側照合、項目6の全ACKと全保存先検索完了証跡、item08 B01–B15の一次原典/正式locator/確認日/receipt/custodian、P210 cutoff不一致の訂正原典は未取得。各取得先の役割とread-only経路は上表のとおり。今回の自部門返却P263はHQ254・Build245のcutoff後であり、次回以降の検証・集約への収載確認も残る。
+
+## 巡回264 — HQ254・Build246と各部門最新refの再照合
+
+### 開始時実測とfetch
+
+開始時`git ls-remote origin`の実測：`codex/businesses-1-15-return` `6818dd64c8978d76226299e4fa25211237031eae`、HQ `4fe07fca8b2147d5f5c0709d2abe6db451658ef3`、Build `2577abbc585a13f69bf3124ad64f4fe270f8ebb5`、B16–50 `1fdcb8a9bc080ce066302445e581307368f61600`、B51–100 `da4a91ace3dbf23421f963f7fe6768a043781fd8`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、商業 `18bd4c8a1d679a79546cf98cb96b773a22ecdc54`、CORE `f6ae5a6f52ed51c92adaca155e3ce627b487d00d`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。`HEAD`と`main`はともに`a1644a1d8de6782ea75cea07f8a26602598bc80d`。全実測branch refからfetchし成功した。HQ先端は前巡回で実読したP254から不変、Buildは前回P245 `607f0e8a2da4d1e42db277a1bdbf8302f1976af1`からP246へ前進。自部門先端は巡回263 `6818dd64c8978d76226299e4fa25211237031eae`。
+
+作業開始時にGit identityを`LPアトリエハマ <lpatorieham@gmail.com>`へ設定し、既存HEADのauthor/committerが同一であることを確認した。今回も、報告SHAと実測refを取り違えずに記録する。
+
+### HQ・Buildの読了範囲とcutoff
+
+HQ最新refはP254 `4fe07fca8b2147d5f5c0709d2abe6db451658ef3`のまま。巡回254追加差分を実読した既存記録（本ファイル巡回263節）を照合し、HQ P254がBuild245と自部門P262までの文書参照を扱い、今回の自部門P263を対象にしていないことを確認した。Build最新ref P246 `2577abbc585a13f69bf3124ad64f4fe270f8ebb5`（parent P245 `607f0e8a2da4d1e42db277a1bdbf8302f1976af1`、subject `Aggregate patrol 246 HQ and department returns`）の追加5文書差分全量を実読した。
+
+| Build246更新文書 | blob SHA |
+|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `c0222847798f9943bd82c33851afc628e22687d0` |
+| `codex/returns/build-out/checklist-proposal.md` | `2d8dffbb7e87ebd4685b26d831dbc65491d25324` |
+| `codex/returns/build-out/jobs-dossier.md` | `9c17ef2e657390f6c3fa44446b4c5930d3250842` |
+| `codex/sessions/registry.md` | `5f4bddc26e95459b3d100b3b421248fd75f4097e` |
+| `operations/stability-ledger.md` | `2e9070a45043b3f7af6eb814502d559789789dc0` |
+
+Build246 cutoffはHQ P253、自部門P262、B16–50のP255 cutoff（branch先端は`1fdcb8a9…`、commit subjectはP256だがファイル本文にP257節も含む）、B51–100代替P270（branch先端`da4a91ace3dbf23421f963f7fe6768a043781fd8`）、商業P261（branch先端`18bd4c8a…`）、CORE P263（branch先端`f6ae5a6…`）。Build246本文はB1 P262のpath/blobを`codex/returns/businesses-1-15.md` / `3a7787c0556e16d13aef982658e1942325c9b8a0`と記録する。現在の自部門P263はP262の後続で、Build246 cutoffには含まれない。HQ254はBuild245・自部門P262を扱うが、Build246と自部門P263の検証ではない。ref・path・blobの一致は業務原票や事業状態の独立確認と区別する。
+
+### Clarify項目4およびB04/B06・項目5/6・item08の未取得更新
+
+今回fetchした公開clarify refは`d07cf33023b5ab6ce59e307b4acc97acbb995cc8`で前回から不変。項目4について公開返却が示す指定branch/tipの確認と、private repository全体のbranch/tip inventoryの未取得を分ける状態は変わらない。追加のprivate inventoryまたは訂正証拠は今回取得していない。
+
+| 項目 | 現時点で確認できた範囲 | 残る原票・持ち主の役割・read-only取得経路 |
+|---|---|---|
+| Clarify項目4 | 公開返却`codex/returns/02-history-jobs-cmd1020.md`の記載上、指定branch/tipは確認済み。一方、private全ref inventoryは残件。新しい訂正commit/private refの証拠は今回未取得。 | 返却作成者・private repository/ref管理者から、時刻付き全branch/tip一覧、対象tipのcommit/path/blob、本文と末尾残件を整合させる訂正差分をread-onlyで取得し照合。|
+| B04/B06 | 現owner/claim、注文から購入者提供・受領までの実記録、QA/受入の新規証拠は未取得。 | 各事業のcanonical order/transaction記録custodian、owner register管理者、delivery/receiptおよびQA/受入記録管理者。注文ID/案件IDで注文・決済・提供物version/hash・受領receipt/時刻・QA記録をつなぐread-only原票。|
+| 項目5・7 job | 各jobの現status/schedule、全run/change、delivery receipt、宛先accept/reject/apply event、settings auditの新規実測なし。Build246もjob管理面未観測・7日安定未認定と記録。 | 既存job管理者と宛先event監査管理者。各IDの管理詳細・全履歴・receipt・設定auditをread-only exportし、run IDとstable business/idempotency keyで宛先側eventを照合。job操作・再送はしない。|
+| 項目6・ACK | 全ACK、全保存先inventory、検索scopeと完了記録を証明する新規証拠なし。 | ACK発行元記録管理者と各保存先custodian。全保存先/version一覧、検索対象scope、実施者役割・時刻、完了logをread-onlyで取得し、ACK ID/hashで照合。|
+| item08 B01–B15 | 各事業の一次原典・正式locator・確認日・receipt・実名custodianは未取得のまま。 | 事業別canonical record/portfolio管理者。master row ID/version/hash、正式locator、更新・確認日時、receipt、原票上custodianを行IDで対応づけたread-only監査export。非公開原票自体は公開repoへ複製しない。|
+| P210 | cutoff表の不一致は未解消。訂正commitまたはscope・時刻を備えた権威原典は未取得。Build246/HQ254の本文確認で訂正根拠は得られていない。 | 表作成者またはHQ記録管理者。訂正commitとparent/pathを照合するか、権威ある時刻付きauditから対象scopeとcutoff値をread-only確認。|
+
+Build246提案は本体判定据置き、変更0件・PASS格上げ0件。STOP/HOLD50維持。対外送信・応募・投稿・納品なし。job・モデル・設定の変更なし。未取得を推測で補わず、今回も顧客非公開情報・個人情報・認証情報を追記していない。
+
+**やりのこしたことは？** Clarify項目4のprivate全ref inventoryと訂正証拠、B04/B06のowner/claim・注文/提供/受領/QA原票、項目5の7 job全履歴/receipt/宛先照合、項目6の全ACK/全保存先検索完了証跡、item08 B01–B15の一次原典/locator/確認日/receipt/custodian、P210訂正原典は未取得。今回の自部門P263はHQ254・Build246のcutoff後であり、次回のHQ検証・Build集約での収載確認も残る。
