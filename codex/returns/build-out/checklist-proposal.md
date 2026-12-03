@@ -1047,4 +1047,10 @@ Build P237 `d76b8153e739554169ca007d436b9ec8a52fdd00`の実在と親子関係を
 
 20項目は本体の現行判定に同期して据置き。変更0件、PASS格上げ0件。本体 `acceptance/checklist-20.md` は編集しない。P210 cutoff表は訂正要・未解消、訂正原典未取得、時点差解消とも認定しない。STOP/HOLD50維持。業務原票・現claim、B51元レーン、Windows原票11群/CMD1020 ACK、job receipt/設定監査/宛先event、商業tracker最新照合日、clarify項目4の訂正/private ref inventory、7日安定記録は未取得・未認定。閉じる情報源はFINAL-v2巡回248節。
 
-P248読了後、事業16–50・事業51–100代替・COREのrefが前進したことをSHA-onlyで確認。これらの新先端は未読・未検証のcutoff外として扱い、提案判定は据置き。
+P249本文読了後の再測定でHQ、事業1–15、事業16–50、事業51–100代替、商業の先端前進をSHA-onlyで確認。新先端は追加fetch・本文/path/blob未読のcutoff外として扱う。CORE/Build/featは開始時値から不変。コミット直前にはHQ・B51元レーンref・COREもさらに前進をSHA-onlyで観測。各新先端は未読である。詳細SHAと時点差はFINAL-v2巡回249節。提案判定は据置き。
+
+## 巡回249同期（本体判定据置）
+
+参照本体 `feat/initial-handover-index` @ `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。HQ P255の独立検証（Build P246 cutoff）とpost-push SHA-only ref記録、B1 P264/B16 P259/B51代替P274/商業P264/CORE P267の実読ref・path/blobはFINAL-v2巡回249節に登録した。Build P247本文はHQ P255の検証対象ではなく、Build P248は今回未着・未読。P248本文読了後に先端が前進した部門refはSHA-only/未読として別記録。
+
+20項目の提案判定は本体へ同期して据置き。変更0、PASS格上げ0。本体 `acceptance/checklist-20.md` は変更しない。P210 cutoff不一致は訂正要・未解消、訂正原典未取得、時点差解消とも認定しない。STOP/HOLD50維持。業務原票・現claim、B51元レーン、Windows11群/CMD1020 ACK、job receipt/settings audit/宛先重複照合、商業tracker最新照合日、clarify項目4訂正/private inventory、7日安定は未取得・未認定。閉じる情報源はFINAL-v2巡回249節。

@@ -1623,3 +1623,18 @@ HQ/部門/BuildのGit文書を実読したが、job管理面/APIや当日run/rec
 | 7日安定 | 未認定 |
 
 未観測は発火なし・配信成功・重複なしを意味しない。必要情報源は既存7 jobのID別management detail/schedule、当日run history、delivery receipt、settings audit、宛先event audit。後埋め・先埋めなし。STOP/HOLD50維持、job操作なし。
+
+## 2026-12-04 JST — 巡回249の観測境界
+
+HQ・部門・BuildのGit文書を実読した。既存jobの管理画面/API、ID別の状態・周期、当日run/receipt、設定監査、宛先eventは観測していない。日次実測・連続安定日数は追加しない。
+
+| 観測項目 | 巡回249 |
+|---|---|
+| 既存job IDの状態・周期 | 未観測 |
+| 当日発火・run結果 | 未観測 |
+| 配信receipt・宛先event | 未観測 |
+| 独立重複照合 | 未観測 |
+| 復旧event | 未観測 |
+| 7日連続安定 | 未認定 |
+
+未観測は発火なし・配信成功・重複なしを意味しない。閉じる情報源は既存7 job ID別management detail/schedule・run history・delivery receipt・settings audit・宛先event audit。後埋め・先埋めなし。STOP/HOLD50維持、job操作なし。

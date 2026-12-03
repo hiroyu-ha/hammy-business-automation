@@ -3018,3 +3018,24 @@ HQ P254 cutoffはBuild P245/B1 P262ほか。開始時B1 P263はcutoff後でHQ検
 HQ P255はBuild P246を文書照合。HQの追記tip 10e86beはpost-push refのSHA-only一覧でBuild P247未検証と記録。上記の最新部門返却はHQ P255 cutoff後。P210訂正要・未解消、訂正原典なし、時点差解消とも認定しない。判定変更0/PASS格上げ0、STOP/HOLD50維持。job管理画面の新規実測なし・7日安定日数の加算なし。セレブリックス関連の新規作業差分なし。
 
 読了後の再`git ls-remote`で、事業16–50 `8f64e3ce526669bbb5971b77b1399c9aef730687`、事業51–100代替ref `dc7fc49b171c4963b32b0dc599cb6ddd055eee74`、CORE `5e350c7964d64868ce31bf3fb1bdbd75a00fdf20`へ前進を確認。先端SHAのみで追加fetch・本文/path/blob未読。今回cutoff外・未検証、巡回番号と完了状態は未確定。Build/HQ/B1/商業/featは開始値不変。
+
+## 巡回249 集約出典・cutoff（2026-12-04 JST）
+
+開始時測定/ref fetch値：Build P248 `117b78927e10bb0507953ea408b0b839d6b4796b`、HQ tip `10e86be77807ab6bc96bcdba88fd76b8e6096f2a`、事業1–15 P264 `cc66cea8c8fc704f90254469dd19a6192a389320`、事業16–50 P259 `8f64e3ce526669bbb5971b77b1399c9aef730687`、事業51–100代替P274 `dc7fc49b171c4963b32b0dc599cb6ddd055eee74`、商業P264 `983c77bf091c21191bea5ad186313f4713cd13bf`、CORE P267 `5e350c7964d64868ce31bf3fb1bdbd75a00fdf20`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。
+
+| 読了対象 | commit — path / blob SHA |
+|---|---|
+| HQ P255 independent verification | `adcadeae80b2b1e9f81a36c1e4a84ef6a2376104` — `codex/returns/hq.md` / `065b795ccae18f5730b5be1fbbe4861779630476` |
+| HQ post-push ref note tip | `10e86be77807ab6bc96bcdba88fd76b8e6096f2a` — `codex/returns/hq.md` / `9e94b70abaf03ebf64a5cd027cb15fbe24c24e34` |
+| Build P248 | `117b78927e10bb0507953ea408b0b839d6b4796b` — FINAL-v2 `51b3ad7f2b7023aa0a739dfa65939301ea7f21be`; proposal `50cface41c577cafe3ee9c0a490314408cb7e193`; jobs `5d53b20d0b1105ce9a2edd93c92cfa9c537616e9`; registry `2c3fedbb1c7d004ef00ebc9405b4dec6910ddc82`; stability `7f4db3e275aa2961cd26e3a98b3f8a59b57762a7` |
+| B1 P264 | `cc66cea8c8fc704f90254469dd19a6192a389320` — `codex/returns/businesses-1-15.md` / `d67b4ab7bc57fed7bec3cf5ec526609b6a1ec5bd` |
+| B16 P259 | `8f64e3ce526669bbb5971b77b1399c9aef730687` — `codex/returns/businesses-16-50.md` / `46c0aa20430f2843e7399a913ada70a52018ca57` |
+| B51–100 alternative P274 | `dc7fc49b171c4963b32b0dc599cb6ddd055eee74` — `codex/returns/businesses-51-100-patrol274.md` / `9e4a5935a4239a8cb2914ab3167c9cc06f8a2660` |
+| Commercial P264 | `983c77bf091c21191bea5ad186313f4713cd13bf` — execution `/` `b9e7e4070a4876b9772600928ecc60830596b16e`; owner-handoff `/` `ca73f569162b4925d56fc6ae0d9da62b596492cb`; division `/` `dca33b1e488bc537cd89fc8ac2e49a9973532819` |
+| CORE P267 | `5e350c7964d64868ce31bf3fb1bdbd75a00fdf20` — `codex/returns/core.md` / `307d07176fe8665549cd31a59c5b61cdfe15ba87` |
+
+HQ P255の検証対象はBuild P246。post-push記録はBuild P247などをSHA-only・未検証とする。今回の部門先端はHQ検証済みと扱わない。P210訂正要・未解消、訂正原典未取得、時点差とも認定しない。判定変更0/PASS格上げ0、STOP/HOLD50維持。job管理画面未観測、7日安定日数加算なし。読了差分にセレブリックス関連の新規作業記載なし。
+
+P249本文読了後の`git ls-remote origin`（コミット前再測定）ではHQ `10e86be77807ab6bc96bcdba88fd76b8e6096f2a`→`8727416dcd52a68dc70ae62ba66c5cf210cc7a7c`、B1 `cc66cea8c8fc704f90254469dd19a6192a389320`→`620d196b054124d791ee3b3d7cad3d0d611b0ce0`、B16 `8f64e3ce526669bbb5971b77b1399c9aef730687`→`8804176dd1871c59b8a29cd1acc0f29ac9579a3b`、B51代替 `dc7fc49b171c4963b32b0dc599cb6ddd055eee74`→`9cad535c6025a31d0e387827f53885be3bc18919`、商業 `983c77bf091c21191bea5ad186313f4713cd13bf`→`741b9cf43e1c9f44ba2feff1d7bc0e24e6dac502`へ前進を確認。これらはSHA-onlyで追加fetch・本文/path/blob未読のcutoff外。CORE/Build/featは開始時値から不変。P210 cutoff不一致は訂正要・未解消、判定変更/PASS格上げなし、STOP/HOLD50維持。
+
+コミット直前の追加`git ls-remote origin`ではHQが`8727416dcd52a68dc70ae62ba66c5cf210cc7a7c`から`d5db5eafa6023d42049576f1fd520322eab09b0a`、事業51–100元レーンrefが新たに`ba889507a9bf6ed7fe44d17a2ddaf93280ddc5d6`、COREが`5e350c7964d64868ce31bf3fb1bdbd75a00fdf20`から`d45992f20aaca7a4499f90996c0d2f70e3bfafe2`へ前進したこともSHA-onlyで観測。先の再測定で確認したB1/B16/B51代替/商業の先端と併せ、これらは追加fetch・本文/path/blob未読で今回未集約・未検証。元レーンがrefとして観測できても返却本文を読んでいないため未取得のまま扱う。
