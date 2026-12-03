@@ -814,3 +814,23 @@ HQ P215 `b24582b9c8e3846aca81f73c9eac66405d6041a4`（`codex/returns/hq.md` blob 
 ### 後着再同期（商業P227・CORE P228）
 
 商業P227 `45ff6d848fbe97bb54ce134f4817463b4e91ddd6`（3返却文書）とCORE P228 `10f3d24427572a2ec9ec2c9d3131b085777811f0`を後着後に実読。HQ P215の文書cutoff後の返却であり、原票の独立照合ではない。feat本体`7c5bc3676093a65d7c60865734f8ca683a3f5dc5`の項目02/19=PASS、他18項目は現行判定どおり（08=Not retrieved）を維持し、判定変更・PASS格上げなし。本体未編集。P210 cutoff表の不一致は未解消。STOP/HOLD50維持。
+
+## 巡回219同期（本体判定維持）
+
+照合元はfeat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、`acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`。HQ P216 `7f664a1ae329cf5049b69176e31016a374337ca9`、B1 P227 `09ae0f64efcb9939935754fd3f6a47977dba1f61`、B16 P224 `3310b0fd1e96da0c2bcbf5287c753f2b9ae5a2b9`、B51代替P231/P232 `cad0025d8b770a6bdb1081fc63abb5af575f7999` / `5a43c83e6ecf3b458bb439a033d210965a689c78`、商業P227/P228 `45ff6d848fbe97bb54ce134f4817463b4e91ddd6` / `3bd6cba390ea7becc4deea825ffb3f1e4df8ee10`、CORE P229 `4f146272abaedf35107090b53c873537568e41c8`の文書を実読した。HQ P216の文書cutoffはB1 P227、B16 P223、B51代替P230、商業P227、CORE P228までで、より後のtipはHQ検証済みではない。今回の確認はGit/文書参照が主で、業務原票の独立照合ではない。
+
+提案は項目02/19=PASS、他18項目は本体判定を維持（08=Not retrieved）。判定変更・PASS格上げなし。`acceptance/checklist-20.md`本体は変更していない。P210 cutoff表は訂正原典または独立時点差が確認できず未解消。STOP/HOLD50維持。
+
+### 最終同期追記（B16 P225・B51代替P233）
+
+B16 P225 `37d8a70aec3cefc87fa48cb407312fefb8f8400d`とB51代替P233 `844ded7244911c02a8e6b8d128de4755a34580eb`を後着後に実読した。いずれもHQ P217 cutoff後の文書であり、業務原票の独立照合ではない。feat本体`7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、`acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`の判定を維持する。項目02/19=PASS、他18項目は本体どおり（08=Not retrieved）。本体未編集、判定変更・PASS格上げなし。P210 cutoff表の不一致は未解消。STOP/HOLD50維持。
+
+### 最終後着同期（HQ P217・B1 P228・CORE P230、判定維持）
+
+後続測定でHQ P217 `e9641107b114a7c35e336e17abd8e97f77d2ee59`、B1 P228 `fcaf1c2b71f261f8d56db0cdf324ba83e4c06930`、CORE P230 `a2976acd9a6843a122720b0ee85456a21266b408`を実読した。HQ P217は文書/Git参照の検証報告、後着B1/COREはそれぞれHQ P216/Build P218 cutoff後であり、業務原票照合による判定変更根拠ではない。
+
+照合元feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`の`acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`どおり、02/19=PASS、他18項目は本体判定維持（08=Not retrieved）。本体未編集。判定変更・PASS格上げなし。P210 cutoff表の不一致は訂正commit/独立時点差原典がなく未解消。STOP/HOLD50維持。
+
+事業1–15 P229 `d6d8394301ca812d6ccbb4d0977545c7cdc57695`（返却blob `b70331d17a45553b22f0561e69ae13a8907b698d`）を追加実読したが、文書参照の追補であり業務原票照合ではない。HQ P217 cutoffのP227より後着でHQ検証済みではないため、本体判定・本提案の状態に変更なし。項目08原典、各事業の現owner/claim等は未取得のまま。
+
+最終再測定後、CORE refは`232e49bdab31bc503f39c4189c0965133edf1be7`へ前進したが、今回cutoff後のため本文未読・未検証としてSHAのみ記録し、提案判定の根拠には含めない。

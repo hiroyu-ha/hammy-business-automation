@@ -1345,3 +1345,21 @@ active 6、finished/disabled 1。巡回216の17:11観測ではhourly job `add19f
 前回（P217の17:23頃）in_progressだった`add19fb8-7898-8325-ac1b-dbdc15d421af`は、今回もcompleted・result ID一致。metadata上の終了は17:22:26 JST。配送receipt・宛先受領/適用/拒否ログ・全run履歴・settings audit・stable business ID/idempotency keyによる独立重複照合は未取得。completedを配送成功/重複なしと解釈しない。閉鎖には各job管理画面Run history全件、Delivery detail (recipient/status/receipt ID)、Settings audit (before/after/actor/time)、宛先側の対応event/auditが必要。
 
 STOP/HOLD50維持。ジョブ操作なし。
+
+## 巡回219 read-only再確認（2026-12-03 17:54 JST頃）
+
+前回と同じ7 exact IDだけを`automations.peek(jawbone_id)`で読み取り確認した。結果はmetadataのみ。6件active/enabled、1件finished/disabled。全件のlast-run IDとlatest-result run IDは一致しstatus completed、delivery statusは全件`unknown`。前回観測後に`:45`の最新runが更新された。
+
+| exact ID | 管理状態/周期 | latest run ID — 予定/開始/完了 JST | result一致/status | delivery |
+|---|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | active/enabled・日次09:00/15:00/21:00 | `7ddb5849-c564-832f-ac70-493cdbe8c621` — 15:00 / 15:02:48 / 15:06:30 | 一致/completed | unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | active/enabled・毎時 | `add19fb8-7898-8325-ac1b-dbdc15d421af` — 17:09:49 / 17:16:51 / 17:22:26 | 一致/completed | unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | finished/disabled・11/30終了 | `5159a553-8018-8332-a65a-06faa58a1a75` — 11/30 23:00 / 23:01:48 / 23:07:57 | 一致/completed | unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | active/enabled・日次09:30/15:30/21:30 | `f4e8dd2f-7184-8324-9981-06418a0f8baa` — 15:30 / 15:29 / 15:33:45 | 一致/completed | unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | active/enabled・日次08:00 | `83e1c0da-3b30-8323-96d5-9457fea27f4b` — 12/03 08:00 / 07:59:31 / 08:04:05 | 一致/completed | unknown |
+| `6b05ba93e590819189c44d2e0b766710` | active/enabled・日次09:00/15:00/21:00 | `1c1eaebe-feb4-8329-bd72-76d97eeae690` — 15:00 / 14:59:11 / 15:02:19 | 一致/completed | unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | active/enabled・毎時:45 | `d42b7ae6-f48c-8320-b3c6-4265fa856541` — 17:45 / 17:47:49 / 17:50:12 | 一致/completed | unknown |
+
+前回17:33観測の`:45` run `fd7d6f2a-48d8-8329-8c2b-bd188aa99268`に代わり、今回metadataはrun `d42b7ae6-f48c-8320-b3c6-4265fa856541`を最新として返した。delivery `unknown`なので送達成功/不成功を判定しない。receipt・全履歴・settings audit・宛先側受領/適用/拒否・独立重複照合に必要な宛先stable business ID/idempotency keyは未取得。独立照合には、管理画面Delivery detailのreceipt IDと宛先側の同一message/run/business ID付き受信/適用event logを突合する必要がある。
+
+読み取りpeekのみ。既存IDに対する設定変更・作成・再有効化・改名・手動実行・再送なし。STOP/HOLD50維持。latest-run metadataのみでは7日安定・配信成功・重複なしと認定しない。

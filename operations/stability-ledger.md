@@ -1209,3 +1209,14 @@ clock実測は2026-12-03 06:26 UTC（JST 15:26）。既存7 IDをread-only peek�
 - **Recovery:** no OS/FLEET or settings audit was queried; no recovery event is claimed.
 - **Boundary:** read-only observation only. No job creation, modification, rename, reactivation, manual run, or resend. STOP/HOLD50 retained, no external transmission.
 - **Stability:** same calendar date, one day only. Seven consecutive days are not established. No backfill or future prefill.
+
+## Day 1 refresh — 2026-12-03 JST, approximately 17:54
+
+- **Source/input:** read-only `automations.peek(jawbone_id)` on the same seven exact existing IDs. Full run IDs/times and cadence are in [`jobs-dossier.md` patrol 219](../codex/returns/build-out/jobs-dossier.md). No configuration or execution action was submitted.
+- **State:** six active/enabled, one finished/disabled.
+- **Firing/result:** all seven latest run/result IDs matched and status was completed. The latest hourly `:45` firing is run `d42b7ae6-f48c-8320-b3c6-4265fa856541` (scheduled 17:45, started 17:47:49, completed 17:50:12 JST); this replaced the previously observed `fd7d6f2a-48d8-8329-8c2b-bd188aa99268` as latest metadata.
+- **Delivery/result collection:** unknown for all seven; no receipt or recipient received/applied/rejected evidence.
+- **Duplicates:** not independently verified; no stable recipient business ID/idempotency-key to applied-event join. Do not infer no duplicates.
+- **Recovery:** no settings audit or OS/FLEET evidence obtained; no recovery event claimed.
+- **Boundary:** read-only peek only. No job create/change/rename/reactivation/manual execution/resend. STOP/HOLD50 retained; no external transmission.
+- **Stability:** this is another observation on the same calendar day, not a second stable day. Seven consecutive days are not established. No backfill or future prefill.
