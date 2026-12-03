@@ -1889,3 +1889,13 @@ P210不一致は訂正要・未解消のまま。開始cutoff欄（B1/B16 P214�
 P210は訂正要・未解消。開始cutoff（B1/B16 P214、B51代替/商業/CORE P216）と実読表（B1/B16/B51 P212、商業/CORE P214）の不一致に訂正根拠またはscope/時刻付き権威原典はなく、時点差とも確定できない。表・判定は変更しない。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし、job/モデル/設定変更なし。
 
 やりのこし: tracker/custodian・assignment/claim・公式照合日原票取得と本部照合、P210不一致の訂正根拠・訂正要否の確定、HQ247/Build239到着後の実読とP254以降のcutoff確認。
+
+## 巡回257 — 状態更新
+
+開始時の商業ref `de21137bb5b61bad7af5fa51ef1883e5911254a1`はP256完了先端と一致。HQ P247（先端`0da8b7d8aa47f07c87f39ab3bbe4c65aef10a008`、hq.md blob `90b657e90b2a4a847dc52bb07bf2d3db0997b094`）とBuild P239（先端`593d9025d29140ac08e6eaf36ee848954d807f2d`、FINAL-v2 blob `a57425b4eb66ee18cedaccf17508b3bccbdd87e9`）の記録を実読した。HQ P247は商業P255を参照し、Build P239が記録するBuild P238 cutoffは商業P254でP255は後着・未収載。商業P256もcutoff後。確認はGit文書の範囲に限る。
+
+正規tracker/custodian、実担当者assignment/claim、公式照合日fieldと最新audit eventは未取得・本部未照合。必要原票・持ち主役割・承認済みread-only経路は`codex/returns/commercial-owner-handoff.md`の巡回257表を参照。照会文は送信していない。P210 cutoff不一致は訂正要・未解消で、訂正原典も独立した時点差原典も確認できない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。設定/job変更なし。
+
+やりのこし: tracker/custodian・担当claim・公式照合日原票の取得と本部照合、P210不一致の原典取得と訂正要否確定、商業P256の後続cutoff収載・検証の確認。

@@ -4500,3 +4500,29 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 - 正規tracker/custodian・ACL、実assignment/claim、公式date fieldと最新eventの原票を取得し本部照合する。
 - P210不一致の訂正commitまたはscope・時刻付き権威原典を取得し、HQ照合で訂正要否を確定する。
 - HQ247とBuild239は開始時未着。後着時に本文/path/blobを別cutoffで確認し、商業P254以降の収載・検証範囲を分けて記録する。
+
+## 巡回257 — HQ247/Build239の読了範囲と未取得項目
+
+開始時`git ls-remote`で自部門先端`de21137bb5b61bad7af5fa51ef1883e5911254a1`（P256）を確認し、HQ `0da8b7d8aa47f07c87f39ab3bbe4c65aef10a008`、Build `593d9025d29140ac08e6eaf36ee848954d807f2d`を含む対象refをfetchした。P256完了先端と自部門refは一致。HQ先端の`codex/returns/hq.md` blobは`90b657e90b2a4a847dc52bb07bf2d3db0997b094`、Build先端の`codex/returns/build-out/FINAL-v2.md` blobは`a57425b4eb66ee18cedaccf17508b3bccbdd87e9`。
+
+HQ P247の記録を実読。そこに記録された対象はHQ P246、Build P238、商業P255の文書参照。Build P239の新規追記も実読し、Build P238集約のcommercial cutoffがP254であること、商業P255はそのcutoff後で未収載であることを確認した。商業P256は両記録のcutoff後。Git文書・path/blobの照合範囲であり、tracker原票、assignment/claim、公式照合eventの独立確認ではない。画面上の完了時刻もGit先端だけからは認定しない。
+
+### tracker・実担当者・公式照合日の取得状態
+
+今回、新たな原票・権限記録・担当者回答は取得できていない。従って次の3項目は未取得・本部未照合のまま維持する。
+
+| 未取得項目 | 閉じるために必要な原票 | 持ち主の役割・取得経路 | 本部の照合点 |
+|---|---|---|---|
+| 正規tracker/custodian | system-of-record登録ID、scope/schema、有効期間、custodian指定、ACL/責任台帳履歴 | tracker登録管理者、ACL・責任台帳管理者から承認済み非公開read-onlyで取得 | 登録ID、対象scope/期間、指定custodianと実権限の一致 |
+| 実担当者 | scope/期間付きassignment、claim受諾event、根拠ID、変更・解除履歴 | assignment台帳/workflow管理者から正規tracker特定後にread-only取得 | actor role、対象scope、claim状態、根拠、有効期間 |
+| 公式最新照合日 | date field ID/定義、実施日と更新日の区別、timezone/scope、最新確定event ID・実施/記録時刻・actor role・結果 | field権限管理者およびreconciliation/audit-log管理者から正規tracker特定後にread-only取得 | field意味、timezone/scope、最新eventの確定、実施時刻と記録時刻の区別 |
+
+照会文は送信していない。P210 cutoff表の不一致は引き続き**訂正要・未解消**。今回実読したHQ P247・Build P239に訂正commitまたはscope・時刻付きの権威原典は確認できず、時点差とも認定できない。表・判定は変更しない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。設定・job変更なし。
+
+### やりのこしたことは？
+
+- 正規tracker/custodian、実assignment/claim、公式照合date fieldと最新確定audit eventの原票取得・本部照合。
+- P210不一致の訂正根拠またはscope・時刻付き独立原典を取得し、訂正要否を確定。
+- P256のHQ/Build集約・検証への後続収載を、次回の該当文書cutoffで確認。
