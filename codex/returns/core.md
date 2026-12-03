@@ -6082,3 +6082,68 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。既存未�
 - P250はHQ238ではref/SHA-onlyで本文未読、Build231では集約cutoff内。P251はHQ・Build双方でSHA-only/本文未検証・未集約。後続の独立本文とcutoff記録を確認する。
 - P210 cutoff不一致を解く訂正commitまたは独立した時刻付き原典を確認する。
 - 既存7 jobの全履歴・receipt・settings audit・宛先側受領/適用/拒否・独立重複照合・7日安定証跡を権威sourceからread-onlyで確認する。
+
+## 巡回253 — HQ239・Build232 cutoff確認とWindows原票受入照合
+
+### 巡回252完了の照合
+
+巡回252完了本文が示すCORE先端 `55340437d9a7a0db24f47b9ecdecc46b70b9e67b` は、作業開始時の `git ls-remote` と一致し、実際の `codex/core-return` commitでもあることを確認した。巡回完了時刻の記載とcommit作成時刻は別の観測値として扱う。
+
+### 開始時に観測したrefsとcutoff
+
+開始時に `git ls-remote` でrefを測定し、続いて全refをfetchした。以下はそのcutoffで得たGit上の観測であり、メッセージ画面や別レーンの完了表示を代替しない。
+
+| ref | 開始時先端 | 対象との関係・判定 |
+|---|---|---|
+| `codex/core-return` | `55340437d9a7a0db24f47b9ecdecc46b70b9e67b` | 巡回252完了先端と一致。 |
+| `codex/hq-return` | `8ae89454f04cb73b8ee3a84814ce683d6f2a5f66` | HQ巡回239の本文・後続refを実読。HQ240は開始時refに未到着。 |
+| `codex/build-out` | `5b6581aca4b6b1034a54ac1dbb2f11be870bbdfc` | Build巡回232を実読。Build233は開始時refに未到着。 |
+| `codex/businesses-1-15-return` | `8ba793613d9bc7e5cddbf5a34b089b9878f047c2` | 先端は巡回251記録。巡回252返却は開始時未到着。 |
+| `codex/businesses-16-50-return` | `677db1c3338bd32c6f36727ddbfecc5011595851` | 先端は巡回242記録。巡回243返却は開始時未到着。 |
+| `codex/businesses-51-100-return`（代替） | `66306cc8bf51f5cd0a5c3487b50e2686233618e3` | 最小限の巡回258相当返却が到着し、読了。元レーンは未読。 |
+| `codex/commercial-return` | `738016c6f6b430037d335f078ba63c47c1283526` | 先端は巡回248記録。巡回249返却は開始時未到着。 |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 固定ツリー参照。 |
+
+「未到着」はこの測定cutoffにおける該当返却の未確認を意味し、後からの到着や別の保管場所に存在しないとの断定ではない。
+
+### HQ239検証の読了範囲
+
+HQ239検証本文commit `40e9ab70b5bd81564fb7fbe23ea6df3d48b632fa` と、その後のHQ先端 `8ae89454f04cb73b8ee3a84814ce683d6f2a5f66` にある追記を読み分けた。HQ239本文はCORE P251 commit `18bcb319d9478849fb5355f0d44b2cbb26105e17` の `codex/returns/core.md` とblob `ab2972708df89d159821bb2bd6b0ebde1a7e3d20` を参照しており、P251はHQ239のcutoff内で返却文書・指定blobとして検証対象に含まれる。これは返却の文書・参照整合の確認であって、Windows原票や実機稼働の独立証明ではない。
+
+HQ先端の後続追記はCORE P252 `55340437d9a7a0db24f47b9ecdecc46b70b9e67b` をSHA-onlyで記録している。HQ239本文のcutoff後の記載であり、P252の本文・blobを検証した扱いにはしない。HQ240は開始時にref上で未到着のため未読・未検証。
+
+### Build232集約の読了範囲
+
+Build232 commit `5b6581aca4b6b1034a54ac1dbb2f11be870bbdfc` の更新ファイルとblobを実読した。
+
+| path | blob | 読了・判定 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `04e17905091db8e23aa9716fe95b953f3d137a2b` | Build232本文・集約cutoffを読了。P251は集約範囲にある。P252は後続SHA-only追記で、Build232に本文集約されていない。 |
+| `codex/returns/build-out/checklist-proposal.md` | `33864aa6c4b0695cb6315e4311b118c777253611` | 読了。受入判定据置き・PASS格上げなし。 |
+| `codex/returns/build-out/jobs-dossier.md` | `1c2e903edcbb304ff6606b9cf5667c8506eb662f` | 読了。記載されたjob情報は本巡回での独立receipt照合ではない。job操作なし。 |
+| `codex/sessions/registry.md` | `2c19b5505bc816e57762562fbfa41888d33ceacd` | 読了。P251の集約とP252のcutoff後記録を区別。 |
+| `operations/stability-ledger.md` | `7f7182fe61d3ffacaee67577206001d40fe4e45f` | 読了。記載runだけでは7日安定を認定しない。 |
+
+したがってP251はHQ文書検証およびBuild232集約cutoffに含まれる。P252は両者でSHA-onlyの後続参照にとどまり、本文検証・集約済みとは扱わない。HQ240およびBuild233は開始時に未到着。後着を本巡回の実読結果へ遡及して混ぜない。
+
+### 他部門返却の到着状況
+
+- B1–15巡回252：開始時の先端は巡回251記録であり、P252返却は未着。
+- B16–50巡回243：開始時の先端は巡回242記録であり、P243返却は未着。
+- B51–100代替巡回258相当：先端 `66306cc8bf51f5cd0a5c3487b50e2686233618e3` の最小返却を読了。参照されるB63/B86/B96/B97/B73等の根拠不足は解消していない。元レーンのメッセージは未読で、代替返却を元レーンの完了・検証とみなさない。
+- 商業巡回249：開始時先端は巡回248記録であり、巡回249返却は未着。
+
+### Windows原票11群
+
+本巡回で読んだHQ/Build/部門Git返却に新規のWindows原票、承認済みprivate受領receipt、原本の独立再hashを確認できなかった。全群は引き続き**未取得**。具体的な個人担当・権限・権威source locator・private転送許可も証跡がなく未確認である。詳細な必要原本・担当役割・権威source/private経路・不一致時処理は直前の「巡回252 — Windows原票11群受入照合」表を継承し、各群の取得実値を推測で補わない。受領後は1ファイル1行で取得UTC、run/cycle、execution ID、SHA-256、size、source/trust referenceを照合し、欠落・不一致は未検証として保留する。原票・顧客非公開情報・個人情報・認証情報は公開repoへ入れない。
+
+CMD1020は`BLOCKED`維持。判定変更・PASS格上げなし。P210 cutoff不一致は未解消で、訂正原典は未取得。既存未送信キューには触れておらず、Retry・削除・編集・再送・実行なし。STOP/HOLD50維持。対外送信・応募・投稿・納品なし。ジョブ操作およびモデル/設定変更なし。
+
+### やりのこしたこと
+
+- Windows原票11群の原本とprivate receiptを、実担当・権限・権威source・転送許可確認後に受領し、ファイル単位で再hash・時刻/run/cycle/execution IDを照合する。
+- CMD1020をBLOCKEDから変更する根拠原票・execution証跡は未取得。
+- P210 cutoff不一致を訂正する権威原典は未取得。
+- B1–15 P252、B16–50 P243、商業P249の返却は開始時未着。B51–100元レーンは未読。
+- HQ240・Build233は開始時未着で未読。P252のHQ検証・Build集約本文は今回のcutoff内で未確認。
+- 既存7 jobの全履歴・receipt・settings audit・宛先側照合・独立重複照合・7日安定証跡は権威sourceでread-only確認が必要。
