@@ -5126,3 +5126,37 @@ P255は事業1–15 P272をcutoffに含み、開始後到着したP273は含ま�
 STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。未取得は未取得のまま記録し、未着cutoffを後から遡及して含めていない。
 
 **やりのこしたことは？** 正規tracker/custodian/ACL、実担当者のassignment/claim、公式最新照合日fieldとlatest completed audit eventの原票をread-onlyで取得し本部照合すること。P210訂正原典または同条件の独立時点差記録を取得して処置を確定すること。Build後続集約でP274の本文/path/blob収載を別cutoffで確認すること。
+### 巡回276 — 継続照合（2026-12-04 JST）
+
+開始時の指定URLに対する `git ls-remote --heads` で自部門先端 `509a2855d885c17a3e0bfd84bc8b730ecf1f6a38` を実測し、巡回275完了SHAと一致した。測定したheadsからfetchし、前任3文書、最新HQ/Build文書、関係する最新部門返却を別々のcutoffとして読んだ。
+
+| 文書cutoff | commit | path — blob | 読了範囲・判定 |
+|---|---|---|---|
+| 自部門P275 | `509a2855d885c17a3e0bfd84bc8b730ecf1f6a38` | `codex/returns/commercial-execution.md` — `1af79ebcb8e16a3aba9d768ccf01ec5160906b8c`; `codex/returns/commercial-owner-handoff.md` — `a7574465fda137558b0e60b69febd55c9c051b1a`; `divisions/commercial-execution.md` — `2240b0a45db96f3ea2ac88c1ebe62c9e28ef1151` | 前任の3ファイルを再読。tracker正規所在/custodian/ACL、現assignment/claim、公式照合日field/latest audit原票は未取得。 |
+| HQ P267 | `185f9ea34ab75e0acd594edf65418a59376c4cef` | `codex/returns/hq.md` — `21e0285410dd6dc798c6bf6ac8f3aeeda9adf5d0` | P267記録の主cutoffと後着cutoffを読み分けた。後着節には商業P275の3 path/blobの参照照合が記録される。これはGit返却文書の照合で、tracker原票・正式な照合日を取得した証拠ではない。|
+| Build P258集約 | `625cf227ca53f576c7a99a20984a5df8f0bc20d1` | `codex/returns/build-out/patrol-258.md` — `c0421681b4fce6a0d46195b49f210a011be97f27` | P258 source cutoffは商業P274まで。P275は含まれない。P258本文のcutoff/path/blob記録を読了。|
+| Build P258後着記録 | `c8ccf4d8eaa4ccc5eae842785c1e4c19a53c9011` | `codex/returns/build-out/patrol-258.md` — `491c5eeb3ee32f40ae29346b0a5d00a7614b5623`; `codex/returns/build-out/FINAL-v2.md` — `25f24a148b6324470ff33cc890dd97ad36c1a0be`; `codex/sessions/registry.md` — `016f369048f47c4c8c8819e0fc5bf1d00d8c1c16` | 3 pathの後着記録を読了。P275はP258のsource cutoff外。後着ref記録は集約への本文収載や業務原票取得を意味しない。|
+| 事業16–50 P272 | `e68bfa8795936f28f2742cac748ba4b3db6270e9` | `codex/returns/businesses-16-50.md` — `79901d1359373117e8de463ab136f6db55e430ed` | P272本文・cutoff参照を読了。owner/claim・業務原票等は未取得との記録。|
+| 事業51–100代替P290 | `b66e31d23add80717e43cfdc6a7e76bb9f4b4b6c` | `codex/returns/businesses-51-100-patrol290.md` — `0ef4cd965e10a79ca33833fc7775324687c61faf` | 代替レーンの17行を読了。通常名元レーンや業務原票を代替しない。|
+| CORE P281 | `9e56273725e6f9819ce2b0f527f60b78e67e841a` | `codex/returns/core.md` — `9427cdcf71b419ba160cf15d877d5895c26d3ef6` | P281本文を読了。Windows/CMD1020等の原票未取得、`BLOCKED`維持との記録。|
+
+### 照合結果と未取得
+
+- HQ P267の後着節は商業P275のGit文書を別cutoffで参照する。一方、Build P258の主集約cutoffは商業P274までで、後着記録でもP275はsource cutoff外。よってHQの文書参照とBuildの集約cutoffを混同しない。
+- 追跡表の公式最新照合日、正規tracker登録・custodian/ACL、実担当者の有効assignmentと受諾claim、公式照合日field定義・同scopeのlatest completed audit eventは未取得。今回Google Drive/Sheets等のtracker原票は取得していないため、日付は埋めない。
+- P210 cutoff不一致は訂正commit、差替原典、またはscope/ref/timezone/測定時刻が揃う独立原記録を確認できず、訂正要・未解消のまま。誤記か時点差かは推定しない。
+- 次に必要なread-only原票：tracker registry/schema・ACL（tracker custodian/管理者）、assignmentの有効期間とclaim受諾/失効履歴（owner register管理者）、公式date-field定義と同scope最新完了audit event（監査管理者）。P210は作表者/HQ記録管理者の訂正commitまたは同条件の権威時点記録。照会文は送信していない。
+
+STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。モデル・設定変更なし。未取得を推測で補わず、後着cutoffは主cutoffへ遡及していない。
+
+**やりのこしたことは？** 正規tracker/custodian/ACL、assignment/claim、公式最新照合日field/auditの原票をread-onlyで取得し本部照合すること。P210不一致の原典を取得し処置を確定すること。Build後続集約で商業P275の本文/path/blob収載を確認すること。
+
+
+#### 後着cutoff — CORE P282
+
+再測定でCORE refが開始時P281 `9e56273725e6f9819ce2b0f527f60b78e67e841a`から `1dfeaa524355885aa2b153ff4cac8d5fc50fff5c`へ進んだためfetchし、`codex/returns/core.md` blob `761880009c250028fa8fb5e820bb7d4c20222548`のP282追記を別cutoffで読んだ。Windows原票11群・CMD1020根拠/ACK・P210訂正原典・owner/claim・7 job証跡等を未取得とする記録であり、P281/Build P258 cutoffへ遡及しない。公式trackerの原票や照合日は取得できていない。
+
+
+#### 後着cutoff — 事業51–100代替P291
+
+再測定で事業51–100代替refがP290 `b66e31d23add80717e43cfdc6a7e76bb9f4b4b6c`からP291 `a98069e32a9b47fbdf65710207600ec0cf72aaef`へ進んだためfetchし、`codex/returns/businesses-51-100-patrol291.md` blob `efb6af04d2a64458248415e21112398beeac2e21`を実読した。P291はBuild P258本文・post-cutoff記録と代替P289の収載を文書上記録する。P290はP291の記述上SHA-onlyで、通常名元レーンと業務原票は未取得。商業trackerの証拠ではなく、前記cutoffへ遡及しない。

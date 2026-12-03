@@ -2833,3 +2833,30 @@ P210 cutoff不一致は訂正commit・同条件の独立時点原典がなく未
 STOP・HOLD50維持、判定変更・PASS格上げなし、対外送信なし。
 
 **やりのこしたことは？** 上記の正規原票をread-onlyで取得して本部照合すること、P210不一致を原典で処置すること、Build後続cutoffでP274の本文/path/blob収載を確認すること。
+### 巡回276 — 継続照合（2026-12-04 JST）
+
+開始時の自部門先端 `509a2855d885c17a3e0bfd84bc8b730ecf1f6a38` は巡回275完了SHAと一致。identityは `LPアトリエハマ <lpatorieham@gmail.com>`。前任返却3文書と関係cutoffを本文/path/blobで照合した。
+
+| 対象 | commitと実読path — blob | 結果 |
+|---|---|---|
+| HQ P267 | `185f9ea34ab75e0acd594edf65418a59376c4cef`; `codex/returns/hq.md` — `21e0285410dd6dc798c6bf6ac8f3aeeda9adf5d0` | P267の主cutoffに加え、後着節で商業P275の3文書を参照した記録を確認。Git記録の参照で、tracker原票の取得ではない。 |
+| Build P258 aggregate | `625cf227ca53f576c7a99a20984a5df8f0bc20d1`; `codex/returns/build-out/patrol-258.md` — `c0421681b4fce6a0d46195b49f210a011be97f27` | source cutoffは商業P274まで。P275は集約対象外。 |
+| Build P258後着記録 | `c8ccf4d8eaa4ccc5eae842785c1e4c19a53c9011`; `codex/returns/build-out/patrol-258.md` — `491c5eeb3ee32f40ae29346b0a5d00a7614b5623` | 後着refの記録を読了。source cutoffの更新を示さない。 |
+| 商業P275 | `509a2855d885c17a3e0bfd84bc8b730ecf1f6a38`; execution `1af79ebcb8e16a3aba9d768ccf01ec5160906b8c`、handoff `a7574465fda137558b0e60b69febd55c9c051b1a`、division `2240b0a45db96f3ea2ac88c1ebe62c9e28ef1151` | 前任3文書を再読。正規tracker・custodian/ACL、実assignment/claim、公式日付field/auditは未取得。 |
+| 後着部門本文 | B16 P272 `e68bfa8795936f28f2742cac748ba4b3db6270e9` / `79901d1359373117e8de463ab136f6db55e430ed`; B51代替P290 `b66e31d23add80717e43cfdc6a7e76bb9f4b4b6c` / `0ef4cd965e10a79ca33833fc7775324687c61faf`; CORE P281 `9e56273725e6f9819ce2b0f527f60b78e67e841a` / `9427cdcf71b419ba160cf15d877d5895c26d3ef6` | 本文を別cutoffで読了。B51は代替laneで元laneを代替せず、いずれも商業tracker原票を新たに提示していない。 |
+
+公式最新照合日、正規trackerの登録・custodian/ACL、実担当者の有効assignment/claim、date-field定義/latest completed audit eventは未取得のまま。P210は訂正要・未解消（訂正原典・同条件の時点差記録なし）。照会文は送信していない。
+
+STOP・HOLD50維持、判定変更・PASS格上げなし、対外送信なし。
+
+**やりのこしたことは？** tracker/custodian/ACL・assignment/claim・公式日付/audit原票を取得して本部照合すること、P210不一致の処置を原典で確定すること、Build後続cutoffでP275の本文収載を確認すること。
+
+
+#### 後着cutoff — CORE P282
+
+再測定後にCORE先端が `1dfeaa524355885aa2b153ff4cac8d5fc50fff5c`へ進んだ。fetchして `codex/returns/core.md` blob `761880009c250028fa8fb5e820bb7d4c20222548`のP282追記を実読した。未取得項目を継続するGit記録で、過去のHQ/Build cutoffに遡及しない。商業tracker原票・公式照合日は未取得のまま。
+
+
+#### 後着cutoff — 事業51–100代替P291
+
+事業51–100代替refの後着P291 `a98069e32a9b47fbdf65710207600ec0cf72aaef`、`codex/returns/businesses-51-100-patrol291.md` blob `efb6af04d2a64458248415e21112398beeac2e21`を実読した。P291はBuild P258と代替P289を参照し、P290はSHA-only、元レーン・業務原票は未取得と記す。代替lane情報で商業tracker原票を補うことはできず、既存cutoffに遡及しない。

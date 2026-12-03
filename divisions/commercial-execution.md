@@ -2169,3 +2169,27 @@ CORE P278 `addcf4ca4d7b2bfff23d28915b36e3da8b6dec77` / parent P277、`codex/retu
 STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。モデル・設定変更なし。
 
 **やりのこしたことは？** tracker/custodian/ACL・assignment/claim・公式最新照合日/auditの原票取得と本部照合、P210訂正原典の取得と処置確定、Build後続集約で商業P274の本文/path/blob収載確認。
+### 巡回276 継続照合記録（2026-12-04 JST）
+
+開始時に指定URLで `git ls-remote --heads` を実行し、自部門先端 `509a2855d885c17a3e0bfd84bc8b730ecf1f6a38` が巡回275完了SHAと一致することを確認してfetchした。既読資料は次のとおり。
+
+- 自部門P275: execution blob `1af79ebcb8e16a3aba9d768ccf01ec5160906b8c`、owner-handoff `a7574465fda137558b0e60b69febd55c9c051b1a`、このdivision文書`2240b0a45db96f3ea2ac88c1ebe62c9e28ef1151`（commit `509a2855d885c17a3e0bfd84bc8b730ecf1f6a38`）。3文書を再読した。
+- HQ P267 `185f9ea34ab75e0acd594edf65418a59376c4cef`、`codex/returns/hq.md` blob `21e0285410dd6dc798c6bf6ac8f3aeeda9adf5d0`。主cutoffと後着cutoffを分け、後着節に商業P275の3文書参照があることを確認。これは文書照合であり、tracker業務原票の照合ではない。
+- Build P258 aggregate `625cf227ca53f576c7a99a20984a5df8f0bc20d1`、`codex/returns/build-out/patrol-258.md` blob `c0421681b4fce6a0d46195b49f210a011be97f27`。P258 source cutoffは商業P274まで。P275は未収載。後着tip `c8ccf4d8eaa4ccc5eae842785c1e4c19a53c9011` の同path blob `491c5eeb3ee32f40ae29346b0a5d00a7614b5623`、FINAL-v2 `25f24a148b6324470ff33cc890dd97ad36c1a0be`、registry `016f369048f47c4c8c8819e0fc5bf1d00d8c1c16` の後着記録も読了。これはsource cutoffの更新ではない。
+- 後着部門文書: B16 P272 `e68bfa8795936f28f2742cac748ba4b3db6270e9` / blob `79901d1359373117e8de463ab136f6db55e430ed`; B51代替P290 `b66e31d23add80717e43cfdc6a7e76bb9f4b4b6c` / blob `0ef4cd965e10a79ca33833fc7775324687c61faf`; CORE P281 `9e56273725e6f9819ce2b0f527f60b78e67e841a` / blob `9427cdcf71b419ba160cf15d877d5895c26d3ef6`。Git本文を読了したが、業務原票の取得ではない。
+
+公式最新照合日、正規tracker/custodian/ACL、実担当者assignment/claim、date-field定義とlatest completed audit eventは未取得。P210 cutoff不一致は訂正要・未解消。今回tracker原票を取得せず、日付は補っていない。次に必要なのは管理者/custodianからのread-only registry/schema・ACL、owner register有効期間と受諾履歴、公式date field/latest completed audit event、およびP210訂正commitまたは同条件の時点原記録。照会文は送信していない。
+
+STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。モデル・設定変更なし。
+
+**やりのこしたことは？** tracker/custodian/ACL、assignment/claim、最新照合日/auditの原票取得と本部照合、P210不一致の原典による処置、Build後続集約で商業P275の本文/path/blob収載確認。
+
+
+#### 後着cutoff — CORE P282
+
+作業中にCORE先端の前進を検出し、`1dfeaa524355885aa2b153ff4cac8d5fc50fff5c`から`codex/returns/core.md` blob `761880009c250028fa8fb5e820bb7d4c20222548`のP282追記を実読した。P282は別cutoffであり、開始時のHQ/Build集約へ遡及しない。商業tracker原票・公式照合日は未取得。
+
+
+#### 後着cutoff — 事業51–100代替P291
+
+事業51–100代替refがP290からP291 `a98069e32a9b47fbdf65710207600ec0cf72aaef`へ進んだため、`codex/returns/businesses-51-100-patrol291.md` blob `efb6af04d2a64458248415e21112398beeac2e21`を別cutoffで読んだ。Build P258と代替P289の文書参照、P290はSHA-only、元レーン・業務原票未取得を確認。商業tracker原票の取得にはならない。
