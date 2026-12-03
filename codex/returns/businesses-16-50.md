@@ -6496,14 +6496,14 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品・本番書込み�
 | 実読資料 | commit — path / blob | 読めた範囲 |
 |---|---|---|
 | HQ P249 | `28285cc8fdbb91464601ba2d751b668e539f3fbd` — `codex/returns/hq.md` / `374360363709c3081a8f8ba1d569389428700d79` | P249検証本文を実読。P248完了先端、Build P240と各返却のpath/blob/cutoff、P210、未取得境界を確認。 |
-| Build P241 FINAL-v2 | `efb45cda633536a79392cd2db6a52a8d7cfdcc1c` — `codex/returns/build-out/FINAL-v2.md` / `4dfed1cf706783f369af9ee8a36e2734aa6c6609` | P241集約登録を実読。P240との連続性、参照先・cutoff、P210と未取得状態を確認。 |
-| Build P241 checklist proposal | 同commit — `codex/returns/build-out/checklist-proposal.md` / `46442cd16c824822e10c8f651dfcf37a66002ed7` | 判定据置き・変更0・PASS格上げ0の提案を確認。 |
-| Build P241 jobs dossier | 同commit — `codex/returns/build-out/jobs-dossier.md` / `f581fbf84b77b243006e1917275fff4e236438c7` | 今回のjob観測、receipt等の範囲と留保を確認。 |
-| Build P241 registry | 同commit — `codex/sessions/registry.md` / `06bd72e38e75c81e1561707688d05e2a2a2f5d10` | P241開始ref、実読資料、後着SHA-onlyの区別を確認。 |
-| Build P241 stability ledger | 同commit — `operations/stability-ledger.md` / `27073797fa91d9ee37badedd344bbbeb2d183462` | 日次実測と7日安定認定が追加されていない範囲を確認。 |
+| Build P241 FINAL-v2 | `efb45cda633536a79392cd2db6a52a8d7cfdcc1c` — `codex/returns/build-out/FINAL-v2.md` / `46442cd16c824822e10c8f651dfcf37a66002ed7` | P241集約登録を実読。P240との連続性、参照先・cutoff、P210と未取得状態を確認。 |
+| Build P241 checklist proposal | 同commit — `codex/returns/build-out/checklist-proposal.md` / `f581fbf84b77b243006e1917275fff4e236438c7` | 判定据置き・変更0・PASS格上げ0の提案を確認。 |
+| Build P241 jobs dossier | 同commit — `codex/returns/build-out/jobs-dossier.md` / `06bd72e38e75c81e1561707688d05e2a2a2f5d10` | 今回のjob観測、receipt等の範囲と留保を確認。 |
+| Build P241 registry | 同commit — `codex/sessions/registry.md` / `27073797fa91d9ee37badedd344bbbeb2d183462` | P241開始ref、実読資料、後着SHA-onlyの区別を確認。 |
+| Build P241 stability ledger | 同commit — `operations/stability-ledger.md` / `4dfed1cf706783f369af9ee8a36e2734aa6c6609` | 日次実測と7日安定認定が追加されていない範囲を確認。 |
 | B16 P252 | `e2bad7a446439d6c7403d1be0f3581f978080ece` — `codex/returns/businesses-16-50.md` / `55c0066ea81e31c6c9a5daeb15d54e4c934a603e` | P252本文を実読。既存の未取得状況の継続で、新たな業務原票・実名custodian/claimの取得記載なし。 |
 | HQ P250（作業中の再測定後着・追加実読） | `92ed62f6c76ee85044634ea96e5d8f9c7231c489` — `codex/returns/hq.md` / `34329a37fd1ce6eb572d58ee96f90b19ccb2a1a2` | P250検証節。HQ P249完了確認、Build P241、B16 P252を含む当時のcutoffと後着記録を確認。 |
-| Build P242（作業中の再測定後着・追加実読） | `eb15aa1cdd30b85ddcd0ee26cdaa67494278bab5` — FINAL-v2 / `34329a37fd1ce6eb572d58ee96f90b19ccb2a1a2`; checklist proposal / `9f878072e59e01453cee1bc9dd9038ef9a57b7b3`; jobs dossier / `ce9839ea9db3d6f2b5eba9bea412a2a906957fa1`; registry / `c2b90ebaf55401fa1118e45d6f145a17881bb312`; stability ledger / `b8245360fd59cf2ae6282b3cb2e43e6550ab0dfa` | P242のcutoff・P252の収載、提案判定、job/stability観測境界を各本文で確認。 |
+| Build P242（作業中の再測定後着・追加実読） | `eb15aa1cdd30b85ddcd0ee26cdaa67494278bab5` — FINAL-v2 / `9f878072e59e01453cee1bc9dd9038ef9a57b7b3`; checklist proposal / `ce9839ea9db3d6f2b5eba9bea412a2a906957fa1`; jobs dossier / `c2b90ebaf55401fa1118e45d6f145a17881bb312`; registry / `b8245360fd59cf2ae6282b3cb2e43e6550ab0dfa`; stability ledger / `adbbce165fea5e38bf32796c189e6dd1d87fa429` | P242のcutoff・P252の収載、提案判定、job/stability観測境界を各本文で確認。 |
 
 ### HQ検証・Build集約のcutoff
 
@@ -6535,3 +6535,53 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品・本番書込み�
 - P210訂正原典、clarify項目4の訂正根拠/private branch inventory、B04/B06・checklist 05/06/08・NEXT_ACTIONS #5/#6の原典を取得する。
 - P253を含む次回の部門返却がHQ検証・Build集約に収載されるか、cutoffごとに確認する。
 - 既存jobのID別全履歴、delivery receipt、settings audit、宛先側独立重複照合および7日安定証跡を取得する。
+
+## 巡回254 — HQ・Build最新cutoffと原票未取得項目の継続点検（2026-12-04 JST）
+
+### 開始時実測・fetch
+
+開始時`git ls-remote origin`のB16先端はP253 `ed0a8bde18fe19bf60c166d4ca532fa4ab6cfdea`、HQはP250 `92ed62f6c76ee85044634ea96e5d8f9c7231c489`、BuildはP242 `eb15aa1cdd30b85ddcd0ee26cdaa67494278bab5`、featは`7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。この測定値から関係refをfetchした。B16 P253は前回報告SHAと一致。HQ/Build refsはfetch後も同一先端であり、さらに新しいHQ/Build本文は開始時点で確認されなかった。
+
+他の開始時測定ref：B1–15 `c290bba5c4864b1e878138af58852f15b1032462`、B51–100代替 `f97bf9352c3ff1647e457f3615b3a2a70580292d`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、商業 `8815ea110ed060802dbda24f832bb7fe96e3f32f`、CORE `694122145fb04126e7e55dee640c60c09ad4bf66`。この測定だけをもって各本文を読了したとはしない。
+
+### 最新HQ・Build本文の実読範囲
+
+| 実読資料 | commit — path / blob | 読めた範囲 |
+|---|---|---|
+| HQ P250 | `92ed62f6c76ee85044634ea96e5d8f9c7231c489` — `codex/returns/hq.md` / `34329a37fd1ce6eb572d58ee96f90b19ccb2a1a2` | P250節全文を実読。HQ P249完了照合、Build P241 cutoff、部門返却のpath/blob・cutoffと未取得境界を確認。B16 P252を収載し、P253を収載した記載はない。 |
+| Build P242 FINAL-v2 | `eb15aa1cdd30b85ddcd0ee26cdaa67494278bab5` — `codex/returns/build-out/FINAL-v2.md` / `9f878072e59e01453cee1bc9dd9038ef9a57b7b3` | P242節を実読。開始cutoffと各部門文書の参照、P210不一致・未取得、B16 P252収載を確認。 |
+| Build P242 checklist proposal | 同commit — `codex/returns/build-out/checklist-proposal.md` / `ce9839ea9db3d6f2b5eba9bea412a2a906957fa1` | 提案の据置き・判定変更0・PASS格上げ0を確認。 |
+| Build P242 jobs dossier | 同commit — `codex/returns/build-out/jobs-dossier.md` / `c2b90ebaf55401fa1118e45d6f145a17881bb312` | 管理画面・run history・receipt・宛先結果の観測範囲と未観測を確認。 |
+| Build P242 registry | 同commit — `codex/sessions/registry.md` / `b8245360fd59cf2ae6282b3cb2e43e6550ab0dfa` | 取得先端、資料登録とcutoffの範囲を確認。 |
+| Build P242 stability ledger | 同commit — `operations/stability-ledger.md` / `adbbce165fea5e38bf32796c189e6dd1d87fa429` | 新しい日次job観測・7日安定認定の有無を確認。 |
+| B16 P253 | `ed0a8bde18fe19bf60c166d4ca532fa4ab6cfdea` — `codex/returns/businesses-16-50.md` / `ddc521b311072807c465152bcd112359a8715123` | 巡回253節を含む返却を実読。HQ250/Build242のcutoff後の返却で、業務原票・現行owner/claimの新規取得記録はない。 |
+
+### cutoffと前回記録のblob対応訂正
+
+HQ P250本文はB16 P252 `e2bad7a446439d6c7403d1be0f3581f978080ece`（返却path blob `55c0066ea81e31c6c9a5daeb15d54e4c934a603e`）をcutoff対象に記載している。Build P242 FINAL-v2とregistryもP252をcutoffに含める。今回のB16 P253は両cutoffより後であり、HQ検証済み・Build集約済みとは扱わない。これらはGit文書・参照先の確認であり、業務原票、owner/claim、実施やreceiptの独立証明ではない。
+
+本節追記時のcommit:pathからblobを再計算したところ、直前の巡回253節でBuild P241/P242各5ファイルのblob SHAをpathに誤対応させていた。上記巡回253表を実際のcommit:path対応に訂正した。Build P241の正しい順はFINAL-v2 `46442cd16c824822e10c8f651dfcf37a66002ed7`、checklist `f581fbf84b77b243006e1917275fff4e236438c7`、jobs `06bd72e38e75c81e1561707688d05e2a2a2f5d10`、registry `27073797fa91d9ee37badedd344bbbeb2d183462`、stability `4dfed1cf706783f369af9ee8a36e2734aa6c6609`。Build P242の正しい順は本節の表に記載した5件。commit SHA、文書本文、cutoffの結論は変更なく、blob/path対応だけを修正した。
+
+P210 cutoff不一致は訂正原典未取得・未解消のまま。Build P242の提案でも判定変更・PASS格上げはない。本巡回でチェックリスト判定、本番シート、ジョブ、モデル、設定を変更していない。STOP・HOLD50維持。対外送信・応募・投稿・納品・本番書込みなし。顧客の非公開情報は追記していない。
+
+### 未取得項目、必要原票と取得経路
+
+今回のGit読了では業務原票を取得していない。35事業全件（B16–B50）について、現行key/row、原票確認日、receipt、実名custodian・owner/claimを確定できる一次資料は未取得。以下は必要な原票・持ち主の役割・読み取り専用取得経路であり、役割名をnamed ownerと読み替えない。
+
+| 事業/項目 | 必要な原票・最低照合項目 | 持ち主の役割・取得経路 | 今回の状態 |
+|---|---|---|---|
+| B20 | 本番sheetのcurrent row/key、writer identity・権限、append event、監査log、receipt、実行時刻 | 本番sheet custodianとwriter/API監査管理者から、承認済みread-only監査export。row/keyをwriter event・receiptと同一IDで照合 | 未取得。匿名QA v76は本番writerの証拠ではない。 |
+| B35・B44 | current row/key、受付request/response、I/O field、receipt ID・時刻、owner/claim register | 各受付system custodian、receipt管理者、owner register管理者が保有する原票をread-onlyで取得し、同じbusiness keyと時刻で相互照合 | 未取得。受付の入出力・claimを確認していない。 |
+| B41・B45 | current row/key、状態を決めた決裁/決定原票、通知本文の記録と送達receipt、移管元/先の引渡し・受領記録、claim履歴 | decision-record custodian、通知receipt保管者、移管元・移管先のrecord custodianからread-only export。決定ID/keyで通知・移管と照合 | 未取得。終了/脱落/継続の区別は未判定。 |
+| 残る30件（B16–19、B21–34、B36–40、B42–43、B46–50） | 各事業のcanonical current row/key、進捗・確認日・次action、原票ID/blob、receipt、owner/claimの有効期間 | 各canonical business-record custodianとowner register管理者のread-only export。各事業key、確認日時、source ID、claim effective dateを突合 | 全件未取得。Git返却は原票・実名claimを代替しない。 |
+| P210 cutoff表 | 不一致箇所を訂正する権威あるcommitまたは監査原典。必要欄: 対象scope、各branch/ref、path/blob、取得時刻、作成者/承認者 | FINAL-v2表作成者またはHQ記録管理者から訂正commit、変更履歴または署名付きcutoff記録をread-only取得 | 訂正原典未取得・未解消。 |
+| clarify項目4 / private branch inventory | 訂正判断の根拠原文、対象refとbranch一覧の完全性がわかるinventory/export | clarify記録の管理者とGit組織管理者から、対象範囲・測定時刻・branch refsを含むread-only記録 | 未取得。 |
+| B04・B06 / checklist 05・06・08 / NEXT_ACTIONS #5・#6 | 各判定に紐づく現行業務原票、適用定義、確認者・日時、receiptまたは変更履歴 | 各項目のcanonical record custodian、判定記録管理者から出典ID/pathと履歴付きのread-only原票 | 未取得。判定変更なし。 |
+| 既存job証跡 | 既存IDごとのstatus/schedule、全run history、delivery receipt、settings audit、宛先event、同一business/idempotency key重複照合、7日分の連続記録 | 既存job管理者と宛先system custodianから各IDのread-only export。変更・手動実行・再送はしない | 今回job画面/APIは未観測。全履歴/receipt/宛先照合/7日安定は未取得・未認定。 |
+
+### やりのこしたこと
+
+- 上記35事業の現行原票とnamed owner/claimを正規custodianから取得し、同一keyで照合する。特別5件の指定業務証跡とB41/B45状態判定は未取得。
+- P210訂正原典、clarify項目4の訂正根拠とprivate branch inventory、B04/B06、checklist 05/06/08、NEXT_ACTIONS #5/#6の一次資料を取得する。
+- 既存jobのID別履歴、receipt、settings audit、宛先側重複照合と7日安定記録を、変更を伴わないread-only経路で取得する。
+- B16 P253が後続HQ検証・Build集約の各cutoffに含まれるか、次回refを実測して確認する。
