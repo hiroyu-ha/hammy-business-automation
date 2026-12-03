@@ -3128,3 +3128,5 @@ post-read `ls-remote` SHA-only refs: HQ `4086f8b2467bcd59b2e669a9c2d8be1531eeb78
 | CORE P276 | `f93ac6fa049d75454fa88fc51afd4dd2f064a30c` | `codex/returns/core.md` — `5104e4ce86ae97b539597095e5d6ad067cbbac22` | 本文読了。Windows原票11群/CMD1020 ACK未取得、BLOCKED。 |
 
 実読後のSHA-only先端：事業51–100代替 `ac897581b6af56a89e3c73043e9149974822971e`、事業1–15 `ba39a9b65f81b8ae47b23aed2e25dbc16a93f907`、商業 `43b6f7cf0065ade662ad2bb55f47fef367a91ae1`、CORE `2a540d535511e3c5e7ea939611c5728be71ac1e1`。未fetch・未読・未検証・本cutoff外。巡回番号・内容・完了状態は付けない。
+
+P254 push後の再測定で事業16–50が`bd262b3a7ff4b8cc2c0a36a6b714562e8e2e52d9`へ前進。SHA-only、未fetch・未読・未検証、今回cutoff外。

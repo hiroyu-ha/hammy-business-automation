@@ -42,3 +42,7 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。job変更�
 - 商業trackerの正規所在/custodian/ACL、公式date fieldとlatest completed audit event（tracker registry/workflow/audit管理者）。
 - 7日連続の安定記録。今回はjob実測をしていないため安定日数は加算しない。
 - 読了後に前進した事業51–100代替tip `ac897581b6af56a89e3c73043e9149974822971e`の本文/path/blob（次cutoff）。
+
+## push後のref再測定
+
+Build P254のpush後`git ls-remote`で事業16–50が読了時の`993a6c2371ce357eee3135f1cd6776ec834c1cea`から`bd262b3a7ff4b8cc2c0a36a6b714562e8e2e52d9`へ前進した。SHA-onlyで未fetch・未読・未検証、巡回番号/内容/完了状態は付けず、今回cutoff外とする。その他対象の再測定先端はpush前の記録と同じ。
