@@ -3380,3 +3380,65 @@ CMD1020 `BLOCKED`維持。STOP/HOLD50維持。判定変更・PASS格上げなし
 - CMD1020の原本・全ACK・全保存先検索と解除判断根拠（`BLOCKED`維持）。
 - job全履歴、runごとのreceipt、settings audit、宛先側受領/適用/拒否ログ、独立重複照合、7日連続安定の独立証跡。
 - HQ202はCORE P210までの文書検証、構築204はCORE P210までの文書集約。今回のCORE P212本文はどちらにも未収載。HQ202に到着していない後続検証・構築205以降は次回cutoffで確認する。
+
+## 巡回213 — HQ202・構築204実読反映、後続未着区分、受入照合継続（2026-12-03 JST）
+
+### 開始時先端・fetch
+
+開始時に`git ls-remote --heads origin`で全headを測定し、その後`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`を実行した。fetch成功。開始時実測:
+
+| branch | SHA |
+|---|---|
+| `codex/build-out` | `2f45aae92df05550c5bc45033b8130f2e975c3a1` |
+| `codex/businesses-1-15-return` | `88e1421a51d80ebbf12642fd0f5f4a6f4d742a9b` |
+| `codex/businesses-16-50-return` | `2c206c449bfb08fc1dfaf232c920c1ce3317afab` |
+| `codex/businesses-51-100-return` | `dce299512e2123d7c4f4984e27a35a41f6e1b505` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `codex/commercial-return` | `5c72597e7c8d1bd5c1b2dec027af067db73c711b` |
+| `codex/core-return` | `0b15d0a629801e0e0d724c8f08a04257aa353bcd` |
+| `codex/hq-return` | `74e442a7dc7599c525a1793ebf63d89bab283855` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+
+Git identityを作業開始時に`LPアトリエハマ <lpatorieham@gmail.com>`へ設定した。最初のcommit前に`git log`で直近commit authorを確認し、同一identityだった。
+
+### HQ202本文確認
+
+`codex/hq-return@74e442a7dc7599c525a1793ebf63d89bab283855`（commit subject `Record patrol 202 independent verification`）の`codex/returns/hq.md` blob `e9dc0710e82dab0b66c32b72a6bbe4d74d81fc3e`の巡回202節全文を実読した。HQ202節のcutoff表は、構築P203 `1c00052f…`、B1–15 P207 `24f6aef…`、B16–50 P207 `dcf3cb0…`、B51–100 P208 `dce2995…`、商業P209 `03b5722…`、CORE P210 `9a6f01c…`を記録する。今回のCORE P212はcutoff後で、HQ202検証済みではない。HQ202の検証は返却/Git path/blobの文書照合であり、Windows原票や業務owner/claim、job receipt、宛先側の独立原票を取得したものではない。
+
+### 構築204全資料の実読
+
+`codex/build-out@2f45aae92df05550c5bc45033b8130f2e975c3a1`（subject `Aggregate patrol 204 source returns`、parent `1c00052f4b7b4a13c1c27d6f57ae9f27e3a86714`）のP204差分と集約本文、補助4資料を実読した。
+
+| path | blob SHA | 読了範囲 |
+|---|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `456769ce95335cb825ab2fe80bcb02d6f86725ab` | P204節、cutoff表、P203先端のcommit対応照合、部門別参照と未取得範囲。|
+| `codex/returns/build-out/checklist-proposal.md` | `3c09c3988721b09c7f4f0f88b5a73fb2d7e97945` | 基準本体との同期。02/19 PASS、他18項目維持、判定変更なし。|
+| `codex/returns/build-out/jobs-dossier.md` | `206a2dad09fec0e044354e6861c8854cb8b88bb3` | P204節の過去read-only metadata報告。1 runがin_progressだった記録を含むが、本巡回のライブ状態ではない。delivery unknown、receipt/settings audit/宛先照合未取得。|
+| `codex/sessions/registry.md` | `7ecb23d8043767fad2ed2506372bc35509fc1c2d` | P204開始cutoff、P203との関係、読了後ref区分。|
+| `operations/stability-ledger.md` | `38167589b1acec8acb49bfc53371261a88ef93b0` | 14:11–14:14 JST頃の単日read-only peek記録。7日安定の証明ではない。|
+
+P204の集約cutoffはB1–15 P207、B16–50 P208、B51–100 P208、商業P209、CORE P210であり、CORE P212は未収載。P204はHQ202到着前のcutoffで、FINAL内のHQ参照はHQ201 `ef5c236…`であるため、HQ202検証と混同しない。
+
+P204本文は、先行する`1c00052f…`についてparent=`e02a60fb…`、subject `Aggregate patrol 203 source returns`、5ファイルの差分を突合してP203集約commitと確認したと記録する。今回もGit commit metadataと変更ファイルを確認できたため、14:18時点では未確認だった「Git上のcommitとP203集約の対応」は後着P204で確認済みに更新する。ただし入力業務原票の真正性・集約の完全性・実機上の完了を独立確認したものではなく、それらは引き続き未検証。
+
+### HQ203・構築205の後着分
+
+開始時の実測先端はHQ202 `74e442a…`、構築204 `2f45aae…`であり、その時点ではHQ203・構築205は未着・未読だった。作業中の後続`git ls-remote`でHQ `9e1d2efeaf6219058c7009c0bd8e7f3fdf6ca7c0`とbuild-out `41e098d69fdc1c60be4af7020da104b20dce9903`を観測し、明示refspecで追加fetchして本文/差分を読んだ。
+
+HQ203はcommit subject `Record patrol 203 independent verification`。`codex/returns/hq.md` blob `78b5ccb1d2eb9f402d80d85f9b0ec595ce997668`の巡回203節を実読した。同節の開始cutoffはHQ202 `74e442a…`、構築204 `2f45aae…`、商業P211 `5c72597…`、CORE P212 `0b15d0a…`ほかを含む。HQ203はCORE P212までの文書cutoffであり、本巡回のCORE P213は後続で未検証。HQの文書照合は個別業務原票・Windows原票・recipient receiptの独立証明ではない。
+
+build-outの後着commit `41e098d…`のsubjectは`Record post-cutoff patrol 205 refs`で、parentは構築204 `2f45aae…`。差分は`codex/returns/build-out/FINAL-v2.md` blob `9d0e652c210b5206f4773311ec7b71f3d946ae86`と`codex/sessions/registry.md` blob `61fd1e17a5b1085e03d4bb9a52c2eab5ac9222de`の後着ref注記のみ。ref noteはP204 cutoff後のHQ203・B1・B16等をSHA-onlyで列挙するが、P205の新たな5部門cutoff/path/blobを持つ全体集約節は追加されていない。よって「P205の後着ref注記を実読」と「P205集約本文の到着・実読」は区別し、後者は未着・未確認として扱う。CORE P213の収載も確認できない。
+
+### Windows原票11群受入照合の継続
+
+今回読んだHQ202・構築204のGit文書には、新しいWindows実機原票bytes、群別manifest/hash、取得/受領UTC、run/cycle、execution ID、custodian/ACL/private受領承認の独立原証跡はない。Windows原票11群はすべて未取得。受領時は承認済みprivate経路・権限を確認し、保全した原本bytesからSHA-256とsizeを再計算してmanifestと照合する。取得/受領時刻、run/cycle、execution ID、source/revision/effective time、snapshot/mappingを権威sourceと一件ずつ照合する。欠落・不一致・照合不能は未検証で保留し、判定変更しない。個人情報・認証情報・顧客非公開情報・原bytesは公開repoに入れない。
+
+CMD1020 `BLOCKED`維持。STOP/HOLD50維持。判定変更・PASS格上げなし。既存キュープレビューに触れていない。job変更・新設・再有効化・実行・再送なし。対外送信・照会文送信・応募・投稿・納品なし。
+
+### やりのこしたことは？
+
+- Windows原票11群の実原本、custodian/権限/private受領承認、manifest/hash、取得・受領UTC、run/cycle、execution ID、権威source照合の証跡。
+- CMD1020の原本・全ACK・全保存先検索と解除判断根拠（`BLOCKED`維持）。
+- job全履歴・receipt・settings audit・宛先側受領/適用/拒否ログ、独立重複照合、7日連続安定の独立証跡。
+- HQ203は開始時未着だったが後着ref `9e1d2efeaf6219058c7009c0bd8e7f3fdf6ca7c0`をfetch・実読済み。構築205として到着した`41e098d…`は後着ref注記であり、P205全体集約は未着・未確認。CORE巡回213はHQ203/構築204 cutoff後。終了時測定では事業51–100も`5a7204fd896f6d1dfcc61def625ca30f3d0ca87f`へ進んでいたが、開始cutoff後のSHA-only観測で本文未読・今回の対象外。
