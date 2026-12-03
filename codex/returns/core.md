@@ -8612,7 +8612,7 @@ STOP・HOLD50維持。CMD1020 `BLOCKED`維持。判定変更0・PASS格上げ0�
 
 ### 開始時ref・fetch
 
-最初の`git ls-remote`はHTTPS認証で失敗し、出力は `fatal: could not read Username for 'https://github.com': No such device or address`。その後、同じシェルで再測定した`git ls-remote origin 'refs/heads/codex/*'`は成功し、その値から`git fetch origin '+refs/heads/codex/*:refs/remotes/origin/codex/*'`を実行した。fetchは成功。作業開始時CORE先端は依頼のP295 `73ebe8fa2560e3004c712ed9ad0dc064136f6264`、親P294 `fd7807fbedbfde0873a1bbe5f5ccab58c0f0503c`と一致。fetch後の作業treeはclean、`git log -1`はauthor/committerとも `LPアトリエハマ <lpatorieham@gmail.com>`。この実行ではローカルGitの認証接続が復旧したため、GitHub API書込みは使用していない。
+最初の`git ls-remote`はHTTPS認証で失敗し、出力は `fatal: could not read Username for 'https://github.com': No such device or address`。環境再起動後に再実行した`git ls-remote origin 'refs/heads/codex/*'`は成功し、その値から`git fetch origin '+refs/heads/codex/*:refs/remotes/origin/codex/*'`を実行した。fetchは成功。作業開始時CORE先端は依頼のP295 `73ebe8fa2560e3004c712ed9ad0dc064136f6264`、親P294 `fd7807fbedbfde0873a1bbe5f5ccab58c0f0503c`と一致。fetch後の作業treeはclean、`git log -1`はauthor/committerとも `LPアトリエハマ <lpatorieham@gmail.com>`。この実行ではローカルGitの認証接続が復旧したため、GitHub API書込みは使用していない。
 
 開始時に実測したref：
 
