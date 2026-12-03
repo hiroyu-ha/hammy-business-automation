@@ -3062,8 +3062,28 @@ P210本文開始cutoff欄（B1/B16 P214、B51代替・商業・CORE P216）と�
 | B51代替P306 | `codex/returns/businesses-51-100-patrol306.md` — `c78bd63b44b6734be2b5e24da62d32ef6e9d2930` | 代替laneの後続記録。通常名元laneおよび業務原票の確認にはならない。|
 | CORE P294 | `codex/returns/core.md` — `fea121563e79023f1dd560217b249a50e4646086` | P293後の別cutoffとして実読。業務原票の新規取得を示すものではない。|
 
-訂正：巡回286記録にあった「Build P267のcutoffにB16 P280は未収載／後着」という記載は誤り。Build P267の本文表がP280のcommit・parent・path・blobを直接示すため、P267で収載確認済みと訂正した。一方、Build P266のB1 P280行に残るP279参照値の不一致、HQ P266/P267差、B16 P276/Build P262差、P210 cutoff差は別問題で、権威原典は未取得・未解消。B1 P283とB16 P282で指摘されたBuild P267対商業P286の説明差も、P286の記述を訂正したが、作成元訂正commitは未取得。
+訂正：巡回286記録にあった「Build P267のcutoffにB16 P280は未収載／後着」という記載は誤り。Build P267の本文表がP280のcommit・parent・path・blobを直接示すため、P267で収載確認済みと訂正した。一方、Build P266のB1 P280行は実ref/path/blobと一致し、当該差は巡回288で解消。HQ P266/P267の時点説明差、B16 P276/Build P262差、P210 cutoff差は別問題で、権威原典が未取得・未解消。B1 P283とB16 P282で指摘されたBuild P267対商業P286の説明差も、P286の記述を訂正したが、作成元訂正commitは未取得。
 
 Read-onlyで再確認したダッシュボードの範囲は列見出し・権限メタデータまで。確認できた日付列は汎用「最終更新」等で、公式照合日fieldの定義や最新completed audit eventは見つからない。見える権限情報だけでは正規custodian/ACLも確定できない。シート内案件行や識別子は返却に記録していない。最新照合日は未取得のまま。B51通常名元lane、tracker正規登録、assignment/claim、個別業務原票と本部照合も未完。照会文は送信していない。STOP・HOLD50維持、判定変更・PASS格上げなし、対外送信なし。
 
 **やりのこしたことは？** 正規tracker/custodian/ACL・assignment/claim・公式照合日field/auditの原票取得と本部照合、P210/HQ/B16/Build P266の参照差とP286説明差の作成元原典、B51通常lane・業務原票、HQ P274の到着後実読。
+
+
+### 巡回288 — HQ P274・Build P268・tracker照合
+
+開始時`git ls-remote`で商業先端`665970517a723f22231da3c72e4c4d0e2cacf909`を再測定し、巡回287完了SHAと一致。開始cutoffの先端はHQ P274 `aa71947aa22c7d0c6608868091cdf8b2641f0e9e`、Build P268 `7691feea87e25bac397dc67930d18ac7bd16e710`、B1 P284 `5c82f172fc872b2db251aee896b7de8487b08bf3`、B16 P283 `beb05a98e91295fba3a4523b88963a1a6eb3fb09`、B51代替P309 `a2227b6bd013a68bd8d6bb0dd852bd9e23cfdc7f`、CORE P295 `73ebe8fa2560e3004c712ed9ad0dc064136f6264`。これらからfetchし、参照文書を別cutoffとして確認した。
+
+| cutoff | 実読path — blob | 商業関連の確認範囲 |
+|---|---|---|
+| HQ P274 | `codex/returns/hq.md` — `4ae4477e07e3435daedaf5dbd329fac81fa5af2d` | Build P266のB1 P280行およびBuild P267のB16 P280行について、実ref/path/blob一致を確認した旨を記録。P210原典、B16 P276/Build P262作成元差、Build P267/商業P286 cutoff説明差などは未解消。HQ返却は業務原票の独立照合ではない。|
+| Build P268 | `codex/returns/build-out/patrol-268.md` — `ade69a90a38e37b882f8f10e3211f0d9fdf65efd`; `FINAL-v2.md` — `76cd696523aab34e2960c8fc5cb5dcb01ce26e22` | P268集約とFinal-v2該当箇所を実読。P267 cutoff表・P286文書間の差を未解消として管理し、trackerの正規所在・custodian/ACL・公式照合日field/audit・assignment/claimの原票取得を要求。Build P268自身のcutoffとHQ P274後着は同一視しない。|
+| B1 P284 | `codex/returns/businesses-1-15.md` — `7a05823dc56acc006ec3047a651a9c25ec74b1c5` | P284追記でHQ P274のP283 parent表記不一致を指摘。P283のSHA/path/blob一致とparent関係を分ける。業務原票・owner/claimの新規取得根拠ではない。|
+| B16 P283 | `codex/returns/businesses-16-50.md` — `9c148190d52040df60518765c9313310521f4621` | 商業P286とBuild P267の記載差を残件とし、B16 P276/Build P262の作成元訂正は未取得。|
+| B51代替P309 | `codex/returns/businesses-51-100-patrol309.md` — `502abed0981c3517cc97b36ebb43d8ac257148fd` | 代替lane文書。事業原票・current owner/claim・通常名元laneの確認ではない。|
+| CORE P295 | `codex/returns/core.md` — `2b1425a08e0f45d41c29a39a804aa97686fe767a` | P295後着を別cutoffとして確認。Windows原票等の新しい証跡を得た扱いにはしない。|
+
+**参照差の訂正。** Build P266の実表にあるB1 P280行はcommit `a88158890e7bfa2618c6340a801320177b7912c6`、parent `47fec2d83db1f3c3376444d7eef25efbb5b81075`、path `codex/returns/businesses-1-15.md`、blob `a7983c30e0972de9182fe9b459082c9cbfaf5f43`を示し、B1 P280の実ref/treeと一致する。HQ P274も一致を確認しており、これを「Build P266のB1 P280参照不一致」とした巡回286以前の記載は誤りとして訂正し、このGit文書参照差は解消。これは業務原票の独立確認ではない。Build P267表にB16 P280が収載されている点も確認済み。一方、Commercial P286は「Build P267 cutoffにB16 P280は含まれず後着」と記しており、Build P267の表およびHQ P274/B1 P284/B16 P283の説明と矛盾する。本文上の訂正は行ったが、cutoff時刻の作成元・同期原典は未取得で、この時点説明差は未解消。
+
+Read-onlyで確認できた追跡表候補の列見出しは汎用「最終更新」等で、公式照合日fieldの定義は確認できなかった。表示された権限情報だけでは正規custodian/完全なACLを確定できず、latest completed audit event・実assignment/accepted claimの原票も未取得。公式最新照合日は未取得のまま。行データ・顧客情報・個人情報・識別子は公開返却へ記録していない。P210 cutoff差、HQ P266/P267の独立時点原典、B16 P276/Build P262作成元差、B51通常名元laneと各業務原票も引き続き未取得。照会文は送信していない。STOP・HOLD50維持、判定変更・PASS格上げなし、対外送信なし。
+
+**やりのこしたことは？** 正規tracker/custodian/ACL・assignment/claim・公式照合日field/latest audit原票の取得と本部照合、P210およびHQ/B16の権威作成元記録、Build P267対Commercial P286 cutoff説明差とHQ P274/B1 P284のP283 parent表記差の同期原典、B51通常名元laneと業務原票の確認。
