@@ -6812,7 +6812,7 @@ STOP・HOLD50維持。判定変更0件、PASS格上げ0件。対外送信・応�
 - P210訂正原典、B1–15/B16–50/B51–100各残件の権威原票と現行owner/claimを各管理者からread-onlyで取得・照合する。
 - B51–100元レーンの正規ref/本文、CORE Windows原票11群/CMD1020 issuer ACK、商業trackerと最新照合日を確認する。
 - 既存7 jobのreceipt/settings audit/宛先重複照合および7日安定記録を取得する。
-- 今回後着のB16 P259、代替P274、CORE P267と今回の部門P264/P258/P273/P263/P266の本文/path/blobを、次回HQ検証・Build集約が収載するか確認する。Build P248は到着後に別cutoffで実読する。
+- Build P248・商業P264は後着別cutoffとして実読済み。B16 P259、代替P274、CORE P267および商業P264を、後続HQ検証・Build集約が収載するか確認する。
 
 ### 追加後着cutoff：Build P248・商業P264
 
