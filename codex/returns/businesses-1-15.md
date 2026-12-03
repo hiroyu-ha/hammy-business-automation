@@ -6827,3 +6827,52 @@ P236本文はP243/HQ文書とBuild235のcutoffをそれぞれ扱い、B1 P254を
 - P210: cutoff表の訂正commitまたは独立した時刻/scope付き権威原典。
 
 取得先は従前記録の役割別read-only経路に限定する。個人名・所在・claimは原票に基づくまで推測しない。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし、job/model/設定変更なし。
+
+## 巡回256 — HQ245・Build237の実読とcutoff照合
+
+### 開始時の先端・取得
+
+開始時に`git ls-remote origin`を実行し、続けて同じrefをfetchした。自部門先端`caf325c33c702d0e1bf4d4e8ec526ab70cd3a997`はローカルHEADと一致。関係refはHQ `8fee2f1fece30e09ffdd13a961f7260320afb833`、Build `d76b8153e739554169ca007d436b9ec8a52fdd00`、事業16–50 `3e42889bfdadb412cddd313617bd032bb3423534`、事業51–100 `a20705de713b071c456f2716ad66aa88c5a4c38d`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、商業 `e65bf25b5a14da60a38eb538c4427d3619e27f01`、CORE `3d68dcf3f0781ae8d74e861233085d62fb5992c6`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。fetchは成功した。開始時に指定されたHQ245は実行中との情報だったが、実測HQ先端の祖先に検証commitが存在したため、Git上の到着・本文を確認した。別画面の完了表示を確認した意味ではない。
+
+開始時自部門HEAD `caf325c33c702d0e1bf4d4e8ec526ab70cd3a997`の親はP254 `c62c3b3cb8e61b747635a29a70ce269b1a00d246`。subjectは`Correct patrol 254 HQ history and record patrol 255`。作者・committerはともに`LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### HQ245検証
+
+HQ245検証commitは`20935dd141b58e6ffe6a5f3d096a68faf39efcb8`（parent HQ244 `5e7e269b82c4c2ab517b39858b99e4e6db099ef2`、subject `Record patrol 245 independent verification`）。`codex/returns/hq.md`の当該commit時blobは`de9e53a5f8e1bdba070d3f5668f5d0dd0a5c1043`で、巡回245節を実読した。現在のHQ先端`8fee2f1fece30e09ffdd13a961f7260320afb833`はHQ245検証commitの子で、subjectは`Record post-push build ref for patrol 245`。
+
+HQ245の検証対象は自部門P254 `c62c3b3cb8e61b747635a29a70ce269b1a00d246`。HQ245本文は、P254中のP243履歴説明を誤りとして扱い、P243検証commit`3bf2df9893c25781bae9a80013d1b7665585629b`がHQ P243の実在commitであることを記録している。HQ245のcutoffはP255より前であるため、今回参照できたP255訂正はHQ245の検証対象・検証結果に含まれない。従って、HQ245はP243履歴の存在とP254記述の誤りを裏付けるが、P255の訂正文自体を検証した証拠ではない。
+
+### Build237集約とcutoff
+
+Build237 commit `d76b8153e739554169ca007d436b9ec8a52fdd00`（parent Build236 `402344be96b05b669d41a213749b10d052ec8c32`、subject `Aggregate patrol 237 HQ and department returns`）の集約節`codex/returns/build-out/FINAL-v2.md` blob `14b852cd5b9822536d9d6e33dcd3c55d76e9212b`を実読した。更新5文書のpath/blobは次のとおり。
+
+| path | blob SHA |
+|---|---|
+| `codex/returns/build-out/FINAL-v2.md` | `14b852cd5b9822536d9d6e33dcd3c55d76e9212b` |
+| `codex/returns/build-out/checklist-proposal.md` | `ae8e4f57bf64e901ebd6eee461a9d25002bb207a` |
+| `codex/returns/build-out/jobs-dossier.md` | `b3cd834c3bb46ac181c14bbe28adb1f45d3c6060` |
+| `codex/sessions/registry.md` | `74204df520c9054cb803649cc294837a6ced4254` |
+| `operations/stability-ledger.md` | `392c0593e754db0acb41d607ae99caf72b1b2eb6` |
+
+Build237のFINAL-v2はHQ P244、事業1–15 P254 `c62c3b3cb8e61b747635a29a70ce269b1a00d246`をcutoffとして記録し、P243履歴に関するP254の不一致と未取得事項を引き継いでいる。自部門P255 `caf325c33c702d0e1bf4d4e8ec526ab70cd3a997`はP254の子でありBuild237のcutoff後。Build237へのP255収載・検証済みとは扱わない。Buildのchecklist提案は判定据置・変更0・PASS格上げ0。jobs dossier/stability ledgerは今回の新しいjob管理画面観測、receipt、宛先側照合を示すものではない。
+
+### P243履歴訂正とP210処置
+
+P254にあった「P243検証は開始時ref履歴に見当たらない」という文は、P255 commit `caf325c33c702d0e1bf4d4e8ec526ab70cd3a997`のdiffで訂正済み。訂正は、HQ P243検証`3bf2df9893c25781bae9a80013d1b7665585629b`（parent `03ae3d48f532476238185e2fc61a809ec80672e8`、`Record patrol 243 independent verification`）とその後続noteの系譜、HQ本文blob `4ce4a626125ffdc53d5ef302f97269ed043f2e44`を記している。P255の変更・親子関係・commit metadataを確認した。これは文書内の履歴記述訂正であり、HQによるP255の独立再検証完了を意味しない。Build237 cutoffにもP255は含まれない。
+
+P210 cutoff表は引き続き**訂正要・未解消**。今回実読したHQ245・Build237本文と集約pathの範囲に、表の不一致を解く訂正commitまたは独立したscope・時刻付き権威原典は見当たらず、訂正原典は未取得。時点差で解消したとは扱わず、表や判定は変更しない。
+
+### 継続未取得と境界
+
+今回のGit文書照合で、新たな業務原票・取引・現owner/claim・custodian・receipt・QA/受入記録は取得していない。次は未取得のまま記録する。
+
+- clarify項目4：作成者側訂正commitの追加有無とprivate branch/repository全inventory。
+- B04/B06：現owner・claimと有効期間、注文/決済から提供・受領までの原票、artifact/version/hash、receipt、QA/受入。
+- 項目5：既存7 jobの全履歴、delivery receipt、宛先側照合とsettings audit。
+- 項目6：全ACK、全保存先inventory、検索scope・実施者役割・時刻・完了証跡。
+- item08 B01–B15：全行の一次原典、正式locator、確認日、receipt、原票上のcustodian。
+- P210：訂正commitまたは独立した時刻/scope付き権威原典。
+
+これらの原票・実名owner/custodianは各正規業務記録・owner register・job管理・宛先event・保存先inventoryの責任管理者から、承認されたread-only経路で取得する必要がある。公開repoへ個人情報・顧客非公開情報は記載しない。取得できていない情報は補完していない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。ジョブ・モデル・設定変更なし。
+
+**やりのこしたことは？** 上記の未取得原票とowner/custodian情報の取得・照合、P210 cutoff不一致の権威ある訂正原典の取得、P255訂正に対するHQの独立検証、P255のBuild集約への後続収載確認。
