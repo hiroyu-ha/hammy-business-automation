@@ -1232,3 +1232,13 @@ clock実測は2026-12-03 06:26 UTC（JST 15:26）。既存7 IDをread-only peek�
 - **Stability:** same calendar day, no additional stable day. Seven consecutive days are not established. No backfill or future prefill.
 
 - **Follow-up within 2026-12-03:** A later read-only peek during patrol 220 returned the same seven job states and latest run/result IDs as the approximately 18:08 JST observation above; no new firing or recovery event was observed in the returned metadata. Delivery remained unknown, duplicate checking remained unverified. This is still the same calendar day and does not add a stable day.
+
+## Day 1 refresh — 2026-12-03 JST, approximately 18:57
+
+- **Source/input:** read-only `automations.peek(jawbone_id)` on the same seven existing exact IDs. Details are in [`jobs-dossier.md` patrol 222](../codex/returns/build-out/jobs-dossier.md).
+- **State/results:** six active/enabled and one finished/disabled. All seven latest run IDs matched latest result IDs and were `completed`. New latest IDs since the approximately 18:08 JST check were seen for two hourly jobs: `3e09a4cc-2310-8330-93c2-3ef4464b3fcf` (18:09:49 scheduled, 18:10:36 started, 18:13:44 completed JST) and `f8574eec-be78-832b-9c59-7bdf8b7cfc9f` (18:45 scheduled, 18:47:28 started, 18:50:40 completed JST). Other five IDs/results remained as listed in the dossier.
+- **Delivery:** `unknown` for all seven; no receipt or recipient-side received/applied/rejected record.
+- **Duplicates:** not independently verified; no recipient business ID/idempotency join.
+- **Recovery:** no settings audit or OS/FLEET evidence retrieved; no recovery event claimed.
+- **Boundary:** read-only peek only. No job modification, creation, reactivation, manual run, or resend. STOP/HOLD50 retained; no external transmission.
+- **Stability:** same calendar day, no additional stable day. Seven consecutive days remain unestablished. No backfill or future prefill.

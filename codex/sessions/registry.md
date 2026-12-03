@@ -2554,3 +2554,22 @@ ref再測定/fetchで到着を確認し、次の返却本文を実読した。
 | CORE P232 `88e7fe7b1cab8bd31a3c86a16b464a89109c0e7c` / `232e49bdab31bc503f39c4189c0965133edf1be7` | `codex/returns/core.md` — `19489bf1c755d5295238200c28c8de2f6e24dd3c` | HQ P218後着。原票11群・CMD1020・job証跡の未取得留保を実読。原票受領とは認定しない。|
 
 後着B1 P230/CORE P232は本登録のcutoff更新であり、当初の未着だったユーザー指定P230/P232は到着後実読した。B16 P226と商業P229は最後の測定でもref未着（B16 P225、商業P228が最新）。判定変更なし。
+
+## 巡回222 — cutoff registry
+
+巡回220完了SHA `9b719394719a63dc1c17f0ad1769dddbd9865b70`は開始時Build refおよびfetch後HEADと一致。巡回222開始時の全heads再測定後、HQ P222とB1 P234、B16 P228、B51代替P238、商業P232の本文を実読した。Build P221は未着。COREはref SHAだけ観測し、画面未読の指示に従って本文未読とした。
+
+| branch / latest observed commit | path — blob SHA | 実読状態・cutoff |
+|---|---|---|
+| HQ P222 `313af90412f69885bc8e728e042845a56b327b63` | `codex/returns/hq.md` — `9e83e18bbbfe8eeee811a9449792bdd8c198c774` | P221完了照合。HQ cutoff: B1 P233、B16 P228、B51代替P237、商業P231、CORE P234。P210未解消。|
+| B1 P234 `8588185860f8fb14cc9d3f1c04df5916fff1e726` | `codex/returns/businesses-1-15.md` — `32b34b08a643b38e8fa177cbbd5c39bd11cc59f6` | 実読。HQ P221 cutoff後。業務原票・owner/claim等未取得。|
+| B16 P228 `da2d73c7284bb05f6f28b4ad17b1c8d8d8c9976b` | `codex/returns/businesses-16-50.md` — `6585f18ab5facc7cbe3186765b587fb318cc3f21` | 実読。HQ P221 cutoffの対象、Build P220 cutoff後。原票未取得。|
+| B51 alt P238 `0528e77ab69961027ed42e82681571850006050f` | `codex/returns/businesses-51-100-patrol238.md` — `547310e83c53c11b5fbc4b0d55ec2372d5d7b166` | 最小要旨実読。HQ/Build P221 cutoff後。元レーン未読。|
+| Commercial P232 `da1f2cdf1a7bafae9a38fad06a1184da05211acd` | `codex/returns/commercial-execution.md` — `50daa753264024fa10422e7101b92f8743251cb3`; handoff — `536f34fb07ffdea3bdb99ce038fd5c87b00a852e`; division — `7abcaa163eded600e64350e2ccbf082f86a08ffe` | 3文書実読。HQ P221 cutoff P230・Build P220 cutoff P228の後着。tracker/担当/日付原票未取得。|
+| CORE observed `b86a29c97bcb3f0023320837d425b82a330e2807` | path/blob未確認 | ref SHAだけ記録。実画面が読めない指示のため本文未読・未集約。|
+
+HQ P222はBuild P221/222を未着と記録し、実測でもBuild P220。指定されたB1 P235、B16 P229、B51 alt P239相当、商業P233は開始時refで未到着だった。B51元レーンも未読。P210 cutoff不一致は訂正commit/独立時点原典なしで未解消。STOP/HOLD50・判定据置き。
+
+#### 巡回222後着ref（2026-12-03 19:00 JST再測定）
+
+初回cutoff後に先端が進んだHQ・B1・B51代替は別cutoffとして実読した。HQ P223 `c08f9107cb99b940c1612cdcc816f89c48390f39` (`codex/returns/hq.md`, blob `d3503cefd4a709fe276f40a1da201227d69bba7c`)、B1 P235 `22af1c9d7edb894b6e14e78a600544a30994905c` (`codex/returns/businesses-1-15.md`, blob `e98354d74b4ecd4539d64d003b4385e5d98c5281`)、B51代替P239 `fc69512307fde2033df651cf964e18ecb18c4ae0` (`codex/returns/businesses-51-100-patrol239.md`, blob `59619ce7e3e0d389056d99137c699f9ffe09f86f`)。後着本文も原票取得を立証せず、HQ文書cutoff後の返却はHQ検証済みとしない。B16 P228、商業P232は不変。Build P220、P221/P222未着。CORE SHA `b86a29c97bcb3f0023320837d425b82a330e2807`のみ記録し本文未読。P210不一致は訂正要・未解消。判定変更なし。

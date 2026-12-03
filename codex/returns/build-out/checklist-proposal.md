@@ -840,3 +840,11 @@ B16 P225 `37d8a70aec3cefc87fa48cb407312fefb8f8400d`とB51代替P233 `844ded72449
 HQ P218 `8be60f148decbf806b04a0eb511bbeafc1a068de`、CORE P231 `232e49bdab31bc503f39c4189c0965133edf1be7`とblob `90127c254c48c6fa067b723939690f8a18c0b087`、事業51–100代替P234 `38de5cf303afed009de1cb4f1354582126288e65`とblob `eb7e15a1a2b949c6adc1e01a8146268d7dbce972`を実読。確認範囲は文書・Git参照であり原票照合ではない。B1 P230、B16 P226、商業P229、CORE P232の新返却は開始時未着。チェックリスト本体feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`の判定に変更なし。PASS格上げなし。P210 cutoff表不一致は訂正commit/独立時点原典がなく未解消。STOP/HOLD50維持。
 
 後着B1 P230 `11c261fed43b4e8b9ebd13e71af9ea7ccec22526`（blob `9db57531a6fc70a26db517b59f2aac3269bed048`）とCORE P232 `88e7fe7b1cab8bd31a3c86a16b464a89109c0e7c`（blob `19489bf1c755d5295238200c28c8de2f6e24dd3c`）を実読した。いずれもHQ P218後着の文書返却で、業務原票による判定根拠ではない。提案状態と本体判定は据置き。PASS格上げなし。P210 cutoff表不一致は未解消。
+
+## 巡回222同期（判定据置）
+
+HQ P222 `313af90412f69885bc8e728e042845a56b327b63`と、実読可能だったB1 P234 `8588185860f8fb14cc9d3f1c04df5916fff1e726`、B16 P228 `da2d73c7284bb05f6f28b4ad17b1c8d8d8c9976b`、B51代替P238 `0528e77ab69961027ed42e82681571850006050f`、商業P232 `da1f2cdf1a7bafae9a38fad06a1184da05211acd`を実読。COREのrefは`b86a29c97bcb3f0023320837d425b82a330e2807`だが本文未読。Build P221は未着。各返却のGit文書確認は業務原票照合ではない。現行本体feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`に対する判定変更・PASS格上げなし。P210不一致は未解消。STOP/HOLD50維持。
+
+### 巡回222後着ref同期（2026-12-03 19:00 JST）
+
+後着実読: HQ P223 `c08f9107cb99b940c1612cdcc816f89c48390f39` / blob `d3503cefd4a709fe276f40a1da201227d69bba7c`; B1 P235 `22af1c9d7edb894b6e14e78a600544a30994905c` / blob `e98354d74b4ecd4539d64d003b4385e5d98c5281`; B51–100代替P239 `fc69512307fde2033df651cf964e18ecb18c4ae0` / blob `59619ce7e3e0d389056d99137c699f9ffe09f86f`。すべて文書/Git参照の確認で、原票照合ではない。Build P221/P222未着、B16 P228・商業P232は不変。CORE ref `b86a29c97bcb3f0023320837d425b82a330e2807`はSHA-onlyで本文未読。P210不一致は未解消。提案および本体判定に変更なし、PASS格上げなし。
