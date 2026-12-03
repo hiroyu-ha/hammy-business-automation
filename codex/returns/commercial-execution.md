@@ -1635,3 +1635,29 @@ P181のjob/stability記録は08:30頃の既存7 ID latest-only peek報告で、�
 3項目とも未取得。実名、tracker名、照合日は推測で埋めない。
 
 **やりのこしたことは？** 正規tracker/custodian、期間付き実担当割当、公式最新照合日の各原票を持ち主経由で取得し、本部が照合すること。HQ P178 cutoff後着の商業P183についてはHQ独立文書検証も未確認。
+
+## 巡回185 — HQ179検証・構築最新集約の再照合
+
+### 開始時の全branch実測
+
+開始時に`git ls-remote origin`で全branch先端を測定し、`git fetch origin '+refs/heads/*:refs/remotes/origin/*'`で取得した。先端: main `a1644a1d8de6782ea75cea07f8a26602598bc80d`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、build-out `6b0af0ebe82ca8f164bf01b997425f78ccc09a9e`、B1 `26523dda1eab1929e9c3d8aef80554dc392d648a`、B16 `288aaa0964fef579223faf2e096f4c153e7e2511`、B51 `54f91bc1c272cd6a72e0e420fb2480dd5f9c41d3`、clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、commercial P184 `9ec75e2cff26f0c1da1b250863985ad119249216`、CORE `5c6065f13b08409bf4767ecc2e02e4a03e6e826d`、HQ P179 `ea9d55bba42260aa04ef9a199ec5b8f9d994aa57`。
+
+### HQ P179・build-out実先端の読了範囲
+
+HQ P179 `ea9d55bba42260aa04ef9a199ec5b8f9d994aa57`の`codex/returns/hq.md` blob `bdbee7c80dae8f5642e7f45cd9c69e71d046f3f3`にある巡回179節を全文実読した。HQ P179は商業P183 `c883927b0cdc93fe2db759e533a03393e761e53f`の3文書と構築P181をGit上のref/path/blobおよび未取得表現の範囲で照合したと記録する。業務原票、現owner/claim、Windows実機、job receiptを独立取得したものではない。現商業P184はP179検証cutoff後着で、HQ独立検証済みではない。HQ P180は開始時`ls-remote`に存在せず未着として区別する。
+
+build-out先端`6b0af0ebe82ca8f164bf01b997425f78ccc09a9e`をfetch・実読した。実commit subjectは`Record patrol 182 late returns and verification`で、FINAL-v2にも巡回182集約と記載される。読んだblob: FINAL-v2 `2bbae4b48cbe3078a345bdba01b4fb12915d3432`、checklist proposal `e71cd282faa4014dbd6298c77105fa51e3d20cad`、jobs dossier `675b0ecb2a1b97e00018053a1949db16277df758`、registry `174944cb2f494ae17ae429da63df900002b05066`、stability ledger `8df8253b44da320a887e1d1c7942646069e0b602`。したがって、提示された先端の実体はP182集約であり、P183集約とは確認できない。P182の後着記録にはHQ P179と商業P184が記載される一方、P184はHQ P179 cutoff後着である。P182文書が後着refを登録した事実は、次のP183集約を確認したことや業務原票を検証したことを意味しない。
+
+P182に記録されたjob情報は既存7 IDの08:57 JST頃のread-only peek記録。今回の管理画面再照会はしていない。全7 delivery unknown、全履歴/receipt/settings audit/宛先側重複照合未取得、7日安定未認定。checklistは判定変更・PASS格上げなし。今回job変更・作成・再有効化・実行・再送なし。
+
+### 未取得項目の原票・持ち主・取得経路
+
+| 項目 | 必要な原票 | 持ち主の役割 | 読み取り専用の取得経路／状態 |
+|---|---|---|---|
+| 正規tracker・custodian | 本部責任/ACL台帳の該当原行、trackerの正式登録名/ID・公式locator、tab/field/log ID、閲覧権限根拠 | 本部責任分担/ACL台帳管理者がcustodianを特定し、tracker登録管理者が登録原票を提示 | 台帳原行から役割を確認し、登録locatorと権限記録を照合。未取得。 |
+| 実担当者 | 対象範囲・適用期間付きの現行割当原行、変更履歴、根拠locator | 責任表管理者または確認済みcustodian | 責任表の原行・期間・履歴を確認。未取得。 |
+| 公式最新照合日 | 正規trackerの日付fieldまたは公式照合logの原記録locator、値、timezone、field定義 | 確認済みtrackerの該当field/log閲覧権限者 | tracker本体/公式logの原記録を確認。未取得。 |
+
+いずれも未取得。tracker名・個人名・日付は推測しない。照会文はhandoffに下書きとして記録し、送信しない。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信・応募・投稿・納品なし。
+
+**やりのこしたことは？** 上記3原票を各持ち主経由で取得して本部が照合すること。HQ P179 cutoff後着の商業P184に対するHQ検証、およびP183集約の実在/到着確認が残る。

@@ -900,3 +900,21 @@ HQ巡回177 `462bf0060aea9015e9991294a0824ccb9f1e82d0`の`codex/returns/hq.md` b
 文案は作成済みの下書きであり、未送信。案件値・個人名・認証情報は含めない。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし。
 
 **やりのこしたことは？** 上記3依頼の原票を持ち主から取得して本部照合すること。P183はHQ P178 cutoff後着のためHQ独立検証は未確認。
+
+## 巡回185 — 正規tracker等の照会セット（下書き・未送信）
+
+開始時全branch実測/fetchでHQ P179 `ea9d55bba42260aa04ef9a199ec5b8f9d994aa57`、build-out `6b0af0ebe82ca8f164bf01b997425f78ccc09a9e`、commercial P184 `9ec75e2cff26f0c1da1b250863985ad119249216`を確認した。HQ P179の返却blob `bdbee7c80dae8f5642e7f45cd9c69e71d046f3f3`とbuild-outのFINAL-v2 `2bbae4b48cbe3078a345bdba01b4fb12915d3432`ほか4資料を実読。HQ P179は商業P183をGit文書参照で照合し、現P184は後着。build-out先端commit subject/本文見出しはP182集約であり、依頼想定のP183集約は確認できなかった。HQ P180も開始時未着。
+
+| 確認依頼 | 返してもらう原票・形式 | 持ち主 | 本部の確認 | 状態 |
+|---|---|---|---|---|
+| 正規tracker/custodian | ACL/責任台帳原行、正式登録名/ID、公式locator、tab/field/log ID、閲覧権限根拠 | 本部責任/ACL台帳管理者、tracker登録管理者 | 台帳・登録・権限記録の一致 | 未取得 |
+| 実担当者 | 範囲/適用期間付き割当原行、変更履歴、根拠locator | 責任表管理者または確認済みcustodian | 対象範囲と期間、有効な現行割当、履歴の整合 | 未取得 |
+| 公式最新照合日 | 正規tracker日付field/公式log原記録のlocator、値、timezone、field定義 | 該当field/log閲覧権限者 | 日付値、field定義、timezoneと公式原記録 | 未取得 |
+
+### 照会文案（作成済み、送信しない）
+
+「商業の進捗確認のため、次の3点について原票に基づく情報をご返信ください。①正規trackerの正式登録名またはID、公式locator、対象tab/field/log ID、およびcustodianの役割・閲覧権限根拠。②対象範囲と適用期間が分かる実担当者の現行割当原行と変更履歴。③正規trackerに記録された公式の最新照合日について、日付field/logのlocator、値、timezone、field定義。各項目は『項目／原票locator／該当行・field／有効期間または記録日時／確認者の役割』の形でご返信ください。取得できない項目は推測せず、未取得と理由および確認した経路をご記載ください。」
+
+未取得値を記入しておらず、下書きのまま。送信していない。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし。
+
+**やりのこしたことは？** 3項目の原票を持ち主から受け取り本部が照合すること。商業P184へのHQ検証とP183集約の到着確認。
