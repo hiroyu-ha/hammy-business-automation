@@ -2346,3 +2346,50 @@ job peekと記録追記後の `git ls-remote --heads origin` でHQとB51の先�
 |---|---|---|---|
 | `codex/hq-return` | `a87beea7652b27aa054b7df2f163a6c9d343ef5a` | `b962f25e14f06c66ff886073f4145f8110969e88` | 後着、未fetch・未読 |
 | `codex/businesses-51-100-return` | `ef4866ef3945067cde55ddce1ea99f0d7ed9f72e` | `f88f993b8c348ed8e2295fbb25bac4c3cf2b28c5` | 後着、未fetch・未読 |
+
+## 巡回194 — HQ191・部門最新返却の集約（2026-12-03 JST）
+
+### 開始時ref実測・fetch cutoff
+
+作業ブランチ`codex/build-out`は開始時`5b915b5928c35b86e3208826c3e01fe46782f1a0`。開始時に`git ls-remote --heads origin`で全先端を実測し、その後`git fetch origin`を実行した。通常fetch設定がmainのみだったため、対象branchのrefspecを明示して再fetchし、再度`ls-remote`で先端一致を確認した。以下の先端は作業開始cutoffの実測値。
+
+| branch | 実測先端 | 返却・実読path — blob SHA | 実読結果・cutoff |
+|---|---|---|---|
+| 経営HQ | `31cdc7a5e1cadd0b7e5b34539551cbd70e419b40` | `codex/returns/hq.md` — `55a506a64395d052a617f1cef3edfb1530c4e26c` | 巡回191節を実読。過去の部門文書/path/blob照合とcutoff記録。部門返却・原票の業務上の独立確認ではない。P191内の対象先端は今回の部門最新先端より古いものを含み、今回のP195/P196/P197返却はHQ191検証済みとしない。|
+| 事業1–15 | `4c00132a85b744e1c3915e279251edb5b10cff7e` | `codex/returns/businesses-1-15.md` — `85b01e602310869f3ed3a9b8e99c2bd84b91e3d8` | 巡回195追記を実読。B04/B06の正規注文・購入者/recipient、現owner/claim、注文から受領までの証跡、job/CMD1020原票は未取得。|
+| 事業16–50 | `361b12538d98fe45600f48f8840034dae8830105` | `codex/returns/businesses-16-50.md` — `c36af0991a5cde79b647f33d66dc92a4fbfd4bde` | 巡回197追記を実読。HQ191の文書cutoffはB16 P195、構築193 FINALの集約表もB16 P193まで。現P197の特別5件（B20/B35/B44/B41/B45）は両cutoffの後。current row/key、named owner/claim、本番writer/受付/decision原票は未取得。|
+| 事業51–100 | `b4f633ac6fc56c4b56eb4649ad3dfb75b69b6da7` | `codex/returns/businesses-51-100-patrol196.md` — `deb98769e5c4e5a0a56441831e138d928fd59f22` | 巡回196の最小要旨を全文実読。HQ191 cutoffはB51 P194、構築193 cutoffはP193。現P196は後続。B63/B86/B96/B97/B73・項目08全50件の原票/owner/claim/QA/受入未取得。HOLD50維持。|
+| 商業実行 | `aaa5c331af088697b6e4a72d250c3fd1e90e9e68` | `codex/returns/commercial-execution.md` — `565dbd2f9592199380aea1af7e58b87ae9bb8d0d`; `codex/returns/commercial-owner-handoff.md` — `33d9c7ed5b034f638e0a761f9b745d430d45ffdb`; `divisions/commercial-execution.md` — `3f95f656631235ccc02775065b2ecdf1d173e94b` | 巡回198追記を3文書で実読。HQ191 cutoffはP196、構築193本文はP192由来の商業P194 cutoff。現P198は後続。正規tracker/custodian、期間付き担当、公式最新照合日は未取得。照会文は下書き・未送信。案件値は収載しない。|
+| CORE | `5260312353f23f73262e9abaeaba3876c60bc0d9` | `codex/returns/core.md` — `10195b4625c774d6270da02b05e737a554caf445` | 巡回197追記を実読。Windows実機原票11群、custodian/ACL/private経路、CMD1020原本・ACK・全保存先検索は未取得。`BLOCKED`維持。|
+
+ユーザー提示の開始時値と実測値には3部門で差があった。事業16–50は提示`655c557…`から実測`361b125…`へ、事業51–100は提示`f88f993…`から`b4f633a…`へ、商業は提示`cd72fd8…`から`aaa5c33…`へ進んでいた。これらは先端SHAを再測定し、明示refspecでfetchした後に本文・blobを確認して今回の対象へ含めた。HQ、事業1–15、COREは提示値と一致。
+
+前回cutoff後として未読記録にあったHQ `b962f25e14f06c66ff886073f4145f8110969e88` と事業51–100 `f88f993b8c348ed8e2295fbb25bac4c3cf2b28c5` について、今回のbranch履歴でb962はHQ現先端31cdcの祖先、f88はB51現先端b4fの祖先であることを確認した。両旧commitの本文も取得して実読し、現先端の文書を置き換える別branchではなく、前段の履歴として区別した。最新文書のblobは上表のとおり。HQ191の独立文書照合と部門自己申告を、原票・実機・現claimの独立照合へ拡張しない。
+
+開始時のbuild-out P193 `5b915b5…`のFINAL-v2は今回の開始時集約基準。今回の実測返却を巡回194として本書へ追記する。HQ191が記録した古いcutoffと本回収時の最新refを混同しない。開始時時点で到着していなかった後着refは本文未読のまま収載せず、push前再測定に現れたものは別記する。
+
+### チェックリスト提案と境界
+
+`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`の本体を基準にし、提案側を同期する。02=PASS、19=PASS、その他は現行本体の判定を維持。今回の部門返却は原典照合の新証拠を含まず、判定変更・PASS格上げなし。引継ぎ元の本体は編集していない。STOP/HOLD50維持、対外送信・応募・投稿・納品なし。
+
+### 未取得
+
+- B04/B06および各ラインのcurrent owner/claim、正規受付・注文・提供・受領原票：各事業の権威あるclaim/owner台帳、正規I/O・注文・recipient記録をcustodianからread-only取得。
+- B20/B35/B44/B41/B45のcurrent row/key、named owner/claim、本番追記writer/受付I/O/状態判断・移管原票：正規台帳と該当writer/受付/決定履歴のcustodian原票。
+- B63/B86/B96/B97/B73と項目08全50件の一次記録、現owner/claim、QA/受入：事業別正規原票・owner台帳・受入記録。
+- Windows原票11群・CMD1020：承認済みoperator回収キットの原ファイル、manifest、取得日時/run-cycle、hash、issuer/recipient ACK、全保存先検索記録。実機証跡は未取得。
+- 既存7 jobの配信receipt、設定監査、重複の独立照合：各IDの管理画面「配信/通知receipt詳細」「変更履歴/schedule audit」と、宛先側のpayload ID/idempotency key受領ログ。
+- 商業tracker・現担当・最新照合日：本部責任/ACL原行、正式tracker登録locatorと権限者、公式date field/log原記録。案件内容は公開repoに複製しない。
+- 7日連続安定、後継HQ受入、clarify項目4の訂正commit：今後の日次実測、後継HQ受入記録、作成者訂正commit全文とbranch/tip証跡。
+
+**やりのこしたことは？** 上記の未取得原票と監査記録、日次安定記録、後継HQ受入が残る。部門返却の今回先端はGit文書として集約したが、HQ独立検証済みとは扱わない。
+
+### 巡回194読了cutoff後・push前ref再測定（11:32 JST、SHAのみ）
+
+本文読了後の`git ls-remote --heads origin`でHQ・事業1–15・COREのref前進を観測した。以下はSHAのみを記録し、fetch・本文/path/blobの読了はしていないため巡回194の集約に含めない。ほかの対象refは開始時cutoffと同じ。
+
+| branch | 巡回194開始時に実読したtip | push前tip | 扱い |
+|---|---|---|---|
+| `codex/hq-return` | `31cdc7a5e1cadd0b7e5b34539551cbd70e419b40` | `af2ea8f87b7ef382c30d7f40a32a022d2ea99834` | 後着refのみ、未fetch・未読 |
+| `codex/businesses-1-15-return` | `4c00132a85b744e1c3915e279251edb5b10cff7e` | `f50a80048df466ecf2ab2b7c1cb207aefa277b9d` | 後着refのみ、未fetch・未読 |
+| `codex/core-return` | `5260312353f23f73262e9abaeaba3876c60bc0d9` | `900840ce4fc4799238f771b5b45004c3a287cd5e` | 後着refのみ、未fetch・未読 |

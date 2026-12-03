@@ -676,3 +676,7 @@ HQ P183 `839550e0e672ecb9af60de2b0b410b4f6e66e5b6`およびB1 P186 `9d8193cc7561
 巡回193の追加read-only job peekはlatest-run metadataのみで、delivery/宛先受領/重複の原典証拠ではないため、チェックリスト判定に反映せず、現行本体との同期状態を維持する。日次記録は[安定台帳](../../operations/stability-ledger.md)を参照。
 
 作業後にHQ/B51先端が進んだrefはSHAのみ未読としてcutoff後表へ記録。内容を判定根拠にしていない。
+
+## 巡回194同期（2026-12-03 JST）
+
+基準本体: `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。項目02=PASS、19=PASS、残りは本体記載を維持する。巡回194で読み込んだ部門返却（HQ 31cdc7a5、B1–15 4c00132a、B16–50 361b1253、B51–100 b4f633ac、商業 aaa5c331、CORE 52603123）はGit上の返却文書・cutoff照合であり、業務原典の独立確認ではない。新たなチェックリスト判定変更・PASS格上げは提案しない。未取得事項はFINAL-v2巡回194節に記録。STOP/HOLD50維持。

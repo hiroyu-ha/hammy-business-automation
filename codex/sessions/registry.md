@@ -1825,3 +1825,20 @@ HQ P189本文が記すB51 `3358f823…` と開始時実測B51 P193 `d404d136…`
 |---|---|---|
 | HQ | `b962f25e14f06c66ff886073f4145f8110969e88` | 後着・未fetch/未読 |
 | B51–100 | `f88f993b8c348ed8e2295fbb25bac4c3cf2b28c5` | 後着・未fetch/未読 |
+
+## 巡回194 集約登録（2026-12-03 JST）
+
+作業branch: `codex/build-out`。開始先端 `5b915b5928c35b86e3208826c3e01fe46782f1a0`。開始時に`git ls-remote --heads origin`で計測し、fetch後に同一SHAを確認。通常fetch refspecがmainのみだったため対象枝は明示refspecで取得。最終push先端は、この登録追記を含むcommitとしてpush後に別途確認する。
+
+| 対象 | 実測・実読commit | 実読path — blob SHA | cutoff/照合範囲 |
+|---|---|---|---|
+| HQ巡回191 | `31cdc7a5e1cadd0b7e5b34539551cbd70e419b40` | `codex/returns/hq.md` — `55a506a64395d052a617f1cef3edfb1530c4e26c` | 文書上の独立ref/path/blob照合。今回の部門最新P195/P196/P197はHQ191 cutoffより後の返却を含み、HQ検証済みとは扱わない。|
+| 事業1–15 P195 | `4c00132a85b744e1c3915e279251edb5b10cff7e` | `codex/returns/businesses-1-15.md` — `85b01e602310869f3ed3a9b8e99c2bd84b91e3d8` | B04/B06の正規I/O、現owner/claim、取引/受領、job/CMD1020原票は未取得。|
+| 事業16–50 P197 | `361b12538d98fe45600f48f8840034dae8830105` | `codex/returns/businesses-16-50.md` — `c36af0991a5cde79b647f33d66dc92a4fbfd4bde` | 事業20/35/44/41/45の原票・row/key・owner/claim/writer・受付/decision未取得。|
+| 事業51–100 P196 | `b4f633ac6fc56c4b56eb4649ad3dfb75b69b6da7` | `codex/returns/businesses-51-100-patrol196.md` — `deb98769e5c4e5a0a56441831e138d928fd59f22` | B63/B86/B96/B97/B73・全50件の一次記録/owner/claim/QA/受入未取得。HOLD50。|
+| 商業P198 | `aaa5c331af088697b6e4a72d250c3fd1e90e9e68` | `codex/returns/commercial-execution.md` — `565dbd2f9592199380aea1af7e58b87ae9bb8d0d`; `codex/returns/commercial-owner-handoff.md` — `33d9c7ed5b034f638e0a761f9b745d430d45ffdb`; `divisions/commercial-execution.md` — `3f95f656631235ccc02775065b2ecdf1d173e94b` | 正規tracker/current owner/公式照合日未取得。照会文は未送信。|
+| CORE P197 | `5260312353f23f73262e9abaeaba3876c60bc0d9` | `codex/returns/core.md` — `10195b4625c774d6270da02b05e737a554caf445` | Windows原票11群、現custodian/ACL、CMD1020証跡未取得。BLOCKED。|
+
+前回未読の後着refとして記録されたHQ `b962f25e14f06c66ff886073f4145f8110969e88` とB51 `f88f993b8c348ed8e2295fbb25bac4c3cf2b28c5`は、今回取得して本文を実読。いずれも現先端の祖先としての履歴であり、現在のcutoffは上記最新tipとする。チェックリストはfeat本体7c5…と同期し、判定変更なし。STOP/HOLD50維持。
+
+巡回194追記の本文確定後、push前`git ls-remote`でHQ `af2ea8f87b7ef382c30d7f40a32a022d2ea99834`、事業1–15 `f50a80048df466ecf2ab2b7c1cb207aefa277b9d`、CORE `900840ce4fc4799238f771b5b45004c3a287cd5e`へのref前進を確認。SHAのみの観測で本文はfetch・未読。巡回194 cutoffの対象には含めない。
