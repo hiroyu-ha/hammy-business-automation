@@ -131,3 +131,31 @@ P210 cutoff表不一致とClarify項目4は未解決のまま。P210・既知参
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル・設定・job・queue・runnerは変更していない。
 
 **やりのこしたことは？** P210とClarify #4、既知参照差の訂正原典、private ref inventory、各部門owner/claim・業務原票・receipt/QA、B51通常lane、Windows原票11群/CMD1020証跡、7 jobの監査・receipt・独立照合・7日安定記録、商業tracker正規情報の取得と照合が残る。
+
+## 巡回343集約 — 最新返却cutoffの実読・照合
+
+### 巡回342完了本文と開始先端
+
+巡回342完了本文を直前の本記録から実読した。報告SHA `6474e20da91bc9434683b96a8a0ff0953086643a` は開始時の `git ls-remote` による `codex/build-out` と一致した。P342はP341 `0579d7c90feba925319df9f9fa2014f2f1c6b222` の子、Git時刻 `2026-12-05T00:37:54+09:00`、`codex/returns/build.md` blob `73ef4df9cb43d082b83c2feb8edf16b988d5519c`。開始時に指定identity `LPアトリエハマ <lpatorieham@gmail.com>` を設定し、HEADのauthor/committer署名を `git log` で確認した。
+
+開始時にbuild-outと各関係refの先端を `git ls-remote` で再測定してからfetchした。以下は開始cutoffであり、各本文・parent・path/blobを照合した。Git上の相互参照は独立した業務原票・owner/claim・receipt/QAとは区別する。
+
+| レーン / cutoff | commit / parent / Git時刻(JST) | 実読path — blob | 照合結果・留保 |
+|---|---|---|---|
+| Build P342 | `6474e20da91bc9434683b96a8a0ff0953086643a` / P341 `0579d7c90feba925319df9f9fa2014f2f1c6b222` / 00:37:54 | `codex/returns/build.md` — `73ef4df9cb43d082b83c2feb8edf16b988d5519c` | 巡回342報告SHAと開始先端一致。P342本文とcutoff記録を再読。 |
+| HQ P349 | `3c7060b4cf01a91b64691f0e2aa6aa0489d92b96` / `38b4c3886e7d67587881ab0e52fdde64f0fbc222` / 00:37:38 | `codex/returns/hq.md` — `6eaf84c55557ad99a0900f1fa85e25cc933346b5` | P349本文に他レーンcutoffの公開照合を記録。HQ返却本文であり、P210訂正原典や独立業務原票の取得ではない。 |
+| 事業1–15 P361 | `f2c19ca664f7fd4dbd2827ba046457b493c59a43` / P360 `5f2bfecbd8b16310fd0416e97edd3c770f512d23` / 00:40:19 | `codex/returns/businesses-1-15.md` — `763de77b3a72642812066ab58b88894014a68a8f` | 自レーンcutoffの自己点検。公開参照を独立したowner/claim・業務原票・receipt/QAとは扱わない。 |
+| 事業16–50 P360相当 | `11e329fbd7ae12c506ac8f354fd976baf79add98` / P359 `9fedaec8ef94f4f728941a675363796b11842af9` / 00:42:04 | `codex/returns/businesses-16-50.md` — `d536f33af16f1f206c935c5c7d8b3c193d359106` | P359自己点検とcutoff表を実読。公開参照は独立原票・訂正原典の確認ではない。 |
+| 事業51–100 P405（代替検証追記） | `db27fd6a5263cb80b66c10bfe08ac24c441416ba` / P404 `67259d0167f7baf70fc65f485ccf8d3e27b92416` / 00:34:02 | `codex/returns/businesses-51-100.md` — `cf5e8cd52d06cbe2670686cb8261e00e2bedb14f` | 代替返却の検証記録。通常laneの独立ref・業務本文・owner/claim・receipt/QAは未確認。 |
+| 商業P351 | `26cb777ad4a01c383b52f6445362901a9e257634` / P350 `0a17edad93c60c44c5dfc02a294d0685061ec3f7` / 00:32:30 | `codex/returns/commercial-execution.md` — `fbbedb4c509dbd92561c15b8a6acef9703e18859`; `codex/returns/commercial-owner-handoff.md` — `e2d83e63d66cd1028b569dbde7adc752ae9b383b`; `divisions/commercial-execution.md` — `2085e5f30b6843072bc46dcbc976a2c529ab1776` | 3 path/blobを照合。商業tracker正本・custodian・公式照合日の一次資料は未確認。 |
+| CORE P372 | `b3e004c821b57c90e0b8011efc331a4c0b39cb5e` / P371 `3e12e5f27fb3d9953c5373e59a08d8342bf60db8` / 00:42:05 | `codex/returns/core.md` — `5d11adc1033a1f1202436b04e858b700008373f6` | P371・各レーンの公開cutoff照合を記録。Windows原票11群の独立受領証跡は未確認、CMD1020はBLOCKED。 |
+
+### 読了後の再測定
+
+各返却本文の読了後に再度 `git ls-remote` を実行した。Build `6474e20da91bc9434683b96a8a0ff0953086643a`、HQ `3c7060b4cf01a91b64691f0e2aa6aa0489d92b96`、B1–15 `f2c19ca664f7fd4dbd2827ba046457b493c59a43`、B16–50 `11e329fbd7ae12c506ac8f354fd976baf79add98`、B51–100 `db27fd6a5263cb80b66c10bfe08ac24c441416ba`、Commercial `26cb777ad4a01c383b52f6445362901a9e257634`、CORE `b3e004c821b57c90e0b8011efc331a4c0b39cb5e`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` と再確認し、読了後の追加前進はなかった。各cutoffの番号はレーン別で、コミットSHA・親・時刻を基準に区別した。
+
+### 未解決・未取得
+
+P210 cutoff表不一致とClarify項目4は未解決のまま。P210・既知参照差の訂正原典、Clarify #4訂正commit/private ref全件一覧、各部門の現owner/claim・業務原票・receipt/QA、事業51–100通常laneの現行証跡、Windows原票11群とCMD1020のissuer ACK・実行・receiver証跡、既存7 jobの履歴・配信receipt・設定監査・宛先側独立照合・7日安定記録、商業trackerの正規所在・custodian・公式照合日の一次資料は未取得または未確認。未取得を推測で補っていない。CMD1020はBLOCKED、STOP・HOLD50維持。対外送信なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回343）** P210・Clarify #4と参照差の訂正原典、private ref inventory、部門別owner/claim・業務原票・receipt/QA、B51通常laneの証跡、Windows原票11群/CMD1020証跡、7 jobの監査・receipt・独立照合・7日安定記録、商業tracker正規情報の取得・照合が残る。
