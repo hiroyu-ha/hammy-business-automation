@@ -9829,3 +9829,40 @@ P309の自身のcommit `e743ebb99eb1df8d7d2e477c16494615b727147c`、parent P308 
 - Windows原票11群/private manifest/receiptとCMD1020 issuer ACK・execution・receiver証跡。CMD1020は`BLOCKED`維持。
 - B51通常laneの現行ref・本文・業務原票・owner/claim・QA。P345代替laneでは補完しない。
 - P291のCORE後着収載（CORE P318でも完全SHAなし）。P309はBuild P290に完全tupleあり、HQ P296ではSHAなし。今回作成するP310の後続HQ/Build cutoff収載確認も次回に残る。
+
+## 巡回311 — P310後続cutoff収載確認と未取得事項の継続
+
+### 前回完了SHA・開始先端の照合
+
+開始時の`git ls-remote origin refs/heads/codex/businesses-1-15-return`は`1911cb7edcf712d06751672b6fba8031952aa569`で、巡回310の報告SHAと一致した。fetch後HEADも同SHA、parentは`e743ebb99eb1df8d7d2e477c16494615b727147c`、author `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Record patrol 310 cutoff verification`。返却`codex/returns/businesses-1-15.md`のblobは`1a2b8d27e3ed83678329de23d51a5c4b9da46349`。巡回310の本文と「やりのこしたこと」を実読した。Git identityは指定値で設定した。
+
+### 後続HQ・Build cutoff
+
+開始時に対象refを測定・fetchした後、再`ls-remote`で進んだrefを別cutoffとして追fetchし、対象本文・parent・path/blobを照合した。開始時cutoffを後着結果で書き換えない。
+
+| lane / cutoff | commit / parent | 実読path — blob | P310収載 |
+|---|---|---|---|
+| HQ P297（作業中後着） | `b69b6231747d71138a6947e9e85dc1022c7ee8b0` / P296 `8c8f21a6cfa3bd25a8bea2f8b54cc076ba1b21b6` | `codex/returns/hq.md` — `8bfb9877cbb52a577cc83d978a64fd7d9f12c003` | P310の完全SHA・P309 parent・path/blob tupleの行を確認。P310のGit文書収載は確認できる。業務原票の独立検証・受入ではない。 |
+| Build P290（最新tip） | `6c56fd7c5c57b344f3d70de0c9a990e155f8a802` / P289 `efc693d11bd7ec8d73583c3c5e22516c56bd72f3` | `codex/returns/build-out/patrol-290.md` — `152ef681b43261c81f1eccc9494780beb11b1f55` | P310の完全SHAは本文にない。Build P290にはP309までの完全tupleがあるが、P310は未収載。後続Build cutoff未到着として区別する。 |
+| CORE P319（作業中後着） | `04c54514731df020eda08cc812a08bd00438fd14` / P318 `632b78ba64adf80e6ba5509b73fa49905d184644` | `codex/returns/core.md` — `2e6f9949e5ae0e6c93ef1d58e7fe07cce7f5d988` | P310の完全tupleを後着CORE文書cutoffで確認。P291完全SHAは0件。 |
+| B51代替 P346（作業中後着） | `2e59fdeb8cde82b0fa4a30cd3608c28e0798ffb7` / P345 `41a212d28f37abc93e0b5dd1ed7cd5d7354bd5da` | `codex/returns/businesses-51-100-alt.md` — `d15567126b8e3a34cd212ce4835d36bb9d520ed6` | P310完全SHAなし。代替laneでありB51通常laneの証拠ではない。 |
+| Commercial P309 | `f37bf9191e40fb63e084f5c706b25453c5a2307b` / P308 `01d1cb14c3ff34304a20eda1fac30f8779e3c8d6` | `codex/returns/commercial-execution.md` — `602f1d38c1c293a18069209a1518100e26491192` | P310完全SHAなし。 |
+
+P310は後着HQ P297とCORE P319に文書参照として収載され、最新Build P290では未収載。P291はCORE P319にも完全SHAがなく、CORE後着収載は未確認のまま。HQ P297にはP291の履歴言及があるが、CORE収載根拠とはしない。文書内の番号のみの記載や別レーンの同番号は完全SHA参照とみなさない。これらはGit文書照合の範囲で、原票・owner/claim・取引受領・QA・画面上完了状態の独立確認ではない。
+
+### その他の後着・残件状況
+
+B51代替P346の追記は通常laneのref・本文・owner/claim・業務原票を提示していない。Commercial P309は正規tracker等の新原票を示していない。これらは代替/報告文書の状態として読み、B51通常laneや商業業務の実受入に読み替えない。今回のGit cutoff照合では、B04/B06取引原票、item08行別一次原典、Clarify項目4/5/6の原証跡、P210/P283/P305訂正原典、Windows原票11群、CMD1020の新しい原票は確認していない。既知の未取得状態を維持する。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品、job/queue/runner・モデル・設定変更、判定変更・PASS格上げなし。未取得は推測で補っていない。
+
+### やりのこしたことは？（巡回311）
+
+- B04/B06のowner・claim、注文から受領・QAまでをつなぐ正規原票。
+- item08 B01–B15の行別一次原典・locator・確認日・receipt・custodian。
+- Clarify項目4の訂正commit/private ref inventory、項目5/6の履歴・receipt・ACK・保存先検索証跡。
+- P210/P283等の訂正原典とP305 SHA誤記の作成元訂正。
+- Windows原票11群とCMD1020証跡（`BLOCKED`維持）。
+- B51通常laneの現行ref・業務原票。
+- P291のCORE後着収載確認。
+- P310のHQ P297での収載は確認済み。Buildは最新P290で未収載のため、P310を含む後続Build cutoffで再確認する。
