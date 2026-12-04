@@ -9988,3 +9988,59 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 `patrol-307.md`はP325 `3a7528ed1e92d03b18fdac1fba2e830515d63ecf`、parent P324 `61676b8ef8d8bd4e703889cb9820c09b11e9514c`、B16 path/blob `codex/returns/businesses-16-50.md` / `8857826ab76602643b0ece7088648a940ac3e4f8`の完全tupleを記載。Build P307は、P325のcommit subject・本文をP325とし親を提示SHAと記録する一方、以前の親commit自体はP324表記だったことと、過去依頼での番号/SHAの誤結合の出所が不明である点を未解決としている。このcutoff記載はGit上の文書照合であり、業務原票・receipt/QA・画面完了の独立証拠ではない。
 
 CORE P338の本文におけるP325参照はcutoff一覧中のSHAのみで、path/blobの完全tupleではない。B1 P329、B51代替P365にも完全tupleなし。Build P307が新たに追加された後も、SHA/番号対応差の作成元訂正原典や業務原票は未取得のまま。
+
+## 巡回327 — P326先端照合・後続cutoff確認（2026-12-04 JST）
+
+### 前回完了と開始時先端の照合
+
+巡回326完了本文を実読し、報告SHA `274eae49b17ce7fd8ec840ff20a508610a83fab9` と開始時の `git ls-remote` による `codex/businesses-16-50-return` 先端を照合した。両者は一致した。fetch後のHEADも同SHA。P326はparent P325 `3a7528ed1e92d03b18fdac1fba2e830515d63ecf`、subject `Record patrol 326 cutoff and evidence follow-up`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、Git commit時刻17:31:43 JST。対象path `codex/returns/businesses-16-50.md` のblobは `b401d03adc9d27d73e3685036e8d379a947b6972`。commit metadataは完了画面の時刻・業務原票の受領時刻とは区別する。
+
+### 開始時に実測した後続cutoff
+
+作業開始時の `git ls-remote` で対象refを測定後、fetchしてcommit、parent、本文、対象path/blobを照合した。次表のGit日時はcommit metadataであり、画面完了時刻を示さない。
+
+| レーン / cutoff | commit / parent / Git時刻 | 実読path — blob | P325/P326との関係 |
+|---|---|---|---|
+| B16 P326 | `274eae49b17ce7fd8ec840ff20a508610a83fab9` / P325 `3a7528ed1e92d03b18fdac1fba2e830515d63ecf` / 17:31:43 | `codex/returns/businesses-16-50.md` — `b401d03adc9d27d73e3685036e8d379a947b6972` | 開始時先端・照合対象。 |
+| Build P307 | `2a1b388c7f72a07fdd15daf9ec611e0c2a1b1ed6` / P306 `ad378b72a56ed6b1a9acd169bbd2478385457b06` / 17:29:42 | `codex/returns/build-out/patrol-307.md` — `9faea5d58650710a900dbfaa084cba4ace3024ae`; `FINAL-v2.md` — `f55263799edefb934a23c5f529563f263aab8ed9` | P326より前のcutoff。P325のcommit/parent/path/blob tupleを記載。P326未収載はこの時系列から判断しない。 |
+| HQ P313 | `1e98a79281a328f2770c76cf219c395943cd62b6` / P312 `9b1b9a270cbfc0d4f8616d872c5fa977c3fc22e8` / 17:28:20 | `codex/returns/hq.md` — `e0ff3ff9bbfd8863896d4b07f1bc484ed197b42f` | P326より前のcutoff。P325のSHA/parent/path/blobを記載。P326未収載の判定には使わない。 |
+| 事業1–15 P330 | `7a0574208ce265fd0f18ee4a62946c332ec147cf` / P329 `ae21f17b849585a6c3de10e3fb535d6eec50b7ab` / 17:32:36 | `codex/returns/businesses-1-15.md` — `ae1abafd8379a4df49e81e2d8f4229e8be59bb97` | P326より後のcutoff。P326のSHA `274eae49…`、parent P325 `3a7528ed…`、B16 path、blob `b401d03…` の完全tupleを記載。公開Git文書への収載であり、業務原票の独立確認ではない。 |
+| B51代替P366 | `f5336535c5f2b6c1797cb0f1ff96b061d879c160` / P365 `3bd5d6d873b0acba69897e710ba501aa0af600ca` / 17:36:34 | `codex/returns/businesses-51-100-alt.md` — `69a0c553efbe16d02160715ce28849ac15a06954`; 通常lane `codex/returns/businesses-51-100.md` — `88e54edfef2845a68937cdfed037e07e70a2d5c9` | P326より後のcutoff。本文はP326の指摘を受けP325のSHA/path/blobを補足するが、P326のSHA・parent・path/blob完全tupleは確認できない。代替laneであり通常laneの証跡ではない。 |
+| Commercial P324 | `c06efe5b62df481b9d14d709498314298848dc75` / P323 `6e3f058e0f0cd2f2413833355c834dff31683598` / 17:22:12 | `commercial-execution.md` — `3d79aa4a63c0cd015434e6de99f351a11c69924e`; `commercial-owner-handoff.md` — `6e031d160718068229921c26c37779b2c0106c34`; `divisions/commercial-execution.md` — `b32d045d81313a559e17f6295f996f607f0ccb89` | P326より前。P325の文書参照は一部あり、P326後続cutoffとしては扱わない。tracker一次原票未取得。 |
+| CORE P338 | `af70748d2d7e6817b39247941fbef3ea884bfd3c` / P337 `cb04d606e815cca3271e9b870eefcbc0af37a1f9` / 17:25:52 | `codex/returns/core.md` — `5768bc5a8f9a05ccf8ebd29d31d2704cadd79ae9` | P326より前。P325の言及は完全tupleでなく、P326後続cutoffの判断には使わない。CMD1020 `BLOCKED`維持。 |
+| Clarify固定ref | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | 固定ref。Clarify #4訂正commit/private refs inventoryは未取得。 |
+
+開始時の最新refsではBuild P307とHQ P313がP326より前であり、その本文にP326がないことを後続cutoffでの未収載とは解釈しない。B1 P330はP326の完全tupleを記録した。B51代替P366はP326の指摘とP325の補足参照を記すが、P326完全tupleや通常laneの証拠ではない。Commercial P324・CORE P338もP326より前のcutoff。これらは公開Git文書の範囲であり、画面完了、業務原票、owner/claim、receipt/QAを独立に確認したものではない。
+
+### P325の番号・SHA結合差
+
+Git履歴ではP325 commit `3a7528ed1e92d03b18fdac1fba2e830515d63ecf` のsubject・B16本文節は巡回325で、parent `61676b8ef8d8bd4e703889cb9820c09b11e9514c` は巡回324として記録されている。HQ P313とBuild P307はP325のSHA、parent、B16 path/blobのtupleを文書化し、B1 P330およびB51代替P366にもP325のSHA/path/blobへの文書上の言及がある。B51 P366はP326の指摘を受けた補足として記載する。しかし、依頼・画面・作成元の訂正原典は今回も取得できず、巡回番号とSHAを結び付ける元記録の差は未解決のまま維持する。後続文書への参照を訂正原典や業務証跡に読み替えない。
+
+### 継続する未取得・未解決事項
+
+- 特別5件を含む35事業の現行原票・確認日・named owner/claim・receipt/QAおよびrow/key照合。P289「6社対応」の原典一覧・完全収載。
+- B51通常laneの正規ref・本文・完了証跡。B51代替laneは通常laneの証明ではない。
+- 既存7 jobの正規ID・全履歴・receipt・設定監査・宛先側独立重複照合・7日安定記録。Windows原票11群/private manifest/receipt、CMD1020のissuer ACK・execution・receiver側証跡。CMD1020 `BLOCKED`維持。
+- Commercial trackerの正規所在・custodian/claim・公式照合日の一次原票。
+- P210 cutoff表不一致、P215/CAPEX-015、誤ラベル・parent/blob等参照差の作成元訂正原典。P210 cutoff表不一致は未解決。
+- Clarify項目4の訂正commit、private refs全件inventory、P266/P267の権威時点記録。Clarify項目4は未解決。
+- P325番号/SHA結合差の作成元原典。Build/HQにおけるP326以降の後続cutoffは今回の実測では未着。P326はB1 P330に完全tupleがあり、B51代替P366には完全tupleなし。後続cutoffの継続確認が必要。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。未取得・未着を推測で補っていない。
+
+**やりのこしたことは？（巡回327）** 特別5件を含む35事業の現行原票・owner/claim・receipt/QA、P289原典一覧、B51通常lane、7 job・Windows原票11群・CMD1020、Commercial trackerの一次証跡を取得・照合すること。P210/P215/CAPEX-015・誤ラベル・参照差の訂正原典とClarify #4/private refs/P266/P267の権威記録、P325番号/SHA結合差の作成元原典を取得すること。後続HQ/Build cutoffでのP326収載と独立検証範囲、およびB51通常laneの状態を継続確認すること。
+
+### 再測定後着cutoff — HQ P314・B1 P331・Commercial P325・CORE P339
+
+作業中に再度 `git ls-remote` とfetchを行い、開始時の表より後に進んだrefを別cutoffで実読した。以下はその時点の最新公開Git文書であり、開始時cutoffに遡及させない。
+
+| 後着cutoff | commit / parent / Git時刻 | 実読path — blob | P326の確認範囲 |
+|---|---|---|---|
+| HQ P314 | `ad9160f7d83b49b8e37e8427fd9bf8e86bb964f4` / P313 `1e98a79281a328f2770c76cf219c395943cd62b6` / 17:38:25 | `codex/returns/hq.md` — `6d08e6727afcb91fb7b0f19588a3cb6e918c8b12` | P326 `274eae49b17ce7fd8ec840ff20a508610a83fab9`・P325 parent・B16 path/blob `b401d03adc9d27d73e3685036e8d379a947b6972` の完全tupleを記録し、Git treeと一致。文書・Git objectの確認であり業務原票やQAの確認ではない。P325の作成元・番号/SHA誤結合は未解決と明記。 |
+| B1 P331 | `38c7f7dbcbaa6635df4e10351107dced3213f209` / P330 `7a0574208ce265fd0f18ee4a62946c332ec147cf` / 17:39:24 | `codex/returns/businesses-1-15.md` — `085d3da4da86d077de99dba049601a1a90349630` | 累積表にP326の完全tupleあり。B1 P330の本文にもP326 tupleがあり、B1 P331はその後着cutoff。業務原票の独立検収ではない。 |
+| Commercial P325 | `0bdc9a80997041bb72f19cfa6916dcb67ab002dd` / P324 `c06efe5b62df481b9d14d709498314298848dc75` / 17:38:54 | `codex/returns/commercial-execution.md` — `89df7e58dc26d2944c23615bdbab3c8948077a1f`; `codex/returns/commercial-owner-handoff.md` — `75ad6605e3433db7eed53789fcedc07d5ae191bf` | P326のSHA・parent・B16 path/blob tupleを記載。Git文書上の収載であり、正規tracker、owner claim、業務receiptの原典取得を意味しない。 |
+| CORE P339 | `7ad9f00460662d058a208248d6943b00df12f317` / P338 `af70748d2d7e6817b39247941fbef3ea884bfd3c` / 17:37:21 | `codex/returns/core.md` — `490fb10a9b923878da393da8699e729057a6db78` | 累積cutoff一覧でP326 SHAへの言及を確認したが、P326の完全path/blob tupleはこの文書から確認できない。P325参照差は未解決。CMD1020 `BLOCKED`。 |
+| Build P307 | `2a1b388c7f72a07fdd15daf9ec611e0c2a1b1ed6` / P306 `ad378b72a56ed6b1a9acd169bbd2478385457b06` / 17:29:42 | `codex/returns/build-out/patrol-307.md` — `9faea5d58650710a900dbfaa084cba4ace3024ae`; `FINAL-v2.md` — `f55263799edefb934a23c5f529563f263aab8ed9` | 再測定時も先端不変でP326より前。P326不記載を後続未収載の証拠とは扱わない。 |
+| B51代替P366 | `f5336535c5f2b6c1797cb0f1ff96b061d879c160` / P365 `3bd5d6d873b0acba69897e710ba501aa0af600ca` / 17:36:34 | `codex/returns/businesses-51-100-alt.md` — `69a0c553efbe16d02160715ce28849ac15a06954` | P326の指摘を受けてP325のSHA/path/blobを補足する記載。P326の完全tupleは確認できず、通常laneの確認でもない。 |
+
+この再測定では、後着HQ P314・B1 P331・Commercial P325にP326の完全tupleがあり、CORE P339はSHA言及のみ、Build P307はP326より前のcutoff、B51 P366はP325補足のみだった。いずれも公開Git文書上の参照範囲に限り、現行業務原票・owner/claim・receipt/QA・画面完了時刻の独立確認とは区別する。再測定時点の自部門refはP326 `274eae49b17ce7fd8ec840ff20a508610a83fab9`のまま。
