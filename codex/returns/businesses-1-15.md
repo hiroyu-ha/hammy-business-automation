@@ -12499,3 +12499,49 @@ P210 cutoff表不一致とClarify項目4は未解決。P210訂正原典、Clarif
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル・設定・job・queue・runnerは変更していない。
 
 **やりのこしたことは？（巡回380）** P379の後続Build/HQ完全tuple確認、P210/Clarify #4の訂正原典とprivate refs、B04/B06・item08行別原票、Clarify #5/#6証跡、P283/P305訂正原典、Windows原票11群/CMD1020、B51通常lane、P291 CORE収載、既存7 jobとCommercial trackerの独立証跡確認が残る。
+
+
+## 巡回381 — 巡回380完了実体と後続レーンcutoffの照合
+
+### 巡回380報告と開始時先端
+
+開始時の `git ls-remote --heads origin` で `codex/businesses-1-15-return` は `186694033c2518fa439b5f3868f48f20824e18aa`。巡回380報告SHAと一致し、fetch後のHEADも同じだった。巡回380のGit実体は parent `cbfa9a623d64a959a5d4afa276d22d35dc6782d0`、path `codex/returns/businesses-1-15.md`、そのcommit時点のblob `0b0d5f753839508406f27f7a0552e42b3dcc2216`、subject `Record patrol 380 cutoff verification`。author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。完了本文を当該blobから実読した。報告されたUI完了時刻（2026-12-05 05:04:25）とGit commit時刻（2026-12-05 05:04:15 +09:00）は別値として扱い、同一視しない。作業identityを指定値に設定し、編集前の `git log` でauthor/committerを確認した。
+
+開始時の関連ref snapshot：Build `1f1396ae2171c0abdc4572455311ad9ee075c9dc`、HQ `c08162f61dad0a62f2d056ecd6740fbe2ecd79e4`、B16–50 `22079d4754e1d15fa1f792b821382a844f6da6f6`、B51 `35c9cc72d20e77cdcc750146c3a70e80a44b6a3e`、Commercial `7e86716273d90e5737bc9918921217153557b134`、CORE `93c5cc530d7026b88c33bc789c1909e33655d342`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。これらのref先端を測定時点のcutoffとして保持し、各commitの親と文書を確認した。
+
+### 開始cutoffでのP380収載
+
+| レーン / 開始時先端 | parent | 実読文書 — blob | P1–15 P380 `186694033c2518fa439b5f3868f48f20824e18aa` |
+|---|---|---|---|
+| Build `1f1396ae2171c0abdc4572455311ad9ee075c9dc` | `f3ef36336d48d335b65273ce60f28e79ca679bc8` | `codex/returns/build.md` — `56104b7421079b09563518275942c1e231356ad0` | 完全tuple（SHA、parent `cbfa9a623d64a959a5d4afa276d22d35dc6782d0`、path、blob `0b0d5f753839508406f27f7a0552e42b3dcc2216`）を確認し、Git実体と一致。 |
+| HQ `c08162f61dad0a62f2d056ecd6740fbe2ecd79e4` | `eefd2f48651d1a15e734b27b5eb7d0a7f02d754c` | `codex/returns/hq.md` — `015e718c2160f40bfab0e0ff815a1eafa8180021` | P380完全SHAなし。開始cutoffでは収載未確認。 |
+| B16–50 `22079d4754e1d15fa1f792b821382a844f6da6f6` | `0b58f717c23f2bb94b440d9a802ce95e144b2aa4` | `codex/returns/businesses-16-50.md` — `dd65cd5bad80e04d077ef58f8a08112baac2645a` | P380完全SHAなし。開始cutoffでは収載未確認。 |
+| B51 `35c9cc72d20e77cdcc750146c3a70e80a44b6a3e` | `1eebc6442f278e7373b4ae2cf306d8f06d002950` | `codex/returns/businesses-51-100.md` — `bb7e1b40bd3a3ed0f4236a1021c807fef43e74cc` | P380完全SHAなし。B51通常laneの業務原票は未確認。 |
+| Commercial `7e86716273d90e5737bc9918921217153557b134` | `121bb9943a42be8647e69b511fccc9a1d2fb6d7a` | execution `codex/returns/commercial-execution.md` — `83181ba249b33200d42be533fd637233067931b5`; handoff — `77f7d3465007efd152e5dec0982db60c0d6ab92b`; division — `55158fa24c6b9dab578a1fb7117eb2f4e556b362` | P380完全SHAなし。開始cutoffでは収載未確認。 |
+| CORE `93c5cc530d7026b88c33bc789c1909e33655d342` | `f20efc441bc9fb76dc41fe9aac5d477ec4de1311` | `codex/returns/core.md` — `c68976e025576536b8cd14811901b1ccfc7958c2` | P380完全SHAなし。開始cutoffでは収載未確認。 |
+| Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | `ccc8589c4e5fc772719e2d57dea8f46864193343` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | 固定ref。項目4未解決。 |
+
+### 開始後に再測定・実読したcutoff
+
+開始後の `git ls-remote` 再測定ではHQ、B16–50、Commercial、COREが前進していた。開始時refと混ぜずに各後着先端を正確なrefspecでfetchし、commit差分・parent・path/blobを読んだ。BuildとB51は先端不変だった。
+
+| 後着レーン先端 | parent | 実読文書 — blob | P380確認 |
+|---|---|---|---|
+| HQ `9c9a37081ffa4ac23af8ee89c2154bcfbb2e50ec` | `c08162f61dad0a62f2d056ecd6740fbe2ecd79e4` | `codex/returns/hq.md` — `cae7ed20ac9f83b28244333cd769e654bcb4587d` | P380のSHA・parent・path/blobを記載した完全tupleを確認し、Git実体と一致。 |
+| B16–50 `f1f33ef7193616166132238ad15f362736479e29` | `22079d4754e1d15fa1f792b821382a844f6da6f6` | `codex/returns/businesses-16-50.md` — `0ea794c827935bfad3ab7630ff4eb9ff742f1c2c` | P380のSHA・parent・path/blobを記載した完全tupleを確認し、Git実体と一致。公開返却間の相互参照。 |
+| Commercial `4e36e798527aadc33d60a3867aa2f83a00fd3216` | `7e86716273d90e5737bc9918921217153557b134` | execution — `7bca0ba93dda7e1d0baabfa1374e4245590a9391`; handoff — `92a27a9a5a40d7470b04816aaf39a036baed7bd7`; division — `bc8410bf31f7469151dfd9ee2bfaeba9cfa9fe15` | ref snapshotにP380 SHAはあるが、本文・parent・path/blobの完全tupleとしての確認ではない。tracker正本・custodianも未取得。 |
+| CORE `3a130970f2abf390c456e91cd98fbf1165e52feb` | `93c5cc530d7026b88c33bc789c1909e33655d342` | `codex/returns/core.md` — `f169f7806908b8a7310331fab6740052c005faca` | P380完全SHAなし。後着cutoffでも収載未確認。Windows原票11群未確認、CMD1020は `BLOCKED`。 |
+
+結論：開始cutoffでBuildの完全tupleを確認。後着HQとB16–50でも完全tupleを確認した。CommercialはSHA-only snapshotにとどまり、COREとB51通常laneでは完全参照を確認できない。公開返却間のtuple照合は業務原票や独立した受領・QA証明とは異なる。開始後再測定における自部門refは引き続きP380 `186694033c2518fa439b5f3868f48f20824e18aa` だった。
+
+### 追加後着 — Build P363
+
+最終確認前の再測定でBuildが `1f1396ae2171c0abdc4572455311ad9ee075c9dc` から `1e5e2a561d03928f5fd3ae97330b6f395a00c70b` へ進んだため、別cutoffとしてfetch・実読した。P363のparentは `1f1396ae2171c0abdc4572455311ad9ee075c9dc`、subject `Aggregate patrol 363 lane follow-ups`、`codex/returns/build.md` blob `6ac399d8ea73b669cdcfb5b6bf76106a05bb340e`。差分はP362の集約記録と指定6件のGit tuple照合を追記している。表にP1–15 P380のSHA `186694033c2518fa439b5f3868f48f20824e18aa`、parent `cbfa9a623d64a959a5d4afa276d22d35dc6782d0`、path `codex/returns/businesses-1-15.md`、blob `0b0d5f753839508406f27f7a0552e42b3dcc2216` があり、各値はGit実体と一致した。P363の完全tuple照合は公開集約文書間の確認で、業務原票による独立検証ではない。直後の再 `git ls-remote` ではBuild P363が継続先端で、他の関係refも前回取得値から変化していなかった。
+
+### 継続未解決事項と境界
+
+P210 cutoff表不一致とClarify項目4は未解決。P210訂正原典、Clarify項目4の訂正commit/private全ref inventory、B04/B06のowner・claimおよび注文から受領・QAまでの原票、item08 B01–B15の行別一次原典・locator・確認日・receipt・custodian、Clarify項目5/6の全履歴・receipt・ACK・保存先検索証跡、P283/P305等の訂正原典、Windows原票11群・CMD1020証跡（`BLOCKED`維持）、B51通常laneの現行refと業務原票、P291のCORE後着収載、既存7 jobの独立証跡とCommercial tracker正本は未取得または未確認のまま。持ち主・所在・custodianは取得できていないため推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル・設定・job・queue・runnerは変更していない。
+
+**やりのこしたことは？（巡回381）** P210訂正原典、Clarify項目4の訂正commit/private ref inventory、B04/B06とitem08の原票、Clarify項目5/6証跡、P283/P305等の訂正原典、Windows原票11群・CMD1020、B51通常lane、P291のCORE収載、既存7 jobとCommercial trackerの独立証跡確認が残る。
