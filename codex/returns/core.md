@@ -11277,3 +11277,49 @@ P210 cutoff表不一致とClarify項目4は未解決のまま。P210/P214/P283�
 | B1 P355 | `e57d8310e8aa3d96aeea049f5b8d3c54154f5c9b` / P354 `25ea5925cbe9a01bcb8edd30a3b5a8eaa612018f` / 23:18:06 | `codex/returns/businesses-1-15.md` — `d268e861c5b767f6e1146869dd91fd8bec75916f` | P355 cutoff table includes the complete P366 tuple. This is public cross-reference only, not independent business/receipt evidence. |
 
 P334更新文書では、B16 P353/B51 P400/P401からWindows・job証跡の独立原票は増えず、7日安定日数も加算しない旨が記録されていた。P349の公開履歴にも商業trackerの一次原票やcustodianの独立確認はない。後着したP401/P334/P349/P355のいずれも、11群の受領数・内訳を独立に確定する原票ではない。
+
+## 巡回369 — P367照合、最新返却cutoffの実読
+
+### 前回完了・開始先端照合
+
+巡回368は分割短縮版としてls-remote・fetch・identity署名確認のみを実施し、commit/pushをしていない。報告SHAは巡回367先端 `8a62a58f0b575c1986b469769c8d26d598f21bd5` の継承値。今回の開始時 `git ls-remote` でも `refs/heads/codex/core-return` は同じSHAであり、巡回367報告先端と一致した。fetch後のP367はP366 `526f19c58227375205e9f44831709657070fb2c3` の子、`codex/returns/core.md` blob `86987ccf35d5cee7fe0594b7daa63caa2e4fae9f`。巡回367完了本文を再読し照合した。worktree clean。Git identity `LPアトリエハマ <lpatorieham@gmail.com>` を設定し、開始HEADのauthor/committer署名を最初のcommit前に確認した。
+
+### 開始cutoffと本文/path/blob
+
+開始時の `git ls-remote` 先端から関係refをfetchし、最新の返却本文とcommit parent、path/blobを照合した。表のSHA参照は公開文書間の照合であり、独立した業務原票・private receipt・現owner/claim証拠とは区別する。
+
+| レーン / 開始cutoff | commit / parent | 実読path — blob | P367との関係・留保 |
+|---|---|---|---|
+| CORE P367 | `8a62a58f0b575c1986b469769c8d26d598f21bd5` / P366 `526f19c58227375205e9f44831709657070fb2c3` | `codex/returns/core.md` — `86987ccf35d5cee7fe0594b7daa63caa2e4fae9f` | 巡回367本文を再照合。 |
+| HQ P345 | `7157c96625bf6a80653c16a865b05d3bcd59b718` / P344 `930ead1fa3175b9fe410c1794ee5ee12ce34018f` | `codex/returns/hq.md` — `1cf325998c59b8fcb43068464637f35cd5b61bb8` | P367の完全tupleを後着表に記載。Windows/CMD1020の独立受領証跡はないと明記。 |
+| Build P337 | `3112dd1c6bf7a9c3a3326970810b83d3f404aa11` / P336 `569833469a147d4d06358812b578aa5749056165` | `codex/returns/build-out/patrol-337.md` — `42519fa086804f7b7fd670ad2fd974ae61ef388c` | P367完全tupleをcutoff表に記載。独立Windows/CMD1020証跡なし、P210/Clarify #4未解決、CMD1020 BLOCKED。 |
+| 事業1–15 P358 | `f39a83941a3b7fcb7abbe67cc9de96498ca0f4b9` / P357 `9ba31af6b7d88566d6366cd8315ae2a4610617ee` | `codex/returns/businesses-1-15.md` — `617ab325772fc8971f2379a3106f70dc227c3b9b` | 本文のcutoff表にP367完全tupleあり。公開参照で、業務・receipt証跡とは別。 |
+| 事業16–50 P356 | `9130263c0ed1d99ee1b62c784dd93de9d9a391d4` / P355 `0e2813cbfed0fe55854138fb326a85d1ee433b93` | `codex/returns/businesses-16-50.md` — `4257c35a7688b68b166f152a6be84cdc607f43b6` | P367 tupleを本文に記載するが、P355以前のcutoff記録と区別している。巡回350/351番号差・P351指示SHA文字列差は未解決。 |
+| B51公開ref P401（代替path） | `a39275fc04953c734b5365963f25d05010b8e6c4` / P400 `20173b83da2905c160b21fcf477f7572339e4b8c` | `codex/returns/businesses-51-100-alt.md` — `02474ed98d20bb2ff4eeb1b33718fe350ede8775`; 通常path blob `88e54edfef2845a68937cdfed037e07e70a2d5c9` | P367完全SHAは本文に見当たらず。branchの更新対象は代替ファイルで、通常B51 laneのref・本文・業務証跡ではない。 |
+| Commercial P349 | `94b32b82826ad6e0378d97069609549a8630421c` / P348 `1df546287309de76c638051e9a466f1d2d0f16b7` | execution `codex/returns/commercial-execution.md` — `d71a2fe8c83b3c7e622decb9f236cfb082cb9f91`; owner-handoff — `886bfab3f36a0d538331571d464ea1c0dfb17be0`; division — `dec8324b0332ed74f0ef14150b324ad8a29e4062` | P367より前のcutoff。tracker正本・custodian・公式照合日の一次原票は未取得。 |
+| Clarify固定ref | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / parent `ccc8589c4e5fc772719e2d57dea8f46864193343` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | 先端不変。Clarify項目4は未解決。 |
+
+### 最新本文の差分と受入状態
+
+HQ P345、Build P337、B1 P358、B16 P356を実読した。HQ/Build/B1/B16の公開記録にはP367 tupleの記載があるが、B1/B16では過去cutoffとの関係を限定している。Commercial P349はP367より前、B51 P401は代替pathのみで、いずれもP367の完全収載確認には数えない。これらの参照は公開返却の整合確認に限り、独立したWindows原票、private manifest/receipt、issuer ACK、receiver確認、owner/claimまたは業務receiptを提供しない。
+
+今回実読した最新の公開返却から、新しいWindows原票bytes、private受領manifest/receipt、独立した受領記録は確認できなかった。従って受領数と群別内訳は独立確認できず、数値を推測していない。各群のhash・size・取得UTC・run/cycle・execution ID・snapshot/mapping照合も未了。CMD1020は `BLOCKED` 維持。根拠原本または適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。
+
+P210 cutoff表不一致とClarify項目4は未解決のまま。P210/P214/P283等の訂正原典、P266/P267権威時点、owner/claim記録、既存7 jobのread-only履歴・receipt・監査・宛先照合・独立重複照合・7日安定証跡、CORE item 16/19、商業tracker一次原票、B51通常laneの正規ref・本文・業務証跡、各レーンの参照差・番号差の作成元訂正根拠も未取得または未確認。推測で補っていない。
+
+既存未送信キューには触れていない。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。job、queue、runner、model、settingsの変更なし。
+
+**やりのこしたことは？（巡回369）** Windows原票11群とprivate manifest/receiptの受領・群別照合、CMD1020の根拠原本・適合attestation・issuer ACK・拒否execution原票・receiver側確認（BLOCKED維持）、P210 cutoff訂正原典、Clarify項目4訂正commit/private refs、P214/P283等の訂正根拠、P266/P267権威時点、owner/claim記録、既存7 jobのread-only証跡と7日安定証跡、CORE item 16/19、商業tracker一次原票、B51通常laneの正規ref・本文・証跡、各レーンの参照差・番号差の訂正原典の取得・照合が残る。
+
+### 読了後に確認した後着cutoff
+
+本文・path/blobの初回照合後に `git ls-remote` を再実行したところ、HQとBuildのrefが開始時cutoffから前進していた。fetchして別cutoffとして実読し、他refはこの再測定時点で変化していないことを確認した。
+
+| 後着lane / cutoff | commit / parent / Git時刻(JST) | 実読path — blob | 照合結果と限界 |
+|---|---|---|---|
+| HQ P346 | `e5fe34b842041702302138e3d5ce48fb972da1c9` / P345 `7157c96625bf6a80653c16a865b05d3bcd59b718` / 23:57:21 | `codex/returns/hq.md` — `b3bb3d74b5b3ac08096baef1d4fb315cd528ad93` | P346本文のcutoff表にCORE P367の完全tuple（SHA、P366 parent、`codex/returns/core.md`、blob `86987ccf35d5cee7fe0594b7daa63caa2e4fae9f`）があることを確認。公開文書の参照照合であり、Windows原票・CMD1020の独立証跡ではない。|
+| Build P338 | `3945f20714993bd68a6c6d2d5636de7777762e8b` / P337 `3112dd1c6bf7a9c3a3326970810b83d3f404aa11` / 23:59:46 | `codex/returns/build-out/patrol-338.md` — `effe1b3442c896bc43b07dbdf587b777dad0f9a5`; 同commit更新 `codex/returns/build-out/FINAL-v2.md` — `e04272fd9a9744f91aecf61fd2dd1c9a0f7e8372` | P338本文のcutoff表でCORE P367完全tupleを確認。関連集約文書もpath/blob照合した。公開集約は業務原票・受領receipt・独立QAではない。 |
+
+B1 P358（`f39a83941a3b7fcb7abbe67cc9de96498ca0f4b9`、`businesses-1-15.md` blob `617ab325772fc8971f2379a3106f70dc227c3b9b`）にもP367完全tupleの公開参照がある。B16 P356（`9130263c0ed1d99ee1b62c784dd93de9d9a391d4`、`businesses-16-50.md` blob `4257c35a7688b68b166f152a6be84cdc607f43b6`）は過去cutoff表にP367を載せる一方、P356自身の評価cutoffがP355であることを区別しており、P356の新たな独立検証とは扱わない。B51の実測refは代替pathのみで、P367完全tupleや通常laneの本文・証跡は確認できない。商業P349はP367より前のcutoffである。これらの公開相互参照は、業務原票・private manifest/receipt・owner/claim・独立QAの取得を意味しない。
+
+最終再測定でも各refは上記値のまま。開始cutoffと後着cutoffを混同せず、未着・未取得の内容を補っていない。
