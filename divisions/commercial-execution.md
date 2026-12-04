@@ -3096,3 +3096,13 @@ Driveのread-only検索で追跡表候補の7タブを既存範囲内で走査�
 
 
 後着B51代替P341（`e7496a3cc7e9ac05442f36db820cee939d092641`、parent P340 `cb8c4cbccaaefaff6e7b057a4d510d24e1855f27`、path `businesses-51-100-patrol341.md`、blob `8811b5243e9df42f8648210d6efb3482536ce98e`）も実読。代替文書cutoffの確認であり、通常lane・業務原票・P297/P298の完全参照・公式照合日証跡は未取得。
+
+## 巡回307 — cutoff・未取得項目
+
+開始時の自部門先端1ecf84c6f7830b368d8be8560c77d53bf90497e8は巡回306完了SHAと一致。HQ P294、Build P286、B1 P307、B16 P306、B51代替P341、CORE P314を別cutoffで実読した。P305の完全文書参照は複数laneでGit上確認したが、業務原票やHQ独立受入の証明ではない。P297/P298の完全3文書参照を新cutoffで独立照合した証拠は未確認。
+
+Drive追跡表候補は7タブの既存範囲で「照合日」0件。「最終更新」欄・revision metadataは公式照合日ではない。正規tracker/custodian/ACL、assignment/claim、公式date field/latest audit原票は未取得であり、公式最新照合日も未取得。P210等の訂正原典、B1/B16 P305レーンラベル差、B51通常lane、Windows11群/CMD1020、Clarify #4、job監査/receipt/7日安定も未取得。STOP/HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回307）** trackerと公式照合日原票の取得・本部照合、権威原典と訂正、B1/B16 P305参照差、B51通常lane証跡、P297/P298、Windows/CMD1020、Clarify #4、job監査/receipt/安定記録が残る。
+
+最終再測定でB51代替P342とCORE P315へ前進。CORE P315はB1 P314完全参照・B51通常lane P300参照が未確認とし、Windows/CMD1020原票も追加していない。P297/P298の完全3文書参照を新規cutoffで独立照合した証拠なし。詳細commit/path/blobはexecution返却に記録。

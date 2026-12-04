@@ -3772,3 +3772,15 @@ Driveのread-only追跡表候補では7タブの既存boundsを走査し、各�
 
 
 後着B51代替P341 `e7496a3cc7e9ac05442f36db820cee939d092641`（parent P340 `cb8c4cbccaaefaff6e7b057a4d510d24e1855f27`、path `businesses-51-100-patrol341.md`、blob `8811b5243e9df42f8648210d6efb3482536ce98e`）も別cutoffとして実読し、P340参照をtree照合した。代替laneの文書確認のみ。通常B51業務証跡、公式照合日、P297/P298完全3文書確認は未取得。
+
+## 巡回307 — 後着cutoffと原典追跡
+
+巡回306完了SHA 1ecf84c6f7830b368d8be8560c77d53bf90497e8は開始時git ls-remoteと一致し、3返却blobを照合した。HQ P294 40bfea41ed95de4749b6e1781ace5ca080c9b53a、Build P286 cca994d4612724795aed5da5ac7bcd127c355017、B1 P307 e06e78416360a4ad91e554a5d4f32ca5975e1337、B16 P306 aaf5df9f75f03070fb55d62ad2fc329d19e2abe6、B51代替P341 e7496a3cc7e9ac05442f36db820cee939d092641、CORE P314 8d9f3d45ce5083f8be44aa95a429a6bc15910d85を別cutoffで実読。詳細path/blobはexecution返却のP307表に記載。P305完全参照は複数laneのGit文書cutoffで確認したが、B51代替P341は不完全。業務原票・受入・公式照合日は確認していない。
+
+Driveのread-only追跡表候補では7タブの既存boundsに「照合日」一致0件。「最終更新」header・revision metadataは公式照合日field/audit eventではない。正本、custodian/ACL、assignment/claim、date field/latest audit原票は未取得。P297/P298完全3文書参照を新cutoffで独立確認した記録もない。P210等の訂正原典、B51通常lane、Windows11群/CMD1020、Clarify #4、job証跡も未取得。STOP/HOLD50維持、対外送信なし、判定変更/PASS格上げなし。
+
+**やりのこしたことは？（巡回307）** tracker/custodian/ACL・assignment/claim・公式照合日原票の取得と本部照合、P210等の権威原典・参照差訂正、B1/B16 P305レーンラベル差、B51通常lane証跡、P297/P298新cutoff、Windows/CMD1020、Clarify #4、既存job監査/receipt/安定証跡が残る。
+
+### 最終再測定後着
+
+CORE P315 ea41da44cf4d241399d19c2e74cacceb65ee93ea（parent P314 8d9f3d45ce5083f8be44aa95a429a6bc15910d85、core.md blob 73ce469a094878ce0c62552d6b6b305939776e18）とB51代替P342 827b8612d43af668e1f197b43c890e2e341e1621（parent P341 e7496a3cc7e9ac05442f36db820cee939d092641、patrol342.md blob 3fa512ef9811acc9aead1e92c4ff9fa06634ea16）を別cutoffで実読。CORE P315にもWindows/CMD1020原票追加なし。B51通常laneとP297/P298完全3文書参照は未確認。
