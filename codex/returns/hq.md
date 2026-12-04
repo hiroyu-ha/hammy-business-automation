@@ -10986,9 +10986,28 @@ Build P323本文は自身の開始cutoffと作業中の後着cutoffを分けて�
 
 後着確認時に他の対象refの前進はなかった。事業1–15 P344とCORE P357はこの再測定でも未観測・未読、Build P323・事業16–50 P342・商業P337は開始cutoffで実読済みである。未着分を完了扱いせず、SHAや本文を推測で補っていない。
 
+### 作業中に確認した後着cutoff
+
+コミット前の再測定で事業51–100代替refがP390相当からP391相当へ前進していたため、P391を開始時cutoffと分けてfetch・実読した。
+
+| レーン | 後着commit / parent | 実読path — blob | 確認範囲 |
+|---|---|---|---|
+| 事業51–100代替 P391相当 | `0abcc43229a6d46148e3dc7d649b3e4f8c206290` / P390相当 `cdf65d5f94bfcc051581e2801b13752a9a688d6d` | `codex/returns/businesses-51-100-alt.md` — `1aaab9a3eeb94c9a5dbd67a6265c6388b8b41a7c`; 通常path `codex/returns/businesses-51-100.md` — `88e54edfef2845a68937cdfed037e07e70a2d5c9` | P391最小要旨を実読。代替レーンの追記であり、通常laneの返却・業務証跡ではない。 |
+
+P391は開始時cutoffへ遡及させない。通常lane本文は当該観測で変更されておらず、通常laneのref・本文・業務証跡は未確認。
+
+同じコミット前の追測でB1・B16も前進していたため、以下をさらに別cutoffとしてfetch・実読した。
+
+| レーン | 後着commit / parent | 実読path — blob | 確認範囲 |
+|---|---|---|---|
+| 事業1–15 P348 | `6f3a15658e4a0aa9b5a2c5bfb006802c3548b852` / P347 `fb48300ba492e68742cfac8fee5eef85032f468e` | `codex/returns/businesses-1-15.md` — `8ab4626eeb63b2ccd3a36e591595fe841d148031` | P348本文を実読。P347の報告SHAを開始時refと照合した記録であり、新たな業務原票・QAの提示とは確認できない。 |
+| 事業16–50 P345 | `a8bdbbed900c4df91d3551ef4dc7fb6075005b0e` / P344 `d941b2db91cb1de4279217a8b14e74feb04eea7f` | `codex/returns/businesses-16-50.md` — `af1f93a093f7e98ebda3a12b3a07de1a5425ed61` | P345本文・追記を実読。P344の完了SHA・親・path/blobを照合した記録と、後着cutoffの記載を確認。各後着参照は本記録の開始時cutoffへ遡及しない。 |
+
+この追測後の公開ref先端はB1 P348、B16 P345、B51代替P391。各追測先端の本文・親・blobを確認した。ほかの関係refにこの測定後の前進は確認していない。
+
 ### 未解決事項と制約
 
-P210 cutoff表不一致とClarify項目4は未解決のまま。P266/P267権威時点記録、既知参照差の訂正原典、各部門のowner/claim・業務原票・receipt/QA、事業51–100通常lane、商業tracker原票、Windows原票11群とCMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立重複照合・7日安定記録は今回取得できていない。所在・保有者は確認できていないため推測で補わない。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
+P210 cutoff表不一致とClarify項目4は未解決のまま.P266/P267権威時点記録、既知参照差の訂正原典、各部門のowner/claim・業務原票・receipt/QA、事業51–100通常lane、商業tracker原票、Windows原票11群とCMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立重複照合・7日安定記録は今回取得できていない。所在・保有者は確認できていないため推測で補わない。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回331）** 事業1–15 P344とCORE P357の到着後本文を別cutoffで確認すること。P210訂正原典、Clarify項目4の訂正commit/private ref一覧、P266/P267権威記録と既知参照差の訂正証跡、部門別owner/claim・業務原票・receipt/QA、B51通常lane、商業tracker正本、Windows原票11群/CMD1020、既存7 jobの運用監査・独立重複照合・7日安定記録を取得して照合すること。
 
@@ -11066,3 +11085,31 @@ P210 cutoff表不一致とClarify項目4は未解決のまま。P266/P267権威�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未着分を完了扱いせず、job・queue・runner・モデル・設定は変更していない。
 
 **やりのこしたことは？（巡回333）** P210の訂正原典、Clarify項目4の訂正commit/private ref全件一覧、P266/P267権威記録と参照差の訂正証跡、部門別owner/claim・業務原票・receipt/QA、B51通常lane、商業tracker原票、Windows原票11群/CMD1020、既存7 jobの運用監査・宛先側独立重複照合・7日安定記録の取得と照合。
+
+## 巡回334検証
+
+### 前回完了と開始先端
+
+巡回333の完了報告SHA `f871fa4dd9e51f9564f6dcf394ad05fd932c3e43` は、開始時の `git ls-remote` で再実測した `codex/hq-return` 先端と一致した。開始時のHQ本文と巡回333節を実読した。作業identityは `LPアトリエハマ <lpatorieham@gmail.com>`。開始時に測定した関係refをfetchし、対象commit、親commit、本文path/blobを照合した。
+
+### 開始時cutoff
+
+| レーン | 実測先端 / parent | 実読path — blob | 照合内容 |
+|---|---|---|---|
+| HQ P333 | `f871fa4dd9e51f9564f6dcf394ad05fd932c3e43` / P332 `fdbf73674e3ef1c82ac6166dafaf3b80ccdc08e8` | `codex/returns/hq.md` — `3301e93342653befe2690495d51db9c6a9b401fa` | 巡回333節を実読。開始先端は巡回333報告SHAと一致。 |
+| 構築 P325 | `2a34889f996e425ed0bc83e7020a15e36b51f3b4` / P324 `dd4e1a375253d46e0f38ee44ebe253f2c96bec8c` | `codex/returns/build-out/patrol-325.md` — `5369b49b58e4a5d3ab58d3fe357d40197a328971`; `FINAL-v2.md` — `f3204976ee83f0ee6dea5967cfdacd496eed6472`; `checklist-proposal.md` — `839107a048ec3d50e913088d7b8687f4d23ae0ba`; `jobs-dossier.md` — `d31de2a1d187f67e1e6fd666776067f2ccbf0c7c`; `acceptance/checklist-20.md` — `80d51efe898c64e7b495a977465e03b6a7abed9d`; `codex/sessions/registry.md` — `6418f9e0f09b10745040c3d71a9ce079a485ef4c`; `operations/stability-ledger.md` — `da04b5f6db4aec625247685dad6a2cd0e266efdf` | P325集約本文とその変更対象文書を実読。文書中の過去・後着cutoffはP325開始時点の先端と混同しない。 |
+| 事業1–15 P347 | `fb48300ba492e68742cfac8fee5eef85032f468e` / P346 `c031a6b245fa08ec431a520a3c0c40761635014b` | `codex/returns/businesses-1-15.md` — `742add82920452daddd6563c57908c3005b08f95` | P347差分と本文を実読。P346完了SHA・親・blobの照合記録と未解決事項を引き継いでいる。 |
+| 事業16–50 P344 | `d941b2db91cb1de4279217a8b14e74feb04eea7f` / P343 `dfae85c52054588a78e32ea9dbff705ce796f063` | `codex/returns/businesses-16-50.md` — `6d62c1f7339c6f8fcb85e9841679b9831786386f` | P344の本文・追加cutoff記録を実読。P343参照を記載する文書上の収載と業務原票の検証は区別する。 |
+| 事業51–100代替 P390相当 | `cdf65d5f94bfcc051581e2801b13752a9a688d6d` / P389 `c4adc215f7598c88213dfb9251f3d953786eb460` | 代替 `codex/returns/businesses-51-100-alt.md` — `390df1ec7edc289ec42878b0681d70797ad87395`; 通常path `codex/returns/businesses-51-100.md` — `88e54edfef2845a68937cdfed037e07e70a2d5c9` | 代替レーン本文のみ実読。通常レーンの本文・ref・業務証跡を確認したものではない。 |
+| 商業 P340 | `9f6673fb60ec647ea5b68f8edd8ce152aa1f6b82` / P339 `73cebd7ef48f11fb8b0bb36d4df05f969a1809f8` | `codex/returns/commercial-execution.md` — `62bcf100d3bf1853e27c20005c36bb694e95a8af`; `codex/returns/commercial-owner-handoff.md` — `1af30c08c1bb2613cb2bb9bf41f33d2995550b5a`; `divisions/commercial-execution.md` — `47db604673ea8347b48e2deca19e76cf5033f2e8` | P340で変更された3文書の本文・blobを実読。tracker正本を示す独立原票は未取得。 |
+| CORE P359 | `acb43efa4c9a4ef12b3aaad6c48252db03476187` / P358 `cdd5623ee79e5a4aabbbd7f694ab8cae378708fd` | `codex/returns/core.md` — `0773f15293825e1c722a3ec14fb53e07163fad21` | P359本文と差分を実読。Windows原票・receipt等の一次証跡はこのGit本文だけでは確認できない。 |
+
+開始時cutoffからの再測定では、B51代替のみP390相当からP391相当へ前進した。他対象refに追加前進はなかった。P391は別表に後着cutoffとして記録し、P347・P390・P340等の開始時cutoffや各文書内の過去cutoffと混同していない。Git上のcommit・親・path/blob照合は文書整合性の確認であり、画面上の完了、業務原票、現owner/claim、receipt/QAを独立に証明するものではない。
+
+### 未解決事項と制約
+
+P210 cutoff表不一致とClarify項目4は未解決のまま。P266/P267の権威時点記録、既知の参照差の訂正原典、各部門のowner/claim・業務原票・receipt/QA、事業51–100通常レーン、商業trackerの正規所在・custodian・公式照合日の一次原票、Windows原票11群・CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立重複照合・7日安定記録は未取得または未確認。通常レーンや原票の所在・保有者は推測で補わない。
+
+STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。未取得値を推測で補っていない。
+
+**やりのこしたことは？（巡回334）** P210訂正原典、Clarify項目4の訂正commitとprivate ref全件一覧、P266/P267の権威記録、既知参照差の訂正証跡、部門別owner/claim・業務原票・receipt/QA、B51通常レーンのref・本文、商業trackerの正本情報、Windows原票11群/CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立重複照合・7日安定記録の取得と照合が残る。
