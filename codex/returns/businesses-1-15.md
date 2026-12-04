@@ -10161,3 +10161,51 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品、job/queue/runner
 - Windows原票11群・CMD1020証跡（`BLOCKED`維持）。
 - B51通常laneの現行ref・業務原票。
 - P291のCORE後着収載確認。最新cutoff CORE P326では未確認。P317はHQ P304・Build P296/P297で完全tuple参照、Commercial P316 executionでは部分参照。B16 P314・B51代替P353・CORE P326ではP317完全SHA未確認。
+
+## 巡回319 — P317後続cutoff・巡回316完了時刻差の照合
+
+### 前回完了と開始先端
+
+巡回318の報告先端は`228374312f5b6cf7b62dde2338acfbebf4b11e46`。開始時の`git ls-remote origin refs/heads/codex/businesses-1-15-return`も同SHAで一致した。fetch後のHEADは同SHA、parentはP317 `8acf75b93a142ca7a15734fd12398d3aea229ed4`、現返却pathは`codex/returns/businesses-1-15.md`（開始時blob `279e191e779465055397a9ccedb4db006f584a55`）。巡回318の返却本文を実読した。Git identityは`LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 巡回316の時刻・Worked表示の食い違い
+
+| 観測の種類 | 値 | 根拠と限界 |
+|---|---|---|
+| 巡回317指示文に記載された完了表示 | 2026-12-04 14:34:49、Worked for 8m 12s | 指示文が伝える画面値。今回、その元画面の履歴・画面記録は取得できず、独立した画面観測とはしていない。 |
+| 今回の巡回319指示文が伝える画面表示 | 2026-12-04 14:34:58、Worked for 8m 20s | 今回の指示文が伝える値。元画面そのものを今回の実行環境から開けず、独立再観測はできていない。 |
+| P316 Git commit metadata | commit `181eeff8c24a7a584b8bd27d2edad3c1abb8a963`、parent P315 `f03e2f66d1849e9d45a80f789a6dbc1072c0ccd3`、author/committer date `2026-12-04T14:34:46+09:00` | Git objectと履歴から実測。commit時刻は会話の完了時刻・Worked表示の記録ではない。 |
+
+従って、完了時刻の9秒差とWorked値の8秒差は未解消。どちらかを誤記または画面表示差と断定できる根拠はなく、画面の権威ある記録も未取得である。commit metadataでいずれかを補正しない。
+
+### P317の最新後続文書cutoff
+
+開始時に実測した関係branchをfetchし、各commit・parent・path/blobと本文中の完全SHAを照合した。以下はGit文書の相互参照の確認であり、業務原票・受領・独立受入の証跡とは区別する。
+
+| lane / cutoff | commit / parent | 実読path — blob | P317 / P291の確認 |
+|---|---|---|---|
+| HQ P304 | `001e5b0f9ee87f645fe793a317675814f19bc7ba` / P303 `2e1bdcff20a69e4b5075ce376ad7403e8ae48e03` | `codex/returns/hq.md` — `7f83737e97fbb5eb03643f8818748f2344ec016b` | P317 SHAを2回、P291を5回確認。P317はparent/path/blobを伴う行に記録。 |
+| Build P297 | `1e58224bfe464f641b69c85209b7f269d529e2e0` / P296 `78e70c8f92ae50b14ceb9f6a4636cde5672926e6` | `codex/returns/build-out/patrol-297.md` — `b79f74ee90f304aa89b4e4ffa3a49f6b07408af3`; `codex/returns/build-out/FINAL-v2.md` — `e030ac3dc815372303820228ca5ec58699e4756f` | patrol本文にP317 SHAを4回、FINAL-v2に0回。patrol cutoffのP291完全SHAは0回。FINAL-v2の古い履歴参照をこのcutoffの収載と扱わない。 |
+| 事業16–50 P315 | `ba9ab3b57dadf4ff5b87c1ee9071c12aca9abf7a` / P314 `dd59b9860e4a5245a61369ea704d8de0a22adf6b` | `codex/returns/businesses-16-50.md` — `d312d1b8407640340f6a258ddd19de8f99612885` | 文書中にP317 SHAが1回、P291が2回ある。P317の文書参照として数え、B16自身による独立受入や業務証跡とは扱わない。 |
+| Commercial P316 | `72c033c9d853e8e44c434320533aae4daeaa82b1` / P315 `4c7eabae82509c75c8ad85a99e6627a343f8718b` | `codex/returns/commercial-execution.md` — `35fca9a8040bcf1623ae59545c02401e64d8c1eb`; `codex/returns/commercial-owner-handoff.md` — `db956f92e0674ab73625f6457af27019c7571564`; `divisions/commercial-execution.md` — `5761fc21ff7b926cf7562b83c876f29bdc683671` | executionにP317 SHAを2回、handoff・divisionには0回。P317はexecution側だけの部分参照。P291は3文書それぞれで参照あり。 |
+| B51代替P354 | `4a7923f1cd67adb7e2c37540c418e8b055d64a37` / P353 `e41404fbf6533b6e7cbff28e2e9017bdc3dcfc71` | `codex/returns/businesses-51-100-alt.md` — `1a2e4cd884c83e7f2b1bb80f10bca3698521648a` | 文書中にP317・P291の完全SHAなし。代替laneであり通常lane確認にはならない。 |
+| CORE P326 | `2c311ba78b8a589e6628b8815632af9ffbf882fe` / P325 `d13eb3512b9f8f9c2f624c42b9367da07c09261f` | `codex/returns/core.md` — `961751ef1cbe45a0372c220dc19ee392a9e0c9d2` | P317・P291の完全SHAとも0回。P291のCORE後着収載は未確認。 |
+
+P317の文書参照はHQ P304とBuild P297のpatrol本文で完全tupleを確認し、B16 P315でもSHA参照を確認した。Commercial P316はexecutionだけの部分参照。CORE P326とB51代替P354では未確認。P291はHQ/B16/Commercialの各文書に参照がある一方、CORE P326に完全SHAがないため、CORE収載は未確認のまま。
+
+### 継続する未取得・未解消事項
+
+- B04/B06の現owner・claim、注文から提供・受領・QA/受入までつながる正規取引原票。
+- item08 B01–B15の行別一次原典・正規locator・確認日・receipt・custodian。
+- Clarify項目4の訂正commitとprivate ref全件inventory。項目5の既存7 job全履歴・receipt・宛先側照合。項目6の全ACK・全保存先検索完了証跡。
+- P210 cutoff不一致、P283等の参照差の訂正原典、およびP305 SHA誤記の作成元訂正。P210不一致とClarify項目4は未解決のまま。
+- Windows原票11群とCMD1020のissuer/execution/receiver証跡。CMD1020は`BLOCKED`維持。
+- B51通常laneの現行ref・業務原票・owner/claim確認。代替laneでは補わない。
+- P291のCORE後着収載確認。CORE P326では未確認。
+- 巡回316の画面完了時刻・Worked表示の権威ある記録。今回の表示差は未解消。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品、job/queue/runner・モデル/設定変更、判定変更・PASS格上げなし。未取得事項は推測で補っていない。
+
+### やりのこしたことは？（巡回319）
+
+上記の未取得・未解消項目を継続する。特に巡回316の完了時刻差は画面記録が未取得のため未解消、P291のCORE収載は未確認、P210 cutoff不一致とClarify項目4も未解決。
