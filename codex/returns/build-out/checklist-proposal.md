@@ -1470,3 +1470,11 @@ HQ P295、B1 P308、B51代替P343、商業P308、CORE P316の本文を読了。B
 ## 巡回290
 
 HQ P296、B1 P308/P309、B16 P308、B51代替P344/P345、商業P308、CORE P317のGit本文・cutoffを照合した。P309/P345は初回測定後の後着。Git本文・commit参照は業務原票や完了画面と同一視しない。新規の一次証跡で項目statusを変更する根拠は確認できず、20項目据置き、判定変更なし・PASS格上げなし。未取得原票は未取得のまま。詳細は `../returns/build-out/patrol-290.md`。
+
+
+## 巡回291
+
+HQ P296/P297、B1 P310、B16 P308、B51代替P346、商業P309、CORE P318/P319の文書cutoffを確認。P310はBuild P290後のcutoffとして巡回291へ収載し、HQ P297・CORE P319の完全tupleを照合した。業務原票・完了画面の代わりにはしない。20項目status据置き、判定変更・PASS格上げなし。詳細 `../returns/build-out/patrol-291.md`。
+
+
+作業中後着のB1 P311・商業P310・B16 P309も本文を読み、cutoffを追記した。B16 P309の記録上、P307完全tupleはHQ P297・B1 P310・commercial P309・CORE P319にあるが、別レーン本文の記載を業務証拠や完了画面に読み替えない。P310/P311のBuild後続収載・商業P309の完全3文書tupleは未確認。20項目status据置き。詳細は `../returns/build-out/patrol-291.md`。

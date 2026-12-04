@@ -2060,3 +2060,11 @@ CORE P316の後着文書も運用receipt・宛先event・独立重複照合・7�
 ## 巡回290
 
 HQ P296、B1 P308/P309、B16 P308、B51代替P344/P345、商業P308、CORE P317の返却cutoffはGit文書の参照記録であり、運用receipt、宛先event、独立重複照合、連続稼働の測定値ではない。7日安定日数は加算せず、ジョブ状態・設定は変更していない。CMD1020 `BLOCKED`、STOP/HOLD50維持。詳細 `../codex/returns/build-out/patrol-290.md`。
+
+
+## 巡回291
+
+HQ P296/P297、B1 P310、B16 P308、B51代替P346、Commercial P309、CORE P318/P319の返却本文・参照は運用receipt、宛先event、独立重複照合、7日連続安定の原票ではない。安定日数・job状態・設定を更新せず、ジョブ操作なし。CMD1020 `BLOCKED`、STOP/HOLD50維持。詳細 `../codex/returns/build-out/patrol-291.md`。
+
+
+後着B1 P311・商業P310・B16 P309もGit文書cutoffで、7 jobのreceipt・監査・宛先側独立重複照合・7日安定原票ではない。安定日数据置き、ジョブ操作なし。詳細 `../codex/returns/build-out/patrol-291.md`。

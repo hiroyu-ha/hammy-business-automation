@@ -3670,3 +3670,11 @@ Build P280完了SHA/本文blob一致を確認後、HQ P287を別cutoffで実読�
 ## 巡回290 集約cutoff
 
 巡回289完了SHA `efc693d11bd7ec8d73583c3c5e22516c56bd72f3` は開始時build-out先端と一致。HQ P296、B1 P308/P309、B16 P308、B51代替P344/P345、商業P308、CORE P317を実読し、初回cutoffと後着P309/P345を区別して登録した。各commit・parent・path/blobは `../returns/build-out/patrol-290.md` に記録。B51通常laneは未確認。判定変更・PASS格上げなし。
+
+
+## 巡回291集約
+
+巡回290 SHA `6c56fd7c5c57b344f3d70de0c9a990e155f8a802` は開始時build-out先端と一致。HQ P296/P297、B1 P310、B16 P308、B51代替P346、Commercial P309、CORE P318/P319、Clarify固定refをcutoff別に登録。P310はBuild P290後着だが本巡回で本文を読み、commit・parent・blobを登録。HQ P297とCORE P319でP310完全tupleの後続文書収載を照合。詳細は `../returns/build-out/patrol-291.md`。
+
+
+作業中後着としてB1 P311 `b0e52ed5a7528ae8d4f37e5b9188bde8799855d3`、商業P310 `2c71ddbaccb8ca74071e473f5e274f03e71819ee`、B16 P309 `6139f229317af2a79f95b57272964f604d1132df`を本文実読・別cutoff登録。B16 P309本文はP307完全tupleのHQ P297/B1 P310/商業P309/CORE P319文書収載を記録し、Build P290・B51代替P346で未確認と区別。詳細 `../returns/build-out/patrol-291.md`。

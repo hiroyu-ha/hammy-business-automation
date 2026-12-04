@@ -5735,3 +5735,11 @@ P210・既知参照差の訂正原典、Clarify項目4/private全ref、owner/cla
 ## 巡回290集約
 
 巡回289本文 `efc693d11bd7ec8d73583c3c5e22516c56bd72f3` と開始時`codex/build-out`先端の一致を確認し、HQ P296、B1 P308/P309、B16 P308、B51代替P344/P345、商業P308、CORE P317のGit本文cutoffを実読・別記した。P309/P345は作業中再測定後に観測した後着cutoff。Git本文の存在と画面上のタスク完了・業務原票・receipt/QAを区別し、未確認は未確認のまま。P210訂正原典、Clarify項目4/private全ref、owner/claim・業務原票、B51通常lane、Windows/CMD1020、7 job証跡、商業tracker正本は未取得。判定・PASS据置き、STOP/HOLD50維持。詳細は `patrol-290.md`。
+
+
+## 巡回291集約
+
+巡回290完了SHA `6c56fd7c5c57b344f3d70de0c9a990e155f8a802` と開始時Build先端の一致を照合。開始時cutoffのHQ P296、B1 P310、B16 P308、B51代替P346、商業P309、CORE P318を実読し、作業中後着のHQ P297・CORE P319も別cutoffで追加した。P310はBuild P290より後のcommitで、今回P310の完全tupleを読み収載。HQ P297とCORE P319にも完全tupleがある。P210/参照差原典、Clarify #4、owner/claim・原票、B51通常lane、Windows/CMD1020、7 job証跡、tracker正本は未取得。判定・PASS据置き、STOP/HOLD50維持。詳細 `patrol-291.md`。
+
+
+さらに作業中後着のB1 P311 `b0e52ed5a7528ae8d4f37e5b9188bde8799855d3`（parent B1 P310 `1911cb7edcf712d06751672b6fba8031952aa569`、blob `66712aea8ef8268c9c3e4c5213827709c29b063d`）、商業P310 `2c71ddbaccb8ca74071e473f5e274f03e71819ee`（parent commercial P309 `f37bf9191e40fb63e084f5c706b25453c5a2307b`、3文書blobは巡回291記録参照）、B16 P309 `6139f229317af2a79f95b57272964f604d1132df`（parent B16 P308 `b26c24f5d8b13e7ebf39ca82e050d399d6a27956`、blob `c81fe0111b9312349c0c91903abb679299b5b9a9`）も実読・別cutoffで追記。P307完全tupleは後着B16 P309でHQ P297・B1 P310・商業P309・CORE P319に確認されたが、HQ本文は完了画面未確認とする。Build P290にはP310/P311未収載。P309の商業3文書tupleは後続cutoffで未確認のまま。詳細 `patrol-291.md`。

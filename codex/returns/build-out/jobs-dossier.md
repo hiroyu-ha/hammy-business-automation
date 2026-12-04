@@ -2010,3 +2010,11 @@ B51代替P344相当の後着要旨もjob履歴・receipt・設定監査・宛先
 ## 巡回290
 
 今回実読したHQ・部門Git返却に、7ジョブの全履歴、配信receipt、設定監査、宛先側独立重複照合、7日連続安定を新たに裏づける原票はない。ジョブ状態・安定日数は更新せず、job/queue/runnerを操作していない。CMD1020は`BLOCKED`維持。詳細は `../returns/build-out/patrol-290.md`。
+
+
+## 巡回291
+
+HQ P296/P297、B1 P310、B16 P308、B51代替P346、Commercial P309、CORE P318/P319の文書cutoffに、7 job全履歴・delivery receipt・設定監査・宛先独立重複照合・7日連続安定の新原票なし。状態・安定日数据置き、job/queue/runner操作なし。CMD1020 `BLOCKED`維持。詳細 `../returns/build-out/patrol-291.md`。
+
+
+後着B1 P311、商業P310、B16 P309の返却追記にも、7 job運用を裏付ける新規receipt・設定監査・宛先独立照合・7日安定原票なし。安定日数据置き、ジョブ操作なし。詳細 `../returns/build-out/patrol-291.md`。
