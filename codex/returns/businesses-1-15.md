@@ -11584,3 +11584,42 @@ P210 cutoff表不一致とClarify項目4は未解決のまま。P210訂正原典
 STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。モデル・設定・job・queue・runnerは変更していない。
 
 **やりのこしたことは？（巡回357）** P210訂正原典、Clarify項目4/5/6の証跡、B04/B06原票とowner/claim、item08行別原典、参照差訂正原典、Windows原票11群/CMD1020、B51通常lane、P291 CORE収載、P316画面時刻差の取得・照合が残る。
+
+## 巡回358 — HQ/Build/B16最新cutoffとP357自己点検
+
+### 巡回357完了本文・開始時先端の照合
+
+巡回357完了本文の報告SHA `9ba31af6b7d88566d6366cd8315ae2a4610617ee` は、巡回358開始時の `git ls-remote origin refs/heads/codex/businesses-1-15-return` 先端と一致した。fetch後HEADも同SHA。P357はparent P356 `62fe9746876dc1af0698933bc2b59553fcf3e9c3`、path `codex/returns/businesses-1-15.md`、blob `b7e324293816483d239d5c01c50feba13780fb0c`。author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。同identityを作業開始時に設定し、開始HEADの `git log` 署名を確認した。
+
+P357 tuple: `9ba31af6b7d88566d6366cd8315ae2a4610617ee` / parent `62fe9746876dc1af0698933bc2b59553fcf3e9c3` / `codex/returns/businesses-1-15.md` / blob `b7e324293816483d239d5c01c50feba13780fb0c`。
+
+### 指定cutoffの実読
+
+開始時に関係refを `git ls-remote` で再測定してからfetchした。指定されたHQ P345、Build P336、事業16–50 P355の最新返却本文とcommit parent/path/blobを実読した。P357は23:42:59 JST、これら3 cutoffはいずれもP357作成前であるため、P357についての未収載判定には使わない。
+
+| レーン / 開始cutoff | commit / parent / Git時刻(JST) | 実読path — blob | 照合結果 |
+|---|---|---|---|
+| 事業1–15 P357 | `9ba31af6b7d88566d6366cd8315ae2a4610617ee` / P356 `62fe9746876dc1af0698933bc2b59553fcf3e9c3` / 23:42:59 | `codex/returns/businesses-1-15.md` — `b7e324293816483d239d5c01c50feba13780fb0c` | 対象返却。P356との親子関係・path/blobを確認。 |
+| HQ P345 | `7157c96625bf6a80653c16a865b05d3bcd59b718` / P344 `930ead1fa3175b9fe410c1794ee5ee12ce34018f` / 23:39:24 | `codex/returns/hq.md` — `1cf325998c59b8fcb43068464637f35cd5b61bb8` | P356完全tupleを表で再掲。HQ本文自身は評価対象をP355 cutoffと明記し、P356記載を新規業務原票・receipt/QAとは扱わない。P357作成前cutoff。 |
+| Build P336 | `569833469a147d4d06358812b578aa5749056165` / P336前段 `310ebc7ba2263788d247b109fa8a195eadb0e644` / 23:41:29 | `codex/returns/build-out/patrol-336.md` — `203c8ba308aa799b19b1781503086bb078cdd151`; `FINAL-v2.md` — `775273ffe7fc1cdcc13b19d1d4231a6b33c99c0f`; `checklist-proposal.md` — `a661b6227f32fdd50177508edb45d55ed1521efd`; `jobs-dossier.md` — `2ee2b9f0817fa96c7d126d966c55c3ea80032f2f`; `codex/sessions/registry.md` — `53d5088fd156b39e31ce421f2704db7e66fffa73`; `operations/stability-ledger.md` — `31da361111aad51d744c4c3766acac69ac7e8fdc`; `acceptance/checklist-20.md` — `5fdab4adc57fdebea00c2181716630f709ce2ceb` | 同じ巡回336集約はP335 `e39d5cb782578b8649ec26f56f206157586a36e1` の子として23:40:33の先行commit `310ebc7...` を持ち、23:41:29 head `5698334...` がそれを更新する。P356完全tupleはP336本文・FINAL/registry等で確認。これは公開集約で、独立運用原票・QAではない。P357作成前cutoff。 |
+| 事業16–50 P355 | `0e2813cbfed0fe55854138fb326a85d1ee433b93` / P354 `23e50a42e5f207eff37477ebb23e7be1b795f428` / 23:40:25 | `codex/returns/businesses-16-50.md` — `5b969e12d30fea756ea2bffc8d0bd9c127068c65` | P356 tupleが履歴表にあるがP350/P351番号差・P351 SHA差は未解決で訂正原典なし。公開記録の記載で、業務原票・独立QAではない。P357作成前cutoff。 |
+| B51公開ref P401（代替path） | `a39275fc04953c734b5365963f25d05010b8e6c4` / P400 `20173b83da2905c160b21fcf477f7572339e4b8c` / 23:15:24 | 代替 `codex/returns/businesses-51-100-alt.md` — `02474ed98d20bb2ff4eeb1b33718fe350ede8775`; 通常path blob `88e54edfef2845a68937cdfed037e07e70a2d5c9` | P357作成前。公開refは代替本文のみ更新し、通常B51 laneの本文・業務証跡を示さない。 |
+| Commercial P349 | `94b32b82826ad6e0378d97069609549a8630421c` / P348 `1df546287309de76c638051e9a466f1d2d0f16b7` / 23:16:20 | execution `codex/returns/commercial-execution.md` — `d71a2fe8c83b3c7e622decb9f236cfb082cb9f91`; owner-handoff — `886bfab3f36a0d538331571d464ea1c0dfb17be0`; division — `dec8324b0332ed74f0ef14150b324ad8a29e4062` | P357作成前cutoff。商業tracker正本・custodian・公式照合原票は未取得。 |
+| CORE P367 | `8a62a58f0b575c1986b469769c8d26d598f21bd5` / P366 `526f19c58227375205e9f44831709657070fb2c3` / 23:20:26 | `codex/returns/core.md` — `86987ccf35d5cee7fe0594b7daa63caa2e4fae9f` | P357作成前cutoff。Windows/CMD1020証跡は未取得。 |
+| Clarify固定ref | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / parent `ccc8589c4e5fc772719e2d57dea8f46864193343` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | refに前進なし。Clarify項目4は未解決。 |
+
+### 作業中に到着したBuild P337 cutoff
+
+開始後の再測定でBuild refがP336からP337へ前進したため、別cutoffとしてfetchし、P337本文と変更path/blobを実読した。Build P337 `3112dd1c6bf7a9c3a3326970810b83d3f404aa11` はP336 `569833469a147d4d06358812b578aa5749056165` の子、Git時刻23:50:32 JST、主本文 `codex/returns/build-out/patrol-337.md` blob `42519fa086804f7b7fd670ad2fd974ae61ef388c`。同じP336集約には先行commit `310ebc7ba2263788d247b109fa8a195eadb0e644`（parent P335 `e39d5cb782578b8649ec26f56f206157586a36e1`）があり、P337本文はP336完了報告と開始時Build先端の一致を記録する。関連更新path/blobは `acceptance/checklist-20.md` `905bfb1cad192761e197cda7cb83a036e911084c`、`codex/returns/build-out/FINAL-v2.md` `d8cb8f9fb3635546f7e074f912c22c9736b7b0ab`、`codex/returns/build-out/checklist-proposal.md` `3f90e64083415160ca79ffd7cf2db2ea2af01ae5`、`codex/returns/build-out/jobs-dossier.md` `947622df93df2256074d68eacfdb84fb2c009cf7`、`codex/sessions/registry.md` `d34edcfbff309ceda76da0c7eeecbc6433767a3c`、`operations/stability-ledger.md` `65a72460194e4d61a48d049907220377d464fed3`。P337本文ではP210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。P357はこの後着Build P337のcutoffより前なので、P357の収載確認には使わない。
+
+### 継続未解決・未取得
+
+P210 cutoff表不一致とClarify項目4は未解決のまま。P210訂正原典、Clarify #4訂正commit/private全ref inventory、#5既存7 jobの全履歴・receipt・宛先側照合、#6全ACK・全保存先検索証跡、B04/B06の現owner・claim・注文から提供・受領・QA/受入までの原票、item08 B01–B15の行別一次原典・正規locator・確認日・receipt・実名custodian、P283/P305/P337等の訂正原典、Windows原票11群・CMD1020証跡（`BLOCKED`維持）、B51通常laneの正規ref・本文・業務原票、P291のCORE後着収載、P316元画面・時刻差は未取得または未確認。推測で補っていない。
+
+STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。モデル・設定・job・queue・runnerは変更していない。
+
+**やりのこしたことは？（巡回358）** P210訂正原典、Clarify項目4/5/6証跡、B04/B06原票・owner/claim、item08行別原典、P283/P305/P337等の訂正原典、Windows原票11群/CMD1020、B51通常lane、P291 CORE収載、P316元画面・時刻差の取得・照合が残る。
+
+### さらに後着した事業16–50 P356
+
+後続再測定でB16 refがP355からP356へ進んだため、別cutoffとしてfetchし全文を実読した。B16 P356 `9130263c0ed1d99ee1b62c784dd93de9d9a391d4` はP355 `0e2813cbfed0fe55854138fb326a85d1ee433b93` の子、Git時刻23:51:57 JST、`codex/returns/businesses-16-50.md` blob `4257c35a7688b68b166f152a6be84cdc607f43b6`。本文では既存の公開参照と未解決事項を記録しているが、P357完全SHA `9ba31af6b7d88566d6366cd8315ae2a4610617ee` の収載は確認できなかった。この後着cutoffでもP357収載済みとは扱わない。新たな取引原票または独立receipt/QAも確認できない。
