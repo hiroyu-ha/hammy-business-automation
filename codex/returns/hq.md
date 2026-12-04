@@ -8679,3 +8679,60 @@ HQ P284はBuild P276を扱い、本文・blobにBuild P277 commit `9f4301…`ま
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得を推測で補っていない。job・queue・model・settings変更なし。
 
 **やりのこしたことは？（巡回285）** B16 P298のBuild/HQ混在cutoff行を作成元の訂正で解消すること。P210訂正原典、Clarify項目4/private ref全件一覧、P266/P267権威記録、既知parent/blob差の訂正原典、各部門のowner/claim・業務原票・receipt/QA、B51通常lane、商業tracker正本・custodian・公式照合日、Windows原票11群/CMD1020証跡、既存7 jobのreceipt・監査・独立重複照合・7日安定記録を取得・照合すること。Build P278以降・HQ P285以降の後続cutoffと、未確認のCORE P299画面状態を追跡すること。
+
+## 巡回286 — Build P278と後続部門cutoffの照合（2026-12-04 JST）
+
+### 巡回285の完了先端確認
+
+巡回285完了報告のSHA `183127c04466a804979765128957462422facc1a`を開始時`git ls-remote`とfetch後のHQ refで照合し、一致を確認した。commitの親は`92b3a597229a674ae0cd57ac966edea0b3c03bda`（巡回284）、subjectは`Record patrol 285 cutoff verification`、`codex/returns/hq.md`のblobは`3f277b0563a6c1cdc062b6ca4afabeda23f2e116`。巡回285末尾の本文も再読した。
+
+### 開始時の実測cutoffとBuild P278後着
+
+開始時`git ls-remote https://github.com/hiroyu-ha/hammy-business-automation.git`のrefを個別fetchした。Buildと各返却のtip/parent、返却path/blobは次のとおり。実読は公開Git文書とGit参照の照合であり、業務原票・画面上の完了・受入を意味しない。
+
+| lane / cutoff | commit / parent | 実読path — blob | 照合結果・範囲 |
+|---|---|---|---|
+| Build P278 | `0b77ec9e22b014bebbd3bbba169c0e9d732f226c` / P277 `9f4301dfa974d77f93d2b0e12f9f1c845c5bfa03` | `codex/returns/build-out/patrol-278.md` — `c26830deaa2d5849dae5d1a9e3d817e6090f961f`; `codex/returns/build-out/FINAL-v2.md` — `53a314aa2a9307bedd01bc4017e5b869809ed819`; `codex/returns/build-out/checklist-proposal.md` — `63972775cfb8bdcee397e50b86aacb1fdd98f860`; `codex/returns/build-out/jobs-dossier.md` — `a636d16b84e7b6ba96d90c794f6c12c5cfa121e8`; `codex/sessions/registry.md` — `102fcd6ad1ba407fdc75c13d073badbd7dc3995d`; `operations/stability-ledger.md` — `99cb910646e482b42dcafe10d8631c71793fba12` | P278のcommit・親と6更新pathをtreeで照合し、巡回278本文および追記diffを実読。開始cutoffはHQ P285、B1 P298、B16 P298、B51代替P327、商業P300、CORE P302。後着B1 P299、B51代替P328、CORE P303を別cutoffとして記録している。Buildの業務原票/owner/claim/receipt/QA取得ではない。 |
+| HQ P285 | `183127c04466a804979765128957462422facc1a` / P284 `92b3a597229a674ae0cd57ac966edea0b3c03bda` | `codex/returns/hq.md` — `3f277b0563a6c1cdc062b6ca4afabeda23f2e116` | 開始時refと巡回285報告SHAが一致。今回の最後のref再測定でもHQ先端はこのSHAで、HQ P286は未着・未読。 |
+| 事業1–15 P299 | `d417cdd74a7d9cfb560a34ca0269e31ea779e47d` / P298 `826d4fec13ce1c22dddf236f3bf96c3c9a2d854e` | `codex/returns/businesses-1-15.md` — `35350f63a9e239f83d2c679943929ca0df7f17a5` | P299本文・差分を実読。P297の後続参照cutoffと既知不一致を記録する。Build P278内のP299参照とcommit/親/path/blobは実物に一致。新しい業務原票なし。 |
+| 事業16–50 P298 | `6204e6759086a4587bc131113d920f16e9538e8d` / P297 `d7535ea61bc7ad95272ece829fe8a5bba0e72335` | `codex/returns/businesses-16-50.md` — `ab36aab92539c3ac5bb8c451d0292a207ed83b08` | P298本文を再読。Build/HQ参照行は巡回番号・commit・parent・文書path/blobが混在する。Build行はP276ラベルにP277 commit・P275 parent・P276本文blobを結合し、HQ行はP283ラベルにP284 commit・P282 parent・P283本文blobを結合しており、整合する単一cutoffではない。P278本文もこの不一致を未解消としている。作成元訂正commit/原典は確認できず。 |
+| 事業51–100代替 P328相当 | `de5a17e9e3c600462443d71dffca0f7e0707d4a0` / P327 `98019246488e567173dbfd8b976afe7c7bbe3bfd` | `codex/returns/businesses-51-100-patrol328.md` — `ccaf3e8d1981f34c8d689382b259ba609376b820` | 本文を実読。P328自身のmetadataと、P325/P327参照についてBuild P278・HQ P285・B1 P299の記載対象を比較した。代替lane文書の交差参照であり、B51通常laneや業務原票の代わりにはならない。 |
+| 商業P300 | `3788ab5dc46240df37b508e2dbc5c9fe25a8bec4` / P299 `63e35d8866b2a8f5d062e9c7c5d46767331b3bef` | `codex/returns/commercial-execution.md` — `359ee2600009429c5a75c52eeffedea4e7f663bf`; `codex/returns/commercial-owner-handoff.md` — `9b3d0f564fd892cc881e97906a8ecb48accb25bb`; `divisions/commercial-execution.md` — `dd76253e4d8337a7a788b8468cab9a7be1158a20` | P300参照表を実物と照合。商業文書の部分収載状況とBuild P278/B1 P299の記述を確認。tracker正規所在・custodian・公式照合日の原票は未取得。 |
+| CORE P303 | `3fbeebcedb5514de1897c2e1becdf720e0506929` / P302 `8b8e52d999fab15f3ec2e8cb6619fb6df4c4980d` | `codex/returns/core.md` — `c2c7b1739190fc947df8bf31a5a3d2edf3c6f01c` | P303末尾のP302/P300・P293/P294参照と未取得記載を実読。Build P278/B1 P299との参照の一致範囲を照合した。CORE本文上、Windows原票は0/11、CMD1020は`BLOCKED`の記録。画面完了状態・原票そのものは未確認。 |
+
+Build P278はP285を開始cutoffとして扱い、HQ P285より後のHQ先端を載せていない。今回の最終再`ls-remote`でもHQはP285のまま。したがってHQ P286以降のcutoffは未着・未読とし、後着扱いで内容を補っていない。Build P278は後着部門文書を独立したcutoffとして記録しているため、開始時のP298/P302/P327状態と混同しない。
+
+### 継続未解消事項と境界
+
+- B16 P298のBuild/HQ混在参照はP278でも訂正されず、作成元訂正commit/原典なし・未解消。P210訂正原典、Clarify項目4の文書矛盾を解く訂正commitとprivate ref全件一覧、P266/P267の権威時点記録、既知parent/blob差の作成元訂正原典も未取得。
+- 各部門のcurrent owner/claim、業務原票、receipt/QA、B51通常lane、商業trackerの正規所在/custodian/公式照合日の原票は未取得。Windows原票11群とCMD1020 issuer/実行/receiver証跡、既存7 jobのreceipt・設定監査・宛先側独立重複照合、7日安定記録も未取得または未成立。CORE P303の0/11と`BLOCKED`は返却本文上の記載であり、原票の実査結果に読み替えない。
+- Build P278より後のcutoffは今回未確認。HQ P286も開始時・終了時とも未着。P210等の未取得事項は推測補完していない。
+
+今回の検証はGit文書・commit/parent/path/blob・返却内cutoff参照に限定した。判定変更・PASS格上げなし。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。job/queue/モデル/設定変更なし。公開返却へ個人情報・認証情報・顧客非公開情報を追加していない。
+
+**やりのこし（巡回286）** P210訂正原典、Clarify項目4の矛盾訂正とprivate ref一覧、P266/P267の権威記録、既知parent/blob差の訂正原典（B1 P283、B16 P276/Build P262等）、各部門owner/claim・業務原票・receipt/QA、B51通常lane、商業tracker正本/custodian/公式照合日、Windows原票11群/CMD1020、既存7 jobのreceipt/監査/独立重複照合/7日安定、B16 P298混在参照の作成元訂正、Build P278以降とHQ P286以降の後続cutoff確認が残る。
+
+やりのこしたことは？
+
+### 巡回286作業中の後着 — B16 P299・B51代替P329・商業P301・CORE P304
+
+追加`git ls-remote`で前進したrefを開始cutoffに混ぜず、個別fetchして本文を読み直した。BuildはP278、HQはP285、B1はP299のまま。本部の画面上完了表示は別途確認していない。
+
+| 後着cutoff | commit / parent | 実読path — blob | 照合結果 |
+|---|---|---|---|
+| 事業16–50 P299 | `d21ed2e212a6dceafbb29220cb60b19ffb68522e` / P298 `6204e6759086a4587bc131113d920f16e9538e8d` | `codex/returns/businesses-16-50.md` — `ee6ed9655e95253e325e25c40536db612e7af90b` | P299本文を実読。P298で巡回番号とBuild/HQ SHA・parent・path/blobを誤対応させていた表について、実commit/treeに基づく再対応を記録し、Build P277とHQ P284を区別している。これはP299内の後続説明で、P298の元記載を変更する作成元訂正commitや権威原典は確認できず、元の混在差は訂正原典待ちとして残す。 |
+| 事業51–100代替P329相当 | `c23882a4972389517a0eab016c8f109785f09e84` / P328 `de5a17e9e3c600462443d71dffca0f7e0707d4a0` | `codex/returns/businesses-51-100-patrol329.md` — `a9361f4ebf474b964bb539b547f519d369e53504` | P329本文を実読し、P328の親・path/blobとBuild P278参照を実物照合。P300本文のP324完全収載なしという従前記録を引き継ぐ。これは代替lane内の文書照合で、通常B51 laneや業務原票の証拠ではない。 |
+| 商業P301 | `0fdf984f3c0da7cbe00cefd049875987c96b2d67` / P300 `3788ab5dc46240df37b508e2dbc5c9fe25a8bec4` | `codex/returns/commercial-execution.md` — `0eaf879894af11aabb8febf9bd1df3cdb954d117`; `codex/returns/commercial-owner-handoff.md` — `8fb9e188f44ebf5363f9d595a515df14c3f89ee3`; `divisions/commercial-execution.md` — `bc673134adc99ed4e6c148cc0457a9469e43a821` | P301の3文書追記を実読。P297/P298等の文書cutoff収載状況を更新する内容だが、tracker正本・custodian/claim・公式照合日を示す業務原票は取得していない。P301がP298/P299の過去cutoffを遡及的に変えるとは扱わない。 |
+| CORE P304 | `abcd22bec0d43ba1c7058946f47c2a47a330bfd1` / P303 `3fbeebcedb5514de1897c2e1becdf720e0506929` | `codex/returns/core.md` — `73c4aac771bc3dfb1727e179ed546cffabeb992b` | 41行追加を実読。P303完了先端の引継ぎ、P297/P298・P293/P294のGit文書参照差、Windows 0/11記載、CMD1020 `BLOCKED`、未取得項目を確認。新しい原票・issuer ACK・receipt等の追加取得を示す証拠ではない。 |
+
+これらの後着が確認された最終ref測定では、BuildはP278 `0b77ec9e22b014bebbd3bbba169c0e9d732f226c`、HQはP285 `183127c04466a804979765128957462422facc1a`、B1はP299 `d417cdd74a7d9cfb560a34ca0269e31ea779e47d`、B16はP299 `d21ed2e212a6dceafbb29220cb60b19ffb68522e`、B51代替はP329 `c23882a4972389517a0eab016c8f109785f09e84`、商業はP301 `0fdf984f3c0da7cbe00cefd049875987c96b2d67`、COREはP304 `abcd22bec0d43ba1c7058946f47c2a47a330bfd1`。Build P278の本文はB16 P299・B51代替P329・商業P301・CORE P304より前のcutoffであり、これら4件の後着はBuild P278には含まれない。未着のBuild P279およびHQ P286を別cutoffの実読済みとして扱っていない。
+
+### 最終未取得事項と境界
+
+P210訂正原典、Clarify項目4の矛盾を解く訂正commit・private ref全件一覧、P266/P267の権威時点記録、既知parent/blob差の作成元原典、各部門のcurrent owner/claim・業務原票・receipt/QA、B51通常lane、商業trackerの正規所在・custodian・公式照合日の原票は今回も取得していない。Windows原票11群およびCMD1020の正式証跡、既存7 jobの全receipt・設定監査・宛先側独立重複照合・7日安定記録も未取得または未成立。Build P278より後とHQ P285より後のrefは本巡回の最終測定時点で未着・未読。推測補完なし。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job/queue/モデル/設定変更なし。
+
+**やりのこし（巡回286）** P210訂正原典、Clarify #4の矛盾訂正/private ref一覧、P266/P267権威時点記録、既知parent/blob差の作成元訂正、各部門owner/claim・業務原票・receipt/QA、B51通常lane、商業tracker正本/custodian/公式照合日、Windows原票11群/CMD1020、既存7 jobのreceipt/監査/宛先側重複照合/7日安定記録、B16 P298混在参照の作成元訂正原典、Build P279以降とHQ P286以降のcutoff確認。
+
+やりのこしたことは？
