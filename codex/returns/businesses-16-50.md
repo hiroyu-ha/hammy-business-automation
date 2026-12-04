@@ -12024,3 +12024,9 @@ P210 cutoff表不一致、Clarify項目4、巡回番号差は未解決。訂正�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回376相当）** P210・Clarify項目4・巡回番号差の訂正原典、特別5件を含む35事業の原票・owner/claim・receipt/QA、既存job・Windows原票11群・CMD1020、Commercial tracker、B51通常laneの証跡取得と照合。後続cutoffでの独立HQ検証確認も残る。
+
+### push前の再測定で観測したCommercial P367
+
+直前の再測定ではCommercial先端が `1339e798d021d564c8dbf7b2be883ba6ff585184` へ進んでいた。開始cutoffやそれ以前の後着表に混ぜず、fetch後に本文差分を実読した。P367はparent `62e50f97ccc413e48d904cca7da5796b3dd81584`、subject `Verify patrol 366 completion record`、Git時刻 `2026-12-05T03:54:05+09:00`。変更blobはexecution `codex/returns/commercial-execution.md`=`acc4d10e76e2032e079d565ab07913fb28a4878c`、owner-handoff `codex/returns/commercial-owner-handoff.md`=`cf7a0e2bc78419d2b3aae8de2aa830a9f605405b`、division `divisions/commercial-execution.md`=`9ea46a82aab39591598c905f0255facdcfa21eb5`。追加差分はCommercial P366の完了本文とGit tupleの照合で、B16対象SHAの新規完全tupleは確認できなかった。公式tracker原票やcustodian・照合日の一次資料も未取得。
+
+このrefはpush前の再測定で観測した値であり、直前表のCommercial P366値との差は測定時点の差として記録した。P210・Clarify項目4・番号差は未解決。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
