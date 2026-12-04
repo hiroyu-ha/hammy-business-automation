@@ -508,6 +508,35 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 
 **やりのこしたことは？（巡回353）** P210・Clarify #4・番号/時刻/参照差の訂正原典とprivate ref inventory、各部門owner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群/CMD1020証跡、既存7 jobのreceipt/設定監査/独立照合・7日安定記録、商業tracker正規情報の取得・照合が残る。
 
+## 巡回354 — 巡回353完了と後着6レーン返却の照合
+
+### 前回Build完了SHAと開始時先端
+
+巡回353の完了報告SHA `d087a5024cd4e4d7c8d87ffc8cb6dbdec29683d0` は、開始時 `git ls-remote` の `refs/heads/codex/build-out` と一致した。巡回353 commitの親は `46418f3c44b81d6fa1941c8dd254be21dca2b209`、commit時刻は2026-12-05 02:37:36 JST、subjectは `Aggregate patrol 353 lane returns`、変更pathは `codex/returns/build.md` と6つの集約台帳。Build本文blobは `bd4b1d6707a3a845c588fe2b50d06f3a5d91a3cc`。巡回353本文で前回SHA-onlyとして記録されていたHQ・B51代替・商業・CORE先端を、今回は以下のcutoffで実読した。開始時に再測定した返却refはいずれも、指示対象SHAと一致した。
+
+### 開始cutoff：返却本文とGit objectの照合
+
+| レーン / cutoff | commit / parent / commit時刻(JST) | 実読path — blob | 本文で確認した範囲・留保 |
+|---|---|---|---|
+| HQ P360 `d7a40efc11a3e61d850acdf745a3d6301a172f5d` | parent `03a381106d2d475a0e0cce256ce1c130490ee3c1` / 02:35:52 | `codex/returns/hq.md` — `f63e46408e40b9e57d9a431acbe62599414f0e78` | 巡回359報告SHAの取り違えを記録し、実先端・親・本文blobを区別。訂正照合の記録であり、P210/Clarify #4等の未解決事項は維持。 |
+| 事業1–15 P371 `4c2188e771efcdde282392261382da611263a0c5` | parent `c208aa3224188f42602497309e1fc6efc5080536` / 02:38:33 | `codex/returns/businesses-1-15.md` — `ff23a59e655255e5a0d6e7a745663e85161a8e8e` | commit subjectはP370完了object・cutoff検証。B16 P370相当SHA `6f3fb36…` の親/path/blob完全tupleを参照しGit実体との一致を記録。公開文書間の参照であり、業務原票・receipt/QAの独立証明ではない。 |
+| 事業16–50 P371相当 `3d10e4a12e149ba7aa73ef6b088b33df110ff7c3` | parent `6f3fb36ed3f53780a7efaeca70e364c4de53a248` / 02:40:39 | `codex/returns/businesses-16-50.md` — `21e72baf938a94e79307e15d18c2caa7262c0f80` | P370報告objectとcutoffの照合追記。本文はB16 P370報告の親/path/blobを確認し、Build/B1側の公開文書記載と区別。独立の業務証憑は未取得。commit subject・自己記載巡回番号の差は読み替えず、P371相当として記録。 |
+| 事業51–100代替 P416相当 `ce3e482ff2987e207e20c2cf4af15d591170775c` | parent `afe6924b16e616d79343decb8a9bd396511109d9` / 02:35:45 | `codex/returns/businesses-51-100.md` — `b46f93d2854bc5de36c7844a97822c73d4f134df` | 巡回415返却のGit照合追記。415の親P414・path/blob照合を記録。代替系列であり、通常laneの独立ref/本文/原票とは扱わない。 |
+| 商業P362 `1787e8c1b065a590a19e290df1b0c84b4d0bad8a` | parent `90d9795efbe657cd41ce48676af1ef476042ae5b` / 02:36:16 | `codex/returns/commercial-execution.md` — `7f63c30cec6377b35bce323d9a44fe1ac5a9152c`; `codex/returns/commercial-owner-handoff.md` — `ec183ff1f55d3a13b7c2f485a5c611eb30a3af5f`; `divisions/commercial-execution.md` — `0fd12f0fb2a349f6556e58cd33da308e8fc1e8c6` | 巡回361完了記録のGit照合追記。親・subject・3文書blobと参照されたP360記録を確認。tracker正規所在/custodian/公式照合日は未取得。 |
+| CORE P383 `195ec3a025ef2c3fa58dbd4ae2b6f8e1734189fe` | parent `40ef11d75b7af283a7c42873cb1aed7d3be29005` / 02:37:07 | `codex/returns/core.md` — `c5d5e43b5883fed6e5bbdbbb65c08f1dc4334770` | 巡回382完了本文・親/path/blob照合を記録。Windows原票bytes/manifest/receipt・独立受領記録は未確認、CMD1020はBLOCKED。 |
+
+### 収載範囲と未解決事項
+
+6件すべての指定SHAが開始時の該当return ref先端と一致し、各commit本文とGit parent/path/blobを実読・照合した。本文は各レーンの完了・object検証追記であり、明記されていない業務結果や独立原票の存在を補っていない。P210 cutoff表不一致とClarify項目4は未解決のまま。P210や各番号/SHA/parent/path/blob差の訂正原典・権威時点記録、Clarify項目4の訂正commit/private ref全件inventory、各部門の現owner/claim・業務原票・receipt/QA、事業51–100通常laneの正規ref/本文、Windows原票11群・CMD1020のissuer/execution/receiver証跡、既存7 jobの全履歴/配信receipt/設定監査/宛先側独立重複照合と7日安定記録、商業trackerの正規所在/custodian/公式最新照合日は未取得または未確認。CMD1020はBLOCKED維持。後着SHAだけのrefは今回新たに見つかれば本文未読・未検証と区別する。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job・queue・runner・モデル・設定変更なし。
+
+**やりのこしたことは？（巡回354）** P210 cutoff訂正原典、Clarify #4訂正commit/private ref inventory、参照差の権威時点記録、部門別owner/claim・業務原票・receipt/QA、B51通常lane、Windows11群/CMD1020証跡（BLOCKED維持）、既存7 jobの履歴・receipt・監査・独立照合・7日安定記録、商業tracker正規情報の取得・照合が残る。
+
+### 読了後の再測定
+
+本文・parent・path/blobの読了後に再度 `git ls-remote` したところ、HQ `7382bd2e99fb449e2e45375067dfbf56d7f15c5d`、B51代替 `8eee01a4ef2e630182faaf01ff70b0472efc437e`、商業 `74fa66707ccf6864e7b82586b49d39055faeffbb`、CORE `fe188696be123cdbc9b82073c1ab392319f782d5` が開始cutoffから前進していた。これらは先端SHAのみ観測し、今回fetchも本文読了もしていないため、未読・未検証・次回対象として記録する。Build先端は開始時 `d087a5024cd4e4d7c8d87ffc8cb6dbdec29683d0` のまま。B1、B16、Clarify、featも開始時測定から変化なし。未読SHAから内容を推測していない。
+
 ### 集約本文読了後の先端再測定
 
 更新後の `git ls-remote` ではHQ `d7a40efc11a3e61d850acdf745a3d6301a172f5d`、B51代替 `ce3e482ff2987e207e20c2cf4af15d591170775c`、商業 `1787e8c1b065a590a19e290df1b0c84b4d0bad8a`、CORE `195ec3a025ef2c3fa58dbd4ae2b6f8e1734189fe` への前進をSHAのみ確認した。これらは本文未読・未検証・集約対象外。Buildは開始時先端 `46418f3c44b81d6fa1941c8dd254be21dca2b209`、B1 `c208aa3224188f42602497309e1fc6efc5080536`、B16 `6f3fb36ed3f53780a7efaeca70e364c4de53a248`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` のまま。本文を読んでいないrefから内容・判定を推定していない。

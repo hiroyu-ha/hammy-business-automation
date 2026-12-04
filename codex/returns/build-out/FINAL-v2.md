@@ -6062,3 +6062,5 @@ commit直前の後着SHA-only：HQ `03a381106d2d475a0e0cce256ce1c130490ee3c1`、
 巡回353 cutoff：HQ P359、B1 P370、B16 P369相当＋P370 object-verification、B51代替P415相当、商業P360/P361記録、CORE P381/P382の本文・Git tupleを照合。開始時Build `46418f3c44b81d6fa1941c8dd254be21dca2b209` は巡回352報告SHAと一致。P210/Clarify #4・既知参照差は未解決、CMD1020 BLOCKED、STOP/HOLD50維持、判定据置き。詳細は巡回353節。
 
 読了後にHQ `d7a40efc11a3e61d850acdf745a3d6301a172f5d`、B51代替 `ce3e482ff2987e207e20c2cf4af15d591170775c`、商業 `1787e8c1b065a590a19e290df1b0c84b4d0bad8a`、CORE `195ec3a025ef2c3fa58dbd4ae2b6f8e1734189fe` の前進をSHAのみ確認。本文未読・未検証・今回対象外。
+
+巡回354 cutoff：Build P353報告SHAは開始時先端と一致。6レーン（HQ360、B1 371、B16 371相当、B51代替416相当、商業362、CORE383）の返却本文・Git objectを照合。P210 cutoff不一致・Clarify #4未解決、CMD1020 BLOCKED、判定/PASS据置き、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回354節。

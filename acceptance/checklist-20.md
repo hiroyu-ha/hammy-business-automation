@@ -394,3 +394,5 @@ commit直前の後着SHA-only：HQ `03a381106d2d475a0e0cce256ce1c130490ee3c1`、
 巡回353照合：HQ359／B1 P370／B16 P369相当・P370 object-verification／B51代替P415相当／商業P360・P361記録／CORE P381・P382の本文・parent・path/blobを確認。P210・Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持、判定/PASS据置き。
 
 読了後にHQ `d7a40efc11a3e61d850acdf745a3d6301a172f5d`、B51代替 `ce3e482ff2987e207e20c2cf4af15d591170775c`、商業 `1787e8c1b065a590a19e290df1b0c84b4d0bad8a`、CORE `195ec3a025ef2c3fa58dbd4ae2b6f8e1734189fe` の前進をSHAのみ確認。本文未読・未検証・今回対象外。
+
+巡回354照合：HQ P360、B1 P371、B16 P371相当、B51代替P416相当、商業P362、CORE P383の本文・Git tupleを確認。P210/Clarify #4未解決、CMD1020 BLOCKED、判定/PASS据置き、STOP/HOLD50維持。通常B51 lane未確認。詳細は `codex/returns/build.md` 巡回354節。

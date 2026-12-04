@@ -1790,3 +1790,5 @@ commit直前の後着SHA-only：HQ `03a381106d2d475a0e0cce256ce1c130490ee3c1`、
 巡回353照合記録：各レーンで到着済みの本文・親/path/blobを確認し、B16 P369相当報告と後続P370 object-verificationは別cutoffとして記録。B51代替と通常レーンを区別。P210、Clarify #4、訂正原典、owner/claim・業務原票/receipt/QA、Windows11群/CMD1020、7 job証跡・7日安定記録、Commercial tracker情報は未解決。判定/PASS変更なし、STOP/HOLD50維持。
 
 読了後にHQ `d7a40efc11a3e61d850acdf745a3d6301a172f5d`、B51代替 `ce3e482ff2987e207e20c2cf4af15d591170775c`、商業 `1787e8c1b065a590a19e290df1b0c84b4d0bad8a`、CORE `195ec3a025ef2c3fa58dbd4ae2b6f8e1734189fe` の前進をSHAのみ確認。本文未読・未検証・今回対象外。
+
+巡回354照合：6レーンの到着本文・commit/parent/path/blobを確認。通常B51 laneは未確認。P210、Clarify #4、訂正原典、業務原票/owner/claim/receipt/QA、Windows11群/CMD1020、7 job証跡・7日安定記録、商業tracker正規情報は未解決または未取得。判定/PASS変更なし、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回354節。
