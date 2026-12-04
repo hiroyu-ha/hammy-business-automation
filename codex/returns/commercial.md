@@ -45,3 +45,13 @@
 公式最新照合日は未取得。P210 cutoff表の不一致とClarify項目4は未解決。未取得事項は推測で補っていない。STOP・HOLD50を維持し、対外送信・応募・投稿・納品、判定変更、PASS格上げはしていない。
 
 **やりのこしたことは？** 公式最新照合日、正規tracker/custodian/ACL・assignment/claim・audit原票の取得と本部照合。P210とClarify項目4の権威原典・訂正根拠。B51通常laneの現行証跡、Windows原票11群・CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡。
+
+## 巡回381 — 巡回380報告SHAと完了記録のGit照合
+
+開始時 `git ls-remote` の `codex/commercial-return` 先端 `014d009c1cb33696a4ca4dafa461954337382039` は指示記載の前回完了報告SHAと一致し、fetch後HEADも同じだった。対象commit `014d009c1cb33696a4ca4dafa461954337382039` の親は `973f13a3951c53d8ed8d4c963324f3c0b673d5c4`、subjectは `Record patrol 379 verification`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathは `codex/returns/commercial.md`、commit時点のblobは `c7fea97953bf2e51ba6f6683148b1644afc41d85`。巡回379節、完了本文、親commit、path/blobを実読・照合した。
+
+番号差：今回の指示は前回完了を巡回380と呼ぶが、Git上のcommit subjectと本文見出しは巡回379であり、本文が照合する前回SHAは `973f13a3951c53d8ed8d4c963324f3c0b673d5c4`。この表示差は指示上の巡回番号とGit記録上の番号の差として保持し、推測による訂正はしていない。
+
+公式最新照合日は未取得。P210 cutoff表の不一致とClarify項目4は未解決。未取得事項は推測で補っていない。STOP・HOLD50を維持し、対外送信・応募・投稿・納品、判定変更、PASS格上げはしていない。
+
+**やりのこしたことは？** 公式最新照合日、正規tracker/custodian/ACL・assignment/claim・audit原票の取得と本部照合。P210とClarify項目4の権威原典・訂正根拠。B51通常laneの現行証跡、Windows原票11群・CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡。
