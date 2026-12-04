@@ -3480,3 +3480,16 @@ B16 P335 `6dec877f13c98642f1d705c40a870e0ca51e957d` / parent P334 `3eb19d1ffe106
 公式最新照合日は未取得のまま。正規tracker/custodian/ACL、assignment/claim、公式日付field/latest audit原票と本部照合、P210 cutoff不一致・Clarify #4の訂正原典、B51通常laneの業務原票・担当・receipt/QA、Windows原票11群/CMD1020、既存jobの監査・receipt・宛先照合・7日安定記録は未取得または未解決。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回333）** tracker等の一次原票と本部照合、公式最新照合日の確認、P210/Clarify #4の権威原典、B51通常lane業務証跡、Windows原票/CMD1020、既存job運用証跡の取得が残る。
+
+
+## 巡回334 — 開始cutoff P332と後着P333の収載差
+
+巡回333の完了報告SHA `b905754f371ac96c66156c2c24b505e4941215a5` は開始時の自部門ls-remote先端と一致した。巡回333本文は前回P332 SHA `1c4bbafe71ec472cd627e89bee505f4c165f6a59` の開始先端一致、および公式最新照合日の未取得を記録している。P333のcommit parentはP332。3文書blobはexecution `08b3fdc5d26ccdb6b7b33f4fe04a7be08d0749f3`、owner-handoff `93569e5fc9f6fe4004fb2b99320c0c3983e65366`、division `ee044f79ef401b59c1ad21edd53bf5995fb22ed9`。
+
+開始cutoffを別々に確認した。HQ P326 `e615f592ccab06fbe5f2addc98e24c5fe26f2ad8` / parent P325 `238f058a703bf7301abd6501b36256f91034a50e` / `codex/returns/hq.md` blob `23836a182e883a89fdb42f77c0b01d9d0c2d8266` と、Build P319 `4d0fd14babddf150d55912ddcfed3b0b97627562` / parent P318 `6c569cbd12aaae09e492f1008ad90e7f7a2189d2` / `codex/returns/build-out/patrol-319.md` blob `4e81966227c763a3741c43412f319734b0ae34b4`。両本文でP332完全tupleは確認でき、P333は当該cutoffに含まれない。
+
+作業中後着のBuild P320 `7d143d3180ce45094050a651c30b24703f7c13ec` / parent P319 / `patrol-320.md` blob `af9161ac29bb38e235d229f664a9d1de76948f50` ではP333のSHA・parent・3文書blobの完全tupleを確認した。後着B1 P340 `45781b340496600328a5ad51c99c7e6e95bc1833` / parent P339 / `businesses-1-15.md` blob `811a5dc50b64b1609ec729d40110749a17dc8223` はP333 SHAのみの部分参照。P333の完全tuple確認とは別扱いとする。各公開文書の参照は業務原票・receipt・QAの証拠ではない。
+
+**公式最新照合日は未取得のまま。** 正規tracker/custodian/ACL・assignment/claim・公式日付field/latest audit原票の取得と本部照合、P210 cutoff不一致・Clarify項目4の訂正根拠、B51通常laneの業務原票・担当・receipt/QA、Windows原票11群/CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡は未取得または未解決。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回334）** tracker等の一次原票と本部照合（公式最新照合日は未取得）、P210/Clarify #4の権威原典・訂正根拠、B51通常laneの業務証跡、Windows原票11群/CMD1020、既存jobの運用証跡の取得・照合。

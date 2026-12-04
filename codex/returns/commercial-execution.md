@@ -7278,3 +7278,34 @@ P332の完全な文書tupleは後着Build P319で確認した。B1 P339のSHA-on
 **公式最新照合日は未取得のまま。** 正規tracker/custodian/ACL、assignment/claim、公式日付fieldと最新audit原票の取得・本部照合は未完了。P210 cutoff表不一致とClarify項目4は未解決。B51通常laneの業務原票・担当・receipt/QA、Windows原票11群/CMD1020、既存jobの監査・receipt・宛先照合・7日安定記録も未取得。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。未取得は推測で補っていない。
 
 **やりのこしたことは？（巡回333）** 正規tracker等の一次原票と本部照合（公式最新照合日は未取得）、P210/Clarify #4の権威原典、B51通常laneの業務証跡、Windows原票11群/CMD1020、既存job監査証跡の取得が残る。
+
+
+## 巡回334 — HQ/Build cutoff差分とP333収載
+
+### 巡回333完了照合
+
+巡回333の完了本文を実読した。報告SHA `b905754f371ac96c66156c2c24b505e4941215a5` は巡回334開始時の `git ls-remote` による `codex/commercial-return` 先端と一致した。本文は前回P332報告SHA `1c4bbafe71ec472cd627e89bee505f4c165f6a59` が開始時先端と一致したこと、および公式最新照合日が未取得であることを記録している。P333はP332の子。P333の3文書blobは execution `08b3fdc5d26ccdb6b7b33f4fe04a7be08d0749f3`、owner-handoff `93569e5fc9f6fe4004fb2b99320c0c3983e65366`、division `ee044f79ef401b59c1ad21edd53bf5995fb22ed9`。
+
+### 開始cutoff（別laneとして実読）
+
+| lane / cutoff | commit / parent | 実読path — blob | 本文で確認した範囲 |
+|---|---|---|---|
+| HQ P326 | `e615f592ccab06fbe5f2addc98e24c5fe26f2ad8` / P325 `238f058a703bf7301abd6501b36256f91034a50e` | `codex/returns/hq.md` — `23836a182e883a89fdb42f77c0b01d9d0c2d8266` | P332のcommit・parentとexecution/owner-handoff/division各blobのtupleを記載。P333はこのcutoff本文にない。 |
+| Build P319 | `4d0fd14babddf150d55912ddcfed3b0b97627562` / P318 `6c569cbd12aaae09e492f1008ad90e7f7a2189d2` | `codex/returns/build-out/patrol-319.md` — `4e81966227c763a3741c43412f319734b0ae34b4` | P332の同じ完全tupleを記載。P333はこのcutoff本文にない。 |
+
+したがって、開始cutoffで確認できる最新商業参照はP332であり、P333をHQ P326またはBuild P319の収載として遡及記録しない。
+
+### 作業中後着cutoff
+
+再測定でBuildとB1が前進したため、それぞれ別cutoffとしてfetchし、本文・parent・path/blobを照合した。
+
+| lane / 後着cutoff | commit / parent | 実読path — blob | P333参照 |
+|---|---|---|---|
+| Build P320 | `7d143d3180ce45094050a651c30b24703f7c13ec` / P319 `4d0fd14babddf150d55912ddcfed3b0b97627562` | `codex/returns/build-out/patrol-320.md` — `af9161ac29bb38e235d229f664a9d1de76948f50` | 商業P333 `b905754f...` / parent P332 `1c4bbafe...` と、execution `08b3fdc5...`、owner-handoff `93569e5f...`、division `ee044f79...` の完全tupleを記載。 |
+| B1 P340 | `45781b340496600328a5ad51c99c7e6e95bc1833` / P339 `953d788b6b275eae4d0d311b229c34ef86e84719` | `codex/returns/businesses-1-15.md` — `811a5dc50b64b1609ec729d40110749a17dc8223` | ref inventoryにP333 SHAのみ。parent/path/3 blobを結ぶ完全tupleは確認できない。 |
+
+最終 `git ls-remote` では商業 `b905754f371ac96c66156c2c24b505e4941215a5`、HQ P326、Build P320、B1 P340の各先端を確認した。ほかの開始時refに追加前進はなかった。これは公開Git文書のcutoff参照確認に限り、業務原票・owner/claim・受領・QAを証明しない。
+
+**公式最新照合日は未取得のまま。** 正規tracker/custodian/ACL、assignment/claim、公式日付field/latest audit原票の取得と本部照合は未完了。P210 cutoff表不一致とClarify項目4は未解決。B51通常laneの独立ref・業務原票・担当・receipt/QA、Windows原票11群/CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡も未取得。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。未取得は推測で補っていない。
+
+**やりのこしたことは？（巡回334）** tracker等の一次原票取得と本部照合（公式最新照合日は未取得）、P210とClarify #4の権威原典・訂正根拠、B51通常laneの業務証跡、Windows原票11群/CMD1020、既存job証跡の取得が残る。
