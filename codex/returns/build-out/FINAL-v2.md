@@ -6011,3 +6011,9 @@ push前再測定で後着したB51代替P374 `e5158499c5c0f874d315e24b5a4f4f2a77
 巡回334作業中後着B51代替P400 `20173b83da2905c160b21fcf477f7572339e4b8c`をP399と別cutoffで実読。通常laneの業務証跡とは扱わない。詳細`patrol-334.md`。
 巡回334後着B16 P353を別cutoffで実読。巡回350/351の番号差と、指示中P351 SHA文字列とGit実測SHAの不一致を原典未取得のまま記録。詳細`patrol-334.md`。
 巡回334後着B51代替P401 `a39275fc04953c734b5365963f25d05010b8e6c4`を別cutoffで実読。P400/B16 P353の公開文書参照を確認、通常lane原票とは区別。詳細`patrol-334.md`。
+
+巡回335開始cutoff：HQ P342 `d4d184094944b708cc0c83056fc05dc744c81650`、B1 P355 `e57d8310e8aa3d96aeea049f5b8d3c54154f5c9b`、B16 P353 `d1b21fc3df591b79bad82df2ecb1bf4bd243e7f0`、B51代替P401 `a39275fc04953c734b5365963f25d05010b8e6c4`、商業P349 `94b32b82826ad6e0378d97069609549a8630421c`、CORE P367 `8a62a58f0b575c1986b469769c8d26d598f21bd5`を本文・parent・blob照合。後着HQ P343 `06db4c5af07785e7da05c486d0f671282b996d2f`を分離して実読。P210・Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。詳細`patrol-335.md`。
+
+巡回335後着cutoff：事業1–15 P356 `62fe9746876dc1af0698933bc2b59553fcf3e9c3`（parent P355、`businesses-1-15.md` blob `14c960882ef79615099709752a557132962e9bfb`）を実読・照合。公開参照であり独立業務原票/QAの追加なし。詳細`patrol-335.md`。
+
+巡回335追加後着cutoff：事業16–50 P354 `23e50a42e5f207eff37477ebb23e7be1b795f428`（parent P353、`businesses-16-50.md` blob `db2fcb6c544b8d035f50534d27437d173747dbb4`）を本文・tuple照合。P351/P350番号差・指示SHA差は未解決のまま。詳細`patrol-335.md`。

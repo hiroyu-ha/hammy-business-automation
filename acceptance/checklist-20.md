@@ -343,3 +343,9 @@ HQ P334、B1 P349、B16 P345、B51代替P392相当、商業P341、CORE P360を�
 巡回334後着：B51代替P400 `20173b83da2905c160b21fcf477f7572339e4b8c`を別cutoffで実読。公開cutoff参照のみで、通常lane原票等ではない。判定/PASS変更なし、STOP/HOLD50・CMD1020 `BLOCKED`。詳細`../codex/returns/build-out/patrol-334.md`。
 巡回334後着：B16 P353 `d1b21fc3df591b79bad82df2ecb1bf4bd243e7f0`を別cutoffで実読。巡回350/351番号差とP351 SHA文字列差を未解消で記録、本文訂正なし。判定/PASS変更なし。詳細`../codex/returns/build-out/patrol-334.md`。
 巡回334後着：B51代替P401 `a39275fc04953c734b5365963f25d05010b8e6c4`をP400とは別cutoffで実読。公開相互参照のみで通常lane証拠ではない。判定/PASS変更なし。詳細`../codex/returns/build-out/patrol-334.md`。
+
+巡回335開始cutoff：HQ P342・事業1–15 P355・事業16–50 P353・B51代替P401・商業P349・CORE P367の本文/parent/blobを照合。後着HQ P343を別cutoffで実読。P210・Clarify #4・参照差の権威原典、owner/claimと業務証跡、B51通常lane、Windows/CMD1020、7 job監査と7日安定、商業tracker一次情報は未取得または未解決。CMD1020 BLOCKED、STOP/HOLD50維持、判定/PASS変更なし。詳細`../returns/build-out/patrol-335.md`。
+
+巡回335後着：事業1–15 P356 `62fe9746876dc1af0698933bc2b59553fcf3e9c3`（parent P355、blob `14c960882ef79615099709752a557132962e9bfb`）を実読。公開cutoff照合であり業務原票/独立QAは追加されず、未取得項目と判定を維持。詳細`../returns/build-out/patrol-335.md`。
+
+巡回335追加後着：事業16–50 P354 `23e50a42e5f207eff37477ebb23e7be1b795f428`（parent P353、blob `db2fcb6c544b8d035f50534d27437d173747dbb4`）を実読。P353公開tuple照合記録で、番号/SHA差は未解決、業務原票・独立QAの追加なし。詳細`../returns/build-out/patrol-335.md`。

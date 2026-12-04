@@ -1739,3 +1739,9 @@ Build P326報告SHAと開始時先端は一致。HQ P334、B1 P349、B16 P345、
 巡回334後着B51代替P400を別cutoffで追加。通常lane/独立原票の証明ではなく、B16番号差・P210・Clarify #4等は未解決、判定据置き。詳細`patrol-334.md`。
 巡回334後着B16 P353が巡回350/351番号差とP351 SHA文字列差を指摘。独立訂正原典は未確認、本文は修正せず判定据置き。詳細`patrol-334.md`。
 巡回334後着B51代替P401を別cutoffで照合。B16 P353の公開参照は独立原票ではなく、B51通常laneは未確認。番号差・P210・Clarify #4未解決、判定据置き。詳細`patrol-334.md`。
+
+巡回335：開始cutoff各laneの公開返却本文・parent/blobを照合し、後着HQ P343を別cutoffとして追記。P210 cutoff・Clarify #4・番号/SHA参照差の権威原典、各laneのowner/claimと業務証跡、B51通常lane、Windows/CMD1020、7 job監査/独立重複照合/7日安定、商業tracker正規情報は未取得・未解決のまま維持。STOP/HOLD50、CMD1020 BLOCKED、判定/PASS据置き。詳細`patrol-335.md`。
+
+巡回335後着B1 P356は公開cutoff tupleの照合記録で、業務原票・receipt/QAの独立証拠ではない。未取得項目、STOP/HOLD50、CMD1020 BLOCKED、判定/PASS据置きを維持。詳細`patrol-335.md`。
+
+巡回335追加後着B16 P354はP353の公開tuple照合記録。番号/SHA差の権威訂正原典、業務原票・owner/claim・receipt/QAは未取得。判定/PASS据置き。詳細`patrol-335.md`。

@@ -3948,3 +3948,9 @@ Build P315報告`380e779c69d0c485a070777ec2c043b45b346c1d`は開始時ls-remote�
 巡回334後着B51代替P400 `20173b83da2905c160b21fcf477f7572339e4b8c`（parent P399、blob `8693f59315a676b2f316d810b5c032f5500c76d3`）を別cutoffで実読。詳細`../returns/build-out/patrol-334.md`。
 巡回334後着B16 P353 `d1b21fc3df591b79bad82df2ecb1bf4bd243e7f0`（parent P352、blob `cb0389c8331f547a0520e69f3dc0f9f444beb5ff`）を別cutoffで実読。番号・SHA文字列差も記録。詳細`../returns/build-out/patrol-334.md`。
 巡回334後着B51代替P401 `a39275fc04953c734b5365963f25d05010b8e6c4`（parent P400、blob `02474ed98d20bb2ff4eeb1b33718fe350ede8775`）を別cutoffで実読。詳細`../returns/build-out/patrol-334.md`。
+
+巡回335開始cutoff：HQ P342、B1 P355、B16 P353、B51代替P401、商業P349、CORE P367の完了本文を実読し、parent/path/blobを照合。再測定で後着HQ P343 `06db4c5af07785e7da05c486d0f671282b996d2f`（parent P342、`hq.md` blob `f5d73bb1b29dd224a931c03104866c25d6321995`）を別cutoffとして実読。B51通常laneは未確認。P210/Clarify #4と既知参照差の権威原典未解決。詳細`../returns/build-out/patrol-335.md`。
+
+追加後着B1 P356 `62fe9746876dc1af0698933bc2b59553fcf3e9c3`（parent P355、`businesses-1-15.md` blob `14c960882ef79615099709752a557132962e9bfb`）を実読。公開cutoff照合で、業務原票・独立QAは未取得。最終再測定で追加前進なし。詳細`../returns/build-out/patrol-335.md`。
+
+追加後着B16 P354 `23e50a42e5f207eff37477ebb23e7be1b795f428`（parent P353、`businesses-16-50.md` blob `db2fcb6c544b8d035f50534d27437d173747dbb4`）を実読。P353公開tupleの参照確認、P351/P350番号・SHA差は未解決。詳細`../returns/build-out/patrol-335.md`。
