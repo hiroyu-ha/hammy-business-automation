@@ -3987,3 +3987,7 @@ Build P315報告`380e779c69d0c485a070777ec2c043b45b346c1d`は開始時ls-remote�
 巡回349：開始時build-out先端 `f1dd43a37c198ab17a1b074b0a03e717712781e0` は巡回348報告と一致。HQ P355、B51代替P411相当、商業P357の完了本文を実読し、parent/path/blobを照合。B1 P366、B16 P366相当、CORE P378は未着・未確認。作業中に進んだHQ/B16/B51はSHAのみ・本文未読。P210/Clarify #4未解決、STOP/HOLD50維持。詳細`../returns/build.md`巡回349。
 
 巡回350：開始時build-out `890d90f0325bfeb90f87fdbabae914e981a87b8c` は巡回349報告と一致。未収だったB1 P366、B16 P366相当、CORE P378を読了し、最新HQ P356、B1 P367、B16 P367相当、B51代替P412相当、商業P358、CORE P379をcutoff別に照合。公開参照と独立原票を区別し、P210/Clarify #4とCORE P377記載差は未解決維持。詳細`../returns/build.md`巡回350。
+
+巡回351：Build前回報告SHA `a525ec19ba3fb0744af3a4dfef2dee6ee86b8812` は開始時ls-remoteと一致。HQ P357、B1 P368、B16 P368相当、B51代替P413相当、Commercial P359、CORE P380の本文・親・path/blobをcutoff別に記録（詳細は `codex/returns/build.md` 巡回351節）。読了後にB51代替が `b137bfd98070f4ce7519241d65bdce8abe987cd4` へ進んだSHAのみ観測、本文未読・未検証。P210/Clarify #4未解決、STOP/HOLD50維持。
+
+最終再測定ではHQ `2aeda19db591077fe1612667a6665f479d092297`、Commercial `9d76903e2dc018709e7c2b3da26dfe15ff99cc13`、CORE `17c213583bc65b9f4bb616393702b106dacaa313` が本文読了後に前進。SHAのみ記録し、本文未読・未検証・今回集約対象外。Build先端は開始値のまま。

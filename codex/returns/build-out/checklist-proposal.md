@@ -1778,3 +1778,7 @@ Build P326報告SHAと開始時先端は一致。HQ P334、B1 P349、B16 P345、
 巡回349照合：HQ P355・B51代替P411相当・商業P357の公開本文を検証。B51通常レーン、部門別owner/claim・業務原票、Windows原票11群/CMD1020証跡、job receipt/監査/独立照合、商業tracker正本情報は未取得。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。
 
 巡回350照合：指定6レーンの最新完了と前回未収のB1 P366/B16 P366相当/CORE P378を確認。B51通常lane、owner/claim・業務原票、Windows原票11群/CMD1020、7 jobのreceipt/監査/独立照合、商業tracker正本は未取得。P210・Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。
+
+巡回351照合記録：6レーンの完了本文とGit tuple（親/path/blob）をcutoff別に確認。B51代替通常レーンとは区別。読了後のB51代替先端 `b137bfd98070f4ce7519241d65bdce8abe987cd4` はSHA-onlyで本文未読・未検証。P210、Clarify #4、参照訂正原典、業務原票/owner/claim/receipt/QA、Windows11群/CMD1020、7 job監査・安定記録、商業tracker情報は継続未解決。判定/PASS変更なし、STOP/HOLD50維持。
+
+最終再測定ではHQ `2aeda19db591077fe1612667a6665f479d092297`、Commercial `9d76903e2dc018709e7c2b3da26dfe15ff99cc13`、CORE `17c213583bc65b9f4bb616393702b106dacaa313` が本文読了後に前進。SHAのみ記録し、本文未読・未検証・今回集約対象外。Build先端は開始値のまま。

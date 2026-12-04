@@ -2365,3 +2365,7 @@ HQ P329、B1 P343、B16 P341、B51代替P386相当、商業P336、CORE P356の�
 巡回349：対象cutoffの本文から7日連続安定を裏付ける独立run/receipt/audit/宛先照合の新証跡は確認できず、安定日数加算なし。STOP/HOLD50・CMD1020 BLOCKED維持。
 
 巡回350：各読了cutoffから7日連続安定を裏付ける独立run/receipt/audit/宛先照合の新証跡は得られず、安定日数の加算なし。STOP/HOLD50とCMD1020 BLOCKEDを維持。
+
+巡回351：対象cutoffから7日連続安定を裏付ける新規独立run/receipt/audit/宛先照合証跡なし。安定記録の日数加算なし。P210・Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回351節。
+
+最終再測定ではHQ `2aeda19db591077fe1612667a6665f479d092297`、Commercial `9d76903e2dc018709e7c2b3da26dfe15ff99cc13`、CORE `17c213583bc65b9f4bb616393702b106dacaa313` が本文読了後に前進。SHAのみ記録し、本文未読・未検証・今回集約対象外。Build先端は開始値のまま。

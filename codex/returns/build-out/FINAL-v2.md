@@ -6050,3 +6050,7 @@ push前再測定で後着したB51代替P374 `e5158499c5c0f874d315e24b5a4f4f2a77
 巡回349：完了確認済みのHQ P355、B51代替P411相当、商業P357のみをcutoff別に集約し、親/path/blobを照合。B1 P366、B16 P366相当、CORE P378は未着・未確認で除外。公開Git参照は業務原票・receipt/QAの独立証拠ではない。P210・Clarify #4未解決、判定/PASS変更なし、STOP/HOLD50維持。
 
 巡回350：B1 P366、B16 P366相当、CORE P378の未収cutoffと、HQ P356・B1 P367・B16 P367相当・B51代替P412相当・Commercial P358・CORE P379を照合。CORE P378の累積本文でB1 P366 tupleを確認。CORE P377についての旧記載差は訂正原典がなく未解消。独立業務証跡とは扱わず、STOP/HOLD50・判定据置き。
+
+巡回351 cutoff：HQ P357、事業1–15 P368、事業16–50 P368相当、事業51–100代替P413相当、商業P359、CORE P380の完了本文・親commit・path/blobを実読照合し、報告完了時刻とGit時刻の差は別記した。開始時Build `a525ec19ba3fb0744af3a4dfef2dee6ee86b8812` は巡回350報告と一致。読了後B51代替 `b137bfd98070f4ce7519241d65bdce8abe987cd4` はSHAのみ、本文未読・未検証。P210/Clarify #4・参照差は未解決、CMD1020 BLOCKED、STOP/HOLD50、判定据置き。詳細は巡回351節。
+
+最終再測定ではHQ `2aeda19db591077fe1612667a6665f479d092297`、Commercial `9d76903e2dc018709e7c2b3da26dfe15ff99cc13`、CORE `17c213583bc65b9f4bb616393702b106dacaa313` が本文読了後に前進。SHAのみ記録し、本文未読・未検証・今回集約対象外。Build先端は開始値のまま。

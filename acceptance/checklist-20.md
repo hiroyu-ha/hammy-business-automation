@@ -382,3 +382,7 @@ HQ P334、B1 P349、B16 P345、B51代替P392相当、商業P341、CORE P360を�
 巡回349：HQ P355、B51代替P411相当、商業P357の完了本文・公開Git参照を照合。これは独立業務原票や受領/QA証跡ではない。B1 P366、B16 P366相当、CORE P378は未確認として除外。判定/PASS変更なし。
 
 巡回350：HQ P356、B1 P367、B16 P367相当、B51代替P412相当、Commercial P358、CORE P379を実読。B1 P366/B16 P366相当/CORE P378の前回未収到着もcutoffを分けて照合。公開ref一致は業務受入原票・receipt/QAの独立証明ではない。判定/PASS変更なし。
+
+巡回351照合：HQ357／B1-15 P368／B16-50 P368相当／B51代替P413相当／Commercial P359／CORE P380の完了本文・parent・path/blobを確認。時刻表示とGit時刻の差は併記し、原典未取得事項を推定していない。後着B51代替SHA `b137bfd98070f4ce7519241d65bdce8abe987cd4` は本文未読・未検証。P210・Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持、判定/PASS据置き。
+
+最終再測定ではHQ `2aeda19db591077fe1612667a6665f479d092297`、Commercial `9d76903e2dc018709e7c2b3da26dfe15ff99cc13`、CORE `17c213583bc65b9f4bb616393702b106dacaa313` が本文読了後に前進。SHAのみ記録し、本文未読・未検証・今回集約対象外。Build先端は開始値のまま。
