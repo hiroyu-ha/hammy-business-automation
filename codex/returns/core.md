@@ -9520,3 +9520,70 @@ Windows受入の具体的な11群要件・責任役割・正規private経路・�
 - CMD1020の適合attestation、issuer ACK、拒否execution原票、receiver側確認の取得・照合。取得まではBLOCKED。
 - 既存7ジョブの全履歴・receipt・監査・宛先側確認・独立重複照合・7日安定証跡のread-only取得。
 - Clarify項目4訂正commit/private ref一覧、P266/P267権威時点、P210/P214/P283等の参照差の訂正原典、商業tracker正本/custodian/公式照合日・auditの取得。
+
+## 巡回317 — P316後着検証とCORE項目クロスウォーク
+
+### 開始時の前回照合
+
+開始時の `git ls-remote origin refs/heads/codex/core-return` は `2e9feb3c764d5560b57af2d068f7125edf9a94f0` で、巡回316の報告SHAと一致した。commit parentはP315 `ea41da44cf4d241399d19c2e74cacceb65ee93ea`、subjectは `Record patrol 316 evidence and item mapping`、`codex/returns/core.md` blobは `9a90e19ca2d32c1b1867a86f487c63eeba2c3d7a`。P316本文と同節の未取得一覧を実読した。
+
+### 今回fetchした後着cutoff
+
+| lane / cutoff | commit / parent | 実読path — blob | P316収載の確認 |
+|---|---|---|---|
+| Build P288 | `7460c4c32c723ec8b40f943b029e867404726c07` / P287 `ff89d06740d220fe780c7b9651cecf250f41decb` | `codex/returns/build-out/patrol-288.md` — `60126f96fde172b02b7ac9626b312c02e1283987` | P288の集約本文にP316のSHA/parent/path/blobを後着cutoffとして記録。タスク完了時刻等の業務証跡ではない。 |
+| HQ P295 | `b7d17ba1496f7db7a2e98f595de3e849fe011c0c` / P294 `40bfea41ed95de4749b6e1781ace5ca080c9b53a` | `codex/returns/hq.md` — `fa298a471ffc586b7ed4abb122a75d84f402f8ba` | P316の完全SHA・P315 parent・CORE path/blobを掲載し、P316の未取得状態を要約。原票受領の独立検証ではない。 |
+| B16 P307 | `c8eb7b53b8a6a533e3975812c1cead94270d044c` / P306 `aaf5df9f75f03070fb55d62ad2fc329d19e2abe6` | `codex/returns/businesses-16-50.md` — `67518890650fbb26582c057a32af52f7518269d6` | P316の完全SHA・P315 parent・CORE path/blob行あり。P306の参照内容を実treeと照合したという文書記録。 |
+| B1 P308 | `0f33ebc7a7268ed80bb419f671a3bb5ea73adcce` / P307 `e06e78416360a4ad91e554a5d4f32ca5975e1337` | `codex/returns/businesses-1-15.md` — `5e84e3d94dff87022e72f3211b91f6d2ba60e618` | P316の完全SHA参照なし。P308は別の後着文書cutoffとして扱う。 |
+| B51代替P344 | `e2330e7b2b6b1f625f6ae7975f321d9faad21d1c` / P343 `bfc620b741c5867a0c7fdc2f3ab673291b4aeaf7` | `codex/returns/businesses-51-100-alt.md` — `d602635bfb6a4212c8705061ac03ce52cc741831` | P316参照なし。代替laneの本文であり、B51通常laneの確認には使わない。 |
+| Commercial P308 | `01d1cb14c3ff34304a20eda1fac30f8779e3c8d6` / P307 `b4ea746b0a10e929f53e096279a99f568f79a61e` | `codex/returns/commercial-execution.md` — `94a09afa6b26ad6cc74752235793b505d6fe3515` | P316参照なし。P308はtracker探索範囲と未取得事項の記録で、正規tracker/公式照合日の証明ではない。 |
+| Clarify | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / `02-history-jobs-cmd1020.md` blob `5fdb5184cf707299728e1dd0c491df254c274f7a` | fixed history return | ref/blob不変。項目4の訂正commitとprivate全ref一覧は未取得。 |
+
+P316の完全なGit参照は開始後のBuild P288、HQ P295、B16 P307で確認した。B1 P308、B51代替P344、Commercial P308、Clarifyで確認できない範囲は未収載または未確認として分ける。P316完了の根拠は今回の指示とCORE ref/本文の存在であり、Build P288に残る当時の「完了未確認」という歴史記載は遡及修正しない。公開Git文書の相互参照を、Windows原票受領・実務照合・HQ独立検証に読み替えない。
+
+### CORE番号と20項目checklistのクロスウォーク
+
+P316の「CORE-01等の接頭辞付き対応表なし」という記述を補正する。公開ツリーには`CORE-01`という表記の独立ID表はないが、固定基準 `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` の `acceptance/checklist-20.md`（blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`）に01〜20の番号付き受入項目がある。以下はその項目と記載statusの対応で、status変更ではない。Build P288のchecklist proposalも同じ20項目statusを据置きと記載する。
+
+| ID | checklist項目の内容 | 固定基準の記載status |
+|---:|---|---|
+| 01 | Top goal・profit-first criteria | PASS |
+| 02 | workspace repo owner/visibility/permission/HEAD/rules | PASS |
+| 03 | fixed treeとbaseline差 | PASS |
+| 04 | 関連repo/PR/branch/tag/未移行作業 | In progress |
+| 05 | Drive sources・Docs/Sheets/attachments/ZIP | Difference found |
+| 06 | 44 GOAL / 89 WBSの全IDと進捗 | Not retrieved |
+| 07 | 101事業等のgap/duplicate | Not retrieved |
+| 08 | 各事業の進捗・確認日・source・次action | Not retrieved |
+| 09 | 旧版・decision・failure・STOP/HOLD・unfinished history | In progress |
+| 10 | 旧/現chat受領とunreachable scope | In progress |
+| 11 | 5部門のowner/permission/STOP/claim/handover | In progress |
+| 12 | instruction version/ACK/execution/result/HQ routing | In progress |
+| 13 | prior submissions/deadlines/delivery/settlement/duplicates | Not retrieved |
+| 14 | Windows current source/queue/claim/execution environment | Not retrieved |
+| 15 | FLEET/IDLE/S01/refusal machine evidence | Not retrieved |
+| 16 | 既存recurring jobsのID/cycle/latest result/stop/rollback | In progress |
+| 17 | model/effort/speed/no-extra-cost conditions | In progress |
+| 18 | per-division retrieval/isolation/save/re-retrieval | In progress |
+| 19 | independent reviewer rebuttal | PASS |
+| 20 | Codex connection/lane switching/7-day stability/old chat preservation | In progress |
+
+依頼文の「01〜04・10・16・19・20の収載完了」は文書収載の主張として扱い、上表の受入statusが完了と読み替えない。項目04/10/16/20は固定基準上In progress。項目16は既存7 job IDのread-only照合が2026-12-02に記載されている一方、delivery receiptsとaudit historyが未取得と記載されている。今回、それらのreceipt/auditや7日安定原票は到着していないため、未確認部分はそのまま。依頼の「CORE-19再開」は、item 19（独立review rebuttal、固定status PASS）のどの作業・sourceを再開するのか権威記録から特定できず、PASSを変更せず、job・処理の再開もしていない。
+
+### 11群・CMD1020・その他の未取得
+
+前回P316の11行別記録と、`core-windows-send-set/06-HQ未取得原票_担当取得経路一覧.md`を照合した。責任役割・必要原票・承認済みprivate経路の計画は記載されているが、個人名/current claim・実際の絶対path・アクセス許可を裏づける原典はない。operator bundle README（blob `9e79ba58e7bad2b18185aa76f9d6cacb20dd0de9`）の状態は11群すべてNot retrieved。本巡回でも実機原票、private bytes、manifest/receiptの新規受領はない。hash・size・UTC・run/cycle・execution ID・snapshot/mappingは照合未実施。0/11は以前の返却本文にある記録値であり、この巡回の独立受領計数ではない。
+
+CMD1020は`BLOCKED`維持。適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。Build P288およびHQ P295の新しい返却cutoffにもこれらの実機原票はない。既存7 jobについてもBuild P288の`jobs-dossier.md`・`operations/stability-ledger.md`の記録はGit文書cutoffで、今回の新しいdelivery receipt、監査、宛先側確認、独立重複照合または7日連続安定記録ではない。job状態・安定日数を更新していない。
+
+Clarify項目4の矛盾を解く訂正commit/private ref全件一覧、P266/P267の権威ある時点記録、P210/P214/P283等の参照差作成元訂正原典も未取得。Commercial P308の追跡表候補検索は限定検索結果の報告であり、正規tracker、custodian/ACL、担当assignment/claim、公式照合日fieldとaudit原票を特定していない。推測で補完せず、照会文は送信していない。
+
+既存の未送信キューには触れていない（開封・編集・送信・削除なし）。job・設定変更なし。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。未取得と未着は推測で埋めていない。
+
+### やりのこしたことは？（巡回317）
+
+- checklist 01〜20の「文書収載」と正式statusの差を、CORE項目対応一覧と権威sourceで確定すること。特に04/10/16/20の進行項目、16のreceipt/audit、19再開対象、16の未確認部分の根拠を取得する。
+- Windows原票11群/private manifest/receiptを受領し、群別hash・size・UTC・run/cycle・execution ID・snapshot/mappingを照合する。CMD1020のattestation、issuer ACK、拒否execution原票、receiver確認を取得し、証跡が揃うまでBLOCKED維持。
+- 既存7 jobのread-only全履歴・receipt・監査・宛先側確認・独立重複照合・7日安定原票を取得する。
+- Clarify項目4訂正commit/private ref一覧、P266/P267権威時点、P210/P214/P283等の参照差訂正原典を取得する。
+- 商業trackerの正規所在・custodian/ACL・current assignment/claim・公式照合日・audit原票を取得する。
