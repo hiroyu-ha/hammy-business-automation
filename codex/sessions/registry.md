@@ -3659,3 +3659,10 @@ Build P280完了SHA/本文blob一致を確認後、HQ P287を別cutoffで実読�
 再測定後のCORE P316 `2e9feb3c764d5560b57af2d068f7125edf9a94f0`（親P315、core.md blob `9a90e19ca2d32c1b1867a86f487c63eeba2c3d7a`）も追加本文を実読。実行中との指示を維持し、Git本文あり・完了未確認のcutoffとして分離。詳細 `../returns/build-out/patrol-288.md`。
 
 後続再測定で商業P308 `01d1cb14c3ff34304a20eda1fac30f8779e3c8d6`（parent P307 `b4ea746b0a10e929f53e096279a99f568f79a61e`）の3文書差分を実読。完了状態は未確認のため後着cutoffに分離。tracker正本・公式照合日等は未取得。詳細 `../returns/build-out/patrol-288.md`。
+
+
+## 巡回289（2026-12-04）
+
+巡回288完了SHA `7460c4c32c723ec8b40f943b029e867404726c07` は開始時Build先端と一致。HQ P295、B1 P308、B51代替P343、Commercial P308、CORE P316を完了cutoffとして照合。B16 P307のref本文は読了したが実行中・完了未着扱いを維持し、P306を最新完了cutoffとした。B51通常laneは未確認。詳細 `../returns/build-out/patrol-289.md`。
+
+作業中後着refにB51代替P344相当 `e2330e7b2b6b1f625f6ae7975f321d9faad21d1c` があり、`businesses-51-100-alt.md` blob `d602635bfb6a4212c8705061ac03ce52cc741831` の追加要旨を実読。完了表示未確認につき別cutoffに分離。通常laneの返却は未確認。詳細 `../returns/build-out/patrol-289.md`。

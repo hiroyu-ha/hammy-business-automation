@@ -5724,3 +5724,10 @@ P210・既知参照差の訂正原典、Clarify項目4/private全ref、owner/cla
 再測定でCORE P316 `2e9feb3c764d5560b57af2d068f7125edf9a94f0`（parent P315 `ea41da44cf4d241399d19c2e74cacceb65ee93ea`、core.md blob `9a90e19ca2d32c1b1867a86f487c63eeba2c3d7a`）の本文も実読した。P316は指示上実行中・完了未確認のため別cutoff。CORE P315/316の文書記載は原票受領の証明ではない。詳細 `patrol-288.md`。
 
 再測定後、商業P308 `01d1cb14c3ff34304a20eda1fac30f8779e3c8d6`（parent P307 `b4ea746b0a10e929f53e096279a99f568f79a61e`）の3文書差分も実読。ユーザー観測の実行中状態と完了未確認を維持し、別cutoffとして記録。tracker/照合日/業務原票の独立証跡ではない。詳細 `patrol-288.md`。
+
+
+## 巡回289集約
+
+巡回288完了SHA `7460c4c32c723ec8b40f943b029e867404726c07` と開始時Build先端が一致し、巡回288本文を実読・照合。完了cutoffはHQ P295、B1 P308、B51代替P343、商業P308、CORE P316。B16 P307はref上にcommit/bodyがあるが、実行中・完了未着の指示を維持し、完了cutoffはP306。B51通常laneはP209相当未確認。判定・PASS据置き、STOP/HOLD50維持。詳細 `patrol-289.md`。
+
+巡回289の作業中後着として事業51–100代替P344相当 `e2330e7b2b6b1f625f6ae7975f321d9faad21d1c`（親P343、本文blob `d602635bfb6a4212c8705061ac03ce52cc741831`）を実読した。タスク完了確認なしのため、指定された完了cutoff P343と分離。詳細 `patrol-289.md`。
