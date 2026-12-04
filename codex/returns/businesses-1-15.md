@@ -12217,14 +12217,10 @@ B51 P418の変更ファイルは通常名pathへの8行のP417検証追記で、
 | B51 P419（代替系列検証追記） `732837c25c02831612112f25e153a2fe28ae5829` | P418 `5b8d6858927ba3971ee37e384a72e97427f9cd88` / 03:13:47 | `codex/returns/businesses-51-100.md` — `45d9e3bffa2935472df947a32f13af490e06c43f`; alternative — `1ca47d53fefc5d54b9ead490371cf4d63c5df084` | P418完了記録の検証追記。P373 SHAなし。通常名pathへの検証追記であり、通常laneの独立ref・業務原票・owner/claim証拠ではない。 |
 | CORE P386 `60d8f011bed913ac9b49a878914d6dd960f8cdab` | P385 `2a0d0faf42d4dee607b84ad18285d4f9bdc49a5d` / 03:14:31 | `codex/returns/core.md` — `c0e18f6a6c76024a52e287beee1394eb038a4d33` | P385完了記録の照合追記。P373 SHAなし。 |
 | HQ P363 `88bd00339c721311f88685e260f74527752a18f8` | P362 `ffe00ece6ec4d5018138ae8e749170f66b9a0656` / 03:18:15 | `codex/returns/hq.md` — `be3ba2dd35607b3e3bc4eb6f1ec9793a88126f4e` | 開始ref snapshotにP373 SHAを載せるが、同節は値の記録のみで各最新本文・parent/path/blobを検証していないと明記。HQ独立検証ではない。 |
-| Commercial P364 `38ff0d57338a1de5a97599349e15ce581b6e6720` | P363 `74fa66707ccf6864e7b82586b49d39055faeffbb` / 02:59:29 | execution — `d722ceb22a0b76f52e823f40654050c3659b01c2`; handoff — `3a18e7cb98807b0a1b6d23aee22bcbfa61b12370`; division — `0c0c7fde8b82e81051bfa10f9a7ed4912cab4293` | Git時刻はP373作成前。P373 SHAなし。 |
+| Commercial P365 `6789c29723b72c8e0e5975f850261c1519da3baf` | P364 `38ff0d57338a1de5a97599349e15ce581b6e6720` / 03:20:21 | execution — `fbdce85cd3cf1b71240c8473dfe34295d43eaa7d`; handoff — `9fad7cb449e0e40a81c075994862d4e38515c613`; division — `3c6144cff63b258ecc83f948c10513df5469ea1c` | P365差分はP364完了記録のGit照合。P373 SHAは開始ref snapshotとして載るが、値だけの記録でP373の完全tuple・独立検証ではない。 |
 | Clarify固定ref `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | 変更なし | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | 項目4未解決。 |
 
 したがって、P373の完全tupleはBuild P356およびB16 P373相当文書の公開記載で確認した。HQ P363は未検証のSHA snapshot、B51 P419・CORE P386は記載なし、Commercial P364はP373作成前のcutoff。これらを「全レーンで独立検証済み」とは扱わない。
-
-### Commercialの追加後着cutoff
-
-本文照合後の再測定でCommercialがP365へ前進したため、P364とは別cutoffとしてfetch・実読した。Commercial P365 `6789c29723b72c8e0e5975f850261c1519da3baf` はP364 `38ff0d57338a1de5a97599349e15ce581b6e6720` の子、Git時刻 `2026-12-05T03:20:21+09:00`。blobはexecution `codex/returns/commercial-execution.md`=`fbdce85cd3cf1b71240c8473dfe34295d43eaa7d`、owner-handoff=`9fad7cb449e0e40a81c075994862d4e38515c613`、division=`3c6144cff63b258ecc83f948c10513df5469ea1c`。P365差分はP364完了記録のGit照合。累積本文のP373 SHA `924e493…` はP365開始時ref snapshotにすぎず、最新本文・parent/path/blobの照合でもP373の完全tupleでもない。Commercial P365はP373 SHAを独立検証していない。
 
 ### 継続未解決・境界
 
@@ -12233,3 +12229,60 @@ P210 cutoff表不一致とClarify項目4は未解決。B04/B06のowner・claim�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル・設定・job・queue・runnerは変更していない。
 
 **やりのこしたことは？（巡回374）** P210 cutoff不一致、Clarify項目4、B04/B06原票、item08一次原典、Clarify #4/#5/#6の証跡、P210/P283/P305等の訂正原典、Windows原票11群・CMD1020（BLOCKED）、B51通常lane、P291 CORE収載、P316元画面と時刻差の確認が残る。Build P356/B16 P373相当で確認した公開tupleは独立業務原票・receipt/QAの証明ではない。
+
+## 巡回375 — 巡回374完了本文・開始cutoff照合
+
+### 前回報告SHAと自部門先端
+
+巡回375開始時の `git ls-remote` で `codex/businesses-1-15-return` は `38abe343fccf3a0b0d7a4b64f401014af93dd18c`。巡回374報告SHAと一致した。fetch後のHEADも同値。P374はparent P373 `924e49345ab4a7d95029d704492bbf8273b4c8ab`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、Git時刻 `2026-12-05T03:22:23+09:00`、`codex/returns/businesses-1-15.md` blob `9834511ae097f59252b458001c3e365fb2899350`。完了報告表示03:22:36とは別のGit時刻として記録した。P373本文・親・path/blobをGit実体と照合した。
+
+### 開始時の関係ref
+
+開始時に再測定してfetchした関係refの本文・親・path/blobを確認した。P373の完全tuple、SHA-only snapshot、記載なしを区別する。
+
+| レーン / 開始cutoff | commit / parent / Git時刻(JST) | 実読path — blob | P373の扱い |
+|---|---|---|---|
+| Build P356 `f34311194b12b74cf439b817b162760a257ab052` | P355 `f80cc46161abe85de2aaac1e86c9795d0b854e23` / 03:14:17 | `codex/returns/build.md` — `273a2a44c030275af75373c61e823a279781456f` | P373 SHA `924e493…`、parent P372 `6b0ddd9…`、path、blob `0b2c8ede…` の完全tupleあり。Git実体と一致。公開Build集約の参照であり、業務原票・receipt/QAの独立証明ではない。 |
+| B16–50 P373相当 `cf30536bcd45cfb2d7f3022e64ea9a2a832364ab` | P372相当 `a285943c338b502f53837cd840107e44ceac98f0` / 03:16:02 | `codex/returns/businesses-16-50.md` — `5b60f5a004bfb822e9b88d57be3685b74f0e9d24` | B1 P373のSHA・parent・path/blob完全tupleあり。Git実体と一致。公開返却間の照合で、独立業務証明ではない。 |
+| B51 P419（代替系列のP418検証追記） `732837c25c02831612112f25e153a2fe28ae5829` | P418 `5b8d6858927ba3971ee37e384a72e97427f9cd88` / 03:13:47 | `codex/returns/businesses-51-100.md` — `45d9e3bffa2935472df947a32f13af490e06c43f`; alternative — `1ca47d53fefc5d54b9ead490371cf4d63c5df084` | P373 SHAなし。通常名pathはP418検証追記で、通常laneの独立ref・業務原票・owner/claimではない。 |
+| CORE P386 `60d8f011bed913ac9b49a878914d6dd960f8cdab` | P385 `2a0d0faf42d4dee607b84ad18285d4f9bdc49a5d` / 03:14:31 | `codex/returns/core.md` — `c0e18f6a6c76024a52e287beee1394eb038a4d33` | P373 SHAなし。 |
+| HQ P363 `88bd00339c721311f88685e260f74527752a18f8` | P362 `ffe00ece6ec4d5018138ae8e749170f66b9a0656` / 03:18:15 | `codex/returns/hq.md` — `be3ba2dd35607b3e3bc4eb6f1ec9793a88126f4e` | P373 SHAは開始時ref snapshotとして掲載するが、本文自身が値の測定のみで各ref本文・parent/path/blobを検証していないと記録。独立HQ検証ではない。 |
+| Commercial P365 `6789c29723b72c8e0e5975f850261c1519da3baf` | P364 `38ff0d57338a1de5a97599349e15ce581b6e6720` / 03:20:21 | execution `codex/returns/commercial-execution.md` — `fbdce85cd3cf1b71240c8473dfe34295d43eaa7d`; handoff — `9fad7cb449e0e40a81c075994862d4e38515c613`; division — `3c6144cff63b258ecc83f948c10513df5469ea1c` | P365差分はP364検証。累積文書中のP373 SHAはP365開始時ref snapshotであり、完全tuple・独立検証ではない。 |
+| Clarify固定ref `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | 変更なし | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | 項目4未解決。 |
+
+したがって、P373の完全tupleはBuild P356およびB16 P373相当文書の公開記載で確認した。HQ P363は未検証のSHA snapshot、B51 P419・CORE P386は記載なし、Commercial P365はP373作成前cutoff。これらを「全レーンで独立検証済み」とは扱わない。
+
+### 後着cutoff（開始cutoffと分離）
+
+作業中の再測定で前進を観測した3レーンは、開始表へ遡及混入せず、別cutoffとしてfetch・実読した。
+
+| 後着ref | Git照合（parent / path—blob） | P373の確認結果 |
+|---|---|---|
+| B51 P420 `590e8f1724a9288868914a99946c07e0bb7da919` | parent P419 `732837c25c02831612112f25e153a2fe28ae5829`; `codex/returns/businesses-51-100.md` — `3bd3a90929cfd27ad33b97b8fa458f48256bd884`。commitはP419完了本文のGit照合追記。代替pathのblobは `1ca47d53fefc5d54b9ead490371cf4d63c5df084`。 | 新しい本文にもP373参照なし。通常名path上のP419照合追記であり、B51通常laneの独立ref・業務原票ではない。 |
+| Commercial P366 `62e50f97ccc413e48d904cca7da5796b3dd81584` | parent P365 `6789c29723b72c8e0e5975f850261c1519da3baf`; execution `8357837ce25fcc3bad358b5b8a4fe6f92c1f4310`; handoff `826bc6e333d007c77bea3845a134fc8d0f06671b`; division `d8e2be132062a0394787634205c7277ffa8ab926`。commitはP365完了記録のGit照合追記。 | 差分はP365照合追記。累積execution文書内のP373 SHAはsnapshot記録であり、P373のparent/path/blob tupleや独立検証ではない。 |
+| CORE P387 `92e20a8128259a977f4350c0483341ca790ede20` | parent P386 `60d8f011bed913ac9b49a878914d6dd960f8cdab`; `codex/returns/core.md` — `7ef6a28b7b2a112e51b2ee9aeb5e0d2d6015596f`。commitはP386完了本文のGit照合追記。 | 本文にP373 SHAなし。P291等の残件も未解消。 |
+
+後着確認時の再測定ではBuild `f34311194b12b74cf439b817b162760a257ab052`、HQ `88bd00339c721311f88685e260f74527752a18f8`、B16 `cf30536bcd45cfb2d7f3022e64ea9a2a832364ab`、自部門 `38abe343fccf3a0b0d7a4b64f401014af93dd18c` は不変。上記の後着refは `git ls-remote` のSHAと取得commitが一致した。後着本文からP373のHQ独立検証、B51通常laneの確認、CORE収載は確認できなかった。
+
+### さらに後着cutoff — Build / HQ
+
+その後の `git ls-remote` でBuildとHQも前進したため、追加の別cutoffとしてfetchし差分を実読した。
+
+| 後着ref | Git照合（parent / path—blob） | P373に関する意味 |
+|---|---|---|
+| Build P357 `a32318da50bef06d408c1f1f8af9325f6f8adb24` | parent P356 `f34311194b12b74cf439b817b162760a257ab052`; `codex/returns/build.md` — `ca3c302848145472d0a1d521edbc0a2f6865ee7b`。 | 差分はP356完了本文・6レーンの照合追記。P374行にP373をparentとして記す箇所はP374 tupleの記録で、P373の新規独立検証ではない。 |
+| HQ P364 `36a84e0dcdb3267af89c72e5701d8e92d4c0dff8` | parent P363 `88bd00339c721311f88685e260f74527752a18f8`; `codex/returns/hq.md` — `41e5b067598fa9a4184c7c9f028bf5eaa064bd30`。 | 差分はP363本文・6レーンの照合追記。B1 P374行（parent P373）を記録するが、P373自体の独立HQ検証や新たな完全tupleの確認ではない。 |
+
+両SHAは追加測定時の `git ls-remote` と一致。公開返却間の参照記録であり、業務原票・owner/claim・receipt/QAの独立証明ではない。後着本文からP373の新規HQ独立検証、B51通常laneの確認、CORE収載は確認できなかった。
+
+### 巡回374のCommercial cutoff分類訂正
+
+巡回374開始時の実 `git ls-remote` はCommercial P365 `6789c29723b72c8e0e5975f850261c1519da3baf` を示していた。一方、巡回374本文の開始cutoff表ではP364を記載し、P365を後着として分類していた。これはcutoff記載の誤りであり、本巡回ではP365を開始時cutoffとして扱う。P365 commitは親P364、時刻03:20:21、3文書blobは上表のとおり。P365の新規差分はP364完了記録の検証で、P373の完全tupleや独立検証を示さない。訂正原典を見つけたわけではないため、分類誤りの記録訂正として明記する。
+
+### 継続未解決・境界
+
+P210 cutoff表不一致とClarify項目4は未解決。B04/B06の現owner・claim・取引から受領/QAまでの原票、item08 B01–B15の行別一次原典・locator・確認日・receipt・custodian、Clarify #4/#5/#6の訂正・履歴・receipt・ACK・保存先検索証跡、P210/P283/P305等の訂正原典、Windows原票11群・CMD1020（BLOCKED）、B51通常laneの独立ref・本文・業務原票、P291のCORE後着収載、P316元画面・時刻差は未取得または未確認。実名owner/custodianやlocatorは推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル・設定・job・queue・runnerは変更していない。
+
+**やりのこしたことは？（巡回375）** P210 cutoff不一致、Clarify項目4、B04/B06原票、item08一次原典、Clarify #4/#5/#6証跡、P210/P283/P305等の訂正原典、Windows原票11群・CMD1020、B51通常lane、P291 CORE収載、P373 CORE収載、P316元画面・時刻差が残る。P373の完全tupleはBuild P356とB16 P373相当で公開文書上確認した。後着Build P357/HQ P364もP373の新規独立検証ではなく、業務原票・receipt/QAの独立証明は未取得。
