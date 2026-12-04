@@ -1336,3 +1336,9 @@ Build P276のP324（B51代替）収載はB51代替P325の本文記載とBuild P2
 ### 巡回277追加後着確認
 
 HQ P284、事業1–15 P297、事業16–50 P297、CORE P301の後続cutoff本文でBuild P276を確認した。B51代替P325はP324のBuild P276収載を記載し、実物一致を確認。これはGit文書参照であり業務原票ではない。商業P298はBuild P276以前で、新しい後続商業cutoffは未確認。新しい判定根拠がないため項目01–20の判定は据置き、PASS格上げなし。
+
+### 巡回278 — 20項目判定同期
+
+現行本体`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`（`acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`）を再読し、proposalを本体statusに同期した。PASS `01/02/03/19`、Difference found `05`、In progress `04/09/10/11/12/16/17/18/20`、Not retrieved `06/07/08/13/14/15`。部門返却はGit文書cutoffの照合で、新しい業務原票・独立受入根拠ではない。判定変更0・PASS格上げ0、本体checklistは編集していない。未解消の参照差・未取得事項は[巡回278記録](patrol-278.md)。
+
+後着B1 P299・B51代替P328・CORE P303も実読したが、P300/P297の文書参照不整合と未取得原票が残る。20項目の新しい判定根拠ではないため、本体同期を維持し、判定変更0・PASS格上げ0。本体未編集。

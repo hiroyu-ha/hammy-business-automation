@@ -1924,3 +1924,7 @@ Metadataの `completed` とrun/result ID一致は、宛先受領、業務適用�
 巡回277で読んだHQ/部門の後続cutoff文書は、job delivery receipt、settings audit、宛先event、独立重複照合の新証拠を含まない。前回のread-only snapshotを越えるjob状態・発火について主張しない。重複未確認、7日安定未認定、job変更なし。
 
 巡回277追加cutoff（HQ P284/B1 P297/B16 P297/CORE P301）はBuild参照の文書照合であり、既存jobのrun history、delivery receipt、settings audit、宛先event、独立重複照合を新たに供給しない。job状態や安定日数は更新せず、重複未確認・7日安定未認定を維持。
+
+巡回278で読んだHQ P284/P285、B1 P298、B16 P298、B51代替P327、Commercial P300、CORE P302もGit文書cutoffであり、既存7 jobの全run履歴、配信receipt、settings audit、宛先event、同一業務keyによる独立重複照合を追加しない。前回のread-only観測を超えるjob状態は更新せず、delivery/重複は未確認のまま。job変更・新規作成・再有効化・手動実行・再送なし。7日連続安定は未認定。
+
+後着B1 P299、B51代替P328、CORE P303も文書cutoffのみで、job実行・receipt・宛先eventの新規証跡なし。run/delivery/重複状態を更新せず、7日連続安定は未認定。job変更・新規作成・再有効化・手動実行・再送なし。

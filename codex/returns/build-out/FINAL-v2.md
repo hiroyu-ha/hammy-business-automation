@@ -5621,3 +5621,9 @@ P274記載のP295時刻整合異常、Build P275表とB16 P296指摘のP295番�
 ### 巡回277追加後着cutoff
 
 最終再測定で前進していたHQ P284 `92b3a597229a674ae0cd57ac966edea0b3c03bda`、B1 P297 `4f772477ffcbb01f3fd683de8bed671a246d2892`、B16 P297 `d7535ea61bc7ad95272ece829fe8a5bba0e72335`、CORE P301 `95e83580cde420ff5c84a63f6f0154b11d45da89`を別cutoffとして本文確認した。4文書ともBuild P276の参照または内容照合を含む。B51代替P325からはP324がBuild P276に収載されたとの記載をBuild実物で照合済み。HQ P283はBuild P275 cutoffだったため遡及更新しない。商業P298はBuild P276より前で、新しい商業cutoffは未確認。本文path/blobと範囲は[巡回277記録](patrol-277.md)。P274 P295時刻異常・P275/B16 P296番号/SHA差・P210 cutoffの訂正原典は今回も未取得、未解消。
+
+## 巡回278 — 最新cutoff集約
+
+巡回277完了本文とBuild SHA `9f4301dfa974d77f93d2b0e12f9f1c845c5bfa03`を開始時のls-remoteで照合。開始cutoffはHQ P284、事業1–15 P298、事業16–50 P298、事業51–100代替P327、商業P300、CORE P302。作業中の後着HQ P285 `183127c04466a804979765128957462422facc1a`を別cutoffで実読した。詳細なcommit/parent/path/blobと差分は[巡回278記録](patrol-278.md)。B16 P298のBuild/HQ参照混在はHQ P285でも不一致・未解消、訂正原典なし。P210 cutoff、P274 P295時刻異常、P295番号/SHA差を含む訂正原典未取得は継続。業務原票・owner/claim、B51通常lane、Windows/CMD1020、job receipt/audit/重複照合、商業tracker正本/公式照合日、7日安定も未取得または未成立。20項目判定変更0・PASS格上げ0、本体未編集。STOP/HOLD50およびCMD1020 BLOCKEDを維持。
+
+作業中の後着cutoffとしてB1 P299 `d417cdd74a7d9cfb560a34ca0269e31ea779e47d`、B51代替P328 `de5a17e9e3c600462443d71dffca0f7e0707d4a0`、CORE P303 `3fbeebcedb5514de1897c2e1becdf720e0506929`も本文を実読し、別cutoffとして記録した。P300完全参照の各文書収載に差があり、B1/B16の説明欄不整合は未解消。CORE記録上Windows原票0/11、CMD1020 BLOCKED。訂正原典・業務原票は追加取得なし。
