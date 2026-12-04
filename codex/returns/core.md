@@ -10577,19 +10577,19 @@ CMD1020は`BLOCKED`維持。P210 cutoff表不一致とClarify項目4は未解決
 
 ### 最新HQ/Build cutoffとの照合
 
-HQ P323とBuild P316の本文・commit parent・対象path/blobを実読した。どちらもCORE P348は収載するが、開始時のCORE P349への参照は確認できなかった。別cutoffとして記録する。
+最新のHQ P324とBuild P317の本文・commit parent・対象path/blobを実読した。各文書の開始cutoff表と作業中の後着表を分けて記録する。開始時のCORE P350は、両方の文書で後着cutoffとして収載されている。
 
 | lane / cutoff | commit / parent | 実読path — blob | CORE収載状況 |
 |---|---|---|---|
-| HQ P323 | `e5af054e95baa5aa82750ba444c1c1d2073e63d1` / P322 `a5d2c79266ad8714dc91530b16440e834b2ae9eb` | `codex/returns/hq.md` — `0df3904a5edffbb3b06270b32f1a8199da062552` | P323の開始cutoff表でCORE P348 `f011fed7dcc6ca16ba5d210d141debc354eba3f3` を確認。CORE P349は未収載／未確認。 |
-| Build P316 | `8ff26933518a63c41d68ccebf47c95b7b6be44d0` / P315 `380e779c69d0c485a070777ec2c043b45b346c1d` | `codex/returns/build-out/patrol-316.md` — `10e3e96d3923d7dd82f97b1aa63368ebdf5020be`; `FINAL-v2.md` — `c679d9cf29c74b2d55d9adf7a275d07e4349c981` | P316後着cutoff表でCORE P348 `f011fed7dcc6ca16ba5d210d141debc354eba3f3` を確認。CORE P349は未収載／未確認。 |
-| CORE P349（開始時） | `75ea2432b36bd3012b2ab4095da18862aebebb96` / P348 `f011fed7dcc6ca16ba5d210d141debc354eba3f3` | `codex/returns/core.md` — `d82db047d0450791760fa25a721493cee86b267d` | HQ P323/Build P316の両方より後のcutoff。 |
+| HQ P324 | `2b39d149d05fc08a145769480772c29f1f3c7d36` / P323 `e5af054e95baa5aa82750ba444c1c1d2073e63d1` | `codex/returns/hq.md` — `425e819e7454117fd9147632bdc49b0c060e0d86` | 本文開始cutoff表はCORE P348、後着表はP349とP350を別cutoffで記録。P350 `4ba38b0e6b1cf3db66daa7e0d67dbe3544de5bc8` のparent・CORE path/blobも照合。 |
+| Build P317 | `5cd9071e4522dd1e0a582cb1660399df47ac4ddd` / P316 `8ff26933518a63c41d68ccebf47c95b7b6be44d0` | `codex/returns/build-out/patrol-317.md` — `7bc1338fd7f9bdb7bed8d507dd4782e0139b020b`; `FINAL-v2.md` — `bc592dcb73ddd643c9f586929acebecd7d689fbd` | 開始cutoff表はCORE P349、後着cutoffにP350 `4ba38b0e6b1cf3db66daa7e0d67dbe3544de5bc8` / parent P349 / `core.md` blob `f1d90ba7d1a0adc95054648595632fb09fe89a64` を記録。 |
+| CORE P350（開始時） | `4ba38b0e6b1cf3db66daa7e0d67dbe3544de5bc8` / P349 `75ea2432b36bd3012b2ab4095da18862aebebb96` | `codex/returns/core.md` — `f1d90ba7d1a0adc95054648595632fb09fe89a64` | HQ P324・Build P317双方の後着cutoffに収載。 |
 
-上記は公開Git文書の収載cutoff照合で、業務原票、private受領、QAの独立証跡ではない。HQ/Buildの本文にないCORE P349を検証済みとして扱わない。
+従って、HQ P324の主cutoffはCORE P348、Build P317の主cutoffはCORE P349で、両者は別の時点として保持する。両文書の後着cutoffでCORE P350のGit参照も確認した。これは公開Git文書の収載確認であり、業務原票、private受領、QAの独立証跡ではない。CORE P351（本巡回の変更）は未作成時点のため収載・検証対象ではない。
 
 ### Windows原票11群とCMD1020の受入状態
 
-最新Build P316の集約・kit記録とHQ P323のcutoff文書をCORE P349までの受入台帳に照合した。公開文書上、11群の実ファイル、private manifest/receipt、群別受領recordの新規到着は確認できない。公開kit templateの`not retrieved`表示はtemplate上のstatusであり、private側の受領・未受領の証明ではない。private receipt台帳・原票実体へアクセスできないため、独立受領件数と受領済み／未受領の群別内訳は未確認。受領数を0/11等と推測記載しない。前巡回の11群台帳（各群の必要原本、担当役割、権威source、private取得経路）を引き継ぎ、現owner/claim・実locator、file hash/size/取得UTC/run-cycle/execution ID/snapshot/mappingは未確認・未照合のまま記録する。群別の実受領記録が得られるまで表のtemplate状態を実受領台帳へ転用しない。
+最新Build P317の集約・kit記録とHQ P324のcutoff文書をCORE P350までの受入台帳に照合した。公開文書上、11群の実ファイル、private manifest/receipt、群別受領recordの新規到着は確認できない。公開kit templateの`not retrieved`表示はtemplate上のstatusであり、private側の受領・未受領の証明ではない。private receipt台帳・原票実体へアクセスできないため、独立受領件数と受領済み／未受領の群別内訳は未確認。受領数を0/11等と推測記載しない。前巡回の11群台帳（各群の必要原本、担当役割、権威source、private取得経路）を引き継ぎ、現owner/claim・実locator、file hash/size/取得UTC/run-cycle/execution ID/snapshot/mappingは未確認・未照合のまま記録する。群別の実受領記録が得られるまで表のtemplate状態を実受領台帳へ転用しない。
 
 CMD1020は`BLOCKED`維持。適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。P210 cutoff表不一致とClarify項目4は未解決。既存未送信キュー1件には触れず、開く・閲覧・編集・送信・削除・再送なし。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし。job、queue、runner、model、settingsの操作なし。
 
