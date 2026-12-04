@@ -8621,3 +8621,35 @@ P287についてはHQ P277にcommit/parent/path/blobと差分読了を記録し�
 STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。本番書込、job/queue・モデル・設定変更なし。顧客非公開情報、個人情報、認証情報は追加していない。
 
 **やりのこしたことは？（巡回294）** P287の独立HQ本文検証の追加確認と、列挙した訂正原典・業務原票・owner/claim・receipt/QA・job/Windows/CMD1020・商業tracker・B51通常laneの取得と照合が残る。P292のBuild P273/HQ P280文書収載は確認したが、業務証跡の確認ではない。
+
+## 巡回295 — P294の後続cutoff収載確認
+
+### 開始時の自部門先端とP294本文
+
+開始時の`git ls-remote --heads origin codex/businesses-16-50-return`は`cdb7b6a28f66e54fb5d2af1cbe81fd417cf78164`で、巡回294の報告SHAと一致した。fetchした同SHAはP294基礎commit `8bfcc7ad4dbdea71434d45b5f137ea912b187b3c`（parent P293 `58cb881a237d14f24b44f3b4e56934cba42f624e`）の子で、subjectは`Add late businesses 1-15 cutoff to patrol 294`。基礎commitの返却path `codex/returns/businesses-16-50.md` はblob `dc7818c5c9226262f55f68228adb56a6fb00a101`、後着追記後は`9d4de76c4b914d96a8c2993c7e57700a608ad791`。巡回294の本文では基礎commitと後着追記commitを別々に扱う。現在の作業treeに既存の未追跡`work/`があるため、今回の返却ファイル以外は変更・stageしない。
+
+### 実測した後続cutoffとP294参照
+
+開始時`ls-remote`で依頼文に示された「Build P273/P274実行中」より先のBuild P274を確認した。refspec fetch後に各返却本文と指定pathを読み、P294基礎commit・後着追記の完全SHA、parent、blobを照合した。結果は文書cutoffの収載確認であり、業務原票の検証ではない。
+
+| lane / cutoff | 実測commit / parent | 実読path — blob | P294の収載範囲 |
+|---|---|---|---|
+| Build P274 | `44f5a3cc1e4512f07c75f73cb93e8e8517b1449d` / P273 `ec31696a520b0d789b2410d3ac88fd0aaa20e49b` | `codex/returns/build-out/patrol-274.md` — `7d197f06ea3900dd1b699908eeac22e0b701db78`; `codex/returns/build-out/FINAL-v2.md` — `8b8bd20db654234232c73f91fc7e8f58fd6c5b26`; `codex/sessions/registry.md` — `4645a2f634c62f618832d2987a032723dc5e8e13` | P274表にP294基礎`8bfcc7ad…`・parent P293・path/blob `dc7818c5…`あり。P274本文は後着追記をP295としてparent/path/blobで記録するが、完全SHAを本文に載せていない。同treeのregistryには後着commit `cdb7b6a…`とparentの完全SHAを記録。基礎は完全参照、追記は本文の部分参照とregistryの完全SHA参照を区別する。|
+| HQ P281 | `72d03478bac8898d27be6597acde15ee9ca357f0` / P280 `0797b43fd9dd077a1eaa1dcbd43d453cc759d1e8` | `codex/returns/hq.md` — `619ee189997a9a01ae5acabe8cce37e1a1cafe1c` | 累積表にP294基礎`8bfcc7ad…`・parent・path/blob `dc7818c5…`と後着追記`cdb7b6a…`・直前commit・path/blob `9d4de76…`の両方を記載。文書収載確認であり業務証跡検証ではない。|
+| HQ P282（作業中後着） | `3b238bcc47a9de226202ed12d36e0c7a137a5dd8` / P281 `72d03478bac8898d27be6597acde15ee9ca357f0` | `codex/returns/hq.md` — `89fc155397e2833bae7a0f15989434291a5edc3e` | 後着本文・diffを実読。累積表にはP294基礎と追記の行が保持されているが、P282差分はP294の新たな独立検証ではない。|
+| 事業1–15 P293 | `fa9bf8f07569efcfa24161856b25e99128b2fd5c` / P292 `2d01eedebb3c3a539409fc652824f339fd9c4fbc` | `codex/returns/businesses-1-15.md` — `d94854b5d4d8242c72a73e6b82a1cea2b69d39fb` | P293はP294基礎commitの親であり、P294を収載する後続cutoffではない。P294追記に追加されたB1 P293参照は、B1 P293本文へ遡及収載されたものではない。|
+| 事業1–15 P294（作業中後着） | `916a16033d08a3d2d79b9cdf6f4cb0e343d10d6f` / P293 `fa9bf8f07569efcfa24161856b25e99128b2fd5c` | `codex/returns/businesses-1-15.md` — `7f01cdc9e05a53bbfc7c0de44fa689027f1acb3b` | 別cutoffとしてcommit・parent・本文をfetchして実読。B16 P294基礎`8bfcc7ad…`・後着追記`cdb7b6a…`の完全SHA/blobを本文に確認できず。|
+| B51代替 P322 | `6eec2ec12138117bd80e8bc2d0073dfec2574c53` / P321 `83179bc1fbf2fae47d2a4e6c8d7a062a6bcaa4be` | `codex/returns/businesses-51-100-patrol322.md` — `df04fadac68aa3a2e275d342cf83ed261fdbc919` | 取得本文にP294基礎SHA・後着追記SHA・blob参照なし。代替laneであり通常laneの確認に代わらない。|
+| Commercial P296 | `af57463b7dc99b24d4312ac2b496430d85a16345` / P295 `c3f0e898f952ddeb9e2e2b301f0f22df6b2592cc` | `codex/returns/commercial-execution.md` — `ce833c39d6a69fc4f675f176cff271cf58c5cde7`; `codex/returns/commercial-owner-handoff.md` — `c6d0614bdc5f36ebc1b7ff3ca60c3a480a9a3f64`; `divisions/commercial-execution.md` — `7845dc9f07a069dfdbd66467911f05b4db51d694` | 3文書すべてに追記commit `cdb7b6a…`・parent `8bfcc7ad…`・返却path/blob `9d4de76…`あり。文書参照であり、正規tracker・担当claim・公式照合日の証明ではない。|
+| CORE P297 | `c2cf5ff3694bcae948e5551938458ec138aee38d` / P296 `400610cf85428b502942670cb13b4d6f096fb8a1` | `codex/returns/core.md` — `408a91951bc73282ee5c21de0e645011cb4fc090` | P297本文にP294基礎または後着追記の完全SHA/blob参照なし。依頼時の「P297実行中」は開始時実測では後着済みだったため、P297を別cutoffとして扱う。|
+| CORE P298（作業中後着） | `6ec4f76167607bd5606365773906e2ec668fdf7e` / P297 `c2cf5ff3694bcae948e5551938458ec138aee38d` | `codex/returns/core.md` — `768357db7264ceada4b9f5136e54f5616620922c` | 再測定で後着を検知し、別cutoffとしてfetch・実読。P298本文にもP294基礎・追記commit/blobの完全参照なし。|
+
+Build P274/HQ P281はP294基礎の収載を確認した。後着追記はHQ P281とCommercial P296に完全SHA・path/blobまで記載され、Build P274では本文のparent/path/blob参照と同じtreeのregistryにある完全SHA参照を区別して確認した。HQ P282の累積表にも両行が保持されるが、その差分はP294の新たな独立検証ではない。事業1–15 P293は基礎P294より前の親commitであり、作業中後着のB1 P294本文にもB16 P294への完全SHA/blob参照は確認できなかった。B51代替P322・CORE P297/P298でもP294への完全参照を確認できなかった。refに存在することと、別レーンの画面完了表示・業務検証は同一視しない。
+
+### 継続未取得・未解消と境界
+
+本巡回で新しい業務原票、35事業のcurrent row/key・named owner/claim・receipt/QA、訂正原典、正規tracker、private ref inventory、Windows原票、CMD1020証跡、既存job履歴/receipt/audit/宛先照合/7日安定記録は取得していない。P210 cutoff不一致、B1 P283 parent、B16 P276/Build P262 blob差、B51 P304/P303 blob差などの訂正原典、Clarify #4の矛盾訂正commitとprivate ref inventory、特別5件を含む全35事業の業務証跡、B04/B06・checklist 05/06/08・NEXT_ACTIONS #5/#6の根拠、商業trackerの正本/custodian/公式照合日、B51通常lane、過去のCodex側`ls-remote`認証失敗の完全出力・影響refは引き続き未取得または未解消。P287のHQ文書上の読了記録は既報のHQ P277にあるが、新たな独立HQ検証は今回確認していない。
+
+STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品、本番書込、job/queue・モデル・設定変更なし。未取得は推測で補っていない。顧客非公開情報、個人情報、認証情報は追加していない。
+
+**やりのこしたことは？（巡回295）** P287の新たな独立HQ検証、P210/B1 P283 parent/B16 P276・Build P262/P304・P303 blob差の訂正原典、特別5件と全35事業の現行原票・owner/claim・receipt/QA、Clarify #4/private ref inventory、B04/B06・checklist/NEXT_ACTIONSの根拠原票、job証跡と7日安定記録、Windows原票11群/CMD1020、商業tracker、B51通常lane、過去の認証失敗記録の確認が残る。P294基礎はBuild P274/HQ P281に文書収載、後着追記はHQ P281/Commercial P296に完全参照で確認したが、業務証跡の独立検証ではない。
