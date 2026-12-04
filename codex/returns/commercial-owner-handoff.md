@@ -4066,3 +4066,20 @@ P320（`4fe8608d94cf13ce899ad9d3d98a868dc884e191`）のexecution/handoff/divisio
 上記は公開文書収載の確認に限る。tracker正本・custodian/ACL、担当assignment/claim、公式照合日field/latest audit原票、業務受領・QA原票は未取得。**公式最新照合日は未取得のまま。**P210とClarify項目4は未解決。照会文は送信していない。STOP・HOLD50維持、判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回324）** 表の未確認/partial収載を後続cutoffで確認。tracker等の原票取得と本部照合。P210/Clarify #4の権威原典・訂正記録。B51通常lane・Windows/CMD1020・既存job証跡の取得。公式最新照合日は未取得。
+
+## 巡回325 — 後続cutoffと未取得原票（送信なし）
+
+巡回324報告SHA `c06efe5b62df481b9d14d709498314298848dc75` は開始時自部門ls-remote先端と一致。P324 parentはP323 `6e3f058e0f0cd2f2413833355c834dff31683598`。P324 blobs：execution `3d79aa4a63c0cd015434e6de99f351a11c69924e`、handoff `6e031d160718068229921c26c37779b2c0106c34`、division `b32d045d81313a559e17f6295f996f607f0ccb89`。
+
+| cutoff | path — blob | P324 tuple |
+|---|---|---|
+| HQ P313 `1e98a79281a328f2770c76cf219c395943cd62b6` | `codex/returns/hq.md` — `e0ff3ff9bbfd8863896d4b07f1bc484ed197b42f` | 完全tupleあり |
+| Build P307 `2a1b388c7f72a07fdd15daf9ec611e0c2a1b1ed6` | `codex/returns/build-out/patrol-307.md` — `9faea5d58650710a900dbfaa084cba4ace3024ae` | 完全tupleあり |
+| B1 P330 `7a0574208ce265fd0f18ee4a62946c332ec147cf` | `codex/returns/businesses-1-15.md` — `ae1abafd8379a4df49e81e2d8f4229e8be59bb97` | 完全tupleあり |
+| B16 P326 `274eae49b17ce7fd8ec840ff20a508610a83fab9` | `codex/returns/businesses-16-50.md` — `b401d03adc9d27d73e3685036e8d379a947b6972` | 完全tupleあり |
+| B51代替P365 `3bd5d6d873b0acba69897e710ba501aa0af600ca` | `codex/returns/businesses-51-100-alt.md` — `0e1887ee1a32f20012ba5075f604c1bb60a7e4b8` | 完全tupleなし。通常laneの確認ではない |
+| CORE P338 `af70748d2d7e6817b39247941fbef3ea884bfd3c` | `codex/returns/core.md` — `5768bc5a8f9a05ccf8ebd29d31d2704cadd79ae9` | SHA一覧のみ、完全tupleなし |
+
+これは公開Git文書の収載確認に限る。公式date field/latest audit原票、tracker正本/custodian・ACL、assignment/claim、受領・QA原票は未取得。**公式最新照合日は未取得のまま。**P210とClarify項目4は未解決。照会文は送信していない。STOP・HOLD50維持、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回325）** 表の未確認cutoffを後続refで確認すること。tracker等の原票取得と本部照合。P210/Clarify #4の権威原典・訂正記録。B51通常lane、Windows/CMD1020、既存job証跡の取得。公式最新照合日は未取得。

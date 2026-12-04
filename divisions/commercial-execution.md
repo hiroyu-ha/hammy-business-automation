@@ -3277,3 +3277,13 @@ tracker/custodian/ACL・assignment/claim・公式照合日field/latest audit原�
 公式最新照合日は未取得。正規tracker/custodian/ACL・assignment/claim・date field/latest audit原票も未取得。P210 cutoff表不一致とClarify項目4は未解決。B51通常lane、Windows原票11群/CMD1020、既存job証跡も未取得。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回324）** tracker等の原票取得と本部照合、P210/Clarify #4訂正原典、B51通常lane業務証跡、Windows/CMD1020・既存job証跡。公式最新照合日は未取得。P323完全tupleのB16/B51代替/COREにおける後続cutoff確認。
+
+## 巡回325 — P324の後続cutoff・未取得事項
+
+巡回324報告SHA `c06efe5b62df481b9d14d709498314298848dc75` は開始時ls-remote先端と一致。P324 parentはP323 `6e3f058e0f0cd2f2413833355c834dff31683598`。P324のexecution/handoff/division blobは `3d79aa4a63c0cd015434e6de99f351a11c69924e` / `6e031d160718068229921c26c37779b2c0106c34` / `b32d045d81313a559e17f6295f996f607f0ccb89`。
+
+P324の完全tupleはHQ P313、Build P307、B1 P330、B16 P326で確認。B51代替P365では未確認、CORE P338はSHA一覧のみ。cutoff別のcommit・parent・path/blobはexecution返却の巡回325表に記録。公開文書参照は業務原票やreceipt/QAの証拠ではない。
+
+公式最新照合日は未取得。正規tracker・custodian/ACL・assignment/claim・date field/latest audit原票も未取得。P210 cutoff表不一致・Clarify項目4は未解決。B51通常lane、Windows原票11群/CMD1020、既存job証跡も未取得。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回325）** tracker等の原票と本部照合、P210/Clarify #4訂正根拠、B51通常lane業務証跡、Windows/CMD1020・既存job証跡の取得。公式最新照合日は未取得。P324 tupleのB51代替・CORE後続cutoff確認。
