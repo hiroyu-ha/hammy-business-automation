@@ -3900,3 +3900,8 @@ Build P315報告`380e779c69d0c485a070777ec2c043b45b346c1d`は開始時ls-remote�
 巡回322作業中の後着はHQ P329 `8de838193e23e676d42808814d1986b2c67dd064`、B16 P340 `9735acbe0f753d08ae65cdad59ce3535e93b4d8d`、商業P336 `c5462215d6593f07394a8c024a1d79c025141bb1`。各本文・parent・blobをfetchして実読し別cutoff記録。詳細`../returns/build-out/patrol-322.md`。
 
 巡回322の追加後着：B51代替P385 `74732020925e11c70c1d2a3c2ca0e69f9834ea37`（通常pathは不変）、B1 P343 `155fb039f25ff5ba6aed2d50d718ad45c8c0b483`、B16 P341 `c921edccd06b8f693fb023cf0485109a1c7fd854`、CORE P356 `5491b25685ad7362f164794a25250bdeb4334aa4`。各本文を別cutoffで照合。詳細`../returns/build-out/patrol-322.md`。
+
+## 巡回323
+開始時build-out先端 `a8042e099527cc0f9345699e2a6ae89434bc0221` は巡回322報告SHAと一致。開始cutoff本文・parent・blob照合：HQ P329 `8de838193e23e676d42808814d1986b2c67dd064`、B1 P343 `155fb039f25ff5ba6aed2d50d718ad45c8c0b483`、B16 P341 `c921edccd06b8f693fb023cf0485109a1c7fd854`、B51代替P386相当 `e00bb655fa1d4e8f8931918160c44c7b6e302a37`、商業P336 `c5462215d6593f07394a8c024a1d79c025141bb1`、CORE P356 `5491b25685ad7362f164794a25250bdeb4334aa4`。P330/P344/P342/P337/P357は未着・未読。B51通常lane未確認。P210/Clarify #4未解決。詳細 `../returns/build-out/patrol-323.md`。
+
+巡回323後着：HQ P330 `d849caf4dde9a767b1c0c394c091d11ccfaf0247` / parent P329 / blob `d4a31b6bec35bb920dea063a3dcd18635b3a2b37`、B16 P342 `41848016f86887be674a41e7837ac6abf7d80269` / parent P341 / blob `d00ae278dc19885c90b1af515cf5b862361655fa`、商業P337 `af891c70ee4bc36f8231e32fb68bbe83c039f7f6` / parent P336 / execution blob `12c5a1e880f3042a63a0490b78267c1acbd9eccc`を別cutoffで実読。B1 P344・CORE P357は再測定時も未観測。詳細 `../returns/build-out/patrol-323.md`。

@@ -2228,3 +2228,8 @@ HQ P328、B1 P342、B16 P339、B51代替P384、商業P335、CORE P355の公開�
 巡回322後着HQ P329・B16 P340・商業P336にも7 jobの独立run/receipt/audit・宛先照合の新証跡なし。安定日数の加算なし、CMD1020 `BLOCKED`。詳細`patrol-322.md`。
 
 巡回322追加後着B51代替P385・B1 P343・B16 P341・CORE P356にも独立job run/receipt/audit・宛先照合・7日安定の新証跡なし。安定日数加算なし、CMD1020 `BLOCKED`。詳細`patrol-322.md`。
+
+## 巡回323
+各レーンの実測最新返却（HQ P329、B1 P343、B16 P341、B51代替P386相当、商業P336、CORE P356）を実読したが、7 jobの新規run履歴・配信receipt・設定監査・宛先側独立重複照合は取得できず。7日安定記録は追加せず。CMD1020 `BLOCKED`維持。未着cutoffは `patrol-323.md` に分離記録。
+
+巡回323後着HQ P330・B16 P342・商業P337にも、7 jobの新規履歴・receipt・設定監査・宛先側独立照合・7日安定の証跡なし。日数加算なし。CMD1020 `BLOCKED`維持。B1 P344・CORE P357未着・未読。

@@ -291,3 +291,8 @@ HQ P313、B1 P330、B16 P326、B51代替P365相当、商業P324、CORE P338をcu
 巡回322後着HQ P329・B16 P340・商業P336も別cutoffで実読。新たな原票・受領・QA根拠はなく、20項目判定/PASSは据置き。詳細`../codex/returns/build-out/patrol-322.md`。
 
 巡回322追加後着B51代替P385・B1 P343・B16 P341・CORE P356を別cutoffで実読。B51通常文書の更新はなく、業務証跡・20項目の判定変更なし。Build P322未着。詳細`../codex/returns/build-out/patrol-322.md`。
+
+## 巡回323照合
+Git公開本文・refのcutoff照合のみ実施。P330/P344/P342/P337/P357は未着・未読、B51通常laneは本文未確認。P210・Clarify #4・参照差は未解決。業務一次原票・受領/QA証跡の追加取得なし。20項目の判定を変更せず、PASS格上げなし。STOP/HOLD50維持。詳細 `../codex/returns/build-out/patrol-323.md`。
+
+巡回323後着HQ P330・B16 P342・商業P337を別cutoffで照合。B1 P344・CORE P357は未着。新たな業務証跡なし、20項目判定/PASS変更なし。STOP/HOLD50維持。詳細 `../codex/returns/build-out/patrol-323.md`。
