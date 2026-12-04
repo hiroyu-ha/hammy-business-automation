@@ -6054,3 +6054,7 @@ push前再測定で後着したB51代替P374 `e5158499c5c0f874d315e24b5a4f4f2a77
 巡回351 cutoff：HQ P357、事業1–15 P368、事業16–50 P368相当、事業51–100代替P413相当、商業P359、CORE P380の完了本文・親commit・path/blobを実読照合し、報告完了時刻とGit時刻の差は別記した。開始時Build `a525ec19ba3fb0744af3a4dfef2dee6ee86b8812` は巡回350報告と一致。読了後B51代替 `b137bfd98070f4ce7519241d65bdce8abe987cd4` はSHAのみ、本文未読・未検証。P210/Clarify #4・参照差は未解決、CMD1020 BLOCKED、STOP/HOLD50、判定据置き。詳細は巡回351節。
 
 最終再測定ではHQ `2aeda19db591077fe1612667a6665f479d092297`、Commercial `9d76903e2dc018709e7c2b3da26dfe15ff99cc13`、CORE `17c213583bc65b9f4bb616393702b106dacaa313` が本文読了後に前進。SHAのみ記録し、本文未読・未検証・今回集約対象外。Build先端は開始値のまま。
+
+巡回352 cutoff：HQ P358、B1 P369、B16 P369相当、B51代替P414相当、商業P360、CORE P381の本文とGit tupleを確認。開始時Build `30adb50cb4e3476c4a31592d10ba03f48f53fa42` は巡回351報告と一致。後着B51 P415相当 `afe6924b16e616d79343decb8a9bd396511109d9` はSHA-only、本文未読・未検証。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持、判定据置き。詳細は巡回352節。
+
+commit直前の後着SHA-only：HQ `03a381106d2d475a0e0cce256ce1c130490ee3c1`、B1 `c208aa3224188f42602497309e1fc6efc5080536`、Commercial `90d9795efbe657cd41ce48676af1ef476042ae5b`、CORE `40ef11d75b7af283a7c42873cb1aed7d3be29005`。本文未読・未検証、集約対象外。B51代替 `afe6924b16e616d79343decb8a9bd396511109d9` は不変。

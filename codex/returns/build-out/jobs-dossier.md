@@ -2320,3 +2320,7 @@ HQ P328、B1 P342、B16 P339、B51代替P384、商業P335、CORE P355の公開�
 巡回351 read-only確認：対象6レーンの本文に、既存7 jobの全履歴・配信receipt・設定監査・宛先側独立重複照合を裏付ける新規一次証跡は確認できず。設定変更なし。7日連続安定記録の加算なし。CMD1020 BLOCKED維持。詳細は `codex/returns/build.md` 巡回351節。
 
 最終再測定ではHQ `2aeda19db591077fe1612667a6665f479d092297`、Commercial `9d76903e2dc018709e7c2b3da26dfe15ff99cc13`、CORE `17c213583bc65b9f4bb616393702b106dacaa313` が本文読了後に前進。SHAのみ記録し、本文未読・未検証・今回集約対象外。Build先端は開始値のまま。
+
+巡回352 read-only照合：対象6レーンの完了本文から、既存7 jobの全履歴・配信receipt・設定監査・宛先側独立重複照合を示す新規一次証跡は確認できず。設定変更なし。7日連続安定記録の加算なし。CMD1020 BLOCKED維持。詳細は `codex/returns/build.md` 巡回352節。
+
+commit直前の後着SHA-only：HQ `03a381106d2d475a0e0cce256ce1c130490ee3c1`、B1 `c208aa3224188f42602497309e1fc6efc5080536`、Commercial `90d9795efbe657cd41ce48676af1ef476042ae5b`、CORE `40ef11d75b7af283a7c42873cb1aed7d3be29005`。本文未読・未検証、集約対象外。B51代替 `afe6924b16e616d79343decb8a9bd396511109d9` は不変。
