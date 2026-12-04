@@ -3609,3 +3609,8 @@ Build P280完了SHA/本文blob一致を確認後、HQ P287を別cutoffで実読�
 巡回282作業中後着：事業1–15 P302 `2c591308b7e57a8c50e99418d64e6aad5cbbd8e5`（parent P301、blob `d46a655e3672f5fce5ba7be3f9b2fc7072efd73e`）および事業16–50 P301 `6856ff75f493fb55eb07349a0d02f2d91fbfaf38`（parent P300、blob `0fc7a75597cb595de02e28c247b18b37da7a6936`）を別cutoffで実読・記録。文書参照の範囲に限定し、業務受入・HQ検証済みとは扱わない。詳細[巡回282記録](../returns/build-out/patrol-282.md)。
 後着HQ P289 `474857b0d81b2b42353f297815f687ecf769e993`（parent P288、`codex/returns/hq.md` blob `02410a9240a05ac1284da303dc380f6184157111`）を実読し、B1 P302・B16 P301参照をtree照合。文書参照範囲であり、業務検証ではない。巡回282の詳細記録に追記。
 さらに後着の事業51–100代替P334 `5ed79b84687031c26e78c269a07d7f7310513a6b`（parent P333、`codex/returns/businesses-51-100-patrol334.md` blob `a5420ff7ed0d0147275d8a9302da5e65ba9ac9ab`）を実読し、P333参照をtree照合。代替lane・文書照合の範囲に限定。詳細[巡回282](../returns/build-out/patrol-282.md)。
+
+## 巡回283 — 2026-12-04
+
+巡回282完了SHA・本文blob一致を照合後、開始時に全関係branchを`git ls-remote`しfetch。HQ P289、B1 P302、B16 P301、B51代替P334、Commercial P302、CORE P307の本文を別々に再読し、commit/parent/path/blobと文書参照を確認した。文書cutoffと業務原票・独立受入を区別。Clarify項目4の矛盾・private全ref inventory、通常B51 lane、業務原票等は未取得/未解消のまま。Checklist判定変更0・PASS格上げ0。STOP/HOLD50維持。詳細[巡回283](../returns/build-out/patrol-283.md)。
+巡回283作業中後着：B1 P303 `d5b9a0f5f7c9d5903b275532093741d77d8167d8`（parent P302、blob `b1df3dce5805c4a736f4276f7b17ea5784a85f9b`）とCORE P308 `51d2d93a9e3b1826dc210d3c938e7e354640737b`（parent P307、blob `8b1b8bcb3b728ab5a9c9f7f8677e5a6d10f12556`）をfetch・実読し、別cutoffで追記。文書参照範囲に限り、業務証跡・受入ではない。詳細[巡回283](../returns/build-out/patrol-283.md)。
