@@ -4051,3 +4051,9 @@ commit前再測定で事業1–15が `924e49345ab4a7d95029d704492bbf8273b4c8ab` 
 ### 巡回375 集約記録（2026-12-05）
 
 巡回374報告SHA `eb99e0d9c67ea8b9c2703bb637726c75599a2245` は開始時 `codex/build-out` のls-remote先端と一致。開始6レーンの返却本文・parent・path/blobを照合し、B1 P393・B16 P393相当・B51代替P438相当・商業P384、さらにHQ P382・CORE P405 auditの後着も別cutoffで照合。強化14非該当。P210・Clarify #4未解決、CORE/商業番号差未解消、CMD1020 BLOCKED、STOP/HOLD50維持。詳細tupleと未取得一覧は `codex/returns/build-out.md` 巡回375節。
+
+### 巡回376 集約記録（2026-12-05）
+
+巡回375報告SHA `dd2cd5e41753cbf6bd34e0d7e9432f8909fcea0c` は開始時Build先端と一致。開始cutoffのHQ P382、B1 P393、B16 P393相当、B51代替P438相当、商業P384、CORE P405検証記録に加え、後着B1 P394、B16 P394相当、B51代替P439相当、商業P385、CORE P406も本文・parent・path/blobを照合。最終測定で追加前進なし。強化14非該当。P210/Clarify #4とCORE/商業番号差は未解決、CMD1020 BLOCKED、STOP/HOLD50維持。詳細tupleと未取得事項：`codex/returns/build-out.md` 巡回376節。
+
+巡回376後着補記：HQ P383（`e8828e8ecae151f9feca8185cd7fdacd9c08d868`、parent `f650b6b3be223a401611f7afc1610cf75f8a79dc`、`codex/returns/hq.md` blob `ac6708a91faeef84a7417a6cdfcef5272aae01ea`）を別cutoffで照合。後着は計6件。再測定で追加前進なし。
