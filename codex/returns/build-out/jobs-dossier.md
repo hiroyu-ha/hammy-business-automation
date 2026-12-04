@@ -2364,3 +2364,7 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 ### 巡回371 read-only確認
 
 開始6cutoffと後着6 refの本文から、既存7 jobの全履歴・配信receipt・設定監査・宛先側独立重複照合を裏付ける新規一次証跡は確認できず。job・queue・runner・設定の変更なし。7日安定記録への加算なし。Windows原票11群未確認、CMD1020はBLOCKED。詳細：`codex/returns/build-out.md` 巡回371節。
+
+### 巡回372 read-only確認
+
+開始6 cutoffと後着6 refの本文から既存7 jobの履歴・receipt・設定監査・宛先側独立重複照合の新規一次証跡なし。job/queue/runner/設定変更なし。CMD1020 BLOCKED。詳細：`codex/returns/build-out.md` 巡回372。

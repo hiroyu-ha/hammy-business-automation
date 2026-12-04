@@ -145,3 +145,44 @@ P210 cutoff表不一致とClarify項目4は未解決のまま。P375 author表�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job、queue、runner、モデル、設定は変更していない。
 
 **やりのこしたことは？（巡回371）** P210 cutoff訂正原典とClarify項目4訂正commit/private全ref inventory、P375 author差の権威記録、P386完全tupleと独立HQ検証、各部門owner/claim・業務原票/receipt/QA、B51通常lane、Windows原票11群とCMD1020証跡（BLOCKED維持）、既存7 jobの履歴・receipt・設定監査・宛先側独立重複照合・7日安定記録、Commercial trackerの正規所在/custodian/公式照合日が未了。
+
+## 巡回372 集約（2026-12-05）
+
+### 巡回371完了照合
+
+巡回371報告SHA `e32ec4fd2227fdc564a949e7d7356a4546a579fd` は、巡回372開始時の `git ls-remote` による `codex/build-out` 先端と一致した。fetch後のBuild HEADも同一。巡回371完了本文を実読し、commit `e32ec4fd2227fdc564a949e7d7356a4546a579fd`、parent `e96a5bfb373db604a1d1d02499a7dea3f9f53780`、subject `Aggregate patrol 371 return verification`、path `codex/returns/build-out.md` を照合した。巡回371記録blobは `e32ec4f` のtreeに存在する。
+
+### 開始cutoffとGit tuple
+
+| レーン | 完了SHA | Parent | Path / blob | 読了結果 |
+|---|---|---|---|---|
+| HQ P378 | `aaeccba43d1d38a413a6c2de17676f762f267560` | `463825521a1d97f54f60f0d5814414b1132d3b40` | `codex/returns/hq.md` / `986b183af797777530b72403df132598ea19c688` | P377本文照合に後着cutoff範囲・各refの照合記録を追記。P375 author表記差・独立HQ検証は未解消。 |
+| B1 P389 | `84956722dfa58d294cc34b287c14149210e9eed7` | `c4a5c561f23c51ddbb51679149416c01bb1f27c8` | `codex/returns/businesses-1-15.md` / `bc52ec41b47d315e8e7bd0abc917375243c98d04` | P388照合記録。P386完全tuple、P383–P388収載は未確認。 |
+| B16 P389相当 | `8b25401e779b738117c76e4f3f0ae1c9e154ddce` | `97564f8f38c0c196d660962520703981665ecc2d` | `codex/returns/businesses-16-50.md` / `52daf930153dc455bd4d57ed767cdcef580f1acb` | P388相当照合記録。P386完全tupleと独立HQ検証は未確認。 |
+| B51–100代替 P434相当 | `0cde703fbdd82bc537e873eedac88052463d9f3e` | `0c52b5fee221ff0af4e8d7b197c59af3df317cfc` | `codex/returns/businesses-51-100.md` / `096bf69f5666cba68eac2028654781479658ee41` | P433相当照合・author/committer記録。通常レーンは未確認。 |
+| 商業 P380 | `014d009c1cb33696a4ca4dafa461954337382039` | `973f13a3951c53d8ed8d4c963324f3c0b673d5c4` | `codex/returns/commercial.md` / `c7fea97953bf2e51ba6f6683148b1644afc41d85` | P379追記を照合。P378/P377番号差・正規tracker情報は未解消/未取得。 |
+| CORE P401 | `3b29fbd899bdca8d2f7d20d983b6d0e614666425` | `cf16c8704d6d0aea74da9a426239587b94125cf6` | `codex/returns/core.md` / `9171523c7b262a33b62f96585897c88dc082b5d3` | P400照合追記。Windows原票11群・receipt未確認、CMD1020 `BLOCKED`。 |
+
+HQ P378は巡回371の記録で確認したHQ P377から進んだrefであり、本巡回開始時に到着済みのcutoffとして記録した。各本文はGit commit、親、変更pathと当該commit時blobに照合した。本文照合後、HQ・B1・B16・B51代替・Commercialの5レーンがさらに前進したため、下記の別cutoffで追加確認した。
+
+強化14確認：巡回371完了本文および今回照合した6レーンの対象commit差分に、セレブリックス関連語（セレブリックス、SBN、ダスキン、NTT西日本、J-オイルミルズ、MJH、PXT）が活動主体として現れない。今回の活動は返却・commit・path/blob照合であり、強化14は非該当。
+
+P210 cutoff表不一致とClarify項目4は未解決のまま。P375 author差、B16 P386完全tuple/独立HQ検証、Commercial P378/P377番号差、各部門owner/claim・業務原票/receipt/QA、B51通常レーン、Windows原票11群とCMD1020 issuer/execution/receiver証跡、既存7 jobの履歴/receipt/監査/宛先側独立重複照合、7日安定記録、Commercial trackerの正規所在/custodian/公式照合日は未取得または未確認。CMD1020 `BLOCKED`。未取得事項は推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job、queue、runner、モデル、設定の変更なし。
+
+**やりのこしたことは？（巡回372）** P210訂正原典、Clarify項目4の訂正commit/private全ref inventory、P375 author差の権威記録、B16 P386完全tupleと独立HQ検証、部門別owner/claim・業務原票/receipt/QA、B51通常レーン、Windows原票11群とCMD1020証跡（BLOCKED維持）、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録、Commercial trackerの正規所在/custodian/公式照合日が未了。
+
+
+### 巡回372 作業中後着cutoff（別記）
+
+| Lane / cutoff | SHA | Parent | Path / blob | 実読結果 |
+|---|---|---|---|---|
+| HQ P379 | `1bd62bd57fbd9498a5c6cba1a28a6bc1ef1aa60d` | `aaeccba43d1d38a413a6c2de17676f762f267560` | `codex/returns/hq.md` / `677238df0dc4ca4092f1c3e09bd7edde0bd8ef75` | P378完了本文と各lane object照合。author差・P210/Clarify #4等は継続未解決。 |
+| B1 P390 | `ad40143ce8a12384c43f18d262d326e72dbd592b` | `84956722dfa58d294cc34b287c14149210e9eed7` | `codex/returns/businesses-1-15.md` / `ebdde6479dd24a763488d2eb2366d180a7a77c05` | P389照合記録を実読。P386完全tuple・訂正原典等は未確認。 |
+| B16 P390相当 | `765ba58c16a1ed90c0e7c0cad0e744d491d7da11` | `8b25401e779b738117c76e4f3f0ae1c9e154ddce` | `codex/returns/businesses-16-50.md` / `06a5d4e5197102d098c16bf73ebe985b5ae818a2` | P389相当照合記録を実読。P386完全tuple/独立HQ検証、番号差訂正原典は未確認。 |
+| B51代替 P435相当 | `2e11eb08d2606a6f400fa7ef3861f66f9977a18c` | `0cde703fbdd82bc537e873eedac88052463d9f3e` | `codex/returns/businesses-51-100.md` / `b77ecd21397e95e8237ba8bb5ed63e03c376e241` | P434相当完了本文・author/committer照合記録。通常lane未確認。 |
+| Commercial P381 | `9987642175daa18af8e49c1dc7a3b142b61cfeea` | `014d009c1cb33696a4ca4dafa461954337382039` | `codex/returns/commercial.md` / `165f5c240f4ca195a15f70a2716bdaf0d2ee46a2` | P380 reportSHA/Git記録の本文照合。指示巡回番号380とGit見出し379等の表記差を未解消として保持。 |
+| CORE P402 | `ede980c8fa9763387c2c1577034d9b5f15dad9ff` | `3b29fbd899bdca8d2f7d20d983b6d0e614666425` | `codex/returns/core.md` / `f90d43cfd45f9af1c56c7fe6be53ce37df34250e` | P401完了本文のGit照合追記。Windows原票11群等未取得、CMD1020 `BLOCKED`。 |
+
+HQ P379、B1 P390、B16 P390相当、B51代替P435相当、Commercial P381、CORE P402の後着6件を開始cutoffとは分けて本文・parent・path/blobで照合。最終再測定時点のBuild `e32ec4fd2227fdc564a949e7d7356a4546a579fd` と各レーン先端は上表の値で、その後の追加前進はなし。
