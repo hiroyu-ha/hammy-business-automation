@@ -2068,3 +2068,8 @@ HQ P296/P297、B1 P310、B16 P308、B51代替P346、Commercial P309、CORE P318/
 
 
 後着B1 P311・商業P310・B16 P309もGit文書cutoffで、7 jobのreceipt・監査・宛先側独立重複照合・7日安定原票ではない。安定日数据置き、ジョブ操作なし。詳細 `../codex/returns/build-out/patrol-291.md`。
+
+
+## 巡回292
+
+実読したHQ P297、B1 P311/P312、B16 P309、B51代替P346/P347相当、商業P310、CORE P319/P320のGit文書は、7 jobのrun/receipt/audit・宛先側独立重複照合・連続稼働日数の観測原票ではない。7日安定の計数は据置き。CMD1020 `BLOCKED`、STOP/HOLD50維持、job操作なし。詳細 `../codex/returns/build-out/patrol-292.md`。

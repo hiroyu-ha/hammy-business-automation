@@ -5743,3 +5743,8 @@ P210・既知参照差の訂正原典、Clarify項目4/private全ref、owner/cla
 
 
 さらに作業中後着のB1 P311 `b0e52ed5a7528ae8d4f37e5b9188bde8799855d3`（parent B1 P310 `1911cb7edcf712d06751672b6fba8031952aa569`、blob `66712aea8ef8268c9c3e4c5213827709c29b063d`）、商業P310 `2c71ddbaccb8ca74071e473f5e274f03e71819ee`（parent commercial P309 `f37bf9191e40fb63e084f5c706b25453c5a2307b`、3文書blobは巡回291記録参照）、B16 P309 `6139f229317af2a79f95b57272964f604d1132df`（parent B16 P308 `b26c24f5d8b13e7ebf39ca82e050d399d6a27956`、blob `c81fe0111b9312349c0c91903abb679299b5b9a9`）も実読・別cutoffで追記。P307完全tupleは後着B16 P309でHQ P297・B1 P310・商業P309・CORE P319に確認されたが、HQ本文は完了画面未確認とする。Build P290にはP310/P311未収載。P309の商業3文書tupleは後続cutoffで未確認のまま。詳細 `patrol-291.md`。
+
+
+## 巡回292 集約
+
+巡回291完了SHA `0dbf715a05598c9e69b85f88c81e81e8f010fb38` は開始時`codex/build-out`実測値と一致。HQ P297、B1 P311、B16 P309、B51代替P346、商業P310、CORE P319およびClarify固定refを本文・parent・path/blobまで照合した。作業中後着のB1 P312、B51代替P347相当、CORE P320は本文を別cutoffで実読し、画面上の完了確認とは区別。B51通常laneの返却は未確認。原票・owner/claim・receipt/QA、P210等の訂正原典、Clarify #4/private全ref、Windows/CMD1020、7 job証跡、tracker正本は未取得のまま。20項目status・PASS、STOP/HOLD50据置き。詳細 `patrol-292.md`。

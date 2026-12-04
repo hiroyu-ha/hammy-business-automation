@@ -1478,3 +1478,8 @@ HQ P296/P297、B1 P310、B16 P308、B51代替P346、商業P309、CORE P318/P319�
 
 
 作業中後着のB1 P311・商業P310・B16 P309も本文を読み、cutoffを追記した。B16 P309の記録上、P307完全tupleはHQ P297・B1 P310・commercial P309・CORE P319にあるが、別レーン本文の記載を業務証拠や完了画面に読み替えない。P310/P311のBuild後続収載・商業P309の完全3文書tupleは未確認。20項目status据置き。詳細は `../returns/build-out/patrol-291.md`。
+
+
+## 巡回292
+
+開始時の完了cutoff HQ P297、B1 P311、B16 P309、B51代替P346相当、商業P310、CORE P319を実読。作業中後着B1 P312・B51代替P347相当・CORE P320も別cutoffとして本文を照合した。Git文書の参照は原票・受入やタスク画面上の完了証拠ではない。B51通常lane、P210訂正原典、Clarify #4/private refs、owner/claim・業務原票、Windows/CMD1020、7 job監査・receipt・独立照合・7日安定、商業tracker正本は未取得。20項目status据置き、PASS格上げなし。STOP/HOLD50維持。詳細 `../returns/build-out/patrol-292.md`。

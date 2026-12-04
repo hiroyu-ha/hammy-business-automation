@@ -28,3 +28,15 @@ No item is PASS without source evidence. Not retrieved is never PASS.
 
 Historical note: the 2026-11-29 development target and 2026-11-30 acceptance
 target have passed. They are not treated as completed retroactively.
+
+
+## Patrol 292 evidence note (2026-12-04)
+
+Public Git return cutoffs were read for HQ P297, businesses 1–15 P311,
+businesses 16–50 P309, businesses 51–100 alternative P346, Commercial P310,
+and CORE P319. After-start arrivals B1 P312, B51 alternative P347, and CORE
+P320 were recorded as separate cutoffs. These document references do not
+change the item statuses above. No PASS was added. Windows originals, CMD1020
+issuer/execution/receiver evidence, seven-job receipts/audits/independent
+duplicate checks, and seven-day stability evidence remain unverified;
+CMD1020 remains BLOCKED. See `../codex/returns/build-out/patrol-292.md`.

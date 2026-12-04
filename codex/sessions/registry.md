@@ -3678,3 +3678,8 @@ Build P280完了SHA/本文blob一致を確認後、HQ P287を別cutoffで実読�
 
 
 作業中後着としてB1 P311 `b0e52ed5a7528ae8d4f37e5b9188bde8799855d3`、商業P310 `2c71ddbaccb8ca74071e473f5e274f03e71819ee`、B16 P309 `6139f229317af2a79f95b57272964f604d1132df`を本文実読・別cutoff登録。B16 P309本文はP307完全tupleのHQ P297/B1 P310/商業P309/CORE P319文書収載を記録し、Build P290・B51代替P346で未確認と区別。詳細 `../returns/build-out/patrol-291.md`。
+
+
+## 巡回292（2026-12-04）
+
+巡回291報告先端 `0dbf715a05598c9e69b85f88c81e81e8f010fb38` は開始時ls-remoteと一致。HQ P297、B1 P311、B16 P309、B51代替P346相当、商業P310、CORE P319を開始cutoffとして実読。作業中後着B1 P312 `f036d1bc2043e130eccb28779cf8a79980f9203c`、B51代替P347相当 `73579416a2166bf1eb6107e7b38e56864fd8278a`、CORE P320 `afc7992f998e6ed43001948dfb4f1a1ab8dc8c8f`も本文まで読了し、後着cutoffに区分。各commit・parent・blobは `../returns/build-out/patrol-292.md`。B51通常laneは未確認。未取得証跡・判定据置きは同記録を参照。

@@ -2018,3 +2018,8 @@ HQ P296/P297、B1 P310、B16 P308、B51代替P346、Commercial P309、CORE P318/
 
 
 後着B1 P311、商業P310、B16 P309の返却追記にも、7 job運用を裏付ける新規receipt・設定監査・宛先独立照合・7日安定原票なし。安定日数据置き、ジョブ操作なし。詳細 `../returns/build-out/patrol-291.md`。
+
+
+## 巡回292
+
+HQ P297、B1 P311/P312、B16 P309、B51代替P346/P347相当、Commercial P310、CORE P319/P320の本文は、既存7 jobの全履歴・delivery receipt・設定監査・宛先側独立重複照合・7日連続安定を証する新しい運用原票を提示していない。安定記録・job状態は更新せず、job/queue/runner操作なし。CMD1020 `BLOCKED`、STOP/HOLD50維持。詳細 `patrol-292.md`。
