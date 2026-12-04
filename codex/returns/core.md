@@ -11798,3 +11798,13 @@ P385本文が記録するWindows原票11群の受領数・群別内訳未確認�
 既存未送信キューには触れていない。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。未取得事項は推測で埋めていない。
 
 **やりのこしたことは？（巡回386）** Windows原票11群とprivate manifest/receiptの受領・群別照合、CMD1020根拠証跡、P210・Clarify項目4とP214/P283等の訂正原典、owner/claim権威記録、既存7 jobのread-only証跡・7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/証跡、P383で後着とされたHQ/B51本文の取得・照合が残る。
+
+## 巡回387 — 巡回386完了本文のGit照合
+
+巡回386完了本文を実読した。報告SHA `60d8f011bed913ac9b49a878914d6dd960f8cdab` は巡回387開始時の `git ls-remote` による `refs/heads/codex/core-return` と一致した。P386の親はP385 `2a0d0faf42d4dee607b84ad18285d4f9bdc49a5d`、`codex/returns/core.md` のblobは `c0e18f6a6c76024a52e287beee1394eb038a4d33`。commit author/committerは `LPアトリエハマ <lpatorieham@gmail.com>` で、設定identityと一致。完了本文・報告SHA・親・path/blobの照合がGit実体と一致した。
+
+P386本文ではP385の報告SHA `2a0d0faf42d4dee607b84ad18285d4f9bdc49a5d` がP386開始時の先端と一致した旨も記録されている。Windows原票11群は受領数・群別内訳未確認、群別照合未了。今回も実原票bytes、private manifest/receipt、独立受領記録を確認できず、受領状況を推測で更新していない。CMD1020は `BLOCKED` 維持。根拠原本/適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。
+
+既存未送信キューには触れていない。P210 cutoff表不一致とClarify項目4は未解決。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回387）** Windows原票11群とprivate manifest/receiptの受領・群別照合、CMD1020根拠証跡、P210・Clarify項目4およびP214/P283等の訂正原典、owner/claim権威記録、既存7 jobのread-only証跡・7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/証跡、P383で後着とされたHQ/B51本文の取得・照合が残る。
