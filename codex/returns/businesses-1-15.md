@@ -12759,3 +12759,15 @@ P386完全tuple（SHA・parent・path/blob）は未確認。P210 cutoff表不一
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回392）** P386完全tupleとP383〜P392の後続cutoff収載、P210訂正原典、Clarify項目4/5/6の証跡、B04/B06・item08の一次原票とowner/custodian根拠、P214/P283/P305等訂正原典、Windows原票11群・CMD1020、B51通常lane、P291 CORE収載、既存7 job、CORE item 16/19、Commercial trackerの確認が残る。
+
+## 巡回393 — 巡回392完了本文とGit実体の照合・未取得項目の自己点検
+
+開始時の `git ls-remote --heads origin` で `codex/businesses-1-15-return` は `8ef28374c8fc6dd027dd87fa4b985b5ade9ffd08`。巡回392報告SHAと一致し、fetch後HEADも同じだった。巡回392 commitのparentは `2e99f84e223c498a31f308bcf2227139ad485345`、subjectは `Record patrol 392 verification`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。`codex/returns/businesses-1-15.md` の当該commit時blobは `c19cf6e3bc86fbdf8e7b37d698246c0bb8f901c9`。巡回392節をそのblobから実読し、巡回391の照合記録、残件、境界条件を確認した。
+
+開始時の他レーン先端観測値：Build `eb99e0d9c67ea8b9c2703bb637726c75599a2245`、HQ `c6c433732ee29923cc2536de7451161a690a11c5`、事業16–50 `4c6a77316f16ba9da0a411d5d82180a003c08fe6`、事業51–100 `1d36f78b2cfddd638303377eb782af0ff65bba9c`、Commercial `42fc85679cf03bec27b392224d8e138063cf9593`、CORE `1665b94b3e852076e08aebb9fbf4bc97dd22cdd6`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。これはref先端SHAの観測のみであり、各レーンの本文・path/blobの照合ではない。P393の後続cutoff収載も未確認。
+
+P386完全tuple（SHA・parent・path/blob）は未確認。P210 cutoff表不一致とClarify項目4は未解決。自己点検で残る取得物を具体化すると、(a) P210訂正に使える独立した時刻付き原典、(b) Clarify項目4の訂正commitとprivate ref全件inventory、項目5のjob履歴・配信receipt・宛先側照合、項目6の全ACK・保存先ごとの検索完了証跡、(c) B04/B06の現owner・claimと注文・提供・受領・QA/受入を結ぶ原票、(d) item08 B01–B15各行の一次原典・正式locator・確認日・receipt・実名custodian、(e) P214/P283/P305等の訂正原典、(f) Windows原票11群の受領manifest/receiptとCMD1020の根拠（`BLOCKED`維持）である。各資料の正規locator、所管役割、実名owner/custodianは裏付ける台帳・原票を取得できていない。存在や所在を推定していない。加えてB51通常lane、P291 CORE収載、既存7 jobのread-only証跡、CORE item 16/19、Commercial tracker、P383〜P393の後続cutoff収載は未確認。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回393）** 上記(a)〜(f)の原典・証跡とowner/locator確認、P386完全tuple、B51通常lane、P291 CORE収載、既存7 job、CORE item 16/19、Commercial tracker、P383〜P393後続cutoff収載の確認が残る。
