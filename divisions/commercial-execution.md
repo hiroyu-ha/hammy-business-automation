@@ -3198,3 +3198,13 @@ HQ P302とBuild P295でP313三文書tupleを、HQ P302/P303とBuild P296でP314�
 ### 巡回316の後着cutoff
 
 開始後fetchでHQ P304本文（commit `001e5b0f9ee87f645fe793a317675814f19bc7ba`、blob `7f83737e97fbb5eb03643f8818748f2344ec016b`）にP314の完全tupleが再掲され、実blob一致を確認した。Build P297（`1e58224bfe464f641b69c85209b7f269d529e2e0`、`patrol-297.md` blob `b79f74ee90f304aa89b4e4ffa3a49f6b07408af3`）は商業P315 cutoffを記載するがP314 tupleは再掲しない。B51代替P353・CORE P326でもP314完全tupleなし。B1 P317はexecutionのみ。B51代替は通常laneの業務証拠ではない。
+
+
+## 巡回317 — P314 tuple後続cutoff・未取得事項
+
+P316完了SHA `72c033c9d853e8e44c434320533aae4daeaa82b1` は開始時`ls-remote`と一致。後着cutoffを実読した結果、P314完全tupleはHQ P304とBuild P298の累積registryに確認。Build P298集約本文の商業cutoffはP316で、registry履歴とは区別。B1 P318・B16 P315はexecutionまでの部分参照、B51代替P354・CORE P326は完全tupleなし。Build P298のregistry収載はBuild P297/P298集約本文とは分けて記録する。B51通常pathは今回更新なしで、代替laneは通常laneの実務証拠ではない。
+
+正規tracker/custodian/ACL、担当assignment/claim、公式date field/latest audit原票・本部照合は未取得。**公式最新照合日は未取得。**P210 cutoff不一致とClarify #4は未解決。B51通常lane証拠、Windows原票11群/CMD1020、既存jobの監査/receipt/宛先照合/7日安定記録も未取得。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
+
+
+作業中の後着cutoffとしてB1 P319（`894c2ecbdcdf3ec9dfb66801e65f68897e76620a`、blob `65c2e87b29331b064027e92d461e428cc0f31662`）、B16 P316（`59c4c78e92eadc30b0c99f9d3c1010394c62b55f`、blob `bcb02542c4252ebfa9d2a41fc9ad7aad7287edd9`）、CORE P327（`aec63cfd44518c7ce1185a673b7d39918952f2ae`、blob `04861db3a22759f7560ddbc23b8fb182ecb0f55f`）を実読した。P314はB1 executionのみ、B16は親SHAの言及のみ、COREは参照なし。完全tuple・業務証跡ではない。公式最新照合日は未取得。

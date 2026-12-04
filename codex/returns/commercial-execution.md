@@ -6602,3 +6602,42 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 | CORE P326 | `2c311ba78b8a589e6628b8815632af9ffbf882fe` / P325 `d13eb3512b9f8f9c2f624c42b9367da07c09261f` | `codex/returns/core.md` — `961751ef1cbe45a0372c220dc19ee392a9e0c9d2` | P314完全tupleなし。Windows原票の受領・実行証跡でもない。|
 
 この後着観測で、HQ P304はP314 tupleを再確認した。Build P297は商業P315のcutoff記録でありP314 tupleを再掲しない。B1 P317はP314 executionのみの部分参照、B16 P314・B51代替P353・CORE P326では完全tupleを確認できない。各cutoffの差を相互に遡及させず、Git文書の収載を業務実施・受領・QAの証明として扱わない。
+
+
+## 巡回317 — P314 tupleの後続cutoff・未取得項目の継続
+
+巡回316完了本文で報告されたSHA `72c033c9d853e8e44c434320533aae4daeaa82b1` は、開始時`git ls-remote origin refs/heads/codex/commercial-return`先端およびfetch後HEADと一致した。P316完了本文・やりのこしを実読した。identity設定と直近Git署名は `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 後続lane cutoff（P314 commercial tuple）
+
+開始時の測定後、HQ・Build・事業レーンが前進していたためfetchし、それぞれ別の後続cutoffとして本文・path・blobを実読した。P314 tupleはcommit `5b21f2cd0f61cf94d9d5f7ca509426d19b485beb`、parent P313 `b0748196b4f8a4deac6a346334756f8afc0ff0c0`、execution `5a4bc20f009e99624f5b8e91ad002cc1b611a083`、handoff `c212c4793549b24f8bd68c71503f48abe8b25ad7`、division `c93c18a0c7c045afa97f8e81d41fa340b8e65390`。
+
+| lane / cutoff | commit / parent | 実読path — blob | P314 tupleの範囲 |
+|---|---|---|---|
+| HQ P304 | `001e5b0f9ee87f645fe793a317675814f19bc7ba` / P303 `2e1bdcff20a69e4b5075ce376ad7403e8ae48e03` | `codex/returns/hq.md` — `7f83737e97fbb5eb03643f8818748f2344ec016b` | P314 commit・parent・3 blobすべて掲載。実blob一致。|
+| Build P298 | `f699d12e93134bd0ca4cfbbc4c9b7f0f0f07766a` / P297 `1e58224bfe464f641b69c85209b7f269d529e2e0` | `codex/returns/build-out/patrol-298.md` — `7d2d48e2663fe2e76dce275aca01063643e3ceb2`; `codex/sessions/registry.md` — `510580e0830831c7012be5fe06ddec97b05fd13d`; `FINAL-v2.md` — `8f05c4507a7ae93e75508c97ad5621048047c7b4` | P298集約本文の商業cutoffはP316で、P314をそのcutoffとはしていない。一方、Build P298 treeの累積registryにP314 commit・parent・3 blob tupleあり、実blob一致。P296集約本文での確認とは別に、P298 tree内の履歴registry収載として確認。|
+| B1 P318 | `228374312f5b6cf7b62dde2338acfbebf4b11e46` / P317 `8acf75b93a142ca7a15734fd12398d3aea229ed4` | `codex/returns/businesses-1-15.md` — `279e191e779465055397a9ccedb4db006f584a55` | P314 commitとexecution blobのみ。handoff/division blobなし。部分参照。|
+| B16 P315 | `ba9ab3b57dadf4ff5b87c1ee9071c12aca9abf7a` / P314 `dd59b9860e4a5245a61369ea704d8de0a22adf6b` | `codex/returns/businesses-16-50.md` — `d312d1b8407640340f6a258ddd19de8f99612885` | 商業P314 commit・execution blob参照あり。handoff/division blobなし。部分参照。|
+| B51代替 P354 | `4a7923f1cd67adb7e2c37540c418e8b055d64a37` / P353 `e41404fbf6533b6e7cbff28e2e9017bdc3dcfc71` | `codex/returns/businesses-51-100-alt.md` — `1a2e4cd884c83e7f2b1bb80f10bca3698521648a`; 通常path `codex/returns/businesses-51-100.md` — `88e54edfef2845a68937cdfed037e07e70a2d5c9` | P314 tupleなし。P354はalt pathだけを更新し、通常pathは変更なし。通常laneの業務実態を証明しない。|
+| CORE P326 | `2c311ba78b8a589e6628b8815632af9ffbf882fe` / P325 `d13eb3512b9f8f9c2f624c42b9367da07c09261f` | `codex/returns/core.md` — `961751ef1cbe45a0372c220dc19ee392a9e0c9d2` | P314 tupleなし。|
+
+したがって、P314の完全tupleはHQ P304とBuild P298の累積registryに確認できる。B1 P318とB16 P315は部分参照、B51代替P354・CORE P326は参照なし。Build P297/P298の本文・registryの役割を区別し、cutoff間で証跡を遡及させない。文書tupleは業務実行・receipt・QAの証拠ではない。B51代替laneは通常laneを代替しない。
+
+### 未取得・未解決（継続）
+
+正規tracker・custodian/ACL・担当assignment/claim・公式照合日field・latest audit原票と本部照合は未取得。**公式最新照合日は未取得のまま。**P210 cutoff表不一致とClarify #4訂正記録は未解決。B51通常laneの現行業務原票・owner・receipt/QA、Windows原票11群・CMD1020証跡、既存jobの監査・receipt・宛先照合・7日安定記録も未取得。照会文・対外送信なし。STOP・HOLD50維持、判定変更・PASS格上げなし、job/queue/runner・モデル・設定変更なし。
+
+**やりのこしたことは？（巡回317）** 正規tracker/custodian/ACL、assignment/claim、公式date field/latest audit原票の取得と本部照合。公式最新照合日は未取得。P210等の権威原典とClarify #4訂正記録。B51通常laneの現行業務原票・担当・receipt/QA。Windows原票11群・CMD1020証跡。既存jobの監査・receipt・宛先照合・7日安定記録。
+
+
+### 巡回317作業中に前進した追加cutoff
+
+再度`ls-remote`でB1・B16・COREの前進を検出し、各先端をfetchして別cutoffとして本文・blobを確認した。
+
+| lane / cutoff | commit / parent | 実読path — blob | P314 tuple照合 |
+|---|---|---|---|
+| B1 P319 | `894c2ecbdcdf3ec9dfb66801e65f68897e76620a` / P318 `228374312f5b6cf7b62dde2338acfbebf4b11e46` | `codex/returns/businesses-1-15.md` — `65c2e87b29331b064027e92d461e428cc0f31662` | 累積本文にP314 commitとexecution blobのみ。handoff/division blobなし。部分参照。|
+| B16 P316 | `59c4c78e92eadc30b0c99f9d3c1010394c62b55f` / P315 `ba9ab3b57dadf4ff5b87c1ee9071c12aca9abf7a` | `codex/returns/businesses-16-50.md` — `bcb02542c4252ebfa9d2a41fc9ad7aad7287edd9` | P314 SHAはP315のparent欄にのみ現れ、P314のexecution/handoff/division blobはなし。完全tupleなし。|
+| CORE P327 | `aec63cfd44518c7ce1185a673b7d39918952f2ae` / P326 `2c311ba78b8a589e6628b8815632af9ffbf882fe` | `codex/returns/core.md` — `04861db3a22759f7560ddbc23b8fb182ecb0f55f` | P314 commit・3 blobともなし。|
+
+この再測定範囲でもB1の部分参照のみ。B16は親SHAへの言及であり文書tupleではなく、COREは参照なし。後着のP319/P316/P327も業務原票・受領・QAの証拠ではない。公式最新照合日は未取得のまま。

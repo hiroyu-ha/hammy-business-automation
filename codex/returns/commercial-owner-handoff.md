@@ -3952,3 +3952,13 @@ STOP/HOLD50を維持。対外照会文は送信していない。顧客・案件
 ### 巡回316後着cutoffメモ
 
 開始後の再測定・fetchで、HQ P304 `001e5b0f9ee87f645fe793a317675814f19bc7ba`（`codex/returns/hq.md` blob `7f83737e97fbb5eb03643f8818748f2344ec016b`）にP314のcommit・parent・3 blob tupleが再掲され、実blobと一致した。Build P297 `1e58224bfe464f641b69c85209b7f269d529e2e0`（`patrol-297.md` blob `b79f74ee90f304aa89b4e4ffa3a49f6b07408af3`）は商業P315 cutoffを記すが、P314 tupleを新規に再掲しない。B51代替P353 `e41404fbf6533b6e7cbff28e2e9017bdc3dcfc71`（blob `5437b7587db2f476f6a26bab484b0582408ff749`）・CORE P326 `2c311ba78b8a589e6628b8815632af9ffbf882fe`（blob `961751ef1cbe45a0372c220dc19ee392a9e0c9d2`）にもP314完全tupleなし。別cutoffとして保持し、代替B51を通常laneの根拠にしない。
+
+
+## 巡回317 — P314後続cutoffと原票未取得の確認
+
+巡回316先端 `72c033c9d853e8e44c434320533aae4daeaa82b1` は開始時`ls-remote`と一致。開始後の後続cutoffでは、HQ P304（`001e5b0f9ee87f645fe793a317675814f19bc7ba`、`hq.md` blob `7f83737e97fbb5eb03643f8818748f2344ec016b`）とBuild P298（`f699d12e93134bd0ca4cfbbc4c9b7f0f0f07766a`、`registry.md` blob `510580e0830831c7012be5fe06ddec97b05fd13d`）にP314の完全tupleがある。Build P298 `patrol-298.md` blob `7d2d48e2663fe2e76dce275aca01063643e3ceb2`はP314 commit cutoffを記録し、registryがtupleを保持する。B1 P318 `228374312f5b6cf7b62dde2338acfbebf4b11e46` とB16 P315 `ba9ab3b57dadf4ff5b87c1ee9071c12aca9abf7a`はcommit/executionの部分参照、B51代替P354 `4a7923f1cd67adb7e2c37540c418e8b055d64a37` とCORE P326 `2c311ba78b8a589e6628b8815632af9ffbf882fe`は完全tupleなし。B51通常pathは今回更新されていない。各cutoffは別扱い。
+
+tracker/custodian/ACL、assignment/claim、公式照合日field/latest audit原票は未取得で、本部照合未実施。公式最新照合日は未取得。P210不一致・Clarify #4未解決、B51通常laneの業務証跡、Windows原票11群/CMD1020、既存jobの証跡も未取得。照会文は送信していない。STOP・HOLD50維持。
+
+
+巡回317作業中の再測定でB1 P319 `894c2ecbdcdf3ec9dfb66801e65f68897e76620a`（`businesses-1-15.md` blob `65c2e87b29331b064027e92d461e428cc0f31662`）、B16 P316 `59c4c78e92eadc30b0c99f9d3c1010394c62b55f`（blob `bcb02542c4252ebfa9d2a41fc9ad7aad7287edd9`）、CORE P327 `aec63cfd44518c7ce1185a673b7d39918952f2ae`（blob `04861db3a22759f7560ddbc23b8fb182ecb0f55f`）も別cutoffとして実読した。P314はB1でexecution部分参照、B16ではP315 parent欄のcommit言及のみ、COREでは参照なし。いずれも完全tupleではなく業務証跡でもない。公式最新照合日は未取得のまま。
