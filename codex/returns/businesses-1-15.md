@@ -11921,3 +11921,40 @@ P365の照合対象tupleはSHA `6d1a08e41093d2258f8a59f639c35c5bdf577938`、pare
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル、設定、job、queue、runnerは変更していない。
 
 **やりのこしたことは？（巡回366）** 上記原票・証跡・訂正原典の取得と照合、B51通常lane、P291 CORE後着収載、P316元画面・時刻差の確認。P365はB16 P365とCORE P377で公開tupleを確認したが、独立業務原票の取得を意味しない。BuildのP365記載はSHA-only未検証であり、後続cutoffの実読確認が残る。
+
+## 巡回367 — 巡回366完了本文の検証
+
+巡回366完了報告SHA `11f20cd6a9674a1479b51420a7fc88f567d01d0d` は、着手時 `git ls-remote` の自部門先端と一致した。fetch後のHEADも同値。P366はP365 `6d1a08e41093d2258f8a59f639c35c5bdf577938` の子、`codex/returns/businesses-1-15.md` blob `ab7493a46405e8ae8347faa0fde6ba390506cf52`、Git時刻01:47:13 JST。これはGit commit時刻で、報告された完了表示時刻とは別値。開始HEAD author/committerは指定identity `LPアトリエハマ <lpatorieham@gmail.com>` と照合した。
+
+### 最新cutoffのP366記載確認
+
+| レーン・cutoff | commit / parent | path — blob | P366の扱い |
+|---|---|---|---|
+| HQ P356 `c1e7dde2e1c452f50326aff34b63599e1d1a254b` | P355 `5f4a8a1cc388aab2ff069d66c7b2534bf209d3a5` | `codex/returns/hq.md` — `0f6de8a889d5bdf7ec5371901bc9e13347ee4eee` | 完全SHAなし。 |
+| Build P348 `f1dd43a37c198ab17a1b074b0a03e717712781e0` | P347 `c65c9f41558491fac3b83f4e95410fc47c8058a8` | `codex/returns/build.md` — `908da72603c8234d303407aa3cf86452b3651567` | P366 SHAのみ言及し、当時未fetch・未読・未検証と明記。完全tupleではない。 |
+| 自部門P366 `11f20cd6a9674a1479b51420a7fc88f567d01d0d` | P365 `6d1a08e41093d2258f8a59f639c35c5bdf577938` | `codex/returns/businesses-1-15.md` — `ab7493a46405e8ae8347faa0fde6ba390506cf52` | 報告SHA一致。 |
+| B16 P366 `1957e5fa85d92ccae63e7eff166924e2eed19984` | P365 `1df8c6f4bf78dae8c56ffb31a559c60d79f31f3b` | `codex/returns/businesses-16-50.md` — `eb31c6a20a81b2b6bfe26479473b3c44053cdf83` | P366完全tupleあり。 |
+| B51 P412 `1689c031229ef2eb42a463dbb25895270d0f92d8` | P411 `5bac632e2ce7324653845decc6930e1afe5bd03f` | `codex/returns/businesses-51-100.md` — `eac0540b1cbe43c9155ef6954df1d85619c65670` | 完全SHAなし。通常laneの独立原票を示さない。 |
+| Commercial P356検証 `1860477365c84dff0958af80d56c6e7f23a00461` | P356 `7ae6a736535fc4077a93393aeb98048b731f6b86` | execution `codex/returns/commercial-execution.md` — `a3fd76391caa22386bc66e8a740c813ca14f6a35`; handoff — `1ef3793bebc5449dbcef8d0e54517d7ca2570eff`; division — `975e2efe06580ffbbaf9c238ea463139254cdc47` | P366 SHA-only観測で、本文の収載確認は未実施との記録。 |
+| CORE P378 `994787cf52c0c155cc6ce4427100121d245c2774` | P377 `62d505ca789396ad205111c4d1be65e799387d5a` | `codex/returns/core.md` — `1bfd84d2ddc06e9c4211bd67861f108a058f8823` | P366完全tupleあり。説明範囲を独立業務証拠に広げない。 |
+| Clarify固定ref `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | parent `ccc8589c4e5fc772719e2d57dea8f46864193343` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | 不変。 |
+
+照合対象P366 tupleはSHA `11f20cd6a9674a1479b51420a7fc88f567d01d0d`、parent `6d1a08e41093d2258f8a59f639c35c5bdf577938`、path `codex/returns/businesses-1-15.md`、blob `ab7493a46405e8ae8347faa0fde6ba390506cf52`。B16 P366・CORE P378に一致する完全tupleを確認した。B16 P366が引用する「CORE P377にB16 P365 SHAあり」という説明と、CORE P377本文で確認できなかった点・commit時刻の前後差は未解消として維持する。
+
+P210 cutoff表不一致とClarify項目4は未解決。B04/B06原票、item08 B01–B15一次原典、Clarify #4/#5/#6の訂正・履歴・receipt・ACK・保存先証跡、P210/P283/P305等の訂正原典、Windows原票11群とCMD1020証跡（BLOCKED維持）、B51通常laneの独立ref/業務原票、P291 CORE後着収載、P316元画面・時刻差は未取得または未確認。未確認の実名custodian・locator・取得主体は推測していない。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回367）** 上記原票・証跡・訂正原典の取得・照合と、B51通常lane、P291 CORE収載、P316元画面・時刻差の確認が残る。Build P348・Commercial P356はP366のSHA-only記載で、後続cutoffで本文を実読して再確認する。
+
+### 読了後の後着cutoff
+
+後続再測定でBuild、Commercial、COREがそれぞれ前進していたため、別cutoffとしてfetchし本文・親・path/blobを照合した。
+
+| レーン / cutoff | commit / parent / Git時刻(JST) | 実読path — blob | P366の扱い |
+|---|---|---|---|
+| Build P349 `890d90f0325bfeb90f87fdbabae914e981a87b8c` | P348 `f1dd43a37c198ab17a1b074b0a03e717712781e0` / 01:55:43 | `codex/returns/build.md` — `18dc0204c10bb9b2379fbf720299db06f2161eae` | SHA-onlyの次回対象・未読記録があり、完全tuple/検証とは扱わない。 |
+| Commercial P357 `e75412378133635eee0a203802cf1366e959b606` | P356検証 `1860477365c84dff0958af80d56c6e7f23a00461` / 01:56:29 | execution `codex/returns/commercial-execution.md` — `930b66d625798f1b1b835ac65f7fd7ed41ebf82e`; handoff `codex/returns/commercial-owner-handoff.md` — `b1d99c7fc96812a24bf3cebe335ee55f60300aca`; division `divisions/commercial-execution.md` — `476216781859885d2c34a0735f0457a1d70e6e66` | P366に関する過去のSHA-only観測・未読記録を引き継ぐ。完全tupleは未確認。 |
+| CORE P379 `ccfa27fcc02db4fff721683022b93c0a74656edd` | P378 `994787cf52c0c155cc6ce4427100121d245c2774` / 01:55:16 | `codex/returns/core.md` — `88bfbf82e04a3cf2f4f774abbeea878950bdf30c` | P366完全tupleを確認。 |
+
+CORE P379のP366 tupleはSHA `11f20cd6a9674a1479b51420a7fc88f567d01d0d` / parent `6d1a08e41093d2258f8a59f639c35c5bdf577938` / path `codex/returns/businesses-1-15.md` / blob `ab7493a46405e8ae8347faa0fde6ba390506cf52` と一致する。Build P349・Commercial P357は未確認のまま区別する。参照の記載は業務原票・receipt/QAの証明ではない。
+
+**やりのこしたことは？（巡回367・最終）** P210 cutoff不一致、Clarify #4、B04/B06原票、item08 B01–B15一次原典、Clarify #4/#5/#6証跡、P210/P283/P305等の訂正原典、Windows/CMD1020、B51通常lane、P291 CORE収載、P316元画面・時刻差の確認が残る。P366の後着tupleはCORE P379で確認したが、Build P349とCommercial P357では未確認。
