@@ -11958,3 +11958,33 @@ P210 cutoff表不一致とClarify項目4は未解決。B04/B06原票、item08 B0
 CORE P379のP366 tupleはSHA `11f20cd6a9674a1479b51420a7fc88f567d01d0d` / parent `6d1a08e41093d2258f8a59f639c35c5bdf577938` / path `codex/returns/businesses-1-15.md` / blob `ab7493a46405e8ae8347faa0fde6ba390506cf52` と一致する。Build P349・Commercial P357は未確認のまま区別する。参照の記載は業務原票・receipt/QAの証明ではない。
 
 **やりのこしたことは？（巡回367・最終）** P210 cutoff不一致、Clarify #4、B04/B06原票、item08 B01–B15一次原典、Clarify #4/#5/#6証跡、P210/P283/P305等の訂正原典、Windows/CMD1020、B51通常lane、P291 CORE収載、P316元画面・時刻差の確認が残る。P366の後着tupleはCORE P379で確認したが、Build P349とCommercial P357では未確認。
+
+## 巡回368 — 巡回367完了本文と現行cutoffの照合
+
+### 前回本文・開始先端
+
+巡回367報告SHA `ebd1172b3e69b1a40c99094983245f1f0ba7be84` は、巡回368開始時の `git ls-remote` による `codex/businesses-1-15-return` 先端と一致した。fetch後のHEADも同値で、巡回367 commitはP366 `11f20cd6a9674a1479b51420a7fc88f567d01d0d` の子。本文pathは `codex/returns/businesses-1-15.md`、blob `3c456f011e27a41a2f3f2589d2c52295cac476a6`。巡回367の最終節に記録された未取得事項とSTOP/HOLD50等の境界も実読した。
+
+### 現行の他レーンcutoff
+
+開始時 `git ls-remote` で得た先端をfetchし、commit、parent、対象文書path/blob、P367完全SHAの有無を照合した。現行各レーン先端はいずれもP367 commit時刻（Git時刻01:59:53 JST）より前で、P367の後続cutoffではない。既読文書内にもP367完全SHAは見当たらず、収載確認は未了。
+
+| レーン / 先端 | parent / Git時刻(JST) | 実読path — blob | P367の状態 |
+|---|---|---|---|
+| HQ `c1e7dde2e1c452f50326aff34b63599e1d1a254b` | `5f4a8a1cc388aab2ff069d66c7b2534bf209d3a5` / 01:54:19 | `codex/returns/hq.md` — `0f6de8a889d5bdf7ec5371901bc9e13347ee4eee` | cutoffはP367作成前。完全SHAなし。 |
+| Build `890d90f0325bfeb90f87fdbabae914e981a87b8c` | `f1dd43a37c198ab17a1b074b0a03e717712781e0` / 01:55:43 | `codex/returns/build.md` — `18dc0204c10bb9b2379fbf720299db06f2161eae` | cutoffはP367作成前。P366 SHA-onlyの未検証記載を維持。 |
+| B16 `e1d9efba34d090d36690af3a266111f936007523` | `1957e5fa85d92ccae63e7eff166924e2eed19984` / 01:58:20 | `codex/returns/businesses-16-50.md` — `154a90c20ef845bfd90ffc20b7665d156b2d4014` | cutoffはP367作成前。P367完全SHAなし。 |
+| B51 `1689c031229ef2eb42a463dbb25895270d0f92d8` | `5bac632e2ce7324653845decc6930e1afe5bd03f` / 01:53:55 | `codex/returns/businesses-51-100.md` — `eac0540b1cbe43c9155ef6954df1d85619c65670` | cutoffはP367作成前。通常laneの独立ref/原票も未確認。 |
+| Commercial `e75412378133635eee0a203802cf1366e959b606` | `1860477365c84dff0958af80d56c6e7f23a00461` / 01:56:29 | execution — `930b66d625798f1b1b835ac65f7fd7ed41ebf82e`; handoff — `b1d99c7fc96812a24bf3cebe335ee55f60300aca`; division — `476216781859885d2c34a0735f0457a1d70e6e66` | cutoffはP367作成前。P367完全SHAなし。 |
+| CORE `ccfa27fcc02db4fff721683022b93c0a74656edd` | `994787cf52c0c155cc6ce4427100121d245c2774` / 01:55:16 | `codex/returns/core.md` — `88bfbf82e04a3cf2f4f774abbeea878950bdf30c` | cutoffはP367作成前。P366 tupleはあり、P367は未確認。 |
+| Clarify固定ref `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | `ccc8589c4e5fc772719e2d57dea8f46864193343` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | ref不変。 |
+
+このため「後続cutoffに未収載」と断定せず、「後続cutoff未着・収載未確認」と区別する。P366についてはCORE P379で完全tuple確認済み、Build P349とCommercial P357は未確認のまま引き継ぐ。
+
+### 継続する未取得・未解決
+
+P210 cutoff表不一致とClarify項目4は未解決のまま。B04/B06のowner・claimと注文から受領・QAまでの原票、item08 B01–B15の一次原典、Clarify #4/#5/#6の訂正・履歴・receipt・ACK・保存先検索証跡、P210/P283/P305等の訂正原典、Windows原票11群/CMD1020証跡（BLOCKED維持）、B51通常laneの独立ref・業務原票、P291のCORE後着収載、P316元画面・時刻差の確認は未取得または未確認。根拠のない実名custodian、locator、原票の所在・持ち主は補わない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル、設定、job、queue、runnerは変更していない。
+
+**やりのこしたことは？（巡回368）** 未取得・未解決事項は上記のとおり。加えてP367の後続HQ/Build/他レーンcutoffは今回の実測範囲ではまだ到着しておらず、後続cutoffでの収載確認が残る。
