@@ -5833,3 +5833,12 @@ P210・Clarify #4未解決。STOP/HOLD50維持、20項目のstatus据置き・PA
 巡回302報告SHA `d5ea61e8b35797e57a1736a907418c62ff0eaf6c` は開始時Build先端と一致。HQ P309、B1 P325、B16 P322、B51代替P360、商業P321、CORE P333、Clarify固定refを実読。ユーザー提示の完了cutoffと開始時ref先端は一致。P320/P324文書参照のcutoff差を記録し、UI/業務証拠とは区別した。P210/Clarify #4未解決、判定/PASS据置き、STOP/HOLD50維持。詳細 `patrol-303.md`。
 
 作業中後着のB51代替P361 `dfebd3db0972052cd1e9c1134cbf76ff2af4501d` とCORE P334 `c056c54f9afa06a8f7ffa7d2c1a4a08f3d37b862` も本文確認し、別cutoffで収載。B51通常lane未確認、Windows/CMD1020証跡未取得、CMD1020 BLOCKEDを維持。詳細 `patrol-303.md`。
+
+
+## 巡回304集約（2026-12-04）
+
+巡回303完了本文を実読し、報告SHA `c11f22be70e9e427f464f6acbb390b8b7f9dd072` と開始時 `codex/build-out` 実先端が一致することを確認。以前の `d5ea61e8...` はpush前の先端であり、巡回303 push後に前進した履歴として区別。開始時cutoff HQ P309、B1 P325、B16 P322、B51代替P360、商業P321、CORE P333とClarify固定refを照合。再測定後着のB1 P326、B16 P323、B51代替P362、商業P322、CORE P335も別cutoffで本文確認。通常B51 laneは未確認。P210 cutoff・Clarify #4・各参照差は未解決。STOP/HOLD50、判定/PASS据置き。詳細 `patrol-304.md`。
+
+巡回304の最終再測定でHQ P310 `264c57352bdf84df4ce50b341e409cb0936122e2`（parent P309、hq.md blob `38ddbadcf82be58f57e143e61f0c119b60907602`）も後着cutoffとして実読。P210/Clarify #4未解決、独立業務証跡なし。詳細 `patrol-304.md`。
+
+最終再測定後着のB1 P327 `941fe5a6a25f0e2d60c2c684a195da3f76c76e61`（blob `5c65cb2c3c993882a7c33f1749b19c432290b4b6`）とB16 P324 `61676b8ef8d8bd4e703889cb9820c09b11e9514c`（blob `1999735f271c23822e761dc50392b8e607e79901`）も別cutoffで実読。独立業務原票・画面完了証拠の追加なし。詳細 `patrol-304.md`。

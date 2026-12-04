@@ -1564,3 +1564,12 @@ HQ P306、B1 P320、B16 P316（完了確認済みcutoff）と開始時Git tip P3
 各部門の最新cutoffとClarify固定refを実読。P320/P324の文書参照差をcutoff別に記録。新しい業務一次証跡による未取得項目の解消なし。P210/Clarify #4未解決。判定変更・PASS格上げなし。詳細 `patrol-303.md`。
 
 後着B51代替P361・CORE P334も本文確認。一次証跡による未取得項目の解消なし、判定変更・PASS格上げなし。詳細 `patrol-303.md`。
+
+
+## 巡回304
+
+開始時の各lane cutoffと、後着B1 P326/B16 P323/B51代替P362/商業P322/CORE P335を別々に記録。P324 Worked表示値は本部伝達の再確認として記載され、元画面の独立取得ではない。P316時刻差、P210・Clarify項目4・各参照差は未解決。業務原票・owner/claim・receipt/QA・B51通常lane・Windows/CMD1020・7 job証跡・tracker正本情報に新たな独立証拠なし。20項目の判定変更・PASS格上げなし。STOP/HOLD50、CMD1020 `BLOCKED`維持。詳細 `patrol-304.md`。
+
+巡回304の最終再測定後着HQ P310も本文確認。独立業務証拠による判定解消なし。P210・Clarify #4未解決、PASS格上げなし。詳細 `patrol-304.md`。
+
+追加後着B1 P327・B16 P324も本文確認。P210/Clarify #4未解決、業務一次証拠による判定解消なし。20項目据置き、PASS格上げなし。詳細 `patrol-304.md`。

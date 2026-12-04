@@ -3774,3 +3774,12 @@ B1 P316 指示SHA `181eeff8b5eb7bda6e1b4c2f7cae02fc5ba4eafb` はobject不在。�
 巡回302報告SHA `d5ea61e8b35797e57a1736a907418c62ff0eaf6c` は開始時Build先端と一致。開始cutoff: HQ P309 `d81cf4f028a93e5901c205812abf50109fc27477`; B1 P325 `abbdfab0c91871f53ca22ede2929e1151a02bcdc`; B16 P322 `860779b1dc56115cf0408ee51c06fd5c6017a704`; B51代替P360 `50868d8a24369a320b5fba72bb89b13a7079306d`; 商業P321 `7b9a7ecec6022cf4627550e752b7c7f5ca7768d5`; CORE P333 `659f61a64b6139d59834cb4c4e55fd7a5fb388c2`; Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。詳細 `codex/returns/build-out/patrol-303.md`。
 
 巡回303後着cutoff: B51代替P361 `dfebd3db0972052cd1e9c1134cbf76ff2af4501d`（blob `a8160556e67e20488c8018962e7ebd320554b2f7`）、CORE P334 `c056c54f9afa06a8f7ffa7d2c1a4a08f3d37b862`（blob `3ac4df74e4a678ad183641434a9dad5d922511d3`）。本文読了、別cutoff。詳細 `codex/returns/build-out/patrol-303.md`。
+
+
+## 巡回304（2026-12-04）
+
+巡回303報告SHA `c11f22be70e9e427f464f6acbb390b8b7f9dd072` と開始時Build先端の一致を確認。開始時cutoffと後着cutoffを別記録し、後着はB1 P326、B16 P323、B51代替P362、商業P322、CORE P335。HQはP309、Clarify固定refは不変。B51通常laneは未確認。P210、Clarify #4、owner/claim・業務原票、Windows/CMD1020、7 job・7日安定、商業tracker原票等は未取得・未解決。STOP/HOLD50、判定/PASS据置き。詳細 `../returns/build-out/patrol-304.md`。
+
+巡回304後着HQ P310 `264c57352bdf84df4ce50b341e409cb0936122e2`（parent P309、hq.md blob `38ddbadcf82be58f57e143e61f0c119b60907602`）も本文確認。P210・Clarify #4未解決。詳細 `../returns/build-out/patrol-304.md`。
+
+後着cutoff B1 P327 `941fe5a6a25f0e2d60c2c684a195da3f76c76e61` / blob `5c65cb2c3c993882a7c33f1749b19c432290b4b6`、B16 P324 `61676b8ef8d8bd4e703889cb9820c09b11e9514c` / blob `1999735f271c23822e761dc50392b8e607e79901`を実読。詳細 `../returns/build-out/patrol-304.md`。

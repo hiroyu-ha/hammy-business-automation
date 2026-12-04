@@ -167,3 +167,12 @@ HQ P308・B1 P324・B16 P321・B51代替P359・商業P320・CORE P332をcutoff�
 HQ P309・B1 P325・B16 P322・B51代替P360・商業P321・CORE P333をcutoff別に実読。P210/Clarify #4未解決。20項目の判定変更・PASS格上げなし。STOP/HOLD50、CMD1020 BLOCKED維持。詳細 `codex/returns/build-out/patrol-303.md`。
 
 後着B51代替P361・CORE P334を確認。20項目判定・PASS据置き、STOP/HOLD50維持、CMD1020 BLOCKED。詳細 `codex/returns/build-out/patrol-303.md`。
+
+
+## 巡回304
+
+HQ P309、B1 P325/P326、B16 P322/P323、B51代替P360/P362、Commercial P321/P322、CORE P333/P335、Clarify固定refをcutoff別に照合。通常B51 lane未確認。P210・Clarify #4は未解決、CMD1020 `BLOCKED`。一次証跡による項目解消はなく、20項目判定変更・PASS格上げなし。STOP/HOLD50維持。詳細 `../codex/returns/build-out/patrol-304.md`。
+
+後着HQ P310本文も確認。一次証跡による20項目の解消なし、判定据置き・PASS格上げなし。詳細 `../codex/returns/build-out/patrol-304.md`。
+
+B1 P327・B16 P324もcutoff別に確認。独立一次証跡による解消なし、判定据置き・PASSなし。詳細 `../codex/returns/build-out/patrol-304.md`。

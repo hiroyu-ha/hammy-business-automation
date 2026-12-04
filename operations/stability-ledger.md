@@ -2154,3 +2154,12 @@ B51代替P358・CORE P332後着本文にも既存7 jobの安定運用を証す�
 最新cutoff本文に7日連続安定を裏付ける独立run/receipt/audit/宛先eventなし。安定日数を加算しない。ジョブ等の変更なし。STOP/HOLD50維持。詳細 `codex/returns/build-out/patrol-303.md`。
 
 後着B51代替P361・CORE P334も7日安定を示す独立run/receipt/auditではなく、安定日数を加算しない。詳細 `codex/returns/build-out/patrol-303.md`。
+
+
+## 巡回304（2026-12-04）
+
+今回読了したGit文書cutoffは独立したrun/receipt/audit・宛先eventの運用原票ではない。既存7 jobと7日連続安定の証跡は追加取得できず、安定日数を加算しない。CMD1020 `BLOCKED`、STOP/HOLD50維持。job/queue/runner操作なし。詳細 `../codex/returns/build-out/patrol-304.md`。
+
+後着HQ P310も運用安定を示す独立run/receipt/auditではなく、日数加算なし。詳細 `../codex/returns/build-out/patrol-304.md`。
+
+後着B1 P327/B16 P324も独立run/receipt/auditではなく、安定日数は加算しない。詳細 `../codex/returns/build-out/patrol-304.md`。
