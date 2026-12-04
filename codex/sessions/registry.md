@@ -3995,3 +3995,7 @@ Build P315報告`380e779c69d0c485a070777ec2c043b45b346c1d`は開始時ls-remote�
 巡回352：巡回351報告SHA `30adb50cb4e3476c4a31592d10ba03f48f53fa42` は開始時ls-remoteのBuild先端と一致。HQ P358、事業1–15 P369、事業16–50 P369相当、B51代替P414相当、商業P360、CORE P381の本文・親・path/blobを照合（詳細は `codex/returns/build.md` 巡回352節）。読了後B51代替 `afe6924b16e616d79343decb8a9bd396511109d9` はSHAのみ、本文未読・未検証。P210/Clarify #4未解決、STOP/HOLD50維持。
 
 commit直前の後着SHA-only：HQ `03a381106d2d475a0e0cce256ce1c130490ee3c1`、B1 `c208aa3224188f42602497309e1fc6efc5080536`、Commercial `90d9795efbe657cd41ce48676af1ef476042ae5b`、CORE `40ef11d75b7af283a7c42873cb1aed7d3be29005`。本文未読・未検証、集約対象外。B51代替 `afe6924b16e616d79343decb8a9bd396511109d9` は不変。
+
+巡回353：巡回352報告SHA `46418f3c44b81d6fa1941c8dd254be21dca2b209` は開始時ls-remoteのBuild先端と一致。HQ P359、B1 P370、B16 P369相当本文と後続P370 object verification、B51代替P415相当、商業P360/P361記録、CORE P381/P382をcutoff別に実読し、parent/path/blobを照合（詳細は `codex/returns/build.md` 巡回353節）。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。未取得は推測で補わない。
+
+読了後にHQ `d7a40efc11a3e61d850acdf745a3d6301a172f5d`、B51代替 `ce3e482ff2987e207e20c2cf4af15d591170775c`、商業 `1787e8c1b065a590a19e290df1b0c84b4d0bad8a`、CORE `195ec3a025ef2c3fa58dbd4ae2b6f8e1734189fe` の前進をSHAのみ確認。本文未読・未検証・今回対象外。
