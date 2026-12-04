@@ -1990,3 +1990,11 @@ receipt・設定監査・宛先event・同一業務/idempotency keyの独立重�
 巡回280作業中に後着CORE P305を読了。新しい安定日証拠・ジョブreceiptなしのため7日安定記録への加算なし。詳細 `codex/returns/build-out/patrol-280.md`。
 
 巡回280作業中に後着B1 P300を読了。安定証跡の更新なし、7日連続記録への加算なし。詳細 `codex/returns/build-out/patrol-280.md`。
+
+## 2026-12-04 — 巡回281
+
+返却文書cutoff（HQ P287、B51代替P332相当、商業P302等）の確認は日次job実績や安定稼働の独立測定ではない。delivery receipt・宛先側独立照合の新証跡なし。7日連続安定への日数加算なし。job・設定変更なし。CMD1020 `BLOCKED`。詳細 `codex/returns/build-out/patrol-281.md`。
+
+巡回281作業中後着CORE P306もGit文書cutoffであり、安定性の独立測定・job配信証跡ではない。7日記録に日数を追加しない。CMD1020 `BLOCKED`、job変更なし。詳細 `codex/returns/build-out/patrol-281.md`。
+
+事業1–15 P301の後着文書も稼働安定性の測定ではない。receipt・宛先event等の新証跡なし、安定日数の追加なし、job操作なし。詳細 `codex/returns/build-out/patrol-281.md`。

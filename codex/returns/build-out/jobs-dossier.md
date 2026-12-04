@@ -1941,3 +1941,9 @@ B16 P299・商業P301・CORE P304の公開返却文書を実読。既存7 jobの
 各返却refに新しい進展なし。既存7 jobの全履歴・配信receipt・設定監査・宛先側独立照合について新規証跡なし。ジョブ変更なし。CMD1020は`BLOCKED`のまま。詳細 `codex/returns/build-out/patrol-280.md`。
 - CORE P305の後着本文も既存7 jobの全履歴・delivery receipt・監査・独立重複照合の新証跡を含まず。CMD1020 `BLOCKED`維持、操作なし。詳細：`patrol-280.md`。
 - B1 P300の後着本文にも7 jobのreceipt・設定監査・宛先側独立重複照合を裏付ける新証跡なし。運用変更なし。詳細：`patrol-280.md`。
+
+## 巡回281 cutoff追記
+
+HQ P287、B51代替P332相当、商業P302その他のGit返却文書を読了したが、既存7 jobの全履歴・delivery receipt・設定監査・宛先側accepted/rejected/applied event・独立重複照合の新証跡は確認していない。ジョブ状態を更新せず、作成・変更・再有効化・手動実行・再送なし。CMD1020 `BLOCKED`維持。7日連続安定の証跡なしのため、安定認定を加算しない。詳細は`patrol-281.md`。
+- 作業中後着CORE P306もWindows原票・CMD1020証跡やjob receipt/監査/宛先eventを新たに供給しない。CMD1020 `BLOCKED`維持、7日安定加算なし、job操作なし。詳細 `patrol-281.md`。
+- 事業1–15 P301も返却文書cutoffであり、既存jobの新しい実行履歴・receipt・監査・宛先イベントを供給しない。状態・安定日数は更新せず、操作なし。詳細 `patrol-281.md`。

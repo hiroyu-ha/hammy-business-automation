@@ -5651,3 +5651,11 @@ B51代替P330相当（`2c13ee8139c3e9c7ff14cd923d3df433ac3ebcdf`、`codex/return
 - さらに後着した事業1–15 P300（`62ed0285490841fd3342b8400205b6a5c01cf9c6`、`codex/returns/businesses-1-15.md` blob `0a61071c3acb83529be2125d7a2124baaa028e7f`）を別cutoffで実読。P299/P297の後続文書参照と既知の参照不整合を記録する返却であり、業務原票・owner/claimの取得ではない。HQ P286はP300以前で、P300をHQ検証済みとは扱わない。詳細 `patrol-280.md`。
 
 - B51代替P331相当（`f5450d78a840ceae56e6c6661d9e154767dc4f08`、`codex/returns/businesses-51-100-patrol331.md` blob `c5b6ce6678baf144611f53f6674ab533e2c48f96`）の最小要旨を後着cutoffとして実読。P330参照一致を報告する一方、既報5件の明細、対象事業/item08の原票、通常レーンは未確認。詳細 `patrol-280.md`。
+
+#### 巡回281 — 2026-12-04
+
+巡回280完了SHA `f7c877ada6e4760be1d0bba366417d7b4e76272f`を開始時のBuild先端・本文blobで照合。HQ P287 `f7813ce6f17291fa4db85b199ae0d1ed978330f5`を新cutoffとして読了し、文書参照の独立照合と業務原票の検証を区別した。開始時tipと同じB1 P300 `62ed0285490841fd3342b8400205b6a5c01cf9c6`、B16 P299 `d21ed2e212a6dceafbb29220cb60b19ffb68522e`、CORE P305 `ff914eea97372c884be041cadd5fa4fc4435f8c9`の文書cutoffを確認。作業中後着のB51代替P332相当 `ee6a9be08e39f1f59da063a321aa689dc57fefdb` と商業P302 `3ae281d5891d5d9d976156e4a8a8388b54962d06`は別cutoffで追加実読した。参照差の作成元原典、owner/claim・業務原票、Windows 11群/CMD1020証跡、7 job証跡、商業tracker原票、7日安定記録は未取得。Checklist判定変更0・PASS格上げ0、STOP/HOLD50維持。詳細・各path/blobと残件は[巡回281](patrol-281.md)。
+
+- 巡回281作業中の後着CORE P306 `be5d6aa2fc6e2b5061953f10b2af42ee028c19e4`（parent P305 `ff914eea97372c884be041cadd5fa4fc4435f8c9`、`codex/returns/core.md` blob `cd6d3560abe4f6d9f586a401bf7774c86f454331`）を別cutoffで実読。新しい原票証跡なし。Windows 0/11は本文上の記載、CMD1020 `BLOCKED`。HQ P287検証の後着としては扱わない。判定変更なし。詳細[巡回281](patrol-281.md)。
+
+- さらに作業中後着の事業1–15 P301 `963ff445cbda08a21fc4eab02feee2a5b4e6d404`（parent P300 `62ed0285490841fd3342b8400205b6a5c01cf9c6`、`businesses-1-15.md` blob `6ce2c1beadc29cbeb6f2fd4991d98ae79058981e`）を別cutoffで実読。B1 P283訂正原典・owner/claim・業務原票等は未取得のまま。詳細[巡回281](patrol-281.md)。

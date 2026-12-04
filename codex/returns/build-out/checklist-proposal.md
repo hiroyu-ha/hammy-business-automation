@@ -1353,3 +1353,34 @@ HQ P284、事業1–15 P297、事業16–50 P297、CORE P301の後続cutoff本�
 - 後着CORE P305の返却も原票・receiptの新規取得なし。Windows 0/11・CMD1020 `BLOCKED`を維持し、HQ P286はP304までの文書cutoffとして区別。判定変更なし。詳細：`patrol-280.md`。
 - 後着B1 P300は文書参照のcutoff照合を追加したが、B04/B06原票・owner/claim、item08 B01–B15原典等を取得していない。判定根拠は増えていないため据え置き。詳細：`patrol-280.md`。
 - B51代替P331要旨はP330の文書参照一致のみ。既報数値の明細、業務原票、owner/claim、通常laneを新たに取得していないため判定据え置き。詳細：`patrol-280.md`。
+
+### 巡回281 cutoff照合
+
+現行本体`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`の`acceptance/checklist-20.md`（blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`）を再読し、本体statusと提案statusの一致を確認した。今回はGit文書cutoffのみで一次業務原票・新しい独立受入証跡がないため、本体も提案も編集せず、次の現行判定を据え置く。
+
+| # | 現行status | 巡回281 |
+|---|---|---|
+| 01 | PASS | 据置き |
+| 02 | PASS | 据置き |
+| 03 | PASS | 据置き |
+| 04 | In progress | 据置き |
+| 05 | Difference found | 据置き |
+| 06 | Not retrieved | 据置き |
+| 07 | Not retrieved | 据置き |
+| 08 | Not retrieved | 据置き |
+| 09 | In progress | 据置き |
+| 10 | In progress | 据置き |
+| 11 | In progress | 据置き |
+| 12 | In progress | 据置き |
+| 13 | Not retrieved | 据置き |
+| 14 | Not retrieved | 据置き |
+| 15 | Not retrieved | 据置き |
+| 16 | In progress | 据置き |
+| 17 | In progress | 据置き |
+| 18 | In progress | 据置き |
+| 19 | PASS | 据置き |
+| 20 | In progress | 据置き |
+
+判定変更0、PASS格上げ0。HQ P287はGit文書参照の独立照合で、業務原票・受入の確認ではない。B51代替P332相当、商業P302は後着cutoffとして別記し、通常B51レーン・商業tracker正本/公式照合日の証拠に読み替えない。未取得根拠を推測で補わず、STOP/HOLD50維持。詳細は[巡回281](patrol-281.md)。
+- 後着CORE P306も文書cutoffのみで、新しい原票証拠や受入根拠なし。項目01–20据置き、判定変更0、PASS格上げ0。詳細[巡回281](patrol-281.md)。
+- 事業1–15 P301の後着返却もcutoffとして読了。B1 P283訂正原典や業務原票・owner/claimは得られていないため、20項目は据置き。詳細[巡回281](patrol-281.md)。
