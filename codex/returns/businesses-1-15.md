@@ -11299,3 +11299,35 @@ push前再測定でB51代替refがP393 `f2795a3de210c94fca95dad0bf7a15190b46c83c
 P394は先の後着表にあるP393の次の別cutoffとして記録した。Build P328・HQ P336・B16 P347・Commercial P343へのP393文書収載はP394本文での記載確認にとどまる。Build P328のP393/P392説明差の訂正原典、P349のB51通常laneでの収載、業務原票・現owner/claim・receipt/QAはいずれも未確認のまま。
 
 **やりのこしたことは？（巡回350・P394後着反映）** P210 cutoff訂正原典、Clarify項目4の訂正commit/private全ref inventory、#5/#6証跡、B04/B06のowner・claim・取引・受領・QA原票、item08 B01–B15一次原典、P305等の訂正根拠、Windows原票11群/CMD1020証跡、B51通常lane、P291のCORE収載、P316元画面・時刻差、Build P328のP393/P392記述差の訂正原典、および未取得業務原票の取得・照合が残る。
+
+## 巡回351 — P350開始cutoffと後着確認
+
+### 前回完了本文・開始時先端
+
+巡回350完了報告SHA `ccda8a454e137b7510f7280e706a838834820acb` は、開始時の `git ls-remote` で再実測した `codex/businesses-1-15-return` 先端と一致した。P350のparentはP349 `7de0fcaa9c02e847fd48e254411edadc4619a630`、`codex/returns/businesses-1-15.md` blobは `16cbedf1afc6e933f52b8df1e7b62eefe43366f9`。開始先端からfetchし、P350本文・Git commit/treeを照合した。identityは `LPアトリエハマ <lpatorieham@gmail.com>`。最初のcommit前に `git log` でHEAD署名を確認した。
+
+### 開始時cutoff
+
+開始時の自部門先端を先に実測し、関係refをfetch後、各先端の本文・parent・path/blobを照合した。cutoffは開始時の観測として以下に固定し、後続文書内の過去記録とは区別する。
+
+| レーン / 開始cutoff | commit / parent | 実読path — blob | P350収載 |
+|---|---|---|---|
+| 事業1–15 P350 | `ccda8a454e137b7510f7280e706a838834820acb` / P349 `7de0fcaa9c02e847fd48e254411edadc4619a630` | `codex/returns/businesses-1-15.md` — `16cbedf1afc6e933f52b8df1e7b62eefe43366f9` | 前回完了本文を実読・照合。 |
+| HQ P337 | `5998e4efd37c3eaa6a4dae46bdeaa3662cba963d` / P336 `16016fdf8fb28be608c3fd0615d3b3dd3fe54e4f` | `codex/returns/hq.md` — `fe5525b6b0b7f5b3947179d1659367bdf6303826` | 公開文書にP350完全tupleの記載あり。業務原票・QAの独立証明ではない。 |
+| Build P329 | `5379bc34c126b72156e5154a13635c92d53db919` / P328 `6c66939da6db7dfcbabe48b084f10a35d59a64f5` | `codex/returns/build-out/patrol-329.md` — `62c5270fd97015d91340886c9619b920355675e2`; acceptance `acceptance/checklist-20.md` — `91b1b40bfb41ac4b0db0626f05db3eaf7d3964d3`; FINAL-v2 — `f1b3248097a0530720583e70917e39b6e57b73d9`; checklist proposal — `1d4fd663b38ee77d732adcfc39cca220f2341fe4`; jobs dossier — `4da51102de0575f34328b6570e38481e469afbe0`; registry — `caed8faf695f0a8583d63fc504c552893e45b5aa`; stability ledger — `9e78e3bd98d06bcc5fd032b4a75a8bbd76404f35` | P329の表にP350完全tupleを確認。更新関連文書もP329記載blobと照合。 |
+| 事業16–50 P348 | `8bcee5e919f67b236b53c611ed174b8a36041d74` / P347 `ff42e6544a345b02f889c8cc0b252f32d2fc9250` | `codex/returns/businesses-16-50.md` — `7cc68ac7cc5451d5584e9b312b606c46f9c0deef` | P350の完全tupleを公開記録で確認。独立業務原票・QAではない。 |
+| B51代替 P394 | `d7a2e2d2123b7849cda3a2d7cc67280ae0d203a4` / P393 `f2795a3de210c94fca95dad0bf7a15190b46c83c` | 代替 `codex/returns/businesses-51-100-alt.md` — `d7d4d342c193e394316e7ebde8d3ab451ba9aea6`; 通常path `codex/returns/businesses-51-100.md` — `88e54edfef2845a68937cdfed037e07e70a2d5c9` | P350完全tupleなし。代替レーンのみで、通常laneのref・本文・業務証跡ではない。 |
+| Commercial P344 | `04c453f0a7b690179d611cbb2ebe9bf21113eab3` / P343 `e767489a6310a50a5a36d785b09825a003a1326d` | execution — `codex/returns/commercial-execution.md` `7fbd7b4730b7724fdb36d5229884b13f9a5d1793`; handoff — `codex/returns/commercial-owner-handoff.md` `e7b9c511261c79cea627cb3f8e16eaeb3246911d`; division — `divisions/commercial-execution.md` `5e72bb53616aad2c2f2808585ef9691280f88dd6` | 3文書を実読。P350完全SHAは見つからず。 |
+| CORE P362 | `f7ea870beef9a730577afa734e3485be39e5b243` / P361 `9ee1194ff7e87565ab90a1d5e640aaff557fd258` | `codex/returns/core.md` — `acb0847583cbf9ddffdeeb7a68599f17da30b48d` | P350の完全tupleを公開文書で確認。Windows原票受領の独立証明ではない。 |
+
+### cutoff照合と後着の区別
+
+P350 tupleはcommit `ccda8a454e137b7510f7280e706a838834820acb`、parent `7de0fcaa9c02e847fd48e254411edadc4619a630`、path `codex/returns/businesses-1-15.md`、blob `16cbedf1afc6e933f52b8df1e7b62eefe43366f9`。HQ P337、Build P329、B16 P348、CORE P362の公開文書ではこのtupleを確認した。Commercial P344とB51代替P394では完全SHAを確認できなかった。B51 P394はP350より前のGit時刻であり、P350を含まないことは当該cutoffの範囲として記録する。通常B51 pathは今回も不変。
+
+作業中の再測定で各対象refに前進はなく、追加の後着cutoffは未観測。開始時cutoffは最終 `ls-remote` でも同一だった。文書への参照収載は、取引原票、現owner/claim、受領、QA/受入を独立に証明しない。P327/P328のP393/P392番号説明差、B16 P345のP391 blob末尾欠落は訂正原典未取得のまま区別して維持する。
+
+### 未解決・未取得
+
+P210 cutoff表不一致とClarify項目4は未解決。Clarify #4訂正commit/private ref inventory、#5の7 job履歴・receipt・宛先側照合、#6の全ACK・全保存先検索証跡、B04/B06の現owner・claimと取引・受領・QA原票、item08 B01–B15の行別一次原典・locator・確認日・receipt・custodian、P210/P283/P305等の訂正原典、Windows原票11群・CMD1020証跡（`BLOCKED`）、B51通常lane、P291のCORE収載、P316元画面・時刻差、P327/P328のP393/P392番号差とB16 P345/P391 blob差の訂正原典は未取得または未確認。推測で所在・保有者・内容を補っていない。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし。job・queue・runner・モデル・設定は変更していない。
+
+**やりのこしたことは？（巡回351）** P210 cutoff訂正原典、Clarify項目4の訂正commit/private全ref inventory、#5/#6全証跡、B04/B06原票とowner/claim、item08行別原典、P210/P283/P305等とP327/P328・B16 P345の訂正原典、Windows原票11群/CMD1020、B51通常lane、P291のCORE収載、P316元画面・時刻差の取得・照合が残る。
