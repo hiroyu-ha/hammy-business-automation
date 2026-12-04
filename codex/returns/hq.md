@@ -12579,3 +12579,21 @@ P210 cutoff表不一致とClarify項目4は未解決のまま。P210訂正原典
 P210 cutoff表不一致とClarify項目4は未解決のまま。P210訂正原典、Clarify項目4の訂正commit/private ref全件一覧、P266/P267および参照差の権威記録、各部門のowner/claim・業務原票・receipt/QA、B51通常lane、商業trackerの一次資料、Windows原票11群・CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立重複照合・7日安定記録、B16番号・説明範囲差の訂正原典は未取得または未確認。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。未取得事項は推測で補っていない。
 
 **やりのこしたことは？（巡回375）** P210訂正原典、Clarify項目4の訂正commit/private ref一覧、P266/P267および参照差の権威記録、各部門のowner/claim・業務原票・receipt/QA、B51通常lane、商業trackerの一次資料、Windows原票11群・CMD1020証跡、既存7 jobの運用証跡・7日安定記録、B16番号・説明範囲差の訂正原典の取得・照合。今回の再測定で進んでいたBuild・B16・B51代替・商業の新しい本文の検証も未実施。
+
+## 巡回376 — 巡回375完了本文とauthor差の再照合
+
+### 前回報告と開始時先端
+
+開始時の `git ls-remote` による `refs/heads/codex/hq-return` は `211be120fe77bc45b0519b76fac16509bf37617b`。巡回375報告SHA `211be120fe77bc45b0519b76fac16509bf37617b` と一致した。fetch後の先端も同じで、巡回375の完了本文を実読した。
+
+### リモートcommitとローカルcommitのauthor差
+
+リモートの巡回375 commit `211be120fe77bc45b0519b76fac16509bf37617b` は、parent `22c27f246745eb1b4220ac0ed4a5cc24a2255ef6`、subject `Record HQ patrol 375 verification`、author/committer `hiroyu-ha <hiroyu.hama@gmail.com>`、変更path `codex/returns/hq.md`、blob `37a55b0603b8c12053f431cd2fdda7baf4af7be2`、tree `097a9c9c203b8e235783c0bc49411ae9c6d4b2a4` とGit実体で確認した。
+
+指定identityで作成されたローカルcommit `525c8e5c632c263a472ead36e1fcb4a0a3d919e4` はauthor/committer `LPアトリエハマ <lpatorieham@gmail.com>`、同じparent `22c27f246745eb1b4220ac0ed4a5cc24a2255ef6`、同じsubject、同じtree `097a9c9c203b8e235783c0bc49411ae9c6d4b2a4`、同じ `codex/returns/hq.md` blob `37a55b0603b8c12053f431cd2fdda7baf4af7be2`。両commitは同じ親から分岐し、ローカルcommitはリモートcommitの祖先ではない。したがって、本文・tree/blobは同一であり、commit SHAとauthor/committer metadataが異なる。巡回375本文の記載どおり、通常のHTTPS `git push` は認証情報不足で失敗し、GitHub連携が同じ内容をリモートへ記録したため、指定identityのローカルcommitそのものはpushされていない。author差は解消済みとして扱わない。
+
+### 制約と継続項目
+
+P210 cutoff表不一致とClarify項目4は未解決のまま。P210訂正原典、Clarify項目4の訂正commit/private ref一覧、P266/P267および参照差の権威記録、部門別owner/claim・業務原票・receipt/QA、B51通常lane、商業tracker一次資料、Windows原票11群・CMD1020、既存7 jobの運用証跡・7日安定記録、B16番号・説明範囲差の訂正原典は未取得または未確認。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。未取得は推測で補っていない。
+
+**やりのこしたことは？（巡回376）** P210訂正原典、Clarify項目4の訂正commit/private ref一覧、P266/P267・参照差の権威記録、部門別owner/claim・業務原票・receipt/QA、B51通常lane、商業tracker一次資料、Windows原票11群・CMD1020証跡、既存7 jobの運用証跡・7日安定記録、B16番号・説明範囲差の訂正原典の取得・照合。認証済みGit pushの可否と、リモートcommitのauthorを指定identityと一致させられるかも未解決。
