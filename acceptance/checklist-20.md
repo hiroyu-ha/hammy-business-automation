@@ -328,3 +328,4 @@ HQ P334、B1 P349、B16 P345、B51代替P392相当、商業P341、CORE P360を�
 巡回329開始cutoffを本文・parent/blob照合。P393/P392参照差は未解消、業務受入証跡の新規確認なし。20項目判定/PASS変更なし、STOP/HOLD50維持、CMD1020 `BLOCKED`。詳細`../codex/returns/build-out/patrol-329.md`。
 巡回329後着HQ P337・B16 P348・商業P344を別cutoffで本文/parent/blob照合。独立業務受入証跡の追加なし。20項目判定/PASS変更なし、STOP/HOLD50維持、CMD1020 `BLOCKED`。詳細`../codex/returns/build-out/patrol-329.md`。
 巡回329後着CORE P362も本文/parent/blob照合。Windows原票・受領証跡の追加なし。20項目判定/PASS変更なし、STOP/HOLD50維持、CMD1020 `BLOCKED`。詳細`../codex/returns/build-out/patrol-329.md`。
+巡回330の開始cutoff・後着CORE P363を本文/parent/blob照合。独立業務受入証跡の追加なし。20項目判定/PASS変更なし、STOP/HOLD50維持、CMD1020 `BLOCKED`。詳細`../codex/returns/build-out/patrol-330.md`。
