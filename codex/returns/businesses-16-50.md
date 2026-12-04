@@ -12440,3 +12440,13 @@ Git実体では、このcommitのparentは `501734486943e886e08d25a8437131b42993
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回388相当）** P385相当とP386の完全tupleについて後続cutoffでの収載・検証確認、P374/P373番号差の訂正原典、P381独立HQ検証、P210訂正原典、Clarify項目4の根拠/private ref inventory、事業原票・owner/claim・receipt/QA、job・Windows/CMD1020・Commercial tracker・B51通常laneの独立証跡の取得・照合が残る。
+
+## 巡回389相当 — 巡回388相当完了本文の照合
+
+開始時の `git ls-remote` による自部門先端 `97564f8f38c0c196d660962520703981665ecc2d` は、巡回388相当の報告SHAと一致した。fetch後も同じcommitだった。完了本文を実読し、Git実体を確認したところ、commit `97564f8f38c0c196d660962520703981665ecc2d` のparentは `9955cc897729e33b34513917f7d6b8512aed9f63`、subjectは `Record patrol 388 completion verification`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`、変更pathは `codex/returns/businesses-16-50.md`、blobは `1690d7cd8e57aeec0128d89c738844c72696c691`。報告SHA、本文、parent、path/blob、署名は一致した。
+
+巡回388相当の記録どおり、P385相当の後続cutoff収載とP386完全tupleの収載・検証は未確認。P386に関するSHA-only snapshotは完全tuple検証や独立HQ検証の根拠としない。番号差P374相当／P373相当は訂正原典がなく未解決、P381の独立HQ検証も未確認。P210 cutoff表不一致とClarify項目4も未解決のまま維持する。原票・owner/claim・receipt/QA、訂正原典、private ref inventory、job・Windows/CMD1020、Commercial tracker、B51通常laneの独立証跡は未取得または未確認であり、推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回389相当）** P385相当とP386の後続cutoff収載・完全tuple検証、P374/P373番号差の訂正原典、P381独立HQ検証、P210訂正原典、Clarify項目4の根拠/private ref inventory、事業原票・owner/claim・receipt/QA、job・Windows/CMD1020・Commercial tracker・B51通常laneの独立証跡の取得・照合が残る。
