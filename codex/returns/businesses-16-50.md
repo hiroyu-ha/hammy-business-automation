@@ -11713,3 +11713,15 @@ P366の独立HQ検証は未確認のまま。P366後続tupleを確認したB1 P3
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job・queue・runner・モデル・設定は変更していない。
 
 **やりのこしたことは？（巡回369相当・後着反映）** f923はBuild P351・B1 P369の公開文書に完全tupleがあるが、独立した業務原票・receipt/QA証明は未取得。HQ P358/P359で独立検証は未確認。P366の独立HQ検証、P210/Clarify #4/番号・時刻・参照差の訂正原典、特別5件を含む35事業の原票・owner/claim・receipt/QA、既存job・Windows原票11群・CMD1020・Commercial tracker・B51通常laneの証跡取得と照合が残る。
+
+## 巡回370相当 — 巡回369相当報告の実体照合
+
+開始時の `git ls-remote` による `codex/businesses-16-50-return` 先端 `4603f5e972a3aa8d4707c5d6b940e58de2f8a067` は、巡回369相当の報告SHAと一致した。Git実体は親 `f923c830638cfe662005fa2c612fcce229238042`、path `codex/returns/businesses-16-50.md`、blob `e314f2f37096aef33b381f0cb1c9745c00337b1a`、Git時刻 `2026-12-05T02:20:12+09:00`。author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+本部確認の画面完了時刻 `2026-12-05 02:20:29` とGit時刻 `02:20:12` は別記録で17秒差。commit subject `Verify patrol 368 report and later cutoffs` と本文見出し `巡回369相当` の番号差も確認したが、訂正原典がないため未解決のまま。前回・今回の記録で報告時刻、Git時刻、commit subject、節番号を相互に読み替えていない。
+
+開始時cutoffに対し後着Build P351とB1 P369の文書で `4603...` の親 `f923...`・B16返却path・blobの完全tupleを確認し、Git実体と一致した。さらにBuild P352およびB1 P370のcutoffでも `4603...` の完全tupleを確認した。HQ P358/P359はSHA-onlyのsnapshot記載にとどまり、独立HQ検証は未確認。B51代替P414/P415、Commercial P360/P361、CORE P381/P382の本文差分では完全tupleを確認していない。B51通常レーンの証拠にも代替系列を読み替えていない。詳細なcutoffごとのcommit/parent/path/blobは本節直前の別表に記録した。
+
+P366の独立HQ検証は未確認。P210 cutoff表不一致とClarify項目4は未解決のまま。原票・owner/claim・receipt/QA等の未取得資料は推測で埋めていない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回370相当）** P366独立HQ検証、P210・Clarify #4および巡回番号/時刻差/参照差の訂正原典、特別5件を含む35事業の原票・owner/claim・receipt/QA、既存job・Windows原票11群・CMD1020・Commercial tracker・B51通常レーンの証跡取得と照合。
