@@ -3467,3 +3467,16 @@ B16 P335 `6dec877f13c98642f1d705c40a870e0ca51e957d` / parent P334 `3eb19d1ffe106
 公式最新照合日は未取得のまま。正規tracker/custodian/ACL、assignment/claim、公式日付field/latest audit原票と本部照合、P210 cutoff表不一致とClarify #4の訂正原典、B51通常laneの原票・担当・receipt/QA、Windows原票11群/CMD1020、既存jobの監査・receipt・宛先照合・7日安定記録は未取得または未解決。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回332）** 上記一次原票の取得と本部照合、公式最新照合日の確認、P210/Clarify #4の権威原典、B51通常lane業務証跡、Windows原票/CMD1020、既存job運用証跡の取得が残る。
+
+
+## 巡回333 — P332収載と未取得状態
+
+巡回332報告SHA 1c4bbafe71ec472cd627e89bee505f4c165f6a59 は、開始時ls-remoteによるcodex/commercial-return先端と一致し、巡回332完了本文を実読して同SHA・parent P331との関係を照合した。P332の3文書blobはexecution b9189210dbe9f27edfe471f15a6f5ab1f0168602、owner-handoff 1291602df25fb7bdeed5fc0dde65db4c7b01140a、division a704db43874eb9acb7f603129627e806e523940a。
+
+開始時cutoff（Build P318、HQ P325、B1 P338、B16 P337、B51代替P381、CORE P351）をrefごとにfetchし、本文・parent・path/blobを照合した。各開始cutoff本文ではP332の完全3文書tupleを確認しなかった。B51 refは代替文書pathを更新しており、通常名path blob 88e54edfef2845a68937cdfed037e07e70a2d5c9は不変。代替laneから通常laneの業務状態・受領を推測しない。
+
+後着Build P319 4d0fd14babddf150d55912ddcfed3b0b97627562 / parent P318 / patrol-319.md blob 4e81966227c763a3741c43412f319734b0ae34b4にP332のcommit・parent P331・3文書blob完全tupleがあった。後着B1 P339 953d788b6b275eae4d0d311b229c34ef86e84719 / parent P338 / businesses-1-15.md blob 70ca038fd8e2525d7183f799218a7fd58ed37d1fではP332 SHAがrefs inventoryにあるが、完全tupleはない。最終測定時点で他レーンのrefはこの後着cutoffから前進していない。
+
+公式最新照合日は未取得のまま。正規tracker/custodian/ACL、assignment/claim、公式日付field/latest audit原票と本部照合、P210 cutoff不一致・Clarify #4の訂正原典、B51通常laneの業務原票・担当・receipt/QA、Windows原票11群/CMD1020、既存jobの監査・receipt・宛先照合・7日安定記録は未取得または未解決。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回333）** tracker等の一次原票と本部照合、公式最新照合日の確認、P210/Clarify #4の権威原典、B51通常lane業務証跡、Windows原票/CMD1020、既存job運用証跡の取得が残る。
