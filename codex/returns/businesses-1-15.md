@@ -10248,3 +10248,39 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品、job/queue/runner
 ### やりのこしたことは？（巡回320）
 
 上記の未取得・未解消事項を継続する。P319のHQ/Commercial以外の後続cutoff収載、P291のCORE収載、巡回316の画面時刻差、B04/B06・item08・Clarify項目4/5/6・P210/P283/P305訂正・Windows/CMD1020・B51通常laneの原典確認が残る。
+
+## 巡回321 — P319/P320後続cutoffと未解消事項の継続確認
+
+### 前回完了と開始先端
+
+巡回320の報告SHAは`1ecf946caa325c23b191c463529e7481eb9b9de9`。開始時の`git ls-remote origin refs/heads/codex/businesses-1-15-return`は同SHAで一致した。fetch後HEADも一致、parentはP319 `894c2ecbdcdf3ec9dfb66801e65f68897e76620a`、返却path `codex/returns/businesses-1-15.md`のblobは`136a249438b85a54eb80755c20e6b95caf1a4349`。巡回320本文と残件を実読した。Git identityは`LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 後続lane cutoffの実読
+
+開始時の各refからfetchし、最新commit・parent・本文path/blobとP319/P320/P291完全SHAの参照有無を確認した。P320への言及は巡回320本文の自己参照を除き、各後続文書cutoffで照合した。文書参照は業務原票・独立した受領/QAの証拠ではない。
+
+| lane / cutoff | commit / parent | 実読path — blob | P319 / P320 / P291 |
+|---|---|---|---|
+| HQ P306 | `6b963d870aa8608438ffa8f047888f81277d1c18` / P305 `b0053527303b1645106036772d904ab038302c5e` | `codex/returns/hq.md` — `cfdd08e22c57de58f68511b63fcd76ef26186b53` | P319 SHAを3回、P291を5回。P320 SHAなし。P319 path/blob行を確認。 |
+| Build P299 | `d0897b9db270b31046c257a26fb842424ad5393f` / P298 `f699d12e93134bd0ca4cfbbc4c9b7f0f0f07766a` | `codex/returns/build-out/patrol-299.md` — `4c5ead657bba8961e9e9b52065f171aa3788b610`; `codex/returns/build-out/FINAL-v2.md` — `f7eaff794f4e933fa68ecdd4ab142f058ea3bff9` | patrol-299にP319 SHA 3回、P320 SHA 1回、P291 SHAなし。P320の行はSHA/parent/path/blobを記載。FINAL-v2にP319/P320なし、P291の歴史記載は2回。FINAL-v2の履歴をpatrol-299 cutoffの参照と混同しない。 |
+| 事業16–50 P317 | `c2e7305de15a9f15ee78ad0057b5eb6d82e525a6` / P316 `59c4c78e92eadc30b0c99f9d3c1010394c62b55f` | `codex/returns/businesses-16-50.md` — `e5998da91830fd7060c28f23cf236cd85fbd7001` | P319 SHAを2回、P320を1回、P291を2回確認。P320の参照行あり。文書収載であり業務受入証拠ではない。 |
+| Commercial P318 | `ae277589323b8cc81f59850eb7bffb678a97f929` / P317 `ee983e656783120c883bef61a0c52f6196438893` | `codex/returns/commercial-execution.md` — `6099b50997b4e8c124fba0246bdee311fb56eedf`; `codex/returns/commercial-owner-handoff.md` — `c798aa607abcec4fd18fada501323be32349872e`; `divisions/commercial-execution.md` — `509642fa0f5955d9ce4031ac506b8d8d21594dd6` | P319 SHAはexecution 2回、handoff/division各1回。P320 SHAなし。P291の履歴参照あり。P320はこのcutoffでは未収載。tracker/owner/claim/公式照合原票も未取得。 |
+| CORE P328 | `8379f9a8fc280c03994f4c8649005202c1c2dc11` / P327 `aec63cfd44518c7ce1185a673b7d39918952f2ae` | `codex/returns/core.md` — `1241a9c5e44660710b64b62f7147f538b12c3814` | P291/P319/P320の完全SHAなし。P291のCORE後着収載は未確認。 |
+| B51代替P355 | `02fd5ac5593b8c60e2cf833d96ad64456ff97c71` / P354 `4a7923f1cd67adb7e2c37540c418e8b055d64a37` | `codex/returns/businesses-51-100-alt.md` — `3fda12e09ace0acd0c817cee796e7abcb6eeb940` | P291/P319/P320完全SHAなし。代替laneであり通常laneの確認ではない。 |
+| Clarify固定ref | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / parent `ccc8589c4e5fc772719e2d57dea8f46864193343` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | 先端/blob不変。項目4訂正commit/private inventory、項目5/6全証跡に新規確認なし。 |
+
+cutoff差を保つと、P319はHQ P305・Build P299・B16 P317・Commercial P317/P318の文書で確認される。P320はBuild P299とB16 P317にSHA/parent/path/blobを伴う参照があり、HQ P306・Commercial P318・CORE P328・B51代替P355では未確認。P291はHQ/B16/Commercialの履歴にはあるがCORE P328にはないため、CORE収載は未確認のまま。Build FINAL-v2の古いP291参照はBuild P299巡回本文cutoffの代わりにしない。
+
+### 継続未取得・未解決
+
+巡回320までの残件を再確認した。今回実読した各cutoffはB04/B06の現owner・claimと注文から受領/QAまでの正規原票、item08 B01–B15の各行一次原典・locator・確認日・receipt・custodian、Clarify項目4の訂正commit/private全ref inventory、項目5の7 job全履歴・receipt・宛先側照合、項目6の全ACK/保存先検索完了証跡を提示していない。P210 cutoff不一致、P283等の参照差、P305 SHA誤記の作成元訂正原典も未取得で、P210とClarify項目4は未解決のまま。
+
+Windows原票11群・CMD1020 issuer/execution/receiver証跡は未取得で、CMD1020 `BLOCKED`維持。B51通常laneの現行ref・業務原票は未確認。P291のCORE後着収載はCORE P328でも未確認。
+
+巡回316の表示差は巡回319記録を引継ぎ、未解消のままとする。報告画面値は14:34:49 / Worked 8m12sと14:34:58 / Worked 8m20s。P316 commit metadataは14:34:46 JSTだが、完了表示・Worked時間の権威記録ではない。元画面を取得できていないため誤記とも表示差とも断定しない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品、job/queue/runner・モデル/設定変更、判定変更・PASS格上げなし。未取得・未着を推測で補っていない。
+
+### やりのこしたことは？（巡回321）
+
+B04/B06のowner・claimと取引/受領/QA原票、item08 B01–B15の行別一次原典、Clarify項目4/5/6の全証跡、P210/P283/P305訂正原典、Windows原票11群/CMD1020、B51通常lane、P291のCORE収載、巡回316画面時刻差の確認が残る。P319後続のBuild/B16/Commercial以外での収載、およびP320のHQ・Commercial・CORE後続cutoffでの収載も継続確認する。
