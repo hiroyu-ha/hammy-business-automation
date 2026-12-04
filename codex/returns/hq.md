@@ -11153,3 +11153,37 @@ P210 cutoff表不一致とClarify項目4は未解決のまま。P266/P267の権�
 STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。job・queue・runner・モデル・設定は変更していない。
 
 **やりのこしたことは？（巡回335）** P210訂正原典、Clarify項目4の訂正commitとprivate ref一覧、P266/P267の権威時点記録、既知参照差の訂正証跡、各部門のowner/claim・業務原票・receipt/QA、B51通常laneのref・本文、商業trackerの正規情報、Windows原票11群/CMD1020証跡、既存7 jobの履歴・receipt・監査・独立照合・7日安定記録の取得と照合が残る。
+
+## 巡回336検証
+
+### 前回完了本文と開始時先端
+
+巡回335完了報告SHA `3555e72c79e2c124f7b5a68eab2898b6d50c0923`（2026-12-04 21:18:35）は、開始時に `git ls-remote` で再実測した `codex/hq-return` 先端と一致した。HEADおよび巡回335の完了記録を実読照合した。開始前のGit identityは `LPアトリエハマ <lpatorieham@gmail.com>`、直前HEADのauthor/emailも一致。
+
+### 開始時cutoff
+
+GitHubの対象refを `git ls-remote` で実測後、同じrefからfetchした。下表は巡回336開始時の先端で、commit parentおよび公開本文のpath/blobをGit tree/objectで照合した。本文参照と業務原票・受領・QAの独立証明は区別する。
+
+| レーン | 開始時commit / parent | 実読path — blob | 確認範囲 |
+|---|---|---|---|
+| HQ P335 | `3555e72c79e2c124f7b5a68eab2898b6d50c0923` / `f4b07bf23419e9083fda8f012648f030b95fb2b3` | `codex/returns/hq.md` — `9776b16ef341173ce2bb204f1bc164f2116eb4f4` | 前回報告SHAと開始先端が一致。巡回335本文を実読。 |
+| 構築 P327 | `a551d50bebba390c1f0998015c058fe844585eed` / `b452404a5af2c96d4eeb2245f7ff49563fa56d18` | `codex/returns/build-out/patrol-327.md` — `04cc85b7a593f33bd1c9acb12e19854a4acfd789`; `acceptance/checklist-20.md` — `293edc680e77b42262725086c300f208cebbf040`; `codex/returns/build-out/FINAL-v2.md` — `e4d8fefe7003947757aaae101304bc7b6011ee19`; `codex/returns/build-out/checklist-proposal.md` — `d4f3aaf80a958fbeef1d1407b75804669f906918`; `codex/returns/build-out/jobs-dossier.md` — `28a51785a3faa1f4cbb3257179e2f72402a44792`; `codex/sessions/registry.md` — `111e13feafd81ea19048d3369162b233fb30afdd`; `operations/stability-ledger.md` — `ba0c23b47ec71706c51e9c943575c339e7fd7354` | P327 aggregate and seven changed documents were read. P327 records the P391/B16 blob discrepancy as unresolved; no correction authority was present. |
+| 事業1–15 P349 | `7de0fcaa9c02e847fd48e254411edadc4619a630` / `6f3a15658e4a0aa9b5a2c5bfb006802c3548b852` | `codex/returns/businesses-1-15.md` — `415b513d4b08cf6054f712a35cb70669a3c67530` | P349 completion/cutoff text read; not independent source or QA evidence. |
+| 事業16–50 P346 | `1e30937d9f07ec942eb3f2a7a37a6822f26754b8` / `a8bdbbed900c4df91d3551ef4dc7fb6075005b0e` | `codex/returns/businesses-16-50.md` — `a7dc39ee39cf14c6f773103e1cbec77eb41b1d9b` | P346 text read. It preserves the P391 blob discrepancy reported in P345; no source correction was found. |
+| 事業51–100代替 P393相当 | `f2795a3de210c94fca95dad0bf7a15190b46c83c` / `9650edd8409777b12603afff1c64ee9dc05b8572` | 代替 `codex/returns/businesses-51-100-alt.md` — `9120ed88cc53f2c1f126654259f61a15e78c2c4f`; 通常path `codex/returns/businesses-51-100.md` — `88e54edfef2845a68937cdfed037e07e70a2d5c9` | P393 minimal summary read. Normal lane remains unverified; the alternate return does not establish normal-lane evidence. |
+| 商業 P342 | `9d1fdbd0ceaba87fd6785bb4a84255519bd4984c` / `225ea1e16b219e11b29e18ab0d50dd73a45559d7` | `codex/returns/commercial-execution.md` — `baff33e8406d61735141e85664245cdee4960df2`; `codex/returns/commercial-owner-handoff.md` — `ffddd6ccb30db0f13306876ba3204112d67e5cc0`; `divisions/commercial-execution.md` — `d85f8d4374da3ccef3dbd8b96569a64d40d211b4` | Three changed documents read. They do not establish the tracker’s authoritative location, custodian, or official reconciliation source. |
+| CORE P361 | `9ee1194ff7e87565ab90a1d5e640aaff557fd258` / `fdd7fcc73aec28ead288093c774b7d233c1d27f8` | `codex/returns/core.md` — `245ec13300227e77cf65df4812aece67ddbe529a` | P361 text read. It records Windows evidence/owner details as not obtained and CMD1020 as blocked; no underlying evidence bytes/receipt were found in this return. |
+
+Clarify ref at start: `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / parent `ccc8589c4e5fc772719e2d57dea8f46864193343`; `codex/returns/02-history-jobs-cmd1020.md` blob `5fdb5184cf707299728e1dd0c491df254c274f7a`. Its public record does not resolve P210 or Clarify item 4; private-ref inventory remains unavailable here.
+
+### 作業中に到着した別cutoff
+
+再度 `git ls-remote` を実行したところ、商業refのみP342からP343へ進んでいた。他の上表refは変化なし。P343 `e767489a6310a50a5a36d785b09825a003a1326d` / parent P342 `9d1fdbd0ceaba87fd6785bb4a84255519bd4984c` / `codex/returns/commercial-execution.md` blob `da6c7037c92994f9f70933ea3634a1cede2230d6`、`codex/returns/commercial-owner-handoff.md` blob `713a119f3467f0de4520c239ce6c32382cceed5b`、`divisions/commercial-execution.md` blob `609f3dcc814be1bfcd14c5e3b2c4c1a3d54d986c`。三文書とP343節を実読し、P342報告SHA・parent・各blobの参照がGit実体と対応することを確認した。P343は開始後の別cutoffであり、開始時P342へ遡及していない。新たなtracker一次原票・custodian/claim・公式照合日を確認したものではない。
+
+### 未解決事項・制約
+
+P210 cutoff表不一致とClarify項目4は未解決のまま。P391/B16 P345 blob記載差の作成元・訂正原典、P266/P267権威時点記録、部門別owner/claim・業務原票・receipt/QA、事業51–100通常lane、商業trackerの正規所在・custodian・公式照合日の一次原票、Windows原票11群とCMD1020のissuer/実行/受領証跡、既存7 jobの履歴・receipt・監査・宛先側独立重複照合・7日安定記録は未取得または未確認。CORE本文に記された責任ロールは実名ownerや現在のclaim確認ではない。原票の所在・保有者は推測で補っていない。
+
+STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。未着・未確認を完了扱いしていない。job、queue、runner、モデル、設定は変更していない。
+
+**やりのこしたことは？（巡回336）** P210 cutoff訂正原典、Clarify項目4の矛盾訂正commitとprivate ref全件一覧、P266/P267の権威時点記録、P391/B16 P345 blob差の訂正原典、各部門の現owner/claim・業務原票・receipt/QA、B51通常lane、商業trackerの一次原票、Windows原票11群/CMD1020証跡、既存7 jobの履歴・監査・独立重複照合・7日安定記録を取得して照合すること。
