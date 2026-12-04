@@ -11818,3 +11818,15 @@ P387本文の記録を確認し、Windows原票11群の受領数・群別内訳�
 既存未送信キューには触れていない。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし。未取得情報を推測で補っていない。
 
 **やりのこしたことは？（巡回388）** Windows原票11群とprivate manifest/receiptの受領・群別照合、CMD1020の根拠証跡、P210・Clarify項目4およびP214/P283等の訂正原典、owner/claim権威記録、既存7 jobのread-only証跡・7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383で後着とされたHQ/B51本文の取得・照合が残る。
+
+## 巡回389 — 巡回388完了本文のGit照合
+
+巡回388の完了本文を実読した。報告SHA `98fa8aa6bb22fed8a2534f8327d4f92fc6b2c074` は、作業開始時に実測した `git ls-remote` の `refs/heads/codex/core-return` と一致した。fetch後の `FETCH_HEAD` と作業HEADも同じSHA。P388の親はP387 `92e20a8128259a977f4350c0483341ca790ede20`、変更pathは `codex/returns/core.md`、同pathのblobは `7abd426bcc559522009ef2eea2652e358b0e9ebc`。commit author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。本文・報告SHA・親・path/blobの実体照合は一致した。作業identityも同名・同emailに設定し、記録追加前に `git log` で開始HEADのauthor/committerを確認した。
+
+P388の親との差分は `codex/returns/core.md` の追記のみ。今回の読了範囲でWindows原票11群の実bytes、private manifest/receipt、独立した受領記録の新規追加は確認できない。したがって受領数と群別内訳は未確認、群別照合は未了のまま。hash・size・取得UTC・run/cycle・execution ID・snapshot/mappingも未照合であり、推測で補っていない。CMD1020は `BLOCKED` 維持。根拠原本または適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。
+
+P210 cutoff表不一致とClarify項目4は未解決。P210/P214/P283等の訂正根拠、owner/claim権威記録、既存7 jobのread-only履歴・receipt・監査・宛先側照合・7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383で後着とされたHQ/B51本文の取得・照合も未完了。所在・持ち主は確認済みの原票に記載がないため特定・推定していない。
+
+既存未送信キューには触れていない。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。job、queue、runner、モデル、設定の操作・変更なし。
+
+**やりのこしたことは？（巡回389）** Windows原票11群とprivate manifest/receiptの受領数・群別内訳の確認および群別照合、CMD1020の根拠証跡取得（BLOCKED維持）、P210 cutoff訂正原典、Clarify項目4の訂正commit/private refs、P214/P283等の訂正原典、owner/claim権威記録、既存7 jobのread-only証跡と7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383で後着とされたHQ/B51本文の取得・照合が残る。
