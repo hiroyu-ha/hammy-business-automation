@@ -8610,6 +8610,10 @@ STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募
 
 P287についてはHQ P277にcommit/parent/path/blobと差分読了を記録した行があり、HQ P280の累積本文にもその過去記録が残る。今回確認したHQ P280はその行を含むが、P287に対する新しい独立検証を実施したとは扱わない。業務原票・owner/claim・receipt/QAの検証でもない。
 
+#### 再測定後に到着したB1 P293 cutoff
+
+再測定でB1 refがP292から`fa9bf8f07569efcfa24161856b25e99128b2fd5c`へ進んだため、別cutoffとしてfetchし、`codex/returns/businesses-1-15.md`を実読した。P293はB1 P292 `2d01eedebb3c3a539409fc652824f339fd9c4fbc`の子で、本文blobは`d94854b5d4d8242c72a73e6b82a1cea2b69d39fb`。P293の累積表にB16 P292 `f20236a…` / blob `9d627be…`とB16 P293 `58cb881…` / parent P292 / blob `7f7700e…`の別行を確認した。これは後着B1 cutoffの文書参照確認であり、B16業務原票やowner/claim・receipt/QAの独立確認ではない。B1 P293の到着を、開始時cutoffや先行Build/HQ文書へ遡及させない。
+
 ### 未取得・未解消項目の再点検
 
 今回新たな業務原票、current row/key、named owner/claim、receipt/QA、訂正元記録は取得していない。引き続き未取得または未解消：P210 cutoff訂正原典、B1 P283 parentとB16 P276/Build P262・B51 P304内P303 blob参照差の作成元訂正、Clarify #4の矛盾訂正commitとprivate ref全件inventory、特別5件および全35事業の現行原票・確認日・owner/claim・receipt/QA、B04/B06・checklist 05/06/08・NEXT_ACTIONS #5/#6の根拠原票、既存job全履歴/receipt/settings audit/宛先側照合/独立重複照合と7日安定記録、Windows原票11群とCMD1020 issuer/実行/receiver証跡、商業tracker正本・custodian/ACL・公式照合日、B51通常名元lane、過去Codex側`ls-remote`認証失敗の具体出力・時刻・影響ref。未取得を推測で補わず、未記載を原典不存在とみなさない。
