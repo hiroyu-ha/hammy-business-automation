@@ -11765,3 +11765,38 @@ STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。
 | B1 P371 | 4c2188e771efcdde282392261382da611263a0c5 / P370 c208aa3224188f42602497309e1fc6efc5080536 / 02:38:33 | codex/returns/businesses-1-15.md — ff23a59e655255e5a0d6e7a745663e85161a8e8e | B16 P370相当SHA 6f3、parent 04420eae92cf86b0d90fbb31c311fa8beeb739ce、B16 path/blob a008517ed320576ce56498ffd3cad7b13ffd4904を完全tupleとして記録。公開返却間の照合で、業務原票・receipt/QAの独立証明ではない。 |
 
 したがって、6f3のGit実体（親・path/blob）とauthor/committerは直接確認済みであり、後着Build P353・B1 P371の公開文書にも完全tupleがある。HQ P360では6f3はref snapshot値のみで独立検証なし。P366の独立HQ検証も未確認のまま。その他のcutoffは上記各時点の表どおり区別する。
+
+## 巡回372相当 — 巡回371相当報告のGit実体照合
+
+### 開始時先端と前回報告の照合
+
+巡回371相当の報告SHA 3d10e4a12e149ba7aa73ef6b088b33df110ff7c3 は、本巡回開始時の git ls-remote による codex/businesses-16-50-return 先端と一致した。fetch後も同値。Git実体は親 6f3fb36ed3f53780a7efaeca70e364c4de53a248、path codex/returns/businesses-16-50.md、blob 21e72baf938a94e79307e15d18c2caa7262c0f80、Git時刻 2026-12-05T02:40:39+09:00、subject Verify patrol 370 report and late cutoffs。author/committerはいずれも LPアトリエハマ <lpatorieham@gmail.com>。差分は同返却文書への40行追記で、Git実体照合は一致した。
+
+本部確認の画面完了時刻 2026-12-05 02:40:52 とGit時刻 02:40:39 は13秒差として別々に記録する。また、報告の巡回番号は371相当だが、commit subjectは巡回370 report、本文の追記節も巡回371相当を掲げている。番号表記差は訂正原典がなく未解決のまま。
+
+### 開始cutoffと作業後の後着cutoff
+
+開始時にBuild d087a5024cd4e4d7c8d87ffc8cb6dbdec29683d0、HQ d7a40efc11a3e61d850acdf745a3d6301a172f5d、B1 4c2188e771efcdde282392261382da611263a0c5、B51代替 ce3e482ff2987e207e20c2cf4af15d591170775c、Commercial 1787e8c1b065a590a19e290df1b0c84b4d0bad8a、CORE 40ef11d75b7af283a7c42873cb1aed7d3be29005、Clarify d07cf33023b5ab6ce59e307b4acc97acbb995cc8 を測定してfetchした。Build P353とB1 P371はこの開始時cutoffで、直前のB16 SHA 6f3fb36ed3f53780a7efaeca70e364c4de53a248の完全tupleを公開文書上で確認できるが、3d10e4aの後続検証ではない。両commit時刻は3d10e4aのGit時刻より前。
+
+fetch時・読了後の再測定で進んだrefは開始cutoffと区別して追加fetchし、本文・親・path/blobを照合した。
+
+| レーン / 後着cutoff | commit / parent / Git時刻(JST) | 実読path — blob | 3d10e4aとの関係 |
+|---|---|---|---|
+| B51 P417（代替系列） | 8eee01a4ef2e630182faaf01ff70b0472efc437e / P416 ce3e482ff2987e207e20c2cf4af15d591170775c / 02:47:14 | codex/returns/businesses-51-100.md — 2057077d1a7b3de197b2541bab7385b4c24ac35b | P416完了本文の検証追記。3d SHAの記載なし。代替系列で、通常laneの独立証拠ではない。 |
+| Commercial P363 | 74fa66707ccf6864e7b82586b49d39055faeffbb / P362 1787e8c1b065a590a19e290df1b0c84b4d0bad8a / 02:47:54 | execution codex/returns/commercial-execution.md — b4afe1e953944fab7c507f51a51acaeaba4cede1; handoff codex/returns/commercial-owner-handoff.md — a9eb451e22ecdc247c824bd0f46c909d34673501; division divisions/commercial-execution.md — 2ece12019b50a2acfb549e700be592b5521b43d4 | 本文に3d SHAを開始時ref snapshotとして記録するが、自己完了SHAの検証やparent/path/blobの照合とは明記して区別している。 |
+| CORE P384 | fe188696be123cdbc9b82073c1ab392319f782d5 / P383 195ec3a025ef2c3fa58dbd4ae2b6f8e1734189fe / 02:47:42 | codex/returns/core.md — 037e3da818aa4404238fbdfd00bdd8c871991e00 | P383完了本文の検証追記。追加差分に3d SHAなし。 |
+| HQ P361 | 7382bd2e99fb449e2e45375067dfbf56d7f15c5d / P360 d7a40efc11a3e61d850acdf745a3d6301a172f5d / 02:48:04 | codex/returns/hq.md — 159be127897b95fa826ef5dc5cb5dbc67a96335c | 追加差分に3d SHAをref snapshotとして記載し、「未読・未検証」としている。parent/path/blobの照合や独立HQ検証ではない。 |
+
+後着HQ P361の記録も独立HQ検証を示さないため、P366独立HQ検証は未確認のまま維持する。公開Git上のSHA記録を業務原票・receipt/QAの独立証明へ読み替えていない。
+
+後着本文の読了後に再測定した値は、B16 3d10e4a12e149ba7aa73ef6b088b33df110ff7c3、Build d087a5024cd4e4d7c8d87ffc8cb6dbdec29683d0、HQ 7382bd2e99fb449e2e45375067dfbf56d7f15c5d、B1 4c2188e771efcdde282392261382da611263a0c5、B51代替 8eee01a4ef2e630182faaf01ff70b0472efc437e、Commercial 74fa66707ccf6864e7b82586b49d39055faeffbb、CORE fe188696be123cdbc9b82073c1ab392319f782d5、Clarify d07cf33023b5ab6ce59e307b4acc97acbb995cc8。再測定で追加前進はなかった。
+
+STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得は推測で補っていない。
+
+**やりのこしたことは？（巡回372相当）** P366独立HQ検証、P210/Clarify #4および番号差・時刻差・参照差の訂正原典、特別5件を含む35事業の原票・owner/claim・receipt/QA、既存job・Windows原票11群・CMD1020・Commercial tracker・B51通常laneの証跡取得と照合。
+
+### さらに後着したBuild P354
+
+直前の最終再測定後、BuildがP354へ前進したため別cutoffとしてfetchし実読した。Build P354 commit 63bbab16e50d99582eeb94603e77242b731f0cfa はP353 d087a5024cd4e4d7c8d87ffc8cb6dbdec29683d0 の子、Git時刻02:50:29 JST、path codex/returns/build.md のblob 36afff31f04999819bbebc428c7bb2da685ada4f。cutoff表にB16 P371相当SHA 3d10e4a12e149ba7aa73ef6b088b33df110ff7c3、parent 6f3fb36ed3f53780a7efaeca70e364c4de53a248、path codex/returns/businesses-16-50.md、blob 21e72baf938a94e79307e15d18c2caa7262c0f80 の完全tupleを記載し、Git実体と一致する。公開集約上の照合であり、業務原票・receipt/QAの独立証明ではない。
+
+Build P354読了後のgit ls-remote再測定では追加前進なし。最新値はB16 3d10e4a12e149ba7aa73ef6b088b33df110ff7c3、Build 63bbab16e50d99582eeb94603e77242b731f0cfa、HQ 7382bd2e99fb449e2e45375067dfbf56d7f15c5d、B1 4c2188e771efcdde282392261382da611263a0c5、B51代替 8eee01a4ef2e630182faaf01ff70b0472efc437e、Commercial 74fa66707ccf6864e7b82586b49d39055faeffbb、CORE fe188696be123cdbc9b82073c1ab392319f782d5、Clarify d07cf33023b5ab6ce59e307b4acc97acbb995cc8。
