@@ -6036,3 +6036,7 @@ push前再測定で後着したB51代替P374 `e5158499c5c0f874d315e24b5a4f4f2a77
 巡回345後着：読了後の再測定でB16 P363相当、商業P354、CORE P375を別cutoffとして実読。未解決項目と状態は据置き。詳細`../build.md`の巡回345節。
 巡回345後着cutoffにHQ P352も追加し、別時点の公開参照として記録。独立業務証拠ではない。詳細`../build.md` 巡回345節。
 巡回345後着にB1 P364も追加し、親・本文blobを照合した。cutoff分離。詳細`../build.md` 巡回345節。
+
+巡回346：Build P345報告SHAは開始先端と一致。HQ P352、B1/B16 P364、B51代替P409、商業P355、CORE P375を開始cutoffで照合し、読了後のCORE P376を別cutoffで追記。P210・Clarify #4未解決、独立業務証跡なし、STOP/HOLD50維持。詳細`../build.md`。
+
+巡回346後着追記：CORE P376の後にHQ P353も別cutoffで実読（親P352、`codex/returns/hq.md` blob `4c6a49a2c0142edf28092327a793c54add8f71b6`）。以後の再測定で追加前進なし。

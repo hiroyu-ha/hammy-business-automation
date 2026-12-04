@@ -1764,3 +1764,7 @@ Build P326報告SHAと開始時先端は一致。HQ P334、B1 P349、B16 P345、
 巡回345後着cutoff（B16 P363相当、商業P354、CORE P375）も本文・親/path/blobを照合。独立原票・receipt/QAの取得には至らず、判定据置き。詳細`../build.md`の巡回345節。
 巡回345後着HQ P352を別cutoffで実読。公開参照のみで業務原票/receipt/QA未取得。詳細`../build.md` 巡回345節。
 巡回345後着B1 P364を別cutoffで照合。公開文書参照に限られ、独立業務証跡なし。詳細`../build.md` 巡回345節。
+
+巡回346：開始cutoffの各lane本文・parent/path/blobを照合し、後着CORE P376を分離。B51代替を通常laneの返却とは扱わず、P210・Clarify #4と各原票/owner/receipt等は未解決・未取得のまま。STOP/HOLD50、判定/PASS据置き。詳細`../build.md`。
+
+巡回346後着：CORE P376の後にHQ P353も別cutoffで本文/parent/blob照合。独立証跡には数えず、未解決項目・判定は据置き。

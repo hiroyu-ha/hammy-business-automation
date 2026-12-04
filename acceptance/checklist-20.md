@@ -368,3 +368,7 @@ HQ P334、B1 P349、B16 P345、B51代替P392相当、商業P341、CORE P360を�
 巡回345後着cutoff：B16 P363相当・商業P354・CORE P375を分離して本文・親/path/blob照合。独立業務証跡未取得、判定/PASS変更なし。詳細`../codex/returns/build.md`の巡回345節。
 巡回345後着HQ P352もcutoff分離して本文・親/path/blob照合。独立証跡・判定変更なし。詳細`../codex/returns/build.md` 巡回345節。
 巡回345後着cutoffにB1 P364を追加し、parent/path/blobを照合。独立証跡なし、判定据置き。詳細`../codex/returns/build.md` 巡回345節。
+
+巡回346照合：Build P345開始先端一致、各開始cutoffと後着CORE P376の本文・parent/blobを区別して確認。新しい独立業務証跡なし。P210・Clarify #4未解決、STOP/HOLD50維持、判定/PASS変更なし。詳細`../codex/returns/build.md` 巡回346節。
+
+巡回346後着cutoffにHQ P353（親P352、blob `4c6a49a2c0142edf28092327a793c54add8f71b6`）を追加。CORE P376後の別cutoffとして確認し、判定/PASS変更なし。
