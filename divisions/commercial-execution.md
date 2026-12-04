@@ -3287,3 +3287,21 @@ P324の完全tupleはHQ P313、Build P307、B1 P330、B16 P326で確認。B51代
 公式最新照合日は未取得。正規tracker・custodian/ACL・assignment/claim・date field/latest audit原票も未取得。P210 cutoff表不一致・Clarify項目4は未解決。B51通常lane、Windows原票11群/CMD1020、既存job証跡も未取得。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回325）** tracker等の原票と本部照合、P210/Clarify #4訂正根拠、B51通常lane業務証跡、Windows/CMD1020・既存job証跡の取得。公式最新照合日は未取得。P324 tupleのB51代替・CORE後続cutoff確認。
+
+## 巡回326 — 後続cutoffと継続未取得事項
+
+巡回325報告SHA `0bdc9a80997041bb72f19cfa6916dcb67ab002dd` は開始時の自部門ls-remote先端と一致。P325 parentはP324 `c06efe5b62df481b9d14d709498314298848dc75`。P325 execution/handoff/division blobは `89df7e58dc26d2944c23615bdbab3c8948077a1f` / `75ad6605e3433db7eed53789fcedc07d5ae191bf` / `c93c666c7da4b2c63ad4b474545c61601966cf57`。
+
+現行cutoffの公開文書ではP325完全tupleをBuild P308で確認し、B16 P327の累積本文にも過去のtuple行がある。HQ P314・B1 P331・B51代替P366・CORE P339では完全tuple未確認。cutoff別のcommit・parent・path/blobと確認範囲はexecution返却に記録した。未記載は当該cutoff文書の範囲に限る。B51代替laneは通常laneの正規ref・業務状態を示さない。
+
+正規tracker/custodian/ACL・assignment/claim・公式照合date field/latest audit原票は未取得。**公式最新照合日は未取得のまま。**P210 cutoff表不一致とClarify項目4は未解決。B51通常laneの業務原票・担当・receipt/QA、Windows原票11群/CMD1020、既存jobの監査・receipt・宛先照合・7日安定記録も未取得。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回326）** tracker等の原票と本部照合、P210/Clarify #4の権威根拠、B51通常laneの正規ref・業務証跡、Windows/CMD1020、既存job証跡の取得。公式最新照合日は未取得。未確認cutoffのP325参照確認を継続する。
+
+### 作業中後着分
+
+後着HQ P315 (`6ef5f8f27acf64f1725d652a4628f97dbf665058`, parent P314 `ad9160f7d83b49b8e37e8427fd9bf8e86bb964f4`, `codex/returns/hq.md` blob `0b0bf212be1619a52b91450e780979693e3c6040`) とB1 P332 (`189f2214ac5b6f53a6168970c54ee5f77871d5e8`, parent P331 `38c7f7dbcbaa6635df4e10351107dced3213f209`, `codex/returns/businesses-1-15.md` blob `5f1a1884a32e7d394ad604708240ea8255d18c40`) ではCommercial P325完全tupleを確認。B51代替P368 (`719f2298f024fd348d22d9606eebb7d575d4bee4`, parent P367 `72e20d73e00ce81ed258d42cd910595ccfc05c03`, `codex/returns/businesses-51-100-alt.md` blob `a5914b1b3fef1008f3b5a66515385556123be76c`) には完全tupleなし。Build P308の完全tuple、B16 P327累積本文の既存記録は前節のcutoff結果のまま。文書cutoffの差を業務証跡や通常B51の証拠に読み替えない。
+
+公式最新照合日は未取得。P210 cutoff表不一致・Clarify項目4は未解決。tracker等の原票、B51通常lane業務証跡、Windows/CMD1020、既存job証跡も未取得。
+
+後着CORE P340 `591c513e5a4fea39f42c7fe4a540703b932c4fe4`（parent P339 `7ad9f00460662d058a208248d6943b00df12f317`、`codex/returns/core.md` blob `0ba8b316367345b7542cf8ea32d329afc8996eb2`）ではCommercial P325のowner-handoff blobのみpartial参照し、execution/divisionを含む完全tupleとP339 SHAは確認できない。当該文書cutoffの所見であり、他cutoffへ一般化しない。公式最新照合日は未取得、P210・Clarify #4は未解決。
