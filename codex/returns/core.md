@@ -10295,3 +10295,38 @@ CMD1020は`BLOCKED`を維持。適合attestation、issuer ACK、拒否execution�
 STOP・HOLD50維持。対外送信・応募・投稿・納品、判定変更、PASS格上げなし。P210 cutoff不一致とClarify項目4は未解決のまま扱い、未取得を推測で補っていない。
 
 **やりのこしたことは？（巡回341）** Windows原票11群とprivate manifest/receiptの受領・群別照合、独立受領数の確認、CMD1020のattestation・issuer ACK・拒否execution原票・receiver側確認、P210・P214・P283等の訂正原典、Clarify項目4の訂正commit/private ref一覧、P266/P267・owner/claim・CORE item 16/19の権威記録、既存7 jobのread-only証跡と7日安定記録、商業tracker一次原票、通常事業51–100 laneの正規ref・本文、P325の番号/parent説明差など既知参照差の訂正原典。
+
+## 巡回343 — 後着cutoffと未取得証跡の確認（2026-12-04）
+
+### 巡回342完了と開始先端の照合
+
+巡回342完了本文の新先端 `e1ce2aa99fd89bc2706733635d424375c5e823cf` は、開始時の `git ls-remote` で測定した `refs/heads/codex/core-return` と一致した。fetch後のCORE先端も一致。P342はP341 `28978bccb68b72ef64ce4d3362a2ff726083f7c0` の子。
+
+### 取得した公開返却cutoff
+
+fetchで確認した最新の返却本文を、各ブランチの別cutoffとして読んだ。commit時刻はGit metadataであり、画面上の完了時刻や業務証跡とは区別する。
+
+| レーン/cutoff | commit / parent | 実読path — blob | P342の記載範囲 |
+|---|---|---|---|
+| Build P311 | `55678bc53953f4b0415abeeed3c03f4ba350a066` / P310 `3fa967dbab5806890f4d1daa8c62d0955f18da83` | `codex/returns/build-out/patrol-311.md` — `2f68e50eedb983f26f9da63f80d382e262ab5f53` | P342のSHAは本文で確認できず。本文の記載はP340までのCORE cutoff。Windows/CMD1020証跡未取得、P210・Clarify #4未解決と記載。 |
+| HQ P317 | `d0d054991547a91e11fb8a1d54012b837deb5ef5` / P316 `971f173c952b7004f23c59168984f3e0fb33343e` | `codex/returns/hq.md` — `1a20b887de58dfe9d2a9fc9bbb1c1cca31864424` | P342 `e1ce2aa…` / parent P341 / core.md blob `e83ff2649ab3cc050316092e6787f98348bcdb6f` の完全tupleあり。Git文書の照合であり原票確認ではない。 |
+| 事業1–15 P334 | `e32cff4ceac6e66d5bb1cf509fc4958b688cbe26` / P333 `c9ec51a6f95cddc5400359fcf2a8840b694121e7` | `codex/returns/businesses-1-15.md` — `dfdad30dbbda7540ef8a5962efed6950712d1a9b` | P342のSHA/tupleは確認できず。P370代替laneの参照とP333のcutoff区別を記録。 |
+| 事業16–50 P330 | `4da98888fc94c059b37f3c076e3b6954b2b20001` / P329 `7616fe8f65149a14e81714002c7e72523d8f1a97` | `codex/returns/businesses-16-50.md` — `2f6ad9f71918a9c31d539f9ff6bfb258800c1621` | P342 `e1ce2aa…` / P341 parent / core.md blob `e83ff264…` のtupleあり。CORE本文内のP329完全tupleも確認した旨を記録。業務独立証明とは区別。 |
+| 事業51–100代替 P371 | `51f2bf9cc487e0e586439fd9ae73f07c8fe5353e` / P370 `7ad0f79277da1e1b3e51f8552613282387acb9e7` | `codex/returns/businesses-51-100-alt.md` — `b8afee73fc788d4bad1e1d78a0c38affb1783c83` | 本文はCORE P342を読んだ旨を記すが、完全SHA/tupleは確認できず。通常laneの独立ref・P300本文も未確認と記載。 |
+| 商業 P327 | `b27f52d36822904e992dfbbb141affedef830ea9` / P326 `465f5c2b431c0ba969aadda62b5bdfb0ffbd4db3` | execution `0e4835ac736ade4dbf956fb51f0bd6d629030eb2`; handoff `973ecbf7a652cb02ffb58b8c5729cd82af9f29be`; division `98d414e10476ce0e24c39af5a66cd019ae2bee31` | P327は前回確認cutoffから不変で、Git時刻18:01:52はP342より前。P342後着の確認対象とはしない。 |
+
+HQ P317とB16 P330にはP342の完全tupleがある。B51代替P371本文の「P342を実読」は本文上の記述だが、SHA付きtupleの有無とは分けた。Build P311・B1 P334ではP342参照を確認できず、Commercial P327はP342より前のcutoff。これらの未記載・先行cutoffを他の文書や非公開原票の不存在に一般化しない。全て公開Git文書の収載確認に限られる。
+
+本部提示の事業51–100元lane旧SHA `dce299512e2123d7c4f4984e27a35a41f6e1b505` と「巡回209再送からpush未完了」は、元laneの未確認情報として区別した。fetchで更新されていたbranch ref `codex/businesses-51-100-return` のP371は、変更pathが代替文書 `businesses-51-100-alt.md` のみである。P371本文も通常laneは独立ref未確認・返却未着としているため、元laneの完了・新先端としては扱わない。
+
+### Windows原票・未取得事項
+
+今回確認した公開文書からWindows原票11群またはprivate manifest/receiptの新規受領は確認できなかった。独立受領件数も測定していない。よって0/11や3/8を今回の実測値とはせず、群別受領数を推測しない。11群ごとの原本、hash、size、取得UTC、run/cycle、execution ID、snapshot/mapping照合は未了。
+
+CMD1020は`BLOCKED`維持。適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。P210 cutoff表不一致とClarify項目4は未解決のままで、訂正原典・訂正commit・private ref一覧は未取得。P214/P283等の訂正根拠、P266/P267の権威記録、owner/claim、CORE item 16/19の権威資料、商業tracker一次原票も未取得。
+
+既存7 jobのread-only履歴・receipt・設定監査・宛先側照合・独立重複照合・7日安定証跡は未確認。jobの照会・変更・実行はしていない。既存未送信キュー1件には触れず、閲覧・編集・送信・削除・再送をしていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品、判定変更、PASS格上げなし。P210とClarify項目4は未解決のまま。未取得は推測で補っていない。
+
+**やりのこしたことは？（巡回342）** Windows原票11群とprivate manifest/receiptの受領・群別照合および独立受領数の確認、CMD1020のattestation・issuer ACK・拒否execution原票・receiver側確認、P210・P214・P283等とClarify項目4の訂正原典・private refs、P266/P267・owner/claim・CORE item 16/19の権威記録、既存7 jobのread-only証跡・7日安定証跡、商業tracker一次原票、事業51–100元laneの独立ref・本文、P325等の既知参照差の権威訂正原典。
