@@ -12687,3 +12687,15 @@ P210 cutoff表不一致とClarify項目4は未解決。P210訂正原典、Clarif
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回386）** P210訂正原典、Clarify項目4/5/6、B04/B06・item08原票、訂正原典、Windows原票11群・CMD1020、B51通常lane、P291 CORE収載、既存7 job、CORE item 16/19、Commercial tracker、P383/P384/P385の後続cutoff収載確認が残る。
+
+## 巡回387 — 巡回386完了本文とGit実体の照合
+
+開始時の `git ls-remote --heads origin` で `codex/businesses-1-15-return` は `f6f28aeda59d889a184ac6dfaab96d4c1b4d3e02`。本部指示の巡回386報告SHAと一致し、fetch後HEADも同じだった。巡回386 commitのparentは `0910a0c746db80c7ae6e7f2dafbfe313fdc67ece`、subjectは `Record patrol 386 verification`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。`codex/returns/businesses-1-15.md` の当該commit時blobは `8c7b6e1d4720ec6d43c0ef548879633af9971249`。blob内の巡回386節を実読し、開始先端との一致、巡回385のparent/path/blob照合、未解決事項と作業境界を確認した。
+
+開始時の他レーン先端観測値：Build `21036f4d1177ccf0d6042a30e538f0588599153c`、HQ `211be120fe77bc45b0519b76fac16509bf37617b`、事業16–50 `501734486943e886e08d25a8437131b4299303e1`、事業51–100 `2bec29d8f8abc072d83f557109922c2f278358c8`、Commercial `843e4cc7c99d2a6b3cc9bb2a54da26c60df3977d`、CORE `a4920a0c33ab4cc6926a24324283bdfccf2993d7`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。他レーンは先端SHAのみ観測し、本文・path/blobの照合はしていない。P386の後続cutoff収載は未確認として区別する。
+
+P210 cutoff表不一致とClarify項目4は未解決のまま。P210訂正原典、Clarify項目4/5/6の証跡、B04/B06原票、item08 B01–B15一次原典、P214/P283/P305等の訂正原典、Windows原票11群・CMD1020（`BLOCKED`維持）、B51通常lane、P291 CORE収載、既存7 job、CORE item 16/19、Commercial tracker、P383/P384/P385/P386の後続cutoff収載は未取得または未確認。所在・持ち主・custodianは推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回387）** P210訂正原典、Clarify項目4/5/6、B04/B06・item08原票、訂正原典、Windows原票11群・CMD1020、B51通常lane、P291 CORE収載、既存7 job、CORE item 16/19、Commercial tracker、P383/P384/P385/P386の後続cutoff収載確認が残る。
