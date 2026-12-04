@@ -9105,3 +9105,37 @@ Build P274、HQ P281、B16 P294更新分、Commercial P296ではP293文書の収
 これらは前回からの未取得事項の継続であり、本巡回では新しい原票を取得していない。未着・未記載の範囲を超えて不存在とは断定せず、推測で補っていない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job・queue・model・settingsの変更なし。個人情報、認証情報、顧客の非公開情報は追記していない。
 
 **やりのこしたことは？（巡回294）** B04/B06の現owner/claimと注文から受領・QAまでの正規原票、item08 B01–B15の行別一次原典とlocator/確認日/receipt/custodian、Clarify項目4の訂正commit/private全ref inventory、項目5/6の全履歴・receipt・ACK・検索証跡、P210/P283等の訂正原典、Windows原票11群/CMD1020証跡（BLOCKED維持）、B51通常laneの現行refと原票、P291後のCORE収載確認が残る。
+
+## 巡回295 — P294の後着cutoff収載と未取得事項の継続照合
+
+### 開始時の自部門refと巡回294の照合
+
+開始時の`git ls-remote`で`codex/businesses-1-15-return`=`916a16033d08a3d2d79b9cdf6f4cb0e343d10d6f`を実測し、本部提示値と一致した。その値から関係refをfetchした。巡回294 commitはP293 `fa9bf8f07569efcfa24161856b25e99128b2fd5c`の子、subject `docs: record businesses 1-15 patrol 294 cutoff audit`、`codex/returns/businesses-1-15.md` blob `7f01cdc9e05a53bbfc7c0de44fa689027f1acb3b`である。P294差分は同ファイルへ35行追加・削除なし。author/committer identityは`LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### P294を対象にしたレーン別cutoff照合
+
+以下はcommit・親・本文path/blobとP294完全SHAまたはblob参照を各レーンの取得文書で照合した結果。文書への収載は業務原票・owner/claim・取引・受領・QA/受入の独立検証とは別である。
+
+| lane / cutoff | commit / parent | 実読path — blob | P294収載確認 |
+|---|---|---|---|
+| Build P274 | `44f5a3cc1e4512f07c75f73cb93e8e8517b1449d` / P273 `ec31696a520b0d789b2410d3ac88fd0aaa20e49b` | `codex/returns/build-out/patrol-274.md` — `7d197f06ea3900dd1b699908eeac22e0b701db78` | 現在取得できたBuild cutoff。P274はB16 P294等を扱うが、B1 P294のSHA `916a160…` またはblob `7f01cdc…`を含まない。本文はP294作成前のrefとして記録し、P294収載とはしない。 |
+| HQ P282 | `3b238bcc47a9de226202ed12d36e0c7a137a5dd8` / P281 `72d03478bac8898d27be6597acde15ee9ca357f0` | `codex/returns/hq.md` — `89fc155397e2833bae7a0f15989434291a5edc3e` | HQのP282後着記述にB1 P294の完全SHA・parent P293・path/blobを記載し、P294本文を実読した旨がある。後着の文書収載を確認。 |
+| B16 P295 | `9b5893cc3b3a0d3daa2ebf8635d083154a114fbb` / P294更新tip `cdb7b6a28f66e54fb5d2af1cbe81fd417cf78164` | `codex/returns/businesses-16-50.md` — `5eb1b5cec08eb067874999aff8eea9f6deec1cb2` | B16 P295本文にB1 P294の完全SHA・parent・path/blob行がある。P294の文書収載を確認。業務原票の独立確認ではない。 |
+| B51–100代替 P322 | `6eec2ec12138117bd80e8bc2d0073dfec2574c53` / P321 `83179bc1fbf2fae47d2a4e6c8d7a062a6bcaa4be` | `codex/returns/businesses-51-100-patrol322.md` — `df04fadac68aa3a2e275d342cf83ed261fdbc919` | P322本文にP294完全SHA/path/blobを確認できない。通常名元laneの代わりにはならない。 |
+| Commercial P297 | `e530391b3128ef132d4cf4419d4764027337512d` / P296 `af57463b7dc99b24d4312ac2b496430d85a16345` | `codex/returns/commercial-execution.md` — `1163bdf244c8edaaae363f3f5ef8aee337f0a817`; `codex/returns/commercial-owner-handoff.md` — `9abad26893af03c2139553835496e2330b68205b` | 両文書にP294の完全SHA・parentとexecution/owner-handoffの2 path/blobを確認。division文書blobは同じ参照行にないため部分的な文書収載。正規trackerや業務原票の検証ではない。 |
+| CORE P298 | `6ec4f76167607bd5606365773906e2ec668fdf7e` / P297 `c2cf5ff3694bcae948e5551938458ec138aee38d` | `codex/returns/core.md` — `768357db7264ceada4b9f5136e54f5616620922c` | P298本文はP297・P283訂正・Windows/CMD1020・P210等の状態を記録するが、P294完全SHA/path/blobを含まない。P294収載は未確認。 |
+
+この実測ではHQ P282、B16 P295、Commercial P297にP294の文書参照を確認した。Build P274はP294より前のcutoffで、P294を含まない。B51代替P322およびCORE P298では明示的なP294 SHA/path/blob収載を確認できない。B51は代替laneの記録であり、通常laneの現行ref・本文や事業原票の取得とは扱わない。文書に載っていないことからref全体での不存在を推定しない。
+
+### 継続未取得・未解消
+
+- B04/B06の現owner・claim、注文から提供・受領・QA/受入までを結ぶ正規取引原票は未取得。
+- item08 B01–B15の行別一次原典・正規locator・確認日・receipt・custodianは未取得。
+- Clarify項目4の訂正commit/private全ref inventory、項目5の既存7 job全履歴・配信receipt・宛先側照合、項目6の全ACK・全保存先検索完了証跡は未取得。
+- P210 cutoff不一致、P283 parent等の参照差を解く訂正原典は未取得・未解消。
+- Windows原票11群とmanifest/receipt、CMD1020 issuer・実行・receiver証跡は未取得。CMD1020 `BLOCKED`維持。
+- B51通常laneの現行ref・返却本文・業務原票、P291後のCORE cutoffでの収載確認は未完了。
+
+新たな業務原票は取得しておらず、未取得事項を推測で補っていない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job・queue・model・settingsの変更なし。個人情報、認証情報、顧客の非公開情報を追記していない。
+
+**やりのこしたことは？（巡回295）** B04/B06の取引原票と現owner/claim、item08 B01–B15の行別一次原典、Clarify項目4・項目5/6の証跡、P210/P283等の訂正原典、Windows原票11群/CMD1020証跡、B51通常laneの確認、P291後のCORE収載確認が残る。
