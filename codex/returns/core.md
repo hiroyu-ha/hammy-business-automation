@@ -11684,3 +11684,19 @@ P210 cutoff表不一致およびClarify項目4は未解決のまま。P210訂正
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job・queue・runner・モデル・設定への操作なし。既存の未送信キューは開かず、編集・送信・削除・上書きしていない。
 
 **やりのこしたことは？（巡回378）** Windows原票11群とprivate manifest/receiptの受領および群別hash/size/UTC/run/cycle/execution ID照合、CMD1020の原本または適合attestation・issuer ACK・拒否execution原票・receiver側確認、P210訂正原典、Clarify #4訂正commit/private ref一覧、P214/P283等の訂正根拠、P266/P267の権威時点、owner/claim記録、既存7 jobのread-only証跡と7日安定証跡、CORE item 16/19、商業tracker一次資料、B51通常laneの正規ref/本文/証跡、各レーンの参照差を説明する訂正原典の取得と照合が残る。
+
+## 巡回379 — 巡回378完了本文の照合
+
+### 報告SHAと開始時先端
+
+巡回378完了本文を実読した。P378の報告SHA `994787cf52c0c155cc6ce4427100121d245c2774` は、巡回379開始時の `git ls-remote` による `refs/heads/codex/core-return` と一致した。P378の親はP377 `62d505ca789396ad205111c4d1be65e799387d5a`、`codex/returns/core.md` のblobは `1bfd84d2ddc06e9c4211bd67861f108a058f8823`。P378のauthor・committerは `LPアトリエハマ <lpatorieham@gmail.com>` であり、設定identityと一致することを確認した。
+
+P378本文に記載された開始cutoffと後着cutoffの区別、公開返却のcommit/parent/path/blobの照合結果を読み直した。後着レーンを開始時点へ遡及せず、公開refの相互記載を独立の業務原票やprivate receiptの証拠として扱っていない。
+
+### Windows原票11群とCMD1020
+
+P378はWindows原票11群の新しいbytes、private manifest/receipt、独立受領記録を確認できなかったと記録している。受領総数と群別内訳は未確認であり、各群のhash・size・取得UTC・run/cycle・execution ID・snapshot/mapping照合も未了。原票・受領記録がないため受領数を補っていない。CMD1020は `BLOCKED` 維持で、適合attestation、issuer ACK、拒否execution原票、receiver側確認も未取得としている。P378本文・親・path/blobの確認では、これらを変更する証拠は見つからなかった。
+
+STOP・HOLD50維持。P210 cutoff表不一致とClarify項目4は未解決。判定変更・PASS格上げなし。対外送信なし。既存未送信キューには触れていない。
+
+**やりのこしたことは？（巡回379）** Windows原票11群とprivate manifest/receiptの受領・群別照合、CMD1020の根拠原本/適合attestation・issuer ACK・拒否execution原票・receiver側確認の取得、P210とClarify項目4の訂正原典、その他P214/P283等の参照差、owner/claim、既存7 jobのread-only証跡・7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡の取得・照合が残る。
