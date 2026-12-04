@@ -11669,8 +11669,47 @@ P366の独立HQ検証は未確認のまま。P366後続tupleを確認したB1 P3
 
 このため、後着Build P351でf923の完全tupleの公開集約参照は確認できたが、HQの独立検証は未確認のまま。B51代替・Commercial・COREの後着差分は完全tupleを追加確認していない。事業1–15 P368は開始cutoffでf923より前のcommitであり、後続検証ではない。P366の独立HQ検証も未確認。P210 cutoff表不一致とClarify項目4は未解決、未取得は推測で埋めない。
 
+
+### さらに後着したB1・B51 cutoff
+
+追加再測定でB1・B51代替もそれぞれ前進していたため、開始時および直前の後着表とは分けてfetchし、追加差分を実読した。
+
+| レーン / 後着cutoff | commit / parent / Git時刻(JST) | 実読path — blob | f923との照合 |
+|---|---|---|---|
+| B1 P369 | `13c57c67c350c74eb991fb9252c88f050f2dbd59` / P368 `00e078f9fc57bd14d539e1a79d69f76c64890f58` / 02:20:14 | `codex/returns/businesses-1-15.md` — `b22c00d61218338551cd70c8a9e528d7b6459086` | 本文にf923、parent `e1d9efba34d090d36690af3a266111f936007523`、path `codex/returns/businesses-16-50.md`、blob `8be43c3faf3956038686218bb7a8038c5c81f83f` の完全tupleを確認。公開返却間の参照であり業務原票・receipt/QAの独立証明ではない。 |
+| B51 P415（代替系列） | `afe6924b16e616d79343decb8a9bd396511109d9` / P414 `b137bfd98070f4ce7519241d65bdce8abe987cd4` / 02:26:16 | `codex/returns/businesses-51-100.md` — `2828828b23f92b708cb410af7369dd7bc0bbe857` | 差分はP414完了記録の検証。f923記載なし。代替系列でありB51通常レーンの独立証拠ではない。 |
+
+この追加cutoffにより、f923の完全tupleは後着Build P351とB1 P369の公開返却本文で確認できる。HQ P358はSHA-only snapshotで、独立HQ検証は未確認。B51 P415・Commercial P360・CORE P381の差分ではf923の完全tupleを確認できず、B51通常レーンの証跡も未確認。P366の独立HQ検証も未確認のまま。
+
+追加cutoff読了後の `git ls-remote` は、B16 `f923c830638cfe662005fa2c612fcce229238042`、Build `30adb50cb4e3476c4a31592d10ba03f48f53fa42`、HQ `2aeda19db591077fe1612667a6665f479d092297`、B1 `13c57c67c350c74eb991fb9252c88f050f2dbd59`、B51代替 `afe6924b16e616d79343decb8a9bd396511109d9`、Commercial `9d76903e2dc018709e7c2b3da26dfe15ff99cc13`、CORE `17c213583bc65b9f4bb616393702b106dacaa313`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。この測定後に追加前進はなかった。
+
+### さらに後着したHQ・Commercial・CORE cutoff
+
+上記再測定の後、HQ・Commercial・COREも前進していたため、最新refをfetchし追加差分を別cutoffとして実読した。
+
+| レーン / cutoff | commit / parent / Git時刻(JST) | 実読path — blob | f923の扱い |
+|---|---|---|---|
+| HQ P359記録 | `03a381106d2d475a0e0cce256ce1c130490ee3c1` / P358 `2aeda19db591077fe1612667a6665f479d092297` / 02:27:39 | `codex/returns/hq.md` — `38d1c248d285aa7ea21fe279c8a8c59213e0581f` | P358開始時snapshotのf923 SHAを再掲するのみ。parent/path/blobのtupleやf923独立検証はない。P366独立HQ検証も未確認。 |
+| Commercial P361記録 | `90d9795efbe657cd41ce48676af1ef476042ae5b` / P360 `9d76903e2dc018709e7c2b3da26dfe15ff99cc13` / 02:27:28 | execution `codex/returns/commercial-execution.md` — `9c56feaaa4e95e6426acf432b00beabb4bb1c10b`; owner-handoff — `759cb09cccbbb25fbaba40bdfbf473fd234c195a`; division `divisions/commercial-execution.md` — `079ef527ad91d964b4b53b6203baa6d78d0ad88c` | 追加差分にf923なし。累積する以前のSHA snapshotは完全tuple・独立検証ではない。 |
+| CORE P382記録 | `40ef11d75b7af283a7c42873cb1aed7d3be29005` / P381 `17c213583bc65b9f4bb616393702b106dacaa313` / 02:26:48 | `codex/returns/core.md` — `420ccf141f149ca16831e7004eb94236d498215c` | 追加差分にf923なし。 |
+
+この後着分でf923の完全tupleを新たに確認したのはなく、既確認のBuild P351・B1 P369の公開文書参照の範囲にとどまる。HQによる独立検証は依然未確認。Git上の公開参照は業務原票・receipt/QAの独立証明ではない。
+
+この追加読了後の `git ls-remote` 最終測定値は、B16 `4603f5e972a3aa8d4707c5d6b940e58de2f8a067`、Build `30adb50cb4e3476c4a31592d10ba03f48f53fa42`、HQ `03a381106d2d475a0e0cce256ce1c130490ee3c1`、B1 `13c57c67c350c74eb991fb9252c88f050f2dbd59`、B51代替 `afe6924b16e616d79343decb8a9bd396511109d9`、Commercial `90d9795efbe657cd41ce48676af1ef476042ae5b`、CORE `40ef11d75b7af283a7c42873cb1aed7d3be29005`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。再測定時点では追加前進なし。
+
 後着cutoff読了後の `git ls-remote` 再測定値は、B16 `f923c830638cfe662005fa2c612fcce229238042`、Build `30adb50cb4e3476c4a31592d10ba03f48f53fa42`、HQ `2aeda19db591077fe1612667a6665f479d092297`、B1 `00e078f9fc57bd14d539e1a79d69f76c64890f58`、B51代替 `b137bfd98070f4ce7519241d65bdce8abe987cd4`、Commercial `9d76903e2dc018709e7c2b3da26dfe15ff99cc13`、CORE `17c213583bc65b9f4bb616393702b106dacaa313`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。この最終測定では上記refからの追加前進はなかった。
+
+### Build P352・B1 P370の後着確認
+
+さらにBuildとB1が前進したので別cutoffとして読了した。いずれも前回B16報告commit `4603f5e972a3aa8d4707c5d6b940e58de2f8a067` の親・path・blob tupleを記載し、Git実体と一致する。
+
+| レーン / cutoff | commit / parent / Git時刻(JST) | 実読path — blob | 照合結果 |
+|---|---|---|---|
+| Build P352 | `46418f3c44b81d6fa1941c8dd254be21dca2b209` / P351 `30adb50cb4e3476c4a31592d10ba03f48f53fa42` / 02:30:08 | `codex/returns/build.md` — `77c14121871fa9a8482a11ccce2e8a19f8493990` | cutoff表にB16 P369相当 `4603f5e972a3aa8d4707c5d6b940e58de2f8a067`、parent `f923c830638cfe662005fa2c612fcce229238042`、path `codex/returns/businesses-16-50.md`、blob `e314f2f37096aef33b381f0cb1c9745c00337b1a` を記載。全tupleがGit実体と一致。 |
+| B1 P370 | `c208aa3224188f42602497309e1fc6efc5080536` / P369 `13c57c67c350c74eb991fb9252c88f050f2dbd59` / 02:28:59 | `codex/returns/businesses-1-15.md` — `630feb6b7545cf4dec46ed5aa8e48e203fe5bf77` | cutoff表に同じB16 SHA・parent・path・blob tupleを記載。Git実体と一致。公開返却間の照合であり業務原票・receipt/QAの独立証明ではない。 |
+
+したがって、前回報告SHA `4603…` は親commit `f923…` と返却path/blob `e314…` の組がGit実体で確認でき、後着Build P352・B1 P370の文書上でも完全tupleが追認された。これはGitの記録整合性の確認であり、前回UI完了時刻・番号差の根拠やP366の独立HQ検証を解決するものではない。
 
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job・queue・runner・モデル・設定は変更していない。
 
-**やりのこしたことは？（巡回369相当）** f923より後のHQ・Build検証cutoff、P366独立HQ検証、P210/Clarify #4/番号・参照差の訂正原典、特別5件を含む35事業の原票・owner/claim・receipt/QA、既存job・Windows原票11群・CMD1020・Commercial tracker・B51通常laneの証跡取得と照合が残る。
+**やりのこしたことは？（巡回369相当・後着反映）** f923はBuild P351・B1 P369の公開文書に完全tupleがあるが、独立した業務原票・receipt/QA証明は未取得。HQ P358/P359で独立検証は未確認。P366の独立HQ検証、P210/Clarify #4/番号・時刻・参照差の訂正原典、特別5件を含む35事業の原票・owner/claim・receipt/QA、既存job・Windows原票11群・CMD1020・Commercial tracker・B51通常laneの証跡取得と照合が残る。
