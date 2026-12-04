@@ -10448,7 +10448,7 @@ B04/B06原票、item08行別原典、Clarify項目4/5/6証跡、P210/P283/P305�
 | Build P302 | `d5ea61e8b35797e57a1736a907418c62ff0eaf6c` / P301 `55c04a4a7676d8dfc70257c81e1a05b2b625f629` / 16:42:08 | `codex/returns/build-out/patrol-302.md` — `f117628e15be94ce81c06a731a7ed3180a691fc4`; `FINAL-v2.md` — `e8034c39a5c925e239be7c984750012c9aed502a` | patrol本文にP325 1回、P324 2回、P323 1回。P322/P321なし。P325の文書tuple行あり。FINAL-v2はP325履歴を1回、P324完全SHAはなし。 |
 | 事業16–50 P322 | `860779b1dc56115cf0408ee51c06fd5c6017a704` / P321 `45fe394935f6b42ccf1d94fa50dac09b2b746f5a` / 16:43:16 | `codex/returns/businesses-16-50.md` — `03add27b421bcbea2becffedc3dd9056a7328cc8` | P325 SHAなし、P324 SHAを2回、P323を3回、P322を2回。P324の後着参照あり。 |
 | B51代替P360 | `50868d8a24369a320b5fba72bb89b13a7079306d` / parent `f5695108c28fff1bd8ef323bfd780de4be0b8ee4` / 16:39:21 | `codex/returns/businesses-51-100-alt.md` — `a4b2238dec650dee168511e8802c9c4b97a58303` | P324/P325 SHAなし。P360はP325より前のcutoffで、通常laneの確認ではない。 |
-| Commercial P321 | `7b9a7ecec6022cf4627550e752b7c7f5ca7768d5` / P320 `4fe8608d94cf13ce899ad9d3d98a868dc884e191` / 16:40:36 | `commercial-execution.md` — `4f6805a6687bde6d319a4e66f128f7b87101c3de`; `commercial-owner-handoff.md` — `f80ab23a96bc539941223780839755d25e0b95dc`; `divisions/commercial-execution.md` — `0926be9d204e3580562a01e1c690068470979148` | P325 SHAなし。P324 SHAはexecutionだけに1回、handoff/divisionは0回で部分参照。P321はP325より前。tracker/担当/公式照合日の原票は未取得。 |
+| Commercial P321 | `7b9a7ecec6022cf4627550e752b7c7f5ca7768d5` / P320 `4fe8608d94cf13ce899ad9d3d98a868dc884e191` / 16:40:36 | `commercial-execution.md` — `4f6805a6687bde6d319a4e66f128f7b87101c3de`; `codex/returns/commercial-owner-handoff.md` — `f80ab23a96bc539941223780839755d25e0b95dc`; `divisions/commercial-execution.md` — `0926be9d204e3580562a01e1c690068470979148` | P325 SHAなし。P324 SHAはexecutionだけに1回、handoff/divisionは0回で部分参照。P321はP325より前。tracker/担当/公式照合日の原票は未取得。 |
 | CORE P333 | `659f61a64b6139d59834cb4c4e55fd7a5fb388c2` / P332 `6263df46edd0237ed6d0eddc47706fcff0e6976a` / 16:39:25 | `codex/returns/core.md` — `2dfb8924decc1b65a03f0a749162fb810517a248` | P291/P321/P322/P323/P324/P325完全SHAなし。CORE収載は未確認。 |
 | Clarify固定ref | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / parent `ccc8589c4e5fc772719e2d57dea8f46864193343` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | ref/blob不変。項目4/5/6の訂正・全証跡は確認できず。 |
 
@@ -10465,3 +10465,44 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品、job/queue/runner
 ### やりのこしたことは？（巡回326）
 
 B04/B06原票、item08行別原典、Clarify項目4/5/6証跡、P210/P283/P305訂正原典、Windows原票11群・CMD1020、B51通常lane、P291のCORE収載、P316の元画面確認が残る。P325のHQ/Build以外の後続cutoff、P324のCommercial/B51/CORE後着収載確認も継続する。
+
+## 巡回327 — P326照合、後着cutoff、継続未取得
+
+### 前回完了と開始時先端
+
+巡回326完了本文の報告SHAは`9048b583a507ef98e6831294ebba051ea929c612`。作業開始時の`git ls-remote origin refs/heads/codex/businesses-1-15-return`も同SHAで一致した。fetch後の自部門HEADも一致し、P326のparentは`abbdfab0c91871f53ca22ede2929e1151a02bcdc`（P325）、`codex/returns/businesses-1-15.md`のP326時点blobは`9d2fa8fce73a9d6041a0ff384bfc0a1df3929cf7`。P326本文と前回の未解決事項を実読した。Git identityは`LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 各cutoffにおけるP326参照
+
+初回のls-remote/fetch結果と、作業中に前進を再測定してfetchした後着refを、別cutoffとして記録する。時刻はGit commit metadata（JST）であり、画面上の完了時刻や業務受領の証拠ではない。
+
+| lane / cutoff | commit / parent / commit時刻 | 実読path — blob | P326について確認した範囲 |
+|---|---|---|---|
+| HQ P309（初回） | `d81cf4f028a93e5901c205812abf50109fc27477` / P308 `bea1bdd6da64bf91dafbc8810e5754b7ac09cf46` / 16:46:20 | `codex/returns/hq.md` — `ff301af26bd6e4362b3a9899e03a046ce59aa4be` | P326 SHAなし。P326作成前のcutoff。 |
+| Build P303（初回） | `c11f22be70e9e427f464f6acbb390b8b7f9dd072` / P302 `d5ea61e8b35797e57a1736a907418c62ff0eaf6c` / 16:52:58 | `codex/returns/build-out/patrol-303.md` — `c7666f5e9187ff39bc4e10281fee5442502d306e`; `FINAL-v2.md` — `9e2be22ddd6209e842baac305e0b44fd9a0cb68a` | P326の1秒後のGit時刻だが両文書にP326 SHAなし。Build P303のP325記載をP326に読み替えない。 |
+| B16 P323（初回） | `5460aba05da783f935f0a51890b79ba85cd1fb5c` / P322 `860779b1dc56115cf0408ee51c06fd5c6017a704` / 16:53:26 | `codex/returns/businesses-16-50.md` — `4cd618198b1d501b55c132a5f09da832bf0e843d` | P326 SHAなし。 |
+| B51代替P362（初回） | `33f870c97f8e8283e7c05a2135113fbec928750a` / P361 `dfebd3db0972052cd1e9c1134cbf76ff2af4501d` / 16:57:14 | `codex/returns/businesses-51-100-alt.md` — `22477dd6d5d65fe663efc483caa8e2d1bdc2b04a` | P326 SHAなし。代替文書であり通常laneの現行ref・業務原票確認にはならない。 |
+| Commercial P321（初回） | `7b9a7ecec6022cf4627550e752b7c7f5ca7768d5` / P320 `4fe8608d94cf13ce899ad9d3d98a868dc884e191` / 16:40:36 | `codex/returns/commercial-execution.md` — `4f6805a6687bde6d319a4e66f128f7b87101c3de`; `codex/returns/commercial-owner-handoff.md` — `f80ab23a96bc539941223780839755d25e0b95dc`; `divisions/commercial-execution.md` — `0926be9d204e3580562a01e1c690068470979148` | 全てP326作成前のcutoff。 |
+| CORE P334（初回） | `c056c54f9afa06a8f7ffa7d2c1a4a08f3d37b862` / P333 `659f61a64b6139d59834cb4c4e55fd7a5fb388c2` / 16:52:15 | `codex/returns/core.md` — `3ac4df74e4a678ad183641434a9dad5d922511d3` | P326 SHAなし。P326作成前のcutoff。 |
+| Commercial P322（後着） | `ff6acebe1e5a3a0c3e1953e5c7ea4f2b36420d86` / P321 `7b9a7ecec6022cf4627550e752b7c7f5ca7768d5` / 16:58:03 | `codex/returns/commercial-execution.md` — `1ab7e7cca7855ecaf582cd2554e19b75f70309f8`; `codex/returns/commercial-owner-handoff.md` — `93dd0cb69c9d96e71fe0bde87265213440325c5e`; `divisions/commercial-execution.md` — `f1009f37d4eb2869f2bf76f1aaf1bbfe28b23561` | execution文書にP326のSHA・parent・path/blobの完全な文書参照あり（`commercial-execution.md`内のP326行）。残り2文書にP326 SHAなし。これはCommercial文書の収載確認で、tracker・取引原票・受領・QAの独立確認ではない。 |
+| CORE P335（後着） | `1bb00d18e47c99f1c7866076ff30e36f400dbf46` / P334 `c056c54f9afa06a8f7ffa7d2c1a4a08f3d37b862` / 16:58:33 | `codex/returns/core.md` — `d5c7282cc6e1039e6dc5936e2129349db9ea94a6` | P326 SHAは「今回fetchした公開返却の先端」一覧に1回記載。P326のparent/path/blobを結ぶ個別tuple行やCOREによる検証記録は確認できず、完全な収載確認とは扱わない。 |
+
+初回観測後の`ls-remote`でCommercialがP322、COREがP335へ前進したため、それぞれの実測refを明示的にfetchして後着本文も読んだ。Build P303・B16 P323・B51代替P362はP326 SHAの記載を確認できず、HQ P309・Commercial P321・CORE P334はP326より前のcutoffである。これらの未記載を後続cutoff全ての未収載とは一般化しない。P326の完全な文書tupleは今回読んだCommercial P322で確認したが、HQ検証・Build集約・CORE検証済みとは扱わない。
+
+### 前回から引き継ぐ未取得・未解決事項
+
+- B04/B06の現owner・claimと、注文から提供・受領・QA/受入までをつなぐ正規原票：未取得。
+- item08 B01–B15の行別一次原典、正式locator、確認日、receipt、実名custodian：未取得。
+- Clarify項目4の訂正commit・private ref全件inventory、項目5の既存7 job全履歴・receipt・宛先側照合、項目6の全ACK・全保存先検索完了証跡：未取得。Clarify項目4は未解決。
+- P210 cutoff表不一致、P283等の訂正原典、P305 SHA誤記の作成元訂正：未解決。P210不一致は未解決のまま維持。
+- Windows原票11群とprivate manifest/receipt、CMD1020のissuer ACK・execution・receiver証跡：未取得。CMD1020 `BLOCKED`維持。
+- 事業51–100通常laneの正規ref・本文・業務原票：未確認。代替laneから推測しない。
+- P291のCORE後着収載：CORE P335でも完全なP291参照を確認できず、未確認。
+- P316の画面完了時刻・Worked表示差：元画面の権威記録未取得で未解消。
+- P324 Worked表示については前回記録どおり、本部提示の画面再確認値3m17sと指示文中の2m28sを区別する。元画面は本環境で独立確認していない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品、job/queue/runner・モデル/設定変更、判定変更・PASS格上げなし。未取得を推測で補っていない。
+
+### やりのこしたことは？（巡回327）
+
+上記の未取得・未解決事項（B04/B06原票、item08行別原典、Clarify 4/5/6証跡、P210/P283/P305訂正原典、Windows原票11群・CMD1020、B51通常lane、P291のCORE収載、P316元画面確認）は継続。P326はCommercial P322で文書tupleを確認したが、HQ/Build/COREの完全な後続cutoff確認は未了。
