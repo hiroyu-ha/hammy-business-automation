@@ -8950,3 +8950,42 @@ P335到着後の再測定ではBuild P283、B1 P303、B16 P302、Commercial P303
 本検証は公開Gitの本文・commit/parent/path/blob・文書cutoffの照合に限定する。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job・queue・モデル・設定変更なし。未取得は推測で埋めていない。
 
 **やりのこしたことは？（巡回290）** P210訂正原典、Clarify項目4の矛盾訂正/private ref全件一覧、P266/P267権威記録、既知参照差の作成元証跡、各部門owner/claim・業務原票・receipt/QA、B51通常lane、商業tracker正本/custodian/公式照合日、Windows原票11群/CMD1020、7 job receipt/監査/宛先側独立重複照合/7日安定記録の取得・照合。Build P281/HQ P289の権威時点差とP335以降の後続cutoffを継続確認する。
+
+## 巡回291 — P290完了照合・最新Build/部門cutoff（2026-12-04 JST）
+
+### 巡回290の完了先端と本文
+
+開始時`git ls-remote --heads origin`で`codex/hq-return`=`3cae4a15e01c84ff9bbbab8ac37cbefe45c26fce`を実測し、巡回290の報告先端と完全一致した。commit parentは`474857b0d81b2b42353f297815f687ecf769e993`、subject `Record patrol 290 independent cutoff verification`。このcommit時点の`codex/returns/hq.md` blobは`58d2b9927d096eeb5ae494f8bf49e469443bdc12`。巡回290節と後着cutoff記録を実読し、前節の残件を継承した。
+
+### 開始時実測と本文・path/blob照合
+
+開始時に全関係refを`git ls-remote`で実測してからfetchした。以下は公開Git上のcommit/parent/path/blobおよび文書に記されたcutoffの照合であり、業務原票、private記録、画面上の完了、実行・受領・独立受入を証明しない。
+
+| lane / 開始時cutoff | commit / parent | 実読path — blob | 照合範囲 |
+|---|---|---|---|
+| 経営HQ P290 | `3cae4a15e01c84ff9bbbab8ac37cbefe45c26fce` / P289 `474857b0d81b2b42353f297815f687ecf769e993` | `codex/returns/hq.md` — `58d2b9927d096eeb5ae494f8bf49e469443bdc12` | 巡回290完了本文、Build P283・部門各cutoff、P335/CORE P309の別cutoff記録と未取得事項を実読。報告SHAと実測先端が一致。|
+| 構築 Build P284 | `bcb798d8004b0469411c62d52287f8acb44ef0a4` / P283 `4909a201ecbc6a3664c3db9f00f50cfbc2300522` | `codex/returns/build-out/patrol-284.md` — `6e9f0d394f5c3fa5201e5a55e3fcebfc2dfc6b12`; `codex/returns/build-out/FINAL-v2.md` — `fe557b5d57286a628d46ab8a1273808f05714a0c`; `codex/returns/build-out/checklist-proposal.md` — `d3db6539e26ac2283de46a1704c60252c322506b`; `codex/returns/build-out/jobs-dossier.md` — `810f335b6eeada36e70bd5ef7f507c176497ccd6`; `codex/sessions/registry.md` — `88a807a83593e8899bc10f73af16e78e46e20b24`; `operations/stability-ledger.md` — `93f2504b64f8ba51a239fb7bf6c104d0f1c2e2da` | P284本文と更新物を実読。Build P283完了照合、初期cutoff表、後着のP335・HQ P290・CORE P309を別々に記載している。参照のGit実物は一致する範囲を確認。 |
+| 事業1–15 P303 | `d5b9a0f5f7c9d5903b275532093741d77d8167d8` / P302 `2c591308b7e57a8c50e99418d64e6aad5cbbd8e5` | `codex/returns/businesses-1-15.md` — `b1df3dce5805c4a736f4276f7b17ea5784a85f9b` | P303追加節・参照・未取得記載を実読し、commit treeのpath/blobと一致。owner/claimや個別業務原票の照合ではない。 |
+| 事業16–50 P302 | `4d2c62fd0ca45b86db93fcdda50b8638c552f92d` / P301 `6856ff75f493fb55eb07349a0d02f2d91fbfaf38` | `codex/returns/businesses-16-50.md` — `3669cfe16ad13863c4d811f97d64500f97ccec9d` | P302差分・未解消参照差・未取得事項を実読し、blobと一致。B16 P276/Build P262等の作成元訂正原典は示されていない。 |
+| 事業51–100代替 P335（開始時） | `75a789e07cb8fe4ffa8b2e3c16412a828e80be13` / P334 `5ed79b84687031c26e78c269a07d7f7310513a6b` | `codex/returns/businesses-51-100-patrol335.md` — `352c99dba6f027298faa006a9c9a1820839f84dc` | P335最小要旨をBuild P284のcutoff表・後着記載と照合。P335は代替レーンであり、通常B51レーン・原票・集計明細の確認ではない。 |
+| 商業P303 | `7085cc552af3d0648557e804ac19252d0cc82cd7` / P302 `3ae281d5891d5d9d976156e4a8a8388b54962d06` | `codex/returns/commercial-execution.md` — `b10d9e455ffd949276971513282e64c0b09dade5`; `codex/returns/commercial-owner-handoff.md` — `34504e05e882fc826ead88060f5fd6177247b0f7`; `divisions/commercial-execution.md` — `b6f8b10e55419b1f6c195c439945c341fe802e6f` | 3文書を実読。trackerの正規所在、custodian/claim、公式照合日の業務原票は未取得のまま。 |
+| CORE P309 | `25e0c9b1e98e6ad1b8d2884f8e7d94581054846d` / P308 `51d2d93a9e3b1826dc210d3c938e7e354640737b` | `codex/returns/core.md` — `2ee555c551817a1489898ee42105ab1678ef3f73` | P309本文・親・blob、Build P283の初期表とFINAL-v2後着欄の区別を実読。P309は後着参照と未取得を記録。Windows 0/11・CMD1020 `BLOCKED`は返却内の状態記載で、原票の受領証拠ではない。 |
+| Clarify | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / parent `ccc8589c4e5fc772719e2d57dea8f46864193343` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | tip不変。項目4内の「未取得: なし」と同ファイルの未取得リストの整合を解く訂正commitおよびprivate ref全件一覧は確認できない。 |
+
+Build P284の開始表はHQ P289、B1 P303、B16 P302、B51代替P334、商業P303、CORE P308を対象にしており、同じP284記録中の後着P335・HQ P290・CORE P309は別cutoffとして読む。Build P284はP335のGit参照とその時点の返却群を記録するが、後から取得したP336を収載しているとは扱わない。CORE P309でもHQ P289がCORE P308より前cutoffである点と、P308をBuild P283 `FINAL-v2.md`の後着欄に記載した点が区別されている。これらは文書cutoffの検証であり業務上の実行・受領を立証しない。
+
+### 作業中の後着 — 事業51–100代替P336
+
+開始時`ls-remote`ではB51代替先端がP335 `75a789e07cb8fe4ffa8b2e3c16412a828e80be13`だった。後続再測定でP336 `70cb0f24701d29ba69d8156815a793a1d1edb056`へ進んでいたため、別cutoffとしてfetchし、`codex/returns/businesses-51-100-patrol336.md`（blob `7b8b286768b8b87998b53f607dd1125a0b5b0541`）を全文実読した。parentはP335 `75a789e07cb8fe4ffa8b2e3c16412a828e80be13`。P336はP335の識別子を照合し、HQ P290・CORE P309等にあるP334/P335文書参照を記録するが、業務原票・owner/claim・QA/受入・既報件数の集計根拠は未取得とする。P336は代替レーンの記録で、通常B51レーン確認とはならない。Build P284のP335までの表・追記にP336収載は見当たらず、P336をBuild収載済みとはしない。
+
+### 未解消・未取得
+
+- P210の訂正原典、Clarify項目4の矛盾訂正commitとprivate ref全件一覧、P266/P267を解く権威時点記録は未取得。
+- 既知parent/blob/番号/参照差の作成元証跡（B1 P283、B16 P276/Build P262、Build P275/CORE P299、Build P281/HQ P289、B16 P298混在等）は確認できず、訂正済みとは扱わない。
+- 部門別の現owner/claim、業務原票、receipt/QA、B51通常lane、商業tracker正規所在・custodian・公式照合日原票は未取得。
+- Windows原票11群とCMD1020 issuer ACK・実行・受領証跡、既存7 jobの全履歴・receipt・設定監査・宛先側独立重複照合・7日安定記録は未取得または未成立。CMD1020 `BLOCKED`を維持する。
+- Build P281/HQ P289の説明差を解く権威時点記録と、Build P281内初期表・後着節の作成元記録は未取得。P266/P267参照差も原典なしに確定しない。
+
+本追記は公開Git文書と参照の照合に限定する。STOP・HOLD50維持、対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。ジョブ・queue・モデル・設定変更なし。未取得を推測で補っていない。
+
+**やりのこしたことは？（巡回291）** P210訂正原典、Clarify項目4の矛盾訂正commit/private ref全件一覧、P266/P267の権威記録、既知参照差の作成元証跡、各部門owner/claim・業務原票・receipt/QA、B51通常lane、商業trackerの正規所在・custodian・公式照合日、Windows原票11群/CMD1020証跡、既存7 jobの履歴・receipt・監査・独立重複照合・7日安定記録、Build P281/HQ P289の権威時点差の確認が残る。Build P284の記録cutoffより後のB51代替P336は次回以降Build/HQへの収載cutoffを確認する。
