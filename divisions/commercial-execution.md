@@ -3070,3 +3070,12 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 - B51通常名laneの現行内容・業務原票・owner/claim・receipt/QAを確認する。
 - 新しい後続cutoffでP297/P298の3文書を完全なpath/blob一式で再照合する。
 - Windows原票11群/CMD1020、Clarify #4/private ref inventory、job履歴・receipt・監査・宛先照合・7日安定の原票を確認する。
+# 巡回305 — cutoff別照合更新
+
+巡回304完了本文を実読。報告先端 `5b310dde18fd4b69f7225fbdbbfeb6587dcf9dfb` は開始時の `git ls-remote` 実測と一致し、親はP303 `7085cc552af3d0648557e804ac19252d0cc82cd7`。
+
+実読した最新cutoff：HQ P291 `e2fa622083ca7a9646a368da6f1e70c82e0d4293`（`codex/returns/hq.md`, blob `2c98998e7e63f4574e4e36ef37ff4e5ad3315536`）；Build P284 `bcb798d8004b0469411c62d52287f8acb44ef0a4`（`patrol-284.md`, blob `6e9f0d394f5c3fa5201e5a55e3fcebfc2dfc6b12`; `FINAL-v2.md`, blob `fe557b5d57286a628d46ab8a1273808f05714a0c`）；事業1–15 P304 `5e673af4629db72be61ceaacad3681f00ddd9c33`（`businesses-1-15.md`, blob `3bc4970005702cf6d187006650c0620b2fa066cb`）；事業16–50 P303 `5f0561d55c5298602fc4facffb930be84791fc64`（`businesses-16-50.md`, blob `ef943455703d1f55d9eaf280edfb74ca28ae9ade`）；事業51–100代替P336 `70cb0f24701d29ba69d8156815a793a1d1edb056`（`businesses-51-100-patrol336.md`, blob `7b8b286768b8b87998b53f607dd1125a0b5b0541`）；CORE P309 `25e0c9b1e98e6ad1b8d2884f8e7d94581054846d`（`core.md`, blob `2ee555c551817a1489898ee42105ab1678ef3f73`）と後着CORE P310 `a766843895b0bae9964690b396012fcaf1b51f91`（同path, blob `baa76cc93115fe7fa83683a53f01bf5cdbfe03d9`）。各cutoffを分離して読んだ。B16 P303は開始時予測と異なり取得時には存在し、到着済みcutoffとして記録。
+
+結果：公式最新照合日は未取得。正規tracker/custodian/ACL・担当assignment/claim・公式照合日fieldと最新audit原票/本部照合も未取得。今回の新cutoffでP297/P298の完全な3文書参照は確認できず。文書参照は業務原票や受領/QAの証跡ではない。
+
+未解消：P210、P283 parent、Build P267/Commercial P286、B16 P276/Build P262の権威原典・訂正根拠。HQ P289とBuild P281のCORE P306記載差の権威時点記録。B51通常laneの現行業務原票・owner/claim・receipt/QA。Windows原票11群、CMD1020、Clarify項目4、既存job監査・receipt。STOP/HOLD50維持、外部送信等なし、判定変更・PASS格上げなし。

@@ -3746,3 +3746,12 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 - B51通常名laneの現行内容・業務原票・owner/claim・receipt/QAを確認する。
 - 新しい後続cutoffでP297/P298の3文書を完全なpath/blob一式で再照合する。
 - Windows原票11群/CMD1020、Clarify #4/private ref inventory、job履歴・receipt・監査・宛先照合・7日安定の原票を確認する。
+# 巡回305 — 受入cutoff・未取得項目の引継ぎ
+
+巡回304完了SHA `5b310dde18fd4b69f7225fbdbbfeb6587dcf9dfb` は巡回305開始時の `git ls-remote` と一致（親 `7085cc552af3d0648557e804ac19252d0cc82cd7`）。巡回304本文を実読して引き継いだ。
+
+今回の受入cutoff（path/blob）は以下。HQ P291 `e2fa622083ca7a9646a368da6f1e70c82e0d4293` / `codex/returns/hq.md` `2c98998e7e63f4574e4e36ef37ff4e5ad3315536`。Build P284 `bcb798d8004b0469411c62d52287f8acb44ef0a4` / `patrol-284.md` `6e9f0d394f5c3fa5201e5a55e3fcebfc2dfc6b12`、FINAL-v2 `fe557b5d57286a628d46ab8a1273808f05714a0c`。B1 P304 `5e673af4629db72be61ceaacad3681f00ddd9c33` / `businesses-1-15.md` `3bc4970005702cf6d187006650c0620b2fa066cb`。B16 P303 `5f0561d55c5298602fc4facffb930be84791fc64` / `businesses-16-50.md` `ef943455703d1f55d9eaf280edfb74ca28ae9ade`。B51代替P336 `70cb0f24701d29ba69d8156815a793a1d1edb056` / `businesses-51-100-patrol336.md` `7b8b286768b8b87998b53f607dd1125a0b5b0541`。CORE P309 `25e0c9b1e98e6ad1b8d2884f8e7d94581054846d` / `core.md` `2ee555c551817a1489898ee42105ab1678ef3f73`。CORE P310後着 `a766843895b0bae9964690b396012fcaf1b51f91` / `core.md` `baa76cc93115fe7fa83683a53f01bf5cdbfe03d9`。各refの親・節も実読し、cutoffを分離した。B16 P303は指示時点では実行中との見立てだったが、取得時点でrefが存在したので後着・実読として扱う。
+
+これらは部門返却文書の参照照合であり、原票受領・取引事実・担当割当・QA合格・公式照合日を証明しない。公式最新照合日は未取得。正規tracker/custodian/ACL、assignment/claim、公式date field/latest audit原票と本部照合は未取得。P297/P298は今回の新cutoffにおける完全な3文書参照を確認できていない。
+
+持ち越し：P210・P283 parent・Build P267/Commercial P286・B16 P276/Build P262の権威原典と訂正根拠、HQ P289対Build P281のCORE P306記載差の権威時点記録、B51通常laneの現行業務原票/owner/claim/receipt/QA、Windows原票11群・CMD1020・Clarify項目4・既存job監査/receipt。STOP/HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
