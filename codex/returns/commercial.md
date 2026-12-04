@@ -35,3 +35,13 @@
 公式最新照合日は未取得。P210 cutoff表の不一致とClarify項目4は未解決。未取得事項は推測で補っていない。STOP・HOLD50を維持し、対外送信・応募・投稿・納品、判定変更、PASS格上げはしていない。
 
 **やりのこしたことは？** 公式最新照合日、正規tracker/custodian/ACL・assignment/claim・audit原票の取得と本部照合。P210とClarify項目4の訂正原典。B51通常laneの現行証跡、Windows原票11群・CMD1020証跡、既存jobの監査・receipt・宛先照合・7日安定証跡。
+
+## 巡回379 — 巡回378完了記録の照合
+
+開始時の `git ls-remote` による `codex/commercial-return` 先端 `973f13a3951c53d8ed8d4c963324f3c0b673d5c4` は今回の指示が示す報告SHAと一致し、fetch後HEADも同じだった。commit `973f13a3951c53d8ed8d4c963324f3c0b673d5c4` の親は `812ce42fd4a7d769528956bde2cc708f0cd9ff53`、subjectは `Record patrol 378 verification`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathは `codex/returns/commercial.md`、blobは `b0a25728e0e7bd4ba7ef136d7826059273e53223`。巡回378節を実読し、commit・親・path/blobはGit実体と一致した。
+
+番号表記差：今回の指示は巡回379の前回完了として973…を示すが、対象commitのsubjectとcommercial.mdの節は巡回378として記録している。同commit本文は巡回378の完了記録として812…を照合している。この差は現指示の巡回番号と対象Git記録の巡回番号間の表記差として保持し、根拠なく付け替えていない。巡回377以前の番号・SHA差の既存記録も変更していない。
+
+公式最新照合日は未取得。P210 cutoff表の不一致とClarify項目4は未解決。未取得事項は推測で補っていない。STOP・HOLD50を維持し、対外送信・応募・投稿・納品、判定変更、PASS格上げはしていない。
+
+**やりのこしたことは？** 公式最新照合日、正規tracker/custodian/ACL・assignment/claim・audit原票の取得と本部照合。P210とClarify項目4の権威原典・訂正根拠。B51通常laneの現行証跡、Windows原票11群・CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡。
