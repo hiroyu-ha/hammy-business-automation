@@ -2347,3 +2347,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回361 read-only確認：対象cutoff本文に既存7 jobの履歴・配信receipt・設定監査・宛先側独立重複照合を完了できる新たな独立一次証跡は確認できず。job/設定変更なし、7日安定記録の加算なし。Windows原票11群未確認、CMD1020 BLOCKED維持。詳細は `codex/returns/build.md` 巡回361節。
 
 巡回362 read-only確認：今回の開始6cutoffと後着4cutoffに、既存7 jobの履歴・receipt・設定監査・宛先側独立重複照合を完了できる新たな独立一次証跡は確認できず。job/設定変更なし、7日安定記録の加算なし。Windows原票11群未確認、CMD1020 BLOCKED維持。詳細は `codex/returns/build.md` 巡回362節。
+
+巡回363 read-only確認：指定6後着cutoffの再照合、開始時B51代替P426相当、および後着HQ P370・B16 P381相当・商業P372・CORE P393本文に、既存7 jobの履歴・receipt・設定監査・宛先側独立重複照合の独立一次証跡なし。job/設定変更なし、7日安定記録の加算なし。Windows原票11群未確認、CMD1020 BLOCKED維持。詳細は `codex/returns/build.md` 巡回363節。

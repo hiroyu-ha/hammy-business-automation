@@ -895,3 +895,41 @@ P210 cutoff表不一致とClarify項目4は未解決。訂正原典・権威時�
 公開返却文書のcommit/parent/path/blob照合であり、独立した業務原票、owner/claim、receipt/QAの検証とは区別する。今回、部門の新規実体として追読できたものは開始cutoff6件と後着6件。通常B51レーンの独立ref/本文は未確認。P210 cutoff表不一致、Clarify項目4、既知の参照差を解く訂正原典は取得できず、いずれも未解決。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回362）** P210・参照差の訂正原典と権威時点記録、Clarify項目4の訂正commit/private ref inventory、各部門の現owner/claim・業務原票・receipt/QA、B51通常laneの正規ref/本文、Windows原票11群とCMD1020のissuer ACK・実行・受領証跡、既存7 jobの履歴/receipt/設定監査/宛先側独立重複照合および7日安定記録、Commercial trackerの正規所在・custodian・公式最新照合日が残る。
+
+## 巡回363 — 巡回362本文と指定後着6レーンの再照合
+
+### 前回完了と開始時ref
+
+巡回362完了本文を実読し、報告SHA `1f1396ae2171c0abdc4572455311ad9ee075c9dc` が開始時 `git ls-remote` の `codex/build-out` と一致することを確認した。Git実体はparent `f3ef36336d48d335b65273ce60f28e79ca679bc8`、Git時刻 `2026-12-05T05:08:09+09:00`、subject `Aggregate patrol 362 lane returns`。362の差分は7集約文書への追記で、完了本文と報告SHAの照合は一致。
+
+開始時の `ls-remote` では、Build `1f1396ae2171c0abdc4572455311ad9ee075c9dc`、HQ `c08162f61dad0a62f2d056ecd6740fbe2ecd79e4`、B1 `186694033c2518fa439b5f3868f48f20824e18aa`、B16 `22079d4754e1d15fa1f792b821382a844f6da6f6`、B51代替 `35c9cc72d20e77cdcc750146c3a70e80a44b6a3e`、商業 `7e86716273d90e5737bc9918921217153557b134`、CORE `93c5cc530d7026b88c33bc789c1909e33655d342` を測定した。指定されたHQ P369、B1 P380、B16 P380相当、B51代替P425相当、商業P371、CORE P392の6件は、Build P362内に開始cutoff後着として個別記録済み。今回それぞれのGit commit、親、path/blobとP362の収載記録を再照合した。これらはP362後の新着ではなく、P362時点の後着cutoffである。
+
+| 指定後着 | Git実体とP362記録の照合 | 状態 |
+|---|---|---|
+| HQ P369 `c08162f61dad0a62f2d056ecd6740fbe2ecd79e4` | parent `eefd2f48651d1a15e734b27b5eb7d0a7f02d754c`、`codex/returns/hq.md` blob `015e718c2160f40bfab0e0ff815a1eafa8180021` | P362の後着表と一致。 |
+| B1 P380 `186694033c2518fa439b5f3868f48f20824e18aa` | parent `cbfa9a623d64a959a5d4afa276d22d35dc6782d0`、`codex/returns/businesses-1-15.md` blob `0b0d5f753839508406f27f7a0552e42b3dcc2216` | P362の後着表と一致。 |
+| B16 P380相当 `22079d4754e1d15fa1f792b821382a844f6da6f6` | parent `0b58f717c23f2bb94b440d9a802ce95e144b2aa4`、`codex/returns/businesses-16-50.md` blob `dd65cd5bad80e04d077ef58f8a08112baac2645a` | P362の後着表と一致。P373/P374番号差は原典未取得。 |
+| B51代替P425相当 `1eebc6442f278e7373b4ae2cf306d8f06d002950` | parent `88fc7f759c5b908865153fe09a1467fe68a8c2b5`、`codex/returns/businesses-51-100.md` blob `40e2f4cb111c3208ecc0a2895fefa2432f641cc5` | P362の後着表と一致。代替系列で、通常laneの根拠ではない。 |
+| 商業P371 `7e86716273d90e5737bc9918921217153557b134` | parent `121bb9943a42be8647e69b511fccc9a1d2fb6d7a`、3文書blobはP362表記録と一致 | P362の後着表と一致。tracker正規情報・公式照合日は未取得。 |
+| CORE P392 `93c5cc530d7026b88c33bc789c1909e33655d342` | parent `f20efc441bc9fb76dc41fe9aac5d477ec4de1311`、`codex/returns/core.md` blob `c68976e025576536b8cd14811901b1ccfc7958c2` | P362の後着表と一致。Windows原票・CMD1020証跡は未取得、BLOCKED維持。 |
+
+### 今回開始時に確認した追加cutoff
+
+今回の開始時 `git ls-remote` でB51代替先端は `35c9cc72d20e77cdcc750146c3a70e80a44b6a3e` だった。これは指定P425相当とは別のP426相当で、parentはP425 `1eebc6442f278e7373b4ae2cf306d8f06d002950`、subject `Verify patrol 425 return in patrol 426`、Git時刻 `2026-12-05T05:17:14+09:00`、変更path `codex/returns/businesses-51-100.md`、blob `bb7e1b40bd3a3ed0f4236a1021c807fef43e74cc`。差分本文を実読し、P425報告SHA・parent・path/blobの照合記録を確認した。代替系列のみであり、通常laneの返却・独立業務原票とは扱わない。
+
+### 作業中に到着した追加cutoff
+
+再測定時にHQ、B16、商業、COREがさらに進んだためfetchし、各追加本文とGit tupleを照合した。
+
+| レーン/cutoff | commit — parent; Git時刻(JST); path — blob | 実読・照合結果 |
+|---|---|---|
+| HQ P370検証 | `9c9a37081ffa4ac23af8ee89c2154bcfbb2e50ec` — parent `c08162f61dad0a62f2d056ecd6740fbe2ecd79e4`; 05:20:38; `codex/returns/hq.md` — `cae7ed20ac9f83b28244333cd769e654bcb4587d` | P369完了本文と開始cutoffの公開ref群を照合する追記。一次原票・訂正原典は未取得。 |
+| B16–50 P381相当 | `f1f33ef7193616166132238ad15f362736479e29` — parent `22079d4754e1d15fa1f792b821382a844f6da6f6`; 05:20:18; `codex/returns/businesses-16-50.md` — `0ea794c827935bfad3ab7630ff4eb9ff742f1c2c` | P380相当本文の検証追記。Build P362とB1 P380にB16 P380相当の完全tupleあり、HQはSHA snapshotのみ。業務原票での独立確認ではない。 |
+| 商業P372 | `4e36e798527aadc33d60a3867aa2f83a00fd3216` — parent `7e86716273d90e5737bc9918921217153557b134`; 05:17:58; execution `codex/returns/commercial-execution.md` — `7bca0ba93dda7e1d0baabfa1374e4245590a9391`; handoff — `92a27a9a5a40d7470b04816aaf39a036baed7bd7`; division `divisions/commercial-execution.md` — `bc8410bf31f7469151dfd9ee2bfaeba9cfa9fe15` | P371記録の3文書照合追記。公式tracker原票・custodian・照合日は未取得。 |
+| CORE P393 | `3a130970f2abf390c456e91cd98fbf1165e52feb` — parent `93c5cc530d7026b88c33bc789c1909e33655d342`; 05:17:57; `codex/returns/core.md` — `f169f7806908b8a7310331fab6740052c005faca` | P392記録のGit照合追記。Windows原票11群の受領・群別照合は未了、CMD1020 BLOCKED維持。 |
+
+これらの追加cutoffも公開Git返却の照合であり、業務原票・owner/claim・receipt/QAの独立確認とは区別する。
+
+指定6件はP362で既に本文・Git tupleを確認したcutoffとして本巡回でも収載状況を照合し、開始時追加のP426相当と作業中後着4件を追記した。P210 cutoff表不一致とClarify項目4は未解決。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし。未取得事項は推測で補っていない。
+
+**やりのこしたことは？（巡回363）** P210と既知参照差の訂正原典、Clarify項目4の訂正commit/private ref inventory、現owner/claim・業務原票・receipt/QA、B51通常lane、Windows原票11群・CMD1020証跡（BLOCKED維持）、既存7 jobの履歴/receipt/監査/独立照合と7日安定記録、商業trackerの正規情報・公式照合日が残る。

@@ -6081,3 +6081,5 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回361：前回Build P360報告SHA `0d94c70756169e9acfbfebd5149f0b23064a39e2` は開始時先端と一致。HQ P366、B1 P377、B16 P377相当、B51代替P423相当、Commercial P369、CORE P390を照合。後着HQ P367・B1 P378・B16 P378相当に加え、HQ P368・B51代替P424相当・Commercial P370・CORE P391も別cutoffで照合。強化14非該当。P210/Clarify #4未解決、CMD1020 BLOCKED、判定据置き、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回361節。
 
 巡回362：前回Build P361報告SHA `f3ef36336d48d335b65273ce60f28e79ca679bc8` は開始時先端と一致。開始6レーンの本文/Git tupleを照合し、後着HQ P369・B1 P380・B51代替P425相当・B16 P380相当・商業P371・CORE P392を別cutoffで追記。B51通常lane未確認。P210/Clarify #4未解決、CMD1020 BLOCKED、判定/PASS据置き、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回362節。
+
+巡回363：前回Build P362報告SHA `1f1396ae2171c0abdc4572455311ad9ee075c9dc` は開始時先端と一致。指定6後着cutoffのP362収載を再照合し、開始時B51代替P426相当、後着HQ P370・B16 P381相当・商業P372・CORE P393も本文/Git tuple確認。P210/Clarify #4未解決、CMD1020 BLOCKED、判定/PASS据置き、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回363節。
