@@ -1606,3 +1606,7 @@ HQ P313、B1 P330、B16 P326、B51代替P365相当、商業P324、CORE P338をcu
 開始時先端照合後、HQ P315・B1 P331・B16 P327・B51代替P367・商業P325・CORE P339を実読し、fetch後着のB1 P332・B51代替P368・CORE P340を別cutoffで記録。P210 cutoffとClarify #4、既知参照差は未解決。B51通常lane・業務原票・owner/claim・receipt/QA・Windows/CMD1020・7 job監査/安定記録・商業tracker一次情報は未取得。判定変更・PASS格上げなし、STOP/HOLD50維持。詳細 `patrol-309.md`。
 
 巡回309中の後着cutoffとしてB16 P328、商業P326も本文・parent・blobを実読。B16 P328はBuild P308/HQ P315等の文書参照、商業P326はB16 P327の公開tupleを記録する。業務一次証跡による項目解消なし。P210/Clarify #4未解決、20項目判定・PASS据置き、STOP/HOLD50維持。詳細 `patrol-309.md`。
+
+## 巡回310
+
+開始cutoffはHQ P315、B1 P332、B16 P328、B51代替P368、商業P326、CORE P340。B1 P330参照SHA不一致は実測したが誤記元・訂正原典未取得。P210 cutoffとClarify #4は未解決。B51通常lane、業務証跡、Windows/CMD1020、7 job監査・7日安定、商業tracker一次資料も未取得。既存判定変更・PASS格上げなし。STOP/HOLD50維持。詳細 `patrol-310.md`。
