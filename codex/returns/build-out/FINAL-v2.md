@@ -5611,3 +5611,13 @@ Checklist proposalはfeat本体7c5bc3676093a65d7c60865734f8ca683a3f5dc5 / checkl
 作業中の再測定で前進を確認し、開始cutoffと分けて実読した。B1 P296 `9e08d8ad9d0400a444e2844c70eaf0faec40cc27`（parent `384bf0a7a284dc842c41eb4f95bc18fa549d4d71`、`businesses-1-15.md` blob `5b6964f42e8653e08acff248005583958342acdc`）はP295のSHA/parent/blobと参照収載表を照合。CORE P300 `35b6509eb9ff56768663f3fc0d145e36314f6a6e`（parent `ac1446980f2b7403a9d6be814fe7615e38b70ecd`、`core.md` blob `d44f8b8afc302db6676f7469d000c52e20f5e148`）はP299のcutoff・未取得記録を再掲した文書更新で、新たな原票や独立証跡は含まない。B1 P296からもP295番号/SHA差を解く訂正原典は得られず、未解消。いずれも業務原票の検証・HQ検証済みとは扱わない。判定変更0、PASS格上げ0。
 
 未取得・未解消（P210/各blob・parent訂正原典、Clarify #4/private ref inventory、現owner/claimと業務原票、B51通常lane、Windows原票11群/CMD1020 issuer・実行・receiver証跡、7 jobの履歴/receipt/audit/独立重複照合、商業tracker正本・公式照合日、7日安定）は継続。CMD1020 BLOCKED、STOP/HOLD50維持。
+
+### 巡回277 — Build P276収載の後続cutoff確認
+
+前回Build P276 `cf80276c07f0ab0475ad023fa345697dc668a05b`の完了本文・先端を照合した。最新ref本文のcutoff別確認結果は[巡回277](patrol-277.md)。HQ P283はBuild P275を明示cutoffとしておりP276収載は未確認。B1 P296/B16 P296/Commercial P298/CORE P300はBuild P276 commitより前のcutoff。B51代替P325 `343f5bb4ca7e036d6f75f50b6929b9f2ed5dee6f`のみ、P324 commit/parent/path/blobがBuild P276に収載されたと報告し、Build P276実物と一致した。P325は代替laneの文書収載であり通常B51 laneや業務原票の検証ではない。
+
+P274記載のP295時刻整合異常、Build P275表とB16 P296指摘のP295番号/SHA差、P210 cutoffはいずれも訂正原典がなく未解消。Checklist判定変更0/PASS格上げ0。STOP/HOLD50、CMD1020 BLOCKED維持。詳細な残件は巡回277記録を参照。
+
+### 巡回277追加後着cutoff
+
+最終再測定で前進していたHQ P284 `92b3a597229a674ae0cd57ac966edea0b3c03bda`、B1 P297 `4f772477ffcbb01f3fd683de8bed671a246d2892`、B16 P297 `d7535ea61bc7ad95272ece829fe8a5bba0e72335`、CORE P301 `95e83580cde420ff5c84a63f6f0154b11d45da89`を別cutoffとして本文確認した。4文書ともBuild P276の参照または内容照合を含む。B51代替P325からはP324がBuild P276に収載されたとの記載をBuild実物で照合済み。HQ P283はBuild P275 cutoffだったため遡及更新しない。商業P298はBuild P276より前で、新しい商業cutoffは未確認。本文path/blobと範囲は[巡回277記録](patrol-277.md)。P274 P295時刻異常・P275/B16 P296番号/SHA差・P210 cutoffの訂正原典は今回も未取得、未解消。

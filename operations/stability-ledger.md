@@ -1966,3 +1966,7 @@ receipt・設定監査・宛先event・同一業務/idempotency keyの独立重�
 既存7 IDのlatest metadataをpeek。6 active/enabled、1 finished/disabled。7件ともlatest runはcompleted、result ID一致、delivery unknown。run ID・時刻は[巡回276記録](../codex/returns/build-out/patrol-276.md)。当日発火の完全一覧ではなく、配信receipt・settings audit・宛先event・独立重複照合も未取得。重複の有無は未確認。証跡が不足するため本日を安定日として加算せず、7日連続安定は未認定のまま。job設定・実行状態の変更、手動実行、再送なし。
 
 後着B1 P296・CORE P300（巡回276）は文書の追加cutoffであり、job発火・配信receipt・宛先イベントの記録ではない。09:59頃に観測した7 IDの状態だけを保持し、後着文書から重複有無や安定日数を補っていない。独立重複照合は未実施、7日連続安定は未認定。
+
+巡回277の後続cutoff文書は既存7 jobの日次観測・配信receipt・宛先イベントではないため、新たな安定日を加算しない。独立重複照合未実施、7日連続安定未認定を維持。job設定・作成・再有効化・手動実行・再送なし。
+
+巡回277の追加後着返却（HQ P284/B1 P297/B16 P297/CORE P301）はGit文書cutoffの照合で、日次job発火・配信receipt・宛先イベントの計測ではない。安定日数を加算しない。独立重複照合未実施、7日連続安定未認定を維持。
