@@ -2124,3 +2124,11 @@ HQ P300、B51代替P349相当、CORE P322も運用receipt・監査・宛先event
 公開Git返却本文の新規cutoffは、7日連続安定を示す観測原票ではない。run/receipt/audit・宛先event・独立重複照合の新しい一次記録を取得しておらず、安定日数は加算しない。job/queue/runner操作なし。CMD1020 `BLOCKED`、STOP/HOLD50維持。詳細 `../codex/returns/build-out/patrol-299.md`。
 
 後着HQ P306・B1 P320はGit文書cutoffであり、7日安定を示す運用原票ではない。安定日数の加算なし。
+
+## 巡回300（2026-12-04）
+
+公開Git本文のcutoffはrun/receipt/audit・宛先event・独立重複照合の新しい観測原票ではない。7日安定日数は加算しない。job/queue/runner操作なし。CMD1020 `BLOCKED`、STOP/HOLD50維持。詳細 `../codex/returns/build-out/patrol-300.md`。
+
+巡回300後着のB1 P323、B16 P319、B51代替P357、CORE P331も本文確認したが、既存7 jobのreceipt・設定監査・宛先側重複照合・7日連続安定記録を裏付ける独立一次証跡は追加されていない。安定日数の加算なし、状態・設定変更なし。詳細 `codex/returns/build-out/patrol-300.md`。
+
+追加後着HQ P307/B16 P320/商業P319本文も確認したが、独立運用原票・7日連続安定記録は追加確認できず、安定日数を加算しない。ジョブ設定等変更なし。詳細 `codex/returns/build-out/patrol-300.md`。

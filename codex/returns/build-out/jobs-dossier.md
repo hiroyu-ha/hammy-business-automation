@@ -2074,3 +2074,11 @@ HQ P303、B1 P317、B16 P314、B51代替P352、Commercial P315、CORE P325本文
 今回読んだHQ・部門のGit文書cutoffに、既存7 jobの全履歴、配信receipt、設定監査、宛先側独立重複照合を示す運用原票は追加されていない。7日安定記録は据置き。job/queue/runnerは操作していない。CMD1020 `BLOCKED`、STOP/HOLD50維持。詳細 `patrol-299.md`。
 
 後着HQ P306・B1 P320もGit文書cutoffとして読了。これらに7 jobの履歴・receipt・監査・独立重複照合を示す一次運用証跡の追加なし。安定記録は据置き、job操作なし。
+
+## 巡回300
+
+今回のHQ・部門Git文書cutoffに、既存7 jobの全履歴、配信receipt、設定監査、宛先側独立重複照合を示す新たな運用原票は確認できない。7日安定記録は据置き、job/queue/runner操作なし。CMD1020 `BLOCKED`、STOP/HOLD50維持。詳細 `patrol-300.md`。
+
+巡回300後着cutoffのB1 P323・B16 P319・B51代替P357・CORE P331を本文確認。Windows原票11群やCMD1020 issuer/execution/receiver証跡、既存7 jobの履歴・receipt・監査・独立重複照合・7日安定記録を示す独立一次証拠は追加確認できず、未取得のまま。CMD1020 `BLOCKED`維持、job/queue/runner変更なし。詳細 `patrol-300.md`。
+
+再測定後着のHQ P307/B16 P320/商業P319を本文確認したが、job履歴・receipt・監査・宛先側重複照合・7日安定記録の独立一次証拠なし。未取得維持、job/queue/runner変更なし。詳細 `patrol-300.md`。

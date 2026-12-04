@@ -5803,3 +5803,11 @@ P210・Clarify #4未解決。STOP/HOLD50維持、20項目のstatus据置き・PA
 巡回298報告SHA `f699d12e93134bd0ca4cfbbc4c9b7f0f0f07766a` は開始時Build先端と一致。HQ P305、B1 P319、B16 P316、B51代替P354、商業P317、CORE P327を開始cutoffとして実読し、作業中後着のB51代替P355、CORE P328、商業P318も別cutoffで記録した。B1 P316指定SHAはGit object不在で、実在P316はP317のparent。Build P296ではB16 P314 tuple未収載、Build P297で完全tuple収載を確認。P210・Clarify項目4未解決、判定/PASS据置き、STOP/HOLD50維持。詳細 `patrol-299.md`。
 
 後続再測定でHQ P306 `6b963d870aa8608438ffa8f047888f81277d1c18` と事業1–15 P320 `1ecf946caa325c23b191c463529e7481eb9b9de9` も本文を別cutoffで実読した。P320はP319の親子関係・参照を確認するが、P316画面時刻差は権威画面記録がなく未解消。詳細 `patrol-299.md`。
+
+## 巡回300集約
+
+巡回299報告SHA `d0897b9db270b31046c257a26fb842424ad5393f` は開始時build-out先端と一致。HQ P306、B1 P320、B16 P316/P317、B51代替P355、Commercial P318、CORE P328を実読。B16 P317は開始時Git tipだが、15:22頃のrunning表示を完了画面とは扱わず、別cutoffとして記録。P210/Clarify #4未解決、判定/PASS据置き、STOP/HOLD50維持。詳細 `patrol-300.md`。
+
+巡回300作業中の後着cutoffとして、B1 P323 `4710d243747255eeb26a0c18d0c52f9a9c521adc`、B16 P319 `5b064194ec4c59ab13e276574f28631b7e23e3ff`、B51代替P357 `7a71cf88392b5f67752cc032470e676d67e6fb84`、CORE P331 `c6ce95316ca41c0f62d67d8612eae62ff02d285c` の本文・parent・path/blobを確認し、開始cutoffと分離して記録した。タスク画面完了・業務受領の独立証明ではない。P210/Clarify #4、B51通常lane、Windows/CMD1020、7 job・7日安定記録、商業tracker証跡等は未解決。詳細 `patrol-300.md`。
+
+さらに再測定後着としてHQ P307 `b1e395a208ed860a4d4ed1f4d09270888cb2557b`、B16 P320 `b05a48eaf6d5b8354570a593bb326834254ad2de`、商業P319 `d11a6563ecc8178913bc504e3aba568417440bec`をfetch・実読し、別cutoffで追記。Git文書上の参照のみで、画面完了や業務原票/受領QAの独立証拠とは扱わない。詳細 `patrol-300.md`。

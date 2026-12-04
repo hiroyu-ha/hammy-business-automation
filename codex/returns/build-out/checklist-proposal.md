@@ -1534,3 +1534,11 @@ HQ P304、B1 P318、B16 P315、B51代替P353、商業P316、CORE P326の返却�
 HQ P305、B1 P319、B16 P316、B51代替P354/P355、商業P317/P318、CORE P327/P328のGit文書cutoffを別々に記録。B1 P316指定SHAはobject不在で、実在P316→P317→P318→P319の親子関係を確認したが誤記の出所は未解決。Build P296にB16 P314 tupleはなく、後続Build P297では一致する完全tupleを確認。20項目の判定は変更せず、PASS追加なし。P210・Clarify項目4は未解決、CMD1020 `BLOCKED`、STOP/HOLD50維持。詳細 `../returns/build-out/patrol-299.md`。
 
 巡回作業中の後着としてHQ P306と事業1–15 P320も別cutoffで本文確認。P320の記録はP316の画面完了時刻差を解決する権威画面証跡ではない。20項目の判定・PASSは据置き。詳細 `../returns/build-out/patrol-299.md`。
+
+## 巡回300
+
+HQ P306、B1 P320、B16 P316（完了確認済みcutoff）と開始時Git tip P317、B51代替P355、Commercial P318、CORE P328をcutoff別に記録。P317のGit本文は読了したが、画面上の完了状態は未確認。B1 P316指示SHAはobject不在。Build P296のB16 P314未収載と後続P297での完全tuple収載を維持。P210・Clarify #4は未解決。20項目判定変更なし、PASS追加なし、STOP/HOLD50維持。詳細 `../returns/build-out/patrol-300.md`。
+
+巡回300後着cutoff：B1 P323、B16 P319、B51代替P357、CORE P331のGit本文を個別実読。これは文書参照の確認に限られ、業務原票・owner/claim・receipt/QAの新規証明ではない。B51通常lane未確認、Windows原票11群/CMD1020証跡未取得（CMD1020 BLOCKED）、P210/Clarify #4未解決。チェック項目の判定変更・PASS格上げなし。詳細 `patrol-300.md`。
+
+追加後着cutoffも実読：HQ P307、B16 P320、商業P319。一次原票・owner/claim・receipt/QAの新証拠ではなく、P210/Clarify #4未解決。既存判定据置き・PASS格上げなし。詳細 `patrol-300.md`。
