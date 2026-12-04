@@ -11914,3 +11914,27 @@ P210 cutoff表不一致とClarify項目4は未解決のまま維持。P210訂正
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job・queue・runner・モデル・設定は変更していない。
 
 **やりのこしたことは？（巡回354）** P210訂正原典、Clarify #4の訂正commit/private ref全件一覧、P266/P267権威時点記録と既知参照差の作成元訂正証跡、各部門owner/claim・業務原票・receipt/QA、B51通常laneの独立ref/本文/業務証跡、商業tracker正規情報、Windows原票11群/CMD1020、既存7 jobの履歴・receipt・監査・独立重複照合・7日安定記録の取得と照合が残る。
+
+## 巡回355 — 巡回354完了本文の照合
+
+### 前回報告SHAと開始時先端
+
+巡回354の完了本文を実読し、報告SHA `ad07bb99d2164ed4ddf21300f8eee0b5c087a8f2` が巡回355開始時の `git ls-remote` による `refs/heads/codex/hq-return` と一致することを確認した。対象commitはparent `37feea513935ac948f7dc40553fb1f3d478ef533`、Git時刻 `2026-12-05T01:30:21+09:00`、subject `Record HQ patrol 354 verification`。そのcommitの `codex/returns/hq.md` はblob `13e11304306e65d0f9b2e620728dd84919c401a6`。作業identityを `LPアトリエハマ <lpatorieham@gmail.com>` に設定し、開始HEADのauthor/committerも同一であることを `git log` で確認した。
+
+### 巡回354記録のGit実体照合
+
+354本文の開始cutoff表にあるcommit・parent・path/blobをfetch済みGit objectと照合した。Build P346 `a7c8d414511f648c75f04aa9198a2b5275a32109` / parent P345 `3804dc6053acd010b3e34ae46abb04db44ad9f96` / `codex/returns/build.md` blob `118d6f94eaab531f0a0b3b351bfd06c3758fd53c`、事業1–15 P364 `77c39df19c5bd9b84c0d42dccd5a8744b5652ea4` / parent `67780441c887bce1f32840d53f348b074bfe0ad3` / blob `ced5dabc5a20aad101923b39a88326372b237ae0`、事業16–50 P364 `2fdf004f9f1a2aa720270716d0d49891bbb281e1` / parent `6574d047e6815a3402ea4adf676ad8e424e09d71` / blob `d5b0a94b34e9135aa278e594b7aeca0252530c3c` の記載はGit実体と一致した。
+
+同様に、B51代替P409相当 `d138d1a899345cdb71acc7bc4e99bccfd228567d` / parent `d1a31450a56bfda866abb9e504a8fd80835d2b2c` / blob `c18815ff29f54069715a6b5ef4e6d39781f06c62`、商業P355 `abee356e5bd014f65094ea223cf745a2a322e447` / parent `163f4d28f041610452dae2566bb69c6fbcade30e` / execution blob `22a0e7c077badbf271a382e69092d657eb94110d`・owner-handoff blob `8d36ce6f0639d2ab44a816a7a0d0a5e6c90feb8e`・division blob `f78519b77b7c168e4850eaa7f361340309b38e95`、CORE P376 `46fd5c93913ea6e79bdaec8243a88682cd1dca25` / parent `886f936914f1adf51dd10fb52389207895395bad` / blob `c5bcbb2ac8edb474225a86e39557a95cb8c20036` も本文の値と実体が一致した。Clarify固定ref `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` のparent `ccc8589c4e5fc772719e2d57dea8f46864193343` とpath `codex/returns/02-history-jobs-cmd1020.md` のblob `5fdb5184cf707299728e1dd0c491df254c274f7a` も一致した。
+
+354本文はB51代替P410 `e6166eb36cd27891120e32c3c273e4a5d0e2d870` を別cutoffとして記録している。実体はparent P409 `d138d1a899345cdb71acc7bc4e99bccfd228567d`、Git時刻 `2026-12-05T01:27:22+09:00`、`codex/returns/businesses-51-100.md` blob `a33c1db39c18eb2affed2fe0103a0aabfb86aca8` で、354本文のtupleと一致した。これは代替系列の自己点検であり、B51通常laneの独立証跡ではない。
+
+巡回355開始時の全ref再測定では、HQ `ad07bb99d2164ed4ddf21300f8eee0b5c087a8f2` は354報告と一致した。Build、B1、B16、商業、COREは354表より後の先端へ進んでおり、B51代替はP410、Clarify固定refは同一だった。これら開始時に観測した後続先端は354の開始cutoffへ遡及させず、この巡回では354本文に記されたtupleだけを完了照合の対象とした。
+
+### 未解決事項と境界
+
+Git上の公開commit・parent・path/blobの照合は成立したが、これらの公開記録は業務原票、部門owner/claim、receipt/QAの独立証跡を証明しない。P210 cutoff表不一致とClarify項目4は未解決のまま。P210訂正原典、Clarify #4訂正commit/private ref全件一覧、P266/P267権威時点記録、既知参照差の作成元証跡、各部門の現owner/claim・業務原票・receipt/QA、B51通常lane、商業trackerの正規所在・custodian・公式照合日の一次資料、Windows原票11群/CMD1020、既存7 jobの履歴・receipt・監査・宛先側独立重複照合・7日安定記録は引き続き未取得または未確認。所在・持ち主は根拠資料なしに推定していない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job・queue・runner・モデル・設定は変更していない。
+
+**やりのこしたことは？（巡回355）** P210訂正原典、Clarify #4訂正commit/private ref一覧、P266/P267の権威記録、既知参照差の訂正原典、部門別owner/claim・業務原票・receipt/QA、B51通常lane証跡、商業tracker一次資料、Windows原票11群/CMD1020証跡、既存7 jobの監査・receipt・独立重複照合・7日安定記録の取得・照合が残る。
