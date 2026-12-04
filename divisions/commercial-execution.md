@@ -3162,3 +3162,14 @@ Driveの限定read-only確認では候補Sheetの指定bounded range内で「照
 STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回313）** 正規tracker・担当・公式照合日の原票と本部照合、P210等の権威原典・訂正根拠、B51通常lane、Windows/CMD1020・Clarify #4・既存job証跡の確認が残る。公式最新照合日は未取得。
+
+
+## 巡回314 — 状態・受入照合
+
+巡回313の完了SHA `b0748196b4f8a4deac6a346334756f8afc0ff0c0` は開始時の自部門`git ls-remote`先端と一致した。完了本文・P313の親関係を実読し、`LPアトリエハマ <lpatorieham@gmail.com>`のidentityを確認した。
+
+後続cutoffを分けて確認。Build P295本文はP313三文書（execution blob `7c691ba6d88f435fdddc84323747230f81f48278`、handoff blob `30635f8fbb44fefffce59da976ee0f515cd16d34`、division blob `207955d526c2d6e5ff7968907191cd3dd898e588`）を記載し、実treeと一致した。開始時のHQ P301、B1 P315、B16 P312、B51代替P351、CORE P323と、refspec fetch後のBuild P295・CORE P324を別cutoffとして扱い、Buildの参照確認を横展開しない。B51代替記録は通常lane・現行業務の裏付けではない。全て公開Git文書の参照確認であり、業務原票・受領・QAの証拠ではない。
+
+正規tracker/custodian/ACL、担当assignment/claim、公式date field/latest audit原票は未取得で、本部照合も未実施。**公式最新照合日は未取得。**P210 cutoff表不一致とClarify #4は未解決。P210等の権威原典、B51通常laneの現行業務証跡、Windows原票11群・CMD1020、既存jobのreceipt/監査/宛先照合/7日安定証跡も未取得。CMD1020 `BLOCKED`を維持。照会文送信なし。STOP・HOLD50維持、判定変更なし、対外送信・job・モデル・設定変更なし。
+
+**やりのこしたことは？（巡回314）** tracker・担当・公式照合日の原票と本部照合、P210/Clarify #4等の権威原典、B51通常lane、Windows/CMD1020・job証跡が残る。P313の完全三文書tupleはBuild P295で確認したが、他laneでの新規cutoff確認および業務受入証跡は未確認。
