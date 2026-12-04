@@ -10074,8 +10074,9 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品、job/queue/runner
 | HQ P302 | `ea63436eaa4544181f68cbf50314b444112c2489` / P301 `1e8dae02098d3bad9817cfe5f62c4948edaf11b8` | `codex/returns/hq.md` — `18ea984864d5253ba48ec5cd4f91633402611535` | 本文のcutoff表にP315 SHA・parent・返却path/blobあり（完全SHA出現2回）。 |
 | 事業16–50 P313 | `bd1008233be0130f4d34c5971757c7eb824a5252` / P312 `e94ec026f7511640a3abeae6f7ded97135ee280d` | `codex/returns/businesses-16-50.md` — `76f218e3676f46709475625e6c4bc06fa34aa424` | 本文のcutoff表にP315 SHAあり（1回）。P314 SHAは別途2回。 |
 | Commercial P314 | `5b21f2cd0f61cf94d9d5f7ca509426d19b485beb` / P313 `b0748196b4f8a4deac6a346334756f8afc0ff0c0` | `codex/returns/commercial-execution.md` — `5a4bc20f009e99624f5b8e91ad002cc1b611a083` | 本文のcutoff表にP315 SHAあり（1回）。P314 commitの各更新文書も確認した。 |
+| 事業51–100代替P352（後着） | `8aed8c1e7e6297f8b31908b7dd06b364eac6b9e5` / P351 `5f94ba817d279776fd2da56a76a106a8265eb393` | `codex/returns/businesses-51-100-alt.md` — `eb381b65502d423b367d801c7a6bfe1dd1adbdee` | P315 SHA・P314 SHAとも本文内0件。更新対象は代替文書のみ。通常laneとは別。 |
 
-追加cutoffを合わせると、P315の完全SHA/path/blob参照はBuild P295、CORE P324、HQ P302、事業16–50 P313、Commercial P314に確認できる。Buildの`FINAL-v2.md`にはP315 SHAはなく、Build巡回本文のcutoff表に記録されている。事業51–100代替P351ではP315 SHAを確認できず、通常laneの証明にもならない。CORE P324にもP291完全SHAはなく、P291のCORE後着収載は引き続き未確認。これらは各Git文書の相互参照であり、業務原票・独立受入証跡の代替ではない。
+追加cutoffを合わせると、P315の完全SHA/path/blob参照はBuild P295、CORE P324、HQ P302、事業16–50 P313、Commercial P314に確認できる。Buildの`FINAL-v2.md`にはP315 SHAはなく、Build巡回本文のcutoff表に記録されている。事業51–100代替P351/P352ではP315 SHAを確認できず、通常laneの証明にもならない。CORE P324にもP291完全SHAはなく、P291のCORE後着収載は引き続き未確認。これらは各Git文書の相互参照であり、業務原票・独立受入証跡の代替ではない。
 
 事業51–100 branchのP351 commitもalt文書を更新したもので、通常名`codex/returns/businesses-51-100.md`はblob `88e54edfef2845a68937cdfed037e07e70a2d5c9`のまま、最終変更はP177相当commit `bac4b5cca6d33efffdbcc03af0de8137fe5dd42b`。P351の代替返却をB51通常laneの現行業務原票・owner/claim/受入に読み替えない。
 
@@ -10093,4 +10094,4 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品、job/queue/runner
 - P210/P283の訂正原典とP305 SHA誤記の作成元訂正。
 - Windows原票11群・CMD1020 issuer/execution/receiver証跡（`BLOCKED`維持）。
 - B51通常laneの現行ref・本文・業務原票・owner/claim・QA/受入。
-- P291のCORE後着収載確認。P315はBuild P295・CORE P324・HQ P302・事業16–50 P313・Commercial P314に文書参照を確認済み。事業51–100代替P351では未確認。
+- P291のCORE後着収載確認。P315はBuild P295・CORE P324・HQ P302・事業16–50 P313・Commercial P314に文書参照を確認済み。事業51–100代替P351/P352では未確認。
