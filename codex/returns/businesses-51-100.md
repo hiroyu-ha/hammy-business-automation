@@ -2609,3 +2609,23 @@ HQ P351・事業1–15 P363・事業16–50 P362・商業 P353・CORE P374のP40
 STOP・HOLD50維持。対外送信・元タスクへの送信なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。元タスク画面の `b3f0a892` の表示経緯は未確認。
 
 **やりのこしたことは？** 構築でのP407収載、通常レーンの独立ref・返却本文、未確認の収載・本部着信・残件数の根拠、5事業とitem08全50件の原票・所在・管理者・受入証跡、Windows原票11群・CMD1020・既存7ジョブの監査証跡、訂正原典・private ref一覧、商業tracker正本の所在・管理者・公式照合日の確認。
+
+## 巡回409相当 — 代替レーン検証
+
+開始時の `git ls-remote` 実測後にfetchした。自部門先端 `d1a31450a56bfda866abb9e504a8fd80835d2b2c` は実読した巡回408の完了報告SHAおよび終了時候補と一致。親P407は `b96c2275d97137c52fc9249efe776949ceecf725`、本文blobは `c922d88272a9a5ebf41db3ccfef60740c5baf09c`。指定identityを設定し、コミット前に `git log` でauthorとcommitterを確認した。
+
+| 開始cutoff | コミット / 親 | 実読パスとblob |
+|---|---|---|
+| HQ P352 | `3cb13d513a517c2106a5f6f211f93c62256c8ebe` / `146bd85f536da11a0b98afc63705425c309a22cd` | `codex/returns/hq.md` — `580c09f5ae28ba9528413f0c3aa7f9cb92c40f94` |
+| 構築 P345 | `3804dc6053acd010b3e34ae46abb04db44ad9f96` / `d69ebb9adec486eedad4a23fedcd4a877bf664ce` | `codex/returns/build.md` — `df40d03349bc76a593549f3339680bbf5d602070` |
+| 事業1–15 P364 | `77c39df19c5bd9b84c0d42dccd5a8744b5652ea4` / `67780441c887bce1f32840d53f348b074bfe0ad3` | `codex/returns/businesses-1-15.md` — `ced5dabc5a20aad101923b39a88326372b237ae0` |
+| 事業16–50 P363相当 | `6574d047e6815a3402ea4adf676ad8e424e09d71` / `2434ef2e910b7f24364bb37ce390b6f74558f4f9` | `codex/returns/businesses-16-50.md` — `bc63daa9cf1d5c345bd28d4fa09cad9dc1e91f55` |
+| 商業 P354 | `163f4d28f041610452dae2566bb69c6fbcade30e` / `a05e3ddda994f165a85b4f18cfb29801b14eaad8` | `codex/returns/commercial-execution.md` — `e28390b7117d040b9b29e4861809a91fd2834256`、`codex/returns/commercial-owner-handoff.md` — `1949d108086361a04ffeda135755f53d781295a7`、`divisions/commercial-execution.md` — `51d32a8e2c423a0cd4342941d306e47bda3885fc` |
+| CORE P375 | `886f936914f1adf51dd10fb52389207895395bad` / `22a6df5a8c031dd77a6848a186387482ae8d5855` | `codex/returns/core.md` — `2d8f7355d7fbd06ec6db3abe3b2ba67d5ad0ebd2` |
+| Clarify 固定ref | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / `ccc8589c4e5fc772719e2d57dea8f46864193343` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` |
+
+最新完了本文では、構築P345にP408の開始cutoff収載を確認し、HQ P352・事業1–15 P364・事業16–50 P363相当・商業P354・CORE P375にP408の後着参照を確認した。いずれもコミット・親・パス・blobは実物と一致。これらの返却は巡回409の開始時に取得済みで、読了後の再実測で対象refの前進はなかった。構築でのP407はP408の親として確認できた。P407本文そのものの独立収載と、構築P344・事業16–50 P362のGit時刻の順序差は引き続き未確認。
+
+STOP・HOLD50維持。対外送信・元タスクへの送信なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。元タスク画面での `b3f0a892` 表示経緯は未確認。
+
+**やりのこしたことは？** 構築でのP407本文収載、通常レーンの独立ref・本文、未確認の収載・本部着信・残件数の根拠、5事業とitem08全50件の原票・所在・管理者・受入証跡、Windows原票11群・CMD1020・既存7ジョブの監査証跡、時刻順序差を含む訂正原典・private ref一覧、商業tracker正本情報の確認。
