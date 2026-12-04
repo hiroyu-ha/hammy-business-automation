@@ -27,6 +27,8 @@ P344の開始cutoff表は、Build P335、B1 P356、B16 P354、B51代替P401、�
 
 開始cutoffの読了後、HQ refがP344からP345へ前進していたため、別cutoffとしてfetch・実読した。HQ P345 `7157c96625bf6a80653c16a865b05d3bcd59b718` / parent P344 `930ead1fa3175b9fe410c1794ee5ee12ce34018f` / Git commit時刻 `2026-12-04T23:39:24+09:00` / `codex/returns/hq.md` blob `1cf325998c59b8fcb43068464637f35cd5b61bb8`。P345は開始cutoff各レーンの公開tupleと既知のgapを再掲・照合する公開検証記録で、独立業務原票・owner/claim・receipt/QAを追加しない。P344とP345は別cutoffとして記録する。
 
+その後、事業16–50がP354からP355へ進んでいたため、別cutoffとしてfetch・実読した。B16 P355 `0e2813cbfed0fe55854138fb326a85d1ee433b93` / parent P354 `23e50a42e5f207eff37477ebb23e7be1b795f428` / Git commit時刻 `2026-12-04T23:40:25+09:00` / `codex/returns/businesses-16-50.md` blob `5b969e12d30fea756ea2bffc8d0bd9c127068c65`。P355本文はP354 tupleをBuild P335・HQ P344の公開文書上で確認したと記し、B16 P350/351番号差とP351 SHA文字列差、P210・Clarify #4などは未解決としている。独立業務原票・receipt/QAや権威訂正原典の追加取得は確認できない。
+
 ## 作業中の再測定
 
 各本文を確認後に `git ls-remote` を再測定し、前進したrefがあれば開始cutoffと分離してfetch・実読する。P210 cutoff表不一致とClarify項目4は未解決のまま維持し、未取得は推測で補わない。

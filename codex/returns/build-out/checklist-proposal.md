@@ -1749,3 +1749,5 @@ Build P326報告SHAと開始時先端は一致。HQ P334、B1 P349、B16 P345、
 巡回336開始cutoffの各公開返却本文・parent/blobを照合。P344のcross-lane tupleは公開記録で、業務原票・owner/claim・receipt/QAの独立証拠ではない。P210・Clarify #4・参照差の訂正原典、B51通常lane、Windows/CMD1020、7 job監査/独立重複照合/7日安定、商業tracker一次情報は未取得・未解決。判定/PASS据置き。詳細`patrol-336.md`。
 
 巡回336後着HQ P345は公開cutoff tuple/gapの再照合で、業務原票・owner/claim・receipt/QAの独立証拠を追加しない。未取得事項とSTOP/HOLD50・判定/PASS据置きを維持。詳細`patrol-336.md`。
+
+巡回336後着B16 P355はP354の公開cutoff参照を照合した記録。番号/SHA差の訂正原典、業務原票・owner/claim・receipt/QAは未取得。判定/PASS据置き。詳細`patrol-336.md`。

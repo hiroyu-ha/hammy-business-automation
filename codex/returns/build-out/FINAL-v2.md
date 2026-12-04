@@ -6021,3 +6021,5 @@ push前再測定で後着したB51代替P374 `e5158499c5c0f874d315e24b5a4f4f2a77
 巡回336開始時のcodex/build-out先端 `e39d5cb782578b8649ec26f56f206157586a36e1` は巡回335報告SHAと一致。開始cutoffのHQ P344 `930ead1fa3175b9fe410c1794ee5ee12ce34018f`、B1 P356 `62fe9746876dc1af0698933bc2b59553fcf3e9c3`、B16 P354 `23e50a42e5f207eff37477ebb23e7be1b795f428`、B51代替P401 `a39275fc04953c734b5365963f25d05010b8e6c4`、商業P349 `94b32b82826ad6e0378d97069609549a8630421c`、CORE P367 `8a62a58f0b575c1986b469769c8d26d598f21bd5`を実読・照合。P210・Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。詳細`patrol-336.md`。
 
 巡回336後着cutoff：HQ P345 `7157c96625bf6a80653c16a865b05d3bcd59b718`（parent P344、`hq.md` blob `1cf325998c59b8fcb43068464637f35cd5b61bb8`）を本文・parent・blob照合。公開検証記録と独立業務証跡を区別。詳細`patrol-336.md`。
+
+巡回336後着cutoff：事業16–50 P355 `0e2813cbfed0fe55854138fb326a85d1ee433b93`（parent P354、blob `5b969e12d30fea756ea2bffc8d0bd9c127068c65`）を実読。公開P354 tuple照合と未解決番号/SHA差を別記、業務原票とは区別。詳細`patrol-336.md`。

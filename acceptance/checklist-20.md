@@ -353,3 +353,5 @@ HQ P334、B1 P349、B16 P345、B51代替P392相当、商業P341、CORE P360を�
 巡回336開始cutoff：HQ P344・B1 P356・B16 P354・B51代替P401・商業P349・CORE P367を本文/parent/blob照合。P344公開表のtuple確認は一次業務証跡と区別。P210・Clarify #4・B16番号/SHA差と他の訂正原典、owner/claim・業務証跡、B51通常lane、Windows/CMD1020、7 job監査と7日安定、商業tracker一次情報は未取得または未解決。CMD1020 BLOCKED、STOP/HOLD50、判定/PASS変更なし。詳細`../returns/build-out/patrol-336.md`。
 
 巡回336後着HQ P345 `7157c96625bf6a80653c16a865b05d3bcd59b718`（parent P344、`hq.md` blob `1cf325998c59b8fcb43068464637f35cd5b61bb8`）を別cutoffで実読。P344開始cutoffの公開tuple/GAP再照合であり独立業務証跡ではない。詳細`../returns/build-out/patrol-336.md`。
+
+巡回336後着B16 P355 `0e2813cbfed0fe55854138fb326a85d1ee433b93`（parent P354、`businesses-16-50.md` blob `5b969e12d30fea756ea2bffc8d0bd9c127068c65`）を実読。P354のBuild/HQ公開tuple確認、番号/SHA差は未解決。業務原票・独立QAの追加なし。詳細`../returns/build-out/patrol-336.md`。
