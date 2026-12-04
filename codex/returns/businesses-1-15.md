@@ -10209,3 +10209,42 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品、job/queue/runner
 ### やりのこしたことは？（巡回319）
 
 上記の未取得・未解消項目を継続する。特に巡回316の完了時刻差は画面記録が未取得のため未解消、P291のCORE収載は未確認、P210 cutoff不一致とClarify項目4も未解決。
+
+## 巡回320 — P319後続cutoff・継続未解決事項の照合
+
+### 前回完了と開始先端
+
+巡回319の報告SHAは`894c2ecbdcdf3ec9dfb66801e65f68897e76620a`。開始時の`git ls-remote origin refs/heads/codex/businesses-1-15-return`も同SHAで一致した。fetch後のHEADは同SHA、parentはP318 `228374312f5b6cf7b62dde2338acfbebf4b11e46`、path `codex/returns/businesses-1-15.md`のblobは`65c2e87b29331b064027e92d461e428cc0f31662`。巡回319本文を実読した。Git identityは`LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### P319の後続cutoff参照
+
+開始時に実測・fetchした最新関係refの文書本文、parent、path/blobを照合した。完全SHAの記載は文書相互参照であり、業務原票・独立受領・QA証跡とは区別する。
+
+| lane / cutoff | commit / parent | 実読path — blob | P319 / P291の確認 |
+|---|---|---|---|
+| HQ P305 | `b0053527303b1645106036772d904ab038302c5e` / P304 `001e5b0f9ee87f645fe793a317675814f19bc7ba` | `codex/returns/hq.md` — `4fef6bf6a2ccc5cbe086691bcb0771bf58e9f7a2` | P319完全SHAを1回確認。行はP319 parent、返却path、blobを含む。P291は履歴参照5回。 |
+| Build P298 | `f699d12e93134bd0ca4cfbbc4c9b7f0f0f07766a` / P297 `1e58224bfe464f641b69c85209b7f269d529e2e0` | `codex/returns/build-out/patrol-298.md` — `7d2d48e2663fe2e76dce275aca01063643e3ceb2`; `codex/returns/build-out/FINAL-v2.md` — `8f05c4507a7ae93e75508c97ad5621048047c7b4` | patrol-298にP319 SHAなし。P317 SHAを2回、P291完全SHAなし。FINAL-v2にはP319/P317 SHAなし、P291履歴SHAが2回あるが、このpatrol cutoffのP291収載とは扱わない。 |
+| 事業16–50 P316 | `59c4c78e92eadc30b0c99f9d3c1010394c62b55f` / P315 `ba9ab3b57dadf4ff5b87c1ee9071c12aca9abf7a` | `codex/returns/businesses-16-50.md` — `bcb02542c4252ebfa9d2a41fc9ad7aad7287edd9` | P319 SHAなし。P317 SHAを2回、P291を2回確認。これは文書中の参照で、P319収載・独立受入を示さない。 |
+| Commercial P317 | `ee983e656783120c883bef61a0c52f6196438893` / P316 `72c033c9d853e8e44c434320533aae4daeaa82b1` | `codex/returns/commercial-execution.md` — `7609a7e8cfe23a34d9b1cbdbb4dca003abb8831c`; `codex/returns/commercial-owner-handoff.md` — `817becaf6ae83861c7742a173384028fedc328e1`; `divisions/commercial-execution.md` — `0c70c426ca11f6a919e0e53af33313c4b6bb2822` | P319 SHAを各文書で1回確認。execution文書の行はP319 SHA・blobを記載し、handoff/divisionにもP319 SHAの文書参照がある。これは文書収載の確認であり、正規tracker・担当者・claimや業務受入証跡の独立照合ではない。P291は各文書で履歴参照あり。 |
+| B51代替P354 | `4a7923f1cd67adb7e2c37540c418e8b055d64a37` / P353 `e41404fbf6533b6e7cbff28e2e9017bdc3dcfc71` | `codex/returns/businesses-51-100-alt.md` — `1a2e4cd884c83e7f2b1bb80f10bca3698521648a` | P319/P291完全SHAなし。通常laneの確認には使わない。 |
+| CORE P327 | `aec63cfd44518c7ce1185a673b7d39918952f2ae` / P326 `2c311ba78b8a589e6628b8815632af9ffbf882fe` | `codex/returns/core.md` — `04861db3a22759f7560ddbc23b8fb182ecb0f55f` | P319/P317/P291完全SHAなし。P291のCORE後着収載は未確認のまま。 |
+| Clarify固定ref | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / parent `ccc8589c4e5fc772719e2d57dea8f46864193343` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | 先端・blob不変。項目4訂正commit/private inventory、項目5/6証跡に新規確認なし。 |
+
+P319はHQ P305とCommercial P317の文書で参照を確認した。Build P298、B16 P316、CORE P327ではP319完全SHAがなく、B51代替P354にもない。HQ/Commercialの記載はGit文書の収載であり、原票・実作業の完了証明に読み替えない。P291はHQ・Commercial・B16文書に履歴参照がある一方、CORE P327に完全SHAがないため、CORE収載は未確認。
+
+### 引継ぎ未解決事項
+
+- B04/B06のowner・claim、取引から受領・QA/受入までをつなぐ正規原票。
+- item08 B01–B15の行別一次原典・locator・確認日・receipt・custodian。
+- Clarify項目4の訂正commitとprivate全ref inventory。項目5の既存7 job全履歴・receipt・宛先側照合。項目6の全ACKと全保存先検索証跡。
+- P210 cutoff不一致、P283等の参照差の訂正原典、およびP305 SHA誤記の作成元訂正。P210とClarify項目4は未解決。
+- Windows原票11群とCMD1020のissuer/execution/receiver証跡。CMD1020 `BLOCKED`維持。
+- B51通常laneの現行ref・業務原票・owner/claim確認。代替laneでは補わない。
+- P291のCORE後着収載。CORE P327でも未確認。
+- 巡回316の完了時刻・Worked表示差（14:34:49/8m12s と14:34:58/8m20s）。巡回319で確認したとおり元画面の権威記録は未取得で、Git commit時刻14:34:46 JSTだけでは解消できない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品、job/queue/runner・モデル/設定変更、判定変更・PASS格上げなし。未取得・未着は推測で補っていない。
+
+### やりのこしたことは？（巡回320）
+
+上記の未取得・未解消事項を継続する。P319のHQ/Commercial以外の後続cutoff収載、P291のCORE収載、巡回316の画面時刻差、B04/B06・item08・Clarify項目4/5/6・P210/P283/P305訂正・Windows/CMD1020・B51通常laneの原典確認が残る。
