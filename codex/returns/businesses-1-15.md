@@ -10356,3 +10356,38 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品、job/queue/runner
 ### やりのこしたことは？（巡回323）
 
 B04/B06原票、item08行別原典、Clarify項目4/5/6証跡、P210/P283/P305訂正原典、Windows原票11群・CMD1020、B51通常lane、P291のCORE収載、巡回316の元画面確認が残る。P321の後続HQ/Build/Commercial cutoff、P322の後続lane収載確認も残る。
+
+## 巡回324 — P321/P322後続cutoff・指定path表記の確認
+
+### 前回完了と開始先端
+
+巡回323の報告SHAは`4710d243747255eeb26a0c18d0c52f9a9c521adc`。開始時の`git ls-remote origin refs/heads/codex/businesses-1-15-return`は同SHAで一致した。fetch後HEADも一致、parentはP322 `1cd93212602138d88d45b24a0a5ebb093150d3d9`、返却path `codex/returns/businesses-1-15.md`のblobは`11322e4b24dda6513024f30c945983b18f5f618f`。巡回323本文と残件を実読した。Git identityは`LPアトリエハマ <lpatorieham@gmail.com>`。
+
+本指示にあるゼロ埋め名称`codex/businesses-01-15-return`と`codex/returns/businesses-01-15.md`は、開始時の`git ls-remote`およびfetch後の実在ref/pathには見当たらなかった。作業対象は、直近巡回で継続している実在branch `codex/businesses-1-15-return` と実在path `codex/returns/businesses-1-15.md` とした。ゼロ埋め名称のbranch/fileは作成していない。
+
+### P321/P322と後続cutoff
+
+開始時測定のHQ P307、Build P300、B16 P320、B51代替P357、Commercial P319、CORE P331をfetchし、各commit/parent、Git時刻、path/blobと本文内SHAを照合した。以下の時刻はcommit metadataであり画面完了時刻ではない。
+
+| lane / cutoff | commit / parent / Git時刻 (JST) | 実読path — blob | P321/P322/P323の参照状況 |
+|---|---|---|---|
+| HQ P307 | `b1e395a208ed860a4d4ed1f4d09270888cb2557b` / P306 `6b963d870aa8608438ffa8f047888f81277d1c18` / 16:14:30 | `codex/returns/hq.md` — `96ff423995432fa9a1b27e61e33f09ea06c628d9` | P322・P323のSHAを各1回確認し、P323 tuple/path/blob行あり。P321の完全SHAはなし。P291は5回の履歴参照。 |
+| Build P300 | `5d855cd4266ec801d3977bd005a90d9cb7a2a4d8` / P299 `d0897b9db270b31046c257a26fb842424ad5393f` / 16:15:55 | `codex/returns/build-out/patrol-300.md` — `fbb0191785f1e6b96848dec498f3a878f4c87b7f`; `FINAL-v2.md` — `220db4a56221fd2321cd793b5d65b120bc6b5005` | patrol-300にP322・P323各1回。P323はSHA/parent/path/blobの行あり。P321完全SHAはなし。FINAL-v2のP322言及は後着cutoff履歴で、patrol表の独立行と混同しない。 |
+| 事業16–50 P320 | `b05a48eaf6d5b8354570a593bb326834254ad2de` / P319 `5b064194ec4c59ab13e276574f28631b7e23e3ff` / 16:13:08 | `codex/returns/businesses-16-50.md` — `d3577f9fb4255cacb8c07d6748d538a6eee78b4c` | P321 SHAを3回、P322を1回確認。P322のpath/blob付き参照行あり。P323はなし。 |
+| B51代替P357 | `7a71cf88392b5f67752cc032470e676d67e6fb84` / P356 `1682d8d0a8d93b12c77895211a4ba6527bc05145` / 16:10:20 | `codex/returns/businesses-51-100-alt.md` — `415693b3e880d6a26bda3dafe53bad2a0cced261` | P321/P322/P323なし。P357はP321より前。代替laneは通常lane確認にならない。 |
+| Commercial P319 | `d11a6563ecc8178913bc504e3aba568417440bec` / P318 `ae277589323b8cc81f59850eb7bffb678a97f929` / 16:12:12 | `commercial-execution.md` — `af3b2ce80147ed5dfe7d5c1dc0cae63edfbd1465`; `commercial-owner-handoff.md` — `1162b78f563bbe3c064d77748fb1ed647462d639`; `divisions/commercial-execution.md` — `608772df61569ce50d4b95becc6a91de4a472c19` | executionにP321 SHAが1回あるがP322のparentとしての記載。P322 SHAはexecution/handoff各文書で参照あり、divisionではなし。P323 SHAは3文書それぞれにあり。これはP321単独の完全tupleではなく、P322の親参照・文書cutoffの記録。 |
+| CORE P331 | `c6ce95316ca41c0f62d67d8612eae62ff02d285c` / P330 `36f328c62e1696bfb9674b47a5889874cb0c762a` / 16:10:31 | `codex/returns/core.md` — `45f869f929410fa9db00b6e534ffacf9c365fef7` | P291/P319/P321/P322/P323の完全SHAなし。P291 CORE収載は未確認。 |
+
+P321の後続HQ・Build cutoffではP322/P323参照を確認したが、P321の完全SHAは各表にない。Commercial P319のP321 SHAはP322のparentとして現れ、P321単独のtuple収載を示さない。B16 P320にはP321とP322の参照があり、P323は未記載。CORE P331はP322後・P323前のcommit cutoffだがP291/P321/P322を確認できない。P291のCORE後着収載は引き続き未確認。文書参照を業務原票・受領・独立QA証跡に読み替えない。
+
+### 未解決事項の継続
+
+B04/B06のowner・claimと注文から受領・QA/受入までの原票、item08 B01–B15の行別一次原典・正規locator・確認日・receipt・custodian、Clarify項目4の訂正commit/private ref inventory、項目5の既存7 job全履歴・receipt・宛先照合、項目6の全ACK・全保存先検索完了証跡は未取得。P210 cutoff不一致、P283等の訂正原典、P305 SHA誤記の作成元訂正も未解決。P210とClarify項目4は未解決のまま保持する。
+
+Windows原票11群・CMD1020 issuer/execution/receiver証跡は未取得、CMD1020 `BLOCKED`維持。B51通常laneは未確認。P291 CORE後着収載はCORE P331でも未確認。巡回316の完了時刻/Worked表示差は元画面の権威記録がなく未解消。14:34:49 / Worked 8m12sと14:34:58 / Worked 8m20sのいずれもGit metadataから訂正できない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品、job/queue/runner・モデル/設定変更、判定変更・PASS格上げなし。未取得は推測で補っていない。
+
+### やりのこしたことは？（巡回324）
+
+B04/B06原票、item08行別原典、Clarify項目4/5/6証跡、P210/P283/P305訂正原典、Windows原票11群・CMD1020、B51通常lane、P291 CORE収載、巡回316の元画面確認が残る。P321の完全tupleについてHQ/Build/Commercialの後続文書確認、P322の各lane後続cutoff収載も継続する。
