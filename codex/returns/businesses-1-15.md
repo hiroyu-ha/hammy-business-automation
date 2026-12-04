@@ -9579,3 +9579,31 @@ Build P284の本文・`FINAL-v2.md`・checklist proposal・jobs dossier・regist
 | Build P284 / 自部門P303 | `bcb798d8004b0469411c62d52287f8acb44ef0a4` / P283 `4909a201ecbc6a3664c3db9f00f50cfbc2300522`; B1 `d5b9a0f5f7c9d5903b275532093741d77d8167d8` | `patrol-284.md` — `6e9f0d394f5c3fa5201e5a55e3fcebfc2dfc6b12`; `FINAL-v2.md` — `fe557b5d57286a628d46ab8a1273808f05714a0c`; B1 `codex/returns/businesses-1-15.md` — `b1df3dce5805c4a736f4276f7b17ea5784a85f9b` | 再測定時にBuild P284・B1 P303は前進なし。Build P284のP303、HQ P290、CORE P309は既記のcutoff欄で照合。後着HQ P291/CORE P310のBuild収載は、このBuild tipにはない。 |
 
 HQ P291・CORE P310の各commit/parent/path/blobは実treeと一致した。HQ P291でP303の文書参照を確認、CORE P310でもP303の参照はある一方、P291完全SHAはない。したがって、P303のHQ/CORE文書収載は後着cutoffで確認できたが、P291のCORE収載は未確認。Build P284のFINAL-v2にあるHQ P290・CORE P309の後着欄を、より後のHQ P291/CORE P310収載確認に読み替えない。業務原票の取得は今回もない。
+
+## 巡回305 — P304照合・HQ P291／Build P284／CORE P310 cutoff
+
+### 前回返却の照合
+
+開始時の`git ls-remote`で自部門先端は`5e673af4629db72be61ceaacad3681f00ddd9c33`。巡回304完了SHAと一致した。P304はP303 `d5b9a0f5f7c9d5903b275532093741d77d8167d8`の子で、author/committerは`LPアトリエハマ <lpatorieham@gmail.com>`、対象pathは`codex/returns/businesses-1-15.md`、blobは`3bc4970005702cf6d187006650c0620b2fa066cb`。P304の本文を実読し、先端・parent・path/blobと前回の未取得一覧を照合した。
+
+### 指定された最新cutoff
+
+開始時に各refを実測してfetchし、対象文書のcutoff記録と実treeのcommit/parent/path/blobを照合した。ここで確認したのは公開Git上の文書参照であり、業務原票・private system・実行・受領・独立QAの証明ではない。
+
+| lane / cutoff | commit / parent | 実読path — blob | 照合結果 |
+|---|---|---|---|
+| HQ P291 | `e2fa622083ca7a9646a368da6f1e70c82e0d4293` / P290 `3cae4a15e01c84ff9bbbab8ac37cbefe45c26fce` | `codex/returns/hq.md` — `2c98998e7e63f4574e4e36ef37ff4e5ad3315536` | P291本文を実読。P303の完全SHA・parent・path/blob参照は実treeと一致。P304参照は確認できず、このcutoffはP304作成前。 |
+| Build P284 | `bcb798d8004b0469411c62d52287f8acb44ef0a4` / P283 `4909a201ecbc6a3664c3db9f00f50cfbc2300522` | `codex/returns/build-out/patrol-284.md` — `6e9f0d394f5c3fa5201e5a55e3fcebfc2dfc6b12`; `codex/returns/build-out/FINAL-v2.md` — `fe557b5d57286a628d46ab8a1273808f05714a0c` | P284本文とFINAL-v2のcutoff記録を実読。P303は参照されるがP304は作成前のため未収載。Build P284の範囲をHQ P291より後の検証と扱わない。 |
+| CORE P310 | `a766843895b0bae9964690b396012fcaf1b51f91` / P309 `25e0c9b1e98e6ad1b8d2884f8e7d94581054846d` | `codex/returns/core.md` — `baa76cc93115fe7fa83683a53f01bf5cdbfe03d9` | P310本文を実読。累積文書でP303を参照するが、P291完全SHAは確認できず、P291のCORE後着収載は未確認。P304参照も確認できず、このcutoffはP304作成前。Windows/CMD1020記載は新原票ではない。 |
+
+### 事業16–50 P303の到着状態
+
+開始時の`git ls-remote`では`codex/businesses-16-50-return`が`5f0561d55c5298602fc4facffb930be84791fc64`を指し、対象path `codex/returns/businesses-16-50.md`のblobは`ef943455703d1f55d9eaf280edfb74ca28ae9ade`。commit subjectはP303を記録する内容だった。一方、本巡回指示では事業16–50 P303が実行中・未着と指定されている。Git refと指定された実行状態が一致しないため、commit/refの存在は記録するが、完了本文による完了照合がない限りP303を確定済みcutoffとしては扱わない。後続の確認でこの不一致を解消する。
+
+### 継続未取得・未解消
+
+P304で引き継いだ未取得事項は本巡回でも原典取得・解消を確認できなかった。B04/B06の現owner・claim、注文から受領・QAまでの取引原票、item08 B01–B15の行別一次原典・locator・確認日・receipt・custodian、Clarify項目4の訂正commit/private全ref inventoryと項目5/6の全履歴・receipt・ACK・検索完了証跡は未取得。P210/P283/Build P296/CORE P297等の記載差を解く訂正原典も未取得・未解消。Windows原票11群・CMD1020のissuer/execution/receiver証跡は未取得で、`BLOCKED`を維持する。B51通常laneも未確認。P291のCORE後着収載は未確認。
+
+今回の確認は公開Gitの返却本文・commit・parent・path/blob・cutoff参照に限る。業務原票の新規取得なし。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。未取得は推測で補っていない。
+
+**やりのこしたことは？（巡回305）** B04/B06のowner/claim・取引/受領/QA原票、item08 B01–B15の行別一次原典、Clarify項目4/5/6の証跡、P210/P283/Build P296/CORE P297等の訂正原典、Windows原票11群・CMD1020証跡（`BLOCKED`維持）、B51通常lane、P291のCORE後着収載確認が残る。事業16–50 P303はGit refが存在する一方で実行中との指示があり、完了状態の照合が残る。
