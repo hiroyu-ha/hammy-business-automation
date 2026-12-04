@@ -10539,3 +10539,36 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品、job/queue/runner
 ### やりのこしたことは？（巡回328）
 
 B04/B06原票、item08行別原典、Clarify項目4/5/6証跡、P210/P283/P305訂正原典、Windows原票11群・CMD1020、B51通常lane、P291のCORE収載、P316元画面確認は継続。P327はBuild P304で完全tupleを確認したが、HQ/Commercial/COREのP327後続cutoff確認とB16・B51代替の後続参照確認は未了。
+
+## 巡回329 — P328照合と後続cutoff確認
+
+### 前回完了と開始先端
+
+巡回328報告SHAは`2db35ccb26b9f5162210fee6fbdab14e1da08ed0`。作業開始時の`git ls-remote origin refs/heads/codex/businesses-1-15-return`も同SHAで一致した。fetch後のHEADも一致。P328のparentはP327 `941fe5a6a25f0e2d60c2c684a195da3f76c76e61`、`codex/returns/businesses-1-15.md`のblobは`271ce45afbf0f60ddbe1e9db94e4aafffea1eca9`。前回完了本文と未解決事項を実読した。Git identityは`LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### P328後続cutoffの照合
+
+作業時に実測した各レーン先端をfetchし、commit・parent・path/blobとP328の完全SHA参照を確認した。時刻はGit commit metadata（JST）で、画面完了時刻・業務受領証拠とは区別する。
+
+| lane / cutoff | commit / parent / commit時刻 | 実読path — blob | P328の確認結果 |
+|---|---|---|---|
+| HQ P311 | `ef266154f8c5e3412c020ff664ba5fc624c79fad` / P310 `264c57352bdf84df4ce50b341e409cb0936122e2` / 17:12:39 | `codex/returns/hq.md` — `e8a8474afb339d470fdd72df647b50f7fd10326e` | P328の完全SHA・parent P327・path/blob tupleあり。HQ文書上のcutoff参照確認で、業務原票・owner/claim・receipt/QAの独立検証ではない。 |
+| Build P305 | `dacccecedd73fbd6e145eb79b2e7a3d16ed2749a` / P304 `0fbac7478380f14590f9cc1f302c4139f3a8155e` / 17:12:45 | `codex/returns/build-out/patrol-305.md` — `9c2fe2b77081d9e82c856a4e94838c06c1d7c645`; `FINAL-v2.md` — `63043ddb2c3255cef07add4464abe463e7771735`; registry — `74cf25f2f079ded307ea690f523863045baf99aa` | patrol-305にP328の完全SHA・parent P327・path/blob tupleあり。FINAL-v2とregistryにもP328 SHA/blob参照あり。Build文書への収載確認で、業務原票の受領・検収の証明ではない。 |
+| B16 P324 | `61676b8ef8d8bd4e703889cb9820c09b11e9514c` / P323 `5460aba05da783f935f0a51890b79ba85cd1fb5c` / 17:03:23 | `codex/returns/businesses-16-50.md` — `1999735f271c23822e761dc50392b8e607e79901` | P328作成前のcutoff。P328 SHAなし。 |
+| B51代替P364 | `fa2cdddf33863795cfb33884ebbf1f59e5783fa9` / P363 `d9be6afa6e5b927613059105f2daf94e629f0e00` / 17:17:39 | `codex/returns/businesses-51-100-alt.md` — `eca3b5f0f21d0726490b7eb5082728ec3e60160a` | P328 SHAなし。代替laneの文書で、通常laneの現行ref・本文・業務証跡確認にはならない。 |
+| Commercial P323 | `6e3f058e0f0cd2f2413833355c834dff31683598` / P322 `ff6acebe1e5a3a0c3e1953e5c7ea4f2b36420d86` / 17:13:38 | `codex/returns/commercial-execution.md` — `7c0191373b988227b81a87a0ac97abdec62369b3`; `codex/returns/commercial-owner-handoff.md` — `046811c4ca99bfbb64766489c12b041c868add93`; `divisions/commercial-execution.md` — `5bccbe93ab5e27a49c64ca0c71ce6debf445dac0` | 3文書いずれもP328 SHAなし。execution/handoffにはP327のtuple参照があるが、P328の収載とは区別する。tracker正本・owner・公式照合日の原票は未取得。 |
+| CORE P336 | `b7f339a8f94a5befc994cb7502fb32a3f41fc7d2` / P335 `1bb00d18e47c99f1c7866076ff30e36f400dbf46` / 17:11:23 | `codex/returns/core.md` — `8d2ef4404f93d119d87b6f8f60b0bac70e577875` | P328作成時点（Git commit 17:11:26）より3秒前のcutoff。P328 SHAなし。P291の完全SHAも確認できず、CORE収載は未確認。 |
+
+HQ P311とBuild P305ではP328の完全tupleを確認。Commercial P323とB51代替P364は後のGit cutoffだがP328 SHAなし。B16 P324はP328前、CORE P336もP328 commitより前のcutoffである。各文書の参照・非記載を実業務の受領や後続全cutoffの未収載へ一般化しない。
+
+### 継続中の未取得・未解決
+
+B04/B06の現owner・claim、注文から提供・受領・QA/受入までの正規原票、item08 B01–B15の行別一次原典・locator・確認日・receipt・custodianは未取得。Clarify項目4の訂正commit/private ref inventory、項目5の7 job全履歴・receipt・宛先照合、項目6の全ACK・保存先検索完了証跡も未取得。Clarify項目4は未解決。
+
+P210 cutoff表不一致、P283等の訂正原典、P305 SHA誤記の作成元訂正は未解決。P210不一致は未解決のまま維持する。Windows原票11群とprivate manifest/receipt、CMD1020 issuer ACK・execution・receiver証跡は未取得、CMD1020 `BLOCKED`維持。事業51–100通常laneの正規ref・本文・業務原票は未確認。P291のCORE後着収載はCORE P336でも完全SHAの記載がなく未確認。P316画面の完了時刻・Worked差は元画面の権威記録がなく未解消。P324表示の3m17s/2m28s差も、本部伝達の画面再確認内容と指示文記載の区別までで、元画面を独立確認したものではない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品、job/queue/runner・モデル/設定変更、判定変更・PASS格上げなし。未取得は推測で補っていない。
+
+### やりのこしたことは？（巡回329）
+
+B04/B06原票、item08行別原典、Clarify項目4/5/6証跡、P210/P283/P305訂正原典、Windows原票11群・CMD1020、B51通常lane、P291のCORE収載、P316元画面確認が継続。P328はHQ P311・Build P305で完全tupleを確認したが、Commercial/COREのP328後続cutoffとB16/B51代替の後続参照は未確認。
