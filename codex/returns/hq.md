@@ -12299,3 +12299,15 @@ STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。
 +STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。未取得は推測で埋めていない。
 +
 +**やりのこしたことは？（巡回367）** P210訂正原典、Clarify項目4の訂正commit/private ref一覧、P266/P267と参照差の権威記録、各部門owner/claim・業務原票・receipt/QA、B51通常lane、商業trackerの一次資料、Windows原票11群/CMD1020、既存7 jobの運用証跡・7日安定記録、B16巡回番号差およびCORE P388分類誤りの独立時点原票の取得・照合が残る。
+
+## 巡回368 — 巡回367完了記録のGit照合
+
+巡回367報告SHA `effe3835b54f22933267f826b67a43cf0aa15a0b` は、巡回368開始時の `git ls-remote` による `refs/heads/codex/hq-return` と一致し、fetch後のHEADも一致した。巡回367 commitのparentは巡回366 `267ad08262bac673244621e5c83c944685a5f4dc`、Git時刻 `2026-12-05T04:28:41+09:00`、subject `Record HQ patrol 367 verification`、`codex/returns/hq.md` blob `24abfe8e92219351cc178a44da2522de1d52e254`。完了本文を実読し、前回SHAの一致、巡回366本文・parent/blobの確認、開始時ref snapshot、未解決事項が記録されていることを確認した。commit・parent・path/blobはGit実体と一致する。
+
+開始時に再測定した関係ref snapshot：Build `0d94c70756169e9acfbfebd5149f0b23064a39e2`、B1 `ad5c566a572856808e46abdcc84a530ba8606ad4`、B16 `a4e71ec7d18f50d116881f94206c8b633ff5a642`、B51代替 `28e0ceab3e2d22224479c07926dea989197dde61`、Commercial `1ff8198d7e03a344852edcc5c1de1f1455ea7e21`、CORE `081f5388ec5c2e5db623dfb0620d4a6449d2d566`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。これらはref先端SHAの記録のみで、各返却本文・parent・path/blobの今回の検証済みcutoffではない。本文読了後の再測定では先端の前進は観測されなかった。
+
+P210 cutoff表不一致とClarify項目4は未解決。前回から引き継いだP210訂正原典、Clarify訂正commit/private ref一覧、P266/P267・参照差の権威記録、部門別owner/claim・業務原票・receipt/QA、B51通常lane、Commercial tracker一次資料、Windows原票11群/CMD1020、既存7 jobの履歴・receipt・監査・独立宛先照合・7日安定記録、B16巡回番号差およびCORE P388時点分類の独立原票は未取得または未確認。未取得を推測で補っていない。
+
+STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回368）** 前段落記載の一次原票・訂正記録・権威記録・owner/claim・receipt/QA・job/Windows/Commercial/B51証跡の取得と照合。関係ref snapshotとして記録した各部門先端の本文・parent・path/blob照合も未実施。
