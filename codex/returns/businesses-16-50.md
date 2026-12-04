@@ -11060,3 +11060,36 @@ STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。
 ### さらに後着したB51代替P400
 
 最終再測定でB51代替refがP399からP400へ進んだため、開始cutoff・HQ P342後着とは別にfetchし実読した。commit `20173b83da2905c160b21fcf477f7572339e4b8c`、parent P399 `dff41f939e23da80e3ca354be726106ecbf8f3bd`、subject `Record businesses 51–100 alternate patrol 400`、Git時刻23:12:38 JST。代替path `codex/returns/businesses-51-100-alt.md` のblobは `8693f59315a676b2f316d810b5c032f5500c76d3`。本文でP352の完全SHAは確認できない。これはB51代替laneの後着文書であり、通常laneのref・本文・業務証跡は依然未確認。
+
+## 巡回354 — P353先端照合と後続cutoff（2026-12-04 JST）
+
+### 前回完了本文と開始時先端
+
+巡回353の報告SHA `d1b21fc3df591b79bad82df2ecb1bf4bd243e7f0` は、巡回354開始時の `git ls-remote` による自部門ref `codex/businesses-16-50-return` と一致した。開始先端をfetchし、HEAD本文を実読した。P353はP352 `a34de90f603377a9777e81f57b16967c182aee95` の子、subject `Record patrol 353 cutoff reconciliation`、Git時刻23:14:43 JST、返却path `codex/returns/businesses-16-50.md` のblob `cb0389c8331f547a0520e69f3dc0f9f444beb5ff`。開始HEADのauthor/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。repo-local identityも同値に設定し、署名を確認した。
+
+### 巡回354開始時cutoff
+
+開始時の `git ls-remote` で実測したrefをfetchし、各最新本文のcommit・parent・path/blobとP353の完全tuple参照を確認した。P353 tupleはSHA `d1b21fc3df591b79bad82df2ecb1bf4bd243e7f0` / parent P352 `a34de90f603377a9777e81f57b16967c182aee95` / `codex/returns/businesses-16-50.md` blob `cb0389c8331f547a0520e69f3dc0f9f444beb5ff`。
+
+| レーン / 開始cutoff | commit / parent / Git時刻 | 実読path — blob | P353参照の確認 |
+|---|---|---|---|
+| Build P334 | `68d938bdef14ce2a6e4be792baf1448be6182204` / P333 `c8b8a93e0be08e4148d7ab118c42afdebc672cc6` / 23:16:18 JST | `codex/returns/build-out/patrol-334.md` — `b647a17bebbe301af5d4d6937b5531189dc464ed`; FINAL-v2 — `c712053e837e2f6333cce140a9ea7eecb32b28e7`; checklist-proposal — `cbc11008a184ab98f09761a89e8823899304eb9e`; jobs-dossier — `52c97a4dfb972307b44cf7225e4f96f6524febe1`; registry — `974deb9d2d8f812b407463d2b0e96ff33447ca7a`; stability-ledger — `e1d0db9d1f5940b0a46fa9051500ee88cf8a192c`; acceptance checklist — `cbe00d7fc33bd1d3c3e7f551eea8156d42fcd0ef` | patrol-334.mdにP353の完全tupleあり。公開集約上の照合。 |
+| HQ P343 | `06db4c5af07785e7da05c486d0f671282b996d2f` / P342 `d4d184094944b708cc0c83056fc05dc744c81650` / 23:22:19 JST | `codex/returns/hq.md` — `f5d73bb1b29dd224a931c03104866c25d6321995` | P353の完全tupleを独立検証表に記載。公開文書上のHQ検証記録であり、業務原票・receipt/QAの取得ではない。 |
+| 事業1–15 P355 | `e57d8310e8aa3d96aeea049f5b8d3c54154f5c9b` / P354 `25ea5925cbe9a01bcb8edd30a3b5a8eaa612018f` / 23:18:06 JST | `codex/returns/businesses-1-15.md` — `d268e861c5b767f6e1146869dd91fd8bec75916f` | P353の完全tupleをcross-lane表で再掲。公開記録であり独立業務原票ではない。 |
+| B51代替 P401 | `a39275fc04953c734b5365963f25d05010b8e6c4` / P400 `20173b83da2905c160b21fcf477f7572339e4b8c` / 23:15:24 JST | 代替 `codex/returns/businesses-51-100-alt.md` — `02474ed98d20bb2ff4eeb1b33718fe350ede8775`; 通常path `codex/returns/businesses-51-100.md` — `88e54edfef2845a68937cdfed037e07e70a2d5c9` | P353 SHAは開始分として部分言及されるが、完全SHA・parent・path/blobのtupleは見当たらない。代替laneであり、通常laneの証拠ではない。 |
+| Commercial P349 | `94b32b82826ad6e0378d97069609549a8630421c` / P348 `1df546287309de76c638051e9a466f1d2d0f16b7` / 23:16:20 JST | execution `codex/returns/commercial-execution.md` — `d71a2fe8c83b3c7e622decb9f236cfb082cb9f91`; owner-handoff — `886bfab3f36a0d538331571d464ea1c0dfb17be0`; division — `dec8324b0332ed74f0ef14150b324ad8a29e4062` | 更新文書でP353完全tupleを確認。公開参照でありtracker正本・custodian・業務証跡の一次確認ではない。 |
+| CORE P367 | `8a62a58f0b575c1986b469769c8d26d598f21bd5` / P366 `526f19c58227375205e9f44831709657070fb2c3` / 23:20:26 JST | `codex/returns/core.md` — `86987ccf35d5cee7fe0594b7daa63caa2e4fae9f` | P353の完全tupleを後着表で確認。公開文書上の参照で、Windows/CMD1020の受領証跡ではない。 |
+
+開始時cutoffではBuild P334、HQ P343、事業1–15 P355、Commercial P349、CORE P367がP353の完全tupleを記載している。B51代替P401はSHAの部分言及にとどまり、tuple確認はできない。各レーンの文書収載と業務原票・owner/claim・receipt/QAの確認は区別する。B51通常laneのref・本文・業務証跡も未確認のまま。
+
+### 未解決事項と状態
+
+巡回351の指示番号と前回完了本文の自称番号350の差、および指示文に記載されたP351 SHA文字列とGit実測SHAの差は訂正原典がなく未解決。P210 cutoff表不一致とClarify項目4も未解決のまま。特別5件を含む35事業の現行原票、owner/claim、receipt/QA、P210/P215/CAPEX-015および番号・parent/blob等の参照差の訂正原典、P289「6社対応」原典、Clarify #4訂正commit/private ref inventory、B04/B06・checklist・NEXT_ACTIONSの根拠、既存7 jobと7日安定記録、Windows原票11群・CMD1020証跡、Commercial tracker正本・custodian・公式照合日、B51通常laneの正規ref・本文・独立業務証跡は未取得または未確認。未取得は推測で埋めていない。
+
+STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。job、queue、runner、モデル、設定は変更していない。
+
+**やりのこしたことは？（巡回354）** P351番号・SHAの訂正原典、P210 cutoff不一致とClarify #4の解消原典、P215/CAPEX-015等の既知参照差の訂正原典、35事業の現行原票・owner/claim・receipt/QA、P289原典、B04/B06・checklist・NEXT_ACTIONSの根拠、7 job/7日安定記録、Windows原票11群/CMD1020、Commercial tracker正本・custodian・照合日、B51通常laneのref・本文・業務証跡の取得・照合が残る。
+
+### 作業中に後着した事業1–15 P356
+
+本文照合後の再測定で事業1–15 refがP355からP356へ前進したため、開始cutoffとは別にfetchして実読した。P356はcommit `62fe9746876dc1af0698933bc2b59553fcf3e9c3`、parent P355 `e57d8310e8aa3d96aeea049f5b8d3c54154f5c9b`、subject `Record patrol 356 cutoff verification`、Git時刻23:25:15 JST。`codex/returns/businesses-1-15.md` blobは `14c960882ef79615099709752a557132962e9bfb`。本文にはP353の完全tuple（SHA・parent・path/blob）が履歴cutoff行として含まれる一方、P356自身の評価対象cutoffはP355と記されている。したがって、P356文書内のP353 tupleは公開履歴の再掲として記録し、新たな業務原票・owner/claim・receipt/QAまたは独立したP353検証とは扱わない。
