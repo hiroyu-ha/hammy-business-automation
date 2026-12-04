@@ -363,3 +363,8 @@ HQ P334、B1 P349、B16 P345、B51代替P392相当、商業P341、CORE P360を�
 巡回339開始cutoffの各公開返却を本文・parent/blob照合し、CORE P369を追加。P210・Clarify #4・参照訂正原典、owner/claim・業務証跡、B51通常lane、Windows/CMD1020、7 job監査・安定記録、商業tracker一次情報は未取得または未解決。判定/PASS変更なし。詳細`../codex/returns/build-out/patrol-339.md`。
 
 巡回344照合：Build P343とHQ P350、B1 P362、B16 P361相当、B51 P406（代替検証追記）、商業P352、CORE P373の公開本文・親/path/blobをcutoff別に確認。独立業務証跡を追加確認できず、未取得項目と判定状態は変更なし。P210・Clarify #4未解決、STOP/HOLD50維持。詳細`../codex/returns/build.md`の巡回344節。
+
+巡回345照合：Build P344と各公開返却の開始cutoffを実読し、後着との混同がないことを記録。B51 P408は代替検証追記。独立業務証跡は未取得、P210・Clarify #4未解決、STOP/HOLD50維持。詳細`../codex/returns/build.md`の巡回345節。
+巡回345後着cutoff：B16 P363相当・商業P354・CORE P375を分離して本文・親/path/blob照合。独立業務証跡未取得、判定/PASS変更なし。詳細`../codex/returns/build.md`の巡回345節。
+巡回345後着HQ P352もcutoff分離して本文・親/path/blob照合。独立証跡・判定変更なし。詳細`../codex/returns/build.md` 巡回345節。
+巡回345後着cutoffにB1 P364を追加し、parent/path/blobを照合。独立証跡なし、判定据置き。詳細`../codex/returns/build.md` 巡回345節。

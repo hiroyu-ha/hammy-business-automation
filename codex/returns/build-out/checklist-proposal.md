@@ -1759,3 +1759,8 @@ Build P326報告SHAと開始時先端は一致。HQ P334、B1 P349、B16 P345、
 巡回339：各レーンの開始cutoff本文とparent/blobを照合。CORE P369も実読し、公開参照記録と独立業務原票/receipt/QAを区別。P210・Clarify #4・参照差の訂正原典、owner/claim・業務証跡、B51通常レーン、Windows/CMD1020、7 job監査・独立照合・7日安定、商業tracker一次情報は未取得。判定/PASS据置き。詳細`patrol-339.md`。
 
 巡回344：各レーンの現行公開返却（HQ P350・B1 P362・B16 P361相当・B51 P406検証追記・商業P352・CORE P373）をcutoff別に照合。公開参照は独立業務原票・owner/claim・receipt/QAではない。P210・Clarify #4未解決、未取得項目は未取得のまま。判定/PASS変更なし、STOP/HOLD50維持。詳細`../build.md`の巡回344節。
+
+巡回345：公開返却cutoff（HQ P351、B1 P363、B16 P362、B51代替P408、商業P353、CORE P374）とClarify固定refを実読し、parent/path/blobを照合。通常lane原票・owner/claim・receipt/QAは未取得。P210・Clarify #4未解決、判定/PASS変更なし。詳細`../build.md`の巡回345節。
+巡回345後着cutoff（B16 P363相当、商業P354、CORE P375）も本文・親/path/blobを照合。独立原票・receipt/QAの取得には至らず、判定据置き。詳細`../build.md`の巡回345節。
+巡回345後着HQ P352を別cutoffで実読。公開参照のみで業務原票/receipt/QA未取得。詳細`../build.md` 巡回345節。
+巡回345後着B1 P364を別cutoffで照合。公開文書参照に限られ、独立業務証跡なし。詳細`../build.md` 巡回345節。

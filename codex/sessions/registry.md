@@ -3968,3 +3968,8 @@ Build P315報告`380e779c69d0c485a070777ec2c043b45b346c1d`は開始時ls-remote�
 巡回339開始cutoff：HQ P346、B1 P358、B16 P356、B51代替P401、商業P349、CORE P369を実測refからfetchし、返却本文・parent/path/blobを照合。Build P338報告SHAは開始先端と一致。作業中の追加前進なし。詳細`../returns/build-out/patrol-339.md`。
 
 巡回344開始cutoff：Build P343報告SHA `dcb7987f91874bfd48b6a4b0efb75b58cb01b9ef` は開始時ls-remote先端と一致。HQ P350、B1 P362、B16 P361相当、B51 P406（代替検証追記）、商業P352、CORE P373の各本文・parent・path/blobを照合し、読了後のref前進なし。P210・Clarify #4未解決、B51通常lane未確認。詳細tupleと留保は`codex/returns/build.md`の巡回344節。
+
+巡回345開始cutoff：Build P344 `d69ebb9adec486eedad4a23fedcd4a877bf664ce` は開始ls-remoteと一致。HQ P351、B1 P363、B16 P362、B51代替P408、商業P353、CORE P374、Clarify固定refを本文・parent/path/blobで照合。開始後の追加前進なし。B51通常lane未確認。P210/Clarify #4未解決。詳細は`codex/returns/build.md`の巡回345節。
+巡回345後着cutoff：読了後再測定でB16 P363相当 `6574d047e6815a3402ea4adf676ad8e424e09d71`、商業P354 `163f4d28f041610452dae2566bb69c6fbcade30e`、CORE P375 `886f936914f1adf51dd10fb52389207895395bad`へ前進。各本文・親/path/blobを照合し別cutoffで記録。詳細`codex/returns/build.md`の巡回345節。
+巡回345後着：さらにHQ P352 `3cb13d513a517c2106a5f6f211f93c62256c8ebe`（親P351、`codex/returns/hq.md` blob `580c09f5ae28ba9528413f0c3aa7f9cb92c40f94`）を実読。詳細`codex/returns/build.md` 巡回345節。
+巡回345後着cutoff：事業1–15 P364 `77c39df19c5bd9b84c0d42dccd5a8744b5652ea4`（親P363、blob `ced5dabc5a20aad101923b39a88326372b237ae0`）を別cutoffで実読。詳細`codex/returns/build.md` 巡回345節。

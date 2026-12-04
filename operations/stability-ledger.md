@@ -2346,3 +2346,8 @@ HQ P329、B1 P343、B16 P341、B51代替P386相当、商業P336、CORE P356の�
 巡回339で独立run/receipt/audit/宛先重複照合の新証拠なし。7日連続安定の加算なし。STOP/HOLD50、CMD1020 BLOCKED維持。詳細`../codex/returns/build-out/patrol-339.md`。
 
 巡回344の開始cutoffと読了後再測定で、既存7 jobの独立run/receipt/audit/宛先側重複照合または7日連続安定を裏付ける新証跡なし。安定日数の加算なし。STOP/HOLD50・CMD1020 BLOCKED維持。照合対象とSHAは`../codex/returns/build.md`の巡回344節。
+
+巡回345の開始cutoffとB51代替P408確認から、7日連続安定を裏付ける独立run/receipt/audit/宛先照合の新証跡なし。安定日数の加算なし。STOP/HOLD50・CMD1020 BLOCKED維持。詳細`../codex/returns/build.md`の巡回345節。
+巡回345後着cutoff（B16 P363相当・商業P354・CORE P375）を確認したが、7日連続安定の独立証跡なし。加算なし。詳細`../codex/returns/build.md`の巡回345節。
+巡回345後着HQ P352も確認。新しい7日安定の独立証跡はなく、日数加算なし。詳細`../codex/returns/build.md` 巡回345節。
+巡回345後着B1 P364を確認。7日安定を裏付ける新しい独立証跡なし、加算なし。詳細`../codex/returns/build.md` 巡回345節。
