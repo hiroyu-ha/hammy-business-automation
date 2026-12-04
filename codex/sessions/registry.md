@@ -3729,3 +3729,16 @@ Build P280完了SHA/本文blob一致を確認後、HQ P287を別cutoffで実読�
 B1 P316指示SHAはobject不在。実在P316 `181eeff8c24a7a584b8bd27d2edad3c1abb8a963` → P317 → P318の親子関係を確認したが、誤記の出所は未確定。B16 P314はBuild P296に未収載、Build P297でtuple収載を実物照合。P210とClarify #4は未解決。未取得証拠を推測で補わず、判定・PASS変更なし。STOP/HOLD50維持。
 
 作業中にB51代替P354 `4a7923f1cd67adb7e2c37540c418e8b055d64a37`（parent P353、alt blob `1a2e4cd884c83e7f2b1bb80f10bca3698521648a`）を実読。commit差分は代替文書のみで通常pathに前進なし。後着cutoffとして別記し、B51通常laneの本文・証跡は未取得のまま。詳細 `../returns/build-out/patrol-298.md`。
+
+
+## 巡回299集約（2026-12-04）
+
+巡回298報告SHA `f699d12e93134bd0ca4cfbbc4c9b7f0f0f07766a` は開始時Build先端と一致。開始cutoffの実測・fetch・実読: HQ P305 `b0053527303b1645106036772d904ab038302c5e` / `hq.md` blob `4fef6bf6a2ccc5cbe086691bcb0771bf58e9f7a2`; B1 P319 `894c2ecbdcdf3ec9dfb66801e65f68897e76620a` / `businesses-1-15.md` blob `65c2e87b29331b064027e92d461e428cc0f31662`; B16 P316 `59c4c78e92eadc30b0c99f9d3c1010394c62b55f` / `businesses-16-50.md` blob `bcb02542c4252ebfa9d2a41fc9ad7aad7287edd9`; B51代替P354 `4a7923f1cd67adb7e2c37540c418e8b055d64a37` / `businesses-51-100-alt.md` blob `1a2e4cd884c83e7f2b1bb80f10bca3698521648a`; Commercial P317 `ee983e656783120c883bef61a0c52f6196438893` / execution `7609a7e8cfe23a34d9b1cbdbb4dca003abb8831c`, handoff `817becaf6ae83861c7742a173384028fedc328e1`, division `0c70c426ca11f6a919e0e53af33313c4b6bb2822`; CORE P327 `aec63cfd44518c7ce1185a673b7d39918952f2ae` / `core.md` blob `04861db3a22759f7560ddbc23b8fb182ecb0f55f`; Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / `02-history-jobs-cmd1020.md` blob `5fdb5184cf707299728e1dd0c491df254c274f7a`.
+
+作業中の再測定で到着した別cutoffも本文実読: B51代替P355 `02fd5ac5593b8c60e2cf833d96ad64456ff97c71` / blob `3fda12e09ace0acd0c817cee796e7abcb6eeb940`、CORE P328 `8379f9a8fc280c03994f4c8649005202c1c2dc11` / blob `1241a9c5e44660710b64b62f7147f538b12c3814`、Commercial P318 `ae277589323b8cc81f59850eb7bffb678a97f929` / execution `6099b50997b4e8c124fba0246bdee311fb56eedf`, handoff `c798aa607abcec4fd18fada501323be32349872e`, division `509642fa0f5955d9ce4031ac506b8d8d21594dd6`。B51 alternative branchの対象commit差分はalt文書のみで、通常path blob `88e54edfef2845a68937cdfed037e07e70a2d5c9`は更新なし。
+
+B1指示SHA `181eeff8b5eb7bda6e1b4c2f7cae02fc5ba4eafb` はobject不在。実在B1 P316 `181eeff8c24a7a584b8bd27d2edad3c1abb8a963` がP317のparentで、P318、P319へ連なる。誤記出所は未確定。B16 P314 (`dd59b9860e4a5245a61369ea704d8de0a22adf6b`, blob `ff26eb915bc333c33b467c726d2560607f115966`) はBuild P296に未収載、Build P297の本文では実treeと一致する完全tupleを確認。Build P298累積registryのtupleは履歴記載で、P298本文の商業cutoffと混ぜない。各lane文書は業務原票・受領/QA・画面完了状態の独立証拠ではない。
+
+P210 cutoff不一致、Clarify項目4の文書矛盾・訂正commit/private ref一覧、owner/claimと業務原票、B51通常lane、Windows原票11群/CMD1020 issuer・実行・receiver証跡、7 job履歴/receipt/監査/独立重複照合/7日安定、商業tracker正規所在/custodian/公式照合日は未取得・未解決。STOP/HOLD50維持、判定変更/PASS格上げなし、対外送信なし。詳細 `../returns/build-out/patrol-299.md`。
+
+巡回299の後続cutoffとしてHQ P306 `6b963d870aa8608438ffa8f047888f81277d1c18`（parent P305 `b0053527303b1645106036772d904ab038302c5e`、`hq.md` blob `cfdd08e22c57de58f68511b63fcd76ef26186b53`）とB1 P320 `1ecf946caa325c23b191c463529e7481eb9b9de9`（parent P319 `894c2ecbdcdf3ec9dfb66801e65f68897e76620a`、`businesses-1-15.md` blob `136a249438b85a54eb80755c20e6b95caf1a4349`）を再測定後にfetch・実読した。B1 P320はP319参照とP316表示時刻差の未解消を記録。元画面の権威記録は未取得。詳細は `../returns/build-out/patrol-299.md`。

@@ -1527,3 +1527,10 @@ CORE P326も後着cutoffとして確認。Windows原票11群・receiptは未到�
 HQ P304、B1 P318、B16 P315、B51代替P353、商業P316、CORE P326の返却本文・parent/blobを別cutoffとして記録（詳細 `patrol-298.md`）。B1提示P316 SHAはobject不在、実在P316はP317のparent。Build P296にはB16 P314 tupleがなく、Build P297では収載確認。P210 cutoffとClarify #4は未解決。一次証跡の追加を確認できないため提案判定は据置き、PASS格上げなし。STOP/HOLD50維持、CMD1020 BLOCKED。
 
 後着B51代替P354はalt文書の更新のみで、通常laneの本文・証跡を補わない。チェックリスト判定据置き。詳細 `patrol-298.md`。
+
+
+## 巡回299
+
+HQ P305、B1 P319、B16 P316、B51代替P354/P355、商業P317/P318、CORE P327/P328のGit文書cutoffを別々に記録。B1 P316指定SHAはobject不在で、実在P316→P317→P318→P319の親子関係を確認したが誤記の出所は未解決。Build P296にB16 P314 tupleはなく、後続Build P297では一致する完全tupleを確認。20項目の判定は変更せず、PASS追加なし。P210・Clarify項目4は未解決、CMD1020 `BLOCKED`、STOP/HOLD50維持。詳細 `../returns/build-out/patrol-299.md`。
+
+巡回作業中の後着としてHQ P306と事業1–15 P320も別cutoffで本文確認。P320の記録はP316の画面完了時刻差を解決する権威画面証跡ではない。20項目の判定・PASSは据置き。詳細 `../returns/build-out/patrol-299.md`。

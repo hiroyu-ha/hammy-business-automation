@@ -130,3 +130,10 @@ PASS was added. CMD1020 remains BLOCKED. See
 Read HQ P304, businesses 1–15 P318, businesses 16–50 P315, businesses 51–100 alternative P353, Commercial P316, and CORE P326 as separate Git document cutoffs. The cited B1 P316 SHA did not resolve to a Git object; the actual P316 commit is the parent of P317, and P318 is its child. Build P296 lacks the B16 P314 tuple; Build P297 records and matches it. This later inclusion does not rewrite P296. P210 and Clarify item 4 remain unresolved. No primary operational evidence was added, checklist statuses remain unchanged, and no PASS was added. STOP/HOLD50 remains; CMD1020 is BLOCKED. See `../codex/returns/build-out/patrol-298.md`.
 
 The later businesses 51–100 P354 cutoff only updates the alternative-lane document; it does not establish a current ordinary-lane return or its evidence. No checklist status changed.
+
+
+## Patrol 299
+
+Read HQ P305, businesses 1–15 P319, businesses 16–50 P316, businesses 51–100 alternative P354, Commercial P317, and CORE P327 as start cutoffs; later alternative P355, CORE P328, and Commercial P318 were read separately. The cited B1 P316 SHA is not a Git object; the actual P316 is P317’s parent. Build P296 lacks the B16 P314 tuple; the later Build P297 records a matching full tuple. This does not rewrite P296. No checklist status changed and no PASS was added. P210 and Clarify item 4 remain unresolved; STOP/HOLD50 remains and CMD1020 is BLOCKED. See `../codex/returns/build-out/patrol-299.md`.
+
+Later cutoffs HQ P306 and businesses 1–15 P320 were also read separately. P320’s reported P316 screen-time discrepancy remains unresolved without an authoritative screen record. Checklist statuses remain unchanged; no PASS was added. See `../codex/returns/build-out/patrol-299.md`.

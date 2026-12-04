@@ -5796,3 +5796,10 @@ P316として提示された `181eeff8b5eb7bda6e1b4c2f7cae02fc5ba4eafb` はGit o
 P210・Clarify #4未解決。STOP/HOLD50維持、20項目のstatus据置き・PASS格上げなし、CMD1020 BLOCKED。業務原票、owner/claim、receipt/QA、B51通常lane、Windows原票11群、7 job監査・receipt・独立重複照合・7日安定、商業tracker正規情報は未取得。
 
 作業中の後着B51代替P354 `4a7923f1cd67adb7e2c37540c418e8b055d64a37`（parent P353、alt文書blob `1a2e4cd884c83e7f2b1bb80f10bca3698521648a`）も別cutoffで実読。commit差分はalt文書のみで、通常pathは未更新。B51通常laneの返却・原票は未確認のまま。詳細 `patrol-298.md`。
+
+
+## 巡回299集約
+
+巡回298報告SHA `f699d12e93134bd0ca4cfbbc4c9b7f0f0f07766a` は開始時Build先端と一致。HQ P305、B1 P319、B16 P316、B51代替P354、商業P317、CORE P327を開始cutoffとして実読し、作業中後着のB51代替P355、CORE P328、商業P318も別cutoffで記録した。B1 P316指定SHAはGit object不在で、実在P316はP317のparent。Build P296ではB16 P314 tuple未収載、Build P297で完全tuple収載を確認。P210・Clarify項目4未解決、判定/PASS据置き、STOP/HOLD50維持。詳細 `patrol-299.md`。
+
+後続再測定でHQ P306 `6b963d870aa8608438ffa8f047888f81277d1c18` と事業1–15 P320 `1ecf946caa325c23b191c463529e7481eb9b9de9` も本文を別cutoffで実読した。P320はP319の親子関係・参照を確認するが、P316画面時刻差は権威画面記録がなく未解消。詳細 `patrol-299.md`。
