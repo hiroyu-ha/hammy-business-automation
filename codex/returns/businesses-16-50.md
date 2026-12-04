@@ -10099,3 +10099,46 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 | Commercial P326 | `465f5c2b431c0ba969aadda62b5bdfb0ffbd4db3` / P325 `0bdc9a80997041bb72f19cfa6916dcb67ab002dd` / 17:49:08 | `codex/returns/commercial-execution.md` — `4d6974708ed2651dada0df75b3424bc04f4fa9d8`; `codex/returns/commercial-owner-handoff.md` — `93d0e6fbe5dbd24225635fc14a23b23f5c9dc95e`; `divisions/commercial-execution.md` — `440b21f15aeebea8f9195ff89b18c5a4ac885641` | cutoff表にB16 P327のSHA・parent・path/blob tupleあり。Git文書上の収載であり、Commercial tracker正本、custodian/claim、業務receiptの原典確認ではない。 |
 
 後着Commercial P326とCORE P340でP327の公開Git tupleを確認した。Build P308、HQ P315、B1 P332にも同tupleがある。B51代替P368にはP327参照を確認できず、通常B51 laneの証拠にもならない。これら複数の文書記載をP327の業務原票・owner/claim・receipt/QAの独立確認と読み替えない。
+
+## 巡回329 — P328の後続cutoff・未解決差の再確認（2026-12-04 JST）
+
+### 巡回328完了本文と自部門先端の照合
+
+巡回328完了本文を実読し、報告SHA `f014705129770b6cd552f492fc8359035dea1779` を開始時 `git ls-remote` の `codex/businesses-16-50-return` 先端と照合した。一致した。fetch後のHEADも同SHA。これは本巡回開始時の一致であり、巡回329の新先端ではない。巡回328本文に記載のP327照合、P327以降cutoffの区別、未取得・未解決の扱いを確認した。
+
+### 最新refの本文・blob照合とP328 cutoff
+
+開始時に対象refを実測してfetchし、到着していた先端のcommit、parent、本文、path/blobを照合した。commit metadata時刻は画面完了時刻・受領時刻の証明ではない。各laneのcutoffを分けて記録する。
+
+| lane / cutoff | commit / parent / Git時刻 | 実読path — blob | P328との関係 |
+|---|---|---|---|
+| B16 P328 | `f014705129770b6cd552f492fc8359035dea1779` / P327 `67cc1963b0f10ee87770e72437529fe99000308d` / 17:51:50 | `codex/returns/businesses-16-50.md` — `e418f8c0444ca2511ec738fc3fbea0443a59f0c3` | 巡回328の開始時先端・前回完了本文。 |
+| Build P309 | `71b19c2e5e1fbf29cebfb513e48318916302e973` / P308 `22edbe3d6ca61052e969b1a1b22834aa8ea3d2f9` / 17:53:50 | `codex/returns/build-out/patrol-309.md` — `e3d811e507e2a7a62be85c609014b06cd077585a`; `codex/returns/build-out/FINAL-v2.md` — `149817590716f4d275e164ffcb1bf8e0907eebe8` | P309本文の後着欄にB16 P328のSHA・parent・path/blobが記載され、公開文書cutoff上の完全tupleを確認。業務原票・receipt/QAの独立検収ではない。 |
+| 事業1–15 P333 | `c9ec51a6f95cddc5400359fcf2a8840b694121e7` / P332 `189f2214ac5b6f53a6168970c54ee5f77871d5e8` / 17:59:10 | `codex/returns/businesses-1-15.md` — `5fd17b05f4d138e80e2d24c555e6385cc032fe27` | P333本文のP332後続cutoff表にB16 P328の完全tupleあり。公開文書収載で、業務原票の検収ではない。 |
+| HQ P315 | `6ef5f8f27acf64f1725d652a4628f97dbf665058` / P314 `ad9160f7d83b49b8e37e8427fd9bf8e86bb964f4` / 17:46:19 | `codex/returns/hq.md` — `0b0bf212be1619a52b91450e780979693e3c6040` | P328より前のcommit cutoff。P328の後続収載・独立HQ検証は未確認。 |
+| 事業1–15 P332 | `189f2214ac5b6f53a6168970c54ee5f77871d5e8` / P331 `38c7f7dbcbaa6635df4e10351107dced3213f209` / 17:46:24 | `codex/returns/businesses-1-15.md` — `5f1a1884a32e7d394ad604708240ea8255d18c40` | P328より前のcommit cutoff。P328の収載確認には使えない。 |
+| B51代替P369 | `c8da1f309a5adcdbb3ddf87042d08a8061ac9493` / P368 `719f2298f024fd348d22d9606eebb7d575d4bee4` / 17:57:17 | `codex/returns/businesses-51-100-alt.md` — `fa84708cd734b18fc43879b8d768455b97dcb990`; 通常lane `codex/returns/businesses-51-100.md` — `88e54edfef2845a68937cdfed037e07e70a2d5c9` | P369要旨はBuild P309/B16 P328等を言及するが、P328の完全SHA・parent・path/blob tupleは確認できない。代替laneであり通常laneの証拠ではない。 |
+| Commercial P326 | `465f5c2b431c0ba969aadda62b5bdfb0ffbd4db3` / P325 `0bdc9a80997041bb72f19cfa6916dcb67ab002dd` / 17:49:08 | execution — `codex/returns/commercial-execution.md` — `4d6974708ed2651dada0df75b3424bc04f4fa9d8`; owner handoff — `codex/returns/commercial-owner-handoff.md` — `93d0e6fbe5dbd24225635fc14a23b23f5c9dc95e`; division — `divisions/commercial-execution.md` — `440b21f15aeebea8f9195ff89b18c5a4ac885641` | P328より前のcommit cutoff。P328収載は未確認。tracker正本・custodian・receipt原典も未取得。 |
+| CORE P341 | `28978bccb68b72ef64ce4d3362a2ff726083f7c0` / P340 `591c513e5a4fea39f42c7fe4a540703b932c4fe4` / 17:58:34 | `codex/returns/core.md` — `c4a696ed924c61993e48c58216c4980ac063d883` | P341本文に引き継がれたcutoff表でB16 P328の完全tupleを確認。文書収載であり、業務証跡ではない。CMD1020証跡未取得、`BLOCKED`維持。 |
+
+この実測ではBuild P309、事業1–15 P333、CORE P341にP328の公開Git完全tupleを確認した。HQ P315、B1 P332、Commercial P326はP328 commitより前なので、その不記載を未収載の根拠とはしない。CORE P341の参照は累積文書内のcutoff表で確認した。B51代替P369は完全tupleなしで、通常laneのref・本文・業務証跡も未確認。いずれも文書cutoff上の記録と、業務原票・現owner/claim・receipt/QA・画面上の完了確認を区別する。
+
+### 未解決・未取得の継続
+
+P324/P325番号・SHA差についてGit親子関係は追えるが作成元の訂正原典は未取得で、未解決のまま。P210 cutoff表不一致、Clarify項目4、P215/CAPEX-015、既知の誤ラベル・parent/blob参照差の訂正原典も未取得。35事業（特別5件を含む）の現行原票・owner/claim・receipt/QA、P289「6社対応」の原典一覧、B51通常lane、既存7 jobの履歴・監査・receipt・宛先照合・7日安定証跡、Windows原票11群・CMD1020、Commercial tracker正本の所在・custodian・公式照合日も未取得または未確認であり、推測で補わない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未着cutoffは未着・未確認として扱い、業務原票を公開Git文書の参照で代用しない。
+
+**やりのこしたことは？（巡回329）** P328の後続HQ・B1・Commercial・CORE cutoffでの収載または独立検証確認、B51通常laneの正規ref・本文・証跡、35事業の原票・owner/claim・receipt/QA、P289原典一覧、7 job・Windows原票11群・CMD1020・Commercial trackerの一次証跡取得が残る。P210/P215/CAPEX-015、P324/P325番号・SHA差、誤ラベル・参照差の訂正原典とClarify #4の訂正commit/private refs/P266/P267権威記録も未取得。
+
+### さらに後着したcutoff — Build P310・HQ P316
+
+再測定でBuildとHQが前進していたため、上表のP309/P315 cutoffと分離してfetch・実読した。これらは今回取得できた最新cutoffである。
+
+| 後着cutoff | commit / parent / Git時刻 | 実読path — blob | P328との関係 |
+|---|---|---|---|
+| Build P310 | `3fa967dbab5806890f4d1daa8c62d0955f18da83` / P309 `71b19c2e5e1fbf29cebfb513e48318916302e973` / 18:00:09 | `codex/returns/build-out/patrol-310.md` — `18e6a17babbfc16bbf8d79e9891cab407c11e3ea`; `codex/returns/build-out/FINAL-v2.md` — `569a2ffbade5e4123f41d37a5a7f39afeed8b707` | cutoff表にB16 P328のcommit・parent・path/blob tupleあり。公開文書上の収載。 |
+| HQ P316 | `971f173c952b7004f23c59168984f3e0fb33343e` / P315 `6ef5f8f27acf64f1725d652a4628f97dbf665058` / 17:59:45 | `codex/returns/hq.md` — `b8126dda45404cbd9e8d39fc7305010d7c1e0eb8` | 後着cutoff表にB16 P328のSHA・parent・path/blob完全tupleを記録。公開HQ文書上の参照確認であり、現行業務原票・receipt/QAの検収とは別。 |
+| Commercial P327 | `b27f52d36822904e992dfbbb141affedef830ea9` / P326 `465f5c2b431c0ba969aadda62b5bdfb0ffbd4db3` / 18:01:52 | `codex/returns/commercial-execution.md` — `0e4835ac736ade4dbf956fb51f0bd6d629030eb2`; `codex/returns/commercial-owner-handoff.md` — `973ecbf7a652cb02ffb58b8c5729cd82af9f29be`; `divisions/commercial-execution.md` — `98d414e10476ce0e24c39af5a66cd019ae2bee31` | execution累積表とhandoffにB16 P328の完全tupleあり。公開文書上の収載。tracker正本・custodian・receipt/QAの一次原典は未取得。 |
+
+Build P310、HQ P316、Commercial P327にP328の公開Git完全tupleを確認した。併せて後着B1 P333・CORE P341の累積文書にも完全tupleがある。これにより公開Git文書でのP328参照は確認できるが、特別5件を含む35事業の業務原票、owner/claim、receipt/QAを取得したことにはならない。後着B51代替P369は完全tupleなしで、通常laneの証拠ではない。Commercial P326はP328より前のcutoffである。
