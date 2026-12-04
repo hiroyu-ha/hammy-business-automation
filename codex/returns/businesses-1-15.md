@@ -11218,3 +11218,13 @@ P210 cutoff表不一致とClarify項目4は未解決。B04/B06のowner・claim�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。未取得は推測で補っていない。
 
 **やりのこしたことは？（巡回346）** 巡回345本文に記録した未解決項目を継続する。P210 cutoff不一致、Clarify項目4、B04/B06・item08原票、Clarify #4/#5/#6証跡、訂正原典、Windows原票/CMD1020、B51通常lane、P291のCORE収載、P316画面・時刻差、既存7 job証跡の取得・照合が未完了。Build P324、B16 P343、商業P338の到着後cutoff確認も残る。
+
+## 巡回347 — 巡回346完了SHAと開始時先端の照合
+
+巡回346完了報告SHA `c031a6b245fa08ec431a520a3c0c40761635014b` は、開始時の `git ls-remote` で実測した `codex/businesses-1-15-return` 先端と一致した。fetch後のHEADも同じ完全SHA。親は `0af9ab2e3ea9e3da42b53b07c1b2ae26eaa42877`、`codex/returns/businesses-1-15.md` blobは `c852616cfe3fe7c3d195084759a00ba879f6089f`。開始前の `git log` でHEAD署名 `LPアトリエハマ <lpatorieham@gmail.com>` を確認した。
+
+開始時の関係ref先端観測（今回本文の再照合は行っていない）：HQ `ad73961fcd6242d62c2456a3c87e5c19394bc458`、Build `f381d5b0eebd90353b70b9f0c7c2e7bf47a38237`、事業16–50 `dfae85c52054588a78e32ea9dbff705ce796f063`、事業51–100代替 `64963b3da694238d8cadb6204159c41e6c2b9066`、商業 `af891c70ee4bc36f8231e32fb68bbe83c039f7f6`、CORE `563a8b929f0e05dd85ee9a21dfe99d749df90893`。巡回番号や本文内容はこの先端測定のみから推定していない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。未取得は推測で補っていない。
+
+**やりのこしたことは？（巡回347）** 前巡回までの未解決事項を継続する。P210 cutoff不一致、Clarify項目4、B04/B06およびitem08の原票、Clarify #4/#5/#6証跡、訂正原典、Windows原票/CMD1020、B51通常lane、P291のCORE収載、P316元画面・時刻差、既存7 job証跡は未取得または未確認。Build P324、事業16–50 P343、商業P338の到着後cutoffも未確認。
