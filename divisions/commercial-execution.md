@@ -3454,3 +3454,16 @@ CORE P347 `2af789d3c562afe24e97df3579d91045133927ab`（parent P346 `da32355d0aa9
 B16 P335 `6dec877f13c98642f1d705c40a870e0ca51e957d` / parent P334 `3eb19d1ffe106cf77ff7db00ea5932c4948aae8a` / `codex/returns/businesses-16-50.md` blob `40d381b9e27d15c022a3106f6abe66556fd62787` をfetchし本文を実読。P335のcutoff記録では、過去のBuild P316・HQ P322にB16 P334の完全tupleを確認している。これは公開Git上の過去cutoff表照合であり、商業取引・owner/claim・受領/QAの証明ではない。HQ P323・CORE P349・B51代替P378のcutoffは各々別に保持する。
 
 商業の公式最新照合日は未取得のまま。正規tracker/custodian/ACL、assignment/claim、date field/latest audit原票と本部照合は未完了。P210とClarify #4は未解決。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
+
+
+## 巡回332 — 受入cutoffと未取得証跡
+
+巡回331完了報告SHA bb8d5887e791d16c143874949237194c001f1d7f は、巡回332開始時に再測定した codex/commercial-return のls-remote先端と一致した。巡回331の3文書cutoffは同commit / parent P330 fd90a02480576ea68afc33536c45bb9f44f9eeba、execution blob 8552abe441a083936b3bb70f694f83288d15945b、owner-handoff blob a66ae4ffe4c2a4a89bbea2433ea099ad2a58b220、division blob e8a021f12c586edc0ba7cf0954b3a21cb04d7f54。
+
+開始時にBuild P317、HQ P324、B1 P337、B16 P336、B51代替P380、CORE P350をそれぞれのrefからfetchし、本文と実blobを照合した。Build P317（commit 5cd9071e4522dd1e0a582cb1660399df47ac4ddd / patrol-317.md blob 7bc1338fd7f9bdb7bed8d507dd4782e0139b020b）、HQ P324（2b39d149d05fc08a145769480772c29f1f3c7d36 / hq.md blob 425e819e7454117fd9147632bdc49b0c060e0d86）、B16 P336（20c16489ca51b5e6af37b6ce03652bfaf2ce602a / businesses-16-50.md blob df2c8277d50859ae9aab95a74c6b8c966b795f87）の本文は、P331 commit・parent P330・3つのblobを含む完全tupleを記録している。B1 P337、B51代替P380、CORE P350ではP331完全tupleを確認できなかった。B51の取得pathは代替文書で、通常path blob 88e54edfef2845a68937cdfed037e07e70a2d5c9 と別であり、通常laneの業務状態やreceipt/QAを示さない。
+
+作業中の再測定で後着したB1 P338 1aad7a28d9e10b12757542fc1189358903822292 / parent P337 / businesses-1-15.md blob 3b1f8a62691a0048ffd036a7533b8d6d7d491871 と、CORE P351 2811f25273ba7e905fe0231b6cef948ce20926ad / parent P350 / core.md blob 5e0f5242f0e9c835882800d223f92f0d5f50c851を個別に実読した。後着両cutoffでもP331完全tupleは未確認。Build P317、HQ P324、B16 P336、B51代替P380は再測定で不変。未記載はその公開cutoff本文での確認範囲に限る。
+
+公式最新照合日は未取得のまま。正規tracker/custodian/ACL、assignment/claim、公式日付field/latest audit原票と本部照合、P210 cutoff表不一致とClarify #4の訂正原典、B51通常laneの原票・担当・receipt/QA、Windows原票11群/CMD1020、既存jobの監査・receipt・宛先照合・7日安定記録は未取得または未解決。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回332）** 上記一次原票の取得と本部照合、公式最新照合日の確認、P210/Clarify #4の権威原典、B51通常lane業務証跡、Windows原票/CMD1020、既存job運用証跡の取得が残る。
