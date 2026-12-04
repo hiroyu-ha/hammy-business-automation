@@ -5701,3 +5701,34 @@ Drive検索で「事業進捗ダッシュボード」を特定し、metadata・r
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更0・PASS格上げ0。job/queue・モデル・設定の変更なし。未取得は未取得、未着のBuild P272以降は未着として保持する。
 
 **やりのこしたことは？（巡回294）** 正規tracker/custodian/ACL、assignment/claim、公式照合日field・最新audit eventの原票取得と本部照合。P210、P283 parent、Build P267／Commercial P286 cutoff差、B16 P276／Build P262 blob差、B51 P304内P303 blob差の権威原典確認。B51 canonical laneの現行業務状態・業務原票・owner/claim・receipt/QA確認。P292/P293を含む後続Build cutoffの本文/path/blobによる収載確認。
+
+## 巡回295 — 後続cutoffでのP294収載確認（2026-12-04）
+
+### 実測・実読範囲
+
+開始時に `git ls-remote --heads origin` で対象refを再測定し、その値からfetchして本文を確認した。自部門の基準先端はCommercial P294 `d178bc0fda947d54b631e5034fbf7848ee55cdd4`。P294の3文書blobは、`codex/returns/commercial-execution.md`=`eff14cb904c415e0ae04147f9c5c73f55427dd7e`、`codex/returns/commercial-owner-handoff.md`=`2b99263bc322bc8dc56049fcfbefb61840af8e4c`、`divisions/commercial-execution.md`=`0339884a65176fd91acb5c723e421b6a3cf85539`。
+
+| レーン・cutoff | 実測ref / parent、確認した文書blob | P294について確認できたこと |
+|---|---|---|
+| Build P272 | `9ee0a4c378ece83df170093dc593f420db5e6cdd` / P271 `1932f8a757a094001c1439e38748f7c61530243e`。`codex/returns/build-out/patrol-272.md` blob `142bffe1b03f665aa73607fb946ac18bac786960` | P272の本文に「08:54 JST以降の後着」としてP294を記録。上記3 pathとblobをすべて列記している。Build P272の主cutoffと後着P294記録を別扱いとして確認。 |
+| 事業1–15 P292 | `2d01eedebb3c3a539409fc652824f339fd9c4fbc` / P291 `b712b469a0dc37b2c44c40f04318ce9961f87fdf`。`codex/returns/businesses-1-15.md` blob `7716af495ecf0da588b23c824e012afec37afaa7` | 本文にP294 commitと3 path/blob参照がある。これは返却文書でのcutoff記録。 |
+| 事業16–50 P293 | `58cb881a237d14f24b44f3b4e56934cba42f624e` / P292 `f20236a58b9cf92fb705a5cc7f4e80424416f8f8`。`codex/returns/businesses-16-50.md` blob `7f7700e1543769d490eb34726be57e081ec21f02` | 本文にP294 commitと3 path/blob参照がある。P294側に記録されたB16 P292参照もcutoff記録として扱い、業務原票の裏付けとはしない。 |
+| 経営HQ P279 | `2fc2db03b3e4599767b0391333cc82181cb9a6bf` / P278 `ac850fec4de2ce7dec0215c679ac08a44d9a5cd4`。`codex/returns/hq.md` blob `02403e7f9b1a85212b4dc81b2fb8c6afbde54a92` | このcutoff本文にP294 SHAまたは3 blobの記載は見当たらず、P294収載を確認できない。開始時点の記録として固定。 |
+| 経営HQ P280（作業中後着） | `0797b43fd9dd077a1eaa1dcbd43d453cc759d1e8` / P279 `2fc2db03b3e4599767b0391333cc82181cb9a6bf`。`codex/returns/hq.md` blob `ffafe5e3fd1e04a668d919fcf57b237b4ac725d7` | 開始後の再測定で到着を検出しfetch・実読。P280本文のCommercial P294行にcommit、parentおよび3 path/blobを記載しており、HQ P280の後着cutoffではP294文書を収載。P279の未収載状態は遡及変更しない。 |
+
+| 事業51–100代替 P320 | `6a060963377c196540886efa9c91115492a329d9` / P319 `51e4b8b72b526908f8ba6b99f28e83d52643cb6a`。`codex/returns/businesses-51-100-patrol320.md` blob `3d9025bce3e992eba9b1e4480a047bf5d03f23e6` | P320はP294文書がP319を参照したとの記述を含むが、P294の3 blob全てのcutoff収載を示す記録ではない。B51通常名laneの業務証跡としても扱わない。 |
+| CORE P296 | `400610cf85428b502942670cb13b4d6f096fb8a1` / parent `73ebe8fa2560e3004c712ed9ad0dc064136f6264`。`codex/returns/core.md` blob `e9bdbf66d0d2587399f61e48baa538099d1d2590` | P294参照を確認できず、CORE P296はP294より前のcutoff。 |
+| Build P273 | 開始時の実測refに未着 | 本文未着・未読のため、P294収載は未確認。 |
+
+以上は各Git返却文書の本文・path・blobによる収載記録の照合であり、追跡表の公式状態や顧客業務の実行証跡の独立確認ではない。HQ・Buildの後着本文が未着の範囲は未確認のまま残す。
+
+### 継続する未取得・未解消項目
+
+- 正規trackerの所在、custodianとACL、実担当者のassignment/claim、公式照合日fieldと最新audit eventの原票および本部照合。
+- P210 cutoff、P283 parent表記、Build P267／Commercial P286 cutoff差、B16 P276／Build P262 blob差、B51 P304内P303参照差の権威原典。
+- B51 canonical laneの現行業務状態・原票・owner/claim・receipt/QA。
+- Build P273の後着cutoffでのP294収載確認。HQ P280の後着cutoffではP294の3文書参照を確認済み。P294記録の「公式最新照合日」は未取得のまま。
+
+照会文は送信していない。STOP・HOLD50を維持し、判定変更・PASS格上げは行っていない。未取得値は補完していない。
+
+**やりのこしたことは？（巡回295）** 上記の未取得原票・権威原典の取得と本部照合、B51 canonical laneの原票確認、未着のBuild P273本文の到着後確認が残る。HQ P280は作業中後着cutoffとして本文・blobを確認済み。
