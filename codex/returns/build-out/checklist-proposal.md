@@ -1253,3 +1253,19 @@ HQ P280はCommercial P294の文書参照を収載し、Commercial P295もBuild P
 ### 巡回273後着 — B51代替P321（判定据置き）
 
 P321と後続のHQ/Build/B1文書はP319/P320のcommit参照を照合する記録であり、B51の業務原票・現owner/claim・QA/受入証跡ではない。未取得のままのため、20項目は現行本体と同一に据置き。判定変更0・PASS格上げ0。本体未編集。詳細は[巡回273記録](patrol-273.md)。
+## 巡回274同期（現行本体に据置き）
+
+参照：`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、`acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`。今回取得したのはGit文書参照・cutoffとjob latest-run metadataであり、業務原票による判定変更根拠ではない。proposalは本体と一致する以下の判定を維持する。
+
+| 項目 | 現行判定 | 巡回274後 |
+|---|---|---|
+| 01、02、03、19 | PASS | 据置き |
+| 05 | Difference found | 据置き |
+| 04、09、10、11、12、16、17、18、20 | In progress | 据置き |
+| 06、07、08、13、14、15 | Not retrieved | 据置き |
+
+判定変更0、PASS格上げ0。本体は編集していない。証跡cutoffと未取得項目は[巡回274記録](patrol-274.md)を参照。
+
+### 後着HQ P281・Commercial P296・CORE P297
+
+後着文書もcutoff・blob参照の確認であり、業務原票/実機証跡を追加しない。Commercial P296は同branchのCORE parent文書誤記を訂正したが、Build P273の記載は未訂正。判定変更0、PASS格上げ0。20項目は引き続き現行本体の判定に同期して据置き、本体は編集しない。

@@ -1887,3 +1887,20 @@ This is a point-in-time latest-run peek, not full history or proof of all daily 
 | `6b05900f418481918dd2d08bec65ef5a` | active | `15afb504-febc-8329-aec0-caf73caa02ab` / 12/04 08:45 / 08:47:20–08:50:16 | unknown |
 
 Metadataの `completed` とrun/result ID一致は、宛先受領、業務適用、重複なしを証明しない。receipt、settings audit、宛先側accepted/rejected/applied event、同一business/idempotency keyによる独立重複照合、全run履歴は未取得。今回も独立重複判定なし。job/queue変更、再有効化、手動実行、再送なし。閉じる情報源は既存7 IDの完全なrun/result history、配信receipt、actor/time/before-after付きsettings audit、宛先eventと同一業務key監査。
+## 巡回274 — 2026-12-04 09:21 JST頃 read-only peek
+
+既知の7 IDを個別peek。作成・設定変更・再有効化・手動実行・再送はしていない。各API latest-run metadataのみで、全run履歴や配信結果ではない。時刻はUTCからJSTに換算。7件すべてlatest result run IDとrun IDが一致し、返却statusはcompleted。delivery statusは全件unknown。
+
+| ID | 状態 | latest run / 予定 / start–end (JST) | 配信・照合 |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | active/enabled | `e6fa4e35-4938-832f-866f-12cd3ad2a2d0` / 12/04 09:00 / 08:56:04–09:01:16 | completed、result一致、unknown。|
+| `6b05b6cd1e708191a9afb52a252cdfbe` | active/enabled | `15d19ff5-76f4-8323-8dd5-8f364ea5326a` / 12/04 09:09:49 / 09:08:11–09:11:04 | completed、result一致、unknown。|
+| `6b0637c0d84c81918b39426079e2bdbe` | finished/disabled | `5159a553-8018-8332-a65a-06faa58a1a75` / 11/30 23:00 / 23:01:48–23:07:57 | completed、result一致、unknown。|
+| `6b0613a89ce081918c5eafe9357893c6` | active/enabled | `e42b0ed3-5cc4-832c-9a7a-eba7f5c23c00` / 12/03 21:30 / 21:26:02–21:34:55 | completed、result一致、unknown。|
+| `Automation_ef584e3760788191bc70294b263500b4` | active/enabled | `010aa6f5-1a9c-832f-aea5-3f660d5e6cb8` / 12/04 08:00 / 08:03:36–08:07:09 | completed、result一致、unknown。|
+| `6b05ba93e590819189c44d2e0b766710` | active/enabled | `3deb7427-f290-8329-a4fb-98e5dee3fd90` / 12/04 09:00 / 08:56:30–08:58:35 | completed、result一致、unknown。|
+| `6b05900f418481918dd2d08bec65ef5a` | active/enabled | `15afb504-febc-8329-aec0-caf73caa02ab` / 12/04 08:45 / 08:47:20–08:50:16 | completed、result一致、unknown。|
+
+**観測の限界:** 6件active/enabled、1件finished/disabled。latest-run欄はAPIが返した直近1件であり、当日の全発火・結果を網羅しない。配信receipt、settings/config audit、宛先accepted/rejected/applied event、同一業務key/idempotency keyの宛先側照合なし。したがって配信成功・重複なし・業務適用は判定しない。既存7 IDの全履歴も未取得。閉じる情報源は各IDの完全なrun/result history、配信custodianのreceipt、変更履歴、宛先eventと同一key監査。
+
+後着HQ P281・Commercial P296・CORE P297のGit本文も、7 jobの全履歴・配信receipt・settings audit・宛先event・独立重複照合を新規に提供しない。今回のjob観測値は上記09:21 JST peekに限る。

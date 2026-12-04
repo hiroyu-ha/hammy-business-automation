@@ -5557,3 +5557,14 @@ Checklist参照元はfeat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / blob `dd1
 ### 巡回273 最終後着 — B51代替P321
 
 B51代替refのP321 `83179bc1fbf2fae47d2a4e6c8d7a062a6bcaa4be`（parent P320 `6a060963377c196540886efa9c91115492a329d9`）をfetchし、`codex/returns/businesses-51-100-patrol321.md` blob `fd7cfc494c7e21d3fa2fc932f6c2510aa0270a87`の本文を実読した。P321の記述を基に、Build P272・HQ P280・B1 P292でP319を、Build P272・HQ P280・B1 P292でP320を文書参照として確認。CORE P296ではP319の完全SHA参照を確認できない。これはGit文書内の収載確認であり、業務原票の独立照合ではない。P321本文も5事業/item08の原票・現owner/claim・QA/受入、既報件数の明細・基準時点、P308/P309/P311本部受領・残件数明細、P210訂正原典、通常B51 laneを未取得とする。通常laneを代替返却で補わない。Build P273本文は未着・未読。詳細は[巡回273記録](patrol-273.md)。
+## 巡回274 集約（2026-12-04 JST）
+
+巡回273の完了SHA `ec31696a520b0d789b2410d3ac88fd0aaa20e49b` は開始時のBuild先端と一致。本部記載の`9ee0a4c…`はP272で、実測先端を優先した。開始cutoffではHQ P280、B1 P293、B16 P294、B51代替P321、商業P295、CORE P296を実読。B16 P295は作業中後着として本文を読み、B1 P293参照追記だけを別cutoffで収載した。各返却のcommit/parent/path/blobおよび内容は[巡回274記録](patrol-274.md)。
+
+開始時の実測でB1 P293・B16 P294は依頼文の送信時状態より進んでおり、到着済みとして扱った。再測定でB16 P295を別cutoffで追加。HQ P281、B51代替P322、商業P296、CORE P297は最後の測定時点で未着・未読。部門文書の参照照合は業務原票・owner/claim・HQ独立検証の代替ではない。
+
+Checklist proposalは現行本体`feat@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`と同期して据置き（PASS 01/02/03/19、Difference found 05、In progress 04/09/10/11/12/16/17/18/20、Not retrieved 06/07/08/13/14/15）。判定変更0、PASS格上げ0、本体checklist編集なし。既存7 jobの09:21 JST read-only metadataを台帳へ追記。全件delivery unknown、receipt・宛先側独立重複照合未取得、7日安定は未認定。STOP/HOLD50維持、CMD1020 BLOCKED、対外送信なし、job/設定変更なし。
+
+**やりのこしたことは？** P210 cutoff、B1 P283 parent、B16 P276/Build P262 blob、B51 P304/P303 blobの権威訂正原典、Clarify項目4訂正/private ref inventory、現owner/claimと一次業務原票、B51通常lane、Windows原票11群/CMD1020証跡、7 job全履歴・配信receipt・設定監査・独立重複照合、商業tracker正本と公式照合日、7日安定、未着refの本文確認が残る。
+
+作業中の後着cutoffとしてHQ P281 `72d03478bac8898d27be6597acde15ee9ca357f0`、Commercial P296 `af57463b7dc99b24d4312ac2b496430d85a16345`、CORE P297 `c2cf5ff3694bcae948e5551938458ec138aee38d`を実読した。Commercial P296は同ブランチ内のCORE P296 parent参照を実Git parentへ訂正したが、Build P273の該当行は未訂正。tracker候補の調査記録はあるものの、正規tracker/custodian/公式最新照合日は未確定。CORE P297もWindows原票11群未取得・CMD1020 `BLOCKED`を維持。詳細は[巡回274記録](patrol-274.md)。他の判定は据置き。

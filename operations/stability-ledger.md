@@ -1935,3 +1935,20 @@ job/queueの変更・再有効化・手動実行・再送なし。詳細ID・周
 **発火/結果:** peekで確認した当日予定run metadataはJ1/J2/J5/J6/J7。J1・J6は09:00枠、J2/J5/J7は各欄記載時刻の枠。全発火の完全性は未確認。**配信:** receipt・宛先側accepted/rejected/applied eventなし。**重複:** 同一業務/idempotency keyと宛先eventの独立照合なし。したがって重複の有無は未確認であり「重複なし」とはしない。**復旧:** event履歴未取得のため未確認。**安定日:** 加算なし。receipt・全履歴・復旧・独立重複記録が揃わず7日連続安定は未認定。job/queueは変更せず、手動実行・再送なし。
 
 閉じる情報源：各7 IDの全run/result履歴、配信receipt、settings audit、宛先側event、および同一業務key/idempotency-keyの監査原票。安定日を後埋め・先埋めしない。
+## 2026-12-04 JST — 巡回274（09:21頃、read-only実測、安定日不算入）
+
+既存7 job IDへの個別peekで得たlatest-run metadataを記録。これはAPI上の各ID最新runで、当日全発火の一覧ではない。7件ともstatusはcompleted、latest-result run IDと一致。管理状態6 active/enabled・1 finished/disabled。時刻はJST。
+
+| ID | 当日/最新run ID、予定と実行時刻 | 配信・重複 |
+|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | `e6fa4e35-4938-832f-866f-12cd3ad2a2d0`; 12/04 09:00、08:56:04–09:01:16 | delivery unknown、receiptなし。|
+| `6b05b6cd1e708191a9afb52a252cdfbe` | `15d19ff5-76f4-8323-8dd5-8f364ea5326a`; 12/04 09:09:49、09:08:11–09:11:04 | delivery unknown、receiptなし。|
+| `6b0637c0d84c81918b39426079e2bdbe` | `5159a553-8018-8332-a65a-06faa58a1a75`; 11/30 23:00、23:01:48–23:07:57 | finished/disabled。delivery unknown、receiptなし。|
+| `6b0613a89ce081918c5eafe9357893c6` | `e42b0ed3-5cc4-832c-9a7a-eba7f5c23c00`; 12/03 21:30、21:26:02–21:34:55 | delivery unknown、receiptなし。|
+| `Automation_ef584e3760788191bc70294b263500b4` | `010aa6f5-1a9c-832f-aea5-3f660d5e6cb8`; 12/04 08:00、08:03:36–08:07:09 | delivery unknown、receiptなし。|
+| `6b05ba93e590819189c44d2e0b766710` | `3deb7427-f290-8329-a4fb-98e5dee3fd90`; 12/04 09:00、08:56:30–08:58:35 | delivery unknown、receiptなし。|
+| `6b05900f418481918dd2d08bec65ef5a` | `15afb504-febc-8329-aec0-caf73caa02ab`; 12/04 08:45、08:47:20–08:50:16 | delivery unknown、receiptなし。|
+
+**発火/結果:** 09:21 JST頃にlatest metadataを読み、J1/J2/J5/J6/J7の12/04分が完了表示。全発火の網羅は未確認。**配信:** 7件すべてunknown、receiptと宛先eventなし。**重複:** 同一業務key/idempotency keyと宛先eventの独立照合なし、重複有無は未確認。**安定:** この観測だけで7日条件を満たさず、本日を安定日として加算しない。**必要な情報源:** 既存7 IDの完全run/result history、各配信receipt、settings audit、宛先accepted/rejected/applied eventと同一業務key照合。ジョブ変更・新規作成・再有効化・手動実行・再送なし。
+
+後着のHQ P281・Commercial P296・CORE P297は、日次run/配信・宛先側receipt・独立重複照合の証跡ではない。本日の安定日判定・加算に変化なし。

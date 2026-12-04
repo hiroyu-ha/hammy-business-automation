@@ -3506,3 +3506,13 @@ Checklistはfeat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / blob `dd1b16165bca
 ### 巡回273 最終後着 — B51代替P321
 
 B51代替P321 `83179bc1fbf2fae47d2a4e6c8d7a062a6bcaa4be` / parent `6a060963377c196540886efa9c91115492a329d9`、`codex/returns/businesses-51-100-patrol321.md` blob `fd7cfc494c7e21d3fa2fc932f6c2510aa0270a87`を実読。P321本文が報告するP319のBuild P272/HQ P280/B1 P292収載と、P320後着の収載は該当Git文書で参照を照合した。CORE P296はP319完全SHAの参照なし。5事業・item08全50件の原票、current owner/claim、QA/受入、既報数値の根拠、P210訂正原典、B51通常laneは未取得。P321は代替laneであり通常lane/業務原票を代替しない。Build P273本文は最終観測で未着。詳細は[巡回273記録](../returns/build-out/patrol-273.md)。
+## 巡回274（2026-12-04 JST）
+
+- 前回Build P273 `ec31696a520b0d789b2410d3ac88fd0aaa20e49b`は開始時ls-remote先端と一致。本部開始時値`9ee0a4c…`はP272であり、現在の実測P273を採用。
+- 開始cutoffの部門先端：HQ P280 `0797b43fd9dd077a1eaa1dcbd43d453cc759d1e8`、B1 P293 `fa9bf8f07569efcfa24161856b25e99128b2fd5c`、B16 P294 `8bfcc7ad4dbdea71434d45b5f137ea912b187b3c`、B51代替P321 `83179bc1fbf2fae47d2a4e6c8d7a062a6bcaa4be`、商業P295 `c3f0e898f952ddeb9e2e2b301f0f22df6b2592cc`、CORE P296 `400610cf85428b502942670cb13b4d6f096fb8a1`。返却blob・本文の要旨は[巡回274](../returns/build-out/patrol-274.md)。
+- B1 P293とB16 P294は送信時の予想より先へ進んでいたため実測値を採用。作業中後着のB16 P295 `cdb7b6a28f66e54fb5d2af1cbe81fd417cf78164` / parent P294はB1 P293のcommit/path/blob参照を4行追記。別cutoffとして読了・記録。
+- 最終確認時にHQ P281、B51代替P322相当、商業P296、CORE P297は未着・未読。B51通常名laneも未取得。
+- Commercial P295が記したCORE P296 parentと実Git parentが不一致。P210 cutoff、B1 P283 parent、B16 P276/Build P262 blob、B51 P304/P303 blob、Clarify #4/private inventory、業務原票/owner/claim、Windows11群/CMD1020、job receipt/監査/宛先照合、tracker正規所在・公式日付、7日安定は未取得・未解消。
+- Checklist本体は`feat@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`/blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`に照合。判定変更・PASS格上げなし。既存7 jobは09:21 JST read-only metadataをjobs dossier・stability ledgerへ記録、安定日加算なし。
+- STOP/HOLD50維持。対外送信・応募・投稿・納品なし。ジョブ/設定変更なし。
+- 作業中後着cutoff：HQ P281 `72d03478bac8898d27be6597acde15ee9ca357f0` / `hq.md` blob `619ee189997a9a01ae5acabe8cce37e1a1cafe1c`、Commercial P296 `af57463b7dc99b24d4312ac2b496430d85a16345`（3文書blobはpatrol-274表参照）、CORE P297 `c2cf5ff3694bcae948e5551938458ec138aee38d` / `core.md` blob `408a91951bc73282ee5c21de0e645011cb4fc090`を実読。Commercial P296で商業側のCORE親SHA誤記は訂正されたがBuild P273記載は残存。商業tracker候補は正規tracker/公式照合日を確定しない。B51代替P322は終了cutoffで未着。
