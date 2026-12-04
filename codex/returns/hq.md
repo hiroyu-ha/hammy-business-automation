@@ -11679,3 +11679,9 @@ P210 cutoff表不一致とClarify項目4は未解決のまま維持した。P210
 P210 cutoff表不一致とClarify項目4は未解決のまま維持した。P210訂正原典、Clarify #4訂正commit/private ref全件一覧、P266/P267の権威時点記録、既知参照差の訂正原典、各部門のowner/claim・業務原票・receipt/QA、B51通常lane、Commercial tracker正本・custodian・公式照合日、Windows原票11群/CMD1020、既存7 jobの履歴・監査・receipt・宛先側独立照合・7日安定記録は未取得または未確認。未取得情報および原票の所在・持ち主は推測で補っていない。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回348）** P210訂正原典、Clarify項目4の訂正commit/private ref全件一覧、P266/P267の権威記録、既知参照差の訂正原典、部門別owner/claim・業務原票・receipt/QA、B51通常lane、Commercial tracker正規情報、Windows原票11群/CMD1020証跡、既存7 jobの監査・receipt・独立重複照合・7日安定記録の取得・照合が残る。
+
+#### 追記：さらに後着したB51 P405相当（別cutoff）
+
+P403後着の確認後に再 `git ls-remote` を行い、B51 refがP404 `67259d0167f7baf70fc65f485ccf8d3e27b92416` からP405相当 `db27fd6a5263cb80b66c10bfe08ac24c441416ba` へ進んだため、再fetchして別cutoffとして実読した。P405はP404の子、subject `Record businesses 51–100 patrol 405 verification`、Git時刻2026-12-05 00:34:02 JST。変更pathは `codex/returns/businesses-51-100.md`、blob `cf5e8cd52d06cbe2670686cb8261e00e2bedb14f`。差分はP404本文・親・blobとBuild P341、B1 P360、B16 P359、Commercial P351、CORE P371の公開ref照合を記した巡回405検証節の追加。P405本文も通常レーンの業務原票・独立ref・owner/claim・receipt/QAを提示していない。したがって通常pathがP405まで更新された事実と、B51通常laneの実業務証跡の取得は区別する。代替返却pathはP402相当blob `1ca47d53fefc5d54b9ead490371cf4d63c5df084` のまま。
+
+P405取得後の再 `git ls-remote` でHQ `85ddb2b5b6d994eb755b61fb565b5ba36e407412`、Build `0579d7c90feba925319df9f9fa2014f2f1c6b222`、B1 `5f2bfecbd8b16310fd0416e97edd3c770f512d23`、B16 `9fedaec8ef94f4f728941a675363796b11842af9`、B51 `db27fd6a5263cb80b66c10bfe08ac24c441416ba`、Commercial `26cb777ad4a01c383b52f6445362901a9e257634`、CORE `3e12e5f27fb3d9953c5373e59a08d8342bf60db8`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` を確認した。B51以外に追加前進なし。
