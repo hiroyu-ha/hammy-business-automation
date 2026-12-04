@@ -250,3 +250,10 @@ HQ P313、B1 P330、B16 P326、B51代替P365相当、商業P324、CORE P338をcu
 公開Git cutoffを実読：HQ P321、B1 P335、B16実測P333（指示P334）、B51代替P376/P377、商業P329/P330、CORE P347。P210・Clarify #4・P372 SHA差は未解決。業務原票/owner/claim/receipt/QA、B51通常lane、Windows 11群/CMD1020、7 jobの運用証跡・安定記録、tracker正本情報は未取得。既存項目の判定およびPASSは変更しない。STOP/HOLD50維持。詳細`../codex/returns/build-out/patrol-316.md`。
 巡回316後着B1 P336・B16 P334・CORE P348を本文で確認。P210/Clarify #4・P372不一致未解決。新規証跡不足のため判定/PASS変更なし。詳細`../codex/returns/build-out/patrol-316.md`。
 巡回316後着HQ P322も実読しcutoff別に記録。P210/Clarify #4は未解決、判定/PASS据置き。詳細`../codex/returns/build-out/patrol-316.md`。
+
+
+## 巡回317証跡更新
+
+公開文書cutoffを実読。P210/Clarify #4/P372差は未解消、業務原票・owner/claim・receipt/QA、B51通常lane、Windows 11群/CMD1020、7 job証跡、商業tracker原票は未取得。20項目の判定・PASS変更なし。STOP/HOLD50維持。詳細`../codex/returns/build-out/patrol-317.md`。
+
+巡回317後着HQ P324 `2b39d149d05fc08a145769480772c29f1f3c7d36` を本文確認し別cutoffとして追記。業務一次証跡の追加取得なし。20項目の判定・PASS変更なし。STOP/HOLD50維持。詳細`../codex/returns/build-out/patrol-317.md`。

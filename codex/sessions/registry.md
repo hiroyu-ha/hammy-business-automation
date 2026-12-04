@@ -3863,3 +3863,10 @@ HQ/BuildのP329記述差とB16 P324/P325番号差は原典未取得で未解消�
 Build P315報告`380e779c69d0c485a070777ec2c043b45b346c1d`は開始時ls-remote先端と一致。HQ P321、B1 P335、B16実測P333（指示P334）、B51代替P376→後着P377、商業実測P329→後着P330、CORE P347をcutoff別に記録。P372誤記SHAの訂正commitは未確認。P210・Clarify #4未解決。STOP/HOLD50、判定/PASS据置き。詳細`../returns/build-out/patrol-316.md`。
 巡回316後着cutoff：B1 P336 `1de26e57ac31f7e4977663dbefd9e98dd0d3ffe4`、B16 P334 `3eb19d1ffe106cf77ff7db00ea5932c4948aae8a`、CORE P348 `f011fed7dcc6ca16ba5d210d141debc354eba3f3`を別記録。詳細`../returns/build-out/patrol-316.md`。
 巡回316後着HQ P322 `a5d2c79266ad8714dc91530b16440e834b2ae9eb`（parent P321 `e138d2eebe39c9a948fb961e21d259a50e8eff29`）を別cutoffとして記録。詳細`../returns/build-out/patrol-316.md`。
+
+
+## 巡回317
+
+巡回316報告SHA `8ff26933518a63c41d68ccebf47c95b7b6be44d0` は開始時ls-remoteと一致。開始cutoff HQ P323/B1 P336/B16 P335/B51代替P378/商業P331/CORE P349。後着B51 P379/B1 P337/CORE P350。P372訂正commit未確認・未解消。時刻表示9秒差も原典未取得。詳細`../returns/build-out/patrol-317.md`。
+
+巡回317後着HQ P324 `2b39d149d05fc08a145769480772c29f1f3c7d36`（parent P323 `e5af054e95baa5aa82750ba444c1c1d2073e63d1`、blob `425e819e7454117fd9147632bdc49b0c060e0d86`）を本文照合し、P323開始cutoffとは別に記録。詳細`../returns/build-out/patrol-317.md`。

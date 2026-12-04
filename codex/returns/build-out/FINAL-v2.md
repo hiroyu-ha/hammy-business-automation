@@ -5916,3 +5916,10 @@ push前再測定で後着したB51代替P374 `e5158499c5c0f874d315e24b5a4f4f2a77
 巡回315報告SHA `380e779c69d0c485a070777ec2c043b45b346c1d` は開始時build-out先端と一致。開始cutoffはHQ P321、B1 P335、B16実測P333（指示P334）、B51代替P376、商業実測P329（指示P330）、CORE P347。作業中後着のB51代替P377・商業P330は別cutoffで本文確認。P372 SHA訂正commitは確認できず、不一致未解消。P210・Clarify #4も未解決。通常B51 lane、業務原票/owner/claim/receipt、Windows原票11群・CMD1020証跡（BLOCKED）、7 job運用証跡・7日安定、商業tracker正規情報は未取得。詳細は`patrol-316.md`。STOP/HOLD50維持、判定・PASS変更なし。
 巡回316中の後着cutoff：事業1–15 P336、事業16–50 P334、CORE P348を別記録として実読。詳細・blob/parent・未取得境界は`patrol-316.md`。通常B51 lane未確認、P210/Clarify #4未解決。
 巡回316の後続追測でHQ P322（`a5d2c79266ad8714dc91530b16440e834b2ae9eb`）を別cutoffとして実読。詳細`patrol-316.md`。P210/Clarify #4未解決。
+
+
+## 巡回317 cutoff追記
+
+開始時にBuild P316 `8ff26933518a63c41d68ccebf47c95b7b6be44d0` と報告SHAの一致を確認。HQ P323、B1 P336、B16 P335、B51代替P378、商業P331、CORE P349を本文実読。後着cutoffはB51代替P379、B1 P337、CORE P350。P372訂正commitなし・不一致未解消。巡回315画面時刻/Workedは9秒差の出所未確定。P210・Clarify #4未解決。詳細`patrol-317.md`。
+
+巡回317後着HQ P324 `2b39d149d05fc08a145769480772c29f1f3c7d36`（parent P323 `e5af054e95baa5aa82750ba444c1c1d2073e63d1`、本文/blob照合済み）を別cutoffとして追記。詳細`patrol-317.md`。

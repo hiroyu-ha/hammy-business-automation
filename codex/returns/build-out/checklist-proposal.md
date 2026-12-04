@@ -1647,3 +1647,10 @@ HQ P313、B1 P330、B16 P326、B51代替P365相当、商業P324、CORE P338をcu
 開始時に実読したcutoff：HQ P321、B1 P335、B16実測P333（指示上P334）、B51代替P376、商業実測P329（指示上P330）、CORE P347。後着B51代替P377と商業P330は別cutoff。P372訂正commit未確認。P210 cutoff差・Clarify #4未解決。通常B51 lane、現owner/claimと業務原票、Windows 11群/CMD1020証跡、7 job receipt/監査/独立照合・7日記録、商業tracker正本情報は未取得。判定・PASSは据置き、STOP/HOLD50維持。詳細`patrol-316.md`。
 巡回316後着：B1 P336、B16 P334、CORE P348は別cutoffで実読。業務証跡を補完したとは扱わず、既存判定/PASS変更なし。詳細`patrol-316.md`。
 巡回316後着HQ P322を別cutoffで実読。業務一次証跡の追加取得なし。判定/PASS変更なし。詳細`patrol-316.md`。
+
+
+## 巡回317照合
+
+HQ P323、B1 P336/P337、B16 P335、B51代替P378/P379、商業P331、CORE P349/P350の公開本文をcutoff別に確認。P372 SHA不一致・P210・Clarify #4未解決。業務原票/owner/claim/receipt等の取得なし。判定・PASS変更なし、STOP/HOLD50維持。詳細`patrol-317.md`。
+
+巡回317最終測定後着HQ P324 `2b39d149d05fc08a145769480772c29f1f3c7d36` も本文照合し別cutoffで追記。新たな業務一次証跡は得られておらず、P210/Clarify #4未解決、STOP/HOLD50維持。詳細`patrol-317.md`。
