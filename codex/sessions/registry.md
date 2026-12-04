@@ -3536,3 +3536,20 @@ P293の文書参照はHQ P281/Build P274/B16 P295後着追記/Commercial P296で
 
 
 追加後着cutoffとして事業1–15 P295 `384bf0a7a284dc842c41eb4f95bc18fa549d4d71` / parent P294 `916a16033d08a3d2d79b9cdf6f4cb0e343d10d6f`、返却blob `e87b2b637032765d706c6ba099eb4444bce43c43`を読了。P295本文のP294収載表はHQ P282/B16 P295/Commercial P297を明示参照、Build P274/B51代替P322/CORE P298は完全なP294参照なしと記す。これは文書cutoffの差であり、各refにおける未記載以上の不存在や業務原票の不在とは断定しない。
+
+
+## 巡回276 — 部門返却cutoffと未取得状態（2026-12-04 JST）
+
+巡回275完了SHA fd8847525309a420d196c17e962deff5d945918a は開始時ls-remoteと一致。今回の取得先端はHQ P282 3b238bcc47a9de226202ed12d36e0c7a137a5dd8、B1 P295 384bf0a7a284dc842c41eb4f95bc18fa549d4d71、B16 P296 341aeedb4cd42d8041ba49af1a6423151ca97ef1、B51代替P324 f91c9b6cd910ff7a1430671d80b9be3d0db82b3f、Commercial P298 f1ebf72a77c041bb163e21799e921140c257ba79、CORE P299 ac1446980f2b7403a9d6be814fe7615e38b70ecd。本文path/blob・parentと各cutoffの読了範囲は[巡回276](../returns/build-out/patrol-276.md)。
+
+B16 P296は、Build P275のP295表記（P294追記SHA cdb7b6a…）と実P295（9b5893…、blob 5eb1b5…）の文書差を指摘。訂正原典なし、差は未解消として追記し、旧記録を改変していない。B51代替P324はP323の文書参照をBuild P275/B16 P296/Commercial P298/CORE P299で照合したと報告し、実文書も参照確認。HQ P282/B1 P295の収載なし。通常名B51 pathはblob 88e54edfef2845a68937cdfed037e07e70a2d5c9で、最終変更P177。代替laneは通常laneの代わりにならない。
+
+Checklist proposalはfeat本体7c5bc3676093a65d7c60865734f8ca683a3f5dc5 / acceptance/checklist-20.md blob dd1b16165bcaf1d9b6c787953464a0cf4548dd1eへ同期。判定変更0、PASS格上げ0。本体未編集。既存7 jobは09:59頃read-onlyで6 active/1 finished-disabled、latest run/result completed・ID一致、delivery unknownを観測。receipt/audit/宛先独立重複照合なし、7日安定未認定。STOP/HOLD50維持、CMD1020 BLOCKED、対外送信なし。
+
+**未取得・未解消:** P210 cutoff訂正原典、B1 P283 parent/B16 P276・Build P262 blob/B51 P304・P303 blob/Build P273 CORE parent差、P295番号/SHA差の訂正原典、Clarify項目4訂正とprivate ref inventory。部門別current owner/claim・業務原票、B51通常lane、Windows原票11群/CMD1020 issuer・実行・receiver証跡、既存7 job全履歴・receipt・settings audit・宛先側独立重複照合、商業tracker正規所在/custodian/公式照合日、7日安定。
+
+### 巡回276 作業中後着cutoff
+
+再測定で到着したB1 P296 `9e08d8ad9d0400a444e2844c70eaf0faec40cc27` / parent P295 `384bf0a7a284dc842c41eb4f95bc18fa549d4d71` / `codex/returns/businesses-1-15.md` blob `5b6964f42e8653e08acff248005583958342acdc` と、CORE P300 `35b6509eb9ff56768663f3fc0d145e36314f6a6e` / parent P299 `ac1446980f2b7403a9d6be814fe7615e38b70ecd` / `codex/returns/core.md` blob `d44f8b8afc302db6676f7469d000c52e20f5e148`を、別cutoffとして本文実読。B1 P296はP295のref/blob・文書収載を再掲した自己点検で、Build P275のP295番号/SHA差を解く訂正原典なし。CORE P300はP299 cutoff/未取得内容の再掲で、新しい原票・受領証跡なし。両者ともHQ独立検証や業務原票照合とは扱わない。
+
+巡回276の開始cutoffはHQ P282、B1 P295、B16 P296、B51代替P324、商業P298、CORE P299。本文・blob一覧は[巡回276](../returns/build-out/patrol-276.md)。Checklist 20項目は変更なし、PASS格上げなし。P210/parent/blob訂正原典、Clarify #4/private全ref、owner/claimと業務原票、B51通常lane、Windows11群/CMD1020証跡、job receipt/audit/独立重複照合、商業tracker正本/公式日付、7日安定は未取得・未解消または未成立。CMD1020 BLOCKED、STOP/HOLD50。

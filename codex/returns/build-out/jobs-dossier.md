@@ -1911,3 +1911,12 @@ Metadataの `completed` とrun/result ID一致は、宛先受領、業務適用�
 既知の7 IDを個別peek。設定・schedule変更、再有効化、手動run、再送なし。APIのlatest-run metadataのみを観測し、全発火履歴やdelivery記録とは扱わない。6件active/enabled、1件finished/disabled。7件ともlatest-run status `completed`でlatest result run ID一致、delivery status `unknown`。詳細なID別run ID・実行時刻は[巡回275記録](patrol-275.md)参照。
 
 当日latest metadataがあるのはJ1/J2/J5/J6/J7。全jobの当日発火一覧、delivery receipt、settings audit、宛先側accepted/rejected/applied eventは未取得。run/result ID一致はdeliveryや業務適用の証明でなく、宛先側の同一key照合がないため重複有無は未確認。7日安定は未認定・本日分を加算しない。閉じる情報源は各jobの全run/result history、delivery receipt、actor/time/before-after付きsettings audit、宛先eventと同一業務/idempotency key台帳。
+
+
+## 2026-12-04 JST — 巡回276（09:59頃、read-only latest metadata）
+
+既存7 IDを個別peekした。管理状態は6 active/enabled、1 finished/disabled。各API latest runは7件completedでresult IDとrun IDが一致。delivery statusは全件unknown。時刻はJST、詳細と完全IDは[巡回276記録](patrol-276.md)。payload本文は記録・出力していない。
+
+当日予定としてpeekで確認したlatest metadataは6件。全履歴・当日全発火・配信成功・業務適用は未確認。delivery receipt、settings audit、宛先側accepted/rejected/applied eventがないため、独立した重複照合は未実施で重複有無は未確認。jobの変更・作成・再有効化・手動実行・再送なし。
+
+巡回276の後着cutoff（B1 P296・CORE P300）にもjob配信receipt、settings audit、宛先側accepted/rejected/applied記録、同一業務/idempotency keyの照合証跡は追加されていない。09:59頃の7 ID read-only観測を超える発火・配信・重複の主張はしない。重複は未確認、7日連続安定は未認定。ジョブ変更・実行・再送なし。

@@ -1959,3 +1959,10 @@ job/queueの変更・再有効化・手動実行・再送なし。詳細ID・周
 7つの既存automation IDを個別peek。6 active/enabled、1 finished/disabled。latest result IDとlatest run IDは7件とも一致、status completed、delivery unknown。ID別metadataは`codex/returns/build-out/patrol-275.md`の表を参照。J1/J2/J5/J6/J7は当日予定run metadataを確認。これはAPIのlatest記録で全発火を網羅しない。
 
 receipt・設定監査・宛先event・同一業務/idempotency keyの独立重複照合は未取得。重複有無は未確認。7日連続安定に必要な証跡が不足するため、安定日数は加算しない。jobの変更・作成・再有効化・手動実行・再送なし。
+
+
+## 2026-12-04 JST — 巡回276（09:59頃、read-only観測）
+
+既存7 IDのlatest metadataをpeek。6 active/enabled、1 finished/disabled。7件ともlatest runはcompleted、result ID一致、delivery unknown。run ID・時刻は[巡回276記録](../codex/returns/build-out/patrol-276.md)。当日発火の完全一覧ではなく、配信receipt・settings audit・宛先event・独立重複照合も未取得。重複の有無は未確認。証跡が不足するため本日を安定日として加算せず、7日連続安定は未認定のまま。job設定・実行状態の変更、手動実行、再送なし。
+
+後着B1 P296・CORE P300（巡回276）は文書の追加cutoffであり、job発火・配信receipt・宛先イベントの記録ではない。09:59頃に観測した7 IDの状態だけを保持し、後着文書から重複有無や安定日数を補っていない。独立重複照合は未実施、7日連続安定は未認定。

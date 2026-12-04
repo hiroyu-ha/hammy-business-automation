@@ -1294,3 +1294,37 @@ B51代替P323の後着文書もcutoffとして記録した。代替laneの文書
 
 
 後着B1 P295はP294のcutoff参照整理で、一次記録やowner/claim・receipt/QAを追加しない。Checklist判定は据置き。
+
+
+## 巡回276 — 現行本体との照合（判定据置き）
+
+同期元：feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5、acceptance/checklist-20.md blob dd1b16165bcaf1d9b6c787953464a0cf4548dd1e。今回の部門返却は文書cutoffと参照確認で、一次業務原票・独立受入証跡は追加していない。各項目を本体のstatusに同期し据え置く。
+
+| # | 本体status | P276扱い |
+|---|---|---|
+| 01 | PASS | 据置き |
+| 02 | PASS | 据置き |
+| 03 | PASS | 据置き |
+| 04 | In progress | 据置き |
+| 05 | Difference found | 据置き |
+| 06 | Not retrieved | 据置き |
+| 07 | Not retrieved | 据置き |
+| 08 | Not retrieved | 据置き |
+| 09 | In progress | 据置き |
+| 10 | In progress | 据置き |
+| 11 | In progress | 据置き |
+| 12 | In progress | 据置き |
+| 13 | Not retrieved | 据置き |
+| 14 | Not retrieved | 据置き |
+| 15 | Not retrieved | 据置き |
+| 16 | In progress | 据置き |
+| 17 | In progress | 据置き |
+| 18 | In progress | 据置き |
+| 19 | PASS | 据置き |
+| 20 | In progress | 据置き |
+
+判定変更0、PASS格上げ0。本体checklistは編集していない。P276のref/blob、Build P275とB16 P296のP295 SHA呼称差、未取得項目は[巡回276記録](patrol-276.md)。
+
+### 巡回276後着cutoff反映
+
+B1 P296 (`9e08d8ad9d0400a444e2844c70eaf0faec40cc27`, `businesses-1-15.md` blob `5b6964f42e8653e08acff248005583958342acdc`) とCORE P300 (`35b6509eb9ff56768663f3fc0d145e36314f6a6e`, `core.md` blob `d44f8b8afc302db6676f7469d000c52e20f5e148`) を作業中の後着として別cutoffで実読した。どちらも文書参照・既知未取得の再整理で、新しい業務原票や判定根拠を含まない。項目01–20の判定は前掲表から変更なし。判定変更0、PASS格上げ0。本体は編集していない。
