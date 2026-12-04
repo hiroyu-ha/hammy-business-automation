@@ -161,3 +161,9 @@ HQ P308・B1 P324・B16 P321・B51代替P359・商業P320・CORE P332をcutoff�
 追加後着の商業P321も実読。一次証跡による未取得項目の解消なし、20項目の判定変更・PASS格上げなし。詳細 `codex/returns/build-out/patrol-302.md`。
 
 後着B1 P325も文書cutoffとして確認。一次証跡による解消なし、20項目判定・PASS据置き。詳細 `codex/returns/build-out/patrol-302.md`。
+
+## 巡回303
+
+HQ P309・B1 P325・B16 P322・B51代替P360・商業P321・CORE P333をcutoff別に実読。P210/Clarify #4未解決。20項目の判定変更・PASS格上げなし。STOP/HOLD50、CMD1020 BLOCKED維持。詳細 `codex/returns/build-out/patrol-303.md`。
+
+後着B51代替P361・CORE P334を確認。20項目判定・PASS据置き、STOP/HOLD50維持、CMD1020 BLOCKED。詳細 `codex/returns/build-out/patrol-303.md`。

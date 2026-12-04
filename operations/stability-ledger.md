@@ -2148,3 +2148,9 @@ B51代替P358・CORE P332後着本文にも既存7 jobの安定運用を証す�
 後着商業P321本文からも、7日安定を示す独立運用原票は追加なし。安定日数の加算なし。詳細 `codex/returns/build-out/patrol-302.md`。
 
 後着B1 P325本文も7日安定の独立運用原票ではないため、安定日数の加算なし。詳細 `codex/returns/build-out/patrol-302.md`。
+
+## 巡回303
+
+最新cutoff本文に7日連続安定を裏付ける独立run/receipt/audit/宛先eventなし。安定日数を加算しない。ジョブ等の変更なし。STOP/HOLD50維持。詳細 `codex/returns/build-out/patrol-303.md`。
+
+後着B51代替P361・CORE P334も7日安定を示す独立run/receipt/auditではなく、安定日数を加算しない。詳細 `codex/returns/build-out/patrol-303.md`。

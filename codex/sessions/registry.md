@@ -3768,3 +3768,9 @@ B1 P316 指示SHA `181eeff8b5eb7bda6e1b4c2f7cae02fc5ba4eafb` はobject不在。�
 巡回302後着商業P321 `7b9a7ecec6022cf4627550e752b7c7f5ca7768d5` / parent P320 `4fe8608d94cf13ce899ad9d3d98a868dc884e191`; execution blob `4f6805a6687bde6d319a4e66f128f7b87101c3de`, handoff `f80ab23a96bc539941223780839755d25e0b95dc`, division `0926be9d204e3580562a01e1c690068470979148`。詳細 `codex/returns/build-out/patrol-302.md`。
 
 巡回302後着B1 P325 `abbdfab0c91871f53ca22ede2929e1151a02bcdc` / parent P324 `8658cd26a8ed31399608bcf5841a72b28e4222d1`; blob `519dbae9be789582d51e5a816aa900182a2c74c6`。P324 tuple参照のcutoff差を記録。詳細 `codex/returns/build-out/patrol-302.md`。
+
+## 巡回303
+
+巡回302報告SHA `d5ea61e8b35797e57a1736a907418c62ff0eaf6c` は開始時Build先端と一致。開始cutoff: HQ P309 `d81cf4f028a93e5901c205812abf50109fc27477`; B1 P325 `abbdfab0c91871f53ca22ede2929e1151a02bcdc`; B16 P322 `860779b1dc56115cf0408ee51c06fd5c6017a704`; B51代替P360 `50868d8a24369a320b5fba72bb89b13a7079306d`; 商業P321 `7b9a7ecec6022cf4627550e752b7c7f5ca7768d5`; CORE P333 `659f61a64b6139d59834cb4c4e55fd7a5fb388c2`; Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。詳細 `codex/returns/build-out/patrol-303.md`。
+
+巡回303後着cutoff: B51代替P361 `dfebd3db0972052cd1e9c1134cbf76ff2af4501d`（blob `a8160556e67e20488c8018962e7ebd320554b2f7`）、CORE P334 `c056c54f9afa06a8f7ffa7d2c1a4a08f3d37b862`（blob `3ac4df74e4a678ad183641434a9dad5d922511d3`）。本文読了、別cutoff。詳細 `codex/returns/build-out/patrol-303.md`。
