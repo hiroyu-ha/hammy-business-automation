@@ -3305,3 +3305,21 @@ P324の完全tupleはHQ P313、Build P307、B1 P330、B16 P326で確認。B51代
 公式最新照合日は未取得。P210 cutoff表不一致・Clarify項目4は未解決。tracker等の原票、B51通常lane業務証跡、Windows/CMD1020、既存job証跡も未取得。
 
 後着CORE P340 `591c513e5a4fea39f42c7fe4a540703b932c4fe4`（parent P339 `7ad9f00460662d058a208248d6943b00df12f317`、`codex/returns/core.md` blob `0ba8b316367345b7542cf8ea32d329afc8996eb2`）ではCommercial P325のowner-handoff blobのみpartial参照し、execution/divisionを含む完全tupleとP339 SHAは確認できない。当該文書cutoffの所見であり、他cutoffへ一般化しない。公式最新照合日は未取得、P210・Clarify #4は未解決。
+
+## 巡回327 — P326と後続公開cutoff
+
+巡回326報告SHA `465f5c2b431c0ba969aadda62b5bdfb0ffbd4db3` は開始時ls-remote先端と一致。P326 parentはP325 `0bdc9a80997041bb72f19cfa6916dcb67ab002dd`。execution/handoff/division blobは `4d6974708ed2651dada0df75b3424bc04f4fa9d8` / `93d0e6fbe5dbd24225635fc14a23b23f5c9dc95e` / `440b21f15aeebea8f9195ff89b18c5a4ac885641`。
+
+後続cutoffのBuild P309とB16 P328にはP326完全tupleの公開文書記録がある。HQ P315・B1 P332はP326より前の別cutoff。B51代替P369とCORE P340ではP326完全tuple未確認で、COREのP325 handoff-only記録は別のpartial参照。cutoff別のcommit・parent・path/blobはexecution返却に記載した。これは業務原票・receipt/QAの独立確認ではなく、B51代替は通常laneの証拠ではない。
+
+公式最新照合日は未取得。正規tracker/custodian/ACL・assignment/claim・date field/latest audit原票も未取得。P210 cutoff表不一致・Clarify項目4は未解決。B51通常lane、Windows原票11群/CMD1020、既存job証跡も未取得。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回327）** tracker等の原票と本部照合、P210/Clarify #4の根拠、B51通常laneの正規ref・業務証跡、Windows/CMD1020、既存job証跡の取得。公式最新照合日は未取得。P326 tupleの後続cutoff確認。
+
+### さらに後着cutoff
+
+B1 P333 `c9ec51a6f95cddc5400359fcf2a8840b694121e7`（parent P332 `189f2214ac5b6f53a6168970c54ee5f77871d5e8`、`codex/returns/businesses-1-15.md` blob `5fd17b05f4d138e80e2d24c555e6385cc032fe27`）にP326完全tupleの累積記録あり。CORE P341 `28978bccb68b72ef64ce4d3362a2ff726083f7c0`（parent P340 `591c513e5a4fea39f42c7fe4a540703b932c4fe4`、`codex/returns/core.md` blob `c4a696ed924c61993e48c58216c4980ac063d883`）はP326のhandoff blobのみのpartial参照。完全tupleはBuild P309・B1 P333・B16 P328で確認し、CORE P341とB51代替P369では未確認。公開文書参照は業務原票・receipt/QAの証拠ではない。
+
+公式最新照合日は未取得。P210 cutoff表不一致・Clarify項目4、tracker・B51通常lane・Windows/CMD1020・job証跡の未取得状態は継続。
+
+さらに後着HQ P316 (`971f173c952b7004f23c59168984f3e0fb33343e`, parent P315 `6ef5f8f27acf64f1725d652a4628f97dbf665058`, `codex/returns/hq.md` blob `b8126dda45404cbd9e8d39fc7305010d7c1e0eb8`) とBuild P310 (`3fa967dbab5806890f4d1daa8c62d0955f18da83`, parent P309 `71b19c2e5e1fbf29cebfb513e48318916302e973`, `codex/returns/build-out/patrol-310.md` blob `18e6a17babbfc16bbf8d79e9891cab407c11e3ea`) にP326完全tupleを確認。B1 P333・B16 P328にも完全tuple、CORE P341はhandoff-only partial、B51代替P369は完全tuple未確認。いずれもGit文書参照であって業務receipt/QAではない。

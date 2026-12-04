@@ -4100,4 +4100,22 @@ tracker正本・custodian/ACL、assignment/claim、公式date field/latest audit
 
 公式最新照合日は未取得。正規tracker/custodian/ACL・assignment/claim・date field/latest audit原票も未取得。P210 cutoff表不一致とClarify項目4は未解決。
 
+## 巡回327 — P326参照の後続cutoff
+
+巡回326報告SHA `465f5c2b431c0ba969aadda62b5bdfb0ffbd4db3` は開始時の商業ls-remote先端と一致。P326 parentはP325 `0bdc9a80997041bb72f19cfa6916dcb67ab002dd`、execution/handoff/division blobは `4d6974708ed2651dada0df75b3424bc04f4fa9d8` / `93d0e6fbe5dbd24225635fc14a23b23f5c9dc95e` / `440b21f15aeebea8f9195ff89b18c5a4ac885641`。
+
+後続cutoffを再取得して本文・parent・path/blobを確認した。Build P309 `71b19c2e5e1fbf29cebfb513e48318916302e973` / parent P308 `22edbe3d6ca61052e969b1a1b22834aa8ea3d2f9` / `codex/returns/build-out/patrol-309.md` blob `e3d811e507e2a7a62be85c609014b06cd077585a` はP326の完全tupleを記録。B16 P328 `f014705129770b6cd552f492fc8359035dea1779` / parent P327 `67cc1963b0f10ee87770e72437529fe99000308d` / `codex/returns/businesses-16-50.md` blob `e418f8c0444ca2511ec738fc3fbea0443a59f0c3` にも累積記録として完全tupleがある。HQ P315・B1 P332はP326より前のcutoff。B51代替P369 `c8da1f309a5adcdbb3ddf87042d08a8061ac9493` / parent P368 `719f2298f024fd348d22d9606eebb7d575d4bee4` /代替path blob `fa84708cd734b18fc43879b8d768455b97dcb990` とCORE P340 `591c513e5a4fea39f42c7fe4a540703b932c4fe4` / parent P339 `7ad9f00460662d058a208248d6943b00df12f317` / `codex/returns/core.md` blob `0ba8b316367345b7542cf8ea32d329afc8996eb2` ではP326完全tupleを確認できない。COREのP325 owner-handoff-only参照はpartialで別項目。
+
+公開文書の収載確認に限る。tracker原票・業務receipt/QAは未取得。公式最新照合日は未取得のまま。P210 cutoff表不一致、Clarify項目4は未解決。B51代替laneは通常laneを示さない。
+
+**やりのこしたことは？（巡回327）** tracker等の原票取得と本部照合、P210/Clarify #4の権威根拠、B51通常laneの正規refと業務証跡、Windows/CMD1020、既存job証跡の取得。公式最新照合日は未取得。P326 tupleの後続cutoff確認。
+
+### さらに後着したcutoff
+
+B1 P333 `c9ec51a6f95cddc5400359fcf2a8840b694121e7`（parent P332 `189f2214ac5b6f53a6168970c54ee5f77871d5e8`、`codex/returns/businesses-1-15.md` blob `5fd17b05f4d138e80e2d24c555e6385cc032fe27`）の累積cutoff表にCommercial P326完全tuple（commit・P325 parent・execution/handoff/division blobs）あり。CORE P341 `28978bccb68b72ef64ce4d3362a2ff726083f7c0`（parent P340 `591c513e5a4fea39f42c7fe4a540703b932c4fe4`、`codex/returns/core.md` blob `c4a696ed924c61993e48c58216c4980ac063d883`）ではP326のcommit・parent・owner-handoff blobのみのpartial参照。execution/division blobsは含まれず、完全tupleではない。B51代替P369は前節のcutoffで完全tuple未確認。
+
+これは公開文書上の参照確認に限定される。公式最新照合日は未取得。正規tracker等の原票未取得、P210 cutoff表不一致・Clarify項目4未解決は継続。
+
+その後の後着cutoffも実読した。HQ P316 `971f173c952b7004f23c59168984f3e0fb33343e` / parent P315 `6ef5f8f27acf64f1725d652a4628f97dbf665058` / `codex/returns/hq.md` blob `b8126dda45404cbd9e8d39fc7305010d7c1e0eb8` とBuild P310 `3fa967dbab5806890f4d1daa8c62d0955f18da83` / parent P309 `71b19c2e5e1fbf29cebfb513e48318916302e973` / `codex/returns/build-out/patrol-310.md` blob `18e6a17babbfc16bbf8d79e9891cab407c11e3ea` にはP326完全tupleを確認した。合わせてB1 P333・B16 P328にも完全tuple、CORE P341にはhandoff-only partial、B51代替P369には完全tupleなし。各確認は別のGit文書cutoffであり業務原票ではない。
+
 さらに後着のCORE P340 `591c513e5a4fea39f42c7fe4a540703b932c4fe4`（parent P339 `7ad9f00460662d058a208248d6943b00df12f317`、`codex/returns/core.md` blob `0ba8b316367345b7542cf8ea32d329afc8996eb2`）も実読。Commercial P325はowner-handoff blob `75ad6605e3433db7eed53789fcedc07d5ae191bf`のみのpartial参照で、execution/divisionを含む完全tupleではない。P339 SHAも同本文では確認できない。公式最新照合日は未取得のまま、P210・Clarify #4も未解決。
