@@ -405,3 +405,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回357照合：HQ363／B1 P374／B16 P374相当／B51代替P419相当／商業P365／CORE P386の本文・Git tupleを確認。P210/Clarify #4未解決、CMD1020 BLOCKED、判定/PASS据置き、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回357節。
 
 巡回358照合：HQ P364検証／B1 P375／B16 P374相当／B51代替P420相当／商業P366／CORE P387および後着B51代替P421相当・CORE P388・商業P367の本文/Git tupleを確認。P210/Clarify #4未解決、CMD1020 BLOCKED、判定/PASS据置き、STOP/HOLD50維持。強化14非該当。詳細は `codex/returns/build.md` 巡回358節。
+
+巡回359照合：HQ P365／B1 P376／B16 P376相当／B51代替P421相当／Commercial P367／CORE P388、および後着B51代替P422相当・Commercial P368・HQ P366検証・B1 P377・CORE P389の本文/Git tupleを確認。P210/Clarify #4未解決、CMD1020 BLOCKED、判定/PASS据置き、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回359節。

@@ -4010,3 +4010,5 @@ commit前再測定で事業1–15が `924e49345ab4a7d95029d704492bbf8273b4c8ab` 
 巡回357：巡回356報告SHA `f34311194b12b74cf439b817b162760a257ab052` は開始時Build先端と一致。HQ363、B1 P374、B16 P374相当、B51代替419相当、商業365、CORE386を本文・parent/path/blob照合（詳細は `codex/returns/build.md` 巡回357節）。読了後の前進なし。P210/Clarify #4未解決、STOP/HOLD50維持。
 
 巡回358：巡回357報告SHA `a32318da50bef06d408c1f1f8af9325f6f8adb24` は開始時Build先端と一致。HQ P364検証、B1 P375、B16 P374相当、B51代替P420相当、商業P366、CORE P387の本文・parent/path/blobを照合。後着B51代替P421相当・CORE P388・商業P367も別cutoffで本文照合。HQ「365相当」の独立SHAは指示で未提示、実refの番号対応は推測せず。P210/Clarify #4未解決、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回358節。
+
+巡回359：巡回358報告SHA `3a7c639dc51099530bb6aefd257826af489cedc8` は開始時Build先端と一致。HQ P365、B1 P376、B16 P376相当（ref先端はCommercial後着cutoff記録を含むP376相当継続commit）、B51代替P421相当、Commercial P367、CORE P388を実読・Git tuple照合。fetch後B51代替P422相当・Commercial P368も後着cutoffとして実読。巡回358本文がCORE P388を開始cutoffとした分類を訂正し、同巡回の開始実測はP387・P388は後着だったと記録。HQ P366検証・B1 P377・CORE P389も後着として実読。P210/Clarify #4未解決、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回359節。
