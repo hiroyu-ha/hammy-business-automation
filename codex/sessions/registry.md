@@ -3954,3 +3954,7 @@ Build P315報告`380e779c69d0c485a070777ec2c043b45b346c1d`は開始時ls-remote�
 追加後着B1 P356 `62fe9746876dc1af0698933bc2b59553fcf3e9c3`（parent P355、`businesses-1-15.md` blob `14c960882ef79615099709752a557132962e9bfb`）を実読。公開cutoff照合で、業務原票・独立QAは未取得。最終再測定で追加前進なし。詳細`../returns/build-out/patrol-335.md`。
 
 追加後着B16 P354 `23e50a42e5f207eff37477ebb23e7be1b795f428`（parent P353、`businesses-16-50.md` blob `db2fcb6c544b8d035f50534d27437d173747dbb4`）を実読。P353公開tupleの参照確認、P351/P350番号・SHA差は未解決。詳細`../returns/build-out/patrol-335.md`。
+
+巡回336開始cutoff：HQ P344、B1 P356、B16 P354、B51代替P401、商業P349、CORE P367の本文・parent/path/blobを照合。P344の公開cross-referenceと独立業務証跡を区別。B51通常lane未確認、P210/Clarify #4と訂正原典未解決。詳細`../returns/build-out/patrol-336.md`。
+
+巡回336後着HQ P345 `7157c96625bf6a80653c16a865b05d3bcd59b718`（parent P344、`hq.md` blob `1cf325998c59b8fcb43068464637f35cd5b61bb8`）を別cutoffで実読。公開tuple/GAP再照合として記録し、独立業務証跡と区別。詳細`../returns/build-out/patrol-336.md`。

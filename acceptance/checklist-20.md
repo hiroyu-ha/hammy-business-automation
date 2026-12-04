@@ -349,3 +349,7 @@ HQ P334、B1 P349、B16 P345、B51代替P392相当、商業P341、CORE P360を�
 巡回335後着：事業1–15 P356 `62fe9746876dc1af0698933bc2b59553fcf3e9c3`（parent P355、blob `14c960882ef79615099709752a557132962e9bfb`）を実読。公開cutoff照合であり業務原票/独立QAは追加されず、未取得項目と判定を維持。詳細`../returns/build-out/patrol-335.md`。
 
 巡回335追加後着：事業16–50 P354 `23e50a42e5f207eff37477ebb23e7be1b795f428`（parent P353、blob `db2fcb6c544b8d035f50534d27437d173747dbb4`）を実読。P353公開tuple照合記録で、番号/SHA差は未解決、業務原票・独立QAの追加なし。詳細`../returns/build-out/patrol-335.md`。
+
+巡回336開始cutoff：HQ P344・B1 P356・B16 P354・B51代替P401・商業P349・CORE P367を本文/parent/blob照合。P344公開表のtuple確認は一次業務証跡と区別。P210・Clarify #4・B16番号/SHA差と他の訂正原典、owner/claim・業務証跡、B51通常lane、Windows/CMD1020、7 job監査と7日安定、商業tracker一次情報は未取得または未解決。CMD1020 BLOCKED、STOP/HOLD50、判定/PASS変更なし。詳細`../returns/build-out/patrol-336.md`。
+
+巡回336後着HQ P345 `7157c96625bf6a80653c16a865b05d3bcd59b718`（parent P344、`hq.md` blob `1cf325998c59b8fcb43068464637f35cd5b61bb8`）を別cutoffで実読。P344開始cutoffの公開tuple/GAP再照合であり独立業務証跡ではない。詳細`../returns/build-out/patrol-336.md`。

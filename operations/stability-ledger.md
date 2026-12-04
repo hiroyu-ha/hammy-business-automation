@@ -2332,3 +2332,7 @@ HQ P329、B1 P343、B16 P341、B51代替P386相当、商業P336、CORE P356の�
 巡回335後着B1 P356も独立run/receipt/audit/宛先照合証跡を追加せず。7日安定加算なし。詳細`../codex/returns/build-out/patrol-335.md`。
 
 巡回335追加後着B16 P354からも独立run/receipt/audit/宛先照合証跡なし。7日安定加算なし、STOP/HOLD50・CMD1020 BLOCKED維持。詳細`../codex/returns/build-out/patrol-335.md`。
+
+巡回336開始cutoff公開返却から独立run/receipt/audit/宛先照合の新証跡なし。7日安定加算なし。STOP/HOLD50・CMD1020 `BLOCKED` 維持。詳細`../codex/returns/build-out/patrol-336.md`。
+
+巡回336後着HQ P345にも独立run/receipt/audit/宛先側重複照合証跡なし。7日安定加算なし、STOP/HOLD50・CMD1020 BLOCKED維持。詳細`../codex/returns/build-out/patrol-336.md`。
