@@ -283,3 +283,11 @@ HQ P313、B1 P330、B16 P326、B51代替P365相当、商業P324、CORE P338をcu
 巡回321後着B1 P341も別cutoffで実読。業務証跡の新規取得なし、20項目判定/PASS変更なし。Build P321未着・未確認。詳細`../codex/returns/build-out/patrol-321.md`。
 
 巡回321後着B16 P339・商業P335を別cutoffで記録。Build P321未着・未確認。業務証跡なし、20項目判定/PASS変更なし。詳細`../codex/returns/build-out/patrol-321.md`。
+
+## 巡回322
+
+各レーンの開始時実測先端（HQ P328、B1 P342、B16 P339、B51代替P384、商業P335、CORE P355）を本文・parent・blobで照合。P210・Clarify #4・P381/P380差は未解決。業務原票、Windows/CMD1020受領証跡、独立job証跡の新規取得なし。20項目判定/PASSを変更せず、STOP/HOLD50維持。詳細`../codex/returns/build-out/patrol-322.md`。
+
+巡回322後着HQ P329・B16 P340・商業P336も別cutoffで実読。新たな原票・受領・QA根拠はなく、20項目判定/PASSは据置き。詳細`../codex/returns/build-out/patrol-322.md`。
+
+巡回322追加後着B51代替P385・B1 P343・B16 P341・CORE P356を別cutoffで実読。B51通常文書の更新はなく、業務証跡・20項目の判定変更なし。Build P322未着。詳細`../codex/returns/build-out/patrol-322.md`。

@@ -5949,3 +5949,11 @@ push前再測定で後着したB51代替P374 `e5158499c5c0f874d315e24b5a4f4f2a77
 巡回321後着：B1 P341 `0167dfa6becbaa5fb3b08b3311fbc5597d4a9fa1`（parent P340 `45781b340496600328a5ad51c99c7e6e95bc1833`、`businesses-1-15.md` blob `cd3cb655e8154058749b6ccec0b10dbee80e5328`）を別cutoffで実読。HQ P327のP340完全tuple記載、Build P320での非収載、Build P321未着を区別。詳細`patrol-321.md`。
 
 巡回321後着：B16 P339 `41a73832f57b3f98aa70ab57055325b0f471d501`（parent P338 `cbe6da8e88382edf3059c8a152012f82b0b5a062`）と商業P335 `386a01fb0dbef2ea8c2353aad3c58bdda8be1704`（parent P334 `65362d4b71615d4dc8e3c667be4254ff0f5d6c07`）を別cutoffで実読。Build P321は未着・未確認。詳細`patrol-321.md`。
+
+## 巡回322
+
+巡回321完了SHA `46e7e49685eb3d7fc5a6b3cdbd3845bd4a1e1ade` は開始時build-out先端と一致。開始cutoff実測：HQ P328 `b9017f05c979b40455a755b627ae9b39e46fee1d`、B1 P342 `afe0f924c91f546a5f16d5a4636c48c3cf0df439`、B16 P339 `41a73832f57b3f98aa70ab57055325b0f471d501`、B51代替P384 `46c8a06d691e244e91e82b4236ecc1b2a6872931`、商業P335 `386a01fb0dbef2ea8c2353aad3c58bdda8be1704`、CORE P355 `92ca4da8f1c28ebb0cd0a4c19fbb261b2528b779`。指示中のB1 P341、B51 P383、CORE P354は各実測先端の前段commitとして本文照合し、cutoffを混同しない。P210・Clarify #4・P381/P380差は未解決、B51通常レーン・業務原票は未確認。STOP/HOLD50・判定据置き。詳細`patrol-322.md`。
+
+巡回322作業中後着：HQ P329 `8de838193e23e676d42808814d1986b2c67dd064`、B16 P340 `9735acbe0f753d08ae65cdad59ce3535e93b4d8d`、商業P336 `c5462215d6593f07394a8c024a1d79c025141bb1`を別cutoffで実読。各parent/blobと本文の時点差を記録。公式tracker情報・業務原票は未取得。詳細`patrol-322.md`。
+
+巡回322さらに後着：B51代替P385 `74732020925e11c70c1d2a3c2ca0e69f9834ea37`（変更pathはalt文書のみ、通常path不変）、B1 P343 `155fb039f25ff5ba6aed2d50d718ad45c8c0b483`、B16 P341 `c921edccd06b8f693fb023cf0485109a1c7fd854`、CORE P356 `5491b25685ad7362f164794a25250bdeb4334aa4`を実読し別cutoffで記録。Build P322未着・未読。詳細`patrol-322.md`。
