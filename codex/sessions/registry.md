@@ -3884,3 +3884,11 @@ Build P315報告`380e779c69d0c485a070777ec2c043b45b346c1d`は開始時ls-remote�
 ## 巡回320
 
 巡回319報告SHA `4d0fd14babddf150d55912ddcfed3b0b97627562` は開始時Build先端と一致。開始cutoff HQ P326/B1 P339/B16 P338/B51代替P381/商業P333/CORE P352を実測SHA・本文で照合。P381が指摘するP380報告SHA差、P210、Clarify #4は未解決。業務一次証跡の新規取得なし。詳細`../returns/build-out/patrol-320.md`。
+
+## 巡回321
+
+巡回320報告SHA `7d143d3180ce45094050a651c30b24703f7c13ec` は開始時Build先端と一致。開始cutoff HQ P327/B1 P340/B16 P338/B51代替P382/商業P334/CORE P353をSHA・parent・本文で照合。HQ/CORE各文書の時点差を保持し、相互に後続検証済みとは扱わない。P210/Clarify #4/P380差は未解決。詳細`../returns/build-out/patrol-321.md`。
+巡回321作業中後着：B51代替P383 `31a8b7648df34a1554a57351163d338b6e58e193`を本文・parent・blob照合し別cutoff記録。Build P321は未着・未確認。P383は通常B51 lane証跡ではない。詳細`../returns/build-out/patrol-321.md`。
+巡回321作業中後着CORE P354 `ea26931fe39506a4ade9a69869496c585f7bf002`（parent P353 `b93022336c2c5a1aae7ff35491ac9adebf74b4bb`、blob `b666fd620f01a2708947e878182b989fe94355ca`）を別cutoffで記録。詳細`../returns/build-out/patrol-321.md`。
+巡回321後着B1 P341 `0167dfa6becbaa5fb3b08b3311fbc5597d4a9fa1`（parent P340、blob `cd3cb655e8154058749b6ccec0b10dbee80e5328`）を本文照合し別cutoff記録。HQ P327/P320の収載範囲とBuild P321未着を区別。詳細`../returns/build-out/patrol-321.md`。
+巡回321作業中後着cutoffにB16 P339 `41a73832f57b3f98aa70ab57055325b0f471d501`、商業P335 `386a01fb0dbef2ea8c2353aad3c58bdda8be1704`を追加。parent・本文・blobを照合。Build P321未着・未確認。詳細`../returns/build-out/patrol-321.md`。

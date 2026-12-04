@@ -1668,3 +1668,15 @@ HQ P325、B1 P338、B16 P337、B51代替P380/P381、商業P332、CORE P351の公
 ## 巡回320照合追記
 
 HQ P326、B1 P339、B16 P338、B51代替P381、商業P333、CORE P352の公開Git本文を実読しcutoff別に照合。HQ P326/Build P319のB16 P337完全tuple記載を確認。P381のP380報告SHA差、P210 cutoff、Clarify #4は未解決。業務原票・owner/claim・receipt/QA、B51通常lane、Windows原票11群/CMD1020、7 job監査証跡、tracker正規情報は未取得。チェック項目の判定・PASSは変更せず、STOP/HOLD50維持。詳細`patrol-320.md`。
+
+## 巡回321照合追記
+
+HQ P327、B1 P340、B16 P338、B51代替P382、商業P334、CORE P353の開始cutoff本文を実読。HQ P327/CORE P353の記録範囲は各作成時点に限定し、後続cutoffの検証済みとは扱わない。P381/P380 SHA差、P210、Clarify #4未解決。owner/claim・業務原票・receipt/QA、通常B51、Windows 11群/CMD1020、7 job証跡、tracker原票は未取得。判定/PASS変更なし、STOP/HOLD50維持。詳細`patrol-321.md`。
+
+巡回321作業中後着B51代替P383を別cutoffで実読。Build P321は未着・未確認。P383は代替refの記録で通常lane証拠にはならず、原票取得とも扱わない。P210/Clarify #4/P380差は未解決、判定/PASS据置き。詳細`patrol-321.md`。
+
+巡回321作業中後着CORE P354も本文を実読し別cutoffで記録。Windows原票11群・CMD1020の証跡未取得、CMD1020 `BLOCKED`継続。判定/PASS変更なし。詳細`patrol-321.md`。
+
+巡回321後着B1 P341を別cutoffで実読。P340のHQ P327への完全tuple収載は記録されるが、Build P320での収載は確認できず、Build P321も未着。公開参照で業務証跡は補われておらず判定/PASS変更なし。詳細`patrol-321.md`。
+
+巡回321後着B16 P339・商業P335も別cutoffで実読。いずれもBuild P321未着を記録。一次業務証跡の追加取得なし、判定/PASS変更なし。詳細`patrol-321.md`。

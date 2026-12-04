@@ -5937,3 +5937,15 @@ push前再測定で後着したB51代替P374 `e5158499c5c0f874d315e24b5a4f4f2a77
 ## 巡回320 cutoff追記
 
 巡回319報告SHA `4d0fd14babddf150d55912ddcfed3b0b97627562` は開始時 `git ls-remote` のBuild先端と一致。開始cutoffとしてHQ P326、事業1–15 P339、事業16–50 P338、事業51–100代替P381、商業P333、CORE P352を実読・記録した。実測commit/parent/blobと各レーンの参照確認範囲は`patrol-320.md`を参照。B51 P381のP380報告SHA差、P210不一致、Clarify #4は未解決。業務原票等は未取得。STOP/HOLD50維持、判定・PASS変更なし。
+
+## 巡回321 cutoff追記
+
+巡回320報告SHA `7d143d3180ce45094050a651c30b24703f7c13ec` は開始時Build先端と一致。開始時cutoffはHQ P327、B1 P340、B16 P338、B51代替P382、商業P334、CORE P353。各実測SHA・parent/blobと本文照合範囲は`patrol-321.md`を参照。P381/P380報告SHA差、P210、Clarify #4は未解決。業務一次証跡は未取得。STOP/HOLD50維持、判定・PASS変更なし。
+
+巡回321作業中後着：事業51–100代替P383 `31a8b7648df34a1554a57351163d338b6e58e193`を別cutoffで実読。P383本文はHQ P327・Build P320のP382参照照合を記録し、Build P321は未着・未確認としている。通常B51 laneの証跡ではない。P210/Clarify #4/P380差は未解決。詳細`patrol-321.md`。
+
+巡回321作業中後着：CORE P354 `ea26931fe39506a4ade9a69869496c585f7bf002`（parent P353 `b93022336c2c5a1aae7ff35491ac9adebf74b4bb`）を別cutoffで実読。`core.md` blob `b666fd620f01a2708947e878182b989fe94355ca`。P354でもWindows原票11群/CMD1020証跡は未取得、CMD1020 `BLOCKED`。詳細`patrol-321.md`。
+
+巡回321後着：B1 P341 `0167dfa6becbaa5fb3b08b3311fbc5597d4a9fa1`（parent P340 `45781b340496600328a5ad51c99c7e6e95bc1833`、`businesses-1-15.md` blob `cd3cb655e8154058749b6ccec0b10dbee80e5328`）を別cutoffで実読。HQ P327のP340完全tuple記載、Build P320での非収載、Build P321未着を区別。詳細`patrol-321.md`。
+
+巡回321後着：B16 P339 `41a73832f57b3f98aa70ab57055325b0f471d501`（parent P338 `cbe6da8e88382edf3059c8a152012f82b0b5a062`）と商業P335 `386a01fb0dbef2ea8c2353aad3c58bdda8be1704`（parent P334 `65362d4b71615d4dc8e3c667be4254ff0f5d6c07`）を別cutoffで実読。Build P321は未着・未確認。詳細`patrol-321.md`。

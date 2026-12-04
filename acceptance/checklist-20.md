@@ -271,3 +271,15 @@ HQ P313、B1 P330、B16 P326、B51代替P365相当、商業P324、CORE P338をcu
 ## 巡回320証跡更新
 
 公開Git cutoffを実読：HQ P326、B1 P339、B16 P338、B51代替P381、商業P333、CORE P352。P210・Clarify #4・P380 SHA差は未解決。業務原票/owner/claim/receipt/QA、B51通常lane、Windows 11群/CMD1020、7 job証跡、商業tracker正規情報は未取得。20項目の判定およびPASSは変更しない。STOP/HOLD50維持。詳細`../codex/returns/build-out/patrol-320.md`。
+
+## 巡回321証跡更新
+
+開始cutoff本文を実読：HQ P327、B1 P340、B16 P338、B51代替P382、商業P334、CORE P353。P381/P380 SHA差、P210、Clarify #4未解決。業務原票/owner/claim/receipt/QA、B51通常lane、Windows 11群/CMD1020、7 job運用証跡、商業tracker正規情報は未取得。20項目の判定とPASSは変更しない。STOP/HOLD50維持。詳細`../codex/returns/build-out/patrol-321.md`。
+
+巡回321後着B51代替P383を別cutoffで追記。Build P321は未着・未確認。通常B51原票の確認なし、20項目判定/PASS変更なし、STOP/HOLD50維持。詳細`../codex/returns/build-out/patrol-321.md`。
+
+巡回321後着CORE P354を別cutoffで追記。Windows原票11群・CMD1020証跡は未取得、CMD1020 `BLOCKED`。20項目判定/PASS変更なし。STOP/HOLD50維持。詳細`../codex/returns/build-out/patrol-321.md`。
+
+巡回321後着B1 P341も別cutoffで実読。業務証跡の新規取得なし、20項目判定/PASS変更なし。Build P321未着・未確認。詳細`../codex/returns/build-out/patrol-321.md`。
+
+巡回321後着B16 P339・商業P335を別cutoffで記録。Build P321未着・未確認。業務証跡なし、20項目判定/PASS変更なし。詳細`../codex/returns/build-out/patrol-321.md`。
