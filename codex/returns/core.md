@@ -8717,3 +8717,41 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。job、モ�
 - P210 cutoff訂正原典、owner/claimの権威記録、既存7 jobの全履歴/receipt/監査/宛先照合/7日安定証跡をread-onlyで取得する。
 - P283 parent値の作成元訂正根拠を確認する。Git graph上の実parentは上記のとおりだが、訂正由来の権威原典は未取得。
 - HQ/BuildのP296収載は文書cutoff上の確認に限られる。後続cutoffでの再確認は未実施。
+
+## 巡回298 — P297先端照合と後続cutoffの受入記録
+
+### 開始時の照合
+
+開始時に`git ls-remote origin refs/heads/codex/core-return`で`c2cf5ff3694bcae948e5551938458ec138aee38d`を実測し、fetch後のHEAD・リモートrefと一致することを確認した。P297 commitの親は`400610cf85428b502942670cb13b4d6f096fb8a1`。`codex/returns/core.md`のP297本文およびそのblob `408a91951bc73282ee5c21de0e645011cb4fc090`を実読し、報告先端との一致、P296照合、原票未取得、CMD1020 `BLOCKED`を確認した。
+
+取得できた後続cutoffを以下に分離した。SHA/path/blobの照合はGit文書間の参照・履歴確認であり、業務原票やWindows実機の独立検証ではない。
+
+| lane / cutoff | commit / parent | 実読path — blob SHA | 確認した範囲と限界 |
+|---|---|---|---|
+| Build P273 | `ec31696a520b0d789b2410d3ac88fd0aaa20e49b` / P272 `9ee0a4c378ece83df170093dc593f420db5e6cdd` | `codex/returns/build-out/patrol-273.md` — `c0e192bc39057232954b45cd8b6c0423e1eb8baf` | P273集約記録を確認。Build P274本文もP273のSHAを前段として照合している。|
+| Build P274（Git上で到着し本文読了） | `44f5a3cc1e4512f07c75f73cb93e8e8517b1449d` / P273 `ec31696a520b0d789b2410d3ac88fd0aaa20e49b` | `codex/returns/build-out/patrol-274.md` — `7d197f06ea3900dd1b699908eeac22e0b701db78` | P274本文を実読。開始cutoffにB1 P293、B16 P294、B51代替P321、Commercial P295、CORE P296等を記録し、別の後着cutoffでHQ P281、Commercial P296、CORE P297を記録。Git上の本文到着確認であり、別画面のタスク実行状態は推定しない。P274内のjob記述も文書報告として扱う。|
+| HQ P281 | `72d03478bac8898d27be6597acde15ee9ca357f0` / P280 `0797b43fd9dd077a1eaa1dcbd43d453cc759d1e8` | `codex/returns/hq.md` — `619ee189997a9a01ae5acabe8cce37e1a1cafe1c` | P281末尾追記を実読。P273、B1 P292、B16 P293、B51代替P321、Commercial P295、CORE P296のcutoff記録を確認。B1 P293・B16 P294は同HQ cutoff後として扱われ、遡及収載なし。|
+| 事業1–15 P293 | `fa9bf8f07569efcfa24161856b25e99128b2fd5c` / P292 `2d01eedebb3c3a539409fc652824f339fd9c4fbc` | `codex/returns/businesses-1-15.md` — `d94854b5d4d8242c72a73e6b82a1cea2b69d39fb` | P293本文・差分を実読。P291 cutoffの参照監査が中心で、案件一次原票やowner/claimの取得を示さない。|
+| 事業16–50 P294 | `8bfcc7ad4dbdea71434d45b5f137ea912b187b3c` / P293 `58cb881a237d14f24b44f3b4e56934cba42f624e` | `codex/returns/businesses-16-50.md` — `dc7818c5c9226262f55f68228adb56a6fb00a101` | P294本文・差分を実読。訂正原典や個別業務原票は提示されない。|
+| 事業16–50 P295（取得時点の後続tip） | `cdb7b6a28f66e54fb5d2af1cbe81fd417cf78164` / P294 `8bfcc7ad4dbdea71434d45b5f137ea912b187b3c` | `codex/returns/businesses-16-50.md` — `9d4de76c4b914d96a8c2993c7e57700a608ad791` | P294後の別cutoffとして追記を確認。B1 P293の後着参照記録であり、業務証跡ではない。|
+| 事業51–100代替 P321相当 | `83179bc1fbf2fae47d2a4e6c8d7a062a6bcaa4be` / P320 `6a060963377c196540886efa9c91115492a329d9` | `codex/returns/businesses-51-100-patrol321.md` — `fd7cfc494c7e21d3fa2fc932f6c2510aa0270a87` | 代替返却を実読。一次原票・owner/claim・QA/受入は未取得のまま。通常B51 laneの証拠へ読み替えない。|
+| 商業 P296 | `af57463b7dc99b24d4312ac2b496430d85a16345` / P295 `c3f0e898f952ddeb9e2e2b301f0f22df6b2592cc` | `codex/returns/commercial-execution.md` — `ce833c39d6a69fc4f675f176cff271cf58c5cde7`; `codex/returns/commercial-owner-handoff.md` — `c6d0614bdc5f36ebc1b7ff3ca60c3a480a9a3f64`; `divisions/commercial-execution.md` — `7845dc9f07a069dfdbd66467911f05b4db51d694` | P296で3文書の差分を実読。Commercial P295内のCORE P296 parent誤記をGit実parentに訂正した記録を確認。これはP283の作成元訂正根拠ではない。tracker正本・custodian/ACL・owner/claim・公式照合日・audit原票の確定でもない。|
+
+### cutoff差と継続受入状態
+
+HQ P281とBuild P274は別cutoff。Build P274本文はB1 P293・B16 P294を開始cutoffの文書参照として扱う一方、HQ P281本文は両者を自身のcutoff後としている。Build P274はP273の完了SHAをGit本文上で照合し、自身のrefにもP274本文が存在する。別画面上でP274が実行中か完了かは、このGit測定から推定しない。B16 P295はP294への後着追記として区別し、P294と混同しない。
+
+P283のGit graph上の実parent `dfe08e585b50ca763dd4d854cf25162fdb9e7761`という既確認値は維持する。今回読んだHQ/Build/部門文書に、当初誤記の作成元記録または権威ある訂正原典はない。Commercial P296が訂正したのはCommercial P295内のCORE P296 parent参照であり、P283とは別問題。
+
+本巡回ではWindows原票bytes、private manifest/receipt、受領側再hashを新たに受領していない。群1–11は未取得のままで、群別hash・size・取得UTC・run/cycle・execution ID・snapshot/mappingは未照合。CMD1020の適合attestation、issuer ACK、拒否execution原票、receiver側独立確認も未取得で、`BLOCKED`を維持する。P210訂正原典とowner/claim権威記録も未取得。既存7 jobの全履歴・receipt・設定監査・宛先独立照合・7日安定証跡は本巡回で直接read-only取得していない。Build P274の一回分metadata peekの記載は、完全履歴・receipt・audit・7日安定の代替ではない。既存の未送信キューとjobにはアクセス・操作していない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更0・PASS格上げ0。未取得値は推測で補っていない。job、モデル、設定は変更していない。
+
+### やりのこしたことは？
+
+- Windows原票11群とprivate manifest/receiptを受領し、群別hash・size・取得UTC・run/cycle・execution ID・snapshot/mappingを照合する。
+- CMD1020の適合attestation、issuer ACK、拒否execution原票、receiver側独立確認を取得する。取得までは`BLOCKED`を維持する。
+- P210訂正原典とowner/claim権威記録を取得する。
+- 既存7 jobの全履歴・receipt・監査・宛先照合・7日安定証跡をread-onlyで取得する。Build P274のpartial metadata記録だけでは不足。
+- P283 parent値の作成元訂正根拠を確認する。
+- HQ/Buildおよび各部門の後続cutoffを再実測・実読する。今回確認した文書参照は原票・業務実績の検証ではない。
