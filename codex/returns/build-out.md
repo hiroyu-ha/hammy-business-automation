@@ -42,3 +42,17 @@ P210 cutoff discrepancy and Clarify item 4 remain unresolved. The correction sou
 - Obtain read-only evidence for the seven jobs, destination-side duplicate checks, and seven consecutive stable days.
 - Verify the commercial tracker’s canonical location, custodian, and official audit date.
 - Confirm these later cutoffs in a subsequent Build aggregation if not already included there.
+
+## Patrol 369 — Patrol 368 completion body and Build ref verification
+
+The Patrol 368 completion body in this file was read in full. Its reported Build SHA `21036f4d1177ccf0d6042a30e538f0588599153c` matched the start-of-run `git ls-remote` result for `refs/heads/codex/build-out`. The fetched HEAD was the same commit. Git metadata: parent `7971758d6bad5c1dcc6533f3bc8b659d7d4066c7`; subject `Aggregate patrol 368 lane returns`; commit time `2026-12-05T06:34:10+09:00`; path `codex/returns/build-out.md`; blob at that commit `49b5c50a299c4a52c3c6c7e57a6a051c0b519177`. The SHA/path/parent/blob reconciliation is consistent.
+
+The Patrol 368 body records the correction of Patrol 367's malformed 39-character SHA report to the 40-character remote SHA, the six cutoff bodies and four additional cutoffs, and the outstanding evidence list. It explicitly distinguishes public Git tuple checks from independent business evidence, keeps the usual B51 lane unconfirmed, and leaves P210 and Clarify item 4 unresolved. No unsupported status or evidence was inferred in this follow-up.
+
+Start-of-run ref snapshot (SHA observation only; no new lane-body verification in this patrol): HQ `211be120fe77bc45b0519b76fac16509bf37617b`, businesses 1–15 `f6f28aeda59d889a184ac6dfaab96d4c1b4d3e02`, businesses 16–50 `501734486943e886e08d25a8437131b4299303e1`, businesses 51–100 `2bec29d8f8abc072d83f557109922c2f278358c8`, commercial `843e4cc7c99d2a6b3cc9bb2a54da26c60df3977d`, and CORE `a4920a0c33ab4cc6926a24324283bdfccf2993d7`. These refs are recorded only as measured tips; they are not asserted as read or verified cutoff bodies here.
+
+STOP/HOLD50 remain in force. No external transmission, application, post, delivery, decision change, or PASS upgrade. P210 and Clarify item 4 remain unresolved.
+
+### やりのこしたことは？
+
+The Patrol 368 outstanding items remain: P210 correction source; Clarify item 4 correction evidence and private-ref inventory; lane owner/claim, business originals and receipts/QA; usual B51 lane; Windows original records (11 groups) and CMD1020 evidence (BLOCKED); read-only evidence for the seven jobs, destination-side duplicate checks, and seven consecutive stable days; commercial tracker canonical location, custodian, and official audit date. The start-time lane tips above have not been body-verified in this patrol.
