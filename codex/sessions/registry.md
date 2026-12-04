@@ -4031,3 +4031,7 @@ commit前再測定で事業1–15が `924e49345ab4a7d95029d704492bbf8273b4c8ab` 
 ### 巡回367 集約記録（2026-12-05）
 
 巡回366報告SHA `c51fa0ecde5b42e939608457467cb4cbb43b5dd1` は開始時 `codex/build-out` の `git ls-remote` と一致。開始cutoff6件（HQ P373検証、B1 P384、B16 P384相当、B51代替P429相当、商業P375検証、CORE P396）を本文・commit/parent/path/blobで照合。作業中後着はB1 P385、B51代替P430相当、商業P376、CORE P397を別cutoffで追記。通常B51 lane未確認。P210とClarify項目4は未解決、STOP/HOLD50維持。詳細と40桁tupleは `codex/returns/build.md` の巡回367節。
+
+### 巡回371 集約
+
+巡回370報告SHA `e96a5bfb373db604a1d1d02499a7dea3f9f53780` は開始時Build先端と一致。開始6レーン（HQ P376、B1 P387、B16 P387相当、B51代替P432相当、商業P378、CORE P399）と作業中後着（HQ P377、B1 P388/P389、B16 P388/P389相当、B51代替P433/P434相当、商業P379/P380、CORE P400/P401）を本文・parent/path/blobで区別して照合。強化14非該当。P210・Clarify #4未解決、STOP/HOLD50維持。詳細tupleは `codex/returns/build-out.md` 巡回371節。
