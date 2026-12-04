@@ -6743,3 +6743,44 @@ push前の再測定でさらにB1・B16・B51代替・COREが前進していた�
 | CORE P332 | `6263df46edd0237ed6d0eddc47706fcff0e6976a` / P331 `c6ce95316ca41c0f62d67d8612eae62ff02d285c` | `codex/returns/core.md` — `c406c4e324d95a079beb8f3fc389510eff7bdcb3` | P320三文書tupleなし。P332の受領内訳記録も権威原票ではない。|
 
 後着cutoffでの完全なP320 tupleはHQ P308とB16 P321で確認。Build P301、B1 P324、B51代替P359、CORE P332では確認できない。これらは公開Git文書上の参照確認に限り、独立した受領、実行、QA、画面完了証跡を意味しない。P210・Clarify #4および公式最新照合日の未取得状態は変わらない。
+
+
+## 巡回322 — 前回先端照合・後続cutoffと未取得証跡
+
+### 前回完了本文と先端照合
+
+巡回321完了本文を実読した。報告SHA `7b9a7ecec6022cf4627550e752b7c7f5ca7768d5` は巡回322開始時の `git ls-remote origin refs/heads/codex/commercial-return` と一致し、fetch後HEADも同値。parent P320は`4fe8608d94cf13ce899ad9d3d98a868dc884e191`、3文書blobはexecution `4f6805a6687bde6d319a4e66f128f7b87101c3de`、handoff `f80ab23a96bc539941223780839755d25e0b95dc`、division `0926be9d204e3580562a01e1c690068470979148`。指定identity `LPアトリエハマ <lpatorieham@gmail.com>`を設定・確認し、直近commit署名も確認した。巡回321本文の未取得一覧を引き継ぐ。
+
+### 取得cutoffの再照合
+
+最初のref fetch後に各branchがさらに進んでいることを再測定した。下表はその追加cutoffの実tree・本文・path/blobであり、開始時の値や互いのcutoffへ遡及しない。
+
+| lane / cutoff | commit / parent | 実読path — blob | P320 tuple・P321 tupleの状態 |
+|---|---|---|---|
+| HQ P309 | `d81cf4f028a93e5901c205812abf50109fc27477` / P308 `bea1bdd6da64bf91dafbc8810e5754b7ac09cf46` | `codex/returns/hq.md` — `ff301af26bd6e4362b3a9899e03a046ce59aa4be` | P320・P321ともcommit/parent/3文書blobの完全tupleを記載。実blob一致。|
+| Build P302 | `d5ea61e8b35797e57a1736a907418c62ff0eaf6c` / P301 `55c04a4a7676d8dfc70257c81e1a05b2b625f629` | `codex/returns/build-out/patrol-302.md` — `f117628e15be94ce81c06a731a7ed3180a691fc4`; `FINAL-v2.md` — `e8034c39a5c925e239be7c984750012c9aed502a`; registry — `8f1634cd02fb3af89cb6c707f23324c1e6c205e3` | P302集約本文でP320・P321 tupleを記録。P301本文・FINAL-v2 cutoffとの差を分けて記載。|
+| B1 P325 | `abbdfab0c91871f53ca22ede2929e1151a02bcdc` / P324 `8658cd26a8ed31399608bcf5841a72b28e4222d1` | `codex/returns/businesses-1-15.md` — `519dbae9be789582d51e5a816aa900182a2c74c6` | P320完全tupleあり。P321 tupleなし。|
+| B16 P322 | `860779b1dc56115cf0408ee51c06fd5c6017a704` / P321 `45fe394935f6b42ccf1d94fa50dac09b2b746f5a` | `codex/returns/businesses-16-50.md` — `03add27b421bcbea2becffedc3dd9056a7328cc8` | P320完全tupleあり。P321三文書tupleなし。|
+| B51代替 P361 | `dfebd3db0972052cd1e9c1134cbf76ff2af4501d` / P360 `50868d8a24369a320b5fba72bb89b13a7079306d` | alt `codex/returns/businesses-51-100-alt.md` — `a8160556e67e20488c8018962e7ebd320554b2f7`; 通常文書blobは `88e54edfef2845a68937cdfed037e07e70a2d5c9` | P320/P321完全tupleなし。代替更新は通常laneの業務証拠ではない。|
+| CORE P333 | `659f61a64b6139d59834cb4c4e55fd7a5fb388c2` / P332 `6263df46edd0237ed6d0eddc47706fcff0e6976a` | `codex/returns/core.md` — `2dfb8924decc1b65a03f0a749162fb810517a248` | P320/P321完全tupleなし。3/8受領内訳の権威manifest/receiptも未取得。|
+
+後続cutoffではP320完全tupleをHQ P309・Build P302・B1 P325・B16 P322で確認し、P321完全tupleはHQ P309・Build P302で確認した。Build P301/B1 P324/B51 P359/CORE P332の前回cutoff結果はその時点のまま保持し、後着参照を過去へ遡及させない。Build P302の文書内表と累積registryを区別する。参照照合は業務実施、受領、QA、画面完了の独立証拠ではない。
+
+### 継続未取得・未解決
+
+正規tracker・custodian/ACL・assignment/claim・公式照合日field・latest audit原票と本部照合は未取得。**公式最新照合日は未取得のまま。**P210 cutoff表不一致とClarify項目4は未解決で、訂正原典・訂正commit/private全ref inventoryは未取得。B51通常laneの業務原票・担当・receipt/QA、Windows原票11群・CMD1020証跡、既存jobの監査・receipt・宛先照合・7日安定記録も未取得。CMD1020 `BLOCKED`。照会文・対外送信なし。STOP・HOLD50維持、判定変更・PASS格上げなし。job/queue/runner・モデル・設定変更なし。
+
+**やりのこしたことは？（巡回322）** 正規tracker/custodian/ACL・assignment/claim・公式照合日field/latest audit原票の取得と本部照合（公式最新照合日は未取得）。P210不一致・Clarify #4の権威原典と訂正記録。B51通常laneの業務原票・担当・receipt/QA。Windows原票11群・CMD1020証跡。既存jobの監査・receipt・宛先照合・7日安定記録。
+
+### 作業中の後着cutoff（2回目の再測定）
+
+コミット前の再測定でBuild、B1、B16、COREがさらに前進したため、別cutoffでfetch・実読した。P320完全tupleはこれらBuild P303、B1 P326、B16 P323でも確認。P321完全tupleもBuild P303、B1 P326、B16 P323で確認。CORE P334ではP321 commit SHAへの言及だけがあり、parent/三blob tupleは確認できず、P320 tupleも確認できない。既に確認済みのHQ P309はこの再測定では不変。B51代替P361は通常path blob不変で、P320/P321完全tupleなし。
+
+| lane / 後着cutoff | commit / parent | 実読path — blob | P320 / P321 |
+|---|---|---|---|
+| Build P303 | `c11f22be70e9e427f464f6acbb390b8b7f9dd072` / P302 `d5ea61e8b35797e57a1736a907418c62ff0eaf6c` | `codex/returns/build-out/patrol-303.md` — `c7666f5e9187ff39bc4e10281fee5442502d306e`; `FINAL-v2.md` — `9e2be22ddd6209e842baac305e0b44fd9a0cb68a`; registry — `36b626eeb64ad89dfc5bfc88b70d2ccc18b2d8df` | P320・P321とも完全tupleを収載。|
+| B1 P326 | `9048b583a507ef98e6831294ebba051ea929c612` / P325 `abbdfab0c91871f53ca22ede2929e1151a02bcdc` | `codex/returns/businesses-1-15.md` — `9d2fa8fce73a9d6041a0ff384bfc0a1df3929cf7` | P320・P321とも完全tupleを収載。|
+| B16 P323 | `5460aba05da783f935f0a51890b79ba85cd1fb5c` / P322 `860779b1dc56115cf0408ee51c06fd5c6017a704` | `codex/returns/businesses-16-50.md` — `4cd618198b1d501b55c132a5f09da832bf0e843d` | P320・P321とも完全tupleを収載。|
+| CORE P334 | `c056c54f9afa06a8f7ffa7d2c1a4a08f3d37b862` / P333 `659f61a64b6139d59834cb4c4e55fd7a5fb388c2` | `codex/returns/core.md` — `3ac4df74e4a678ad183641434a9dad5d922511d3` | P321 SHA言及のみ、P321 parent/3 blobsなし。P320 tupleなし。|
+
+この後着cutoffでも、Git上の文書参照を業務受領・QA・画面完了の証拠へ拡張しない。P210 cutoff不一致、Clarify項目4および公式最新照合日の未取得状態に変化なし。

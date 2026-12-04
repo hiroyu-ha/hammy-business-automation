@@ -4007,3 +4007,28 @@ tracker/custodian/ACL、assignment/claim、公式照合日field/latest audit原�
 ### 巡回320 tupleの後着cutoff（別記）
 
 P320（`4fe8608d94cf13ce899ad9d3d98a868dc884e191`）のexecution/handoff/division blob tupleは、後着HQ P308とB16 P321に記載され、Git実treeと一致した。Build P301、B1 P324、B51代替P359、CORE P332の各本文cutoffでは完全tupleを確認できない。ref・parent・path・blobと個別の判定は `commercial-execution.md` の巡回320後着cutoff表に記録した。Build P300の累積registry記録や他cutoffを今回の未収載laneへ流用しない。文書参照は業務受領・QA証拠ではない。
+
+
+## 巡回322 — 後続cutoffと取得責任の未解決
+
+巡回321完了本文を実読し、報告SHA `7b9a7ecec6022cf4627550e752b7c7f5ca7768d5` が開始時ls-remoteとfetch後HEADに一致したことを確認した。parent P320 `4fe8608d94cf13ce899ad9d3d98a868dc884e191`。P321のexecution/handoff/division blobは `4f6805a6687bde6d319a4e66f128f7b87101c3de` / `f80ab23a96bc539941223780839755d25e0b95dc` / `0926be9d204e3580562a01e1c690068470979148`。指定identity `LPアトリエハマ <lpatorieham@gmail.com>`を確認した。
+
+後着cutoffではP320の完全tupleをHQ P309、Build P302、B1 P325、B16 P322に確認し、P321の完全tupleはHQ P309とBuild P302に確認した。B51代替P361・CORE P333ではどちらのtupleも未確認。Build P301等の過去cutoffとは分離する。各commit/path/blobはexecution返却の巡回322表に記録した。公開Git上のtupleは業務受領やQAの証拠ではない。
+
+| 未取得原票 | 取得責任の役割 | 本部照合点 | 巡回322 |
+|---|---|---|---|
+| tracker locator・正本宣言・custodian・ACL | tracker custodian／ACL管理者 | 正規所在、権限、正本性 | 未取得 |
+| 現行assignment/claim | HQ owner-ledger／商業assignment管理者 | 対象・担当・適用期間 | 未取得 |
+| 公式date field・latest audit event | tracker/audit custodian | field定義、row/ref/eventと原票 | 未取得。公式最新照合日は未取得 |
+| P210・Clarify #4権威原典と訂正履歴 | 元記録owner／cutoff-audit custodian／Clarify ref管理者 | 権威原典、時点差、訂正commit/private refs | 未取得・未解決 |
+| B51通常laneの業務原票・担当・receipt/QA | canonical B51 custodian／receipt・QA管理者 | 通常lane ref、owner/claim、業務受入 | 未取得。代替laneでは補えない |
+| Windows 11群・CMD1020証跡 | Windows operator／issuer／receiver custodian | manifest、ACK、execution、receiver receipt | 未取得。CMD1020 `BLOCKED` |
+| 既存job証跡 | job registry／delivery custodian | 監査、receipt、宛先照合、7日安定記録 | 未取得。job未操作 |
+
+照会文・対外送信なし。STOP・HOLD50維持、判定変更なし。
+
+**やりのこしたことは？（巡回322）** 表の原票取得と本部照合。公式最新照合日は未取得。P210/Clarify #4、B51通常lane、Windows/CMD1020、既存jobの証跡は未解決。
+
+### 巡回322中に進んだ後着cutoff
+
+2回目の再測定でBuild P303、B1 P326、B16 P323、CORE P334が到着していた。P320・P321の完全三文書tupleはBuild P303、B1 P326、B16 P323で確認。CORE P334はP321 SHAへの言及のみで、完全tupleはなく、P320参照もない。HQ P309・B51代替P361は別cutoffのまま。ref/parent/path/blobの詳細はexecution文書の巡回322後着cutoff表に記録した。これらの文書収載は業務受領、QAまたは画面完了の証拠ではない。

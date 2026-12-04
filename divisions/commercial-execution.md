@@ -3246,3 +3246,16 @@ P316完了SHA `72c033c9d853e8e44c434320533aae4daeaa82b1` は開始時`ls-remote`
 追加取得したHQ P308とB16 P321でP320の完全な三文書tupleを確認した。Build P301、B1 P324、B51代替P359、CORE P332では該当tupleを確認できない。各refの実測commit・parent、path・blobおよびcutoff差は `codex/returns/commercial-execution.md` の巡回320後着cutoff表に記録した。B51代替laneは通常laneの証拠ではない。文書収載は業務受領・QA証跡に読み替えない。
 
 tracker/custodian/ACL・assignment/claim・公式照合日field/latest audit原票は未取得で、公式最新照合日は未取得のまま。P210 cutoff表不一致・Clarify項目4は未解決。
+
+
+## 巡回322 — 後続cutoffの照合と未取得事項
+
+巡回321完了SHA `7b9a7ecec6022cf4627550e752b7c7f5ca7768d5` は開始時ls-remoteとfetch後HEADに一致。P320の完全な三文書tupleは後着HQ P309、Build P302、B1 P325、B16 P322で確認。P321の完全tupleはHQ P309とBuild P302で確認。B51代替P361・CORE P333ではP320/P321の完全tupleなし。各実測commit、parent、path、blobは `codex/returns/commercial-execution.md` の巡回322表に記録した。これらは文書参照の確認で、業務受領・QAの証拠ではない。B51代替laneは通常laneを裏づけない。
+
+正規tracker/custodian/ACL・assignment/claim・公式照合日field/latest audit原票は未取得。**公式最新照合日は未取得のまま。**P210 cutoff表不一致・Clarify項目4は未解決。B51通常lane、Windows原票11群・CMD1020、既存job監査・receipt・宛先照合・7日安定記録も未取得。CMD1020 `BLOCKED`。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし、job/queue/runner・モデル・設定変更なし。
+
+**やりのこしたことは？（巡回322）** tracker/custodian/ACL・assignment/claim・公式date field/latest audit原票の取得と本部照合。公式最新照合日は未取得。P210/Clarify #4原典・訂正記録。B51通常lane原票・担当・receipt/QA。Windows原票11群/CMD1020。既存jobの監査・receipt・宛先照合・7日安定記録。
+
+### さらに後着した巡回322 cutoff
+
+2回目の再測定後、P320・P321の完全tupleをBuild P303、B1 P326、B16 P323の文書で確認。CORE P334はP321 SHAの言及のみで完全tupleなし、P320参照なし。HQ P309とB51代替P361は前回再測定cutoffのまま。各path/blobはexecution返却の後着表に記録。参照確認は業務受領・QA証跡ではない。
