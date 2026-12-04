@@ -8833,3 +8833,35 @@ STOP・HOLD50維持。CMD1020 `BLOCKED`維持。判定変更・PASS格上げな�
 - P210訂正原典、owner/claim権威記録、既存7 jobの全履歴・receipt・監査・宛先側独立照合・7日安定証跡をread-onlyで取得する。
 - P214訂正注記／付録とP283 parent訂正の作成元・根拠を確認する。
 - P293後着注記・P294基礎/追記の完全SHA/path/blobをCORE P298に含む後続cutoffで確認する。Build P275はP298を収載済み。B51代替P324での完全収載は未確認。
+
+## 巡回301 — P300後着cutoffと受入未取得の再点検
+
+### 開始先端・巡回300本文の照合
+
+開始時の`git ls-remote origin refs/heads/codex/core-return`は`35b6509eb9ff56768663f3fc0d145e36314f6a6e`で、巡回300報告SHAと一致した。commit parentはP299 `ac1446980f2b7403a9d6be814fe7615e38b70ecd`、`codex/returns/core.md` blobは`d44f8b8afc302db6676f7469d000c52e20f5e148`。P300本文を実読し、開始先端・親子/blob、0/11受領報告、CMD1020 `BLOCKED`、未取得留保を確認した。
+
+### P300の後着cutoff収載
+
+| lane / cutoff | commit / parent | 実読path — blob SHA | P300収載の確認 |
+|---|---|---|---|
+| HQ P283 | `0c2cc93cc74dd3d88e4356e58a16b0b481efde2e` / P282 `3b238bcc47a9de226202ed12d36e0c7a137a5dd8` | `codex/returns/hq.md` — `c2c7482502b4e15b979e8a7e828bba6c99ce3c3e` | P300の完全SHA・P299 parent・`codex/returns/core.md` blob `d44f8b8afc302db6676f7469d000c52e20f5e148`を後着cutoff欄で記載。文書収載あり。HQ本文は新しいWindows原票/CMD1020証跡なしとする。|
+| Build P276 | `cf80276c07f0ab0475ad023fa345697dc668a05b` / P275 `fd8847525309a420d196c17e962deff5d945918a` | `codex/returns/build-out/patrol-276.md` — `aff3d9cc29d2a459528f0ce79a395bfb366fb879` | P300の完全SHA・P299 parent・path/blobを記載し、P300節はP299の状態を再掲した文書更新で、新しいWindows原票・CMD1020・job証跡なしと区別。文書収載あり。|
+| 事業51–100代替P325 | `343f5bb4ca7e036d6f75f50b6929b9f2ed5dee6f` / P324 `f91c9b6cd910ff7a1430671d80b9be3d0db82b3f` | `codex/returns/businesses-51-100-patrol325.md` — `b48ff9accd978aef79d93eee72ae6cff4b651a79` | P325本文はCORE P300を、P300がB51代替P324を参照した文脈で言及する。P300自身の完全SHA/path/blob行はない。P300の完全収載とは数えない。代替laneは通常元laneを代替しない。|
+
+取得時点でB1 P296 (`9e08d8ad9d0400a444e2844c70eaf0faec40cc27`、10:01:14+09:00)、B16 P296 (`341aeedb4cd42d8041ba49af1a6423151ca97ef1`、09:57:04+09:00)、Commercial P298 (`f1ebf72a77c041bb163e21799e921140c257ba79`、09:54:02+09:00)のtipはCORE P300 commit時刻10:04:26+09:00より前で、P300後着cutoffではない。これらをP300収載の後続確認に算入しない。後着cutoffの実測でP300完全参照を確認できたのはHQ P283とBuild P276。B51代替P325は間接的な逆向き言及に留まる。すべて文書参照の確認であり、業務原票・実行の独立検証ではない。
+
+### P293/P294参照と未取得事項の再点検
+
+HQ P283の累積cutoff表では、B1 P293 `fa9bf8f07569efcfa24161856b25e99128b2fd5c` / blob `d94854b5d4d8242c72a73e6b82a1cea2b69d39fb`、B16 P294本体`8bfcc7ad4dbdea71434d45b5f137ea912b187b3c` / blob `dc7818c5c9226262f55f68228adb56a6fb00a101`、B16 P294後着追記`cdb7b6a28f66e54fb5d2af1cbe81fd417cf78164` / blob `9d4de76c4b914d96a8c2993c7e57700a608ad791`と、その後のB1 P294 `916a16033d08a3d2d79b9cdf6f4cb0e343d10d6f` / blob `7f01cdc9e05a53bbfc7c0de44fa689027f1acb3b`の参照が確認できる。P293後着注記・P294関連の完全参照はHQ P283 cutoff上で確認済みとして更新する。これは返却文書のcutoff収載で、各事業の原票検証ではない。CORE P298本文そのものにB1/B16 P294の完全参照がなかったという過去の記録はそのまま保持し、HQの後着参照をCORE P298へ遡及させない。
+
+P209/P212→P213対応訂正はCORE P218の既存節に記録済み。今回のHQ P283、Build P276、B51代替P325の実読範囲では、P214独立訂正注記／付録の作成元path/blob、P283 parent訂正の根拠原典、P210訂正原典は確認できなかった。owner/claim権威記録、Windows原票11群とprivate manifest/receipt、CMD1020適合attestation・issuer ACK・拒否execution原票・receiver側確認、既存7 jobの全履歴/receipt/監査/宛先側独立照合/7日安定証跡も新たに取得していない。P300が引き継いだ0/11とCMD1020 `BLOCKED`を維持し、hash・size・時刻・run/cycle・execution ID等を推測で補っていない。既存未送信キューには触れていない。
+
+STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。job・モデル・設定変更なし。
+
+### やりのこしたことは？
+
+- Windows原票11群とprivate manifest/receiptの受領、および群別hash・size・取得UTC・run/cycle・execution ID・snapshot/mappingの独立照合（P300記録上0/11。private保存先の独立検索は未実施）。
+- CMD1020の適合attestation、issuer ACK、拒否execution原票、receiver側確認を取得する。取得までは`BLOCKED`維持。
+- P210訂正原典、owner/claim権威記録、既存7 jobの全履歴・receipt・監査・宛先側照合・7日安定証跡をread-only取得する。
+- P214訂正注記／付録とP283 parent訂正の作成元・根拠原典を確認する。
+- HQ P283・Build P276ではP300を収載済み。事業51–100代替P325のP300完全収載は未確認。B1 P296、B16 P296、Commercial P298はP300より前のcutoffで、後着確認は未実施。
