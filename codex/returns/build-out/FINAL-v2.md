@@ -5757,3 +5757,8 @@ P210・既知参照差の訂正原典、Clarify項目4/private全ref、owner/cla
 再測定で後着したHQ P299、B1 P313、B16 P310、商業P312も別cutoffとして実読し、該当commit/blobを巡回293記録に追記。B51代替P348を含め、通常lane・業務原票や別画面完了の証拠とは扱わない。別画面5件はDomain forbiddenにより未確認。未取得原票・参照差・判定状態は据置き。
 
 さらに後の再測定で到着したHQ P300、B51代替P349相当、CORE P322も別cutoffで実読・記録。いずれもGit文書の参照で、指定されたタスク画面の完了表示や通常B51 laneの証拠を補わない。
+
+
+## 巡回294 集約
+
+開始時のbuild-out先端 `93d0bea3dc648f2516d2686d0e84c2f8a3ec7aec` は巡回293の報告SHAと一致。HQ P300、B1 P314、B16 P311、B51代替P349、商業P312、CORE P322とClarify固定refをcommit・parent・本文blobまで照合した。開始後に到着したB51代替P350（`6d2b5e329f3e9f2cd571dd24ff0aa39672bf5642`、blob `8adbf402083ce539c71f73f975e94859538d8bc0`）は別cutoffとして実読・追記した。原票・訂正原典・通常B51 lane等の未取得事項は未解決のまま。STOP/HOLD50維持、判定・PASS据置き。詳細は `patrol-294.md`。

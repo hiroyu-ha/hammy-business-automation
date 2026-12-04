@@ -3692,3 +3692,8 @@ Build P280完了SHA/本文blob一致を確認後、HQ P287を別cutoffで実読�
 再測定後着のHQ P299 `437a074d2b430a202b99e0ae51c32fe7afcf88a2`、B1 P313 `b548b2ba25431325d91917309d03ffa8a1b83382`、B16 P310 `2fe6203acbd491a39949babd33c581808570315f`、商業P312 `67fb21708dbe539803ba9c71b4130f18f9de576a`を本文まで読み、別cutoff登録。最終再測定でもこれらは各branch先端。画面確認対象5件のstatusとは分離。
 
 続く再測定で到着したHQ P300 `e6060117590dad29486a0371c32a78f95f70a3bb`、B51代替P349 `574534d71b428e7347f1e60baa9629459f6f112e`、CORE P322 `9abb798a01c9205d24b4974df35fb16b1be6392e`も本文を読み、さらに後のcutoffとして登録。
+
+
+## 巡回294（2026-12-04）
+
+開始時Build `93d0bea3dc648f2516d2686d0e84c2f8a3ec7aec` は巡回293報告と一致。HQ P300、事業1–15 P314、事業16–50 P311、事業51–100代替P349、商業P312、CORE P322およびClarify固定refを実測先端からfetchし本文を実読した。作業後着の事業51–100代替P350 `6d2b5e329f3e9f2cd571dd24ff0aa39672bf5642`（parent P349、本文blob `8adbf402083ce539c71f73f975e94859538d8bc0`）も別cutoffとして実読。P350は通常laneの返却や未取得の業務証跡を補わない。その他のrefは後着再測定で開始SHAから前進なし。詳細と残件は `../returns/build-out/patrol-294.md`。

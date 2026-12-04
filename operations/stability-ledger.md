@@ -2082,3 +2082,8 @@ HQ P296/P297、B1 P310、B16 P308、B51代替P346、Commercial P309、CORE P318/
 後着HQ P299、B1 P313、B16 P310、Commercial P312にも運用receipt・監査・宛先event・独立重複照合・連続稼働の新原票なし。7日安定日数据置き。CMD1020 `BLOCKED`、STOP/HOLD50維持、job/queue操作なし。
 
 HQ P300、B51代替P349相当、CORE P322も運用receipt・監査・宛先event・独立重複照合・連続稼働の新原票ではない。7日安定日数据置き。CMD1020 `BLOCKED`、job/queue操作なし。
+
+
+## 巡回294
+
+実読したHQ P300、B1 P314、B16 P311、B51代替P349/P350、商業P312、CORE P322の文書は、7 jobのrun/配信receipt/設定監査・宛先event・独立重複照合・連続稼働を証する新しい運用原票ではない。7日安定記録据置き。CMD1020 `BLOCKED`、STOP/HOLD50維持、job/queue/runner操作なし。詳細 `../codex/returns/build-out/patrol-294.md`。

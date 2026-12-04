@@ -1492,3 +1492,8 @@ HQ P298、B1 P312、B16 P309、B51代替P347、商業P311、CORE P320を実読�
 再測定後着のHQ P299、B1 P313、B16 P310、商業P312も文書cutoffとして追加照合。新しい一次原票で20項目の判定変更やPASS格上げを裏付けるものは確認せず、チェックリストstatus据置き。指定5件の別画面完了状態はHTTP 403で未確認。詳細 `../returns/build-out/patrol-293.md`。
 
 さらに到着したHQ P300、B51代替P349相当、CORE P322も本文を確認。新たな一次証跡・画面完了確認ではないため、20項目status・PASS判定は据置き。
+
+
+## 巡回294
+
+HQ P300、B1 P314、B16 P311、B51代替P349、商業P312、CORE P322とClarify固定refを本文まで照合。後着B51代替P350も別cutoffで実読したが、通常laneの返却や一次業務証跡、訂正原典は未取得。P210 cutoff表・Clarify項目4は未解決。20項目の判定据置き、PASS格上げなし。STOP/HOLD50維持。詳細 `../returns/build-out/patrol-294.md`。

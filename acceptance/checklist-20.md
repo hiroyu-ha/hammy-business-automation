@@ -61,3 +61,13 @@ task-screen checks remain unverified because the browser returned HTTP 403.
 Later cutoffs HQ P300, businesses 51–100 alternative P349, and CORE P322 were
 also read. They do not supply new primary evidence or change any checklist
 status; no PASS was added.
+
+## Patrol 294
+
+Read the start cutoffs HQ P300, businesses 1–15 P314, businesses 16–50 P311,
+businesses 51–100 alternative P349, Commercial P312, and CORE P322. The later
+businesses 51–100 alternative P350 cutoff was also read separately. It adds no
+ordinary-lane return or primary evidence for unresolved items. Checklist
+statuses remain unchanged; no PASS was added. P210 and Clarify item 4 remain
+unresolved, STOP/HOLD50 is maintained, and CMD1020 remains BLOCKED. See
+`../codex/returns/build-out/patrol-294.md`.
