@@ -8022,3 +8022,21 @@ P210 cutoff表不一致とClarify項目4は未解決のまま。商業の公式�
 ### 後着cutoff：B51 P410自己点検
 
 巡回356の開始cutoff読了後、再測定でB51がP409からP410相当へ進んだため、別cutoffとしてfetchし本文・parent・path/blobを実読した。P410 `e6166eb36cd27891120e32c3c273e4a5d0e2d870` / parent P409 `d138d1a899345cdb71acc7bc4e99bccfd228567d` / Git時刻 2026-12-05 01:27:22 JST / `codex/returns/businesses-51-100.md` blob `a33c1db39c18eb2affed2fe0103a0aabfb86aca8`。差分は同ファイルの自己点検追記で、本文は巡回409表の公開ref/path/blobを再照合したと記録する。これはB51通常laneの業務原票・現owner/claim・receipt/QAの独立確認ではない。P210 cutoff表不一致とClarify項目4は未解決、公式最新照合日は未取得のまま。P410実読後の再測定で追加前進があれば別cutoffとする。
+
+## 巡回357 — 巡回356完了本文の検証
+
+開始時に `git ls-remote` で測定した `codex/commercial-return` 先端 `7ae6a736535fc4077a93393aeb98048b731f6b86` は、巡回356の報告SHAと一致した。fetch後のHEADも同じ。巡回356 commitはparent `abee356e5bd014f65094ea223cf745a2a322e447`、commit subject `Record patrol 356 self-review`。返却3文書のcommit tree blobはexecution `codex/returns/commercial-execution.md`=`0bfa0e354bb5054c89a0a9e22e79597ab7a8448e`、owner-handoff `codex/returns/commercial-owner-handoff.md`=`b018abe6e3dbfde1f354ac185a2823f7c9652b5b`、division `divisions/commercial-execution.md`=`3a7f055c31dc682e2bbce5da2951939b8ef4cbdc`で、各本文に巡回356節があることを確認した。
+
+巡回356節のcutoff tableにあるHQ P353 `37feea513935ac948f7dc40553fb1f3d478ef533` / parent P352 `3cb13d513a517c2106a5f6f211f93c62256c8ebe` / `codex/returns/hq.md` blob `4c6a49a2c0142edf28092327a793c54add8f71b6`、Build P346 `a7c8d414511f648c75f04aa9198a2b5275a32109` / parent P345 `3804dc6053acd010b3e34ae46abb04db44ad9f96` / `codex/returns/build.md` blob `118d6f94eaab531f0a0b3b351bfd06c3758fd53c`、B1 P364 `77c39df19c5bd9b84c0d42dccd5a8744b5652ea4` / parent `67780441c887bce1f32840d53f348b074bfe0ad3` / blob `ced5dabc5a20aad101923b39a88326372b237ae0`、B16 P364 `2fdf004f9f1a2aa720270716d0d49891bbb281e1` / parent `6574d047e6815a3402ea4adf676ad8e424e09d71` / blob `d5b0a94b34e9135aa278e594b7aeca0252530c3c`、B51 P409 `d138d1a899345cdb71acc7bc4e99bccfd228567d` / parent `d1a31450a56bfda866abb9e504a8fd80835d2b2c` / blob `c18815ff29f54069715a6b5ef4e6d39781f06c62`、CORE P376 `46fd5c93913ea6e79bdaec8243a88682cd1dca25` / parent `886f936914f1adf51dd10fb52389207895395bad` / blob `c5bcbb2ac8edb474225a86e39557a95cb8c20036`、商業P355 `abee356e5bd014f65094ea223cf745a2a322e447`と3文書blobをGit実体に照合した。後着B51 P410 `e6166eb36cd27891120e32c3c273e4a5d0e2d870`もparent P409とpath/blob `a33c1db39c18eb2affed2fe0103a0aabfb86aca8`で一致し、巡回356本文どおり自己点検追記である。いずれも公開Git本文の存在・tree照合であり、独立業務原票・receipt/QAや正式照合日の取得ではない。
+
+巡回356本文は公式最新照合日を未取得、P210 cutoff表不一致とClarify項目4を未解決、STOP/HOLD50維持・対外送信なし・判定変更なしと記録している。今回照合した3文書と引用cutoffにこれらを解消する一次原票や訂正原典は含まれていないため、その扱いを維持する。
+
+### 巡回357開始時に観測した後続ref（本文未照合）
+
+開始時 `git ls-remote` ではBuild `c65c9f41558491fac3b83f4e95410fc47c8058a8`、HQ `5f4a8a1cc388aab2ff069d66c7b2534bf209d3a5`、B1 `6d1a08e41093d2258f8a59f639c35c5bdf577938`、B16 `1df8c6f4bf78dae8c56ffb31a559c60d79f31f3b`、B51 `5bac632e2ce7324653845decc6930e1afe5bd03f`、CORE `62d505ca789396ad205111c4d1be65e799387d5a` が観測された。これは巡回356の本文読了後に進んだrefであり、今回の検証対象である巡回356のcutoffには含まれない。各新refの本文・parent・path/blobは本節では未照合であり、その内容やP356関連収載を推定していない。
+
+公式最新照合日は未取得。正規tracker/custodian/ACL、assignment/claim、latest audit原票、P210等の権威訂正原典、Clarify項目4の訂正記録、B51通常laneの独立証跡、Windows原票11群/CMD1020、既存jobの監査・receipt・宛先照合・7日安定記録は未取得または未確認。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回357）** 公式照合日とtracker/custodian/ACL・assignment/claim/latest auditの一次原票取得と本部照合、P210等の訂正原典、Clarify項目4訂正記録、B51通常laneの独立証跡、Windows原票11群/CMD1020、既存job証跡の取得と照合が残る。今回観測した後続HQ/Build/事業/CORE refは本文未照合のため、次回cutoffで別途確認が必要。
+
+読了後の最終 `git ls-remote` でB1 refが開始時観測SHA `6d1a08e41093d2258f8a59f639c35c5bdf577938` から `11f20cd6a9674a1479b51420a7fc88f567d01d0d` へ進んだ。新先端SHAのみを観測し、commit本文・parent・path/blobは本巡回で未読・未照合である。P356検証cutoffへ遡及させず、収載内容を推定していない。ほかの開始観測refに前進はなかった。
