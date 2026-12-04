@@ -11228,3 +11228,11 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。未取得は推測で補っていない。
 
 **やりのこしたことは？（巡回347）** 前巡回までの未解決事項を継続する。P210 cutoff不一致、Clarify項目4、B04/B06およびitem08の原票、Clarify #4/#5/#6証跡、訂正原典、Windows原票/CMD1020、B51通常lane、P291のCORE収載、P316元画面・時刻差、既存7 job証跡は未取得または未確認。Build P324、事業16–50 P343、商業P338の到着後cutoffも未確認。
+
+## 巡回348 — 巡回347完了SHAと開始時先端の照合
+
+巡回347の完了報告SHA `fb48300ba492e68742cfac8fee5eef85032f468e` は、開始時に `git ls-remote` で実測した `codex/businesses-1-15-return` 先端と一致した。fetch後HEADも同SHA。Git履歴上のparentは `c031a6b245fa08ec431a520a3c0c40761635014b`、巡回347時点の返却path `codex/returns/businesses-1-15.md` blobは `742add82920452daddd6563c57908c3005b08f95`。開始前の `git log` で署名 `LPアトリエハマ <lpatorieham@gmail.com>` を確認した。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。未取得事項は推測で補わず、未着分は未着として扱う。
+
+**やりのこしたことは？（巡回348）** P210 cutoff不一致、Clarify項目4、B04/B06・item08の原票、Clarify #4/#5/#6の証跡、訂正原典、Windows原票/CMD1020、B51通常lane、P291のCORE収載、P316画面・時刻差、既存7 job証跡の取得・照合が未完了。Build P324、事業16–50 P343、商業P338の到着後cutoff確認も残る。
