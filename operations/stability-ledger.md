@@ -2073,3 +2073,12 @@ HQ P296/P297、B1 P310、B16 P308、B51代替P346、Commercial P309、CORE P318/
 ## 巡回292
 
 実読したHQ P297、B1 P311/P312、B16 P309、B51代替P346/P347相当、商業P310、CORE P319/P320のGit文書は、7 jobのrun/receipt/audit・宛先側独立重複照合・連続稼働日数の観測原票ではない。7日安定の計数は据置き。CMD1020 `BLOCKED`、STOP/HOLD50維持、job操作なし。詳細 `../codex/returns/build-out/patrol-292.md`。
+
+
+## 巡回293
+
+実読したHQ P298、B1 P312、B16 P309、B51代替P347/P348、Commercial P311、CORE P320の文書は7 jobのrun/receipt/audit、宛先独立重複照合、連続稼働日数の観測原票ではない。7日安定の計数据置き。CMD1020 `BLOCKED`、STOP/HOLD50維持、job操作なし。詳細 `../codex/returns/build-out/patrol-293.md`。
+
+後着HQ P299、B1 P313、B16 P310、Commercial P312にも運用receipt・監査・宛先event・独立重複照合・連続稼働の新原票なし。7日安定日数据置き。CMD1020 `BLOCKED`、STOP/HOLD50維持、job/queue操作なし。
+
+HQ P300、B51代替P349相当、CORE P322も運用receipt・監査・宛先event・独立重複照合・連続稼働の新原票ではない。7日安定日数据置き。CMD1020 `BLOCKED`、job/queue操作なし。

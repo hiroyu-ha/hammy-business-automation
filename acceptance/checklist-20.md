@@ -40,3 +40,24 @@ change the item statuses above. No PASS was added. Windows originals, CMD1020
 issuer/execution/receiver evidence, seven-job receipts/audits/independent
 duplicate checks, and seven-day stability evidence remain unverified;
 CMD1020 remains BLOCKED. See `../codex/returns/build-out/patrol-292.md`.
+
+
+## Patrol 293 evidence note (2026-12-04)
+
+Public Git cutoffs read: HQ P298, businesses 1–15 P312, businesses 16–50 P309,
+businesses 51–100 alternative P347 (later P348), Commercial P311, and CORE
+P320. The separately requested task-screen completion check for HQ P298, B1
+P312, B51 P347, CORE P320, and Commercial P311 could not be observed because
+ChatGPT returned “Domain forbidden” (HTTP 403) in this browser. Those screen
+states remain unverified; checklist item statuses remain unchanged and no PASS
+was added. CMD1020 remains BLOCKED. See `../codex/returns/build-out/patrol-293.md`.
+
+After the initial fetch, HQ P299, businesses 1–15 P313, businesses 16–50
+P310, and Commercial P312 arrived and were read as separate Git document
+cutoffs; businesses 51–100 alternative P348 was also read. These references
+do not resolve missing source evidence or change checklist status. The separate
+task-screen checks remain unverified because the browser returned HTTP 403.
+
+Later cutoffs HQ P300, businesses 51–100 alternative P349, and CORE P322 were
+also read. They do not supply new primary evidence or change any checklist
+status; no PASS was added.

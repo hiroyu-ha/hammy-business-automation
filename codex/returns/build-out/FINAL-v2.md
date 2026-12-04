@@ -5748,3 +5748,12 @@ P210・既知参照差の訂正原典、Clarify項目4/private全ref、owner/cla
 ## 巡回292 集約
 
 巡回291完了SHA `0dbf715a05598c9e69b85f88c81e81e8f010fb38` は開始時`codex/build-out`実測値と一致。HQ P297、B1 P311、B16 P309、B51代替P346、商業P310、CORE P319およびClarify固定refを本文・parent・path/blobまで照合した。作業中後着のB1 P312、B51代替P347相当、CORE P320は本文を別cutoffで実読し、画面上の完了確認とは区別。B51通常laneの返却は未確認。原票・owner/claim・receipt/QA、P210等の訂正原典、Clarify #4/private全ref、Windows/CMD1020、7 job証跡、tracker正本は未取得のまま。20項目status・PASS、STOP/HOLD50据置き。詳細 `patrol-292.md`。
+
+
+## 巡回293 集約
+
+巡回292報告先端 `62d5b6096b70b24bbe5d197d06b1f2fb48771b01` は開始時`codex/build-out`と一致。HQ P298、B1 P312、B16 P309、B51代替P347、商業P311、CORE P320をcutoff別に実読し、作業中後着のB51代替P348も追加照合した。別画面での完了状態は、ChatGPT画面が`Domain forbidden`（HTTP 403）で開けず未確認。P210・Clarify #4、部門原票・owner/claim、Windows/CMD1020、7 job証跡、商業trackerなど未取得事項を維持。判定・PASS・STOP/HOLD50据置き。詳細 `patrol-293.md`。
+
+再測定で後着したHQ P299、B1 P313、B16 P310、商業P312も別cutoffとして実読し、該当commit/blobを巡回293記録に追記。B51代替P348を含め、通常lane・業務原票や別画面完了の証拠とは扱わない。別画面5件はDomain forbiddenにより未確認。未取得原票・参照差・判定状態は据置き。
+
+さらに後の再測定で到着したHQ P300、B51代替P349相当、CORE P322も別cutoffで実読・記録。いずれもGit文書の参照で、指定されたタスク画面の完了表示や通常B51 laneの証拠を補わない。

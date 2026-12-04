@@ -3683,3 +3683,12 @@ Build P280完了SHA/本文blob一致を確認後、HQ P287を別cutoffで実読�
 ## 巡回292（2026-12-04）
 
 巡回291報告先端 `0dbf715a05598c9e69b85f88c81e81e8f010fb38` は開始時ls-remoteと一致。HQ P297、B1 P311、B16 P309、B51代替P346相当、商業P310、CORE P319を開始cutoffとして実読。作業中後着B1 P312 `f036d1bc2043e130eccb28779cf8a79980f9203c`、B51代替P347相当 `73579416a2166bf1eb6107e7b38e56864fd8278a`、CORE P320 `afc7992f998e6ed43001948dfb4f1a1ab8dc8c8f`も本文まで読了し、後着cutoffに区分。各commit・parent・blobは `../returns/build-out/patrol-292.md`。B51通常laneは未確認。未取得証跡・判定据置きは同記録を参照。
+
+
+## 巡回293（2026-12-04）
+
+巡回292報告SHA `62d5b6096b70b24bbe5d197d06b1f2fb48771b01` は開始時Build先端と一致。HQ P298、B1 P312、B16 P309、B51代替P347、Commercial P311、CORE P320を開始cutoffとして実読。再fetchで後着B51代替P348 `2c2bb3f0998639687286dc352706c39fc8eb1dd6`（blob `48bc61c2ac3e2dd932143ba2b1802e0f3ce825bc`）を本文実読し別cutoff登録。別画面上の完了状態はブラウザ接続の`Domain forbidden`により対象5件とも未確認。詳細は `../returns/build-out/patrol-293.md`。
+
+再測定後着のHQ P299 `437a074d2b430a202b99e0ae51c32fe7afcf88a2`、B1 P313 `b548b2ba25431325d91917309d03ffa8a1b83382`、B16 P310 `2fe6203acbd491a39949babd33c581808570315f`、商業P312 `67fb21708dbe539803ba9c71b4130f18f9de576a`を本文まで読み、別cutoff登録。最終再測定でもこれらは各branch先端。画面確認対象5件のstatusとは分離。
+
+続く再測定で到着したHQ P300 `e6060117590dad29486a0371c32a78f95f70a3bb`、B51代替P349 `574534d71b428e7347f1e60baa9629459f6f112e`、CORE P322 `9abb798a01c9205d24b4974df35fb16b1be6392e`も本文を読み、さらに後のcutoffとして登録。

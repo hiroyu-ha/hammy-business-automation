@@ -1483,3 +1483,12 @@ HQ P296/P297、B1 P310、B16 P308、B51代替P346、商業P309、CORE P318/P319�
 ## 巡回292
 
 開始時の完了cutoff HQ P297、B1 P311、B16 P309、B51代替P346相当、商業P310、CORE P319を実読。作業中後着B1 P312・B51代替P347相当・CORE P320も別cutoffとして本文を照合した。Git文書の参照は原票・受入やタスク画面上の完了証拠ではない。B51通常lane、P210訂正原典、Clarify #4/private refs、owner/claim・業務原票、Windows/CMD1020、7 job監査・receipt・独立照合・7日安定、商業tracker正本は未取得。20項目status据置き、PASS格上げなし。STOP/HOLD50維持。詳細 `../returns/build-out/patrol-292.md`。
+
+
+## 巡回293
+
+HQ P298、B1 P312、B16 P309、B51代替P347、商業P311、CORE P320を実読し、後着のB51代替P348も別cutoffで実読した。別画面完了状態の照合はブラウザの`Domain forbidden`で実施できず、対象5件を未確認として記録。Git文書の存在を完了画面・業務原票とは扱わない。20項目status据置き、PASS格上げなし。STOP/HOLD50維持。未解消事項は `../returns/build-out/patrol-293.md`。
+
+再測定後着のHQ P299、B1 P313、B16 P310、商業P312も文書cutoffとして追加照合。新しい一次原票で20項目の判定変更やPASS格上げを裏付けるものは確認せず、チェックリストstatus据置き。指定5件の別画面完了状態はHTTP 403で未確認。詳細 `../returns/build-out/patrol-293.md`。
+
+さらに到着したHQ P300、B51代替P349相当、CORE P322も本文を確認。新たな一次証跡・画面完了確認ではないため、20項目status・PASS判定は据置き。
