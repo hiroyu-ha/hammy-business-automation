@@ -6784,3 +6784,32 @@ push前の再測定でさらにB1・B16・B51代替・COREが前進していた�
 | CORE P334 | `c056c54f9afa06a8f7ffa7d2c1a4a08f3d37b862` / P333 `659f61a64b6139d59834cb4c4e55fd7a5fb388c2` | `codex/returns/core.md` — `3ac4df74e4a678ad183641434a9dad5d922511d3` | P321 SHA言及のみ、P321 parent/3 blobsなし。P320 tupleなし。|
 
 この後着cutoffでも、Git上の文書参照を業務受領・QA・画面完了の証拠へ拡張しない。P210 cutoff不一致、Clarify項目4および公式最新照合日の未取得状態に変化なし。
+
+## 巡回323 — P322完了照合・最新cutoff収載・未取得原票
+
+### 前回完了本文と開始時先端
+
+巡回322の完了記録を実読した。報告SHA `ff6acebe1e5a3a0c3e1953e5c7ea4f2b36420d86` は開始時の `git ls-remote origin refs/heads/codex/commercial-return` と一致し、fetch後の自部門HEADも同値。直接の親はP321 `7b9a7ecec6022cf4627550e752b7c7f5ca7768d5`。P322の3文書blobは execution `1ab7e7cca7855ecaf582cd2554e19b75f70309f8`、handoff `93dd0cb69c9d96e71fe0bde87265213440325c5e`、division `f1009f37d4eb2869f2bf76f1aaf1bbfe28b23561`。直近commit署名は `LPアトリエハマ <lpatorieham@gmail.com>`。Git上の完了本文・ref・treeの確認であり、別画面の完了状態や業務受領の確認ではない。
+
+### 現在取得できた他レーンcutoff
+
+開始時 `ls-remote` で取得した公開refをfetchし、対象返却本文とpath/blobを実読した。下記は各レーンの現行Git tipという別々のcutoffである。tupleの記載確認は公開文書間の参照確認に限り、tracker原票・業務実行・receipt・QA・画面完了を証明しない。
+
+| レーン / cutoff | commit / parent | 実読path — blob | Commercial P322の完全3文書tuple |
+|---|---|---|---|
+| HQ P310 | `264c57352bdf84df4ce50b341e409cb0936122e2` / P309 `d81cf4f028a93e5901c205812abf50109fc27477` | `codex/returns/hq.md` — `38ddbadcf82be58f57e143e61f0c119b60907602` | P322 commit・parent・execution/handoff/division各blobを本文のcutoff表で照合。 |
+| Build P304 | `0fbac7478380f14590f9cc1f302c4139f3a8155e` / P303 `c11f22be70e9e427f464f6acbb390b8b7f9dd072` | `codex/returns/build-out/patrol-304.md` — `10802f338e2857519dd78e47fced252efe32513e` | P322のcommit・parentと3文書blobを集約表で照合。 |
+| 事業1–15 P327 | `941fe5a6a25f0e2d60c2c684a195da3f76c76e61` / P326 `9048b583a507ef98e6831294ebba051ea929c612` | `codex/returns/businesses-1-15.md` — `5c65cb2c3c993882a7c33f1749b19c432290b4b6` | Commercial P322行に3文書blobを含む完全tupleを確認。業務原票の確認ではない。 |
+| 事業16–50 P324 | `61676b8ef8d8bd4e703889cb9820c09b11e9514c` / P323 `5460aba05da783f935f0a51890b79ba85cd1fb5c` | `codex/returns/businesses-16-50.md` — `1999735f271c23822e761dc50392b8e607e79901` | Commercial P322行に3文書blobを含む完全tupleを確認。業務原票の確認ではない。 |
+| 事業51–100代替 P362 | `33f870c97f8e8283e7c05a2135113fbec928750a` / P361 `dfebd3db0972052cd1e9c1134cbf76ff2af4501d` | `codex/returns/businesses-51-100-alt.md` — `22477dd6d5d65fe663efc483caa8e2d1bdc2b04a` | P322完全tupleは確認できず。代替laneのcutoffであり、通常B51 laneを裏づけない。 |
+| CORE P335 | `1bb00d18e47c99f1c7866076ff30e36f400dbf46` / P334 `c056c54f9afa06a8f7ffa7d2c1a4a08f3d37b862` | `codex/returns/core.md` — `d5c7282cc6e1039e6dc5936e2129349db9ea94a6` | P322の完全tupleは確認できず。COREの未取得証跡記録は継続。 |
+
+P322完全tupleの後続文書上の確認範囲はHQ P310、Build P304、B1 P327、B16 P324まで。B51代替P362とCORE P335では未確認であり、どちらもすべての後続cutoffに一般化しない。公開文書参照は取引原票・custodian・受領・QAの独立確認ではない。
+
+### 未取得・未解決
+
+正規tracker locator/custodian/ACL、assignment/claim、公式照合日fieldと最新audit原票および本部照合は未取得。**公式最新照合日は未取得のままであり、推測で補わない。**P210 cutoff表不一致とClarify項目4は未解決のまま。B51通常laneの業務原票・担当・receipt/QA、Windows原票11群とCMD1020証跡、既存jobの監査・receipt・宛先照合・7日安定記録も未取得。未着・未確認の項目を取得済みとして扱わない。
+
+STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。job・queue・runner・モデル・設定変更なし。
+
+**やりのこしたことは？（巡回323）** tracker/custodian/ACL・assignment/claim・date field/latest audit原票の取得と本部照合（公式最新照合日は未取得）。P210とClarify #4の権威原典・訂正記録。B51通常laneの業務原票・担当・receipt/QA。Windows原票11群/CMD1020。既存jobの監査・receipt・宛先照合・7日安定記録。P322 tupleのB51代替・CORE後続cutoffでの確認。

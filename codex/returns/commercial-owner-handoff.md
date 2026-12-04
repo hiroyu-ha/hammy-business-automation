@@ -4032,3 +4032,20 @@ P320（`4fe8608d94cf13ce899ad9d3d98a868dc884e191`）のexecution/handoff/divisio
 ### 巡回322中に進んだ後着cutoff
 
 2回目の再測定でBuild P303、B1 P326、B16 P323、CORE P334が到着していた。P320・P321の完全三文書tupleはBuild P303、B1 P326、B16 P323で確認。CORE P334はP321 SHAへの言及のみで、完全tupleはなく、P320参照もない。HQ P309・B51代替P361は別cutoffのまま。ref/parent/path/blobの詳細はexecution文書の巡回322後着cutoff表に記録した。これらの文書収載は業務受領、QAまたは画面完了の証拠ではない。
+
+## 巡回323 — latest cutoffと継続する取得責任（送信なし）
+
+巡回322報告SHA `ff6acebe1e5a3a0c3e1953e5c7ea4f2b36420d86` は開始時の自部門ls-remote先端と一致。P322 parentはP321 `7b9a7ecec6022cf4627550e752b7c7f5ca7768d5`。P322三文書blobは execution `1ab7e7cca7855ecaf582cd2554e19b75f70309f8`、handoff `93dd0cb69c9d96e71fe0bde87265213440325c5e`、division `f1009f37d4eb2869f2bf76f1aaf1bbfe28b23561`。
+
+| 最新公開cutoff | 本文path — blob | P322の文書参照状態 |
+|---|---|---|
+| HQ P310 `264c57352bdf84df4ce50b341e409cb0936122e2` / P309 `d81cf4f028a93e5901c205812abf50109fc27477` | `codex/returns/hq.md` — `38ddbadcf82be58f57e143e61f0c119b60907602` | 完全tupleあり |
+| Build P304 `0fbac7478380f14590f9cc1f302c4139f3a8155e` / P303 `c11f22be70e9e427f464f6acbb390b8b7f9dd072` | `codex/returns/build-out/patrol-304.md` — `10802f338e2857519dd78e47fced252efe32513e` | 完全tupleあり |
+| B1 P327 `941fe5a6a25f0e2d60c2c684a195da3f76c76e61` / P326 `9048b583a507ef98e6831294ebba051ea929c612` | `codex/returns/businesses-1-15.md` — `5c65cb2c3c993882a7c33f1749b19c432290b4b6` | 完全tupleあり |
+| B16 P324 `61676b8ef8d8bd4e703889cb9820c09b11e9514c` / P323 `5460aba05da783f935f0a51890b79ba85cd1fb5c` | `codex/returns/businesses-16-50.md` — `1999735f271c23822e761dc50392b8e607e79901` | 完全tupleあり |
+| B51代替P362 `33f870c97f8e8283e7c05a2135113fbec928750a` / P361 `dfebd3db0972052cd1e9c1134cbf76ff2af4501d` | `codex/returns/businesses-51-100-alt.md` — `22477dd6d5d65fe663efc483caa8e2d1bdc2b04a` | 完全tupleなし。通常laneの確認にもならない |
+| CORE P335 `1bb00d18e47c99f1c7866076ff30e36f400dbf46` / P334 `c056c54f9afa06a8f7ffa7d2c1a4a08f3d37b862` | `codex/returns/core.md` — `d5c7282cc6e1039e6dc5936e2129349db9ea94a6` | 完全tupleなし |
+
+これらは公開Git文書の収載状態のみ。正規tracker/custodian/ACL、assignment/claim、公式date field/latest audit、業務受領・QAの原票は未取得。**公式最新照合日は未取得のまま。**P210 cutoff表不一致とClarify項目4は未解決。照会文・対外送信はしていない。STOP・HOLD50維持、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回323）** 正規tracker/custodian/ACL・assignment/claim・公式date field/latest audit原票の取得と本部照合、P210/Clarify #4の権威原典と訂正記録、B51通常lane業務原票・owner/claim・receipt/QA、Windows原票11群/CMD1020、既存job証跡の取得。公式最新照合日は未取得。

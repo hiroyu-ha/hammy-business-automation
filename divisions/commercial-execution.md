@@ -3259,3 +3259,11 @@ tracker/custodian/ACL・assignment/claim・公式照合日field/latest audit原�
 ### さらに後着した巡回322 cutoff
 
 2回目の再測定後、P320・P321の完全tupleをBuild P303、B1 P326、B16 P323の文書で確認。CORE P334はP321 SHAの言及のみで完全tupleなし、P320参照なし。HQ P309とB51代替P361は前回再測定cutoffのまま。各path/blobはexecution返却の後着表に記録。参照確認は業務受領・QA証跡ではない。
+
+## 巡回323 — P322の最新cutoff確認と未取得
+
+巡回322完了SHA `ff6acebe1e5a3a0c3e1953e5c7ea4f2b36420d86` は開始時のls-remote先端と一致。P322の完全3文書tupleはHQ P310、Build P304、B1 P327、B16 P324の公開文書で確認。B51代替P362とCORE P335では未確認。path/blobとcutoff別の結果はexecution返却の巡回323表に記録した。これは文書参照であり、tracker原票・業務受領・QAの証拠ではない。
+
+公式最新照合日は未取得。正規tracker/custodian/ACL・assignment/claim・date field/latest audit原票も未取得。P210 cutoff表不一致とClarify項目4は未解決。B51通常lane、Windows原票11群/CMD1020、既存job証跡も未取得。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回323）** tracker等の原票取得・本部照合、P210/Clarify #4訂正原典、B51通常lane業務証跡、Windows/CMD1020・既存job証跡。公式最新照合日は未取得。P322 tupleのB51代替・CORE後続cutoff確認。
