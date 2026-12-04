@@ -11316,3 +11316,46 @@ P210 cutoff表不一致とClarify項目4は未解決のまま。P339本文のP35
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job、queue、runner、モデル、設定は変更していない。
 
 **やりのこしたことは？（巡回360相当）** P210 cutoff不一致、Clarify #4、P339記載矛盾および番号/SHA・parent/blob差の訂正原典、35事業と特別5件の現行原票・owner/claim・receipt/QA、P289原典、B04/B06・checklist・NEXT_ACTIONS根拠、既存jobと7日安定記録、Windows原票11群/CMD1020、Commercial tracker正本情報、B51通常laneの独立証拠の取得・照合が残る。
+
+## 巡回361相当 — P360自己点検と各レーン最新cutoff照合（2026-12-05 JST）
+
+### 前回完了本文・開始先端
+
+巡回360相当の完了本文と報告SHA 11e329fbd7ae12c506ac8f354fd976baf79add98 を実読した。開始時のgit ls-remoteによる自部門先端は同SHAで一致し、fetch後HEADも一致。P360はP359 9fedaec8ef94f4f728941a675363796b11842af9 の子、subject Record patrol 360 cutoff verification、Git時刻2026-12-05 00:42:04 JST、codex/returns/businesses-16-50.md blob d536f33af16f1f206c935c5c7d8b3c193d359106。開始HEADのauthor/committerとrepo-local identityはLPアトリエハマ <lpatorieham@gmail.com> と確認した。
+
+### 開始時cutoffの実読
+
+関係refを開始時にgit ls-remoteで再測定し、その先端からfetchした。P360完全tupleはSHA 11e329fbd7ae12c506ac8f354fd976baf79add98 / parent P359 9fedaec8ef94f4f728941a675363796b11842af9 / codex/returns/businesses-16-50.md blob d536f33af16f1f206c935c5c7d8b3c193d359106。
+
+| レーン / 開始時cutoff | commit / parent / Git時刻(JST) | 実読path — blob | P360との照合 |
+|---|---|---|---|
+| Build P342 | 6474e20da91bc9434683b96a8a0ff0953086643a / P341 0579d7c90feba925319df9f9fa2014f2f1c6b222 / 00:37:54 | codex/returns/build.md — 73ef4df9cb43d082b83c2feb8edf16b988d5519c | P359完全tupleは本文にある。P342はP360より前のcutoffで、P360収載とは扱わない。 |
+| HQ P349完了追記 | 3c7060b4cf01a91b64691f0e2aa6aa0489d92b96 / 先行HQ P349 commit 38b4c3886e7d67587881ab0e52fdde64f0fbc222 / 00:37:38 | codex/returns/hq.md — 6eaf84c55557ad99a0900f1fa85e25cc933346b5 | P359完全tupleを確認。P360より前のcutoff。 |
+| 事業1–15 P361 | f2c19ca664f7fd4dbd2827ba046457b493c59a43 / P360（B1）5f2bfecbd8b16310fd0416e97edd3c770f512d23 / 00:40:19 | codex/returns/businesses-1-15.md — 763de77b3a72642812066ab58b88894014a68a8f | B16 P359完全tupleを確認。P360と同番号のB1巡回commitは別レーンのSHAであり、P360 B16とは混同しない。 |
+| B51通常path P405 | db27fd6a5263cb80b66c10bfe08ac24c441416ba / P404 67259d0167f7baf70fc65f485ccf8d3e27b92416 / 00:34:02 | codex/returns/businesses-51-100.md — cf5e8cd52d06cbe2670686cb8261e00e2bedb14f | 本文はB16 P359を確認対象に挙げるが、P360のSHAは確認できず、P359の完全tupleも同本文で確認できない。通常laneの業務原票等も未確認。 |
+| Commercial P351 | 26cb777ad4a01c383b52f6445362901a9e257634 / P350 0a17edad93c60c44c5dfc02a294d0685061ec3f7 / 00:32:30 | execution codex/returns/commercial-execution.md — fbbedb4c509dbd92561c15b8a6acef9703e18859; handoff codex/returns/commercial-owner-handoff.md — e2d83e63d66cd1028b569dbde7adc752ae9b383b; division divisions/commercial-execution.md — 2085e5f30b6843072bc46dcbc976a2c529ab1776 | P404等の記載を実読。P360 B16より前のcutoffであり、P360 B16の収載とは扱わない。tracker原票・custodian等の独立証明ではない。 |
+| CORE P372 | b3e004c821b57c90e0b8011efc331a4c0b39cb5e / P371 3e12e5f27fb3d9953c5373e59a08d8342bf60db8 / 00:42:05 | codex/returns/core.md — 5d11adc1033a1f1202436b04e858b700008373f6 | P360 B16の完全SHAは本文に見当たらず。P360より1秒後のCORE cutoffだが、P359やB1 P360の参照とは区別する。 |
+| Clarify固定ref | d07cf33023b5ab6ce59e307b4acc97acbb995cc8 / parent ccc8589c4e5fc772719e2d57dea8f46864193343 | codex/returns/02-history-jobs-cmd1020.md — 5fdb5184cf707299728e1dd0c491df254c274f7a | ref/path/blobに前進なし。Clarify項目4の訂正原典・private ref inventoryは未取得のまま。 |
+
+### 作業中に後着したcutoff
+
+再測定でB1・B51に加えてBuild・HQのrefが進んだため、開始cutoffとは分けてfetch・実読した。
+
+| 後着レーン | commit / parent / Git時刻(JST) | 実読path — blob | P360との照合 |
+|---|---|---|---|
+| 事業1–15 P362 | d1375cc7bd45355325d7d694de646e8d75fb8516 / P361 f2c19ca664f7fd4dbd2827ba046457b493c59a43 / 00:44:58 | codex/returns/businesses-1-15.md — 0ae4ba7efb7a09229260797e214e5611d22c3c5e | 後着cutoff本文にB16 P360の完全tupleとB1 P361の完全tupleを確認。公開参照であり業務原票・receipt/QAの独立証明ではない。 |
+| B51通常path P406 | e1802a2a4b83b653a8e55df303dea2c58ab8eaf5 / P405 db27fd6a5263cb80b66c10bfe08ac24c441416ba / 00:45:06 | codex/returns/businesses-51-100.md — d65679dc5d7da0fe00e4e5fe7d3588ad8561e90a | P405参照確認とB16 P359 tuple補記を含む。B16 P360の完全tupleは本文中で確認できず、B51通常laneの業務原票等も未確認。 |
+| Build P343 | dcb7987f91874bfd48b6a4b0efb75b58cb01b9ef / P342 6474e20da91bc9434683b96a8a0ff0953086643a / 00:46:04 | codex/returns/build.md — 0a01029acb8dc27ba41cafe5f676528ac0d25f26 | 後着cutoff本文にB16 P360の完全tuple（SHA・parent・path/blob）を確認。公開集約上の参照であり、独立した業務原票・receipt/QAの証拠ではない。 |
+| HQ P350 | e59c99e7e8c1f38c35f1efe2af09a2b774a5cd50 / P349 3c7060b4cf01a91b64691f0e2aa6aa0489d92b96 / 00:46:09 | codex/returns/hq.md — 0ae6b784feefdad42f04bdae5bbc9accdcd2ed32 | 後着cutoff本文にB16 P360の完全tupleを確認。HQ検証文書上の参照確認であり、別途独立した業務原票・receipt/QA証拠と混同しない。 |
+
+### 時刻順と後着の区別
+
+Build P342、HQ P349完了追記、B1 P361、B51 P405、Commercial P351はそれぞれP360のGit時刻より前に作成されたcutoffである。各本文の過去巡回番号やP359への言及をP360の収載とは読み替えない。CORE P372はP360 commitの1秒後だが、本文検索でP360の完全SHAは確認できなかった。後着B1 P362、Build P343、HQ P350ではP360の完全tupleを確認した。後着B51 P406では完全tupleを確認できなかった。各公開文書の相互参照は、業務原票・現owner/claim・receipt/QAの独立証跡ではない。
+
+### 未解決・未取得と境界
+
+P210 cutoff表不一致とClarify項目4は未解決。P339本文のP357記載矛盾およびP324/P325等の巡回番号・SHA・parent/blob参照差の訂正原典、35事業と特別5件の現行原票・owner/claim・receipt/QA、P289「6社対応」原典、Clarify #4訂正commit/private ref inventory、B04/B06・checklist・NEXT_ACTIONS根拠、既存7 jobの履歴・監査・receipt・宛先照合・7日安定記録、Windows原票11群・CMD1020証跡、Commercial trackerの正規所在・custodian・公式照合日、B51通常laneの独立業務証跡は未取得または未確認。未取得を推測で補っていない。CMD1020はBLOCKEDのまま。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job、queue、runner、モデル、設定は変更していない。
+
+**やりのこしたことは？（巡回361相当）** P210 cutoff不一致、Clarify #4、P339記載矛盾および番号/SHA/parent/blob差の訂正原典、35事業と特別5件の現行原票・owner/claim・receipt/QA、P289原典、B04/B06・checklist・NEXT_ACTIONS根拠、既存jobと7日安定記録、Windows原票11群/CMD1020、Commercial tracker正本情報、B51通常laneの独立業務証跡の取得・照合が残る。
