@@ -12460,3 +12460,13 @@ P385相当の後続cutoff収載とP386の完全tuple収載・検証は未確認�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回390相当）** P385相当・P386の後続cutoff収載と完全tuple検証、P374/P373番号差の訂正原典、P381独立HQ検証、P210・Clarify項目4の根拠、事業原票・owner/claim・receipt/QA、job・Windows/CMD1020・Commercial tracker・B51通常laneの独立証跡の取得・照合が残る。
+
+## 巡回391相当 — 巡回390相当本文・残件の自己点検
+
+開始時の `git ls-remote` による自部門先端 `765ba58c16a1ed90c0e7c0cad0e744d491d7da11` は巡回390相当の報告SHAと一致した。巡回390相当完了本文を実読。Git実体ではcommit `765ba58c16a1ed90c0e7c0cad0e744d491d7da11` のparent `8b25401e779b738117c76e4f3f0ae1c9e154ddce`、subject `Record patrol 390 completion verification`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、path `codex/returns/businesses-16-50.md`、blob `06a5d4e5197102d098c16bf73ebe985b5ae818a2` を確認した。報告SHA、本文、parent、path/blob、署名は一致した。
+
+残件を自己点検したが、今回の確認範囲で新しい一次原票や訂正原典は取得できていない。具体的には、(1) P385相当の後続cutoff収載とP386の完全tuple（SHA・parent・path・blob）収載、(2) P374相当／P373相当の番号差を解く作成元原典とP381の独立HQ検証本文、(3) P210 cutoff表を訂正する権威原典、(4) Clarify項目4の訂正commitとprivate ref全件inventory、(5) 35事業の現行業務原票・named owner/claim・receipt/QA（特別5件を含む）およびB04/B06・checklist 05/06/08・NEXT_ACTIONS #5/#6の根拠原典、(6) 既存jobの履歴・receipt・監査・宛先側照合・7日安定記録、Windows原票11群とCMD1020のissuer/execution/receiver証跡、(7) Commercial trackerの正本・custodian・公式照合日、B51通常laneの正規ref・本文・独立業務証跡が未取得または未確認。所在や担当者を推測で補っていない。
+
+番号差P374相当／P373相当、P210 cutoff表不一致、Clarify項目4は未解決のまま。P381独立HQ検証とP385/P386の完全な後続収載も未確認のまま扱う。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回391相当）** 上記7項目の原典・独立証跡の取得と照合、P374/P373訂正原典、P381独立HQ検証、P385/P386の後続cutoff確認が残る。
