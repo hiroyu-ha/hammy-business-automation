@@ -2579,7 +2579,7 @@ Build P270実物（`patrol-270.md` blob `db13f5c2a1e9ad3db02f88b789b5b68d74efe68
 | B1 P291 | `b712b469a0dc37b2c44c40f04318ce9961f87fdf` / parent P290 `896a19559fd8d29d50e402170e5ed31141551f32` | `codex/returns/businesses-1-15.md` — `4f0a4088f39962c4b38bf11dc85b057593c8e336` | P291差分を実読。二次的cutoff/参照記録であり、原票・現担当assignment/claim・受領/QA証跡ではない。|
 | B16 P291 | `46af3425e55fe36af4deda51e171c5c86686e041` / parent P290 `b951cd6ed38e72826f3caf4d1f10afeb21d37e65` | `codex/returns/businesses-16-50.md` — `7c5bb29a3b909ba17760a181f1bff0aa7685fc66` | P291差分を実読。二次的cutoff/参照記録であり、原票・現担当assignment/claim・受領/QA証跡ではない。|
 | B51–100 canonical return branch P319 | `51e4b8b72b526908f8ba6b99f28e83d52643cb6a` / parent P318 `44927a5dee8024474d219a66ee4f9fa4060c1083` | `codex/returns/businesses-51-100-patrol319.md` — `793ebcd154a09a52c3d313b853d7a0780d23c7c5`; canonical `codex/returns/businesses-51-100.md` — `88e54edfef2845a68937cdfed037e07e70a2d5c9`; inherited P318 note — `de0e6d68f344e7d0b903c862717cc98c4094aa45` | P319追記を実読。canonical list blobはP177時点の旧blobで、P319は追跡メモの追加。通常名branch/pathの現行業務内容、個別原票、実owner/claim、receipt/QAを確認したことにはならない。P318は代替巡回文書で、通常laneの証拠と混同しない。|
-| CORE P296 | `400610cf85428b502942670cb13b4d6f096fb8a1` / parent P295 `73ebe8fa2560e3004c712ed9ad0dc064136f6264` | `codex/returns/core.md` — `e9bdbf66d0d2587399f61e48baa538099d1d2590` | P296本文cutoffを確認。Windows/CMD1020原票は未取得、`BLOCKED`記録を維持。|
+| CORE P296 | `400610cf85428b502942670cb13b4d6f096fb8a1` / parent P295 `1c909f5150c4778a87f86e38c0e58dcceb90cfa2` | `codex/returns/core.md` — `e9bdbf66d0d2587399f61e48baa538099d1d2590` | P296本文cutoffを確認。Windows/CMD1020原票は未取得、`BLOCKED`記録を維持。|
 
 **HQ／Buildの収載は別cutoff。** HQ P279の開始表はCommercial P292を指す一方、同本文の後着欄はCommercial P293のcommit・parent・3文書path/blobを個別に記載している。したがって「P293はHQ文書に後着として記録済み」と確認できるが、P279開始表に遡及するものではない。HQ P279の同じ後着欄にあるB1/B16 P291、B51代替P318も文書参照の照合に限る。Buildは開始時もP271で、P292/P293を含まない。現時点で後続BuildにおけるP292/P293収載は未確認であり、HQの後着記録で代用しない。
 
@@ -2627,9 +2627,10 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 | 事業16–50 P293 | `58cb881a237d14f24b44f3b4e56934cba42f624e` / P292 `f20236a58b9cf92fb705a5cc7f4e80424416f8f8`。`codex/returns/businesses-16-50.md` blob `7f7700e1543769d490eb34726be57e081ec21f02` | 本文にP294 commitと3 path/blob参照がある。P294側に記録されたB16 P292参照もcutoff記録として扱い、業務原票の裏付けとはしない。 |
 | 経営HQ P279 | `2fc2db03b3e4599767b0391333cc82181cb9a6bf` / P278 `ac850fec4de2ce7dec0215c679ac08a44d9a5cd4`。`codex/returns/hq.md` blob `02403e7f9b1a85212b4dc81b2fb8c6afbde54a92` | このcutoff本文にP294 SHAまたは3 blobの記載は見当たらず、P294収載を確認できない。開始時点の記録として固定。 |
 | 経営HQ P280（作業中後着） | `0797b43fd9dd077a1eaa1dcbd43d453cc759d1e8` / P279 `2fc2db03b3e4599767b0391333cc82181cb9a6bf`。`codex/returns/hq.md` blob `ffafe5e3fd1e04a668d919fcf57b237b4ac725d7` | 開始後の再測定で到着を検出しfetch・実読。P280本文のCommercial P294行にcommit、parentおよび3 path/blobを記載しており、HQ P280の後着cutoffではP294文書を収載。P279の未収載状態は遡及変更しない。 |
-
 | 事業51–100代替 P320 | `6a060963377c196540886efa9c91115492a329d9` / P319 `51e4b8b72b526908f8ba6b99f28e83d52643cb6a`。`codex/returns/businesses-51-100-patrol320.md` blob `3d9025bce3e992eba9b1e4480a047bf5d03f23e6` | P320はP294文書がP319を参照したとの記述を含むが、P294の3 blob全てのcutoff収載を示す記録ではない。B51通常名laneの業務証跡としても扱わない。 |
-| CORE P296 | `400610cf85428b502942670cb13b4d6f096fb8a1` / parent `73ebe8fa2560e3004c712ed9ad0dc064136f6264`。`codex/returns/core.md` blob `e9bdbf66d0d2587399f61e48baa538099d1d2590` | P294参照を確認できず、CORE P296はP294より前のcutoff。 |
+| HQ P281（作業中後着） | `72d03478bac8898d27be6597acde15ee9ca357f0` / P280 `0797b43fd9dd077a1eaa1dcbd43d453cc759d1e8`。`codex/returns/hq.md` — `619ee189997a9a01ae5acabe8cce37e1a1cafe1c` | P281累積本文のP294行にcommit/parentと3 path/blobを記載。後着HQ P281 cutoffでもP294文書参照を確認。業務原票の独立確認ではない。 |
+| CORE P296 | `400610cf85428b502942670cb13b4d6f096fb8a1` / parent `1c909f5150c4778a87f86e38c0e58dcceb90cfa2`。`codex/returns/core.md` blob `e9bdbf66d0d2587399f61e48baa538099d1d2590` | P294参照を確認できず、CORE P296はP294より前のcutoff。 |
+| CORE P297（作業中後着） | `c2cf5ff3694bcae948e5551938458ec138aee38d` / P296 `400610cf85428b502942670cb13b4d6f096fb8a1`。`codex/returns/core.md` — `408a91951bc73282ee5c21de0e645011cb4fc090` | 実読本文内でP294 SHAまたは3 blobの参照を確認できず、P297 cutoffでのP294収載根拠なし。 |
 | Build P273 | 開始時の実測refに未着 | 本文未着・未読のため、P294収載は未確認。 |
 
 以上は各Git返却文書の本文・path・blobによる収載記録の照合であり、追跡表の公式状態や顧客業務の実行証跡の独立確認ではない。HQ・Buildの後着本文が未着の範囲は未確認のまま残す。
@@ -2644,3 +2645,56 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 照会文は送信していない。STOP・HOLD50を維持し、判定変更・PASS格上げは行っていない。未取得値は補完していない。
 
 **やりのこしたことは？（巡回295）** 上記の未取得原票・権威原典の取得と本部照合、B51 canonical laneの原票確認、未着のBuild P273本文の到着後確認が残る。HQ P280は作業中後着cutoffとして本文・blobを確認済み。
+
+## 巡回296 — 未取得事項のread-only自己点検（2026-12-04）
+
+### 開始cutoffとP294収載の継続確認
+
+開始時に`git ls-remote --heads origin`で実測し、値から各refをfetchした。Commercial先端はP295 `c3f0e898f952ddeb9e2e2b301f0f22df6b2592cc`、parentはP294 `d178bc0fda947d54b631e5034fbf7848ee55cdd4`。P295の3文書blobはexecution `b84b56d0a394ee4ef330145fd560c81cc29a2142`、owner handoff `04c88c87b88574aa2421b30fb2537bf0603097ba`、division `34d549c902b76ebf176c0ffaacb9d6693109e077`。自部門refは報告されたP295 SHAと一致した。
+
+| 今回の開始ref | 先端SHA | P294/P295 cutoffについての結果 |
+|---|---|---|
+| `codex/build-out` | `9ee0a4c378ece83df170093dc593f420db5e6cdd`（Build P272） | P295で確認済みのP272後着表はP294を3 path/blob付きで収載。B1 P292とB16 P293はP272の記録範囲に収載されていない。Build P273は今回の開始実測にもなく、未着・未読。|
+| `codex/hq-return` | `0797b43fd9dd077a1eaa1dcbd43d453cc759d1e8`（HQ P280） | `codex/returns/hq.md` blob `ffafe5e3fd1e04a668d919fcf57b237b4ac725d7`を再確認。HQ P280のP294行はcommit/parentと3 path/blobを列記し、後着cutoffで収載。HQ P279の未収載という過去cutoffは変更しない。|
+| `codex/businesses-1-15-return` | `2d01eedebb3c3a539409fc652824f339fd9c4fbc`（B1 P292） | P295確認のとおりP294 commitと3 path/blobを記載。文書上のcutoff記録であり、業務原票の確認ではない。|
+| `codex/businesses-16-50-return` | `58cb881a237d14f24b44f3b4e56934cba42f624e`（B16 P293） | P295確認のとおりP294 commitと3 path/blobを記載。文書上のcutoff記録であり、業務原票の確認ではない。|
+| `codex/businesses-51-100-return` | `6a060963377c196540886efa9c91115492a329d9`（代替P320） | 代替P320はP294に言及するが、P294の3 blob全ての収載証跡ではない。canonicalな業務状態を証明しない。|
+| `codex/core-return` | `400610cf85428b502942670cb13b4d6f096fb8a1`（CORE P296） | P296はP294より前のcutoffで、P294収載を確認できない。|
+
+この確認範囲では、開始cutoffの後着記録としてBuild P272、HQ P280、B1 P292、B16 P293にP294の3文書参照を確認している。CORE P296はP294前のcutoff、B51 P320は部分的な言及に留まる。作業中に前進したrefは次表の別cutoffとして再fetch・実読した。
+
+| 作業中後着cutoff | commit / parent、実読path — blob | P294収載の確認 |
+|---|---|---|
+| Build P273 | `ec31696a520b0d789b2410d3ac88fd0aaa20e49b` / P272 `9ee0a4c378ece83df170093dc593f420db5e6cdd`。`codex/returns/build-out/patrol-273.md` — `c0e192bc39057232954b45cd8b6c0423e1eb8baf` | P273本文のP294行にcommitと3 path/blobを記録。Build P273後着cutoffでも収載確認。Build P272の当初cutoffは遡及しない。|
+| B1 P293 | `fa9bf8f07569efcfa24161856b25e99128b2fd5c` / P292 `2d01eedebb3c3a539409fc652824f339fd9c4fbc`。`codex/returns/businesses-1-15.md` — `d94854b5d4d8242c72a73e6b82a1cea2b69d39fb` | 累積本文のP294行にcommit・parentと3 path/blobが残る。P293 treeで文書収載を確認。業務原票の証明ではない。|
+| B16 P294 | `cdb7b6a28f66e54fb5d2af1cbe81fd417cf78164` / parent `8bfcc7ad4dbdea71434d45b5f137ea912b187b3c`。`codex/returns/businesses-16-50.md` — `9d4de76c4b914d96a8c2993c7e57700a608ad791` | 累積本文のCommercial P294行にcommit/parentと3 path/blobがあり、B16 P294 cutoff treeでもP294文書参照を確認。業務原票の独立証拠ではない。|
+| B51代替P321 | `83179bc1fbf2fae47d2a4e6c8d7a062a6bcaa4be` / P320 `6a060963377c196540886efa9c91115492a329d9`。`codex/returns/businesses-51-100-patrol321.md` — `fd7cfc494c7e21d3fa2fc932f6c2510aa0270a87` | 実読本文でP294 commit/3 blob参照を確認できず、P321 cutoffでのP294収載根拠なし。代替laneの文書で、canonical業務証跡ではない。|
+
+よって現在実読した後続cutoffでは、Build P273・HQ P280/P281・B1 P293・B16 P294はP294の3文書を収載。B51 P321とCORE P297では収載を確認できず、CORE P296はP294前のcutoff。各ref/path/blobの一致はGit返却間の文書参照照合であり、tracker原票・業務成果・ownerの独立裏付けではない。
+
+
+
+### 従前の返却内にあったCORE parent参照の自己訂正
+
+Build P273本文がCommercial P295のCORE P296 parent参照に不一致を指摘していたため、該当refをGit commit graphで直接確認した。CORE commit `400610cf85428b502942670cb13b4d6f096fb8a1`の実parentは`1c909f5150c4778a87f86e38c0e58dcceb90cfa2`で、`73ebe8fa2560e3004c712ed9ad0dc064136f6264`はその1世代前のparentだった。従前の商業返却内でCORE P296に誤って記したparent参照はこの実parentへ訂正した。対象commit/path/blobとGit graphの事実確認であり、CORE業務原票の取得ではない。
+
+### 正規tracker／照合日／担当情報の再点検
+
+read-onlyでDrive検索を行い、タイトル「事業進捗ダッシュボード」のnative Sheet候補を特定。メタデータで7タブを確認し、更新時刻は`2026-12-03T23:49:00.604Z`、revision listの最新はrevision `301`（`2026-12-03T23:49:00.526Z`、前revision `300`）。これらはファイル更新・revision時刻であり、照合完了を表すイベントとは確認できない。メタデータ応答のpermission情報は`shared=false`とowner roleを示したが、ownerの識別情報は応答に含まれず、完全なACLや業務custodianを確定できない。
+
+確認したタブと範囲は、`使い方・設定!A1:Z30`、`入力!A1:BD2`、`ダッシュボード!A1:Z3`（数式表示）、`事業別進捗!A1:AA2`、`本人の行為待ち!A1:Z2`、`節目カレンダー!A1:Z2`、`数字の控え!A1:Z3`。設定は「入力」だけを追記先とし、他タブを数式・グラフで自動表示、数字の正本を各事業の台帳・原典と説明する。確認した入力・事業別見出しにあるのは汎用の「日付」「最終更新」等で、公式な「照合日」field定義、assignment/claim field、audit event schemaは見つからなかった。ダッシュボードの「最終更新」は入力日列の`MAX`を用いる表示式であり、公式照合日とは結び付いていない。revision historyには日時・modifier metadataがあるが、今回取得したrevision metadataだけでは照合完了eventを識別できない。個別行の内容は本返却に転記していない。
+
+したがって、公式最新照合日は未取得。検索・revision・ヘッダー/設定確認だけでは、正規trackerの登録とcustodian、完全ACL、実担当者のassignment/claim、公式照合日field/latest audit原票は確定しない。具体的に必要なのは、(1)正式登録されたtrackerの原本と管理責任者記録、(2)対象scopeと有効期間を伴うassignment台帳および本人の受領claim、(3)field定義とtimezone、対象scope、event ID、完了status、完了時刻を一体で示す最新完了audit eventである。取得先の役割候補はtracker管理者、Drive/Workspace管理者、商業運用責任者、assignment/claim記録管理者、audit-log管理者だが、実担当者は未特定。既存の照会文は送信していない。
+
+### 既知の原典不一致とB51 lane
+
+- **P210 cutoff:** 元の同期測定記録（ref SHA、同一scope、測定時刻UTC、timezone）または作成元訂正commitが未取得。必要な取得元はP210記録作成者または該当refの記録管理者。現状は不一致未解消。
+- **P283 parent:** 親子関係自体のGit実体と、元の文書誤記の発生元・訂正commitを分ける。元の記録作成者から当時のparent根拠または訂正commitが未取得。後続の要約だけで歴史的誤記の出所は確定しない。
+- **Build P267／Commercial P286 cutoff:** 両レーンの当時のref snapshotと同一scope/時刻を結ぶ記録、または作成元訂正commitが未取得。BuildとCommercial双方の記録作成者・ref記録管理者による原本が必要。
+- **B16 P276／Build P262 blob:** 当時の両commit treeと参照生成原票、または訂正commitが未取得。B16/Build記録作成者からcommit・parent・path・実blob・記載blobを対応づける原本が必要。
+- **B51 P304内P303参照差:** 元treeおよび参照生成時の記録、または訂正commitが未取得。B51記録作成者とrepo記録管理者によるpath/blob根拠が必要。
+- **B51 canonical lane:** 開始後に到着した代替P321のtreeに`codex/returns/businesses-51-100.md`が存在し、そのblobは`88e54edfef2845a68937cdfed037e07e70a2d5c9`。このpathを最後に変更したcommitはP177 `bac4b5cca6d33efffdbcc03af0de8137fe5dd42b`（`2026-12-03T07:39:27+09:00`）。ファイルの存在と旧blobは確認したが、これで現行業務lane・最新業務状態を確認したことにはならない。対象原票、現owner/claim、receipt/QAは引き続き未取得。必要原票は現行canonical laneの更新根拠と対象事業のsource ledger/receipt/QA、取得先役割はB51 lane管理者および各原票保管者。
+
+STOP・HOLD50を維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得は推測で補わず、未着cutoffは未着として区別した。
+
+**やりのこしたことは？（巡回296）** 正規tracker/custodian/ACL、assignment/claim、公式照合日fieldと最新audit原票を取得し本部照合すること。P210、P283、Build P267／Commercial P286、B16 P276／Build P262、B51 P304/P303の権威原典を取得して差を解消すること。B51 canonical laneの現行状態・業務原票・owner/claim・receipt/QAを確認すること。
