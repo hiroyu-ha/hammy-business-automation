@@ -243,3 +243,10 @@ HQ P313、B1 P330、B16 P326、B51代替P365相当、商業P324、CORE P338をcu
 後着HQ P321・B1 P335を別cutoffで実読。B1のDrive参照は候補locatorで、現owner/claim・業務受領/QA証拠ではない。P210/Clarify #4とP372 SHA差は未解決、判定/PASS据置き。詳細 `../codex/returns/build-out/patrol-315.md`。
 
 後着CORE P347を別cutoffで実読。公開templateは実受領を証明せず、CMD1020 BLOCKED、P210/Clarify #4/P372 SHA差未解決。20項目の判定・PASS据置き。詳細 `../codex/returns/build-out/patrol-315.md`。
+
+
+## 巡回316証跡更新
+
+公開Git cutoffを実読：HQ P321、B1 P335、B16実測P333（指示P334）、B51代替P376/P377、商業P329/P330、CORE P347。P210・Clarify #4・P372 SHA差は未解決。業務原票/owner/claim/receipt/QA、B51通常lane、Windows 11群/CMD1020、7 jobの運用証跡・安定記録、tracker正本情報は未取得。既存項目の判定およびPASSは変更しない。STOP/HOLD50維持。詳細`../codex/returns/build-out/patrol-316.md`。
+巡回316後着B1 P336・B16 P334・CORE P348を本文で確認。P210/Clarify #4・P372不一致未解決。新規証跡不足のため判定/PASS変更なし。詳細`../codex/returns/build-out/patrol-316.md`。
+巡回316後着HQ P322も実読しcutoff別に記録。P210/Clarify #4は未解決、判定/PASS据置き。詳細`../codex/returns/build-out/patrol-316.md`。

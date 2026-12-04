@@ -2180,3 +2180,10 @@ HQ・各部門の公開Git cutoffとfetch後着B51代替P370を実読。既存7 
 後着HQ P321・B1 P335にも7 jobの実行履歴・receipt・監査・宛先独立照合・7日安定の一次証跡なし。安定日数加算なし、job操作なし。詳細 `patrol-315.md`。
 
 後着CORE P347も実読したが、Windows原票/CMD1020のprivate receiptやjob運用一次証跡の新規取得なし。7日安定記録未取得、安定日数加算・job操作なし。詳細 `patrol-315.md`。
+
+
+## 巡回316
+
+HQ P321、各部門cutoff（B1 P335、B16実測P333、B51代替P376/P377、商業P329/P330、CORE P347）を公開Git本文で照合。新しい独立run履歴、配信receipt、設定監査、宛先側重複照合の一次証跡は確認できず、7日安定記録も未取得。日数加算なし。job/queue/runner不操作。CMD1020 `BLOCKED`。詳細`patrol-316.md`。
+巡回316後着B1 P336・B16 P334・CORE P348にも、独立job run/receipt/audit・宛先重複照合・7日安定の新証跡なし。安定日数加算なし、job/queue/runner不操作。詳細`patrol-316.md`。
+後着HQ P322にも独立job run/receipt/audit・宛先側照合・7日安定の証跡なし。安定日数加算なし。詳細`patrol-316.md`。
