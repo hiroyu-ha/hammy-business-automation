@@ -3374,3 +3374,34 @@ read-onlyでDrive検索を行い、タイトル「事業進捗ダッシュボー
 STOP・HOLD50を維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得は推測で補わず、未着cutoffは未着として区別した。
 
 **やりのこしたことは？（巡回296）** 正規tracker/custodian/ACL、assignment/claim、公式照合日fieldと最新audit原票を取得し本部照合すること。P210、P283、Build P267／Commercial P286、B16 P276／Build P262、B51 P304/P303の権威原典を取得して差を解消すること。B51 canonical laneの現行状態・業務原票・owner/claim・receipt/QAを確認すること。
+
+## 巡回297 — P296完了確認と後続cutoff受入照合（2026-12-04）
+
+### 自部門P296の完了本文・先端確認
+
+開始時の`git ls-remote`はCommercial先端`af57463b7dc99b24d4312ac2b496430d85a16345`を返し、前回巡回296の完了報告SHAと一致した。commit parentはP295 `c3f0e898f952ddeb9e2e2b301f0f22df6b2592cc`、commit subjectは`Record commercial patrol 296 source self-check`。報告上の完了時刻は2026-12-04 09:26:33。Git commit時刻は`2026-12-04T09:26:17+09:00`であり、別の時刻情報として区別する。
+
+P296の3返却path/blobをcommit treeで再確認し、P296節の完了本文を実行・引継ぎ・部門の各文書で実読した。`codex/returns/commercial-execution.md` — `ce833c39d6a69fc4f675f176cff271cf58c5cde7`、`codex/returns/commercial-owner-handoff.md` — `c6d0614bdc5f36ebc1b7ff3ca60c3a480a9a3f64`、`divisions/commercial-execution.md` — `7845dc9f07a069dfdbd66467911f05b4db51d694`。前回記録の未取得事項と、CORE P296の親SHA訂正を含む完了本文の範囲を確認した。公式照合日やtracker/custodian/ACL、assignment/claim、業務原票はP296でも未取得のまま。
+
+### 実測cutoffでのCommercial P296参照
+
+P296完全SHAおよび3つのP296 blobを、実測した各レーン返却本文の対象箇所で照合した。Build P274は作業時の`ls-remote`先端として測定され本文も取得できたため、P273と別cutoffとして読む。Git refから本文が得られたことは、別画面のtask status完了表示を確認したこととは区別する。
+
+| レーン・cutoff | commit / parent、実読path — blob | Commercial P296の受入照合 |
+|---|---|---|
+| Build P273 | `ec31696a520b0d789b2410d3ac88fd0aaa20e49b` / P272 `9ee0a4c378ece83df170093dc593f420db5e6cdd`。`codex/returns/build-out/patrol-273.md` — `c0e192bc39057232954b45cd8b6c0423e1eb8baf` | P296 SHA・3 blob参照は確認できず。P296完了より前のcutoff本文として記録。 |
+| Build P274 | `44f5a3cc1e4512f07c75f73cb93e8e8517b1449d` / P273 `ec31696a520b0d789b2410d3ac88fd0aaa20e49b`。`codex/returns/build-out/patrol-274.md` — `7d197f06ea3900dd1b699908eeac22e0b701db78` | 後着表にCommercial P296 commit `af57463…`と親P295 `c3f0e89…`、3 path/blob（`ce833c…`, `c6d061…`, `7845dc…`）を記載。Build P274 cutoffでP296の3文書参照を確認。 |
+| HQ P281 | `72d03478bac8898d27be6597acde15ee9ca357f0` / P280 `0797b43fd9dd077a1eaa1dcbd43d453cc759d1e8`。`codex/returns/hq.md` — `619ee189997a9a01ae5acabe8cce37e1a1cafe1c` | P296 SHA・3 blob参照を確認できず。 |
+| 事業1–15 P293 | `fa9bf8f07569efcfa24161856b25e99128b2fd5c` / P292 `2d01eedebb3c3a539409fc652824f339fd9c4fbc`。`codex/returns/businesses-1-15.md` — `d94854b5d4d8242c72a73e6b82a1cea2b69d39fb` | P296 SHA・3 blob参照を確認できず。 |
+| 事業1–15 P294（後着） | `916a16033d08a3d2d79b9cdf6f4cb0e343d10d6f` / P293 `fa9bf8f07569efcfa24161856b25e99128b2fd5c`。`codex/returns/businesses-1-15.md` — `7f01cdc9e05a53bbfc7c0de44fa689027f1acb3b` | P294本文のCommercial P296行に完全SHA・parentとexecution / owner-handoffのpath/blob 2件を確認。division文書の参照は同じ行にないため、3文書一式の収載ではなく部分収載。業務原票の独立証拠ではない。 |
+| 事業16–50 P294 | `cdb7b6a28f66e54fb5d2af1cbe81fd417cf78164` / parent `8bfcc7ad4dbdea71434d45b5f137ea912b187b3c`。`codex/returns/businesses-16-50.md` — `9d4de76c4b914d96a8c2993c7e57700a608ad791` | P296 SHA・3 blob参照を確認できず。 |
+| 事業51–100代替P321 | `83179bc1fbf2fae47d2a4e6c8d7a062a6bcaa4be` / P320 `6a060963377c196540886efa9c91115492a329d9`。`codex/returns/businesses-51-100-patrol321.md` — `fd7cfc494c7e21d3fa2fc932f6c2510aa0270a87` | P296 SHA・3 blob参照を確認できず。代替lane文書のみを対象とし、canonical業務証跡とは扱わない。 |
+| 事業51–100代替P322（後着） | `6eec2ec12138117bd80e8bc2d0073dfec2574c53` / P321 `83179bc1fbf2fae47d2a4e6c8d7a062a6bcaa4be`。`codex/returns/businesses-51-100-patrol322.md` — `df04fadac68aa3a2e275d342cf83ed261fdbc919` | 実読したP322本文にCommercial P296 SHA・3 blob参照を確認できず。P322も代替laneであり、canonical業務証跡とは扱わない。 |
+| CORE P297 | `c2cf5ff3694bcae948e5551938458ec138aee38d` / CORE P296 `400610cf85428b502942670cb13b4d6f096fb8a1`。`codex/returns/core.md` — `408a91951bc73282ee5c21de0e645011cb4fc090` | Commercial P296 `af57463…`および3 blob参照は確認できず。表中のparent `400610…`はCORE P296であり、Commercial P296とは別commit。 |
+| CORE P298（後着） | `6ec4f76167607bd5606365773906e2ec668fdf7e` / CORE P297 `c2cf5ff3694bcae948e5551938458ec138aee38d`。`codex/returns/core.md` — `768357db7264ceada4b9f5136e54f5616620922c` | P298本文の受入表にCommercial P296の完全SHA・P295 parent・3 path/blob参照を確認。P297 cutoffからの後着記録として扱う。文書収載であり業務原票の独立検証ではない。 |
+
+**照合結果:** Build P274と後着CORE P298はCommercial P296の3返却文書参照を載せる。B1 P294は完全SHAと2文書blobの部分収載。B51代替P322はP296記録への間接的な言及を含むが、P296の完全SHA・3 blobを記録していない。HQ P281、B1 P293、B16 P294、B51代替P321、CORE P297ではP296参照を確認できない。未記載は各cutoff本文の観測範囲に限り、非公開treeや別refの不存在を意味しない。文書収載は業務原票・受入・顧客成果の独立証拠ではない。
+
+前回P296で引き継いだ公式tracker/custodian/ACL、assignment/claim、公式照合日field/latest audit原票、P210・P283・Build P267/Commercial P286・B16 P276/Build P262・B51 P304/P303の権威原典、B51 canonical業務原票・owner/claim・receipt/QAは、本巡回では取得していない。未取得のまま維持し、照会文は送信していない。STOP・HOLD50維持、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回297）** 正規tracker/custodian/ACL、assignment/claim、公式照合日field・最新audit原票の取得と本部照合。P210、P283、Build P267／Commercial P286、B16 P276／Build P262、B51 P304/P303の権威原典取得。B51 canonical laneの現行状態・業務原票・owner/claim・receipt/QA確認。未着cutoffまたは新しい後着cutoffが得られた場合、その本文・path・blobでP296収載を再確認。
