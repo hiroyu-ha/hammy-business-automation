@@ -10262,3 +10262,36 @@ CMD1020は`BLOCKED`を維持。適合attestation、issuer ACK、拒否execution�
 STOP・HOLD50維持。対外送信・応募・投稿・納品、判定変更、PASS格上げなし。P210とClarify項目4は未解決のまま扱い、未取得・未着を推測で補っていない。
 
 **やりのこしたことは？（巡回340）** Windows原票11群/private manifest/receiptの受領と群別hash・size・取得UTC・run/cycle・execution ID・snapshot/mapping照合、独立受領数の確認、CMD1020のattestation・issuer ACK・拒否execution原票・receiver側確認、P210 cutoff不一致・Clarify項目4・P214/P283等の訂正原典、P266/P267とowner/claimの権威記録、既存7 jobのread-only履歴・receipt・監査・宛先/重複照合・7日安定証跡、CORE item 16/19の権威資料、商業tracker一次原票、通常事業51–100 laneの正規ref・本文の確認。
+
+## 巡回342 — 公開cutoffと未取得原票の継続確認（2026-12-04）
+
+### 巡回341完了と開始先端の照合
+
+巡回341完了本文の新先端SHA `28978bccb68b72ef64ce4d3362a2ff726083f7c0` は、作業開始時に指定URLで `git ls-remote` した `refs/heads/codex/core-return` と一致した。fetch後のCORE先端も同じSHAで、P341はP340 `591c513e5a4fea39f42c7fe4a540703b932c4fe4` の子。
+
+### 到着確認した各レーンのcutoff
+
+fetchで確認した最新公開先端と本文は次のとおり。commit/parent/path/blobの照合はGit文書の存在確認であり、業務原票や独立した受領・検収の証明とは区別する。
+
+| レーン/cutoff | commit / parent | 実読path — blob | CORE P341の確認 |
+|---|---|---|---|
+| HQ P316 | `971f173c952b7004f23c59168984f3e0fb33343e` / P315 `6ef5f8f27acf64f1725d652a4628f97dbf665058` | `codex/returns/hq.md` — `b8126dda45404cbd9e8d39fc7305010d7c1e0eb8` | P341 `28978bcc…` / P340 `591c513e…` / `codex/returns/core.md` blob `c4a696ed924c61993e48c58216c4980ac063d883` の完全tupleあり。 |
+| Build P310 | `3fa967dbab5806890f4d1daa8c62d0955f18da83` / P309 `71b19c2e5e1fbf29cebfb513e48318916302e973` | `codex/returns/build-out/patrol-310.md` — `18e6a17babbfc16bbf8d79e9891cab407c11e3ea` | P341 SHAは本文・累積表で確認できず。P340までのcutoff記載に限る。P210・Clarify #4は未解決、Windows/CMD1020証跡未取得と記載。 |
+| 事業1–15 P333 | `c9ec51a6f95cddc5400359fcf2a8840b694121e7` / P332 `189f2214ac5b6f53a6168970c54ee5f77871d5e8` | `codex/returns/businesses-1-15.md` — `5fd17b05f4d138e80e2d24c555e6385cc032fe27` | Git時刻17:59:10はP341の17:58:34より後だが、本文でP341 SHA/tupleを確認できず。このcutoffでの未記載として扱う。 |
+| 事業16–50 P329 | `7616fe8f65149a14e81714002c7e72523d8f1a97` / P328 `f014705129770b6cd552f492fc8359035dea1779` | `codex/returns/businesses-16-50.md` — `975a8a6e2594cf37bb31f12fbadccf888d76ed9e` | P341を後着cutoff表に記録。P341の完全tupleと、CORE本文内でB16 P328の公開Git完全tupleが確認された旨を記載。 |
+| 事業51–100代替 P369相当 | `c8da1f309a5adcdbb3ddf87042d08a8061ac9493` / P368 `719f2298f024fd348d22d9606eebb7d575d4bee4` | `codex/returns/businesses-51-100-alt.md` — `fa84708cd734b18fc43879b8d768455b97dcb990` | Git時刻17:57:17はP341より前。P341後着cutoffとしては確認できない。変更された文書は代替laneで、通常laneの確認ではない。 |
+| 商業 P327 | `b27f52d36822904e992dfbbb141affedef830ea9` / P326 `465f5c2b431c0ba969aadda62b5bdfb0ffbd4db3` | `codex/returns/commercial-execution.md` — `0e4835ac736ade4dbf956fb51f0bd6d629030eb2`; handoff — `973ecbf7a652cb02ffb58b8c5729cd82af9f29be`; division — `98d414e10476ce0e24c39af5a66cd019ae2bee31` | P341 SHA/parent/path/blobは記載あり。P326への参照はcommit・parent・handoff blobのみで、execution/division blobを含まずpartial。tracker一次資料・公式照合日は未取得。 |
+
+本部が提示した事業51–100元レーンのSHA `dce299512e2123d7c4f4984e27a35a41f6e1b505` は、push未完了・先端なしとの情報として扱う。今回のfetchで得た `codex/businesses-51-100-return` はP369相当 `c8da1f309a5adcdbb3ddf87042d08a8061ac9493` で、変更pathは代替文書 `businesses-51-100-alt.md`。この実測は元レーンの新先端・本文を確定しないため、元レーンは未着・未確認のままとした。
+
+### Windows原票と継続未取得事項
+
+今回確認した公開文書からWindows原票11群またはprivate manifest/receiptの新規受領を確認できなかった。独立受領件数は測定していない。したがって受領数を0/11や3/8と今回の実測値として記載せず、群別内訳を推測しない。11群それぞれの原本、hash、size、取得UTC、run/cycle、execution ID、snapshot/mapping照合は未了。
+
+CMD1020は`BLOCKED`を維持。適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。P210 cutoff表不一致とClarify項目4は未解決で、訂正原典・訂正commit・private ref全件一覧は未取得。P214/P283等の訂正根拠、P266/P267の権威時点記録、owner/claimの権威記録、CORE item 16/19の権威資料も取得できていない。
+
+既存7 jobのread-only全履歴、receipt、設定監査、宛先側独立照合、重複照合、7日安定証跡を確認できていない。商業trackerの正規所在・custodian・公式照合日の一次原票、および通常事業51–100 laneの正規ref・本文も未確認。job操作・実行なし。既存未送信キュー1件は開かず、編集・送信・削除・再送していない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品、判定変更、PASS格上げなし。P210 cutoff不一致とClarify項目4は未解決のまま扱い、未取得を推測で補っていない。
+
+**やりのこしたことは？（巡回341）** Windows原票11群とprivate manifest/receiptの受領・群別照合、独立受領数の確認、CMD1020のattestation・issuer ACK・拒否execution原票・receiver側確認、P210・P214・P283等の訂正原典、Clarify項目4の訂正commit/private ref一覧、P266/P267・owner/claim・CORE item 16/19の権威記録、既存7 jobのread-only証跡と7日安定記録、商業tracker一次原票、通常事業51–100 laneの正規ref・本文、P325の番号/parent説明差など既知参照差の訂正原典。
