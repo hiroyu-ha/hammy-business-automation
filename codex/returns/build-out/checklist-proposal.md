@@ -1269,3 +1269,28 @@ P321と後続のHQ/Build/B1文書はP319/P320のcommit参照を照合する記�
 ### 後着HQ P281・Commercial P296・CORE P297
 
 後着文書もcutoff・blob参照の確認であり、業務原票/実機証跡を追加しない。Commercial P296は同branchのCORE parent文書誤記を訂正したが、Build P273の記載は未訂正。判定変更0、PASS格上げ0。20項目は引き続き現行本体の判定に同期して据置き、本体は編集しない。
+
+
+## 巡回275 — 本体判定との照合
+
+現行本体`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / `acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`を参照。今回のGit返却は参照/cutoff記録で、業務原票・Windows受領・job receipt等の新しい一次証跡を含まないため、提案側は本体判定に同期して据置き。
+
+| 項目 | 現行判定 | 巡回275後 |
+|---|---|---|
+| 01、02、03、19 | PASS | 据置き |
+| 05 | Difference found | 据置き |
+| 04、09、10、11、12、16、17、18、20 | In progress | 据置き |
+| 06、07、08、13、14、15 | Not retrieved | 据置き |
+
+判定変更0、PASS格上げ0。本体は編集していない。返却ref/path/blobと未取得の境界は[巡回275記録](patrol-275.md)。
+
+
+### 巡回275後着cutoffの照合
+
+HQ P282、B16 P295、商業P297、CORE P298の本文を後着別cutoffとして確認した。いずれも文書参照の整理で、個別原票・受領証跡を閉じる新しい根拠ではないため20項目の判定は本体同期のまま。変更0、PASS格上げ0、本体未編集。
+
+
+B51代替P323の後着文書もcutoffとして記録した。代替laneの文書相互参照であり、原票・受入証跡を増やさないため、20項目の判定に変更なし。
+
+
+後着B1 P295はP294のcutoff参照整理で、一次記録やowner/claim・receipt/QAを追加しない。Checklist判定は据置き。

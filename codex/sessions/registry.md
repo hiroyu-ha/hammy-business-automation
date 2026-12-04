@@ -3516,3 +3516,23 @@ B51代替P321 `83179bc1fbf2fae47d2a4e6c8d7a062a6bcaa4be` / parent `6a060963377c1
 - Checklist本体は`feat@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`/blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`に照合。判定変更・PASS格上げなし。既存7 jobは09:21 JST read-only metadataをjobs dossier・stability ledgerへ記録、安定日加算なし。
 - STOP/HOLD50維持。対外送信・応募・投稿・納品なし。ジョブ/設定変更なし。
 - 作業中後着cutoff：HQ P281 `72d03478bac8898d27be6597acde15ee9ca357f0` / `hq.md` blob `619ee189997a9a01ae5acabe8cce37e1a1cafe1c`、Commercial P296 `af57463b7dc99b24d4312ac2b496430d85a16345`（3文書blobはpatrol-274表参照）、CORE P297 `c2cf5ff3694bcae948e5551938458ec138aee38d` / `core.md` blob `408a91951bc73282ee5c21de0e645011cb4fc090`を実読。Commercial P296で商業側のCORE親SHA誤記は訂正されたがBuild P273記載は残存。商業tracker候補は正規tracker/公式照合日を確定しない。B51代替P322は終了cutoffで未着。
+
+
+## 巡回275 集約記録（2026-12-04 JST）
+
+Build P274完了SHA `44f5a3cc1e4512f07c75f73cb93e8e8517b1449d`の一致を実読確認。最新の到着済み返却cutoffはHQ P281、B1 P294、B16 P295、B51代替P322、商業P296、CORE P297。各commit・parent・path/blobと文書上の収載範囲は[巡回275](../returns/build-out/patrol-275.md)。P282等の実行中表示はrefから確認できないため、未着のrefとタスク状態を混同しない。B51通常laneは未取得のまま。
+
+P293の文書参照はHQ P281/Build P274/B16 P295後着追記/Commercial P296で確認。B51代替P322はP293を一般的に言及するだけで完全SHA/path/blobなし、CORE P297のcutoffにも明示行なし。返却文書間の参照確認であり、原票・現owner/claim・HQ独立検証ではない。Checklist本体はfeat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`のstatusに同期して据置き、判定変更0/PASS格上げ0。本体編集なし。STOP/HOLD50維持。
+
+継続未取得：P210 cutoff訂正原典、B1 P283 parent、B16 P276/Build P262 blob、B51 P304/P303 blob、Build P273 CORE parent誤記の訂正原典、Clarify #4訂正/private refs全件、現owner/claimと各業務原票、B51通常lane、Windows原票11群とCMD1020 issuer/実行/receiver証跡、7 job全履歴・receipt・設定監査・宛先側重複照合、商業tracker正規所在/custodian/公式照合日、7日安定。
+
+
+### 巡回275後着ref
+
+作業中再測定でHQ P282 `3b238bcc47a9de226202ed12d36e0c7a137a5dd8`、B16 P295 `9b5893cc3b3a0d3daa2ebf8635d083154a114fbb`、商業P297 `e530391b3128ef132d4cf4419d4764027337512d`、CORE P298 `6ec4f76167607bd5606365773906e2ec668fdf7e`へ進み、各返却本文を実読。blob/parent/新たな照合範囲は[巡回275](../returns/build-out/patrol-275.md)。すべて文書参照cutoffの確認として記録し、業務原票・受領証跡・PASS根拠へ読み替えない。P210/参照差、Clarify #4、owner/claim、B51通常lane、Windows/CMD1020、job receipt/監査/宛先照合、tracker公式照合日、7日安定の未取得は継続。
+
+
+巡回275作業中にB51代替refがP322からP323 `029b9fc88e501326e1b6ca9a14d540ee04cd5fae`へ前進。後着返却`codex/returns/businesses-51-100-patrol323.md` blob `01a264c2ff855a5ab9e1acc9c968fb179425bfca`を読了。P322をHQ P282/B1 P294/B16 P295/Commercial P297で文書参照した記載と、Build P274/CORE P298では未収載の記載を別cutoffとして残す。代替返却であり業務原票ではない。B51通常laneは未取得。
+
+
+追加後着cutoffとして事業1–15 P295 `384bf0a7a284dc842c41eb4f95bc18fa549d4d71` / parent P294 `916a16033d08a3d2d79b9cdf6f4cb0e343d10d6f`、返却blob `e87b2b637032765d706c6ba099eb4444bce43c43`を読了。P295本文のP294収載表はHQ P282/B16 P295/Commercial P297を明示参照、Build P274/B51代替P322/CORE P298は完全なP294参照なしと記す。これは文書cutoffの差であり、各refにおける未記載以上の不存在や業務原票の不在とは断定しない。

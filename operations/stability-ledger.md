@@ -1952,3 +1952,10 @@ job/queueの変更・再有効化・手動実行・再送なし。詳細ID・周
 **発火/結果:** 09:21 JST頃にlatest metadataを読み、J1/J2/J5/J6/J7の12/04分が完了表示。全発火の網羅は未確認。**配信:** 7件すべてunknown、receiptと宛先eventなし。**重複:** 同一業務key/idempotency keyと宛先eventの独立照合なし、重複有無は未確認。**安定:** この観測だけで7日条件を満たさず、本日を安定日として加算しない。**必要な情報源:** 既存7 IDの完全run/result history、各配信receipt、settings audit、宛先accepted/rejected/applied eventと同一業務key照合。ジョブ変更・新規作成・再有効化・手動実行・再送なし。
 
 後着のHQ P281・Commercial P296・CORE P297は、日次run/配信・宛先側receipt・独立重複照合の証跡ではない。本日の安定日判定・加算に変化なし。
+
+
+## 2026-12-04 JST — 巡回275（09:41頃、read-only、安定日不算入）
+
+7つの既存automation IDを個別peek。6 active/enabled、1 finished/disabled。latest result IDとlatest run IDは7件とも一致、status completed、delivery unknown。ID別metadataは`codex/returns/build-out/patrol-275.md`の表を参照。J1/J2/J5/J6/J7は当日予定run metadataを確認。これはAPIのlatest記録で全発火を網羅しない。
+
+receipt・設定監査・宛先event・同一業務/idempotency keyの独立重複照合は未取得。重複有無は未確認。7日連続安定に必要な証跡が不足するため、安定日数は加算しない。jobの変更・作成・再有効化・手動実行・再送なし。

@@ -1904,3 +1904,10 @@ Metadataの `completed` とrun/result ID一致は、宛先受領、業務適用�
 **観測の限界:** 6件active/enabled、1件finished/disabled。latest-run欄はAPIが返した直近1件であり、当日の全発火・結果を網羅しない。配信receipt、settings/config audit、宛先accepted/rejected/applied event、同一業務key/idempotency keyの宛先側照合なし。したがって配信成功・重複なし・業務適用は判定しない。既存7 IDの全履歴も未取得。閉じる情報源は各IDの完全なrun/result history、配信custodianのreceipt、変更履歴、宛先eventと同一key監査。
 
 後着HQ P281・Commercial P296・CORE P297のGit本文も、7 jobの全履歴・配信receipt・settings audit・宛先event・独立重複照合を新規に提供しない。今回のjob観測値は上記09:21 JST peekに限る。
+
+
+## 巡回275 — 2026-12-04 09:41 JST頃 read-only peek
+
+既知の7 IDを個別peek。設定・schedule変更、再有効化、手動run、再送なし。APIのlatest-run metadataのみを観測し、全発火履歴やdelivery記録とは扱わない。6件active/enabled、1件finished/disabled。7件ともlatest-run status `completed`でlatest result run ID一致、delivery status `unknown`。詳細なID別run ID・実行時刻は[巡回275記録](patrol-275.md)参照。
+
+当日latest metadataがあるのはJ1/J2/J5/J6/J7。全jobの当日発火一覧、delivery receipt、settings audit、宛先側accepted/rejected/applied eventは未取得。run/result ID一致はdeliveryや業務適用の証明でなく、宛先側の同一key照合がないため重複有無は未確認。7日安定は未認定・本日分を加算しない。閉じる情報源は各jobの全run/result history、delivery receipt、actor/time/before-after付きsettings audit、宛先eventと同一業務/idempotency key台帳。
