@@ -2295,3 +2295,5 @@ HQ P328、B1 P342、B16 P339、B51代替P384、商業P335、CORE P355の公開�
 巡回338で読了した公開返却/HQ後着から、既存7 jobの独立run履歴・配信receipt・設定監査・宛先側重複照合を裏付ける新規原票なし。7日安定記録の加算なし。CMD1020 BLOCKED、STOP/HOLD50維持。詳細`patrol-338.md`。
 
 巡回339の各開始cutoffから、既存7 jobの独立run履歴・配信receipt・設定監査・宛先側重複照合を裏付ける新規原票なし。7日安定記録の加算なし。CMD1020 BLOCKED、STOP/HOLD50維持。詳細`patrol-339.md`。
+
+巡回344の各公開返却（HQ P350、B1 P362、B16 P361相当、B51 P406、商業P352、CORE P373）から、既存7 jobの独立run履歴・配信receipt・設定監査・宛先側重複照合の新規一次証跡は確認できず。7日安定記録の加算なし。CMD1020 BLOCKED、STOP/HOLD50維持。詳細`../build.md`の巡回344節。

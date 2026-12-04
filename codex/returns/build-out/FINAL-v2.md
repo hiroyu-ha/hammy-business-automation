@@ -6029,3 +6029,5 @@ push前再測定で後着したB51代替P374 `e5158499c5c0f874d315e24b5a4f4f2a77
 巡回338開始cutoff：Build P337 `3112dd1c6bf7a9c3a3326970810b83d3f404aa11`（巡回337報告SHAと開始先端一致）、HQ P345、B1 P358、B16 P356、B51代替P401、商業P349、CORE P367の実読・parent/path/blob照合。作業中後着HQ P346 `e5fe34b842041702302138e3d5ce48fb972da1c9`を別cutoffで実読。P210・Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。詳細`patrol-338.md`。
 
 巡回339開始cutoff：Build P338 `3945f20714993bd68a6c6d2d5636de7777762e8b`（巡回338報告SHAと開始先端一致）、HQ P346、B1 P358、B16 P356、B51代替P401、商業P349、CORE P369の本文・parent/path/blobを照合。P369本文内のHQ P346/Build P338後着記録は同時点の記録として区別。後着なし。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。詳細`patrol-339.md`。
+
+巡回344開始cutoff：Build P343 `dcb7987f91874bfd48b6a4b0efb75b58cb01b9ef`は開始ls-remoteと一致。HQ P350、B1 P362、B16 P361相当、B51 P406（代替検証）、商業P352、CORE P373を本文・親・path/blobで照合。読了後の追加前進なし。P210 cutoff不一致・Clarify #4未解決、B51通常laneと各部門業務原票/receipt/QA未確認。詳細は`../build.md`の巡回344節。
