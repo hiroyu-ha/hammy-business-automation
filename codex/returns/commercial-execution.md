@@ -6452,3 +6452,32 @@ P309の3文書tupleは`codex/returns/commercial-execution.md` — `602f1d38c1c29
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未着・未収載・未取得を区別し、推測で埋めていない。
 
 **やりのこしたことは？（巡回311）** 正規tracker/custodian/ACL・assignment/claim・公式照合日field/latest audit原票の取得と本部照合（公式最新照合日は未取得）、P210等の権威原典・参照差訂正根拠、B51通常lane証跡、Windows原票11群/CMD1020・Clarify #4、既存jobの監査/receipt/宛先照合/7日安定証跡の確認が残る。
+
+## 巡回312 — 最新cutoff再確認と未取得原票の継続（2026-12-04 JST）
+
+### 前回完了・開始時先端
+
+巡回311の完了本文を実読し、報告SHA `550c1435fb6ab63443db7f1cfdc7decf586b4dde` が開始時`git ls-remote`の`codex/commercial-return`先端と一致することを確認した。fetch後もP311本文・3返却文書の記録を確認。P210とClarify #4は未解決、公式最新照合日は未取得という前回状態を引き継いだ。identityを`LPアトリエハマ <lpatorieham@gmail.com>`に設定。
+
+### 取得した最新ref cutoff
+
+以下は開始時にfetchした公開Git先端の本文・parent・path/blobを実読照合した結果。各cutoffを分離し、文書の参照を業務原票・実受領・QA・画面完了証明として扱わない。
+
+| lane / cutoff | commit / parent | 実読path — blob | 確認範囲 |
+|---|---|---|---|
+| HQ P298 | `b919e07544c54b42aff4673902760b09cd257eff` / P297 `b69b6231747d71138a6947e9e85dc1022c7ee8b0` | `codex/returns/hq.md` — `d0e6ab750e381bccf037d7012fa2c4b455bc0c66` | P298本文・後着cutoff記録を実読。P310等の参照範囲を個別cutoffと区別。P309 tupleの過去P297記録をP298新規検証へ読み替えない。 |
+| Build P292 | `62d5b6096b70b24bbe5d197d06b1f2fb48771b01` / P291 `0dbf715a05598c9e69b85f88c81e81e8f010fb38` | `codex/returns/build-out/patrol-292.md` — `76f089bff5324ed89e35680a54c850baf9148d1a` | P292 cutoff表と未取得欄を実読。P310等の記載とP309完全tupleの以前のP291確認を区別。 |
+| B1 P312 | `f036d1bc2043e130eccb28779cf8a79980f9203c` / P311 `b0e52ed5a7528ae8d4f37e5b9188bde8799855d3` | `codex/returns/businesses-1-15.md` — `e8c130e84ed33b4f939274c71be9bd905742d80e` | P312の後続cutoffと未取得原票の記録を実読。P309完全tupleの新規記録とは確認できず。 |
+| B16 P309 | `6139f229317af2a79f95b57272964f604d1132df` / P308 `b26c24f5d8b13e7ebf39ca82e050d399d6a27956` | `codex/returns/businesses-16-50.md` — `c81fe0111b9312349c0c91903abb679299b5b9a9` | 現在取得可能なB16先端。P309節に商業P309三文書のpath/blob行を確認。これは同レーン文書cutoff上の記載で、業務受領証跡ではない。 |
+| B51代替 P348 | `2c2bb3f0998639687286dc352706c39fc8eb1dd6` / P347 `73579416a2166bf1eb6107e7b38e56864fd8278a` | `codex/returns/businesses-51-100-alt.md` — `48bc61c2ac3e2dd932143ba2b1802e0f3ce825bc` | 代替laneの追記を実読。通常laneの業務証跡・owner/claim・receipt/QAに代用しない。通常返却pathは引き続き旧blob `88e54edfef2845a68937cdfed037e07e70a2d5c9`。 |
+| CORE P320 | `afc7992f998e6ed43001948dfb4f1a1ab8dc8c8f` / P319 `04c54514731df020eda08cc812a08bd00438fd14` | `codex/returns/core.md` — `22bd654240708a67a9de9eb57f8403c50a678999` | P320 cutoffとP319参照差・未取得事項を実読。P309完全tupleはこのCORE cutoffで確認できず。 |
+
+P309のtuple（commit `f37bf9191e40fb63e084f5c706b25453c5a2307b`、parent P308 `01d1cb14c3ff34304a20eda1fac30f8779e3c8d6`）は`codex/returns/commercial-execution.md` — blob `602f1d38c1c293a18069209a1518100e26491192`、`codex/returns/commercial-owner-handoff.md` — blob `dd94ffa8eb81d24e130f473a583f33cedb46bf11`、`divisions/commercial-execution.md` — blob `3bba4dc8b7cf856ce4d3bf2ebbabad795ca6441f`。前回照合でHQ P297・Build P291、およびB16 P309の記録に完全tupleを確認した。この巡回ではそれらの過去cutoff確認を維持し、HQ P298/Build P292/B1 P312/CORE P320でP309 tupleが新たに再検証されたとは主張しない。
+
+### 未取得原票の状態
+
+今回の公開Git cutoff読解では、正規tracker・custodian/ACL・実担当assignment/claim・公式照合日field・最新audit原票を新たに取得できていない。**公式最新照合日は未取得のまま。** P210とClarify項目4は未解決で、推測による訂正や判定変更をしていない。B51通常laneの業務証跡、Windows原票11群、CMD1020 issuer ACK/execution/receiver証跡、既存jobの監査・receipt・宛先照合・7日安定証跡も今回のGit cutoffからは得られなかった。照会文は送信していない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得・未着を推測で埋めていない。
+
+**やりのこしたことは？（巡回312）** 正規tracker・custodian/ACL・assignment/claim・公式照合日field/latest audit原票の取得と本部照合（公式最新照合日は未取得）、P210等の権威原典・参照差訂正根拠、B51通常laneの業務原票・owner/claim・receipt/QA、Windows原票11群・CMD1020・Clarify #4、既存jobの監査・receipt・宛先照合・7日安定証跡の確認が残る。

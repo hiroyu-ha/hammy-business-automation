@@ -3144,3 +3144,11 @@ Driveの限定read-only確認では候補Sheetの指定bounded range内で「照
 正規tracker/custodian/ACL、担当assignment/claim、公式照合日field・latest audit原票と本部照合は未取得。公式最新照合日は未取得のまま。P210等の権威原典・訂正根拠、B51通常laneの原票・owner/claim・receipt/QA、Windows原票11群・CMD1020、Clarify #4、既存jobの監査・receipt・宛先照合・7日安定証跡も未確認。照会文の送信・判定変更なし。STOP・HOLD50維持、対外送信なし。
 
 **やりのこしたことは？（巡回311）** trackerと公式照合日の原票・本部照合、参照差の権威原典、B51通常lane・Windows/CMD1020・Clarify #4・既存job証跡の取得と照合。公式最新照合日は未取得。
+
+## 巡回312 — 継続照合
+
+巡回311報告SHA `550c1435fb6ab63443db7f1cfdc7decf586b4dde` は開始時の自部門`ls-remote`先端と一致。最新cutoffのHQ P298、Build P292、B1 P312、B16 P309、B51代替P348、CORE P320をそれぞれ実読し、path/blobを返却executionに記録した。P309完全tupleは過去cutoffのHQ P297・Build P291・B16 P309で確認済みという区別を維持し、今回P298/P292等で新たに確認したとは扱わない。B51は代替laneと通常laneを区別。
+
+正規tracker・custodian/ACL・assignment/claim・公式照合日field/latest audit原票は未取得で、本部照合も未実施。公式最新照合日は未取得のまま。P210・Clarify #4、参照差訂正原典、B51通常lane、Windows原票11群・CMD1020、既存job監査・receipt・宛先照合・7日安定証跡も未解決。STOP・HOLD50維持。対外送信なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回312）** tracker・担当・公式照合日の原票取得と本部照合、権威原典、B51通常lane、Windows/CMD1020・Clarify #4・既存job証跡の確認。公式最新照合日は未取得。
