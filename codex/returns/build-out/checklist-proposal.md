@@ -1817,3 +1817,8 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回365照合：HQ P371／B1 P382／B16 P382相当／B51代替P427相当／商業P373／CORE P394を本文・Git tuple確認。後着追加なし。B51通常lane、B16独立検証範囲、P210・Clarify #4・各原票/owner/claim・Windows11群/CMD1020・7 job/7日安定・商業tracker正本情報は未解決または未取得。判定/PASS変更なし、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回365節。
 
 巡回366照合：HQ P372／B1 P383／B16 P383相当／B51代替P428相当／商業P374／CORE P395を本文・Git tuple確認。作業中の追加前進なし。B51通常lane、P210・Clarify #4・各原票/owner/claim・Windows11群/CMD1020・7 job/7日安定・商業tracker正本情報は未解決または未取得。P374/P373とHQ/B16説明差も未解消。判定/PASS変更なし、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回366節。
+
+
+### 巡回367（照合状態の追記）
+
+6開始cutoffと4後着cutoffの公開返却本文・Git tupleを照合した。これは業務原票・owner/claim・receipt/QAの独立証明ではない。P210 cutoff表不一致・Clarify項目4は未解決。B51通常lane未確認、Windows原票11群とCMD1020証跡未取得（CMD1020 BLOCKED）、7 jobの一次運用証跡/7日安定記録は未確認。判定とPASS区分は変更なし。詳細：`codex/returns/build.md` 巡回367節。

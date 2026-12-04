@@ -4026,3 +4026,8 @@ commit前再測定で事業1–15が `924e49345ab4a7d95029d704492bbf8273b4c8ab` 
 巡回365：巡回364報告SHA `e3469437d7678339a859169fbbae0ec550794e56` は開始時Build先端と一致。HQ P371・B1 P382・B16 P382相当・B51代替P427相当・商業P373・CORE P394を開始cutoffとして本文/Git tuple照合。作業中の追加前進なし。P210/Clarify #4未解決、B51通常lane未確認。詳細は `codex/returns/build.md` 巡回365節。
 
 巡回366：巡回365報告SHA `489503ba693f0fe72431224aa0978f71ead81387` は開始時Build先端と一致。開始6レーン（HQ P372、B1 P383、B16 P383相当、B51代替P428相当、商業P374、CORE P395）の本文/Git tupleを照合。作業中の追加前進なし。P210/Clarify #4、B51通常laneは未解決・未確認。詳細は `codex/returns/build.md` 巡回366節。
+
+
+### 巡回367 集約記録（2026-12-05）
+
+巡回366報告SHA `c51fa0ecde5b42e939608457467cb4cbb43b5dd1` は開始時 `codex/build-out` の `git ls-remote` と一致。開始cutoff6件（HQ P373検証、B1 P384、B16 P384相当、B51代替P429相当、商業P375検証、CORE P396）を本文・commit/parent/path/blobで照合。作業中後着はB1 P385、B51代替P430相当、商業P376、CORE P397を別cutoffで追記。通常B51 lane未確認。P210とClarify項目4は未解決、STOP/HOLD50維持。詳細と40桁tupleは `codex/returns/build.md` の巡回367節。

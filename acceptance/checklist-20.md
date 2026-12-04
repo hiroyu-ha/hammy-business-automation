@@ -421,3 +421,8 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回365照合：HQ P371／B1 P382／B16 P382相当／B51代替P427相当／商業P373／CORE P394の本文・Git tupleを確認。P210/Clarify #4未解決、CMD1020 BLOCKED、判定/PASS据置き、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回365節。
 
 巡回366照合：HQ P372／B1 P383／B16 P383相当／B51代替P428相当／商業P374／CORE P395の本文・Git tupleを確認。P210/Clarify #4未解決、CMD1020 BLOCKED、判定/PASS据置き、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回366節。
+
+
+## 巡回367照合メモ
+
+今回確認したのは開始cutoff6件と後着4件の公開返却記録およびGitのcommit・parent・path/blob。元業務証跡の代替とは扱わない。P210、Clarify項目4は未解決。owner/claim、業務原票/receipt/QA、B51通常lane、Windows原票11群、CMD1020 issuer/実行/受領証跡、既存7 jobの一次監査・独立照合・7日安定記録は未取得または未確認。STOP/HOLD50を維持し、判定・PASSを変更しない。

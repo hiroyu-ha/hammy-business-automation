@@ -6089,3 +6089,8 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回365：巡回364報告SHA `e3469437d7678339a859169fbbae0ec550794e56` は開始時先端と一致。6レーン（HQ P371、B1 P382、B16 P382相当、B51代替P427相当、商業P373、CORE P394）の本文・Git tupleを照合。後着追加なし。B16独立検証範囲は未解消。P210/Clarify #4未解決、CMD1020 BLOCKED、判定/PASS据置き、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回365節。
 
 巡回366：巡回365報告SHA `489503ba693f0fe72431224aa0978f71ead81387` は開始時先端と一致。開始6レーンのP372/P383/P383相当/P428相当/P374/P395を本文・Git tuple照合。作業中の追加前進なし。P210/Clarify #4未解決、CMD1020 BLOCKED、判定/PASS据置き、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回366節。
+
+
+## 巡回367差分
+
+前回Build P366 SHA `c51fa0ecde5b42e939608457467cb4cbb43b5dd1` は開始時ls-remoteと一致。開始cutoff6件を照合し、後着B1 P385・B51代替P430相当・商業P376・CORE P397を独立cutoffとして記録した。B51通常lane、P210訂正原典、Clarify項目4の訂正commit/private ref inventory、部門owner/claim・業務原票/receipt/QA、Windows原票11群・CMD1020証跡、7 jobの監査・receipt・独立照合・7日安定記録、商業tracker正本情報は未取得/未確認。CMD1020はBLOCKED、STOP/HOLD50維持、判定/PASS変更なし。詳細：`codex/returns/build.md` 巡回367節。
