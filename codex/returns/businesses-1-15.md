@@ -10650,3 +10650,36 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品、job/queue/runner
 ### やりのこしたことは？（巡回330）
 
 B04/B06原票、item08行別原典、Clarify項目4/5/6証跡、P210/P283/P305とHQ／Build P329記述差の訂正原典、Windows原票11群・CMD1020、B51通常lane、P291のCORE収載、P316元画面確認が残る。P329はHQ P313・Build P306/P307・Commercial execution P324・B16 P326で完全tupleを確認したが、COREの完全tuple・B51通常laneは未確認。
+
+## 巡回331 — P330先端照合・後着cutoff・未解決事項
+
+### 前回完了本文と開始先端
+
+巡回330の完了本文を実読した。報告された新先端`7a0574208ce265fd0f18ee4a62946c332ec147cf`は、開始時の`git ls-remote origin refs/heads/codex/businesses-1-15-return`と一致し、fetch後の先端も同じSHAだった。P330はP329 `ae21f17b849585a6c3de10e3fb535d6eec50b7ab`の子で、`codex/returns/businesses-1-15.md`のP330時点blobは`ae1abafd8379a4df49e81e2d8f4229e8be59bb97`。P330のcommit author/committerは`LPアトリエハマ <lpatorieham@gmail.com>`。開始時に確認したgit identityも同じ。
+
+### 後着cutoffの照合
+
+関係branchを再測定・fetchし、各tipの対象本文とblobを読んだ。commit日時はGit metadataであり画面上の完了時刻や業務受領とは区別する。P330のcommit時刻は17:32:36 JST。
+
+| lane / 最新実測cutoff | commit / parent / commit時刻 | 実読path — blob | P330の扱い |
+|---|---|---|---|
+| HQ P313 | `1e98a79281a328f2770c76cf219c395943cd62b6` / P312 `9b1b9a270cbfc0d4f8616d872c5fa977c3fc22e8` / 17:28:20 JST | `codex/returns/hq.md` — `e0ff3ff9bbfd8863896d4b07f1bc484ed197b42f` | P330作成前のcutoff。P330収載確認には使えない。P329については完全tuple行と、Build P306にそのtupleがないとする説明が同居している。 |
+| Build P307 | `2a1b388c7f72a07fdd15daf9ec611e0c2a1b1ed6` / P306 `ad378b72a56ed6b1a9acd169bbd2478385457b06` / 17:29:42 JST | `codex/returns/build-out/patrol-307.md` — `9faea5d58650710a900dbfaa084cba4ace3024ae`; `FINAL-v2.md` — `f55263799edefb934a23c5f529563f263aab8ed9`; registry — `5246022dc6083d6d468572ce68dd3dd5532d0329` | P330作成前のcutoff。P330収載確認には使えない。P329の完全tupleは本文にあり、HQ説明との食い違いは訂正原典未取得のまま。 |
+| B16 P326 | `274eae49b17ce7fd8ec840ff20a508610a83fab9` / P325 `3a7528ed1e92d03b18fdac1fba2e830515d63ecf` / 17:31:43 JST | `codex/returns/businesses-16-50.md` — `b401d03adc9d27d73e3685036e8d379a947b6972` | P330作成前のcutoff。P330収載確認には使えない。 |
+| Commercial P324 | `c06efe5b62df481b9d14d709498314298848dc75` / P323 `6e3f058e0f0cd2f2413833355c834dff31683598` / 17:22:12 JST | execution — `3d79aa4a63c0cd015434e6de99f351a11c69924e`; owner-handoff — `6e031d160718068229921c26c37779b2c0106c34`; division — `b32d045d81313a559e17f6295f996f607f0ccb89` | P330作成前のcutoff。P330収載確認には使えない。P329の完全tupleはexecutionで既確認。 |
+| CORE P338 | `af70748d2d7e6817b39247941fbef3ea884bfd3c` / P337 `cb04d606e815cca3271e9b870eefcbc0af37a1f9` / 17:25:52 JST | `codex/returns/core.md` — `5768bc5a8f9a05ccf8ebd29d31d2704cadd79ae9` | P330作成前のcutoff。P330収載確認には使えず、P291も完全SHA参照未確認。 |
+| B51代替 P366 | `f5336535c5f2b6c1797cb0f1ff96b061d879c160` / P365 `3bd5d6d873b0acba69897e710ba501aa0af600ca` / 17:36:34 JST | `codex/returns/businesses-51-100-alt.md` — `69a0c553efbe16d02160715ce28849ac15a06954` | P330後の別cutoffとして本文を実読。P366本文内にP330の完全SHA参照は見つからず、収載未確認。代替laneの結果であり通常B51 lane確認ではない。 |
+
+この実測範囲では、HQ/Build/B16/Commercial/COREの最新tipはP330より前、B51代替のみ後着だった。B51代替P366の未記載は他の後続文書や通常B51 laneに関する結論へ一般化しない。文書上の参照確認は取引原票・受領・QA・owner/claimの独立証明ではない。
+
+### P329記述差と未取得事項
+
+HQ P313の説明は「Build P306後着欄にP329 complete tupleが載るとは扱わない」とする一方、HQ同文書の表にはP329完全tupleがある。実読したBuild P306本文の後着表にはP329のSHA、parent P328、返却path、blobが記載され、Build P307にもP329 tupleが記録される。Git上の両本文で差を再確認したが、作成元の訂正原典は取得できず、差は未解消のまま記録する。
+
+B04/B06の現owner・claim、注文から提供・受領・QA/受入までの原票、item08 B01–B15の行別一次原典・正式locator・確認日・receipt・custodianは未取得。Clarify項目4の訂正commit/private ref全件inventory、項目5の既存7 job全履歴・receipt・宛先照合、項目6の全ACK・全保存先検索証跡も未取得。Clarify項目4は未解決。P210 cutoff表不一致、P283等の訂正原典、P305 SHA誤記の作成元訂正、P329のHQ/Build説明差を解く訂正原典は未取得。Windows原票11群・private manifest/receiptとCMD1020 issuer ACK・execution・receiver証跡は未取得、CMD1020 `BLOCKED`維持。B51通常laneの現行ref・本文・業務原票は未確認。P291のCORE後着収載、P316の元画面による時刻/Worked差確認も未解決。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品、job/queue/runner・モデル/設定変更、判定変更・PASS格上げなし。未取得は推測で補っていない。
+
+### やりのこしたことは？（巡回331）
+
+B04/B06原票とowner/claim、item08 B01–B15一次原典、Clarify項目4/5/6証跡、P210/P283/P305・P329 HQ/Build差の訂正原典、Windows原票11群・CMD1020証跡、B51通常lane、P291のCORE収載、P316元画面確認は未解決。P330の後続cutoff収載はB51代替P366で未確認で、通常B51 laneの収載確認も残る。
