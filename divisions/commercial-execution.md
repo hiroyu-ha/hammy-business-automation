@@ -3079,3 +3079,20 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 結果：公式最新照合日は未取得。正規tracker/custodian/ACL・担当assignment/claim・公式照合日fieldと最新audit原票/本部照合も未取得。今回の新cutoffでP297/P298の完全な3文書参照は確認できず。文書参照は業務原票や受領/QAの証跡ではない。
 
 未解消：P210、P283 parent、Build P267/Commercial P286、B16 P276/Build P262の権威原典・訂正根拠。HQ P289とBuild P281のCORE P306記載差の権威時点記録。B51通常laneの現行業務原票・owner/claim・receipt/QA。Windows原票11群、CMD1020、Clarify項目4、既存job監査・receipt。STOP/HOLD50維持、外部送信等なし、判定変更・PASS格上げなし。
+
+
+## 巡回306 — 最新cutoff・未取得事項
+
+巡回305完了SHA `377240a6e19723810556e1713c298f9eb1782e7c` は開始時 `git ls-remote` と一致。HQ P293、Build P285、事業1–15 P306、事業16–50 P305、B51代替P339、CORE P313を後着cutoffとして実読し、参照path/blobは部門返却に記録した。部門文書間の相互参照は業務原票・receipt/QAの独立検証を意味しない。P297/P298の完全な3文書参照を新しい後続cutoffで独立照合した記録は確認できていない。
+
+Driveのread-only検索で追跡表候補の7タブを既存範囲内で走査したが「照合日」の一致は0件。一般的な「最終更新」欄・revision metadataは公式最新照合日ではない。tracker正規性・custodian/ACL・assignment/claim・date field・latest audit原票は未取得であり、公式最新照合日も未取得。P210等の権威原典、HQ/Build参照差、B51通常lane証跡、Windows原票11群、CMD1020、Clarify項目4、job監査/receiptも未解消。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回306）** tracker・custodian/ACL・assignment/claim・公式照合日field/latest auditを取得して本部照合すること、P210等の権威原典・cutoff差訂正、B51通常laneの現行業務証跡、P297/P298の新規完全3文書確認、Windows/CMD1020、Clarify #4、既存job監査/receiptを取得すること。
+
+
+### fetch後の追加cutoff
+
+再測定で事業1–15 P307、B51代替P340、CORE P314へ前進したため別cutoffで実読。commit/path/blobはexecution返却に記録した。追加本文でも公式照合日・正規tracker/custodian/ACL・assignment/claim、P210等の権威原典、B51通常lane、Windows/CMD1020等の未取得証跡は解消していない。P297/P298の完全な3文書参照を新cutoffで独立照合した証拠も未確認。
+
+
+後着B51代替P341（`e7496a3cc7e9ac05442f36db820cee939d092641`、parent P340 `cb8c4cbccaaefaff6e7b057a4d510d24e1855f27`、path `businesses-51-100-patrol341.md`、blob `8811b5243e9df42f8648210d6efb3482536ce98e`）も実読。代替文書cutoffの確認であり、通常lane・業務原票・P297/P298の完全参照・公式照合日証跡は未取得。

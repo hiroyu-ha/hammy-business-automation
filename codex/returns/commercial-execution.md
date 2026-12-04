@@ -6185,3 +6185,63 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 - 今回のcutoff群でP297/P298の新規・完全な3文書参照照合は成立していない。過去節の累積記載や部分参照を新規照合として数えない。
 - 残件：P210、P283 parent、Build P267/Commercial P286、B16 P276/Build P262の権威原典・訂正根拠。HQ P289とBuild P281のCORE P306記載差の権威時点記録。B51通常laneの業務原票・owner/claim・receipt/QA。Windows原票11群、CMD1020、Clarify項目4、既存jobの監査・receipt等の証跡。
 - STOP/HOLD50を維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得を推測で補完していない。
+
+
+## 巡回306 — P305開始先端照合・後着cutoff・tracker原票の自己点検
+
+### 開始点と前回完了本文
+
+巡回305完了本文は新先端 `377240a6e19723810556e1713c298f9eb1782e7c` を報告し、開始時の `git ls-remote --heads origin` 実測と一致した。P305 commit parentはP304 `5b310dde18fd4b69f7225fbdbbfeb6587dcf9dfb`、subject `Record commercial patrol 305 cutoff checks`。P305の3文書blobは execution `993dc3f889467a0b896d7c31fa8e2883303596b4`、owner handoff `b4ecf1e1bceb6876eefbe6a1c2c2d2b3b47173aa`、division page `4939fe809724371b468ddc3549ba0ca37c962a48`。完了節と実treeを照合した。Git identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 実測した後着cutoff
+
+対象refを `git ls-remote` で再測定してfetchし、本文・parent・path/blobを確認した。公開Git返却の照合であり、業務原票や受入の独立証明ではない。
+
+| cutoff | commit / parent | 実読path — blob | 確認した範囲 |
+|---|---|---|---|
+| HQ P293 | `280e381fec8acdfa94908929b05e16034a9ba973` / P292 `24b4a9c13af5c863ca13652f15372e067eed110a` | `codex/returns/hq.md` — `ab1962d5f041f90c94e1abd11069890a2095cdfa` | P293追加節を実読。本文にBuild P285、B1 P306、B16 P304、B51代替P338、Commercial P305、CORE P312のcutoff表を確認。 |
+| Build P285 | `626e6c21ed061ae1065a7297fbf68501ab8645ac` / P284 `bcb798d8004b0469411c62d52287f8acb44ef0a4` | `codex/returns/build-out/patrol-285.md` — `eb3e7b1d88424b45667164102180f52b03301dfc`; `codex/returns/build-out/FINAL-v2.md` — `68036dbaf8050b263279de22bef60facc8464e59` | patrolとFINAL-v2を実読。初期表と後着節を分離し、後着のP305/P306/P304/P338/P312/P292をそれぞれの実treeと照合。関連job文書は状態集約で、監査・receipt原票ではない。 |
+| 事業1–15 P306 | `2419b0e8ad83ded4539ca83445e0dbf4c6b4a93d` / P305 `21331ab8146f316188b5ac40fd3a3f567f63fc2b` | `codex/returns/businesses-1-15.md` — `1a5a1e0d731d5e5b414194d43d0750f5661cc582` | 追記を実読。B16 P303の完了照合をB16 P304完了本文に基づくGit返却状態として記録。B51通常名pathの存在は示すが、最新見出しP177であり現行運用の証明ではない。 |
+| 事業16–50 P305 | `cf5e3b2be9d0d0451499c7dc2996ddd6c09b857a` / P304 `16ae8197b31196bfa1182e5f736b3fc9df0519e3` | `codex/returns/businesses-16-50.md` — `d31b8412f21cf98a4f99e6065c1201f2df795cc1` | P305追加32行を実読。P304/P303の完了参照は過去cutoffとして維持。業務receipt/QA原票の独立確認ではない。 |
+| 事業51–100代替 P339 | `801f7e6d9329aed81fbd61500f6613f91bec9a75` / P338 `ca21f13199448801316c39b5511b02252a289d44` | `codex/returns/businesses-51-100-patrol339.md` — `35ddee49bd1adf2bc1da864b83904516afa45782` | 10行の追加本文を全文実読。P338参照と残件の代替レーン要旨。通常名lane、業務原票、owner/claim、receipt/QAを補完しない。 |
+| CORE P313 | `3cae6f0b3d1724f52fbf25cb5cdc97ce6609c413` / P312 `30197ad3ac17888cdfbf3f4dce816d6c7799c6e2` | `codex/returns/core.md` — `076fae2755096a7632eb208cce7e3b3fe7533987` | P313追加節を実読。P312参照とWindows/CMD1020の返却上の状態をcutoff別に確認。原票・issuer/execution/receiver証跡の新規取得ではない。 |
+
+Build P285の初期cutoffと後着節、HQ P293本文内の各cutoffを混同しない。P297/P298の旧累積表・過去の部分参照は履歴として残す。今回の後着cutoffから、商業3返却文書の完全なpath/blob一式を新たに独立再照合した証跡は確認できなかった。これは過去の参照が存在しないという意味ではない。
+
+### 追跡表候補のread-only確認
+
+Driveで「事業進捗ダッシュボード」を検索して得たネイティブSheet候補を読み取り専用で確認した。候補には7タブがあり、既存boundsを走査した範囲は次のとおり：`ダッシュボード` A1:Z1000、`事業別進捗` A1:AA1000、`入力` A1:BD800とA801:BD1065、`本人の行為待ち` A1:Z1000、`節目カレンダー` A1:Z1000、`数字の控え` A1:Z1000、`使い方・設定` A1:Z1000。各範囲で「照合日」の一致は0件。`事業別進捗`のheaderに「最終更新」はあるが、公式照合日fieldまたは最新照合eventとは確認できない。
+
+候補SheetのDrive改訂履歴にはrevision metadataがあるが、ファイル更新時刻・改訂番号・変更者情報は公式照合日や行単位audit eventではない。Drive共有metadataから業務custodianまたは権威ACL groupを特定できなかった。候補の正規性、custodian role、assignment/claim、公式date field、latest audit eventはいずれも未確認。個人識別子、ファイルID、顧客行・案件値はこの返却に記録しない。
+
+同じread-only Driveで、P210/P283訂正原典、B16 P276/Build P262原典、B51通常laneのowner/claim/receipt/QA、Windows/CMD1020/job原票の限定語句検索も行った。P210/P283/B16/B51の個別原典検索は一致なし。Windows/CMD1020検索はマスター/index文書を返したが、要求するraw receipt/issuer ACKとは同定できず、job検索で得たgeneric reportも対象jobの原票とは確認できなかった。これは限定検索であり、Driveやprivate保存場所全体の不存在証明ではない。
+
+### 未取得・未解消と境界
+
+- 公式最新照合日は未取得のまま。trackerの正規性、custodian/ACL、担当assignment/claim、公式日付fieldと最新audit原票、本部照合は未取得。
+- P210、P283 parent、Build P267/Commercial P286、B16 P276/Build P262、HQ P289/Build P281の記載差などを解く権威原典・作成元訂正記録は未取得。訂正済みとは扱わない。
+- B51通常laneの現行本文/ref・業務原票・owner/claim・receipt/QAは未確認。代替P339で代替しない。
+- P297/P298の完全3文書参照を新しいcutoffで独立再照合した証跡は今回成立していない。
+- Windows原票11群、CMD1020 issuer ACK/execution/receiver、Clarify項目4の訂正・ref inventory、既存jobの監査/receipt/宛先照合・7日安定原票は未取得。CMD1020は `BLOCKED` のまま。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job・queue・model・settings変更なし。未取得を推測で補っていない。
+
+**やりのこしたことは？（巡回306）** 正規tracker/custodian/ACL、assignment/claim、公式照合日field・latest auditの原票取得と本部照合（公式最新照合日は未取得）。P210等の権威原典・参照差訂正根拠。B51通常laneの業務原票・担当・receipt/QA。P297/P298の新しいcutoffにおける完全3文書参照確認。Windows原票11群、CMD1020、Clarify項目4、既存jobの監査・receipt証跡の取得が残る。
+
+
+### fetch後に到着した追加cutoff — B1 P307・B51代替P340・CORE P314
+
+コミット前の再測定・fetchで3 refが前進したため、各追加本文を別cutoffとして読み、path/blobを実treeと照合した。
+
+| cutoff | commit / parent | 実読path — blob | 確認範囲 |
+|---|---|---|---|
+| 事業1–15 P307 | `e06e78416360a4ad91e554a5d4f32ca5975e1337` / P306 `2419b0e8ad83ded4539ca83445e0dbf4c6b4a93d` | `codex/returns/businesses-1-15.md` — `be30cfc2fa8c295df74f591c582a4c329a431778` | P306の完了SHA・parent・blobを照合した報告、およびtracker/業務原票の未取得を実読。これはB1返却内のGit参照照合。 |
+| 事業51–100代替 P340 | `cb8c4cbccaaefaff6e7b057a4d510d24e1855f27` / P339 `801f7e6d9329aed81fbd61500f6613f91bec9a75` | `codex/returns/businesses-51-100-patrol340.md` — `98c6814fe8d62ec8a67cca7843fa7da8cdccc89a` | P340要旨を全文実読。HQ P293/B16 P305によるP339参照を記録。通常lane、個別業務原票、custodian/claim、QAは未取得。 |
+| CORE P314 | `8d9f3d45ce5083f8be44aa95a429a6bc15910d85` / P313 `3cae6f0b3d1724f52fbf25cb5cdc97ce6609c413` | `codex/returns/core.md` — `63b35e608a3fe4de26f7b7b355a8cdd230cd43d7` | P314の追加節を実読。P311/P312の後続参照とWindows/CMD1020の状態を追記しているが、Windows原票やCMD1020 issuer/execution/receiver原票は新規提示されていない。 |
+
+P340も、P297/P298の商業3文書を新規cutoffとして完全なpath/blob組で独立再確認した証拠や、公式照合日原票を提示していない。従って上記の未取得・未解消一覧を維持する。P310〜P314のCORE追記はそれぞれのcutoffとして扱い、後着情報を過去時点へ遡及しない。
+
+
+### さらに後着したB51代替P341
+
+再測定後、B51代替laneがP340からP341へ進んだため、別cutoffで取得・実読した。commit `e7496a3cc7e9ac05442f36db820cee939d092641` / parent P340 `cb8c4cbccaaefaff6e7b057a4d510d24e1855f27`、path `codex/returns/businesses-51-100-patrol341.md`、blob `8811b5243e9df42f8648210d6efb3482536ce98e`。P341本文が記録するB1 P307・CORE P314でのP340参照と、P339/P340 parent・blobの記述を実treeと照合した。P341は代替laneの短い要旨で、通常lane・業務原票・owner/claim・QA/受入を確認したものではない。また、P297/P298の商業3文書完全参照や公式照合日原票を新規に提示しない。

@@ -3755,3 +3755,20 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 これらは部門返却文書の参照照合であり、原票受領・取引事実・担当割当・QA合格・公式照合日を証明しない。公式最新照合日は未取得。正規tracker/custodian/ACL、assignment/claim、公式date field/latest audit原票と本部照合は未取得。P297/P298は今回の新cutoffにおける完全な3文書参照を確認できていない。
 
 持ち越し：P210・P283 parent・Build P267/Commercial P286・B16 P276/Build P262の権威原典と訂正根拠、HQ P289対Build P281のCORE P306記載差の権威時点記録、B51通常laneの現行業務原票/owner/claim/receipt/QA、Windows原票11群・CMD1020・Clarify項目4・既存job監査/receipt。STOP/HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
+
+
+## 巡回306 — tracker・原典追跡の継続
+
+開始時の自部門 `ls-remote` 先端 `377240a6e19723810556e1713c298f9eb1782e7c` は巡回305完了SHAと一致し、P305本文と3文書blobを実treeで確認した。後着cutoffとしてHQ P293 (`280e381fec8acdfa94908929b05e16034a9ba973`、`hq.md` blob `ab1962d5f041f90c94e1abd11069890a2095cdfa`)、Build P285 (`626e6c21ed061ae1065a7297fbf68501ab8645ac`、patrol blob `eb3e7b1d88424b45667164102180f52b03301dfc`、FINAL-v2 blob `68036dbaf8050b263279de22bef60facc8464e59`)、B1 P306 (`2419b0e8ad83ded4539ca83445e0dbf4c6b4a93d`)、B16 P305 (`cf5e3b2be9d0d0451499c7dc2996ddd6c09b857a`)、B51代替P339 (`801f7e6d9329aed81fbd61500f6613f91bec9a75`)、CORE P313 (`3cae6f0b3d1724f52fbf25cb5cdc97ce6609c413`)を別cutoffとして実読。各本文のpath/blobはexecution返却の巡回306表に記載した。文書参照の一致は業務原票・受入の独立証明ではない。
+
+Driveのread-only追跡表候補では7タブの既存boundsを走査し、各範囲で「照合日」の一致0件を確認。事業別進捗の「最終更新」headerやDrive revision metadataは公式照合日/audit eventではない。正本、custodian/ACL、assignment/claim、公式date field/latest audit原票と本部照合は未取得。P210等の訂正原典、B51通常laneの業務証跡、P297/P298新cutoffでの完全3文書参照、Windows 11群・CMD1020・Clarify #4・job監査/receiptも未取得。STOP/HOLD50維持、外部送信なし、判定変更/PASS格上げなし。
+
+**やりのこしたことは？（巡回306）** 正規tracker/custodian/ACL・担当assignment/claim・公式照合日field/latest auditの取得と本部照合、P210等の権威原典、B51通常lane証跡、P297/P298の完全3文書再照合、Windows/CMD1020、Clarify #4、既存job監査/receipt証跡が残る。
+
+
+### fetch後の後着cutoff
+
+最終再測定でB1 P307 `e06e78416360a4ad91e554a5d4f32ca5975e1337`（parent P306 `2419b0e8ad83ded4539ca83445e0dbf4c6b4a93d`、`businesses-1-15.md` blob `be30cfc2fa8c295df74f591c582a4c329a431778`）、B51代替P340 `cb8c4cbccaaefaff6e7b057a4d510d24e1855f27`（`businesses-51-100-patrol340.md` blob `98c6814fe8d62ec8a67cca7843fa7da8cdccc89a`）、CORE P314 `8d9f3d45ce5083f8be44aa95a429a6bc15910d85`（`core.md` blob `63b35e608a3fe4de26f7b7b355a8cdd230cd43d7`）へ前進を確認し、別cutoffで実読。業務原票・公式照合日を新たに確認したものではなく、P297/P298の完全3文書参照も新規に独立確認できていない。
+
+
+後着B51代替P341 `e7496a3cc7e9ac05442f36db820cee939d092641`（parent P340 `cb8c4cbccaaefaff6e7b057a4d510d24e1855f27`、path `businesses-51-100-patrol341.md`、blob `8811b5243e9df42f8648210d6efb3482536ce98e`）も別cutoffとして実読し、P340参照をtree照合した。代替laneの文書確認のみ。通常B51業務証跡、公式照合日、P297/P298完全3文書確認は未取得。
