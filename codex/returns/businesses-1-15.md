@@ -11044,3 +11044,32 @@ P210 cutoff表不一致とClarify項目4は未解決。B04/B06の現owner/claim�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得は推測で補っていない。
 
 **やりのこしたことは？（巡回340）** P339のBuild後続cutoff収載確認、指示文にある不実在P337 SHAの出所、B04/B06のowner/claim・取引原票、item08各行の原典・locator・確認日・receipt・custodian、Clarify #4/5/6の証跡、P210/P283/P305/P329/P372等の訂正原典、Windows原票11群/CMD1020、B51通常lane、P291のCORE収載、P316元画面、既存7 job運用証跡の取得・照合が残る。P339のHQ P326参照は確認済み。
+
+## 巡回341 — P340のHQ/Build cutoff照合
+
+### 前回完了・開始先端の照合
+
+巡回340完了本文の報告SHA `45781b340496600328a5ad51c99c7e6e95bc1833` は、作業開始時の `git ls-remote` による `codex/businesses-1-15-return` 先端と一致した。fetch後のHEADも同じ。Git履歴ではP340のparentはP339 `953d788b6b275eae4d0d311b229c34ef86e84719`。P340の返却 `codex/returns/businesses-1-15.md` blobは `811a5dc50b64b1609ec729d40110749a17dc8223`。作業identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 開始時refとcutoff境界
+
+開始時に全対象refを `git ls-remote` で実測し、その値からfetchした。開始時のHQ先端はP326 `e615f592ccab06fbe5f2addc98e24c5fe26f2ad8`、Build先端はP319 `4d0fd14babddf150d55912ddcfed3b0b97627562` だった。したがって、依頼のHQ P327・Build P321を開始時cutoffとして扱わず、後着・未着を分けて記録する。
+
+| ref / cutoff | commit / parent | 実読path — blob | P340参照の確認 |
+|---|---|---|---|
+| 自部門 P340 | `45781b340496600328a5ad51c99c7e6e95bc1833` / P339 `953d788b6b275eae4d0d311b229c34ef86e84719` | `codex/returns/businesses-1-15.md` — `811a5dc50b64b1609ec729d40110749a17dc8223` | 開始時先端・履歴と照合済み。 |
+| HQ P326（開始時） | `e615f592ccab06fbe5f2addc98e24c5fe26f2ad8` / P325 `238f058a703bf7301abd6501b36256f91034a50e` | `codex/returns/hq.md` — `23836a182e883a89fdb42f77c0b01d9d0c2d8266` | P340作成前のcutoff。P340の後着収載とはしない。 |
+| Build P319（開始時） | `4d0fd14babddf150d55912ddcfed3b0b97627562` / P318 `6c569cbd12aaae09e492f1008ad90e7f7a2189d2` | `codex/returns/build-out/patrol-319.md` — `4e81966227c763a3741c43412f319734b0ae34b4` | P340作成前のcutoff。P340の後着収載とはしない。 |
+| HQ P327（後着） | `c4131c336f7477092679ed9a2b1c52907737b173` / P326 `e615f592ccab06fbe5f2addc98e24c5fe26f2ad8` | `codex/returns/hq.md` — `4e3a7e278a62a4a8a09af6fe8930ed6a4f33cd32` | 本文にP340の完全tupleを記載：SHA `45781b340496600328a5ad51c99c7e6e95bc1833`、parent `953d788b6b275eae4d0d311b229c34ef86e84719`、path `codex/returns/businesses-1-15.md`、blob `811a5dc50b64b1609ec729d40110749a17dc8223`。ref/path/blobと一致。 |
+| Build P320（後着） | `7d143d3180ce45094050a651c30b24703f7c13ec` / P319 `4d0fd14babddf150d55912ddcfed3b0b97627562` | `codex/returns/build-out/patrol-320.md` — `af9161ac29bb38e235d229f664a9d1de76948f50` | 本文を実読しP340完全SHAを検索したが記載なし。Build P320でのP340収載は確認できない。画面上の完了表示も未確認。 |
+| Build P321（依頼対象） | 開始時・再測定時とも先端に未観測 | 本文・path/blob未取得 | 未着・未読。P321の完了や内容を推測しない。 |
+
+作業中の再測定でもHQはP327、BuildはP320のままで、Build P321は未着・未読だった。よってHQ P327ではP340の完全tuple収載を確認、Build P319/P320では確認できず、依頼されたBuild P321は未確認とする。これは公開Git文書での参照確認であり、業務原票、owner/claim、受領、QA、受入または判定の証明ではない。再測定時に事業51–100 refが `1aa073ad93760fde2e03bdf16c219b7239a69388` から `31a8b7648df34a1554a57351163d338b6e58e193` へ前進していたが、今回その本文・path・blobは取得・実読していないため、ref前進の観測のみ記録し内容は未読とする。
+
+### 未取得・未解決の継続項目
+
+P210 cutoff表不一致とClarify項目4は未解決のまま。B04/B06の現owner/claim、注文から提供・受領・QA/受入までの正規原票、item08 B01–B15行別の一次原典・locator・確認日・receipt・custodian、Clarify #4の訂正commit/private全ref inventoryと#5/#6の全履歴・receipt・ACK・保存先検索証跡、P283/P305/P329/P372等の訂正原典および不実在P337 SHAの出所、Windows原票11群とCMD1020証跡、B51通常lane、P291のCORE後着収載、P316の元画面、既存7 jobの全履歴・配信receipt・宛先独立照合・監査・安定記録は未取得または未確認。CMD1020は `BLOCKED` 維持。未取得事項を推測で補わず、判定・PASS状態も変更していない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル・設定・job変更なし。
+
+**やりのこしたことは？（巡回341）** Build P321の到着後実読とP340収載確認、B04/B06原票、item08 B01–B15一次原典、Clarify #4/5/6の証跡、P210/P283/P305/P329/P372等の訂正原典と不実在P337 SHAの出所、Windows原票11群/CMD1020、B51通常lane、P291のCORE収載、P316元画面、既存7 jobの運用証跡の取得・照合が残る。P340のHQ P327完全tuple収載は確認済み。
