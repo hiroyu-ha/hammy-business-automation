@@ -9801,3 +9801,31 @@ Build P289・CORE P317のGit本文は当該refの存在と文書参照を示す�
 ### さらに作業中に到着 — HQ P296（別cutoff）
 
 最後の再`git ls-remote`でHQがP295から`8c8f21a6cfa3bd25a8bea2f8b54cc076ba1b21b6`へ進んでいたためfetchし、`codex/returns/hq.md`を追加分まで実読した。parentはP295 `b7d17ba1496f7db7a2e98f595de3e849fe011c0c`、blobは`e4c6e01adff7c728e7521657e1252f3998c1fe1b`。P296はP308のcommit・parent・path/blobを記載している。P291は履歴表に複数回現れるが、CORE P317ではP291完全SHAの記載がなく、CORE後着収載は依然未確認。P296もP291のCORE収載や業務原票の証明としては扱わない。これも開始cutoffとは別の後着文書確認で、P309自身の後続収載ではない。
+
+### P309の後続cutoff収載とP291 CORE確認（巡回310）
+
+P309の自身のcommit `e743ebb99eb1df8d7d2e477c16494615b727147c`、parent P308 `0f33ebc7a7268ed80bb419f671a3bb5ea73adcce`、返却blob `dad11802586de4a218a85e99ec18f2ff48b26b15` を基準に、開始時と作業中に進んだ後続文書を別cutoffで照合した。
+
+| lane / 後続cutoff | commit / parent | 実読path — blob | P309 / P291の完全SHA確認 |
+|---|---|---|---|
+| HQ P296 | `8c8f21a6cfa3bd25a8bea2f8b54cc076ba1b21b6` / P295 `b7d17ba1496f7db7a2e98f595de3e849fe011c0c` | `codex/returns/hq.md` — `e4c6e01adff7c728e7521657e1252f3998c1fe1b` | P309 SHAの記載なし。P308は記載。したがって、このHQ cutoffでP309検証・収載は未確認。 |
+| Build P290 | `6c56fd7c5c57b344f3d70de0c9a990e155f8a802` / P289 `efc693d11bd7ec8d73583c3c5e22516c56bd72f3` | `codex/returns/build-out/patrol-290.md` — `152ef681b43261c81f1eccc9494780beb11b1f55` | P309の完全SHA・P308 parent・B1 path/blob tupleを本文で確認。Build本文はP309を完了確認済みcutoffとして記載。文書収載に限り、業務原票の受入とは別。 |
+| B51代替 P345 | `41a212d28f37abc93e0b5dd1ed7cd5d7354bd5da` / P344 `e2330e7b2b6b1f625f6ae7975f321d9faad21d1c` | `codex/returns/businesses-51-100-alt.md` — `078099c972f1e9fbfb3e3652b339eb6e863bd04a` | P309完全SHAなし。P308/P309の本部側着信等を未確認と記し、通常lane未取得。代替laneの記録で通常laneを補完しない。 |
+| Commercial P309 | `f37bf9191e40fb63e084f5c706b25453c5a2307b` / P308 `01d1cb14c3ff34304a20eda1fac30f8779e3c8d6` | `codex/returns/commercial-execution.md` — `602f1d38c1c293a18069209a1518100e26491192` | P309の自部門完全SHAなし。P291/P292は履歴・cutoffの言及として見つかる。|
+| CORE P318 | `632b78ba64adf80e6ba5509b73fa49905d184644` / P317 `e5af6db58cc869c239b48f55d1ecf6e533392240` | `codex/returns/core.md` — `dd0e8ccea3c135c22497a659d8e608410541e0c0` | P309、P291いずれも完全SHAなし。P318にP309と同じ番号の他レーン参照はあるが、自部門SHAとは一致しないため収載扱いにしない。P291のCORE後着収載は未確認。 |
+
+よって、P309はBuild P290のGit集約で完全tupleの収載を確認した。HQの最新確認可能cutoff P296ではP309完全SHAがなく、HQ検証・収載は未確認。P291はCORE P318にも完全SHAがなく、CORE後着収載は未確認のまま。後続文書中の過去P291や数値の「P309」だけでは対象SHAの参照とみなさない。
+
+### P305 SHA差の訂正原典追跡
+
+公開Git ref/objectを再照合したところ、誤記値`21331ab6e8f8b30f2caac2d8d01b0c8eeaaac2f3`はcommit objectとして解決しない。実際のB1 P305は`21331ab8146f316188b5ac40fd3a3f567f63fc2b`で、P306のparentとして連なる。Git履歴検索では誤記を訂正する作成元commitは確認できず、接続Driveの誤記値そのものの限定検索も結果0件だった。したがって正しい実commitをGit parentで照合した事実と、指示側の誤記の発生元を解く訂正原典の未取得を分けて記録する。誤記の由来は推測しない。
+
+### やりのこしたことは？（巡回310）
+
+- B04/B06の実名owner・現claim、注文から支払/取消・提供・受領・QA/受入までの一連の正規原票。
+- item08 B01–B15の行別一次原典・正規locator・確認日・receipt・custodian。
+- Clarify項目4の訂正commit/private全ref inventory、項目5の7 job全履歴・receipt・宛先側照合、項目6の全ACK・全保存先検索完了証跡。
+- P210/P283等の参照差訂正原典とP305誤記の作成元訂正。誤記SHAはobjectでなく、由来は未確定。
+- Windows原票11群/private manifest/receiptとCMD1020 issuer ACK・execution・receiver証跡。CMD1020は`BLOCKED`維持。
+- B51通常laneの現行ref・本文・業務原票・owner/claim・QA。P345代替laneでは補完しない。
+- P291のCORE後着収載（CORE P318でも完全SHAなし）。P309はBuild P290に完全tupleあり、HQ P296ではSHAなし。今回作成するP310の後続HQ/Build cutoff収載確認も次回に残る。
