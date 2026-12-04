@@ -3152,3 +3152,13 @@ Driveの限定read-only確認では候補Sheetの指定bounded range内で「照
 正規tracker・custodian/ACL・assignment/claim・公式照合日field/latest audit原票は未取得で、本部照合も未実施。公式最新照合日は未取得のまま。P210・Clarify #4、参照差訂正原典、B51通常lane、Windows原票11群・CMD1020、既存job監査・receipt・宛先照合・7日安定証跡も未解決。STOP・HOLD50維持。対外送信なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回312）** tracker・担当・公式照合日の原票取得と本部照合、権威原典、B51通常lane、Windows/CMD1020・Clarify #4・既存job証跡の確認。公式最新照合日は未取得。
+
+## 巡回313 — 継続照合
+
+巡回312報告SHA `67fb21708dbe539803ba9c71b4130f18f9de576a` は開始時の自部門`ls-remote`先端と一致。最新のHQ P300、Build P293、B1 P314、B16 P311、B51代替P350、CORE P322をそれぞれ実読し、commit/parent/path/blobをexecution返却に記録した。各cutoffを分離し、B51代替laneは通常laneの証拠にせず、文書参照は業務原票・受領・QAと区別した。P309 tupleの以前のcutoff確認を今回の新規確認へ読み替えていない。
+
+正規tracker・custodian/ACL・担当assignment/claim・公式照合日field/latest audit原票は未取得で、本部照合も未実施。公式最新照合日は未取得のまま。P210 cutoff表不一致とClarify #4は未解決。P210等の権威原典・参照差訂正根拠、B51通常laneの原票・owner/claim・receipt/QA、Windows原票11群・CMD1020証跡、既存jobの監査・receipt・宛先照合・7日安定証跡も未取得。
+
+STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回313）** 正規tracker・担当・公式照合日の原票と本部照合、P210等の権威原典・訂正根拠、B51通常lane、Windows/CMD1020・Clarify #4・既存job証跡の確認が残る。公式最新照合日は未取得。
