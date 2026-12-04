@@ -12387,33 +12387,35 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 
 巡回385相当完了本文を `8b652cefb294a0a80d81e27bd2f27c9e3db2c22b` から実読した。開始時 `git ls-remote` の自部門先端も `8b652cefb294a0a80d81e27bd2f27c9e3db2c22b` で一致。Git実体はparent `c671e58eff8c0db7aadeb705401741507ebdc99b`、subject `Record patrol 385 cutoff verification`、Git時刻 `2026-12-05T06:23:05+09:00`、path `codex/returns/businesses-16-50.md`、blob `2dd275e2ea9dc3960d1458e03955b94752d53900`。報告SHA・本文・parent・path/blobを照合した。
 
-開始時の他レーンrefはBuild `7971758d6bad5c1dcc6533f3bc8b659d7d4066c7`、HQ `22c27f246745eb1b4220ac0ed4a5cc24a2255ef6`、B1 `0910a0c746db80c7ae6e7f2dafbfe313fdc67ece`、B51代替 `9f3238cae9ef706b562ea05ab6c40a471e520244`、Commercial `97821209a4217b39217f288c0116cb04354266e9`、CORE `fe72483d3b913ae37d236eb1b5267aa64ddd278e`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。開始refに対応する最新本文をfetchし、commit・parent・path/blobとP385完全SHAの記載範囲を確認した。
+開始時の他レーン先端はBuild `21036f4d1177ccf0d6042a30e538f0588599153c`、HQ `211be120fe77bc45b0519b76fac16509bf37617b`、B1 `f6f28aeda59d889a184ac6dfaab96d4c1b4d3e02`、B51代替 `2bec29d8f8abc072d83f557109922c2f278358c8`、Commercial `843e4cc7c99d2a6b3cc9bb2a54da26c60df3977d`、CORE `a4920a0c33ab4cc6926a24324283bdfccf2993d7`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。各最新cutoff本文とGit metadata/path/blobを実読照合し、P386報告SHA `501734486943e886e08d25a8437131b4299303e1` の完全tuple収載有無を確認した。
 
 ### 開始cutoff
 
-| レーン | commit — parent / Git時刻(JST) | path — blob | P385相当の照合 |
+| レーン | commit — parent / Git時刻(JST) | path — blob | P386相当の照合 |
 |---|---|---|---|
-| Build P367 | `7971758d6bad5c1dcc6533f3bc8b659d7d4066c7` — `c51fa0ecde5b42e939608457467cb4cbb43b5dd1` / 06:23:52 | `codex/returns/build.md` — `3f6aa8bb4e23f8f722549fc38de68feb154b0619` | 本文・cutoff表にB16 P384の完全tupleはあるが、P385完全SHA `8b652…` は確認できない。P385より後のcommit時刻だけでは収載としない。Build P367の他6変更pathもtreeと照合した。 |
-| HQ P374 | `22c27f246745eb1b4220ac0ed4a5cc24a2255ef6` — `f9528b5073b6dcedc2b397d6551bed2ee4842e2f` / 06:22:18 | `codex/returns/hq.md` — `41e782f79950e85691d736248eddff360bfc2241` | P384 tupleを本文に保持し、巡回373の検証本文・歴史cutoffを再照合。P385 SHAなし。P381の独立HQ検証は未確認のまま。 |
-| B1 P385 | `0910a0c746db80c7ae6e7f2dafbfe313fdc67ece` — `d7f288c66dc91865a2bc536de2f1c41df6619a1e` / 06:20:10 | `codex/returns/businesses-1-15.md` — `8b0fbdb1cbfba4f57ad308c9f8067212a015d262` | B16 `c671…` は他ref snapshotとして記載されるが、P385 SHAの完全tupleは未確認。 |
-| B51代替 P430 | `9f3238cae9ef706b562ea05ab6c40a471e520244` — `39f0df66a61d681a8ccece6cd8017dc038f3d591` / 06:19:48 | `codex/returns/businesses-51-100.md` — `0f6e51d88cd38e57beeec3ee62d3180fd45019eb` | P429完了記録の検証追記。P385 SHAなし。代替laneであり通常laneの証跡ではない。 |
-| Commercial P376 | `97821209a4217b39217f288c0116cb04354266e9` — `bc42c50f8c225e5029831b52fab0407dd9f400f8` / 06:20:43 | execution `codex/returns/commercial-execution.md` — `48cce05b6709c196b80305297f7a767bb3baf102`; handoff `codex/returns/commercial-owner-handoff.md` — `47c0ceff4f6a71c6e9e814a6b43f107d882d59e1`; division `divisions/commercial-execution.md` — `329870edf8f5ae0a7df89ad80170f344b70e1042` | P375完了記録の検証追記。P385 SHAなし。tracker原票等も未取得。 |
-| CORE P397 | `fe72483d3b913ae37d236eb1b5267aa64ddd278e` — `b892a2ac6bfe397b80402d9e6adc0b4d3a1d5ebf` / 06:20:53 | `codex/returns/core.md` — `3602e2d7d909cb2ee053d0b8ce7792744e739d66` | P396完了記録の検証追記。P385 SHAなし。CMD1020 `BLOCKED`、Windows原票未確認を維持。 |
+| Build P368 | `21036f4d1177ccf0d6042a30e538f0588599153c` — `7971758d6bad5c1dcc6533f3bc8b659d7d4066c7` / 06:34:10 | `codex/returns/build-out.md` — `49b5c50a299c4a52c3c6c7e57a6a051c0b519177` | 集約表にB16 P385相当の完全tupleがある。P386報告SHAは本文で確認できない。Build P368本文のP367 SHAには1桁欠落があるが、本文自身も40桁ls-remote値を正として区別している。 |
+| HQ P375 | `211be120fe77bc45b0519b76fac16509bf37617b` — `22c27f246745eb1b4220ac0ed4a5cc24a2255ef6` / 06:48:14 | `codex/returns/hq.md` — `37a55b0603b8c12053f431cd2fdda7baf4af7be2` | 本文にP386 SHAは最終ref snapshotとして記載されるが、本文もSHA-onlyの観測で未読・未検証と明記。P386の完全tuple検証ではない。P381独立HQ検証は未確認。 |
+| B1 P386 | `f6f28aeda59d889a184ac6dfaab96d4c1b4d3e02` — `0910a0c746db80c7ae6e7f2dafbfe313fdc67ece` / 06:31:01 | `codex/returns/businesses-1-15.md` — `8c7b6e1d4720ec6d43c0ef548879633af9971249` | 他ref snapshotにB16 P385 SHAを記載するのみ。P386の完全tupleは未確認。 |
+| B51代替 P431 | `2bec29d8f8abc072d83f557109922c2f278358c8` — `9f3238cae9ef706b562ea05ab6c40a471e520244` / 06:31:26 | `codex/returns/businesses-51-100.md` — `e5dfb0524c6fdc920982ff4f2a984b4a6134d95e` | P430本文を検証する代替系列の追記。P386参照なし。通常laneの証拠ではない。 |
+| Commercial P377 | `843e4cc7c99d2a6b3cc9bb2a54da26c60df3977d` — `97821209a4217b39217f288c0116cb04354266e9` / 06:31:34 | `codex/returns/commercial.md` — `76624e58e45a2f4b008681f6608f8ea2740cf6b2` | P376完了本文の照合記録。P386完全tupleなし。tracker正本等は未取得。 |
+| CORE P398 | `a4920a0c33ab4cc6926a24324283bdfccf2993d7` — `fe72483d3b913ae37d236eb1b5267aa64ddd278e` / 06:31:02 | `codex/returns/core.md` — `028a85ddfc291f273c3f4dab6a73de0024d973af` | P397本文照合。P386完全tupleなし。CMD1020 `BLOCKED`、Windows原票未確認を維持。 |
 
-### 読了後の再測定・後着cutoff
+Build P368の`codex/returns/build-out.md`以外の変更pathはなく、本文・parent・blobを照合した。Build P368本文はB16 P385相当のtupleを集約しているが、P386相当は収載していない。HQ P375のSHA-only snapshotは収載確認・独立HQ検証とみなさない。B1 P386・B51代替P431・Commercial P377・CORE P398の公開返却もP386完全tupleを示さず、業務原票・owner/claim・receipt/QAの独立確認ではない。
 
-開始cutoffの読了後に再測定すると、B1・B51代替・Commercial・COREがさらに前進していた。各後着本文もfetchし、開始cutoffと分けて実読した。
+### 読了中に進んだref（別cutoff）
 
-| 後着レーン | commit — parent / Git時刻(JST) | path — blob | P385相当の照合 |
+開始cutoffを実読した後の再測定で複数refが前進したため、それぞれ別cutoffとしてfetch・実読した。開始cutoffの表へ遡及して混ぜていない。
+
+| 後着ref | commit — parent / Git時刻(JST) | path — blob | P386相当の確認 |
 |---|---|---|---|
-| B1 P386 | `f6f28aeda59d889a184ac6dfaab96d4c1b4d3e02` — `0910a0c746db80c7ae6e7f2dafbfe313fdc67ece` / 06:31:01 | `codex/returns/businesses-1-15.md` — `8c7b6e1d4720ec6d43c0ef548879633af9971249` | 巡回385完了本文の検証追記。B16 P385 SHAはref snapshotにあるが完全tuple検証は未確認。 |
-| B51代替 P431 | `2bec29d8f8abc072d83f557109922c2f278358c8` — `9f3238cae9ef706b562ea05ab6c40a471e520244` / 06:31:26 | `codex/returns/businesses-51-100.md` — `e5dfb0524c6fdc920982ff4f2a984b4a6134d95e` | P430完了本文の検証追記。B16 P385 SHAなし。代替laneのため通常laneの証跡ではない。 |
-| Commercial P377 | `843e4cc7c99d2a6b3cc9bb2a54da26c60df3977d` — `97821209a4217b39217f288c0116cb04354266e9` / 06:31:34 | `codex/returns/commercial.md` — `76624e58e45a2f4b008681f6608f8ea2740cf6b2` | P376完了本文の検証記録。B16 P385 tupleなし。Commercial trackerの正本・custodian・照合日は未取得。 |
-| CORE P398 | `a4920a0c33ab4cc6926a24324283bdfccf2993d7` — `fe72483d3b913ae37d236eb1b5267aa64ddd278e` / 06:31:02 | `codex/returns/core.md` — `028a85ddfc291f273c3f4dab6a73de0024d973af` | P397完了本文の検証追記。B16 P385 tupleなし。CMD1020 `BLOCKED`、Windows原票未確認を維持。 |
+| Build P369 | `9e4d9eca0b7acc4024a0e54c6f279eb0eb4cb184` — `21036f4d1177ccf0d6042a30e538f0588599153c` / 07:02:43 | `codex/returns/build-out.md` — `7ad9827484a3efb5b5f4f80e8e0b663d08b7849d` | P386 SHAは本文末尾のstart-of-run ref snapshotにのみ記載され、同本文はSHA観測のみで新しいlane本文の検証ではないと明記。完全tuple収載・検証ではない。 |
+| HQ P376 | `cd5b18d3323a08bd5944d412c889942b1760577f` — `211be120fe77bc45b0519b76fac16509bf37617b` / 07:03:49 | `codex/returns/hq.md` — `ba21a459dbf1fa0c7bab96666d6c4b17ec9aeede` | P386はref snapshotのSHA観測として現れるが、後進レーン本文は未読・未検証と明記。独立HQ検証の根拠ではない。P381独立HQ検証は未確認のまま。 |
+| B1 P387 | `2d43f5d036f237dcb06dff06347371ae6cd9b835` — `f6f28aeda59d889a184ac6dfaab96d4c1b4d3e02` / 07:02:35 | `codex/returns/businesses-1-15.md` — `c202d8e20dbccd67fbe521819b1d98e798c55d54` | 本文はP386後続cutoff収載を未確認として区別。完全tupleなし。 |
+| B51代替 P432 | `9714ee26bc45996bb1e865f7788ea383e81f55df` — `2bec29d8f8abc072d83f557109922c2f278358c8` / 07:02:11 | `codex/returns/businesses-51-100.md` — `3350cf7a7e1b67e0077578c4331bfb0551dae7da` | P431返却の検証記録。P386完全tupleなし。代替系列であり、通常laneの証拠とは扱わない。 |
+| Commercial P377 | `812ce42fd4a7d769528956bde2cc708f0cd9ff53` — `843e4cc7c99d2a6b3cc9bb2a54da26c60df3977d` / 07:03:48 | `codex/returns/commercial.md` — `15688c99590cbd33122c45485dec09c84e611eb8` | P376完了本文の照合追記。P386完全tupleなし。tracker一次資料は未取得。 |
+| CORE P398 | `d9fa2835f18398ff48d11b5889ad18bc5c546f00` — `a4920a0c33ab4cc6926a24324283bdfccf2993d7` / 07:02:41 | `codex/returns/core.md` — `e66505c9e49dccadbe8cc0aa9f53760eaf926bfe` | P397/P398の照合追記。P386完全tupleなし。CMD1020 `BLOCKED`、Windows原票未確認を維持。 |
 
-Build P367ではBuild本文以外の変更blobもtreeで照合した：`acceptance/checklist-20.md` — `12ea423883e2742f5a88bfbb3b26c88c012b64c6`、`codex/returns/build-out/FINAL-v2.md` — `d51e96eb048658bd967715a2233e00a4a1b93170`、`codex/returns/build-out/checklist-proposal.md` — `bd541aab1082fb9b415139efa1a9fd78e00bd2e7`、`codex/returns/build-out/jobs-dossier.md` — `37507f3afafd9916065c5c269f399ab7f23a27c6`、`codex/sessions/registry.md` — `3bfb96593ae09ccea1510cc76c1a51e8f34dc870`、`operations/stability-ledger.md` — `f13e1859283cdcbaab518d61e9ce4082f560f09c`。Build P367本文の集約表はP384相当を記載し、P385相当の完全SHAは確認できない。
-
-その後の再測定では追加前進なし。HQ P374はP384 tupleを保持するがP381独立HQ検証の根拠にはならない。B1 P385/P386のSHA snapshotを完全tuple検証とは扱わず、B51代替を通常laneに読み替えない。これらの公開Git文書照合は、現行業務原票・owner/claim・receipt/QAの独立確認ではない。
+各後着commitのparent、変更path、blobをGit実体と照合した。これらの本文にも、P386の完全なSHA・parent・path・blobを一組として検証した記載は確認できない。後着文書の参照・snapshotは業務原票や独立検証を示すものではない。
 
 番号差P374相当／P373相当は訂正原典がなく未解決。P381の独立HQ検証は未確認。P210 cutoff表不一致とClarify項目4も未解決のまま維持。P210等の訂正原典、Clarify項目4の根拠とprivate ref inventory、特別5件を含む事業の現行原票・owner/claim・receipt/QA、B04/B06等の根拠原票、既存job・Windows原票11群・CMD1020証跡、Commercial tracker正本・custodian・公式照合日、B51通常laneの独立証跡は未取得または未確認。未取得を推測で補っていない。
 
