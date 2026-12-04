@@ -11878,3 +11878,15 @@ P210 cutoff表不一致とClarify項目4は未解決。P210/P214/P283等の訂�
 既存未送信キューには触れていない。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。job、queue、runner、モデル、設定の操作・変更なし。
 
 **やりのこしたことは？（巡回393）** Windows原票11群とprivate manifest/receiptの受領確認・群別照合、CMD1020の根拠証跡取得（BLOCKED維持）、P210 cutoff訂正原典、Clarify項目4の訂正commit/private refs、P214/P283等の訂正原典、owner/claim権威記録、既存7 jobのread-only証跡と7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383で後着とされたHQ/B51本文の取得・照合が残る。
+
+## 巡回394 — 巡回393完了本文のGit照合
+
+巡回393完了本文を実読した。報告SHA `3a130970f2abf390c456e91cd98fbf1165e52feb` は作業開始時の `git ls-remote` による `refs/heads/codex/core-return` と一致し、fetch後の `FETCH_HEAD` および作業HEADとも一致した。P393の親はP392 `93c5cc530d7026b88c33bc789c1909e33655d342`、変更pathは `codex/returns/core.md`、P393 treeでのblobは `f169f7806908b8a7310331fab6740052c005faca`。commit author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。報告SHA・本文・親・path/blobのGit実体照合は一致した。作業identityを同名・同emailに設定し、追記前に `git log` で開始HEADのauthor/committerを確認した。
+
+P393の差分は `codex/returns/core.md` の追記のみ。Windows原票11群について、新しい原票bytes、private manifest/receipt、独立受領記録の追加は確認できない。受領数と群別内訳は未確認、群別照合は未了。hash・size・取得UTC・run/cycle・execution ID・snapshot/mappingも未照合であり、未取得情報は推測で補っていない。CMD1020は `BLOCKED` 維持。根拠原本または適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。
+
+P210 cutoff表不一致とClarify項目4は未解決。P210/P214/P283等の訂正原典、owner/claim権威記録、既存7 jobのread-only履歴・receipt・監査・宛先照合・7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383で後着とされたHQ/B51本文の取得・照合も未完了。原票で裏付けられない所在・持ち主は推定していない。
+
+既存未送信キューには触れていない。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。job、queue、runner、モデル、設定の操作・変更なし。
+
+**やりのこしたことは？（巡回394）** Windows原票11群とprivate manifest/receiptの受領確認・群別照合、CMD1020の根拠証跡取得（BLOCKED維持）、P210 cutoff訂正原典、Clarify項目4の訂正commit/private refs、P214/P283等の訂正原典、owner/claim権威記録、既存7 jobのread-only証跡と7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383で後着とされたHQ/B51本文の取得・照合が残る。
