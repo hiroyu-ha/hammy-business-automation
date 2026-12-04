@@ -10055,6 +10055,10 @@ Windows原票11群とprivate manifest/receiptの実物は未取得、群別hash�
 
 Windows原票11群とprivate manifest/receiptの実物は未取得として引き継ぐ。各群のhash・size・取得UTC・run/cycle・execution ID・snapshot/mapping照合は未了であり、群別の受領状況は原票・受領記録なしに推定しない。CMD1020は`BLOCKED`を維持し、attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。P210 cutoff表不一致とClarify項目4も未解決のままとする。
 
+### 今回fetchした他レーンの公開cutoff
+
+開始時fetchで取得した現行tipの本文を確認した。HQ P309 `d81cf4f028a93e5901c205812abf50109fc27477`はCORE P333 `659f61a64b6139d59834cb4c4e55fd7a5fb388c2`を表中で参照し、Windows原票・CMD1020証跡の未取得と3/8内訳未確認を記載する。Build P302 `d5ea61e8b35797e57a1736a907418c62ff0eaf6c`の集約cutoffはCORE P332 `6263df46edd0237ed6d0eddc47706fcff0e6976a`。B1 P325 `abbdfab0c91871f53ca22ede2929e1151a02bcdc`、B16 P322 `860779b1dc56115cf0408ee51c06fd5c6017a704`、B51代替P360 `50868d8a24369a320b5fba72bb89b13a7079306d`、Commercial P321 `7b9a7ecec6022cf4627550e752b7c7f5ca7768d5`の本文もそれぞれ読んだ。これらは公開返却上の参照・cutoff記録であり、Windows原票の受領、CMD1020の解除根拠、私有tracker/job証跡の独立確認を示すものではない。B51 P360は代替laneで、通常laneの正規ref・本文を確定しない。P210 cutoff不一致とClarify項目4は各公開文書でも未解決として継続している。
+
 ### 引継ぎ未取得事項
 
 - 3/8内訳の権威ある受領記録、Windows原票11群/private manifest/receiptの取得と群別照合。
