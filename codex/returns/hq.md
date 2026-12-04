@@ -11716,3 +11716,38 @@ P210 cutoff表不一致とClarify項目4は未解決のまま維持した。P210
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回349）** P210訂正原典、Clarify項目4の訂正commit/private ref全件一覧、P266/P267の権威時点記録、参照差の訂正原典、部門別owner/claim・業務原票・receipt/QA、B51通常laneの独立ref/原票、Commercial tracker正規情報、Windows原票11群/CMD1020証跡、既存7 jobの履歴・監査・receipt・独立重複照合・7日安定記録の取得・照合が残る。
+
+## 巡回350 — 最新cutoffの本文・親・path/blob照合（2026-12-05 JST）
+
+### 巡回349完了と開始時先端
+
+巡回349完了本文の報告SHA `3c7060b4cf01a91b64691f0e2aa6aa0489d92b96` は、開始時 `git ls-remote` の `refs/heads/codex/hq-return` と一致した。fetch後のHQ先端も同SHA。commit parentは `38b4c3886e7d67587881ab0e52fdde64f0fbc222`（巡回349途中の先行記録commit）、subject `Complete HQ patrol 349 cutoff review`、Git時刻2026-12-05 00:37:38 JST、`codex/returns/hq.md` blob `6eaf84c55557ad99a0900f1fa85e25cc933346b5`。開始時のrepo identityは `LPアトリエハマ <lpatorieham@gmail.com>` で、開始HEADのauthor/committerも同一と確認した。
+
+### 開始時cutoff
+
+開始時 `git ls-remote` で測定した先端を明示refspecでfetchし、各commit本文、parent、path/blobを照合した。次表は公開Git文書の確認で、業務原票・owner/claim・receipt/QAの独立確認とは区別する。
+
+| レーン / 開始時先端 | parent / Git時刻(JST) | 実読path — blob | 照合結果・留保 |
+|---|---|---|---|
+| HQ P349 | `3c7060b4cf01a91b64691f0e2aa6aa0489d92b96` / parent `38b4c3886e7d67587881ab0e52fdde64f0fbc222` / 00:37:38 | `codex/returns/hq.md` — `6eaf84c55557ad99a0900f1fa85e25cc933346b5` | 巡回349報告SHA・開始時ref一致。 |
+| Build P342 | `6474e20da91bc9434683b96a8a0ff0953086643a` / P341 `0579d7c90feba925319df9f9fa2014f2f1c6b222` / 00:37:54 | `codex/returns/build.md` — `73ef4df9cb43d082b83c2feb8edf16b988d5519c` | 本文とparent/path/blobを確認。P371公開tupleは確認するが、P339内P357記載差の訂正原典とはならない。 |
+| 事業1–15 P361 | `f2c19ca664f7fd4dbd2827ba046457b493c59a43` / P360 `5f2bfecbd8b16310fd0416e97edd3c770f512d23` / 00:40:19 | `codex/returns/businesses-1-15.md` — `763de77b3a72642812066ab58b88894014a68a8f` | 本文・parent/path/blobを確認。P360/P371の公開cutoff参照を別レーン文書の実体と照合。原票/QA証拠ではない。 |
+| 事業16–50 P360相当 | `11e329fbd7ae12c506ac8f354fd976baf79add98` / P359 `9fedaec8ef94f4f728941a675363796b11842af9` / 00:42:04 | `codex/returns/businesses-16-50.md` — `d536f33af16f1f206c935c5c7d8b3c193d359106` | subjectは `Record patrol 360 cutoff verification`。本文はP359の自己点検を含み、P371等の公開cutoffを記録。P372より1秒前のcommitで、P372の収載とは扱わない。 |
+| 事業51–100 P405（通常名pathの検証追記） | `db27fd6a5263cb80b66c10bfe08ac24c441416ba` / P404 `67259d0167f7baf70fc65f485ccf8d3e27b92416` / 00:34:02 | `codex/returns/businesses-51-100.md` — `cf5e8cd52d06cbe2670686cb8261e00e2bedb14f`; 代替文書 `codex/returns/businesses-51-100-alt.md` — `1ca47d53fefc5d54b9ead490371cf4d63c5df084` | P405はP404等の公開検証追記。通常名pathの更新でも、通常laneの業務原票・owner/claim・receipt/QAを示さない。 |
+| 商業 P351 | `26cb777ad4a01c383b52f6445362901a9e257634` / P350 `0a17edad93c60c44c5dfc02a294d0685061ec3f7` / 00:32:30 | `codex/returns/commercial-execution.md` — `fbbedb4c509dbd92561c15b8a6acef9703e18859`; `codex/returns/commercial-owner-handoff.md` — `e2d83e63d66cd1028b569dbde7adc752ae9b383b`; `divisions/commercial-execution.md` — `2085e5f30b6843072bc46dcbc976a2c529ab1776` | 3文書の本文・parent/path/blobを照合。tracker正本・custodian・公式照合日の一次原票は未確認。 |
+| CORE P372 | `b3e004c821b57c90e0b8011efc331a4c0b39cb5e` / P371 `3e12e5f27fb3d9953c5373e59a08d8342bf60db8` / 00:42:05 | `codex/returns/core.md` — `5d11adc1033a1f1202436b04e858b700008373f6` | 本文・parent/path/blobを照合。P372は最新CORE cutoff。Windows/CMD1020の独立受領原票とは扱わない。 |
+| Clarify固定ref | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / parent `ccc8589c4e5fc772719e2d57dea8f46864193343` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | ref/path/blobに前進なし。項目4未解決。 |
+
+各レーンの実測先端はfetch後のHEADと一致した。巡回番号はレーン間で別commitを指す場合があるため、表ではSHA・parent・path/blob単位で区別した。特にB51 P405は代替P402を検証する追記の連続で、独立した通常lane返却の証拠ではない。
+
+### 追加再測定
+
+本文照合後に `git ls-remote` を再実行したところ、全対象refは開始時と同じSHAだった。Build P342、B1 P361、B16 P360相当、B51 P405、Commercial P351、CORE P372、HQ P349、Clarify固定refについて追加前進は確認しなかった。したがって開始時以降の後着commitは今回の追加再測定では未確認であり、未取得分を推測で補っていない。
+
+### 未解決・未取得
+
+P210 cutoff表不一致とClarify項目4は未解決のまま維持。P210訂正原典、Clarify #4の訂正commit/private ref全件一覧、P266/P267権威時点記録、既知の番号・SHA・parent/blob参照差の訂正原典、各部門owner/claim・業務原票・receipt/QA、B51通常laneの独立ref・業務証跡、Commercial tracker正本・custodian・公式照合日の一次原票、Windows原票11群/CMD1020、既存7 jobの履歴・receipt・監査・宛先側独立重複照合・7日安定記録は未取得または未確認。原票の所在・持ち主は権威資料で特定できた範囲がなく、推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回350）** P210訂正原典、Clarify項目4の訂正commit/private ref全件一覧、P266/P267権威時点記録、参照差の訂正原典、部門別owner/claim・業務原票・receipt/QA、B51通常laneの独立ref/原票、Commercial tracker正規情報、Windows原票11群/CMD1020証跡、既存7 jobの履歴・監査・receipt・独立重複照合・7日安定記録の取得・照合が残る。
