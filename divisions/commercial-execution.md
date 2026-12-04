@@ -3136,3 +3136,11 @@ Driveの限定read-only確認では候補Sheetの指定bounded range内で「照
 追跡表候補の限定bounded searchでは、`照合日`と`確認日`完全一致は各rangeで0行。一般語`照合`の一致は公式日付fieldまたはaudit eventの証明にならないため、行値を記録せず、公式最新照合日は未取得のまま。正規tracker、custodian/ACL、assignment/claim、公式date field/latest auditと本部照合、P210等の権威原典、B51通常lane業務証跡、Windows/CMD1020・Clarify #4、job監査/receipt/7日安定は未取得。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし、job/設定変更なし。
 
 **やりのこしたことは？（巡回310）** 正規tracker・custodian/ACL・assignment/claim・公式照合日field/latest audit原票の取得と本部照合（公式最新照合日は未取得）、P210等の訂正原典、B51通常lane、Windows原票11群/CMD1020・Clarify #4、既存jobのreceipt/監査/宛先照合/7日安定、P309の完全3文書後続cutoff確認。
+
+## 巡回311 — 継続照合
+
+前回巡回310の報告SHA `2c71ddbaccb8ca74071e473f5e274f03e71819ee` と開始時の自部門`ls-remote`先端は一致。今回の後続HQ P297・Build P291 cutoffでP309の完全3文書tuple（execution `602f1d38c1c293a18069209a1518100e26491192`、owner-handoff `dd94ffa8eb81d24e130f473a583f33cedb46bf11`、division `3bba4dc8b7cf856ce4d3bf2ebbabad795ca6441f`）を記載と実treeのpath/blobで確認した。B16 P309文書にもtuple記録がある。B1 P311のexecutionのみの参照、B51代替P346とCORE P319での未確認を区別し、旧cutoffへ遡及していない。参照確認は業務受領やQAの証明ではない。詳細cutoffはexecution返却の巡回311表を参照。
+
+正規tracker/custodian/ACL、担当assignment/claim、公式照合日field・latest audit原票と本部照合は未取得。公式最新照合日は未取得のまま。P210等の権威原典・訂正根拠、B51通常laneの原票・owner/claim・receipt/QA、Windows原票11群・CMD1020、Clarify #4、既存jobの監査・receipt・宛先照合・7日安定証跡も未確認。照会文の送信・判定変更なし。STOP・HOLD50維持、対外送信なし。
+
+**やりのこしたことは？（巡回311）** trackerと公式照合日の原票・本部照合、参照差の権威原典、B51通常lane・Windows/CMD1020・Clarify #4・既存job証跡の取得と照合。公式最新照合日は未取得。

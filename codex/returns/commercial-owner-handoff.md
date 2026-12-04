@@ -3835,3 +3835,21 @@ STOP/HOLD50を維持。対外照会文は送信していない。顧客・案件
 照会文・送信なし。STOP/HOLD50維持。推測で担当者名や照合日を埋めていない。
 
 **やりのこしたことは？（巡回310）** 上表の原票・担当claim取得と本部照合。公式最新照合日は未取得のまま。P309の完全な3文書後続参照も未確認。
+
+## 巡回311 — 後続cutoffと持ち主への取得依頼項目
+
+前回巡回310完了SHA `2c71ddbaccb8ca74071e473f5e274f03e71819ee` は開始時`ls-remote`の自部門先端と一致。P309のcommit、P308 parentおよび3文書blobを再確認した。今回のHQ P297とBuild P291の後続cutoffにP309完全tupleが記載され、実treeのpath/blobと一致する。B16 P309本文にもtupleの記録がある。B1 P311の累積部分にはexecution単独参照があるが、新規完全tupleとは扱わない。B51代替P346とCORE P319の今回cutoffではP309完全tupleを新たに確認できない。参照だけでは原票受領・owner claim・QAを証明しない。詳しいcommit/parent/path/blobは`commercial-execution.md`の巡回311記録に記載。
+
+| 持ち主の役割 | 必要な返却物・照合点 | 現状 |
+|---|---|---|
+| 正規tracker custodian／ACL管理者 | 正本locator、正本宣言、custodianと閲覧ACL、公式照合日fieldの定義 | 未取得。公式最新照合日は未取得。 |
+| HQ owner-ledger／商業assignment記録管理者 | 現行assignment/claim、対象と有効期間を示す原記録 | 実担当・claim原票未取得。 |
+| tracker/audit custodian | 対象row/refとfield定義に結び付く最新audit event、取得時刻と本部照合用の出典 | 未取得。本部照合未実施。 |
+| 各参照差の作成元owner／HQ cutoff custodian | P210等の原典、元commit、訂正差分または時点差event | 未取得・未解消。 |
+| B51通常lane custodian／QA・receipt管理者 | canonical ref・本文、業務原票、owner/claim、receiptとQA記録 | 未取得。代替laneでは代用しない。 |
+| Windows operator／issuer／receiver custodian | 11群原票・manifest・receipt、CMD1020のissuer ACK/execution/receiver証跡 | 未取得。CMD1020 `BLOCKED`。 |
+| Clarify ref管理者／job registry・delivery custodian | Clarify #4訂正commit/private ref inventory、既存job履歴・receipt・監査・宛先照合・7日安定記録 | 未取得。設定・job変更はしていない。 |
+
+照会文は送信していない。STOP・HOLD50維持、対外送信なし。未取得を推測で埋めない。
+
+**やりのこしたことは？（巡回311）** 上表の原票を各役割から取得し、本部が出典・期間・fieldと照合すること。公式最新照合日は未取得のまま。
