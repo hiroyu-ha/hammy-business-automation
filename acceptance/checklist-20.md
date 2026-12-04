@@ -183,3 +183,9 @@ B1 P327・B16 P324もcutoff別に確認。独立一次証跡による解消な�
 HQ P310、B1 P327、B16 P324、B51代替P362/P363、Commercial P322、CORE P335、Clarify固定refをcutoff別に確認。通常B51 lane未確認。P210/Clarify #4未解決、CMD1020 `BLOCKED`。一次証跡による解消なし、20項目判定据置き・PASS格上げなし。STOP/HOLD50維持。詳細 `../codex/returns/build-out/patrol-305.md`。
 
 後着B1 P328・CORE P336も確認。一次証跡による項目解消なし、判定据置き・PASS格上げなし。詳細 `../codex/returns/build-out/patrol-305.md`。
+
+## 巡回306
+
+HQ/部門の開始cutoffと後着cutoffを公開Git上で照合したが、P210・Clarify項目4・業務原票/owner/claim・Windows/CMD1020・job/tracker証跡に新たな権威証拠は得られなかった。B16提示SHAの番号対応（P325とP324）も未解決。既存20項目の判定変更・PASS格上げなし。STOP/HOLD50維持、CMD1020 `BLOCKED`。詳細 `codex/returns/build-out/patrol-306.md`。
+
+後着HQ P312・商業P324も確認したが、一次証跡による解消なし。判定変更・PASS格上げなし。詳細 `codex/returns/build-out/patrol-306.md`。

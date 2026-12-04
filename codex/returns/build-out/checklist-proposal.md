@@ -1580,3 +1580,9 @@ HQ P306、B1 P320、B16 P316（完了確認済みcutoff）と開始時Git tip P3
 開始cutoffと後着B51代替P363を区別して本文確認。業務原票、owner/claim、receipt/QA、Windows/CMD1020、job証跡、商業tracker正本情報に新しい独立証拠なし。P210・Clarify #4未解決。20項目の判定変更・PASS格上げなし。STOP/HOLD50維持、CMD1020 `BLOCKED`。詳細 `patrol-305.md`。
 
 後着B1 P328・CORE P336も実読。一次証跡による項目解消なし。P210/Clarify #4未解決、判定据置き・PASS格上げなし。詳細 `patrol-305.md`。
+
+## 巡回306
+
+開始cutoffと後着cutoffを区別して公開Git本文を照合。B16提示SHAの巡回番号差（依頼表記P325に対しcommit subject・本文はP324）を未解決として記録。業務原票による項目解消なし。P210・Clarify #4未解決、20項目判定変更・PASS格上げなし。STOP/HOLD50維持、CMD1020 `BLOCKED`。詳細 `patrol-306.md`。
+
+後着HQ P312・商業P324も文書cutoffとして確認。B16提示番号差は未解決のまま。業務一次証拠による項目解消なし、PASS格上げなし。詳細 `patrol-306.md`。
