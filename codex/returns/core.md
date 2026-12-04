@@ -10018,3 +10018,27 @@ Windows原票11群、private manifest/receipt、群別hash・size・取得UTC・
 既存job・未送信キューには触れず、変更・実行・送信なし。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。未取得・未着を推測で補っていない。
 
 **やりのこしたことは？（巡回331）** 3/8内訳の権威受領記録を確認すること。Windows原票11群/private manifest/receiptの受領と群別照合。CMD1020各証跡。P210/P214/P283訂正根拠、Clarify項目4の訂正commit/private refs、P266/P267権威記録、owner/claim記録。既存7 job証跡と7日安定証跡。CORE item 16/19権威記録。商業tracker一次原票。通常B51 laneの正規ref・本文。
+
+## 巡回332 — 受領内訳と原票状態の継続確認（2026-12-04）
+
+### 前回完了本文・開始時先端
+
+巡回331完了本文を実読した。開始時`git ls-remote origin refs/heads/codex/core-return`は`c6ce95316ca41c0f62d67d8612eae62ff02d285c`で、巡回331報告SHAと一致した。fetch後のローカル先端も同値。P331 parentはP330 `36f328c62e1696bfb9674b47a5889874cb0c762a`、P331時点の`codex/returns/core.md` blobは`45f869f929410fa9db00b6e534ffacf9c365fef7`。
+
+### 3群/8群主張・11群原票の状態
+
+前回の公開返却検索では「受領済み3群・未受領8群」を支える群名付き原票、private manifest/receiptまたは権威受領表を確認できなかった。今回もこの内訳を確定できる新しい原票・受領記録は得ていないため、3/8は未確認のまま。過去の0/11記載も独立した受領計測ではないと注記されているため、本巡回の件数に転用しない。公開返却の確認はprivate受領先の独立照合ではない。
+
+Windows原票11群とprivate manifest/receiptの実物は未取得、群別hash・size・取得UTC・run/cycle・execution ID・snapshot/mapping照合も未了。群別内訳は推測で埋めず、権威ある受領原票が確認できるまで未確認とする。CMD1020は`BLOCKED`を維持。attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。P210 cutoff表不一致とClarify項目4は未解決のまま。
+
+### 引継ぎ未取得事項
+
+- 3/8の群別内訳を裏づける権威受領記録、およびWindows原票11群/private manifest/receiptの受領・照合。
+- CMD1020のattestation・issuer ACK・拒否execution原票・receiver側確認。
+- P210/P214/P283等の訂正根拠、Clarify項目4の訂正commit/private refs、P266/P267の権威記録、owner/claim記録。
+- 既存7 jobのread-only証跡・7日安定証跡、CORE item 16・19の権威記録。
+- 商業tracker一次原票と通常B51 laneの正規ref・本文。
+
+既存job・未送信キューには触れず、閲覧・変更・送信・削除・実行なし。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。未取得・未着は推測で補っていない。
+
+**やりのこしたことは？（巡回332）** 3/8内訳の権威受領記録を確認すること。Windows原票11群/private manifest/receiptの受領と群別照合。CMD1020各証跡。P210/P214/P283訂正根拠、Clarify項目4の訂正commit/private refs、P266/P267権威記録、owner/claim記録。既存7 job証跡・7日安定証跡。CORE item 16・19権威記録。商業tracker一次原票。通常B51 laneの正規ref・本文。
