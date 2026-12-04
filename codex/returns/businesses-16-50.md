@@ -9701,3 +9701,37 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得・未着を推測で補っていない。
 
 **やりのこしたことは？（巡回319）** P317の後続HQ・Build cutoffへの収載とHQ独立検証範囲。35事業の現行原票・owner/claim・receipt/QA、P289原典一覧、B51通常lane、7 job、Windows原票11群・CMD1020、Commercial trackerの証跡取得。P210/P215/CAPEX-015・参照差の訂正原典、Clarify #4訂正commit/private refs/P266/P267権威時点。CORE P312の未確認状態を更新する権威記録。
+
+## 巡回320 — P317後続cutoffの再確認と未取得事項の継続（2026-12-04）
+
+### 前回完了・開始時先端の照合
+
+巡回319完了本文を実読し、報告SHA `5b064194ec4c59ab13e276574f28631b7e23e3ff` が開始時`git ls-remote`で測定した`codex/businesses-16-50-return`先端と一致することを確認した。fetch後の自部門先端も同じSHA。P319 parentはP318 `d225c947e006d4755bf4746dabd0c45d1dd80663`、subjectは`Record patrol 319 follow-up cutoffs`、author/committerは`LPアトリエハマ <lpatorieham@gmail.com>`。P319時点の`codex/returns/businesses-16-50.md` blobは`691404f3ebd577abce9bbaabac6bdbe470237585`。作業開始時のidentityは指定値と一致した。
+
+開始時`git ls-remote`で自部門・関係refを実測してから明示refspecでfetchした。後着cutoffの有無を作業中にも再測定し、先端は変わらなかった。以下のGit時刻はcommit日時であり、画面完了時刻とは区別する。
+
+| ref / commit / commit日時 | parent | 実読path — blob | P317 cutoffとしての確認 |
+|---|---|---|---|
+| HQ P306 `6b963d870aa8608438ffa8f047888f81277d1c18`（15:18:29 JST） | P305 `b0053527303b1645106036772d904ab038302c5e` | `codex/returns/hq.md` — `cfdd08e22c57de58f68511b63fcd76ef26186b53` | P317 commit（15:23:41 JST）より前。後続cutoffにも独立検証にも該当しない。 |
+| Build P299 `d0897b9db270b31046c257a26fb842424ad5393f`（15:21:20 JST） | P298 `f699d12e93134bd0ca4cfbbc4c9b7f0f0f07766a` | `codex/returns/build-out/patrol-299.md` — `4c5ead657bba8961e9e9b52065f171aa3788b610`; `codex/returns/build-out/FINAL-v2.md` — `f7eaff794f4e933fa68ecdd4ab142f058ea3bff9` | P317より前。patrol本文・FINAL-v2にP317の完全SHAなし。Build後続収載は未確認。 |
+| 事業1–15 P322 `1cd93212602138d88d45b24a0a5ebb093150d3d9`（15:45:13 JST） | P321 `b5e0513181adce15999fc69e356457a8df234336` | `codex/returns/businesses-1-15.md` — `edc24c0f6fcfb6ecf2ff931ad9bc7c5179dc6d9b` | 全文にP317の過去記録は残るが、P322 commit差分にP317の新規追記はない。P321の既存収載とP322差分を分ける。 |
+| B51代替P356 `1682d8d0a8d93b12c77895211a4ba6527bc05145`（15:29:32 JST） | P355 `02fd5ac5593b8c60e2cf833d96ad64456ff97c71` | `codex/returns/businesses-51-100-alt.md` — `984fae339dcb86858b81f902665cd5d83872052a` | P317の完全SHA参照なし。代替laneはB51通常laneを証明しない。 |
+| Commercial P318 `ae277589323b8cc81f59850eb7bffb678a97f929`（15:17:48 JST） | P317 `ee983e656783120c883bef61a0c52f6196438893` | `codex/returns/commercial-execution.md` — `6099b50997b4e8c124fba0246bdee311fb56eedf` | commit時刻がP317より前。P317後続cutoffではない。 |
+| CORE P330 `36f328c62e1696bfb9674b47a5889874cb0c762a`（15:43:04 JST） | P329 `d9490cf37bf31ee66d973682233c2e3d054d7c48` | `codex/returns/core.md` — `a22b37e5b9a0e239a99db1b706b5c323384c132f` | P317完全SHAは全文にない。P330差分でもP317/P312の新情報は確認できず、P312の先行`未確認`記録を更新しない。 |
+| Clarify固定ref `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | 先端不変 | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | Clarify #4の訂正commitとprivate refs全件inventoryは未取得のまま。 |
+
+P317の完全tuple（SHA `c2e7305de15a9f15ee78ad0057b5eb6d82e525a6`、parent P316 `59c4c78e92eadc30b0c99f9d3c1010394c62b55f`、path `codex/returns/businesses-16-50.md`、blob `e5998da91830fd7060c28f23cf236cd85fbd7001`）を過去の後続文書として確認できるのは事業1–15 P321で、P322の新規差分による再収載ではない。P317後に作成されたHQ・Build cutoffは今回のls-remote範囲に到着しておらず、後続HQ/Build収載とHQ独立検証は未確認のまま。CORE P330もP317の収載・HQ検証を示すものではない。文書参照は業務原票、owner/claim、receipt/QA、独立受入の証拠へ読み替えない。
+
+### 未取得・未解決事項
+
+- 特別5件を含む35事業の現行業務原票・確認日・named owner/claim・receipt/QAとrow/key照合。P289「6社対応」の原典一覧・完全収載。
+- B51通常laneの正規ref・本文・完了証跡。代替laneを通常laneの証拠にしない。
+- 既存7 jobの正規ID・履歴・receipt・設定監査・宛先照合・独立重複確認・7日安定記録。Windows原票11群/private manifest/receiptと群別照合、CMD1020 attestation・issuer ACK・execution・receiver側証跡。CMD1020 `BLOCKED`維持。
+- Commercial trackerの正規所在・custodian/claim・公式照合日を示す一次原票。
+- P210/P215/CAPEX-015、誤ラベル・parent/blob等の参照差の作成元訂正原典。P210 cutoff表不一致は未解決。
+- Clarify #4の訂正commit、private refs全件inventory、P266/P267の権威時点。Clarify #4は未解決。
+- CORE P312の`未確認`状態を更新する権威記録。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得・未着を推測で補っていない。
+
+**やりのこしたことは？（巡回320）** P317の後続HQ/Build cutoff収載とHQ独立検証。35事業の現行原票・owner/claim・receipt/QA、P289原典一覧、B51通常lane、7 job、Windows原票11群・CMD1020、Commercial trackerの証跡取得。P210/P215/CAPEX-015・参照差の訂正原典、Clarify #4訂正commit/private refs/P266/P267権威時点、CORE P312の未確認状態を更新する権威記録。
