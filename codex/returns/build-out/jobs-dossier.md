@@ -2335,3 +2335,5 @@ commit直前の後着SHA-only：HQ `03a381106d2d475a0e0cce256ce1c130490ee3c1`、
 commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` はSHA-only、本文未読・未検証。
 
 巡回356 read-only確認：対象6レーンの本文に既存7 jobの履歴・配信receipt・設定監査・宛先側独立重複照合を完了できる新しい独立一次証跡は確認できず。job/設定変更なし、7日安定記録の加算なし。CMD1020 BLOCKED維持。詳細は `codex/returns/build.md` 巡回356節。
+
+巡回357 read-only確認：対象6レーンの本文に既存7 jobの履歴・配信receipt・設定監査・宛先側独立重複照合を完了できる新しい独立一次証跡は確認できず。job/設定変更なし、7日安定記録の加算なし。CMD1020 BLOCKED維持。詳細は `codex/returns/build.md` 巡回357節。

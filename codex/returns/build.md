@@ -608,3 +608,32 @@ commit前の `git ls-remote` で事業1–15が `924e49345ab4a7d95029d704492bbf8
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job・queue・runner・モデル・設定変更なし。
 
 **やりのこしたことは？（巡回356）** P210 cutoffと参照差の訂正原典・権威時点記録、Clarify #4訂正commit/private全ref inventory、部門別owner/claim・業務原票・receipt/QA、B51通常laneのref/本文、Windows原票11群・CMD1020証跡（BLOCKED維持）、既存7 jobの履歴・receipt・設定監査・独立重複照合・7日安定記録、商業tracker正規所在/custodian/公式照合日の取得と照合が残る。
+
+## 巡回357 — 巡回356本文と6レーンの照合
+
+### 前回Build完了と開始時先端
+
+巡回356完了本文を実読し、報告SHA `f34311194b12b74cf439b817b162760a257ab052` が開始時 `git ls-remote` の `refs/heads/codex/build-out` と一致することを確認した。Git実体はparent `f80cc46161abe85de2aaac1e86c9795d0b854e23`、subject `Aggregate patrol 356 lane returns`、path `codex/returns/build.md`、blob `273a2a44c030275af75373c61e823a279781456f`。author/committerはいずれも指定identity。巡回356本文では指定6レーンとP210・Clarify #4未解決、STOP/HOLD50維持を記録。セレブリックス関連語は本文になかった。
+
+### 指定6レーンの完了返却
+
+開始時に各返却refを `git ls-remote` で再測定し、指示SHAとの一致を確認してfetchした。各commitの本文差分・parent・変更path/blobをGit実体と照合した。UI完了時刻は本部指示の記録、Git時刻はcommit metadataであり、混同しない。
+
+| レーン / 指示cutoff | commit / parent / Git時刻(JST) | 実読path — blob | 実読結果と境界 |
+|---|---|---|---|
+| HQ巡回363 `88bd00339c721311f88685e260f74527752a18f8`（UI 03:18:31） | parent `ffe00ece6ec4d5018138ae8e749170f66b9a0656` / 03:18:15 | `codex/returns/hq.md` — `be3ba2dd35607b3e3bc4eb6f1ec9793a88126f4e` | 巡回362を検証した追記。362 commitの親/path/blobと過去ref snapshotの照合を記録。画面のWorked/応答表示はGitのみでは独立検証できない。P210・Clarify #4未解決。 |
+| 事業1–15巡回374 `38abe343fccf3a0b0d7a4b64f401014af93dd18c`（UI 03:22:36） | parent `924e49345ab4a7d95029d704492bbf8273b4c8ab` / 03:22:23 | `codex/returns/businesses-1-15.md` — `9834511ae097f59252b458001c3e365fb2899350` | P373後着cutoffの累積記録。B16 P373相当の完全tupleは差分で新たに再照合したものではないと区別。HQ362・B51代替418相当・商業364・CORE385の後着も別cutoffで記録。 |
+| 事業16–50巡回374相当 `cf30536bcd45cfb2d7f3022e64ea9a2a832364ab`（UI 03:16:13） | parent `a285943c338b502f53837cd840107e44ceac98f0` / 03:16:02 | `codex/returns/businesses-16-50.md` — `5b60f5a004bfb822e9b88d57be3685b74f0e9d24` | P373相当本文を検証する追記。巡回番号/subjectの差や時刻差は訂正原典なしとして保持。後着lane記録と累積snapshotを新しい独立検証や業務原票・receipt/QAとみなしていない。 |
+| 事業51–100代替巡回419相当 `732837c25c02831612112f25e153a2fe28ae5829`（UI 03:13:59） | parent `5b8d6858927ba3971ee37e384a72e97427f9cd88` / 03:13:47 | `codex/returns/businesses-51-100.md` — `45d9e3bffa2935472df947a32f13af490e06c43f` | P418相当の検証追記。代替系列であり通常laneの独立ref・本文・業務証跡には扱わない。未取得証跡は推測していない。 |
+| 商業巡回365 `6789c29723b72c8e0e5975f850261c1519da3baf`（UI 03:20:32） | parent `38ff0d57338a1de5a97599349e15ce581b6e6720` / 03:20:21 | `codex/returns/commercial-execution.md` — `fbdce85cd3cf1b71240c8473dfe34295d43eaa7d`; `codex/returns/commercial-owner-handoff.md` — `9fad7cb449e0e40a81c075994862d4e38515c613`; `divisions/commercial-execution.md` — `3c6144cff63b258ecc83f948c10513df5469ea1c` | P364完了記録と3文書tupleを確認する追記。公式trackerの正規所在・custodian・照合日は未取得。P210/Clarify #4を解く原典なし。 |
+| CORE巡回386 `60d8f011bed913ac9b49a878914d6dd960f8cdab`（UI 03:14:43） | parent `2a0d0faf42d4dee607b84ad18285d4f9bdc49a5d` / 03:14:31 | `codex/returns/core.md` — `c0e18f6a6c76024a52e287beee1394eb038a4d33` | P385完了本文を照合する追記。Windows原票11群の受領・群別照合とCMD1020 issuer/execution/receiver証跡は未確認。CMD1020 `BLOCKED` 維持。 |
+
+上記6 SHAは開始時の対応ref先端と一致。Git treeの各blobを確認し、差分本文を実読した。指定された完了時刻・Worked値はUI報告値として記録し、Git objectから独立検証した事実とはしていない。B51は代替返却として扱い、通常laneへ読み替えていない。
+
+### 読了後の再測定と継続事項
+
+六レーンの読了後に再度 `git ls-remote` で確認したところ、Build `f34311194b12b74cf439b817b162760a257ab052`、HQ `88bd00339c721311f88685e260f74527752a18f8`、B1 `38abe343fccf3a0b0d7a4b64f401014af93dd18c`、B16 `cf30536bcd45cfb2d7f3022e64ea9a2a832364ab`、B51代替 `732837c25c02831612112f25e153a2fe28ae5829`、商業 `6789c29723b72c8e0e5975f850261c1519da3baf`、CORE `60d8f011bed913ac9b49a878914d6dd960f8cdab`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。読了後の新たな前進は観測されなかった。SHA-onlyの新refはなく、未読内容を推測していない。
+
+P210 cutoff表不一致・Clarify項目4は未解決。訂正原典・権威時点記録、private ref inventory、部門別owner/claim・業務原票・receipt/QA、B51通常lane、Windows原票11群/CMD1020証跡（CMD1020 BLOCKED）、既存7 jobの履歴・配信receipt・監査・独立照合・7日安定記録、商業tracker正規所在/custodian/公式照合日は未取得または未確認。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。job・queue・runner・モデル・設定変更なし。
+
+**やりのこしたことは？（巡回357）** P210 cutoffと参照差の訂正原典・権威時点記録、Clarify #4訂正commit/private全ref inventory、各部門のowner/claim・原票・receipt/QA、B51通常laneのref/本文、Windows原票11群とCMD1020証跡、既存7 jobの履歴・receipt・監査・独立重複照合・7日安定記録、商業tracker正規所在/custodian/公式照合日の取得と照合。

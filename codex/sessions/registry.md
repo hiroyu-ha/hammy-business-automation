@@ -4006,3 +4006,5 @@ commit直前の後着SHA-only：HQ `03a381106d2d475a0e0cce256ce1c130490ee3c1`、
 commit前再測定で事業1–15が `924e49345ab4a7d95029d704492bbf8273b4c8ab` へ前進。SHAのみ、本文未読・未検証、次回cutoff。
 
 巡回356：巡回355報告SHA `f80cc46161abe85de2aaac1e86c9795d0b854e23` は開始時Build先端と一致。HQ362、B1 P373、B16 P373相当、B51代替418相当、商業364、CORE385を本文・parent/path/blob照合（詳細は `codex/returns/build.md` 巡回356節）。読了後追加前進なし。P210/Clarify #4未解決、STOP/HOLD50維持。
+
+巡回357：巡回356報告SHA `f34311194b12b74cf439b817b162760a257ab052` は開始時Build先端と一致。HQ363、B1 P374、B16 P374相当、B51代替419相当、商業365、CORE386を本文・parent/path/blob照合（詳細は `codex/returns/build.md` 巡回357節）。読了後の前進なし。P210/Clarify #4未解決、STOP/HOLD50維持。
