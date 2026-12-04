@@ -12043,3 +12043,27 @@ STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。
 STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。job・queue・runner・モデル・設定変更なし。
 
 **やりのこしたことは？（巡回359）** P210訂正原典、Clarify #4訂正commit/private ref一覧、P266/P267権威時点記録、参照差の訂正証跡、部門別owner/claim・原票・receipt/QA、B51通常lane証跡、商業tracker一次資料、Windows原票11群/CMD1020、既存7 jobの監査・receipt・独立照合・7日安定記録の取得・照合。SHA-onlyとして記録した各レーンの内容検証も残る。
+
+## 巡回360 — 巡回359完了SHAの訂正照合
+
+### 開始時の先端とSHAの対応
+
+開始時 `git ls-remote` の `refs/heads/codex/hq-return` は `03a381106d2d475a0e0cce256ce1c130490ee3c1` だった。今回の指示に「巡回359報告SHA」として記載された `2aeda19db591077fe1612667a6665f479d092297` とは一致しない。
+
+Git実体を調べたところ、`2aeda19db591077fe1612667a6665f479d092297` は巡回358のcommitで、parent `f9e5e98d149135ce3e0a94aec45ca21e630eed96`、Git時刻 `2026-12-05T02:15:42+09:00`、subject `Record HQ patrol 358 verification`、`codex/returns/hq.md` blob `7cd6f193805fe1ae04e985c468f705f86abe7526` だった。
+
+巡回359の実際の完了commitは `03a381106d2d475a0e0cce256ce1c130490ee3c1`。これは358 commit `2aeda19db591077fe1612667a6665f479d092297` の子で、Git時刻 `2026-12-05T02:27:39+09:00`、subject `Record HQ patrol 359 verification`、`codex/returns/hq.md` blob `38d1c248d285aa7ea21fe279c8a8c59213e0581f`。開始時のリモート先端とこの359 commitは一致した。よって、指示中のSHAは358の報告SHAであり、359の新先端SHAは `03a381106d2d475a0e0cce256ce1c130490ee3c1` と区別して記録する。
+
+### 巡回359完了本文と参照実体
+
+実際の359 commitに含まれる完了本文を実読した。本文は、巡回358報告SHA `2aeda19db591077fe1612667a6665f479d092297` が359開始時の先端と一致したと記録し、359の新先端 `03a381106d2d475a0e0cce256ce1c130490ee3c1` を報告している。358 commitのparentとpath/blob、357 commit `f9e5e98d149135ce3e0a94aec45ca21e630eed96` のparent `c1e7dde2e1c452f50326aff34b63599e1d1a254b` と `codex/returns/hq.md` blob `6eb2acd98658409e883f86d5144ee6a90559b79a` も記載どおりだった。参照された356 commit `c1e7dde2e1c452f50326aff34b63599e1d1a254b` のparent `5f4a8a1cc388aab2ff069d66c7b2534bf209d3a5` とHQ blob `0f6de8a889d5bdf7ec5371901bc9e13347ee4eee` もGit実体と一致した。
+
+359本文に記録された他レーン先端は、359時点のSHA-only参照として保持する。今回の開始時に測定した先端はBuild `46418f3c44b81d6fa1941c8dd254be21dca2b209`、事業1–15 `c208aa3224188f42602497309e1fc6efc5080536`、事業16–50 `6f3fb36ed3f53780a7efaeca70e364c4de53a248`、事業51–100 `afe6924b16e616d79343decb8a9bd396511109d9`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、商業 `90d9795efbe657cd41ce48676af1ef476042ae5b`、CORE `40ef11d75b7af283a7c42873cb1aed7d3be29005`。これらは今回開始時に観測したSHAで、各最新本文・parent・path/blobの検証はしていない。
+
+### 未解決事項と境界
+
+359報告SHAの表記は、指示文が358のSHAを359の報告SHAとして呼んでいたため訂正して記録した。巡回359の完了先端自体は開始時 `ls-remote` と一致し、commit・parent・path/blobも一致した。P210 cutoff表不一致とClarify項目4は未解決のまま。P210訂正原典、Clarify #4訂正commit/private ref全件一覧、P266/P267権威時点、参照差の訂正証跡、部門別owner/claim・業務原票・receipt/QA、B51通常lane、商業tracker一次資料、Windows原票11群/CMD1020、既存7 jobの履歴・receipt・監査・宛先側照合・7日安定記録は未取得または未確認。未取得は推測で補っていない。
+
+STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。job・queue・runner・モデル・設定変更なし。
+
+**やりのこしたことは？（巡回360）** P210訂正原典、Clarify #4訂正commit/private ref一覧、P266/P267権威記録、参照差の訂正証跡、部門別owner/claim・原票・receipt/QA、B51通常lane証跡、商業tracker一次資料、Windows原票11群/CMD1020、既存7 jobの監査・receipt・独立照合・7日安定記録の取得・照合が残る。今回SHAのみ測定した他レーンの最新本文検証も未実施。
