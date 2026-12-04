@@ -5692,3 +5692,13 @@ B51代替P330相当（`2c13ee8139c3e9c7ff14cd923d3df433ac3ebcdf`、`codex/return
 さらに後着HQ P292とCORE P312も別cutoffで実読。HQの文書照合は後着cutoffの原票・受入証跡を独立に検証したものではなく、COREはWindows受領0/11（本文上）・CMD1020 `BLOCKED`を継続。新しい業務原票・受入証跡は確認できない。詳細は[巡回285](patrol-285.md)。
 最終再測定後着のB16 P304 `16ae8197b31196bfa1182e5f736b3fc9df0519e3`（parent P303 `5f0561d55c5298602fc4facffb930be84791fc64`、`businesses-16-50.md` blob `1d63488b334a6c7805925bb76508196c1f70e510`）を実読し、P303の完了SHA・親・本文blobを完了本文で照合した。開始時に残したP303完了未確定はこの後着証跡で解消。ただし業務原票・owner/claim・receipt/QAの独立確認ではない。詳細は[巡回285](patrol-285.md)。
 さらに後着の事業1–15 P306 `2419b0e8ad83ded4539ca83445e0dbf4c6b4a93d`（parent P305、`businesses-1-15.md` blob `1a5a1e0d731d5e5b414194d43d0750f5661cc582`）を実読し、B16 P304に基づくP303完了照合と、B51通常名ファイルが存在するものの最新見出しP177にとどまることを別々に記録した。現行B51通常lane・業務原票は未確認。詳細は[巡回285](patrol-285.md)。
+
+## 巡回286 — 部門cutoff集約
+
+巡回285完了SHA `626e6c21ed061ae1065a7297fbf68501ab8645ac` と開始時build-out先端が一致し、P284完了SHA `bcb798d8004b0469411c62d52287f8acb44ef0a4` はP285のparentであることを照合。HQ P293 `280e381fec8acdfa94908929b05e16034a9ba973`、B1 P306 `2419b0e8ad83ded4539ca83445e0dbf4c6b4a93d`、B16 P305 `cf5e3b2be9d0d0451499c7dc2996ddd6c09b857a`、B51代替P339 `801f7e6d9329aed81fbd61500f6613f91bec9a75`、商業P305 `377240a6e19723810556e1713c298f9eb1782e7c`、CORE P313 `3cae6f0b3d1724f52fbf25cb5cdc97ce6609c413`をref先端・commit/parent/path/blobと本文で照合し、各cutoffを別記した。商業P306は開始時点で実行中・未着の指示に対し、ls-remote先端にP306本文はなく、P305を最新確認済みとして扱う。詳細・blob一覧・7c5bc367出所訂正は `patrol-286.md`。
+
+巡回285本文の7c5bc367不記載という本部確認は実ファイルに反する。P285本文とP283記録には同SHAをfeat/checklist tipとして記載。feat先端との一致を確認し、build-out先端とは区別した。P210・参照差の訂正原典、Clarify項目4/private全ref、owner/claim・業務原票、通常B51、Windows 11群/CMD1020、7ジョブ証跡・7日安定、商業tracker情報は未取得・未解消を維持。判定変更0、PASS格上げ0、STOP/HOLD50維持。
+
+巡回286開始後に前進したB1 P307 `e06e78416360a4ad91e554a5d4f32ca5975e1337`（parent P306 `2419b0e8ad83ded4539ca83445e0dbf4c6b4a93d`、`businesses-1-15.md` blob `be30cfc2fa8c295df74f591c582a4c329a431778`）とB51代替P340 `cb8c4cbccaaefaff6e7b057a4d510d24e1855f27`（parent P339 `801f7e6d9329aed81fbd61500f6613f91bec9a75`、`businesses-51-100-patrol340.md` blob `98c6814fe8d62ec8a67cca7843fa7da8cdccc89a`）を、後着cutoffとして本文実読した。B1 P307は指示に記されたP305 SHAが解決不能で、正しいP305 commitは`21331ab8146f316188b5ac40fd3a3f567f63fc2b`と記録。P305 parent誤記の作成元訂正原典は未取得。いずれも文書cutoffのみで業務原票の確認ではない。詳細は `patrol-286.md`。
+
+さらに作業中後着のCORE P314 `8d9f3d45ce5083f8be44aa95a429a6bc15910d85`（parent P313、`core.md` blob `63b35e608a3fe4de26f7b7b355a8cdd230cd43d7`）とB51代替P341 `e7496a3cc7e9ac05442f36db820cee939d092641`（parent P340、`businesses-51-100-patrol341.md` blob `8811b5243e9df42f8648210d6efb3482536ce98e`）を別cutoffとして実読。P314もWindows/CMD1020の新証跡を含まず、CMD1020 `BLOCKED`維持。P341はP340の参照を記録する代替lane要旨。詳細 `patrol-286.md`。

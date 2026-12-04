@@ -3631,3 +3631,11 @@ Build P280完了SHA/本文blob一致を確認後、HQ P287を別cutoffで実読�
 さらに後着HQ P292 `24b4a9c13af5c863ca13652f15372e067eed110a`（parent P291、`hq.md` blob `5e110c5bcb284d2f22535034635e42c47b170cf1`）とCORE P312 `30197ad3ac17888cdfbf3f4dce816d6c7799c6e2`（parent P311、`core.md` blob `a88d2935578157bac94275460c06f8a59053ba98`）を別cutoffでfetch・実読。HQは旧cutoffの文書参照範囲、COREはWindows 0/11（返却上）・CMD1020 BLOCKEDの継続で、新しい原票・受入証跡はなし。詳細[巡回285](../returns/build-out/patrol-285.md)。
 最終後着：事業16–50 P304 `16ae8197b31196bfa1182e5f736b3fc9df0519e3`（parent P303 `5f0561d55c5298602fc4facffb930be84791fc64`、`businesses-16-50.md` blob `1d63488b334a6c7805925bb76508196c1f70e510`）を実読し、P304完了本文によりP303の完了参照を照合。先の「ref本文あり・完了未確定」はこの後着本文で解消した。業務原票・owner/claim・receipt/QAの独立確認ではない。詳細[巡回285](../returns/build-out/patrol-285.md)。
 さらに後着：事業1–15 P306 `2419b0e8ad83ded4539ca83445e0dbf4c6b4a93d`（parent P305、`businesses-1-15.md` blob `1a5a1e0d731d5e5b414194d43d0750f5661cc582`）を実読。B16 P304に基づくP303完了照合と、B51通常名pathの存在・最新見出しP177を確認したが、現行通常lane・原票は未確認。詳細[巡回285](../returns/build-out/patrol-285.md)。
+
+## 巡回286（2026-12-04）
+
+巡回285完了SHA `626e6c21ed061ae1065a7297fbf68501ab8645ac` と開始時Build先端の一致を確認し、P284 SHA `bcb798d8004b0469411c62d52287f8acb44ef0a4` がparentであることを照合。最新の読了cutoffはHQ P293、B1 P306、B16 P305、B51代替P339、商業P305、CORE P313。商業P306は開始時未着、B51通常laneは未取得。7c5bc367はP285本文にもfeat参照としてあり、feat tipとの一致を確認、Build tipとは別ref。P210/既知参照差の訂正原典、Clarify #4/private inventory、業務原票等は未取得。判定変更・PASS格上げなし、STOP/HOLD50維持。詳細 `../returns/build-out/patrol-286.md`。
+
+巡回286作業中の後着ref：B1 P307 `e06e78416360a4ad91e554a5d4f32ca5975e1337`（blob `be30cfc2fa8c295df74f591c582a4c329a431778`）およびB51代替P340 `cb8c4cbccaaefaff6e7b057a4d510d24e1855f27`（blob `98c6814fe8d62ec8a67cca7843fa7da8cdccc89a`）を別cutoffで実読。P307記載のP305 SHA誤記は実treeで正しいSHAを確認、指示元訂正原典は未取得。詳細 `../returns/build-out/patrol-286.md`。
+
+巡回286中の追加後着cutoff：CORE P314 `8d9f3d45ce5083f8be44aa95a429a6bc15910d85`（blob `63b35e608a3fe4de26f7b7b355a8cdd230cd43d7`）、B51代替P341 `e7496a3cc7e9ac05442f36db820cee939d092641`（blob `8811b5243e9df42f8648210d6efb3482536ce98e`）。文書参照照合であり、業務原票・受入証跡ではない。詳細 `../returns/build-out/patrol-286.md`。
