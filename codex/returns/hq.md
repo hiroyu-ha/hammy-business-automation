@@ -10319,6 +10319,45 @@ Build P311の本文にはB16 P329とB51代替P370までのcutoffがあり、B16 
 
 再測定でBuildがP311からP312へ前進していたため、P312も別cutoffとしてfetch・実読した。Build P312 `1eb6c0a7cd280d4cd9e5ae8672a6b82c3543842e` / parent P311 `55678bc53953f4b0415abeeed3c03f4ba350a066`。`codex/returns/build-out/patrol-312.md` blob `542d9926fd98142fd80186e24d9a9b1d02ce05e4`、`codex/returns/build-out/FINAL-v2.md` blob `14d301a67856a3f23e69fe16b4e4d21c5975df7e`。P312の表はB16 P329・B51代替P370を開始cutoffとしており、作業中後着節でB51代替P371を記録している。B16 P330の収載は本文で確認できない。したがってB16 P330は部門refで確認した独立cutoff、B51代替P371は代替文書の後着cutoffとして区別し、通常レーンの本文や業務原票の確認とはしない。
 
+## 巡回319 — 前回先端照合と最新公開cutoffの独立確認（2026-12-04）
+
+### 巡回318完了報告と開始時HQ先端
+
+前回巡回318の報告SHA `397ffaa6947b931d9a0390e329bcb96d26f23215` は、開始時 `git ls-remote` の `refs/heads/codex/hq-return` と一致した。commitはP317 `d0d054991547a91e11fb8a1d54012b837deb5ef5` の子で、`codex/returns/hq.md` blobは `3fcd3d5eda15be76347575130bc9c9b0f02c8c25`。commit subjectは巡回318検証を示すが、文書本文では巡回317節の後着として記録され、独立した巡回318見出しは確認できない。先端SHAの一致と記録の章立ては分けて扱う。
+
+### 開始時に実測した各レーンcutoff
+
+開始時に各refを `git ls-remote` で実測し、fetchした最新公開文書の本文、commit parent、変更path/blobを照合した。Git文書の参照は業務原票・owner/claim・受領・QAの独立確認とは区別する。
+
+| レーン / cutoff | commit / parent | 実読path — blob | 所見 |
+|---|---|---|---|
+| HQ P318報告先端 | `397ffaa6947b931d9a0390e329bcb96d26f23215` / P317 `d0d054991547a91e11fb8a1d54012b837deb5ef5` | `codex/returns/hq.md` — `3fcd3d5eda15be76347575130bc9c9b0f02c8c25` | 報告SHAと先端一致。文書の節見出しはP317の続きである点も確認。 |
+| Build P312 | `1eb6c0a7cd280d4cd9e5ae8672a6b82c3543842e` / P311 `55678bc53953f4b0415abeeed3c03f4ba350a066` | `codex/returns/build-out/patrol-312.md` — `542d9926fd98142fd80186e24d9a9b1d02ce05e4`; `FINAL-v2.md` — `14d301a67856a3f23e69fe16b4e4d21c5975df7e` | P312の開始cutoffはB16 P329、B51代替P370。後着欄でB51代替P371を記録。B16 P330のtupleはP312に未記載。 |
+| B1 P334 | `e32cff4ceac6e66d5bb1cf509fc4958b688cbe26` / P333 `c9ec51a6f95cddc5400359fcf2a8840b694121e7` | `codex/returns/businesses-1-15.md` — `dfdad30dbbda7540ef8a5962efed6950712d1a9b` | 本文・parent/blobを確認。P210、Clarify #4、owner/claim・原票・receipt/QAの未取得を継続記載。 |
+| B16 P331 | `0baea958f5446900d5d327e3f1c87a2a5705ae7b` / P330 `4da98888fc94c059b37f3c076e3b6954b2b20001` | `codex/returns/businesses-16-50.md` — `a21a6392e192a1b5f33d4c2b4483fe8cdfdfaa4d` | P331本文・parent/blobを確認。P330はP329の子、P331文書には後着HQ P318相当・CORE P343の参照照合が記される。P324/P325番号/SHA差の訂正原典は未取得。 |
+| B51代替P371 | `51f2bf9cc487e0e586439fd9ae73f07c8fe5353e` / P370 `7ad0f79277da1e1b3e51f8552613282387acb9e7` | `codex/returns/businesses-51-100-alt.md` — `b8afee73fc788d4bad1e1d78a0c38affb1783c83`; ordinary path `codex/returns/businesses-51-100.md` — `88e54edfef2845a68937cdfed037e07e70a2d5c9` | commit subjectと変更pathは代替laneを明示。通常pathのblobは不変で、通常laneの新規本文・証跡は未確認。 |
+| Commercial P327 | `b27f52d36822904e992dfbbb141affedef830ea9` / P326 `465f5c2b431c0ba969aadda62b5bdfb0ffbd4db3` | execution `0e4835ac736ade4dbf956fb51f0bd6d629030eb2`; handoff `973ecbf7a652cb02ffb58b8c5729cd82af9f29be`; division `98d414e10476ce0e24c39af5a66cd019ae2bee31` | 3文書のpath/blobを確認。商業tracker正規所在・custodian・公式照合日を示す一次資料は未取得。 |
+| CORE P343 | `7a10233451af4a7f5d581860feaab5808f8f989d` / P342 `e1ce2aa99fd89bc2706733635d424375c5e823cf` | `codex/returns/core.md` — `1e380fdc2e25ed7e4e14789f0ffeaf4697cb39d4` | 本文・parent/blobを確認。P330 tupleを記載。Windows原票11群/CMD1020の独立証跡は未取得、`BLOCKED`維持。 |
+| Clarify固定ref | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | ref/path/blobを照合。項目4訂正commitとprivate ref全件一覧を確認できず。 |
+
+P330の完全tupleはB16 P331本文、HQ P318相当の文書、CORE P343本文で参照され、Build P312の後着cutoff表では未確認。P329 tupleはBuild P312・HQ P317・CORE P342等の公開文書にあるが、B1 P334内の旧節記載をP334での新規検証・収載とみなさない。これらは文書cutoffの照合に限る。画面上完了時刻や業務結果をCommit時刻・文書参照から推定しない。
+
+### 作業中の後着cutoff — B51代替P372
+
+再測定で `codex/businesses-51-100-return` がP371から進んでいたため、別cutoffとしてfetch・実読した。P372相当 `053478307f3ca679773c79a7e041f29ccee27028` / parent P371 `51f2bf9cc487e0e586439fd9ae73f07c8fe5353e` / `codex/returns/businesses-51-100-alt.md` blob `48b07813fef27bf46f1a2858970c52717fcd8c06`。commit subjectと変更pathは代替レーンを示し、通常文書 `codex/returns/businesses-51-100.md` はblob `88e54edfef2845a68937cdfed037e07e70a2d5c9` のまま。P372本文も通常レーンref/P300本文未確認と記録している。従ってP372は代替後着cutoffであり、通常レーンの到着・独立検証とは扱わない。
+
+### 未解決・未取得
+
+P210 cutoff表不一致およびClarify項目4の矛盾は未解決。P210訂正原典、Clarify項目4の訂正commit/private ref全件一覧、P266/P267の権威時点記録、既知の参照差の作成元訂正証跡、各部門の現owner/claim・業務原票・receipt/QA、B51通常レーンの独立refと本文、商業tracker正本・custodian・公式照合日、Windows原票11群・CMD1020 issuer ACK/実行/receiver証跡、既存7 jobの履歴・receipt・監査・宛先側重複照合・7日安定記録は未取得または未確認。Build P281/HQ P289の権威時点差と後続cutoff収載確認も未解決。未取得は推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job/queue/runner/model/settings変更なし。
+
+**やりのこしたことは？（巡回319）** P210訂正原典、Clarify #4訂正commit/private ref一覧、P266/P267権威記録、既知参照差の訂正原典、各部門owner/claim・業務原票・receipt/QA、B51通常レーンのref/本文/証跡、商業tracker一次資料、Windows原票11群/CMD1020、既存7 jobの監査・receipt・独立重複照合・7日安定記録、Build P281/HQ P289の権威時点差と後続cutoff収載確認が残る。
+
+### さらに後着したCORE cutoff — P344
+
+再測定でCOREがP343から前進していたため、P344を別cutoffとしてfetch・実読した。CORE P344 `f39601dab4c27b8397dbbefcab316f31ec8c6c27` / parent P343 `7a10233451af4a7f5d581860feaab5808f8f989d` / `codex/returns/core.md` blob `1a598d7910a1cefbd173dfc5429214667fb3cdda`。P344本文はP343の完了先端と親子関係を記録し、Build P312、HQ P318相当、B1 P334、B16 P331、B51代替P371、Commercial P327等のcutoffを区別している。これは後着公開文書の参照照合であり、Windows原票/CMD1020、業務受領・QAの独立確認ではない。P210不一致とClarify項目4は未解決のまま。
+
 ### 作業中に実測した後着cutoff
 
 再度の `git ls-remote` とfetchでBuild、B1、COREが開始時から前進していたため、別cutoffとして照合した。Build P311本文は開始時のB1 P333・B16 P329・CORE P341等をcutoff表に記録し、B51代替P370の後着を別表で記録している。後着したB1 P334およびCORE P342はBuild P311本文のcutoffとしては確認できず、後続の別cutoffとして扱う。
