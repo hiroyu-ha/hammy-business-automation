@@ -11960,3 +11960,25 @@ Git上のcommit・parent・path/blobの照合は成立したが、公開返却�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job・queue・runner・モデル・設定の変更なし。
 
 **やりのこしたことは？（巡回356）** P210訂正原典、Clarify #4訂正commit/private ref一覧、P266/P267の権威記録、参照差の訂正証跡、部門別owner/claim・原票・receipt/QA、B51通常lane、商業tracker一次資料、Windows原票11群/CMD1020、既存7 jobの監査・receipt・独立照合・7日安定記録の取得と照合が残る。
+
+## 巡回357 — 巡回356完了本文の照合
+
+### 報告SHAと開始時先端
+
+巡回356完了本文を実読し、報告SHA `c1e7dde2e1c452f50326aff34b63599e1d1a254b` が巡回357開始時の `git ls-remote` による `refs/heads/codex/hq-return` と一致したことを確認した。対象commitはparent `5f4a8a1cc388aab2ff069d66c7b2534bf209d3a5`、Git時刻 `2026-12-05T01:54:19+09:00`、subject `Record HQ patrol 356 verification`。そのcommitの `codex/returns/hq.md` blobは `0f6de8a889d5bdf7ec5371901bc9e13347ee4eee`。開始HEADのauthor/committerは `LPアトリエハマ <lpatorieham@gmail.com>` で、設定identityと一致した。
+
+### 巡回356本文の参照確認
+
+356本文に記録された巡回355のcommit `5f4a8a1cc388aab2ff069d66c7b2534bf209d3a5` はparent `ad07bb99d2164ed4ddf21300f8eee0b5c087a8f2`、`codex/returns/hq.md` blob `369ed3b85d4012ea27f22354f6e4a3ea6b90c33a` と一致した。355本文で再照合された巡回354のHQ commit `ad07bb99d2164ed4ddf21300f8eee0b5c087a8f2` と、Build P346、B1 P364、B16 P364、B51代替P409相当、商業P355、CORE P376、Clarify固定refのcommit・parent・path/blob各値も、Git object/treeに照合した結果、記載どおりだった。商業のexecution・owner-handoff・divisionの3 blobも355/356記録の値と一致した。
+
+356本文の別cutoffであるB51代替P410 `e6166eb36cd27891120e32c3c273e4a5d0e2d870` はparent P409 `d138d1a899345cdb71acc7bc4e99bccfd228567d`、`codex/returns/businesses-51-100.md` blob `a33c1db39c18eb2affed2fe0103a0aabfb86aca8` と一致した。本文でもこの代替レーンの記録を通常laneの独立証跡と区別しており、その区別を維持する。
+
+巡回357開始時のref再測定ではHQ `c1e7dde2e1c452f50326aff34b63599e1d1a254b` が356報告と一致した。Build `890d90f0325bfeb90f87fdbabae914e981a87b8c`、B1 `ebd1172b3e69b1a40c99094983245f1f0ba7be84`、B16 `e1d9efba34d090d36690af3a266111f936007523`、B51 `1689c031229ef2eb42a463dbb25895270d0f92d8`、Commercial `e75412378133635eee0a203802cf1366e959b606`、CORE `ccfa27fcc02db4fff721683022b93c0a74656edd`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` を観測した。これは巡回357開始時のref snapshotであり、後続各commitの本文・parent・path/blobを本記録で検証したという意味ではない。また、これらを巡回356のcutoffへ遡及して含めない。
+
+### 未解決事項
+
+巡回356記録のGit参照照合は成立した。P210 cutoff表不一致とClarify項目4は未解決のまま。P210訂正原典、Clarify #4の訂正commit/private ref全件一覧、P266/P267の権威記録、既知参照差の訂正証跡、各部門のowner/claim・業務原票・receipt/QA、B51通常laneの独立証跡、商業tracker一次資料、Windows原票11群/CMD1020、既存7 jobの履歴・receipt・監査・宛先側独立重複照合・7日安定記録は未取得または未確認。資料の所在・持ち主は推測していない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job・queue・runner・モデル・設定の変更なし。
+
+**やりのこしたことは？（巡回357）** P210訂正原典、Clarify #4訂正commit/private ref一覧、P266/P267権威記録、参照差の訂正証跡、部門別owner/claim・原票・receipt/QA、B51通常lane、商業tracker一次資料、Windows原票11群/CMD1020、既存7 jobの監査・receipt・独立照合・7日安定記録の取得と照合が残る。
