@@ -4244,3 +4244,27 @@ CORE P347 `2af789d3c562afe24e97df3579d91045133927ab` / parent P346 `da32355d0aa9
 さらに後着Build P315 `380e779c69d0c485a070777ec2c043b45b346c1d` / parent P314 `db6aeb6fba62b069235626a562464f9ad5c8d112` / `patrol-315.md` blob `53b122e2350f1c484dfeec5b8dc3477f9d127f3b` と`FINAL-v2.md` blob `32b21ceb91ac80121ed27f022bbd5154c6bc4743`を実読した。P315開始cutoffはCommercial P329で、P330の収載は確認できない。後着HQ P321・B1 P335・CORE P347は別cutoff。P327の累積参照を新規確認に読み替えない。公式最新照合日は未取得。P210/Clarify #4未解決、業務原票と現owner/claim・receipt/QAは未取得。
 
 巡回330記録後の最終ls-remoteはBuild P315 `380e779c69d0c485a070777ec2c043b45b346c1d`、HQ P321 `e138d2eebe39c9a948fb961e21d259a50e8eff29`、B1 P335 `e6471a95da33b5ca69ac892c33d4d4ae6de7a7db`、B16 P333 `52b724fe3dde11dcadf3380c8a8146d4051ece81`、B51代替P376 `900ec42771e8bc7d1850ccaf61612af90f997c47`、CORE P347 `2af789d3c562afe24e97df3579d91045133927ab`、商業P329 `293298f25facceadf45c2d205a0622ba6129d166`。これは測定時点のref値であり、各lane完了表示や業務受領ではない。商業P330は未到着・未確認、公式最新照合日は未取得。
+
+## 巡回331 — cutoff更新と未取得owner証跡
+
+巡回330報告SHA `fd90a02480576ea68afc33536c45bb9f44f9eeba` は開始時の `codex/commercial-return` ls-remote先端と一致。開始時のHQ P322 (`a5d2c79266ad8714dc91530b16440e834b2ae9eb`, `codex/returns/hq.md` blob `a79170bb89409eeb1e0d64f19308a957a4b81864`) とBuild P316 (`8ff26933518a63c41d68ccebf47c95b7b6be44d0`, `patrol-316.md` blob `10e3e96d3923d7dd82f97b1aa63368ebdf5020be`) の本文に、商業P330 `fd90a02480576ea68afc33536c45bb9f44f9eeba` / parent P329 `293298f25facceadf45c2d205a0622ba6129d166` および3文書blob (`a995a008ff350442f6fef58a4aa1672a700bfb2c`, `0769e27192fefc8076e51eb151fb21b669799c7f`, `3cc8685d9a862f6ff15a7ac40e3da583d0768dc0`) の参照があることを実読した。これは公開文書cutoffの一致であり、owner/custodian・業務実受領・tracker原票の確認ではない。
+
+作業中に後着したB51代替P378 `aeb4923a1f3b0dc578ec5aa8a14a307e6e2984ee` / parent P377 `8905178a3979a0b3a8a12f21c7837a8c1cea1002` / `codex/returns/businesses-51-100-alt.md` blob `75624b20b08b305ea99d3911fa26d2a241afd7b4` を別cutoffで実読した。P378は代替pathのみ更新。通常path `codex/returns/businesses-51-100.md` blob `88e54edfef2845a68937cdfed037e07e70a2d5c9` は不変で、通常laneのowner/claimやreceipt/QAを示さない。
+
+**公式最新照合日は未取得のまま。** 正規tracker/custodian/ACL、担当assignment/claim、公式date field/latest auditと本部照合は未完了。P210 cutoff不一致・Clarify #4は未解決。役割名・公開cutoff参照を実担当者・権威原票へ読み替えない。
+
+STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回331）** tracker/custodian/ACL・assignment/claim・公式日付field/latest auditの一次証跡と本部照合、P210/Clarify #4等の権威訂正原典、B51通常laneの業務証跡、Windows原票11群/CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡。
+
+### 巡回331作業中後着HQ P323 / CORE P349
+
+後着HQ P323 `e5af054e95baa5aa82750ba444c1c1d2073e63d1` / parent P322 `a5d2c79266ad8714dc91530b16440e834b2ae9eb` / `codex/returns/hq.md` blob `0df3904a5edffbb3b06270b32f1a8199da062552` を実読し、HQ P323のcutoff表にも商業P330と3文書blobがあることを確認した。別cutoffとしてCORE P349 `75ea2432b36bd3012b2ab4095da18862aebebb96` / parent P348 `f011fed7dcc6ca16ba5d210d141debc354eba3f3` / `codex/returns/core.md` blob `d82db047d0450791760fa25a721493cee86b267d` も実読。CORE P349は実原票/private receiptの受領証拠を追加せず、CMD1020 `BLOCKED`を維持。公開文書のtupleはcustodianや業務ownerの証明ではない。
+
+**公式最新照合日は未取得のまま。** 正規tracker、custodian/ACL、assignment/claim、公式date field/latest audit原票と本部照合は未完了。P210とClarify #4は未解決。STOP・HOLD50維持、対外送信・判定変更なし。
+
+### さらに後着したB16 P335
+
+B16 P335 `6dec877f13c98642f1d705c40a870e0ca51e957d` / parent P334 `3eb19d1ffe106cf77ff7db00ea5932c4948aae8a` / `codex/returns/businesses-16-50.md` blob `40d381b9e27d15c022a3106f6abe66556fd62787` を後着cutoffとして実読した。本文はP334のcutoff収載をBuild P316・HQ P322で確認する記録を含む。これは公開文書の過去cutoff参照であり、P335によるP330業務受入やtracker/owner証明ではない。HQ P323/CORE P349も別の後着文書として保持する。
+
+**公式最新照合日は未取得のまま。** tracker/custodian/ACL・assignment/claim・公式date field/latest audit原票と本部照合は未完了。P210不一致とClarify #4は未解決。
