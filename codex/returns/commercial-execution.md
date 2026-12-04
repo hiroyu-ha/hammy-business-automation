@@ -6728,3 +6728,18 @@ push前の再測定でさらにB1・B16・B51代替・COREが前進していた�
 正規tracker/custodian/ACL、assignment/claim、公式照合日field、最新audit原票と本部照合は未取得。**公式最新照合日は未取得のまま。**P210 cutoff表不一致とClarify項目4は未解決。P210等の権威原典・訂正根拠、B51通常laneの現行業務原票・担当・receipt/QA、Windows原票11群・CMD1020証跡、既存jobの監査・receipt・宛先照合・7日安定記録も未取得。CMD1020 `BLOCKED`を維持。P314文書参照は業務実施・受領・QAの証拠として扱わない。照会文・対外送信なし。STOP・HOLD50維持、判定変更・PASS格上げなし。job/queue/runner・モデル・設定変更なし。
 
 **やりのこしたことは？（巡回320）** 正規tracker・custodian/ACL・assignment/claim・公式date field/latest audit原票の取得と本部照合（公式最新照合日は未取得）。P210 cutoff不一致およびClarify #4の権威原典・訂正記録。B51通常laneの現行業務原票・担当・receipt/QA。Windows原票11群・CMD1020証跡。既存jobの監査・receipt・宛先照合・7日安定記録。
+
+### 巡回320の後着cutoff収載確認
+
+開始後に進んだrefを、巡回320開始cutoffと混ぜずにfetchし、本文・tree・blobを再照合した。対象はP320 commit `4fe8608d94cf13ce899ad9d3d98a868dc884e191`、parent P319 `d11a6563ecc8178913bc504e3aba568417440bec`、3文書blob execution `fcb3d2a855a17278dabc7de9d368b523a91ba5b8` / handoff `5f2576fe2a5dc19f55944766aacc796ce868d90f` / division `4ceeaaa0eb3c24d0170ae1e0df4557963dcae786`。
+
+| lane / 後着cutoff | commit / parent | 実読path — blob | P320 tuple |
+|---|---|---|---|
+| HQ P308 | `bea1bdd6da64bf91dafbc8810e5754b7ac09cf46` / P307 `b1e395a208ed860a4d4ed1f4d09270888cb2557b` | `codex/returns/hq.md` — `9e87c40ff08adc028eca86497ef7baa9301cc82d` | P320 commit・parent・3文書blobを記載し、実treeと一致。|
+| Build P301 | `55c04a4a7676d8dfc70257c81e1a05b2b625f629` / P300 `5d855cd4266ec801d3977bd005a90d9cb7a2a4d8` | `codex/returns/build-out/patrol-301.md` — `5c7c2bd4a73f356a8e771d65d6d3f3f2022cec8f`; `FINAL-v2.md` — `8e2cbea1992c0d4cab3fe3421913651183b15dac`; registry — `a7032cb4bb83b96dae373007da250538d0e8d1c8` | P301本文/FINAL-v2 cutoffでP320 tupleは確認できず。P300の履歴をP301へ遡及しない。|
+| B1 P324 | `8658cd26a8ed31399608bcf5841a72b28e4222d1` / P323 `4710d243747255eeb26a0c18d0c52f9a9c521adc` | `codex/returns/businesses-1-15.md` — `bea4707fcbfe07a28ad22924d473973fa740b272` | P320三文書tupleは確認できず。|
+| B16 P321 | `45fe394935f6b42ccf1d94fa50dac09b2b746f5a` / P320 `b05a48eaf6d5b8354570a593bb326834254ad2de` | `codex/returns/businesses-16-50.md` — `ea7254ebb14e7c1c4755a6a951e5aa240538974d` | P320 commit・parent・execution/handoff/division blobの完全tupleを記載。|
+| B51代替 P359 | `f5695108c28fff1bd8ef323bfd780de4be0b8ee4` / P358 `75e20efc5aa7ee54b8021940b062564cccefb895` | `codex/returns/businesses-51-100-alt.md` — `6a21529f8adc12d28b56592718c5c5369289542d`; 通常path — `88e54edfef2845a68937cdfed037e07e70a2d5c9` | P320三文書tupleなし。代替pathであり通常laneの証拠ではない。|
+| CORE P332 | `6263df46edd0237ed6d0eddc47706fcff0e6976a` / P331 `c6ce95316ca41c0f62d67d8612eae62ff02d285c` | `codex/returns/core.md` — `c406c4e324d95a079beb8f3fc389510eff7bdcb3` | P320三文書tupleなし。P332の受領内訳記録も権威原票ではない。|
+
+後着cutoffでの完全なP320 tupleはHQ P308とB16 P321で確認。Build P301、B1 P324、B51代替P359、CORE P332では確認できない。これらは公開Git文書上の参照確認に限り、独立した受領、実行、QA、画面完了証跡を意味しない。P210・Clarify #4および公式最新照合日の未取得状態は変わらない。

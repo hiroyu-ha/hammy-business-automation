@@ -4002,3 +4002,8 @@ tracker/custodian/ACL、assignment/claim、公式照合日field/latest audit原�
 巡回320 cutoff受入の詳細（HQ P307、Build P300、B1 P323、B16 P320、B51代替P357、CORE P331、および後着B51 P358/CORE P332のpath/blobとP314 tupleの範囲）は `commercial-execution.md` の巡回320節に記録した。Build累積registryの過去tupleはBuild P300本文cutoffの確認と混同しない。B51代替laneは通常laneを裏づけない。照会文は送信していない。STOP・HOLD50維持、対外送信・判定変更なし。
 
 **やりのこしたことは？（巡回320）** 上表の原票取得と本部照合。公式最新照合日は未取得。P210/Clarify #4、B51通常lane、Windows原票11群/CMD1020、既存job監査・receipt・宛先・7日安定証跡は未解決。
+
+
+### 巡回320 tupleの後着cutoff（別記）
+
+P320（`4fe8608d94cf13ce899ad9d3d98a868dc884e191`）のexecution/handoff/division blob tupleは、後着HQ P308とB16 P321に記載され、Git実treeと一致した。Build P301、B1 P324、B51代替P359、CORE P332の各本文cutoffでは完全tupleを確認できない。ref・parent・path・blobと個別の判定は `commercial-execution.md` の巡回320後着cutoff表に記録した。Build P300の累積registry記録や他cutoffを今回の未収載laneへ流用しない。文書参照は業務受領・QA証拠ではない。

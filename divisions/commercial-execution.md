@@ -3240,3 +3240,9 @@ P316完了SHA `72c033c9d853e8e44c434320533aae4daeaa82b1` は開始時`ls-remote`
 正規tracker・custodian/ACL・assignment/claim・公式date field/latest audit原票と本部照合は未取得。**公式最新照合日は未取得のまま。**P210 cutoff表不一致・Clarify項目4は未解決。B51通常lane、Windows原票11群・CMD1020、既存jobの監査・receipt・宛先照合・7日安定記録も未取得。CMD1020 `BLOCKED`。照会文・対外送信なし。STOP・HOLD50維持、判定変更・PASS格上げなし、job/queue/runner・モデル・設定変更なし。
 
 **やりのこしたことは？（巡回320）** tracker/custodian/ACL・assignment/claim・公式照合日field/latest audit原票の取得と本部照合。P210およびClarify #4の権威原典・訂正記録。B51通常laneの業務原票・担当・receipt/QA。Windows原票11群・CMD1020証跡。既存jobの監査・receipt・宛先照合・7日安定記録。
+
+### 巡回320の後着cutoff
+
+追加取得したHQ P308とB16 P321でP320の完全な三文書tupleを確認した。Build P301、B1 P324、B51代替P359、CORE P332では該当tupleを確認できない。各refの実測commit・parent、path・blobおよびcutoff差は `codex/returns/commercial-execution.md` の巡回320後着cutoff表に記録した。B51代替laneは通常laneの証拠ではない。文書収載は業務受領・QA証跡に読み替えない。
+
+tracker/custodian/ACL・assignment/claim・公式照合日field/latest audit原票は未取得で、公式最新照合日は未取得のまま。P210 cutoff表不一致・Clarify項目4は未解決。
