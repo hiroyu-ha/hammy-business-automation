@@ -8979,3 +8979,41 @@ P289→P290のGit親子・本文blob差分と、現在取得できる後続cutof
 したがって後着事業16–50 P291およびCommercial P293でP290の文書収載を確認した。HQ P278・Build P271はP290作成前のcutoffであり、後続HQ/Build cutoffはその後の再測定時にも未着。事業51–100 P318・CORE P296は取得文書にP290 SHA/blobの明示がなく、その後のcutoffも未確認。これらは確認できたref・文書の範囲を示す。
 
 **やりのこしたことは？（巡回291更新）** 後続HQ・Build・事業51–100・CORE cutoffでのP290 SHA/path/blob収載確認は未了。B04/B06取引原票、item08全行の一次原典、Clarify項目4と項目5/6の証跡、P210/P283等の訂正原典、Windows原票11群/CMD1020、B51通常laneの確認も残る。
+
+## 巡回292 — P290→P291差分と後着cutoff収載の照合
+
+### 自部門P290/P291
+
+開始時の`git ls-remote --heads origin`で自部門先端`b712b469a0dc37b2c44c40f04318ce9961f87fdf`を実測し、巡回291完了SHAと一致した。fetch後にP290/P291の親子関係・返却path/blob・差分を確認した。
+
+| commit | parent | `codex/returns/businesses-1-15.md` blob | 差分 |
+|---|---|---|---|
+| P290 `896a19559fd8d29d50e402170e5ed31141551f32` | P289 `32d39f03cbbdf8c997438a6d805edce9082b9eb9` | `8bdf91bd02513309c450c2e2edf7403862b9fb77` | 前回cutoff。 |
+| P291 `b712b469a0dc37b2c44c40f04318ce9961f87fdf` | P290 `896a19559fd8d29d50e402170e5ed31141551f32` | `4f0a4088f39962c4b38bf11dc85b057593c8e336` | 同じ返却ファイルのみ45行追加・削除なし。親子関係を確認。 |
+
+### 後着文書cutoffでのP291収載
+
+開始時にfetchした到着済みrefについて、P291の完全SHA `b712b469a0dc37b2c44c40f04318ce9961f87fdf`と返却blob `4f0a4088f39962c4b38bf11dc85b057593c8e336`を照合した。本文での収載確認は業務原票の独立検証と区別する。
+
+| lane / cutoff | commit・path — blob | P291照合 |
+|---|---|---|
+| HQ P279 | `2fc2db03b3e4599767b0391333cc82181cb9a6bf` / parent P278 `ac850fec4de2ce7dec0215c679ac08a44d9a5cd4`。`codex/returns/hq.md` — `02403e7f9b1a85212b4dc81b2fb8c6afbde54a92` | 本文にB1 P291 SHA、parent P290、path/blobを記録。文書収載を確認。 |
+| Build P271 | `1932f8a757a094001c1439e38748f7c61530243e`。`codex/returns/build-out/patrol-271.md` — `4fac1749adf9385a7798cbe342c90c278f8f7e68`、`FINAL-v2.md` — `272423a109d480052f6e5cd9527d064811547657` | P271はP291作成前。P291は未収載。 |
+| Build P272（後着） | `9ee0a4c378ece83df170093dc593f420db5e6cdd` / parent P271 `1932f8a757a094001c1439e38748f7c61530243e`。`codex/returns/build-out/patrol-272.md` — `142bffe1b03f665aa73607fb946ac18bac786960`、`FINAL-v2.md` — `9fbae2d46a9aed349722c1cd98b63d39fe6b5316` | P272は08:58:03+09:00。後着文書のB1 P291行にcommit、parent P290、path/blobを記載。BuildでのP291文書収載を確認。 |
+| Commercial P294 | `d178bc0fda947d54b631e5034fbf7848ee55cdd4` / parent P293 `debb82e5b0c252f3550fe4e6705540eae7f897db`。`commercial-execution.md` — `eff14cb904c415e0ae04147f9c5c73f55427dd7e`、`commercial-owner-handoff.md` — `2b99263bc322bc8dc56049fcfbefb61840af8e4c`、`divisions/commercial-execution.md` — `0339884a65176fd91acb5c723e421b6a3cf85539` | 3文書すべてにB1 P291 SHA、parent P290、path/blobを記録。文書収載を確認。業務原票・owner/claimの追加検証ではない。 |
+| 事業16–50 P292 | `f20236a58b9cf92fb705a5cc7f4e80424416f8f8` / parent P291 `46af3425e55fe36af4deda51e171c5c86686e041`。`codex/returns/businesses-16-50.md` — `9d627be1068b76ebc18838818b34ae44c97438dd` | B1 P291 SHA、parent P290、path/blobを明記。文書収載を確認。 |
+| 事業16–50 P293（後着） | `58cb881a237d14f24b44f3b4e56934cba42f624e` / parent P292 `f20236a58b9cf92fb705a5cc7f4e80424416f8f8`。`codex/returns/businesses-16-50.md` — `7f7700e1543769d490eb34726be57e081ec21f02` | P293本文にもB1 P291の完全SHA、parent P290、path/blobを記載。別cutoffでの収載を再確認。 |
+| 事業51–100 P319 | `51e4b8b72b526908f8ba6b99f28e83d52643cb6a` / parent P318 `44927a5dee8024474d219a66ee4f9fa4060c1083`。`codex/returns/businesses-51-100-patrol319.md` — `793ebcd154a09a52c3d313b853d7a0780d23c7c5` | P319本文の完全SHA/blob参照は確認できない。代替lane文書であり、通常lane・業務原票の代替ではない。 |
+| CORE P296 | `400610cf85428b502942670cb13b4d6f096fb8a1` / parent P295 `73ebe8fa2560e3004c712ed9ad0dc064136f6264`。`codex/returns/core.md` — `e9bdbf66d0d2587399f61e48baa538099d1d2590` | P296はP291作成前。P291の後続CORE収載は未確認。 |
+
+HQ P279の累積表にはB1 P288 `d4707c5165a15870b4ffaaa61e5f0d4f4c93d8f8` / parent P287 `a59dc5dd29c2b7bf478947e6590af6b224e729ab` / `codex/returns/businesses-1-15.md` blob `3947d97276e8385e9a917a70adede20b52e774b1`の独立行もある。これにより、前回からの「HQ後続cutoffでのP288確認」はHQ P279の文書収載として確認済み。独立した業務原票確認ではない。
+
+開始後に事業51–100 P320 `6a060963377c196540886efa9c91115492a329d9`（parent P319 `51e4b8b72b526908f8ba6b99f28e83d52643cb6a`）が到着したためfetchし、`codex/returns/businesses-51-100-patrol320.md` blob `3d9025bce3e992eba9b1e4480a047bf5d03f23e6`を実読した。P320本文はB1 P291の完全SHA/blobを示さず、P291収載確認とはならない。これは開始後の別cutoffとして記録する。Build P272はその後到着し、P291の収載を確認済み。HQ P280・CORE P297以降は最終再測定時にも到着を確認できなかった。
+
+確認できたP291の後着文書収載はHQ P279、Build P272、Commercial P294、事業16–50 P292/P293。事業51–100 P319/P320とCORE P296にはP291の完全SHA/blob参照を確認できなかった。レーン文書内の不記載は、他ref/private tree全体での不存在を証明しない。P290の親参照やP290以前のcutoffをP291収載に読み替えない。
+
+### 未取得・境界
+
+本巡回はP290→P291のGit親子/blob差分と取得可能な後着文書cutoffを照合した。B04/B06の取引原票、item08 B01–B15の行別一次原典、Clarify項目4・項目5/6の全証跡、P210/P283等の訂正原典、Windows原票11群/CMD1020、B51通常laneは今回も未取得または未解消。業務owner/claim・receipt/QAの新規取得はない。STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。未取得を推測で補っていない。
+
+**やりのこしたことは？（巡回292）** P291の後続HQ・CORE cutoff収載とB51通常laneの確認が残る。前回からのHQ後続cutoffでのP288文書収載はHQ P279で確認済み。B04/B06取引原票、item08全行の一次原典、Clarify項目4・項目5/6の全証跡、P210/P283等の訂正原典、Windows原票11群/CMD1020も未取得・未解消。
