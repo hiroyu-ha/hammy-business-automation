@@ -12422,3 +12422,21 @@ Build P368の`codex/returns/build-out.md`以外の変更pathはなく、本文�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回386相当）** P385の後続cutoff収載、番号差P374/P373の訂正原典、P381独立HQ検証、P210訂正原典、Clarify項目4の根拠/private ref inventory、各事業の現行原票・owner/claim・receipt/QA、B04/B06等の根拠原票、job・Windows/CMD1020・Commercial tracker・B51通常laneの独立証跡の取得・照合が残る。
+
+## 巡回388相当 — 巡回387相当完了本文の照合
+
+### 完了報告と開始時先端
+
+巡回387相当の完了本文を実読した。報告SHA `9955cc897729e33b34513917f7d6b8512aed9f63` は、巡回388相当開始時の `git ls-remote` による `refs/heads/codex/businesses-16-50-return` と一致した。fetch後のHEADも同じSHAだった。
+
+Git実体では、このcommitのparentは `501734486943e886e08d25a8437131b4299303e1`、subjectは `Record patrol 387 cutoff verification`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathは `codex/returns/businesses-16-50.md`、当該commitのblobは `69c0bbff863b467ff4a79e2bf0c8c3071f754ef3`。報告SHA、本文、parent、path/blob、署名を照合し一致した。
+
+### 前回本文の未確認範囲
+
+巡回387相当本文の開始cutoffと後着cutoffは分けて保持する。Build P368/P369にはB16 P385相当のtupleまたはP386 SHA-only snapshotの記載があるが、P386の完全tuple収載・検証は確認できない。HQ P375/P376のP386記載もSHA snapshotで、本文自身が未読・未検証と区別しており、P381の独立HQ検証にはならない。B1、B51代替、Commercial、COREの対象後着本文にもP386の完全tupleは確認できなかった。P385相当の後続cutoff収載も未確認のまま引き継ぐ。
+
+番号差P374相当／P373相当は訂正原典がなく未解決。P381独立HQ検証は未確認。P210 cutoff表不一致とClarify項目4は未解決のまま維持する。各事業の現行原票・owner/claim・receipt/QA、P210等の訂正原典、Clarify項目4の根拠/private ref inventory、job・Windows原票11群・CMD1020、Commercial trackerの正本情報、B51通常laneの独立証跡も未取得または未確認であり、推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回388相当）** P385相当とP386の完全tupleについて後続cutoffでの収載・検証確認、P374/P373番号差の訂正原典、P381独立HQ検証、P210訂正原典、Clarify項目4の根拠/private ref inventory、事業原票・owner/claim・receipt/QA、job・Windows/CMD1020・Commercial tracker・B51通常laneの独立証跡の取得・照合が残る。
