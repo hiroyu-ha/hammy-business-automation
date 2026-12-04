@@ -5887,3 +5887,15 @@ P210・Clarify #4未解決。STOP/HOLD50維持、20項目のstatus据置き・PA
 ## 巡回312
 
 巡回311完了SHA `55678bc53953f4b0415abeeed3c03f4ba350a066` は今回開始時build-out先端と一致。指定された3fa…は311開始前の先端で、311のpush後に556…へ前進した履歴として記録。開始cutoffはHQ P317、B1 P334、B16 P329、B51代替P370、商業P327、CORE P342。作業中にB51代替P371が後着し別cutoffで実読。通常B51 lane未確認。P210・Clarify #4等は未解決、STOP/HOLD50・判定/PASS据置き。詳細 `patrol-312.md`。
+
+## 巡回313
+
+巡回312報告SHA `1eb6c0a7cd280d4cd9e5ae8672a6b82c3543842e` は開始時build-out先端と一致。巡回312本文では巡回311の`55678bc…`が開始時先端、前の`3fa967db…`から311 push後の前進と照合済み。開始cutoffはHQ P318相当、B1 P334、B16 P331、B51代替P371、商業P327、CORE P343。HQ見出しはP317節の継続でP318独立検証とは断定しない。B51通常lane未確認。P210/Clarify #4等未解決、STOP/HOLD50・判定/PASS据置き。詳細 `patrol-313.md`。
+
+fetch後にB51代替P372 `053478307f3ca679773c79a7e041f29ccee27028` が後着したため、P371と別cutoffで実読。通常B51 lane未確認。詳細 `patrol-313.md`。
+
+さらにCORE P344 `f39601dab4c27b8397dbbefcab316f31ec8c6c27` が作業中に後着したため、P343の別cutoffで実読。P210/Clarify #4等未解決、CMD1020 `BLOCKED`、その他のrefは前記cutoffから前進なし。詳細 `patrol-313.md`。
+
+HQ refは作業中に `72716e42155415a8fc67882eac8bdda8155a24e4` へ前進。P319表記commit・blob `cbbd57920f6e8a7c7b578ae08a4860b051403909` を別cutoffで実読したが、追加本文は既存cutoffの整理で、独立HQ P319検証節・業務原票確認は確認できず。詳細 `patrol-313.md`。
+
+追加後着としてB16 P332 `6e21ceb312977297b9c79b01f1ef4f074ea5101e`、B51代替P373相当 `7cdfa8a4f3fd52f305b39a2cc1137f395db5b800`を別cutoffで実読。通常B51 laneは本文未確認。各差分は公開文書の参照・未取得台帳で、業務原票/QAの独立検証ではない。詳細 `patrol-313.md`。

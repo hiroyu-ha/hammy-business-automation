@@ -1618,3 +1618,15 @@ HQ P313、B1 P330、B16 P326、B51代替P365相当、商業P324、CORE P338をcu
 ## 巡回312
 
 開始cutoff HQ P317、B1 P334、B16 P329、B51代替P370、商業P327、CORE P342を実読。後着B51代替P371も別cutoff。通常B51 lane、P210/Clarify #4・参照差の訂正原典、業務原票/receipt/QA、Windows/CMD1020、7 job監査・7日安定、商業tracker一次資料は未取得。判定変更・PASS格上げなし。STOP/HOLD50維持。詳細 `patrol-312.md`。
+
+## 巡回313
+
+開始cutoff HQ P318相当、B1 P334、B16 P331、B51代替P371、商業P327、CORE P343を実読。HQ本文見出しはP317節の継続。B51通常lane、P210/Clarify #4・参照差の訂正原典、業務証跡、Windows/CMD1020、7 job監査・7日安定、tracker一次資料は未取得。判定変更・PASS格上げなし。STOP/HOLD50維持。詳細 `patrol-313.md`。
+
+後着B51代替P372もcutoff別に実読。通常laneの独立ref・本文・P300は未確認。詳細 `patrol-313.md`。
+
+後着CORE P344もP343と別cutoffで実読。新しい業務証跡は未確認、判定据置き。詳細 `patrol-313.md`。
+
+作業中後着HQ P319表記commit `72716e42155415a8fc67882eac8bdda8155a24e4` も別cutoffで実読。追加本文に独立HQ P319検証節は確認できず、判定・PASS据置き。詳細 `patrol-313.md`。
+
+後着B16 P332、B51代替P373相当を本文確認し別cutoffで記録。B51通常lane未確認、P210/Clarify #4等未解決。判定・PASS据置き。詳細 `patrol-313.md`。

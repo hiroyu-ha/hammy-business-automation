@@ -3834,3 +3834,15 @@ HQ/BuildのP329記述差とB16 P324/P325番号差は原典未取得で未解消�
 ## 巡回312
 
 巡回311報告SHA `55678bc53953f4b0415abeeed3c03f4ba350a066` は今回の開始時build-out先端と一致。3fa…は311開始前値で、push後556…へ前進した履歴として区別。開始cutoff HQ P317/B1 P334/B16 P329/B51代替P370/商業P327/CORE P342、後着B51代替P371。詳細・parent/blob・未解決事項は `../returns/build-out/patrol-312.md`。
+
+## 巡回313
+
+巡回312報告SHA `1eb6c0a7cd280d4cd9e5ae8672a6b82c3543842e` は開始時build-out先端と一致。312本文では巡回311の`55678bc…`を開始先端とし、`3fa967db…`から311 push後の前進と記録。開始cutoff HQ P318相当/B1 P334/B16 P331/B51代替P371/商業P327/CORE P343。詳細・parent/blob・未解決事項は `../returns/build-out/patrol-313.md`。
+
+作業中後着B51代替P372も本文を別cutoffとして照合。通常lane未確認、他ref/Buildの先端に前進なし。詳細 `../returns/build-out/patrol-313.md`。
+
+さらに後着CORE P344もP343と別cutoffとして実読。その他のref/Buildは前記先端から前進なし。詳細 `../returns/build-out/patrol-313.md`。
+
+さらに後着HQ commit `72716e42155415a8fc67882eac8bdda8155a24e4`（P319表記）を別cutoffで実読。本文は既存cutoffの整理で、独立HQ P319検証節は確認できず。詳細 `patrol-313.md`。
+
+追加後着B16 P332 `6e21ceb312977297b9c79b01f1ef4f074ea5101e`・B51代替P373相当 `7cdfa8a4f3fd52f305b39a2cc1137f395db5b800`を別cutoffで実読。通常B51 laneは未確認。詳細 `patrol-313.md`。
