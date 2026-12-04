@@ -9482,3 +9482,48 @@ STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募
 STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。P210とClarify項目4は未解決。job・queue・runner・モデル・設定は変更していない。未取得・未確認を推測で埋めていない。
 
 **やりのこしたことは？（巡回314）** P312の後続cutoff収載確認、P313の後続cutoff収載確認、P289一覧、35事業の原票・owner/claim・receipt/QA、B51通常lane、既存job・Windows/CMD1020、Clarify #4/private refs/P266/P267、P210等の訂正原典、Commercial trackerの一次確認が残る。
+
+## 巡回315 — P314照合・P312/P313後続cutoff・原票残件の確認（2026-12-04 JST）
+
+### 前回完了本文と開始時先端
+
+巡回314の完了本文を実読し、報告SHA `dd59b9860e4a5245a61369ea704d8de0a22adf6b` が開始時の`git ls-remote`による`codex/businesses-16-50-return`先端と一致することを確認した。P314のparentはP313 `bd1008233be0130f4d34c5971757c7eb824a5252`、subjectは`Record patrol 314 cutoff verification`、authorは`LPアトリエハマ <lpatorieham@gmail.com>`。`codex/returns/businesses-16-50.md`のP314時点blobは`ff26eb915bc333c33b467c726d2560607f115966`。指定identityは`LPアトリエハマ <lpatorieham@gmail.com>`で、コミット前の`git log`署名も同じだった。これらはGit上の照合で、別画面の完了表示ではない。
+
+### 開始時cutoffとfetch後に進んだref
+
+開始時に`git ls-remote`で自部門・関係refを実測してからfetchした。HQ P303、Build P296、B1 P317、B51代替P352、Commercial P315、CORE P325、Clarify固定refを開始cutoffとして扱った。その後、明示refspec fetchおよび再測定でHQ P304、B51代替P353、CORE P326への前進を確認し、後着cutoffとして分けて本文を実読した。Build P296、B1 P317、Commercial P315は開始時点から不変。各表は公開Git文書のref・parent・path/blobと本文を照合したもので、別タスク画面・業務原票・receipt/QAの独立確認ではない。
+
+| lane / cutoff | commit / parent | 実読path — blob | P312/P313の文書上の照合 |
+|---|---|---|---|
+| HQ P303（開始時） | `2e1bdcff20a69e4b5075ce376ad7403e8ae48e03` / P302 `ea63436eaa4544181f68cbf50314b444112c2489` | `codex/returns/hq.md` — `55df4a7e196ce60a7aeda26272db192f5ea9b694` | 開始時cutoff。後着P304と分ける。 |
+| HQ P304（fetch後着） | `001e5b0f9ee87f645fe793a317675814f19bc7ba` / P303 `2e1bdcff20a69e4b5075ce376ad7403e8ae48e03` | `codex/returns/hq.md` — `7f83737e97fbb5eb03643f8818748f2344ec016b` | 本文cutoff表にB16 P312（`e94ec026f7511640a3abeae6f7ded97135ee280d`、P311、path、blob `8a06b987b6c0994b39cc9911ccf4aeaffdee76c8`）とP313（`bd1008233be0130f4d34c5971757c7eb824a5252`、P312、path、blob `76f218e3676f46709475625e6c4bc06fa34aa424`）の行があり、両本文を実読した旨を記載。さらにB16 P314 `dd59b9860e4a5245a61369ea704d8de0a22adf6b` / P313の行とpath/blob `ff26eb915bc333c33b467c726d2560607f115966`もある。これはHQ文書内の収載・読了記録であり、別画面完了や業務原票の独立検証ではない。 |
+| Build P296 | `78e70c8f92ae50b14ceb9f6a4636cde5672926e6` / P295 `551e2bbc25c4910f4aa58ab3cfea9a2f169d5357` | `codex/returns/build-out/patrol-296.md` — `668341395fc23fb00e597e9b9afa2ed1c03011b0`; `codex/returns/build-out/FINAL-v2.md` — `0fb7748f7dd9789a281d07eaa8be486153aca523` | patrol-296 cutoff表はB16 P313の完全SHA、parent P312、path、blobを記録し、P312本文・その後のcutoff言及を読んだと説明する。Buildの累積参照はP313文書blobを介したもの。B16 P312の独立行や別画面検証としては扱わない。FINAL-v2にP312/P313完全tupleなし。 |
+| 事業1–15 P317（開始時） | `8acf75b93a142ca7a15734fd12398d3aea229ed4` / P316 `181eeff8c24a7a584b8bd27d2edad3c1abb8a963` | `codex/returns/businesses-1-15.md` — `1ea67958969d6e7ee5c9aa10bfacc0a177c6fe33` | 本文にB16 P312（SHA・parent・path/blob）とP313（SHA・parent・path/blob）の行がある。B1本文の文書収載のみ。 |
+| B51代替P352（開始時） | `8aed8c1e7e6297f8b31908b7dd06b364eac6b9e5` / P351 `5f94ba817d279776fd2da56a76a106a8265eb393` | `codex/returns/businesses-51-100-alt.md` — `eb381b65502d423b367d801c7a6bfe1dd1adbdee` | P312/P313のB16完全SHA・blob組なし。B51通常laneの現行ref・本文・証跡の代替ではない。 |
+| B51代替P353（再測定後着） | `e41404fbf6533b6e7cbff28e2e9017bdc3dcfc71` / P352 `8aed8c1e7e6297f8b31908b7dd06b364eac6b9e5` | `codex/returns/businesses-51-100-alt.md` — `5437b7587db2f476f6a26bab484b0582408ff749`; `codex/returns/businesses-51-100.md` — `88e54edfef2845a68937cdfed037e07e70a2d5c9` | B51 P353本文とalt blobにB16 P312/P313の完全SHA・blob組なし。通常path blobは変化なし。通常laneの現行実務証跡は未確認。 |
+| Commercial P315（開始時） | `4c7eabae82509c75c8ad85a99e6627a343f8718b` / P314 `5b21f2cd0f61cf94d9d5f7ca509426d19b485beb` | `codex/returns/commercial-execution.md` — `b87da22b792b095ac6fc4b6973f898ebd829b3c0`; `codex/returns/commercial-owner-handoff.md` — `e2a4662b9903efb5013f7796fa5dfb3aa9de8d6f`; `divisions/commercial-execution.md` — `2bd6af46b3c14968398612a411ac4f7ba7a10f7e` | 本文にB16 P312・P313のcommit/parent/path/blob参照がある。これはCommercial文書上の参照でありtracker正本・custodian・公式照合日の原票確認ではない。 |
+| CORE P325（開始時） | `d13eb3512b9f8f9c2f624c42b9367da07c09261f` / P324 `c5f9eaa6e8a19d54342cb60cfcc764be982d52a8` | `codex/returns/core.md` — `fb21cb89b14bb34e59940028976be05b1c5ca972` | P312/P313完全tupleなし。 |
+| CORE P326（再測定後着） | `2c311ba78b8a589e6628b8815632af9ffbf882fe` / P325 `d13eb3512b9f8f9c2f624c42b9367da07c09261f` | `codex/returns/core.md` — `961751ef1cbe45a0372c220dc19ee392a9e0c9d2` | P312 SHA/path/blob tupleは記載されるが、その確認欄は「未確認」。P313は該当なし。したがってP312の肯定的なCORE検証とは扱わない。Windows/CMD1020の状況記載もCORE文書の自己申告と原票受領証跡を区別する。 |
+| Clarify固定ref | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / parent `ccc8589c4e5fc772719e2d57dea8f46864193343` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | ref/blob不変。Clarify #4訂正commit・private ref全件inventoryは未取得。 |
+
+この測定範囲では、HQ P304・B1 P317・Commercial P315の各Git本文にP312/P313の完全文書tupleを確認した。HQ P304にはP314の完全tupleもある。Build P296はP313の累積本文blobを参照し、P312をP313のparent・本文履歴として扱うが、P312単独行はない。Build P296のcutoff表にP314行はない。CORE P326にはP312 tupleがあるものの判定欄が未確認。B51代替P353は該当tupleなし。レーン間の文書参照を顧客受領・業務実施・独立QA・別画面完了の証明へ読み替えない。
+
+### 業務原票・訂正原典の限定再検索と未取得事項
+
+Driveではread-onlyの限定検索を実施した。候補として返った集約マスター／作業ログは、個別業務原票・named owner/claim・receipt/QA・訂正権限者による作成元の訂正記録として特定できなかった。16–50 v79として列挙されたMarkdownマスターのDrive metadataは2026-11-29更新であり、今回の現行row/key・owner/claim・receipt/QA照合に使える最新一次原票とは扱わない。検索結果は限定された検索語・アクセス範囲で、Drive全体やprivate領域の不存在を証明しない。顧客・個人の値やDrive内の非公開情報は返却に転載していない。
+
+以下は今回も未取得・未解決であり、推測で補っていない。
+
+- P289「6社対応」の権威原典一覧・対応表・完全収載。
+- 特別5件を含む35事業の現行原票・確認日・named owner/claim・receipt/QA、および個別row/keyの照合。
+- B51通常laneの正規ref・現行本文・完了証跡と、代替laneとの関係を示す原典。
+- 既存7 jobの正規ID・全履歴・receipt・settings audit・宛先側照合・独立重複確認・7日安定記録。
+- Windows原票11群、CMD1020のissuer ACK・実行・全保存先・receiver証跡。CMD1020は`BLOCKED`維持。
+- Commercial trackerの正規所在・custodian/claim・公式照合日field・audit原票。
+- P210/P215/CAPEX-015、Build P275/CORE P299誤ラベル、B1 P283 parent、B16 P276/Build P262、P304/P303 blob等の参照差を解く作成元訂正原典。P210 cutoff表不一致は未解決。
+- Clarify項目4の訂正commit・private ref全件inventory・P266/P267の権威時点記録。Clarify #4は未解決。
+- P314はHQ P304本文で完全tupleを確認したが、Build P296に未収載。後続Build cutoffでの収載と検証範囲、P315返却の後続HQ・Build cutoff収載は引き続き確認が必要。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210とClarify項目4は未解決のまま。job・queue・runner・モデル・設定変更なし。未着・未確認・未取得を区別した。
+
+**やりのこしたことは？（巡回315）** P289一覧、35事業の原票・owner/claim・receipt/QA、B51通常lane、7 job、Windows原票11群/CMD1020、Commercial tracker、P210/P215/CAPEX-015・誤ラベル/参照差・Clarify #4の訂正原典とprivate inventoryの取得・照合。P312/P313はHQ P304・B1 P317・Commercial P315に文書上の完全tuple、Build P296にP313累積文書を介した参照を確認したが、CORE P326はP312を未確認とし、B51代替P353では見つからなかった。P314はHQ P304で完全tupleを確認したがBuild P296には未収載。P315返却の後続cutoff収載・独立検証も残る。
