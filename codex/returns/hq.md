@@ -10962,3 +10962,32 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 | B51代替P386相当 | `e00bb655fa1d4e8f8931918160c44c7b6e302a37` / P385 `74732020925e11c70c1d2a3c2ca0e69f9834ea37` | `codex/returns/businesses-51-100-alt.md` — `fe1cdadb1cb26cf3682fed12206f03a3697fed9f`; 通常path `codex/returns/businesses-51-100.md` — `88e54edfef2845a68937cdfed037e07e70a2d5c9` | commit subject `Record businesses 51–100 alternate patrol 386`。P386本文は開始cutoff各レーンの到着とBuild P322におけるP385完全tuple参照を確認したと記録。通常pathは不変で、通常laneの返却・業務証跡とは扱わない。 |
 
 この再測定で他の対象refは開始時先端から進んでいない。最終実測はHQ `8de838193e23e676d42808814d1986b2c67dd064`、Build `a8042e099527cc0f9345699e2a6ae89434bc0221`、B1 `155fb039f25ff5ba6aed2d50d718ad45c8c0b483`、B16 `c921edccd06b8f693fb023cf0485109a1c7fd854`、B51代替ref `e00bb655fa1d4e8f8931918160c44c7b6e302a37`、商業 `c5462215d6593f07394a8c024a1d79c025141bb1`、CORE `5491b25685ad7362f164794a25250bdeb4334aa4`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。
+
+## 巡回331検証
+
+### 前回完了SHAと開始時先端
+
+巡回330の完了報告SHA `d849caf4dde9a767b1c0c394c091d11ccfaf0247` を、開始時 `git ls-remote` で実測した `codex/hq-return` 先端と照合し、一致を確認した。開始時に各対象refを再測定してfetchし、commit、parent、変更pathとblobをGit上で確認した。指示文の想定と実測先端が異なるレーンは、実測値を基準に記録する。
+
+| レーン／開始cutoff | commit / parent | 実読path — blob | 確認結果 |
+|---|---|---|---|
+| Build P323 | `f381d5b0eebd90353b70b9f0c7c2e7bf47a38237` / P322 `a8042e099527cc0f9345699e2a6ae89434bc0221` | `codex/returns/build-out/patrol-323.md` — `834347f419c12b1f465a4f1674576f362e22ca86`; `FINAL-v2.md` — `7ee388dc26b2cec09533955ce4c893123b2ae433`; `checklist-proposal.md` — `2353f31450deb90944823c726d700c899c55dbf0`; `jobs-dossier.md` — `d666b44a8125c2f8eef070207591f0d51f80de0c`; `acceptance/checklist-20.md` — `b092174f0bc06f5b56e023cac1ec68d731fb411f`; `codex/sessions/registry.md` — `a666e879271b072ba74d5d3279835f33dbfbb798`; `operations/stability-ledger.md` — `c4ca22acf8104c3020ca8b54ccdaab4211dfcf4f` | 指示ではP323実行中とされたが、開始時refはすでにP323。集約本文と同commitの変更文書を実読。本文中の過去cutoff・後着記録を今回の開始時刻へ遡及しない。 |
+| 事業1–15 P343 | `155fb039f25ff5ba6aed2d50d718ad45c8c0b483` / P342 `afe0f924c91f546a5f16d5a4636c48c3cf0df439` | `codex/returns/businesses-1-15.md` — `d20153bf25a30bbf0bdf230bd79116afab08d3bd` | P343を実読。P344は開始時refで未観測・未読。 |
+| 事業16–50 P342 | `41848016f86887be674a41e7837ac6abf7d80269` / P341 `c921edccd06b8f693fb023cf0485109a1c7fd854` | `codex/returns/businesses-16-50.md` — `d00ae278dc19885c90b1af515cf5b862361655fa` | P342を実読。 |
+| 事業51–100代替 P386相当 | `e00bb655fa1d4e8f8931918160c44c7b6e302a37` / P385 `74732020925e11c70c1d2a3c2ca0e69f9834ea37` | `codex/returns/businesses-51-100-alt.md` — `fe1cdadb1cb26cf3682fed12206f03a3697fed9f`; 通常lane `codex/returns/businesses-51-100.md` — `88e54edfef2845a68937cdfed037e07e70a2d5c9` | 代替P386要旨を実読。通常lane本文はこのrefで更新されておらず、通常laneの返却・業務証跡とは扱わない。 |
+| 商業 P337 | `af891c70ee4bc36f8231e32fb68bbe83c039f7f6` / P336 `c5462215d6593f07394a8c024a1d79c025141bb1` | `codex/returns/commercial-execution.md` — `12c5a1e880f3042a63a0490b78267c1acbd9eccc`; `codex/returns/commercial-owner-handoff.md` — `fc2715f7bf3807c86d26f94c1344ee740f5f134f`; `divisions/commercial-execution.md` — `d4abc994f8fdbf9b47a59aa3ced4442add1cb172` | P337の3文書を実読。trackerの正規所在・custodian・公式照合日の一次原票は未取得。 |
+| CORE 実測P356 | `5491b25685ad7362f164794a25250bdeb4334aa4` / P355 `92ca4da8f1c28ebb0cd0a4c19fbb261b2528b779` | `codex/returns/core.md` — `c5d886d84130a92c2da4910ecdbfec9f3f0c1329` | P356を実読。指定P357は開始時refで未観測・未読。 |
+
+Build P323本文は自身の開始cutoffと作業中の後着cutoffを分けて記録している。これはBuildレーン集約本文の確認であり、記載先各レーンの業務原票や画面上の完了状態を独立に証明するものではない。事業51–100の通常laneは未確認のまま扱う。
+
+### 作業中に到着した別cutoff
+
+再度の `git ls-remote` で事業51–100代替refが `e00bb655fa1d4e8f8931918160c44c7b6e302a37` から `4c176e25f8e30736d552a8d279b7fc14712e81f7` へ前進したため、後者を別cutoffでfetchし実読した。後着commitのparentはP386 `e00bb655fa1d4e8f8931918160c44c7b6e302a37`、subjectは `Record businesses 51–100 alternate patrol 387`、代替本文 `codex/returns/businesses-51-100-alt.md` のblobは `98f7efcea2c87be8a400da8e544f99f5363f4754`。通常lane本文のblobは引き続き `88e54edfef2845a68937cdfed037e07e70a2d5c9` で変化なし。したがって代替P387相当の後着を記録するが、通常lane完了や独立した業務証跡の取得とはみなさない。
+
+後着確認時に他の対象refの前進はなかった。事業1–15 P344とCORE P357はこの再測定でも未観測・未読、Build P323・事業16–50 P342・商業P337は開始cutoffで実読済みである。未着分を完了扱いせず、SHAや本文を推測で補っていない。
+
+### 未解決事項と制約
+
+P210 cutoff表不一致とClarify項目4は未解決のまま。P266/P267権威時点記録、既知参照差の訂正原典、各部門のowner/claim・業務原票・receipt/QA、事業51–100通常lane、商業tracker原票、Windows原票11群とCMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立重複照合・7日安定記録は今回取得できていない。所在・保有者は確認できていないため推測で補わない。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回331）** 事業1–15 P344とCORE P357の到着後本文を別cutoffで確認すること。P210訂正原典、Clarify項目4の訂正commit/private ref一覧、P266/P267権威記録と既知参照差の訂正証跡、部門別owner/claim・業務原票・receipt/QA、B51通常lane、商業tracker正本、Windows原票11群/CMD1020、既存7 jobの運用監査・独立重複照合・7日安定記録を取得して照合すること。
