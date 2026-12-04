@@ -11768,3 +11768,13 @@ P382本文および追跡用資料の確認記録では、実原票bytes、priva
 P210 cutoff表不一致とClarify項目4は未解決。既存未送信キューには触れず、閲覧・編集・送信・削除・上書きをしていない。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。未取得事項は推測で補っていない。
 
 **やりのこしたことは？（巡回383）** Windows原票11群とprivate manifest/receiptの受領・群別照合、CMD1020根拠原本/適合attestation・issuer ACK・拒否execution原票・receiver確認、P210 cutoff訂正原典、Clarify項目4の訂正commit/private refs、P214/P283等の訂正原典、owner/claim権威記録、既存7 jobのread-only証跡・7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/証跡の取得と照合、今回後着HQ/B51本文の実読・照合が残る。
+
+## 巡回384 — 巡回383完了本文のGit照合
+
+巡回383の完了本文を実読した。報告SHA `195ec3a025ef2c3fa58dbd4ae2b6f8e1734189fe` は巡回384開始時の `git ls-remote` による `refs/heads/codex/core-return` と一致した。P383の親はP382 `40ef11d75b7af283a7c42873cb1aed7d3be29005`、`codex/returns/core.md` のtree blobは `c5d5e43b5883fed6e5bbdbbb65c08f1dc4334770`。commit author/committerは `LPアトリエハマ <lpatorieham@gmail.com>` で、設定identityと一致。報告SHA・本文・親・path/blobのGit実体照合は成立した。
+
+P383本文はP382との照合、関係ref測定後に観測したHQ/B51の後着、未送信キュー無操作、Windows原票11群の受領数・群別内訳未確認と群別照合未了、CMD1020 `BLOCKED` 維持を記録している。今回も新しい実原票bytes、private manifest/receipt、独立受領記録、CMD1020の根拠原本/適合attestation・issuer ACK・拒否execution原票・receiver側確認は確認できなかった。受領数や群別の進捗を推測で更新していない。
+
+P210 cutoff表不一致とClarify項目4は未解決。既存未送信キューには触れず、閲覧・編集・送信・削除・上書きをしていない。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回384）** Windows原票11群とprivate manifest/receiptの受領・群別照合、CMD1020の根拠証跡取得、P210・Clarify項目4とP214/P283等の訂正原典、owner/claim権威記録、既存7 jobのread-only証跡・7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383で後着とされたHQ/B51本文の取得・照合が残る。
