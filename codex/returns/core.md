@@ -11998,3 +11998,19 @@ P210 cutoff表不一致とClarify項目4は未解決。P210/P214/P283等の訂�
 既存未送信キューには触れていない。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。job、queue、runner、モデル、設定の操作・変更なし。
 
 **やりのこしたことは？（巡回402）** Windows原票11群とprivate manifest/receiptの受領確認・群別照合、CMD1020の根拠証跡取得（BLOCKED維持）、P210 cutoff訂正原典、Clarify項目4の訂正commit/private refs、P214/P283等の訂正原典、owner/claim権威記録、既存7 jobのread-only証跡と7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383で後着とされたHQ/B51本文の取得・照合が残る。
+
+## 巡回404 — 巡回403本文の番号・照合対象の自己点検
+
+作業開始時の `git ls-remote` は `refs/heads/codex/core-return` = `593ed21fd98ab507e984caf187c161796188374d`。巡回403として報告されたSHAと一致した。fetch後のP403 commitも `593ed21fd98ab507e984caf187c161796188374d`、親P402は `ede980c8fa9763387c2c1577034d9b5f15dad9ff`、変更pathは `codex/returns/core.md`、P403 treeのblobは `6a21c40ff9ac23661e46babe1d44baf91a585273`。P403のauthor/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+巡回番号と参照SHAの関係をGit親子関係および本文で整理した。P400 `cf16c8704d6d0aea74da9a426239587b94125cf6` はP399完了本文を記録し、P401 `3b29fbd899bdca8d2f7d20d983b6d0e614666425` はP400を親としてP400完了本文を照合した。P402 `ede980c8fa9763387c2c1577034d9b5f15dad9ff` はP401を親としてP401完了本文を照合した。P403 `593ed21fd98ab507e984caf187c161796188374d` はP402を親とする別commitである。
+
+ただしP403の `codex/returns/core.md` には「巡回402」と題した重複節が2つあり、どちらも照合対象をP401報告SHA `3b29fbd899bdca8d2f7d20d983b6d0e614666425`、その親P400 `cf16c8704d6d0aea74da9a426239587b94125cf6` としている。これはP402自身の完了本文・報告SHA `ede980c8fa9763387c2c1577034d9b5f15dad9ff` の照合ではない。したがって、P403内の巡回番号・対象SHA記載にはずれがあり、P402の照合結果をP403本文から確認できない。ここでは過去記録を上書き・修正せず、この不一致を記録する。
+
+受入台帳の自己点検で参照した `codex/returns/core-windows-send-set/06-HQ未取得原票_担当取得経路一覧.md`（blob `40e2f21bb043f6a9c197d78e1ef4ac399cfe1cef`）および `codex/returns/core-windows-operator-bundle/README.md`（blob `9e79ba58e7bad2b18185aa76f9d6cacb20dd0de9`）は、必要資料・役割・取得経路案と作業領域での未到着状態を記載する文書であり、実原票・private receipt・独立受領確認ではない。Windows原票11群の受領数と群別内訳は未確認、群別照合は未了。hash・size・取得UTC・run/cycle・execution ID・snapshot/mappingも未照合。実名、現行claim、system locator/絶対path、private取得先は確認できた原票に根拠がないため推定していない。
+
+CMD1020は `BLOCKED` 維持。根拠原本/適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。P210 cutoff表不一致とClarify項目4は未解決。訂正原典、owner/claim記録、既存7 jobのread-only証跡・7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/証跡、P383で後着とされたHQ/B51本文の照合は未了。
+
+既存未送信キューには触れていない。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。job、queue、runner、モデル、設定の操作・変更なし。
+
+**やりのこしたことは？（巡回404）** P403本文で欠けたP402（報告SHA `ede980c8fa9763387c2c1577034d9b5f15dad9ff`）の完了本文・親・path/blob照合を独立に記録し整合させること、Windows原票11群の受領確認・群別照合と各群metadata照合、CMD1020根拠証跡取得（BLOCKED維持）、P210・Clarify項目4・P214/P283等の訂正原典、owner/claim記録、既存7 jobのread-only証跡と7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383後着HQ/B51本文の取得・照合が残る。
