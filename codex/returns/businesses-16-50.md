@@ -12249,3 +12249,64 @@ HQ P371の新しい本文はB16 P381相当の完全tupleを記載している一
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル設定は変更していない。
 
 **やりのこしたことは？（巡回382相当）** P374/P373番号差の訂正原典、P210訂正原典、Clarify項目4の訂正根拠とprivate ref inventory、P381の独立HQ検証、各事業の現行原票・owner/claim・receipt/QA、B04/B06等の根拠原票、既存job・Windows/CMD1020・Commercial tracker・B51通常laneの独立証跡の取得・照合が残る。
+
+## 巡回383相当 — 巡回382相当完了本文と後着cutoffの照合
+
+### 前回報告と開始時先端
+
+巡回382相当の報告SHA `b6bde340ac11330fea093678fa70655b924f81a6` は、開始時の `git ls-remote` による `codex/businesses-16-50-return` と一致した。fetch後も一致。P382の親は `f1f33ef7193616166132238ad15f362736479e29`、subject `Record patrol 382 cutoff verification`、Git時刻 `2026-12-05T05:41:19+09:00`、path `codex/returns/businesses-16-50.md`、blob `f96e7abb8f6bde27bde43b6142a7041abaf02fea`。author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。このblobからP382相当本文を実読し、報告SHA・parent・path/blob・署名を照合した。
+
+### 開始cutoff
+
+開始時に実測してfetchした各レーンの先端はBuild `e3469437d7678339a859169fbbae0ec550794e56`、B1 `137f03fa14ecb6264cbf5b6dfdd6ebb65dd1a84c`、B16 `b6bde340ac11330fea093678fa70655b924f81a6`、B51代替 `3905ae6d02d3af983b7fa395c8ac09fbf934e2ed`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、Commercial `3d283ebf7cffe3c9d6e8d92678caf8dea92e6130`、CORE `d41a42e288a5b7355b1d4acd3d9a5ea460883844`、HQ `8a3816aef669c4a0fc78b80f184a3db911497631`。本文差分、親、関連path/blobを確認し、P382 SHA `b6bde340ac11330fea093678fa70655b924f81a6` の完全参照を検索した。
+
+| レーン / 開始cutoff | commit — parent / Git時刻(JST) | 実読path — blob | P382の収載 |
+|---|---|---|---|
+| Build P364集約 | `e3469437d7678339a859169fbbae0ec550794e56` — `1e5e2a561d03928f5fd3ae97330b6f395a00c70b` / 05:40:33 | `codex/returns/build.md` — `0693ac873e5984478dfdc1860009e3b489fc9f4f` | commitは7 pathを変更。P364の時刻はB16 P382 commit時刻05:41:19より前で、P382はこのcutoff後。新規記録にもP382完全SHAなし。 |
+| B1 P382 | `137f03fa14ecb6264cbf5b6dfdd6ebb65dd1a84c` — `0ef4f6818f8b7d6f162f60c5bbbb44d8e18472a5` / 05:37:13 | `codex/returns/businesses-1-15.md` — `933dbf5db49e21aa6cf4da744a393c7fc82489c9` | B16 P382の報告前のcutoff。P382 SHAなし。P381についてはHQ P371にあるtupleを記録するが、これはP382収載ではない。 |
+| B51代替P427 | `3905ae6d02d3af983b7fa395c8ac09fbf934e2ed` — `35c9cc72d20e77cdcc750146c3a70e80a44b6a3e` / 05:33:05 | `codex/returns/businesses-51-100.md` — `29d366fa0018f31e5dc742f9740d20da975c5bbd` | P382 SHAなし。代替laneで、通常laneの証拠ではない。 |
+| HQ P371 | `8a3816aef669c4a0fc78b80f184a3db911497631` — `9c9a37081ffa4ac23af8ee89c2154bcfbb2e50ec` / 05:35:20 | `codex/returns/hq.md` — `bad23bf98a90b8a265a92d961e7e5c7cc493f869` | P381のB16完全tupleは本文にあるが、説明はP380本文・既存Build/B1確認を記述。P381の独立HQ検証は未確認。P382 SHAなし。 |
+| Commercial（subjectはP372照合） | `3d283ebf7cffe3c9d6e8d92678caf8dea92e6130` — `4e36e798527aadc33d60a3867aa2f83a00fd3216` / 05:35:27 | execution `codex/returns/commercial-execution.md` — `f91581efc7c48cfed2b15102cbd7a87cba332237`; handoff `codex/returns/commercial-owner-handoff.md` — `3d7ca10504d1be50f0fa6b62ded714b455ca7f20`; division `divisions/commercial-execution.md` — `79b9bafbb503e8999729ffbf5baf5c0ac999ecf1` | P382 SHAなし. B1 P382本文の「Commercial P373」とcommit subjectのP372照合差は原典未取得で未解決。tracker正本未取得。 |
+| CORE P394 | `d41a42e288a5b7355b1d4acd3d9a5ea460883844` — `3a130970f2abf390c456e91cd98fbf1165e52feb` / 05:33:53 | `codex/returns/core.md` — `5e4af663244819044b292c52363df62bb82308a1` | P382 SHAなし。Windows原票11群未確認、CMD1020 `BLOCKED`。 |
+| Clarify固定ref | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | Clarify項目4は未解決。 |
+
+Build P364が変更した全7 pathのblobもtreeで照合した。`acceptance/checklist-20.md` — `25d7c63de589ab7d44ff51c025a823017f5a9bd4`、`codex/returns/build-out/FINAL-v2.md` — `c692e97c5269cf0f161e300acd6f9d97c336c70e`、`codex/returns/build-out/checklist-proposal.md` — `cb3d523acabb2752274e1d854f4fba7b4c10ef53`、`codex/returns/build-out/jobs-dossier.md` — `9da76fb7335c1d7f994f338de0d438556c031221`、`codex/returns/build.md` — `0693ac873e5984478dfdc1860009e3b489fc9f4f`、`codex/sessions/registry.md` — `2dc626c32d7b59084fe4005ae497d9a3bfb2081b`、`operations/stability-ledger.md` — `3059bb31ebed31ac67d62b93a98f23ace5ba3bd7`。
+
+### 読了後の後着cutoff
+
+再測定でB51代替とCOREが前進したため、開始cutoffとは分けてfetchし、最新本文・親・path/blobを確認した。
+
+| 後着レーン | commit — parent / Git時刻(JST) | 実読path — blob | P382確認 |
+|---|---|---|---|
+| B51代替P428 | `c5fe56b555d381e1588f3cf00597c24142d20ced` — `3905ae6d02d3af983b7fa395c8ac09fbf934e2ed` / 05:49:31 | `codex/returns/businesses-51-100.md` — `92fe21ca9c16e722c09888461eb2bb34d1a33128` | P427完了本文の照合追記で、P382 SHAなし。代替laneのまま。 |
+| CORE P395 | `0b7bde4eb01532e090ed3b46b251f933ddb8c091` — `d41a42e288a5b7355b1d4acd3d9a5ea460883844` / 05:50:17 | `codex/returns/core.md` — `581fe029347eaa1a9e6b0b1adcb39afe806d6140` | P394完了本文のGit照合追記。P382 SHAなし。Windows原票11群とreceipt未確認、CMD1020 `BLOCKED`。 |
+
+後着の2文書も公開Git返却間の照合であり、業務原票・owner/claim・receipt/QAの独立確認ではない。B51代替を通常laneの根拠に扱っていない。
+
+### 未解決事項・境界
+
+番号差P374相当／P373相当は訂正原典がなく未解決。P381の独立HQ検証は未確認。P210 cutoff表不一致とClarify項目4も未解決のまま維持。P210/P215/CAPEX-015・既知の誤ラベル/parent/blob差の訂正原典、特別5件を含む35事業の現行原票・owner/claim・receipt/QA、Clarify #4の訂正commit/private ref inventory、B04/B06・checklist・NEXT_ACTIONS根拠、既存7 jobの履歴・receipt・監査・宛先照合・7日安定記録、Windows原票11群とCMD1020根拠、Commercial trackerの正本・custodian・公式照合日、B51通常laneの独立ref・本文・業務証跡は未取得または未確認。未取得を推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル設定は変更していない。
+
+**やりのこしたことは？（巡回383相当）** P374/P373番号差の訂正原典、P381の独立HQ検証、P210訂正原典、Clarify項目4の訂正根拠とprivate ref inventory、各事業の現行原票・owner/claim・receipt/QA、B04/B06等の根拠原票、既存job・Windows/CMD1020・Commercial tracker・B51通常laneの独立証跡の取得・照合が残る。
+
+### 追加後着cutoff — Build P365・HQ P372
+
+上記の開始cutoffとB51代替P428・CORE P395の確認後にrefが進んだため、BuildとHQを別の後着cutoffとしてfetchし、本文・親・path/blobを照合した。
+
+| 後着レーン | commit — parent / Git時刻(JST) | 実読path — blob | P382相当の扱い |
+|---|---|---|---|
+| Build P365 | `489503ba693f0fe72431224aa0978f71ead81387` — `e3469437d7678339a859169fbbae0ec550794e56` / 05:51:34 | `codex/returns/build.md` — `7534c18409c75501501bf2a5be2f43d60cb3ec6b` (変更pathはBuild P364の7 path) | 本文にB16 P382相当の完全SHA・parent・path/blobを記載。P381相当の独立HQ確認に関する差異も未解消と明記。Build集約文書への収載確認であり業務原票・owner/claim・receipt/QAの独立確認ではない。 |
+| HQ P372 | `1a4b2b1b360403ba6b60abde52d0c635fe1e5b4c` — `8a3816aef669c4a0fc78b80f184a3db911497631` / 05:51:45 | `codex/returns/hq.md` — `b66c7bcde0f9308ba5d4050e855fadfdfdddb54b` | 本文にB16 P382相当の完全SHA・parent・path/blobとP381相当の説明範囲との差を記載。P381の独立HQ検証は依然未確認で、P382収載の記録をP381の独立検証と読み替えない。 |
+
+これらの後着記録は、先の開始cutoffがP382以前だったという時系列判断を変えない。開始時点以降に到着したBuild P365・HQ P372の文書収載として区別した。
+
+さらに読了後、B1とCommercialも別cutoffへ進んだため、それぞれの新しい本文を追加確認した。
+
+| 後着レーン | commit — parent / Git時刻(JST) | 実読path — blob | P382相当の扱い |
+|---|---|---|---|
+| B1 P383 | `2e07cc56611ab8e42a61a03bf9670dd874b738b4` — `137f03fa14ecb6264cbf5b6dfdd6ebb65dd1a84c` / 05:52:55 | `codex/returns/businesses-1-15.md` — `7a4fd21849b99118ea097ee97d191ed4a0978b53` | B16 P382相当のSHA・parent・path/blob完全tupleを記載し、Git実体と一致。公開返却文書間の参照。 |
+| Commercial P373 | `ffc1e9516893773db253834ffa6045cea7eb0fe4` — `3d283ebf7cffe3c9d6e8d92678caf8dea92e6130` / 05:53:33 | `codex/returns/commercial-execution.md` — `e489be939dd1f1813f0722e1838265b6d0706bbe`; `codex/returns/commercial-owner-handoff.md` — `0c03322480e8889b9ba5261e44519e6dbc86b052`; `divisions/commercial-execution.md` — `ed5806d6bd0238b894cdbb364262a74ff6df4079` | 本文の関連ref snapshotはB16 P382を挙げるが、P382の独立した完全tuple収載・検証行は確認できず。tracker正本・custodian・公式照合日は未取得。 |
+
+B1 P383はP382の後着文書収載として確認したが、業務原票・owner/claim・receipt/QAの独立証明ではない。Commercial P373は新しい文書であるものの、snapshotにrefを挙げることを完全tuple検証と読み替えていない。P374/P373の巡回番号差は訂正原典なしで未解決のまま。
