@@ -3583,3 +3583,13 @@ Build P278完了本文のSHA・blob照合に加え、初回測定cutoffと後着
 巡回279の後着HQ P286：commit `3df90431ca1d69b408ededb86d65a7b09ccafc78` / parent P285 `183127c04466a804979765128957462422facc1a` / `codex/returns/hq.md` blob `33e1b98a465b6b950e8c3fcf5f098a22cb7e655b`。P298の参照混在と訂正原典未取得を継続記録。後着cutoffの登録・詳細は `codex/returns/build-out/patrol-279.md`。
 
 巡回279の後着B51代替P330相当：commit `2c13ee8139c3e9c7ff14cd923d3df433ac3ebcdf` / parent P329 `c23882a4972389517a0eab016c8f109785f09e84` / `codex/returns/businesses-51-100-patrol330.md` blob `423da12a7aaddfa2fd77ab4951a08b79dff31c45`。P329参照整合の最小要旨を読了。通常B51 lane・業務原票は未取得。詳細 `codex/returns/build-out/patrol-279.md`。
+
+## 巡回280
+
+巡回279完了SHA `b053f58bdab0c410e05e2a6b873bb30fdea9363a`・本文blob `ad656bd6a03d0e7f89d1070552603fc15b9568b2`を照合。開始時のHQ P286、B1 P299、B16 P299、B51代替P330、商業P301、CORE P304、clarify tipは巡回279から不変。新規cutoffの返却なし。未解消事項・各commit/path/blobと判定境界は `codex/returns/build-out/patrol-280.md`。
+
+巡回280作業中の後着CORE P305：commit `ff914eea97372c884be041cadd5fa4fc4435f8c9` / parent P304 `abcd22bec0d43ba1c7058946f47c2a47a330bfd1` / `codex/returns/core.md` blob `8da121ca22a80fa61630dddc71209528468afbd7`。HQ P286はP304を参照する先行cutoffであり、P305をHQ検証済みとは扱わない。詳細 `codex/returns/build-out/patrol-280.md`。
+
+巡回280作業中の後着・事業1–15 P300：commit `62ed0285490841fd3342b8400205b6a5c01cf9c6` / parent P299 `d417cdd74a7d9cfb560a34ca0269e31ea779e47d` / `codex/returns/businesses-1-15.md` blob `0a61071c3acb83529be2125d7a2124baaa028e7f`。P299/P297の後続文書参照と既知不整合のcutoff確認。業務原票・owner/claim未取得、判定変更なし。詳細 `codex/returns/build-out/patrol-280.md`。
+
+巡回280後着B51代替P331相当：commit `f5450d78a840ceae56e6c6661d9e154767dc4f08` / parent P330 `2c13ee8139c3e9c7ff14cd923d3df433ac3ebcdf` / `codex/returns/businesses-51-100-patrol331.md` blob `c5b6ce6678baf144611f53f6674ab533e2c48f96`。最小要旨を読了。P330参照一致の報告で、通常lane・業務原票は未取得。詳細 `codex/returns/build-out/patrol-280.md`。

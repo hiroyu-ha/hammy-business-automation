@@ -1982,3 +1982,11 @@ receipt・設定監査・宛先event・同一業務/idempotency keyの独立重�
 集約文書更新を記録。B16 P299・商業P301・CORE P304は文書cutoffとして読了。新しい7日安定日の成立証跡、job receipt、宛先側独立重複照合は取得していないため、連続安定記録は加算しない。STOP/HOLD50維持、ジョブ操作なし。詳細は `codex/returns/build-out/patrol-279.md`。
 
 巡回279後着cutoffとしてHQ P286を文書実読した。7日連続安定の独立証跡・追加成立日は確認できず、安定日数の加算なし。ジョブ運用変更なし。記録：`codex/returns/build-out/patrol-279.md`。
+
+## 2026-12-04 — 巡回280
+
+返却refの再測定で新規前進なし。新しい安定性証拠・receiptがないため7日記録の日数加算なし。ジョブ設定変更なし。詳細 `codex/returns/build-out/patrol-280.md`。
+
+巡回280作業中に後着CORE P305を読了。新しい安定日証拠・ジョブreceiptなしのため7日安定記録への加算なし。詳細 `codex/returns/build-out/patrol-280.md`。
+
+巡回280作業中に後着B1 P300を読了。安定証跡の更新なし、7日連続記録への加算なし。詳細 `codex/returns/build-out/patrol-280.md`。

@@ -5641,3 +5641,13 @@ P278完了本文・SHAを開始時Build先端で照合し、後着B16 P299（`d2
 #### 巡回279の後着B51代替P330
 
 B51代替P330相当（`2c13ee8139c3e9c7ff14cd923d3df433ac3ebcdf`、`codex/returns/businesses-51-100-patrol330.md` blob `423da12a7aaddfa2fd77ab4951a08b79dff31c45`）の最小要旨を実読。P329参照のcommit/parent/path/blob一致を報告する一方、業務原票・owner/claim・5事業/item08の原票は未取得。通常B51 laneの確認にはならない。詳細：`patrol-279.md`。
+
+#### 巡回280の再測定
+
+巡回279完了SHA `b053f58bdab0c410e05e2a6b873bb30fdea9363a` と完了本文を照合。開始時再測定ではHQ P286、B1 P299、B16 P299、B51代替P330、商業P301、CORE P304、clarify tipのいずれも巡回279記録から前進なし。後着として既に記録したcutoffを維持し、新規到着やHQ検証済みの範囲を推測していない。未解消事項とcutoff詳細は `patrol-280.md`。
+
+- 追加の後着としてCORE P305（`ff914eea97372c884be041cadd5fa4fc4435f8c9`、`codex/returns/core.md` blob `8da121ca22a80fa61630dddc71209528468afbd7`）を別cutoffで実読。HQ P286はCORE P304を参照する先行cutoffで、P305のHQ検証済み証拠ではない。Windows 0/11・CMD1020 `BLOCKED`と各種原典/運用証跡の未取得が続く。詳細 `patrol-280.md`。
+
+- さらに後着した事業1–15 P300（`62ed0285490841fd3342b8400205b6a5c01cf9c6`、`codex/returns/businesses-1-15.md` blob `0a61071c3acb83529be2125d7a2124baaa028e7f`）を別cutoffで実読。P299/P297の後続文書参照と既知の参照不整合を記録する返却であり、業務原票・owner/claimの取得ではない。HQ P286はP300以前で、P300をHQ検証済みとは扱わない。詳細 `patrol-280.md`。
+
+- B51代替P331相当（`f5450d78a840ceae56e6c6661d9e154767dc4f08`、`codex/returns/businesses-51-100-patrol331.md` blob `c5b6ce6678baf144611f53f6674ab533e2c48f96`）の最小要旨を後着cutoffとして実読。P330参照一致を報告する一方、既報5件の明細、対象事業/item08の原票、通常レーンは未確認。詳細 `patrol-280.md`。

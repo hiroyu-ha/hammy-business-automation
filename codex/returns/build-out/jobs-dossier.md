@@ -1935,3 +1935,9 @@ Metadataの `completed` とrun/result ID一致は、宛先受領、業務適用�
 
 B16 P299・商業P301・CORE P304の公開返却文書を実読。既存7 jobの全履歴、配信receipt、設定監査、宛先側独立重複照合を新たに取得した証拠はない。ジョブ操作・設定変更は行っていない。CMD1020はBLOCKEDのまま。詳細・blobは `codex/returns/build-out/patrol-279.md`。
 - 後着HQ P286もP210等の原典、既存7 jobのreceipt/監査/独立重複照合、Windows/CMD1020証跡の未取得を継続記録。新しい運用証跡としては数えず、ジョブ変更なし。詳細：`patrol-279.md`。
+
+## 巡回280再測定
+
+各返却refに新しい進展なし。既存7 jobの全履歴・配信receipt・設定監査・宛先側独立照合について新規証跡なし。ジョブ変更なし。CMD1020は`BLOCKED`のまま。詳細 `codex/returns/build-out/patrol-280.md`。
+- CORE P305の後着本文も既存7 jobの全履歴・delivery receipt・監査・独立重複照合の新証跡を含まず。CMD1020 `BLOCKED`維持、操作なし。詳細：`patrol-280.md`。
+- B1 P300の後着本文にも7 jobのreceipt・設定監査・宛先側独立重複照合を裏付ける新証跡なし。運用変更なし。詳細：`patrol-280.md`。
