@@ -1630,3 +1630,7 @@ HQ P313、B1 P330、B16 P326、B51代替P365相当、商業P324、CORE P338をcu
 作業中後着HQ P319表記commit `72716e42155415a8fc67882eac8bdda8155a24e4` も別cutoffで実読。追加本文に独立HQ P319検証節は確認できず、判定・PASS据置き。詳細 `patrol-313.md`。
 
 後着B16 P332、B51代替P373相当を本文確認し別cutoffで記録。B51通常lane未確認、P210/Clarify #4等未解決。判定・PASS据置き。詳細 `patrol-313.md`。
+
+巡回314開始cutoff（HQ P320、B1 P334、B16 P332、B51代替P373相当、商業P329、CORE P345）を実読。B51通常lane・業務一次証跡未確認。P210/Clarify #4未解決。20項目判定・PASS据置き、STOP/HOLD50維持。詳細 `patrol-314.md`。
+
+後着B51代替P374を別cutoffで実読。P372 SHAの指示文誤記と実測SHAの相違を記録し、訂正commitは未確認。通常B51 lane未確認、判定/PASS据置き。詳細 `patrol-314.md`。

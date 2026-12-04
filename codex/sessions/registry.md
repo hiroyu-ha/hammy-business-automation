@@ -3846,3 +3846,7 @@ HQ/BuildのP329記述差とB16 P324/P325番号差は原典未取得で未解消�
 さらに後着HQ commit `72716e42155415a8fc67882eac8bdda8155a24e4`（P319表記）を別cutoffで実読。本文は既存cutoffの整理で、独立HQ P319検証節は確認できず。詳細 `patrol-313.md`。
 
 追加後着B16 P332 `6e21ceb312977297b9c79b01f1ef4f074ea5101e`・B51代替P373相当 `7cdfa8a4f3fd52f305b39a2cc1137f395db5b800`を別cutoffで実読。通常B51 laneは未確認。詳細 `patrol-313.md`。
+
+巡回313完了SHA `c7507f7118348f5d4cbf0487f00b040b698eae1e` は開始時build-out先端と一致。開始cutoff HQ P320/B1 P334/B16 P332/B51代替P373相当/商業P329/CORE P345を実読。詳細・未解決事項は `../returns/build-out/patrol-314.md`。
+
+後着B51代替P374 `e5158499c5c0f874d315e24b5a4f4f2a777cdda7`を別cutoffで実読。指示文P372 SHAと実測P372の不一致を記録、訂正commit未確認。通常lane未確認。詳細 `../returns/build-out/patrol-314.md`。
