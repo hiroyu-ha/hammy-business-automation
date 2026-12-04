@@ -8810,3 +8810,69 @@ B51通常名元laneの現状も再確認した。`codex/businesses-51-100-return
 Build P275の誤ラベルとCORE P299の誤ラベルについて、今回追加で取得できた訂正commit・依頼・承認・作成元原典はない。Git履歴で確認した範囲とDriveの限定検索結果を超えて、private source全体を検索済みとは扱わない。特別5件を含む全35事業の業務原票、current owner/claim、receipt/QAも今回取得しておらず、すべて未取得のまま維持する。
 
 **やりのこしたことは？（巡回299・後着cutoff）** Build P275/CORE P299誤ラベルと巡回298表誤対応の作成元訂正原典。特別5件・全35事業の現行原票、owner/claim、receipt/QA。P210/P215・CAPEX-015・B1 P283 parent・B16 P276/Build P262・B51 P304/P303等の訂正原典。Clarify #4/private ref inventory、B04/B06・checklist・NEXT_ACTIONS根拠。job履歴/receipt/監査/宛先照合/7日安定、Windows原票11群/CMD1020、商業tracker正本、B51通常laneの証跡。Build P278のP297完全一式の直接確認、および後続HQ/Build cutoffでの収載確認も残る。
+
+## 巡回300 — P299完了照合・後続cutoffと原典残件の再確認（2026-12-04 JST）
+
+### P299完了SHA・本文の再照合
+
+開始時`git ls-remote origin`で自部門先端`d21ed2e212a6dceafbb29220cb60b19ffb68522e`を実測し、本部報告の巡回299完了SHAと一致した。P299はP298 `6204e6759086a4587bc131113d920f16e9538e8d`の子、subject `Record patrol 299 downstream cutoff checks`、author/committerは`LPアトリエハマ <lpatorieham@gmail.com>`、author時刻は2026-12-04 10:45:28 JST。`codex/returns/businesses-16-50.md`のP299時点blobは`ee6ed9655e95253e325e25c40536db612e7af90b`。本文末尾まで実読し、P297後続cutoff・誤ラベルと未取得事項の記載を確認した。
+
+### 後続cutoffでのP299／P297参照
+
+| lane / cutoff | commit / parent | 実読path — blob | 今回確認した範囲 |
+|---|---|---|---|
+| Build P280 | `f7c877ada6e4760be1d0bba366417d7b4e76272f` / P279 `b053f58bdab0c410e05e2a6b873bb30fdea9363a` | `codex/returns/build-out/patrol-280.md` — `60f1e9a5d806202c65003933e6016fa6014a6098` | P280表にB16 P299の完全SHA・parent P298・path/blobがあり、実値と一致。Buildの現行treeではP297完全参照は累積`patrol-277.md` blob `c92a9f4ed832cb5f7236384f206b2827e6a2a9a0`およびregistry blob `7269b74966e1d9be34dcff83ab5fe383107a35f7`に保持される。P280の新しい表がP297自体を独立再検証したとは扱わない。|
+| HQ P286 | `3df90431ca1d69b408ededb86d65a7b09ccafc78` / P285 `183127c04466a804979765128957462422facc1a` | `codex/returns/hq.md` — `33e1b98a465b6b950e8c3fcf5f098a22cb7e655b` | 累積cutoff本文にB16 P299の完全SHA・parent・path/blobがあり、P297の完全SHA・parent・path/blob行も保持。文書上の収載を確認。P299についての独立業務原票検証とは扱わない。|
+| B1 P300 | `62ed0285490841fd3342b8400205b6a5c01cf9c6` / P299 `d417cdd74a7d9cfb560a34ca0269e31ea779e47d` | `codex/returns/businesses-1-15.md` — `0a61071c3acb83529be2125d7a2124baaa028e7f` | 最新本文を実読。累積部にはP297の完全行があるが、P300の後着節でB16 P299の完全SHA・blob一式は確認できない。業務原票の確認ではない。|
+| B51–100代替P331 | `f5450d78a840ceae56e6c6661d9e154767dc4f08` / P330 `2c13ee8139c3e9c7ff14cd923d3df433ac3ebcdf` | `codex/returns/businesses-51-100-patrol331.md` — `c5b6ce6678baf144611f53f6674ab533e2c48f96` | 10行の本文を実読。B16 P299への巡回番号の言及はあるが、P299の完全SHA/path/blob一式はない。代替laneであり通常B51 laneを裏付けない。|
+| Commercial P301 | `0fdf984f3c0da7cbe00cefd049875987c96b2d67` / P300 `3788ab5dc46240df37b508e2dbc5c9fe25a8bec4` | `commercial-execution.md` — `0eaf879894af11aabb8febf9bd1df3cdb954d117`; `commercial-owner-handoff.md` — `8fb9e188f44ebf5363f9d595a515df14c3f89ee3`; `divisions/commercial-execution.md` — `bc673134adc99ed4e6c148cc0457a9469e43a821` | 3文書の更新内容を実読。P297/P298等の過去文書参照の記録はあるが、P299の完全SHA/path/blob一式を新規収載したとは確認できない。正規tracker・担当claimの証跡でもない。|
+| CORE P305 | `ff914eea97372c884be041cadd5fa4fc4435f8c9` / P304 `abcd22bec0d43ba1c7058946f47c2a47a330bfd1` | `codex/returns/core.md` — `8da121ca22a80fa61630dddc71209528468afbd7` | 最新追記を実読。P297/P298等の累積参照・既知差分が残る。P299の独立した完全参照一式や新しい業務receiptは確認できない。Windows原票0/11、CMD1020 `BLOCKED`はCore返却本文の記載として扱う。|
+
+Build P280自身がP299のSHA・parent・path/blobを記録し、HQ P286の累積本文にもP299の完全行があるため、両cutoffで文書上の収載を確認した。一方、P297の完全行はHQ P286に保持され、Build現行treeではP277本文とregistryに保持される。P280自身の新規本文ではP299行が確認できるが、P297は過去cutoffの累積記録であり、P280がP297を新しく独立検証した証拠にはしない。B1 P300、B51代替P331、Commercial P301、CORE P305の本文を比較したが、そこからP299の完全な新規収載や業務原票の受領は認定しない。Git記録時刻と本部画面上の完了時刻も同一視しない。
+
+### 返却作成中に進んだcutoff（別記）
+
+追記準備中の再`git ls-remote`でHQ、B51代替、Commercial、COREが前進していたため、fetchして追加分を実読した。初回refに遡及していない。
+
+| 後着lane / cutoff | commit / parent | 実読path — blob | P297 / P299の確認範囲 |
+|---|---|---|---|
+| HQ P287 | `f7813ce6f17291fa4db85b199ae0d1ed978330f5` / P286 `3df90431ca1d69b408ededb86d65a7b09ccafc78` | `codex/returns/hq.md` — `b9f3f78e0c16907ffbecd1b12290b82ac5d5183b` | P287累積本文のP299行に完全SHA・parent・path/blobを確認。P297の完全行はP286までの累積cutoffにあり、P287新節での新たなP297独立再照合ではない。業務原票検証ではない。|
+| B51代替P332 | `ee6a9be08e39f1f59da063a321aa689dc57fefdb` / P331 `f5450d78a840ceae56e6c6661d9e154767dc4f08` | `codex/returns/businesses-51-100-patrol332.md` — `f7d902d14f5b6a94c5ef6dfc400ec7c6849d450e` | P331のBuild P280/HQ P287参照を照合した短い要旨。P297/P299の完全SHA/path/blob一式なし。代替laneであり通常B51 laneの確認ではない。|
+| Commercial P302 | `3ae281d5891d5d9d976156e4a8a8388b54962d06` / P301 `0fdf984f3c0da7cbe00cefd049875987c96b2d67` | `commercial-execution.md` — `c5e3faf5c377a39985a8c81918a8b7f10e288602`; `commercial-owner-handoff.md` — `62b594664083e60067e625c626f56648cbc1f640`; `divisions/commercial-execution.md` — `4e874b3b64b7a363ec8082fe63e2101f1fd22551` | P302のsource-check追記を実読。P297/P299の完全な新規B16参照行は確認できず、正規tracker・現owner/claim・公式照合日の業務原票も未取得のまま。|
+| CORE P306 | `be5d6aa2fc6e2b5061953f10b2af42ee028c19e4` / P305 `ff914eea97372c884be041cadd5fa4fc4435f8c9` | `codex/returns/core.md` — `cd6d3560abe4f6d9f586a401bf7774c86f454331` | P306本文の表にP299の完全SHA・parent・path/blob行あり。P297の完全行は過去の累積節に残るが、P306の新しい記述による独立再照合ではない。Windows/CMD1020の原票受領を追加するものではない。|
+
+従って後着HQ P287とCORE P306にはP299の完全な文書参照がある。P297の完全参照は過去cutoffの累積記録として保持され、P280/P287/P306の各新規節がP297の業務証跡を独立確認したとは扱わない。B51代替P332とCommercial P302は該当する完全な新規B16参照を追加しない。P299/P297のGit文書収載と業務原票・owner/claim・receipt/QAは別判定のまま。
+
+### 未取得原典の限定再検索
+
+Driveで v79 `20261130_0216_COMMON_MASTER_INDEX_v79_openrange.md`（更新2026-11-29 17:44 UTC）、監査overlay v81（更新2026-12-04 01:11 UTC）、HQ master delta v42 `20261128_1645_HQ_MASTER_DELTA_v42_E承認入力結合と取引受入`（更新2026-12-04 01:46 UTC）を検索・取得し、索引／master deltaの文書であることと更新時点を確認した。これは個別取引行・receipt・writer auditの原票そのものではない。v42に各特別事業コードとowner/claim/QA関連語の記載はあるが、顧客・個人情報を返却へ転記せず、記載だけで現行owner/claimやreceiptの独立確認済みとはしない。Drive上のネイティブSheet「事業進捗ダッシュボード」はmetadataと`事業別進捗!A1:AA1`の見出しだけをread-onlyで確認した（更新2026-12-03 23:49:00.604Z）。見出しにあるのは事業段階・最終更新等で、owner/custodian/claim/receipt/QA/公式照合日/最新照合日の専用列は確認できない。データ行は読まず、個別事業の値や人物情報は取得・転載していない。これはヘッダー確認で、別の業務原票がないことを意味しない。
+
+限定Drive検索では、B20のcurrent-row検索に匿名・非本番QAシートv76とmaster/index類が返り、production-writer検索ではHQ master delta v42が返った。v76は本番writerの証拠ではない。B35/B44検索はCORE index・作業ログ等、B41/B45の決定・移管検索は直接候補なし。P210/P215/CAPEX-015の訂正原典検索とBuild P275/CORE P299誤ラベル訂正原典検索は各0件。Clarify #4/private ref検索は監査overlay index等の候補のみ、Windows 11群/CMD1020検索はmaster/index候補のみで、個別の訂正記録・private inventory・原票・receiptは取得していない。検索は限定的であり、Drive全体やprivate保存先を網羅したとは主張しない。
+
+Build P275・CORE P299の誤ラベル、P298の参照混在については、取得済みGit履歴に作成元訂正commitがなく、今回の限定Drive検索でも訂正原典は特定できなかった。未解消のまま維持する。特別5件および全35事業の現行原票・current owner/claim・receipt/QAは未取得。P210/P215/CAPEX-015、B1 P283 parent、Build P262/P276等の訂正原典、Clarify #4/private ref全件inventory、B04/B06・checklist/NEXT_ACTIONS根拠、既存job履歴・receipt・監査・宛先照合・7日安定、Windows原票11群/CMD1020、商業tracker、B51通常laneも継続未取得・未解消。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job・queue・モデル・設定変更なし。
+
+**やりのこしたことは？（巡回300）** Build P275・CORE P299誤ラベルとP298参照混在の作成元訂正原典。特別5件と全35事業の現行原票、owner/claim、receipt/QA。P210/P215/CAPEX-015、B1 P283 parent、B16 P276/Build P262等の訂正原典。Clarify #4/private ref全件inventory。B04/B06、checklist 05/06/08、NEXT_ACTIONS #5/#6の根拠原票。既存jobの全履歴・receipt・監査・宛先側照合と7日安定、Windows原票11群/CMD1020、商業tracker正本・担当claim、B51通常lane。P297は後続HQ/Buildの文書cutoffへの収載を確認したが、独立業務検証ではない。
+
+### 巡回300追記 — 作業中に到着したBuild P281・事業1–15 P301（別cutoff）
+
+P300本文作成中に`git ls-remote`でBuildと事業1–15のrefが前進したため、後着分を別cutoffとしてfetchし、本文・parent・path/blobを実読照合した。以下は文書参照の照合であり、業務原票・受領・独立受入の確認ではない。
+
+| lane / cutoff | commit / parent | 実読path — blob | P297 / P299の確認範囲 |
+|---|---|---|---|
+| Build P281 | `0a75c94b404f84acc5a59c429d23921b970784c5` / P280 `f7c877ada6e4760be1d0bba366417d7b4e76272f` | `codex/returns/build-out/patrol-281.md` — `8a2877054f1e655062220bcb0f137b4834f610ff` | P281本文の表はB16 P299 `d21ed2e212a6dceafbb29220cb60b19ffb68522e`、parent P298 `6204e6759086a4587bc131113d920f16e9538e8d`、path `codex/returns/businesses-16-50.md`、blob `ee6ed9655e95253e325e25c40536db612e7af90b`を記載。文書cutoff収載を確認。P297の完全行はBuild P277/registryからの累積記録で、P281の新規独立検証とは扱わない。|
+| 事業1–15 P301 | `963ff445cbda08a21fc4eab02feee2a5b4e6d404` / P300 `62ed0285490841fd3342b8400205b6a5c01cf9c6` | `codex/returns/businesses-1-15.md` — `6ce2c1beadc29cbeb6f2fd4991d98ae79058981e` | P301本文・差分を実読。累積本文にB16 P299の完全行があるが、P301の新規cutoff本文はP300を対象とする。P297についても新たな独立再照合とは確認できない。|
+
+限定Drive検索`P298 mixed references correction original Build P277 HQ P284`は0件だった。これは指定語による検索結果であり、Drive全体・private保存先を網羅した検索ではない。Build P275/CORE P299の誤ラベル、P298の参照混在、P210/P215/CAPEX-015等の訂正原典は、今回も作成元原票・訂正commitを取得できず未解消として維持する。
+
+**巡回300時点のやりのこし** Build P275・CORE P299の誤ラベルとP298参照混在の作成元訂正原典。特別5件と全35事業の現行原票・owner/claim・receipt/QA。P210/P215/CAPEX-015、B1 P283 parent、B16 P276/Build P262、B51 P304/P303等の訂正原典。Clarify #4/private inventory、B04/B06・checklist・NEXT_ACTIONSの根拠原票。既存job履歴・receipt・監査・宛先照合・7日安定、Windows原票11群/CMD1020、商業tracker、B51通常laneの証跡。P297のBuild/HQ累積文書収載は確認済みだが、新規独立業務検証を示すものではない。
+
+### 巡回300追記 — 最終再測定後着HQ P288・B51代替P333（別cutoff）
+
+最終`git ls-remote`でHQとB51代替refがさらに前進していたためfetchし、後着cutoffとして本文・parent・path/blobを確認した。
+
+| lane / cutoff | commit / parent | 実読path — blob | P299/P297の確認範囲 |
+|---|---|---|---|
+| HQ P288 | `1cdea9b977f63cfd4038c6834b36bf89f0d0b63c` / P287 `f7813ce6f17291fa4db85b199ae0d1ed978330f5` | `codex/returns/hq.md` — `584cc755cf1ecf3381b3cba0ed45819d3afbb99a` | P288の新規節はB16 P299 `d21ed2e212a6dceafbb29220cb60b19ffb68522e`、parent P298 `6204e6759086a4587bc131113d920f16e9538e8d`、path・blob `ee6ed9655e95253e325e25c40536db612e7af90b`をcutoff表に記載し、実値と一致。文書上のP299参照を確認。これは業務原票やowner/claim・receipt/QAの独立検証ではない。P297の完全参照は累積する前段節の記録で、新規P288本文による再検証とは区別する。|
+| B51代替P333 | `7d551ef6c958f7538670c88f63c65e6c5045d559` / P332 `ee6a9be08e39f1f59da063a321aa689dc57fefdb` | `codex/returns/businesses-51-100-patrol333.md` — `183b4ee72d5c0f233e82ef9f25a0d5e632d98940` | 10行の最小要旨を実読。P333はBuild P281、HQ P288、B1 P301、Commercial P302、CORE P306によるP332参照を記載するが、B16 P299/P297の完全なSHA・parent・path/blob行を新規追加しない。代替laneであり通常B51 laneや業務原票の証明ではない。|
+
+これで、Build P281とHQ P288の文書cutoffにP299の完全参照があることを確認した。P297についてはBuild P277/registryおよびHQの累積本文で既存の完全行を確認できるが、今回のP281/P288追記をP297の独立した業務検証とは扱わない。B51代替P333は後着cutoffとして区別した。P298の参照混在・Build P275/CORE P299の誤ラベルを解く作成元訂正原典、ならびに35事業の現行業務原票等は今回も取得できず、未解消・未取得のまま維持する。
