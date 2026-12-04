@@ -10712,3 +10712,31 @@ HQ・Buildを開始時実測refからfetchしたところ、どちらも開始�
 既存の未送信キューは開かず、閲覧・編集・送信・削除・再送・実行をしていない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job、queue、runner、model、settingsの変更なし。
 
 **やりのこしたことは？（巡回355）** Windows原票11群とprivate manifest/receiptの受領実態・群別照合、CMD1020証跡一式の取得、P210/P214/P283訂正根拠とClarify項目4の訂正commit/private refs、owner/claim記録、既存7 jobのread-only監査・receipt・宛先照合・7日安定証跡、CORE item 16/19の権威記録、商業tracker一次原票、B51通常laneの正規ref・本文を取得して照合する。
+
+## 巡回356 — HQ/Build cutoff差分と受入台帳
+
+### 巡回355照合と開始時実測
+
+巡回355完了本文の報告SHA `92ca4da8f1c28ebb0cd0a4c19fbb261b2528b779` は、巡回356開始時の `git ls-remote origin refs/heads/codex/core-return` と一致した。巡回355本文を実読し、HQ P328・Build P321をfetch後の後着として記録したこと、Windows原票11群の受領内訳未確認、CMD1020 `BLOCKED`、P210・Clarify項目4未解決を確認した。
+
+開始時の実測先端はCORE `92ca4da8f1c28ebb0cd0a4c19fbb261b2528b779`、HQ `8de838193e23e676d42808814d1986b2c67dd064`、Build `46e7e49685eb3d7fc5a6b3cdbd3845bd4a1e1ade`。COREは指定された355報告SHAと一致。実refはHQ P329、Build P321だった。依頼にあるHQ P328は開始先端のparent、Build P322は未着であり、番号を実refと混同せず、それぞれの文書cutoffを確認した。
+
+### 指定cutoffと最新開始cutoff
+
+| レーン / cutoff | commit / parent | 実読path — blob | 収載・差分の確認 |
+|---|---|---|---|
+| HQ P328（指定cutoff・P329のparent） | `b9017f05c979b40455a755b627ae9b39e46fee1d` / P327 `c4131c336f7477092679ed9a2b1c52907737b173` | `codex/returns/hq.md` — `9c0a51ee8a8e620d6d588f12f71710b1b3604191` | P328本文はP327からの追加cutoff記録。本文中の後着CORE P354を別cutoffとして記録。 |
+| HQ P329（開始時の最新先端） | `8de838193e23e676d42808814d1986b2c67dd064` / P328 `b9017f05c979b40455a755b627ae9b39e46fee1d` | `codex/returns/hq.md` — `1171209a3be8016b55505f791aa96806e75ae101` | P329の47行差分を実読。後続一覧にCORE P355およびBuild P321を扱う記載がある。これはHQ文書のcutoff記録で、原票・private receiptの取得証明ではない。 |
+| Build P321（開始時の最新先端） | `46e7e49685eb3d7fc5a6b3cdbd3845bd4a1e1ade` / P320 `7d143d3180ce45094050a651c30b24703f7c13ec` | `codex/returns/build-out/patrol-321.md` — `9c6660c3513065b075ffb44a70bed7e6910aa1a8`; `FINAL-v2.md` — `8961fa505f01fac8e23de668f96145cb1b6c519a`; `checklist-proposal.md` — `6eb9c75f64b8bce2ae11aef103f31dc3b2f02321`; `jobs-dossier.md` — `b6d90944f5276252f4e4a1b9c4d96607554bff72`; `registry.md` — `a1d2845e4a19c0601df4062bf54f788bf830b655`; `stability-ledger.md` — `7731e2f6f5c1d73ae5bcb5c53e018ed206fdd2f4`; `checklist-20.md` — `3647b5b2a7c80a24608a8bf48ef3b859064fec7c` | 7文書の集約差分を実読。Build P321の開始表はCORE P353/HQ P327までで、CORE P354は別の後着cutoffとして追記。CORE P355の収載は確認できない。 |
+
+Build P322は開始時のrefに現れず、未着として扱う。HQ P328は依頼されたcutoffとして実読したが、その時点での最新はP329。開始時の実ref P329/P321を、P328/P322指定へ置き換えない。P329がCORE P355とBuild P321を記録する箇所と、Build P321本文の開始cutoff/後着cutoff表は別資料・別cutoffである。画面上の作業完了表示はGit文書のみでは確認できない。
+
+### Windows原票11群・CMD1020と未取得
+
+今回読めたHQ/Buildの公開Git文書から、Windows原票11群の実受領数・群別の受領済み／未受領内訳、private manifest/receipt、個別原票は確認できなかった。したがって0/11等の値を置かない。群ごとの原本bytes、権威source/custodian/locator、receipt、SHA-256、size、取得UTC、run/cycle、execution ID、snapshot/mappingの照合も未了。CMD1020は `BLOCKED` 維持で、根拠原本または適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。
+
+P210 cutoff表不一致とClarify項目4は未解決。P210/P214/P283等の訂正原典、Clarify項目4の訂正commit/private refs、owner/claim権威記録、既存7 jobのread-only履歴・receipt・監査・宛先側照合・7日安定証跡、CORE item 16/19の権威記録、商業tracker一次原票、B51通常laneの正規ref・本文も未取得または未確認。原票の所在や持ち主は推測で補わない。
+
+既存未送信キューには触れていない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。job、queue、runner、model、settingsは変更していない。
+
+**やりのこしたことは？（巡回356）** Windows原票11群とprivate manifest/receiptの実受領確認・群別照合、CMD1020の証跡一式、P210/P214/P283訂正原典とClarify項目4の訂正根拠、owner/claim権威記録、既存7 jobのread-only証跡・7日安定証跡、CORE item 16/19、商業tracker一次原票、B51通常laneの正規ref・本文を取得・照合する。Build P322は未着のため、到着後に別cutoffとして確認する。
