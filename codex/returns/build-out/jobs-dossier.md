@@ -2037,3 +2037,10 @@ HQ P298、B1 P312、B16 P309、B51代替P347/P348、商業P311、CORE P320の本
 ## 巡回294
 
 HQ P300、B1 P314、B16 P311、B51代替P349/P350、商業P312、CORE P322の返却本文に、既存7 jobの全run履歴・配信receipt・設定監査・宛先側独立重複照合・7日連続安定を示す新しい運用原票は確認できない。安定記録据置き、job/queue/runner操作なし。CMD1020 `BLOCKED`、STOP/HOLD50維持。詳細 `patrol-294.md`。
+
+
+## 巡回295
+
+HQ P301、B1 P315、B16 P312、B51代替P350、商業P313、CORE P323の文書に、既存7 jobの全履歴・配信receipt・設定監査・宛先独立重複照合・7日連続安定を示す新しい運用原票は確認できない。安定記録据置き、job/queue/runner操作なし。CMD1020 `BLOCKED`、STOP/HOLD50維持。詳細 `patrol-295.md`。
+
+後着B51代替P351にも既存7 jobの運用原票・receipt・監査・独立照合・7日安定記録は追加されていない。job/queue操作なし。詳細 `patrol-295.md`。

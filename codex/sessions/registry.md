@@ -3697,3 +3697,10 @@ Build P280完了SHA/本文blob一致を確認後、HQ P287を別cutoffで実読�
 ## 巡回294（2026-12-04）
 
 開始時Build `93d0bea3dc648f2516d2686d0e84c2f8a3ec7aec` は巡回293報告と一致。HQ P300、事業1–15 P314、事業16–50 P311、事業51–100代替P349、商業P312、CORE P322およびClarify固定refを実測先端からfetchし本文を実読した。作業後着の事業51–100代替P350 `6d2b5e329f3e9f2cd571dd24ff0aa39672bf5642`（parent P349、本文blob `8adbf402083ce539c71f73f975e94859538d8bc0`）も別cutoffとして実読。P350は通常laneの返却や未取得の業務証跡を補わない。その他のrefは後着再測定で開始SHAから前進なし。詳細と残件は `../returns/build-out/patrol-294.md`。
+
+
+## 巡回295（2026-12-04）
+
+開始時 `codex/build-out` は `452c8cbd2a6ca502a317069fb4abe23873b33d46` で、巡回294完了SHAと一致。HQ P301 `1e8dae02098d3bad9817cfe5f62c4948edaf11b8`（blob `0e3392b716dbd2928c0de400cff815c42d9e758a`）、B1 P315 `f03e2f66d1849e9d45a80f789a6dbc1072c0ccd3`（`0672e6220c1771647d2ccd929eb786400f4c11f2`）、B16 P312 `e94ec026f7511640a3abeae6f7ded97135ee280d`（`8a06b987b6c0994b39cc9911ccf4aeaffdee76c8`）、B51代替P350 `6d2b5e329f3e9f2cd571dd24ff0aa39672bf5642`（`8adbf402083ce539c71f73f975e94859538d8bc0`）、商業P313 `b0748196b4f8a4deac6a346334756f8afc0ff0c0`（execution `7c691ba6d88f435fdddc84323747230f81f48278`、handoff `30635f8fbb44fefffce59da976ee0f515cd16d34`、division `207955d526c2d6e5ff7968907191cd3dd898e588`）、CORE P323 `aaccb5c68477303911a96f868de78c804bc71579`（`761e5367ca8ca2b5b865d5a531ded6bbaf6e7e69`）を個別cutoffで実読。Clarify固定ref `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` とblob `5fdb5184cf707299728e1dd0c491df254c274f7a` は変化なし。14:19頃の旧build先端`93d0bea3dc648f2516d2686d0e84c2f8a3ec7aec`はP294 push前の値として区別。詳細と未解決事項 `../returns/build-out/patrol-295.md`。
+
+作業後着のB51代替P351 `5f94ba817d279776fd2da56a76a106a8265eb393`（parent P350 `6d2b5e329f3e9f2cd571dd24ff0aa39672bf5642`、`businesses-51-100-alt.md` blob `6e71745f321fc5123c09175639e1dd6e8b0178ce`）を別cutoffで本文まで実読した。P351読了後の再測定でBuild/HQ/B1/B16/Commercial/CORE/Clarifyは各開始先端のまま。詳細 `../returns/build-out/patrol-295.md`。

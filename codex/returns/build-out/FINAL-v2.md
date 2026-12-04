@@ -5762,3 +5762,10 @@ P210・既知参照差の訂正原典、Clarify項目4/private全ref、owner/cla
 ## 巡回294 集約
 
 開始時のbuild-out先端 `93d0bea3dc648f2516d2686d0e84c2f8a3ec7aec` は巡回293の報告SHAと一致。HQ P300、B1 P314、B16 P311、B51代替P349、商業P312、CORE P322とClarify固定refをcommit・parent・本文blobまで照合した。開始後に到着したB51代替P350（`6d2b5e329f3e9f2cd571dd24ff0aa39672bf5642`、blob `8adbf402083ce539c71f73f975e94859538d8bc0`）は別cutoffとして実読・追記した。原票・訂正原典・通常B51 lane等の未取得事項は未解決のまま。STOP/HOLD50維持、判定・PASS据置き。詳細は `patrol-294.md`。
+
+
+## 巡回295 集約
+
+巡回294完了SHA `452c8cbd2a6ca502a317069fb4abe23873b33d46` を本文・commitから確認し、本巡回開始時の `codex/build-out` 先端と一致。14:19頃の旧測定 `93d0bea3dc648f2516d2686d0e84c2f8a3ec7aec` はP294 push前のparent cutoffと区別した。最新の公開Git cutoffはHQ P301、B1 P315、B16 P312、B51代替P350、商業P313、CORE P323。Clarify固定refは不変。P210・Clarify #4、各種原票・監査証跡は未解決・未取得のまま。判定・PASS据置き、STOP/HOLD50維持。詳細 `patrol-295.md`。
+
+作業後着のB51代替P351（`5f94ba817d279776fd2da56a76a106a8265eb393`、本文blob `6e71745f321fc5123c09175639e1dd6e8b0178ce`）も別cutoffで実読した。通常lane・一次証跡・判定変更は追加されず、P210・Clarify #4等は未解決のまま。詳細 `patrol-295.md`。

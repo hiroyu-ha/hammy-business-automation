@@ -71,3 +71,17 @@ ordinary-lane return or primary evidence for unresolved items. Checklist
 statuses remain unchanged; no PASS was added. P210 and Clarify item 4 remain
 unresolved, STOP/HOLD50 is maintained, and CMD1020 remains BLOCKED. See
 `../codex/returns/build-out/patrol-294.md`.
+
+## Patrol 295
+
+Read current Git cutoffs HQ P301, businesses 1–15 P315, businesses 16–50
+P312, businesses 51–100 alternative P350, Commercial P313, and CORE P323;
+Clarify item 4's fixed ref did not advance. Git document references are not
+primary records, UI completion proof, or receipt/QA. Checklist statuses remain
+unchanged; no PASS was added. P210 and Clarify item 4 remain unresolved,
+STOP/HOLD50 is maintained, and CMD1020 remains BLOCKED. See
+`../codex/returns/build-out/patrol-295.md`.
+
+The post-start businesses 51–100 alternative P351 cutoff was also read
+separately; it adds no ordinary-lane evidence or primary proof. Checklist
+statuses remain unchanged. See `../codex/returns/build-out/patrol-295.md`.

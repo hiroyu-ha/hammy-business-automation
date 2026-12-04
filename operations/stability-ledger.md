@@ -2087,3 +2087,10 @@ HQ P300、B51代替P349相当、CORE P322も運用receipt・監査・宛先event
 ## 巡回294
 
 実読したHQ P300、B1 P314、B16 P311、B51代替P349/P350、商業P312、CORE P322の文書は、7 jobのrun/配信receipt/設定監査・宛先event・独立重複照合・連続稼働を証する新しい運用原票ではない。7日安定記録据置き。CMD1020 `BLOCKED`、STOP/HOLD50維持、job/queue/runner操作なし。詳細 `../codex/returns/build-out/patrol-294.md`。
+
+
+## 巡回295
+
+実読したHQ P301、B1 P315、B16 P312、B51代替P350、商業P313、CORE P323の公開Git文書は、7 jobのrun/receipt/設定監査・宛先event・独立重複照合・7日安定を示す運用原票ではない。7日安定記録据置き。CMD1020 `BLOCKED`、STOP/HOLD50維持、job/queue/runner操作なし。詳細 `../codex/returns/build-out/patrol-295.md`。
+
+後着B51代替P351も7 jobのrun/receipt/監査・宛先照合・7日安定を示す新しい運用原票ではない。日数据置き、CMD1020 `BLOCKED`、job/queue/runner操作なし。詳細 `../codex/returns/build-out/patrol-295.md`。

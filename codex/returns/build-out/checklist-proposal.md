@@ -1497,3 +1497,10 @@ HQ P298、B1 P312、B16 P309、B51代替P347、商業P311、CORE P320を実読�
 ## 巡回294
 
 HQ P300、B1 P314、B16 P311、B51代替P349、商業P312、CORE P322とClarify固定refを本文まで照合。後着B51代替P350も別cutoffで実読したが、通常laneの返却や一次業務証跡、訂正原典は未取得。P210 cutoff表・Clarify項目4は未解決。20項目の判定据置き、PASS格上げなし。STOP/HOLD50維持。詳細 `../returns/build-out/patrol-294.md`。
+
+
+## 巡回295
+
+最新cutoff HQ P301、B1 P315、B16 P312、B51代替P350、商業P313、CORE P323とClarify固定refを実読。文書参照は業務原票・画面完了・receipt/QAの独立証拠ではない。P210とClarify項目4は未解決。各項目の判定据置き、PASS格上げなし。STOP/HOLD50維持。詳細 `../returns/build-out/patrol-295.md`。
+
+開始後の後着B51代替P351も本文を実読したが、通常laneや一次証跡は追加されず、20項目の判定・PASSは据置き。詳細 `../returns/build-out/patrol-295.md`。
