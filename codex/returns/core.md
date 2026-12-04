@@ -11734,3 +11734,19 @@ P380本文および追跡用tracked filesを確認した範囲で、新しいWin
 既存未送信キューは操作していない。P210 cutoff表不一致とClarify項目4は未解決。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし。未取得事項を推測で補っていない。
 
 **やりのこしたことは？（巡回381）** Windows原票11群とprivate manifest/receiptの受領・群別照合、CMD1020根拠証跡の取得、P210・Clarify項目4の訂正原典、P214/P283等の参照差訂正根拠、owner/claim権威記録、既存7 jobのread-only履歴・receipt・監査・宛先照合と7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/証跡の確認が残る。
+
+## 巡回382 — 巡回381完了本文のGit実体照合
+
+### 前回報告と開始時先端
+
+巡回381完了本文を実読した。報告SHA `17c213583bc65b9f4bb616393702b106dacaa313` は開始時 `git ls-remote` の `refs/heads/codex/core-return` と一致した。P381はP380 `e81dfe52a6b9bd9a873d7fa38158392e4ac998c3` の子で、commit author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。P381 treeの `codex/returns/core.md` blobは `a1aee4370f9625a736c1b9717158b48da83317c4`。本文、親、path、blobをGit実体と照合した。作業identityは同一に設定し、コミット前に `git log` で開始HEAD署名を確認した。
+
+開始時に関係refも測定してからfetchした。今回観測した先端はBuild `30adb50cb4e3476c4a31592d10ba03f48f53fa42`、B1 `13c57c67c350c74eb991fb9252c88f050f2dbd59`、B16 `4603f5e972a3aa8d4707c5d6b940e58de2f8a067`、B51 `b137bfd98070f4ce7519241d65bdce8abe987cd4`、Commercial `9d76903e2dc018709e7c2b3da26dfe15ff99cc13`、HQ `2aeda19db591077fe1612667a6665f479d092297`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。これらのrefはfetchした。本節はP381完了本文のGit実体と、そこに記載された受入状況の追認を対象とし、関係refの本文を新たに検証したとは扱わない。
+
+### Windows原票11件・CMD1020
+
+P381本文の記録とCORE内の受入様式・operator bundleを確認した範囲で、Windows原票bytes、実manifest/receipt、独立した受領記録は確認できなかった。したがって受領数・群別内訳は未確認、11群の群別照合は未了であり、数値や群別状態を推測していない。空様式・kitは原票受領の証拠ではない。CMD1020は `BLOCKED` 維持。根拠原本または適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。
+
+既存未送信キューは閲覧・編集・送信・削除・上書きしていない。P210 cutoff表不一致とClarify項目4は未解決のまま。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。未取得情報を推測で補っていない。
+
+**やりのこしたことは？（巡回382）** Windows原票11群とprivate manifest/receiptの受領・群別照合、CMD1020根拠原票/attestation・issuer ACK・拒否execution原票・receiver確認、P210・Clarify項目4等の訂正原典、owner/claim権威記録、既存7 jobのread-only履歴・receipt・監査・宛先照合・7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/証跡の取得・照合が残る。
