@@ -11323,3 +11323,13 @@ P210 cutoff表不一致とClarify項目4は未解決のまま。P210/P214/P283�
 B1 P358（`f39a83941a3b7fcb7abbe67cc9de96498ca0f4b9`、`businesses-1-15.md` blob `617ab325772fc8971f2379a3106f70dc227c3b9b`）にもP367完全tupleの公開参照がある。B16 P356（`9130263c0ed1d99ee1b62c784dd93de9d9a391d4`、`businesses-16-50.md` blob `4257c35a7688b68b166f152a6be84cdc607f43b6`）は過去cutoff表にP367を載せる一方、P356自身の評価cutoffがP355であることを区別しており、P356の新たな独立検証とは扱わない。B51の実測refは代替pathのみで、P367完全tupleや通常laneの本文・証跡は確認できない。商業P349はP367より前のcutoffである。これらの公開相互参照は、業務原票・private manifest/receipt・owner/claim・独立QAの取得を意味しない。
 
 最終再測定でも各refは上記値のまま。開始cutoffと後着cutoffを混同せず、未着・未取得の内容を補っていない。
+
+### さらに後着したB51代替cutoff
+
+再測定時にB51公開refが上記P401からP402へ前進したため、もう一度fetchして別cutoffとして実読した。B51代替P402 `b2de9736b4e5cfb34065fccb75e918b8d27860a3` / parent P401 `a39275fc04953c734b5365963f25d05010b8e6c4` / Git時刻 `2026-12-05T00:06:02+09:00`。変更pathは `codex/returns/businesses-51-100-alt.md` のみで、そのblobは `1ca47d53fefc5d54b9ead490371cf4d63c5df084`。P402本文は後着cutoffとしてCORE P369等の到着とP401参照照合を記述するが、P402本文中にCORE P369の完全SHA・parent・path/blob tupleは見当たらない。したがってこれは代替レーンによる後着報告として記録し、P369の完全参照照合済み、通常B51レーン確認済み、または独立業務証跡取得済みとは扱わない。再測定時点でHQ、Build、B1、B16、Commercial、CORE、Clarifyは前記cutoffから不変だった。
+
+### さらに後着したBuild・B16 cutoff
+
+次の再測定でBuildとB16が前進したため、各々を追加の後着cutoffとしてfetch・実読した。Build P339 `a1a430d1fd006dbd0bde6ef9cc5fd9a8697d00d5` / parent P338 `3945f20714993bd68a6c6d2d5636de7777762e8b` / Git時刻 `2026-12-05T00:07:03+09:00` / `codex/returns/build-out/patrol-339.md` blob `f265543b42bd3c71555045e67a62efb4d4b4ba0c`。同commit更新の `FINAL-v2.md` blobは `e04272fd9a9744f91aecf61fd2dd1c9a0f7e8372`。P339本文にCORE P369の完全tuple（SHA `100fdac5ba754d3165a52970b4132ffce0f4d4a7`、parent P367 `8a62a58f0b575c1986b469769c8d26d598f21bd5`、path `codex/returns/core.md`、blob `48789c4e212a86ccbe5d30eec1e3fe8c6790a4d9`）があり、照合一致。公開集約上の参照で、独立した業務原票・受領証跡ではない。
+
+B16 P357 `82de069824c3bd2bcd4db80f765a402dcca63ef7` / parent P356 `9130263c0ed1d99ee1b62c784dd93de9d9a391d4` / Git時刻 `2026-12-05T00:06:19+09:00` / `codex/returns/businesses-16-50.md` blob `61e7560ca4190718bfc3527608141b2e115d3c86` も実読した。本文の後着cutoff節でCORE P369の完全tuple（同上）を明記し、実物と一致した。これも公開文書間のcutoff確認に限る。最終 `git ls-remote` でBuild P339、B16 P357、B51代替P402以外にrefの追加前進はなかった。通常B51のref・本文・証跡は未確認のまま。
