@@ -5980,3 +5980,10 @@ push前再測定で後着したB51代替P374 `e5158499c5c0f874d315e24b5a4f4f2a77
 ## 巡回326
 
 巡回325報告SHA `2a34889f996e425ed0bc83e7020a15e36b51f3b4` は開始時Build先端と一致。開始cutoffはHQ P333、B1 P347、B16 P344、B51代替path P391相当、商業P340、CORE P359。後着B1 P348・B16 P345・HQ P334・商業P341・CORE P360を別cutoffで本文/parent/path/blob照合。代替ref名は実測されず、通常B51 pathは不変・未確認。P210/Clarify #4未解決。STOP/HOLD50、判定/PASS据置き。詳細 `patrol-326.md`。
+
+## 巡回327
+
+巡回326報告SHA `b452404a5af2c96d4eeb2245f7ff49563fa56d18` は開始時Build先端と一致。開始cutoffはHQ P334、B1 P349、B16 P345、B51代替P392相当、商業P341、CORE P360。B16 P345内P391 blob SHA末尾1文字欠落を実treeと比較して確認。HQ/CORE/BuildのP391 tupleは一致。訂正原典は未確認、差は未解消。P210/Clarify #4未解決。通常B51未確認。STOP/HOLD50、判定/PASS据置き。詳細 `patrol-327.md`。
+
+巡回327追加cutoff：再測定で事業16–50 P346 `1e30937d9f07ec942eb3f2a7a37a6822f26754b8`（parent P345 `a8bdbbed900c4df91d3551ef4dc7fb6075005b0e`、`businesses-16-50.md` blob `a7dc39ee39cf14c6f773103e1cbec77eb41b1d9b`、21:21:06 JST）を実読。P345照合記録の後着cutoffとして区別し、業務原票等の新規証拠とは扱わない。最新観測headsは巡回327記録参照。P210・Clarify #4・P391 blob参照差は未解決。詳細 `patrol-327.md`。
+巡回327再測定後着：CORE P361 `9ee1194ff7e87565ab90a1d5e640aaff557fd258`（parent P360 `fdd7fcc73aec28ead288093c774b7d233c1d27f8`、`core.md` blob `245ec13300227e77cf65df4812aece67ddbe529a`）を実読。Windows原票11群、CMD1020および7 jobの独立証跡に新規取得なし。詳細 `patrol-327.md`。

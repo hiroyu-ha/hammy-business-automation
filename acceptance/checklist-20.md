@@ -315,3 +315,9 @@ HQ P332、B1 P346、B16 P344、B51代替P389、商業P339、CORE P358を開始cu
 
 開始cutoff HQ P333、B1 P347、B16 P344、B51代替path P391相当、商業P340、CORE P359、および後着HQ P334・B1 P348・B16 P345を本文・parent/blobで照合。新しい業務原票や受入証跡は確認できず、通常B51は未確認。20項目判定/PASS変更なし。STOP/HOLD50維持、CMD1020 `BLOCKED`。詳細 `../codex/returns/build-out/patrol-326.md`。
 巡回326最終後着の商業P341・CORE P360も本文/parent/blobを別cutoffで確認。新しい受入証跡なし。20項目判定/PASS変更なし。STOP/HOLD50維持、CMD1020 `BLOCKED`。詳細`../codex/returns/build-out/patrol-326.md`。
+
+## 巡回327
+
+HQ P334、B1 P349、B16 P345、B51代替P392相当、商業P341、CORE P360を実読・tuple照合。B16 P345からP391へのblob参照は末尾1文字欠落で不一致、未解消。新しい業務受入証跡なし。20項目判定/PASS変更なし。STOP/HOLD50、CMD1020 `BLOCKED`。詳細 `../codex/returns/build-out/patrol-327.md`。
+巡回327追加cutoff B16 P346を本文・parent/blobで照合。追加の業務受入証跡なし。チェック項目の判定・PASS変更なし、STOP/HOLD50維持、CMD1020 `BLOCKED`。詳細`../codex/returns/build-out/patrol-327.md`。
+巡回327後着CORE P361も本文・parent/blobで照合。新しい受入証跡なし。20項目判定/PASS変更なし、STOP/HOLD50維持、CMD1020 `BLOCKED`。詳細`../codex/returns/build-out/patrol-327.md`。

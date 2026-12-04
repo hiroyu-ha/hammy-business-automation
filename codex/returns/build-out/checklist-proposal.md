@@ -1711,3 +1711,9 @@ Build P323報告SHAと開始時先端は一致。HQ P330、B1 P344、B16 P342、
 ## 巡回326
 
 Build P325報告SHAと開始時先端は一致。HQ P333、B1 P347、B16 P344、B51代替path P391相当、商業P340、CORE P359を本文/Git tupleで確認。後着HQ P334、B1 P348、B16 P345、商業P341、CORE P360を別cutoffで実読。業務原票・owner/claim・receipt/QAの独立証跡は未取得。通常B51 path未確認、P210/Clarify #4未解決。判定/PASS変更なし。詳細 `patrol-326.md`。
+
+## 巡回327
+
+Build P326報告SHAと開始時先端は一致。HQ P334、B1 P349、B16 P345、B51代替P392相当、商業P341、CORE P360を実読。B16 P345内P391 blob参照は末尾 `c` が欠け、実treeと不一致。HQ/CORE/Buildの参照は一致。訂正原典なし・未解消。通常B51未確認、P210/Clarify #4未解決。判定/PASS変更なし。詳細 `patrol-327.md`。
+巡回327追加cutoffでB16 P346（`1e30937d9f07ec942eb3f2a7a37a6822f26754b8`、parent P345、blob `a7dc39ee39cf14c6f773103e1cbec77eb41b1d9b`）を本文・Git tuple照合。P391参照差の訂正原典は未取得・未解消。判定/PASS変更なし。詳細`patrol-327.md`。
+後着CORE P361 `9ee1194ff7e87565ab90a1d5e640aaff557fd258` の本文も照合。CMD1020証跡・Windows原票・独立運用証跡は未取得のままで、判定/PASS変更なし。詳細`patrol-327.md`。
