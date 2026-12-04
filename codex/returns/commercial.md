@@ -25,3 +25,13 @@
 公式最新照合日は未取得。P210 cutoff表の不一致とClarify項目4は未解決。未取得事項は推測で補っていない。STOP・HOLD50を維持し、対外送信・応募・投稿・納品、判定変更、PASS格上げはしていない。
 
 **やりのこしたことは？** 公式最新照合日、正規tracker/custodian/ACL・assignment/claim・audit原票の取得と本部照合。P210とClarify項目4の権威原典・訂正根拠。B51通常laneの現行証跡、Windows原票11群・CMD1020証跡、既存jobの監査・receipt・宛先照合・7日安定証跡。
+
+## 巡回378 — 巡回377報告SHAと完了記録の照合
+
+開始時の `git ls-remote` による `codex/commercial-return` 先端 `812ce42fd4a7d769528956bde2cc708f0cd9ff53` は指示記載の巡回378報告SHAと一致し、fetch後HEADも同じだった。対象commit `812ce42fd4a7d769528956bde2cc708f0cd9ff53` の親は `843e4cc7c99d2a6b3cc9bb2a54da26c60df3977d`、subjectは `Record patrol 377 verification`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathは `codex/returns/commercial.md`、このcommit時点のblobは `15688c99590cbd33122c45485dec09c84e611eb8`。前回entryの巡回377見出し・完了記録・表記差の記載を実読し、commitとpath/blobのGit実体に一致することを確認した。
+
+番号の扱い：本指示は巡回378の完了SHAとして812…を示す一方、Git commit subjectと本文見出しは「patrol 377」を記している。812…はこの商業返却ログ上で巡回377として作成されたcommitである。巡回番号の表示差はそのまま記録し、番号を推定で振り替えていない。前entryで確認した、978…が巡回376の完了commitであり巡回375の報告SHAはbc42…という表記差の記録も維持する。
+
+公式最新照合日は未取得。P210 cutoff表の不一致とClarify項目4は未解決。未取得事項は推測で補っていない。STOP・HOLD50を維持し、対外送信・応募・投稿・納品、判定変更、PASS格上げはしていない。
+
+**やりのこしたことは？** 公式最新照合日、正規tracker/custodian/ACL・assignment/claim・audit原票の取得と本部照合。P210とClarify項目4の訂正原典。B51通常laneの現行証跡、Windows原票11群・CMD1020証跡、既存jobの監査・receipt・宛先照合・7日安定証跡。
