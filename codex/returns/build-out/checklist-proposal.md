@@ -1654,3 +1654,8 @@ HQ P313、B1 P330、B16 P326、B51代替P365相当、商業P324、CORE P338をcu
 HQ P323、B1 P336/P337、B16 P335、B51代替P378/P379、商業P331、CORE P349/P350の公開本文をcutoff別に確認。P372 SHA不一致・P210・Clarify #4未解決。業務原票/owner/claim/receipt等の取得なし。判定・PASS変更なし、STOP/HOLD50維持。詳細`patrol-317.md`。
 
 巡回317最終測定後着HQ P324 `2b39d149d05fc08a145769480772c29f1f3c7d36` も本文照合し別cutoffで追記。新たな業務一次証跡は得られておらず、P210/Clarify #4未解決、STOP/HOLD50維持。詳細`patrol-317.md`。
+
+
+## 巡回318照合
+
+HQ P324/P325、B1 P338、B16 P336、B51代替P380、商業P331、CORE P350/P351の公開本文をcutoff別に確認。新しい業務一次証跡は取得なし。P210・Clarify #4・P372参照差とB1 P337番号差は未解消。判定/PASS変更なし、STOP/HOLD50維持。詳細`patrol-318.md`。

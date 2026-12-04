@@ -2244,3 +2244,8 @@ B51代替P358・CORE P332後着本文にも既存7 jobの安定運用を証す�
 HQ P323、B1 P336/P337、B16 P335、B51代替P378/P379、商業P331、CORE P349/P350の公開文書を確認したが、独立運用receipt/audit・宛先側照合・7日連続安定の新証跡なし。安定日数加算なし。CMD1020 `BLOCKED`、STOP/HOLD50維持、job/queue/runner不操作。詳細`../codex/returns/build-out/patrol-317.md`。
 
 巡回317後着HQ P324 `2b39d149d05fc08a145769480772c29f1f3c7d36` も実読したが、独立receipt/audit・宛先照合・7日安定記録なし。安定日数は加算しない。CMD1020 `BLOCKED`、STOP/HOLD50維持、job/queue/runner不操作。詳細`../codex/returns/build-out/patrol-317.md`。
+
+
+## 巡回318
+
+HQ P324/P325、B1 P338、B16 P336、B51代替P380、商業P331、CORE P350/P351を実読したが、独立運用receipt/audit・宛先照合・7日連続安定の新証跡なし。安定日数加算なし。CMD1020 `BLOCKED`、STOP/HOLD50維持、job/queue/runner不操作。詳細`../codex/returns/build-out/patrol-318.md`。

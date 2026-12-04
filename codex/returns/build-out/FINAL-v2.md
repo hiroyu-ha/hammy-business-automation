@@ -5923,3 +5923,8 @@ push前再測定で後着したB51代替P374 `e5158499c5c0f874d315e24b5a4f4f2a77
 開始時にBuild P316 `8ff26933518a63c41d68ccebf47c95b7b6be44d0` と報告SHAの一致を確認。HQ P323、B1 P336、B16 P335、B51代替P378、商業P331、CORE P349を本文実読。後着cutoffはB51代替P379、B1 P337、CORE P350。P372訂正commitなし・不一致未解消。巡回315画面時刻/Workedは9秒差の出所未確定。P210・Clarify #4未解決。詳細`patrol-317.md`。
 
 巡回317後着HQ P324 `2b39d149d05fc08a145769480772c29f1f3c7d36`（parent P323 `e5af054e95baa5aa82750ba444c1c1d2073e63d1`、本文/blob照合済み）を別cutoffとして追記。詳細`patrol-317.md`。
+
+
+## 巡回318 cutoff追記
+
+巡回317報告SHA `5cd9071e4522dd1e0a582cb1660399df47ac4ddd` は開始時build-out先端と一致。開始cutoffはHQ P324、B1 P338、B16 P336、B51代替P380、商業P331、CORE P350。後着HQ P325・CORE P351を別cutoffで本文実読。P210/Clarify #4とP372参照差は未解消。詳細`patrol-318.md`。

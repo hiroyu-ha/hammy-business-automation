@@ -3870,3 +3870,8 @@ Build P315報告`380e779c69d0c485a070777ec2c043b45b346c1d`は開始時ls-remote�
 巡回316報告SHA `8ff26933518a63c41d68ccebf47c95b7b6be44d0` は開始時ls-remoteと一致。開始cutoff HQ P323/B1 P336/B16 P335/B51代替P378/商業P331/CORE P349。後着B51 P379/B1 P337/CORE P350。P372訂正commit未確認・未解消。時刻表示9秒差も原典未取得。詳細`../returns/build-out/patrol-317.md`。
 
 巡回317後着HQ P324 `2b39d149d05fc08a145769480772c29f1f3c7d36`（parent P323 `e5af054e95baa5aa82750ba444c1c1d2073e63d1`、blob `425e819e7454117fd9147632bdc49b0c060e0d86`）を本文照合し、P323開始cutoffとは別に記録。詳細`../returns/build-out/patrol-317.md`。
+
+
+## 巡回318
+
+巡回317報告SHA `5cd9071e4522dd1e0a582cb1660399df47ac4ddd` は開始時ls-remoteと一致。開始cutoff HQ P324/B1 P338/B16 P336/B51代替P380/商業P331/CORE P350。後着HQ P325/CORE P351を別記録。P210・Clarify #4・P372差は未解消。詳細`../returns/build-out/patrol-318.md`。
