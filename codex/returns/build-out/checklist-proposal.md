@@ -1828,3 +1828,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回373照合追記：開始cutoff6レーンを本文・parent/path/blob照合。強化14非該当、後着追加なし。P210/Clarify #4未解決。未取得の原票、owner/claim、receipt/QA、Windows11群、job監査・7日安定記録、tracker正本は未完了として維持。CMD1020 BLOCKED、STOP/HOLD50。詳細：`codex/returns/build-out.md` 巡回373。
 
 巡回374照合追記：開始6レーンの完了本文・parent/path/blobを確認。強化14非該当。後着B1 P392・B16 P392相当・B51代替P437相当・商業P383・CORE refも別cutoff照合し、CORE P402/P403の番号/対象SHA差を未解消記録。P210/Clarify #4未解決。owner/claim・業務原票・receipt/QA、B51通常lane、Windows11群、job監査・7日安定、tracker正本等の未取得項目は未完了のまま。CMD1020 BLOCKED、STOP/HOLD50。詳細：`codex/returns/build-out.md` 巡回374。
+
+巡回375照合：HQ P380／B1 P392／B16 P392相当／B51代替P437相当／商業P383／CORE return refを開始cutoffで実読し、B1 P393・B16 P393相当・B51代替P438相当・商業P384を後着別cutoffで確認。CORE番号/対象SHA差は未解消。P210・Clarify #4・原票/owner/claim/receipt/QA・B51通常lane・Windows/CMD1020・7 job証跡/7日安定・tracker正本は未取得/未確認。CMD1020 BLOCKED、判定/PASS変更なし、STOP/HOLD50維持。詳細：`codex/returns/build-out.md` 巡回375。

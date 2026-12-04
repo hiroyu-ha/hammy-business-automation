@@ -2425,3 +2425,7 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 ### 巡回374
 
 開始6 cutoffと後着5 refから7日連続安定を示す独立run/receipt/audit/宛先照合証跡なし。安定日数加算なし。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。詳細：`codex/returns/build-out.md` 巡回374。
+
+### 巡回375
+
+開始6 cutoffと後着6 refから7日連続安定を裏付ける独立run/receipt/audit/宛先照合証跡を確認できず、安定日数加算なし。job・設定変更なし。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。詳細：`codex/returns/build-out.md` 巡回375。

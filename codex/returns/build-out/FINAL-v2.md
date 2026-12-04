@@ -6100,3 +6100,5 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回373：巡回372報告SHAは開始時Build先端と一致。HQ P379、B1 P390、B16 P390相当、B51代替P435相当、商業P381、CORE P402を本文/Git tuple照合。強化14非該当。後着追加なし。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。詳細：`codex/returns/build-out.md` 巡回373。
 
 巡回374：巡回373報告SHAは開始時Build先端と一致。HQ P380、B1 P391、B16 P391相当、B51代替P436相当、Commercial P382、CORE P402を本文・Git tuple照合。後着B1 P392・B16 P392相当・B51代替P437相当・商業P383・CORE最新refを別cutoff照合。CORE P402/P403番号/対象SHA差は未解消。強化14非該当。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。詳細：`codex/returns/build-out.md` 巡回374。
+
+巡回375：巡回374報告SHA `eb99e0d9c67ea8b9c2703bb637726c75599a2245` は開始時Build先端と一致。開始6レーンの本文・Git tupleを照合し、後着B1 P393、B16 P393相当、B51代替P438相当、商業P384に加え、HQ P382・CORE P405 auditも別cutoffで照合。CORE番号/対象SHA差、P210、Clarify #4未解決、CMD1020 BLOCKED、判定/PASS据置き、STOP/HOLD50維持。強化14非該当。詳細は `codex/returns/build-out.md` 巡回375節。

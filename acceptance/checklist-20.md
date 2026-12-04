@@ -432,3 +432,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回373：公開返却6レーンをGit tupleまで照合。独立業務原票・owner/claim・receipt/QA等は未確認のまま。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。判定/PASS変更なし。詳細：`codex/returns/build-out.md` 巡回373。
 
 巡回374：公開返却6レーンと後着5レーンの本文・Git tupleを照合。COREは巡回番号と照合対象SHAの不一致を未解消として記録。業務原票・owner/claim・receipt/QA等の独立証跡は未確認のまま。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。判定/PASS変更なし。詳細：`codex/returns/build-out.md` 巡回374。
+
+巡回375照合：開始6レーンの返却本文・Git tupleと後着6件を別cutoffで照合。元業務証跡・owner/claim・receipt/QAの独立証明は未取得。P210/Clarify #4未解決、CORE・商業の番号差未解消、CMD1020 BLOCKED、判定/PASS据置き、STOP/HOLD50維持。詳細：`codex/returns/build-out.md` 巡回375。
