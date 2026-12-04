@@ -9846,3 +9846,34 @@ CMD1020は`BLOCKED`を維持。適合attestation、issuer ACK、拒否execution�
 STOP・HOLD50維持。P210 cutoff不一致とClarify項目4は未解決。CMD1020 `BLOCKED`。判定変更・PASS格上げなし。対外送信・応募・投稿・納品・job操作なし。既存未送信キューには触れていない。未取得を推測で補っていない。
 
 **やりのこしたことは？（巡回323）** Windows原票11群/private manifest/receiptの受領と群別照合。CMD1020の各証跡取得。既存7 jobのread-only監査・receipt・宛先照合・独立重複照合・7日安定証跡。Clarify項目4、P266/P267、P210/P214/P283等の権威資料・訂正根拠とowner/claim記録。CORE item 16・19の権威記録。商業tracker一次原票の取得・照合。
+
+## 巡回324 — 前回残件と取得可能な返却cutoffの継続照合（2026-12-04）
+
+### 前回本文と開始時CORE先端
+
+巡回323の完了本文（本ファイル末尾の巡回323節）を実読した。開始時の`git ls-remote origin refs/heads/codex/core-return`は`aaccb5c68477303911a96f868de78c804bc71579`で、巡回323の完了SHA報告と一致した。fetch後のローカルCORE先端も同SHAである。P323 commit parentは`9abb798a01c9205d24b4974df35fb16b1be6392e`、P323時点の本ファイルblobは`761e5367ca8ca2b5b865d5a531ded6bbaf6e7e69`。前回の未取得一覧を引き継いだ。
+
+### fetch後に観測した公開返却ref
+
+以下は開始後のfetchで得た各レーンの後着refで、初回ls-remoteのcutoffとは区別する。commit/parent/path/blobはGit上で確認した。P323の完全SHA `aaccb5c68477303911a96f868de78c804bc71579` が各対象本文に記載されているかを文字列検索した結果、下表の各本文では完全SHAを確認できなかった。これは当該公開文書の記載範囲に限る。業務原票・private資料の不存在や、別cutoffでの画面完了を意味しない。
+
+| 後着lane | commit / parent | 確認path — blob | P323完全SHA |
+|---|---|---|---|
+| HQ P301 | `1e8dae02098d3bad9817cfe5f62c4948edaf11b8` / `e6060117590dad29486a0371c32a78f95f70a3bb` | `codex/returns/hq.md` — `0e3392b716dbd2928c0de400cff815c42d9e758a` | 未確認 |
+| Build P294 | `452c8cbd2a6ca502a317069fb4abe23873b33d46` / `93d0bea3dc648f2516d2686d0e84c2f8a3ec7aec` | `codex/returns/build-out/patrol-294.md` — `b6e999a689f1c418bb80ded3baed0a305da943f4` | 未確認 |
+| 事業1–15 P315 | `f03e2f66d1849e9d45a80f789a6dbc1072c0ccd3` / `ddf8c807cb0589818c6b9a71d312bbc7f48ab629` | `codex/returns/businesses-1-15.md` — `0672e6220c1771647d2ccd929eb786400f4c11f2` | 未確認 |
+| 事業16–50 P312 | `e94ec026f7511640a3abeae6f7ded97135ee280d` / `44d1e51a0e07dd88d201fc225b4e6f69e7d4552d` | `codex/returns/businesses-16-50.md` — `8a06b987b6c0994b39cc9911ccf4aeaffdee76c8` | 未確認 |
+| 事業51–100代替 P350 | `6d2b5e329f3e9f2cd571dd24ff0aa39672bf5642` / `574534d71b428e7347f1e60baa9629459f6f112e` | `codex/returns/businesses-51-100-alt.md` — `8adbf402083ce539c71f73f975e94859538d8bc0` | 未確認。代替laneのみ観測 |
+| Commercial P313 | `b0748196b4f8a4deac6a346334756f8afc0ff0c0` / `67fb21708dbe539803ba9c71b4130f18f9de576a` | `codex/returns/commercial-execution.md` — `7c691ba6d88f435fdddc84323747230f81f48278` | 未確認 |
+
+これらの後着refは公開Git文書のcutoff確認に限る。CORE P323の収載・独立HQ検証やBuild集約、原票受領の証明として扱わない。通常B51 laneはこの確認で得ておらず、代替P350で補完しない。
+
+### 前回からの未取得事項の状態
+
+今回、Windows原票11群・private manifest/receiptの新規受領は確認できず、群別hash・size・取得UTC・run/cycle・execution ID・snapshot/mapping照合もできていない。受領数は独立計測していないため0/11等の数値を新しい実測値として記さない。CMD1020は`BLOCKED`維持。適合attestation、issuer ACK、拒否execution原票、receiver側確認はいずれも取得していない。
+
+P210 cutoff不一致とClarify項目4は未解決のまま。P210/P214/P283等の訂正根拠、Clarify項目4の訂正commit/private ref一覧、P266/P267権威時点記録、owner/claim記録、CORE item 16の不足証跡とitem 19の再開対象記録は未取得。既存7 jobのread-only履歴・receipt・監査・宛先側照合・独立重複照合・7日安定証跡、および商業trackerの正規所在・custodian・公式照合日の一次原票も取得していない。既存jobと未送信キューは開かず、操作・実行・送信していない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210 cutoff不一致とClarify項目4は未解決。CMD1020 `BLOCKED`維持。未取得を推測で埋めていない。
+
+**やりのこしたことは？（巡回324）** Windows原票11群/private manifest/receiptの受領と群別照合。CMD1020のattestation・issuer ACK・拒否execution原票・receiver側確認。P210/P214/P283等の訂正根拠、Clarify項目4の訂正commit/private refs、P266/P267の権威時点記録、owner/claim記録。既存7 jobのread-only証跡と7日安定記録。CORE item 16・19の権威記録。商業trackerの正規情報と公式照合日の一次原票。通常B51 laneの正規ref・本文。
