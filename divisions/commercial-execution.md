@@ -3905,3 +3905,15 @@ HQ P342、Build P333、事業1–15 P354、事業16–50 P352、B51 P399、CORE 
 公式最新照合日は未取得。正規tracker/custodian/ACL、担当assignment/claim、公式照合日field/latest audit原票の取得と本部照合も未完了。P210 cutoff表不一致とClarify項目4は未解決のまま。P210等の権威原典、P393/P392番号差、P345/P391 blob差、P350/P351番号・cutoff説明差の訂正原典は未取得。B51通常laneの業務原票・担当・receipt/QA、Windows原票11群、CMD1020の根拠・issuer ACK・実行/受領証跡、既存jobの監査・receipt・宛先照合・7日安定証跡も未取得または未確認。未取得を推測で補っていない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回349）** 公式最新照合日と正規tracker/custodian/ACL・assignment/claim・latest audit原票の取得および本部照合。P210・Clarify #4、P393/P392・P345/P391等の参照差、P350/P351番号差の権威原典。B51通常laneの業務証跡、Windows原票11群・CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡の取得・確認。
+
+## 巡回350 — 先端照合とcutoff記録
+
+巡回349の完了報告SHA `94b32b82826ad6e0378d97069609549a8630421c` は開始時 `git ls-remote` の `codex/commercial-return` と一致した。P349の親はP348 `1df546287309de76c638051e9a466f1d2d0f16b7`。対象3文書のblobは execution `d71a2fe8c83b3c7e622decb9f236cfb082cb9f91`、owner-handoff `886bfab3f36a0d538331571d464ea1c0dfb17be0`、division `dec8324b0332ed74f0ef14150b324ad8a29e4062`。開始HEAD署名・設定identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+開始時cutoffでHQ P346（`e5fe34b842041702302138e3d5ce48fb972da1c9`, parent `7157c96625bf6a80653c16a865b05d3bcd59b718`, `codex/returns/hq.md` blob `b3bb3d74b5b3ac08096baef1d4fb315cd528ad93`）、Build P338（`3945f20714993bd68a6c6d2d5636de7777762e8b`, parent `3112dd1c6bf7a9c3a3326970810b83d3f404aa11`, `patrol-338.md` blob `effe1b3442c896bc43b07dbdf587b777dad0f9a5`）、B1 P358（`f39a83941a3b7fcb7abbe67cc9de96498ca0f4b9`, parent `9ba31af6b7d88566d6366cd8315ae2a4610617ee`, `businesses-1-15.md` blob `617ab325772fc8971f2379a3106f70dc227c3b9b`）、B16 P357（`82de069824c3bd2bcd4db80f765a402dcca63ef7`, parent `9130263c0ed1d99ee1b62c784dd93de9d9a391d4`, `businesses-16-50.md` blob `61e7560ca4190718bfc3527608141b2e115d3c86`）を実読し、各本文でP349の3文書tupleの公開参照を確認した。B51 P402は代替文書blob `1ca47d53fefc5d54b9ead490371cf4d63c5df084`のみ更新し、通常laneのref・本文・業務証跡を示さない。CORE P369（`100fdac5ba754d3165a52970b4132ffce0f4d4a7`, parent `8a62a58f0b575c1986b469769c8d26d598f21bd5`, `core.md` blob `48789c4e212a86ccbe5d30eec1e3fe8c6790a4d9`）とClarify固定ref（`d07cf33023b5ab6ce59e307b4acc97acbb995cc8`, blob `5fdb5184cf707299728e1dd0c491df254c274f7a`）も確認した。
+
+作業中の後着Build P339は `a1a430d1fd006dbd0bde6ef9cc5fd9a8697d00d5` / parent P338 `3945f20714993bd68a6c6d2d5636de7777762e8b` / `codex/returns/build-out/patrol-339.md` blob `f265543b42bd3c71555045e67a62efb4d4b4ba0c`。後着cutoff表でもP349の公開tupleを確認した。さらにCORE P370 `beb5564a4b89990bc9c3b2da055a8d9e33c02d58` / parent P369 `100fdac5ba754d3165a52970b4132ffce0f4d4a7` / `codex/returns/core.md` blob `6b09156396dae1bf6f274aa1f8ca410efcf89b34` を実読し、同文書の開始表にP349の公開参照を確認した。公開相互参照は独立した取引原票・owner/claim・receipt/QAではない。他refに追加前進はなかった。
+
+公式最新照合日は未取得。P210 cutoff表不一致とClarify項目4は未解決のまま。tracker/custodian/ACL・assignment/claim・official date field/latest audit原票、訂正根拠、B51通常laneの業務原票、Windows原票11群/CMD1020および既存job監査証跡も未取得または未確認。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回350）** 公式最新照合日、tracker/custodian/ACL・assignment/claim・audit原票、P210とClarify #4の訂正原典、B51通常laneの業務証跡、Windows原票11群/CMD1020、既存job監査・receipt・宛先照合・7日安定記録の取得・照合。
