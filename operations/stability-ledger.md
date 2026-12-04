@@ -2363,3 +2363,5 @@ HQ P329、B1 P343、B16 P341、B51代替P386相当、商業P336、CORE P356の�
 巡回348：対象返却本文を照合したが、7日連続安定を裏付ける独立run/receipt/audit/宛先照合の新証跡なし。安定日数の加算なし。STOP/HOLD50、CMD1020 BLOCKED維持。
 
 巡回349：対象cutoffの本文から7日連続安定を裏付ける独立run/receipt/audit/宛先照合の新証跡は確認できず、安定日数加算なし。STOP/HOLD50・CMD1020 BLOCKED維持。
+
+巡回350：各読了cutoffから7日連続安定を裏付ける独立run/receipt/audit/宛先照合の新証跡は得られず、安定日数の加算なし。STOP/HOLD50とCMD1020 BLOCKEDを維持。

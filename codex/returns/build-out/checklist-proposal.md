@@ -1776,3 +1776,5 @@ Build P326報告SHAと開始時先端は一致。HQ P334、B1 P349、B16 P345、
 巡回348確認：B1/B16/B51代替/商業/COREの指定cutoffを本文・親・path/blobで確認。B51通常lane、owner/claimと業務原票、Windows原票11群/CMD1020証跡、job receipt/監査/独立照合、tracker正本は未取得。P210とClarify #4は未解決、CMD1020 BLOCKED、STOP/HOLD50維持。
 
 巡回349照合：HQ P355・B51代替P411相当・商業P357の公開本文を検証。B51通常レーン、部門別owner/claim・業務原票、Windows原票11群/CMD1020証跡、job receipt/監査/独立照合、商業tracker正本情報は未取得。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。
+
+巡回350照合：指定6レーンの最新完了と前回未収のB1 P366/B16 P366相当/CORE P378を確認。B51通常lane、owner/claim・業務原票、Windows原票11群/CMD1020、7 jobのreceipt/監査/独立照合、商業tracker正本は未取得。P210・Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。
