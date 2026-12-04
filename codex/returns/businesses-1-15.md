@@ -10425,3 +10425,43 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品、job/queue/runner
 ### やりのこしたことは？（巡回325）
 
 B04/B06原票、item08行別原典、Clarify項目4/5/6証跡、P210/P283/P305訂正原典、Windows原票11群・CMD1020、B51通常lane、P291のCORE収載、巡回316の元画面確認が残る。P321の後続cutoffにおけるHQ/Build/Commercial収載、P324のCommercial・B51後続cutoff収載も継続確認する。
+
+## 巡回326 — P325後続cutoff・Worked表示照合・未取得事項
+
+### 前回完了と開始先端
+
+巡回325の報告SHAは`abbdfab0c91871f53ca22ede2929e1151a02bcdc`。開始時の`git ls-remote origin refs/heads/codex/businesses-1-15-return`も同SHAで一致した。fetch後HEADも一致、parentはP324 `8658cd26a8ed31399608bcf5841a72b28e4222d1`、返却path `codex/returns/businesses-1-15.md`のblobは`519dbae9be789582d51e5a816aa900182a2c74c6`。巡回325本文を実読した。Git identityは`LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### P324のWorked表示差 — 本部による画面再確認結果
+
+本巡回指示に記載された本部の画面再確認では、巡回324完了応答（2026-12-04 16:26:02）に紐づくWorkedボタンの表示は`Worked for 3m 17s`。`2m 28s`は巡回325指示文にのみあり、当該画面ボタンには表示されていなかったとのこと。したがって、今回提示された画面再確認に基づく記録値は3m17sで、2m28sは指示文の記載として区別する。これは本部から伝達された画面再確認結果であり、今回の巡回環境で元画面を独立再取得したものではない。
+
+この件はP324のWorked値と巡回325指示文の値の食い違いである。別件のP316完了時刻・Worked差（14:34:49/8m12s対14:34:58/8m20s）は元画面記録がなく、引き続き未解消。
+
+### 後続cutoffでのP324/P325参照
+
+開始時に取得した関係refを実読し、commit/parent/Git時刻、path/blob、完全SHA参照を照合した。Git時刻は画面完了・業務証跡ではない。
+
+| lane / cutoff | commit / parent / Git時刻 (JST) | 実読path — blob | 確認結果 |
+|---|---|---|---|
+| HQ P309 | `d81cf4f028a93e5901c205812abf50109fc27477` / P308 `bea1bdd6da64bf91dafbc8810e5754b7ac09cf46` / 16:46:20 | `codex/returns/hq.md` — `ff301af26bd6e4362b3a9899e03a046ce59aa4be` | P325 SHAを2回、P324を3回、P323を5回、P322を2回確認。P325/P324の文書tuple参照あり。P321完全SHAなし。P291は履歴参照5回。 |
+| Build P302 | `d5ea61e8b35797e57a1736a907418c62ff0eaf6c` / P301 `55c04a4a7676d8dfc70257c81e1a05b2b625f629` / 16:42:08 | `codex/returns/build-out/patrol-302.md` — `f117628e15be94ce81c06a731a7ed3180a691fc4`; `FINAL-v2.md` — `e8034c39a5c925e239be7c984750012c9aed502a` | patrol本文にP325 1回、P324 2回、P323 1回。P322/P321なし。P325の文書tuple行あり。FINAL-v2はP325履歴を1回、P324完全SHAはなし。 |
+| 事業16–50 P322 | `860779b1dc56115cf0408ee51c06fd5c6017a704` / P321 `45fe394935f6b42ccf1d94fa50dac09b2b746f5a` / 16:43:16 | `codex/returns/businesses-16-50.md` — `03add27b421bcbea2becffedc3dd9056a7328cc8` | P325 SHAなし、P324 SHAを2回、P323を3回、P322を2回。P324の後着参照あり。 |
+| B51代替P360 | `50868d8a24369a320b5fba72bb89b13a7079306d` / parent `f5695108c28fff1bd8ef323bfd780de4be0b8ee4` / 16:39:21 | `codex/returns/businesses-51-100-alt.md` — `a4b2238dec650dee168511e8802c9c4b97a58303` | P324/P325 SHAなし。P360はP325より前のcutoffで、通常laneの確認ではない。 |
+| Commercial P321 | `7b9a7ecec6022cf4627550e752b7c7f5ca7768d5` / P320 `4fe8608d94cf13ce899ad9d3d98a868dc884e191` / 16:40:36 | `commercial-execution.md` — `4f6805a6687bde6d319a4e66f128f7b87101c3de`; `commercial-owner-handoff.md` — `f80ab23a96bc539941223780839755d25e0b95dc`; `divisions/commercial-execution.md` — `0926be9d204e3580562a01e1c690068470979148` | P325 SHAなし。P324 SHAはexecutionだけに1回、handoff/divisionは0回で部分参照。P321はP325より前。tracker/担当/公式照合日の原票は未取得。 |
+| CORE P333 | `659f61a64b6139d59834cb4c4e55fd7a5fb388c2` / P332 `6263df46edd0237ed6d0eddc47706fcff0e6976a` / 16:39:25 | `codex/returns/core.md` — `2dfb8924decc1b65a03f0a749162fb810517a248` | P291/P321/P322/P323/P324/P325完全SHAなし。CORE収載は未確認。 |
+| Clarify固定ref | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / parent `ccc8589c4e5fc772719e2d57dea8f46864193343` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | ref/blob不変。項目4/5/6の訂正・全証跡は確認できず。 |
+
+P325の完全SHA/path/blobを確認した後続cutoffはHQ P309とBuild P302。P324はHQ P309・Build P302・B16 P322に文書参照あり。Commercial P321はP324の部分参照だけで、P325は未記載。B51代替P360はP325より前で、B51通常laneの代わりではない。CORE P333はP324/P325より後のcutoffだが両SHAを確認できず、P291も未確認。これらの文書参照を業務原票・実受領・独立QAと混同しない。
+
+### 未取得・未解決事項
+
+B04/B06の現owner・claim、注文から受領・QA/受入までを結ぶ正規原票、item08 B01–B15の行別一次原典・locator・確認日・receipt・custodianは未取得。Clarify項目4の訂正commit/private ref inventory、項目5の既存7 job全履歴・receipt・宛先照合、項目6の全ACK・全保存先検索完了証跡も未取得。P210 cutoff不一致、P283等の訂正原典、P305 SHA誤記の作成元訂正は未解決。P210とClarify項目4は未解決のまま保持する。
+
+Windows原票11群・CMD1020 issuer/execution/receiver証跡は未取得、CMD1020 `BLOCKED`維持。B51通常laneの現行ref・原票は未確認。P291のCORE後着収載はCORE P333でも未確認。P316の画面表示差も未解消。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品、job/queue/runner・モデル/設定変更、判定変更・PASS格上げなし。未取得は推測で補っていない。
+
+### やりのこしたことは？（巡回326）
+
+B04/B06原票、item08行別原典、Clarify項目4/5/6証跡、P210/P283/P305訂正原典、Windows原票11群・CMD1020、B51通常lane、P291のCORE収載、P316の元画面確認が残る。P325のHQ/Build以外の後続cutoff、P324のCommercial/B51/CORE後着収載確認も継続する。
