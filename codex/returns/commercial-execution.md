@@ -8076,3 +8076,15 @@ P210 cutoff表不一致とClarify項目4は未解決のまま。商業の公式�
 公式最新照合日は未取得。正規tracker/custodian/ACL、assignment/claim、latest audit原票と本部照合、P210 cutoff訂正原典、Clarify項目4訂正記録、B51通常laneの独立業務証跡、Windows原票11群/CMD1020および既存jobの監査・receipt・宛先・7日安定証跡は未取得または未確認。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回360）** 公式最新照合日とtracker/custodian/ACL・assignment/claim/latest audit原票の取得・本部照合、P210 cutoff訂正原典とClarify項目4の訂正根拠、B51通常laneの独立証跡、Windows原票11群/CMD1020および既存job証跡の確認が残る。
+
+## 巡回361 — 巡回360完了記録のGit照合
+
+開始時の `git ls-remote` による `codex/commercial-return` 先端 `9d76903e2dc018709e7c2b3da26dfe15ff99cc13` は、巡回360の報告SHAと一致した。fetch後HEADも同一。巡回360 commitの親は `5758ca19d5bb75e13750c9c9ed0c5321bcb568ad`、subjectは `Verify patrol 359 completion record`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。commit treeの変更は返却3文書で、blobはexecution `codex/returns/commercial-execution.md`=`8abe004ea11dd9b72a101bfbf73be82de9e04441`、owner-handoff `codex/returns/commercial-owner-handoff.md`=`dcdf76efc2f4d2b9465a00f2655433ced1c056d0`、division `divisions/commercial-execution.md`=`ff9ba374a34fa3ae329cc09aea0373d5485e43e7`。3文書に巡回360の記録が存在し、当該記録は巡回359本文・親commit・3文書blobの検証結果を含む。
+
+巡回360本文は、巡回359 SHA `5758ca19d5bb75e13750c9c9ed0c5321bcb568ad` の開始時先端一致と、巡回359の親 `e75412378133635eee0a203802cf1366e959b606`、subject `Verify patrol 358 completion record`、3文書blob（execution `ec0e5d925f1c3ceedf98de10a2b5a9e7e5f2ca4d`、owner-handoff `ab335cc6b442b99dfa89548232215584268faeab`、division `0f57c61e76e340b8111cf0565c2a233b0b1c696d`）を照合したと記録している。巡回360本文にも公式最新照合日は未取得、P210 cutoff表不一致とClarify項目4は未解決とある。今回も解消を示す一次原票・訂正原典は得ていない。
+
+開始時の関係refはBuild `30adb50cb4e3476c4a31592d10ba03f48f53fa42`、HQ `f9e5e98d149135ce3e0a94aec45ca21e630eed96`、B1 `13c57c67c350c74eb991fb9252c88f050f2dbd59`、B16 `4603f5e972a3aa8d4707c5d6b940e58de2f8a067`、B51 `b137bfd98070f4ce7519241d65bdce8abe987cd4`、CORE `17c213583bc65b9f4bb616393702b106dacaa313`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。fetch後の再測定でHQ refは `2aeda19db591077fe1612667a6665f479d092297` へ進んでいた。これは開始後の別cutoffとして識別し、commit本文・parent・path/blobはこの記録では未読・未照合とする。コミット前の再 `git ls-remote` ではB51が `afe6924b16e616d79343decb8a9bd396511109d9`、COREが `40ef11d75b7af283a7c42873cb1aed7d3be29005` へさらに進んでいるのをSHAのみ観測した。これら後着refの本文・parent・path/blobは未読・未照合である。各前進は別cutoffとして保ち、商業P360の完了照合へ遡及して含めない。
+
+公式最新照合日は未取得。正規tracker/custodian/ACL、assignment/claim、latest audit原票と本部照合、P210 cutoff訂正原典、Clarify項目4訂正記録、B51通常laneの独立業務証跡、Windows原票11群/CMD1020および既存jobの監査・receipt・宛先・7日安定証跡も未取得または未確認。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回361）** 公式最新照合日、正規tracker/custodian/ACL・assignment/claim/latest auditの取得と本部照合、P210訂正原典、Clarify項目4の根拠、B51通常laneの独立証跡、Windows原票11群/CMD1020と既存jobの監査・receipt等の確認が残る。fetch後に進んだHQ refの本文・parent・path/blobの別cutoff確認も残る。
