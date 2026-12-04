@@ -4276,3 +4276,23 @@ P210 cutoff表不一致とClarify項目4は未解決のまま。商業の公式�
 公式最新照合日は未取得。正規tracker/custodian/ACL、assignment/claim、公式日付fieldと最新audit原票・本部照合、P210訂正原典、Clarify項目4の訂正記録、B51通常laneの業務原票・担当・receipt/QA、Windows原票11群・CMD1020、および既存jobの監査・receipt・宛先・7日安定証跡は未取得または未確認のまま。P210 cutoff表不一致とClarify項目4は未解決。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。未取得事項は推測で補っていない。
 
 **やりのこしたことは？（巡回373）** 公式最新照合日と正規tracker/custodian/ACL・assignment/claim・audit原票の取得および本部照合、P210とClarify項目4の権威原典・訂正根拠、B51通常laneの独立ref・現行業務証跡、Windows原票11群/CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡の確認。HQ/Build/B1/B16の各本文も次回cutoffで必要に応じて確認する。
+
+
+## 巡回374 — 巡回373完了本文と後着cutoffの照合
+
+開始時 `git ls-remote` の `codex/commercial-return` 先端 `3d283ebf7cffe3c9d6e8d92678caf8dea92e6130` は巡回373報告SHAと一致し、fetch後のHEADも同一だった。巡回373 commitの親は `4e36e798527aadc33d60a3867aa2f83a00fd3216`、subjectは `Verify patrol 372 completion record`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。変更は返却3文書で、373節を含むblobはexecution `codex/returns/commercial-execution.md`=`f91581efc7c48cfed2b15102cbd7a87cba332237`、owner-handoff `codex/returns/commercial-owner-handoff.md`=`3d7ca10504d1be50f0fa6b62ded714b455ca7f20`、division `divisions/commercial-execution.md`=`79b9bafbb503e8999729ffbf5baf5c0ac999ecf1`。前節に記録された巡回372の親・path・blobの照合結果もGit実体と一致する。
+
+開始時の他ref snapshotはBuild `e3469437d7678339a859169fbbae0ec550794e56`、HQ `8a3816aef669c4a0fc78b80f184a3db911497631`、B1 `137f03fa14ecb6264cbf5b6dfdd6ebb65dd1a84c`、B16 `b6bde340ac11330fea093678fa70655b924f81a6`、B51代替 `3905ae6d02d3af983b7fa395c8ac09fbf934e2ed`、CORE `d41a42e288a5b7355b1d4acd3d9a5ea460883844`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。Build/HQ/B1/B16/CORE各文書をfetch後に実読した。Build P364（parent `1e5e2a561d03928f5fd3ae97330b6f395a00c70b`、`codex/returns/build.md` blob `0693ac873e5984478dfdc1860009e3b489fc9f4f`）にはP426の開始cutoffとP427の後着本文確認が記載される。HQ P371（parent `9c9a37081ffa4ac23af8ee89c2154bcfbb2e50ec`、`codex/returns/hq.md` blob `bad23bf98a90b8a265a92d961e7e5c7cc493f869`）にはP370検証があるほか、後着表でB16 P381完全tupleを載せる一方、その行の説明はP380を指しており、独立検証範囲は未確認と記録されている。B1 P382（parent `0ef4f6818f8b7d6f162f60c5bbbb44d8e18472a5`、`codex/returns/businesses-1-15.md` blob `933dbf5db49e21aa6cf4da744a393c7fc82489c9`）とB16 P382（parent `f1f33ef7193616166132238ad15f362736479e29`、`codex/returns/businesses-16-50.md` blob `f96e7abb8f6bde27bde43b6142a7041abaf02fea`）も読了した。B1はP381参照を記録し、B16の巡回番号差P374/P373は訂正原典なしで未解決としている。これらは公開返却文書間の記載であり、業務原票・受領・QAの独立証明ではない。
+
+fetch中にB51代替が開始cutoff `3905ae6d02d3af983b7fa395c8ac09fbf934e2ed` から `c5fe56b555d381e1588f3cf00597c24142d20ced` へ進んだため、別の後着cutoffとして実読した。P428 commitの親は `3905ae6d02d3af983b7fa395c8ac09fbf934e2ed`、subjectは `Verify patrol 427 return in patrol 428`、path `codex/returns/businesses-51-100.md`、blob `92fe21ca9c16e722c09888461eb2bb34d1a33128`。P427本文のGit照合とBuild P364本文ではP426の本文確認までで、P427はこの後着P428本文で別cutoffとして照合された。CORE P394（parent `3a130970f2abf390c456e91cd98fbf1165e52feb`、`codex/returns/core.md` blob `5e4af663244819044b292c52363df62bb82308a1`）ではP393本文照合を確認したが、Windows原票11群の新規受領・群別照合は未確認、CMD1020は `BLOCKED` 維持。
+
+公式最新照合日は未取得。正規tracker/custodian/ACL・assignment/claim・公式日付field・最新audit原票と本部照合、P210訂正原典、Clarify項目4の訂正記録、B51通常laneの独立ref・業務原票・担当・receipt/QA、Windows原票11群・CMD1020、既存jobの監査・receipt・宛先・7日安定証跡は未取得または未確認。P210 cutoff表不一致とClarify項目4は未解決。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。未取得事項は推測で補っていない。
+
+**やりのこしたことは？（巡回374）** 公式最新照合日と正規tracker/custodian/ACL・assignment/claim・audit原票の取得および本部照合、P210/Clarify項目4の権威原典・訂正根拠、B51通常laneの独立refと業務証跡、Windows原票11群/CMD1020、既存jobの独立監査・receipt・宛先照合・7日安定証跡の確認。B16 P374/P373番号差とHQ P371のP380/P381説明差の訂正原典も未取得のまま追跡する。
+
+
+### 巡回374内に取得した後着cutoff
+
+開始時snapshot後にBuild・HQ・COREも前進したため、別cutoffとしてfetchし、対象返却本文を実読した。Build P365 `489503ba693f0fe72431224aa0978f71ead81387`（parent `e3469437d7678339a859169fbbae0ec550794e56`、`codex/returns/build.md` blob `7534c18409c75501501bf2a5be2f43d60cb3ec6b`）の集約本文はP364時点の返却表を保持し、P428は収載していない。HQ P372 `1a4b2b1b360403ba6b60abde52d0c635fe1e5b4c`（parent `8a3816aef669c4a0fc78b80f184a3db911497631`、`codex/returns/hq.md` blob `b66c7bcde0f9308ba5d4050e855fadfdfdddb54b`）はHQ P371検証を記し、後着表にCommercial P373の3文書tupleを掲載するが、これは返却間の公開Git参照で業務原票の独立確認ではない。CORE P395 `0b7bde4eb01532e090ed3b46b251f933ddb8c091`（parent `d41a42e288a5b7355b1d4acd3d9a5ea460883844`、`codex/returns/core.md` blob `581fe029347eaa1a9e6b0b1adcb39afe806d6140`）はCORE P394の完了記録照合で、Windows原票11群・独立receiptは未確認、CMD1020は未解消と記す。B51代替P428の後着記録は上記のとおりP427本文の検証である。これらの後着cutoffは開始時snapshotと混同していない。
+
+**やりのこしたことは？（巡回374・追加確認）** 公式最新照合日、正規tracker/custodian/ACL・assignment/claim・audit原票の本部照合、P210 cutoff不一致とClarify項目4の権威原典・訂正根拠、B51通常laneの現行refと業務証跡、Windows原票11群/CMD1020および既存jobの監査・receipt・宛先照合・7日安定証跡は未取得または未確認。HQ P371のP380/P381説明差、B16番号差も訂正原典未取得。
