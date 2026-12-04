@@ -2337,3 +2337,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回356 read-only確認：対象6レーンの本文に既存7 jobの履歴・配信receipt・設定監査・宛先側独立重複照合を完了できる新しい独立一次証跡は確認できず。job/設定変更なし、7日安定記録の加算なし。CMD1020 BLOCKED維持。詳細は `codex/returns/build.md` 巡回356節。
 
 巡回357 read-only確認：対象6レーンの本文に既存7 jobの履歴・配信receipt・設定監査・宛先側独立重複照合を完了できる新しい独立一次証跡は確認できず。job/設定変更なし、7日安定記録の加算なし。CMD1020 BLOCKED維持。詳細は `codex/returns/build.md` 巡回357節。
+
+巡回358 read-only確認：開始6レーンと後着3cutoffの本文に、既存7 jobの履歴・receipt・設定監査・宛先側独立重複照合を完了できる独立一次証跡は確認できず。job/設定変更なし。7日安定記録の加算なし。CMD1020 BLOCKED維持。詳細は `codex/returns/build.md` 巡回358節。

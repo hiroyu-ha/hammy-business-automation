@@ -4008,3 +4008,5 @@ commit前再測定で事業1–15が `924e49345ab4a7d95029d704492bbf8273b4c8ab` 
 巡回356：巡回355報告SHA `f80cc46161abe85de2aaac1e86c9795d0b854e23` は開始時Build先端と一致。HQ362、B1 P373、B16 P373相当、B51代替418相当、商業364、CORE385を本文・parent/path/blob照合（詳細は `codex/returns/build.md` 巡回356節）。読了後追加前進なし。P210/Clarify #4未解決、STOP/HOLD50維持。
 
 巡回357：巡回356報告SHA `f34311194b12b74cf439b817b162760a257ab052` は開始時Build先端と一致。HQ363、B1 P374、B16 P374相当、B51代替419相当、商業365、CORE386を本文・parent/path/blob照合（詳細は `codex/returns/build.md` 巡回357節）。読了後の前進なし。P210/Clarify #4未解決、STOP/HOLD50維持。
+
+巡回358：巡回357報告SHA `a32318da50bef06d408c1f1f8af9325f6f8adb24` は開始時Build先端と一致。HQ P364検証、B1 P375、B16 P374相当、B51代替P420相当、商業P366、CORE P387の本文・parent/path/blobを照合。後着B51代替P421相当・CORE P388・商業P367も別cutoffで本文照合。HQ「365相当」の独立SHAは指示で未提示、実refの番号対応は推測せず。P210/Clarify #4未解決、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回358節。

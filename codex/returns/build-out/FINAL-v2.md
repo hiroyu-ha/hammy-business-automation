@@ -6071,3 +6071,5 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回356 cutoff：前回Build P355報告SHAは開始時先端と一致。指定6レーンの本文・Git objectを照合。P210/Clarify #4未解決、CMD1020 BLOCKED、判定/PASS据置き、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回356節。
 
 巡回357 cutoff：前回Build P356報告SHA `f34311194b12b74cf439b817b162760a257ab052` は開始時先端と一致。HQ363／B1 P374／B16 P374相当／B51代替P419相当／商業P365／CORE P386の本文・Git tupleを照合。読了後の前進なし。P210/Clarify #4未解決、CMD1020 BLOCKED、判定/PASS据置き、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回357節。
+
+巡回358 cutoff：前回Build P357報告SHA `a32318da50bef06d408c1f1f8af9325f6f8adb24` は開始時先端と一致。HQ P364検証／B1 P375／B16 P374相当／B51代替P420相当／商業P366／CORE P387を照合。後着B51代替P421相当・CORE P388・商業P367も別cutoffで本文/Git tuple確認。強化14非該当。P210/Clarify #4未解決、CMD1020 BLOCKED、判定/PASS据置き、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回358節。
