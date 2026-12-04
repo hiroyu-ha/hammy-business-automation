@@ -1693,3 +1693,11 @@ HQ P327、B1 P340、B16 P338、B51代替P382、商業P334、CORE P353の開始cu
 開始cutoffの実測最新本文はHQ P329、B1 P343、B16 P341、B51代替P386相当、商業P336、CORE P356。P330/P344/P342/P337/P357は開始時refに未観測のため未着・未読として区別。B51通常pathは不変。新たな業務原票・判定根拠なし。P210/Clarify #4未解決、STOP/HOLD50維持、判定/PASS変更なし。詳細 `patrol-323.md`。
 
 巡回323後着cutoff：HQ P330・B16 P342・商業P337の本文とparent/blobを別枠で照合。B1 P344・CORE P357は最終ref測定で未観測。B51 P386相当は代替文書のみ。証跡の新規取得や判定変更はない。詳細 `patrol-323.md`。
+
+## 巡回324
+
+Build P323報告SHAと開始時先端は一致。HQ P330、B1 P344、B16 P342、B51代替P387、商業P337、CORE P357を開始cutoffとして実読し、後着HQ P331・代替P388は分離記録。P387内P385 SHA誤記はP388の訂正と実Git objectで照合したが、誤記の原典なし。B16 P343・商業P338、B51通常laneは未確認。P210/Clarify #4未解決。原票・owner/claim・receipt/QAの新規取得なし。判定/PASS変更なし。詳細 `patrol-324.md`。
+
+巡回324追加後着：B1 P345 `0af9ab2e3ea9e3da42b53b07c1b2ae26eaa42877`・B16 P343 `dfae85c52054588a78e32ea9dbff705ce796f063`を各parent/path/blobと本文で照合。開始cutoff後の別記録として扱い、原票・判定根拠の新規取得なし。P210/Clarify #4未解決、判定/PASS据置き。詳細 `patrol-324.md`。
+
+巡回324さらに後着HQ P332・B1 P346・B51代替P389・商業P338を別cutoffで実読。通常B51 lane、商業trackerの一次原票、各部門のowner/claim・業務receipt/QAは未確認。P210/Clarify #4未解決、判定/PASS変更なし。詳細 `patrol-324.md`。

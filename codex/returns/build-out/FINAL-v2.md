@@ -5962,3 +5962,11 @@ push前再測定で後着したB51代替P374 `e5158499c5c0f874d315e24b5a4f4f2a77
 巡回322報告SHA `a8042e099527cc0f9345699e2a6ae89434bc0221` は開始時 `codex/build-out` 実測先端と一致。開始時に各refをls-remoteで実測・fetchし、HQ P329 `8de838193e23e676d42808814d1986b2c67dd064`、B1 P343 `155fb039f25ff5ba6aed2d50d718ad45c8c0b483`、B16 P341 `c921edccd06b8f693fb023cf0485109a1c7fd854`、B51代替P386相当 `e00bb655fa1d4e8f8931918160c44c7b6e302a37`、商業P336 `c5462215d6593f07394a8c024a1d79c025141bb1`、CORE P356 `5491b25685ad7362f164794a25250bdeb4334aa4`の各本文を実読。各path/blob・parentを巡回323記録に収載。指示対象P330/P344/P342/P337/P357は開始時refに未観測で未着・未読。B51通常文書はblob不変で未確認。P210・Clarify #4は未解決、STOP/HOLD50維持、判定/PASS据置き。詳細 `patrol-323.md`。
 
 巡回323作業中の後着：HQ P330 `d849caf4dde9a767b1c0c394c091d11ccfaf0247`（親P329、hq blob `d4a31b6bec35bb920dea063a3dcd18635b3a2b37`）、B16 P342 `41848016f86887be674a41e7837ac6abf7d80269`（親P341、B16 blob `d00ae278dc19885c90b1af515cf5b862361655fa`）、商業P337 `af891c70ee4bc36f8231e32fb68bbe83c039f7f6`（親P336、execution blob `12c5a1e880f3042a63a0490b78267c1acbd9eccc`）を個別cutoffとして実読。B1 P344・CORE P357は最終再測定でも未着・未読。詳細 `patrol-323.md`。
+
+## 巡回324
+
+巡回323報告SHA `f381d5b0eebd90353b70b9f0c7c2e7bf47a38237` は開始時Build先端と一致。開始cutoffの実読はHQ P330、B1 P344、B16 P342、B51代替P387、商業P337、CORE P357。作業中後着HQ P331とB51代替P388を別cutoffで本文・parent・blob照合。P387のP385 SHA誤記はP388の訂正値とGit実objectで照合したが、誤記の原典は未取得。B16 P343・商業P338とB51通常laneは未確認。P210・Clarify #4未解決。STOP/HOLD50、判定/PASS据置き。詳細 `patrol-324.md`。
+
+巡回324後着cutoff：B1 P345 `0af9ab2e3ea9e3da42b53b07c1b2ae26eaa42877`（parent B1 P344 `c19d5f4582fbeae41cc964057bffc90727028d1f`、path `businesses-1-15.md` blob `4b2a15404ae5e98863ca4428aee9b39344625ae8`）とB16 P343 `dfae85c52054588a78e32ea9dbff705ce796f063`（parent P342 `41848016f86887be674a41e7837ac6abf7d80269`、path `businesses-16-50.md` blob `e09eaa178b2168170d1ca52710c42b513928bb93`）を別cutoffで実読。P387/P385の参照原典、P210、Clarify #4は未解決。詳細 `patrol-324.md`。
+
+巡回324さらに後着：HQ P332 `fdbf73674e3ef1c82ac6166dafaf3b80ccdc08e8`（parent P331、hq blob `c5e6929785087ffae73a41b44cd98cc8c4d0bc05`）、B1 P346 `c031a6b245fa08ec431a520a3c0c40761635014b`（parent P345、blob `c852616cfe3fe7c3d195084759a00ba879f6089f`）、B51代替P389 `c4adc215f7598c88213dfb9251f3d953786eb460`（parent P388、alt blob `c710b4d16b872597471bd6cf3dd2dc79f18638b5`）、商業P338 `8adb0fd57d44266cba1d9748b8d04cd8ecdc0605`（parent P337、3 blobsは巡回324記録参照）を別cutoffで実読。通常B51 lane未確認、P210/Clarify #4未解決。詳細 `patrol-324.md`。
