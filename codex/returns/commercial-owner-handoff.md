@@ -4342,3 +4342,37 @@ P328本文の開始cutoff表はHQ P327・Build P320・商業P334。P321本文も
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。設定・job・queue・runnerは変更していない。
 
 **やりのこしたことは？（巡回336）** 公式最新照合日を含むtracker等の一次原票取得と本部照合、P210・Clarify #4および参照差の権威原典、B51通常lane業務証跡、Windows原票11群/CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡の確認が残る。
+
+## 巡回337 — 到着cutoff確認と未取得事項の継続
+
+巡回336の完了報告SHA `c5462215d6593f07394a8c024a1d79c025141bb1` を開始時の `git ls-remote` による `codex/commercial-return` 先端で確認した。一致。巡回336本文のcutoff記録を実読し、開始候補SHAと実先端の一致を本節に記録する。
+
+### 開始時cutoff — 公開ref、本文、path/blob
+
+`git ls-remote` で自部門・関係refを実測してからfetchした。到着済みrefはcommit・parent・変更文書path/blobと本文を確認した。番号が同じでもレーンごとのcutoffは別個に扱う。
+
+| lane / cutoff | commit / parent | 本文path — blob | 観測結果 |
+|---|---|---|---|
+| Commercial P336（開始時自部門先端） | `c5462215d6593f07394a8c024a1d79c025141bb1` / P335 `386a01fb0dbef2ea8c2353aad3c58bdda8be1704` | `codex/returns/commercial-execution.md` — `209a3303e3530b177990ba2b28999ea9f2649308`; `codex/returns/commercial-owner-handoff.md` — `22cf53b5eaf41293e3b69401aebfdee83d99463d`; `divisions/commercial-execution.md` — `ba062f649403535fee90f36a79fa5ba517fe000d` | 3文書のP336本文・開始先端を照合。 |
+| HQ P329（開始時） | `8de838193e23e676d42808814d1986b2c67dd064` / P328 `b9017f05c979b40455a755b627ae9b39e46fee1d` | `codex/returns/hq.md` — `1171209a3be8016b55505f791aa96806e75ae101` | P329本文を実読。P330は開始時refに未観測。 |
+| Build P322（開始時・指定対象） | `a8042e099527cc0f9345699e2a6ae89434bc0221` / P321 `46e7e49685eb3d7fc5a6b3cdbd3845bd4a1e1ade` | `codex/returns/build-out/patrol-322.md` — `cfdf8584082b23771d1844c4ad6b41e528feff8b`; `codex/returns/build-out/FINAL-v2.md` — `8e6ad67ccfd0cc9626f916392fb1cb086800dae1` | 両文書を実読。P322到着済み。集約内cutoff記述と各返却の現行状態は同一視しない。 |
+| B1 P343（開始時） | `155fb039f25ff5ba6aed2d50d718ad45c8c0b483` / P342 `afe0f924c91f546a5f16d5a4636c48c3cf0df439` | `codex/returns/businesses-1-15.md` — `d20153bf25a30bbf0bdf230bd79116afab08d3bd` | P343本文を実読。P344はこのrefで未観測。 |
+| B16 P341（開始時） | `c921edccd06b8f693fb023cf0485109a1c7fd854` / P340 `9735acbe0f753d08ae65cdad59ce3535e93b4d8d` | `codex/returns/businesses-16-50.md` — `8249634caa17301db46458a4769e347f3712543f` | P341本文を実読。P342はこのrefで未観測。 |
+| B51代替 P386相当 | `e00bb655fa1d4e8f8931918160c44c7b6e302a37` / P385 `74732020925e11c70c1d2a3c2ca0e69f9834ea37` | `codex/returns/businesses-51-100-alt.md` — `fe1cdadb1cb26cf3682fed12206f03a3697fed9f` | 代替本文を実読。これはB51通常lane・業務原票の確認ではない。 |
+| CORE P356（開始時） | `5491b25685ad7362f164794a25250bdeb4334aa4` / P355 `92ca4da8f1c28ebb0cd0a4c19fbb261b2528b779` | `codex/returns/core.md` — `c5d886d84130a92c2da4910ecdbfec9f3f0c1329` | P356本文を実読。P357はこのrefで未観測。 |
+
+### 作業中に到着したHQ P330
+
+開始時のHQ P329から後着した `codex/hq-return` P330を別cutoffとしてfetchし、本文を実読した。commit `d849caf4dde9a767b1c0c394c091d11ccfaf0247`、parent P329 `8de838193e23e676d42808814d1986b2c67dd064`、`codex/returns/hq.md` blob `d4a31b6bec35bb920dea063a3dcd18635b3a2b37`。HQ P330本文はP322・各レーンのcutoffと後着記録を説明するが、その記録を本巡回開始時cutoffへ遡及させない。Git上の文書・blobの確認であり、画面上の完了状態や業務原票の独立確認ではない。
+
+その後のref再測定でもBuild P322・B1 P343・B16 P341・B51代替P386・CORE P356の先端に前進は見えなかった。したがって、指定されたHQ P330は後着実読済み、Build P322およびB51代替P386は実読済み、B1 P344・B16 P342・CORE P357はこの再測定cutoffでも未着・未読として記録する。未観測はref上の状態であり、レーン画面の進行状況を推定しない。
+
+Build P322は自身の開始cutoff表（HQ P328、B1 P342、B16 P339、B51代替P384、Commercial P335、CORE P355等）と後着cutoffを区別して記載する。P322本文・FINAL-v2は実読済みだが、そこにある過去cutoffの記述をP337時点の最新状態や業務受領の証明として流用しない。B1 P343に記された「HQ P329ではB1 P342のtupleを確認、Build P321では未確認」という差も、各cutoffの公開文書上の記録として扱う。B51は代替pathのみを確認し、通常laneの現行返却・owner/claim・業務証跡を確認したとは扱わない。
+
+### 継続中の未取得・未解決事項
+
+商業の公式最新照合日は未取得のまま。正規tracker、custodian/ACL、担当assignment/claim、公式照合日field、最新audit eventの原票と本部照合も未完了であり、推測で補っていない。P210 cutoff表不一致とClarify項目4は未解決のまま。P210等の権威原典・既知参照差の訂正根拠、B51通常laneの業務原票・担当・receipt/QA、Windows原票11群・CMD1020証跡、既存jobの監査・receipt・宛先照合・7日安定記録も未取得または未確認。今回確認したGit文書だけではこれらを解消できない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未着分は未着として区別した。
+
+**やりのこしたことは？（巡回337）** 公式最新照合日・正規tracker/custodian/ACL・assignment/claim・照合日field/latest audit原票の取得と本部照合、P210 cutoff不一致とClarify項目4・参照差の権威原典確認、B51通常lane業務証跡、Windows原票11群/CMD1020、既存jobの監査・receipt・宛先照合・7日安定記録の取得が残る。未着扱いのB1 P344、B16 P342、CORE P357は後続refで再確認する。
