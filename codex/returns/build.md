@@ -336,3 +336,32 @@ P210 cutoff表不一致とClarify項目4は未解決のまま。番号/SHA/paren
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回348）** P210とClarify #4の訂正根拠、各参照差の訂正原典、private ref inventory、owner/claim・業務原票・receipt/QA、B51通常lane、Windows原票11群/CMD1020、7 job証跡と7日安定記録、商業trackerの正規情報を取得・照合すること。次回送りcutoffの本文実読と、読了後にSHAのみ観測した前進refの本文照合も残る。
+
+
+## 巡回349集約 — 指定済み完了cutoffの実読
+
+### 前回完了本文と開始時先端
+
+巡回348の完了本文を実読し、報告SHA `f1dd43a37c198ab17a1b074b0a03e717712781e0` が巡回349開始時の `git ls-remote` による `codex/build-out` 先端と一致することを確認した。開始時に各返却refを再測定してから対象をfetchした。identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 集約対象（完了確認済みの3レーン）
+
+| レーン / 完了cutoff | commit / parent / Git時刻(JST) | 実読path — blob | 照合結果・範囲 |
+|---|---|---|---|
+| 経営HQ P355 | `5f4a8a1cc388aab2ff069d66c7b2534bf209d3a5` / HQ P354 `ad07bb99d2164ed4ddf21300f8eee0b5c087a8f2` / 01:43:52 | `codex/returns/hq.md` — `369ed3b85d4012ea27f22354f6e4a3ea6b90c33a` | P354完了本文の公開Git記録を再照合。P354が示すcommit・parent・path/blobをGit実体と比較して一致を記録。業務原票やreceipt/QAの独立確認ではない。 |
+| 事業51–100代替 P411相当 | `5bac632e2ce7324653845decc6930e1afe5bd03f` / P410相当 `e6166eb36cd27891120e32c3c273e4a5d0e2d870` / 01:44:58 | `codex/returns/businesses-51-100.md` — `222731da4a6910591a41bce99648a139d54199da` | P410完了本文の公開参照を再照合し、Build P347におけるP410本文照合は未確認と記録。代替系列の自己点検であり、B51通常レーンの独立ref・本文・原票ではない。 |
+| 商業P357 | `1860477365c84dff0958af80d56c6e7f23a00461` / P356 `7ae6a736535fc4077a93393aeb98048b731f6b86` / 01:47:57 | execution `codex/returns/commercial-execution.md` — `a3fd76391caa22386bc66e8a740c813ca14f6a35`; owner-handoff `codex/returns/commercial-owner-handoff.md` — `1ef3793bebc5449dbcef8d0e54517d7ca2570eff`; division `divisions/commercial-execution.md` — `975e2efe06580ffbbaf9c238ea463139254cdc47` | 3文書のP356完了本文検証と参照tupleを照合。trackerの正規所在・custodian・公式照合日の一次資料は未確認。 |
+
+いずれも公開Git文書・親commit・path/blobの参照検証であり、独立した業務原票・owner/claim・receipt/QAの取得を示さない。P210 cutoff表不一致とClarify項目4は未解決のまま維持する。
+
+### 未着・次回送りと読了後の先端
+
+今回の対象外：事業1–15 P366、事業16–50 P366相当、CORE P378は完了本文を確認できず、未着・未確認として扱い、推測で集約していない。巡回347で記録済みのHQ P354は今回の新規集約対象ではなく、その後着として確認したHQ P355のみを対象にした。
+
+読了後の `git ls-remote` で、事業16–50先端は `1957e5fa85d92ccae63e7eff166924e2eed19984`、事業51–100代替は `1689c031229ef2eb42a463dbb25895270d0f92d8`、HQは `c1e7dde2e1c452f50326aff34b63599e1d1a254b` へ前進していた。これらはSHAのみ確認し、本文未読・未検証で本集約へ含めない。B1 `11f20cd6a9674a1479b51420a7fc88f567d01d0d`、CORE `994787cf52c0c155cc6ce4427100121d245c2774` は測定時点で先端を確認したが、指定cutoffの完了確認がないため本文未読・未集約。商業は対象cutoff P357から前進なし。
+
+### 継続事項・運用境界
+
+P210 cutoff表の不一致とClarify項目4は未解決。訂正原典・権威時点記録、Clarify訂正commit/private ref inventory、部門別owner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群/CMD1020 issuer・実行・receiver証跡、既存7 jobの履歴・配信receipt・設定監査・宛先側独立重複照合・7日安定記録、商業trackerの正規所在・custodian・公式照合日は未取得または未確認。CMD1020はBLOCKED。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし。未取得事項は推測で補っていない。
+
+**やりのこしたことは？（巡回349）** P210とClarify #4の訂正根拠、各参照差の権威原典、private ref inventory、owner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群/CMD1020、7 jobの監査・receipt・独立照合と7日安定記録、商業trackerの正規情報が残る。今回未着のB1 P366・B16 P366相当・CORE P378、および読了後にSHAのみ観測したHQ/B16/B51先端の本文照合も次回に残る。

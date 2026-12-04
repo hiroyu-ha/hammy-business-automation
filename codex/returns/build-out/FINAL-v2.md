@@ -6046,3 +6046,5 @@ push前再測定で後着したB51代替P374 `e5158499c5c0f874d315e24b5a4f4f2a77
 巡回347後着HQ P354を別cutoffで本文/parent/blob照合。B1 P365・商業P356・B51 P410相当は次回指定によりSHAのみ記録し本文未読。B16 P365相当・CORE P377相当は未着。詳細`../build.md`。
 
 巡回348 cutoff照合：B1 P365、B16 P365相当、B51代替P410相当、商業P356、CORE P377の公開本文を実読し、commit/parent/path/blobを記録。P210・Clarify #4と参照差の訂正原典は未解決。業務原票・receipt/QAの独立確認とは区別し、判定/PASSは変更せずSTOP/HOLD50維持。HQ P354および次巡回指定cutoffは今回の新規集約対象外。
+
+巡回349：完了確認済みのHQ P355、B51代替P411相当、商業P357のみをcutoff別に集約し、親/path/blobを照合。B1 P366、B16 P366相当、CORE P378は未着・未確認で除外。公開Git参照は業務原票・receipt/QAの独立証拠ではない。P210・Clarify #4未解決、判定/PASS変更なし、STOP/HOLD50維持。
