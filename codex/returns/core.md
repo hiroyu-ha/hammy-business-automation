@@ -9877,3 +9877,23 @@ P210 cutoff不一致とClarify項目4は未解決のまま。P210/P214/P283等�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210 cutoff不一致とClarify項目4は未解決。CMD1020 `BLOCKED`維持。未取得を推測で埋めていない。
 
 **やりのこしたことは？（巡回324）** Windows原票11群/private manifest/receiptの受領と群別照合。CMD1020のattestation・issuer ACK・拒否execution原票・receiver側確認。P210/P214/P283等の訂正根拠、Clarify項目4の訂正commit/private refs、P266/P267の権威時点記録、owner/claim記録。既存7 jobのread-only証跡と7日安定記録。CORE item 16・19の権威記録。商業trackerの正規情報と公式照合日の一次原票。通常B51 laneの正規ref・本文。
+
+## 巡回325 — 前回残件とWindows受入様式の再確認（2026-12-04）
+
+### 前回完了本文・開始時先端の照合
+
+巡回324の完了本文を実読した。開始時の`git ls-remote origin refs/heads/codex/core-return`は`c5f9eaa6e8a19d54342cb60cfcc764be982d52a8`で、巡回324完了SHA報告と一致。fetch後のCORE先端も同じSHAである。P324のparentはP323 `aaccb5c68477303911a96f868de78c804bc71579`、`codex/returns/core.md`のP324時点blobは`b94c1ef68a1cd939f8f50843cc0a4258d6d69d92`。P324の未取得一覧をそのまま継続した。
+
+### Windows原票の受入状態
+
+CORE返却に含まれる受入パッケージの現物文書を再読した。`codex/returns/core-windows-send-set/README.md` (blob `a7e8f6291cbf9431d83280cc7b8fd0f5ab3ee06c`) は送付セットを「読取専用の回収手順と空様式」と説明し、Windows原票11群は未到着でパッケージに原票を含まないと明記する。`windows-kit/manifest-template.csv` (blob `0f0ce502a7e765d18c1163048caee04d6ac23146`) はテンプレートで、行の状態は`not retrieved`。これは記録様式の確認であり、private受領チャネルの独立した着信件数測定ではない。よって本巡回も受領件数を数値化しない。
+
+改訂受入チェックリスト (blob `449187aaddcec09a88c8cedcc52e3bafaf05df54`)、HQ手順 (blob `e339f0421bf0e8584106a72fd1c3970f5a828617`)、未取得原票・担当取得経路表 (blob `40e2f21bb043f6a9c197d78e1ef4ac399cfe1cef`)、HQ受入記録様式 (blob `def77d1cb7497ec347dfd158826934f8cb2f9269`)、群1/7/10確認表 (blob `17fdc894719dcafd89f614b9fe8736c00b5e48a4`)を照合した。これらは受領後の別hash/size・UTC・run/cycle・execution ID・manifest信頼性・source linkage検査と、未取得時にnot retrieved/received-unverifiedを保つ手順・空様式である。表の担当者名や正規locatorが未提示の箇所は未取得のまま。様式や固定kitの存在を実機原票の受領・照合結果には読み替えない。
+
+### 残件と境界
+
+Windows原票11群、operator private manifest/receipt、および群別のhash・size・取得UTC・run/cycle・execution ID・snapshot/mapping照合は未取得・未了。CMD1020は`BLOCKED`維持で、適合attestation、issuer ACK、拒否execution原票、receiver側確認も取得していない。P210 cutoff表不一致とClarify項目4は未解決。P210/P214/P283等の訂正原典、Clarify項目4の訂正commit/private refs、P266/P267の権威時点記録、owner/claim記録、CORE item 16・19の権威記録、既存7 jobのread-only監査・receipt・宛先/重複照合・7日安定証跡、商業tracker一次原票、通常B51 laneの正規ref・本文も未取得である。
+
+既存jobと既存未送信キューにはアクセス・変更・実行・送信していない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得・未着を推測で補っていない。
+
+**やりのこしたことは？（巡回325）** Windows原票11群とprivate manifest/receiptの受領、および群別照合。CMD1020のattestation・issuer ACK・拒否execution原票・receiver側確認。P210/P214/P283等の訂正根拠、Clarify項目4の訂正commit/private refs、P266/P267の権威時点記録、owner/claim記録。既存7 jobのread-only証跡と7日安定証跡。CORE item 16・19の権威記録。商業trackerの一次原票。通常B51 laneの正規ref・本文。
