@@ -11126,3 +11126,48 @@ P210 cutoff表不一致とClarify項目4は未解決のまま。B04/B06の現own
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。モデル・設定・job変更なし。
 
 **やりのこしたことは？（巡回343）** Build P322の到着後実読とP342収載確認、B04/B06原票、item08 B01–B15の一次原典、Clarify #4/5/6の証跡、P210/P283/P305/P329/P372等の訂正原典と不実在P337 SHAの出所、Windows原票11群/CMD1020、B51通常lane、P291のCORE収載、P316元画面、既存7 jobの運用証跡取得・照合が残る。P342のHQ P329完全tuple収載は確認済み。
+
+## 巡回344 — P343と各レーンcutoff照合
+
+### 巡回343完了・開始時ref
+
+巡回343完了本文の報告SHA `155fb039f25ff5ba6aed2d50d718ad45c8c0b483` は、開始時 `git ls-remote` の `codex/businesses-1-15-return` と一致した。fetch後の自部門HEADも同じ。P343のparentはP342 `afe0f924c91f546a5f16d5a4636c48c3cf0df439`、P343時点の返却path `codex/returns/businesses-1-15.md` blobは `d20153bf25a30bbf0bdf230bd79116afab08d3bd`。identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+開始時に `git ls-remote` で測定してからfetchした各ref：自部門P343 `155fb039f25ff5ba6aed2d50d718ad45c8c0b483`、HQ P329 `8de838193e23e676d42808814d1986b2c67dd064`、Build P322 `a8042e099527cc0f9345699e2a6ae89434bc0221`、事業16–50 P341 `c921edccd06b8f693fb023cf0485109a1c7fd854`、事業51–100代替P385 `74732020925e11c70c1d2a3c2ca0e69f9834ea37`、商業P336 `c5462215d6593f07394a8c024a1d79c025141bb1`、CORE P356 `5491b25685ad7362f164794a25250bdeb4334aa4`。指定のCORE P356は開始時refで既に観測できたため、未着とはせずfetchして実読した。
+
+| cutoff | commit / parent | 実読path — blob | P343の参照範囲 |
+|---|---|---|---|
+| HQ P329 | `8de838193e23e676d42808814d1986b2c67dd064` / P328 `b9017f05c979b40455a755b627ae9b39e46fee1d` | `codex/returns/hq.md` — `1171209a3be8016b55505f791aa96806e75ae101` | P342 `afe0f924c91f546a5f16d5a4636c48c3cf0df439` のtupleは記録。P343 SHAの記載は確認できない。 |
+| Build P322 | `a8042e099527cc0f9345699e2a6ae89434bc0221` / P321 `46e7e49685eb3d7fc5a6b3cdbd3845bd4a1e1ade` | `codex/returns/build-out/patrol-322.md` — `cfdf8584082b23771d1844c4ad6b41e528feff8b`。同集約の他の更新pathもdiffで実読 | 後着欄にP343 `155fb039f25ff5ba6aed2d50d718ad45c8c0b483` / parent P342 `afe0f924c91f546a5f16d5a4636c48c3cf0df439` / path `codex/returns/businesses-1-15.md` / blob `d20153bf25a30bbf0bdf230bd79116afab08d3bd` の完全tupleを記録。実commit・treeと一致。 |
+| 事業16–50 P341 | `c921edccd06b8f693fb023cf0485109a1c7fd854` / P340 `9735acbe0f753d08ae65cdad59ce3535e93b4d8d` | `codex/returns/businesses-16-50.md` — `8249634caa17301db46458a4769e347f3712543f` | P341のcutoff・未取得記録を実読。P343 SHAの記載は確認できない。 |
+| 事業51–100代替P385 | `74732020925e11c70c1d2a3c2ca0e69f9834ea37` / P384 `46c8a06d691e244e91e82b4236ecc1b2a6872931` | `codex/returns/businesses-51-100-alt.md` — `1e66407bee80a9c1be41ce3a82be1a0485c49557` | P385本文を実読。これは代替pathの文書で、P343完全tupleの記載は確認できない。通常laneの独立本文ではない。 |
+| 商業P336 | `c5462215d6593f07394a8c024a1d79c025141bb1` / P335 `386a01fb0dbef2ea8c2353aad3c58bdda8be1704` | execution `codex/returns/commercial-execution.md` — `209a3303e3530b177990ba2b28999ea9f2649308`; owner-handoff `codex/returns/commercial-owner-handoff.md` — `22cf53b5eaf41293e3b69401aebfdee83d99463d`; division `divisions/commercial-execution.md` — `ba062f649403535fee90f36a79fa5ba517fe000d` | 3文書のP336差分を実読。P343 SHAの記載は確認できない。tracker正規情報・公式照合日の原票も未取得。 |
+| CORE P356 | `5491b25685ad7362f164794a25250bdeb4334aa4` / P355 `92ca4da8f1c28ebb0cd0a4c19fbb261b2528b779` | `codex/returns/core.md` — `c5d886d84130a92c2da4910ecdbfec9f3f0c1329` | P356本文を実読。P210・Clarify #4未解決、Windows原票/CMD1020未取得・`BLOCKED`継続。P343 SHAの記載は確認できない。 |
+
+Build P322の開始cutoff表と後着cutoff表を分けて読んだ。Build P322の開始表はHQ P328、B1 P342、B16 P339、B51代替P384、商業P335、CORE P355。後着欄にHQ P329・B16 P340・商業P336、さらにB51代替P385・B1 P343・B16 P341・CORE P356を別cutoffとして記録している。Build P322の後着欄でP343の完全tupleを確認した。HQ P329はP342まででP343を含まない。B16 P341、B51 P385、商業P336、CORE P356ではP343のSHA tupleを確認できなかった。文書・cutoffの時点差を保ち、未記載を収載済みに読み替えない。
+
+### fetch後に進んだB51 ref
+
+開始時のB51代替先端はP385 `74732020925e11c70c1d2a3c2ca0e69f9834ea37`。fetchでその後のP386 `e00bb655fa1d4e8f8931918160c44c7b6e302a37`（parent P385）も取得した。P386更新pathは代替文書 `codex/returns/businesses-51-100-alt.md` blob `fe1cdadb1cb26cf3682fed12206f03a3697fed9f` のみで、通常path `codex/returns/businesses-51-100.md` はblob `88e54edfef2845a68937cdfed037e07e70a2d5c9` のまま。P385本文にあるBuild P322未着はP385側の過去cutoff記録として区別し、今回開始時のBuild P322実測・実読を覆すものではない。P386は代替レーンの後着であり、通常B51 laneの独立ref・本文・業務原票を補完しない。
+
+### 未取得・未解決
+
+P210 cutoff表不一致とClarify項目4は未解決のまま。B04/B06の現owner/claimと注文から提供・受領・QA/受入までの正規原票、item08 B01–B15の行別一次原典・locator・確認日・receipt・custodian、Clarify #4訂正commit/private全ref inventoryと#5/#6の履歴・receipt・ACK・保存先検索証跡、P283/P305/P329/P372等の訂正原典および不実在P337 SHAの出所、Windows原票11群・CMD1020証跡、B51通常lane、P291のCORE後着収載、P316元画面、既存7 jobの全履歴・receipt・監査・宛先側独立照合・安定記録は未取得または未確認。CMD1020 `BLOCKED`維持。未取得事項は推測で補わず、判定・PASS状態も変更しない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。モデル・設定・job変更なし。
+
+**やりのこしたことは？（巡回344）** B04/B06原票、item08 B01–B15一次原典、Clarify #4/5/6証跡、P210/P283/P305/P329/P372等の訂正原典と不実在P337 SHAの出所、Windows原票11群/CMD1020、B51通常lane、P291のCORE収載、P316元画面、既存7 job証跡の取得・照合が残る。P343のBuild P322後着tuple収載は確認済み。
+
+### 作業中に到着した後続cutoff（別時点の追記）
+
+開始時実測より後にfetchで到着を確認したrefは、開始時cutoffと混ぜず別記する。HQ P330 `d849caf4dde9a767b1c0c394c091d11ccfaf0247`（parent HQ P329 `8de838193e23e676d42808814d1986b2c67dd064`、`codex/returns/hq.md` blob `d4a31b6bec35bb920dea063a3dcd18635b3a2b37`）、事業16–50 P342 `41848016f86887be674a41e7837ac6abf7d80269`（parent P341 `c921edccd06b8f693fb023cf0485109a1c7fd854`、`codex/returns/businesses-16-50.md` blob `d00ae278dc19885c90b1af515cf5b862361655fa`）、商業P337 `af891c70ee4bc36f8231e32fb68bbe83c039f7f6`（parent P336 `c5462215d6593f07394a8c024a1d79c025141bb1`。実読したexecution / owner-handoff / division blobsはそれぞれ `12c5a1e880f3042a63a0490b78267c1acbd9eccc`, `fc2715f7bf3807c86d26f94c1344ee740f5f134f`, `d4abc994f8fdbf9b47a59aa3ced4442add1cb172`）、および事業51–100代替P386 `e00bb655fa1d4e8f8931918160c44c7b6e302a37`（parent P385 `74732020925e11c70c1d2a3c2ca0e69f9834ea37`、代替path blob `fe1cdadb1cb26cf3682fed12206f03a3697fed9f`）を確認した。
+
+HQ P330、事業16–50 P342、商業P337の各文書で、P343の完全tuple（commit `155fb039f25ff5ba6aed2d50d718ad45c8c0b483`、parent `afe0f924c91f546a5f16d5a4636c48c3cf0df439`、path `codex/returns/businesses-1-15.md`、blob `d20153bf25a30bbf0bdf230bd79116afab08d3bd`）を確認し、Git commit/treeと照合した。したがって開始時のHQ P329・事業16–50 P341・商業P336では未確認だったP343は、後着の各cutoffでtuple収載を確認した。COREはP356のままで、P343 tupleは確認できない。B51は代替P386まで進んだが、P343 tupleは見当たらず、通常laneは引き続き未確認。これらは文書収載の確認であり、業務原票や事業上の受入を証明するものではない。
+
+### さらに後着したBuild P323
+
+最終再測定でBuildが `f381d5b0eebd90353b70b9f0c7c2e7bf47a38237` に進んでいたためfetchし、`codex/returns/build-out/patrol-323.md` 全文（blob `834347f419c12b1f465a4f1674576f362e22ca86`）を実読した。commitのparentはBuild P322 `a8042e099527cc0f9345699e2a6ae89434bc0221`。P323本文では、P343 `155fb039f25ff5ba6aed2d50d718ad45c8c0b483`、parent `afe0f924c91f546a5f16d5a4636c48c3cf0df439`、`codex/returns/businesses-1-15.md`、blob `d20153bf25a30bbf0bdf230bd79116afab08d3bd` のtupleを後着として明記している。これはBuild P323という追加cutoffでの収載確認であり、当初指定されたBuild P322の後着欄での同tuple確認と併せて記録する。P323本文自身はP344等を当時未着と記しており、その過去cutoffを今回の現在状態として扱わない。
+
+**やりのこしたことは？（巡回344・後着反映後）** B04/B06原票、item08 B01–B15一次原典、Clarify #4/5/6証跡、P210/P283/P305/P329/P372等の訂正原典と不実在P337 SHAの出所、Windows原票11群/CMD1020、B51通常lane、P291のCORE収載、P316元画面、既存7 job証跡の取得・照合が残る。P343のBuild P322、HQ P330、事業16–50 P342、商業P337および後着Build P323への完全tuple収載は確認済み。CORE P356での収載とB51通常laneでの参照は未確認。
+
+再測定でさらに到着した事業51–100代替P387 `4c176e25f8e30736d552a8d279b7fc14712e81f7`（parent P386 `e00bb655fa1d4e8f8931918160c44c7b6e302a37`）もfetchして本文を実読した。代替path `codex/returns/businesses-51-100-alt.md` のblobは `98f7efcea2c87be8a400da8e544f99f5363f4754`。通常path `codex/returns/businesses-51-100.md` は引き続きblob `88e54edfef2845a68937cdfed037e07e70a2d5c9`。代替P387本文にP343完全SHAの参照はなく、B51通常laneの確認にもならない。
