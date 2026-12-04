@@ -9712,3 +9712,51 @@ CMD1020は`BLOCKED`維持。適合attestation、issuer ACK、拒否execution原�
 以上は今回読んだGit返却文書だけでは解消できない。顧客非公開情報・個人情報・認証情報は返却に転記していない。STOP・HOLD50維持、CMD1020 BLOCKED維持。対外送信・job/queue操作、判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回320）** Windows原票11群/private manifest/receiptの受領と群別hash・size・UTC・run/cycle・execution ID・snapshot/mapping照合。CMD1020のattestation・issuer ACK・拒否execution原票・receiver側確認。既存7 jobのread-only履歴・receipt・監査・宛先確認・独立重複照合・7日安定証跡。Clarify項目4訂正commit/private ref一覧、P266/P267権威時点、P210/P214/P283等の参照差訂正原典とowner/claim権威記録。CORE item 16未確認証跡、item 19の再開対象を示す権威記録。商業trackerの正規所在・custodian・公式照合日の一次原票。
+
+## 巡回321 — P320照合・後続cutoffと未取得証跡の継続確認（2026-12-04）
+
+### 前回完了本文と開始時先端
+
+開始時に`git ls-remote origin refs/heads/codex/core-return`で実測した先端は`afc7992f998e6ed43001948dfb4f1a1ab8dc8c8f`で、巡回320完了報告SHAと一致した。fetch後、P320 commit本文を実読した。commit parentはP319 `04c54514731df020eda08cc812a08bd00438fd14`、subjectは`Record patrol 320 cutoff and evidence gaps`、author/committerは`LPアトリエハマ <lpatorieham@gmail.com>`、`codex/returns/core.md`のblobは`22bd654240708a67a9de9eb57f8403c50a678999`。本節ではP320末尾の未解決事項を引き継ぐ。
+
+### 取得文書cutoffとP320参照の範囲
+
+開始時の`git ls-remote`で各refを実測後、全対象refをfetchし、最新返却のcommit/parent、path/blob、および該当箇所を実読した。文書内の完全SHA参照はGit文書上のcutoff記録であり、Windows原票の受領、業務受入、独立検証、画面上の完了表示を証明するものではない。
+
+| lane / cutoff | commit / parent | 実読path — blob | P320の完全SHA参照 |
+|---|---|---|---|
+| CORE P320 | `afc7992f998e6ed43001948dfb4f1a1ab8dc8c8f` / P319 `04c54514731df020eda08cc812a08bd00438fd14` | `codex/returns/core.md` — `22bd654240708a67a9de9eb57f8403c50a678999` | 開始時先端と完了報告が一致。本文・未解決事項を実読。|
+| Build P292 | `62d5b6096b70b24bbe5d197d06b1f2fb48771b01` / P291 `0dbf715a05598c9e69b85f88c81e81e8f010fb38` | `codex/returns/build-out/patrol-292.md` — `76f089bff5324ed89e35680a54c850baf9148d1a` | P320の完全SHA・parent・CORE path/blobを文書内で確認。これはBuildのcutoff記録。|
+| HQ P298 | `b919e07544c54b42aff4673902760b09cd257eff` / P297 `b69b6231747d71138a6947e9e85dc1022c7ee8b0` | `codex/returns/hq.md` — `d0e6ab750e381bccf037d7012fa2c4b455bc0c66` | P320の完全SHA参照を確認。Buildとは別のHQ cutoffとして扱う。|
+| 事業1–15 P312 | `f036d1bc2043e130eccb28779cf8a79980f9203c` / P311 `b0e52ed5a7528ae8d4f37e5b9188bde8799855d3` | `codex/returns/businesses-1-15.md` — `e8c130e84ed33b4f939274c71be9bd905742d80e` | P320の完全SHA参照を確認できず。番号だけの記載を収載扱いにしない。|
+| 事業16–50 P309 | `6139f229317af2a79f95b57272964f604d1132df` / P308 `b26c24f5d8b13e7ebf39ca82e050d399d6a27956` | `codex/returns/businesses-16-50.md` — `c81fe0111b9312349c0c91903abb679299b5b9a9` | P320の完全SHA参照を確認できず。|
+| 事業51–100代替 P347 | `73579416a2166bf1eb6107e7b38e56864fd8278a` / P346 `2e59fdeb8cde82b0fa4a30cd3608c28e0798ffb7` | `codex/returns/businesses-51-100-alt.md` — `e18911c609b91a56d415f601828cbdffa3ad1664` | P320の完全SHA参照を確認できず。代替laneであり通常laneの証拠にはしない。|
+| Commercial P311 | `550c1435fb6ab63443db7f1cfdc7decf586b4dde` / P310 `2c71ddbaccb8ca74071e473f5e274f03e71819ee` | `codex/returns/commercial-execution.md` — `95cfa7dc968de755384920ac59c76bc3ec4a2ac8` | P320の完全SHA参照を確認できず。商業tracker正本の業務証拠とも区別する。|
+
+初回fetch cutoffでは、P319の完全SHA参照をBuild P292、HQ P298、事業1–15 P312、事業16–50 P309の文書で確認した。P320の完全参照はその時点でBuild P292とHQ P298に確認した。後着cutoffで確認した追加参照は次節に分ける。事業51–100通常laneの最新返却は代替lane文書では確認していない。
+
+### 作業中に確認したB51代替P348後着cutoff
+
+初回の先端測定後にrefを再取得した際、事業51–100代替laneがP347からP348へ前進していた。P348 commitは`2c2bb3f0998639687286dc352706c39fc8eb1dd6`、parentはP347 `73579416a2166bf1eb6107e7b38e56864fd8278a`、subjectは`docs: record businesses 51–100 patrol 348`。`codex/returns/businesses-51-100-alt.md`のblobは`48bc61c2ac3e2dd932143ba2b1802e0f3ce825bc`。後着cutoffとして本文を実読したが、P320の完全SHAは確認できなかった。P348の存在・内容を通常laneの返却や業務原票へ読み替えない。
+
+後続fetchではHQと事業1–15も別cutoffへ進んでいたため、追加分として本文差分を実読した。HQ P299は`437a074d2b430a202b99e0ae51c32fe7afcf88a2`（parent P298 `b919e07544c54b42aff4673902760b09cd257eff`、`codex/returns/hq.md` blob `406120e76f90a4da3548af5c2e9c76df639ac445`）、事業1–15 P313は`b548b2ba25431325d91917309d03ffa8a1b83382`（parent P312 `f036d1bc2043e130eccb28779cf8a79980f9203c`、`codex/returns/businesses-1-15.md` blob `a6f52f5fa939513668bb58dc47bf1950d67e2e66`）。両方の後着文書でCORE P320の完全SHA/parent/path/blob行を確認した。これは後着の文書参照であり、初回cutoffへ遡及しない。事業16–50 P310 `2fe6203acbd491a39949babd33c581808570315f`（parent P309 `6139f229317af2a79f95b57272964f604d1132df`、`codex/returns/businesses-16-50.md` blob `794f92d1b9f1b684f0f6bb49169eb3ee1416d875`）も後着として実読したが、CORE P320の完全SHA参照は確認できなかった。以上も公開Git文書のcutoff差分であり、業務原票・受入証跡ではない。
+
+### 原票・受入証跡と状態の維持
+
+今回取得したのは公開Git上の返却文書で、Windows原票・private manifest/receiptその他の私有原本は取得していない。P320本文の記録上、Windows原票11群は未取得として残り、群別のhash・size・取得UTC・run/cycle・execution ID・snapshot/mapping照合は未了。今回読んだ公開文書から新たな原票受領を確認できないことも、独立した実機受領数の測定とは区別する。過去の「0/11」記録を今回の独立実測値として再掲しない。
+
+CMD1020は`BLOCKED`を維持する。適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。P210とClarify項目4も未解決のまま維持し、訂正原典やprivate ref inventoryを推測で補っていない。既存7 jobのread-only全履歴・receipt・監査・宛先確認・独立重複照合・7日安定証跡も新規取得していない。jobや既存未送信キューにはアクセス・変更・実行していない。
+
+### 引継ぎ未取得事項
+
+- Windows原票11群とprivate manifest/receiptの受領、各群のhash・size・取得UTC・run/cycle・execution ID・snapshot/mapping照合。
+- CMD1020の適合attestation、issuer ACK、拒否execution原票、receiver側確認。取得・照合までは`BLOCKED`を維持。
+- 既存7 jobのread-only履歴・receipt・監査・宛先確認・独立重複照合・7日安定証跡。
+- Clarify項目4の訂正commit/private ref一覧、P266/P267の権威時点記録。
+- P210/P214/P283等の訂正原典とowner/claim権威記録。
+- CORE item 16の未確認証跡、item 19の再開対象を示す権威記録。
+- 商業trackerの正規所在・custodian・公式照合日を示す一次原票。
+
+STOP・HOLD50を維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品、job操作なし。既存未送信キューには触れていない。未取得・未確認を推測で補っていない。
+
+**やりのこしたことは？（巡回321）** 上記のWindows原票とprivate manifest/receipt、CMD1020の各証跡、既存7 jobのread-only証跡、Clarify項目4/P266/P267の権威資料、P210/P214/P283等の訂正原典とowner/claim記録、CORE item 16/19の権威記録、商業tracker一次原票の取得・照合。
