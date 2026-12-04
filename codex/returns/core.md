@@ -10070,3 +10070,27 @@ Windows原票11群とprivate manifest/receiptの実物は未取得として引�
 既存未送信キューには触れていない（開く・編集・送信・削除なし）。job操作、対外送信、判定変更、PASS格上げなし。STOP・HOLD50維持。未取得を推測で補っていない。
 
 **やりのこしたことは？（巡回333）** 3/8内訳の権威受領記録とWindows原票11群/private manifest/receiptの取得・照合。CMD1020の各証跡。P210/P214/P283等の訂正根拠、Clarify項目4の訂正commit/private refs、P266/P267、owner/claim記録。既存7 jobのread-only証跡・7日安定証跡。CORE item 16/19の権威記録。商業tracker一次原票。通常B51 laneの正規ref・本文。
+
+## 巡回335 — 未取得証跡の継続確認（2026-12-04）
+
+### 前回完了本文・開始時先端
+
+巡回334完了本文を実読した。開始時`git ls-remote origin refs/heads/codex/core-return`は`c056c54f9afa06a8f7ffa7d2c1a4a08f3d37b862`で、巡回334の報告SHAと一致した。fetch後のローカル先端も一致。P334はP333 `659f61a64b6139d59834cb4c4e55fd7a5fb388c2`の子で、本文・blobは前節のとおり。
+
+### 受領状況と公開cutoffの再確認
+
+今回fetchした公開返却の先端はHQ P309 `d81cf4f028a93e5901c205812abf50109fc27477`、Build P303 `c11f22be70e9e427f464f6acbb390b8b7f9dd072`、B1 P326 `9048b583a507ef98e6831294ebba051ea929c612`、B16 P323 `5460aba05da783f935f0a51890b79ba85cd1fb5c`、B51代替P361 `dfebd3db0972052cd1e9c1134cbf76ff2af4501d`、Commercial P321 `7b9a7ecec6022cf4627550e752b7c7f5ca7768d5`。各レーンの該当返却本文を実読した。HQ P309はCORE P333を参照し、Build P303の後着欄はCORE P334とB51代替P361を別cutoffとして記録している。これらは公開文書の参照記録で、受領原票やprivate manifest/receiptを構成せず、Windows原票の受領・群別照合を証明しない。通常B51 laneの正規ref・本文も代替laneからは確定できない。
+
+公開返却で今回確認できた範囲でも、3群/8群内訳を示す権威ある受領記録は確認できず、内訳は未確認のまま。Windows原票11群とprivate manifest/receiptの実物は未取得、群別hash・size・取得UTC・run/cycle・execution ID・snapshot/mapping照合は未了。受領件数の独立測定はしていない。CMD1020は`BLOCKED`維持。attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。P210 cutoff表不一致とClarify項目4は未解決のまま。
+
+### 引継ぎ未取得事項
+
+- 3/8内訳を裏付ける権威受領記録、Windows原票11群/private manifest/receiptの取得と群別照合。
+- CMD1020のattestation、issuer ACK、拒否execution原票、receiver側確認。
+- P210/P214/P283等の訂正根拠、Clarify項目4の訂正commit/private refs、P266/P267の権威記録、owner/claim記録。
+- 既存7 jobのread-only証跡と7日安定証跡、CORE item 16/19の権威記録。
+- 商業trackerの一次原票、通常B51 laneの正規ref・本文。
+
+既存未送信キューには触れていない。job操作・対外送信・判定変更・PASS格上げなし。STOP・HOLD50維持。未取得は推測で補っていない。
+
+**やりのこしたことは？（巡回334）** 3群/8群内訳の権威受領記録とWindows原票11群/private manifest/receiptの取得・照合。CMD1020の各証跡。P210/P214/P283等の訂正根拠、Clarify項目4の訂正commit/private refs、P266/P267、owner/claim記録。既存7 jobのread-only証跡・7日安定証跡。CORE item 16/19の権威記録。商業tracker一次原票。通常B51 laneの正規ref・本文。
