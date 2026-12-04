@@ -342,3 +342,25 @@ STOP・HOLD50およびCMD1020 BLOCKED維持。元レーンへの送信・対外�
 STOP・HOLD50およびCMD1020 BLOCKED維持。元レーンへの送信・対外送信・応募・投稿・納品、判定変更・PASS格上げなし。
 
 **やりのこしたことは？** 未着本文・未確認収載、通常レーン独立ref・P300本文、件数と本部側着信、原票・監査・受領証跡、訂正原典と商業tracker正本情報の取得・照合。
+
+## 巡回373（最小要旨）
+
+- 開始時の `git ls-remote` は前回P372の完了報告SHA `053478307f3ca679773c79a7e041f29ccee27028` と一致。fetch後にP372本文を実読。HQ P319（`72716e42155415a8fc67882eac8bdda8155a24e4`）の後着P372参照はコミット・親・パス・本文blob `48b07813fef27bf46f1a2858970c52717fcd8c06` が実物と一致。構築P312（`1eb6c0a7cd280d4cd9e5ae8672a6b82c3543842e`）の収載は後着P371までで、P372収載は未確認。HQ P319の後着欄でCORE P344も確認。両文書で現行業務原票・owner/claim・受領/QAの新規取得は確認できなかった。
+
+### 担当台帳・未取得リスト（更新要旨）
+
+原票の所在と保有者は未確認。下表の既存参照は公開記録上の手掛かりで、役割は照合先を示す。現行担当者・保有者の実名は未取得。
+
+| 対象 | 既存参照と照合先の役割 | 未取得 |
+|---|---|---|
+| B63・B86 | v81該当行、B63 overlay v54・補足v78、B86 overlay v41・audit v40。版・適用記録はPortfolio overlay管理、現行担当はHQ owner-ledger管理、受入は各QA管理が照合先 | 全版、採否・適用記録、現owner/claim、QA・受入原票 |
+| B96・B97 | B96 index v43・audit v26・queue v34、B97 overlay・research v50。Matrix/overlay管理とHQ owner-ledger管理、実行・受入台帳管理が照合先 | 正式対応表・採否・適用、現owner/claim、実行・受入原票 |
+| B73 | v132/v163公開spec・v199横断研究。HQ owner-ledger管理とspec・adapter・配備・QA台帳管理が照合先 | 現行spec・解決済み参照、adapter・配備・I/O、現owner/claim、QA・受入原票 |
+| item08全50件 | v81横断記録・50行snapshot。HQ/Portfolio owner-ledger管理と各事業の一次記録管理が照合先 | 最新一次記録、正規locator、実名custodianはいずれも50件分未取得 |
+
+- 通常レーンの独立ref・P300本文は未確認、新規返却は未着。既報5件数の明細・基準時点、代替P308/P309/P311の本部側着信・残件数、7ジョブの監査・receipt・7日安定記録、Windows原票11群・CMD1020証跡、商業trackerの正規所在・custodian・公式照合日は引き続き未取得または未確認。
+- P210 cutoff表不一致とClarify項目4は未解決。既知参照差・P266/P267の訂正原典とprivate ref一覧は未取得。
+
+STOP・HOLD50およびCMD1020 BLOCKED維持。元レーンへの送信・対外送信・応募・投稿・納品、判定変更・PASS格上げなし。
+
+**やりのこしたことは？** 構築でのP372収載、通常レーン、件数と本部側着信、原票の正規所在と保有者、監査・受領証跡、訂正原典、商業tracker正本情報の取得・照合。
