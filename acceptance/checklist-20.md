@@ -267,3 +267,7 @@ HQ P313、B1 P330、B16 P326、B51代替P365相当、商業P324、CORE P338をcu
 ## 巡回319証跡更新
 
 公開Git cutoffを実読。P210/Clarify #4/P372およびP380報告SHA差は未解消。業務原票・owner/claim・receipt/QA、B51通常レーン、Windows 11群/CMD1020、7 job証跡、商業tracker原票は未取得。20項目の判定・PASS変更なし。STOP/HOLD50維持。詳細`../codex/returns/build-out/patrol-319.md`。
+
+## 巡回320証跡更新
+
+公開Git cutoffを実読：HQ P326、B1 P339、B16 P338、B51代替P381、商業P333、CORE P352。P210・Clarify #4・P380 SHA差は未解決。業務原票/owner/claim/receipt/QA、B51通常lane、Windows 11群/CMD1020、7 job証跡、商業tracker正規情報は未取得。20項目の判定およびPASSは変更しない。STOP/HOLD50維持。詳細`../codex/returns/build-out/patrol-320.md`。

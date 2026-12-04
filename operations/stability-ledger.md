@@ -2254,3 +2254,7 @@ HQ P324/P325、B1 P338、B16 P336、B51代替P380、商業P331、CORE P350/P351�
 ## 巡回319
 
 HQ P325、B1 P338、B16 P337、B51代替P380/P381、商業P332、CORE P351を実読したが、独立運用receipt/audit・宛先照合・7日連続安定の新証跡なし。安定日数加算なし。CMD1020 `BLOCKED`、STOP/HOLD50維持、job/queue/runner不操作。詳細`../codex/returns/build-out/patrol-319.md`。
+
+## 巡回320
+
+HQ P326、B1 P339、B16 P338、B51代替P381、商業P333、CORE P352の公開本文を確認したが、独立したjob run/receipt/audit、宛先側重複照合、7日連続安定の新証跡は取得できず。安定日数加算なし。CMD1020 `BLOCKED`、STOP/HOLD50維持、job/queue/runner変更なし。詳細`../codex/returns/build-out/patrol-320.md`。

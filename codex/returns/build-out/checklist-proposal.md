@@ -1664,3 +1664,7 @@ HQ P324/P325、B1 P338、B16 P336、B51代替P380、商業P331、CORE P350/P351�
 ## 巡回319照合
 
 HQ P325、B1 P338、B16 P337、B51代替P380/P381、商業P332、CORE P351の公開本文をcutoff別に確認。P210・Clarify #4、P372参照差、P380報告SHAのP381指摘は未解消。業務一次証跡の追加取得なし。判定/PASS変更なし、STOP/HOLD50維持。詳細`patrol-319.md`。
+
+## 巡回320照合追記
+
+HQ P326、B1 P339、B16 P338、B51代替P381、商業P333、CORE P352の公開Git本文を実読しcutoff別に照合。HQ P326/Build P319のB16 P337完全tuple記載を確認。P381のP380報告SHA差、P210 cutoff、Clarify #4は未解決。業務原票・owner/claim・receipt/QA、B51通常lane、Windows原票11群/CMD1020、7 job監査証跡、tracker正規情報は未取得。チェック項目の判定・PASSは変更せず、STOP/HOLD50維持。詳細`patrol-320.md`。

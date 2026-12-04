@@ -3880,3 +3880,7 @@ Build P315報告`380e779c69d0c485a070777ec2c043b45b346c1d`は開始時ls-remote�
 ## 巡回319
 
 巡回318報告SHA `6c569cbd12aaae09e492f1008ad90e7f7a2189d2` は開始時ls-remoteと一致。開始cutoff HQ P325/B1 P338/B16 P337/B51代替P380/商業P332/CORE P351。後着B51代替P381を別記録。P381が指摘するP380報告SHA差、P210・Clarify #4・P372差は未解消。詳細`../returns/build-out/patrol-319.md`。
+
+## 巡回320
+
+巡回319報告SHA `4d0fd14babddf150d55912ddcfed3b0b97627562` は開始時Build先端と一致。開始cutoff HQ P326/B1 P339/B16 P338/B51代替P381/商業P333/CORE P352を実測SHA・本文で照合。P381が指摘するP380報告SHA差、P210、Clarify #4は未解決。業務一次証跡の新規取得なし。詳細`../returns/build-out/patrol-320.md`。

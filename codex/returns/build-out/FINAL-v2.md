@@ -5933,3 +5933,7 @@ push前再測定で後着したB51代替P374 `e5158499c5c0f874d315e24b5a4f4f2a77
 ## 巡回319 cutoff追記
 
 巡回318報告SHA `6c569cbd12aaae09e492f1008ad90e7f7a2189d2` は開始時build-out先端と一致。開始cutoffはHQ P325、B1 P338、B16 P337、B51代替P380、商業P332、CORE P351。作業中後着のB51代替P381を別cutoffで実読。P381本文がP380報告SHAについて指摘する値の不一致は未解消として記録。P210・Clarify #4未解決。詳細`patrol-319.md`。
+
+## 巡回320 cutoff追記
+
+巡回319報告SHA `4d0fd14babddf150d55912ddcfed3b0b97627562` は開始時 `git ls-remote` のBuild先端と一致。開始cutoffとしてHQ P326、事業1–15 P339、事業16–50 P338、事業51–100代替P381、商業P333、CORE P352を実読・記録した。実測commit/parent/blobと各レーンの参照確認範囲は`patrol-320.md`を参照。B51 P381のP380報告SHA差、P210不一致、Clarify #4は未解決。業務原票等は未取得。STOP/HOLD50維持、判定・PASS変更なし。
