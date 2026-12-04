@@ -12186,3 +12186,36 @@ P210 cutoff表不一致とClarify項目4は未解決のまま。P210訂正原典
 STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。未取得情報を推測で補っていない。
 
 **やりのこしたことは？（巡回364）** P210訂正原典、Clarify項目4の訂正commit/private ref一覧、P266/P267と参照差の権威記録、owner/claim・原票・receipt/QA、B51通常レーン、商業tracker原票、Windows原票11群/CMD1020、既存7 jobの監査・receipt・独立照合・7日安定記録の取得と照合。後着のB51代替・商業・CORE各本文全体の照合も残る。
+
+## 巡回365 — 巡回364完了記録と各部門最新返却のGit照合
+
+### 前回完了SHA・開始時先端
+
+巡回364報告SHA `36a84e0dcdb3267af89c72e5701d8e92d4c0dff8` は、開始時の `git ls-remote` による `refs/heads/codex/hq-return` と一致した。fetch後のHEADも一致。巡回364 commitのparentは巡回363 `88bd00339c721311f88685e260f74527752a18f8`、Git時刻 `2026-12-05T03:35:50+09:00`、subject `Record HQ patrol 364 verification`、`codex/returns/hq.md` blob `41e5b067598fa9a4184c7c9f028bf5eaa064bd30`。前回完了本文の開始SHA照合と追記を実読し、commit・parent・blobもGit実体と一致することを確認した。
+
+### 開始cutoff — 最新完了返却
+
+開始時の `git ls-remote` 先端SHAは下表の6レーンと一致した。各最新commitの差分本文・parent・変更path/blobを照合した。時間はGit commit時刻（JST）で、指示に記された画面時刻とは別値として扱う。
+
+| レーン / 開始時返却 | commit / parent / Git時刻 | 変更path — blob | 照合結果・限界 |
+|---|---|---|---|
+| 構築 P357 | `a32318da50bef06d408c1f1f8af9325f6f8adb24` / `f34311194b12b74cf439b817b162760a257ab052` / 03:34:22 | `acceptance/checklist-20.md` — `93f529df035ea367568b1b20196a53217004ce2d`; `codex/returns/build-out/FINAL-v2.md` — `0c64bbf6435f4a1a27e8903a22ccc375d8f8e9b1`; `codex/returns/build-out/checklist-proposal.md` — `58a44d2c9c7a29660eb067c25ec640bf729dd3f1`; `codex/returns/build-out/jobs-dossier.md` — `5b4c4f0a28f09169a804ad8218ef9c4ce9b99659`; `codex/returns/build.md` — `ca3c302848145472d0a1d521edbc0a2f6865ee7b`; `codex/sessions/registry.md` — `ad5f56fff6b39c2127cf212886a1687572523585`; `operations/stability-ledger.md` — `650f7ef56f76de9fa82ad6c7c28d68b8e5cdfcd3` | P356完了本文と指定レーンの公開Git記載を検証する集約差分。P374相当B16の完全tupleを本文内で照合しているが、業務原票・receipt/QAの独立証明ではない。 |
+| 事業1–15 P375 | `34fd20d659b597ce1881cbe8b2ae9e50f0d236bb` / `38abe343fccf3a0b0d7a4b64f401014af93dd18c` / 03:38:12 | `codex/returns/businesses-1-15.md` — `7e126fd8fb73d445f84a2833acb21430f46d938c` | P374完了記録と開始・後着cutoffを区別する追記。P374相当B16の参照tupleを記載するが、B16側の番号呼称に差が残る。 |
+| 事業16–50 P375相当 | `6f6a70ca92c4c9a71429ea2c578209f25c65e9c4` / `cf30536bcd45cfb2d7f3022e64ea9a2a832364ab` / 03:44:01 | `codex/returns/businesses-16-50.md` — `1a395204022ab2f1577f1d49055768951604fab7` | P374相当報告・最新cutoffのGit照合を追記。開始前SHA・parent・blobは一致。巡回番号/subjectと本部指定のP374相当表記に差があり、訂正原典なしのため番号差は未解決。 |
+| 事業51–100代替 P420相当 | `590e8f1724a9288868914a99946c07e0bb7da919` / `732837c25c02831612112f25e153a2fe28ae5829` / 03:31:31 | `codex/returns/businesses-51-100.md` — `3bd3a90929cfd27ad33b97b8fa458f48256bd884` | P419完了本文のGit照合を追記。代替laneのみを対象とし、通常laneのref・業務証跡は示さない。 |
+| 商業 P366 | `62e50f97ccc413e48d904cca7da5796b3dd81584` / `6789c29723b72c8e0e5975f850261c1519da3baf` / 03:32:37 | `codex/returns/commercial-execution.md` — `8357837ce25fcc3bad358b5b8a4fe6f92c1f4310`; `codex/returns/commercial-owner-handoff.md` — `826bc6e333d007c77bea3845a134fc8d0f06671b`; `divisions/commercial-execution.md` — `d8e2be132062a0394787634205c7277ffa8ab926` | P365完了記録のGit照合を3文書に追記。tracker正本/custodian/公式照合日を裏付ける一次原票の確認ではない。 |
+| CORE P387 | `92e20a8128259a977f4350c0483341ca790ede20` / `60d8f011bed913ac9b49a878914d6dd960f8cdab` / 03:31:55 | `codex/returns/core.md` — `7ef6a28b7b2a112e51b2ee9aeb5e0d2d6015596f` | P386完了本文のGit照合を追記。Windows原票11群の受領数・群別照合は未確認、CMD1020は `BLOCKED` と記録。 |
+
+表のcommit SHA・parent・path/blobはGit objectと一致。各本文の内容は公開返却記録の照合に限る。本文中の自己申告を独立した業務原票、owner/claim、receipt/QAの証明として扱わない。B51の確認対象は代替系列だけである。
+
+### 読了中に進んだ後着ref
+
+作業中の再測定ではB51代替refが `590e8f1724a9288868914a99946c07e0bb7da919` から `107a19498a586bab9e3286bcaf3716b711cc5075` へ進んだ。SHAを観測したが、そのobjectをfetchできず、後着本文・parent・path/blobは未取得・未検証である。Build・B1・B16・Commercial・CORE・HQは再測定時点で開始cutoffからの前進なし。この後着SHAをP420相当cutoffに遡及して混ぜていない。
+
+### 継続未解決・制約
+
+P210 cutoff表不一致とClarify項目4は未解決。P210訂正原典、Clarify #4訂正commit/private ref全件一覧、P266/P267等の権威時点記録と参照差の作成元証跡、部門別owner/claim・業務原票・receipt/QA、B51通常lane、商業tracker正規所在・custodian・公式照合日、Windows原票11群・CMD1020、既存7 jobの履歴・receipt・設定監査・宛先側独立重複照合・7日安定記録は未取得または未確認。後着B51 SHA `107a19498a586bab9e3286bcaf3716b711cc5075` の本文照合も残る。
+
+STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。未取得は推測で補っていない。
+
+**やりのこしたことは？（巡回365）** P210訂正原典、Clarify項目4の訂正commit/private ref一覧、P266/P267と参照差の権威記録、部門別owner/claim・業務原票・receipt/QA、B51通常lane、商業trackerの正規情報、Windows原票11群/CMD1020、既存7 jobの運用証跡・7日安定記録の取得と照合。後着B51 SHA `107a19498a586bab9e3286bcaf3716b711cc5075` のcommit本文・parent・path/blob確認。
