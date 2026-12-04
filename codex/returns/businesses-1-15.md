@@ -9139,3 +9139,42 @@ Build P274、HQ P281、B16 P294更新分、Commercial P296ではP293文書の収
 新たな業務原票は取得しておらず、未取得事項を推測で補っていない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job・queue・model・settingsの変更なし。個人情報、認証情報、顧客の非公開情報を追記していない。
 
 **やりのこしたことは？（巡回295）** B04/B06の取引原票と現owner/claim、item08 B01–B15の行別一次原典、Clarify項目4・項目5/6の証跡、P210/P283等の訂正原典、Windows原票11群/CMD1020証跡、B51通常laneの確認、P291後のCORE収載確認が残る。
+
+## 巡回296 — P295後着cutoff収載と未取得事項の再照合
+
+### 開始時の自部門先端・巡回295本文
+
+開始時`git ls-remote`で`codex/businesses-1-15-return`=`384bf0a7a284dc842c41eb4f95bc18fa549d4d71`を実測し、指定された巡回295 SHAと一致した。fetch後もHEADは同じ。巡回295の親はP294 `916a16033d08a3d2d79b9cdf6f4cb0e343d10d6f`、commit subjectは`docs: record businesses 1-15 patrol 295 cutoff audit`、commit時刻は2026-12-04 09:48:55 JST。`codex/returns/businesses-1-15.md`のP295 blobは`e87b2b637032765d706c6ba099eb4444bce43c43`で、差分は34行追加・削除なし。完了本文・SHA・親・path/blobを照合した。
+
+### P295を対象にした取得済みcutoff
+
+各レーンの実測tipと文書参照を個別に確認した。「収載」は公開Gitの返却文書がP295のSHA/path/blobを示すかの確認で、業務原票・現owner/claim・receipt・QA/受入の独立検証ではない。
+
+| lane / cutoff | commit / parent | 実読path — blob | P295収載結果 |
+|---|---|---|---|
+| Build P275 | `fd8847525309a420d196c17e962deff5d945918a` / P274 `44f5a3cc1e4512f07c75f73cb93e8e8517b1449d` | `codex/returns/build-out/patrol-275.md` — `9ca2bbebd5eb0bff2b0b1a5e9fa8ba8db94fd770` | 後着節にB1 P295の完全SHA、実parent P294、path/blob `e87b2b637032765d706c6ba099eb4444bce43c43`を記載。文書収載を確認。 |
+| HQ P282 | `3b238bcc47a9de226202ed12d36e0c7a137a5dd8` / P281 `72d03478bac8898d27be6597acde15ee9ca357f0` | `codex/returns/hq.md` — `89fc155397e2833bae7a0f15989434291a5edc3e` | P282のcommit時刻はP295のcommit時刻より前。P295 SHAの記載もなく、P295後着cutoffでの収載は未確認。 |
+| B16 P296 | `341aeedb4cd42d8041ba49af1a6423151ca97ef1` / P295 `9b5893cc3b3a0d3daa2ebf8635d083154a114fbb` | `codex/returns/businesses-16-50.md` — `90047bdbb9fd3ce9ffc594d646f4663ff34a60f8` | B16 P296本文にB1 P295の完全SHA、parent、path/blobの行あり。文書収載を確認。 |
+| B51–100代替 P323（開始時） | `029b9fc88e501326e1b6ca9a14d540ee04cd5fae` / P322 `6eec2ec12138117bd80e8bc2d0073dfec2574c53` | `codex/returns/businesses-51-100-patrol323.md` — `01a264c2ff855a5ab9e1acc9c968fb179425bfca` | P323はP295 commitより前。P295の完全SHA/path/blob記載なし。 |
+| Commercial P298 | `f1ebf72a77c041bb163e21799e921140c257ba79` / P297 `e530391b3128ef132d4cf4419d4764027337512d` | `codex/returns/commercial-execution.md` — `c51daea010e8e1553d8cdd9c1b0344dbba387cfb`; `codex/returns/commercial-owner-handoff.md` — `2e6afde040ce5a05e013cf975876253b71bc1c3d` | 両累積文書にB1 P295の完全SHA・parentと2 path/blobを記載。division文書blobは同参照に含まれず、部分的な文書収載。 |
+| CORE P299 | `ac1446980f2b7403a9d6be814fe7615e38b70ecd` / P298 `6ec4f76167607bd5606365773906e2ec668fdf7e` | `codex/returns/core.md` — `175687d0817b065ad73513f1c79e5b1ebfd979a8` | CORE P299本文にB1 P295の完全SHA、parent、path/blob行あり。文書収載を確認。これはP291の収載確認とは別の確認対象。 |
+
+### 作業中に到着した別cutoff — B51代替P324
+
+再測定でB51代替refがP323からP324へ前進していたため、その測定値をfetchし、別cutoffとして本文を実読した。P324=`f91c9b6cd910ff7a1430671d80b9be3d0db82b3f`、parent P323=`029b9fc88e501326e1b6ca9a14d540ee04cd5fae`、`codex/returns/businesses-51-100-patrol324.md` blob `7df47a09f622db5e6ff0330306f690c2cf8cc9a0`。P324本文にB1 P295の完全SHA/path/blobはなく、P323の後着収載確認も示していない。P324は代替laneで、通常lane・業務原票の代替ではない。再測定では他の対象refは変わらなかった。
+
+したがってP295の文書収載はBuild P275、B16 P296、Commercial P298、CORE P299で確認した。HQ P282とB51代替P323はP295作成前のcutoff、B51代替P324は作成後だが完全参照なし。自部門P295の本文に記載された収載結果も各実文書と照合したが、文書参照を業務原票の検証へ読み替えない。別cutoffの記録を過去時点へ遡及しない。
+
+### 継続未取得・未解消
+
+- B04/B06の現owner/claim、および注文から提供・受領・QA/受入まで連結する正規取引原票は未取得。
+- item08 B01–B15各行の一次原典・正式locator・確認日・receipt・実名custodianは未取得。
+- Clarify項目4の訂正commit/private全ref inventory、項目5の既存7 job全履歴・receipt・宛先側照合、項目6の全ACK・全保存先検索完了証跡は未取得。
+- P210 cutoff不一致、P283 parent等の既知参照差を解く訂正原典は未取得・未解消。
+- Windows原票11群・manifest/receipt、CMD1020の適合attestation・issuer/実行/receiver証跡は未取得。CMD1020 `BLOCKED`維持。
+- B51通常laneの現行ref/本文・業務原票は未確認。代替P324は通常laneの証拠ではない。
+- P291後のCORE cutoff収載確認は継続未確認。CORE P299のP295収載はP291収載の代わりにならない。
+
+本巡回で新しい業務原票は取得しておらず、未取得値の推測補完はしていない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job・queue・model・settings変更なし。個人情報、認証情報、顧客の非公開情報を追記していない。
+
+**やりのこしたことは？（巡回296）** B04/B06の取引原票・現owner/claim、item08 B01–B15の一次原典、Clarify項目4・項目5/6証跡、P210/P283等の訂正原典、Windows原票11群/CMD1020証跡、B51通常laneの確認、P291後のCORE収載確認が残る。
