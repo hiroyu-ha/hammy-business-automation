@@ -329,3 +329,7 @@ HQ P334、B1 P349、B16 P345、B51代替P392相当、商業P341、CORE P360を�
 巡回329後着HQ P337・B16 P348・商業P344を別cutoffで本文/parent/blob照合。独立業務受入証跡の追加なし。20項目判定/PASS変更なし、STOP/HOLD50維持、CMD1020 `BLOCKED`。詳細`../codex/returns/build-out/patrol-329.md`。
 巡回329後着CORE P362も本文/parent/blob照合。Windows原票・受領証跡の追加なし。20項目判定/PASS変更なし、STOP/HOLD50維持、CMD1020 `BLOCKED`。詳細`../codex/returns/build-out/patrol-329.md`。
 巡回330の開始cutoff・後着CORE P363を本文/parent/blob照合。独立業務受入証跡の追加なし。20項目判定/PASS変更なし、STOP/HOLD50維持、CMD1020 `BLOCKED`。詳細`../codex/returns/build-out/patrol-330.md`。
+巡回331開始cutoff各レーンを本文/parent/blob照合。独立した業務受入証跡の追加なし。20項目判定/PASS変更なし、STOP/HOLD50維持、CMD1020 `BLOCKED`。詳細`../codex/returns/build-out/patrol-331.md`。
+巡回331後着HQ P340・B51代替P396相当を別cutoffで実読。新規の独立受入原票・QAなし、チェック項目判定/PASS変更なし。STOP/HOLD50、CMD1020 `BLOCKED` 維持。詳細`../codex/returns/build-out/patrol-331.md`。
+巡回331追加後着B16 P350・商業P346を別cutoffで確認。独立受入原票・QAの追加なし、判定/PASS変更なし、STOP/HOLD50・CMD1020 `BLOCKED` 維持。詳細`../codex/returns/build-out/patrol-331.md`。
+巡回331最終後着B1 P352・CORE P364を別cutoffで実読。Windows原票・独立QAの新規取得なし、チェック判定/PASS変更なし。STOP/HOLD50維持、CMD1020 `BLOCKED`。詳細`../codex/returns/build-out/patrol-331.md`。

@@ -1725,3 +1725,7 @@ Build P326報告SHAと開始時先端は一致。HQ P334、B1 P349、B16 P345、
 巡回329後着HQ P337・B16 P348・商業P344を別cutoffで本文/parent/blob照合。新たな業務受入原票・owner/claim・receipt/QAは未確認。項目判定/PASS変更なし、STOP/HOLD50維持。詳細`../returns/build-out/patrol-329.md`。
 巡回329後着CORE P362も別cutoffで照合。Windows原票・受領receiptの追加なし、CMD1020 `BLOCKED`、判定/PASS変更なし。詳細`../returns/build-out/patrol-329.md`。
 巡回330開始cutoff各部門と後着CORE P363を本文/parent/blob照合。受入原票・独立owner/claim・receipt/QAの新規証跡なし。20項目判定/PASS変更なし、STOP/HOLD50維持、CMD1020 `BLOCKED`。詳細`../returns/build-out/patrol-330.md`。
+巡回331開始cutoff各レーンの本文/parent/blob照合結果を反映。新規業務原票・owner/claim・receipt/QAは確認されず、未取得は未取得のまま。項目判定/PASS変更なし、STOP/HOLD50維持、CMD1020 `BLOCKED`。詳細`../returns/build-out/patrol-331.md`。
+巡回331後着HQ P340・B51代替P396相当を本文・parent/blobで照合。独立業務原票、owner/claim、receipt/QAの追加証跡なし。未解決項目と判定/PASS据置き、STOP/HOLD50維持。詳細`patrol-331.md`。
+巡回331追加後着B16 P350・商業P346を実読し、参照cutoffを別記。独立業務原票・QAの追加証跡なし。判定/PASS据置き。詳細`patrol-331.md`。
+巡回331最終後着B1 P352・CORE P364を本文/parent/blob照合。新規の独立業務原票・QA・Windows受領証跡は未確認、判定/PASS変更なし。STOP/HOLD50、CMD1020 `BLOCKED` 維持。詳細`patrol-331.md`。

@@ -2312,3 +2312,7 @@ HQ P329、B1 P343、B16 P341、B51代替P386相当、商業P336、CORE P356の�
 巡回329後着HQ P337・B16 P348・商業P344にも独立job run/receipt/audit/宛先側照合・7日連続安定の一次証跡なし。安定日数は加算せず、STOP/HOLD50・CMD1020 `BLOCKED` 維持。job/queue/runner不操作。詳細`../codex/returns/build-out/patrol-329.md`。
 巡回329後着CORE P362でも新しい独立運用/receipt/監査/宛先照合は確認できず、7日安定日数は加算しない。CMD1020 `BLOCKED`、STOP/HOLD50を維持。詳細`../codex/returns/build-out/patrol-329.md`。
 巡回330開始cutoffと後着CORE P363にも独立job run/receipt/監査/宛先照合・7日連続安定の一次証跡なし。安定日数は加算せず、CMD1020 `BLOCKED`、STOP/HOLD50維持。job/queue/runner不操作。詳細`../codex/returns/build-out/patrol-330.md`。
+巡回331開始cutoffの公開返却に独立運用・receipt・設定監査・宛先重複照合・7日安定の一次証跡なし。安定日数加算なし。STOP/HOLD50、CMD1020 `BLOCKED` 維持。詳細`../codex/returns/build-out/patrol-331.md`。
+巡回331後着HQ P340・B51代替P396相当にも独立run/receipt/audit/宛先照合の一次証跡なし。7日連続安定記録は加算せず、CMD1020 `BLOCKED`、STOP/HOLD50維持。詳細`../codex/returns/build-out/patrol-331.md`。
+巡回331追加後着B16 P350・商業P346にも独立運用/receipt/audit/宛先照合証跡なし。7日安定記録を加算せず、STOP/HOLD50・CMD1020 `BLOCKED` 維持。詳細`../codex/returns/build-out/patrol-331.md`。
+巡回331最終後着B1 P352・CORE P364にも独立運用run/receipt/audit/宛先照合の一次証跡なし。7日連続安定の加算なし。STOP/HOLD50、CMD1020 `BLOCKED` 維持。詳細`../codex/returns/build-out/patrol-331.md`。
