@@ -8755,3 +8755,44 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 - 既存7 jobの全履歴・receipt・監査・宛先照合・7日安定証跡をread-onlyで取得する。Build P274のpartial metadata記録だけでは不足。
 - P283 parent値の作成元訂正根拠を確認する。
 - HQ/Buildおよび各部門の後続cutoffを再実測・実読する。今回確認した文書参照は原票・業務実績の検証ではない。
+
+## 巡回299 — P298先端の実測と後着cutoff収載確認
+
+### 開始先端・P298本文の照合
+
+開始時に`git ls-remote origin refs/heads/codex/core-return`を実行し、先端`6ec4f76167607bd5606365773906e2ec668fdf7e`を実測した。指示のP298 SHAと一致し、fetch後のローカルHEAD・origin refも同じだった。commit graphではこのcommitの親はP297 `c2cf5ff3694bcae948e5551938458ec138aee38d`、subjectは`Record patrol 298 cutoff and intake reconciliation`。差分は`codex/returns/core.md`に38行追加、当該blobは`768357db7264ceada4b9f5136e54f5616620922c`。したがって「P298 SHAが巡回298開始時点と同じ」は開始時点のref照合として確認できるが、「P298記録が返却に追加されていない」という説明はGit上の親子差分と一致しない。P298本文は既存先端に存在し、ここではその事実を記録する。巡回299では未送信キューに触れず、新たな原票取得も行っていない。
+
+P298本文を実読した範囲では、Windows原票11群・private manifest/receiptの新規受領はなく、全11群未取得。受領件数は本文上0/11。CMD1020は`BLOCKED`維持。P210訂正原典、owner/claim権威記録、既存7 jobの全履歴・receipt・監査・宛先照合・7日安定証跡も新規取得なしと記録されている。これはP298の返却記載の確認であり、独立した実機・管理面の再測定ではない。
+
+### P298の後着cutoff別収載
+
+取得した各branch tipを個別cutoffとしてfetchし、記載されたcommit・parent・path/blobを実treeと照合した。以下の「収載」は公開Git返却文書内の参照の有無を示し、業務原票の受領や独立検証を示さない。
+
+| lane / cutoff | commit / parent | 実読path — blob SHA | CORE P298収載の確認 |
+|---|---|---|---|
+| HQ P282 | `3b238bcc47a9de226202ed12d36e0c7a137a5dd8` / P281 `72d03478bac8898d27be6597acde15ee9ca357f0` | `codex/returns/hq.md` — `89fc155397e2833bae7a0f15989434291a5edc3e` | P298の完全SHA・P297 parent・CORE path/blobを後着cutoffとして記載し、本文を読了した旨を確認。文書収載あり。|
+| Build P274 | `44f5a3cc1e4512f07c75f73cb93e8e8517b1449d` / P273 `ec31696a520b0d789b2410d3ac88fd0aaa20e49b` | `codex/returns/build-out/patrol-274.md` — `7d197f06ea3900dd1b699908eeac22e0b701db78` | このtip本文ではCORE P297までを別cutoffとして記録。P298 SHA/path/blobの収載は確認できず、P298より前のcutoffとして扱う。Git本文の到着・読了は確認したが、別画面の実行状態は推定しない。|
+| Businesses 1–15 P295 | `384bf0a7a284dc842c41eb4f95bc18fa549d4d71` / P294 `916a16033d08a3d2d79b9cdf6f4cb0e343d10d6f` | `codex/returns/businesses-1-15.md` — `e87b2b637032765d706c6ba099eb4444bce43c43` | P298の完全SHA・parent・path/blob行あり。P298への文書参照を確認。P298側にB1 P294の完全参照があることを意味しない。|
+| Businesses 16–50 P296 | `9b5893cc3b3a0d3daa2ebf8635d083154a114fbb` / P295 `cdb7b6a28f66e54fb5d2af1cbe81fd417cf78164` | `codex/returns/businesses-16-50.md` — `5eb1b5cec08eb067874999aff8eea9f6deec1cb2` | P298の完全SHA・parent・path/blob行あり。別途同文書は、CORE P298本文にB16 P294基礎・追記の完全参照がないと記す。|
+| Commercial P297 | `e530391b3128ef132d4cf4419d4764027337512d` / P296 `af57463b7dc99b24d4312ac2b496430d85a16345` | `codex/returns/commercial-execution.md` — `1163bdf244c8edaaae363f3f5ef8aee337f0a817`; `codex/returns/commercial-owner-handoff.md` — `9abad26893af03c2139553835496e2330b68205b`; `divisions/commercial-execution.md` — `8ccdfd90bdb72640a5bbca55fb1ad348fc97ae5d` | execution/owner-handoff文書がP298の完全参照を含む。division文書まで含む3文書すべてでP298収載を確認したとはしない。業務tracker・実担当・原票の証拠ではない。|
+| Businesses 51–100 alternative P323 | `029b9fc88e501326e1b6ca9a14d540ee04cd5fae` / P322 `6eec2ec12138117bd80e8bc2d0073dfec2574c53` | `codex/returns/businesses-51-100-patrol323.md` — `01a264c2ff855a5ab9e1acc9c968fb179425bfca` | 本文はCORE P298がB51代替P321のcommit/parent/path/blobを記録したと間接言及するが、P298自身の完全SHA/path/blob行は確認できず。完全収載とは数えない。代替laneは通常元laneを代替しない。|
+
+### 引継ぎ項目の再確認
+
+- **P209/P212→P213訂正:** CORE P218の既存訂正節は、HQ208とP209 FINAL-v2の照合に基づくsource対応を維持している。B1 P213 `b03b3e8d46a98ecaed103becd49233607d1843b0` / blob `0cb7fae9a16dcb596971f5ae0b48af450a8a86b0`、B16 P213 `768058e8de1c674e4bbd76bfbf83dd9212f9573b` / blob `567913461140e14df384e025399c628926c1a376`、B51代替P214 `33909270f5fb7efe195e0ce85cfc267cf49408e4` / blob `bfa6cba0932dab024581e63f477fec6c6843c3eb`等を列記し、P217の誤対応をsupersedeしている。P298はこの訂正の新たな原典ではない。
+- **P214訂正注記・付録:** 今回のP298および上表の後着cutoff本文で、別個のP214訂正注記／付録とその作成元・path/blobを特定できなかった。CORE P218にあるP214のB51代替source行は確認できるが、それを求められている独立の訂正注記・付録と同一視しない。該当原典は未確認として残す。
+- **P290–P293、P293後着注記、P294追記:** CORE累積本文にはP290以降の巡回節とP293・P294関連の過去cutoff記録がある。今回の後着確認ではB1 P295/B16 P296等がP298を参照する一方、CORE P298内にB1 P294・B16 P294の完全SHA/path/blob参照は確認できない。P293後着注記・P294追記の有無は各レーンの文書cutoffごとに保持し、CORE P298への収載と混同しない。
+- **P297後着注記・P298追記:** CORE P298の親はP297で、P297本文blob `408a91951bc73282ee5c21de0e645011cb4fc090`に続くP298本文blob `768357db7264ceada4b9f5136e54f5616620922c`を実treeで確認した。これはCORE内の親子・追記関係である。HQ P282・B1 P295・B16 P296・Commercial P297にP298参照があることも確認。Build P274とB51代替P323の範囲は上表のとおりであり、未収載／間接参照を完全収載へ読み替えない。
+
+### 未取得状態・境界
+
+本巡回でWindows実機原票・private manifest/receipt・群別再hashを新規取得していない。P298本文の報告どおり11群は0/11受領確認、群別hash・size・取得UTC・run/cycle・execution ID・snapshot/mappingは未照合。CMD1020適合attestation、issuer ACK、拒否execution原票、receiver側確認も未取得のため`BLOCKED`維持。P210訂正原典、owner/claim権威記録、既存7 jobの全履歴・receipt・監査・宛先側独立照合・7日安定証跡、P283 parent値の作成元訂正根拠も未取得・未確認。既存キュー・jobには触れていない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得を推測で補っていない。job・モデル・設定変更なし。
+
+### やりのこしたことは？
+
+- Windows原票11群とprivate manifest/receiptを受領し、群別hash・size・取得UTC・run/cycle・execution ID・snapshot/mappingを照合する（P298本文で0/11受領確認）。
+- CMD1020適合attestation、issuer ACK、拒否execution原票、receiver側独立確認を取得する。取得までは`BLOCKED`を維持する。
+- P210訂正原典、owner/claim権威記録、既存7 jobの全履歴・receipt・監査・宛先照合・独立重複照合・7日安定証跡をread-onlyで取得する。
+- P283 parent値の作成元訂正根拠と、P214訂正注記／付録の作成元path/blobを確認する。
+- P293後着注記・P294基礎/追記の完全SHA/path/blobをCORE P298へ収載した一次的な記録は確認できていない。必要なら該当する後着cutoff文書の完全な実読・照合を継続する。
+- Build P274はP298前cutoff、B51代替P323は間接言及に留まる。後続cutoffでの完全収載確認は未実施。
