@@ -1991,3 +1991,11 @@ CORE P314・B51代替P341の後着文書にもジョブ履歴・delivery receipt
 最新完了cutoffと後着本文（HQ P294/B16 P306を含む）の照合で、既存7ジョブの履歴・delivery receipt・設定監査・宛先側独立重複照合・7日連続安定の新原票は確認できなかった。安定日数据置き。ジョブ操作なし。CMD1020 `BLOCKED`、STOP/HOLD50維持。詳細 `patrol-287.md`。
 
 巡回287作業中の後着B51代替P342・CORE P315もGit文書cutoffとして読了。新しいjob履歴、配信receipt、設定監査、宛先側独立重複照合の原票は確認できず、安定日数据置き・ジョブ操作なし。CMD1020 `BLOCKED`、STOP/HOLD50維持。詳細 `patrol-287.md`。
+
+巡回288で実読したHQ・部門cutoffおよび後着B51代替P343相当・商業P307の本文に、既存7 jobの新しい全履歴、配信receipt、設定監査、宛先側独立重複照合の原票は確認できない。7日安定記録は加算せず、ジョブ操作なし。CMD1020 `BLOCKED`、STOP/HOLD50維持。詳細 `patrol-288.md`。
+
+後着B1 P308、B51代替P343相当、商業P307の本文も参照・状態記録であり、既存jobの履歴、delivery receipt、監査、宛先側独立照合の新原票ではない。安定日数据置き、job操作なし。
+
+CORE P316後着本文も、Windows原票受領やCMD1020 issuer/execution/receiver証跡、既存7 jobの履歴/receipt/監査/独立照合の新原票を提示するものではない。安定日数据置き、job操作なし。
+
+商業P308の後着差分も配信receipt、設定監査、宛先event、独立重複照合、7日安定の原票ではない。状態・安定日数据置き、job操作なし。

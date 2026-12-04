@@ -3648,3 +3648,14 @@ Build P280完了SHA/本文blob一致を確認後、HQ P287を別cutoffで実読�
 ## 巡回287後着文書（完了状態未確認）
 
 作業中refでB51代替P342 `827b8612d43af668e1f197b43c890e2e341e1621`（`businesses-51-100-patrol342.md` blob `3fa512ef9811acc9aead1e92c4ff9fa06634ea16`）およびCORE P315 `ea41da44cf4d241399d19c2e74cacceb65ee93ea`（`core.md` blob `73ce469a094878ce0c62552d6b6b305939776e18`）を本文読了。P315はB1 P307のCORE P314完全参照欠落とB16 P306の参照を記録。訂正原典なし、完了画面未確認につき別cutoff・状態未確定。詳細 `../returns/build-out/patrol-287.md`。
+
+
+## 巡回288（2026-12-04）
+
+巡回287先端 `ff89d06740d220fe780c7b9651cecf250f41decb` と開始時ls-remoteが一致。HQ P294、B1 P307、B16 P306、B51代替P342、商業P306、CORE P315を完了確認済みcutoffとして実読。B51代替P343相当 `bfc620b741c5867a0c7fdc2f3ab673291b4aeaf7` と商業P307 `b4ea746b0a10e929f53e096279a99f568f79a61e` は後着Git本文あり・完了未確認として分離。詳細、blob、未取得一覧は `../returns/build-out/patrol-288.md`。
+
+開始時refでB51代替P343相当 `bfc620b741c5867a0c7fdc2f3ab673291b4aeaf7` と商業P307 `b4ea746b0a10e929f53e096279a99f568f79a61e` の本文を確認したが、指示時点で実行中・完了未確認のため別cutoffとした。再測定後、B1 P308 `0f33ebc7a7268ed80bb419f671a3bb5ea73adcce` も実読、完了未確認。CORE P315でB1 P307の行が載ることとB1側のCORE P314参照欠落は別事項。詳細 `../returns/build-out/patrol-288.md`。
+
+再測定後のCORE P316 `2e9feb3c764d5560b57af2d068f7125edf9a94f0`（親P315、core.md blob `9a90e19ca2d32c1b1867a86f487c63eeba2c3d7a`）も追加本文を実読。実行中との指示を維持し、Git本文あり・完了未確認のcutoffとして分離。詳細 `../returns/build-out/patrol-288.md`。
+
+後続再測定で商業P308 `01d1cb14c3ff34304a20eda1fac30f8779e3c8d6`（parent P307 `b4ea746b0a10e929f53e096279a99f568f79a61e`）の3文書差分を実読。完了状態は未確認のため後着cutoffに分離。tracker正本・公式照合日等は未取得。詳細 `../returns/build-out/patrol-288.md`。

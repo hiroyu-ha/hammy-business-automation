@@ -5713,3 +5713,14 @@ P210・既知参照差の訂正原典、Clarify項目4/private全ref、owner/cla
 ## 巡回287の後着文書（別cutoff）
 
 作業中に確認したB51代替P342 `827b8612d43af668e1f197b43c890e2e341e1621`（parent P341 `e7496a3cc7e9ac05442f36db820cee939d092641`、blob `3fa512ef9811acc9aead1e92c4ff9fa06634ea16`）とCORE P315 `ea41da44cf4d241399d19c2e74cacceb65ee93ea`（parent P314 `8d9f3d45ce5083f8be44aa95a429a6bc15910d85`、blob `73ce469a094878ce0c62552d6b6b305939776e18`）の本文を実読し、開始cutoffと分けて追記。完了画面・時刻は未確認。CORE P315はB1 P307のP314完全参照欠落とB16 P306の参照を記録するが、訂正原典や業務証跡ではない。判定・PASS据置き。詳細 `patrol-287.md`。
+
+
+## 巡回288 集約
+
+巡回287完了SHA `ff89d06740d220fe780c7b9651cecf250f41decb` は開始時Build先端と一致。HQ P294、B1 P307、B16 P306、B51代替P342、商業P306、CORE P315を実読cutoffとして反映し、B51 P342・CORE P315の完了状態を今回指示どおり確認済みと記録した。開始後にref上で見つかったB51代替P343相当 `bfc620b741c5867a0c7fdc2f3ab673291b4aeaf7` と商業P307 `b4ea746b0a10e929f53e096279a99f568f79a61e` は本文実読済みだが、実行中との観測のため完了未確認cutoffとして分離。参照差の訂正原典・業務原票は未取得。STOP/HOLD50、判定・PASS据置き。詳細 `patrol-288.md`。
+
+巡回288の開始時refにはB51代替P343相当 `bfc620b741c5867a0c7fdc2f3ab673291b4aeaf7` と商業P307 `b4ea746b0a10e929f53e096279a99f568f79a61e` の本文も存在した。両者は指示上実行中のため完了未確認cutoffとして分離。後続再測定でB1 P308 `0f33ebc7a7268ed80bb419f671a3bb5ea73adcce` の本文も実読したが、完了状態は未確認。CORE P315のB1 P307行掲載と、B1 P307本文にCORE P314 tupleがないとの指摘は別の参照関係。詳細 `patrol-288.md`。
+
+再測定でCORE P316 `2e9feb3c764d5560b57af2d068f7125edf9a94f0`（parent P315 `ea41da44cf4d241399d19c2e74cacceb65ee93ea`、core.md blob `9a90e19ca2d32c1b1867a86f487c63eeba2c3d7a`）の本文も実読した。P316は指示上実行中・完了未確認のため別cutoff。CORE P315/316の文書記載は原票受領の証明ではない。詳細 `patrol-288.md`。
+
+再測定後、商業P308 `01d1cb14c3ff34304a20eda1fac30f8779e3c8d6`（parent P307 `b4ea746b0a10e929f53e096279a99f568f79a61e`）の3文書差分も実読。ユーザー観測の実行中状態と完了未確認を維持し、別cutoffとして記録。tracker/照合日/業務原票の独立証跡ではない。詳細 `patrol-288.md`。

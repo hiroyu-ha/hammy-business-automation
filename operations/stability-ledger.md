@@ -2041,3 +2041,11 @@ CORE P314・B51代替P341の追加後着cutoffも運用安定性の測定では�
 HQ/各部門返却の完了cutoffおよび後着Git本文は、運用安定性の独立測定ではない。7ジョブの配信receipt・設定監査・宛先側独立重複照合・7日連続安定の新原票は未取得。安定日数は据置き、job操作なし。CMD1020 `BLOCKED`、STOP/HOLD50維持。参照 `codex/returns/build-out/patrol-287.md`。
 
 巡回287作業中に読んだ後着B51代替P342・CORE P315は文書cutoffで、運用receipt・宛先event・独立重複照合・7日連続安定の新原票ではない。安定日数据置き、job操作なし。CMD1020 `BLOCKED`、STOP/HOLD50維持。詳細 `../codex/returns/build-out/patrol-287.md`。
+
+巡回288の返却cutoffおよび後着本文は運用稼働receipt・宛先event・独立重複照合・7日連続安定の新原票ではない。安定日数据置き、job操作なし。CMD1020 `BLOCKED`、STOP/HOLD50維持。詳細 `../codex/returns/build-out/patrol-288.md`。
+
+B1 P308・B51代替P343相当・商業P307の後着本文はジョブ稼働receiptや安定性原票ではなく、タスク完了確認にも代替しない。安定日数据置き。
+
+CORE P316の後着文書も運用receipt・宛先event・独立重複照合・7日連続安定の原票ではなく、安定日数据置き。
+
+商業P308の後着文書も公式配信receiptや稼働・宛先event・独立重複照合・7日安定の新原票ではない。安定日数据置き。
