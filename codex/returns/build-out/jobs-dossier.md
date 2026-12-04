@@ -2353,3 +2353,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回364 read-only確認：開始6cutoffと後着B51代替P427相当・HQ P371・商業P373・CORE P394本文に、既存7 jobの履歴・receipt・設定監査・宛先側独立重複照合の一次証跡なし。job/設定変更なし、7日安定記録の加算なし。Windows原票11群未確認、CMD1020 BLOCKED維持。詳細は `codex/returns/build.md` 巡回364節。
 
 巡回365 read-only確認：開始6cutoff（HQ P371・B1 P382・B16 P382相当・B51代替P427相当・商業P373・CORE P394）に既存7 jobの履歴・receipt・設定監査・宛先側独立重複照合を裏付ける新規一次証跡なし。job/設定変更なし、7日安定記録の加算なし。Windows原票11群未確認、CMD1020 BLOCKED維持。詳細は `codex/returns/build.md` 巡回365節。
+
+巡回366 read-only確認：開始6cutoff（HQ P372・B1 P383・B16 P383相当・B51代替P428相当・商業P374・CORE P395）に既存7 jobの履歴・receipt・設定監査・宛先側独立重複照合を裏付ける新規一次証跡なし。job/設定変更なし、7日安定記録の加算なし。Windows原票11群未確認、CMD1020 BLOCKED維持。詳細は `codex/returns/build.md` 巡回366節。

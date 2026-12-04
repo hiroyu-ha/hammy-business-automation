@@ -2402,3 +2402,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回364：開始6cutoffと後着B51代替P427相当・HQ P371・商業P373・CORE P394本文から7日連続安定を裏付ける独立run/receipt/audit/宛先照合証跡を確認できず。安定日数加算なし。P210・Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回364節。
 
 巡回365：開始6cutoff（HQ P371・B1 P382・B16 P382相当・B51代替P427相当・商業P373・CORE P394）から7日連続安定を裏付ける独立run/receipt/audit/宛先照合証跡を確認できず。安定日数加算なし。P210・Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回365節。
+
+巡回366：開始6cutoff（HQ P372・B1 P383・B16 P383相当・B51代替P428相当・商業P374・CORE P395）から7日連続安定を裏付ける独立run/receipt/audit/宛先照合証跡を確認できず。安定日数加算なし。P210・Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回366節。

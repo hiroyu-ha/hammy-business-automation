@@ -6087,3 +6087,5 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回364：前回Build P363報告SHA `1e5e2a561d03928f5fd3ae97330b6f395a00c70b` は開始時先端と一致。開始6レーンを照合し、後着B51代替P427相当・HQ P371・商業P373・CORE P394も別cutoffで確認。B51通常lane未確認。P210/Clarify #4未解決、CMD1020 BLOCKED、判定/PASS据置き、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回364節。
 
 巡回365：巡回364報告SHA `e3469437d7678339a859169fbbae0ec550794e56` は開始時先端と一致。6レーン（HQ P371、B1 P382、B16 P382相当、B51代替P427相当、商業P373、CORE P394）の本文・Git tupleを照合。後着追加なし。B16独立検証範囲は未解消。P210/Clarify #4未解決、CMD1020 BLOCKED、判定/PASS据置き、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回365節。
+
+巡回366：巡回365報告SHA `489503ba693f0fe72431224aa0978f71ead81387` は開始時先端と一致。開始6レーンのP372/P383/P383相当/P428相当/P374/P395を本文・Git tuple照合。作業中の追加前進なし。P210/Clarify #4未解決、CMD1020 BLOCKED、判定/PASS据置き、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回366節。
