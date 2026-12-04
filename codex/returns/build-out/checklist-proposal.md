@@ -1707,3 +1707,7 @@ Build P323報告SHAと開始時先端は一致。HQ P330、B1 P344、B16 P342、
 巡回324報告SHAは開始時Build先端と一致。HQ P332、B1 P346、B16 P344、B51代替P389、商業P339、CORE P358を本文・Git tupleで照合。後着B1 P347、代替P390、商業P340も別cutoffで記録。P210/Clarify #4未解決、通常B51・業務原票/owner/claim/receipt/QAは未確認。判定/PASS変更なし。詳細 `patrol-325.md`。
 
 巡回325最終後着HQ P333・CORE P359もparent/path/blobと本文を別cutoffで照合。P210/Clarify #4未解決、Windows原票/CMD1020の一次証跡未取得、B51通常lane未確認。判定/PASS据置き。詳細`patrol-325.md`。
+
+## 巡回326
+
+Build P325報告SHAと開始時先端は一致。HQ P333、B1 P347、B16 P344、B51代替path P391相当、商業P340、CORE P359を本文/Git tupleで確認。後着HQ P334、B1 P348、B16 P345、商業P341、CORE P360を別cutoffで実読。業務原票・owner/claim・receipt/QAの独立証跡は未取得。通常B51 path未確認、P210/Clarify #4未解決。判定/PASS変更なし。詳細 `patrol-326.md`。

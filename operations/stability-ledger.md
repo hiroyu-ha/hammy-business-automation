@@ -2297,3 +2297,6 @@ HQ P329、B1 P343、B16 P341、B51代替P386相当、商業P336、CORE P356の�
 開始・後着cutoffの本文確認で、独立job run/配信receipt/設定監査・宛先側照合・7日連続安定の新証跡なし。安定日数加算なし。CMD1020 `BLOCKED`、STOP/HOLD50維持。job/queue/runner不操作。詳細`../codex/returns/build-out/patrol-325.md`。
 
 巡回325最終後着HQ P333・CORE P359にも独立job run/receipt/audit・宛先照合・7日連続安定の証跡なし。安定日数加算なし。CMD1020 `BLOCKED`、STOP/HOLD50維持。
+
+巡回326開始・後着cutoffの公開文書でも、独立job run/配信receipt/設定監査・宛先側照合・7日連続安定の一次証跡を新規確認できず。安定日数の加算なし。CMD1020 `BLOCKED`、STOP/HOLD50維持。job/queue/runner不操作。詳細 `../codex/returns/build-out/patrol-326.md`。
+巡回326最終後着の商業P341・CORE P360にも、独立run/receipt/audit/宛先照合・7日安定の新証跡なし。安定日数は加算せず、CMD1020 `BLOCKED`、job/queue/runner不操作を維持。詳細 `../codex/returns/build-out/patrol-326.md`。

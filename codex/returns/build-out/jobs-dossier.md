@@ -2247,3 +2247,7 @@ HQ P328、B1 P342、B16 P339、B51代替P384、商業P335、CORE P355の公開�
 開始および後着cutoffの公開文書に、既存7 jobの新しい運用履歴・配信receipt・設定監査・宛先側独立重複照合の一次証跡なし。7日安定記録の加算なし。CMD1020 `BLOCKED`。job/queue/runner不操作。詳細 `patrol-325.md`。
 
 巡回325最終後着HQ P333・CORE P359にも既存7 jobの独立履歴/receipt/設定監査/宛先照合の新証跡なし。7日安定記録を加算せず。CMD1020 `BLOCKED`。
+
+巡回326の開始・後着cutoff本文から既存7 jobの全履歴・配信receipt・設定監査・宛先側独立重複照合に関する新しい一次証跡は確認できず。7日安定日数は加算していない。CMD1020 `BLOCKED`。job/queue/runnerは不操作。詳細 `patrol-326.md`。
+
+巡回326後着のCommercial P341・CORE P360本文にも、既存7 jobの履歴・receipt・設定監査・宛先側独立照合・7日連続安定の一次証跡はなかった。日数を加算せず、CMD1020 `BLOCKED`、job/queue/runner不操作を維持。詳細 `patrol-326.md`。
