@@ -2113,3 +2113,10 @@ HQ・各部門最新返却を確認したが、Windows原票11群/CMD1020 issuer
 HQ P310の後着本文にも既存7 jobの全履歴・receipt・監査・独立重複照合・7日安定の運用原票は追加なし。job等の操作なし。詳細 `patrol-304.md`。
 
 後着B1 P327・B16 P324にも既存jobの独立receipt/audit/宛先照合・7日安定証跡は確認できず。job操作なし。詳細 `patrol-304.md`。
+
+
+## 巡回305
+
+HQ・部門cutoffとB51代替P363の本文を確認したが、既存7 jobのrun履歴・receipt・設定監査・宛先側独立照合、7日安定記録の新しい独立運用原票なし。Windows原票11群/CMD1020証跡も未取得。CMD1020 `BLOCKED`。job/queue/runnerの変更・実行なし。詳細 `patrol-305.md`。
+
+後着B1 P328/CORE P336に既存7 jobの独立receipt/audit・宛先照合・7日安定の運用原票なし。CMD1020 `BLOCKED`、job操作なし。詳細 `patrol-305.md`。

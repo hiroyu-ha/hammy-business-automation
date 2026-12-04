@@ -1573,3 +1573,10 @@ HQ P306、B1 P320、B16 P316（完了確認済みcutoff）と開始時Git tip P3
 巡回304の最終再測定後着HQ P310も本文確認。独立業務証拠による判定解消なし。P210・Clarify #4未解決、PASS格上げなし。詳細 `patrol-304.md`。
 
 追加後着B1 P327・B16 P324も本文確認。P210/Clarify #4未解決、業務一次証拠による判定解消なし。20項目据置き、PASS格上げなし。詳細 `patrol-304.md`。
+
+
+## 巡回305
+
+開始cutoffと後着B51代替P363を区別して本文確認。業務原票、owner/claim、receipt/QA、Windows/CMD1020、job証跡、商業tracker正本情報に新しい独立証拠なし。P210・Clarify #4未解決。20項目の判定変更・PASS格上げなし。STOP/HOLD50維持、CMD1020 `BLOCKED`。詳細 `patrol-305.md`。
+
+後着B1 P328・CORE P336も実読。一次証跡による項目解消なし。P210/Clarify #4未解決、判定据置き・PASS格上げなし。詳細 `patrol-305.md`。

@@ -3783,3 +3783,10 @@ B1 P316 指示SHA `181eeff8b5eb7bda6e1b4c2f7cae02fc5ba4eafb` はobject不在。�
 巡回304後着HQ P310 `264c57352bdf84df4ce50b341e409cb0936122e2`（parent P309、hq.md blob `38ddbadcf82be58f57e143e61f0c119b60907602`）も本文確認。P210・Clarify #4未解決。詳細 `../returns/build-out/patrol-304.md`。
 
 後着cutoff B1 P327 `941fe5a6a25f0e2d60c2c684a195da3f76c76e61` / blob `5c65cb2c3c993882a7c33f1749b19c432290b4b6`、B16 P324 `61676b8ef8d8bd4e703889cb9820c09b11e9514c` / blob `1999735f271c23822e761dc50392b8e607e79901`を実読。詳細 `../returns/build-out/patrol-304.md`。
+
+
+## 巡回305（2026-12-04）
+
+巡回304完了SHA `0fbac7478380f14590f9cc1f302c4139f3a8155e` は開始時Build先端と一致。HQ P310、B1 P327、B16 P324、B51代替P362、商業P322、CORE P335、Clarify固定ref・feat refを照合。後着B51代替P363 `d9be6afa6e5b927613059105f2daf94e629f0e00` / blob `3f7a151893143e227c77cfbf84a14506c4482aaf` も本文確認。通常B51 laneは未確認。P210・Clarify #4、業務原票、Windows/CMD1020、7 job・7日安定、tracker証跡は未取得・未解決。詳細 `../returns/build-out/patrol-305.md`。
+
+後着cutoff B1 P328 `2db35ccb26b9f5162210fee6fbdab14e1da08ed0` / blob `271ce45afbf0f60ddbe1e9db94e4aafffea1eca9`、CORE P336 `b7f339a8f94a5befc994cb7502fb32a3f41fc7d2` / blob `8d2ef4404f93d119d87b6f8f60b0bac70e577875`を実読。P210/Clarify #4と一次証跡未取得は継続。詳細 `../returns/build-out/patrol-305.md`。

@@ -5842,3 +5842,10 @@ P210・Clarify #4未解決。STOP/HOLD50維持、20項目のstatus据置き・PA
 巡回304の最終再測定でHQ P310 `264c57352bdf84df4ce50b341e409cb0936122e2`（parent P309、hq.md blob `38ddbadcf82be58f57e143e61f0c119b60907602`）も後着cutoffとして実読。P210/Clarify #4未解決、独立業務証跡なし。詳細 `patrol-304.md`。
 
 最終再測定後着のB1 P327 `941fe5a6a25f0e2d60c2c684a195da3f76c76e61`（blob `5c65cb2c3c993882a7c33f1749b19c432290b4b6`）とB16 P324 `61676b8ef8d8bd4e703889cb9820c09b11e9514c`（blob `1999735f271c23822e761dc50392b8e607e79901`）も別cutoffで実読。独立業務原票・画面完了証拠の追加なし。詳細 `patrol-304.md`。
+
+
+## 巡回305集約（2026-12-04）
+
+巡回304完了本文を実読。報告SHA `0fbac7478380f14590f9cc1f302c4139f3a8155e` と巡回305開始時のBuild先端が一致。指示文にある17:01の `c11f22...` は過去のpush前観測として区別。開始cutoff HQ P310、B1 P327、B16 P324、B51代替P362、商業P322、CORE P335、Clarify・feat refを照合し、後着B51代替P363も別記。P210/Clarify #4未解決、通常B51 lane未確認、判定/PASS据置き。詳細 `patrol-305.md`。
+
+さらに後着B1 P328 `2db35ccb26b9f5162210fee6fbdab14e1da08ed0`（blob `271ce45afbf0f60ddbe1e9db94e4aafffea1eca9`）とCORE P336 `b7f339a8f94a5befc994cb7502fb32a3f41fc7d2`（blob `8d2ef4404f93d119d87b6f8f60b0bac70e577875`）もcutoff別に実読。P210/Clarify #4・各業務証跡は未解決/未取得のまま。詳細 `patrol-305.md`。

@@ -2163,3 +2163,10 @@ B51代替P358・CORE P332後着本文にも既存7 jobの安定運用を証す�
 後着HQ P310も運用安定を示す独立run/receipt/auditではなく、日数加算なし。詳細 `../codex/returns/build-out/patrol-304.md`。
 
 後着B1 P327/B16 P324も独立run/receipt/auditではなく、安定日数は加算しない。詳細 `../codex/returns/build-out/patrol-304.md`。
+
+
+## 巡回305（2026-12-04）
+
+今回のGit返却cutoff本文は独立run/receipt/audit・宛先eventの運用原票ではない。既存7 job・7日連続安定の証跡は未取得、安定日数は加算しない。CMD1020 `BLOCKED`、STOP/HOLD50維持。job/queue/runner操作なし。詳細 `../codex/returns/build-out/patrol-305.md`。
+
+後着B1 P328・CORE P336も独立run/receipt/auditではないため、7日安定日数を加算しない。詳細 `../codex/returns/build-out/patrol-305.md`。
