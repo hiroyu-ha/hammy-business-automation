@@ -10900,3 +10900,38 @@ P210 cutoff表不一致、Clarify項目4、P372 SHA誤記および既知のP283/
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。CMD1020 `BLOCKED`維持。job/queue/runnerおよびモデル・設定変更なし。
 
 **やりのこしたことは？（巡回336）** B04/B06の現owner/claimと注文・決済・提供/受領/QA原票、item08 B01–B15の行別原典・locator・確認日・receipt・custodian、Clarify #4訂正commit/private refsと#5/#6証跡、P210/P283/P305/P329/P372等の訂正原典、Windows原票11群/CMD1020証跡、B51通常lane、P291のCORE後着収載、P316元画面、既存7 job証跡の取得・照合が残る。P335はBuild P315で完全tupleを確認したが、HQ P321・CORE P347では後着収載未確認。
+
+## 巡回337 — P336の後続HQ/Build cutoff照合
+
+### 前回完了・開始時先端
+
+前回完了本文で報告されたP336先端 `1de26e57ac31f7e4977663dbefd9e98dd0d3ffe4` は、巡回337開始時の `git ls-remote` による `codex/businesses-1-15-return` と一致した。fetch後のHEADも同SHAで、親はP335 `e6471a95da33b5ca69ac892c33d4d4ae6de7a7db`、返却path `codex/returns/businesses-1-15.md` のblobは `5a7e02772fea384f268d802f791a80ad88ef3821`。P336の既存commit author/committerと今回設定したidentityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+開始時に `ls-remote` で実測しfetchした関係ref：
+
+| ref | SHA |
+|---|---|
+| `codex/businesses-1-15-return` | `1de26e57ac31f7e4977663dbefd9e98dd0d3ffe4` |
+| `codex/hq-return` | `e5af054e95baa5aa82750ba444c1c1d2073e63d1` |
+| `codex/build-out` | `8ff26933518a63c41d68ccebf47c95b7b6be44d0` |
+| `codex/businesses-16-50-return` | `6dec877f13c98642f1d705c40a870e0ca51e957d` |
+| `codex/businesses-51-100-return` | `aeb4923a1f3b0dc578ec5aa8a14a307e6e2984ee` |
+| `codex/commercial-return` | `bb8d5887e791d16c143874949237194c001f1d7f` |
+| `codex/core-return` | `75ea2432b36bd3012b2ab4095da18862aebebb96` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+
+### 最新HQ検証・Build集約との照合
+
+| cutoff | commit / parent | 実読path — blob | P336の収載 |
+|---|---|---|---|
+| HQ P323 | `e5af054e95baa5aa82750ba444c1c1d2073e63d1` / P322 `a5d2c79266ad8714dc91530b16440e834b2ae9eb` | `codex/returns/hq.md` — `0df3904a5edffbb3b06270b32f1a8199da062552` | P323の新規追記にP336の完全tupleを明記：SHA `1de26e57ac31f7e4977663dbefd9e98dd0d3ffe4`、parent P335、path `codex/returns/businesses-1-15.md`、blob `5a7e02772fea384f268d802f791a80ad88ef3821`。P335のDrive候補locator・未取得境界も記録し、業務owner/claim・receipt/QAの証明とはしていない。 |
+| Build P316 | `8ff26933518a63c41d68ccebf47c95b7b6be44d0` / P315 `380e779c69d0c485a070777ec2c043b45b346c1d` | `codex/returns/build-out/patrol-316.md` — `10e3e96d3923d7dd82f97b1aa63368ebdf5020be` | P316の後着cutoff行にP336の完全tuple（SHA・parent・path・blob）がある。親子・blobはB1 P336実物と一致。P316は原票、現owner/claim、受領/QAの独立証明とはしていない。 |
+
+したがって、巡回336本文末尾でHQ P321・Build P315・CORE P347時点では未確認としたP336後着収載は、後続のHQ P323とBuild P316の公開文書で確認できた。これは文書cutoffの収載確認であり、取引・受領・QA・判定の変更を意味しない。その他のref先端も開始時にfetchしたが、本巡回では指定の最新HQ検証とBuild集約との差分を中心に照合した。未着・未読の文書を完了扱いにしていない。
+
+P210 cutoff表不一致とClarify項目4は未解決のまま。B04/B06の取引原票・現owner/claim、item08 B01–B15の行別一次原典、Clarify #4訂正commit/private ref inventoryおよび#5/#6全証跡、P283/P305/P329/P372等の訂正原典、Windows原票11群/CMD1020証跡、B51通常lane、P291のCORE後着収載、P316元画面、既存7 jobの運用証跡も未取得・未確認のまま。CMD1020 `BLOCKED`継続。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得は推測で補っていない。
+
+**やりのこしたことは？（巡回337）** B04/B06 owner/claim・注文/決済/提供/受領/QA原票、item08 B01–B15の一次原典・正式locator・確認日・receipt・custodian、Clarify #4/5/6の訂正・private refs・履歴/receipt/ACK/検索証跡、P210等の訂正原典、Windows原票11群/CMD1020、B51通常lane、P291のCORE収載、P316元画面、既存7 jobの全履歴/receipt/宛先照合/安定記録の取得・照合が残る。P336のHQ P323・Build P316への文書収載は確認済み。
