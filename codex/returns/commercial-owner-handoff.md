@@ -5027,3 +5027,15 @@ P210 cutoff表不一致とClarify項目4は未解決のまま。商業の公式�
 公式最新照合日は未取得。正規tracker/custodian/ACL、assignment/claim、latest audit原票と本部照合、P210 cutoff訂正原典、Clarify項目4訂正記録、B51通常laneの独立業務証跡、Windows原票11群/CMD1020および既存jobの監査・receipt・宛先・7日安定証跡も未取得または未確認。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回369）** 公式最新照合日、正規tracker/custodian/ACL・assignment/claim/latest audit原票の取得と本部照合、P210訂正原典、Clarify項目4の根拠、B51通常lane、Windows原票11群/CMD1020、既存jobの監査・receipt等の証跡確認が残る。
+
+## 巡回370 — 巡回369完了記録のGit照合
+
+開始時の `git ls-remote` による `codex/commercial-return` 先端 `1ff8198d7e03a344852edcc5c1de1f1455ea7e21` は、巡回369の報告SHAと一致した。fetch後HEADも同一。巡回369 commitの親は `65c052139526626210076df94bb104fc9ce36d6a`、subjectは `Verify patrol 368 completion record`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。commit treeの変更は返却3文書で、blobはexecution `codex/returns/commercial-execution.md`=`ff1144c667431680edc3ed80e0a3ef68f0d6e1f3`、owner-handoff `codex/returns/commercial-owner-handoff.md`=`df113b38195e1204a9f5608849b47efb23c4c18c`、division `divisions/commercial-execution.md`=`63040c2c8f32d7100d3bdeebbd1f70f9988713af`。3文書で巡回369節と完了要旨が一致する。
+
+巡回369本文は、巡回368報告SHA `65c052139526626210076df94bb104fc9ce36d6a` と開始時先端の一致、巡回368の親 `1339e798d021d564c8dbf7b2be883ba6ff585184`、subject `Verify patrol 367 completion record`、3文書blob（execution `5e1066ae35e6319902b0ef8c3ae27f12cf5e67cd`、owner-handoff `5cc29db486323687d31d09df669470ecb09909bd`、division `0ed47d24c29b5df12b9a24ae647617373feeb7bd`）を照合したと記録している。公式最新照合日は未取得、P210 cutoff表不一致とClarify項目4は未解決のまま。これらを解消する証拠は確認できなかった。
+
+開始時の関係ref snapshotはBuild `0d94c70756169e9acfbfebd5149f0b23064a39e2`、HQ `eefd2f48651d1a15e734b27b5eb7d0a7f02d754c`、B1 `ad5c566a572856808e46abdcc84a530ba8606ad4`、B16 `a4e71ec7d18f50d116881f94206c8b633ff5a642`、B51 `28e0ceab3e2d22224479c07926dea989197dde61`、CORE `081f5388ec5c2e5db623dfb0620d4a6449d2d566`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。これは開始cutoffのref観測であり、各レーン本文や業務原票を実読した証拠、または巡回369の完了SHA検証を置き換えるものではない。最終再測定ではB51が `88fc7f759c5b908865153fe09a1467fe68a8c2b5` へ前進したことをSHAのみ確認した。開始後の別cutoffとして区別し、commit本文・parent・path/blobは未読・未照合である。
+
+公式最新照合日は未取得。正規tracker/custodian/ACL、assignment/claim、latest audit原票と本部照合、P210 cutoff訂正原典、Clarify項目4訂正記録、B51通常laneの独立業務証跡、Windows原票11群/CMD1020および既存jobの監査・receipt・宛先・7日安定証跡も未取得または未確認。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回370）** 公式最新照合日、正規tracker/custodian/ACL・assignment/claim/latest audit原票の取得と本部照合、P210訂正原典、Clarify項目4の根拠、B51通常lane、Windows原票11群/CMD1020、既存jobの監査・receipt等の証跡確認が残る。
