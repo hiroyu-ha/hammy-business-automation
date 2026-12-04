@@ -1792,3 +1792,6 @@ commit直前の後着SHA-only：HQ `03a381106d2d475a0e0cce256ce1c130490ee3c1`、
 読了後にHQ `d7a40efc11a3e61d850acdf745a3d6301a172f5d`、B51代替 `ce3e482ff2987e207e20c2cf4af15d591170775c`、商業 `1787e8c1b065a590a19e290df1b0c84b4d0bad8a`、CORE `195ec3a025ef2c3fa58dbd4ae2b6f8e1734189fe` の前進をSHAのみ確認。本文未読・未検証・今回対象外。
 
 巡回354照合：6レーンの到着本文・commit/parent/path/blobを確認。通常B51 laneは未確認。P210、Clarify #4、訂正原典、業務原票/owner/claim/receipt/QA、Windows11群/CMD1020、7 job証跡・7日安定記録、商業tracker正規情報は未解決または未取得。判定/PASS変更なし、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回354節。
+
+巡回355照合：HQ361、B1 372、B16 372相当、B51代替417相当、商業363、CORE384の本文・Git tupleを確認。通常B51 laneは未確認。P210、Clarify #4、訂正原典、owner/claim・原票/receipt/QA、Windows11群/CMD1020、7 job証跡・7日安定記録、商業tracker正規情報は未解決/未取得。読了後4 refはSHA-only未読。判定/PASS変更なし、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回355節。
+commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` はSHA-only、本文未読・未検証。
