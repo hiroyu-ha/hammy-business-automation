@@ -12149,3 +12149,15 @@ Build P360は7 pathを変更し、HQ P367はHQ返却1 pathを変更。両方と�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル、設定、job、queue、runnerは変更していない。
 
 **やりのこしたことは？（巡回379相当）** P378相当の後続Build/HQ完全tupleと独立HQ検証、番号差・P210・Clarify項目4・既知参照差の訂正原典、35事業と特別5件の現行原票・owner/claim・receipt/QA、Clarify/private refs・B04/B06・checklist・NEXT_ACTIONS原典、既存7 jobと7日安定証跡、Windows原票11群/CMD1020、Commercial tracker正本、B51通常laneの証跡取得・照合が残る。
+
+## 巡回380相当 — 巡回379相当完了本文の照合
+
+開始時に `git ls-remote` で自部門先端 `0b58f717c23f2bb94b440d9a802ce95e144b2aa4` を再測定した。これは巡回379相当の報告SHAと一致した。fetch後に完了本文とGit実体を照合したところ、commitの親は `a4e71ec7d18f50d116881f94206c8b633ff5a642`、subjectは `Record patrol 379 cutoff verification`、Git時刻は `2026-12-05T04:49:53+09:00`、変更pathは `codex/returns/businesses-16-50.md`、blobは `cbb793960654092c4a4041856366dbcace13cfd2`。author/committerはいずれも `LPアトリエハマ <lpatorieham@gmail.com>`。報告SHA、親、path/blob、署名の照合は一致した。
+
+巡回379相当本文のcutoff記録を実読した。開始cutoffのB1 P378本文にはB16 `a4e71ec7d18f50d116881f94206c8b633ff5a642` のparent・path・blobを含む完全tupleがあり、Git実体と一致する。後着B1 P379本文にも同tupleの記載がある。一方、後着Build P361の新規差分にB16 P378相当の完全tupleはなく、HQ P368はSHA snapshotまでで、独立HQ検証は確認できない。後着B51代替P424、Commercial P370、CORE P391にも完全tupleは確認されていない。これらは前回cutoff表の結果と一致し、公開文書間の参照照合は業務原票・owner/claim・receipt/QAの独立証明とは区別した。
+
+番号差P374相当／P373相当は訂正原典がなく未解決。P210 cutoff表不一致とClarify項目4も未解決のまま。特別5件を含む35事業の現行原票・owner/claim・receipt/QA、訂正原典、Clarify/private ref inventory、job・Windows原票11群・CMD1020、Commercial tracker、B51通常laneの根拠は未取得または未確認で、推測で補っていない。
+
+STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回380相当）** P378相当の後続Build/HQ完全tupleと独立HQ検証、P374/P373番号差・P210・Clarify項目4・既知参照差の訂正原典、35事業と特別5件の原票・owner/claim・receipt/QA、既存job・Windows/CMD1020、Commercial tracker、B51通常laneの証跡取得・照合が残る。
