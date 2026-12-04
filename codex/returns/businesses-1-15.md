@@ -9680,3 +9680,64 @@ B04/B06の現owner・claim、注文から受領・QAまでの取引原票、item
 本巡回で確認した範囲は公開Gitの本文・commit・parent・path/blob・cutoff参照に限る。新規業務原票は取得していない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし、job/queue/model/settings変更なし。未取得を推測で埋めていない。
 
 **やりのこしたことは？（巡回307）** B04/B06のowner・claim・取引・受領・QA原票、item08 B01–B15の行別一次原典、Clarify項目4/5/6の証跡、P210/P283/Build P296/CORE P297等の訂正原典、Windows原票11群・CMD1020証跡（`BLOCKED`維持）、B51通常laneの現行返却・業務原票、P291のCORE後着収載確認が残る。指示文記載のP305 SHAと実P305 SHAの不一致も記録済みで、作成元の訂正は未確認。
+
+## 巡回308 — P307照合、後着cutoffおよび原典再検索
+
+### 自部門先端・前回本文の照合
+
+巡回308開始時の`git ls-remote`で`codex/businesses-1-15-return`は`e06e78416360a4ad91e554a5d4f32ca5975e1337`。巡回307完了SHAと一致した。P307 commit parentはP306 `2419b0e8ad83ded4539ca83445e0dbf4c6b4a93d`、author/committerは`LPアトリエハマ <lpatorieham@gmail.com>`、`codex/returns/businesses-1-15.md` blobは`be30cfc2fa8c295df74f591c582a4c329a431778`。P307の追記・未取得一覧を実読した。
+
+P305正SHAは`21331ab8146f316188b5ac40fd3a3f567f63fc2b`で、P306のparentとしてつながる。指示に再掲された別値`21331ab6e8f8b30f2caac2d8d01b0c8eeaaac2f3`は、今回もGit commit objectとして解決できなかった。作成元による訂正原典は未取得であり、誤記の由来は特定していない。
+
+### 開始時に取得したcutoff
+
+| lane / cutoff | commit / parent | 実読path — blob | P307との関係・限定 |
+|---|---|---|---|
+| HQ P294 | `40bfea41ed95de4749b6e1781ace5ca080c9b53a` / P293 `280e381fec8acdfa94908929b05e16034a9ba973` | `codex/returns/hq.md` — `e6351388b25b4f8c32a294167313dae27e8635af` | P294追記のP307参照を確認。文書参照であり業務原票の独立受入ではない。 |
+| Build P286 | `cca994d4612724795aed5da5ac7bcd127c355017` / P285 `626e6c21ed061ae1065a7297fbf68501ab8645ac` | `codex/returns/build-out/patrol-286.md` — `03d4ad87e2681a40a4e3be42f97e350e7a7f4e7d` | P286後着欄はP307のcommit/tree参照を記載。初期cutoffと後着欄は別扱い。 |
+| B16 P306 | `aaf5df9f75f03070fb55d62ad2fc329d19e2abe6` / P305 `cf5e3b2be9d0d0451499c7dc2996ddd6c09b857a` | `codex/returns/businesses-16-50.md` — `19a877ccb96420bca884bb733fd13062b31b0c60` | 累積文書内にP307参照あり。B16の業務原票検証ではない。 |
+| B51代替 P342 | `827b8612d43af668e1f197b43c890e2e341e1621` / P341 `e7496a3cc7e9ac05442f36db820cee939d092641` | `codex/returns/businesses-51-100-patrol342.md` — `3fa512ef9811acc9aead1e92c4ff9fa06634ea16` | 代替laneのcutoff。P307完全SHA参照は確認できず、通常laneの代替にはしない。 |
+| Commercial P306 | `1ecf84c6f7830b368d8be8560c77d53bf90497e8` / P305 `377240a6e19723810556e1713c298f9eb1782e7c` | `codex/returns/commercial-execution.md` — `1ef67812032c2265277e5d2e1e2e3b12a92193e6` | 累積文書内にP307参照あり。tracker/owner/claim/receiptの原票ではない。 |
+| CORE P314 | `8d9f3d45ce5083f8be44aa95a429a6bc15910d85` / P313 `3cae6f0b3d1724f52fbf25cb5cdc97ce6609c413` | `codex/returns/core.md` — `63b35e608a3fe4de26f7b7b355a8cdd230cd43d7` | P307完全SHA・B1 P291 `b712b469a0dc37b2c44c40f04318ce9961f87fdf`のいずれも全文検索0件。CORE側の後着収載は未確認。Windows/CMD1020状態は返却記述であり原票ではない。 |
+| Clarify | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`（開始時不変） | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | 項目4の矛盾を訂正するcommit、private ref全件inventory、項目5/6の全証跡は確認できない。 |
+
+この取得範囲では、P307の完全なGit参照をHQ P294、Build P286、B16 P306、Commercial P306で確認した。B51代替P342とCORE P314では確認できなかった。特にCORE P314でP291完全SHAも見つからず、P291の後着収載は引き続き未確認。各部門の累積記述は当該cutoffの文書参照に限り、業務原票・受入・QAを証明しない。B51の通常名ファイル`codex/returns/businesses-51-100.md`は代替ref上でblob `88e54edfef2845a68937cdfed037e07e70a2d5c9`、末尾の最新見出しはP177。代替P342やこの古い通常名pathから通常laneの現行状態を推定しない。
+
+### 読み取り専用の原典追跡
+
+2026-12-04 12:44 JST時点でDriveを限定検索し、HQマスターv42の本文を取得してB04/B06を含む段落を確認した。最新の該当記載は、購入者原票、正規note/X接続、現owner/claimの新証拠がないという状態報告で、注文から提供・受領・QAまでをつなぐ個別取引原票ではなかった。B04/B06を分けた購入・提供receipt、recipient確認、QA/受入原票は今回も未取得。検索で返ったB04/B06資料はHQ/COREの報告・index類が中心で、個別取引の原本とは同定できなかった。
+
+同じ読み取り専用検索で`item08 B01–B15`の一次原典は見つからず、`P210 cutoff correction`の結果もなし。Windows/CMD1020検索ではmaster/indexおよびCMD関連資料が返ったが、11群のnative原票・manifest/receipt、CMD1020の正式issuer ACK・実行・receiver原票とは同定できなかった。Clarify項目4の訂正commit/private ref全件一覧、項目5の既存7 job全履歴・配信receipt・宛先側独立照合、項目6の全ACK・全保存先検索完了証跡を示す一次原票も取得していない。これは限定検索結果であり、Drive/private保存先全体の不存在を意味しない。秘密情報や取引相手の個人情報は返却に転記していない。
+
+### 継続未取得・未解消
+
+- B04/B06の個別現owner・claim、注文から支払/取消・提供・受領・QA/受入までの正規原票。
+- item08 B01–B15の行別一次原典、正規locator、確認日、receipt、custodian。
+- Clarify項目4の矛盾訂正commitとprivate ref inventory、項目5の7 job全履歴/receipt/宛先側照合、項目6の全ACK/全保存先検索証跡。
+- P210 cutoff、P283 parent、Build P296/CORE P297等の記載差を解く訂正commitまたは権威ある時刻付き原典。P305 SHA誤記の作成元訂正原典。
+- Windows原票11群とprivate manifest/receipt、CMD1020 issuer ACK・execution・receiver証跡。取得までCMD1020 `BLOCKED`を維持。
+- B51通常laneの現行ref・本文・業務原票・owner/claim・QA。代替laneで補完しない。
+- B1 P291のCORE後着cutoff収載確認。
+
+本巡回でのGitHub/Drive操作は読み取りと返却追記に限る。ジョブ/queue、設定、判定は変更していない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。未取得事項を推測で埋めていない。
+
+### やりのこしたことは？（巡回308）
+
+上記のB04/B06取引原票・owner/claim、item08一次原典、Clarify項目4/5/6証跡、P210/P283等の訂正原典、Windows原票/CMD1020（`BLOCKED`維持）、B51通常lane、P291のCORE後着収載確認が残る。P307はHQ P294・Build P286等に文書参照がある一方、CORE P314では確認できず、業務原票の受入確認も未了。
+
+### 再測定後着のcutoff（別時点）
+
+2026-12-04 12:44 JSTの再`git ls-remote`でBuild、B51代替、Commercial、COREが開始時から前進していたため、refspecを指定してfetchし、後着本文を実読した。開始時cutoffの表は遡及変更しない。
+
+| lane / 後着cutoff | commit / parent | 実読path — blob | P307・残件との関係 |
+|---|---|---|---|
+| Build P287 | `ff89d06740d220fe780c7b9651cecf250f41decb` / P286 `cca994d4612724795aed5da5ac7bcd127c355017` | `codex/returns/build-out/patrol-287.md` — `59ee1060724f91a3f09d6905ccaba32c77563eb5` | 本文を全文実読。P307のcommit/parent/path/blob参照を確認。原票・owner/claim・receipt/QAの独立検証ではない。 |
+| B51代替 P343 | `bfc620b741c5867a0c7fdc2f3ab673291b4aeaf7` / P342 `827b8612d43af668e1f197b43c890e2e341e1621` | `codex/returns/businesses-51-100-alt.md` — `d9e2255472fa35060c77f7e6c7f06939ed04289b` | 追加要旨を実読。Build P287・Commercial P307後着の参照を記すが、P307の完全40桁参照は本文にない。通常B51 laneの代替ではない。 |
+| Commercial P307 | `b4ea746b0a10e929f53e096279a99f568f79a61e` / P306 `1ecf84c6f7830b368d8be8560c77d53bf90497e8` | `codex/returns/commercial-execution.md` — `c04a3653907f4516576c07999ac512cf73251848` | 追記を実読。P307の完全SHA参照を含む。これは文書cutoff参照で、tracker/custodian/取引receiptの原票ではない。 |
+| CORE P315 | `ea41da44cf4d241399d19c2e74cacceb65ee93ea` / P314 `8d9f3d45ce5083f8be44aa95a429a6bc15910d85` | `codex/returns/core.md` — `73ce469a094878ce0c62552d6b6b305939776e18` | P315本文を実読し、P307を完全SHA/parent/path/blob付きで参照する表を確認。従ってP307のCORE後着文書収載はP315で確認できる。P291 `b712b469a0dc37b2c44c40f04318ce9961f87fdf`は同本文で完全SHA検索0件であり、P291のCORE収載はなお未確認。Windows原票・CMD1020の新証跡もない。 |
+
+よって、P307の文書参照はHQ P294、Build P286/P287、B16 P306、Commercial P306/P307、CORE P315で確認した。一方、B51代替P343はP307の完全参照を示さず、CORE P314時点では未参照、後着CORE P315で初めて完全参照を確認した。各参照の範囲を超える業務上の検証完了とは扱わない。
+
+### Drive原典検索の範囲補足
+
+限定検索で現行のHQマスターv42本文も取得した（Drive metadataの更新時刻は2026-12-04 03:42 UTC）。該当する最新状態記載は、B04/B06の購入者原票・現owner/claim・正規媒体接続について新証拠がないという報告で、個別の注文・提供・受領・QA原票ではなかった。B04/B06の取引記録、item08一次原典、P210訂正原典、Clarify訂正commit/private ref一覧、Windows/CMD1020一次証跡を特定する個別原本は限定検索で得られなかった。検索結果に現れたmaster/index・過去報告は一次取引原票として扱っていない。検索は語句・結果範囲を限定したもので、Driveやprivate領域全体の不存在確認ではない。
