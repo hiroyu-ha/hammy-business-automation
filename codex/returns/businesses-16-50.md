@@ -8738,3 +8738,30 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 作業中後着のBuild P276・HQ P283は、P295の実SHA/blobを含む文書上の参照と、Build P275表の誤ラベルを明示していた。従って「後続cutoffにおける言及なし」ではないが、P275の表行を訂正する作成元記録・原典は未取得であり、Build P275とCORE P299の番号差は未解消のまま保持する。B1 P296・Commercial P298の完全参照は開始時実読結果のまま。P295に関する新たな業務原票、owner/claim、receipt/QAは取得していない。
 
 **追加のやりのこし（巡回297・後着cutoff）** P275/CORE P299の誤ラベルを解く作成元訂正原典、次のHQ・Build cutoffにおけるP297返却の収載確認、B51通常laneの確認が残る。前記の全35事業・特別5件の原票等とP210ほか訂正原典、Clarify #4/private inventory、job・Windows/CMD1020・商業tracker等の未取得項目も継続する。
+
+## 巡回298 — P297の後続cutoffと訂正原典の再確認（2026-12-04 JST）
+
+### 開始時の完了SHA・P297本文照合
+
+開始時`git ls-remote origin`の自部門先端`d7535ea61bc7ad95272ece829fe8a5bba0e72335`は前回完了SHAと一致した。commit subjectは`Record patrol 297 downstream cutoff checks`、親はP296 `341aeedb4cd42d8041ba49af1a6423151ca97ef1`、`codex/returns/businesses-16-50.md`のblobは`4503fccc34e091d6044e7cfb4c1ae549ae74a528`。巡回297末尾までの本文を実読した。Git記録時刻は10:15:01+09:00で、画面上の完了時刻そのものとは同一視しない。
+
+### P297の後続cutoff
+
+| lane / cutoff | commit / parent | 実読path — blob | P297の記載範囲 |
+|---|---|---|---|
+| Build P276 | `9f4301dfa974d77f93d2b0e12f9f1c845c5bfa03` / P275 `fd8847525309a420d196c17e962deff5d945918a` | `codex/returns/build-out/patrol-276.md` — `aff3d9cc29d2a459528f0ce79a395bfb366fb879` | Git記録時刻10:08:54+09:00でB16 P297より前。P297のSHA/blob記載はない。P275誤ラベルとP295 SHA/blobの差は説明するが、P297を受けたcutoffではない。|
+| HQ P283 | `92b3a597229a674ae0cd57ac966edea0b3c03bda` / P282 `3b238bcc47a9de226202ed12d36e0c7a137a5dd8` | `codex/returns/hq.md` — `c2c7482502b4e15b979e8a7e828bba6c99ce3c3e` | Git記録時刻10:08:56+09:00でB16 P297より前。本文・差分にP297のSHA/blobはない。P295の番号差は文書上指摘するが、P297の後続検証ではない。|
+| 事業1–15 P297 | `4f772477ffcbb01f3fd683de8bed671a246d2892` / prior B1 P296 `9e08d8ad9d0400a444e2844c70eaf0faec40cc27` | `codex/returns/businesses-1-15.md` — `427d2ef003257509244d8d69eae2debe1f8d7c73` | 10:16:17+09:00。追記表にB16 P297 SHA `d7535ea…`、P296 parent、pathとblob `4503fccc…`を記載。完全識別子の文書収載を確認。これは部門返却同士の記録で、業務原票・受入証跡ではない。|
+| CORE P301 | `95e83580cde420ff5c84a63f6f0154b11d45da89` / P300 `35b6509eb9ff56768663f3fc0d145e36314f6a6e` | `codex/returns/core.md` — `372b491467eb58b7d565f57690ca62d051cb659d` | 10:16:24+09:00。全本文を検索し、B16 P297 SHA/blobの収載は確認できない。見出しにある「P297」はCORE側巡回であり、B16 P297の参照ではない。|
+| Commercial P299 | `63e35d8866b2a8f5d062e9c7c5d46767331b3bef` / P298 `f1ebf72a77c041bb163e21799e921140c257ba79` | `codex/returns/commercial-execution.md` — `5346ee5847f9131f0dcc1505ddeb383c9b4d69b3`; `codex/returns/commercial-owner-handoff.md` — `a704d2badff36efdbb2f452e8b015b83c8bc66ad`; `divisions/commercial-execution.md` — `b8d1af0f3059465d5fa75aa2238b894344fcbbcb` | 10:20:43+09:00。P299の3文書の追記差分それぞれにB16 P297 SHA・parent・path/blobの行を確認。完全な文書参照だが、商業trackerや業務の独立証跡ではない。|
+| B51代替P326 | `32db1efc8f9b7ff79cd1dc9c393d9462a4fcca77` / P325 `343f5bb4ca7e036d6f75f50b6929b9f2ed5dee6f` | `codex/returns/businesses-51-100-patrol326.md` — `abf503b34bf9995c72f251f6a7b1b2302c7bc3ed` | 10:21:12+09:00。本文はB16 P297 SHAを挙げ、P297がP324本文を読んだ旨を記録するが、B16 P297自身のpath/blobは併記しない。部分的な文書言及で、通常B51 laneの確認ではない。|
+
+後着時点の`ls-remote`ではBuild P276・HQ P283が最新で、どちらもB16 P297 commitより前のGit記録時刻であり、完全SHA/blobを収載していない。後発cutoffではB1 P297とCommercial P299がP297の完全なcommit・parent・path/blobを文書に記録し、B51代替P326はSHAのみの文脈的言及、CORE P301は未記載だった。refの存在・文書収載は別レーンの画面完了や業務原票の独立検証を意味しない。
+
+### P275 / CORE P299誤ラベルの訂正原典
+
+到達できたGit履歴・文書の範囲で、Build P275の`patrol-275.md`はP275時に追加された一度のcommitで、該当する歴史的表行を直す後続変更は確認できなかった。Build P276、HQ P283とB16 P296/P297は実P295 SHA・blobと番号差を説明するが、作成時の訂正依頼・承認原票や元表の訂正commitは提示していない。CORE P299の累積表には実P295のSHA/parent/path/blobが「P296」と誤表示された行が残り、CORE P300/P301でその訂正原典・訂正文は確認できなかった。したがって両方の差は未解消。これは取得できたGit refsとその履歴の範囲であり、Driveその他のprivate source全体を検索したという意味ではない。
+
+新しい業務原票、現owner/claim、receipt/QA、または誤ラベルの訂正原典は取得していない。特別5件と全35事業の現行原票、P210/P215・CAPEX-015・B1 P283 parent・B16 P276/Build P262・B51 P304/P303等の訂正原典、Clarify #4/private inventory、B04/B06・checklist・NEXT_ACTIONSの根拠、job/7日安定・Windows 11群/CMD1020・商業tracker・B51通常laneの未取得は継続する。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回298）** Build P275およびCORE P299誤ラベルの作成元訂正原典、次のBuild/HQ cutoffでのB16 P297完全SHA・blob収載確認、特別5件と全35事業の業務原票・owner/claim・receipt/QA、P210/P215・CAPEX-015ほか参照差の原典、Clarify #4/private inventory、B04/B06等の根拠原票、job・Windows/CMD1020・7日安定証跡、商業tracker正本、B51通常laneの確認が残る。
