@@ -6096,3 +6096,5 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 前回Build P366 SHA `c51fa0ecde5b42e939608457467cb4cbb43b5dd1` は開始時ls-remoteと一致。開始cutoff6件を照合し、後着B1 P385・B51代替P430相当・商業P376・CORE P397を独立cutoffとして記録した。B51通常lane、P210訂正原典、Clarify項目4の訂正commit/private ref inventory、部門owner/claim・業務原票/receipt/QA、Windows原票11群・CMD1020証跡、7 jobの監査・receipt・独立照合・7日安定記録、商業tracker正本情報は未取得/未確認。CMD1020はBLOCKED、STOP/HOLD50維持、判定/PASS変更なし。詳細：`codex/returns/build.md` 巡回367節。
 
 巡回372：巡回371 SHA `e32ec4fd2227fdc564a949e7d7356a4546a579fd` は開始時Build先端と一致。HQ P378・B1 P389・B16 P389相当・B51代替P434相当・Commercial P380・CORE P401を本文/Git tuple照合。HQ P378はP377後の開始cutoff。後着HQ P379、B1 P390、B16 P390相当、B51代替P435相当、Commercial P381、CORE P402も本文/Git tuple確認。強化14非該当。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。詳細：`codex/returns/build-out.md` 巡回372。
+
+巡回373：巡回372報告SHAは開始時Build先端と一致。HQ P379、B1 P390、B16 P390相当、B51代替P435相当、商業P381、CORE P402を本文/Git tuple照合。強化14非該当。後着追加なし。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。詳細：`codex/returns/build-out.md` 巡回373。

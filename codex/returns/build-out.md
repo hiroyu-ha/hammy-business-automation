@@ -186,3 +186,28 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 | CORE P402 | `ede980c8fa9763387c2c1577034d9b5f15dad9ff` | `3b29fbd899bdca8d2f7d20d983b6d0e614666425` | `codex/returns/core.md` / `f90d43cfd45f9af1c56c7fe6be53ce37df34250e` | P401完了本文のGit照合追記。Windows原票11群等未取得、CMD1020 `BLOCKED`。 |
 
 HQ P379、B1 P390、B16 P390相当、B51代替P435相当、Commercial P381、CORE P402の後着6件を開始cutoffとは分けて本文・parent・path/blobで照合。最終再測定時点のBuild `e32ec4fd2227fdc564a949e7d7356a4546a579fd` と各レーン先端は上表の値で、その後の追加前進はなし。
+
+## 巡回373 集約（2026-12-05）
+
+### 巡回372完了照合
+
+巡回372報告SHA `4e3138ecda59325c54064db66b63d2bc26bd9063` は巡回373開始時の `git ls-remote` による `codex/build-out` 先端と一致した。fetch後もBuild HEADは同じcommit。完了本文を実読し、commit parent `e32ec4fd2227fdc564a949e7d7356a4546a579fd`、path `codex/returns/build-out.md`、当該treeのblob `7df018b6d8f99c499dc2719f55971da1ce6a9718` を照合した。
+
+### 開始cutoff — 6部門
+
+| Lane / cutoff | 完了SHA | Parent | Path / blob | 照合結果 |
+|---|---|---|---|---|
+| HQ P379 | `1bd62bd57fbd9498a5c6cba1a28a6bc1ef1aa60d` | `aaeccba43d1d38a413a6c2de17676f762f267560` | `codex/returns/hq.md` / `677238df0dc4ca4092f1c3e09bd7edde0bd8ef75` | P378完了本文の照合記録を実読。author差・P210等は未解消。 |
+| 事業1–15 P390 | `ad40143ce8a12384c43f18d262d326e72dbd592b` | `84956722dfa58d294cc34b287c14149210e9eed7` | `codex/returns/businesses-1-15.md` / `ebdde6479dd24a763488d2eb2366d180a7a77c05` | P389照合記録を実読。P386完全tuple等は未確認。 |
+| 事業16–50 P390相当 | `765ba58c16a1ed90c0e7c0cad0e744d491d7da11` | `8b25401e779b738117c76e4f3f0ae1c9e154ddce` | `codex/returns/businesses-16-50.md` / `06a5d4e5197102d098c16bf73ebe985b5ae818a2` | P389相当照合記録を実読。P386完全tuple・独立HQ検証等は未確認。 |
+| 事業51–100代替 P435相当 | `2e11eb08d2606a6f400fa7ef3861f66f9977a18c` | `0cde703fbdd82bc537e873eedac88052463d9f3e` | `codex/returns/businesses-51-100.md` / `b77ecd21397e95e8237ba8bb5ed63e03c376e241` | P434相当照合とauthor記録を実読。通常レーン未確認。 |
+| 商業 P381 | `9987642175daa18af8e49c1dc7a3b142b61cfeea` | `014d009c1cb33696a4ca4dafa461954337382039` | `codex/returns/commercial.md` / `165f5c240f4ca195a15f70a2716bdaf0d2ee46a2` | P380照合記録を実読。巡回番号とGit本文見出しの差は保持。 |
+| CORE P402 | `ede980c8fa9763387c2c1577034d9b5f15dad9ff` | `3b29fbd899bdca8d2f7d20d983b6d0e614666425` | `codex/returns/core.md` / `f90d43cfd45f9af1c56c7fe6be53ce37df34250e` | P401照合記録を実読。Windows原票11群未確認、CMD1020 `BLOCKED`。 |
+
+各commitの本文差分とcommit/parent/path/blobを照合した。強化14確認：巡回372完了本文と6レーンの各完了差分を確認した範囲で、セレブリックス関連7語は活動主体として現れず、最新活動は返却本文・Git tupleの照合であるため非該当。開始cutoff後に `git ls-remote` を再測定し、Buildと6部門refは開始時から変化なし。追加の後着本文は観測されていない。
+
+P210 cutoff表不一致とClarify項目4は未解決のまま。訂正原典/private ref inventory、各部門owner/claim・業務原票/receipt/QA、B51通常レーン、Windows原票11群およびCMD1020 issuer/execution/receiver証跡、既存7 jobの履歴/receipt/監査/独立重複照合、7日安定記録、商業trackerの正規所在/custodian/公式照合日は未取得または未確認。P375 author差、B16 P386完全tuple・独立HQ検証、商業番号差の訂正根拠も未取得。CMD1020 `BLOCKED`。未取得事項は推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job、queue、runner、モデル、設定の変更なし。
+
+**やりのこしたことは？（巡回373）** P210訂正原典、Clarify項目4訂正commit/private ref inventory、P375 author差の権威記録、P386完全tupleと独立HQ検証、各部門owner/claim・業務原票/receipt/QA、B51通常レーン、Windows原票11群とCMD1020証跡（BLOCKED維持）、既存7 jobの履歴・receipt・監査・独立照合・7日安定記録、Commercial trackerの正規所在/custodian/公式照合日、各番号差の訂正根拠が未了。
