@@ -10365,3 +10365,47 @@ CMD1020は`BLOCKED`を維持。適合attestation、issuer ACK、拒否execution�
 STOP・HOLD50維持。対外送信・応募・投稿・納品、判定変更、PASS格上げなし。P210とClarify項目4は未解決のまま扱い、未取得は推測で補っていない。
 
 **やりのこしたことは？（巡回343）** Windows原票11群とprivate manifest/receiptの受領・群別照合、独立受領数の確認、CMD1020のattestation・issuer ACK・拒否execution原票・receiver側確認、P210・P214・P283等およびClarify項目4の訂正原典/private refs、P266/P267・owner/claim・CORE item 16/19の権威記録、既存7 jobのread-only証跡・7日安定証跡、商業tracker一次原票、事業51–100元laneの独立ref・本文、P325等の既知参照差の権威訂正原典。
+
+## 巡回345 — 前回先端照合、HQ/Build cutoff差分、受入担当台帳
+
+### 前回完了本文と開始時先端
+
+前回巡回344の完了報告SHA `7a10233451af4a7f5d581860feaab5808f8f989d` を確認した。開始時の `git ls-remote` による `refs/heads/codex/core-return` 実測は `f39601dab4c27b8397dbbefcab316f31ec8c6c27` で、報告SHAとは不一致だった。fetch後のCORE `f39601dab4c27b8397dbbefcab316f31ec8c6c27` は `7a10233451af4a7f5d581860feaab5808f8f989d` の子で、前者は巡回344報告のP343先端、後者はP344として区別する。開始時identityは `LPアトリエハマ <lpatorieham@gmail.com>`。コミット前に `git log` で現HEADの署名を確認した。
+
+### 最新HQ検証・Build集約とのcutoff照合
+
+開始時 `git ls-remote` の実測後にfetchし、最新文書を個別cutoffとして実読した。commit時刻やGit文書の収載は業務原票・private受領receipt・実機検証の代替ではない。
+
+| レーン / cutoff | commit / parent | 実読path — blob | CORE収載・差分 |
+|---|---|---|---|
+| HQ P319 | `72716e42155415a8fc67882eac8bdda8155a24e4` / `397ffaa6947b931d9a0390e329bcb96d26f23215` | `codex/returns/hq.md` — `cbbd57920f6e8a7c7b578ae08a4860b051403909` | P319追記内でCORE P344 `f39601dab4c27b8397dbbefcab316f31ec8c6c27` / parent P343 `7a10233451af4a7f5d581860feaab5808f8f989d` / `core.md` blob `1a598d7910a1cefbd173dfc5429214667fb3cdda` のtupleを記録。HQ公開文書cutoff上の参照確認に限る。 |
+| Build P312 | `1eb6c0a7cd280d4cd9e5ae8672a6b82c3543842e` / `55678bc53953f4b0415abeeed3c03f4ba350a066` | `codex/returns/build-out/patrol-312.md` — `542d9926fd98142fd80186e24d9a9b1d02ce05e4`; `FINAL-v2.md` — `14d301a67856a3f23e69fe16b4e4d21c5975df7e` | Build巡回312表のCORE cutoffはP342 `e1ce2aa99fd89bc2706733635d424375c5e823cf` / parent P341 / `core.md` blob `e83ff2649ab3cc050316092e6787f98348bcdb6f`。`patrol-312.md`本文にP343/P344参照なし。`FINAL-v2.md`のP343/P344文字列は過去のB51代替P343/P344（Build P287–289の記述）であり、CORE P343/P344 SHAの収載ではない。HQ P319とは別cutoff。 |
+| CORE P344（開始時） | `f39601dab4c27b8397dbbefcab316f31ec8c6c27` / P343 `7a10233451af4a7f5d581860feaab5808f8f989d` | `codex/returns/core.md` — `1a598d7910a1cefbd173dfc5429214667fb3cdda` | 既存P344本文を読了。これは今回の開始先端であり、今回作成するP345記録とは別。 |
+
+差分は「HQ P319文書にはCORE P344参照あり、Build P312の集約表はCORE P342まで」のみ。Build `FINAL-v2.md`の同じ番号表記はB51代替laneの過去巡回で、CORE P344の収載とは扱わない。Build cutoffが後から更新されているとは推定しない。両文書ともWindows原票の実受領を独立証明するものではない。
+
+### Windows原票11群 — 受領証跡と担当台帳
+
+照合した公開資料は `codex/returns/core-windows-send-set/02-改訂版-HQ受入チェックリスト.md`、`06-HQ未取得原票_担当取得経路一覧.md`、`04-HQ受入記録様式.csv` およびBuild P312の `codex/returns/build-out/windows-kit/README.md` と `windows-kit/manifest-template.csv`。Build側READMEはcollection scriptsが未実行でmachine evidenceなしと明記し、manifest templateは様式のみで、記載されたrecord IDのstatusは `not retrieved`。これらは公開repo内の状態であり、非公開の受領台帳・private channelを独立確認した結果ではない。従って、私有経路での実受領数は**未確認・測定不能**。0/11、3/8等の総数や群別受領済み数を確定しない。公開templateの未取得表示と、private側の受領状態を混同しない。
+
+| 群 | 要る原本・照合対象 | 所在を確認すべき権威source／private取得経路 | 持ち主（責任役割。実名・現claimは未確認） | 今回の公開証跡上の状態 |
+|---:|---|---|---|---|
+| 1 | S01現行配備version、deployed file manifest、列挙された各file bytes・SHA-256 | 権限あるWindows環境の正規deployment rootとrelease/version record。承認済み制限付きprivate transfer。実root path・locator未取得。 | Windows operator、S01 deployment owner | private receipt・bytesなし。Build manifest様式上not retrieved。実受領状態は未確認。 |
+| 2 | `stage0_runs.jsonl`原本、自然2周期のrun IDとUTC境界 | 正規stage0 log保存元からread-only copyしcycle mapとともにprivate route。原path/run ID未取得。 | Windows run/log custodian | 2-cycle原本・receipt未確認。template上not retrieved。 |
+| 3 | 同じ2周期のWindows System/Application native `.evtx` | 対象Windows機の既存event logからread-only exportしprivate route。対象機・channel/path未取得。 | Windows event-log custodian/operator | native event原本・receipt未確認。template上not retrieved。 |
+| 4 | verify issues原文、collection JSON、event/Action evidence（同一run/cycle） | 正規diagnostic output/sourceから原ファイルとrun IDをprivate route。system locator未取得。 | Windows diagnostic collector/operator、関連source owner | 各原file・receipt未確認。template上not retrieved。 |
+| 5 | queue failure同一runのqueue data、full traceback、当時のdeployed queue source/hash、schema | queue/serviceの正規run record・log、deployment source、schema source。run locator未取得。private routeで同一runを束ねる。 | Queue/service/source owner、Windows operator | 4点を結ぶ原本・receipt未確認。template上not retrieved。既存queueにはアクセスしていない。 |
+| 6 | receiver verifier source/deployed versionとissuerのCMD1020拒否execution log | receiver/deployment authorityのsource/version記録とissuerの正規execution log。system locator未取得。private route。 | Receiver/deployment owner、CMD1020 issuer/verifier owner | source/version/issuer log・receipt未確認。template上not retrieved。 |
+| 7 | CMD1020 rev3の現地full SHA-256 hash record、および適合attestationまたは許可されたoriginal bytes | 正規CMD1020 rev3 sourceでのlocal hash/署名済みissuer attestationを取得。revisionとfull digestを結ぶprivate source。 | Windows operator、CMD1020 revision/issuer custodian | original/hash record/attestation/issuer ACK未確認。CMD1020は`BLOCKED`維持。 |
+| 8 | CMD2342現行original bytes、issuer hash record、issuer-defined body bytesと境界例外証跡 | 文書authorityのcurrent originalとissuerの正規計算記録を別々にprivate route。locator未取得。 | CMD2342 document owner、issuer/hash-calculation owner | 原本・issuer record・receipt未確認。template上not retrieved。 |
+| 9 | S01、queue、receiver各々のcurrent owner/claim record | 各systemのcurrent authoritative owner/claim registerからread-only exportまたは認可receipt。register locator未取得。 | S01 owner、queue owner、receiver owner | 実名・current claim・authority record/receipt未確認。template上not retrieved。 |
+| 10 | FLEET snapshot、aggregate-to-job/OS-process mappingと裏付けsource | 正規FLEET snapshot、既存job/process inventoryまたはadmin sourceからread-onlyで取得しprivate route。対象ID/locator未取得。 | FLEET data custodian、existing job admin、process owner | mapping原票・receipt未確認。template上not retrieved。jobには触れていない。 |
+| 11 | 全原票fileごとのoperator retrieval UTC、run/cycle、execution ID/timeまたは根拠あるN/A、bytes/hash/size、manifest provenance | 原票と同時にoperator manifestを受領し、HQ receipt/計算値は制限付き台帳へ別記。Build templateは空様式で、private receipt route/locator未取得。 | Windows operator/collector、HQ receiving role | 受領manifest・private receipt・fileごとのmetadataなし。template statusはnot retrieved。独立受領数は未測定。 |
+
+全群で実名・現在のclaim・具体的な実機パス・private locatorは取得できていない。役割・source種別・承認済みprivate経路は既存の受入資料に記載された取得先であり、実際の取得を意味しない。hash、size、取得UTC、run/cycle、execution ID、snapshot/mappingの群別照合は未了。スクリプトは実行していない。実機、job、queue、private storageにはアクセス・変更していない。
+
+### 継続状態
+
+CMD1020は`BLOCKED`維持。適合attestation、issuer ACK、拒否execution原票、receiver側確認の取得なし。P210 cutoff不一致とClarify項目4は未解決。既存7 jobの履歴・receipt・監査・宛先/独立重複照合・7日安定証跡、P210/P214/P283等の訂正原典、owner/claim権威記録、CORE item 16/19資料、商業tracker一次原票も未取得または未確認。既存未送信キュー1件は開かず、閲覧・編集・送信・削除・再送をしていない。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回344）** Windows原票11群とprivate manifest/receiptの取得および独立受領数の確認、各群の原本・hash・size・取得UTC・run/cycle・execution ID・snapshot/mapping照合、CMD1020の適合attestation・issuer ACK・拒否execution原票・receiver側確認、P210 cutoff訂正原典、Clarify項目4訂正commit/private ref、P214/P283等の訂正根拠、owner/claim権威記録、既存7 jobのread-only履歴・receipt・監査・宛先/独立重複照合・7日安定証跡、CORE item 16/19権威記録、商業tracker一次原票、B51通常laneの正規ref/本文の取得・確認。
