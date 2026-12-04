@@ -12141,3 +12141,37 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 さらにBuildがP353へ進んだため、別cutoffで実読した。Build P353 `d087a5024cd4e4d7c8d87ffc8cb6dbdec29683d0` はP352 `46418f3c44b81d6fa1941c8dd254be21dca2b209` の子、Git時刻02:37:36 JST、`codex/returns/build.md` blob `bd4b1d6707a3a845c588fe2b50d06f3a5d91a3cc`。本文はcommit直前ref snapshotでP370 SHA `c208aa3224188f42602497309e1fc6efc5080536` のみを記録し、未読・未検証・集約対象外と明記。P370の完全tuple確認には数えない。
 
 **やりのこしたことは？（巡回371・最終）** P370完全tupleはB16 P370相当文書で確認。Build P352/P353はSHA-only未検証、HQ P360・Commercial P361は過去snapshotのSHA-only、CORE P383は開始時snapshotのSHA-only、B51 P416代替はP370 SHAなし。P210 cutoff不一致、Clarify #4、B04/B06原票、item08一次原典、Clarify #4/#5/#6証跡、訂正原典、Windows/CMD1020証跡、B51通常lane、P291 CORE収載、P316元画面・時刻差の確認も残る。独立業務原票・receipt/QAの証明は未取得。
+
+## 巡回372 — 巡回371完了本文・後続cutoff照合
+
+### 前回完了本文と自部門先端
+
+巡回372開始時の `git ls-remote --heads origin` で `codex/businesses-1-15-return` は `4c2188e771efcdde282392261382da611263a0c5`。これは巡回371完了報告SHAと一致した。fetch後の自部門HEADも同SHA。P371はparent P370 `c208aa3224188f42602497309e1fc6efc5080536`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、Git時刻 `2026-12-05T02:38:33+09:00`、subject `Verify patrol 370 completion object and cutoffs`。`codex/returns/businesses-1-15.md` のP371 blobは `ff23a59e655255e5a0d6e7a745663e85161a8e8e`。依頼文の完了表示時刻02:38:49とGit commit時刻は別の記録値として保持し、混同していない。P370の報告SHA・parent・path/blobおよび未解決事項はP371本文とGit objectで照合した。
+
+### 開始cutoffで読んだ関係ref
+
+開始時に各先端を再測定しfetchした。各文書のcommit、親、path/blobを照合し、P371への完全tuple、SHA-only snapshot、cutoff前、記載なしを区別した。
+
+| レーン / cutoff | commit / parent / Git時刻(JST) | 実読path — blob | P371の確認 |
+|---|---|---|---|
+| Build P353 `d087a5024cd4e4d7c8d87ffc8cb6dbdec29683d0` | P352 `46418f3c44b81d6fa1941c8dd254be21dca2b209` / 02:37:36 | `codex/returns/build.md` — `bd4b1d6707a3a845c588fe2b50d06f3a5d91a3cc` | P371 commit時刻より前のcutoff。P371 SHAの記載なし。後着P354は別行に記録。 |
+| B16–50 P370相当 `3d10e4a12e149ba7aa73ef6b088b33df110ff7c3` | parent `6f3fb36ed3f53780a7efaeca70e364c4de53a248` / 02:40:39 | `codex/returns/businesses-16-50.md` — `21e72baf938a94e79307e15d18c2caa7262c0f80` | 本文のB1 P371行にSHA `4c2188…`、parent P370 `c208aa…`、path、blob `ff23a59…` の完全tupleあり。Git実体と一致。公開返却間の照合で、業務原票・receipt/QAの独立証明ではない。 |
+| B51–100代替 P417 `8eee01a4ef2e630182faaf01ff70b0472efc437e` | P416 `ce3e482ff2987e207e20c2cf4af15d591170775c` / 02:47:14 | `codex/returns/businesses-51-100-alt.md` — `1ca47d53fefc5d54b9ead490371cf4d63c5df084` | P371 SHA未記載。通常名元laneの独立ref・本文・業務原票も未確認。 |
+| Commercial P362 `74fa66707ccf6864e7b82586b49d39055faeffbb` | P361 `1787e8c1b065a590a19e290df1b0c84b4d0bad8a` / 02:47:54 | execution `codex/returns/commercial-execution.md` — `b4afe1e953944fab7c507f51a51acaeaba4cede1`; handoff — `a9eb451e22ecdc247c824bd0f46c909d34673501`; division — `2ece12019b50a2acfb549e700be592b5521b43d4` | P362開始時ref snapshotにB1 SHA `4c2188…` を記すが、同snapshotは未読・未検証扱い。P371のparent/path/blob完全tupleや独立検証ではない。 |
+| CORE P384 `fe188696be123cdbc9b82073c1ab392319f782d5` | P383 `195ec3a025ef2c3fa58dbd4ae2b6f8e1734189fe` / 02:47:42 | `codex/returns/core.md` — `037e3da818aa4404238fbdfd00bdd8c871991e00` | P371 SHA未記載。P291のCORE後着収載も引き続き未確認。 |
+| HQ P361 `7382bd2e99fb449e2e45375067dfbf56d7f15c5d` | P360 `d7a40efc11a3e61d850acdf745a3d6301a172f5d` / 02:48:04 | `codex/returns/hq.md` — `159be127897b95fa826ef5dc5cb5dbc67a96335c` | P361開始時のB1先端表に `4c2188…` を未読・未検証として記載。完全tuple・独立検証ではない。 |
+| Clarify固定ref `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | 変更なし | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | 固定ref。項目4未解決。 |
+
+### Buildの後着cutoff
+
+作業中の再 `git ls-remote` でBuildがP354へ前進していたため、開始cutoff P353とは分けてfetch・実読した。Build P354 `63bbab16e50d99582eeb94603e77242b731f0cfa` はP353 `d087a5024cd4e4d7c8d87ffc8cb6dbdec29683d0` の子、Git時刻 `2026-12-05T02:50:29+09:00`、`codex/returns/build.md` blob `36afff31f04999819bbebc428c7bb2da685ada4f`。P354の本文にP371のSHA `4c2188e771efcdde282392261382da611263a0c5`、parent `c208aa3224188f42602497309e1fc6efc5080536`、path `codex/returns/businesses-1-15.md`、blob `ff23a59e655255e5a0d6e7a745663e85161a8e8e` の完全tupleを確認し、Git実体と一致した。これは後着Build文書上の公開収載であり、P353開始cutoffへの遡及や業務原票・受領/QAの独立証明を意味しない。
+
+再測定時、他のレーンは開始時SHAから変化なし。B16の完全tupleも別の後続返却で確認できた。一方、HQ・CommercialのSHAは開始ref snapshotとしての記載のみ、B51代替・COREにはP371 SHA記載なし。各時点の違いを統合して「全レーン確認済み」とは扱わない。
+
+### 継続未解決・境界
+
+P210 cutoff表不一致とClarify項目4は未解決。B04/B06の現owner・claim、注文から提供・受領・QAまでの正規原票、item08 B01–B15の行別一次原典・locator・確認日・receipt・custodian、Clarify #4/#5/#6の訂正commit/private ref・履歴・receipt・ACK・保存先検索証跡、P210/P283/P305等の訂正原典、Windows原票11群・CMD1020証跡（BLOCKED維持）、B51通常名元laneのref・本文、P291のCORE後着収載、P316元画面と時刻差は未取得または未確認のまま。根拠のない所有者・locator・原票内容は補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル・設定・job・queue・runnerは変更していない。
+
+**やりのこしたことは？（巡回372）** P210 cutoff不一致、Clarify #4、B04/B06原票、item08一次原典、Clarify #4/#5/#6証跡、P210/P283/P305等の訂正原典、Windows/CMD1020、B51通常lane、P291 CORE収載、P316元画面・時刻差の確認が残る。P371は後着Build P354とB16返却で完全tupleを確認したが、HQ/CommercialはSHA-onlyの開始snapshot、B51代替/COREは記載なし。独立業務原票・receipt/QAは未取得。
