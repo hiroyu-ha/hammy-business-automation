@@ -11208,3 +11208,13 @@ P210 cutoff表不一致とClarify項目4は未解決。B04/B06のowner・claim�
 最終再測定でB51代替がP387 `4c176e25f8e30736d552a8d279b7fc14712e81f7` からP388 `64963b3da694238d8cadb6204159c41e6c2b9066` へ進んだためfetchし、P388差分全文を実読した。parentはP387、変更pathは `codex/returns/businesses-51-100-alt.md` blob `981cff634433e7bfe6576acb1df32718d039e1f7`。通常path `codex/returns/businesses-51-100.md` はblob `88e54edfef2845a68937cdfed037e07e70a2d5c9` のまま。P388はB1 P344のtupleを記載するが、P343のtupleは確認できない。従って指定相当のP388は後着cutoffとして実読済み、B51通常laneは未確認のまま。
 
 **やりのこしたことは？（巡回345・後着反映後）** Build P324、B16 P343、商業P338の後着cutoff確認が残る。P343のHQ P331、Build P323、B16 P342、商業P337、CORE P357での完全tuple収載は確認済み。B51代替P388ではP343参照を確認できず、通常laneも未確認。B04/B06原票、item08全行原典、Clarify #4/5/6証跡、P210と訂正原典、Windows原票/CMD1020（BLOCKED）、P291 CORE収載、P316元画面、既存7 job証跡の取得・照合も継続。
+
+## 巡回346 — 巡回345完了SHAと開始時先端の照合
+
+巡回345の完了報告SHA `0af9ab2e3ea9e3da42b53b07c1b2ae26eaa42877`（本部記録の完了時刻 2026-12-04 20:40:22）は、今回開始時に `git ls-remote` で実測した `codex/businesses-1-15-return` 先端と一致した。fetch後のHEADも同じ完全SHA。Git履歴上の親はP344 `c19d5f4582fbeae41cc964057bffc90727028d1f`、巡回345の返却path `codex/returns/businesses-1-15.md` blobは `4b2a15404ae5e98863ca4428aee9b39344625ae8`。開始前の `git log` で現HEADの署名 `LPアトリエハマ <lpatorieham@gmail.com>` を確認した。
+
+開始時の関係ref実測（この節では先端SHAの観測のみを記録し、今回新たな本文照合を実施したとは扱わない）：HQ `ad73961fcd6242d62c2456a3c87e5c19394bc458`、Build `f381d5b0eebd90353b70b9f0c7c2e7bf47a38237`、事業16–50 `dfae85c52054588a78e32ea9dbff705ce796f063`、事業51–100代替 `64963b3da694238d8cadb6204159c41e6c2b9066`、商業 `af891c70ee4bc36f8231e32fb68bbe83c039f7f6`、CORE `563a8b929f0e05dd85ee9a21dfe99d749df90893`。各refの巡回番号・本文の内容はこの実測だけから推定しない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。未取得は推測で補っていない。
+
+**やりのこしたことは？（巡回346）** 巡回345本文に記録した未解決項目を継続する。P210 cutoff不一致、Clarify項目4、B04/B06・item08原票、Clarify #4/#5/#6証跡、訂正原典、Windows原票/CMD1020、B51通常lane、P291のCORE収載、P316画面・時刻差、既存7 job証跡の取得・照合が未完了。Build P324、B16 P343、商業P338の到着後cutoff確認も残る。
