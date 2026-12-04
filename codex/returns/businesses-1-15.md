@@ -9646,3 +9646,37 @@ B04/B06の現owner・claim、注文から受領・QAまでの取引原票、item
 今回の確認は公開Git上のcommit・本文・parent・path/blob・文書cutoffに限る。新たな業務原票取得なし。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。job/queue/model/settings変更なし。未取得は推測で補っていない。
 
 **やりのこしたことは？（巡回306）** B04/B06のowner/claim・注文/受領/QA原票、item08 B01–B15行別原典、Clarify項目4/5/6の証跡、P210/P283/Build P296/CORE P297等の訂正原典、Windows原票11群・CMD1020証跡（`BLOCKED`維持）、B51通常laneの現行返却・業務原票、P291のCORE後着収載確認が残る。HQ P292とCORE P312ではP305の文書参照を確認したが、これは業務原票の検証ではない。
+
+## 巡回307 — P306先端照合・最新cutoff・未取得継続
+
+### 前回完了SHAと開始時先端
+
+開始時`git ls-remote`の自部門先端は`2419b0e8ad83ded4539ca83445e0dbf4c6b4a93d`で、巡回306完了SHAと一致した。P306のparentはP305 `21331ab8146f316188b5ac40fd3a3f567f63fc2b`、author/committerは`LPアトリエハマ <lpatorieham@gmail.com>`、path `codex/returns/businesses-1-15.md`のblobは`1a5a1e0d731d5e5b414194d43d0750f5661cc582`。P306節と末尾の未取得一覧を実読した。
+
+本部指示に記載された`21331ab6e8f8b30f2caac2d8d01b0c8eeaaac2f3`はGit objectとして解決できなかった。実際のP305 commitは`21331ab8146f316188b5ac40fd3a3f567f63fc2b`であり、P306のparentとして照合できる。したがって開始時先端`2419...`はP306完了SHAと一致し、記載されたP305 SHAは実際のP305 SHAと不一致である。この不一致は推測で補わず記録する。
+
+### 最新到着cutoff
+
+開始時`ls-remote`で実測・fetchしたcutoffと、fetch後または再測定で前進したcutoffを分けて実読した。いずれも公開Gitのcommit・文書参照の確認であり、業務原票や独立QAの証明ではない。
+
+| lane / cutoff | commit / parent | 実読path — blob | P306・P291の確認 |
+|---|---|---|---|
+| HQ P293 | `280e381fec8acdfa94908929b05e16034a9ba973` / P292 `24b4a9c13af5c863ca13652f15372e067eed110a` | `codex/returns/hq.md` — `ab1962d5f041f90c94e1abd11069890a2095cdfa` | P293本文に自部門P306の完全SHA・P305 parent・path/blobを含む行があり、実treeと一致。P291自身のCORE収載を示す記録ではない。 |
+| Build P285 | `626e6c21ed061ae1065a7297fbf68501ab8645ac` / P284 `bcb798d8004b0469411c62d52287f8acb44ef0a4` | `patrol-285.md` — `eb3e7b1d88424b45667164102180f52b03301dfc`; `FINAL-v2.md` — `68036dbaf8050b263279de22bef60facc8464e59` | P285後着節とFINAL-v2にP306の完全SHA・parent・path/blobを記載し、実treeと一致。初期cutoffと同commit後着節を区別する。 |
+| CORE P313 | `3cae6f0b3d1724f52fbf25cb5cdc97ce6609c413` / P312 `30197ad3ac17888cdfbf3f4dce816d6c7799c6e2` | `codex/returns/core.md` — `076fae2755096a7632eb208cce7e3b3fe7533987` | P313本文でP306参照を確認。B1 P291 SHA `b712b469a0dc37b2c44c40f04318ce9961f87fdf`の完全一致は全文検索0件で、P291のCORE後着収載は未確認。Windows/CMD1020記載はCORE返却上の状態で、新原票ではない。 |
+| 事業16–50 P305 | `cf5e3b2be9d0d0451499c7dc2996ddd6c09b857a` / P304 `16ae8197b31196bfa1182e5f736b3fc9df0519e3` | `codex/returns/businesses-16-50.md` — `d31b8412f21cf98a4f99e6065c1201f2df795cc1` | P305本文を実読。P306のSHA/parent/path/blobを参照し、P303完了照合とB16 P304後着cutoffを区別。文書参照に限る。 |
+| 事業51–100代替 P340 | `cb8c4cbccaaefaff6e7b057a4d510d24e1855f27` / P339 `801f7e6d9329aed81fbd61500f6613f91bec9a75` | `codex/returns/businesses-51-100-patrol340.md` — `98c6814fe8d62ec8a67cca7843fa7da8cdccc89a` | P340要旨を実読。これは代替laneであり、通常B51 lane・現行業務原票を代替しない。 |
+
+P291後のCORE収載確認では、今回の最新CORE P313でもB1 P291完全SHAは確認できず、未確認を維持する。P306のHQ P293・Build P285・CORE P313における参照は文書収載であり、業務原票やP291検証を意味しない。
+
+### B51通常lane
+
+現時点のB51 branch tip P340でも通常path `codex/returns/businesses-51-100.md`のblobは`88e54edfef2845a68937cdfed037e07e70a2d5c9`で、本文末尾の最新見出しはP177。代替P340は別ファイルの要旨であり、通常laneの現行返却・事業原票・owner/claim・QA/受入の確認は未完了。
+
+### 継続未取得・未解消
+
+B04/B06の現owner・claim、注文から受領・QAまでの取引原票、item08 B01–B15の行別一次原典・locator・確認日・receipt・custodian、Clarify項目4の訂正commit/private全ref inventoryおよび項目5/6の全履歴・receipt・ACK・保存先検索証跡は未取得。P210/P283/Build P296/CORE P297等の訂正原典は未取得・未解消。Windows原票11群・CMD1020のissuer/execution/receiver証跡は未取得で`BLOCKED`維持。P291のCORE後着収載、B51通常laneの現行確認も未了。
+
+本巡回で確認した範囲は公開Gitの本文・commit・parent・path/blob・cutoff参照に限る。新規業務原票は取得していない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし、job/queue/model/settings変更なし。未取得を推測で埋めていない。
+
+**やりのこしたことは？（巡回307）** B04/B06のowner・claim・取引・受領・QA原票、item08 B01–B15の行別一次原典、Clarify項目4/5/6の証跡、P210/P283/Build P296/CORE P297等の訂正原典、Windows原票11群・CMD1020証跡（`BLOCKED`維持）、B51通常laneの現行返却・業務原票、P291のCORE後着収載確認が残る。指示文記載のP305 SHAと実P305 SHAの不一致も記録済みで、作成元の訂正は未確認。
