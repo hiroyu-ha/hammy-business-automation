@@ -55,3 +55,15 @@
 公式最新照合日は未取得。P210 cutoff表の不一致とClarify項目4は未解決。未取得事項は推測で補っていない。STOP・HOLD50を維持し、対外送信・応募・投稿・納品、判定変更、PASS格上げはしていない。
 
 **やりのこしたことは？** 公式最新照合日、正規tracker/custodian/ACL・assignment/claim・audit原票の取得と本部照合。P210とClarify項目4の権威原典・訂正根拠。B51通常laneの現行証跡、Windows原票11群・CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡。
+
+## 巡回382 — 巡回381完了記録と未取得項目の自己点検
+
+開始時の `git ls-remote` による `codex/commercial-return` 先端 `9987642175daa18af8e49c1dc7a3b142b61cfeea` は巡回381指示記載の報告SHAと一致し、fetch後HEADも一致した。対象commit `9987642175daa18af8e49c1dc7a3b142b61cfeea` の親は `014d009c1cb33696a4ca4dafa461954337382039`、subjectは `Record patrol 380 verification`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathは `codex/returns/commercial.md`、blobは `165f5c240f4ca195a15f70a2716bdaf0d2ee46a2`。巡回381節・本文・親・path/blobを実読して照合した。
+
+番号表記差：今回の指示は前回完了を巡回381と呼ぶが、対象commit subjectは巡回380で、commercial.mdの節は巡回381、節内の確認対象は `014d009c1cb33696a4ca4dafa461954337382039`。実物のSHAとsubject・見出しの関係をそのまま保持し、推測で番号を付け替えていない。
+
+未取得項目の必要証跡を再整理した。公式最新照合日は未取得で、必要なのは正規trackerの特定可能なID/path、custodianとACLの原票、公式の照合日field定義・値・更新元audit event。assignment/claimは対象レコードID、担当割当またはclaimの一次イベント、効力時点と監査履歴が必要だが、実担当者名は未取得。P210はcutoff行の原本と独立した時点根拠、訂正要否を示す権威記録が未取得。Clarify項目4は原文・版履歴・訂正commitまたはprivate ref inventoryが未取得。B51通常laneはcanonical ref、最新返却本文、owner/claim、原票receipt・QAが未確認。Windows原票11群は群別ファイル・manifest、hash/size/取得時刻/run識別子・receiptが未確認で、CMD1020は `BLOCKED` 維持。既存jobは各run履歴、receipt、宛先照合、連続7日安定記録が未確認。値・担当者・日付・取得先は推測で埋めていない。
+
+P210 cutoff表不一致とClarify項目4は未解決。STOP・HOLD50を維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？** 上記の各一次原票と監査証跡を取得して本部照合し、公式最新照合日を確定すること。取得できるまでは未取得・未解決のまま維持する。
