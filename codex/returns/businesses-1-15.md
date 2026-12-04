@@ -10845,3 +10845,58 @@ P314はP334参照を再度集約cutoff表に載せる。P375はP314より後着�
 P334はHQ P320・Build P313/P314・B16 P332・Commercial P329の公開文書でtuple参照を確認した。CORE P345・B51代替P373/P375では新しい完全tupleを確認できず、通常B51 laneも未確認。公開文書収載の範囲に限る。
 
 **やりのこしたことは？（作業中後着cutoff）** B04/B06・item08・Clarify #4/#5/#6・P210/P283/P305/P329等・Windows11群/CMD1020・B51通常lane・P291 CORE収載・P316元画面等の原票取得と照合は未完了。P334後のCORE/B51代替の新規完全tupleと通常B51 laneの確認も残る。
+
+## 巡回336 — P335完了照合・HQ/Build後続cutoff
+
+### 前回完了本文と開始時先端の照合
+
+巡回335の完了本文で報告された自部門SHA `e6471a95da33b5ca69ac892c33d4d4ae6de7a7db` は、開始時に実行した `git ls-remote https://github.com/hiroyu-ha/hammy-business-automation.git` の `refs/heads/codex/businesses-1-15-return` と一致した。fetch後HEADも同SHA。P335はP334 `e32cff4ceac6e66d5bb1cf509fc4958b688cbe26` の子で、`codex/returns/businesses-1-15.md` blobは `3933899e3e1a2d8a0e6a510deca047ea3d0071c4`。P335のGit author/committerと設定identityはいずれも `LPアトリエハマ <lpatorieham@gmail.com>`。本部表示の完了時刻・Worked時間は報告値として保持し、Git commit時刻から補正・推定しない。
+
+開始時の関係branch先端を全件記録する。
+
+| ref | 開始時SHA |
+|---|---|
+| `codex/businesses-1-15-return` | `e6471a95da33b5ca69ac892c33d4d4ae6de7a7db` |
+| `codex/hq-return` | `e138d2eebe39c9a948fb961e21d259a50e8eff29` |
+| `codex/build-out` | `380e779c69d0c485a070777ec2c043b45b346c1d` |
+| `codex/businesses-16-50-return` | `52b724fe3dde11dcadf3380c8a8146d4051ece81` |
+| `codex/businesses-51-100-return` | `900ec42771e8bc7d1850ccaf61612af90f997c47` |
+| `codex/commercial-return` | `293298f25facceadf45c2d205a0622ba6129d166` |
+| `codex/core-return` | `2af789d3c562afe24e97df3579d91045133927ab` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+
+### 開始時および後着cutoffの照合
+
+P335のGit commit時刻は2026-12-04 18:46:56 JST。以下の各参照はGit文書の収載状況であり、画面上の完了時刻・業務原票・取引受領・QA検収を意味しない。
+
+| lane / cutoff | commit / parent | 実読path — blob | P335参照の確認 |
+|---|---|---|---|
+| HQ P321 | `e138d2eebe39c9a948fb961e21d259a50e8eff29` / P320 `1d2566d86fa12d6483bb386924952f64b0b549e5` | `codex/returns/hq.md` — `774b362eb5786a5ee0876c04f149f21a3e7a34ae` | P321の新規差分・全文を検索したが、P335の完全SHAは記載されていない。cutoff表はB1 P334等を記録し、P335後着収載は確認できず。 |
+| Build P315 | `380e779c69d0c485a070777ec2c043b45b346c1d` / P314 `db6aeb6fba62b069235626a562464f9ad5c8d112` | `codex/returns/build-out/patrol-315.md` — `53b122e2350f1c484dfeec5b8dc3477f9d127f3b`; `FINAL-v2.md` — `32b21ceb91ac80121ed27f022bbd5154c6bc4743` | P315の後着欄にP335完全tupleあり：SHA `e6471a95da33b5ca69ac892c33d4d4ae6de7a7db`、parent P334、path `codex/returns/businesses-1-15.md`、blob `3933899e3e1a2d8a0e6a510deca047ea3d0071c4`。Build本文はDrive locatorを候補入口と限定し、現owner/custodian・取引receipt/QAを確定しない。 |
+| B16 P333 | `52b724fe3dde11dcadf3380c8a8146d4051ece81` / P332 `6e21ceb312977297b9c79b01f1ef4f074ea5101e` | `codex/returns/businesses-16-50.md` — `45dda78ee05c3b8aeb34c984073e248910830b98` | Git時刻18:45:13 JSTでP335より前。P335の後続収載cutoffとはならない。 |
+| B51代替P376 | `900ec42771e8bc7d1850ccaf61612af90f997c47` / P375 `b3f0a8929d70fb88e841aeb1f21301184c06b3c3` | `codex/returns/businesses-51-100-alt.md` — `c8dbaf036cffb95254fe07913c92f77258a0f0f3`; 通常path `codex/returns/businesses-51-100.md` — `88e54edfef2845a68937cdfed037e07e70a2d5c9` | Git時刻18:46:27 JSTでP335より前。代替pathの更新であり通常laneではない。P335 SHAなし。 |
+| Commercial P329 | `293298f25facceadf45c2d205a0622ba6129d166` / P328 `6f3e04aaf88c2a4bd4c8e73d3641c1d086636909` | execution `199dcf65b4122aa9c89f0cd7d1c7223f1ea39522`; owner-handoff `5932fac781a20b1573c3574de5b9a72af2c4a939`; division `415e862decf110cd1bc96652e5c96a3109c0fbf8` | P335より前のcutoff。P335後着収載の確認ではない。 |
+| CORE P347 | `2af789d3c562afe24e97df3579d91045133927ab` / P346 `da32355d0aa9435e7883db5a4ce871f4d78a8bc9` | `codex/returns/core.md` — `6392960cb7f4bec10456547f7b56aa97ff5f91f9` | P347はP335より後のcommitだが本文の新規差分にP335完全SHAなし。P335後着収載は未確認。CMD1020 `BLOCKED`継続。 |
+
+したがって、公開Git文書でP335の完全tupleを確認したのはBuild P315。HQ P321とCORE P347はP335後のcommitだが、各新規差分にP335 SHAは見当たらず、収載確認とはしない。B16 P333・B51代替P376・Commercial P329はP335より前のcutoff。未記載を非公開記録の不存在へ一般化せず、他レーンの文書参照を取引・受領・QAの証拠に読み替えない。
+
+### P335の原票・持ち主台帳の再点検
+
+P335で確認したDrive folder ID、B04/B06資料ID、公開GitのClarify/Windows/Build記録は原票を追う候補locatorとして維持する。新たな業務原票、実名custodian、現owner/claimは今回の後続cutoffでも取得できていない。Drive上の表示 `ha ma` はfile owner表示であり、事業上の責任者や受領者とは断定しない。
+
+| 対象 | 既知locator / 確認範囲 | 要る持ち主の役割・次の読み取り専用照合 | 現状 |
+|---|---|---|---|
+| B04 | P335記載の1–15 Drive folder・publication/onboarding・handoff delta・candidate ZIP | 商品owner/販売アカウント担当、決済台帳管理者、購入者側receipt保有者の役割。実名未確認。公式注文・決済・配信履歴と購入者側receipt/添付hashをread-only照合。 | candidate ZIPは`PROPOSED_ONLY`/local fixture。現owner/claim、注文・決済・提供・受領・QA原票は未取得。 |
+| B06 | HQ/product master v42、product master/addenda、指定B06.mdと`note_batch_20261008` folder | 商品master担当、販売/決済管理者、購入者側receipt保有者の役割。実名未確認。商品版hash、注文/決済、配信、購入者receiptをread-only照合。 | B06.mdは商品copy/架空CSVであり、実取引や独立QAの証拠ではない。現owner/claim・取引・受領原票は未取得。 |
+| item08 B01–B15 | HQ masterと1–15 Drive folderが入口。各行の一次record ID/locator一覧なし。 | 各行の事業owner/商品ledger custodianとHQ index maintainer。個人名未確認。行IDから一次systemへ進み、record ID・版hash・確認日・receipt・custodianを行ごとに読む。 | 全15行の一次原典・正式locator・確認日・receipt・実名custodian未取得。 |
+| Clarify #4 | 固定公開ref `codex/clarify-unknowns` `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、path `codex/returns/02-history-jobs-cmd1020.md` | Clarify maintainer/private-ref custodian。実名未確認。認可済みread-only ref/object inventoryと訂正前後treeを比較。 | 「未取得なし」と未取得一覧の矛盾を解く訂正commit・private全ref inventory未取得。P210とともに未解決。 |
+| Clarify #5/#6 | 公開Build/Clarify記録は入口のみ | 既存job管理者・宛先receipt custodian、ACK issuer/receiver、storage custodianの各役割。実名未確認。既存7 job run/history、delivery receipt、宛先ログ、全ACK・全保存先inventoryをread-only照合。 | 全履歴/receipt/宛先照合、全ACK/検索完了証跡未取得。再実行・queue変更なし。 |
+| Windows 11群/CMD1020 | `operations/windows-operator-pack.md` とCORE P347等の公開状態記録 | Windows operator、CMD issuer、execution/receiver、storage custodianの役割。実名・private locator未確認。既存manifestの取得UTC/run-cycle/hashとissuer ACK・execution・receiver receiptをread-only取得。 | 原票/manifest/receipt未取得。CMD1020 `BLOCKED`維持。 |
+| B51通常lane | 現ref `codex/businesses-51-100-return` は代替pathを更新。通常path blob `88e54edfef2845a68937cdfed037e07e70a2d5c9` | 正式通常laneのref owner/運用者と業務原票custodianの役割。実名未確認。branch/ref一覧と元業務systemをread-only照合。 | 代替P376から通常laneの本文・現owner/claim・receipt/QAは確認できない。 |
+
+P210 cutoff表不一致、Clarify項目4、P372 SHA誤記および既知のP283/P305/P329等の参照差の訂正原典は未取得。P291のCORE後着収載、P316の元画面による時刻/Worked差、既存7 jobの履歴/receipt/監査/宛先側重複照合/7日安定記録も未解決。未取得項目の値や実名を推測で補わず、取得できた公開Git文書と業務原票を区別する。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。CMD1020 `BLOCKED`維持。job/queue/runnerおよびモデル・設定変更なし。
+
+**やりのこしたことは？（巡回336）** B04/B06の現owner/claimと注文・決済・提供/受領/QA原票、item08 B01–B15の行別原典・locator・確認日・receipt・custodian、Clarify #4訂正commit/private refsと#5/#6証跡、P210/P283/P305/P329/P372等の訂正原典、Windows原票11群/CMD1020証跡、B51通常lane、P291のCORE後着収載、P316元画面、既存7 job証跡の取得・照合が残る。P335はBuild P315で完全tupleを確認したが、HQ P321・CORE P347では後着収載未確認。
