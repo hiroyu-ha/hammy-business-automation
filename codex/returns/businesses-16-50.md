@@ -9843,19 +9843,23 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 | ref / cutoff | commit / parent / commit時刻 | 実読path — blob | P322との関係 |
 |---|---|---|---|
 | B16 P322 | `860779b1dc56115cf0408ee51c06fd5c6017a704` / P321 `45fe394935f6b42ccf1d94fa50dac09b2b746f5a` / 16:43:16 JST | `codex/returns/businesses-16-50.md` — `03add27b421bcbea2becffedc3dd9056a7328cc8` | 開始時tip。今回の照合対象。 |
-| Build P302 | `d5ea61e8b35797e57a1736a907418c62ff0eaf6c` / P301 `55c04a4a7676d8dfc70257c81e1a05b2b625f629` / 16:42:08 JST | `codex/returns/build-out/patrol-302.md` — `f117628e15be94ce81c06a731a7ed3180a691fc4`; `FINAL-v2.md` — `e8034c39a5c925e239be7c984750012c9aed502a` | P322より前のcutoff。Build P302の表はB16 P321を対象とし、P322の収載・検証ではない。 |
+| Build P303 | `c11f22be70e9e427f464f6acbb390b8b7f9dd072` / P302 `d5ea61e8b35797e57a1736a907418c62ff0eaf6c` / 16:52:58 JST | `patrol-303.md` — `c7666f5e9187ff39bc4e10281fee5442502d306e`; `FINAL-v2.md` — `9e2be22ddd6209e842baac305e0b44fd9a0cb68a`; `codex/sessions/registry.md` — `36b626eeb64ad89dfc5bfc88b70d2ccc18b2d8df` | P322後・P323前。P322完全tupleあり、P323 SHAなし。 |
 | HQ P309 | `d81cf4f028a93e5901c205812abf50109fc27477` / P308 `bea1bdd6da64bf91dafbc8810e5754b7ac09cf46` / 16:46:20 JST | `codex/returns/hq.md` — `ff301af26bd6e4362b3a9899e03a046ce59aa4be` | P322後のcutoff。本文にP322のcommit・parent・path・blobの完全tupleを記載。本文上は自己点検記録とし、業務一次原票・owner/claim・receipt/QA等の独立証跡と画面完了時刻は未確認と明記。 |
-| 事業1–15 P325 | `abbdfab0c91871f53ca22ede2929e1151a02bcdc` / P324 `8658cd26a8ed31399608bcf5841a72b28e4222d1` / 16:41:06 JST | `codex/returns/businesses-1-15.md` — `519dbae9be789582d51e5a816aa900182a2c74c6` | P322より前。P322後続cutoffではない。 |
-| B51代替 P360 | `50868d8a24369a320b5fba72bb89b13a7079306d` / P359 `f5695108c28fff1bd8ef323bfd780de4be0b8ee4` / 16:39:21 JST | `codex/returns/businesses-51-100-alt.md` — `a4b2238dec650dee168511e8802c9c4b97a58303` | P322より前。代替laneであり通常B51の証跡ではない。 |
-| Commercial P321 | `7b9a7ecec6022cf4627550e752b7c7f5ca7768d5` / P320 `4fe8608d94cf13ce899ad9d3d98a868dc884e191` / 16:40:36 JST | `commercial-execution.md` — `4f6805a6687bde6d319a4e66f128f7b87101c3de`; `commercial-owner-handoff.md` — `f80ab23a96bc539941223780839755d25e0b95dc`; `divisions/commercial-execution.md` — `0926be9d204e3580562a01e1c690068470979148` | P322より前。正規tracker/custodian/公式照合日の一次原票は未取得。 |
-| CORE P333 | `659f61a64b6139d59834cb4c4e55fd7a5fb388c2` / P332 `6263df46edd0237ed6d0eddc47706fcff0e6976a` / 16:39:25 JST | `codex/returns/core.md` — `2dfb8924decc1b65a03f0a749162fb810517a248` | P322より前。P321参照なし。P312の未確認状態を更新する権威記録もなし。 |
+| 事業1–15 P326 | `9048b583a507ef98e6831294ebba051ea929c612` / P325 `abbdfab0c91871f53ca22ede2929e1151a02bcdc` / 16:52:57 JST | `codex/returns/businesses-1-15.md` — `9d2fa8fce73a9d6041a0ff384bfc0a1df3929cf7` | P322後・P323前。P322完全tupleを記録、P323より前のcutoff。 |
+| B51代替 P362 | `33f870c97f8e8283e7c05a2135113fbec928750a` / P361 `dfebd3db0972052cd1e9c1134cbf76ff2af4501d` / 16:57:14 JST | `codex/returns/businesses-51-100-alt.md` — `22477dd6d5d65fe663efc483caa8e2d1bdc2b04a` | P323より後のcutoffだがP323 SHA参照なし。代替laneであり通常B51の証拠ではない。 |
+| Commercial P322 | `ff6acebe1e5a3a0c3e1953e5c7ea4f2b36420d86` / P321 `7b9a7ecec6022cf4627550e752b7c7f5ca7768d5` / 16:58:03 JST | `commercial-execution.md` — `1ab7e7cca7855ecaf582cd2554e19b75f70309f8`; `commercial-owner-handoff.md` — `93dd0cb69c9d96e71fe0bde87265213440325c5e`; `divisions/commercial-execution.md` — `f1009f37d4eb2869f2bf76f1aaf1bbfe28b23561` | P323より後のcutoff。P323完全tupleを記載。tracker正本/custodian/公式照合日の一次原票は未取得。 |
+| CORE P334 | `c056c54f9afa06a8f7ffa7d2c1a4a08f3d37b862` / P333 `659f61a64b6139d59834cb4c4e55fd7a5fb388c2` / 16:52:15 JST | `codex/returns/core.md` — `3ac4df74e4a678ad183641434a9dad5d922511d3` | P323前。P321 SHAへの言及はあるが完全tupleではない。P312の未確認状態を更新する権威記録もなし。 |
 | Clarify固定ref | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / parent `ccc8589c4e5fc772719e2d57dea8f46864193343` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | 先端不変。項目4の訂正commitとprivate refs全件inventoryは未取得。 |
 
-### P322の収載範囲と追加資料
+### P322/P323のcutoff収載と追加資料
 
-HQ P309はP322の完全なGit tupleを後続cutoffとして記録している。この文書収載・照合は、本文が明記するとおりP322の独立した業務原票検証、receipt/QA、現owner/claim、画面完了時刻の確認ではない。Build P302はP322 commitより前に作成されており、B16 P321までを記録するcutoff。したがってP322のBuild収載は未確認で、P302の未記載から以後のBuild収載なしとは推定しない。B1 P325、B51代替P360、Commercial P321、CORE P333もP322より前のcutoffである。
+HQ P309（16:46:20 JST）はP322（16:43:16 JST）より後のcutoffとしてP322のcommit・parent・path・blob完全tupleを記録する。Build P302（16:42:08 JST）はP322前のためP321までのcutoffだが、後続Build P303（16:52:58 JST）にはP322の完全tupleがあり、Git文書上の収載を確認した。Build P303はP323 commit（16:53:26 JST）より前のcutoffであり、P323収載の確認にはならない。Commercial P322（16:58:03 JST）はP323のcommit `5460aba05da783f935f0a51890b79ba85cd1fb5c`、parent P322 `860779b1dc56115cf0408ee51c06fd5c6017a704`、path `codex/returns/businesses-16-50.md`、blob `4cd618198b1d501b55c132a5f09da832bf0e843d`の完全tupleを記載し、P323のGit文書上の後続収載を確認した。HQ P309はP323より前、B1 P326とCORE P334もP323より前のcutoff。B51代替P362はP323より後だが、P323 SHAの記載は確認できない。
+
+これらのGit文書収載は、各文書の内容が明記するとおり、業務の一次原票、現owner/claim、receipt/QA、画面完了時刻を独立確認したことを意味しない。HQ P309もP322の自己点検記録とし、業務証跡と完了画面時刻は未確認としている。
 
 Build P302内の`jobs-dossier.md` blob `2c409b5962f6febe42ce3ce5f5e703cf5d1187ef`、`operations/stability-ledger.md` blob `e13094075734ba5b6b03b0b5e6b1257228ed2eb9`、`acceptance/checklist-20.md` blob `f9a41e9e06d4521bccc70362791ced7b65ebaa42`、`checklist-proposal.md` blob `3c42b7ffacb018d225f0eb856a900b9de83d381a`も確認した。これらはcutoff・状態・提案の集約記録であり、新しいjob run/receipt/audit/宛先側照合、7日安定記録、Windows原票11群、CMD1020 issuer/execution/receiverの独立原票ではない。CMD1020 `BLOCKED`を維持する記述も確認した。判定変更・PASS格上げはない。
+
+後続cutoffの対象path/blobも照合した。Build P303は`codex/returns/build-out/patrol-303.md` blob `c7666f5e9187ff39bc4e10281fee5442502d306e`、`FINAL-v2.md` blob `9e2be22ddd6209e842baac305e0b44fd9a0cb68a`、`codex/sessions/registry.md` blob `36b626eeb64ad89dfc5bfc88b70d2ccc18b2d8df`。その表にはB16 P322の完全tupleがある。Commercial P322の`commercial-execution.md` blob `1ab7e7cca7855ecaf582cd2554e19b75f70309f8`、`commercial-owner-handoff.md` blob `93dd0cb69c9d96e71fe0bde87265213440325c5e`、`divisions/commercial-execution.md` blob `f1009f37d4eb2869f2bf76f1aaf1bbfe28b23561`。その表にはB16 P323の完全tupleがある。
 
 ### 継続する未取得・未解決事項
 
@@ -9865,8 +9869,8 @@ Build P302内の`jobs-dossier.md` blob `2c409b5962f6febe42ce3ce5f5e703cf5d1187ef
 - Commercial trackerの正規所在・custodian/claim・公式照合日の一次原票。
 - P210 cutoff表不一致、P215/CAPEX-015、誤ラベル・parent/blob等参照差の訂正原典。P210 cutoff不一致は未解決。
 - Clarify項目4の訂正commit、private refs全件inventory、P266/P267の権威時点記録。Clarify項目4は未解決。
-- P322の後続Build cutoffにおける収載と、HQ P309記録の検証範囲を超える独立原票確認。CORE P312の未確認状態を更新する権威記録。
+- P323の後続Build cutoffにおける収載、HQ P309記録の検証範囲を超える独立原票確認、CORE P312の未確認状態を更新する権威記録。
 
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job・queue・runner・モデル・設定変更なし。未取得・未着を推測で補っていない。
 
-**やりのこしたことは？（巡回323）** 35事業の現行原票・owner/claim・receipt/QA、P289原典一覧、B51通常lane、7 job/Windows原票11群/CMD1020、Commercial trackerの一次証跡。P210/P215/CAPEX-015・参照差の訂正原典、Clarify #4/private refs/P266/P267の権威記録。P322の後続Build収載とHQ P309の検証範囲を超える原票確認、CORE P312の状態を更新する権威記録の確認。
+**やりのこしたことは？（巡回323）** 35事業の現行原票・owner/claim・receipt/QA、P289原典一覧、B51通常lane、7 job/Windows原票11群/CMD1020、Commercial trackerの一次証跡。P210/P215/CAPEX-015・参照差の訂正原典、Clarify #4/private refs/P266/P267の権威記録。P323の後続Build cutoff収載、HQ P309記録の範囲を超える独立原票確認、CORE P312の状態を更新する権威記録の確認。
