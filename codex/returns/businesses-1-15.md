@@ -9406,3 +9406,35 @@ P299の明示的な後続文書参照はBuild P278/P279、HQ P286、Commercial P
 本巡回で業務原票は新規取得していない。未取得を推測で補っていない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job・queue・model・settingsの変更なし。
 
 **やりのこしたことは？（巡回301）** B04/B06のowner・claimと取引原票、item08 B01–B15の一次原典、Clarify項目4/5/6証跡、P210/P283等の訂正原典、Windows原票11群/CMD1020（BLOCKED維持）、B51通常lane、Build P296とCORE P297の記載差の訂正原典、P291後のCORE収載確認が残る。
+
+## 巡回302 — P301完了照合と最新cutoffでの収載確認
+
+### P301完了SHAと本文
+
+開始時の`git ls-remote`で自部門先端`963ff445cbda08a21fc4eab02feee2a5b4e6d404`を実測し、本部報告の巡回301 SHAと一致した。commit parentはP300 `62ed0285490841fd3342b8400205b6a5c01cf9c6`、authorは`LPアトリエハマ <lpatorieham@gmail.com>`、`codex/returns/businesses-1-15.md` blobは`6ce2c1beadc29cbeb6f2fd4991d98ae79058981e`。P301の追記を実読し、変更は45行追加・削除なし。開始時treeはcleanだった。作業開始時に同identityを設定し、既存`git log`の署名を確認した。
+
+以下は公開Git上の返却本文と参照の確認で、業務原票・受入・現owner/claimを独立確認したものではない。開始時の対象先端をfetchし、commit・parent・path・blobを実treeと照合した。
+
+| lane / cutoff | commit / parent | 実読path — blob | P301について確認した範囲 |
+|---|---|---|---|
+| Build P281 | `0a75c94b404f84acc5a59c429d23921b970784c5` / P280 `f7c877ada6e4760be1d0bba366417d7b4e76272f` | `codex/returns/build-out/patrol-281.md` — `8a2877054f1e655062220bcb0f137b4834f610ff`; `codex/returns/build-out/FINAL-v2.md` — `0a9ef9c67ea4e955adfbe640ef6aa4b20293fe5a` | `FINAL-v2.md`のP281追記にB1 P301の完全SHA・parent・path/blobがあり、実treeと一致。一方、`patrol-281.md`のcutoff表はB1 P300を記載しP301を載せていない。同じBuild commit内で文書ごとの記録cutoffを分け、P281集約全体の明示参照は確認、patrol-281表のP301収載は未確認とする。過去の測定時点や収載状態へ推測で遡及しない。|
+| HQ P288 | `1cdea9b977f63cfd4038c6834b36bf89f0d0b63c` / P287 `f7813ce6f17291fa4db85b199ae0d1ed978330f5` | `codex/returns/hq.md` — `584cc755cf1ecf3381b3cba0ed45819d3afbb99a` | 累積本文にはP287節に記録済みのB1 P301参照が残る。P288で追加した節はそのP301行を独立に再照合したとは記していない。したがって「HQ累積文書に参照あり」と「HQ P288新規検証で再確認」を区別する。|
+| 事業16–50 P299 | `d21ed2e212a6dceafbb29220cb60b19ffb68522e` / P298 `6204e6759086a4587bc131113d920f16e9538e8d` | `codex/returns/businesses-16-50.md` — `ee6ed9655e95253e325e25c40536db612e7af90b` | P301より前のcommit cutoff。P301の後続収載確認には使えない。|
+| 事業51–100代替 P333 | `7d551ef6c958f7538670c88f63c65e6c5045d559` / P332 `ee6a9be08e39f1f59da063a321aa689dc57fefdb` | `codex/returns/businesses-51-100-patrol333.md` — `183b4ee72d5c0f233e82ef9f25a0d5e632d98940` | P333はP332本文でBuild P281・HQ P288・B1 P301・Commercial P302・CORE P306に触れたとの確認を記録する。ただしP333本文にB1 P301の完全SHA/path/blob行は確認できない。代替laneの確認であり、通常B51 laneや業務原票の代替ではない。|
+| Commercial P302 | `3ae281d5891d5d9d976156e4a8a8388b54962d06` / P301 `0fdf984f3c0da7cbe00cefd049875987c96b2d67` | `codex/returns/commercial-execution.md` — `c5e3faf5c377a39985a8c81918a8b7f10e288602`; `codex/returns/commercial-owner-handoff.md` — `62b594664083e60067e625c626f56648cbc1f640`; `divisions/commercial-execution.md` — `4e874b3b64b7a363ec8082fe63e2101f1fd22551` | P301作成前のcommit cutoff。P301後着収載ではない。tracker正本・custodian・公式照合日の業務原票も未取得。|
+| CORE P306 | `be5d6aa2fc6e2b5061953f10b2af42ee028c19e4` / P305 `ff914eea97372c884be041cadd5fa4fc4435f8c9` | `codex/returns/core.md` — `cd6d3560abe4f6d9f586a401bf7774c86f454331` | P301作成前のcommit cutoff。P301後着収載ではない。本文ではWindows原票0/11の記載を維持し、CMD1020 `BLOCKED`。P291 SHA `b712b469a0dc37b2c44c40f04318ce9961f87fdf`の完全一致はP306本文で見つからず、P291後のCORE収載は未確認。CORE P297の見出し/説明差も未訂正。|
+| Clarify tip | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / parent `ccc8589c4e5fc772719e2d57dea8f46864193343` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | 現在取得可能な公開ref/fileを実読。項目4に「未取得なし」と末尾の未取得リストが併記されたままで、訂正commit・private ref全件inventoryは確認できない。項目5/6のjob履歴・receipt・全ACK・全保存先検索証跡も補われていない。|
+
+### 参照差と継続未取得
+
+- Build P281の`FINAL-v2.md`ではP301を完全識別している一方、同じcommitの`patrol-281.md` cutoff表はP300までを記録する。この文書内差は記録のcutoff範囲として保持し、P301の歴史的な収載時点や独立受入を推定しない。
+- HQ P288の累積`hq.md`にはP287でのP301参照が保持されるが、P288追記による新規再照合とは扱わない。Commercial P302・CORE P306はP301 commitより前のcutoff。事業16–50 P299も同様。B51 P333は代替レーンで、P301完全識別子一式を新たに載せていない。
+- P296のBuild収載区分差、CORE P297の見出し/説明差、P210/P283等の訂正原典は未解消・未取得。P291のCORE P306後着収載も未確認。
+- B04/B06の現owner・claim、注文から提供・受領・QA/受入までの取引原票、item08 B01–B15の行別一次原典・正規locator・確認日・receipt・実名custodianは未取得。
+- Clarify項目4の訂正commit/private全ref inventory、項目5の7 job全履歴・receipt・宛先側照合、項目6の全ACK・全保存先検索完了証跡は未取得。
+- Windows原票11群とprivate manifest/receipt、CMD1020の適合attestation・issuer ACK・実行・受領証跡は未取得。CMD1020 `BLOCKED`維持。
+- B51通常laneの現行ref・返却本文・業務原票は確認できていない。代替laneで補わない。
+
+公開Git返却文書の照合範囲のみを更新した。新しい業務原票は取得していない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし、job/queue/model/settings変更なし。
+
+**やりのこしたことは？（巡回302）** B04/B06の取引原票とowner/claim、item08 B01–B15行別原典、Clarify項目4/5/6の証跡、P210/P283等の訂正原典、Windows原票11群/CMD1020、B51通常lane、Build P296とCORE P297の記載差の訂正原典、P291後のCORE収載確認が未完了。
