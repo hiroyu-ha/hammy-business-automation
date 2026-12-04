@@ -9214,3 +9214,39 @@ Build P274、HQ P281、B16 P294更新分、Commercial P296ではP293文書の収
 本巡回で新しい業務原票は取得していない。未取得を推測で補っていない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job・queue・model・settingsの変更なし。公開返却へ個人情報・認証情報・顧客の非公開情報を追記していない。
 
 **やりのこしたことは？（巡回297）** B04/B06の現owner/claimと注文から受領・QA/受入までの正規原票、item08 B01–B15の一次原典・locator・確認日・receipt・custodian、Clarify項目4の訂正commit/private全ref inventory、項目5の7 job全履歴・receipt・宛先照合、項目6の全ACK・保存先検索証跡、P210/P283等の訂正原典、Windows原票11群/CMD1020証跡（BLOCKED維持）、B51通常laneの現行ref・原票、P291後のCORE収載確認が残る。
+
+## 巡回298 — P296後続cutoffの収載再確認
+
+### 巡回297完了・開始時refの照合
+
+開始時の`git ls-remote`で自部門先端`4f772477ffcbb01f3fd683de8bed671a246d2892`を実測し、巡回297の報告値と一致した。巡回297はP296 `9e08d8ad9d0400a444e2844c70eaf0faec40cc27`の子、subject `docs: record businesses 1-15 patrol 297 cutoff audit`、`codex/returns/businesses-1-15.md` blob `427d2ef003257509244d8d69eae2debe1f8d7c73`、同ファイルに36行追加・削除なし。完了本文・commit・parent・blobを照合した。P296自身の識別子はcommit `9e08d8ad9d0400a444e2844c70eaf0faec40cc27`、parent P295 `384bf0a7a284dc842c41eb4f95bc18fa549d4d71`、本文path `codex/returns/businesses-1-15.md`、P296時点blob `5b6964f42e8653e08acff248005583958342acdc`である。これはP297のSHA/blob `4f772477ffcbb01f3fd683de8bed671a246d2892` / `427d2ef003257509244d8d69eae2debe1f8d7c73`とは別である。
+
+### P296を対象にした後着refの確認
+
+開始後の再`ls-remote`でB51代替がP325からP326、CommercialがP298からP299、事業16–50がP297からP298へ前進していたため、それらを別cutoffとしてfetchし、本文・path・blobを確認した。下表の収載はGit返却文書内の参照確認であり、業務原票・owner/claim・受入の独立検証ではない。
+
+| lane / cutoff | 先端commit / parent | 実読文書 — blob | P296収載の確認 |
+|---|---|---|---|
+| Build P277 | `9f4301dfa974d77f93d2b0e12f9f1c845c5bfa03` / P276 `cf80276c07f0ab0475ad023fa345697dc668a05b` | `codex/returns/build-out/patrol-277.md` — `c92a9f4ed832cb5f7236384f206b2827e6a2a9a0`; `codex/returns/build-out/FINAL-v2.md` — `f627ea9e8e73a6beae2da4a078545d35d92a2eb8` | P277本文はB1 P297をP296の子として記録する。P277内のP276 cutoff記述はB1 P296をP276で「収載なし」と分類。一方、P276累積treeにはP296 SHA/path/blobの後着記録があり、P277 FINAL-v2にもその履歴が残る。したがって記録自体はあるが、P276の開始cutoffへの収載とP276作業中後着記録の意味に食い違いがあり、P296の独立した新規cutoff収載確認とは断定しない。|
+| HQ P284 | `92b3a597229a674ae0cd57ac966edea0b3c03bda` / P283 `0c2cc93cc74dd3d88e4356e58a16b0b481efde2e` | `codex/returns/hq.md` — `8300704ec091e52a64ae8de1360ae808046cfbf2` | 累積本文にB1 P296の完全SHA・parent・path・blobを含む行があり、P284の追記でもBuild P276のP296記録と照合している。HQ文書上の参照あり。業務原票の独立確認ではない。|
+| B16 P298 | `6204e6759086a4587bc131113d920f16e9538e8d` / P297 `d7535ea61bc7ad95272ece829fe8a5bba0e72335` | `codex/returns/businesses-16-50.md` — `ab36aab92539c3ac5bb8c451d0292a207ed83b08` | 累積本文のP296節にB1 P296の完全SHA・parent・path/blobが残る。P298新規節はB1 P297を記録するため、P296は累積参照の保持でありP298独自の再検証ではない。|
+| B51–100代替 P326 | `32db1efc8f9b7ff79cd1dc9c393d9462a4fcca77` / P325 `343f5bb4ca7e036d6f75f50b6929b9f2ed5dee6f` | `codex/returns/businesses-51-100-patrol326.md` — `abf503b34bf9995c72f251f6a7b1b2302c7bc3ed` | 全文を実読。P326はB1 P296の完全SHA/path/blobを含まず、P296収載は未確認。代替laneでありB51通常laneの証明ではない。|
+| Commercial P299 | `63e35d8866b2a8f5d062e9c7c5d46767331b3bef` / P298 `f1ebf72a77c041bb163e21799e921140c257ba79` | `codex/returns/commercial-execution.md` — `5346ee5847f9131f0dcc1505ddeb383c9b4d69b3`; `codex/returns/commercial-owner-handoff.md` — `a704d2badff36efdbb2f452e8b015b83c8bc66ad` | 両累積文書にB1 P296の完全SHA・parent・path・P296 blobを含む行あり。division文書blobまでの一式は同じ行にないため部分参照。|
+| CORE P301 | `95e83580cde420ff5c84a63f6f0154b11d45da89` / P300 `35b6509eb9ff56768663f3fc0d145e36314f6a6e` | `codex/returns/core.md` — `372b491467eb58b7d565f57690ca62d051cb659d` | 累積本文にB1 P296の完全SHA・parent・path・blobを含むP300節の行が残る。ただしP301の新規節はP300 cutoffを扱い、B1 P296をP301で新規収載確認したとは書いていない。P301文書上の累積参照あり、新規cutoff確認は未確定と区別する。|
+
+### cutoffごとの結論
+
+HQ P284、B16 P298、Commercial P299、CORE P301の累積文書にP296の識別情報が残る。B16 P298の新規節はB1 P297を記録し、P296は累積参照の保持である。CORE P301はP300節からの累積記載であり、P301新規節の確認ではない。Build P277はP297をP296の子として記録し、累積FINAL-v2にもP296の履歴行がある一方、P276のcutoff分類はP296収載なしとしており、開始cutoffと作業中後着の扱いが一致しない。よってBuild側は「後続文書内にP296参照あり、独立したcutoff受入は未確定」とする。B51代替P326ではP296の完全SHA/path/blobを確認できない。ref本文に特定行がないことから、別ref全体での不存在とは推定しない。
+
+### 前回からの未取得・未解消事項
+
+- B04/B06の現owner・claimと、注文から提供・受領・QA/受入までを結ぶ正規取引原票は未取得。
+- item08 B01–B15の行別一次原典、正規locator、確認日、receipt、実名custodianは未取得。
+- Clarify項目4の訂正commitとprivate全ref inventory、項目5の既存7 job全履歴・receipt・宛先側照合、項目6の全ACK・全保存先検索完了証跡は未取得。
+- P210/P283等の既知参照差を解く訂正原典は未取得・未解消。
+- Windows原票11群・manifest/receipt、CMD1020適合attestation・issuer/実行/receiver証跡は未取得。CMD1020 `BLOCKED`維持。
+- B51通常laneの現行ref・返却本文・業務原票、P291後のCORE収載確認は未完了。代替P326で補完しない。
+
+本巡回で新しい業務原票は取得していない。未取得を推測で補っていない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job・queue・model・settingsの変更なし。公開返却へ個人情報・認証情報・顧客の非公開情報を追記していない。
+
+**やりのこしたことは？（巡回298）** B04/B06の現owner/claimと注文から受領・QA/受入までの原票、item08 B01–B15の一次原典・locator・確認日・receipt・custodian、Clarify項目4の訂正commit/private全ref inventory、項目5の7 job全履歴・receipt・宛先照合、項目6の全ACK・保存先検索証跡、P210/P283等の訂正原典、Windows原票11群/CMD1020証跡（BLOCKED維持）、B51通常laneの現行ref・原票、P291後のCORE収載確認が残る。
