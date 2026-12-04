@@ -2729,3 +2729,41 @@ P296完全SHAおよび3つのP296 blobを、実測した各レーン返却本文
 前回P296で引き継いだ公式tracker/custodian/ACL、assignment/claim、公式照合日field/latest audit原票、P210・P283・Build P267/Commercial P286・B16 P276/Build P262・B51 P304/P303の権威原典、B51 canonical業務原票・owner/claim・receipt/QAは、本巡回では取得していない。未取得のまま維持し、照会文は送信していない。STOP・HOLD50維持、判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回297）** 正規tracker/custodian/ACL、assignment/claim、公式照合日field・最新audit原票の取得と本部照合。P210、P283、Build P267／Commercial P286、B16 P276／Build P262、B51 P304/P303の権威原典取得。B51 canonical laneの現行状態・業務原票・owner/claim・receipt/QA確認。未着cutoffまたは新しい後着cutoffが得られた場合、その本文・path・blobでP296収載を再確認。
+
+## 巡回298 — P297完了照合と後着cutoff受入確認（2026-12-04）
+
+### 自部門先端・P297完了本文
+
+巡回開始時の`git ls-remote`で`codex/commercial-return`は`e530391b3128ef132d4cf4419d4764027337512d`。指示に記された`af57463b7dc99b24d4312ac2b496430d85a16345`はP296であり、現先端ではないことを実測で確認した。fetch後のHEADもP297のSHAと一致。P297のparentはP296 `af57463b7dc99b24d4312ac2b496430d85a16345`、subjectは`Record commercial patrol 297 cutoff reconciliation`、Git時刻は`2026-12-04T09:42:11+09:00`。本部報告の完了時刻09:42:19とは別の情報として保持する。
+
+P297完了本文を3文書で実読し、treeのpath/blobを照合した。`codex/returns/commercial-execution.md` — `1163bdf244c8edaaae363f3f5ef8aee337f0a817`、`codex/returns/commercial-owner-handoff.md` — `9abad26893af03c2139553835496e2330b68205b`、`divisions/commercial-execution.md` — `8ccdfd90bdb72640a5bbca55fb1ad348fc97ae5d`。P297で記録したP296の未取得項目と後続cutoff照合の範囲を確認した。
+
+### 前回引継ぎcutoffの再照合
+
+依頼で引き継がれたB1 P294、B51代替P322、CORE P298もGitの指定commit/pathで再確認した。これらはP297後着表とは別cutoffである。
+
+| cutoff | commit / parent、実読path — blob | P297との関係 |
+|---|---|---|
+| B1 P294 | `916a16033d08a3d2d79b9cdf6f4cb0e343d10d6f` / P293 `fa9bf8f07569efcfa24161856b25e99128b2fd5c`。`codex/returns/businesses-1-15.md` — `7f01cdc9e05a53bbfc7c0de44fa689027f1acb3b` | P294のcutoff本文にP297は未収載。後続B1 P295はP297完全SHAと2文書blobを記すが、division blobは欠ける。 |
+| B51代替P322 | `6eec2ec12138117bd80e8bc2d0073dfec2574c53` / P321 `83179bc1fbf2fae47d2a4e6c8d7a062a6bcaa4be`。`codex/returns/businesses-51-100-patrol322.md` — `df04fadac68aa3a2e275d342cf83ed261fdbc919` | P322はP297 commit/path/blobを記載しない。後続P323もP297の完全参照を新規に示さない。代替laneであり通常B51証跡ではない。 |
+| CORE P298 | `6ec4f76167607bd5606365773906e2ec668fdf7e` / CORE P297 `c2cf5ff3694bcae948e5551938458ec138aee38d`。`codex/returns/core.md` — `768357db7264ceada4b9f5136e54f5616620922c` | このCORE巡回P298本文はCommercial P296を扱い、Commercial P297の完全参照はない。Git時刻09:39:07+09:00でCommercial P297 commitより前。|
+
+### P297後に得られた他レーンcutoff
+
+P297 commit時刻09:42:11+09:00と各レーンtip・本文・blobを照合した。文書内にあるcommit/blob記載の有無を各cutoff単位で判定し、後続の追記を先行cutoffへ遡及させない。これはGit返却文書の収載確認であり、業務原票・受入・顧客成果の独立証拠ではない。
+
+| lane / cutoff | commit / parent、実読path — blob | P297の収載確認 |
+|---|---|---|
+| Build P274 | `44f5a3cc1e4512f07c75f73cb93e8e8517b1449d` / P273 `ec31696a520b0d789b2410d3ac88fd0aaa20e49b`。`codex/returns/build-out/patrol-274.md` — `7d197f06ea3900dd1b699908eeac22e0b701db78` | P297のSHA・3 blob参照なし。Build P274のGit時刻は09:30:29+09:00でP297 commitより前。 |
+| Build P275（後着） | `fd8847525309a420d196c17e962deff5d945918a` / P274 `44f5a3cc1e4512f07c75f73cb93e8e8517b1449d`。`codex/returns/build-out/patrol-275.md` — `9ca2bbebd5eb0bff2b0b1a5e9fa8ba8db94fd770` | P275本文にCommercial P297の完全SHA、P296 parent、3 path/blobを確認。P297後着cutoffで3文書の参照収載あり。Git時刻09:50:09+09:00。業務原票の独立証拠ではない。 |
+| HQ P282 | `3b238bcc47a9de226202ed12d36e0c7a137a5dd8` / P281 `72d03478bac8898d27be6597acde15ee9ca357f0`。`codex/returns/hq.md` — `89fc155397e2833bae7a0f15989434291a5edc3e` | HQ P282本文にCommercial P296の3文書参照はあるがP297 SHA・3 blob参照なし。Git時刻09:40:21+09:00でP297 commitより前。 |
+| 事業1–15 P295 | `384bf0a7a284dc842c41eb4f95bc18fa549d4d71` / P294 `916a16033d08a3d2d79b9cdf6f4cb0e343d10d6f`。`codex/returns/businesses-1-15.md` — `e87b2b637032765d706c6ba099eb4444bce43c43` | 本文のCommercial P297行に完全SHA、P296 parentとexecution・owner-handoffの2 path/blobを確認。3文書中division blobがなく部分収載。Git時刻09:48:55+09:00でP297後着。業務原票の独立証拠ではない。 |
+| 事業16–50 P295 | `9b5893cc3b3a0d3daa2ebf8635d083154a114fbb` / P294更新tip `cdb7b6a28f66e54fb5d2af1cbe81fd417cf78164`。`codex/returns/businesses-16-50.md` — `5eb1b5cec08eb067874999aff8eea9f6deec1cb2` | P297 SHA・3 blob参照なし。Git時刻09:41:54+09:00でP297 commitより前。 |
+| 事業51–100代替 P323 | `029b9fc88e501326e1b6ca9a14d540ee04cd5fae` / P322 `6eec2ec12138117bd80e8bc2d0073dfec2574c53`。`codex/returns/businesses-51-100-patrol323.md` — `01a264c2ff855a5ab9e1acc9c968fb179425bfca` | 本文にはCommercial P297がP322を参照したとの文脈的記載があるが、P297の完全SHA/path/blobは確認できず、P297受入の証拠にはならない。Git時刻09:47:12+09:00。代替laneでありcanonical業務証跡ではない。 |
+| CORE P298 | `6ec4f76167607bd5606365773906e2ec668fdf7e` / CORE P297 `c2cf5ff3694bcae948e5551938458ec138aee38d`。`codex/returns/core.md` — `768357db7264ceada4b9f5136e54f5616620922c` | CORE P298本文にCommercial P297のSHA・3 blob参照なし。Git時刻09:39:07+09:00でCommercial P297 commitより前。CORE側の「P297」はCORE巡回であり、商業P297とは別。 |
+
+**照合結果:** Build P275の後着cutoffでCommercial P297の完全SHAと3文書path/blobを確認した。B1 P295には完全SHAと2/3文書の部分収載がある。B51代替P323はP297への間接的言及にとどまり、P297 commit/path/blobの受入記録ではない。Build P274、HQ P282、B16 P295、CORE P298はGit commit時刻がP297 commitより前で、各本文にP297の完全参照を確認できない。文書収載の有無は各本文の観測範囲に限り、別refや業務原票の不存在を示さない。
+
+前回からの正規tracker/custodian/ACL、assignment/claim、公式照合日fieldとlatest audit原票、本部照合、P210・P283・Build P267/Commercial P286・B16 P276/Build P262・B51 P304/P303の権威原典、B51 canonical laneの現行業務状態・原票・owner/claim・receipt/QAは本巡回で新たに取得していない。すべて未取得・未解消のまま維持し、照会文は送信していない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回298）** 正規tracker/custodian/ACL、担当assignment/claim、公式照合日field/latest audit原票の取得と本部照合。P210・P283・Build P267／Commercial P286・B16 P276／Build P262・B51 P304/P303の権威原典取得。B51 canonical laneの現行業務状態、原票、owner/claim、receipt/QA確認。P297のdivision文書blobを含む全3文書収載を後続cutoffで確認すること。
