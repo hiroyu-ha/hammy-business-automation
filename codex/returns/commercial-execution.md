@@ -6382,3 +6382,44 @@ Drive検索で追跡表候補を見つけた後、native Sheet metadataから7 t
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ジョブ・queue・モデル・設定の変更なし。未取得を推測で埋めていない。
 
 **やりのこしたことは？（巡回309）** 正規tracker/custodian/ACL・assignment/claim・公式照合日field/latest audit原票の取得と本部照合（公式最新照合日は未取得）、P210等の権威原典と参照差訂正、B51通常lane業務証跡、Windows原票11群/CMD1020・Clarify #4、既存jobの監査/receipt/宛先照合/7日安定証跡を取得・照合する。
+
+## 巡回310 — P309照合・最新cutoffと未取得原票の継続確認（2026-12-04 JST）
+
+### 前回完了と開始時の先端
+
+開始時の`git ls-remote`で`codex/commercial-return`は`f37bf9191e40fb63e084f5c706b25453c5a2307b`。巡回309完了報告SHAと一致し、P309のparentはP308 `01d1cb14c3ff34304a20eda1fac30f8779e3c8d6`。P309の3文書blobはexecution `602f1d38c1c293a18069209a1518100e26491192`、owner-handoff `dd94ffa8eb81d24e130f473a583f33cedb46bf11`、division `3bba4dc8b7cf856ce4d3bf2ebbabad795ca6441f`。本文と3文書を再読し、開始時先端の一致を記録した。identityは`LPアトリエハマ <lpatorieham@gmail.com>`、直近commitのauthor/committerも一致。
+
+### 取得した最新cutoff
+
+関係refを開始時に実測・fetchし、本文・parent・path/blobを照合した。Git文書の存在・参照確認は、画面上の完了状態、業務原票、owner/claim、receipt/QA、実務受入の証明とは区別する。
+
+| lane / cutoff | commit / parent | 実読path — blob | 観測範囲 |
+|---|---|---|---|
+| HQ P296 | `8c8f21a6cfa3bd25a8bea2f8b54cc076ba1b21b6` / P295 `b7d17ba1496f7db7a2e98f595de3e849fe011c0c` | `codex/returns/hq.md` — `e4c6e01adff7c728e7521657e1252f3998c1fe1b` | P296本文とP308・P297/P298等のcutoff記録を実読。P309の完全tupleは見つからず。 |
+| Build P290 | `6c56fd7c5c57b344f3d70de0c9a990e155f8a802` / P289 `efc693d11bd7ec8d73583c3c5e22516c56bd72f3` | `codex/returns/build-out/patrol-290.md` — `152ef681b43261c81f1eccc9494780beb11b1f55`; `FINAL-v2.md` — `8f15c9b0ee360ae2cf52d9c681a45ccccd09aa11`; `jobs-dossier.md` — `2b0421febe6f8aedd4235c199daefe4ea72a6376`; `operations/stability-ledger.md` — `48ec626e469977dd0e544ef74ea8fa333529df34` | P290・FINAL-v2・job/stability追記を別々に実読。P309完全tupleは確認できず。job証跡・7日安定の原票は提示されていない。 |
+| 事業1–15 P310 | `1911cb7edcf712d06751672b6fba8031952aa569` / P309 `e743ebb99eb1df8d7d2e477c16494615b727147c` | `codex/returns/businesses-1-15.md` — `1a2b8d27e3ed83678329de23d51a5c4b9da46349` | 商業P309のSHA・P308 parent・execution blobを1文書分だけ記載。P309の3文書tupleとしては部分収載。 |
+| 事業16–50 P308 | `b26c24f5d8b13e7ebf39ca82e050d399d6a27956` / P307 `c8eb7b53b8a6a533e3975812c1cead94270d044c` | `codex/returns/businesses-16-50.md` — `f632424ad58c92973b10e9df2218d300be1c7fca` | P308追記を実読。商業P309完全tupleは確認できず。P289の6社対応・owner/claim等は未取得と記載。 |
+| B51代替 P345 | `41a212d28f37abc93e0b5dd1ed7cd5d7354bd5da` / P344 `e2330e7b2b6b1f625f6ae7975f321d9faad21d1c` | `codex/returns/businesses-51-100-alt.md` — `078099c972f1e9fbfb3e3652b339eb6e863bd04a` | P345本文を実読。B51通常laneの証明ではなく、商業P309完全tupleも確認できず。 |
+| CORE P318 | `632b78ba64adf80e6ba5509b73fa49905d184644` / P317 `e5af6db58cc869c239b48f55d1ecf6e533392240` | `codex/returns/core.md` — `dd0e8ccea3c135c22497a659d8e608410541e0c0` | P318追記を実読。商業P309完全tupleは確認できず。原票・受領の独立証明ではない。 |
+| 商業P309 | `f37bf9191e40fb63e084f5c706b25453c5a2307b` / P308 `01d1cb14c3ff34304a20eda1fac30f8779e3c8d6` | execution `602f1d38c1c293a18069209a1518100e26491192`; owner-handoff `dd94ffa8eb81d24e130f473a583f33cedb46bf11`; division `3bba4dc8b7cf856ce4d3bf2ebbabad795ca6441f` | 自部門の開始時先端・3文書を再照合。 |
+
+従って、今回見た後続cutoffでP309の完全な3文書tupleは未確認。B1 P310にはexecution単独の参照がある。HQ P296・Build P290・B16 P308・B51代替P345・CORE P318は完全tupleを示さない。Build P290の表と補助文書のcutoffを混同せず、P309の未収載を推測で補わない。
+
+### tracker・原票のread-only追跡
+
+既知のDrive追跡表候補で、前回のbounded rangeを維持して`照合日`と`確認日`の文字列一致を検索した。両語は各scanで0行。一般語`照合`では一部rangeに一致があったが、その行内容は返却へ転記せず、公式日付fieldや最新row-level audit eventの存在・定義は確定できなかった。Drive候補とmodified metadataは正規tracker、custodian/ACL、assignment/claimの証明ではない。商業の公式最新照合日は未取得のまま。
+
+P210の広い検索結果は顧客・商談文書等と混在して権威原典を特定できず、該当個別記録は開かず返却へ転記していない。P283 parentおよびB16 P276/Build P262の対象語句検索では権威原典を特定できなかった。CMD1020/Windowsの検索はマスター/index・archive候補を返したが、今回それらをraw Windows originalやissuer/receiver receiptとして照合していない。これらは限定検索結果で、Drive/private領域全体の不存在確認ではない。照会文は作成・送信していない。
+
+### 継続未取得・未解消
+
+- 正規tracker、custodian/ACL、実担当assignment/claim、公式date field、最新audit原票と本部照合。**公式最新照合日は未取得。**
+- P210等の権威原典・参照差訂正根拠（P283 parent、Build P267/Commercial P286、B16 P276/Build P262、B51 P304/P303、HQ P289/Build P281、B1/B16 P305ラベル差）。
+- B51通常laneの現行ref・業務原票・owner/claim・receipt/QA。代替laneで補わない。
+- Windows原票11群、CMD1020 issuer ACK/execution/receiver証跡（`BLOCKED`維持）、Clarify #4の訂正commit/private ref inventory。
+- 既存jobの全履歴、receipt、設定監査、宛先側照合、独立重複確認、7日安定記録。
+- P309の完全3文書tupleを後続cutoffで再確認すること。現時点ではB1 P310にexecution単独参照のみ。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。ジョブ・queue・モデル・設定の変更なし。未取得を推測で埋めていない。
+
+**やりのこしたことは？（巡回310）** tracker/custodian/ACL・assignment/claim・公式date field/latest auditの原票取得と本部照合（公式最新照合日は未取得）、P210等の権威原典・訂正根拠、B51通常lane証跡、Windows11群/CMD1020・Clarify #4、既存jobのaudit/receipt/宛先照合/7日安定、P309完全3文書tupleの後続cutoff確認が残る。
