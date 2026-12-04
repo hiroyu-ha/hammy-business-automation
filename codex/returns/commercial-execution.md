@@ -6330,3 +6330,55 @@ Drive限定検索を再実施。`P210 CAPEX-015`、`Clarify 項目4 CMD1020 Wind
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job・設定変更なし。
 
 **やりのこしたことは？（巡回308）** 正規tracker/custodian/ACL・assignment/claim・公式日付field/latest audit原票の取得と本部照合（公式最新照合日は未取得）、P210等の権威原典と参照差訂正、B51通常laneの業務原票・担当・receipt/QA、P297/P298の新cutoff完全3文書確認、Windows原票11群・CMD1020・Clarify項目4・既存job監査/receipt/宛先照合/7日安定原票の取得。
+
+## 巡回309 — P308完了照合・後続cutoff・未取得原票の再点検（2026-12-04 JST）
+
+### 前回完了と開始時先端
+
+開始時の`git ls-remote`で`codex/commercial-return`は`01d1cb14c3ff34304a20eda1fac30f8779e3c8d6`。巡回308の報告SHAと一致した。前回commitのparentはP307 `b4ea746b0a10e929f53e096279a99f568f79a61e`。P308の3文書を実読し、各blobを再照合した。作業開始時のGit identityは`LPアトリエハマ <lpatorieham@gmail.com>`で、直近commitのauthor/committerも一致。
+
+| P308 path | blob |
+|---|---|
+| `codex/returns/commercial-execution.md` | `94a09afa6b26ad6cc74752235793b505d6fe3515` |
+| `codex/returns/commercial-owner-handoff.md` | `1de54509aef70918f8b058ddb463cb53cab7e703` |
+| `divisions/commercial-execution.md` | `a57bdf77713701ad493ebe099b6773bfb19d799a` |
+
+### 現在取得できたcutoffと本文・blob
+
+関係refを開始時に再測定・fetchし、次の文書を実読した。これはGit上の本文・commit・path/blob・文書内cutoffの照合であり、タスク画面の完了時刻、業務原票、receipt/QA、業務受入の独立確認ではない。
+
+| lane / cutoff | commit / parent | 実読path — blob | 今回の範囲 |
+|---|---|---|---|
+| 経営HQ P295 | `b7d17ba1496f7db7a2e98f595de3e849fe011c0c` / P294 `40bfea41ed95de4749b6e1781ace5ca080c9b53a` | `codex/returns/hq.md` — `fa298a471ffc586b7ed4abb122a75d84f402f8ba` | P295本文と後続節を実読。P308およびP298の3文書参照行を確認。 |
+| 構築P288 | `7460c4c32c723ec8b40f943b029e867404726c07` / P287 `ff89d06740d220fe780c7b9651cecf250f41decb` | `codex/returns/build-out/patrol-288.md` — `60126f96fde172b02b7ac9626b312c02e1283987`; `codex/returns/build-out/FINAL-v2.md` — `910aa2bf85e356f9a9413b1dbe7ee2768edc27ba` | P288本文とFINAL-v2を別々に実読。P288の開始cutoff表は商業P306まで。FINAL-v2内の過去cutoff表・後着節はP288本文と混同しない。 |
+| 事業1–15 P308 | `0f33ebc7a7268ed80bb419f671a3bb5ea73adcce` / P307 `e06e78416360a4ad91e554a5d4f32ca5975e1337` | `codex/returns/businesses-1-15.md` — `5e84e3d94dff87022e72f3211b91f6d2ba60e618` | P308追記を実読。P297/P298の商業参照はexecution・owner-handoffの2文書までの部分収載で、division blobを含む完全tupleではない。 |
+| 事業16–50 P307 | `c8eb7b53b8a6a533e3975812c1cead94270d044c` / P306 `aaf5df9f75f03070fb55d62ad2fc329d19e2abe6` | `codex/returns/businesses-16-50.md` — `67518890650fbb26582c057a32af52f7518269d6` | P297/P298の3文書tupleとP308参照行を実treeと照合。P298の記載目的は過去cutoff比較である点を維持。 |
+| 事業51–100返却branch P344 | `e2330e7b2b6b1f625f6ae7975f321d9faad21d1c` / P343 `bfc620b741c5867a0c7fdc2f3ab673291b4aeaf7` | `codex/returns/businesses-51-100-alt.md` — `d602635bfb6a4212c8705061ac03ce52cc741831`; 通常path `codex/returns/businesses-51-100.md` — `88e54edfef2845a68937cdfed037e07e70a2d5c9` | P344差分は代替lane要旨の追記。通常pathの最新見出しはP177のままで、現行業務状態を示す原票・claim・receipt/QAは未確認。 |
+| CORE P316 | `2e9feb3c764d5560b57af2d068f7125edf9a94f0` / P315 `ea41da44cf4d241399d19c2e74cacceb65ee93ea` | `codex/returns/core.md` — `9a90e19ca2d32c1b1867a86f487c63eeba2c3d7a` | P297/P298の累積参照行を実読。原票受領の独立証明ではない。 |
+
+#### P297/P298の3文書参照範囲
+
+P297はcommit `e530391b3128ef132d4cf4419d4764027337512d` / parent P296 `af57463b7dc99b24d4312ac2b496430d85a16345`、3 blobはexecution `1163bdf244c8edaaae363f3f5ef8aee337f0a817`、owner-handoff `9abad26893af03c2139553835496e2330b68205b`、division `8ccdfd90bdb72640a5bbca55fb1ad348fc97ae5d`。後続B16 P307とCORE P316に3文書tupleを確認した。B1 P308には最初の2文書だけで、division blobはない。
+
+P298はcommit `f1ebf72a77c041bb163e21799e921140c257ba79` / parent P297 `e530391b3128ef132d4cf4419d4764027337512d`、3 blobはexecution `c51daea010e8e1553d8cdd9c1b0344dbba387cfb`、owner-handoff `2e6afde040ce5a05e013cf975876253b71bc1c3d`、division `da5a89fee3123f6c05a3e7c888a1a01ab607e988`。後続HQ P295、B16 P307、CORE P316で3文書tupleを確認した。B1 P308にはexecution・owner-handoffのみ。Build P288 patrol文書とB51代替P344には、新しい独立P297/P298完全tupleを確認しなかった。Build FINAL-v2内のP275/P276/P277等の過去節は、今回のP288新規照合とは区別する。
+
+Commercial P308自体の3 blobは上表のとおり。HQ P295、B16 P307ではP308の完全な3文書tupleをGit本文上で確認した。文書収載の確認だけであり、P308タスク画面の独立した完了証跡や業務実績の原票とはしない。
+
+### tracker・原票のread-only再探索
+
+Drive検索で追跡表候補を見つけた後、native Sheet metadataから7 tabのbounded rangeを確認し、`照合日`の完全一致検索を以下の既存範囲で実行した：ダッシュボードA1:Z1000、事業別進捗A1:AA1000、入力A1:BD800とA801:BD1065、本人の行為待ちA1:Z1000、節目カレンダーA1:Z1000、数字の控えA1:Z1000、使い方・設定A1:Z1000。すべて一致0行。外部Sheetの行内容・案件値・識別子は返却に転記していない。Driveの候補・modified metadataだけでは正規tracker、custodian/ACL、公式date fieldやlatest audit eventを確定できないため、商業の公式最新照合日は未取得のまま。
+
+追加read-only検索は`P210 CAPEX-015 訂正原典`、`custodian ACL assignment claim 公式照合日 audit`、`Windows 原票11 CMD1020 receipt Clarify 項目4`。この範囲では権威原典の検索結果なし。検索は接続Drive内の語句検索であり、private保管先を含む不存在確認ではない。照会文は作成・送信していない。
+
+### 未取得・未解消（継続）
+
+- 正規tracker、custodian/ACL、実担当assignment/claim、公式date field、最新audit原票と本部照合。**公式最新照合日は未取得。**一般的なmodified時刻や「最終更新」表示を公式照合日として使わない。
+- P210、P283 parent、Build P267／Commercial P286、B16 P276／Build P262、B51 P304/P303、HQ P289／Build P281などの作成元権威原典・訂正根拠。B1/B16 P305の参照ラベル差も未解消。
+- B51通常laneの現行業務原票・owner/claim・receipt/QA。代替laneの記録では代用しない。
+- Windows原票11群、CMD1020 issuer ACK/execution/receiver証跡（`BLOCKED`維持）、Clarify項目4の訂正commit/private ref全件一覧。
+- 既存jobの全履歴・receipt・設定監査・宛先側照合・独立重複確認・7日安定証跡。
+- 上記のGit文書参照に対応する業務原票と本部受領・QAは未取得。判定変更・PASS格上げなし。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ジョブ・queue・モデル・設定の変更なし。未取得を推測で埋めていない。
+
+**やりのこしたことは？（巡回309）** 正規tracker/custodian/ACL・assignment/claim・公式照合日field/latest audit原票の取得と本部照合（公式最新照合日は未取得）、P210等の権威原典と参照差訂正、B51通常lane業務証跡、Windows原票11群/CMD1020・Clarify #4、既存jobの監査/receipt/宛先照合/7日安定証跡を取得・照合する。

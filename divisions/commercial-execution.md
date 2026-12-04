@@ -3116,3 +3116,13 @@ Driveの限定read-only検索では正規tracker、公式照合日field/latest a
 STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。ジョブ・設定変更なし。
 
 **やりのこしたことは？（巡回308）** 正規tracker・持ち主・ACLと公式照合日原票、参照差訂正原典、B51通常lane証跡、P297/P298の新cutoff照合、Windows/CMD1020・Clarify・job監査/receipt等の未取得証跡が残る。
+
+## 巡回309 — 継続照合の要約
+
+巡回308の報告SHA `01d1cb14c3ff34304a20eda1fac30f8779e3c8d6`は開始時`git ls-remote`と一致。P308の3返却文書のblobを再照合した。今回実読した最新cutoffはHQ P295、Build P288、B1 P308、B16 P307、B51返却branch P344（代替lane記録。通常lane本文は旧blobのまま）、CORE P316。各本文とpath/blob、個別cutoffを確認し、文書間参照と業務証拠を分けた。
+
+P297の完全な3文書参照は後続B16 P307・CORE P316で、P298はHQ P295・B16 P307・CORE P316で確認。B1 P308は両方とも2/3の部分収載。Build P288の初期表・FINAL-v2内の過去cutoffとB51代替記録は、新規の完全参照確認として数えない。P308の完了は既存の報告SHAとGit先端の一致として記録し、後続各レーンのGit文書収載を業務受入・画面完了証跡とは扱わない。
+
+Driveの限定read-only確認では候補Sheetの指定bounded range内で「照合日」完全一致は0行。modified metadataや一般更新欄を公式照合日へ読み替えていない。正規tracker、custodian/ACL、assignment/claim、公式date field/latest audit原票と本部照合は未取得であり、公式最新照合日は未取得のまま。P210等の権威訂正原典、B51通常lane業務証跡、Windows原票11群/CMD1020、Clarify #4、job監査/receipt/7日安定も未取得。STOP・HOLD50を維持し、判定変更・PASS格上げ・対外送信・ジョブ/設定変更なし。
+
+**やりのこしたことは？（巡回309）** 正規trackerとcustodian/ACL・実担当assignment/claim・公式照合日field/latest auditの原票取得と本部照合（公式最新照合日は未取得）。P210等の権威原典・参照差訂正、B51通常lane証跡、Windows/CMD1020・Clarify #4、既存jobのreceipt/監査/宛先照合/7日安定記録の取得が残る。

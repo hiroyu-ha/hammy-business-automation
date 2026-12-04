@@ -3796,3 +3796,23 @@ Driveの限定read-only語句検索では正規tracker、P210原典、Clarify #4
 STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回308）** 上記の未取得原票と作成元訂正の取得・本部照合。公式最新照合日は未取得のまま。
+
+## 巡回309 — 持ち主・取得物の引継ぎ更新
+
+開始時の商業`ls-remote` `01d1cb14c3ff34304a20eda1fac30f8779e3c8d6`は巡回308完了SHAと一致。P308のexecution/handoff/divisionの3 blobを実読照合済み。今回の公開GitcutoffはHQ P295、Build P288、B1 P308、B16 P307、B51返却branch P344（代替ファイルのみ更新）、CORE P316。詳細path/blobとP297/P298参照範囲は同巡回の`commercial-execution.md`に記録した。
+
+| 取得対象 | 原票・照合する内容 | 取得を担う役割 | 状態 |
+|---|---|---|---|
+| 正規trackerと権限 | 正本locator、custodian、ACL、source-of-truth指定 | HQ/事業進捗trackerの権威あるcustodian、ACL管理者 | 未取得。候補Sheetのbounded searchでは`照合日`一致0行。候補の正規性は未確認。 |
+| 担当割当 | 実担当の現行assignment、claim、owner ledger上の有効期間 | HQ owner-ledger custodian、商業のassignment/claim記録管理者 | 実名・原票とも未取得。 |
+| 公式照合日 | 日付field定義、最新のrow-level audit event、対象tracker/refとの対応 | tracker custodian/audit管理者。返却原票を本部が独立照合 | 未取得。公式最新照合日は未取得のまま。 |
+| 既知差の作成元記録 | P210、P283 parent、Build P267/Commercial P286、B16 P276/Build P262、P305ラベル差ほかの訂正commit・authoritative event | 各文書/commitの作成元owner、HQ cutoff/audit記録管理者 | 未取得。既存差異を解消済みへ変更していない。 |
+| B51通常lane | 現行通常lane返却、業務原票、owner/claim、receipt/QA | B51通常lane custodian、業務記録とQA/receipt管理者 | 未取得。代替laneは通常laneの証拠にしない。 |
+| Windows/CMD1020・Clarify | 11群manifest/原票/receipt、CMD1020 issuer ACK・execution・receiver、Clarify #4訂正commit/private ref inventory | Windows operator/issuer/receiver各custodian、Clarify repo/ref管理者 | 未取得。CMD1020は`BLOCKED`維持。 |
+| 既存job証跡 | 全履歴、receipt、設定監査、宛先側独立照合、7日安定記録 | 既存job registry/admin、delivery receiptと宛先確認のcustodian | 未取得。ジョブに変更・新規作成・再有効化なし。 |
+
+P297の完全3文書tupleは後続B16 P307・CORE P316で、P298の完全tupleはHQ P295・B16 P307・CORE P316でGit文書上確認。B1 P308は両方とも2/3文書で部分収載。Build P288のP275/P276/P277の過去節やB51代替P344を新規完全確認へ数えない。各部門文書の記載は業務原票・本部受領証跡ではない。
+
+STOP/HOLD50を維持。対外照会文は送信していない。顧客・案件の非公開値は転記していない。
+
+**やりのこしたことは？（巡回309）** 上表の原票と実担当者の取得、本部照合。特に正規tracker/ACL・assignment/claim・公式照合日field/latest audit、B51通常lane、訂正原典、Windows/CMD1020・Clarify #4、既存job receipt/監査/7日安定が残る。
