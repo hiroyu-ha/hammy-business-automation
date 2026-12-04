@@ -6700,3 +6700,31 @@ push前の再測定でさらにB1・B16・B51代替・COREが前進していた�
 
 
 巡回319作業中の再測定でB1がP323 `4710d243747255eeb26a0c18d0c52f9a9c521adc`（parent P322 `1cd93212602138d88d45b24a0a5ebb093150d3d9`、`codex/returns/businesses-1-15.md` blob `11322e4b24dda6513024f30c945983b18f5f618f`）へ前進したため、fetchして別cutoffとして再検索した。P314 commitとexecution blobのみの部分参照で、handoff/division blobなし。これも完全tupleではなく業務証跡ではない。
+
+
+## 巡回320 — 開始cutoff・後着cutoffの受入照合
+
+### 前回完了本文と開始時先端
+
+巡回319完了本文を実読し、報告SHA `d11a6563ecc8178913bc504e3aba568417440bec` が開始時の `git ls-remote origin refs/heads/codex/commercial-return` とfetch後HEADに一致することを確認した。親は `ae277589323b8cc81f59850eb7bffb678a97f929`。3返却文書のP319時点blobは execution `af3b2ce80147ed5dfe7d5c1dc0cae63edfbd1465`、handoff `1162b78f563bbe3c064d77748fb1ed647462d639`、division `608772df61569ce50d4b95becc6a91de4a472c19`。指定Git identity `LPアトリエハマ <lpatorieham@gmail.com>` を確認した。
+
+開始時cutoffで各公開Git refをfetchし、対象返却の本文・path・blobを照合した。P314対象tupleは commit `5b21f2cd0f61cf94d9d5f7ca509426d19b485beb` / parent P313 `b0748196b4f8a4deac6a346334756f8afc0ff0c0` / execution blob `5a4bc20f009e99624f5b8e91ad002cc1b611a083` / handoff blob `c212c4793549b24f8bd68c71503f48abe8b25ad7` / division blob `c93c18a0c7c045afa97f8e81d41fa340b8e65390`。
+
+| lane / 開始cutoff | ref commit / parent | 実読path — blob | P314 tuple照合 |
+|---|---|---|---|
+| HQ P307 | `b1e395a208ed860a4d4ed1f4d09270888cb2557b` / P306 `6b963d870aa8608438ffa8f047888f81277d1c18` | `codex/returns/hq.md` — `96ff423995432fa9a1b27e61e33f09ea06c628d9` | commit・parent・3文書blobを列挙し、実treeと一致。完全tuple。|
+| Build P300 | `5d855cd4266ec801d3977bd005a90d9cb7a2a4d8` / P299 `d0897b9db270b31046c257a26fb842424ad5393f` | patrol `codex/returns/build-out/patrol-300.md` — `fbb0191785f1e6b96848dec498f3a878f4c87b7f`; `FINAL-v2.md` — `220db4a56221fd2321cd793b5d65b120bc6b5005`; registry `codex/sessions/registry.md` — `521d9b2cceda0b0fb86d08af78fe5b1ce35a385a` | P300集約本文とFINAL-v2にはP314 tupleなし。Build P300 treeの累積registryに歴史的完全tupleあり。本文cutoffとregistry履歴を分離。|
+| B1 P323 | `4710d243747255eeb26a0c18d0c52f9a9c521adc` / P322 `1cd93212602138d88d45b24a0a5ebb093150d3d9` | `codex/returns/businesses-1-15.md` — `11322e4b24dda6513024f30c945983b18f5f618f` | P314 commitとexecution blobのみ。handoff/division blobなし。部分参照。|
+| B16 P320 | `b05a48eaf6d5b8354570a593bb326834254ad2de` / P319 `5b064194ec4c59ab13e276574f28631b7e23e3ff` | `codex/returns/businesses-16-50.md` — `d3577f9fb4255cacb8c07d6748d538a6eee78b4c` | P314 SHAはparent欄の言及のみ。3 blobなし。完全tupleではない。|
+| B51代替 P357 | `7a71cf88392b5f67752cc032470e676d67e6fb84` / parent `1682d8d0a8d93b12c77895211a4ba6527bc05145` | alt `codex/returns/businesses-51-100-alt.md` — `415693b3e880d6a26bda3dafe53bad2a0cced261`; 通常path `codex/returns/businesses-51-100.md` — `88e54edfef2845a68937cdfed037e07e70a2d5c9` | P314完全tupleなし。通常pathはalt更新と分離し、通常業務の裏付けにしない。|
+| CORE P331 | `c6ce95316ca41c0f62d67d8612eae62ff02d285c` / parent `36f328c62e1696bfb9674b47a5889874cb0c762a` | `codex/returns/core.md` — `45f869f929410fa9db00b6e534ffacf9c365fef7` | P314 SHA・3 blobなし。|
+
+### 作業中に検出した後着cutoff
+
+開始後の再fetchでB51代替とCOREが前進していたため、別cutoffとして実読した。B51代替P358 `75e20efc5aa7ee54b8021940b062564cccefb895` / parent P357 `7a71cf88392b5f67752cc032470e676d67e6fb84`、alt path blob `cb6c2a7cff5ea6198760ca616b3bfbd24917f33d`。通常path blob `88e54edfef2845a68937cdfed037e07e70a2d5c9` のまま。P358本文はP314 tupleを新たに確認できる記録を追加しておらず、通常laneの業務原票・担当・receipt/QAも示さない。CORE P332 `6263df46edd0237ed6d0eddc47706fcff0e6976a` / parent P331 `c6ce95316ca41c0f62d67d8612eae62ff02d285c`、`codex/returns/core.md` blob `c406c4e324d95a079beb8f3fc389510eff7bdcb3`。P332の受領内訳記録は実読したが、P314 tupleの新規収載はなく、Windows原票・receiptの独立証拠も追加されていない。両者とも開始cutoffへ遡及させない。
+
+### 未取得・未解決
+
+正規tracker/custodian/ACL、assignment/claim、公式照合日field、最新audit原票と本部照合は未取得。**公式最新照合日は未取得のまま。**P210 cutoff表不一致とClarify項目4は未解決。P210等の権威原典・訂正根拠、B51通常laneの現行業務原票・担当・receipt/QA、Windows原票11群・CMD1020証跡、既存jobの監査・receipt・宛先照合・7日安定記録も未取得。CMD1020 `BLOCKED`を維持。P314文書参照は業務実施・受領・QAの証拠として扱わない。照会文・対外送信なし。STOP・HOLD50維持、判定変更・PASS格上げなし。job/queue/runner・モデル・設定変更なし。
+
+**やりのこしたことは？（巡回320）** 正規tracker・custodian/ACL・assignment/claim・公式date field/latest audit原票の取得と本部照合（公式最新照合日は未取得）。P210 cutoff不一致およびClarify #4の権威原典・訂正記録。B51通常laneの現行業務原票・担当・receipt/QA。Windows原票11群・CMD1020証跡。既存jobの監査・receipt・宛先照合・7日安定記録。

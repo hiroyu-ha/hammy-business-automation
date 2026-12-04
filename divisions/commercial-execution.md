@@ -3229,3 +3229,14 @@ P316完了SHA `72c033c9d853e8e44c434320533aae4daeaa82b1` は開始時`ls-remote`
 
 
 追加後着B1 P323 `4710d243747255eeb26a0c18d0c52f9a9c521adc`（blob `11322e4b24dda6513024f30c945983b18f5f618f`）では、P314はexecutionのみの部分参照。
+
+
+## 巡回320 — 受入cutoffと継続未取得
+
+巡回319完了本文を実読し、報告SHA `d11a6563ecc8178913bc504e3aba568417440bec` が開始時ls-remoteおよびfetch後HEADと一致することを確認。parentは `ae277589323b8cc81f59850eb7bffb678a97f929`。P319時点blobはexecution `af3b2ce80147ed5dfe7d5c1dc0cae63edfbd1465`、handoff `1162b78f563bbe3c064d77748fb1ed647462d639`、本部門文書 `608772df61569ce50d4b95becc6a91de4a472c19`。
+
+公開Gitの開始cutoffではHQ P307にP314の完全tuple（commit・parent・execution/handoff/division blobs）を確認。Build P300集約本文およびFINAL-v2には同tupleがなく、Build P300 treeの累積registryに歴史記録あり。B1 P323はcommit/executionのみ、B16 P320はparent SHA言及のみ、B51代替P357・CORE P331は完全tupleなし。作業中の後着B51代替P358とCORE P332も別cutoffで実読し、P314の新規完全tupleは確認できなかった。詳細なref/path/blobは返却execution文書の巡回320節に記録。文書収載は業務受領・QAの証拠ではなく、B51代替は通常laneの証拠ではない。
+
+正規tracker・custodian/ACL・assignment/claim・公式date field/latest audit原票と本部照合は未取得。**公式最新照合日は未取得のまま。**P210 cutoff表不一致・Clarify項目4は未解決。B51通常lane、Windows原票11群・CMD1020、既存jobの監査・receipt・宛先照合・7日安定記録も未取得。CMD1020 `BLOCKED`。照会文・対外送信なし。STOP・HOLD50維持、判定変更・PASS格上げなし、job/queue/runner・モデル・設定変更なし。
+
+**やりのこしたことは？（巡回320）** tracker/custodian/ACL・assignment/claim・公式照合日field/latest audit原票の取得と本部照合。P210およびClarify #4の権威原典・訂正記録。B51通常laneの業務原票・担当・receipt/QA。Windows原票11群・CMD1020証跡。既存jobの監査・receipt・宛先照合・7日安定記録。

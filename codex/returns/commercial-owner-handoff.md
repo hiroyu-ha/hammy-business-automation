@@ -3985,3 +3985,20 @@ tracker/custodian/ACL、assignment/claim、公式照合日field/latest audit原�
 
 
 追加後着B1 P323 `4710d243747255eeb26a0c18d0c52f9a9c521adc`（parent P322 `1cd93212602138d88d45b24a0a5ebb093150d3d9`、blob `11322e4b24dda6513024f30c945983b18f5f618f`）も実読。P314 commitとexecutionのみの部分参照で、完全tupleなし。
+
+
+## 巡回320 — 担当・tracker原票の状態
+
+巡回319完了本文を実読。報告SHA `d11a6563ecc8178913bc504e3aba568417440bec` は開始時ls-remoteおよびfetch後の自部門先端と一致し、parentは `ae277589323b8cc81f59850eb7bffb678a97f929`。P319の3文書blobは execution `af3b2ce80147ed5dfe7d5c1dc0cae63edfbd1465`、本handoff `1162b78f563bbe3c064d77748fb1ed647462d639`、division `608772df61569ce50d4b95becc6a91de4a472c19`。指定Git identityを確認した。
+
+| 必要な原票 | 担当者の役割 | 現状・本部照合点 |
+|---|---|---|
+| 正規tracker locator・正本宣言・custodian・ACL | tracker custodian／ACL管理者 | 未取得。正規所在・権限・正本性を本部照合できていない。|
+| 実担当assignment/claim | HQ owner-ledger／商業assignment管理者 | 未取得。担当・対象・適用期間の原票なし。|
+| 公式照合日field・最新audit event | tracker/audit custodian | 未取得。field定義と対象ref/eventの原票なし。公式最新照合日は未取得。|
+| P210・Clarify #4の権威原典と訂正履歴 | 元記録owner／cutoff-audit custodian／Clarify ref管理者 | 未取得・未解決。訂正要否を確定できない。|
+| B51通常lane・Windows/CMD1020・job証跡 | canonical B51 custodian、Windows issuer/receiver、job registry/delivery custodian | 業務原票・receipt/QA・監査証跡未取得。CMD1020 `BLOCKED`。|
+
+巡回320 cutoff受入の詳細（HQ P307、Build P300、B1 P323、B16 P320、B51代替P357、CORE P331、および後着B51 P358/CORE P332のpath/blobとP314 tupleの範囲）は `commercial-execution.md` の巡回320節に記録した。Build累積registryの過去tupleはBuild P300本文cutoffの確認と混同しない。B51代替laneは通常laneを裏づけない。照会文は送信していない。STOP・HOLD50維持、対外送信・判定変更なし。
+
+**やりのこしたことは？（巡回320）** 上表の原票取得と本部照合。公式最新照合日は未取得。P210/Clarify #4、B51通常lane、Windows原票11群/CMD1020、既存job監査・receipt・宛先・7日安定証跡は未解決。
