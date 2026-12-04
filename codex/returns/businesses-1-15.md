@@ -12175,3 +12175,7 @@ P210 cutoff表不一致とClarify項目4は未解決。B04/B06の現owner・clai
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル・設定・job・queue・runnerは変更していない。
 
 **やりのこしたことは？（巡回372）** P210 cutoff不一致、Clarify #4、B04/B06原票、item08一次原典、Clarify #4/#5/#6証跡、P210/P283/P305等の訂正原典、Windows/CMD1020、B51通常lane、P291 CORE収載、P316元画面・時刻差の確認が残る。P371は後着Build P354とB16返却で完全tupleを確認したが、HQ/CommercialはSHA-onlyの開始snapshot、B51代替/COREは記載なし。独立業務原票・receipt/QAは未取得。
+
+### push後に取得したB16 cutoff
+
+P372をpushした後の再測定でB16先端が `3fd1282ea8cf8d2f7b5861e361a274a7b29fe37d` へ進んでいたため、別cutoffとしてfetch・実読した。commit parent `3d10e4a12e149ba7aa73ef6b088b33df110ff7c3`、Git時刻 `2026-12-05T02:51:40+09:00`、subject `Verify patrol 371 report and later cutoffs`、`codex/returns/businesses-16-50.md` blob `c02b3246c1fcd0df1d89d8ae27d3376abf0cbf5c`。本文は開始時ref snapshotに自部門P371 SHAを掲げるが、この後着commitの差分ではP371のparent/path/blobを新たに検証していない。累積本文にあるB1 P371完全tuple行は、上表のとおりGit実体と一致する。新cutoffを開始時のB16先端に遡及させず、独立業務原票・receipt/QAの証明にも数えない。
