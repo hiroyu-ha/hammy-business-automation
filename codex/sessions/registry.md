@@ -3826,3 +3826,7 @@ HQ/BuildのP329記述差とB16 P324/P325番号差は原典未取得で未解消�
 ## 巡回310
 
 巡回309報告SHA `71b19c2e5e1fbf29cebfb513e48318916302e973` は開始時build-out先端と一致。開始時にHQ P315、B1 P332、B16 P328、B51代替P368、商業P326、CORE P340を実測・fetch・実読。作業中のref前進なし。B1 P330 SHA不一致、P210 cutoff、Clarify #4、その他既知参照差は未解決。詳細・parent/blob識別子・やりのこしは `../returns/build-out/patrol-310.md`。
+
+## 巡回311
+
+巡回310報告SHA `3fa967dbab5806890f4d1daa8c62d0955f18da83` は開始時build-out先端と一致。開始時にHQ P316、B1 P333、B16 P329、B51代替P369、商業P327、CORE P341を実測・fetch・実読。fetch後着B51代替P370を別cutoffとして記録。P210 cutoff、Clarify #4、既知参照差は未解決。詳細・parent/blob識別子・やりのこしは `../returns/build-out/patrol-311.md`。

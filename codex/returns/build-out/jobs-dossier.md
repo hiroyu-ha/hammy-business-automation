@@ -2150,3 +2150,7 @@ HQ・各部門の公開Git文書cutoffを実読したが、既存7 jobの全履�
 ## 巡回310
 
 HQ/部門の公開Git文書をcutoff別に実読。既存7 jobの履歴・配信receipt・設定監査・宛先側独立重複照合を示す一次運用証跡は新たに確認できず、7日連続安定記録も未取得。日数加算なし。job/queue/runner不操作。CMD1020 `BLOCKED`。詳細 `patrol-310.md`。
+
+## 巡回311
+
+HQ・各部門の公開Git cutoffとfetch後着B51代替P370を実読。既存7 jobの履歴・配信receipt・設定監査・宛先側独立重複照合の一次運用証跡は未確認、7日連続安定記録も未取得。日数加算なし。job/queue/runner不操作。CMD1020 `BLOCKED`。詳細 `patrol-311.md`。
