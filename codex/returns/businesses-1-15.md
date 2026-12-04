@@ -12179,3 +12179,23 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 ### push後に取得したB16 cutoff
 
 P372をpushした後の再測定でB16先端が `3fd1282ea8cf8d2f7b5861e361a274a7b29fe37d` へ進んでいたため、別cutoffとしてfetch・実読した。commit parent `3d10e4a12e149ba7aa73ef6b088b33df110ff7c3`、Git時刻 `2026-12-05T02:51:40+09:00`、subject `Verify patrol 371 report and later cutoffs`、`codex/returns/businesses-16-50.md` blob `c02b3246c1fcd0df1d89d8ae27d3376abf0cbf5c`。本文は開始時ref snapshotに自部門P371 SHAを掲げるが、この後着commitの差分ではP371のparent/path/blobを新たに検証していない。累積本文にあるB1 P371完全tuple行は、上表のとおりGit実体と一致する。新cutoffを開始時のB16先端に遡及させず、独立業務原票・receipt/QAの証明にも数えない。
+
+### さらに後着したB51・CORE cutoff
+
+再測定でB51代替とCOREも前進していたため、別cutoffとしてfetch・実読した。どちらもP372 commit時刻より後のGit時刻である。P372 SHAの直接記載は両文書で確認できなかった。
+
+| レーン / 後着cutoff | commit / parent / Git時刻(JST) | 実読path — blob | P372の確認 |
+|---|---|---|---|
+| B51 P418（代替系列のP417検証追記） `5b8d6858927ba3971ee37e384a72e97427f9cd88` | P417 `8eee01a4ef2e630182faaf01ff70b0472efc437e` / 02:58:48 | `codex/returns/businesses-51-100.md` — `735929a7940ab82c2be8e877e6d93fd2989ae90a` | P417完了記録の検証追記でありP372 SHAなし。pathが通常名でも通常laneの独立ref・業務原票・owner/claim証拠とは扱わない。 |
+| CORE P385 `2a0d0faf42d4dee607b84ad18285d4f9bdc49a5d` | P384 `fe188696be123cdbc9b82073c1ab392319f782d5` / 02:59:07 | `codex/returns/core.md` — `14b9b1fc25ff87b541d83bcae1cfb9d9afc141ee` | P384完了本文の検証追記。P372 SHAなし。P291のCORE後着収載も今回の差分では確認できない。 |
+
+B51 P418の変更ファイルは通常名pathへの8行のP417検証追記で、代替P417のpath/blob自体は変わっていない。通常laneの業務返却・一次原票・現owner/claimが得られたことを意味しない。CORE P385の新規差分にもP372の参照はない。これらは後着文書の確認であり、開始cutoffへ遡及していない。
+
+その後の再 `git ls-remote` でHQ・Commercialも前進していたため、さらに別cutoffとして実読した。
+
+| レーン / 後着cutoff | commit / parent / Git時刻(JST) | 実読path — blob | P372の確認 |
+|---|---|---|---|
+| HQ P362 `ffe00ece6ec4d5018138ae8e749170f66b9a0656` | P361 `7382bd2e99fb449e2e45375067dfbf56d7f15c5d` / 02:59:32 | `codex/returns/hq.md` — `37756c4ce2597e72b2eaf22c5182d176cb6d7044` | P362差分はHQ P361完了照合。累積文書にあるB1 `6b0ddd9…` はP361開始時のSHA-only snapshotで、P372の検証ではない。 |
+| Commercial P364 `38ff0d57338a1de5a97599349e15ce581b6e6720` | P363 `74fa66707ccf6864e7b82586b49d39055faeffbb` / 02:59:29 | execution `codex/returns/commercial-execution.md` — `d722ceb22a0b76f52e823f40654050c3659b01c2`; handoff — `3a18e7cb98807b0a1b6d23aee22bcbfa61b12370`; division — `0c0c7fde8b82e81051bfa10f9a7ed4912cab4293` | P364差分はCommercial P363完了照合。累積文書のB1 `6b0ddd9…` は過去ref snapshotの値で、P372の検証ではない。 |
+
+両方の新規差分にP372の完全tupleはなく、P372 SHAの新規記載もない。後着文書の累積本文に残る過去snapshotを後着検証として読み替えない。
