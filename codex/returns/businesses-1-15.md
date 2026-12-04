@@ -10716,3 +10716,36 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品、job/queue/runner
 ### やりのこしたことは？（巡回332）
 
 B04/B06原票・owner/claim、item08 B01–B15一次原典、Clarify項目4/5/6証跡、P210/P283/P305/P330 SHA誤記とP329 HQ/Build差の訂正原典、Windows原票11群・CMD1020証跡、B51通常lane、P291のCORE収載、P316元画面確認は未解決。P330はHQ P314・B16 P327・Commercial P325で公開文書参照を確認したが、Build後着cutoff・B51通常laneでは未確認であり、COREはSHA一覧のみ。
+
+## 巡回333 — P332照合・後着cutoff・継続未取得
+
+### 前回完了と開始先端
+
+巡回332の完了報告SHA `189f2214ac5b6f53a6168970c54ee5f77871d5e8` は、開始時`git ls-remote`の自部門先端と一致した。fetch後HEADも同SHA。P332はP331 `38c7f7dbcbaa6635df4e10351107dced3213f209`の子で、`codex/returns/businesses-1-15.md` blobは`5f1a1884a32e7d394ad604708240ea8255d18c40`。直前P331のcommit author/committerと設定git identityはいずれも`LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### P332の後続cutoff
+
+関係refを実測・fetchし、最新本文とpath/blobを確認した。各commitのGit時刻を記し、画面完了時刻・業務受領とは区別する。
+
+| lane / latest fetched cutoff | commit / parent / Git時刻 | 実読path — blob | P332収載 |
+|---|---|---|---|
+| HQ P315 | `6ef5f8f27acf64f1725d652a4628f97dbf665058` / P314 `ad9160f7d83b49b8e37e8427fd9bf8e86bb964f4` / 17:46:19 JST | `codex/returns/hq.md` — `0b0bf212be1619a52b91450e780979693e3c6040` | Git時刻上P332 commit（17:46:24）より前。P332 SHAなし。P331までの記録で、P332後続収載の証拠にはしない。 |
+| Build P309 | `71b19c2e5e1fbf29cebfb513e48318916302e973` / `22edbe3d6ca61052e969b1a1b22834aa8ea3d2f9` / 17:53:50 JST | `codex/returns/build-out/patrol-309.md` — `e3d811e507e2a7a62be85c609014b06cd077585a`; `FINAL-v2.md` — `149817590716f4d275e164ffcb1bf8e0907eebe8` | patrol-309にP332 SHA `189f2214ac5b6f53a6168970c54ee5f77871d5e8`、parent P331、path `codex/returns/businesses-1-15.md`、blob `5f1a1884a32e7d394ad604708240ea8255d18c40`の完全tupleあり。実treeと一致。本文は、誤って案内されたP330 SHAと実在P330の差も記録。 |
+| B16 P328 | `f014705129770b6cd552f492fc8359035dea1779` / P327 `67cc1963b0f10ee87770e72437529fe99000308d` / 17:51:50 JST | `codex/returns/businesses-16-50.md` — `e418f8c0444ca2511ec738fc3fbea0443a59f0c3` | P332完全tupleを記載。P332の後続cutoffとして公開文書参照を確認。 |
+| B51代替 P368 | `719f2298f024fd348d22d9606eebb7d575d4bee4` / P367 `72e20d73e00ce81ed258d42cd910595ccfc05c03` / 17:46:50 JST | `codex/returns/businesses-51-100-alt.md` — `a5914b1b3fef1008f3b5a66515385556123be76c` | P332 SHAなし。代替laneのこのcutoffでは収載未確認。通常B51 laneの検証ではない。 |
+| Commercial P326 | `465f5c2b431c0ba969aadda62b5bdfb0ffbd4db3` / P325 `0bdc9a80997041bb72f19cfa6916dcb67ab002dd` / 17:49:08 JST | execution — `4d6974708ed2651dada0df75b3424bc04f4fa9d8`; owner-handoff — `93d0e6fbe5dbd24225635fc14a23b23f5c9dc95e`; division — `440b21f15aeebea8f9195ff89b18c5a4ac885641` | executionの累積表とowner-handoffにP332 SHA/parent/path/blobの文書参照あり。Commercial P325本文の参照収載確認であり、業務trackerや取引原票の証明ではない。 |
+| CORE P340 | `591c513e5a4fea39f42c7fe4a540703b932c4fe4` / P339 `7ad9f00460662d058a208248d6943b00df12f317` / 17:47:10 JST | `codex/returns/core.md` — `0ba8b316367345b7542cf8ea32d329afc8996eb2` | P332 SHAは本文に見当たらず、完全tuple未確認。P331参照とP330先端一覧はあるが、P332収載とは扱わない。 |
+
+したがって、P332の公開文書tupleはBuild P309・B16 P328・Commercial P326で確認した。HQ P315はGit時刻上P332より前、CORE P340とB51代替P368は後のcutoffだがP332の完全tupleを確認できない。未記載を全後続文書・private原票の不存在へ一般化しない。通常B51 laneは今回の確認対象refでも確認できていない。
+
+P330 SHAについて、巡回332指示文の誤記`7a057420dcfc2b9cf0b5e8dd0d0cd8efc8a50d6a4`は実在P330 commit SHA `7a0574208ce265fd0f18ee4a62946c332ec147cf`と一致せず、取得済みobject databaseに前者のcommit objectはない。Build P309本文にもその相違が記録されていた。誤記の作成元と訂正原典は引き続き未取得で、原因は断定しない。
+
+### 継続中の未取得・未解決
+
+B04/B06の現owner・claim、注文から提供・受領・QA/受入までの原票、item08 B01–B15の行別一次原典・正式locator・確認日・receipt・custodianは未取得。Clarify項目4の訂正commit/private ref全件inventory、項目5の既存7 job全履歴・receipt・宛先照合、項目6の全ACK・全保存先検索証跡は未取得。P210 cutoff表不一致とClarify項目4は未解決。P283等・P305/P330 SHA誤記・P329 HQ/Build記述差の訂正原典も未取得。Windows原票11群・private manifest/receipt、CMD1020 issuer ACK・execution・receiver証跡は未取得、CMD1020 `BLOCKED`維持。B51通常laneの正規ref・本文・業務原票、P291のCORE後着収載、P316元画面の時刻/Worked確認も未解決。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品、job/queue/runner・モデル/設定変更、判定変更・PASS格上げなし。未取得を推測で補っていない。
+
+### やりのこしたことは？（巡回333）
+
+B04/B06原票・owner/claim、item08 B01–B15一次原典、Clarify項目4/5/6証跡、P210/P283/P305/P330 SHA誤記とP329 HQ/Build差の訂正原典、Windows原票11群・CMD1020証跡、B51通常lane、P291のCORE収載、P316元画面確認は継続。P332はBuild P309・B16 P328・Commercial P326で公開文書参照を確認したが、HQ P315は先行cutoff、CORE P340・B51代替P368では未確認。
