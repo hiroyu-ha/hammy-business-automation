@@ -11387,3 +11387,51 @@ Build P330については、HQ P339表の6文書blobがP330実treeでなく親P3
 P210 cutoff表不一致とClarify項目4は未解決のまま。P266/P267の権威時点記録、既知参照差の作成元訂正証跡、各部門の現owner/claim・業務原票・receipt/QA、事業51–100通常laneのref・本文・業務証跡、商業trackerの正規所在・custodian・公式照合日原票、Windows原票11群・CMD1020の根拠・issuer ACK・実行/受領証跡、既存7 jobの履歴・receipt・監査・宛先側独立重複照合・7日安定記録は未取得または未確認。原票の所在・持ち主を推測で補っていない。STOP・HOLD50を維持し、対外送信、判定変更、PASS格上げ、job/queue/runner/model/settingsの変更は行っていない。
 
 **やりのこしたことは？（巡回341）** P210 cutoff訂正原典、Clarify項目4の訂正commitとprivate ref全件一覧、P266/P267の権威時点記録、P393/P392番号差・P345/P391 blob差を含む参照差の作成元訂正証跡、B16 P350/P351記載矛盾の権威解消記録、部門別owner/claim・業務原票・receipt/QA、B51通常lane、商業trackerの正規所在・custodian・公式照合日原票、Windows原票11群とCMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立重複照合・7日安定記録は、引き続き取得・照合が必要。
+
+## 巡回342検証
+
+### 巡回341完了本文と開始先端
+
+巡回341報告SHA `21ecfb65eb7347247135018446afc27aa0954f0b` は、巡回342開始時に `git ls-remote` で再実測した `codex/hq-return` 先端と一致した。開始SHAは同じく `21ecfb65eb7347247135018446afc27aa0954f0b`。そのcommitはP340 `bccfc492165a69729f6d72ccaabad6acf222eab7` の子で、`codex/returns/hq.md` blobは `971ab8a326ca59bd2e42b4bdce8ef596f67cc372`。開始HEADのauthor/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。同identityを設定した。
+
+開始時に各関係refを `git ls-remote` で実測し、その先端からfetchした。commit parent・実読path/blobと返却本文を照合した。公開文書の記載は、業務原票・現在のowner/claim・receipt/QAの独立証拠とは区別する。
+
+### 開始cutoff
+
+| レーン / cutoff | commit / parent | 実読path — blob | 照合範囲 |
+|---|---|---|---|
+| HQ P341 | `21ecfb65eb7347247135018446afc27aa0954f0b` / P340 `bccfc492165a69729f6d72ccaabad6acf222eab7` | `codex/returns/hq.md` — `971ab8a326ca59bd2e42b4bdce8ef596f67cc372` | 前回報告・開始時ref・parent/path/blobを照合。 |
+| 構築 P332 | `ccfcc0dde2d55ac06c8e8065dbaad9dd9a1545d6` / P331 `f74dbb8937fa29480dd76c4b108358efd359164a` | `codex/returns/build-out/patrol-332.md` — `90e4849f398c4137694b8be60a346c63dccb983a`; `acceptance/checklist-20.md` — `1f679a069d214dc0c319244f3a91d356422e27e2`; `codex/returns/build-out/FINAL-v2.md` — `8e1af9b3b3b4b7e4c3e37ade55f3800ae1adf373`; `codex/returns/build-out/checklist-proposal.md` — `8b27233271ee11e837bca0b14051203eec20f0df`; `codex/returns/build-out/jobs-dossier.md` — `e32e8876dfcc319192d7ab11f4f26a6f73e7869a`; `codex/sessions/registry.md` — `b500c8b31f8272c758a66d20be7a091d15f3ff95`; `operations/stability-ledger.md` — `f9eca9cffb60281b78ad8f2d2cf80828ca1c4e87` | P332集約本文と同commitで変更された6文書の実blobを照合。P210・Clarify #4等の未解決/未取得状態を維持。 |
+| 事業1–15 P353 | `d110659f425a22ab5f700042e127553c1d78c712` / P352 `6b6dcf2d1bcef196a85a32a594c4fb74ce848820` | `codex/returns/businesses-1-15.md` — `f6dccf6243a7ec9ebe870f774ad56b7ca3317b2f` | 本文・parent・path/blobを照合。独立取引原票・QAは未取得。 |
+| 事業16–50 P351 | `ff1355fb4193e28fd70ea56c2f506f4233672c87` / P350 `a215ca77cc3733327a6ffc261fdd470ebf91d896` | `codex/returns/businesses-16-50.md` — `7a8e4df55726d0b3a7ea32b57efb8e56df0f09cf` | commit subjectはP351 cutoff reconciliationだが、変更本文はP350と自称する既存照合節を改訂。下記番号差を未解消として記載。 |
+| 事業51–100代替 P398相当 | `acdc1032ac0acd82acdbb1c2e374436b19778449` / P397 `0e17d758a8fc0aa7f217adbd7f222ec8803f0d75` | 代替 `codex/returns/businesses-51-100-alt.md` — `299cbcdb2ac91c6ee7f7e1b3337fb4a9aa76263d`; 通常path `codex/returns/businesses-51-100.md` — `88e54edfef2845a68937cdfed037e07e70a2d5c9` | 代替本文を実読。通常laneの先端・本文・業務証跡は確認できず、代替と混同しない。 |
+| 商業 P347 | `ea492f5cc2660b36ab409c9bbf96d4e11af7cb01` / P346 `f55080509edc4bd6836a6f80350febeec6449a95` | `codex/returns/commercial-execution.md` — `357e8da29ffdc4fee8430aa1f65c9a6aef188864`; `codex/returns/commercial-owner-handoff.md` — `b533d64891a35260a8d6c84cc96fb8d38fe84b68`; `divisions/commercial-execution.md` — `a8a096477ee408286d14b24152042f2f8c936b8e` | 本文・3文書のparent/path/blobを照合。商業trackerの正規所在・custodian・公式照合日を示す一次原票は未取得。 |
+| CORE P365 | `b827aff4aab09502441d56b2602e1fd81be40564` / P364 `674cc2619fe00a0a2de472173b6a0a3c169c0f2e` | `codex/returns/core.md` — `e0616a660de57c5e494cde80cc4ef7de0d7636d2` | 本文・parent・path/blobを照合。Windows/CMD1020の独立原票・receiptは未取得。 |
+| Clarify ref | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / parent `ccc8589c4e5fc772719e2d57dea8f46864193343` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | 公開ref・本文・parent/blobを再確認。項目4訂正commitとprivate ref全件一覧は未取得。 |
+
+### 事業16–50のP351/P350番号差
+
+開始先端のcommit `ff1355fb4193e28fd70ea56c2f506f4233672c87` のsubjectは「Record patrol 351 cutoff reconciliation」で、parentはP350 `a215ca77cc3733327a6ffc261fdd470ebf91d896`。一方、変更対象本文 `codex/returns/businesses-16-50.md` は既存の巡回350自己点検節をP350 tuple（SHA `a215ca77cc3733327a6ffc261fdd470ebf91d896`、parent P349 `f330e23e3b95f3aaa449abafbfe22d59a2bd0d52`、blob `d885160205d8292b1bc57da48d3755fb9d0ced4f`）へ改訂している。P350本文にはP351 tupleの記載と「P351はcutoff後／SHAなし」とする説明が併存している。したがって、GitのP351 commitの存在は確認できるが、指示上のP351と本文がP350を自称する番号差、およびP350内のcutoff説明矛盾は解消済みとは判定できない。P351の別個の完了本文・番号訂正の権威原典は確認できていない。
+
+### 後着cutoffと再測定
+
+開始cutoffの読了後に再測定した際はいったん不変だった。その後に観測した前進は、B51代替P399、B1 P354、Build P333、Commercial P348、B16 P352、CORE P366であり、それぞれ開始cutoffから分離してfetch・実読した。開始時点ですでに到着していたB51代替P398・商業P347・CORE P365は作業中の後着として扱わない。
+
+| レーン / 後着cutoff | commit / parent | 実読path — blob | 確認範囲 |
+|---|---|---|---|
+| 事業51–100代替 P399相当 | `dff41f939e23da80e3ca354be726106ecbf8f3bd` / P398 `acdc1032ac0acd82acdbb1c2e374436b19778449` | 代替 `codex/returns/businesses-51-100-alt.md` — `235e6661bb1ce5b31a73ba990eea6e937c4612f7`; 通常path — `88e54edfef2845a68937cdfed037e07e70a2d5c9` | 後着最小要旨を実読し、親・blobを照合。通常laneのref・本文・業務証跡ではない。 |
+| 事業1–15 P354 | `25ea5925cbe9a01bcb8edd30a3b5a8eaa612018f` / P353 `d110659f425a22ab5f700042e127553c1d78c712` | `codex/returns/businesses-1-15.md` — `4fc81b3f1b330fe206ba1066b3f51890859cf1f5` | 後着本文・parent/blobを照合。P353等の公開cutoff相互参照で、独立業務原票・QAではない。 |
+| Build P333 | `c8b8a93e0be08e4148d7ab118c42afdebc672cc6` / P332 `ccfcc0dde2d55ac06c8e8065dbaad9dd9a1545d6` | `codex/returns/build-out/patrol-333.md` — `25f26d23aea56dc502659e1f54394310cc2865cf`; `acceptance/checklist-20.md` — `d1fe4411bb5427ecd047576aab357ef255ea68a0`; `codex/returns/build-out/FINAL-v2.md` — `dd877e24ec94eed76bdd32c909e537d19a0b35df`; `codex/returns/build-out/checklist-proposal.md` — `c4b7a21d6483dbf5234bb95f50d8925157ec73f0`; `codex/returns/build-out/jobs-dossier.md` — `817ff21faa0181d3f4d5f3a1f78e4dfecf919742`; `codex/sessions/registry.md` — `0a985dc0822da93a9a0f1e8a19c080342ad7ec8b`; `operations/stability-ledger.md` — `faf10381fccd2c653baf0c4d34d92df72e33d224` | 後着集約と同commitで変更された6文書のpath/blobを照合。公開記録と独立運用証跡を区別。 |
+| Commercial P348 | `1df546287309de76c638051e9a466f1d2d0f16b7` / P347 `ea492f5cc2660b36ab409c9bbf96d4e11af7cb01` | `codex/returns/commercial-execution.md` — `f264dbe5f0addb155ebd5fc4f87107f93a84c8f2`; `codex/returns/commercial-owner-handoff.md` — `7c726d66abe646eead7d42d31f2e92b994bc300d`; `divisions/commercial-execution.md` — `77cdda075a09c3f4668ce10555318378ff49e49e` | 後着本文・parent・3文書のpath/blobを照合。tracker一次原票は未取得。 |
+| 事業16–50 P352 | `a34de90f603377a9777e81f57b16967c182aee95` / P351 `ff1355fb4193e28fd70ea56c2f506f4233672c87` / 23:03:54 JST | `codex/returns/businesses-16-50.md` — `6f9a34d3058acc90e95b1db1d49f53350b3a6e41` | 後着本文を実読し、commit parentとpath/blobを照合。番号差（指示P351／本文自称P350）に触れているが、別の権威訂正原典は確認できない。 |
+| CORE P366 | `526f19c58227375205e9f44831709657070fb2c3` / P365 `b827aff4aab09502441d56b2602e1fd81be40564` / 23:03:49 JST | `codex/returns/core.md` — `03303ae1c6b72140793d60c5488e53a8a12441e5` | 59行の後着本文を実読。P365時点のcutoff・証拠ギャップの追記を確認。Windows原票・CMD1020の一次証跡添付は確認できない。 |
+
+### 未取得・未解決事項
+
+P210 cutoff表不一致とClarify項目4は未解決のまま。P266/P267の権威時点記録、既知のparent/blob/番号参照差の作成元訂正証跡、各部門の現owner/claim・業務原票・receipt/QA、B51通常laneのref・本文・業務証跡、商業trackerの正規所在・custodian・公式照合日原票、Windows原票11群とCMD1020の根拠・issuer ACK・実行/受領証跡、既存7 jobの履歴・receipt・監査・宛先側独立重複照合・7日安定記録は未取得または未確認。未取得の所在・持ち主は推測で補っていない。
+
+STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。job、queue、runner、モデル、設定は変更していない。未着・未取得を完了扱いしていない。
+
+**やりのこしたことは？（巡回342）** P210 cutoff訂正原典、Clarify項目4の訂正commitとprivate ref全件一覧、P266/P267の権威時点記録、既知のparent/blob/番号差の作成元訂正証跡とB16 P351/P350番号差の権威解消、部門別owner/claim・業務原票・receipt/QA、B51通常laneの正規ref・本文・業務証跡、商業tracker正本・custodian・公式照合日の一次原票、Windows原票11群・CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側重複照合・7日安定記録の取得と照合が残る。
+
+後着のB16 P352はP351/P350の番号差と権威訂正原典未取得を明記するが、差の解消証拠ではない。CORE P366はP365時点のcutoffと証拠ギャップを記録する公開文書であり、Windows原票11群・CMD1020の一次証跡やreceiptを新たに提供したものではない。これらの後着を開始cutoffに混ぜず、未取得項目とSTOP・HOLD50の状態はそのまま維持する。
