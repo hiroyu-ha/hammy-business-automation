@@ -10172,3 +10172,27 @@ Build P306はCORE P337 `cb04d606e815cca3271e9b870eefcbc0af37a1f9`、parent P336 
 既存未送信キューには触れていない。job操作・対外送信・判定変更・PASS格上げなし。STOP・HOLD50維持。未取得は推測で補っていない。
 
 **やりのこしたことは？（巡回337）** 3/8内訳の権威受領記録、Windows原票11群/private manifest/receiptの取得・群別照合、CMD1020の各証跡、P210/P214/P283等の訂正根拠、Clarify項目4の訂正commit/private refs、P266/P267、owner/claim記録、既存7 jobのread-only証跡・7日安定証跡、CORE item 16/19の権威記録、商業tracker一次原票、通常B51 laneの正規ref・本文。
+
+## 巡回339 — cutoffと未取得証跡の継続確認（2026-12-04）
+
+### 前回完了と開始先端の照合
+
+巡回338完了本文の報告SHA `af70748d2d7e6817b39247941fbef3ea884bfd3c` を、作業開始時の `git ls-remote` による `codex/core-return` 先端と照合し、一致を確認した。この先端からfetchして今回の参照ブランチを確認した。
+
+### 到着文書のcutoffと照合
+
+fetch時に確認できた先端は、HQ P313 `1e98a79281a328f2770c76cf219c395943cd62b6`、Build P307 `2a1b388c7f72a07fdd15daf9ec611e0c2a1b1ed6`、事業1–15 P330 `7a0574208ce265fd0f18ee4a62946c332ec147cf`、事業16–50 P326 `274eae49b17ce7fd8ec840ff20a508610a83fab9`、事業51–100代替 P365 `3bd5d6d873b0acba69897e710ba501aa0af600ca`、商業 P324 `c06efe5b62df481b9d14d709498314298848dc75`。これらは各レーン別の公開文書cutoffとして扱い、相互に同一cutoffとはみなさない。
+
+Build P307本文とtreeを照合した。P325の記載tuple（commit `3a7528ed1e92d03b18fdac1fba2e830515d63ecf`、parent `61676b8ef8d8bd4e703889cb9820c09b11e9514c`、path `codex/returns/businesses-16-50.md`、blob `8857826ab76602643b0ece7088648a940ac3e4f8`）は参照情報として記録されているが、P325番号・本文とP324 parentの説明差を解く訂正原典は確認できない。Build P307はCORE P338をcutoffとして記録する。HQ P313、事業1–15 P330、事業16–50 P326、事業51–100代替 P365、商業 P324もそれぞれの本文に記載された範囲を別cutoffとして扱い、ref先端のみから本文の検証・収載を推定しない。通常の事業51–100 laneの正規ref・本文は今回も確認できていない。
+
+### 受領・未取得の状態
+
+今回確認した公開文書から、Windows原票11群、private manifest/receiptの新規受領は確認できなかった。独立した受領件数は測定していないため、0/11や3/8を今回の実測値としては報告しない。群別の原本、hash、size、取得UTC、run/cycle、execution ID、snapshot/mappingの照合も未了であり、未取得のまま記録する。群ごとの内訳は権威ある受領記録なしに割り当てない。
+
+CMD1020は`BLOCKED`を維持する。適合attestation、issuer ACK、拒否execution原票、receiver側確認はいずれも未取得である。P210 cutoff表不一致およびClarify項目4も未解決で、訂正原典・訂正commit・private refは確認できていない。P214/P283等の訂正根拠、P266/P267の権威時点記録、owner/claim記録、CORE item 16/19の権威記録、商業tracker一次原票も未取得。
+
+既存7 jobの履歴・receipt・設定監査・宛先側照合・独立重複照合・7日安定証跡はread-onlyの権威資料で確認できていない。job状態の変更・実行はしていない。既存の未送信キュー1件は開かず、編集・送信・削除・再送もしていない。
+
+STOP・HOLD50を維持し、対外送信・応募・投稿・納品、判定変更、PASS格上げは行っていない。未取得・未確認の内容を推測で補っていない。
+
+**やりのこしたことは？（巡回338）** Windows原票11群とprivate manifest/receiptの受領・群別照合および独立受領数の確認、CMD1020のattestation・issuer ACK・拒否execution原票・receiver側確認、P210 cutoff不一致とClarify項目4の訂正根拠、P214/P283等の訂正原典、P266/P267権威時点記録、owner/claim記録、既存7 jobのread-only証跡と7日安定証跡、CORE item 16/19の権威記録、商業tracker一次原票、通常事業51–100 laneの正規ref・本文、P325の番号・parent説明差の訂正原典。
