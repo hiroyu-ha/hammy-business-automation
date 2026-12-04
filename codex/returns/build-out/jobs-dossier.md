@@ -2088,3 +2088,13 @@ HQ P303、B1 P317、B16 P314、B51代替P352、Commercial P315、CORE P325本文
 HQ P307・B1 P323・B16 P320・B51代替P357・商業P319・CORE P331の本文を確認したが、既存7 jobの履歴・配信receipt・設定監査・宛先側独立重複照合の運用原票は追加確認できず、7日安定記録も未取得。CMD1020 `BLOCKED`維持。job/queue/runner変更なし。詳細 `patrol-301.md`。
 
 B51代替P358・CORE P332の後着本文も確認したが、Windows群別manifest/receipt、CMD1020 issuer/execution/receiver証跡、既存7 jobのreceipt・監査・独立照合・7日安定記録を示す新規一次資料なし。CMD1020 `BLOCKED`維持。詳細 `patrol-301.md`。
+
+## 巡回302
+
+最新HQ/部門本文を読了したが、Windows原票11群・CMD1020のissuer/execution/receiver証跡、既存7 jobの履歴・receipt・監査・独立重複照合・7日安定記録を裏づける新規一次原票なし。CMD1020 `BLOCKED`維持。job/queue/runner変更なし。詳細 `patrol-302.md`。
+
+後着CORE P333でもWindows原票11群・CMD1020 issuer/execution/receiver証跡と7 jobの独立運用証跡は追加確認できず。CMD1020 `BLOCKED`維持。詳細 `patrol-302.md`。
+
+後着商業P321の3文書にも7 jobの新しいrun/receipt/audit/独立重複照合・7日安定記録はなし。job等の変更なし。詳細 `patrol-302.md`。
+
+後着B1 P325の文書参照でも既存7 jobの運用原票・receipt・監査・独立重複照合は追加確認できず、7日安定記録未取得のまま。詳細 `patrol-302.md`。

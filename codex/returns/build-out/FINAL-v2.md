@@ -5817,3 +5817,13 @@ P210・Clarify #4未解決。STOP/HOLD50維持、20項目のstatus据置き・PA
 巡回300報告SHA `5d855cd4266ec801d3977bd005a90d9cb7a2a4d8` は開始時Build先端と一致。HQ P307、B1 P323、B16 P320、B51代替P357、商業P319、CORE P331の完了cutoff本文を実読し、Clarify固定refも照合。開始時先端は指定cutoffと一致。画面完了・業務受領の独立証拠とは区別した。P210/Clarify #4未解決、判定/PASS据置き、STOP/HOLD50維持。詳細 `patrol-301.md`。
 
 最終再測定後のB51代替P358 `75e20efc5aa7ee54b8021940b062564cccefb895` とCORE P332 `6263df46edd0237ed6d0eddc47706fcff0e6976a` も後着cutoffとしてfetch・実読。通常B51 laneは未確認、Windows原票/群別receiptなし、CMD1020 BLOCKED。詳細 `patrol-301.md`。
+
+## 巡回302集約（2026-12-04）
+
+巡回301報告SHA `55c04a4a7676d8dfc70257c81e1a05b2b625f629` は開始時Build先端と一致。HQ P308、B1 P324、B16 P321、B51代替P359、商業P320、CORE P332、Clarify固定refを実読。B51 P359記載P358 SHAは実測先端と末尾不一致。HQ P308のBuild P301 cutoff表との指摘はcutoff範囲差として記録し、権威訂正は未確認。P210/Clarify #4未解決、判定/PASS据置き、STOP/HOLD50維持。詳細 `patrol-302.md`。
+
+さらに後着のB51代替P360 `50868d8a24369a320b5fba72bb89b13a7079306d` とCORE P333 `659f61a64b6139d59834cb4c4e55fd7a5fb388c2` も本文確認し、別cutoffに追記。受領内訳・通常B51レーン・Windows原票/CMD1020証跡の未取得は継続。詳細 `patrol-302.md`。
+
+追加後着の商業P321 `7b9a7ecec6022cf4627550e752b7c7f5ca7768d5`（P320の直接の子）も3文書を実読。P320完全tupleはHQ P308/B16 P321の文書で確認され、Build P301/B1 P324/B51代替P359/CORE P332では確認されないとのcutoff差を記録。tracker正本・公式照合日は未取得。詳細 `patrol-302.md`。
+
+追加後着の事業1–15 P325 `abbdfab0c91871f53ca22ede2929e1151a02bcdc`も本文確認。P324の文書tupleはHQ P308/B16 P321で参照。Build P301はP324よりGit時刻上5秒前のcutoffで、未記載を後続未収載と断定しない。業務受領・QAの証明ではない。詳細 `patrol-302.md`。

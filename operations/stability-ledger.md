@@ -2138,3 +2138,13 @@ HQ P300、B51代替P349相当、CORE P322も運用receipt・監査・宛先event
 最新6レーンcutoff本文を確認したが、7日連続安定を示す独立run/receipt/audit/宛先eventは追加取得できず、安定日数は加算しない。job/queue/runner変更なし。STOP/HOLD50維持。詳細 `codex/returns/build-out/patrol-301.md`。
 
 B51代替P358・CORE P332後着本文にも既存7 jobの安定運用を証するrun/receipt/auditはなく、7日安定日数を加算しない。詳細 `codex/returns/build-out/patrol-301.md`。
+
+## 巡回302
+
+最新6レーン返却にも、7日連続安定を示す独立run/receipt/audit/宛先eventは追加なし。安定日数は加算しない。job/queue/runner変更なし。STOP/HOLD50維持。詳細 `codex/returns/build-out/patrol-302.md`。
+
+後着CORE P333およびB51代替P360の本文からも独立run/receipt/audit/宛先eventによる7日安定証拠は確認できず、日数加算なし。詳細 `codex/returns/build-out/patrol-302.md`。
+
+後着商業P321本文からも、7日安定を示す独立運用原票は追加なし。安定日数の加算なし。詳細 `codex/returns/build-out/patrol-302.md`。
+
+後着B1 P325本文も7日安定の独立運用原票ではないため、安定日数の加算なし。詳細 `codex/returns/build-out/patrol-302.md`。

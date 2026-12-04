@@ -1548,3 +1548,13 @@ HQ P306、B1 P320、B16 P316（完了確認済みcutoff）と開始時Git tip P3
 6レーンの最新完了Git cutoffとClarify固定refを実読。一次原票・owner/claim・receipt/QA・B51通常レーン等の新規独立証拠なし。P210/Clarify #4未解決。チェック項目の判定変更・PASS格上げなし。詳細 `patrol-301.md`。
 
 最終再測定後の後着B51代替P358・CORE P332も本文確認。通常B51 laneとWindows原票の確認にはならず、CMD1020証跡も未取得。判定変更・PASS格上げなし。詳細 `patrol-301.md`。
+
+## 巡回302
+
+指定された6レーンの最新Git cutoff本文とClarify固定refを照合。B51 P359のP358 SHA記載に実測との差があるが訂正原典なし。業務一次証跡による未取得項目の解消なし。P210/Clarify #4未解決。判定変更・PASS格上げなし。詳細 `patrol-302.md`。
+
+追加後着B51代替P360・CORE P333も読了。独立原票による未取得項目の解消はなし。P210/Clarify #4未解決、判定据置き・PASS格上げなし。詳細 `patrol-302.md`。
+
+商業P321の後着本文も確認。P320の文書tuple収載cutoffを区別したが、業務受領/QA証跡ではなく、tracker正本情報も未取得。判定据置き・PASS格上げなし。詳細 `patrol-302.md`。
+
+後着B1 P325も読了し、P324の文書参照cutoffを記録。業務原票・受領/QAの新規証拠ではない。判定変更・PASS格上げなし。詳細 `patrol-302.md`。

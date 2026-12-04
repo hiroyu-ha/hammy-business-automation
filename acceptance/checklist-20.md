@@ -151,3 +151,13 @@ Read HQ P306, businesses 1–15 P320, businesses 16–50 P316 and its Git tip P3
 HQ P307・B1 P323・B16 P320・B51代替P357・商業P319・CORE P331の本文をcutoff別に実読。20項目の判定変更・PASS格上げなし。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。詳細 `codex/returns/build-out/patrol-301.md`。
 
 後着B51代替P358・CORE P332もcutoff別に確認。新しい一次証跡による項目解消なし、判定変更・PASS格上げなし。CMD1020 BLOCKED・STOP/HOLD50維持。詳細 `codex/returns/build-out/patrol-301.md`。
+
+## 巡回302
+
+HQ P308・B1 P324・B16 P321・B51代替P359・商業P320・CORE P332をcutoff別に実読。P210/Clarify #4未解決、B51 P358 SHA差も訂正原典なし。20項目判定変更・PASS格上げなし。STOP/HOLD50、CMD1020 BLOCKED維持。詳細 `codex/returns/build-out/patrol-302.md`。
+
+追加cutoffのB51代替P360・CORE P333も確認した。20項目の判定変更・PASS格上げなし。Windows/CMD1020証跡未取得、CMD1020 BLOCKED。詳細 `codex/returns/build-out/patrol-302.md`。
+
+追加後着の商業P321も実読。一次証跡による未取得項目の解消なし、20項目の判定変更・PASS格上げなし。詳細 `codex/returns/build-out/patrol-302.md`。
+
+後着B1 P325も文書cutoffとして確認。一次証跡による解消なし、20項目判定・PASS据置き。詳細 `codex/returns/build-out/patrol-302.md`。
