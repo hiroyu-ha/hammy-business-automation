@@ -10782,3 +10782,66 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品、job/queue/runner
 ### やりのこしたことは？（巡回334）
 
 B04/B06のowner/claim・取引・受領・QA原票、item08 B01–B15一次原典、Clarify項目4/5/6証跡、P210/P283/P305/P330 SHA誤記・P329 HQ/Build差の訂正原典、Windows原票11群/CMD1020証跡、B51通常lane、P291のCORE収載、P316元画面確認が残る。P333はHQ P316・B16 P329・Commercial P327で公開文書参照を確認したが、Build P310とB51代替P370では未確認、CORE P341は先行cutoffであり、後続cutoff収載確認は残る。
+
+## 巡回335 — P334後続cutoff・原票locatorと管理役割
+
+### 前回完了と開始時先端
+
+巡回334報告SHA `e32cff4ceac6e66d5bb1cf509fc4958b688cbe26` は、作業開始時の `git ls-remote` による `refs/heads/codex/businesses-1-15-return` と一致した。開始時に取得したHEADも同じSHAで、親はP333 `c9ec51a6f95cddc5400359fcf2a8840b694121e7`。P334の変更対象 `codex/returns/businesses-1-15.md` はblob `dfdad30dbbda7540ef8a5962efed6950712d1a9b`。開始時のGit identityは `LPアトリエハマ <lpatorieham@gmail.com>` であり、P334 author/committerも同じ。
+
+### P334の後続公開cutoff
+
+開始時の全branch `ls-remote` 値からfetchし、HQ・Buildと他laneの到着済み文書のcommit、parent、対象path/blob、P334参照を照合した。下記SHAはGit上の値であり、画面上の完了表示や業務受領時刻とは区別する。
+
+| レーン / cutoff | commit / parent | 実読path — blob | P334確認 |
+|---|---|---|---|
+| HQ P320 | `1d2566d86fa12d6483bb386924952f64b0b549e5` / P319 `72716e42155415a8fc67882eac8bdda8155a24e4` | `codex/returns/hq.md` — `85c87dfab7e819f435ccb10ab46e710783391fb9` | P320表でB1 P334 (`e32cff4ceac6e66d5bb1cf509fc4958b688cbe26`, parent P333 `c9ec51a6f95cddc5400359fcf2a8840b694121e7`, `codex/returns/businesses-1-15.md`, blob `dfdad30dbbda7540ef8a5962efed6950712d1a9b`)を開始cutoffとして記録。公開文書への参照確認。P210、Clarify #4、原票/owner/claim/receipt/QAの未取得・未解決は継続。 |
+| Build P313 | `c7507f7118348f5d4cbf0487f00b040b698eae1e` / P312 `1eb6c0a7cd280d4cd9e5ae8672a6b82c3543842e` | `codex/returns/build-out/patrol-313.md` — `ef5ad70c4b2c4357c70e7996bdbd371018cc9646`; `codex/returns/build-out/FINAL-v2.md` — `2df022d597664eefb254970ae6c2f42c1e0c5441` | P313 cutoff表にP334の完全tupleを記録。P334後の集約本文で公開文書への参照を確認。これは業務原票・独立QAの検収ではない。 |
+| B16 P332 | `6e21ceb312977297b9c79b01f1ef4f074ea5101e` / P331 `0baea958f5446900d5d327e3f1c87a2a5705ae7b` | `codex/returns/businesses-16-50.md` — `25ad8ee6ff6c21f0617d0e244cd4f1c9edc959ad` | P332文書にP334 SHA/parent/path/blobの完全tupleを確認。公開文書cutoff上の参照であり業務原票の証明ではない。 |
+| B51代替P373 | `7cdfa8a4f3fd52f305b39a2cc1137f395db5b800` / P372 `053478307f3ca679773c79a7e041f29ccee27028` | `codex/returns/businesses-51-100-alt.md` — `53b1232db652db5538f5c2f0d8d77f99767de76a` | 代替文書の現行内容にP334完全SHAの参照は確認できず。通常B51レーンの検証ではない。 |
+| Commercial P329 | `293298f25facceadf45c2d205a0622ba6129d166` / P328 `6f3e04aaf88c2a4bd4c8e73d3641c1d086636909` | `codex/returns/commercial-execution.md` — `199dcf65b4122aa9c89f0cd7d1c7223f1ea39522` | P329文書にB1 P334（後着）の完全tuple（SHA `e32cff4ceac6e66d5bb1cf509fc4958b688cbe26`、parent P333、path/blobを含む）を確認。これは公開文書上のP334参照であり、tracker・案件一次原票の確認ではない。 |
+| CORE P345 | `84a5da2686cca1af9acc6b7cbad985f7eb36519a` / P344 `f39601dab4c27b8397dbbefcab316f31ec8c6c27` | `codex/returns/core.md` — `387ead6db618d8b8ce7cc42f3625175411835a3a` | P345本文の差分と累積文書を確認。P334の新規完全tupleを独立cutoff記録として確認できず。P291のCORE後着収載も未確認。CMD1020はBLOCKEDのまま。 |
+
+P334が後続HQ P320およびBuild P313の公開文書cutoffに含まれることを確認した。Commercial P329でもP334後着tupleを確認した。CORE P345・B51代替P373では、新しいP334完全tupleの収載を確認できず、通常B51 laneも未確認。過去の累積表にある参照は、そのrefの新規検証と区別する。すべて公開Git文書の照合であり、顧客取引・提供・受領・QAの証明ではない。
+
+### 未取得原票のlocator・持ち主の役割・読み取り専用取得経路
+
+以下のDrive locatorは、読めた資料のファイル識別子であって、業務上の現custodianを確定するものではない。Drive metadataで見える表示名 `ha ma` はファイル所有者表示としてのみ記録し、商品owner、取引担当者、実名custodianとは同一視しない。個人名・非公開locatorが資料で確認できない場合は不明のままにする。
+
+| 未取得証跡 | 確認済み所在・範囲 | 持ち主の役割（実名未確認）と次の読み取り専用経路 | 未取得・照合条件 |
+|---|---|---|---|
+| B04取引・提供・受領・QA | 1–15 Drive folder `AI事業Claude_1~15` (`1eeNU2cijLwcTHSSQ8U7BF3WQjJQL3Va6`)；`20261128_B04_PUBLICATION_AND_ONBOARDING_v3` (`1Xen2SwBRK1boCrK8avGTUXn93OZvuWkbx1Od3ZV7R3E`)；handoff delta `20261127_0833_B04_MASTER_HANDOFF_DELTA_v1.md` (`1Xs57HrDsMVycEZZUBPLVSNQ2lo3MDJ6F`)；acceptance/sales candidate ZIP (`1GpMpp2rB607jt-Pm7eTna4cFRVDMqDIz`) | 既存B04商品owner/販売アカウント担当、決済台帳管理者、受領先担当の役割。名前は未確認。該当商品ページ/注文・決済・配信管理画面の読み取り専用履歴と、購入者側のreceipt・添付版hashを照合する経路。ZIPは `PROPOSED_ONLY` / local fixtureであり正規取引証跡ではない。 | 現owner/claim、注文成功、決済、購入者への最終ZIP提供、受領、独立QA/受入原票は未取得。商品ページ閲覧・fixture・自己checkを支払いや本番QAとみなさない。 |
+| B06商品・取引・受領 | HQ/product master v42 `20261128_1645_HQ_MASTER_DELTA_v42_E承認入力結合と取引受入` (`1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`)；product master/addenda `1Yh87B39KAuc06d_xR5U2nXWFZn8k_LgxbEJ6TezwClw`；B06.md `1loX0HGCBQ6Of_XA7jDhhfvOjlztPvsNj`, folder `note_batch_20261008` (`1BUVk-hRzWiOuUICReOUcuDkdB89ptCDr`) | 商品masterの管理担当、販売/決済アカウント担当、購入者側receipt保有者の役割。実名と現claimは未確認。現行商品・注文/決済ledger・配信receipt・購入者側記録を読み取り専用で取得し、B06.md版hashと突合する経路。 | B06.mdは商品説明/copyと架空CSVを含む文書で、実取引receipt・顧客納品・独立QAではない。現owner/claim、注文・提供・受領・QA原票は未取得。 |
+| item08 B01–B15行別原典 | HQ master v42と前記1–15 Drive folderを入口として確認。行ごとの一次record ID/正規locatorは今回特定できず。 | 各行の既存事業owner/商品ledger custodianとHQ index maintainerの役割。氏名未確認。台帳の各行IDから一次systemへ読み取り専用で進み、record ID、版hash、確認日、receipt、custodianを一行ずつ照合する経路。 | B01–B15全行の一次原典・locator・確認日・receipt・custodianの一覧は未取得。folder直下タイトル検索だけで全階層/別system不在とは断定しない。 |
+| Clarify #4 | 公開固定ref `codex/clarify-unknowns` = `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、`codex/returns/02-history-jobs-cmd1020.md` blob `5fdb5184cf707299728e1dd0c491df254c274f7a` | Clarify maintainer/private-ref custodianの役割。個人名未確認。認可済みread-only Git ref/object inventoryと訂正前後commit/treeを比較する経路。 | 「未取得なし」と未取得一覧の矛盾を直す訂正commit、private全ref inventoryは未取得。公開固定refからprivate refsの完全性は推定しない。Clarify #4未解決。 |
+| Clarify #5 existing jobs | 公開build-out `jobs-dossier.md` 等は履歴記録の入口だが、7 jobの監査原票とrecipient receiptの正規locatorは不明。 | 既存scheduler/job管理者および各宛先のreceipt custodianの役割。個人名未確認。job ID別のread-only run/history、既存delivery log、宛先側receipt/重複照合を読む経路。再実行・queue変更はしない。 | 既存7 jobの全履歴、delivery receipt、宛先側照合は未取得。 |
+| Clarify #6 ACK/storage | `codex/returns/02-history-jobs-cmd1020.md` の記録は入口に限る。ACK原本と全保存先一覧のlocatorは未確認。 | ACK issuer/receiverおよび各storage custodianの役割。個人名未確認。既存ACK台帳、元mail/receipt、読み取り専用の全保存先inventory/search logで照合する経路。 | 全ACKと全保存先の検索完了証跡は未取得。未取得を「検索済み・不存在」と言い換えない。 |
+| P210/P283/P296/P297/P305/P329/P330等の参照・時刻差 | 公開HQ/Build/CORE/返却文書と取得済みGit objectは所在を特定できる範囲。 | 各文書作成者/承認者とGit管理者の役割。氏名未確認。作成元の時刻付き原簿・訂正commit・監査ログをread-onlyで取得して、SHA/parent/path/blob/cutoff時刻を突合する経路。 | P210 cutoff不一致、P329 HQ/Build差、P305/P330 SHA誤記の作成元訂正原典は未取得。P316元画面も未取得のため時刻/Worked差は未解消。原因推定なし。 |
+| Windows原票11群 / CMD1020 | `operations/windows-operator-pack.md` は11群の要求仕様を列挙する公開Git所在。CORE P345の `codex/returns/core.md` は状態記録。 | Windows operator、CMD1020 issuer、実行者、受領者の各役割。実名・正規保存先未確認。既存manifestの11群別取得時刻/run-cycle/file hashとissuer ACK・実行・receiver receiptを読み取り専用で回収する経路。 | 11群の原票/private manifest/receiptとCMD1020の全証跡は未取得。`CMD1020 BLOCKED`維持。 |
+| B51通常lane | 開始時の `codex/businesses-51-100-return` treeでは代替文書 `codex/returns/businesses-51-100-alt.md` blob `53b1232db652db5538f5c2f0d8d77f99767de76a`。通常path `codex/returns/businesses-51-100.md` blob `88e54edfef2845a68937cdfed037e07e70a2d5c9`。作業中後着P375は下記cutoffで別記する。 | 正式な通常lane refのowner/運用者とB51業務原票custodianの役割。氏名未確認。GitHub branch/ref一覧と通常laneの元システムをread-onlyで照合し、通常文書・業務receipt/QAの現行locatorを確認する経路。 | 代替pathの存在は通常laneのpush/本文/業務証拠を証明しない。通常laneの独立ref、現owner/claim、業務原票は未確認。 |
+
+Drive検索はfolder `1eeNU2cijLwcTHSSQ8U7BF3WQjJQL3Va6` の直下469件を列挙したタイトル/metadata範囲、B04/HQ/B06指定文書の本文範囲に限る。B06を含むタイトル検索では一致なしだったが、指定IDのB06.md本文は取得した。この検索範囲を全Drive・全共有階層・別取引systemの網羅検索とは扱わない。Drive上で見えるfile owner表示 `ha ma` はbusiness custodian確認ではない。
+
+### 残件・境界
+
+P210 cutoff表不一致とClarify #4は未解決。P329 HQ/Build説明差、P305/P330 SHA誤記、P283等の作成元訂正原典は未取得。B04/B06原票、item08全行原典、Clarify #4/#5/#6証跡、Windows原票11群/CMD1020、B51通常lane、P291 CORE後着収載、P316画面・Worked差の一次記録も未取得/未確認。P334のHQ P320・Build P313・B16 P332・Commercial P329での公開文書tuple参照を確認したが、CORE P345・B51代替P373での新規完全tupleは未確認。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job/queue/runnerおよびモデル・設定変更なし。未取得は推測で補わず、持ち主名を作っていない。
+
+**やりのこしたことは？（巡回335）** B04/B06の現owner/claim、注文・決済から提供/受領/QAまでの原票。item08 B01–B15各行の一次原典・正式locator・確認日・receipt・custodian。Clarify #4の訂正commit/private全ref inventory、#5の7 job履歴/receipt/宛先照合、#6の全ACK/保存先検索証跡。P210/P283/P296/P297/P305/P329/P330等の訂正原典、P305/P330誤記の作成元、P316元画面。Windows原票11群とCMD1020証跡（BLOCKED継続）。B51通常laneの独立ref・本文・業務原票。P291のCORE後着収載。P334はHQ P320・Build P313・B16 P332・Commercial P329の公開文書で完全tuple参照を確認した。CORE P345・B51代替P373での後着完全tupleとB51通常laneは未確認。
+
+
+### 作業中の後着cutoff — Build P314・B51代替P375
+
+作業中に再度`git ls-remote`を実行したところ、BuildはP313からP314へ、B51代替はP373からP375へ前進していた。これらを開始時cutoffと混ぜず、fetch後に本文を実読した。
+
+| 後着lane / cutoff | commit / parent | 実読path — blob | P334確認 |
+|---|---|---|---|
+| Build P314 | `db6aeb6fba62b069235626a562464f9ad5c8d112` / P313 `c7507f7118348f5d4cbf0487f00b040b698eae1e` | `codex/returns/build-out/patrol-314.md` — `3c617dfebc7ba94e067c9701e6ab3929d13f8b18`; `FINAL-v2.md` — `7f019bbe62523bd9c4c8a1cddddc111b7c2ad9a3` | P314 cutoff表にP334のcommit・parent・path/blobが完全tupleで記録されている。P314本文は後着P374を別cutoffとして扱い、P375は含まない。 |
+| B51代替P375 | `b3f0a8929d70fb88e841aeb1f21301184c06b3c3` / P374 `e5158499c5c0f874d315e24b5a4f4f2a777cdda7` | `codex/returns/businesses-51-100-alt.md` — `462664ccc76dd22032df8782b74ecfb63c86040a`; 通常名path — `88e54edfef2845a68937cdfed037e07e70a2d5c9` | P375本文にP334の完全SHAは確認できず。更新は代替pathのみで通常B51 laneの本文・業務原票ではない。 |
+
+P314はP334参照を再度集約cutoff表に載せる。P375はP314より後着（Git commit時刻18:44:55 JST、P314は18:44:44 JST）で、P314に収載されたとは扱わない。開始時と2回目の`ls-remote`で変わらなかったrefはHQ P320 `1d2566d86fa12d6483bb386924952f64b0b549e5`、B16 P332 `6e21ceb312977297b9c79b01f1ef4f074ea5101e`、Commercial P329 `293298f25facceadf45c2d205a0622ba6129d166`、CORE P345 `84a5da2686cca1af9acc6b7cbad985f7eb36519a`、Clarify固定ref `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。各laneの既読範囲を超えて本文到着や業務確認を推定しない。
+
+P334はHQ P320・Build P313/P314・B16 P332・Commercial P329の公開文書でtuple参照を確認した。CORE P345・B51代替P373/P375では新しい完全tupleを確認できず、通常B51 laneも未確認。公開文書収載の範囲に限る。
+
+**やりのこしたことは？（作業中後着cutoff）** B04/B06・item08・Clarify #4/#5/#6・P210/P283/P305/P329等・Windows11群/CMD1020・B51通常lane・P291 CORE収載・P316元画面等の原票取得と照合は未完了。P334後のCORE/B51代替の新規完全tupleと通常B51 laneの確認も残る。
