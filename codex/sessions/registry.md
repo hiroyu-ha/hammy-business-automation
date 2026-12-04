@@ -3639,3 +3639,12 @@ Build P280完了SHA/本文blob一致を確認後、HQ P287を別cutoffで実読�
 巡回286作業中の後着ref：B1 P307 `e06e78416360a4ad91e554a5d4f32ca5975e1337`（blob `be30cfc2fa8c295df74f591c582a4c329a431778`）およびB51代替P340 `cb8c4cbccaaefaff6e7b057a4d510d24e1855f27`（blob `98c6814fe8d62ec8a67cca7843fa7da8cdccc89a`）を別cutoffで実読。P307記載のP305 SHA誤記は実treeで正しいSHAを確認、指示元訂正原典は未取得。詳細 `../returns/build-out/patrol-286.md`。
 
 巡回286中の追加後着cutoff：CORE P314 `8d9f3d45ce5083f8be44aa95a429a6bc15910d85`（blob `63b35e608a3fe4de26f7b7b355a8cdd230cd43d7`）、B51代替P341 `e7496a3cc7e9ac05442f36db820cee939d092641`（blob `8811b5243e9df42f8648210d6efb3482536ce98e`）。文書参照照合であり、業務原票・受入証跡ではない。詳細 `../returns/build-out/patrol-286.md`。
+
+## 巡回287（2026-12-04）
+
+巡回286先端 `cca994d4612724795aed5da5ac7bcd127c355017` と開始時Build先端の一致を確認。完了cutoffとしてHQ P293、B1 P307、B16 P305、B51代替P341、商業P306、CORE P314を別記し、HQ P294/B16 P306は実測refと本文が後着していたが完了画面未確認のため未確定cutoffとして併記。B51通常レーンは指示上P209相当（読むだけ）。判定変更・PASS格上げなし。詳細 `../returns/build-out/patrol-287.md`。
+
+
+## 巡回287後着文書（完了状態未確認）
+
+作業中refでB51代替P342 `827b8612d43af668e1f197b43c890e2e341e1621`（`businesses-51-100-patrol342.md` blob `3fa512ef9811acc9aead1e92c4ff9fa06634ea16`）およびCORE P315 `ea41da44cf4d241399d19c2e74cacceb65ee93ea`（`core.md` blob `73ce469a094878ce0c62552d6b6b305939776e18`）を本文読了。P315はB1 P307のCORE P314完全参照欠落とB16 P306の参照を記録。訂正原典なし、完了画面未確認につき別cutoff・状態未確定。詳細 `../returns/build-out/patrol-287.md`。

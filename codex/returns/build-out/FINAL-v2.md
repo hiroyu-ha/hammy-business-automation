@@ -5702,3 +5702,14 @@ B51代替P330相当（`2c13ee8139c3e9c7ff14cd923d3df433ac3ebcdf`、`codex/return
 巡回286開始後に前進したB1 P307 `e06e78416360a4ad91e554a5d4f32ca5975e1337`（parent P306 `2419b0e8ad83ded4539ca83445e0dbf4c6b4a93d`、`businesses-1-15.md` blob `be30cfc2fa8c295df74f591c582a4c329a431778`）とB51代替P340 `cb8c4cbccaaefaff6e7b057a4d510d24e1855f27`（parent P339 `801f7e6d9329aed81fbd61500f6613f91bec9a75`、`businesses-51-100-patrol340.md` blob `98c6814fe8d62ec8a67cca7843fa7da8cdccc89a`）を、後着cutoffとして本文実読した。B1 P307は指示に記されたP305 SHAが解決不能で、正しいP305 commitは`21331ab8146f316188b5ac40fd3a3f567f63fc2b`と記録。P305 parent誤記の作成元訂正原典は未取得。いずれも文書cutoffのみで業務原票の確認ではない。詳細は `patrol-286.md`。
 
 さらに作業中後着のCORE P314 `8d9f3d45ce5083f8be44aa95a429a6bc15910d85`（parent P313、`core.md` blob `63b35e608a3fe4de26f7b7b355a8cdd230cd43d7`）とB51代替P341 `e7496a3cc7e9ac05442f36db820cee939d092641`（parent P340、`businesses-51-100-patrol341.md` blob `8811b5243e9df42f8648210d6efb3482536ce98e`）を別cutoffとして実読。P314もWindows/CMD1020の新証跡を含まず、CMD1020 `BLOCKED`維持。P341はP340の参照を記録する代替lane要旨。詳細 `patrol-286.md`。
+
+## 巡回287 — 完了cutoffと後着refの区別
+
+巡回286 SHA `cca994d4612724795aed5da5ac7bcd127c355017` と開始時Build先端が一致。開始指示に基づく最新完了cutoffとしてB1 P307、B51代替P341、商業P306、CORE P314を実読・照合し、HQ P293・B16 P305を完了確認済みとして使用した。B51通常レーンはP209相当（指示記載、読むだけ）として代替と区別した。実測refにはHQ P294・B16 P306の後着本文も存在したため実読したが、実画面の完了状態は独立確認できず、開始時の「未着/実行中」観測を維持し別cutoffに分けた。各SHA/blobと範囲は `patrol-287.md`。
+
+P210・既知参照差の訂正原典、Clarify項目4/private全ref、owner/claim・業務原票、B51通常レーン、Windows原票11群/CMD1020証跡、7ジョブのreceipt/監査/独立照合/7日安定記録、商業trackerの正規情報は未取得。チェックリスト判定変更0・PASS格上げ0、STOP/HOLD50維持。
+
+
+## 巡回287の後着文書（別cutoff）
+
+作業中に確認したB51代替P342 `827b8612d43af668e1f197b43c890e2e341e1621`（parent P341 `e7496a3cc7e9ac05442f36db820cee939d092641`、blob `3fa512ef9811acc9aead1e92c4ff9fa06634ea16`）とCORE P315 `ea41da44cf4d241399d19c2e74cacceb65ee93ea`（parent P314 `8d9f3d45ce5083f8be44aa95a429a6bc15910d85`、blob `73ce469a094878ce0c62552d6b6b305939776e18`）の本文を実読し、開始cutoffと分けて追記。完了画面・時刻は未確認。CORE P315はB1 P307のP314完全参照欠落とB16 P306の参照を記録するが、訂正原典や業務証跡ではない。判定・PASS据置き。詳細 `patrol-287.md`。
