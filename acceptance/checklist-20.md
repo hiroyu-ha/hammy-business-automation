@@ -304,3 +304,9 @@ HQ P330、B1 P344、B16 P342、B51代替P387、商業P337、CORE P357を開始cu
 巡回324後着B1 P345・B16 P343も本文/parent/blobを別cutoffで照合。業務原票等の新証跡なし。20項目判定/PASS変更なし、STOP/HOLD50維持。詳細`../codex/returns/build-out/patrol-324.md`。
 
 巡回324さらに後着のHQ P332・B1 P346・B51代替P389・商業P338もcutoff別に記録。これらから新しい業務一次証跡は確認できず、通常B51未確認。20項目判定/PASS変更なし。STOP/HOLD50維持。詳細`../codex/returns/build-out/patrol-324.md`。
+
+## 巡回325証跡更新
+
+HQ P332、B1 P346、B16 P344、B51代替P389、商業P339、CORE P358を開始cutoff、B1 P347・代替P390・商業P340を後着として照合。新しい業務原票・受領/QAは未確認。P210/Clarify #4未解決、CMD1020 `BLOCKED`。20項目判定/PASS変更なし、STOP/HOLD50維持。詳細`../codex/returns/build-out/patrol-325.md`。
+
+巡回325最終後着HQ P333・CORE P359を別cutoffで実読。新しい業務原票・受入証跡なし。20項目判定/PASS変更なし、STOP/HOLD50維持。CMD1020 `BLOCKED`。詳細`../codex/returns/build-out/patrol-325.md`。

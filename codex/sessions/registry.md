@@ -3913,3 +3913,9 @@ Build P315報告`380e779c69d0c485a070777ec2c043b45b346c1d`は開始時ls-remote�
 巡回324追加後着：B1 P345 `0af9ab2e3ea9e3da42b53b07c1b2ae26eaa42877` / parent P344 `c19d5f4582fbeae41cc964057bffc90727028d1f` / blob `4b2a15404ae5e98863ca4428aee9b39344625ae8`、B16 P343 `dfae85c52054588a78e32ea9dbff705ce796f063` / parent P342 `41848016f86887be674a41e7837ac6abf7d80269` / blob `e09eaa178b2168170d1ca52710c42b513928bb93` を実読し別cutoffで記録。B16 P343・商業P338のうち前者は後着確認済み、商業P338は未着。詳細`../returns/build-out/patrol-324.md`。
 
 巡回324さらに後着cutoff：HQ P332 `fdbf73674e3ef1c82ac6166dafaf3b80ccdc08e8` / parent P331 / blob `c5e6929785087ffae73a41b44cd98cc8c4d0bc05`; B1 P346 `c031a6b245fa08ec431a520a3c0c40761635014b` / parent P345 / blob `c852616cfe3fe7c3d195084759a00ba879f6089f`; B51代替P389 `c4adc215f7598c88213dfb9251f3d953786eb460` / parent P388 / blob `c710b4d16b872597471bd6cf3dd2dc79f18638b5`; 商業P338 `8adb0fd57d44266cba1d9748b8d04cd8ecdc0605` / parent P337 / changed path blobsは`patrol-324.md`参照。通常B51未確認、P210/Clarify #4未解決。詳細`../returns/build-out/patrol-324.md`。
+
+## 巡回325
+
+巡回324報告SHA `dd4e1a375253d46e0f38ee44ebe253f2c96bec8c` は開始時Build先端と一致。開始cutoff: HQ P332 `fdbf73674e3ef1c82ac6166dafaf3b80ccdc08e8`; B1 P346 `c031a6b245fa08ec431a520a3c0c40761635014b`; B16 P344 `d941b2db91cb1de4279217a8b14e74feb04eea7f`; B51代替P389 `c4adc215f7598c88213dfb9251f3d953786eb460`; 商業P339 `73cebd7ef48f11fb8b0bb36d4df05f969a1809f8`; CORE P358 `cdd5623ee79e5a4aabbbd7f694ab8cae378708fd`。後着B1 P347 `fb48300ba492e68742cfac8fee5eef85032f468e`、B51代替P390 `cdf65d5f94bfcc051581e2801b13752a9a688d6d`、商業P340 `9f6673fb60ec647ea5b68f8edd8ce152aa1f6b82`を本文・親・path/blob確認。通常B51未確認。詳細`../returns/build-out/patrol-325.md`。
+
+巡回325最終後着：HQ P333 `f871fa4dd9e51f9564f6dcf394ad05fd932c3e43` / parent P332 / blob `3301e93342653befe2690495d51db9c6a9b401fa`、CORE P359 `acb43efa4c9a4ef12b3aaad6c48252db03476187` / parent P358 / blob `0773f15293825e1c722a3ec14fb53e07163fad21`を実読し、別cutoffで記録。詳細`../returns/build-out/patrol-325.md`。

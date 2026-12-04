@@ -5970,3 +5970,9 @@ push前再測定で後着したB51代替P374 `e5158499c5c0f874d315e24b5a4f4f2a77
 巡回324後着cutoff：B1 P345 `0af9ab2e3ea9e3da42b53b07c1b2ae26eaa42877`（parent B1 P344 `c19d5f4582fbeae41cc964057bffc90727028d1f`、path `businesses-1-15.md` blob `4b2a15404ae5e98863ca4428aee9b39344625ae8`）とB16 P343 `dfae85c52054588a78e32ea9dbff705ce796f063`（parent P342 `41848016f86887be674a41e7837ac6abf7d80269`、path `businesses-16-50.md` blob `e09eaa178b2168170d1ca52710c42b513928bb93`）を別cutoffで実読。P387/P385の参照原典、P210、Clarify #4は未解決。詳細 `patrol-324.md`。
 
 巡回324さらに後着：HQ P332 `fdbf73674e3ef1c82ac6166dafaf3b80ccdc08e8`（parent P331、hq blob `c5e6929785087ffae73a41b44cd98cc8c4d0bc05`）、B1 P346 `c031a6b245fa08ec431a520a3c0c40761635014b`（parent P345、blob `c852616cfe3fe7c3d195084759a00ba879f6089f`）、B51代替P389 `c4adc215f7598c88213dfb9251f3d953786eb460`（parent P388、alt blob `c710b4d16b872597471bd6cf3dd2dc79f18638b5`）、商業P338 `8adb0fd57d44266cba1d9748b8d04cd8ecdc0605`（parent P337、3 blobsは巡回324記録参照）を別cutoffで実読。通常B51 lane未確認、P210/Clarify #4未解決。詳細 `patrol-324.md`。
+
+## 巡回325
+
+巡回324完了SHA `dd4e1a375253d46e0f38ee44ebe253f2c96bec8c` は開始時Build先端と一致。開始時実測cutoffはHQ P332、B1 P346、B16 P344、B51代替P389、商業P339、CORE P358。作業中後着B1 P347、代替P390、商業P340を別cutoffで本文・parent・blob照合。P210/Clarify #4未解決、B51通常lane未確認。STOP/HOLD50・判定/PASS据置き。詳細 `patrol-325.md`。
+
+巡回325最終後着：HQ P333 `f871fa4dd9e51f9564f6dcf394ad05fd932c3e43`（parent P332 `fdbf73674e3ef1c82ac6166dafaf3b80ccdc08e8`、hq blob `3301e93342653befe2690495d51db9c6a9b401fa`）とCORE P359 `acb43efa4c9a4ef12b3aaad6c48252db03476187`（parent P358 `cdd5623ee79e5a4aabbbd7f694ab8cae378708fd`、core blob `0773f15293825e1c722a3ec14fb53e07163fad21`）を別cutoffで本文照合。業務原票・Windows/CMD1020証跡・P210/Clarify #4は未解決。詳細 `patrol-325.md`。
