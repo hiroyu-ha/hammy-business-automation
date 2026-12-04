@@ -11461,3 +11461,46 @@ P210 cutoff表不一致とClarify項目4は未解決のまま維持。P210/P214/
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。既存キューには触れず、job・queue・runner・モデル・設定の変更なし。
 
 **やりのこしたことは？（巡回373）** Windows原票11群とprivate manifest/receiptの受領・群別照合、CMD1020根拠原本/適合attestation・issuer ACK・拒否execution原票・receiver確認（BLOCKED維持）、P210訂正原典、Clarify #4訂正commit/private refs、P214/P283等の訂正根拠、P266/P267権威時点、owner/claim記録、既存7 jobのread-only証跡・7日安定記録、CORE item 16/19、商業tracker一次資料、B51通常laneの独立ref/業務証跡、各lane参照差の訂正原典の取得と照合が残る。
+
+## 巡回374 — P373照合、後着cutoff、Windows追跡（2026-12-05 JST）
+
+### 前回完了本文・開始時先端
+
+巡回373の完了本文を本ファイルで実読した。報告SHA `ad403c2ee584734f10edc4ddd4728d07d771c376` は、作業開始時に再実測した `git ls-remote` の `refs/heads/codex/core-return` と一致し、fetch後のHEADも同じだった。P373のparentはP372 `b3e004c821b57c90e0b8011efc331a4c0b39cb5e`、`codex/returns/core.md` blobは `02ed01e2d6681c6a9efef1f2973692f721289d21`、author/committerおよびrepo identityは `LPアトリエハマ <lpatorieham@gmail.com>`。開始時の前回本文・先端照合に不一致はなかった。
+
+巡回373本文のキュー記録は「触れていない」旨のみで、所在を述べていない。本部から共有された前回の画面観測では入力欄は空で、キューは入力欄には残っていなかった。別の保存場所・実体の所在はこのGit記録と共有情報からは確認できない。この画面状態は本部提供の観測として記録し、当方が画面を開いて確認したとはしない。本巡回でもキューを開かず、閲覧・編集・送信・削除・上書き・再送をしていない。
+
+### 開始時cutoffと読了後の後着
+
+開始時に `git ls-remote` で関係refを再実測してからfetchし、本文・親commit・path/blobを照合した。開始cutoffはCORE P373 `ad403c2ee584734f10edc4ddd4728d07d771c376`、HQ P350 `e59c99e7e8c1f38c35f1efe2af09a2b774a5cd50`、Build P343 `dcb7987f91874bfd48b6a4b0efb75b58cb01b9ef`、事業1–15 P362 `d1375cc7bd45355325d7d694de646e8d75fb8516`、事業16–50 P361 `0eddbc3f4d699a5886a0de322a20e5ebdee7dc36`、事業51–100検証追記P407 `b96c2275d97137c52fc9249efe776949ceecf725`、商業P352 `f15a5ffc8f1fdee1fffa194895c02b213b577a94`、Clarify固定ref `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。
+
+| レーン / cutoff | commit / parent / Git時刻(JST) | 実読path — blob | P373との照合 |
+|---|---|---|---|
+| CORE P373 | `ad403c2ee584734f10edc4ddd4728d07d771c376` / P372 `b3e004c821b57c90e0b8011efc331a4c0b39cb5e` / 00:51:26 | `codex/returns/core.md` — `02ed01e2d6681c6a9efef1f2973692f721289d21` | 開始時先端・報告SHA・parent・blobを照合。|
+| HQ P350 | `e59c99e7e8c1f38c35f1efe2af09a2b774a5cd50` / P349 `3c7060b4cf01a91b64691f0e2aa6aa0489d92b96` / 00:46:09 | `codex/returns/hq.md` — `0ae6b784feefdad42f04bdae5bbc9accdcd2ed32` | P373より前のcutoff。P373の後着収載とはしない。|
+| Build P343 | `dcb7987f91874bfd48b6a4b0efb75b58cb01b9ef` / P342 `6474e20da91bc9434683b96a8a0ff0953086643a` / 00:46:04 | `codex/returns/build.md` — `0a01029acb8dc27ba41cafe5f676528ac0d25f26` | P373より前のcutoff。P373の後着収載とはしない。|
+| 事業1–15 P362 | `d1375cc7bd45355325d7d694de646e8d75fb8516` / P361 `f2c19ca664f7fd4dbd2827ba046457b493c59a43` / 00:44:58 | `codex/returns/businesses-1-15.md` — `0ae4ba7efb7a09229260797e214e5611d22c3c5e` | P373より前のcutoff。後着確認ではない。|
+| 事業16–50 P361 | `0eddbc3f4d699a5886a0de322a20e5ebdee7dc36` / P360 `11e329fbd7ae12c506ac8f354fd976baf79add98` / 00:49:55 | `codex/returns/businesses-16-50.md` — `4a8baef9d68126762d310e27f1354dad4e1c6214` | P373より前のcutoff。後着確認ではない。|
+| 事業51–100 P407（代替検証追記） | `b96c2275d97137c52fc9249efe776949ceecf725` / P406 `e1802a2a4b83b653a8e55df303dea2c58ab8eaf5` / 00:55:31 | `codex/returns/businesses-51-100.md` — `70f5d338641d4e113ad94160fc4e4376bba98f78` | P373開始cutoffの後着本文。CORE P373の公開tuple参照はあるが、代替レーンの検証追記であり通常laneの独立業務証跡ではない。|
+| 商業P352 | `f15a5ffc8f1fdee1fffa194895c02b213b577a94` / P351 `26cb777ad4a01c383b52f6445362901a9e257634` / 00:49:38 | `codex/returns/commercial-execution.md` — `65eb16060abdeacd83ee10dcd273c570336c691e`; `codex/returns/commercial-owner-handoff.md` — `16bc4e1580b54df0a07431d56f0eea199a31cc57`; `divisions/commercial-execution.md` — `93808e48232d5c15e13dc523e3325e950b6aa827` | P373より前のcommit時刻。P373収載を示さない。|
+| Clarify固定ref | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / parent `ccc8589c4e5fc772719e2d57dea8f46864193343` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | ref/path/blob不変。項目4未解決。|
+
+本文読了後の再 `git ls-remote` でHQ・Build・事業16–50が前進していたため、fetchして各々を別の後着cutoffとして実読した。
+
+| 後着レーン | commit / parent / Git時刻(JST) | 実読path — blob | 実読結果 |
+|---|---|---|---|
+| HQ P351 | `146bd85f536da11a0b98afc63705425c309a22cd` / P350 `e59c99e7e8c1f38c35f1efe2af09a2b774a5cd50` / 00:57:51 | `codex/returns/hq.md` — `fcd201fa85314f948dd9a57e6d9cd6e5785e7784` | 追加cutoff表でCORE P373の完全tuple（SHA・P372 parent・`codex/returns/core.md`・blob `02ed01e2d6681c6a9efef1f2973692f721289d21`）を確認。公開HQ文書の参照記録に限る。|
+| Build P344 | `d69ebb9adec486eedad4a23fedcd4a877bf664ce` / P343 `dcb7987f91874bfd48b6a4b0efb75b58cb01b9ef` / 00:56:23 | `codex/returns/build.md` — `a83f300a51c34902ca7f1bb9773ef4d2e8e6d1c3` | 追加cutoff表でCORE P373の完全tuple（SHA・P372 parent・`codex/returns/core.md`・blob `02ed01e2d6681c6a9efef1f2973692f721289d21`）を確認。公開Build文書の参照記録に限る。|
+| 事業16–50 P362 | `2434ef2e910b7f24364bb37ce390b6f74558f4f9` / P361 `0eddbc3f4d699a5886a0de322a20e5ebdee7dc36` / 00:56:47 | `codex/returns/businesses-16-50.md` — `fd6ab4679eec54865ddcff893cd4ef5bff69a9e6` | 本文・親・path/blobを照合。P373の完全SHAは本文検索で確認できなかった。番号・cutoffの公開記録は訂正原典や業務receipt/QAを代替しない。|
+
+後着HQ P351・Build P344にP373完全tupleはあるが、開始cutoffには遡及しない。事業16–50 P362はcommit時刻上はP373後だが完全tupleを確認できない。B51 P407はP373を参照する一方、代替検証追記である。事業1–15 P362と商業P352はP373のcommit時刻より前。したがってレーン別の収載判定を混ぜない。ここで確認した参照は公開Git文書間の照合であり、業務原票やprivate receiptの独立受領確認ではない。
+
+### Windows原票・未取得・境界
+
+今回実読したGit文書から、新しいWindows原票bytes、private manifest/receiptまたは独立した受領記録は確認できなかった。11群の受領済み・未受領の内訳と総受領数は原票/受領記録で独立確認できず、件数を推測していない。各群のhash・size・取得UTC・run/cycle・execution ID・snapshot/mapping照合も未了。CMD1020は `BLOCKED` 維持。適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。
+
+P210 cutoff表不一致とClarify項目4は未解決。P210/P214/P283等の訂正原典、Clarify #4訂正commit/private ref一覧、P266/P267権威時点、owner/claim権威記録、既存7 jobのread-only履歴・receipt・監査・宛先側独立重複照合・7日安定証跡、CORE item 16/19、商業trackerの正規所在・custodian・公式照合日の一次資料、B51通常laneの正規ref・業務本文・証跡、各レーンの参照差・番号差の訂正根拠は未取得または未確認。所在・持ち主を示す原票がない事項について推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。既存未送信キュー、job、runner、モデル、設定は操作・変更していない。
+
+**やりのこしたことは？（巡回374）** Windows原票11群とprivate manifest/receiptの受領・群別照合、CMD1020の根拠原本/適合attestation・issuer ACK・拒否execution原票・receiver確認、P210 cutoff訂正原典、Clarify #4訂正commit/private refs、P214/P283等の訂正根拠、P266/P267権威時点、owner/claim記録、既存7 jobのread-only証跡と7日安定記録、CORE item 16/19権威記録、商業tracker一次原票、B51通常laneの正規ref/本文/業務証跡、各レーン参照差・番号差の訂正根拠の取得・照合が残る。
