@@ -8797,3 +8797,62 @@ P280確認後の測定で、BuildはP280、B1はP300、B51代替はP331、CORE�
 **やりのこしたことは？（巡回287）** P210訂正原典、Clarify項目4の矛盾訂正とprivate ref全件一覧、P266/P267の権威記録、参照差の作成元証跡、各部門owner/claim・業務原票・receipt/QA、B51通常lane、商業tracker原票、Windows原票11群/CMD1020、既存7 jobのreceipt・監査・宛先側重複照合・7日安定記録の取得と照合。HQ P287以降のcutoffを継続確認する。Build P280、B1 P300、B51代替P331の後着cutoffは今回別々に記録済み。
 
 やりのこしたことは？
+
+## 巡回288 — Build P280と最新部門cutoffの照合（2026-12-04 JST）
+
+### 巡回287完了SHAの照合
+
+開始時の`git ls-remote`でHQ先端`f7813ce6f17291fa4db85b199ae0d1ed978330f5`を実測し、巡回287完了報告SHAと一致した。親は`3df90431ca1d69b408ededb86d65a7b09ccafc78`、subjectは`Record patrol 287 independent cutoff verification`、`codex/returns/hq.md` blobは`b9f3f78e0c16907ffbecd1b12290b82ac5d5183b`。完了本文の巡回287節を実読し、報告された開始・後着cutoffと照合した。
+
+### 開始時に実測・fetchしたcutoff
+
+開始時`git ls-remote`の各refからfetchし、次のcommit、親、path/blobをtreeと照合した。以下はGit文書の参照確認であり、業務原票、画面上の完了状態、独立受入の確認ではない。
+
+| lane / cutoff | commit / parent | 実読path — blob | 照合結果 |
+|---|---|---|---|
+| HQ P287 | `f7813ce6f17291fa4db85b199ae0d1ed978330f5` / P286 `3df90431ca1d69b408ededb86d65a7b09ccafc78` | `codex/returns/hq.md` — `b9f3f78e0c16907ffbecd1b12290b82ac5d5183b` | 前回報告SHA・parent・本文blobが一致。P287節内のcutoff表も実treeと照合した。 |
+| Build P280 | `f7c877ada6e4760be1d0bba366417d7b4e76272f` / P279 `b053f58bdab0c410e05e2a6b873bb30fdea9363a` | `codex/returns/build-out/patrol-280.md` — `60f1e9a5d806202c65003933e6016fa6014a6098` | 全文を実読。P279を基準cutoffとして記し、別節でCORE P305・B1 P300・B51代替P331を後着として記録。後着参照の値は各実treeと一致。 |
+| 事業1–15 P300 | `62ed0285490841fd3342b8400205b6a5c01cf9c6` / P299 `d417cdd74a7d9cfb560a34ca0269e31ea779e47d` | `codex/returns/businesses-1-15.md` — `0a61071c3acb83529be2125d7a2124baaa028e7f` | P300本文・親・blobを照合。P300の後続参照は部門文書の記録として扱い、業務原票・受入とは扱わない。 |
+| 事業16–50 P299 | `d21ed2e212a6dceafbb29220cb60b19ffb68522e` / P298 `6204e6759086a4587bc131113d920f16e9538e8d` | `codex/returns/businesses-16-50.md` — `ee6ed9655e95253e325e25c40536db612e7af90b` | P299でP298のBuild/HQ参照をP277/P284に対応づけ直した説明を確認。P298の作成元を変更する訂正commit・権威原典は未確認。 |
+| 事業51–100代替 P331 | `f5450d78a840ceae56e6c6661d9e154767dc4f08` / P330 `2c13ee8139c3e9c7ff14cd923d3df433ac3ebcdf` | `codex/returns/businesses-51-100-patrol331.md` — `c5b6ce6678baf144611f53f6674ab533e2c48f96` | 10行の要旨を実読し、P330の参照識別子を照合。代替laneのみ。通常lane・個別業務原票の証拠ではない。 |
+| 商業 P301 | `0fdf984f3c0da7cbe00cefd049875987c96b2d67` / P300 `3788ab5dc46240df37b508e2dbc5c9fe25a8bec4` | `codex/returns/commercial-execution.md` — `0eaf879894af11aabb8febf9bd1df3cdb954d117`; `codex/returns/commercial-owner-handoff.md` — `8fb9e188f44ebf5363f9d595a515df14c3f89ee3`; `divisions/commercial-execution.md` — `bc673134adc99ed4e6c148cc0457a9469e43a821` | 3文書の実treeを照合。tracker正本・custodian・公式照合日の業務原票は未取得。 |
+| CORE P305 | `ff914eea97372c884be041cadd5fa4fc4435f8c9` / P304 `abcd22bec0d43ba1c7058946f47c2a47a330bfd1` | `codex/returns/core.md` — `8da121ca22a80fa61630dddc71209528468afbd7` | P305本文とblobを照合。Windows 0/11・CMD1020 `BLOCKED`はCORE返却の記載として確認し、原票受領済みとは扱わない。 |
+| Clarify | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / parent `ccc8589c4e5fc772719e2d57dea8f46864193343` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | tipと履歴/jobs/CMD1020の記載を実読。項目4の矛盾を解く別訂正commit・private ref全件一覧は確認できない。 |
+
+### Build P280の後着参照と巡回287記録の訂正
+
+Build P280本文は、P279の開始cutoff表とは別に、CORE P305、事業1–15 P300、事業51–100代替P331の後着節と表を持つ。そこに記載された各commit/parent/path/blobは上表および実treeと一致した。HQ P287本文にもB1 P300・B51代替P331の行があり、両SHA、parent、path、blobを実物と照合した。よってこの3件はBuild P280内に収載されており、P280外の未収載扱いにはしない。
+
+訂正記録：巡回287本文には「P280自体がそれらを収載したとは扱わず」との記述があるが、これはP280 `patrol-280.md`を実読した結果と一致しない。P280の開始cutoff表と、同じ本文内の後着節を区別できていなかった記載であり、本巡回で訂正する。P280の初期表にB1 P299/B51 P330があることは、その後着節にあるB1 P300/B51 P331の収載を否定しない。今回の確認もGit文書参照の照合に限り、業務証跡や受入の主張には広げない。
+
+### 作業中の後着 — B51代替P332
+
+再`git ls-remote`でB51代替がP331からP332へ進んだため、P332を別cutoffとしてfetchし、10行の本文を実読した。commit `ee6a9be08e39f1f59da063a321aa689dc57fefdb`、parent P331 `f5450d78a840ceae56e6c6661d9e154767dc4f08`、subject `docs: record businesses 51–100 patrol 332`、`codex/returns/businesses-51-100-patrol332.md` blob `f7d902d14f5b6a94c5ef6dfc400ec7c6849d450e`。P332はBuild P280とHQ P287が記載するP331のcommit・parent・path・blobを挙げている。各参照をBuild P280、HQ P287、B51 P331実treeと照合し、一致した。P332本文はP210不一致、既報数の根拠、個別事業/item08の業務原票、通常lane等を未取得としている。代替lane文書の確認であって、通常laneや業務原票の確認ではない。
+
+P332到着後の`git ls-remote`ではBuild P280、HQ P287、B1 P300、B16 P299、Commercial P301、CORE P305、Clarify tipは不変で、B51代替のみP332に前進していた。HQ P288は今回の追記前には未着・未読。先端測定を超えて未着分を推測していない。
+
+### 作業中の後着 — B1 P301、Commercial P302、CORE P306
+
+後続の再測定ではB1・Commercial・COREが初回cutoffより前進していたため、各tipをfetchし、別cutoffとして実本文・treeを照合した。BuildはP280、B16はP299、B51代替はP332、HQはP287のまま。以下はGit文書参照の照合であり、業務原票・owner/claim・受入の独立証明ではない。
+
+| lane / cutoff | commit / parent | 実読path — blob | 照合結果 |
+|---|---|---|---|
+| 事業1–15 P301 | `963ff445cbda08a21fc4eab02feee2a5b4e6d404` / P300 `62ed0285490841fd3342b8400205b6a5c01cf9c6` | `codex/returns/businesses-1-15.md` — `6ce2c1beadc29cbeb6f2fd4991d98ae79058981e` | P300との差分・P301節を実読。P301本文の後続cutoff表にはCommercial P302とCORE P306を記載し、各SHA・parent・path/blob値は実treeと一致。これはGit文書の参照確認で、P297参照欄やCORE説明欄の作成元訂正、各案件原票の取得を示さない。 |
+| 商業 P302 | `3ae281d5891d5d9d976156e4a8a8388b54962d06` / P301 `0fdf984f3c0da7cbe00cefd049875987c96b2d67` | `codex/returns/commercial-execution.md` — `c5e3faf5c377a39985a8c81918a8b7f10e288602`; `codex/returns/commercial-owner-handoff.md` — `62b594664083e60067e625c626f56648cbc1f640`; `divisions/commercial-execution.md` — `4e874b3b64b7a363ec8082fe63e2101f1fd22551` | P302差分を3文書で実読し、commit treeの3 blobと一致。各P302節はP300・P299などの参照を扱い、P300の本文識別子を引用する行は実物と一致。P302はP297/P298の不一致原典や業務trackerの正規所在・custodian・公式照合日の根拠を新規に提示しない。本文中のDrive検索・改訂情報も、本人の公式照合日・行単位監査とは区別されている。 |
+| CORE P306 | `be5d6aa2fc6e2b5061953f10b2af42ee028c19e4` / P305 `ff914eea97372c884be041cadd5fa4fc4435f8c9` | `codex/returns/core.md` — `cd6d3560abe4f6d9f586a401bf7774c86f454331` | P306追記を実読し、P305 parentとtree blobを照合。P306はP305完了を再記載し、B1 P300およびBuild P280/HQ P287/P331等のcutoff表を含む。本文上のcommit/path/blob値は参照先の実treeと照合した範囲で一致する。一方、P297のCORE見出し・説明差は未訂正、P210訂正原典・Windows原票11群/CMD1020の原本・owner/claim・job証跡は未取得。 |
+
+後着測定時にBuild P280、HQ P287、B16 P299、B51代替P332、Clarify tipは変化していなかった。B1 P301本文はP302・P306を後着として記録し、各対象の実treeと一致。CORE P306にはB51 P332の完全参照を収載したと確認できず、P332要旨にもCORE P306の完全参照はない。P302およびP306の本文参照があることを、tracker実査・業務証跡・受入へ拡張しない。
+
+### 最終再測定で到着 — Build P281
+
+追記内容確認後の再`git ls-remote`でBuildがP280からP281へ進んでいたため、P281をfetchし全文を実読した。commit `0a75c94b404f84acc5a59c429d23921b970784c5`、parent P280 `f7c877ada6e4760be1d0bba366417d7b4e76272f`、`codex/returns/build-out/patrol-281.md` blob `8a2877054f1e655062220bcb0f137b4834f610ff`。P281本文の表はBuild P280、HQ P287、B1 P300、B16 P299、B51代替P332、Commercial P302、CORE P305をcutoffとして掲げ、その値と対象treeを照合した。P281の記録cutoffにはB1 P301とCORE P306が含まれていない。今回の実測では両commitが現行tipで、B1 P301本文にP302/P306の参照表がある。Build P281の測定時点・公開時刻は独立に確定できないため、この差は「Build P281表の記録範囲と今回実測tipとの差」として記録し、収載済み・未収載の過去状態へ推測で遡及しない。
+
+### 継続未取得と境界
+
+- P210訂正原典、Clarify項目4の矛盾訂正とprivate ref全件一覧、P266/P267権威記録、参照差の作成元証跡は未取得。B16 P299の説明追記はP298原表の作成元訂正原典ではない。
+- 部門別owner/claim・業務原票・receipt/QA、B51通常lane、商業trackerの正規所在・custodian・公式照合日の原票は未取得。
+- Windows原票11群/CMD1020正式証跡、既存7 jobのreceipt・監査・宛先側独立重複照合・7日安定記録は未取得または未成立。返却文書内の0/11・`BLOCKED`を独立実査とは扱わない。
+
+本巡回は公開Git文書・commit/parent/path/blob・cutoff参照の照合に限定する。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。未取得を推測で埋めていない。job・queue・モデル・設定変更なし。
+
+**やりのこしたことは？（巡回288）** P210訂正原典、Clarify項目4の矛盾訂正とprivate ref全件一覧、P266/P267の権威記録、参照差の作成元証跡、各部門のowner/claim・業務原票・receipt/QA、B51通常lane、商業trackerの正規所在・custodian・公式照合日原票、Windows原票11群/CMD1020、既存7 jobのreceipt・監査・独立重複照合・7日安定記録の取得と照合。HQ P288以降、Build P281以降および各部門のさらに後着cutoffは、本追記時点で未確認。
