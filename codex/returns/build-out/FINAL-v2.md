@@ -5928,3 +5928,8 @@ push前再測定で後着したB51代替P374 `e5158499c5c0f874d315e24b5a4f4f2a77
 ## 巡回318 cutoff追記
 
 巡回317報告SHA `5cd9071e4522dd1e0a582cb1660399df47ac4ddd` は開始時build-out先端と一致。開始cutoffはHQ P324、B1 P338、B16 P336、B51代替P380、商業P331、CORE P350。後着HQ P325・CORE P351を別cutoffで本文実読。P210/Clarify #4とP372参照差は未解消。詳細`patrol-318.md`。
+
+
+## 巡回319 cutoff追記
+
+巡回318報告SHA `6c569cbd12aaae09e492f1008ad90e7f7a2189d2` は開始時build-out先端と一致。開始cutoffはHQ P325、B1 P338、B16 P337、B51代替P380、商業P332、CORE P351。作業中後着のB51代替P381を別cutoffで実読。P381本文がP380報告SHAについて指摘する値の不一致は未解消として記録。P210・Clarify #4未解決。詳細`patrol-319.md`。
