@@ -10937,29 +10937,30 @@ STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。
 
 ### 開始時cutoff
 
-開始時に `git ls-remote` で実測した各refからfetchし、commit、parent、Git時刻、対象本文path/blob、およびP349の完全SHA記載を照合した。P349 tupleはSHA `f330e23e3b95f3aaa449abafbfe22d59a2bd0d52` / parent P348 `8bcee5e919f67b236b53c611ed174b8a36041d74` / `codex/returns/businesses-16-50.md` blob `a12fa50ecc13e69954989d9ce9ead025b79cd588`。
+開始時に `git ls-remote` で実測した各refからfetchし、commit、parent、Git時刻、対象本文path/blob、およびP350の完全SHA記載を照合した。P350 tupleはSHA `a215ca77cc3733327a6ffc261fdd470ebf91d896` / parent P349 `f330e23e3b95f3aaa449abafbfe22d59a2bd0d52` / `codex/returns/businesses-16-50.md` blob `d885160205d8292b1bc57da48d3755fb9d0ced4f`。
 
-| レーン / 開始cutoff | commit / parent / Git時刻 | 実読path — blob | P349参照の確認 |
+| レーン / 開始cutoff | commit / parent / Git時刻 | 実読path — blob | P350収載の確認 |
 |---|---|---|---|
-| Build P330 | `b7967676776daeab806a0e27f4cdcd143bbb88be` / P329 `5379bc34c126b72156e5154a13635c92d53db919` / 22:00:26 JST | `codex/returns/build-out/patrol-330.md` — `d19c27b8d5c26731562834e284c01e474893b205`; `acceptance/checklist-20.md` — `a266cf34b83921dbd9f32b8a6f318953a8a302c1`; `codex/returns/build-out/FINAL-v2.md` — `1152833f9ead44acc0b8a02fb758b6c961e118dd`; `codex/returns/build-out/checklist-proposal.md` — `a6cf4e1f7f8517f2d13e451452facdc6695ab79b`; `codex/returns/build-out/jobs-dossier.md` — `a0c88211c2fd3979e9a69262aa3436cf51f5df07`; `codex/sessions/registry.md` — `9859bd020b57b4a9f20da6f71c57b91d88353d01`; `operations/stability-ledger.md` — `c659132f608bd0012313cece2cb86a035566054e` | P330集約本文にP349完全SHA・parent・path/blobを確認。ほかの同commit更新文書も実読・blob照合。 |
-| HQ P339 | `b24368364441b3f3e758cf93929dd1badeb7a230` / P338 `389020fb692960324db14dfeffdb63b5a69f0ceb` / 22:04:50 JST | `codex/returns/hq.md` — `0ee609a96930436d6a5dac4f9abfd64cfe52f3e7` | P349完全tupleを本文で確認。 |
-| 事業1–15 P351 | `76c586e80ce18c415c5b9b6abf6e04d928e4c0c2` / P350 `ccda8a454e137b7510f7280e706a838834820acb` / 21:50:06 JST | `codex/returns/businesses-1-15.md` — `db2f81fd21df0aa62d9f0405d8e5d8f82d60610c` | P349 commitより前のcutoff。P349 SHAなし。 |
-| B51代替 P395 | `e8d425c54987f78bac9e2b9aa7b0cd6743b6ce09` / P394 `d7a2e2d2123b7849cda3a2d7cc67280ae0d203a4` / 21:51:34 JST | 代替 `codex/returns/businesses-51-100-alt.md` — `606ee997aff0111cc1aa0837ad10e32572a5a859`; 通常path `codex/returns/businesses-51-100.md` — `88e54edfef2845a68937cdfed037e07e70a2d5c9` | P349 commitより前。P349完全tupleなし。代替laneを通常laneの証拠とは扱わない。 |
-| Commercial P345 | `29ee775e1f06e94e7ebb1a4581fda65c0341b7bd` / P344 `04c453f0a7b690179d611cbb2ebe9bf21113eab3` / 21:55:31 JST | `codex/returns/commercial-execution.md` — `176f50923bc2b14d46fd42aabbccfe1609510238`; `codex/returns/commercial-owner-handoff.md` — `b5de7fa0998cdc495b9c8ce52cf09439ea92d54b`; `divisions/commercial-execution.md` — `b8d0523461adf147f95b1fe0ea336d4b40ee5032` | P349 commit後のcutoffだが、3文書にP349完全SHAの記載は確認できず。tracker正本の独立証明でもない。 |
-| CORE P363 | `0ae2046c74e52f43c37f7a07beed63201c5cb767` / P362 `f7ea870beef9a730577afa734e3485be39e5b243` / 21:56:47 JST | `codex/returns/core.md` — `3b3930cc78ba1150d6301bc0c9e528674df8deff` | P349完全tupleを本文で確認。公開文書上の参照であり、独立業務証跡ではない。 |
+| Build P331 | `f74dbb8937fa29480dd76c4b108358efd359164a` / P330 `b7967676776daeab806a0e27f4cdcd143bbb88be` / 22:21:07 JST | `codex/returns/build-out/patrol-331.md` — `0e35139646aef0b84b4f05a9080522ed765684ac`; `acceptance/checklist-20.md` — `2e1195946ad3620be61c6c0ba329e46f9705e805`; `codex/returns/build-out/FINAL-v2.md` — `825d73ca95e8d3b268d8af5757830b0870bfa4dc`; `codex/returns/build-out/checklist-proposal.md` — `2d39805851bcf2f2a043ec00eac8a6104f8a7b4a`; `codex/returns/build-out/jobs-dossier.md` — `dd431b84038a773cd073f03bdaddf466f7c0b4a1`; `codex/sessions/registry.md` — `429d280bee2f8df573a7431133030fb713ba5c7a`; `operations/stability-ledger.md` — `85f53531cd8087f81e8d5fc15df879db0646adf8` | P350完全tupleを `patrol-331.md` とFINAL-v2に確認。同commit更新文書のblobも照合。 |
+| HQ P340 | `bccfc492165a69729f6d72ccaabad6acf222eab7` / P339 `b24368364441b3f3e758cf93929dd1badeb7a230` / 22:14:56 JST | `codex/returns/hq.md` — `56d53bf9fc0d0871ba2346832a9bf071133c67e1` | P350 commitより前のcutoff。P350 tupleなし。 |
+| 事業1–15 P352 | `6b6dcf2d1bcef196a85a32a594c4fb74ce848820` / P351 `76c586e80ce18c415c5b9b6abf6e04d928e4c0c2` / 22:19:02 JST | `codex/returns/businesses-1-15.md` — `592ce0a5e4e7dd9288e5fa482819c77808482ec1` | P350完全tupleを確認。一方、P350本文のP351 cutoff説明の矛盾も指摘し、訂正原典未取得と記載。 |
+| B51代替 P396 | `30dca12c1bcbfbc718111683b7c35963f2556843` / P395 `e8d425c54987f78bac9e2b9aa7b0cd6743b6ce09` / 22:13:58 JST | 代替 `codex/returns/businesses-51-100-alt.md` — `bf8487950c1b3a65bc3a801c367ec70a4232c59c`; 通常path `codex/returns/businesses-51-100.md` — `88e54edfef2845a68937cdfed037e07e70a2d5c9` | P350より前のcutoffでP350 tupleなし。代替laneを通常laneの証拠とは扱わない。 |
+| Commercial P346 | `f55080509edc4bd6836a6f80350febeec6449a95` / P345 `29ee775e1f06e94e7ebb1a4581fda65c0341b7bd` / 22:17:05 JST | `codex/returns/commercial-execution.md` — `af55cfb6fa11f3fc6b98d5cca7fbd233c626c81b`; `codex/returns/commercial-owner-handoff.md` — `78fbf1dd504528514ac78d5a7092683616b674d9`; `divisions/commercial-execution.md` — `46edd7a42697f778b1951340516b47759a6640e0` | P350 commit後だが、3文書にP350完全SHAなし。tracker正本の独立証明でもない。 |
+| CORE P364 | `674cc2619fe00a0a2de472173b6a0a3c169c0f2e` / P363 `0ae2046c74e52f43c37f7a07beed63201c5cb767` / 22:18:27 JST | `codex/returns/core.md` — `bfe06930f7f73975c74cf3b7362cd007c222ed01` | P350完全tupleを本文で確認。公開文書上の参照で、業務原票・QAの独立証拠ではない。 |
 
-したがって、開始cutoffのBuild P330・HQ P339・CORE P363にP349の完全公開tupleを確認した。Commercial P345はP349後のcommit時刻だが完全SHAを確認できず、B1 P351とB51代替P395はP349より前のcutoffなので、この時点の未収載は後着文書の未反映と区別する。P395の代替pathから通常B51 laneのref・本文・業務証跡を推定していない。
+P350 cutoffとの比較では、開始cutoffのBuild P331、B1 P352、CORE P364はP350 commitより後である。Build P331とCORE P364にはP350完全tupleを確認し、B1 P352もP350 tupleを記録している。ただしB1 P352はP350本文内のP351 cutoff記述差を未解消として指摘する。HQ P340とB51代替P396はP350より前。Commercial P346はP350後だが完全SHAの記載なし。B51代替refから通常laneのref・本文・業務証跡を推定していない。
 
 ### 作業中に後着したcutoff
 
-開始cutoffを読んだ後の再測定では一度、対象refの前進はなかった。その後、コミット前の再測定でHQがP339からP340へ、B51代替がP395からP396へ進んでいたため、fetchして別cutoffとして本文・parent・path/blobを確認した。
+開始cutoffを読んだ後の再測定では一度、対象refの前進はなかった。その後、再測定でB51代替refがP396からP397へ前進したため、fetchして別cutoffとして本文・parent・path/blobを確認した。
 
-| レーン / 後着cutoff | commit / parent / Git時刻 | 実読path — blob | P349参照の確認 |
+| レーン / 後着cutoff | commit / parent / Git時刻 | 実読path — blob | P350収載の確認 |
 |---|---|---|---|
-| HQ P340 | `bccfc492165a69729f6d72ccaabad6acf222eab7` / P339 `b24368364441b3f3e758cf93929dd1badeb7a230` / 22:14:56 JST | `codex/returns/hq.md` — `56d53bf9fc0d0871ba2346832a9bf071133c67e1` | P349の完全SHA・parent・path/blobを記載。公開文書上の収載。 |
-| B51代替 P396 | `30dca12c1bcbfbc718111683b7c35963f2556843` / P395 `e8d425c54987f78bac9e2b9aa7b0cd6743b6ce09` / 22:13:58 JST | 代替 `codex/returns/businesses-51-100-alt.md` — `bf8487950c1b3a65bc3a801c367ec70a4232c59c`; 通常path `codex/returns/businesses-51-100.md` — `88e54edfef2845a68937cdfed037e07e70a2d5c9` | P396本文にP349完全tupleは確認できず。代替laneのみで、通常B51 laneのref・本文・業務証跡ではない。 |
+| B51代替 P397 | `0e17d758a8fc0aa7f217adbd7f222ec8803f0d75` / P396 `30dca12c1bcbfbc718111683b7c35963f2556843` / 22:24:41 JST | 代替 `codex/returns/businesses-51-100-alt.md` — `9aedaf5f969850a1e2f577f87319ff2d2469f6bf`; 通常path `codex/returns/businesses-51-100.md` — `88e54edfef2845a68937cdfed037e07e70a2d5c9` | P350完全tupleは確認できず。代替laneであり通常B51 laneのref・本文・業務証跡ではない。 |
+| Commercial P347 | `ea492f5cc2660b36ab409c9bbf96d4e11af7cb01` / P346 `f55080509edc4bd6836a6f80350febeec6449a95` / 22:26:35 JST | `codex/returns/commercial-execution.md` — `b533d64891a35260a8d6c84cc96fb8d38fe84b68`; `codex/returns/commercial-owner-handoff.md` — `a8a096477ee408286d14b24152042f2f8c936b8e`; `divisions/commercial-execution.md` — `357e8da29ffdc4fee8430aa1f65c9a6aef188864` | 3文書でP350の完全tupleを確認。公開文書上の参照で、tracker正本・独立業務証跡ではない。 |
+| CORE P365 | `b827aff4aab09502441d56b2602e1fd81be40564` / P364 `674cc2619fe00a0a2de472173b6a0a3c169c0f2e` / 22:29:27 JST | `codex/returns/core.md` — `e0616a660de57c5e494cde80cc4ef7de0d7636d2` | P350完全tupleを確認。公開文書上の参照で、業務原票・QAの独立証拠ではない。 |
 
-HQ P340の本文・blobとB51 P396の本文・blobを確認した。P396の本文にはP395のP349言及はあるが、P349完全tuple自体はない。
+P397代替本文を実読したが、P350の完全SHA記載は確認できなかった。通常pathのblobは不変で、通常laneの本文・業務証跡は未確認のまま。
 
 ### 未取得・未解決と制約
 
