@@ -89,3 +89,13 @@ subject番号差：指示では今回の前回報告を巡回383と呼ぶが、�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？** 公式最新照合日と正規tracker/custodian/ACL・assignment/claim・audit原票の取得および本部照合。P210・Clarify項目4の権威原典と訂正根拠。B51通常lane、Windows原票11群・CMD1020、既存jobの監査・receipt・宛先・7日安定証跡の確認。
+
+## 巡回385 — 巡回384完了本文とsubject番号差の照合
+
+開始時の `git ls-remote` による `codex/commercial-return` 先端 `86634801065f751a945e5db8c0aaf5ef18581c06` は指示記載の巡回384報告SHAと一致し、fetch後HEADも一致した。対象commit `86634801065f751a945e5db8c0aaf5ef18581c06` の親は `42fc85679cf03bec27b392224d8e138063cf9593`、subjectは `Record patrol 383 self-audit`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathは `codex/returns/commercial.md`、commit時点のblobは `7cb4754469eb5829f965305897c95c7aca55ec5a`。巡回384節の完了本文、parent、path/blobをGit実体と照合した。
+
+subject番号差：指示では前回完了を巡回384と呼ぶが、対象commitのsubjectは巡回383、commercial.mdの節見出しは巡回384。前段のcommit subjectと見出しにも同様の番号差が記録されている。いずれも未解決の表記差として維持し、根拠なく番号を付け替えていない。
+
+公式最新照合日は未取得。P210 cutoff表の不一致とClarify項目4は未解決のまま。正規tracker/custodian/ACL、assignment/claim、公式照合日field・audit原票の本部照合、P210・Clarify項目4の訂正根拠、B51通常laneの独立証跡、Windows原票11群・CMD1020、既存jobの監査・receipt・宛先・7日安定証跡も未取得または未確認。未取得事項は推測で補っていない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？** 公式最新照合日と正規tracker/custodian/ACL・assignment/claim・audit原票の取得および本部照合。P210とClarify項目4の権威原典・訂正根拠。B51通常laneの業務証跡、Windows原票11群・CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡。
