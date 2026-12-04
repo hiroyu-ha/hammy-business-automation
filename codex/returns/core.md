@@ -8796,3 +8796,40 @@ P298本文を実読した範囲では、Windows原票11群・private manifest/re
 - P283 parent値の作成元訂正根拠と、P214訂正注記／付録の作成元path/blobを確認する。
 - P293後着注記・P294基礎/追記の完全SHA/path/blobをCORE P298へ収載した一次的な記録は確認できていない。必要なら該当する後着cutoff文書の完全な実読・照合を継続する。
 - Build P274はP298前cutoff、B51代替P323は間接言及に留まる。後続cutoffでの完全収載確認は未実施。
+
+## 巡回300 — P299完了照合と受入未取得・後着cutoffの更新
+
+### 開始先端と巡回299の実読照合
+
+開始時の`git ls-remote origin refs/heads/codex/core-return`は`ac1446980f2b7403a9d6be814fe7615e38b70ecd`。指示の巡回299報告SHAと一致し、fetch後のHEAD・origin refも一致した。commit parentはP298 `6ec4f76167607bd5606365773906e2ec668fdf7e`、`codex/returns/core.md` blobは`175687d0817b065ad73513f1c79e5b1ebfd979a8`。巡回299本文を実読し、P298先端・blob照合、後着cutoffの収載差、未取得状態、やりのこしを確認した。指定identityは`LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 現在取得できた後着cutoff
+
+各refは個別cutoffとして読んだ。`P298収載`はその返却本文上の参照確認であり、業務原票の取得・検証ではない。
+
+| lane / cutoff | commit / parent | 実読path — blob SHA | P298・受入状況 |
+|---|---|---|---|
+| HQ P282 | `3b238bcc47a9de226202ed12d36e0c7a137a5dd8` / P281 `72d03478bac8898d27be6597acde15ee9ca357f0` | `codex/returns/hq.md` — `89fc155397e2833bae7a0f15989434291a5edc3e` | P298の完全SHA・parent・path/blob記載あり。P298自己申告の未取得・BLOCKED状態を引用し、独立原票取得とは扱わない。|
+| Build P275 | `fd8847525309a420d196c17e962deff5d945918a` / P274 `44f5a3cc1e4512f07c75f73cb93e8e8517b1449d` | `codex/returns/build-out/patrol-275.md` — `9ca2bbebd5eb0bff2b0b1a5e9fa8ba8db94fd770` | 後着欄にP298の完全SHA・parent・path/blobあり。原票11群とCMD1020 issuer/実行/receiver証跡は未取得、CMD1020は`BLOCKED`との記載。|
+| Businesses 1–15 P296 | `9e08d8ad9d0400a444e2844c70eaf0faec40cc27` / P295 `384bf0a7a284dc842c41eb4f95bc18fa549d4d71` | `codex/returns/businesses-1-15.md` — `5b6964f42e8653e08acff248005583958342acdc` | 累積本文にP298の完全参照あり。Windows原票11群/CMD1020証跡は未取得・BLOCKEDとの記載を維持。個別事業の原票受領とは別。|
+| Businesses 16–50 P296 | `341aeedb4cd42d8041ba49af1a6423151ca97ef1` / P295 `9b5893cc3b3a0d3daa2ebf8635d083154a114fbb` | `codex/returns/businesses-16-50.md` — `90047bdbb9fd3ce9ffc594d646f4663ff34a60f8` | 累積本文にP298の完全参照あり。P298本文にB16 P294基礎・追記の完全参照がないとの留保も維持。業務原票は新規取得なしとの記載。|
+| Businesses 51–100 代替P324 | `f91c9b6cd910ff7a1430671d80b9be3d0db82b3f` / P323 `029b9fc88e501326e1b6ca9a14d540ee04cd5fae` | `codex/returns/businesses-51-100-patrol324.md` — `7df47a09f622db5e6ff0330306f690c2cf8cc9a0` | 本文はCORE P298の完全SHA/path/blobを明示していない。代替laneのため通常元laneや業務原票の証拠を補わない。|
+| Commercial P298 | `f1ebf72a77c041bb163e21799e921140c257ba79` / P297 `e530391b3128ef132d4cf4419d4764027337512d` | `codex/returns/commercial-execution.md` — `c51daea010e8e1553d8cdd9c1b0344dbba387cfb`; `codex/returns/commercial-owner-handoff.md` — `2e6afde040ce5a05e013cf975876253b71bc1c3d`; `divisions/commercial-execution.md` — `da5a89fee3123f6c05a3e7c888a1a01ab607e988` | 累積文書にCORE P298参照あり。tracker正本・custodian・公式照合日の原票や顧客業務原票を得た証跡ではない。|
+
+したがって、今回の取得cutoffでP298の完全参照を確認できたのはHQ P282、Build P275、B1 P296、B16 P296、Commercial P298。B51代替P324では完全参照未確認。先行記録のBuild P274未収載はP275後着欄で更新した。いずれも文書収載の確認で、P298以降の業務実績認定ではない。
+
+### Windows原票と未取得項目
+
+巡回299本文には「新たな原票取得なし」とあり、P298本文に基づく11群の受領記録は0/11、CMD1020は`BLOCKED`。今回実読した最新cutoffにも、Windows原票bytes・private manifest/receipt・受領側再hashの提示はない。よって群別hash・size・取得UTC・run/cycle・execution ID・snapshot/mappingは未照合のまま記録する。これは公開Gitの返却記載の確認であり、private保存先の独立検索ではない。既存未送信キューには触れていない。
+
+P209/P212→P213対応訂正はCORE P218既存節で確認済み。P214の独立訂正注記／付録の作成元path/blobは引き続き特定できず未確認。P290–P293節とP293後着/P294関連の履歴記載はCORE累積本文に残るが、P298自身にB1 P294・B16 P294の完全SHA/path/blob参照は確認できない。P297→P298の親子・blob差分はP299本文で照合済み。P210訂正原典、owner/claim権威記録、既存7 jobの全履歴・receipt・監査・宛先照合・独立重複照合・7日安定証跡、P283 parent訂正の作成元根拠は今回も未取得。既存job管理面はread-onlyでも今回新たに照会していない。
+
+STOP・HOLD50維持。CMD1020 `BLOCKED`維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。job・モデル・設定変更なし。未取得は推測で補っていない。
+
+### やりのこしたことは？
+
+- Windows原票11群・private manifest/receiptの受領と群別hash・size・取得UTC・run/cycle・execution ID・snapshot/mapping照合（報告上0/11、実機/private保存先の独立確認は未実施）。
+- CMD1020の適合attestation、issuer ACK、拒否execution原票、receiver側確認の取得。取得までは`BLOCKED`を維持する。
+- P210訂正原典、owner/claim権威記録、既存7 jobの全履歴・receipt・監査・宛先側独立照合・7日安定証跡をread-onlyで取得する。
+- P214訂正注記／付録とP283 parent訂正の作成元・根拠を確認する。
+- P293後着注記・P294基礎/追記の完全SHA/path/blobをCORE P298に含む後続cutoffで確認する。Build P275はP298を収載済み。B51代替P324での完全収載は未確認。
