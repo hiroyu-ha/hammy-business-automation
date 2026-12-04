@@ -6067,3 +6067,5 @@ commit直前の後着SHA-only：HQ `03a381106d2d475a0e0cce256ce1c130490ee3c1`、
 
 巡回355 cutoff：前回Build P354報告SHAは開始時先端と一致。6レーン返却本文・Git objectを照合。読了後のHQ/B51/商業/CORE前進はSHA-only未読。P210/Clarify #4未解決、CMD1020 BLOCKED、判定/PASS据置き、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回355節。
 commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` はSHA-onlyで本文未読・未検証。
+
+巡回356 cutoff：前回Build P355報告SHAは開始時先端と一致。指定6レーンの本文・Git objectを照合。P210/Clarify #4未解決、CMD1020 BLOCKED、判定/PASS据置き、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回356節。

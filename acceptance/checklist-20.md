@@ -399,3 +399,5 @@ commit直前の後着SHA-only：HQ `03a381106d2d475a0e0cce256ce1c130490ee3c1`、
 
 巡回355照合：HQ361／B1 P372／B16 P372相当／B51代替P417相当／商業P363／CORE P384の本文・Git tupleを確認。読了後の4 refはSHA-only・未読。P210/Clarify #4未解決、CMD1020 BLOCKED、判定/PASS据置き、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回355節。
 commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` はSHA-only、本文未読・未検証。
+
+巡回356照合：HQ362／B1 P373／B16 P373相当／B51代替P418相当／商業P364／CORE P385の本文・Git tupleを確認。P210/Clarify #4未解決、CMD1020 BLOCKED、判定/PASS据置き、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回356節。
