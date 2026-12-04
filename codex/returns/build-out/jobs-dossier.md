@@ -2372,3 +2372,7 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 ### 巡回373 read-only確認
 
 開始6 cutoff本文から既存7 jobの新規履歴・配信receipt・設定監査・宛先側独立重複照合の一次証跡なし。job/queue/runner/設定変更なし。CMD1020 BLOCKED。詳細：`codex/returns/build-out.md` 巡回373。
+
+### 巡回374 read-only確認
+
+開始6 cutoffと後着5 refの返却本文から既存7 jobの新規履歴・receipt・設定監査・宛先側独立重複照合の一次証跡なし。job/queue/runner/設定変更なし。CMD1020 BLOCKED。詳細：`codex/returns/build-out.md` 巡回374。

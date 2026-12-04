@@ -430,3 +430,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回372照合：公開返却6レーンと後着HQ P379・B1 P390・B16 P390相当・B51代替P435相当・Commercial P381・CORE P402をGit tupleまで照合。業務原票・owner/claim・receipt/QA等の独立証跡がない項目は未確認のまま。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。判定およびPASS区分の変更なし。詳細は `codex/returns/build-out.md` 巡回372節。
 
 巡回373：公開返却6レーンをGit tupleまで照合。独立業務原票・owner/claim・receipt/QA等は未確認のまま。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。判定/PASS変更なし。詳細：`codex/returns/build-out.md` 巡回373。
+
+巡回374：公開返却6レーンと後着5レーンの本文・Git tupleを照合。COREは巡回番号と照合対象SHAの不一致を未解消として記録。業務原票・owner/claim・receipt/QA等の独立証跡は未確認のまま。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。判定/PASS変更なし。詳細：`codex/returns/build-out.md` 巡回374。

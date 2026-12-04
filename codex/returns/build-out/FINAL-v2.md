@@ -6098,3 +6098,5 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回372：巡回371 SHA `e32ec4fd2227fdc564a949e7d7356a4546a579fd` は開始時Build先端と一致。HQ P378・B1 P389・B16 P389相当・B51代替P434相当・Commercial P380・CORE P401を本文/Git tuple照合。HQ P378はP377後の開始cutoff。後着HQ P379、B1 P390、B16 P390相当、B51代替P435相当、Commercial P381、CORE P402も本文/Git tuple確認。強化14非該当。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。詳細：`codex/returns/build-out.md` 巡回372。
 
 巡回373：巡回372報告SHAは開始時Build先端と一致。HQ P379、B1 P390、B16 P390相当、B51代替P435相当、商業P381、CORE P402を本文/Git tuple照合。強化14非該当。後着追加なし。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。詳細：`codex/returns/build-out.md` 巡回373。
+
+巡回374：巡回373報告SHAは開始時Build先端と一致。HQ P380、B1 P391、B16 P391相当、B51代替P436相当、Commercial P382、CORE P402を本文・Git tuple照合。後着B1 P392・B16 P392相当・B51代替P437相当・商業P383・CORE最新refを別cutoff照合。CORE P402/P403番号/対象SHA差は未解消。強化14非該当。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。詳細：`codex/returns/build-out.md` 巡回374。
