@@ -1504,3 +1504,10 @@ HQ P300、B1 P314、B16 P311、B51代替P349、商業P312、CORE P322とClarify�
 最新cutoff HQ P301、B1 P315、B16 P312、B51代替P350、商業P313、CORE P323とClarify固定refを実読。文書参照は業務原票・画面完了・receipt/QAの独立証拠ではない。P210とClarify項目4は未解決。各項目の判定据置き、PASS格上げなし。STOP/HOLD50維持。詳細 `../returns/build-out/patrol-295.md`。
 
 開始後の後着B51代替P351も本文を実読したが、通常laneや一次証跡は追加されず、20項目の判定・PASSは据置き。詳細 `../returns/build-out/patrol-295.md`。
+
+
+## 巡回296
+
+開始cutoff HQ P302、B1 P316、B16 P313、B51代替P351、商業P314、CORE P324を実読。後着B51代替P352も別cutoffで実読した。Git本文の相互参照は業務原票・受領・QA・別画面の完了証拠ではない。P210とClarify項目4は未解決。20項目判定据置き、PASS格上げなし。STOP/HOLD50維持。詳細 `../returns/build-out/patrol-296.md`。
+
+後着B1 P317・CORE P325・B51代替P352も別cutoffで実読。COREのWindows kitは空様式・回収手順で、原票受領の証拠ではない。最新観測cutoffを含めても20項目の判定・PASSは据置き。詳細 `../returns/build-out/patrol-296.md`。

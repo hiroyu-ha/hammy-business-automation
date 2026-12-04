@@ -85,3 +85,18 @@ STOP/HOLD50 is maintained, and CMD1020 remains BLOCKED. See
 The post-start businesses 51–100 alternative P351 cutoff was also read
 separately; it adds no ordinary-lane evidence or primary proof. Checklist
 statuses remain unchanged. See `../codex/returns/build-out/patrol-295.md`.
+
+## Patrol 296
+
+Read the start cutoffs HQ P302, businesses 1–15 P316, businesses 16–50 P313,
+businesses 51–100 alternative P351, Commercial P314, and CORE P324. The later
+businesses 51–100 alternative P352 cutoff was read separately. These Git
+references do not provide missing primary records, UI completion, or receipt/QA.
+Checklist statuses remain unchanged; no PASS was added. P210 and Clarify item 4
+remain unresolved, STOP/HOLD50 is maintained, and CMD1020 remains BLOCKED. See
+`../codex/returns/build-out/patrol-296.md`.
+
+Later cutoffs B1 P317, CORE P325, and businesses 51–100 alternative P352
+were read separately. CORE P325 contains collection instructions and blank
+Windows forms, not the 11 source groups or receipt proof. Checklist statuses
+remain unchanged; no PASS was added. See `../codex/returns/build-out/patrol-296.md`.

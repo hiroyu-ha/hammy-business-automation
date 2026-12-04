@@ -2094,3 +2094,10 @@ HQ P300、B51代替P349相当、CORE P322も運用receipt・監査・宛先event
 実読したHQ P301、B1 P315、B16 P312、B51代替P350、商業P313、CORE P323の公開Git文書は、7 jobのrun/receipt/設定監査・宛先event・独立重複照合・7日安定を示す運用原票ではない。7日安定記録据置き。CMD1020 `BLOCKED`、STOP/HOLD50維持、job/queue/runner操作なし。詳細 `../codex/returns/build-out/patrol-295.md`。
 
 後着B51代替P351も7 jobのrun/receipt/監査・宛先照合・7日安定を示す新しい運用原票ではない。日数据置き、CMD1020 `BLOCKED`、job/queue/runner操作なし。詳細 `../codex/returns/build-out/patrol-295.md`。
+
+
+## 巡回296
+
+実読したHQ P302、B1 P316、B16 P313、B51代替P351/P352、商業P314、CORE P324の公開文書は、7 jobのrun/receipt・設定監査・宛先event・独立重複照合・7日安定を示す新しい運用原票ではない。7日安定記録据置き。CMD1020 `BLOCKED`、STOP/HOLD50維持、job/queue/runner操作なし。詳細 `../codex/returns/build-out/patrol-296.md`。
+
+後着B1 P317、B51代替P352、CORE P325も確認。COREのWindows kitは空様式・回収手順で、7 jobのrun/receipt/監査・独立重複照合・7日安定記録の原票ではない。7日記録据置き、CMD1020 `BLOCKED`、job操作なし。詳細 `../codex/returns/build-out/patrol-296.md`。

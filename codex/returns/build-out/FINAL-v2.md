@@ -5769,3 +5769,10 @@ P210・既知参照差の訂正原典、Clarify項目4/private全ref、owner/cla
 巡回294完了SHA `452c8cbd2a6ca502a317069fb4abe23873b33d46` を本文・commitから確認し、本巡回開始時の `codex/build-out` 先端と一致。14:19頃の旧測定 `93d0bea3dc648f2516d2686d0e84c2f8a3ec7aec` はP294 push前のparent cutoffと区別した。最新の公開Git cutoffはHQ P301、B1 P315、B16 P312、B51代替P350、商業P313、CORE P323。Clarify固定refは不変。P210・Clarify #4、各種原票・監査証跡は未解決・未取得のまま。判定・PASS据置き、STOP/HOLD50維持。詳細 `patrol-295.md`。
 
 作業後着のB51代替P351（`5f94ba817d279776fd2da56a76a106a8265eb393`、本文blob `6e71745f321fc5123c09175639e1dd6e8b0178ce`）も別cutoffで実読した。通常lane・一次証跡・判定変更は追加されず、P210・Clarify #4等は未解決のまま。詳細 `patrol-295.md`。
+
+
+## 巡回296 集約
+
+開始時Build先端 `551e2bbc25c4910f4aa58ab3cfea9a2f169d5357` は巡回295の完了SHAと一致。開始cutoffはHQ P302、B1 P316、B16 P313、B51代替P351、商業P314、CORE P324。作業中のB51代替P352も別cutoffで実読した。文書参照と業務証拠は区別し、P210・Clarify項目4、部門原票、Windows/CMD1020、job・tracker証跡等は未解決・未取得のまま。判定・PASS据置き、STOP/HOLD50維持。詳細 `patrol-296.md`。
+
+さらに作業中にB1 P317、CORE P325、B51代替P352が到着し、別cutoffで実読。CORE P325の固定Windows kitは回収手順・空様式のみで、Windows原票11群は未着、CMD1020証跡も未取得。最終観測tipはBuild P295、HQ P302、B1 P317、B16 P313、B51代替P352、商業P314、CORE P325、Clarify固定ref不変。詳細 `patrol-296.md`。
