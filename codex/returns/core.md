@@ -12014,3 +12014,17 @@ CMD1020は `BLOCKED` 維持。根拠原本/適合attestation、issuer ACK、拒�
 既存未送信キューには触れていない。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。job、queue、runner、モデル、設定の操作・変更なし。
 
 **やりのこしたことは？（巡回404）** P403本文で欠けたP402（報告SHA `ede980c8fa9763387c2c1577034d9b5f15dad9ff`）の完了本文・親・path/blob照合を独立に記録し整合させること、Windows原票11群の受領確認・群別照合と各群metadata照合、CMD1020根拠証跡取得（BLOCKED維持）、P210・Clarify項目4・P214/P283等の訂正原典、owner/claim記録、既存7 jobのread-only証跡と7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383後着HQ/B51本文の取得・照合が残る。
+
+## 巡回405 — 巡回404本文とP402/P403の番号ずれ再点検
+
+巡回404完了本文を実読した。報告SHA `1665b94b3e852076e08aebb9fbf4bc97dd22cdd6` は作業開始時の `git ls-remote` による `refs/heads/codex/core-return` と一致し、fetch後の `FETCH_HEAD` および作業HEADとも一致した。P404の親はP403 `593ed21fd98ab507e984caf187c161796188374d`、変更pathは `codex/returns/core.md`、P404 treeでのblobは `f0b344095e8fe58d306d0c622892fc7a7e859466`。author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+混同されていたSHAと本文を親子順に再照合した。P400 `cf16c8704d6d0aea74da9a426239587b94125cf6` はP399完了本文の記録。P401 `3b29fbd899bdca8d2f7d20d983b6d0e614666425` はP400を親とし、P400完了本文を照合した。P402 `ede980c8fa9763387c2c1577034d9b5f15dad9ff` はP401を親とするcommit（subject `Verify patrol 401 completion record`、`codex/returns/core.md` blob `f90d43cfd45f9af1c56c7fe6be53ce37df34250e`）。P402の本文には「巡回402」としてP401の報告SHA `3b29fbd899bdca8d2f7d20d983b6d0e614666425` を照合し、その親P400 `cf16c8704d6d0aea74da9a426239587b94125cf6` を記録している。この親子・照合対象の対応は整合している。
+
+P403 `593ed21fd98ab507e984caf187c161796188374d` はP402を親とする次のcommit。P403 treeの本文に「巡回402」の重複節が2つあるのは、P402によるP401照合節の重複掲載と、P403の自己点検節の番号誤記である。P403報告SHA 593ed…自体はP403 commitと一致するが、P403本文はP402（ede980…）の完了本文を正しく次回対象として照合した記録になっていない。P404はこの不一致を検出して記録した。今回、P402 commit・親・path/blobと本文を独立に実読し、P402はP401を照合したcommitであり、P403の重複・番号誤記とは区別されることを確認した。過去commitは書き換えていない。
+
+Windows原票11群について、P404の変更はCORE返却本文のみであり、新しい原票bytes/private manifest/receipt/独立受領記録の追加はない。受領数・群別内訳は未確認、群別照合は未了。`codex/returns/core-windows-send-set/06-HQ未取得原票_担当取得経路一覧.md` と `codex/returns/core-windows-operator-bundle/README.md` は資料・役割・経路案と作業領域での未到着を記す既存文書で、実受領証拠ではない。担当役割以上の実名、現行claim、system locator、絶対path、private取得先は原票根拠がなく未確認。hash/size/UTC/run-cycle/execution ID/snapshot-mappingの照合も未了。
+
+CMD1020は `BLOCKED` 維持。根拠原本または適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。P210 cutoff表不一致とClarify項目4は未解決。既存未送信キューには触れていない。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回405）** Windows原票11群の受領数・群別内訳とprivate manifest/receiptの確認、群別原票とhash/size/UTC/run-cycle/execution ID/snapshot-mapping照合、CMD1020根拠証跡（BLOCKED維持）、P210 cutoff表訂正原典、Clarify項目4訂正commit/private refs、P214/P283等訂正原典、owner/claim権威記録、既存7 jobのread-only証跡と7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383後着HQ/B51本文の取得・照合が残る。
