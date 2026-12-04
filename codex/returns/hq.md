@@ -10240,3 +10240,49 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 | B51代替P367 | `72e20d73e00ce81ed258d42cd910595ccfc05c03` / P366 `f5336535c5f2b6c1797cb0f1ff96b061d879c160` | `codex/returns/businesses-51-100-alt.md` — `aa658440dc9d8580a43770ece72de1df9d87f41d` | P367本文・parent/blobを確認。通常lane pathではなく代替文書の更新。通常laneは未確認。 |
 
 P367はBuild P308より後のcommit metadataであり、Build P308への収載とはしない。Gitの文書cutoffは画面完了時刻・業務証跡の代わりではない。
+
+## 巡回316 — P315先端照合と最新cutoffの独立検証（2026-12-04）
+
+### 前回完了本文・開始時HQ先端
+
+巡回315の完了本文を実読した。報告SHA `6ef5f8f27acf64f1725d652a4628f97dbf665058` は開始時の `git ls-remote https://github.com/hiroyu-ha/hammy-business-automation.git refs/heads/codex/hq-return` 実測値と一致し、fetch後の先端も同じ。P315 parentはP314 `ad9160f7d83b49b8e37e8427fd9bf8e86bb964f4`、`codex/returns/hq.md` blobは `0b0bf212be1619a52b91450e780979693e3c6040`。
+
+### 開始時cutoffの本文・parent・path/blob
+
+開始時のref再測定後fetchし、最新のBuild・部門文書を実読してcommit parentとpath/blobを照合した。Git commit metadataは画面上の完了時刻や業務受領の独立証拠とは扱わない。
+
+| レーン / cutoff | commit / parent | 実読path — blob | 確認範囲 |
+|---|---|---|---|
+| HQ P315 | `6ef5f8f27acf64f1725d652a4628f97dbf665058` / P314 `ad9160f7d83b49b8e37e8427fd9bf8e86bb964f4` | `codex/returns/hq.md` — `0b0bf212be1619a52b91450e780979693e3c6040` | 前回完了本文・報告SHAと開始時先端の一致を確認。 |
+| Build P309 | `71b19c2e5e1fbf29cebfb513e48318916302e973` / P308 `22edbe3d6ca61052e969b1a1b22834aa8ea3d2f9` | `codex/returns/build-out/patrol-309.md` — `e3d811e507e2a7a62be85c609014b06cd077585a` | P308の完了SHAと開始時Build先端一致を本文で確認。P309はHQ P315、B1 P331、B16 P327、B51代替P367、Commercial P325、CORE P339をcutoffとして記載し、後着表にB1 P332、B51代替P368、CORE P340、B16 P328、Commercial P326を分離している。 |
+| B1 P332 | `189f2214ac5b6f53a6168970c54ee5f77871d5e8` / P331 `38c7f7dbcbaa6635df4e10351107dced3213f209` | `codex/returns/businesses-1-15.md` — `5f1a1884a32e7d394ad604708240ea8255d18c40` | P332本文・parent/blobを確認。本文は別SHAをP330として案内した不一致に触れるが、実在P330は `7a0574208ce265fd0f18ee4a62946c332ec147cf` / parent P329 `ae21f17b849585a6c3de10e3fb535d6eec50b7ab` / path blob `ae1abafd8379a4df49e81e2d8f4229e8be59bb97`。誤記の作成元は未取得で、原因を断定しない。 |
+| B16 P328 | `f014705129770b6cd552f492fc8359035dea1779` / P327 `67cc1963b0f10ee87770e72437529fe99000308d` | `codex/returns/businesses-16-50.md` — `e418f8c0444ca2511ec738fc3fbea0443a59f0c3` | P328本文・parent/blobを確認。 |
+| B51代替P368 | `719f2298f024fd348d22d9606eebb7d575d4bee4` / P367 `72e20d73e00ce81ed258d42cd910595ccfc05c03` | `codex/returns/businesses-51-100-alt.md` — `a5914b1b3fef1008f3b5a66515385556123be76c` | 代替pathのみ。通常B51 laneのref・本文・業務証跡とはしない。 |
+| Commercial P326 | `465f5c2b431c0ba969aadda62b5bdfb0ffbd4db3` / P325 `0bdc9a80997041bb72f19cfa6916dcb67ab002dd` | execution `4d6974708ed2651dada0df75b3424bc04f4fa9d8`; owner handoff `93d0e6fbe5dbd24225635fc14a23b23f5c9dc95e`; division `440b21f15aeebea8f9195ff89b18c5a4ac885641` | P326本文と3変更blobを確認。P327の完全tuple参照を記載するが、trackerの正規所在/custodian/公式照合日を示す一次原票は未取得。 |
+| CORE P340 | `591c513e5a4fea39f42c7fe4a540703b932c4fe4` / P339 `7ad9f00460662d058a208248d6943b00df12f317` | `codex/returns/core.md` — `0ba8b316367345b7542cf8ea32d329afc8996eb2` | P340本文・parent/blobを確認。P327の完全tupleを公開文書で記録するが、業務原票・Windows受領・CMD1020の独立確認ではない。 |
+| Clarify固定ref | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | ref/blobを確認。項目4の訂正commitとprivate ref全件一覧は確認できず。 |
+
+Build P309はP332に記載されたP330 SHA誤記の実在commitとの差を記録している。Build P309本文にあるB51 P368は代替laneのみであり、通常laneとは区別する。これらはGit文書上のcutoffと収載の確認に限り、画面上の完了状態・現owner/claim・業務原票・receipt/QAの独立確認ではない。
+
+### Build後着のB51代替P369
+
+再測定でB51代替refがP368からP369へ進んでいたため、別cutoffとしてfetch・実読した。P369 `c8da1f309a5adcdbb3ddf87042d08a8061ac9493` / parent P368 `719f2298f024fd348d22d9606eebb7d575d4bee4` / `codex/returns/businesses-51-100-alt.md` blob `fa84708cd734b18fc43879b8d768455b97dcb990`。P369本文はP368のparent・path/blobおよびBuild P309・P315・B1 P332・B16 P328等の文書参照を記録する。P369も代替lane文書であり、通常B51 laneの確認ではない。Build P309より後のcommitであるため、Buildへの収載とは扱わない。
+
+### 継続する未解決・未取得
+
+P210 cutoff表不一致とClarify項目4の矛盾は未解決。P210訂正原典、Clarify訂正commit/private ref全件一覧、P266/P267権威時点記録、既知参照差の作成元訂正証跡、B16 P324/P325番号・SHA差とP329 HQ/Build説明差の権威訂正原典は未取得。各部門のowner/claim・業務原票・receipt/QA、B51通常lane、商業tracker正本・custodian・公式照合日原票、Windows原票11群/CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立重複照合・7日安定記録、画面上の完了状態・時刻も未取得または未確認。P332の本文が報告する誤SHAも、実在P330のcommitとの不一致は確認したが、誤記の作成元は未取得。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job・queue・runner・モデル・設定変更なし。未取得は推測で補わず、未着・未確認は取得済みとしない。
+
+**やりのこしたことは？（巡回316）** P210訂正原典、Clarify #4の訂正commit/private ref全件一覧、P266/P267権威記録、既知参照差の訂正原典、部門別owner/claim・業務原票・receipt/QA、B51通常lane、商業tracker原票、Windows原票11群/CMD1020、既存7 jobの監査・重複照合・7日安定記録、画面上の完了状態・時刻、B16番号/SHA差・P329説明差・P330誤SHAの作成元訂正原典の取得と照合が残る。
+
+### さらに後着 — B1 P333・CORE P341
+
+コミット前再測定・fetchでB1とCOREが前節のcutoffから進んだため、別cutoffとして本文・parent/path/blobを照合した。
+
+| 後着cutoff | commit / parent | 実読path — blob | 確認範囲 |
+|---|---|---|---|
+| B1 P333 | `c9ec51a6f95cddc5400359fcf2a8840b694121e7` / P332 `189f2214ac5b6f53a6168970c54ee5f77871d5e8` | `codex/returns/businesses-1-15.md` — `5fd17b05f4d138e80e2d24c555e6385cc032fe27` | P333本文・parent/blob確認。P210、Clarify項目4、owner/claim・原票・receipt/QAなどの未取得を維持。 |
+| CORE P341 | `28978bccb68b72ef64ce4d3362a2ff726083f7c0` / P340 `591c513e5a4fea39f42c7fe4a540703b932c4fe4` | `codex/returns/core.md` — `c4a696ed924c61993e48c58216c4980ac063d883` | P341本文・parent/blob確認。Windows原票11群・CMD1020証跡未取得、`BLOCKED`を継続。 |
+
+これらはBuild P309以降のGit cutoffであり、Build P309への収載・画面完了・業務受領の証明とはしない。
