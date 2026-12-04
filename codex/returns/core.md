@@ -9191,3 +9191,43 @@ P308本文の記録ではWindows原票受領は0/11。今回取得したGit文�
 - P210・P214・P283の訂正根拠原典、owner/claim権威記録、既存7 jobの履歴・receipt・監査・宛先側照合・7日安定証跡をread-onlyで取得する。
 - HQ/Buildの後続cutoffでP308の収載範囲を確認し、Build P283の初期表とFINAL-v2後着欄、HQ P289とBuild P281実ファイルの説明差を権威ある作成元記録で解消する。
 - 各レーンの既知参照・番号差、P283 parent訂正根拠、B51通常レーンのP300完全参照について、原典を取得して照合する。
+
+## 巡回310 — P309完了照合とHQ/Build後着cutoffの再確認
+
+### P309完了本文・開始時先端の照合
+
+開始時の`git ls-remote --heads origin`で`codex/core-return`先端は`25e0c9b1e98e6ad1b8d2884f8e7d94581054846d`。巡回309の報告SHAと完全一致した。commit parentはP308 `51d2d93a9e3b1826dc210d3c938e7e354640737b`、subject `Record patrol 309 cutoff and evidence gaps`、author/committerは`LPアトリエハマ <lpatorieham@gmail.com>`、`codex/returns/core.md` blobは`2ee555c551817a1489898ee42105ab1678ef3f73`。本文末尾まで実読し、引き継ぎ項目、Windows 0/11の返却記録、CMD1020 `BLOCKED`、STOP/HOLD50、未取得の区別を照合した。これは返却本文と公開Git refの照合であり、private受領や運用証跡の独立確認ではない。
+
+### 最新HQ・Build cutoffと後着分
+
+開始時に全対象refを`git ls-remote --heads origin`で実測し、その先端をfetchした。HQ P290・Build P284は開始時の最新tipとして確認。以下の比較は文書本文とGit objectの確認に限り、業務原票や実行・受領を証明しない。
+
+| lane / observed cutoff | commit / parent | 実読path — blob | P309参照・差分 |
+|---|---|---|---|
+| CORE P309 | `25e0c9b1e98e6ad1b8d2884f8e7d94581054846d` / P308 `51d2d93a9e3b1826dc210d3c938e7e354640737b` | `codex/returns/core.md` — `2ee555c551817a1489898ee42105ab1678ef3f73` | 開始時先端と一致。本文・parent・path/blobを確認。 |
+| HQ P290 | `3cae4a15e01c84ff9bbbab8ac37cbefe45c26fce` / P289 `474857b0d81b2b42353f297815f687ecf769e993` | `codex/returns/hq.md` — `58d2b9927d096eeb5ae494f8bf49e469443bdc12` | 最新HQ本文を実読。P309の完全SHA `25e0c9b1…` は本文で確認できず、P309をHQ検証済みとは扱わない。HQ P290が記録する過去cutoffと後着の区別を維持する。 |
+| Build P284 | `bcb798d8004b0469411c62d52287f8acb44ef0a4` / P283 `4909a201ecbc6a3664c3db9f00f50cfbc2300522` | `codex/returns/build-out/patrol-284.md` — `6e9f0d394f5c3fa5201e5a55e3fcebfc2dfc6b12`; `codex/returns/build-out/FINAL-v2.md` — `fe557b5d57286a628d46ab8a1273808f05714a0c` | P284本文の初期表とFINAL-v2の後着cutoffを分けて実読。FINAL-v2はP309の完全SHA・P308 parent・CORE path/blobを記載し、実treeと一致。これはBuild文書の後着参照であり、HQ検証や原票受入を意味しない。 |
+| 事業1–15 P303 | `d5b9a0f5f7c9d5903b275532093741d77d8167d8` / P302 `2c591308b7e57a8c50e99418d64e6aad5cbbd8e5` | `codex/returns/businesses-1-15.md` — `b1df3dce5805c4a736f4276f7b17ea5784a85f9b` | 最新tip本文を確認。P309の完全SHA参照なし。 |
+| 事業16–50 P302 | `4d2c62fd0ca45b86db93fcdda50b8638c552f92d` / P301 `6856ff75f493fb55eb07349a0d02f2d91fbfaf38` | `codex/returns/businesses-16-50.md` — `3669cfe16ad13863c4d811f97d64500f97ccec9d` | 最新tip本文を確認。P309の完全SHA参照なし。番号・説明欄差の訂正原典は未取得。 |
+| Commercial P303 | `7085cc552af3d0648557e804ac19252d0cc82cd7` / P302 `3ae281d5891d5d9d976156e4a8a8388b54962d06` | `codex/returns/commercial-execution.md` — `b10d9e455ffd949276971513282e64c0b09dade5`; `codex/returns/commercial-owner-handoff.md` — `34504e05e882fc826ead88060f5fd6177247b0f7`; `divisions/commercial-execution.md` — `b6f8b10e55419b1f6c195c439945c341fe802e6f` | 3文書を確認。累積本文のP309/P308等の記載は各文書cutoff内の参照として扱い、商業trackerや業務receiptの独立証拠とはしない。 |
+| Clarify | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | tip不変。CMD1020・job関連の権威原票不足と記載差は未解消。 |
+
+HQ P290のcutoffはP309の完全参照を含まない一方、Build P284のFINAL-v2はP309を後着文書として収載する。この差は文書ごとのcutoff差として記録し、Buildの後着参照をHQ検証済み範囲へ移さない。Build P284の初期表とFINAL-v2の後着記録も同一cutoffとして扱わない。
+
+### fetch後に到着したB51代替P336
+
+fetch後のref再確認で事業51–100 return branchがP335からP336へ進んでいたため、P336を後着別cutoffとしてfetchし、`codex/returns/businesses-51-100-patrol336.md`（blob `7b8b286768b8b87998b53f607dd1125a0b5b0541`）を実読した。commitは`70cb0f24701d29ba69d8156815a793a1d1edb056`、parent P335 `75a789e07cb8fe4ffa8b2e3c16412a828e80be13`。P336はHQ P290でのP334確認と、複数文書中のP334参照を報告する。これは代替laneのcutoff記録であり、通常B51 lane、個別事業の原票、owner/claim、QA/受入を証明しない。ほかの関係refは再測定時に上表のSHAから変化していない。
+
+### 受入状態・継続未取得
+
+P309本文の記録上、Windows原票は0/11。今回実読した公開Git文書にも、private manifest/receiptや11群別hash・size・取得UTC・run/cycle・execution ID・snapshot/mappingを裏づける原票は新たにない。private受領先を独立検索したとは扱わない。CMD1020は`BLOCKED`を維持。attestation、issuer ACK、拒否execution原票、receiver側確認、P210/P214/P283の訂正根拠、owner/claim権威記録、既存7 jobの履歴・receipt・監査・宛先側照合・7日安定証跡、P283 parent訂正根拠、B51通常laneのP300完全参照、各レーンの参照・番号差を解く訂正原典は未取得または未解消。job管理面をread-onlyで確認したとは記録しない。
+
+既存未送信キューには触れていない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし、job/queue/model/settings変更なし。未取得は推測で補っていない。
+
+### やりのこしたことは？（巡回310）
+
+- Windows原票11群・private manifest/receiptの受領と、群別hash・size・取得UTC・run/cycle・execution ID・snapshot/mapping照合（P309本文の記録上0/11）。
+- CMD1020のattestation、issuer ACK、拒否execution原票、receiver側確認の取得。取得までは`BLOCKED`維持。
+- P210・P214・P283の訂正根拠、owner/claim権威記録、既存7 jobのread-onlyな全履歴・receipt・監査・宛先照合・7日安定証跡を取得する。
+- 各レーンの参照・番号差、P283 parent訂正根拠、B51通常laneのP300完全参照について訂正原典を確認する。
+- 次のHQ/Build cutoffを別々に確認する。HQ P290はP309参照を含まず、Build P284のFINAL-v2はP309を後着参照しているため、両者の検証範囲を混同しない。
