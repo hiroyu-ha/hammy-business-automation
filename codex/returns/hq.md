@@ -10304,6 +10304,21 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 
 **やりのこしたことは？（巡回317）** P210訂正原典、Clarify #4訂正commit/private ref一覧、P266/P267権威記録、既知参照差の訂正作成元証跡、部門別owner/claim・業務原票・receipt/QA、B51通常レーンのref/本文/証跡、商業tracker原票、Windows原票11群/CMD1020、既存7 jobの履歴・監査・独立重複照合・7日安定記録、Build P281/HQ P289の権威時点差と後続cutoffの収載確認が残る。
 
+### さらに後着したcutoff — B16 P330・B51代替P371
+
+次の再fetchでB16とB51の返却refが開始時cutoffから前進していたため、追加の別cutoffとして確認した。P317検証開始時に実測した各cutoffを遡及的に置き換えない。
+
+| 後着lane / cutoff | commit / parent | 実読path — blob | 確認範囲 |
+|---|---|---|---|
+| B16 P330 | `4da98888fc94c059b37f3c076e3b6954b2b20001` / P329 `7616fe8f65149a14e81714002c7e72523d8f1a97` | `codex/returns/businesses-16-50.md` — `2f6ad9f71918a9c31d539f9ff6bfb258800c1621` | P330本文・親/blobを実読。P210、Clarify #4、既知番号/SHA差、原票・owner/claim等の未取得を維持。 |
+| B51代替P371 | `51f2bf9cc487e0e586439fd9ae73f07c8fe5353e` / P370 `7ad0f79277da1e1b3e51f8552613282387acb9e7` | `codex/returns/businesses-51-100-alt.md` — `b8afee73fc788d4bad1e1d78a0c38affb1783c83`; 通常path `codex/returns/businesses-51-100.md` — `88e54edfef2845a68937cdfed037e07e70a2d5c9` | P371本文・parent/blobを確認。通常本文blobはP369/P370/P371間で不変。P371も代替文書の更新で、通常laneの更新・通常lane独立ref・通常本文の新規証跡を示さない。 |
+
+Build P311の本文にはB16 P329とB51代替P370までのcutoffがあり、B16 P330およびB51代替P371の完全tupleは同集約本文で確認できない。これら後着文書はBuild P311とは別cutoff。B51 ref `codex/businesses-51-100-return` がP371相当commitを指している実測と、対象commitが代替pathだけを更新した事実を併記し、元レーンの完了とは判定しない。
+
+### さらに後着 — Build P312集約
+
+再測定でBuildがP311からP312へ前進していたため、P312も別cutoffとしてfetch・実読した。Build P312 `1eb6c0a7cd280d4cd9e5ae8672a6b82c3543842e` / parent P311 `55678bc53953f4b0415abeeed3c03f4ba350a066`。`codex/returns/build-out/patrol-312.md` blob `542d9926fd98142fd80186e24d9a9b1d02ce05e4`、`codex/returns/build-out/FINAL-v2.md` blob `14d301a67856a3f23e69fe16b4e4d21c5975df7e`。P312の表はB16 P329・B51代替P370を開始cutoffとしており、作業中後着節でB51代替P371を記録している。B16 P330の収載は本文で確認できない。したがってB16 P330は部門refで確認した独立cutoff、B51代替P371は代替文書の後着cutoffとして区別し、通常レーンの本文や業務原票の確認とはしない。
+
 ### 作業中に実測した後着cutoff
 
 再度の `git ls-remote` とfetchでBuild、B1、COREが開始時から前進していたため、別cutoffとして照合した。Build P311本文は開始時のB1 P333・B16 P329・CORE P341等をcutoff表に記録し、B51代替P370の後着を別表で記録している。後着したB1 P334およびCORE P342はBuild P311本文のcutoffとしては確認できず、後続の別cutoffとして扱う。
