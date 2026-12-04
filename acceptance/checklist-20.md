@@ -145,3 +145,9 @@ Read HQ P306, businesses 1–15 P320, businesses 16–50 P316 and its Git tip P3
 巡回300後着cutoff（B1 P323/B16 P319/B51代替P357/CORE P331）を本文確認。原票、owner/claim、receipt/QA、通常B51 lane、P210訂正原典、Clarify #4訂正、Windows原票11群、CMD1020証跡、job監査・7日安定記録、商業tracker正規情報は未取得のまま。既存20項目の判定変更・PASS格上げなし。STOP/HOLD50、CMD1020 BLOCKED維持。詳細 `codex/returns/build-out/patrol-300.md`。
 
 追加後着HQ P307/B16 P320/商業P319も本文確認。一次証跡による未取得項目の解消なし。20項目判定変更・PASS格上げなし。詳細 `codex/returns/build-out/patrol-300.md`。
+
+## 巡回301
+
+HQ P307・B1 P323・B16 P320・B51代替P357・商業P319・CORE P331の本文をcutoff別に実読。20項目の判定変更・PASS格上げなし。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。詳細 `codex/returns/build-out/patrol-301.md`。
+
+後着B51代替P358・CORE P332もcutoff別に確認。新しい一次証跡による項目解消なし、判定変更・PASS格上げなし。CMD1020 BLOCKED・STOP/HOLD50維持。詳細 `codex/returns/build-out/patrol-301.md`。

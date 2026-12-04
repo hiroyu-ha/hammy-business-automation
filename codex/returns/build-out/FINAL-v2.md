@@ -5811,3 +5811,9 @@ P210・Clarify #4未解決。STOP/HOLD50維持、20項目のstatus据置き・PA
 巡回300作業中の後着cutoffとして、B1 P323 `4710d243747255eeb26a0c18d0c52f9a9c521adc`、B16 P319 `5b064194ec4c59ab13e276574f28631b7e23e3ff`、B51代替P357 `7a71cf88392b5f67752cc032470e676d67e6fb84`、CORE P331 `c6ce95316ca41c0f62d67d8612eae62ff02d285c` の本文・parent・path/blobを確認し、開始cutoffと分離して記録した。タスク画面完了・業務受領の独立証明ではない。P210/Clarify #4、B51通常lane、Windows/CMD1020、7 job・7日安定記録、商業tracker証跡等は未解決。詳細 `patrol-300.md`。
 
 さらに再測定後着としてHQ P307 `b1e395a208ed860a4d4ed1f4d09270888cb2557b`、B16 P320 `b05a48eaf6d5b8354570a593bb326834254ad2de`、商業P319 `d11a6563ecc8178913bc504e3aba568417440bec`をfetch・実読し、別cutoffで追記。Git文書上の参照のみで、画面完了や業務原票/受領QAの独立証拠とは扱わない。詳細 `patrol-300.md`。
+
+## 巡回301集約（2026-12-04）
+
+巡回300報告SHA `5d855cd4266ec801d3977bd005a90d9cb7a2a4d8` は開始時Build先端と一致。HQ P307、B1 P323、B16 P320、B51代替P357、商業P319、CORE P331の完了cutoff本文を実読し、Clarify固定refも照合。開始時先端は指定cutoffと一致。画面完了・業務受領の独立証拠とは区別した。P210/Clarify #4未解決、判定/PASS据置き、STOP/HOLD50維持。詳細 `patrol-301.md`。
+
+最終再測定後のB51代替P358 `75e20efc5aa7ee54b8021940b062564cccefb895` とCORE P332 `6263df46edd0237ed6d0eddc47706fcff0e6976a` も後着cutoffとしてfetch・実読。通常B51 laneは未確認、Windows原票/群別receiptなし、CMD1020 BLOCKED。詳細 `patrol-301.md`。

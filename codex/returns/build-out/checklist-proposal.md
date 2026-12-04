@@ -1542,3 +1542,9 @@ HQ P306、B1 P320、B16 P316（完了確認済みcutoff）と開始時Git tip P3
 巡回300後着cutoff：B1 P323、B16 P319、B51代替P357、CORE P331のGit本文を個別実読。これは文書参照の確認に限られ、業務原票・owner/claim・receipt/QAの新規証明ではない。B51通常lane未確認、Windows原票11群/CMD1020証跡未取得（CMD1020 BLOCKED）、P210/Clarify #4未解決。チェック項目の判定変更・PASS格上げなし。詳細 `patrol-300.md`。
 
 追加後着cutoffも実読：HQ P307、B16 P320、商業P319。一次原票・owner/claim・receipt/QAの新証拠ではなく、P210/Clarify #4未解決。既存判定据置き・PASS格上げなし。詳細 `patrol-300.md`。
+
+## 巡回301
+
+6レーンの最新完了Git cutoffとClarify固定refを実読。一次原票・owner/claim・receipt/QA・B51通常レーン等の新規独立証拠なし。P210/Clarify #4未解決。チェック項目の判定変更・PASS格上げなし。詳細 `patrol-301.md`。
+
+最終再測定後の後着B51代替P358・CORE P332も本文確認。通常B51 laneとWindows原票の確認にはならず、CMD1020証跡も未取得。判定変更・PASS格上げなし。詳細 `patrol-301.md`。

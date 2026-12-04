@@ -2082,3 +2082,9 @@ HQ P303、B1 P317、B16 P314、B51代替P352、Commercial P315、CORE P325本文
 巡回300後着cutoffのB1 P323・B16 P319・B51代替P357・CORE P331を本文確認。Windows原票11群やCMD1020 issuer/execution/receiver証跡、既存7 jobの履歴・receipt・監査・独立重複照合・7日安定記録を示す独立一次証拠は追加確認できず、未取得のまま。CMD1020 `BLOCKED`維持、job/queue/runner変更なし。詳細 `patrol-300.md`。
 
 再測定後着のHQ P307/B16 P320/商業P319を本文確認したが、job履歴・receipt・監査・宛先側重複照合・7日安定記録の独立一次証拠なし。未取得維持、job/queue/runner変更なし。詳細 `patrol-300.md`。
+
+## 巡回301
+
+HQ P307・B1 P323・B16 P320・B51代替P357・商業P319・CORE P331の本文を確認したが、既存7 jobの履歴・配信receipt・設定監査・宛先側独立重複照合の運用原票は追加確認できず、7日安定記録も未取得。CMD1020 `BLOCKED`維持。job/queue/runner変更なし。詳細 `patrol-301.md`。
+
+B51代替P358・CORE P332の後着本文も確認したが、Windows群別manifest/receipt、CMD1020 issuer/execution/receiver証跡、既存7 jobのreceipt・監査・独立照合・7日安定記録を示す新規一次資料なし。CMD1020 `BLOCKED`維持。詳細 `patrol-301.md`。

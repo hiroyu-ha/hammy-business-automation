@@ -2132,3 +2132,9 @@ HQ P300、B51代替P349相当、CORE P322も運用receipt・監査・宛先event
 巡回300後着のB1 P323、B16 P319、B51代替P357、CORE P331も本文確認したが、既存7 jobのreceipt・設定監査・宛先側重複照合・7日連続安定記録を裏付ける独立一次証跡は追加されていない。安定日数の加算なし、状態・設定変更なし。詳細 `codex/returns/build-out/patrol-300.md`。
 
 追加後着HQ P307/B16 P320/商業P319本文も確認したが、独立運用原票・7日連続安定記録は追加確認できず、安定日数を加算しない。ジョブ設定等変更なし。詳細 `codex/returns/build-out/patrol-300.md`。
+
+## 巡回301
+
+最新6レーンcutoff本文を確認したが、7日連続安定を示す独立run/receipt/audit/宛先eventは追加取得できず、安定日数は加算しない。job/queue/runner変更なし。STOP/HOLD50維持。詳細 `codex/returns/build-out/patrol-301.md`。
+
+B51代替P358・CORE P332後着本文にも既存7 jobの安定運用を証するrun/receipt/auditはなく、7日安定日数を加算しない。詳細 `codex/returns/build-out/patrol-301.md`。

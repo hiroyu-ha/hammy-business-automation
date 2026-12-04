@@ -3752,3 +3752,9 @@ B1 P316 指示SHA `181eeff8b5eb7bda6e1b4c2f7cae02fc5ba4eafb` はobject不在。�
 巡回300後着Git cutoff: B1 P323 `4710d243747255eeb26a0c18d0c52f9a9c521adc`; B16 P319 `5b064194ec4c59ab13e276574f28631b7e23e3ff`; B51代替P357 `7a71cf88392b5f67752cc032470e676d67e6fb84`; CORE P331 `c6ce95316ca41c0f62d67d8612eae62ff02d285c`。本文実読済み。画面完了・業務受領の独立証明ではない。詳細 `codex/returns/build-out/patrol-300.md`。
 
 巡回300追加後着Git cutoff: HQ P307 `b1e395a208ed860a4d4ed1f4d09270888cb2557b`; B16 P320 `b05a48eaf6d5b8354570a593bb326834254ad2de`; 商業P319 `d11a6563ecc8178913bc504e3aba568417440bec`。本文実読、画面完了・業務受領の独立確認ではない。詳細 `codex/returns/build-out/patrol-300.md`。
+
+## 巡回301
+
+巡回300報告SHA `5d855cd4266ec801d3977bd005a90d9cb7a2a4d8` と開始時Build先端一致を確認。最新cutoff本文とblob: HQ P307 `b1e395a208ed860a4d4ed1f4d09270888cb2557b`; B1 P323 `4710d243747255eeb26a0c18d0c52f9a9c521adc`; B16 P320 `b05a48eaf6d5b8354570a593bb326834254ad2de`; B51代替P357 `7a71cf88392b5f67752cc032470e676d67e6fb84`; 商業P319 `d11a6563ecc8178913bc504e3aba568417440bec`; CORE P331 `c6ce95316ca41c0f62d67d8612eae62ff02d285c`; Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。詳細 `codex/returns/build-out/patrol-301.md`。
+
+巡回301の追加後着ref: B51代替P358 `75e20efc5aa7ee54b8021940b062564cccefb895`（blob `cb6c2a7cff5ea6198760ca616b3bfbd24917f33d`）、CORE P332 `6263df46edd0237ed6d0eddc47706fcff0e6976a`（blob `c406c4e324d95a079beb8f3fc389510eff7bdcb3`）。本文実読、別cutoff。詳細 `codex/returns/build-out/patrol-301.md`。
