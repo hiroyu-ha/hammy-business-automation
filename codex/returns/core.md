@@ -10568,3 +10568,29 @@ Build P316と同時点の集約本文はWindows原票11群の実ファイル、p
 CMD1020は`BLOCKED`維持。P210 cutoff表不一致とClarify項目4は未解決。既存未送信キュー1件にはアクセスせず、開く・編集・送信・削除・再送をしていない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job、queue、runner、model、settingsの操作なし。
 
 **やりのこしたことは？（巡回348）** Windows原票11群とprivate manifest/receiptの受領数・群別内訳およびfile hash/size/取得UTC/run-cycle/execution ID等の照合、CMD1020のattestation・issuer ACK・拒否execution原票・receiver側確認、P210訂正原典とClarify項目4の訂正commit/private refs、owner/claimの権威記録、既存7 jobのread-only履歴・receipt・監査・宛先照合・7日安定証跡、各レーンの参照差の訂正根拠、CORE item 16/19の権威記録、商業tracker一次原票、B51通常laneの正規ref・本文の確認が残る。
+
+## 巡回350 — 最新cutoffとWindows原票の受入追跡
+
+### 巡回349完了と開始先端の照合
+
+巡回349の報告SHA `75ea2432b36bd3012b2ab4095da18862aebebb96` を開始時 `git ls-remote origin refs/heads/codex/core-return` の実測値と照合し、一致した。全リモートrefを実測してfetchし、指定Git identity `LPアトリエハマ <lpatorieham@gmail.com>` と、最初のcommit前の `git log` author/committerを確認した。開始時CORE P349のparentはP348 `f011fed7dcc6ca16ba5d210d141debc354eba3f3`。
+
+### 最新HQ/Build cutoffとの照合
+
+HQ P323とBuild P316の本文・commit parent・対象path/blobを実読した。どちらもCORE P348は収載するが、開始時のCORE P349への参照は確認できなかった。別cutoffとして記録する。
+
+| lane / cutoff | commit / parent | 実読path — blob | CORE収載状況 |
+|---|---|---|---|
+| HQ P323 | `e5af054e95baa5aa82750ba444c1c1d2073e63d1` / P322 `a5d2c79266ad8714dc91530b16440e834b2ae9eb` | `codex/returns/hq.md` — `0df3904a5edffbb3b06270b32f1a8199da062552` | P323の開始cutoff表でCORE P348 `f011fed7dcc6ca16ba5d210d141debc354eba3f3` を確認。CORE P349は未収載／未確認。 |
+| Build P316 | `8ff26933518a63c41d68ccebf47c95b7b6be44d0` / P315 `380e779c69d0c485a070777ec2c043b45b346c1d` | `codex/returns/build-out/patrol-316.md` — `10e3e96d3923d7dd82f97b1aa63368ebdf5020be`; `FINAL-v2.md` — `c679d9cf29c74b2d55d9adf7a275d07e4349c981` | P316後着cutoff表でCORE P348 `f011fed7dcc6ca16ba5d210d141debc354eba3f3` を確認。CORE P349は未収載／未確認。 |
+| CORE P349（開始時） | `75ea2432b36bd3012b2ab4095da18862aebebb96` / P348 `f011fed7dcc6ca16ba5d210d141debc354eba3f3` | `codex/returns/core.md` — `d82db047d0450791760fa25a721493cee86b267d` | HQ P323/Build P316の両方より後のcutoff。 |
+
+上記は公開Git文書の収載cutoff照合で、業務原票、private受領、QAの独立証跡ではない。HQ/Buildの本文にないCORE P349を検証済みとして扱わない。
+
+### Windows原票11群とCMD1020の受入状態
+
+最新Build P316の集約・kit記録とHQ P323のcutoff文書をCORE P349までの受入台帳に照合した。公開文書上、11群の実ファイル、private manifest/receipt、群別受領recordの新規到着は確認できない。公開kit templateの`not retrieved`表示はtemplate上のstatusであり、private側の受領・未受領の証明ではない。private receipt台帳・原票実体へアクセスできないため、独立受領件数と受領済み／未受領の群別内訳は未確認。受領数を0/11等と推測記載しない。前巡回の11群台帳（各群の必要原本、担当役割、権威source、private取得経路）を引き継ぎ、現owner/claim・実locator、file hash/size/取得UTC/run-cycle/execution ID/snapshot/mappingは未確認・未照合のまま記録する。群別の実受領記録が得られるまで表のtemplate状態を実受領台帳へ転用しない。
+
+CMD1020は`BLOCKED`維持。適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。P210 cutoff表不一致とClarify項目4は未解決。既存未送信キュー1件には触れず、開く・閲覧・編集・送信・削除・再送なし。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし。job、queue、runner、model、settingsの操作なし。
+
+**やりのこしたことは？（巡回349）** Windows原票11群とprivate manifest/receiptの実受領数・群別内訳確認および各群のhash/size/UTC/run-cycle/execution ID等の照合、CMD1020証跡取得、P210訂正原典とClarify項目4の訂正commit/private refs、owner/claim権威記録、既存7 jobのread-only履歴・receipt・監査・宛先照合・7日安定証跡、その他の参照差訂正原典の取得が残る。
