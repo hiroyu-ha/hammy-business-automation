@@ -8865,3 +8865,54 @@ STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募
 - P210訂正原典、owner/claim権威記録、既存7 jobの全履歴・receipt・監査・宛先側照合・7日安定証跡をread-only取得する。
 - P214訂正注記／付録とP283 parent訂正の作成元・根拠原典を確認する。
 - HQ P283・Build P276ではP300を収載済み。事業51–100代替P325のP300完全収載は未確認。B1 P296、B16 P296、Commercial P298はP300より前のcutoffで、後着確認は未実施。
+
+## 巡回302 — P301照合、P300後着参照とP293/P294参照の再点検
+
+### P301本文と開始先端
+
+開始時の`git ls-remote origin refs/heads/codex/core-return`は`95e83580cde420ff5c84a63f6f0154b11d45da89`で、巡回301の報告SHAと一致した。fetch後のHEADも同SHA。commit parentはP300 `35b6509eb9ff56768663f3fc0d145e36314f6a6e`、`codex/returns/core.md` blobは`372b491467eb58b7d565f57690ca62d051cb659d`。巡回301の完了本文を実読し、P300後着cutoffの確認範囲、P293/P294参照、0/11受領報告、CMD1020 `BLOCKED`と未取得項目を照合した。報告完了時刻とGit commit時刻は別の記録として保持する。
+
+### 現在の後続cutoffにあるP300参照
+
+各欄の「参照」は公開返却本文上のcommit・parent・path/blobの有無を示す。業務原票や私有保管先を独立検証した意味ではない。
+
+| lane / cutoff | 実測commit / parent | 実読path — blob | P300参照の判定 |
+|---|---|---|---|
+| HQ P284 | `92b3a597229a674ae0cd57ac966edea0b3c03bda` / P283 `0c2cc93cc74dd3d88e4356e58a16b0b481efde2e` | `codex/returns/hq.md` — `8300704ec091e52a64ae8de1360ae808046cfbf2` | P284の追記表にP300 SHA `35b6509…`・parent P299 `ac144698…`・CORE path/blob `d44f8b8…`の完全参照あり。P300の記述はP276の後着表との照合を報告し、新しい原票証跡はない。|
+| Build P277 | `9f4301dfa974d77f93d2b0e12f9f1c845c5bfa03` / P276 `cf80276c07f0ab0475ad023fa345697dc668a05b` | `codex/returns/build-out/patrol-277.md` — `c92a9f4ed832cb5f7236384f206b2827e6a2a9a0`; `FINAL-v2.md` — `f627ea9e8e73a6beae2da4a078545d35d92a2eb8` | P277の後着表およびFINAL-v2追記にP300 SHA・P299 parent・CORE path/blobを記載し実treeと一致。完全な文書参照あり。P300がP299の未取得状況を再掲した点も明示され、新しい原票の証拠ではない。|
+| B1 P297 | `4f772477ffcbb01f3fd683de8bed671a246d2892` / P296 `9e08d8ad9d0400a444e2844c70eaf0faec40cc27` | `codex/returns/businesses-1-15.md` — `427d2ef003257509244d8d69eae2debe1f8d7c73` | P300 SHA・parent・path/blobの行はあるが、判定欄はP295の参照確認を説明しており、行見出しCORE P300と説明内容が不整合。参照文字列は存在するものの、P300の有効な内容確認とは数えず、誤記の訂正根拠も未取得として残す。|
+| B16 P297 | `d7535ea61bc7ad95272ece829fe8a5bba0e72335` / P296 `341aeedb4cd42d8041ba49af1a6423151ca97ef1` | `codex/returns/businesses-16-50.md` — `4503fccc34e091d6044e7cfb4c1ae549ae74a528` | P297累積文書のP300行にSHA・parent・path/blobがある。説明欄はP295の独立参照がない旨を論じており、P300本体のcutoff再確認とは区別する。完全なP300識別子の記載あり、内容説明に混線あり。|
+| B51–100代替 P326 | `32db1efc8f9b7ff79cd1dc9c393d9462a4fcca77` / P325 `343f5bb4ca7e036d6f75f50b6929b9f2ed5dee6f` | `codex/returns/businesses-51-100-patrol326.md` — `abf503b34bf9995c72f251f6a7b1b2302c7bc3ed` | 全文を実読。P325、P324、P301等への言及はあるがP300完全SHA/path/blobの参照なし。代替レーンでのP300完全収載は未確認。|
+| Commercial P299 | `63e35d8866b2a8f5d062e9c7c5d46767331b3bef` / P298 `f1ebf72a77c041bb163e21799e921140c257ba79` | `codex/returns/commercial-execution.md` — `5346ee5847f9131f0dcc1505ddeb383c9b4d69b3`; `codex/returns/commercial-owner-handoff.md` — `a704d2badff36efdbb2f452e8b015b83c8bc66ad`; `divisions/commercial-execution.md` — `b8d1af0f3059465d5fa75aa2238b894344fcbbcb` | P299の各更新文書にP300 SHA・parent・path/blobを含む完全な行があり、diffとtreeで確認。説明はCommercial P297の照合範囲を述べており、CORE P300の業務状態確認ではない。|
+
+結論：P300の完全参照を後続cutoff文書で確認したのはHQ P284、Build P277、Commercial P299。B16 P297にも識別子の行はあるが説明欄がP295の話で、P300の内容確認と切り分ける。B1 P297のP300識別行も説明欄がP295を指し不整合。B51代替P326では未確認。後着cutoffを前のcutoffへ遡及しない。
+
+### P293後着注記とP294追記の完全参照
+
+照合対象の実体は次のとおり。B1 P293: commit `fa9bf8f07569efcfa24161856b25e99128b2fd5c`, parent P292 `2d01eedebb3c3a539409fc652824f339fd9c4fbc`, `codex/returns/businesses-1-15.md` blob `d94854b5d4d8242c72a73e6b82a1cea2b69d39fb`。B1 P294: `916a16033d08a3d2d79b9cdf6f4cb0e343d10d6f`, parent P293 `fa9bf8f07569efcfa24161856b25e99128b2fd5c`, same path blob `7f01cdc9e05a53bbfc7c0de44fa689027f1acb3b`。B16 P294 base: `8bfcc7ad4dbdea71434d45b5f137ea912b187b3c`, parent P293 `58cb881a237d14f24b44f3b4e56934cba42f624e`, `codex/returns/businesses-16-50.md` blob `dc7818c5c9226262f55f68228adb56a6fb00a101`; its later P294 append: `cdb7b6a28f66e54fb5d2af1cbe81fd417cf78164`, parent B16 P294 base, same path blob `9d4de76c4b914d96a8c2993c7e57700a608ad791`.
+
+| latest cutoff tree | P293/P294 reference result |
+|---|---|
+| HQ P284 `hq.md` blob `8300704…` | Cumulative table contains full commit/parent/path/blob rows for B1 P293, B1 P294, B16 P294 base and B16 P294 append. P283 had already logged this complete set; P284 tip retains it. |
+| Build P277 tree | `patrol-274.md` blob `7d197f…` and `patrol-275.md` blob `9ca2bb…` retain full rows for B1 P293, B1 P294, B16 P294 base and append. Build P275 labels B16 append commit `cdb7b6…` as “P295”; Build P276 records the actual P295 commit separately. This is a recorded numbering mismatch, not a corrected source row. |
+| B1 P297 `businesses-1-15.md` blob `427d2ef…` | Cumulative table contains the B1 P293/P294 and B16 P294 references with SHA/path/blob; the base and append are distinct cutoffs. |
+| B16 P297 `businesses-16-50.md` blob `4503fc…` | Cumulative table contains B1 P293/P294 and B16 P294 base/append references. It explicitly does not backdate B1 P293's reference into the earlier B1 P293 tree. |
+| Commercial P299 execution / owner-handoff / division | The three cumulative files retain full reference rows for B1 P293/P294 and B16 P294 base/append. This is document-reference verification only. |
+| B51–100 alternative P326 | No matching complete SHA references for these P293/P294 commits in the P326 file. Do not infer inclusion in the alternative or canonical lane. |
+
+These checks confirm full document references in the named current cumulative trees, not independent business-record verification. The P275 “P295” label for the B16 append remains unresolved against the actual commit graph and P276's separate P295 entry; no source correction was retrieved.
+
+### 未取得状態・境界
+
+巡回301の記録上、Windows原票は0/11受領で群別hash・size・取得UTC・run/cycle・execution ID・snapshot/mappingは未照合。今回も公開Git返却以外の原票、private manifest/receipt、CMD1020 attestation・issuer ACK・拒否execution原票・receiver側確認は取得していない。private保存先を独立検索したとは扱わない。CMD1020は`BLOCKED`維持。P210訂正原典、owner/claim権威記録、既存7 jobの全履歴・receipt・監査・宛先側独立照合・7日安定証跡、P214訂正注記/付録の作成元、P283 parent値の訂正根拠も未取得。既存の未送信キューとjobには触れていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job・モデル・設定変更なし。未取得・未着を推測で補っていない。
+
+### やりのこしたことは？
+
+- Windows原票11群とprivate manifest/receiptを受領し、群別hash・size・取得UTC・run/cycle・execution ID・snapshot/mappingを照合する（巡回301記録上0/11。private保存先の独立検索は未実施）。
+- CMD1020適合attestation、issuer ACK、拒否execution原票、receiver側確認を取得する。取得までは`BLOCKED`維持。
+- P210訂正原典、owner/claim権威記録、既存7 jobの全履歴・receipt・監査・宛先照合・独立重複照合・7日安定証跡をread-onlyで取得する。
+- P214訂正注記／付録とP283 parent訂正の作成元・根拠を確認する。
+- B51代替P326でP300完全参照は未確認。B1 P297のP300識別行は説明欄がP295を指し、不整合の訂正根拠は未取得。
+- Build P275のB16 P294追記をP295と呼ぶ番号差について、作成元の訂正原典を取得する。
