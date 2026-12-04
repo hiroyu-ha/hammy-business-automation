@@ -3208,3 +3208,13 @@ P316完了SHA `72c033c9d853e8e44c434320533aae4daeaa82b1` は開始時`ls-remote`
 
 
 作業中の後着cutoffとしてB1 P319（`894c2ecbdcdf3ec9dfb66801e65f68897e76620a`、blob `65c2e87b29331b064027e92d461e428cc0f31662`）、B16 P316（`59c4c78e92eadc30b0c99f9d3c1010394c62b55f`、blob `bcb02542c4252ebfa9d2a41fc9ad7aad7287edd9`）、CORE P327（`aec63cfd44518c7ce1185a673b7d39918952f2ae`、blob `04861db3a22759f7560ddbc23b8fb182ecb0f55f`）を実読した。P314はB1 executionのみ、B16は親SHAの言及のみ、COREは参照なし。完全tuple・業務証跡ではない。公式最新照合日は未取得。
+
+
+## 巡回318 — cutoff再照合・未取得状態
+
+巡回317報告先端 `ee983e656783120c883bef61a0c52f6196438893` は開始時ls-remote先端と一致。最新cutoffはHQ P304、Build P298、B1 P319、B16 P316、B51代替P354、CORE P327。P314完全tupleはHQ P304とBuild P298の累積registryで確認。Build P298集約本文の商業cutoffはP316。B1 P319はexecutionのみ、B16 P316はparent SHAへの言及のみ、B51代替P354・CORE P327は参照なし。B51通常pathは更新されず、業務証跡も未確認。
+
+公式最新照合日は未取得。正規tracker/custodian/ACL・assignment/claim・date field/latest audit原票、本部照合、P210/Clarify #4原典、B51通常lane、Windows原票/CMD1020、既存job証跡は未取得・未解決。STOP・HOLD50維持、対外送信・判定変更・PASS格上げ・job/設定変更なし。
+
+
+作業中に到着したB51代替P355 `02fd5ac5593b8c60e2cf833d96ad64456ff97c71`（alt blob `3fda12e09ace0acd0c817cee796e7abcb6eeb940`）とCORE P328 `8379f9a8fc280c03994f4c8649005202c1c2dc11`（blob `1241a9c5e44660710b64b62f7147f538b12c3814`）は別cutoffとして読了。両方ともP314完全tupleなし。P355は通常B51 path（blob `88e54edfef2845a68937cdfed037e07e70a2d5c9`）を更新せず、通常laneの業務証跡は未取得。

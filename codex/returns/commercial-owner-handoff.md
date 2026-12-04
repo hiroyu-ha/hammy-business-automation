@@ -3962,3 +3962,13 @@ tracker/custodian/ACL、assignment/claim、公式照合日field/latest audit原�
 
 
 巡回317作業中の再測定でB1 P319 `894c2ecbdcdf3ec9dfb66801e65f68897e76620a`（`businesses-1-15.md` blob `65c2e87b29331b064027e92d461e428cc0f31662`）、B16 P316 `59c4c78e92eadc30b0c99f9d3c1010394c62b55f`（blob `bcb02542c4252ebfa9d2a41fc9ad7aad7287edd9`）、CORE P327 `aec63cfd44518c7ce1185a673b7d39918952f2ae`（blob `04861db3a22759f7560ddbc23b8fb182ecb0f55f`）も別cutoffとして実読した。P314はB1でexecution部分参照、B16ではP315 parent欄のcommit言及のみ、COREでは参照なし。いずれも完全tupleではなく業務証跡でもない。公式最新照合日は未取得のまま。
+
+
+## 巡回318 — cutoffsと未取得原票の再照合
+
+巡回317 SHA `ee983e656783120c883bef61a0c52f6196438893` は開始時の自部門ls-remote先端と一致し、完了本文を実読した。最新観測はHQ P304、Build P298、B1 P319、B16 P316、B51代替P354、CORE P327。P314完全tupleはHQ P304とBuild P298の累積registryにある。Build P298集約本文の商業cutoffはP316。B1 P319はexecution部分参照、B16 P316はP315 parent欄のSHA言及のみ、B51代替P354とCORE P327にはP314参照なし。B51通常pathはP354で更新されておらず、現行業務証跡は未確認。
+
+正規tracker・custodian/ACL・assignment/claim・公式照合日field/latest audit原票と本部照合は未取得。**公式最新照合日は未取得。**P210 cutoff不一致・Clarify #4は未解決。B51通常lane、Windows原票11群/CMD1020、既存jobの監査・receipt・宛先照合・7日安定記録も未取得。照会文は送信していない。STOP・HOLD50維持。
+
+
+巡回318作業中の後着cutoffも別記する。B51代替P355 `02fd5ac5593b8c60e2cf833d96ad64456ff97c71`（alt blob `3fda12e09ace0acd0c817cee796e7abcb6eeb940`）は通常path blob `88e54edfef2845a68937cdfed037e07e70a2d5c9`を変更せず、P314 tupleなし。CORE P328 `8379f9a8fc280c03994f4c8649005202c1c2dc11`（core.md blob `1241a9c5e44660710b64b62f7147f538b12c3814`）にもP314参照なし。これらは別cutoffであり、通常B51 laneの業務証跡ではない。

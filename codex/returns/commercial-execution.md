@@ -6641,3 +6641,23 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 | CORE P327 | `aec63cfd44518c7ce1185a673b7d39918952f2ae` / P326 `2c311ba78b8a589e6628b8815632af9ffbf882fe` | `codex/returns/core.md` — `04861db3a22759f7560ddbc23b8fb182ecb0f55f` | P314 commit・3 blobともなし。|
 
 この再測定範囲でもB1の部分参照のみ。B16は親SHAへの言及であり文書tupleではなく、COREは参照なし。後着のP319/P316/P327も業務原票・受領・QAの証拠ではない。公式最新照合日は未取得のまま。
+
+
+## 巡回318 — 前回先端・最新cutoffの再照合
+
+巡回317完了本文を実読し、報告先端`ee983e656783120c883bef61a0c52f6196438893`が開始時の`git ls-remote origin refs/heads/codex/commercial-return`先端およびfetch後HEADと一致することを確認した。前回本文の「P314 tupleの後続cutoff」「未取得原票」の記録を読み継いだ。
+
+開始時cutoff：HQ P304 `b0053527303b1645106036772d904ab038302c5e`（`codex/returns/hq.md` blob `7f83737e97fbb5eb03643f8818748f2344ec016b`）、Build P298 `f699d12e93134bd0ca4cfbbc4c9b7f0f0f07766a`（`patrol-298.md` blob `7d2d48e2663fe2e76dce275aca01063643e3ceb2`、`registry.md` blob `510580e0830831c7012be5fe06ddec97b05fd13d`）、B1 P319 `894c2ecbdcdf3ec9dfb66801e65f68897e76620a`（`businesses-1-15.md` blob `65c2e87b29331b064027e92d461e428cc0f31662`）、B16 P316 `59c4c78e92eadc30b0c99f9d3c1010394c62b55f`（blob `bcb02542c4252ebfa9d2a41fc9ad7aad7287edd9`）、B51代替P354 `4a7923f1cd67adb7e2c37540c418e8b055d64a37`（alt blob `1a2e4cd884c83e7f2b1bb80f10bca3698521648a`、通常path blob `88e54edfef2845a68937cdfed037e07e70a2d5c9`）、CORE P327 `aec63cfd44518c7ce1185a673b7d39918952f2ae`（`core.md` blob `04861db3a22759f7560ddbc23b8fb182ecb0f55f`）。各path/blobは開始時の実treeと照合済み。Clarify固定ref `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`は不変。
+
+P314 tuple（commit `5b21f2cd0f61cf94d9d5f7ca509426d19b485beb`、parent `b0748196b4f8a4deac6a346334756f8afc0ff0c0`、execution `5a4bc20f009e99624f5b8e91ad002cc1b611a083`、handoff `c212c4793549b24f8bd68c71503f48abe8b25ad7`、division `c93c18a0c7c045afa97f8e81d41fa340b8e65390`）のtree検索を再確認した。HQ P304は完全tupleを掲載。Build P298の累積registryには完全tupleがあるが、P298集約本文の商業cutoffはP316であるため、両者を区別する。B1 P319はP314 commitとexecution blobのみ、B16 P316はP315 parent欄のP314 SHA言及のみ、B51代替P354・CORE P327はP314参照なし。B51通常pathはP354で更新されておらず、通常laneの業務証跡は未確認。
+
+### 未取得・未解決
+
+正規tracker・custodian/ACL・担当assignment/claim・公式照合日field・最新audit原票と本部照合は未取得。**公式最新照合日は未取得のまま。**P210 cutoff表不一致、Clarify項目4の訂正記録、B51通常laneの業務原票・担当・receipt/QA、Windows原票11群・CMD1020証跡、既存jobの監査・receipt・宛先照合・7日安定記録も未取得または未解決。照会文・対外送信なし。STOP・HOLD50維持、判定変更・PASS格上げなし。job/queue/runner・モデル・設定変更なし。
+
+**やりのこしたことは？（巡回318）** 正規tracker/custodian/ACL、assignment/claim、公式照合日field/latest audit原票の取得と本部照合。公式最新照合日は未取得。P210等の権威原典、Clarify #4訂正記録。B51通常laneの業務原票・担当・receipt/QA。Windows原票11群・CMD1020証跡。既存jobの監査・receipt・宛先照合・7日安定記録。
+
+
+### 巡回318作業中の後着cutoff
+
+push前の再測定でB51代替とCOREが前進したためfetchして別cutoffとして実読した。B51代替P355 `02fd5ac5593b8c60e2cf833d96ad64456ff97c71` / parent P354 `4a7923f1cd67adb7e2c37540c418e8b055d64a37`、`codex/returns/businesses-51-100-alt.md` blob `3fda12e09ace0acd0c817cee796e7abcb6eeb940`。通常path `codex/returns/businesses-51-100.md` blob `88e54edfef2845a68937cdfed037e07e70a2d5c9`はparentと同一で更新なし。P314 commit/3 blobはalt本文に見つからず、通常laneの実態も未確認。CORE P328 `8379f9a8fc280c03994f4c8649005202c1c2dc11` / parent P327 `aec63cfd44518c7ce1185a673b7d39918952f2ae`、`codex/returns/core.md` blob `1241a9c5e44660710b64b62f7147f538b12c3814`にもP314 commit/3 blobなし。いずれもP314完全tuple収載なし。
