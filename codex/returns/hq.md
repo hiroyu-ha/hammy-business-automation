@@ -12067,3 +12067,39 @@ Git実体を調べたところ、`2aeda19db591077fe1612667a6665f479d092297` は�
 STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。job・queue・runner・モデル・設定変更なし。
 
 **やりのこしたことは？（巡回360）** P210訂正原典、Clarify #4訂正commit/private ref一覧、P266/P267権威記録、参照差の訂正証跡、部門別owner/claim・原票・receipt/QA、B51通常lane証跡、商業tracker一次資料、Windows原票11群/CMD1020、既存7 jobの監査・receipt・独立照合・7日安定記録の取得・照合が残る。今回SHAのみ測定した他レーンの最新本文検証も未実施。
+
+## 巡回361 — 巡回360完了・単一pushの照合
+
+### 報告SHAと開始時先端
+
+巡回360の報告SHA `d7a40efc11a3e61d850acdf745a3d6301a172f5d` は開始時 `git ls-remote` の `refs/heads/codex/hq-return` と一致した。対象commitはparent（巡回359）`03a381106d2d475a0e0cce256ce1c130490ee3c1`、Git時刻 `2026-12-05T02:35:52+09:00`、subject `Record HQ patrol 360 verification`。`codex/returns/hq.md` のblobは `f63e46408e40b9e57d9a431acbe62599414f0e78`。開始HEADのauthor/committerは設定identity `LPアトリエハマ <lpatorieham@gmail.com>` と一致した。
+
+### 重複実行の確認範囲
+
+360完了本文のSHA・parent・path/blobをGit実体と照合した。`git log --reverse 03a381106d2d475a0e0cce256ce1c130490ee3c1..d7a40efc11a3e61d850acdf745a3d6301a172f5d` で、359から360の間にあるcommitは `d7a40efc11a3e61d850acdf745a3d6301a172f5d` の1件のみで、subjectも巡回360の記録と一致する。したがってGit履歴上、重複commitは確認されない。これはGit履歴で確認できる範囲の所見であり、画面上の応答回数・Worked表示はGitから独立検証できない。重複送信に関する画面上の経緯は本部提供の記述として区別する。
+
+360本文が訂正したSHA対応もGit実体と一致した。`2aeda19db591077fe1612667a6665f479d092297` はparent `f9e5e98d149135ce3e0a94aec45ca21e630eed96`、Git時刻 `2026-12-05T02:15:42+09:00`、subject `Record HQ patrol 358 verification`、HQ blob `7cd6f193805fe1ae04e985c468f705f86abe7526` の巡回358 commit。巡回359のcommitは `03a381106d2d475a0e0cce256ce1c130490ee3c1` で、parent `2aeda19db591077fe1612667a6665f479d092297`、Git時刻 `2026-12-05T02:27:39+09:00`、subject `Record HQ patrol 359 verification`、HQ blob `38d1c248d285aa7ea21fe279c8a8c59213e0581f`。したがって、360本文中の「2aeda…は358の報告SHA、03a381…は359の完了先端」という訂正は正しい。
+
+### 開始時の関係ref snapshot
+
+開始時 `git ls-remote` で下記refを測定し、fetchした。今回の照合対象は360のHQ完了記録であり、下表の他レーン先端の本文・parent・path/blobは本巡回では検証していない。
+
+| レーン | 開始時SHA | 本文状態 |
+|---|---|---|
+| Build | `d087a5024cd4e4d7c8d87ffc8cb6dbdec29683d0` | 未読・未検証 |
+| 事業1–15 | `4c2188e771efcdde282392261382da611263a0c5` | 未読・未検証 |
+| 事業16–50 | `3d10e4a12e149ba7aa73ef6b088b33df110ff7c3` | 未読・未検証 |
+| 事業51–100 | `ce3e482ff2987e207e20c2cf4af15d591170775c` | 未読・未検証 |
+| Clarify | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | 未読・未検証 |
+| 商業 | `1787e8c1b065a590a19e290df1b0c84b4d0bad8a` | 未読・未検証 |
+| CORE | `195ec3a025ef2c3fa58dbd4ae2b6f8e1734189fe` | 未読・未検証 |
+
+照合本文読了後の再測定では、HQは `d7a40efc11a3e61d850acdf745a3d6301a172f5d` のまま。B51 refは `ce3e482ff2987e207e20c2cf4af15d591170775c` から `8eee01a4ef2e630182faaf01ff70b0472efc437e`、CORE refは `195ec3a025ef2c3fa58dbd4ae2b6f8e1734189fe` から `fe188696be123cdbc9b82073c1ab392319f782d5` へ前進していた。後着としてSHAのみ記録し、両本文は未読・未検証。開始cutoffに遡及して含めない。
+
+### 未解決事項
+
+Git履歴では360の単一commitを確認した。P210 cutoff表不一致とClarify項目4は未解決。P210訂正原典、Clarify #4訂正commit/private ref一覧、P266/P267権威時点、参照差の訂正証跡、部門別owner/claim・業務原票・receipt/QA、B51通常lane、商業tracker一次資料、Windows原票11群/CMD1020、既存7 jobの履歴・receipt・監査・独立宛先照合・7日安定記録は未取得または未確認。所在・持ち主は推測していない。
+
+STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。job・queue・runner・モデル・設定変更なし。
+
+**やりのこしたことは？（巡回361）** P210訂正原典、Clarify #4訂正commit/private ref一覧、P266/P267権威記録、参照差の訂正証跡、部門別owner/claim・原票・receipt/QA、B51通常lane証跡、商業tracker一次資料、Windows原票11群/CMD1020、既存7 jobの監査・receipt・独立照合・7日安定記録の取得と照合。SHAのみ記録した関係refの本文検証も未実施。
