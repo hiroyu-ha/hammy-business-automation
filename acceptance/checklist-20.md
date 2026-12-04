@@ -100,3 +100,26 @@ Later cutoffs B1 P317, CORE P325, and businesses 51–100 alternative P352
 were read separately. CORE P325 contains collection instructions and blank
 Windows forms, not the 11 source groups or receipt proof. Checklist statuses
 remain unchanged; no PASS was added. See `../codex/returns/build-out/patrol-296.md`.
+
+## Patrol 297
+
+Read the measured cutoffs HQ P303, businesses 1–15 P317, businesses 16–50
+P314, businesses 51–100 alternative P352, Commercial P315, and CORE P325.
+The instruction's earlier cutoffs are distinct historical observations. Its
+provided B1 P316 SHA did not resolve to a Git object; the measured P317 parent
+is recorded without inferring a correction. CORE P325's kit contains procedures
+and blank forms, not received source records. Checklist statuses remain
+unchanged; no PASS was added. P210 and Clarify item 4 remain unresolved,
+STOP/HOLD50 is maintained, and CMD1020 remains BLOCKED. See
+`../codex/returns/build-out/patrol-297.md`.
+
+Post-start cutoffs HQ P304 and businesses 51–100 alternative P353 were also
+read. HQ P304 records that Build P296 lacks the businesses 16–50 P314 tuple;
+that is distinct from the Commercial P314 tuple present there. Checklist
+statuses remain unchanged; no PASS was added. See
+`../codex/returns/build-out/patrol-297.md`.
+
+CORE P326 arrived as another separate cutoff. It records that source Windows
+records and private receipts remain unavailable; no item status changed and no
+PASS was added. CMD1020 remains BLOCKED. See
+`../codex/returns/build-out/patrol-297.md`.

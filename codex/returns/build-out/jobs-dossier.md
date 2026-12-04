@@ -2051,3 +2051,12 @@ HQ P301、B1 P315、B16 P312、B51代替P350、商業P313、CORE P323の文書�
 HQ P302、B1 P316、B16 P313、B51代替P351/P352、商業P314、CORE P324の返却本文に、既存7 jobの完全履歴・配信receipt・設定監査・宛先独立重複照合・7日安定を示す新しい運用原票は確認できない。安定記録据置き、job/queue/runner操作なし。CMD1020 `BLOCKED`、STOP/HOLD50維持。詳細 `patrol-296.md`。
 
 後着CORE P325のWindows受入kitは空様式・回収手順で、jobのrun履歴・receipt・監査・独立重複照合・7日安定記録を示す原票ではない。B1 P317/B51代替P352にも新しいjob運用証跡なし。job/queue/runner操作なし。詳細 `patrol-296.md`。
+
+
+## 巡回297
+
+HQ P303、B1 P317、B16 P314、B51代替P352、Commercial P315、CORE P325本文に、既存7 jobの履歴・delivery receipt・設定監査・宛先側独立重複照合・7日安定記録を示す運用原票は確認できない。CORE P325のWindows kitは手順/空様式で、受領証跡ではない。安定記録据置き、job/queue/runner操作なし。CMD1020 `BLOCKED`、STOP/HOLD50維持。詳細 `patrol-297.md`。
+
+後着HQ P304・B51代替P353にも7 jobの運用receipt・設定監査・宛先独立照合・7日安定証跡は追加されていない。job/queue/runner操作なし。CMD1020 `BLOCKED`、STOP/HOLD50維持。
+
+後着CORE P326にもWindows原票やjob運用receipt・監査・独立照合の実原票はない。7日記録据置き、CMD1020 `BLOCKED`、job/queue/runner操作なし。詳細 `patrol-297.md`。

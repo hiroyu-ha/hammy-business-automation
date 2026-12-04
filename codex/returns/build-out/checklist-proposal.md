@@ -1511,3 +1511,12 @@ HQ P300、B1 P314、B16 P311、B51代替P349、商業P312、CORE P322とClarify�
 開始cutoff HQ P302、B1 P316、B16 P313、B51代替P351、商業P314、CORE P324を実読。後着B51代替P352も別cutoffで実読した。Git本文の相互参照は業務原票・受領・QA・別画面の完了証拠ではない。P210とClarify項目4は未解決。20項目判定据置き、PASS格上げなし。STOP/HOLD50維持。詳細 `../returns/build-out/patrol-296.md`。
 
 後着B1 P317・CORE P325・B51代替P352も別cutoffで実読。COREのWindows kitは空様式・回収手順で、原票受領の証拠ではない。最新観測cutoffを含めても20項目の判定・PASSは据置き。詳細 `../returns/build-out/patrol-296.md`。
+
+
+## 巡回297
+
+実測cutoff HQ P303、B1 P317、B16 P314、B51代替P352、Commercial P315、CORE P325を本文照合。指示文の旧cutoffと実測の時点差を分け、B1に提示されたP316 SHAの不一致も未修正のまま記録した。Git参照は原票やreceipt/QAではない。P210・Clarify #4未解決、20項目判定据置き、PASS格上げなし。STOP/HOLD50維持。詳細 `../returns/build-out/patrol-297.md`。
+
+後着HQ P304・B51代替P353を別cutoffで実読。HQ P304ではBuild P296のB16 P314 tuple未収載を確認し、商業P314のtupleと混同しない。判定・PASSは据置き、STOP/HOLD50維持。詳細 `../returns/build-out/patrol-297.md`。
+
+CORE P326も後着cutoffとして確認。Windows原票11群・receiptは未到着、CMD1020 `BLOCKED`。20項目判定据置き、PASS格上げなし。最終cutoffと残件は `../returns/build-out/patrol-297.md`。

@@ -2101,3 +2101,12 @@ HQ P300、B51代替P349相当、CORE P322も運用receipt・監査・宛先event
 実読したHQ P302、B1 P316、B16 P313、B51代替P351/P352、商業P314、CORE P324の公開文書は、7 jobのrun/receipt・設定監査・宛先event・独立重複照合・7日安定を示す新しい運用原票ではない。7日安定記録据置き。CMD1020 `BLOCKED`、STOP/HOLD50維持、job/queue/runner操作なし。詳細 `../codex/returns/build-out/patrol-296.md`。
 
 後着B1 P317、B51代替P352、CORE P325も確認。COREのWindows kitは空様式・回収手順で、7 jobのrun/receipt/監査・独立重複照合・7日安定記録の原票ではない。7日記録据置き、CMD1020 `BLOCKED`、job操作なし。詳細 `../codex/returns/build-out/patrol-296.md`。
+
+
+## 巡回297
+
+実読したHQ P303、B1 P317、B16 P314、B51代替P352、Commercial P315、CORE P325の文書に、7 jobの運用履歴・receipt・監査・宛先独立重複照合・7日安定を証する原票はない。CORE P325のWindows kitは空様式/手順で受領証跡ではない。7日記録据置き、CMD1020 `BLOCKED`、STOP/HOLD50維持、job/queue/runner操作なし。詳細 `../codex/returns/build-out/patrol-297.md`。
+
+後着HQ P304・B51代替P353にも7 jobのrun/receipt/監査・宛先独立重複照合・7日安定記録を示す運用原票はない。日数据置き、CMD1020 `BLOCKED`、job/queue/runner操作なし。詳細 `../codex/returns/build-out/patrol-297.md`。
+
+後着CORE P326でも原票11群・jobのreceipt/監査・宛先照合・7日安定記録は追加されていない。日数据置き、CMD1020 `BLOCKED`、job/queue/runner操作なし。詳細 `../codex/returns/build-out/patrol-297.md`。

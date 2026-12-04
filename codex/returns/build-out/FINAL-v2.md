@@ -5776,3 +5776,12 @@ P210・既知参照差の訂正原典、Clarify項目4/private全ref、owner/cla
 開始時Build先端 `551e2bbc25c4910f4aa58ab3cfea9a2f169d5357` は巡回295の完了SHAと一致。開始cutoffはHQ P302、B1 P316、B16 P313、B51代替P351、商業P314、CORE P324。作業中のB51代替P352も別cutoffで実読した。文書参照と業務証拠は区別し、P210・Clarify項目4、部門原票、Windows/CMD1020、job・tracker証跡等は未解決・未取得のまま。判定・PASS据置き、STOP/HOLD50維持。詳細 `patrol-296.md`。
 
 さらに作業中にB1 P317、CORE P325、B51代替P352が到着し、別cutoffで実読。CORE P325の固定Windows kitは回収手順・空様式のみで、Windows原票11群は未着、CMD1020証跡も未取得。最終観測tipはBuild P295、HQ P302、B1 P317、B16 P313、B51代替P352、商業P314、CORE P325、Clarify固定ref不変。詳細 `patrol-296.md`。
+
+
+## 巡回297 集約
+
+巡回296報告先端 `78e70c8f92ae50b14ceb9f6a4636cde5672926e6` は開始時Build先端と一致。開始時実測したcutoffはHQ P303、B1 P317、B16 P314、B51代替P352、商業P315、CORE P325。指示文にある旧cutoffからの先行を別時点として区別し、B1指示記載のP316 SHAはref履歴に存在せず、実測P317のparent `181eeff8c24a7a584b8bd27d2edad3c1abb8a963` を記録した。P210・Clarify #4、owner/claim・業務原票・receipt/QA、Windows/CMD1020、7 job、tracker等は未解決・未取得のまま。判定・PASS据置き、STOP/HOLD50維持。詳細 `patrol-297.md`。
+
+push前後着cutoffとしてHQ P304とB51代替P353を実読・追記した。HQ P304はBuild P296へのB16 P314完全tuple未収載を確認し、同時に別レーンの商業P314収載と区別した。Cutoff差は未解消。最新観測はHQ P304、B1 P317、B16 P314、B51代替P353、商業P315、CORE P325。詳細 `patrol-297.md`。
+
+さらに後着CORE P326も実読した。受入様式・手順は実機原票11群の受領ではなく、CMD1020はBLOCKED、P210・Clarify #4は未解決のまま。最終観測cutoffはHQ P304、B1 P317、B16 P314、B51代替P353、Commercial P315、CORE P326。詳細 `patrol-297.md`。
