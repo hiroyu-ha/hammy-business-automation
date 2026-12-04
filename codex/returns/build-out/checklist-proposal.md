@@ -1811,3 +1811,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回362照合：HQ P368／B1 P379／B16 P379相当／B51代替P424相当／商業P370／CORE P391と、後着HQ P369・B1 P380・B51代替P425相当・B16 P380相当・商業P371・CORE P392の本文/Git tupleを確認。B51通常laneは未確認。P210・Clarify #4・各訂正原典・owner/claimと原票/receipt/QA・Windows11群/CMD1020・7 job証跡/7日安定記録・商業tracker正規情報は未解決または未取得。判定/PASS変更なし、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回362節。
 
 巡回363照合：362で後着として収載したHQ P369・B1 P380・B16 P380相当・B51代替P425相当・商業P371・CORE P392を再照合し、開始時B51代替P426相当と後着HQ P370・B16 P381相当・商業P372・CORE P393も本文/Git tuple確認。B51通常lane未確認。P210・Clarify #4・訂正原典・owner/claimと原票/receipt/QA・Windows11群/CMD1020・7 job/7日安定・商業tracker正本情報は未解決/未取得。判定/PASS変更なし、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回363節。
+
+巡回364照合：HQ P370／B1 P381／B16 P381相当／B51代替P426相当／商業P372／CORE P393の本文/Git tupleを確認し、後着B51代替P427相当・HQ P371・商業P373・CORE P394も別cutoffで照合。B51通常lane未確認。P210・Clarify #4・原票/owner/claim・Windows11群/CMD1020・7 job/7日安定・商業tracker正本情報は未解決または未取得。判定/PASS変更なし、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回364節。
