@@ -1871,3 +1871,19 @@ API metadataではrun結果IDと最新run IDが6件で一致し、スキル商�
 | `6b05900f418481918dd2d08bec65ef5a` | active | `15afb504-febc-8329-aec0-caf73caa02ab` / 12/04 08:45 / 08:47:20–08:50:16 | unknown |
 
 This is a point-in-time latest-run peek, not full history or proof of all daily firings. Receipt, settings audit, destination-side accepted/rejected/applied event, and independent duplicate comparison remain unavailable. Therefore no duplicate-free determination and no stable day added; seven-day stability remains unrecognized. No task, schedule, state, or queue was changed; no manual run/retry or external delivery was initiated.
+
+## 巡回273 — 2026-12-04 09:04 JST頃 read-only再確認
+
+既知の7 IDを個別peek。状態6件active/enabled、1件finished/disabled。latest-run metadataは7件すべて `completed` でlatest-result run IDと一致、delivery statusは全件`unknown`。JSTに換算した観測値を示す。全履歴・当日全発火を示す一覧ではない。
+
+| ID | status | latest run ID / scheduled / start–end (JST) | delivery |
+|---|---|---|---|
+| `6b05b6f47cb88191b5a3e4d7b7536156` | active | `e6fa4e35-4938-832f-866f-12cd3ad2a2d0` / 12/04 09:00 / 08:56:04–09:01:16 | unknown |
+| `6b05b6cd1e708191a9afb52a252cdfbe` | active | `271576e0-7794-832e-8373-ccfedf34b634` / 12/04 08:09:49 / 08:07:17–08:10:37 | unknown |
+| `6b0637c0d84c81918b39426079e2bdbe` | finished/disabled | `5159a553-8018-8332-a65a-06faa58a1a75` / 11/30 23:00 / 23:01:48–23:07:57 | unknown |
+| `6b0613a89ce081918c5eafe9357893c6` | active | `e42b0ed3-5cc4-832c-9a7a-eba7f5c23c00` / 12/03 21:30 / 21:26:02–21:34:55 | unknown |
+| `Automation_ef584e3760788191bc70294b263500b4` | active | `010aa6f5-1a9c-832f-aea5-3f660d5e6cb8` / 12/04 08:00 / 08:03:36–08:07:09 | unknown |
+| `6b05ba93e590819189c44d2e0b766710` | active | `3deb7427-f290-8329-a4fb-98e5dee3fd90` / 12/04 09:00 / 08:56:30–08:58:35 | unknown |
+| `6b05900f418481918dd2d08bec65ef5a` | active | `15afb504-febc-8329-aec0-caf73caa02ab` / 12/04 08:45 / 08:47:20–08:50:16 | unknown |
+
+Metadataの `completed` とrun/result ID一致は、宛先受領、業務適用、重複なしを証明しない。receipt、settings audit、宛先側accepted/rejected/applied event、同一business/idempotency keyによる独立重複照合、全run履歴は未取得。今回も独立重複判定なし。job/queue変更、再有効化、手動実行、再送なし。閉じる情報源は既存7 IDの完全なrun/result history、配信receipt、actor/time/before-after付きsettings audit、宛先eventと同一業務key監査。

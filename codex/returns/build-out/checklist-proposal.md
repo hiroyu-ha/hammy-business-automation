@@ -1216,3 +1216,40 @@ Commercial P294 `d178bc0fda947d54b631e5034fbf7848ee55cdd4`の3返却文書を読
 ### 巡回272 後着 — B51代替P320（判定据置き）
 
 B51代替P320 `6a060963377c196540886efa9c91115492a329d9` / blob `3d9025bce3e992eba9b1e4480a047bf5d03f23e6`を実読。P320本文が報告するB16 P292/Commercial P294内のP319文書参照一致は業務原票や独立受入証跡ではない。現行本体判定を同期して据置き、判定変更0・PASS格上げ0、本体未編集。詳細は[巡回272記録](patrol-272.md)。
+
+## 巡回273 — 現行本体との同期（判定据置き）
+
+参照元は `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、`acceptance/checklist-20.md` blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`。巡回273で読んだHQ/部門返却はGit文書・cutoff・参照記録であり、業務原票や独立受入証跡を追加しないため、proposalを本体判定に一致させて据置く。
+
+| # | 本体status | proposal扱い |
+|---|---|---|
+| 01 | PASS | 据置き |
+| 02 | PASS | 据置き |
+| 03 | PASS | 据置き |
+| 04 | In progress | 据置き |
+| 05 | Difference found | 据置き |
+| 06 | Not retrieved | 据置き |
+| 07 | Not retrieved | 据置き |
+| 08 | Not retrieved | 据置き |
+| 09 | In progress | 据置き |
+| 10 | In progress | 据置き |
+| 11 | In progress | 据置き |
+| 12 | In progress | 据置き |
+| 13 | Not retrieved | 据置き |
+| 14 | Not retrieved | 据置き |
+| 15 | Not retrieved | 据置き |
+| 16 | In progress | 据置き |
+| 17 | In progress | 据置き |
+| 18 | In progress | 据置き |
+| 19 | PASS | 据置き |
+| 20 | In progress | 据置き |
+
+今回の判定変更0、PASS格上げ0。本体 `acceptance/checklist-20.md` は編集していない。根拠と未取得は[巡回273記録](patrol-273.md)。
+
+### 巡回273後着 — HQ P280・Commercial P295（判定据置き）
+
+HQ P280はCommercial P294の文書参照を収載し、Commercial P295もBuild P272等のcutoffを記す。しかし、どちらも業務原票や独立受入証跡を追加していない。Commercial P295本文のCORE P296 parent記載には実Git parentとの不一致があり、未解消。チェックリスト本体は`feat@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`のまま参照。20項目の判定は変更0・PASS格上げ0で据置き、本体未編集。出典とSHAは[巡回273集約](patrol-273.md)および[FINAL-v2](FINAL-v2.md)。
+
+### 巡回273後着 — B51代替P321（判定据置き）
+
+P321と後続のHQ/Build/B1文書はP319/P320のcommit参照を照合する記録であり、B51の業務原票・現owner/claim・QA/受入証跡ではない。未取得のままのため、20項目は現行本体と同一に据置き。判定変更0・PASS格上げ0。本体未編集。詳細は[巡回273記録](patrol-273.md)。

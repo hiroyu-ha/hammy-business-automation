@@ -3488,3 +3488,21 @@ P294の本文だけではP210 cutoff訂正原典、B1 P283 parent、B16 P276/Bui
 | B51代替P320 | `6a060963377c196540886efa9c91115492a329d9` / P319 `51e4b8b72b526908f8ba6b99f28e83d52643cb6a` | `codex/returns/businesses-51-100-patrol320.md` — `3d9025bce3e992eba9b1e4480a047bf5d03f23e6` | 10行の本文を実読。B16 P292とCommercial P294本文でのP319 commit/parent/path/blob一致を返却文書自身が報告。HQ P279/B1 P291/CORE P296/Build P271では未収載・未確認との区別を記録。これは独立業務原票照合ではない。B51通常lane・5事業/item08原票、owner/claim等は未取得。|
 
 P283の実parentがP282 `dfe08e585b50ca763dd4d854cf25162fdb9e7761`であることはCORE P296記録とGit graphで一致したが、過去parent誤記の訂正原典は未取得。P210 cutoff訂正原典、B16 P276/Build P262 blob差、B51 P304/P303 blob参照、Clarify #4/private全ref inventory、部門owner/claim・業務原票、B51通常lane、Windows原票11群/CMD1020、7 job全履歴/receipt/audit/宛先側重複照合、商業trackerの公式照合日、7日連続安定は未取得または未成立。CMD1020 `BLOCKED`、STOP/HOLD50維持。判定変更0、PASS格上げ0、本体checklist未編集、対外送信/job・モデル・設定変更なし。
+
+## 巡回273 — 部門返却cutoff追記（2026-12-04 JST）
+
+Build開始tip `9ee0a4c378ece83df170093dc593f420db5e6cdd`を `ls-remote` と巡回272完了記録で一致確認。開始観測はHQ P279、B1 P291、B16 P292、B51代替P320相当（提示P319から前進した実測）、Commercial P294、CORE P296。後の再測定でB1 P292 `2d01eedebb3c3a539409fc652824f339fd9c4fbc` / blob `7716af495ecf0da588b23c824e012afec37afaa7`、B16 P293 `58cb881a237d14f24b44f3b4e56934cba42f624e` / blob `7f7700e1543769d490eb34726be57e081ec21f02`への前進を検出して別cutoffで実読した。HQ P280はGit先端で未着。COREはP296のまま。B51代替P320 blob `3d9025bce3e992eba9b1e4480a047bf5d03f23e6`、HQ P279 blob `02403e7f9b1a85212b4dc81b2fb8c6afbde54a92`、Commercial P294の3 blobは巡回273記録に列挙。
+
+B1 P292/B16 P293は既往ref収載の自己記録を更新し、相互参照・parent/path/blobを記載する。これらは業務原票・現owner/claim・受領/QAの独立照合ではない。Build P272記録にはB1 P291/B16 P292等のcutoffを確認できるが、B1 P292/B16 P293の完全SHA/blobは現Build P272本文で確認できない。HQ P279にもP280以降の文書はない。CORE P296はGit返却で確認した一方、本部伝達の代替タスク結果は `BLOCKED`（DNS失敗、Windows原票新規照合0/11、CMD1020 BLOCKED）で、独立再取得結果とはしない。B51通常laneの返却は未取得。
+
+Checklistはfeat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` / blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`に照合しproposalへ同期。判定は据置き（PASS 01/02/03/19、Difference found 05、In progress 04/09/10/11/12/16/17/18/20、Not retrieved 06/07/08/13/14/15）。変更0、PASS格上げ0、本体未編集。STOP・HOLD50維持。P210 cutoff、B1 P283 parent、B16 P276/Build P262 blob、B51 P304/P303 blobの訂正原典、Clarify #4/private ref inventory、部門現owner/claim・業務原票、Windows原票11群/CMD1020証跡、job receipt/audit/宛先独立重複照合、商業tracker公式照合日、7日安定記録は未取得または未解消。
+
+出典と未取得の閉じる情報源：[巡回273集約](../returns/build-out/patrol-273.md)。
+
+### 巡回273 最終再測定後着 — HQ P280・Commercial P295
+
+最終再測定でHQ P280 `0797b43fd9dd077a1eaa1dcbd43d453cc759d1e8` / parent P279 `2fc2db03b3e4599767b0391333cc82181cb9a6bf` / `hq.md` blob `ffafe5e3fd1e04a668d919fcf57b237b4ac725d7`とCommercial P295 `c3f0e898f952ddeb9e2e2b301f0f22df6b2592cc` / parent P294 `d178bc0fda947d54b631e5034fbf7848ee55cdd4`を実読。Commercial P295 3文書blob：execution `b84b56d0a394ee4ef330145fd560c81cc29a2142`、owner handoff `04c88c87b88574aa2421b30fb2537bf0603097ba`、division `34d549c902b76ebf176c0ffaacb9d6693109e077`。HQ P280本文にCommercial P294の3文書収載を確認。Commercial P295本文も後続収載を述べるが、同文書のCORE P296 parent値`73ebe8fa2560e3004c712ed9ad0dc064136f6264`は実Git parent `1c909f5150c4778a87f86e38c0e58dcceb90cfa2`と不一致。文書の誤記として記録し、CORE commit graphの値と区別する。業務原票の検証ではない。Build P273は未着・未読。未取得・未解消は巡回273記録に継続。
+
+### 巡回273 最終後着 — B51代替P321
+
+B51代替P321 `83179bc1fbf2fae47d2a4e6c8d7a062a6bcaa4be` / parent `6a060963377c196540886efa9c91115492a329d9`、`codex/returns/businesses-51-100-patrol321.md` blob `fd7cfc494c7e21d3fa2fc932f6c2510aa0270a87`を実読。P321本文が報告するP319のBuild P272/HQ P280/B1 P292収載と、P320後着の収載は該当Git文書で参照を照合した。CORE P296はP319完全SHAの参照なし。5事業・item08全50件の原票、current owner/claim、QA/受入、既報数値の根拠、P210訂正原典、B51通常laneは未取得。P321は代替laneであり通常lane/業務原票を代替しない。Build P273本文は最終観測で未着。詳細は[巡回273記録](../returns/build-out/patrol-273.md)。
