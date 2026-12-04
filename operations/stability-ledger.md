@@ -2224,3 +2224,9 @@ B51代替P358・CORE P332後着本文にも既存7 jobの安定運用を証す�
 巡回314では新しい独立run/receipt/audit・宛先イベント証跡、7日連続安定記録を確認できず。安定日数加算なし。STOP/HOLD50維持、job/queue/runner不操作。詳細 `../codex/returns/build-out/patrol-314.md`。
 
 後着B51代替P374も実読。独立run/receipt/audit・宛先eventおよび7日連続安定記録は未確認、安定日数加算なし。job不操作。詳細 `../codex/returns/build-out/patrol-314.md`。
+
+巡回315で独立run/receipt/audit・宛先eventおよび7日連続安定記録の新証跡なし。安定日数加算なし。STOP/HOLD50、job/queue/runner不操作。詳細 `../codex/returns/build-out/patrol-315.md`。
+
+後着HQ P321・B1 P335でも独立run/receipt/audit・宛先event、7日安定記録の新証跡なし。安定日数加算なし。job/queue/runner不操作。詳細 `../codex/returns/build-out/patrol-315.md`。
+
+後着CORE P347でも独立run/receipt/audit・宛先event・7日安定記録の新証跡なし。安定日数加算なし、job/queue/runner不操作。詳細 `../codex/returns/build-out/patrol-315.md`。

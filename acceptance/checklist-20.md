@@ -237,3 +237,9 @@ HQ P313、B1 P330、B16 P326、B51代替P365相当、商業P324、CORE P338をcu
 巡回314公開cutoff（HQ P320、B1 P334、B16 P332、B51代替P373相当、商業P329、CORE P345）を実読。P210・Clarify #4未解決、B51通常lane・業務原票未確認。20項目の判定・PASS据置き、STOP/HOLD50維持。詳細 `../codex/returns/build-out/patrol-314.md`。
 
 後着B51代替P374を別cutoffで実読。P372 SHAの指示文誤記は実測値と区別し、訂正commitは未確認。通常lane未確認。判定・PASS据置き。詳細 `../codex/returns/build-out/patrol-314.md`。
+
+巡回315公開cutoff（HQ P320、B1 P334、B16 P333、B51代替P376相当、商業P329、CORE P346）を実読。P210/Clarify #4・P372 SHA不一致は未解決、B51通常lane・業務原票未確認。20項目判定・PASS据置き。詳細 `../codex/returns/build-out/patrol-315.md`。
+
+後着HQ P321・B1 P335を別cutoffで実読。B1のDrive参照は候補locatorで、現owner/claim・業務受領/QA証拠ではない。P210/Clarify #4とP372 SHA差は未解決、判定/PASS据置き。詳細 `../codex/returns/build-out/patrol-315.md`。
+
+後着CORE P347を別cutoffで実読。公開templateは実受領を証明せず、CMD1020 BLOCKED、P210/Clarify #4/P372 SHA差未解決。20項目の判定・PASS据置き。詳細 `../codex/returns/build-out/patrol-315.md`。

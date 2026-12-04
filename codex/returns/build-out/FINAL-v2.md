@@ -5903,3 +5903,9 @@ HQ refは作業中に `72716e42155415a8fc67882eac8bdda8155a24e4` へ前進。P31
 巡回313報告SHA `c7507f7118348f5d4cbf0487f00b040b698eae1e` は開始時先端と一致。開始cutoffはHQ P320、B1 P334、B16 P332、B51代替P373相当、商業P329、CORE P345。B51通常lane未確認。P210/Clarify #4・各参照差は未解決。STOP/HOLD50・判定/PASS据置き。詳細 `patrol-314.md`。
 
 push前再測定で後着したB51代替P374 `e5158499c5c0f874d315e24b5a4f4f2a777cdda7` も本文確認し、P373からの別cutoffとして記録。P374が指摘するP372 SHAの指示文誤記は実測P372 `053478307f3ca679773c79a7e041f29ccee27028` と照合、訂正原典commitは未確認。通常lane未確認。詳細 `patrol-314.md`。
+
+巡回314報告SHA `db6aeb6fba62b069235626a562464f9ad5c8d112` は開始時先端と一致。開始cutoffはHQ P320、B1 P334、B16 P333、B51代替P376相当、商業P329、CORE P346。P372 SHA訂正commitは確認できず未解消、B51通常lane未確認。P210/Clarify #4等未解決、STOP/HOLD50・判定/PASS据置き。詳細 `patrol-315.md`。
+
+作業中後着HQ P321 `e138d2eebe39c9a948fb961e21d259a50e8eff29` とB1 P335 `e6471a95da33b5ca69ac892c33d4d4ae6de7a7db`も本文実読し、別cutoffで追記。B1 P335のDrive locatorは候補入口に限られ、現owner/custodian・実取引receipt/QAを確定しない。P372 SHA訂正commit未確認・不一致未解消。詳細 `patrol-315.md`。
+
+さらに後着CORE P347 `2af789d3c562afe24e97df3579d91045133927ab`を別cutoffで実読。HQ P320はCORE P344まで、Build P314はP345までで、P347本文はP346をこれらより後のcutoffとして区別。Windows原票の公開template/空様式は実受領証跡ではなく、private受領数は未確認。詳細 `patrol-315.md`。
