@@ -10498,3 +10498,47 @@ private受領台帳、原票そのもの、独立receipt logにはアクセス�
 CMD1020は`BLOCKED`維持。適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。P210 cutoff表不一致とClarify項目4は未解決。既存未送信キュー1件には触れず、閲覧・編集・送信・削除・再送なし。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回346）** Windows原票11群とprivate manifest/receiptの取得、独立受領数と群別内訳の原票照合、各群hash・size・取得UTC・run/cycle・execution ID・snapshot/mapping照合、CMD1020の適合attestation・issuer ACK・拒否execution原票・receiver側確認、P210 cutoff訂正原典、Clarify項目4の訂正commit/private ref、owner/claim権威記録、既存7 jobのread-only履歴・receipt・監査・宛先/独立重複照合・7日安定証跡、P214/P283等の訂正根拠、CORE item 16/19権威記録、商業tracker一次原票、B51通常laneの正規ref・本文の取得・確認。
+
+## 巡回348 — HQ/Build後着cutoffとWindows原票受領台帳
+
+### 巡回347完了本文と開始時先端の照合
+
+巡回347のpush後報告SHA `2af789d3c562afe24e97df3579d91045133927ab` は、開始時 `git ls-remote` の `refs/heads/codex/core-return` 実測値と一致した。fetch後のCORE先端も同じで、P347のparentはP346 `da32355d0aa9435e7883db5a4ce871f4d78a8bc9`。開始時Git identityは `LPアトリエハマ <lpatorieham@gmail.com>` で、作業開始時の `git log` に表示されたauthor/committerと一致した。
+
+### 最新HQ検証・Build集約のcutoff比較
+
+開始時に実測・fetchした最新文書を確認した。HQ P321はP320先端から更新され、Build P315はP314から更新されている。
+
+| lane / cutoff | commit / parent | 実読path — blob | COREの収載範囲 |
+|---|---|---|---|
+| HQ P321 | `e138d2eebe39c9a948fb961e21d259a50e8eff29` / P320 `1d2566d86fa12d6483bb386924952f64b0b549e5` | `codex/returns/hq.md` — `774b362eb5786a5ee0876c04f149f21a3e7a34ae` | 開始表にCORE P345、後着表にP346 `da32355d0aa9435e7883db5a4ce871f4d78a8bc9` / parent P345 / blob `486aa70df50f5cd9ec76152071c1c77e15e068c4`。CORE P347は確認できず。 |
+| Build P315 | `380e779c69d0c485a070777ec2c043b45b346c1d` / P314 `db6aeb6fba62b069235626a562464f9ad5c8d112` | `codex/returns/build-out/patrol-315.md` — `53b122e2350f1c484dfeec5b8dc3477f9d127f3b`; `FINAL-v2.md` — `32b21ceb91ac80121ed27f022bbd5154c6bc4743` | 開始cutoff表にCORE P346 `da32355d0aa9435e7883db5a4ce871f4d78a8bc9`、作業中後着節にCORE P347 `2af789d3c562afe24e97df3579d91045133927ab` / parent P346 / blob `6392960cb7f4bec10456547f7b56aa97ff5f91f9`。 |
+| CORE P347（開始時） | `2af789d3c562afe24e97df3579d91045133927ab` / P346 `da32355d0aa9435e7883db5a4ce871f4d78a8bc9` | `codex/returns/core.md` — `6392960cb7f4bec10456547f7b56aa97ff5f91f9` | Build P315の作業中後着cutoffには収載。HQ P321では確認できず。 |
+
+差分はHQ P321がCORE P346まで、Build P315が後着CORE P347までを別cutoffとして記録している点。いずれも公開Git文書の参照確認で、実機の業務原票・private受領・QAの独立検証ではない。番号やGit commit時刻のみで、未記載文書の到着・完了を推定しない。
+
+### Windows原票11群の受領・担当台帳
+
+最新Build P315はWindows原票11群の実ファイル、manifest、CMD1020 issuer/receiver証跡を未取得と記載。Build P315時点のWindows kit READMEは採取script未実行・machine evidenceなし、manifest templateはrecord ID別に`not retrieved`、CORE受入CSVは空様式で、receiptの実体ではない。HQ P321も公開受入様式・参照の確認と業務原票の独立確認を区別している。従って公開Git内に新しい原票bytesまたは受領receiptは確認できないが、private receipt ledgerにはアクセスできず、実際のprivate受領数と群別「受領済み／未受領」内訳は未確認・測定不能。0/11等の数値を新規実測値として扱わない。
+
+| 群 | 公開manifest record ID | 公開template表示 | private受領記録での実状態 |
+|---:|---|---|---|
+| 1 | `S01_DEPLOYMENT` | `not retrieved` | 未確認 |
+| 2 | `STAGE0_CYCLE_1`, `STAGE0_CYCLE_2` | `not retrieved` | 未確認 |
+| 3 | `OS_SYSTEM_CYCLE_1/2`, `OS_APPLICATION_CYCLE_1/2` | `not retrieved` | 未確認 |
+| 4 | `VERIFY_ISSUES`, `COLLECTION_JSON`, `EVENT_ACTION_EVIDENCE` | `not retrieved` | 未確認 |
+| 5 | `QUEUE_DATA`, `QUEUE_TRACEBACK`, `QUEUE_DEPLOYED_SOURCE`, `QUEUE_SCHEMA` | `not retrieved` | 未確認 |
+| 6 | `RECEIVER_VERIFIER_SOURCE`, `RECEIVER_DEPLOYED_VERSION`, `ISSUER_EXECUTION_LOG` | `not retrieved` | 未確認 |
+| 7 | `CMD1020_REV3_LOCAL_ORIGINAL` | `not retrieved` | 未確認。CMD1020 `BLOCKED`。 |
+| 8 | `CMD2342_CURRENT_ORIGINAL`, `CMD2342_ISSUER_HASH_RECORD`, `CMD2342_ISSUER_DEFINED_BODY_BYTES` | `not retrieved` | 未確認 |
+| 9 | `S01_QUEUE_RECEIVER_CLAIM_OWNER` | `not retrieved` | 未確認 |
+| 10 | `FLEET_TO_PROCESS_MAPPING` | `not retrieved` | 未確認 |
+| 11 | 全対象fileの取得UTC・run/cycle・execution ID・bytes/hash/size・manifest provenance・receipt | template/空様式のみ | file別の実receiptなし。私有受領数は測定不能。 |
+
+前回担当台帳に記録した群別の必要原本、責任役割、権威source、承認済みprivate取得経路を維持する。現在の実名owner/claim、実機パス、private locatorは未取得のままで、role欄を現保有者の確定とみなさない。原票hash、size、取得UTC、run/cycle、execution ID、snapshot/mappingの群別照合も未了。collection scripts、実機、job、queue、private storageにはアクセス・実行・変更していない。
+
+### 継続状態
+
+CMD1020は`BLOCKED`維持。適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。P210 cutoff表不一致とClarify項目4は未解決。既存未送信キュー1件には触れず、閲覧・編集・送信・削除・再送なし。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回347）** Windows原票11群のprivate receipt/manifestと実受領数・群別内訳の確認、各群の原本/hash/size/取得UTC/run/cycle/execution ID/snapshot/mapping照合、CMD1020の適合attestation・issuer ACK・拒否execution原票・receiver側確認、P210 cutoff訂正原典、Clarify項目4の訂正commit/private ref、owner/claim権威記録、既存7 jobのread-only履歴・receipt・監査・宛先/重複照合・7日安定証跡、P214/P283等の訂正根拠、CORE item 16/19権威記録、商業tracker一次原票、B51通常laneの正規ref・本文の確認。
