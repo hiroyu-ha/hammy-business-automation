@@ -1592,3 +1592,11 @@ HQ P306、B1 P320、B16 P316（完了確認済みcutoff）と開始時Git tip P3
 開始cutoffとB51代替P365相当・CORE P338後着を分けて記録。B16ではP324 SHAの子としてP325 commitを確認し、古い番号誤記の発生元は未解決。通常B51 lane・業務原票・owner/claim・receipt/QA等は未取得。P210/Clarify #4未解決、判定変更・PASS格上げなし。詳細 `patrol-307.md`。
 
 後着HQ P313も文書cutoffとして記録。B16 P325/P324の親子SHAは確認できたが、過去の誤記発生元は未確認。P210/Clarify #4未解決、PASS格上げなし。詳細 `patrol-307.md`。
+
+## 巡回308
+
+HQ P313、B1 P330、B16 P326、B51代替P365相当、商業P324、CORE P338をcutoff別に照合。B51通常lane、業務原票・owner/claim・receipt/QA、Windows/CMD1020、既存7 jobと7日安定、商業tracker原票は未取得。P210 cutoff・Clarify #4・参照差の訂正原典は未解決。20項目判定変更・PASS格上げなし。STOP/HOLD50維持、CMD1020 `BLOCKED`。詳細 `patrol-308.md`。
+
+再測定で後着HQ P314/B1 P331/B51代替P366相当/商業P325/CORE P339を別cutoffで実読。業務一次証跡による解消なし。P210・Clarify #4未解決、20項目判定据置き。STOP/HOLD50、CMD1020 `BLOCKED`。詳細 `patrol-308.md`。
+
+さらに後着B16 P327もcutoff別に読了。一次業務証跡による解消なし。20項目の判定・PASS据置き、STOP/HOLD50維持。詳細 `patrol-308.md`。

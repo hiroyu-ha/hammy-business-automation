@@ -2182,3 +2182,11 @@ B51代替P358・CORE P332後着本文にも既存7 jobの安定運用を証す�
 公開Git本文・後着cutoffは独立したrun/receipt/audit・宛先eventの証拠ではない。既存7 job/7日安定の新証拠なし、安定日数は加算しない。Windows原票11群とCMD1020証跡も未取得、CMD1020 `BLOCKED`。job/queue/runner操作なし。詳細 `codex/returns/build-out/patrol-307.md`。
 
 後着HQ P313にもrun/receipt/audit・宛先event、7日安定の新しい独立運用原票はなし。日数加算なし。詳細 `codex/returns/build-out/patrol-307.md`。
+
+## 巡回308
+
+今回読了したHQ・部門Git文書cutoffは独立job run/receipt/audit・宛先eventの証跡ではない。7日連続安定記録は未取得、日数加算なし。Windows原票11群/CMD1020証跡も未取得、CMD1020 `BLOCKED`維持。job/queue/runner操作なし。詳細 `../codex/returns/build-out/patrol-308.md`。
+
+作業中後着のHQ P314/B1 P331/B51代替P366/商業P325/CORE P339も、独立job運用原票や7日安定記録を示さない。安定日数を加算せず、CMD1020 `BLOCKED`・job/queue/runner不操作を維持。詳細 `../codex/returns/build-out/patrol-308.md`。
+
+後着B16 P327にも独立run/receipt/audit・7日安定の運用原票は確認できず、安定日数加算なし、job操作なし。詳細 `../codex/returns/build-out/patrol-308.md`。

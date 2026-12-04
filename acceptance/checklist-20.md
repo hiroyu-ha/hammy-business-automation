@@ -195,3 +195,11 @@ HQ/部門の開始cutoffと後着cutoffを公開Git上で照合したが、P210�
 開始cutoffとB51代替P365相当・CORE P338の後着を区別して確認。B16 P324/P325のSHAと親子はGit上で対応確認したが、過去の誤記元は未確認。P210/Clarify #4・業務証跡の新規解消なし。20項目判定変更・PASS格上げなし。STOP/HOLD50維持、CMD1020 `BLOCKED`。詳細 `codex/returns/build-out/patrol-307.md`。
 
 後着HQ P313でも一次証跡による項目解消なし。B16 SHA親子を文書参照として記録したが、業務判定は変更しない。PASS格上げなし。詳細 `codex/returns/build-out/patrol-307.md`。
+
+## 巡回308
+
+HQ P313、B1 P330、B16 P326、B51代替P365相当、商業P324、CORE P338をcutoff別に照合。P210 cutoff表不一致・Clarify #4未解決、B51通常lane・一次証跡未取得、CMD1020 `BLOCKED`。既存20項目の判定変更・PASS格上げなし。STOP/HOLD50維持。詳細 `../codex/returns/build-out/patrol-308.md`。
+
+再測定後着のHQ P314/B1 P331/B51代替P366/商業P325/CORE P339を別cutoffで照合したが、一次証跡による解消なし。P210/Clarify #4未解決、通常B51未確認。20項目判定変更・PASS格上げなし。詳細 `../codex/returns/build-out/patrol-308.md`。
+
+さらに後着B16 P327を読了。一次証跡による判定解消なし、20項目の判定変更・PASS格上げなし。STOP/HOLD50維持。詳細 `../codex/returns/build-out/patrol-308.md`。
