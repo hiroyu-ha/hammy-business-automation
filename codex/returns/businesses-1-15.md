@@ -11892,3 +11892,32 @@ P364の照合対象tupleはSHA `77c39df19c5bd9b84c0d42dccd5a8744b5652ea4`、pare
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル・設定・job・queue・runnerは変更していない。
 
 **やりのこしたことは？（巡回365）** B04/B06の正規取引原票、item08 B01–B15の一次原典、Clarify #4/#5/#6全証跡、P210/P283/P305等の訂正原典、Windows原票11群/CMD1020、B51通常lane、P291のCORE収載、P316元画面・時刻差の確認が残る。P364は全開始cutoffで公開tupleを確認したが、独立業務原票の取得を意味しない。
+
+## 巡回366 — P365完了本文と参照cutoffの検証
+
+### 前回本文・開始先端の照合
+
+巡回365完了本文の報告SHA `6d1a08e41093d2258f8a59f639c35c5bdf577938` は、着手時 `git ls-remote` の `codex/businesses-1-15-return` 先端と一致した。明示refspecでfetchし、commit・親・本文blobを再照合した。P365はP364 `77c39df19c5bd9b84c0d42dccd5a8744b5652ea4` の子、Git時刻01:29:32 JST、`codex/returns/businesses-1-15.md` blob `5b246363c28a40a7d4d8622654179b152386ac71`。commit author/committerは指定identity `LPアトリエハマ <lpatorieham@gmail.com>` と一致。P365本文の未取得一覧、P210/Clarify #4未解決、STOP/HOLD50・判定不変更の記録を確認した。
+
+### 着手時に読んだ各レーンの最新cutoff
+
+| レーン / cutoff | commit / parent / Git時刻(JST) | 実読path — blob | P365の照合結果 |
+|---|---|---|---|
+| HQ P355 | `5f4a8a1cc388aab2ff069d66c7b2534bf209d3a5` / `ad07bb99d2164ed4ddf21300f8eee0b5c087a8f2` / 01:43:52 | `codex/returns/hq.md` — `369ed3b85d4012ea27f22354f6e4a3ea6b90c33a` | 完全SHA未確認。 |
+| Build P347 | `c65c9f41558491fac3b83f4e95410fc47c8058a8` / `a7c8d414511f648c75f04aa9198a2b5275a32109` / 01:32:44 | `codex/returns/build.md` — `bb3c9286650d1f062f002b33dc4cee4c5334b444` | P365 SHAは記載するが、本文自身が次回対象として未fetch・未読・未検証と明記。完全tuple収載とは扱わない。 |
+| 自部門1–15 P365 | `6d1a08e41093d2258f8a59f639c35c5bdf577938` / P364 `77c39df19c5bd9b84c0d42dccd5a8744b5652ea4` / 01:29:32 | `codex/returns/businesses-1-15.md` — `5b246363c28a40a7d4d8622654179b152386ac71` | 完了SHAと開始先端一致。 |
+| 事業16–50 P365 | `1df8c6f4bf78dae8c56ffb31a559c60d79f31f3b` / P364 `2fdf004f9f1a2aa720270716d0d49891bbb281e1` / 01:40:56 | `codex/returns/businesses-16-50.md` — `b686f13aa3ad37661c8ecc14b182d2aed6a5adeb` | P365完全tupleを確認。別途本文がB51 P409とB16 P364の記載差を指摘し、差は未解消。 |
+| 事業51–100 P411 | `5bac632e2ce7324653845decc6930e1afe5bd03f` / P410 `e6166eb36cd27891120e32c3c273e4a5d0e2d870` / 01:44:58 | `codex/returns/businesses-51-100.md` — `222731da4a6910591a41bce99648a139d54199da` | 完全SHA未確認。代替/検証系列の参照は通常lane原票の代替ではない。 |
+| Commercial P356 | `7ae6a736535fc4077a93393aeb98048b731f6b86` / P355 `abee356e5bd014f65094ea223cf745a2a322e447` / 01:29:34 | execution `codex/returns/commercial-execution.md` — `0bfa0e354bb5054c89a0a9e22e79597ab7a8448e`; handoff `codex/returns/commercial-owner-handoff.md` — `b018abe6e3dbfde1f354ac185a2823f7c9652b5b`; division `divisions/commercial-execution.md` — `3a7f055c31dc682e2bbce5da2951939b8ef4cbdc` | 3文書ともP365完全SHA未確認。 |
+| CORE P377 | `62d505ca789396ad205111c4d1be65e799387d5a` / P376 `46fd5c93913ea6e79bdaec8243a88682cd1dca25` / 01:35:17 | `codex/returns/core.md` — `00121bbe2f89582abe4675f19869307a9e4a768e` | cutoff表にP365完全tupleあり。説明文はP376参照・P364照合を述べており、P365検証の意味に広げない。 |
+| Clarify固定ref | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / `ccc8589c4e5fc772719e2d57dea8f46864193343` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | 固定ref不変。 |
+
+P365の照合対象tupleはSHA `6d1a08e41093d2258f8a59f639c35c5bdf577938`、parent `77c39df19c5bd9b84c0d42dccd5a8744b5652ea4`、path `codex/returns/businesses-1-15.md`、blob `5b246363c28a40a7d4d8622654179b152386ac71`。B16 P365とCORE P377にtupleを確認した。CORE本文は説明対象の参照範囲が混在しているため、tupleの記載と実証範囲を区別した。Build P347のSHA-only記載は未検証として扱う。これらは公開文書間の参照で、取引原票・receipt/QAの独立証明ではない。
+
+### 未解決・未取得の継続
+
+巡回365で引き継いだ未取得一覧を再確認した。B04/B06の現owner/claimと注文・見積/契約・提供/出荷・受領receipt・QA/受入のつながる正規原票、item08 B01–B15の行別一次原典/locator/確認日/receipt/custodian、Clarify #4訂正commit/private全ref inventory・#5既存7 jobの履歴/配信receipt/宛先側照合・#6全ACK/保存先検索完了証跡、P210/P283/P305等の訂正原典、Windows原票11群・private manifest/receiptとCMD1020 issuer ACK/実行/receiver receiptは引き続き未取得。B51通常laneの独立ref/業務原票、P291のCORE後着収載、P316元画面・時刻差も未確認。現owner/custodian名、正規locator、取得主体が資料で裏付けられない箇所は推測していない。P210 cutoff表不一致とClarify項目4は未解決のまま維持。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル、設定、job、queue、runnerは変更していない。
+
+**やりのこしたことは？（巡回366）** 上記原票・証跡・訂正原典の取得と照合、B51通常lane、P291 CORE後着収載、P316元画面・時刻差の確認。P365はB16 P365とCORE P377で公開tupleを確認したが、独立業務原票の取得を意味しない。BuildのP365記載はSHA-only未検証であり、後続cutoffの実読確認が残る。
