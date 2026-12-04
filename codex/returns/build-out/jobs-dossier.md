@@ -1928,3 +1928,10 @@ Metadataの `completed` とrun/result ID一致は、宛先受領、業務適用�
 巡回278で読んだHQ P284/P285、B1 P298、B16 P298、B51代替P327、Commercial P300、CORE P302もGit文書cutoffであり、既存7 jobの全run履歴、配信receipt、settings audit、宛先event、同一業務keyによる独立重複照合を追加しない。前回のread-only観測を超えるjob状態は更新せず、delivery/重複は未確認のまま。job変更・新規作成・再有効化・手動実行・再送なし。7日連続安定は未認定。
 
 後着B1 P299、B51代替P328、CORE P303も文書cutoffのみで、job実行・receipt・宛先eventの新規証跡なし。run/delivery/重複状態を更新せず、7日連続安定は未認定。job変更・新規作成・再有効化・手動実行・再送なし。
+
+巡回279のB51代替P329も文書要旨のみで、既存7 jobのrun history・配信receipt・settings audit・宛先event・独立重複照合の新記録なし。job状態と安定日数は更新しない。
+
+## 巡回279 cutoff追記
+
+B16 P299・商業P301・CORE P304の公開返却文書を実読。既存7 jobの全履歴、配信receipt、設定監査、宛先側独立重複照合を新たに取得した証拠はない。ジョブ操作・設定変更は行っていない。CMD1020はBLOCKEDのまま。詳細・blobは `codex/returns/build-out/patrol-279.md`。
+- 後着HQ P286もP210等の原典、既存7 jobのreceipt/監査/独立重複照合、Windows/CMD1020証跡の未取得を継続記録。新しい運用証跡としては数えず、ジョブ変更なし。詳細：`patrol-279.md`。

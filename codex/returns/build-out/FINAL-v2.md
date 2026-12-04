@@ -5627,3 +5627,17 @@ P274記載のP295時刻整合異常、Build P275表とB16 P296指摘のP295番�
 巡回277完了本文とBuild SHA `9f4301dfa974d77f93d2b0e12f9f1c845c5bfa03`を開始時のls-remoteで照合。開始cutoffはHQ P284、事業1–15 P298、事業16–50 P298、事業51–100代替P327、商業P300、CORE P302。作業中の後着HQ P285 `183127c04466a804979765128957462422facc1a`を別cutoffで実読した。詳細なcommit/parent/path/blobと差分は[巡回278記録](patrol-278.md)。B16 P298のBuild/HQ参照混在はHQ P285でも不一致・未解消、訂正原典なし。P210 cutoff、P274 P295時刻異常、P295番号/SHA差を含む訂正原典未取得は継続。業務原票・owner/claim、B51通常lane、Windows/CMD1020、job receipt/audit/重複照合、商業tracker正本/公式照合日、7日安定も未取得または未成立。20項目判定変更0・PASS格上げ0、本体未編集。STOP/HOLD50およびCMD1020 BLOCKEDを維持。
 
 作業中の後着cutoffとしてB1 P299 `d417cdd74a7d9cfb560a34ca0269e31ea779e47d`、B51代替P328 `de5a17e9e3c600462443d71dffca0f7e0707d4a0`、CORE P303 `3fbeebcedb5514de1897c2e1becdf720e0506929`も本文を実読し、別cutoffとして記録した。P300完全参照の各文書収載に差があり、B1/B16の説明欄不整合は未解消。CORE記録上Windows原票0/11、CMD1020 BLOCKED。訂正原典・業務原票は追加取得なし。
+
+巡回279開始時にBuild P278完了SHAを確認し、既知の後着cutoffは別扱いで維持。新着B51代替P329 `c23882a4972389517a0eab016c8f109785f09e84`（parent P328、本文blob `a9361f4ebf474b964bb539b547f519d369e53504`）を実読した。P329はP328 ref一致と、各文書における未確認収載・原票未取得を報告する代替lane要旨で、通常B51 laneを証明しない。未解消参照差と未取得事項は[巡回279記録](patrol-279.md)。Checklist変更0、PASS格上げ0、STOP/HOLD50維持。
+
+#### 巡回279の後着cutoff（2026-12-04）
+
+P278完了本文・SHAを開始時Build先端で照合し、後着B16 P299（`d21ed2e212a6dceafbb29220cb60b19ffb68522e`, blob `ee6ed9655e95253e325e25c40536db612e7af90b`）、商業P301（`0fdf984f3c0da7cbe00cefd049875987c96b2d67`、3文書blobを巡回279記録参照）、CORE P304（`abcd22bec0d43ba1c7058946f47c2a47a330bfd1`, blob `73c4aac771bc3dfb1727e179ed546cffabeb992b`）を別cutoffで実読した。B16 P299は自レーンP298のBuild/HQ参照行を実treeに合わせて修正したが、Build P275/CORE P299の歴史的誤ラベルの作成元訂正原典は未取得。商業の公式tracker/custodian/照合日は未取得。CORE記録でWindows原票0/11、CMD1020 `BLOCKED`が継続。チェックリスト判定変更・PASS格上げなし。詳細は `patrol-279.md`。
+
+#### 巡回279の追加HQ cutoff
+
+作業中に到着したHQ P286（`3df90431ca1d69b408ededb86d65a7b09ccafc78`、`codex/returns/hq.md` blob `33e1b98a465b6b950e8c3fcf5f098a22cb7e655b`）を別cutoffとして実読した。B16 P298の参照混在・作成元訂正原典未取得、業務原票/owner/claimおよび各種運用証跡の未取得は継続。後着部門返却をHQ検証済みとは扱わない。詳細は `patrol-279.md`。
+
+#### 巡回279の後着B51代替P330
+
+B51代替P330相当（`2c13ee8139c3e9c7ff14cd923d3df433ac3ebcdf`、`codex/returns/businesses-51-100-patrol330.md` blob `423da12a7aaddfa2fd77ab4951a08b79dff31c45`）の最小要旨を実読。P329参照のcommit/parent/path/blob一致を報告する一方、業務原票・owner/claim・5事業/item08の原票は未取得。通常B51 laneの確認にはならない。詳細：`patrol-279.md`。

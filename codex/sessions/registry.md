@@ -3571,3 +3571,15 @@ Build P276 `cf80276c07f0ab0475ad023fa345697dc668a05b`の後続cutoffとして、
 作業中の後着HQ P285 `183127c04466a804979765128957462422facc1a`（parent P284、`hq.md` blob `3f277b0563a6c1cdc062b6ca4afabeda23f2e116`）も別cutoffで実読。B16 P298のBuild/HQ参照混在をHQ P285が不一致・未解消として維持し、訂正原典なし。P210 cutoff、P274 P295時刻異常、P295番号/SHA差や他のparent/blob差の訂正原典も未取得・未解消。各laneの業務原票/owner/claim、B51通常lane、Windows/CMD1020証跡、job receipt/audit/独立重複照合、商業tracker正本/公式照合日、7日安定は残件。詳細は[巡回278記録](../returns/build-out/patrol-278.md)。20項目判定変更0・PASS格上げ0、STOP/HOLD50維持。
 
 さらに後着B1 P299 `d417cdd74a7d9cfb560a34ca0269e31ea779e47d` / `businesses-1-15.md` blob `35350f63a9e239f83d2c679943929ca0df7f17a5`、B51代替P328 `de5a17e9e3c600462443d71dffca0f7e0707d4a0` / `businesses-51-100-patrol328.md` blob `ccaf3e8d1981f34c8d689382b259ba609376b820`、CORE P303 `3fbeebcedb5514de1897c2e1becdf720e0506929` / `core.md` blob `c2c7b1739190fc947df8bf31a5a3d2edf3c6f01c`を別cutoffとして実読。P297/P300の文書参照に部分収載・説明不整合・欠落が残り、訂正原典なし。CORE記録上Windows原票0/11、CMD1020 BLOCKED。本文詳細は[巡回278](../returns/build-out/patrol-278.md)。判定据置き。
+
+## 巡回279 — B51代替P329の後続cutoff
+
+開始時にBuild P278 `0b77ec9e22b014bebbd3bbba169c0e9d732f226c`と各返却先端を`ls-remote`で実測しfetch。巡回278本文/blobはSHAと一致。既読cutoff（HQ P285、B1 P299、B16 P298、B51代替P328、Commercial P300、CORE P303）は[巡回278](../returns/build-out/patrol-278.md)で個別記録済み。本巡回の新しい先端はB51代替P329 `c23882a4972389517a0eab016c8f109785f09e84`、parent P328 `de5a17e9e3c600462443d71dffca0f7e0707d4a0`、`businesses-51-100-patrol329.md` blob `a9361f4ebf474b964bb539b547f519d369e53504`。本文はP328参照一致、代替レーンでの後続収載の要旨、既報5件数の明細・集計基準、個別原票・owner/claim・QA/受入、通常lane、P210等の訂正原典が未取得と記録する。未確認収載はP329の報告内容として区別し、対象ref本文を新たに独立再照合したとは扱わない。詳細は[巡回279記録](../returns/build-out/patrol-279.md)。判定変更・PASS格上げなし、STOP/HOLD50維持。
+
+## 巡回279集約（2026-12-04）
+
+Build P278完了本文のSHA・blob照合に加え、初回測定cutoffと後着cutoffを分離して記録。B16 P299 `d21ed2e212a6dceafbb29220cb60b19ffb68522e` / parent `6204e6759086a4587bc131113d920f16e9538e8d` / `codex/returns/businesses-16-50.md` blob `ee6ed9655e95253e325e25c40536db612e7af90b` は、B16 P298の自レーン参照行を修正。商業P301 `0fdf984f3c0da7cbe00cefd049875987c96b2d67` はexecution blob `0eaf879894af11aabb8febf9bd1df3cdb954d117`、owner-handoff blob `8fb9e188f44ebf5363f9d595a515df14c3f89ee3`、division blob `bc673134adc99ed4e6c148cc0457a9469e43a821`。CORE P304 `abcd22bec0d43ba1c7058946f47c2a47a330bfd1` / parent `3fbeebcedb5514de1897c2e1becdf720e0506929` / `codex/returns/core.md` blob `73c4aac771bc3dfb1727e179ed546cffabeb992b`。P210・歴史的参照差の訂正原典、owner/claimと業務原票、B51通常lane、Windows原票11群/CMD1020 ACK、job証跡と7日安定、商業tracker正本・公式照合日は未取得。判定変更・PASS格上げなし。全記録：`codex/returns/build-out/patrol-279.md`。
+
+巡回279の後着HQ P286：commit `3df90431ca1d69b408ededb86d65a7b09ccafc78` / parent P285 `183127c04466a804979765128957462422facc1a` / `codex/returns/hq.md` blob `33e1b98a465b6b950e8c3fcf5f098a22cb7e655b`。P298の参照混在と訂正原典未取得を継続記録。後着cutoffの登録・詳細は `codex/returns/build-out/patrol-279.md`。
+
+巡回279の後着B51代替P330相当：commit `2c13ee8139c3e9c7ff14cd923d3df433ac3ebcdf` / parent P329 `c23882a4972389517a0eab016c8f109785f09e84` / `codex/returns/businesses-51-100-patrol330.md` blob `423da12a7aaddfa2fd77ab4951a08b79dff31c45`。P329参照整合の最小要旨を読了。通常B51 lane・業務原票は未取得。詳細 `codex/returns/build-out/patrol-279.md`。
