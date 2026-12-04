@@ -8589,3 +8589,31 @@ STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募
 STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品、本番書込、job/queue・モデル・設定変更なし。未取得は推測で補っていない。
 
 **やりのこしたことは？（巡回293）** P292のBuild後続cutoff収載（Build P271に未収載、P272本文未着）とHQ P280の確認、P210等の参照差訂正原典、特別5件と全35事業の業務原票/current owner/claim/receipt/QA、Clarify #4・B04/B06・checklist/NEXT_ACTIONS原典、job・Windows/CMD1020・商業tracker・B51通常lane証跡、過去のCodex側認証失敗の具体記録が残る。P292はCommercial P294で文書収載を確認したが、業務証跡の独立検証ではない。
+
+## 巡回294 — P292後続cutoffと残件の自己点検
+
+### 開始先端・前回返却の照合
+
+開始時の`git ls-remote --heads origin`で自部門refは`58cb881a237d14f24b44f3b4e56934cba42f624e`。巡回293完了報告SHAと一致した。P293はP292 `f20236a58b9cf92fb705a5cc7f4e80424416f8f8`の直接の子で、返却path `codex/returns/businesses-16-50.md`のblobは`7f7700e1543769d490eb34726be57e081ec21f02`。git identityとP293のauthor/committerは`LPアトリエハマ <lpatorieham@gmail.com>`。
+
+開始時の関係ref測定はBuild P273 `ec31696a520b0d789b2410d3ac88fd0aaa20e49b`、HQ P280 `0797b43fd9dd077a1eaa1dcbd43d453cc759d1e8`、B1 P292 `2d01eedebb3c3a539409fc652824f339fd9c4fbc`、B51代替P321 `83179bc1fbf2fae47d2a4e6c8d7a062a6bcaa4be`、Commercial P295 `c3f0e898f952ddeb9e2e2b301f0f22df6b2592cc`、CORE P296 `400610cf85428b502942670cb13b4d6f096fb8a1`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。測定refからfetchし、P292に関係するBuild・HQ文書を実読した。
+
+### P292/P293の後続cutoff確認
+
+| cutoff | commit / parent | 実読path — blob | P292/P293の確認結果 |
+|---|---|---|---|
+| Build P272 | `9ee0a4c378ece83df170093dc593f420db5e6cdd` / P271 `1932f8a757a094001c1439e38748f7c61530243e` | `codex/returns/build-out/patrol-272.md` — `142bffe1b03f665aa73607fb946ac18bac786960`; `codex/returns/build-out/FINAL-v2.md` — `9fbae2d46a9aed349722c1cd98b63d39fe6b5316` | P272 cutoff表にB16 P292 `f20236a…`、parent P291 `46af342…`、返却path、blob `9d627be…`を確認。P293はこのcutoffに未収載。|
+| Build P273 | `ec31696a520b0d789b2410d3ac88fd0aaa20e49b` / P272 `9ee0a4c378ece83df170093dc593f420db5e6cdd` | `codex/returns/build-out/patrol-273.md` — `c0e192bc39057232954b45cd8b6c0423e1eb8baf`; `codex/returns/build-out/FINAL-v2.md` — `9cccee15eb28566f181830913144467839619b94` | P273本文のcutoff表にB16 P292（commit/parent/path/blob）とB16 P293 `58cb881…`（parent P292、path、blob `7f7700e…`）を記載。P293は後着として区分。Build P272ではP293未収載、後続P273で文書収載を確認した。|
+| HQ P280 | `0797b43fd9dd077a1eaa1dcbd43d453cc759d1e8` / P279 `2fc2db03b3e4599767b0391333cc82181cb9a6bf` | `codex/returns/hq.md` — `ffafe5e3fd1e04a668d919fcf57b237b4ac725d7` | 累積cutoff表にB16 P292 `f20236a…` / blob `9d627be…`とB16 P293 `58cb881…` / blob `7f7700e…`の行を確認。P293行はP292を親として記し、path/blobを載せる。これはHQ文書上の参照・読了記録で、業務原票の独立検証ではない。|
+
+したがって、前回のやりのこしだったP292後続Build確認は、Build P273本文でP292とその子P293のcutoff参照があることを確認した。HQ P280にもP292/P293のcommit・path・blob参照がある。巡回293本文で「Build P272未着」とした時点の記録はそのまま残す。後に取得したBuild P272ではP292まで、Build P273ではP293も後着として収載されており、これらは別cutoffである。Git commit metadata時刻からpush・同期の正確な時刻は断定しない。
+
+P287についてはHQ P277にcommit/parent/path/blobと差分読了を記録した行があり、HQ P280の累積本文にもその過去記録が残る。今回確認したHQ P280はその行を含むが、P287に対する新しい独立検証を実施したとは扱わない。業務原票・owner/claim・receipt/QAの検証でもない。
+
+### 未取得・未解消項目の再点検
+
+今回新たな業務原票、current row/key、named owner/claim、receipt/QA、訂正元記録は取得していない。引き続き未取得または未解消：P210 cutoff訂正原典、B1 P283 parentとB16 P276/Build P262・B51 P304内P303 blob参照差の作成元訂正、Clarify #4の矛盾訂正commitとprivate ref全件inventory、特別5件および全35事業の現行原票・確認日・owner/claim・receipt/QA、B04/B06・checklist 05/06/08・NEXT_ACTIONS #5/#6の根拠原票、既存job全履歴/receipt/settings audit/宛先側照合/独立重複照合と7日安定記録、Windows原票11群とCMD1020 issuer/実行/receiver証跡、商業tracker正本・custodian/ACL・公式照合日、B51通常名元lane、過去Codex側`ls-remote`認証失敗の具体出力・時刻・影響ref。未取得を推測で補わず、未記載を原典不存在とみなさない。
+
+STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品なし。本番書込、job/queue・モデル・設定変更なし。顧客非公開情報、個人情報、認証情報は追加していない。
+
+**やりのこしたことは？（巡回294）** P287の独立HQ本文検証の追加確認と、列挙した訂正原典・業務原票・owner/claim・receipt/QA・job/Windows/CMD1020・商業tracker・B51通常laneの取得と照合が残る。P292のBuild P273/HQ P280文書収載は確認したが、業務証跡の確認ではない。
