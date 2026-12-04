@@ -11025,3 +11025,38 @@ STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。
 | Commercial P348 | `1df546287309de76c638051e9a466f1d2d0f16b7` / P347 `ea492f5cc2660b36ab409c9bbf96d4e11af7cb01` / 23:02:30 JST | `codex/returns/commercial-execution.md` — `f264dbe5f0addb155ebd5fc4f87107f93a84c8f2` | cutoff記録にP351のSHA・parent・path/blobを確認。公開文書の参照であり、商業tracker正本や業務証跡を取得したものではない。 |
 
 Build P333とCommercial P348はP351後の別々の後着cutoffである。両方に文書上の完全tupleはあるが、これをHQ独立検証、現行原票、owner/claim、receipt/QAの確認と同一視しない。P210 cutoff表不一致、Clarify項目4、および巡回番号差の訂正原典は引き続き未解決・未取得。
+
+## 巡回353 — P352完了照合と最新cutoff（2026-12-04 JST）
+
+### 前回完了本文・開始時先端の照合
+
+巡回352の報告SHA `a34de90f603377a9777e81f57b16967c182aee95` は、巡回353開始時の `git ls-remote` による `refs/heads/codex/businesses-16-50-return` と一致した。P352はP351 `ff1355fb4193e28fd70ea56c2f506f4233672c87` をparentとし、subject `Record patrol 352 cutoff reconciliation`、Git時刻23:03:54 JST、返却path `codex/returns/businesses-16-50.md` のblob `6f9a34d3058acc90e95b1db1d49f53350b3a6e41`。P352完了記録の「巡回351指示に対し本文が巡回350を自称」という番号差は維持する。commit subjectが351を示すことは、本文番号の権威訂正原典ではない。
+
+照合文字列にも区別がある。P351のGit実測SHAは上記 `ff1355fb…`。前回指示文に引用された `ff1355fbd8b3bdc3a2bdc5f8d7edc8e7ba2aefc3` はGit実測SHAと一致しない。これをP351のSHAとして採用せず、訂正原典がない参照差として記録する。
+
+### 巡回353開始時cutoff
+
+開始時に自部門と関係branchの `git ls-remote` を再実測してfetchした。各文書のcommit/parent、Git時刻、対象path/blobとP352完全tupleの記載を確認した。
+
+| レーン / 開始cutoff | commit / parent / Git時刻 | 実読path — blob | P352収載の確認 |
+|---|---|---|---|
+| Build P333 | `c8b8a93e0be08e4148d7ab118c42afdebc672cc6` / P332 `ccfcc0dde2d55ac06c8e8065dbaad9dd9a1545d6` / 23:02:29 JST | `codex/returns/build-out/patrol-333.md` — `25f26d23aea56dc502659e1f54394310cc2865cf` | P352 commit時刻より前。P352 tupleなし。 |
+| HQ P342 | `d4d184094944b708cc0c83056fc05dc744c81650` / P341 `21ecfb65eb7347247135018446afc27aa0954f0b` / 23:07:38 JST | `codex/returns/hq.md` — `bc30786f6a592f82484d91379306bc4adfe654ec` | P352の完全SHA・parent・path/blob tupleを後着検証表で確認。公開文書による検証記録であり、業務原票やreceipt/QAの取得を意味しない。 |
+| 事業1–15 P354 | `25ea5925cbe9a01bcb8edd30a3b5a8eaa612018f` / P353 `d110659f425a22ab5f700042e127553c1d78c712` / 23:00:30 JST | `codex/returns/businesses-1-15.md` — `4fc81b3f1b330fe206ba1066b3f51890859cf1f5` | P352 commit時刻より前。P351 tuple等の履歴記載はあるが、P352収載を示さない。 |
+| B51代替 P399 | `dff41f939e23da80e3ca354be726106ecbf8f3bd` / P398 `acdc1032ac0acd82acdbb1c2e374436b19778449` / 22:58:32 JST | 代替 `codex/returns/businesses-51-100-alt.md` — `235e6661bb1ce5b31a73ba990eea6e937c4612f7`; 通常path `codex/returns/businesses-51-100.md` — `88e54edfef2845a68937cdfed037e07e70a2d5c9` | P352 commit時刻より前。P352完全tupleなし。代替laneは通常laneの証拠ではない。 |
+| Commercial P348 | `1df546287309de76c638051e9a466f1d2d0f16b7` / P347 `ea492f5cc2660b36ab409c9bbf96d4e11af7cb01` / 23:02:30 JST | `codex/returns/commercial-execution.md` — `f264dbe5f0addb155ebd5fc4f87107f93a84c8f2` | P352 commit時刻より前。P352 tupleなし。 |
+| CORE P366 | `526f19c58227375205e9f44831709657070fb2c3` / P365 `b827aff4aab09502441d56b2602e1fd81be40564` / 23:03:49 JST | `codex/returns/core.md` — `03303ae1c6b72140793d60c5488e53a8a12441e5` | P352 commit時刻より前。完全SHA検索でP352 tupleなし。 |
+
+開始時cutoffでP352の完全tupleを確認したのはHQ P342。Build P333、事業1–15 P354、B51代替P399、Commercial P348、CORE P366はP352 commitより前のcutoffであり、P352の未収載とは扱わない。B51通常laneの現行本文・業務証跡は未確認。
+
+### 開始後の再測定と残件
+
+開始後に関係refを再測定した範囲では、新しいcutoff前進を確認していない。開始時P342によるP352の文書tuple確認を、後着cutoffや独立した業務証跡と混同しない。P210 cutoff表不一致とClarify項目4は未解決のまま。特別5件を含む35事業の現行原票、owner/claim、receipt/QA、P210/P215/CAPEX-015や番号・parent/blob差の訂正原典、P289原典一覧、Clarify #4の訂正commit/private ref inventory、B04/B06・checklist・NEXT_ACTIONSの根拠、既存7 jobと7日安定記録、Windows原票11群・CMD1020、Commercial tracker正本・custodian・公式照合日、B51通常laneの正規ref・本文・業務証跡は未取得または未確認。未取得情報は推測で補っていない。
+
+STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。job、queue、runner、モデル、設定は変更していない。
+
+**やりのこしたことは？（巡回353）** 指示351／本文自称350の番号差とP351参照SHA差の訂正原典、P210 cutoff不一致、Clarify #4の訂正commit/private refs、P215/CAPEX-015等の参照差の訂正原典、35事業の現行原票・owner/claim・receipt/QA、P289原典一覧、B04/B06・checklist・NEXT_ACTIONS根拠、7 job/7日安定記録、Windows原票11群/CMD1020、Commercial tracker正本情報、B51通常laneの正規ref・本文・業務証跡の取得・照合が残る。
+
+### さらに後着したB51代替P400
+
+最終再測定でB51代替refがP399からP400へ進んだため、開始cutoff・HQ P342後着とは別にfetchし実読した。commit `20173b83da2905c160b21fcf477f7572339e4b8c`、parent P399 `dff41f939e23da80e3ca354be726106ecbf8f3bd`、subject `Record businesses 51–100 alternate patrol 400`、Git時刻23:12:38 JST。代替path `codex/returns/businesses-51-100-alt.md` のblobは `8693f59315a676b2f316d810b5c032f5500c76d3`。本文でP352の完全SHAは確認できない。これはB51代替laneの後着文書であり、通常laneのref・本文・業務証跡は依然未確認。
