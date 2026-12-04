@@ -11700,3 +11700,21 @@ P378はWindows原票11群の新しいbytes、private manifest/receipt、独立�
 STOP・HOLD50維持。P210 cutoff表不一致とClarify項目4は未解決。判定変更・PASS格上げなし。対外送信なし。既存未送信キューには触れていない。
 
 **やりのこしたことは？（巡回379）** Windows原票11群とprivate manifest/receiptの受領・群別照合、CMD1020の根拠原本/適合attestation・issuer ACK・拒否execution原票・receiver側確認の取得、P210とClarify項目4の訂正原典、その他P214/P283等の参照差、owner/claim、既存7 jobのread-only証跡・7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡の取得・照合が残る。
+
+## 巡回380 — 巡回379完了本文の照合と証跡追跡
+
+### 前回報告SHAと開始時先端
+
+巡回379の完了本文を実読した。報告SHA `ccfa27fcc02db4fff721683022b93c0a74656edd` は、巡回380開始時の `git ls-remote` による `refs/heads/codex/core-return` と一致した。対象commitはP378 `994787cf52c0c155cc6ce4427100121d245c2774` の子で、`codex/returns/core.md` のblobは `88bfbf82e04a3cf2f4f774abbeea878950bdf30c`。commit author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。作業identityを同じ値に設定した。
+
+P379本文は、P378 SHA・親・blob照合、Windows原票の受領数/群別内訳未確認、群別hash等未照合、CMD1020 `BLOCKED` 維持、P210とClarify項目4未解決、未送信キュー未操作を記録している。今回その本文・親・path/blobを再照合し、本文中の状態表現は当該記録と一致した。公開記録の追記のみを根拠に、原票の受領や未解決判定を変更していない。
+
+### Windows原票11群の追跡
+
+CORE返却に記載された受入様式・担当経路資料とoperator bundleのtracked-file一覧を再確認した。存在が確認できるものは受付manifestの空様式、operator向け説明、採取用スクリプト等のkitであり、これは実原票や受領receiptではない。今回のread-only確認でWindows原票bytes、実manifest/receipt、独立受領記録は確認できなかった。従って受領件数と受領済み/未受領の群別内訳は未確認のまま。群1–11の必要原本・責任役割・private経路はP377/P378に記録済みだが、各群のhash・size・取得UTC・run/cycle・execution ID・snapshot/mapping照合は未了で、実名custodianや正規locatorも未取得。
+
+CMD1020は `BLOCKED` を維持。適合attestation、issuer ACK、拒否execution原票、receiver側確認は今回も確認できていない。P210 cutoff表不一致とClarify項目4は未解決。既存未送信キューは開かず、閲覧・編集・送信・削除・上書きをしていない。
+
+STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。未取得事項を推測で補っていない。
+
+**やりのこしたことは？（巡回380）** Windows原票11群とprivate manifest/receiptの受領・群別照合、CMD1020の根拠原本または適合attestation・issuer ACK・拒否execution原票・receiver側確認、P210訂正原典、Clarify項目4の訂正commit/private refs、P214/P283等の参照差訂正根拠、owner/claim権威記録、既存7 jobのread-only履歴・receipt・監査・宛先照合と7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/証跡の取得と照合が残る。
