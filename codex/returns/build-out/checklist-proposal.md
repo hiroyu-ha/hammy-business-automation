@@ -1721,3 +1721,6 @@ Build P326報告SHAと開始時先端は一致。HQ P334、B1 P349、B16 P345、
 巡回328後着cutoffとして商業P343を追加照合。更新3文書もcutoff・parent/blobを確認したが、独立tracker・業務受入証跡は未取得。判定/PASS変更なし。詳細`patrol-328.md`。
 巡回328後着HQ P336も本文・parent/blobを照合。cutoff記載の確認で、業務受入の独立証跡は新規なし。判定/PASS変更なし。詳細`patrol-328.md`。
 巡回328後着cutoffに事業16–50 P347を追加。P346の公開tuple照合で、新規の業務受入証跡は確認できず。判定/PASS変更なし。詳細`patrol-328.md`。
+巡回329開始cutoff HQ P336、B1 P350、B16 P347、B51代替P394、商業P343、CORE P361を本文・親・blob照合。B51通常lane未確認。P393/P392番号差、P391 blob差、P210・Clarify #4は未解消。受入判定/PASS変更なし。詳細`patrol-329.md`。
+巡回329後着HQ P337・B16 P348・商業P344を別cutoffで本文/parent/blob照合。新たな業務受入原票・owner/claim・receipt/QAは未確認。項目判定/PASS変更なし、STOP/HOLD50維持。詳細`../returns/build-out/patrol-329.md`。
+巡回329後着CORE P362も別cutoffで照合。Windows原票・受領receiptの追加なし、CMD1020 `BLOCKED`、判定/PASS変更なし。詳細`../returns/build-out/patrol-329.md`。

@@ -5992,3 +5992,7 @@ push前再測定で後着したB51代替P374 `e5158499c5c0f874d315e24b5a4f4f2a77
 巡回328後着cutoff：商業P343 `e767489a6310a50a5a36d785b09825a003a1326d`（parent P342 `9d1fdbd0ceaba87fd6785bb4a84255519bd4984c`）を実読。変更3文書blobはexecution `da6c7037c92994f9f70933ea3634a1cede2230d6`、owner-handoff `713a119f3467f0de4520c239ce6c32382cceed5b`、division `609f3dcc814be1bfcd14c5e3b2c4c1a3d54d986c`。新たなtracker正本・業務証跡なし。詳細`patrol-328.md`。
 巡回328後着cutoff：HQ P336 `16016fdf8fb28be608c3fd0615d3b3dd3fe54e4f`（parent P335 `3555e72c79e2c124f7b5a68eab2898b6d50c0923`、`hq.md` blob `595f5bb6fe317db22e4d7756503719b9679dc7b3`）を実読。公開cutoff表の収載確認であり、業務原票・owner/claim・receipt/QAの独立証明ではない。詳細`patrol-328.md`。
 巡回328後着cutoff：事業16–50 P347 `ff42e6544a345b02f889c8cc0b252f32d2fc9250`（parent P346 `1e30937d9f07ec942eb3f2a7a37a6822f26754b8`、`businesses-16-50.md` blob `3d243f1e88087b297197ae89a71acd694f085d06`）を実読。P346 tupleの公開文書収載確認であり、独立業務証跡ではない。詳細`patrol-328.md`。
+
+巡回329開始cutoff：HQ P336、B1 P350、B16 P347、B51代替P394、商業P343、CORE P361を実読・tuple照合。P394は代替文書のみの更新。Build P328内のP393/P392番号差とB16 P345のP391 blob差は訂正原典がなく未解消。P210・Clarify #4も未解決。詳細`patrol-329.md`。
+巡回329後着cutoff：HQ P337 `5998e4efd37c3eaa6a4dae46bdeaa3662cba963d`、B16 P348 `8bcee5e919f67b236b53c611ed174b8a36041d74`、商業P344 `04c453f0a7b690179d611cbb2ebe9bf21113eab3`を本文・parent・blob照合。新しい業務原票・owner/claim・receipt/QAは未確認。P210/Clarify #4・参照差は未解消、STOP/HOLD50維持。詳細`patrol-329.md`。
+巡回329後着CORE P362 `f7ea870beef9a730577afa734e3485be39e5b243`（parent P361、`core.md` blob `acb0847583cbf9ddffdeeb7a68599f17da30b48d`）も別cutoffで実読。Windows原票11群の新規受領・群別内訳なし、CMD1020 `BLOCKED` 維持。詳細`patrol-329.md`。
