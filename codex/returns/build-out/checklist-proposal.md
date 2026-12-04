@@ -1729,3 +1729,7 @@ Build P326報告SHAと開始時先端は一致。HQ P334、B1 P349、B16 P345、
 巡回331後着HQ P340・B51代替P396相当を本文・parent/blobで照合。独立業務原票、owner/claim、receipt/QAの追加証跡なし。未解決項目と判定/PASS据置き、STOP/HOLD50維持。詳細`patrol-331.md`。
 巡回331追加後着B16 P350・商業P346を実読し、参照cutoffを別記。独立業務原票・QAの追加証跡なし。判定/PASS据置き。詳細`patrol-331.md`。
 巡回331最終後着B1 P352・CORE P364を本文/parent/blob照合。新規の独立業務原票・QA・Windows受領証跡は未確認、判定/PASS変更なし。STOP/HOLD50、CMD1020 `BLOCKED` 維持。詳細`patrol-331.md`。
+巡回332開始cutoff各レーンの最新公開本文および後着CORE P365を照合。独立業務原票・owner/claim・receipt/QA・Windows証跡の新規取得なし。B16 P350収載記述の矛盾は未解消として維持し、判定/PASS変更なし。STOP/HOLD50、CMD1020 `BLOCKED`。詳細`patrol-332.md`。
+巡回332後着B16 P351はP350 cutoff self-checkを改訂したが、訂正根拠の権威原典・業務原票・QAは未取得。CORE P365にも新規Windows原票・受領証跡なし。判定/PASS変更なし。詳細`patrol-332.md`。
+巡回332後着HQ P341でP339のBuild P330 blob参照値がP340にて公開記録上修正されたことを確認。独立した訂正根拠は未取得。P210/Clarify #4未解決、判定据置き。詳細`patrol-332.md`。
+巡回332後着B1 P353・B51代替P398相当を実読し別cutoffに追加。B51通常lane/独立原票は未確認、P210/Clarify #4未解決、判定据置き。詳細`patrol-332.md`。

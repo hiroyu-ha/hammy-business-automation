@@ -2316,3 +2316,7 @@ HQ P329、B1 P343、B16 P341、B51代替P386相当、商業P336、CORE P356の�
 巡回331後着HQ P340・B51代替P396相当にも独立run/receipt/audit/宛先照合の一次証跡なし。7日連続安定記録は加算せず、CMD1020 `BLOCKED`、STOP/HOLD50維持。詳細`../codex/returns/build-out/patrol-331.md`。
 巡回331追加後着B16 P350・商業P346にも独立運用/receipt/audit/宛先照合証跡なし。7日安定記録を加算せず、STOP/HOLD50・CMD1020 `BLOCKED` 維持。詳細`../codex/returns/build-out/patrol-331.md`。
 巡回331最終後着B1 P352・CORE P364にも独立運用run/receipt/audit/宛先照合の一次証跡なし。7日連続安定の加算なし。STOP/HOLD50、CMD1020 `BLOCKED` 維持。詳細`../codex/returns/build-out/patrol-331.md`。
+巡回332開始cutoffと後着CORE P365にも独立run/配信receipt/設定監査/宛先重複照合の一次証跡なし。7日安定記録を加算せず、STOP/HOLD50・CMD1020 `BLOCKED` 維持。詳細`../codex/returns/build-out/patrol-332.md`。
+巡回332後着B16 P351・CORE P365にも独立run/receipt/audit/宛先照合の一次証跡なし。安定記録日数加算なし。STOP/HOLD50維持、CMD1020 `BLOCKED`。詳細`../codex/returns/build-out/patrol-332.md`。
+巡回332後着HQ P341は参照記録の修正であり、run/receipt/audit/宛先照合の一次証跡ではない。7日安定加算なし。詳細`../codex/returns/build-out/patrol-332.md`。
+巡回332後着B1 P353・B51代替P398相当にも独立run/receipt/audit/宛先照合の一次証跡なし。7日安定加算なし。CMD1020 `BLOCKED` 維持。詳細`../codex/returns/build-out/patrol-332.md`。

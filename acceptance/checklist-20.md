@@ -333,3 +333,7 @@ HQ P334、B1 P349、B16 P345、B51代替P392相当、商業P341、CORE P360を�
 巡回331後着HQ P340・B51代替P396相当を別cutoffで実読。新規の独立受入原票・QAなし、チェック項目判定/PASS変更なし。STOP/HOLD50、CMD1020 `BLOCKED` 維持。詳細`../codex/returns/build-out/patrol-331.md`。
 巡回331追加後着B16 P350・商業P346を別cutoffで確認。独立受入原票・QAの追加なし、判定/PASS変更なし、STOP/HOLD50・CMD1020 `BLOCKED` 維持。詳細`../codex/returns/build-out/patrol-331.md`。
 巡回331最終後着B1 P352・CORE P364を別cutoffで実読。Windows原票・独立QAの新規取得なし、チェック判定/PASS変更なし。STOP/HOLD50維持、CMD1020 `BLOCKED`。詳細`../codex/returns/build-out/patrol-331.md`。
+巡回332の開始cutoffと後着CORE P365を実読。原票・独立QA/受入証跡の新規取得なし。B16 P350のP351収載記述矛盾を未解消とし、判定/PASS変更なし。STOP/HOLD50維持、CMD1020 `BLOCKED`。詳細`../codex/returns/build-out/patrol-332.md`。
+巡回332後着B16 P351はP350 cutoff記載を改訂、CORE P365は状態記録更新。訂正根拠原典・独立受入証跡・Windows原票は未取得。判定/PASS変更なし、STOP/HOLD50、CMD1020 `BLOCKED`。詳細`../codex/returns/build-out/patrol-332.md`。
+巡回332後着HQ P341 `21ecfb65eb7347247135018446afc27aa0954f0b`でP339のBuild P330 blob参照をP340が修正した公開記録を確認。P339の根拠原典・P210・Clarify #4は未解決。詳細`../codex/returns/build-out/patrol-332.md`。
+巡回332再測定後着：B1 P353 `d110659f425a22ab5f700042e127553c1d78c712` とB51代替P398相当 `acdc1032ac0acd82acdbb1c2e374436b19778449` を別cutoffで記録。通常lane・一次原票未確認、判定/PASS変更なし。詳細`../codex/returns/build-out/patrol-332.md`。
