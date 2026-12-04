@@ -9995,3 +9995,43 @@ B51代替P349の返却pathは代替文書である。一方、同じbranch tree�
 - P291のCORE後着収載確認。P313はBuild P293等のGit文書参照を確認したが、業務原票・独立受入確認は未取得。
 
 STOP・HOLD50維持。対外送信・応募・投稿・納品、job/queue/runner・モデル/設定変更、判定変更・PASS格上げなし。P210 cutoff不一致とClarify項目4は未解決のまま。未取得は推測で埋めていない。
+
+## 巡回315 — 既存未解決事項とP314後続cutoffの再照合
+
+### 前回完了本文と開始先端
+
+開始時の`git ls-remote origin refs/heads/codex/businesses-1-15-return`は`ddf8c807cb0589818c6b9a71d312bbc7f48ab629`で、巡回314の報告SHAと一致した。明示fetch後もHEADは同SHA、parentはP313 `b548b2ba25431325d91917309d03ffa8a1b83382`、前回返却blobは`c37482a18d43e3cf2e593a10441bb54917c05484`。巡回314の本文・残件を実読した。identityは`LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 後続cutoffの確認
+
+開始時の全関係branch測定とfetchで本文・treeを再確認した。P314の完全SHAは、今回確認したHQ/Build/CORE/B16/B51代替/Commercialの既知最新本文には見つからなかった。以下のcutoffはいずれもP314の後続収載を示さない。P313参照は残っているがP314とは別commitである。
+
+| lane / cutoff | commit / parent | 実読path — blob | P314等の確認 |
+|---|---|---|---|
+| HQ P300 | `e6060117590dad29486a0371c32a78f95f70a3bb` / P299 `437a074d2b430a202b99e0ae51c32fe7afcf88a2` | `codex/returns/hq.md` — `dc765690250601e6edfd5d099a010c7d6711fd25` | P313は1件、P314は0件。P291履歴参照あり。HQ本文の文書cutoffでありCORE収載ではない。 |
+| Build P293 | `93d0bea3dc648f2516d2686d0e84c2f8a3ec7aec` / P292 `62d5b6096b70b24bbe5d197d06b1f2fb48771b01` | `codex/returns/build-out/patrol-293.md` — `d6ab8c5d35ef2a6b9c2c2a36ed1366b6f55be4f6` | P313は2件、P314は0件。Build P293の`FINAL-v2.md` blob `7e46673fe9664b52c638c5f9bc402fd4eb090cb9`はP310累積記録を含む。P291完全SHAはP293巡回文で未確認。 |
+| CORE P322 | `9abb798a01c9205d24b4974df35fb16b1be6392e` / P321 `b5ba63e9fe4c030d5b3c1779dc09bbc0020e9346` | `codex/returns/core.md` — `5244ad9965ae796d0a447d8981cc0fe9d1e71bed` | P313は2件、P314は0件。P291 `b712b469a0dc37b2c44c40f04318ce9961f87fdf`も0件で、P291のCORE後着収載は未確認。 |
+| 事業16–50 P311 | `44d1e51a0e07dd88d201fc225b4e6f69e7d4552d` / P310 `2fe6203acbd491a39949babd33c581808570315f` | `codex/returns/businesses-16-50.md` — `c03758d95105db4d23f2465758e20afa4ee0cb49` | P313は1件、P314は0件。P310・P291履歴参照あり。 |
+| 事業51–100 branch P350（alt文書更新） | `6d2b5e329f3e9f2cd571dd24ff0aa39672bf5642` / P349 `574534d71b428e7347f1e60baa9629459f6f112e` | `codex/returns/businesses-51-100-alt.md` — `8adbf402083ce539c71f73f975e94859538d8bc0` | P350は代替文書のみを更新。P314・P313完全SHAは同文書で確認できず。 |
+| Commercial P312 | `67fb21708dbe539803ba9c71b4130f18f9de576a` / P311 `550c1435fb6ab63443db7f1cfdc7decf586b4dde` | `commercial-execution.md` — `2a03194fb547c36c93f5a0c3074912ec10677570` | P314・P313完全SHAなし。正規tracker・実owner/claim・公式照合日の原票は未取得。 |
+| Clarify固定ref | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / `ccc8589c4e5fc772719e2d57dea8f46864193343` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | 先端と対象blobは不変。項目4の訂正commit/private全ref inventory、項目5/6の全証跡に新規確認なし。 |
+
+事業51–100の`codex/businesses-51-100-return` branchはP350へ進んだが、P350 commitは`businesses-51-100-alt.md`だけを変更している。通常名`codex/returns/businesses-51-100.md`はblob `88e54edfef2845a68937cdfed037e07e70a2d5c9`のまま、最終変更はP177相当commit `bac4b5cca6d33efffdbcc03af0de8137fe5dd42b`。P350本文自身も通常laneの独立ref・P300本文を未取得としている。従ってbranchの進行を通常laneの現行返却・業務原票確認に読み替えず、B51通常laneは未確認のままとする。
+
+### 未解決事項の再確認
+
+Git本文のcutoffとClarify固定refに、B04/B06の現owner/claimから注文・提供・受領・QAまでをつなぐ一次原票、item08 B01–B15の各行原典、Clarify項目4の訂正commit/private ref inventory、項目5/6の全履歴・receipt・ACK・保存先検索証跡、P210/P283訂正原典、P305 SHA誤記の作成元訂正は見つからなかった。追加の読取専用Drive検索でも、これら一連を独立照合できる新たな原票は今回取得できていない。検索結果は検索語・アクセス可能範囲に限られ、Drive全域に存在しないとの証明にはしない。顧客・個人情報は返却へ転載していない。
+
+Windows原票11群とCMD1020のissuer ACK・execution・receiver証跡も未取得、CMD1020は`BLOCKED`維持。P210 cutoff不一致とClarify項目4は未解決のまま保持する。P291のCORE後着収載はCORE P322にも完全SHAがなく未確認。P314の後続cutoffは今回確認した最新文書では未着/未収載として区別した。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品、job/queue/runner・モデル/設定変更、判定変更・PASS格上げなし。未取得事項は推測で補っていない。
+
+### やりのこしたことは？（巡回315）
+
+- B04/B06の現owner・claim、注文から受領・QA/受入までの正規取引原票。
+- item08 B01–B15の行別一次原典・正規locator・確認日・receipt・custodian。
+- Clarify項目4の訂正commit/private全ref inventory、項目5の7 job全履歴・delivery receipt・宛先照合、項目6の全ACK・全保存先検索証跡。
+- P210/P283の訂正原典とP305 SHA誤記の作成元訂正。
+- Windows原票11群・CMD1020 issuer/execution/receiver証跡（`BLOCKED`維持）。
+- B51通常laneの現行ref・本文・業務原票・owner/claim・QA/受入。
+- P291のCORE後着収載確認、P314のHQ/Build/CORE等後続cutoff収載確認。
