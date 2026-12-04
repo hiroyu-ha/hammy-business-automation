@@ -2011,3 +2011,10 @@ HQ P289の後着Git文書照合も稼働安定性・receipt・宛先側イベン
 
 返却文書（HQ P289、B1 P302、B16 P301、B51代替P334、商業P302、CORE P307）の確認は日次job稼働・安定性の独立測定ではない。receipt・宛先event・独立重複照合の新証跡なし、7日記録への加算なし。job操作なし。CMD1020 `BLOCKED`維持。詳細`codex/returns/build-out/patrol-283.md`。
 B1 P303・CORE P308の後着も返却文書cutoffの照合であり、稼働安定性・receipt・宛先eventの新証跡ではない。7日記録への加算なし、ジョブ操作なし。
+
+## 2026-12-04 — 巡回284
+
+返却本文（HQ P289、B1 P303、B16 P302、B51代替P334、商業P303、CORE P308）の確認は、日次job稼働の独立測定ではない。新しいreceipt・宛先event・重複照合証跡なし。7日連続安定記録への加算なし。ジョブ操作なし。CMD1020 `BLOCKED`維持。詳細`codex/returns/build-out/patrol-284.md`。
+巡回284作業中後着の事業51–100代替P335も文書参照の確認にとどまり、receipt・宛先event・稼働安定性の測定ではない。7日記録への加算なし、ジョブ操作なし。
+後着HQ P290も公開Git文書のcutoff確認であり、独立したjob稼働・receipt・宛先event測定ではない。7日安定記録への加算なし。
+CORE P309後着cutoffも文書参照確認に限られ、receipt・宛先event・稼働安定性の新規測定ではない。7日安定記録への加算なし。

@@ -3614,3 +3614,10 @@ Build P280完了SHA/本文blob一致を確認後、HQ P287を別cutoffで実読�
 
 巡回282完了SHA・本文blob一致を照合後、開始時に全関係branchを`git ls-remote`しfetch。HQ P289、B1 P302、B16 P301、B51代替P334、Commercial P302、CORE P307の本文を別々に再読し、commit/parent/path/blobと文書参照を確認した。文書cutoffと業務原票・独立受入を区別。Clarify項目4の矛盾・private全ref inventory、通常B51 lane、業務原票等は未取得/未解消のまま。Checklist判定変更0・PASS格上げ0。STOP/HOLD50維持。詳細[巡回283](../returns/build-out/patrol-283.md)。
 巡回283作業中後着：B1 P303 `d5b9a0f5f7c9d5903b275532093741d77d8167d8`（parent P302、blob `b1df3dce5805c4a736f4276f7b17ea5784a85f9b`）とCORE P308 `51d2d93a9e3b1826dc210d3c938e7e354640737b`（parent P307、blob `8b1b8bcb3b728ab5a9c9f7f8677e5a6d10f12556`）をfetch・実読し、別cutoffで追記。文書参照範囲に限り、業務証跡・受入ではない。詳細[巡回283](../returns/build-out/patrol-283.md)。
+
+## 巡回284 — 2026-12-04
+
+巡回283完了SHA `4909a201ecbc6a3664c3db9f00f50cfbc2300522` と開始時Build先端の一致、および完了本文を照合。HQ P289、B1 P303、B16 P302、B51代替P334、商業P303、CORE P308をcutoff別に実読し、commit/parent/path/blobを記録。B16 P302・商業P303は後着cutoffとして分離。業務原票の取得なし、判定変更・PASS格上げなし、STOP/HOLD50維持。未解消参照差・未取得原票を推測で補っていない。詳細は[巡回284](../returns/build-out/patrol-284.md)。
+巡回284後着：事業51–100代替P335 `75a789e07cb8fe4ffa8b2e3c16412a828e80be13`（parent P334、`codex/returns/businesses-51-100-patrol335.md` blob `352c99dba6f027298faa006a9c9a1820839f84dc`）をfetch・全文実読し、P334参照の記述と未取得事項を確認。代替lane文書の照合に限定し、通常lane・業務原票の証明としない。詳細[巡回284](../returns/build-out/patrol-284.md)。
+巡回284後着：HQ P290 `3cae4a15e01c84ff9bbbab8ac37cbefe45c26fce`（parent P289、`codex/returns/hq.md` blob `58d2b9927d096eeb5ae494f8bf49e469443bdc12`）を別cutoffでfetch・実読し、Build/部門cutoff参照と未解消事項を照合。業務原票の独立検証とは扱わない。詳細[巡回284](../returns/build-out/patrol-284.md)。
+巡回284後着：CORE P309 `25e0c9b1e98e6ad1b8d2884f8e7d94581054846d`（parent P308、`codex/returns/core.md` blob `2ee555c551817a1489898ee42105ab1678ef3f73`）を別cutoffでfetch・実読。Build P283の表とFINAL-v2後着欄、HQ P289の前cutoff性を区別。新規業務原票・受領証跡はなし。詳細[巡回284](../returns/build-out/patrol-284.md)。

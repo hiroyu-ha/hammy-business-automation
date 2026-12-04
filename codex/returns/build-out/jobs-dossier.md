@@ -1960,3 +1960,10 @@ HQ P288、B16 P300、B51代替P333、CORE P307等のGit返却本文から、既�
 
 HQ P289、B1 P302、B16 P301、B51代替P334、Commercial P302、CORE P307を実読したが、新しい既存7 jobの履歴・delivery receipt・設定監査・宛先側独立照合・7日安定証跡は得ていない。job/queueの状態操作なし。CMD1020 `BLOCKED`維持。詳細`patrol-283.md`。
 巡回283作業中後着のB1 P303・CORE P308もGit返却文書で、receipt・宛先event・監査・独立重複照合の新証跡は確認できない。job状態・安定日数は据置き、操作なし。
+
+## 巡回284 cutoff追記
+
+HQ P289、B1 P303、B16 P302、B51代替P334、商業P303、CORE P308の返却本文から、既存7 jobの全履歴・配信receipt・設定監査・宛先側独立重複照合・7日安定証跡の新規原本は確認できない。状態・安定日数は据置き。ジョブ操作なし。CMD1020 `BLOCKED`維持。詳細は`patrol-284.md`。
+巡回284後着のB51代替P335もGit参照照合の要旨で、既存7 jobのreceipt・設定監査・宛先側event・7日安定証跡を含まない。状態・安定日数は据置き、ジョブ操作なし。
+後着HQ P290は文書cutoff・参照の確認であり、job receipt・設定監査・宛先側eventの新証跡ではない。状態・安定日数は据置き。
+CORE P309の後着文書も新しいjob履歴・receipt・宛先event・独立重複照合・7日安定原票を含まない。CMD1020 `BLOCKED`、job状態・安定日数据置き。

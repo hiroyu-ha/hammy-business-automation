@@ -5673,3 +5673,11 @@ B51代替P330相当（`2c13ee8139c3e9c7ff14cd923d3df433ac3ebcdf`、`codex/return
 巡回282完了SHA `0efd627e9b26d418cc0f15b879f7dfda85770c04`と完了本文blobを開始時の`ls-remote`/fetchで照合。HQ P289、事業1–15 P302、事業16–50 P301、事業51–100代替P334、商業P302、CORE P307を最新到着cutoffとして再読し、既知のcommit/parent/path/blobを照合した。いずれも公開Git文書のcutoff確認で、業務原票・owner/claim・receipt/QAの独立証跡とは扱わない。Clarify tip・feat本体は不変。20項目据置き、判定変更0・PASS格上げ0、STOP/HOLD50維持。詳細[巡回283](patrol-283.md)。
 
 巡回283作業中の後着cutoffとして、事業1–15 P303 `d5b9a0f5f7c9d5903b275532093741d77d8167d8`（parent P302 `2c591308b7e57a8c50e99418d64e6aad5cbbd8e5`、blob `b1df3dce5805c4a736f4276f7b17ea5784a85f9b`）およびCORE P308 `51d2d93a9e3b1826dc210d3c938e7e354640737b`（parent P307 `41a81498924d42e62827ef554ffc6c0e424e8db5`、blob `8b1b8bcb3b728ab5a9c9f7f8677e5a6d10f12556`）を別cutoffとして実読した。文書参照・既知不一致の確認であり、原票・受入証跡ではない。STOP/HOLD50・判定据置き。詳細[巡回283](patrol-283.md)。
+
+#### 巡回284 — 2026-12-04
+
+巡回283完了SHA `4909a201ecbc6a3664c3db9f00f50cfbc2300522` は開始時Build先端と一致し、完了本文を実読した。HQ P289、事業1–15 P303、事業16–50 P302、事業51–100代替P334、商業P303、CORE P308をcutoff別に照合。商業P303およびB16 P302は作業中に到着したため別cutoffで記録した。新規の業務原票・受領証跡なし。P210・参照差は未解消、CMD1020 `BLOCKED`、判定変更0・PASS格上げ0、STOP/HOLD50維持。詳細は[巡回284](patrol-284.md)。
+
+巡回284作業中の後着cutoff：事業51–100代替P335 `75a789e07cb8fe4ffa8b2e3c16412a828e80be13`（parent P334 `5ed79b84687031c26e78c269a07d7f7310513a6b`、`codex/returns/businesses-51-100-patrol335.md` blob `352c99dba6f027298faa006a9c9a1820839f84dc`）を別cutoffで実読。P335本文はP334および他文書でのP334参照をGit treeと照合した報告で、通常B51 lane・業務原票・受入証跡ではない。詳細[巡回284](patrol-284.md)。
+巡回284作業中に後着したHQ P290 `3cae4a15e01c84ff9bbbab8ac37cbefe45c26fce`（parent P289 `474857b0d81b2b42353f297815f687ecf769e993`、`codex/returns/hq.md` blob `58d2b9927d096eeb5ae494f8bf49e469443bdc12`）を別cutoffで実読した。P290本文のBuild/部門cutoff参照と未解消事項を記録。これは文書照合であり、業務原票の独立検証ではない。詳細[巡回284](patrol-284.md)。
+さらに後着したCORE P309 `25e0c9b1e98e6ad1b8d2884f8e7d94581054846d`（parent P308 `51d2d93a9e3b1826dc210d3c938e7e354640737b`、`codex/returns/core.md` blob `2ee555c551817a1489898ee42105ab1678ef3f73`）を別cutoffで実読。Build P283の初期表とFINAL-v2後着欄、HQ P289の前cutoff性を区別した参照確認で、新規原票・受領証跡はない。詳細[巡回284](patrol-284.md)。
