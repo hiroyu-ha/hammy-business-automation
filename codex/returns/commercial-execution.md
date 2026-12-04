@@ -7537,3 +7537,38 @@ P340の完全tupleはHQ P333、Build P325、CORE P359の公開文書で確認し
 公式最新照合日は未取得。正規tracker・custodian/ACL、実担当者assignment/claim、公式照合日fieldおよびlatest audit原票も未取得で、本部照合は未完了。P210 cutoff表不一致とClarify項目4は未解決のまま。P210等の権威原典・参照差の訂正根拠、B51通常laneの業務原票・担当・receipt/QA、Windows原票11群、CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡は未取得または未確認。推測で補っていない。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回341）** 公式最新照合日、正規tracker/custodian/ACL、assignment/claim、公式照合日field/latest audit原票の取得と本部照合。P210 cutoff不一致・Clarify #4・既知参照差の権威原典と訂正根拠。B51通常laneの業務原票・担当・receipt/QA、Windows原票11群、CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡の取得と確認が残る。
+
+## 巡回342 — 巡回341完了照合とcutoff確認
+
+巡回341完了報告SHA `225ea1e16b219e11b29e18ab0d50dd73a45559d7` は、本巡回開始時の `git ls-remote` で実測した `codex/commercial-return` 先端と一致した。巡回341 commitのparentは巡回340 `9f6673fb60ec647ea5b68f8edd8ce152aa1f6b82`。巡回341の3文書blobは `codex/returns/commercial-execution.md` — `ac1f99ca005ef7b2df8fbcd644e7c402c74454b7`、`codex/returns/commercial-owner-handoff.md` — `42a7b02bee11a94c82e21587b07683a67ad85255`、`divisions/commercial-execution.md` — `169647ec7ae1842fa10a390aedc8dc3b49f7899e`。巡回341節を実読し、親・path/blobと開始先端一致を確認した。
+
+### 開始時cutoffのGit実測
+
+開始時の `git ls-remote` で自部門・関係refを測定し、そのSHAからfetchした。各返却本文とcommit親/path/blobを照合した。
+
+| レーン / 開始cutoff | commit / parent | 実読path — blob | 確認範囲 |
+|---|---|---|---|
+| Commercial P341 | `225ea1e16b219e11b29e18ab0d50dd73a45559d7` / P340 `9f6673fb60ec647ea5b68f8edd8ce152aa1f6b82` | execution `codex/returns/commercial-execution.md` — `ac1f99ca005ef7b2df8fbcd644e7c402c74454b7`; owner-handoff — `42a7b02bee11a94c82e21587b07683a67ad85255`; division `divisions/commercial-execution.md` — `169647ec7ae1842fa10a390aedc8dc3b49f7899e` | 前回完了SHAと開始先端が一致。 |
+| HQ P334 | `f4b07bf23419e9083fda8f012648f030b95fb2b3` / P333 `f871fa4dd9e51f9564f6dcf394ad05fd932c3e43` | `codex/returns/hq.md` — `27639e35766774789b816a862fdc0aac21e0da96` | P334本文を実読。 |
+| Build P326 | `b452404a5af2c96d4eeb2245f7ff49563fa56d18` / P325 `2a34889f996e425ed0bc83e7020a15e36b51f3b4` | `codex/returns/build-out/patrol-326.md` — `cedfd7072f7bc840dc31c814722b06d74c47555b` | P326集約本文を実読。 |
+| 事業1–15 P348 | `6f3a15658e4a0aa9b5a2c5bfb006802c3548b852` / P347 `fb48300ba492e68742cfac8fee5eef85032f468e` | `codex/returns/businesses-1-15.md` — `8ab4626eeb63b2ccd3a36e591595fe841d148031` | P348本文を実読。 |
+| 事業16–50 P345 | `a8bdbbed900c4df91d3551ef4dc7fb6075005b0e` / P344 `d941b2db91cb1de4279217a8b14e74feb04eea7f` | `codex/returns/businesses-16-50.md` — `af1f93a093f7e98ebda3a12b3a07de1a5425ed61` | P345追記を実読。P391参照のblob末尾欠落に関する記録を確認。 |
+| 事業51–100代替P391 | `0abcc43229a6d46148e3dc7d649b3e4f8c206290` / P390 `cdf65d5f94bfcc051581e2801b13752a9a688d6d` | 代替 `codex/returns/businesses-51-100-alt.md` — `1aaab9a3eeb94c9a5dbd67a6265c6388b8b41a7`; 通常pathは別blobのまま | P391要旨を実読。通常laneの証跡ではない。 |
+| CORE P360 | `fdd7fcc73aec28ead288093c774b7d233c1d27f8` / P359 `acb43efa4c9a4ef12b3aaad6c48252db03476187` | `codex/returns/core.md` — `5aa5d8c0873d6916eb5300c47238db01e8fcb4a6` | P360本文を実読。 |
+
+### 作業中に後着したcutoff
+
+再度の `git ls-remote` でB1とB51代替refの前進を確認し、開始時cutoffと分けてfetch・実読した。その他のrefはこの測定で前進していない。
+
+| レーン / 後着cutoff | commit / parent | 実読path — blob | 確認範囲 |
+|---|---|---|---|
+| 事業1–15 P349 | `7de0fcaa9c02e847fd48e254411edadc4619a630` / P348 `6f3a15658e4a0aa9b5a2c5bfb006802c3548b852` | `codex/returns/businesses-1-15.md` — `415b513d4b08cf6054f712a35cb70669a3c67530` | P349完了照合の追記を実読。業務原票・QAの新規取得ではない。 |
+| 事業51–100代替P392 | `9650edd8409777b12603afff1c64ee9dc05b8572` / P391 `0abcc43229a6d46148e3dc7d649b3e4f8c206290` | 代替 `codex/returns/businesses-51-100-alt.md` — `600aa0b47cf8b2a2f198a9e0ec8622575494e941` | P392要旨を実読。P391/P390参照およびB16 P345のP391 blob文字欠落を記録。 |
+
+B51 P392本文内のBuild P325開始cutoffとBuild P326後着記録は、B51 P392作成時の時点記録である。本巡回開始時の実測ではBuild P326はすでに到着していたため、当時の「後着」を巡回342内の後着に読み替えない。B16 P345のP391 blob記載は末尾 `c` が欠け、実blob `1aaab9a3eeb94c9a5dbd67a6265c6388b8b41a7` と完全一致しない旨をP392本文が記録している。作成元の権威原典は今回取得できず、差異は未解決として維持する。B51は代替ref/pathであり、通常laneのref・本文・業務証跡とは扱わない。
+
+### 未取得・未解決の継続
+
+公式最新照合日は未取得。正規tracker・custodian/ACL、実担当者assignment/claim、公式照合日field・latest audit原票も未取得で、本部照合は未完了。P210 cutoff表不一致とClarify項目4は未解決のまま。P210等の権威原典・参照差の訂正根拠、B51通常laneの業務原票・担当・receipt/QA、Windows原票11群、CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡も未取得または未確認。未取得・未着は推測で補っていない。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回342）** 公式最新照合日、正規tracker/custodian/ACL、assignment/claim、公式照合日field/latest audit原票の取得と本部照合。P210 cutoff不一致・Clarify #4・P391 blob記載差等の権威原典と訂正根拠。B51通常laneの業務原票・担当・receipt/QA、Windows原票11群、CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡の取得と確認が残る。
