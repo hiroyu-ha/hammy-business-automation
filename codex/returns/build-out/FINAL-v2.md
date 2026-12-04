@@ -6075,3 +6075,5 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回358 cutoff：前回Build P357報告SHA `a32318da50bef06d408c1f1f8af9325f6f8adb24` は開始時先端と一致。HQ P364検証／B1 P375／B16 P374相当／B51代替P420相当／商業P366／CORE P387を照合。後着B51代替P421相当・CORE P388・商業P367も別cutoffで本文/Git tuple確認。強化14非該当。P210/Clarify #4未解決、CMD1020 BLOCKED、判定/PASS据置き、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回358節。
 
 巡回359：前回Build P358報告SHA `3a7c639dc51099530bb6aefd257826af489cedc8` は開始時先端と一致。HQ P365、B1 P376、B16 P376相当、B51代替P421相当、Commercial P367、CORE P388のGit本文/tupleを照合。後着B51代替P422相当・Commercial P368も別cutoffで照合。巡回358のCORE P388開始cutoff分類は誤りで、同巡回の開始先端P387、P388は後着と訂正記録。後着HQ P366検証・B1 P377・CORE P389も本文/Git tupleを確認。P210/Clarify #4未解決、CMD1020 BLOCKED、判定据置き、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回359節。
+
+巡回360：前回Build P359報告SHA `5b23e577622053d18efb67b14de9b91f06cbcaf5` は開始時先端と一致。HQ P366検証、B1 P377、B16 P377相当、B51代替P422相当、Commercial P368、CORE P389を照合。後着B51代替P423相当・Commercial P369・CORE P390を別cutoffで照合。HQ367・B1 378・B16 378相当は最終測定で未着。強化14対象語は前回本文で0件。P210/Clarify #4未解決、CMD1020 BLOCKED、判定据置き、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回360節。
