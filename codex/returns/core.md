@@ -10542,3 +10542,29 @@ CMD1020は`BLOCKED`維持。適合attestation、issuer ACK、拒否execution原�
 CMD1020は`BLOCKED`維持。適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。P210 cutoff表不一致とClarify項目4は未解決。既存未送信キュー1件には触れず、閲覧・編集・送信・削除・再送なし。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回347）** Windows原票11群のprivate receipt/manifestと実受領数・群別内訳の確認、各群の原本/hash/size/取得UTC/run/cycle/execution ID/snapshot/mapping照合、CMD1020の適合attestation・issuer ACK・拒否execution原票・receiver側確認、P210 cutoff訂正原典、Clarify項目4の訂正commit/private ref、owner/claim権威記録、既存7 jobのread-only履歴・receipt・監査・宛先/重複照合・7日安定証跡、P214/P283等の訂正根拠、CORE item 16/19権威記録、商業tracker一次原票、B51通常laneの正規ref・本文の確認。
+
+## 巡回349 — 前回先端照合、最新HQ/Build cutoff、Windows原票台帳
+
+### 巡回348完了と開始時先端
+
+巡回348完了本文のpush後SHA `f011fed7dcc6ca16ba5d210d141debc354eba3f3` を開始時に `git ls-remote origin refs/heads/codex/core-return` で再測定し、一致を確認した。`git fetch --all --prune` 後もCORE先端は同じ。前回記載のP348 parent `2af789d3c562afe24e97df3579d91045133927ab` と、今回開始時先端P348を区別した。開始時のGit identityは `LPアトリエハマ <lpatorieham@gmail.com>`。最初のcommit前に `git log` のauthor/committer署名を確認した。
+
+### 最新HQ検証とBuild集約
+
+全リモート先端を開始時に実測し、HQ・Buildの更新refを明示fetchして実読した。以下はGit文書のcutoffであり、業務原票やprivate receiptの独立検証ではない。
+
+| lane / cutoff | commit / parent | 実読path — blob | COREの収載状況 |
+|---|---|---|---|
+| HQ P322 | `a5d2c79266ad8714dc91530b16440e834b2ae9eb` / P321 `e138d2eebe39c9a948fb961e21d259a50e8eff29` | `codex/returns/hq.md` — `a79170bb89409eeb1e0d64f19308a957a4b81864` | P322本文のcutoff表でCORE P347 `2af789d3c562afe24e97df3579d91045133927ab` を確認。CORE P348への参照は確認できず。 |
+| Build P316 | `8ff26933518a63c41d68ccebf47c95b7b6be44d0` / P315 `380e779c69d0c485a070777ec2c043b45b346c1d` | `codex/returns/build-out/patrol-316.md` — `10e3e96d3923d7dd82f97b1aa63368ebdf5020be`; `FINAL-v2.md` — `c679d9cf29c74b2d55d9adf7a275d07e4349c981` | P316開始cutoff表はCORE P347を記録し、後着cutoffにCORE P348 `f011fed7dcc6ca16ba5d210d141debc354eba3f3` / parent P347 / `core.md` blob `84930ee3b411d54e5f963af5dd98c38dbe1f7d89` を記録。 |
+| CORE P348（今回開始時） | `f011fed7dcc6ca16ba5d210d141debc354eba3f3` / P347 `2af789d3c562afe24e97df3579d91045133927ab` | `codex/returns/core.md` — `84930ee3b411d54e5f963af5dd98c38dbe1f7d89` | Build P316の後着cutoffで収載。HQ P322本文では確認できず。 |
+
+従って、HQ P322の収載cutoffはCORE P347、Build P316は開始表のP347に加えて後着P348を記録する。時点の異なる記載を混同しない。公開Git上のこの収載だけでは、Windows原票の受領、issuer/receiver証跡、業務QAを証明しない。
+
+### Windows原票11群・CMD1020
+
+Build P316と同時点の集約本文はWindows原票11群の実ファイル、private manifest/receipt、CMD1020のattestation・issuer ACK・拒否execution・receiver確認を取得済みとはしていない。公開kitのmanifest templateにあるrecord IDの`not retrieved`はtemplate上の表示であり、private側の未受領を独立に証明するものではない。private receipt ledgerや原本の実体にはアクセスできず、11群の実受領数および群別の受領済み／未受領内訳は今回も確認不能。0/11などの実測値は置かない。前巡回の担当台帳に記録した各群の必要原本・責任役割・権威source・private取得経路を維持し、現owner/claim・具体的locatorが未確認である状態も継続記録する。hash・size・取得UTC・run/cycle・execution ID・snapshot/mappingの照合は未了。公開文書に新しい実原票またはreceiptの到着は確認できなかった。
+
+CMD1020は`BLOCKED`維持。P210 cutoff表不一致とClarify項目4は未解決。既存未送信キュー1件にはアクセスせず、開く・編集・送信・削除・再送をしていない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job、queue、runner、model、settingsの操作なし。
+
+**やりのこしたことは？（巡回348）** Windows原票11群とprivate manifest/receiptの受領数・群別内訳およびfile hash/size/取得UTC/run-cycle/execution ID等の照合、CMD1020のattestation・issuer ACK・拒否execution原票・receiver側確認、P210訂正原典とClarify項目4の訂正commit/private refs、owner/claimの権威記録、既存7 jobのread-only履歴・receipt・監査・宛先照合・7日安定証跡、各レーンの参照差の訂正根拠、CORE item 16/19の権威記録、商業tracker一次原票、B51通常laneの正規ref・本文の確認が残る。
