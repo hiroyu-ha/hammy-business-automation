@@ -4193,6 +4193,18 @@ HQ P320 `1d2566d86fa12d6483bb386924952f64b0b549e5` / parent P319 `72716e42155415
 
 **やりのこしたことは？（巡回328・後着HQ P320）** tracker等の原票取得と本部照合（公式最新照合日は未取得）、P210/Clarify #4の訂正根拠、B51通常laneの独立ref・業務原票・担当・receipt/QA、Windows原票11群/CMD1020、既存jobの監査・receipt・宛先照合・7日安定記録。
 
+### 巡回329 — 前回SHA照合と後着CORE P345
+
+巡回328完了SHA `6f3e04aaf88c2a4bd4c8e73d3641c1d086636909` は開始時の `codex/commercial-return` ls-remoteと一致。P328のparentはP327 `b27f52d36822904e992dfbbb141affedef830ea9`。
+
+後着CORE P345 `84a5da2686cca1af9acc6b7cbad985f7eb36519a` / parent P344 `f39601dab4c27b8397dbbefcab316f31ec8c6c27` / `codex/returns/core.md` blob `387ead6db618d8b8ce7cc42f3625175411835a3a` を実読した。P345本文はHQ P319とBuild P312のCORE cutoff差を記録し、Build P312の`FINAL-v2.md`にある同じP343/P344文字列がB51代替巡回番号であってCORE参照SHAではないと区別する。P345差分にP327の新規tuple再照合はない。既存のP327 tupleは以前のBuild P313・HQ P319/P320等のcutoff記録として保持する。
+
+P345が参照する受入手順・様式（CORE checklist blob `449187aaddcec09a88c8cedcc52e3bafaf05df54`、担当/取得経路一覧blob `40e2f21bb043f6a9c197d78e1ef4ac399cfe1cef`、受入CSV blob `def77d1cb7497ec347dfd158826934f8cb2f9269`、Build README blob `93220860775d8c3e551fe0f1f1306d2984acf087`、manifest template blob `0f0ce502a7e765d18c1163048caee04d6ac23146`）も本文とtreeを照合した。記載は役割・手順・空様式で、原票・実受領・受領数・実名のcustodian/current claim・実機pathではない。原票11群の受領数は未確認のまま。
+
+P327の後続完全tupleはBuild P313およびHQ P319/P320の新規確認表で確認済み。CORE P345はP327を新規確認したcutoffではなく、P342節の歴史的tupleと混同しない。公式最新照合日は未取得。正規tracker/custodian/ACL・assignment/claim・日付field/latest audit原票と本部照合は未完了。P210不一致・Clarify #4未解決。B51通常laneの正規ref/現行証跡、Windows原票11群/CMD1020、既存job証跡も未取得。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回329）** tracker等の一次原票と本部照合（公式最新照合日は未取得）、P210/Clarify #4・参照差の訂正原典、Windows原票11群/receipt/CMD1020証跡、B51通常laneの独立refと業務証跡、owner/claim・receipt/QA、既存jobの監査・receipt・宛先照合・7日安定証跡。
+
 ### 巡回328後着cutoffのP327参照・未取得事項
 
 開始時の自部門 `codex/commercial-return` 先端はP327 `b27f52d36822904e992dfbbb141affedef830ea9` で、巡回327完了SHAと一致。後着公開cutoffはHQ P318 `397ffaa6947b931d9a0390e329bcb96d26f23215` (`codex/returns/hq.md`, blob `3fcd3d5eda15be76347575130bc9c9b0f02c8c25`)、Build P312 `1eb6c0a7cd280d4cd9e5ae8672a6b82c3543842e` (`codex/returns/build-out/patrol-312.md`, blob `542d9926fd98142fd80186e24d9a9b1d02ce05e4`)、B1 P334 `e32cff4ceac6e66d5bb1cf509fc4958b688cbe26` (`codex/returns/businesses-1-15.md`, blob `dfdad30dbbda7540ef8a5962efed6950712d1a9b`)、B16 P331 `0baea958f5446900d5d327e3f1c87a2a5705ae7b` (`codex/returns/businesses-16-50.md`, blob `a21a6392e192a1b5f33d4c2b4483fe8cdfdfaa4d`)、B51代替P372 `053478307f3ca679773c79a7e041f29ccee27028` (`codex/returns/businesses-51-100-alt.md`, blob `48b07813fef27bf46f1a2858970c52717fcd8c06`)、CORE P344 `f39601dab4c27b8397dbbefcab316f31ec8c6c27` (`codex/returns/core.md`, blob `1a598d7910a1cefbd173dfc5429214667fb3cdda`)。各commit parent・本文は実読し、cutoffを分けた。

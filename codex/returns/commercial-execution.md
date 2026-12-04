@@ -7078,3 +7078,34 @@ Build P311、B1 P334、B16 P329、CORE P342ではP327の完全な3文書tupleを
 再測定後の `codex/hq-return` はP320 `1d2566d86fa12d6483bb386924952f64b0b549e5` / parent P319 `72716e42155415a8fc67882eac8bdda8155a24e4` / `codex/returns/hq.md` blob `85c87dfab7e819f435ccb10ab46e710783391fb9` だったためfetchし、P320追加本文を実読した。P320の開始時cutoff表には商業P327 `b27f52d36822904e992dfbbb141affedef830ea9` / parent P326 `465f5c2b431c0ba969aadda62b5bdfb0ffbd4db3`、execution `0e4835ac736ade4dbf956fb51f0bd6d629030eb2`、handoff `973ecbf7a652cb02ffb58b8c5729cd82af9f29be`、division `98d414e10476ce0e24c39af5a66cd019ae2bee31` の完全tupleがあり、三文書を実読した旨も記載されている。P320はP319の子で、P319表の再掲とは別の新しいcutoff表での公開文書確認とした。業務原票・tracker正本・custodian/ACL・assignment/claim・receipt/QAの証拠ではない。
 
 **やりのこしたことは？（巡回328・後着HQ P320）** 正規tracker等の原票と本部照合（公式最新照合日は未取得）、P210/Clarify #4の権威原典・訂正根拠、B51通常laneの独立ref・業務原票・担当・receipt/QA、Windows原票11群/CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡。
+
+## 巡回329 — 前回完了照合、最新cutoffと未取得原票の再点検
+
+### 前回完了と開始先端
+
+巡回328完了報告SHA `6f3e04aaf88c2a4bd4c8e73d3641c1d086636909` は開始時 `git ls-remote` の `codex/commercial-return` と一致した。開始後のfetchでも同じ先端だった。P328の親はP327 `b27f52d36822904e992dfbbb141affedef830ea9`。P328時点のexecution/handoff/division blobsは `6f3e04aaf88c2a4bd4c8e73d3641c1d086636909` commit内の3文書履歴で確認し、先端・親子関係と本文記録を区別した。
+
+### 開始時の最新cutoffと後着CORE P345
+
+開始時に関係refを再測定・fetchし、公開本文・親・path/blobを確認した。P327の完全tupleは前巡回で後着Build P313、HQ P319/P320に確認済み。CORE P345本文の新規追記はP327の再照合ではなく、HQ P319/Build P312 cutoff差とWindows受入台帳の整理である。
+
+| lane / cutoff | commit / parent | 実読path — blob | P327との関係・今回の所見 |
+|---|---|---|---|
+| HQ P320 | `1d2566d86fa12d6483bb386924952f64b0b549e5` / P319 `72716e42155415a8fc67882eac8bdda8155a24e4` | `codex/returns/hq.md` — `85c87dfab7e819f435ccb10ab46e710783391fb9` | P320 cutoff表にP327完全tupleあり（前巡回確認の継続）。 |
+| Build P313 | `c7507f7118348f5d4cbf0487f00b040b698eae1e` / P312 `1eb6c0a7cd280d4cd9e5ae8672a6b82c3543842e` | `codex/returns/build-out/patrol-313.md` — `ef5ad70c4b2c4357c70e7996bdbd371018cc9646`; `FINAL-v2.md` — `2df022d597664eefb254970ae6c2f42c1e0c5441` | P313 cutoff表にP327完全tupleあり（前巡回確認の継続）。 |
+| B1 P334 | `e32cff4ceac6e66d5bb1cf509fc4958b688cbe26` / P333 `c9ec51a6f95cddc5400359fcf2a8840b694121e7` | `codex/returns/businesses-1-15.md` — `dfdad30dbbda7540ef8a5962efed6950712d1a9b` | 前巡回cutoffの累積公開記録。P327完全tupleは確認済みのcutoff記録を維持。 |
+| B16 P332 | `6e21ceb312977297b9c79b01f1ef4f074ea5101e` / P331 `0baea958f5446900d5d327e3f1c87a2a5705ae7b` | `codex/returns/businesses-16-50.md` — `25ad8ee6ff6c21f0617d0e244cd4f1c9edc959ad` | P329節のP327 tupleは累積保持。P332追記はP331/CORE P344/B51代替P372を扱い、独立P327再確認ではない。 |
+| B51代替P373 | `7cdfa8a4f3fd52f305b39a2cc1137f395db5b800` / P372 `053478307f3ca679773c79a7e041f29ccee27028` | `codex/returns/businesses-51-100-alt.md` — `53b1232db652db5538f5c2f0d8d77f99767de76a`; 通常名path `codex/returns/businesses-51-100.md` — `88e54edfef2845a68937cdfed037e07e70a2d5c9` | P373は代替文書cutoff。P327新規完全tupleなし。通常lane path/blobの更新・業務状態・owner claim/receiptは確認できず。 |
+| CORE P345 | `84a5da2686cca1af9acc6b7cbad985f7eb36519a` / P344 `f39601dab4c27b8397dbbefcab316f31ec8c6c27` | `codex/returns/core.md` — `387ead6db618d8b8ce7cc42f3625175411835a3a` | P345本文はP327の新規tuple照合を記載しない。過去CORE P342節の累積tupleとP345差分は別扱い。新規追記は受入資料・cutoff比較。 |
+
+CORE P345が引用する公開受入資料のGit実体も照合した：`codex/returns/core-windows-send-set/02-改訂版-HQ受入チェックリスト.md` blob `449187aaddcec09a88c8cedcc52e3bafaf05df54`、`06-HQ未取得原票_担当取得経路一覧.md` blob `40e2f21bb043f6a9c197d78e1ef4ac399cfe1cef`、`04-HQ受入記録様式.csv` blob `def77d1cb7497ec347dfd158826934f8cb2f9269`、Build P313 treeの `windows-kit/README.md` blob `93220860775d8c3e551fe0f1f1306d2984acf087` と `manifest-template.csv` blob `0f0ce502a7e765d18c1163048caee04d6ac23146`。これらは手順・空様式・取得責任役割の公開文書。READMEはscripts未実行・実機証拠なし、templateは原票not retrievedを明記。実受領、受領数、named owner/current claim、実機の正規pathは示しておらず、11群の受領数も確定できない。
+
+P327完全tupleの公開文書cutoff確認はBuild P311/P312/P313、HQ P317/P319/P320、B1 P334、B16 P329、CORE P342で維持される。後続B16 P332・CORE P345の過去表記を新規差分の再検証へ読み替えず、B51代替P373を通常laneの証明にしない。公開文書参照は業務原票・受領・QAではない。
+
+### 未取得・未解決の再確認
+
+正規tracker/custodian/ACL、assignment/claim、公式照合日field/latest audit原票の取得と本部照合は未完了。**公式最新照合日は未取得のまま。**P210 cutoff表不一致、Clarify項目4、P210等の訂正根拠は未解決。CORE P345はWindows原票11群について役割別に要る記録とread-only取得経路を列挙するが、実原票・private manifest/receipt・独立受領数は未取得。責任役割を実名/current claimへ読み替えない。CMD1020は`BLOCKED`のまま。B51通常lane、各事業原票・owner/claim・receipt/QA、既存7 jobの監査・receipt・宛先照合・7日安定証跡も未確認。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。ジョブ・queue・runner・モデル・設定変更なし。
+
+**やりのこしたことは？（巡回329）** 正規tracker/custodian/ACL・assignment/claim・公式日付field/latest auditの一次証跡取得と本部照合（公式最新照合日は未取得）、P210 cutoff差・Clarify #4と既知参照差の権威訂正原典、Windows原票11群とprivate receiptの実取得・群別hash/size/run/time/独立受領数、CMD1020 attestation/issuer ACK/拒否execution/receiver確認、B51通常laneの独立ref・現行本文・owner/claim・receipt/QA、各事業の業務原票、既存7 jobの履歴・receipt・監査・宛先側照合・7日安定証跡。
