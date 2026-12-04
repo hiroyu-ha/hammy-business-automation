@@ -3944,3 +3944,7 @@ Build P315報告`380e779c69d0c485a070777ec2c043b45b346c1d`は開始時ls-remote�
 巡回332再測定後着B1 P353 `d110659f425a22ab5f700042e127553c1d78c712`、B51代替P398相当 `acdc1032ac0acd82acdbb1c2e374436b19778449`を実読・別cutoff記録。詳細`../returns/build-out/patrol-332.md`。
 巡回333開始cutoff：HQ P341・B1 P353・B16 P351・B51代替P398相当・商業P347・CORE P365を本文/parent/path/blob照合。後着B51代替P399も別cutoffで実読。B16番号差を本文不変更で記録。詳細`../returns/build-out/patrol-333.md`。
 巡回333後着B1 P354 `25ea5925cbe9a01bcb8edd30a3b5a8eaa612018f`（parent P353、blob `4fc81b3f1b330fe206ba1066b3f51890859cf1f5`）を別cutoffで実読。詳細`../returns/build-out/patrol-333.md`。
+巡回334開始cutoff：HQ P342・B1 P354・B16 P352・B51代替P399・商業P348・CORE P366を本文/parent/path/blob照合。B16番号差は本文を訂正せず未解消として記録。詳細`../returns/build-out/patrol-334.md`。
+巡回334後着B51代替P400 `20173b83da2905c160b21fcf477f7572339e4b8c`（parent P399、blob `8693f59315a676b2f316d810b5c032f5500c76d3`）を別cutoffで実読。詳細`../returns/build-out/patrol-334.md`。
+巡回334後着B16 P353 `d1b21fc3df591b79bad82df2ecb1bf4bd243e7f0`（parent P352、blob `cb0389c8331f547a0520e69f3dc0f9f444beb5ff`）を別cutoffで実読。番号・SHA文字列差も記録。詳細`../returns/build-out/patrol-334.md`。
+巡回334後着B51代替P401 `a39275fc04953c734b5365963f25d05010b8e6c4`（parent P400、blob `02474ed98d20bb2ff4eeb1b33718fe350ede8775`）を別cutoffで実読。詳細`../returns/build-out/patrol-334.md`。

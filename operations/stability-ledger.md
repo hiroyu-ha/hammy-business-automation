@@ -2322,3 +2322,7 @@ HQ P329、B1 P343、B16 P341、B51代替P386相当、商業P336、CORE P356の�
 巡回332後着B1 P353・B51代替P398相当にも独立run/receipt/audit/宛先照合の一次証跡なし。7日安定加算なし。CMD1020 `BLOCKED` 維持。詳細`../codex/returns/build-out/patrol-332.md`。
 巡回333 cutoffおよび後着B51代替P399に独立run/receipt/audit/宛先照合の一次証跡なし。7日安定加算なし。STOP/HOLD50、CMD1020 `BLOCKED` 維持。詳細`../codex/returns/build-out/patrol-333.md`。
 巡回333後着B1 P354にrun/receipt/audit/宛先照合の新規一次証跡なし。7日安定加算なし。STOP/HOLD50、CMD1020 `BLOCKED` 維持。詳細`../codex/returns/build-out/patrol-333.md`。
+巡回334開始cutoff各レーンに独立run/receipt/audit/宛先重複照合の新規一次証跡なし。7日安定加算なし。STOP/HOLD50、CMD1020 `BLOCKED` 維持。詳細`../codex/returns/build-out/patrol-334.md`。
+巡回334後着B51代替P400に独立run/receipt/audit/宛先照合の新規一次証跡なし。7日安定加算なし。STOP/HOLD50、CMD1020 `BLOCKED` 維持。詳細`../codex/returns/build-out/patrol-334.md`。
+巡回334後着B16 P353にも独立run/receipt/audit/宛先照合証跡なし。7日安定加算なし、STOP/HOLD50・CMD1020 `BLOCKED`。詳細`../codex/returns/build-out/patrol-334.md`。
+巡回334後着B51代替P401にも独立run/receipt/audit/宛先照合の一次証跡なし。7日安定加算なし。STOP/HOLD50、CMD1020 `BLOCKED`。詳細`../codex/returns/build-out/patrol-334.md`。

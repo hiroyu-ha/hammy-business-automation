@@ -339,3 +339,7 @@ HQ P334、B1 P349、B16 P345、B51代替P392相当、商業P341、CORE P360を�
 巡回332再測定後着：B1 P353 `d110659f425a22ab5f700042e127553c1d78c712` とB51代替P398相当 `acdc1032ac0acd82acdbb1c2e374436b19778449` を別cutoffで記録。通常lane・一次原票未確認、判定/PASS変更なし。詳細`../codex/returns/build-out/patrol-332.md`。
 巡回333：開始cutoff HQ P341・B1 P353・B16 P351・B51代替P398相当・商業P347・CORE P365を照合。B16本文の巡回350/本部指示351の番号差を記録（本文は変更せず）。後着B51代替P399を別cutoffで追記。判定/PASS変更なし、STOP/HOLD50・CMD1020 `BLOCKED`。詳細`../codex/returns/build-out/patrol-333.md`。
 巡回333後着：事業1–15 P354 `25ea5925cbe9a01bcb8edd30a3b5a8eaa612018f`を別cutoffで実読。P353の公開文書収載状況を照合、独立業務原票・QAとは区別。判定/PASS変更なし。詳細`../codex/returns/build-out/patrol-333.md`。
+巡回334開始cutoff：HQ P342・B1 P354・B16 P352・B51代替P399・商業P348・CORE P366。B16巡回350/351の番号差は未解消、本文不変更。独立業務原票・QA等の新証跡なし。判定/PASS変更なし、STOP/HOLD50・CMD1020 `BLOCKED`。詳細`../codex/returns/build-out/patrol-334.md`。
+巡回334後着：B51代替P400 `20173b83da2905c160b21fcf477f7572339e4b8c`を別cutoffで実読。公開cutoff参照のみで、通常lane原票等ではない。判定/PASS変更なし、STOP/HOLD50・CMD1020 `BLOCKED`。詳細`../codex/returns/build-out/patrol-334.md`。
+巡回334後着：B16 P353 `d1b21fc3df591b79bad82df2ecb1bf4bd243e7f0`を別cutoffで実読。巡回350/351番号差とP351 SHA文字列差を未解消で記録、本文訂正なし。判定/PASS変更なし。詳細`../codex/returns/build-out/patrol-334.md`。
+巡回334後着：B51代替P401 `a39275fc04953c734b5365963f25d05010b8e6c4`をP400とは別cutoffで実読。公開相互参照のみで通常lane証拠ではない。判定/PASS変更なし。詳細`../codex/returns/build-out/patrol-334.md`。
