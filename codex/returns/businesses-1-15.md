@@ -10683,3 +10683,36 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品、job/queue/runner
 ### やりのこしたことは？（巡回331）
 
 B04/B06原票とowner/claim、item08 B01–B15一次原典、Clarify項目4/5/6証跡、P210/P283/P305・P329 HQ/Build差の訂正原典、Windows原票11群・CMD1020証跡、B51通常lane、P291のCORE収載、P316元画面確認は未解決。P330の後続cutoff収載はB51代替P366で未確認で、通常B51 laneの収載確認も残る。
+
+## 巡回332 — P331照合・P330後着cutoff・継続未取得
+
+### 前回完了と開始先端
+
+巡回331の完了報告SHA `38c7f7dbcbaa6635df4e10351107dced3213f209` は、開始時`git ls-remote https://github.com/hiroyu-ha/hammy-business-automation.git refs/heads/codex/businesses-1-15-return`の先端と一致した。fetch後のHEADも同SHAで、P331の親はP330 `7a0574208ce265fd0f18ee4a62946c332ec147cf`。P331時点の返却文書blobは`085d3da4da86d077de99dba049601a1a90349630`。確認したgit identityは`LPアトリエハマ <lpatorieham@gmail.com>`。
+
+今回の指示文がP330 SHAとして示した`7a057420dcfc2b9cf0b5e8dd0d0cd8efc8a50d6a4`は、実際のP330 commit SHAと一致せず、取得済みGit object databaseにもcommit objectとして存在しない。P330の実在commitは`7a0574208ce265fd0f18ee4a62946c332ec147cf`、親P329 `ae21f17b849585a6c3de10e3fb535d6eec50b7ab`、同時点の返却blob `ae1abafd8379a4df49e81e2d8f4229e8be59bb97`。誤記の作成元は未取得で、原因は断定しない。
+
+### P330を含むcutoffの実読
+
+関係refを開始時に実測してfetchし、現在の各tipにある対象本文・tree blobを照合した。Git commit時刻は画面上の完了時刻・業務受領時刻とは同一視しない。
+
+| lane / cutoff | commit / parent / Git時刻 | 対象path — blob | P330参照の確認 |
+|---|---|---|---|
+| HQ P314 | `ad9160f7d83b49b8e37e8427fd9bf8e86bb964f4` / P313 `1e98a79281a328f2770c76cf219c395943cd62b6` / 17:38:25 JST | `codex/returns/hq.md` — `6d08e6727afcb91fb7b0f19588a3cb6e918c8b12` | P330 SHA・parent P329・返却path・blobの完全tupleあり。公開HQ文書cutoffでの収載確認。 |
+| Build P307 | `2a1b388c7f72a07fdd15daf9ec611e0c2a1b1ed6` / P306 `ad378b72a56ed6b1a9acd169bbd2478385457b06` / 17:29:42 JST | `codex/returns/build-out/patrol-307.md` — `9faea5d58650710a900dbfaa084cba4ace3024ae` | P330より前のcutoff。P330収載は未確認。 |
+| B16 P327 | `67cc1963b0f10ee87770e72437529fe99000308d` / P326 `274eae49b17ce7fd8ec840ff20a508610a83fab9` / 17:42:34 JST | `codex/returns/businesses-16-50.md` — `a842b2fedab7c483bfef6bf5f17d3ca4fe93fe7f` | P330完全tupleあり。P331もP330をparentとするtupleとして記載。公開B16文書cutoffの確認。 |
+| B51代替 P366 | `f5336535c5f2b6c1797cb0f1ff96b061d879c160` / P365 `3bd5d6d873b0acba69897e710ba501aa0af600ca` / 17:36:34 JST | `codex/returns/businesses-51-100-alt.md` — `69a0c553efbe16d02160715ce28849ac15a06954` | P330の完全SHA参照なし。代替レーンの本文だけでは収載確認できず、通常B51 laneも未確認。 |
+| Commercial P325 | `0bdc9a80997041bb72f19cfa6916dcb67ab002dd` / P324 `c06efe5b62df481b9d14d709498314298848dc75` / 17:38:54 JST | execution — `89df7e58dc26d2944c23615bdbab3c8948077a1f`; owner-handoff — `75ad6605e3433db7eed53789fcedc07d5ae191bf`; division — `c93c666c7da4b2c63ad4b474545c61601966cf57` | executionにP330完全tuple、owner-handoffにP330 SHAとpath/blobを確認。division側はこの検索でP330 tupleを確認せず。 |
+| CORE P339 | `7ad9f00460662d058a208248d6943b00df12f317` / P338 `af70748d2d7e6817b39247941fbef3ea884bfd3c` / 17:37:21 JST | `codex/returns/core.md` — `490fb10a9b923878da393da8699e729057a6db78` | P330 SHAはtip一覧に記載されるが、P330のparent/path/blobを含むtupleは確認できず。P291のCORE収載も未確認。 |
+
+HQ P314・B16 P327・Commercial P325ではP330の公開文書参照を確認した。Build P307はP330作成前、B51代替P366はP330 SHAなし、CORE P339はtip一覧記載に留まる。これらの文書参照はB04/B06等の取引原票、owner/claim、受領、QAの独立証明ではない。HQ P313とBuild P306/P307のP329記述差（HQ説明とBuild実表の食い違い）は、今回読んだcutoffでも訂正原典を確認できず未解消のまま。
+
+### 継続中の未取得・未解決
+
+B04/B06の現owner・claim、注文から提供・受領・QA/受入までの原票、item08 B01–B15の行別一次原典・正式locator・確認日・receipt・custodianは未取得。Clarify項目4の訂正commit/private ref全件inventory、項目5の既存7 job全履歴・receipt・宛先照合、項目6の全ACK・全保存先検索証跡も未取得。Clarify項目4は未解決。P210 cutoff表不一致、P283等の訂正原典、P305 SHA誤記および今回のP330 SHA誤記の作成元訂正、HQ/Build P329記述差の訂正原典も未取得。Windows原票11群・private manifest/receipt、CMD1020 issuer ACK・execution・receiver証跡は未取得、CMD1020 `BLOCKED`維持。B51通常laneの現行ref・本文・業務原票は未確認。P291のCORE後着収載、P316の元画面による時刻/Worked差確認も未解決。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品、job/queue/runner・モデル/設定変更、判定変更・PASS格上げなし。未取得は推測で補っていない。
+
+### やりのこしたことは？（巡回332）
+
+B04/B06原票・owner/claim、item08 B01–B15一次原典、Clarify項目4/5/6証跡、P210/P283/P305/P330 SHA誤記とP329 HQ/Build差の訂正原典、Windows原票11群・CMD1020証跡、B51通常lane、P291のCORE収載、P316元画面確認は未解決。P330はHQ P314・B16 P327・Commercial P325で公開文書参照を確認したが、Build後着cutoff・B51通常laneでは未確認であり、COREはSHA一覧のみ。
