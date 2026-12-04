@@ -9897,3 +9897,28 @@ Windows原票11群、operator private manifest/receipt、および群別のhash�
 既存jobと既存未送信キューにはアクセス・変更・実行・送信していない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得・未着を推測で補っていない。
 
 **やりのこしたことは？（巡回325）** Windows原票11群とprivate manifest/receiptの受領、および群別照合。CMD1020のattestation・issuer ACK・拒否execution原票・receiver側確認。P210/P214/P283等の訂正根拠、Clarify項目4の訂正commit/private refs、P266/P267の権威時点記録、owner/claim記録。既存7 jobのread-only証跡と7日安定証跡。CORE item 16・19の権威記録。商業trackerの一次原票。通常B51 laneの正規ref・本文。
+
+## 巡回326 — 前回完了照合と未取得証跡の継続追跡（2026-12-04）
+
+### 前回完了本文・開始時先端
+
+巡回325の完了本文を本ファイルで実読した。開始時`git ls-remote origin refs/heads/codex/core-return`は`d13eb3512b9f8f9c2f624c42b9367da07c09261f`で、巡回325の報告SHAと一致した。fetch後のローカル先端も同値。P325 parentはP324 `c5f9eaa6e8a19d54342cb60cfcc764be982d52a8`、P325時点の`codex/returns/core.md` blobは`fb21cb89b14bb34e59940028976be05b1c5ca972`。前回本文の未取得一覧を継続した。
+
+### 原票11群の追跡状況
+
+公開返却内のWindows受入パッケージは手順・空様式で、READMEにはWindows原票11群が未到着とある。operator manifest templateも受領実績ではなく、記載行は`not retrieved`のまま。今回も承認済みprivate受領物・manifest/receiptの実物は入手しておらず、受領数の独立計測や群別照合（hash・size・取得UTC・run/cycle・execution ID・snapshot/mapping）はできていない。テンプレートの記載を本部の実受領計数として転記しない。
+
+担当者名・現行claim・権威sourceの正規locatorが空の箇所は未取得のまま。原本または許可されたprivate転送、権威sourceに結び付いたattestation等を得てから、既定の受入手順で別hash/size・時刻・ID・linkageを照合する。手順やkitの存在は実機での受領・実行・受入結果ではない。
+
+### 引継ぎ未取得事項・境界
+
+- Windows原票11群とprivate manifest/receiptの受領・群別照合。
+- CMD1020のattestation、issuer ACK、拒否execution原票、receiver側確認。`BLOCKED`を維持。
+- P210 cutoff表不一致とClarify項目4は未解決。P210/P214/P283等の訂正根拠、Clarify項目4の訂正commit/private refs、P266/P267の権威記録、owner/claim記録を取得する。
+- 既存7 jobのread-only履歴・receipt・監査・宛先確認・独立重複照合・7日安定証跡。
+- CORE item 16の未確認証跡、item 19の再開対象を示す権威記録。
+- 商業trackerの一次原票・正規所在・custodian・公式照合日、通常B51 laneの正規ref・本文。
+
+既存jobと未送信キューには触れず、変更・実行・送信なし。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。未取得を推測で補っていない。
+
+**やりのこしたことは？（巡回326）** Windows原票11群/private manifest/receiptの受領と群別照合。CMD1020のattestation・issuer ACK・拒否execution原票・receiver側確認。P210/P214/P283等の訂正根拠、Clarify項目4の訂正commit/private refs、P266/P267権威記録、owner/claim記録。既存7 jobのread-only証跡と7日安定証跡。CORE item 16・19の権威記録。商業tracker一次原票・正規情報。通常B51 laneの正規ref・本文。
