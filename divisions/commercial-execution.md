@@ -3173,3 +3173,14 @@ STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。
 正規tracker/custodian/ACL、担当assignment/claim、公式date field/latest audit原票は未取得で、本部照合も未実施。**公式最新照合日は未取得。**P210 cutoff表不一致とClarify #4は未解決。P210等の権威原典、B51通常laneの現行業務証跡、Windows原票11群・CMD1020、既存jobのreceipt/監査/宛先照合/7日安定証跡も未取得。CMD1020 `BLOCKED`を維持。照会文送信なし。STOP・HOLD50維持、判定変更なし、対外送信・job・モデル・設定変更なし。
 
 **やりのこしたことは？（巡回314）** tracker・担当・公式照合日の原票と本部照合、P210/Clarify #4等の権威原典、B51通常lane、Windows/CMD1020・job証跡が残る。P313の完全三文書tupleはBuild P295で確認したが、他laneでの新規cutoff確認および業務受入証跡は未確認。
+
+
+## 巡回315 — 受入・参照確認
+
+巡回314の報告SHA `5b21f2cd0f61cf94d9d5f7ca509426d19b485beb` は開始時の`git ls-remote`先端と一致。parent P313 `b0748196b4f8a4deac6a346334756f8afc0ff0c0`、identity `LPアトリエハマ <lpatorieham@gmail.com>`を確認した。
+
+HQ P302とBuild P295でP313三文書tupleを、HQ P302/P303とBuild P296でP314三文書tupleを実tree/blobまで照合。B1 P316/P317にはP314 commitとexecution blobの部分参照があるが、handoff/division blobは確認できない。B16 P313/P314、B51代替P351/P352、CORE P324/P325ではP314完全tupleを確認できず、B51代替は通常laneの証拠ではない。Buildの収載を別laneへ遡及しない。
+
+正規tracker/custodian/ACL、担当assignment/claim、公式date field/latest audit原票は未取得で、本部照合も未実施。**公式最新照合日は未取得。**P210 cutoff表不一致とClarify #4は未解決。B51通常lane・Windows原票11群・CMD1020・既存jobの監査/receipt/宛先照合/7日安定記録も未取得。CMD1020 `BLOCKED`維持。Drive読取検索ではこれらを確定する権威原票を得ておらず、候補情報を転記していない。照会文送信なし。STOP・HOLD50維持、判定変更・PASS格上げなし、対外送信・job・モデル・設定変更なし。
+
+**やりのこしたことは？（巡回315）** tracker・担当・公式照合日の原票と本部照合、P210/Clarify #4の権威原典、B51通常lane、Windows/CMD1020・job証跡、P314の完全tupleをHQ P302/P303・Build P296で確認したが、他レーンの新規cutoffでの再確認は残る。B1 P317はexecutionのみの部分参照。公式最新照合日は未取得。

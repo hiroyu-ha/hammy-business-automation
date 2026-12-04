@@ -3908,3 +3908,23 @@ STOP/HOLD50を維持。対外照会文は送信していない。顧客・案件
 照会文は送信していない。STOP・HOLD50を維持し、未取得は推測で補っていない。判定変更・PASS格上げ、対外送信、job/モデル/設定変更はない。
 
 **やりのこしたことは？（巡回314）** 上表の原票取得と本部照合。公式最新照合日は未取得。P210 cutoff表不一致およびClarify #4は未解決。
+
+
+## 巡回315 — 後続cutoffの引継ぎ
+
+巡回314報告SHA `5b21f2cd0f61cf94d9d5f7ca509426d19b485beb` は開始時`ls-remote`と一致し、parentはP313 `b0748196b4f8a4deac6a346334756f8afc0ff0c0`。identity `LPアトリエハマ <lpatorieham@gmail.com>`を確認した。HQ P302・Build P295はP313三文書tupleを、HQ P302・後着HQ P303・Build P296はP314三文書tupleを記載し、実blobを照合した。B1 P316/P317はP314のexecution commit/blobのみの部分参照で、handoff/division blobを記載していない。B16 P313/P314・CORE P324/P325・B51代替P351/P352にはP314完全tupleなし。B51代替は通常laneを補完しない。これらの文書参照は業務実施・受領・QAの証明ではない。
+
+| 次に必要な原票 | 取得責任の役割 | 本部の照合点 | 巡回315 |
+|---|---|---|---|
+| 正規tracker locator・正本宣言・custodian・ACL | tracker custodian／ACL管理者 | canonical sourceと権限の証拠 | 未取得 |
+| 現行assignment/claim | HQ owner-ledger／商業assignment管理者 | 対象・担当・期間の一致 | 未取得 |
+| 公式照合日fieldとlatest audit event | tracker/audit custodian | field定義、row/ref、eventと原票 | 未取得。公式最新照合日は未取得 |
+| P210等の権威原典・参照差訂正記録 | 元記録owner／HQ cutoff-audit custodian | 権威ref・時点差・訂正commit | 未取得。P210・Clarify #4未解決 |
+| B51通常laneの現行ref・業務原票・receipt/QA | canonical B51 custodian／receipt・QA管理者 | 通常laneの現行状態と受領/QA | 未取得。代替lane不可 |
+| Windows原票11群・CMD1020 | Windows operator／issuer／receiver custodian | manifest、ACK、execution、receipt | 未取得。CMD1020 `BLOCKED` |
+| 既存job証跡 | job registry／delivery custodian | 監査履歴・receipt・宛先照合・7日安定 | 未取得。job未操作 |
+| P314完全tupleの後続cutoff収載 | 各lane返却のcustodian | execution/handoff/division各path・blob | HQ P302/P303・Build P296で完全tupleを確認。B1 P316/P317はexecution部分参照のみ。CORE P324/P325・B16 P313/P314・B51代替P351/P352に完全tupleなし。 |
+
+照会文は送信していない。STOP・HOLD50維持、未取得は推測で補っていない。判定変更・PASS格上げ、対外送信、job/モデル/設定変更なし。
+
+**やりのこしたことは？（巡回315）** 上表の原票と本部照合、P210/Clarify #4の権威原典、B51通常lane、Windows/CMD1020・job証跡、P314完全tupleの後続cutoff確認。公式最新照合日は未取得。
