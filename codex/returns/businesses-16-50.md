@@ -9527,3 +9527,39 @@ Driveではread-onlyの限定検索を実施した。候補として返った集
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210とClarify項目4は未解決のまま。job・queue・runner・モデル・設定変更なし。未着・未確認・未取得を区別した。
 
 **やりのこしたことは？（巡回315）** P289一覧、35事業の原票・owner/claim・receipt/QA、B51通常lane、7 job、Windows原票11群/CMD1020、Commercial tracker、P210/P215/CAPEX-015・誤ラベル/参照差・Clarify #4の訂正原典とprivate inventoryの取得・照合。P312/P313はHQ P304・B1 P317・Commercial P315に文書上の完全tuple、Build P296にP313累積文書を介した参照を確認したが、CORE P326はP312を未確認とし、B51代替P353では見つからなかった。P314はHQ P304で完全tupleを確認したがBuild P296には未収載。P315返却の後続cutoff収載・独立検証も残る。
+
+## 巡回316 — P315完了照合とP314/P315後続cutoffの区別（2026-12-04）
+
+### 前回完了と開始時ref
+
+P315完了commit `ba9ab3b57dadf4ff5b87c1ee9071c12aca9abf7a` は、開始時の`git ls-remote origin refs/heads/codex/businesses-16-50-return`と一致した。parentはP314 `dd59b9860e4a5245a61369ea704d8de0a22adf6b`、subject `Record patrol 315 cutoff verification`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`。P315時点の返却`codex/returns/businesses-16-50.md` blobは`d312d1b8407640340f6a258ddd19de8f99612885`。作業treeに既存の未追跡`work/`があったため、その内容は変更せず返却ファイルだけを対象とした。
+
+開始時に自部門と関係refを`git ls-remote`で再測定してから明示refspecでfetchした。初回実測後の再測定でも先端は変わらなかった。以下は測定した現行tip文書のcutoffであり、commit時刻も併記する。P315 commit時刻は14:56:03 JST。P315より前に作られたcutoffは、読了が後でもP315の後続収載とは数えない。
+
+| lane / tip | commit / parent / commit時刻 | 実読path — blob | P314/P315照合 |
+|---|---|---|---|
+| HQ P304 | `001e5b0f9ee87f645fe793a317675814f19bc7ba` / P303 `2e1bdcff20a69e4b5075ce376ad7403e8ae48e03` / 14:47:37 | `codex/returns/hq.md` — `7f83737e97fbb5eb03643f8818748f2344ec016b` | P314 SHA・parent・path/blobを記載。P315の完全SHAはなし。P304はP315より前のcutoff。 |
+| Build P297 | `1e58224bfe464f641b69c85209b7f269d529e2e0` / P296 `78e70c8f92ae50b14ceb9f6a4636cde5672926e6` / 14:50:07 | `codex/returns/build-out/patrol-297.md` — `b79f74ee90f304aa89b4e4ffa3a49f6b07408af3`; `FINAL-v2.md` — `e030ac3dc815372303820228ca5ec58699e4756f` | patrol本文にP314 SHA・parent・path/blobを記載。P315の完全SHAはpatrol本文・FINAL-v2ともなし。P297はP315より前のcutoff。 |
+| 事業1–15 P318 | `228374312f5b6cf7b62dde2338acfbebf4b11e46` / P317 `8acf75b93a142ca7a15734fd12398d3aea229ed4` / 14:53:36 | `codex/returns/businesses-1-15.md` — `279e191e779465055397a9ccedb4db006f584a55` | P314の完全SHA・parent・path/blob行あり。P315完全SHAなし。P318もP315より前のcutoff。 |
+| Commercial P316 | `72c033c9d853e8e44c434320533aae4daeaa82b1` / P315 `4c7eabae82509c75c8ad85a99e6627a343f8718b` / 14:52:42 | `codex/returns/commercial-execution.md` — `35fca9a8040bcf1623ae59545c02401e64d8c1eb` | B16 P314 SHA・path/blobを文書参照として記載。P315 B16 SHAなし。Commercial P315/P316番号は別レーンのためB16 P315を意味しない。 |
+| CORE P326 | `2c311ba78b8a589e6628b8815632af9ffbf882fe` / P325 `d13eb3512b9f8f9c2f624c42b9367da07c09261f` / 14:48:18 | `codex/returns/core.md` — `961751ef1cbe45a0372c220dc19ee392a9e0c9d2` | B16 P314/P315 SHA・blobの参照なし。P312 SHA/path/blobは掲載されるが確認欄は`未確認`。 |
+| 事業51–100代替P354 | `4a7923f1cd67adb7e2c37540c418e8b055d64a37` / P353 `e41404fbf6533b6e7cbff28e2e9017bdc3dcfc71` / 14:56:58 | `codex/returns/businesses-51-100-alt.md` — `1a2e4cd884c83e7f2b1bb80f10bca3698521648a` | P315より後のcommitだが、tree全体でB16 P315 SHAは未検出。P314 SHAも未検出。代替refであり通常laneの証拠ではない。 |
+| Clarify固定ref | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | ref/blob不変。Clarify #4の訂正commit・private ref全件inventoryは未取得。 |
+
+P314については、現行cutoffのHQ P304、Build P297、事業1–15 P318、Commercial P316の本文に、B16 P314のSHA `dd59b9860e4a5245a61369ea704d8de0a22adf6b`・parent `bd1008233be0130f4d34c5971757c7eb824a5252`・path/blob `codex/returns/businesses-16-50.md` / `ff26eb915bc333c33b467c726d2560607f115966`の組を確認した。CORE P326とB51代替P354では確認できない。P314参照のあるcutoffのうちHQ/Build/B1/CommercialはP315 commitより前に作成されており、P315の後続収載ではない。
+
+P315については、現在測定したHQ P304、Build P297（patrol本文・FINAL-v2）、事業1–15 P318、B51代替P354、Commercial P316、CORE P326の各ref treeを完全SHA `ba9ab3b57dadf4ff5b87c1ee9071c12aca9abf7a`で検索したが、完全SHAの文書参照は見つからなかった。P315より後に作成されたことをcommit時刻で確認できたのはB51代替P354のみであり、そこにも参照はない。後続HQ/Build cutoffは今回の測定範囲で前進がなく未到着。したがってP315のHQ/Build収載は未確認のままで、以前のcutoffやparent関係から推定しない。文書参照はHQ独立検証、受領、業務実施、receipt/QAの証拠ではない。
+
+### 継続中の未取得・未解決事項
+
+- 特別5件を含む35事業の現行原票、確認日、named owner/claim、receipt/QAとrow/key照合。
+- P289「6社対応」の原典一覧・対応表・完全収載、B51通常laneの正規ref・本文・完了証跡。代替P354を通常laneの証拠にしない。
+- 既存7 jobの正規ID・履歴・receipt・設定監査・宛先側照合・独立重複確認・7日安定記録。Windows原票11群とCMD1020のissuer ACK・実行・全保存先・receiver証跡。CMD1020 `BLOCKED`維持。
+- Commercial trackerの正規所在・custodian/claim・公式照合日field・audit原票。
+- P210/P215/CAPEX-015、誤ラベル・parent/blob等の参照差の作成元訂正原典。P210 cutoff不一致は未解決。
+- Clarify #4の訂正commit、private refs全件inventory、P266/P267の権威時点記録。Clarify #4は未解決。
+- P312についてCORE P326の文書欄は`未確認`のまま、B51代替P354には完全参照なし。P313/P314/P315を含む後続cutoffの新規到着確認。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210 cutoff不一致とClarify #4は未解決のまま。未取得は推測で補っていない。
+
+**やりのこしたことは？（巡回316）** P315の後続HQ/Build cutoffsでの完全SHA・blob収載と独立検証の確認。35事業の現行原票・owner/claim・receipt/QA、P289一覧、B51通常lane、7 jobとWindows/CMD1020、Commercial tracker、P210/P215/CAPEX-015・既知参照差の訂正原典、Clarify #4訂正commit/private refs/P266/P267の権威時点の取得・照合。
