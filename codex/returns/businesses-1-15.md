@@ -10284,3 +10284,39 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品、job/queue/runner
 ### やりのこしたことは？（巡回321）
 
 B04/B06のowner・claimと取引/受領/QA原票、item08 B01–B15の行別一次原典、Clarify項目4/5/6の全証跡、P210/P283/P305訂正原典、Windows原票11群/CMD1020、B51通常lane、P291のCORE収載、巡回316画面時刻差の確認が残る。P319後続のBuild/B16/Commercial以外での収載、およびP320のHQ・Commercial・CORE後続cutoffでの収載も継続確認する。
+
+## 巡回322 — P321後着cutoff・未解決事項の再確認
+
+### 前回完了と開始時先端
+
+巡回321の報告SHAは`b5e0513181adce15999fc69e356457a8df234336`。開始時の`git ls-remote origin refs/heads/codex/businesses-1-15-return`も同SHAで一致した。fetch後HEADも一致、parentはP320 `1ecf946caa325c23b191c463529e7481eb9b9de9`、返却path `codex/returns/businesses-1-15.md`のblobは`3a4a7c03464d255c46d4aba76a5ef029c442a973`。巡回321本文と未解決リストを実読した。Git identityは`LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### P321以後のcutoff判定
+
+関係refを開始時に測定・fetchし、commit parent・時刻・path/blobと本文内参照を確認した。Gitのcommit時刻はcutoff順を比較する補助であり、画面完了時刻や業務完了証跡ではない。
+
+| lane / 最新cutoff | commit / parent / Git時刻 (JST) | 実読path — blob | P321確認 |
+|---|---|---|---|
+| HQ P306 | `6b963d870aa8608438ffa8f047888f81277d1c18` / P305 `b0053527303b1645106036772d904ab038302c5e` / 15:18:29 | `codex/returns/hq.md` — `cfdd08e22c57de58f68511b63fcd76ef26186b53` | P321より前のcutoff。P319は完全tuple参照、P320/P321はなし。P321の後続確認ではない。 |
+| Build P299 | `d0897b9db270b31046c257a26fb842424ad5393f` / P298 `f699d12e93134bd0ca4cfbbc4c9b7f0f0f07766a` / 15:21:20 | `codex/returns/build-out/patrol-299.md` — `4c5ead657bba8961e9e9b52065f171aa3788b610`; `FINAL-v2.md` — `f7eaff794f4e933fa68ecdd4ab142f058ea3bff9` | P321より前。patrol-299はP319/P320のSHA記載あり、P321なし。FINAL-v2はP320の履歴参照のみ。 |
+| 事業16–50 P318 | `d225c947e006d4755bf4746dabd0c45d1dd80663` / P317 `c2e7305de15a9f15ee78ad0057b5eb6d82e525a6` / 15:33:54 | `codex/returns/businesses-16-50.md` — `1606fb2a7925c78e2e0a5ce61f32332937237212` | P321より後。本文にP321 `b5e051…`、P320 parent、返却path/blob `3a4a7c…`の行があり、文書上のtuple収載を確認。業務受領・独立QAの証拠ではない。 |
+| B51代替P356 | `1682d8d0a8d93b12c77895211a4ba6527bc05145` / P355 `02fd5ac5593b8c60e2cf833d96ad64456ff97c71` / 15:29:32 | `codex/returns/businesses-51-100-alt.md` — `984fae339dcb86858b81f902665cd5d83872052a` | P321より前。P321 SHAなし。代替laneであり通常laneの確認ではない。 |
+| Commercial P318 | `ae277589323b8cc81f59850eb7bffb678a97f929` / P317 `ee983e656783120c883bef61a0c52f6196438893` / 15:17:48 | `commercial-execution.md` — `6099b50997b4e8c124fba0246bdee311fb56eedf`; `commercial-owner-handoff.md` — `c798aa607abcec4fd18fada501323be32349872e`; `divisions/commercial-execution.md` — `509642fa0f5955d9ce4031ac506b8d8d21594dd6` | P321より前。P319への文書参照はあるがP321 SHAなし。 |
+| CORE P330 | `36f328c62e1696bfb9674b47a5889874cb0c762a` / P329 `d9490cf37bf31ee66d973682233c2e3d054d7c48` / 15:43:04 | `codex/returns/core.md` — `a22b37e5b9a0e239a99db1b706b5c323384c132f` | P321より後。P321/P320/P319/P291の完全SHAはいずれもなし。P291のCORE後着収載は未確認。 |
+| Clarify固定ref | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / parent `ccc8589c4e5fc772719e2d57dea8f46864193343` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | 先端・blob不変。項目4/5/6の証跡・訂正は確認できず。 |
+
+したがって、今回の最新後続文書でP321の完全tupleを確認できたのは事業16–50 P318。CORE P330は後続cutoffだがP321・P291を記載せず、P291のCORE収載も未確認。HQ P306・Build P299・Commercial P318・B51代替P356はP321より前のGit cutoffなので、その欠落をP321後着未収載の証明とは扱わない。B51通常laneの現在のref・本文・業務原票は別途未確認。
+
+### 継続未取得・未解消事項
+
+巡回321の残件を継続する。B04/B06のowner・claim、注文から受領・QA/受入までをつなぐ正規原票、item08 B01–B15の行別一次原典・locator・確認日・receipt・custodianは取得できていない。Clarify項目4の訂正commit/private全ref inventory、項目5の既存7 job全履歴・receipt・宛先側照合、項目6の全ACK・全保存先検索証跡も未取得。P210 cutoff不一致、P283等の訂正原典、P305 SHA誤記の作成元訂正は未解決。
+
+Windows原票11群・CMD1020 issuer/execution/receiver証跡は未取得、CMD1020 `BLOCKED`維持。B51通常laneは未確認。P291 CORE後着収載はCORE P330でも未確認。
+
+巡回316完了時刻差は未解消のまま保持する。報告画面値14:34:49 / Worked 8m12sと14:34:58 / Worked 8m20sの差について、元画面の権威記録は今回も取得していない。P316 Git commit時刻14:34:46 JSTは会話の完了・Worked時間を証明しないため、誤記か表示差かを断定しない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品、job/queue/runner・モデル/設定変更、判定変更・PASS格上げなし。未取得は推測で補っていない。
+
+### やりのこしたことは？（巡回322）
+
+B04/B06原票、item08の行別原典、Clarify項目4/5/6証跡、P210/P283/P305訂正原典、Windows原票11群/CMD1020、B51通常lane、P291のCORE収載、巡回316の元画面確認が残る。P321のHQ/Build/Commercial後続cutoffと、CORE P330への未収載状態の次回確認も残る。
