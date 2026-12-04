@@ -4016,3 +4016,5 @@ commit前再測定で事業1–15が `924e49345ab4a7d95029d704492bbf8273b4c8ab` 
 巡回360：巡回359報告SHA `5b23e577622053d18efb67b14de9b91f06cbcaf5` は開始時Build先端と一致。開始cutoffはHQ P366検証、B1 P377、B16 P377相当、B51代替P422相当、Commercial P368、CORE P389を本文・Git tuple照合。後着B51代替P423相当・Commercial P369・CORE P390を別cutoffで実読。HQ P367／B1 P378／B16 P378相当は最終測定で未着。強化14対象語は巡回359本文で7語とも0件。P210/Clarify #4未解決、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回360節。
 
 巡回361：巡回360報告SHA `0d94c70756169e9acfbfebd5149f0b23064a39e2` は開始時Build先端と一致。開始cutoffのHQ P366、B1 P377、B16 P377相当、B51代替P423相当、Commercial P369、CORE P390を実読・Git tuple照合。後着HQ P367・B1 P378・B16 P378相当に加え、HQ P368・B51代替P424相当・Commercial P370・CORE P391も別cutoffで実読。強化14対象語は巡回360本文で各0件。P210/Clarify #4未解決、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回361節。
+
+巡回362：巡回361報告SHA `f3ef36336d48d335b65273ce60f28e79ca679bc8` は開始時Build先端と一致。開始6レーン（HQ P368、B1 P379、B16 P379相当、B51代替P424相当、商業P370、CORE P391）を実読・Git tuple照合。後着HQ P369、B1 P380、B51代替P425相当、B16 P380相当、商業P371、CORE P392も別cutoffで確認。通常B51 lane未確認。P210/Clarify #4未解決、STOP/HOLD50維持。詳細は `codex/returns/build.md` 巡回362節。
