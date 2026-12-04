@@ -6299,3 +6299,34 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 | CORE P315 | ea41da44cf4d241399d19c2e74cacceb65ee93ea / P314 8d9f3d45ce5083f8be44aa95a429a6bc15910d85 | codex/returns/core.md — 73ce469a094878ce0c62552d6b6b305939776e18 | P315追加表を実読。HQ P294、Build P286、B1 P307、B16 P306、B51代替P342、Commercial P306のcutoff参照とP314記載を照合。新しいWindows原票・CMD1020証跡なし。 |
 
 CORE P315はB1のP314完全参照なし、B51通常laneのP300完全参照なし、既知の訂正原典なしと記録する。P297/P298の完全3文書参照の新規独立確認もこの後着cutoffでは確認できなかった。開始時・中間cutoffの記録を後着P315/P342で遡及変更しない。
+
+## 巡回308 — 前回完了照合・後着cutoff・未取得原典の継続
+
+### 開始時の自部門照合
+
+開始時の `git ls-remote origin refs/heads/codex/commercial-return` は `b4ea746b0a10e929f53e096279a99f568f79a61e` で、巡回307完了報告SHAと一致した。前回本文を実読し、P307 commitの3文書blobを実treeで再照合した。P307 parentは `1ecf84c6f7830b368d8be8560c77d53bf90497e8`。各blob: `codex/returns/commercial-execution.md` `c04a3653907f4516576c07999ac512cf73251848`、`codex/returns/commercial-owner-handoff.md` `5c89dcb72efb7858d2fe7ba35680855123adfde2`、`divisions/commercial-execution.md` `27187f80f35cf30734a3ec50824313a9fcd759cf`。identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 読み取ったcutoffと本文・tree照合
+
+| lane / cutoff | commit / parent | 実読path — blob | 結果と範囲 |
+|---|---|---|---|
+| HQ P294 | `40bfea41ed95de4749b6e1781ace5ca080c9b53a` / P293 `280e381fec8acdfa94908929b05e16034a9ba973` | `codex/returns/hq.md` — `e6351388b25b4f8c32a294167313dae27e8635af` | 本文・treeを照合。HQ cutoffの公開Git返却。 |
+| Build P287 | `ff89d06740d220fe780c7b9651cecf250f41decb` / P286 `cca994d4612724795aed5da5ac7bcd127c355017` | `codex/returns/build-out/patrol-287.md` — `59ee1060724f91a3f09d6905ccaba32c77563eb5`; `codex/returns/build-out/FINAL-v2.md` — `ab85d1e463789d1ea13b8fddb0b8399f28ad8fab` | patrol・FINAL-v2を実読。Build P287の表はCommercial P306までを参照し、P307を収載した根拠ではない。 |
+| 事業1–15 P307 | `e06e78416360a4ad91e554a5d4f32ca5975e1337` / P306 `2419b0e8ad83ded4539ca83445e0dbf4c6b4a93d` | `codex/returns/businesses-1-15.md` — `be30cfc2fa8c295df74f591c582a4c329a431778` | 本文・treeを照合。 |
+| 事業16–50 P306 | `aaf5df9f75f03070fb55d62ad2fc329d19e2abe6` / P305 `cf5e3b2be9d0d0451499c7dc2996ddd6c09b857a` | `codex/returns/businesses-16-50.md` — `19a877ccb96420bca884bb733fd13062b31b0c60` | 本文・treeを照合。P305参照ラベル差の訂正原典は未取得。 |
+| B51代替 P343 | `bfc620b741c5867a0c7fdc2f3ab673291b4aeaf7` / P342 `827b8612d43af668e1f197b43c890e2e341e1621` | `codex/returns/businesses-51-100-alt.md` — `d9e2255472fa35060c77f7e6c7f06939ed04289b` | P343を実読。本文は後着cutoffとしてP307等に触れるが、通常B51 laneや業務原票の証拠ではない。 |
+| CORE P315 | `ea41da44cf4d241399d19c2e74cacceb65ee93ea` / P314 `8d9f3d45ce5083f8be44aa95a429a6bc15910d85` | `codex/returns/core.md` — `73ce469a094878ce0c62552d6b6b305939776e18` | 本文・treeを照合。Windows/CMD1020の記述は新しい原票ではない。 |
+
+これらは取得時点のGit本文cutoffであり、各タスクの完了画面・時刻を独立確認したものではない。特にBuild P287の開始表はCommercial P306。P307の3文書参照が後続cutoffで完全に独立再確認されたとは扱わない。B51代替P343は通常名laneを代替しない。
+
+### 原典のread-only追跡
+
+Drive限定検索を再実施。`P210 CAPEX-015`、`Clarify 項目4 CMD1020 Windows 11群`、`公式照合日 最新audit custodian ACL assignment`では対象の権威原典を取得できなかった。`事業進捗ダッシュボード`検索も、正規trackerであると裏づける原票・custodian情報を返さず、検索結果を正本認定していない。検索範囲は接続Driveでの語句検索のみで、private保管先を含む全件検索ではない。
+
+### 状態とやりのこし
+
+公式最新照合日は未取得のまま。正規tracker/custodian/ACL、assignment/claim、公式照合日fieldと最新audit原票・本部照合も未取得。P210等の権威原典、参照差・作成元訂正、B51通常laneの現行業務証跡、P297/P298の後続cutoffでの完全3文書参照、Windows原票11群、CMD1020、Clarify項目4、既存jobの監査・receipt・宛先照合・7日安定証跡は未解消。新しい証跡を推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job・設定変更なし。
+
+**やりのこしたことは？（巡回308）** 正規tracker/custodian/ACL・assignment/claim・公式日付field/latest audit原票の取得と本部照合（公式最新照合日は未取得）、P210等の権威原典と参照差訂正、B51通常laneの業務原票・担当・receipt/QA、P297/P298の新cutoff完全3文書確認、Windows原票11群・CMD1020・Clarify項目4・既存job監査/receipt/宛先照合/7日安定原票の取得。

@@ -3106,3 +3106,13 @@ Drive追跡表候補は7タブの既存範囲で「照合日」0件。「最終�
 **やりのこしたことは？（巡回307）** trackerと公式照合日原票の取得・本部照合、権威原典と訂正、B1/B16 P305参照差、B51通常lane証跡、P297/P298、Windows/CMD1020、Clarify #4、job監査/receipt/安定記録が残る。
 
 最終再測定でB51代替P342とCORE P315へ前進。CORE P315はB1 P314完全参照・B51通常lane P300参照が未確認とし、Windows/CMD1020原票も追加していない。P297/P298の完全3文書参照を新規cutoffで独立照合した証拠なし。詳細commit/path/blobはexecution返却に記録。
+
+## 巡回308 — 継続照合
+
+巡回307完了SHA `b4ea746b0a10e929f53e096279a99f568f79a61e` は開始時 `git ls-remote` と一致。3返却文書のblobを再確認した。後続cutoffとしてHQ P294、Build P287、B1 P307、B16 P306、B51代替P343、CORE P315の本文・commit・path/blobを確認し、個別cutoffとして記録。Build P287の表は商業P306までで、P307の完全3文書収載とは扱わない。B51 P343は代替laneであり通常laneの業務原票ではない。Git文書の参照照合は業務受領やQAの証明ではない。
+
+Driveの限定read-only検索では正規tracker、公式照合日field/latest audit、P210等の権威原典を特定できなかった。公式最新照合日は未取得。正規tracker/custodian/ACL・assignment/claim・公式照合日field/latest auditの原票と本部照合、参照差の作成元訂正、B51通常laneの現行業務証跡、P297/P298の新cutoff完全3文書参照、Windows原票11群・CMD1020・Clarify項目4・既存jobの監査/receipt/宛先照合/7日安定証跡は未取得のまま。
+
+STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。ジョブ・設定変更なし。
+
+**やりのこしたことは？（巡回308）** 正規tracker・持ち主・ACLと公式照合日原票、参照差訂正原典、B51通常lane証跡、P297/P298の新cutoff照合、Windows/CMD1020・Clarify・job監査/receipt等の未取得証跡が残る。

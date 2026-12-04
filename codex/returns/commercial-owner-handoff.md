@@ -3784,3 +3784,15 @@ Driveのread-only追跡表候補では7タブの既存boundsに「照合日」�
 ### 最終再測定後着
 
 CORE P315 ea41da44cf4d241399d19c2e74cacceb65ee93ea（parent P314 8d9f3d45ce5083f8be44aa95a429a6bc15910d85、core.md blob 73ce469a094878ce0c62552d6b6b305939776e18）とB51代替P342 827b8612d43af668e1f197b43c890e2e341e1621（parent P341 e7496a3cc7e9ac05442f36db820cee939d092641、patrol342.md blob 3fa512ef9811acc9aead1e92c4ff9fa06634ea16）を別cutoffで実読。CORE P315にもWindows/CMD1020原票追加なし。B51通常laneとP297/P298完全3文書参照は未確認。
+
+## 巡回308 — 受入照合の引継ぎ
+
+巡回307完了SHA `b4ea746b0a10e929f53e096279a99f568f79a61e` は開始時の自部門 `git ls-remote` と一致。本文と3文書blobを再照合した（execution `c04a3653907f4516576c07999ac512cf73251848`、handoff `5c89dcb72efb7858d2fe7ba35680855123adfde2`、division `27187f80f35cf30734a3ec50824313a9fcd759cf`）。
+
+今回読んだGit cutoff: HQ P294 `40bfea41ed95de4749b6e1781ace5ca080c9b53a` (`hq.md` blob `e6351388b25b4f8c32a294167313dae27e8635af`)、Build P287 `ff89d06740d220fe780c7b9651cecf250f41decb` (`patrol-287.md` blob `59ee1060724f91a3f09d6905ccaba32c77563eb5`; FINAL-v2 blob `ab85d1e463789d1ea13b8fddb0b8399f28ad8fab`)、B1 P307 `e06e78416360a4ad91e554a5d4f32ca5975e1337` (`businesses-1-15.md` blob `be30cfc2fa8c295df74f591c582a4c329a431778`)、B16 P306 `aaf5df9f75f03070fb55d62ad2fc329d19e2abe6` (`businesses-16-50.md` blob `19a877ccb96420bca884bb733fd13062b31b0c60`)、B51代替P343 `bfc620b741c5867a0c7fdc2f3ab673291b4aeaf7` (`businesses-51-100-alt.md` blob `d9e2255472fa35060c77f7e6c7f06939ed04289b`)、CORE P315 `ea41da44cf4d241399d19c2e74cacceb65ee93ea` (`core.md` blob `73ce469a094878ce0c62552d6b6b305939776e18`)。各本文とcommit/treeを確認した。Build P287のcutoff表はCommercial P306までであり、P307の完全な3文書収載を証明しない。B51代替P343は通常laneの確認ではない。Git文書の到着を完了画面・業務原票と同一視しない。
+
+Driveの限定read-only語句検索では正規tracker、P210原典、Clarify #4/CMD1020関連の権威原票を確認できなかった。検索結果から正本・持ち主・ACLを推定しない。公式最新照合日、tracker/custodian/ACL、assignment/claim、公式date field/latest auditと本部照合は未取得。P210等の参照差原典、B51通常laneの現行業務証跡、P297/P298の新cutoff完全3文書参照、Windows原票11群、CMD1020、Clarify #4、job監査/receipt/宛先照合/7日安定証跡も未解消。
+
+STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回308）** 上記の未取得原票と作成元訂正の取得・本部照合。公式最新照合日は未取得のまま。
