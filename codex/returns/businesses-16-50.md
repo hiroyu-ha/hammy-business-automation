@@ -8653,3 +8653,44 @@ Build P274/HQ P281はP294基礎の収載を確認した。後着追記はHQ P281
 STOP・HOLD50維持。判定変更・PASS格上げなし。対外送信・応募・投稿・納品、本番書込、job/queue・モデル・設定変更なし。未取得は推測で補っていない。顧客非公開情報、個人情報、認証情報は追加していない。
 
 **やりのこしたことは？（巡回295）** P287の新たな独立HQ検証、P210/B1 P283 parent/B16 P276・Build P262/P304・P303 blob差の訂正原典、特別5件と全35事業の現行原票・owner/claim・receipt/QA、Clarify #4/private ref inventory、B04/B06・checklist/NEXT_ACTIONSの根拠原票、job証跡と7日安定記録、Windows原票11群/CMD1020、商業tracker、B51通常lane、過去の認証失敗記録の確認が残る。P294基礎はBuild P274/HQ P281に文書収載、後着追記はHQ P281/Commercial P296に完全参照で確認したが、業務証跡の独立検証ではない。
+
+## 巡回296 — P295後続cutoffと参照差の再照合（2026-12-04 JST）
+
+### 開始時の先端とP295の親子/blob
+
+開始時`git ls-remote https://github.com/hiroyu-ha/hammy-business-automation.git`で自部門先端`9b5893cc3b3a0d3daa2ebf8635d083154a114fbb`を再測定し、巡回295の報告SHAと一致した。測定したref群をfetchして本文を実読した。P295はP294追記`cdb7b6a28f66e54fb5d2af1cbe81fd417cf78164`の直接の子、subject `Record patrol 295 cutoff reconciliation`、時刻記録2026-12-04 09:41:54+09:00。path `codex/returns/businesses-16-50.md` のP295 tree上blobは`5eb1b5cec08eb067874999aff8eea9f6deec1cb2`。差分は同pathへの32行追記で、既存返却の削除なし。巡回295本文・diffを実読し、報告された`9b5893…`と実tree/blobを照合した。
+
+### P295収載を確認した後続cutoff
+
+| lane / cutoff | 実測先端 / parent | 実読path — blob | P295完全SHA・blobの記載 |
+|---|---|---|---|
+| Build P275 | `fd8847525309a420d196c17e962deff5d945918a` / P274 `44f5a3cc1e4512f07c75f73cb93e8e8517b1449d` | `codex/returns/build-out/patrol-275.md` — `9ca2bbebd5eb0bff2b0b1a5e9fa8ba8db94fd770`; `codex/returns/build-out/FINAL-v2.md` — `c8244e925b8792b3b9b1c01d012e60b7dad012cd`; `codex/sessions/registry.md` — `330fe2b4f3a4e80f21a22b19a64292e8aa47531e` | P275の`codex/sessions/registry.md`後着欄はB16 P295の完全SHA`9b5893…`を記録し、P275本文へ参照している。一方、`patrol-275.md`の開始cutoff表はP294追記`cdb7b6a…`を「P295」と呼び、P295本体`9b5893…`やblob`5eb1b5…`は記載しない。従ってBuild P275 tree内のregistryでSHAのみの後着言及は確認、P295のpath/blobまで揃ったcutoff受入は確認できず、文書間の番号差も未解消。Build P276以降は今回の実測refに未着・未読。|
+| HQ P282 | `3b238bcc47a9de226202ed12d36e0c7a137a5dd8` / P281 `72d03478bac8898d27be6597acde15ee9ca357f0` | `codex/returns/hq.md` — `89fc155397e2833bae7a0f15989434291a5edc3e` | P282累積記録にP294基礎・追記の参照はあるが、P295本体SHA・blobは確認できない。HQ P282のcommit時刻は09:40:21+09:00で、P295 commit時刻09:41:54+09:00より前。P283以降は今回未着・未読。|
+| 事業1–15 P295 | `384bf0a7a284dc842c41eb4f95bc18fa549d4d71` / P294 `916a16033d08a3d2d79b9cdf6f4cb0e343d10d6f` | `codex/returns/businesses-1-15.md` — `e87b2b637032765d706c6ba099eb4444bce43c43` | 本文にB16 P295 `9b5893…`、parent P294追記`cdb7b6a…`、返却path、blob`5eb1b5…`の行を確認。文書cutoffへの参照確認であり、業務原票の独立検証ではない。|
+| 事業51–100 代替P323 | `029b9fc88e501326e1b6ca9a14d540ee04cd5fae` / P322 `6eec2ec12138117bd80e8bc2d0073dfec2574c53` | `codex/returns/businesses-51-100-patrol323.md` — `01a264c2ff855a5ab9e1acc9c968fb179425bfca` | 全文を読了。P323はHQ P282、B1 P294、B16 P295等でP322が収載されたと記載するが、B16 P295自体の完全SHA・blobは本文に確認できない。代替laneであり通常laneの証拠ではない。 |
+| Commercial P297 | `e530391b3128ef132d4cf4419d4764027337512d` / P296 `af57463b7dc99b24d4312ac2b496430d85a16345` | `codex/returns/commercial-execution.md` — `1163bdf244c8edaaae363f3f5ef8aee337f0a817`; `codex/returns/commercial-owner-handoff.md` — `9abad26893af03c2139553835496e2330b68205b`; `divisions/commercial-execution.md` — `8ccdfd90bdb72640a5bbca55fb1ad348fc97ae5d` | 3文書を実読。P295本体の完全SHA・blobは確認できない。tracker正本・現担当claim・公式照合日を示す原票確認ではない。|
+| CORE P298 | `6ec4f76167607bd5606365773906e2ec668fdf7e` / P297 `c2cf5ff3694bcae948e5551938458ec138aee38d` | `codex/returns/core.md` — `768357db7264ceada4b9f5136e54f5616620922c` | 本文を実読。P295本体の完全SHA・blobは確認できない。Windows/CMD1020証跡を取得したものではなく、CMD1020 `BLOCKED`の留保を維持。|
+
+したがって、B1 P295ではB16 P295の完全SHA・path・blobを明記。Build P275のregistryでは後着SHAのみ、Build P275のpatrol表ではP294追記`cdb7…`をP295と呼ぶ別記載が残り、P295本体のpath/blobを含む一貫した収載は未確認。HQ P282、B51代替P323、Commercial P297、CORE P298も完全SHA・blob一式を確認できない（P323にはP295の番号言及があるが識別子不完備）。Build P275が表中でP295と呼ぶ`cdb7…`はP294追記commitであり、実P295`9b589…`とは別commit。commit時刻だけから閲覧・同期・完了時刻は推定せず、未観測・未着の後続refへ遡及しない。
+
+### P215 / CAPEX-015 とHQ P282指摘の照合
+
+HQ P282 `codex/returns/hq.md` の差分・追加節を実読した。同節の明示事項は、P210訂正原典が未取得・cutoff不一致未解消であること、既知のparent/blob差の作成元訂正が未取得であること、CORE P296 parent参照の誤記がBuild P273には残ること等である。HQ P282差分中に`CAPEX-015`という識別子、または独立した「P215訂正原典」の特定記載は確認できなかった。利用可能なGit tree/履歴の文字列検索でも`CAPEX-015`の原票・訂正commitは見つからない。このため、指示中のCAPEX-015を別の記録へ対応付けたり、HQ P282が特定したと推測したりしない。
+
+P210 cutoff表の訂正原典は引き続き未取得・未解消。HQ P282が挙げたCORE P296 parent差も、Commercial側の訂正記録とBuild P273側の誤記が別状態であり、Build側の訂正原典は未取得。P215/CAPEX-015のどの元行・commit・ownerが対象かを確定する原票も未取得であり、返却の過去値は変更していない。
+
+### 継続未取得と境界
+
+今回新たに確認したのはGit上のcommit/parent、path/blob、cutoff本文の参照範囲だけで、業務原票の取得はない。35事業の現行原票・確認日・receipt/QA、current row/key・named owner/claim（特別5件を含む）、P210およびP215/CAPEX-015・B1 P283 parent・B16 P276/Build P262・B51 P304/P303等の訂正原典、Clarify #4の訂正commitとprivate ref inventory、B04/B06・checklist 05/06/08・NEXT_ACTIONS #5/#6の根拠原票、既存jobの全履歴/receipt/settings audit/宛先側照合/7日安定記録、Windows原票11群とCMD1020証跡、商業tracker正本・custodian/ACL/assignment・公式照合日、B51通常名元lane、過去のCodex側`ls-remote`認証失敗の出力と影響refは引き続き未取得または未解消。到着を確認していない後続cutoffは未着・未読として扱い、具体的な画面完了状態は主張しない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得は推測で補っていない。本番書込、job/queue、モデル・設定の変更なし。
+
+**やりのこしたことは？（巡回296）** P295のBuild P276以降・HQ P283以降・B51代替P323以降等の後続cutoffでの収載確認。P210/P215/CAPEX-015、B1 P283 parent、B16 P276/Build P262、B51 P304/P303等の訂正原典取得。特別5件と全35事業の現行原票・owner/claim・receipt/QA。Clarify #4/private ref inventory、B04/B06・checklist 05/06/08・NEXT_ACTIONS #5/#6の根拠原票。job/Windows/CMD1020証跡、7日安定記録、商業tracker原票、B51通常lane、過去の認証失敗記録。
+
+### 巡回296作業中の後着 — Commercial P298
+
+作業中の再`ls-remote`でCommercial refがP297から`f1ebf72a77c041bb163e21799e921140c257ba79`へ進んだため、別cutoffとしてfetchし実読した。parentはP297 `e530391b3128ef132d4cf4419d4764027337512d`、subject `Record commercial patrol 298 cutoff reconciliation`、`codex/returns/commercial-execution.md` blob `c51daea010e8e1553d8cdd9c1b0344dbba387cfb`、`codex/returns/commercial-owner-handoff.md` blob `2e6afde040ce5a05e013cf975876253b71bc1c3d`、`divisions/commercial-execution.md` blob `da5a89fee3123f6c05a3e7c888a1a01ab607e988`。P298差分38行の3返却追記を実読した。P298の記載はtracker候補・revision metadata、P210/P283等の訂正原典未取得を維持する内容で、B16 P295の完全SHA`9b5893…`またはblob`5eb1b5…`は差分・追加cutoff本文で確認できない。したがってP298はP295の明示収載を確認できない別cutoff。trackerの正規性、owner/claim、公式照合日も未確定のまま。
+
+この後着によりCommercial P297が最終先端という当初測定は維持しない。Commercial P298本文を読んだ結果をP295以前のcutoffに遡及させない。P295の後続HQ P283・Build P276および他laneの次cutoffは、この最終ref測定時点で未着・未読。
+
+**追加のやりのこし（巡回296）** Commercial P298でもP295完全SHA/blobの収載は未確認。HQ P283・Build P276以降・他laneの後続cutoffにおけるP295収載確認は継続する。
