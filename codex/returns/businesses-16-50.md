@@ -10489,3 +10489,43 @@ HQ P325は開始時および初回再測定時点では不変で、P337より前
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job、queue、runner、モデル、設定は変更なし。
 
 **やりのこしたことは？（巡回338）** 今回記録したBuild P319・HQ P326に続くcutoffでP338返却の収載・検証範囲を確認すること。特別5件を含む35事業の現行原票・owner/claim・receipt/QA、P289原典一覧、P210/P215/CAPEX-015と参照差の訂正原典、Clarify #4/private refs/P266/P267の権威記録、B04/B06・checklist・NEXT_ACTIONS根拠、既存job・7日安定記録、Windows原票11群/CMD1020、Commercial tracker正本と照合日、B51通常laneの証跡取得も残る。
+
+## 巡回339 — P338完了照合とHQ/Build cutoff（2026-12-04 JST）
+
+### 前回完了本文・開始時先端
+
+巡回338完了報告SHA `cbe6da8e88382edf3059c8a152012f82b0b5a062` は、開始時 `git ls-remote` の `refs/heads/codex/businesses-16-50-return` と一致した。fetch後の自部門先端も同SHA。P338はP337 `3860dd1a024f0140a99fd41de08f1c55de256a8d` の子で、`codex/returns/businesses-16-50.md` のP338時点blobは `8ba73bb0462c0b1a730fe8f9bb843154c1d55033`。P338の既存commitと今回の設定identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 開始時のref・cutoff
+
+開始時に全関係refを `git ls-remote` で実測し、その先端からfetchした。指示にあるHQ P327は実在refで到着済み。Build P321は開始時にref・本文とも見つからず、実測先端はBuild P320だった。P321を実読済みとは扱わず、P320を取得できた最新Build本文として別に確認した。
+
+| lane / 開始時cutoff | commit / parent / Git時刻 | 実読path — blob | P338の記載 |
+|---|---|---|---|
+| HQ P327 | `c4131c336f7477092679ed9a2b1c52907737b173` / P326 `e615f592ccab06fbe5f2addc98e24c5fe26f2ad8` / 19:51:42 JST | `codex/returns/hq.md` — `4e3a7e278a62a4a8a09af6fe8930ed6a4f33cd32` | P338 SHA `cbe6da8e88382edf3059c8a152012f82b0b5a062` / parent P337 `3860dd1a024f0140a99fd41de08f1c55de256a8d` / path `codex/returns/businesses-16-50.md` / blob `8ba73bb0462c0b1a730fe8f9bb843154c1d55033` の完全tupleを掲載。HQ本文はP338本文・差分を実読したと記録するが、画面完了時刻は未確認と明記。|
+| Build P320（P321未着時点の実先端） | `7d143d3180ce45094050a651c30b24703f7c13ec` / P319 `4d0fd14babddf150d55912ddcfed3b0b97627562` / 19:49:10 JST | `codex/returns/build-out/patrol-320.md` — `af9161ac29bb38e235d229f664a9d1de76948f50`; `codex/returns/build-out/FINAL-v2.md` — `b3e857d61bcd087a29580c603e6968a858d6a466` | P338 SHA・parent・path・blobの完全tupleを記載し、P337のBuild P319/HQ P326収載との照合を記録。P321の本文ではない。|
+| B1 P340 | `45781b340496600328a5ad51c99c7e6e95bc1833` / P339 `953d788b6b275eae4d0d311b229c34ef86e84719` / 19:49:11 JST | `codex/returns/businesses-1-15.md` — `811a5dc50b64b1609ec729d40110749a17dc8223` | inventoryにP338 SHAのみ。parent/path/blobを含む完全tuple・独立検証は確認できない。|
+| B51代替 P382 | `6078b106a81140d026ab7bd878d16de1d0a64a60` / P381 `1aa073ad93760fde2e03bdf16c219b7239a69388` / 19:48:25 JST | `codex/returns/businesses-51-100-alt.md` — `6876ee9497fa315eb257b7757601abac4a03a75b` | P338完全tupleなし。代替laneであり通常laneのref・本文・業務証跡ではない。|
+| Commercial P334 | `65362d4b71615d4dc8e3c667be4254ff0f5d6c07` / P333 `b905754f371ac96c66156c2c24b505e4941215a5` / 19:54:22 JST | execution `codex/returns/commercial-execution.md` — `d7e776ba38e2a8d734e7018a0d4881925683afcb`; owner-handoff — `aec4789c467a0df8a7dff7960f6d0401bf64b506`; division — `1163aaa03b6e71bdc98f4cb7125d2554f8472bd4` | P338完全tupleなし。tracker正本・custodian・公式照合日の一次原票は未取得。|
+| CORE P353 | `b93022336c2c5a1aae7ff35491ac9adebf74b4bb` / P352 `bb98cdf889707cf1a90b24015bf62a4364bdd4d4` / 19:51:53 JST | `codex/returns/core.md` — `584c7baf4959e274a153e46ee6b233bc6744f1bf` | P338完全tupleなし。Windows原票11群とprivate receiptは未取得、CMD1020 `BLOCKED`維持。|
+
+HQ P327とBuild P320の公開cutoff本文にP338の完全tupleを確認した。HQ P327本文はP338本文・差分の実読を記録するが、これはGit文書上の検証記録であり、画面完了・業務原票・owner/claim・receipt/QAの独立証明ではない。指定されたBuild P321は未着であり、P320の確認をP321の確認に読み替えない。
+
+### 作業中の後着cutoff
+
+再測定でB51代替refがP382からP383へ前進し、その後COREもP353からP354へ前進した。後着本文を開始時cutoffと区別して実読した。
+
+| lane / 後着cutoff | commit / parent / Git時刻 | 実読path — blob | P338の記載 |
+|---|---|---|---|
+| B51代替 P383 | `31a8b7648df34a1554a57351163d338b6e58e193` / P382 `6078b106a81140d026ab7bd878d16de1d0a64a60` / 20:05:22 JST | `codex/returns/businesses-51-100-alt.md` — `e1f90bf0a7f455bf178d7ade5dbaf8353a938e78` | 本文にP338 SHA・blobの完全tupleなし。代替laneの更新であり、通常laneの独立証跡ではない。本文はBuild P321未着・未確認も記録。|
+| CORE P354 | `ea26931fe39506a4ade9a69869496c585f7bf002` / P353 `b93022336c2c5a1aae7ff35491ac9adebf74b4bb` / 20:07:16 JST | `codex/returns/core.md` — `b666fd620f01a2708947e878182b989fe94355ca` | 本文はBuild P321未着、実測Build P320として記録。P338のSHA・blob完全tupleは確認できず。Windows原票・private receipt未取得、CMD1020 `BLOCKED`を維持。|
+
+この後着分を含め、Buildの実測先端はP320のままでP321のref・本文は未着。HQ P327も確認時点で変化なし。B1 P340のSHA-only記載を完全tupleへ格上げしない。
+
+### 未取得・未解決と制約
+
+今回、新たな業務原票・現行named owner/claim・receipt/QA・訂正原典は取得していない。P210 cutoff表不一致とClarify項目4は未解決のまま。特別5件を含む35事業の現行原票・owner/claim・receipt/QA、P289「6社対応」の原典一覧、P210/P215/CAPEX-015および誤ラベル・parent/blob等の参照差の訂正原典、Clarify #4の訂正commit/private refs/P266/P267権威記録、B04/B06・checklist・NEXT_ACTIONS根拠、既存7 jobの履歴・監査・receipt・宛先照合・7日安定記録、Windows原票11群とCMD1020証跡、Commercial tracker正本・custodian・公式照合日、B51通常laneの正規ref・本文・業務証跡は未取得または未確認。未取得は推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job、queue、runner、モデル、設定は変更なし。
+
+**やりのこしたことは？（巡回339）** Build P321の到着後本文・cutoff実読、今回確認したHQ P327/Build P320以降でのP339返却収載・検証確認、特別5件を含む35事業の現行原票・owner/claim・receipt/QA、P289原典一覧、P210/P215/CAPEX-015と参照差の訂正原典、Clarify #4/private refs/P266/P267の権威記録、B04/B06・checklist・NEXT_ACTIONS根拠、既存job・7日安定、Windows原票11群/CMD1020、Commercial tracker、B51通常laneの証跡取得が残る。
