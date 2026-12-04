@@ -2110,3 +2110,10 @@ HQ P300、B51代替P349相当、CORE P322も運用receipt・監査・宛先event
 後着HQ P304・B51代替P353にも7 jobのrun/receipt/監査・宛先独立重複照合・7日安定記録を示す運用原票はない。日数据置き、CMD1020 `BLOCKED`、job/queue/runner操作なし。詳細 `../codex/returns/build-out/patrol-297.md`。
 
 後着CORE P326でも原票11群・jobのreceipt/監査・宛先照合・7日安定記録は追加されていない。日数据置き、CMD1020 `BLOCKED`、job/queue/runner操作なし。詳細 `../codex/returns/build-out/patrol-297.md`。
+
+
+## 巡回298
+
+公開Git本文の追加は7日連続安定の観測原票ではない。新たなrun/receipt/audit/宛先event/独立重複照合を確認できず、安定日数は据置き。job・設定操作なし。STOP/HOLD50維持、CMD1020 `BLOCKED`。詳細 `../codex/returns/build-out/patrol-298.md`。
+
+後着B51代替P354も運用稼働・receipt・宛先event・独立照合の原票ではないため、7日安定日数は更新しない。

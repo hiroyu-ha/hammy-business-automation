@@ -5785,3 +5785,14 @@ P210・既知参照差の訂正原典、Clarify項目4/private全ref、owner/cla
 push前後着cutoffとしてHQ P304とB51代替P353を実読・追記した。HQ P304はBuild P296へのB16 P314完全tuple未収載を確認し、同時に別レーンの商業P314収載と区別した。Cutoff差は未解消。最新観測はHQ P304、B1 P317、B16 P314、B51代替P353、商業P315、CORE P325。詳細 `patrol-297.md`。
 
 さらに後着CORE P326も実読した。受入様式・手順は実機原票11群の受領ではなく、CMD1020はBLOCKED、P210・Clarify #4は未解決のまま。最終観測cutoffはHQ P304、B1 P317、B16 P314、B51代替P353、Commercial P315、CORE P326。詳細 `patrol-297.md`。
+
+
+## 巡回298（2026-12-04 JST）
+
+開始時Build先端 `1e58224bfe464f641b69c85209b7f269d529e2e0` は巡回297報告SHAと一致。各laneの公開Git本文・parent・blobをcutoff別に実読した。開始時/実読対象はHQ P304 `001e5b0f9ee87f645fe793a317675814f19bc7ba`、B1 P318 `228374312f5b6cf7b62dde2338acfbebf4b11e46`、B16 P315 `ba9ab3b57dadf4ff5b87c1ee9071c12aca9abf7a`、B51代替P353 `e41404fbf6533b6e7cbff28e2e9017bdc3dcfc71`、商業P316 `72c033c9d853e8e44c434320533aae4daeaa82b1`、CORE P326 `2c311ba78b8a589e6628b8815632af9ffbf882fe`。Clarify固定refは `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。本文・blobと範囲の詳細は `patrol-298.md`。
+
+P316として提示された `181eeff8b5eb7bda6e1b4c2f7cae02fc5ba4eafb` はGit objectとして解決できない。実在B1 P316 `181eeff8c24a7a584b8bd27d2edad3c1abb8a963` がP317のparentで、P318はP317のchild。提示値の由来は未確定。Build P296にはB16 P314 tupleなし（別laneの商業P314はあり）、Build P297ではB16 P314 tupleを収載し実treeと一致。歴史cutoffを遡及修正しない。
+
+P210・Clarify #4未解決。STOP/HOLD50維持、20項目のstatus据置き・PASS格上げなし、CMD1020 BLOCKED。業務原票、owner/claim、receipt/QA、B51通常lane、Windows原票11群、7 job監査・receipt・独立重複照合・7日安定、商業tracker正規情報は未取得。
+
+作業中の後着B51代替P354 `4a7923f1cd67adb7e2c37540c418e8b055d64a37`（parent P353、alt文書blob `1a2e4cd884c83e7f2b1bb80f10bca3698521648a`）も別cutoffで実読。commit差分はalt文書のみで、通常pathは未更新。B51通常laneの返却・原票は未確認のまま。詳細 `patrol-298.md`。

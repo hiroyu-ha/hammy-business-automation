@@ -123,3 +123,10 @@ CORE P326 arrived as another separate cutoff. It records that source Windows
 records and private receipts remain unavailable; no item status changed and no
 PASS was added. CMD1020 remains BLOCKED. See
 `../codex/returns/build-out/patrol-297.md`.
+
+
+## Patrol 298
+
+Read HQ P304, businesses 1–15 P318, businesses 16–50 P315, businesses 51–100 alternative P353, Commercial P316, and CORE P326 as separate Git document cutoffs. The cited B1 P316 SHA did not resolve to a Git object; the actual P316 commit is the parent of P317, and P318 is its child. Build P296 lacks the B16 P314 tuple; Build P297 records and matches it. This later inclusion does not rewrite P296. P210 and Clarify item 4 remain unresolved. No primary operational evidence was added, checklist statuses remain unchanged, and no PASS was added. STOP/HOLD50 remains; CMD1020 is BLOCKED. See `../codex/returns/build-out/patrol-298.md`.
+
+The later businesses 51–100 P354 cutoff only updates the alternative-lane document; it does not establish a current ordinary-lane return or its evidence. No checklist status changed.

@@ -3720,3 +3720,12 @@ Build P280完了SHA/本文blob一致を確認後、HQ P287を別cutoffで実読�
 さらに後着HQ P304 `001e5b0f9ee87f645fe793a317675814f19bc7ba`（parent P303、blob `7f83737e97fbb5eb03643f8818748f2344ec016b`）とB51代替P353 `e41404fbf6533b6e7cbff28e2e9017bdc3dcfc71`（parent P352、blob `5437b7587db2f476f6a26bab484b0582408ff749`）を別cutoffで実読。HQ P304はBuild P296にB16 P314完全tupleがないことと、別レーン商業P314を区別して記録。最終cutoffと残件は `../returns/build-out/patrol-297.md`。
 
 さらに後着CORE P326 `2c311ba78b8a589e6628b8815632af9ffbf882fe`（parent P325 `d13eb3512b9f8f9c2f624c42b9367da07c09261f`、blob `961751ef1cbe45a0372c220dc19ee392a9e0c9d2`）を実読した。Windows kitは手順・空様式で、原票11群・private receiptは未取得。最終cutoff一覧と未解決状態 `../returns/build-out/patrol-297.md`。
+
+
+## 巡回298（2026-12-04 JST）
+
+巡回297報告SHA `1e58224bfe464f641b69c85209b7f269d529e2e0` は開始時 `ls-remote` Build先端と一致。実読cutoff: HQ P304 `001e5b0f9ee87f645fe793a317675814f19bc7ba`; B1 P318 `228374312f5b6cf7b62dde2338acfbebf4b11e46`; B16 P315 `ba9ab3b57dadf4ff5b87c1ee9071c12aca9abf7a`; B51代替P353 `e41404fbf6533b6e7cbff28e2e9017bdc3dcfc71`; Commercial P316 `72c033c9d853e8e44c434320533aae4daeaa82b1`; CORE P326 `2c311ba78b8a589e6628b8815632af9ffbf882fe`; Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。各refの本文・parent/blob確認とcutoff範囲は `../returns/build-out/patrol-298.md`。
+
+B1 P316指示SHAはobject不在。実在P316 `181eeff8c24a7a584b8bd27d2edad3c1abb8a963` → P317 → P318の親子関係を確認したが、誤記の出所は未確定。B16 P314はBuild P296に未収載、Build P297でtuple収載を実物照合。P210とClarify #4は未解決。未取得証拠を推測で補わず、判定・PASS変更なし。STOP/HOLD50維持。
+
+作業中にB51代替P354 `4a7923f1cd67adb7e2c37540c418e8b055d64a37`（parent P353、alt blob `1a2e4cd884c83e7f2b1bb80f10bca3698521648a`）を実読。commit差分は代替文書のみで通常pathに前進なし。後着cutoffとして別記し、B51通常laneの本文・証跡は未取得のまま。詳細 `../returns/build-out/patrol-298.md`。

@@ -1520,3 +1520,10 @@ HQ P300、B1 P314、B16 P311、B51代替P349、商業P312、CORE P322とClarify�
 後着HQ P304・B51代替P353を別cutoffで実読。HQ P304ではBuild P296のB16 P314 tuple未収載を確認し、商業P314のtupleと混同しない。判定・PASSは据置き、STOP/HOLD50維持。詳細 `../returns/build-out/patrol-297.md`。
 
 CORE P326も後着cutoffとして確認。Windows原票11群・receiptは未到着、CMD1020 `BLOCKED`。20項目判定据置き、PASS格上げなし。最終cutoffと残件は `../returns/build-out/patrol-297.md`。
+
+
+## 巡回298 — 文書cutoff照合
+
+HQ P304、B1 P318、B16 P315、B51代替P353、商業P316、CORE P326の返却本文・parent/blobを別cutoffとして記録（詳細 `patrol-298.md`）。B1提示P316 SHAはobject不在、実在P316はP317のparent。Build P296にはB16 P314 tupleがなく、Build P297では収載確認。P210 cutoffとClarify #4は未解決。一次証跡の追加を確認できないため提案判定は据置き、PASS格上げなし。STOP/HOLD50維持、CMD1020 BLOCKED。
+
+後着B51代替P354はalt文書の更新のみで、通常laneの本文・証跡を補わない。チェックリスト判定据置き。詳細 `patrol-298.md`。

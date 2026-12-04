@@ -2060,3 +2060,10 @@ HQ P303、B1 P317、B16 P314、B51代替P352、Commercial P315、CORE P325本文
 後着HQ P304・B51代替P353にも7 jobの運用receipt・設定監査・宛先独立照合・7日安定証跡は追加されていない。job/queue/runner操作なし。CMD1020 `BLOCKED`、STOP/HOLD50維持。
 
 後着CORE P326にもWindows原票やjob運用receipt・監査・独立照合の実原票はない。7日記録据置き、CMD1020 `BLOCKED`、job/queue/runner操作なし。詳細 `patrol-297.md`。
+
+
+## 巡回298
+
+今回のHQ・各部門Git返却cutoffは文書参照であり、既存7 jobの全履歴、delivery receipt、設定監査、宛先側独立重複照合を示す運用原票ではない。7日安定の記録は加算せず、job/queue/runner操作なし。CMD1020 `BLOCKED`維持。詳細 `patrol-298.md`。
+
+後着B51代替P354にもjob運用証跡の追加はない。job状態・receipt・監査・安定日数は据置き。
