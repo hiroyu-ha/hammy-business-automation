@@ -5987,3 +5987,8 @@ push前再測定で後着したB51代替P374 `e5158499c5c0f874d315e24b5a4f4f2a77
 
 巡回327追加cutoff：再測定で事業16–50 P346 `1e30937d9f07ec942eb3f2a7a37a6822f26754b8`（parent P345 `a8bdbbed900c4df91d3551ef4dc7fb6075005b0e`、`businesses-16-50.md` blob `a7dc39ee39cf14c6f773103e1cbec77eb41b1d9b`、21:21:06 JST）を実読。P345照合記録の後着cutoffとして区別し、業務原票等の新規証拠とは扱わない。最新観測headsは巡回327記録参照。P210・Clarify #4・P391 blob参照差は未解決。詳細 `patrol-327.md`。
 巡回327再測定後着：CORE P361 `9ee1194ff7e87565ab90a1d5e640aaff557fd258`（parent P360 `fdd7fcc73aec28ead288093c774b7d233c1d27f8`、`core.md` blob `245ec13300227e77cf65df4812aece67ddbe529a`）を実読。Windows原票11群、CMD1020および7 jobの独立証跡に新規取得なし。詳細 `patrol-327.md`。
+
+巡回328開始cutoff：HQ P335、B1 P349、B16 P346、B51代替P393相当、商業P342、CORE P361を本文・親・blob照合。B51 P393は代替pathだけを更新し、通常pathは不変・未確認。P391 blob末尾欠落はB16 P346・B51 P393で実blobが再確認されたが、訂正原典はなく未解消。P210・Clarify #4も未解決。詳細`patrol-328.md`。
+巡回328後着cutoff：商業P343 `e767489a6310a50a5a36d785b09825a003a1326d`（parent P342 `9d1fdbd0ceaba87fd6785bb4a84255519bd4984c`）を実読。変更3文書blobはexecution `da6c7037c92994f9f70933ea3634a1cede2230d6`、owner-handoff `713a119f3467f0de4520c239ce6c32382cceed5b`、division `609f3dcc814be1bfcd14c5e3b2c4c1a3d54d986c`。新たなtracker正本・業務証跡なし。詳細`patrol-328.md`。
+巡回328後着cutoff：HQ P336 `16016fdf8fb28be608c3fd0615d3b3dd3fe54e4f`（parent P335 `3555e72c79e2c124f7b5a68eab2898b6d50c0923`、`hq.md` blob `595f5bb6fe317db22e4d7756503719b9679dc7b3`）を実読。公開cutoff表の収載確認であり、業務原票・owner/claim・receipt/QAの独立証明ではない。詳細`patrol-328.md`。
+巡回328後着cutoff：事業16–50 P347 `ff42e6544a345b02f889c8cc0b252f32d2fc9250`（parent P346 `1e30937d9f07ec942eb3f2a7a37a6822f26754b8`、`businesses-16-50.md` blob `3d243f1e88087b297197ae89a71acd694f085d06`）を実読。P346 tupleの公開文書収載確認であり、独立業務証跡ではない。詳細`patrol-328.md`。

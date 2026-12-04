@@ -1717,3 +1717,7 @@ Build P325報告SHAと開始時先端は一致。HQ P333、B1 P347、B16 P344、
 Build P326報告SHAと開始時先端は一致。HQ P334、B1 P349、B16 P345、B51代替P392相当、商業P341、CORE P360を実読。B16 P345内P391 blob参照は末尾 `c` が欠け、実treeと不一致。HQ/CORE/Buildの参照は一致。訂正原典なし・未解消。通常B51未確認、P210/Clarify #4未解決。判定/PASS変更なし。詳細 `patrol-327.md`。
 巡回327追加cutoffでB16 P346（`1e30937d9f07ec942eb3f2a7a37a6822f26754b8`、parent P345、blob `a7dc39ee39cf14c6f773103e1cbec77eb41b1d9b`）を本文・Git tuple照合。P391参照差の訂正原典は未取得・未解消。判定/PASS変更なし。詳細`patrol-327.md`。
 後着CORE P361 `9ee1194ff7e87565ab90a1d5e640aaff557fd258` の本文も照合。CMD1020証跡・Windows原票・独立運用証跡は未取得のままで、判定/PASS変更なし。詳細`patrol-327.md`。
+巡回328：開始cutoff HQ P335／B1 P349／B16 P346／B51代替P393／商業P342／CORE P361をGit tuple・本文で照合。新規業務受入証跡は未取得。参照差・P210・Clarify #4は未解消、判定/PASS変更なし。詳細`patrol-328.md`。
+巡回328後着cutoffとして商業P343を追加照合。更新3文書もcutoff・parent/blobを確認したが、独立tracker・業務受入証跡は未取得。判定/PASS変更なし。詳細`patrol-328.md`。
+巡回328後着HQ P336も本文・parent/blobを照合。cutoff記載の確認で、業務受入の独立証跡は新規なし。判定/PASS変更なし。詳細`patrol-328.md`。
+巡回328後着cutoffに事業16–50 P347を追加。P346の公開tuple照合で、新規の業務受入証跡は確認できず。判定/PASS変更なし。詳細`patrol-328.md`。

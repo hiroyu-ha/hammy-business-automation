@@ -2255,3 +2255,7 @@ HQ P328、B1 P342、B16 P339、B51代替P384、商業P335、CORE P355の公開�
 巡回327の各開始cutoff文書にも既存7 jobの新しいrun履歴・配信receipt・設定監査・宛先側独立照合は見当たらない。7日安定日数は加算しない。CMD1020 `BLOCKED`、job/queue/runner不操作。詳細 `patrol-327.md`。
 巡回327追加cutoff：B16 P346本文にも独立したjob run/配信receipt/設定監査・宛先照合の新規一次証跡なし。7日安定日数は加算せず、CMD1020 `BLOCKED`、job/queue/runner不操作を維持。詳細`patrol-327.md`。
 巡回327後着CORE P361にも新規job履歴・配信receipt・設定監査・宛先独立照合の一次証跡なし。7日安定記録の加算なし。CMD1020 `BLOCKED`、job/queue/runner不操作。詳細`patrol-327.md`。
+巡回328開始cutoff文書に7 jobの新しい独立run履歴・配信receipt・設定監査・宛先照合なし。7日安定記録を加算せず、CMD1020 `BLOCKED`、job/queue/runner不操作を維持。詳細`patrol-328.md`。
+巡回328後着商業P343にも新しいjob履歴・配信receipt・設定監査・宛先独立照合の一次証跡なし。7日安定記録を加算せず。CMD1020 `BLOCKED`、job/queue/runner不操作。詳細`patrol-328.md`。
+巡回328後着HQ P336にもjob run/配信receipt/設定監査・宛先側独立照合の新規一次証跡なし。7日安定日数の加算なし。CMD1020 `BLOCKED`、job/queue/runner不操作。詳細`patrol-328.md`。
+巡回328後着事業16–50 P347も公開cutoff間の参照照合のみ。独立job履歴・receipt・audit・宛先照合は増えず、7日安定日数加算なし。CMD1020 `BLOCKED`、job/queue/runner不操作。詳細`patrol-328.md`。
