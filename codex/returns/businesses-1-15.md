@@ -11805,3 +11805,48 @@ P210 cutoff表不一致とClarify項目4は未解決のまま維持。B04/B06の
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job、queue、runner、モデル、設定は変更していない。
 
 **やりのこしたことは？（巡回363）** P210訂正原典、Clarify項目4/5/6の全証跡、B04/B06のowner/claimと取引原票、item08行別一次原典、各レーン参照差の訂正原典、Windows原票11群/CMD1020証跡、B51通常laneの独立業務原票、P291のCORE収載、P316の元画面・時刻差の確認が残る。
+
+## 巡回364 — P363先端照合と各レーン最新cutoff
+
+### 前回完了本文と開始先端
+
+巡回363完了本文の報告SHA `67780441c887bce1f32840d53f348b074bfe0ad3` は、着手時の `git ls-remote` による `codex/businesses-1-15-return` 先端と一致した。明示refspecでfetch後も同じSHA。P363はP362 `d1375cc7bd45355325d7d694de646e8d75fb8516` の子、Git時刻01:00:06 JST、`codex/returns/businesses-1-15.md` blob `7372a69b1ddf1e9d18de49bd77d5c48a097f9992`。開始identityとP363署名は `LPアトリエハマ <lpatorieham@gmail.com>` と確認した。
+
+### 着手時の各レーンcutoff
+
+各refは最初に `git ls-remote` で測定し、取得したcutoffのcommit本文・parent・変更path/blobを実読した。巡回番号はレーン間で独立。以下のSHA参照確認は公開返却同士の照合であり、業務原票・owner/claim・receipt/QAを独立に証明するものではない。
+
+| レーン / cutoff | commit / parent / Git時刻(JST) | 実読path — blob | P363完全tuple |
+|---|---|---|---|
+| HQ P351 | `146bd85f536da11a0b98afc63705425c309a22cd` / P350 `e59c99e7e8c1f38c35f1efe2af09a2b774a5cd50` / 00:57:51 | `codex/returns/hq.md` — `fcd201fa85314f948dd9a57e6d9cd6e5785e7784` | P363 SHAは確認できず。本文はP362等のcutoffを記録。 |
+| Build P344 | `d69ebb9adec486eedad4a23fedcd4a877bf664ce` / P343 `dcb7987f91874bfd48b6a4b0efb75b58cb01b9ef` / 00:56:23 | `codex/returns/build.md` — `a83f300a51c34902ca7f1bb9773ef4d2e8e6d1c3` | P363 SHAは確認できず。後着Build P344のP362参照は巡回363記録に別cutoffとして記載済み。 |
+| 自部門1–15 P363 | `67780441c887bce1f32840d53f348b074bfe0ad3` / P362 `d1375cc7bd45355325d7d694de646e8d75fb8516` / 01:00:06 | `codex/returns/businesses-1-15.md` — `7372a69b1ddf1e9d18de49bd77d5c48a097f9992` | 完了報告と着手時先端が一致。 |
+| 事業16–50 P362 | `2434ef2e910b7f24364bb37ce390b6f74558f4f9` / P361 `0eddbc3f4d699a5886a0de322a20e5ebdee7dc36` / 00:56:47 | `codex/returns/businesses-16-50.md` — `fd6ab4679eec54865ddcff893cd4ef5bff69a9e6` | P363 SHAは確認できず。このcutoff本文ではP362の参照を確認。 |
+| 事業51–100 P407相当 | `b96c2275d97137c52fc9249efe776949ceecf725` / P406 `e1802a2a4b83b653a8e55df303dea2c58ab8eaf5` / 00:55:31 | `codex/returns/businesses-51-100.md` — `70f5d338641d4e113ad94160fc4e4376bba98f78` | P363 SHAは確認できず。代替・検証pathであり通常laneの独立業務記録ではない。 |
+| Commercial P353 | `a05e3ddda994f165a85b4f18cfb29801b14eaad8` / P352 `f15a5ffc8f1fdee1fffa194895c02b213b577a94` / 01:01:46 | execution `codex/returns/commercial-execution.md` — `6abcdff5eca52942652e593467f14e1eec6a1e32`; handoff `codex/returns/commercial-owner-handoff.md` — `a4ae2cd24cc3caaa5e2fec9b84fc5e868ede2351`; division `divisions/commercial-execution.md` — `6e7325db52dbd9006e296dd39665ad58581c0e5d` | 3文書でP363完全tuple（SHA `67780441c887bce1f32840d53f348b074bfe0ad3`、parent `d1375cc7bd45355325d7d694de646e8d75fb8516`、path `codex/returns/businesses-1-15.md`、blob `7372a69b1ddf1e9d18de49bd77d5c48a097f9992`）を確認し、実物と一致。 |
+| CORE P374 | `22a6df5a8c031dd77a6848a186387482ae8d5855` / P373 `ad403c2ee584734f10edc4ddd4728d07d771c376` / 01:00:20 | `codex/returns/core.md` — `af0d2dc387f186db88cfb00deca5752b98b8edcc` | P363 SHAは確認できず。本文はP373の参照状況とB16 P362の未確認を区別。 |
+| Clarify固定ref | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / parent `ccc8589c4e5fc772719e2d57dea8f46864193343` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | 先端・path/blobに変化なし。 |
+
+開始時cutoffではHQ P351、Build P344、B16 P362、B51 P407がP363作成前のcommit時刻であり、P363の後続収載確認とは扱わない。Commercial P353はP363作成後で、3文書に完全tupleがあり一致した。CORE P374はP363作成後だが完全SHAを確認できなかった。Clarify固定refは変化なし。読了後に進んだB51 P408は別cutoffとして次項に記録する。
+
+### 読了後の後着：事業51–100 P408相当
+
+最終再測定でB51が開始cutoff P407から進んでいたため、P408相当 `d1a31450a56bfda866abb9e504a8fd80835d2b2c` を別cutoffとしてfetch・実読した。parentはP407 `b96c2275d97137c52fc9249efe776949ceecf725`、Git時刻01:08:09 JST、`codex/returns/businesses-51-100.md` blob `c922d88272a9a5ebf41db3ccfef60740c5baf09c`。本文にP363完全tuple（SHA `67780441c887bce1f32840d53f348b074bfe0ad3`、parent `d1375cc7bd45355325d7d694de646e8d75fb8516`、path `codex/returns/businesses-1-15.md`、blob `7372a69b1ddf1e9d18de49bd77d5c48a097f9992`）があり、実物と一致した。これはB51代替系列の公開検証文書上の後着参照で、通常名元laneの現行ref・業務原票・owner/claim・receipt/QAを確認した証拠ではない。
+
+### さらに後着したCommercial P354・CORE P375
+
+再測定でCommercialがP353からP354へ、COREがP374からP375へ進んでいたため、各々を別cutoffでfetchし本文・親・path/blobを実読した。Commercial P354 `163f4d28f041610452dae2566bb69c6fbcade30e` はP353 `a05e3ddda994f165a85b4f18cfb29801b14eaad8` の子、01:10:19 JST。変更path/blobはexecution `codex/returns/commercial-execution.md` — `e28390b7117d040b9b29e4861809a91fd2834256`、handoff `codex/returns/commercial-owner-handoff.md` — `1949d108086361a04ffeda135755f53d781295a7`、division `divisions/commercial-execution.md` — `51d32a8e2c423a0cd4342941d306e47bda3885fc`。3文書がP363完全tupleを再掲し、commit・parent・path/blobと一致した。
+
+CORE P375 `886f936914f1adf51dd10fb52389207895395bad` はP374 `22a6df5a8c031dd77a6848a186387482ae8d5855` の子、01:10:25 JST、`codex/returns/core.md` blob `2d8f7355d7fbd06ec6db3abe3b2ba67d5ad0ebd2`。本文のcutoff表でP363のSHA・parent・path/blob完全tupleを確認し、実物と一致した。どちらも公開文書上の検証参照であり、取引原票・receipt/QAの独立証明ではない。後着本文の実読後に `git ls-remote` を再確認し、追加前進はなかった。
+
+### さらに後着したHQ P352・事業16–50 P363相当
+
+再測定でHQがP351からP352へ、事業16–50がP362からP363相当へ前進していたため、それぞれ別cutoffとしてfetch・実読した。HQ P352 `3cb13d513a517c2106a5f6f211f93c62256c8ebe` はP351 `146bd85f536da11a0b98afc63705425c309a22cd` の子、01:11:49 JST、`codex/returns/hq.md` blob `580c09f5ae28ba9528413f0c3aa7f9cb92c40f94`。事業16–50 P363相当 `6574d047e6815a3402ea4adf676ad8e424e09d71` はP362 `2434ef2e910b7f24364bb37ce390b6f74558f4f9` の子、01:10:58 JST、`codex/returns/businesses-16-50.md` blob `bc63daa9cf1d5c345bd28d4fa09cad9dc1e91f55`。両本文のP363完全tuple（SHA `67780441c887bce1f32840d53f348b074bfe0ad3`、parent `d1375cc7bd45355325d7d694de646e8d75fb8516`、path `codex/returns/businesses-1-15.md`、blob `7372a69b1ddf1e9d18de49bd77d5c48a097f9992`）は実物と一致した。これも公開文書上の参照確認であり独立業務原票ではない。
+
+### 未解決・未取得と作業境界
+
+P210 cutoff表不一致とClarify項目4は未解決のまま維持。B04/B06のowner・claimと取引から受領/QAまでの原票、item08 B01–B15の行別一次原典・locator・確認日・receipt・custodian、Clarify項目4の訂正commit/private ref inventoryと項目5/6の全履歴・receipt・ACK・保存先検索証跡、P210/P283/P305等の訂正原典、Windows原票11群・CMD1020証跡（BLOCKED維持）、B51通常laneの独立業務記録、P291のCORE後着収載、P316元画面・時刻差は未取得または未確認。所在・持ち主は権威資料で確認できないものを推測で記載していない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル・設定・job・queue・runnerは変更していない。
+
+**やりのこしたことは？（巡回364）** P210訂正原典、Clarify項目4/5/6の証跡、B04/B06原票、item08行別原典、P210/P283/P305等の訂正根拠、Windows原票11群/CMD1020、B51通常lane、P291のCORE収載、P316元画面・時刻差の確認が残る。P363の後続完全tupleはHQ P352、事業16–50 P363相当、Commercial P353/P354、代替B51 P408、CORE P375で確認した。Buildの今回確認cutoff P344はP363より前のため、後続Build cutoffでの確認を継続する。
