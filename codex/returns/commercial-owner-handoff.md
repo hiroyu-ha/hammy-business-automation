@@ -4049,3 +4049,20 @@ P320（`4fe8608d94cf13ce899ad9d3d98a868dc884e191`）のexecution/handoff/divisio
 これらは公開Git文書の収載状態のみ。正規tracker/custodian/ACL、assignment/claim、公式date field/latest audit、業務受領・QAの原票は未取得。**公式最新照合日は未取得のまま。**P210 cutoff表不一致とClarify項目4は未解決。照会文・対外送信はしていない。STOP・HOLD50維持、判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回323）** 正規tracker/custodian/ACL・assignment/claim・公式date field/latest audit原票の取得と本部照合、P210/Clarify #4の権威原典と訂正記録、B51通常lane業務原票・owner/claim・receipt/QA、Windows原票11群/CMD1020、既存job証跡の取得。公式最新照合日は未取得。
+
+## 巡回324 — latest cutoffと取得責任（照会送信なし）
+
+巡回323報告SHA `6e3f058e0f0cd2f2413833355c834dff31683598` は開始時の自部門ls-remote先端と一致。P323 parentはP322 `ff6acebe1e5a3a0c3e1953e5c7ea4f2b36420d86`。P323文書blobはexecution `7c0191373b988227b81a87a0ac97abdec62369b3`、handoff `046811c4ca99bfbb64766489c12b041c868add93`、division `5bccbe93ab5e27a49c64ca0c71ce6debf445dac0`。
+
+| 最新cutoff | path — blob | P322 / P323 |
+|---|---|---|
+| HQ P311 `ef266154f8c5e3412c020ff664ba5fc624c79fad` | `codex/returns/hq.md` — `e8a8474afb339d470fdd72df647b50f7fd10326e` | P322完全tupleあり。P323前のcutoff。 |
+| Build P305 `dacccecedd73fbd6e145eb79b2e7a3d16ed2749a` | `codex/returns/build-out/patrol-305.md` — `9c2fe2b77081d9e82c856a4e94838c06c1d7c645` | P322完全tupleあり。P323前のcutoff。 |
+| B1 P329 `ae21f17b849585a6c3de10e3fb535d6eec50b7ab` | `codex/returns/businesses-1-15.md` — `ab3cda84beea9f10d7319c12c56ee080c476dcd6` | P323完全tupleあり。 |
+| B16 P325 `3a7528ed1e92d03b18fdac1fba2e830515d63ecf` | `codex/returns/businesses-16-50.md` — `8857826ab76602643b0ece7088648a940ac3e4f8` | P323はpartial（execution/handoffのblob記載、division blob未確認）。 |
+| B51代替P364 `fa2cdddf33863795cfb33884ebbf1f59e5783fa9` | `codex/returns/businesses-51-100-alt.md` — `eca3b5f0f21d0726490b7eb5082728ec3e60160a` | P322/P323完全tupleなし。通常laneの証拠でもない。 |
+| CORE P337 `cb04d606e815cca3271e9b870eefcbc0af37a1f9` | `codex/returns/core.md` — `1e8d89768da0ea71d9936aa0c897af00d3114fb6` | P323 SHA一覧のみ。完全tupleなし。 |
+
+上記は公開文書収載の確認に限る。tracker正本・custodian/ACL、担当assignment/claim、公式照合日field/latest audit原票、業務受領・QA原票は未取得。**公式最新照合日は未取得のまま。**P210とClarify項目4は未解決。照会文は送信していない。STOP・HOLD50維持、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回324）** 表の未確認/partial収載を後続cutoffで確認。tracker等の原票取得と本部照合。P210/Clarify #4の権威原典・訂正記録。B51通常lane・Windows/CMD1020・既存job証跡の取得。公式最新照合日は未取得。
