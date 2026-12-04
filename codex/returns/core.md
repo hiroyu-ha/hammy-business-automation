@@ -11975,6 +11975,18 @@ P210 cutoff表不一致とClarify項目4は未解決。P210/P214/P283等の訂�
 
 **やりのこしたことは？（巡回401）** Windows原票11群とprivate manifest/receiptの受領確認・群別照合、CMD1020の根拠証跡取得（BLOCKED維持）、P210 cutoff訂正原典、Clarify項目4の訂正commit/private refs、P214/P283等の訂正原典、owner/claim権威記録、既存7 jobのread-only証跡と7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383で後着とされたHQ/B51本文の取得・照合が残る。
 
+## 巡回402 — 巡回401完了本文のGit照合と受入台帳の自己点検
+
+巡回401完了本文を実読した。報告SHA `3b29fbd899bdca8d2f7d20d983b6d0e614666425` は作業開始時の `git ls-remote` による `refs/heads/codex/core-return` と一致し、fetch後の `FETCH_HEAD` および作業HEADとも一致した。P401の親はP400 `cf16c8704d6d0aea74da9a426239587b94125cf6`、変更pathは `codex/returns/core.md`、P401 treeでのblobは `9171523c7b262a33b62f96585897c88dc082b5d3`。commit author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。完了本文、報告SHA、親、path/blobの実体照合は一致した。作業identityを同名・同emailに設定し、追記前に `git log` で開始HEADのauthor/committerを確認した。
+
+受入台帳の自己点検では、`codex/returns/core-windows-send-set/06-HQ未取得原票_担当取得経路一覧.md`（blob `40e2f21bb043f6a9c197d78e1ef4ac399cfe1cef`）と `codex/returns/core-windows-operator-bundle/README.md`（blob `9e79ba58e7bad2b18185aa76f9d6cacb20dd0de9`）を確認した。前者は11群ごとの必要資料・責任役割・取得経路案を示し、後者はこの作業領域で原票未到着とする説明である。これらの様式・手順書は実原票、private manifest/receipt、独立した受領確認ではない。したがって受領数と群別内訳は未確認、群別照合は未了のまま。担当役割は資料記載の役割としてのみ記録でき、実名、現行claim、system locator・絶対path、private transfer先は未確認で推定していない。各群の原本、hash/size、取得UTC、run/cycle、execution ID、snapshot/mappingの照合も未了。
+
+CMD1020は `BLOCKED` 維持。根拠原本または適合attestation、issuer ACK、拒否execution原票、receiver側確認はいずれも未取得。P210 cutoff表不一致とClarify項目4は未解決。P210/P214/P283等の訂正原典、owner/claim権威記録、既存7 jobのread-only履歴・receipt・監査・宛先照合・7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383で後着とされたHQ/B51本文の取得・照合も未完了。
+
+既存未送信キューには触れていない。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。job、queue、runner、モデル、設定の操作・変更なし。
+
+**やりのこしたことは？（巡回402）** Windows原票11群の実受領数・群別内訳の確認、各群原本/private manifest/receiptとhash・size・UTC・run/cycle・execution ID・snapshot/mappingの照合、CMD1020根拠証跡取得（BLOCKED維持）、P210 cutoff訂正原典、Clarify項目4訂正commit/private refs、P214/P283等の訂正原典、owner/claim権威記録、既存7 jobのread-only証跡・7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383後着HQ/B51本文の取得・照合が残る。
+
 ## 巡回402 — 巡回401完了本文のGit照合
 
 巡回401完了本文を実読した。報告SHA `3b29fbd899bdca8d2f7d20d983b6d0e614666425` は作業開始時の `git ls-remote` による `refs/heads/codex/core-return` と一致し、fetch後の `FETCH_HEAD` および作業HEADとも一致した。P401の親はP400 `cf16c8704d6d0aea74da9a426239587b94125cf6`、変更pathは `codex/returns/core.md`、P401 treeでのblobは `9171523c7b262a33b62f96585897c88dc082b5d3`。commit author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。報告SHA・本文・親・path/blobのGit実体照合は一致した。作業identityを同名・同emailに設定し、追記前に `git log` で開始HEADのauthor/committerを確認した。
