@@ -203,3 +203,9 @@ HQ P313、B1 P330、B16 P326、B51代替P365相当、商業P324、CORE P338をcu
 再測定後着のHQ P314/B1 P331/B51代替P366/商業P325/CORE P339を別cutoffで照合したが、一次証跡による解消なし。P210/Clarify #4未解決、通常B51未確認。20項目判定変更・PASS格上げなし。詳細 `../codex/returns/build-out/patrol-308.md`。
 
 さらに後着B16 P327を読了。一次証跡による判定解消なし、20項目の判定変更・PASS格上げなし。STOP/HOLD50維持。詳細 `../codex/returns/build-out/patrol-308.md`。
+
+## 巡回309
+
+公開Gitのcutoffを確認：HQ P315、B1 P331/P332、B16 P327、B51代替P367/P368、商業P325、CORE P339/P340。B1 P332が示すP330 SHA不一致と既知のP210/Clarify #4差は未解決のまま記録。業務原票・owner/claim・受領/QAなどの独立証拠は未取得。20項目の判定変更・PASS格上げなし。STOP/HOLD50維持、CMD1020 `BLOCKED`。詳細 `../codex/returns/build-out/patrol-309.md`。
+
+後着cutoff B16 P328 `f014705129770b6cd552f492fc8359035dea1779` と商業P326 `465f5c2b431c0ba969aadda62b5bdfb0ffbd4db3` を追加照合。Git上のcutoff/参照記録であり、業務一次証跡ではない。20項目判定変更・PASS格上げなし、STOP/HOLD50維持、CMD1020 `BLOCKED`。詳細 `../codex/returns/build-out/patrol-309.md`。

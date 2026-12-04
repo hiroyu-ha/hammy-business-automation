@@ -2140,3 +2140,9 @@ HQ・部門Git文書と後着cutoffを確認したが、既存7 jobの全履歴�
 再測定後着のHQ P314/B1 P331/B51代替P366/商業P325/CORE P339にも、既存jobのrun・receipt・audit・宛先照合・7日安定を示す独立運用原票は確認できず。日数加算・job操作なし。CMD1020 `BLOCKED`。詳細 `patrol-308.md`。
 
 さらに後着B16 P327にもjob run/receipt/audit・7日安定を証明する独立証跡なし。安定日数加算なし、job操作なし。詳細 `patrol-308.md`。
+
+## 巡回309
+
+HQ・各部門の公開Git文書cutoffを実読したが、既存7 jobの全履歴・配信receipt・設定監査・宛先側独立重複照合の新しい一次運用証跡は確認できず、7日連続安定記録も未取得。日数加算・job操作なし。Windows原票11群とCMD1020 issuer/execution/receiver証跡は未取得、CMD1020 `BLOCKED`維持。詳細 `patrol-309.md`。
+
+巡回309の後着B16 P328・商業P326にも、既存7 jobの全履歴・receipt・設定監査・宛先側独立重複照合・7日安定記録を示す独立運用原票なし。安定日数加算・job操作なし。詳細 `patrol-309.md`。

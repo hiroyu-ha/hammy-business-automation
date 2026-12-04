@@ -5869,3 +5869,9 @@ P210・Clarify #4未解決。STOP/HOLD50維持、20項目のstatus据置き・PA
 後着cutoffも別記：HQ P314 `ad9160f7d83b49b8e37e8427fd9bf8e86bb964f4`、B1 P331 `38c7f7dbcbaa6635df4e10351107dced3213f209`、B51代替P366相当 `f5336535c5f2b6c1797cb0f1ff96b061d879c160`、商業P325 `0bdc9a80997041bb72f19cfa6916dcb67ab002dd`、CORE P339 `7ad9f00460662d058a208248d6943b00df12f317`を別cutoffで実読。B16 P326は再測定時も不変。業務証跡と未解決事項に変化なし。詳細 `patrol-308.md`。
 
 さらに後着B16 P327 `67cc1963b0f10ee87770e72437529fe99000308d` / parent P326 `274eae49b17ce7fd8ec840ff20a508610a83fab9` / blob `a842b2fedab7c483bfef6bf5f17d3ca4fe93fe7f` を別cutoffで実読。未解決事項・業務証跡の境界は維持。詳細 `patrol-308.md`。
+
+## 巡回309集約（2026-12-04）
+
+巡回308報告SHA `22edbe3d6ca61052e969b1a1b22834aa8ea3d2f9` は開始時のbuild-out実測先端と一致。実測時点でHQ P315、B1 P331、B16 P327、B51代替P367、商業P325、CORE P339。fetch後の別cutoffとしてB1 P332、B51代替P368、CORE P340も実読した。指示上のHQ P314/B51 P366より実測先端が進んでいたため番号を区別。B1 P332では指示中P330 SHAの不一致（実在SHA `7a0574208ce265fd0f18ee4a62946c332ec147cf`）を確認、誤記の出所は未取得。B51通常laneは未確認。P210 cutoff・Clarify #4・既知参照差は未解決、業務原票等は未取得。STOP/HOLD50維持、判定/PASS据置き。詳細 `patrol-309.md`。
+
+さらに後着B16 P328 `f014705129770b6cd552f492fc8359035dea1779` / parent P327 `67cc1963b0f10ee87770e72437529fe99000308d` / blob `e418f8c0444ca2511ec738fc3fbea0443a59f0c3` と商業P326 `465f5c2b431c0ba969aadda62b5bdfb0ffbd4db3` / parent P325 `0bdc9a80997041bb72f19cfa6916dcb67ab002dd` を別cutoffで実読。商業3文書blobは `4d6974708ed2651dada0df75b3424bc04f4fa9d8` / `93d0e6fbe5dbd24225635fc14a23b23f5c9dc95e` / `440b21f15aeebea8f9195ff89b18c5a4ac885641`。P327 tuple等の公開文書参照を確認したが、業務原票・receipt/QA・tracker原票の独立確認ではない。未解決事項と判定境界は維持。詳細 `patrol-309.md`。
