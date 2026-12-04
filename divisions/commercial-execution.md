@@ -3493,3 +3493,16 @@ B16 P335 `6dec877f13c98642f1d705c40a870e0ca51e957d` / parent P334 `3eb19d1ffe106
 **公式最新照合日は未取得のまま。** 正規tracker/custodian/ACL・assignment/claim・公式日付field/latest audit原票の取得と本部照合、P210 cutoff不一致・Clarify項目4の訂正根拠、B51通常laneの業務原票・担当・receipt/QA、Windows原票11群/CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡は未取得または未解決。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回334）** tracker等の一次原票と本部照合（公式最新照合日は未取得）、P210/Clarify #4の権威原典・訂正根拠、B51通常laneの業務証跡、Windows原票11群/CMD1020、既存jobの運用証跡の取得・照合。
+
+
+## 巡回335 — HQ P327とBuild P321のcutoff照合
+
+巡回334完了本文を実読した。報告SHA `65362d4b71615d4dc8e3c667be4254ff0f5d6c07` は開始時の自部門ls-remote先端と一致した。本文ではHQ P326・Build P319を開始cutoffとして区別し、後着Build P320でP333完全tupleを確認している。
+
+HQ P327 `c4131c336f7477092679ed9a2b1c52907737b173` / parent P326 `e615f592ccab06fbe5f2addc98e24c5fe26f2ad8` / codex/returns/hq.md blob `4e3a7e278a62a4a8a09af6fe8930ed6a4f33cd32` を実読した。HQ P327 cutoffには商業P333 `b905754f371ac96c66156c2c24b505e4941215a5` / parent P332 `1c4bbafe71ec472cd627e89bee505f4c165f6a59` とexecution `08b3fdc5d26ccdb6b7b33f4fe04a7be08d0749f3`、owner-handoff `93569e5fc9f6fe4004fb2b99320c0c3983e65366`、division `ee044f79ef401b59c1ad21edd53bf5995fb22ed9` の完全tupleがある。
+
+Build P321は開始時ls-remoteで未着。Build P320 `7d143d3180ce45094050a651c30b24703f7c13ec` / parent P319 `4d0fd14babddf150d55912ddcfed3b0b97627562` / codex/returns/build-out/patrol-320.md blob `af9161ac29bb38e235d229f664a9d1de76948f50` を実読し、P333完全tupleを確認した。追測でもHQ P327・Build P320から前進なし。P320をP321の代替とせず、P321は未着・未読として区別する。公開tupleは業務原票・受領・QAの証拠ではない。
+
+**公式最新照合日は未取得のまま。** 正規tracker/custodian/ACL・assignment/claim・date field/latest audit原票と本部照合、P210 cutoff表不一致・Clarify項目4、B51通常lane業務証跡、Windows原票11群/CMD1020、既存job証跡は未取得または未解決。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回335）** Build P321到着後の本文・path/blob確認、tracker等の一次原票と本部照合（公式最新照合日は未取得）、P210/Clarify #4の権威原典、B51通常lane、Windows原票11群/CMD1020、既存job運用証跡の取得・照合。
