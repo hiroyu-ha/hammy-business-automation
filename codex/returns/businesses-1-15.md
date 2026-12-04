@@ -9741,3 +9741,63 @@ P305正SHAは`21331ab8146f316188b5ac40fd3a3f567f63fc2b`で、P306のparentとし
 ### Drive原典検索の範囲補足
 
 限定検索で現行のHQマスターv42本文も取得した（Drive metadataの更新時刻は2026-12-04 03:42 UTC）。該当する最新状態記載は、B04/B06の購入者原票・現owner/claim・正規媒体接続について新証拠がないという報告で、個別の注文・提供・受領・QA原票ではなかった。B04/B06の取引記録、item08一次原典、P210訂正原典、Clarify訂正commit/private ref一覧、Windows/CMD1020一次証跡を特定する個別原本は限定検索で得られなかった。検索結果に現れたmaster/index・過去報告は一次取引原票として扱っていない。検索は語句・結果範囲を限定したもので、Driveやprivate領域全体の不存在確認ではない。
+
+## 巡回309 — P308照合、後着cutoffと未取得原典の継続
+
+### 開始時照合と前回返却
+
+開始時の`git ls-remote origin refs/heads/codex/businesses-1-15-return`は`0f33ebc7a7268ed80bb419f671a3bb5ea73adcce`で、巡回308の報告SHAと一致した。fetch後、現在のHEADも同SHA、parentは`e06e78416360a4ad91e554a5d4f32ca5975e1337`、authorは`LPアトリエハマ <lpatorieham@gmail.com>`、subjectは`Record patrol 308 cutoff and evidence gaps`、`codex/returns/businesses-1-15.md`のblobは`5e84e3d94dff87022e72f3211b91f6d2ba60e618`と確認。巡回308末尾の未取得一覧とP308記録を実読した。Git identityは同名・同メールに設定済み。
+
+### 開始時cutoffと本文参照
+
+2026-12-04 13:08 JST頃の開始時`ls-remote`値からfetchした各refを、commit・parent・主要path/blobで確認した。表は開始時cutoffを示し、後着cutoffは別記する。
+
+| ref / cutoff | commit / parent | 実読path — blob | P308・P291の確認範囲 |
+|---|---|---|---|
+| 自部門 P308 | `0f33ebc7a7268ed80bb419f671a3bb5ea73adcce` / P307 `e06e78416360a4ad91e554a5d4f32ca5975e1337` | `codex/returns/businesses-1-15.md` — `5e84e3d94dff87022e72f3211b91f6d2ba60e618` | 開始時先端との一致、親子、返却blobを照合。 |
+| HQ P295 | `b7d17ba1496f7db7a2e98f595de3e849fe011c0c` / P294 `40bfea41ed95de4749b6e1781ace5ca080c9b53a` | `codex/returns/hq.md` — `fa298a471ffc586b7ed4abb122a75d84f402f8ba` | P308の完全SHA・parent・path/blob tupleがある。P291への言及は履歴表等で見つかるが、CORE収載の証拠ではない。 |
+| Build P288 | `7460c4c32c723ec8b40f943b029e867404726c07` / P287 `ff89d06740d220fe780c7b9651cecf250f41decb` | `codex/returns/build-out/patrol-288.md` — `60126f96fde172b02b7ac9626b312c02e1283987` | P308の完全SHA・parent・path/blobを後着行で確認。本文は完了状態を別途確認できていない扱い。P291完全SHAは見つからない。 |
+| 事業16–50 P307 | `c8eb7b53b8a6a533e3975812c1cead94270d044c` / P306 `aaf5df9f75f03070fb55d62ad2fc329d19e2abe6` | `codex/returns/businesses-16-50.md` — `67518890650fbb26582c057a32af52f7518269d6` | P308の完全tupleを確認。P291は履歴参照とP292未収載の注記がある。業務原票受入とは別。 |
+| 事業51–100 代替 P344 | `e2330e7b2b6b1f625f6ae7975f321d9faad21d1c` / P343 `bfc620b741c5867a0c7fdc2f3ab673291b4aeaf7` | `codex/returns/businesses-51-100-alt.md` — `d602635bfb6a4212c8705061ac03ce52cc741831` | 追記はP308の完全SHAに言及する。代替レーンであり通常laneの証拠ではない。 |
+| 商業 P308 | `01d1cb14c3ff34304a20eda1fac30f8779e3c8d6` / P307 `b4ea746b0a10e929f53e096279a99f568f79a61e` | `codex/returns/commercial-execution.md` — `94a09afa6b26ad6cc74752235793b505d6fe3515` | 対象返却P308の完全SHAは見つからない。P291/P292を履歴・cutoffとして参照するが、取引原票やCORE収載の証明ではない。 |
+| CORE P316 | `2e9feb3c764d5560b57af2d068f7125edf9a94f0` / P315 `ea41da44cf4d241399d19c2e74cacceb65ee93ea` | `codex/returns/core.md` — `9a90e19ca2d32c1b1867a86f487c63eeba2c3d7a` | 本文の完全SHA検索でP308=0件、P291=0件。P291のCORE後着収載は未確認のまま。 |
+| Clarify | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`（不変） | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | 今回もref・blobに前進なし。項目4の訂正commit/private全ref inventory、項目5/6の原証跡は未取得。 |
+
+この照合で、P308のGit文書参照はHQ P295、Build P288、事業16–50 P307、B51代替P344で確認した。一方、Commercial P308とCORE P316にはP308の完全SHA参照がない。B51 P344は明示的に代替laneである。CORE P316にP291の完全SHA参照がなく、HQ/B16/商業文書にあるP291の履歴記載をもってCORE収載と扱わない。以上は公開Git本文・tree上の文書参照であって、業務完了、顧客受領、QA、売上、または各タスクの画面上完了の独立証拠ではない。
+
+### 読み取り専用原典確認の範囲
+
+接続Driveの限定メタデータ検索を行った。B04/B06のowner・claim・現注文・受領を一連で特定する一次証拠は得られず、検索に出たものはmaster/handoff等の記録であり、個別取引原票の代替としない。HQ master v42（`20261128_1645_HQ_MASTER_DELTA_v42_E承認入力結合と取引受入`、更新時刻表示2026-12-04 03:42 UTC）を再読したが、現在の購入・売上や現行owner/claim・購入から受領/QAまでを証明する新しい一式は示していない。そこにリンクされるB04資料を含め、返却には購入者情報・金額・個人情報を転載しない。B06に関する検索はhandoff/過去報告を返すにとどまり、現行取引の一次原票ではなかった。item08の行別原典検索とP210/P283訂正原典検索は一致結果なし。Windows/CMD1020検索はindex/master類に限られ、Windows原票11群のmanifest/receiptやCMD1020 issuer ACK・execution・receiver原票の所在確定に至らない。Clarify private refsは公開refだけでは棚卸しできない。これらは今回実施した限定検索の範囲であり、Drive/private領域全体に対象が存在しないという結論ではない。
+
+### 継続未取得・未解消
+
+- B04/B06の実名owner/現claim、現行注文・支払/取消・提供・受領・QA/受入をつなぐ正規原票。今回のDrive検索・HQ v42確認でも一式を照合できず、取引状態は未確認。
+- item08 B01–B15の各行について一次原典、正規locator、確認日、receipt、custodian。
+- Clarify項目4の矛盾を直すcommitとprivate ref全件inventory、項目5の既存7 job全履歴・delivery receipt・宛先側独立照合、項目6の全ACKと全保存先の検索完了証跡。
+- P210/P283等の参照差を直す作成元訂正commitまたは権威ある時刻付き原典。P305の誤記SHAを訂正する作成元原典も未取得。
+- Windows原票11群/private manifest/receiptとCMD1020 issuer ACK・execution・receiver証跡。取得までCMD1020は`BLOCKED`。
+- B51通常laneの現行ref・本文・業務原票・owner/claim・QA。代替P344で補完しない。通常返却path `codex/returns/businesses-51-100.md` のtip blobは`88e54edfef2845a68937cdfed037e07e70a2d5c9`で、末尾見出しはP177。
+- P291のCORE後着収載。CORE P316の該当SHA検索は0件。
+- 今回の自部門P309が、次回以降のHQ検証・Build集約cutoffに完全tupleで載るかの確認。
+
+STOP・HOLD50を維持。対外送信・応募・投稿・納品、job/queue/runner・モデル・設定変更、判定変更・PASS格上げは行っていない。未取得・未着を推測で補っていない。
+
+### やりのこしたことは？（巡回309）
+
+上記B04/B06原票、item08行別原典、Clarify項目4/5/6証跡、P210/P283/P305訂正原典、Windows原票/CMD1020（`BLOCKED`維持）、B51通常lane、P291のCORE後着収載、およびP309の後続HQ/Build収載確認が残る。
+
+### 作業中に到着した後着cutoff（開始cutoffとは別記）
+
+返却追記中の再`git ls-remote`でBuild・事業16–50・COREがそれぞれ前進していたため、3 refだけを改めてfetchし、対象本文とblobを別cutoffとして読んだ。開始時cutoff表は変更しない。
+
+| lane / 後着cutoff | commit / parent | 実読path — blob | P308 / P291 |
+|---|---|---|---|
+| Build P289 | `efc693d11bd7ec8d73583c3c5e22516c56bd72f3` / P288 `7460c4c32c723ec8b40f943b029e867404726c07` | `codex/returns/build-out/patrol-289.md` — `a4cebd4e2310ff8b2549373e3c9789ba8610e652` | Build本文はB1 P308の完了をcutoff表で明記し、commit・parent・path/blob tupleも記載。P291の完全SHAは本文になし。これはGit集約文書上の収載確認。 |
+| 事業16–50 P308 | `b26c24f5d8b13e7ebf39ca82e050d399d6a27956` / P307 `c8eb7b53b8a6a533e3975812c1cead94270d044c` | `codex/returns/businesses-16-50.md` — `f632424ad58c92973b10e9df2218d300be1c7fca` | B1 P308の完全tupleを2箇所で確認。P291は履歴・cutoff注記で参照されるが、CORE収載確認ではない。 |
+| CORE P317 | `e5af6db58cc869c239b48f55d1ecf6e533392240` / P316 `2e9feb3c764d5560b57af2d068f7125edf9a94f0` | `codex/returns/core.md` — `3ef383c45a247cf15298283a1c39c9f7a2070e99` | CORE P317にB1 P308の完全SHA・parent・path/blob行を確認。これによりP308は後着CORE P317文書cutoffに収載。P291の完全SHAはP317にも0件であり、P291のCORE収載は依然未確認。 |
+
+Build P289・CORE P317のGit本文は当該refの存在と文書参照を示す。画面上の完了時刻や各レーンの業務原票・独立QAを別途取得したものではない。特にCORE P317の本文はP308の文書収載確認には使えるが、P291やB04/B06の業務証跡には使えない。
+
+### さらに作業中に到着 — HQ P296（別cutoff）
+
+最後の再`git ls-remote`でHQがP295から`8c8f21a6cfa3bd25a8bea2f8b54cc076ba1b21b6`へ進んでいたためfetchし、`codex/returns/hq.md`を追加分まで実読した。parentはP295 `b7d17ba1496f7db7a2e98f595de3e849fe011c0c`、blobは`e4c6e01adff7c728e7521657e1252f3998c1fe1b`。P296はP308のcommit・parent・path/blobを記載している。P291は履歴表に複数回現れるが、CORE P317ではP291完全SHAの記載がなく、CORE後着収載は依然未確認。P296もP291のCORE収載や業務原票の証明としては扱わない。これも開始cutoffとは別の後着文書確認で、P309自身の後続収載ではない。
