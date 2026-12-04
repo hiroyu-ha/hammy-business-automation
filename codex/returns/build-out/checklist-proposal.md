@@ -1772,3 +1772,5 @@ Build P326報告SHAと開始時先端は一致。HQ P334、B1 P349、B16 P345、
 巡回347：先端再測定で前回既読cutoffからの新規本文到着なし。B51代替のP410相当SHAのみ観測し次回対象として未読扱い。独立原票未取得、P210/Clarify #4未解決、判定/PASS据置き。詳細`../build.md`。
 
 巡回347追加後着HQ P354を照合。B1 P365、商業P356、B51 P410相当は指示どおり次回cutoff・本文未読扱い。B16 P365相当とCORE P377相当は未着。判定/PASS据置き。
+
+巡回348確認：B1/B16/B51代替/商業/COREの指定cutoffを本文・親・path/blobで確認。B51通常lane、owner/claimと業務原票、Windows原票11群/CMD1020証跡、job receipt/監査/独立照合、tracker正本は未取得。P210とClarify #4は未解決、CMD1020 BLOCKED、STOP/HOLD50維持。

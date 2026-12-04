@@ -6044,3 +6044,5 @@ push前再測定で後着したB51代替P374 `e5158499c5c0f874d315e24b5a4f4f2a77
 巡回347：Build P346開始SHA一致。既読のHQ P353、B1/B16 P364、商業P355、CORE P376に新規前進なし。B51代替の新SHA `e6166eb36cd27891120e32c3c273e4a5d0e2d870` はP410相当・次回扱いで未読と区別。P210/Clarify #4未解決。詳細`../build.md`。
 
 巡回347後着HQ P354を別cutoffで本文/parent/blob照合。B1 P365・商業P356・B51 P410相当は次回指定によりSHAのみ記録し本文未読。B16 P365相当・CORE P377相当は未着。詳細`../build.md`。
+
+巡回348 cutoff照合：B1 P365、B16 P365相当、B51代替P410相当、商業P356、CORE P377の公開本文を実読し、commit/parent/path/blobを記録。P210・Clarify #4と参照差の訂正原典は未解決。業務原票・receipt/QAの独立確認とは区別し、判定/PASSは変更せずSTOP/HOLD50維持。HQ P354および次巡回指定cutoffは今回の新規集約対象外。
