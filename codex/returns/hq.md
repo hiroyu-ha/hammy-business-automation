@@ -11982,3 +11982,38 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job・queue・runner・モデル・設定の変更なし。
 
 **やりのこしたことは？（巡回357）** P210訂正原典、Clarify #4訂正commit/private ref一覧、P266/P267権威記録、参照差の訂正証跡、部門別owner/claim・原票・receipt/QA、B51通常lane、商業tracker一次資料、Windows原票11群/CMD1020、既存7 jobの監査・receipt・独立照合・7日安定記録の取得と照合が残る。
+
+## 巡回358 — 巡回357完了本文と参照実体の照合
+
+### 前回報告SHAと開始時先端
+
+巡回357完了本文を実読し、報告SHA `f9e5e98d149135ce3e0a94aec45ca21e630eed96` は開始時 `git ls-remote` の `refs/heads/codex/hq-return` と一致した。対象commitはparent `c1e7dde2e1c452f50326aff34b63599e1d1a254b`、Git時刻 `2026-12-05T02:04:29+09:00`、subject `Record HQ patrol 357 verification`。`codex/returns/hq.md` のblobは `6eb2acd98658409e883f86d5144ee6a90559b79a`。開始HEADのauthor/committerは設定identity `LPアトリエハマ <lpatorieham@gmail.com>` と一致した。
+
+### 357本文に記載された参照値
+
+357完了本文の巡回356完了commit `c1e7dde2e1c452f50326aff34b63599e1d1a254b` はparent `5f4a8a1cc388aab2ff069d66c7b2534bf209d3a5`、`codex/returns/hq.md` blob `0f6de8a889d5bdf7ec5371901bc9e13347ee4eee` と一致した。356本文で参照していた巡回355 commit `5f4a8a1cc388aab2ff069d66c7b2534bf209d3a5` と巡回354 commit `ad07bb99d2164ed4ddf21300f8eee0b5c087a8f2` も、parentとそれぞれの `codex/returns/hq.md` blob（`369ed3b85d4012ea27f22354f6e4a3ea6b90c33a`、`13e11304306e65d0f9b2e620728dd84919c401a6`）が本文どおりだった。
+
+356本文の参照commitについてもGit実体を照合した。Build P346 `a7c8d414511f648c75f04aa9198a2b5275a32109`、事業1–15 P364 `77c39df19c5bd9b84c0d42dccd5a8744b5652ea4`、事業16–50 P364 `2fdf004f9f1a2aa720270716d0d49891bbb281e1`、B51代替P409相当 `d138d1a899345cdb71acc7bc4e99bccfd228567d`、商業P355 `abee356e5bd014f65094ea223cf745a2a322e447`、CORE P376 `46fd5c93913ea6e79bdaec8243a88682cd1dca25`、Clarify固定ref `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` の各parent・本文path/blobは記録値と一致した。B51代替P410 `e6166eb36cd27891120e32c3c273e4a5d0e2d870` はparent P409 `d138d1a899345cdb71acc7bc4e99bccfd228567d`、`codex/returns/businesses-51-100.md` blob `a33c1db39c18eb2affed2fe0103a0aabfb86aca8`。これは代替系列であり通常laneの独立証跡ではない。
+
+### 他レーン先端 — SHAのみ
+
+開始時の `git ls-remote` で下記の先端SHAを測定した。指示に従い、これら最新先端の本文・parent・path/blobは読まず、検証していない。ここではSHAの記録に限る。
+
+| レーン | 開始時SHA | 本文状態 |
+|---|---|---|
+| 構築 | `a525ec19ba3fb0744af3a4dfef2dee6ee86b8812` | 未読・未検証 |
+| 事業1–15 | `00e078f9fc57bd14d539e1a79d69f76c64890f58` | 未読・未検証 |
+| 事業16–50 | `f923c830638cfe662005fa2c612fcce229238042` | 未読・未検証 |
+| 事業51–100代替 | `2fc549fd28ce457afdd6cfad6a4f1f3eaab3d2c1` | 未読・未検証 |
+| 商業 | `5758ca19d5bb75e13750c9c9ed0c5321bcb568ad` | 未読・未検証 |
+| CORE | `e81dfe52a6b9bd9a873d7fa38158392e4ac998c3` | 未読・未検証 |
+
+これらは巡回358開始時のref snapshotであり、巡回357の本文検証に遡及して収載したものではない。内容検証済みとは扱わない。
+
+### 未解決事項
+
+P210 cutoff表不一致とClarify項目4は未解決のまま。P210訂正原典、Clarify #4の訂正commit/private ref全件一覧、P266/P267権威時点記録、参照差の訂正原典、部門別owner/claim・業務原票・receipt/QA、B51通常lane、商業tracker一次資料、Windows原票11群/CMD1020、既存7 jobの履歴・receipt・監査・宛先側照合・7日安定記録は未取得または未確認。未取得の所在・持ち主は推測で補っていない。
+
+STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。job・queue・runner・モデル・設定変更なし。
+
+**やりのこしたことは？（巡回358）** P210訂正原典、Clarify #4訂正commit/private ref一覧、P266/P267権威記録、参照差の訂正原典、部門別owner/claim・業務原票・receipt/QA、B51通常lane証跡、商業tracker一次資料、Windows原票11群/CMD1020、既存7 jobの監査・receipt・独立照合・7日安定記録の取得と照合。今回SHAのみ記録した6レーンの本文・parent・path/blob検証も未実施。
