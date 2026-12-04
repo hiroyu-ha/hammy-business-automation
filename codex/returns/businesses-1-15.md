@@ -12647,3 +12647,19 @@ P210 cutoff表不一致とClarify項目4は未解決。P210訂正原典、Clarif
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル・設定・job・queue・runnerは変更していない。
 
 **やりのこしたことは？（巡回383）** P382の後続HQ/Build/Commercial/CORE/B51収載確認、P210訂正原典、Clarify項目4の訂正commit/private refs、B04/B06・item08原票、Clarify項目5/6証跡、P214/P283/P305訂正原典、Windows原票11群・CMD1020、B51通常lane、P291 CORE収載、既存7 job、CORE item 16/19、Commercial tracker、P383後着HQ/B51本文の確認が残る。
+
+## 巡回384 — 巡回383完了本文とGit実体の照合
+
+### 開始時照合
+
+開始時の `git ls-remote --heads origin` で `codex/businesses-1-15-return` は `2e07cc56611ab8e42a61a03bf9670dd874b738b4`。本部が示した巡回383の報告SHAと一致し、fetch後のHEADも同SHAだった。巡回383 commitのparentは `137f03fa14ecb6264cbf5b6dfdd6ebb65dd1a84c`、subjectは `Record patrol 383 cutoff verification`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。`codex/returns/businesses-1-15.md` のP383時点blobは `7a4fd21849b99118ea097ee97d191ed4a0978b53`。そのblob内の巡回383節を実読し、SHA・parent・path/blob照合と記載内容を確認した。
+
+開始時に観測した関連ref先端：Build `c51fa0ecde5b42e939608457467cb4cbb43b5dd1`、HQ `1a4b2b1b360403ba6b60abde52d0c635fe1e5b4c`、事業16–50 `c671e58eff8c0db7aadeb705401741507ebdc99b`、事業51–100 `39f0df66a61d681a8ccece6cd8017dc038f3d591`、Commercial `bc42c50f8c225e5029831b52fab0407dd9f400f8`、CORE `b892a2ac6bfe397b80402d9e6adc0b4d3a1d5ebf`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。この段落の他レーン値は先端SHAの観測記録であり、本文・文書・blobを今回取得して照合したという意味ではない。P383の後着HQ/B51本文、およびP383が各後続cutoffに収載されたかは今回未確認として残す。
+
+### 巡回383からの継続未解決事項
+
+P210 cutoff表不一致とClarify項目4は未解決。P210訂正原典、Clarify項目4訂正commit/private全ref inventory、B04/B06の現owner・claimと注文から受領・QAまでの原票、item08 B01–B15の行別一次原典・locator・確認日・receipt・custodian、Clarify項目5/6の履歴・receipt・ACK・保存先検索証跡、P214/P283/P305等の訂正原典、Windows原票11群とCMD1020証跡（`BLOCKED`維持）、B51通常lane、P291のCORE収載、既存7 jobのread-only証跡、CORE item 16/19、Commercial tracker、P383後着HQ/B51本文と後続cutoff収載は未取得または未確認のまま。根拠のない所在・持ち主・custodianは補っていない。
+
+STOP・HOLD50を維持。対外送信なし。判定変更・PASS格上げなし。未取得・未着・未確認を推測で補っていない。
+
+**やりのこしたことは？（巡回384）** P210訂正原典、Clarify項目4/5/6の証跡、B04/B06とitem08の原票、P214/P283/P305訂正原典、Windows原票11群・CMD1020、B51通常lane、P291 CORE収載、既存7 job、CORE item 16/19、Commercial tracker、P383後着HQ/B51本文と各後続cutoff収載の確認が残る。
