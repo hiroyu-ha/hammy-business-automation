@@ -10320,3 +10320,39 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品、job/queue/runner
 ### やりのこしたことは？（巡回322）
 
 B04/B06原票、item08の行別原典、Clarify項目4/5/6証跡、P210/P283/P305訂正原典、Windows原票11群/CMD1020、B51通常lane、P291のCORE収載、巡回316の元画面確認が残る。P321のHQ/Build/Commercial後続cutoffと、CORE P330への未収載状態の次回確認も残る。
+
+## 巡回323 — P321/P322後続cutoffと継続未取得事項
+
+### 前回完了と開始先端
+
+巡回322報告SHAは`1cd93212602138d88d45b24a0a5ebb093150d3d9`。開始時の`git ls-remote origin refs/heads/codex/businesses-1-15-return`も同SHAで一致した。fetch後HEADも一致、parentはP321 `b5e0513181adce15999fc69e356457a8df234336`、返却path `codex/returns/businesses-1-15.md`のblobは`edc24c0f6fcfb6ecf2ff931ad9bc7c5179dc6d9b`。巡回322本文を実読した。Git identityは`LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### P321/P322と後続laneのcutoff照合
+
+関係refを実測・fetchし、各先端のcommit・parent・Git時刻・対象path/blobと本文の完全SHA参照を確認した。Git時刻はcutoff順の参考であり、画面完了時刻や業務証跡ではない。
+
+| lane / cutoff | commit / parent / Git時刻 (JST) | 実読path — blob | 参照の確認 |
+|---|---|---|---|
+| HQ P306 | `6b963d870aa8608438ffa8f047888f81277d1c18` / P305 `b0053527303b1645106036772d904ab038302c5e` / 15:18:29 | `codex/returns/hq.md` — `cfdd08e22c57de58f68511b63fcd76ef26186b53` | P319は参照あり。P321/P322なし。P306はP321より前のcutoff。 |
+| Build P299 | `d0897b9db270b31046c257a26fb842424ad5393f` / P298 `f699d12e93134bd0ca4cfbbc4c9b7f0f0f07766a` / 15:21:20 | `codex/returns/build-out/patrol-299.md` — `4c5ead657bba8961e9e9b52065f171aa3788b610`; `FINAL-v2.md` — `f7eaff794f4e933fa68ecdd4ab142f058ea3bff9` | patrol-299にP319/P320参照あり、P321/P322なし。P299はP321より前。FINAL-v2のP320記載は別の累積履歴文書。 |
+| B16 P319 | `5b064194ec4c59ab13e276574f28631b7e23e3ff` / P318 `d225c947e006d4755bf4746dabd0c45d1dd80663` / 15:47:59 | `codex/returns/businesses-16-50.md` — `691404f3ebd577abce9bbaabac6bdbe470237585` | P321 SHAを2回、P320を3回、P319を2回、P291を2回確認。P321のSHA・P320 parent・B1返却path/blobを記載する行あり。P322 SHAは0回。これは文書参照であり、B1の業務受入証跡ではない。 |
+| B51代替P356 | `1682d8d0a8d93b12c77895211a4ba6527bc05145` / P355 `02fd5ac5593b8c60e2cf833d96ad64456ff97c71` / 15:29:32 | `codex/returns/businesses-51-100-alt.md` — `984fae339dcb86858b81f902665cd5d83872052a` | P321/P322 SHAなし。P356はP321より前で、代替lane。B51通常laneは未確認。 |
+| Commercial P318 | `ae277589323b8cc81f59850eb7bffb678a97f929` / P317 `ee983e656783120c883bef61a0c52f6196438893` / 15:17:48 | `commercial-execution.md` — `6099b50997b4e8c124fba0246bdee311fb56eedf`; `commercial-owner-handoff.md` — `c798aa607abcec4fd18fada501323be32349872e`; `divisions/commercial-execution.md` — `509642fa0f5955d9ce4031ac506b8d8d21594dd6` | P319参照あり、P321/P322なし。P318はP321より前のcutoff。tracker/owner/claimの独立原票は未取得。 |
+| CORE P330 | `36f328c62e1696bfb9674b47a5889874cb0c762a` / P329 `d9490cf37bf31ee66d973682233c2e3d054d7c48` / 15:43:04 | `codex/returns/core.md` — `a22b37e5b9a0e239a99db1b706b5c323384c132f` | P291/P319/P320/P321/P322の完全SHAなし。P330はP321より後、P322より前のcutoff。P291のCORE収載は未確認。 |
+| Clarify固定ref | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / parent `ccc8589c4e5fc772719e2d57dea8f46864193343` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | ref/blob不変。項目4/5/6の証跡・訂正は未確認。 |
+
+今回確認できたP321の後続文書参照はB16 P319で、完全SHA・parent・path/blobを伴う記録がある。CORE P330はP321後のcutoffだがP321およびP291の完全SHAがなく、CORE収載は未確認。HQ P306、Build P299、Commercial P318、B51代替P356はP321より前のcutoffであり、P321の後着収載確認にはならない。P322 SHAは開始時に取得した後続laneの本文では見つからず、今回のcutoff収載は未確認として残す。
+
+### 未解決事項の引継ぎ
+
+B04/B06の現owner・claim、注文から提供・受領・QA/受入までの正規原票、item08 B01–B15の行別一次原典・locator・確認日・receipt・custodianは未取得。Clarify項目4の訂正commit/private ref全件inventory、項目5の既存7 job全履歴・receipt・宛先側照合、項目6の全ACKと全保存先検索完了証跡も未取得。P210 cutoff不一致、P283等の訂正原典、P305 SHA誤記の作成元訂正は未解決。P210不一致とClarify項目4は未解決のまま維持。
+
+Windows原票11群・CMD1020 issuer/execution/receiver証跡は未取得、CMD1020 `BLOCKED`維持。B51通常laneは未確認。P291のCORE後着収載はCORE P330でも未確認。
+
+巡回316の完了時刻表示差は未解消。前回記録の二つの画面報告値は14:34:49 / Worked 8m12sと14:34:58 / Worked 8m20s。P316 Git commit時刻14:34:46 JSTは会話の完了時刻・Worked時間を証明しない。元画面の権威ある記録は今回も取得できず、誤記か画面差かは断定しない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品、job/queue/runner・モデル/設定変更、判定変更・PASS格上げなし。未取得を推測で補っていない。
+
+### やりのこしたことは？（巡回323）
+
+B04/B06原票、item08行別原典、Clarify項目4/5/6証跡、P210/P283/P305訂正原典、Windows原票11群・CMD1020、B51通常lane、P291のCORE収載、巡回316の元画面確認が残る。P321の後続HQ/Build/Commercial cutoff、P322の後続lane収載確認も残る。
