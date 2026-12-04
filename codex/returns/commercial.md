@@ -67,3 +67,13 @@
 P210 cutoff表不一致とClarify項目4は未解決。STOP・HOLD50を維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？** 上記の各一次原票と監査証跡を取得して本部照合し、公式最新照合日を確定すること。取得できるまでは未取得・未解決のまま維持する。
+
+## 巡回383 — 巡回382完了記録と自己点検の照合
+
+開始時 `git ls-remote` の `codex/commercial-return` 先端 `8b83676b482c9d146cae13f44c3606ef843136b8` は巡回382の指示記載SHAと一致し、fetch後HEADも一致した。対象commit `8b83676b482c9d146cae13f44c3606ef843136b8` の親は `9987642175daa18af8e49c1dc7a3b142b61cfeea`、subjectは `Record patrol 381 self-audit`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathは `codex/returns/commercial.md`、commit時点のblobは `33467528ceb61a5894b14c47b1632d09dc6c6a7f`。巡回382節・完了本文・親・path/blobを実読して照合した。
+
+番号差：今回の指示ではこの報告を巡回382完了と呼ぶが、対象commit subjectは巡回381、ログ見出しは巡回382である。commit subjectと本文見出しの差はそのまま保持し、番号を推測で訂正していない。
+
+公式最新照合日は未取得。正規tracker/custodian/ACL、assignment/claim、公式日付field・audit原票と本部照合は未取得のまま。P210 cutoff表不一致とClarify項目4は未解決。P210・Clarify項目4の権威原典、B51通常laneの独立証跡、Windows原票11群・CMD1020、既存jobの監査・receipt・宛先・7日安定記録も未取得または未確認。未取得値は推測で補っていない。STOP・HOLD50維持。対外送信・応募・投稿・納品、判定変更、PASS格上げなし。
+
+**やりのこしたことは？** 正規tracker/custodian/ACL・assignment/claim・公式照合日field/audit原票の取得と本部照合。P210およびClarify項目4の権威原典・訂正根拠。B51通常laneのcanonical ref・owner/claim・業務原票・receipt/QA。Windows原票11群・CMD1020と既存jobの監査・receipt・宛先照合・7日安定証跡。
