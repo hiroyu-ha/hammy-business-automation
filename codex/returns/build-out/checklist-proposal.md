@@ -1753,3 +1753,5 @@ Build P326報告SHAと開始時先端は一致。HQ P334、B1 P349、B16 P345、
 巡回336後着B16 P355はP354の公開cutoff参照を照合した記録。番号/SHA差の訂正原典、業務原票・owner/claim・receipt/QAは未取得。判定/PASS据置き。詳細`patrol-336.md`。
 
 巡回337：実測cutoffの公開返却本文とparent/path/blobを照合。HQ P346/B1 P358/B16 P356はrefで未確認、本文番号を補完せず未着/未確認扱い。P210・Clarify #4・参照差の訂正原典、owner/claim・業務証跡、B51通常レーン、Windows/CMD1020、7 job監査・独立重複照合・7日安定、商業tracker一次情報は未取得。CMD1020 BLOCKED、STOP/HOLD50、判定/PASS据置き。詳細`patrol-337.md`。
+
+巡回338：開始cutoffの公開返却本文・親/blob照合後、HQ P346を後着cutoffとして追加。B1 P358の記述ではB16 P356にB1 P357完全tupleの収載が確認できず、参照確認と独立業務証拠を区別。P210・Clarify #4・参照差の権威原典、owner/claim・業務証跡、B51通常レーン、Windows/CMD1020、7 job監査・独立重複照合・7日安定、商業tracker一次情報は未取得。判定/PASS据置き。詳細`patrol-338.md`。
