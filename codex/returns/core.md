@@ -8683,3 +8683,37 @@ Git commit graphで事業1–15 P283 `45b83ed4de91b05ce98562038352f598fbfc189a` 
 - P210訂正原典、owner/claim権威記録、既存7 jobの全履歴/receipt/監査/宛先記録/独立重複照合/7日安定証跡を取得する。
 - P283 parent誤記について、HQ/Buildの訂正状況と作成元原典の有無を次cutoffで確認する。CORE側では本追記に記録済み。
 - CORE P296を含む後続HQ/Build検証・集約cutoffを別々に再実測・確認する。
+
+## 巡回297 — 296完了照合と受入未取得の継続記録
+
+### 開始時の先端と巡回296照合
+
+作業開始時に`git ls-remote origin refs/heads/codex/core-return`を実行し、先端`400610cf85428b502942670cb13b4d6f096fb8a1`を実測した。指示に示された巡回296完了先端と一致し、この先端をfetchして作業を開始した。ローカルHEAD、開始時のリモート先端、P296記録にあるcommit SHAは一致する。commit graphでは`400610cf85428b502942670cb13b4d6f096fb8a1`の親は`1c909f5150c4778a87f86e38c0e58dcceb90cfa2`。P296追記とその後の取得経路記述の訂正文を含む本文を確認した。開始時点でP297は未作成。
+
+### HQ・Buildの最新cutoffで確認した範囲
+
+開始時に取得できたHQ・Build refをそれぞれ独立したcutoffとして確認した。以下はGit上のcommit/tree/blobと返却文書の参照内容の照合であり、Windows実機の原票、配備、実行、受領の証跡ではない。
+
+| lane / cutoff | commit / parent | 実読path — blob SHA | 確認した内容と限界 |
+|---|---|---|---|
+| CORE P296（開始先端） | `400610cf85428b502942670cb13b4d6f096fb8a1` / `1c909f5150c4778a87f86e38c0e58dcceb90cfa2` | `codex/returns/core.md` — `e9bdbf66d0d2587399f61e48baa538099d1d2590` | P296本文および親子関係を確認。P296の受入状態は原票11群未取得、CMD1020 `BLOCKED`。|
+| HQ P280 | `0797b43fd9dd077a1eaa1dcbd43d453cc759d1e8` / `2fc2db03b3e4599767b0391333cc82181cb9a6bf` | `codex/returns/hq.md` — `ffafe5e3fd1e04a668d919fcf57b237b4ac725d7` | P280末尾のcutoff表・追補を実読。CORE P296のSHA/path/blobおよびparentを文書参照として記録し、CMD1020証跡未取得・`BLOCKED`を記載。これはHQ返却上の収載で、P296の業務事実を独立検証した証跡ではない。|
+| Build P273 | `ec31696a520b0d789b2410d3ac88fd0aaa20e49b` / `9ee0a4c378ece83df170093dc593f420db5e6cdd` | `codex/returns/build-out/patrol-273.md` — `c0e192bc39057232954b45cd8b6c0423e1eb8baf` | P273集約本文を実読。CORE P296のcommit/path/blobをcutoff表に記録し、Windows原票・CMD1020 issuer/実行/receiver証跡の未取得と`BLOCKED`を記載。Build文書の収載確認であり、実機原票や独立受入確認ではない。|
+
+P283の実parentは`dfe08e585b50ca763dd4d854cf25162fdb9e7761`という既記録のGit graph照合を維持する。HQ/Buildの今回のcutoffに作成元の訂正根拠は見当たらず、parent値の訂正由来を示す権威原典は未取得のまま。既存記録の誤りを別の推測で埋めず、過去commitも書き換えない。
+
+### Windows受入・CMD1020・read-only証跡
+
+本巡回でWindows原票bytes、private manifest/receipt、または受領側再hash結果を新たに取得していない。群1–11は引き続き未取得で、群別SHA-256、size、取得UTC、run/cycle、execution ID、snapshot/mappingは未照合。前回記録の群別必要原本・担当役割・権威source・private経路と、不一致時に保留する扱いを維持し、値を推測で補っていない。
+
+CMD1020の適合attestation、正式issuer ACK、拒否execution原票、receiver側独立確認も新規取得なし。`BLOCKED`を維持し、判定変更・PASS格上げなし。P210 cutoff不一致の訂正原典およびowner/claimの権威記録は未取得。既存7 jobの全履歴・receipt・監査・宛先側独立照合・7日安定証跡も本巡回ではread-only取得していない。既存未送信キュー、jobにはアクセス・操作していない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。job、モデル、設定の変更なし。個人情報・認証情報・顧客非公開情報を追加していない。
+
+### やりのこしたことは？
+
+- Windows原票11群とprivate manifest/receiptを権限確認済みcustodian経路で受領し、群別hash・size・取得UTC・run/cycle・execution ID・snapshot/mappingを照合する。
+- CMD1020の適合attestation、issuer ACK、拒否execution原票、receiver側独立確認を取得する。取得までは`BLOCKED`を維持する。
+- P210 cutoff訂正原典、owner/claimの権威記録、既存7 jobの全履歴/receipt/監査/宛先照合/7日安定証跡をread-onlyで取得する。
+- P283 parent値の作成元訂正根拠を確認する。Git graph上の実parentは上記のとおりだが、訂正由来の権威原典は未取得。
+- HQ/BuildのP296収載は文書cutoff上の確認に限られる。後続cutoffでの再確認は未実施。
