@@ -2204,3 +2204,7 @@ B51代替P358・CORE P332後着本文にも既存7 jobの安定運用を証す�
 ## 巡回311
 
 独立run/receipt/auditまたは宛先側イベント証跡を確認できず、7日連続安定記録は未取得。安定日数を加算しない。STOP/HOLD50維持、job/queue/runner不操作。詳細 `../codex/returns/build-out/patrol-311.md`。
+
+## 巡回312
+
+独立run/receipt/audit・宛先eventの新規証跡なし。7日連続安定記録未取得、安定日数加算なし。STOP/HOLD50、job/queue/runner不操作。詳細 `../codex/returns/build-out/patrol-312.md`。

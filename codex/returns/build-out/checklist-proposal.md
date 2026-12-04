@@ -1614,3 +1614,7 @@ HQ P313、B1 P330、B16 P326、B51代替P365相当、商業P324、CORE P338をcu
 ## 巡回311
 
 開始cutoffはHQ P316、B1 P333、B16 P329、B51代替P369、商業P327、CORE P341。fetch後着B51代替P370は別cutoffで実読。B51通常lane、P210/Clarify #4と参照差の訂正原典、各部門業務証跡、Windows/CMD1020、7 job監査・7日安定、商業tracker一次資料は未取得。判定変更・PASS格上げなし。STOP/HOLD50維持。詳細 `patrol-311.md`。
+
+## 巡回312
+
+開始cutoff HQ P317、B1 P334、B16 P329、B51代替P370、商業P327、CORE P342を実読。後着B51代替P371も別cutoff。通常B51 lane、P210/Clarify #4・参照差の訂正原典、業務原票/receipt/QA、Windows/CMD1020、7 job監査・7日安定、商業tracker一次資料は未取得。判定変更・PASS格上げなし。STOP/HOLD50維持。詳細 `patrol-312.md`。

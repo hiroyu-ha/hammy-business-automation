@@ -217,3 +217,7 @@ HQ P313、B1 P330、B16 P326、B51代替P365相当、商業P324、CORE P338をcu
 ## 巡回311
 
 公開Git cutoff（HQ P316、B1 P333、B16 P329、B51代替P369/P370、商業P327、CORE P341）を実読。P210/Clarify #4と既知参照差は未解決。B51通常lane、業務原票・owner/claim・receipt/QA、Windows原票11群/CMD1020、7 job監査・独立照合・7日安定、商業tracker一次資料は未確認。20項目の判定・PASS据置き。詳細 `../codex/returns/build-out/patrol-311.md`。
+
+## 巡回312
+
+公開Git cutoff（HQ P317、B1 P334、B16 P329、B51代替P370/P371、商業P327、CORE P342）を実読。P210/Clarify #4・参照差は未解決。B51通常lane、業務証跡、Windows原票11群/CMD1020、7 job監査・独立照合・7日安定、tracker一次資料は未確認。20項目判定/PASS据置き。詳細 `../codex/returns/build-out/patrol-312.md`。

@@ -5883,3 +5883,7 @@ P210・Clarify #4未解決。STOP/HOLD50維持、20項目のstatus据置き・PA
 ## 巡回311
 
 巡回310報告SHA `3fa967dbab5806890f4d1daa8c62d0955f18da83` は開始時build-out先端と一致。開始時cutoffを実読：HQ P316、B1 P333、B16 P329、B51代替P369、商業P327、CORE P341。fetch後にB51代替P370が到着したため別cutoffで本文確認。通常B51 laneは未確認。P210 cutoff・Clarify #4・既知参照差は未解決、業務一次証跡等は未取得。STOP/HOLD50維持、判定/PASS据置き。詳細 `patrol-311.md`。
+
+## 巡回312
+
+巡回311完了SHA `55678bc53953f4b0415abeeed3c03f4ba350a066` は今回開始時build-out先端と一致。指定された3fa…は311開始前の先端で、311のpush後に556…へ前進した履歴として記録。開始cutoffはHQ P317、B1 P334、B16 P329、B51代替P370、商業P327、CORE P342。作業中にB51代替P371が後着し別cutoffで実読。通常B51 lane未確認。P210・Clarify #4等は未解決、STOP/HOLD50・判定/PASS据置き。詳細 `patrol-312.md`。
