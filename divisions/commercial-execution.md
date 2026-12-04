@@ -3184,3 +3184,17 @@ HQ P302とBuild P295でP313三文書tupleを、HQ P302/P303とBuild P296でP314�
 正規tracker/custodian/ACL、担当assignment/claim、公式date field/latest audit原票は未取得で、本部照合も未実施。**公式最新照合日は未取得。**P210 cutoff表不一致とClarify #4は未解決。B51通常lane・Windows原票11群・CMD1020・既存jobの監査/receipt/宛先照合/7日安定記録も未取得。CMD1020 `BLOCKED`維持。Drive読取検索ではこれらを確定する権威原票を得ておらず、候補情報を転記していない。照会文送信なし。STOP・HOLD50維持、判定変更・PASS格上げなし、対外送信・job・モデル・設定変更なし。
 
 **やりのこしたことは？（巡回315）** tracker・担当・公式照合日の原票と本部照合、P210/Clarify #4の権威原典、B51通常lane、Windows/CMD1020・job証跡、P314の完全tupleをHQ P302/P303・Build P296で確認したが、他レーンの新規cutoffでの再確認は残る。B1 P317はexecutionのみの部分参照。公式最新照合日は未取得。
+
+
+## 巡回316 — 受入cutoffと原票状態
+
+巡回315の完了SHA `4c7eabae82509c75c8ad85a99e6627a343f8718b` は開始時`git ls-remote`先端と一致し、本文を確認した。P314三文書tupleはHQ P302/P303・Build P296にあり、実blobと一致。前回記録の「他laneで完全tupleなし」は訂正する。B1 P317はexecutionのみの部分参照、B16 P314・B51代替P352・CORE P325では完全tupleなし。これらは文書参照であって業務の受領/QA証跡ではない。
+
+正規tracker・custodian/ACL・担当assignment/claim・公式照合日field/latest audit原票は未取得で、本部照合も未実施。**公式最新照合日は未取得。**P210 cutoff表不一致とClarify #4は未解決。P210等の権威原典、B51通常lane業務原票・担当・receipt/QA、Windows原票11群・CMD1020、既存jobの監査/receipt/宛先照合/7日安定記録も未取得。CMD1020 `BLOCKED`を維持。照会文なし。STOP・HOLD50維持、対外送信・判定変更・job/モデル/設定変更なし。
+
+**やりのこしたことは？（巡回316）** tracker/担当/公式照合日の原票と本部照合、P210/Clarify #4権威原典、B51通常lane、Windows/CMD1020、既存job証跡を取得すること。公式最新照合日は未取得。
+
+
+### 巡回316の後着cutoff
+
+開始後fetchでHQ P304本文（commit `001e5b0f9ee87f645fe793a317675814f19bc7ba`、blob `7f83737e97fbb5eb03643f8818748f2344ec016b`）にP314の完全tupleが再掲され、実blob一致を確認した。Build P297（`1e58224bfe464f641b69c85209b7f269d529e2e0`、`patrol-297.md` blob `b79f74ee90f304aa89b4e4ffa3a49f6b07408af3`）は商業P315 cutoffを記載するがP314 tupleは再掲しない。B51代替P353・CORE P326でもP314完全tupleなし。B1 P317はexecutionのみ。B51代替は通常laneの業務証拠ではない。

@@ -6564,3 +6564,41 @@ Driveの読み取り検索では、tracker/custodian/公式照合日またはP21
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job・queue・runner・モデル・設定変更なし。未取得・未着を推測で補っていない。
 
 **やりのこしたことは？（巡回315）** 正規tracker/custodian/ACL・assignment/claim・公式照合日field/latest audit原票の取得と本部照合（公式最新照合日は未取得）、P210等の権威原典と訂正根拠、Clarify #4訂正記録、B51通常laneの現行業務証跡、Windows原票11群/CMD1020証跡、既存jobの監査/receipt/宛先照合/7日安定記録が残る。P314はB1 P316にexecutionのみの部分参照があるが、他cutoffでの完全tupleは未確認。
+
+
+## 巡回316 — 前回完了照合・P314参照再確認
+
+巡回315の完了SHA `4c7eabae82509c75c8ad85a99e6627a343f8718b` は開始時`git ls-remote origin refs/heads/codex/commercial-return`先端および取得後HEADと一致。P315完了本文・残件を読み、commit parentはP314 `5b21f2cd0f61cf94d9d5f7ca509426d19b485beb`、identityは`LPアトリエハマ <lpatorieham@gmail.com>`と確認した。
+
+関係laneの開始時cutoffを再取得し、path/blobとP314参照を調べた。P315返却で「P314完全tupleは他lane未確認」とした記述には訂正が必要。HQ P302/P303とBuild P296はP314のcommit・parent・三文書blobを掲載しており、現在の三文書blobと照合できた。B1 P317はexecutionのみの部分参照。B16 P314・B51代替P352・CORE P325ではP314完全tupleを確認できない。
+
+| lane / cutoff | commit / parent | 実読path — blob | P314記載 |
+|---|---|---|---|
+| HQ P303 | `2e1bdcff20a69e4b5075ce376ad7403e8ae48e03` / P302 `ea63436eaa4544181f68cbf50314b444112c2489` | `codex/returns/hq.md` — `55df4a7e196ce60a7aeda26272db192f5ea9b694` | P314 SHA/parentと3文書blobを掲載し、tuple一致。 |
+| Build P296 | `78e70c8f92ae50b14ceb9f6a4636cde5672926e6` / P295 `551e2bbc25c4910f4aa58ab3cfea9a2f169d5357` | `codex/returns/build-out/patrol-296.md` — `668341395fc23fb00e597e9b9afa2ed1c03011b0` | P314 SHA/parentと3文書blobを掲載し、tuple一致。 |
+| B1 P317 | `8acf75b93a142ca7a15734fd12398d3aea229ed4` / P316 `181eeff8c24a7a584b8bd27d2edad3c1abb8a963` | `codex/returns/businesses-1-15.md` — `1ea67958969d6e7ee5c9aa10bfacc0a177c6fe33` | P314 SHAとexecution blobのみ。handoff/division blobなし。部分参照。 |
+| B16 P314 | `dd59b9860e4a5245a61369ea704d8de0a22adf6b` / P313 `bd1008233be0130f4d34c5971757c7eb824a5252` | `codex/returns/businesses-16-50.md` — `ff26eb915bc333c33b467c726d2560607f115966` | P314商業SHAなし。P313 execution参照はあるがP314のtupleではない。 |
+| B51代替 P352 | `8aed8c1e7e6297f8b31908b7dd06b364eac6b9e5` / P351 `5f94ba817d279776fd2da56a76a106a8265eb393` | `codex/returns/businesses-51-100-alt.md` — `eb381b65502d423b367d801c7a6bfe1dd1adbdee` | P314完全tupleなし。代替laneであり通常laneの証拠にしない。 |
+| CORE P325 | `d13eb3512b9f8f9c2f624c42b9367da07c09261f` / P324 `c5f9eaa6e8a19d54342cb60cfcc764be982d52a8` | `codex/returns/core.md` — `fb21cb89b14bb34e59940028976be05b1c5ca972` | P314 SHAなし。P313 execution参照はあるがP314 tupleではない。 |
+
+P314三文書の該当blobはexecution `5a4bc20f009e99624f5b8e91ad002cc1b611a083`、owner-handoff `c212c4793549b24f8bd68c71503f48abe8b25ad7`、division `c93c18a0c7c045afa97f8e81d41fa340b8e65390`。HQ P302/P303とBuild P296で全て一致した。B1 P317ではexecution blobだけで、他2 blobは見つからない。前巡回の記述をここで訂正し、後続cutoffを別々に扱う。Git文書の参照一致は業務実施・受領・QAの独立証拠ではない。
+
+読み取り専用Drive検索でも、tracker・custodian・公式照合日field/latest audit、P210原典またはClarify #4訂正記録を確定できる原票は今回得られなかった。候補値を推測・転記していない。正規tracker、custodian/ACL、assignment/claim、公式照合日fieldとlatest audit原票の取得および本部照合は未完了。**公式最新照合日は未取得のまま。**P210 cutoff表不一致・Clarify #4は未解決。P210等の権威原典・訂正根拠、B51通常laneの現行業務原票・担当・receipt/QA、Windows原票11群、CMD1020 issuer/execution/receiver証跡、既存jobの監査・receipt・宛先照合・7日安定記録も未取得。CMD1020 `BLOCKED`維持。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job/queue/runner、モデル・設定変更なし。未取得は推測で埋めていない。
+
+**やりのこしたことは？（巡回316）** 正規tracker/custodian/ACL・assignment/claim・公式date field/latest audit原票の取得と本部照合（公式最新照合日は未取得）、P210等の権威原典とClarify #4訂正記録、B51通常laneの業務原票・担当・receipt/QA、Windows原票11群/CMD1020証跡、既存jobの監査・receipt・宛先照合・7日安定記録の取得が残る。
+
+
+### 巡回316後着cutoff（開始後の再測定）
+
+開始後に関係refが前進したためfetchして本文・treeを別cutoffとして実読した。
+
+| lane / cutoff | commit / parent | 実読path — blob | P314 tupleの確認 |
+|---|---|---|---|
+| HQ P304 | `001e5b0f9ee87f645fe793a317675814f19bc7ba` / P303 `2e1bdcff20a69e4b5075ce376ad7403e8ae48e03` | `codex/returns/hq.md` — `7f83737e97fbb5eb03643f8818748f2344ec016b` | 商業P314行にcommit・parent・3 blobを掲載。3 blobは本節のP314 refと一致。後着cutoffで再確認。|
+| Build P297 | `1e58224bfe464f641b69c85209b7f269d529e2e0` / P296 `78e70c8f92ae50b14ceb9f6a4636cde5672926e6` | `codex/returns/build-out/patrol-297.md` — `b79f74ee90f304aa89b4e4ffa3a49f6b07408af3` | 商業P315をcutoffとして記録するが、P314の3 blob tupleをP297本文・FINAL-v2に再掲していない。P296での既確認とは区別。|
+| B51代替P353 | `e41404fbf6533b6e7cbff28e2e9017bdc3dcfc71` / P352 `8aed8c1e7e6297f8b31908b7dd06b364eac6b9e5` | `codex/returns/businesses-51-100-alt.md` — `5437b7587db2f476f6a26bab484b0582408ff749` | P314完全tupleなし。代替laneであり通常laneの証拠ではない。|
+| CORE P326 | `2c311ba78b8a589e6628b8815632af9ffbf882fe` / P325 `d13eb3512b9f8f9c2f624c42b9367da07c09261f` | `codex/returns/core.md` — `961751ef1cbe45a0372c220dc19ee392a9e0c9d2` | P314完全tupleなし。Windows原票の受領・実行証跡でもない。|
+
+この後着観測で、HQ P304はP314 tupleを再確認した。Build P297は商業P315のcutoff記録でありP314 tupleを再掲しない。B1 P317はP314 executionのみの部分参照、B16 P314・B51代替P353・CORE P326では完全tupleを確認できない。各cutoffの差を相互に遡及させず、Git文書の収載を業務実施・受領・QAの証明として扱わない。

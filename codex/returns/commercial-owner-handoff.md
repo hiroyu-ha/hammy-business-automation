@@ -3928,3 +3928,27 @@ STOP/HOLD50を維持。対外照会文は送信していない。顧客・案件
 照会文は送信していない。STOP・HOLD50維持、未取得は推測で補っていない。判定変更・PASS格上げ、対外送信、job/モデル/設定変更なし。
 
 **やりのこしたことは？（巡回315）** 上表の原票と本部照合、P210/Clarify #4の権威原典、B51通常lane、Windows/CMD1020・job証跡、P314完全tupleの後続cutoff確認。公式最新照合日は未取得。
+
+
+## 巡回316 — 未取得原票と参照差の引継ぎ
+
+巡回315完了SHA `4c7eabae82509c75c8ad85a99e6627a343f8718b` は開始時の自部門`ls-remote`先端と一致し、P315完了本文を確認した。P314の参照再照合では、HQ P302/P303・Build P296が3文書blobの完全tupleを含む。P315の「他laneでは完全tuple未確認」という前回記述は不正確だったため訂正する。一方、B1 P317はexecutionだけの部分参照、B16 P314・B51代替P352・CORE P325は完全tupleなし。これらのGit記載は業務receipt/QAの証拠ではなく、代替B51は通常laneを代替しない。
+
+| 原票 | 取得責任の役割 | 本部照合点 | 巡回316 |
+|---|---|---|---|
+| 正規tracker・正本宣言・custodian・ACL | tracker custodian／ACL管理者 | canonical source、管理権限、閲覧範囲 | 未取得 |
+| 実担当assignment/claim | HQ owner-ledger／商業assignment管理者 | 担当、対象、適用期間 | 未取得 |
+| 公式照合日field・latest audit event | tracker/audit custodian | field定義、対象row/ref、eventと原票 | 未取得。公式最新照合日は未取得 |
+| P210等の権威原典・訂正根拠、Clarify #4訂正記録 | 元記録owner／HQ cutoff-audit custodian／Clarify ref管理者 | 原典ref、時点差、訂正commit/private ref inventory | 未取得。P210・Clarify #4未解決 |
+| B51通常lane現行業務原票・担当・receipt/QA | canonical B51 custodian／receipt・QA管理者 | 通常lane ref、owner/claim、receipt/QA | 未取得。代替lane不可 |
+| Windows原票11群・CMD1020 | Windows operator／issuer／receiver custodian | manifest、ACK、execution、receiver receipt | 未取得。CMD1020 `BLOCKED` |
+| 既存job証跡 | job registry／delivery custodian | read-only監査、receipt、宛先照合、7日安定記録 | 未取得。job未操作 |
+
+照会文は送信していない。STOP・HOLD50を維持し、推測補完・対外送信・判定変更・job/モデル/設定変更なし。
+
+**やりのこしたことは？（巡回316）** 上表の原票取得と本部照合。公式最新照合日は未取得のまま。P210 cutoff不一致とClarify #4は未解決。
+
+
+### 巡回316後着cutoffメモ
+
+開始後の再測定・fetchで、HQ P304 `001e5b0f9ee87f645fe793a317675814f19bc7ba`（`codex/returns/hq.md` blob `7f83737e97fbb5eb03643f8818748f2344ec016b`）にP314のcommit・parent・3 blob tupleが再掲され、実blobと一致した。Build P297 `1e58224bfe464f641b69c85209b7f269d529e2e0`（`patrol-297.md` blob `b79f74ee90f304aa89b4e4ffa3a49f6b07408af3`）は商業P315 cutoffを記すが、P314 tupleを新規に再掲しない。B51代替P353 `e41404fbf6533b6e7cbff28e2e9017bdc3dcfc71`（blob `5437b7587db2f476f6a26bab484b0582408ff749`）・CORE P326 `2c311ba78b8a589e6628b8815632af9ffbf882fe`（blob `961751ef1cbe45a0372c220dc19ee392a9e0c9d2`）にもP314完全tupleなし。別cutoffとして保持し、代替B51を通常laneの根拠にしない。
