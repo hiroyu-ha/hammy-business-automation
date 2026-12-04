@@ -11750,3 +11750,21 @@ P381本文の記録とCORE内の受入様式・operator bundleを確認した範
 既存未送信キューは閲覧・編集・送信・削除・上書きしていない。P210 cutoff表不一致とClarify項目4は未解決のまま。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。未取得情報を推測で補っていない。
 
 **やりのこしたことは？（巡回382）** Windows原票11群とprivate manifest/receiptの受領・群別照合、CMD1020根拠原票/attestation・issuer ACK・拒否execution原票・receiver確認、P210・Clarify項目4等の訂正原典、owner/claim権威記録、既存7 jobのread-only履歴・receipt・監査・宛先照合・7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/証跡の取得・照合が残る。
+
+## 巡回383 — 巡回382完了本文のGit照合
+
+### 前回報告SHA・親・path/blob
+
+巡回382の完了本文を実読した。報告SHA `40ef11d75b7af283a7c42873cb1aed7d3be29005` は開始時 `git ls-remote` の `refs/heads/codex/core-return` と一致した。Git実体ではP382の親はP381 `17c213583bc65b9f4bb616393702b106dacaa313`、commit author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`、`codex/returns/core.md` blobは `420ccf141f149ca16831e7004eb94236d498215c`。完了本文・親commit・path/blobの照合が一致した。作業identityは同じ値に設定した。
+
+### 関係refの開始測定と後着
+
+開始時に関係refも `git ls-remote` で測定してからfetchした。開始値はHQ `03a381106d2d475a0e0cce256ce1c130490ee3c1`、Build `46418f3c44b81d6fa1941c8dd254be21dca2b209`、事業1–15 `c208aa3224188f42602497309e1fc6efc5080536`、事業16–50 `6f3fb36ed3f53780a7efaeca70e364c4de53a248`、事業51–100 `afe6924b16e616d79343decb8a9bd396511109d9`、Commercial `90d9795efbe657cd41ce48676af1ef476042ae5b`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。測定後のfetchでHQは `d7a40efc11a3e61d850acdf745a3d6301a172f5d`、事業51–100代替は `ce3e482ff2987e207e20c2cf4af15d591170775c` に進んだことを観測し、後着として区別した。HQ/B51後着commit本文は本節で未読・未照合であり、内容やCORE収載を推測していない。他の上記開始値は本巡回の再測定値でも変わらなかった。関係refはfetch済み。
+
+### Windows原票11件・CMD1020
+
+P382本文および追跡用資料の確認記録では、実原票bytes、private manifest/receipt、独立受領記録は未確認。受領数・群別内訳は未確認、11群の群別照合は未了であり、hash・size・取得UTC・run/cycle・execution ID等も照合できていない。様式・採取kitを受領証跡とは扱わない。CMD1020は `BLOCKED` 維持で、原本または適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。
+
+P210 cutoff表不一致とClarify項目4は未解決。既存未送信キューには触れず、閲覧・編集・送信・削除・上書きをしていない。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。未取得事項は推測で補っていない。
+
+**やりのこしたことは？（巡回383）** Windows原票11群とprivate manifest/receiptの受領・群別照合、CMD1020根拠原本/適合attestation・issuer ACK・拒否execution原票・receiver確認、P210 cutoff訂正原典、Clarify項目4の訂正commit/private refs、P214/P283等の訂正原典、owner/claim権威記録、既存7 jobのread-only証跡・7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/証跡の取得と照合、今回後着HQ/B51本文の実読・照合が残る。
