@@ -9829,3 +9829,44 @@ Build P301のcutoffに含まれる補助文書も実読した。`jobs-dossier.md
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job・queue・runner・モデル・設定変更なし。未取得は推測で補っていない。
 
 **やりのこしたことは？（巡回322）** 特別5件を含む35事業の現行原票・owner/claim・receipt/QA、P289原典一覧、B51通常lane、7 job・Windows原票11群・CMD1020、Commercial trackerの一次証跡を取得・照合すること。P210/P215/CAPEX-015・誤ラベル・参照差の訂正原典とClarify #4/private refs/P266/P267の権威記録を取得すること。P321の後続HQ/Build cutoffでの収載とHQ独立検証範囲、およびCORE P312未確認を更新する権威記録を確認すること。
+
+## 巡回323 — P322の後続cutoffと未取得証跡の継続確認（2026-12-04）
+
+### 前回完了・開始時先端の照合
+
+巡回322の完了本文を本ファイル末尾で実読した。報告SHA `860779b1dc56115cf0408ee51c06fd5c6017a704` は開始時の`git ls-remote`による`codex/businesses-16-50-return`先端と一致し、fetch後のHEADも同じだった。P322はparent P321 `45fe394935f6b42ccf1d94fa50dac09b2b746f5a`、subject `Record patrol 322 self-audit and evidence status`、path `codex/returns/businesses-16-50.md`、blob `03add27b421bcbea2becffedc3dd9056a7328cc8`。author/committerおよび指定git identityは`LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 開始時cutoff
+
+開始時に`git ls-remote`で自部門・関係refを実測してからfetchした。測定されたrefsのcommit、parent、対象path/blobと本文を実読した。P322 commit日時は16:43:16 JST。以下のGit日時はcommit metadataであり、画面の完了時刻や業務受領の証拠とは区別する。
+
+| ref / cutoff | commit / parent / commit時刻 | 実読path — blob | P322との関係 |
+|---|---|---|---|
+| B16 P322 | `860779b1dc56115cf0408ee51c06fd5c6017a704` / P321 `45fe394935f6b42ccf1d94fa50dac09b2b746f5a` / 16:43:16 JST | `codex/returns/businesses-16-50.md` — `03add27b421bcbea2becffedc3dd9056a7328cc8` | 開始時tip。今回の照合対象。 |
+| Build P302 | `d5ea61e8b35797e57a1736a907418c62ff0eaf6c` / P301 `55c04a4a7676d8dfc70257c81e1a05b2b625f629` / 16:42:08 JST | `codex/returns/build-out/patrol-302.md` — `f117628e15be94ce81c06a731a7ed3180a691fc4`; `FINAL-v2.md` — `e8034c39a5c925e239be7c984750012c9aed502a` | P322より前のcutoff。Build P302の表はB16 P321を対象とし、P322の収載・検証ではない。 |
+| HQ P309 | `d81cf4f028a93e5901c205812abf50109fc27477` / P308 `bea1bdd6da64bf91dafbc8810e5754b7ac09cf46` / 16:46:20 JST | `codex/returns/hq.md` — `ff301af26bd6e4362b3a9899e03a046ce59aa4be` | P322後のcutoff。本文にP322のcommit・parent・path・blobの完全tupleを記載。本文上は自己点検記録とし、業務一次原票・owner/claim・receipt/QA等の独立証跡と画面完了時刻は未確認と明記。 |
+| 事業1–15 P325 | `abbdfab0c91871f53ca22ede2929e1151a02bcdc` / P324 `8658cd26a8ed31399608bcf5841a72b28e4222d1` / 16:41:06 JST | `codex/returns/businesses-1-15.md` — `519dbae9be789582d51e5a816aa900182a2c74c6` | P322より前。P322後続cutoffではない。 |
+| B51代替 P360 | `50868d8a24369a320b5fba72bb89b13a7079306d` / P359 `f5695108c28fff1bd8ef323bfd780de4be0b8ee4` / 16:39:21 JST | `codex/returns/businesses-51-100-alt.md` — `a4b2238dec650dee168511e8802c9c4b97a58303` | P322より前。代替laneであり通常B51の証跡ではない。 |
+| Commercial P321 | `7b9a7ecec6022cf4627550e752b7c7f5ca7768d5` / P320 `4fe8608d94cf13ce899ad9d3d98a868dc884e191` / 16:40:36 JST | `commercial-execution.md` — `4f6805a6687bde6d319a4e66f128f7b87101c3de`; `commercial-owner-handoff.md` — `f80ab23a96bc539941223780839755d25e0b95dc`; `divisions/commercial-execution.md` — `0926be9d204e3580562a01e1c690068470979148` | P322より前。正規tracker/custodian/公式照合日の一次原票は未取得。 |
+| CORE P333 | `659f61a64b6139d59834cb4c4e55fd7a5fb388c2` / P332 `6263df46edd0237ed6d0eddc47706fcff0e6976a` / 16:39:25 JST | `codex/returns/core.md` — `2dfb8924decc1b65a03f0a749162fb810517a248` | P322より前。P321参照なし。P312の未確認状態を更新する権威記録もなし。 |
+| Clarify固定ref | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / parent `ccc8589c4e5fc772719e2d57dea8f46864193343` | `codex/returns/02-history-jobs-cmd1020.md` — `5fdb5184cf707299728e1dd0c491df254c274f7a` | 先端不変。項目4の訂正commitとprivate refs全件inventoryは未取得。 |
+
+### P322の収載範囲と追加資料
+
+HQ P309はP322の完全なGit tupleを後続cutoffとして記録している。この文書収載・照合は、本文が明記するとおりP322の独立した業務原票検証、receipt/QA、現owner/claim、画面完了時刻の確認ではない。Build P302はP322 commitより前に作成されており、B16 P321までを記録するcutoff。したがってP322のBuild収載は未確認で、P302の未記載から以後のBuild収載なしとは推定しない。B1 P325、B51代替P360、Commercial P321、CORE P333もP322より前のcutoffである。
+
+Build P302内の`jobs-dossier.md` blob `2c409b5962f6febe42ce3ce5f5e703cf5d1187ef`、`operations/stability-ledger.md` blob `e13094075734ba5b6b03b0b5e6b1257228ed2eb9`、`acceptance/checklist-20.md` blob `f9a41e9e06d4521bccc70362791ced7b65ebaa42`、`checklist-proposal.md` blob `3c42b7ffacb018d225f0eb856a900b9de83d381a`も確認した。これらはcutoff・状態・提案の集約記録であり、新しいjob run/receipt/audit/宛先側照合、7日安定記録、Windows原票11群、CMD1020 issuer/execution/receiverの独立原票ではない。CMD1020 `BLOCKED`を維持する記述も確認した。判定変更・PASS格上げはない。
+
+### 継続する未取得・未解決事項
+
+- 特別5件を含む35事業の現行原票・確認日・named owner/claim・receipt/QA、row/key照合。P289「6社対応」の原典一覧・完全収載。
+- B51通常laneの正規ref・本文・完了証跡。代替laneを通常laneの証拠にしない。
+- 既存7 jobの正規ID・全履歴・receipt・設定監査・宛先側独立重複照合・7日安定記録。Windows原票11群/private manifest/receipt、CMD1020のattestation・issuer ACK・execution・receiver側証跡。CMD1020 `BLOCKED`維持。
+- Commercial trackerの正規所在・custodian/claim・公式照合日の一次原票。
+- P210 cutoff表不一致、P215/CAPEX-015、誤ラベル・parent/blob等参照差の訂正原典。P210 cutoff不一致は未解決。
+- Clarify項目4の訂正commit、private refs全件inventory、P266/P267の権威時点記録。Clarify項目4は未解決。
+- P322の後続Build cutoffにおける収載と、HQ P309記録の検証範囲を超える独立原票確認。CORE P312の未確認状態を更新する権威記録。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。job・queue・runner・モデル・設定変更なし。未取得・未着を推測で補っていない。
+
+**やりのこしたことは？（巡回323）** 35事業の現行原票・owner/claim・receipt/QA、P289原典一覧、B51通常lane、7 job/Windows原票11群/CMD1020、Commercial trackerの一次証跡。P210/P215/CAPEX-015・参照差の訂正原典、Clarify #4/private refs/P266/P267の権威記録。P322の後続Build収載とHQ P309の検証範囲を超える原票確認、CORE P312の状態を更新する権威記録の確認。
