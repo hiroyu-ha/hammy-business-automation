@@ -1384,3 +1384,26 @@ HQ P284、事業1–15 P297、事業16–50 P297、CORE P301の後続cutoff本�
 判定変更0、PASS格上げ0。HQ P287はGit文書参照の独立照合で、業務原票・受入の確認ではない。B51代替P332相当、商業P302は後着cutoffとして別記し、通常B51レーン・商業tracker正本/公式照合日の証拠に読み替えない。未取得根拠を推測で補わず、STOP/HOLD50維持。詳細は[巡回281](patrol-281.md)。
 - 後着CORE P306も文書cutoffのみで、新しい原票証拠や受入根拠なし。項目01–20据置き、判定変更0、PASS格上げ0。詳細[巡回281](patrol-281.md)。
 - 事業1–15 P301の後着返却もcutoffとして読了。B1 P283訂正原典や業務原票・owner/claimは得られていないため、20項目は据置き。詳細[巡回281](patrol-281.md)。
+
+### 巡回282 — 現行20項目との照合
+
+`feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5`の本体`acceptance/checklist-20.md`（blob `dd1b16165bcaf1d9b6c787953464a0cf4548dd1e`）をfetchしてstatusを再読し、提案と一致することを確認した。HQ P288・B16 P300・B51代替P333・CORE P307等の追加はGit文書cutoffの参照確認で、個別原票・受入証跡の追加ではない。本体・提案とも20項目は据置き、判定変更0、PASS格上げ0。
+
+| # | status | # | status |
+|---|---|---|---|
+| 01 | PASS | 11 | In progress |
+| 02 | PASS | 12 | In progress |
+| 03 | PASS | 13 | Not retrieved |
+| 04 | In progress | 14 | Not retrieved |
+| 05 | Difference found | 15 | Not retrieved |
+| 06 | Not retrieved | 16 | In progress |
+| 07 | Not retrieved | 17 | In progress |
+| 08 | Not retrieved | 18 | In progress |
+| 09 | In progress | 19 | PASS |
+| 10 | In progress | 20 | In progress |
+
+詳細は[巡回282記録](patrol-282.md)。STOP/HOLD50維持。
+
+巡回282作業中の後着cutoffとして、事業1–15 P302と事業16–50 P301の本文を別々に実読した。文書cutoff記載の確認であり、業務原票・独立受入証跡の追加ではないため、本体との20項目status照合結果は変更しない。判定変更0、PASS格上げ0。詳細は[巡回282記録](patrol-282.md)。
+HQ P289の後着本文も読み、B1 P302・B16 P301の文書参照を照合した。独立した業務原票・受入証跡の追加はないため20項目は据置き（判定変更0、PASS格上げ0）。
+事業51–100代替P334の後着要旨も実読したが、業務原票・受入証跡の取得を示さないため、20項目のstatusは変更しない。判定変更0、PASS格上げ0。

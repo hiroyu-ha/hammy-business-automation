@@ -3601,3 +3601,11 @@ Build P280完了SHA/本文blob一致を確認後、HQ P287を別cutoffで実読�
 作業中後着CORE P306 `be5d6aa2fc6e2b5061953f10b2af42ee028c19e4` / parent P305 `ff914eea97372c884be041cadd5fa4fc4435f8c9` / `codex/returns/core.md` blob `cd6d3560abe4f6d9f586a401bf7774c86f454331`を別cutoffで実読。Windows原票の新証拠なし、CMD1020 `BLOCKED`。全cutoff表と残件は[巡回281](../returns/build-out/patrol-281.md)。
 
 さらに後着の事業1–15 P301 `963ff445cbda08a21fc4eab02feee2a5b4e6d404` / parent P300 `62ed0285490841fd3342b8400205b6a5c01cf9c6` / `codex/returns/businesses-1-15.md` blob `6ce2c1beadc29cbeb6f2fd4991d98ae79058981e`を別cutoffで実読。P283原典・業務原票・owner/claimは未取得。詳細は[巡回281](../returns/build-out/patrol-281.md)。
+
+## 巡回282 — 2026-12-04
+
+巡回281完了SHA・本文blobを照合。最新cutoffとしてHQ P288、B16 P300、B51代替P333、CORE P307を実読し、既知tipのB1 P301・Commercial P302・Build P281も照合。P333は代替laneの要旨で、通常B51 lane・業務原票を証明しない。全commit/parent/path/blob、cutoff境界、未取得事項は[巡回282記録](../returns/build-out/patrol-282.md)。判定変更・PASS格上げなし、STOP/HOLD50維持。
+
+巡回282作業中後着：事業1–15 P302 `2c591308b7e57a8c50e99418d64e6aad5cbbd8e5`（parent P301、blob `d46a655e3672f5fce5ba7be3f9b2fc7072efd73e`）および事業16–50 P301 `6856ff75f493fb55eb07349a0d02f2d91fbfaf38`（parent P300、blob `0fc7a75597cb595de02e28c247b18b37da7a6936`）を別cutoffで実読・記録。文書参照の範囲に限定し、業務受入・HQ検証済みとは扱わない。詳細[巡回282記録](../returns/build-out/patrol-282.md)。
+後着HQ P289 `474857b0d81b2b42353f297815f687ecf769e993`（parent P288、`codex/returns/hq.md` blob `02410a9240a05ac1284da303dc380f6184157111`）を実読し、B1 P302・B16 P301参照をtree照合。文書参照範囲であり、業務検証ではない。巡回282の詳細記録に追記。
+さらに後着の事業51–100代替P334 `5ed79b84687031c26e78c269a07d7f7310513a6b`（parent P333、`codex/returns/businesses-51-100-patrol334.md` blob `a5420ff7ed0d0147275d8a9302da5e65ba9ac9ab`）を実読し、P333参照をtree照合。代替lane・文書照合の範囲に限定。詳細[巡回282](../returns/build-out/patrol-282.md)。

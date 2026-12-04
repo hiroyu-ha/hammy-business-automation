@@ -5659,3 +5659,11 @@ B51代替P330相当（`2c13ee8139c3e9c7ff14cd923d3df433ac3ebcdf`、`codex/return
 - 巡回281作業中の後着CORE P306 `be5d6aa2fc6e2b5061953f10b2af42ee028c19e4`（parent P305 `ff914eea97372c884be041cadd5fa4fc4435f8c9`、`codex/returns/core.md` blob `cd6d3560abe4f6d9f586a401bf7774c86f454331`）を別cutoffで実読。新しい原票証跡なし。Windows 0/11は本文上の記載、CMD1020 `BLOCKED`。HQ P287検証の後着としては扱わない。判定変更なし。詳細[巡回281](patrol-281.md)。
 
 - さらに作業中後着の事業1–15 P301 `963ff445cbda08a21fc4eab02feee2a5b4e6d404`（parent P300 `62ed0285490841fd3342b8400205b6a5c01cf9c6`、`businesses-1-15.md` blob `6ce2c1beadc29cbeb6f2fd4991d98ae79058981e`）を別cutoffで実読。B1 P283訂正原典・owner/claim・業務原票等は未取得のまま。詳細[巡回281](patrol-281.md)。
+
+#### 巡回282 — 2026-12-04
+
+巡回281完了SHA `0a75c94b404f84acc5a59c429d23921b970784c5`と本文blobを開始時Build先端で照合。新着cutoffはHQ P288、事業16–50 P300、B51代替P333、CORE P307。B1 P301、商業P302、Build P281も確認した。Git文書参照の一致と業務原票・独立受入を区別し、未取得根拠は未取得のまま維持。Checklist判定変更0・PASS格上げ0、STOP/HOLD50維持。詳細なcommit/parent/path/blob・cutoff差・やりのこしは[巡回282](patrol-282.md)。
+
+- 巡回282作業中後着cutoff：事業1–15 P302 `2c591308b7e57a8c50e99418d64e6aad5cbbd8e5`（parent P301 `963ff445cbda08a21fc4eab02feee2a5b4e6d404`、本文blob `d46a655e3672f5fce5ba7be3f9b2fc7072efd73e`）と事業16–50 P301 `6856ff75f493fb55eb07349a0d02f2d91fbfaf38`（parent P300 `afc5a8e75f33ba98c7077f753082cf6eecc67517`、本文blob `0fc7a75597cb595de02e28c247b18b37da7a6936`）を別cutoffとして実読。P302はBuild P281の文書別B1 cutoff差を記録。いずれも業務原票・受入証跡ではなく、HQ検証済みとは扱わない。詳細は[巡回282](patrol-282.md)。
+- さらに後着したHQ P289 `474857b0d81b2b42353f297815f687ecf769e993`（parent P288 `1cdea9b977f63cfd4038c6834b36bf89f0d0b63c`、`codex/returns/hq.md` blob `02410a9240a05ac1284da303dc380f6184157111`）を別cutoffで実読。HQ P289の文書cutoff表は事業1–15 P302・事業16–50 P301の識別子を実treeと照合している。文書参照の独立照合に限り、業務原票・owner/claim・receipt/QAの検証とは扱わない。詳細は[巡回282](patrol-282.md)。
+- さらに後着した事業51–100代替P334 `5ed79b84687031c26e78c269a07d7f7310513a6b`（parent P333 `7d551ef6c958f7538670c88f63c65e6c5045d559`、`codex/returns/businesses-51-100-patrol334.md` blob `a5420ff7ed0d0147275d8a9302da5e65ba9ac9ab`）を別cutoffで実読。P334がHQ P289・B1 P302・B16 P301に記録されたP333識別子を参照する点を確認。代替laneのGit文書確認に限り、通常B51 lane・業務原票の検証ではない。詳細[巡回282](patrol-282.md)。
