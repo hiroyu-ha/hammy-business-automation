@@ -11007,3 +11007,40 @@ P210 cutoff表不一致とClarify項目4は未解決。B04/B06のowner/claim・�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得は推測で補っていない。
 
 **やりのこしたことは？（巡回339）** B04/B06のowner/claimと取引原票、item08 B01–B15の原典・locator・確認日・receipt・custodian、Clarify #4/5/6の訂正・private refs・job/ACK/検索証跡、P210/P283/P305/P329/P372等の訂正原典、指示中の不実在P337 SHAの出所、Windows原票11群/CMD1020、B51通常lane、P291のCORE収載、P316元画面、既存7 jobの運用証跡の取得・照合が残る。P338はHQ P325・Build P318に完全tuple収載済み。
+
+## 巡回340 — P339とHQ P326 / Build P319 cutoff照合
+
+### 前回完了・開始先端の照合
+
+巡回339完了本文の報告SHA `953d788b6b275eae4d0d311b229c34ef86e84719` は、開始時の `git ls-remote` による `codex/businesses-1-15-return` と一致した。fetch後HEADも一致。実Git履歴ではP339 `953d788b6b275eae4d0d311b229c34ef86e84719` の親がP338 `1aad7a28d9e10b12757542fc1189358903822292`。P338の`codex/returns/businesses-1-15.md` blobは `3b1f8a62691a0048ffd036a7533b8d6d7d491871`、P339の同path blobは `70ca038fd8e2525d7183f799218a7fd58ed37d1f`。P338のcommit author/committerと今回設定したidentityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+巡回338の完了報告として実在するSHAは `1aad7a28d9e10b12757542fc1189358903822292` で、巡回339開始時の自部門先端だった。巡回338指示文に記載されたP337 SHA `7c2e1f9daa4c1c5ba9a0caedaf2a9cbf6a4c8b0b1e` は取得済みobject databaseで解決できず、実在するP337 `753655b313e7d6e5edf07b7dc39e75be6d622b0e` と一致しない。このSHAの出所は引き続き未解消で、P337実SHAとして採用しない。
+
+開始時に測定・fetchした関係ref：
+
+| ref | 開始時SHA |
+|---|---|
+| `codex/businesses-1-15-return` | `953d788b6b275eae4d0d311b229c34ef86e84719` |
+| `codex/hq-return` | `e615f592ccab06fbe5f2addc98e24c5fe26f2ad8` |
+| `codex/build-out` | `4d0fd14babddf150d55912ddcfed3b0b97627562` |
+| `codex/businesses-16-50-return` | `cbe6da8e88382edf3059c8a152012f82b0b5a062` |
+| `codex/businesses-51-100-return` | `1aa073ad93760fde2e03bdf16c219b7239a69388` |
+| `codex/commercial-return` | `b905754f371ac96c66156c2c24b505e4941215a5` |
+| `codex/core-return` | `bb98cdf889707cf1a90b24015bf62a4364bdd4d4` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+
+### 指定開始cutoffとP339収載差
+
+| cutoff | commit / parent | 実読path — blob | P339の参照状態 |
+|---|---|---|---|
+| HQ P326 | `e615f592ccab06fbe5f2addc98e24c5fe26f2ad8` / P325 `238f058a703bf7301abd6501b36256f91034a50e` | `codex/returns/hq.md` — `23836a182e883a89fdb42f77c0b01d9d0c2d8266` | P326本文にP339の完全tupleを記録：SHA `953d788b6b275eae4d0d311b229c34ef86e84719`、parent P338 `1aad7a28d9e10b12757542fc1189358903822292`、path `codex/returns/businesses-1-15.md`、blob `70ca038fd8e2525d7183f799218a7fd58ed37d1f`。 |
+| Build P319 | `4d0fd14babddf150d55912ddcfed3b0b97627562` / P318 `6c569cbd12aaae09e492f1008ad90e7f7a2189d2` | `codex/returns/build-out/patrol-319.md` — `4e81966227c763a3741c43412f319734b0ae34b4` | P319開始表はB1 P338を記録。P319本文内をP339の完全SHAで検索したが該当記載なし。P339はP319の開始cutoff後であり、Buildへの収載はこの文書で確認できない。 |
+
+HQ P326はP339を後着の完全tupleとして確認している一方、Build P319のcutoff本文はP338まででP339を含まない。番号・cutoffの異なる記録を混ぜず、Build P319へのP339収載は未確認のまま扱う。どちらも公開文書のcutoff参照の確認で、業務原票、owner/claim、取引、受領、QAを裏付けるものではない。
+
+P210 cutoff表不一致とClarify項目4は未解決。B04/B06の現owner/claim・注文から受領/QAまでの原票、item08 B01–B15の行別一次原典、Clarify #4訂正commit/private ref inventoryおよび#5/#6全証跡、P283/P305/P329/P372等の訂正原典、Windows原票11群/CMD1020、B51通常lane、P291のCORE収載、P316元画面、既存7 jobの全履歴/receipt/宛先照合/安定記録も未取得・未確認のまま。CMD1020 `BLOCKED`維持。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得は推測で補っていない。
+
+**やりのこしたことは？（巡回340）** P339のBuild後続cutoff収載確認、指示文にある不実在P337 SHAの出所、B04/B06のowner/claim・取引原票、item08各行の原典・locator・確認日・receipt・custodian、Clarify #4/5/6の証跡、P210/P283/P305/P329/P372等の訂正原典、Windows原票11群/CMD1020、B51通常lane、P291のCORE収載、P316元画面、既存7 job運用証跡の取得・照合が残る。P339のHQ P326参照は確認済み。
