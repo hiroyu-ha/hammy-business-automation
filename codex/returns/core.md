@@ -10196,3 +10196,36 @@ CMD1020は`BLOCKED`を維持する。適合attestation、issuer ACK、拒否exec
 STOP・HOLD50を維持し、対外送信・応募・投稿・納品、判定変更、PASS格上げは行っていない。未取得・未確認の内容を推測で補っていない。
 
 **やりのこしたことは？（巡回338）** Windows原票11群とprivate manifest/receiptの受領・群別照合および独立受領数の確認、CMD1020のattestation・issuer ACK・拒否execution原票・receiver側確認、P210 cutoff不一致とClarify項目4の訂正根拠、P214/P283等の訂正原典、P266/P267権威時点記録、owner/claim記録、既存7 jobのread-only証跡と7日安定証跡、CORE item 16/19の権威記録、商業tracker一次原票、通常事業51–100 laneの正規ref・本文、P325の番号・parent説明差の訂正原典。
+
+## 巡回340 — 後着cutoffと証跡の継続照合（2026-12-04）
+
+### 前回完了本文と開始先端
+
+巡回339完了本文の新先端SHA `7ad9f00460662d058a208248d6943b00df12f317` は、開始時に指定URLへの `git ls-remote` で測定した `refs/heads/codex/core-return` と一致した。fetch後のローカル先端も同じSHAだった。巡回339はP338 `af70748d2d7e6817b39247941fbef3ea884bfd3c` をparentとする。
+
+### 公開文書のcutoff別照合
+
+fetch後に読んだ各レーンの先端は次のとおり。これは各レーンの文書cutoffであり、同時点の業務証跡や互いに同一のcutoffを示すものではない。
+
+| レーン/cutoff | commit / parent | 実読path — blob | P339の参照確認 |
+|---|---|---|---|
+| HQ P314 | `ad9160f7d83b49b8e37e8427fd9bf8e86bb964f4` / P313 `1e98a79281a328f2770c76cf219c395943cd62b6` | `codex/returns/hq.md` — `6d08e6727afcb91fb7b0f19588a3cb6e918c8b12` | 完全tupleあり。commit、P338 parent、path、blobを記録。P325番号/parent差、P210、Clarify #4は未解決と記載。 |
+| Build P308 | `22edbe3d6ca61052e969b1a1b22834aa8ea3d2f9` / P307 `2a1b388c7f72a07fdd15daf9ec611e0c2a1b1ed6` | `codex/returns/build-out/patrol-308.md` — `caea7a99995db3d971af738b16735fc1756806bd` | 完全tupleあり。commit、P338 parent、path、blobを記録。Windows/CMD1020証跡未取得、P210・Clarify #4未解決。 |
+| 事業1–15 P331 | `38c7f7dbcbaa6635df4e10351107dced3213f209` / P330 `7a0574208ce265fd0f18ee4a62946c332ec147cf` | `codex/returns/businesses-1-15.md` — `085d3da4da86d077de99dba049601a1a90349630` | 本文にP339 SHAは見当たらず、完全tuple収載は未確認。 |
+| 事業16–50 P327 | `67cc1963b0f10ee87770e72437529fe99000308d` / P326 `274eae49b17ce7fd8ec840ff20a508610a83fab9` | `codex/returns/businesses-16-50.md` — `a842b2fedab7c483bfef6bf5f17d3ca4fe93fe7f` | P339 SHAへの言及はあるが、P339のpath/blob完全tupleは確認できない。 |
+| 事業51–100代替 P366 | `f5336535c5f2b6c1797cb0f1ff96b061d879c160` / P365 `3bd5d6d873b0acba69897e710ba501aa0af600ca` | `codex/returns/businesses-51-100-alt.md` — `69a0c553efbe16d02160715ce28849ac15a06954` | Git commit時刻は17:36:34 JSTでCORE P339（17:37:21 JST）より前。P339後着cutoffとしては扱えない。通常事業51–100 laneの確認でもない。 |
+| 商業 P325 | `0bdc9a80997041bb72f19cfa6916dcb67ab002dd` / P324 `c06efe5b62df481b9d14d709498314298848dc75` | `codex/returns/commercial-owner-handoff.md` — `75ad6605e3433db7eed53789fcedc07d5ae191bf` | 本文にP339 SHAは見当たらず、完全tuple収載は未確認。tracker正本・custodian・公式照合日の一次原票も未取得。 |
+
+以上は公開Git文書の本文とGit親子/path/blobの確認範囲に限る。P339が文書に見当たらないことを、他の後続cutoffや業務上の確認へ一般化しない。
+
+### Windows原票・未取得証跡
+
+今回fetchした公開返却からWindows原票11群またはprivate manifest/receiptの新規受領は確認できなかった。独立した受領件数は計測できていないため、今回の実測件数を0/11や3/8とは記さない。各群の原本、hash、size、取得UTC、run/cycle、execution ID、snapshot/mappingの照合は未了であり、群別受領内訳も権威ある受領記録なしには確定しない。
+
+CMD1020は`BLOCKED`維持。適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。P210 cutoff表不一致とClarify項目4は未解決で、訂正原典・訂正commit・private ref一覧を確認できていない。P214/P283等の訂正根拠、P266/P267の権威時点記録、owner/claimの権威記録、CORE item 16/19の権威資料も未取得。
+
+既存7 jobのread-only履歴、receipt、設定監査、宛先側照合、独立重複照合、7日安定証跡は新たに確認できていない。商業tracker一次原票と通常事業51–100 laneの正規ref・本文も未確認。jobや既存未送信キューには触れず、job操作・実行、キューの閲覧・編集・送信・削除・再送をしていない。
+
+STOP・HOLD50を維持した。対外送信・応募・投稿・納品、判定変更、PASS格上げはしていない。P210 cutoff不一致とClarify項目4は未解決のまま。未取得事項を推測で補っていない。
+
+**やりのこしたことは？（巡回339）** Windows原票11群とprivate manifest/receiptの受領・群別照合（hash/size/取得UTC/run-cycle/execution ID/snapshot/mapping）と独立受領数の確認、CMD1020のattestation・issuer ACK・拒否execution原票・receiver側確認、P210・P214・P283等の訂正根拠、Clarify項目4の訂正commit/private ref一覧、P266/P267権威時点記録、owner/claim記録、既存7 jobのread-only証跡と7日安定証跡、CORE item 16/19の権威記録、商業trackerの一次原票、通常事業51–100 laneの正規ref・本文、P325番号/parent差の権威訂正原典。
