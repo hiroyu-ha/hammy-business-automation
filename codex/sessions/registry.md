@@ -3977,3 +3977,7 @@ Build P315報告`380e779c69d0c485a070777ec2c043b45b346c1d`は開始時ls-remote�
 巡回346：Build P345 `3804dc6053acd010b3e34ae46abb04db44ad9f96` は開始ls-remoteと一致。HQ P352、B1/B16 P364、B51代替P409、商業P355、CORE P375を開始cutoffとして本文・parent/blob照合。読了後CORE P376 `46fd5c93913ea6e79bdaec8243a88682cd1dca25` を後着cutoffで別記。P210/Clarify #4未解決、B51通常lane未確認。詳細`codex/returns/build.md` 巡回346節。
 
 巡回346追加後着：CORE P376読了後の再測定でHQ P353 `37feea513935ac948f7dc40553fb1f3d478ef533`（親P352、`codex/returns/hq.md` blob `4c6a49a2c0142edf28092327a793c54add8f71b6`）へ前進。別cutoffで実読し、以後の再測定では追加前進なし。
+
+巡回347：Build P346 `a7c8d414511f648c75f04aa9198a2b5275a32109` は開始ls-remoteと一致。HQ P353、B1/B16 P364、商業P355、CORE P376は前回既読cutoffから先端不変。B51代替先端 `e6166eb36cd27891120e32c3c273e4a5d0e2d870` は次回対象P410相当として本文未読・未検証。詳細`codex/returns/build.md` 巡回347節。
+
+巡回347追加後着：HQ P354 `ad07bb99d2164ed4ddf21300f8eee0b5c087a8f2`（親P353、`codex/returns/hq.md` blob `13e11304306e65d0f9b2e620728dd84919c401a6`）を本文照合。再測定でB1 P365 SHA `6d1a08e41093d2258f8a59f639c35c5bdf577938`、商業P356 SHA `7ae6a736535fc4077a93393aeb98048b731f6b86`、B51 P410相当SHA `e6166eb36cd27891120e32c3c273e4a5d0e2d870` を確認したが次回扱いで本文未読。

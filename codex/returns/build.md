@@ -268,3 +268,40 @@ P210 cutoff表不一致とClarify項目4は未解決のまま維持。P210等の
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。queue、job、runner、モデル、設定の操作・変更なし。
 
 **やりのこしたことは？（巡回346）** P210 cutoff訂正原典と権威時点記録、Clarify項目4訂正commit/private全ref一覧、各部門owner/claim・業務原票・receipt/QA、B51通常laneの正規refと返却本文、Windows原票11群とCMD1020の独立証跡、7 jobの履歴/receipt/設定監査/独立重複照合、7日安定記録、商業trackerの正規所在・custodian・公式照合日、B16/Buildの参照・時刻差を解く訂正原典の取得・照合が残る。
+
+
+## 巡回347 — 巡回346照合と到着cutoffの確認（2026-12-05 JST）
+
+### 巡回346完了本文と開始時先端
+
+巡回346完了本文を実読し、報告SHA `a7c8d414511f648c75f04aa9198a2b5275a32109` と、開始時に `git ls-remote` で実測した `refs/heads/codex/build-out` が一致することを確認した。前回BuildはP345 `3804dc6053acd010b3e34ae46abb04db44ad9f96` の子。開始時のHEAD author/committerとrepo-local identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+開始時にBuildと各部門refを実測後fetchし、巡回346で既読のcutoffと比較した。開始時cutoff・既読状況は以下のとおり。
+
+| レーン | 今回開始時の実測先端 | 巡回346での状態 | 巡回347での扱い |
+|---|---|---|---|
+| Build | P346 `a7c8d414511f648c75f04aa9198a2b5275a32109` | 前回報告SHAと一致 | 巡回346完了本文を基準として照合。 |
+| HQ | P353 `37feea513935ac948f7dc40553fb1f3d478ef533` | 巡回346の後着cutoffとして既読 | 今回は先端不変。新規cutoffとして重複収載しない。 |
+| 事業1–15 | P364 `77c39df19c5bd9b84c0d42dccd5a8744b5652ea4` | 開始cutoffとして既読 | 今回は先端不変。P365の新着は確認できず。 |
+| 事業16–50 | P364 `2fdf004f9f1a2aa720270716d0d49891bbb281e1` | 開始cutoffとして既読 | 今回は先端不変。P365相当の新着は確認できず。 |
+| 事業51–100代替 | `e6166eb36cd27891120e32c3c273e4a5d0e2d870` | P409 `d138d1a899345cdb71acc7bc4e99bccfd228567d`まで既読 | 新先端SHAのみ観測。指示どおりP410相当は次回扱いとし、本文未読・親/path/blob未確認。 |
+| 商業 | P355 `abee356e5bd014f65094ea223cf745a2a322e447` | 開始cutoffとして既読 | 今回は先端不変。P356の新着は確認できず。 |
+| CORE | P376 `46fd5c93913ea6e79bdaec8243a88682cd1dca25` | 巡回346の後着cutoffとして既読 | 今回は先端不変。P377相当の新着は確認できず。 |
+
+HQ P353は番号上は今回指示に挙げられているが、既に巡回346の読了後cutoffとして本文・parent/path/blobを照合済みで、今回新たに到着した変更ではない。事業1–15 P365、事業16–50 P365相当、商業P356、CORE P377相当は今回の `git ls-remote` で見つからなかった。事業51–100代替の先端 `e6166eb36cd27891120e32c3c273e4a5d0e2d870` はP410相当の次回対象とされているためfetch・本文読了をせず、未読・未検証として区別した。これは本文照合済みのP409と混ぜていない。
+
+最初の再測定で上記cutoffからの追加前進として確認できたのはB51代替refだった。その後のコミット前再測定ではHQ・B1・商業も前進していた。Buildは引き続き `a7c8d414511f648c75f04aa9198a2b5275a32109`。P353は前回巡回346の後着として既読済みで、今回の新規到着ではない。P365、P365相当、P410相当、P356、P377相当の到着は指示に従い次回cutoffまたは未到着として扱い、本文未読のものはSHAのみ記録した。巡回346完了本文での強化14非該当確認は前回確認済み事項として引き継ぎ、判定を追加・変更していない。
+
+### 再測定後の追加cutoff・次回留保
+
+コミット前の再測定でHQ refがP353からP354へ前進したため、P354を別cutoffとしてfetch・実読した。HQ P354 `ad07bb99d2164ed4ddf21300f8eee0b5c087a8f2` はHQ P353 `37feea513935ac948f7dc40553fb1f3d478ef533` の子、Git時刻2026-12-05 01:30:21 JST、`codex/returns/hq.md` blob `13e11304306e65d0f9b2e620728dd84919c401a6`。本文・親・path/blobを照合した。HQ P354本文にはB51 P410相当についての公開tuple記載があるが、B51本体を読む代わりの独立確認にはしていない。
+
+同じコミット前再測定でB1 refは `6d1a08e41093d2258f8a59f639c35c5bdf577938`、商業refは `7ae6a736535fc4077a93393aeb98048b731f6b86` へ前進していた。これらはそれぞれP365とP356の次回対象として指定されているため、fetch・本文読了せずSHAのみを記録し未読・未検証とした。B51代替先端 `e6166eb36cd27891120e32c3c273e4a5d0e2d870` もP410相当として次回扱い・本文未読。B16はP364 `2fdf004f9f1a2aa720270716d0d49891bbb281e1` のままでP365相当の新着なし、COREはP376 `46fd5c93913ea6e79bdaec8243a88682cd1dca25` のままでP377相当の新着なし。これら未読cutoffの親、時刻、本文path/blobは確認していない。
+
+### 未解決事項と境界
+
+P210 cutoff表不一致とClarify項目4は未解決のまま維持。B51 P410相当の本文は今回未読であり、内容や親・変更path/blobを推測していない。P210訂正原典・権威時点記録、Clarify #4訂正commit/private全ref inventory、各部門の現owner/claim・業務原票・receipt/QA、B51通常laneの現行ref/本文/証跡、Windows原票11群およびCMD1020のissuer ACK・実行・receiver証跡（BLOCKED維持）、既存7 jobの履歴/receipt/設定監査/宛先側独立重複照合、7日連続安定記録、商業trackerの正規所在・custodian・公式照合日の一次資料、B16/Build参照・時刻差の訂正原典は未取得または未確認。
+
+STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。queue、job、runner、モデル、設定の操作・変更なし。
+
+**やりのこしたことは？（巡回347）** P210訂正原典・権威時点記録、Clarify項目4の訂正commit/private ref一覧、owner/claim・業務原票・receipt/QA、B51通常laneの返却、P410相当の本文照合（次回）、Windows原票11群/CMD1020証跡、既存7 jobの運用証跡と7日安定記録、商業trackerの正規情報、B16/Build参照差の訂正原典の取得・照合が残る。

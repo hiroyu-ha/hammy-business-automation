@@ -2355,3 +2355,7 @@ HQ P329、B1 P343、B16 P341、B51代替P386相当、商業P336、CORE P356の�
 巡回346の開始cutoffと後着CORE P376を確認。7日連続安定を裏付ける独立run/receipt/audit/宛先照合証跡はなく、日数加算なし。STOP/HOLD50・CMD1020 BLOCKED維持。詳細`../codex/returns/build.md` 巡回346節。
 
 巡回346後着HQ P353を別cutoff確認。7日安定の独立証跡はなく加算なし。STOP/HOLD50維持。
+
+巡回347：既読cutoffの先端に新しい運用証跡なし。B51代替の次回対象SHAは未読・未検証。7日安定の加算なし。STOP/HOLD50・CMD1020 BLOCKED維持。詳細`../codex/returns/build.md` 巡回347節。
+
+巡回347後着HQ P354を確認。B1 P365、商業P356、B51 P410相当は次回cutoffのため未読。P377相当COREなど未着分は未着。7日安定証跡の加算なし。

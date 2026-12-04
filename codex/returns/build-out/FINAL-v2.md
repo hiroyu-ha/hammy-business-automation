@@ -6040,3 +6040,7 @@ push前再測定で後着したB51代替P374 `e5158499c5c0f874d315e24b5a4f4f2a77
 巡回346：Build P345報告SHAは開始先端と一致。HQ P352、B1/B16 P364、B51代替P409、商業P355、CORE P375を開始cutoffで照合し、読了後のCORE P376を別cutoffで追記。P210・Clarify #4未解決、独立業務証跡なし、STOP/HOLD50維持。詳細`../build.md`。
 
 巡回346後着追記：CORE P376の後にHQ P353も別cutoffで実読（親P352、`codex/returns/hq.md` blob `4c6a49a2c0142edf28092327a793c54add8f71b6`）。以後の再測定で追加前進なし。
+
+巡回347：Build P346開始SHA一致。既読のHQ P353、B1/B16 P364、商業P355、CORE P376に新規前進なし。B51代替の新SHA `e6166eb36cd27891120e32c3c273e4a5d0e2d870` はP410相当・次回扱いで未読と区別。P210/Clarify #4未解決。詳細`../build.md`。
+
+巡回347後着HQ P354を別cutoffで本文/parent/blob照合。B1 P365・商業P356・B51 P410相当は次回指定によりSHAのみ記録し本文未読。B16 P365相当・CORE P377相当は未着。詳細`../build.md`。
