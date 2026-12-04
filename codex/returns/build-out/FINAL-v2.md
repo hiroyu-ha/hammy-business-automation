@@ -5731,3 +5731,7 @@ P210・既知参照差の訂正原典、Clarify項目4/private全ref、owner/cla
 巡回288完了SHA `7460c4c32c723ec8b40f943b029e867404726c07` と開始時Build先端が一致し、巡回288本文を実読・照合。完了cutoffはHQ P295、B1 P308、B51代替P343、商業P308、CORE P316。B16 P307はref上にcommit/bodyがあるが、実行中・完了未着の指示を維持し、完了cutoffはP306。B51通常laneはP209相当未確認。判定・PASS据置き、STOP/HOLD50維持。詳細 `patrol-289.md`。
 
 巡回289の作業中後着として事業51–100代替P344相当 `e2330e7b2b6b1f625f6ae7975f321d9faad21d1c`（親P343、本文blob `d602635bfb6a4212c8705061ac03ce52cc741831`）を実読した。タスク完了確認なしのため、指定された完了cutoff P343と分離。詳細 `patrol-289.md`。
+
+## 巡回290集約
+
+巡回289本文 `efc693d11bd7ec8d73583c3c5e22516c56bd72f3` と開始時`codex/build-out`先端の一致を確認し、HQ P296、B1 P308/P309、B16 P308、B51代替P344/P345、商業P308、CORE P317のGit本文cutoffを実読・別記した。P309/P345は作業中再測定後に観測した後着cutoff。Git本文の存在と画面上のタスク完了・業務原票・receipt/QAを区別し、未確認は未確認のまま。P210訂正原典、Clarify項目4/private全ref、owner/claim・業務原票、B51通常lane、Windows/CMD1020、7 job証跡、商業tracker正本は未取得。判定・PASS据置き、STOP/HOLD50維持。詳細は `patrol-290.md`。

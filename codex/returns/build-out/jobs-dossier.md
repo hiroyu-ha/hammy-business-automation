@@ -2006,3 +2006,7 @@ CORE P316後着本文も、Windows原票受領やCMD1020 issuer/execution/receiv
 今回読了したHQ・部門文書はcutoff参照と未取得状況を記載するもので、7 jobの全履歴・配信receipt・設定監査・宛先側独立重複照合・7日安定の新原票は確認できなかった。CMD1020 `BLOCKED`、安定日数据置き、ジョブ操作なし。詳細 `patrol-289.md`。
 
 B51代替P344相当の後着要旨もjob履歴・receipt・設定監査・宛先側照合・7日安定の新原票を示さない。安定日数据置き、job操作なし。
+
+## 巡回290
+
+今回実読したHQ・部門Git返却に、7ジョブの全履歴、配信receipt、設定監査、宛先側独立重複照合、7日連続安定を新たに裏づける原票はない。ジョブ状態・安定日数は更新せず、job/queue/runnerを操作していない。CMD1020は`BLOCKED`維持。詳細は `../returns/build-out/patrol-290.md`。

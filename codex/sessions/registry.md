@@ -3666,3 +3666,7 @@ Build P280完了SHA/本文blob一致を確認後、HQ P287を別cutoffで実読�
 巡回288完了SHA `7460c4c32c723ec8b40f943b029e867404726c07` は開始時Build先端と一致。HQ P295、B1 P308、B51代替P343、Commercial P308、CORE P316を完了cutoffとして照合。B16 P307のref本文は読了したが実行中・完了未着扱いを維持し、P306を最新完了cutoffとした。B51通常laneは未確認。詳細 `../returns/build-out/patrol-289.md`。
 
 作業中後着refにB51代替P344相当 `e2330e7b2b6b1f625f6ae7975f321d9faad21d1c` があり、`businesses-51-100-alt.md` blob `d602635bfb6a4212c8705061ac03ce52cc741831` の追加要旨を実読。完了表示未確認につき別cutoffに分離。通常laneの返却は未確認。詳細 `../returns/build-out/patrol-289.md`。
+
+## 巡回290 集約cutoff
+
+巡回289完了SHA `efc693d11bd7ec8d73583c3c5e22516c56bd72f3` は開始時build-out先端と一致。HQ P296、B1 P308/P309、B16 P308、B51代替P344/P345、商業P308、CORE P317を実読し、初回cutoffと後着P309/P345を区別して登録した。各commit・parent・path/blobは `../returns/build-out/patrol-290.md` に記録。B51通常laneは未確認。判定変更・PASS格上げなし。
