@@ -10229,3 +10229,36 @@ CMD1020は`BLOCKED`維持。適合attestation、issuer ACK、拒否execution原�
 STOP・HOLD50を維持した。対外送信・応募・投稿・納品、判定変更、PASS格上げはしていない。P210 cutoff不一致とClarify項目4は未解決のまま。未取得事項を推測で補っていない。
 
 **やりのこしたことは？（巡回339）** Windows原票11群とprivate manifest/receiptの受領・群別照合（hash/size/取得UTC/run-cycle/execution ID/snapshot/mapping）と独立受領数の確認、CMD1020のattestation・issuer ACK・拒否execution原票・receiver側確認、P210・P214・P283等の訂正根拠、Clarify項目4の訂正commit/private ref一覧、P266/P267権威時点記録、owner/claim記録、既存7 jobのread-only証跡と7日安定証跡、CORE item 16/19の権威記録、商業trackerの一次原票、通常事業51–100 laneの正規ref・本文、P325番号/parent差の権威訂正原典。
+
+## 巡回341 — P340の後続cutoffと未取得証跡（2026-12-04）
+
+### 巡回340完了と開始先端の照合
+
+巡回340完了本文の新先端 `591c513e5a4fea39f42c7fe4a540703b932c4fe4` は、開始時の指定URLへの `git ls-remote` で測定した `refs/heads/codex/core-return` と一致した。fetch後のローカル先端も一致し、巡回340はP339 `7ad9f00460662d058a208248d6943b00df12f317` の子である。
+
+### 取得した後続公開cutoff
+
+開始先端測定の後にfetchで確認した各レーンの公開先端は次のとおり。commit時刻はGit metadataであり、画面上の完了時刻や業務証跡ではない。
+
+| レーン/cutoff | commit / parent | 実読path — blob | P340について確認した範囲 |
+|---|---|---|---|
+| HQ P315 | `6ef5f8f27acf64f1725d652a4628f97dbf665058` / P314 `ad9160f7d83b49b8e37e8427fd9bf8e86bb964f4` | `codex/returns/hq.md` — `0b0bf212be1619a52b91450e780979693e3c6040` | P315はGit時刻17:46:19でP340より前。P340後着cutoffとは扱わない。 |
+| Build P309 | `71b19c2e5e1fbf29cebfb513e48318916302e973` / P308 `22edbe3d6ca61052e969b1a1b22834aa8ea3d2f9` | `codex/returns/build-out/patrol-309.md` — `e3d811e507e2a7a62be85c609014b06cd077585a` | P340（`591c513e…`、parent P339、core.md blob `0ba8b316367345b7542cf8ea32d329afc8996eb2`）の完全tupleを記録し、本文を実読した旨を記載。P210/Clarify #4未解決、Windows/CMD1020証跡未取得。 |
+| 事業1–15 P332 | `189f2214ac5b6f53a6168970c54ee5f77871d5e8` / P331 `38c7f7dbcbaa6635df4e10351107dced3213f209` | `codex/returns/businesses-1-15.md` — `5f1a1884a32e7d394ad604708240ea8255d18c40` | Git時刻17:46:24でP340より前。P340後着cutoffではない。 |
+| 事業16–50 P328 | `f014705129770b6cd552f492fc8359035dea1779` / P327 `67cc1963b0f10ee87770e72437529fe99000308d` | `codex/returns/businesses-16-50.md` — `e418f8c0444ca2511ec738fc3fbea0443a59f0c3` | P340の完全tupleを記録し、P340のcutoff表にB16 P327のcommit・parent・path/blob tupleがあると記載。いずれも公開Git文書上の参照。 |
+| 事業51–100代替 P368 | `719f2298f024fd348d22d9606eebb7d575d4bee4` / P367 `72e20d73e00ce81ed258d42cd910595ccfc05c03` | `codex/returns/businesses-51-100-alt.md` — `a5914b1b3fef1008f3b5a66515385556123be76c` | Git時刻17:46:50でP340より前。P340後着確認ではなく、通常事業51–100 laneの証明でもない。 |
+| 商業 P326 | `465f5c2b431c0ba969aadda62b5bdfb0ffbd4db3` / P325 `0bdc9a80997041bb72f19cfa6916dcb67ab002dd` | `codex/returns/commercial-execution.md` — `4d6974708ed2651dada0df75b3424bc04f4fa9d8`; `codex/returns/commercial-owner-handoff.md` — `93d0e6fbe5dbd24225635fc14a23b23f5c9dc95e`; `divisions/commercial-execution.md` — `440b21f15aeebea8f9195ff89b18c5a4ac885641` | P340を後着として読了。Commercial P325はowner-handoff blobだけのpartial参照で、execution/divisionを含む完全tupleではない。公式tracker等の一次原票は未取得。 |
+
+Build P309とB16 P328でP340のcommit/parent/path/blob tupleを確認した。Commercial P326もP340に言及するが、同文書がP325について明記するのはhandoffのpartial参照であり、完全tupleとは区別する。HQ P315、B1 P332、B51代替P368はGit時刻がCORE P340（17:47:10 JST）より前なので、P340の後続収載判定には使わない。これらは公開Git上のcutoff/記載確認に限定し、業務の独立検証・受領確認とは扱わない。
+
+### 原票・未取得事項と制約
+
+今回の公開文書確認でWindows原票11群またはprivate manifest/receiptの新規受領を確認できず、独立受領数も測定していない。したがって0/11や3/8を今回の実測値として扱わない。11群それぞれの原本、hash、size、取得UTC、run/cycle、execution ID、snapshot/mapping照合は未了で、群別の受領内訳も未確認のまま。
+
+CMD1020は`BLOCKED`を維持。適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。P210 cutoff表不一致およびClarify項目4は未解決であり、訂正原典・訂正commit・private ref一覧は未取得。P214/P283等の訂正原典、P266/P267の権威時点記録、owner/claim記録、CORE item 16/19の権威資料、商業trackerの正規所在/custodian/公式照合日原票、通常事業51–100 laneの正規ref・本文も未取得または未確認。
+
+既存7 jobの履歴・receipt・設定監査・宛先側独立照合・重複照合・7日安定証跡をread-only資料から確認できていない。job操作・実行はしていない。既存未送信キュー1件は開かず、編集・送信・削除・再送もしていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品、判定変更、PASS格上げなし。P210とClarify項目4は未解決のまま扱い、未取得・未着を推測で補っていない。
+
+**やりのこしたことは？（巡回340）** Windows原票11群/private manifest/receiptの受領と群別hash・size・取得UTC・run/cycle・execution ID・snapshot/mapping照合、独立受領数の確認、CMD1020のattestation・issuer ACK・拒否execution原票・receiver側確認、P210 cutoff不一致・Clarify項目4・P214/P283等の訂正原典、P266/P267とowner/claimの権威記録、既存7 jobのread-only履歴・receipt・監査・宛先/重複照合・7日安定証跡、CORE item 16/19の権威資料、商業tracker一次原票、通常事業51–100 laneの正規ref・本文の確認。
