@@ -2126,3 +2126,9 @@ HQ・部門cutoffとB51代替P363の本文を確認したが、既存7 jobのrun
 今回読了したHQ・部門Git文書に既存7 jobの履歴・配信receipt・設定監査・宛先側独立重複照合または7日連続安定を証明する新たな運用原票はなかった。Windows原票11群とCMD1020 issuer/execution/receiver証跡も未取得。CMD1020 `BLOCKED`維持。job/queue/runnerの変更・実行なし。詳細 `patrol-306.md`。
 
 後着HQ P312・商業P324も既存7 jobの新しい実行/receipt/audit/宛先照合証跡ではない。7日安定記録なし、job操作なし。詳細 `patrol-306.md`。
+
+## 巡回307
+
+HQ・部門Git文書と後着cutoffを確認したが、既存7 jobの全履歴・配信receipt・設定監査・宛先側独立重複照合の新しい原票なし。7日安定記録未取得、日数加算なし。Windows原票11群・CMD1020証跡なし、CMD1020 `BLOCKED`。job/queue/runner変更・実行なし。詳細 `patrol-307.md`。
+
+後着HQ P313にも既存7 jobのrun/receipt/audit/宛先照合や7日安定を示す独立証跡はない。job操作なし。詳細 `patrol-307.md`。

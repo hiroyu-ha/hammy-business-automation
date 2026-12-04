@@ -189,3 +189,9 @@ HQ P310、B1 P327、B16 P324、B51代替P362/P363、Commercial P322、CORE P335�
 HQ/部門の開始cutoffと後着cutoffを公開Git上で照合したが、P210・Clarify項目4・業務原票/owner/claim・Windows/CMD1020・job/tracker証跡に新たな権威証拠は得られなかった。B16提示SHAの番号対応（P325とP324）も未解決。既存20項目の判定変更・PASS格上げなし。STOP/HOLD50維持、CMD1020 `BLOCKED`。詳細 `codex/returns/build-out/patrol-306.md`。
 
 後着HQ P312・商業P324も確認したが、一次証跡による解消なし。判定変更・PASS格上げなし。詳細 `codex/returns/build-out/patrol-306.md`。
+
+## 巡回307
+
+開始cutoffとB51代替P365相当・CORE P338の後着を区別して確認。B16 P324/P325のSHAと親子はGit上で対応確認したが、過去の誤記元は未確認。P210/Clarify #4・業務証跡の新規解消なし。20項目判定変更・PASS格上げなし。STOP/HOLD50維持、CMD1020 `BLOCKED`。詳細 `codex/returns/build-out/patrol-307.md`。
+
+後着HQ P313でも一次証跡による項目解消なし。B16 SHA親子を文書参照として記録したが、業務判定は変更しない。PASS格上げなし。詳細 `codex/returns/build-out/patrol-307.md`。

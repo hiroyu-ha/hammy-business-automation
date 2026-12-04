@@ -5855,3 +5855,9 @@ P210・Clarify #4未解決。STOP/HOLD50維持、20項目のstatus据置き・PA
 巡回305報告SHA `dacccecedd73fbd6e145eb79b2e7a3d16ed2749a` は巡回306開始時のbuild-out実測先端と一致。開始cutoff HQ P311、B1 P328、B16提示SHA `61676b8e…`（ソース記載はP324）、B51代替P363、商業P323、CORE P336を照合。作業中後着B1 P329、B16 P325相当、B51代替P364相当、CORE P337も別cutoffとして読了した。P210 cutoff表とClarify項目4は未解決。未取得原票・証跡を推測で補わず、STOP/HOLD50と既存判定を維持。詳細は `patrol-306.md`。
 
 最終再測定後着のHQ P312 `9b1b9a270cbfc0d4f8616d872c5fa977c3fc22e8` と商業P324 `c06efe5b62df481b9d14d709498314298848dc75` も差分・parent・path/blobを別cutoffで照合。P323完全tupleはB1 P329にあり、B16 P325はpartial、B51代替P364はなし、CORE P337はSHA一覧のみ。詳細 `patrol-306.md`。
+
+## 巡回307集約（2026-12-04）
+
+巡回306報告SHA `ad378b72a56ed6b1a9acd169bbd2478385457b06` は開始時Build実測先端と一致。最新cutoff HQ P312、B1 P329、B16 P325、B51代替P364、商業P324、CORE P337を実読し、後着B51代替P365相当・CORE P338も別記。B51の更新pathは代替文書のままで通常laneの返却ではない。B16 P324 SHAとP325 SHAの対応を親子commitから確認したが、過去の誤記発生元は未確認。P210/Clarify #4未解決、STOP/HOLD50・判定据置き。詳細 `patrol-307.md`。
+
+さらに後着HQ P313 `1e98a79281a328f2770c76cf219c395943cd62b6` / parent P312 / `hq.md` blob `e0ff3ff9bbfd8863896d4b07f1bc484ed197b42f` を別cutoffとして実読。文書上でBuild P306・B16 P325とそのP324 parent関係を照合。業務原票の独立確認ではない。詳細 `patrol-307.md`。
