@@ -11099,3 +11099,30 @@ P210 cutoff表不一致とClarify項目4は未解決。B04/B06の現owner/claim�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。モデル・設定・job変更なし。
 
 **やりのこしたことは？（巡回342）** B04/B06原票、item08 B01–B15一次原典、Clarify #4/5/6証跡、P210/P283/P305/P329/P372等の訂正原典と不実在P337 SHAの出所、Windows原票11群/CMD1020、B51通常lane、P291のCORE収載、P316元画面、既存7 job証跡の取得・照合が残る。HQ P327でP340、HQ P328とBuild P321でP341の完全tuple収載は確認済み。
+
+## 巡回343 — P342のHQ/Build後続cutoff照合
+
+### 巡回342完了・開始先端の照合
+
+巡回342完了本文の報告SHA `afe0f924c91f546a5f16d5a4636c48c3cf0df439` は、開始時 `git ls-remote` の `codex/businesses-1-15-return` と一致した。fetch後HEADも一致。P342のparentはP341 `0167dfa6becbaa5fb3b08b3311fbc5597d4a9fa1`。P342時点の `codex/returns/businesses-1-15.md` blobは `5c8f1d57629a3dc1e9f7cfc16f593f278934a029`。identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 開始時実測refと指定cutoff
+
+開始時 `git ls-remote` で確認した関係refは自部門 `afe0f924c91f546a5f16d5a4636c48c3cf0df439`、HQ `8de838193e23e676d42808814d1986b2c67dd064`、Build `46e7e49685eb3d7fc5a6b3cdbd3845bd4a1e1ade`。そのSHAからfetchした。HQ先端はP329で、指定HQ P328 `b9017f05c979b40455a755b627ae9b39e46fee1d` はparentとして履歴内にある。Build先端はP321で、依頼対象Build P322は開始時refにない。
+
+| lane / cutoff | commit / parent | 実読path — blob | P341/P342参照の確認 |
+|---|---|---|---|
+| HQ P328（指定） | `b9017f05c979b40455a755b627ae9b39e46fee1d` / P327 `c4131c336f7477092679ed9a2b1c52907737b173` | `codex/returns/hq.md` — `9c0a51ee8a8e620d6d588f12f71710b1b3604191` | P341 `0167dfa6becbaa5fb3b08b3311fbc5597d4a9fa1` / parent P340 `45781b340496600328a5ad51c99c7e6e95bc1833` / path `codex/returns/businesses-1-15.md` / blob `cd3cb655e8154058749b6ccec0b10dbee80e5328` のtupleを記録。P342の作成前cutoff。 |
+| HQ P329（開始時最新） | `8de838193e23e676d42808814d1986b2c67dd064` / P328 `b9017f05c979b40455a755b627ae9b39e46fee1d` | `codex/returns/hq.md` — `1171209a3be8016b55505f791aa96806e75ae101` | 後着cutoffとしてP342 `afe0f924c91f546a5f16d5a4636c48c3cf0df439` / parent `0167dfa6becbaa5fb3b08b3311fbc5597d4a9fa1` / path `codex/returns/businesses-1-15.md` / blob `5c8f1d57629a3dc1e9f7cfc16f593f278934a029` を記録。実commit・parent・treeと一致。 |
+| Build P321（開始時最新） | `46e7e49685eb3d7fc5a6b3cdbd3845bd4a1e1ade` / P320 `7d143d3180ce45094050a651c30b24703f7c13ec` | `codex/returns/build-out/patrol-321.md` — `9c6660c3513065b075ffb44a70bed7e6910aa1a8` | 本文にP341の完全tupleを記録。P342の完全SHA `afe0f924…` は本文に見当たらず、Build P321でのP342収載は確認できない。 |
+| Build P322（指定） | 開始時refに未観測 | 本文・path/blob未取得 | 未着・未読。P322の内容や完了状態は推測しない。 |
+
+HQ P328・Build P321の作成cutoffではP342を確認対象にできず、HQ P329では後着P342の完全tupleを確認した。したがってP342はHQ P329に収載確認、Build P321では未確認、Build P322は未着・未読と区別する。P341はHQ P328とBuild P321に完全tuple収載されている。文書のtuple照合は公開Git記録の確認であり、業務原票、owner/claim、受領、QA/受入や画面完了を独立に証明するものではない。
+
+### 未取得・未解決事項
+
+P210 cutoff表不一致とClarify項目4は未解決のまま。B04/B06の現owner/claimと注文・提供・受領・QA/受入の正規原票、item08 B01–B15の行別一次原典・locator・確認日・receipt・custodian、Clarify #4訂正commit/private全ref inventoryと#5/#6の履歴・receipt・ACK・保存先検索証跡、P283/P305/P329/P372等の訂正原典および不実在P337 SHAの出所、Windows原票11群/CMD1020証跡、B51通常lane、P291のCORE後着収載、P316元画面、既存7 jobの全履歴・配信receipt・監査・宛先側独立照合・安定記録は未取得または未確認。CMD1020 `BLOCKED` 維持。未取得は推測で補わず、判定・PASS状態は変更しない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。モデル・設定・job変更なし。
+
+**やりのこしたことは？（巡回343）** Build P322の到着後実読とP342収載確認、B04/B06原票、item08 B01–B15の一次原典、Clarify #4/5/6の証跡、P210/P283/P305/P329/P372等の訂正原典と不実在P337 SHAの出所、Windows原票11群/CMD1020、B51通常lane、P291のCORE収載、P316元画面、既存7 jobの運用証跡取得・照合が残る。P342のHQ P329完全tuple収載は確認済み。
