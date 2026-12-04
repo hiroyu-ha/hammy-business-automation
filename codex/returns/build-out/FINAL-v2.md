@@ -6005,3 +6005,5 @@ push前再測定で後着したB51代替P374 `e5158499c5c0f874d315e24b5a4f4f2a77
 巡回332追加後着：事業16–50 P351 `ff1355fb4193e28fd70ea56c2f506f4233672c87`（parent P350、blob `7a8e4df55726d0b3a7ea32b57efb8e56df0f09cf`）がP350 cutoff self-checkをP350 tupleへ改訂。訂正commitは存在するが訂正理由の権威原典は未提示。後着CORE P365も別cutoff。P210/Clarify #4未解決。詳細`patrol-332.md`。
 巡回332後着HQ P341 `21ecfb65eb7347247135018446afc27aa0954f0b`を別cutoffで実読。P339のBuild P330 blob参照をP340で修正した公開記録あり、元の権威原典は未取得。P210/Clarify #4は未解決。詳細`patrol-332.md`。
 巡回332再測定後着：B1 P353 `d110659f425a22ab5f700042e127553c1d78c712`、B51代替P398相当 `acdc1032ac0acd82acdbb1c2e374436b19778449`を別cutoffで実読。通常lane・業務原票未確認。詳細`patrol-332.md`。
+巡回333開始cutoff6レーンを実読し、B16の巡回350自己表示／本部指示351の番号差を本文訂正なしで記録。後着B51代替P399は別cutoff。P210・Clarify #4未解決。詳細`patrol-333.md`。
+巡回333後着B1 P354 `25ea5925cbe9a01bcb8edd30a3b5a8eaa612018f`を別cutoffとして実読。P353の他レーン公開記載の有無を照合し、業務原票/QA証明とは区別。詳細`patrol-333.md`。

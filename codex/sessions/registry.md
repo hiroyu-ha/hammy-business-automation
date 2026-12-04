@@ -3942,3 +3942,5 @@ Build P315報告`380e779c69d0c485a070777ec2c043b45b346c1d`は開始時ls-remote�
 巡回332後着cutoff：CORE P365 `b827aff4aab09502441d56b2602e1fd81be40564`（parent P364、blob `e0616a660de57c5e494cde80cc4ef7de0d7636d2`）とB16 P351 `ff1355fb4193e28fd70ea56c2f506f4233672c87`（parent P350、blob `7a8e4df55726d0b3a7ea32b57efb8e56df0f09cf`）を実読。B16 P351の訂正commitは記録し、根拠原典未取得を併記。詳細`../returns/build-out/patrol-332.md`。
 巡回332後着HQ P341 `21ecfb65eb7347247135018446afc27aa0954f0b`を本文/parent/blob照合。P339参照値をP340で修正した公開記録を確認、原因原典は未取得。詳細`../returns/build-out/patrol-332.md`。
 巡回332再測定後着B1 P353 `d110659f425a22ab5f700042e127553c1d78c712`、B51代替P398相当 `acdc1032ac0acd82acdbb1c2e374436b19778449`を実読・別cutoff記録。詳細`../returns/build-out/patrol-332.md`。
+巡回333開始cutoff：HQ P341・B1 P353・B16 P351・B51代替P398相当・商業P347・CORE P365を本文/parent/path/blob照合。後着B51代替P399も別cutoffで実読。B16番号差を本文不変更で記録。詳細`../returns/build-out/patrol-333.md`。
+巡回333後着B1 P354 `25ea5925cbe9a01bcb8edd30a3b5a8eaa612018f`（parent P353、blob `4fc81b3f1b330fe206ba1066b3f51890859cf1f5`）を別cutoffで実読。詳細`../returns/build-out/patrol-333.md`。

@@ -337,3 +337,5 @@ HQ P334、B1 P349、B16 P345、B51代替P392相当、商業P341、CORE P360を�
 巡回332後着B16 P351はP350 cutoff記載を改訂、CORE P365は状態記録更新。訂正根拠原典・独立受入証跡・Windows原票は未取得。判定/PASS変更なし、STOP/HOLD50、CMD1020 `BLOCKED`。詳細`../codex/returns/build-out/patrol-332.md`。
 巡回332後着HQ P341 `21ecfb65eb7347247135018446afc27aa0954f0b`でP339のBuild P330 blob参照をP340が修正した公開記録を確認。P339の根拠原典・P210・Clarify #4は未解決。詳細`../codex/returns/build-out/patrol-332.md`。
 巡回332再測定後着：B1 P353 `d110659f425a22ab5f700042e127553c1d78c712` とB51代替P398相当 `acdc1032ac0acd82acdbb1c2e374436b19778449` を別cutoffで記録。通常lane・一次原票未確認、判定/PASS変更なし。詳細`../codex/returns/build-out/patrol-332.md`。
+巡回333：開始cutoff HQ P341・B1 P353・B16 P351・B51代替P398相当・商業P347・CORE P365を照合。B16本文の巡回350/本部指示351の番号差を記録（本文は変更せず）。後着B51代替P399を別cutoffで追記。判定/PASS変更なし、STOP/HOLD50・CMD1020 `BLOCKED`。詳細`../codex/returns/build-out/patrol-333.md`。
+巡回333後着：事業1–15 P354 `25ea5925cbe9a01bcb8edd30a3b5a8eaa612018f`を別cutoffで実読。P353の公開文書収載状況を照合、独立業務原票・QAとは区別。判定/PASS変更なし。詳細`../codex/returns/build-out/patrol-333.md`。

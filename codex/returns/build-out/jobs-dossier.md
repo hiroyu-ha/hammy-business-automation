@@ -2271,3 +2271,5 @@ HQ P328、B1 P342、B16 P339、B51代替P384、商業P335、CORE P355の公開�
 巡回332後着B16 P351・CORE P365から独立7 job履歴、receipt、監査、宛先照合証跡を新規確認できず。7日安定記録は加算なし、CMD1020 `BLOCKED`、job/queue/runner不操作。詳細`patrol-332.md`。
 巡回332後着HQ P341はBuild参照の公開記録修正であり、job履歴・receipt・監査・宛先照合の一次証跡ではない。安定記録加算なし。詳細`patrol-332.md`。
 巡回332後着B1 P353・B51代替P398相当にも7 jobの独立receipt・監査・宛先照合証跡なし。安定記録加算なし、CMD1020 `BLOCKED`。詳細`patrol-332.md`。
+巡回333 cutoffと後着B51代替P399に7 jobの履歴・receipt・設定監査・宛先照合の一次証跡なし。7日安定加算なし、CMD1020 `BLOCKED`。詳細`patrol-333.md`。
+巡回333後着B1 P354にも7 jobの履歴・receipt・設定監査・宛先照合の独立証跡なし。安定日数加算なし、CMD1020 `BLOCKED`。詳細`patrol-333.md`。
