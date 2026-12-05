@@ -12871,3 +12871,15 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。
 
 **やりのこしたことは？（巡回401）** P210訂正原典、Clarify項目4/5/6の証跡、B04/B06・item08原票とowner/custodian根拠、P214/P283/P305等訂正原典、Windows原票11群・CMD1020、P386完全tuple、B51通常lane、P291 CORE収載、既存7 job、CORE item 16/19、Commercial tracker、P383〜P401後続cutoff収載確認が残る。
+
+## 巡回402 — 巡回401完了本文・Git照合と未取得項目の再点検
+
+開始時の `git ls-remote --heads origin` で `codex/businesses-1-15-return` は `26cac67b1ac0b5b5a27f97e99695e62568aeb2fa`。巡回401報告SHAと一致し、fetch後HEADも一致した。巡回401 commitのparentは `2bf846439588b33184b181c1b48a0342942751c0`、subjectは `Record patrol 401 verification`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。`codex/returns/businesses-1-15.md` の巡回401時blobは `d755579d9513023917dcde1745b86314e35abe71`。その節を実読し、巡回400とのGit照合、未取得項目、P210/Clarifyの状態、境界条件を確認した。
+
+開始時の他レーン先端観測値：Build `113cbee6b151cd6e191118a5e2f7c666b4b61ae5`、HQ `5a384fbeb2d32b979a8a879e41052126647b2864`、事業16–50 `17b49a57787094da6f5dbe28ef05617350604aaf`、事業51–100 `11e3bab514cc63250c1cc2edeada551752b30c61`、Commercial `7c57f9275f1b0ea34352267c5d8950a9c29ec689`、CORE `ec25d51788509cabce0abf35c96ac62e21af5586`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。これらは先端SHAの観測のみで、他レーン本文・path/blobを実読・照合したものではない。P402の後続cutoff収載は未確認。
+
+未取得のまま引き継ぐ証跡：P210 cutoff不一致を解く独立時刻付き原典、Clarify項目4の訂正commit/private全ref inventory、項目5のjob全履歴・配信receipt・宛先側照合、項目6の全ACK・保存先別検索完了証跡、B04/B06の現owner・claimと注文・提供・受領・QA/受入を結ぶ原票、item08 B01–B15各行の最新一次原典・正式locator・確認日・receipt・実名custodian、P214/P283/P305等の訂正原典、Windows原票11群のmanifest/receiptとCMD1020根拠（`BLOCKED`維持）。これらの正規保管場所・所管役割・実名owner/custodianを裏付ける資料は未取得で、推測していない。P386完全tuple、B51通常lane、P291 CORE収載、既存7 jobのread-only証跡、CORE item 16/19、Commercial tracker、P383〜P402後続cutoff収載も未確認。
+
+P210 cutoff表不一致とClarify項目4は未解決。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回402）** 上記の未取得証跡、P386完全tuple、B51通常lane、P291 CORE収載、既存7 job、CORE item 16/19、Commercial tracker、P383〜P402後続cutoff収載の確認が残る。
