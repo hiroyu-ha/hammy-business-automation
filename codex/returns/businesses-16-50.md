@@ -12881,3 +12881,17 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回429相当）** P374/P373・P385/P386の訂正原典と完全tuple、P210 cutoff表とClarify #4の権威訂正原典/private ref全件inventory、P381の独立HQ検証、35事業の現行原票・owner/claim・receipt/QA、既存7 jobの履歴・監査・receipt・宛先照合・7日安定記録、Windows原票11群・CMD1020証跡、Commercial trackerの正本・custodian・公式照合日、B51通常レーンの独立証跡の取得・照合が残る。
+
+## 巡回430相当 — 巡回429相当完了本文と後続cutoffの再照合
+
+開始時の `git ls-remote` による `refs/heads/codex/businesses-16-50-return` は `7788a7457add378f0797039db4dc43446cdd54ab` で、巡回429相当の報告SHAと一致した。fetch後のHEADも同SHA。巡回429相当完了記録を実読し、Git実体でcommit `7788a7457add378f0797039db4dc43446cdd54ab` のparent `4e7b12ff91797855548be627d0bd17cc93ae92a0`、subject `Record patrol 429 completion verification`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、変更path `codex/returns/businesses-16-50.md`、blob `895a6f919f647e755e35a31c1d8f954f7d145caa` を確認した。完了SHA、本文、parent、path/blob、署名に不一致はなかった。
+
+再実測時のBuild先端はP410 `86e8d7e0d4e4a479575ce3b6e44ce05d2e7f1262`だったが、作業中に後着したBuild P411 `fca3be65ea4696e3b27d38a623f258491a4f2e06` を別cutoffとしてfetch・実読した。P411のparentは `86e8d7e0d4e4a479575ce3b6e44ce05d2e7f1262`、subjectは `Aggregate patrol 411 return verification`、変更path `codex/returns/build-out.md` のblobは `d924e39705a6622d31f883d6f7ed3c2a58d588d1`。P411のcutoff表にB16巡回428相当の完全SHA・parent・path・blobがあることを再確認した。これはBuild集約上の収載であり、巡回429相当の収載でも独立HQ検証でもない。
+
+他レーンの後続先端も再測定した。事業1–15 P428 `a472de144a0ea383593091b41ce037953880ea15`、B51代替P474相当 `bac4ee28cfca404ea0b75ae70b5ddd762cd486f7`、Commercial P419 `6a5228a5fe74e489e0ec77ab455036ff5bb8a09c`、CORE P441 `d3f8fc848bff08b640c4bb0989391c41faad27d4`、HQ P418 `762df1329a69904d74bfc0c834bb5c8d61ce4ce7` は前回記録の後着先端から変化していなかった。これらの各最新本文にもB16巡回429相当の完全SHA参照は確認できず、HQ P418にもP428相当の独立本文検証は確認できない。B51は代替レーンの返却であり、通常レーンまたは独立した業務証跡の代わりとはしない。開始cutoff・後着cutoff・Build集約・HQ独立検証を混同しない。
+
+本巡回で新たな業務原票、訂正原典、owner/claim、receipt/QA等の独立証拠は取得できなかった。番号差P374相当／P373相当およびP385相当／P386の訂正原典・完全tupleは未確認で未解決のまま。P210 cutoff表不一致とClarify #4の文書矛盾も未解決であり、訂正していない。35事業の現行原票・owner/claim・receipt/QA、P381独立HQ検証、既存7 jobの履歴・監査・receipt・宛先照合・7日安定記録、Windows原票11群・CMD1020、Commercial tracker正本・custodian・公式照合日、B51通常レーンの証跡は未取得または未確認のまま。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回430相当）** P374/P373・P385/P386の番号差・参照差を解く訂正原典と完全tuple、P210 cutoff表とClarify #4の訂正根拠/private ref全件inventory、P381の独立HQ検証、35事業の現行原票・owner/claim・receipt/QA、既存7 jobの証跡と7日安定記録、Windows原票11群・CMD1020、Commercial trackerの正本・custodian・照合日、B51通常レーンの独立証跡の取得・照合が残る。
