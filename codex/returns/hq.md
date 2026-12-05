@@ -14729,3 +14729,21 @@ Build P457本文および追加の巡回457記録を実読した。前回cutoff�
 P210 cutoff表不一致、Clarify項目4の文書矛盾、P391/P390番号差、P466のHQ収載に関する文書間の差は未解決のまま保持し、訂正原典なしに解消していない。商業P386とtracker正本/custodian/公式照合日の原票、B51通常レーン、各部門owner/claim・業務原票・receipt/QA、Windows原票11群とCMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録は未取得または未確認。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得事項は推測で補っていない。
 
 **やりのこしたことは？（巡回465）** P466 HQ収載差の権威原典、P210 cutoff訂正原典、Clarify項目4の根拠・訂正commit/private ref inventory、P391/P390の権威根拠、商業P386とtracker原票、B51通常レーン、各部門owner/claim・業務原票・receipt/QA、Windows原票11群/CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録が残る。
+
+## 巡回466 — 巡回465本文とBuild P458のGit照合
+
+### 前回完了本文・開始時先端
+
+開始時の `git ls-remote origin refs/heads/codex/hq-return` は `1be6a047745e0d58fd99e02312d529853ced499c` で、巡回465完了本文の報告SHAと一致した。巡回465 commitはparent `35d500f74e1f0b113b84d6ecccba265f7550655e`、subject `Record HQ patrol 465 verification`、変更path `codex/returns/hq.md`。本文を実読し、Build P457のparent/path/blob照合、P466のHQ収載差の未解決扱い、その他未取得項目を確認した。
+
+### 構築巡回458 — 指定SHAの独立照合
+
+開始時の `codex/build-out` 先端は指定Build P458 `129e182fd82eca2038e66e8be0e4508cb975e3ff` と一致した。parentはP457 `589f60de5c472dcd547d18f26a45ff1b89070d45`、subject `Aggregate patrol 458 lane returns`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathは `acceptance/checklist-20.md`、`codex/returns/build-out.md`、`codex/returns/build-out/FINAL-v2.md`、`codex/returns/build-out/checklist-proposal.md`、`codex/returns/build-out/jobs-dossier.md`、`codex/returns/build-out/patrol-458.md`、`codex/sessions/registry.md`、`operations/stability-ledger.md`。`codex/returns/build-out.md` のcommit-tree blob `a9cfdfd0b30d380de831e764f89c2e7e71c0e955` と追加本文 `codex/returns/build-out/patrol-458.md` のblob `ab65476fb8020247c979bab34efeb9c5da332608` は、各commit時点の内容を再hashした値と一致した。
+
+Build P458本文と追加の巡回458記録を実読した。巡回457でSHA-only・未検証だった6レーンのcommit・parent・path/blobを照合し、本文照合後のref前進を別cutoffとして分離する記録を確認した。P466/HQ収載の文書間差、P210、Clarify項目4、P391/P390、B51代替lane等は未解決として保持されている。Build/HQの参照収載を業務原票による独立検証とは扱わず、未取得情報を補っていない。
+
+### 未解決・未取得
+
+P210 cutoff表不一致、Clarify項目4の文書矛盾、P391/P390番号差、P466のHQ収載に関する文書間の差、B51代替lane/番号表記差は未解決のまま保持し、訂正していない。商業P386とtracker正本/custodian/公式照合日の原票、B51通常レーン、各部門owner/claim・業務原票・receipt/QA、Windows原票11群/CMD1020証跡、既存jobの履歴・receipt・監査・宛先側独立照合・7日安定記録は未取得または未確認。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回466）** P466のHQ独立検証とHQ収載差の訂正原典、P210 cutoff訂正原典、Clarify項目4の権威資料・訂正commit/private ref inventory、P391/P390番号差とB51代替lane/番号表記差の権威根拠、商業P386とtracker原票、B51通常レーン、部門別owner/claim・業務原票・receipt/QA、Windows原票11群/CMD1020証跡、既存jobの履歴・receipt・監査・宛先側独立照合・7日安定記録が残る。
