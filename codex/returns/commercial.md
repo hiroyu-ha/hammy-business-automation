@@ -515,3 +515,13 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？** 公式最新照合日と正規tracker/custodian/ACL・assignment/claim・field/audit原票の取得と本部照合。商業P386の検証。P210 cutoff表不一致とClarify項目4の権威原典・訂正根拠の確認。B51通常lane、Windows原票11群・CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡の確認。
+
+## 巡回421 — 巡回420完了本文と継続事項の照合
+
+作業開始時の `git ls-remote` は `codex/commercial-return` の先端を `f94ac0f94a00c44e63f9cb5d51a9b3c141868482` と示し、巡回420完了本文の報告SHAと一致した。fetch後HEADも一致。対象commit `f94ac0f94a00c44e63f9cb5d51a9b3c141868482` の親は `6a5228a5fe74e489e0ec77ab455036ff5bb8a09c`、subjectは `Record patrol 420 reconciliation`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathは `codex/returns/commercial.md`、commit時点のblobは `d67e770c580b497d067f722f308a55f4369a92e7`。巡回420節・完了本文・親commit・path/blobを実読・照合した。
+
+公式最新照合日は未取得のまま。商業P386は未検証の記載を維持し、検証済みとは扱わない。正規tracker/custodian/ACL、assignment/claim、公式照合日field・最新audit原票の取得と本部照合は未完了。P210 cutoff表不一致とClarify項目4（clarify-unknowns返却02項目4の文書矛盾）は未解決で、訂正原典なしに変更していない。今回、新しい一次原票・訂正根拠は確認していない。未取得情報は推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？** 公式最新照合日と正規tracker/custodian/ACL・assignment/claim・field/audit原票の取得と本部照合。商業P386の検証。P210 cutoff表不一致とClarify項目4の権威原典・訂正根拠の確認。B51通常lane、Windows原票11群・CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡の確認。
