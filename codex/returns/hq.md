@@ -14349,3 +14349,25 @@ Build P436の `codex/returns/build-out.md`（blob `865adc3a7fe0506477dab98acd6fc
 P210 cutoff表不一致、Clarify項目4の文書矛盾、P391/P390番号差は未解決。商業P412独立照合は未確認。推測による補完、判定変更、PASS格上げなし。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。
 
 **やりのこしたことは？（巡回444）** P210訂正原典、Clarify項目4の権威資料・訂正根拠、P391/P390番号差の権威根拠、商業P412独立照合に必要なtracker正本・custodian・claim・公式照合日の一次資料が未取得。各部門のowner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群・CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側照合・7日安定記録も未取得または未確認。
+
+## 巡回445 — 巡回444本文とBuild P437の照合
+
+### 前回完了本文・開始時先端
+
+開始時 `git ls-remote` の `codex/hq-return` は `1dc77949a22d7e1a6ad4b247ac54d4f597231ab3` で、巡回444報告SHAと一致した。巡回444 commitのparentは `48b501a7de1279bd0f9ee8fb82cc1698e4493ea5`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`、subjectは `Record HQ patrol 444 verification`、変更pathは `codex/returns/hq.md`。本文を実読し、P210・Clarify項目4の未解決、P448参照の確認範囲と業務証跡未確認の区別を確認した。
+
+### 構築巡回437 — 指定SHAのGit実体
+
+Build P437 `9f0466cd7aae7e12e2c21233524fb470df9babd1` は開始時のBuild先端と一致した。parentはP436 `83ca7c3c17fed69dfee51b00038ee24ae058de12`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`、subjectは `Aggregate patrol 437 lane returns`。変更pathは `acceptance/checklist-20.md`、`codex/returns/build-out.md`、`codex/returns/build-out/FINAL-v2.md`、`codex/returns/build-out/checklist-proposal.md`、`codex/returns/build-out/jobs-dossier.md`、`codex/sessions/registry.md`、`operations/stability-ledger.md`。`codex/returns/build-out.md` のcommit時blobは `dc53a81fceee7abfff046f9d6a8c1daf8698fe21` で、commitから取り出した内容を再hashした値と一致した。本文・parent・path/blobを照合した。
+
+### B16巡回448の参照範囲
+
+B16 P448 `8f90a8bdc61a8ba9458608d03a6649e3001e451a` のparent `c32722eb163b088938bccee97beba57358c8101c`、path `codex/returns/businesses-16-50.md`、blob `bba0d9abbf4bb5c257383c50ff1db654ebcde251` はGit実体と一致し、開始時B16先端の祖先だった。Build P437本文にはこのSHA・parent・path・blobのtupleが収載され、直前の巡回444記録で照合したBuild P431/P434の収載内容とも整合する。
+
+確認できたのはcommit tupleとBuild文書への収載まで。B16の業務原票、owner/claim、receipt/QA、およびHQ独立検証の根拠は確認しておらず、未確認として維持する。
+
+### 未解決・未確認事項
+
+P210 cutoff表不一致とClarify項目4の文書矛盾は未解決。P391/P390番号差も未解決で、商業P412の独立照合は未確認。未取得事項は推測で補わず、判定変更・PASS格上げなし。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。
+
+**やりのこしたことは？（巡回445）** P210訂正原典、Clarify項目4の権威資料・訂正根拠、P391/P390番号差の権威根拠、商業P412独立照合に必要なtracker正本・custodian・claim・公式照合日の一次資料が未取得。各部門のowner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群・CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側照合・7日安定記録も未取得または未確認。
