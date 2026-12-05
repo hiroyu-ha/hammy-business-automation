@@ -13263,3 +13263,15 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回436）** 上記の原票・訂正原典・履歴/receipt/ACK・locator/custodian・cutoff確認は未取得または未確認。P210とClarify項目4は未解決。巡回番号の対応関係も未確定。
+
+## 巡回437 — 巡回436完了本文・Git実体照合
+
+開始時 `git ls-remote --heads origin` は `codex/businesses-1-15-return = 54cb16c09b30079c09c25ca45098269bd1f3b1a6`。巡回436の報告SHAと一致した。fetchの `FETCH_HEAD` も同SHAであることを確認した。初回確認時に古いローカルHEAD（巡回435）を表示していたため、FETCH_HEADへ合わせ直して再確認した結果、巡回436 commitはparent `fb87b0f7a48a698526e73be9141488e1a926910e`、subject `Record patrol 436 verification`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、返却ファイル `codex/returns/businesses-1-15.md` のblob `0c201f2a1dc3c743f41071bf927ea5a59d264d54` と照合できた。本文も実読した。
+
+今回、新しい原票・他レーン完了本文・後続cutoff資料は取得していない。P210 cutoff表不一致、Clarify項目4の文書矛盾、巡回番号の対応関係は未解決・未確定のまま保持。未取得項目を推測で補完していない。
+
+引継ぎ対象は前回記録のまま：P208/P209/P210/P212の根拠資料・訂正原典、Clarify項目4の訂正原典/private ref inventoryおよび項目5/6の証跡、B04/B06取引・owner・claim・QA/受入原票、item08 B01–B15の行別原典とlocator等、Windows原票11群/CMD1020、P214/P283/P305等の訂正原典、P386完全tuple、B51通常lane、P291 CORE収載、後続cutoff確認、既存7 job、CORE item 16/19、Commercial tracker。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回437）** 列挙した原票・訂正原典・履歴/receipt/ACK・locator/custodian・cutoff確認は未取得または未確認。P210とClarify項目4は未解決。巡回番号の対応も未確定。
