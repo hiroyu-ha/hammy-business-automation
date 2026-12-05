@@ -12931,3 +12931,15 @@ P210 cutoff表不一致とClarify項目4の文書矛盾は未解決。STOP・HOL
 P210 cutoff表不一致とClarify項目4の文書矛盾は未解決。P386完全tuple、B51通常lane、P291 CORE収載、既存7 jobのread-only証跡、CORE item 16/19、Commercial tracker、P383〜P406後続cutoff収載は未確認。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回406）** P210・Clarify項目4/5/6、B04/B06・item08原票とowner/custodian根拠、P214/P283/P305等訂正原典、Windows原票11群・CMD1020、P386完全tuple、B51通常lane、P291 CORE収載、既存7 job、CORE item 16/19、Commercial tracker、P383〜P406後続cutoff収載の確認が残る。
+
+## 巡回407 — 巡回406完了本文・Git照合と継続点検
+
+開始時の `git ls-remote --heads origin` で `codex/businesses-1-15-return` は `378b40ef45d2081ea0bc31ff850c5cc9b78243b9`。巡回406報告SHAと一致し、fetch後HEADも一致した。巡回406 commitのparentは `62f5137f085c6bc980d8d0709e380479467f8e6d`、subjectは `Record patrol 406 verification`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。`codex/returns/businesses-1-15.md` の巡回406時blobは `ab0caa3623e4fe39ea31af2c7c501e51d0773f46`。その節を実読し、巡回405の照合、未取得の証跡別一覧、P210/Clarify項目4の未解決扱いと作業境界を確認した。
+
+開始時に観測した他レーン先端：Build `5bff93d6e50a557e6203734dfc4c516e4adc4f2e`、HQ `1347033d5ff071c780c5e70bdeaa624694ab836c`、事業16–50 `9dc844b5c2c1900bdbc0b19d4910c7b394077214`、事業51–100 `1dc65039be5743ac36a2d15adacff683a72a4874`、Commercial `c54d19a8ca3d4cab3d1d238bd3b7ecc347dfb5b9`、CORE `b733050200909cca41b20d8763a27e23fdca707a`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。これらはref先端値のみで、他レーン本文・path/blobの実読照合ではない。P407の後続cutoff収載は未確認。
+
+継続点検の結果、証跡は前回と同じく未取得のまま：P210 cutoff表不一致を解く独立時刻付き原典、Clarify項目4の文書矛盾訂正記録・commit/private全ref inventory、項目5の全job履歴・配信receipt・宛先側照合、項目6の全ACK・保存先別検索完了記録、B04/B06の現owner・claimと注文・提供・受領・QA/受入の原票、item08 B01–B15の最新一次原典・正式locator・確認日・receipt・実名custodian、P214/P283/P305等訂正原典、Windows原票11群manifest/receipt・CMD1020根拠（`BLOCKED`維持）。正規保管場所・所管役割・実名owner/custodianを裏付ける資料は取得できておらず、推測で補っていない。
+
+P210 cutoff表不一致とClarify項目4の文書矛盾は未解決。P386完全tuple、B51通常lane、P291 CORE収載、既存7 jobのread-only証跡、CORE item 16/19、Commercial tracker、P383〜P407後続cutoff収載も未確認。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回407）** P210訂正原典、Clarify項目4/5/6の証跡、B04/B06・item08原票とowner/custodian根拠、P214/P283/P305等訂正原典、Windows原票11群・CMD1020、P386完全tuple、B51通常lane、P291 CORE収載、既存7 job、CORE item 16/19、Commercial tracker、P383〜P407後続cutoff収載の確認が残る。
