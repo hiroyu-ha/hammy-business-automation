@@ -2011,3 +2011,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回442照合：Build開始先端 `18a528a2b8881a61a47e80bc930072dae9601212` は巡回441報告と一致。6部門の返却本文・parent・path/blobおよびCORE P471を確認。P455/P456/P457/P458のBuild収載cutoffをP438/P439/P440/P441・今回P442に分けて記録し、業務証跡/独立HQ検証とは区別。強化14非該当。読了後B51代替refはSHAのみ・未検証。P210・Clarify #4・P391/P390未解決、商業P386未検証、Windows原票11群Not retrieved、CMD1020 BLOCKED。
 
 巡回443照合：Build開始時 `d09b821e5a82c23d62ff8b4f1c8b8ac134b93ce6` は巡回442報告と一致。6レーンの本文・parent・path/blobを確認。代替P505でP504返却本文の照合を確認したが、通常B51 laneの証拠とは区別。強化14非該当。読了後のHQ/B51代替/CORE先端3件はSHAのみ・本文未検証。P210、Clarify #4、P391/P390未解決。商業P386未検証、Windows11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、判定変更なし。
+
+巡回444照合：Build開始先端 `819345165d8bff9dc84bed6e2a48088ee14c24e0` は巡回443報告と一致。指定6レーンの本文・parent・path/blobを照合。443で未検証だったHQ P450・B51代替P506・CORE P473の本文照合を完了。P505本文は代替レーン証拠であり通常B51 laneとは別。強化14非該当、読了後の前進なし。P210・Clarify #4・P391/P390未解決、P386未検証、Windows11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、判定変更なし。

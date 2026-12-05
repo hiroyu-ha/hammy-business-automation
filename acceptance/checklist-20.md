@@ -614,3 +614,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回442：指定6レーンとCORE P471の本文・parent・path/blobを照合。P455/P456/P457/P458はBuild P438/P439/P440/P441に順次tuple確認、P458は今回P442でも収載。返却側独立業務証拠とは区別。強化14非該当。読了後のB51代替refはSHAのみ・未検証。P210・Clarify #4・P391/P390未解決、商業P386未検証、Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、判定変更なし。
 
 巡回443：指定6レーンの本文・parent・path/blobを照合。代替B51 P505がP504本文を照合した記録を確認、通常laneの証拠とは区別。強化14非該当。読了後のHQ/B51代替/CORE先端はSHAのみ・未検証。P210・Clarify #4・P391/P390未解決、P386未検証、Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、判定変更なし。
+
+巡回444：6レーンの本文・parent・path/blobを照合し、巡回443で未検証だったHQ/B51代替/COREを本文確認。代替P505/P506は通常レーン証拠とは区別。強化14非該当。読了後前進なし。P210・Clarify #4・P391/P390未解決、P386未検証、Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、判定変更なし。
