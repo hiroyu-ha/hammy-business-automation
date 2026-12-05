@@ -1840,3 +1840,12 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 
 巡回377後着確認：B1 P395、B51代替P440相当、商業P386、CORE P407を別cutoffで照合。新規独立根拠なし。未取得項目・保留判定は維持。詳細：`codex/returns/build-out.md` 巡回377。
+
+
+巡回378照合：HQ P384、B1 P395、B16 P395相当、B51代替P440相当、商業P386、CORE P407を本文・parent/path/blobまで確認。P210・Clarify #4・番号差の訂正原典、owner/claim・業務原票・receipt/QA、B51通常lane、Windows11群/CMD1020、7 job証跡・7日安定、tracker正本は未取得/未確認。CMD1020 BLOCKED、判定/PASS変更なし、STOP/HOLD50維持。詳細：`codex/returns/build-out.md` 巡回378。
+
+
+巡回378追加後着確認：B1 P396、B16 P396相当、B51代替P441相当を本文・tuple照合。新規根拠なし。未取得・保留事項を維持。詳細：`codex/returns/build-out.md` 巡回378。
+
+
+巡回378後着補記2：HQ・商業・COREの進行refも本文・tuple照合。新たな原典・独立根拠なし。未解決事項を維持。詳細：`codex/returns/build-out.md` 巡回378。

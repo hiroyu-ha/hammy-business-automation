@@ -6110,3 +6110,12 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 
 巡回377後着補記：開始cutoff後のB16 P395相当に加えて、後着B1 P395・B51代替P440相当・商業P386・CORE P407も本文・tuple確認。後着4件にも強化14該当語なし。P210/Clarify #4・番号差と各独立証跡は未解決/未取得。詳細：`codex/returns/build-out.md` 巡回377。
+
+
+巡回378：巡回377報告SHA `0e66d521a9b42e194feffb782bb8e95fd9f701bb` は開始時Build先端と一致。HQ P384、B1 P395、B16 P395相当、B51代替P440相当、商業P386、CORE P407の本文・Git tupleを照合。強化14非該当。P210/Clarify #4・番号差・業務一次証跡は未解決/未取得、CMD1020 BLOCKED、STOP/HOLD50維持、判定/PASS据置き。詳細：`codex/returns/build-out.md` 巡回378。
+
+
+巡回378追加後着：作業中に進んだB1 P396、B16 P396相当、B51代替P441相当も本文・Git tupleを確認。新しい独立証跡なし、強化14非該当。詳細：`codex/returns/build-out.md` 巡回378。
+
+
+巡回378後着補記2：HQ `38b3e35e0e467bd2d78404d47fc9dc6f97b882b3`、商業 `b772f06f5a3f9da7226a530704e652e5e0eb0daa`、CORE `ae9ae36d47bdfdf80eea2b0d5d83d3640902745a` も別cutoffで本文・tuple確認。新規独立証跡なし。詳細：`codex/returns/build-out.md` 巡回378。

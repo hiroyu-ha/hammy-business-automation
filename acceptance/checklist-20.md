@@ -444,3 +444,12 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 
 巡回377後着補記：B1 P395、B51代替P440相当、商業P386、CORE P407も本文・Git tuple確認。新しい独立業務証跡なし。判定/PASS変更なし。詳細：`codex/returns/build-out.md` 巡回377。
+
+
+巡回378：6部門cutoffの本文とGit tupleを確認。返却本文は独立業務原票・owner/claim・receipt/QAの代替ではなく、それらは未取得/未確認。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持、判定/PASS変更なし。詳細：`codex/returns/build-out.md` 巡回378。
+
+
+巡回378追加後着：B1 P396、B16 P396相当、B51代替P441相当も実読・tuple照合。独立業務証跡なし、判定/PASS変更なし。詳細：`codex/returns/build-out.md` 巡回378。
+
+
+巡回378後着補記2：HQ・商業・COREの追加返却本文・tupleも照合。独立業務証跡なし、判定/PASS変更なし。詳細：`codex/returns/build-out.md` 巡回378。
