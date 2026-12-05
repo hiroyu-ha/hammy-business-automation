@@ -647,3 +647,8 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回454：指定6レーンの本文・parent・path/blobを照合し、453で未検証のHQ/B1/B51代替/商業/CORE本文を確認。強化14非該当。P466参照tupleの収載は独立HQ検証を意味しない。P210・Clarify #4・P391/P390未解決、P386未検証、B51通常lane未確認、Windows原票1–11 Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、外部送信・判定変更なし。
 巡回455の照合状態：指定6 cutoffsのcommit本文・parent・変更path/blobを確認。前回SHA-onlyだった5件の本文照合を完了。強化14非該当。P210・Clarify #4・P391/P390未解決、P386未検証。未取得事項で判定変更・PASS格上げなし。
 巡回456：指定6 cutoffのcommit本文・parent・変更path/blobを照合し、前回SHA-only 5件の本文確認を完了。強化14非該当。P210・Clarify #4・P391/P390・P466記述差未解決。P386未検証。判定変更・PASS格上げなし。
+巡回457：指定6 cutoffのcommit本文・parent・path/blobを照合、前回SHA-only 6件の本文確認を完了。強化14非該当。P466収載差・B51 ref分類差・P210・Clarify #4・P391/P390未解決、P386未検証。判定変更・PASS格上げなし。
+読了後に進んだHQ/B51/商業/CORE先端はSHA-only・本文未検証として区別。
+
+巡回457同期メモ：6部門の文書・Git tuple照合のみで、業務証跡を追加取得していない。項目状態・判定は変更せず、PASS格上げなし。P210とClarify項目4は未解決のまま。後続refはSHA-only・本文未検証として区分（詳細は`codex/returns/build-out/patrol-457.md`）。
+最終再測定でB1 `4c45357638a6e9da005181dcafa849bb2a3df515` も前進。SHA-only・本文未検証としてcutoff外に分離。
