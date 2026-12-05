@@ -12158,3 +12158,13 @@ Windows原票11群は受領数・群別内訳が未確認で、実原本/private
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4の文書矛盾は未解決のまま。
 
 **やりのこしたことは？（巡回418）** Windows原票11群・private manifest/receiptの受領確認と群別metadata照合、CMD1020証跡取得（BLOCKED維持）、P210 cutoff訂正原典、Clarify項目4の矛盾解消根拠・訂正commit/private refs、P214/P283等の訂正根拠、owner/claim権威記録、既存7 jobのread-only証跡と7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383後着HQ/B51本文の取得・照合が残る。
+
+## 巡回419 — 巡回418完了本文と原票追跡の照合
+
+作業開始時の `git ls-remote` 先端 `b733050200909cca41b20d8763a27e23fdca707a` は巡回418の報告SHAと一致し、fetch後のHEADも同一。P418の親はP417 `46ba334820c4475ee4c40281de5bebb9a3978745`、変更pathは `codex/returns/core.md`、P418 tree上のblobは `157db82c6148372947b19a5800480d0ae77c30af`。P418完了本文を実読し、報告SHA・親・path/blobと未取得事項を確認した。author/committerおよび作業identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+Windows原票11群は受領数・群別内訳が未確認で、実原本/private manifest/receiptおよび独立受領記録を確認できず、群別照合は未了。hash/size/取得UTC/run-cycle/execution ID/snapshot-mappingも未照合であり、未取得情報を推測で埋めていない。CMD1020は `BLOCKED` 維持。根拠原本または適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。既存未送信キューには触れていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4の文書矛盾は未解決のまま。
+
+**やりのこしたことは？（巡回419）** Windows原票11群とprivate manifest/receiptの受領確認・群別metadata照合、CMD1020証跡取得（BLOCKED維持）、P210 cutoff訂正原典、Clarify項目4の矛盾解消根拠・訂正commit/private refs、P214/P283等の訂正根拠、owner/claim権威記録、既存7 jobのread-only証跡と7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383後着HQ/B51本文の取得・照合が残る。
