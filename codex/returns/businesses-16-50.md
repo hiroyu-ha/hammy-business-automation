@@ -13631,3 +13631,30 @@ B16 P448 SHA `8f90a8bdc61a8ba9458608d03a6649e3001e451a` のparent `c32722eb163b0
 P210 cutoff表不一致、Clarify項目4（clarify-unknowns返却02項目4の文書矛盾）、P374/P373・P385/P386等の番号差、その他の参照差は訂正原典がなく未解決。特別5件を含む35事業の現行原票・現owner/claim・receipt/QA、private ref inventory、既存7 jobの履歴/receipt/監査/宛先側照合と7日安定記録、Windows原票11群・CMD1020証跡、Commercial tracker正本/custodian/照合日、B51通常laneの独立証跡は今回も取得していない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得事項を推測で補っていない。
 
 **やりのこしたことは？（巡回455相当）** HQ P427独立検証、P454の後続cutoffにおける完全tupleと本文実読の確認、P210・Clarify項目4・番号/参照差の訂正原典、35事業と特別5件の現行原票・named owner/claim・receipt/QA、private ref inventory、既存7 jobと7日安定証跡、Windows原票11群・CMD1020、Commercial tracker正本/custodian/照合日、B51通常laneの独立証跡はいずれも未取得または未確認。
+
+## 巡回456相当 — 巡回455本文と後着cutoffの自己点検
+
+### 前回報告・開始時先端の照合
+
+開始時の `git ls-remote origin refs/heads/codex/businesses-16-50-return` は `6203292f751ecea6c7674c0c44e35697d32251dc` で、巡回455相当の報告SHAと一致した。fetch後も同じ先端だった。Git実体はparent `c3e895e01b277060a1e07292a892c9a1db3cd0f3`、subject `Record patrol 455 verification`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、変更path `codex/returns/businesses-16-50.md`、blob `c66223e542573ebfe16a566a744471edf34c8c6b`。報告SHA、完了本文、commit metadata、path/blobを照合した。
+
+### 後着cutoff
+
+開始時の自部門先端照合後、各レーンのref再測定とfetchでさらに進んだ次の文書を、前回記録のcutoffと分けて実読した。
+
+| lane / cutoff | commit / parent / subject | path / blob | B16 `6203292f…` またはP454参照 |
+|---|---|---|---|
+| Build P437 | `9f0466cd7aae7e12e2c21233524fb470df9babd1` / `83ca7c3c17fed69dfee51b00038ee24ae058de12` / `Aggregate patrol 437 lane returns` | `codex/returns/build-out.md` / `dc53a81fceee7abfff046f9d6a8c1daf8698fe21` | P455 SHA `6203292f…` は本文に見つからず。P454 SHA `c3e895…` とそのparent・path/blobの記載はあるが、P454の完全tupleをcutoff表で確認できたとは扱わない。本文内には「B16 P454本文を確認した」とする記述もあるが、独立した確認範囲を示すtuple/証跡は未確認。 |
+| HQ P444 | `1dc77949a22d7e1a6ad4b247ac54d4f597231ab3` / `48b501a7de1279bd0f9ee8fb82cc1698e4493ea5` / `Record HQ patrol 444 verification` | `codex/returns/hq.md` / `eadc59d77e5b67c75f4831f94ba3f3644f52dc47` | B16 P455/P454の完全参照なし。HQ P427独立検証は未確認のまま。 |
+| B1–15 P454 | `4bc0a3aaf4accb8aa1faef47c2195c282f59e5fb` / `4cf447b17e12638914bac7ffa9fc7bd0fc58fe34` / `Record patrol 454 evidence follow-up` | `codex/returns/businesses-1-15.md` / `86cbc641734c96337fbf641414b10e43d9087745` | B16 P455/P454の完全参照なし。Drive上の候補格納場所・候補文書メタデータに触れるが、B16の業務原票やnamed owner/claim・receipt/QAを裏付けるものではない。 |
+| B51代替 P500 | `bdcb6a751739d95dfdc71c1f0ab9e4b720272aba` / `b664fc329928a18177fa8031311176777910b337` / `Reconcile patrol 499 and build records in patrol 500` | `codex/returns/businesses-51-100.md` / `0c7988a9440c357d992c0b4787dd867a43860aa0` | B16 P455/P454の完全参照なし。代替laneであり通常B51 laneの独立証跡ではない。 |
+| Commercial P445 | `8ba72fcc21cb0ff8042ac76c5dc3fee5b92ae981` / `6f76e1f279a3a294bdea27a7aa74f9a8c3350e01` / `Record patrol 445 self-audit` | `codex/returns/commercial.md` / `36a04e70fdd55d966f3cd1416fda9dc0ea8f4291` | B16 P455/P454の完全参照なし。tracker正本・custodian・公式照合日の一次資料未取得を継続。 |
+| CORE P467 | `98bffcb2e63f355d739448ad373acbd8cb6c10cc` / `edc042331c586923f392b22e8a3aff473355b6d8` / `Record patrol 467 evidence intake check` | `codex/returns/core.md` / `c58a9cbd892a099cbd176cd47220685d22d3f8e2` | B16 P455/P454の完全参照なし。Windows原票1–11未取得、CMD1020 BLOCKED、P210/Clarify #4未解決を継続。 |
+
+確認範囲は各公開返却文書とGit metadata/treeに限る。Build P437によるP454本文確認の記述は記録したが、そこにP454の完全なcommit/parent/path/blob tupleはなく、後続cutoffにおける完全収載と独立実読の範囲は未確認として維持する。P454の自部門Git本文自体は前回記録に存在するが、これを後続Build/HQによる独立検証の証明に読み替えない。P455 SHA `6203292f…` は今回実読した後着文書に完全参照がなく、後続cutoffでの収載は未確認。
+
+### 継続状態
+
+HQ P427独立検証は未確認。P210 cutoff表不一致、Clarify項目4（clarify-unknowns返却02項目4の文書矛盾）、P374/P373・P385/P386等の番号差・参照差は訂正原典がなく未解決のまま。特別5件を含む35事業の現行原票・named owner/claim・receipt/QA、private ref inventory、既存7 jobの履歴/receipt/監査/宛先照合と7日安定記録、Windows原票11群・CMD1020証跡、Commercial tracker正本/custodian/照合日、B51通常laneの証跡は取得していない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得を推測で補っていない。
+
+**やりのこしたことは？（巡回456相当）** HQ P427独立検証。P454後続cutoffの完全tuple収載と独立本文実読範囲。P455 SHAの後続cutoff収載。P210・Clarify項目4・番号/参照差を解く訂正原典。35事業と特別5件の原票・named owner/claim・receipt/QA。private ref inventory。既存7 jobの履歴・監査・receipt・宛先照合と7日安定記録。Windows原票11群・CMD1020証跡。Commercial tracker正本・custodian・照合日。B51通常laneの独立証跡。
