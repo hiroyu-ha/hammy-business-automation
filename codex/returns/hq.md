@@ -14423,3 +14423,23 @@ Build P440 `1af2f9a1a403a1f46f3bac487e4b508d411129f8` は開始時のBuild先端
 P210 cutoff表不一致とClarify項目4の文書矛盾は未解決。P391/P390番号差も未解決で、商業P412独立照合は未確認。未取得事項を推測で補わず、判定変更・PASS格上げなし。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。
 
 **やりのこしたことは？（巡回448）** P210訂正原典、Clarify項目4の権威資料・訂正根拠、P391/P390番号差の権威根拠、商業P412独立照合に必要なtracker正本・custodian・claim・公式照合日の一次資料が未取得。各部門のowner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群・CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側照合・7日安定記録も未取得または未確認。
+
+## 巡回449 — 巡回448本文、Build P441とP442のcutoff確認
+
+### 前回完了本文・開始時先端
+
+開始時 `git ls-remote` の `codex/hq-return` は `11d842e0bc7b564843c7885126fef3291f8854d6` で、巡回448報告SHAと一致した。直前の状況整理回答はリポジトリを変更・pushしていないため、先端不変という前提とも一致する。巡回448 commitのparentは `7c05300e54c916ddd64cce219583e21eb72b13c9`、authorは `LPアトリエハマ <lpatorieham@gmail.com>`、subjectは `Record HQ patrol 448 verification`。本文をGitから実読し、P210 cutoff表不一致とClarify項目4が未解決の扱いを確認した。
+
+### 構築巡回441 — 指定SHAの独立照合
+
+Build P441 `18a528a2b8881a61a47e80bc930072dae9601212` は指定SHAで、開始時Build先端P442の親だった。P441 parentはP440 `1af2f9a1a403a1f46f3bac487e4b508d411129f8`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`、subjectは `Aggregate patrol 441 lane returns`。変更pathは `acceptance/checklist-20.md`、`codex/returns/build-out.md`、`codex/returns/build-out/FINAL-v2.md`、`codex/returns/build-out/checklist-proposal.md`、`codex/returns/build-out/jobs-dossier.md`、`codex/sessions/registry.md`、`operations/stability-ledger.md`。`codex/returns/build-out.md` のcommit時blobは `8e96061bb9ff56427e3516ba28f83fea1ab4a6eb` で、commitから取り出した本文を再hashした値と一致した。指定P441はBuild先端履歴の祖先である。commit本文、parent、変更path/blobを照合した。
+
+### Build P442 — 後続cutoffの存在
+
+開始時のBuild先端はP442 `d09b821e5a82c23d62ff8b4f1c8b8ac134b93ce6` で、P441をparentとしていた。subjectは `Aggregate patrol 442 lane returns`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。P442にも同じ7つの集約・運用pathの変更があり、`codex/returns/build-out.md` のblob `1347a6ab98d9ebba38d962b563e99f78d70642a9` はcommitから取り出して再計算した値と一致した。P442はP441とは別の後続cutoffとして確認し、P441の独立照合結果と混同しない。
+
+### 未解決・未確認事項
+
+P210 cutoff表不一致とClarify項目4の文書矛盾は未解決。P391/P390番号差も未解決で、商業P412独立照合は未確認。未取得事項は推測で補わず、判定変更・PASS格上げなし。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。
+
+**やりのこしたことは？（巡回449）** P210 cutoff表の訂正原典、Clarify項目4の権威資料・訂正根拠、P391/P390番号差の権威根拠、商業P412独立照合に必要なtracker正本・custodian・claim・公式照合日の一次資料が未取得。各部門のowner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群・CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側照合・7日安定記録も未取得または未確認。
