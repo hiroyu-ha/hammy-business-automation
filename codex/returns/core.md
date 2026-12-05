@@ -12272,3 +12272,13 @@ Windows原票11項目はP428本文どおり全項目 `Not retrieved`。原本、
 CMD1020は `BLOCKED` 維持。根拠原本または適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。既存未送信キューにはアクセス・変更していない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。
 
 **やりのこしたことは？（巡回429）** Windows原票11項目・private manifest/receiptの受領と群別照合、B3/B4適用範囲の権威根拠確認、CMD1020証跡取得（BLOCKED維持）、P210 cutoff訂正原典、Clarify項目4の矛盾解消根拠・訂正commit/private refs、P214/P283等の訂正根拠、owner/claim権威記録、既存7 jobのread-only証跡と7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383後着HQ/B51本文の取得・照合が残る。
+
+## 巡回430 — 巡回429完了本文とWindows原票の追跡
+
+作業開始時の `git ls-remote` による `codex/core-return` 先端 `c3a1f0821170181e6015360df43eba5ef1efccf2` は巡回429の報告SHAと一致し、fetch後のHEADも同一。P429はP428 `61749ddb28e692e7111f64f162fb61cdb80405eb` の子で、変更pathは `codex/returns/core.md`、P429 tree上のblobは `138b3db151241ab034eba9a5e213e56d721b8729`。P429完了本文を実読し、報告SHA・親・path/blob・受入状態の記載を照合した。作業identityおよび直前の署名確認に用いたidentityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+Windows原票11項目はP429本文どおり全項目 `Not retrieved`。原票、private manifest/receipt、独立受領記録は確認できず、受領数・群別内訳は未確認、群別照合は未了。hash/size/取得UTC/run-cycle/execution ID/snapshot-mappingも未照合。「B3/B4のみ該当」の権威根拠と11項目との関係も未確認・未解決であり、推測で受領済み・対象外へ変更していない。
+
+CMD1020は `BLOCKED` 維持。根拠原本または適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。既存未送信キューにはアクセス・変更していない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。
+
+**やりのこしたことは？（巡回430）** Windows原票11項目・private manifest/receiptの受領と群別照合、B3/B4適用範囲の権威根拠確認、CMD1020証跡取得（BLOCKED維持）、P210 cutoff訂正原典、Clarify項目4の矛盾解消根拠・訂正commit/private refs、P214/P283等の訂正根拠、owner/claim権威記録、既存7 jobのread-only証跡と7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383後着HQ/B51本文の取得・照合が残る。
