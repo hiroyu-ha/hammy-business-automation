@@ -12652,3 +12652,15 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回409相当）** P374/P373およびP385/P386の番号・収載差の訂正原典と完全tuple確認、P381独立HQ検証、P210 cutoff表不一致とClarify項目4の根拠、35事業の原票・owner/claim・receipt/QAと指定根拠、既存job・Windows/CMD1020証跡、Commercial tracker正本、B51通常lane独立証跡の取得・照合が残る。
+
+## 巡回410相当 — 最新完了本文と実先端の照合
+
+開始時の `git ls-remote` は `refs/heads/codex/businesses-16-50-return`=`bbfbef72855acb963a478a16c191a0d5d7fad482`。依頼文で巡回408相当の完了SHAとして示された `26730bafe4ec2a64a92781e85fd4e0fa95903d1e` は現先端ではなく、巡回409相当commit `bbfbef72855acb963a478a16c191a0d5d7fad482` のparentであることをGit履歴で確認した。したがって開始時先端は巡回409相当の完了先端と一致し、巡回408相当SHAからは後続commitが存在する。fetch後も作業先端は `bbfbef72855acb963a478a16c191a0d5d7fad482`。
+
+巡回409相当完了節を実読し、Git実体でcommit `bbfbef72855acb963a478a16c191a0d5d7fad482` のparent `26730bafe4ec2a64a92781e85fd4e0fa95903d1e`、subject `Record patrol 409 completion verification`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、path `codex/returns/businesses-16-50.md`、blob `5dee9fe57be099b4359e0128387f839891781dd6` を確認した。commitの文書・親・path/blob・署名を確認した。
+
+継続自己点検で新しい一次原票・訂正原典・独立証跡の取得は確認できなかった。番号差P374相当／P373相当およびP385相当／P386の収載状態は訂正原典または完全tuple確認がなく未解決・未確認のまま。P210 cutoff表不一致とClarify項目4の文書矛盾も未解決。P381独立HQ検証、35事業の現行原票・named owner/claim・receipt/QA、指定根拠原典、既存job証跡・7日安定記録、Windows原票11群・CMD1020証跡、Commercial tracker正本・custodian・公式照合日、B51通常laneの独立証跡は未取得または未確認であり、推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回410相当）** P374/P373およびP385/P386の番号・収載差の訂正原典と完全tuple確認、P381独立HQ検証、P210 cutoff表不一致とClarify項目4の根拠、35事業の原票・owner/claim・receipt/QAと指定根拠、既存job・Windows/CMD1020証跡、Commercial tracker正本、B51通常lane独立証跡の取得・照合が残る。
