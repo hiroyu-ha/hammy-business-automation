@@ -6311,3 +6311,6 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 巡回453（2026-12-06）：Build開始先端 `7014d6fd465ccdfb6164f20158483a5da57e22b0` は巡回452報告と一致。HQ P459、B1 P469、B16 P470、B51代替P515相当、商業P460、CORE P482の本文・parent・path/blobを照合。452でSHA-onlyだったHQ/B1の本文を確認。HQ P458本文のP466完全tuple記載とB16 P470の「未確認」記録に不一致あり、差分として未解決のまま保持。強化14非該当。読了後HQ/B51代替/商業/COREはSHA-only・本文未検証。P210・Clarify #4・P391/P390未解決、P386未検証、Windows原票1–11 Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、job・判定変更なし。詳細：`codex/returns/build-out.md` 巡回453。
 巡回453 commit直前再測定：B1 refが `1ab9403f26f4c1719617d57449c2b4a9c1511985` へ進行。SHAのみ・本文未読・未検証として今回cutoffと分離。
+
+
+巡回454（2026-12-06）：Build開始先端 `0cbe889c010f3c5098f5c9a62d277ec1d3eea088` は巡回453報告と一致。HQ P460、B1 P470、B16 P471相当、B51代替P516相当、商業P461、CORE P483の本文・parent・path/blobを照合し、453でSHA-onlyだったHQ/B1/B51代替/商業/CORE本文を確認。P466 tupleの文書収載と独立HQ検証は区別し、独立検証は未確認。強化14非該当。読了後HQ/B1/B51代替/商業/COREはSHA-only・本文未検証。P210・Clarify #4・P391/P390未解決、P386未検証、Windows原票1–11 Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、job・判定変更なし。詳細：`codex/returns/build-out.md` 巡回454。

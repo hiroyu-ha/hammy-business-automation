@@ -2900,3 +2900,24 @@ P210 cutoff表不一致、Clarify項目4の文書矛盾、P391/P390番号差は�
 P210 cutoff表不一致、Clarify項目4の文書矛盾、P391/P390番号差は未解決。商業P386、tracker正本/custodian/公式照合日、B51通常lane、各部門owner/claim・業務原票・receipt/QA、Windows原票1–11、CMD1020証跡、既存7 jobの履歴・receipt・設定監査・宛先側独立照合・7日安定記録は未取得または未確認。STOP/HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得は推測で補っていない。
 
 **やりのこしたことは？（巡回453）** P466のHQ収載に関するHQ P459/B16 P470間の文書差を権威原典で解消すること。P210訂正原典、Clarify項目4の権威資料・訂正commit/private ref inventory、P391/P390番号差の原典、商業P386検証とtracker正本/custodian/公式照合日、B51通常lane、部門別owner/claim・業務原票・receipt/QA、Windows原票1–11とCMD1020証跡、既存7 jobの履歴/receipt/監査/宛先側独立照合・7日安定記録。読了後のHQ/B51代替/商業/CORE各refと、commit直前に進んだB1 `1ab9403f26f4c1719617d57449c2b4a9c1511985` はSHAのみ・本文未検証。
+
+巡回454（2026-12-06）：開始時 `git ls-remote` の `codex/build-out` は `0cbe889c010f3c5098f5c9a62d277ec1d3eea088` で、巡回453完了報告SHAと一致。指定6件を各レーンの読了cutoffとして本文・parent・変更path/blobを照合した。巡回453でSHA-onlyとしていたHQ・B1・B51代替・商業・CORE本文の照合を含む。
+
+| レーン/cutoff | commit / parent / subject | path / commit時blob | 本文照合結果 |
+|---|---|---|---|
+| 経営HQ | `29ce5b2ba8d72bd2f8cff5b4e68391d422cc77fe` / `8204c9511abe0f265acaf60b5482708bc50d33bf` / `Record HQ patrol 460 verification` | `codex/returns/hq.md` / `03167c49887d439810c4f49d3e90da12373aefe5` | P466完全tupleがHQ P458本文にあると記録し、Build P452収載と業務証拠による独立検証を区別。P427独立検証・P454実読範囲は未確認。 |
+| 事業1–15 | `1ab9403f26f4c1719617d57449c2b4a9c1511985` / `7e125ff72cee99c94e55c617c3fdfcbd606fc080` / `Record patrol 470 cutoff follow-up` | `codex/returns/businesses-1-15.md` / `54bc8fea752dd9c828aaf893df04a15210c9253e` | P466の完全tupleがBuild P452/B16 P470に収載されたとの本文記録を確認。業務原票・独立検証とは区別。既存task pausedとのread-only記録あり、本集約で変更なし。 |
+| 事業16–50 | `c5c2a30e9ecbdd0631634303ee97d4d36fc3159a` / `0672ad15814ca1faf0174e74a1bb7b02fc84b6f0` / `Record patrol 471 cutoff verification` | `codex/returns/businesses-16-50.md` / `678be0e9dd3399621a3ceb1a7e0c1a1cb45e8539` | P466およびP469の後続収載cutoffを照合。P469完全tupleはBuild P452に収載されたと確認。HQ文書のtuple記載はBuild側参照の確認であり、HQ独立検証完了とはしない。 |
+| 事業51–100（代替） | `1ec657b0f5b270ff95da8ca1829167e23650de7b` / `0801df1f121c89d8616130d2ff60d1cde7368d8b` / `Reconcile Build 452 and B16 patrol 466 in patrol 516` | `codex/returns/businesses-51-100.md` / `a94a503a9b3a4eb5a96a462429673b45711daf3d` | P515本文・parent/blobとBuild P452の記載を照合。P514 tupleとP466参照の確認を記録。代替laneのみで、通常laneの証拠ではない。 |
+| 商業 | `782e8ab457029c34e4930a9b078cf053d67410fc` / `62f7f43dd3d1d44bedbda05222a669052bc96898` / `Record patrol 461 reconciliation` | `codex/returns/commercial.md` / `08f8d31a14be292c4c3e0701896426f271ffa5fb` | P460本文・parent/path/blobを照合。業務原票・訂正根拠なし。P386未検証。tracker正本/custodian/公式照合日は未取得。 |
+| CORE | `44fcd2592663ea3ec461ab805754cc2f52c90cfa` / `99dc9ec0a1e5dfa6ed0310a39249349fe5dd4108` / `Record patrol 483 intake reconciliation` | `codex/returns/core.md` / `1cfe3ec25ffe368b2c35f069777005c81f9daf78` | Windows原票1–11 Not retrieved、CMD1020 BLOCKED、P210/Clarify項目4とP433/P432記録差未解決。 |
+
+P466の参照状況について、HQ P459はHQ P458文書に完全SHA/tupleが記載されていると報告し、B16 P471はその記載がBuild P450/P451収載・HQ P457不掲載のcutoff説明であると区別する。実際の評価では、HQ文書上のtuple記載およびBuild P452/P466の収載確認と、業務原票による独立HQ検証を切り分ける。独立HQ検証は未確認のまま。P469完全tupleのBuild P452収載はB1/B16本文でも確認された。
+
+指定6差分で強化14対象語（セレブリックス、SBN、ダスキン、NTT西日本、J-オイルミルズ、MJH、PXT）を確認し、活動主題として該当なし。強化14非該当。
+
+読了後の `git ls-remote` ではHQ `57fb9978eb9015c8e5f3cbc0cae0aa506b358fb7`、B1 `108e0b8eaa7790059242a1810c3b9c3f117c5072`、B51代替 `b8f0ce3f74e279a93f10300bcd3d6a91f095e4c3`、商業 `d9c7a9fda0c16487100ab2b7f7b1deef4bc1a316`、CORE `1c2ef8564eb0a53a5e2df7c5cead3424cefc1b81` を観測。これらは今回の読了cutoffより後のrefとしてSHAのみ・本文未読・未検証で分離。B16 `c5c2a30e9ecbdd0631634303ee97d4d36fc3159a` は不変。
+
+P210 cutoff表不一致、Clarify項目4、P391/P390番号差は未解決。商業P386、tracker正本/custodian/公式照合日、B51通常lane、各部門owner/claim・業務原票・receipt/QA、Windows原票1–11、CMD1020のissuer/実行/receiver証跡、既存7 jobの履歴/receipt/設定監査/宛先側独立照合・7日安定記録は未取得または未確認。STOP/HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得は推測で補っていない。
+
+**やりのこしたことは？（巡回454）** P210訂正原典、Clarify項目4の権威資料・訂正commit/private ref inventory、P391/P390番号差の原典、P466に対するHQ独立検証の根拠、商業P386とtracker正本/custodian/公式照合日、B51通常lane、部門別owner/claim・業務原票・receipt/QA、Windows原票1–11とCMD1020証跡、既存7 jobの履歴/receipt/監査/宛先側独立照合・7日安定記録。読了後のHQ/B1/B51代替/商業/CORE 5 refはSHAのみ・本文未検証。
