@@ -14240,3 +14240,36 @@ P210 cutoff表不一致、Clarify項目4の文書矛盾、番号・参照差は�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回474相当）** HQ P427独立検証、P454本文の独立実読範囲、P466のHQ独立検証証跡、P469の後続HQ収載、P472 Build P455 SHA-only参照の完全tuple・本文照合、P472の他後着cutoff収載、P210・Clarify項目4・番号/参照差の訂正原典、35事業と特別5件の原票・owner/claim・receipt/QA、private ref inventory、B04/B06・checklist・NEXT_ACTIONS根拠原票、既存7 job証跡・7日安定記録、Windows原票11群/CMD1020、Commercial tracker正本/custodian/照合日、B51通常lane独立証跡が残る。
+
+## 巡回475相当 — 巡回474本文とP469/P472後続HQ収載の追跡
+
+### 前回完了本文と開始時先端
+
+開始時の `git ls-remote origin refs/heads/codex/businesses-16-50-return` は `df0e4fc1544827f336318bd49585daf76eae3eb9` で、巡回474相当の報告SHAと一致した。fetch後に完了本文を実読し、parent `56e9e716ae77271b214151bbd9c5206c17ee05d6`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Record patrol 474 cutoff verification`、変更path `codex/returns/businesses-16-50.md`、commit時blob `21ef348287846cccb4a14ce734039e59070577e9` をGit実体と照合した。開始時に指定identityを設定し、最初のcommit前の `git log` でもauthor/committerを確認した。
+
+### 最新取得cutoffと時点
+
+| レーン/cutoff | commit / parent / Git時刻 | path / commit時blob | 照合結果 |
+|---|---|---|---|
+| Build P456 | `f0e905192932757db449cf6416ca7b76ba05a054` / `462be21e9a70fcdfc100e5dc3c4a8fd151ff01ac` / 2026-12-06 03:16:12 JST | `codex/returns/build-out.md` / `50015808385aa1c2a14870195395117e3479947e` | 本文を実読。P474 SHA `df0e4fc1544827f336318bd49585daf76eae3eb9` はSHA-only refとして掲載され、同本文中で本文未検証と区別される。完全tuple（parent/path/blob）やP474本文の照合は確認できない。Build P455のP472 SHA-only参照に続く別cutoffとして扱う。 |
+| HQ P463 | `789a50931af952581b060411bc25de3237a6b977` / `7dc2d8bc9014377659425038c7d284b0c69019e7` / 2026-12-06 03:11:57 JST | `codex/returns/hq.md` / `4fd40265945016d43383040b5cbaf533412651c8` | 本文を実読。P474完了報告より前のcutoff。P469/P472完全SHAの収載を確認できず。P466 SHAを含む履歴説明はあるが、P466の独立HQ検証証跡ではない。 |
+| 事業1–15 P473 | `083d9261d3e1cfe99257dda3876d30d0cf9f25c5` / `0e13223f49e2e10b90af7e871ea6f812534de6a1` / 2026-12-06 03:12:35 JST | `codex/returns/businesses-1-15.md` / `3c04ea0a403396def097a5d92571fc937637391f` | 本文を実読。B16 P474の報告SHA記載なし。部門が異なるため同番号をB16収載根拠にしない。 |
+| B51代替 P519 | `9cc48534f7f45cf35caedafd76e895f88e7f6a94` / `3f232737300e31595bfa3d0d80b058f04b1587e7` / 2026-12-06 03:12:36 JST | `codex/returns/businesses-51-100.md` / `1707b2bf478f30bfcf136a178b3e48c7ab94e1f8` | P517/P466追跡本文を実読。B16 P474完了より前のcutoff。代替laneであり通常laneの証拠ではない。 |
+| Commercial P464 | `b5464679c95fd1fe056fec3b4f148dde41e58b42` / `aa0b5ba107897d0f965edaa6c83ec7db8a72708e` / 2026-12-06 03:13:12 JST | `codex/returns/commercial.md` / `7a5655c15b6d8900449797d844afcc6de68f1b24` | 本文を実読。新たな業務一次原票・訂正原典なし、tracker正本/custodian/公式照合日は未取得/未確認との記録。 |
+| CORE P486 | `5526140eea2ac59d2b460d61395dfc9525aaa822` / `1a83c7bcb48a01553252fbc94f70dd87f607d6c5` / 2026-12-06 03:13:30 JST | `codex/returns/core.md` / `70ace904072d78a8757014f4b474055424fe4ec7` | Windows原票群1–11未取得、CMD1020 BLOCKEDの継続を実読。P474完了より前のcutoff。 |
+
+### 未確認事項の更新
+
+- **HQ P427**：独立検証を裏付ける記録を確認できず、未確認のまま。
+- **P454本文**：独立実読の範囲を特定できる根拠を確認できず、未確認のまま。
+- **P466/HQ**：HQ P463に過去のP466参照はあるが、独立検証の証跡は確認できず、未確認を維持。
+- **P469/HQ**：HQ P463本文に完全SHAの収載なし。後続HQ収載は未確認。
+- **P472/HQ**：HQ P463はP474完了前で、P472完全SHAの収載も確認できず。HQ後続収載は未確認。
+- **P472/Build**：Build P455にSHA-only参照あり。Build P456でもP474自体のSHA-only参照が見つかったが、どちらも完全tuple・対象本文の独立照合ではない。P472のBuild収載は部分参照として扱い、独立検証・業務証跡とはしない。
+- **P474後続cutoff**：Build P456にSHA-only参照がある。HQ P463と他の取得済みcutoffはP474完了報告より前。Build参照の完全tuple/本文照合、および後着HQ cutoffでの収載確認は未確認。
+
+P210 cutoff表不一致、Clarify項目4、番号/参照差は訂正原典がなく未解決。35事業と特別5件の現行原票・named owner/claim・receipt/QA、private ref inventory、B04/B06・checklist・NEXT_ACTIONSの根拠原票、既存7 jobの履歴・receipt・監査・宛先照合・7日安定記録、Windows原票11群・CMD1020証跡、Commercial tracker正本/custodian/公式照合日、B51通常lane独立証跡も未取得または未確認。未着・未取得は推測で埋めていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回475相当）** HQ P427独立検証、P454本文の独立実読範囲、P466のHQ独立検証証跡、P469/P472の後続HQ収載、Build P455のP472 SHA-only参照の完全tuple・本文照合、Build P456のP474 SHA-only参照の完全tuple・本文照合、後着HQ cutoffでのP474収載、P210・Clarify項目4・番号/参照差の訂正原典、業務原票・owner/claim・receipt/QA、private ref inventory、B04/B06等の根拠原票、既存job証跡・7日安定記録、Windows原票11群/CMD1020、Commercial tracker、B51通常lane独立証跡が残る。
