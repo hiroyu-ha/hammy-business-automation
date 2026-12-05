@@ -13829,3 +13829,17 @@ P402記載5部門返却の原典本文・parent・path/blob、P391/P390の権威
 P391/P390番号差、P210 cutoff表不一致、Clarify項目4（clarify-unknowns返却02項目4の文書矛盾）は未解決のまま保持し、訂正しない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回415）** P402記載の5部門返却の原典本文・parent・path/blobの独立照合、P391/P390の権威資料による解消、P210訂正原典、Clarify項目4の訂正根拠・commit/private ref全件一覧、P266/P267権威記録、部門別owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11項目・CMD1020証跡、既存7 jobの履歴・receipt・監査・独立照合・7日安定記録の取得・照合が残る。
+
+## 巡回416 — 巡回415完了本文の照合
+
+### 前回本文と開始時先端
+
+巡回415報告SHA `db5dffddc9a0a7afe995c1064dc94fe16b8c92eb` は、作業開始時の `git ls-remote` による `codex/hq-return` 先端と一致した。巡回415のGit実体はparent `9643fc991427e41976a7e340593d8b33ba0376c8`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Record HQ patrol 415 verification`、path `codex/returns/hq.md`、commit時blob `70889b4e3adc77ea81e45b09e8fdd8b229f1a6ed`。完了本文を実読し、P402記載の5部門返却を独立照合未確認として保持した記録を確認した。
+
+### P402記載5部門返却の扱い
+
+P402記載の事業1–15、事業16–50、事業51–100代替、商業、COREの5返却について、原典本文・parent・path/blobの独立照合は本巡回でも未実施である。5件は「独立照合未確認」のまま反映し、検証済みへ変更しない。集約文書の記載を部門原典の確認に置き換えず、未取得情報を推測で補っていない。
+
+P391/P390番号差、P210 cutoff表不一致、Clarify項目4（clarify-unknowns返却02項目4の文書矛盾）は未解決のまま保持し、訂正しない。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回416）** P402記載の5部門返却について原典本文・parent・path/blobを独立照合すること、P391/P390の権威資料による解消、P210訂正原典、Clarify項目4の訂正根拠・commit/private ref全件一覧、P266/P267権威記録、各部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11項目・CMD1020証跡、既存7 jobの履歴・receipt・監査・独立照合・7日安定記録の取得・照合が残る。
