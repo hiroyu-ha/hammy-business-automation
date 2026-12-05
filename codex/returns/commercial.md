@@ -605,3 +605,15 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。mainへの
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？** 公式最新照合日と正規tracker/custodian/ACL・assignment/claim・field/audit原票の取得と本部照合。商業P386の検証。P210 cutoff表不一致とClarify項目4の権威原典・訂正根拠の確認。B51通常lane、Windows原票11群・CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡の確認。
+
+## 巡回430 — 巡回429完了本文とGit実体の照合
+
+作業開始時の `git ls-remote` は `codex/commercial-return` の先端を `02e79bf4badd2061e72a4e84d44a6165e589eaea` と示し、巡回429完了本文の報告SHAと一致した。fetch後HEADも同一。対象commit `02e79bf4badd2061e72a4e84d44a6165e589eaea` の親は `dd7e3bc3461c9710dc447bc62181041a03913e72`、subjectは `Record patrol 429 reconciliation`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathは `codex/returns/commercial.md`。Git実体のcommit-time blobは `65444e2b6f732ffc373ace9d5edb66a740945178`、親commit時点のblobは `4b54a21604348d41339dfde73ecefacef1a17672`。
+
+**訂正：** 巡回429節に「commit時点のblobは `0d261395912ac2a19dd2fae9b7487c7d56aba6f3`」と記載したが、Git実体とは不一致だった。巡回429 commitのblobは上記 `65444e2b...` が正しい。`0d261395...` は巡回427 commit時点のblobである。巡回428 commitのblobも `0d261395...` ではなく `4b54a216...`。過去の誤記をこの節で訂正する。巡回429の完了本文・親commit・path/blobを実読・照合した。
+
+公式最新照合日は未取得のまま。商業P386は未検証のまま保持する。正規tracker/custodian/ACL、assignment/claim、公式照合日field・最新audit原票の取得と本部照合は未完了。P210 cutoff表不一致とClarify項目4（clarify-unknowns返却02項目4の文書矛盾）は未解決。今回、新しい一次原票または訂正根拠は取得しておらず、未取得情報は推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？** 公式最新照合日と正規tracker/custodian/ACL・assignment/claim・field/audit原票の取得と本部照合。商業P386の検証。P210 cutoff表不一致とClarify項目4の権威原典・訂正根拠の確認。B51通常lane、Windows原票11群・CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡の確認。
