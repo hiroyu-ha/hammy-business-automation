@@ -14161,3 +14161,21 @@ Build P423本文でもP210 cutoff表不一致とClarify項目4の文書矛盾は
 商業P412の独立照合は未確認のまま維持する。P210 cutoff表不一致、Clarify項目4の文書矛盾、P391/P390の番号差は解消根拠を確認できず未解決のまま扱う。未取得情報を推測で補わず、判定変更・PASS格上げなし。STOP・HOLD50維持、対外送信・応募・投稿・納品なし。
 
 **やりのこしたことは？（巡回434）** 商業P412の独立照合に必要なtracker正本・custodian/ACL・assignment/claim・公式照合日の一次資料、P210訂正原典、Clarify項目4の権威原文と訂正根拠、P391/P390の番号差を解く権威資料は未取得。部門別owner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群・CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録も未取得または未確認。
+
+## 巡回435 — 巡回434本文とBuild P427の照合
+
+### 前回完了本文・開始時先端
+
+開始時 `git ls-remote` の `codex/hq-return` は `0a11a24ab60fab1585fb7e924700f396c2da4af1` で、巡回434報告SHAと一致した。巡回434 commitのparentは `31f9d22c31ef252db860eb1bc383a7b414d34d65`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`、subjectは `Record HQ patrol 434 verification`、変更pathは `codex/returns/hq.md`。本文をGitから実読し、商業P412独立照合、P210、Clarify項目4、P391/P390の未解決扱いを確認した。
+
+### 構築巡回427 — 指定SHAのGit実体
+
+開始時の `codex/build-out` 先端は指定SHA `cbf602840dc5f964a6c0400ad78f4063ca24f0e2` と一致した。parentはBuild P426 `80943ad6d21d0ef1b344e99b37faab32ba3cca3b`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`、subjectは `Aggregate patrol 427 lane returns`。指定commitは現在のBuild先端履歴上にある。
+
+変更pathは `acceptance/checklist-20.md`、`codex/returns/build-out.md`、`codex/returns/build-out/FINAL-v2.md`、`codex/returns/build-out/checklist-proposal.md`、`codex/returns/build-out/jobs-dossier.md`、`codex/sessions/registry.md`、`operations/stability-ledger.md`。`codex/returns/build-out.md` のcommit時blobは `166f763884bb58b7872b38497e5c8e1af3862d3c` で、commitから取り出した本文のblob hashとも一致した。本文・parent・変更path/blobを独立に照合した。
+
+### 未解決・未確認事項
+
+P210 cutoff表不一致、Clarify項目4の文書矛盾、P391/P390の番号差は解消根拠を確認できず未解決のまま扱う。商業P412の独立照合も未確認のまま維持する。未取得情報の推測補完、判定変更、PASS格上げは行わない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。
+
+**やりのこしたことは？（巡回435）** P210訂正原典、Clarify項目4の権威原文と訂正根拠、P391/P390の番号差を解く権威資料、商業P412の独立照合に必要なtracker正本・custodian/ACL・assignment/claim・公式照合日の一次資料が未取得。部門別owner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群・CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録も未取得または未確認。
