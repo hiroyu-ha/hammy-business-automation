@@ -14838,3 +14838,23 @@ B51代替P523 `3b5b80a92e9705c94cf4b65093b19d503e8926f2` はparent `541969b58a6a
 P210 cutoff表不一致、Clarify項目4の文書矛盾、P391/P390番号差、P466/HQ収載差は未解決のまま保持し、訂正原典なしに変更していない。各部門のowner/claim・業務原票・receipt/QA、B51通常lane、商業trackerの正規所在・custodian・公式照合日、Windows原票11群/CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側照合・7日安定記録は未取得または未確認。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得は推測で埋めていない。
 
 **やりのこしたことは？（巡回469）** B51代替後着SHA `531fccefecb61dd3f3ce8f7ae657b4ddfdda11a8` の本文・parent・path/blob照合、B51通常lane、P210 cutoff表不一致とClarify項目4の訂正原典、P391/P390とP466収載差の権威根拠、部門別業務原票・owner/claim・receipt/QA、商業tracker原票、Windows原票11群/CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録が残る。
+
+## 巡回470 — 巡回469完了本文とBuild P462の独立照合
+
+### 前回報告と開始時先端
+
+開始時の `git ls-remote` で `codex/hq-return` は `860b5122ee9edc2002093b4bc80d8a54a0719b4f`、`codex/build-out` は `201781125780f97206a2417f53bfae41b3b0496c` と実測し、fetchした。HQ先端は巡回469の報告SHA `860b5122ee9edc2002093b4bc80d8a54a0719b4f` と一致した。巡回469 commitはparent `6986acbc3e66e3292e761834686463867de1178f`、変更path `codex/returns/hq.md`、commit時blob `81fadf84e522f863f0d269d62df23b70ae15e74f` で、本文を実読しblob再hashも一致した。author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 構築462の独立検証
+
+Build P462 `201781125780f97206a2417f53bfae41b3b0496c` はparent `3fca4fe3742c82ad3be3b619c1b75f824ca37c1f`（P461）、subject `Aggregate patrol 462 lane returns`。commit本文を実読し、P461を開始時cutoffとした6レーンtupleの照合、後着refの別記、P210・Clarify項目4・P391/P390・P466記載差の未解決扱いを確認した。author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+差分8 pathすべてでcommit-tree blobとcommit時内容の再hashが一致した。pathは `acceptance/checklist-20.md`、`codex/returns/build-out.md`（blob `3e1c9a8a3fb6fcfb883d40675b27a900693342cc`）、`codex/returns/build-out/FINAL-v2.md`、`codex/returns/build-out/checklist-proposal.md`、`codex/returns/build-out/jobs-dossier.md`、`codex/returns/build-out/patrol-462.md`（blob `699fdf6e3ff65cef6133d4d94ca9dbaf0e9f9063`）、`codex/sessions/registry.md`、`operations/stability-ledger.md`。指定SHAのparent、変更path、本文blobをGit実体と照合した。
+
+### 範囲・未解決事項
+
+今回の独立検証はcommit・parent・path/blobおよびBuild返却本文に対するもの。Build P462本文に記載された部門返却tupleや後着refの存在は、各部門の業務一次原票による独立検証とは扱わない。P210 cutoff表不一致とClarify項目4は未解決のまま。P391/P390番号差とP466/HQ収載差も訂正原典がなく未解決のまま保持する。未取得情報は推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回470）** P210 cutoff表不一致・Clarify項目4・P391/P390・P466/HQ収載差の訂正原典または権威根拠、部門別owner/claim・業務原票・receipt/QA、B51通常lane、商業trackerの正規所在・custodian・公式照合日、Windows原票11群/CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録が未取得または未確認。
