@@ -13130,6 +13130,48 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 
 **やりのこしたことは？（巡回389）** P210 cutoff表の訂正原典、Clarify項目4の訂正commit/private ref一覧、P266/P267権威記録と参照差の作成元証跡、部門別owner/claim・業務原票・receipt/QA、事業51–100通常レーン、商業tracker正規情報、Windows原票11群/CMD1020、既存7 jobのreceipt・監査・独立重複照合・7日安定記録の取得・照合が残る。
 
+## 巡回390 — 巡回389完了本文と各レーン返却の照合
+
+作業開始時の `git ls-remote` で `codex/hq-return` は `36fb2d68a91ad34c873c01fdef4de2750bb7227d`。巡回389の報告SHAと一致した。fetch後、commit `36fb2d68a91ad34c873c01fdef4de2750bb7227d` のparent `d0e4d8744081a82b64a288f860a5faa6986cb02a`、subject `Record HQ patrol 389 verification`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、path `codex/returns/hq.md`、tree blob `06d8077a549f4a1c0bcf33cfe2ff513e7cc1b38d` を確認し、完了本文を実読した。
+
+### 開始cutoff — Buildと部門返却
+
+開始時に実測した6レーンについて、各commitの本文、親、変更path/blobを照合した。
+
+| レーン／返却 | commit — parent | path — blob | 実読・照合結果 |
+|---|---|---|---|
+| Build P382 | `dfe142cdcdc354fb58f86a25a942843f23be9c10` — `75136e097db6c03a2194e3eb3909192dc9620de0` | `codex/returns/build-out.md` — `a2ad03db2fe588eb22ae41f4914ef910c53ecaa9` | 集約本文とcommitを照合。P382が示すBuild cutoffを基準にし、後から観測・実読した返却は別cutoffに分離。 |
+| 事業1–15 P400 | `2bf846439588b33184b181c1b48a0342942751c0` — `856e037f69cb55f36b06dc23a9ebf7a6df5128d2` | `codex/returns/businesses-1-15.md` — `dff9db4cebd9643fa727ad2b4011f389809f9a47` | P399検証本文を照合。P210、Clarify #4–6、原票・owner/custodian・receipt/QAは未取得または未確認。 |
+| 事業16–50 P400相当 | `6ab00080350ebf6a1b07205b3d13cd02fe071bd8` — `347824c5312a3f4d741f8b1b0d54681b97836b70` | `codex/returns/businesses-16-50.md` — `582f433454ff3d626fd46d292e38efb75f23356d` | 自己監査本文を照合。巡回番号差、P210/Clarify #4、各事業の原票・owner/claim・receipt/QAは未解決または未取得。 |
+| 事業51–100代替 P445相当 | `0546cbf25db2363afb5849bb3bbee4a11434513d` — `90e51964417c812efefad0bdabb54f4fb9417734` | `codex/returns/businesses-51-100.md` — `e44e1a90160f6ebe0d118c37a4c0ec9400ac53af` | P444検証本文を照合。代替レーンのみ。通常レーンのref・本文・業務証跡は未確認。 |
+| 商業 P390 | `5c7a5b41cdfa5a5851ec9a71e985f68a4bf092af` — `7e7786acc15f91b83466640b69f753d8f91cbaad` | `codex/returns/commercial.md` — `db41ce586a3aba6a6c57b3b55f4c8ddf95bdae14` | subjectはP390、本文節はP391として記録。番号表記を推測で統一せず保持。tracker正本・custodian・公式照合日原票は未取得。 |
+| CORE P412 | `5a9d7fe3a3c95f3885644f762d165cb56f7eab41` — `2d7a4c7bdfe8c2a2d635ab37e47fecdf3fd46138` | `codex/returns/core.md` — `bf5f9c18ffe7ada81dd450716df53311fd2c9343` | P411/Windows状況を照合。Windows原票11群とreceipt等は未確認、CMD1020は `BLOCKED`。 |
+
+Build P382、B1 P400、B16 P400相当、B51代替P445相当、商業P390、CORE P412の各SHAは作業開始時の各ブランチ先端と一致した。通常のB51レーンはこの確認範囲に含まれない。
+
+### 読了中の後着cutoff
+
+開始cutoffの確認後に前進を観測したrefをfetchし、後着として個別に実読した。開始cutoffと混同していない。
+
+| レーン／後着 | commit — parent | path — blob | 実読・照合結果 |
+|---|---|---|---|
+| Build P383集約 | `113cbee6b151cd6e191118a5e2f7c666b4b61ae5` — `dfe142cdcdc354fb58f86a25a942843f23be9c10` | `codex/returns/build-out.md` — `36f2dbe732c4af2b01f1580a01459d2ecb992ae6` | subject `Aggregate patrol 383 latest returns`。本文を読了。ほかにacceptance/checklist-20、Build FINAL-v2/checklist-proposal/jobs-dossier、sessions/registry、operations/stability-ledgerも変更。これは開始後のBuild cutoff。 |
+| 事業51–100代替 P446相当 | `66586ae09bf7af427d2c29b70aafae5ba10dfdb1` — `0546cbf25db2363afb5849bb3bbee4a11434513d` | `codex/returns/businesses-51-100.md` — `429147e86ef77c11911258f89d5b6eedbe22f2af` | P445本文と残件を再点検。代替レーンの更新であり、通常レーンは未確認。 |
+| 商業 P391/後続P392節 | `0667ffa1f26d6ad6148014be8bcfe055e7340511` — `5c7a5b41cdfa5a5851ec9a71e985f68a4bf092af` | `codex/returns/commercial.md` — `93e338c86c2e4483d5c946f1fc8189aef27d1941` | subjectは `Record patrol 391 self-audit`、本文節は巡回392。表示差を保持。tracker正本・custodian・公式照合日原票は未取得。 |
+| 事業1–15 P401 | `26cac67b1ac0b5b5a27f97e99695e62568aeb2fa` — `2bf846439588b33184b181c1b48a0342942751c0` | `codex/returns/businesses-1-15.md` — `d755579d9513023917dcde1745b86314e35abe71` | P400後の自己点検本文を照合。P210/Clarify #4等は未解決、一次原票類の追加取得は確認できず。 |
+| 事業16–50 P401相当 | `17b49a57787094da6f5dbe28ef05617350604aaf` — `6ab00080350ebf6a1b07205b3d13cd02fe071bd8` | `codex/returns/businesses-16-50.md` — `a89c8328e584fe6db198b8252059dd32768db22b` | P400自己監査後の再点検。番号差、P210/Clarify #4、各事業の一次証跡は未解決・未取得。 |
+| CORE P413 | `b6cf6b4bffa400a802e618ed9a802d38e910dbb8` — `5a9d7fe3a3c95f3885644f762d165cb56f7eab41` | `codex/returns/core.md` — `c2c2dabcdfb54f976fd5111426b4c03d5f7bf0f7` | P412/Windows受領状況の更新を照合。原票11群の原本/manifest/receipt・独立受領記録は未確認。CMD1020 `BLOCKED`。 |
+
+後着commitはいずれも表示された親・path/blobとGit objectが一致した。後着本文は各レーンの返却・自己監査内容を示すもので、独立した業務原票の代替とは扱わない。P210 cutoff表不一致とClarify項目4は未解決のまま。B16の巡回番号差、商業のsubject/本文節差も権威原典がないため未解決。強化14の判定変更は行っていない。
+
+全対象を読了した後の再測定ではBuild `113cbee6b151cd6e191118a5e2f7c666b4b61ae5`、B1 `26cac67b1ac0b5b5a27f97e99695e62568aeb2fa`、B16 `17b49a57787094da6f5dbe28ef05617350604aaf`、B51代替 `66586ae09bf7af427d2c29b70aafae5ba10dfdb1`、Commercial `0667ffa1f26d6ad6148014be8bcfe055e7340511`、CORE `b6cf6b4bffa400a802e618ed9a802d38e910dbb8`、HQ `36fb2d68a91ad34c873c01fdef4de2750bb7227d`。これらはこの検証記録で読了した各cutoffと一致し、再測定時点で追加のref前進はなかった。
+
+### 未取得事項・運用境界
+
+P210訂正原典、Clarify項目4の訂正commitとprivate ref全件一覧、P266/P267の権威時点記録、既知の参照差の作成元証跡、部門別owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11群・CMD1020 issuer/execution/receiver証跡、既存7 jobの履歴/receipt/監査/宛先側独立重複照合/7日安定記録は未取得または未確認。原票の所在・持ち主は推測で埋めていない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回390）** P210訂正原典、Clarify項目4の訂正commit/private ref inventory、P266/P267権威記録と参照差の作成元証跡、各部門のowner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正規情報、Windows原票11群/CMD1020証跡、既存7 jobの独立証跡・7日安定記録の取得・照合が残る。
+
 ### 追加後着cutoff — 構築P382集約
 
 他レーンの後着本文を確認した後の再測定で構築refもP381からP382へ進んでいたため、追加fetchし、P382を別cutoffとして実読した。commit `dfe142cdcdc354fb58f86a25a942843f23be9c10`、parent `75136e097db6c03a2194e3eb3909192dc9620de0`、subject `Aggregate patrol 382 latest return verification`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`。変更path/blobは `acceptance/checklist-20.md` / `1297265efada186abb38fb89c50dcd5af3c4c5ba`、`codex/returns/build-out.md` / `a2ad03db2fe588eb22ae41f4914ef910c53ecaa9`、`codex/returns/build-out/FINAL-v2.md` / `756a2a3fff104152ad867e358e1ac44cca411b92`、`codex/returns/build-out/checklist-proposal.md` / `49f8dd88a3a07d6a451391bdce71cd5ed06a0e19`、`codex/returns/build-out/jobs-dossier.md` / `e3edd5b86291a30c04e18c02ceb3a280852582db`、`codex/sessions/registry.md` / `432b965969b5acc5142a275a492d1bfe52be00f5`、`operations/stability-ledger.md` / `10410d7a8375ec19a2ef25b847a4a9f768344a4a`。P382本文はP381と指定6レーンの照合結果を集約している。本文中に先端のみ観測と記された後続refsは、本記録で別cutoffとしてcommit本文・parent/path/blobを追加照合した。集約のref表自体は業務原票・独立receipt/QAの代替証明とはしていない。
