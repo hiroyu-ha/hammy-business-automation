@@ -12859,3 +12859,15 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回400）** P210訂正原典、Clarify項目4/5/6、B04/B06・item08原票とowner/custodian根拠、P214/P283/P305等訂正原典、Windows原票11群・CMD1020、P386完全tuple、B51通常lane、P291 CORE収載、既存7 job、CORE item 16/19、Commercial tracker、P383〜P400後続cutoff収載確認が残る。
+
+## 巡回401 — 巡回400完了本文・Git照合と未取得項目の具体化
+
+開始時の `git ls-remote --heads origin` で `codex/businesses-1-15-return` は `2bf846439588b33184b181c1b48a0342942751c0`。巡回400報告SHAと一致し、fetch後HEADも一致した。巡回400 commitのparentは `856e037f69cb55f36b06dc23a9ebf7a6df5128d2`、subjectは `Record patrol 400 verification`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。`codex/returns/businesses-1-15.md` の当該commit時blobは `dff9db4cebd9643fa727ad2b4011f389809f9a47`。その節を実読し、巡回399のSHA・parent/path/blob照合、未取得範囲、境界条件を確認した。
+
+開始時の他レーン先端観測値：Build `dfe142cdcdc354fb58f86a25a942843f23be9c10`、HQ `36fb2d68a91ad34c873c01fdef4de2750bb7227d`、事業16–50 `6ab00080350ebf6a1b07205b3d13cd02fe071bd8`、事業51–100 `0546cbf25db2363afb5849bb3bbee4a11434513d`、Commercial `5c7a5b41cdfa5a5851ec9a71e985f68a4bf092af`、CORE `5a9d7fe3a3c95f3885644f762d165cb56f7eab41`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。これらはref先端値のみで、他レーン本文・path/blobの照合ではない。P401の後続cutoff収載は未確認。
+
+残件を証跡単位で維持する。P210 cutoff不一致を解く独立時刻付き原典とClarify項目4訂正commit/private全ref inventoryは未取得。項目5は全job履歴・配信receipt・宛先側照合、項目6は全ACK・保存先ごとの検索完了証跡が未取得。B04/B06は現owner・claimの一次根拠と注文・提供・受領・QA/受入の各段階を結ぶ原票、item08はB01–B15全行の最新一次原典・正式locator・確認日・receipt・実名custodianが未取得。P214/P283/P305等の訂正原典、Windows原票11群のmanifest/receiptとCMD1020根拠（`BLOCKED`維持）も未取得。正規保管場所・業務上の所管役割・実名owner/custodianを裏付ける資料は取得できておらず、推測していない。P386完全tuple、B51通常lane、P291 CORE収載、既存7 jobのread-only証跡、CORE item 16/19、Commercial tracker、P383〜P401後続cutoff収載は未確認。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。
+
+**やりのこしたことは？（巡回401）** P210訂正原典、Clarify項目4/5/6の証跡、B04/B06・item08原票とowner/custodian根拠、P214/P283/P305等訂正原典、Windows原票11群・CMD1020、P386完全tuple、B51通常lane、P291 CORE収載、既存7 job、CORE item 16/19、Commercial tracker、P383〜P401後続cutoff収載確認が残る。
