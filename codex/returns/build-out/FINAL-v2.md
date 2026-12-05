@@ -6340,3 +6340,6 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回464：Build開始先端`6174b8b5bf0832178be5dbd956b2c9ad7d0258e9`は巡回463報告と一致。指定6レーン本文・Git tupleを照合し、463後着でSHA-onlyだったHQ/B1/B51代替/商業/COREの5件を本文確認済みに更新。強化14非該当。P210・Clarify #4・P391/P390・P466/HQ差未解決、P386未検証、B51通常lane・Windows原票11群未取得、CMD1020 BLOCKED。詳細は[巡回464](patrol-464.md)。
 巡回465：開始Build `989a37c0b312726f516f8e0a7459b0c0143594f0` は巡回464報告と一致。6レーンのcommit/parent/path/blobと本文を照合し、464後着5件の本文確認を完了。強化14非該当。HQ P471指定SHAと巡回469実報告の出所差を含む複数レーンSHA差は未解決。後着B1/B51代替/商業はSHA-only・本文未検証。STOP/HOLD50、P210/Clarify #4未解決。詳細：[巡回465](patrol-465.md)。
 巡回466：開始Build `ebfc1f6cb0b3627368e5a2c55eed33ed30474dfb` は巡回465報告と一致。指定6レーンのcommit/parent/path/blobを照合し、465後着3件も本文確認済みに更新。開始SHA出所差とHQ `6a0a6d2f…` は根拠未確認で未解決。強化14非該当。読了後は6レーンすべて前進しSHA-only・本文未検証。P210/Clarify #4未解決。詳細：[巡回466](patrol-466.md)。
+巡回467：開始Build `cf21e2bdbd85eae618bae7fd50f8f9fa11e5d9f7` は巡回466報告と一致。指定6レーン本文・Git tupleを照合し、466でSHA-onlyだった6件の本文照合を完了。強化14非該当。SHA出所差とHQ/P466差は未解決。読了後のB51代替・商業・COREはSHA-only・本文未検証。P210/Clarify #4未解決。詳細：[巡回467](patrol-467.md)。
+コミット前再測定でHQ `f1a76e3bf6ccf62846049d7c2399ea5a3eace82c` とB16 `05bf2a51db081918c06bda976525760e60827eb7` も進行。SHA-only・本文未検証。
+最終コミット直前にB1 `7c3cf4a0bab7e436b3dc889b8e1980e66d118e1c` も進行。最終後着6レーンrefはSHA-only・本文未検証。

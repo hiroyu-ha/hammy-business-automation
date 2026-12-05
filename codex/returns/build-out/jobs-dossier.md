@@ -2656,3 +2656,4 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回464 read-only記録：463後着未検証5 refを含む6レーンの返却本文・Git tupleを照合。ChatGPT側定期jobの変更・新規作成・再有効化なし。新規の履歴/receipt/監査/宛先独立照合・7日安定証拠は取得せず。詳細は[巡回464](patrol-464.md)。
 巡回465 read-only記録：6レーンの本文/Git tupleを照合。ChatGPT側定期jobの変更・新規作成・再有効化なし。新しい実行履歴/receipt/監査/宛先独立照合・7日安定証拠は取得せず。後着refはSHA-only・本文未検証。詳細：[巡回465](patrol-465.md)。
 巡回466 read-only記録：6レーンの返却本文/Git tupleを照合。ChatGPT側automationsの変更・新規作成・再有効化なし。新しい実行履歴・receipt・監査・宛先独立照合・7日安定証拠は取得せず。読了後の6 lane refはSHA-only・本文未検証で、job証跡ではない。詳細：[巡回466](patrol-466.md)。
+巡回467 read-only記録：6レーン返却本文/Git tupleを照合。ChatGPT側automationsの変更・新規作成・再有効化なし。実行履歴/receipt/監査/宛先独立照合・7日安定証拠の新規取得なし。読了後のB51代替/商業/COREはSHA-only・本文未検証。詳細：[巡回467](patrol-467.md)。
