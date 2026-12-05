@@ -465,3 +465,17 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？** 公式最新照合日とtracker/custodian/ACL・assignment/claim・照合日field/auditの一次証跡を取得して本部照合。P210 cutoff表不一致およびClarify返却02項目4の原文・独立根拠・訂正要否の確認。B51通常lane、Windows原票11群・CMD1020、既存jobのrun/receipt/宛先/連続7日安定ログの確認。
+
+## 巡回417 — 未到達pushの再適用と自己点検
+
+作業開始時の `git ls-remote` は `codex/commercial-return` の先端を `ee3efb90e219254c0368c0a66e6ffb97c101a411` と示し、巡回416の報告SHAと一致した。fetch後HEADも同じSHA。巡回417として前回報告された `a0e14f16a29a16e850ae6e69cb5238ac2434c3` は、今回のリモート先端ではなく、fetch後にローカルのGit objectとしても存在を確認できなかった。そのため、前回報告の到達を確認できないものとして区別し、本記録を巡回416先端から再作成した。
+
+起点commit `ee3efb90e219254c0368c0a66e6ffb97c101a411` の親は `7d66146e1d0d0345ea59387ef82772da53f417d0`、subjectは `Record patrol 415 self-audit`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。起点の `codex/returns/commercial.md` blobは `4e60caff1f9cea80bd11bc74fc95b6cbc1d6b9ae`。巡回416の節とGit実体を読み、親・path・blobを照合した。
+
+番号表記：直前節は巡回416の見出しだが、対象commit subjectは巡回415。番号差はそのまま保持し、推測で訂正していない。
+
+公式最新照合日は未取得。P386は未検証で、取得・照合済みとは扱わない。正規tracker/custodian/ACL、assignment/claim、公式照合日field・最新audit原票の取得と本部照合は未完了。P210 cutoff表不一致とClarify項目4（clarify-unknowns返却02項目4の文書矛盾）は未解決で、訂正原典なしに変更していない。B51通常laneの現行業務原票・担当・receipt/QA、Windows原票11群、CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡も未取得または未確認。未取得情報は推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？** 公式最新照合日、正規tracker/custodian/ACL・assignment/claim・field/auditの原票取得と本部照合。P386の検証。P210 cutoff表不一致とClarify項目4の権威原典・訂正根拠の確認。B51通常lane、Windows原票11群・CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡の確認。
