@@ -12945,3 +12945,28 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回432相当）** 依頼見出し巡回462と本文指定432の番号差、Build P413行の430/429番号差、P374/P373・P385/P386の訂正原典と完全tuple、P210 cutoff不一致とClarify #4の根拠/private ref全件inventory、P381独立HQ検証、35事業の現行原票・owner/claim・receipt/QA、既存7 job証跡・7日安定、Windows原票11群・CMD1020、Commercial tracker、B51通常レーン独立証跡の取得・照合が残る。
+
+## 巡回433相当 — 巡回432相当完了本文と後着cutoffの照合
+
+本部指示の見出しは「巡回463」、本文の実施指定は「巡回433相当」。前回返却の節は巡回432相当であり、この見出し/本文番号差は訂正原典なしで未解決のまま記録する。
+
+開始時の `git ls-remote` による `refs/heads/codex/businesses-16-50-return` は `704bbcaca899ead282bbb01ab3a6190566746f66` で、依頼に示された巡回432相当報告SHAと一致した。fetch後のHEADも同SHA。巡回432相当本文を実読し、Git実体でcommit `704bbcaca899ead282bbb01ab3a6190566746f66` のparent `b5cc5b85e08fc5baec80cc133a3de6c9694fd3b9`、subject `Record patrol 432 verification`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、path `codex/returns/businesses-16-50.md`、blob `8fd3679b9d027e662852ca787dd1d85ad4a58819` を確認した。報告SHA、本文、親、path/blob、署名は一致した。
+
+開始時に観測した他レーン先端はBuild P414 `7f781a7f86939a2d19b60f277714a2d00ade6b66`、事業1–15 P431 `2059afa8fc013d0e6c1286afb2c3ae88162bc4d0`、B51代替P477相当 `367558076843c90ccfe84c08398aea370f90db11`、Commercial P422 `bc1474e77f7d3471f4fa7d15ac82e96d596ca5a8`、CORE P443 `60b777b3dec6943530bfafdfd0a27dc3ff2c71d7`、HQ P421 `39c6fc1efa24d6393a94e71f850dad4c514f41d1` だった。fetch後に到着確認した追加cutoffを以下に分離する。
+
+| 後着cutoff | commit / parent | path / commit上blob | B16巡回432相当の確認 |
+|---|---|---|---|
+| Build P414 | `7f781a7f86939a2d19b60f277714a2d00ade6b66` / `f4d8f5a3adb2a1a6f17563822ba16b814e5368de` | `codex/returns/build-out.md` / `b8f3e940f36ed357e6dc4ca3af5f3601495eb7ca` | B16巡回430相当のtupleは記載されているが、巡回432相当SHA `704bbcaca899ead282bbb01ab3a6190566746f66` の完全参照はない。以前のP430収載をP432収載やHQ独立検証とみなさない。 |
+| 事業1–15 P432 | `98799aba25956309f937899948555ac007164935` / `2059afa8fc013d0e6c1286afb2c3ae88162bc4d0` | `codex/returns/businesses-1-15.md` / `8e6e173b4cfe23e8fffdebcc54d848af55b1f428` | B16巡回432相当の完全SHA参照なし。 |
+| B51代替P478相当 | `30e4cc862b3313beafab7dfec5ece5f419a02dec` / `367558076843c90ccfe84c08398aea370f90db11` | `codex/returns/businesses-51-100.md` / `f2374eaa5144538de66e6a34d902a536668096c5` | B16巡回432相当の完全SHA参照なし。代替レーンであり通常レーンの独立証跡ではない。 |
+| Commercial P422 | `bc1474e77f7d3471f4fa7d15ac82e96d596ca5a8` / `8dfcbd5bf6182db9eb2651e6424ee280a19f853d` | `codex/returns/commercial.md` / `4b139aec2b17301d8e323a893938654e2cfec942` | B16巡回432相当の完全SHA参照なし。 |
+| CORE P444 | `6f31252166bde98449d140284d71cd325a1bc0d0` / `60b777b3dec6943530bfafdfd0a27dc3ff2c71d7` | `codex/returns/core.md` / `9218bcfe9b326c85f194566ba5a024a004ccb5ce` | B16巡回432相当の完全SHA参照なし。Windows原票11群はNot retrieved、CMD1020はBLOCKEDとの記載。 |
+| HQ P421 | `39c6fc1efa24d6393a94e71f850dad4c514f41d1` / `7a781873670889eda8061bc927b1be760a8dd4c1` | `codex/returns/hq.md` / `d4527a8414a4b8ee2b6bc9e74309eccc492f14c2` | B16巡回432相当の完全SHA参照および独立HQ検証本文を確認できず。 |
+
+開始時cutoffと後着cutoffは別として扱った。Build P414にある過去のB16巡回430相当tupleは、巡回432相当の収載を示さない。HQ P421での独立検証も未確認である。依頼番号463/433、Build P413/P414内の巡回430/P429表記差、P374/P373およびP385/P386の番号・参照差は訂正根拠なしで未解決のまま保持する。
+
+本巡回で新たな業務原票、訂正原典、owner/claim、receipt/QA等の独立証拠は取得できなかった。P210 cutoff表不一致とClarify #4（clarify-unknowns返却02項目4の文書矛盾）も未解決で、訂正していない。35事業の現行原票・owner/claim・receipt/QA、P381独立HQ検証、既存7 jobの履歴・監査・宛先照合・7日安定、Windows原票11群・CMD1020、Commercial tracker正本、B51通常レーンの証跡は未取得または未確認のまま。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回433相当）** 依頼見出し463/本文433の番号差、Buildの430/429表記差、P374/P373・P385/P386の訂正原典と完全tuple、P210 cutoff表不一致とClarify #4の根拠/private ref全件inventory、P381独立HQ検証、35事業の現行原票・owner/claim・receipt/QA、既存7 job証跡・7日安定、Windows原票11群・CMD1020、Commercial tracker正本、B51通常レーン独立証跡の取得・照合が残る。
