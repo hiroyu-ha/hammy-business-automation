@@ -6104,3 +6104,9 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回375：巡回374報告SHA `eb99e0d9c67ea8b9c2703bb637726c75599a2245` は開始時Build先端と一致。開始6レーンの本文・Git tupleを照合し、後着B1 P393、B16 P393相当、B51代替P438相当、商業P384に加え、HQ P382・CORE P405 auditも別cutoffで照合。CORE番号/対象SHA差、P210、Clarify #4未解決、CMD1020 BLOCKED、判定/PASS据置き、STOP/HOLD50維持。強化14非該当。詳細は `codex/returns/build-out.md` 巡回375節。
 
 巡回376：巡回375報告SHA `dd2cd5e41753cbf6bd34e0d7e9432f8909fcea0c` は開始時Build先端と一致。開始cutoff HQ P382、B1 P393、B16 P393相当、B51代替P438相当、商業P384、CORE P405記録と、後着B1 P394、B16 P394相当、B51代替P439相当、商業P385、CORE P406、HQ P383を別cutoffで本文・Git tuple照合。最終測定で追加前進なし。強化14非該当。P210/Clarify #4未解決、CORE/商業番号差未解消、CMD1020 BLOCKED、STOP/HOLD50維持、判定/PASS据置き。詳細：`codex/returns/build-out.md` 巡回376。
+
+
+巡回377：巡回376報告SHA `8db3cd1066ecd8e97f09b4589e904f28d51dcd37` は開始時Build先端と一致。開始6レーン（HQ P383、B1 P394、B16 P394相当、B51代替P439相当、商業P385、CORE P406）の本文・Git tupleを照合。作業中後着B16 P395相当も本文・tuple確認。強化14非該当。P210/Clarify #4・番号差・原票/owner/claim/receipt/QA・B51通常lane・Windows/CMD1020・7 job証跡/7日安定・tracker正本は未解決/未取得、CMD1020 BLOCKED、STOP/HOLD50維持、判定/PASS据置き。詳細：`codex/returns/build-out.md` 巡回377。
+
+
+巡回377後着補記：開始cutoff後のB16 P395相当に加えて、後着B1 P395・B51代替P440相当・商業P386・CORE P407も本文・tuple確認。後着4件にも強化14該当語なし。P210/Clarify #4・番号差と各独立証跡は未解決/未取得。詳細：`codex/returns/build-out.md` 巡回377。

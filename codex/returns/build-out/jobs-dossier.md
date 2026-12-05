@@ -2386,3 +2386,11 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 開始6 cutoffと後着5 cutoffの本文に既存7 jobの全履歴・配信receipt・設定監査・宛先側独立重複照合を裏付ける新規一次証跡なし。job/queue/runner/設定変更なし、7日安定記録への加算なし。Windows原票11群未確認、CMD1020 BLOCKED維持。詳細：`codex/returns/build-out.md` 巡回376。
 
 巡回376後着補記：HQ P383を含む開始6・後着6件の本文でも、7 jobの独立履歴・receipt・監査・重複照合証跡は確認できず。設定変更・安定日数加算なし。
+
+
+### 巡回377 read-only確認
+
+開始6 cutoffと後着B16 P395相当から、既存7 jobの全履歴・配信receipt・設定監査・宛先側独立重複照合を裏付ける新規独立一次証跡は確認できず。job/queue/runner/設定変更なし、7日安定記録への加算なし。Windows原票11群未確認、CMD1020 BLOCKED維持。詳細：`codex/returns/build-out.md` 巡回377。
+
+
+巡回377後着補記：B1 P395、B51代替P440相当、商業P386、CORE P407でも既存7 jobの独立履歴・receipt・監査・宛先側重複照合証跡なし。設定変更・安定日数加算なし。CMD1020 BLOCKED。

@@ -4057,3 +4057,11 @@ commit前再測定で事業1–15が `924e49345ab4a7d95029d704492bbf8273b4c8ab` 
 巡回375報告SHA `dd2cd5e41753cbf6bd34e0d7e9432f8909fcea0c` は開始時Build先端と一致。開始cutoffのHQ P382、B1 P393、B16 P393相当、B51代替P438相当、商業P384、CORE P405検証記録に加え、後着B1 P394、B16 P394相当、B51代替P439相当、商業P385、CORE P406も本文・parent・path/blobを照合。最終測定で追加前進なし。強化14非該当。P210/Clarify #4とCORE/商業番号差は未解決、CMD1020 BLOCKED、STOP/HOLD50維持。詳細tupleと未取得事項：`codex/returns/build-out.md` 巡回376節。
 
 巡回376後着補記：HQ P383（`e8828e8ecae151f9feca8185cd7fdacd9c08d868`、parent `f650b6b3be223a401611f7afc1610cf75f8a79dc`、`codex/returns/hq.md` blob `ac6708a91faeef84a7417a6cdfcef5272aae01ea`）を別cutoffで照合。後着は計6件。再測定で追加前進なし。
+
+
+### 巡回377 集約記録（2026-12-05）
+
+巡回376報告SHA `8db3cd1066ecd8e97f09b4589e904f28d51dcd37` は開始時Build先端と一致。開始6レーンの本文・parent/path/blobを照合。B16は開始時P394相当 `64b3693bd0edaf2750d435d5e7ccfd343e6f06f9` の後、P395相当 `8a422070f278c00ec03ea61fc76256e5d89a6124` が後着し本文・tupleを別cutoffで確認。強化14非該当。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。詳細と各Git tupleは `codex/returns/build-out.md` 巡回377。
+
+
+巡回377後着補記：開始cutoff後のB16 P395相当に続き、B1 P395、B51代替P440相当、商業P386、CORE P407を別cutoffで実読・tuple照合。強化14対象語なし。独立一次証跡は未取得で、P210/Clarify #4等は未解決。詳細：`codex/returns/build-out.md` 巡回377。

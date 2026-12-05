@@ -438,3 +438,9 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回376照合：開始6 cutoffと後着5 cutoffの本文・parent・path/blobを確認。返却記録は独立業務原票・owner/claim・receipt/QAの代替ではない。最終測定で追加前進なし。P210/Clarify #4、CORE/商業番号差は未解決、CMD1020 BLOCKED、判定/PASS据置き、STOP/HOLD50維持。詳細：`codex/returns/build-out.md` 巡回376。
 
 巡回376後着補記：HQ P383も別cutoffで本文・parent・path/blobを照合した。後着計6件、最終再測定後の追加前進なし。
+
+
+巡回377：開始6 cutoffと後着B16 P395相当の本文・Git tupleを照合。返却記録は独立した業務原票・owner/claim・receipt/QAの代替ではなく、該当証跡は未取得/未確認。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持、判定/PASS変更なし。詳細：`codex/returns/build-out.md` 巡回377。
+
+
+巡回377後着補記：B1 P395、B51代替P440相当、商業P386、CORE P407も本文・Git tuple確認。新しい独立業務証跡なし。判定/PASS変更なし。詳細：`codex/returns/build-out.md` 巡回377。
