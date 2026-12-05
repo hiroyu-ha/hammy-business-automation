@@ -6302,3 +6302,8 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 巡回451（2026-12-06）：Build開始先端 `92dc147e8cacffba69e8fc479a92df42ffb2a1da` は巡回450報告と一致。HQ P457、B1 P467、B16 P468相当、B51代替P513相当、商業P458、CORE P480の本文・parent・path/blobを照合し、巡回450のSHA-onlyだったHQ/商業/CORE/B51代替を本文確認。開始時に先端が進んでいたB51代替 `03c83cc01444414a37772398d4863fa8eed3fad7`・商業 `570f3b7f0bfa5756af3a29016f2264faefe8484f`・CORE `ac6e41ddc6407c190c021533f645203270dd103d` はSHA-only・本文未検証で分離。強化14非該当。P210・Clarify #4・P391/P390未解決、P386未検証、B51通常lane未確認、Windows11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、判定・job変更なし。詳細：`codex/returns/build-out.md` 巡回451。
 巡回451 commit直前再測定：事業1–15が `7dbb866e3858ef283573ee97bf54e9f610bbf1ca` へ進行。SHAのみ・本文未読・未検証として今回のcutoffと分離。
+
+
+巡回452（2026-12-06）：Build開始 `cb06710e62233ea30de6a5120458a3e0b5c2377c` は巡回451報告と一致。HQ P458、B1 P468、B16 P469、B51代替P513/P514相当、商業P459、CORE P481の返却本文・parent・path/blobを照合。巡回451でSHA-onlyだったB1/B51代替/商業/CORE本文も今回確認。強化14非該当。P210・Clarify #4・P391/P390未解決、P386未検証、B51通常lane未確認、Windows原票1–11 Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、判定・job変更なし。詳細：`codex/returns/build-out.md` 巡回452。
+巡回452読了後再測定：B1 refが `7e125ff72cee99c94e55c617c3fdfcbd606fc080` に前進。SHAのみ・本文未読・未検証としてcutoffと分離。
+巡回452 commit前再測定：HQ refが `8204c9511abe0f265acaf60b5482708bc50d33bf` へ進行。未fetchのためSHAのみ・本文未読・未検証としてcutoffと分離。

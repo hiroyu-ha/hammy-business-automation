@@ -2673,3 +2673,8 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 巡回451：7日連続安定を裏付ける新しい独立証跡なし、日数加算なし。既存7 job・ChatGPT側定期jobの変更・新規作成・再有効化・起動なし。Windows原票1–11 Not retrieved、CMD1020 BLOCKED。実測後続refはSHA-only・本文未検証で、安定証拠に算入しない。STOP/HOLD50維持。
 巡回451 commit直前再測定：事業1–15が `7dbb866e3858ef283573ee97bf54e9f610bbf1ca` へ進行。SHAのみ・本文未読・未検証として今回のcutoffと分離。
+
+
+巡回452：7日連続安定を裏付ける新しい独立証跡なし、日数加算なし。既存7 jobおよびChatGPT側定期jobの変更・新規作成・再有効化・起動なし。Windows原票1–11 Not retrieved、CMD1020 BLOCKED。STOP/HOLD50維持。
+巡回452読了後再測定：B1 refが `7e125ff72cee99c94e55c617c3fdfcbd606fc080` に前進。SHAのみ・本文未読・未検証としてcutoffと分離。
+巡回452 commit前再測定：HQ refが `8204c9511abe0f265acaf60b5482708bc50d33bf` へ進行。未fetchのためSHAのみ・本文未読・未検証としてcutoffと分離。
