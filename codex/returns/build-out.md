@@ -2960,3 +2960,6 @@ P210 cutoff表不一致、Clarify項目4、P391/P390番号差は未解決。商�
 巡回468：開始Build `93125f6388bd9ed38e28405717487c97d782e05a` は巡回467報告と一致。6レーン本文/parent/path/blobを照合し、467後着6件の本文確認を完了。強化14非該当。開始SHA出所差とHQ/P466記載差は訂正原典なく未解決。P210/Clarify #4も未解決。読了後refの前進なし。詳細：[巡回468](build-out/patrol-468.md)。
 巡回468コミット前再測定補記：B51代替 `13e1a794de2b98a4a7b9115dd062dc5037c86570`、商業 `e7898988f8b934a3bdb2457490fed834e7ee201b` は締切後refとしてSHA-only・本文未検証。詳細：[巡回468](build-out/patrol-468.md)。
 巡回468最終測定補記：CORE `ab30097c654fe5ec4fbff5824538006e4c61b5b0` も進行。最終後着refはB51代替/商業/COREの3件で本文未検証。
+
+巡回469：開始Build `22dc4213c3b0c5e7ead4d3f58ee91cafde68d586` は巡回468報告と一致。6レーン本文・parent/path/blobを照合。強化14非該当。開始SHA出所差、P466/HQ記載差、P210/Clarify #4は未解決。読了後B51代替 `9eba2660ff8a53988fb1b981451eecb848db37bf` はSHA-only・本文未検証。詳細：[巡回469](build-out/patrol-469.md)。
+巡回469コミット前補記：商業 `8a07974de67eece32e9c9b12958300104440c236` も後着。SHA-only・本文未検証として分離。
