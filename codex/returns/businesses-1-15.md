@@ -13009,3 +13009,13 @@ P210・Clarify #4・item08の限定Drive検索も実施。`P210` / `P210 cutoff`
 STOP・HOLD50を維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。新規task/設定変更なし。未取得項目は推測で補っていない。
 
 **やりのこしたことは？（巡回411）** P210訂正原典とClarify #4 private ref全件inventory、Clarify #5/#6全証跡、B04/B06現owner/claimおよび取引原票一式、item08 B01–B15原典/locator/確認日/receipt/custodian、Windows原票11群とCMD1020、P214/P283/P305訂正原典、P386完全tuple、B51通常lane、P291 CORE収載、P383–P411後続cutoff、既存7 job、CORE 16/19、Commercial trackerが残る。B06入口QA記録は取得したが、実購入・配布を示す証拠ではない。
+
+## 巡回412 — 巡回411完了本文とGit実体の照合
+
+開始時 `git ls-remote --heads origin` の `codex/businesses-1-15-return` は `495e27f7cf8cc2fe280ff0270927cffc32a3c4f2` で、巡回411の報告SHAと一致した。指定ref fetch後のHEADも同じ。巡回411 commitはparent `5860b07d4e22e44af559a565f51e362ef1d54f57`、subject `Record patrol 411 source checks`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、対象 `codex/returns/businesses-1-15.md` のblob `a0b7d89968df4af1097253ff93418b842d2ed488`。巡回411本文を実読しGit実体と照合した。
+
+巡回411に記録されたDrive読取の範囲を確認した。B04運用・HQ文書とB06購入入口QAは限定取得済みだが、実注文・決済・提供receipt・現在owner/claimを示す独立原票ではない。Drive folder一覧も全原票の存在やcustodianを証明しない。P210 cutoff表の不一致とClarify項目4は未解決で、訂正原典・private ref全件inventoryは未取得。item08 B01–B15の行別原典、Windows原票11群/CMD1020等も未取得のままとした。今回、他部門の新しい完了本文や後続cutoffは取得していないため、収載状況について新たな確認を主張しない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得は推測で補っていない。
+
+**やりのこしたことは？（巡回412）** P210訂正原典とClarify #4 private ref inventory、Clarify #5/#6証跡、B04/B06の現owner/claimと注文から受領・QAまでの原票、item08 B01–B15原典・locator・確認日・receipt・custodian、Windows原票11群とCMD1020、P214/P283/P305訂正原典、P386完全tuple、B51通常lane、P291 CORE収載、P383–P412後続cutoff、既存7 job、CORE 16/19、Commercial trackerの確認が残る。
