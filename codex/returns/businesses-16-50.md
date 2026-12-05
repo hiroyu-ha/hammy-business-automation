@@ -13440,3 +13440,16 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。mainへの
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。mainへの直接pushなし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回448相当）** HQ P427の独立検証とP438/P381の独立HQ検証、番号・参照差の訂正原典、P210 cutoff不一致とClarify項目4の権威原典・訂正根拠、private ref inventory、35事業と特別5件の現行原票・owner/claim・receipt/QA、既存7 job・7日安定記録、Windows原票11群・CMD1020、Commercial tracker正本・custodian・公式照合日、B51通常laneの独立ref・本文・業務証跡の取得・照合が残る。後続cutoffで今回のB16 SHAの完全参照がないかも、到着分ごとに確認する。
+
+### 作業中に到着した後着cutoff
+
+巡回中にBuild・HQ・事業1–15・B51代替のrefが開始時スナップショットから進んだため、後着cutoffとして別にfetchし本文・commit・parent・path/blobを確認した。
+
+| レーン／後着本文 | commit / parent | 返却path / blob | B16巡回448 SHA `8f90a8bdc61a8ba9458608d03a6649e3001e451a` |
+|---|---|---|---|
+| Build P430 | `0f9ad3db42b774f3a8d36a2db7dce8addc8b4d42` / `4b3a173a2ef7934fc24d7a8907f950e56965d70a` | `codex/returns/build-out.md` / `27baeb5b07f22ab2c4fa2db586ee64ff8836461e` | 本文のcutoff表でB16巡回447相当 `c32722eb163b088938bccee97beba57358c8101c` のcommit・parent・path/blobを確認。巡回448相当SHAは未収載。 |
+| HQ P438 | `f7fd2eb7a4819fdd9ed9e17ad93db0177acaf088` / `8f67b1ef7cf68dbb417b95383fa050715cb773cb` | `codex/returns/hq.md` / `bf235917472bda28d310d0ac320aa28c0ab84833` | P448相当SHAもP447 SHAも本文中に確認できず。HQ P427の独立検証は未確認のまま。 |
+| 事業1–15 P448 | `74a4a2be837e47baf265763197f5a6ca10fb8b58` / `f9482f95d2a81015560cf28e77c88e0e77478199` | `codex/returns/businesses-1-15.md` / `d455a58722cd4f529af4c2736e4b726d5e6cdb69` | B16巡回448相当SHAの完全参照なし。 |
+| 事業51–100代替 P494相当 | `1b20d16832549bc1556f4541b4ea6ee05068657c` / `4205f4bc7912d59110671eb9c4aba9c4665feb69` | `codex/returns/businesses-51-100.md` / `6d9d5692404519f6cd3451810d9b0073421b3862` | B16巡回448相当SHAの完全参照なし。代替laneであり通常laneの証拠ではない。 |
+
+この後着確認でBuild P430がB16巡回447相当を完全tupleで収載していることを確認したが、B16巡回448相当の収載は確認できなかった。HQ P438でもHQ P427の独立検証は裏付けられず、未確認を維持する。Commercial P438とCORE P460は開始時と同じ先端で、上記開始時cutoffの確認結果から変化なし。新しい業務原票やreceipt/QA等は取得していない。
