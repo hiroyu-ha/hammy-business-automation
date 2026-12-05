@@ -14366,3 +14366,35 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回478相当）** HQ P427独立検証、P454本文の独立実読範囲、P466のHQ側独立検証証跡、P469/P472後続HQ収載、Build P459にあるP477 SHA-only参照の完全tuple・本文照合、各業務原票・owner/claim・receipt/QA、P210・Clarify項目4・番号/参照差の訂正原典、private ref inventory、B04/B06等の根拠原票、既存7 job証跡・7日安定記録、Windows原票11群/CMD1020、Commercial tracker正本/custodian/照合日、B51通常lane独立証跡が残る。
+
+## 巡回479相当 — 巡回478本文と後続HQ/Build cutoffの照合
+
+### 前回完了本文・開始時先端
+
+開始時の `git ls-remote origin refs/heads/codex/businesses-16-50-return` は `7ac2457b316843e32ad6a9edcd686ef1e2902f30` で、巡回478相当の報告SHAと一致した。fetch後に前回本文を実読した。P478 commitはparent `36f999913e005af5723f31fd6a972d10e71f084d`、subject `Record patrol 478 follow-up verification`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、path `codex/returns/businesses-16-50.md`、commit-tree blob `89295fc4ce66b21abaf025745fecc2c9b68c6861`。作業identityを指定値に設定し、最初のcommit前に `git log` でauthor/committerを確認した。
+
+### 最新取得cutoffと後着関係
+
+| レーン | 最新取得commit / parent / Git時刻 | path / commit時blob | 巡回478との関係 |
+|---|---|---|---|
+| HQ P468 | `6986acbc3e66e3292e761834686463867de1178f` / `77e1c5d2c2e24bbe2ccdc0136b11490a58a5b670` / 2026-12-06 04:35:59 JST | `codex/returns/hq.md` / `9c6c90d5a93b3455851618a5ead4eb7e1064c1fa` | 本文を実読。P477とP478のcommit/parent/path/blob行が収載されている。P478についてcommit `7ac2457b316843e32ad6a9edcd686ef1e2902f30`、parent `36f999913e005af5723f31fd6a972d10e71f084d`、path `codex/returns/businesses-16-50.md`、blob `89295fc4ce66b21abaf025745fecc2c9b68c6861` が一致。これはHQ返却文書へのtuple収載であり、P466の業務証跡による独立検証とは別。 |
+| Build P460 | `310925a14002a456de415ee3ddb100fd1dae92c3` / `45b5a149692a8af74d59488da4086baaac75904e` / 2026-12-06 04:23:02 JST | `codex/returns/build-out.md` / `48ce2290cfbb1aea14d6ac76dd249348e7a436d4` | 本文とpatrol-460詳細を実読。P477は開始cutoffとしてparent/path/blob一致を記録。P478は再測定後のSHA-only・本文未読・未検証refとしてcutoff外に分離されている。BuildのそのSHA-only記載はP478の検証ではない。 |
+| 事業1–15 P477 | `f62afa61c85a82de901ac94e595dab7981283e1e` / `16949ed0f2e9459b50fc9d9cce68ce550e7f5d83` / 2026-12-06 04:22:56 JST | `codex/returns/businesses-1-15.md` / `04dd1a8782b42f00ee2351fafc52d701be0c7c30` | 本文にP477 tupleの記載あり。HQ収載記録と同様、部門業務原票による独立検証とは区別する。 |
+| B51代替 P523 | `3b5b80a92e9705c94cf4b65093b19d503e8926f2` / `541969b58a6a08d621bb8c42fd7fc3f2dfa0585a` / 2026-12-06 04:20:23 JST | `codex/returns/businesses-51-100.md` / `4d87ebdd7d4ea57d23ee54df29c8a57dbb859ca1` | 本文を実読。代替laneのみで通常laneの証拠ではない。P478 SHAは確認できず。 |
+| Commercial P468 | `5535612b1bd23026ec9d1d661bec291b26fe32e7` / `5a71d77fbac221026e0e32ef3e6886c3677ccc2d` / 2026-12-06 04:20:36 JST | `codex/returns/commercial.md` / `55b13842e03e6d712c98145144b4cb5da0183e65` | 本文を実読。P478 SHAは確認できず。tracker正本・custodian・公式照合日・業務原票は未取得/未確認。 |
+| CORE P490 | `65adb1d71926ec63d5687173969829c7b9967eb0` / `285fea2022ceb78a6ccded77e946f164c7a40780` / 2026-12-06 04:20:50 JST | `codex/returns/core.md` / `a11004d9b28a65cfdd834c8a4339f4f14338a0db` | 本文を実読。P478 SHAは確認できず。Windows原票群1–11未取得、CMD1020 BLOCKED。 |
+
+### 未解決事項の維持と新たな収載確認
+
+- **HQ P427独立検証**：P468本文にも独立検証を裏付ける原票・証跡を確認できず、未確認を維持。
+- **P454本文の独立実読範囲**：P468本文にも実読範囲を示す証跡を確認できず、未確認を維持。
+- **P466のHQ側独立検証**：P468には過去のP466収載差に関する記録がある一方、P466の業務証拠による独立検証は未確認として残されている。解消扱いにしない。
+- **P477/P478のHQ文書収載**：HQ P468の表で両commitのtupleを確認した。P478の完全なcommit/parent/path/blobは上表のとおり一致。これは文書収載の確認であって、P466の独立検証や業務原票・owner/claim・receipt/QAの確認ではない。
+- **P469/P472後続HQ収載**：今回確認したHQ P468本文にも、対象P469/P472の後続収載を確定できる記録は確認できず、未確認を維持。
+- **P478/Build**：Build P460はP478をSHA-only・本文未読・未検証として扱う。HQ P468のtuple収載でBuild側の検証状態を置き換えない。
+
+P210 cutoff表不一致、Clarify項目4、番号・参照差は訂正原典なしで未解決のまま保持する。業務原票・owner/claim・receipt/QA、private ref inventory、B04/B06・checklist・NEXT_ACTIONS原典、既存7 jobの履歴・監査・宛先照合・7日安定記録、Windows原票11群/CMD1020、Commercial tracker正本/custodian/照合日、B51通常laneの独立証跡も未取得または未確認。未着・未取得を推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回479相当）** HQ P427の独立検証、P454本文の独立実読範囲、P466のHQ側独立検証証跡、P469/P472後続HQ収載、Build P460におけるP478の完全tuple・本文検証、各業務原票・owner/claim・receipt/QA、P210・Clarify項目4・番号/参照差の訂正原典、private ref inventory、B04/B06等の根拠原票、既存7 job証跡・7日安定記録、Windows原票11群/CMD1020、Commercial tracker正本/custodian/照合日、B51通常lane独立証跡が残る。
