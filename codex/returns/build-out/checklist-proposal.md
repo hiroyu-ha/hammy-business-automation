@@ -2013,3 +2013,6 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回443照合：Build開始時 `d09b821e5a82c23d62ff8b4f1c8b8ac134b93ce6` は巡回442報告と一致。6レーンの本文・parent・path/blobを確認。代替P505でP504返却本文の照合を確認したが、通常B51 laneの証拠とは区別。強化14非該当。読了後のHQ/B51代替/CORE先端3件はSHAのみ・本文未検証。P210、Clarify #4、P391/P390未解決。商業P386未検証、Windows11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、判定変更なし。
 
 巡回444照合：Build開始先端 `819345165d8bff9dc84bed6e2a48088ee14c24e0` は巡回443報告と一致。指定6レーンの本文・parent・path/blobを照合。443で未検証だったHQ P450・B51代替P506・CORE P473の本文照合を完了。P505本文は代替レーン証拠であり通常B51 laneとは別。強化14非該当、読了後の前進なし。P210・Clarify #4・P391/P390未解決、P386未検証、Windows11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、判定変更なし。
+
+巡回445照合：Build開始先端 `f07ca727a170e0ea8d7d9aa5ab9097182975615e` は巡回444報告と一致。指定6レーンの本文・parent・path/blobを照合し、P1–15の既存自動化run報告と本巡回の無送信を別記。強化14非該当。P210・Clarify #4・P391/P390未解決、P386未検証、Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、判定変更なし。
+巡回445読了後のB51代替/商業/CORE先端は各々 `6bd154d8f35010857f0c473f623522f3bb9448dc` / `399f0191abb4503a3b8c80094408c8526b4be3c3` / `3393602f8b0f8a97ee1e34e3f092a64a61958e40`。SHAのみ、本文未読・未検証として別cutoff。

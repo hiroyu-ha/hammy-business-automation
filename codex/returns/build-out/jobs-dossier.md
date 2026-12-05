@@ -2607,3 +2607,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回443 read-only照合：既存7 job・設定の変更なし。履歴/配信receipt/設定監査/宛先側独立照合の新証跡なし。7日連続安定の独立証跡なし、日数加算なし。Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50維持。
 
 巡回444 read-only照合：既存7 job・設定の変更なし。履歴/配信receipt/設定監査/宛先側独立照合の新証跡なし。7日連続安定の独立証跡なし、日数加算なし。Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50維持。
+
+巡回445 read-only照合：本巡回で既存7 job・自動化設定は変更せず、新規の対外送信なし。P1–15返却には過去の既存runと記録時点の次回予定が報告されているが、現在のenabled/schedule状態を独立再確認していない。新しいrecipient-side receipt・全履歴・監査・7日安定証跡なし。Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50維持。
