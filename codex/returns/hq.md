@@ -14794,3 +14794,23 @@ P210 cutoff表不一致、Clarify項目4の文書矛盾、P391/P390番号差、P
 検証中の再測定でBuildは `310925a14002a456de415ee3ddb100fd1dae92c3`（P460）へ、事業1–15は `f62afa61c85a82de901ac94e595dab7981283e1e`（P477）へ進んでいた。これらは開始cutoffと分けてfetch・実読した。Build P460はparent `45b5a149692a8af74d59488da4086baaac75904e`、subject `Aggregate patrol 460 lane returns`。8変更pathすべてでcommit-tree blobと再hashが一致し、`codex/returns/build-out.md` blobは `48ce2290cfbb1aea14d6ac76dd249348e7a436d4`、詳細 `codex/returns/build-out/patrol-460.md` blobは `10c645b524d49a6acc919003f33775432f7fd777`。B1 P477はparent `16949ed0f2e9459b50fc9d9cce68ce550e7f5d83`、path `codex/returns/businesses-1-15.md`、blob `04dd1a8782b42f00ee2351fafc52d701be0c7c30`。B1本文のP466収載記載も読み、文書参照とHQ独立検証証跡を区別し、未確認を維持していることを確認した。
 
 最終再測定時点で、Build `310925a14002a456de415ee3ddb100fd1dae92c3`、B1 `f62afa61c85a82de901ac94e595dab7981283e1e`、B16 `7ac2457b316843e32ad6a9edcd686ef1e2902f30`、B51代替 `3b5b80a92e9705c94cf4b65093b19d503e8926f2`、商業 `5535612b1bd23026ec9d1d661bec291b26fe32e7`、CORE `65adb1d71926ec63d5687173969829c7b9967eb0`、HQ `7a405087eb3bde6d760d957d4739b31462d494e1` を観測した。これらは今回本文まで読んだcutoffである。B51は代替laneのみ確認し、通常laneは未確認。
+
+## 巡回468 — Build P460とB51代替P523の再照合
+
+### 前回報告と開始時先端
+
+開始時 `git ls-remote` の `codex/hq-return` 先端 `77e1c5d2c2e24bbe2ccdc0136b11490a58a5b670` は、巡回467完了本文の報告SHAと一致した。開始時Build先端は `310925a14002a456de415ee3ddb100fd1dae92c3`、B51代替先端は `3b5b80a92e9705c94cf4b65093b19d503e8926f2` で、両方をfetchして対象commitを確認した。
+
+### 構築P460
+
+Build P460 `310925a14002a456de415ee3ddb100fd1dae92c3` はparent `45b5a149692a8af74d59488da4086baaac75904e`（巡回459）、subject `Aggregate patrol 460 lane returns`。変更8 pathすべてについてcommit-tree blobとcommit時内容の再hashが一致した。`codex/returns/build-out.md` はblob `48ce2290cfbb1aea14d6ac76dd249348e7a436d4`、詳細記録 `codex/returns/build-out/patrol-460.md` はblob `10c645b524d49a6acc919003f33775432f7fd777`。author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。P460本文とpatrol-460詳細を実読し、P459を開始cutoffとして扱い、後着lane refを別cutoffに分離していること、P210・Clarify項目4・P391/P390・P466の記載差を未解決のまま維持していることを確認した。
+
+### 事業51–100代替P523の再照合
+
+B51代替P523 `3b5b80a92e9705c94cf4b65093b19d503e8926f2` はparent `541969b58a6a08d621bb8c42fd7fc3f2dfa0585a`、subject `Verify patrol 522 and build follow-up in patrol 523`。変更pathは `codex/returns/businesses-51-100.md`、commit時blob `4d87ebdd7d4ea57d23ee54df29c8a57dbb859ca1` で再hash一致。本文を実読し、P522のparent/path/blob照合、Build P459との文書参照、P466関連差の未解決扱いを確認した。これは代替laneの返却記録であり、B51通常laneの原典・業務証跡を確認したことにはならない。
+
+### 範囲と未解決事項
+
+ここで確認したのはGit commit・parent・path・blobと返却文書の内容であり、業務一次原票・owner/claim・receipt/QAの独立検証ではない。P210 cutoff表不一致、Clarify項目4、P391/P390番号差、P466のHQ収載差は未解決のまま保持し、訂正原典なしに変更していない。商業trackerの正規所在・custodian・公式照合日、B51通常lane、部門別業務原票・receipt/QA、Windows原票11群/CMD1020、既存7 jobの履歴・receipt・監査・宛先照合・7日安定記録は未取得または未確認。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得は推測で補っていない。
+
+**やりのこしたことは？（巡回468）** P210 cutoff不一致とClarify項目4の訂正原典、P391/P390・P466収載差の権威根拠、B51通常laneの原典、部門別owner/claim・業務原票・receipt/QA、商業trackerの正規所在・custodian・公式照合日、Windows原票11群/CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録が残る。
