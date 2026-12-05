@@ -6187,3 +6187,5 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回397：巡回396報告SHA `b12ed2a75c287dfc93b1c3df7d9b4c7839cbc5e8` は開始時Build先端と一致。6部門の新先端本文・parent/path/blobを照合し強化14非該当。P391/P390はHQ402/Build間の見解差で未解決、商業P386未検証。CORE P426はWindows原票11項目すべてNot retrieved、B3/B4のみとの記載なし。読了後HQ/B1/B16/B51代替はSHAのみ・未検証。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。詳細：`codex/returns/build-out.md` 巡回397。
 
 巡回398：巡回397報告SHA `9d8b8cf83b3706669c294d8888e5a8151772c693` は開始時Build先端と一致。指定6部門本文・parent/path/blobを照合し強化14非該当。P391/P390未解決、商業P386未検証。CORE P427はWindows原票11項目Not retrieved、B3/B4のみの根拠なし。読了後B16/B51代替はSHAのみ・未検証。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。詳細：`codex/returns/build-out.md` 巡回398。
+
+巡回399：巡回398報告SHA `ee4eb30f369b5bf31e82587435aeae782fb27e53` は開始時Build先端と一致。6部門の最新本文・parent/path/blobを照合し強化14非該当。P391/P390、P210、Clarify #4未解決。商業P386未検証。CORE P428のWindows原票11項目Not retrieved、CMD1020 BLOCKEDを確認。読了後B51代替はSHAのみ・未検証。STOP/HOLD50維持、判定/PASS変更なし。詳細：`codex/returns/build-out.md` 巡回399。
