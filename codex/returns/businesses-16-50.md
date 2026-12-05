@@ -13756,3 +13756,48 @@ P454 `c3e895e01b277060a1e07292a892c9a1db3cd0f3` のparent/path/blob完全tuple�
 この取得cutoff群ではP458の完全tuple収載を確認できなかった。P458の後続cutoffでの本文・tuple収載確認は次回以降に分ける。P210 cutoff表不一致、Clarify項目4（clarify-unknowns返却02項目4の文書矛盾）、P374/P373・P385/P386等の番号差・参照差は訂正原典がなく未解決。特別5件を含む35事業の現行業務原票・named owner/claim・receipt/QA、Clarify項目4の訂正commit/private ref inventory、B04/B06・checklist・NEXT_ACTIONSの根拠原票、既存7 jobの履歴/receipt/監査/宛先側照合と7日安定記録、Windows原票11群・CMD1020証跡、Commercial tracker正本/custodian/公式照合日、B51通常laneの独立証跡も未取得または未確認。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得事項を推測で補っていない。
 
 **やりのこしたことは？（巡回459相当）** HQ P427独立検証、Build/HQによるP454・P457本文の独立実読範囲、P458の後続cutoff本文・完全tuple収載、P210 cutoff表不一致とClarify項目4の訂正原典、P374/P373・P385/P386等の番号・参照差を解く権威資料、35事業と特別5件の現行原票・named owner/claim・receipt/QA、Clarify項目4の訂正commit/private ref inventory、B04/B06・checklist・NEXT_ACTIONSの根拠原票、既存7 jobと7日安定証跡、Windows原票11群・CMD1020、Commercial tracker正本/custodian/照合日、B51通常laneの独立証跡。
+
+## 巡回460相当 — 巡回459本文と後続cutoffの照合
+
+### 前回完了本文・開始時先端
+
+作業開始時の `git ls-remote origin refs/heads/codex/businesses-16-50-return` は `9d96aa8dd9ab229c9c563849e8a0ba6d33c9170e`。巡回459相当の報告SHAと一致した。直前の外部照会回答はpushを伴わない状況整理で、開始時先端はそのままという前提とも整合する。fetch後の自部門refも同一だった。巡回459 commitのparentは `c64ddca0365aca93b83cbb179f7a780bc32b6ad6`、subject `Record patrol 459 verification`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、変更path `codex/returns/businesses-16-50.md`、commit時blob `2ec54b380c720d8f1d08a891d49feba4f737ada1`。完了本文、commit metadata、tree path/blobを照合した。
+
+### 開始時cutoffの本文・Git tuple
+
+refを再測定・fetchした時点の各lane先端を本文まで読み、commit・parent・path/blobをGit実体と照合した。下表は今回の取得cutoffで、別時点の古いcutoffと混同しない。
+
+| lane / cutoff | commit / parent / subject | path / commit時blob | 確認範囲 |
+|---|---|---|---|
+| Build P442 | `d09b821e5a82c23d62ff8b4f1c8b8ac134b93ce6` / `18a528a2b8881a61a47e80bc930072dae9601212` / `Aggregate patrol 442 lane returns` | `codex/returns/build-out.md` / `1347a6ab98d9ebba38d962b563e99f78d70642a9` | P459のSHA・parent・B16 path/blobをcutoff表で確認。Build本文に記録された参照とB16 Git実体は一致。P458 tupleもP441およびP442の履歴/照合表に記載。 |
+| HQ P449 | `58e1ba84e6c6a101be3f35b6f942d00c1b637b1d` / `11d842e0bc7b564843c7885126fef3291f8854d6` / `Record HQ patrol 449 verification` | `codex/returns/hq.md` / `857f34df03a6e4eb98dfe21439411413677699f4` | 本文を実読。HQ P427の独立検証を裏付ける記録は確認できず、未確認を維持。P454の独立実読範囲も確定する根拠なし。 |
+| 事業1–15 P458 | `549edd40f3c2fb3a8a7447589e09f265d745318f` / `246c5b323549cbcfd1afccda5d540438190f07aa` / `Record patrol 458 ACK inventory correction` | `codex/returns/businesses-1-15.md` / `153b8f4fc86ba746155c430fc2c1661665f913e8` | 本文を実読。限定Drive位置のACK名・一部状態の記録であり、B16業務原票やP459の独立業務検証とは扱わない。 |
+| 事業51–100代替 P505 | `5fe9fd7a96dcfca70af0e3b307ff2947300bcc9e` / `65b830aa64df34ea83645b23e74ccbc3f18de86e` / `Verify patrol 504 return in patrol 505` | `codex/returns/businesses-51-100.md` / `bf7f421fad88a2adcea99a4d6f388afe0a203fca` | 代替laneの本文を実読。通常laneのref・本文・業務証跡とは区別。 |
+| Commercial P449 | `8a3958a1de2f59209464afaf80d310d12427dc20` / `541f83fdfa0127e63bd50b9af5d9cf090a9044e9` / `Record patrol 449 reconciliation` | `codex/returns/commercial.md` / `10c9e458e6f98381144ec9281b806d931fac6dc4` | 本文を実読。B16 P459の独立業務証跡は確認せず、tracker正本/custodian/公式照合日の一次資料も未取得。 |
+| CORE P471 | `792cb7e6c11bf6dafa0188ec39735fd8c4988cb1` / `6e9051d4bcab664fd743c7885126fef3291f8854d6` / `Record patrol 471 intake reconciliation` | `codex/returns/core.md` / `5af71d3e053b65ad95382391334d4aef4702e0d9` | 本文を実読。Windows原票1–11はNot retrieved、CMD1020はBLOCKEDの扱いを維持。 |
+
+### P458・P459のBuild収載と検証範囲
+
+P458 `c64ddca0365aca93b83cbb179f7a780bc32b6ad6` はparent `970b8747060d529d1297a4fa4b411b49186ec83b`、path `codex/returns/businesses-16-50.md`、blob `8c7dc19d805286837fbfd5549c9344ee8c0b523d`。Build P441 `18a528a2b8881a61a47e80bc930072dae9601212` の `codex/returns/build-out.md` blob `8e96061bb9ff56427e3516ba28f83fea1ab4a6eb` と、後続Build P442 `d09b821e5a82c23d62ff8b4f1c8b8ac134b93ce6` のblob `1347a6ab98d9ebba38d962b563e99f78d70642a9` の両本文を実読し、P458のcommit・parent・path/blob tupleの記載を確認した。Build P440には未収載、P441/P442には収載、というcutoff差を確定できた。
+
+P459 `9d96aa8dd9ab229c9c563849e8a0ba6d33c9170e` はparent `c64ddca0365aca93b83cbb179f7a780bc32b6ad6`、path `codex/returns/businesses-16-50.md`、blob `2ec54b380c720d8f1d08a891d49feba4f737ada1`。Build P442の表にはP459のcommit・parent・path/blobが記載され、Git実体と一致する。P442本文はさらに「P458はBuild P440未収載、P441に完全tuple、P442にも記載」と整理している。これはBuildの公開文書でのtuple収載を確認したもの。業務原票、current owner/claim、receipt/QA、HQ独立検証を証明するものではない。
+
+HQ P449本文からはHQ P427の独立検証を示す証拠を確認できず、未確認のまま維持する。P454についても、従来のBuild P431/P434等に完全tupleが収載された事実と、Build/HQが本文を独立してどの範囲まで読んだかは別である。今回の本文・cutoff確認でもその独立実読範囲を確定できなかったため未確認を維持する。
+
+### 未解決・未取得事項
+
+P210 cutoff表不一致、Clarify項目4（clarify-unknowns返却02項目4の文書矛盾）、P374/P373・P385/P386等の番号差・参照差は、訂正原典がなく未解決。特別5件を含む35事業の現行業務原票・named owner/claim・receipt/QA、Clarify項目4の訂正commit/private ref inventory、B04/B06・checklist・NEXT_ACTIONS根拠原票、既存7 jobの履歴/receipt/監査/宛先側照合と7日安定記録、Windows原票11群・CMD1020証跡、Commercial tracker正本/custodian/照合日、B51通常lane証跡は新たに取得していない。未着・未確認を推測で埋めていない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回460相当）** HQ P427の独立検証、Build/HQによるP454本文の独立実読範囲、P210・Clarify項目4・番号/参照差の訂正原典、35事業と特別5件の原票・owner/claim・receipt/QA、private ref inventory、B04/B06・checklist・NEXT_ACTIONSの根拠原票、既存7 jobの監査/receipt/宛先照合と7日安定記録、Windows原票11群/CMD1020、Commercial tracker正本/custodian/照合日、B51通常laneの独立証跡。
+
+### 読了後に到着した追加cutoff
+
+再測定時にB1・Commercial・COREのrefが上表の開始cutoffから進んでいたため、後着分としてfetchし、本文・parent・path/blobを別に確認した。いずれもB16 P459 SHA・parentの完全参照は確認できなかった。
+
+| lane / 後着cutoff | commit / parent / subject | path / commit時blob | 照合結果 |
+|---|---|---|---|
+| B1–15 P459 | `c4d741927eb247e49f5dd3641e94b0bd235a274f` / `549edd40f3c2fb3a8a7447589e09f265d745318f` / `Record patrol 459 ACK status audit` | `codex/returns/businesses-1-15.md` / `9ac4b516ac6fe70e96925f76fec3d64eff1fcb20` | 追加本文を実読。ACK在庫状態の監査で、B16 P459完全tupleの記載なし。 |
+| Commercial P450 | `43f67bfd91b19c8f45378dd02ed615369a8eb4df` / `8a3958a1de2f59209464afaf80d310d12427dc20` / `Record patrol 450 reconciliation` | `codex/returns/commercial-execution.md` / `119818a6c946470307db6899404a81a4021bfce2` | 追加本文を実読。B16 P459完全tupleの記載なし。商業tracker正本/custodian/公式照合日等の一次資料取得とは扱わない。 |
+| CORE P472 | `db7d972abbfdef07af7774a2423fecc4d5a1862f` / `792cb7e6c11bf6dafa0188ec39735fd8c4988cb1` / `Record patrol 472 intake reconciliation` | `codex/returns/core.md` / `aea96d332355e930cbf8a8bc94449f8fb9e36b2e` | 追加本文を実読。B16 P459完全tupleの記載なし。Windows原票11群未取得、CMD1020 BLOCKED、P210/Clarify #4未解決を維持。 |
+
+この追跡でBuild P442のP459 tupleとP458の後続Build収載は確認できたが、他レーンの追加cutoffに同tupleは見当たらず、独立した業務検証とは区別する。B51代替P505は通常laneではない。開始cutoffと追加到着分を同一時点の記録として扱わない。
