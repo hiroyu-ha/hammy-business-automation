@@ -13582,3 +13582,17 @@ Clarify #6の進捗を更新する。対象folder直下にあったACK 64件の�
 その他の残件は維持する。Clarify #4の訂正commit/private ref全件inventory、#5既存7 jobの全履歴・receipt・宛先側監査、B04/B06の現owner/claimと注文・提供・受領・QA/受入の同一取引原票、item08 B01–B15の行別一次原典/正式locator/確認日/receipt/custodian、P210双方cutoff表の原版・訂正原典、P208/P209/P212/P283/P305等の権威ある訂正記録、Windows原票11群とCMD1020のissuer/実行/受領照合、B51通常laneの業務原票、P291のCORE後着収載、各後続cutoffと番号差の権威根拠は引き続き未取得または未確認。STOP・HOLD50維持。対外送信・応募・投稿・納品、判定変更・PASS格上げなし。未取得は推測で補完していない。
 
 **やりのこしたことは？（巡回459）** ACK直下64件の本文確認は完了。残るのは、別保存先とrecipient側全receipt/履歴の照合、#5全7 job、Clarify #4訂正/private refs、B04/B06とitem08の原票、P210訂正原典、Windows 11群/CMD1020、B51通常lane、P291 CORE後着収載と後続cutoff確認。P210 cutoff表不一致とClarify項目4は未解決。
+
+## 巡回460 — CMD1021 natural runの後続記録とHQ別cutoffの照合
+
+開始時 `git ls-remote --heads origin codex/businesses-1-15-return` は `c4d741927eb247e49f5dd3641e94b0bd235a274f` で、巡回459報告SHAと一致した。fetch後の `FETCH_HEAD` とHEADも同SHA。巡回459 commitのparentは `549edd40f3c2fb3a8a7447589e09f265d745318f`、subjectは `Record patrol 459 ACK status audit`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。巡回459時点の返却path blobは `9ac4b516ac6fe70e96925f76fec3d64eff1fcb20`。巡回459完了本文・parent・path/blobを照合した。
+
+巡回459で読了したACK 64件の状態集計を再確認し、CMD1021の10:30枠の実行結果に限って後続証拠を追加探索した。Drive検索語にrun ID `3865c48b-fd44-832b-b3a8-dafd0b543ee6` を指定した結果、閲覧可能な検索結果はCMD1021 ACK（ID `1Rde4qZqSrttShd6uzdtbLin-aRzo9m-C`）と `20261128_1043_MASTER_HANDOFF.md`（ID `1WvQUTE2ujrWABwUnxKlTfBnTdT3bZE4E`）。前者は取得時点（10:32頃）で同runが `in_progress`、latest_resultは9時枠と記載し、10:30枠の成功・完了を示さない。後者も当該実行を完了扱いにしない。検索結果に個別の完了recordは含まれていなかった。ただし完全なDrive全域/全実行履歴検索の証明ではなく、runの実際の後続状態は未確認のまま。
+
+別cutoffのHQ一次記録として `20261128_1645_HQ_MASTER_DELTA_v42_E承認入力結合と取引受入`（ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`）を直接取得。Drive modified時刻は2026-12-05 14:50:25Z（JST 23:50:25）。末尾の23時台記録は、今回HQの実応募/顧客返信/受注/納品/公開/本番配備が各0、新規確定報酬0、利益・本人時間UNKNOWN、主ゴール未達と区別している。同じ記録のシューマツワーカー応募受付8件は別イベントとして保存された受付原票であり、実送信者/送信時刻UNKNOWN、HQ今回の実送信0、契約・売上・報酬とはしていない。これはHQ文書の別cutoffであり、ACK一覧64件やCMD1021自然runの完了を補う証跡ではない。
+
+このcutoffの固定ゴール記載は実利益増加・本人介入工数低減・AI交換後も稼働する経営資産。上位15事業各月10万円、合計月150万円、AI/システム駆動率80%以上（目標90%）という値は目標で、今回実績ではない。同文書は売上・実利益の達成を認定していない。STOP/HOLD50の境界を変えず、本巡回でも対外送信・応募・投稿・納品、判定変更・PASS格上げは行っていない。
+
+したがってACK在庫の更新範囲は次の通り。folder直下64 ACKの本文は全件確認済み、状態内訳はClaude Code 24 RECEIVED/13 APPLIED/9 BLOCKED/1 NOT_APPLICABLE、ChatGPT 3 RECEIVED/2 APPLIED/11 NOT_APPLICABLE/1 read-only recovery・end-to-end hold。CMD1021 ChatGPTの限定適用記録と設定readbackは確認済みだが、10:30 runの完了、全7 job履歴、recipient-side receipt、顧客送信・納品の根拠は未確認。64件の状態欄は各ACKの申告であり、同一範囲に対する独立検証済みの運用実績数ではない。
+
+**やりのこしたことは？（巡回460）** CMD1021 run IDの後続完了/実行recordと7 jobの全履歴・recipient receipt、folder外/別Driveの全ACK検索、Clarify #4訂正/private refs、B04/B06・item08原票、P210訂正原典、Windows原票11群/CMD1020、B51通常lane、P291 CORE後着収載・後続cutoff確認が残る。P210 cutoff表不一致とClarify項目4は未解決。
