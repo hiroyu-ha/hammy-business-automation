@@ -13545,6 +13545,7 @@ P391/P390番号差はGit履歴とBuild P393本文の整理で解消確認。独�
 
 **やりのこしたことは？（巡回401）** P210 cutoff訂正原典、Clarify項目4の矛盾訂正根拠・訂正commit/private ref全件一覧、P266/P267権威記録、参照差の作成元証跡、各部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11群・CMD1020、既存7 jobの運用証跡・独立照合・7日安定記録、上表の部門ref本文・parent・path/blobの照合が残る。
 
+
 ### 読了中に進んだ後着cutoff
 
 開始cutoffの返却読了後、再測定で次の5レーンが進んでいたため、後着としてfetchし、本文・parent・path/blobを別に照合した。
@@ -13570,3 +13571,19 @@ P391/P390番号差はGit履歴とBuild P393本文の整理で解消確認。独�
 他レーンの後着本文を確認した後の再測定で構築refもP381からP382へ進んでいたため、追加fetchし、P382を別cutoffとして実読した。commit `dfe142cdcdc354fb58f86a25a942843f23be9c10`、parent `75136e097db6c03a2194e3eb3909192dc9620de0`、subject `Aggregate patrol 382 latest return verification`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`。変更path/blobは `acceptance/checklist-20.md` / `1297265efada186abb38fb89c50dcd5af3c4c5ba`、`codex/returns/build-out.md` / `a2ad03db2fe588eb22ae41f4914ef910c53ecaa9`、`codex/returns/build-out/FINAL-v2.md` / `756a2a3fff104152ad867e358e1ac44cca411b92`、`codex/returns/build-out/checklist-proposal.md` / `49f8dd88a3a07d6a451391bdce71cd5ed06a0e19`、`codex/returns/build-out/jobs-dossier.md` / `e3edd5b86291a30c04e18c02ceb3a280852582db`、`codex/sessions/registry.md` / `432b965969b5acc5142a275a492d1bfe52be00f5`、`operations/stability-ledger.md` / `10410d7a8375ec19a2ef25b847a4a9f768344a4a`。P382本文はP381と指定6レーンの照合結果を集約している。本文中に先端のみ観測と記された後続refsは、本記録で別cutoffとしてcommit本文・parent/path/blobを追加照合した。集約のref表自体は業務原票・独立receipt/QAの代替証明とはしていない。
 
 P382本文読了後の再測定ではBuild `dfe142cdcdc354fb58f86a25a942843f23be9c10`、B1 `2bf846439588b33184b181c1b48a0342942751c0`、B16 `6ab00080350ebf6a1b07205b3d13cd02fe071bd8`、B51代替 `0546cbf25db2363afb5849bb3bbee4a11434513d`、Commercial `5c7a5b41cdfa5a5851ec9a71e985f68a4bf092af`、CORE `5a9d7fe3a3c95f3885644f762d165cb56f7eab41`、HQ `d0e4d8744081a82b64a288f860a5faa6986cb02a`、main/HEAD `a1644a1d8de6782ea75cea07f8a26602598bc80d`。再測定で追加前進はなかった。
+
+## 巡回402 — 巡回401本文・Build P394とP391/P390番号差の再照合
+
+### 前回完了本文と開始時先端
+
+巡回401報告SHA `8037126408bcbff7e86c804ca8a2bb2b771bb260` は、作業開始時の `git ls-remote` による `codex/hq-return` 先端と一致した。Git実体はparent `7203601113d0f01b16275a0e336a24379a056055`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Record HQ patrol 401 verification`、変更path `codex/returns/hq.md`、commit時blob `d85ae45c6e3e5b2a6bb13dfec3b6e882be43aea7`。巡回401本文を実読し、同本文がBuild P393の履歴・明示的整理を根拠にP391/P390差をGit履歴上解消としつつ、独立した外部番号台帳は未取得と区別したことを確認した。
+
+### Build P394の実体と記載
+
+指定Build SHA `c48149e38837fa5b96733dd3a11b8511407f9937` を実読した。Git実体はparent `4152f43cc33b32e2bf162d1bd7337380baf2bd5e`（Build P393）、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Aggregate patrol 394 latest returns`、変更path `codex/returns/build-out.md`、commit時blob `b46ffb12b328a02421b1a60ed7c15a1f79ce9d07`。本文見出しは `巡回394 集約（2026-12-05）`。
+
+Build P394内のP391/P390節は、P390 commit `adabf689064fcf3e3380fff0a13aaaa20031b916`（parent P389 `c24af28e92c29bfe4e1fba0033ae268c444078da`、subject・本文見出しP390、build文書blob `9f840cb9b2e05b3c68998643f3d60c0c1cc4a849`）と、P391 commit `442217706387119a6c5dd19e2fb47e83723d9aae`（parent P390、subject・本文見出しP391、build文書blob `3734cf7e1e24f42cc4b5ca52095241309134a859`）を別commitとして扱う。P394は、P393がこのGit親子関係を理由に番号差を解消扱いした一方、HQ P400は正式解消未確認と記録した見解差を記載し、P391/P390番号差を未解決として保持している。今回照合できたのはGit上のcommit・parent・subject・文書blobおよびBuild P394の記載までで、外部の権威番号台帳・独立発行原典は取得していない。したがって本巡回でも、Git上で後続commitの実在は確認済み、番号差の権威的な正式解消は未確認として区別し、P394の未解決状態を維持する。番号を推測で統一しない。
+
+P210 cutoff表不一致とClarify項目4の文書矛盾は未解決のまま。訂正原典、Clarify #4訂正commit/private ref全件一覧、P266/P267等の権威時点記録、参照差の作成元証跡、各部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11群/CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立重複照合・7日安定記録は未取得または未確認。未取得は推測で補っていない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回402）** P391/P390番号差の権威資料による正式解消確認、P210 cutoff訂正原典、Clarify項目4の矛盾訂正根拠・訂正commit/private ref全件一覧、P266/P267権威記録、既知参照差の作成元証跡、各部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11群/CMD1020証跡、既存7 jobの履歴・receipt・監査・独立重複照合・7日安定記録の取得と照合が残る。
