@@ -12797,3 +12797,15 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。
 
 **やりのこしたことは？（巡回395）** 上記のP210/Clarify/B04/B06/item08/P214等/Windows証跡の取得、P386完全tuple、B51通常lane、P291 CORE収載、既存7 job、CORE item 16/19、Commercial tracker、P383〜P395後続cutoff収載確認が残る。
+
+## 巡回396 — 巡回395完了本文とGit実体の照合・残件更新
+
+開始時の `git ls-remote --heads origin` で `codex/businesses-1-15-return` は `c9dd71c4cfc6f87fd22583fc9b8a1202afcb1fc0`。巡回395報告SHAと一致し、fetch後HEADも同じだった。巡回395 commitのparentは `463da5eedf317831b4da1229517001398eb2afaf`、subjectは `Record patrol 395 verification`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。`codex/returns/businesses-1-15.md` の当該commit時blobは `274eaeb5f74029ac9b3cf9e12adf0024de48922f`。巡回395節を実読し、巡回394の報告SHA・parent/path/blob、証跡別の未取得項目、作業境界を確認した。
+
+開始時の他レーン先端観測値：Build `0e66d521a9b42e194feffb782bb8e95fd9f701bb`、HQ `aa0df7f50ef29bad84792ff7290913861a6005e5`、事業16–50 `8a422070f278c00ec03ea61fc76256e5d89a6124`、事業51–100 `6d7e5296b8d9013f3eb2eec9b2b459b4e66a5000`、Commercial `7bac39522ac2bd08251d9149e5f485d248867253`、CORE `6cc2ee9d96732922e63cb8a69d55e8d99996dbe3`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。他レーンは先端SHAのみ観測し、本文・path/blobの照合はしていない。P396の後続cutoff収載は未確認。
+
+未取得証跡を更新する。P210 cutoff不一致を解く独立時刻付き原典とClarify項目4の訂正commit/private全ref inventoryは未取得。Clarify項目5は全job履歴・receipt・宛先側照合、項目6は全ACK・保存先ごとの検索完了記録が未取得。B04/B06は現owner・claimおよび注文・提供・受領・QA/受入を結ぶ原票、item08はB01–B15全行の一次原典・正式locator・確認日・receipt・実名custodianが未取得。P214/P283/P305等の訂正原典、Windows原票11群のmanifest/receiptとCMD1020根拠（`BLOCKED`維持）も未取得。所在・所管役割・owner/custodianの根拠資料は得られておらず、推測で補っていない。P386完全tuple、B51通常lane、P291 CORE収載、既存7 jobのread-only証跡、CORE item 16/19、Commercial tracker、P383〜P396の後続cutoff収載も未確認。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。
+
+**やりのこしたことは？（巡回396）** P210訂正原典、Clarify項目4/5/6の証跡、B04/B06・item08の原票とowner/custodian根拠、P214/P283/P305等訂正原典、Windows原票11群・CMD1020、P386完全tuple、B51通常lane、P291 CORE収載、既存7 job、CORE item 16/19、Commercial tracker、P383〜P396後続cutoff収載確認が残る。
