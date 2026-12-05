@@ -13670,3 +13670,15 @@ STOP・HOLD50を維持し、判定変更・PASS格上げなし。P210 cutoff表�
 以上は各ブランチ先端にある文書の読み取り照合であり、未記載を不存在とは扱わない。巡回464で記録した既存自動化の停止について、巡回465ではtask設定を変更・再開していない。送信・応募・投稿・納品も行っていない。STOP・HOLD50維持、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4の矛盾は未解決。未取得原票、receipt/ACK、訂正原典、private ref inventory、Windows原票/CMD1020・1021、B51通常lane、P291後着収載は引き続き未取得または未確認。
 
 **やりのこしたことは？（巡回465）** 巡回464の後続HQ/Build/Commercial/事業/CORE cutoff収載は、Build・事業16–50でP463の記録まで確認したがP464は未確認。B04/B06原票、item08の行別原典、Clarify #4/#5/#6証跡、P210等の訂正原典、Windows原票/CMD1020・1021、B51通常lane、P291 CORE後着収載、各receipt/ACKとShufti側回答・到達は未取得・未確認。P210 cutoff表不一致とClarify項目4は未解決。自動化はpausedのまま、設定変更・再開なし。
+
+## 巡回466 — 巡回465照合・停止状態のread-only確認
+
+開始時に `git ls-remote origin refs/heads/codex/businesses-1-15-return` を実測し、先端 `5cbd3fa3df756904b85b3837900797beccf750c2` は巡回465の完了本文にある報告SHAと一致した。fetch後HEADも同一。巡回465 commitのparentは `3ccef8f5360702946cff527528dd41375fdb7daf`、`codex/returns/businesses-1-15.md` のblobは `900c4c4d15ec2a8ac9c5caf0a3c1155950abf116`。完了本文、parent、返却ファイルを照合した。作業identityは `LPアトリエハマ <lpatorieham@gmail.com>`。最初のコミット前に `git log` で直前commitのauthor/committerを確認した。
+
+既存自動化1件については設定変更・再開を行わず、read-only peekのみ実施。確認時の状態は `is_enabled=false`、schedule status `paused`。表示上のnext_run_timeは `2026-12-06T09:00:00+09:00` のまま残り、last run IDは `8c0ee815-6fd8-8329-aa5a-65288bbd746f`。これはpaused状態に付随して残る予定値で、実行済みまたは再開済みの証拠ではない。前回記録にあるタスクカード表示「Paused 次回実行 12/6 9:00 AM」とも整合する。本巡回では自動化の変更・新規作成・再有効化、対外送信・応募・投稿・納品を行っていない。
+
+巡回465で照合した後着laneの先端・cutoffの範囲では、P464の自部門完全SHAは未確認のまま。Build・事業16–50に記録されたP463参照は、それぞれの該当cutoffの記録として保持し、P464収載に読み替えない。P210 cutoff表不一致とClarify項目4の文書矛盾は訂正原典未取得で未解決。B04/B06の取引原票とowner/claim、item08 B01–B15の行別原典、Clarify #4/#5/#6の履歴・receipt・ACK・保存先証跡、P210/P208/P209/P212/P283/P305等の訂正原典、Windows原票11群/CMD1020・1021、B51通常lane、P291 CORE後着収載、Shufti側回答・到達は引き続き未取得または未確認。推測で補っていない。
+
+STOP・HOLD50維持。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回466）** B04/B06原票、item08行別原典、Clarify #4/#5/#6証跡、P210等の訂正原典、Windows原票/CMD1020・1021、B51通常lane、P291のCORE後着収載、後続cutoffでのP464収載、各receipt/ACK、Shufti側回答・到達が未取得または未確認。既存自動化はpausedで設定変更・再開なし。P210 cutoff表不一致とClarify項目4は未解決。
