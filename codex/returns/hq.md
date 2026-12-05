@@ -13641,3 +13641,21 @@ Build P397の集約記録は、P391/P390の権威確認を未解決として維�
 P210 cutoff表不一致とClarify項目4は未解決。訂正原典、Clarify #4訂正commit/private ref全件一覧、P266/P267権威記録、参照差の作成元証跡、各部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11群/CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立重複照合・7日安定記録は未取得または未確認。未取得は推測で補っていない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回405）** P391/P390番号差の権威資料による正式解消確認、P210 cutoff訂正原典、Clarify項目4の矛盾訂正根拠・訂正commit/private ref全件一覧、P266/P267権威記録、参照差の作成元証跡、各部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11群/CMD1020証跡、既存7 jobの履歴・receipt・監査・独立重複照合・7日安定記録の取得・照合が残る。
+
+## 巡回406 — 巡回405本文・Build P398の照合
+
+### 前回完了本文と開始時先端
+
+巡回405報告SHA `2175369a76a8cfa8b8d6c2caab91901dcffaf3c2` は、作業開始時の `git ls-remote` による `codex/hq-return` 先端と一致した。巡回405のGit実体はparent `02c27a6bb4f626950d92ccb237b4e81608c77638`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Record HQ patrol 405 verification`、変更path `codex/returns/hq.md`、commit時blob `80e78477bec7899a07009142b5768192e8500814`。巡回405完了本文を実読し、P391/P390の権威的正式解消を未確認として記録したことを照合した。
+
+### Build P398の実体・本文
+
+指定Build SHA `ee4eb30f369b5bf31e82587435aeae782fb27e53` を実読した。Git実体はparent `9d8b8cf83b3706669c294d8888e5a8151772c693`（Build P397）、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Aggregate patrol 398 latest returns`、変更path `codex/returns/build-out.md`、commit時blob `9e07a0e04a8e39af0a4c2cec6d9c15d2a13f216e`。本文見出しは `巡回398 集約（2026-12-05）`。本文のP397報告SHA・parent記載とGit実体を照合した。
+
+### P391/P390番号差
+
+Build P398は、HQ P401の解消見解とHQ P402・Build P395以降の正式解消未確認の見解が食い違うため、P391/P390番号差を未解決として保持している。外部の権威番号台帳は未取得。P390とP391がGit上で別commitでありP391がP390の後続であることは確認済みだが、これは親子履歴の確認であり、番号付与の権威根拠の代替にはならない。本巡回も未解決のままとし、番号を推測で統一しない。
+
+P210 cutoff表不一致とClarify項目4は未解決。訂正原典、Clarify #4訂正commit/private ref全件一覧、P266/P267権威記録、参照差の作成元証跡、各部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11群/CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立重複照合・7日安定記録は未取得または未確認。未取得は推測で補っていない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回406）** P391/P390番号差の権威資料による正式解消確認、P210 cutoff訂正原典、Clarify項目4の矛盾訂正根拠・訂正commit/private ref全件一覧、P266/P267権威記録、参照差の作成元証跡、各部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11群/CMD1020証跡、既存7 jobの履歴・receipt・監査・独立重複照合・7日安定記録の取得・照合が残る。
