@@ -674,3 +674,4 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回467：6レーン本文・parent・path/blobと466でSHA-onlyだった6件を照合。項目状態、判定変更、PASS格上げなし。強化14非該当。開始SHA出所差、P210、Clarify #4は未解決。後着3 refはSHA-only・本文未検証。詳細：`codex/returns/build-out/patrol-467.md`。
 巡回468：6レーン本文・parent・path/blobと467後着6件を照合。項目状態、判定変更、PASS格上げなし。強化14非該当。開始SHA出所差、P210、Clarify #4は未解決。読了後進行なし。詳細：`codex/returns/build-out/patrol-468.md`。
 巡回469：6レーン本文・parent・path/blobを照合。項目状態、判定変更、PASS格上げなし。強化14非該当。SHA出所差、P210、Clarify #4未解決。読了後B51代替refはSHA-only・本文未検証。詳細：`codex/returns/build-out/patrol-469.md`。
+巡回470：6レーンcutoffの本文・parent・path/blobを照合。項目状態、判定、PASS格上げに変更なし。強化14非該当。隣接するBuild先端の出所は一致、過去SHA差・P210・Clarify #4は未解決。締切後6 refは本文未検証。詳細：`codex/returns/build-out/patrol-470.md`。
