@@ -2505,3 +2505,7 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 ### 巡回396 read-only確認
 
 6部門本文に既存7 jobの全履歴・配信receipt・設定監査・宛先側独立照合を満たす新証跡なし。設定変更・安定日数加算なし。CORE P424はWindows原票11項目すべてNot retrieved、CMD1020 BLOCKED。P391/P390未解決、商業P386未検証。読了後のB1/B16/B51代替/商業/COREはSHAのみ・本文未読。
+
+### 巡回397 read-only確認
+
+6部門本文に既存7 jobの履歴・配信receipt・設定監査・宛先側独立照合を満たす新証跡なし。設定変更・安定日数加算なし。CORE P426はWindows原票11項目すべてNot retrieved、CMD1020 BLOCKED。P391/P390未解決、商業P386未検証。読了後HQ/B1/B16/B51代替はSHAのみ・未検証。
