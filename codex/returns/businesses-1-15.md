@@ -12977,3 +12977,17 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50を維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210およびClarify項目4は未解決のまま。
 
 **やりのこしたことは？（巡回409）** 上記のP210/Clarify #4/5/6、B04/B06、item08、P214/P283/P305訂正原典、Windows 11群/CMD1020、P386、B51通常lane、P291 CORE、P383–P409後続cutoff、既存7 job、CORE 16/19、Commercial trackerの原票取得・照合が残る。実名owner/custodianと正規保存locatorも未取得。
+
+## 巡回410 — 巡回409の先端照合・未取得トラッキング
+
+開始時 `git ls-remote --heads origin` の自部門先端 `codex/businesses-1-15-return` は `964882a28bddd1b3b66284e72eee708a821d4a28` で、巡回409の報告SHAと一致した。指定refをfetchした後のHEADも一致。巡回409 commitのparentは `38ce36caa5d0f456d612e45e7972611f22f4950e`、対象 `codex/returns/businesses-1-15.md` のblobは `d782b937f2e892a9bdf9695c26b4d75bd552a1d8`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。巡回409本文を実読し、記載された先端・parent・blobおよび未取得欄をGit実体と照合した。
+
+今回の再点検は現在のcheckout内ファイルと記録に限定した。`rg --files` で確認できた該当資料は `codex/returns/businesses-1-15.md` と `operations/windows-operator-pack.md` 等の手順・一覧で、B04/B06の注文・受領・QA原票、item08各行の実記録、Clarifyの訂正commit/private-ref inventory、job配信receipt/宛先ACK、Windows実行記録・CMD1020の原データはcheckout内に見つからない。手順書と過去の返却記述は原票の代用にならないため、取得済みへ変更していない。
+
+取得先・担当の具体化状況：Drive上の候補locatorは `manifest/drive-sources.md` 記載の事業1–15 folder ID `1eeNU2cijLwcTHSSQ8U7BF3WQjJQL3Va6` と共通指示folder ID `1Lcn27jGgE0fqpHX6Cy1Q_177Q1CXgwtO`。同manifest上、両folderはメタデータのみ取得済みでcontentsは未列挙。private GitHubの固定handover locatorは `manifest/sources.md` 記載の `hiroyu-ha/hama-skills-md` commit `4f72bab9b7389f6a0d242f4a01ab73cb4ef187c3`。これらは候補の正規保管先として記録されたものだが、該当原票の存在・現在版・個別path、アクセス権、実名custodianを今回確認したわけではない。所管役割も原記録に基づき特定できていない。項目5/6はjob運用・配信先/保存先管理の原記録が必要、Windows 11群は `operations/windows-operator-pack.md` の役割別提出物が必要、B04/B06は事業owner・調達・受領・QA記録、item08はB01–B15各行の事業記録が必要という依存関係までに留める。
+
+したがって未解決状態は巡回409から変化なし：P210 cutoff表不一致、Clarify項目4の本文矛盾と訂正/ref inventory、項目5/6の全件証跡、B04/B06の現owner/claim・発注から受入までの一連の原票、item08 B01–B15の一次原典/正式locator/確認日/receipt/custodian、P214/P283/P305等の訂正原典、Windows原票11群とCMD1020（`BLOCKED`）、P386完全tuple、B51通常lane、P291のCORE後着収載、P383–P410の後続cutoff収載、既存7 jobのread-only履歴、CORE item 16/19、Commercial trackerの正規参照と最終照合日。今回、他レーンの本文や後続cutoffを取得・実読していないため、その収載状態も未確認のまま。
+
+STOP・HOLD50を維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得情報は補完していない。
+
+**やりのこしたことは？（巡回410）** 前記の未解決項目すべて。特に、候補保管先の中身の読み取り専用確認、原票の実名custodian/所管役割、各原票のversion・locator・timestamp・receipt/hash、関連レーン本文での完全tuple収載確認が残る。
