@@ -4156,3 +4156,7 @@ Build前回SHAと開始時先端は一致。6レーン最新本文・parent/path
 ### 巡回391 集約記録（2026-12-05）
 
 前回Build報告SHAは開始時先端と一致。6部門の開始cutoff完了本文・parent/path/blobを実読照合し、前巡回SHAのみだったB16/B51代替も本文確認。強化14非該当。商業P386未検証、読了後進行なし。詳細：`codex/returns/build-out.md` 巡回391。
+
+### 巡回392 集約記録（2026-12-05）
+
+前回Build報告SHAは開始時先端と一致。6部門の開始cutoff完了本文・parent/path/blobを照合。Build番号差（指示P391／本文・commit P390）を保持。強化14非該当。商業P386未検証、読了後進行なし。詳細：`codex/returns/build-out.md` 巡回392。
