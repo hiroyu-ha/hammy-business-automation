@@ -12955,3 +12955,25 @@ P210 cutoff表不一致とClarify項目4の文書矛盾は未解決。P210訂正
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回408）** P210訂正原典、Clarify項目4/5/6、B04/B06・item08原票とowner/custodian根拠、P214/P283/P305等訂正原典、Windows原票11群・CMD1020、P386完全tuple、B51通常lane、P291 CORE収載、既存7 job、CORE item 16/19、Commercial tracker、P383〜P408後続cutoff収載の確認が残る。
+
+## 巡回409 — 巡回408完了本文・先端照合と未取得項目の自己点検
+
+開始時 `git ls-remote --heads origin` の `codex/businesses-1-15-return` は `38ce36caa5d0f456d612e45e7972611f22f4950e` で、巡回408の提示SHAと一致した。fetch後のHEADも同じ。巡回408 commitのparentは `9eb6f288cbc48c08692d37f395beb40af2d22f7a`、subject `Record patrol 408 verification`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、対象返却ファイルのblob `99a214ee54974d3c04129bc501b86f453401b76a`。巡回408節とその未完了欄を実読した。
+
+開始時に観測した他レーン先端はBuild `adabf689064fcf3e3380fff0a13aaaa20031b916`、HQ `99557defbb648b74bba04a03fc6ec3cb75b2ca35`、事業16–50 `26730bafe4ec2a64a92781e85fd4e0fa95903d1e`、事業51–100 `3fc32f6f95721d47a173bc38b7a26041736d8be4`、Commercial `4b4d0a9c1a0352211acf14f54a54bb03d08c33c7`、CORE `40245d8f6bd09f46402a399f69fcba8927e31abf`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、feat `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、main `a1644a1d8de6782ea75cea07f8a26602598bc80d`。これは開始時のref先端観測に限る。他レーンの本文・親・path/blobは今回取得・実読しておらず、巡回409やP383–P408の後続cutoff収載を確認した根拠にはしない。
+
+今回の作業ツリーで参照できるのは公開返却・manifest等であり、原票本文は収載されていない。`manifest/sources.md` はhandover元をprivate GitHubの固定commit `4f72bab9b7389f6a0d242f4a01ab73cb4ef187c3` と記し、`manifest/drive-sources.md` はDriveの事業1–15保管フォルダ（ID `1eeNU2cijLwcTHSSQ8U7BF3WQjJQL3Va6`）と共通指示フォルダ（ID `1Lcn27jGgE0fqpHX6Cy1Q_177Q1CXgwtO`）をメタデータ取得済み・内容未列挙としている。したがって、そこに個別原票が存在するか、現時点の版・locator・実名custodianが何かは未確認。`codex/requests/20261201-clarify-unknowns.md` と `operations/windows-operator-pack.md` は必要記録の種類を示す要求・一覧であり、原票や取得証拠そのものではない。
+
+未取得・未解消は次のとおり。閉じるには担当者の読み取り専用の正規経路で原記録を提示し、locator/版または実行・受領日時/対象識別子/receipt/照合可能なhashを記録する必要がある。役割名も資料で確定できないものは不明のままとする。
+
+- **P210とClarify項目4**：cutoff表の不一致は未解消。訂正原典、訂正commit、private ref全件inventoryのいずれもこの作業ツリーでは取得できていない。必要なのは表の各cutoff時刻を裏付ける時刻付き原記録と、private refを全件列挙できる読み取り専用Git inventory。ref管理者/訂正記録の作成者は資料上特定できず、実名custodianも未取得。
+- **Clarify項目5・6**：既存7 jobの全履歴・receipt・宛先側照合、および全ACK・全保存先の検索完了証跡は未取得。必要資料は各jobの実行履歴、配信receipt、宛先側の受領記録、ACK原本、保存先ごとの検索条件・範囲・実施時刻・結果。job運用者、宛先管理者、保存先管理者の実名は未確認。新規作成・再有効化・設定変更は行わない。
+- **B04/B06**：現owner/claimと注文から提供・受領・QA/受入までをつなぐ原票は未取得。必要資料は現ownerを記した台帳、claim記録、注文書/発注記録、提供記録、受領receipt、QA・受入記録。調達・受領・QAの役割を担う実名担当者と正規保存先は資料で特定できていない。
+- **item08 B01–B15**：行別の最新一次原典・正式locator・確認日・receipt・実名custodianは未取得。各行について現行原記録と版/更新日時、アクセス可能な正規locator、確認日時、受領証跡、所管者を対応づける必要がある。Driveの事業1–15フォルダ内容が未列挙のため、現物所在も確定していない。
+- **訂正原典・P386・B51/P291**：P214/P283/P305等の訂正原典、P386完全tuple、B51通常laneの現行refと業務原票、P291のCORE後着収載はいずれも未確認。対応する各元レーンの完了本文と対象path/blob、必要なら訂正元の時刻付き記録を読み合わせる必要がある。代替B51 refの先端だけでは通常laneや収載の証明にしない。
+- **Windows/CMD1020**：`operations/windows-operator-pack.md` の11群（展開・実行版hash、自然周期run原本、Windows event logs、verify issues/診断入力、queue失敗の原データ・traceback・配備source/hash/schema、receiver verifierとissuer log、CMD1020 rev3 hash、CMD2342原本とhash再計算、S01/queue/receiverのowner・claim、FLEET集計対応、取得日時/run識別子/hash付き返却形式）は未取得。BLOCKEDを維持し、Windows機上の記録やhashを推測・模擬しない。必要なのはWindows運用者またはissuer/receiver管理者から通常の読み取り専用経路で返される原票で、実名担当者は未確認。
+- **P383–P409の後続cutoff、7 job、CORE 16/19、Commercial tracker**：P408後の各レーン本文による収載照合、CORE item 16/19の根拠、Commercial trackerの正規名称・場所・最終照合日は未確認。開始時ref一覧は本文確認の代替ではない。各所管レーンの完了本文・対象blob、およびtracker管理者が示す参照情報が必要。管理者の実名は未取得。
+
+STOP・HOLD50を維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210およびClarify項目4は未解決のまま。
+
+**やりのこしたことは？（巡回409）** 上記のP210/Clarify #4/5/6、B04/B06、item08、P214/P283/P305訂正原典、Windows 11群/CMD1020、P386、B51通常lane、P291 CORE、P383–P409後続cutoff、既存7 job、CORE 16/19、Commercial trackerの原票取得・照合が残る。実名owner/custodianと正規保存locatorも未取得。
