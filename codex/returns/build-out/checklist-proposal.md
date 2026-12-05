@@ -1997,3 +1997,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回436照合：Build開始先端 `dc106ba093633d4da4f2beee25f545d8b0dd4c90` は巡回435報告SHAと一致。巡回435で未検証だった6 cutoff本文・parent・path/blobを確認。B16 P448 tupleのBuild P431/P434収載とGit object一致を確認したが、独立業務証跡やHQ P427レビューとは区別。強化14非該当。読了後の6 refはSHAのみ・本文未検証。P210・Clarify #4・P391/P390未解決、商業P386未検証。
 
 巡回437照合：Build開始先端 `83ca7c3c17fed69dfee51b00038ee24ae058de12` は巡回436報告SHAと一致。436のSHA-onlyだった6 refを本文・parent・path/blob照合。強化14非該当。P448のBuild P431/P434 tuple収載は確認済みだが、独立HQレビュー・業務原票等の証明ではない。読了後B51代替・商業refはSHAのみ・本文未検証。P210・Clarify #4・P391/P390未解決、商業P386未検証。
+
+巡回438照合：Build開始先端 `9f0466cd7aae7e12e2c21233524fb470df9babd1` は巡回437報告SHAと一致。前回SHA-onlyだったHQ・B51代替・商業・COREを含む6 refの本文・parent・path/blobを照合。強化14非該当。P448 tuple収載はBuild P431/P434/P436で確認済みだが、独立HQレビューや業務原票等の確認ではない。読了後の6部門refはSHAのみ・本文未検証。P210・Clarify #4・P391/P390未解決、商業P386未検証。
