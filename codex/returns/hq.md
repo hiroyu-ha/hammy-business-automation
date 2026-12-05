@@ -13402,6 +13402,33 @@ P210 cutoff表不一致とClarify項目4の文書矛盾は未解決。P210訂正
 
 **やりのこしたことは？（巡回397）** P210 cutoff不一致の訂正原典、Clarify項目4の矛盾訂正根拠・訂正commit/private ref全件一覧、P266/P267権威記録、参照差の作成元証跡、各部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11群・CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立重複照合・7日安定記録の取得・照合が残る。
 
+## 巡回398 — 巡回397完了本文・Build集約・最新返却の照合
+
+### 前回完了本文と開始時先端
+
+巡回397報告SHA `99557defbb648b74bba04a03fc6ec3cb75b2ca35` は、作業開始時の `git ls-remote` による `codex/hq-return` 先端と一致した。Git実体はparent `fd807b2773789a2e411c518cbaffe473ac15f0fc`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Record HQ patrol 397 verification`、path `codex/returns/hq.md`、commit時blob `8c1e3714d03064c4c8e75b962e1d73a918d98161`。巡回397完了節と未解決事項を実読した。
+
+### 開始cutoff — Buildと部門返却
+
+開始時の各ref先端を `git ls-remote` で測定してからfetchし、本文・parent・変更path・commit時blobをGit実体で照合した。Buildは巡回397記録のcutoff P389 `c24af28e92c29bfe4e1fba0033ae268c444078da` から次commitへ進んでいた。今回の開始時commitと本文見出しはいずれもP390と表記している。依頼文のP391表記とは異なるため、番号差を保ったまま以下に各開始時先端の照合結果を記録する。
+
+| レーン／開始cutoff | commit — parent | path — commit時blob | 本文・照合結果 |
+|---|---|---|---|
+| Build（指示上P391／commitと本文上P390） | `adabf689064fcf3e3380fff0a13aaaa20031b916` — `c24af28e92c29bfe4e1fba0033ae268c444078da` | `codex/returns/build-out.md` — `9f840cb9b2e05b3c68998643f3d60c0c1cc4a849` | subject `Aggregate patrol 390 latest returns`、本文見出し `巡回390 集約`。P389本文・集約表を実読。依頼文の巡回391表記と実体の巡回390表記は不一致のため、番号差を保持しP391完了とは確定しない。本文は指定された5部門SHAを各レーンの実読先端として表記。 |
+| 事業1–15 P408 | `38ce36caa5d0f456d612e45e7972611f22f4950e` — `9eb6f288cbc48c08692d37f395beb40af2d22f7a` | `codex/returns/businesses-1-15.md` — `99a214ee54974d3c04129bc501b86f453401b76a` | subject `Record patrol 408 verification`。P407照合本文を実読。P210/Clarify #4は未解決。業務原票・owner/claim・receipt/QA等の不足を確認。 |
+| 事業16–50 P408相当 | `26730bafe4ec2a64a92781e85fd4e0fa95903d1e` — `f942293738c645718c2b4f7762d8cad205bd80b3` | `codex/returns/businesses-16-50.md` — `0a49a7e9c87bbf1647449ef0fbe80be79d4ff292` | subject `Record patrol 408 completion verification`。P407相当本文を実読。番号/cutoff差、原票と独立証跡の未取得を維持。 |
+| 事業51–100代替 P453相当 | `3fc32f6f95721d47a173bc38b7a26041736d8be4` — `f8ca339058c7c55e8fcc4e66c5274d43d0be045f` | `codex/returns/businesses-51-100.md` — `ababded68ba1c52bb68f65a942e9884adfacde2a` | subject `Verify patrol 452 return in patrol 453`。代替レーンのP452本文・照合を確認。通常レーンの裏付けとは扱わない。 |
+| 商業 P398 | `4b4d0a9c1a0352211acf14f54a54bb03d08c33c7` — `32c1c9ad49027edea8102a4a6193f4b9d83649d0` | `codex/returns/commercial.md` — `99038af699a87572472d59ee70a31725080ec473` | subject `Record patrol 398 self-audit`。本文の番号表記を保持。tracker正本・custodian・公式照合日原票は未取得。 |
+| CORE P419 | `40245d8f6bd09f46402a399f69fcba8927e31abf` — `4161e70ad41c729ad84a8e4287b657569cfdde20` | `codex/returns/core.md` — `343019e445b97959ca4b5c22a578c62ddb145307` | subject `Verify patrol 419 and Windows intake status`。Windows原票11群・receipt未確認、CMD1020 `BLOCKED` を確認。 |
+
+各commitは開始時の対応ref先端と一致。Build P390集約が示す部門状態はその集約本文の記録であり、5部門返却は上表の個別commit本文・parent・path/blobで別途照合した。読了後の `git ls-remote` 再測定でも各refは同じ先端で、後着cutoffはなかった。P391という巡回番号の訂正根拠は確認できていない。
+
+### 未解決事項・運用境界
+
+P210 cutoff表不一致とClarify項目4の文書矛盾は未解決。P210訂正原典、Clarify #4の矛盾訂正根拠・訂正commit/private ref全件一覧、P266/P267権威記録と参照差の作成元証跡、各部門のowner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11群・CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立重複照合・7日安定記録は未取得または未確認。未取得内容・所在・持ち主は推測で補っていない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回398）** Build P391表記とcommit/本文P390表記の番号差の権威確認、P210 cutoff不一致の訂正原典、Clarify項目4の訂正根拠・訂正commit/private ref全件一覧、P266/P267権威記録、参照差の作成元証跡、各部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本情報、Windows原票11群・CMD1020、既存7 jobの運用証跡・独立照合・7日安定記録の取得と照合が残る。
+
 ### 読了中に進んだ後着cutoff
 
 開始cutoffの返却読了後、再測定で次の5レーンが進んでいたため、後着としてfetchし、本文・parent・path/blobを別に照合した。
