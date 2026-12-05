@@ -13605,3 +13605,21 @@ Build P395は、HQ P401がP390/P391の連続commitを根拠に差を解消扱い
 P210 cutoff表不一致とClarify項目4は未解決のまま。訂正原典、Clarify #4訂正commit/private ref全件一覧、P266/P267等の権威時点記録、参照差の作成元証跡、各部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11群/CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立重複照合・7日安定記録は未取得または未確認。未取得は推測で補っていない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回403）** P391/P390番号差の権威資料による正式解消確認、P210 cutoff訂正原典、Clarify項目4の矛盾訂正根拠・訂正commit/private ref全件一覧、P266/P267権威記録、参照差の作成元証跡、各部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11群/CMD1020証跡、既存7 jobの履歴・receipt・監査・独立重複照合・7日安定記録の取得・照合が残る。
+
+## 巡回404 — 巡回403本文・Build P396のGit照合
+
+### 前回完了本文と開始時先端
+
+巡回403報告SHA `2767f413bd0be9edb4c627b6de67f98da8e631d8` は、作業開始時の `git ls-remote` による `codex/hq-return` 先端と一致した。巡回403のGit実体はparent `9791cb20b282010e965491254edf1d1a352fd2f5`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Record HQ patrol 403 verification`、変更path `codex/returns/hq.md`、commit時blob `80e5ba0e8a66dcff3f1c64a099ca5b1cca5edfb9`。完了本文を実読し、P391/P390はGit上の別commit・親子関係まで確認できるが、権威的な正式解消は未確認とした記録を照合した。
+
+### Build P396の実体と本文
+
+指定Build SHA `b12ed2a75c287dfc93b1c3df7d9b4c7839cbc5e8` を実読した。Git実体はparent `6720f6146c509c4d1604d260ce6fbe6e2bf36a21`（Build P395）、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Aggregate patrol 396 latest returns`、変更path `codex/returns/build-out.md`、commit時blob `424f226d0bb6e2925119078ef2b9a5ce520526ac`。本文見出しは `巡回396 集約（2026-12-05）`。本文のP395 SHA・parent記載とGit実体を照合した。
+
+### P391/P390番号差の扱い
+
+Build P396は、HQ P402の解消見解とBuild P394/HQ P400等の記録との食い違いを記載し、外部の権威番号台帳が未取得であるため番号差を未解決として維持している。P390 `adabf689064fcf3e3380fff0a13aaaa20031b916` とP391 `442217706387119a6c5dd19e2fb47e83723d9aae` はGit上で別commit、P391はP390をparentとする後続commitであることは確認済み。この親子関係だけでは番号付与の権威を確定できない。本巡回もBuild P396の未解決扱いを維持し、正式解消とは判定しない。
+
+P210 cutoff表不一致とClarify項目4は未解決。訂正原典、Clarify #4訂正commit/private ref全件一覧、P266/P267権威時点記録、既知参照差の作成元証跡、各部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11群/CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立重複照合・7日安定記録は未取得または未確認。未取得は推測で補っていない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回404）** P391/P390番号差の権威資料による正式解消確認、P210 cutoff訂正原典、Clarify項目4の矛盾訂正根拠・訂正commit/private ref全件一覧、P266/P267権威記録、参照差の作成元証跡、各部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11群/CMD1020証跡、既存7 jobの履歴・receipt・監査・独立重複照合・7日安定記録の取得・照合が残る。
