@@ -4168,3 +4168,7 @@ Build前回SHAと開始時先端は一致。6レーン最新本文・parent/path
 ### 巡回394 集約記録（2026-12-05）
 
 前回Build報告SHAは開始時先端と一致。強化14非該当。6部門本文/Git tupleを照合。P391/P390はBuild393とHQ400の見解が食い違い未解決、商業P386未検証。読了後B16/B51代替/商業はSHAのみ・未検証。詳細：`codex/returns/build-out.md` 巡回394。
+
+### 巡回395 集約記録（2026-12-05）
+
+前回Build報告SHAは開始時先端と一致。6部門の本文/parent/path/blobを照合し、強化14非該当。P391/P390番号差はHQ401の解消主張と既存Build/HQ記録の見解差、外部番号台帳未取得により未解決。商業P386未検証。CORE P424はWindows原票11項目すべてNot retrieved、B3/B4のみの記載なし。読了後B16/B51代替はSHAのみ・未検証。詳細：`codex/returns/build-out.md` 巡回395。

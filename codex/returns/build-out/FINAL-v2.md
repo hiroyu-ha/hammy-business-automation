@@ -6179,3 +6179,5 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回393：巡回392本文の強化14非該当を確認。報告SHA `78d6ded3da41d35a13dd01193696cfe40de721de` は開始時Build先端と一致。6部門の指定cutoff・本文/parent/path/blobを照合。Build P391/P390差はP391がP390をparentとする別commitとして確認。商業P386未検証、読了後B16先端はSHAのみ。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50・判定/PASS据置き。詳細：`codex/returns/build-out.md` 巡回393。
 
 巡回394：巡回393報告SHA `4152f43cc33b32e2bf162d1bd7337380baf2bd5e` は開始時Build先端と一致。強化14非該当を確認後、6部門の開始cutoff本文/parent/path/blobを照合。P391/P390はBuild393とHQ400の見解差により未解決。商業P386未検証。読了後B16/B51代替/商業refはSHAのみ。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持、判定/PASS変更なし。詳細：`codex/returns/build-out.md` 巡回394。
+
+巡回395：巡回394報告SHA `c48149e38837fa5b96733dd3a11b8511407f9937` は開始時Build先端と一致。6部門本文・parent/path/blobを照合し強化14非該当。HQ P401は番号差解消を主張するがBuild393/HQ400の見解差と外部番号台帳未取得によりP391/P390未解決。商業P386未検証。CORE P424はWindows原票11項目すべてNot retrieved、B3/B4のみの記載なし。読了後B16/B51代替はSHAのみ・未検証。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。詳細：`codex/returns/build-out.md` 巡回395。

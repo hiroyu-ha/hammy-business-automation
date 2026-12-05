@@ -1909,3 +1909,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回393：6部門本文とGit tupleを照合。P210/Clarify #4未解決、業務原票・owner/claim・receipt/QA不足は継続、商業P386未検証。読了後B16先端は本文未読。チェック判定/PASS変更なし。強化14非該当、STOP/HOLD50維持。
 
 巡回394：6部門の返却本文・tupleを照合。B1で限定Drive資料を確認したが、B04/B06取引原票・現owner/claim・receipt/QAは未取得。P210/Clarify #4未解決、P391/P390見解差未解決、商業P386未検証。チェック判定/PASS変更なし。CMD1020 BLOCKED、STOP/HOLD50維持。
+
+巡回395：6部門本文/Git tupleを照合。P210/Clarify #4、P391/P390権威確認、owner/claim・業務原票・receipt/QA不足は未解消。商業P386未検証。CORE P424のWindows原票11項目は全てNot retrieved、CMD1020 BLOCKED。チェック判定/PASS変更なし、STOP/HOLD50維持。B16/B51代替読了後SHAは本文未読・未検証。
