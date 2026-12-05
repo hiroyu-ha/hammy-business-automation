@@ -13865,3 +13865,30 @@ HQ P427独立検証とP454本文の独立実読範囲は未確認のまま。P21
 P210 cutoff表不一致とClarify項目4の文書矛盾は未解決。P374/P373、P385/P386等の番号・参照差も訂正原典がなく未解決。35事業と特別5件の現行原票・named owner/claim・receipt/QA、Clarify項目4の訂正commit/private ref inventory、B04/B06・checklist・NEXT_ACTIONSの根拠原票、既存7 jobの履歴・receipt・監査・宛先側照合・7日安定記録、Windows原票11群・CMD1020証跡、Commercial tracker正本/custodian/公式照合日、B51通常laneの独立証跡は未取得または未確認。STOP・HOLD50を維持し、対外送信・応募・投稿・納品、判定変更・PASS格上げはしていない。未取得事項は推測で埋めていない。
 
 **やりのこしたことは？（巡回462相当）** HQ P427独立検証、P454本文の独立実読範囲、P210・Clarify項目4・各番号/参照差の訂正原典、35事業と特別5件の原票・owner/claim・receipt/QA、private ref inventory、B04/B06・checklist・NEXT_ACTIONS根拠原票、既存7 jobの証跡と7日安定記録、Windows原票11群/CMD1020、Commercial tracker正本/custodian/照合日、B51通常laneの独立証跡。業務証跡とHQ検証は未取得・未確認のまま。
+
+## 巡回463相当 — 巡回462本文と最新cutoffの再照合
+
+### 前回完了本文・開始時先端
+
+開始時の `git ls-remote` は `codex/businesses-16-50-return` = `bfe0dc8062a783d20f9798feedf7f1620bfdcf04`。巡回462相当の報告SHAと一致した。fetch後、P462 commitのparentは `27db2078afedbd7558d7345f7c8af0a1c64d7924`、subjectは `Record patrol 462 verification`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`、pathは `codex/returns/businesses-16-50.md`、blobは `790fd977c654cbe71c3186ca1de367bad59f8e7c` であることをGit実体で確認し、P462完了本文を実読した。本文中のHQ P427独立検証・P454本文の独立実読範囲は未確認のまま引き継がれている。
+
+### 今回読了cutoff
+
+fetch後に測った先端の本文・親・path/blobを確認した。P462の作業開始以前の記録と、P461 tupleを後から収載したBuild記録を分ける。
+
+| lane / cutoff | commit / parent / Git時刻 | path / commit時blob | 本文確認 |
+|---|---|---|---|
+| Build P444 | `f07ca727a170e0ea8d7d9aa5ab9097182975615e` / `819345165d8bff9dc84bed6e2a48088ee14c24e0` / 2026-12-06 00:25:37 JST | `codex/returns/build-out.md` / `3e9d1811b5359d14bf84faf13a85b5d5af29e72c` | B16 P461 `27db2078afedbd7558d7345f7c8af0a1c64d7924` のparent `baecd00baa8568799def670377dd547e346f3cc9`・path `codex/returns/businesses-16-50.md`・blob `01163ae1b67cc771c83dd4c317810a91e4c811f0` の完全tupleを確認。公開集約への参照であり、独立業務検証ではない。 |
+| HQ P451 | `ad4eb1a780033e290a7540888e1038d147f57148` / `1b74995773ae42b2c004b7175400242933c82e3f` / 2026-12-06 00:25:47 JST | `codex/returns/hq.md` / `6339065463ce9e0df895c90fc8869180af13a94f` | P210・Clarify #4の未解決扱いを確認。P461の完全tuple、HQ P427独立検証、P454独立実読の根拠は確認できない。 |
+| B1–15 P461 | `3af532f2f0230f6b868976a142f80c5df448948d` / `d835d7a4f16c8692163490d218197fb1add31218` / 2026-12-06 00:27:52 JST | `codex/returns/businesses-1-15.md` / `eea0664e8575051c1d74860382bc8d1c1990a522` | 後着本文を実読。既存自動化runが問い合わせ1件を送信したとの記録がある一方、応募・納品・新規確定報酬は各0との申告。これは同レーン本文上の既存run記録で、本巡回からの送信・起動・設定変更ではない。P461 B16完全tupleの記載なし。 |
+| B51代替P507相当 | `122b82fa613aa4106c685850263983129d20d9f1` / `fe75d20a7191cba8eefb537bb905a704049220f9` / 2026-12-06 00:25:37 JST | `codex/returns/businesses-51-100.md` / `d8d1485653a4e47f85e5ce649db9c7ccdaa1c4a0` | P506とBuild P443の照合記録を確認。B16 P461完全tupleなし。代替laneであり通常laneの証拠ではない。 |
+| Commercial P452 | `d62a41e7beb2277c9cd5a74a03a604810d48dc93` / `3fe3056e74294a767f96ee20fc5d2c2ff337f230` / 2026-12-06 00:27:02 JST | `codex/returns/commercial.md` / `969a4120da09d9552a83017e380c797f660f7c2c` | P451本文・Git実体と未解決事項の再照合。tracker正本・custodian・公式照合日・業務原票は未取得。B16 P461完全tupleなし。 |
+| CORE P474相当 | `17409fe01b36e2f9ef4616f361c5cbee16f1e27d` / `8b793b1daabe0c27aeb4062efc1e95693faf8ca4` / 2026-12-06 00:26:06 JST | `codex/returns/core.md` / `45f8b55115fc5550711d08ffc74f0382ca6bfd65` | Windows原票群1–11はNot retrieved、CMD1020はBLOCKED。B16 P461完全tupleなし。 |
+
+P461のBuild P444収載は確認できた。他5文書の今回読了部分にはP461の完全tupleを確認できなかった。上表のcommit時刻はP462完了報告より前であり、これらをP462の後続検証とは扱わない。B1 P461の既存自動化送信記録についても、本巡回では送信・起動・変更を行っていない。
+
+### 未解決・未取得
+
+HQ P427独立検証とP454本文の独立実読範囲は引き続き未確認。P210 cutoff表不一致とClarify項目4は未解決のまま。P374/P373、P385/P386等の番号差・参照差も訂正原典なしで未解決。特別5件を含む35事業の現行原票・named owner/claim・receipt/QA、Clarify項目4訂正commit/private ref inventory、B04/B06・checklist・NEXT_ACTIONS根拠原票、既存7 jobの履歴・receipt・監査・宛先側照合・7日安定記録、Windows原票11群・CMD1020証跡、Commercial tracker正本/custodian/照合日、B51通常laneの独立証跡は取得・照合できていない。Buildのtuple収載を業務証跡やHQ検証とみなさず、未取得を推測で補わない。STOP・HOLD50維持。判定変更・PASS格上げなし。本巡回からの対外送信・応募・投稿・納品なし。
+
+**やりのこしたことは？（巡回463相当）** HQ P427独立検証、P454本文の独立実読範囲、P210・Clarify項目4・各番号/参照差の訂正原典、35事業と特別5件の原票・owner/claim・receipt/QA、private ref inventory、B04/B06・checklist・NEXT_ACTIONS根拠原票、既存7 jobの証跡と7日安定記録、Windows原票11群/CMD1020、Commercial tracker正本/custodian/照合日、B51通常laneの独立証跡。P462そのもののBuild/HQ等の後続cutoff収載も未確認。
