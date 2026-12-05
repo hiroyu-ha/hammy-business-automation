@@ -621,3 +621,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回445読了後に進んだB51代替 `6bd154d8f35010857f0c473f623522f3bb9448dc`、商業 `399f0191abb4503a3b8c80094408c8526b4be3c3`、CORE `3393602f8b0f8a97ee1e34e3f092a64a61958e40` はSHAのみ・本文未検証。
 
 巡回446：6レーンの本文・parent・path/blobを照合し、前回SHA-onlyだったB51代替/商業/CORE本文の確認を完了。強化14非該当、読了後前進なし。P1–15の既存自動化記録は本巡回の送信と区別し、現状態は未確認。P210・Clarify #4・P391/P390未解決、P386未検証、Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、判定変更なし。
+
+巡回447：指定6レーン本文・parent・path/blobを照合。強化14非該当。事業1–15本文の既存自動化一時停止記録は本巡回の操作・送信とは区別。読了後B51代替 `c52861910225acc0ac9e313a663d7c8564246ee0` はSHAのみ・本文未検証。P210・Clarify #4・P391/P390未解決、P386未検証、Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、判定変更なし。

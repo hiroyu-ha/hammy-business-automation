@@ -2710,3 +2710,36 @@ P210 cutoff表不一致、Clarify項目4の文書矛盾、P391/P390番号差は�
 P210 cutoff表不一致、Clarify項目4の文書矛盾、P391/P390番号差は未解決。商業P386、tracker正本/custodian/公式照合日、B51通常lane未確認。Windows原票11群Not retrieved、CMD1020 BLOCKED。各部門の業務原票・owner/claim・receipt/QA、既存7 jobの全履歴・receipt・監査・宛先側独立照合・7日安定記録も未取得または未確認。P1–15返却が記録した既存自動化の次回予定は現状未確認であり、この集約では変更していない。STOP・HOLD50維持、判定変更・PASS格上げなし。本巡回からの対外送信・応募・投稿・納品なし。未取得事項は推測で補っていない。
 
 **やりのこしたことは？（巡回446）** P210訂正原典、Clarify #4訂正commit/private ref inventory、P391/P390の権威根拠、各部門の業務原票・owner/claim・receipt/QA、B51通常レーン、Windows原票11群/CMD1020、既存7 jobの履歴/receipt/監査/宛先独立照合/7日安定記録、商業tracker正本/custodian/公式照合日とP386検証が残る。既存自動化の現在状態・次回予定も別途未確認。
+
+## 巡回447 — 巡回446完了本文と6レーン最新返却の照合
+
+### 前回完了本文・開始時先端
+
+開始時の `git ls-remote` による `codex/build-out` は `2c5edf1c5d2a0072a78efd022c7e9d10d503a3b7` で、巡回446報告SHAと一致した。P446はparent `72e86694108f697cdb445b65270f03b1ad42c244`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Aggregate patrol 446 lane returns`。変更pathは7記録ファイル。`codex/returns/build-out.md` のP446時点blobは `f18dc15dec12b5ca84d7e24ba6e003fedb2443a3`。P446本文をGitから実読し、P445からの照合、3つの旧SHA-only refの扱い、P210/Clarify #4/P391/P390未解決、STOP/HOLD50を確認した。
+
+### 6レーンの本文・parent・path/blob
+
+開始時の各部門先端は指定SHAと一致した。本文、parent、変更path、commit時blobを照合した。
+
+| レーン/cutoff | commit / parent | path / commit時blob | 本文照合結果 |
+|---|---|---|---|
+| 経営HQ P453 | `70cf6d32c0f6e96e4386cb84935b4bf86145fe5f` / `0b3292c104fe34c1270cdfd98a72968e8bda493c` | `codex/returns/hq.md` / `35978005b7121aede2d751f8ae2c10671f717a3c` | P452本文とBuild P445の実体を照合。P210/Clarify #4未解決。業務一次資料・receipt/QA、P427独立検証、P454独立実読範囲は未確認。 |
+| 事業1–15 P463 | `64002f8f0f1244ffc80f23dbfc43c7fc69ccec0a` / `1994fc4fee865bf7102404c7c0b662279cb22ce9` | `codex/returns/businesses-1-15.md` / `8bec9d07f01bc0f03ec2053d6ee957f35d4cc991` | 既存自動化1件を`is_enabled=false`・`paused`にしたと返却本文が記録。これはB1レーンの既存設定に対する報告であり、本集約での操作ではない。過去の送信記録は別途維持。P210/Clarify未解決。 |
+| 事業16–50 P464相当 | `3fd4b8f7fdad52c2099d0dc895f09a0067f7da12` / `a9485032e39c0173d4ff012c5afad7da6440f5b2` | `codex/returns/businesses-16-50.md` / `5fe762d9e0e5833b487569685c6b63210406bd8b` | Build P446でB16 P463完全tupleを照合したcutoff記録、他レーンの後着比較、未確認事項を実読。tuple収載と業務原票・owner/claim・receipt/QA・独立検証は区別。 |
+| 事業51–100代替 P509相当 | `ee05e6f29d5f3cd2adb1bce3b771d99933b498c3` / `6bd154d8f35010857f0c473f623522f3bb9448dc` | `codex/returns/businesses-51-100.md` / `368c5350b4392625f4d2dbdfb9e10f209eea9e03` | P508完了本文・parent・path/blobとBuild P445のP507照合記録を確認。P507の構築側本文照合を確認済みに更新する記録。代替レーンであり通常レーンの証拠ではない。 |
+| 商業 P454 | `f113746c3948b6f04a3b67a1818f1a6b9077ecd3` / `399f0191abb4503a3b8c80094408c8526b4be3c3` | `codex/returns/commercial.md` / `59675fe809d61550b1f3dae848a2c8a0da8b84c1` | P453節とGit tupleを照合。新たな業務原票なし。P386未検証、tracker正本/custodian/公式照合日未取得。 |
+| CORE P476 | `f4266556f5e6da494146a5d80ba765c4520220b4` / `3393602f8b0f8a97ee1e34e3f092a64a61958e40` | `codex/returns/core.md` / `cfd37e7b50f3f7f40d7324e3468ee0d759169952` | Windows原票11群Not retrieved、CMD1020 BLOCKED、P210/Clarify #4/P433-P432差未解決。 |
+
+### 強化14・読了後の前進
+
+指定6 commitの差分でセレブリックス、SBN、ダスキン、NTT西日本、J-オイルミルズ、MJH、PXTを確認したが該当記載はなかった。最新活動の主題にも含まれず、強化14は非該当。
+
+読了後の再 `git ls-remote` でB51代替が `c52861910225acc0ac9e313a663d7c8564246ee0` へ進んでいた。SHAのみ記録し、本文・parent・path/blob未読・未検証として開始cutoffから分離する。Build、HQ、B1、B16、商業、COREは指定cutoffから不変。
+
+B1 P463本文は一時停止の実施を報告しているが、本集約では自動化設定を操作していない。事業1–15本文の既存自動化・過去送信の記録と本集約からの無送信を区別し、STOP/HOLD50と混同しない。
+
+### 未解決・未取得
+
+P210 cutoff表不一致、Clarify項目4の文書矛盾は未解決。P391/P390番号差も未解決のまま。商業P386・tracker正本/custodian/公式照合日未検証、B51通常レーン未確認、Windows原票11群Not retrieved、CMD1020 BLOCKED。各部門の業務原票・owner/claim・receipt/QA、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録も未取得または未確認。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。未取得事項を推測で補っていない。
+
+**やりのこしたことは？（巡回447）** P210訂正原典、Clarify #4訂正commit/private ref inventory、P391/P390の権威根拠、各部門業務原票・owner/claim・receipt/QA、B51通常レーン、Windows原票11群/CMD1020、既存7 jobの履歴/receipt/監査/宛先独立照合/7日安定記録、商業tracker正本/custodian/公式照合日とP386検証が残る。読了後に進んだB51代替ref `c52861910225acc0ac9e313a663d7c8564246ee0` は次回本文照合が必要。

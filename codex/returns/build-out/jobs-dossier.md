@@ -2611,3 +2611,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回445 read-only照合：本巡回で既存7 job・自動化設定は変更せず、新規の対外送信なし。P1–15返却には過去の既存runと記録時点の次回予定が報告されているが、現在のenabled/schedule状態を独立再確認していない。新しいrecipient-side receipt・全履歴・監査・7日安定証跡なし。Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50維持。
 
 巡回446 read-only照合：本巡回で既存job/自動化設定の変更・起動・対外送信なし。事業1–15 P462本文は既存自動化の過去runと次回予定を記録するが、現在状態は独立再確認していない。新しい全履歴・receipt・設定監査・宛先側独立照合・7日安定証跡なし。Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50維持。
+
+巡回447 read-only照合：本集約で既存jobの設定変更・起動・対外送信なし。B1 P463返却は既存自動化1件の`is_enabled=false`/`paused`措置を記録するが、これはB1レーンからの報告で本巡回の操作ではない。新しい7 jobの全履歴・receipt・設定監査・宛先独立照合・7日安定証跡なし。Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50維持。
