@@ -13596,3 +13596,17 @@ Clarify #6の進捗を更新する。対象folder直下にあったACK 64件の�
 したがってACK在庫の更新範囲は次の通り。folder直下64 ACKの本文は全件確認済み、状態内訳はClaude Code 24 RECEIVED/13 APPLIED/9 BLOCKED/1 NOT_APPLICABLE、ChatGPT 3 RECEIVED/2 APPLIED/11 NOT_APPLICABLE/1 read-only recovery・end-to-end hold。CMD1021 ChatGPTの限定適用記録と設定readbackは確認済みだが、10:30 runの完了、全7 job履歴、recipient-side receipt、顧客送信・納品の根拠は未確認。64件の状態欄は各ACKの申告であり、同一範囲に対する独立検証済みの運用実績数ではない。
 
 **やりのこしたことは？（巡回460）** CMD1021 run IDの後続完了/実行recordと7 jobの全履歴・recipient receipt、folder外/別Driveの全ACK検索、Clarify #4訂正/private refs、B04/B06・item08原票、P210訂正原典、Windows原票11群/CMD1020、B51通常lane、P291 CORE後着収載・後続cutoff確認が残る。P210 cutoff表不一致とClarify項目4は未解決。
+
+## 巡回461 — 巡回460本文照合と既存自動化run/送信原文の区別
+
+開始時 `git ls-remote --heads origin codex/businesses-1-15-return` は `d835d7a4f16c8692163490d218197fb1add31218` で、巡回460の報告SHAと一致した。fetch後の `FETCH_HEAD` とHEADも同SHA。巡回460 commitのparentは `c4d741927eb247e49f5dd3641e94b0bd235a274f`、subjectは `Record patrol 460 run follow-up`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。巡回460時点の返却path blobは `52f8a39aac140c6d402af98bb31eccd6fe369923`。完了本文・parent・path/blobを照合した。
+
+CMD1021の10:30枠後続確認とは分けて、既存自動化 `単発案件の応募・納品を進める`（ID `6b05ba93e590819189c44d2e0b766710`）をread-only `automations_peek` で確認した。最新runはID `8c0ee815-6fd8-8329-aa5a-65288bbd746f`、scheduled_for 2026-12-05 21:00 JST、started_at 21:02:13、completed_at 21:05:41、recorded_status `completed`。結果文面はShufti事務局（support@shufti.jp）へ問い合わせ1件を実送信、実応募/顧客返信/納品/新規確定報酬は各0、主ゴール未達と報告している。これは既存自動化runの記録であり、本巡回から送信・起動・設定変更をしたものではない。
+
+送信原文をGmailでread-only取得した。message/thread ID `1a2461785a1be83d`、Gmail label `SENT`、宛先 `support@shufti.jp`、件名「取引中止依頼の返答期限が迫っている場合の確認手順について」、日時ヘッダは2026-12-05 21:04:35 JST。本文は自動承認時刻、取引画面に入れない場合の正式窓口/手続き、検収済み報酬と継続発注分の区別方法を質問し、契約中止・期限変更・返金を依頼していない。read-only thread再取得ではこの送信済み1件のみで、返信は見えなかった。送信済みフォルダ上の原文確認であり、相手方到達/閲覧・回答の証明とは区別する。
+
+同自動化はpeek時点で `is_enabled=true`、schedule_status `active`、次回予定は2026-12-06 09:00 JST、delivery_statusは `unknown`。この巡回では自動化の設定・予定を変更せず、新たな対外送信もしていない。既存の次回予定が有効なままという状態をSTOP/HOLD50や本巡回の「対外送信なし」と混同せず記録する。期限前の停止・継続判断はまだ行っていない。
+
+これにより、巡回460の「この巡回でも対外送信なし」は維持される一方、全体の既存自動化まで送信なしだったとは言えないことが明らかになった。CMD1021の2026-11-28 10:30 runは引き続き未確認。今回確認した12/5の別runは、CMD1021のrun結果を遡及して埋める証拠ではない。STOP・HOLD50、P210 cutoff表不一致、Clarify項目4の未解決状態を維持し、判定変更・PASS格上げをしていない。
+
+**やりのこしたことは？（巡回461）** CMD1021 runの後続result・全7 jobの履歴と宛先receipt、別保存先のACK検索、Clarify #4訂正/private refs、B04/B06とitem08の原票、P210訂正原典、Windows原票11群/CMD1020照合、B51通常lane、P291 CORE後着収載・後続cutoff確認が残る。Shufti事務局への回答・相手方到達も未確認。自動化は有効のまま次回2026-12-06 09:00 JST予定だが、本巡回では設定を変更していない。P210 cutoff表不一致とClarify項目4は未解決。
