@@ -638,3 +638,7 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回452：指定6レーンの本文・parent・path/blobを照合し、前回SHA-onlyだったB1/B51代替/商業/COREの4本文も確認。強化14非該当。P210・Clarify #4・P391/P390未解決、P386未検証、B51通常lane未確認、Windows原票1–11 Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、判定変更・外部送信なし。
 巡回452読了後再測定：B1 refが `7e125ff72cee99c94e55c617c3fdfcbd606fc080` に前進。SHAのみ・本文未読・未検証としてcutoffと分離。
 巡回452 commit前再測定：HQ refが `8204c9511abe0f265acaf60b5482708bc50d33bf` へ進行。未fetchのためSHAのみ・本文未読・未検証としてcutoffと分離。
+
+
+巡回453：6レーンの本文・parent・path/blobを照合し、452で未検証のHQ/B1本文を確認。HQ P466 tuple収載のHQ P459/B16 P470記録差は未解決。強化14非該当。読了後HQ/B51代替/商業/COREはSHA-only・未検証。P210・Clarify #4・P391/P390未解決、P386未検証、Windows原票1–11 Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、判定変更・外部送信なし。
+巡回453 commit直前再測定：B1 refが `1ab9403f26f4c1719617d57449c2b4a9c1511985` へ進行。SHAのみ・本文未読・未検証として今回cutoffと分離。
