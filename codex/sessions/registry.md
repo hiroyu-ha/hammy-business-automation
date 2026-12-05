@@ -4256,3 +4256,5 @@ Build前回SHAと開始時先端は一致。6レーン最新本文・parent/path
 巡回431登録簿追記：Build開始先端 `0f9ad3db42b774f3a8d36a2db7dce8addc8b4d42` は巡回430報告SHAと一致。HQ `8f67b1ef…`、B1 `f9482f95…`、B16 `8f90a8bd…`、B51代替 `4205f4bc…`、商業 `acbf2932…`、CORE `3a66996d…` の本文・parent・path/blobを照合。430でSHA-onlyだったB1本文を確認し未検証扱い解消。強化14は読了分非該当。読了後に進んだ6レーンrefはSHAのみ・本文未検証。詳細：`codex/returns/build-out.md` 巡回431。
 
 巡回432登録簿追記：Build開始先端 `7a8b960f3261de8efbd38bc021a4a5c870abac9e` は巡回431報告SHAと一致。HQ `f7fd2eb7…`、B1 `74a4a2be…`、B16 `91973f84…`、B51代替 `1b20d168…`、商業 `d5402565…`、CORE `15d8ec6a…` の本文・parent・path/blobを照合し、431の6 ref未検証扱いを解消。強化14は読了分非該当。読了後のHQ/B1/B16/B51代替/商業/COREの6 refはSHAのみ・本文未検証。詳細：`codex/returns/build-out.md` 巡回432。
+
+巡回433登録簿追記：Build開始先端 `3a71aeec51fdd91d14f0753545bfa1bde67f2b71` は巡回432報告SHAと一致。HQ `a0dc9bd2…`、B1 `d56c33ce…`、B16 `5be7917e…`、B51代替 `500e9054…`、商業 `1a6f1f9b…`、CORE `d6022282…` の本文・parent・path/blobを照合。開始時後続HQ/B1/B51代替/商業も別cutoffで確認。読了後のB16 `8ad816cfc2fe63992dacfc76fa12e1b831261084` とCORE `5b79a078370fdbc411c65b4a0b472fa497c08803` はSHAのみ・本文未検証。強化14非該当。詳細：`codex/returns/build-out.md` 巡回433。

@@ -1987,3 +1987,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回431照合：指定6先端は開始時ls-remoteと一致。HQ P437、B1 P447、B16 P448相当、B51代替P493相当、商業P438、CORE P460の本文・parent・path/blobを確認し、430のB1 SHA-only扱いを解消。強化14は読了分非該当。読了後に進んだHQ `f7fd2eb7…`、B1 `74a4a2be…`、B16 `91973f84…`、B51代替 `1b20d168…`、商業 `d5402565…`、CORE `15d8ec6a…` はSHAのみ・本文未検証。P210、Clarify #4、P391/P390未解決、商業P386未検証。
 
 巡回432照合：Build開始先端 `7a8b960f…` は巡回431報告SHAと一致。431でSHA-onlyだった6レーン（HQ P438、B1 P448、B16 P449、代替P494相当、商業P439、CORE P461）を本文・parent・path/blob照合。強化14は読了分非該当。読了後HQ `a0dc9bd2…`、B1 `d56c33ce…`、B16 `5be7917e…`、B51代替 `500e9054…`、商業 `1a6f1f9b…`、CORE `d6022282…` はSHAのみ・本文未検証。P210・Clarify #4・P391/P390未解決、商業P386未検証。
+
+巡回433照合：Build開始先端 `3a71aeec…` は巡回432報告SHAと一致。432でSHA-onlyだったHQ P439、B1 P449、B16 P450、B51代替P495相当、商業P440、CORE P462の本文・parent・path/blobを確認。開始時後続HQ P440、B1 P450、B51代替P496相当、商業P441も別cutoffで確認。読了後のB16 `8ad816cfc2fe63992dacfc76fa12e1b831261084` とCORE `5b79a078370fdbc411c65b4a0b472fa497c08803` はSHAのみ・本文未検証。強化14は非該当。P210・Clarify #4・P391/P390未解決、商業P386未検証。
