@@ -12178,3 +12178,15 @@ Windows原票11群は受領数・群別内訳が未確認で、実原本/private
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。
 
 **やりのこしたことは？（巡回420）** Windows原票11群・private manifest/receiptの受領確認と群別metadata照合、CMD1020証跡取得（BLOCKED維持）、P210 cutoff訂正原典、Clarify項目4の矛盾解消根拠・訂正commit/private refs、P214/P283等の訂正根拠、owner/claim権威記録、既存7 jobのread-only証跡と7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383後着HQ/B51本文の取得・照合が残る。
+
+## 巡回421 — 巡回420完了本文と未取得台帳の自己点検
+
+作業開始時の `git ls-remote` 先端 `40245d8f6bd09f46402a399f69fcba8927e31abf` は巡回420の報告SHAと一致し、fetch後のHEADも同一。P420の親はP419 `4161e70ad41c729ad84a8e4287b657569cfdde20`、変更pathは `codex/returns/core.md`、P420 tree上のblobは `343019e445b97959ca4b5c22a578c62ddb145307`。P420本文を実読し、照合記載・未取得事項・CMD1020状態を確認した。author/committerと作業identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+原票11群の具体的な未取得範囲は、受入packの要求リストに基づき次の通り。operator pack（blob `9123175be6729ba9072c14ee97a1dd14d8a4828c`）とoperator bundle README（blob `9e79ba58e7bad2b18185aa76f9d6cacb20dd0de9`）は手順・空様式であり、READMEは全11項目をNot retrieved、原票未受領、収集script未実行と明記する。要求項目は、(1) S01現行deployment/versionとdeployed bytes/manifest、(2) 自然cycle 2件の `stage0_runs.jsonl` 原本、(3) 対応するWindows event logs、(4) verify issues原文とdiagnostic inputs、(5) queue fetch failure `t` の同一run queue data/full traceback/deployed source/hash/schema、(6) receiver verifier source/versionとCMD1020 issuer refusal execution log、(7) CMD1020 rev3の現地full hash、(8) CMD2342現行原本とissuer hash/body-boundary/exception evidence、(9) S01/queue/receiverのcurrent claim・owner記録、(10) FLEET aggregateから実job/processへのauthoritative mapping、(11) 各recordの取得UTC・run/cycle・file hash manifest。いずれも原本または受領証跡は確認できず、受領数・群別内訳は未確認、群別照合は未了。hash/size/UTC/run-cycle/execution ID/snapshot-mappingも未照合。
+
+担当者の実名/current claim、各source systemのlocator、Windows原本の絶対pathは現行権威記録から確認できず未取得。取得責任として文書にあるのはWindows operator、S01 deployment owner、queue/service/source owner、event-log custodian、diagnostic collector、receiver/deployment owner、CMD1020/CMD2342 issuer/document owner、FLEET custodian等のroleだけで、実担当者は特定されていない。正規経路はowner側Windowsの権限あるsourceからread-only収集し、承認済み制限付きprivate routeでoperator manifestと返すことだが、具体的な承認先・locatorは未取得。空様式やhistorical kitは現行原票の代替にしない。CMD1020は `BLOCKED` 維持。attestation、issuer ACK、拒否execution原票、receiver側確認も未取得。既存未送信キューには触れていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。
+
+**やりのこしたことは？（巡回421）** Windows原票11項目とprivate manifest/receiptの受領、群別受領数・原本・hash/size/UTC/run-cycle/execution ID/snapshot-mapping照合、各原本のcurrent owner/claimと正規locator/path確認、CMD1020根拠証跡取得（BLOCKED維持）、P210 cutoff訂正原典、Clarify項目4の矛盾解消根拠・訂正commit/private refs、P214/P283等の訂正根拠、既存7 jobのread-only証跡と7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383後着HQ/B51本文の取得・照合が残る。
