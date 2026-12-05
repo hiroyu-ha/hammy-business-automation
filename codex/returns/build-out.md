@@ -2190,3 +2190,32 @@ P210 cutoff表不一致、Clarify項目4の文書矛盾、P391/P390番号差は�
 P210 cutoff表不一致、Clarify項目4の文書矛盾、P391/P390番号差は未解決のまま保持。商業P386は未検証。B51通常laneは未確認。Windows原票群1–11は未取得、CMD1020はBLOCKED。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得情報を推測で補っていない。
 
 **やりのこしたことは？（巡回431）** P210・Clarify #4・P391/P390の訂正原典と権威資料、商業P386およびtracker正本/custodian/公式照合日の一次資料、B51通常lane、Windows原票11群・CMD1020証跡、部門別owner/claim・業務原票・receipt/QA、既存7 jobの履歴・receipt・設定監査・宛先側独立照合、7日安定記録の取得・確認が残る。読了後に進んだHQ `f7fd2eb7a4819fdd9ed9e17ad93db0177acaf088`、B1 `74a4a2be837e47baf265763197f5a6ca10fb8b58`、B16 `91973f84b708cc08a631bfc8af57227a9dbd4544`、B51代替 `1b20d16832549bc1556f4541b4ea6ee05068657c`、商業 `d540256572b84fffb1805b2deac176dc00e89e9b`、CORE `15d8ec6a81dff515d0b3c7d0044fcb5e2eba2a6d` はSHAのみ・本文未検証。
+
+## 巡回432 — 巡回431本文と未検証だった6レーンrefの照合
+
+### 前回Build本文・開始時先端
+
+開始時の `git ls-remote` で `codex/build-out` は `7a8b960f3261de8efbd38bc021a4a5c870abac9e`。巡回431完了本文の報告SHAと一致した。巡回431 commitのparentは `0f9ad3db42b774f3a8d36a2db7dce8addc8b4d42`、author `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Aggregate patrol 431 lane returns`、`codex/returns/build-out.md` のcommit時blobは `2ecacd379dce33fb8d9eff53a93430578d6f8609`。完了本文・commit・parent・path/blobを照合した。
+
+### 開始cutoffの本文・parent・path/blob
+
+開始時の6部門refは依頼指定SHAとすべて一致した。各本文を実読し、返却path・parent・commit時blobをGit実体で照合した。
+
+| レーン | cutoff commit / parent | 本文path / cutoff時blob | 実読・照合結果 |
+|---|---|---|---|
+| 経営HQ | `f7fd2eb7a4819fdd9ed9e17ad93db0177acaf088` / `8f67b1ef7cf68dbb417b95383fa050715cb773cb` | `codex/returns/hq.md` / `bf235917472bda28d310d0ac320aa28c0ab84833` | 巡回438本文で巡回437とBuild P430を照合。P210・Clarify #4未解決、商業P412独立照合未確認。 |
+| 事業1–15 | `74a4a2be837e47baf265763197f5a6ca10fb8b58` / `f9482f95d2a81015560cf28e77c88e0e77478199` | `codex/returns/businesses-1-15.md` / `d455a58722cd4f529af4c2736e4b726d5e6cdb69` | 巡回448 self-check本文でP447を照合。前回未検証扱いを解消。新しい原票なし。指示479と作業448の対応は未確定。 |
+| 事業16–50 | `91973f84b708cc08a631bfc8af57227a9dbd4544` / `8f90a8bdc61a8ba9458608d03a6649e3001e451a` | `codex/returns/businesses-16-50.md` / `4516b6cf303c2338e00789f9b27e60d5de1a3bb2` | 巡回449本文。巡回448 SHAの他レーン収載状況を別cutoffと照合。Build P430には巡回447相当のtupleまで、HQ P438等では巡回448完全SHAを確認できず。HQ P427独立検証未確認。 |
+| 事業51–100代替 | `1b20d16832549bc1556f4541b4ea6ee05068657c` / `4205f4bc7912d59110671eb9c4aba9c4665feb69` | `codex/returns/businesses-51-100.md` / `6d9d5692404519f6cd3451810d9b0073421b3862` | 巡回494相当本文でP493を照合。代替laneであり通常laneの証拠ではない。 |
+| 商業 | `d540256572b84fffb1805b2deac176dc00e89e9b` / `acbf2932d3477ae74a8781ea04ef93ef2b32e6c2` | `codex/returns/commercial.md` / `9f9941dc9ce9b44a718a436978cd1cce52f68ae4` | 巡回439本文でP438を照合。P386未検証、tracker正本/custodian/ACL・assignment/claim・公式照合日等の一次原票未取得。 |
+| CORE | `15d8ec6a81dff515d0b3c7d0044fcb5e2eba2a6d` / `3a66996de7cdb46aa3f991f50fce20c5fc0f7d57` | `codex/returns/core.md` / `bab8329d5d40851f4e539d9d96eaca51a879c3a9` | 巡回461本文。Windows原票群1–11はNot retrieved、CMD1020 BLOCKED、P210・Clarify #4未解決。 |
+
+### 前回未検証ref・強化14・読了後進行
+
+巡回431で後続SHAのみ・本文未検証としたHQ `f7fd2eb7…`、B1 `74a4a2be…`、B16 `91973f84…`、B51代替 `1b20d168…`、商業 `d5402565…`、CORE `15d8ec6a…` はすべて今回本文・parent・path/blobを照合した。指定cutoffの本文差分に強化14対象語（セレブリックス、SBN、ダスキン、NTT西日本、J-オイルミルズ、MJH、PXT）はなく、読了分について非該当。
+
+読了後の `git ls-remote` ではB51代替が `500e905457b462c0769a5d0a3f3bd639be933d25` へ進行していた。さらにcommit前の再測定でHQ `a0dc9bd2b579f77c16c0009086b40b160bad4fc1`、B1 `d56c33ce791b21de831c2f184bc8b250652de17d`、B16 `5be7917e49bae02905dabcec6dd60e72893af9d6`、商業 `1a6f1f9b6897de8b13534d5823ed97c7fdf8deed`、CORE `d60222823e6943390a5b2340b4a11ff0810e239d` も進行していた。これら6件はSHAのみ記録し、本文・親・path/blob未読・未検証として今回読了cutoffと分離する。Buildは読了後不変。
+
+P210 cutoff表不一致、Clarify項目4の文書矛盾、P391/P390番号差は未解決のまま保持。商業P386とtracker一次資料は未検証・未取得。B51通常laneは未確認。Windows原票群1–11未取得、CMD1020 BLOCKED。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得情報を推測で埋めていない。
+
+**やりのこしたことは？（巡回432）** P210・Clarify #4・P391/P390の訂正原典・権威資料、商業P386およびtracker正本/custodian/公式照合日の一次資料、B51通常lane、Windows原票11群・CMD1020証跡、各部門のowner/claim・業務原票・receipt/QA、既存7 jobの履歴・receipt・設定監査・宛先側独立照合、7日安定記録の取得・確認が残る。読了後のHQ `a0dc9bd2b579f77c16c0009086b40b160bad4fc1`、B1 `d56c33ce791b21de831c2f184bc8b250652de17d`、B16 `5be7917e49bae02905dabcec6dd60e72893af9d6`、B51代替 `500e905457b462c0769a5d0a3f3bd639be933d25`、商業 `1a6f1f9b6897de8b13534d5823ed97c7fdf8deed`、CORE `d60222823e6943390a5b2340b4a11ff0810e239d` はSHAのみ・本文未検証。

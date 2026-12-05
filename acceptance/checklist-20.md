@@ -588,4 +588,6 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 巡回431：HQ P437、B1 P447、B16 P448相当、B51代替P493相当、商業P438、CORE P460の本文・parent・path/blobを照合。430でSHA-onlyだったB1を本文確認。強化14は読了分非該当。読了後に進んだ6レーンrefはSHAのみ・本文未検証。P210・Clarify #4・P391/P390未解決、商業P386未検証、B51通常lane未確認。Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、判定変更なし。
 
+巡回432：HQ P438、B1 P448、B16 P449、B51代替P494相当、商業P439、CORE P461の本文・parent・path/blobを照合し、431でSHA-onlyだった6 refを本文確認。強化14は読了分非該当。読了後HQ `a0dc9bd2…`、B1 `d56c33ce…`、B16 `5be7917e…`、B51代替 `500e9054…`、商業 `1a6f1f9b…`、CORE `d6022282…` はSHAのみ・未検証。P210・Clarify #4・P391/P390未解決、商業P386未検証、B51通常lane未確認。Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、判定変更なし。
+
 巡回429読了後のHQ `eb17c73b5d1f20c65a1b2a1a217077baf0e5b726`、B1 `0b58d148ddf161c22834bf9bef0ae5ae4e9ca1af`、B51代替 `a22d8e11cd5ac2dd1bae92c3a6ce03296df16911` はSHAのみ・本文未検証。
