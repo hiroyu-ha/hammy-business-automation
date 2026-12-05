@@ -12190,3 +12190,15 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。
 
 **やりのこしたことは？（巡回421）** Windows原票11項目とprivate manifest/receiptの受領、群別受領数・原本・hash/size/UTC/run-cycle/execution ID/snapshot-mapping照合、各原本のcurrent owner/claimと正規locator/path確認、CMD1020根拠証跡取得（BLOCKED維持）、P210 cutoff訂正原典、Clarify項目4の矛盾解消根拠・訂正commit/private refs、P214/P283等の訂正根拠、既存7 jobのread-only証跡と7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383後着HQ/B51本文の取得・照合が残る。
+
+## 巡回422 — 巡回421完了本文と11項目の受領状態
+
+作業開始時の `git ls-remote` 先端 `c9d3bf783b5039b3ee8f07e73faf315b854fcb2a` は巡回421の報告SHAと一致し、fetch後のHEADも同一。P421の親はP420 `40245d8f6bd09f46402a399f69fcba8927e31abf`、変更pathは `codex/returns/core.md`、P421 tree上のblobは `f6048976aff415634d8660258f15223e7bbbc551`。P421本文を実読し、報告SHA・親・path/blob・未取得項目を照合した。author/committerおよび作業identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+受入セットのREADME（blob `9e79ba58e7bad2b18185aa76f9d6cacb20dd0de9`）は、Windows原票11項目すべてをNot retrieved、原票未受領、collection scripts未実行と明記する。operator pack（blob `9123175be6729ba9072c14ee97a1dd14d8a4828c`）の対象は、S01現行deployment/manifest/bytes、自然cycle 2件のstage0原本、対応event logs、verify issue/diagnostic originals、queue failure `t` 同一run証跡、receiver verifierとCMD1020 issuer refusal log、CMD1020 rev3 full hash、CMD2342原本とissuer hash/boundary証拠、S01/queue/receiver owner・claim、FLEET-to-job/process mapping、及び各recordの取得時刻/run-cycle/hash manifestである。これは要求事項の確認であり、実原票の受領を示さない。実受領数・群別内訳は未確認、群別照合は未了。各原票のhash/size/取得UTC/run-cycle/execution ID/snapshot-mappingも未照合。
+
+現行owner/claimの実名、具体的なWindows source locator/絶対path、private routeの承認先は権威記録で確認できず未取得。文書上の責任roleと、owner-side Windowsからread-onlyで収集し制限付きprivate routeで返すという手順を、実担当者・実送付先と混同しない。CMD1020は `BLOCKED` 維持。適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。既存未送信キューには触れていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。
+
+**やりのこしたことは？（巡回422）** Windows原票11項目とprivate manifest/receiptの受領、群別受領数・原本・hash/size/UTC/run-cycle/execution ID/snapshot-mapping照合、各原本の現行owner/claim・正規locator/path/private routeの権威確認、CMD1020証跡取得（BLOCKED維持）、P210 cutoff訂正原典、Clarify項目4の矛盾解消根拠・訂正commit/private refs、P214/P283等の訂正根拠、既存7 jobのread-only証跡と7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383後着HQ/B51本文の取得・照合が残る。
