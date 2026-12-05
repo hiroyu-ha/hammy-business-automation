@@ -1883,3 +1883,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回384照合：前回Build SHAは開始先端と一致。部門指示SHA/ref先端はSHA観測のみで、本文未読・未検証のためチェック項目の根拠に算入していない。P210・Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持、判定/PASS変更なし。詳細：`codex/returns/build-out.md` 巡回384。
 
 巡回385照合：6レーン本文・parent/path/blobを確認。384の先端SHA差分は指定SHAから後続する検証commitとして解消関係を確認。本文記載の業務原票・owner/claim/receipt/QAの未取得事項は残り、チェック判定の変更・PASS格上げなし。強化14は読了差分で非該当。CMD1020 BLOCKED、STOP/HOLD50維持。詳細：`codex/returns/build-out.md` 巡回385。
+
+巡回385 push後に観測した5部門先端（B1 `e7f1475f9a7b4030ff5b6b99aff0e2712237bd1d`、B16 `825917e7a4f31a819a903c3b36ea06281e9989b2`、B51代替 `de029d05b7a353928dec5307b19d59ecc1215b45`、商業 `72655bf9d1bd31ab2f3a7d3fd31f72b7191fa176`、CORE `c13c6168eb5526a994c1d4981152c73a2fc2d577`）はSHAのみ・本文未読未検証として別cutoffに記録。詳細：`codex/returns/build-out.md` 巡回385。

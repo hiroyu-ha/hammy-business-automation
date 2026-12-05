@@ -632,6 +632,20 @@ P210 cutoff表不一致とClarify項目4は未解決。訂正原典、Clarify #4
 
 **やりのこしたことは？（巡回385）** P210訂正原典、Clarify項目4訂正commit/private全ref inventory、番号差の権威記録、部門owner/claim・業務原票・receipt/QA、B51通常lane、Windows原票11群/CMD1020証跡、既存7 jobの独立証跡・7日安定記録、商業tracker正規情報の取得・照合が残る。
 
+### 読了後のref前進（SHAのみ・未読未検証）
+
+push後の `git ls-remote` でHQ以外の5レーンが照合済みcutoffから進んだことを観測した。追加fetch・本文確認はしていない。
+
+| レーン | 読了後観測SHA | 状態 |
+|---|---|---|
+| 事業1–15 | `e7f1475f9a7b4030ff5b6b99aff0e2712237bd1d` | SHAのみ、本文未読・未検証 |
+| 事業16–50 | `825917e7a4f31a819a903c3b36ea06281e9989b2` | SHAのみ、本文未読・未検証 |
+| 事業51–100代替 | `de029d05b7a353928dec5307b19d59ecc1215b45` | SHAのみ、本文未読・未検証。通常laneの確認ではない |
+| 商業 | `72655bf9d1bd31ab2f3a7d3fd31f72b7191fa176` | SHAのみ、本文未読・未検証 |
+| CORE | `c13c6168eb5526a994c1d4981152c73a2fc2d577` | SHAのみ、本文未読・未検証 |
+
+HQは `6f8ba89d7b44dfa629e7d070b03dd131fbbe0e31` のまま。上記後着SHAを証跡・完了扱いに算入していない。
+
 
 ### 読了後の次巡回ref（SHAのみ・未読未検証）
 

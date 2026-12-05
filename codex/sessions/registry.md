@@ -4124,3 +4124,5 @@ commit前再測定で事業1–15が `924e49345ab4a7d95029d704492bbf8273b4c8ab` 
 ### 巡回385 集約記録（2026-12-05）
 
 前回Build報告先端一致。6レーン本文とGit tupleを照合。巡回384記録のSHA差分5件は各指定SHAをparentとする後続commitとして実体確認。強化14非該当。P210/Clarify #4未解決。詳細：`codex/returns/build-out.md` 巡回385。
+
+巡回385 push後に観測した5部門先端（B1 `e7f1475f9a7b4030ff5b6b99aff0e2712237bd1d`、B16 `825917e7a4f31a819a903c3b36ea06281e9989b2`、B51代替 `de029d05b7a353928dec5307b19d59ecc1215b45`、商業 `72655bf9d1bd31ab2f3a7d3fd31f72b7191fa176`、CORE `c13c6168eb5526a994c1d4981152c73a2fc2d577`）はSHAのみ・本文未読未検証として別cutoffに記録。詳細：`codex/returns/build-out.md` 巡回385。

@@ -487,3 +487,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回384：6レーンの指定SHAと開始時ref先端を記録したが、本文・親・path/blob未確認のため、いずれもチェック項目の証跡に使用していない。P210/Clarify #4未解決。STOP/HOLD50維持、判定/PASS変更なし。詳細：`codex/returns/build-out.md` 巡回384。
 
 巡回385：6レーンの完了本文とGit tupleを照合。ref進行は本文/parent/path/blobを確認したが、独立業務原票・receipt/QAの代替証跡とは扱っていない。P210/Clarify #4未解決、CMD1020 BLOCKED。チェック判定・PASS変更なし。詳細：`codex/returns/build-out.md` 巡回385。
+
+巡回385 push後に観測した5部門先端（B1 `e7f1475f9a7b4030ff5b6b99aff0e2712237bd1d`、B16 `825917e7a4f31a819a903c3b36ea06281e9989b2`、B51代替 `de029d05b7a353928dec5307b19d59ecc1215b45`、商業 `72655bf9d1bd31ab2f3a7d3fd31f72b7191fa176`、CORE `c13c6168eb5526a994c1d4981152c73a2fc2d577`）はSHAのみ・本文未読未検証として別cutoffに記録。詳細：`codex/returns/build-out.md` 巡回385。
