@@ -987,3 +987,13 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回468）** 公式最新照合日と正規tracker/custodian/ACL・assignment/claim・date field/latest audit原票の取得と本部照合。受注・納品・受領・決済の業務原票確認。P386検証。P210 cutoff不一致とClarify項目4の権威原典・訂正根拠の確認。B51通常lane、Windows原票11群/CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡の確認。
+
+## 巡回469 — 巡回468完了本文とGit実体の照合
+
+作業開始時の `git ls-remote` による `codex/commercial-return` 先端 `5535612b1bd23026ec9d1d661bec291b26fe32e7` は巡回468完了報告SHAと一致した。fetch後のHEADも同一。巡回468 commitの親は `5a71d77fbac221026e0e32ef3e6886c3677ccc2d`、subjectは `Record patrol 468 reconciliation`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathは `codex/returns/commercial.md`、巡回468 commit時点のblobは `55b13842e03e6d712c98145144b4cb5da0183e65`。完了報告SHA、親、subject、path/blobおよび本文の未取得・未解決項目をGit実体と照合した。
+
+今回確認できたのは返却記録とGit commitのみで、新しい業務一次原票または訂正原典は取得していない。公式最新照合日は未取得のまま。商業P386は未検証。P210 cutoff表不一致とClarify項目4（clarify-unknowns返却02項目4の文書矛盾）は未解決で、訂正根拠なしに変更していない。正規tracker/custodian/ACL、担当assignment/claim、公式日付field/latest audit原票、受注・納品・受領・決済の業務原票は未取得または未確認であり、推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回469）** 公式最新照合日と正規tracker/custodian/ACL・assignment/claim・date field/latest audit原票の取得および本部照合。受注・納品・受領・決済の業務原票確認。P386の検証。P210 cutoff不一致とClarify項目4の権威原典・訂正根拠の確認。B51通常lane、Windows原票11群/CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡の確認。
