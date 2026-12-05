@@ -2718,3 +2718,4 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回471：7日連続安定の独立証拠なし、日数加算なし。返却文書のGit照合は安定根拠に含めない。ChatGPT側定期jobの変更・新規作成・再有効化なし。読了後のB51代替・商業refは本文未検証。詳細：`codex/returns/build-out/patrol-471.md`。
 巡回471コミット前ref再測定：HQ/B1/COREが進み、B51代替/商業の後着tipも維持。5 refはSHA-only・本文未検証。Git文書照合以外の7日連続安定証拠はなく、安定日数加算なし。定期job変更なし。詳細：`codex/returns/build-out/patrol-471.md`。
 巡回472：7日連続安定の独立証拠なし、日数加算なし。返却文書のGit照合は安定根拠に含めない。ChatGPT側定期job変更なし。読了後のHQ/B1/B51代替/商業/CORE 5 refは本文未検証。詳細：`codex/returns/build-out/patrol-472.md`。
+巡回473：7日連続安定の独立証拠なし、日数加算なし。返却文書のGit照合は安定根拠に含めない。ChatGPT側定期job変更なし。読了後のHQ `959a6c2b724b264255513b5ed9abdbdae200bb60`、B1 `4c2955d3daae6ea42af172be80e8e917289d6a93`、B51代替 `789f204a45b6a09e56516e1ab375f5e287a11efc`、商業 `32aaabe9f053665be4f7906a0aab838de36a734c`、CORE `844fb42ae3ee8fea26cd90a46d4ee86058fb103f` はSHAのみ・本文未検証。詳細：`codex/returns/build-out/patrol-473.md`。
