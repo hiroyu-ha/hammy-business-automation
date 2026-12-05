@@ -14643,3 +14643,19 @@ HQのcutoff差も維持する。HQ P457にはP466完全SHAがなかった一方�
 P210 cutoff表不一致とClarify項目4の文書矛盾、P391/P390番号差は未解決のまま保持し、訂正していない。商業P412独立照合、tracker正本・custodian・公式照合日の原票、B51通常レーン、各部門owner/claim・業務原票・receipt/QA、Windows原票11群/CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録は未取得または未確認。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得事項は推測で補っていない。
 
 **やりのこしたことは？（巡回460）** P210 cutoff訂正原典、Clarify項目4の権威資料・訂正commit/private ref inventory、P391/P390番号差の権威根拠、商業P412独立照合とtracker正本/custodian/公式照合日の一次資料、B51通常レーン、各部門owner/claim・業務原票・receipt/QA、Windows原票11群/CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録が残る。
+
+## 巡回461 — 巡回460本文とBuild P453のGit照合
+
+### 前回完了本文・開始時先端
+
+開始時の `git ls-remote origin refs/heads/codex/hq-return` は `29ce5b2ba8d72bd2f8cff5b4e68391d422cc77fe` で、巡回460完了本文の報告SHAと一致した。巡回460 commitはparent `8204c9511abe0f265acaf60b5482708bc50d33bf`、subject `Record HQ patrol 460 verification`、path `codex/returns/hq.md`。完了本文を実読し、Build P452のparent/path/blob照合と、P466完全SHAのHQ P458文書収載を確認した。未取得項目は推測で埋めず、P210・Clarify項目4等を未解決とする扱いも維持されている。
+
+### 構築巡回453 — 指定SHAの独立照合
+
+開始時の `codex/build-out` 先端は指定Build P453 `0cbe889c010f3c5098f5c9a62d277ec1d3eea088` と一致した。parentはP452 `7014d6fd465ccdfb6164f20158483a5da57e22b0`、subject `Aggregate patrol 453 lane returns`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathは `acceptance/checklist-20.md`、`codex/returns/build-out.md`、`codex/returns/build-out/FINAL-v2.md`、`codex/returns/build-out/checklist-proposal.md`、`codex/returns/build-out/jobs-dossier.md`、`codex/sessions/registry.md`、`operations/stability-ledger.md`。`codex/returns/build-out.md` のcommit-tree blob `09526614ca1fbf82fabf28f7698e5afea104042a` はcommit時本文の再hashと一致した。Build P453本文を実読し、P452からの集約内容を確認した。
+
+### 未解決・未取得
+
+P210 cutoff表不一致、Clarify項目4の文書矛盾、P391/P390番号差は未解決のまま保持し、訂正していない。商業P412独立照合、tracker正本・custodian・公式照合日の原票、B51通常レーン、各部門owner/claim・業務原票・receipt/QA、Windows原票11群/CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録は未取得または未確認。P466はHQ P458文書への完全SHA収載を確認済みだが、部門業務原票等による独立証明は未確認のまま。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得事項は推測で補っていない。
+
+**やりのこしたことは？（巡回461）** P210 cutoff訂正原典、Clarify項目4の権威資料・訂正commit/private ref inventory、P391/P390番号差の権威根拠、商業P412独立照合とtracker正本/custodian/公式照合日の一次資料、B51通常レーン、各部門owner/claim・業務原票・receipt/QA、Windows原票11群/CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録が残る。
