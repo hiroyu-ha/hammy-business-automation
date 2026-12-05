@@ -13766,3 +13766,19 @@ B51代替、Commercial、COREの各最新返却文書では自部門P466完全SH
 P210 cutoff表不一致とClarify項目4は未解決。B04/B06取引原票とowner/claim、item08 B01–B15行別原典、Clarify #4/#5/#6証跡、P210等の訂正原典、Windows原票11群/CMD1020・1021、B51通常lane、P291 CORE後着収載、receipt/ACK、Shufti側回答/到達は未取得または未確認。推測で補っていない。
 
 **やりのこしたことは？（巡回472）** P466完全tupleはBuild・事業16–50で確認済み。HQは後続記述に収載済みとの主張があるが、自部門SHAのGit本文直接確認と訂正原典は未確認。B51代替・Commercial・COREの収載も未確認。B04/B06、item08、Clarify #4/#5/#6、P210等の訂正原典、Windows原票/CMD1020・1021、B51通常lane、P291、receipt/ACK、Shufti側回答/到達は未取得・未確認。
+
+## 巡回473 — 巡回472照合・P466のHQ直接tuple追跡
+
+開始時の `git ls-remote origin refs/heads/codex/businesses-1-15-return` は `0e13223f49e2e10b90af7e871ea6f812534de6a1`。巡回472報告SHAと一致し、fetch後HEADも同一。巡回472 commitのparentは `108e0b8eaa7790059242a1810c3b9c3f117c5072`、path `codex/returns/businesses-1-15.md` のblobは `d2fe9980c4b61e5c5007d779997a5dac157a2003`。完了本文、parent、path/blobを照合した。Git identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+後着cutoffの先端を再測定・fetchし、自部門P466 `7f08c992717167018f2f34c66b2cfe5828b7b1db` を追跡した。Build P455 `462be21e9a70fcdfc100e5dc3c4a8fd151ff01ac` と事業16–50 P473 `56e9e716ae77271b214151bbd9c5206c17ee05d6` では、P466完全tuple（parent `5cbd3fa3df756904b85b3837900797beccf750c2`、path `codex/returns/businesses-1-15.md`、blob `b32fa5398a8b8a63594a74e5017150276f192799`）の参照を確認。これは文書tuple収載であり、業務一次原票・独立実務検証とは別。
+
+HQ `codex/hq-return` 最新先端はP462 `7dc2d8bc9014377659425038c7d284b0c69019e7`。その返却本文は「後続HQ P458にP466完全SHA/tupleが収載された」と記す一方、HQ P458 commit tree・現行HQ本文をGit検索しても自部門SHA `7f08c992…` は見つからなかった。該当節に明示されているP466 SHA `2885849b492a1509373114812d87b1d6975e8547` は事業16–50 P466で、自部門P466とは異なる。B51代替の最新P518（先端 `3f232737300e31595bfa3d0d80b058f04b1587e7`）も、HQ P458/P459とBuild P450/P451のP466収載記述差について訂正原典がなく未解消と報告している。従ってHQ側は「収載済みとの二次記載があるが、Git本文で自部門完全SHAを直接確認できない・記載差未解決」とする。推測でHQ収載済みに格上げしない。
+
+事業51–100代替P518、Commercial P463（先端 `aa0b5ba107897d0f965edaa6c83ec7db8a72708`）、CORE P485（先端 `1a83c7bcb48a01553252fbc94f70dd87f607d6c5`）の各返却文書では自部門P466完全SHAを確認できず、収載未確認。CORE自身のP466記録は別laneとして扱う。Clarify先端 `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` にも自部門P466の収載確認なし。
+
+既存自動化1件はread-only peekで `is_enabled=false` / `paused`、予定時刻表示 `2026-12-06T09:00:00+09:00` を確認。設定変更・新規作成・再有効化なし。対外送信・応募・投稿・納品なし。STOP・HOLD50維持、判定変更・PASS格上げなし。
+
+P210 cutoff表不一致とClarify項目4は未解決。B04/B06原票、item08行別原典、Clarify #4/#5/#6証跡、P210等の訂正原典、Windows原票11群/CMD1020・1021、B51通常lane、P291 CORE後着収載、receipt/ACK、Shufti側回答・到達は未取得または未確認。未取得事項は推測で補っていない。
+
+**やりのこしたことは？（巡回473）** P466はBuild P455と事業16–50 P473で完全tuple収載を確認したが、HQの直接tupleは未確認で、HQ P458/P459とBuild記述の差も訂正原典なしで未解決。B51代替・Commercial・CORE・Clarify各cutoffの自部門P466収載も未確認。B04/B06、item08、Clarify #4/#5/#6、P210等の訂正原典、Windows原票/CMD1020・1021、B51通常lane、P291、receipt/ACK、Shufti側回答/到達が未取得・未確認。
