@@ -6199,3 +6199,5 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回403（2026-12-05）：巡回402報告SHA `cf8013561ba88567d05b0595ab5dd34ef9424f33` は開始時Build先端と一致。HQ P409検証、B1 P420、B16 P420相当、B51代替P465相当、商業P411、CORE P432を本文・parent・path/blob照合。強化14非該当。P391/P390・P210・Clarify #4未解決、商業P386未検証。CORE Windows原票11項目Not retrieved、CMD1020 BLOCKED。読了後B1/B16/B51代替はSHAのみ・未検証。STOP/HOLD50維持、判定/PASS変更なし。詳細は `codex/returns/build-out.md` 巡回403。
 
 巡回404（2026-12-05）：巡回403報告SHA `8eae5bc5f59b729837864507ec0065ad7499ef49` は開始時Build先端と一致。HQ P410検証、B1 P421、B16 P421相当、B51代替P466相当、商業P412、CORE P433を本文・parent・path/blob照合。強化14非該当。P391/P390・P210・Clarify #4未解決、商業P386未検証。CORE Windows原票11項目Not retrieved、CMD1020 BLOCKED。読了後HQ/B51代替はSHAのみ・未検証。STOP/HOLD50維持、判定/PASS変更なし。詳細は `codex/returns/build-out.md` 巡回404。
+
+巡回405（2026-12-05）：巡回404報告SHA `b681e4dbcabc0f881434398f6c533b2a8af932ad` は開始時Build先端と一致。404で未読だったHQ/B51代替refを含む6部門cutoffの本文・parent・path/blobを照合。強化14非該当。P391/P390・P210・Clarify #4未解決、商業P386未検証。CORE Windows原票11項目Not retrieved、CMD1020 BLOCKED。読了後B1 refはSHAのみ・未検証。STOP/HOLD50維持、判定/PASS変更なし。詳細は `codex/returns/build-out.md` 巡回405。
