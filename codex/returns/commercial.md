@@ -1027,3 +1027,13 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回472）** 公式最新照合日と正規tracker証跡・custodian/ACL・担当assignment/claim・date field/latest audit原票の取得および本部照合。P386の検証。P210 cutoff表不一致、Clarify項目4、P391/P390およびP466/HQ記載差の権威原典・訂正根拠の確認。独立した業務原票・receipt/QAの確認、B51通常laneの確認、Windows原票11群とCMD1020証跡の確認、既存7 jobの履歴・監査・独立照合・7日安定記録の確認。
+
+## 巡回473 — 巡回472完了本文とGit実体の照合
+
+作業開始時に再実測した `git ls-remote` の `codex/commercial-return` 先端 `19e5def6c7d16239af986ca0d140e283f266bcca` は巡回472完了報告SHAと一致し、fetch後HEADも同一だった。巡回472 commitの親は `fa10da0d612d240a59121074fc24111846e0c9fd`、subjectは `Record patrol 472 reconciliation`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathは `codex/returns/commercial.md`、巡回472 commit時点のblobは `48d390fc6a4196f9110bf807d121abc0c5d4233f`。完了報告SHA、親、subject、path/blobおよび本文をGit実体と照合した。
+
+巡回472の記録に残る開始先端 `f5d3e6ddac0ee9c8ed8a5f0f0f1f0a1bc6e8a5a3` は、巡回472報告SHA・巡回470報告SHA・今回のls-remote実測値のいずれとも一致しない。今回の独立実測値とGit実体を採用し、この表記差は未解決のまま引き継ぐ。新しい業務一次原票または訂正原典は取得していない。公式最新照合日は未取得のまま。P386は未検証。P210 cutoff表不一致とClarify項目4は未解決で、訂正原典なしに変更していない。P391/P390およびP466/HQ記載差の根拠、正規tracker証跡、custodian/ACL、担当assignment/claim、公式日付field/latest audit原票、独立業務原票・receipt/QA、B51通常lane、Windows原票11群/CMD1020証跡、既存7 jobの履歴・監査・独立照合・7日安定記録は未取得または未確認であり、推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回473）** 公式最新照合日と正規tracker・custodian/ACL・assignment/claim・date field/latest audit原票の取得および本部照合。P386検証。P210・Clarify項目4・P391/P390・P466/HQ記載差と `f5d3e6ddac0ee9c8ed8a5f0f0f1f0a1bc6e8a5a3` の参照差に関する権威原典・訂正根拠の確認。独立業務原票・receipt/QA、B51通常lane、Windows原票11群/CMD1020、既存7 jobの履歴・監査・独立照合・7日安定記録の確認。
