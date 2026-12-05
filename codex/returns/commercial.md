@@ -1017,3 +1017,13 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回471）** 公式最新照合日と正規tracker/custodian/ACL・assignment/claim・date field/latest audit原票の取得および本部照合。受注・納品・受領・決済の業務原票確認。P386の検証。P210 cutoff不一致とClarify項目4の権威原典・訂正根拠の確認。B51通常lane、Windows原票11群/CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡の確認。
+
+## 巡回472 — 巡回471完了本文とGit実体の照合
+
+作業開始時に実測した `git ls-remote` の `codex/commercial-return` 先端 `fa10da0d612d240a59121074fc24111846e0c9fd` は巡回471完了報告SHAと一致し、fetch後HEADも同一だった。巡回471 commitの親は `e49b0a19eb51ab462cd432a4b36ab34f2e185e0a`、subjectは `Record patrol 471 reconciliation`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathは `codex/returns/commercial.md`、巡回471 commit時点のblobは `55eac320459307feb5b8de00d0b033e60feb9e83`。完了報告SHA、親、subject、path/blobおよび本文に残る未取得・未解決項目をGit実体と照合した。本指示に記された開始先端 `f5d3e6ddac0ee9c8ed8a5f0f0f1f0a1bc6e8a5a3` は今回の再実測値および巡回470報告SHA `e49b0a19eb51ab462cd432a4b36ab34f2e185e0a` のいずれとも異なるため、食い違いとして記録し、実測値とGit実体を採用した。
+
+今回確認できたのは返却記録とGit commitのみで、新しい業務一次原票または訂正原典は取得していない。公式最新照合日は未取得のまま。商業P386は未検証。P210 cutoff表不一致とClarify項目4（clarify-unknowns返却02項目4の文書矛盾）は未解決で、訂正原典なしに変更していない。正規tracker証跡、custodian/ACL、担当assignment/claim、公式日付field/latest audit原票、独立した受注・納品・受領・決済・receipt/QAの業務原票は未取得または未確認であり、推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回472）** 公式最新照合日と正規tracker証跡・custodian/ACL・担当assignment/claim・date field/latest audit原票の取得および本部照合。P386の検証。P210 cutoff表不一致、Clarify項目4、P391/P390およびP466/HQ記載差の権威原典・訂正根拠の確認。独立した業務原票・receipt/QAの確認、B51通常laneの確認、Windows原票11群とCMD1020証跡の確認、既存7 jobの履歴・監査・独立照合・7日安定記録の確認。
