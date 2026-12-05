@@ -827,3 +827,13 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回452）** 公式最新照合日と正規tracker/custodian/ACL・assignment/claim・date field/latest audit原票の取得および本部照合。受注・納品・受領・決済の業務原票確認。P386検証。P210 cutoff不一致とClarify項目4の権威原典・訂正根拠の確認。B51通常lane、Windows原票11群/CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡の確認。
+
+## 巡回453 — 巡回452完了本文とGit実体の照合
+
+作業開始時の `git ls-remote` による `codex/commercial-return` 先端 `d62a41e7beb2277c9cd5a74a03a604810d48dc93` は巡回452完了報告SHAと一致した。fetch後のHEADも同一。巡回452 commitの親は `3fe3056e74294a767f96ee20fc5d2c2ff337f230`、subjectは `Record patrol 452 reconciliation`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathは `codex/returns/commercial.md`、巡回452 commit時点のblobは `969a4120da09d9552a83017e380c797f660f7c2c`。完了本文のSHA、親、path/blobおよび巡回452節の記載をGit実体と照合した。
+
+巡回452は巡回451節を文書末尾へ移して番号順を整え、巡回452の照合記録を追加している。今回も新しい業務一次原票・訂正根拠は確認できない。公式最新照合日は未取得、P386は未検証、P210 cutoff表不一致とClarify項目4（clarify-unknowns返却02項目4の文書矛盾）は未解決のまま。正規tracker/custodian/ACL、assignment/claim、公式日付field/latest audit、受注・納品・受領・決済の業務原票は未取得または未確認であり、推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回453）** 公式最新照合日と正規tracker/custodian/ACL・assignment/claim・date field/latest audit原票の取得および本部照合。受注・納品・受領・決済の業務原票確認。P386検証。P210 cutoff不一致とClarify項目4の権威原典・訂正根拠の確認。B51通常lane、Windows原票11群/CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡の確認。
