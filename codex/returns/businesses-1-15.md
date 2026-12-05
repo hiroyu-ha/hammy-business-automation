@@ -13962,3 +13962,32 @@ STOP・HOLD50を維持。対外送信・応募・投稿・納品なし。ChatGPT
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は訂正原典なしで未解決のまま扱う。B04/B06のowner/claim・注文から受領/QAまでの原票、item08 B01–B15の行別一次原典、Clarify #4/#5/#6証跡、P210/P283等の訂正原典、Windows原票群1–11とCMD1020/1021証跡、B51通常laneの現行ref・業務原票、P291のCORE後着収載、既存jobの全履歴・recipient receipt・宛先側照合、Shufti回答/到達は未取得または未確認。未取得は推測で補っていない。
 
 **やりのこしたことは？（巡回479）** 自部門P466のHQ直接収載・独立業務検証とHQ/Build記載差の訂正原典、P210 cutoff不一致とClarify項目4の権威原典、B04/B06・item08の原票、Clarify #4/#5/#6証跡、P210/P283等の訂正原典、Windows原票群1–11とCMD1020/1021、B51通常lane、P291のCORE後着収載、既存jobの履歴・receipt/ACK/宛先照合、Shufti回答/到達が未取得・未確認。
+
+## 巡回480 — 巡回479照合・P466のHQ直接確認を継続
+
+### 前回本文と開始時先端
+
+開始時の `git ls-remote origin refs/heads/codex/businesses-1-15-return` は `09889cbed4e3b72c5a3b581beffb145102babe02` で、巡回479の報告SHAと一致した。fetch後の自部門HEADも同一。巡回479はparent `63a7b9da9bd35634aec493c73fbf3775024b572f`、subject `Record patrol 479 HQ P466 follow-up`、path `codex/returns/businesses-1-15.md`、commit-tree blob `0f65e0204af5698b9eca956daeacd2685b775cbe`。完了本文・parent・path/blobを照合した。追跡対象の自部門P466はcommit `7f08c992717167018f2f34c66b2cfe5828b7b1db`、parent `5cbd3fa3df756904b85b3837900797beccf750c2`、path `codex/returns/businesses-1-15.md`、blob `b32fa5398a8b8a63594a74e5017150276f192799`。
+
+### fetch時の後続cutoff
+
+各laneの最新取得tipについてcommit、parent、path、commit-tree blobを確認し、本文で自部門P466のSHAと収載状況を照合した。
+
+| lane/cutoff | commit / parent / path / commit時blob | P466の確認 |
+|---|---|---|
+| Build P462 | `201781125780f97206a2417f53bfae41b3b0496c` / `3fca4fe3742c82ad3be3b619c1b75f824ca37c1f` / `codex/returns/build-out.md` / `3e1c9a8a3fb6fcfb883d40675b27a900693342cc` | 累積表に自部門P466完全tupleを確認。Build文書上の収載であり、HQの独立検証や業務原票ではない。 |
+| HQ P469 | `860b5122ee9edc2002093b4bc80d8a54a0719b4f` / `6986acbc3e66e3292e761834686463867de1178f` / `codex/returns/hq.md` / `81fadf84e522f863f0d269d62df23b70ae15e74f` | 本文に自部門P466 SHA `7f08…` は確認できず。本文中の完全SHA `2885849b…` はB16 P466の別commitであり、自部門P466のHQ直接収載・独立検証は未確認。 |
+| 事業16–50 P480 | `4f74d728870d5ad1cc22072920b2a6a81e67229b` / `0372587f365d1fba10dbc4808a704decd7b2ab56` / `codex/returns/businesses-16-50.md` / `0edd5f39af806bcc4eb88ee6f89d719f6523615d` | 累積表に自部門P466 tupleを確認。B16 P466 `2885849b…` と別commitとして区別し、HQ独立検証は未確認と記録。 |
+| 事業51–100代替 P525 | `7784ea87c4ae33ceffbc8426e37a4871577fbc4e` / `531fccefecb61dd3f3ce8f7ae657b4ddfdda11a8` / `codex/returns/businesses-51-100.md` / `3fac6b3c1fe63e79b48a03c73689d3390708f2d7` | B16 P466とBuild/HQの記載差を継続記録。自部門P466の直接HQ検証を裏付ける訂正原典は未取得。代替laneであり通常B51の証拠ではない。 |
+| Commercial P470 | `e49b0a19eb51ab462cd432a4b36ab34f2e185e0a` / `6ba5240ab2a7b521120856e71ccd62bb45b748c3` / `codex/returns/commercial.md` / `c78225e8685e3065ef74237af209b55671550635` | 自部門P466完全SHAは確認できず、収載未確認。 |
+| CORE P492 | `e044a99dd48b8f1b41aff55586cb540f6495f64a` / `1da2349c14f08939f60ce4a743400a28c31bf1bc` / `codex/returns/core.md` / `7d0807caa77fe6a8f53db994d36b35272c3d0a3f` | 自部門P466完全SHAは確認できず、収載未確認。 |
+
+HQ P469も自部門P466の完全SHAを直接記載せず、B16 P466 `2885849b492a1509373114812d87b1d6975e8547` とBuild P450への収載を参照している。Build P462とB16 P480に自部門P466の文書tupleはあるが、これをHQの直接確認や独立業務検証に読み替えない。HQ/Build間の記載差を解く訂正原典は今回も取得できず、未解決のまま保持する。未記載は不存在の証明とはしない。
+
+### 一時停止中taskと残件
+
+既存task `単発案件の応募・納品を進める`（ID `6b05ba93e590819189c44d2e0b766710`）をread-only peekし、`is_enabled=false`、`schedule_status=paused`、次回予定表示 `2026-12-06T09:00:00+09:00` を確認した。設定変更・再開・新規作成はしていない。最新resultは過去run `8c0ee815-6fd8-8329-aa5a-65288bbd746f`（2026-12-05 12:05:41Z完了）に紐づき、delivery statusはunknown。本巡回から対外送信はしていない。
+
+STOP・HOLD50維持。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は訂正原典なしで未解決のまま扱う。B04/B06のowner/claim・注文から受領/QAまでの原票、item08 B01–B15の行別一次原典、Clarify #4/#5/#6の証跡、P210/P283等の訂正原典、Windows原票群1–11とCMD1020/1021、B51通常laneの現行ref・業務原票、P291のCORE後着収載、既存jobの履歴・recipient receipt・宛先側照合、Shufti回答/到達は未取得または未確認。推測で補っていない。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。
+
+**やりのこしたことは？（巡回480）** 自部門P466のHQ直接収載・独立業務検証とHQ/Build記載差の訂正原典、P210 cutoff不一致とClarify項目4の権威原典、B04/B06・item08の原票、Clarify #4/#5/#6証跡、P210/P283等の訂正原典、Windows原票群1–11とCMD1020/1021、B51通常lane、P291のCORE後着収載、既存jobの履歴・receipt/ACK/宛先側照合、Shufti回答/到達が未取得・未確認。
