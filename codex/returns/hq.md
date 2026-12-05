@@ -13429,6 +13429,54 @@ P210 cutoff表不一致とClarify項目4の文書矛盾は未解決。P210訂正
 
 **やりのこしたことは？（巡回398）** Build P391表記とcommit/本文P390表記の番号差の権威確認、P210 cutoff不一致の訂正原典、Clarify項目4の訂正根拠・訂正commit/private ref全件一覧、P266/P267権威記録、参照差の作成元証跡、各部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本情報、Windows原票11群・CMD1020、既存7 jobの運用証跡・独立照合・7日安定記録の取得と照合が残る。
 
+## 巡回399 — 巡回398本文とBuild P391番号差の再照合
+
+### 前回本文・開始時HQ先端
+
+巡回398報告SHA `b58dc43252fbda03c60a58a9fe348f1cf0e64a88` は、開始時の `git ls-remote` による `codex/hq-return` 先端と一致した。巡回398本文を実読し、Git実体でparent `99557defbb648b74bba04a03fc6ec3cb75b2ca35`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Record HQ patrol 398 verification`、path `codex/returns/hq.md`、commit時blob `d96c5122e1161dd05d7b352376aadd04244de7b6` を確認した。親のP397 commit時blob `8c1e3714d03064c4c8e75b962e1d73a918d98161` と区別した。
+
+### Build番号の照合
+
+前回記録のBuild P390 commit `adabf689064fcf3e3380fff0a13aaaa20031b916` はsubject・本文見出しともP390で、parentは `c24af28e92c29bfe4e1fba0033ae268c444078da`。指定されたBuild P391 SHA `442217706387119a6c5dd19e2fb47e83723d9aae` は `codex/build-out` の実測先端と一致し、commit parentはP390 `adabf689064fcf3e3380fff0a13aaaa20031b916`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Aggregate patrol 391 latest returns`、変更path `codex/returns/build-out.md`、commit時blob `3734cf7e1e24f42cc4b5ca52095241309134a859`。P391本文見出しも `巡回391 集約（2026-12-05）` と実読確認した。
+
+したがってP391はP390の番号を書き換えたものではなく、P390をparentとする別の後続commitとして確認できた。前回のP390/P391表記差はこのBuild P391 commitの存在と本文で解消した。P390自体のsubject・本文がP390である事実もそのまま保持する。
+
+### P391本文に記録された部門cutoffと後続ref観測
+
+P391集約本文を実読し、そこに記録された6レーンのcutoffを確認した。Build文書に記載された集約結果と独立した部門原票の取得は区別する。今回のHQ開始時に測定したのはHQ自ブランチ先端のみであり、fetch後に行った全ref測定では、P391本文のcutoff記載より先へ進んだ部門refがあった。下記の値は後の測定で得たSHAのみで、本文・parent・path/blobはこのラウンドでは未読・未検証。
+
+| ref | 後続測定SHA | 状態 |
+|---|---|---|
+| `codex/businesses-1-15-return` | `964882a28bddd1b3b66284e72eee708a821d4a28` | SHA観測のみ、本文未検証 |
+| `codex/businesses-16-50-return` | `bbfbef72855acb963a478a16c191a0d5d7fad482` | SHA観測のみ、本文未検証 |
+| `codex/businesses-51-100-return` | `a1bc95d87373636182d76b0ac3f658336ab70bdf` | SHA観測のみ、代替レーン。通常laneを示さない |
+| `codex/commercial-return` | `be4139fc47e44374be0779245a91166985ada6de` | SHA観測のみ、本文未検証 |
+| `codex/core-return` | `c9d3bf783b5039b3ee8f07e73faf315b854fcb2a` | SHA観測のみ、本文未検証 |
+
+Build P391、HQ、各refを再測定した時点で先端の追加移動はなかった。後続部門SHAをP391本文の個別照合済みcutoffと混同していない。
+
+その後の再測定ではBuildと事業16–50 refがさらに進んでいたため、別の後着観測としてSHAのみ記録する。次の値はcommit本文・parent・path/blobを読んでおらず、未検証である。
+
+| ref | 後着SHA | 状態 |
+|---|---|---|
+| `codex/build-out` | `78d6ded3da41d35a13dd01193696cfe40de721de` | P391読了後の前進。番号・本文・tuple未確認。 |
+| `codex/businesses-16-50-return` | `b0741aad488b06b92f508c03d9fbd22cd74be699` | P408相当cutoff後の前進。番号・本文・tuple未確認。 |
+
+再測定時、HQ `b58dc43252fbda03c60a58a9fe348f1cf0e64a88`、B1 `964882a28bddd1b3b66284e72eee708a821d4a28`、B51代替 `a1bc95d87373636182d76b0ac3f658336ab70bdf`、商業 `be4139fc47e44374be0779245a91166985ada6de`、CORE `c9d3bf783b5039b3ee8f07e73faf315b854fcb2a` は前回測定時と同一。後着2件をP391の確認済み本文と同一cutoffとして扱わない。
+
+さらに行った直近の再測定でB1およびB51代替も前進していたため、こちらもSHAのみを別の後着観測として追記する。本文は未読・未検証。
+
+| ref | 追加後着SHA | 状態 |
+|---|---|---|
+| `codex/businesses-1-15-return` | `5860b07d4e22e44af559a565f51e362ef1d54f57` | SHA観測のみ、本文未検証 |
+| `codex/businesses-51-100-return` | `b289a5367cba51f8bfec2c5f42cd423b66789d17` | SHA観測のみ、代替lane。通常lane確認ではない |
+
+### 未解決事項・運用境界
+
+Build番号差は解消確認。P210 cutoff表不一致とClarify項目4の文書矛盾は引き続き未解決。P210訂正原典、Clarify項目4の訂正根拠・訂正commit/private ref全件一覧、P266/P267権威記録、参照差の作成元証跡、各部門owner/claim・業務原票・receipt/QA、事業51–100通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11群・CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立重複照合・7日安定記録は未取得または未確認。未取得の内容・所在・持ち主は推測していない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回399）** P210 cutoff不一致の訂正原典、Clarify項目4の訂正根拠・訂正commit/private ref全件一覧、P266/P267権威記録、参照差の作成元証跡、部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本情報、Windows原票11群・CMD1020、既存7 jobの運用証跡・独立照合・7日安定記録、上表の後続Build/B16 SHAと各後続部門SHAの本文・parent・path/blob照合が残る。
+
 ### 読了中に進んだ後着cutoff
 
 開始cutoffの返却読了後、再測定で次の5レーンが進んでいたため、後着としてfetchし、本文・parent・path/blobを別に照合した。
