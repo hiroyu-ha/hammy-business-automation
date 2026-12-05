@@ -1893,3 +1893,7 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回387照合：6レーン本文とtupleを確認。HQ P392のP386記載は未検証と区別。独立業務原票・owner/claim/receipt/QAは未取得のまま、判定変更・PASS格上げなし。強化14は読了差分で非該当。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。
 
 巡回387読了後に観測したB1 `62f5137f085c6bc980d8d0709e380479467f8e6d` とB16 `d99104cb22bbbb8cbcac27ff41ab9e611bd78c6c` はSHAのみ・本文未読未検証で別cutoffに分離。詳細：`codex/returns/build-out.md` 巡回387。
+
+巡回388照合：6レーン本文・Git tupleを確認。HQ P392の商業P386記載は独立ref先端がなく未検証。独立原票/owner/claim/receipt/QAは未取得のまま。強化14は読了差分で非該当。読了後4 refはSHAのみ。判定/PASS変更なし、CMD1020 BLOCKED、STOP/HOLD50維持。
+
+巡回388読了後観測のHQ `1347033d5ff071c780c5e70bdeaa624694ab836c`、B1 `378b40ef45d2081ea0bc31ff850c5cc9b78243b9`、B16 `9dc844b5c2c1900bdbc0b19d4910c7b394077214`、B51代替 `1dc65039be5743ac36a2d15adacff683a72a4874` はSHAのみ・本文未読未検証。詳細：`codex/returns/build-out.md` 巡回388。

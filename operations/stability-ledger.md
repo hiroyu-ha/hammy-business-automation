@@ -2516,3 +2516,9 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 6レーン本文/Git tuple照合。7日安定を裏付ける新規独立run/receipt/audit/宛先照合なし、安定日数加算なし。job/設定変更なし。読了後B1/B16 SHAのみ前進は未検証。STOP/HOLD50維持。
 
 巡回387読了後に観測したB1 `62f5137f085c6bc980d8d0709e380479467f8e6d` とB16 `d99104cb22bbbb8cbcac27ff41ab9e611bd78c6c` はSHAのみ・本文未読未検証で別cutoffに分離。詳細：`codex/returns/build-out.md` 巡回387。
+
+### 巡回388
+
+6レーン本文とtupleを照合。独立run/receipt/audit/宛先照合による7日安定の新規根拠なし、加算なし。job/設定変更なし。読了後4レーンSHA前進は未検証。STOP/HOLD50維持。
+
+巡回388読了後観測のHQ `1347033d5ff071c780c5e70bdeaa624694ab836c`、B1 `378b40ef45d2081ea0bc31ff850c5cc9b78243b9`、B16 `9dc844b5c2c1900bdbc0b19d4910c7b394077214`、B51代替 `1dc65039be5743ac36a2d15adacff683a72a4874` はSHAのみ・本文未読未検証。詳細：`codex/returns/build-out.md` 巡回388。
