@@ -1905,3 +1905,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回391：6部門の各本文/Git tupleを照合。独立業務原票・owner/claim・receipt/QA等は未取得。P210/Clarify #4未解決、商業P386未検証。チェック判定/PASS変更なし。CMD1020 BLOCKED、STOP/HOLD50維持。
 
 巡回392：6部門本文/Git tupleを照合。業務原票・owner/claim・receipt/QA等の不足は未解消。P210/Clarify #4未解決、商業P386未検証、CMD1020 BLOCKED。チェック判定/PASS変更なし。強化14非該当、STOP/HOLD50維持。
+
+巡回393：6部門本文とGit tupleを照合。P210/Clarify #4未解決、業務原票・owner/claim・receipt/QA不足は継続、商業P386未検証。読了後B16先端は本文未読。チェック判定/PASS変更なし。強化14非該当、STOP/HOLD50維持。

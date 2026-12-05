@@ -933,3 +933,42 @@ P210 cutoff表不一致とClarify項目4は未解決のまま。訂正原典、C
 読了後に `git ls-remote` でBuildおよび6部門refを再測定し、全て開始時の読了cutoffから変化なし。読了後のSHAのみ・本文未読/未検証の追加進行はない。
 
 **やりのこしたことは？（巡回392）** Build P391と本文/commit P390の番号差の権威確認、P210 cutoff訂正原典、Clarify項目4の訂正根拠・訂正commit/private ref全件一覧、P266/P267等の権威記録と参照差の作成元証跡、商業P386の独立ref/完全tuple、部門owner/claim・業務原票・receipt/QA、B51通常lane、Windows原票11群/CMD1020証跡、既存7 jobの履歴/receipt/設定監査/宛先側独立照合、7日安定記録、商業tracker正本/custodian/公式照合日の取得・照合が残る。
+
+## 巡回393 集約（2026-12-05）
+
+### 巡回392本文の強化14ゲートとBuild先端照合
+
+巡回392完了本文（Build報告SHA `78d6ded3da41d35a13dd01193696cfe40de721de`）を実読。本文は最新活動の強化14を非該当と記録し、対象語を活動主題として含めていないことを確認した。したがって集約を続行した。開始時 `git ls-remote` の `codex/build-out` は `78d6ded3da41d35a13dd01193696cfe40de721de` で、報告SHAと一致。Git実体はparent `442217706387119a6c5dd19e2fb47e83723d9aae`、subject `Aggregate patrol 392 latest returns`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 指定6部門SHAと開始時cutoff本文/Git tuple
+
+開始時にBuildと6部門refを `git ls-remote` で再実測してからfetchした。指定された6 SHAはすべてその時点の対応ref先端と一致した。各返却の本文、parent、path/blobを実読・実体照合した。
+
+| レーン／cutoff | commit — parent | path — commit時blob | 本文照合 |
+|---|---|---|---|
+| HQ P399 | `a90e63a60ac262a9de813af967823e61f5e64411` — `b58dc43252fbda03c60a58a9fe348f1cf0e64a88` | `codex/returns/hq.md` — `2f73c9b78fe382faddcbc54501ae89f03999caec` | P399はP398本文を照合し、Build番号差と後続refの観測を記録。P210/Clarify #4と証跡は未解決/未取得。 |
+| 事業1–15 P410 | `5860b07d4e22e44af559a565f51e362ef1d54f57` — `964882a28bddd1b3b66284e72eee708a821d4a28` | `codex/returns/businesses-1-15.md` — `8d7942d2ef8c3f878bef6a732d67d1cadf964e32` | P410自己点検本文・tupleを照合。原票・owner/claim・receipt/QA等未取得。P210/Clarify #4未解決。 |
+| 事業16–50 P410相当 | `b0741aad488b06b92f508c03d9fbd22cd74be699` — `bbfbef72855acb963a478a16c191a0d5d7fad482` | `codex/returns/businesses-16-50.md` — `43ee1b6cc1f75c4ee0ea3263c52dc4c82a7de770` | P410相当自己点検本文・tupleを照合。P374/P373、P385/P386番号・収載差は未解決。新しい一次原票・訂正原典・独立証跡なし。 |
+| 事業51–100代替 P455相当 | `b289a5367cba51f8bfec2c5f42cd423b66789d17` — `a1bc95d87373636182d76b0ac3f658336ab70bdf` | `codex/returns/businesses-51-100.md` — `3ed5386e874097349d371169684cd86302e98da6` | P455相当本文でP454を照合。代替laneのみ。通常laneの独立ref/本文、事業原票・受入証跡は未確認。 |
+| 商業 P401 | `865a6df44b571593d8c67d908f4a483952a796cb` — `be4139fc47e44374be0779245a91166985ada6de` | `codex/returns/commercial.md` — `dd94fa39011c5d366f69679d1f9af30bff78cf9e` | P401本文でP400を照合。番号/subject/見出し差を維持。tracker正本/custodian/公式最新照合日原票未取得。 |
+| CORE P422 | `9d107a93c4208574cb671c5d37265071966a222d` — `c9d3bf783b5039b3ee8f07e73faf315b854fcb2a` | `codex/returns/core.md` — `635339e44fe3e748abe58ff9ed794f69bc536109` | P422 intake本文を照合。Windows原票11群とprivate manifest/receipt未受領・未確認、CMD1020 `BLOCKED`。 |
+
+6差分に対する強化14語検索は0件。巡回392本文と今回の実読差分の範囲で強化14非該当。
+
+### Build番号表記差 P391/P390
+
+巡回392本文で引き継いだ差は、HQ P399の再照合記録とBuild Git実体で確認した。Build P390 commit `adabf689064fcf3e3380fff0a13aaaa20031b916` はsubject・本文見出しともP390。Build P391は別commit `442217706387119a6c5dd19e2fb47e83723d9aae` で、P390をparentとし、subject `Aggregate patrol 391 latest returns`、Build本文見出しもP391。したがってP391はP390の番号訂正ではなく後続commitとして確認でき、HQ P399も差異をこの形で解消したと記録している。P390表記自体は変更しない。
+
+### 商業P386の未検証状態・未解決事項
+
+商業P386 SHA `b772f06f5a3f9da7226a530704e652e5e0eb0daa` は今回の `git ls-remote` 全refにも先端として現れず、独立ref先端を確認できない。履歴上の到達可能性を独立照合とみなさず、未検証を維持する。P210 cutoff表不一致とClarify項目4の文書矛盾も未解決。訂正原典・private全ref inventory、部門owner/claim・業務原票・receipt/QA、B51通常lane、Windows原票11群とCMD1020 issuer/execution/receiver証跡、既存7 jobの履歴/receipt/設定監査/宛先側独立照合、7日安定記録、商業tracker正本/custodian/公式照合日は未取得または未確認。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
+
+### 読了後ref再測定
+
+読了後 `git ls-remote` で再測定し、事業16–50 refが `67a1d33ccb1d4f1397280d2131a971f2d8391444` へ進んでいた。fetch・本文読了は行わず、SHAのみ・本文未読・未検証として分離する。他5部門とBuildは開始cutoffから変化なし。
+
+| ref | 読了後SHA | 状態 |
+|---|---|---|
+| 事業16–50 | `67a1d33ccb1d4f1397280d2131a971f2d8391444` | SHAのみ、本文・親・path/blob未読/未検証 |
+
+**やりのこしたことは？（巡回393）** P210 cutoff表の訂正原典、Clarify #4の文書矛盾訂正根拠・訂正commit/private全ref inventory、商業P386独立ref/完全tuple、部門別owner/claim・業務原票・receipt/QA、事業51–100通常lane、Windows原票11群/CMD1020 issuer/実行/受領証跡、既存7 jobの履歴/receipt/監査/宛先側独立重複照合、7日安定記録、商業tracker正本/custodian/公式照合日の取得・照合が残る。事業16–50の読了後SHA `67a1d33ccb1d4f1397280d2131a971f2d8391444` は本文未読・未検証。

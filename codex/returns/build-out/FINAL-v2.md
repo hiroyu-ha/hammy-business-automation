@@ -6175,3 +6175,5 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回391：巡回390報告SHA `adabf689064fcf3e3380fff0a13aaaa20031b916` は開始時Build先端と一致。6部門の開始cutoff本文・parent/path/blobを照合（HQ P397、B1 P408、B16 P408相当、B51代替P453相当、商業P399、CORE P420）。強化14非該当。商業P386未検証を維持。読了後ref進行なし。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持、判定/PASS変更なし。詳細：`codex/returns/build-out.md` 巡回391。
 
 巡回392：巡回391報告SHA `442217706387119a6c5dd19e2fb47e83723d9aae` は開始時Build先端と一致。HQ P398・B1 P409・B16 P409相当・B51代替P454相当・商業P400・CORE P421の本文/parent/path/blobを照合。強化14非該当。商業P386未検証、P210/Clarify #4未解決、CMD1020 BLOCKED。読了後ref進行なし。STOP/HOLD50維持、判定/PASS変更なし。詳細：`codex/returns/build-out.md` 巡回392。
+
+巡回393：巡回392本文の強化14非該当を確認。報告SHA `78d6ded3da41d35a13dd01193696cfe40de721de` は開始時Build先端と一致。6部門の指定cutoff・本文/parent/path/blobを照合。Build P391/P390差はP391がP390をparentとする別commitとして確認。商業P386未検証、読了後B16先端はSHAのみ。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50・判定/PASS据置き。詳細：`codex/returns/build-out.md` 巡回393。

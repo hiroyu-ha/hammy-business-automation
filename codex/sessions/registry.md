@@ -4160,3 +4160,7 @@ Build前回SHAと開始時先端は一致。6レーン最新本文・parent/path
 ### 巡回392 集約記録（2026-12-05）
 
 前回Build報告SHAは開始時先端と一致。6部門の開始cutoff完了本文・parent/path/blobを照合。Build番号差（指示P391／本文・commit P390）を保持。強化14非該当。商業P386未検証、読了後進行なし。詳細：`codex/returns/build-out.md` 巡回392。
+
+### 巡回393 集約記録（2026-12-05）
+
+巡回392完了本文の強化14非該当を確認して続行。前回Build SHAは開始先端と一致。6部門の本文/parent/path/blob照合済み。HQ P399およびGit実体でBuild P391/P390を別commitとして整理。商業P386未検証。読了後B16はSHAのみ・未検証。詳細：`codex/returns/build-out.md` 巡回393。
