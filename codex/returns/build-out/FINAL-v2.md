@@ -6343,3 +6343,6 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回467：開始Build `cf21e2bdbd85eae618bae7fd50f8f9fa11e5d9f7` は巡回466報告と一致。指定6レーン本文・Git tupleを照合し、466でSHA-onlyだった6件の本文照合を完了。強化14非該当。SHA出所差とHQ/P466差は未解決。読了後のB51代替・商業・COREはSHA-only・本文未検証。P210/Clarify #4未解決。詳細：[巡回467](patrol-467.md)。
 コミット前再測定でHQ `f1a76e3bf6ccf62846049d7c2399ea5a3eace82c` とB16 `05bf2a51db081918c06bda976525760e60827eb7` も進行。SHA-only・本文未検証。
 最終コミット直前にB1 `7c3cf4a0bab7e436b3dc889b8e1980e66d118e1c` も進行。最終後着6レーンrefはSHA-only・本文未検証。
+巡回468：開始Build `93125f6388bd9ed38e28405717487c97d782e05a` は巡回467報告と一致。6レーンの本文・Git tupleを照合し、467後着6件を本文確認済みに更新。強化14非該当。SHA出所差、P466/HQ差、P210/Clarify #4は未解決。締切後の先端前進なし。詳細：[巡回468](patrol-468.md)。
+コミット前再測定でB51代替 `13e1a794de2b98a4a7b9115dd062dc5037c86570`、商業 `e7898988f8b934a3bdb2457490fed834e7ee201b` が前進。SHA-only・本文未検証。
+最終コミット前にCORE `ab30097c654fe5ec4fbff5824538006e4c61b5b0` も前進。後着B51代替/商業/COREはSHA-only・本文未検証。
