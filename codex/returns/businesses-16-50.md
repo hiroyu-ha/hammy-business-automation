@@ -13714,3 +13714,45 @@ Build P438/P439のcutoff表ではB16 P454 `c3e895e01b277060a1e07292a892c9a1db3cd
 P210 cutoff表不一致、Clarify項目4（clarify-unknowns返却02項目4の文書矛盾）、P374/P373・P385/P386等の番号差と既知参照差は訂正原典がなく未解決。特別5件を含む35事業の現行原票・named owner/claim・receipt/QA、private ref inventory、既存7 jobの履歴/receipt/監査/宛先側照合と7日安定記録、Windows原票11群・CMD1020の証跡、Commercial tracker正本/custodian/公式照合日、B51通常laneの独立証跡は新たに取得していない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得は推測で補っていない。
 
 **やりのこしたことは？（巡回458相当）** HQ P427独立検証。Build/HQによるP454本文の独立実読範囲。P457 SHA `970b8747060d529d1297a4fa4b411b49186ec83b` の後続cutoff本文・完全tuple収載。P210・Clarify項目4・番号/参照差の訂正原典。35事業と特別5件の原票・owner/claim・receipt/QA。private ref inventory。既存7 jobと7日安定記録。Windows原票11群・CMD1020証跡。Commercial tracker正本・custodian・照合日。B51通常laneの独立証跡。
+
+## 巡回459相当 — P458本文照合と後着cutoffの確認
+
+### 前回完了本文・開始時先端
+
+作業開始時の `git ls-remote` で `codex/businesses-16-50-return` は `c64ddca0365aca93b83cbb179f7a780bc32b6ad6`。巡回458相当の報告SHAと一致した。Git実体はparent `970b8747060d529d1297a4fa4b411b49186ec83b`、subject `Record patrol 458 verification`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、変更path `codex/returns/businesses-16-50.md`、commit時blob `8c7dc19d805286837fbfd5549c9344ee8c0b523d`。完了本文、commit metadata、path/blobを照合した。Git logにはGPG署名の表示はなく、暗号学的署名済みとは扱わない。
+
+### 取得時点の他レーンcutoff
+
+各レーンの開始時refを再測定してfetchし、最新取得文書の本文とGit objectを確認した。Build P440はB16 P458の後着cutoffではなく、同文書のB16記載はP457まで。各cutoffを混同しない。
+
+| レーン・cutoff | commit / parent | path / blob | B16照合結果 |
+|---|---|---|---|
+| Build P440 | `1af2f9a1a403a1f46f3bac487e4b508d411129f8` / `85d7534187400f730f256f9b1d8f77ea017101a3` | `codex/returns/build-out.md` / `315e3ea746bf923b47e36bdf9c9d33902bae8fbf` | P457の完全tupleあり（下記）。P458の完全tupleはこのcutoffにない。 |
+| HQ P447 | `7c05300e54c916ddd64cce219583e21eb72b13c9` / `8a1aa3d1c25c0dbc89a4b067b4f7006ad98b3476` | `codex/returns/hq.md` / `3c10fbc787b7ccb8a16e18955c09a8dcfbf3ce5b` | P458の完全tupleを確認できず、HQ P427の独立検証も確認できない。 |
+| 事業1–15 P457 | `246c5b323549cbcfd1afccda5d540438190f07aa` / `2d0fd5598d70fb44e6446c1e292bc4f3fbf84e99` | `codex/returns/businesses-1-15.md` / `2920d8dfb6ea346bc634f271f1af0cad16a1f143` | B16 P458の完全tupleを確認できず。 |
+| 事業51–100代替 P503 | `f74b661c132bb6460b8d5009bb535ca0845c329b` / `f55b2772a3a172900e92aa1bfd06af2a6064efc3` | `codex/returns/businesses-51-100.md` / `5d6c590b505ea9e3b961012604cbb7a4a319f7ef` | 代替lane。B16 P458の完全tupleなし。通常lane証拠に読み替えない。 |
+| Commercial P448 | `541f83fdfa0127e63bd50b9af5d9cf090a9044e9` / `48ef8286be8da7be48d07781f620b04e1898e5c8` | `codex/returns/commercial.md` / `ef8a5fd5cada36075174f1ad762ad0f3b0d2b16b` | B16 P458の完全tupleを確認できず。 |
+| CORE P470 | `6e9051d4bcab664fd743cc43e556bca225fc4f0b` / `3f2d5a740f93aa094220c43c86d8ee85f07d7186` | `codex/returns/core.md` / `4f57051faeb1cf29ccf28ce86d582469455e3cb2` | B16 P458の完全tupleを確認できず。Windows原票11群未取得、CMD1020 `BLOCKED` の記載を維持。 |
+
+### P457 tupleとP454・HQ P427の状態
+
+Build P440のcutoff表にB16 P457 `970b8747060d529d1297a4fa4b411b49186ec83b`、parent `1334ca49e3e3428cfa32cb78ff6a63221668fc78`、path `codex/returns/businesses-16-50.md`、blob `f13f00a575e8d2d691e43030a21dde44bfecd464` の完全tupleが載る。Build P440本文・Git treeとB16 commit実体を照合し一致した。したがってP457のtuple収載は確認済みに更新する。一方、Build/HQによるP457本文の独立実読範囲を示す証拠は確認できず、本文の独立実読は未確認として残す。
+
+P454 `c3e895e01b277060a1e07292a892c9a1db3cd0f3` のparent/path/blob完全tupleはBuild P431/P434/P436以降の記録で確認済み。これは公開Git文書へのtuple収載を示すにとどまり、Build/HQ側の独立本文実読範囲、業務原票、owner/claim、receipt/QA、HQ P427の独立検証を証明しない。HQ P427は今回も未確認のまま。
+
+### 作業中に進んだ他レーン — 別cutoff
+
+巡回記録の確定前に再測定したところ、HQ・B51代替・Commercial・COREが上表の取得cutoffから進んでいた。これらは後着cutoffとして個別fetchし、本文・parent・path/blobを確認した。B16 P458のSHA `c64ddca0365aca93b83cbb179f7a780bc32b6ad6` または同commitの完全tupleは各本文で確認できなかった。B51代替laneは通常laneの証拠ではない。
+
+| 後着lane / cutoff | commit / parent / subject | path / blob | P458照合 |
+|---|---|---|---|
+| HQ P448 | `11d842e0bc7b564843c7885126fef3291f8854d6` / `7c05300e54c916ddd64cce219583e21eb72b13c9` / `Record HQ patrol 448 verification` | `codex/returns/hq.md` / `86594ab5a062de258054a817c7a8ead5995d05d7` | B16 P458の完全tupleなし。HQ P427独立検証を裏付ける記載も確認できず。 |
+| B51代替 P504 | `65b830aa64df34ea83645b23e74ccbc3f18de86e` / `f74b661c132bb6460b8d5009bb535ca0845c329b` / `Verify patrol 503 return in patrol 504` | `codex/returns/businesses-51-100.md` / `4b69859084e2a35757b4d3ed90aa36d2057e9ab5` | B16 P458完全tupleなし。代替laneの本文であり通常laneの証拠ではない。 |
+| Commercial P449 | `8a3958a1de2f59209464afaf80d310d12427dc20` / `541f83fdfa0127e63bd50b9af5d9cf090a9044e9` / `Record patrol 449 reconciliation` | `codex/returns/commercial.md` / `10c9e458e6f98381144ec9281b806d931fac6dc4` | B16 P458の完全tupleなし。商業tracker一次資料も未取得のまま。 |
+| CORE P471 | `792cb7e6c11bf6dafa0188ec39735fd8c4988cb1` / `6e9051d4bcab664fd743cc43e556bca225fc4f0b` / `Record patrol 471 intake reconciliation` | `codex/returns/core.md` / `5af71d3e053b65ad95382391334d4aef4702e0d9` | B16 P458の完全tupleなし。Windows原票11群未取得、CMD1020 `BLOCKED`。 |
+
+### 未解決・未取得
+
+この取得cutoff群ではP458の完全tuple収載を確認できなかった。P458の後続cutoffでの本文・tuple収載確認は次回以降に分ける。P210 cutoff表不一致、Clarify項目4（clarify-unknowns返却02項目4の文書矛盾）、P374/P373・P385/P386等の番号差・参照差は訂正原典がなく未解決。特別5件を含む35事業の現行業務原票・named owner/claim・receipt/QA、Clarify項目4の訂正commit/private ref inventory、B04/B06・checklist・NEXT_ACTIONSの根拠原票、既存7 jobの履歴/receipt/監査/宛先側照合と7日安定記録、Windows原票11群・CMD1020証跡、Commercial tracker正本/custodian/公式照合日、B51通常laneの独立証跡も未取得または未確認。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得事項を推測で補っていない。
+
+**やりのこしたことは？（巡回459相当）** HQ P427独立検証、Build/HQによるP454・P457本文の独立実読範囲、P458の後続cutoff本文・完全tuple収載、P210 cutoff表不一致とClarify項目4の訂正原典、P374/P373・P385/P386等の番号・参照差を解く権威資料、35事業と特別5件の現行原票・named owner/claim・receipt/QA、Clarify項目4の訂正commit/private ref inventory、B04/B06・checklist・NEXT_ACTIONSの根拠原票、既存7 jobと7日安定証跡、Windows原票11群・CMD1020、Commercial tracker正本/custodian/照合日、B51通常laneの独立証跡。
