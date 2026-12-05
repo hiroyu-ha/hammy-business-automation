@@ -6223,3 +6223,5 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回415（2026-12-05）：巡回414報告SHA `7f781a7f86939a2d19b60f277714a2d00ade6b66` は開始時Build先端と一致。HQ P421、B1 P431、B16 P432相当、B51代替P477相当、商業P422、CORE P444の本文・parent・path/blobを照合。強化14非該当。読了後B1 `98799aba25956309f937899948555ac007164935` とB51代替 `30e4cc862b3313beafab7dfec5ece5f419a02dec` へ進行、SHAのみ・本文未読・未検証。B16の巡回番号差、P391/P390、P210、Clarify #4、商業P386/P412/P417差、CORE P433/P432差は未解決。Windows11群Not retrieved、CMD1020 BLOCKED、STOP/HOLD50維持。詳細：`codex/returns/build-out.md` 巡回415.
 
 巡回416（2026-12-05）：巡回415報告SHA `9aef208cfbeecf4e9d55f861fab0665f4e561e1a` は開始時Build先端と一致。HQ P422・B1 P432・B16 P433相当・B51代替P478相当・商業P423・CORE P445の本文/parent/path/blobを照合。巡回415でSHA-onlyだったB1・B51代替本文を今回照合。強化14非該当。読了後のHQ/B51代替/商業/CORE refはSHAのみ・未検証。P210、Clarify #4、P391/P390未解決、商業P386未検証。詳細：`codex/returns/build-out.md` 巡回416.
+
+巡回417（2026-12-05）：巡回416報告SHA `1f43e6a55c26ec629e4825d5196729a749524daf` は開始時Build先端と一致。HQ P423、B1 P433、B16 P434相当、B51代替P479相当、商業P424、CORE P446の本文・parent・path/blobを照合。416でSHA-onlyだったHQ/B51代替/商業/CORE本文を確認。強化14非該当。読了後進行refなし。P210、Clarify #4、P391/P390未解決、商業P386未検証。詳細：`codex/returns/build-out.md` 巡回417.
