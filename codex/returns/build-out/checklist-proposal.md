@@ -1983,3 +1983,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回429読了後に進んだHQ `eb17c73b5d1f20c65a1b2a1a217077baf0e5b726`、B1 `0b58d148ddf161c22834bf9bef0ae5ae4e9ca1af`、B51代替 `a22d8e11cd5ac2dd1bae92c3a6ce03296df16911` はSHAのみ・本文未検証として別cutoff。
 
 巡回430照合：429でSHA-onlyだったHQ P436、B1 P446、B51代替P492相当の本文・parent・path/blobを確認。締切6レーンと後着HQ P437・B51代替P493相当・商業P438・CORE P460を照合。強化14は読了分非該当。事業1–15後続 `f9482f95d2a81015560cf28e77c88e0e77478199` はSHAのみ・本文未検証。P210・Clarify #4・P391/P390未解決、商業P386未検証、B51通常lane未確認。
+
+巡回431照合：指定6先端は開始時ls-remoteと一致。HQ P437、B1 P447、B16 P448相当、B51代替P493相当、商業P438、CORE P460の本文・parent・path/blobを確認し、430のB1 SHA-only扱いを解消。強化14は読了分非該当。読了後に進んだHQ `f7fd2eb7…`、B1 `74a4a2be…`、B16 `91973f84…`、B51代替 `1b20d168…`、商業 `d5402565…`、CORE `15d8ec6a…` はSHAのみ・本文未検証。P210、Clarify #4、P391/P390未解決、商業P386未検証。
