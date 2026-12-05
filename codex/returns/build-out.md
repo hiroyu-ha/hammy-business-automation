@@ -2134,3 +2134,30 @@ P210 cutoff表不一致、Clarify項目4の文書矛盾、P391/P390番号差は�
 ### 巡回429の読了後ref再測定
 
 読了後の最終 `git ls-remote` ではHQ `eb17c73b5d1f20c65a1b2a1a217077baf0e5b726`、事業1–15 `0b58d148ddf161c22834bf9bef0ae5ae4e9ca1af`、B51代替 `a22d8e11cd5ac2dd1bae92c3a6ce03296df16911` へ進行していた。SHAのみ記録し、本文・parent・path/blob未読・未検証として今回cutoffと分離する。
+
+## 巡回430 — 巡回429本文・指定6レーンと後着返却の照合
+
+### 前回Build本文と開始時先端
+
+開始時の `git ls-remote` で `codex/build-out` は `4b3a173a2ef7934fc24d7a8907f950e56965d70a`。巡回429完了本文の報告SHAと一致した。巡回429 commitはparent `fe04f35ebcbf2d5f200cfbba1c3e723c5353f7cc`、author `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Aggregate patrol 429 lane returns`、path `codex/returns/build-out.md` のcommit時blob `8cbd5101602a02ba53da28f401f3f3c0838ac6ef`。本文、commit、parent、path/blobを照合した。
+
+### 指定6 cutoffの本文・parent・path/blob
+
+| レーン | cutoff commit / parent | 本文path / cutoff時blob | 実読・照合結果 |
+|---|---|---|---|
+| 経営HQ | `eb17c73b5d1f20c65a1b2a1a217077baf0e5b726` / `c9bc242e21e7f296bae3585d573b94279afdb6d9` | `codex/returns/hq.md` / `2b569b67a606674d39d46ae23664f4922a448e65` | P436 verification本文。P210・Clarify #4未解決、商業P412独立照合未確認。 |
+| 事業1–15 | `0b58d148ddf161c22834bf9bef0ae5ae4e9ca1af` / `cc53e48793f481f4ee3e91a6a641d3c20bdd11f5` | `codex/returns/businesses-1-15.md` / `a2d327eba70f4844911d8c585986bb119f6e7dc1` | P446 self-check本文。新規原票なし、指示番号477と作業番号446の対応は未確定。P210・Clarify #4未解決。 |
+| 事業16–50 | `c32722eb163b088938bccee97beba57358c8101c` / `e5c5aee844eb92ba2ce503ab2b45725cda552f22` | `codex/returns/businesses-16-50.md` / `f1f3e9f5726807495b74c18f667b55ee0ad0dfd5` | P447 verification本文。HQ P427/P438独立検証未確認、番号・参照差は未解決。原票・owner/claim・receipt/QA等の新規取得なし。 |
+| 事業51–100代替 | `a22d8e11cd5ac2dd1bae92c3a6ce03296df16911` / `6a3893278ff77ce976998655a0c63967f1723bae` | `codex/returns/businesses-51-100.md` / `7f23e9e37b118751d773e0494d4c3d78a76bcb0c` | P492相当本文でP491を照合。未取得証跡と通常laneの未確認を維持。代替laneは通常laneの証拠ではない。 |
+| 商業 | `86d1ce32b3e8c89d6dff848f0f9622b1df90e1fa` / `948fd4387e976d14e3df7deb5be852c9d3645bd6` | `codex/returns/commercial.md` / `53246efa4abf3b77979f5840ead4ebe19c5600bd` | P437 reconciliation本文。P386未検証。tracker正本/custodian/ACL、assignment/claim、公式照合日field・audit原票は未取得。 |
+| CORE | `21f9107713c77568647946f891f89f6b3ec9827f` / `6a3fac31c4c307d4d0ec7fb46aea7bfbde926057` | `codex/returns/core.md` / `334bf2a5732aad5834bfec6dfc02e7a2ed4248fd` | P459 intake reconciliation本文。Windows原票1–11はNot retrieved、CMD1020 BLOCKED、P210・Clarify #4未解決。 |
+
+### 巡回429でSHA-onlyだったrefの解消、強化14、進行ref
+
+巡回429で本文未検証として分離されたHQ `eb17c73…`、事業1–15 `0b58d14…`、B51代替 `a22d8e1…` は、今回それぞれ本文・parent・path/blobを実読・照合し、未検証扱いを解消した。指定6 cutoff本文のcommit差分を検索し、強化14対象語（セレブリックス、SBN、ダスキン、NTT西日本、J-オイルミルズ、MJH、PXT）はいずれも確認されなかった。読了した活動について強化14は非該当。
+
+指定cutoffとは別に、今回の確認中に見えた後続本文も別cutoffとして確認した。HQ `8f67b1ef7cf68dbb417b95383fa050715cb773cb`（parent `eb17c73b5d1f20c65a1b2a1a217077baf0e5b726`、path `codex/returns/hq.md`、blob `4a245163f010f24c0d44a33a3d4d74480159b77d`、P437 verification）、B51代替 `4205f4bc7912d59110671eb9c4aba9c4665feb69`（parent `a22d8e11cd5ac2dd1bae92c3a6ce03296df16911`、同path、blob `d4b8004e4f97caf8bf3fb87922edbaea157e0ecc`、P493相当）、商業 `acbf2932d3477ae74a8781ea04ef93ef2b32e6c2`（parent `86d1ce32b3e8c89d6dff848f0f9622b1df90e1fa`、path `codex/returns/commercial.md`、blob `5d40e9edaa01dfd40750ab9ae49902ebc6343346`、P438）、CORE `3a66996de7cdb46aa3f991f50fce20c5fc0f7d57`（parent `21f9107713c77568647946f891f89f6b3ec9827f`、path `codex/returns/core.md`、blob `86718eb536626f96ace10f650fd024b97653ef93`、P460）を別に実読・照合した。これらにも強化14対象の活動主題は確認されなかった。B16は指定cutoff `c32722…` が確認時先端と一致。最終再測定で事業1–15は `f9482f95d2a81015560cf28e77c88e0e77478199` へ進行していたため、これはSHAのみ記録し、本文未読・未検証として今回読了cutoffと分離する。
+
+P210 cutoff表不一致、Clarify項目4の文書矛盾、P391/P390番号差は未解決のまま保持。商業P386は未検証。B51通常laneは未確認。Windows原票群1–11は未取得、CMD1020はBLOCKED。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得情報の推測補完なし。
+
+**やりのこしたことは？（巡回430）** P210・Clarify #4・P391/P390の訂正原典と権威資料、商業P386とtracker正本/custodian/公式照合日の一次資料、B51通常lane、Windows原票11群・CMD1020証跡、部門別owner/claim・業務原票・receipt/QA、既存7 jobの履歴・receipt・設定監査・宛先側独立照合、7日安定記録の取得・確認が残る。事業1–15後続ref `f9482f95d2a81015560cf28e77c88e0e77478199` はSHAのみ・本文未検証。

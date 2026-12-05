@@ -4250,3 +4250,5 @@ Build前回SHAと開始時先端は一致。6レーン最新本文・parent/path
 巡回429登録簿追記：Build開始先端 `fe04f35ebcbf2d5f200cfbba1c3e723c5353f7cc` は巡回428報告SHAと一致。HQ `c9bc242e21e7f296bae3585d573b94279afdb6d9`、B1 `cc53e48793f481f4ee3e91a6a641d3c20bdd11f5`、B16 `e5c5aee844eb92ba2ce503ab2b45725cda552f22`、B51代替 `6a3893278ff77ce976998655a0c63967f1723bae`、商業 `948fd4387e976d14e3df7deb5be852c9d3645bd6`、CORE `6a3fac31c4c307d4d0ec7fb46aea7bfbde926057` の本文・parent・path/blobを照合。前回SHA-onlyだった5 refは本文照合済み。強化14は読了分非該当。詳細：`codex/returns/build-out.md` 巡回429。
 
 巡回429読了後ref：HQ `eb17c73b5d1f20c65a1b2a1a217077baf0e5b726`、B1 `0b58d148ddf161c22834bf9bef0ae5ae4e9ca1af`、B51代替 `a22d8e11cd5ac2dd1bae92c3a6ce03296df16911`。SHAのみ取得、本文・親・path/blob未検証。
+
+巡回430登録簿追記：Build開始先端 `4b3a173a2ef7934fc24d7a8907f950e56965d70a` は巡回429報告SHAと一致。指定HQ `eb17c73b…`、B1 `0b58d148…`、B16 `c32722eb…`、B51代替 `a22d8e11…`、商業 `86d1ce32…`、CORE `21f91077…` の本文・parent・path/blobを照合。429でSHA-onlyだったHQ/B1/B51代替を本文確認し未検証扱い解消。後続HQ P437、B51代替P493相当、商業P438、CORE P460も別cutoffとして確認。強化14は読了分非該当。事業1–15 `f9482f95d2a81015560cf28e77c88e0e77478199` は読了後の進行refとしてSHAのみ・未検証。詳細：`codex/returns/build-out.md` 巡回430。
