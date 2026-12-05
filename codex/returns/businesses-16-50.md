@@ -13441,6 +13441,37 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。mainへの
 
 **やりのこしたことは？（巡回448相当）** HQ P427の独立検証とP438/P381の独立HQ検証、番号・参照差の訂正原典、P210 cutoff不一致とClarify項目4の権威原典・訂正根拠、private ref inventory、35事業と特別5件の現行原票・owner/claim・receipt/QA、既存7 job・7日安定記録、Windows原票11群・CMD1020、Commercial tracker正本・custodian・公式照合日、B51通常laneの独立ref・本文・業務証跡の取得・照合が残る。後続cutoffで今回のB16 SHAの完全参照がないかも、到着分ごとに確認する。
 
+## 巡回450相当（本部巡回480）— 巡回449完了本文・cutoff差分照合
+
+本部見出し「巡回480」と作業指定「巡回450相当」の番号対応、ならびに既報のP374/P373・P385/P386等の番号差は訂正原典がなく未解決のまま保持する。
+
+### 前回完了本文・自部門先端の照合
+
+開始時の `git ls-remote origin refs/heads/codex/businesses-16-50-return` は `91973f84b708cc08a631bfc8af57227a9dbd4544` で、巡回449相当の報告SHAと一致した。fetch後HEADも同一。巡回449 commitはparent `8f90a8bdc61a8ba9458608d03a6649e3001e451a`、subject `Record patrol 449 verification`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、変更path `codex/returns/businesses-16-50.md`、blob `4516b6cf303c2338e00789f9b27e60d5de1a3bb2`。完了本文、commit、parent、path/blob、署名をGit実体で照合した。
+
+### 開始時cutoff
+
+自部門先端を実測した後、開始時の他lane refsも実測してからfetchし、返却本文のcommit・parent・path/blobと、巡回449相当SHA `91973f84b708cc08a631bfc8af57227a9dbd4544` および巡回448相当SHA `8f90a8bdc61a8ba9458608d03a6649e3001e451a` の完全参照を検索した。各行は別cutoffである。
+
+| レーン／本文cutoff | commit / parent | 返却path / blob | B16巡回448・449 SHAの記載 |
+|---|---|---|---|
+| Build P431 | `7a8b960f3261de8efbd38bc021a4a5c870abac9e` / `0f9ad3db42b774f3a8d36a2db7dce8addc8b4d42` | `codex/returns/build-out.md` / `2ecacd379dce33fb8d9eff53a93430578d6f8609` | P448 SHA `8f90a8bd…`を、親P447 `c32722eb…`・path `codex/returns/businesses-16-50.md`・blob `bba0d9abbf4bb5c257383c50ff1db654ebcde251` と併記。P449 SHA `91973f84…`も2箇所に記載。Build文書での収載を確認。 |
+| HQ P438 | `f7fd2eb7a4819fdd9ed9e17ad93db0177acaf088` / `8f67b1ef7cf68dbb417b95383fa050715cb773cb` | `codex/returns/hq.md` / `bf235917472bda28d310d0ac320aa28c0ab84833` | P448・P449 SHAは本文に見当たらず。HQ P427の独立検証は未確認のまま。 |
+| 事業1–15 P448 | `74a4a2be837e47baf265763197f5a6ca10fb8b58` / `f9482f95d2a81015560cf28e77c88e0e77478199` | `codex/returns/businesses-1-15.md` / `d455a58722cd4f529af4c2736e4b726d5e6cdb69` | P448・P449 SHAは本文に見当たらず。 |
+| 事業51–100代替 P495相当 | `500e905457b462c0769a5d0a3f3bd639be933d25` / `1b20d16832549bc1556f4541b4ea6ee05068657c` | `codex/returns/businesses-51-100.md` / `731505961f4a0fd675dd587c44fdc96be96d7b9b` | P448・P449 SHAは本文に見当たらず。代替laneであり通常laneの独立証跡ではない。 |
+| Commercial P440 | `1a6f1f9b6897de8b13534d5823ed97c7fdf8deed` / `d540256572b84fffb1805b2deac176dc00e89e9b` | `codex/returns/commercial.md` / `31de6686445bf5d5c192300d19438893cbf17769` | P448・P449 SHAは本文に見当たらず。tracker正本・custodian・公式照合日の一次資料は未取得。 |
+| CORE P462 | `d60222823e6943390a5b2340b4a11ff0810e239d` / `15d8ec6a81dff515d0b3c7d0044fcb5e2eba2a6d` | `codex/returns/core.md` / `7f0bb98cd3242e255bf79e3f9e50eeb0986eb793` | P448・P449 SHAは本文に見当たらず。 |
+
+本部指示の「448 SHA未回収」は範囲を区別する。SHA `8f90a8bdc61a8ba9458608d03a6649e3001e451a` はBuild P431の文書に完全なtupleとして収載されているため、SHA自体の文書上の収載は未回収ではない。一方、業務原票・receipt/QA・独立HQ検証の回収を示すものではなく、それらは未取得または未確認のまま。特にHQ P427の独立検証は未確認として保持する。
+
+### 作業中の後着cutoff
+
+作業中の再測定でHQと事業1–15がさらに進んだため別cutoffとしてfetch・実読した。HQ P439はcommit `a0dc9bd2b579f77c16c0009086b40b160bad4fc1`、parent `f7fd2eb7a4819fdd9ed9e17ad93db0177acaf088`、path `codex/returns/hq.md`、blob `6be1b55e406dce30d620040a8fcd4067aa2d93dd`。事業1–15 P449はcommit `d56c33ce791b21de831c2f184bc8b250652de17d`、parent `74a4a2be837e47baf265763197f5a6ca10fb8b58`、path `codex/returns/businesses-1-15.md`、blob `0db339caa904d5af75dab23fddefd569f4cd9d11`。どちらもP448・P449のB16 SHAは本文に見当たらず、HQ P427の独立検証も裏付けられない。Build P431は開始時cutoffとして既読で、上記tuple収載を確認した。
+
+新たな業務原票・owner/claim・receipt/QA・訂正原典は取得していない。P210 cutoff表不一致、Clarify項目4、番号・参照差、35事業と特別5件の現行原票、private ref inventory、既存7 job・7日安定記録、Windows原票11群・CMD1020、Commercial tracker、B51通常lane、HQ P427独立検証は未解決・未取得・未確認のまま維持し、推測で補っていない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回450相当）** HQ P427独立検証と業務原票・receipt/QA、P210 cutoff・Clarify項目4・番号/参照差の訂正原典、35事業と特別5件の現行原票・owner/claim、private ref inventory、既存7 job・7日安定記録、Windows原票11群・CMD1020、Commercial tracker正本・custodian・照合日、B51通常lane証跡が残る。Build P431でのSHA収載は確認したが、独立した実業務証跡は未取得。
+
 ### 作業中に到着した後着cutoff
 
 巡回中にBuild・HQ・事業1–15・B51代替のrefが開始時スナップショットから進んだため、後着cutoffとして別にfetchし本文・commit・parent・path/blobを確認した。
