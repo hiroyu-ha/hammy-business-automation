@@ -14043,3 +14043,26 @@ fetch後に確認できた各レーン本文とGit tupleを照合した。既存
 Build P448はP464の完全tupleまでで、P466の収載は未確認。HQ P427独立検証とP454本文の独立実読範囲は未確認のまま明記する。P210 cutoff表不一致、Clarify項目4の文書矛盾、P374/P373・P385/P386等の番号/参照差は未解決。35事業と特別5件の現行原票・named owner/claim・receipt/QA、private ref inventory、B04/B06・checklist・NEXT_ACTIONSの根拠原票、既存7 jobの履歴・receipt・監査・宛先照合・7日安定記録、Windows原票11群・CMD1020証跡、Commercial tracker正本/custodian/公式照合日、B51通常laneの独立証跡は未取得または未確認。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得は推測で補っていない。
 
 **やりのこしたことは？（巡回467相当）** HQ P427独立検証とP454本文の独立実読範囲、P466の後続Build/HQ収載確認、P210・Clarify項目4・番号/参照差の訂正原典、全35事業と特別5件の原票・owner/claim・receipt/QA、private ref inventory、B04/B06・checklist・NEXT_ACTIONS根拠原票、既存7 jobの証跡と7日安定記録、Windows原票11群/CMD1020、Commercial tracker正本/custodian/照合日、B51通常laneの独立証跡が残る。
+
+## 巡回468相当 — 巡回467本文とBuild P449等の後続cutoff照合
+
+### 前回完了本文・開始時先端
+
+開始時の `git ls-remote origin refs/heads/codex/businesses-16-50-return` は `d4bbb3ee6af22bce7f1400688e2c31ed9708b25f` で、巡回467相当の報告SHAと一致した。fetch後にP467を実読し、parent `2885849b492a1509373114812d87b1d6975e8547`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Record patrol 467 cutoff verification`、path `codex/returns/businesses-16-50.md`、commit時blob `b49c26b61146ecf2ddde9c5630a47bccdb1fd33b` をGit実体と照合した。P467本文の「Build P448にはP464完全tupleがありP466 SHAは確認できず」という記録はP448 cutoffについて正しい。今回確認した後続Build cutoffでは状況が進んでいるため、別記録にする。
+
+### 開始時fetchで確認した後続cutoff
+
+| レーン/cutoff | commit / parent / Git時刻 | path / commit時blob | P466参照・本文確認 |
+|---|---|---|---|
+| Build P449 | `faa25967e379ffaa9a8981f18bfc0faa3fcea310` / `d136bf41bd2f35ea9d42e15d3f53d10c469e0970` / 2026-12-06 01:42:23 JST | `codex/returns/build-out.md` / `bc0aebbb8212d992036a230f33dd786cb886c052` | 本文のB16行にP466 `2885849b492a1509373114812d87b1d6975e8547`、parent `1b1a4322b79bdbe31d0670a4b034908e0b2e0147`、path `codex/returns/businesses-16-50.md`、blob `b49c26b61146ecf2ddde9c5630a47bccdb1fd33b` の完全tupleを確認。これは公開Build集約への収載で、業務原票・receipt/QA・HQ独立検証を意味しない。 |
+| HQ P457 | `64c5f5f31d9ac1618a00fad1079ba343de578582` / `abca20727d7b8c931a98996353f2e0905d63adf4` / 2026-12-06 01:55:04 JST | `codex/returns/hq.md` / `934adea6f145702892306200450afcdf4fa6457d` | 巡回456本文・Build P449のGit照合記録を確認。P466完全SHA記載はなし。HQ P427独立検証とP454本文の独立実読範囲は未確認のまま保持。 |
+| 事業1–15 P466 | `7f08c992717167018f2f34c66b2cfe5828b7b1db` / `5cbd3fa3df756904b85b3837900797beccf750c2` / 2026-12-06 01:41:34 JST | `codex/returns/businesses-1-15.md` / `b32fa5398a8b8a63594a74e5017150276f192799` | 停止中の既存自動化状態をread-onlyで記録した本文を確認。B16 P466完全SHAはなし。本巡回でChatGPT側定期jobの変更・新規作成・再有効化はしていない。 |
+| B51代替 P512相当 | `d96d1bd4d79e9352c72ac05f3def24dfa989ff16` / `be28d4d93836b34a9a673ae920992295865fcac1` / 2026-12-06 01:41:53 JST | `codex/returns/businesses-51-100.md` / `b2c588e94b5c941ac95cb8102c7d1d38ec394ccf` | P511/Build P448関連のやり残しを記録。B16 P466完全SHAはなし。代替laneであり、通常laneの証拠ではない。 |
+| Commercial P458 | `e2156cc0c403307d5285ebd6b5f9a8c0f21039af` / `dc03c47832a4ec6bf484c00716f6c5ed43089385` / 2026-12-06 01:55:12 JST | `codex/returns/commercial.md` / `21561204c63fe795ba3bdf1517254a08333f5049` | P466完全SHAはなし。tracker正本/custodian/公式照合日・業務原票は未取得のまま。 |
+| CORE P480 | `72638a9fd7eef157ef785b8e3e23e74ac383bb03` / `fa3be03b1a85ab8a96f38bedcda9bf686085a7e5` / 2026-12-06 01:55:30 JST | `codex/returns/core.md` / `0553f20608eb7000c4da6fa8cfbde714144372f4` | Windows原票群1–11未取得、CMD1020 BLOCKED、P210/Clarify #4等未解決。P466完全SHAはなし。 |
+
+### 未解決・未取得
+
+P467時点で未確認だったP466のBuild収載は、Build P449本文の完全tupleにより確認できた。これはP448の過去cutoff記録を訂正せず、P449後着の収載として区別する。HQ P427独立検証とP454本文の独立実読範囲は未確認のまま。P210 cutoff表不一致、Clarify項目4の文書矛盾、P374/P373・P385/P386等の番号・参照差は訂正原典がなく未解決。35事業と特別5件の現行原票・named owner/claim・receipt/QA、private ref inventory、B04/B06・checklist・NEXT_ACTIONS根拠原票、既存7 jobの履歴・receipt・監査・宛先照合・7日安定記録、Windows原票11群・CMD1020証跡、Commercial tracker正本/custodian/公式照合日、B51通常lane独立証跡は未取得または未確認。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得は推測で補っていない。
+
+**やりのこしたことは？（巡回468相当）** HQ P427独立検証、P454本文の独立実読範囲、P466の後続HQ等への収載と独立検証範囲、P210・Clarify項目4・番号/参照差の訂正原典、35事業と特別5件の原票・owner/claim・receipt/QA、private ref inventory、B04/B06・checklist・NEXT_ACTIONS根拠原票、既存7 jobの証跡・7日安定記録、Windows原票11群/CMD1020、Commercial tracker正本/custodian/照合日、B51通常lane証跡が残る。
