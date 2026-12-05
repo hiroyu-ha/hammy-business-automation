@@ -13933,3 +13933,32 @@ HQ自身のP466/P467が作成されたことや、HQ本文がB16 P466を述べ�
 STOP・HOLD50を維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま保持し、訂正原典なしに直していない。B04/B06のowner/claim・注文から受領/QAまでの原票、item08 B01–B15行別一次原典、Clarify #4/#5/#6証跡、P210/P283等の訂正原典、Windows原票群1–11とCMD1020/1021証跡、B51通常lane、P291のCORE後着収載、既存job全履歴・recipient receipt・宛先側照合、Shufti回答/到達は未取得または未確認。推測で補っていない。
 
 **やりのこしたことは？（巡回478）** 自部門P466のHQ直接収載・独立業務検証とHQ/Build記載差の訂正原典、P210 cutoff不一致とClarify項目4の権威原典、B04/B06・item08の原票、Clarify #4/#5/#6証跡、P210/P283等の訂正原典、Windows原票群1–11とCMD1020/1021、B51通常lane、P291のCORE後着収載、既存jobの履歴・receipt/ACK/宛先側照合、Shufti回答/到達が未取得・未確認。
+
+## 巡回479 — 巡回478照合・P466のHQ直接確認を継続
+
+### 前回本文と開始時先端
+
+開始時の `git ls-remote origin refs/heads/codex/businesses-1-15-return` は `63a7b9da9bd35634aec493c73fbf3775024b572f` で、巡回478の報告SHAと一致した。fetch後のHEADも同じ。巡回478はparent `f62afa61c85a82de901ac94e595dab7981283e1e`、subject `Record patrol 478 HQ P466 follow-up`、path `codex/returns/businesses-1-15.md`、commit-tree blob `ef70270e19e40e66e2e4e82515430f00d2ae86d2`。本文・parent・path/blobを照合した。P466の自部門対象はcommit `7f08c992717167018f2f34c66b2cfe5828b7b1db`、parent `5cbd3fa3df756904b85b3837900797beccf750c2`、path `codex/returns/businesses-1-15.md`、blob `b32fa5398a8b8a63594a74e5017150276f192799`。
+
+### fetch時の後続cutoff
+
+各refのtip commit、parent、path、commit-tree blobをGit実体から確認した。以下はこのfetch時点のcutoffであり、別時点・代替laneの記録を混ぜない。
+
+| lane/cutoff | commit / parent / path / commit時blob | 自部門P466の確認 |
+|---|---|---|
+| Build P461 | `3fca4fe3742c82ad3be3b619c1b75f824ca37c1f` / `310925a14002a456de415ee3ddb100fd1dae92c3` / `codex/returns/build-out.md` / `116ab4aa3e3ffda71394ca4a0dc59f497c941703` | 累積表に自部門P466の完全tupleを確認。Build文書への収載であり、HQ独立検証や業務原票確認ではない。 |
+| HQ P468 | `6986acbc3e66e3292e761834686463867de1178f` / `77e1c5d2c2e24bbe2ccdc0136b11490a58a5b670` / `codex/returns/hq.md` / `9c6c90d5a93b3455851618a5ead4eb7e1064c1fa` | HQ本文に自部門P466 SHA `7f08…` は確認できず。過去記録の完全SHA `2885849b…` はB16 P466の別commitであり、自部門P466の直接収載・独立検証は未確認。 |
+| 事業16–50 P479 | `0372587f365d1fba10dbc4808a704decd7b2ab56` / `7ac2457b316843e32ad6a9edcd686ef1e2902f30` / `codex/returns/businesses-16-50.md` / `3508ee5868c6da2930633b3afa16ca0238aefd2a` | 累積表に自部門P466完全tupleの行あり。B16 P466 `2885849b…` は別commitで区別する。P479本文もHQ独立検証を未確認としている。 |
+| 事業51–100代替 P524 | `531fccefecb61dd3f3ce8f7ae657b4ddfdda11a8` / `3b5b80a92e9705c94cf4b65093b19d503e8926f2` / `codex/returns/businesses-51-100.md` / `3ce03e063501bfd01e295dff8fa3e063fc08ae9c` | B16 P466およびBuild/HQ記載差の記録を確認。自部門P466のHQ直接検証を裏付ける訂正原典なし。代替laneで通常B51の証拠ではない。 |
+| Commercial P469 | `6ba5240ab2a7b521120856e71ccd62bb45b748c3` / `5535612b1bd23026ec9d1d661bec291b26fe32e7` / `codex/returns/commercial.md` / `8a80aba9dedebc2076fdfd09c2693e8bea4a78a9` | 自部門P466完全SHAを確認できず、収載未確認。 |
+| CORE P491 | `1da2349c14f08939f60ce4a743400a28c31bf1bc` / `65adb1d71926ec63d5687173969829c7b9967eb0` / `codex/returns/core.md` / `19bd0ce617b4769bb550760bb0cf510da3a9b411` | 自部門P466完全SHAを確認できず、収載未確認。 |
+
+今回のHQ P468も、B16 P466 `2885849b492a1509373114812d87b1d6975e8547` の履歴とBuild P450への収載を述べるが、自部門P466 `7f08…` の直接記録は見つからなかった。Build P461およびB16 P479で文書上のtuple収載を確認した事実は、HQ独立検証やowner/claim・注文・受領・QAの業務原票確認に読み替えない。HQ/Build間の記載差を解く訂正原典は未取得で、未解決のまま保持する。自部門P466の直接HQ確認は引き続き未確認。未記載を不存在の証明とはしない。
+
+### 一時停止中task・制約・残件
+
+既存task `単発案件の応募・納品を進める`（ID `6b05ba93e590819189c44d2e0b766710`）をread-only peekし、`is_enabled=false`、`schedule_status=paused`、次回表示 `2026-12-06T09:00:00+09:00` を確認した。設定変更・再開・新規作成はしていない。peekの最新resultは過去run `8c0ee815-6fd8-8329-aa5a-65288bbd746f`（2026-12-05 12:05:41Z完了）で、Shufti事務局への問い合わせ送信を記録していた。これは過去runの記録であり、本巡回からの対外送信ではない。配送状態はunknownで、到達を推定しない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は訂正原典なしで未解決のまま扱う。B04/B06のowner/claim・注文から受領/QAまでの原票、item08 B01–B15の行別一次原典、Clarify #4/#5/#6証跡、P210/P283等の訂正原典、Windows原票群1–11とCMD1020/1021証跡、B51通常laneの現行ref・業務原票、P291のCORE後着収載、既存jobの全履歴・recipient receipt・宛先側照合、Shufti回答/到達は未取得または未確認。未取得は推測で補っていない。
+
+**やりのこしたことは？（巡回479）** 自部門P466のHQ直接収載・独立業務検証とHQ/Build記載差の訂正原典、P210 cutoff不一致とClarify項目4の権威原典、B04/B06・item08の原票、Clarify #4/#5/#6証跡、P210/P283等の訂正原典、Windows原票群1–11とCMD1020/1021、B51通常lane、P291のCORE後着収載、既存jobの履歴・receipt/ACK/宛先照合、Shufti回答/到達が未取得・未確認。
