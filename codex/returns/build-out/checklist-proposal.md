@@ -1935,3 +1935,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回406照合メモ：6部門返却を照合。新たな独立証跡による判定変更・PASS格上げなし。P391/P390・P210・Clarify項目4未解決、商業P386未検証。Windows原票11項目Not retrieved、CMD1020 BLOCKED。STOP/HOLD50維持。
 
 巡回407：6開始cutoffとHQ/B16/B51代替の後着を本文・Git tuple照合。強化14非該当。代替P462注記は本文一致、CORE P434は独立P433本文なし・P432見出しの差を確認。P391/P390・P210・Clarify #4、商業P386未検証、Windows11群Not retrieved、CMD1020 BLOCKED。判定/PASS変更なし、STOP/HOLD50維持。読了後B1/商業/COREのSHA進行は未読・未検証。
+
+巡回408：407後のB1・商業・CORE SHA-only refを本文・Git tupleまで確認。強化14非該当。P391/P390・P210・Clarify #4未解決、商業P386未検証。CORE P434/P433本文差は未解決。Windows原票11群Not retrieved、CMD1020 BLOCKED。判定/PASS変更なし、STOP/HOLD50維持。読了後ref前進なし。
