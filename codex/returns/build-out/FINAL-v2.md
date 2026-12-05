@@ -6151,3 +6151,5 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回383読了後観測：B1 `26cac67b1ac0b5b5a27f97e99695e62568aeb2fa`、B16 `17b49a57787094da6f5dbe28ef05617350604aaf`、B51代替 `66586ae09bf7af427d2c29b70aafae5ba10dfdb1`、商業 `0667ffa1f26d6ad6148014be8bcfe055e7340511`、CORE `b6cf6b4bffa400a802e618ed9a802d38e910dbb8` はSHAのみ、本文未読・未検証。詳細：`codex/returns/build-out.md` 巡回383。
 
 巡回384：巡回383 SHA `113cbee6b151cd6e191118a5e2f7c666b4b61ae5` は開始時Build先端と一致。HQ P390ほか5レーンの指示SHAおよび開始時ref先端はSHAのみ記録し、本文未読・未検証。詳細と差異は `codex/returns/build-out.md` 巡回384。P210・Clarify #4未解決、STOP/HOLD50維持、判定/PASS変更なし。
+
+巡回385：巡回384 Build報告SHA `f9801b6c649a2865b9129c3f14e17feee173fa11` は開始時先端と一致。6レーンの完了本文・parent/path/blobを照合し、巡回384に記録した5先端差は指定SHAをparentとする後続検証commitとして確認した。強化14は今回確認した差分で非該当。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50・判定/PASS据置き。詳細：`codex/returns/build-out.md` 巡回385。

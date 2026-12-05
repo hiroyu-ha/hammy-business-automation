@@ -1881,3 +1881,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回383読了後観測の5 refはSHAのみ・未検証で、証跡として算入していない。
 
 巡回384照合：前回Build SHAは開始先端と一致。部門指示SHA/ref先端はSHA観測のみで、本文未読・未検証のためチェック項目の根拠に算入していない。P210・Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持、判定/PASS変更なし。詳細：`codex/returns/build-out.md` 巡回384。
+
+巡回385照合：6レーン本文・parent/path/blobを確認。384の先端SHA差分は指定SHAから後続する検証commitとして解消関係を確認。本文記載の業務原票・owner/claim/receipt/QAの未取得事項は残り、チェック判定の変更・PASS格上げなし。強化14は読了差分で非該当。CMD1020 BLOCKED、STOP/HOLD50維持。詳細：`codex/returns/build-out.md` 巡回385。

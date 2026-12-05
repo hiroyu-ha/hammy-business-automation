@@ -2449,3 +2449,7 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 ### 巡回384 read-only記録
 
 6レーンの指定SHA/ref先端はSHAのみ。本文未読のためjob履歴、receipt、監査、宛先側照合の証跡には算入しない。設定変更・安定日数加算なし。CMD1020 BLOCKED。詳細：`codex/returns/build-out.md` 巡回384。
+
+### 巡回385 read-only確認
+
+6レーン返却を実読したが、既存7 jobの全履歴・配信receipt・設定監査・宛先側独立照合を満たす新規独立証跡は確認できず、安定日数加算・設定変更なし。Windows原票11群未確認、CMD1020 BLOCKED。詳細：`codex/returns/build-out.md` 巡回385。
