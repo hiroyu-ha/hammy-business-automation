@@ -13682,3 +13682,15 @@ STOP・HOLD50を維持し、判定変更・PASS格上げなし。P210 cutoff表�
 STOP・HOLD50維持。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回466）** B04/B06原票、item08行別原典、Clarify #4/#5/#6証跡、P210等の訂正原典、Windows原票/CMD1020・1021、B51通常lane、P291のCORE後着収載、後続cutoffでのP464収載、各receipt/ACK、Shufti側回答・到達が未取得または未確認。既存自動化はpausedで設定変更・再開なし。P210 cutoff表不一致とClarify項目4は未解決。
+
+## 巡回467 — 巡回466照合・後続cutoff再確認
+
+開始時の `git ls-remote origin refs/heads/codex/businesses-1-15-return` は `7f08c992717167018f2f34c66b2cfe5828b7b1db` で、巡回466報告SHAと一致。fetch後HEADも同一。巡回466 commitのparentは `5cbd3fa3df756904b85b3837900797beccf750c2`、対象path `codex/returns/businesses-1-15.md` のblobは `b32fa5398a8b8a63594a74e5017150276f192799`。完了本文、親、path/blobを照合した。作業開始時のGit identityは `LPアトリエハマ <lpatorieham@gmail.com>`。最初のコミット前に `git log` で既存commitのauthor/committerを確認した。
+
+後着各laneの先端を `git ls-remote` で測定後fetchし、各先端の返却本文を検索した。観測先端はBuild `faa25967e379ffaa9a8981f18bfc0faa3fcea310`（patrol 449 aggregate）、HQ `64c5f5f31d9ac1618a00fad1079ba343de578582`（patrol 457 verification）、事業16–50 `d4bbb3ee6af22bce7f1400688e2c31ed9708b25f`（patrol 467 cutoff verification）、事業51–100 `d96d1bd4d79e9352c72ac05f3def24dfa989ff16`（patrol 512 reconciliation）、Commercial `e2156cc0c403307d5285ebd6b5f9a8c0f21039af`（patrol 458 reconciliation）、CORE `72638a9fd7eef157ef785b8e3e23e74ac383bb03`（patrol 480 intake reconciliation）、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`（fixed history branch and tip）。これらの取得済みcutoff文書内で自部門P466の完全SHA `7f08c992717167018f2f34c66b2cfe5828b7b1db` は確認できなかった。Buildにある事業51–100代替P466相当、CORE自身のP466/P467記録は別レーンであり、自部門P466の収載根拠にしない。未記載は不存在の証明とは扱わず、収載未確認として残す。
+
+既存自動化1件はread-only peekで `is_enabled=false`、schedule status `paused`、next_run_time表示 `2026-12-06T09:00:00+09:00`、last run ID `8c0ee815-6fd8-8329-aa5a-65288bbd746f` / status `completed` を確認した。予定表示を実行済みと誤認しない。設定変更・新規作成・再有効化はなく、対外送信・応募・投稿・納品も行っていない。
+
+STOP・HOLD50維持、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。B04/B06のowner/claim・取引原票、item08 B01–B15の行別原典、Clarify #4/#5/#6の証跡、P210等の訂正原典、Windows原票11群/CMD1020・1021、B51通常lane、P291 CORE後着収載、receipt/ACK、Shufti側回答・到達は未取得または未確認。推測で補っていない。
+
+**やりのこしたことは？（巡回467）** 自部門P466の後続cutoff収載は未確認。B04/B06原票、item08行別原典、Clarify項目4/5/6の証跡、P210等の訂正原典、Windows原票/CMD1020・1021、B51通常lane、P291 CORE後着収載、各receipt/ACK、Shufti側回答・到達は未取得・未確認。既存自動化はpausedのまま変更・再開していない。
