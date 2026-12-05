@@ -2531,3 +2531,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回405 read-only照合：既存7 jobの全履歴・配信receipt・設定監査・宛先側独立照合を満たす新証跡なし。job・設定変更なし。
 
 巡回406 read-only照合：既存7 jobの全履歴・配信receipt・設定監査・宛先側独立照合を満たす新証跡なし。job・設定変更なし。
+
+巡回407 read-only照合：7 jobの履歴・receipt・設定監査・宛先側独立照合を満たす新証跡なし。job/設定変更なし。7日安定の新証跡なし。Windows原票11群Not retrieved、CMD1020 BLOCKED。P210/Clarify #4未解決。読了後B1/商業/CORE SHAは未検証。STOP/HOLD50維持。

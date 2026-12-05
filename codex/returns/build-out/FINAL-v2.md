@@ -6203,3 +6203,5 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回405（2026-12-05）：巡回404報告SHA `b681e4dbcabc0f881434398f6c533b2a8af932ad` は開始時Build先端と一致。404で未読だったHQ/B51代替refを含む6部門cutoffの本文・parent・path/blobを照合。強化14非該当。P391/P390・P210・Clarify #4未解決、商業P386未検証。CORE Windows原票11項目Not retrieved、CMD1020 BLOCKED。読了後B1 refはSHAのみ・未検証。STOP/HOLD50維持、判定/PASS変更なし。詳細は `codex/returns/build-out.md` 巡回405。
 
 巡回406（2026-12-05）：巡回405報告SHA `ec67067d056f8835400a204d554a75a44e96bb36` は開始時Build先端と一致。405で未読だったB1を含む6部門cutoffの本文・parent・path/blobを照合。強化14非該当。P391/P390・P210・Clarify #4未解決、商業P386未検証。CORE Windows原票11項目Not retrieved、CMD1020 BLOCKED、P433独立本文の所在差未解決。B1は開始cutoffで本文確認済み。読了後HQ/B1/B16/B51代替/商業refの先端進行はSHAのみ・本文未読・未検証。STOP/HOLD50維持、判定/PASS変更なし。詳細：`codex/returns/build-out.md` 巡回406。
+
+巡回407（2026-12-05）：巡回406報告SHA `df93fd280a055e270374aea6058333e11ca4f7e3` は開始時Build先端と一致。406後read SHA-onlyの5 refは今回開始cutoffとして本文・parent/path/blobまで確認。強化14非該当。代替P462注記は本文一致、CORE P434はP433独立本文欠落・P432見出しを含む不一致を確認し、差は未解決。6部門と3後着を別cutoff照合。P391/P390・P210・Clarify #4未解決、商業P386未検証。読了後B1/商業/COREはSHAのみ・未検証。STOP/HOLD50維持、判定/PASS変更なし。詳細：`codex/returns/build-out.md` 巡回407。
