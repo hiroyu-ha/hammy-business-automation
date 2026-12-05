@@ -13844,3 +13844,33 @@ STOP・HOLD50を維持し、判定変更・PASS格上げなし。P210 cutoff表�
 STOP・HOLD50を維持。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま扱う。B04/B06 owner/claimと取引・受領・QA原票、item08 B01–B15の行別一次原典、Clarify #4/#5/#6の履歴・receipt・ACK・保存先検索証跡、P210等の訂正原典、Windows原票11群/CMD1020・1021、B51通常lane、P291のCORE後着収載、既存jobの全履歴・recipient receipt・宛先側照合、Shufti回答/到達は未取得または未確認。推測で補っていない。
 
 **やりのこしたことは？（巡回475）** 自部門P466のHQ直接収載・独立業務検証とBuild/HQ記載差の訂正原典、Commercial/CORE/Clarify/B51代替の後続cutoff収載、B51通常lane、B04/B06・item08の原票、Clarify #4/#5/#6の証跡、P210訂正原典、Windows原票/CMD1020・1021、P291 CORE収載、各job履歴・receipt/ACK/宛先照合、Shufti回答/到達が未取得・未確認。
+
+## 巡回476 — 巡回475照合・P466のHQ直接収載を再追跡
+
+### 前回本文と開始時先端
+
+開始時の `git ls-remote origin refs/heads/codex/businesses-1-15-return` は `93f72725c664dd5a408070201d2de9de326d1750` で、巡回475報告SHAと一致した。fetch後のHEADも同一。巡回475 commitのparentは `4c45357638a6e9da005181dcafa849bb2a3df515`、subject `Record patrol 475 HQ P466 follow-up`、path `codex/returns/businesses-1-15.md` のcommit時blob `39089d25945028f2704290e42c53b3295182cba7`。巡回475本文、parent、path/blobを照合した。Git identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 巡回475後着cutoff
+
+各レーン先端を再測定してfetchした。前回記録から進んだcutoffを別に実読し、以前のcutoffと混同しない。
+
+| lane/cutoff | commit / parent / Git時刻 JST | path / commit時blob | P466の確認 |
+|---|---|---|---|
+| Build P458 | `129e182fd82eca2038e66e8be0e4508cb975e3ff` / `589f60de5c472dcd547d18f26a45ff1b89070d45` / 03:50:55 | `codex/returns/build-out.md` / `a9cfdfd0b30d380de831e764f89c2e7e71c0e955` | 累積本文で自部門P466の完全tupleを再確認。文書収載であり、HQ直接検証・業務原票ではない。 |
+| HQ P465 | `1be6a047745e0d58fd99e02312d529853ced499c` / `35d500f74e1f0b113b84d6ecccba265f7550655e` / 03:47:46 | `codex/returns/hq.md` / `996da9be28b891a42ca8a722a421f4522d8ea9a3` | 過去のP466説明は記載されるが、自部門P466 SHA `7f08c992717167018f2f34c66b2cfe5828b7b1db` は現行本文に見つからない。HQ P458収載とされるtupleの実体はB16 P466 SHA `2885849b492a1509373114812d87b1d6975e8547`。自部門P466の直接収載・独立検証は未確認。 |
+| 事業16–50 P476 | `2ed008820cf5658e82d03d47dd106b98ab2ffbf0` / `9bf7f4949da1abe9240d895c874e1b15faf7e057` / 03:49:21 | `codex/returns/businesses-16-50.md` / `a41fd3cd3f25691b4dd0879c59221d30099004cd` | 自部門P466への参照と、HQ側の独立検証未確認を継続記録。自部門P466を裏付ける新しいHQ原票は示されていない。 |
+| B51代替 P522 | `541969b58a6a08d621bb8c42fd7fc3f2dfa0585a` / `e7453d54dd41102396c8d91a53d94c52efb356a0` / 04:04:18 | `codex/returns/businesses-51-100.md` / `e0fe8bc13cda4898b0d304fe114fa8defeb920aa` | HQ P458/P459とBuild P450/P451の記載差を追跡。自部門P466の完全SHAを確認できず、訂正原典も未取得。代替laneであり通常laneの証拠ではない。 |
+| Commercial P467 | `5a71d77fbac221026e0e32ef3e6886c3677ccc2d` / `273e42bc760f9973d421a0cd6dfa66e07bd4f01f` / 04:04:06 | `codex/returns/commercial.md` / `6728c937213b752071d97684649d09846bb78c7a` | 自部門P466完全SHAを確認できず、収載未確認。 |
+| CORE P489 | `285fea2022ceb78a6ccded77e946f164c7a40780` / `391182902d5fff51b8856327adb68d0ad8aa26e3` / 04:04:07 | `codex/returns/core.md` / `f6a8ff9628a335248a306fbfbda80f50221ac4f4` | 自部門P466完全SHAを確認できず、収載未確認。Windows原票11群はNot retrieved、CMD1020はBLOCKEDの記録を維持。 |
+| Clarify | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | `codex/returns/02-history-jobs-cmd1020.md` / `5fdb5184cf707299728e1dd0c491df254c274f7a` | P466の自部門tuple収載なし。 |
+
+Build P458と事業16–50 P476の文書には自部門P466のSHA・parent・path/blob tupleが残っている。一方、最新取得HQ P465の過去記述にあるP466完全SHAはB16の別commitであり、自部門P466のHQ直接収載とは確認できない。HQ/Build間の記載差を解く訂正原典は今回も未取得。よってHQの直接収載・独立業務検証は未確認、記載差は未解決として保持する。後着B51代替・Commercial・CORE・Clarifyでも自部門P466完全SHAを確認できなかった。未記載を不存在の証明とはしない。
+
+### 自動化と残件
+
+既存自動化 `単発案件の応募・納品を進める`（ID `6b05ba93e590819189c44d2e0b766710`）をread-only peekし、`is_enabled=false`、`schedule_status=paused`、次回予定表示 `2026-12-06T09:00:00+09:00` を再確認した。設定・schedule変更、新規作成、再有効化はしていない。本巡回から対外送信・応募・投稿・納品もしていない。
+
+STOP・HOLD50を維持し、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま保持。B04/B06のowner/claim・取引/受領/QA原票、item08 B01–B15行別一次原典、Clarify #4/#5/#6履歴・receipt・ACK・保存先検索証跡、P210等の訂正原典、Windows原票11群/CMD1020・1021、B51通常lane、P291 CORE後着収載、既存job履歴・recipient receipt・宛先側照合、Shufti回答/到達は未取得または未確認。未取得は推測で補っていない。
+
+**やりのこしたことは？（巡回476）** HQでの自部門P466直接収載と独立業務検証、HQ/Build記載差の訂正原典、Commercial/CORE/Clarify/B51代替の後続収載、B51通常lane、B04/B06・item08原票、Clarify #4/#5/#6証跡、P210訂正原典、Windows原票/CMD1020・1021、P291 CORE収載、既存jobの履歴・receipt・ACK・宛先照合、Shufti回答/到達が未取得・未確認。
