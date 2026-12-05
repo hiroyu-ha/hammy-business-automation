@@ -14523,3 +14523,19 @@ Build P445の集約本文上の参照記録と、各部門の業務一次資料�
 Build P446の集約本文・参照tupleの確認と、業務一次資料・receipt/QAによる独立確認は別として扱う。P210 cutoff表不一致とClarify項目4の文書矛盾は未解決。P391/P390番号差も未解決で、商業P412の独立照合は未確認。各部門owner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群/CMD1020、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録は未取得または未確認のまま。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。未取得事項を推測で補っていない。
 
 **やりのこしたことは？（巡回454）** P210 cutoff表の訂正原典、Clarify項目4の権威資料・訂正根拠、P391/P390番号差の権威根拠、商業P412独立照合に必要なtracker正本・custodian・claim・公式照合日の一次資料が未取得。各部門owner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群/CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録も未取得または未確認。
+
+## 巡回455 — 巡回454 SHA表記の訂正とBuild P447照合
+
+### 巡回454の報告SHA・開始時先端
+
+開始時の `git ls-remote` による `codex/hq-return` 先端は `f02353cfe47300934806fb0b6e5e9e2c8481f929`。巡回454の完了本文で指定された報告SHA `f02353cfe47300934806fb0b6e5e9e2c8481f929` と完全一致した。巡回454のcommit objectもこのSHAで、parentは `70cf6d32c0f6e96e4386cb84935b4bf86145fe5f`、subjectは `Record HQ patrol 454 verification`、変更pathは `codex/returns/hq.md`。author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。前回記録にあった `01a8f1d7afddad5ce34c62f31dfb2c0fae4be2fc9` は報告・本文・remote先端と一致しない転記ミスとして閉じ、正しい巡回454 SHAは `f02353cfe47300934806fb0b6e5e9e2c8481f929` と記録する。
+
+### 構築巡回447 — 指定SHAの独立照合
+
+指定Build P447 `6566f029570775bd8c3f558775a2f73542f80799` は開始時の `codex/build-out` 先端と一致し、Build先端の履歴上にも存在する。parentはP446 `2c5edf1c5d2a0072a78efd022c7e9d10d503a3b7`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`、subjectは `Aggregate patrol 447 lane returns`。変更pathは `acceptance/checklist-20.md`、`codex/returns/build-out.md`、`codex/returns/build-out/FINAL-v2.md`、`codex/returns/build-out/checklist-proposal.md`、`codex/returns/build-out/jobs-dossier.md`、`codex/sessions/registry.md`、`operations/stability-ledger.md`。`codex/returns/build-out.md` のcommit tree上のblobは `52e2cc2b07d933b82cdba3e975ae93e102670ef5` で、commit時点の内容を再hashした値と一致した。本文・parent・変更path/blobを照合した。
+
+### 未解決・未取得
+
+Build P447の集約記載と業務原票・receipt/QAによる独立確認は区別する。P210 cutoff表不一致とClarify項目4は未解決のまま。P391/P390番号差は未解決、商業P412独立照合は未確認。各部門owner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群/CMD1020、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録は未取得または未確認。STOP・HOLD50維持。対外送信なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得事項を推測で補っていない。
+
+**やりのこしたことは？（巡回455）** P210 cutoff表の訂正原典、Clarify項目4の権威資料・訂正根拠、P391/P390番号差の権威根拠、商業P412独立照合に必要なtracker正本・custodian・claim・公式照合日の一次資料が未取得。各部門owner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群/CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録も未取得または未確認。
