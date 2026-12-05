@@ -4132,3 +4132,9 @@ commit前再測定で事業1–15が `924e49345ab4a7d95029d704492bbf8273b4c8ab` 
 Build前回SHAと開始時先端は一致。6レーン最新本文・parent/path/blobを照合。HQ P392の商業P386記載は、直接ref先端の不在を記録し未検証扱い。強化14は読了差分で非該当。詳細：`codex/returns/build-out.md` 巡回386。
 
 巡回386読了後に観測した5部門先端（B1 `d64583359e0bfabf88d18e4ec81f4947cab05b3d`、B16 `2c97589b5ad7c9e373761250819de19fe508bca6`、B51代替 `a756ad3d2cc60fd5ac0eb4b716b575329863ac80`、商業 `f0bd38b11b454746e8d7677d9ed6239625994820`、CORE `273027bb00d28364b4d653679900b1e0b2565f39`）はSHAのみ・本文未読未検証として分離記録。詳細：`codex/returns/build-out.md` 巡回386。
+
+### 巡回387 集約記録（2026-12-05）
+
+前回Build SHAと開始先端一致。6レーン最新本文・Git tupleを照合。HQ P392の商業P386参照は独立ref先端なし、未検証扱い。強化14は読了差分で非該当。読了後B1/B16 SHA前進は未読未検証。詳細：`codex/returns/build-out.md` 巡回387。
+
+巡回387読了後に観測したB1 `62f5137f085c6bc980d8d0709e380479467f8e6d` とB16 `d99104cb22bbbb8cbcac27ff41ab9e611bd78c6c` はSHAのみ・本文未読未検証で別cutoffに分離。詳細：`codex/returns/build-out.md` 巡回387。
