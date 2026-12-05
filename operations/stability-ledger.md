@@ -2542,3 +2542,7 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 ### 巡回393
 
 6部門本文/Git tuple照合済み。独立run/receipt/audit/宛先照合による7日安定の新根拠なし、日数加算なし。job/設定変更なし。読了後B16前進はSHAのみ・未検証。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。
+
+### 巡回394
+
+6部門本文/Git tupleを照合。独立run/receipt/audit/宛先照合による7日安定の新根拠なし、日数加算なし。job/設定変更なし。P391/P390見解差、P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。
