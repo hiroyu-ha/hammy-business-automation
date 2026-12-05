@@ -1927,3 +1927,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回402照合メモ：6部門の返却を照合。新規の独立証跡による判定変更・PASS格上げなし。P210/Clarify #4/P391-P390未解決、商業P386未検証。Windows原票11項目Not retrieved、CMD1020 BLOCKED。STOP/HOLD50維持。
 
 巡回403照合メモ：6部門の返却を照合。新たな独立証跡による判定変更・PASS格上げなし。P391/P390、P210、Clarify #4未解決、商業P386未検証。Windows原票11項目Not retrieved、CMD1020 BLOCKED。STOP/HOLD50維持。
+
+巡回404照合メモ：6部門本文・Git tupleを照合したが、新しい独立証跡による判定変更・PASS格上げなし。P391/P390、P210、Clarify項目4未解決、商業P386未検証。Windows原票11項目Not retrieved、CMD1020 BLOCKED。STOP/HOLD50維持。
