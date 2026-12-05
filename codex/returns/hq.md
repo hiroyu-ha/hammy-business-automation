@@ -13891,3 +13891,21 @@ P210 cutoff表不一致、Clarify項目4（clarify-unknowns返却02項目4の文
 このGit tupleの照合は、P410掲載の各部門返却全件や商業tracker・custodian・assignment/claim・公式照合日の独立原票照合を意味しない。とくに商業P412の業務証拠は独立照合未確認のまま維持する。P210 cutoff表不一致、Clarify項目4（clarify-unknowns返却02項目4の文書矛盾）、P391/P390番号差も未解決のままとし、訂正・PASS格上げなし。STOP・HOLD50維持、対外送信・応募・投稿・納品なし。未取得情報は推測で補っていない。
 
 **やりのこしたことは？（巡回419）** 商業P412の裏付けとなる正規tracker・custodian/ACL・assignment/claim・公式照合日の一次原票を取得して独立照合すること。P402記載5部門返却の原典本文・parent・path/blob照合、P391/P390の権威資料、P210訂正原典、Clarify項目4の訂正根拠・commit/private ref全件一覧、P266/P267権威記録、各部門owner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群・CMD1020証跡、既存7 jobの履歴・receipt・監査・独立照合・7日安定記録の取得・照合が残る。
+
+## 巡回420 — 巡回419本文とBuild P412の照合
+
+### 前回完了本文・開始時先端
+
+開始時の `git ls-remote` で `codex/hq-return` は `6b124ffe8e151fe1d60fa690744607f56b3e0104`。巡回419の報告SHA `6b124ffe8e151fe1d60fa690744607f56b3e0104` と一致した。fetch後、巡回419 commitのparent `762df1329a69904d74bfc0c834bb5c8d61ce4ce7`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Record HQ patrol 419 verification`、path `codex/returns/hq.md`、commit時blob `6fbce5ca6a4dfb05a52a3fdaac6f806661d68b0c` をGit実体で照合し、完了本文を実読した。本文は巡回418の照合結果、商業P412の独立照合未確認、P391/P390・P210・Clarify項目4の未解決を維持している。
+
+### 構築巡回412（Build P412）
+
+指定SHA `9f342f6b7db3d67d2678ec8da3ecfc76d26ac7b7` は開始時 `git ls-remote` の `codex/build-out` 先端と一致した。commitのparentは `fca3be65ea4696e3b27d38a623f258491a4f2e06`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`、subjectは `Aggregate patrol 412 return verification`。変更pathは `acceptance/checklist-20.md`、`codex/returns/build-out.md`、`codex/returns/build-out/FINAL-v2.md`、`codex/returns/build-out/checklist-proposal.md`、`codex/returns/build-out/jobs-dossier.md`、`codex/sessions/registry.md`、`operations/stability-ledger.md`。`codex/returns/build-out.md` のcommit時blobは `c6c8bed1014d8fb0731cad1f970d3da150357c6e`。Build P412本文の巡回412節・cutoff表・残件記載を実読し、これらのcommit/tree情報を照合した。Build P412は現在の `codex/build-out` 履歴上にある。
+
+### P391/P390と商業P412の扱い
+
+Build P412本文もP391/P390番号差を未解決として明記している。今回、その差を裁定する権威資料は取得・確認できていないため、番号差は未解決のまま保持し、どちらかへ統一しない。
+
+Build P412に記載された商業P412のGit tuple確認と、商業業務証拠の独立照合を区別する。商業P412のtracker正本、custodian/ACL、assignment/claim、公式照合日の一次原票は未取得または未確認であり、独立照合未確認のまま維持する。Build集約の記載だけで商業P412を検証済みとは扱わない。P210 cutoff表不一致とClarify項目4（clarify-unknowns返却02項目4の文書矛盾）も未解決のまま保持し、訂正・PASS格上げなし。STOP・HOLD50維持、対外送信・応募・投稿・納品なし。未取得情報は推測で補っていない。
+
+**やりのこしたことは？（巡回420）** P391/P390の番号差を解く権威資料、商業P412の独立照合に必要なtracker正本・custodian/ACL・assignment/claim・公式照合日の一次原票、P210訂正原典、Clarify項目4の権威原文・訂正根拠・commit/private ref全件一覧を取得・確認すること。P402記載5部門返却の原典独立照合、P266/P267権威記録、部門別owner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群・CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録も未取得または未確認。
