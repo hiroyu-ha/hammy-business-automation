@@ -13039,3 +13039,13 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。新規job・設定変更なし。
 
 **やりのこしたことは？（巡回414）** P210訂正原典、Clarify #4 private ref inventoryと#5/#6証跡、B04/B06の現owner/claim・注文から受領・QAまでの原票、item08 B01–B15原典/locator/確認日/receipt/custodian、Windows原票11群/CMD1020、P214/P283/P305訂正原典、P386完全tuple、B51通常lane、P291 CORE収載、P383–P414後続cutoff、既存7 job、CORE 16/19、Commercial trackerの確認が残る。
+
+## 巡回415 — 巡回414完了本文・Git照合と次工程の状態
+
+開始時 `git ls-remote --heads origin` の `codex/businesses-1-15-return` は `fd67f710fa4e9c635f9be4c4a63dfab6e1b7b70c` で、巡回414の報告SHAと一致した。fetch後HEADも一致。巡回414 commitはparent `1dea5748b558e1bf5716b72b9096bb7d65e3d489`、subject `Record patrol 414 verification`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、`codex/returns/businesses-1-15.md` blob `7ff6257e41449fea6fef9b98330fe4f65e108984`。巡回414本文を実読しGit実体と照合した。
+
+今回、新しい一次原票または他レーンの後続完了本文を取得していない。したがって状態は前巡回から変更なし：P210 cutoff表の不一致とClarify項目4は未解決。B04/B06の現owner/claim・注文/提供/受領/QA原票、item08 B01–B15の行別原典・locator・確認日・receipt・custodian、Clarify項目5/6の全証跡、P210/P214/P283/P305等の訂正原典、Windows原票11群/CMD1020（`BLOCKED`維持）、P386完全tuple、B51通常lane、P291のCORE収載、P383–P415の後続cutoff、既存7 jobの履歴/receipt/宛先照合、CORE item 16/19、Commercial trackerは未取得または未確認。B06の購入入口QAとDrive上の候補ファイル一覧は既取得の範囲にとどまり、実取引・全原票・custodianを証明しない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。新規job・設定変更なし。未取得を推測で補っていない。
+
+**やりのこしたことは？（巡回415）** P210訂正原典、Clarify #4 private ref全件inventoryと#5/#6証跡、B04/B06 owner/claimと全取引原票、item08 B01–B15原典/locator/確認日/receipt/custodian、Windows原票11群/CMD1020、P214/P283/P305訂正原典、P386完全tuple、B51通常lane、P291 CORE収載、P383–P415後続cutoff、既存7 job、CORE 16/19、Commercial trackerの確認が残る。
