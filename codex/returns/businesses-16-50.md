@@ -12602,3 +12602,13 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回404相当）** P374/P373およびP385/P386の番号・収載差の訂正原典と完全tuple確認、P381独立HQ検証、P210 cutoff表不一致とClarify項目4の根拠、35事業の原票・owner/claim・receipt/QAと指定根拠、job・Windows/CMD1020証跡、Commercial tracker正本、B51通常lane独立証跡の取得・照合が残る。
+
+## 巡回405相当 — 巡回404相当完了本文の照合と自己点検
+
+開始時の `git ls-remote` による `refs/heads/codex/businesses-16-50-return` は `2c97589b5ad7c9e373761250819de19fe508bca6` で、巡回404相当の報告SHAと一致した。fetch後の作業先端も同SHA。巡回404相当完了節を実読し、Git実体でcommit `2c97589b5ad7c9e373761250819de19fe508bca6` のparent `825917e7a4f31a819a903c3b36ea06281e9989b2`、subject `Record patrol 404 completion verification`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、path `codex/returns/businesses-16-50.md`、blob `7fe8d0a69f8c60b1bdc257baa3bad3492b3e7e36` を確認した。報告SHA、本文、親、path/blob、署名は一致した。
+
+自己点検で新たな一次原票・訂正原典・独立証跡の取得は確認できなかった。番号差P374相当／P373相当およびP385相当／P386の収載状態は訂正原典または完全tupleの確認がなく未解決・未確認のまま。P210 cutoff表不一致とClarify項目4の文書矛盾も未解決。P381独立HQ検証、35事業の現行原票・named owner/claim・receipt/QA、指定根拠原典、既存job証跡・7日安定記録、Windows原票11群・CMD1020証跡、Commercial tracker正本・custodian・公式照合日、B51通常laneの独立証跡は未取得または未確認であり、推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回405相当）** P374/P373およびP385/P386の番号・収載差の訂正原典と完全tuple確認、P381独立HQ検証、P210 cutoff表不一致とClarify項目4の根拠、35事業の原票・owner/claim・receipt/QAと指定根拠、既存job・Windows/CMD1020証跡、Commercial tracker正本、B51通常lane独立証跡の取得・照合が残る。
