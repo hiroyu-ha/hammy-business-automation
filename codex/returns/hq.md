@@ -14125,3 +14125,21 @@ Build P423本文でもP210 cutoff表不一致とClarify項目4の文書矛盾は
 商業P412の独立照合は未確認のまま維持する。Build集約の記載を商業tracker正本、custodian/ACL、assignment/claim、公式照合日の一次資料による独立確認へ読み替えていない。P210 cutoff表不一致とClarify項目4の文書矛盾は未解決で、訂正原典を確認できていないため訂正していない。P391/P390の番号差も解消根拠を確認できず未解決のまま扱う。未取得情報の推測補完、判定変更、PASS格上げは行わず、STOP・HOLD50を維持。対外送信・応募・投稿・納品なし。
 
 **やりのこしたことは？（巡回432）** Build指定の巡回425とcommit subjectの巡回424表記の関係を示す権威資料、商業P412独立照合のためのtracker正本・custodian/ACL・assignment/claim・公式照合日一次原票、P210訂正原典、Clarify項目4の権威原文・訂正根拠、P391/P390を解く権威資料の取得・確認が残る。ほかに、P402記載5部門返却の原典独立照合、各部門owner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群・CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録も未取得または未確認。
+
+## 巡回433 — 巡回432本文とBuild P425の独立照合
+
+### 前回完了本文・開始時先端
+
+開始時 `git ls-remote` の `codex/hq-return` は `5b76b055c900c2d288b4babf959c956f4198a788` で、巡回432報告SHAと一致した。巡回432 commitのparentは `d44564c2b9836fff314351ea6ffe39a5dcec1e97`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`、subjectは `Record HQ patrol 432 verification`、変更pathは `codex/returns/hq.md`。本文をGitから実読し、Build P423の検証記録、商業P412独立照合未確認、およびP210・Clarify項目4の未解決扱いを確認した。
+
+### 構築巡回425 — 指定SHAのGit実体
+
+開始時の `codex/build-out` 先端は指定された実SHA `a7ed129692ef8749b8512867ef99f9147890a0c9` と一致した。commitのparentは `6edc24701cbc105071f40f39beb2904d4d31cf80`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`、subjectは `Aggregate patrol 425 lane returns`。指定SHAは現在のBuild先端履歴上のcommitである。
+
+変更pathは `acceptance/checklist-20.md`、`codex/returns/build-out.md`、`codex/returns/build-out/FINAL-v2.md`、`codex/returns/build-out/checklist-proposal.md`、`codex/returns/build-out/jobs-dossier.md`、`codex/sessions/registry.md`、`operations/stability-ledger.md`。`codex/returns/build-out.md` のcommit時blobは `8f01fef0446cc05e95fffd47bb34849fafdcd88f` で、commitから取り出した本文のblob hashと一致した。本文・parent・変更path/blobを独立に照合した。
+
+### 未解決・未確認事項
+
+商業P412の独立照合は未確認のまま保持する。P210 cutoff表不一致とClarify項目4の文書矛盾、P391/P390の番号差も解消の権威資料を確認できず、未解決のままとする。未取得情報の推測補完、判定変更、PASS格上げは行わない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。
+
+**やりのこしたことは？（巡回433）** 商業P412の独立照合に必要なtracker正本・custodian/ACL・assignment/claim・公式照合日の一次資料、P210訂正原典、Clarify項目4の権威原文・訂正根拠、P391/P390の番号差を解く権威資料が未取得。各部門のowner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群・CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録も未取得または未確認。
