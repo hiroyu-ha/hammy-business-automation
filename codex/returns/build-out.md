@@ -2578,3 +2578,32 @@ P210 cutoff表不一致、Clarify項目4の文書矛盾、P391/P390番号差は�
 P210 cutoff表不一致、Clarify項目4、P391/P390番号差は未解決。商業P386未検証、B51通常lane未確認、Windows原票11群Not retrieved、CMD1020 BLOCKED。既存7 jobの履歴・receipt・監査・宛先独立照合、7日安定の新証跡なし。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし。未取得は推測で補わない。
 
 **やりのこしたことは？（巡回442）** P210・Clarify #4・P391/P390の訂正原典、商業P386とtracker正本/custodian/照合日の一次資料、各部門owner/claim・業務原票・receipt/QA、B51通常lane、Windows原票11群/CMD1020証跡、既存7 jobの履歴/receipt/監査/宛先独立照合と7日安定記録が残る。B16 P458はBuild P441/P442にtuple収載済みだが、後続返却側の完全tuple収載・独立業務確認は未確認。B51代替先端 `5fe9fd7a96dcfca70af0e3b307ff2947300bcc9e` の本文照合も未了。
+
+## 巡回443 — 巡回442完了本文と6レーン返却のGit照合
+
+### 開始時先端・前回完了本文
+
+開始時 `git ls-remote` による `codex/build-out` は `d09b821e5a82c23d62ff8b4f1c8b8ac134b93ce6` で、巡回442の報告SHAと一致した。巡回442 commitはparent `18a528a2b8881a61a47e80bc930072dae9601212`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Aggregate patrol 442 lane returns`。変更pathは7記録ファイル。`codex/returns/build-out.md` のP442時点blobは `1347a6ab98d9ebba38d962b563e99f78d70642a9`。完了本文をGitから実読し、P455–P458 tupleのBuild収載履歴、未解決事項、読了後B51代替先端の未検証扱いを確認した。
+
+### 部門6返却の本文・親・path/blob
+
+作業開始時の各部門 `ls-remote` は下記の指定SHAと一致した。各commitの本文、parent、更新path、commit時blobを照合した。
+
+| レーン/cutoff | commit / parent | path / commit時blob | 本文照合結果 |
+|---|---|---|---|
+| 経営HQ P449 | `58e1ba84e6c6a101be3f35b6f942d00c1b637b1d` / `11d842e0bc7b564843c7885126fef3291f8854d6` | `codex/returns/hq.md` / `857f34df03a6e4eb98dfe21439411413677699f4` | 巡回448本文とBuild P441/P442のcutoff記載を照合。P210、Clarify #4、P391/P390は未解決。業務原票・owner/claim等の独立証拠は未確認。 |
+| 事業1–15 P459 | `c4d741927eb247e49f5dd3641e94b0bd235a274f` / `549edd40f3c2fb3a8a7447589e09f265d745318f` | `codex/returns/businesses-1-15.md` / `9ac4b516ac6fe70e96925f76fec3d64eff1fcb20` | 対象Drive直下のACK 64件の本文状態を集計（Claude Code: RECEIVED 24/APPLIED 13/BLOCKED 9/NOT_APPLICABLE 1、ChatGPT: RECEIVED 3/APPLIED 2/NOT_APPLICABLE 11/read-only recovery 1）。申告状態の集計であり、recipient-side receiptや顧客送信・納品の証明ではない。 |
+| 事業16–50 P460相当 | `baecd00baa8568799def670377dd547e346f3cc9` / `9d96aa8dd9ab229c9c563849e8a0ba6d33c9170e` | `codex/returns/businesses-16-50.md` / `98b08725f5b76c076792990ce0e370b734831ef0` | B16 P458/P459のBuild収載cutoffと他レーンの独立確認範囲を区別。Build文書へのtuple記載はGit本文で確認したが、業務原票・owner/claim・receipt/QA・HQ独立検証は未確認。 |
+| 事業51–100代替 P505 | `5fe9fd7a96dcfca70af0e3b307ff2947300bcc9e` / `65b830aa64df34ea83645b23e74ccbc3f18de86e` | `codex/returns/businesses-51-100.md` / `bf7f421fad88a2adcea99a4d6f388afe0a203fca` | **明示照合**：P505本文のsubjectは `Verify patrol 504 return in patrol 505`。P504開始時先端との一致、P503 parent、同pathとblobのGit実体を記録し、代替タスクでP504本文を照合した。代替レーンの確認であり、B51–100通常レーンの返却・業務証拠を確認したことにはならない。 |
+| 商業 P450 | `43f67bfd91b19c8f45378dd02ed615369a8eb4df` / `8a3958a1de2f59209464afaf80d310d12427dc20` | `codex/returns/commercial-execution.md` / `119818a6c946470307db6899404a81a4021bfce2` | P449参照とGit記録を照合。P386は未検証。tracker正本、custodian、公式照合日、受注・納品・受領・決済の一次資料は未取得。 |
+| CORE P472 | `db7d972abbfdef07af7774a2423fecc4d5a1862f` / `792cb7e6c11bf6dafa0188ec39735fd8c4988cb1` | `codex/returns/core.md` / `aea96d332355e930cbf8a8bc94449f8fb9e36b2e` | Windows原票11群はすべてNot retrieved、CMD1020はBLOCKED。P433/P432記述差、P210、Clarify #4を未解決として維持。 |
+
+### 強化14・読了後の前進
+
+6つの指定commit差分を対象語（セレブリックス、SBN、ダスキン、NTT西日本、J-オイルミルズ、MJH、PXT）で確認した。該当活動はなく、記載内容も返却照合・ACK在庫・cutoff/受領状態の確認であるため、強化14は非該当。
+
+読了後の再 `git ls-remote` で、HQは `1b74995773ae42b2c004b7175400242933c82e3f`、B51代替は `fe75d20a7191cba8eefb537bb905a704049220f9`、COREは `8b793b1daabe0c27aeb4062efc1e95693faf8ca4` へ進行していた。これら3件はSHAのみ記録し、本文・parent・path/blob未読・未検証として今回の読了cutoffから分離する。B1、B16、商業、Buildは今回の指定cutoffから進んでいない。
+
+P210 cutoff表不一致、Clarify項目4の文書矛盾、P391/P390番号差は未解決のまま保持。商業P386未検証、B51通常レーン未確認、Windows原票11群Not retrieved、CMD1020 BLOCKED。既存7 jobの履歴・receipt・設定監査・宛先側独立照合・7日安定記録、各部門owner/claim・業務原票・receipt/QA、商業tracker一次資料も未取得または未確認。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。未取得を推測で補っていない。
+
+**やりのこしたことは？（巡回443）** P210の訂正原典、Clarify #4の訂正commit/private ref inventory、P391/P390番号差の権威根拠、各部門のowner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群/CMD1020、既存7 jobの履歴・receipt・監査・宛先独立照合・7日安定記録、商業tracker正本/custodian/公式照合日とP386の検証が残る。読了後に進んだHQ・B51代替・COREの3 refは次回本文照合が必要。

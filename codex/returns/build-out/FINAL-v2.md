@@ -6281,3 +6281,5 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 コミット直前のref再測定でB16 `9d96aa8dd9ab229c9c563849e8a0ba6d33c9170e` への進行を検出。SHAのみ、本文未読・未検証。HQ/B51代替/商業の直前SHA-only状態も継続。
 
 巡回442（2026-12-05）：Build開始先端 `18a528a2b8881a61a47e80bc930072dae9601212` は巡回441報告と一致。HQ P448、B1 P458、B16 P459相当、B51代替P504相当、商業P449、CORE P471の本文・parent・path/blobを照合。441で未検証だった4 refと明示指定CORE P471を確認。P455/P456/P457/P458のBuild tuple収載はP438/P439/P440/P441でそれぞれ確認、P458は今回P442でも記録。強化14非該当。読了後B51代替 `5fe9fd7a…` はSHAのみ・本文未検証。P210・Clarify #4・P391/P390未解決、P386未検証、Windows11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、判定変更なし。詳細：`codex/returns/build-out.md` 巡回442。
+
+巡回443（2026-12-06）：開始時Build `d09b821e5a82c23d62ff8b4f1c8b8ac134b93ce6` は巡回442報告と一致。6レーンの指定本文・parent・path/blobを照合し、代替B51 P505でP504本文照合を確認（通常レーンの証拠とは別）。強化14非該当。読了後HQ `1b74995773ae42b2c004b7175400242933c82e3f`・B51代替 `fe75d20a7191cba8eefb537bb905a704049220f9`・CORE `8b793b1daabe0c27aeb4062efc1e95693faf8ca4` はSHAのみ・本文未検証。P210・Clarify #4・P391/P390未解決、P386未検証、Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50・判定据置。詳細：`codex/returns/build-out.md` 巡回443。
