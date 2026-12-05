@@ -465,3 +465,9 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 
 巡回380読了後の5部門ref進行はSHAのみを記録。本文未読・未検証であり、チェック項目の証跡には数えていない。
+
+
+巡回381：指定6 cutoffと後着2件の本文・Git tupleを照合。返却記録は業務原票・owner/claim・receipt/QAの独立証明ではなく、該当証跡は未取得/未確認。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持、判定/PASS変更なし。詳細：`codex/returns/build-out.md` 巡回381。
+
+
+巡回381読了後の4部門ref前進はSHAのみ。本文未読・未検証のため、チェック項目の根拠として扱わない。

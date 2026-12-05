@@ -1861,3 +1861,9 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 
 巡回380読了後の5部門先端前進はSHAのみ、未読・未検証として分離。判定・PASSは据置き。
+
+
+巡回381照合：開始cutoff6件と後着B1 P399・B51代替P444相当を本文・Git tuple確認。P210/Clarify #4・番号差の訂正根拠、owner/claim・原票・receipt/QA、B51通常lane、Windows/CMD1020、7 job証跡、tracker正本は未取得/未確認。CMD1020 BLOCKED、判定/PASS変更なし、STOP/HOLD50維持。詳細：`codex/returns/build-out.md` 巡回381。
+
+
+巡回381読了後に観測した4部門SHAは未読・未検証として分離し、チェック証跡には算入していない。

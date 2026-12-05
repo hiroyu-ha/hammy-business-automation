@@ -4092,3 +4092,11 @@ commit前再測定で事業1–15が `924e49345ab4a7d95029d704492bbf8273b4c8ab` 
 
 
 巡回380読了後、5部門refの先端前進をSHAのみ観測。本文・parent/path/blob未確認として扱い、指定cutoffの実読対象には混ぜていない。詳細：`codex/returns/build-out.md` 巡回380。
+
+
+### 巡回381 集約記録（2026-12-05）
+
+巡回380報告SHA `7627a641bb58ee455436c0667ae2a594cf310006` は開始時Build先端と一致。指定6レーンの本文・parent/path/blobを照合し、B1 P399・B51代替P444相当の後着本文も別cutoffで確認。強化14非該当。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。詳細：`codex/returns/build-out.md` 巡回381。
+
+
+巡回381読了後、HQ・B16・商業・COREの先端前進をSHAのみ観測。本文・tuple未確認で、指定cutoffと区別して記録。詳細：`codex/returns/build-out.md` 巡回381。

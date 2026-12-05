@@ -496,3 +496,50 @@ P210 cutoff表不一致とClarify項目4は未解決のまま。訂正原典、C
 | 事業51–100代替 | `bec99c419d34be812230ada23f7691eb2146f440` | SHAのみ、未読・未検証。通常lane確認とは扱わない |
 | 商業 | `a33d545c06e3c0b57ca9292cdab005332744faa9` | SHAのみ、未読・未検証 |
 | CORE | `0c3847a3c0a6b1f7caed2489f6932b1fcc00e590` | SHAのみ、未読・未検証 |
+
+
+## 巡回381 集約（2026-12-05）
+
+### 巡回380完了と開始時Build先端
+
+巡回380報告SHA `7627a641bb58ee455436c0667ae2a594cf310006` は今回開始時の `git ls-remote` による `codex/build-out` 先端と一致した。fetch後HEADも同SHA。巡回380 commitはparent `3edb064c7d7c6e7c308885aef1ec8a0ba6016a02`、subject `Aggregate patrol 380 confirmed returns`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、path `codex/returns/build-out.md`、tree blob `a9c10daeb8bb5706211366660b4deabc58cf4fd1`。380本文とGit実体を照合し、P379照合結果およびSTOP/HOLD50・未解決事項を確認した。
+
+### 開始cutoff — 指定6レーン
+
+各SHAは開始時 `git ls-remote` とfetch後に一致した。本文・parent/path/blobを照合した。
+
+| レーン／返却 | SHA | parent | path / blob | 実読結果 |
+|---|---|---|---|---|
+| HQ P387 | `a9b4f844865bfe03821fa3452091b3ecf5a5ad48` | `0a704b8ad3d27a5b3c5bcd08fefd294f8a46516d` | `codex/returns/hq.md` / `8f378e6f56f043c83cb4a81dd8e4f38142cc556e` | P386検証。P210・Clarify #4、業務原票・owner/claim等の証跡は未取得/未解決。 |
+| 事業1–15 P398 | `3c2322922caaf62910e2795f1f7ddf8f5e4094e9` | `2d25bc238add131a8756618de04aa9f9d2b54060` | `codex/returns/businesses-1-15.md` / `906612badf96a82c01706f62321e74cb6370c206` | P397を再点検。P210/Clarify #4–6・原票・owner/claim・receipt/QA等は未取得。 |
+| 事業16–50 P398相当 | `f8899d5e4c76bf02169033ccecb50fd7fd635064` | `206797f2fa77ba4c657df94fa83ac1ab0bb21bb7` | `codex/returns/businesses-16-50.md` / `a62abc1f13a6a283f952de1e7f8adc6a5e5fa799` | P397自己点検。番号差、P210/Clarify、事業原票・owner/claim等は未解決/未取得。 |
+| 事業51–100代替 P443相当 | `bec99c419d34be812230ada23f7691eb2146f440` | `c56879c03b00769456ae6622064ceef3d98ff390` | `codex/returns/businesses-51-100.md` / `54c08951edcb188ae359be428b6e5eff3df9e022` | P442照合、Build P380での先端SHAのみ記録を確認。通常lane未確認。 |
+| 商業 P389 | `a33d545c06e3c0b57ca9292cdab005332744faa9` | `d9970ba8033410597cfd55fbb8992b2cfb91ca19` | `codex/returns/commercial.md` / `407fab60c62a7d19cd2f238932d43ef2e006fa44` | P388自己点検。subject/節番号差維持、tracker正本・custodian・公式照合日未取得。 |
+| CORE P410 | `0c3847a3c0a6b1f7caed2489f6932b1fcc00e590` | `8cff419eef85a7a886f69eb0c88d7350d1b7b090` | `codex/returns/core.md` / `dd9dd43be1829970917d6628c43aef37e8e97976` | P409/Windows受領を再点検。原票11群なし、CMD1020 `BLOCKED`。 |
+
+### 作業中の次巡回後着
+
+読了後の再測定でB1・B51代替が進んだため、別cutoffとしてfetch・実読した。
+
+| レーン／返却 | SHA | parent | path / blob | 確認結果 |
+|---|---|---|---|---|
+| B1 P399 | `856e037f69cb55f36b06dc23a9ebf7a6df5128d2` | `3c2322922caaf62910e2795f1f7ddf8f5e4094e9` | `codex/returns/businesses-1-15.md` / `70d9267d00bbbacd7b593ff6617ce69a408d19d8` | P398再点検。P210/Clarify #4–6、原票、owner/claim、Windows/CMD1020等未取得。 |
+| B51代替 P444相当 | `90e51964417c812efefad0bdabb54f4fb9417734` | `bec99c419d34be812230ada23f7691eb2146f440` | `codex/returns/businesses-51-100.md` / `972f7e7ec4c674aeae60b761b377f92e46765b5b` | P443本文・Build P380のSHA-only記載との照合を確認。通常laneの独立ref・業務証跡は未確認。 |
+
+指定6 cutoffとこの後着2件の差分に強化14対象語（セレブリックス・SBN・ダスキン・NTT西日本・J-オイルミルズ・MJH・PXT）はなかった。強化14非該当。P210 cutoff表不一致とClarify項目4は未解決のまま。訂正原典、private ref inventory、部門別owner/claim・業務原票・receipt/QA、B51通常lane、Windows原票11群/CMD1020のissuer・実行・受領証跡、既存7 jobの履歴/receipt/監査/独立重複照合と7日安定記録、商業tracker正規情報、CORE/Commercial番号差の権威記録は未取得または未確認。CMD1020 `BLOCKED`。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得は推測で埋めていない。
+
+**やりのこしたことは？（巡回381）** P210訂正原典、Clarify項目4訂正commit/private全ref inventory、参照番号差の権威記録、業務原票とowner/claim・receipt/QA、B51通常lane、Windows原票11群/CMD1020証跡、既存7 job独立証跡・7日安定記録、商業tracker正規情報の取得・照合が残る。
+
+
+### 巡回381読了後の次巡回先端（SHAのみ・未読未検証）
+
+終了前の `git ls-remote` でHQ・B16・商業・COREが開始/読了cutoffから進んでいた。今回は次巡回分としてSHAのみを記録し、fetch・本文・parent・path/blob照合はしていない。
+
+| レーン | 読了後観測SHA | 状態 |
+|---|---|---|
+| HQ | `d0e4d8744081a82b64a288f860a5faa6986cb02a` | SHAのみ、本文未読・未検証 |
+| 事業16–50 | `347824c5312a3f4d741f8b1b0d54681b97836b70` | SHAのみ、本文未読・未検証 |
+| 商業 | `7e7786acc15f91b83466640b69f753d8f91cbaad` | SHAのみ、本文未読・未検証 |
+| CORE | `2d7a4c7bdfe8c2a2d635ab37e47fecdf3fd46138` | SHAのみ、本文未読・未検証 |
+
+読了後観測時点でBuild `7627a641bb58ee455436c0667ae2a594cf310006`、B1 `856e037f69cb55f36b06dc23a9ebf7a6df5128d2`、B51代替 `90e51964417c812efefad0bdabb54f4fb9417734` は不変。
