@@ -1977,3 +1977,7 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回427照合：指定6 cutoffと開始時実測先端を確認。HQ P433後続P434、B1 P443後続P444 self-check、B51代替P489後続P490照合本文を別cutoffとして確認。強化14は読了分非該当。読了後に進んだB16 `7572a995ea864dd30cd85a501a52947044c0e1d2`、商業 `de9a8191faec0ffb15c1e86606e43ff3e88d998a`、CORE `50d64e998795f39ea7f243f28be8d1539a026679` はSHAのみ・本文未検証。P210、Clarify #4、P391/P390未解決、商業P386未検証。STOP/HOLD50維持、判定変更なし。
 
 巡回428照合：指定6 cutoffの本文・parent・path/blobを確認。427でSHA-onlyだったB16・商業・CORE本文を照合し未検証扱いを解消。B51代替のP491相当後続も本文確認、通常レーンとは区別。強化14は読了分非該当。後読了HQ/B1/B16/商業/CORE refsはSHAのみ・未検証。P210、Clarify #4、P391/P390未解決、商業P386未検証。
+
+巡回429照合：HQ P435、B1 P445、B16 P446相当、本部P476、B51代替P491相当、商業P436、CORE P458の本文・parent・path/blobを確認。428でSHA-onlyだったHQ/B1/B16/商業/CORE本文を照合し未検証扱いを解消。強化14は読了分非該当。P210、Clarify #4、P391/P390未解決、商業P386未検証。STOP/HOLD50、判定変更なし。
+
+巡回429読了後に進んだHQ `eb17c73b5d1f20c65a1b2a1a217077baf0e5b726`、B1 `0b58d148ddf161c22834bf9bef0ae5ae4e9ca1af`、B51代替 `a22d8e11cd5ac2dd1bae92c3a6ce03296df16911` はSHAのみ・本文未検証として別cutoff。

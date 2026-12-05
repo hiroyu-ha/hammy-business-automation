@@ -6247,3 +6247,7 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回427（2026-12-05）：巡回426報告SHA `80943ad6d21d0ef1b344e99b37faab32ba3cca3b` は開始時Build先端と一致。指定6 cutoffと実測先端を本文・parent・path/blob照合。HQ指定 `31f9d22c…` 後に `0a11a24a…`、B1 `731b3507…` 後に `99df5a8f…`、B51代替 `8023bf65…` 後に `e42a25a3…` の検証本文も別cutoffとして確認。強化14は読了分非該当。読了後B16 `7572a995…`・商業 `de9a8191…`・CORE `50d64e99…` はSHAのみ・未検証。P210・Clarify #4・P391/P390未解決、商業P386未検証、Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50維持、判定変更なし。詳細：`codex/returns/build-out.md` 巡回427。
 
 巡回428（2026-12-05）：巡回427報告SHA `cbf602840dc5f964a6c0400ad78f4063ca24f0e2` は開始時Build先端と一致。HQ P434、B1 P444 self-check、B16 P445相当、本部P475、B51代替P490/P491相当、商業P435、CORE P457の本文・parent・path/blobを照合。427でSHA-onlyだったB16・商業・CORE本文を確認し未検証扱いを解消。強化14は読了分非該当。後読了HQ/B1/B16/商業/CORE refsはSHAのみ・本文未検証。P210・Clarify #4・P391/P390未解決、商業P386未検証、B51通常レーン未確認、Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50維持、判定変更なし。詳細：`codex/returns/build-out.md` 巡回428。
+
+巡回429（2026-12-05）：巡回428報告SHA `fe04f35ebcbf2d5f200cfbba1c3e723c5353f7cc` は開始時Build先端と一致。HQ P435、B1 P445、B16 P446相当（本部P476）、B51代替P491相当、商業P436、CORE P458を本文・parent・path/blob照合。428でSHA-onlyだったHQ/B1/B16/商業/COREを確認し未検証扱いを解消。強化14非該当（読了分）。P210・Clarify #4・P391/P390未解決、商業P386未検証、B51通常レーン未確認、Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50維持、判定変更なし。詳細：`codex/returns/build-out.md` 巡回429。
+
+巡回429読了後のHQ `eb17c73b5d1f20c65a1b2a1a217077baf0e5b726`、B1 `0b58d148ddf161c22834bf9bef0ae5ae4e9ca1af`、B51代替 `a22d8e11cd5ac2dd1bae92c3a6ce03296df16911` はSHAのみ・本文未検証として分離。

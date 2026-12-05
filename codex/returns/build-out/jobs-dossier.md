@@ -2575,3 +2575,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回427 read-only照合：集約による既存7 job・設定の変更なし。全履歴/receipt/監査/宛先独立照合の新証跡なし。7日安定を裏付ける独立証跡もなく日数加算なし。Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50維持。
 
 巡回428 read-only照合：集約に伴う既存7 job・設定変更なし。履歴/receipt/監査/宛先側独立照合を裏付ける新証跡なし。7日安定の新しい独立証跡なし、日数加算なし。Windows原票11群Not retrieved、CMD1020 BLOCKED。
+
+巡回429 read-only照合：集約による既存7 job・設定変更なし。全履歴/receipt/監査/宛先側独立照合を示す新証跡なし。7日安定を示す新しい独立証跡なし、日数加算なし。Windows原票11群Not retrieved、CMD1020 BLOCKED。
