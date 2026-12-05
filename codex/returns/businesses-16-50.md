@@ -13557,6 +13557,35 @@ Build P433本文は読了後のref測定でB16 P451 `8ad816cfc2fe63992dacfc76fa1
 
 **やりのこしたことは？（巡回453相当）** HQ P427の独立検証、業務原票・owner/claim・receipt/QA、P210・Clarify項目4・番号/参照差の訂正原典、private ref inventory、既存7 job・7日安定記録、Windows原票11群・CMD1020、Commercial tracker正本・custodian・照合日、B51通常lane独立証跡の取得と照合が残る。Build tupleとしてのP448 SHAは確認済みだが、業務証跡と独立HQ検証は未確認。
 
+## 巡回454相当 — 巡回453完了本文・Build P448 tuple再照合
+
+### 前回完了本文と開始時先端
+
+開始時の `git ls-remote origin refs/heads/codex/businesses-16-50-return` は `40d45335cbd36b7d9cb62966832207dc2f861c16` で、巡回453相当の報告SHAと一致した。fetch後HEADも同一。巡回453 commitはparent `091c9a4b7e0aa69ea6b0afeec6c4fed19eb83d74`、subject `Record patrol 453 verification`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、path `codex/returns/businesses-16-50.md`、blob `1b9f37d5d7f747807eb11fcb8d17c8f35608a3af`。完了本文とGit metadata/treeを照合した。
+
+### P448 SHAとBuild文書tupleの再確認
+
+Build P431 `7a8b960f3261de8efbd38bc021a4a5c870abac9e` の `codex/returns/build-out.md` のB16行を再読した。表にはcommit `8f90a8bdc61a8ba9458608d03a6649e3001e451a`、parent `c32722eb163b088938bccee97beba57358c8101c`、path `codex/returns/businesses-16-50.md`、blob `bba0d9abbf4bb5c257383c50ff1db654ebcde251` がtupleで記録されている。Build P431のparentは `0f9ad3db42b774f3a8d36a2db7dce8addc8b4d42`、同commitのBuild返却blobは `2ecacd379dce33fb8d9eff53a93430578d6f8609`。P448実commitのparentと指定pathのblobをGit実体で再確認し、表の値と一致した。Build P434/P435の本文にもP448の同tupleを確認した。
+
+したがってP448 SHAはBuild文書上で収載済み、Git tupleも照合済みであり、「SHA未回収」とは記録しない。ただし、これで業務原票・owner/claim・receipt/QAやHQの独立検証が取得できたことにはならない。HQ P427は未確認のまま扱う。
+
+### 開始時cutoffと後着ref
+
+| レーン／開始時cutoff | commit / parent | path / blob | 確認事項 |
+|---|---|---|---|
+| Build P435 | `dc106ba093633d4da4f2beee25f545d8b0dd4c90` / `f383295a0867da3364ef55ea358ad54feb1dfe15` | `codex/returns/build-out.md` / `f3f662719e34fe587912014c9fcc63318c9c8eb1` | P448 tupleが引き続き収載。P453相当SHA `40d45335cbd36b7d9cb62966832207dc2f861c16` は読了後refとしてSHA-onlyで記載。 |
+| HQ P442 | `a2a4bc4dcd3f0fe6988b5756db1b7e32518c0f46` / `7f90e1c2916bed18c97d18fd8aa18f01e478fc98` | `codex/returns/hq.md` / `179bb8b204d3f88f661ea11baa5db50de1819475` | HQ P427の独立検証を裏付ける記録は確認できず、未確認を維持。 |
+| 事業1–15 | `9cc3f337cdaa4f2a7ca208bff814957c6c897b67` / `d568de2330761038f21c06951e1ac044992801cc` | `codex/returns/businesses-1-15.md` / `22d451b222a2c7edcd7cd7f7054e7f5c1f4d0781` | B16巡回453 SHAの完全参照なし。 |
+| B51代替 | `9ac2e8bc61576c1097d8ccef66447e8ae6cd9bc1` / `e8bb4499f6fede924a0f1c373fa8de50ca8c9593` | `codex/returns/businesses-51-100.md` / `35a40ced23448ba0da52d898653e2e866e01af89` | B16巡回453 SHAなし。代替laneで通常laneの独立証跡ではない。 |
+| Commercial P443 | `d6acad724fb001f77d19f55b4037eca0c693d10d` / `96c8e5fe44c6b87aad5d92f7c0cb6be8ce47e10b` | `codex/returns/commercial.md` / `deb54d2f92a8cf0ddca10ac613e97b29573a0432` | B16巡回453 SHAなし。tracker正本等の一次資料は未取得。 |
+| CORE P465 | `4ad50323759ccb22a8b5c6afdb3a04e9a77500b2` / `661011211bf8bd24d4971a715a3d939c7c056dad` | `codex/returns/core.md` / `b1ab5c86d2fd0947c8907156b47c6a0663da5bf9` | B16巡回453 SHAなし。Windows原票群1–11は未取得、CMD1020はBLOCKED。 |
+
+fetch時に事業1–15は `4cf447b17e12638914bac7ffa9fc7bd0fc58fe34`（parent `9cc3f337cdaa4f2a7ca208bff814957c6c897b67`、blob `c201bae7f94bd60d9ac6433f85d6e868163aa107`）へ、B51代替は `b664fc329928a18177fa8031311176777910b337`（parent `9ac2e8bc61576c1097d8ccef66447e8ae6cd9bc1`、blob `7be6f2fb5de65302d58398828e5f67c0b134009f`）へ進んだ後着refを確認した。これら後着本文もB16巡回453 SHAを含まない。開始cutoffと後着は別に記録し、SHA-only参照を本文・parent/path/blob照合済みと混同しない。
+
+本巡回で新たな業務原票、owner/claim、receipt/QA、訂正原典は取得していない。P210 cutoff表不一致とClarify項目4は未解決。35事業・特別5件の現行原票、private ref inventory、既存7 job・7日安定記録、Windows原票11群・CMD1020、Commercial tracker、B51通常lane証跡は未取得または未確認。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回454相当）** HQ P427の独立検証、業務原票・owner/claim・receipt/QA、P210・Clarify項目4・番号/参照差の訂正原典、private ref inventory、既存7 jobと7日安定記録、Windows原票11群・CMD1020、Commercial tracker正本・custodian・照合日、B51通常lane独立証跡の取得・照合が残る。P448 SHAのBuild文書tupleは確認済みだが、業務証跡とHQ独立検証は未確認。
+
 ### 作業中に到着した後着cutoff
 
 巡回中にBuild・HQ・事業1–15・B51代替のrefが開始時スナップショットから進んだため、後着cutoffとして別にfetchし本文・commit・parent・path/blobを確認した。
