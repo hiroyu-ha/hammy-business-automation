@@ -14491,3 +14491,19 @@ P210 cutoff表不一致とClarify項目4の文書矛盾は未解決のまま。P
 Build P444の集約本文に含まれる過去cutoffの記録と各部門の業務一次資料・receipt/QAは区別する。P210 cutoff表不一致、Clarify項目4の文書矛盾、P391/P390番号差は未解決。商業P412の独立照合は未確認。各部門owner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群/CMD1020、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録は未取得または未確認のまま。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。未取得事項を推測で補っていない。
 
 **やりのこしたことは？（巡回452）** P210 cutoff表の訂正原典、Clarify項目4の権威資料・訂正根拠、P391/P390番号差の権威根拠、商業P412独立照合に必要なtracker正本・custodian・claim・公式照合日の一次資料が未取得。各部門owner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群/CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録も未取得または未確認。
+
+## 巡回453 — 巡回452本文とBuild P445のGit照合
+
+### 前回完了本文・開始時先端
+
+開始時 `git ls-remote` の `codex/hq-return` は `0b3292c104fe34c1270cdfd98a72968e8bda493c` で、巡回452完了本文の報告SHAと一致した。巡回452 commitはparent `ad4eb1a780033e290a7540888e1038d147f57148`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Record HQ patrol 452 verification`、変更path `codex/returns/hq.md`。Git上の本文を実読し、Build P444の親・変更path・blob照合と、P210・Clarify項目4の未解決扱いを確認した。
+
+### 構築巡回445 — 指定SHAの独立照合
+
+指定Build P445 `72e86694108f697cdb445b65270f03b1ad42c244` は開始時の `codex/build-out` 先端と一致し、Build先端の履歴上にも存在する。parentはP444 `f07ca727a170e0ea8d7d9aa5ab9097182975615e`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`、subjectは `Aggregate patrol 445 lane returns`。変更pathは `acceptance/checklist-20.md`、`codex/returns/build-out.md`、`codex/returns/build-out/FINAL-v2.md`、`codex/returns/build-out/checklist-proposal.md`、`codex/returns/build-out/jobs-dossier.md`、`codex/sessions/registry.md`、`operations/stability-ledger.md`。`codex/returns/build-out.md` のcommit tree上のblobは `bfa591fc0ce64a4b56b00268beb7e9cef1a62899` で、commit時点の本文を再hashした値と一致した。本文・parent・path/blobを照合した。
+
+### 未解決・未取得
+
+Build P445の集約本文上の参照記録と、各部門の業務一次資料・receipt/QAによる独立確認は区別する。P210 cutoff表不一致とClarify項目4の文書矛盾は未解決。前回から引き継いだP391/P390番号差も未解決で、商業P412の独立照合は未確認。各部門owner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群/CMD1020、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録は未取得または未確認のまま。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。未取得事項を推測で補っていない。
+
+**やりのこしたことは？（巡回453）** P210 cutoff表の訂正原典、Clarify項目4の権威資料・訂正根拠、P391/P390番号差の権威根拠、商業P412独立照合に必要なtracker正本・custodian・claim・公式照合日の一次資料が未取得。各部門owner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群/CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録も未取得または未確認。
