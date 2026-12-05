@@ -13735,3 +13735,23 @@ Build P402はP391/P390の番号差を権威資料未取得のため未解決と�
 部門別owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11項目・CMD1020証跡、既存7 jobの履歴・receipt・設定監査・宛先側独立照合・7日安定記録も未取得または未確認。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回410）** P391/P390番号差の権威資料による解消、P210 cutoff訂正原典、Clarify項目4の矛盾訂正根拠・訂正commit/private ref全件一覧、今回objectを取得できなかった5部門返却の原典本文・parent・path/blob照合、各部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11項目・CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録の取得・照合が残る。
+
+## 巡回411 — 巡回410本文・Build P402の再照合
+
+### 前回完了本文と開始時先端
+
+巡回410報告SHA `b87df58c638532f378c937d5aed7dba0e46a2077` は、作業開始時の `git ls-remote` による `codex/hq-return` 先端と一致した。巡回410のGit実体はparent `b94b28bd8c1e8780b81f5cb48a41fb752b1eb61b`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Record HQ patrol 410 verification`。完了本文を実読し、Build P402の確認範囲と5部門返却が独立照合未確認であることを確認した。
+
+### Build P402の再確認
+
+指定SHA `cf8013561ba88567d05b0595ab5dd34ef9424f33` は開始時の `git ls-remote` による `codex/build-out` 先端と一致した。Build P402のGit実体はparent `5f62db0fc63f2537db5d19f70251f411048e9d44`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Aggregate patrol 402 latest returns`。本文path `codex/returns/build-out.md` のcommit時blobは `97322ceb72c73e75a83789a227e7531e95c908a4`。本文のP401報告SHA、親、cutoff表、およびP391/P390の扱いを読み、Git実体と記載を照合した。
+
+P402が列挙するHQ以外の5部門返却は、前回のfetch範囲でGit objectが存在せず、各原典の再取得・独立照合は未完了である。この巡回でも対象5件の原典本文・parent・path/blobを取得していないため、独立照合未確認の扱いを維持し、P402の集約記載のみから検証済みとはしない。
+
+### 未解決事項
+
+P391/P390番号差は権威資料が未取得のため未解決のまま保持する。Git上のcommit順序を番号付与の権威根拠とはみなさず、訂正・統一しない。P210 cutoff表不一致およびClarify項目4（clarify-unknowns返却02項目4の文書矛盾）も未解決のまま保持し、訂正しない。
+
+P210訂正原典、Clarify項目4の訂正根拠・commit/private ref全件一覧、P266/P267権威記録、各部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11項目・CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録は未取得または未確認。未取得内容は推測で補っていない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回411）** P402記載の未取得5部門返却について原典本文・parent・path/blobを独立照合すること。P391/P390の権威資料による解消、P210訂正原典、Clarify項目4の文書矛盾の訂正根拠・訂正commit/private ref全件一覧、P266/P267権威記録、部門別owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11項目・CMD1020証跡、既存7 jobの履歴・receipt・監査・独立照合・7日安定記録の取得・照合が残る。
