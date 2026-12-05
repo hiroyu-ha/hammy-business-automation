@@ -14443,3 +14443,19 @@ Build P441 `18a528a2b8881a61a47e80bc930072dae9601212` は指定SHAで、開始�
 P210 cutoff表不一致とClarify項目4の文書矛盾は未解決。P391/P390番号差も未解決で、商業P412独立照合は未確認。未取得事項は推測で補わず、判定変更・PASS格上げなし。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。
 
 **やりのこしたことは？（巡回449）** P210 cutoff表の訂正原典、Clarify項目4の権威資料・訂正根拠、P391/P390番号差の権威根拠、商業P412独立照合に必要なtracker正本・custodian・claim・公式照合日の一次資料が未取得。各部門のowner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群・CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側照合・7日安定記録も未取得または未確認。
+
+## 巡回450 — 巡回449本文とBuild P442の照合
+
+### 前回完了本文・開始時先端
+
+開始時 `git ls-remote` の `codex/hq-return` は `58e1ba84e6c6a101be3f35b6f942d00c1b637b1d` で、巡回449報告SHAと一致した。巡回449 commitのparentは `11d842e0bc7b564843c7885126fef3291f8854d6`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`、subjectは `Record HQ patrol 449 verification`、変更pathは `codex/returns/hq.md`。本文をGitから実読し、Build P441/P442を別cutoffとして扱い、P210・Clarify項目4を未解決のままとする記載を確認した。
+
+### 構築巡回442 — 指定SHAのGit実体
+
+Build P442 `d09b821e5a82c23d62ff8b4f1c8b8ac134b93ce6` は開始時のBuild先端と一致した。parentはP441 `18a528a2b8881a61a47e80bc930072dae9601212`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`、subjectは `Aggregate patrol 442 lane returns`。変更pathは `acceptance/checklist-20.md`、`codex/returns/build-out.md`、`codex/returns/build-out/FINAL-v2.md`、`codex/returns/build-out/checklist-proposal.md`、`codex/returns/build-out/jobs-dossier.md`、`codex/sessions/registry.md`、`operations/stability-ledger.md`。`codex/returns/build-out.md` のcommit時blobは `1347a6ab98d9ebba38d962b563e99f78d70642a9` で、commitから取り出した内容を再hashした値と一致した。P442本文・parent・path/blobを照合した。
+
+### 未解決・未確認事項
+
+P210 cutoff表不一致とClarify項目4の文書矛盾は未解決。P391/P390番号差も未解決で、商業P412独立照合は未確認。未取得事項は推測で補わず、判定変更・PASS格上げなし。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。
+
+**やりのこしたことは？（巡回450）** P210 cutoff表の訂正原典、Clarify項目4の権威資料・訂正根拠、P391/P390番号差の権威根拠、商業P412独立照合に必要なtracker正本・custodian・claim・公式照合日の一次資料が未取得。各部門のowner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群・CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側照合・7日安定記録も未取得または未確認。
