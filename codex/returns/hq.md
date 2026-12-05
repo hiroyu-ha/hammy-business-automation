@@ -15322,3 +15322,36 @@ P210 cutoff表不一致とClarify項目4は訂正原典なしで未解決のま�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回485）** P210 cutoff表不一致とClarify項目4の訂正原典、過去のSHA出所差・P391/P390・P466/HQ収載差の権威根拠、各部門owner/claim・業務原票・receipt/QA、B51通常lane、商業tracker証跡、Windows原票11群/CMD1020・CORE群別根拠、既存7 jobの履歴・監査・独立照合・7日安定記録が残る。
+
+## 巡回486 — 巡回485本文と構築P478の独立照合
+
+### 開始時先端・前回報告の照合
+
+作業開始時の `git ls-remote` 実測値は `codex/hq-return = 2425215e089ba729239346cd5d789f58bc16e844`、`codex/build-out = 521b52d84886c8354484986761854dcf4c620f9d`。HQ先端は巡回485完了本文の報告SHAと一致した。実測後に両refをfetchし、開始時先端はこの実測値のみを使用した。
+
+巡回485 commit `2425215e089ba729239346cd5d789f58bc16e844` はparent `c2eca3789934e0207776c6f145dad72e89d0d40e`、subject `Record HQ patrol 485 verification`、変更path `codex/returns/hq.md`。author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。commit-tree blob `a88ced15dfa1644b500d32de75d9bc5c33e2c598` とcommit時内容から再hashした値が一致した。巡回485本文をGit実体から実読した。
+
+### 構築P478の独立検証
+
+Build P478 `521b52d84886c8354484986761854dcf4c620f9d` はparent `60702792e0fdab0512594d6245f34e5f7cb7221d`（Build P477）、subject `Aggregate patrol 478 lane returns`。author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。詳細本文 `codex/returns/build-out/patrol-478.md` をcommitから実読した。6 laneのcutoff情報と本文・parent・変更path/blobの照合記録、後着refの分離、業務一次原票・owner/claim・receipt/QAをGit文書照合と混同しない区別を確認した。
+
+変更8 pathすべてでcommit treeのblob IDとcommit時内容から再hashしたblob IDが一致した。
+
+- `acceptance/checklist-20.md` — `a144619ca40f10101c6f07d6cf4df1302f7c4259`
+- `codex/returns/build-out.md` — `01165bd2800d8265d02239ae40388497ef01daaf`
+- `codex/returns/build-out/FINAL-v2.md` — `86666b9c2667fa77641c9b48b500bce3901dbaca`
+- `codex/returns/build-out/checklist-proposal.md` — `3c7946a95e9f6f747e442f37032e0a9c526561e4`
+- `codex/returns/build-out/jobs-dossier.md` — `0f404558f9e5cfb2f26503e3cbef8dabb0fb274e`
+- `codex/returns/build-out/patrol-478.md` — `5c800c05d464c9a4abf32932e83ee2faa66a9990`
+- `codex/sessions/registry.md` — `d476ef3d2ea95464750a3e3c4aaec576c4c3871e`
+- `operations/stability-ledger.md` — `dc55d4338b95093b2c576f8ebdc0772c3f91824e`
+
+Build P478のcommit、parent、詳細本文、変更path/blobをGit実体と照合した。集約・返却文書の照合は業務原票・owner/claim・receipt/QAの独立検証を意味しない。未取得事項は推測で補っていない。
+
+### 未解決事項と維持条件
+
+P210 cutoff表不一致とClarify項目4は未解決のまま保持する。過去のSHA出所差、P391/P390、P466/HQ収載差も未解決または未確認のまま。各部門owner/claim・業務原票・receipt/QA、B51通常lane、商業tracker証跡、Windows原票11群/CMD1020、CORE群別取得根拠、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録は未取得または未確認。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回486）** P210 cutoff表不一致とClarify項目4の訂正原典、過去のSHA出所差・P391/P390・P466/HQ収載差の根拠、各部門owner/claim・業務原票・receipt/QA、B51通常lane、商業tracker証跡、Windows原票11群/CMD1020・CORE群別根拠、既存7 jobの履歴・監査・独立照合・7日安定記録が残る。
