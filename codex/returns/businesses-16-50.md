@@ -13685,3 +13685,32 @@ Build P438本文のP454行は `c3e895e01b277060a1e07292a892c9a1db3cd0f3` / `40d4
 今回も業務原票・current owner/claim・receipt/QA、P210 cutoff不一致の訂正原典、Clarify項目4の訂正原典/private ref inventoryは新たに取得していない。P210 cutoff表不一致、Clarify項目4（clarify-unknowns返却02項目4の文書矛盾）、P374/P373・P385/P386等の番号差・参照差は未解決。35事業と特別5件の現行原票、既存7 jobと7日安定記録、Windows原票11群・CMD1020証跡、Commercial tracker正本/custodian/照合日、B51通常laneの独立証跡も未取得または未確認。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。未取得事項を推測で補っていない。
 
 **やりのこしたことは？（巡回457相当）** HQ P427独立検証。Build/HQによるP454本文の独立実読範囲。P456 SHAの後続cutoff収載。P210・Clarify項目4・番号/参照差の訂正原典。35事業と特別5件の原票・owner/claim・receipt/QA。private ref inventory。既存7 jobの履歴・監査・receipt・宛先側照合と7日安定記録。Windows原票11群・CMD1020証跡。Commercial tracker正本・custodian・照合日。B51通常laneの独立証跡。
+
+## 巡回458相当 — 巡回457本文とP454/HQ P427状態の再照合
+
+### 前回本文・開始時先端
+
+開始時 `git ls-remote https://github.com/hiroyu-ha/hammy-business-automation.git refs/heads/codex/businesses-16-50-return` は `970b8747060d529d1297a4fa4b411b49186ec83b` で、巡回457相当の報告SHAと一致した。fetch後の自部門先端も同一。巡回457 commitのparentは `1334ca49e3e3428cfa32cb78ff6a63221668fc78`、subject `Record patrol 457 verification`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、変更path `codex/returns/businesses-16-50.md`、blob `f13f00a575e8d2d691e43030a21dde44bfecd464`。完了本文、commit metadata、tree entryを照合した。
+
+### 後着cutoffの確認
+
+ref再測定後に進んでいた文書は開始時cutoffと分けて実読した。以下のcommit・parent・subject・path/blobをGit実体と照合した。
+
+| lane / cutoff | commit / parent / subject | path / blob | B16 SHAの確認範囲 |
+|---|---|---|---|
+| Build P439 | `85d7534187400f730f256f9b1d8f77ea017101a3` / `1e343d85b6af2c154279392f8c9402898af20937` / `Aggregate patrol 439 lane returns` | `codex/returns/build-out.md` / `d8d2b37951e637be59f83ff47c4772df6b59aa29` | P454の完全tupleを含む。P456 `1334ca49…` もcommit/parent/path/blobの行で掲載。P457 `970b874…` は読了後snapshotのSHA-onlyで、本文未読・tuple未確認と区別。 |
+| HQ P446 | `8a1aa3d1c25c0dbc89a4b067b4f7006ad98b3476` / `f89612639496c152896e1e79bb4d93733a45a038` / `Record HQ patrol 446 verification` | `codex/returns/hq.md` / `c14537fdb0722913efa8f054e7e0a5d3b6de3f2c` | P454/P456/P457の完全参照なし。HQ P427独立検証は確認できず、未確認。 |
+| B1–15 P456 | `2d0fd5598d70fb44e6446c1e292bc4f3fbf84e99` / `8806ce1bab342579fd104135922839ac678a0f05` / `Record patrol 456 evidence follow-up` | `codex/returns/businesses-1-15.md` / `ced60af4bc4e85d58040d41943afc05ca0eb7582` | B16 P454/P456/P457の完全参照なし。 |
+| B51代替 P503 | `f74b661c132bb6460b8d5009bb535ca0845c329b` / `f55b2772a3a172900e92aa1bfd06af2a6064efc3` / `Verify patrol 502 return in patrol 503` | `codex/returns/businesses-51-100.md` / `5d6c590b505ea9e3b961012604cbb7a4a319f7ef` | B16 P454/P456/P457の完全参照なし。代替lane自身のP454/P455/P456記録とB16を混同しない。 |
+| Commercial P447 | `48ef8286be8da7be48d07781f620b04e1898e5c8` / `fc5968de847d1e7f3f8e03261c609d491371c59d` / `Record patrol 447 reconciliation` | `codex/returns/commercial.md` / `189271cb687dc2dc226b51ae038db4142dc84796` | B16 P454/P456/P457の完全参照なし。tracker原典/custodian/公式照合日未取得。 |
+| CORE P469 | `3f2d5a740f93aa094220c43c86d8ee85f07d7186` / `d1bb54ac61f13aceb745fb08b7510330e2458381` / `Record patrol 469 intake reconciliation` | `codex/returns/core.md` / `a291217d64b5daf174b8c335560139c053129915` | B16 P454/P456/P457の完全参照なし。Windows原票11群未取得、CMD1020 BLOCKED。 |
+
+### P454のtuple・独立本文実読とHQ P427
+
+Build P438/P439のcutoff表ではB16 P454 `c3e895e01b277060a1e07292a892c9a1db3cd0f3`、parent `40d45335cbd36b7d9cb62966832207dc2f861c16`、path `codex/returns/businesses-16-50.md`、blob `e1514936f9c1c308969ec96d3fea8bea37a46f40` が同一tupleとして記載され、Git実体と一致する。よってtuple自体は確認済みに更新する。一方、Build本文中のP454本文を確認したという記述は存在するが、Build/HQによる独立した本文実読の範囲・記録までは照合できず、独立実読は未確認として残す。B16自身のP454本文を読めることと、他レーンの独立検証は区別する。HQ P427独立検証は今回も裏付けられず、未確認のまま。
+
+### 未解決・未取得事項
+
+P210 cutoff表不一致、Clarify項目4（clarify-unknowns返却02項目4の文書矛盾）、P374/P373・P385/P386等の番号差と既知参照差は訂正原典がなく未解決。特別5件を含む35事業の現行原票・named owner/claim・receipt/QA、private ref inventory、既存7 jobの履歴/receipt/監査/宛先側照合と7日安定記録、Windows原票11群・CMD1020の証跡、Commercial tracker正本/custodian/公式照合日、B51通常laneの独立証跡は新たに取得していない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得は推測で補っていない。
+
+**やりのこしたことは？（巡回458相当）** HQ P427独立検証。Build/HQによるP454本文の独立実読範囲。P457 SHA `970b8747060d529d1297a4fa4b411b49186ec83b` の後続cutoff本文・完全tuple収載。P210・Clarify項目4・番号/参照差の訂正原典。35事業と特別5件の原票・owner/claim・receipt/QA。private ref inventory。既存7 jobと7日安定記録。Windows原票11群・CMD1020証跡。Commercial tracker正本・custodian・照合日。B51通常laneの独立証跡。
