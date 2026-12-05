@@ -6294,3 +6294,5 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回447（2026-12-06）：開始時Build `2c5edf1c5d2a0072a78efd022c7e9d10d503a3b7` は巡回446報告と一致。HQ P453、B1 P463、B16 P464相当、B51代替P509相当、商業P454、CORE P476の本文・parent・path/blobを照合。強化14非該当。B1返却は既存自動化を一時停止したと記録するが、本集約からの操作なし。読了後B51代替 `c52861910225acc0ac9e313a663d7c8564246ee0` はSHAのみ・本文未検証。P210/Clarify #4/P391-P390未解決、P386未検証、Windows11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、判定据置。詳細：`codex/returns/build-out.md` 巡回447。
 
 巡回448（2026-12-06）：開始時Build `6566f029570775bd8c3f558775a2f73542f80799` は巡回447報告と一致。指定6レーンの本文・parent・path/blobを照合し、447でSHA-onlyだったB51代替P510相当の本文を確認。強化14非該当。読了後のHQ/B51代替/商業/CORE先端4件はSHAのみ・本文未検証。P210・Clarify #4・P391/P390未解決、商業P386未検証、Windows11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50維持、判定据置、job変更・外部送信なし。詳細：`codex/returns/build-out.md` 巡回448。
+
+巡回449（2026-12-06）：Build開始先端 `d136bf41bd2f35ea9d42e15d3f53d10c469e0970` は巡回448報告と一致。6レーンの本文・parent・path/blobを照合し、448でSHA-onlyだったHQ/B51代替/商業/CORE本文を確認。HQ454のSHA差は転記ミスと確認。強化14非該当。照合後の前進なし。P210・Clarify #4・P391/P390未解決、商業P386未検証、Windows11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、job変更・外部送信なし。詳細：`codex/returns/build-out.md` 巡回449。

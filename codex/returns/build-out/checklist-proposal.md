@@ -2022,3 +2022,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回447照合：Build開始先端 `2c5edf1c5d2a0072a78efd022c7e9d10d503a3b7` は巡回446報告と一致。指定6レーンの本文・parent・path/blobを確認。B1本文の既存自動化一時停止記録は本巡回での設定変更とは別。強化14非該当。読了後B51代替 `c52861910225acc0ac9e313a663d7c8564246ee0` はSHAのみ・本文未検証。P210・Clarify #4・P391/P390未解決、P386未検証、Windows11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、判定変更なし。
 
 巡回448照合：Build開始先端 `6566f029570775bd8c3f558775a2f73542f80799` は巡回447報告と一致。6レーンの本文・parent・path/blobを確認し、前回未検証のB51代替ref本文を照合。強化14非該当。読了後のHQ/B51代替/商業/CORE先端はSHAのみ・本文未検証。P210・Clarify #4・P391/P390未解決、P386未検証、Windows11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、判定変更なし。
+
+巡回449照合：Build開始先端 `d136bf41bd2f35ea9d42e15d3f53d10c469e0970` は巡回448報告と一致。指定6レーンの本文・parent・path/blobを照合し、前回SHA-onlyだったHQ/B51代替/商業/CORE本文を確認。HQ454 SHAの転記ミスは修正根拠を確認。強化14非該当、照合後前進なし。P210・Clarify #4・P391/P390未解決、P386未検証。STOP/HOLD50、判定変更・job変更なし。
