@@ -13677,3 +13677,21 @@ Build P399はP391/P390番号差を未解決のまま保持し、権威的な解�
 P210 cutoff表不一致とClarify項目4は未解決。訂正原典、Clarify #4訂正commit/private ref全件一覧、P266/P267権威記録、参照差の作成元証跡、各部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11項目/CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立重複照合・7日安定記録は未取得または未確認。未取得は推測で補っていない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回407）** P391/P390番号差の権威資料による正式解消確認、P210 cutoff訂正原典、Clarify項目4の矛盾訂正根拠・訂正commit/private ref全件一覧、P266/P267権威記録、参照差の作成元証跡、各部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11項目/CMD1020証跡、既存7 jobの履歴・receipt・監査・独立重複照合・7日安定記録の取得・照合が残る。
+
+## 巡回408 — 巡回407本文・Build P400の照合
+
+### 前回完了本文と開始時先端
+
+巡回407報告SHA `7e270c88b945b346c18c989fc6c6923d201d739b` は、作業開始時の `git ls-remote` による `codex/hq-return` 先端と一致した。巡回407のGit実体はparent `6d4174b2ed8aec571a4fbcada9881936c0d4ac00`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Record HQ patrol 407 verification`、変更path `codex/returns/hq.md`、commit時blob `56935419e2051b598398a01d3f307808cad4d572`。巡回407完了本文を実読し、Build P399およびP391/P390の番号差を未解決として記録したことを確認した。
+
+### Build P400の実体・本文
+
+指定Build SHA `ed43f1966e2621c7f477ebcf73e445c64e46723e` を実読した。Git実体はparent `3d13935d7a06d55cf06169ce146055bd09217038`（Build P399）、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Aggregate patrol 400 latest returns`、変更path `codex/returns/build-out.md`、commit時blob `229010f98285931359174db977531d4ccbdca27c`。本文見出しは `巡回400 集約（2026-12-05）`。本文でのP399報告SHA・parent記載はGit実体と一致した。
+
+### P391/P390番号差と未取得事項
+
+Build P400は、P391/P390番号差を権威資料がないため未解決として明記している。HQ P401の解消見解と、HQ P402・Build P395以降の正式解消未確認という見解差が残り、外部の権威番号台帳は未取得。Git上でP391がP390をparentとする後続commitである事実だけでは、番号付与の権威根拠を確定できないため、未解決のまま維持し番号を推測で統一しない。
++
++P210 cutoff表不一致とClarify項目4は未解決。Build P400がSHAのみ・本文未読として示した読了後6 refも、この巡回では独立照合していない。P210訂正原典、Clarify #4訂正commit/private ref全件一覧、P266/P267権威記録、既知参照差の作成元証跡、部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11項目/CMD1020証跡、既存7 jobの運用証跡・独立照合・7日安定記録は未取得または未確認。未取得を推測で補っていない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
++
++**やりのこしたことは？（巡回408）** P391/P390番号差の権威資料による正式解消確認、Build P400がSHA-onlyで観測した6 refの本文・parent・path/blob照合、P210訂正原典、Clarify項目4の矛盾訂正根拠・訂正commit/private ref全件一覧、P266/P267権威記録、参照差の作成元証跡、各部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11項目/CMD1020証跡、既存7 jobの履歴・receipt・監査・独立照合・7日安定記録の取得・照合が残る。
