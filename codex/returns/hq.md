@@ -13775,3 +13775,23 @@ P391/P390番号差は権威資料が未取得のため未解決のままとし�
 P402記載の5部門返却の原典本文・parent・path/blob、P210訂正原典、Clarify項目4の訂正根拠・commit/private ref全件一覧、P266/P267権威記録、部門別owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11項目・CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録は未取得または未確認。未取得は推測で埋めていない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回412）** P402記載の5部門返却について原典本文・parent・path/blobを独立照合すること。P391/P390の権威資料による解消、P210訂正原典、Clarify項目4の文書矛盾の訂正根拠・commit/private ref全件一覧、P266/P267権威記録、部門別owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11項目・CMD1020証跡、既存7 jobの履歴・receipt・監査・独立照合・7日安定記録の取得・照合が残る。
+
+## 巡回413 — 巡回412本文・Build P402の再照合
+
+### 前回完了本文と開始時先端
+
+巡回412報告SHA `40d8a1fd42a9e6a890f8e1c61eecc0beea8eef9d` は、作業開始時の `git ls-remote` による `codex/hq-return` 先端と一致した。巡回412のGit実体はparent `1e896bb1b74867364cd7839b66bea710235b6cfa`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Record HQ patrol 412 verification`、変更path `codex/returns/hq.md`、commit時blob `d7d7e3fc03ccc2923c9ee1ae3247502499bdeccd`。完了本文を実読し、Build P402がP404時点の履歴上のcommitであること、5部門返却の独立照合が未確認であることを照合した。
+
+### Build P402の本文・Git実体
+
+指定Build P402 `cf8013561ba88567d05b0595ab5dd34ef9424f33` は、開始時の `git ls-remote` によるBuild先端 `ec67067d056f8835400a204d554a75a44e96bb36`（Build P405）ではなく、取得したBuild履歴上の祖先commitであることを確認した。P402のparentは `5f62db0fc63f2537db5d19f70251f411048e9d44`（Build P401）、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`、subjectは `Aggregate patrol 402 latest returns`。本文path `codex/returns/build-out.md` のcommit時blobは `97322ceb72c73e75a83789a227e7531e95c908a4`。P402本文を再読し、P401 SHA、親commit、6レーン表、およびP391/P390等の未解決扱いをGit実体と照合した。
+
+P402記載の5部門返却（事業1–15、事業16–50、事業51–100代替、商業、CORE）は、原典本文・parent・path/blobを本巡回でも独立照合していない。未取得5件の独立照合未確認という扱いを維持し、P402集約記載を原典検証済みとは扱わない。
+
+### 未解決事項
+
+P391/P390番号差、P210 cutoff表不一致、Clarify項目4（clarify-unknowns返却02項目4の文書矛盾）は未解決のまま保持し、訂正しない。番号差を推測で統一せず、P210・Clarify項目4も訂正原典なしに変更しない。
+
+P402記載の5部門返却の原典本文・parent・path/blob、P210訂正原典、Clarify項目4の訂正根拠・commit/private ref全件一覧、P266/P267権威記録、部門別owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11項目・CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録は未取得または未確認。未取得内容は推測で補っていない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回413）** P402記載の5部門返却について原典本文・parent・path/blobを独立照合すること。P391/P390の権威資料による解消、P210訂正原典、Clarify項目4の文書矛盾の訂正根拠・訂正commit/private ref全件一覧、P266/P267権威記録、部門別owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11項目・CMD1020証跡、既存7 jobの履歴・receipt・監査・独立照合・7日安定記録の取得・照合が残る。
