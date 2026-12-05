@@ -1097,3 +1097,13 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回479）** 公式最新照合日と正規tracker・custodian/ACL・assignment/claim・date field/latest audit原票の取得および本部照合。P386検証。P210 cutoff表不一致・Clarify項目4・P391/P390・P466/HQ記載差の権威原典・訂正根拠の確認。独立業務原票・receipt/QA、B51通常lane、Windows原票11群/CMD1020、既存7 jobの履歴・監査・独立照合・7日安定記録の確認。
+
+## 巡回480 — 巡回479完了本文とGit実体の照合
+
+作業開始時に実測した `git ls-remote` の `codex/commercial-return` 先端 `f3bc2ae8132faf841edc23d1b47a7f11a92d3a8a` は巡回479完了報告SHAと一致し、fetch後HEADも同一だった。巡回479 commitの親は `4cc9113b6d3271caef9b86724017c1dbc7b201a5`、subjectは `Record patrol 479 reconciliation`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathは `codex/returns/commercial.md`、巡回479 commit時点のblobは `78840ff5fafec9054ac7f2244e82dad0d741cb44`。完了報告SHA、親、subject、path/blobおよび本文をGit実体と照合した。
+
+今回確認できたのは返却記録とGit commitのみで、新しい業務一次原票または訂正原典は取得していない。公式最新照合日は未取得のまま。商業P386は未検証。P210 cutoff表不一致とClarify項目4は未解決で、訂正原典なしに変更していない。正規tracker・custodian/ACL・assignment/claim・date field/latest audit原票、P391/P390およびP466/HQ記載差の根拠、独立業務原票・receipt/QA、B51通常lane、Windows原票11群/CMD1020証跡、既存7 jobの履歴・監査・独立照合・7日安定記録は未取得または未確認であり、推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回480）** 公式最新照合日と正規tracker・custodian/ACL・assignment/claim・date field/latest audit原票の取得および本部照合。P386検証。P210 cutoff表不一致・Clarify項目4・P391/P390・P466/HQ記載差の権威原典・訂正根拠の確認。独立業務原票・receipt/QA、B51通常lane、Windows原票11群/CMD1020、既存7 jobの履歴・監査・独立照合・7日安定記録の確認。
