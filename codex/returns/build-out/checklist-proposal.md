@@ -2007,3 +2007,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 巡回441照合：Build開始先端 `1af2f9a1a403a1f46f3bac487e4b508d411129f8` は巡回440報告と一致。6レーン最新読了cutoffの本文・parent・path/blobを照合し、指定されたP455–P458の後続収載範囲を区別。P455/P456/P457は過去のBuild P438/P439/P440でtuple確認、P458は今回P441でtuple記録。これは業務原票・owner/claim・receipt/QAまたは独立HQレビューを証明しない。強化14非該当。最終再測定後のHQ/B51代替/商業先端はSHAのみ・本文未検証。P210・Clarify #4・P391/P390未解決、商業P386未検証、Windows11群Not retrieved、CMD1020 BLOCKED。
 コミット直前にB16 `9d96aa8dd9ab229c9c563849e8a0ba6d33c9170e` への進行を検出。SHAのみ・本文未読・未検証として別cutoff。
+
+巡回442照合：Build開始先端 `18a528a2b8881a61a47e80bc930072dae9601212` は巡回441報告と一致。6部門の返却本文・parent・path/blobおよびCORE P471を確認。P455/P456/P457/P458のBuild収載cutoffをP438/P439/P440/P441・今回P442に分けて記録し、業務証跡/独立HQ検証とは区別。強化14非該当。読了後B51代替refはSHAのみ・未検証。P210・Clarify #4・P391/P390未解決、商業P386未検証、Windows原票11群Not retrieved、CMD1020 BLOCKED。
