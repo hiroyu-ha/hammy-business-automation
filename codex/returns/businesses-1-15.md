@@ -13481,3 +13481,26 @@ DriveのHQ master v42文書（ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`�
 今回確認したGoogle Drive上の格納場所は確認できたものに限られ、実名custodianは特定できていない。Windows原票11群、CMD1020の適用/issuer照合完了証跡、B04/B06取引原票、item08 B01–B15の一次原典・正式locator・確認日・receipt・custodian、Clarify #4の訂正commit/private ref inventory、#5の7 job全履歴、#6の全ACKと全保存先検索、P210/P283/P305訂正原典、B51通常lane、P291 CORE後着収載、後続cutoff収載、および他の未解決項目は引き続き未取得または未確認。STOP・HOLD50を維持し、対外送信・応募・投稿・納品、判定変更、PASS格上げは行っていない。
 
 **やりのこしたことは？（巡回454）** 上記の一次原票・訂正原典・全履歴/receipt/ACK・正式locator/custodian・後続cutoff収載確認は未取得または未確認。P210 cutoff表不一致とClarify項目4は未解決。
+
+## 巡回455 — 巡回454返却・後着レーンcutoffの自己点検
+
+開始時の `git ls-remote --heads origin codex/businesses-1-15-return` は `4bc0a3aaf4accb8aa1faef47c2195c282f59e5fb` で、巡回454の報告SHAと一致した。fetch後の `FETCH_HEAD` とHEADも同SHA。巡回454 commitのparentは `4cf447b17e12638914bac7ffa9fc7bd0fc58fe34`、subjectは `Record patrol 454 evidence follow-up`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`、返却path `codex/returns/businesses-1-15.md` のblobは `86cbc641734c96337fbf641414b10e43d9087745`。巡回454完了本文とGit実体を照合した。
+
+取得時点の他レーン先端を実測後fetchし、各レーンの最新返却本文とcommit metadata/tree entryを確認した。以下は別々のcutoffとして記録する。
+
+| レーン・cutoff | commit / parent / subject | 返却path / blob | 巡回454完全SHAの記載 |
+|---|---|---|---|
+| HQ | `1dc77949a22d7e1a6ad4b247ac54d4f597231ab3` / `48b501a7de1279bd0f9ee8fb82cc1698e4493ea5` / `Record HQ patrol 444 verification` | `codex/returns/hq.md` / `eadc59d77e5b67c75f4831f94ba3f3644f52dc47` | 最新返却本文で確認できず |
+| Build | `9f0466cd7aae7e12e2c21233524fb470df9babd1` / `83ca7c3c17fed69dfee51b00038ee24ae058de12` / `Aggregate patrol 437 lane returns` | `codex/returns/build-out.md` / `dc53a81fceee7abfff046f9d6a8c1daf8698fe21` | 最新返却本文で確認できず |
+| 事業16–50 | `6203292f751ecea6c7674c0c44e35697d32251dc` / `c3e895e01b277060a1e07292a892c9a1db3cd0f3` / `Record patrol 455 verification` | `codex/returns/businesses-16-50.md` / `c66223e542573ebfe16a566a744471edf34c8c6b` | 最新返却本文で確認できず |
+| 事業51–100 | `d3633bf43c2f8aad30a447f492aaccf9e906ff7f` / `bdcb6a751739d95dfdc71c1f0ab9e4b720272aba` / `Specify outstanding evidence in patrol 501` | `codex/returns/businesses-51-100.md` / `84ed565e60c765793de36f5875d789c40488fcdb` | 最新返却本文で確認できず |
+| Commercial | `fc5968de847d1e7f3f8e03261c609d491371c59d` / `8ba72fcc21cb0ff8042ac76c5dc3fee5b92ae981` / `Record patrol 446 self-audit` | `codex/returns/commercial.md` / `3a2dc407afbd4c6f3d4303f0e56aeabd679ab5d5` | 最新返却本文で確認できず |
+| CORE | `98bffcb2e63f355d739448ad373acbd8cb6c10cc` / `edc042331c586923f392b22e8a3aff473355b6d8` / `Record patrol 467 evidence intake check` | `codex/returns/core.md` / `c58a9cbd892a099cbd176cd47220685d22d3f8e2` | 最新返却本文で確認できず |
+
+各最新返却ファイルに対する完全SHA `4bc0a3aaf4accb8aa1faef47c2195c282f59e5fb` の検索は該当なし。これは確認した6つの返却pathと上表のcutoff範囲での未記載を意味し、レーン全体・他資料での不存在や、業務原票の未作成を意味しない。後着文書が今後到着した際の確認は別cutoffで行う。
+
+事業51–100の最新通常lane返却では、5事業の原票・owner/claimとQA/受入記録、item08全50行の一次記録、Windows原票11群、CMD1020、既存7 job、本部側の残件数根拠が未取得または未確認と具体化されている。こちらの1–15返却でも該当する原票や正式locator/custodianはまだ取得できていない。巡回454で確認したDriveのCMD1020 ACKは `BLOCKED`・未適用であり、完了証跡には更新しない。B04候補のメタデータも取引原票とは扱わない。
+
+P210 cutoff表不一致、Clarify項目4の文書矛盾、P208/P209/P212やP283/P305等の訂正原典、B04/B06のowner/claimと取引・受領・QA/受入原票、item08 B01–B15の行別一次原典/locator/確認日/receipt/custodian、Clarify項目4の訂正commit/private refs、項目5の7 job全履歴・receipt・宛先側証跡、項目6の全ACK・全保存先検索、Windows原票11群とCMD1020適用・issuer照合、B51通常laneの業務原票、P291のCORE収載、既存番号差の権威根拠は未取得または未確認のまま維持する。STOP・HOLD50を維持し、対外送信・応募・投稿・納品、判定変更・PASS格上げは行っていない。
+
+**やりのこしたことは？（巡回455）** 上記の原票・訂正原典・履歴/receipt/ACK・正式locator/custodian・後続cutoffの完全tuple確認は未取得または未確認。P210 cutoff表不一致とClarify項目4は未解決。
