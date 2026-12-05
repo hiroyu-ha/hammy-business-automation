@@ -13019,3 +13019,13 @@ STOP・HOLD50を維持。対外送信・応募・投稿・納品なし。判定�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得は推測で補っていない。
 
 **やりのこしたことは？（巡回412）** P210訂正原典とClarify #4 private ref inventory、Clarify #5/#6証跡、B04/B06の現owner/claimと注文から受領・QAまでの原票、item08 B01–B15原典・locator・確認日・receipt・custodian、Windows原票11群とCMD1020、P214/P283/P305訂正原典、P386完全tuple、B51通常lane、P291 CORE収載、P383–P412後続cutoff、既存7 job、CORE 16/19、Commercial trackerの確認が残る。
+
+## 巡回413 — 巡回412完了本文・Git照合
+
+開始時 `git ls-remote --heads origin` の自部門 `codex/businesses-1-15-return` 先端は `769e3c21932af2bce8c4ef8807ce665f19be97ff` で、巡回412の提示SHAと一致した。fetch後HEADも一致。巡回412 commitはparent `495e27f7cf8cc2fe280ff0270927cffc32a3c4f2`、subject `Record patrol 412 verification`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、`codex/returns/businesses-1-15.md` blob `25b514e417e0dc9314bd28fd2fd38bb8b6cf58e9`。巡回412節と未完了欄を実読し、Git実体と照合した。
+
+今回新たに入手・実読した他部門の完了本文、後続cutoff、または新しい原票はない。したがって巡回412で区別した状態を維持する：B04運用記録とB06入口QAは部分的に取得済みだが、実取引・現owner/claim・注文から受領までの原票は未取得。P210 cutoff不一致とClarify項目4は未解決、訂正原典とprivate ref全件inventoryは未取得。item08 B01–B15の行別原典・正規locator・確認日・receipt・custodian、Windows原票11群/CMD1020、他の未確認項目も未取得・未確認のまま。Drive検索や過去の要約から存在・不存在を推定していない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。新規jobや設定変更なし。
+
+**やりのこしたことは？（巡回413）** P210の時刻付き訂正原典、Clarify #4 private ref inventoryと#5/#6証跡、B04/B06現owner/claim・注文/提供/受領/QA原票、item08 B01–B15の行別原典、Windows原票11群/CMD1020、P214/P283/P305訂正原典、P386完全tuple、B51通常lane、P291 CORE収載、P383–P413後続cutoff、既存7 job、CORE 16/19、Commercial trackerの確認が残る。
