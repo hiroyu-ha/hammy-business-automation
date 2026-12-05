@@ -14649,3 +14649,35 @@ P210 cutoff表不一致、Clarify項目4、P391/P390・P466/HQ記載差、`3c0b1
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回487相当）** HQ P427独立検証、P454本文の独立実読範囲、P466のHQ独立検証証跡、P486の後続cutoff本文照合、P210/Clarify項目4/P391-P390/P466記載差/`3c0b18a8...` の訂正原典、独立業務原票・owner/claim・receipt/QA、B51通常lane、商業P386・tracker正本、Windows原票11群/CMD1020、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録が残る。
+
+## 巡回488相当 — 巡回487返却の自己点検と後着参照
+
+### 開始時先端と前回本文
+
+開始時に `git ls-remote origin refs/heads/codex/businesses-16-50-return` で実測した先端は `e94364f9b3f1fb3985546191b3d1028430482fe6`。巡回487相当完了本文に記された報告SHAと一致した。fetch後に同じcommitを確認し、parent `3c894552069badf1a1f6da344fc6368a9c86f706`、subject `Record patrol 487 unresolved evidence`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、変更path `codex/returns/businesses-16-50.md`、commit時blob `b805e70bfff079aa17130525489a1ebf47ccc776` をGit実体で照合した。作業identityを同じ氏名・メールに設定した。
+
+### 取得時点の各lane返却
+
+各refを `git ls-remote` で測定しfetchした。下表は取得時点の先端commitと、返却本文のGit上の記録である。文書間のSHA参照は業務一次原票による独立検証とは区別する。
+
+| lane/cutoff | commit / parent / subject / Git時刻 | path / commit時blob | B16 P487 SHA `e94364f9…` の扱い |
+|---|---|---|---|
+| HQ P476 | `c196a2bf60e6a45edba8284df2fdb08c48553fdf` / `b4bd698d54ec00f687a4da902868ea3d26a4fbf3` / `Record HQ patrol 476 verification` / 06:22:45 JST | `codex/returns/hq.md` / `81e0a8e5545b49a8cbf1cc34b38a3fd57e68833b` | 完全SHAの一致なし。P427の独立検証、P454の独立実読範囲、P466のHQ側独立検証を裏付ける新しい一次証跡も確認できない。 |
+| Build P469 | `4e6a4f18d6aaa51516b124694ee70f12967df5e7` / `22dc4213c3b0c5e7ead4d3f58ee91cafde68d586` / `Aggregate patrol 469 lane returns` / 06:12:57 JST | `codex/returns/build-out.md` / `6390beaadbb9074130916a62f96bbc901e589901`; 詳細 `codex/returns/build-out/patrol-469.md` / `9f3accee046a240fdb7accbfbf7971049aa8e4c5` | 当該cutoffはB16 P487 commit時刻より前。P469のB16行はP486を記録しており、P487の後続収載・検証を示すものではない。 |
+| 事業1–15 P487 | `f62d1f522503734da6297ce95b7af81850d25917` / `160a63e0b932e16c61d1fe3d5ef111d00f00fc31` / `Record patrol 487 HQ P466 follow-up` / 06:35:11 JST | `codex/returns/businesses-1-15.md` / `8827c3c06cebb8991249deb75d9371252f8c837c` | 同文書の表にB16 P487の完全SHA・parent・path/blobを確認。これは別部門返却間の文書参照で、HQ独立検証や業務原票検証ではない。 |
+| B51代替 P533 | `b2cfe736a4a6b1d2bee1f39d9e8635ecb92b8f71` / `9eba2660ff8a53988fb1b981451eecb848db37bf` / `Record businesses 51–100 patrol 533 verification` / 06:34:39 JST | `codex/returns/businesses-51-100.md` / `ba43e59ee7453e5bf76930f5d1d9967ffbea0474` | 完全SHAの一致なし。代替laneであり、通常B51 laneの証拠ではない。 |
+| Commercial P478 | `4cc9113b6d3271caef9b86724017c1dbc7b201a5` / `8a07974de67eece32e9c9b12958300104440c236` / `Record patrol 478 reconciliation` / 06:34:40 JST | `codex/returns/commercial.md` / `78a6e88befbc0cc7023961caf76b7aed31831aa9` | 完全SHAの一致なし。tracker原典・custodian・公式照合日の根拠は未取得または未確認。 |
+| CORE P500 | `71cc69973a3aa02067eb0644d7b173adb34b5318` / `e6930339cafdf415c352ecdc6c2173266343c642` / `Record patrol 500 self review` / 06:35:02 JST | `codex/returns/core.md` / `2025dd5f55ed42cfb4eda3d72d9f8dbc2eec70a3` | 完全SHAの一致なし。Windows原票11群未取得、CMD1020 BLOCKEDとの記録を確認。 |
+
+取得した各文書で完全SHA `e94364f9b3f1fb3985546191b3d1028430482fe6` を検索したところ、B1 P487の表にのみB16 P487の完全tupleがあり、HQ・Build・B51代替・Commercial・COREでは一致しなかった。Build P469はB16 P487 commitより前のcutoffであるため、非収載の証明として扱わない。読了後の再測定でも各refは上表の取得時点から変化していなかった。
+
+### 未確認事項と維持条件
+
+- **HQ P427独立検証**：業務一次原票、named owner/claim、receipt/QAによる独立裏付けは未確認のまま。
+- **P454本文の独立実読範囲**：対象本文・実読範囲を示す根拠は未確認のまま。
+- **P466のHQ側独立検証**：P466/HQ記載差を解消する訂正原典および独立業務証跡は未取得。未確認のまま。
+- P210 cutoff表不一致、Clarify項目4、P391/P390・P466/HQ記載差、および過去のSHA出所差は訂正原典がなく未解決のまま。独立業務原票・owner/claim・receipt/QA、B51通常lane、商業trackerの正規所在・custodian・公式照合日、Windows原票11群/CMD1020、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録も未取得または未確認。推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回488相当）** HQ P427独立検証、P454本文の独立実読範囲、P466のHQ側独立検証と記載差の訂正原典、P210 cutoff表不一致・Clarify項目4・P391/P390・過去のSHA出所差の権威根拠、独立業務原票・owner/claim・receipt/QA、B51通常lane、商業tracker正本・custodian・公式照合日、Windows原票11群/CMD1020、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録が残る。
