@@ -503,3 +503,15 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？** 公式最新照合日、正規tracker/custodian/ACL・assignment/claim・field/audit原票の取得と本部照合。商業P386の検証。P210 cutoff表不一致とClarify項目4の権威原典・訂正根拠の確認。B51通常lane、Windows原票11群・CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡の確認。
+
+## 巡回420 — 巡回419完了本文と継続事項の照合
+
+作業開始時の `git ls-remote` は `codex/commercial-return` の先端を `6a5228a5fe74e489e0ec77ab455036ff5bb8a09c` と示し、巡回419完了本文の報告SHAと一致した。fetch後HEADも同一。対象commit `6a5228a5fe74e489e0ec77ab455036ff5bb8a09c` の親は `75263de1d1e7eda70aee3bcdbb09abce224640d2`、subjectは `Record patrol 419 reconciliation`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathは `codex/returns/commercial.md`、同commitのblobは `2632aa083771ab0af60a2c94a15756e766f257d6`。巡回419節・完了本文・親commit・path/blobを実読して照合した。
+
+巡回419節は、巡回418報告SHA `75263de1d1e7eda70aee3bcdbb09abce224640d2` と開始時先端の一致、旧報告SHA `a0e14f16a29a16e850ae6e69cb5238ac2434c3` の未到達、再適用commit `aba63db1c0d6457df598a7677a65b63c0e2871b3` を確認した記録を保持している。今回、新たな一次原票や訂正根拠は確認していない。
+
+公式最新照合日は未取得。商業P386は未検証のまま保持する。正規tracker/custodian/ACL、assignment/claim、公式照合日field・最新audit原票の取得と本部照合は未完了。P210 cutoff表不一致とClarify項目4（clarify-unknowns返却02項目4の文書矛盾）は未解決で、訂正原典なしに変更していない。B51通常lane、Windows原票11群、CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡も未取得または未確認。未取得情報は推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？** 公式最新照合日と正規tracker/custodian/ACL・assignment/claim・field/audit原票の取得と本部照合。商業P386の検証。P210 cutoff表不一致とClarify項目4の権威原典・訂正根拠の確認。B51通常lane、Windows原票11群・CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡の確認。
