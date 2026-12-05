@@ -2002,7 +2002,7 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 巡回439照合：Build開始先端 `1e343d85b6af2c154279392f8c9402898af20937` は巡回438報告SHAと一致。前回SHA-onlyだった6 refを本文・parent・path/blob照合。開始時のB51代替後着、作業中のHQ・商業・CORE後着も別cutoffで照合。読了後B1・B16 refはSHAのみ・本文未検証。強化14非該当。P455後続tupleの収載・独立確認は未確認。P210・Clarify #4・P391/P390未解決、商業P386未検証。
 
-巡回440照合：Build開始先端 `85d7534187400f730f256f9b1d8f77ea017101a3` は巡回439報告と一致。指定6レーン本文・parent・path/blobを照合し、439で未検証だったB1/B16本文確認を完了。B51代替の実測後続 `f74b661c132bb6460b8d5009bb535ca0845c329b` も別cutoffで本文照合。強化14非該当。P210・Clarify #4・P391/P390未解決、商業P386/tracker一次資料未検証、B51通常lane未確認。Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50維持、判定変更なし。
+巡回440照合：Build開始先端 `85d7534187400f730f256f9b1d8f77ea017101a3` は巡回439報告と一致。指定6レーン本文・parent・path/blobを照合し、439で未検証だったB1/B16本文確認を完了。B51代替の実測後続 `f74b661c132bb6460b8d5009bb535ca0845c329b` も別cutoffで本文照合。強化14非該当。読了後のB51代替 `24328484e874ac0f8dbbb813fdb8f815d9d43b81` はSHAのみ・本文未検証。P210・Clarify #4・P391/P390未解決、商業P386/tracker一次資料未検証、B51通常lane未確認。Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50維持、判定変更なし。
 最終再測定でB1 `246c5b323549cbcfd1afccda5d540438190f07aa`、商業 `541f83fdfa0127e63bd50b9af5d9cf090a9044e9`、CORE `6e9051d4bcab664fd743cc43e556bca225fc4f0b` へ進行。SHAのみで本文未読・未検証。
 
 巡回441照合：Build開始先端 `1af2f9a1a403a1f46f3bac487e4b508d411129f8` は巡回440報告と一致。6レーン最新読了cutoffの本文・parent・path/blobを照合し、指定されたP455–P458の後続収載範囲を区別。P455/P456/P457は過去のBuild P438/P439/P440でtuple確認、P458は今回P441でtuple記録。これは業務原票・owner/claim・receipt/QAまたは独立HQレビューを証明しない。強化14非該当。最終再測定後のHQ/B51代替/商業先端はSHAのみ・本文未検証。P210・Clarify #4・P391/P390未解決、商業P386未検証、Windows11群Not retrieved、CMD1020 BLOCKED。
@@ -2024,3 +2024,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回448照合：Build開始先端 `6566f029570775bd8c3f558775a2f73542f80799` は巡回447報告と一致。6レーンの本文・parent・path/blobを確認し、前回未検証のB51代替ref本文を照合。強化14非該当。読了後のHQ/B51代替/商業/CORE先端はSHAのみ・本文未検証。P210・Clarify #4・P391/P390未解決、P386未検証、Windows11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、判定変更なし。
 
 巡回449照合：Build開始先端 `d136bf41bd2f35ea9d42e15d3f53d10c469e0970` は巡回448報告と一致。指定6レーンの本文・parent・path/blobを照合し、前回SHA-onlyだったHQ/B51代替/商業/CORE本文を確認。HQ454 SHAの転記ミスは修正根拠を確認。強化14非該当、照合後前進なし。P210・Clarify #4・P391/P390未解決、P386未検証。STOP/HOLD50、判定変更・job変更なし。
+
+巡回450照合：Build開始先端 `faa25967e379ffaa9a8981f18bfc0faa3fcea310` は巡回449報告と一致。指定6 SHAの本文・parent・path/blobを照合。HQ/商業/COREでは開始時remote先端が指定SHAの子だったため、指定SHAの検証cutoffと実測先端SHA-only未検証を分離。強化14非該当。P210・Clarify #4・P391/P390未解決、商業P386未検証。STOP/HOLD50、job変更なし。
