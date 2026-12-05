@@ -12038,3 +12038,13 @@ Windows原票11群について、P405の変更は返却記録だけであり、�
 STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。
 
 **やりのこしたことは？（巡回406）** Windows原票11群とprivate manifest/receiptの受領確認・群別およびmetadata照合、CMD1020証跡取得（BLOCKED維持）、P210訂正原典、Clarify項目4の訂正commit/private refs、P214/P283等の訂正根拠、owner/claim権威記録、既存7 jobのread-only証跡と7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383後着HQ/B51本文の取得・照合が残る。
+
+## 巡回407 — 巡回406報告と受入証跡の自己点検
+
+開始時の `git ls-remote` で確認した `refs/heads/codex/core-return` は `a02d875f698785bd424ecbecddd73124112a1f2f` で、巡回406の報告SHAと一致した。fetch後のcommitも同一。親はP405 `d401e200b6f632b18db1ace692ca79c584920584`、変更pathは `codex/returns/core.md`、P406 tree上のblobは `71e74a5761a9af56f74f96b447237dbaaf6929b4`。author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。P406本文を実読し、先行するP405の照合と残課題が記載されていることを確認した。
+
+Windows原票11群の再点検では、確認できるのは受入用pack、手順書、manifest様式等であり、11群の実原本、private manifest/receipt、独立受領記録は確認できない。受領数・群別内訳は未確認、群別照合は未了。hash/size/取得UTC/run-cycle/execution ID/snapshot-mappingも未照合である。原票に裏付けられない担当者実名、claim、private所在は推測していない。CMD1020は `BLOCKED` 維持で、根拠原本または適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。既存未送信キューには干渉していない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。
+
+**やりのこしたことは？（巡回407）** Windows原票11群・private manifest/receiptの受領確認と群別metadata照合、CMD1020証跡取得（BLOCKED維持）、P210訂正原典、Clarify項目4訂正commit/private refs、P214/P283等の訂正根拠、owner/claim権威記録、既存7 jobのread-only証跡・7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383後着HQ/B51本文の取得・照合が残る。
