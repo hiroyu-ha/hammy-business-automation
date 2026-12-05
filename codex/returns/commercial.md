@@ -237,3 +237,15 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？** 公式最新照合日と正規tracker/custodian/ACL・assignment/claim/audit原票の取得・本部照合。P210 cutoff表不一致とClarify項目4の文書矛盾について権威原典・訂正根拠を確認すること。B51通常lane、Windows原票11群・CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡の取得・確認。
+
+## 巡回398 — 巡回397完了本文と返却自己点検の照合
+
+開始時の `git ls-remote` で `codex/commercial-return` は `c54d19a8ca3d4cab3d1d238bd3b7ecc347dfb5b9`。巡回397指示記載の報告SHAと一致し、fetch後HEADも一致した。対象commit `c54d19a8ca3d4cab3d1d238bd3b7ecc347dfb5b9` の親は `fe6c54bf8aebc0b93483ef7cc18667673eef5d93`、subjectは `Record patrol 396 self-audit`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathは `codex/returns/commercial.md`、commit時点のblobは `cf99ec97bce6505dd6dea4b73b3293d7bf5411eb`。巡回397節・完了本文・parent・path/blobを実読しGit実体と照合した。
+
+番号表記：巡回397指示は前回完了を巡回397と呼ぶ一方、対象commit subjectは巡回396、commercial.mdの見出しは巡回397。表示上の差はそのまま保持し、推測で修正していない。
+
+公式最新照合日は未取得。正規tracker/custodian/ACL、担当assignment/claim、公式照合日field・最新audit原票の取得と本部照合は未完了。P210 cutoff表不一致とClarify項目4は未解決で、権威原典・訂正根拠は未取得。B51通常laneのcanonical ref・owner/claim・現行業務原票・receipt/QA、Windows原票11群のmanifest/hash/size/取得時刻/receipt、CMD1020根拠、既存jobのrun履歴・receipt・宛先照合・7日安定証跡も未取得または未確認。未取得情報は推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？** 公式最新照合日と正規tracker/custodian/ACL・assignment/claim/audit原票の取得・本部照合。P210 cutoff表不一致とClarify項目4の文書矛盾について権威原典・訂正根拠を確認すること。B51通常lane、Windows原票11群・CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡の取得・確認。
