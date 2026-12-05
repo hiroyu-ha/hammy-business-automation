@@ -1943,3 +1943,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回410照合：409 SHAは開始時Build先端と一致。商業417再適用SHA `aba63db1c0d6457df598a7677a65b63c0e2871b3` を本文・parent・path/blob照合し、現商業P418が子commitであることを確認。旧SHA `a0e14f16...` の元commitと不一致原因は未解決。P210・Clarify #4・P391/P390は未解決、商業P386未検証。チェック判定変更・PASS格上げなし。STOP/HOLD50維持。
 
 巡回411照合：指定6部門の開始cutoff本文・Git tupleを照合。強化14非該当。判定変更・PASS格上げなし。P391/P390・P210・Clarify #4未解決、商業P386/P412独立照合未確認、CORE P433差未解決。後続B51代替・商業・CORE refはSHAのみ・未検証。STOP/HOLD50維持、対外送信なし。
+
+巡回412照合：指定6部門cutoffの本文・Git tupleを照合。B1はP428完了本文を対象とした。商業の開始時実測先端はP420で、P412独立業務証拠は未確認のまま。強化14非該当。判定変更・PASS格上げなし。P391/P390・P210・Clarify #4未解決、商業P386未検証、CORE P433差未解決。後続5 refはSHAのみ・未検証。STOP/HOLD50維持。
