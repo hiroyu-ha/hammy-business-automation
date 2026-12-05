@@ -13610,3 +13610,17 @@ CMD1021の10:30枠後続確認とは分けて、既存自動化 `単発案件の
 これにより、巡回460の「この巡回でも対外送信なし」は維持される一方、全体の既存自動化まで送信なしだったとは言えないことが明らかになった。CMD1021の2026-11-28 10:30 runは引き続き未確認。今回確認した12/5の別runは、CMD1021のrun結果を遡及して埋める証拠ではない。STOP・HOLD50、P210 cutoff表不一致、Clarify項目4の未解決状態を維持し、判定変更・PASS格上げをしていない。
 
 **やりのこしたことは？（巡回461）** CMD1021 runの後続result・全7 jobの履歴と宛先receipt、別保存先のACK検索、Clarify #4訂正/private refs、B04/B06とitem08の原票、P210訂正原典、Windows原票11群/CMD1020照合、B51通常lane、P291 CORE後着収載・後続cutoff確認が残る。Shufti事務局への回答・相手方到達も未確認。自動化は有効のまま次回2026-12-06 09:00 JST予定だが、本巡回では設定を変更していない。P210 cutoff表不一致とClarify項目4は未解決。
+
+## 巡回462 — 巡回461照合・残件の継続記録
+
+開始時に `git ls-remote` で `codex/businesses-1-15-return` の先端を再測定し、`3af532f2f0230f6b868976a142f80c5df448948d` だった。これは巡回461完了本文の報告SHAと一致。fetch後のHEADも同じcommitで、親は `d835d7a4f16c8692163490d218197fb1add31218`、対象返却 `codex/returns/businesses-1-15.md` のblobは `eea0664e8575051c1d74860382bc8d1c1990a522`。作業開始時のGit identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+巡回461の完了本文を実読し、既存自動化の記録を継続照合した。自動化run記録は2026-12-05 21:00 JST予定分（run ID `8c0ee815-6fd8-8329-aa5a-65288bbd746f`、開始21:02:13、完了21:05:41）で、Shufti事務局へのメール1件送信済み、応募・返信・納品・確認済み報酬はいずれも0、主ゴール未達、delivery status `unknown` と記録されている。Gmail上の該当message/thread `1a2461785a1be83d` は `SENT`、宛先 `support@shufti.jp`、件名「取引中止依頼の返答期限が迫っている場合の確認手順について」、日時2026-12-05 21:04:35 JST。threadで確認できるのは送信済みの当該1件で、返信は見えない。これは送信済みフォルダの証拠であり、相手方の到達・閲覧証明ではない。
+
+確認時点の自動化は有効（`is_enabled=true`、schedule status `active`）で、次回予定は2026-12-06 09:00 JST。設定・予定は変更しておらず、この巡回からの対外送信もない。従って「本巡回で送信なし」は記録できるが、既存自動化の次回送信が停止済みとは扱えない。Shufti側の回答・到達、次回runの結果は未確認であり、既存taskの状態と併せて残件とする。
+
+CMD1021の適用ACKおよび全保存先検索の完了証跡、Clarify #4の訂正commit/private ref inventory、#5の既存7 job個別履歴・receipt・宛先側照合、#6全ACK・保存先検索証跡、B04/B06のowner/claimと取引から受入までの一次原票、item08 B01–B15の行別一次原典・locator・確認日・receipt・custodian、P210 cutoff訂正原典、P208/P209/P212/P283/P305等の訂正原典、Windows原票11群とCMD1020照合、B51通常lane、P291のCORE後着収載および各後続cutoffは、この巡回でも取得・確認できていない。未取得の所在や持ち主を推測で補わず、訂正原典が確認できない事項は未解決のまま保持する。
+
+STOP・HOLD50を維持。判定変更・PASS格上げなし。応募・投稿・納品・本巡回からの対外送信なし。P210 cutoff表不一致とClarify項目4の文書矛盾は未解決。
+
+**やりのこしたことは？（巡回462）** 未取得の取引原票・行別原典・訂正原典・private ref inventory・job/receipt/ACK・保存先検索証跡・Windows原票群・B51通常lane・後続cutoff収載確認が残る。Shufti側の回答と相手方到達も未確認。既存自動化は有効で、2026-12-06 09:00 JSTの次回予定が残っている。P210 cutoff表不一致とClarify項目4は未解決。
