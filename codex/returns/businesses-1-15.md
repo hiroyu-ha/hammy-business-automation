@@ -12847,3 +12847,15 @@ P386完全tuple、B51通常lane、P291 CORE収載、既存7 jobのread-only証�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回399）** P210訂正原典、Clarify項目4/5/6の証跡、B04/B06・item08の一次原票とowner/custodian根拠、P214/P283/P305等訂正原典、Windows原票11群・CMD1020、P386完全tuple、B51通常lane、P291 CORE収載、既存7 job、CORE item 16/19、Commercial tracker、P383〜P399後続cutoff収載確認が残る。
+
+## 巡回400 — 巡回399完了本文・Git照合と自己点検
+
+開始時の `git ls-remote --heads origin` による `codex/businesses-1-15-return` は `856e037f69cb55f36b06dc23a9ebf7a6df5128d2`。巡回399報告SHAと一致し、fetch後HEADも同じだった。巡回399 commitのparentは `3c2322922caaf62910e2795f1f7ddf8f5e4094e9`、subjectは `Record patrol 399 verification`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。`codex/returns/businesses-1-15.md` の当該commit時blobは `70d9267d00bbbacd7b593ff6617ce69a408d19d8`。その中の巡回399節を実読し、巡回398の照合結果、未取得リスト、STOP/HOLD50等の境界を確認した。
+
+開始時の他レーン先端観測値：Build `75136e097db6c03a2194e3eb3909192dc9620de0`、HQ `d0e4d8744081a82b64a288f860a5faa6986cb02a`、事業16–50 `347824c5312a3f4d741f8b1b0d54681b97836b70`、事業51–100 `90e51964417c812efefad0bdabb54f4fb9417734`、Commercial `7e7786acc15f91b83466640b69f753d8f91cbaad`、CORE `2d7a4c7bdfe8c2a2d635ab37e47fecdf3fd46138`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。これらはref先端SHAの観測のみで、他レーン本文・path/blobの照合はしていない。P400の後続cutoff収載は未確認。
+
+残件の状態を維持する。P210 cutoff不一致を解く独立時刻付き原典、Clarify項目4の訂正commit/private全ref inventory、項目5のjob履歴・配信receipt・宛先側照合、項目6の全ACK・保存先別検索完了証跡は未取得。B04/B06の現owner・claimと注文・提供・受領・QA/受入を結ぶ原票、item08 B01–B15の行別一次原典・正式locator・確認日・receipt・実名custodianも未取得。P214/P283/P305等の訂正原典、Windows原票11群のmanifest/receiptとCMD1020根拠（`BLOCKED`維持）も未取得。正規保管場所・担当役割・実名owner/custodianの裏付け資料はなく、推測していない。P386完全tuple、B51通常lane、P291 CORE収載、既存7 jobのread-only証跡、CORE item 16/19、Commercial tracker、P383〜P400後続cutoff収載は未確認。P210 cutoff表不一致とClarify項目4は未解決。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回400）** P210訂正原典、Clarify項目4/5/6、B04/B06・item08原票とowner/custodian根拠、P214/P283/P305等訂正原典、Windows原票11群・CMD1020、P386完全tuple、B51通常lane、P291 CORE収載、既存7 job、CORE item 16/19、Commercial tracker、P383〜P400後続cutoff収載確認が残る。
