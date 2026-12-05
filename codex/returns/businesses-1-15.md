@@ -13652,3 +13652,21 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50を維持し、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。B04/B06の取引原票とowner/claim、item08 B01–B15の一次原典、Clarify #4/#5/#6の証跡、P210等の訂正原典、Windows原票11群/CMD1020・CMD1021の照合、B51通常lane、P291のCORE後着収載・後続cutoff、Shufti側の回答/到達は引き続き未取得または未確認。推測による補完はしていない。
 
 **やりのこしたことは？（巡回464）** B04/B06原票、item08行別原典、Clarify #4/#5/#6証跡、P210等の訂正原典、Windows原票/CMD1020・1021、B51通常lane、P291後着cutoff、Shufti側回答/到達が未取得・未確認。taskはpausedのままで、予定時刻表示を実行済みと誤認しないこと。P210 cutoff表不一致とClarify項目4は未解決。
+
+## 巡回465 — 巡回464本文・後着lane cutoffの照合
+
+開始時の `git ls-remote` で自ブランチ先端は `3ccef8f5360702946cff527528dd41375fdb7daf`。巡回464の報告SHAと一致し、fetch後HEADも同一だった。巡回464 commitのparentは `64002f8f0f1244ffc80f23dbfc43c7fc69ccec0a`、対象path `codex/returns/businesses-1-15.md` のblobは `87e1d61d001ad32f35393a297df1bdc66933a300`。完了本文・parent・path/blobを照合した。Git identityは `LPアトリエハマ <lpatorieham@gmail.com>` で、コミット前の `git log` のauthor/committerを確認した。
+
+開始時の他lane先端も `git ls-remote` で測定しfetch後の各refを確認した。観測cutoffは以下の通り。
+
+- Build `codex/build-out`: `6566f029570775bd8c3f558775a2f73542f80799`（patrol 447 aggregate）。文書中に事業1–15 P463のSHA `64002f8f0f1244ffc80f23dbfc43c7fc69ccec0a`、parent `1994fc4fee865bf7102404c7c0b662279cb22ce9`、path/blob `codex/returns/businesses-1-15.md` / `8bec9d07f01bc0f03ec2053d6ee957f35d4cc991` があり、自動化停止は事業1–15側の記録として扱われている。P464（`3ccef8f5…`）の完全SHAはこのcutoffで確認できなかった。
+- HQ `codex/hq-return`: `f02353cfe47300934806fb0b6e5e9e2c8481f929`（HQ patrol 454 verification）。P464完全SHAは確認できなかった。
+- 事業16–50 `codex/businesses-16-50-return`: `1b1a4322b79bdbe31d0670a4b034908e0b2e0147`（patrol 465 cutoff verification）。P463を後着参照する行はあるが、重複記録の一方にP463 SHAの文字列差がある。訂正原典を確認していないため番号差/文字列差は未解消として保持。P464完全SHAの収載は確認できなかった。
+- 事業51–100 `codex/businesses-51-100-return`: `be28d4d93836b34a9a673ae920992295865fcac1`（patrol 511 reconciliation）。P464完全SHAは確認できなかった。
+- Commercial `codex/commercial-return`: `1a13db4f3cec6d24888a4b09229bc7907dbfed7b`（patrol 455 reconciliation）。P464完全SHAは確認できなかった。
+- CORE `codex/core-return`: `ed6be7d97a695b7448c983b8ce9d8933fbf3f170`（patrol 477 intake reconciliation）。このtreeにはCORE自身のP464記録があるが、事業1–15 P464の完全SHAは確認できず、別laneのP464を自部門P464収載の証拠とはしない。
+- Clarify `codex/clarify-unknowns`: `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`（fixed history branch and tip）。P464の収載確認なし。
+
+以上は各ブランチ先端にある文書の読み取り照合であり、未記載を不存在とは扱わない。巡回464で記録した既存自動化の停止について、巡回465ではtask設定を変更・再開していない。送信・応募・投稿・納品も行っていない。STOP・HOLD50維持、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4の矛盾は未解決。未取得原票、receipt/ACK、訂正原典、private ref inventory、Windows原票/CMD1020・1021、B51通常lane、P291後着収載は引き続き未取得または未確認。
+
+**やりのこしたことは？（巡回465）** 巡回464の後続HQ/Build/Commercial/事業/CORE cutoff収載は、Build・事業16–50でP463の記録まで確認したがP464は未確認。B04/B06原票、item08の行別原典、Clarify #4/#5/#6証跡、P210等の訂正原典、Windows原票/CMD1020・1021、B51通常lane、P291 CORE後着収載、各receipt/ACKとShufti側回答・到達は未取得・未確認。P210 cutoff表不一致とClarify項目4は未解決。自動化はpausedのまま、設定変更・再開なし。
