@@ -515,3 +515,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回394：6部門開始cutoff本文・tupleを照合。B1の限定運用/QA資料は取引原票や受入証跡の代替ではない。P391/P390見解差、P210/Clarify #4未解決、商業P386未検証。読了後B16/B51代替/商業はSHAのみ。判定/PASS変更なし。
 
 巡回395：6部門本文・tupleを照合。業務原票/receipt/QA不足は継続。CORE P424はWindows原票11項目すべてNot retrievedで、B3/B4のみ該当との記載はなかった。P391/P390、P210/Clarify #4未解決、商業P386未検証。判定/PASS変更なし。読了後B16/B51代替SHAは未検証。
+
+巡回396：6部門本文・tupleを照合。Windows原票11項目はCORE P424で全件Not retrieved、B3/B4のみ該当という記載なし。P391/P390、P210/Clarify #4は未解決、商業P386未検証。読了後5 refはSHAのみ・未検証。証跡未取得、判定/PASS変更なし。
