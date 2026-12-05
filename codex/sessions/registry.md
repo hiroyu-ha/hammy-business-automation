@@ -4188,3 +4188,5 @@ Build前回SHAと開始時先端は一致。6レーン最新本文・parent/path
 ### 巡回399 集約記録（2026-12-05）
 
 前回Build報告SHAは開始時先端と一致。指定6部門の本文/Git tupleを照合し強化14非該当。P391/P390、P210、Clarify #4未解決。商業P386未検証。CORE P428はWindows原票11項目Not retrieved、CMD1020 BLOCKED。読了後B51代替SHAは未読・未検証。詳細：`codex/returns/build-out.md` 巡回399。
+
+巡回400（2026-12-05）：Build開始SHAは巡回399報告 `3d13935d7a06d55cf06169ce146055bd09217038` と一致。指定6部門の本文・parent・path/blobを照合し強化14非該当。読了後の6部門先端更新はSHAのみ・本文未読・未検証として区別。P391/P390・P210・Clarify #4未解決、商業P386未検証。詳細：`codex/returns/build-out.md`。

@@ -523,3 +523,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回398：6部門本文・tupleを照合。CORE P427はWindows原票11項目すべてNot retrievedで、B3/B4のみ該当の権威根拠なし。P391/P390、P210/Clarify #4未解決、商業P386未検証。読了後B16/B51代替SHAは未検証。判定/PASS変更なし。
 
 巡回399：6部門本文・tupleを照合。CORE P428もWindows原票11項目すべてNot retrieved、CMD1020 BLOCKED。P391/P390、P210、Clarify #4未解決、商業P386未検証。読了後B51代替はSHAのみ・未検証。証跡未取得、判定/PASS変更なし。
+
+巡回400：6部門の返却本文を照合したが、判定変更・PASS格上げなし。P210/Clarify #4未解決。Windows原票11項目Not retrieved、CMD1020 BLOCKED。STOP/HOLD50維持。
