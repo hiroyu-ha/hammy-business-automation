@@ -13857,3 +13857,23 @@ P402記載の事業1–15、事業16–50、事業51–100代替、商業、CORE
 P391/P390番号差、P210 cutoff表不一致、Clarify項目4（clarify-unknowns返却02項目4の文書矛盾）は未解決のまま保持し、訂正しない。STOP・HOLD50維持、対外送信なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回417）** P402記載5部門返却の原典本文・parent・path/blobの独立照合、P391/P390の権威資料、P210訂正原典、Clarify項目4の訂正根拠・commit/private ref全件一覧、P266/P267権威記録、各部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11項目・CMD1020証跡、既存7 jobの履歴・receipt・監査・独立照合・7日安定記録の取得・照合が残る。
+
+## 巡回418 — 巡回417本文・Build P410・商業P412の照合
+
+### 開始時先端と前回報告
+
+開始時の `git ls-remote` で `codex/hq-return` は `90318df48ae39b2dde8f021963dd66c12a0b74d2`。巡回417の報告SHA `90318df48ae39b2dde8f021963dd66c12a0b74d2` と一致した。巡回417 commitのparentは `8949bf99c3ba0d816a3c7a4623de241eec5c7511`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`、pathは `codex/returns/hq.md`、commit時blobは `b12e5e139c4bab5d24795054c1ec89b7a4524911`。本文を実読し、P402記載5部門返却を独立照合未確認として維持していること、およびP210・Clarify項目4・P391/P390を未解決としていることを確認した。
+
+### Build P410のGit実体
+
+Build P410 `86e8d7e0d4e4a479575ce3b6e44ce05d2e7f1262` のparentは `235687bb98744686c3be4936053896ce1ca6b95a`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`、subjectは `Aggregate patrol 410 return verification`。変更path `codex/returns/build-out.md` のP410 commit時blobは `033933fbb6c9c87a40c0c6605502155e3cda7814`。P410節本文を実読した。そこに記載されたHQ P417等のcommit・parent・path/blobと各レーンのcutoff表を記録上の主張として確認した。これは列挙された各部門原典全件の独立検証を意味しない。
+
+### 商業P412の独立照合状態
+
+商業P412として参照されるcommit `26112dc9beffe3c01bd2780fb3ee66008111c745` はGit objectとして取得でき、parent `18f4aff657806c057658ce37ebe21655ae0f947d`、subject `Record patrol 411 self-audit`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、path `codex/returns/commercial.md`、commit時blob `9f99925055dd47f86b51f10f80875900bf1b791f` を照合した。このcommitは開始時に観測した商業ref `75263de1d1e7eda70aee3bcdbb09abce224640d2` の祖先だった。P412本文は公式照合日、正規tracker識別子・所在、custodian/ACL、assignment/claimの一次記録等が未取得と記録している。
+
+したがって確認できたのはP412のGit上の存在・親・対象文書blob・現行商業refとの祖先関係までであり、商業業務証拠の独立照合は未確認のまま維持する。P412の自己点検記載を裏付け済みの業務原票とは扱わず、検証済みへ格上げしない。未取得情報は推測で補っていない。
+
+P210 cutoff表不一致、Clarify項目4（clarify-unknowns返却02項目4の文書矛盾）、P391/P390番号差は未解決のまま保持し、訂正しない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回418）** 商業P412の裏付けとなる正規tracker・custodian/ACL・assignment/claim・公式照合日の一次原票を取得して独立照合すること。P402記載5部門返却の原典本文・parent・path/blob照合、P391/P390の権威資料、P210訂正原典、Clarify項目4の訂正根拠・commit/private ref全件一覧、P266/P267権威記録、各部門owner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群・CMD1020証跡、既存7 jobの履歴・receipt・監査・独立照合・7日安定記録の取得・照合が残る。
