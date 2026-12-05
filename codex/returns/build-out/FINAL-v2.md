@@ -6237,3 +6237,5 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回422（2026-12-05）：巡回421報告SHA `99ceaf6ab0e639b4e080cbcb596dcfcc7389e6f1` は開始時Build先端と一致。HQ P428検証、B1 P438、B16 P439相当、商業P429、CORE P451を本文・parent・path/blob照合。B51代替 `57ecac56b183b3a4ae6e7198612a101e2009b040` は指示どおりSHA-only・未検証を維持。確認済み5レーンは強化14非該当、B51代替の該当有無は未確認。P391/P390・P210・Clarify #4未解決、商業P386未検証。詳細：`codex/returns/build-out.md` 巡回422。
 
 巡回423（2026-12-05）：巡回422報告SHA `e83801b149caf18c879a1a477e1a950bd1ec2921` は開始時Build先端と一致。HQ P429、B1 P439、B16 P440相当（本文見出し本部P470）、B51代替P485相当、商業P430、CORE P452の本文・parent・path/blobを照合。前回SHA-onlyだったB51代替P484本文の照合を完了。強化14非該当。読了後B51代替・商業・CORE ref進行はSHAのみ・本文未検証。P391/P390・P210・Clarify #4未解決、商業P386未検証。詳細：`codex/returns/build-out.md` 巡回423。
+
+巡回424（2026-12-05）：巡回423報告SHA `888087c3a6619a55eb9863517de28ab24d013955` は開始時Build先端と一致。HQ P430、B1 P440、B16 P441相当（本部P471）、B51代替P486相当、商業P431、CORE P453の本文・parent・path/blobを照合。423後のSHA-onlyだったB51代替・商業・CORE refを本文確認して未検証扱いを解消。強化14非該当。読了後進行したB1・B51代替・商業refはSHAのみ・未検証。P391/P390・P210・Clarify #4未解決、商業P386未検証。詳細：`codex/returns/build-out.md` 巡回424。

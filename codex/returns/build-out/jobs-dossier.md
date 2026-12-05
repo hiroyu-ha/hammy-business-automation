@@ -2565,3 +2565,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回422 read-only照合：6レーン集約に伴うjob/設定変更なし。既存7 jobの履歴・配信receipt・設定監査・宛先側独立照合を裏付ける新証跡なし。Windows原票11群未取得、CMD1020 BLOCKED。STOP/HOLD50維持。
 
 巡回423 read-only照合：集約作業によるjob/設定変更なし。既存7 jobの履歴・receipt・設定監査・宛先側独立照合を裏付ける新証跡なし。Windows原票11群未取得、CMD1020 BLOCKED。STOP/HOLD50維持。
+
+巡回424 read-only照合：集約作業に伴うjob/設定変更なし。既存7 jobの履歴・配信receipt・設定監査・宛先側独立照合を裏付ける新証跡なし。Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50維持。
