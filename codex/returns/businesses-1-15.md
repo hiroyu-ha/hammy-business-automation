@@ -13518,3 +13518,25 @@ P210 cutoff表不一致、Clarify項目4の文書矛盾、P208/P209/P212やP283/
 巡回454で確認したCMD1020 ACKは引き続き `BLOCKED`・未適用であり、完了扱いに変更しない。P210とClarify項目4は未解決のまま保持。STOP・HOLD50維持。対外送信・応募・投稿・納品、判定変更・PASS格上げなし。未取得情報は推測で補っていない。
 
 **やりのこしたことは？（巡回456）** 上記の原票・private ref inventory・訂正原典・job/receipt/ACK・保存先検索記録・正式locator/custodian・Windows群別証跡・後続cutoff確認は未取得または未確認。P210 cutoff表不一致とClarify項目4は未解決。
+
+## 巡回457 — 巡回456照合・未取得と番号/参照差の棚卸し
+
+開始時の `git ls-remote https://github.com/hiroyu-ha/hammy-business-automation.git refs/heads/codex/businesses-1-15-return` は `2d0fd5598d70fb44e6446c1e292bc4f3fbf84e99` で、巡回456報告SHAと一致した。fetch後の `FETCH_HEAD` とHEADも同SHA。巡回456 commitのparentは `8806ce1bab342579fd104135922839ac678a0f05`、subjectは `Record patrol 456 evidence follow-up`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`、`codex/returns/businesses-1-15.md` のblobは `ced60af4bc4e85d58040d41943afc05ca0eb7582`。巡回456本文・親・path/blobを照合した。
+
+未解決の差を種類ごとに分離した。
+
+| 差分 | 現在確認できる内容 | 未解決の根拠/次に要る資料 |
+|---|---|---|
+| 指示見出しと作業巡回番号 | 過去記録の一例では見出し「巡回466」、本文の作業指定「巡回435」。ほかの履歴にも見出し番号と実施番号の差が記録されている。 | 対応表・本部の正式採番記録がなく、欠番/別レーン/誤記のどれかは未確定。作成元の指示記録が必要。 |
+| P210 cutoff表 | cutoff欄の不一致が継続記録されている。 | 比較対象となる双方の原版と訂正原典が未取得。表を推測修正しない。 |
+| Clarify項目4 | `clarify-unknowns`返却02の文書矛盾、およびref `39ac71a` / `58717a2` / `4f72bab` の所在・関係が未確定。 | 権威資料、private ref全件inventory、作成者による訂正commitが未取得。Driveの今回検索にも該当結果なし。 |
+| SHA/参照差 | P305 SHA誤記の作成元訂正、P337関連で報告値と実在Git objectを区別した記録の出所、P283等の参照差が過去記録から継続。 | 元の指示/完了画面または作成元の訂正原典がない。今回これらの新しい根拠は取得できず、既存の区別を維持する。 |
+| 後続cutoff収載 | 巡回455で確認した各レーンcutoffの返却pathには自部門P455 SHAの記載がなかった。 | 後続cutoffの到着後に再検索が必要。今回の未記載を収載不存在と一般化しない。 |
+
+再棚卸しで残る証跡は次のとおり。B04/B06は現owner・claim、同一取引IDの注文・提供・受領・QA/受入原票。item08 B01–B15は各行の一次原典、正式locator、確認日、receipt、実名custodian。Clarify #5は既存7 jobの全履歴・設定監査・receipt・宛先側記録、#6は全ACKと検索対象/日時/保存先を示す全保存先検索ログ。Windowsは11群ごとの原票とhash/size/run情報、CMD1020はissuer・実行・受領確認。B51通常laneの現行ref/業務原票、P291のCORE後着収載、既存7 jobの安定記録、Commercial tracker正本とcustodianも未確認。各原票の実名保有者/custodianは権威資料で確認できていないため特定しない。
+
+Google Driveで今回行った限定検索では、B04/B06の取引語検索は候補文書・index/handoff類を返したが、取引連鎖を証明する原票は確認できなかった。item08行別原典、P210 cutoff訂正原典、Clarify項目4の3 refを検索した結果は0件。検索範囲・インデックス範囲は限定されるため、資料の不存在とは扱わない。CMD1020 ACKは前回確認の `BLOCKED`・未適用から変化した証跡を得ていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得は推測で埋めず、P210 cutoff表不一致とClarify項目4は未解決のまま保持する。
+
+**やりのこしたことは？（巡回457）** 上表の番号/参照差を解く作成元・権威原典、B04/B06とitem08の一次原票、Clarify #4/#5/#6の証跡、Windows/CMD1020証跡、P210訂正原典、B51通常lane、P291 CORE後着収載、後続cutoff照合が未取得または未確認。P210 cutoff表不一致とClarify項目4は未解決。
