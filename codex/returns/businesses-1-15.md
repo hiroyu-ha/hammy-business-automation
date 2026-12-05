@@ -14134,3 +14134,32 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は訂正原典なしで未解決。P210/Clarify #4訂正原典、P391/P390番号差とP466/HQ記載差の根拠、B04/B06 owner/claim・取引/受領/QA原票、item08 B01–B15一次原典、Clarify #4/#5/#6証跡、Windows原票11群/CMD1020、B51通常lane、商業P386とtracker証跡、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録、P291 CORE収載、Shufti回答/配送到達は未取得または未確認。推測で補っていない。
 
 **やりのこしたことは？（巡回485）** P466のHQ直接確認とHQ/Build差の訂正原典、P210・Clarify項目4の訂正原典、P391/P390番号差、B04/B06原票、item08一次原典、Clarify #4/#5/#6証跡、Windows原票11群/CMD1020、B51通常lane、商業P386/tracker証跡、既存7 jobの履歴・監査・独立照合・7日安定記録、P291のCORE収載、Shufti事務局回答と過去runの配送到達が未取得または未確認。
+
+## 巡回486 — 巡回485照合・P466のHQ直接確認を継続
+
+### 前回本文と開始時先端
+
+開始時の `git ls-remote origin refs/heads/codex/businesses-1-15-return` は、指示文記載の実測値 `99e7e4f21cc8911f98fba3cb21a1d0493ed4e8cd` と一致した。fetch後HEADも同一。巡回485 commitのparentは `7c3cf4a0bab7e436b3dc889b8e1980e66d118e1c`、subject `Record patrol 485 HQ P466 follow-up`、path `codex/returns/businesses-1-15.md`、commit時blob `b316fdd2650e2e36d324b21bb9b9c93c49527f36`。前回完了本文、parent、path/blobをGit実体と照合した。
+
+追跡対象の自部門P466はcommit `7f08c992717167018f2f34c66b2cfe5828b7b1db`、parent `5cbd3fa3df756904b85b3837900797beccf750c2`、path `codex/returns/businesses-1-15.md`、commit時blob `b32fa5398a8b8a63594a74e5017150276f192799`。
+
+### 後続lane cutoffの実読
+
+| lane/cutoff | cutoff commit / parent | cutoff文書 / blob | P466確認 |
+|---|---|---|---|
+| Build P468集約 | `22dc4213c3b0c5e7ead4d3f58ee91cafde68d586` / `93125f6388bd9ed38e28405717487c97d782e05a` | `codex/returns/build-out.md` / `d5b1e05c7874ed9e29eef527199a000f9ddf5653`（commit変更path: `acceptance/checklist-20.md`） | 集約表に自部門P466の完全SHA・parent・path・blob tupleがある。集約文書上の収載であり、HQ独立確認や業務原票ではない。 |
+| HQ P475 | `b4bd698d54ec00f687a4da902868ea3d26a4fbf3` / `f1a76e3bf6ccf62846049d7c2399ea5a3eace82c` | `codex/returns/hq.md` / `4bef890d4d1dcbf65ccbfb14e3f236366cc32e95` | 自部門P466 SHA `7f08…` は本文に見つからない。本文の `2885849b…` はB16 P466の別commit。HQ P466直接確認・独立検証は未確認。 |
+| 事業16–50 P486 | `3c894552069badf1a1f6da344fc6368a9c86f706` / `05bf2a51db081918c06bda976525760e60827eb7` | `codex/returns/businesses-16-50.md` / `73fb96a214dd6ba8d09f18268ec2056591419967` | 最新返却のP466/HQ独立検証は未確認のまま。B16 P466 `2885849b…` と自部門P466 `7f08…` を別commitとして扱う。 |
+| 事業51–100代替 P531相当 | `13e1a794de2b98a4a7b9115dd062dc5037c86570` / `f8cf5542fa336d544784f2e4a4e5cf022f6d6c4d` | `codex/returns/businesses-51-100.md` / `e0684bb91ffed2f1f4c73aca54836976e468a130` | 自部門P466の直接HQ検証を示す原票・根拠は確認できず。代替laneでありB51通常laneの証拠ではない。 |
+| Commercial P476 | `e7898988f8b934a3bdb2457490fed834e7ee201b` / `2531122066573743199ba9e3d5ddf5850f5828fd` | `codex/returns/commercial.md` / `2428eb43a39069e770935bd9413423d5bb9cbcc0` | 自部門P466の完全SHA・独立確認は見つからず、収載未確認。 |
+| CORE P498 | `ab30097c654fe5ec4fbff5824538006e4c61b5b0` / `7539b8414b01d5e26c0c77da2a7632a6ac44c879` | `codex/returns/core.md` / `e0810b17ace86d0657524666c687914c32a6f4bb` | 自部門P466の完全SHA・独立確認は見つからず、収載未確認。 |
+
+Buildの現行累積文書には自部門P466のtuple掲載を確認した。一方、HQ P475本文の自部門P466 SHA検索は該当なしで、同文書にあるB16 P466のSHAを自部門P466の確認に読み替えない。したがってHQ直接確認は未確認を維持し、未掲載の断定もしない。訂正原典、独立業務原票、owner/claim、receipt/QAは今回も取得できていない。
+
+### 一時停止taskのread-only確認
+
+既存task `単発案件の応募・納品を進める`（ID `6b05ba93e590819189c44d2e0b766710`）をpeekし、`is_enabled=false`、`schedule_status=paused`、次回表示 `2026-12-06T09:00:00+09:00` を再確認した。設定変更・再開・新規作成なし。peekのlatest resultは過去run `8c0ee815-6fd8-8329-aa5a-65288bbd746f`（2026-12-05 12:05:41Z完了）を指し、その本文にはShufti事務局へ1通送信したとの記録がある。`delivery_status=unknown` のため配送は独立確認できていない。この過去runの報告を今回の送信とは扱わず、本巡回からの対外送信はしていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は訂正原典なしで未解決。P466のHQ直接確認と記載差の根拠、P210/Clarify #4訂正原典、P391/P390番号差、B04/B06 owner/claim・取引/受領/QA原票、item08 B01–B15一次原典、Clarify #4/#5/#6証跡、Windows原票11群/CMD1020、B51通常lane、商業P386/tracker証跡、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録、P291 CORE収載、Shufti回答と配送到達は未取得または未確認。推測で補っていない。
+
+**やりのこしたことは？（巡回486）** P466のHQ直接確認・記載差の訂正原典、P210/Clarify項目4訂正原典、P391/P390番号差、B04/B06原票、item08一次原典、Clarify #4/#5/#6証跡、Windows原票11群/CMD1020、B51通常lane、商業P386/tracker証跡、既存7 jobの履歴・監査・独立照合・7日安定記録、P291 CORE収載、Shufti回答と過去runの配送到達が未取得または未確認。
