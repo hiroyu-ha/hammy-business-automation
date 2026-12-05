@@ -13179,3 +13179,13 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得は未取得として記録。
 
 **やりのこしたことは？（巡回428）** P208/P209/P210/P212の根拠資料と訂正原典・cutoff不一致の解消、Clarify #4文書矛盾の訂正原典とprivate ref全件inventory、#5/#6証跡、B04/B06のowner/claim・注文から受領・QAまでの原票、item08 B01–B15原典/locator/確認日/receipt/custodian、Windows原票11群/CMD1020、P214/P283/P305訂正原典、P386完全tuple、B51通常lane、P291 CORE収載、後続cutoffでの収載確認、既存7 job、CORE 16/19、Commercial trackerの確認が残る。
+
+## 巡回429 — 巡回428完了本文・Git実体照合
+
+開始時 `git ls-remote --heads origin` の `codex/businesses-1-15-return` は `a472de144a0ea383593091b41ce037953880ea15` で、巡回428の提示SHAと一致した。fetch後HEADも一致。巡回428 commitのparentは `6752681b59993a178603f7d7c91db0149f1399b1`、subjectは `Record patrol 428 verification`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`、`codex/returns/businesses-1-15.md` のblobは `4c14a6902f1618549048ecd35e3d1d15d20c0799`。巡回428本文を実読しGit実体と照合した。
+
+本巡回の依頼文に記載された事業整理の回答はGit先端SHAを含まないため、新しいコミットや原票の受入証拠とは扱わない。今回、新しい原票・他レーン完了本文・後続cutoffも取得していない。P208/P209/P210/P212およびclarify-unknowns返却02項目4の文書矛盾は未解決のまま保持し、訂正していない。B04/B06のowner/claimと取引原票、item08 B01–B15行別原典、Clarify項目4/5/6の証跡、P210/P214/P283/P305等の訂正原典、Windows原票11群/CMD1020、P386完全tuple、B51通常lane、P291のCORE収載、後続cutoff、既存7 job、CORE item 16/19、Commercial trackerは未取得または未確認で、推測による補完なし。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得は未取得として記録。
+
+**やりのこしたことは？（巡回429）** P208/P209/P210/P212の根拠資料と訂正原典・cutoff不一致の解消、Clarify #4文書矛盾の訂正原典とprivate ref全件inventory、#5/#6証跡、B04/B06のowner/claim・注文から受領・QAまでの原票、item08 B01–B15原典/locator/確認日/receipt/custodian、Windows原票11群/CMD1020、P214/P283/P305訂正原典、P386完全tuple、B51通常lane、P291 CORE収載、後続cutoffでの収載確認、既存7 job、CORE 16/19、Commercial trackerの確認が残る。
