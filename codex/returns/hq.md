@@ -14371,3 +14371,23 @@ B16 P448 `8f90a8bdc61a8ba9458608d03a6649e3001e451a` のparent `c32722eb163b08893
 P210 cutoff表不一致とClarify項目4の文書矛盾は未解決。P391/P390番号差も未解決で、商業P412の独立照合は未確認。未取得事項は推測で補わず、判定変更・PASS格上げなし。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。
 
 **やりのこしたことは？（巡回445）** P210訂正原典、Clarify項目4の権威資料・訂正根拠、P391/P390番号差の権威根拠、商業P412独立照合に必要なtracker正本・custodian・claim・公式照合日の一次資料が未取得。各部門のowner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群・CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側照合・7日安定記録も未取得または未確認。
+
+## 巡回446 — 巡回445本文とBuild P438の照合
+
+### 前回完了本文・開始時先端
+
+開始時 `git ls-remote` の `codex/hq-return` は `f89612639496c152896e1e79bb4d93733a45a038` で、巡回445報告SHAと一致した。巡回445 commitのparentは `1dc77949a22d7e1a6ad4b247ac54d4f597231ab3`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`、subjectは `Record HQ patrol 445 verification`、変更pathは `codex/returns/hq.md`。本文をGitから実読し、P210・Clarify項目4未解決、P391/P390番号差未解決、商業P412独立照合未確認、B16 P448の参照tupleと業務証拠の区別を確認した。
+
+### 構築巡回438 — 指定SHAのGit実体
+
+指定Build SHA `1e343d85b6af2c154279392f8c9402898af20937` は開始時のBuild先端と一致した。parentはP437 `9f0466cd7aae7e12e2c21233524fb470df9babd1`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`、subjectは `Aggregate patrol 438 lane returns`。変更pathは `acceptance/checklist-20.md`、`codex/returns/build-out.md`、`codex/returns/build-out/FINAL-v2.md`、`codex/returns/build-out/checklist-proposal.md`、`codex/returns/build-out/jobs-dossier.md`、`codex/sessions/registry.md`、`operations/stability-ledger.md`。`codex/returns/build-out.md` のcommit時blobは `aa350a33481f546c42b52c6b90a6be989672a6be` で、commitから取り出した内容を再hashした値と一致した。指定commitは開始時Build先端の履歴上にある。本文・parent・path/blobを照合した。
+
+### B16巡回448参照の扱い
+
+巡回445で検証したB16 P448のcommit・parent・path/blob tupleは、Build P436およびP437の本文にも記載されていた。今回読んだBuild P438本文でも同じtupleが確認でき、先行文書の記載と整合する。これはGit objectの識別とBuild文書への収載を確認するものであり、業務原票、owner/claim、receipt/QA、またはHQの独立業務検証を確認したことにはならない。それらは未確認のまま維持する。
+
+### 未解決・未確認事項
+
+P210 cutoff表不一致とClarify項目4の文書矛盾は未解決。P391/P390番号差も未解決で、商業P412独立照合は未確認。未取得情報を推測で補わず、判定変更・PASS格上げなし。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。
+
+**やりのこしたことは？（巡回446）** P210訂正原典、Clarify項目4の権威資料・訂正根拠、P391/P390番号差の権威根拠、商業P412独立照合に必要なtracker正本・custodian・claim・公式照合日の一次資料が未取得。各部門のowner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群・CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側照合・7日安定記録も未取得または未確認。
