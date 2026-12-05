@@ -4144,3 +4144,7 @@ Build前回SHAと開始時先端は一致。6レーン最新本文・parent/path
 前回Build報告SHAと開始先端は一致。6レーン本文/tuple照合、強化14非該当。HQ P392の商業P386参照は未検証のまま区別。読了後に進んだ4レーンはSHAのみ・未検証。詳細：`codex/returns/build-out.md` 巡回388。
 
 巡回388読了後観測のHQ `1347033d5ff071c780c5e70bdeaa624694ab836c`、B1 `378b40ef45d2081ea0bc31ff850c5cc9b78243b9`、B16 `9dc844b5c2c1900bdbc0b19d4910c7b394077214`、B51代替 `1dc65039be5743ac36a2d15adacff683a72a4874` はSHAのみ・本文未読未検証。詳細：`codex/returns/build-out.md` 巡回388。
+
+### 巡回389 集約記録（2026-12-05）
+
+前回Build報告SHAは開始先端と一致。指定6 cutoffと後続実先端の履歴関係・本文・commit parent・path/blobを照合し、後続cutoffを収載。強化14非該当。商業P386の独立ref先端・完全tupleは確認できず未検証のまま。読了後ref進行なし。詳細：`codex/returns/build-out.md` 巡回389。

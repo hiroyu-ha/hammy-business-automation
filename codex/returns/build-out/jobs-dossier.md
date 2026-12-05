@@ -2473,3 +2473,7 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 6レーン本文を確認したが、既存7 jobの全履歴・receipt・設定監査・宛先側独立照合を裏付ける新規証跡はなし。設定変更・安定日数加算なし。Windows原票11群未確認、CMD1020 BLOCKED。商業P386のHQ記載は未検証。
 
 巡回388読了後観測のHQ `1347033d5ff071c780c5e70bdeaa624694ab836c`、B1 `378b40ef45d2081ea0bc31ff850c5cc9b78243b9`、B16 `9dc844b5c2c1900bdbc0b19d4910c7b394077214`、B51代替 `1dc65039be5743ac36a2d15adacff683a72a4874` はSHAのみ・本文未読未検証。詳細：`codex/returns/build-out.md` 巡回388。
+
+### 巡回389 read-only確認
+
+6部門の後続本文を確認したが、既存7 jobの全履歴・配信receipt・設定監査・宛先側独立重複照合を満たす新証跡なし。設定変更・安定日数加算なし。Windows原票11群未確認、CMD1020 BLOCKED。商業P386未検証。STOP/HOLD50維持。
