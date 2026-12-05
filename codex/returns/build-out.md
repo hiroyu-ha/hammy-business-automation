@@ -2414,3 +2414,46 @@ B16 P448 `8f90a8bdc61a8ba9458608d03a6649e3001e451a` はparent `c32722eb163b08893
 P210 cutoff表不一致、Clarify項目4の文書矛盾、P391/P390番号差は未解決。商業P386およびtracker一次資料は未検証・未取得。事業51–100通常レーンは未確認。Windows原票11群はNot retrieved、CMD1020はBLOCKED。既存7 jobの履歴・receipt・監査・宛先側独立照合と7日連続安定の新証跡は取得せず、job/設定変更なし、安定日数加算なし。STOP・HOLD50維持。対外送信・応募・投稿・納品、判定変更・PASS格上げなし。未取得は推測で補っていない。
 
 **やりのこしたことは？（巡回438）** P210 cutoff表の訂正原典、Clarify項目4の矛盾を解く原典、P391/P390番号差の権威記録、商業P386とtracker正本/custodian/公式照合日の一次資料、B51通常レーン、各部門のowner/claim・業務原票・receipt/QA、Windows原票11群とCMD1020のissuer・実行・受領証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合、7日安定記録が残る。
+
+## 巡回439 — 巡回438本文と6レーン後続refの照合
+
+### 前回Build本文・開始時先端・強化14
+
+開始時の `git ls-remote` による `codex/build-out` は `1e343d85b6af2c154279392f8c9402898af20937` で、巡回438報告SHAと一致した。Build P438のparentは `9f0466cd7aae7e12e2c21233524fb470df9babd1`、author `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Aggregate patrol 438 lane returns`、path `codex/returns/build-out.md`、commit時blob `aa350a33481f546c42b52c6b90a6be989672a6be`。完了本文をGitから実読し、SHA・parent・path/blobを照合した。
+
+指定6 cutoffと作業中に実読した後着4 cutoffの変更差分を確認し、セレブリックス・SBN・ダスキン・NTT西日本・J-オイルミルズ・MJH・PXTの活動主題は見当たらなかった。強化14は非該当。
+
+### 巡回438でSHA-onlyだった指定6 ref
+
+各refのcommit本文、parent、変更path、commit時blobを照合し、本文未検証扱いを解消した。開始時 `git ls-remote` ではHQ、B1、B16、商業、COREが指定SHAと一致。B51代替は開始時点ですでに指定SHAより先に進んでいたため、指定SHAと開始時先端を別cutoffとして記録する。
+
+| レーン | 指定commit / parent | 返却path / blob | 実読要点 |
+|---|---|---|---|
+| 経営HQ | `f89612639496c152896e1e79bb4d93733a45a038` / `1dc77949a22d7e1a6ad4b247ac54d4f597231ab3` | `codex/returns/hq.md` / `0b04e8bf2a20614f477b4c2f6a0734675cb6649a` | P445 verification。P210・Clarify #4・P391/P390未解決。 |
+| 事業1–15 | `8806ce1bab342579fd104135922839ac678a0f05` / `4bc0a3aaf4accb8aa1faef47c2195c282f59e5fb` | `codex/returns/businesses-1-15.md` / `e37ffc3b933a486a8ec9db40d0fef031fc3ecd10` | P455 self-audit。新規業務原票なし。 |
+| 事業16–50 | `1334ca49e3e3428cfa32cb78ff6a63221668fc78` / `6203292f751ecea6c7674c0c44e35697d32251dc` | `codex/returns/businesses-16-50.md` / `37b1c9c8afe67d0bc27292df39933e12d50fc0e2` | P456 verification。P455のBuild/HQ等における完全tuple収載・独立確認は未確認。 |
+| 事業51–100代替（指示cutoff） | `d3633bf43c2f8aad30a447f492aaccf9e906ff7f` / `bdcb6a751739d95dfdc71c1f0ab9e4b720272aba` | `codex/returns/businesses-51-100.md` / `84ed565e60c765793de36f5875d789c40488fcdb` | P501相当。B51通常laneの証拠ではない。 |
+| 商業 | `fc5968de847d1e7f3f8e03261c609d491371c59d` / `8ba72fcc21cb0ff8042ac76c5dc3fee5b92ae981` | `codex/returns/commercial.md` / `3a2dc407afbd4c6f3d4303f0e56aeabd679ab5d5` | P446 self-audit。P386・tracker正本/custodian/公式照合日未検証。 |
+| CORE | `d1bb54ac61f13aceb745fb08b7510330e2458381` / `98bffcb2e63f355d739448ad373acbd8cb6c10cc` | `codex/returns/core.md` / `8d08ac48cb2d9e609546c24ecfd800f887f0498b` | P468 intake reconciliation。Windows原票11群Not retrieved、CMD1020 BLOCKED。 |
+
+### 開始時に進んでいたref・作業中後着の別cutoff
+
+開始時点のB51代替refは指定 `d3633bf43c2f8aad30a447f492aaccf9e906ff7f` の子 `f55b2772a3a172900e92aa1bfd06af2a6064efc3` まで進んでおり、このP502相当本文も読了した。parent `d3633bf43c2f8aad30a447f492aaccf9e906ff7f`、path `codex/returns/businesses-51-100.md`、blob `7d4ec26cdf6a6591b103d202999cc5c5ef22a937`。代替レーンのままで通常laneの業務証拠ではない。
+
+作業開始後に進んだHQ・商業ref、および読了中に確認されたCORE後着も別cutoffとして本文・parent・path/blobを照合した。
+
+| レーン | 後着commit / parent | 返却path / blob | 実読要点 |
+|---|---|---|---|
+| 経営HQ | `8a1aa3d1c25c0dbc89a4b067b4f7006ad98b3476` / `f89612639496c152896e1e79bb4d93733a45a038` | `codex/returns/hq.md` / `c14537fdb0722913efa8f054e7e0a5d3b6de3f2c` | P446 verification。P210・Clarify #4・P391/P390等の未解決を維持。 |
+| 商業 | `48ef8286be8da7be48d07781f620b04e1898e5c8` / `fc5968de847d1e7f3f8e03261c609d491371c59d` | `codex/returns/commercial.md` / `189271cb687dc2dc226b51ae038db4142dc84796` | P447 reconciliation。P386未検証、tracker情報・公式照合日未取得。 |
+| CORE | `3f2d5a740f93aa094220c43c86d8ee85f07d7186` / `d1bb54ac61f13aceb745fb08b7510330e2458381` | `codex/returns/core.md` / `a291217d64b5daf174b8c335560139c053129915` | P469 intake reconciliation。Windows原票11群未取得、CMD1020 BLOCKED。 |
+
+最終測定ではB1 `2d0fd5598d70fb44e6446c1e292bc4f3fbf84e99` とB16 `970b8747060d529d1297a4fa4b411b49186ec83b` が、読了したcutoffより後へ進んでいることを確認した。これら2件はSHAのみを記録し、本文未読・未検証として分離する。HQ・B51代替・商業・COREは最終再測定時点でも上表の読了済みcutoffと一致した。
+
+### 既知tuple・未解決事項
+
+B16 P448 `8f90a8bdc61a8ba9458608d03a6649e3001e451a` のBuild P431/P434/P436 tuple収載は前巡回までに確認済みだが、これは独立業務原票・owner/claim・receipt/QAやHQ P427レビューを証明しない。B16 P456はP455のBuild/HQ等における完全tuple収載・独立確認を未確認としているため、未解決を維持する。
+
+P210 cutoff表不一致、Clarify項目4、P391/P390番号差は未解決。商業P386とtracker一次資料は未検証・未取得。B51通常laneは未確認。Windows原票11群Not retrieved、CMD1020 BLOCKED。既存7 jobの履歴・receipt・監査・宛先側独立照合および7日安定の新証跡なし。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。未取得情報を推測で補っていない。
+
+**やりのこしたことは？（巡回439）** P210・Clarify #4・P391/P390の訂正原典、P455の後続cutoffにおける完全tuple収載と独立確認、商業P386とtracker正本/custodian/公式照合日の一次資料、B51通常lane、各部門owner/claim・業務原票・receipt/QA、Windows原票11群とCMD1020の証跡、既存7 jobの履歴・receipt・監査・宛先独立照合、7日安定記録が残る。
