@@ -2991,3 +2991,4 @@ P210 cutoff表不一致、Clarify項目4、P391/P390番号差は未解決。商�
 巡回479：開始Build `521b52d84886c8354484986761854dcf4c620f9d` は巡回478報告と一致。478でSHA-only・未検証と分離された6 refの本文・parent・path/blobを照合し確認済みに更新。強化14非該当。読了後の追加前進は観測なし。P210・Clarify #4等は未解決のまま。詳細：[巡回479](build-out/patrol-479.md)。
 巡回479コミット準備時後着：HQ `2ae5a7e2b5116f8d47c53e139d84016b702b4f62`、B51代替 `85f5c9abceb2ec3b260bc029227903655d24f490`、商業 `38f3f1c3f2f67349cf58f88895a82445194239d9` が追加前進。SHAのみ・本文未読・未検証。詳細：[巡回479](build-out/patrol-479.md)。
 巡回479最終コミット直前にCORE `564acb9c919888764ef535daf841669ed5064bab` へ追加前進を観測。SHAのみ・本文未読・未検証。詳細：[巡回479](build-out/patrol-479.md)。
+巡回479 push直前測定：B1 `a4d2dc0a649e289bfa9d1787381e1667b96846f6`、B16 `68a41ed14bfed1fbbd7f46465af2a5e189089a93` へ前進。SHAのみ・本文未読・未検証。詳細：[巡回479](build-out/patrol-479.md)。
