@@ -12833,3 +12833,17 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。
 
 **やりのこしたことは？（巡回398）** P210訂正原典、Clarify項目4/5/6の証跡、B04/B06・item08の一次原票とowner/custodian根拠、P214/P283/P305等訂正原典、Windows原票11群・CMD1020、P386完全tuple、B51通常lane、P291 CORE収載、既存7 job、CORE item 16/19、Commercial tracker、P383〜P398後続cutoff収載の確認が残る。
+
+## 巡回399 — 巡回398完了本文・Git照合と未取得項目の再点検
+
+開始時の `git ls-remote --heads origin` で `codex/businesses-1-15-return` は `3c2322922caaf62910e2795f1f7ddf8f5e4094e9`。巡回398報告SHAと一致し、fetch後HEADも一致した。巡回398 commitのparentは `2d25bc238add131a8756618de04aa9f9d2b54060`、subjectは `Record patrol 398 verification`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。`codex/returns/businesses-1-15.md` の当該commit時blobは `906612badf96a82c01706f62321e74cb6370c206`。巡回398節を実読し、巡回397の照合・自己点検、未取得項目、境界条件を確認した。
+
+開始時の他レーン先端観測値：Build `7627a641bb58ee455436c0667ae2a594cf310006`、HQ `a9b4f844865bfe03821fa3452091b3ecf5a5ad48`、事業16–50 `f8899d5e4c76bf02169033ccecb50fd7fd635064`、事業51–100 `bec99c419d34be812230ada23f7691eb2146f440`、Commercial `a33d545c06e3c0b57ca9292cdab005332744faa9`、CORE `0c3847a3c0a6b1f7caed2489f6932b1fcc00e590`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。これはref先端SHAの観測のみで、他レーン本文・path/blob照合ではない。P399の後続cutoff収載は未確認。
+
+未取得の一次資料を区別して記録する。P210 cutoff不一致を解く独立時刻付き原典、Clarify項目4の訂正commit/private全ref inventory、項目5のjob全履歴・配信receipt・宛先照合、項目6の全ACK・保存先別検索完了証跡は未取得。B04/B06は現owner・claimと注文・提供・受領・QA/受入を結ぶ原票、item08はB01–B15各行の最新一次原典・正式locator・確認日・receipt・実名custodianが未取得。P214/P283/P305等の訂正原典、Windows原票11群のmanifest/receiptとCMD1020根拠（`BLOCKED`維持）も未取得。正規保管場所・所管役割・実名owner/custodianを裏付ける資料はないため推測で補っていない。
+
+P386完全tuple、B51通常lane、P291 CORE収載、既存7 jobのread-only証跡、CORE item 16/19、Commercial tracker、P383〜P399の後続cutoff収載は未確認。P210 cutoff表不一致とClarify項目4は未解決。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回399）** P210訂正原典、Clarify項目4/5/6の証跡、B04/B06・item08の一次原票とowner/custodian根拠、P214/P283/P305等訂正原典、Windows原票11群・CMD1020、P386完全tuple、B51通常lane、P291 CORE収載、既存7 job、CORE item 16/19、Commercial tracker、P383〜P399後続cutoff収載確認が残る。
