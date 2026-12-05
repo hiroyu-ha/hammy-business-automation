@@ -1356,3 +1356,40 @@ P391/P390番号差、P210 cutoff表不一致、Clarify項目4（clarify-unknowns
 | 事業1–15 | `5ee743de122ddc8207d4879284789a23bc16727f` | SHAのみ。本文・parent・path/blob未読・未検証 |
 
 **やりのこしたことは？（巡回405）** P391/P390の権威資料、P210 cutoff訂正原典、Clarify項目4の権威原文・訂正根拠・commit/private ref全件inventory、商業P386独立ref/完全tuple、各部門owner/claim・業務原票・receipt/QA、B51通常lane、Windows原票11項目とCMD1020 issuer/実行/受領証跡、既存7 jobの全履歴・receipt・設定監査・宛先側独立照合、7日安定記録、商業tracker正本/custodian/公式照合日の取得・確認。読了後に進んだB1 refはSHAのみ・本文未読・未検証。
+
+## 巡回406 集約（2026-12-05）
+
+### 巡回405本文と開始時先端の照合
+
+巡回405完了本文の報告SHA `ec67067d056f8835400a204d554a75a44e96bb36` は、作業開始時の `git ls-remote` による `codex/build-out` 先端と一致した。405本文を実読し、前巡回でSHAのみ・本文未読・未検証としていた事業1–15 refの扱いを引き継いだ。
+
+### 6部門開始cutoff — 本文・parent・path/blob
+
+開始時に以下6 SHAが各部門ref先端と一致。各返却本文・親commit・path/blobを照合した。405時点で未読だったB1 refも今回の締切cutoffとして本文確認した。
+
+| レーン／cutoff | commit — parent | path — commit時blob | 本文照合 |
+|---|---|---|---|
+| 経営HQ P412検証 | `40d8a1fd42a9e6a890f8e1c61eecc0beea8eef9d` — `1e896bb1b74867364cd7839b66bea710235b6cfa` | `codex/returns/hq.md` — `d7d7e3fc03ccc2923c9ee1ae3247502499bdeccd` | P402記載の5部門は当時独立照合未了と記録。P391/P390、P210、Clarify #4未解決。今回の6 cutoffはそれぞれ別に取得・照合。 |
+| 事業1–15 P423 | `5ee743de122ddc8207d4879284789a23bc16727f` — `226fedb356d107a8680c0476430a4b9b8c69ce4c` | `codex/returns/businesses-1-15.md` — `d7e561268c4f1d00191448582b755889156f7dbe` | 巡回422本文を照合。新たな原票・他レーン本文なし。P210/Clarify #4、owner/claim・取引原票、item08原典等は未取得・未解決。 |
+| 事業16–50 P423相当 | `078672b864bbf6f7b63a0ef0d547a8b3ff84d053` — `79322e3a1083ed62bf4b946eb9e258cd0a4dea24` | `codex/returns/businesses-16-50.md` — `a3a73d869d7ec706944a46175080ccb10ba6a4cc` | 巡回422相当本文を照合。新しい原票・訂正原典・独立証跡なし。P374/P373・P385/P386差、P210、Clarify #4未解決。 |
+| 事業51–100代替 P468相当 | `1ec4fb4f29b24108b9924dd6cabe5ba5a6312c76` — `c52fc0236e44d147a5a043ae77e5e22444247012` | `codex/returns/businesses-51-100.md` — `5d72402badca2f6efe2e1cead8dc93a18ef57bd2` | 代替レーンでP467本文・証跡不足を点検。新規原票なし。通常レーンの独立ref・本文・証跡は未確認。 |
+| 商業 P414 self-audit | `58be8d599aceb37d916bcbe0dbde3c5735dfd813` — `d563fd3c0451259786a1d47c3fa6e1d0f08cb274` | `codex/returns/commercial.md` — `efefdaf63571d2223ff4db27d2f393f7f7df0370` | trackerの正規ID/path、custodian/ACL、assignment、公式照合日/audit記録未取得。P210/Clarify #4未解決。 |
+| CORE P435 follow-up | `115213db552d8c641dd483fc85e67ebf18feb3a9` — `3c0f2aa4ddd66426f8e9e3cb3645421b27661739` | `codex/returns/core.md` — `b7e011943399f7df76671856bd2851a67496f889` | Windows原票11項目Not retrieved、CMD1020 BLOCKED。P433は独立完了本文の所在・番号差が未解決。 |
+
+6差分で強化14対象語（セレブリックス、SBN、ダスキン、NTT西日本、J-オイルミルズ、MJH、PXT）を検索し、該当なし。強化14非該当。
+
+### 未解決事項・読了後ref観測
+
+P391/P390番号差、P210 cutoff表不一致、Clarify項目4（clarify-unknowns返却02項目4の文書矛盾）は未解決のまま保持し、訂正していない。商業P386は未検証。各部門owner/claim・業務原票・receipt/QA、B51通常lane、Windows原票11項目とCMD1020 issuer/実行/受領証跡、既存7 jobの履歴・配信receipt・設定監査・宛先側独立照合、7日安定記録、商業tracker正本/custodian/公式照合日は未取得または未確認。P433独立完了本文の所在/番号差も未解決。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。
+
+開始cutoffの6本文読了後に `git ls-remote` を再測定した。巡回406の開始cutoffと比較し、Build `ec67067d056f8835400a204d554a75a44e96bb36` とCORE `115213db552d8c641dd483fc85e67ebf18feb3a9` は不変。HQ、B1、B16、B51代替、商業の先端は進行していたため、次の値はSHAのみ・本文未読・未検証として今回cutoffと区別する。新しいSHAはfetch・本文確認していない。
+
+| ref | 読了後観測SHA | 状態 |
+|---|---|---|
+| 経営HQ | `4b608a398823795b898f345b0cfde6772938c6d7` | SHAのみ。本文・parent・path/blob未読・未検証 |
+| 事業1–15 | `0e17d8b1cec166de81ef3cd80de2a2ff7220ef64` | SHAのみ。本文・parent・path/blob未読・未検証 |
+| 事業16–50 | `25779748f34a868fd128db297a0c1ed071136e53` | SHAのみ。本文・parent・path/blob未読・未検証 |
+| 事業51–100代替 | `c5a96f80fb95cc1df85667a33a95a420970e9fdb` | SHAのみ。本文・parent・path/blob未読・未検証。通常レーンの証拠ではない |
+| 商業 | `7d66146e1d0d0345ea59387ef82772da53f417d0` | SHAのみ。本文・parent・path/blob未読・未検証 |
+
+**やりのこしたことは？（巡回406）** P391/P390権威資料、P210 cutoff訂正原典、Clarify項目4の原文・訂正根拠・commit/private ref全件inventory、商業P386検証、各部門owner/claim・業務原票・receipt/QA、B51通常lane、Windows原票11項目とCMD1020 issuer/実行/受領証跡、既存7 job履歴・receipt・監査・宛先側独立照合、7日安定記録、商業tracker正本/custodian/公式照合日の取得・確認、P433独立完了本文の所在と番号差確認が残る。B1開始cutoff本文は今回照合済み。読了後に進んだ5 refはSHAのみ・本文未読・未検証。
