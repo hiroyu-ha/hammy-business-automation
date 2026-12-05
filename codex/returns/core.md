@@ -13003,3 +13003,13 @@ Windows原票群1〜11を追跡したが、新しい原票・private manifest/re
 CMD1020は `BLOCKED` 維持。根拠原本または適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。P433/P432不整合は未解決。P210 cutoff表不一致とClarify項目4（clarify-unknowns返却02項目4の文書矛盾）も訂正原典がなく未解決のまま保持した。P391/P390・P466/HQ記載差、独立業務原票・receipt/QA、B51通常レーン、商業P386とtracker証跡、既存7 jobの履歴・監査・独立照合・7日安定記録も、証跡未取得/照合未了として引き継ぐ。ChatGPT側定期jobの変更・新規作成・再有効化はしていない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回497）** Windows原票群1〜11とprivate manifest/receiptの受領・群別照合、各群のhash/size/取得UTC/run-cycle/execution ID/snapshot-mapping確認、CMD1020証跡、P433/P432不整合の権威根拠、P210 cutoff訂正原典、Clarify項目4の矛盾解消根拠、P391/P390・P466/HQ記載差の由来確認、独立業務原票・receipt/QA、B51通常レーン資料、商業P386とtracker証跡、既存7 jobの履歴・監査・独立照合・7日安定記録、`e4e54b5e…` SHAの出所確認、その他の引継ぎ済み権威記録が残る。
+
+## 巡回498 — 巡回497完了本文とWindows原票群の継続照合
+
+作業開始時の `git ls-remote` 実測先端 `7539b8414b01d5e26c0c77da2a7632a6ac44c879` は巡回497の報告SHAと一致し、fetch後のHEADも同一。巡回497（P497）はP496 `6a18d4cdd71c3674f689548f4e004233acf9c9d7` の子で、変更pathは `codex/returns/core.md`、P497 tree上のblobは `d68f1bb72a8a2c1ab4b63a6e17f8ebc0066236be`。P497完了本文を実読し、親・path/blob、Windows原票の群別取得状態、CMD1020および未解決事項を照合した。P497 author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+Windows原票群1〜11を追跡したが、新しい原票・private manifest/receipt・受領記録は確認できない。operator bundle READMEは原票未着を明記し、send-set READMEは手順・空様式のみで原票11群を含まない。取得群は確認できない。未取得群は以下の全11群：1 S01 deployment manifest/実bytes — `Not retrieved`; 2 `stage0_runs` 2周期 — `Not retrieved`; 3 System/Application events 2周期 — `Not retrieved`; 4 verify issues/collection JSON/event・Action — `Not retrieved`; 5 queue data/traceback/source/schema — `Not retrieved`; 6 receiver verifier/source/version/issuer execution log — `Not retrieved`; 7 CMD1020 rev3 local original — `Not retrieved`; 8 CMD2342 original/issuer hash/body bytes — `Not retrieved`; 9 claim・owner records — `Not retrieved`; 10 FLEET-to-job/process mapping — `Not retrieved`; 11 per-file retrieval metadata/private manifest・receipt/trust anchor — `Not retrieved`。受領数は未確認で群別照合は未了。群別hash/size/取得UTC/run-cycle/execution ID/snapshot-mappingも未確認で、未取得を推測で補っていない。
+
+CMD1020は `BLOCKED` 維持。根拠原本または適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。P433/P432不整合は未解決。P210 cutoff表不一致とClarify項目4（clarify-unknowns返却02項目4の文書矛盾）も訂正原典がなく未解決のまま保持した。P391/P390・P466/HQ記載差、独立業務原票・receipt/QA、B51通常レーン、商業P386とtracker証跡、既存7 jobの履歴・監査・独立照合・7日安定記録は、証跡未取得/照合未了として引き継ぐ。ChatGPT側定期jobの変更・新規作成・再有効化はしていない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回498）** Windows原票群1〜11とprivate manifest/receiptの受領・群別照合、各群のhash/size/取得UTC/run-cycle/execution ID/snapshot-mapping確認、CMD1020証跡、P433/P432不整合の権威根拠、P210 cutoff訂正原典、Clarify項目4の矛盾解消根拠、P391/P390・P466/HQ記載差の由来確認、独立業務原票・receipt/QA、B51通常レーン資料、商業P386とtracker証跡、既存7 jobの履歴・監査・独立照合・7日安定記録、`e4e54b5e…` SHAの出所確認、その他の引継ぎ済み権威記録が残る。
