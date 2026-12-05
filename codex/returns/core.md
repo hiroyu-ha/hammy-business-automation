@@ -12297,7 +12297,23 @@ CMD1020は `BLOCKED` 維持。根拠原本または適合attestation、issuer AC
 
 作業開始時の `git ls-remote` による `codex/core-return` 先端 `fdfc9f53e4df4df850a5e79c59a02c2072744c2f` は巡回431の報告SHAと一致し、fetch後のHEADも同一。P431はP430 `4ad1c55574a7bb9cad5c3e6c674e13749e55d656` の子で、変更pathは `codex/returns/core.md`、P431 tree上のblobは `26e6633796a589bf6c4b64f72e734f51a98cbdd2`。P431完了本文を実読し、報告SHA・親・path/blobおよび未取得状態の記載を照合した。作業identityおよび直前の署名確認に用いたidentityは `LPアトリエハマ <lpatorieham@gmail.com>`。
 
-Windows原票11項目はP431本文どおり全項目 `Not retrieved`。原票、private manifest/receipt、独立受領記録は確認できず、受領有無・群別内訳は未確認、群別照合は未了。hash/size/取得UTC/run-cycle/execution ID/snapshot-mappingも未照合。「B3/B4のみ該当」の権威根拠と11項目との関係は未確認・未解決であり、推測で補完していない。
+Windows原票11群はP431本文どおり全項目 `Not retrieved`。送付セットREADMEを実読すると、同梱物は回収手順・script・空様式で、原票11群は未到着と明記されている。受領記録・private manifest/receiptも確認できない。群別の現状は次のとおり（全群、受領原票なし・群別照合未了）：
+
+| 群 | 必要原票の識別 | 受入状態 |
+|---|---|---|
+| 1 | S01現行version/claim、配備file manifest、配備原本bytes | Not retrieved |
+| 2 | 自然2周期を含む `stage0_runs.jsonl` 原本 | Not retrieved |
+| 3 | 同じ2周期のSystem/Application native `.evtx` | Not retrieved |
+| 4 | verify issues原文、collection JSON、event/Action evidence原本 | Not retrieved |
+| 5 | queue failure `t` の同一run queue data、traceback、deployed source、schema | Not retrieved |
+| 6 | receiver verifier source/version、issuer refusal execution log | Not retrieved |
+| 7 | CMD1020 rev3 local full-hash record（original/適合attestationは条件付き代替証跡） | Not retrieved |
+| 8 | CMD2342 current original、issuer hash record/body bytes、byte-boundary根拠 | Not retrieved |
+| 9 | S01・queue・receiver各current claim/owner権威記録 | Not retrieved |
+| 10 | FLEET snapshot、job/process mapping、mapping supporting source | Not retrieved |
+| 11 | operator per-file manifest、独立manifest trust anchor | Not retrieved |
+
+全群でhash/size/取得UTC/run-cycle/execution ID/snapshot-mappingは未照合。必要な原票が届いていないので、空様式や手順書を受領証跡として扱わず、未取得を推測で補完していない。「B3/B4のみ該当」の権威根拠と11群との関係は未確認・未解決。
 
 CMD1020は `BLOCKED` 維持。根拠原本または適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。既存未送信キューには干渉していない。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。
 
