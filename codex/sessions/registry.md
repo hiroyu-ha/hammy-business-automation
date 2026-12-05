@@ -4148,3 +4148,7 @@ Build前回SHAと開始時先端は一致。6レーン最新本文・parent/path
 ### 巡回389 集約記録（2026-12-05）
 
 前回Build報告SHAは開始先端と一致。指定6 cutoffと後続実先端の履歴関係・本文・commit parent・path/blobを照合し、後続cutoffを収載。強化14非該当。商業P386の独立ref先端・完全tupleは確認できず未検証のまま。読了後ref進行なし。詳細：`codex/returns/build-out.md` 巡回389。
+
+### 巡回390 集約記録（2026-12-05）
+
+前回Build報告SHAは開始時先端と一致。6レーンの指定cutoffと読了時の後続先端を本文・parent/path/blobまで照合。強化14非該当、商業P386は未検証のまま。読了後B16/B51代替の前進はSHAのみで未検証。詳細：`codex/returns/build-out.md` 巡回390。

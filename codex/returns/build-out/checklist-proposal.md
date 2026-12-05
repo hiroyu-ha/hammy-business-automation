@@ -1899,3 +1899,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回388読了後観測のHQ `1347033d5ff071c780c5e70bdeaa624694ab836c`、B1 `378b40ef45d2081ea0bc31ff850c5cc9b78243b9`、B16 `9dc844b5c2c1900bdbc0b19d4910c7b394077214`、B51代替 `1dc65039be5743ac36a2d15adacff683a72a4874` はSHAのみ・本文未読未検証。詳細：`codex/returns/build-out.md` 巡回388。
 
 巡回389：6部門の後続返却本文・Git tupleを照合したが、独立業務原票・owner/claim・receipt/QAの不足は残る。商業P386は未検証。P210/Clarify #4未解決、CMD1020 BLOCKED。チェック判定/PASS変更なし。強化14非該当、STOP/HOLD50維持。詳細：`codex/returns/build-out.md` 巡回389。
+
+巡回390：6レーンの最新本文・Git tupleを照合。P210/Clarify #4は未解決、商業P386未検証、業務原票・owner/claim・receipt/QA等は未取得。読了後B16/B51代替SHAは本文未読・未検証。チェック判定/PASS変更なし。CMD1020 BLOCKED、STOP/HOLD50維持。
