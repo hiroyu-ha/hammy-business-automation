@@ -2445,3 +2445,7 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 
 巡回383読了後の5 SHAは本文未読・未検証。job証跡に算入せず、設定変更・安定日数加算なし。
+
+### 巡回384 read-only記録
+
+6レーンの指定SHA/ref先端はSHAのみ。本文未読のためjob履歴、receipt、監査、宛先側照合の証跡には算入しない。設定変更・安定日数加算なし。CMD1020 BLOCKED。詳細：`codex/returns/build-out.md` 巡回384。

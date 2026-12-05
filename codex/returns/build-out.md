@@ -623,3 +623,28 @@ P210 cutoff表不一致とClarify項目4は未解決。訂正原典、Clarify #4
 | CORE | `b6cf6b4bffa400a802e618ed9a802d38e910dbb8` | SHAのみ、本文・parent/path/blob未検証 |
 
 読了後観測でBuild `dfe142cdcdc354fb58f86a25a942843f23be9c10` とHQ `36fb2d68a91ad34c873c01fdef4de2750bb7227d` は不変。
+
+## 巡回384 集約（2026-12-05）
+
+### 前回完了・開始時先端の照合
+
+巡回383完了SHA `113cbee6b151cd6e191118a5e2f7c666b4b61ae5` は、作業開始時の `git ls-remote` による `codex/build-out` 先端と一致。Git実体はparent `dfe142cdcdc354fb58f86a25a942843f23be9c10`、subject `Aggregate patrol 383 latest returns`、author `LPアトリエハマ <lpatorieham@gmail.com>`。その時点の `codex/returns/build-out.md` blobは `36f2dbe732c4af2b01f1580a01459d2ecb992ae6`。
+
+### 指定された返却SHAと開始時ref先端（SHAのみ）
+
+指定された返却SHAは本文未読のため、SHA報告としてのみ記録し内容は未検証。開始時に測定したref先端は下表のとおり。HQ以外は指示記載SHAとref先端が異なったため、指定SHAの内容・ref先端との関係も確認せず、測定先端の内容も読んでいない。
+
+| レーン | 指示記載SHA | 開始時ls-remote先端 | 状態 |
+|---|---|---|---|
+| 経営HQ P390 | `5a384fbeb2d32b979a8a879e41052126647b2864` | `5a384fbeb2d32b979a8a879e41052126647b2864` | SHAのみ。本文未読・未検証 |
+| 事業1–15 P401 | `26cac67b1ac0b5b5a27f97e99695e62568aeb2fa` | `c12cdf952501596db8bf0fee29f3ec08075b68ba` | 先端差あり。両方とも本文未読・未検証 |
+| 事業16–50 P401相当 | `17b49a57787094da6f5dbe28ef05617350604aaf` | `74c26c24aa3bab53deff86f78a0eebe27cef05f7` | 先端差あり。両方とも本文未読・未検証 |
+| 事業51–100代替 P446相当 | `66586ae09bf7af427d2c29b70aafae5ba10dfdb1` | `11e3bab514cc63250c1cc2edeada551752b30c61` | 先端差あり。両方とも本文未読・未検証。通常laneの確認ではない |
+| 商業 P392 | `0667ffa1f26d6ad6148014be8bcfe055e7340511` | `7c57f9275f1b0ea34352267c5d8950a9c29ec689` | 先端差あり。両方とも本文未読・未検証 |
+| CORE P413 | `b6cf6b4bffa400a802e618ed9a802d38e910dbb8` | `ec25d51788509cabce0abf35c96ac62e21af5586` | 先端差あり。両方とも本文未読・未検証 |
+
+開始時に上記refをfetchした。本文、親commit、path/blobは照合していない。ref先端の進行分はSHA観測のみであり、内容・完了状態・証跡として使用していない。巡回383本文の強化14は非該当と確認済み。一方、巡回384対象の部門返却本文は未読のため、当該cutoffの強化14該当有無は判定不能・未確認であり、非該当とは推定しない。
+
+P210 cutoff表不一致とClarify項目4は未解決のまま。訂正原典、Clarify #4訂正commit/private ref全件inventory、参照番号差の権威記録、部門owner/claim・業務原票・receipt/QA、B51通常lane、Windows原票11群とCMD1020 issuer/execution/receiver証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録、商業tracker正本/custodian/公式照合日、CORE/商業番号差の権威記録は未取得または未確認。CMD1020 `BLOCKED`。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得を推測で補っていない。
+
+**やりのこしたことは？（巡回384）** 指定SHAおよび開始時ref先端の本文・親commit・path/blob確認、P210訂正原典、Clarify項目4訂正commit/private全ref inventory、番号差の権威記録、部門owner/claim・業務原票・receipt/QA、B51通常lane、Windows原票11群/CMD1020証跡、既存7 job独立証跡・7日安定記録、商業tracker正規情報の取得・照合が残る。

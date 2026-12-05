@@ -4116,3 +4116,7 @@ commit前再測定で事業1–15が `924e49345ab4a7d95029d704492bbf8273b4c8ab` 
 
 
 巡回383読了後、5部門refの先端前進をSHAのみ観測。本文・Git tupleは未確認としてcutoffを分離。詳細：`codex/returns/build-out.md` 巡回383。
+
+### 巡回384 集約記録（2026-12-05）
+
+巡回383先端との一致を確認。部門6レーンは指示SHAと開始時ref先端を分けて記録し、内容は全件未読・未検証として登録。P210 cutoff・Clarify #4未解決。詳細：`codex/returns/build-out.md` 巡回384。
