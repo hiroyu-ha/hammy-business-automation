@@ -13734,3 +13734,17 @@ P210 cutoff表不一致とClarify項目4は未解決。B04/B06のowner/claim・�
 P210 cutoff表不一致とClarify項目4は未解決。B04/B06原票とowner/claim、item08 B01–B15行別原典、Clarify #4/#5/#6証跡、P210等の訂正原典、Windows原票11群/CMD1020・1021、B51通常lane、P291 CORE後着収載、receipt/ACK、Shufti側回答/到達は未取得または未確認。推測で補っていない。
 
 **やりのこしたことは？（巡回470）** P466はBuild P452と事業16–50 P470で完全tuple収載を確認したが、HQ・B51・Commercial・CORE・Clarify各cutoffは未確認。B04/B06、item08、Clarify証跡、P210等の訂正原典、Windows原票/CMD1020・1021、B51通常lane、P291、receipt/ACK、Shufti側回答/到達は未取得・未確認。
+
+## 巡回471 — 巡回470照合・P466収載の再追跡
+
+開始時の `git ls-remote origin refs/heads/codex/businesses-1-15-return` は `1ab9403f26f4c1719617d57449c2b4a9c1511985`。巡回470完了本文の報告SHAと一致し、fetch後HEADも同一。巡回470 commitのparentは `7e125ff72cee99c94e55c617c3fdfcbd606fc080`、対象path `codex/returns/businesses-1-15.md` のblobは `54bc8fea752dd9c828aaf893df04a15210c9253e`。本文・parent・path/blobを照合した。Git identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+後着refを再測定・fetchし、P466 SHA `7f08c992717167018f2f34c66b2cfe5828b7b1db` を追跡した。Build `codex/build-out` 先端 `0cbe889c010f3c5098f5c9a62d277ec1d3eea088`（patrol 453 aggregate）および事業16–50 `codex/businesses-16-50-return` 先端 `c5c2a30e9ecbdd0631634303ee97d4d36fc3159a`（patrol 471 cutoff verification）にP466の同一完全tupleが再掲されている：P466 SHA `7f08c992717167018f2f34c66b2cfe5828b7b1db`、parent `5cbd3fa3df756904b85b3837900797beccf750c2`、path `codex/returns/businesses-1-15.md`、blob `b32fa5398a8b8a63594a74e5017150276f192799`。Git objectと一致。これは文書tupleの後着収載確認であり、業務原票や独立実務検証の証明ではない。
+
+確認した他laneの先端：HQ `29ce5b2ba8d72bd2f8cff5b4e68391d422cc77fe`（patrol 460）、事業51–100 `1ec657b0f5b270ff95da8ca1829167e23650de7b`（patrol 516）、Commercial `782e8ab457029c34e4930a9b078cf053d67410fc`（patrol 461）、CORE `44fcd2592663ea3ec461ab805754cc2f52c90cfa`（patrol 483）、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。取得済み文書から自部門P466の完全SHAは確認できず、収載未確認。B51代替やCORE自身のP466記録を自部門P466の根拠にしない。
+
+既存自動化はread-only peekで `is_enabled=false` / `paused` を再確認し、予定時刻表示 `2026-12-06T09:00:00+09:00` を記録した。設定変更・新規作成・再有効化は行っていない。対外送信・応募・投稿・納品なし。STOP・HOLD50維持、判定変更・PASS格上げなし。
+
+P210 cutoff表不一致とClarify項目4は未解決。B04/B06原票、item08行別原典、Clarify #4/#5/#6証跡、P210等の訂正原典、Windows原票/CMD1020・1021、B51通常lane、P291 CORE後着収載、各receipt/ACK、Shufti側回答・到達は未取得または未確認。推測で補っていない。
+
+**やりのこしたことは？（巡回471）** P466はBuild P453と事業16–50 P471で完全tuple収載を再確認したが、HQ・B51・Commercial・CORE・Clarify各cutoffでは未確認。B04/B06、item08、Clarify項目4/5/6、P210等の訂正原典、Windows原票/CMD1020・1021、B51通常lane、P291、receipt/ACK、Shufti側回答/到達は未取得・未確認。
