@@ -14902,3 +14902,25 @@ Build P464 `989a37c0b312726f516f8e0a7459b0c0143594f0` は、commit object上のp
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回472）** `6a0a6d2fe4e2e20e02b5b2efb6ad8ba3ee5b27e7` と巡回469報告SHAの出所差、P210 cutoff表不一致とClarify項目4の訂正原典、P391/P390・P466/HQ差の権威根拠、P465/P466の独立業務原票、部門別owner/claim・receipt/QA、B51通常lane、商業P386とtracker証跡、Windows原票11群/CMD1020、既存7 jobの履歴・監査・独立照合・7日安定記録が未解決または未取得。
+
+## 巡回473 — 巡回472本文と構築465の独立照合
+
+### 開始時cutoffと前回報告
+
+開始時の `git ls-remote` は、指示文に記載された自部門先端 `codex/hq-return` `dbdc634a4b990ef457d1fdad1b5453623ccd8498`、Build先端 `codex/build-out` `ebfc1f6cb0b3627368e5a2c55eed33ed30474dfb` と一致した。これらの実測値を今回の開始cutoffとしてfetchした。巡回472完了本文の報告SHA `dbdc634a4b990ef457d1fdad1b5453623ccd8498` はHQの実測先端と一致した。巡回472 commitのparentは `9ce53da0953fd67943c7994de16ca5702f0da476`、pathは `codex/returns/hq.md`、commit時blobは `f6c5f00771d3eb0053a1b3310b506e40c0b70cd3` で、本文とblob再hashをGit実体で照合した。
+
+### 構築465の独立検証
+
+Build P465 `ebfc1f6cb0b3627368e5a2c55eed33ed30474dfb` はparent `989a37c0b312726f516f8e0a7459b0c0143594f0`（Build P464）、subject `Aggregate patrol 465 lane returns`。author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。詳細 `codex/returns/build-out/patrol-465.md` を実読し、P464からの6レーンcutoffと、巡回464でSHA-onlyだった返却本文照合、未解決のSHA出所差、後着cutoff区分を確認した。
+
+Build P465の8変更path（`acceptance/checklist-20.md`、`codex/returns/build-out.md`、`codex/returns/build-out/FINAL-v2.md`、`codex/returns/build-out/checklist-proposal.md`、`codex/returns/build-out/jobs-dossier.md`、`codex/returns/build-out/patrol-465.md`、`codex/sessions/registry.md`、`operations/stability-ledger.md`）それぞれでcommit-tree blobとcommit時内容の再hashが一致した。特に `codex/returns/build-out.md` blobは `aca22a4abee62060300b6d100c0a8deb3e5da41d`、詳細記録 `codex/returns/build-out/patrol-465.md` blobは `88e6b830cce2b6b6c528311f8a026a640e7b228f`。Build P465のparent・path・blob・本文をGit実体と照合した。
+
+### 未解決事項と維持条件
+
+今回の開始cutoffは指示文に記載された `dbdc...` と `ebfc...` の実測値のみを使用し、別SHAを開始先端の根拠に混ぜていない。巡回471/472で記録した `6a0a6d2fe4e2e20e02b5b2efb6ad8ba3ee5b27e7` と巡回469実報告SHA `860b5122ee9edc2002093b4bc80d8a54a0719b4f` の出所差は、本巡回で解消根拠を得られず未確認のまま維持する。P210 cutoff表不一致とClarify項目4は未解決。P391/P390番号差、P466/HQ収載差、P465/P466の独立業務検証についても権威根拠・原票は未取得または未確認。Build P465の部門tuple収載は業務原票の独立検証とは扱わない。未取得は推測で補っていない。
+
+巡回471記録の再点検で、Build P462 `codex/returns/build-out.md` のblob転記をGit実体の `3e1c9a8a3fb6fcfb883d40675b27a900693342cc` に修正し、Build P463のblob `422d47af596e12378f94ce833faf4b6650755823` と区別した状態を維持した。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回473）** `6a0a6d2fe4e2e20e02b5b2efb6ad8ba3ee5b27e7` と巡回469実報告SHAの出所差、P210 cutoff表不一致とClarify項目4の訂正原典、P391/P390・P466/HQ収載差の権威根拠、P465/P466独立業務原票、部門別owner/claim・業務原票・receipt/QA、B51通常lane、商業P386・tracker証跡、Windows原票11群/CMD1020証跡、既存7 jobの履歴・監査・独立照合・7日安定記録が未解決または未取得。
