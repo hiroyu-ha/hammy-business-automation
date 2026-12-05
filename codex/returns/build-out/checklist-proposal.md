@@ -1915,3 +1915,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回396：6部門本文/Git tupleを照合。P210/Clarify #4およびP391/P390見解差は未解決、商業P386未検証。CORE P424はWindows原票11項目すべてNot retrieved、B3/B4のみの記載なし、CMD1020 BLOCKED。部門証跡不足は継続。読了後5 refはSHAのみ・未検証。判定/PASS変更なし、STOP/HOLD50維持。
 
 巡回397：6部門の新先端本文/Git tupleを照合。P210/Clarify #4およびP391/P390見解差は未解決、商業P386未検証。CORE P426もWindows原票11項目すべてNot retrievedとし、B3/B4のみとの記載なし。CMD1020 BLOCKED。読了後4 refはSHAのみ・未検証。判定/PASS変更なし、STOP/HOLD50維持。
+
+巡回398：6部門の最新本文/Git tupleを照合。P210/Clarify #4とP391/P390は未解決、商業P386未検証。CORE P427でWindows原票11項目すべてNot retrieved、B3/B4のみとの根拠なし、CMD1020 BLOCKED。読了後B16/B51代替はSHAのみ・未検証。判定/PASS変更なし、STOP/HOLD50維持。
