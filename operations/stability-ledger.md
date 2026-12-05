@@ -2722,3 +2722,6 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回474：7日連続安定の独立証拠なし、日数加算なし。返却文書のGit照合は安定根拠に含めない。ChatGPT側定期job変更なし。読了後の最終再測定でHQ `bf889f490201568eefea75a3c483815f4c4eb94c`、B1 `187e402f2100685e29b65daffbabe106499fda1c`、B16 `802d6c406e0d745b38538adc29ffeaf4ea453b65`、B51代替 `543a45d0e2cede9bac6980513b5e9c4fce7a7b14`、商業 `95ab5589808aa098e3db6451b5a92e60e31f692b`、CORE `dbfca81fdc8f967f3a20071fd00a24c26fe93c4d` が前進。6件はSHAのみ・本文未検証として分離。詳細：`codex/returns/build-out/patrol-474.md`。
 巡回475：7日連続安定を示す独立証拠なし、日数加算なし。返却文書のGit照合は安定根拠に含めない。ChatGPT側定期job変更・新規作成・再有効化なし。読了後の先端前進なし。詳細：`codex/returns/build-out/patrol-475.md`。
 巡回475コミット準備時にHQ/B1/B51代替/商業/COREの後着refを観測。本文未検証のため安定証拠に算入せず、7日安定日数も加算しない。詳細：`codex/returns/build-out/patrol-475.md`。
+巡回476：7日連続安定を示す独立証拠なし、日数加算なし。返却文書のGit照合は安定根拠に含めない。ChatGPT側定期job変更・新規作成・再有効化なし。読了後HQ `3e67ded740bcca0fa8cc3588f279031ef528529c` はSHA-only・本文未検証。詳細：`codex/returns/build-out/patrol-476.md`。
+巡回476準備時にHQ/B1/B51代替/商業の4 refが前進。SHAのみ・本文未検証のため安定証拠に算入せず、7日安定日数も加算しない。詳細：`codex/returns/build-out/patrol-476.md`。
+巡回476最終測定時のHQ/B1/B16/B51代替/商業/CORE後着6 refはSHAのみ・本文未検証で安定証拠に算入しない。7日安定日数加算なし。詳細：`codex/returns/build-out/patrol-476.md`。
