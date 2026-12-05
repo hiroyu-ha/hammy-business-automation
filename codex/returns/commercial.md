@@ -516,16 +516,6 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 
 **やりのこしたことは？** 公式最新照合日と正規tracker/custodian/ACL・assignment/claim・field/audit原票の取得と本部照合。商業P386の検証。P210 cutoff表不一致とClarify項目4の権威原典・訂正根拠の確認。B51通常lane、Windows原票11群・CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡の確認。
 
-## 巡回451 — 巡回450完了記録と未解決事項の照合
-
-作業開始時の `git ls-remote` による `codex/commercial-return` 先端 `43f67bfd91b19c8f45378dd02ed615369a8eb4df` は巡回450完了報告SHAと一致した。fetch後のHEADも同一。巡回450 commitの親は `8a3958a1de2f59209464afaf80d310d12427dc20`、subjectは `Record patrol 450 reconciliation`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathは `codex/returns/commercial-execution.md`、HEAD上のblobは `119818a6c946470307db6899404a81a4021bfce2`。巡回450本文とGit実体を照合した。
-
-巡回450本文は、巡回449報告SHAとの開始時先端一致、巡回449のGit変更が `codex/returns/commercial.md` のみであったこと、および直前の状況整理回答がpushを伴わなかったことを記録している。今回も新しい業務一次原票・訂正根拠は確認できない。公式最新照合日は未取得、P386は未検証、P210 cutoff表不一致とClarify項目4（clarify-unknowns返却02項目4の文書矛盾）は未解決のまま。正規tracker/custodian/ACL、assignment/claim、公式日付field/latest audit、受注・納品・受領・決済の業務原票は未取得または未確認であり、推測で補っていない。
-
-STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
-
-**やりのこしたことは？（巡回451）** 公式最新照合日と正規tracker/custodian/ACL・assignment/claim・date field/latest audit原票の取得および本部照合。受注・納品・受領・決済の業務原票確認。P386検証。P210 cutoff不一致とClarify項目4の権威原典・訂正根拠の確認。B51通常lane、Windows原票11群/CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡の確認。
-
 ## 巡回421 — 巡回420完了本文と継続事項の照合
 
 作業開始時の `git ls-remote` は `codex/commercial-return` の先端を `f94ac0f94a00c44e63f9cb5d51a9b3c141868482` と示し、巡回420完了本文の報告SHAと一致した。fetch後HEADも一致。対象commit `f94ac0f94a00c44e63f9cb5d51a9b3c141868482` の親は `6a5228a5fe74e489e0ec77ab455036ff5bb8a09c`、subjectは `Record patrol 420 reconciliation`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathは `codex/returns/commercial.md`、commit時点のblobは `d67e770c580b497d067f722f308a55f4369a92e7`。巡回420節・完了本文・親commit・path/blobを実読・照合した。
@@ -817,3 +807,23 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。mainへの
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？** 公式最新照合日と正規tracker/custodian/ACL・assignment/claim・field/audit原票の取得と本部照合。商業P386の検証。P210 cutoff表不一致とClarify項目4の権威原典・訂正根拠の確認。B51通常lane、Windows原票11群・CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡の確認。
+
+## 巡回451 — 巡回450完了記録と未解決事項の照合
+
+作業開始時の `git ls-remote` による `codex/commercial-return` 先端 `43f67bfd91b19c8f45378dd02ed615369a8eb4df` は巡回450完了報告SHAと一致した。fetch後のHEADも同一。巡回450 commitの親は `8a3958a1de2f59209464afaf80d310d12427dc20`、subjectは `Record patrol 450 reconciliation`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathは `codex/returns/commercial-execution.md`、HEAD上のblobは `119818a6c946470307db6899404a81a4021bfce2`。巡回450本文とGit実体を照合した。
+
+巡回450本文は、巡回449報告SHAとの開始時先端一致、巡回449のGit変更が `codex/returns/commercial.md` のみであったこと、および直前の状況整理回答がpushを伴わなかったことを記録している。今回も新しい業務一次原票・訂正根拠は確認できない。公式最新照合日は未取得、P386は未検証、P210 cutoff表不一致とClarify項目4（clarify-unknowns返却02項目4の文書矛盾）は未解決のまま。正規tracker/custodian/ACL、assignment/claim、公式日付field/latest audit、受注・納品・受領・決済の業務原票は未取得または未確認であり、推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回451）** 公式最新照合日と正規tracker/custodian/ACL・assignment/claim・date field/latest audit原票の取得および本部照合。受注・納品・受領・決済の業務原票確認。P386検証。P210 cutoff不一致とClarify項目4の権威原典・訂正根拠の確認。B51通常lane、Windows原票11群/CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡の確認。
+
+## 巡回452 — 巡回451完了本文とGit実体の照合
+
+作業開始時の `git ls-remote` による `codex/commercial-return` 先端 `3fe3056e74294a767f96ee20fc5d2c2ff337f230` は巡回451完了報告SHAと一致した。fetch後のHEADも同一。巡回451 commitの親は `43f67bfd91b19c8f45378dd02ed615369a8eb4df`、subjectは `Record patrol 451 reconciliation`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathは `codex/returns/commercial.md`、巡回451 commit時点のblobは `984a645d754f9e18f42d2e22c59e9c139702acff`。巡回451本文とcommit実体を照合した。
+
+巡回451節は、以前の追記で重複する本文アンカーの位置に挿入され、巡回421節より前に置かれていた。本巡回では記載内容を維持して節をファイル末尾へ移動し、番号順に読めるよう整理した。今回、新しい業務一次原票・訂正根拠は取得していない。公式最新照合日は未取得、P386は未検証、P210 cutoff表不一致とClarify項目4（clarify-unknowns返却02項目4の文書矛盾）は未解決のまま。正規tracker/custodian/ACL、assignment/claim、公式日付field/latest audit、受注・納品・受領・決済の業務原票も未取得または未確認であり、推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回452）** 公式最新照合日と正規tracker/custodian/ACL・assignment/claim・date field/latest audit原票の取得および本部照合。受注・納品・受領・決済の業務原票確認。P386検証。P210 cutoff不一致とClarify項目4の権威原典・訂正根拠の確認。B51通常lane、Windows原票11群/CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡の確認。
