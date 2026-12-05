@@ -677,3 +677,4 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回470：6レーンcutoffの本文・parent・path/blobを照合。項目状態、判定、PASS格上げに変更なし。強化14非該当。隣接するBuild先端の出所は一致、過去SHA差・P210・Clarify #4は未解決。締切後6 refは本文未検証。詳細：`codex/returns/build-out/patrol-470.md`。
 巡回471：前回未読6レーンの本文・parent・path/blobを照合。項目状態、判定変更・PASS格上げなし。強化14非該当。P210・Clarify #4・P391/P390・P466/HQ差は未解決。読了後の2 refは未検証。詳細：`codex/returns/build-out/patrol-471.md`。
 巡回471最終ref測定でHQ/B1/COREがさらに前進し、B51代替/商業も締切後のまま。5 ref（HQ `c7ecc39ecaf8235eaf1e0f2d14472bc7dfd9e93b`、B1 `99bdae4b3e66b68a7221199a09891c4ff0663f24`、B51代替 `4776162e575065b672ffc5d1cdead7c5fb7f4c2c`、商業 `f3bc2ae8132faf841edc23d1b47a7f11a92d3a8a`、CORE `b24d6f5f2cbdc7d722893f88f7dc7af985a50089`）はSHA-only・本文未検証で、チェック状態の根拠に追加しない。詳細：`codex/returns/build-out/patrol-471.md`。
+巡回472：6 lane cutoffの本文・parent・path/blob照合を実施。項目状態・判定変更・PASS格上げなし。B16は指示記載より進んだ開始時実測SHAをcutoffに採用し親子差を記録。強化14非該当。後着HQ/B1/B51代替/商業/CORE 5 refはSHA-only・本文未検証。詳細：`codex/returns/build-out/patrol-472.md`。

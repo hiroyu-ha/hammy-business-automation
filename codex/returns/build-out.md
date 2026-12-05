@@ -2969,3 +2969,5 @@ P210 cutoff表不一致、Clarify項目4、P391/P390番号差は未解決。商�
 巡回471：開始時Build `91a944431364b1aa4165f0ac73339127e0e95c34` は巡回470報告と一致。470で後続・未検証とした6件（HQ、B1–15、B16–50、B51代替、商業、CORE）の本文・parent・path/blobを照合し、本文確認済みに更新。強化14非該当。P210、Clarify #4、P391/P390、P466/HQ記載差等は未解決。読了後B51代替・商業refはSHA-only・本文未検証。詳細：[巡回471](build-out/patrol-471.md)。
 
 巡回471コミット前最終ref測定：Build `91a944431364b1aa4165f0ac73339127e0e95c34` は不変。HQ `c7ecc39ecaf8235eaf1e0f2d14472bc7dfd9e93b`、B1 `99bdae4b3e66b68a7221199a09891c4ff0663f24`、CORE `b24d6f5f2cbdc7d722893f88f7dc7af985a50089` が追加前進。B51代替 `4776162e575065b672ffc5d1cdead7c5fb7f4c2c`、商業 `f3bc2ae8132faf841edc23d1b47a7f11a92d3a8a` は維持、いずれも今回本文未読・未検証として分離。詳細：[巡回471](build-out/patrol-471.md)。
+
+巡回472：開始Build `6d40059c52fee30da55d3c0ddeb27228d57eae44` は巡回471報告SHAと一致。開始時実測で指定5 lane cutoffを確認し、B16は指示記載 `d531…` でなく実測先端 `db4e39072cdb71dd01ff87bcf7450f43c673d9cd`（親 `d531…`）を採用。巡回471で未検証とした5 refを含む6本文・parent・path/blobを照合。強化14非該当。読了後HQ/B1/B51代替/商業/CORE 5 refはSHA-only・未検証に分離。詳細：[巡回472](build-out/patrol-472.md)。

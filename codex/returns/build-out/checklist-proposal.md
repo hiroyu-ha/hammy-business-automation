@@ -2074,3 +2074,4 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回470：6レーンcutoff本文・parent・path/blobを照合。直近Build開始SHAは前回報告と一致。強化14非該当。P210・Clarify #4・P391/P390・過去SHA差・P466/HQ差は未解決。締切後6 refは本文未読・未検証。判定/PASS格上げなし。詳細：[巡回470](patrol-470.md)。
 巡回471：巡回470で未検証に分離された6レーンrefの本文・parent・path/blobを照合し完了。強化14非該当。P210・Clarify #4・P391/P390・P466/HQ記載差は未解決。読了後のB51代替・商業refは本文未読・未検証。判定/PASS格上げなし。詳細：[巡回471](patrol-471.md)。
 巡回471コミット前測定でHQ `c7ecc39ecaf8235eaf1e0f2d14472bc7dfd9e93b`、B1 `99bdae4b3e66b68a7221199a09891c4ff0663f24`、CORE `b24d6f5f2cbdc7d722893f88f7dc7af985a50089` が追加前進。既観測のB51代替 `4776162e575065b672ffc5d1cdead7c5fb7f4c2c`、商業 `f3bc2ae8132faf841edc23d1b47a7f11a92d3a8a` を含む5 refはSHA-only・本文未検証で、提案判定に使わない。詳細：[巡回471](patrol-471.md)。
+巡回472：前回未検証5 laneを含む6返却本文・Git tupleを照合。B16は開始時ls-remote実測 `db4e39072cdb71dd01ff87bcf7450f43c673d9cd` を適用し、指示記載d531…との差は親子関係として記録。強化14非該当、判定/PASS格上げなし。読了後HQ/B1/B51代替/商業/COREはSHA-only・未検証。詳細：[巡回472](patrol-472.md)。
