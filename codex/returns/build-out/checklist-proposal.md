@@ -1955,3 +1955,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回416照合：6部門cutoffの本文・Git tupleを照合し、前回SHA-onlyのB1/B51代替本文も確認。強化14非該当。後読了HQ/B51代替/商業/CORE refはSHAのみ・本文未検証。P391/P390、P210、Clarify #4、B16番号差、商業P386/P417差、CORE P433/P432は未解決。判定変更・PASS格上げなし。STOP/HOLD50維持。
 
 巡回417照合：6部門の指定cutoff本文・parent・path/blobを照合。前回SHA-onlyだったHQ/B51代替/商業/CORE本文を確認。強化14非該当。P391/P390・P210・Clarify #4・B16番号差・CORE差は未解決、商業P386未検証。読了後進行refなし。判定変更・PASS格上げなし。STOP/HOLD50維持。
+
+巡回418照合：6部門cutoffの本文・parent・path/blobを確認。416でSHA-onlyだったHQ/B51代替/商業/CORE本文を照合済み。強化14非該当。読了後のB51代替 `ac6622c7d20e8fbf0adf3555e498a4804102c06d` はSHAのみ・本文未検証。P391/P390、P210、Clarify #4は未解決、商業P386は未検証。判定変更・PASS格上げなし。STOP/HOLD50維持。
