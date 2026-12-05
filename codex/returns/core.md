@@ -12983,3 +12983,13 @@ Windows原票群1〜11を追跡したが、新しい原票・private manifest/re
 CMD1020は `BLOCKED` 維持。根拠原本または適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。P433 commit subjectとP432記録内の群別表/独立P433本文欠落の不整合は未解決。P210 cutoff表不一致とClarify項目4（clarify-unknowns返却02項目4の文書矛盾）も未解決のまま保持し、訂正原典なしに変更していない。P391/P390・P466/HQ記載差、独立業務原票・receipt/QA、B51通常レーン、商業P386とtracker証跡、既存7 jobの履歴・監査・独立照合・7日安定記録は、引き続き根拠資料未取得/照合未了として扱う。ChatGPT側定期jobの変更・新規作成・再有効化はしていない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回495）** Windows原票群1〜11とprivate manifest/receiptの受領・群別照合、各群のhash/size/取得UTC/run-cycle/execution ID/snapshot-mapping確認、CMD1020証跡、P433/P432不整合の権威根拠、P210 cutoff訂正原典、Clarify項目4の矛盾解消根拠、P391/P390・P466/HQ記載差の由来確認、独立業務原票・receipt/QA、B51通常レーン資料、商業P386とtracker証跡、既存7 jobの履歴・監査・独立照合・7日安定記録、`e4e54b5e…` SHAの出所確認、その他の引継ぎ済み権威記録が残る。
+
+## 巡回496 — 巡回495完了本文とWindows原票群の継続照合
+
+作業開始時の `git ls-remote` 実測先端 `ca7edced72da6ec97876a6f74289042c27389d27` は巡回495の報告SHAと一致し、fetch後のHEADも同一。巡回495完了本文を実読し、返却記録とWindows原票の受領状態を照合した。
+
+Windows原票群1〜11を追跡したが、新しい原票・private manifest/receipt・受領記録は確認できない。operator bundle READMEはWindows原票未着を明記し、send-set READMEは手順・空様式のみで原票11群を含まない。群1 S01 deployment manifest/実bytes、群2 `stage0_runs` 2周期、群3 System/Application events 2周期、群4 verify issues/collection JSON/event・Action、群5 queue data/traceback/source/schema、群6 receiver verifier/source/version/issuer execution log、群7 CMD1020 rev3 local original、群8 CMD2342 original/issuer hash/body bytes、群9 claim・owner records、群10 FLEET-to-job/process mapping、群11 per-file retrieval metadata/private manifest・receipt/trust anchorは、すべて `Not retrieved`。受領数は未確認で群別照合は未了。群別hash/size/取得UTC/run-cycle/execution ID/snapshot-mappingも未確認であり、未取得を推測で補っていない。
+
+CMD1020は `BLOCKED` 維持。根拠原本または適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。P433/P432不整合は未解決。P210 cutoff表不一致とClarify項目4（clarify-unknowns返却02項目4の文書矛盾）も訂正原典がなく未解決のまま保持した。P391/P390・P466/HQ記載差、独立業務原票・receipt/QA、B51通常レーン、商業P386とtracker証跡、既存7 jobの履歴・監査・独立照合・7日安定記録も、証跡未取得/照合未了として引き継ぐ。ChatGPT側定期jobの変更・新規作成・再有効化はしていない。既存未送信キューには干渉していない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回496）** Windows原票群1〜11とprivate manifest/receiptの受領・群別照合、各群のhash/size/取得UTC/run-cycle/execution ID/snapshot-mapping確認、CMD1020証跡、P433/P432不整合の権威根拠、P210 cutoff訂正原典、Clarify項目4の矛盾解消根拠、P391/P390・P466/HQ記載差の由来確認、独立業務原票・receipt/QA、B51通常レーン資料、商業P386とtracker証跡、既存7 jobの履歴・監査・独立照合・7日安定記録、`e4e54b5e…` SHAの出所確認、その他の引継ぎ済み権威記録が残る。
