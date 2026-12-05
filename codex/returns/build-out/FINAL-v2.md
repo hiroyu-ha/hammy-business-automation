@@ -6143,3 +6143,9 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 
 巡回382読了後観測：B1 `2bf846439588b33184b181c1b48a0342942751c0`、B16 `6ab00080350ebf6a1b07205b3d13cd02fe071bd8`、B51代替 `0546cbf25db2363afb5849bb3bbee4a11434513d`、商業 `5c7a5b41cdfa5a5851ec9a71e985f68a4bf092af`、CORE `5a9d7fe3a3c95f3885644f762d165cb56f7eab41`。いずれもSHAのみ、本文未読・未検証。詳細：`codex/returns/build-out.md` 巡回382。
+
+
+巡回383：巡回382報告SHA `dfe142cdcdc354fb58f86a25a942843f23be9c10` は開始時Build先端と一致。HQ P389 verification、B1 P400、B16 P400 self-audit、B51代替P445相当、商業P390、CORE P412（P411検証）の本文・Git tupleを照合。強化14非該当。P210/Clarify #4・番号差と独立証跡は未解決/未取得、CMD1020 BLOCKED、STOP/HOLD50・判定/PASS据置き。詳細：`codex/returns/build-out.md` 巡回383。
+
+
+巡回383読了後観測：B1 `26cac67b1ac0b5b5a27f97e99695e62568aeb2fa`、B16 `17b49a57787094da6f5dbe28ef05617350604aaf`、B51代替 `66586ae09bf7af427d2c29b70aafae5ba10dfdb1`、商業 `0667ffa1f26d6ad6148014be8bcfe055e7340511`、CORE `b6cf6b4bffa400a802e618ed9a802d38e910dbb8` はSHAのみ、本文未読・未検証。詳細：`codex/returns/build-out.md` 巡回383。
