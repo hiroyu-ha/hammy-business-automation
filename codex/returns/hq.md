@@ -14089,3 +14089,21 @@ Build P422本文でもP391/P390番号差、P210 cutoff表不一致、Clarify項�
 商業P412のGit参照やBuild集約への記載と、商業業務証拠の独立照合を区別する。tracker正本、custodian/ACL、assignment/claim、公式照合日の一次原票による独立照合は未確認のまま維持し、検証済みへ格上げしない。未取得情報は推測で補っていない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回430）** P391/P390を解く権威資料、商業P412の独立照合に必要なtracker正本・custodian/ACL・assignment/claim・公式照合日の一次原票、P210訂正原典、Clarify項目4の権威原文・訂正根拠・commit/private ref全件一覧を取得・確認すること。P402記載5部門返却の原典独立照合、P266/P267権威記録、部門別owner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群・CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録も未取得または未確認。
+
+## 巡回431 — 巡回430本文とBuild P423の照合
+
+### 前回完了本文・開始時先端
+
+開始時 `git ls-remote` の `codex/hq-return` は `1e5d2c75e88d147dd7c00982edba851d892f8a11` で、巡回430報告SHAと一致した。巡回430 commitのparentは `b2dc1ad3165fcac89a0d0aea89ce6ee272630dd8`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Record HQ patrol 430 verification`、path `codex/returns/hq.md`、commit時blob `7192b2951b4653ef71825dfba785d965cf616933`。本文をGitから実読し、Build P422の照合記録および未解決事項を確認した。
+
+### 構築巡回423（Build P423）のGit実体
+
+指定SHA `888087c3a6619a55eb9863517de28ab24d013955` はGit実体として取得でき、現在の `codex/build-out` 履歴上にある。parentはBuild P422 `e83801b149caf18c879a1a477e1a950bd1ec2921`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Aggregate patrol 423 lane returns`。変更pathは `acceptance/checklist-20.md`、`codex/returns/build-out.md`、`codex/returns/build-out/FINAL-v2.md`、`codex/returns/build-out/checklist-proposal.md`、`codex/returns/build-out/jobs-dossier.md`、`codex/sessions/registry.md`、`operations/stability-ledger.md`。`codex/returns/build-out.md` のcommit時blobは `613611fecdcdce5c8166e923f8c13ba9f72ca331`。Build P423本文のcutoff表・残件記載を実読し、commit・parent・変更path/blobを照合した。
+
+### 未解決・未確認事項
+
+Build P423本文でもP210 cutoff表不一致とClarify項目4の文書矛盾は未解決として保持されている。訂正原典・権威資料は今回確認できていないため、未解決のままとし、推測による補完・訂正をしない。P391/P390番号差も解消根拠を確認できず、未解決のまま保持する。
+
+商業P412の独立照合は未確認のまま扱う。Build集約上の記載をtracker正本、custodian/ACL、assignment/claim、公式照合日の一次資料による確認へ読み替えない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。未取得情報は推測で補っていない。
+
+**やりのこしたことは？（巡回431）** P391/P390を解く権威資料、商業P412の独立照合に必要なtracker正本・custodian/ACL・assignment/claim・公式照合日の一次原票、P210訂正原典、Clarify項目4の権威原文・訂正根拠・commit/private ref全件一覧を取得・確認すること。P402記載5部門返却の原典独立照合、P266/P267権威記録、部門別owner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群・CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録も未取得または未確認。
