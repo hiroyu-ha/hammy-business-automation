@@ -12943,3 +12943,15 @@ P210 cutoff表不一致とClarify項目4の文書矛盾は未解決。P386完全
 P210 cutoff表不一致とClarify項目4の文書矛盾は未解決。P386完全tuple、B51通常lane、P291 CORE収載、既存7 jobのread-only証跡、CORE item 16/19、Commercial tracker、P383〜P407後続cutoff収載も未確認。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回407）** P210訂正原典、Clarify項目4/5/6の証跡、B04/B06・item08原票とowner/custodian根拠、P214/P283/P305等訂正原典、Windows原票11群・CMD1020、P386完全tuple、B51通常lane、P291 CORE収載、既存7 job、CORE item 16/19、Commercial tracker、P383〜P407後続cutoff収載の確認が残る。
+
+## 巡回408 — 巡回407完了本文・Git照合と継続点検
+
+開始時の `git ls-remote --heads origin` で `codex/businesses-1-15-return` は `9eb6f288cbc48c08692d37f395beb40af2d22f7a`。巡回407報告SHAと一致し、fetch後HEADも一致した。巡回407 commitのparentは `378b40ef45d2081ea0bc31ff850c5cc9b78243b9`、subjectは `Record patrol 407 verification`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。`codex/returns/businesses-1-15.md` の巡回407時blobは `67696f2a92387f97e1d036e4c1820f85e4c2bc1a`。その節を実読し、巡回406の照合結果、証跡別の未取得範囲、境界条件を確認した。
+
+開始時の他レーン先端観測値：Build `c24af28e92c29bfe4e1fba0033ae268c444078da`、HQ `fd807b2773789a2e411c518cbaffe473ac15f0fc`、事業16–50 `f942293738c645718c2b4f7762d8cad205bd80b3`、事業51–100 `f8ca339058c7c55e8fcc4e66c5274d43d0be045f`、Commercial `32c1c9ad49027edea8102a4a6193f4b9d83649d0`、CORE `4161e70ad41c729ad84a8e4287b657569cfdde20`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。これらはref先端SHAの観測だけで、他レーン本文・path/blobの実読照合ではない。P408後続cutoff収載は未確認。
+
+P210 cutoff表不一致とClarify項目4の文書矛盾は未解決。P210訂正原典、Clarify項目4の訂正記録・commit/private全ref inventory、項目5の全job履歴・配信receipt・宛先側照合、項目6の全ACK・保存先ごとの検索完了記録、B04/B06の現owner・claimと注文・提供・受領・QA/受入の原票、item08 B01–B15の最新一次原典・正式locator・確認日・receipt・実名custodian、P214/P283/P305等訂正原典、Windows原票11群manifest/receipt・CMD1020根拠（`BLOCKED`維持）は未取得。保管場所・所管役割・実名owner/custodianを示す根拠資料がなく、推測で補っていない。P386完全tuple、B51通常lane、P291 CORE収載、既存7 jobのread-only証跡、CORE item 16/19、Commercial tracker、P383〜P408後続cutoff収載も未確認。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回408）** P210訂正原典、Clarify項目4/5/6、B04/B06・item08原票とowner/custodian根拠、P214/P283/P305等訂正原典、Windows原票11群・CMD1020、P386完全tuple、B51通常lane、P291 CORE収載、既存7 job、CORE item 16/19、Commercial tracker、P383〜P408後続cutoff収載の確認が残る。
