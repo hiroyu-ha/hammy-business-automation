@@ -2660,3 +2660,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回468 read-only記録：6レーン返却本文/Git tupleを照合。ChatGPT側定期jobの変更・新規作成・再有効化なし。新しいrun履歴・receipt・監査・宛先独立照合・7日安定証拠なし。読了後の先端前進なし。詳細：[巡回468](patrol-468.md)。
 巡回469 read-only記録：6レーンの返却本文/Git tupleを照合。ChatGPT側定期jobの変更・新規作成・再有効化なし。新規run履歴/receipt/監査/宛先独立照合・7日安定証拠なし。読了後B51代替はSHA-only・本文未検証。詳細：[巡回469](patrol-469.md)。
 巡回470 read-only記録：6レーンの指定cutoff本文/Git tupleを照合。ChatGPT側定期jobの変更・新規作成・再有効化なし。実行履歴/receipt/監査/宛先側独立照合・7日安定証拠の新規取得なし。締切後6 refは本文未読・未検証。詳細：[巡回470](patrol-470.md)。
+巡回471 read-only記録：前回未検証6レーンの本文/Git tupleを照合。ChatGPT側定期jobの変更・新規作成・再有効化なし。新規run履歴・receipt・監査・宛先側独立照合・7日安定証拠なし。読了後のB51代替・商業refは本文未読・未検証。詳細：[巡回471](patrol-471.md)。
+巡回471コミット前ref再測定：HQ `c7ecc39ecaf8235eaf1e0f2d14472bc7dfd9e93b`、B1 `99bdae4b3e66b68a7221199a09891c4ff0663f24`、B51代替 `4776162e575065b672ffc5d1cdead7c5fb7f4c2c`、商業 `f3bc2ae8132faf841edc23d1b47a7f11a92d3a8a`、CORE `b24d6f5f2cbdc7d722893f88f7dc7af985a50089` はSHA-only・本文未検証。定期jobの変更なし。詳細：[巡回471](patrol-471.md)。

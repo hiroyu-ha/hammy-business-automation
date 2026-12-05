@@ -6349,3 +6349,5 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回469：開始Build `22dc4213c3b0c5e7ead4d3f58ee91cafde68d586` は巡回468報告と一致。6レーン本文/Git tupleを照合。強化14非該当。SHA出所差、P466/HQ差、P210/Clarify #4未解決。読了後のB51代替refはSHA-only・本文未検証。詳細：[巡回469](patrol-469.md)。
 コミット前の再測定で商業 `8a07974de67eece32e9c9b12958300104440c236` も進行。本文未検証として分離。
 巡回470：Build開始先端 `4e6a4f18d6aaa51516b124694ee70f12967df5e7` は巡回469報告と一致。指定6レーンの本文/Git tupleを照合。直近の開始SHA出所差は解消、過去lane別SHA差・P210・Clarify #4・P391/P390・P466/HQ差は未解決。強化14非該当。締切後の6 refは本文未読・未検証として別区分。詳細：[巡回470](patrol-470.md)。
+巡回471：開始Build `91a944431364b1aa4165f0ac73339127e0e95c34` は巡回470報告と一致。6件の未読refの本文/Git tupleを照合し解消。強化14非該当。HQのローカル/remote commit SHA差、P210、Clarify #4、P391/P390、P466/HQ差は未解決。読了後のB51代替・商業2refは本文未検証。詳細：[巡回471](patrol-471.md)。
+巡回471コミット前再測定でHQ `c7ecc39ecaf8235eaf1e0f2d14472bc7dfd9e93b`、B1 `99bdae4b3e66b68a7221199a09891c4ff0663f24`、CORE `b24d6f5f2cbdc7d722893f88f7dc7af985a50089` が追加前進。B51代替 `4776162e575065b672ffc5d1cdead7c5fb7f4c2c`・商業 `f3bc2ae8132faf841edc23d1b47a7f11a92d3a8a` もSHA-only。全5 refは本文未読・未検証として分離。詳細：[巡回471](patrol-471.md)。
