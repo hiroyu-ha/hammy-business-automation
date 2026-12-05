@@ -13467,3 +13467,17 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回453）** 上記の原票・訂正原典・履歴/receipt/ACK・locator/custodian・cutoff確認は未取得または未確認。P210とClarify項目4は未解決。
+
+## 巡回454 — 巡回453照合・取得証跡の補足
+
+開始時の `git ls-remote --heads origin codex/businesses-1-15-return` は `4cf447b17e12638914bac7ffa9fc7bd0fc58fe34` で、巡回453の完了SHAと一致した。fetch後の `FETCH_HEAD` とHEADも同SHA。巡回453 commitのparentは `9cc3f337cdaa4f2a7ca208bff814957c6c897b67`、subjectは `Record patrol 453 self-check`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`、`codex/returns/businesses-1-15.md` のblobは `c201bae7f94bd60d9ac6433f85d6e868163aa107`。完了本文・parent・path/blobを照合した。
+
+公開リポジトリ内の `codex/requests/20261201-clarify-unknowns.md`（blob `a93f9e090540966bd610817ab933bd82910ee2c6`）と `operations/windows-operator-pack.md`（blob `9123175be6729ba9072c14ee97a1dd14d8a4828c`）を再確認した。前者はClarify #4/#5/#6、B04/B06、item08、Windows原票等の不足対象を列挙している。後者は必要な11群を指定しているが、これらは原票そのものではない。
+
+補足として接続済みGoogle Driveを検索・読取した。`AI事業Claude_1~15` フォルダ（ID `1eeNU2cijLwcTHSSQ8U7BF3WQjJQL3Va6`）の子一覧は取得上限100件であり、全件検索ではない。1–15向けCMD1020 ACK（`ACK_1~15_CLAUDE_CODE_CMD_20261128_1020_01_v1.md`, ID `1bcFO1ndPoukAkm1iOW7zgUVEQWM5MS5w`）およびMuse ACK（`ACK_MUSE_CLAUDE_CODE_CMD_20261128_1020_01_v1.md`, ID `1c2a8rtY_uqPS6UD6UHVnQKQX-m5zoIzO`）の本文は、いずれも `BLOCKED`、未適用、変更ファイル/queueなしを示す。Muse側にはissuer verification未完了の表示もある。よってCMD1020については、ACKの存在とBLOCKEDは具体化できたが、適用・完了の証跡ではない。後続の1021 ACKは今回の検索・一覧範囲では見つからず、存在しないとは判断しない。
+
+DriveのHQ master v42文書（ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`）では、CMD1020拒否と発行者照合・ハッシュ照合が未完了という記録を確認した。B04については私的採用候補文書（ID `1Yh87B39KAuc06d_xR5U2nXWFZn8k_LgxbEJ6TezwClw`）のメタデータを確認したが、候補文書のメタデータのみで、取引・owner・claim・受領・QA/受入の原票としては照合できていない。B06の対応する原票も取得できていない。P210 cutoff検索は今回の検索範囲で該当原典を得られず、検索範囲も限定されるため未解決のまま。
+
+今回確認したGoogle Drive上の格納場所は確認できたものに限られ、実名custodianは特定できていない。Windows原票11群、CMD1020の適用/issuer照合完了証跡、B04/B06取引原票、item08 B01–B15の一次原典・正式locator・確認日・receipt・custodian、Clarify #4の訂正commit/private ref inventory、#5の7 job全履歴、#6の全ACKと全保存先検索、P210/P283/P305訂正原典、B51通常lane、P291 CORE後着収載、後続cutoff収載、および他の未解決項目は引き続き未取得または未確認。STOP・HOLD50を維持し、対外送信・応募・投稿・納品、判定変更、PASS格上げは行っていない。
+
+**やりのこしたことは？（巡回454）** 上記の一次原票・訂正原典・全履歴/receipt/ACK・正式locator/custodian・後続cutoff収載確認は未取得または未確認。P210 cutoff表不一致とClarify項目4は未解決。
