@@ -14305,3 +14305,25 @@ P210 cutoff表不一致とClarify項目4の文書矛盾は未解決のまま扱�
 P210 cutoff表不一致とClarify項目4の文書矛盾は未解決のまま扱う。P391/P390の番号差も解消根拠を確認できず未解決。未取得は推測で補わず、判定変更・PASS格上げなし。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。
 
 **やりのこしたことは？（巡回442）** P210訂正原典、Clarify項目4の権威資料・訂正根拠、P391/P390の根拠、商業P412独立照合に必要なtracker正本・custodian・claim・公式照合日の一次資料、商業P386の検証が未完了。部門別owner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群・CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側照合・7日安定記録も未取得または未確認。
+
+## 巡回443 — 巡回442本文、Build P435、B16 P448参照の照合
+
+### 前回完了本文・開始時先端
+
+開始時 `git ls-remote` の `codex/hq-return` は `a2a4bc4dcd3f0fe6988b5756db1b7e32518c0f46` で、巡回442報告SHAと一致した。巡回442 commitのparentは `7f90e1c2916bed18c97d18fd8aa18f01e478fc98`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`、subjectは `Record HQ patrol 442 verification`、変更pathは `codex/returns/hq.md`。本文をGitから実読し、P210 cutoff表不一致とClarify項目4の文書矛盾が未解決であることを確認した。
+
+### 構築巡回435 — 指定SHAのGit実体
+
+指定Build SHA `dc106ba093633d4da4f2beee25f545d8b0dd4c90` はBuild先端履歴上にある。parentは `f383295a0867da3364ef55ea358ad54feb1dfe15`（Build P434）、subjectは `Aggregate patrol 435 lane returns`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathは `acceptance/checklist-20.md`、`codex/returns/build-out.md`、`codex/returns/build-out/FINAL-v2.md`、`codex/returns/build-out/checklist-proposal.md`、`codex/returns/build-out/jobs-dossier.md`、`codex/sessions/registry.md`、`operations/stability-ledger.md`。`codex/returns/build-out.md` のcommit時blobは `f3f662719e34fe587912014c9fcc63318c9c8eb1` で、commitから取り出してhashしたblobと一致した。commit本文、parent、path、blobを照合した。
+
+### 事業16–50巡回448 — Build P431/P434のtuple収載
+
+事業16–50の巡回448 commit `8f90a8bdc61a8ba9458608d03a6649e3001e451a`、parent `c32722eb163b088938bccee97beba57358c8101c`、path `codex/returns/businesses-16-50.md`、blob `bba0d9abbf4bb5c257383c50ff1db654ebcde251` のtupleをBuild P431 `7a8b960f3261de8efbd38bc021a4a5c870abac9e` とBuild P434 `f383295a0867da3364ef55ea358ad54feb1dfe15` の文書で確認し、B16 commit実体のparent/path/blobとも一致した。Build P430 `0f9ad3db42b774f3a8d36a2db7dce8addc8b4d42` にはこのP448 SHAの記載がなく、P431/P434での後着収載として区別する。
+
+この確認が裏付けるのはB16 commitのGit tupleとBuild文書への収載までである。業務原票、owner/claim、receipt/QAやHQ側の独立検証を確認したことにはならず、それらは未確認のまま維持する。
+
+### 未解決・未確認事項
+
+P210 cutoff表不一致、Clarify項目4の文書矛盾、P391/P390番号差は未解決のまま。商業P412の独立照合も未確認。一次資料がない事項を推測で補わず、判定変更・PASS格上げなし。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。
+
+**やりのこしたことは？（巡回443）** P210訂正原典、Clarify項目4の権威資料・訂正根拠、P391/P390番号差の権威根拠、商業P412独立照合に必要なtracker正本・custodian・claim・公式照合日の一次資料が未取得。各部門のowner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群・CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側照合・7日安定記録も未取得または未確認。
