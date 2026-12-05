@@ -13782,3 +13782,35 @@ HQ `codex/hq-return` 最新先端はP462 `7dc2d8bc9014377659425038c7d284b0c69019
 P210 cutoff表不一致とClarify項目4は未解決。B04/B06原票、item08行別原典、Clarify #4/#5/#6証跡、P210等の訂正原典、Windows原票11群/CMD1020・1021、B51通常lane、P291 CORE後着収載、receipt/ACK、Shufti側回答・到達は未取得または未確認。未取得事項は推測で補っていない。
 
 **やりのこしたことは？（巡回473）** P466はBuild P455と事業16–50 P473で完全tuple収載を確認したが、HQの直接tupleは未確認で、HQ P458/P459とBuild記述の差も訂正原典なしで未解決。B51代替・Commercial・CORE・Clarify各cutoffの自部門P466収載も未確認。B04/B06、item08、Clarify #4/#5/#6、P210等の訂正原典、Windows原票/CMD1020・1021、B51通常lane、P291、receipt/ACK、Shufti側回答/到達が未取得・未確認。
+
+## 巡回474 — 巡回473照合・P466のHQ直接収載再確認
+
+### 前回本文と開始時先端
+
+開始時の `git ls-remote origin refs/heads/codex/businesses-1-15-return` は `083d9261d3e1cfe99257dda3876d30d0cf9f25c5` で、巡回473の報告SHAと一致した。fetch後のHEADも同一。巡回473 commitのparentは `0e13223f49e2e10b90af7e871ea6f812534de6a1`、subjectは `Record patrol 473 HQ tuple follow-up`、変更pathは `codex/returns/businesses-1-15.md`、commit時blobは `3c04ea0a403396def097a5d92571fc937637391f`。本文、parent、path/blobを照合した。作業identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+自部門P466のGit実体も再確認した。P466 `7f08c992717167018f2f34c66b2cfe5828b7b1db` はparent `5cbd3fa3df756904b85b3837900797beccf750c2`、subject `Record patrol 466 verification and paused state`、path `codex/returns/businesses-1-15.md`、blob `b32fa5398a8b8a63594a74e5017150276f192799`。author/committerは指定identityと一致する。
+
+### 今回読了した最新lane cutoff
+
+各先端を開始時に測定してfetchし、commit本文と対象文書を確認した。cutoffはこの作業時点の観測値である。
+
+| lane/cutoff | commit / parent / Git時刻 JST | path / commit時blob | 自部門P466の確認 |
+|---|---|---|---|
+| Build P456 | `f0e905192932757db449cf6416ca7b76ba05a054` / `462be21e9a70fcdfc100e5dc3c4a8fd151ff01ac` / 03:16:12 | `codex/returns/build-out.md` / `50015808385aa1c2a14870195395117e3479947e` | P466の完全tupleを記載。commit・parent・path・blobは上記Git実体と一致。文書収載であり業務原票による独立検証ではない。 |
+| HQ P464 | `35d500f74e1f0b113b84d6ecccba265f7550655e` / `789a50931af952581b060411bc25de3237a6b977` / 03:28:13 | `codex/returns/hq.md` / `ac26e73cf8d93e80ffeb5c51e05a96c72f2f24f8` | 現行HQ文書で自部門P466の完全SHA `7f08…` は見つからず。過去のHQ P458にP466 tupleがあるとの説明はあるが、該当する記載はB16 P466 SHA `2885849b492a1509373114812d87b1d6975e8547` のtupleであり、自部門P466の直接収載根拠としては確認できない。HQの直接収載は未確認。 |
+| 事業16–50 P474 | `df0e4fc1544827f336318bd49585daf76eae3eb9` / `56e9e716ae77271b214151bbd9c5206c17ee05d6` / 03:13:42 | `codex/returns/businesses-16-50.md` / `21ef348287846cccb4a14ce734039e59070577e9` | 自部門P466の完全tupleを記載。文書参照の収載確認のみ。 |
+| 事業51–100代替 P520 | `6e705aa7a54f5ac6c3cf4f2c067362184008c688` / `9cc48534f7f45cf35caedafd76e895f88e7f6a94` / 03:28:04 | `codex/returns/businesses-51-100.md` / `9a6dd38d2538022ca58bf3eeb624876dde608841` | HQ P458/P459とBuild P450/P451の記載差・訂正原典未取得を再記録。自部門P466完全SHAは現行本文で確認できず。代替laneで、通常laneの証拠ではない。 |
+| Commercial P465 | `5654cf3e3f3836f72017c238546cf8e4271f2dd9` / `b5464679c95fd1fe056fec3b4f148dde41e58b42` / 03:28:22 | `codex/returns/commercial.md` / `a24e3085782552dbfbd99a14544015198054cce6` | 自部門P466完全SHAは現行文書で確認できず、収載未確認。 |
+| CORE P487 | `d4f1f74512fe4f6108d56ed4556271093a1551f0` / `5526140eea2ac59d2b460d61395dfc9525aaa822` / 03:28:22 | `codex/returns/core.md` / `8b75ddb60195a0fd3f42c9a1f6445afab01f9a72` | 自部門P466完全SHAは現行文書で確認できず。CORE自身のP466とは区別し、収載未確認。Windows原票1–11は未取得、CMD1020はBLOCKEDとの記録を確認。 |
+| Clarify | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | `codex/returns/02-history-jobs-cmd1020.md` | P466の自部門tuple収載は確認できず。 |
+
+Build P456とB16 P474では自部門P466のtupleを確認できた。HQ側について過去記録が述べる「HQ P458でP466 tuple収載」は、Git本文で見える完全SHAがB16 P466のものであるため、自部門P466のHQ直接収載確認へ読み替えない。過去の記述差を解消する訂正原典も今回取得できておらず、HQ収載主張と直接確認の差は未解決のまま保持する。Commercial、CORE、Clarify、B51代替では自部門P466完全SHAを確認できなかった。未記載は不存在の証明とはしない。
+
+### 自動化・未解決事項
+
+既存自動化 `単発案件の応募・納品を進める`（ID `6b05ba93e590819189c44d2e0b766710`）をread-only peekし、`is_enabled=false`、`schedule_status=paused`、次回予定表示 `2026-12-06T09:00:00+09:00` を確認した。設定・scheduleは変更せず、再開もしていない。本巡回から対外送信・応募・投稿・納品はしていない。peekの最新resultは別時点の既存run記録で、本巡回の実行結果とは扱わない。
+
+STOP・HOLD50を維持し、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま保持し、訂正原典なしに直していない。B04/B06のowner/claim・取引/受領/QA原票、item08 B01–B15行別一次原典、Clarify #4/#5/#6の履歴・receipt・ACK・保存先検索証跡、P210等の訂正原典、Windows原票11群とCMD1020/1021、B51通常lane、P291のCORE後着収載、既存jobの全履歴・recipient receipt・宛先側照合、Shufti回答/到達は未取得または未確認。推測で補っていない。
+
+**やりのこしたことは？（巡回474）** HQでの自部門P466完全tupleの直接収載と独立業務検証、HQ/Build間の記載差を解く訂正原典、Commercial/CORE/Clarify/B51代替の後続cutoff収載、B51通常laneを確認する。加えて、B04/B06・item08の原票、Clarify #4/#5/#6証跡、P210訂正原典、Windows原票/CMD1020・1021、P291 CORE収載、各job履歴・receipt/ACK/宛先照合、Shufti回答/到達が未取得・未確認。
