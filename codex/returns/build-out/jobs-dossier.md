@@ -2405,3 +2405,11 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 
 巡回378後着補記2：HQ・商業・COREの後着本文にも7 jobの新規独立receipt・監査・宛先側証跡なし。設定変更・安定日数加算なし。CMD1020 BLOCKED。
+
+
+### 巡回379 read-only確認
+
+6部門の最新返却本文に既存7 jobの全履歴・配信receipt・設定監査・宛先側独立重複照合を裏付ける新規独立証跡なし。job/queue/runner/設定変更なし、7日安定記録への加算なし。Windows原票11群未確認、CMD1020 BLOCKED。詳細：`codex/returns/build-out.md` 巡回379。
+
+
+巡回379 HQ後着補記：HQ追加本文にも7 jobの独立receipt・監査・宛先証跡なし。設定変更・安定日数加算なし。

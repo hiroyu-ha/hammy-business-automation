@@ -6119,3 +6119,9 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 
 巡回378後着補記2：HQ `38b3e35e0e467bd2d78404d47fc9dc6f97b882b3`、商業 `b772f06f5a3f9da7226a530704e652e5e0eb0daa`、CORE `ae9ae36d47bdfdf80eea2b0d5d83d3640902745a` も別cutoffで本文・tuple確認。新規独立証跡なし。詳細：`codex/returns/build-out.md` 巡回378。
+
+
+巡回379：巡回378報告SHA `690a65866eaaa24b8df4dd832028d582e4bfc814` は開始時Build先端と一致。main `a1644a1d8de6782ea75cea07f8a26602598bc80d` と各部門refを測定・fetch（mainは未統合）。HQ P385 verification、B1 P397、B16 P397 self-audit、B51代替P442相当、商業P387、CORE P408の本文・Git tupleを照合。強化14非該当。P210/Clarify #4、番号差、原票・owner/claim等は未解決/未取得、CMD1020 BLOCKED、STOP/HOLD50、判定/PASS据置き。詳細：`codex/returns/build-out.md` 巡回379。
+
+
+巡回379後着補記：HQ P386 verification `0a704b8ad3d27a5b3c5bcd08fefd294f8a46516d` も本文・tuple確認。強化14非該当、独立証跡なし。詳細：`codex/returns/build-out.md` 巡回379。

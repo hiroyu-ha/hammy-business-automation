@@ -4076,3 +4076,11 @@ commit前再測定で事業1–15が `924e49345ab4a7d95029d704492bbf8273b4c8ab` 
 
 
 巡回378後着補記2：HQ・商業・COREの後続ref各1件も別cutoffで実読・Git tuple照合。強化14非該当、証跡未取得と未解決事項を維持。詳細：`codex/returns/build-out.md` 巡回378。
+
+
+### 巡回379 集約記録（2026-12-05）
+
+巡回378報告SHA `690a65866eaaa24b8df4dd832028d582e4bfc814` は開始時Build先端と一致。main SHAを実測・fetchしたが統合はしていない。6部門の最新返却本文・parent/path/blobを照合。強化14非該当。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。詳細：`codex/returns/build-out.md` 巡回379。
+
+
+巡回379後着補記：HQの追加ref `0a704b8ad3d27a5b3c5bcd08fefd294f8a46516d` を別cutoffで実読・tuple確認。未解決事項を維持。詳細：`codex/returns/build-out.md` 巡回379。

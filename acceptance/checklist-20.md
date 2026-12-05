@@ -453,3 +453,9 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 
 巡回378後着補記2：HQ・商業・COREの追加返却本文・tupleも照合。独立業務証跡なし、判定/PASS変更なし。詳細：`codex/returns/build-out.md` 巡回378。
+
+
+巡回379：6部門返却の本文とGit tupleを確認。返却参照は独立業務原票・owner/claim・receipt/QAを証明せず、それらは未取得/未確認。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持、判定/PASS変更なし。詳細：`codex/returns/build-out.md` 巡回379。
+
+
+巡回379 HQ後着補記：HQ追加返却も本文・Git tuple照合。独立証跡なし、判定/PASS変更なし。

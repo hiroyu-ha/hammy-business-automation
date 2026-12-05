@@ -1849,3 +1849,9 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 
 巡回378後着補記2：HQ・商業・COREの進行refも本文・tuple照合。新たな原典・独立根拠なし。未解決事項を維持。詳細：`codex/returns/build-out.md` 巡回378。
+
+
+巡回379照合：HQ、B1、B16、B51代替、商業、COREの最新返却を本文・Git tuple照合。独立業務原票・owner/claim・receipt/QA、P210/Clarify #4の訂正根拠、B51通常lane、Windows/CMD1020、7 job証跡、tracker正本は未取得/未確認。CMD1020 BLOCKED、判定/PASS変更なし、STOP/HOLD50維持。詳細：`codex/returns/build-out.md` 巡回379。
+
+
+巡回379 HQ後着補記：HQ追加refの本文・tupleを確認。新たな原典・独立根拠なし。未解決事項を維持。
