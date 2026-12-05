@@ -12858,3 +12858,26 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回428相当）** P374/P373・P385/P386の訂正原典と完全tuple、P210 cutoff表の権威訂正原典、Clarify #4の訂正commit/private ref全件inventory、P381独立HQ検証、35事業の現行原票・owner/claim・receipt/QA、job履歴・監査・receipt・宛先照合・7日安定記録、Windows原票11群とCMD1020証跡、Commercial tracker正本情報、B51通常laneの独立証跡の取得・照合が残る。
+
+## 巡回429相当 — 巡回428相当完了本文・後着cutoffの照合
+
+開始時の `git ls-remote` による `refs/heads/codex/businesses-16-50-return` は `4e7b12ff91797855548be627d0bd17cc93ae92a0` で、依頼に示された巡回428相当報告SHAと一致した。fetch後の作業先端も同じ。巡回428相当の完了節を実読し、Git実体でcommit `4e7b12ff91797855548be627d0bd17cc93ae92a0` のparent `c17ccc1bc93a710bac43bb01d6060fadd618ed85`、subject `Record patrol 428 completion verification`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、path `codex/returns/businesses-16-50.md`、blob `70b2f9abbe372f389d2acb01e6974732a5d79337` を確認した。報告SHA、本文、親、path/blob、署名は一致した。
+
+開始時に観測した他レーンcutoffと、作業中に改めてfetchして確認した後着cutoffを区別して記録する。開始時の先端はBuild P410 `86e8d7e0d4e4a479575ce3b6e44ce05d2e7f1262`、事業1–15 P428 `a472de144a0ea383593091b41ce037953880ea15`、B51代替P473 `6dab6c860035675827eaf9846bdf0943e11cd444`、Commercial P418 `75263de1d1e7eda70aee3bcdbb09abce224640d2`、CORE P440 `3b37b13b7de1f0a7b20aefa732880a70e2413388`、HQ P417 `90318df48ae39b2dde8f021963dd66c12a0b74d2`。各文書のGit実体は次のとおり。
+
+| cutoff | commit / parent | path / commit上blob | 巡回428相当の確認 |
+|---|---|---|---|
+| Build P410 | `86e8d7e0d4e4a479575ce3b6e44ce05d2e7f1262` / `235687bb98744686c3be4936053896ce1ca6b95a` | `codex/returns/build-out.md` / `033933fbb6c9c87a40c0c6605502155e3cda7814` | Build P410のcutoff表にB16巡回428相当の完全SHA・parent・path・blobが記載されている。これは集約文書上の収載確認であり、独立HQ検証・業務原票の確認とは区別する。 |
+| 事業1–15 P428 | `a472de144a0ea383593091b41ce037953880ea15` / `6752681b59993a178603f7d7c91db0149f1399b1` | `codex/returns/businesses-1-15.md` / `4c14a6902f1618549048ecd35e3d1d15d20c0799` | B16巡回428相当の完全SHA参照なし。 |
+| B51代替P473（開始時） | `6dab6c860035675827eaf9846bdf0943e11cd444` / `034a29ff1e25c3cc89bf962fb0bd4c2ca371c597` | `codex/returns/businesses-51-100.md` / `a260419f105ff2f5dc7d4e3df45c3467b9517d35` | B16巡回428相当の完全SHA参照なし。代替レーンの観測であり、通常レーンの証跡を示さない。 |
+| Commercial P418（開始時） | `75263de1d1e7eda70aee3bcdbb09abce224640d2` / `aba63db1c0d6457df598a7677a65b63c0e2871b3` | `codex/returns/commercial.md` / `41d03dd3a56b367106be55d8dc0b8b82df4f820b` | B16巡回428相当の完全SHA参照なし。 |
+| CORE P440（開始時） | `3b37b13b7de1f0a7b20aefa732880a70e2413388` / `cc6cd1ba83d695affada3bb66c86afd3583261b9` | `codex/returns/core.md` / `dc143516e963eefbd13b4fc24f325a5166fd1093` | B16巡回428相当の完全SHA参照なし。Windows原票は未取得、CMD1020はBLOCKEDとの状態記載を確認。 |
+| HQ P417（開始時） | `90318df48ae39b2dde8f021963dd66c12a0b74d2` / `8949bf99c3ba0d816a3c7a4623de241eec5c7511` | `codex/returns/hq.md` / `b12e5e139c4bab5d24795054c1ec89b7a4524911` | B16巡回428相当の完全SHA・独立検証本文は確認できず。 |
+
+作業中に後着を再実測・fetchしたところ、B51代替はP474相当 `bac4ee28cfca404ea0b75ae70b5ddd762cd486f7`（parent `6dab6c860035675827eaf9846bdf0943e11cd444`、path `codex/returns/businesses-51-100.md`、blob `e3b5b10b3e0de78fd1630e2d83de1855b8d6b6d5`）、CommercialはP419 `6a5228a5fe74e489e0ec77ab455036ff5bb8a09c`（parent `75263de1d1e7eda70aee3bcdbb09abce224640d2`、path `codex/returns/commercial.md`、blob `2632aa083771ab0af60a2c94a15756e766f257d6`）、COREはP441 `d3f8fc848bff08b640c4bb0989391c41faad27d4`（parent `3b37b13b7de1f0a7b20aefa732880a70e2413388`、path `codex/returns/core.md`、blob `ad744e3876e4546739aadc3a76f4741cd2d33d7a`）、HQはP418 `762df1329a69904d74bfc0c834bb5c8d61ce4ce7`（parent `90318df48ae39b2dde8f021963dd66c12a0b74d2`、path `codex/returns/hq.md`、blob `15db62506aeed66a6175c706c123a6f010a02209`）へそれぞれ前進していた。これら後着文書にもB16巡回428相当の完全SHA参照は確認できなかった。開始cutoffと混ぜず、後着cutoffとして記録する。事業1–15のP428はB16巡回428相当への独立参照なしのまま。Build P410の集約記載のみをもってHQ検証済み、または取引・受領・QA済みとはしない。
+
+自己点検で新たな業務原票・訂正原典・独立受領/QA証跡の取得は確認できなかった。番号差P374相当／P373相当およびP385相当／P386の作成元訂正記録・完全tupleは未確認で未解決のまま。P210 cutoff表不一致とClarify #4の文書矛盾も未解決で、訂正していない。35事業の現行原票・owner/claim・receipt/QA、P381独立HQ検証、既存7 jobの全履歴・監査・宛先照合・7日安定、Windows原票11群・CMD1020、Commercial tracker正本・custodian・公式照合日、B51通常レーン証跡は未取得または未確認であり、推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回429相当）** P374/P373・P385/P386の訂正原典と完全tuple、P210 cutoff表とClarify #4の権威訂正原典/private ref全件inventory、P381の独立HQ検証、35事業の現行原票・owner/claim・receipt/QA、既存7 jobの履歴・監査・receipt・宛先照合・7日安定記録、Windows原票11群・CMD1020証跡、Commercial trackerの正本・custodian・公式照合日、B51通常レーンの独立証跡の取得・照合が残る。
