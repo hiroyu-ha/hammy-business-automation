@@ -12356,3 +12356,15 @@ Windows原票は群1〜11すべて `Not retrieved`。P434の群別表と送付�
 CMD1020は `BLOCKED` 維持。根拠原本/適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。既存未送信キューには干渉していない。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。P210 cutoff表不一致およびClarify項目4（clarify-unknowns返却02項目4の文書矛盾）は未解決のまま保持し、訂正原典なしに変更していない。
 
 **やりのこしたことは？（巡回435）** P433独立完了本文の所在/番号差、Windows原票11群・private manifest/receiptの受領と群別照合、各群のowner/権威source locatorとhash/size/取得UTC/run-cycle/execution ID等の確認、「B3/B4のみ該当」の権威根拠、CMD1020証跡取得（BLOCKED維持）、P210 cutoff訂正原典、Clarify項目4の矛盾解消根拠・訂正commit/private refs、P214/P283等の訂正根拠、owner/claim権威記録、既存7 jobのread-only証跡と7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383後着HQ/B51本文の取得・照合が残る。
+
+## 巡回436 — 巡回435完了本文と原票11群の追跡
+
+作業開始時の `git ls-remote` による `codex/core-return` 先端 `115213db552d8c641dd483fc85e67ebf18feb3a9` は巡回435の報告SHAと一致し、fetch後のHEADも同一。P435はP434 `3c0f2aa4ddd66426f8e9e3cb3645421b27661739` の子で、変更pathは `codex/returns/core.md`、P435 tree上のblobは `b7e011943399f7df76671856bd2851a67496f889`。P435完了本文を実読し、先端・親・path/blobおよび前回の番号/本文差の扱いを照合した。指定identityおよびP435 author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+巡回433のSHAに対応するcommit subjectは433を示すが、返却ファイルには独立した巡回433見出し・本文がなく、P432見出し内に群別表がある。P435でもこの不整合は未解決として維持されており、巡回433本文が確認できたとは扱わず、番号の訂正・推定をしていない。
+
+Windows原票は群1〜11すべて `Not retrieved`、受領原票なし、群別照合未了。P435および送付セットの群別対象表に基づく状態：1 S01 version/claim・manifest・配備bytes — Not retrieved；2 自然2周期 `stage0_runs.jsonl` — Not retrieved；3 System/Application `.evtx` — Not retrieved；4 verify issues・collection JSON・event/Action原票 — Not retrieved；5 queue failure `t` 同一runのdata/traceback/source/schema — Not retrieved；6 receiver verifier/version・issuer refusal execution — Not retrieved；7 CMD1020 rev3 hash record（条件付き原本/attestationを含む）— Not retrieved；8 CMD2342原本・issuer hash/body・byte-boundary根拠 — Not retrieved；9 S01/queue/receiver current claim・owner記録 — Not retrieved；10 FLEET snapshot・job/process mapping・supporting source — Not retrieved；11 operator per-file manifest・独立trust anchor — Not retrieved。private manifest/receipt、受領数・内訳の独立記録は未確認。各群のhash/size/取得UTC/run-cycle/execution ID/snapshot/mappingも未照合。「B3/B4のみ該当」の権威根拠は未取得。空様式・手順書を受領物とは扱わず、推測補完していない。
+
+CMD1020は `BLOCKED` 維持。根拠原本/適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。既存未送信キューには干渉していない。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4（clarify-unknowns返却02項目4の文書矛盾）は未解決のまま保持し、訂正していない。
+
+**やりのこしたことは？（巡回436）** 巡回433独立本文の所在/見出し不整合、Windows原票11群とprivate manifest/receiptの受領・群別照合、各群のowner/権威source locator・hash/size/取得UTC/run-cycle/execution ID等の確認、「B3/B4のみ該当」の権威根拠、CMD1020証跡（BLOCKED維持）、P210 cutoff訂正原典、Clarify項目4の矛盾解消根拠・訂正commit/private refs、P214/P283等の訂正根拠、owner/claim権威記録、既存7 jobのread-only証跡・7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383後着HQ/B51本文の取得・照合が残る。
