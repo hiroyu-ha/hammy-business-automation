@@ -13251,3 +13251,15 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得は未取得として記録。
 
 **やりのこしたことは？（巡回435）** 指示見出し「466」と本文指定「435」の番号対応確認、P208/P209/P210/P212の根拠資料と訂正原典・cutoff不一致の解消、Clarify #4文書矛盾の訂正原典とprivate ref全件inventory、#5/#6証跡、B04/B06のowner/claim・注文から受領・QAまでの原票、item08 B01–B15原典/locator/確認日/receipt/custodian、Windows原票11群/CMD1020、P214/P283/P305訂正原典、P386完全tuple、B51通常lane、P291 CORE収載、後続cutoffでの収載確認、既存7 job、CORE 16/19、Commercial trackerの確認が残る。
+
+## 巡回436 — 巡回435完了本文・Git実体照合
+
+開始時 `git ls-remote --heads origin` の `codex/businesses-1-15-return` は `fb87b0f7a48a698526e73be9141488e1a926910e` で、巡回435の提示SHAと一致した。fetch後HEADも同じSHA。実体のcommit parentは `ff72a1866893a19053b6c74e056bdecd755f8bcd`、subjectは `Record patrol 435 verification`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`、返却ファイル `codex/returns/businesses-1-15.md` のblobは `62de8c5bb02a052599cdb4082558fad0c91c1e5b`。完了本文を実読し、指定SHA、parent、path/blobを照合した。
+
+今回、新しい原票、他レーンの完了本文、または後続cutoff資料を取得していない。P210 cutoff表不一致とClarify項目4の文書矛盾は未解決のまま保持する。未取得・未確認項目を推測で補完していない。巡回番号の見出しと本文の対応関係も根拠資料がなく未確定のまま。
+
+引継ぎ対象：P208/P209/P210/P212の根拠資料・訂正原典とcutoff不一致の解消、Clarify項目4の訂正原典/private ref全件inventoryおよび項目5/6の証跡、B04/B06の現owner・claimと注文から受領・QA/受入までの原票、item08 B01–B15の行別一次原典/locator/確認日/receipt/custodian、Windows原票11群・CMD1020、P214/P283/P305等の訂正原典、P386完全tuple、B51通常lane、P291のCORE収載、後続cutoffでの収載確認、既存7 job、CORE item 16/19、Commercial tracker。各項目は取得・確認できるまで未取得または未確認として扱う。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回436）** 上記の原票・訂正原典・履歴/receipt/ACK・locator/custodian・cutoff確認は未取得または未確認。P210とClarify項目4は未解決。巡回番号の対応関係も未確定。
