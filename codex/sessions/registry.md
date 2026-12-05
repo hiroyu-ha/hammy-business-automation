@@ -4348,3 +4348,4 @@ Build前回SHAと開始時先端は一致。6レーン最新本文・parent/path
 巡回478コミット直前ref追記：B1 `2faff76f93fca41f931ac9eab69ba75326786eaf`、B16 `af08e2a1e7ad67c02fd01a479fe0ddabce273d5f` は読了後に前進したrefとしてSHAのみ記録、本文未読・未検証。HQ `2425215e089ba729239346cd5d789f58bc16e844` と読了後のB51代替・商業・CORE refの扱いは巡回478本文参照。
 巡回479：開始Build `521b52d84886c8354484986761854dcf4c620f9d` は巡回478報告と一致。6部門の前回未検証refを本文・parent・path/blob照合。強化14非該当。未解決事項は維持。詳細：[巡回479](../returns/build-out/patrol-479.md)。
 巡回479コミット準備時後着ref：HQ `2ae5a7e2b5116f8d47c53e139d84016b702b4f62`、B51代替 `85f5c9abceb2ec3b260bc029227903655d24f490`、商業 `38f3f1c3f2f67349cf58f88895a82445194239d9` をSHAのみ・本文未読・未検証として分離。詳細：[巡回479](../returns/build-out/patrol-479.md)。
+巡回479最終測定時にCORE `564acb9c919888764ef535daf841669ed5064bab` へ前進を観測。SHAのみ・本文未読・未検証として分離。
