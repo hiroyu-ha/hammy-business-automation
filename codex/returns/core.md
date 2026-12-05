@@ -12751,3 +12751,13 @@ Windows原票群1〜11を追跡したが、新しい原票・private manifest/re
 CMD1020は `BLOCKED` 維持。根拠原本/適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。P433 commit subjectとP432記録内の群別表/独立P433本文欠落の不整合は未解決。P210 cutoff表不一致とClarify項目4（clarify-unknowns返却02項目4の文書矛盾）も未解決のまま維持し、訂正原典なしに変更していない。既存未送信キューには干渉していない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回472）** Windows原票群1〜11とprivate manifest/receiptの受領・群別照合、各群のhash/size/取得UTC/run-cycle/execution ID/snapshot-mapping確認、CMD1020証跡、P433/P432不整合の権威根拠、P210 cutoff訂正原典、Clarify項目4の矛盾解消根拠・訂正commit/private refs、P214/P283等の訂正根拠、owner/claim権威記録、既存7 jobのread-only履歴/receipt/監査/宛先照合・7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383後着HQ/B51本文の取得・照合が残る。
+
+## 巡回473 — 巡回472完了本文と原票群の継続照合
+
+作業開始時の `git ls-remote` による `codex/core-return` 先端 `db7d972abbfdef07af7774a2423fecc4d5a1862f` は巡回472の報告SHAと一致し、fetch後のHEADも同一。巡回472（P472）はP471 `792cb7e6c11bf6dafa0188ec39735fd8c4988cb1` の子で、変更pathは `codex/returns/core.md`、P472 tree上のblobは `aea96d332355e930cbf8a8bc94449f8fb9e36b2e`。P472完了本文を実読し、親・path/blob、原票群の状態、CMD1020および未解決事項を照合した。P472 author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+Windows原票群1〜11の追跡では、新しい原票・private manifest/receipt・受領記録を確認できなかった。operator bundle READMEはworkspace内への原票未着を明記し、send-set READMEは手順・空様式のみで原票11群は未到着としている。各群の状態はすべて `Not retrieved`：1 S01 deployment manifest/実bytes、2 `stage0_runs` 2周期、3 System/Application events 2周期、4 verify issues/collection JSON/event・Action、5 queue data/traceback/source/schema、6 receiver verifier/source/version/issuer execution log、7 CMD1020 rev3 local original、8 CMD2342 original/issuer hash/body bytes、9 claim・owner records、10 FLEET-to-job/process mapping、11 per-file retrieval metadata/private manifest・receipt/trust anchor。受領数は未確認で群別照合は未了。群別hash/size/取得UTC/run-cycle/execution ID/snapshot-mappingも未取得であり、推測で補っていない。
+
+CMD1020は `BLOCKED` 維持。根拠原本または適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。P433 commit subjectとP432記録内の群別表/独立P433本文欠落の不整合は未解決。P210 cutoff表不一致およびClarify項目4（clarify-unknowns返却02項目4の文書矛盾）も未解決のまま維持し、訂正原典なしに変更していない。既存未送信キューには干渉していない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回473）** Windows原票群1〜11とprivate manifest/receiptの受領・群別照合、各群のhash/size/取得UTC/run-cycle/execution ID/snapshot-mapping確認、CMD1020証跡、P433/P432不整合の権威根拠、P210 cutoff訂正原典、Clarify項目4の矛盾解消根拠・訂正commit/private refs、P214/P283等の訂正根拠、owner/claim権威記録、既存7 jobのread-only履歴/receipt/監査/宛先照合・7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383後着HQ/B51本文の取得・照合が残る。
