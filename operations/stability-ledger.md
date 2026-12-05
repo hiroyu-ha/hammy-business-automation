@@ -2504,3 +2504,9 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 6レーン本文/Git tupleを照合。7日連続安定を裏付ける独立run/receipt/audit/宛先側照合の新規証跡なし。安定日数加算・job/設定変更なし。STOP/HOLD50維持。詳細：`codex/returns/build-out.md` 巡回385。
 
 巡回385 push後に観測した5部門先端（B1 `e7f1475f9a7b4030ff5b6b99aff0e2712237bd1d`、B16 `825917e7a4f31a819a903c3b36ea06281e9989b2`、B51代替 `de029d05b7a353928dec5307b19d59ecc1215b45`、商業 `72655bf9d1bd31ab2f3a7d3fd31f72b7191fa176`、CORE `c13c6168eb5526a994c1d4981152c73a2fc2d577`）はSHAのみ・本文未読未検証として別cutoffに記録。詳細：`codex/returns/build-out.md` 巡回385。
+
+### 巡回386
+
+6レーンの本文・Git tupleを確認。7日安定を裏付ける新規独立run/receipt/audit/宛先照合証跡は確認できず、日数加算なし。HQ P392のP386記載は未検証。job/設定変更なし。STOP/HOLD50維持。
+
+巡回386読了後に観測した5部門先端（B1 `d64583359e0bfabf88d18e4ec81f4947cab05b3d`、B16 `2c97589b5ad7c9e373761250819de19fe508bca6`、B51代替 `a756ad3d2cc60fd5ac0eb4b716b575329863ac80`、商業 `f0bd38b11b454746e8d7677d9ed6239625994820`、CORE `273027bb00d28364b4d653679900b1e0b2565f39`）はSHAのみ・本文未読未検証として分離記録。詳細：`codex/returns/build-out.md` 巡回386。
