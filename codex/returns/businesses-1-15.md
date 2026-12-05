@@ -13720,3 +13720,17 @@ STOP・HOLD50維持、判定変更・PASS格上げなし。P210 cutoff表不一�
 P210 cutoff表不一致とClarify項目4は未解決。B04/B06のowner/claim・取引原票、item08 B01–B15の行別原典、Clarify #4/#5/#6の証跡、P210等の訂正原典、Windows原票11群/CMD1020・1021、B51通常lane、P291 CORE後着収載、receipt/ACK、Shufti側回答・到達は未取得または未確認。推測で補っていない。
 
 **やりのこしたことは？（巡回469）** P466はBuild P451と事業16–50 P469で完全tuple収載を確認したが、HQ・B51・Commercial・CORE・Clarifyの各cutoff収載は未確認。業務原票、B04/B06、item08、Clarify #4/#5/#6、P210訂正原典、Windows原票/CMD1020・1021、B51通常lane、P291、各receipt/ACK、Shufti側回答/到達は未取得・未確認。
+
+## 巡回470 — 巡回469照合・P466後続cutoffの継続追跡
+
+開始時の `git ls-remote origin refs/heads/codex/businesses-1-15-return` は `7e125ff72cee99c94e55c617c3fdfcbd606fc080`。巡回469完了本文のSHAと一致し、fetch後HEADも同一だった。巡回469 commitのparentは `8bdb68ac40551f4390fec0bac13373721d0666f0`、`codex/returns/businesses-1-15.md` のblobは `c505fbf713cdf5830a2c9f53e56851f3897957f1`。完了本文、親、path/blobを照合した。Git identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+後着lane先端を再測定してfetchし、P466 SHA `7f08c992717167018f2f34c66b2cfe5828b7b1db` の記載を確認した。Build `codex/build-out` 先端 `7014d6fd465ccdfb6164f20158483a5da57e22b0`（patrol 452 aggregate）および事業16–50 `codex/businesses-16-50-return` 先端 `0672ad15814ca1faf0174e74a1bb7b02fc84b6f0`（patrol 470 cutoff verification）には、自部門P466の完全tuple（SHA `7f08c992717167018f2f34c66b2cfe5828b7b1db`、parent `5cbd3fa3df756904b85b3837900797beccf750c2`、path `codex/returns/businesses-1-15.md`、blob `b32fa5398a8b8a63594a74e5017150276f192799`）が記録され、Git objectと一致する。これはP466の文書tuple収載確認であり、取引原票や独立業務検証の証拠ではない。
+
+同cutoffで確認した他laneの先端：HQ `29ce5b2ba8d72bd2f8cff5b4e68391d422cc77fe`（patrol 460）、事業51–100 `1ec657b0f5b270ff95da8ca1829167e23650de7b`（patrol 516）、Commercial `782e8ab457029c34e4930a9b078cf053d67410fc`（patrol 461）、CORE `44fcd2592663ea3ec461ab805754cc2f52c90cfa`（patrol 483）、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。取得済みの返却文書では自部門P466完全SHAを確認できず、これらは収載未確認。B51のcommit subjectがBuild/B16 cutoffsを指すことや、別lane自身のP466は自部門P466のtuple収載と混同しない。
+
+既存自動化1件はread-only peekで `is_enabled=false` / `paused`、next_run_time表示 `2026-12-06T09:00:00+09:00`、last run ID `8c0ee815-6fd8-8329-aa5a-65288bbd746f` を確認した。設定変更・新規作成・再有効化はしていない。対外送信・応募・投稿・納品なし。STOP・HOLD50維持、判定変更・PASS格上げなし。
+
+P210 cutoff表不一致とClarify項目4は未解決。B04/B06原票とowner/claim、item08 B01–B15行別原典、Clarify #4/#5/#6証跡、P210等の訂正原典、Windows原票11群/CMD1020・1021、B51通常lane、P291 CORE後着収載、receipt/ACK、Shufti側回答/到達は未取得または未確認。推測で補っていない。
+
+**やりのこしたことは？（巡回470）** P466はBuild P452と事業16–50 P470で完全tuple収載を確認したが、HQ・B51・Commercial・CORE・Clarify各cutoffは未確認。B04/B06、item08、Clarify証跡、P210等の訂正原典、Windows原票/CMD1020・1021、B51通常lane、P291、receipt/ACK、Shufti側回答/到達は未取得・未確認。
