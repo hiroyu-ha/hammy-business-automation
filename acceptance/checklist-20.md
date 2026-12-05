@@ -629,3 +629,7 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回449：指定6レーン本文・parent・path/blobを照合し、前回SHA-onlyのHQ/B51代替/商業/COREを本文確認。HQ454 SHAの転記ミスは修正根拠をGit実体と照合。強化14非該当、後着なし。P210・Clarify #4・P391/P390未解決、商業P386未検証、Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、判定変更・job変更なし。
 
 巡回450：指定6件の本文・parent・path/blobを照合。HQ・商業・COREの指定SHAと開始時実測先端の差は先端3件をSHA-only・本文未検証で分離。強化14非該当。P210・Clarify #4・P391/P390未解決、P386未検証、Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、判定・job変更なし。
+
+
+巡回451：指定6 cutoffの本文・parent・path/blobを照合し、前回未検証の4本文を確認。強化14非該当。ref先端差のB51代替/商業/CORE各SHAは本文未検証として分離。P210・Clarify #4・P391/P390未解決、P386未検証、B51通常lane未確認、Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、判定変更・外部送信なし。
+巡回451 commit直前再測定：事業1–15が `7dbb866e3858ef283573ee97bf54e9f610bbf1ca` へ進行。SHAのみ・本文未読・未検証として今回のcutoffと分離。

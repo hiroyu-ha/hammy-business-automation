@@ -4287,3 +4287,6 @@ Build前回SHAと開始時先端は一致。6レーン最新本文・parent/path
 巡回449登録簿追記：Build開始先端 `d136bf41bd2f35ea9d42e15d3f53d10c469e0970` は巡回448報告と一致。HQ `ab6a2bc6…`、B1 `5cbd3fa3…`、B16 `2885849b…`、B51代替 `be28d4d9…`、商業 `1f6d0bb8…`、CORE `aee5c476…` の本文・parent・path/blobを照合。448で未検証のHQ/B51代替/商業/COREを本文確認。強化14非該当。読了後B51代替 `24328484e874ac0f8dbbb813fdb8f815d9d43b81` はSHAのみ・本文未検証。P210・Clarify #4・P391/P390未解決、P386未検証。詳細：`codex/returns/build-out.md` 巡回449。
 
 巡回450登録簿追記：Build開始先端 `faa25967e379ffaa9a8981f18bfc0faa3fcea310` は巡回449報告と一致。指定HQ `abca2072…`、B1 `7f08c992…`、B16 `d4bbb3ee…`、B51代替 `d96d1bd4…`、商業 `dc03c478…`、CORE `fa3be03b…` の本文・parent・path/blobを照合。HQ/商業/COREはremote開始時先端が指定SHAの子で、後続先端3件はSHAのみ・本文未検証。強化14非該当。P210・Clarify #4・P391/P390未解決、P386未検証。詳細：`codex/returns/build-out.md` 巡回450。
+
+巡回451登録簿追記：Build開始 `92dc147e8cacffba69e8fc479a92df42ffb2a1da` は巡回450報告と一致。HQ `64c5f5f31d9ac1618a00fad1079ba343de578582`、B1 `8bdb68ac40551f4390fec0bac13373721d0666f0`、B16 `f2f0873a0fbe8c8f4df6f79fb5e6220551bb2a76`、B51代替 `24328484e874ac0f8dbbb813fdb8f815d9d43b81`、商業 `e2156cc0c403307d5285ebd6b5f9a8c0f21039af`、CORE `72638a9fd7eef157ef785b8e3e23e74ac383bb03` の本文・parent・path/blobを照合。巡回450で未検証だった4本文を確認。B51代替/商業/COREのより先の実測tipはSHA-only・本文未検証。強化14非該当。詳細：`codex/returns/build-out.md` 巡回451。
+巡回451 commit直前再測定：事業1–15が `7dbb866e3858ef283573ee97bf54e9f610bbf1ca` へ進行。SHAのみ・本文未読・未検証として今回のcutoffと分離。

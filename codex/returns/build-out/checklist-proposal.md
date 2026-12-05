@@ -2026,3 +2026,7 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回449照合：Build開始先端 `d136bf41bd2f35ea9d42e15d3f53d10c469e0970` は巡回448報告と一致。指定6レーンの本文・parent・path/blobを照合し、前回SHA-onlyだったHQ/B51代替/商業/CORE本文を確認。HQ454 SHAの転記ミスは修正根拠を確認。強化14非該当、照合後前進なし。P210・Clarify #4・P391/P390未解決、P386未検証。STOP/HOLD50、判定変更・job変更なし。
 
 巡回450照合：Build開始先端 `faa25967e379ffaa9a8981f18bfc0faa3fcea310` は巡回449報告と一致。指定6 SHAの本文・parent・path/blobを照合。HQ/商業/COREでは開始時remote先端が指定SHAの子だったため、指定SHAの検証cutoffと実測先端SHA-only未検証を分離。強化14非該当。P210・Clarify #4・P391/P390未解決、商業P386未検証。STOP/HOLD50、job変更なし。
+
+
+巡回451：6レーンの本文・parent・path/blobを照合し、450でSHA-onlyだったHQ/商業/CORE/B51代替の本文照合を完了。強化14非該当。実測先端のB51代替/商業/COREはSHA-only・本文未検証。P210・Clarify #4・P391/P390未解決、商業P386未検証、B51通常lane未確認。STOP/HOLD50、判定据置。
+巡回451 commit直前再測定：事業1–15が `7dbb866e3858ef283573ee97bf54e9f610bbf1ca` へ進行。SHAのみ・本文未読・未検証として今回のcutoffと分離。

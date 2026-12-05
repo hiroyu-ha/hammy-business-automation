@@ -2841,3 +2841,24 @@ HQの開始時実測先端は `64c5f5f31d9ac1618a00fad1079ba343de578582`（指�
 P210 cutoff表不一致、Clarify項目4の文書矛盾、P391/P390番号差は未解決のまま扱い、訂正原典なしに修正していない。商業P386、tracker正本/custodian/公式照合日、B51通常lane、各部門owner/claim・業務原票・receipt/QA、Windows原票群1–11、CMD1020証跡、既存7 jobの履歴/receipt/設定監査/宛先側独立照合・7日安定記録は未取得または未確認。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得は推測で補っていない。
 
 **やりのこしたことは？（巡回450）** P210 cutoff訂正原典、Clarify項目4の権威資料・訂正commit/private ref inventory、P391/P390番号差の権威根拠、商業P386検証とtracker正本/custodian/公式照合日、B51通常lane、各部門owner/claim・業務原票・receipt/QA、Windows原票11群とCMD1020証跡、既存7 jobの履歴/receipt/設定監査/宛先独立照合・7日安定記録が残る。開始時に先端が進んでいたHQ・商業・CORE 3 refも本文照合が必要。
+
+巡回451（2026-12-06）：開始時 `git ls-remote` の `codex/build-out` は `92dc147e8cacffba69e8fc479a92df42ffb2a1da` で、巡回450完了報告SHAと一致。fetch後、巡回450でSHA-only・本文未検証としたHQ・商業・COREの実測先端、およびB51代替 `24328484e874ac0f8dbbb813fdb8f815d9d43b81` の本文照合を含め、指定6 cutoffのcommit本文・parent・変更path/blobをGit実体で確認した。
+
+| レーン/cutoff | commit / parent / subject | path / cutoff blob | 照合結果 |
+|---|---|---|---|
+| 経営HQ | `64c5f5f31d9ac1618a00fad1079ba343de578582` / `abca20727d7b8c931a98996353f2e0905d63adf4` / `Record HQ patrol 457 verification` | `codex/returns/hq.md` / `934adea6f145702892306200450afcdf4fa6457d` | HQ返却本文・tuple確認。P427独立検証根拠とP454本文の独立実読範囲は未確認のまま。 |
+| 事業1–15 | `8bdb68ac40551f4390fec0bac13373721d0666f0` / `7f08c992717167018f2f34c66b2cfe5828b7b1db` / `Record patrol 467 lane cutoff check` | `codex/returns/businesses-1-15.md` / `bbb501f0f7dadb797862cd88fdcf63024a1ba0a7` | B1返却本文・tuple確認。既存自動化の停止状態を報告する記録であり、本集約からのjob操作・送信はない。 |
+| 事業16–50 | `f2f0873a0fbe8c8f4df6f79fb5e6220551bb2a76` / `d4bbb3ee6af22bce7f1400688e2c31ed9708b25f` / `Record patrol 468 cutoff verification` | `codex/returns/businesses-16-50.md` / `60f4ce211d622673edb7fec3f2838012e8fa2179` | B16返却本文・tuple確認。Buildの収載記録と業務原票・独立証拠は区別。 |
+| 事業51–100（代替） | `24328484e874ac0f8dbbb813fdb8f815d9d43b81` / `d96d1bd4d79e9352c72ac05f3def24dfa989ff16` / `Reconcile patrol 512 and build records in patrol 513` | `codex/returns/businesses-51-100.md` / `cd66aa005bca817ee0ff001d1f398bc1ecc6eec2` | 巡回450でSHA-onlyだった本文を照合。P512本文およびP511 parent/blob記録を確認。代替レーンであり、B51通常laneの証拠ではない。 |
+| 商業 | `e2156cc0c403307d5285ebd6b5f9a8c0f21039af` / `dc03c47832a4ec6bf484c00716f6c5ed43089385` / `Record patrol 458 reconciliation` | `codex/returns/commercial.md` / `21561204c63fe795ba3bdf1517254a08333f5049` | 巡回450でSHA-onlyだった本文を照合。P457 tuple確認。商業P386未検証、tracker正本・custodian・公式照合日は未取得。 |
+| CORE | `72638a9fd7eef157ef785b8e3e23e74ac383bb03` / `fa3be03b1a85ab8a96f38bedcda9bf686085a7e5` / `Record patrol 480 intake reconciliation` | `codex/returns/core.md` / `0553f20608eb7000c4da6fa8cfbde714144372f4` | 巡回450でSHA-onlyだった本文を照合。Windows原票1–11 Not retrieved、CMD1020 BLOCKED、P210/Clarify #4未解決を確認。 |
+
+### ref先端と指定cutoffの差・強化14
+
+開始時 `git ls-remote` はHQ `64c5f5f31d9ac1618a00fad1079ba343de578582`、B1 `8bdb68ac40551f4390fec0bac13373721d0666f0`、B16 `f2f0873a0fbe8c8f4df6f79fb5e6220551bb2a76` と指定cutoffが一致。B51代替の実測先端は `03c83cc01444414a37772398d4863fa8eed3fad7`、商業は `570f3b7f0bfa5756af3a29016f2264faefe8484f`、COREは `ac6e41ddc6407c190c021533f645203270dd103d` で、指定cutoffとは異なる。指定されたB51代替P512・商業P458・CORE P480は本文まで照合した一方、上記3つの実測先端はSHAのみ・本文未読・未検証として区別した。照合直後の再測定では先端変化なしだったが、commit直前の再測定でB1が `7dbb866e3858ef283573ee97bf54e9f610bbf1ca` に進んでいた。SHAのみ・本文未読・未検証としてcutoffから分離した。HQ/B16/B51代替/商業/COREは直前再測定まで変化なし。
+
+6つの指定cutoff差分を強化14対象語（セレブリックス、SBN、ダスキン、NTT西日本、J-オイルミルズ、MJH、PXT）で確認し、該当する活動主題なし。強化14は非該当。
+
+P210 cutoff表不一致、Clarify項目4の文書矛盾、P391/P390番号差は未解決のまま。商業P386未検証、B51通常lane未確認。各部門のowner/claim・業務原票・receipt/QA、Windows原票11群、CMD1020のissuer/実行/receiver証跡、既存7 jobの履歴/receipt/設定監査/宛先側独立照合・7日連続安定記録は未取得または未確認。STOP/HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得を推測で補っていない。
+
+**やりのこしたことは？（巡回451）** P210の訂正原典・権威時点記録、Clarify項目4の権威資料・訂正commit/private ref inventory、P391/P390番号差の原典、商業P386検証とtracker正本/custodian/公式照合日、B51通常lane返却、部門別owner/claim・業務原票・receipt/QA、Windows原票11群とCMD1020証跡、既存7 jobの履歴/receipt/設定監査/宛先側独立照合・7日安定記録。開始時にSHA-onlyとしたB51代替・商業・COREの各実測先端に加え、commit直前に進んだB1 `7dbb866e3858ef283573ee97bf54e9f610bbf1ca` も本文未読・未検証のまま。
