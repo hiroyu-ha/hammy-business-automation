@@ -12344,3 +12344,15 @@ P433 commitで更新された巡回432の群別表と送付セットのREADME・
 CMD1020は `BLOCKED` 維持。根拠原本または適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。既存未送信キューには干渉していない。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4（clarify-unknowns返却02項目4の文書矛盾）は未解決のままとし、訂正原典なしに変更していない。作業identityおよびコミット前に確認した署名identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
 
 **やりのこしたことは？（巡回434）** 独立したP433完了本文の所在/見出し不整合の解消、Windows原票11群・private manifest/receiptの受領と群別照合、各群のowner/権威source locatorとhash/size/取得UTC/run-cycle/execution ID等の確認、「B3/B4のみ該当」の権威根拠、CMD1020証跡取得（BLOCKED維持）、P210 cutoff訂正原典、Clarify項目4の矛盾解消根拠・訂正commit/private refs、P214/P283等の訂正根拠、owner/claim権威記録、既存7 jobのread-only証跡と7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383後着HQ/B51本文の取得・照合が残る。
+
+## 巡回435 — 巡回434本文の照合と番号/本文差の継続記録
+
+作業開始時の `git ls-remote` による `codex/core-return` 先端 `3c0f2aa4ddd66426f8e9e3cb3645421b27661739` は巡回434の報告SHAと一致し、fetch後のHEADも同一。P434はP433 `239c999c21b23f1d071a360744564719e55b1b4d` の子で、変更pathは `codex/returns/core.md`、P434 tree上のblobは `2e124942acc7717275e586e5c38bcf31114a796e`。P434本文を実読し、親・path/blobと前回記録を照合した。前回の指定identityとP434 author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+P434はP433 SHAに対応するcommit subjectが巡回433を示す一方、P433として独立した返却見出し/完了本文がなく、P432見出し内の群別表更新であった不整合を記録している。今回もGit本文上その差は解消されていないため、P433の独立完了本文を読了済みとは扱わず、番号差を訂正・推定しない。
+
+Windows原票は群1〜11すべて `Not retrieved`。P434の群別表と送付セットREADME/返却様式を再照合し、各群の受領原票なし・群別照合未了を確認した。private manifest/receiptも未確認。受領数・内訳の独立受領記録はなく、hash/size/取得UTC/run-cycle/execution ID/snapshot-mappingも未照合。「B3/B4のみ該当」の権威根拠と11群との対応も未取得・未解決。空様式や役割・取得経路の手順記載は受領証跡の代替にせず、未取得を補完していない。
+
+CMD1020は `BLOCKED` 維持。根拠原本/適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。既存未送信キューには干渉していない。STOP・HOLD50維持。対外送信なし。判定変更・PASS格上げなし。P210 cutoff表不一致およびClarify項目4（clarify-unknowns返却02項目4の文書矛盾）は未解決のまま保持し、訂正原典なしに変更していない。
+
+**やりのこしたことは？（巡回435）** P433独立完了本文の所在/番号差、Windows原票11群・private manifest/receiptの受領と群別照合、各群のowner/権威source locatorとhash/size/取得UTC/run-cycle/execution ID等の確認、「B3/B4のみ該当」の権威根拠、CMD1020証跡取得（BLOCKED維持）、P210 cutoff訂正原典、Clarify項目4の矛盾解消根拠・訂正commit/private refs、P214/P283等の訂正根拠、owner/claim権威記録、既存7 jobのread-only証跡と7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383後着HQ/B51本文の取得・照合が残る。
