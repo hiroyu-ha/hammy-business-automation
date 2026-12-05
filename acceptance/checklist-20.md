@@ -608,3 +608,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 巡回440：439でSHA-onlyだったB1/B16を含む指定6レーンの返却本文・parent・path/blobを照合し、B51代替の開始時後続も別cutoffで確認。強化14非該当。P210・Clarify #4・P391/P390未解決、商業P386/tracker未検証、B51通常lane未確認、Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、対外送信なし、判定変更なし。
 最終再測定後のB1/商業/CORE先端はSHAのみ記録、本文未読・未検証。読了cutoffと混同しない。
+
+巡回441：最新6レーンの本文・parent・path/blobを照合。P455/P456/P457/P458のBuild tuple収載はそれぞれP438/P439/P440/P441で確認し、独立業務証拠と区別。強化14非該当。読了後HQ/B51代替/商業はSHAのみ・本文未検証。P210・Clarify #4・P391/P390未解決、商業P386未検証、Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、判定変更なし。

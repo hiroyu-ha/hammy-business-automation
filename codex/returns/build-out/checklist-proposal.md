@@ -2004,3 +2004,6 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 巡回440照合：Build開始先端 `85d7534187400f730f256f9b1d8f77ea017101a3` は巡回439報告と一致。指定6レーン本文・parent・path/blobを照合し、439で未検証だったB1/B16本文確認を完了。B51代替の実測後続 `f74b661c132bb6460b8d5009bb535ca0845c329b` も別cutoffで本文照合。強化14非該当。P210・Clarify #4・P391/P390未解決、商業P386/tracker一次資料未検証、B51通常lane未確認。Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50維持、判定変更なし。
 最終再測定でB1 `246c5b323549cbcfd1afccda5d540438190f07aa`、商業 `541f83fdfa0127e63bd50b9af5d9cf090a9044e9`、CORE `6e9051d4bcab664fd743cc43e556bca225fc4f0b` へ進行。SHAのみで本文未読・未検証。
+
+巡回441照合：Build開始先端 `1af2f9a1a403a1f46f3bac487e4b508d411129f8` は巡回440報告と一致。6レーン最新読了cutoffの本文・parent・path/blobを照合し、指定されたP455–P458の後続収載範囲を区別。P455/P456/P457は過去のBuild P438/P439/P440でtuple確認、P458は今回P441でtuple記録。これは業務原票・owner/claim・receipt/QAまたは独立HQレビューを証明しない。強化14非該当。最終再測定後のHQ/B51代替/商業先端はSHAのみ・本文未検証。P210・Clarify #4・P391/P390未解決、商業P386未検証、Windows11群Not retrieved、CMD1020 BLOCKED。
+コミット直前にB16 `9d96aa8dd9ab229c9c563849e8a0ba6d33c9170e` への進行を検出。SHAのみ・本文未読・未検証として別cutoff。
