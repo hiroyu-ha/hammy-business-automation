@@ -14475,3 +14475,19 @@ Build P443 `819345165d8bff9dc84bed6e2a48088ee14c24e0` は開始時のBuild先端
 P210 cutoff表不一致とClarify項目4の文書矛盾は未解決のまま。P391/P390番号差も未解決で、商業P412独立照合は未確認。未取得事項は推測で補わず、判定変更・PASS格上げなし。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。
 
 **やりのこしたことは？（巡回451）** P210 cutoff表の訂正原典、Clarify項目4の権威資料・訂正根拠、P391/P390番号差の権威根拠、商業P412独立照合に必要なtracker正本・custodian・claim・公式照合日の一次資料が未取得。各部門のowner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群・CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側照合・7日安定記録も未取得または未確認。
+
+## 巡回452 — 巡回451本文とBuild P444のGit照合
+
+### 前回完了本文・開始時先端
+
+開始時の `git ls-remote` で `codex/hq-return` は `ad4eb1a780033e290a7540888e1038d147f57148`。巡回451完了本文の報告SHAと完全一致した。巡回451 commitはparent `1b74995773ae42b2c004b7175400242933c82e3f`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Record HQ patrol 451 verification`、変更path `codex/returns/hq.md`。本文をGitから再読し、巡回450の照合、P210 cutoff表不一致・Clarify項目4の未解決扱い、未取得事項を推測で補わない方針を確認した。
+
+### 構築巡回444 — 指定SHAの独立照合
+
+指定Build P444 `f07ca727a170e0ea8d7d9aa5ab9097182975615e` は開始時の `codex/build-out` 先端と一致し、取得したBuild先端の履歴上にも存在する。parentはP443 `819345165d8bff9dc84bed6e2a48088ee14c24e0`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`、subjectは `Aggregate patrol 444 lane returns`。変更pathは `acceptance/checklist-20.md`、`codex/returns/build-out.md`、`codex/returns/build-out/FINAL-v2.md`、`codex/returns/build-out/checklist-proposal.md`、`codex/returns/build-out/jobs-dossier.md`、`codex/sessions/registry.md`、`operations/stability-ledger.md`。`codex/returns/build-out.md` のcommit treeに記録されたblobは `3e9d1811b5359d14bf84faf13a85b5d5af29e72c` で、commit時点のファイル内容を再hashした値と一致した。commit本文・parent・path/blobを照合した。
+
+### 未解決・未取得
+
+Build P444の集約本文に含まれる過去cutoffの記録と各部門の業務一次資料・receipt/QAは区別する。P210 cutoff表不一致、Clarify項目4の文書矛盾、P391/P390番号差は未解決。商業P412の独立照合は未確認。各部門owner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群/CMD1020、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録は未取得または未確認のまま。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。未取得事項を推測で補っていない。
+
+**やりのこしたことは？（巡回452）** P210 cutoff表の訂正原典、Clarify項目4の権威資料・訂正根拠、P391/P390番号差の権威根拠、商業P412独立照合に必要なtracker正本・custodian・claim・公式照合日の一次資料が未取得。各部門owner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群/CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録も未取得または未確認。
