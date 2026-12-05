@@ -4208,3 +4208,5 @@ Build前回SHAと開始時先端は一致。6レーン最新本文・parent/path
 巡回408（2026-12-05）：巡回407報告SHAと開始時Build先端が一致。407でSHA-onlyとしたB1・商業・COREを本文・parent/path/blobまで照合。CORE P434の注記差はP433独立本文不在として未解決維持。P391/P390・P210・Clarify #4未解決、商業P386未検証。読了後ref進行なし。詳細：`codex/returns/build-out.md` 巡回408。
 
 巡回409（2026-12-05）：巡回408 SHAは開始時Build先端と一致。HQ/B1/B16/B51代替/COREを本文・Git tuple照合。商業417報告SHAとremote先端が不一致で、push異常未解決・本文未確認。CORE P434注記、P391/P390・P210・Clarify #4未解決。商業P386未検証。B1/B16読了後SHAは未検証。詳細：`codex/returns/build-out.md` 巡回409。
+
+巡回410登録簿追記：Build開始先端 `235687bb98744686c3be4936053896ce1ca6b95a` は巡回409報告SHAと一致。商業417再適用SHA `aba63db1c0d6457df598a7677a65b63c0e2871b3` をGit実体照合し、商業P418 `75263de1d1e7eda70aee3bcdbb09abce224640d2` のparentと確認。旧報告SHA `a0e14f16...` の実体は未取得、原因未解決。詳細は `codex/returns/build-out.md` 巡回410。

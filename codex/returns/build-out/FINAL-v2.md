@@ -6209,3 +6209,5 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回408（2026-12-05）：巡回407報告SHA `4e214b0eeb93ff02224a5a81ec8fa72f9e4553df` は開始時Build先端と一致。407でSHA-onlyだったB1・商業・COREを今回本文・parent/path/blob照合。CORE P434/P433本文差は未解決。P391/P390・P210・Clarify #4未解決、商業P386未検証、Windows原票11群Not retrieved、CMD1020 BLOCKED。読了後ref前進なし。判定/PASS変更なし、STOP/HOLD50維持。詳細：`codex/returns/build-out.md` 巡回408。
 
 巡回409（2026-12-05）：巡回408報告SHA `3a92ea6c70e8208c4efeb5a5f5e8ec62d9e6d461` は開始時Build先端と一致。HQ415、B1 426、B16 426相当、B51代替471相当、CORE438を本文・parent/path/blob照合。商業417報告SHA `a0e14f16a29a16e850ae6e69cb5238ac2434c3` とref `ee3efb90e219254c0368c0a66e6ffb97c101a411` は不一致、417本文未確認で異常未解決。CORE P434注記、P391/P390、P210、Clarify #4未解決。商業P386未検証。読了後B1/B16はSHAのみ・未検証。STOP/HOLD50維持、判定/PASS変更なし。詳細：`codex/returns/build-out.md` 巡回409。
+
+巡回410（2026-12-05）：巡回409報告SHA `235687bb98744686c3be4936053896ce1ca6b95a` は開始時Build先端と一致。商業417再適用SHA `aba63db1c0d6457df598a7677a65b63c0e2871b3` のcommit・親・path/blobを確認し、現行商業P418 `75263de1d1e7eda70aee3bcdbb09abce224640d2` がその子であることを検証した。旧報告SHA `a0e14f16...` は未確認のままで、不一致原因は未解決。6部門cutoff本文もGit tuple照合。強化14非該当。P391/P390、P210、Clarify #4未解決、商業P386未検証。STOP/HOLD50維持、判定/PASS変更なし。

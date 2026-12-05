@@ -1939,3 +1939,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回408：407後のB1・商業・CORE SHA-only refを本文・Git tupleまで確認。強化14非該当。P391/P390・P210・Clarify #4未解決、商業P386未検証。CORE P434/P433本文差は未解決。Windows原票11群Not retrieved、CMD1020 BLOCKED。判定/PASS変更なし、STOP/HOLD50維持。読了後ref前進なし。
 
 巡回409：5部門返却本文・Git tupleを照合。商業417報告SHA `a0e14f16a29a16e850ae6e69cb5238ac2434c3` とref先端 `ee3efb90e219254c0368c0a66e6ffb97c101a411` の不一致は未解決異常、本文未確認。CORE P434/P433本文差、P391/P390、P210、Clarify #4未解決。商業P386未検証。Windows11群Not retrieved、CMD1020 BLOCKED。判定/PASS変更なし、STOP/HOLD50維持。
+
+巡回410照合：409 SHAは開始時Build先端と一致。商業417再適用SHA `aba63db1c0d6457df598a7677a65b63c0e2871b3` を本文・parent・path/blob照合し、現商業P418が子commitであることを確認。旧SHA `a0e14f16...` の元commitと不一致原因は未解決。P210・Clarify #4・P391/P390は未解決、商業P386未検証。チェック判定変更・PASS格上げなし。STOP/HOLD50維持。

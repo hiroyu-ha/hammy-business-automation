@@ -1508,3 +1508,34 @@ CORE P434注記は未解決のまま。P434として扱われたcommit `3c0f2aa4
 | 事業16–50 | `c17ccc1bc93a710bac43bb01d6060fadd618ed85` | SHAのみ。本文・parent・path/blob未読・未検証 |
 
 **やりのこしたことは？（巡回409）** 商業417報告SHA `a0e14f16a29a16e850ae6e69cb5238ac2434c3` とref先端 `ee3efb90e219254c0368c0a66e6ffb97c101a411` の不一致の原因・実体確認（異常未解決）、P391/P390の権威資料、P210訂正原典、Clarify項目4の矛盾解消根拠・訂正commit/private ref inventory、商業P386独立ref/完全tuple、部門owner/claim・業務原票・receipt/QA、B51通常レーン、Windows原票11群・CMD1020 issuer/実行/受領証跡、既存7 jobの履歴/receipt/監査/宛先側独立照合、7日安定記録、商業tracker正本/custodian/公式照合日、CORE P433独立本文の所在／番号差解消が残る。読了後のB1・B16先端はSHAのみ・未読・未検証。
+
+## 巡回410 — 巡回409照合と商業417再pushの取込み
+
+### 巡回409本文と開始時Build先端
+
+開始時 `git ls-remote origin refs/heads/codex/build-out` は `235687bb98744686c3be4936053896ce1ca6b95a`。巡回409報告SHAと一致し、fetch後のBuild先端も同一だった。対象commitはparent `3a92ea6c70e8208c4efeb5a5f5e8ec62d9e6d461`、subject `Aggregate patrol 409 return verification`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、path `codex/returns/build-out.md`、commit時blob `cda1bcc81553ef165c0657529a0190f582145fe2`。巡回409節の本文と先端記録をGit実体で再確認した。同節は旧商業417報告SHA `a0e14f16a29a16e850ae6e69cb5238ac2434c3` と当時の商業先端 `ee3efb90e219254c0368c0a66e6ffb97c101a411` の不一致を、本文未確認・未検証の異常として記録していた。409節内の強化14対象語検索は該当なし。非該当として記録する。
+
+### 部門refの開始cutoffと本文
+
+`ls-remote` で測った各部門先端を明示refspecでfetchし、各先端commit・親・対象本文blob・末尾の最新完了節を実読した。cutoffは次の通り。
+
+| レーン／最新節 | commit — parent | path — commit時blob | 本文照合 |
+|---|---|---|---|
+| HQ巡回417 | `90318df48ae39b2dde8f021963dd66c12a0b74d2` — `8949bf99c3ba0d816a3c7a4623de241eec5c7511` | `codex/returns/hq.md` — `b12e5e139c4bab5d24795054c1ec89b7a4524911` | P210・Clarify項目4を未解決として保持。P391/P390も未解決との扱い。 |
+| 事業1–15巡回428 | `a472de144a0ea383593091b41ce037953880ea15` — `6752681b59993a178603f7d7c91db0149f1399b1` | `codex/returns/businesses-1-15.md` — `4c14a6902f1618549048ecd35e3d1d15d20c0799` | 新規原票・他レーン本文を未取得とし、P210・Clarify項目4等を未解決のまま保持。 |
+| 事業16–50巡回428相当 | `4e7b12ff91797855548be627d0bd17cc93ae92a0` — `c17ccc1bc93a710bac43bb01d6060fadd618ed85` | `codex/returns/businesses-16-50.md` — `70b2f9abbe372f389d2acb01e6974732a5d79337` | P374/P373・P385/P386の差、P210、Clarify項目4は未解決・未確認。 |
+| 事業51–100代替巡回473相当 | `6dab6c860035675827eaf9846bdf0943e11cd444` — `034a29ff1e25c3cc89bf962fb0bd4c2ca371c597` | `codex/returns/businesses-51-100.md` — `a260419f105ff2f5dc7d4e3df45c3467b9517d35` | 代替レーン本文を照合。B51通常レーンは確認されていない。 |
+| 商業巡回418 | `75263de1d1e7eda70aee3bcdbb09abce224640d2` — `aba63db1c0d6457df598a7677a65b63c0e2871b3` | `codex/returns/commercial.md` — `41d03dd3a56b367106be55d8dc0b8b82df4f820b` | 巡回417再適用の到達確認。P386未検証、P210・Clarify項目4未解決。 |
+| CORE巡回440 | `3b37b13b7de1f0a7b20aefa732880a70e2413388` — `cc6cd1ba83d695affada3bb66c86afd3583261b9` | `codex/returns/core.md` — `dc143516e963eefbd13b4fc24f325a5166fd1093` | Windows原票11群Not retrieved、CMD1020 BLOCKED。P433/P432本文差は未解決。 |
+
+### 商業417再push SHA — 必須取込み結果
+
+SHA `aba63db1c0d6457df598a7677a65b63c0e2871b3` をGitHubからcommit SHA指定でfetchし、commitを実読した。subject `Reapply patrol 417 self-audit`、parent `ee3efb90e219254c0368c0a66e6ffb97c101a411`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、commit日時 `2026-12-05T15:36:36+09:00`、変更path `codex/returns/commercial.md`、commit時blob `13a77905e8eaf74d5ce81586f3393885bb28b65d`。その後の商業ref先端 `75263de1d1e7eda70aee3bcdbb09abce224640d2` はこの再適用commitを直接parentに持つ巡回418であり、`aba63db...` が現行商業refの祖先であることをGit ancestryで確認した。したがって指定された新SHAは取込み済みで、巡回417再適用本文・path/blobを照合済み。
+
+ただし旧報告SHA `a0e14f16a29a16e850ae6e69cb5238ac2434c3` は現在のobject storeにも見つからず、再適用commitも旧SHAそのものではない。旧SHA対 `ee3efb90...` の不一致が当時なぜ生じたか、旧SHAの元commit内容は依然未確認であり、その異常の原因は未解決のままとする。商業417再適用の到達確認と、旧SHA不一致の原因解明を同一視しない。商業P386も未検証。
+
+### cutoff後状態・残件
+
+最後の `git ls-remote` 再測定は上表のBuild・6部門SHAから変化なし。読了後の新たなref前進は観測していない。P391/P390番号差、P210 cutoff表不一致、Clarify項目4は未解決のまま保持し、訂正・PASS格上げなし。STOP・HOLD50維持、対外送信・応募・投稿・納品なし。未取得は推測で補っていない。
+
+**やりのこしたことは？（巡回410）** 旧商業417報告SHA `a0e14f16...` の元commit・不一致原因、商業P386の完全tuple、P210 cutoff表の訂正原典、Clarify項目4の権威原典・訂正commit/private ref inventory、P391/P390の権威資料、CORE P433/P432の独立本文差、B51通常レーン、owner/claim・業務原票・receipt/QA、Windows原票11群とCMD1020、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録、商業tracker正本/custodian/公式照合日の確認が残る。
