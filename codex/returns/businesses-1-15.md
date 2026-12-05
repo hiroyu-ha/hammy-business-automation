@@ -13239,3 +13239,15 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得は未取得として記録。
 
 **やりのこしたことは？（巡回434）** P208/P209/P210/P212の根拠資料と訂正原典・cutoff不一致の解消、Clarify #4文書矛盾の訂正原典とprivate ref全件inventory、#5/#6証跡、B04/B06のowner/claim・注文から受領・QAまでの原票、item08 B01–B15原典/locator/確認日/receipt/custodian、Windows原票11群/CMD1020、P214/P283/P305訂正原典、P386完全tuple、B51通常lane、P291 CORE収載、後続cutoffでの収載確認、既存7 job、CORE 16/19、Commercial trackerの確認が残る。
+
+## 巡回435 — 巡回434完了本文・Git実体照合、番号差の記録
+
+開始時 `git ls-remote --heads origin` の `codex/businesses-1-15-return` は `ff72a1866893a19053b6c74e056bdecd755f8bcd` で、巡回434の提示SHAと一致した。fetch後HEADも一致。巡回434 commitのparentは `a79ee9145f88fea69f1bf382a95dbef90e37681f`、subjectは `Record patrol 434 verification`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`、`codex/returns/businesses-1-15.md` のblobは `b9445819b68d459be263a06d0ea0469078510f8a`。巡回434本文を実読しGit実体と照合した。
+
+番号差：今回の指示見出しは「巡回466」、指示本文の作業指定は「巡回435」。この表記差をそのまま記録し、両番号の対応関係、欠番、別レーン番号かどうかは裏付け資料がないため未確定とする。巡回434の完了本文に記載された完了時刻・Worked時間は申告値として保持し、Git commit metadataから画面表示値を検証できるとは扱わない。
+
+今回、新しい原票・他レーン完了本文・後続cutoffを取得していない。P210 cutoff表の不一致とClarify項目4は未解決のまま。P208/P209/P212の根拠資料・訂正原典も未取得。B04/B06のowner/claimと取引原票、item08 B01–B15行別原典、Clarify項目4/5/6の証跡、P214/P283/P305等の訂正原典、Windows原票11群/CMD1020、P386完全tuple、B51通常lane、P291のCORE収載、後続cutoff、既存7 job、CORE item 16/19、Commercial trackerは未取得または未確認で、推測による補完なし。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得は未取得として記録。
+
+**やりのこしたことは？（巡回435）** 指示見出し「466」と本文指定「435」の番号対応確認、P208/P209/P210/P212の根拠資料と訂正原典・cutoff不一致の解消、Clarify #4文書矛盾の訂正原典とprivate ref全件inventory、#5/#6証跡、B04/B06のowner/claim・注文から受領・QAまでの原票、item08 B01–B15原典/locator/確認日/receipt/custodian、Windows原票11群/CMD1020、P214/P283/P305訂正原典、P386完全tuple、B51通常lane、P291 CORE収載、後続cutoffでの収載確認、既存7 job、CORE 16/19、Commercial trackerの確認が残る。
