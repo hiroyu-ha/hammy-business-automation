@@ -13097,3 +13097,15 @@ Windows原票群1〜11は今回確認した資料上すべて `Not retrieved`。
 CMD1020は `BLOCKED` 維持。P433/P432不整合、P210 cutoff表不一致、Clarify項目4（clarify-unknowns返却02項目4の文書矛盾）は未解決のまま保持する。STOP・HOLD50維持。対外送信なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回505）** Windows原票群1〜11とprivate manifest/receiptの受領・群別照合、群ごとのhash/size/取得UTC/run-cycle/execution ID/snapshot-mapping確認、「取得5群・未取得6群」差の一次根拠、CMD1020の原本・attestation・issuer ACK・拒否execution原票・receiver確認、P433/P432不整合の権威根拠、P210 cutoff訂正原典、Clarify項目4の矛盾解消根拠・訂正commit/private refs、P391/P390・P466/HQ記載差、独立業務原票・receipt/QA、B51通常レーン資料、商業P386・tracker証跡、既存7 jobの履歴・監査・独立照合・7日安定記録が残る。
+
+## 巡回506 — 巡回505完了本文・先端とWindows原票群の照合
+
+開始時の `git ls-remote https://github.com/hiroyu-ha/hammy-business-automation.git refs/heads/codex/core-return` 実測値 `c83ba258415741cb4e03f0c9be0b00219f9d1efa` は巡回505の報告SHAと一致した。fetch後のHEADも同一。P505はP504 `dbfca81fdc8f967f3a20071fd00a24c26fe93c4d` の子で、変更pathは `codex/returns/core.md`、P505 tree上の同path blobは `c8b335f79ff759458345f5f97a192fba2540f0dd`。P505完了本文を実読し、親・path/blob・記載内容をGit実体と照合した。author/committerはいずれも `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+Windows原票群1〜11は今回確認した資料上すべて `Not retrieved`。operator bundle READMEはWindows原票がworkspaceに到着していないと記録し、send-setと返却様式は回収手順・空様式であって原票またはreceiptではない。群別状態：1 S01 deployment manifest/実bytes — `Not retrieved`; 2 `stage0_runs` 2周期 — `Not retrieved`; 3 System/Application events 2周期 — `Not retrieved`; 4 verify issues/collection JSON/event・Action — `Not retrieved`; 5 queue data/traceback/source/schema — `Not retrieved`; 6 receiver verifier/source/version/issuer execution log — `Not retrieved`; 7 CMD1020 rev3 local original — `Not retrieved`; 8 CMD2342 original/issuer hash/body bytes — `Not retrieved`; 9 claim・owner records — `Not retrieved`; 10 FLEET-to-job/process mapping — `Not retrieved`; 11 per-file retrieval metadata/private manifest・receipt/trust anchor — `Not retrieved`。受領数は独立確認できず、群別照合は未了。群ごとのhash/size/取得UTC/run-cycle/execution ID/snapshot-mappingも未確認。
+
+巡回記録上の「取得5群・未取得6群」は、P505本文および確認できた受入資料で5群を特定する原票・receiptがなく、全11群 `Not retrieved` との食い違いは未解決のまま維持する。取得済み群や差の理由を推定しない。
+
+CMD1020は `BLOCKED` 維持。P433/P432不整合、P210 cutoff表不一致、Clarify項目4（clarify-unknowns返却02項目4の文書矛盾）は訂正原典がないため未解決のまま保持する。STOP・HOLD50維持。対外送信なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回506）** Windows原票群1〜11とprivate manifest/receiptの受領・群別照合、各群のhash/size/取得UTC/run-cycle/execution ID/snapshot-mapping確認、「取得5群・未取得6群」差の一次根拠、CMD1020の原本・attestation・issuer ACK・拒否execution原票・receiver確認、P433/P432不整合の権威根拠、P210 cutoff訂正原典、Clarify項目4の矛盾解消根拠・訂正commit/private refs、P391/P390・P466/HQ記載差、独立業務原票・receipt/QA、B51通常レーン資料、商業P386・tracker証跡、既存7 jobの履歴・監査・独立照合・7日安定記録が残る。
