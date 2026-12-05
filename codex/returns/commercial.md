@@ -545,3 +545,13 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？** 公式最新照合日と正規tracker/custodian/ACL・assignment/claim・field/audit原票の取得と本部照合。商業P386の検証。P210 cutoff表不一致とClarify項目4の権威原典・訂正根拠の確認。B51通常lane、Windows原票11群・CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡の確認。
+
+## 巡回424 — 巡回423完了本文と継続事項の照合
+
+作業開始時の `git ls-remote` は `codex/commercial-return` の先端を `0c72d0f54fa68e5604870944efa52ef6a15cc784` と示し、巡回423完了本文の報告SHAと一致した。fetch後HEADも同一。対象commit `0c72d0f54fa68e5604870944efa52ef6a15cc784` の親は `bc1474e77f7d3471f4fa7d15ac82e96d596ca5a8`、subjectは `Record patrol 423 reconciliation`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathは `codex/returns/commercial.md`、commit時点のblobは `8ea83eb6be3a1e0be132380daa1747728ca933a4`。巡回423節・完了本文・親commit・path/blobを実読・照合した。
+
+公式最新照合日は未取得のまま。商業P386は未検証のまま保持する。P210 cutoff表不一致とClarify項目4（clarify-unknowns返却02項目4の文書矛盾）は未解決。正規tracker/custodian/ACL、assignment/claim、公式照合日field・最新audit原票の取得と本部照合は未完了で、新たな一次原票・訂正根拠は今回確認していない。未取得情報は推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？** 公式最新照合日と正規tracker/custodian/ACL・assignment/claim・field/audit原票の取得と本部照合。商業P386の検証。P210 cutoff表不一致とClarify項目4の権威原典・訂正根拠の確認。B51通常lane、Windows原票11群・CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡の確認。
