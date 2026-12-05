@@ -549,3 +549,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回411：6部門cutoffの本文・parent・path/blobを照合。強化14非該当。判定変更・PASS格上げなし。P391/P390・P210・Clarify #4未解決、商業P386/P412未確認、CORE P433差未解決。Windows原票11群Not retrieved、CMD1020 BLOCKED。後続3 refはSHAのみ・未検証。STOP/HOLD50維持。
 
 巡回412：6部門cutoffの本文・parent・path/blobを照合。商業P412独立照合は未確認、P386未検証。強化14非該当。判定変更・PASS格上げなし。P391/P390・P210・Clarify #4未解決。CORE P433差未解決。Windows原票11群Not retrieved、CMD1020 BLOCKED。読了後5 refはSHAのみ・未検証。STOP/HOLD50維持。
+
+巡回413：HQ P419、B1 P429、B16 P430相当、B51代替P475相当、商業P420、CORE P442の本文・parent・path/blobを照合。強化14非該当。P412独立照合未確認、P386未検証。P391/P390・P210・Clarify #4・CORE P433/P432差は未解決。Windows原票11群Not retrieved、CMD1020 BLOCKED。後読了3 refはSHAのみ・未検証。STOP/HOLD50維持、判定変更なし。
