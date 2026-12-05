@@ -6288,3 +6288,5 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 巡回445（2026-12-06）：開始時Build `f07ca727a170e0ea8d7d9aa5ab9097182975615e` は巡回444報告と一致。HQ P451、B1 P461、B16 P462相当、B51代替P507相当、商業P452、CORE P474の本文・parent・path/blobを照合。強化14非該当。P1–15本文は既存自動化による過去の問い合わせ送信と記録時点の次回予定を報告。本巡回で送信・設定変更なし。P210/Clarify #4/P391-P390未解決、P386未検証、Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50・判定据置。詳細：`codex/returns/build-out.md` 巡回445。
 巡回445読了後再測定：B51代替 `6bd154d8f35010857f0c473f623522f3bb9448dc`、商業 `399f0191abb4503a3b8c80094408c8526b4be3c3`、CORE `3393602f8b0f8a97ee1e34e3f092a64a61958e40` はSHAのみ・本文未検証。指定cutoffとは別記。
+
+巡回446（2026-12-06）：開始時Build `72e86694108f697cdb445b65270f03b1ad42c244` は巡回445報告と一致。HQ P452、B1 P462、B16 P463相当、B51代替P508相当、商業P453、CORE P475の本文・parent・path/blobを照合。445でSHA-onlyだった代替/商業/CORE本文を確認。強化14非該当、後着なし。B1本文の既存自動化run/過去の問い合わせ送信は今回の送信と区別。P210/Clarify #4/P391-P390未解決、P386未検証、Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、判定据置。詳細：`codex/returns/build-out.md` 巡回446。

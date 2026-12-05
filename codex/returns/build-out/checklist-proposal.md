@@ -2016,3 +2016,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 巡回445照合：Build開始先端 `f07ca727a170e0ea8d7d9aa5ab9097182975615e` は巡回444報告と一致。指定6レーンの本文・parent・path/blobを照合し、P1–15の既存自動化run報告と本巡回の無送信を別記。強化14非該当。P210・Clarify #4・P391/P390未解決、P386未検証、Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、判定変更なし。
 巡回445読了後のB51代替/商業/CORE先端は各々 `6bd154d8f35010857f0c473f623522f3bb9448dc` / `399f0191abb4503a3b8c80094408c8526b4be3c3` / `3393602f8b0f8a97ee1e34e3f092a64a61958e40`。SHAのみ、本文未読・未検証として別cutoff。
+
+巡回446照合：Build開始先端 `72e86694108f697cdb445b65270f03b1ad42c244` は巡回445報告と一致。6レーンの本文・parent・path/blobを照合し、前回SHA-onlyのB51代替P508相当・商業P453・CORE P475を本文確認。強化14非該当、後着なし。事業1–15の既存自動化記録と本巡回の無送信を分離。P210・Clarify #4・P391/P390未解決、P386未検証、Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、判定変更なし。
