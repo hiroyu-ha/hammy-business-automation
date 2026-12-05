@@ -119,3 +119,13 @@ subject番号差：指示では対象を巡回386完了と呼ぶが、Git subjec
 公式最新照合日は未取得。P210 cutoff表不一致とClarify項目4は未解決。正規tracker/custodian/ACL、assignment/claim、公式照合日field/audit原票と本部照合、P210・Clarify項目4の訂正根拠、B51通常lane、Windows原票11群・CMD1020、既存jobの監査・receipt・宛先・7日安定証跡は未取得または未確認。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得は推測で補っていない。
 
 **やりのこしたことは？** 公式最新照合日と正規tracker/custodian/ACL・assignment/claim・audit原票の取得および本部照合。P210とClarify項目4の権威原典・訂正根拠。B51通常laneの独立証跡、Windows原票11群・CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡。
+
+## 巡回388 — 巡回387完了記録と最新mainの照合
+
+開始時 `git ls-remote` の `codex/commercial-return` 先端 `b772f06f5a3f9da7226a530704e652e5e0eb0daa` は巡回387指示記載SHAと一致した。最新 `main` は `a1644a1d8de6782ea75cea07f8a26602598bc80d`。fetch後も両refはそれぞれ同じSHAだった。巡回387として指示された対象commit `b772f06f5a3f9da7226a530704e652e5e0eb0daa` の親は `7bac39522ac2bd08251d9149e5f485d248867253`、subjectは `Record patrol 386 verification`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathは `codex/returns/commercial.md`、commit時点のblobは `e8268726f0bbe02e2a030ce1ced89ef361cc6d71`。巡回387節と完了本文、親・path/blobを実読してGit実体と照合した。
+
+subject番号差：指示では前回完了を巡回387と呼ぶが、対象commit subjectは巡回386、commercial.mdの節は巡回387。前段で記録された巡回番号差と同様に未解決のまま保持し、推測で番号を変更していない。
+
+自己点検で公式最新照合日を裏付ける原票は確認できず、未取得のまま。正規tracker/custodian/ACL、assignment/claim、公式日付field/audit原票の取得・本部照合も未完了。P210 cutoff表不一致とClarify項目4は未解決で、それぞれ権威原典・訂正根拠は未取得。B51通常laneの独立業務証跡、Windows原票11群・CMD1020、既存jobの監査・receipt・宛先・7日安定証跡も未取得または未確認。未取得情報は推測で補っていない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？** 公式最新照合日および正規tracker/custodian/ACL・assignment/claim・audit原票の取得と本部照合。P210・Clarify項目4の権威原典・訂正根拠。B51通常lane、Windows原票11群/CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡の取得・確認。
