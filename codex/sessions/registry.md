@@ -4084,3 +4084,11 @@ commit前再測定で事業1–15が `924e49345ab4a7d95029d704492bbf8273b4c8ab` 
 
 
 巡回379後着補記：HQの追加ref `0a704b8ad3d27a5b3c5bcd08fefd294f8a46516d` を別cutoffで実読・tuple確認。未解決事項を維持。詳細：`codex/returns/build-out.md` 巡回379。
+
+
+### 巡回380 集約記録（2026-12-05）
+
+巡回379報告SHA `3edb064c7d7c6e7c308885aef1ec8a0ba6016a02` は開始時Build先端と一致。指定された6確定cutoffの本文・parent/path/blobを照合し、それ以後の先端は対象に混在させず。強化14非該当。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持。詳細：`codex/returns/build-out.md` 巡回380。
+
+
+巡回380読了後、5部門refの先端前進をSHAのみ観測。本文・parent/path/blob未確認として扱い、指定cutoffの実読対象には混ぜていない。詳細：`codex/returns/build-out.md` 巡回380。

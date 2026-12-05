@@ -6125,3 +6125,9 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 
 巡回379後着補記：HQ P386 verification `0a704b8ad3d27a5b3c5bcd08fefd294f8a46516d` も本文・tuple確認。強化14非該当、独立証跡なし。詳細：`codex/returns/build-out.md` 巡回379。
+
+
+巡回380：巡回379報告SHA `3edb064c7d7c6e7c308885aef1ec8a0ba6016a02` は開始時Build先端と一致。指定確定cutoffのHQ P386、B1 P397、B16 P397相当、B51代替P442相当、商業P387、CORE P408を本文・Git tuple照合。後続先端は混ぜず。強化14非該当。P210/Clarify #4、番号差、独立証跡は未解決/未取得、CMD1020 BLOCKED、STOP/HOLD50、判定/PASS据置き。詳細：`codex/returns/build-out.md` 巡回380。
+
+
+巡回380読了後観測：B1 `3c2322922caaf62910e2795f1f7ddf8f5e4094e9`、B16 `f8899d5e4c76bf02169033ccecb50fd7fd635064`、B51代替 `bec99c419d34be812230ada23f7691eb2146f440`、商業 `a33d545c06e3c0b57ca9292cdab005332744faa9`、CORE `0c3847a3c0a6b1f7caed2489f6932b1fcc00e590`。いずれもSHAのみで本文未読・未検証。詳細：`codex/returns/build-out.md` 巡回380。

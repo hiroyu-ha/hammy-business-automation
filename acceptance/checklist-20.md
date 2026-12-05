@@ -459,3 +459,9 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 
 巡回379 HQ後着補記：HQ追加返却も本文・Git tuple照合。独立証跡なし、判定/PASS変更なし。
+
+
+巡回380：指定6 cutoff本文とGit tupleを照合。返却記録は独立業務原票・owner/claim・receipt/QAの証明ではなく、それらは未取得/未確認。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持、判定/PASS変更なし。詳細：`codex/returns/build-out.md` 巡回380。
+
+
+巡回380読了後の5部門ref進行はSHAのみを記録。本文未読・未検証であり、チェック項目の証跡には数えていない。

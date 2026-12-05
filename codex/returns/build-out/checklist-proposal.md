@@ -1855,3 +1855,9 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 
 巡回379 HQ後着補記：HQ追加refの本文・tupleを確認。新たな原典・独立根拠なし。未解決事項を維持。
+
+
+巡回380照合：指定確定cutoffのHQ P386、B1 P397、B16 P397相当、B51代替P442相当、商業P387、CORE P408を本文・Git tupleで確認。P210/Clarify #4と番号差の訂正根拠、部門業務原票・owner/claim・receipt/QA、B51通常lane、Windows/CMD1020、既存7 job、商業tracker正本は未取得/未確認。判定/PASS変更なし、STOP/HOLD50維持。詳細：`codex/returns/build-out.md` 巡回380。
+
+
+巡回380読了後の5部門先端前進はSHAのみ、未読・未検証として分離。判定・PASSは据置き。
