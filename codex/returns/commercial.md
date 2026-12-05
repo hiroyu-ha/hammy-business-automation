@@ -479,3 +479,15 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？** 公式最新照合日、正規tracker/custodian/ACL・assignment/claim・field/auditの原票取得と本部照合。P386の検証。P210 cutoff表不一致とClarify項目4の権威原典・訂正根拠の確認。B51通常lane、Windows原票11群・CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡の確認。
+
+## 巡回418 — 巡回417再適用の到達確認
+
+作業開始時の `git ls-remote` は `codex/commercial-return` の先端を `aba63db1c0d6457df598a7677a65b63c0e2871b3` と示し、巡回417再push完了本文の報告SHAと一致した。fetch後HEADも一致。対象commit `aba63db1c0d6457df598a7677a65b63c0e2871b3` の親は `ee3efb90e219254c0368c0a66e6ffb97c101a411`、subjectは `Reapply patrol 417 self-audit`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathは `codex/returns/commercial.md`、commit時点のblobは `13a77905e8eaf74d5ce81586f3393885bb28b65d`。巡回417再適用節・親commit・path/blobを実体と照合した。
+
+前回の報告SHA `a0e14f16a29a16e850ae6e69cb5238ac2434c3` は開始時のリモート先端ではなく、fetch後にも該当Git objectを確認できなかった。巡回417相当の記録は巡回416先端 `ee3efb90e219254c0368c0a66e6ffb97c101a411` から再作成され、その再push先端が上記 `aba63db1c0d6457df598a7677a65b63c0e2871b3` であることを確認した。
+
+公式最新照合日は未取得。P386は未検証のまま。P210 cutoff表不一致とClarify項目4（clarify-unknowns返却02項目4の文書矛盾）は未解決で、権威原典なしに訂正していない。tracker/custodian/ACL、assignment/claim、公式照合日field・最新audit原票の取得と本部照合も未完了。未取得情報は推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？** 公式最新照合日と正規tracker/custodian/ACL・assignment/claim・field/audit原票の取得・本部照合。P386の検証。P210 cutoff表不一致とClarify項目4の権威原典・訂正根拠の確認。B51通常lane、Windows原票11群・CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡の確認。
