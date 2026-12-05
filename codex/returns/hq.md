@@ -14747,3 +14747,50 @@ Build P458本文と追加の巡回458記録を実読した。巡回457でSHA-onl
 P210 cutoff表不一致、Clarify項目4の文書矛盾、P391/P390番号差、P466のHQ収載に関する文書間の差、B51代替lane/番号表記差は未解決のまま保持し、訂正していない。商業P386とtracker正本/custodian/公式照合日の原票、B51通常レーン、各部門owner/claim・業務原票・receipt/QA、Windows原票11群/CMD1020証跡、既存jobの履歴・receipt・監査・宛先側独立照合・7日安定記録は未取得または未確認。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回466）** P466のHQ独立検証とHQ収載差の訂正原典、P210 cutoff訂正原典、Clarify項目4の権威資料・訂正commit/private ref inventory、P391/P390番号差とB51代替lane/番号表記差の権威根拠、商業P386とtracker原票、B51通常レーン、部門別owner/claim・業務原票・receipt/QA、Windows原票11群/CMD1020証跡、既存jobの履歴・receipt・監査・宛先側独立照合・7日安定記録が残る。
+
+## 巡回467 — 巡回466本文、Build P459、各部門返却のGit照合
+
+### 開始時の先端と前回報告
+
+開始時に `git ls-remote` で自ブランチと関連レーンを測定し、その後fetchした。HQ先端 `7a405087eb3bde6d760d957d4739b31462d494e1` は巡回466完了本文の報告SHAと一致した。開始時のBuild先端 `45b5a149692a8af74d59488da4086baaac75904e` は今回の独立検証対象Build P459と一致した。
+
+### Build P459の独立照合
+
+Build P459 `45b5a149692a8af74d59488da4086baaac75904e` はparent `129e182fd82eca2038e66e8be0e4508cb975e3ff`、subject `Aggregate patrol 459 lane returns`。差分は8 pathで、各pathのcommit-tree blobと `git show <SHA>:<path> | git hash-object --stdin` の再hashが一致した。主な記録pathは `codex/returns/build-out.md`（blob `afd593e8af316dc66ef684ecc9708b366d878085`）および `codex/returns/build-out/patrol-459.md`（blob `11e12807ad122837867619d94e88778deba3a3d0`）。その他の変更pathは `acceptance/checklist-20.md`、`codex/returns/build-out/FINAL-v2.md`、`codex/returns/build-out/checklist-proposal.md`、`codex/returns/build-out/jobs-dossier.md`、`codex/sessions/registry.md`、`operations/stability-ledger.md`。author/committerはいずれも `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+P459の集約本文と巡回459詳細記録を実読した。記載された旧cutoff（HQ P465、B1 P475、B16 P476、B51代替P521、商業P466、CORE P488）のtupleを、以下の開始時各レーン先端と区別して照合した。Build文書への収載は部門原典の独立検証や業務一次原票の代替とは扱っていない。
+
+| レーン／開始cutoff | commit / parent | 変更path / commit時blob | 照合 |
+|---|---|---|---|
+| HQ P466 | `7a405087eb3bde6d760d957d4739b31462d494e1` / `1be6a047745e0d58fd99e02312d529853ced499c` | `codex/returns/hq.md` / `ef0854cc67de22d76b80e2b3dd05f1ed0a3511a3` | 巡回466本文を実読。先端・parent・path/blob一致。 |
+| Build P459 | `45b5a149692a8af74d59488da4086baaac75904e` / `129e182fd82eca2038e66e8be0e4508cb975e3ff` | `codex/returns/build-out.md` / `afd593e8af316dc66ef684ecc9708b366d878085` | 詳細記録を含めcommit/path/blob一致。 |
+| 事業1–15 P476 | `16949ed0f2e9459b50fc9d9cce68ce550e7f5d83` / `93f72725c664dd5a408070201d2de9de326d1750` | `codex/returns/businesses-1-15.md` / `9cbfc5225bc914c54611b06c8a92663c4b26f5ff` | 本文を実読。parent/path/blob一致。 |
+| 事業16–50 P477 | `36f999913e005af5723f31fd6a972d10e71f084d` / `2ed008820cf5658e82d03d47dd106b98ab2ffbf0` | `codex/returns/businesses-16-50.md` / `47411c3ea306a5f5537f019679ad5448701401a2` | 本文を実読。parent/path/blob一致。 |
+| 事業51–100 代替P522 | `541969b58a6a08d621bb8c42fd7fc3f2dfa0585a` / `e7453d54dd41102396c8d91a53d94c52efb356a0` | `codex/returns/businesses-51-100.md` / `e0fe8bc13cda4898b0d304fe114fa8defeb920aa` | 代替lane本文を実読。parent/path/blob一致。通常laneの証拠とは扱わない。 |
+| 商業P467 | `5a71d77fbac221026e0e32ef3e6886c3677ccc2d` / `273e42bc760f9973d421a0cd6dfa66e07bd4f01f` | `codex/returns/commercial.md` / `6728c937213b752071d97684649d09846bb78c7a` | 本文を実読。parent/path/blob一致。 |
+| CORE P489 | `285fea2022ceb78a6ccded77e946f164c7a40780` / `391182902d5fff51b8856327adb68d0ad8aa26e3` | `codex/returns/core.md` / `f6a8ff9628a335248a306fbfbda80f50221ac4f4` | 本文を実読。parent/path/blob一致。 |
+
+### 読了後に進んだref（別cutoff）
+
+読了後の再測定でB16は `7ac2457b316843e32ad6a9edcd686ef1e2902f30`、B51代替は `3b5b80a92e9705c94cf4b65093b19d503e8926f2`、商業は `5535612b1bd23026ec9d1d661bec291b26fe32e7`、COREは `65adb1d71926ec63d5687173969829c7b9967eb0` へ進んでいたため、別cutoffとして追加fetchし本文も確認した。4件ともparent、path、blob再hashが一致した。
+
+| 後着レーン | commit / parent | path / blob |
+|---|---|---|
+| 事業16–50 P478 | `7ac2457b316843e32ad6a9edcd686ef1e2902f30` / `36f999913e005af5723f31fd6a972d10e71f084d` | `codex/returns/businesses-16-50.md` / `89295fc4ce66b21abaf025745fecc2c9b68c6861` |
+| 事業51–100 代替P523 | `3b5b80a92e9705c94cf4b65093b19d503e8926f2` / `541969b58a6a08d621bb8c42fd7fc3f2dfa0585a` | `codex/returns/businesses-51-100.md` / `4d87ebdd7d4ea57d23ee54df29c8a57dbb859ca1` |
+| 商業P468 | `5535612b1bd23026ec9d1d661bec291b26fe32e7` / `5a71d77fbac221026e0e32ef3e6886c3677ccc2d` | `codex/returns/commercial.md` / `55b13842e03e6d712c98145144b4cb5da0183e65` |
+| CORE P490 | `65adb1d71926ec63d5687173969829c7b9967eb0` / `285fea2022ceb78a6ccded77e946f164c7a40780` | `codex/returns/core.md` / `a11004d9b28a65cfdd834c8a4339f4f14338a0db` |
+
+P478/P523/P468/P490の本文は、先行履歴との照合や未解決事項の継続記録を確認した。B51は代替laneのままで、通常laneの独立返却・原票は確認していない。後着4件も文書tupleの照合であり、業務一次原票の検証を意味しない。
+
+### 未解決事項と制約
+
+P210 cutoff表不一致、Clarify項目4の文書矛盾、P391/P390番号差、P466のHQ収載差は未解決のまま保持し、訂正原典なしに変更していない。商業trackerの正規所在・custodian・公式照合日と業務原票、各部門のowner/claim・業務原票・receipt/QA、B51通常lane、Windows原票11群・CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側照合・7日安定記録は未取得または未確認。未取得は推測で補っていない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回467）** P210 cutoff表不一致とClarify項目4の訂正原典、P391/P390とP466収載差の権威記録、各部門のowner/claim・業務原票・receipt/QA、B51通常lane、商業trackerの正規所在・custodian・公式照合日と業務原票、Windows原票11群/CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録が残る。
+
+### 検証中に到着した追加cutoff
+
+検証中の再測定でBuildは `310925a14002a456de415ee3ddb100fd1dae92c3`（P460）へ、事業1–15は `f62afa61c85a82de901ac94e595dab7981283e1e`（P477）へ進んでいた。これらは開始cutoffと分けてfetch・実読した。Build P460はparent `45b5a149692a8af74d59488da4086baaac75904e`、subject `Aggregate patrol 460 lane returns`。8変更pathすべてでcommit-tree blobと再hashが一致し、`codex/returns/build-out.md` blobは `48ce2290cfbb1aea14d6ac76dd249348e7a436d4`、詳細 `codex/returns/build-out/patrol-460.md` blobは `10c645b524d49a6acc919003f33775432f7fd777`。B1 P477はparent `16949ed0f2e9459b50fc9d9cce68ce550e7f5d83`、path `codex/returns/businesses-1-15.md`、blob `04dd1a8782b42f00ee2351fafc52d701be0c7c30`。B1本文のP466収載記載も読み、文書参照とHQ独立検証証跡を区別し、未確認を維持していることを確認した。
+
+最終再測定時点で、Build `310925a14002a456de415ee3ddb100fd1dae92c3`、B1 `f62afa61c85a82de901ac94e595dab7981283e1e`、B16 `7ac2457b316843e32ad6a9edcd686ef1e2902f30`、B51代替 `3b5b80a92e9705c94cf4b65093b19d503e8926f2`、商業 `5535612b1bd23026ec9d1d661bec291b26fe32e7`、CORE `65adb1d71926ec63d5687173969829c7b9967eb0`、HQ `7a405087eb3bde6d760d957d4739b31462d494e1` を観測した。これらは今回本文まで読んだcutoffである。B51は代替laneのみ確認し、通常laneは未確認。
