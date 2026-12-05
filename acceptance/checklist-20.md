@@ -545,3 +545,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回409：HQ/B1/B16/B51代替/COREの本文・parent/path/blobを照合。商業417報告SHAとremote先端の不一致は異常未解決・本文未確認。CORE P434注記、P391/P390、P210、Clarify #4未解決。商業P386未検証。Windows11項目Not retrieved、CMD1020 BLOCKED。判定/PASS変更なし、STOP/HOLD50維持。
 
 巡回410照合追記：判定変更・PASS格上げなし。P391/P390・P210・Clarify項目4は未解決、商業P386は未検証。旧417 SHA不一致の原因未解決。STOP/HOLD50維持。
+
+巡回411：6部門cutoffの本文・parent・path/blobを照合。強化14非該当。判定変更・PASS格上げなし。P391/P390・P210・Clarify #4未解決、商業P386/P412未確認、CORE P433差未解決。Windows原票11群Not retrieved、CMD1020 BLOCKED。後続3 refはSHAのみ・未検証。STOP/HOLD50維持。

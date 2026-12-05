@@ -4210,3 +4210,5 @@ Build前回SHAと開始時先端は一致。6レーン最新本文・parent/path
 巡回409（2026-12-05）：巡回408 SHAは開始時Build先端と一致。HQ/B1/B16/B51代替/COREを本文・Git tuple照合。商業417報告SHAとremote先端が不一致で、push異常未解決・本文未確認。CORE P434注記、P391/P390・P210・Clarify #4未解決。商業P386未検証。B1/B16読了後SHAは未検証。詳細：`codex/returns/build-out.md` 巡回409。
 
 巡回410登録簿追記：Build開始先端 `235687bb98744686c3be4936053896ce1ca6b95a` は巡回409報告SHAと一致。商業417再適用SHA `aba63db1c0d6457df598a7677a65b63c0e2871b3` をGit実体照合し、商業P418 `75263de1d1e7eda70aee3bcdbb09abce224640d2` のparentと確認。旧報告SHA `a0e14f16...` の実体は未取得、原因未解決。詳細は `codex/returns/build-out.md` 巡回410。
+
+巡回411登録簿追記：Build開始先端 `86e8d7e0d4e4a479575ce3b6e44ce05d2e7f1262` は巡回410報告SHAと一致。HQ P417 `90318df48ae39b2dde8f021963dd66c12a0b74d2`、B1 P428 `a472de144a0ea383593091b41ce037953880ea15`、B16 P428相当 `4e7b12ff91797855548be627d0bd17cc93ae92a0`、B51代替P473相当 `6dab6c860035675827eaf9846bdf0943e11cd444`、商業P418 `75263de1d1e7eda70aee3bcdbb09abce224640d2`、CORE P440 `3b37b13b7de1f0a7b20aefa732880a70e2413388`を本文・parent・path/blob照合。強化14非該当。後続B51代替 `bac4ee28...`、商業 `6a5228a5...`、CORE `d3f8fc84...`はSHAのみ・本文未読。P391/P390・P210・Clarify #4未解決、商業P386/P412未確認。詳細：`codex/returns/build-out.md` 巡回411。
