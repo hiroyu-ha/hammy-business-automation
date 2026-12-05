@@ -2001,3 +2001,6 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回438照合：Build開始先端 `9f0466cd7aae7e12e2c21233524fb470df9babd1` は巡回437報告SHAと一致。前回SHA-onlyだったHQ・B51代替・商業・COREを含む6 refの本文・parent・path/blobを照合。強化14非該当。P448 tuple収載はBuild P431/P434/P436で確認済みだが、独立HQレビューや業務原票等の確認ではない。読了後の6部門refはSHAのみ・本文未検証。P210・Clarify #4・P391/P390未解決、商業P386未検証。
 
 巡回439照合：Build開始先端 `1e343d85b6af2c154279392f8c9402898af20937` は巡回438報告SHAと一致。前回SHA-onlyだった6 refを本文・parent・path/blob照合。開始時のB51代替後着、作業中のHQ・商業・CORE後着も別cutoffで照合。読了後B1・B16 refはSHAのみ・本文未検証。強化14非該当。P455後続tupleの収載・独立確認は未確認。P210・Clarify #4・P391/P390未解決、商業P386未検証。
+
+巡回440照合：Build開始先端 `85d7534187400f730f256f9b1d8f77ea017101a3` は巡回439報告と一致。指定6レーン本文・parent・path/blobを照合し、439で未検証だったB1/B16本文確認を完了。B51代替の実測後続 `f74b661c132bb6460b8d5009bb535ca0845c329b` も別cutoffで本文照合。強化14非該当。P210・Clarify #4・P391/P390未解決、商業P386/tracker一次資料未検証、B51通常lane未確認。Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50維持、判定変更なし。
+最終再測定でB1 `246c5b323549cbcfd1afccda5d540438190f07aa`、商業 `541f83fdfa0127e63bd50b9af5d9cf090a9044e9`、CORE `6e9051d4bcab664fd743cc43e556bca225fc4f0b` へ進行。SHAのみで本文未読・未検証。
