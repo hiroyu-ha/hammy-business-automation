@@ -6243,3 +6243,5 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回425（2026-12-05）：巡回424報告SHA `6edc24701cbc105071f40f39beb2904d4d31cf80` は開始時Build先端と一致。HQ P431、B1 P441、B16 P442相当（本部P472）、B51代替P487相当、商業P432、CORE P454の本文・parent・path/blobを照合。424後SHA-onlyだったB1・B51代替・商業は本文照合済み。強化14非該当。読了後ref進行なし。P210・Clarify #4・P391/P390未解決、商業P386未検証。詳細：`codex/returns/build-out.md` 巡回425。
 
 巡回426（2026-12-05）：巡回425報告SHA `a7ed129692ef8749b8512867ef99f9147890a0c9` は開始時Build先端と一致。HQ P432、B1 P442、B16 P443相当（本部P473）、B51代替P488相当、商業P433、CORE P455の本文・parent・path/blobを照合。強化14非該当。読了後ref進行なし。P210・Clarify #4・P391/P390未解決、商業P386未検証。詳細：`codex/returns/build-out.md` 巡回426。
+
+巡回427（2026-12-05）：巡回426報告SHA `80943ad6d21d0ef1b344e99b37faab32ba3cca3b` は開始時Build先端と一致。指定6 cutoffと実測先端を本文・parent・path/blob照合。HQ指定 `31f9d22c…` 後に `0a11a24a…`、B1 `731b3507…` 後に `99df5a8f…`、B51代替 `8023bf65…` 後に `e42a25a3…` の検証本文も別cutoffとして確認。強化14は読了分非該当。読了後B16 `7572a995…`・商業 `de9a8191…`・CORE `50d64e99…` はSHAのみ・未検証。P210・Clarify #4・P391/P390未解決、商業P386未検証、Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50維持、判定変更なし。詳細：`codex/returns/build-out.md` 巡回427。

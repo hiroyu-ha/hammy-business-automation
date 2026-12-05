@@ -2051,3 +2051,28 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。P391/P390番号差も未解決。商業P386未検証。Windows原票群1–11未取得、CMD1020 BLOCKED。未取得を推測で補っていない。
 
 **やりのこしたことは？（巡回426）** P210 cutoff表不一致、Clarify項目4、P391/P390および指示番号と作業巡回番号の差を解く権威原典・訂正根拠、商業P386とtracker一次資料、B1/B16の番号差とHQ独立検証、B51通常レーン、部門別owner/claim・業務原票・receipt/QA、Windows原票11群・CMD1020証跡、既存7 jobの履歴/receipt/監査/宛先側照合、7日安定記録の取得・確認が残る。
+
+## 巡回427 — 巡回426本文と部門返却cutoffの照合
+
+### 前回Build本文・開始時先端
+
+作業開始時の `git ls-remote` で `codex/build-out` は `80943ad6d21d0ef1b344e99b37faab32ba3cca3b`。巡回426の報告SHAと一致した。巡回426 commitのparentは `a7ed129692ef8749b8512867ef99f9147890a0c9`、authorは `LPアトリエハマ <lpatorieham@gmail.com>`、subjectは `Aggregate patrol 426 lane returns`、変更pathは `acceptance/checklist-20.md`、`codex/returns/build-out.md`、`codex/returns/build-out/FINAL-v2.md`、`codex/returns/build-out/checklist-proposal.md`、`codex/returns/build-out/jobs-dossier.md`、`codex/sessions/registry.md`、`operations/stability-ledger.md`。`codex/returns/build-out.md` のcommit時blobは `7c1e56046fb70ff8ccd427fbb955a7048d101c4f`。426完了本文を実読し、このSHA・親・path/blobをGit実体で照合した。
+
+### 指定cutoffと開始時の実測先端
+
+指定されたSHAは各返却レーンのcutoffとして保持した。開始時実測が指定SHAより後だったレーンでは、指定SHAを後続commitの親として確認し、後続本文も別cutoffとして読んだ。各commitの返却本文path/blobは該当commitのtreeで確認した。
+
+| 部門 | 指定cutoff SHA / parent / path・blob | 開始時実測先端と本文照合 |
+|---|---|---|
+| 経営HQ | `31f9d22c31ef252db860eb1bc383a7b414d34d65` / `5b76b055c900c2d288b4babf959c956f4198a788` / `codex/returns/hq.md` `208fa4d0a5c279ae955c8286b59016c4293b35bd` | 実測先端 `0a11a24ab60fab1585fb7e924700f396c2da4af1` は指定SHAの子。P434検証本文、parent・path/blobを確認（blob `e5693098b1e5e6b7aefdf8d33fe0b41a873a5249`）。前段のP433指定cutoffもcommit本文/path/blobを確認。 |
+| 事業1–15 | `731b35078d1482267e9ab3cc7cb2e52f9bb460ee` / `01ddfab0f51ad7867d6ffbc7075414f5fd00ee9c` / `codex/returns/businesses-1-15.md` `b1c9e8f017e9d10a866be4a663919befe5384866` | 実測先端 `99df5a8fcd3f1856379e128146c243c2872641ec` は指定SHAの子。P444 self-check本文、parent・path/blobを確認（blob `3eddcd5cb4164f00eedcea8467a6fca2fa987f79`）。指定P443 cutも確認。 |
+| 事業16–50 | `76284efa05b9608ca2e532305081c7c381262d5c` / `99359b5e8bd0f65fc5e21fe776d5e1035365bb4b` / `codex/returns/businesses-16-50.md` `3f3b54c13b1337ff7d85a5ee4bc97a6bb540aed2` | 実測先端と指定SHAが一致。P444相当（本部巡回474）本文・parent・path/blobを確認。P438/HQ独立検証の確認不足と番号差は未解決として記載。 |
+| 事業51–100代替 | `8023bf65fe59b00b4fd94b45641f2774394d47fd` / `0ab2def70f12b81ee840d6c65f27ab23975117fd` / `codex/returns/businesses-51-100.md` `5938aa7e932de4770a498da2715c030859f25213` | 実測先端 `e42a25a3ecea33dafaddf94fd9de58dafd88bb4c` は指定SHAの子。P490相当がP489を照合した本文、parent・path/blobを確認（blob `59b663a1a8582f9a8748af79c7d903e1f2a5b385`）。代替laneであり通常レーンの証跡ではない。 |
+| 商業 | `23caa783a505b82053eb3f4362833f3c3506c2e8` / `c7da4afcdbd8bd1bb3bb0e9eb44e9d30bc35901d` / `codex/returns/commercial.md` `a2e7a34c1743419aa06f8e9535d9be4e092b5057` | 開始時実測先端と指定SHAが一致。P434 reconciliation本文・parent・path/blobを確認。商業P386、tracker正本/custodian/公式照合日の一次資料は未検証・未取得。 |
+| CORE | `3d92d5d4348d8c3932b06529b948a9a600f66886` / `3cc1890f6a5eb7db33b0f64fc9721a3b284d8db4` / `codex/returns/core.md` `63f496da5fdc8e023279700bbd2bab6340375cb8` | 実測先端と指定SHAが一致。P456本文・parent・path/blobを確認。Windows原票群1–11はNot retrieved、CMD1020はBLOCKED。 |
+
+指定cutoff本文と上記の後続検証本文を実読。確認した本文差分に強化14語（セレブリックス、SBN、ダスキン、NTT西日本、J-オイルミルズ、MJH、PXT）は見当たらず、読了分について非該当。初回の読了後 `git ls-remote` では商業が `de9a8191faec0ffb15c1e86606e43ff3e88d998a` へ進んでいた。最終確認ではBuild `80943ad6d21d0ef1b344e99b37faab32ba3cca3b`、HQ `0a11a24ab60fab1585fb7e924700f396c2da4af1`、B1 `99df5a8fcd3f1856379e128146c243c2872641ec`、B51代替 `e42a25a3ecea33dafaddf94fd9de58dafd88bb4c` は不変。B16は `7572a995ea864dd30cd85a501a52947044c0e1d2`、商業は `de9a8191faec0ffb15c1e86606e43ff3e88d998a`、COREは `50d64e998795f39ea7f243f28be8d1539a026679`。この最終確認で判明した3件はSHAのみ記録し、本文・親・path/blob未読・未検証として今回の読了cutoffと分離する。
+
+P210 cutoff表不一致、Clarify項目4の文書矛盾、P391/P390番号差は未解決。商業P386とtracker一次資料は未検証。事業51–100通常レーンは未確認。Windows原票群1–11は未取得、CMD1020はBLOCKED。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得を推測で補っていない。
+
+**やりのこしたことは？（巡回427）** P210・Clarify #4・P391/P390の権威原典と訂正根拠、商業P386およびtracker正本/custodian/公式照合日の一次資料、部門別owner/claim・業務原票・receipt/QA、B51通常lane、Windows原票11群・CMD1020証跡、既存7 jobの履歴/receipt/監査/宛先側独立照合、7日安定記録の取得と確認。読了後に進んだB16 `7572a995ea864dd30cd85a501a52947044c0e1d2`、商業 `de9a8191faec0ffb15c1e86606e43ff3e88d998a`、CORE `50d64e998795f39ea7f243f28be8d1539a026679` は本文未検証。
