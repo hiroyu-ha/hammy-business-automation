@@ -4299,3 +4299,4 @@ Build前回SHAと開始時先端は一致。6レーン最新本文・parent/path
 巡回453 commit直前再測定：B1 refが `1ab9403f26f4c1719617d57449c2b4a9c1511985` へ進行。SHAのみ・本文未読・未検証として今回cutoffと分離。
 
 巡回454登録簿追記：Build開始 `0cbe889c010f3c5098f5c9a62d277ec1d3eea088` は巡回453報告と一致。HQ `29ce5b2ba8d72bd2f8cff5b4e68391d422cc77fe`、B1 `1ab9403f26f4c1719617d57449c2b4a9c1511985`、B16 `c5c2a30e9ecbdd0631634303ee97d4d36fc3159a`、B51代替 `1ec657b0f5b270ff95da8ca1829167e23650de7b`、商業 `782e8ab457029c34e4930a9b078cf053d67410fc`、CORE `44fcd2592663ea3ec461ab805754cc2f52c90cfa` の本文・parent・path/blobを照合。453でSHA-onlyだった5本文を確認。P466 tuple収載とHQ独立検証は区別し、後者は未確認。強化14非該当。読了後5 refはSHA-only・本文未検証。詳細：`codex/returns/build-out.md` 巡回454。
+巡回455登録簿追記：Build開始 `f5630e44e240fe150bca1981bd7586c98cf6e3d3` は巡回454報告と一致。HQ `57fb9978…`、B1 `108e0b8e…`、B16 `86c9a18b…`、B51代替 `b8f0ce3f…`、Commercial `d9c7a9fd…`、CORE `1c2ef856…` の本文・parent・path/blobを照合。454の未検証5本文を確認済みに更新。強化14非該当。後続refはSHA-only・未検証として分離。詳細：`codex/returns/build-out/patrol-455.md`。

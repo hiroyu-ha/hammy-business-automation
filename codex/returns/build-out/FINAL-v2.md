@@ -6314,3 +6314,4 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 
 巡回454（2026-12-06）：Build開始先端 `0cbe889c010f3c5098f5c9a62d277ec1d3eea088` は巡回453報告と一致。HQ P460、B1 P470、B16 P471相当、B51代替P516相当、商業P461、CORE P483の本文・parent・path/blobを照合し、453でSHA-onlyだったHQ/B1/B51代替/商業/CORE本文を確認。P466 tupleの文書収載と独立HQ検証は区別し、独立検証は未確認。強化14非該当。読了後HQ/B1/B51代替/商業/COREはSHA-only・本文未検証。P210・Clarify #4・P391/P390未解決、P386未検証、Windows原票1–11 Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、job・判定変更なし。詳細：`codex/returns/build-out.md` 巡回454。
+巡回455：Build開始先端は巡回454報告 `f5630e44e240fe150bca1981bd7586c98cf6e3d3` と一致。部門6 cutoffの本文・parent・path/blobを確認し、前回未検証5 refを本文照合済みに更新。強化14非該当。後続HQ/B51通常・Commercial/CORE refはSHA-only・本文未検証。P210、Clarify #4、P391/P390未解決。P386未検証、Windows原票1–11 Not retrieved、CMD1020 BLOCKED。STOP/HOLD50維持、判定変更なし。
