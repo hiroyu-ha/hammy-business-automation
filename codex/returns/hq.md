@@ -13715,3 +13715,23 @@ Build P401はP391/P390番号差を権威資料未取得のため未解決のま�
 各部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業P386独立ref/完全tupleとtracker正本/custodian/公式照合日、Windows原票11項目・CMD1020証跡、既存7 jobの履歴・receipt・設定監査・宛先側独立照合・7日安定記録も未取得または未確認。未取得は推測で補っていない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回409）** P391/P390番号差の権威資料による正式解消確認、P210訂正原典、Clarify項目4の矛盾訂正根拠・訂正commit/private ref全件一覧、各部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業P386独立ref/完全tupleとtracker正本/custodian/公式照合日、Windows原票11項目/CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録の取得・照合が残る。
+
+## 巡回410 — 巡回409本文・Build P402の照合
+
+### 前回完了本文と開始時先端
+
+巡回409報告SHA `b94b28bd8c1e8780b81f5cb48a41fb752b1eb61b` は、作業開始時の `git ls-remote` による `codex/hq-return` 先端と一致した。巡回409のGit実体はparent `10f50defa2159d83e67f0af5c824e41701ff5acc`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Record HQ patrol 409 verification`、変更path `codex/returns/hq.md`、commit時blob `codex/returns/hq.md` = `e80fd7172d270b6c4aa814ec199097920fa20175`。完了本文を実読し、Build P401の照合およびP391/P390、P210、Clarify項目4を未解決として扱った記録を確認した。
+
+### Build P402の実体・本文
+
+指定SHA `cf8013561ba88567d05b0595ab5dd34ef9424f33` は作業開始時の `git ls-remote` による `codex/build-out` 先端と一致した。Git実体はparent `5f62db0fc63f2537db5d19f70251f411048e9d44`（Build P401）、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Aggregate patrol 402 latest returns`。本集約文書 `codex/returns/build-out.md` のcommit時blobは `97322ceb72c73e75a83789a227e7531e95c908a4`、見出しは `巡回402 集約（2026-12-05）`。P402本文のP401 SHAと親関係はGit実体と一致した。
+
+P402本文は6レーンのcutoffとしてHQ P408、事業1–15 P419、事業16–50 P419相当、事業51–100代替P464相当、商業P410、CORE P431を記載し、各commit・parent・path/blobの照合を報告している。本巡回でGit objectの存在を確認できたのはHQ P408 `10f50defa2159d83e67f0af5c824e41701ff5acc`（parent `7e270c88b945b346c18c989fc6c6923d201d739b`）のみ。残る5 SHA（事業1–15 `afeece595605e345b6f6d332af053c414ecc46b1`、事業16–50 `c4b4f8c23ee309a23ab58df445894adda35e6716`、事業51–100代替 `b0d8275ed5ed14f5f02cacb189d907876d9f450e`、商業 `1c874f194818ff31da2a49ea7806003affb786bd`、CORE `fdfc9f53e4df4df850a5e79c59a02c2072744c2f`）は本環境のfetch済みobjectに存在せず、各部門の原典本文・parent・path/blobは独立再照合できていない。P402が記載する照合結果と、HQが独立にobject確認した範囲を区別し、未取得分を検証済みとは扱わない。
+
+### P391/P390、P210、Clarify #4
+
+Build P402はP391/P390の番号差を権威資料未取得のため未解決としている。Git履歴上のcommit順序だけでは番号付与の権威根拠にならないため、本巡回でも差を未解決のまま保持し、推測で統一しない。P210 cutoff表不一致およびClarify項目4も未解決。訂正原典・項目4の訂正根拠を確認できていないため、訂正済みとは扱わない。
+
+部門別owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11項目・CMD1020証跡、既存7 jobの履歴・receipt・設定監査・宛先側独立照合・7日安定記録も未取得または未確認。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回410）** P391/P390番号差の権威資料による解消、P210 cutoff訂正原典、Clarify項目4の矛盾訂正根拠・訂正commit/private ref全件一覧、今回objectを取得できなかった5部門返却の原典本文・parent・path/blob照合、各部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11項目・CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録の取得・照合が残る。
