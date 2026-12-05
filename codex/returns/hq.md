@@ -14595,3 +14595,27 @@ HQ側の収載は別に照合した。巡回457時点の `codex/returns/hq.md` �
 P210 cutoff表不一致、Clarify項目4の文書矛盾、P391/P390番号差は未解決のまま保持し、訂正していない。P466のHQ側完全SHA収載は未確認。商業P412の独立照合、tracker正本・custodian・公式照合日の原票、B51通常レーン、各部門owner/claim・業務原票・receipt/QA、Windows原票11群とCMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録は未取得または未確認。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得事項は推測で補っていない。
 
 **やりのこしたことは？（巡回458）** P466の完全SHAをHQ文書に収載した権威記録は未確認。P210 cutoff訂正原典、Clarify項目4の権威資料・訂正commit/private ref inventory、P391/P390番号差の権威根拠、商業P412独立照合とtracker正本/custodian/公式照合日の一次資料、B51通常レーン、各部門owner/claim・業務原票・receipt/QA、Windows原票11群/CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録が残る。
+
+## 巡回459 — 巡回458本文、Build P451、HQ P455/P466収載の照合
+
+### 前回完了本文・開始時先端
+
+開始時の `git ls-remote origin refs/heads/codex/hq-return` は `a504a27fa245a1466c3d76493a6e35e61333a6ab` で、巡回458完了本文の報告SHAと一致した。巡回458 commitはparent `64c5f5f31d9ac1618a00fad1079ba343de578582`、subject `Record HQ patrol 458 verification`、path `codex/returns/hq.md`、commit時blob `f2eee92f5de4dfb02d5a31cd594ab41b4412b767`。本文を実読し、Build P450照合と「P466はBuild側に収載、HQ P457 cutoffには未掲載」の区別を確認した。
+
+### 構築巡回451 — 指定SHAの独立照合
+
+開始時の `codex/build-out` 先端は指定Build P451 `cb06710e62233ea30de6a5120458a3e0b5c2377c` と一致した。parentはP450 `92dc147e8cacffba69e8fc479a92df42ffb2a1da`、subject `Aggregate patrol 451 lane returns`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathは `acceptance/checklist-20.md`、`codex/returns/build-out.md`、`codex/returns/build-out/FINAL-v2.md`、`codex/returns/build-out/checklist-proposal.md`、`codex/returns/build-out/jobs-dossier.md`、`codex/sessions/registry.md`、`operations/stability-ledger.md`。`codex/returns/build-out.md` のcommit-tree blob `5e09e85f70810ec50ed0b11f927dc61fd7a3a6fd` はcommit時本文の再hashと一致した。本文を実読し、P466 tupleのBuild収載を確認した。
+
+### HQ P455確認・P466後着のHQ収載
+
+HQ P455 `ab6a2bc6ee1fb0c16b77eb6f22132f8661173a5b` はHQ P457および現在のHQ先端の祖先。Build P450/P451の表にもHQ P455のcommit、parent `f02353cfe47300934806fb0b6e5e9e2c8481f929`、path `codex/returns/hq.md`、blob `f955f7767bc7a339b3bc61c36156013d57d338f7` が記載され、P455本文のGit照合記録を確認した。
+
+B16 P466 `2885849b492a1509373114812d87b1d6975e8547` はparent `1b1a4322b79bdbe31d0670a4b034908e0b2e0147`、subject `Record patrol 466 cutoff verification`、path `codex/returns/businesses-16-50.md`、commit-tree blob `b49c26b61146ecf2ddde9c5630a47bccdb1fd33b`。blob再hashは一致。Build P450/P451本文にこの完全SHA・parent・path・blobのtupleがある。
+
+HQ側もcutoffを分けて確認した。HQ P457 (`64c5f5f31d9ac1618a00fad1079ba343de578582`) の当時の本文にはP466完全SHAがなく、その時点の未掲載という前回記録は正確。後続HQ P458 (`a504a27fa245a1466c3d76493a6e35e61333a6ab`) の本文には同じ完全SHAとtupleが実際に記載されており、commit時blob `f2eee92f5de4dfb02d5a31cd594ab41b4412b767` と再hashも一致した。従ってP466の完全SHAはHQ P458文書に収載済みと確認した。これはHQ文書へのtuple収載確認であり、B16の業務原票・owner/claim・receipt/QAによる独立証明とは区別する。
+
+### 未解決・未取得
+
+P210 cutoff表不一致、Clarify項目4の文書矛盾、P391/P390番号差は未解決のまま保持し、訂正していない。商業P412の独立照合、tracker正本・custodian・公式照合日の原票、B51通常レーン、各部門owner/claim・業務原票・receipt/QA、Windows原票11群とCMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録は未取得または未確認。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得事項は推測で補っていない。
+
+**やりのこしたことは？（巡回459）** P210 cutoff訂正原典、Clarify項目4の権威資料・訂正commit/private ref inventory、P391/P390番号差の権威根拠、商業P412独立照合とtracker正本/custodian/公式照合日の一次資料、B51通常レーン、各部門owner/claim・業務原票・receipt/QA、Windows原票11群/CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録が残る。
