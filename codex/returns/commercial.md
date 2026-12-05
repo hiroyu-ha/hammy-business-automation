@@ -441,3 +441,15 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？** 公式最新照合日、正規tracker/custodian/ACL、assignment/claim、照合日field/auditの一次原票を取得して本部照合すること。P210 cutoff表とClarify返却02項目4の原本・独立根拠・訂正要否を確認すること。B51通常lane、Windows原票11群・CMD1020、既存jobのrun/receipt/宛先/連続7日安定証跡を確認すること。
+
+## 巡回415 — 巡回414完了本文と未取得証跡の再点検
+
+開始時の `git ls-remote` で `codex/commercial-return` は `58be8d599aceb37d916bcbe0dbde3c5735dfd813`。巡回415指示記載の巡回414報告SHAと一致し、fetch後HEADも一致した。対象commit `58be8d599aceb37d916bcbe0dbde3c5735dfd813` の親は `d563fd3c0451259786a1d47c3fa6e1d0f08cb274`、subjectは `Record patrol 413 self-audit`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathは `codex/returns/commercial.md`、commit時点のblobは `efefdaf63571d2223ff4db27d2f393f7f7df0370`。巡回414節・完了本文・parent・path/blobを実読しGit実体と照合した。
+
+番号表記：巡回414指示は前回完了を巡回414と呼ぶ一方、対象commit subjectは巡回413、commercial.mdの見出しは巡回414。表示上の差は保持し、推測で修正していない。
+
+公式最新照合日は未取得。trackerの正規IDとcanonical ref/path、custodian/ACLの一次記録、対象レコードと結びつくassignment/claimの主体・発効/解除イベント、照合日fieldの定義・値・最新更新audit eventと本部照合はいずれも未取得または未完了。P210の不一致行を含むcutoff表原票、独立時点原典、訂正要否を決める権威記録は未取得。Clarify項目4（clarify-unknowns返却02）の矛盾する原文、版履歴、訂正元commit/sourceも未取得のため、両件とも未解決のまま保持し訂正していない。B51通常laneのcanonical ref・現行業務本文・owner/claim・receipt/QA、Windows原票11群の個別manifest/hash/size/取得・run時刻/receipt、CMD1020根拠、既存jobのrun履歴・receipt・宛先照合・連続7日安定記録も未取得または未確認。未取得値・担当名・日時・URL・所在を推測で埋めていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？** 公式最新照合日、tracker/custodian/ACL・assignment/claim・field/auditの一次原票を取得して本部照合すること。P210 cutoff表とClarify返却02項目4の原本・独立根拠・訂正要否を確認すること。B51通常lane、Windows原票11群・CMD1020、既存jobのrun/receipt/宛先/連続7日安定証跡を確認すること。
