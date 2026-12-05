@@ -4262,3 +4262,5 @@ Build前回SHAと開始時先端は一致。6レーン最新本文・parent/path
 巡回434登録簿追記：Build開始先端 `c094bdf6348491fcb36de3d8ed47b4cf204f5490` は巡回433報告SHAと一致。HQ `4940bc18…`、B1 `dce8090c…`、B16 `8ad816cf…`、B51代替 `ead6b899…`、商業 `1e7e62de…`、CORE `5b79a078…` の本文・parent・path/blobを照合し、433でSHA-onlyだった6refを確認。最終再測定後着6ref（HQ/B1/B16/B51代替/商業/CORE）はSHAのみ・本文未検証。詳細：`codex/returns/build-out.md` 巡回434。
 
 巡回435登録簿追記：Build開始先端 `f383295a0867da3364ef55ea358ad54feb1dfe15` は巡回434報告SHAと一致。指定HQ `7f90e1c2…`、B1 `d568de23…`、B16 `091c9a4b…`、B51代替 `e8bb4499…`、商業 `96c8e5fe…`、CORE `66101121…` の本文・parent・path/blobを照合。後着6refはSHAのみ・本文未検証。詳細：`codex/returns/build-out.md` 巡回435。
+
+巡回436登録簿追記：Build開始先端 `dc106ba093633d4da4f2beee25f545d8b0dd4c90` は巡回435報告SHAと一致。指定6 cutoff HQ `a2a4bc4d…`、B1 `9cc3f337…`、B16 `40d45335…`、B51代替 `9ac2e8bc…`、商業 `d6acad72…`、CORE `4ad50323…` の本文・parent・path/blobを照合し、435のSHA-only扱いを解消。強化14非該当。B16 P448 tupleはBuild P431/P434に収載、Git実体と一致。ただし独立業務証跡とは別。読了後6部門のrefはSHAのみ・未検証。詳細：`codex/returns/build-out.md` 巡回436。

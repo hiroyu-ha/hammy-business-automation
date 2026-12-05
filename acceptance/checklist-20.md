@@ -597,3 +597,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回434：HQ P440、B1 P450、B16 P451、代替P496相当、商業P441、CORE P463の指定SHA本文・parent・path/blobを照合し、前回SHA-only扱いを解消。最終再測定で進んでいた6refはSHAのみ・本文未検証。P210・Clarify #4・P391/P390未解決、商業P386未検証、B51通常lane未確認。Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、判定変更なし。
 
 巡回435：HQ P441、B1 P451、B16 P452、B51代替P497相当、商業P442、CORE P464の指定SHA本文・parent・path/blobを照合し、前回SHA-only扱いを解消。後着6レーンrefはSHAのみ・本文未検証。強化14非該当。P210・Clarify #4・P391/P390未解決、商業P386未検証、B51通常レーン未確認。Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、判定変更なし。
+
+巡回436：指定cutoff6件の本文・parent・path/blobを照合し、前回SHA-only扱いを解消。B16 P448 tupleのBuild P431/P434収載はGit実体と一致したが、独立HQレビュー・業務原票/receipt/QAの証明ではない。読了後6レーンrefはSHAのみ・本文未検証。P210・Clarify #4・P391/P390未解決、商業P386未検証、Windows原票11群Not retrieved、CMD1020 BLOCKED。STOP/HOLD50、判定変更なし。
