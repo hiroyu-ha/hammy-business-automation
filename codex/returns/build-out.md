@@ -875,3 +875,34 @@ P210 cutoff表不一致とClarify項目4は未解決のまま。訂正原典、C
 再測定でBuild `c24af28e92c29bfe4e1fba0033ae268c444078da`、HQ `fd807b2773789a2e411c518cbaffe473ac15f0fc`、B1 `9eb6f288cbc48c08692d37f395beb40af2d22f7a`、商業 `32c1c9ad49027edea8102a4a6193f4b9d83649d0`、CORE `4161e70ad41c729ad84a8e4287b657569cfdde20` は開始時の既読先端から不変。追加で進んだ2 SHAの本文・親・path/blobは未確認。
 
 **やりのこしたことは？（巡回390）** P210 cutoff表の訂正原典、Clarify #4の矛盾解消根拠・訂正commit/private全ref inventory、商業P386の独立ref/完全tuple、部門別owner/claim・業務原票・receipt/QA、事業51–100通常lane、Windows原票11群とCMD1020のissuer/実行/受領証跡、既存7 jobの履歴・receipt・監査・宛先側独立重複照合、7日安定記録、商業trackerの正規所在/custodian/公式照合日の取得・照合が残る。
+
+## 巡回391 集約（2026-12-05）
+
+### 前回完了本文と開始時先端
+
+巡回390完了本文（報告SHA `adabf689064fcf3e3380fff0a13aaaa20031b916`）を実読し、開始時の `git ls-remote` による `codex/build-out` 先端と一致したことを確認した。Git実体はparent `c24af28e92c29bfe4e1fba0033ae268c444078da`、subject `Aggregate patrol 390 latest returns`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 部門6レーンの開始cutoff本文とGit tuple
+
+開始時に自部門と6関係refを `git ls-remote` で測定し、その後fetchした。指定された全6 SHAが開始時ref先端と一致。各commitの完了本文・parent・変更path・commit時blobを実読・照合した。
+
+| レーン／cutoff | commit — parent | path — commit時blob | 本文照合 |
+|---|---|---|---|
+| 経営HQ P397 | `99557defbb648b74bba04a03fc6ec3cb75b2ca35` — `fd807b2773789a2e411c518cbaffe473ac15f0fc` | `codex/returns/hq.md` — `8c1e3714d03064c4c8e75b962e1d73a918d98161` | P397検証本文を実読。P210/Clarify #4、部門原票・独立受領証跡などは未解決/未取得。 |
+| 事業1–15 P408 | `38ce36caa5d0f456d612e45e7972611f22f4950e` — `9eb6f288cbc48c08692d37f395beb40af2d22f7a` | `codex/returns/businesses-1-15.md` — `99a214ee54974d3c04129bc501b86f453401b76a` | P408本文・Git tupleを照合。P210/Clarify #4、業務原票・owner/claim・receipt/QA等は未取得。 |
+| 事業16–50 P408相当 | `26730bafe4ec2a64a92781e85fd4e0fa95903d1e` — `f942293738c645718c2b4f7762d8cad205bd80b3` | `codex/returns/businesses-16-50.md` — `0a49a7e9c87bbf1647449ef0fbe80be79d4ff292` | 前巡回でSHAのみだったrefを今回実読。番号差P374/P373、P385/P386、一次原票・独立証跡は未解決/未取得。 |
+| 事業51–100代替 P453相当 | `3fc32f6f95721d47a173bc38b7a26041736d8be4` — `f8ca339058c7c55e8fcc4e66c5274d43d0be045f` | `codex/returns/businesses-51-100.md` — `ababded68ba1c52bb68f65a942e9884adfacde2a` | 前巡回でSHAのみだったrefを今回実読。P452照合を記録。代替laneのみで通常lane・事業原票・受入証跡は未確認。 |
+| 商業 P399 | `4b4d0a9c1a0352211acf14f54a54bb03d08c33c7` — `32c1c9ad49027edea8102a4a6193f4b9d83649d0` | `codex/returns/commercial.md` — `99038af699a87572472d59ee70a31725080ec473` | P399 self-audit本文・tupleを照合。巡回番号/subject/見出し差は維持。tracker正本・custodian・公式照合日原票は未取得。 |
+| CORE P420 | `40245d8f6bd09f46402a399f69fcba8927e31abf` — `4161e70ad41c729ad84a8e4287b657569cfdde20` | `codex/returns/core.md` — `343019e445b97959ca4b5c22a578c62ddb145307` | P420 Windows intake本文・tupleを照合。原票11群・receipt等未確認、CMD1020 `BLOCKED`。 |
+
+6つの読了差分に対する強化14対象語検索は0件。今回読了範囲では強化14非該当。P210 cutoff表不一致とClarify項目4の文書矛盾は未解決のまま。P210/Clarify訂正原典、部門別owner/claim・業務原票・receipt/QA、B51通常lane、Windows原票11群とCMD1020の証跡、既存7 jobの全履歴/配信receipt/設定監査/宛先側独立照合、7日安定記録、商業tracker正本/custodian/公式照合日は未取得または未確認。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
+
+### 商業P386の検証状態
+
+巡回390から引き継いだ商業P386 SHA `b772f06f5a3f9da7226a530704e652e5e0eb0daa` は、独立したref先端として確認できず、commit objectが商業ref履歴上にあることだけでは独立検証にならないため、未検証のまま維持する。
+
+### 読了後のref再測定
+
+読了後に `git ls-remote` でBuildおよび6部門refを再測定し、全て開始時先端から変化なし。読了後の新たなSHA-only進行はない。事業51–100は引き続き代替laneのみを確認し、通常laneは未確認。
+
+**やりのこしたことは？（巡回391）** P210 cutoff表不一致の訂正原典、Clarify #4の矛盾解消根拠・訂正commit/private ref全件inventory、商業P386独立ref/完全tuple、部門別owner/claim・業務原票・receipt/QA、事業51–100通常lane、Windows原票11群およびCMD1020 issuer/実行/受領証跡、既存7 jobの履歴/receipt/設定監査/宛先側独立照合、7日安定記録、商業tracker正本/custodian/公式照合日の取得と照合が残る。

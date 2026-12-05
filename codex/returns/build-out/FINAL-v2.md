@@ -6171,3 +6171,5 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回389：巡回388報告SHA `5bff93d6e50a557e6203734dfc4c516e4adc4f2e` は開始時Build先端と一致。指定6 cutoffは現行ref履歴内にあり、後続HQ P395・B1 P407・B16 P407・B51代替P452・商業P398・CORE P419の本文/tupleを読了。強化14非該当。商業P386記載は独立ref先端なしで未検証。読了後ref進行なし。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持、判定/PASS変更なし。詳細：`codex/returns/build-out.md` 巡回389。
 
 巡回390：巡回389報告SHA `c24af28e92c29bfe4e1fba0033ae268c444078da` は開始時Build先端と一致。指定6 cutoffを含むHQ P396・B1 P407・B16 P407相当・B51代替P452相当・商業P398・CORE P419の本文/tupleを照合。強化14非該当。商業P386未検証を維持。読了後B16/B51代替先端はSHAのみ・未検証。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持、判定/PASS変更なし。詳細：`codex/returns/build-out.md` 巡回390。
+
+巡回391：巡回390報告SHA `adabf689064fcf3e3380fff0a13aaaa20031b916` は開始時Build先端と一致。6部門の開始cutoff本文・parent/path/blobを照合（HQ P397、B1 P408、B16 P408相当、B51代替P453相当、商業P399、CORE P420）。強化14非該当。商業P386未検証を維持。読了後ref進行なし。P210/Clarify #4未解決、CMD1020 BLOCKED、STOP/HOLD50維持、判定/PASS変更なし。詳細：`codex/returns/build-out.md` 巡回391。

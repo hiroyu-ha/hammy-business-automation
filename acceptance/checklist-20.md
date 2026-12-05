@@ -505,3 +505,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回389：6部門の指定cutoffおよび後続本文・commit tupleを照合。独立原票/受領証跡の不足は解消しておらず、商業P386参照は未検証。P210/Clarify #4未解決、CMD1020 BLOCKED。チェック項目の判定/PASS変更なし。詳細：`codex/returns/build-out.md` 巡回389。
 
 巡回390：6レーン指定cutoffと最新本文/tupleを照合。独立原票・受領証跡の不足は未解消で、商業P386参照は未検証。読了後B16/B51代替ref進行はSHAのみ。P210/Clarify #4未解決、CMD1020 BLOCKED。判定/PASS変更なし。詳細：`codex/returns/build-out.md` 巡回390。
+
+巡回391：6部門開始cutoffの本文とcommit tupleを照合。独立原票・受領証跡の不足は未解消、商業P386は未検証。P210/Clarify #4未解決、CMD1020 BLOCKED。判定/PASS変更なし。読了後ref前進なし。
