@@ -2043,3 +2043,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 巡回454：指定6レーンの本文・parent・path/blobを照合し、前巡回SHA-onlyだったHQ/B1/B51代替/商業/COREの本文を確認。P466 tuple収載と独立HQ検証は切り分け、独立検証未確認。強化14非該当。後着HQ/B1/B51代替/商業/COREはSHA-only・本文未検証。P210・Clarify #4・P391/P390未解決、P386未検証、B51通常lane未確認。STOP/HOLD50。
 巡回455：指定6部門cutoffのGit本文・parent・path/blob確認を記録。454で未検証だったHQ/B1/B51代替/Commercial/COREの5本文を今回照合。強化14非該当。P210/Clarify #4/P391-P390は未解決、P386未検証。後続refはSHA-only・本文未検証として分離。判定・PASS状態の変更なし。
+巡回456：指定6 cutoffのGit本文・parent・path/blob照合を記録。前回SHA-onlyだったHQ/B1/B51/商業/CORE refの本文照合を完了。強化14非該当。P210・Clarify #4・P391/P390・P466参照記述差は未解決、P386未検証。判定・PASS状態変更なし。
+読了後・コミット準備時に進んだ6レーンrefはSHA-only・本文未検証としてcutoffと分離し、判定や安定証拠に算入しない。
