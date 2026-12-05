@@ -13029,3 +13029,13 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。新規jobや設定変更なし。
 
 **やりのこしたことは？（巡回413）** P210の時刻付き訂正原典、Clarify #4 private ref inventoryと#5/#6証跡、B04/B06現owner/claim・注文/提供/受領/QA原票、item08 B01–B15の行別原典、Windows原票11群/CMD1020、P214/P283/P305訂正原典、P386完全tuple、B51通常lane、P291 CORE収載、P383–P413後続cutoff、既存7 job、CORE 16/19、Commercial trackerの確認が残る。
+
+## 巡回414 — 巡回413完了本文・Git実体照合
+
+開始時 `git ls-remote --heads origin` の `codex/businesses-1-15-return` は `1dea5748b558e1bf5716b72b9096bb7d65e3d489` で、巡回413の提示SHAと一致した。fetch後HEADも一致。巡回413 commitのparentは `769e3c21932af2bce8c4ef8807ce665f19be97ff`、subject `Record patrol 413 verification`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、対象返却ファイルblob `f5f8aac116dcb882e24b0dd922626d7899ea29f2`。巡回413本文を実読し、Git実体と照合した。
+
+今回、新しい原票または後続レーンの完了本文・cutoffは取得していない。巡回413で記録した未取得・未確認状態を維持する。P210 cutoff不一致・Clarify項目4は未解決。B04/B06取引原票・owner/claim、item08 B01–B15行別原典、Clarify項目5/6証跡、Windows原票11群/CMD1020、P214/P283/P305訂正原典、P386完全tuple、B51通常lane、P291 CORE収載、P383–P414後続cutoff、既存7 job、CORE 16/19、Commercial trackerは未取得または未確認であり、推測による補完なし。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。新規job・設定変更なし。
+
+**やりのこしたことは？（巡回414）** P210訂正原典、Clarify #4 private ref inventoryと#5/#6証跡、B04/B06の現owner/claim・注文から受領・QAまでの原票、item08 B01–B15原典/locator/確認日/receipt/custodian、Windows原票11群/CMD1020、P214/P283/P305訂正原典、P386完全tuple、B51通常lane、P291 CORE収載、P383–P414後続cutoff、既存7 job、CORE 16/19、Commercial trackerの確認が残る。
