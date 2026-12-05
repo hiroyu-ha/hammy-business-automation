@@ -12202,3 +12202,13 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。
 
 **やりのこしたことは？（巡回422）** Windows原票11項目とprivate manifest/receiptの受領、群別受領数・原本・hash/size/UTC/run-cycle/execution ID/snapshot-mapping照合、各原本の現行owner/claim・正規locator/path/private routeの権威確認、CMD1020証跡取得（BLOCKED維持）、P210 cutoff訂正原典、Clarify項目4の矛盾解消根拠・訂正commit/private refs、P214/P283等の訂正根拠、既存7 jobのread-only証跡と7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383後着HQ/B51本文の取得・照合が残る。
+
+## 巡回423 — 巡回422本文とWindows原票11項目の再照合
+
+作業開始時の `git ls-remote` 先端 `9d107a93c4208574cb671c5d37265071966a222d` は巡回422の報告SHAと一致し、fetch後のHEADも同一。P422の親はP421 `c9d3bf783b5039b3ee8f07e73faf315b854fcb2a`、変更pathは `codex/returns/core.md`、P422 tree上のblobは `f6048976aff415634d8660258f15223e7bbbc551`。P422完了本文を実読し、報告SHA・親・path/blobと未取得記載を照合した。author/committerおよび作業identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+Windows受入セットREADME（blob `9e79ba58e7bad2b18185aa76f9d6cacb20dd0de9`）を再確認した。同文書は、このセットは手順・空様式のみで、Windows原票11群すべてNot retrieved、原票未受領、collection scripts未実行と明記し、current receipt stateでもworkspaceへの原票到着なしとしている。したがって本点検で扱う11項目すべてNot retrievedのまま。原本/private manifest/receiptは未確認、受領数・群別内訳は未確認、群別照合は未了。hash/size/取得UTC/run-cycle/execution ID/snapshot-mappingも未照合で、未取得分を推測で埋めていない。実名/current owner/claim、具体的source locator/path、承認済みprivate transfer先も権威記録で確認できず未取得。
+
+CMD1020は `BLOCKED` 維持。根拠原本または適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。既存未送信キューには触れていない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。
+
+**やりのこしたことは？（巡回423）** Windows原票11項目とprivate manifest/receiptの受領、群別内訳・原本・hash/size/UTC/run-cycle/execution ID/snapshot-mapping照合、現行owner/claimと正規locator/private routeの権威確認、CMD1020証跡取得（BLOCKED維持）、P210 cutoff訂正原典、Clarify項目4の矛盾解消根拠・訂正commit/private refs、P214/P283等の訂正根拠、既存7 jobのread-only証跡と7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383後着HQ/B51本文の取得・照合が残る。
