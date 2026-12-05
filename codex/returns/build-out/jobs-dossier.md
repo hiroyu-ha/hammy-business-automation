@@ -2652,3 +2652,4 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 巡回461 read-only記録：6レーン本文・Git tupleを照合。ChatGPT側定期jobの変更・新規作成・再有効化なし。新規の履歴/receipt/監査/宛先照合・7日安定証拠は取得せず。詳細は[巡回461](patrol-461.md)。
 巡回462 read-only記録：6レーン返却本文とGit tupleを照合。ChatGPT側定期jobの変更・新規作成・再有効化なし。新規の履歴/receipt/監査/宛先独立照合・7日安定証拠は取得せず。詳細は[巡回462](patrol-462.md)。
+巡回463 read-only記録：462でSHA-onlyだった6レーンの返却本文とGit tupleを照合。ChatGPT側定期jobの変更・新規作成・再有効化なし。新規の履歴/receipt/監査/宛先独立照合・7日安定証拠は取得せず。詳細は[巡回463](patrol-463.md)。
