@@ -767,3 +767,13 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？** 公式最新照合日と正規tracker/custodian/ACL・assignment/claim・field/audit原票の取得と本部照合。商業P386の検証。P210 cutoff表不一致とClarify項目4の権威原典・訂正根拠の確認。B51通常lane、Windows原票11群・CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡の確認。
+
+## 巡回446 — 巡回445完了本文と自部門返却の自己点検
+
+作業開始時の `git ls-remote` は `codex/commercial-return` の先端を `8ba72fcc21cb0ff8042ac76c5dc3fee5b92ae981` と示し、巡回445完了本文の報告SHAと一致した。fetch後HEADも同一。対象commit `8ba72fcc21cb0ff8042ac76c5dc3fee5b92ae981` の親は `6f76e1f279a3a294bdea27a7aa74f9a8c3350e01`、subjectは `Record patrol 445 self-audit`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathは `codex/returns/commercial.md`、commit-time blobは `36a04e70fdd55d966f3cd1416fda9dc0ea8f4291`。巡回445完了本文・親commit・path/blobを実読・照合した。
+
+今回確認できた新しい一次原票・訂正根拠はない。公式最新照合日は未取得のまま。商業P386は未検証のまま保持する。正規tracker/custodian/ACL、assignment/claim、公式照合日field・最新audit原票の取得と本部照合は未完了。P210 cutoff表不一致とClarify項目4（clarify-unknowns返却02項目4の文書矛盾）は未解決。未取得事項は推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？** 公式最新照合日と正規tracker/custodian/ACL・assignment/claim・field/audit原票の取得と本部照合。商業P386の検証。P210 cutoff表不一致とClarify項目4の権威原典・訂正根拠の確認。B51通常lane、Windows原票11群・CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡の確認。
