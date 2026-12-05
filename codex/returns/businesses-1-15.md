@@ -12809,3 +12809,15 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。
 
 **やりのこしたことは？（巡回396）** P210訂正原典、Clarify項目4/5/6の証跡、B04/B06・item08の原票とowner/custodian根拠、P214/P283/P305等訂正原典、Windows原票11群・CMD1020、P386完全tuple、B51通常lane、P291 CORE収載、既存7 job、CORE item 16/19、Commercial tracker、P383〜P396後続cutoff収載確認が残る。
+
+## 巡回397 — 巡回396完了本文・先端照合と未取得項目の具体化
+
+開始時に `git ls-remote` で再測定した `codex/businesses-1-15-return` は `2c95cf6e9d3dcbe78b560faff29206f12c616f71` で、巡回396報告SHAと一致した。`main` の開始時先端は `a1644a1d8de6782ea75cea07f8a26602598bc80d`。双方のrefをfetchし、自部門HEADが報告SHAと一致することを確認した。巡回396 commitのparentは `c9dd71c4cfc6f87fd22583fc9b8a1202afcb1fc0`、subjectは `Record patrol 396 verification`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。返却ファイル `codex/returns/businesses-1-15.md` の巡回396時blobは `3931fa8379ccf2a05d8d325f2239850f91af1d8d`。当該節を実読し、巡回395の照合結果・未取得一覧・境界条件を確認した。mainはref先端のみ確認し、本文との業務照合やP396の収載確認はしていない。
+
+未取得証跡の具体的な内容と状態：P210 cutoff不一致を解く独立時刻付き原典は未取得。Clarify項目4の訂正commit/private全ref inventory、項目5のjob全履歴・配信receipt・宛先側照合、項目6の全ACK・保存先単位の検索完了記録も未取得。B04/B06の現owner・claimを示す記録と注文・提供・受領・QA/受入をつなぐ原票、item08 B01–B15各行の最新一次原典・正式locator・確認日・receipt・実名custodianは未取得。P214/P283/P305等の訂正原典、Windows原票11群のmanifest/receiptとCMD1020根拠（`BLOCKED`維持）も未取得。正規保管場所・所管役割・実名owner/custodianを裏付ける資料は未取得で、推測で補っていない。
+
+P386完全tuple、B51通常lane、P291 CORE収載、既存7 jobのread-only証跡、CORE item 16/19、Commercial tracker、P383〜P397の後続cutoff収載は未確認。P210 cutoff表不一致とClarify項目4は未解決のまま扱う。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回397）** 上記のP210/Clarify/B04/B06/item08/P214等/Windows証跡の取得、P386完全tuple、B51通常lane、P291 CORE収載、既存7 job、CORE item 16/19、Commercial tracker、P383〜P397後続cutoff収載の確認が残る。
