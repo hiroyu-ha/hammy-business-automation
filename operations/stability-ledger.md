@@ -2568,3 +2568,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 6部門本文/Git tupleを照合。独立run/receipt/audit/宛先照合による7日安定の新根拠なし、日数加算なし。job/設定変更なし。P391/P390、P210/Clarify #4未解決、商業P386未検証。Windows原票11項目Not retrieved、CMD1020 BLOCKED、STOP/HOLD50維持。
 
 巡回400：7日連続安定の新たな独立証跡は確認されず、安定日数の加算なし。STOP/HOLD50維持。
+
+巡回401：7日連続安定を裏付ける新たな独立証跡なし。安定日数の加算なし。STOP/HOLD50維持。

@@ -1921,3 +1921,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回399：6部門最新本文/Git tupleを照合。P391/P390、P210、Clarify #4未解決、商業P386未検証。CORE P428のWindows原票11項目は全件Not retrieved、CMD1020 BLOCKED。読了後B51代替SHAは未読・未検証。判定/PASS変更なし、STOP/HOLD50維持。
 
 巡回400照合メモ：新たな証拠によるチェック項目の判定変更なし。STOP/HOLD50維持。P210・Clarify #4未解決、商業P386未検証。COREのWindows原票11項目はNot retrieved、CMD1020 BLOCKED。詳細は `codex/returns/build-out.md` 巡回400。
+
+巡回401照合メモ：6部門の返却を照合したが、取得済みの独立証跡に基づく判定変更・PASS格上げなし。P210・Clarify #4未解決、商業P386未検証。Windows原票11項目Not retrieved、CMD1020 BLOCKED。STOP/HOLD50維持。

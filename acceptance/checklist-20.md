@@ -525,3 +525,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回399：6部門本文・tupleを照合。CORE P428もWindows原票11項目すべてNot retrieved、CMD1020 BLOCKED。P391/P390、P210、Clarify #4未解決、商業P386未検証。読了後B51代替はSHAのみ・未検証。証跡未取得、判定/PASS変更なし。
 
 巡回400：6部門の返却本文を照合したが、判定変更・PASS格上げなし。P210/Clarify #4未解決。Windows原票11項目Not retrieved、CMD1020 BLOCKED。STOP/HOLD50維持。
+
+巡回401：6部門返却を照合。判定変更・PASS格上げなし。P210/Clarify #4未解決、Windows原票11項目Not retrieved、CMD1020 BLOCKED。STOP/HOLD50維持。
