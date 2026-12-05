@@ -14527,3 +14527,28 @@ P210 cutoff表不一致、Clarify項目4、P391/P390・P466/HQ記載差、その
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回483相当）** 指示文SHA `3c0b18a8...` の出所、HQ P427独立検証、P454本文の独立実読範囲、P466のHQ独立検証証跡、P469/P472後続HQ収載、P481後続cutoff収載、P210/Clarify項目4/P391-P390/P466記載差の訂正原典、独立業務原票・owner/claim・receipt/QA、B51通常lane、商業P386とtracker証跡、Windows原票11群/CMD1020、既存7 jobの履歴・監査・宛先側照合・7日安定記録が残る。
+
+## 巡回484相当 — 巡回483本文と先端照合、未確認事項の継続
+
+### 前回本文と開始時先端
+
+開始時の `git ls-remote origin refs/heads/codex/businesses-16-50-return` 実測値は `81c690f5b6b06c259a6046e6c3788820ec0b9f85` で、巡回483相当の報告SHAと一致した。fetch後に巡回483 commitを実読した。Git実体はparent `7643b5f34d6c445ccf0e5af2e6ab7aa603d8cb3b`、subject `Record patrol 483 unresolved evidence`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、変更path `codex/returns/businesses-16-50.md`、commit-tree blob `6eea59ee23649de5b474b633f61ec51c596140a0`。指定identityを設定し、変更前の `git log` でauthor/committerを確認した。
+
+指示文SHA `3c0b18a8b01b37ee46d8b2da5bd1d02f6a7a5f47` の出所は未確認であり、巡回480報告SHA `4f74d728870d5ad1cc22072920b2a6a81e67229b` とも一致しない。この差は訂正原典・時点根拠が得られていないため未解決のまま維持する。今回の開始先端は指定どおり上記 `git ls-remote` 実測値を採用した。
+
+### 後着cutoffの再照合
+
+前回追跡したHQ P470、Build P463、B51代替P527、B1 P480、Commercial P471、CORE P493の返却本文とGit commit/path/blobを再照合した。P481報告SHA `e127aaaaee87396ebf5634e4b68a2ca51348fdc7` の完全なtupleを確認できる新しい根拠はなく、後続cutoffへの収載・独立検証は未確認のまま。前回cutoff時点で未着だった後続本文については未着として扱い、未収載とは断定しない。B51 P527は代替laneであり通常laneの証拠ではない。
+
+### 指定未確認事項と残件
+
+- **HQ P427独立検証**：独立した業務一次原票、owner/claim、receipt/QAを確認できず、未確認を維持。
+- **P454本文の独立実読範囲**：実読対象・範囲を裏付ける証跡がなく、未確認を維持。
+- **P466のHQ側独立検証**：HQ側の収載差に関する記述はあるが、独立した業務原票による検証証跡は確認できず、未確認を維持。
+- **指示文SHAの差**：`3c0b18a8...` の由来と巡回480報告SHAとの関係は未確認・未解決。根拠のない対応付けをしない。
+
+P210 cutoff表不一致、Clarify項目4、P391/P390・P466/HQ記載差および番号・参照差は、訂正原典なしで未解決のまま。独立業務原票・owner/claim・receipt/QA、B51通常lane、商業P386・tracker証跡、Windows原票11群/CMD1020、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録も未取得または未確認。未取得は推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回484相当）** HQ P427独立検証、P454本文の独立実読範囲、P466のHQ独立検証証跡、P481の後続cutoff収載、指示文SHA `3c0b18a8...` の由来、P210/Clarify項目4/P391-P390/P466記載差の訂正原典、独立業務原票・owner/claim・receipt/QA、B51通常lane、商業P386・tracker原票、Windows原票11群/CMD1020、既存7 jobの監査・宛先側照合・7日安定記録が残る。
