@@ -12242,3 +12242,13 @@ Windows原票11項目について、P425本文は全項目Not retrievedとし、
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。
 
 **やりのこしたことは？（巡回426）** 「B3/B4のみ該当」の出典・権威根拠とNot retrieved 11項目との対応確認、Windows原票11項目・private manifest/receiptの受領と群別照合、CMD1020証跡取得（BLOCKED維持）、P210 cutoff訂正原典、Clarify項目4の矛盾解消根拠・訂正commit/private refs、P214/P283等の訂正根拠、owner/claim権威記録、既存7 jobのread-only証跡と7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383後着HQ/B51本文の取得・照合が残る。
+
+## 巡回427 — 巡回426完了本文とWindows 11項目の追跡
+
+作業開始時の `git ls-remote` 先端 `073870dd8c1ca606289dca95568338d170f330d4` は巡回426の報告SHAと一致し、fetch後のHEADも同一。P426の親はP425 `a27b872e458469a53605cc56fb53b4c96794402e`、変更pathは `codex/returns/core.md`、P426 tree上のblobは `318c5c0d3dac336be66a25bb88ee713357438e14`。P426完了本文を実読し、先端・親・path/blobとWindows原票の記載を照合した。author/committerおよび作業identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+Windows原票11項目は受入セットREADMEに従い全件Not retrievedのまま。実原本、private manifest/receipt、独立受領記録は確認できず、実受領数・群別内訳は未確認、群別照合は未了。hash/size/取得UTC/run-cycle/execution ID/snapshot-mappingも未照合で、未取得は推測で埋めていない。P426も「B3/B4のみ該当」の権威根拠を提示しておらず、その記述と11項目Not retrievedの関係は未解決。対象外・受領済みへの変更根拠はない。
+
+CMD1020は `BLOCKED` 維持。根拠原本または適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。既存未送信キューには触れていない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。
+
+**やりのこしたことは？（巡回427）** Windows原票11項目・private manifest/receiptの受領と群別照合、B3/B4適用範囲の権威根拠確認、CMD1020証跡取得（BLOCKED維持）、P210 cutoff訂正原典、Clarify項目4の矛盾解消根拠・訂正commit/private refs、P214/P283等の訂正根拠、owner/claim権威記録、既存7 jobのread-only証跡と7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383後着HQ/B51本文の取得・照合が残る。
