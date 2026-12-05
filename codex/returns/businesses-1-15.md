@@ -13558,3 +13558,27 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変�
 その他の残件は変わらず、Clarify #4の指定private refs全inventory/訂正commit、#5既存7 jobの全履歴・receipt・recipient側監査、B04/B06の現owner/claim・同一取引の注文/提供/受領/QA/受入原票、item08 B01–B15の行別一次原典/locator/確認日/receipt/custodian、P210 cutoff双方の原版と訂正原典、P208/P209/P212/P283/P305等の権威ある訂正記録、Windows原票11群・CMD1020 issuer/実行/受領照合、B51通常lane業務原票、P291のCORE後着収載、後続cutoffおよび番号差の権威資料は未取得または未確認。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得情報は推測で埋めていない。
 
 **やりのこしたことは？（巡回458）** Drive直下64 ACKの全件本文確認と別保存先検索、#5全7 job履歴/receipt/宛先監査、Clarify #4訂正・private refs、B04/B06・item08の一次原票、P210訂正原典、Windows 11群/CMD1020実行照合、B51通常lane、P291 CORE収載と後続cutoff確認が残る。P210 cutoff表不一致とClarify項目4は未解決。
+
+## 巡回459 — ACK 64件の本文照合・CMD1021訂正後の範囲確認
+
+開始時 `git ls-remote --heads origin codex/businesses-1-15-return` は `549edd40f3c2fb3a8a7447589e09f265d745318f` で、巡回458の報告SHAと一致した。fetch後の `FETCH_HEAD` とHEADも同SHA。巡回458 commitのparentは `246c5b323549cbcfd1afccda5d540438190f07aa`、subjectは `Record patrol 458 ACK inventory correction`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。巡回457時点blobは `2920d8dfb6ea346bc634f271f1af0cad16a1f143`、巡回458 commit時点のpath blobは `153b8f4fc86ba746155c430fc2c1661665f913e8`。完了本文・親・path/blobを照合した。
+
+前回の「Drive直下64 ACKの全件本文確認」は未完了だったため、対象folder `AI事業Claude_1~15`（ID `1eeNU2cijLwcTHSSQ8U7BF3WQjJQL3Va6`）を5ページ全件再列挙し、469件中、タイトルが `ACK_1~15_` で始まる64ファイルの本文を今回すべて読んだ。実行主体別・本文の状態欄別内訳は次のとおり。
+
+| 実行主体 | RECEIVED | APPLIED | BLOCKED | NOT_APPLICABLE | read-only recovery / end-to-end hold | 合計 |
+|---|---:|---:|---:|---:|---:|---:|
+| Claude Code | 24 | 13 | 9 | 1 | 0 | 47 |
+| ChatGPT | 3 | 2 | 0 | 11 | 1 | 17 |
+| 合計 | 27 | 15 | 9 | 12 | 1 | 64 |
+
+この集計は当該folder直下のACK名64件の記載状態を数えたもの。`RECEIVED` は適用・実行完了ではなく、`NOT_APPLICABLE` はそのACK文書が対象実行主体でない旨の記載、`BLOCKED` は各文書に記載されたブロック、`APPLIED` は各文書の申告する限定範囲に限る。文書状態を集計したもので、独立したrecipient-side receipt、全7 jobの実行履歴、顧客送信・応募・納品の実績集計にはならない。
+
+CMD1021の既知の誤記を今回本文群で再確認した。`ACK_1~15_CHATGPT_CMD_20261128_1021_01_v1.md`（ID `1Rde4qZqSrttShd6uzdtbLin-aRzo9m-C`）は `APPLIED`。本文にある実更新時刻は2026-11-28 10:24:31、10:24:40、10:25:43 JSTで、対象はChatGPT管理下の既存3定期設定・同日限定の単発追加・既存Drive保存。本文は他の自然run、Claude Code受領、Windows実機、顧客送信/納品を非適用としている。参照readback `20261128_1026_AUTOMATIONS_APPLIED_READBACK.json`（ID `1EtWLofj7_owPvZULDr1VPlVdtwCawKwP`）についてACK本文に記載された42,579B・SHA256 `996294a6b6904c0e19057129d2284ea905886febc24bc295f504926660545268` の範囲を維持し、10:30予定runの成功証明や顧客成果とは扱わない。
+
+CMD1020 Claude Code ACK（ID `1bcFO1ndPoukAkm1iOW7zgUVEQWM5MS5w`）は `BLOCKED`、反映未、本人承認欄が規定の明示指示形式でないため未適用。CMD2342はChatGPT ACK（ID `1b7x8ywXiP0J9zX_6hBBWFYEy47NWA-Wg`）が `APPLIED` とし、ChatGPT側の既存タスク設定等を限定的に記録する一方、Claude Code/Codexや顧客操作・納品を認定しない。Claude Code ACK（ID `1YV7vQ7ozy95QlizEX-hUCbSjXle-Cj1r`）は `RECEIVED`、反映未、ファイル/queue変更なし、gate BUSY・次回run待ち。いずれの状態も相互に代用しない。
+
+Clarify #6の進捗を更新する。対象folder直下にあったACK 64件の本文確認は完了した一方、folder外・別Driveの保存先検索、ACKの原指令との対応、各recipient側の全履歴/receipt/宛先確認は完了していない。したがって「#6の全ACK・全保存先・全受領証跡の確認」は未完了のまま。先の「64件すべての本文確認」が残件という記載は、本巡回の直下64件については解消した。
+
+その他の残件は維持する。Clarify #4の訂正commit/private ref全件inventory、#5既存7 jobの全履歴・receipt・宛先側監査、B04/B06の現owner/claimと注文・提供・受領・QA/受入の同一取引原票、item08 B01–B15の行別一次原典/正式locator/確認日/receipt/custodian、P210双方cutoff表の原版・訂正原典、P208/P209/P212/P283/P305等の権威ある訂正記録、Windows原票11群とCMD1020のissuer/実行/受領照合、B51通常laneの業務原票、P291のCORE後着収載、各後続cutoffと番号差の権威根拠は引き続き未取得または未確認。STOP・HOLD50維持。対外送信・応募・投稿・納品、判定変更・PASS格上げなし。未取得は推測で補完していない。
+
+**やりのこしたことは？（巡回459）** ACK直下64件の本文確認は完了。残るのは、別保存先とrecipient側全receipt/履歴の照合、#5全7 job、Clarify #4訂正/private refs、B04/B06とitem08の原票、P210訂正原典、Windows 11群/CMD1020、B51通常lane、P291 CORE後着収載と後続cutoff確認。P210 cutoff表不一致とClarify項目4は未解決。
