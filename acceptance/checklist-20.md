@@ -652,3 +652,7 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 巡回457同期メモ：6部門の文書・Git tuple照合のみで、業務証跡を追加取得していない。項目状態・判定は変更せず、PASS格上げなし。P210とClarify項目4は未解決のまま。後続refはSHA-only・本文未検証として区分（詳細は`codex/returns/build-out/patrol-457.md`）。
 最終再測定でB1 `4c45357638a6e9da005181dcafa849bb2a3df515` も前進。SHA-only・本文未検証としてcutoff外に分離。
+
+巡回458：指定6レーンの本文・parent・path/blobと457でSHA-onlyだった6件を照合。項目状態・判定変更・PASS格上げなし。P210・Clarify #4・P391/P390未解決、P386未検証。詳細は`codex/returns/build-out/patrol-458.md`。
+巡回458後続再測定でHQ/B51代替/商業refが前進。SHA-only・本文未検証としてcutoff外に分離し、判定根拠に加えない。
+巡回458最終コミット前にB1/B16/COREも進行。SHA-only・本文未検証としてcutoff外に分離、判定根拠に加えない。
