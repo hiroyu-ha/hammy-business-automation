@@ -12741,3 +12741,13 @@ CMD1020は `BLOCKED` 維持。根拠原本/適合attestation、issuer ACK、拒�
 CMD1020は `BLOCKED` 維持。根拠原本/適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。P433 commit subjectとP432記録内の群別表/独立P433本文欠落の不整合は未解決。P210 cutoff表不一致とClarify項目4（clarify-unknowns返却02項目4の文書矛盾）も未解決のまま保持し、訂正原典なしに変更していない。既存未送信キューには干渉していない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回471）** Windows原票群1〜11とprivate manifest/receiptの受領・群別照合、各群のhash/size/取得UTC/run-cycle/execution ID/snapshot-mapping確認、CMD1020証跡、P433/P432不整合の権威根拠、P210 cutoff訂正原典、Clarify項目4の矛盾解消根拠・訂正commit/private refs、P214/P283等の訂正根拠、owner/claim権威記録、既存7 jobのread-only履歴/receipt/監査/宛先照合・7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383後着HQ/B51本文の取得・照合が残る。
+
+## 巡回472 — 巡回471完了本文と原票群の継続照合
+
+作業開始時の `git ls-remote` による `codex/core-return` 先端 `792cb7e6c11bf6dafa0188ec39735fd8c4988cb1` は巡回471の報告SHAと一致し、fetch後のHEADも同一。直前の外部照会への回答は状況整理のみでGit更新を行っていないため、先端SHAは変わっていない。巡回471（P471）はP470 `6e9051d4bcab664fd743cc43e556bca225fc4f0b` の子で、変更pathは `codex/returns/core.md`、P471 tree上のblobは `5af71d3e053b65ad95382391334d4aef4702e0d9`。P471完了本文を実読し、親・path/blob、群別受領状態、CMD1020および未解決事項を照合した。P471 author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+Windows原票群1〜11を追跡したが、新しい原票・private manifest/receipt・受領記録は確認できない。operator bundle READMEはworkspaceへの原票未着、send-set READMEは手順・空様式のみで原票11群は未到着と記録している。よって群1 S01 deployment manifest/実bytes、群2 `stage0_runs` 2周期、群3 System/Application events 2周期、群4 verify issues/collection JSON/event・Action、群5 queue data/traceback/source/schema、群6 receiver verifier/source/version/issuer execution log、群7 CMD1020 rev3 local original、群8 CMD2342 original/issuer hash/body bytes、群9 claim・owner records、群10 FLEET-to-job/process mapping、群11 per-file retrieval metadata/private manifest・receipt/trust anchorは、すべて `Not retrieved`。受領数は未確認、群別照合は未了。hash/size/取得UTC/run-cycle/execution ID/snapshot-mappingも未取得のままであり、推測で補っていない。
+
+CMD1020は `BLOCKED` 維持。根拠原本/適合attestation、issuer ACK、拒否execution原票、receiver側確認は未取得。P433 commit subjectとP432記録内の群別表/独立P433本文欠落の不整合は未解決。P210 cutoff表不一致とClarify項目4（clarify-unknowns返却02項目4の文書矛盾）も未解決のまま維持し、訂正原典なしに変更していない。既存未送信キューには干渉していない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回472）** Windows原票群1〜11とprivate manifest/receiptの受領・群別照合、各群のhash/size/取得UTC/run-cycle/execution ID/snapshot-mapping確認、CMD1020証跡、P433/P432不整合の権威根拠、P210 cutoff訂正原典、Clarify項目4の矛盾解消根拠・訂正commit/private refs、P214/P283等の訂正根拠、owner/claim権威記録、既存7 jobのread-only履歴/receipt/監査/宛先照合・7日安定証跡、CORE item 16/19、Commercial tracker一次資料、B51通常laneの正規ref/本文/業務証跡、P383後着HQ/B51本文の取得・照合が残る。
