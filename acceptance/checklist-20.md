@@ -656,3 +656,7 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回458：指定6レーンの本文・parent・path/blobと457でSHA-onlyだった6件を照合。項目状態・判定変更・PASS格上げなし。P210・Clarify #4・P391/P390未解決、P386未検証。詳細は`codex/returns/build-out/patrol-458.md`。
 巡回458後続再測定でHQ/B51代替/商業refが前進。SHA-only・本文未検証としてcutoff外に分離し、判定根拠に加えない。
 巡回458最終コミット前にB1/B16/COREも進行。SHA-only・本文未検証としてcutoff外に分離、判定根拠に加えない。
+
+巡回459：指定6レーンの本文・parent・path/blobと458でSHA-onlyだった6件を照合。項目状態・判定変更・PASS格上げなし。開始時に進んでいた商業/CORE refは本文未検証として区分。P210・Clarify #4・P391/P390未解決、P386未検証。詳細は`codex/returns/build-out/patrol-459.md`。
+巡回459読了後に進んだHQ/B1/B51代替refはSHA-only・本文未検証としてcutoff外に分離。
+最終コミット前に事業16–50も進行。SHA-only・本文未検証としてcutoff外に分離。
