@@ -12991,3 +12991,21 @@ STOP・HOLD50を維持。対外送信・応募・投稿・納品なし。判定�
 STOP・HOLD50を維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得情報は補完していない。
 
 **やりのこしたことは？（巡回410）** 前記の未解決項目すべて。特に、候補保管先の中身の読み取り専用確認、原票の実名custodian/所管役割、各原票のversion・locator・timestamp・receipt/hash、関連レーン本文での完全tuple収載確認が残る。
+
+## 巡回411 — 巡回410照合とDrive一次記録の限定受入
+
+開始時 `git ls-remote --heads origin` の `codex/businesses-1-15-return` は `5860b07d4e22e44af559a565f51e362ef1d54f57` で、巡回410報告SHAと一致した。fetch後HEADも一致。巡回410 commitはparent `964882a28bddd1b3b66284e72eee708a821d4a28`、subject `Record patrol 410 follow-up`、対象返却ファイルblob `8d7942d2ef8c3f878bef6a732d67d1cadf964e32`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`。巡回410本文を実読し、これらをGit実体と照合した。
+
+巡回410で候補としていたDrive folder `1eeNU2cijLwcTHSSQ8U7BF3WQjJQL3Va6` を今回読み取り専用で5ページ列挙した。`manifest/drive-sources.md` の「contents not enumerated」はmanifest作成時点の記録として残し、現時点では列挙済みへ更新する。ただし列挙は原票の全件性や保存先全体の網羅を示さない。B04/B06に関して確認したのは次の公開境界に適した要約のみで、顧客情報・取引金額・個人データは返却へ転記しない。
+
+- **B04運用・HQ記録（取得済み、取引原票ではない）**：`20261128_0345_HQ_MASTER_DELTA_v29_B04私的採用候補`（Drive ID `1Yh87B39KAuc06d_xR5U2nXWFZn8k_LgxbEJ6TezwClw`、modified `2026-12-04T23:05:16Z`、取得したrevision `AHj4eMSffRCLAl1GR-Km914sQRgJSuwIiSZiKFYwVsEFQcdNnjCHjmiPQKT8xQ8XOtQ4j_h31qyxR6AW6MpiZ4pKJB0JfiCfYQ9vTFw4xB8`）と `20261128_B04_PUBLICATION_AND_ONBOARDING_v3`（ID `1Xen2SwBRK1boCrK8avGTUXn93OZvuWkbx1Od3ZV7R3E`、modified `2026-11-28T06:06:03Z`、取得revision `AHj4eMRlzXmNH_KEg0-kjvccjuiUJoqT5Z9_FSpw6kM5EANDWcqEn8L8fSlzYsFsw7tWp_tzjD6IbNSJpnl03IWZDP4gsQv_rubwzfqcEjo`）を実読。どちらもB04運用・原稿・過去状態の記録であり、現在の取引owner/claim、現注文、実購入者、提供receiptを示す原記録ではない。HQ記録も現行購入・売上・現claimをunknownとしている。現owner/claimは未確認。
+- **B06 QA（限定取得）**：`20261128_1020_B06_LIVE_ACCEPTANCE_v81.md`（Drive ID `1ijACB4eKWtFapewMAnGPfizeGG9F6v2L`、modified `2026-11-28T01:19:46Z`、取得revision `AHj4eMRshBU3OWHmtVpvcs7edPwOSc7iK8t40cdVfR0Jl-ce76KBKHUcK_PfZu0AVoZYOHut2FNfkxT_3v9JA7Lm3cdO9FAo92M`）を実読。記録は公開購入入口からゲスト購入フォームまでの非破壊QAを示す一方、決済・購入・有料本文の実配信・売上・返金・入金は未確認と明記する。従ってQA/入口確認は一部取得済みだが、B06の実取引、現owner/claim、注文から受領・QAまでの一連の原票は未取得。
+- **最新HQ横断記録**：`20261128_1645_HQ_MASTER_DELTA_v42_E承認入力結合と取引受入`（Drive ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`、modified `2026-12-05T02:50:23Z`、取得revision `AHj4eMRLq4tdt3bJgXG5b4V1LjIQhIfKflkjEmu3HTAPY2Ki9S9B5r8uF8I9NMf3NFsAsKiF9zyFj--bCJAdufjfJ7kS4Rbv6SwNdjoN6qw`）のB04/B06関連記述を限定読取。現購入・売上・claimの新原票が未取得である点、B04/B06の購入入口を既存実績として再計上しない点を確認した。文書はHQ集約であり、個別注文/receiptや実名ownerの代用ではない。
+
+P210・Clarify #4・item08の限定Drive検索も実施。`P210` / `P210 cutoff` 検索では表のcutoffを訂正する時刻付き原典は得られず、上がったP210名の旧資料は別件で対象と一致しない。`Clarify 4 correction` 検索では訂正commit/private ref全件inventoryに該当する根拠は得られなかった。`private ref inventory` の結果に同名の古いメモがあったが、内容・対象は本件inventoryと確認できず、証拠として採用しない。`item08 B01 B15`、`B08 latest source`、`business 8 primary source` 検索でもB01–B15の行別最新原典として特定できる記録は得られなかった。これらはDrive検索語・アクセス可能範囲での結果に限り、全保存先に存在しないことを証明しない。
+
+更新後の状態：B04/B06では運用記録とB06入口QAを区別して取得済みとし、取引・現owner/claim・注文/提供/受領receiptは未取得。P210 cutoff不一致とClarify項目4は未解決、訂正原典・private ref inventory未取得。item08 B01–B15の行別原典・正式locator・確認日・receipt・実名custodianは未取得。Windows原票11群/CMD1020は`BLOCKED`維持。P214/P283/P305訂正原典、P386完全tuple、B51通常lane、P291 CORE後着収載、P383–P411後続cutoff、既存7 job全履歴/receipt/宛先側照合、Clarify #5/#6全証跡、CORE item 16/19、Commercial trackerは今回実読しておらず未確認のまま。開始時に他レーンの本文・path/blobも取得していないため、後続収載を推定しない。
+
+STOP・HOLD50を維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。新規task/設定変更なし。未取得項目は推測で補っていない。
+
+**やりのこしたことは？（巡回411）** P210訂正原典とClarify #4 private ref全件inventory、Clarify #5/#6全証跡、B04/B06現owner/claimおよび取引原票一式、item08 B01–B15原典/locator/確認日/receipt/custodian、Windows原票11群とCMD1020、P214/P283/P305訂正原典、P386完全tuple、B51通常lane、P291 CORE収載、P383–P411後続cutoff、既存7 job、CORE 16/19、Commercial trackerが残る。B06入口QA記録は取得したが、実購入・配布を示す証拠ではない。
