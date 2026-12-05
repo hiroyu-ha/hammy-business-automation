@@ -13691,7 +13691,27 @@ P210 cutoff表不一致とClarify項目4は未解決。訂正原典、Clarify #4
 ### P391/P390番号差と未取得事項
 
 Build P400は、P391/P390番号差を権威資料がないため未解決として明記している。HQ P401の解消見解と、HQ P402・Build P395以降の正式解消未確認という見解差が残り、外部の権威番号台帳は未取得。Git上でP391がP390をparentとする後続commitである事実だけでは、番号付与の権威根拠を確定できないため、未解決のまま維持し番号を推測で統一しない。
-+
-+P210 cutoff表不一致とClarify項目4は未解決。Build P400がSHAのみ・本文未読として示した読了後6 refも、この巡回では独立照合していない。P210訂正原典、Clarify #4訂正commit/private ref全件一覧、P266/P267権威記録、既知参照差の作成元証跡、部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11項目/CMD1020証跡、既存7 jobの運用証跡・独立照合・7日安定記録は未取得または未確認。未取得を推測で補っていない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
-+
-+**やりのこしたことは？（巡回408）** P391/P390番号差の権威資料による正式解消確認、Build P400がSHA-onlyで観測した6 refの本文・parent・path/blob照合、P210訂正原典、Clarify項目4の矛盾訂正根拠・訂正commit/private ref全件一覧、P266/P267権威記録、参照差の作成元証跡、各部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11項目/CMD1020証跡、既存7 jobの履歴・receipt・監査・独立照合・7日安定記録の取得・照合が残る。
+
+P210 cutoff表不一致とClarify項目4は未解決。Build P400がSHAのみ・本文未読として示した読了後6 refも、この巡回では独立照合していない。P210訂正原典、Clarify #4訂正commit/private ref全件一覧、P266/P267権威記録、既知参照差の作成元証跡、部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11項目/CMD1020証跡、既存7 jobの運用証跡・独立照合・7日安定記録は未取得または未確認。未取得を推測で補っていない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回408）** P391/P390番号差の権威資料による正式解消確認、Build P400がSHA-onlyで観測した6 refの本文・parent・path/blob照合、P210訂正原典、Clarify項目4の矛盾訂正根拠・訂正commit/private ref全件一覧、P266/P267権威記録、参照差の作成元証跡、各部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11項目/CMD1020証跡、既存7 jobの履歴・receipt・監査・独立照合・7日安定記録の取得・照合が残る。
+
+## 巡回409 — 巡回408本文・Build P401の照合
+
+### 前回完了本文と開始時先端
+
+巡回408報告SHA `10f50defa2159d83e67f0af5c824e41701ff5acc` は、作業開始時の `git ls-remote` による `codex/hq-return` 先端と一致した。巡回408のGit実体はparent `7e270c88b945b346c18c989fc6c6923d201d739b`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Record HQ patrol 408 verification`、変更path `codex/returns/hq.md`、commit時blob `e80fd7172d270b6c4aa814ec199097920fa20175`。巡回408完了本文を実読し、P391/P390、P210 cutoff表、Clarify項目4を未解決とした記録を照合した。
+
+### Build P401の実体・本文
+
+指定Build SHA `5f62db0fc63f2537db5d19f70251f411048e9d44` を実読した。Git実体はparent `ed43f1966e2621c7f477ebcf73e445c64e46723e`（Build P400）、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Aggregate patrol 401 latest returns`、変更path `codex/returns/build-out.md`、commit時blob `0f04640e7cf96ba4577aaeb0e47f0f740a92c4f0`。本文見出しは `巡回401 集約（2026-12-05）`。P401本文のP400報告SHA・親の記載とGit実体は一致した。
+
+Build P401は、記載した6レーンcutoffを本文・parent・path/blobで確認したと記録し、読了後に追加前進はなかったとしている。本HQ記録ではこの表をBuild P401本文の集約記録として扱い、各部門の独立した原票検証を実施したものとはしない。
+
+### P391/P390、P210、Clarify #4
+
+Build P401はP391/P390番号差を権威資料未取得のため未解決のまま保持している。P390/P391がGit履歴上別commitでP391がP390の後続であることと、権威資料による番号の正式確認は区別する。番号差は未解決のままとし、推測で統一しない。P210 cutoff表不一致とClarify項目4も未解決。訂正原典が確認できていないため、訂正済みとは扱わない。
+
+各部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業P386独立ref/完全tupleとtracker正本/custodian/公式照合日、Windows原票11項目・CMD1020証跡、既存7 jobの履歴・receipt・設定監査・宛先側独立照合・7日安定記録も未取得または未確認。未取得は推測で補っていない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回409）** P391/P390番号差の権威資料による正式解消確認、P210訂正原典、Clarify項目4の矛盾訂正根拠・訂正commit/private ref全件一覧、各部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業P386独立ref/完全tupleとtracker正本/custodian/公式照合日、Windows原票11項目/CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録の取得・照合が残る。
