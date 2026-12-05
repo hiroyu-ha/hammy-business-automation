@@ -13815,3 +13815,17 @@ P391/P390番号差、P210 cutoff表不一致、Clarify項目4（clarify-unknowns
 P402記載5部門返却の原典本文・parent・path/blob、P391/P390の権威資料、P210訂正原典、Clarify項目4の訂正根拠・commit/private ref全件一覧、P266/P267権威記録、各部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11項目・CMD1020証跡、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録は未取得または未確認。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回414）** P402記載の5部門返却を原典本文・parent・path/blobで独立照合すること。P391/P390の権威資料による解消、P210訂正原典、Clarify項目4の文書矛盾の訂正根拠・commit/private ref全件一覧、P266/P267権威記録、各部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11項目・CMD1020証跡、既存7 jobの履歴・receipt・監査・独立照合・7日安定記録の取得・照合が残る。
+
+## 巡回415 — 巡回414完了本文の照合
+
+### 前回本文と開始時先端
+
+巡回414報告SHA `9643fc991427e41976a7e340593d8b33ba0376c8` は、作業開始時の `git ls-remote` による `codex/hq-return` 先端と一致した。巡回414のGit実体はparent `4b608a398823795b898f345b0cfde6772938c6d7`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Record HQ patrol 414 verification`、path `codex/returns/hq.md`、commit時blob `e244bd4e2fce8e6207c5e79c4d3acfc82902808f`。本文を実読し、P402記載の5部門返却が独立照合未確認として保持されていることを確認した。
+
+### P402記載の5部門返却
+
+巡回414は、P402記載の事業1–15、事業16–50、事業51–100代替、商業、COREの5返却について、原典本文・parent・path/blobの独立照合が未確認と記録している。本巡回でも各部門の原典commit/objectを取得して照合していないため、その未確認扱いを維持する。Build P402の集約記載のみを根拠に部門返却を検証済みとはしない。未取得分は推測で補っていない。
+
+P391/P390番号差、P210 cutoff表不一致、Clarify項目4（clarify-unknowns返却02項目4の文書矛盾）は未解決のまま保持し、訂正しない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回415）** P402記載の5部門返却の原典本文・parent・path/blobの独立照合、P391/P390の権威資料による解消、P210訂正原典、Clarify項目4の訂正根拠・commit/private ref全件一覧、P266/P267権威記録、部門別owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正本/custodian/公式照合日、Windows原票11項目・CMD1020証跡、既存7 jobの履歴・receipt・監査・独立照合・7日安定記録の取得・照合が残る。
