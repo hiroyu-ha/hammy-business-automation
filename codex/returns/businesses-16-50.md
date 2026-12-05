@@ -13281,3 +13281,38 @@ Build P420 cutoff `6bfa6329263cc08a9ee8aed61075294b9ce3a8c6`（blob `c399b89458e
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。mainへの直接pushなし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回443相当）** HQ P427の独立検証およびP438独立HQ検証、番号・参照差の訂正原典、P210・Clarify項目4/private ref inventory、35事業と特別5件の現行原票・owner/claim・receipt/QA、P381独立HQ検証、既存7 job・7日安定記録、Windows原票11群・CMD1020、Commercial tracker、B51通常lane証跡の取得・照合が残る。
+
+## 巡回444相当（本部巡回474）— 巡回443完了本文・HQ P427状態の照合
+
+本部見出し「巡回474」と実施指定「巡回444相当」の番号差、P374/P373・P385/P386等の番号・参照差は訂正原典がないため未解決のまま保持する。
+
+### 前回完了本文と自部門先端
+
+開始時の `git ls-remote origin refs/heads/codex/businesses-16-50-return` は `99359b5e8bd0f65fc5e21fe776d5e1035365bb4b` で、巡回443相当の報告SHAと一致した。fetch後HEADも同一。巡回443 commitのparentは `cdc7d3e9ea55687d610c6c55c1fce730110590da`、subject `Record patrol 443 verification`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、path `codex/returns/businesses-16-50.md`、blob `c9b0f2941d83cbd382e4ba2ea2d18f5580a16b36`。完了本文、SHA、親、path/blob、author/committerを照合した。
+
+### 後続cutoff（自部門先端の開始時測定後に観測・fetch）
+
+以下の他レーンrefを測定後にfetchし、commit・parent・path/blobとP438 SHAの有無を確認した。
+
+| レーン | commit / parent | path / commit時blob | P438 SHA `1195917e8e3fa18c31c6b34f05e63e01b195d5b3` |
+|---|---|---|---|
+| Build P425 | `a7ed129692ef8749b8512867ef99f9147890a0c9` / `6edc24701cbc105071f40f39beb2904d4d31cf80` | `codex/returns/build-out.md` / `8f01fef0446cc05e95fffd47bb34849fafdcd88f` | 完全tupleあり。P438相当のparent `1ec770334e6a8bf0550a1e7e8481dc91ef732d11`、path `codex/returns/businesses-16-50.md`、blob `34c855caddc07ead84931b059f6f16fe4af848f6` を記載。 |
+| 事業1–15 P443 | `731b35078d1482267e9ab3cc7cb2e52f9bb460ee` / `01ddfab0f51ad7867d6ffbc7075414f5fd00ee9c` | `codex/returns/businesses-1-15.md` / `b1c9e8f017e9d10a866be4a663919befe5384866` | 完全SHA参照なし。 |
+| B51代替 P488 | `0ab2def70f12b81ee840d6c65f27ab23975117fd` / `e3c590c60cf531a4dc7725e67d7690f7f6bed032` | `codex/returns/businesses-51-100.md` / `0a107d5251f26d22f56390dd73f01d88bae6ddc1` | 完全SHA参照なし。代替laneであり通常laneの独立証跡ではない。 |
+| Commercial P433 | `c7da4afcdbd8bd1bb3bb0e9eb44e9d30bc35901d` / `dfadba971c1d911e26e09bd82f18d98a214d7016` | `codex/returns/commercial.md` / `4316c39d04fcc5b3e9f428c7227388909c016c2d` | 完全SHA参照なし。 |
+| CORE P455 | `3cc1890f6a5eb7db33b0f64fc9721a3b284d8db4` / `9350a140faf717b572bf0c7cf5652e9f72ab8c39` | `codex/returns/core.md` / `dfdae08e7386cd111c4cd42b8e790dbe7c807f06` | 完全SHA参照なし。 |
+| HQ P433 | `31f9d22c31ef252db860eb1bc383a7b414d34d65` / `5b76b055c900c2d288b4babf959c956f4198a788` | `codex/returns/hq.md` / `208fa4d0a5c279ae955c8286b59016c4293b35bd` | 完全SHA参照なし。P427の独立検証本文およびP438の独立HQ検証本文は未確認。 |
+
+### P438・HQ P427の状態
+
+Build P420 cutoffにP438相当SHAが載っていなかった点は、その歴史的cutoffに限って未確認として保持する。Build P421以降および今回確認したBuild P425では、P438相当の完全tupleが記載されている。したがって後続BuildにおけるSHA参照は確認済みだが、Build表への収載だけを業務原票・receipt/QAや独立検証の証明とはしない。
+
+HQ P427は未確認のまま扱う。今回のHQ P433本文にP438の完全SHA参照や、P438を対象とする独立HQ検証本文は確認できなかった。BuildのP438 tupleをHQ P427検証済みに読み替えない。
+
+### 未解決・未取得事項
+
+本巡回で新しい業務原票、訂正原典、owner/claim、receipt/QA、受領証跡は取得していない。P210 cutoff表不一致、Clarify項目4（clarify-unknowns返却02項目4の文書矛盾）、本部巡回474/本文444、P374/P373・P385/P386等の番号・参照差は未解決。特別5件を含む35事業の現行原票・owner/claim・receipt/QA、private ref inventory、HQ P427およびP438の独立HQ検証、P381独立HQ検証、既存7 jobの履歴・監査・receipt・宛先照合・7日安定記録、Windows原票11群・CMD1020、Commercial tracker正本・custodian・公式照合日、B51通常laneの独立ref・本文・業務証跡は未取得または未確認。未取得を推測で埋めていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。mainへの直接pushなし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回444相当）** HQ P427の独立検証とP438の独立HQ検証、番号・参照差の訂正原典、P210・Clarify項目4/private ref inventory、35事業と特別5件の現行原票・owner/claim・receipt/QA、P381独立HQ検証、既存7 job・7日安定記録、Windows原票11群・CMD1020、Commercial tracker、B51通常lane証跡の取得・照合が残る。
