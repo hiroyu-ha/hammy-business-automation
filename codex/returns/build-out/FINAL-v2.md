@@ -6335,3 +6335,4 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 最終コミット前に事業16–50 `7ac2457b316843e32ad6a9edcd686ef1e2902f30` も進行。SHA-only・本文未検証。
 
 巡回461：Build先端`310925a14002a456de415ee3ddb100fd1dae92c3`は巡回460報告と一致。指定6レーン本文・parent・path/blobを照合し、460でSHA-onlyだったB51代替本文を確認済みに更新。強化14非該当。P210・Clarify #4・P391/P390・P466/HQ差・B51代替表記差は未解決。P386未検証、Windows原票11群未取得、CMD1020 BLOCKED。読了後進行なし。STOP/HOLD50、判定変更なし。詳細は[巡回461](patrol-461.md)。
+巡回462：巡回461報告`3fca4fe3742c82ad3be3b619c1b75f824ca37c1f`と開始時Build先端一致。指定6レーンのcommit/parent/path/blob・本文を照合し、461でSHA-onlyだったHQ/B1/B51代替も本文確認済み。強化14非該当。P210・Clarify #4・P391/P390・P466/HQ差未解決、P386未検証、通常B51・Windows原票11群未取得、CMD1020 BLOCKED。詳細は[巡回462](patrol-462.md)。
