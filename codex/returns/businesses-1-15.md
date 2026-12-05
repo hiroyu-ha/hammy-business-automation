@@ -13640,3 +13640,15 @@ CMD1021の適用ACK・全保存先検索、Clarify #4訂正commit/private ref in
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回463）** B04/B06の取引原票とowner/claim、item08 B01–B15の行別一次原典、Clarify #4/#5/#6の証跡、P210等の訂正原典、Windows原票11群/CMD1020・CMD1021の照合、B51通常lane、P291のCORE後着収載と後続cutoffが未取得・未確認。Shufti側の回答/到達も未確認。外部案件自動化は一時停止中で、再開していない。P210 cutoff表不一致とClarify項目4は未解決。
+
+## 巡回464 — 巡回463本文照合・自動化停止記録の正確化
+
+開始時の `git ls-remote origin refs/heads/codex/businesses-1-15-return` は `64002f8f0f1244ffc80f23dbfc43c7fc69ccec0a`。巡回463完了本文の報告SHAと一致し、fetch後のHEADも同じ。巡回463 commitのparentは `1994fc4fee865bf7102404c7c0b662279cb22ce9`。巡回463完了本文およびそのcommitが変更した返却ファイルを実読・照合した。identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+巡回463の自動化停止は巡回463の指示・作業によるものであり、巡回464の指示または作業による変更ではない。巡回463本文の当該記録を正確に再掲する：「『対外送信なし』を守るため、応募・納品を行う既存自動化1件を一時停止し、readbackで paused を確認しました。新たな外部送信はしていません。」「自動化は停止中で、再開していません。」
+
+巡回463のタスクカード表示は「Paused 次回実行 12/6 9:00 AM」。巡回464で同じ既存task（`6b05ba93e590819189c44d2e0b766710`）をread-only peekした結果も `is_enabled=false`、schedule status `paused`、next_run_time `2026-12-06T09:00:00+09:00`。従って09:00はカード/APIに残る予定時刻の表示であり、paused状態を「再開済み」や「実行された」と解釈しない。巡回464では自動化の設定を変更・再開せず、対外送信・応募・投稿・納品も行っていない。
+
+STOP・HOLD50を維持し、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。B04/B06の取引原票とowner/claim、item08 B01–B15の一次原典、Clarify #4/#5/#6の証跡、P210等の訂正原典、Windows原票11群/CMD1020・CMD1021の照合、B51通常lane、P291のCORE後着収載・後続cutoff、Shufti側の回答/到達は引き続き未取得または未確認。推測による補完はしていない。
+
+**やりのこしたことは？（巡回464）** B04/B06原票、item08行別原典、Clarify #4/#5/#6証跡、P210等の訂正原典、Windows原票/CMD1020・1021、B51通常lane、P291後着cutoff、Shufti側回答/到達が未取得・未確認。taskはpausedのままで、予定時刻表示を実行済みと誤認しないこと。P210 cutoff表不一致とClarify項目4は未解決。
