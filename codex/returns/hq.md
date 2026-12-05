@@ -13240,6 +13240,52 @@ P210 cutoff表不一致とClarify項目4は未解決。P210訂正原典、Clarif
 
 **やりのこしたことは？（巡回392）** P210訂正原典、Clarify項目4訂正commit/private ref全件一覧、P266/P267の権威記録と参照差の作成元証跡、部門別owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正規情報、Windows原票11群/CMD1020証跡、既存7 jobの運用証跡・7日安定記録の取得と照合が残る。
 
+## 巡回393 — 巡回392本文・P386記載・最新返却のGit照合
+
+### 前回完了本文と開始時先端
+
+開始時 `git ls-remote` の `codex/hq-return` は `be05cf1237a94aa6b1bed5c7e2c13df608e5a040` で、巡回392の報告SHAと一致した。fetch後も同一。対象commitはparent `6f8ba89d7b44dfa629e7d070b03dd131fbbe0e31`、subject `Record HQ patrol 392 verification`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、変更path `codex/returns/hq.md`、commit時blob `b1bd70ff192c972f6c437b3de9a213a75a3e9f16`。巡回392完了節を実読し、Git実体のparent・path/blobと照合した。
+
+### 開始cutoff — 各レーン先端
+
+開始時に測定した先端をfetchし、commit本文、parent、変更path/blobを確認した。各返却の本文も実読した。
+
+| レーン／commit | parent | path / commit時blob | 照合結果 |
+|---|---|---|---|
+| Build `f2964c6029b9ef38a1b5215d314edc7786ecf0f8` | `ff09a00318305f741f2f22ad953f99465966c147` | `codex/returns/build-out.md` / `8bfda0b96019e5807f1d8bec539563c69b52c177` | subjectは `Record patrol 385 post-read ref movement`。Build先端はP385後読記録。本文内の後続部門SHAはSHA-only記載で、部門本文の独立照合とはしていない。 |
+| HQ `be05cf1237a94aa6b1bed5c7e2c13df608e5a040` | `6f8ba89d7b44dfa629e7d070b03dd131fbbe0e31` | `codex/returns/hq.md` / `b1bd70ff192c972f6c437b3de9a213a75a3e9f16` | 巡回392完了本文とGit tupleを照合。 |
+| 事業1–15 `e7f1475f9a7b4030ff5b6b99aff0e2712237bd1d` | `c12cdf952501596db8bf0fee29f3ec08075b68ba` | `codex/returns/businesses-1-15.md` / `e855e56324fea95a5b5f45fa9698a00271b741f1` | subject `Record patrol 403 verification`。本文はP402検証と残件を記録。業務原票・owner/claim・receipt/QA等は未取得/未解決。 |
+| 事業16–50 `825917e7a4f31a819a903c3b36ea06281e9989b2` | `74c26c24aa3bab53deff86f78a0eebe27cef05f7` | `codex/returns/businesses-16-50.md` / `327f12bcc438b2d98edecfc040938b2fea53c61c` | subject `Record patrol 403 completion verification`。番号差と一次原票等は未解決/未取得。 |
+| 事業51–100代替 `de029d05b7a353928dec5307b19d59ecc1215b45` | `11e3bab514cc63250c1cc2edeada551752b30c61` | `codex/returns/businesses-51-100.md` / `05edbbec58d33fb2cd561154abfd94c93d9e39f3` | subject `Verify patrol 447 return in patrol 448`。代替レーンのP447照合記録。通常レーンのref・本文・業務証跡は未確認。 |
+| 商業 `72655bf9d1bd31ab2f3a7d3fd31f72b7191fa176` | `7c57f9275f1b0ea34352267c5d8950a9c29ec689` | `codex/returns/commercial.md` / `f4e3050d554994511fbf993426d75cc39b9d5259` | subjectは巡回393、本文見出しは巡回394。番号差をそのまま保持。tracker正本・custodian・公式照合日原票は未取得。 |
+| CORE `c13c6168eb5526a994c1d4981152c73a2fc2d577` | `ec25d51788509cabce0abf35c96ac62e21af5586` | `codex/returns/core.md` / `d55151dccef0b29dbbde2fae124e7527a2d0ed9d` | subjectはWindows intake状況を含む検証。原票11群・独立receiptは未確認、CMD1020は `BLOCKED`。 |
+
+### P386の開始cutoffと後着を区別
+
+開始時の `codex/build-out` 先端は `f2964c6029b9ef38a1b5215d314edc7786ecf0f8` で、Git subjectはP385のpost-read ref movement。開始時点でBuild P386集約commitは `ls-remote` 先端に存在せず、P386はそのcutoffでは未検証・未解決とした。巡回392本文・Build P385後読記録が `f296...` をP386相当として扱った記載は、commit本文のsubjectと一致しないため訂正する。別レーンの商業P386 `b772f06f5a3f9da7226a530704e652e5e0eb0daa`（`Record patrol 386 verification`、`codex/returns/commercial.md`）とは混同しない。
+
+開始cutoffを読了した後、Buildが `aeb5ff2d7a7389eb75433d202f832947af1f45f0` へ進んだことを別測定し、fetchして後着として実読した。これはparent `f2964c6029b9ef38a1b5215d314edc7786ecf0f8`、subject `Aggregate patrol 386 latest returns`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、path `codex/returns/build-out.md`、blob `59e226aa49fd00d91a57acc7bf292a895cc260d4`。P386集約本文とGit tupleを照合した。よってBuild P386は後着cutoffで確認済みだが、開始cutoff時点で存在したかのようには扱わない。Build P386本文内で部門返却にSHA-onlyとされたrefは、その記載だけでは本文・parent/path/blobの独立検証を代替しない。
+
+### 開始後の部門後着cutoff
+
+開始cutoff読了後に再測定で先端が進んだ部門refをfetchし、それぞれ別cutoffとして本文・Git tupleを照合した。
+
+| レーン／後着 | parent | path / commit時blob | 実読結果 |
+|---|---|---|---|
+| 事業1–15 `d64583359e0bfabf88d18e4ec81f4947cab05b3d` | `e7f1475f9a7b4030ff5b6b99aff0e2712237bd1d` | `codex/returns/businesses-1-15.md` / `1a05a03880835373c8556407c9fad384d2e29ccb` | subject `Record patrol 404 verification`。前cutoff後の照合記録を確認。新しい一次原票・receipt等は確認できず。 |
+| 事業16–50 `2c97589b5ad7c9e373761250819de19fe508bca6` | `825917e7a4f31a819a903c3b36ea06281e9989b2` | `codex/returns/businesses-16-50.md` / `7fe8d0a69f8c60b1bdc257baa3bad3492b3e7e36` | subject `Record patrol 404 completion verification`。番号差・P210/Clarify #4、事業別原票等は未解決/未取得。 |
+| 事業51–100代替 `a756ad3d2cc60fd5ac0eb4b716b575329863ac80` | `de029d05b7a353928dec5307b19d59ecc1215b45` | `codex/returns/businesses-51-100.md` / `0fa38353d54bf036e46665fa322eea3271c38f5d` | subject `Review patrol 448 return in patrol 449`。代替laneの照合記録。通常laneは未確認。 |
+| 商業 `f0bd38b11b454746e8d7677d9ed6239625994820` | `72655bf9d1bd31ab2f3a7d3fd31f72b7191fa176` | `codex/returns/commercial.md` / `4c3d2ca22d11aea07e274aca46261511513788c8` | subject `Record patrol 394 self-audit`。tracker正本・custodian・公式照合日原票は未取得。 |
+| CORE `273027bb00d28364b4d653679900b1e0b2565f39` | `c13c6168eb5526a994c1d4981152c73a2fc2d577` | `codex/returns/core.md` / `62d063bc5f91c8b74269ccea52d860c2fc9c4661` | subject `Verify patrol 415 and intake status`。Windows原票11群・receiptは未確認、CMD1020 `BLOCKED`。 |
+
+この後着読了後の `git ls-remote` ではBuild `aeb5ff2d7a7389eb75433d202f832947af1f45f0`、B1 `d64583359e0bfabf88d18e4ec81f4947cab05b3d`、B16 `2c97589b5ad7c9e373761250819de19fe508bca6`、B51代替 `a756ad3d2cc60fd5ac0eb4b716b575329863ac80`、商業 `f0bd38b11b454746e8d7677d9ed6239625994820`、CORE `273027bb00d28364b4d653679900b1e0b2565f39`、HQ `be05cf1237a94aa6b1bed5c7e2c13df608e5a040` を観測した。これらは今回読了した先端と一致し、当該再測定時点で追加前進はなかった。事業51–100通常レーンは未確認。
+
+### 未解決事項と運用境界
+
+P210 cutoff表不一致とClarify項目4の文書矛盾は未解決で、訂正原典・訂正根拠・private ref全件一覧は未取得。P266/P267の権威時点記録と既知参照差の作成元証跡、各部門のowner/claim・業務原票・receipt/QA、事業51–100通常レーン、商業trackerの正規所在/custodian/公式照合日原票、Windows原票11群とCMD1020のissuer/execution/receiver証跡、既存7 jobの履歴・receipt・監査・宛先側独立重複照合・7日安定記録も未取得または未確認。原票の所在・持ち主は根拠なしに補っていない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。モデル・設定の変更なし。
+
+**やりのこしたことは？（巡回393）** P210訂正原典とcutoff差の解消、Clarify項目4の矛盾訂正・訂正commit/private ref全件一覧、P266/P267権威記録、参照差の作成元証跡、各部門owner/claim・業務原票・receipt/QA、B51通常レーン、商業tracker正規情報、Windows原票11群/CMD1020、既存7 jobの履歴・receipt・監査・独立重複照合・7日安定記録の取得・照合が残る。
+
 ### 読了中に進んだ後着cutoff
 
 開始cutoffの返却読了後、再測定で次の5レーンが進んでいたため、後着としてfetchし、本文・parent・path/blobを別に照合した。
