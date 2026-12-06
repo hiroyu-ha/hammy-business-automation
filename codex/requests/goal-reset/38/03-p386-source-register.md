@@ -13,6 +13,24 @@ P386原票リストは、**公開Gitで追跡できる参照・記録と、足�
 | 後続取得B51通常返却 `971ebe9e0238c554049a68a2a398a56ae51ec63b`、parent `7ff6f5edf9899c4cf44c902d3ca96851ddf50a63` | `codex/returns/businesses-51-100.md` のblob `53f25fa44bf1d683dbef67af6d6c222ac145b528` は商業P386の独立検証未確認と記す。 | B51文書の記述を照合したもの。業務原票の独立確認ではない。 |
 | 現在取得B51通常返却の代替文書 | `codex/returns/businesses-51-100-alt.md` のblob `1ca47d53fefc5d54b9ead490371cf4d63c5df084`。 | 履歴上の公開Git文書。非公開原票・業務システムを含まない。 |
 
+## 巡回555の各レーン最新cutoffと候補記録の区別
+
+今回指定されたrefを開始時に個別に `git ls-remote` し、開始先端は実測値を採用した。B51通常laneは指示文の `8c30ae445690ac82dd5dae14c9f6fe6d03a51b1f` ではなく `9c9c82e23f9eef59eeffa93e47e84a4ea0a906cc` が実測先端だった。fetch後、次の最新返却文書を確認した。
+
+| ref・実測commit | path — blob | P386/原票locatorへの関連 |
+|---|---|---|
+| Build `f890fe1d84bad9da62dfa59945ed9c71460fa4ec` | `codex/returns/build.md` — `3f6aa8bb4e23f8f722549fc38de68feb154b0619` | 集約記録。確認対象ではP386業務原票locatorを確定する一次資料は見つからず、既知未取得を維持。 |
+| HQ `6ceb3075a40846f83506b54fa07dc4a19b7f6584` | `codex/returns/hq.md` — `16f7a128f3ef63e4db390bff00390db670666c58` | P386/tracker証跡、owner/claim・業務原票・receipt/QAを未取得事項として維持。個別locatorなし。 |
+| B1–15 `0f726cc2c9544e0c51d7e5428e7fed000332a1de` | `codex/returns/businesses-1-15.md` — `6a62f0140136d7c2e525a1417b75926ac95f08ca` | P386/tracker証跡・一次原典を未取得として維持。対象対応表なし。 |
+| B16–50 `8eb504d55df131fc23f049167f45d303e4513ffb` | `codex/returns/businesses-16-50.md` — `277722df5ea91225e629b9bef70b46a17793e099` | P386/tracker証跡・独立業務原票を未取得として維持。対象対応表なし。 |
+| B51通常 `9c9c82e23f9eef59eeffa93e47e84a4ea0a906cc` | `codex/returns/businesses-51-100.md` — `a4ce3f9d1f94187f67e866dffcb5422efc873a89` | 巡回610相当はgoal-reset/42の承認資料・14件明細/割当・実宛先を未取得と記録。商業P386の独立検証も未確認。 |
+| CORE `31966004af1e01a86091e69a11b22ae37c7b1abe` | `codex/returns/core.md` — `cecc2b46a6530f7faee70921b0f61396cbe93a0c` | P386/tracker/公式照合日、owner/claim・業務原票・receipt/QAを未取得として維持。個別locatorなし。 |
+| handover index `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | `acceptance/checklist-20.md` — `514cb2937abfe97c96c8954e0a4540049bb1ca8c` | checklist判定の文書であり、P386原票index/locatorではない。 |
+
+B51通常返却の巡回610相当は、宛先未確定の保持者照会6本について、候補役割と不足原票を事業ID別に記録する。候補項目はB63（v54/v69/v78の適用決定、doc_convert原票・受入）、B86（v40継承/v41改版/v43判断、QA/独立受入）、B96（v43判断、audit96_v26とqueue v34の対応、実環境受入）、B97（v50正式適用/受入、commit/tag/hash）、B73（OpenAPI・外部参照版、adapter/配備対応、独立QA/受入）、item08の対象行と一次記録である。必要な持ち主役割はHQ事業owner台帳管理者と各項目のdoc_convert/QA/受入/API/運用記録管理者、item08各行の一次記録管理者とされる。
+
+同文書は `goal-reset/42` の14件明細を未取得としており、これら候補をP386の「5事業」へ結ぶ正式対応表は示していない。したがってB63等をP386対象と確定せず、P386原票との対応は未取得のまま扱う。この参照は不足物と責任役割を一段具体化する手掛かりであり、正規locatorや実担当者の確定ではない。
+
 ## 未取得原票と必要な持ち主（役割）
 
 氏名・実際の割当先はいずれも未取得。以下は必要な責任役割であり、実在人物や宛先を確定した記載ではない。

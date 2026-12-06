@@ -1899,3 +1899,32 @@ HAMMY-MONEY-001のゴールピン：対象事業1件で証跡付き実入金を�
 HAMMY-MONEY-001ゴールピン：自動でお金を稼ぐマシーン。対象事業1件でまず月5万円、最終的に事業単体で月20万円、本人労力10〜15%。今回のレジスター整備は、案件数・売上・実入金・目標達成を証明しない。公式最新照合日は未取得のまま。商業P386は未検証のまま維持する。2本の請求票・本レジスターは未送信。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブ変更なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。
 
 **やりのこしたことは？（巡回554）** 実担当者・権限・承認済み経路の特定、正規locatorを伴うP386対象5事業/item08全50件の原票、owner/claim・tracker/ACL・公式照合date/audit、受注から実入金までの原票およびreceipt/QAの取得と独立照合。B51通常lane/P300、Windows原票11群/CMD1020、7 jobの監査・receipt・7日安定記録も未取得。公式最新照合日は未取得、P386未検証。P210・Clarify項目4・参照差の原典/訂正記録も未取得。
+
+## 巡回555 — P386対象原票・正規locatorの横断照合
+
+巡回554の完了報告SHA `80b96d93e21aa6fb718f3a5a597c44924ee6cb1b` は、今回開始時 `git ls-remote` 実測値およびfetch後HEADと一致した。巡回554 commitのparentは `afa02e262f3aaf1fd198270e954851678fe54124`、subject `Record patrol 554 P386 source register`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。完了本文とGit実体を再読し、変更path/blobは `codex/returns/commercial.md`=`ff1303c9235208b97f6e223b49ea4c33ba730220`、`codex/returns/commercial-owner-handoff.md`=`71b73b7072240caec8e8879fde662af929fe9c06`、`codex/requests/goal-reset/38/03-p386-source-register.md`=`fc8447ae84e723592fff0d8c05bbcf4337a76aed`。報告SHA・parent・path/blobの照合に不一致なし。
+
+### 開始cutoffの各レーン実測と読了結果
+
+作業指示のrefを開始時に個別に `git ls-remote` し、実測値を開始cutoffとしてfetchした。B51通常laneだけは指示文の `8c30ae445690ac82dd5dae14c9f6fe6d03a51b1f` と異なり、実測先端 `9c9c82e23f9eef59eeffa93e47e84a4ea0a906cc` を採用した。各返却のcommitと本文blobは次のとおり。
+
+| lane | 開始時実測先端 | 実読本文path — blob | 確認結果 |
+|---|---|---|---|
+| 商業 | `80b96d93e21aa6fb718f3a5a597c44924ee6cb1b` | `codex/returns/commercial.md` — `ff1303c9235208b97f6e223b49ea4c33ba730220` | 巡回554本文/実体を照合。 |
+| Build | `f890fe1d84bad9da62dfa59945ed9c71460fa4ec` | `codex/returns/build.md` — `3f6aa8bb4e23f8f722549fc38de68feb154b0619` | P386対象の業務原票locatorを確定する一次資料なし。 |
+| HQ | `6ceb3075a40846f83506b54fa07dc4a19b7f6584` | `codex/returns/hq.md` — `16f7a128f3ef63e4db390bff00390db670666c58` | P386/tracker、owner/claim、業務原票、receipt/QAを未取得として維持。 |
+| B1–15 | `0f726cc2c9544e0c51d7e5428e7fed000332a1de` | `codex/returns/businesses-1-15.md` — `6a62f0140136d7c2e525a1417b75926ac95f08ca` | P386/tracker証跡・一次原典は未取得。 |
+| B16–50 | `8eb504d55df131fc23f049167f45d303e4513ffb` | `codex/returns/businesses-16-50.md` — `277722df5ea91225e629b9bef70b46a17793e099` | P386/tracker証跡・独立業務原票は未取得。 |
+| B51通常 | `9c9c82e23f9eef59eeffa93e47e84a4ea0a906cc` | `codex/returns/businesses-51-100.md` — `a4ce3f9d1f94187f67e866dffcb5422efc873a89` | 巡回610相当は `goal-reset/42` の承認資料・14件明細/割当・実宛先未取得を記録。商業P386の独立検証も未確認。 |
+| CORE | `31966004af1e01a86091e69a11b22ae37c7b1abe` | `codex/returns/core.md` — `cecc2b46a6530f7faee70921b0f61396cbe93a0c` | P386/tracker/公式照合日、owner/claim・業務原票・receipt/QAを未取得として維持。 |
+| handover index | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | `acceptance/checklist-20.md` — `514cb2937abfe97c96c8954e0a4540049bb1ca8c` | checklist決定文書。P386原票index/locatorではない。 |
+
+### 確定できた範囲と残る不足原票
+
+P386の公開Git上の記録、各参照の境界、原票不足の種類と責任役割は [P386原票・証跡レジスター](../requests/goal-reset/38/03-p386-source-register.md) にまとめた。横断確認で新たに確認できたB51通常laneの巡回610相当は、保持者照会6件の候補対象B63/B86/B96/B97/B73/item08について必要記録と持ち主役割を詳述する。ただし同記録自身が `goal-reset/42` の正規資料、原票14件の明細・6本への割当、実宛先を未取得としている。P386側の「5事業」とB51文書の候補IDを対応づける原典もないので、B63等をP386対象と確定していない。正規locator・原票・実担当者・権限は未取得。
+
+したがって、完成したのは公開Gitの参照台帳と、不足原票ごとの必要な持ち主役割・照合条件の記録まで。P386業務原票リストと商業P386の独立検証は未完了である。正規tracker/custodian/ACL、owner/assignment/claim、公式date field/latest audit、受注/契約・納品・受領/請求・決済を結ぶ原票、receipt/QA、進行中案件の有無と件数はいずれも未取得。公式最新照合日は未取得のまま。P210 cutoff表不一致とClarify項目4は未解決。
+
+HAMMY-MONEY-001のゴールピンは「自動でお金を稼ぐマシーン」。対象事業1件でまず月5万円、最終的に事業単体で月20万円、本人労力10〜15%。この巡回の参照台帳・不足項目の整理は、案件数・売上・実入金・目標達成を証明しない。STOP・HOLD50維持。照会文は下書き/内部記録のみで未送信。外部送信・応募・投稿・納品なし。ChatGPT側定期job変更なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回555）** 正規のP386対象5事業一覧と業務原票ID/版/hash/locator、item08対象対応、実担当者・権限、正規tracker/ACL・公式照合date/audit、受注から実入金までの原票・receipt/QAを取得し独立照合する。B51通常lane/P300とP386の対象対応、Windows原票11群/CMD1020、既存7 jobの監査・receipt・7日安定記録、P210/Clarify項目4・参照差の訂正原典も未取得。公式最新照合日は未取得、P386未検証。
