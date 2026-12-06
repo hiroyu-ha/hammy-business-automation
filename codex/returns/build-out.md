@@ -3192,3 +3192,7 @@ P210 cutoff表不一致、Clarify項目4、P391/P390番号差は未解決。商�
 ## 巡回569 — 568後の前進レーンと元タスク再読
 
 前回Build `973cddee0d849604eb30ac8c8277cc6baefe66f5` は開始時ls-remoteと一致。568以降のHQ・B1–15・B16–50・B51代替4件に加え、読了中に進んだB16–50・商業・CORE・B1–15を本文照合し、計8 commitの親/path/blob・commit/blob再hashが一致。最終cutoffはHQ `da8200b261402241a2454bb59ab638d05b46db06`、B1–15 `53548a6b036321c651b6c81509cdfde09a75d181`、B16–50 `5506758367286d12dec689d5958221c5495ee38c`、B51代替 `76a56899cc20674849047d5e1242dcd209ccd746`、商業 `2fe3474e53f2310fd76849afbf10876b1321a5f0`、CORE `9f8e2e34259c5e2b0946e54549323b1918d17c62`。元B51タスク画面は403 `Domain forbidden`が再読み込み後も続き、本文・最新日時・範囲は未取得。566/HQの画面読了記載差は未解消。STOP/HOLD50、P210/Clarify4、原票等の不足を維持。詳細：[巡回569](build-out/patrol-569.md)。
+
+## 巡回570 — 569後のレーン先端と元タスク画面の差
+
+前回569報告SHA `26643ab6b512c360272ff2baf665b57e323eb447` は開始時 `git ls-remote` のBuild先端と一致し、fetch後も一致した。開始時の6レーンは巡回569のcutoffと一致したが、照合中に6レーンすべてが1件ずつ前進（HQ P577 `04cce937…`、B1–15 P587 `765486b3…`、B16–50 P588相当 `1c2d629c…`、B51代替P633相当 `ec02575d…`、商業P578 `83b5e7fd…`、CORE P600 `efd9ebcb…`）。各本文・parent・path/blob・commit/blob再hash一致を確認。B51元タスクは本部報告（07:34 JST、画面読込可、最新2026-12-05 23:37）と今回の共有ブラウザー（`Domain forbidden`、HTTP 403、再読み込み1回後も同じ）が食い違い、本文・最新範囲は未取得で差は未解消。STOP/HOLD50・判定据置き、対外送信なし。P210とClarify項目4は未解決。詳細：[巡回570](build-out/patrol-570.md)。

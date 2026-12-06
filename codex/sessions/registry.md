@@ -4566,3 +4566,7 @@ Patrol 566 read and object-checked the six start-cutoff refs and their later fet
 ## 巡回569 — レーン先端とB51元タスク再確認
 
 巡回568報告Build SHA `973cddee0d849604eb30ac8c8277cc6baefe66f5` は開始時ls-remote実測と一致。HQ・B1–15・B16–50・B51代替の新返却に読了中に進んだB16–50・商業・CORE・B1–15を加えた計8 commitの本文・parent・path/blob・commit/blob再hashを照合し一致。最終cutoff：HQ `da8200b261402241a2454bb59ab638d05b46db06`、B1–15 `53548a6b036321c651b6c81509cdfde09a75d181`、B16–50 `5506758367286d12dec689d5958221c5495ee38c`、B51代替 `76a56899cc20674849047d5e1242dcd209ccd746`、商業 `2fe3474e53f2310fd76849afbf10876b1321a5f0`、CORE `9f8e2e34259c5e2b0946e54549323b1918d17c62`。元B51タスク画面は403 `Domain forbidden`が再読み込み後も続き、本文・最新日時・読了範囲は未取得。巡回566の画面未読とHQ側読了申告の差は未解消。STOP/HOLD50維持、対外送信・job変更・判定/PASS変更なし、P210/Clarify4未解決。詳細 `codex/returns/build-out/patrol-569.md`。
+
+## 巡回570 — レーン先端と元タスク観測差
+
+前回569 Build `26643ab6b512c360272ff2baf665b57e323eb447` は開始時ls-remoteと40桁一致しfetch後も一致。開始時の6 lane先端は569 cutoffと同一だったが、照合中に全6 laneが前進し、HQ P577 `04cce937…`、B1–15 P587 `765486b3…`、B16–50 P588相当 `1c2d629c…`、B51代替P633相当 `ec02575d…`、商業P578 `83b5e7fd…`、CORE P600 `efd9ebcb…` の本文/parent/path/blob/再hash一致を確認。B51元タスクは本部の07:34 JST読込報告（最新2026-12-05 23:37）と今回の共有ブラウザー403が異なる観測で、本文/read logなく差は未解消。STOP/HOLD50、対外送信なし、定期job・判定変更なし、P210/Clarify4未解決。詳細：[巡回570](../returns/build-out/patrol-570.md)。
