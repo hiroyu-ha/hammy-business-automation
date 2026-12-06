@@ -17002,3 +17002,35 @@ HQ master v42内の3万〜5万円記載はCoconalaの別サービス4518944お�
 STOP・HOLD50維持。外部送信・応募・投稿・納品、価格/ページ/権限変更、ChatGPT側定期jobの変更・新規作成・再有効化、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。HAMMY-MONEY-001の月5万円/月20万円入金と本人労力10〜15%を裏付ける同一取引ID証跡も今回取得していない。
 
 **やりのこしたことは？（巡回575）** B04価格承認原票、現任商品責任者・価格承認者の氏名付き割当/決裁履歴、記事owner/claim・編集権限receipt、および実際に原票を提示する担当者名。P466完全SHAと根拠path/blobを含むHQ直接確認・記録担当者名。P210 cutoff表不一致とClarify項目4の訂正原典、承認後の購入者/非購入者QA、販売・入金および本人労力の証跡。
+
+## 巡回576 — B04原票の取得可否再確認とP466 HQ照合
+
+### 巡回575完了本文・開始先端
+
+作業開始時の git ls-remote 実測先端 codex/businesses-1-15-return = 9f7b6c0ff61f76542a47f5169749c66c04b553d7 は、巡回575の報告SHAと一致した。fetch後も先端は同じ。575のGit実体はcommit 9f7b6c0ff61f76542a47f5169749c66c04b553d7、parent 7ae4063edc8e82797199376bccb8a90e337a5b43、subject “Record patrol 575 B04 source and HQ P466 follow-up”、path codex/returns/businesses-1-15.md、blob 65c19232a0415a09bc2b3ea0bc26accca1909bd1。575本文を実読し、開始先端・commit・parent・本文blobを照合した。今回再実測した関連cutoffはHQ return 81ae3decf87d2cdffbbf930eaf2671f0ce0fb17c、Build return fd29a56744e3394e58bfc84a5cb2b8d6767a6fd4、16–50 return 7920fd46b4cec2e36ad1b2ee4cd218894bbdc184、51–100 return 19712940982c3ff271bf39b799b215d4305a828d、Commercial return ad943521eac8ca0c02442fbd4d941f9fb89febb3、CORE return bd1d5c700d1334a983f9247557d24e5eec8e3244。すべてls-remote再測定後にfetchした。
+
+### B04の承認原票・現任者・提示担当
+
+巡回575の結論を新しい資料で覆せるか確認するため、Driveで「B04 価格承認 原票」「B04 商品責任者 価格承認者」「naad33c3ea259 owner claim receipt 編集権限」を再検索し、返った結果を確認した。上位12件にHQ master v42、B04 master v29、publication/onboarding v3、既存handoff/brief類は含まれるが、B04固有の価格決裁書、現任者の氏名付き割当、記事ID単位のclaim/編集receiptを示す独立原票は見つからなかった。更新時刻はHQ master v42が2026-12-06T18:49:46.786Z、B04 master v29が2026-12-05T23:05:38.487Z、onboarding v3が2026-11-28T06:06:03.492Z。これら本文も再取得し、575の未取得結論を再確認した。検索結果の範囲外や媒体内に原票が存在しないとの断定ではない。
+
+取得可否を項目別に確定：
+
+| 項目 | 巡回576の結論 | 入手に要る原票・提示元 |
+|---|---|---|
+| B04の3万〜5万円価格承認 | 未取得。HQ master v42の該当額はCoconala service 4518944の別サービス比較・条件付き試算であり、B04の承認根拠にできない | B04専用の承認済み仕様/価格決裁書（提供範囲、版、価格根拠、承認者、承認日）。提示元として必要なのはHQ商品/価格原票管理役。検索結果と本文から個人名は特定できず |
+| 現任の商品責任者 | 未取得。B04 master/briefの役割記述は現在の氏名付き任命・有効期間を示さない | 現行商品割当台帳と適用期間。HQ商品割当台帳管理役が提示する必要があるが、担当者名は未取得 |
+| 価格承認者 | 未取得。権限表とB04の承認履歴は確認できない | 決裁権限表およびB04固有の承認履歴。HQ決裁/承認履歴管理役が提示する必要があるが、担当者名は未取得 |
+| ページowner/claim・編集権限 | 未取得。記事ID naad33c3ea259に結びつく現行receiptは確認できない | 正規アカウント、現任owner、claim範囲/期限、編集接続を結ぶ権限台帳または公式receipt。既存note実行owner/アカウント権限管理役の提示が必要だが、担当者名は未取得 |
+| 原票を実際に提示する人 | 取得不可（今回アクセスできた資料上）。役割レベルの提示元候補までで、個人名・連絡先・現任者との対応関係はなし | 本人名のある現行割当/管理者台帳または権限receiptが必要。外部照会は指示範囲外のため行っていない |
+
+既存¥980記事は3万〜5万円案とは別として保持し、本巡回ではライブ公開価格や管理画面を再確認していない。価格、ページ、claim、権限は変更していない。よって今回確定できたのは「現在取得可能な資料から原票・提示担当者名は取得できず、取得できる個人の特定にも至らない」という範囲までで、原票が全く存在しないことや組織全体で取得不能であることは断定しない。
+
+### P466のHQ直接確認
+
+開始cutoffの最新HQ returnはcommit 81ae3decf87d2cdffbbf930eaf2671f0ce0fb17c、parent 710b73309bc1bdc245aa1caae1b757377fefb49e、subject “Record HQ patrol 565 Build 557 verification”、path codex/returns/hq.md、blob 5d5e2e2477c1c4931bba07e793c9b9d589300d59。本文全体（取得文字数1,982,598）で対象SHA 7f08c992717167018f2f34c66b2cfe5828b7b1db の完全一致は0件。短いP466言及は履歴にあるが完全SHAとの照合記録ではない。最新HQ master v42（Drive ID 1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc、更新2026-12-06T18:49:46.786Z）の取得本文（724,339文字）でも完全SHAの出現は0件。したがってHQ側直接確認は未確認で、今回確認した最新資料からは取得できなかった。別レーンの参照で代替していない。HQ側の提示担当者名・記録担当者名も本文から特定できない。
+
+### 維持事項・残件
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品、価格/ページ/claim変更、ChatGPT側定期jobの変更・新規作成・再有効化、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。HAMMY-MONEY-001の入金と本人労力10〜15%を示す同一取引ID証跡は未取得。
+
+**やりのこしたことは？（巡回576）** B04の価格承認原票、氏名付き現任商品責任者・価格承認者、正規記事owner/claim/編集権限receipt、実際の原票提示担当者名。P466完全SHAとpath/blobを記したHQ直接確認およびHQ記録担当者名。P210 cutoff表不一致・Clarify項目4の訂正原典、承認後の購入者/非購入者QA、販売・入金・労力の証跡。
