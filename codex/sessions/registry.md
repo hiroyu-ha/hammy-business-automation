@@ -4364,3 +4364,4 @@ Build前回SHAと開始時先端は一致。6レーン最新本文・parent/path
 巡回488（2026-12-06）：開始Build `634b79578d2b538975a0542548b271b7c230f81d` は巡回487報告と一致。6 lane cutoffの本文・parent・path/blobを照合しblob再hash一致、前回未検証5件を解消。強化14非該当。後着HQ/B51代替/商業/COREはSHA-only・未検証。詳細：`codex/returns/build-out/patrol-488.md`。
 巡回489（2026-12-06）：開始Build `2d475e08f546727e19b837f7e3db64a8411e3b91` は巡回488報告と一致。6 lane cutoffの本文・parent・path/blobを照合しblob再hash一致、前回未検証4件を解消。強化14非該当。後着B51代替・商業はSHA-only・未検証。詳細：`codex/returns/build-out/patrol-489.md`。
 巡回490（2026-12-06）：開始Build `ad8e32a54a9496995c2c8e52f0312a6f7aca474a` は巡回489報告と一致。6 lane cutoffの本文・parent・path/blobを照合しblob再hash一致、前回未検証2件を解消。強化14非該当。後着B51代替はSHA-only・未検証。詳細：`codex/returns/build-out/patrol-490.md`。
+巡回491（2026-12-06）：開始Build `e1b55ff2f807a47a269a059ed1fd3c541b29a224` は巡回490報告と一致。6 lane cutoffの本文・parent・path/blobを照合しblob再hash一致、前回未検証の代替refを解消。強化14非該当。後着B51代替・商業はSHA-only・未検証。詳細：`codex/returns/build-out/patrol-491.md`。
