@@ -67,9 +67,9 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT定
 | 事業16–50 P591相当 | `fddb051bd069c2b42cae4bbab56ce1f6072f0653` — `276cd5b485cbaf7af151d5897d3fa97ca3dc965f` | `codex/returns/businesses-16-50.md` | `76f80d9e6df761410c6854bf5b3ad7ecdaedaf95` | HQ v42/16–50 v99再読。custodian、canonical locator/cutoff、row-key crosswalk、U1/U2原典/receipt未取得。 |
 | 商業P581 | `914781787d2783399d0911e30fbff73d3836c57b` — `a6fe1e9a50caadddc3c5b7c88cd9c45354a81cc5` | `codex/returns/commercial.md` | `911b5042c4d7586a069816dc7974acfa96b6e32d` | P386承認・scope event・tracker件数・取引ID売上連鎖は未取得、UNKNOWN、P386未検証。 |
 | CORE P603 | `889d2daf7cb7439f87133e395035695293e2f950` — `bb8f81468a33517bc70f2007866cc02ede4419ba` | `codex/returns/core.md` | `4854f7c31def45c499fd7eb4586d9b420b200a38` | goal-reset/34/custodianと「取得5群」一次根拠未取得。Windows原票30/30 Not retrieved、記入済receipt0、CMD1020 BLOCKED。 |
-+
-+最終再測定先端はBuild `5bcab679fd18c315a4c7f1401977ac1d06852dc7`（開始値のまま）、HQ `26e41a73efc10c9bb3a9a1ed6a2eea162aad1cbf`、B1–15 `204c1e50f09e800f3cfdad093052bfb4096bbe10`、B16–50 `fddb051bd069c2b42cae4bbab56ce1f6072f0653`、B51代替 `212cfe403cb4a52323ca86b385b48bc0ddbf2d65`、商業 `914781787d2783399d0911e30fbff73d3836c57b`、CORE `889d2daf7cb7439f87133e395035695293e2f950`。いずれも今回読了したrefであり、SHA-only/未検証の新refは最終測定時点でなし。
-+
-+強化14の判定を補足：CORE P603のDrive検索候補としてPXT案・セレブリックス候補資料への言及はあるが、検索結果名としての記載であり、P603の実作業主題はgoal-reset/34とWindows原票の取得可否確認。6部門の返却も原票状態の照合が主題。指定企業を活動主体とする作業ではなく、強化14は非該当と記録する（当該企業・資料の判断や評価は行わない）。
-+
-+**やりのこしたことは？（巡回573・後着反映後）** 取引IDで結ぶ受注/契約・納品/受領・請求・決済/銀行着金原票と本人労力作業ログが未取得で、正規tracker owner・source custodian・決済証憑管理者からの原典提示が必要。B04/B20/B51/COREの各未取得原票、元タスク画面の独立本文/read log、P210訂正原典、Clarify項目4訂正原典も未取得。実画面の観測差、収益額、担当者名・原票locatorはUNKNOWNのまま。
+
+最終再測定先端はBuild `5bcab679fd18c315a4c7f1401977ac1d06852dc7`（開始値のまま）、HQ `26e41a73efc10c9bb3a9a1ed6a2eea162aad1cbf`、B1–15 `204c1e50f09e800f3cfdad093052bfb4096bbe10`、B16–50 `fddb051bd069c2b42cae4bbab56ce1f6072f0653`、B51代替 `212cfe403cb4a52323ca86b385b48bc0ddbf2d65`、商業 `914781787d2783399d0911e30fbff73d3836c57b`、CORE `889d2daf7cb7439f87133e395035695293e2f950`。いずれも今回読了したrefであり、SHA-only/未検証の新refは最終測定時点でなし。
+
+強化14の判定を補足：CORE P603のDrive検索候補としてPXT案・セレブリックス候補資料への言及はあるが、検索結果名としての記載であり、P603の実作業主題はgoal-reset/34とWindows原票の取得可否確認。6部門の返却も原票状態の照合が主題。指定企業を活動主体とする作業ではなく、強化14は非該当と記録する（当該企業・資料の判断や評価は行わない）。
+
+**やりのこしたことは？（巡回573・後着反映後）** 取引IDで結ぶ受注/契約・納品/受領・請求・決済/銀行着金原票と本人労力作業ログが未取得で、正規tracker owner・source custodian・決済証憑管理者からの原典提示が必要。B04/B20/B51/COREの各未取得原票、元タスク画面の独立本文/read log、P210訂正原典、Clarify項目4訂正原典も未取得。実画面の観測差、収益額、担当者名・原票locatorはUNKNOWNのまま。
