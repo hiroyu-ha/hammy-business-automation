@@ -6380,3 +6380,4 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回487：開始Build `b5fc7ff066decc51f060cfb98c8726d309bbfb7f` は巡回486報告と一致。486の未検証6 refを本文・parent・path/blob照合し、blob再hash一致。強化14非該当。読了後のHQ `a8b829e02da9a915624b89ee3fc5d40fdb42d15b`、B1 `a46ef0badee2b4ca76dcf90b35fbc1b3ad3d08b0`、B51代替 `c8d6c31d644c44c664de3935e40dc46d00eb56eb`、商業 `dc72aa3ab68cc0c3d535fc877147d21e22ed7ecf`、CORE `dfb0c9a3817a0143d65ab21f06708bc52c642e2b` はSHAのみ・未読・未検証に分離。詳細：[巡回487](patrol-487.md)。
 巡回488：巡回487の後着5 refを含む6 cutoffを本文・Git tuple照合し、blob再hash一致。強化14非該当。cutoff後のHQ/B51代替/商業/COREはSHA-only・本文未検証。STOP/HOLD50と未解決事項を維持。詳細：[巡回488](patrol-488.md)。
 巡回489：巡回488の後着4 refを含む6 cutoffを本文・Git tuple照合し、blob再hash一致。強化14非該当。cutoff後のB51代替・商業はSHA-only・本文未検証。STOP/HOLD50と未解決事項を維持。詳細：[巡回489](patrol-489.md)。
+巡回490：巡回489の後着B51代替・商業2 refを含む6 cutoffを本文・Git tuple照合し、blob再hash一致。強化14非該当。cutoff後のB51代替はSHA-only・本文未検証。STOP/HOLD50と未解決事項を維持。詳細：[巡回490](patrol-490.md)。
