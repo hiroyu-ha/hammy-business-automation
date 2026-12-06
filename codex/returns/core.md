@@ -13872,3 +13872,32 @@ P210 cutoff表不一致とClarify項目4は未解決のまま。STOP・HOLD50維
 Windows原票11群は返却様式上全群 `Not retrieved`。受領数・群別照合は未確認・未了。「取得5群」記載との食い違いは未解決のままで、未取得は推測で埋めない。P210 cutoff表不一致とClarify項目4は未解決のまま。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回576）** `goal-reset/34` の正式3欠陥定義・修正原典の取得と対応付け、上記3技術差分の正式修正指示、Windows原票群1〜11の受領・群別照合と「取得5群」根拠、CMD1020の独立検証資料、P210 cutoff訂正原典、Clarify項目4の訂正原典。
+
+## 巡回577 — P576照合、goal-reset/34原典の取得先・持ち主確認
+
+### 開始時cutoffと前回完了照合
+
+開始時に再実測した `git ls-remote` の値をfetch cutoffとした（各値は開始時実測値）。`codex/core-return` `31966004af1e01a86091e69a11b22ae37c7b1abe`; `codex/build-out` `f890fe1d84bad9da62dfa59945ed9c71460fa4ec`; `codex/hq-return` `6ceb3075a40846f83506b54fa07dc4a19b7f6584`; `codex/businesses-1-15-return` `0f726cc2c9544e0c51d7e5428e7fed000332a1de`; `codex/businesses-16-50-return` `8eb504d55df131fc23f049167f45d303e4513ffb`; `codex/businesses-51-100-return` `9c9c82e23f9eef59eeffa93e47e84a4ea0a906cc`; `codex/commercial-return` `80b96d93e21aa6fb718f3a5a597c44924ee6cb1b`; `feat/initial-handover-index` `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。事業51–100の開始時実測値は指示文に例記された `8c30ae...` ではなく `9c9c82...` だったため、実測値のみをcutoffとして採用。
+
+巡回576の報告SHA `31966004af1e01a86091e69a11b22ae37c7b1abe` はCORE開始時先端と一致した。Git実体はcommit `31966004af1e01a86091e69a11b22ae37c7b1abe`、親 `c15027dcfae876f188416e61b15eada7f5da50fb`、path `codex/returns/core.md`、blob `cecc2b46a6530f7faee70921b0f61396cbe93a0c`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 正式原典の所在と持ち主
+
+取得済みレーンを検索したところ、goal-reset/34の正本・修正本文・個人ownerは見つからなかった。最新Build-out P546（commit `f890fe1d84bad9da62dfa59945ed9c71460fa4ec`、`codex/returns/build-out/patrol-546.md` blob `c30c6c57746aeb9b67b9ced9001564d5e9c09b44`）も、正式3欠陥原典は未取得で、既知の技術差分と正式項目の同一性は未確認と記録している。HQの受入pack/current return（HQ P553 commit `6ceb3075a40846f83506b54fa07dc4a19b7f6584`、`hq-acceptance-pack.md` blob `e02dccc132f7c000f720808b2fa8d247c82787c5`、`hq.md` blob `16f7a128f3ef63e4db390bff00390db670666c58`）は、11群の返却役割を「権限あるWindows運用者」と定めるが、goal-reset/34の個人所有者は特定していない。Drive/Notionの識別子検索も該当原典を返さず、検索で出た `CORE_MASTER_INDEX_v34` は別文書で正式定義の代替にできない。
+
+取得・確定に必要なものと保有役割：
+- **goal-reset/34正式原典:** 正本全文または該当原文の監査可能なexport、版/URLまたはrecord ID、作成・改訂日時、原文hash、3欠陥の正確な記述と修正後の受入条件。**持ち主:** goal-reset/34を作成・保管する本人/文書ownerまたはそのrecord custodian。個人名・account・保存場所は現資料で未特定。
+- **群1/群3実機証拠:** 群1のmanifest対象deployed original bytesと群3の同一自然cycleのnative System/Application `.evtx`、file単位の取得時刻/run-cycle/hash。**持ち主:** HQ手順が指定する権限あるWindows運用者および対象sourceのowner。個人名・claimは未取得。
+- **群7/CMD1020検証資料:** CMD1020 rev3 original bytesまたは発行元の署名付き独立attestation、期待full hashの権威source、issuer/refusal execution record。**持ち主:** Windows原票を取得する権限ある運用者、および期待hash/attestationを発行・保有するCMD issuer/record custodian。個人名・issuer accountは未確認。HQ receiver/independent verifierが受領・再hash結果を記録する役割だが、担当個人は未特定。
+
+### 3差分の判定再開可否
+
+正式定義がないため、goal-reset/34との**一致・不一致は3項目とも判定不能（原典不足）**。技術差分の実在は既存alignment diff・固定pack・kit blobで再確認したが、正式判定を再開/確定したとはしない。
+
+1. **群1 S01原bytes提出:** 現行 `01-s01-deployment.ps1` はmanifest/summary生成でdeployed bytesをcopyしない。HQがmanifest対象bytesの再hashを想定するため手順差は確認済み。goal-reset/34との対応は原典不足。群1 `Not retrieved`、受領/照合は未了。
+2. **群3 `.clixml` / `.evtx`:** `02-natural-cycles.ps1` はSystem/Applicationを`.clixml`へ変換出力し、HQ手順はnative `.evtx`を要求する。形式差は確認済み。goal-reset/34との対応は原典不足。群3 `Not retrieved`、受領/照合は未了。
+3. **群7 CMD1020 hash/original/期待値:** `05-cmd1020-local-hash.ps1` はhash JSONを出力するが原本bytesをcopyしない。HQ側の独立再hashに必要なoriginalまたは署名付きattestationと期待hash sourceが不足。技術差は確認済みだが正式定義との対応は原典不足。CMD1020は `BLOCKED` 維持。
+
+Windows返却様式の群1〜11は今回も全群 `Not retrieved`。受領数と群別照合は未確認・未了。「取得5群」との食い違いも未解決であり、取得を推測しない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。定期job変更なし。判定変更・PASS格上げなし。P210とClarify項目4は未解決のまま。
+
+**やりのこしたことは？（巡回577）** goal-reset/34の正本と個人owner/custodian特定、3欠陥の正確な文言・受入条件の取得、Windows運用者・source ownerの識別および原票群1〜11の受領・照合、「取得5群」根拠、群7のCMD issuer/期待hash ownerと独立検証資料の取得、P210 cutoff訂正原典、Clarify項目4の訂正原典。
