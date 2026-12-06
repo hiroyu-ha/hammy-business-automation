@@ -2776,3 +2776,4 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回508：6レーンのGit返却本文・parent・path/blobを照合した。定期jobの変更なし。実行履歴・receipt・独立監査・宛先側照合・7日安定性の追加証拠ではなく、安定日数加算なし。読了後HQ/B51代替/商業refはSHAのみ・本文未検証のため根拠に不算入。STOP/HOLD50、P210・Clarify #4未解決。詳細：`codex/returns/build-out/patrol-508.md`。
 巡回509：6レーンのGit返却本文・parent・path/blobを照合。定期job変更なし。実行履歴・receipt・独立監査・宛先側照合・7日安定性の追加証拠ではなく、安定日数加算なし。読了後B1/B51代替/商業/CORE refはSHAのみ・本文未検証で根拠に不算入。STOP/HOLD50、P210・Clarify #4未解決。詳細：`codex/returns/build-out/patrol-509.md`。
 巡回510：6 laneの返却本文・parent・path/blob照合を記録。定期job変更なし。実行履歴・receipt・独立監査・宛先側照合・7日安定性の追加証拠ではなく安定日数加算なし。読了後B1/B16/CORE refはSHAのみ・本文未検証のため根拠に不算入。STOP/HOLD50、P210・Clarify #4未解決。詳細：`codex/returns/build-out/patrol-510.md`。
+巡回511：6 laneの返却本文・parent・path/blobを照合。定期job変更なし。実行履歴・receipt・独立監査・宛先側照合・7日安定性の追加証拠ではなく、安定日数加算なし。読了後のHQ・事業1–15・B51代替・商業・CORE refはSHAのみ・本文未読・未検証で根拠に不算入。STOP/HOLD50、P210・Clarify #4未解決。詳細：`codex/returns/build-out/patrol-511.md`。
