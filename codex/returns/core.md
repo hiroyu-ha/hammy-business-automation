@@ -14606,7 +14606,9 @@ HAMMY-MONEY-001を維持。STOP・HOLD50維持。B04限定解除の操作なし�
 
 ### goal-reset/34正式原典とcustodian
 
-今回、接続済みDriveで `goal-reset/34` と `goal-reset 34 custodian`、Gmailで完全一致 `"goal-reset/34"`、Notionで `goal-reset/34` を検索したが、該当は各0件。Driveの `取得5群` 検索結果にあった `review.md`（タイトル `note全面改稿・独立評価記録 2026-09-06`）も確認したが、Windows原票またはgoal-reset/34の根拠資料ではなかった。従ってgoal-reset/34の正式原典は**未取得**、記録custodianの個人名/current claimは**UNKNOWN・未特定**。不存在とは断定しない。COREの02/05/06/07受入資料は技術的な受入基準・責任役割を示す内部資料であり、goal-reset/34正式欠陥定義やその記録custodianを示す原典として扱わない。
+今回、接続済みDriveで `goal-reset/34` と `goal-reset 34 custodian`、Gmailで完全一致 `"goal-reset/34"`、Notionで `goal-reset/34` を検索したが、該当は各0件。Driveの `R34` 検索結果はEXPANSION-35の契約・事業資料等で、goal-reset/34の正式欠陥定義とは識別できない。Driveの `取得5群` 検索結果にあった `p5_4案.pptx` と `note全面改稿・独立評価記録 2026-09-06` は別テーマで、Windows原票の一次証拠ではなかった。従ってgoal-reset/34の正式原典は**未取得**、記録custodianの個人名/current claimは**UNKNOWN・未特定**。不存在とは断定しない。COREの02/05/06/07受入資料は技術的な受入基準・責任役割を示す内部資料であり、goal-reset/34正式欠陥定義やその記録custodianを示す原典として扱わない。
+
+追加でDriveの `Windows原票11群` 検索から `CORE_20261128_crossstate_restore_checkpoint_v1` と `20261128_CORE_restore_QA_HQ_DELTA_v1` を読み、CORE側記録にもWindows新原票/current claimがなく、S01配備hash/claim・自然2周期OS原票・`stage0_runs.jsonl`が未取得とあることを確認した。Driveの `CMD1020` 結果には `ACK_MUSE_CLAUDE_CODE_CMD_20261128_1020_01_v1.md`（Drive ID `1c2a8rtY_uqPS6UD6UHVnQKQX-m5zoIzO`）があり、本文は状態`BLOCKED`、issuer verification false、ファイル/キュー変更なし（2026-11-28記録）とする。これはそのACKの記録であって、11群原票の受領やCMD1020 rev3独立検証の実施証拠ではない。Gmailで `CMD1020`、`Windows原票`、`goal-reset` を検索し各0件、Contactsで `Windows operator` と `CMD1020` を検索し各0件、Notionで `Windows原票` も該当なし。接続済み検索範囲では原票・担当者を特定する新しい一次資料は得られなかった。
 
 ### Windows原票11群・30項目
 
