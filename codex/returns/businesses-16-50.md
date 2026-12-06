@@ -15262,3 +15262,38 @@ P505完全SHAは、今回取得したBuild P487・HQ P494・事業1–15 P504・
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回506相当）** HQ P427独立検証、P454本文の独立実読範囲、P466/HQ差の訂正原典・独立業務証跡、P505の後続cutoff完全tuple・本文blob収載、P210 cutoff表不一致とClarify項目4の訂正原典、P391/P390・SHA出所差の権威根拠、業務原票・owner/claim・receipt/QA、B51通常lane、Commercial tracker正本・custodian・公式照合日、Windows原票群1–11/CMD1020、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録が残る。
+
+## 巡回507相当 — 巡回506返却と後着cutoffの自己点検
+
+### 開始時先端・前回完了本文
+
+作業開始時の `git ls-remote` 実測値 `codex/businesses-16-50-return = cb9d607bb12fb16a7eb06fe19de09d236c7e2862` は指示文にある開始先端と一致した。実測後にfetchし、巡回506 commit `cb9d607bb12fb16a7eb06fe19de09d236c7e2862` と完了本文をGit実体から確認した。parentは `ae9a345dc132c6303fede0b618ea7b317a75ad46`、subjectは `Record patrol 506 self-review`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`、pathは `codex/returns/businesses-16-50.md`、commit時blobは `f7e0d178ecf7672a7dd0c7857da21e1f58d618e1`。本文はP427・P454・P466の未確認を維持し、P210・Clarify項目4を未解決としている。
+
+### 後着lane cutoffとP506参照
+
+開始時に `git ls-remote` で測定したlane先端をfetchし、各最新commit・parent・subjectと主返却path/blobをGit実体から確認した。
+
+| lane / cutoff | commit / parent / subject | 主返却path / commit時blob | P506 `cb9d607b…` の確認結果 |
+|---|---|---|---|
+| Build P488 | `2d475e08f546727e19b837f7e3db64a8411e3b91` / `634b79578d2b538975a0542548b271b7c230f81d` / `Aggregate patrol 488 lane returns` | `codex/returns/build-out.md` / `16ea56a1d713a745e60815065cdf55bca6e7c2de` | 取得した返却本文にP506完全SHAの記載なし。P506の後続完全tuple・本文blob収載は未確認。 |
+| HQ P495 | `d97d0da9c7d139c32db64e41757a43979f887992` / `a8b829e02da9a915624b89ee3fc5d40fdb42d15b` / `Record HQ patrol 495 verification` | `codex/returns/hq.md` / `c4903f97ffd9256e36676fc19995784b1c519f88` | P506完全SHAの記載なし。P495はP494とBuild P487を照合し、P466/HQ収載差を未解決として継続。P427・P454の独立根拠も確認できない。 |
+| 事業1–15 P505 | `b7cad2377fc65d925aaf990eeace96a51560b69e` / `a46ef0badee2b4ca76dcf90b35fbc1b3ad3d08b0` / `Record patrol 505 HQ P466 follow-up` | `codex/returns/businesses-1-15.md` / `abfb77c7b4f720e90997a005bbb33a038e6bdb17` | P506完全SHAの記載なし。P466を追う記録はHQ P494内の完全SHA不記載を確認しており、HQ直接確認を未確認のまま維持。 |
+| B51代替 P551 | `3449edd44736d8437994bcd1a5d15122c1f130f7` / `c8d6c31d644c44c664de3935e40dc46d00eb56eb` / `Record businesses 51–100 patrol 551 verification` | `codex/returns/businesses-51-100.md` / `a6ae0e2f2fffd91da7ed218d643de0ef599bd23d` | P506完全SHAの記載なし。代替laneで、B51通常laneの証拠ではない。 |
+| Commercial P496 | `ab73c5c9d6af360bf9b4933ab32799f365bd0a50` / `dc72aa3ab68cc0c3d535fc877147d21e22ed7ecf` / `Record patrol 496 reconciliation` | `codex/returns/commercial.md` / `24e969a162d80248f1adf9c3cd6eca3027332546` | P506完全SHAの記載なし。tracker正本・custodian・公式照合日・業務原票は未確認。 |
+| CORE P518 | `2a8412595bf6f1c37f6c47ea2821bb2a13996f32` / `dfb0c9a3817a0143d65ab21f06708bc52c642e2b` / `Record patrol 518 evidence reconciliation` | `codex/returns/core.md` / `533113383f07c0ba42c40cc3bc7315b2547347f3` | P506完全SHAの記載なし。Windows原票群1–11は未取得、CMD1020はBLOCKEDのまま。 |
+
+### HQ P427・P454・P466の追跡
+
+HQ P495本文を実読した。P495はHQ P494とBuild P487の照合を記録し、P466/HQ収載差は未解決・未確認としている。HQの取得本文からはP427独立検証とP454本文の独立実読範囲を裏付ける新しい原典を確認できなかった。事業1–15 P505もP466を追跡しているが、HQ P494本文にP466完全SHAが見つからずHQ直接確認が未確認であると記録し、B16側参照をHQ確認に読み替えていない。したがってP427・P454・P466はすべて未確認・未解決のまま維持する。
+
+今回の取得本文にP506完全SHAは見つからなかった。結果は確認できた本文範囲に限り、未着資料での不存在を意味しない。返却文書間の照合は、独立業務原票、named owner/claim、receipt/QAによる裏付けを意味しない。
+
+- **HQ P427独立検証**：独立原票、named owner/claim、receipt/QAの根拠は未確認・未解決。
+- **P454本文の独立実読範囲**：対象本文と実読範囲の独立根拠は未確認・未解決。
+- **P466のHQ側独立検証**：HQ収載差を解く訂正原典・独立業務証跡は未取得・未確認・未解決。
+- **P506後続収載**：取得した後着cutoff本文で完全SHA・完全tuple・本文blobの収載は確認できなかった。
+- P210 cutoff表不一致とClarify項目4は訂正原典なしで未解決。P391/P390・SHA出所差、業務原票・owner/claim・receipt/QA、B51通常lane、Commercial tracker、Windows原票群/CMD1020、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録も未取得または未確認。推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回507相当）** HQ P427独立検証、P454本文の独立実読範囲、P466/HQ収載差の訂正原典・独立業務証跡、P506の後続cutoff完全tuple・本文blob収載、P210 cutoff表不一致とClarify項目4の訂正原典、P391/P390・SHA出所差の権威根拠、業務原票・owner/claim・receipt/QA、B51通常lane、Commercial tracker正本・custodian・公式照合日、Windows原票群1–11/CMD1020、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録が残る。
