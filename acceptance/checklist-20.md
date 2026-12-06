@@ -762,3 +762,6 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回524：6 laneとP523分離6 refの本文・parent・path/blob・blob再hashを照合。B51は指定P586および開始時実測最新P587相当も本文確認。独立業務原票の追加確認なし。読了後のHQ `b4492f806c29f905e96b12d331f54c7e58337198`、商業 `c85aea095126ce749cd5286c2efcebf665bd203b`、CORE `595e26581f2c3b37dea68f16f16de992aedb40a6`、B16 `8cae46ecc69c89a9e6b25a8e05717676b25358d8`、B1 `c80f8787d7e22f32c9549675363b8358c8176b3f` は本文未読・未検証として分離。STOP/HOLD50維持、P210・Clarify項目4未解決。詳細：`codex/returns/build-out/patrol-524.md`。
 
 巡回527：6 cutoff本文・parent・path/blob・blob再hashを照合し、P526分離6 refの本文確認を完了。業務一次原票・receipt/QAの独立確認は追加なし。cutoff後refは未検証として分離。STOP/HOLD50維持、P210・Clarify項目4未解決。詳細：codex/returns/build-out/patrol-527.md。
+
+巡回528：6 lane本文・parent・path/blob・blob再hashを照合し、P527分離6 refの本文確認を完了。独立業務原票・receipt/QAの追加確認なし。読了後のB51代替・商業・CORE refは未検証として分離。STOP/HOLD50、P210・Clarify項目4未解決。詳細：codex/returns/build-out/patrol-528.md。
+巡回528最終測定で6 laneが後着refへ進行。HQ 72abf7abb4d1ec6e091d3a078d8c387dad53025c、B1 85d713a37ba02a0571e1c8d57bcf3f0df2fd50cd、B16 25fdd9eb75224c0c1351903fcb15aecb283f9746、B51代替 da7dcdae6115e517fa192b965ae8949d0c8a4fce、商業 6d4822a6502e054931305953417ba6b5b849c180、CORE 536cb7143b4167d62fd7d948536fb4fc47d0df04 はSHAのみ・本文未読・未検証。
