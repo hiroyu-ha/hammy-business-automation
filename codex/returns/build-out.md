@@ -3167,3 +3167,7 @@ P210 cutoff表不一致、Clarify項目4、P391/P390番号差は未解決。商�
 ## 巡回563 — 562後の到着レーン照合
 
 前回Build `220c22bb5dc215bbc8f7c0413b60a051143f267b` は開始時 `git ls-remote` と一致。到着済み6 lane（HQ P569、B1–15 P579、B16–50 P580相当、B51代替P625相当、商業P570、CORE P592）の本文・parent・path/blob・再hashを照合。P562でSHA-onlyだったHQ/B16/代替/商業の4 refも本文照合済みに更新。依頼に記載の次巡回番号は開始cutoffでは未着。読了後にHQ `dbd5ea2510d7b8d15c908e291d0167a0e8c7a703`、B16 `3676668402b50541de36a0aa12f616370ad42bf9`、代替 `ceb6f9e9a484fbb07443dc08869f848252fdb251`、商業 `4f11d970659b37f0dfc3734b95015af7444eacdf` へ進み、SHA-only・本文未検証として分離。P210・Clarify項目4未解決、STOP/HOLD50・判定据置き。詳細：[巡回563](build-out/patrol-563.md)。
+
+## 巡回564 — 563後6レーン照合と分離ref解消
+
+前回563報告SHA `6c97422a48fe4eb5cce6d53c065057dad460c111` は開始時Build `git ls-remote` 実測と40桁一致。指定6レーンの返却本文・parent・path/blob・commit/blob再hashを照合し、すべて一致。563でSHA-onlyだったHQ `dbd5ea2510d7b8d15c908e291d0167a0e8c7a703`、B16 `3676668402b50541de36a0aa12f616370ad42bf9`、B51代替 `ceb6f9e9a484fbb07443dc08869f848252fdb251`、商業 `4f11d970659b37f0dfc3734b95015af7444eacdf` の本文確認を解消した。開始時に既に後続していたHQ P571・B51代替P627相当も別途本文照合。元B51タスク画面は共有ブラウザーに対象タブがなく未取得。読了後に商業 `9de0ce10003249aafdccad482af3d656aa8d9d38` へ進行、SHA-only・本文未読・未検証。P210・Clarify4未解決、STOP/HOLD50・判定据置き。詳細：[巡回564](build-out/patrol-564.md)。
