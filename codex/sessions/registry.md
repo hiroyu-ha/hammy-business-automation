@@ -4469,3 +4469,11 @@ Build前回SHAと開始時先端は一致。6レーン最新本文・parent/path
 WBS137は `/workspace/hammy-revenue-roadmap-wbs-137.md` から `codex/returns/build-out/source-indexes/hammy-revenue-roadmap-wbs-137.md` へ原文格納。source SHA-256 `5ba9240f8167eb8e68817bc64678e7800be03c86741f90ffd23e22f84a2da55a`、Git blob SHA-1 `1acdfb40b13ca490ee803650445019cc5d31b18d`。goal-reset/45完成文とgoal-reset/36追補は検索したrepo/build/workspaceでは未確認。P210について、両cutoff集合を併記し推定原因を加えない説明草案をpatrol-545に記録。矛盾の解消・訂正とは扱わず未解決を維持。
 
 巡回545中に登録簿上の判定変更なし。売上・入金・利益・本人労力・自動化の実績は未確認。STOP/HOLD50維持、B04部分解除・HOLD50問い合わせ許可は行使せず、対外送信なし。定期job変更・新規作成・再有効化なし。詳細とやりのこしは[巡回545](../returns/build-out/patrol-545.md)。
+
+## 巡回546 — 6 lane照合、goal-reset/38、P210説明の境界
+
+開始時Build `git ls-remote` `a6e89575b88dd9ac23179ff9af971a45cfb226a3` は巡回545報告と一致。6 lane先端SHA、commit parent、path/blob、内容再hash、返却本文の要点は[巡回546](../returns/build-out/patrol-546.md)に登録した。事業1–15のGit返却は照合したが、依頼者報告による元UI本文未読も区別して残した。
+
+商業P553で`codex/requests/goal-reset/38/01-commercial-owner-claim.md` blob `62968fbe48268cc4d691488129616cebcdb3c474` と`02-tracker-custodian-audit.md` blob `26154b2cfc7bfff698728c647e909dd9b1f895a0` を含む照会パック2本を確認。owner/claim、案件数、正規tracker、公式照合日は未取得。2票は未送信のため、閉じたのはリポジトリ内の準備物のみ。
+
+P210では2組のcutoff記載が異なる事実を文書上確定できる。差の原因、正しい集合、時点/scope/ref/timezoneは権威原典不足で確定できず、不一致を未解決として保持。P210訂正なし。goal-reset/36追補・Clarify項目4訂正原典も未取得。判定変更・PASS格上げなし。詳細と残件は巡回546記録。
