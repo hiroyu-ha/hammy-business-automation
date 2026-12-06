@@ -2887,3 +2887,8 @@ Patrol 564 verified the six specified lane-return commits and read the HQ P571 a
 ## Patrol 565 evidence boundary — 2026-12-07 JST
 
 Patrol 565 verified six current lane-return Git bodies, their parent commits, changed paths and content blob hashes. The previously unread Commercial ref `9de0ce10003249aafdccad482af3d656aa8d9d38` is now body-verified at the repository-document level. No source receipts, transaction-linked deposits, independent QA, job execution evidence, or seven-day stability record were produced by this check. The B51 original task screen remains unavailable (Chrome tab list empty). After reading, HQ `0bda0b16bbb40930286c4766c8644cfbcc509563` and B51 alternate `a3afda02b191ba5676c50d09b17730f1ae7d33ff` advanced; recorded SHA-only/unverified. STOP/HOLD50 and decisions remain unchanged; P210 and Clarify item 4 remain unresolved.
+
+
+## Patrol 566 evidence boundary — 2026-12-07 JST
+
+Patrol 566 verified 12 lane-return commits across six lanes, including refs that advanced during fetch/read. Commit IDs, parents, changed paths, tree blobs and content rehashes matched. The original B51 task-screen reread remains unavailable in the current shared browser; the separate HQ/main statement of a read through 2026-12-05 has no shared screen/log artifact in this check, so the discrepancy is unresolved and later coverage is unknown. Git-document verification is not revenue, transaction, authority, receipt/QA, delivery, or stability evidence. STOP/HOLD50 maintained, no verdict change/PASS upgrade, P210 and Clarify item 4 unresolved. See `../codex/returns/build-out/patrol-566.md`.

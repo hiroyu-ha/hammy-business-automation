@@ -3175,3 +3175,8 @@ P210 cutoff表不一致、Clarify項目4、P391/P390番号差は未解決。商�
 ## 巡回565 — 564後6レーン照合
 
 前回564報告SHA `78797b2cca8f65b19fd50122666bac59c87ba8be` は開始時Build `git ls-remote` 実測と一致。6レーン（HQ P571、事業1–15 P581、事業16–50 P582相当、代替P627相当、商業P572、CORE P594）の本文・parent・path/blob・再hashを照合し一致。564で残った商業 `9de0ce10003249aafdccad482af3d656aa8d9d38` の本文照合を完了した。B51元タスク画面は共有Chromeにタブがなく未取得。読了後HQ `0bda0b16bbb40930286c4766c8644cfbcc509563` と代替 `a3afda02b191ba5676c50d09b17730f1ae7d33ff` が進行し、SHA-only・本文未読・未検証で分離。P210/Clarify項目4未解決、STOP/HOLD50・判定据置き。詳細：[巡回565](build-out/patrol-565.md)。
+
+
+## 巡回566 — 565以降の返却本文・画面差分照合
+
+開始時Build `git ls-remote` `37a006056e85daa2d05abd183d3f7fb964a2b7cf` は巡回565報告と一致。565本文を実読し、6レーンの開始refを照合した。fetch中・読了中に進んだHQ P573、B1–15 P583、B16–50 P584相当、B51代替P629相当、Commercial P574とCORE P596も追加で実読し、6レーン計12 commitのparent・変更path/blob・commit/blob再hash一致を記録。画面履歴は共有Chromeが空で独立再読できず。本部/HQが元画面を12/05まで読んだとの申告とは、読取ログ・画面証跡がなく未照合・未解消。原票、権限、receipt/QA、実入金・労力の証跡は未取得、P210/Clarify4未解決。STOP/HOLD50・判定据置き。詳細：[巡回566](build-out/patrol-566.md)。
