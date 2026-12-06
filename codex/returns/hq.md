@@ -16675,3 +16675,38 @@ STOP・HOLD50維持。対外送信なし。ChatGPT側定期ジョブの変更・
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210とClarify項目4は未解決。未取得情報は推測で補っていない。
 
 **やりのこしたことは？（巡回524）** P210 cutoff表不一致とClarify項目4の訂正原典、P502開始SHA記載差と追加測定時刻の独立ログ、HQ P518本文と巡回519指示の分離ref差を説明する権威記録と各refの本文・parent・path/blob照合、P391/P390・過去SHA出所差・P466/HQ収載差の根拠、各部門owner/claim・独立業務原票・receipt/QA、B51通常lane、商業P386・tracker証跡、Windows原票群1–11/CMD1020・CORE群別根拠、既存7 jobの履歴・receipt・監査・独立照合・7日安定記録が残る。
+
+## 巡回525 — HQ P524照合とBuild P517独立検証
+
+### 開始時先端と前回完了本文
+
+開始時 `git ls-remote origin` 実測値はHQ `codex/hq-return` = `145abca9c490ecabd4e940c5398979079cd05410`、Build `codex/build-out` = `edf51229881c2c3424d4bcc71639861f556acca3`。HQ先端は巡回524完了報告SHA `145abca9c490ecabd4e940c5398979079cd05410` と一致し、Build先端は指定Build P517 SHAと一致した。実測後に両refをfetchした。
+
+巡回524完了本文をGit上で実読した。HQ commit `145abca9c490ecabd4e940c5398979079cd05410` のparentは `2c13c65c87c690f50ec2d751a2f3665891aca460`、subject `Record HQ patrol 524 verification`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### Build P517の独立Git実体照合
+
+指定commit `edf51229881c2c3424d4bcc71639861f556acca3` は開始時Build先端と一致した。parentはBuild P516 `316867bc513a20a13a465dd39372596cf51492c1`、subject `Aggregate patrol 517 lane returns`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`。commit本文、変更pathおよび `codex/returns/build-out/patrol-517.md` を実読した。全8変更pathについて、commit treeに記録されたblob IDとcommit時点のpath内容に対する `git hash-object` 再計算値が一致した。
+
+| path | tree blob = 内容再hash |
+|---|---|
+| `acceptance/checklist-20.md` | `79b138ed27fb4241ac7de1b81d733beba2291b52` |
+| `codex/returns/build-out.md` | `f99564caa0b722fdb0c024c9f17601e1eb4b7b25` |
+| `codex/returns/build-out/FINAL-v2.md` | `68c7d9002b935a99d1c49fd8c7f2de662845816e` |
+| `codex/returns/build-out/checklist-proposal.md` | `ad5de58ad1baadfdd893242147aa42ff397af431` |
+| `codex/returns/build-out/jobs-dossier.md` | `0f05343e26c6b8abe8c75ed878173527c19bbb90` |
+| `codex/returns/build-out/patrol-517.md` | `d63363a5ad83b2c2286a56b9f8a2b3fde3554b85` |
+| `codex/sessions/registry.md` | `40d8a908f94d78fb641fae87a40e2a73df59f631` |
+| `operations/stability-ledger.md` | `056434b7e8fb7911d1179b10a1fd888c06df6244` |
+
+本検証で独立確認した範囲はBuild P517 commit・本文・変更8ファイルのGit整合性。Build P517本文に記された各レーン返却や業務原票まで独立認証したものではない。
+
+### HQ P518と巡回519の分離ref記載差
+
+未解決事項を維持する。HQ P518本文はB1 `bc511a70a490f8daded58d0f7a5731c77c69df3a`、B16 `0f1a675c309733b9a40d33694e72a34ce64557b3`、CORE `818411d4b5ade306efce72bd587c0f055fb01a5b` を分離refとして記録している。一方、巡回519指示・記録側はB1 `b6131ba0edc730e8b5f3d70efcf618882ba03301`、B51代替 `6c228f10ae86c114afea64d02c1562484d6831b0`、商業 `0a6e7014a1c30ccb7e3e18c88713048f97daf16b` を記載する。lane集合はB1のみ重複し、B16/COREとB51代替/商業の対応は異なり、B1のSHAも異なる。食い違いを解消する権威記録は未取得のまま。どちらかを正として読み替えたり過去記録を訂正したりせず、各refの本文・parent・path/blobも本巡回では独立照合していない。
+
+### 維持事項・残件
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210とClarify項目4は未解決。未取得情報は推測で補っていない。
+
+**やりのこしたことは？（巡回525）** P210 cutoff表不一致とClarify項目4の訂正原典、HQ P518本文と巡回519指示の分離ref差を説明する権威記録および各refの本文・parent・path/blob照合、P502開始SHA記載差と追加測定時刻の独立ログ、P391/P390・過去SHA出所差・P466/HQ収載差の根拠、各部門owner/claim・独立業務原票・receipt/QA、B51通常lane、商業P386・tracker証跡、Windows原票群1–11/CMD1020・CORE群別根拠、既存7 jobの履歴・receipt・監査・独立照合・7日安定記録が残る。
