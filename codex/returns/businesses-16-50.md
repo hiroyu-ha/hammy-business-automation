@@ -17915,3 +17915,32 @@ Drive検索 `B20 custodian`、`事業20 台帳管理者`、`goal WBS B20` は該
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT定期job変更・新規作成・再有効化なし。main直接pushなし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得は推測で補わず「未取得」とした。
 
 **やりのこしたことは？（巡回584相当）** HQ台帳custodianの正式実名・担当ID・権限・照会経路、canonical正本locator/revision/cutoff、B20 stable row/key、U1/U2別の正式名称・期間・原票ID・格納先・取得担当/権限・原本/native export・receiptを原典で取得すること。社内照会案は未送信。P210 cutoff表不一致とClarify項目4も未解決。
+
+## 巡回585 — 事業20の原典・担当情報を再確認
+
+### 前回本文と開始先端の照合
+
+作業開始時にidentity `LPアトリエハマ <lpatorieham@gmail.com>` を設定。fetch前の `git ls-remote origin refs/heads/codex/businesses-16-50-return` 実測値は `0b96e85195928dea6d2dbe97746766cefa627b46` で、前回584報告SHAと一致したため、その値を開始時先端としてfetchした。前回584 commitはparent `901cf3c864dd4d006c1a93493cde91bde786e750`、subject `Record patrol 584 B20 source status`、path `codex/returns/businesses-16-50.md`、blob `8973b75d1d6bfcd87b76daaa5e43cff4c903a2b0`。author/committerは指定identity、暗号署名状態 `N`。
+
+### 再検索で確認できた資料と証拠の限界
+
+今回のDrive再検索では `owner claim B20` と `事業20 原票` から、匿名・非本番の検収資料が追加で見つかった。HQ v42候補のDrive ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc` は本文を再取得。metadata modified timeは `2026-12-06T20:44:00.787Z`、owner表示 `hiroyu.hama@gmail.com` / `ha ma`。本文は前回584に記録したB20関連内容を超えるcustodian任命・権限指定を示さず、owner表示はファイル所有権のみで台帳custodianの証拠ではない。
+
+追加候補1は「事業20 待ち日数ネイティブ検収 v76（匿名・非本番）」(Drive ID `1344rEK5WPaVQu380YBOiah32zkMdxazz8L7aQosTFow`, modified `2026-12-06T12:03:45.659Z`)。実シートを読むと、同資料は匿名化した値・行IDによる式検収で、原票欄は進捗ダッシュボード `入力` tab `gid=74466684` の `R2:X346` を参照し、40件中の既知時間・未記入等を集計している。一方で同じ資料が、実owner/claim、35/44正規注文、許可I/O、返却先、claimは未取得、本番/共有QAは未変更と明記する。よってこのlocatorは待ち日数の非本番検収が参照した元シート範囲の候補として記録するが、正本指定、B20の同定、U1/U2原票IDやcustodianを証明しない。匿名 `row_*` はstable row/key・実案件IDとして流用しない。
+
+追加候補2は「20261129_2305_COMMON_MASTER_INDEX_v73_節目全範囲原票照合.md」(Drive ID `1j9-PW9_p90GgG1ldNr54oNQFsp1zw1o_`, modified `2026-11-29T14:04:05.582Z`)。本文は同じダッシュボードの `Y3:AE1065`、`gid=117239487` の `A36:G39` 等を原票観測範囲として引用し、限定的な日付・式監査と候補修正を記録する。ただし現owner/claim未確認、本番未反映、顧客工程0の記述があり、これも検収・報告資料であって台帳custodianの任命原典やU1/U2請求原票の取得証跡ではない。ダッシュボード自体のmetadataはmodified `2026-12-06T02:48:37.294Z`。今回の `入力!A1:P1065` では `事業20` と `B20` の完全一致行をそれぞれ0件確認。これはそのtab/rangeに限定した検索結果で、他のシート・別名義・別台帳に存在しない証明ではない。
+
+さらにv42本文の現在取得できる内容を読み直し、Drive版履歴のcurrent revision `476` を確認した。追加記載「16〜50 v91のHQ独立原票照合」は本番「入力」の `U1:X151` と匿名QA_NATIVE `P1332:Z1363` のFORMULA比較、30/30セル一致等を報告し、対象X列の行範囲を列挙する。これにより式監査用の参照範囲候補を確認できたが、`U1:X151` はセル範囲でありU1原票IDではなく、U1/U2請求記録・担当者・receiptの識別証拠ではない。v42 ownerの表示と本文にある「HQ独立照合」も、custodian任命/権限を示さない。各候補のDrive版履歴current revisionはv76=`73`、dashboard=`309`、v42=`476`、v73は単一revision `0BwTM4FRpvT7rajEyOS9sQ0swQzdPclRqR09BOTlCb0dIL1JnPQ`。これらは候補資料の版識別で、canonical ledger revision/cutoffの指定ではない。
+
+Driveの検索クエリ `台帳 custodian`、`U1:X151` は該当結果なしだったが、後者はv42本文の直接取得でセル範囲として見つかった。Gmail検索 `from:hiroyu.hama@gmail.com "事業20"` および `"U1:X151" "U2" "B20"` は結果0件。いずれも接続済み検索範囲の結果で、全記録不存在とは扱わない。`U1:X151` はセル範囲で、原票IDではない。
+
+| 項目 | 巡回585の判定 | 今回確認した根拠と、確定に必要な未取得物 |
+|---|---|---|
+| HQ台帳custodianの正式実名・担当ID・権限・照会経路 | 未取得 / UNKNOWN | v42のDrive owner表示とv76/v73の「owner/claim未取得」は確認。別途必要なのはHQの任命・権限割当原典、検証可能な担当ID、正式な照会先。Drive owner表示から推定しない。 |
+| canonical正本locator/revision/cutoff | 未取得 / UNKNOWN。補助資料のlocator候補のみ識別 | dashboard `1-GZKgzsssMqKcKkQQQM6GpXBkHB34zm5e6VyUdjajIw` の `gid=74466684`（v76の `R2:X346`、v42の `U1:X151`）、同dashboardの `Y3:AE1065` と `gid=117239487` の `A36:G39`（v73参照）、QA_NATIVE `P1332:Z1363`（v42参照）。候補範囲/版は特定したがcanonical指定・cutoff・B20対象範囲の承認原典は未取得。 |
+| B20 row/key | 未取得 / UNKNOWN | `入力!A1:P1065`の完全一致は0件。v76の匿名row IDと表計算の行番号はstable IDではない。正式なrow/key crosswalk・事業20の同一性を示す台帳原典が必要。 |
+| U1/U2の正式名称・期間・原票ID・格納先・取得担当/権限・原本/native export・receipt | 未取得 / UNKNOWN | v76/v73は匿名/non-productionの検収資料で、U1/U2別原票を定義しない。必要なのはHQのU1/U2請求定義と期間、native source ID/locator、取得担当とclaim/権限、原本exportおよび受領receipt。 |
+
+**前進状況：** 非本番検収資料から参照元の実シート範囲候補と限定的な補助locatorを記録できたため、「関連範囲のlocator候補も不明」からは前進した。ただしその資料自身が現owner/claim未取得・本番未変更とするため、要求されたcustodian、canonical正本、B20 key、U1/U2原票の確定には至らない。Drive owner、匿名row、QA locatorを責任者・stable ID・請求原票へ読み替えない。社内照会文は下書きのみで、送信なし。STOP・HOLD50維持。対外送信等なし。ChatGPT定期job変更なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。
+
+**やりのこしたことは？（巡回585相当）** HQ custodianの任命/権限/照会経路原典、canonical ledger指定・revision/cutoff、B20 stable row/key crosswalk、U1/U2別の正式名称・期間・原票ID・格納先・取得担当/claim・原本/native export/receiptを取得すること。補助シート範囲候補は識別したが、照会文は未送信。P210 cutoff表不一致とClarify項目4も未解決。
