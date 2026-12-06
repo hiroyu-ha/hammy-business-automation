@@ -16468,3 +16468,54 @@ STOP・HOLD50維持。今回、対外送信・応募・投稿・納品・出品�
 既存automation `単発案件の応募・納品を進める`（ID `6b05ba93e590819189c44d2e0b766710`）はpeekのread-only確認で `is_enabled=false`、`schedule_status=paused`。変更・再開・新規作成なし。STOP・HOLD50を維持。対外送信・応募・投稿・納品・配置・出品なし。定期job変更なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。未取得原票は推測で埋めていない。
 
 **やりのこしたことは？（巡回563）** 3万〜5万円帯の対象商品仕様・価格根拠と既存980円記事/ZIPの対応を示す原典、商品責任者・価格承認者・ページowner/claimの特定、`goal-reset/32`工程表、出品直前価格承認、正規ページ配置、購入者/非購入者アクセスQA、注文・提供receipt・入金証跡、P466のHQ側直接確認が未完了。P210 cutoff表不一致とClarify項目4も未解決。
+
+## 巡回564 — B04価格・仕様・owner/claim原典確認とP466のHQ追跡
+
+### 開始cutoffと前回完了照合
+
+作業開始時（2026-12-07 00:35 JST）に `git ls-remote origin` で8 refを再実測してからfetchした。巡回563完了報告SHA `0f726cc2c9544e0c51d7e5428e7fed000332a1de` は自部門refの実測値と一致し、fetch後も一致した。巡回563 Git実体はcommit `0f726cc2c9544e0c51d7e5428e7fed000332a1de`、parent `86281d01abbc61be722d280f91af360f8a0f3e19`、subject `Record patrol 563 B04 scope and access QA gates`、path `codex/returns/businesses-1-15.md`、commit時blob `6a62f0140136d7c2e525a1417b75926ac95f08ca`。前回本文とGitのcommit・parent・path/blobを照合した。指定identity `LPアトリエハマ <lpatorieham@gmail.com>` を設定し、最初の新規commit前に `git log --show-signature` でauthor/committerを確認済み（署名状態N）。
+
+開始時の全ref実測値（これらを今回の開始先端値とする）：
+
+| ref | ls-remote開始値 | 指示文記載値との照合 |
+|---|---|---|
+| `codex/businesses-1-15-return` | `0f726cc2c9544e0c51d7e5428e7fed000332a1de` | 巡回563報告と一致 |
+| `codex/build-out` | `3905c2b56497d4223bd5b7d23664828a9d649a48` | 指示文の `f890fe1d84bad9da62dfa59945ed9c71460fa4ec` から前進。実測tipのparentは指示文値 |
+| `codex/hq-return` | `dcdde79a00a2bcdf8e10d3bc1b3d3f67fe121639` | 指示文の `6ceb3075a40846f83506b54fa07dc4a19b7f6584` から前進 |
+| `codex/businesses-16-50-return` | `8eb504d55df131fc23f049167f45d303e4513ffb` | 指示文と一致 |
+| `codex/businesses-51-100-return` | `9c9c82e23f9eef59eeffa93e47e84a4ea0a906cc` | 指示文の `8c30ae445690ac82dd5dae14c9f6fe6d03a51b1f` から前進。実測tipのparentは指示文値 |
+| `codex/commercial-return` | `80b96d93e21aa6fb718f3a5a597c44924ee6cb1b` | 指示文と一致 |
+| `codex/core-return` | `f8539eea75253176190ae39fde0ae958923a8dde` | 指示文の `31966004af1e01a86091e69a11b22ae37c7b1abe` から前進 |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 指示文と一致 |
+
+開始値に指示文の古いref値を流用していない。参照する最新の各lane本文は各refのtipにある保存文書であり、取得したGit記録をUIの実行完了や業務原票とは扱わない。
+
+### B04で原典から確定できた範囲
+
+- B04商品マスター `20261128_0345_HQ_MASTER_DELTA_v29_B04私的採用候補`（Drive ID `1Yh87B39KAuc06d_xR5U2nXWFZn8k_LgxbEJ6TezwClw`、modified `2026-12-05T23:05:38.487Z`）の2026-11-28 10:52 JST欄では、唯一の主系を v1.0.1 とし、ZIP `B04_monthly_order_comment_v1.0.1.zip` 40,645 bytes / 30 files、SHA-256 `f7ba643023a995227e41a1207f934bc62b09de3438500583c50a1ea679811582` と記録している。同欄は既存ZIP保存を購入者向け公開配布とは区別し、note添付・実配布・購入者取得確認・実購入/入金を未完了としている。
+- 同マスターのnote反映方針は既存記事 `https://note.com/oniki_oni/n/naad33c3ea259` の980円、既存購入者の権利、本文教材、無料/有料境界を維持し、同じ記事の付録として同一ZIPを追加する案。追加購入は求めない。実ファイル提供が確認されるまでは「配布ファイルなし」の現状説明を保つとしている。
+- 公開中の該当記事をread-onlyで開いたところ、ページはタイトル「受注金額は増えたのに件数は減った。平均受注金額と分ける月次コメント作成キット」、表示名「LPアトリエハマ」、価格¥980、本文コピー形式、Excel配布・実データ分析代行なし、配布ファイルなしと表示していた。これは観測時の公開ページ表示であり、管理者権限、購入履歴、顧客数または売上を示すものではない。
+- よって確定できたのは**既存記事の公開価格と現行説明、ならびに同記事への無追加購入ZIP付録というマスター記載の範囲**。この結果に基づき、563時点で「既存記事とZIPの対応も不明」とした部分を更新する。一方、指示で示された¥30,000〜¥50,000帯は本人の価格帯方針として記録するが、対象商品・成果物範囲・既存980円記事/ZIPとの関係を承認する原典は見つからない。したがって既存記事へ適用したり、別商品として承認済みと扱ったりしない。販売直前に確定する価格の承認者・承認原票も未取得。
+- 商品原典 `20261126_1821_SKILL_PRODUCTS_BRIEF_v1.md`（Drive ID `13qcs1O8zCaNbAAiSRBeU3vdSujSieZRI`、modified `2026-11-26T09:35:05.748Z`）は、役割設計としてHQに市場/顧客・商品選定・無料/有料境界・価格案、既存Claude Code note担当に実物/版/hash・試験・既存queue/claim確認、既存note/X実行ownerに予約受付・公開・ファイル取得・購入/入金のreceipt確認を割り当てる。また公開ownerは一人とする設計。ただし実名の現在owner、現行claim、対象記事の編集権限/接続を証明する原票は取得できていない。公開ページ上の表示名だけで管理権限を推定しない。
+
+### 未確定項目と次工程
+
+| 項目 | 今回の判定 | 確定に必要な原票 / 持ち主 |
+|---|---|---|
+| 既存B04 ¥980記事の仕様・公開価格 | 公開ページと商品マスターで確認。本文コピー教材、ファイル配布なし。 | 現状表示はread-only観測。再掲示や変更はしない |
+| 既存ZIPを980円記事に付ける関係 | 商品マスターは無追加購入の同一記事付録案を記録。実添付/購入者アクセスは未実施。 | 現行記事・添付・購入済購入者/非購入者QAのreceipt。既存note実行ownerが正規Web画面で行い、独立QA担当が照合 |
+| ¥30,000〜¥50,000帯の価格・商品仕様 | 本人の提示帯は確認。対象範囲・成果物・980円記事との関係・承認価格は原典未取得。 | 承認済み商品brief（顧客課題、成果物、権利/サポート範囲、既存記事との包含/別商品関係、価格根拠、承認者・日付）。商品責任者/HQが原票を提示し、販売直前の本人価格承認を別途記録 |
+| 販売ページowner/claim | 実名・現行claim・編集権限は未確認。 | 対象URL/アカウントに紐づく現行owner roster、claim ID・範囲・有効期限・排他/承認・正規接続のreceipt。note/X実行ownerと権限管理者が原票を提示 |
+| 正規ページ配置・アクセスQA | 未実施。 | 正規Web編集権限が判明した後にのみ配置。既存価格・本文・無料/有料境界・購入済権利を保全し、購入者の取得ZIP hash一致、非購入者への非開示、変更receiptを独立確認 |
+
+作業順は、(1) ¥30,000〜¥50,000帯が既存記事の付録範囲か独立商品かを承認済みbriefで確定、(2) 商品責任者/HQが価格根拠と承認者を記録、(3) 現行owner/claimと正規編集接続を確認、(4) 980円既存記事を維持したまま承認された範囲だけ配置、(5) buyer/nonbuyerの取得・非開示と変更receiptを独立検収、の順。未取得のbrief/owner/claim/購入原票がそろうまでは、価格の転記、商品範囲の推定、ページ変更・配置・出品はしない。外部送信・応募・投稿・納品なし。
+
+### P466のHQ直接確認
+
+対象commit `7f08c992717167018f2f34c66b2cfe5828b7b1db`（parent `5cbd3fa3df756904b85b3837900797beccf750c2`、subject `Record patrol 466 verification and paused state`）。最新取得HQ refは開始実測 `dcdde79a00a2bcdf8e10d3bc1b3d3f67fe121639`、parent `6ceb3075a40846f83506b54fa07dc4a19b7f6584`、subject `Record HQ patrol 554 Build 546 and lane verification`、path `codex/returns/hq.md`、blob `74d83d8affe793b9e94806e2accc78dc0c90f01e`。取得したHQ本文blob内のP466完全SHA出現数は0件。したがってP466のHQ側直接確認は未確認のまま。本文にSHAがないことから未取得資料全体の不存在は推測しない。Build本文 `8b90162b6de85489a414f3012939a575ec9e528a` は2件、16–50本文 `277722df5ea91225e629b9bef70b46a17793e099` は4件の参照を含むが、HQ直接確認とは区別する。
+
+### ガードレール・残件
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品・商品配置・出品は行っていない。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。自動化の設定変更なし。未取得事項は推測で埋めていない。実販売・入金・本人労力の今回実測はなし。
+
+**やりのこしたことは？（巡回564）** ¥30,000〜¥50,000帯の対象/範囲・価格根拠・承認原票、商品責任者/HQの承認記録、販売ページの現行owner/claimと正規編集権限、購入者/非購入者の実アクセスQA receipt、ページ配置・販売開始、注文/提供receiptと入金証跡、P466のHQ側直接確認、P210 cutoff表不一致とClarify項目4の訂正原典が残る。
