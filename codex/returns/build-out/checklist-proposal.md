@@ -2088,3 +2088,4 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回479照合記録：HQ/B1/B16/B51代替/商業/CORE各refのcommit・parent・返却path/blobを確認。業務原票等の独立検証は別途未了。P210・Clarify #4等は未解決、STOP/HOLD50維持。詳細：[巡回479](patrol-479.md)。
 巡回480照合：HQ/B1/B16/B51代替/商業/COREの6 refを本文・親commit・変更path/blobまで確認。独立業務原票等の検証は別途未了。P210・Clarify #4未解決、STOP/HOLD50維持。詳細：[巡回480](patrol-480.md)。
 巡回481照合：HQ/B1/B16/B51代替/商業/COREを本文・parent・変更path/blobまで確認。独立業務原票等の検証は別途未了。P210・Clarify #4未解決、STOP/HOLD50維持。詳細：[巡回481](patrol-481.md)。
+巡回482照合：HQ/B1/B16/B51代替/商業/COREを本文・parent・path/blobまで確認。独立業務原票等の検証は別途未了。P210・Clarify #4未解決、STOP/HOLD50維持。詳細：[巡回482](patrol-482.md)。
