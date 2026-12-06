@@ -4483,3 +4483,9 @@ P210では2組のcutoff記載が異なる事実を文書上確定できる。差
 前回巡回547報告SHA `3905c2b56497d4223bd5b7d23664828a9d649a48` は開始時Build `git ls-remote` と一致。今回の開始時6 lane tipはHQ `dcdde79a00a2bcdf8e10d3bc1b3d3f67fe121639`、事業1–15 `0456ff290abf3f9229d99737816bbaf6b7d0e861`、事業16–50 `fc85e98dac271a269a915268df58cad135630fb1`、事業51–100代替 `9c9c82e23f9eef59eeffa93e47e84a4ea0a906cc`、商業 `d88db6e8da269b0dcd7ba42e5b4c8072cd701d08`、CORE `f8539eea75253176190ae39fde0ae958923a8dde`。各返却本文・parent・path/blob・blob再hashは[巡回548記録](../returns/build-out/patrol-548.md)に登録。
 
 B1–15のP564 Git返却文書は確認済みだが、元タスク画面本文はブラウザーにタブがなく未確認。商業P555 source registerは不足原票の役割・参照を整理した内部文書で、P386独立検証は未完了。照合後のB51通常 `9b1604d208018ad7f74a06bbb8551b66d7cc7b3b`、商業 `e2e3edbf2eb68db64d1654baad1a4b52c41d4130`、CORE `595674a9bacc2487f9c30faee44854aa0038beaf` はSHAのみ・本文未読・未検証。P210 cutoff不一致とClarify項目4は未解決。STOP/HOLD50、判定据置き。未取得は推測で補っていない。
+
+## 巡回549 — 548後の6レーン照合
+
+前回548報告SHA `f83bf48958a98ec89e3c9d649d6929e614811d4b` は開始時Build `git ls-remote` と一致。開始cutoffはHQ `d23a92d7a8949416bb3163aec94c02e046d6c12d`、B1–15 `12ea3d8a908cee20dffbdba8924dcde2758797e0`、B16–50 `f0b059135ac790bc29eed1e9749ed4e46e26a22c`、B51代替 `9b1604d208018ad7f74a06bbb8551b66d7cc7b3b`、商業 `e2e3edbf2eb68db64d1654baad1a4b52c41d4130`、CORE `595674a9bacc2487f9c30faee44854aa0038beaf`。指定各ref、feat/initial-handover-index、clarify-unknowns、mainは開始時再測定値と一致。6 commitのparent/path/blobとblob再hashは[巡回549記録](../returns/build-out/patrol-549.md)に記載。
+
+548で分離されたB51代替P611・商業P556・CORE P578のGit返却本文を確認。548以降の新完了としてHQ P555、B1–15 P565、B16–50 P566も確認した。B1–15のGit返却は読了した一方、元タスク画面本文はCDPブラウザーのタブがなく未確認。照合後にB51 refが `63be0fc55967157923be116edcc42518cba9b412` へ進んだため、SHAのみ・本文未読・未検証として分離。P386未検証、P210・Clarify項目4未解決。STOP/HOLD50、判定据置き、対外送信なし。詳細と残件：[巡回549](../returns/build-out/patrol-549.md)。
