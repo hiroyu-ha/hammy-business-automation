@@ -17592,3 +17592,54 @@ HQ518/519およびBuild cutoff ref記載差は未解決のまま保持する。�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回551）** HAMMY-MONEY-001の目標（月20万円・本人労力10〜15%）の達成証拠と自動運用の実測、P210 cutoff表不一致とClarify項目4の訂正原典、HQ518/519およびBuild cutoff ref差を解消する権威記録と各ref原典照合、P502開始SHA記載差と追加測定時刻の独立ログ、P391/P390・過去SHA出所差・P466/HQ収載差の根拠、各部門owner/claim・独立業務原票・receipt/QA、B51通常lane、商業P386・tracker証跡、Windows原票群1–11/CMD1020・CORE群別根拠、既存7 jobの履歴・receipt・監査・独立照合・7日安定記録が残る。
+
+## 巡回552 — HQ P551照合、Build P544独立検証、Clarify項目4の訂正文案
+
+### ゴールピンと今回の範囲
+
+HAMMY-MONEY-001のゴールピンは「自動でお金を稼ぐマシーン」。まず対象事業1件で月5万円の入金を証跡付きで達成し、最終的に事業単体で月20万円の入金を証跡付きで達成する。本人の労力は10〜15%を目標とする。これは目標設定であり、現在の収益・自動化・労力比率の達成証拠ではない。Build P544の記載は当時の月20万円目標として照合し、本指示による段階目標をここに記録した。判定変更・PASS格上げはしていない。
+
+### 開始時先端・巡回551完了本文
+
+作業開始時の `git ls-remote origin` 実測値はHQ `codex/hq-return` = `5e0ac10b194b21675228d19439d4cf513653ee11`、Build `codex/build-out` = `233e7f01d2b81df701d6b5a4be65ccf3d585f826`、Clarify `codex/clarify-unknowns` = `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。巡回551報告SHA `5e0ac10b194b21675228d19439d4cf513653ee11` は開始時HQ先端と一致した。実測後に各refをfetchした。
+
+巡回551完了本文をGit上で確認した。HQ commit `5e0ac10b194b21675228d19439d4cf513653ee11` のparentは `d8389b41a6a5137c6675c0f949aee66737c4007b`、subjectは `Record HQ patrol 551 verification`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。本文はBuild P543のGit整合性確認を報告し、収益・本人労力・自動運用の実績証明ではないと境界を置いていた。
+
+### Build P544の独立Git実体照合
+
+指定Build commit `233e7f01d2b81df701d6b5a4be65ccf3d585f826` のparentは `bc8e72a9c526ecb7cb2b4b3b4fdb2fb13db8374c`（P543）、subjectは `Aggregate patrol 544 deferred lane returns`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。commit本文、変更path一覧、`codex/returns/build-out/patrol-544.md` を実読した。変更8 pathすべてでcommit treeのblob IDと、commit時点のblob内容に対する `git hash-object --stdin` の再計算値が一致した。
+
+| 変更path | tree blob = 内容再hash |
+|---|---|
+| `acceptance/checklist-20.md` | `5983d07d27d0b412641d8d333e2fb681ccac2406` |
+| `codex/returns/build-out.md` | `169a5f782c79ebcc303f24541d1a954e45710a45` |
+| `codex/returns/build-out/FINAL-v2.md` | `93a381184201a5541d01d0cafc87ee54083741dd` |
+| `codex/returns/build-out/checklist-proposal.md` | `3cdc4199791a11fd654b9181fd6bf12301102c39` |
+| `codex/returns/build-out/jobs-dossier.md` | `5cfaa6dd2c33c32463a3c369084516ab5f78d944` |
+| `codex/returns/build-out/patrol-544.md` | `5dc4eddf2b41c2f69b23cc53bfe802157ca01106` |
+| `codex/sessions/registry.md` | `911266857a298f1c4a4676e7166cea91a3a16d59` |
+| `operations/stability-ledger.md` | `b6d8c9b4bf2eed96e8f1f32f1737bababd5af29f` |
+
+確認範囲はBuild P544のcommit・本文・変更8ファイルのGitオブジェクト整合性。P544に列挙された各レーン返却や業務原票をこの検証で独立認証したものではなく、収益実績・自動稼働・本人労力の測定もしていない。
+
+### Clarify項目4 — 原典矛盾と作成者確認用案
+
+開始時のClarify ref `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` にある `codex/returns/02-history-jobs-cmd1020.md`（blob `5fdb5184cf707299728e1dd0c491df254c274f7a`）を実読した。項目4本文は、`aibf-handoff-20261127` のtipを `4f72bab9b7389f6a0d242f4a01ab73cb4ef187c3`、別branch `aibf-audit-20261130` のtipを `9d8c44308c0799571e99b783997457dfb8840329` と確認し、「未取得: なし」としている。一方、同じ返却末尾の未取得リスト項目4は「branch名と4f72babがtipか。必要: private repo全branch/tip」と未取得のまま残す。矛盾箇所はこの確認済み記述と末尾の項目4である。
+
+本作業でhama-skills-mdの公開 `git ls-remote --heads` を再測定し、上記handoff/audit両tipが公開広告refとして引き続き観測されることを確認した。主repoのref一覧にも `goal-reset/35` は見つからず、到達できたGit原典から著者訂正文または適用用commit-message案を取得できなかった。非公開・非広告refを含む完全なprivate inventoryは確認していない。よって元返却は編集せず、項目4は文書矛盾・著者訂正待ちとして未解決のまま扱う。
+
+**作成者確認用訂正文案（未適用・未送信）**
+
+> 4. hama-skills-md固定版履歴：公開Git refsを2026-12-06に `git ls-remote --heads` で確認。`aibf-handoff-20261127` の公開tipは `4f72bab9b7389f6a0d242f4a01ab73cb4ef187c3`、`aibf-audit-20261130` の公開tipは `9d8c44308c0799571e99b783997457dfb8840329`。この範囲ではhandoff branch/tipを確認した。非公開・非広告refを含むprivate repo全refの完全inventoryは未取得。
+
+> 未取得リスト項目4（案）：private repoの非公開・非広告refを含む完全なbranch/ref/tip inventory。必要な原典：repo管理者による全refの時刻付きinventory。上記2件の公開tip確認とは範囲を区別する。
+
+これは作成者の確認を求めるための案であり、原返却への適用、訂正commit、承認、送信のいずれも発生していない。項目4をPASSまたは解決済みにしていない。
+
+### 未解決事項・維持事項
+
+HQ518/519およびBuild cutoff ref記載差は未解決のまま保持する。P210 cutoff表不一致も訂正原典なしで未解決。Clarify項目4は、本文と未取得一覧の文書矛盾が著者訂正待ちで未解決。未取得情報は推測で補っていない。
+
+STOP・HOLD50維持。依頼範囲はリポジトリ内の記録・検証のみとし、B04限定の許可範囲である照会送信・ZIP設置・販売開始、またはHOLD50保持者への問い合わせは実行していない。その他の対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回552）** Clarify項目4の作成者確認・訂正commitとprivate全ref inventory、P210 cutoff表不一致の権威訂正、HQ518/519・Build cutoff記載差を解消する権威記録、HAMMY-MONEY-001の月5万円・月20万円の入金証跡と自動運用・労力10〜15%の実測、各部門owner/claim・独立業務原票・receipt/QA、B51通常lane、商業P386とtracker証跡、Windows原票11群/CMD1020証跡、既存7 jobの履歴・receipt・監査・独立照合・7日安定記録が残る。
