@@ -4537,3 +4537,7 @@ B1–15のP564 Git返却文書は確認済みだが、元タスク画面本文�
 ## 巡回560 — 6レーン照合・画面再読
 
 前回559報告SHA `fb0507e7bc5efd7935f2374442de1fde8af5ad01` は開始時Build ls-remoteと一致。6レーンの本文・parent/path/blob・再hashを照合。B51代替は指定 `d2e8575e…` から開始時先端 `3e6390eb…` までの2 commitを確認。元タスク画面はタブなしで独立再読未解消。読了後HQ `012c5f2378edd259c02a53501027f37f71f63ea6` はSHA-only・未検証。P210/Clarify4未解決。詳細：[巡回560](../returns/build-out/patrol-560.md)。
+
+## 巡回561 — 6レーン・HQ後着本文の照合
+
+前回560報告SHA `802095c7829988e49fdf4fc5420def949d97119e` は開始時Build先端と一致。指定6レーンの本文・parent/path/blob・内容再hashを照合。HQ後着 `012c5f2378edd259c02a53501027f37f71f63ea6` の本文も確認し、SHA-only状態を解消。元タスク画面はCDPタブ0件で未確認。記録作成中にB51代替 `c27daac596a8391b4b8ac8d0629e3e9933344b91` へ進行、SHA-only・未検証。P210/Clarify4未解決。詳細：[巡回561](../returns/build-out/patrol-561.md)。

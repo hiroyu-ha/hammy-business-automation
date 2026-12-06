@@ -2869,3 +2869,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回559：6レーンのGit返却本文・parent/path/blob・blob再hashを照合し、P558で未検証だったHQ/B51代替を本文確認済み化。元タスク画面の独立再読は未解消。後読のHQ/B51代替先端はSHA-only・本文未検証。実入金、job実行/receipt、settings audit、独立QA、宛先側照合、7日安定性の新証拠ではないため安定日数・収益目標に算入しない。STOP/HOLD50維持、判定変更なし。P210/Clarify4未解決。詳細：[巡回559](../codex/returns/build-out/patrol-559.md)。
 
 巡回560：6レーンの返却本文・parent/path/blob・再hashを照合し、559で未検証だったHQ/B51代替本文を確認。B51代替は依頼SHAと実測最新の両方を本文照合。元タスク画面再読は未解消。読了後HQはSHA-only・本文未検証。記録照合は実入金、job実行/receipt、独立QA、宛先側照合、7日安定性の証拠ではなく、安定日数・収益目標に算入しない。STOP/HOLD50、判定据置き、P210/Clarify4未解決。詳細：[巡回560](../codex/returns/build-out/patrol-560.md)。
+
+巡回561：6レーンのGit返却本文・parent/path/blob・再hashを照合。HQ後着 `012c5f2378edd259c02a53501027f37f71f63ea6` の本文照合を完了。元タスク画面の独立再読は未解消。記録作成中のB51代替 `c27daac596a8391b4b8ac8d0629e3e9933344b91` はSHAのみ・本文未検証。記録確認は実入金、job実行/receipt、独立QA、宛先側照合、7日安定性の証拠ではなく、安定日数・収益目標に算入しない。STOP/HOLD50、判定据置き。P210/Clarify4未解決。詳細：[巡回561](../codex/returns/build-out/patrol-561.md)。
