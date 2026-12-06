@@ -13449,3 +13449,20 @@ Windows原票11群は全群 `Not retrieved`。群1 S01 deployment manifest/実by
 CMD1020は `BLOCKED` 維持。P433/P432不整合、P210 cutoff表不一致、Clarify項目4は訂正原典が未取得のため未解決のまま。STOP・HOLD50維持。対外送信なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回536）** Windows原票群1〜11、private manifest/receipt・群別受領記録・取得metadata、「取得5群／未取得6群」差の一次根拠、CMD1020原本・attestation・issuer ACK・拒否execution原票・receiver側確認、P433/P432の権威根拠、P210 cutoff訂正原典、Clarify項目4の矛盾解消根拠・訂正commit/private refs、P391/P390・P466/HQ記載差、独立業務原票・receipt/QA、B51通常レーン資料、商業P386・tracker証跡、既存7 jobの履歴・監査・独立照合・7日安定記録。
+
+## 巡回537 — P536自己点検と指定cutoff各レーン照合
+
+開始時の `git ls-remote` 実測値は以下のとおり。CORE `146cb2212e9ba52baff6649c0de00a227ad0e5e8` は巡回536の報告SHAと一致した。P536完了本文を全文実読し、Git実体ではcommit `146cb2212e9ba52baff6649c0de00a227ad0e5e8`、parent `86158ae087bd078ebf184be6968b76fa6fb073f0`、path `codex/returns/core.md`、同commit時点のblob `9cff594aaf5d3c3b4ca4382ff4f4fe39da2d48cc` を確認した。
+
+| lane / 開始cutoff | commit / parent / path blob | 実読した記録の範囲 |
+|---|---|---|
+| Build `5ae0ddf5565175cb04933bf95bd3d39b996c85bb` | parent `885172a20374dd8dbc81f8f1fa397f3f3faea794`; `codex/returns/build-out.md` blob `e4197874ebb2bb1d1f61116cb4914b37270153a6` | P506集約は6つの締切refと5つの後着refを照合したと記録し、読了後の追加前進なし。P210・Clarify項目4は未解決。 |
+| HQ `8e640a94145e3f070b1f8620e1fddcb9c0acdc4e` | parent `0456a6cfc4aeb411aa0fc4ecf2a7b111cc5fe798`; `codex/returns/hq.md` blob `a75d1e8f125ebc04e2728bcce80459a790d037e8` | P513はBuild P505等の文書整合を扱う一方、独立業務原票・owner/claim・receipt/QAの再検証ではないと明記。P466/HQの独立証跡等は未確認。 |
+| 事業1–15 `15b92739790fc0b0d71cc3344471f5a42f473ea1` | parent `464efa81317944b038717d2461202c877fe3e227`; `codex/returns/businesses-1-15.md` blob `f9b63fda85393bccd05f92cf28d4432ad16d8716` | P523はP466のHQ直接確認・独立証跡を未解決としており、別laneのSHA参照をHQ確認に転用していない。 |
+| 事業16–50 `0ed6736417e4793dc0a89e44f1016efc0d008523` | parent `129846a6474427a695b954e3ef70e7bc2a1dde7c`; `codex/returns/businesses-16-50.md` blob `d33896a7ff6c59840544f5ca47f59feaeb273f4f` | P524本文でもHQ独立検証とP466/HQ記載差の根拠は未確認・未解決。 |
+| 事業51–100 `3100c9c2f7add8336f374f9f83980a894e180d42` | parent `7b6aecc53428b2d397ab19f3056c85d2330fb385`; `codex/returns/businesses-51-100.md` blob `9f28d60d283408d347e3a433aa43a886850a066b` | P569相当は代替laneの記録。P568の後着SHAを認識するが、構築本文照合・B51通常laneの証拠は未確認として区別。 |
+| Commercial `d8df12ccd2319ca2b4339800cdbba41c1059009c` | parent `c1eafd95b537210fdcdf461546c4cee7922a7206`; `codex/returns/commercial.md` blob `f7b111dd04d4403e422887710160e1924b824b51` | P514はP386、正規tracker/custodian/公式照合日、業務原票・receipt/QAを未取得または未確認としている。 |
+
+以上は指定時点の各laneのcommit・本文path・blob、および各返却に記録された確認範囲の照合である。これらの返却の相互参照は独立の業務原票・受領証明の代替ではなく、開始cutoff以降の前進を今回のcutoffに混ぜていない。Windows原票11群は全群 `Not retrieved`。群1 S01 deployment manifest/実bytes — `Not retrieved`; 群2 `stage0_runs` 2周期 — `Not retrieved`; 群3 System/Application events 2周期 — `Not retrieved`; 群4 verify issues/collection JSON/event・Action — `Not retrieved`; 群5 queue data/traceback/source/schema — `Not retrieved`; 群6 receiver verifier/source/version/issuer execution log — `Not retrieved`; 群7 CMD1020 rev3 local original — `Not retrieved`; 群8 CMD2342 original/issuer hash/body bytes — `Not retrieved`; 群9 claim・owner records — `Not retrieved`; 群10 FLEET-to-job/process mapping — `Not retrieved`; 群11 per-file retrieval metadata/private manifest・receipt/trust anchor — `Not retrieved`。受領数・群別照合は未確認・未了。「取得5群」記載との差を解く一次原票・receiptは未取得であり、食い違いは未解決。CMD1020は `BLOCKED` 維持。P433/P432不整合、P210 cutoff表不一致、Clarify項目4も未解決のまま。STOP・HOLD50維持。対外送信なし。ChatGPT側定期job変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回537）** Windows原票群1〜11、private manifest/receipt・受領数の群別根拠・各群metadata、「取得5群」記載の一次根拠、CMD1020原本・attestation・issuer ACK・拒否execution原票・receiver確認、P433/P432の権威根拠、P210 cutoff訂正原典、Clarify項目4の訂正原典・commit/private refs、P466/HQ独立証跡と記載差の説明原典、owner/claim・業務原票・receipt/QA、B51通常lane、商業P386とtracker正本・custodian・照合日、既存7 jobの履歴・監査・独立照合・7日安定記録。
