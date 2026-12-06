@@ -16779,3 +16779,50 @@ ZIPの取得・再hash・QAは巡回566で確定済みのため今回繰り返�
 STOP・HOLD50維持（B04限定の部分解除に該当する外部行為は今回実施せず）。対外送信・応募・投稿・納品、商品ページ編集、ZIP配置、出品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得情報を推測で補っていない。月5万円/月20万円の実入金と本人労力10〜15%の証跡も今回取得していない。
 
 **やりのこしたことは？（巡回570）** B04の承認済み商品範囲・価格承認原票、現任商品責任者/価格承認者の割当・履歴、販売ページowner/claim・編集権限の現行証跡、承認後の正規配置と購入者/非購入者QAが残る。P466完全SHAのHQ側直接確認、P210 cutoff表不一致とClarify項目4の訂正原典も未取得・未確認。ZIP照合はP566で確定済みのため再実施していない。
+
+## 巡回571 — B04公開価格の現況確認と承認・claim原票の切り分け
+
+### ゴール・前回完了本文・開始cutoff
+
+HAMMY-MONEY-001のゴールピンは、自動でお金を稼ぐマシーン。対象事業1件で集客から受注・制作・納品・入金までを同一取引IDで追跡し、本人労力を全工程の10〜15%に抑え、まず月5万円、最終的に月20万円の入金を証跡付きで達成すること。今回の調査は販売開始・入金・労力実績の証明ではない。
+
+作業開始前に `git ls-remote https://github.com/hiroyu-ha/hammy-business-automation.git` を実行し、実測後にfetchした。前回570報告SHA `c27ca7684500c5055de96f8dfc02d9a3a275939c` は `codex/businesses-1-15-return` の開始時実測値と一致した。前回完了commitは `c27ca7684500c5055de96f8dfc02d9a3a275939c`、parent `595db5842d6fcc9aca118fd0be71f835944f2048`、subject `Record patrol 570 B04 approvals and HQ P466 check`、path `codex/returns/businesses-1-15.md`、commit時blob `e40f2a7505ad2f45bf424737ec3f5ccb736482e7`。前回本文のGit実体を照合した。前回Worked 4m20s・完了時刻2026-12-07 02:38:57 JSTは依頼本文に記載された値であり、別の実行ログでは検証していない。
+
+| ref | 今回の開始時 `ls-remote` 実測 | 指示文の値との照合 |
+|---|---|---|
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 一致 |
+| `codex/build-out` | `2418fff3dbf54d3af655d3e558aacfb41396355e` | 指示値 `2418fff3...` と一致 |
+| `codex/hq-return` | `963cb786bf993263ff00203196d8226dd748e556` | 指示値と一致 |
+| `codex/businesses-1-15-return` | `c27ca7684500c5055de96f8dfc02d9a3a275939c` | 前回570報告と一致 |
+| `codex/businesses-16-50-return` | `dece589f2b304a2f48c3f80b66557c798d531905` | 指示値と一致 |
+| `codex/businesses-51-100-return` | `890b3435a92de77e0956eca2e4f1056487399cee` | 指示値 `317e6c84...` が実測commitのparent。実測subject `Record patrol 617 source and prior return verification`。Git上の後続1 commitとして区別 |
+| `codex/commercial-return` | `37a3816f9a6a138fceeaace58ceba60180a63ce8` | 指示値と一致 |
+| `codex/core-return` | `f031e2fbfe8a4faf54f53da99b6b69d2cbef0f3e` | 指示値と一致 |
+
+開始先端は実測値を使用し、指示文の前回cutoffは比較値としてのみ扱った。Git identityは `LPアトリエハマ <lpatorieham@gmail.com>` に設定。最初の新規commit前に `git log --show-signature` でauthor/committerを確認し、暗号学的署名状態 `N`（署名なし）を別記する。
+
+### B04販売ページを読んで確定できた範囲
+
+今回、公開中のnote記事 `https://note.com/oniki_oni/n/naad33c3ea259` を読み直した。ページ表示では作者名「LPアトリエハマ」、価格¥980、本文コピー形式、ダウンロードファイル・Excel配布・実データ分析代行なしと記載されている。これは**閲覧時点の公開ページ表示**の確認であり、アカウント管理画面、価格決裁記録、本人の現行編集claimを見たものではない。
+
+Drive上のB04商品master v29（ID `1Yh87B39KAuc06d_xR5U2nXWFZn8k_LgxbEJ6TezwClw`、検索メタデータ更新 `2026-12-05T23:05:38Z`）、HQ master v42（ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`、検索メタデータ更新 `2026-12-06T16:48:52Z`）、商品設計brief v1（ID `13qcs1O8zCaNbAAiSRBeU3vdSujSieZRI`）を再取得・確認。商品briefはHQの商品選定/価格案・編集判断と、既存note/X実行ownerによる正規アカウント発行を役割として定義しているが、正式事業ID・現地キューIDは照合中とし、氏名付きの現任者台帳や記事単位のclaim/権限receiptは示していない。検索対象内に、本人の3万〜5万円帯指示を具体的商品範囲・承認者・日時へ結ぶ承認済み価格原票は見つからなかった。未検索範囲に原票が存在しないとは結論しない。
+
+| 求められた事項 | 確認できたこと | 判定・次に要る原票 |
+|---|---|---|
+| 現行B04公開価格と商品範囲 | 公開ページは¥980、本文コピー型、ファイル配布/分析代行なしと表示 | 現行公開表示として確定。3万〜5万円帯の販売対象と同じ商品とは扱えない |
+| 3万〜5万円帯の価格承認 | 本人指示は帯域を示すが、確定額は出品直前。検索したmaster/briefに対象商品・提供範囲・決裁者・日時を含む価格承認原票なし | **未確認**。3万〜5万円オファーの提供物/権利/サポート範囲と価格根拠を定めた承認済み商品仕様、決裁者・日付・版が分かる承認履歴が必要 |
+| 現任商品責任者 | briefの役割定義はあるが、現行の氏名付き商品割当は確認できず | **未確認**。現行商品割当台帳と責任範囲・有効期間が必要 |
+| 価格承認者 | 価格案を扱う役割は記述されるが、現行の決裁者・承認履歴は確認できず | **未確認**。価格決裁権限表と対象商品の承認履歴が必要 |
+| ページowner/claim・編集権限 | 公開ページの作者表示はある。一方、実行所有者の現行アカウント、記事IDとの管理上の結び付き、claim範囲/期限、編集接続receiptは未取得 | **未確認**。正規noteアカウントのowner roster、記事ID `naad33c3ea259` に対するclaim/期限と編集権限を示す管理原票または公式receiptが必要 |
+
+従って今回前進した具体物は、既存公開ページの現行表示を直接確認し、¥980本文コピー商品と3万〜5万円帯オファーを混同しない境界を確定したこと。価格承認・責任者・承認者・編集claimの確定には至っていない。商品ページは編集せず、価格変更・ZIP配置・購入・販売・外部連絡もしていない。ZIP照合は巡回566で確定済みのため再実施しない。
+
+### P466のHQ側直接確認
+
+P466対象完全SHAは `7f08c992717167018f2f34c66b2cfe5828b7b1db`（自部門本文 `codex/returns/businesses-1-15.md`、blob `b32fa5398a8b8a63594a74e5017150276f192799`）。今回fetchした最新HQ commitは `963cb786bf993263ff00203196d8226dd748e556`、parent `3c84997816f0f3236956c186905d12adbe8487d6`、subject `Record HQ patrol 560 Build 552 and lane screen status`。`codex/returns/hq.md` のblob `7033fe31cffd731b69f8ebeae07eb50ed7c2dd98` を実読し、本文全体でP466完全SHAの出現は0件。HQ側直接確認は**未確認のまま**。本文にないことを未取得資料の不存在とはみなさず、Build/B16等の別レーン記載もHQ確認に読み替えない。
+
+### ガードレールと残件
+
+STOP・HOLD50を維持。指示範囲どおり外部送信・応募・投稿・納品、商品ページ変更・ZIP配置・販売なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。月5万円/月20万円の実入金および本人労力10〜15%の証跡は未取得。
+
+**やりのこしたことは？（巡回571）** 3万〜5万円オファーの承認済み商品範囲・価格根拠・決裁原票、現任商品責任者と価格承認者の割当/権限履歴、正規note owner/claim・編集接続receiptが残る。P466完全SHAを含むHQ側直接確認、P210 cutoff表不一致とClarify項目4の訂正原典も未取得・未確認。承認後の配置・購入者/非購入者QA、販売/入金の証跡も未取得。ZIP再照合は不要。
