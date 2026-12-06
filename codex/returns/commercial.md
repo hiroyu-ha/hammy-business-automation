@@ -2624,3 +2624,47 @@ HAMMY-MONEY-001の目標（対象事業でまず月5万円、最終的に月20�
 - 同scopeの公式完了eventと最新照合日を照合プロセス/schema/audit-log管理者から取得。
 - 正規trackerのscope・基準時点・状態定義・母数・区分別件数を取得し突合。
 - P210 cutoff表不一致とClarify項目4の訂正原典を取得。照会ドラフトは未送信。進行中取引は `UNKNOWN`、公式最新照合日は `未取得`、P386は未検証。
+
+## 巡回573 — P386進行中取引の取得可否と保留中差分の継続
+
+### 巡回572本文・開始先端の照合
+
+開始時の `git ls-remote origin refs/heads/codex/commercial-return` 実測値 `9de0ce10003249aafdccad482af3d656aa8d9d38` は、巡回572完了本文の報告SHAと40桁すべて一致した。実測後にfetchし、remote refも同じ値。巡回572 commitはparent `4f11d970659b37f0dfc3734b95015af7444eacdf`、subject `Record patrol 572 P386 evidence status`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、変更path `codex/returns/commercial.md`、commit時blob `857d76ef283b5637c538dfea5ac6135cea8cd449`。本文を実読し、P386原典未取得、取引UNKNOWN、公式日付未取得、566節削除はpushから除外、照会未送信を確認した。
+
+### 確認した公開Git・Drive資料
+
+公開Gitの `git grep -i P386` で対象レーン内の該当記録を調べた。現在の記録は `codex/returns/commercial.md`、参照レジスター `codex/requests/goal-reset/38/03-p386-source-register.md`、旧来の `codex/returns/commercial-execution.md` と `codex/returns/commercial-owner-handoff.md` にあり、P386の未検証状態や必要証跡を記録するもの。承認済み5事業一覧や実業務原票を含む別ファイルは見つからなかった。`commercial-execution.md` のP386参照は旧巡回450時点の未検証記録、owner-handoffのP386節は巡回554の参照レジスター案内であり、現在の承認・取引状態を示す更新原典ではない。参照レジスターが挙げるB51代替P386相当commit `e00bb655fa1d4e8f8931918160c44c7b6e302a37` は別レーンの自己申告記録で、商業scopeの対象一覧・取引証拠へ読み替えない。
+
+Driveの読み取り専用検索は次の通り。
+- `P386`：既知の `meeting_20260821_extracted.txt`（ID `12rwaZKXc-dJZqRu3rYPGoOrq5pO6GQDx`）のみ。承認一覧・tracker・audit原典ではない。
+- `P386 approved target list`、`P386 owner rights assignment`、`P386 official reconciliation event`、`P386 transaction count scope`：各0件。
+該当検索内での未発見であり、資料不存在の証明ではない。
+
+### 取得可否
+
+| 確認対象 | 巡回573での判定 | 必要な原典・提示元・照合条件 |
+|---|---|---|
+| P386承認済み対象一覧（5事業） | **未取得 / UNKNOWN** | P386決定者または一覧正本管理者から承認対象ID、承認event、版/hash、改版履歴を取得し、一意な5件を照合する。 |
+| 対象事業と原票ID・版・hash・正規locatorの対応 | **未取得 / UNKNOWN** | 原票台帳管理者・各事業source custodianから行別対応表、原票/receipt、承認済みread-only locatorを取得し、承認一覧と全件突合する。 |
+| 実担当者ID・権限・有効期間 | **未取得 / UNKNOWN** | HQ owner/assignment台帳、商業owner/claim台帳、tracker ACL/custodian台帳、各原票custodianの現行記録を取得し、ID・権限範囲・scope・有効期間を確認する。役割名から人物を推定しない。 |
+| 同scopeの公式照合event・最新照合日 | **未取得**。公式最新照合日は **未取得** | 照合プロセスowner、schema/field管理者、audit-log custodianからfield定義/timezone、同scope最新完了event ID、event/recorded時刻、actor role、outcomeを取得し独立再現する。Git/Drive更新日は代用しない。 |
+| scope一致の進行中取引有無・区分別件数 | **UNKNOWN**（0件とは確認されていない） | 正規tracker owner・登録/ACL custodian・集計仕様管理者からsystem-of-record、scope、snapshot時点、状態定義、重複・取消・除外、母数/元行/集計式を取得し、進行中・終了・保留・未分類の合計を突合する。 |
+| 最短収益経路・収益化時期 | **判定不能** | P386対象、進行中状態、受注/契約・納品/受領・請求・実入金を同一取引IDで結ぶ原票がない。目標から経路や時期を推測しない。 |
+
+**前進した項目:** 商業lane内のP386記載を横断検索し、既存レジスター・過去返却以外に承認原典や現在のtracker/監査証拠を示す文書がないことを確認した。Driveでも4つの具体検索語句に該当原典が見つからず、広い検索で得た会議メモは対象外と区別した。
+
+**前進なしの項目:** 承認一覧、原票対応、担当/権限、公式照合event/date、scope一致の取引有無/件数は未取得。P386は未検証。照会文は既存ドラフトのみで、今回も送信していない。
+
+### 巡回566部分削除の扱い
+
+作業開始前から `codex/returns/commercial.md` の巡回566節94行削除がステージされていることを再確認した。これは履歴記録を削除する差分でP386検証には不要なため、**保持を継続し今回のpushに含めない**。ローカルの既存ステージ内容を変更せず、巡回573 commitはリモート開始先端 `9de0ce10003249aafdccad482af3d656aa8d9d38` から記録追記だけを含める。
+
+HAMMY-MONEY-001（対象1事業でまず月5万円、最終月20万円の証跡付き入金、本人労力10〜15%）を目標として維持。今回の確認は売上・入金証拠ではない。STOP・HOLD50維持（B04限定部分解除の行使なし）。対外送信・応募・投稿・納品なし。ChatGPT定期ジョブの変更・新規作成・再有効化なし。main直接pushなし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得を推測で補っていない。
+
+**やりのこしたことは？（巡回573）**
+- P386決定者/一覧正本管理者から承認済み5事業一覧、承認event、版/hash、履歴を取得。
+- 原票台帳管理者・各source custodianから各事業の原票ID・版/hash・正規locator・receipt対応を取得。
+- HQ/商業owner・assignment/ACL/custodian台帳から実担当者ID・権限・有効期間を取得。
+- 照合プロセス/schema/audit-log管理者から同scope公式完了event・最新日を取得。
+- 正規tracker owner/集計仕様管理者からscope・基準時点・状態定義・母数・区分別件数を取得し照合。
+- P210 cutoff表不一致とClarify項目4の訂正原典を取得。照会は未送信。取引状態は `UNKNOWN`、公式最新照合日は `未取得`、P386は未検証のまま。
