@@ -14050,3 +14050,74 @@ HAMMY-MONEY-001は同一取引IDで集客から実入金まで追跡できる対
 P210 cutoff表不一致とClarify項目4は未解決のまま。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得は推測で埋めていない。
 
 **やりのこしたことは？（巡回580）** goal-reset/34承認済み原典、正式3欠陥定義・受入条件、個人custodianと保存先、群1/3/7の権威ある修正指示と原票、取得日時/run-cycle/hash付きWindows原票群1〜11と記入済みHQ receipt、「取得5群」記載の一次根拠、CMD1020独立証拠、P210 cutoff訂正原典、Clarify項目4の承認済み訂正原典の取得が残る。
+
+## 巡回581 — P580照合、正式定義・custodian・原票前提の再確認
+
+### 開始時cutoffとP580完了本文
+
+作業開始時に `git ls-remote origin` で10 refを再測定し、各実測値を開始時cutoffとしてfetchした。
+
+| ref | 開始時実測SHA | 指示文値との照合 |
+|---|---|---|
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 一致 |
+| `codex/build-out` | `79936cf8631bc645fd2fd3350226dec05e9f8dae` | 一致 |
+| `codex/hq-return` | `5c87d26c467fdb5afc880d87b7dcee2da2cbb3f2` | 一致 |
+| `codex/businesses-1-15-return` | `89cdd263be964e32b04667505c9f5f2b3fe2488d` | 一致 |
+| `codex/businesses-16-50-return` | `395c24c13c1bd77abfcc020578a1e66aa4899a87` | 一致 |
+| `codex/businesses-51-100-return` | `43f93c40c05ab9dece1f90cbae18a5fdc812e88f` | 指示文値 `edd4975bac14726527bc17840329923ff6cde697` と不一致。今回実測先端のparentは `edd4975bac14726527bc17840329923ff6cde697`。開始時cutoffは実測値 |
+| `codex/commercial-return` | `e71cc2bf719aae34573ad34220b09e285bd5e3e3` | 一致 |
+| `codex/core-return` | `d4edad2ae76f04ff6da4af7b3400b3d6323146f4` | 巡回580報告と一致 |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | 一致 |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` | 一致 |
+
+P580完了SHA `d4edad2ae76f04ff6da4af7b3400b3d6323146f4` は開始時CORE先端と一致した。Git実体はparent `0310bb0f22361b73b686e95d699c35e3cc2e662e`、path `codex/returns/core.md`、P580時点のpath blob `4d2c0e14a29a5c60b6a58a523532c493269dd639`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 最新Build/HQ返却と原典・custodianの取得可否
+
+最新Build-out P550 commit `79936cf8631bc645fd2fd3350226dec05e9f8dae`（parent `0425800d306aac5847a3610c753ea9d189ed34df`、subject `Aggregate patrol 550 lane verification`）の `codex/returns/build-out/patrol-550.md`（blob `99ff2aeb1d7904eed54fa5c153e267b019772052`）を読み、CORE P579の引用箇所を確認した。同記録も `goal-reset/34` 正本・custodianは未取得、正式定義と技術差分の対応は未確認、Windows原票11群Not retrieved、CMD1020 BLOCKED、「取得5群」の一次根拠は未確認としている。今回実測した各レーンとローカルrepo/historyを再検索したが、正式定義を含む原典・新しい記録ownerは見つからなかった。
+
+接続済みGoogle Driveで識別子 `goal-reset/34` の検索結果は0件。関連語検索の返却文書は同じ正式原典を示さず、前回確認した `CORE_MASTER_INDEX_v34_20261128_現地ACK版特定` 等も別資料で、正式3欠陥定義の代替にならない。Notion・Gmailの識別子および関連語検索も該当原典・custodianを返さなかった。公開レーン上も、`goal-reset/34`への言及は過去の取得不能記録に限られ、原典自体のパスはない。接続済み検索範囲で未取得であり、資料の不存在とは断定しない。
+
+取得を進めるのに必要なもの、役割と未確認点は次の通り。
+
+| 対象 | 必要な資料 | 必要な保有役割 | 取得状況 |
+|---|---|---|---|
+| `goal-reset/34` | 承認済み正本/監査可能export、正式3定義と受入条件、record/page IDまたはURL、版・日時・原文hash | 正本の作成者またはdocument owner/record custodian | 原典未取得。個人名、account、保存先未特定 |
+| 群1 | deployment manifest対象の実bytes、file単位hash/size、source、取得日時 | 権限あるWindows運用者とdeployment source owner。受領・再hashはHQ intake役割 | 原票未取得。個人名/claim未確認 |
+| 群3 | 2自然cycleと対応するnative System/Application `.evtx`、run/cycle、期間、file hash | 権限あるWindows運用者/event-log source owner。形式確認はHQ acceptance役割 | 原票未取得。個人名/claim未確認 |
+| 群7/CMD1020 | CMD1020 rev3原bytesまたは署名付き独立attestation、権威ある期待full hash、issuer/refusal execution record | 権限あるWindows運用者、CMD issuer/record custodian、HQ verifier役割 | 原票・attestation・個人名/issuer account未取得 |
+| 群1〜11共通 | 各fileの取得日時、run/cycle、declared/computed hash、bytes、受領記録 | 許可されたWindows運用者とHQ intake役割 | 取得証跡・記入済みreceipt未取得 |
+
+役割は必要資料から確認できる範囲であり、特定個人の確認や依頼・送信はしていない。
+
+### 3差分の判定再開可否
+
+現行kitの動作差分は確認済みだが、正式なgoal-reset/34定義との照合根拠がないため3件とも判定保留。判定再開・変更は不可で、packは変更しない。
+
+1. **群1 原bytes提出:** `01-s01-deployment.ps1` はmanifest/hash等を生成するがdeployment original bytesをcopyしない。再hash可能なbytesと受領証跡が未取得。
+2. **群3 `.clixml`/`.evtx`:** `02-natural-cycles.ps1` はSystem/Applicationログを`.clixml`に変換するが、HQ受入側はnative `.evtx`原本を要求する。形式差は確認できるが正式定義との対応は未確定。
+3. **群7 CMD1020:** `05-cmd1020-local-hash.ps1` はhash/size/UTC JSONを生成し、原本bytesを含まない。独立期待full hashの権威sourceも未取得。`BLOCKED`を維持。
+
+### Windows原票11群の状態
+
+現在のCORE cutoffで `03-返却様式.csv`（30 artifact行、11群、blob `4d998aa3668aa15638ac1931f9bda88114643de9`）を確認した。群1〜11の全行でintake statusは `not retrieved`、取得日時・run/cycle・execution・declared/computed hash等の返却情報は空欄。`04-HQ受入記録様式.csv`（blob `def77d1cb7497ec347dfd158826934f8cb2f9269`）は空の受入様式であり、記入済みreceiptではない。群別状態:
+
+- 群1 S01 version/claim、deployment manifest、deployed files — **Not retrieved**
+- 群2 `stage0_runs.jsonl` 2自然cycle — **Not retrieved**
+- 群3 System/Application native `.evtx` — **Not retrieved**
+- 群4 verify issues、collection JSON、event/Action evidence — **Not retrieved**
+- 群5 同一runのqueue data、traceback、deployed source、schema — **Not retrieved**
+- 群6 receiver verifier source/version、issuer refusal execution log — **Not retrieved**
+- 群7 CMD1020 rev3 hash record/original bytes — **Not retrieved**
+- 群8 CMD2342 original bytes、issuer hash/body bytes — **Not retrieved**
+- 群9 current claim/owner records — **Not retrieved**
+- 群10 FLEET-to-job/process mapping — **Not retrieved**
+- 群11 file-level retrieval metadata、private manifest/receipt/trust anchor — **Not retrieved**
+
+したがって全群 `Not retrieved`、受領数・群別照合は未確認・未了。「取得5群」記載の一次根拠はなく、食い違いは未解決。取得日時・run/cycle・hash付き返却を証跡とし、受領状態を推測で変えない。
+
+HAMMY-MONEY-001は対象事業1件でまず月5万円、最終的に事業単体で月20万円の証跡付き入金、同一取引IDによる集客から入金までの追跡、本人労力10〜15%を目指すゴール。今回の確認は売上・入金実績や見込みを証明せず、収益額は算出していない。
+
+STOP・HOLD50維持。B04限定の解除は今回実施していない。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。未取得は推測で埋めていない。
+
+**やりのこしたことは？（巡回581）** `goal-reset/34`承認済み原典、正式3定義・受入条件・個人custodian/保存先、群1/3/7の権威ある修正根拠と原票、取得日時/run-cycle/hash付き原票11群と記入済みHQ receipt、「取得5群」記載の一次根拠、CMD1020の独立証拠、P210 cutoff訂正原典、Clarify項目4の承認済み訂正原典の取得が残る。
