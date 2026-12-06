@@ -14174,3 +14174,54 @@ HAMMY-MONEY-001は、同一取引IDで集客から入金まで追跡できる対
 STOP・HOLD50維持。B04限定解除の操作は今回行っていない。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。mainへのpushなし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得は推測で埋めていない。
 
 **やりのこしたことは？（巡回582）** goal-reset/34承認済み原典・正式な3欠陥定義/受入条件・個人custodianと保存先、群1/3/7の権威ある修正根拠、Windows原票群1〜11の取得日時/run-cycle/hash付き返却と記入済みHQ receipt、「取得5群」記載の一次根拠、CMD1020の独立証拠、P210 cutoff訂正原典、Clarify項目4の承認済み訂正原典。現時点で個人custodian名は未特定であり、資料の持ち主による承認済み原典の提示が必要。
+
+## 巡回583 — P582照合、goal-reset/34原典・custodianと3差分の再確認
+
+### 開始時cutoffとP582完了本文のGit照合
+
+開始時に `git ls-remote origin` で対象refを再測定し、その実測値を使ってfetchした。開始時cutoffと指示文の参考値は次のとおり。
+
+| ref | 開始時実測SHA | 指示文記載値との照合 |
+|---|---|---|
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 一致 |
+| `codex/build-out` | `76ad9077910d4836fc8b956464a343bf25a02672` | 一致 |
+| `codex/hq-return` | `3c84997816f0f3236956c186905d12adbe8487d6` | 一致 |
+| `codex/businesses-1-15-return` | `595db5842d6fcc9aca118fd0be71f835944f2048` | 一致 |
+| `codex/businesses-16-50-return` | `3c99af2e7d260647b34c1c8e74d50b50b1a29825` | 一致 |
+| `codex/businesses-51-100-return` | `317e6c84d86b3ea217eaaabd515fc61c09c0a0a9` | 指示文値 `6aa6f1bfa5ef0add2d43570d6a48a6b3a6591603` と不一致。実測commitのparentが指示文値。実測値でfetch |
+| `codex/commercial-return` | `aa53701119802ddd58e94df1e5ec393e2315f820` | 一致 |
+| `codex/core-return` | `cef53d08a61c678065a4c71483913ece878da524` | 巡回582報告SHAと一致 |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | 一致 |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` | 一致 |
+
+実測と参考値が異なるB51 refは、現先端 `317e6c84d86b3ea217eaaabd515fc61c09c0a0a9` が参考値 `6aa6f1bfa5ef0add2d43570d6a48a6b3a6591603` を親に持つ。開始cutoffはls-remote実測値であり、参考値は置き換えに使っていない。
+
+P582報告SHA `cef53d08a61c678065a4c71483913ece878da524` は開始時CORE先端と一致した。commit parentは `a681db504cf9f17854b598dc38634e14c460cd12`、subjectは `Record patrol 582 R34 source distinction`、変更pathは `codex/returns/core.md`、P582時点のblobは `226fe5c7594542093cc063b83c70ae5f63ba931a`。author・committerは `LPアトリエハマ <lpatorieham@gmail.com>`。作業開始時にも同じidentityを設定し、commit前に `git log --show-signature` でauthor/committer metadataを確認した。暗号学的commit signatureがあるとは主張しない。
+
+### 更新された他レーンと対象情報の有無
+
+取得した各refの最新commitを確認した。Build P552（`76ad9077910d4836fc8b956464a343bf25a02672`、parent `27991c2a053540376aba3a2fe402fe3ab4ed280e`、`codex/returns/build-out/patrol-552.md` blob `1a3758bfeb32eea51b799463ebaf65fa5b43809e`）はCORE P581時点でも`goal-reset/34`原典・custodian、Windows原票とCMD1020独立証拠を未取得としている。B16–50 P570（`3c99af2e7d260647b34c1c8e74d50b50b1a29825`）、B51 P616（`317e6c84d86b3ea217eaaabd515fc61c09c0a0a9`）、Commercial P560（`aa53701119802ddd58e94df1e5ec393e2315f820`）の今回更新本文もそれぞれの台帳/原票・商業照合を扱い、`goal-reset/34`正式定義または群1/3/7原票を追加提示していない。別レーンの進捗本文をCORE原典・受領証跡には数えない。
+
+### 原典・custodianの再取得可否と似た名前の資料の除外
+
+Google Driveで識別子 `goal-reset/34` を再検索した結果は0件。広義検索 `goal reset 34 S01 Windows` ではCOREのv34 index、復元QA/checkpoint、S32/S34関連文書などが返ったが、これらは同一識別子の承認済み原典ではない。S32/S34関連候補 `20261125_1707_COMMON_S32_S34_PRIVATE_RECOVERY_v1.md`（Drive ID `1761COPMSxvGjgxr4wcZaFcGo_aJ14-Xk`）の本文も確認した。この文書はS32/S34/V06の隔離復旧ドリルを記録し、試験をLinux上・合成反例と明記、Windows実機の実証や正式受入ではないとしている。文書中のS34 milestone表記は `goal-reset/34`識別子や今回のWindows技術差分定義を意味しない。担当欄の「ChatGPT」もこの復旧ドリルの担当であり、対象正本のcustodianではない。
+
+巡回582で確認した `20261125_1913_COMMON_R34復元検収ログ.txt`（Drive ID `1P4mV6CR2gzuqoz0AesBx6DkpDtxvqWmc`）も、run ID `EXP35-CHATGPT-20261125-R34-35-44-CONTRACT-V1` のDrive再取得・35/44契約テスト記録で、`formal_goal_pass_added: 0`、`local_runtime_claim: UNKNOWN`。これはEXP35/R34契約資料の復元記録であり、今回求めるWindows群1/3/7の正式欠陥原典ではない。`CORE_MASTER_INDEX_v34_20261128_現地ACK版特定`（Drive ID `1BrpchFKp1W1RZNs2oX1LQLAfMwRpYWWL42OINSQflBA`）もCOREの別indexで、CMD1020/ACK関係の要約はあるが、3差分の承認済み定義・受入条件を示す代替原典ではない。
+
+以上から、類似するR34/S34/v34資料を今回対象から区別できたことは検索上の前進だが、正本・承認版・正式な3定義・受入条件は未取得。個人custodian名、account、保存先も今回の本文・Drive metadataで特定できず、資料の不存在とは断定しない。判定を前に進めるには、goal-reset/34の正本作成者またはrecord custodianから、承認済み原本/export、record IDまたはURL、版・日時・原文hash、正式な3欠陥定義と受入条件が必要。Windows原票は権限あるWindows運用者/source ownerから取得日時・run/cycle・hash付き原bytesと記入済みHQ receiptが必要。名前を推測せず、問い合わせ送信はしていない。
+
+### 群1・3・7の再開判定とWindows原票状態
+
+3差分とも正式定義または受領証拠がないため判定再開不可・保留を維持し、キット・判断を変更していない。
+
+1. **群1 original bytes:** `01-s01-deployment.ps1` はmanifest/hash等を出力するがdeployment original bytesを返却用に複写しない。正式定義、実bytes、取得日時、hash付き返却が未取得。
+2. **群3 `.clixml`と`.evtx`:** `02-natural-cycles.ps1` はSystem/Application logsを`.clixml`へ変換する一方、HQ受入はnative `.evtx`原本を要求する。形式差は確認済みだが、正式なgoal-reset/34定義との対応は未確認。
+3. **群7 CMD1020:** `05-cmd1020-local-hash.ps1` はhash/size/UTC JSONを出すがoriginal bytesを含まず、独立期待値の権威あるfull-hash sourceも未取得。CMD1020は `BLOCKED` 維持。
+
+最新COREの `03-返却様式.csv` は30 artifact行・群1〜11、全30行 `intake_status=not retrieved`。operator/HQ取得時刻、run/cycle ID、execution ID、declared/computed SHA-256は全行空欄。`04-HQ受入記録様式.csv` は未記入テンプレートで、受領証拠ではない。群1、2、3、4、5、6、7、8、9、10、11はすべて **Not retrieved**。受領数0、群別照合未了。「取得5群」の一次根拠がなく、食い違いは未解決のまま。取得日時・run/cycle・hash付き返却が届くまで状態を変更しない。
+
+HAMMY-MONEY-001は、対象事業1件を同一取引IDで集客から入金まで追跡し、本人労力10〜15%を目指しながら、まず月5万円、最終的に事業単体で月20万円の証跡付き入金を達成するゴール。今回のGit/Drive資料確認は売上・入金実績や見込みを証明しない。
+
+STOP・HOLD50維持。B04限定解除の行為なし。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。mainへのpushなし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得を推測で補っていない。
+
+**やりのこしたことは？（巡回583）** goal-reset/34の承認済み原典・正式3欠陥定義/受入条件、個人custodianと保存先、群1/3/7の権威ある修正根拠、Windows原票群1〜11の取得日時/run-cycle/hash付き原bytesと記入済みHQ receipt、「取得5群」記載の一次根拠、CMD1020独立証拠、P210 cutoff訂正原典、Clarify項目4の承認済み訂正原典。資料の持ち主による正本提示が必要だが、個人custodianは未特定。
