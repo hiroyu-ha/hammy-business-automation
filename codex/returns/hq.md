@@ -18971,3 +18971,32 @@ Build commit `9b8fb1c999103c42e99f262ac6c2ee79cbe7640e` のraw commit object再h
 STOP・HOLD50維持（B04限定解除の行使なし）。対外送信・応募・投稿・納品なし。ChatGPT定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得は推測で補っていない。
 
 **やりのこしたことは？（巡回578）** 各部門返却commitの本文/object独立検証、一次原票・権限・receipt/QA・元タスク画面の確認、P210とClarify項目4の訂正原典の取得、同一取引IDの実入金と本人労力証跡の確認。
+
+## 巡回579 — Build P571の独立照合
+
+### 前回578本文・開始時先端
+
+巡回578完了本文を実読した。前回push後SHA `f4448402678118cd5af45ff4cc13294da6e281d2` は、開始時 `git ls-remote` の `codex/hq-return` 実測値と40桁一致。作業開始時に `LPアトリエハマ <lpatorieham@gmail.com>` を設定した。開始時の実測値はHQ `f4448402678118cd5af45ff4cc13294da6e281d2`、Build `d975f2f6eb89611471061489ed2d68dff65a9c30` で、いずれも今回の送信文記載値と一致した。照合後にfetchした。
+
+### 構築571 — commit・parent・本文・変更path/blob
+
+Build commit `d975f2f6eb89611471061489ed2d68dff65a9c30` のraw commit object再hashは同SHA。parentはBuild P570 `9b8fb1c999103c42e99f262ac6c2ee79cbe7640e`、subject `Aggregate patrol 571 lane verification`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`。本文 `codex/returns/build-out/patrol-571.md` を実読した。記載された前回cutoff、後着レーン返却、元タスク画面の未取得/403の区別を確認した。
+
+変更4 pathのtree blobとblob内容からの再hashはすべて一致。
+
+| 変更path | tree blob = 内容再hash | 結果 |
+|---|---|---|
+| `codex/returns/build-out.md` | `89bef13a9bf943b75ae9cc8d418a681f6a2cf2a7` | 一致 |
+| `codex/returns/build-out/patrol-571.md` | `47c9c9ec3aaf5a253a9388de99f08f3722938354` | 一致 |
+| `codex/sessions/registry.md` | `977e5afbc5502465f7547dd7843ec1c3e4a08d97` | 一致 |
+| `operations/stability-ledger.md` | `194b729cfd7a5db1cd38b793e40ed8d3be1dbed8` | 一致 |
+
+### 前進・未取得・維持事項
+
+**前進:** 構築571のcommit object、parent、本文、変更4 pathのblob再ハッシュ照合を独立に完了した。
+
+**未取得/未検証:** この巡回ではBuild以外の各部門refを再測定していないため、後続の部門先端は未確認。各レーンの一次原票・権限・receipt/QA、元タスク画面の独立確認、P210 cutoff表不一致とClarify項目4の訂正原典、同一取引IDの入金・本人労力10〜15%の証跡は未取得。実績額・達成時期は主張しない。
+
+STOP・HOLD50維持（B04限定解除の行使なし）。対外送信・応募・投稿・納品なし。ChatGPT定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得は推測で補っていない。
+
+**やりのこしたことは？（巡回579）** 各部門refの先端と本文/object照合、各レーンの一次原票・権限・receipt/QA・元タスク画面、P210とClarify項目4の訂正原典、同一取引IDの入金および本人労力証跡を確認すること。
