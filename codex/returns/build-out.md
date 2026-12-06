@@ -3196,3 +3196,7 @@ P210 cutoff表不一致、Clarify項目4、P391/P390番号差は未解決。商�
 ## 巡回570 — 569後のレーン先端と元タスク画面の差
 
 前回569報告SHA `26643ab6b512c360272ff2baf665b57e323eb447` は開始時 `git ls-remote` のBuild先端と一致し、fetch後も一致した。開始時の6レーンは巡回569のcutoffと一致したが、照合中に6レーンすべてが1件ずつ前進（HQ P577 `04cce937…`、B1–15 P587 `765486b3…`、B16–50 P588相当 `1c2d629c…`、B51代替P633相当 `ec02575d…`、商業P578 `83b5e7fd…`、CORE P600 `efd9ebcb…`）。各本文・parent・path/blob・commit/blob再hash一致を確認。B51元タスクは本部報告（07:34 JST、画面読込可、最新2026-12-05 23:37）と今回の共有ブラウザー（`Domain forbidden`、HTTP 403、再読み込み1回後も同じ）が食い違い、本文・最新範囲は未取得で差は未解消。STOP/HOLD50・判定据置き、対外送信なし。P210とClarify項目4は未解決。詳細：[巡回570](build-out/patrol-570.md)。
+
+## 巡回571集約 — 570後の返却照合と元タスク画面
+
+前回570完了SHA `9b8fb1c999103c42e99f262ac6c2ee79cbe7640e` は開始時の `codex/build-out` ls-remote実測と一致し、本部提示値とも一致した。開始時の6レーンは570 cutoffと同一。作業中にHQ P578、事業16–50 P589相当、事業51–100代替P634相当、商業P579、CORE P601が到着し、各本文・parent・変更path/blob・commit/blob再hashを照合した。事業1–15はP587 `765486b35f42d71b4c70ba0e1821b55a2d4d405e` のままで、parent/path/blobも再確認。終了前の再測定で追加進行なし。元タスクは共有ブラウザーで再び `Domain forbidden`、本文・最新日時・範囲未取得で、本部読了申告との差は未解消。STOP/HOLD50維持、対外行為・job変更・判定/PASS変更なし。P210・Clarify項目4未解決。HAMMY-MONEY-001の実入金・労力証跡は未確認。詳細：[巡回571](build-out/patrol-571.md)。
