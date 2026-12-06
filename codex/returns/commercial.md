@@ -2281,3 +2281,44 @@ Driveを読み取り専用で再検索した。広い `P386` 検索では既知�
 結論は562から変わらず、P386対象一覧・正規locator・担当者権限は未確定、scope一致の公式最新照合日は未取得、P386取引件数も未取得、P386は未検証。照会文はドラフトまでで未送信のため、着信確認対象となる送信もない。STOP・HOLD50維持（B04限定解除の行為なし）。対外送信・応募・投稿・納品なし。定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。
 
 **やりのこしたことは？（巡回563）** P386承認済み対象一覧、原票locator/ID/版/hashとの5事業対応、実担当者と権限、scope一致の公式照合event・最新日、取引件数は未取得。必要原票の持ち主と照合条件は上表のとおり。P210 cutoff表不一致とClarify項目4の訂正原典も未取得。
+
+## 巡回564 — 最新レーン返却によるP386独立照合
+
+### 巡回563本文・開始時先端の照合
+
+作業開始時の商業 `git ls-remote` は `6bc38534040577d12ebc07ceca2de1cdc9476bb5` で、指示記載値およびfetch後HEADと一致。巡回563 commitのparentは `45d489885c528dbd9b850362d46edb087ba482c6`、subject `Record patrol 563 P386 evidence gaps`、変更pathは `codex/returns/commercial.md` のみ、blob `190b9502612d932da7ca98db03cb7a07d30a5009`。563本文のP386未確定項目・重複表示の一回計上・未送信記録を実Git本文と照合した。
+
+提示された他レーンの開始SHAもfetch後に確認した。feature index `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、Build `b0e7965dbc3e9b8a7705dae4ef8d43eb66a31880`、HQ `125bcac8493a5bdf6eb56fb0b4749eef465d7cd0`、B1–15 `3a9a89a5b72bc166d74ca48359b5931383d43a40`、B16–50 `38e4374eea18b4e06c81c0ab3166925117fa4b41`、B51 `eb52c802ceeb1fc94ac2dae584e3a7cedefd59f7`、CORE `a2786a998f8f67fe6a77e0650f91438b034cbc03` はいずれも提示cutoffのcommitとして存在した。Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` とmain `a1644a1d8de6782ea75cea07f8a26602598bc80d` も再測した。
+
+### 最新レーンのP386関連記録
+
+指定cutoffの各レーンcommit/本文を照合し、P386に関わる情報を切り分けた。
+
+| lane / cutoff commit | 最新記録と今回得られたP386関連情報 |
+|---|---|
+| Build `b0e7965dbc3e9b8a7705dae4ef8d43eb66a31880` | subject `Aggregate patrol 555 lane verification`。Build返却はP386の対象・tracker/ACL・owner・receipt/QA/実入金を不足のまま記録。新しい承認対象一覧や原票なし。 |
+| HQ `125bcac8493a5bdf6eb56fb0b4749eef465d7cd0` | subject `Record HQ patrol 562 Build 554 verification`。HQ返却はP386のscope/tracker/監査・owner/ACL・receipt/QAを未確定とし、画面上の独立再読も未実施と区別。 |
+| B1–15 `3a9a89a5b72bc166d74ca48359b5931383d43a40` | subject `Record patrol 572 B04 authority and HQ P466 checks`。B04の価格/権限確認は別案件であり、P386対象5事業や権限の証拠ではない。 |
+| B16–50 `38e4374eea18b4e06c81c0ab3166925117fa4b41` | subject `Record patrol 573 B20 ledger source status`。B20 U1/U2の正本・原票・custodian未特定。P386対象との対応表を提示しない。 |
+| B51 `eb52c802ceeb1fc94ac2dae584e3a7cedefd59f7` | subject `Record patrol 618 prior return and source availability`。goal-reset/42正本、14件明細/6照会割当、現任者台帳が未取得、実宛先0/6。P386対象との対応なし。 |
+| CORE `a2786a998f8f67fe6a77e0650f91438b034cbc03` | subject `Record patrol 585 source availability review`。goal-reset/34およびWindows原票/CMD1020は別範囲で、P386原票ではない。 |
+
+作業中にB51が `48bd5f5fb596aff544d2a93aed11780754a9e512`（parent `eb52c802…`、subject `Record patrol 619 source and return cross-check`）へ進んだため後着としてfetchし実読した。P619も承認済みgoal-reset/42、14件明細・6割当、現任者台帳を未取得とし、P386の対象一覧・scope date/countを新たに確定しない。開始cutoff `eb52c802…` を後着SHAで上書きしていない。
+
+### P386各項目の確定可否
+
+| 確認項目 | 結論 | 未確定の理由・必要な持ち主 |
+|---|---|---|
+| 承認済みP386対象一覧（5事業） | 未確定 | P386決定者/正本管理者の承認版と改版履歴がない。 |
+| 5事業と原票ID・版/hash・正規locatorの対応 | 未確定 | 原票台帳管理者/B51通常lane責任者の行別対応、goal-reset/42正本、14件明細と6割当がない。 |
+| 実担当者・owner/claim/custodian・権限 | 未確定 | HQ owner台帳、tracker ACL/assignment、各原票custodianの実名または担当ID、権限範囲・有効期間がない。 |
+| scope一致の公式最新照合日 | 未取得 | 照合プロセスowner/schema/audit-log custodianの完了event（event ID、時刻・timezone、actor role、outcome）がない。Drive更新時刻・最終入力日では代用しない。 |
+| scope一致のP386取引件数（進行中・区分別） | 未取得 | 正規tracker owner/集計仕様管理者のscope母集団、状態定義、基準日、取消/重複処理、元行・式がない。 |
+
+接続済みDriveを読み取り専用で検索したところ、`P386` は既知の `meeting_20260821_extracted.txt`（ID `12rwaZKXc-dJZqRu3rYPGoOrq5pO6GQDx`）のみ。これは開発提案会議の抽出記録で、P386対象一覧・商業tracker・公式照合eventではない。`P386 商業 対象 locator 承認`、`P386 scope audit transaction tracker`、`goal-reset/42` の文書検索は結果なし。検索範囲での未取得であり、資料不存在の証明とはしない。
+
+巡回561の画面上重複表示（2:30:53、2:34:30）は、巡回563の記録に従い同一指示として一回のみ扱う。巡回561主記録と比較時点修正commitは履歴上区別し、同一巡回の作業や件数を二重計上しない。照会文は下書きのまま。外部送信がないため着信確認対象もなく、表示が見えないことを理由に再送していない。
+
+結論：P386対象一覧・正規locator・実担当者権限は未確定、scope一致の公式最新照合日と取引件数は未取得、P386は未検証。STOP・HOLD50維持（B04限定解除の行為なし）。対外送信・応募・投稿・納品なし。定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。
+
+**やりのこしたことは？（巡回564）** P386承認済み対象一覧、5事業と原票ID/版/hash/正規locatorの対応、実担当者・権限、scope一致の公式照合event・最新日、取引件数はいずれも未取得。提示が必要な持ち主と照合条件は上表のとおり。P210 cutoff表不一致とClarify項目4も訂正原典未取得。
