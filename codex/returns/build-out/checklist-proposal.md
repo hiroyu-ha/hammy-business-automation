@@ -2093,3 +2093,4 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回484照合：6部門の締切refを本文・parent・path/blobまで確認。B51代替の読了後前進refは未検証として分離。独立業務原票等の検証は別途未了。詳細：[巡回484](patrol-484.md)。
 巡回485照合：前回分離した6 ref（HQ/B1/B16/B51代替/商業/CORE）を本文・parent・path/blob照合し、blob hashも一致。強化14非該当。後続のHQ・B1・B16・B51代替前進4 refはSHAのみ・未検証で分離。独立業務原票等の検証は別途未了。詳細：[巡回485](patrol-485.md)。
 巡回486照合：前回分離のHQ/B1/B16/B51代替4 refを含む6件を本文・parent・path/blob照合しblob再hash一致。強化14非該当。読了後のHQ・B1・B16・B51代替・商業・COREの6 refはSHAのみ・未検証で分離。独立業務原票等の検証は別途未了。詳細：[巡回486](patrol-486.md)。
+巡回487照合：前回分離の6 refを本文・parent・path/blob照合しblob再hash一致。強化14非該当。読了後のHQ `a8b829e02da9a915624b89ee3fc5d40fdb42d15b`、B1 `a46ef0badee2b4ca76dcf90b35fbc1b3ad3d08b0`、B51代替 `c8d6c31d644c44c664de3935e40dc46d00eb56eb`、商業 `dc72aa3ab68cc0c3d535fc877147d21e22ed7ecf`、CORE `dfb0c9a3817a0143d65ab21f06708bc52c642e2b` の5 refはSHAのみ・未検証で分離。独立業務原票等の検証は別途未了。詳細：[巡回487](patrol-487.md)。
