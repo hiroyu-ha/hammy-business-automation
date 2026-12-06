@@ -13901,3 +13901,24 @@ Windows原票11群は返却様式上全群 `Not retrieved`。受領数・群別�
 Windows返却様式の群1〜11は今回も全群 `Not retrieved`。受領数と群別照合は未確認・未了。「取得5群」との食い違いも未解決であり、取得を推測しない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。定期job変更なし。判定変更・PASS格上げなし。P210とClarify項目4は未解決のまま。
 
 **やりのこしたことは？（巡回577）** goal-reset/34の正本と個人owner/custodian特定、3欠陥の正確な文言・受入条件の取得、Windows運用者・source ownerの識別および原票群1〜11の受領・照合、「取得5群」根拠、群7のCMD issuer/期待hash ownerと独立検証資料の取得、P210 cutoff訂正原典、Clarify項目4の訂正原典。
+
+## 巡回578 — P577照合とgoal-reset/34取得要件・持ち主の再確認
+
+開始時の `git ls-remote` 実測先端 `codex/core-return=f8539eea75253176190ae39fde0ae958923a8dde`、`codex/build-out=3905c2b56497d4223bd5b7d23664828a9d649a48` をfetch cutoffとした。P577報告SHA `f8539eea75253176190ae39fde0ae958923a8dde` は開始時CORE先端と一致した。P577のGit実体はcommit `f8539eea75253176190ae39fde0ae958923a8dde`、親 `31966004af1e01a86091e69a11b22ae37c7b1abe`、path `codex/returns/core.md`、blob `3e93fbd755a32176b7ace514b226e1c4573f537c`。指定author/committer identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+最新build-outはcommit `3905c2b56497d4223bd5b7d23664828a9d649a48`（parent `f890fe1d84bad9da62dfa59945ed9c71460fa4ec`、subject `Aggregate patrol 547 lane and revenue records`）。P547本文blob `4f709ff8d4991a52dfb94618fe6635c595fe924d` はgoal-reset/34正式3欠陥原典未取得、既知差分との正式対応未確認を再記録している。P547でoperator packのpathは変更されておらず、build-out `operations/windows-operator-pack.md` blobは従来と同じ `9123175be6729ba9072c14ee97a1dd14d8a4828c`。新たな正式定義または修正は取得できず、3差分の正式判定は引き続き保留。
+
+**取得に必要な原票・保有者の記録（人物名は未取得）**
+
+| 必要資料・原票 | 確定が必要な内容 | 保有役割 | 個人・保存先の確認 |
+|---|---|---|---|
+| goal-reset/34の正本・承認済み版 | 原文3欠陥の正確な記載、3差分との対応、修正要件と受入条件、record/page IDまたはURL、版・日時・原文hash | goal-reset/34の作成者または正本のdocument custodian/owner | 氏名・account・保存先とも未特定。該当資料の取得なし |
+| 群1 S01 deployment evidence | manifest対象全ファイルのdeployed original bytes、file単位hash/size、取得時刻とsource route | 権限あるWindows運用者とdeployment source owner。HQ intake ownerが受領・再hash | 氏名/claim/個別locatorは未取得。群1 `Not retrieved` |
+| 群3 native event logs | 同一の2自然cycleに対応するSystem/Application `.evtx`原本、run/cycle ID、期間、file hash | 権限あるWindows運用者/event-log source owner。HQ acceptance ownerが形式を検証 | 氏名/claimは未取得。群3 `Not retrieved` |
+| 群7 CMD1020 verification | CMD1020 rev3 original bytes、または署名付き独立attestationと権威ある期待full hash、issuer/refusal execution record | 権限あるWindows運用者、および期待hash/attestationを発行・保管するCMD issuer/record custodian。HQ verifierが独立照合 | 個人名・issuer account・attestationは未取得。CMD1020 `BLOCKED` |
+
+したがって各技術差分（群1原bytes提出不足、群3 `.clixml` 対 `.evtx`、群7 hash JSONのみでoriginal/独立期待値不足）は実装・手順上の差として記録済みだが、goal-reset/34の正式定義との一致は3件とも**原典不足・判定保留**。正式な3定義を得た場合にのみ対応づけを再開する。対外送信は行わない。
+
+Windows原票11群は返却様式上全群 `Not retrieved`。取得日時・run/cycle・hashのある返却はなく、受領・群別照合は未了。「取得5群」記載との食い違いも未解決。CMD1020は `BLOCKED` 維持。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期job変更なし。判定変更・PASS格上げなし。P210とClarify項目4は未解決のまま。
+
+**やりのこしたことは？（巡回578）** goal-reset/34の承認済み正本・3定義・custodian個人/保存先、群1/群3の権限あるWindows運用者と原票、群7のCMD issuer/期待hash custodianと独立証拠、Windows原票群1〜11の受領・照合、「取得5群」の根拠、P210 cutoff訂正原典、Clarify項目4の訂正原典。
