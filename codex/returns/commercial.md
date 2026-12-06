@@ -2322,3 +2322,38 @@ Driveを読み取り専用で再検索した。広い `P386` 検索では既知�
 結論：P386対象一覧・正規locator・実担当者権限は未確定、scope一致の公式最新照合日と取引件数は未取得、P386は未検証。STOP・HOLD50維持（B04限定解除の行為なし）。対外送信・応募・投稿・納品なし。定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。
 
 **やりのこしたことは？（巡回564）** P386承認済み対象一覧、5事業と原票ID/版/hash/正規locatorの対応、実担当者・権限、scope一致の公式照合event・最新日、取引件数はいずれも未取得。提示が必要な持ち主と照合条件は上表のとおり。P210 cutoff表不一致とClarify項目4も訂正原典未取得。
+
+## 巡回565 — P386対象一覧・原票対応の再取得可否
+
+### 前回564完了本文と開始時先端の照合
+
+作業開始時の `git ls-remote` による商業先端は `c016e8913ee986740b72adb5f5d15ab08f5503a8` で、指示記載の巡回564報告SHAと一致。fetch後HEADも同一。巡回564 commitはparent `6bc38534040577d12ebc07ceca2de1cdc9476bb5`、subject `Record patrol 564 P386 independent check`、変更path `codex/returns/commercial.md`、blob `190b9502612d932da7ca98db03cb7a07d30a5009`。本文の5項目別判定、Drive検索結果、P386未検証、未送信を再読した。
+
+本部提示の他ref cutoffと照合した。feature index `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、Build `b0e7965dbc3e9b8a7705dae4ef8d43eb66a31880`、HQ `125bcac8493a5bdf6eb56fb0b4749eef465d7cd0`、B1–15 `3a9a89a5b72bc166d74ca48359b5931383d43a40`、B16–50 `38e4374eea18b4e06c81c0ab3166925117fa4b41`、B51 `eb52c802ceeb1fc94ac2dae584e3a7cedefd59f7`、CORE `a2786a998f8f67fe6a77e0650f91438b034cbc03`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、main `a1644a1d8de6782ea75cea07f8a26602598bc80d`。本作業中のfetch/再測定でBuild `72350081a080e61346dd142e131aa5abb07c39c2`、HQ `4c796b050bb6f81023d6277d4d5ac3804c581b3f`、B1–15 `be16227e81c63be0c17f594e00dd0be5d4e8ce52`、B16–50 `3e7eb898ae5de30d726da683c09e856392d00f5b`、B51 `0dfb81dcea4f1d602d08baffb9f1f5589da3deda`、CORE `17d6fe56658688fd88a8bcd8787430579d5ee9f5` を後着として確認。Build/HQ/B1–15/B16–50/COREの最新commitのparentはそれぞれ上記cutoff値と一致した。B51は `eb52…`→`48bd5f5…`→`0dfb81d…` の順に進行した。指定cutoffと後着を混ぜず、P386に関する本文内容も別に確認した。
+
+### 各レーンの独立照合結果
+
+| ref | 後着本文で確認できたP386関連事項 |
+|---|---|
+| Build P556 (`72350081…`) | Commercial P563の記録を参照し、P386対象一覧・5事業/原票対応・担当権限・公式scope照合event/日付・件数を未取得と記載。Build返却は新しいP386原典を示さない。 |
+| HQ P563 (`4c796b05…`) | P386の原票・公式scope/date/countを確定する資料なし。画面所見とGit返却の読了を区別し、画面の独立再読は未実施と明記。 |
+| B1–15 P573 (`be16227e…`) | B04の商品・価格・権限の不足が中心で、B04はP386対象5事業の対応証拠ではない。 |
+| B16–50 P574 (`3e7eb898…`) | B20のU1/U2、HQ台帳・正本・custodianの未特定。P386対象一覧や5事業対応表の追加なし。 |
+| B51 P620 (`0dfb81dc…`) | B51通常レーンのgoal-reset/42、14件明細・6照会割当、現任台帳、6実宛先は引き続き未取得/0件。P386正式対象との対応なし。 |
+| CORE P586 (`17d6fe56…`) | goal-reset/34とWindows原票/CMD1020の別件。P386原票ではなく、P386 scope/date/countを証明しない。 |
+
+### P386要求項目の取得可否
+
+| 対象項目 | 今回の結論 | 次に必要な一次資料と持ち主 |
+|---|---|---|
+| 承認済み対象一覧（5事業） | 未確定 | P386決定者/正本管理者の承認済み一覧、版・改版履歴。 |
+| 対象5事業↔原票ID・版・hash・正規locator | 未確定 | 原票台帳管理者とB51通常lane責任者の行別対応表、goal-reset/42正本、14件原票と6照会割当。 |
+| 実担当者・owner/claim/custodian・権限 | 未確定 | HQ owner台帳・tracker ACL/assignment・各原票custodian台帳の担当ID、権限範囲、有効期間。役割名だけでは確定しない。 |
+| scope一致の公式最新照合event・日付 | 未取得 | 照合プロセスowner/schema/audit-log custodianの完了event ID、時刻/timezone、actor role、outcome。 |
+| scope一致の取引件数（進行中・区分別） | 未取得 | tracker owner/集計仕様管理者のscope母集団、状態定義、基準日、取消/重複処理、元行・計算式。全体dashboard値では代用しない。 |
+
+接続済みDriveの読み取り専用検索では、広い `P386` queryは既知の `meeting_20260821_extracted.txt`（ID `12rwaZKXc-dJZqRu3rYPGoOrq5pO6GQDx`）のみを返した。これは開発提案会議の抽出で、P386対象一覧・商業tracker・scope一致auditの根拠ではない。`goal-reset/42` と `P386 scope official audit` の文書検索は該当結果なし。検索範囲での未取得を資料不存在とは断定しない。
+
+結論は前回564から変わらない。P386対象一覧・locator対応・担当者権限は未確定、公式照合event/最新日・取引件数は未取得、P386未検証。照会文は下書きのまま送信なし。したがって着信確認の対象となる送信はなく、画面再読を行ったと偽っていない。表示なしを理由とした再送もない。STOP・HOLD50維持（B04限定解除の行為なし）、対外送信・応募・投稿・納品なし、ChatGPT定期jobの変更・新規作成・再有効化なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回565）** P386承認対象一覧、5事業と原票ID/版/hash/正規locatorの対応、実担当者・権限、scope一致の公式照合event・最新日・取引件数を各台帳/監査原典の管理者から取得すること。P210 cutoff表不一致とClarify項目4の訂正原典も未取得。
