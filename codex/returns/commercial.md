@@ -1447,3 +1447,15 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま維持した。
 
 **やりのこしたことは？（巡回514）** 公式最新照合日および正規tracker・custodian/ACL・assignment/claim・date field/latest audit原票の取得と本部照合。P386の検証。P210 cutoff表不一致・Clarify項目4・P391/P390・P466/HQ記載差の権威原典・訂正根拠の確認。独立業務原票・receipt/QA、B51通常lane、Windows原票11群/CMD1020、既存7 jobの履歴・監査・独立照合・7日安定記録の確認。
+
+## 巡回515 — 巡回514完了本文とGit実体の照合
+
+作業開始時に `git ls-remote` で実測した `codex/commercial-return` 先端 `d8df12ccd2319ca2b4339800cdbba41c1059009c` は巡回514完了報告SHAと一致し、fetch後HEADも同一だった。巡回514 commitの親は `c1eafd95b537210fdcdf461546c4cee7922a7206`、subjectは `Record patrol 514 reconciliation`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathは `codex/returns/commercial.md`、同commit時点のblobは `f7b111dd04d4403e422887710160e1924b824b51`。完了本文、親、subject、署名、path/blobをGit実体と照合した。
+
+指示文に示された2026-12-06 15:06 JSTの他レーン先端スナップショットは、Build `5ae0ddf5565175cb04933bf95bd3d39b996c85bb`、HQ `8e640a94145e3f070b1f8620e1fddcb9c0acdc4e`、Businesses 1–15 `15b92739790fc0b0d71cc3344471f5a42f473ea1`、Businesses 16–50 `0ed6736417e4793dc0a89e44f1016efc0d008523`、Businesses 51–100 `3100c9c2f7add8336f374f9f83980a894e180d42`、CORE `146cb2212e9ba52baff6649c0de00a227ad0e5e8`。これは指示文由来の時点付き参照値として記録し、今回各本文・blobの実読確認をしたとは扱わない。
+
+公式最新照合日は未取得のまま。商業P386は未検証。今回、新たな業務一次原票または訂正原典は取得していない。正規tracker・custodian/ACL・assignment/claim・公式照合日field/latest audit原票、P210 cutoff表不一致とClarify項目4の訂正原典、P391/P390およびP466/HQ記載差の根拠、独立業務原票・receipt/QA、B51通常lane、Windows原票11群/CMD1020証跡、既存7 jobの履歴・監査・独立照合・7日安定記録は未取得または未確認であり、推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は訂正原典がないため未解決のまま維持した。
+
+**やりのこしたことは？（巡回515）** 公式最新照合日および正規tracker・custodian/ACL・assignment/claim・date field/latest audit原票の取得と本部照合。P386の検証。P210 cutoff表不一致・Clarify項目4・P391/P390・P466/HQ記載差の権威原典・訂正根拠の確認。独立業務原票・receipt/QA、B51通常lane、Windows原票11群/CMD1020、既存7 jobの履歴・監査・独立照合・7日安定記録の確認。
