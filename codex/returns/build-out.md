@@ -3123,3 +3123,5 @@ P210 cutoff表不一致、Clarify項目4、P391/P390番号差は未解決。商�
 巡回546：開始時Build `a6e89575b88dd9ac23179ff9af971a45cfb226a3` は巡回545報告と一致。6 laneの最新本文・parent・path/blob・再hashを照合。P553の商業goal-reset/38照会パック2本を確認し、repo内準備を1件進展として記録（未送信、案件・tracker事実は未取得）。P210は確定可能な不一致の記録と、原因/正本を決められない原典不足を分離。詳細：[巡回546](build-out/patrol-546.md)。
 
 巡回547：開始時Build `f890fe1d84bad9da62dfa59945ed9c71460fa4ec` は巡回546報告と一致。指定6レーンの本文・parent・path/blob・再hashを照合し一致を確認。事業1–15のP563 Git返却文書は読了したが、元タスク画面はブラウザーにタスクタブがなく、本文未確認のまま。商業P554はP386内部ソースレジスターを追加したが、事業原票・正規tracker・custodian・receipt/QA不足のためP386未検証。P210/Clarify4未解決。読了後のB51通常lane `9c9c82e23f9eef59eeffa93e47e84a4ea0a906cc` はSHAのみ・本文未読・未検証。詳細：[巡回547](build-out/patrol-547.md)。
+
+巡回548：前回547報告SHA `3905c2b56497d4223bd5b7d23664828a9d649a48` は開始時Build先端と一致。指定6レーンの本文・parent・path/blob・再hashを照合し一致。B1–15のP564 Git本文は読了したが、元タスク画面はCDPブラウザーにタブがなく未確認。読了後のB51通常lane `9b1604d208018ad7f74a06bbb8551b66d7cc7b3b`・商業 `e2e3edbf2eb68db64d1654baad1a4b52c41d4130`・CORE `595674a9bacc2487f9c30faee44854aa0038beaf` はSHA-only・本文未読・未検証として分離。P386未検証、P210/Clarify4未解決。詳細：[巡回548](build-out/patrol-548.md)。

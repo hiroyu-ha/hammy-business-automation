@@ -2841,3 +2841,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回545：Git本文照合とWBS137の保管のみ。ChatGPT定期jobの状態変更なし。新たな実行・receipt・settings audit・宛先側独立照合・7日安定の証拠ではなく、安定日数に加算しない。売上入金の一次証跡も未取得。STOP/HOLD50維持。詳細：[`巡回545`](../codex/returns/build-out/patrol-545.md)。
 
 巡回546：6 laneのGit文書照合とgoal-reset/38照会票準備を記録。照会送信・job変更なし。これらはjob実行・receipt・settings audit・宛先側独立照合・7日安定の証拠ではなく、安定日数に加算しない。詳細：[`巡回546`](../codex/returns/build-out/patrol-546.md)。
+
+巡回548：6 laneのGit返却本文照合、B1画面本文未確認の記録、P386 source registerの確認のみ。job実行・receipt・settings audit・宛先側独立照合・7日安定・実入金の証拠ではないため、安定日数や収益達成に算入しない。B51/商業/COREの照合後進行refはSHA-only・本文未読・未検証。STOP/HOLD50、判定据置き。詳細：[`巡回548`](../codex/returns/build-out/patrol-548.md)。
