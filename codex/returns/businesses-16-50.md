@@ -17795,3 +17795,21 @@ HAMMY-MONEY-001を維持。STOP・HOLD50維持。対外送信・応募・投稿�
 STOP・HOLD50を維持。対外送信・応募・投稿・納品なし。ChatGPT定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得を推測で補っていない。実取引・入金・本人労力の証跡がないため、売上到達時期は算定しない。
 
 **やりのこしたことは？（巡回579相当）** HQ台帳custodianの正式実名・担当ID・権限・照会経路、canonical正本locator/revision/cutoffとB20 row/key、U1/U2別の正式名称・期間・原票ID・格納先・担当/権限・原本/native export・receiptを一次証跡で取得すること。照会案は未送信。P210 cutoff表不一致とClarify項目4も未解決。
+
+## 巡回580 — B20台帳・原票の追加検索
+
+### 巡回579完了と開始先端の照合
+
+開始時に `git ls-remote origin refs/heads/codex/businesses-16-50-return` を再実測し、`c23d71217f49ba8487e13a68372f4ddeea590fe2` は巡回579報告SHAと一致したため、その後fetchした。579 commitはparent `b3e65ab749a416f1221162400086a8776c42ae02`、subject `Record patrol 579 B20 source and custodian status`、path `codex/returns/businesses-16-50.md`、blob `b2252777cb8df6de00f9b8a725582c7a9263eb4b`。author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。commitの暗号署名は `N` で、署名済みとは扱わない。
+
+### 追加照合と取得状態
+
+Drive検索で `事業20 custodian`、`owner-claim B20`、`goal WBS 台帳 custodian` は結果0件。`B20 U1 U2 原票`では既知のHQ Master v42候補と匿名・非本番QAシートのみが表示され、新しい担当任命・原票対応資料は得られなかった。HQ v42のmetadataは更新時刻 `2026-12-06T19:51:01.953Z`、owner `hiroyu.hama@gmail.com`（表示 `ha ma`）のままで、ownerはファイル所有権情報に限られる。HQ v42、進捗ダッシュボード、共通索引v99、匿名QAのコメントは各0件。
+
+アクセス可能なGmailで完全一致検索 `from:hiroyu.hama@gmail.com "事業20"`、`from:hiroyu.hama@gmail.com "U1:X151"`、`"B20" "custodian"`、`"owner-claim" "B20"` はすべて0件。これは検索範囲の結果であり、該当記録の不存在を証明しない。
+
+今回新たに確認できたのは検索結果と既知ファイルのmetadata/コメント状態であり、custodian、canonical正本、B20 row/key、U1/U2の正式名称・期間・原票ID・保管先・担当者・権限・原本・receiptの確定という実質的な前進はない。すべてUNKNOWN/Not retrieved。特に `U1:X151` はセル範囲であり原票IDではない。内部照会文は下書きのみで未送信。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT定期job変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得を推測で埋めていない。
+
+**やりのこしたことは？（巡回580相当）** HQ台帳custodianの正式実名・担当ID・権限・照会経路、canonical正本locator/revision/cutoffとB20 row/key、U1/U2各原票の正式名称・期間・原票ID・格納先・取得担当/権限・原本/native export・receiptを原典で取得すること。照会案は未送信。P210 cutoff表不一致とClarify項目4も未解決。
