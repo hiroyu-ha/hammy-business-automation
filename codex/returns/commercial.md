@@ -2357,3 +2357,35 @@ Driveを読み取り専用で再検索した。広い `P386` 検索では既知�
 結論は前回564から変わらない。P386対象一覧・locator対応・担当者権限は未確定、公式照合event/最新日・取引件数は未取得、P386未検証。照会文は下書きのまま送信なし。したがって着信確認の対象となる送信はなく、画面再読を行ったと偽っていない。表示なしを理由とした再送もない。STOP・HOLD50維持（B04限定解除の行為なし）、対外送信・応募・投稿・納品なし、ChatGPT定期jobの変更・新規作成・再有効化なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回565）** P386承認対象一覧、5事業と原票ID/版/hash/正規locatorの対応、実担当者・権限、scope一致の公式照合event・最新日・取引件数を各台帳/監査原典の管理者から取得すること。P210 cutoff表不一致とClarify項目4の訂正原典も未取得。
+
+## 巡回566 — P386原票・権限・公式照合情報の取得可否
+
+### 巡回565本文と開始時先端
+
+作業開始時に `git ls-remote origin refs/heads/codex/commercial-return` を実測した結果は `83a12b0750b97ad2bb6fb2c2b4384cb558a142a0`。巡回565の報告SHAと40桁すべて一致し、fetch後の `HEAD` も同じだった。巡回565 commitはparent `c016e8913ee986740b72adb5f5d15ab08f5503a8`、subject `Record patrol 565 P386 source status`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathは `codex/returns/commercial.md`、当該commit時点のblobは `074ee864eea5298e8d984b01df5ba2343e74df5b`。本文の項目別判定、Drive検索の限界、照会文未送信、P386未検証を実読した。開始時Git identityを指定値に設定し、最初の新規コミット前に `git log --show-signature` で前回commitのidentityと署名状態を確認した（表示 `N`、暗号署名なし）。
+
+### 取得できた公開Git上の参照資料
+
+既存レジスター `codex/requests/goal-reset/38/03-p386-source-register.md`（現HEADでのblob `ea8817c85a8fb21d9b041fccbc6fc15dcdbe3246`）と請求票ドラフト2件（`01-commercial-owner-claim.md` blob `62968fbe48268cc4d691488129616cebcdb3c474`、`02-tracker-custodian-audit.md` blob `26154b2cfc7bfff698728c647e909dd9b1f895a0`）を実読した。ここから確認できるのは不足証跡の種類、照合条件、必要な責任役割、および照会文案が用意済みで未送信ということまで。これらの文書自体は承認原本、業務原票、正規tracker、担当者権限台帳または公式監査記録ではない。
+
+レジスターはB51代替巡回P386相当の公開Git記録と、B51通常レーンの履歴記録を参照するが、P386の承認対象一覧や業務原票との対応を証明しないと明記している。またB51の `goal-reset/42` に関する6候補（B63・B86・B96・B97・B73・item08）は別の保持者照会候補であり、P386の「5事業」と同一とは確認されていない。候補の一致・事業数・取引数を推定せず、P386対象に流用しない。
+
+最新の取得済み別レーン返却も確認した。Build P557 `7d70f20d503412bc5cf92d85c8e9c6200ad8b0bc`（`codex/returns/build-out/patrol-557.md`）は商業P564時点でもP386対象・原票・owner/権限・scope監査event/date/countを未確定/未取得と記録。HQ P564 `710b73309bc1bdc245aa1caae1b757377fefb49e`、事業1–15 P574 `7ae4063edc8e82797199376bccb8a90e337a5b43`、事業16–50 P575 `1b73a40794a03201cada4da314f558e7d204bd70`、事業51–100 P621相当 `19712940982c3ff271bf39b799b215d4305a828d`、CORE P587 `0ff98885db2e6efff6894cce34a945b783c533ba` の今回読めた更新差分にもP386の承認原典や対応表はなく、他事業の個別未取得項目またはP386未検証を維持する記録だった。B51の `goal-reset/42` 資料不足は、P386対象の追加原典として扱わない。
+
+接続済みDriveで読み取り専用の文書検索を再実施した。`P386` は既知の `meeting_20260821_extracted.txt`（ID `12rwaZKXc-dJZqRu3rYPGoOrq5pO6GQDx`）のみ返ったため内容を取得した。これは2026-08-21付の社内開発提案会議メモで、OCR/DocuWorks代替・工数/価格提案に関する記録であり、P386の5事業承認一覧、商業tracker、scope照合eventではない。`goal-reset/42`、`P386 tracker audit scope`、`P386 原票 locator` の検索結果から新しい該当原典は得られなかった。接続済み検索での結果なしは資料不存在の証明ではない。
+
+### 要求項目ごとの確定可否と不足原票
+
+| 要求項目 | 巡回566で確定できたこと | 判定 | 次に必要な原票・提示元と照合条件 |
+|---|---|---|---|
+| P386承認済み対象一覧（5事業） | 公開Gitの参照レジスターには承認済み5事業一覧・承認event・改版履歴がない。 | 未確定 | P386決定者または対象一覧の正本管理者が、承認済み対象ID一覧、版/作成日時/hash、承認記録・変更履歴を提示。5事業を一意なIDで照合する。 |
+| 5事業と原票ID・版・hash・正規locatorの対応 | 公開Git記録やB51の6照会候補では正式対応を立証できない。 | 未確定 | 各事業の原記録custodian/source-system管理者と原票台帳管理者が、対象ID→immutable record ID→版/hash→承認済みread-only locatorの行別対応を提示。P386承認一覧との全件一致を再照合する。非公開locatorを公開repoへ転載しない。 |
+| 実担当者・owner/claim/custodian・権限 | 必要役割は記載されているが、個人名/担当ID、実割当、有効期間、ACL権限の原票はない。役割名だけでは現任者を確定できない。 | 未確定 | HQ事業owner/assignment台帳管理者、商業owner/claim責任者、tracker ACL/custodian管理者、各原票custodianが、照合可能な担当ID・役割・権限範囲・有効期間・対象scopeを示す現行台帳またはreceiptを提示する。 |
+| scope一致の公式照合event・最新日 | 公式date field、timezone、完了event ID、actor/outcomeは取得できない。Drive modified日やGit commit日で代用しない。 | 未取得 | 照合プロセスowner、field/schema管理者、audit-log custodianから、scope一致の最新完了event ID、event/recorded時刻とtimezone、actor role、outcome、対象scopeのfield定義を取得し独立再現する。 |
+| scope一致の進行中・区分別件数 | P386の正規tracker、母数、状態field/定義、snapshot、区分件数は取得できない。portfolio全体のdashboard値やB51候補件数は代用しない。 | 未取得 | 正規tracker登録/custodian/ACL管理者と集計仕様ownerからsystem-of-record、対象scope・基準時点、状態定義、取消/重複/除外ルール、元行と計算式、母数および進行中/終了/保留/未分類の件数を取得する。区分合計と母数の突合が必要。 |
+
+したがって、公開リポジトリ内で完成しているのは「検証に必要な証跡と提示役割の分類」までであり、承認済み対象一覧、原票対応、実担当者権限、公式照合event/date、scope一致件数は確定できない。未取得の直接の阻害は、正本管理者/原票台帳管理者/owner・ACL管理者/監査event管理者が保有する原票・権限記録がこの確認可能範囲にないこと。P386は未検証のまま維持する。公式最新照合日は未取得のまま明記する。
+
+照会文は既存の内部ドラフトのみで、送信していない。したがって着信確認の対象となる送信はなく、再送もしていない。ゴールピンHAMMY-MONEY-001（対象1事業で月5万円、最終的に月20万円の証跡付き入金、本人労力10〜15%）は維持するが、今回の記録は取引実績・入金・労力の証明ではない。STOP・HOLD50維持（B04限定部分解除の行使なし）。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得を推測で補っていない。
+
+**やりのこしたことは？（巡回566）** P386決定者/正本管理者から承認済み5事業一覧と改版履歴、各事業の原票ID・版/hash・正規locator対応、HQ/商業owner・claim・ACL管理者から実担当IDと権限/有効期間、照合プロセスowner/schema/audit-log管理者から同scopeの最新完了eventと日付、正規tracker管理者から母数・状態定義・除外ルール付き区分別件数を取得する。照会ドラフトは未送信。P386未検証、公式最新照合日は未取得。P210 cutoff表不一致とClarify項目4の訂正原典も未取得・未解決。
