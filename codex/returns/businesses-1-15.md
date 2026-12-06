@@ -16725,3 +16725,57 @@ P466対象commitの完全SHAは `7f08c992717167018f2f34c66b2cfe5828b7b1db`。開
 STOP・HOLD50維持。外部送信・応募・投稿・納品・商品ページ編集・ZIP配置・出品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。mainへのpushなし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。売上/入金・本人労力の実績証跡は未取得。
 
 **やりのこしたことは？（巡回569）** B04の承認済み商品仕様・3万〜5万円帯の価格承認原票、現任商品責任者と価格承認者、販売ページowner/claim・編集権限の一次証跡。正規owner確定後の既購入者権利を守る購入者/非購入者QA。P466のHQ側直接確認、P210 cutoff表不一致・Clarify項目4の訂正原典も未取得・未確認。ZIP照合はP566で確定済みのため繰り返していない。
+
+## 巡回570 — B04承認・現任ownerの原票再照合とP466 HQ直接確認
+
+### ゴールと前回完了のGit照合
+
+HAMMY-MONEY-001の定型ゴールは、自動でお金を稼ぐマシーン。対象事業1件で集客から受注・制作・納品・入金までを同一取引IDで追跡し、本人の労力を全工程の10〜15%に抑え、まず月5万円、最終的に事業単体で月20万円の入金を証跡付きで達成する。今回の資料照合は販売・入金・労力実績を示すものではない。
+
+作業開始時に `git ls-remote https://github.com/hiroyu-ha/hammy-business-automation.git` で先端を再測定し、その後で取得した。巡回569報告SHA `595db5842d6fcc9aca118fd0be71f835944f2048` は、自部門ref `codex/businesses-1-15-return` の開始時実測と一致。fetch後のGit実体はcommit `595db5842d6fcc9aca118fd0be71f835944f2048`、parent `f560d7cb50fc3d772952a712c2204f2780ec91fa`、subject `Record patrol 569 B04 rights and HQ check`。対象pathは `codex/returns/businesses-1-15.md`、このcommit時のblobは `c1fba7b20757c749371d3072d9707eddab6f6a37`。巡回569本文の記載とcommit/path/blobを照合した。
+
+本部記載のcutoffと今回の開始時再測定の比較：
+
+| ref | 送信文記載値 | 開始時 `ls-remote` 実測値 | 関係 |
+|---|---|---|---|
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 一致 |
+| `codex/build-out` | `76ad9077910d4836fc8b956464a343bf25a02672` | `2418fff3dbf54d3af655d3e558aacfb41396355e` | 実測commitのparentが記載値。実測subject `Aggregate patrol 553 lane verification`。Git上の1 commit前進であり、業務cutoff承認の証明ではない |
+| `codex/hq-return` | `3c84997816f0f3236956c186905d12adbe8487d6` | `963cb786bf993263ff00203196d8226dd748e556` | 実測commitのparentが記載値。subject `Record HQ patrol 560 Build 552 and lane screen status`。Git上の1 commit前進 |
+| `codex/businesses-1-15-return` | `595db5842d6fcc9aca118fd0be71f835944f2048` | `595db5842d6fcc9aca118fd0be71f835944f2048` | 巡回569報告と一致 |
+| `codex/businesses-16-50-return` | `3c99af2e7d260647b34c1c8e74d50b50b1a29825` | `dece589f2b304a2f48c3f80b66557c798d531905` | 実測commitのparentが記載値。subject `Record patrol 571 B20 custodian lookup`。Git上の1 commit前進 |
+| `codex/businesses-51-100-return` | `6aa6f1bfa5ef0add2d43570d6a48a6b3a6591603` | `317e6c84d86b3ea217eaaabd515fc61c09c0a0a9` | 実測commitのparentが記載値。subject `Record patrol 616 commercial cross-check and source status`。Git上の1 commit前進 |
+| `codex/commercial-return` | `aa53701119802ddd58e94df1e5ec393e2315f820` | `aa53701119802ddd58e94df1e5ec393e2315f820` | 一致 |
+| `codex/core-return` | `cef53d08a61c678065a4c71483913ece878da524` | `cef53d08a61c678065a4c71483913ece878da524` | 一致 |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | 一致 |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` | 一致 |
+
+各レーンの実測値を開始cutoffとして扱い、送信文記載値を実測値に置き換えていない。関連refは実測後にfetchした。作業開始時にGit identityを `LPアトリエハマ <lpatorieham@gmail.com>` に設定した。最初の新規commit直前の `git log --show-signature` でauthor/committerを同identityとして確認し、暗号学的署名状態は `N`（署名なし）と区別して記録する。
+
+### B04の価格・責任者・販売ページ権限の再確認
+
+Drive検索でB04商品master v29（ID `1Yh87B39KAuc06d_xR5U2nXWFZn8k_LgxbEJ6TezwClw`）、HQ master v42（ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`）、商品設計brief v1（ID `13qcs1O8zCaNbAAiSRBeU3vdSujSieZRI`）を取得・読了し、価格承認・現任責任者・販売ページowner/claim・編集権限の根拠を再照合した。briefは受付 `CMD_20261126_1821_SKILL_PRODUCTS_01` の商品化拡張案で、正式事業IDと現地キューIDは当時照合中と明記する。役割表はHQを商品選定/価格案・編集判断、既存Claude Code担当を実物照合/実装、既存note/X実行所有者を正規アカウントでの発行・receipt確認、COREを独立確認として分け、「ownerは一人」とする設計を示す。ただし、これは役割設計であり、現任者名・現在のclaim・現権限の割当原票ではない。
+
+今回のアクセス可能な原典範囲で確定できた事項と止まっている事項：
+
+| 項目 | 今回の根拠・状態 | 結論 / 要る原票 |
+|---|---|---|
+| 既存記事 `naad33c3ea259` | 商品master v29・開始追補に保存記録980円、本文コピー型、既存記録では配布ファイルなし | 既存商品の記録価格/範囲として維持。今回の3万〜5万円帯やZIP別添付の承認とは結び付けない |
+| 3万〜5万円帯の価格承認 | 本人のこの作業系統の決定は「対象・提供範囲を確定し、額は出品直前に決める」。アクセスできたmaster/briefに承認済み対象仕様・価格決裁者・承認日時を含む原票は確認できず | 価格承認原票は未取得。対象成果物/サポート/権利、価格根拠、版、決裁者、承認日時を記す承認済み商品仕様・価格決裁記録が必要。本人の帯域指示を、3万〜5万円の最終承認額とは扱わない |
+| 別サービスの3万〜5万円表示 | HQ master v42の比較記録にCoconala service `4518944` の月次表示がある。本文も範囲・品質差を注意している | B04 note記事の価格承認・同等商品の需要証拠ではない |
+| 商品責任者/価格承認者 | briefの役割分担はあるが、正式事業ID・現任者・割当/承認履歴は見つからず | 現行商品割当台帳と承認履歴を原票管理者が提示する必要。表示名や役割定義から氏名・権限を推定しない |
+| 販売ページowner/claim・編集権限 | briefは「既存note/X実行所有者」と記すが、対象記事に結び付く現行owner roster、claim範囲/期限、編集接続receiptは未取得 | 記事ID `naad33c3ea259` と正規アカウント/ページ、owner、claim、編集権限、接続receiptを結ぶ現行権限台帳または公式receiptが必要 |
+| Buyer QA | Note公式規約・ヘルプを引用する監査overlay v81の記載を再確認した | 自己購入をQAに使わず、既購入者の権利を維持し、削除/下書き化をアクセス遮断の証明としない。これはQA前提で、B04の価格・owner確定ではない。購入/削除/編集操作は実施していない |
+
+従って、今回の残件のうち原典から確定できたのは「商品briefの役割分担」と「980円既存記事と別サービス価格表示を混同しないこと」、および購入者権利を保つQA制約。3万〜5万円帯の承認・現任担当・ページ権限は依然未確定である。必要な次工程は、商品仕様/価格決裁記録を保有するHQ商品管理役からの承認済み原票、現行商品割当台帳、note/X権限台帳・claim/接続receiptの取得と相互照合。原票が検索結果にないことは、原票自体が存在しない証拠ではない。
+
+### P466のHQ側直接確認
+
+P466対象commitの完全SHA `7f08c992717167018f2f34c66b2cfe5828b7b1db` は自部門返却 `codex/returns/businesses-1-15.md`、blob `b32fa5398a8b8a63594a74e5017150276f192799`。今回の最新HQ refは実測commit `963cb786bf993263ff00203196d8226dd748e556`（parent `3c84997816f0f3236956c186905d12adbe8487d6`、subject `Record HQ patrol 560 Build 552 and lane screen status`）。`codex/returns/hq.md` のtree blobは `7033fe31cffd731b69f8ebeae07eb50ed7c2dd98`。HQ本文全体にP466完全SHAの出現は0件。よってHQ側直接確認は**未確認**。他レーンの言及や、HQ本文に無いことを独立確認済み・不存在と読み替えない。
+
+ZIPの取得・再hash・QAは巡回566で確定済みのため今回繰り返していない。今回も編集、配置、販売、送信は行っていない。
+
+### 維持事項と残件
+
+STOP・HOLD50維持（B04限定の部分解除に該当する外部行為は今回実施せず）。対外送信・応募・投稿・納品、商品ページ編集、ZIP配置、出品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得情報を推測で補っていない。月5万円/月20万円の実入金と本人労力10〜15%の証跡も今回取得していない。
+
+**やりのこしたことは？（巡回570）** B04の承認済み商品範囲・価格承認原票、現任商品責任者/価格承認者の割当・履歴、販売ページowner/claim・編集権限の現行証跡、承認後の正規配置と購入者/非購入者QAが残る。P466完全SHAのHQ側直接確認、P210 cutoff表不一致とClarify項目4の訂正原典も未取得・未確認。ZIP照合はP566で確定済みのため再実施していない。
