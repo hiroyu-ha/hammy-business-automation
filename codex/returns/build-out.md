@@ -3151,3 +3151,7 @@ P210 cutoff表不一致、Clarify項目4、P391/P390番号差は未解決。商�
 ## 巡回559 — 558後の6レーン照合と元タスク画面
 
 前回558報告SHA `fd29a56744e3394e58bfc84a5cb2b8d6767a6fd4` は開始時 `git ls-remote` のBuild先端と一致。HQ `81ae3decf87d2cdffbbf930eaf2671f0ce0fb17c`、B1–15 `9f7b6c0ff61f76542a47f5169749c66c04b553d7`、B16–50 `7920fd46b4cec2e36ad1b2ee4cd218894bbdc184`、B51代替 `19712940982c3ff271bf39b799b215d4305a828d`、商業 `ad943521eac8ca0c02442fbd4d941f9fb89febb3`、CORE `bd1d5c700d1334a983f9247557d24e5eec8e3244` の返却本文・parent・path/blob・内容再hashを照合し一致した。558で未検証だったHQと代替の本文を確認。元タスク画面はCDPタブ0件で独立再読未解消。読了後のHQ `b75db3b418ad1c0778de9f9042fcee4b9a15bf8e` とB51代替 `d2e8575e3c9c1ae41b8c94337ff5a87e03a536e1` はSHAのみ・本文未読・未検証として分離。P210・Clarify項目4未解決、STOP/HOLD50、判定据置き。詳細：[巡回559](build-out/patrol-559.md)。
+
+## 巡回560 — 559後の6レーン照合と元画面の可否
+
+前回559報告 `fb0507e7bc5efd7935f2374442de1fde8af5ad01` は開始時ls-remoteのBuild先端と一致。指定6 laneの本文・parent・path/blob・内容再hashを照合した。開始時実測でB51代替は依頼記載 `d2e8575e3c9c1ae41b8c94337ff5a87e03a536e1` より進んだ `3e6390eb5534d5122861f76a2ac0a06ee03d8454` だったため、指定P622相当と最新P623相当の両本文を照合。559で未検証だったHQ本文とB51 P622本文も確認。元タスク画面はCDPタブ0件で独立再読未解消。読了後のHQ `012c5f2378edd259c02a53501027f37f71f63ea6` はSHAのみ・本文未読・未検証。P210・Clarify項目4未解決、STOP/HOLD50維持。詳細：[巡回560](build-out/patrol-560.md)。

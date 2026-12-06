@@ -4533,3 +4533,7 @@ B1–15のP564 Git返却文書は確認済みだが、元タスク画面本文�
 ## 巡回559 — 6レーン照合
 
 開始Build `fd29a56744e3394e58bfc84a5cb2b8d6767a6fd4` は前回558報告・開始時ls-remoteと一致。指定6レーンの返却本文・parent/path/blob・再hashを照合し、558で未検証だったHQ/B51代替本文を確認。元タスク画面は対象タブなしで独立再読未解消。読了後のHQ `b75db3b418ad1c0778de9f9042fcee4b9a15bf8e`、B51代替 `d2e8575e3c9c1ae41b8c94337ff5a87e03a536e1` はSHA-only・未検証。P210・Clarify4未解決。詳細：[巡回559](../returns/build-out/patrol-559.md)。
+
+## 巡回560 — 6レーン照合・画面再読
+
+前回559報告SHA `fb0507e7bc5efd7935f2374442de1fde8af5ad01` は開始時Build ls-remoteと一致。6レーンの本文・parent/path/blob・再hashを照合。B51代替は指定 `d2e8575e…` から開始時先端 `3e6390eb…` までの2 commitを確認。元タスク画面はタブなしで独立再読未解消。読了後HQ `012c5f2378edd259c02a53501027f37f71f63ea6` はSHA-only・未検証。P210/Clarify4未解決。詳細：[巡回560](../returns/build-out/patrol-560.md)。
