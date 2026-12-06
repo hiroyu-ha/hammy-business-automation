@@ -1459,3 +1459,15 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は訂正原典がないため未解決のまま維持した。
 
 **やりのこしたことは？（巡回515）** 公式最新照合日および正規tracker・custodian/ACL・assignment/claim・date field/latest audit原票の取得と本部照合。P386の検証。P210 cutoff表不一致・Clarify項目4・P391/P390・P466/HQ記載差の権威原典・訂正根拠の確認。独立業務原票・receipt/QA、B51通常lane、Windows原票11群/CMD1020、既存7 jobの履歴・監査・独立照合・7日安定記録の確認。
+
+## 巡回516 — 巡回515完了本文とGit実体の照合
+
+作業開始時の `git ls-remote` 実測値 `3c83630058c9c450273d24cf716d71f12ae426f6` は巡回515完了報告SHAと一致し、fetch後HEADとも一致した。巡回515の完了記録に記載されたcommit `3c83630058c9c450273d24cf716d71f12ae426f6`、subject `Record patrol 515 reconciliation`、親、author/committer、変更path `codex/returns/commercial.md` とblobをGit実体で再確認した。前回本文のls-remote照合は整合しており、今回の再実測でも矛盾はない。
+
+巡回515指示文の2026-12-06 15:06 JST時点の各レーン先端値は前回記録のとおり指示文由来のスナップショットであり、今回それらのレーンの本文やblobを新たに取得・実読したものではない。新しい権威原典・業務証跡は今回も取得していない。公式最新照合日は未取得のまま。商業P386は未検証のまま維持する。
+
+正規tracker・custodian/ACL・assignment/claim・公式照合日field/latest audit原票と本部照合、P210 cutoff表不一致およびClarify項目4の訂正原典、P391/P390およびP466/HQ記載差の根拠、独立業務原票・receipt/QA、B51通常lane、Windows原票11群/CMD1020、既存7 jobの履歴・監査・独立照合・7日安定記録は未取得または未確認。未取得を推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は訂正原典がないため未解決のまま維持した。
+
+**やりのこしたことは？（巡回516）** 公式最新照合日と正規tracker・custodian/ACL・assignment/claim・date field/latest audit原票の取得および本部照合。P386検証。P210・Clarify項目4・P391/P390・P466/HQ記載差の権威原典と訂正根拠。独立業務原票・receipt/QA、B51通常lane、Windows原票11群/CMD1020、既存7 jobの履歴・監査・独立照合・7日安定記録。
