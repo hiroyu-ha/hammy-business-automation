@@ -773,3 +773,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回531照合記録：開始時6 refと読了中に進んだ4 refの返却本文・parent/path/blob・再hash一致を確認。読了後B1 `806d17426dac1a04b46743cbc048cfacb2cdfa24` は本文未読・未検証として分離。STOP/HOLD50、P210・Clarify項目4未解決。
 
 巡回532照合記録：6 laneとP531分離B1の本文・Git tuple・blob再hash一致を確認。強化14不発。読了後に進んだHQ/B51代替/商業/COREの4 refはSHAのみ・本文未読・未検証として分離。STOP/HOLD50、P210・Clarify項目4未解決。
+
+巡回533照合記録：6 laneとP532分離HQ/B51代替/商業/CORE 4 refの本文・Git tuple・blob再hash一致を確認。強化14不発。読了後B51代替 `79a35251e502df7a2944f5c36fd8fd1619d101b2` はSHA-only・本文未読・未検証。STOP/HOLD50、P210・Clarify項目4未解決。

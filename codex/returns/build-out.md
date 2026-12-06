@@ -3093,3 +3093,5 @@ P210 cutoff表不一致、Clarify項目4、P391/P390番号差は未解決。商�
 ## 巡回532集約
 
 巡回531報告SHA `e11b8968288144bd1f2676dc080dbaa2e212d066` は開始時Build `git ls-remote` 実測値と一致した。指定6 lane返却の本文・parent・path/blob・再hashを照合し、531でSHA-only・未検証だったB1 `806d17426dac1a04b46743cbc048cfacb2cdfa24` も本文照合して解消した。強化14は531本文/専用記録に対象語がなく不発。読了後にHQ `ef2c77ce2daf1539656c40a4904e8b44b4c0256a`、B51代替 `40953186a6adc7967a2b38ed2ec7ada7d24ba953`、商業 `b31db2ce6fca8aba764cc32953138fe15f480a52`、CORE `faf67506257617408cde97e809c67826dda6ad9b` へ前進。4件はSHA-only・本文未読・未検証。STOP/HOLD50、P210/Clarify項目4未解決、外部行為・job変更・判定変更なし。詳細：[巡回532](build-out/patrol-532.md)。
+
+巡回533：Build P532報告 `c72576b42cfac2a32db91d6d5de910081b0e2e50` は開始時ls-remoteと一致。6 laneとP532分離のHQ/B51代替/商業/CORE 4 refを本文・parent・path/blob・再hashで照合。強化14不発。読了後のB51代替 `79a35251e502df7a2944f5c36fd8fd1619d101b2` はSHA-only・本文未読・未検証。STOP/HOLD50、P210・Clarify項目4未解決。詳細：[巡回533](../returns/build-out/patrol-533.md)。
