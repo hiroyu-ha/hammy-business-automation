@@ -18656,3 +18656,48 @@ Build P563 `6c97422a48fe4eb5cce6d53c065057dad460c111` のcommit object再hashは
 STOP・HOLD50維持（B04限定解除の行使なし）。対外送信・応募・投稿・納品なし。ChatGPT定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得は推測で埋めずNot retrieved/UNKNOWNと記録。mainへの直接pushなし。
 
 **やりのこしたことは？（巡回571）** 後着B51 `8fd405bfc4b4ccd51214de2008b6602f3f2dd34a` の本文/object照合。B51の承認済みgoal-reset/42、14件明細・割当・現任者台帳・実宛先、元タスク画面の独立確認、各レーンの未取得原票/権限/receipt/QA、P210とClarify項目4の訂正原典、実入金と本人労力の証跡。
+
+## 巡回572 — Build P564とB51代替P627相当の独立照合
+
+### 巡回571本文・開始時HQ先端
+
+巡回571完了報告SHA `592eaed9d6e21a135917729b1f7cb64a0c3474fe` は、開始時 `git ls-remote origin refs/heads/codex/hq-return` の実測先端と40桁で一致した。fetch後も同値。前回報告Worked 1m48s。identityは `LPアトリエハマ <lpatorieham@gmail.com>` に設定し、最初の新規commit前に `git log --show-signature` でauthor/committerを確認した（署名状態N、暗号署名なし）。
+
+開始時の検証対象ref実測値：
+
+| ref | 開始時実測SHA |
+|---|---|
+| `codex/hq-return` | `592eaed9d6e21a135917729b1f7cb64a0c3474fe` |
+| `codex/build-out` | `78797b2cca8f65b19fd50122666bac59c87ba8be` |
+| `codex/businesses-51-100-return` | `8fd405bfc4b4ccd51214de2008b6602f3f2dd34a` |
+
+### 構築564 — commit・parent・本文・変更blob
+
+Build P564 `78797b2cca8f65b19fd50122666bac59c87ba8be` のcommit objectを再hashし同SHAを確認。parentはBuild P563 `6c97422a48fe4eb5cce6d53c065057dad460c111`、subject `Aggregate patrol 564 lane verification`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`。本文 `codex/returns/build-out/patrol-564.md` を実読し、P563後の6レーン、後着SHA、Not retrieved/UNKNOWN、画面未確認の切り分けを確認した。変更4 pathのtree blobと本文再hashは全て一致。
+
+| 変更path | tree blob = 内容再hash | 結果 |
+|---|---|---|
+| `codex/returns/build-out.md` | `17b881163919b132888942dab69c0db9033c1913` | 一致 |
+| `codex/returns/build-out/patrol-564.md` | `24a21faf91b88521eae3c81deba119dd1243199f` | 一致 |
+| `codex/sessions/registry.md` | `9a267ea692f60470313c3f8747d1b39fddd2c9a0` | 一致 |
+| `operations/stability-ledger.md` | `0127e15370775e44c0be9d3281e09a09c66dd96d` | 一致 |
+
+### B51代替 `8fd405b…` の本文照合
+
+代替commit `8fd405bfc4b4ccd51214de2008b6602f3f2dd34a` のcommit object再hashは同SHA。parentはP626相当 `ceb6f9e9a484fbb07443dc08869f848252fdb251`、subject `Record patrol 627 approval and custodian evidence status`、変更path `codex/returns/businesses-51-100.md`。blob `a49c59dd17fb7d7a37340e6622948fbe6711351b` はblob内容再hashと一致した。P627相当節を実読したところ、承認済み本文、14件明細・6本割当、現任者台帳は未取得、候補6本の実宛先はUNKNOWN、元タスク本文・着信画面も未確認という状態を記録している。
+
+したがって巡回571で後着・未検証として分離した `8fd405b…` の本文・Git object照合は解消した。これはGit返却本文の検証であり、未取得原票や実画面を取得・確認したものではない。
+
+### 読了後の先端再測定
+
+本文照合後の `git ls-remote` では、B51代替refが開始時 `8fd405bfc4b4ccd51214de2008b6602f3f2dd34a` から `a3afda02b191ba5676c50d09b17730f1ae7d33ff` へ進んでいた。この後着SHAは今回未fetch・未検証のためSHA-onlyとして分離する。Build `78797b2cca8f65b19fd50122666bac59c87ba8be` とHQ `592eaed9d6e21a135917729b1f7cb64a0c3474fe` は再測定時も開始値のまま。
+
+### 前進・未取得・維持事項
+
+**前進した項目：** Build P564のcommit/parent/本文/変更4 blobを独立照合。B51代替P627相当のcommit/parent/本文/path/blobを照合し、指定された後着分のGit本文未確認を解消した。
+
+**未取得/未解消：** B51承認原票、14件明細・6本割当、現任者台帳、候補先の実宛先、元タスク本文と着信画面。P210 cutoff表不一致とClarify項目4の訂正原典。各レーンの未取得原票・権限・receipt/QA、および同一取引IDの実入金・全工程労力証跡も未取得。売上実績や達成時期は主張しない。
+
+STOP・HOLD50維持（B04限定解除の行使なし）。対外送信・応募・投稿・納品なし。ChatGPT定期jobの変更・新規作成・再有効化なし。mainへの直接pushなし。判定変更・PASS格上げなし。未取得は推測で補わず、未取得/UNKNOWNと記録した。
+
+**やりのこしたことは？（巡回572）** 後着B51 `a3afda02b191ba5676c50d09b17730f1ae7d33ff` の本文/object照合。B51の承認原票・14件明細/割当・現任者・実宛先と元タスク画面の確認、各レーン未取得証拠、P210とClarify項目4の訂正原典、入金・本人労力の証跡。
