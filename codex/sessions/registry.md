@@ -4375,3 +4375,5 @@ Build前回SHAと開始時先端は一致。6レーン最新本文・parent/path
 巡回495：開始Build `2af5664a6d9e313964566d35f52da2d8acb557e2` は巡回494報告と一致。6レーン本文・parent・path/blobを照合。HQ P500 `6660e75e41cd3c3c4507094052397bdd84552710` はHQ P501 `dd337db6a43844edf72a7df42482cbaccbceb5c6` のparentとして確認し、P501本文で完全tupleを確認。B1 P510 `56c728cb9638bcf25555f27a130472cdf94e87aa` はP511 `97a92c5b47cc2adc5b214d9457d0347cafa8dd86` のparentとして確認し、P511本文で完全tupleを確認。読了後HQ `08334e45b7237cb954691abdf23563739d1b6d42`、CORE `7a8c00f05cd7ee4417664947ba838d95ef414729` はSHAのみ・本文未読・未検証。詳細：[巡回495](../returns/build-out/patrol-495.md)。
 
 巡回496：Build開始先端 `4ac9f98da5241f86ec4c5a4bcc9b78afce12aa50` は巡回495報告と一致。6レーンcutoffを照合し、後着HQ/B51代替/商業はSHA-only・本文未検証で分離。P210・Clarify #4未解決。詳細：[巡回496](../returns/build-out/patrol-496.md)。
+
+巡回497：Build開始先端 `e2f91b95b81748c072e3a673e33a3cedfde62bbc` は巡回496報告と一致。6 cutoffを照合し、前回後着HQ/B51代替/商業を本文確認済みに更新。読了後B51代替 `1d8fc4234769cd03b740f8255fe48e09cc85cc41` はSHA-only・本文未検証として分離。詳細：[巡回497](../returns/build-out/patrol-497.md)。
