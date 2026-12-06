@@ -13856,3 +13856,19 @@ Windows原票11群は返却様式上、群1〜11すべて `Not retrieved`。受�
 P210 cutoff表不一致とClarify項目4は未解決のまま。STOP・HOLD50維持。対外送信なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回575）** `goal-reset/34` の一次資料と正式な3欠陥定義の取得、Windows原票群1〜11の受領・群別照合と「取得5群」記載の根拠確認、上記3差分の権威ある修正指示による解消、CMD1020の独立検証資料、P210 cutoff訂正原典、Clarify項目4の訂正原典。
+
+## 巡回576 — P575 SHA転記照合とキット差分の正式定義照会
+
+開始時の `git ls-remote origin refs/heads/codex/core-return` 実測先端 `c15027dcfae876f188416e61b15eada7f5da50fb` は巡回575の報告SHAと一致した。P575完了本文をGit実体と照合し、commit `c15027dcfae876f188416e61b15eada7f5da50fb`、親 `68210c6efd1b0299a2549f66dbfda0ae372d7539`、変更path `codex/returns/core.md`、同commit時点のpath blob `adb317629aad9e9c84824495c2f8d43790c5ae57`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>` を確認した。巡回575の完了本文・push先端表記 `c15027dcfae876f188416e61b15eada7f5da50fb` は40桁であり、本文および `ls-remote` 実測と一致する。39桁の誤転記は確認できず、訂正記録は不要。
+
+`goal-reset/34` の正式欠陥定義は未取得。ローカルrepository/historyおよびorigin branch一覧に当該資料・branchはなく、Drive/Notionの検索でも識別子を含む修正指示は得られなかった。Driveの “CORE_MASTER_INDEX_v34” は別文書で、本文にgoal-reset/34の正式な3項目定義を確認できないため代替原典とはしない。最新 `codex/build-out` はcommit `a6e89575b88dd9ac23179ff9af971a45cfb226a3`。その更新path一覧にWindows operator pack/kitの変更はなく、operator pack blobはbuild-outと同梱コピーで `9123175be6729ba9072c14ee97a1dd14d8a4828c` と同一、kit 10ファイルも最新build-outと送付セットで10/10 blob一致した。修正を反映したとは扱わず、正式定義との一致判定は原典不足として保留する。
+
+既存の `codex/returns/core-windows-send-set-alignment-diff-20261202.md` と現行operator pack/kitの実体で確認できる3差分を個別に切り分ける。以下は技術差分として確認済みだが、goal-reset/34の正式3項目との対応関係は未確認。
+
+1. **群1 S01 — 原bytes提出:** operator packはdeployed file setのhashを要求。`01-s01-deployment.ps1` はhash/size/version manifestを生成するがdeployed original bytesをcopyしない。HQ側は対象bytes受領後の再hashを想定。現行差分は原bytesの提出手順とfile単位の返却記載が不足。正式定義との一致は `unverified`。
+2. **群3 OS logs — 原本形式:** `02-natural-cycles.ps1` はSystem/Applicationログを `.clixml` に変換出力。一方、HQ受入手順はnative `.evtx` 原本を要求。形式差は実体で確認。正式定義との一致は `unverified`。
+3. **群7 CMD1020 — 原本・独立期待値:** operator packは現地hashを要求し、`05-cmd1020-local-hash.ps1` はhash/size/UTCのJSONのみでoriginal bytesをcopyしない。HQ側ではoriginal再hashまたは信頼できる独立attestationが必要だが、独立期待hash sourceは現行packに指定なし。CMD1020 `BLOCKED` 維持。正式定義との一致は `unverified`。
+
+Windows原票11群は返却様式上全群 `Not retrieved`。受領数・群別照合は未確認・未了。「取得5群」記載との食い違いは未解決のままで、未取得は推測で埋めない。P210 cutoff表不一致とClarify項目4は未解決のまま。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回576）** `goal-reset/34` の正式3欠陥定義・修正原典の取得と対応付け、上記3技術差分の正式修正指示、Windows原票群1〜11の受領・群別照合と「取得5群」根拠、CMD1020の独立検証資料、P210 cutoff訂正原典、Clarify項目4の訂正原典。
