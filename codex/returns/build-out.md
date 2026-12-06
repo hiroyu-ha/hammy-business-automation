@@ -3147,3 +3147,7 @@ P210 cutoff表不一致、Clarify項目4、P391/P390番号差は未解決。商�
 巡回558：前回557報告 `7d70f20d503412bc5cf92d85c8e9c6200ad8b0bc` は開始時Build先端と一致。HQ P564、B1–15 P574、B16–50 P575、B51代替P620相当、商業P565、CORE P587の本文・parent・path/blob・再hashを照合。B51 P620相当はP557で確認した同一SHAを再確認。B1–15と代替の元画面は対象タブなしで独立再読未解消。P210・Clarify4未解決、STOP/HOLD50維持、判定据置き、対外送信なし。収益化の前提・実入金は未確認。詳細：[巡回558](build-out/patrol-558.md)。
 
 巡回558後読ref：最終ls-remoteでHQ `81ae3decf87d2cdffbbf930eaf2671f0ce0fb17c`、B51代替 `19712940982c3ff271bf39b799b215d4305a828d` に前進。SHAのみ・本文未読・未検証として分離。詳細：[巡回558](build-out/patrol-558.md)。
+
+## 巡回559 — 558後の6レーン照合と元タスク画面
+
+前回558報告SHA `fd29a56744e3394e58bfc84a5cb2b8d6767a6fd4` は開始時 `git ls-remote` のBuild先端と一致。HQ `81ae3decf87d2cdffbbf930eaf2671f0ce0fb17c`、B1–15 `9f7b6c0ff61f76542a47f5169749c66c04b553d7`、B16–50 `7920fd46b4cec2e36ad1b2ee4cd218894bbdc184`、B51代替 `19712940982c3ff271bf39b799b215d4305a828d`、商業 `ad943521eac8ca0c02442fbd4d941f9fb89febb3`、CORE `bd1d5c700d1334a983f9247557d24e5eec8e3244` の返却本文・parent・path/blob・内容再hashを照合し一致した。558で未検証だったHQと代替の本文を確認。元タスク画面はCDPタブ0件で独立再読未解消。読了後のHQ `b75db3b418ad1c0778de9f9042fcee4b9a15bf8e` とB51代替 `d2e8575e3c9c1ae41b8c94337ff5a87e03a536e1` はSHAのみ・本文未読・未検証として分離。P210・Clarify項目4未解決、STOP/HOLD50、判定据置き。詳細：[巡回559](build-out/patrol-559.md)。

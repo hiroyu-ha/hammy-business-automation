@@ -2865,3 +2865,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回558：6レーン返却本文と親・path/blob・再hashを照合。B51代替P620相当はP557既読の同一SHAを再確認。元画面の独立再読、実入金、job実行/receipt、settings audit、独立QA、宛先側照合、7日安定の新証拠なし。安定日数・収益目標に算入しない。STOP/HOLD50維持、判定変更なし。詳細：`../codex/returns/build-out/patrol-558.md`。
 
 巡回558後読ref：HQ `81ae3decf87d2cdffbbf930eaf2671f0ce0fb17c`、B51代替 `19712940982c3ff271bf39b799b215d4305a828d`。SHAのみ・本文未読・未検証。安定性根拠に算入しない。詳細：`../codex/returns/build-out/patrol-558.md`。
+
+巡回559：6レーンのGit返却本文・parent/path/blob・blob再hashを照合し、P558で未検証だったHQ/B51代替を本文確認済み化。元タスク画面の独立再読は未解消。後読のHQ/B51代替先端はSHA-only・本文未検証。実入金、job実行/receipt、settings audit、独立QA、宛先側照合、7日安定性の新証拠ではないため安定日数・収益目標に算入しない。STOP/HOLD50維持、判定変更なし。P210/Clarify4未解決。詳細：[巡回559](../codex/returns/build-out/patrol-559.md)。
