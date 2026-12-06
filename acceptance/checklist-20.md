@@ -729,3 +729,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回504：Build開始先端と巡回503報告一致。6返却のGit tuple/blob照合、blob再hash一致。503後着HQ/B51代替を本文確認。P566(P502時点)とP503(P502後の訂正)は時系列で整合。読了後B51代替は本文未検証。STOP/HOLD50、P210・Clarify #4未解決。
 
 巡回505：締切6レーンのGit本文・parent・path/blobと再hashを確認。巡回504後着のB51代替P567本文を照合済み。読了後B1/B16/B51代替/商業/COREの先端はSHAのみ・本文未検証として受入根拠から分離。P210とClarify #4は未解決、判定変更なし。詳細：[巡回505](../codex/returns/build-out/patrol-505.md)。
+
+巡回506：6 cutoff返却のGit本文・parent・path/blobを確認。巡回505で分離されたB1/B16/B51代替/商業/COREの5 refも本文確認済み。読了後前進なし。P210とClarify #4は未解決、判定変更なし。詳細：[巡回506](../codex/returns/build-out/patrol-506.md)。

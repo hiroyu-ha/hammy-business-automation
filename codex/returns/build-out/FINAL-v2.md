@@ -6410,3 +6410,5 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回504：開始Build先端 `638a185db6f4f36b4e158ff36f734d8acce5bc04` は巡回503報告と一致。6 laneのGit tuple・blob再hashを照合し、503後着HQ/B51代替も本文確認。P566が対象にしたP502は当時未訂正、P503の訂正は後刻であり時系列上矛盾なし。読了後B51代替はSHA-only・未検証。
 
 巡回505照合：6 cutoff返却のcommit・parent・path/blob・blob再hashを確認し、巡回504で分離されたB51代替P567本文を照合済みに更新。代替P566（14:17:19 JST）のP502時点記載より後にBuild P503（14:19:36 JST）が訂正を追記しており、後続代替P567（14:29:16 JST）も照合。読了後B1/B16/B51代替/商業/CORE refはSHAのみで本文未検証。P210・Clarify #4未解決、判定変更/PASS格上げなし。詳細：[巡回505](patrol-505.md)。
+
+巡回506照合：6 cutoffのGit tuple/blobと再hashを確認し、巡回505で分離された後着5 refの本文を照合済みに更新。P566（14:17:19 JST）とBuild P503（14:19:36 JST）のP563訂正記録は時点差で整合。読了後前進なし。P210・Clarify #4未解決、判定/PASS変更なし。詳細：[巡回506](patrol-506.md)。

@@ -2126,3 +2126,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回504確認：6 lane本文・parent・path/blobと再hashを照合。前回分離のHQ/B51代替は本文確認済み。P566のP502時点記録とP503の訂正commitは時間順が異なる。読了後B51代替 `a39fb3ef868e5a808a13f11d4f021b82ae680647` はSHAのみ・本文未検証。P210/Clarify #4未解決。
 
 巡回505：6 cutoff本文・Git tuple/blobと再hashを照合。前回分離の代替P567本文を確認済み。P566のP502時点観測とBuild P503訂正の時系列差を保持。読了後5レーンrefは本文未検証のためチェック根拠に不使用。P210・Clarify #4未解決、判定/PASS変更なし。詳細：[巡回505](patrol-505.md)。
+
+巡回506：6 cutoff返却の本文・Git tuple/blob・再hashを確認。巡回505後着5 refの本文照合を完了。後読了前進なし。P210・Clarify #4未解決、未取得証拠は判定根拠に不使用。詳細：[巡回506](patrol-506.md)。
