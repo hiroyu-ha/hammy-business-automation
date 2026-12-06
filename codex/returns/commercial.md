@@ -2978,3 +2978,46 @@ STOP・HOLD50維持（B04限定解除の行為なし）。対外送信・応募�
 - 正規tracker ownerからscope一致snapshot・母集団・状態定義・進行中/区分別件数・集計根拠を取得する。現状UNKNOWNであり0件ではない。
 - 同一取引IDで受注・納品/受領・請求・実入金を結ぶ原票を取得する。P386は未検証。
 - P210 cutoff表不一致とClarify項目4の訂正原典を取得する。
+
+## 巡回582 — P386の承認対象・原票・照合・取引件数の取得可否
+
+### 巡回581本文と開始時先端の照合
+
+開始時 `git ls-remote` で測定した `codex/commercial-return` は `914781787d2783399d0911e30fbff73d3836c57b` で、巡回581完了本文の報告SHAと全40桁一致した。fetch後の先端も同じ。巡回581 commitのparentは `a6fe1e9a50caadddc3c5b7c88cd9c45354a81cc5`、subject `Record patrol 581 P386 evidence availability`、path `codex/returns/commercial.md`、同path blob `911b5042c4d7586a069816dc7974acfa96b6e32d`。前回本文に記録された取得可否、B51別レーンの0/6の扱い、照会未送信、566節94行削除の除外を実Git本文と照合した。
+
+本部提示の開始refは、feat index `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`、Build `5983dfcebec8e91aae65f8769c2fbc8e7c3f8013`、HQ `26e41a73efc10c9bb3a9a1ed6a2eea162aad1cbf`、B1–15 `204c1e50f09e800f3cfdad093052bfb4096bbe10`、B16–50 `fddb051bd069c2b42cae4bbab56ce1f6072f0653`、B51 `212cfe403cb4a52323ca86b385b48bc0ddbf2d65`、commercial `914781787d2783399d0911e30fbff73d3836c57b`、CORE `889d2daf7cb7439f87133e395035695293e2f950`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、main `a1644a1d8de6782ea75cea07f8a26602598bc80d`。今回の開始時 `ls-remote` とfetch後にすべて一致した。
+
+### 今回の証拠確認
+
+- 最新Build返却 (`5983dfce…`, `Clarify patrol 573 Strong14 scope note`) とHQ返却 (`26e41a73…`, `Record patrol 580 independent verification`) のP386参照は、商業側での未取得/UNKNOWN状態を指すもので、承認一覧やP386の業務原票を新たに示していない。
+- B51返却 (`212cfe40…`, `Record patrol 636 approval evidence availability`) は別レーンの `goal-reset/42` について、承認正本、14件明細・6割当、現任者台帳が未取得、実宛先確定0/6とする。またP386正式対象との対応は未確認。0/6は宛先確認数であり、P386取引件数ではない。
+- B1–15、B16–50、COREの最新返却をP386参照箇所で確認した範囲でも、P386承認・原票対応・公式scope event・tracker snapshotの一次記録は見当たらない。別案件や他レーンの未取得記録をP386原典に置き換えていない。
+- Driveを読み取り専用検索した。`P386 approved list source locator` と `P386 official reconciliation transaction` は該当結果なし。広い `P386` 検索は `meeting_20260821_extracted.txt`（ID `12rwaZKXc-dJZqRu3rYPGoOrq5pO6GQDx`）1件で、内容の一致は話者ターン「P386 須鴨哲」。商業P386の承認・原票・照合証跡ではないので除外した。検索結果なしは資料不存在の証明ではない。
+
+### P386項目別の取得可否
+
+| 確認項目 | 結論 | 確定に必要な一次資料・持ち主 |
+|---|---|---|
+| 承認済み対象一覧（5事業） | **未取得 / UNKNOWN**。5事業のIDを確定できない。 | P386決定者/一覧正本管理者の承認済み一覧、承認event、版/hash、改版履歴。 |
+| 5事業と原票ID・版/hash・正規locatorの対応 | **未取得 / UNKNOWN**。行別対応は確定できない。 | 原票台帳管理者・各source custodianの事業ID―原票ID対応表、原票版/hash、承認済みread-only locator、receipt。 |
+| 実担当者・権限・有効期間 | **未取得 / UNKNOWN**。担当者を役割名から推測しない。 | HQ owner/assignment、商業owner/claim、tracker ACL/custodian台帳および監査履歴。実ユーザーID、permission、scope、有効期間が必要。 |
+| scope一致の公式照合event | **Not retrieved**。 | 照合プロセスowner/schema管理者/audit-log custodianの同scope完了event ID、actor role、outcome、event時刻と記録時刻。 |
+| 公式最新照合日 | **未取得 / Not retrieved**。文書・Driveの更新日時で代用しない。 | 上記eventの正規日付field/timezone、scope定義、監査原記録。 |
+| 進行中取引の有無・scope一致件数・区分別件数 | **UNKNOWN**（0件という意味ではない）。件数は未取得。 | 正規tracker owner/集計仕様管理者のscope付きsnapshot、基準日、母集団、状態・重複/取消規則、元行と集計式。 |
+
+**前進した項目:** 巡回581の報告SHAとcommit/path/blobを照合した。今回の各レーン返却とDrive検索結果で、既存のB51「0/6」をP386件数に流用できないこと、会議録のP386表記が話者番号であることを再確認し、未取得項目ごとの必要原典・持ち主を明確にした。
+
+**前進なし:** P386承認一覧、5事業ごとの原票/locator、実担当者・権限、公式照合event・最新照合日、進行中取引の有無・件数・区分別件数は確定できなかった。取引状態はUNKNOWNで、0件とは判断していない。P386未検証。照会は送信していない。
+
+STOP・HOLD50維持（B04限定解除の行為なし）。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。
+
+巡回566節の94行削除は今回のpushに含めない。ローカルの既存stage状態（`0 94 codex/returns/commercial.md`）で保持する。今回の記録は取得済み商業先端から別indexで作成し、94行削除をコミット差分から除外する。
+
+**やりのこしたことは？（巡回582）**
+- P386承認済み5事業一覧と承認event・版/hash・履歴を決定者/正本管理者から取得する。
+- 各事業の原票ID・版/hash・正規locator・receiptを原票台帳管理者/source custodianから取得する。
+- 実担当者ID・権限・有効期間をHQ/商業owner・assignment/claim・tracker ACL/custodian原典から取得する。
+- 同scopeの公式照合eventと最新照合日をaudit/schema管理者から取得する（公式最新照合日は未取得）。
+- 正規tracker snapshot・母集団・状態定義・進行中/区分別件数・集計根拠をtracker ownerから取得する（現在UNKNOWN、0件ではない）。
+- 同一取引IDの受注・納品/受領・請求・実入金をつなぐ原票を取得し、P386の検証を完了する。
+- P210 cutoff表不一致とClarify項目4の訂正原典を取得する。
