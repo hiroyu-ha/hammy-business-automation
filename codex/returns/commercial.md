@@ -2049,3 +2049,60 @@ STOP・HOLD50維持。B04限定解除の行使なし。対外送信・応募・�
 STOP・HOLD50維持。B04限定解除の行使なし。照会文はドラフト扱いで送信なし。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得は推測で補っていない。HAMMY-MONEY-001（1事業でまず月5万円、最終月20万円の証跡付き入金、本人労力10〜15%）は目標であり、今回の参照照合は売上/入金/目標達成を証明しない。
 
 **やりのこしたことは？（巡回558）** P386対象5事業一覧、原票ID/版/hash/正規locator、実担当者と権限、`goal-reset/42`正本・14件明細/6照会割当、公式scope一致audit/date、P386区分別/進行中件数、同一取引IDの受注から実入金までの証跡は未取得。上記の担当役割・照合条件で原票を取得し独立照合する。公式最新照合日は未取得、P386未検証。P210・Clarify項目4も訂正原典未取得で未解決。
+
+## 巡回559 — P386進行中取引の確認可否
+
+### 前回SHAと開始時ref照合
+
+巡回558報告SHA `e71cc2bf719aae34573ad34220b09e285bd5e3e3` は、作業開始時の`git ls-remote`とfetch後の`codex/commercial-return` HEADに一致した。parentは`92d08062faaed20f85004e07a0251ca1b0b17cf3`。
+
+作業開始時の実測値は次のとおり。B51のみ指示文の提示値と異なり、実測値をcutoffとして採用した。
+
+| ref | 作業開始時実測SHA | 指示文の提示値との照合 |
+| --- | --- | --- |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 一致 |
+| `codex/build-out` | `79936cf8631bc645fd2fd3350226dec05e9f8dae` | 一致 |
+| `codex/hq-return` | `5c87d26c467fdb5afc880d87b7dcee2da2cbb3f2` | 一致 |
+| `codex/businesses-1-15-return` | `89cdd263be964e32b04667505c9f5f2b3fe2488d` | 一致 |
+| `codex/businesses-16-50-return` | `395c24c13c1bd77abfcc020578a1e66aa4899a87` | 一致 |
+| `codex/businesses-51-100-return` | `43f93c40c05ab9dece1f90cbae18a5fdc812e88f` | 提示値`edd4975bac14726527bc17840329923ff6cde697`と不一致。実測commitのparentは提示値。実測値をcutoffとして採用 |
+| `codex/commercial-return` | `e71cc2bf719aae34573ad34220b09e285bd5e3e3` | 巡回558報告と一致 |
+| `codex/core-return` | `d4edad2ae76f04ff6da4af7b3400b3d6323146f4` | 一致 |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | 一致 |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` | 一致 |
+
+### 後着返却の実読
+
+| lane | cutoff commit / parent / subject | 実読path / blob | 確認結果 |
+| --- | --- | --- | --- |
+| Build P550 | `79936cf8631bc645fd2fd3350226dec05e9f8dae` / `0425800d306aac5847a3610c753ea9d189ed34df` / `Aggregate patrol 550 lane verification` | `codex/returns/build-out.md` / `9b2c51ffa426e1c853493992887dabe8048e9185`; `codex/returns/build-out/patrol-550.md` / `99ff2aeb1d7904eed54fa5c153e267b019772052` | P386対象一覧、tracker/ACL、owner、receipt/QAと入金証拠を未取得としている。 |
+| HQ P557 | `5c87d26c467fdb5afc880d87b7dcee2da2cbb3f2` / `3fdb796c451bd9584b1108551f53d6f83dd8af97` / `Record HQ patrol 557 Build 549 and screen review` | `codex/returns/hq.md` / `126085f6ff375d0a41c56c277fe99022611aa3c0` | P386参照と各laneを再照合した記録だが、P386業務原票・正規tracker・custodian・公式照合日は確定しない。 |
+| B1–15 P567 | `89cdd263be964e32b04667505c9f5f2b3fe2488d` / `a4fd11ccecdc39ded1f16520f373d5a14014613e` / `Record patrol 567 B04 approval and HQ checks` | `codex/returns/businesses-1-15.md` / `bf69f0c1453df6eafc2012603b5b9b57884032df` | B04に関する承認・権限等の個別証跡。P386の5事業との対応原典ではない。 |
+| B16–50 P568 | `395c24c13c1bd77abfcc020578a1e66aa4899a87` / `2053145e4b99831a3756a2ca6672be5a66cbf5f0` / `Record patrol 568 B20 ledger source follow-up` | `codex/returns/businesses-16-50.md` / `b4444c287056f20e3f3c8091cc632fb60b81ab83` | B20 U1/U2の原票ID・正規locator・実custodian/claimが未特定。P386対象との正式な対応はない。 |
+| B51 P614 | `43f93c40c05ab9dece1f90cbae18a5fdc812e88f` / `edd4975bac14726527bc17840329923ff6cde697` / `Record patrol 614 evidence prerequisites` | `codex/returns/businesses-51-100.md` / `e90ce56417b5fc903c20c2f18d9b9a6044314e5a` | `goal-reset/42`承認正本、14件明細と6照会割当、現任owner/custodian台帳が未取得。6候補の役割リストは、P386対象一覧や実担当者の証明ではない。 |
+| CORE P580 | `d4edad2ae76f04ff6da4af7b3400b3d6323146f4` / `0310bb0f22361b73b686e95d699c35e3cc2e662e` / `Record patrol 580 source availability review` | `codex/returns/core.md` / `4d2c0e14a29a5c60b6a58a523532c493269dd639` | `goal-reset/34`正本・custodian、Windows原票11群、CMD1020等の取得条件を確認。P386取引の有無・locatorを証明しない。 |
+| Clarify | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / `ccc8589c4e5fc772719e2d57dea8f46864193343` / `Clarify fixed history branch and tip` | `codex/returns/02-history-jobs-cmd1020.md` | Clarify項目4の訂正原典なし。未解決を維持。 |
+
+これらの返却本文を実読した範囲では、P386の5事業に結び付く取引ID、契約/進行ステータス、現担当者のclaim、正規locatorやreceiptは追加されていない。したがって**P386対象の進行中取引が存在するか、件数はいくつかは未確定**。各laneの自己申告を業務原票の独立確認とは扱わない。
+
+### 取引状態ダッシュボードの読める範囲
+
+読み取り専用でnative Sheet「事業進捗ダッシュボード」（ID `1-GZKgzsssMqKcKkQQQM6GpXBkHB34zm5e6VyUdjajIw`）のmetadata、見出し、集計セルを取得した。`modified_time`は`2026-12-06T02:48:37.294Z`。`入力`は「日付・事業・段階・送信/返信・打診・契約・仮払い・着金・見込・期待値・律速・メモ・週開始」の列を持つが、取引ID列はない。`事業別進捗`も区分・事業・現在段階・契約・仮払い・着金等のportfolio要約で、P386 scope列やnormalizedな「進行中取引」判定列はない。
+
+最終表示は入力最終記録日`2026/12/06`、ログ306行、区分43行（委託3社3、副業9、媒体18、月次定型事務9、基盤・その他4）。現Snapshotのportfolio全体では契約件数0、仮払い完了0、着金合計0円、契約見込＋期待値158,400円、本人行為待ち40件と表示された。見込・期待値は契約/入金ではない。43行中には応募後選考待ち等の自由記述もあるが、共通のactive定義や同一取引IDがなく、これを進行中契約件数に数えない。シートの説明も各事業台帳・原典を正本、このシートを要約と定義する。
+
+よって、このSheetから取得できたのは**portfolio全体のスナップショット値まで**である。保存日時は本部指示時点より前であり、その時点以後の更新・現況は未確認。P386対象の最新照合日は未取得、P386の区分別件数・進行中件数・有無は未取得。Dashboardの最終入力日、保存日時、見込額を公式照合日・契約・実入金に読み替えない。DriveのCommercial master index v35にもP386の対象/公式照合eventは見つからず、document modified時刻も照合日には使わない。
+
+### 確定に必要な原票と担当役割
+
+| 未取得物 | 持ち主の役割（実名・担当IDは未取得） | 確認条件 |
+| --- | --- | --- |
+| 承認済みP386対象一覧、5事業と原票ID・版/hash・正規locatorの対応。`goal-reset/42`正本、14件の明細・6照会割当 | P386決定/正本管理者、原票台帳管理者、B51通常lane責任者 | 承認版・改版を確認し、対象IDから原票/照会番号まで一意に対応付ける。 |
+| 現行owner/claim/custodian/assignment台帳、ACL・権限範囲・有効期間 | HQ事業owner台帳管理者、正規tracker/ACL管理者、各原票custodian | 現任者と各原票の取得・編集・確認権限を台帳上の有効期間込みで照合。役割から実名を推定しない。 |
+| 正規tracker、active-state定義、P386 scopeの区分別/進行中件数、基準日時点の元行と重複除外規則 | 正規tracker owner、集計仕様管理者 | scope・状態定義・基準日・計算式/元行を受領し独立再計算。portfolio dashboardの43行は代用しない。 |
+| 公式照合日fieldと同一scopeの最新完了audit event（event ID、時刻/時区、actor role、outcome） | 照合プロセスowner、schema管理者、audit-log custodian | field定義とP386 scope一致を確認。ファイル変更時刻・最終入力日では代用しない。 |
+| 同一取引IDで結ぶ受注/契約、制作、納品/受領QA、請求、決済/実入金の一次記録・receipt | 各取引の原記録custodian、契約/納品QA/finance-payment管理者 | transaction ID、原票ID/locator、金額、受領・決済時刻を独立照合。見込/応募受付を実入金としない。 |
+
+HAMMY-MONEY-001のゴールは、1事業でまず月5万円、最終的に月20万円の証跡付き入金を得て、本人労力を全工程の10〜15%にすること。今回のdashboard・Git返却は売上/入金実績や進行中P386取引を証明しない。STOP・HOLD50維持（B04限定解除の行使なし）。照会文は下書きまでで未送信。対外送信・応募・投稿・納品なし。ChatGPT側定期job変更なし。判定変更・PASS格上げなし。P210 cutoff表不一致・Clarify項目4未解決。
+
+**やりのこしたことは？（巡回559）** 承認済みP386対象一覧と原票locator、実owner/claim権限、正規trackerとactive-state定義、P386 scopeの区分/進行中件数、公式照合date/audit event、同一取引IDの受注から実入金までの原票/receipt/QAは未取得。portfolio dashboard上は契約0・仮払い0・着金0円だが、古い全体要約でありP386の取引有無・件数は未確定。上表の担当役割から正本を取得して独立照合する。P210・Clarify項目4は訂正原典未取得で未解決。
