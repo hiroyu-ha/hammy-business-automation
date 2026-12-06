@@ -17666,3 +17666,32 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得を推測で埋めていない。
 
 **やりのこしたことは？（巡回575相当）** HQ台帳custodianの実名/担当ID/権限/照会経路、goal/WBS・owner-claim正本のlocator/revision/cutoffとB20 row/key、U1/U2別の正式名称・期間・原票ID・格納先・担当/権限・原本/native export/receiptを取得すること。照会文は未送信。売上時期は算定不能。P210 cutoff表不一致とClarify項目4も未解決。
+
+## 巡回576 — HQ正本・事業20 U1/U2請求原票の取得可否
+
+### 前回575本文・開始先端
+
+作業開始時にGit identityを `LPアトリエハマ <lpatorieham@gmail.com>` に設定し、`git ls-remote origin refs/heads/codex/businesses-16-50-return` を再実測してからfetchした。開始時先端 `1b73a40794a03201cada4da314f558e7d204bd70` は前回575報告SHAと一致。
+
+575 commitのGit実体は同SHA、parent `3e7eb898ae5de30d726da683c09e856392d00f5b`、subject `Record patrol 575 B20 primary source search`、author/committerとも指定identity。path `codex/returns/businesses-16-50.md`、tree blob `dbdb1628b805f93561bb2607fd75a9446ced1c98`。署名表示は `N`（暗号署名なし）。575本文はB20管理者・正本・U1/U2を特定できず、進捗シート限定検索でも対応原票を得ていないとしていた。
+
+### HQ Master最新取得版とU1/U2の再確認
+
+DriveのHQ Master v42候補 `20261128_1645_HQ_MASTER_DELTA_v42_E承認入力結合と取引受入`（ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`）を再取得した。取得時modified `2026-12-06T18:49:46.786Z`、revision `AHj4eMRUjU9SjNp3TPJgUEJ4FbJWJiILXE36VJRykcmwEvKw9X6crXg-id-HawR1eWKp6unuxtwpTS5oqHgF7q6HzUuAzKa5vwXww42fxMw`。575時点で記録したrevisionより新しい取得版である。
+
+取得本文で独立したU1/U2表記を再検索した結果は1段落のみで、`16〜50 v91`のHQ独立原票照合が示す「入力」`U1:X151`とQA範囲の表記だった。これはセル範囲であり、U1の原票名/record IDではない。同段落・本文検索範囲にU2を定義する原票名やU1/U2対応表、B20の担当者/custodian欄は確認できなかった。v42の新revisionからも、正本管理者や要求対象の請求原票を確定する証跡は得られない。文書の存在とrevisionは確認したが、正本としての権威性は確認していない。
+
+既知B20 spreadsheet `1-GZKgzsssMqKcKkQQQM6GpXBkHB34zm5e6VyUdjajIw`は、575で記録した限定検索（`事業別進捗` A1:U200、`入力` A1:X1065）の範囲を参照した。返却結果は進捗表・追記ログで、custodian割当や請求原票のrecord ID/receiptを示すものではない。該当範囲の検索結果は全資料を網羅した不存在証明ではない。
+
+| 必要項目 | 576での取得可否 | 未取得物と必要な提示元 |
+|---|---|---|
+| HQ台帳custodianの実名・担当ID・権限 | 未取得。役割名以上の人物・権限は原典で確認できず。 | 現行管理者/権限割当台帳の該当欄、検証可能な担当ID、担当範囲と照会経路。提示元：HQ台帳管理者。 |
+| goal/WBS・owner-claim正本locator/revision、B20 row/key | 未取得。v42候補文書のID/revisionは取得できたが、正本とB20 row/keyへの権威ある対応はない。 | 正本Drive ID/path・revision/cutoff、B20 row/keyとの対応と来歴。提示元：正本管理者。 |
+| U1正式名称・対象期間・原票ID・格納先・取得担当 | 未取得。`U1:X151`は表計算範囲で、原票IDではない。 | 正式定義からB20 row/key、immutable record ID、source pathへ結ぶ原票/native export、receipt、担当ID/権限。提示元：B20登録owner/source custodian。 |
+| U2正式名称・対象期間・原票ID・格納先・取得担当 | 未取得。U2と呼ばれる原票の対応情報なし。 | U2固有の定義・row/key・record ID・source path、原票/native exportとreceipt、担当ID/権限。提示元：B20登録owner/source custodian。 |
+
+575から取得状態を変える証拠は得られなかった。正本と請求原票を確定する直接の阻害物は、HQ custodian/権限割当、正本locator/revisionとB20 row/key、U1/U2別の原票ID対応表・原本/receiptが未取得であること。照会文は下書きまでで送信していない。HAMMY-MONEY-001のゴールは維持し、実取引の同一ID・入金・本人労力証跡がないため月5万円/月20万円の売上見通しは算定しない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期job変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得は推測で埋めていない。
+
+**やりのこしたことは？（巡回576相当）** HQ custodianの実名/担当ID/権限と照会経路、goal/WBS・owner-claim正本locator/revision/cutoffとB20 row/key、U1/U2それぞれの正式名称/期間/原票ID/格納先/取得担当/権限・原本/native export/receiptの取得。照会文は未送信。売上時期は算定不能。P210 cutoff表不一致とClarify項目4も未解決。
