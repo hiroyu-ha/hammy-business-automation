@@ -3099,3 +3099,5 @@ P210 cutoff表不一致、Clarify項目4、P391/P390番号差は未解決。商�
 巡回534：Build P533報告 `4a0e1abb2e7d2471a53d9b8c5f46efbb8fbc9acf` は開始時ls-remoteと一致。6 laneとP533分離B51代替 `79a35251e502df7a2944f5c36fd8fd1619d101b2` の本文・parent・path/blob・再hashを照合。読了後の前進なし。STOP/HOLD50、P210・Clarify項目4未解決。詳細：[巡回534](../returns/build-out/patrol-534.md)。
 
 巡回535：Build P534報告 `147e1ce0af9873992668eead97d2190fc48ff786` は開始時ls-remoteと一致。6 laneの本文・parent・path/blob・再hashを照合し全件一致。P533分離のB51代替ref `79a35251e502df7a2944f5c36fd8fd1619d101b2` は最新refのparentであり、P597相当本文を確認済み。読了後の前進なし。STOP/HOLD50、P210・Clarify項目4未解決。詳細：[巡回535](../returns/build-out/patrol-535.md)。
+
+巡回536：Build P535報告 `04faa5d4538941be33d4849ef22e15df6fc290f1` は開始時ls-remoteと一致。6 lane本文・parent・path/blob・再hashを照合し全件一致。読了後のB51代替 `4fc460d5404fc6c231f1d9d239aa8208bf443633` はSHA-only・本文未読・未検証。STOP/HOLD50、P210・Clarify項目4未解決。詳細：[巡回536](../returns/build-out/patrol-536.md)。
