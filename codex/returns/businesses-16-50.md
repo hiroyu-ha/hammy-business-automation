@@ -17892,3 +17892,26 @@ v42の記載する入力・QA範囲、進捗ダッシュボード「入力」tab
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT定期job変更・新規作成・再有効化なし。main直接pushなし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得は推測で埋めず「未取得」とした。
 
 **やりのこしたことは？（巡回583相当）** HQ台帳custodianの正式実名・担当ID・権限・照会経路、canonical正本locator/revision/cutoff、B20 stable row/key、U1/U2別の正式名称・期間・原票ID・格納先・取得担当/権限・原本/native export・receiptの一次証跡取得。社内照会案は未送信。P210 cutoff表不一致とClarify項目4も未解決。
+
+## 巡回584 — 事業20の原典・担当情報の取得可否
+
+### 前回583本文と開始先端
+
+identity `LPアトリエハマ <lpatorieham@gmail.com>` を設定。fetch前の `git ls-remote origin refs/heads/codex/businesses-16-50-return` は `901cf3c864dd4d006c1a93493cde91bde786e750` で、前回583報告SHAと一致。その後fetchした。583 commitはparent `4f428c64eea7c3afbcd853bd49791943036f5b1d`、subject `Record patrol 583 B20 custodian and source status`、対象path `codex/returns/businesses-16-50.md`、blob `430b8992a95ddbc27ae82fe548e685e88c631379`。author/committerは指定identity、暗号署名 `N`。
+
+### 取得可否の再確認
+
+Drive検索 `B20 custodian`、`事業20 台帳管理者`、`goal WBS B20` は該当結果なし。`U1 U2 原票ID 担当`では既知のHQ v42候補が見つかったが、U1/U2を定義する新しい原票・担当割当資料は確認できなかった。HQ v42（ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`）のmetadata更新時刻は引き続き `2026-12-06T20:44:00.787Z`、owner表示は `hiroyu.hama@gmail.com` / `ha ma`。これはDriveファイル所有者でありcustodian任命の証拠ではない。本文取得revisionも583確認時と同じ `AHj4eMQZL-drA91tM-WjkPhLnOVyg3hRSOum3fU-J9K6BhIhjXmtJQOQK7k7DF27yEOgPcW9BgwkLXhJJT9NFT26glh5qYtH3PDxLVMu16w`。v42の最終関連B20記録は進捗入力のA3:B1065/E3:G1065/P3:P1065検収、欠測19行、現claim未取得・本番書込みなしであり、新たなcustodian・正本・B20 key・U1/U2対応の記載は取得できなかった。metadataの時刻だけで本文の変化を推定しない。
+
+| 項目 | 584時点の状態 | 根拠・未取得物 |
+|---|---|---|
+| HQ台帳custodian正式実名・担当ID・権限・照会経路 | 未取得 / UNKNOWN | 関連Drive owner表示のみ。任命/権限割当の原典・担当ID・照会経路なし。 |
+| canonical正本locator/revision/cutoff | 未取得 / UNKNOWN | v42は候補資料、正本指定は未確認。owner-claim/goal/WBSのcanonical locatorとcutoffの原典なし。 |
+| B20 row/key | 未取得 / UNKNOWN | HQ v42の352〜370は検収行範囲。入力タブのA1:P1065でB20/事業20が0行だった前回の限定検索結果を維持。stable key対応表なし。 |
+| U1/U2正式名称・期間・原票ID・格納先・取得担当/権限・原本/receipt | 未取得 / UNKNOWN | `U1:X151`はセル範囲。原票定義、U1/U2別record ID、source path、owner/取得担当と権限、native export/receiptなし。 |
+
+**前進状況：** 583時点の候補資料を再検索し、現時点で参照可能な範囲に新規の担当割当・正本指定・U1/U2対応証跡がないことを確認した。対象項目の状態変化はなく、ファイルownerと台帳custodian、検収行範囲と安定row/keyを区別して維持した。阻害物は任命/権限原典、canonical正本指定とB20 key、U1/U2対応原票・担当・原本/receiptの未取得。社内照会文は下書きのみ、送信なし。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT定期job変更・新規作成・再有効化なし。main直接pushなし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得は推測で補わず「未取得」とした。
+
+**やりのこしたことは？（巡回584相当）** HQ台帳custodianの正式実名・担当ID・権限・照会経路、canonical正本locator/revision/cutoff、B20 stable row/key、U1/U2別の正式名称・期間・原票ID・格納先・取得担当/権限・原本/native export・receiptを原典で取得すること。社内照会案は未送信。P210 cutoff表不一致とClarify項目4も未解決。
