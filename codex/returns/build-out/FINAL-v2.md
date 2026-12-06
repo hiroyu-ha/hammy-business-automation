@@ -6468,3 +6468,5 @@ Patrol 530 report `c256e87f9b844cf13223781a8aae0223537c0283` matched start-time 
 Patrol 531 report `e11b8968288144bd1f2676dc080dbaa2e212d066` matched the start-time Build `ls-remote`. The six lane bodies and P531-separated B1 ref were body-verified; parent/path/blob and blob rehashes matched. Strong-14 was non-triggered. Four refs advanced after reading (HQ, B51 alternate, commercial, CORE) and remain SHA-only/unverified. STOP/HOLD50 and unresolved issues remain unchanged. Details: [Patrol 532](patrol-532.md).
 
 巡回533：Build P532報告 `c72576b42cfac2a32db91d6d5de910081b0e2e50` は開始時Build ls-remoteと一致。6 lane本文とP532分離HQ/B51代替/商業/CORE 4 refを照合しparent/path/blob・再hash一致。強化14不発。読了後B51代替 `79a35251e502df7a2944f5c36fd8fd1619d101b2` はSHA-only・未読・未検証。P210・Clarify項目4未解決。詳細：[巡回533](patrol-533.md)。
+
+巡回534：Build P533報告 `4a0e1abb2e7d2471a53d9b8c5f46efbb8fbc9acf` は開始時Build ls-remoteと一致。6 lane本文およびP533分離B51代替refを照合し、parent/path/blob・再hash一致。読了後の前進なし。P210・Clarify項目4未解決。詳細：[巡回534](patrol-534.md)。
