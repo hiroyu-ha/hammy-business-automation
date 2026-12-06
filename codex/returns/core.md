@@ -13838,3 +13838,21 @@ Windows原票11群について、返却様式 `codex/returns/core-windows-send-s
 CMD1020は `BLOCKED` 維持。P210 cutoff表不一致とClarify項目4は未解決のまま。STOP・HOLD50維持。対外送信なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回574）** Windows原票群1〜11の受領・群別照合、「取得5群」記載の一次根拠、CMD1020根拠資料、P210 cutoff訂正原典、Clarify項目4の訂正原典。
+
+## 巡回575 — goal-reset/34照会可否、キット差分、Windows原票追跡
+
+開始時の `git ls-remote origin refs/heads/codex/core-return` 実測先端 `68210c6efd1b0299a2549f66dbfda0ae372d7539` は巡回574の報告SHAと一致した。P574完了本文をGit実体と照合し、commit `68210c6efd1b0299a2549f66dbfda0ae372d7539`、親 `11515c7815cb4e1305f459f202e38f6657c14a1d`、変更path `codex/returns/core.md`、同commit時点のpath blob `ca19fae7a5b32a455384edf942f28ba1b7f3a787`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>` を確認した。報告SHAは実測先端とGit実体に一致した。
+
+`goal-reset/34` はこの作業環境内のrepo/file/historyに見当たらず、originのbranch一覧にも該当branchはなく、取得可能なGoogle DriveおよびNotionの検索でも該当資料を取得できなかった。よってその修正指示の完全な内容・3欠陥の正式な識別名は未確認で、修正を反映したとは扱わない。最新取得可能な `codex/build-out` の `operations/windows-operator-pack.md` blob、送付セット・bundle内の同packコピーはすべて `9123175be6729ba9072c14ee97a1dd14d8a4828c` と一致し、現行packの変更は見られない。kitの10ファイル（README、8 scripts、manifest template）は `codex/build-out` と送付セットで各blobが10/10一致した。
+
+該当修正原典が未取得のため、現行文書と既存 `codex/returns/core-windows-send-set-alignment-diff-20261202.md` で確認できる重大差分を記録する。これらがgoal-reset/34の3項目と同一かは未確認。
+
+1. 群1 S01: 現行operator packはdeployment file setのhashを要求するが、`01-s01-deployment.ps1` はmanifest/summaryを出すだけでdeployed original bytesをpackageへcopyしない。HQ側はmanifest対象bytesを受領して再hashする想定。現行kit/packの差分は「hash一覧のみで足りるように読めるが、検証に必要な原bytesの提出方法・1 file 1 rowが明示されない」。
+2. 群3 OS logs: `02-natural-cycles.ps1` はSystem/Application logsを `.clixml` に変換出力する一方、HQ手順はnative `.evtx` originalsを要求する。変換形式の出力だけでは要求原bytesを満たさない。
+3. 群7 CMD1020: operator packは現地計算hashを要求し、`05-cmd1020-local-hash.ps1` はhash/size/UTCのJSONのみを出力しoriginal bytesをcopyしない。HQ手順はoriginal bytes再hashまたは信頼できる独立attestationを前提とするが、期待hashの独立sourceも現行packで指定されていない。したがって独立検証は未完了で、CMD1020は `BLOCKED` のまま。
+
+Windows原票11群は返却様式上、群1〜11すべて `Not retrieved`。受領数・群別照合は未確認・未了。「取得5群」記載を裏付ける一次原票・記入済みreceiptは未取得で、食い違いは未解決のまま。取得状況を推測で補完しない。
+
+P210 cutoff表不一致とClarify項目4は未解決のまま。STOP・HOLD50維持。対外送信なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回575）** `goal-reset/34` の一次資料と正式な3欠陥定義の取得、Windows原票群1〜11の受領・群別照合と「取得5群」記載の根拠確認、上記3差分の権威ある修正指示による解消、CMD1020の独立検証資料、P210 cutoff訂正原典、Clarify項目4の訂正原典。
