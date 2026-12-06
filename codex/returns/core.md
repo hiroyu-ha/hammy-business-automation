@@ -14555,3 +14555,45 @@ P589/P590で「正式な受入基準も未取得」と広く記した点を精�
 HAMMY-MONEY-001を維持。STOP・HOLD50維持。B04限定解除の操作なし。対外送信・応募・投稿・納品なし。ChatGPT定期jobの変更・新規作成・再有効化なし。mainへの直接pushなし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。CMD1020はBLOCKED。
 
 **やりのこしたことは？（巡回591）** goal-reset/34承認済み原本と記録custodianの本人特定、Windows原票30項目の実物/receipt、群1のbytes/manifest/owner evidence、群3の`.evtx`と2自然cycle mapping、群7のlocal hash reportと独立bytesまたはattestationおよびgroup6 verifier/issuer evidence、「取得5群」の一次根拠、P210訂正原典、Clarify項目4の承認済み訂正原典。原票受領まで3群の実績判定は保留、CMD1020はBLOCKEDを継続。
+
+## 巡回592 — P591照合、「取得5群」根拠と原票受入前提の再確認
+
+### 開始時先端と前回591本文
+
+開始時の `git ls-remote origin refs/heads/codex/core-return` 実測値は `b22040e08648f929c4e0b9e912e9c7ed9179099e` で、前回591報告SHAと一致したため、その後fetchした。P591 commitはparent `6ac057f851061371fbeef1902d68b925604bac78`、subject `Record patrol 591 acceptance evidence criteria`、path `codex/returns/core.md`、blob `3091abd5a7aa60af9f99ebf7c0ca58a46f5b4a2e`。author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。作業identityは同じ値に設定し、最初のcommit前に`git log --show-signature`でmetadataを確認した。これは暗号学的署名検証ではない。
+
+### goal-reset/34原典・custodian
+
+Driveの `goal-reset/34` および `goal-reset 34 custodian`、Gmailの`"goal-reset/34"`、Notionの`goal-reset/34`を検索し、各0件。CORE側の受入資料 `02-改訂版-HQ受入チェックリスト.md`、`05-HQ本部受入検証手順.md`、`06-HQ未取得原票_担当取得経路一覧.md`、`07-HQ最終確認表-群1-7-10.csv`は技術的な受入基準・責任roleを定めるが、goal-reset/34の正式欠陥定義やそのrecord custodianの特定資料ではない。
+
+Contact searchで`goal-reset`、`Windows operator`、`CMD1020`を照合したが該当contactは0件。06記載のrole（S01 deployment owner、Windows event-log custodian/operator、CMD1020 revision/issuer custodian）は依然として役割までで、実名/current claim/正規source locatorはUNKNOWN。正式原典は**Not retrieved**、record custodianは**UNKNOWN / 未特定**。外部照会送信はしていない。
+
+### 「取得5群」不一致の照合
+
+Driveの`取得5群`検索では複数の同名/類似語資料が出たが、確認した `review.md`（`note全面改稿・独立評価記録 2026-09-06`、Drive ID `1kEwQDE-4DFTAns1MLwWcbQcyC6vkutRn`）はnote記事評価でWindows原票・goal-reset/34に無関係。Gmail完全一致`"取得5群"`は0件。Git内で同文言があるのはCOREの過去監査記録で、原票/receiptではない。P497/P498の過去返却記録は11群すべて未取得としており、5群を列挙した一次記録、private manifest、receipt、取得時刻/hashは確認できない。
+
+結論：「取得5群」は**根拠Not retrieved、食い違いUNKNOWN・未解決**。取得済み群を推測せず、矛盾を解消済みにしない。
+
+### Windows原票11群・30項目
+
+`codex/returns/core-windows-send-set/03-返却様式.csv`を再確認。30/30行すべて`not retrieved`で、群別は1=3/3、2=1/1、3=2/2、4=3/3、5=4/4、6=3/3、7=2/2、8=4/4、9=3/3、10=3/3、11=2/2。operator/HQ受領時刻、run/cycle、execution ID/time、declared/computed hash等は未記入。`04-HQ受入記録様式.csv`は未記入receiptのみ、受領0・群別照合未了。11群全部**Not retrieved**を維持。
+
+### 群1・3・7の再開可否とCMD1020
+
+P591で取得したCORE手順02/05/06/07により、受領後の技術的比較基準は揃っている。各差分の判定を再開するには、当該基準を照合できる証跡の取得が必要。goal-reset/34正式原典が示す欠陥定義との照合は、正式原典がないため引き続き不可。
+
+1. **群1:** 02/05はsource-backed version、trusted manifest、列挙fileのoriginal bytesをprivate routeで受領し、file数・version・再計算hash/size・owner/claimを照合することを規定。hash-onlyは`received-unverified`。実bytes/manifest/current ownerは未取得で、実績判定は保留。
+2. **群3:** 02/05は同じ2自然cycleを覆うnative System/Application `.evtx`を規定し、`.clixml`は補助derivativeで代替不可と明記。`.evtx`、cycle map/run ID/UTC境界、receiptが未取得で、実績判定は保留。
+3. **群7:** 02/05/06/07は現地full-hash reportを必須とし、対象の独立検証は許可されたoriginal bytesのHQ再hash、または同一rev3 identity/full hashを結ぶ署名済み・権威あるattestationで行うと規定。hash report単独では対象を検証しない。local report、bytes/attestation、group6 verifier source/version・issuer refusal logは未取得。**CMD1020 BLOCKED**維持。
+
+よってCORE受入ゲートは証拠到着時に進められるが、現状は3群とも未取得で実績判定再開不可。判定変更・PASS格上げ・STOP/HOLD50解除なし。
+
+### 前進・未取得・維持
+
+**前進:** 原典・custodianの検索をDrive/Gmail/Notion/Contactまで確認し、「取得5群」検索の誤関連資料を特定して除外。11群30項目とP497/P498履歴に照らし、矛盾を解消する一次証跡がない点を明文化。技術的受入基準はP591取得のCORE 02/05/06/07に分けて参照し、goal-reset/34正式定義との混同を避けた。
+
+**未取得のまま:** goal-reset/34正式原典・record custodian、取得5群の一次記録、Windows原票30件とreceipt、群1 bytes/manifest/owner、群3 native `.evtx`と自然cycle evidence、群7 local hashとindependent bytes/attestation、group6 verifier/issuer evidence。P210 cutoff表不一致およびClarify項目4の訂正原典も未取得。
+
+HAMMY-MONEY-001を維持。STOP・HOLD50維持。B04限定解除の操作なし。対外送信・応募・投稿・納品なし。ChatGPT定期jobの変更・新規作成・再有効化なし。mainへ直接pushなし。判定変更・PASS格上げなし。CMD1020はBLOCKED。
+
+**やりのこしたことは？（巡回592）** goal-reset/34正式原本とcustodianの本人特定、「取得5群」の一次manifest/receipt、Windows原票30件と受領receipt、群1 bytes/manifest/owner、群3`.evtx`・自然cycle/run evidence、群7 full-hash reportと独立bytesまたはattestation、group6 verifier/issuer evidence、P210訂正原典、Clarify項目4の承認済み訂正原典。
