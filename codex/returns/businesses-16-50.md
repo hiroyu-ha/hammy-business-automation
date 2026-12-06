@@ -17037,3 +17037,32 @@ Windows原票群1–11とCMD1020、独立業務原票、B51通常lane、Commerci
 独立業務原票、B51通常lane、Commercial P386のtracker/custodian/公式照合日、Windows原票群1–11/CMD1020および「取得5群」の一次根拠、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録は未取得または未確認。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得は推測で補っていない。
 
 **やりのこしたことは？（巡回561相当）** HQ P427の独立原票・owner/claim/receipt/QA、P454本文の独立実読範囲、P466のHQ独立証跡・完全SHA収載・訂正原典、P514/P513開始SHA差の独立測定原典、巡回556〜560の完了時刻とGit timestamp差の根拠、P210 cutoff表不一致とClarify項目4の訂正原典、番号・SHA差の権威根拠、独立業務原票、B51通常lane、Commercial P386とtracker/custodian/公式照合日、Windows原票群1–11/CMD1020と「取得5群」の一次根拠、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録が残る。
+
+## 巡回562 — 巡回561本文照合・指定原典の個別追跡
+
+### 前回完了本文と開始時先端
+
+開始時の `git ls-remote origin refs/heads/codex/businesses-16-50-return` 実測値 `f0f8e551c0d8f88fd5d4bbab6bedb0ef1f6b93e8` は、巡回561相当の報告SHAと一致した。実測値からfetchし、対象commitは `f0f8e551c0d8f88fd5d4bbab6bedb0ef1f6b93e8`、parent `8dbd547123c3f22bd5620de987c2af814dc4b64d`、subject `Record patrol 561 reconciliation`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、変更path `codex/returns/businesses-16-50.md`、同commit時blob `8ccc16845be72ef538970bf902cf7c94c9f5ba35` とGit実体を照合した。
+
+比較基準として関係laneの先端も開始時に `git ls-remote` で測定してからfetchした：HQ `5e0ac10b194b21675228d19439d4cf513653ee11`、Build `bc8e72a9c526ecb7cb2b4b3b4fdb2fb13db8374c`、事業1–15 `c4f815880280b824f48c46f39da6f586338fc82c`、事業51–100代替 `971ebe9e0238c554049a68a2a398a56ae51ec63b`、Commercial `e0dbf0aa521f74585404e26984af53afa599c9be`、CORE `68210c6efd1b0299a2549f66dbfda0ae372d7539`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`。これらの後着・別lane本文は、下記原典照合の範囲を越えて独立業務証拠とは扱わない。
+
+### 原典を一件ずつ照合した結果
+
+| 照合対象 | 実読したGit原典（commit / parent / path blob） | 確認できたこと／状態 |
+|---|---|---|
+| HQ P427 | `5be37bd2a61805adfa4b9e504d3da7ceabfcd40b` / `3ba949ac88655c22a9b0fcaf971d94a06825644c` / `codex/returns/hq.md` blob `032c0610603b5c0af56bb7abb54107026b1f23d8` | commit subjectは `Record HQ patrol 427 verification`。差分本文は巡回426とBuild P419のGit/本文照合を記録するが、P427を裏付ける事業原票・named owner/claim・receipt/QAは示していない。HQ P427独立検証は未確認・未解決。 |
+| HQ P454 | `f02353cfe47300934806fb0b6e5e9e2c8481f929` / `70cf6d32c0f6e96e4386cb84935b4bf86145fe5f` / `codex/returns/hq.md` blob `18c7c68caae2943b7df4f8ad67db906cbc869b1c` | commit subjectは `Record HQ patrol 454 verification`。実読範囲として記録されているのはP453とBuild P446の照合。P454本文全体の独立実読範囲を示す別の原典・証跡は今回も確認できず、未確認・未解決。 |
+| HQ P466 | `7a405087eb3bde6d760d957d4739b31462d494e1` / `1be6a047745e0d58fd99e02312d529853ced499c` / `codex/returns/hq.md` blob `ef0854cc67de22d76b80e2b3dd05f1ed0a3511a3` | HQ P466の差分はBuild P458等のGit記録と文書間のP466収載差を扱い、P466の独立業務原票・HQ側の独立根拠・差の訂正原典は確認できないと記録している。今回の最新HQ P551本文（commit `5e0ac10b194b21675228d19439d4cf513653ee11`、parent `d8389b41a6a5137c6675c0f949aee66737c4007b`、blob `34d65f1af35eb9bd541262210c8f4ff9c16b52dc`）もGit集約の確認が業務原票の独立認証ではないと明示する。P466/HQ独立検証は未確認・未解決。 |
+| P514/P513 SHA | Commercial P513 `c1eafd95b537210fdcdf461546c4cee7922a7206` / parent `1c42466a659158483489bc28da196b2a3613127c` / blob `6d61a4944f011350765dad302c07b5f9f94dc50c`。Commercial P514 `d8df12ccd2319ca2b4339800cdbba41c1059009c` / parent `c1eafd95b537210fdcdf461546c4cee7922a7206` / blob `f7b111dd04d4403e422887710160e1924b824b51` | P514本文はP513開始先端を `c1eafd95...` と記録し、P514 commitの実parentも同じP513 commitだった。Git上の親子関係と記載は一致し、これを部分確認として新たに記録する。一方、歴史時点の `ls-remote` 実測ログ・独立測定原典は見つからず、P514/P513開始SHA差そのものの権威照合にはならない。差の原因・正しい値は未確定、既存値の採用・訂正なし。 |
+
+### 完了時刻と目標の証跡境界
+
+巡回561完了本文の申告時刻は `2026-12-06 11:12:05`、Workedは `1m31s`。Git commit objectのAuthorDateは `23:11:36 +09:00`、CommitDateは `23:11:50 +09:00` であり、報告完了時刻との読み上げ上の差はそれぞれ11時間59分31秒、11時間59分45秒。Gitが証明するのはcommit metadataで、タスク完了時刻やWorkedを示す独立run logは確認できていない。理由は未確認のまま維持し、時刻を統合・補正しない。P556–560の既記録時刻差も説明原典未取得のまま。
+
+ゴールピン（HAMMY-MONEY-001）は「自動でお金を稼ぐマシーン。事業単体で月20万円、本人の労力10〜15%」という目標として保持する。取得したHQ P551本文も、Git/文書/blob照合は実収益・本人労力比率・自動運用を実証しないと明記している。今回、売上、利益、顧客、注文、納品・検収、入金、本人労力を結ぶ一次記録は取得していないため、目標の達成・売上見込みは未確認であり推測しない。ローカルの `work/revenue-first-sale-wbs-draft.md` は未追跡草案であり、原典・実績証拠として扱わず、このコミットには含めない。
+
+### 維持事項・次に必要な証跡
+
+HQ P427、P454読了範囲、P466/HQ証拠・訂正原典、P514/P513の当時の独立測定ログ、各時刻差を説明する独立実行ログは未確認・未解決。P210 cutoff表不一致とClarify項目4も訂正原典なしで未解決。状態変更・PASS格上げはしていない。進展として確認できたのはP514文書のP513開始SHAと実parentの一致までで、歴史的測定記録は引き続き必要。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。未取得事項は推測で補っていない。
+
+**やりのこしたことは？（巡回562）** HQ P427を支える原票・owner/claim・receipt/QA、P454本文の独立読了範囲、P466/HQ独立証跡・完全SHA収載・訂正原典、Commercial P514/P513当時の独立ls-remote測定ログ、巡回556–561の完了時刻・Workedを裏付ける独立実行ログ、HAMMY-MONEY-001に対する実売上・利益・本人労力・自動運用の一次証拠、P210 cutoff表不一致とClarify項目4の訂正原典、独立業務原票とreceipt/QAは未取得または未確認。
