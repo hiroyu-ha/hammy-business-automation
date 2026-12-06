@@ -14835,3 +14835,27 @@ codex/returns/core-windows-send-set/03-返却様式.csvの30行はすべて not 
 HAMMY-MONEY-001のゴールを維持。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。CMD1020は**BLOCKED維持**。
 
 **やりのこしたことは？（巡回602）** goal-reset/34正式原典、custodianの本人/current claim/正規locator、「取得5群」の一次manifest・receipt・取得日時/hash、Windows原票30項目と記入済receipt、P210 cutoff訂正原典、Clarify項目4の訂正原典、CMD1020再開に必要な原本・独立検証証跡の取得。
+
+## 巡回603 — P602照合、原票取得・一次根拠の再確認
+
+### 開始先端と前回602本文の照合
+
+開始時 git ls-remote origin refs/heads/codex/core-return は bb8f81468a33517bc70f2007866cc02ede4419ba。巡回602報告SHAと一致したためfetchした。P602 commitは bb8f81468a33517bc70f2007866cc02ede4419ba、parent f9af0b86cdebef73ec793bf684fcd372acee1a7c、subject Record patrol 602 intake status。作業identityは LPアトリエハマ <lpatorieham@gmail.com>。
+
+### goal-reset/34・custodian・「取得5群」
+
+接続済みDriveの goal-reset/34 と goal-reset 34 custodian は各0件。Gmail完全一致 "goal-reset/34"、"取得5群"、"Windows原票" は各0件。Contactsの goal-reset/34、Windows operator、CMD1020 は該当なし。Drive Windows原票11群検索は10件・次ページなしで、CORE/HQ運用資料・checkpointが返った。最新の一致資料 20261128_1645_HQ_MASTER_DELTA_v42_E承認入力結合と取引受入（ID 1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc、更新表示2026-12-06T23:03:01.866Z）は、Windows/ブラウザ/現取引/独立担当QAの新原票なしと記すが、運用記録であって受領原票またはgoal-reset/34正式定義ではない。
+
+Drive 取得5群検索は10件・次ページなし。PXT案、セレブリックス候補5社資料、note評価記録等が返り、Windows原票を識別する一次manifest/receiptは見つからなかった。goal-reset/34正式原典は**未取得**、custodianの本人/current claim/正規locatorは**UNKNOWN・未特定**。「取得5群」の一次根拠も未取得で、全群Not retrievedとの食い違いは**未解決**。不存在とは断定せず、取得済み群を推定しない。
+
+### Windows原票11群・30項目
+
+codex/returns/core-windows-send-set/03-返却様式.csvを再集計し、30/30行が not retrieved。群別は1=3、2=1、3=2、4=3、5=4、6=3、7=2、8=4、9=3、10=3、11=2で全群未取得。operator取得日時、HQ受領時刻、run/cycle、execution ID/time、declared/computed SHA/bytes、manifest trust referenceは全行空欄。04-HQ受入記録様式.csvは未記入様式1行のみで、記入済みreceiptは0件。群別取得・照合も未了。
+
+### 前進・維持・残件
+
+**前進:** P602報告と開始時先端の一致、前回commit parent/subject、Drive/Gmail/Contacts検索、最新HQ運用記録、受入CSV30行とreceipt様式を再照合して記録した。**未前進:** goal-reset/34正式原典・custodian、「取得5群」の一次根拠、Windows原票30項目と受領receiptの取得。未取得を推測で補わず状態を維持する。
+
+HAMMY-MONEY-001のゴールを維持。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。CMD1020は**BLOCKED維持**。
+
+**やりのこしたことは？（巡回603）** goal-reset/34正式原典、custodianの本人/current claim/正規locator、「取得5群」の一次manifest・receipt・取得日時/hash、Windows原票30項目と記入済receipt、P210 cutoff訂正原典、Clarify項目4訂正原典、CMD1020再開に必要な原本・独立検証証跡の取得。
