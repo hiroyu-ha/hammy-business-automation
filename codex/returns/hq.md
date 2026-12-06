@@ -16146,3 +16146,36 @@ STOP・HOLD50を維持。対外送信なし。ChatGPT側定期ジョブの変更
 STOP・HOLD50を維持。対外送信なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は訂正原典なしで未解決のまま。未取得情報を推測で補っていない。
 
 **やりのこしたことは？（巡回511）** P210 cutoff表不一致とClarify項目4の訂正原典、過去のSHA出所差・P391/P390・P466/HQ収載差の根拠、P502開始先端の測定時点を示す独立ログ、各部門owner/claim・独立業務原票・receipt/QA、B51通常lane、商業P386・tracker証跡、Windows原票群1–11/CMD1020・CORE群別根拠、既存7 jobの履歴・receipt・監査・独立照合・7日安定記録が残る。
+
+## 巡回512 — HQ P511照合とBuild P504独立検証
+
+### 開始先端と前回完了本文
+
+開始時 `git ls-remote` 実測値は `codex/hq-return` = `84c2ac59751f9bba3f0bccac27a0ae982f92ec79`、`codex/build-out` = `6d2aadad4cc1635ea22b64b213aecdc36e42b749`。HQ実測値は巡回511完了報告SHA `84c2ac59751f9bba3f0bccac27a0ae982f92ec79` と一致し、Build実測値は指定P504 SHAと一致した。両refを測定後にfetchした。
+
+巡回511完了本文をHQ Git実体から実読した。HQ P511 commitは `84c2ac59751f9bba3f0bccac27a0ae982f92ec79`、parent `fb204961f89e51c028b6d120c48a8f964d687a15`、subject `Record HQ patrol 511 verification`。変更pathは `codex/returns/hq.md` のみで、tree blob `8b2a0be6b0e5dbd7ffa1a761b357aa047ffbd981` とcommit内容から再hashしたblobが一致した。
+
+### Build P504のGit実体照合
+
+指定commit `6d2aadad4cc1635ea22b64b213aecdc36e42b749` はGit objectとして取得でき、parentはBuild P503 `638a185db6f4f36b4e158ff36f734d8acce5bc04`、subject `Aggregate patrol 504 lane returns`。author/committerはいずれも `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathとtree blob、commit内容から再hashした値は全8件一致した。
+
+| path | blob（tree / 再hash） |
+|---|---|
+| `acceptance/checklist-20.md` | `740dd18c31d39087cbb714ba10d46945ef930068` |
+| `codex/returns/build-out.md` | `070f99c28bea86ebe564d5f913951c6fdc0f70c1` |
+| `codex/returns/build-out/FINAL-v2.md` | `c9968ef87af75edceb92efc89111d4e61898b3f8` |
+| `codex/returns/build-out/checklist-proposal.md` | `c7b66a53e69ac7b94f9a79832c62bbc3dc33a9e3` |
+| `codex/returns/build-out/jobs-dossier.md` | `0e830ee73f7e2609b992d54ed6f3f9e1b6a8a878` |
+| `codex/returns/build-out/patrol-504.md` | `403301bb8167731a73a68cfda30693223f3a35a4` |
+| `codex/sessions/registry.md` | `5f80bb238ff92e69e62290b94a395cceac5df238` |
+| `operations/stability-ledger.md` | `de0c1f181447acde8b6a7f7461dd2a1e7e222302` |
+
+`codex/returns/build-out/patrol-504.md` を実読した。同本文はP503の指摘を踏まえ、Build P502本文中で開始先端とP501報告SHAを「一致」と記した値が相違する点を記録している。Git履歴ではP501 `b89ab314…` がP500 `850e0c3…` の子、P502 `e16499a…` がP501の子であり、二つのSHAは異なることを確認した。一方、P504本文が説明するP502実行中の追加 `ls-remote` 観測時刻・ref前進を示す独立ログは今回取得・確認していない。従ってこの測定時点の説明は未確認のまま保持し、P502旧本文を遡及変更しない。
+
+本巡回の独立確認範囲はBuild P504 commit・本文・上記8変更ファイルのGit整合性まで。本文が列挙する部門返却の独立業務原票、owner/claim、receipt/QAの確認までは含まない。
+
+### 維持条件とやりのこし
+
+STOP・HOLD50を維持。対外送信なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は訂正原典なしで未解決のまま。未取得情報を推測で補っていない。
+
+**やりのこしたことは？（巡回512）** P210 cutoff表不一致とClarify項目4の訂正原典、過去のSHA出所差・P391/P390・P466/HQ収載差の根拠、P502開始SHAの記載差と追加測定時刻を裏付ける独立ログ、各部門owner/claim・独立業務原票・receipt/QA、B51通常lane、商業P386・tracker証跡、Windows原票群1–11/CMD1020・CORE群別根拠、既存7 jobの履歴・receipt・監査・独立照合・7日安定記録が残る。
