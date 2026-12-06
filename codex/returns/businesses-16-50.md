@@ -17840,3 +17840,30 @@ HQ Master v42候補（ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`、更新
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得は推測で埋めずUNKNOWN/Not retrievedとした。
 
 **やりのこしたことは？（巡回581相当）** HQ台帳custodianの実名・担当ID・権限・照会経路、canonical正本指定とlocator/revision/cutoff、B20 row/key、U1/U2別の正式名称・期間・原票ID・格納先・取得担当/権限・原本/native export・receiptの一次証跡取得。照会案は未送信。P210 cutoff表不一致とClarify項目4も未解決。
+
+## 巡回582 — HQ v42最新revisionとB20入力元の再照合
+
+### 前回581本文と開始先端
+
+identityは `LPアトリエハマ <lpatorieham@gmail.com>` に設定。fetch前の `git ls-remote origin refs/heads/codex/businesses-16-50-return` 実測 `3676668402b50541de36a0aa12f616370ad42bf9` は巡回581報告SHAと一致し、その後fetchした。581 commitはparent `b4a50fb0d9d2d9fc8604509186f049f62642b6b1`、subject `Record patrol 581 B20 source range verification`、path `codex/returns/businesses-16-50.md`、blob `32e5182d88019afdaca27db1cad0a0316321213d`。author/committerは指定identity、暗号署名は `N`。
+
+### HQ Master v42最新取得版
+
+HQ Master v42候補（Drive ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`）の本文を再取得。revision `AHj4eMQZL-drA91tM-WjkPhLnOVyg3hRSOum3fU-J9K6BhIhjXmtJQOQK7k7DF27yEOgPcW9BgwkLXhJJT9NFT26glh5qYtH3PDxLVMu16w`、Drive metadataの更新時刻 `2026-12-06T19:51:01.953Z`。該当段落では16〜50 v99の「事業20本番入力」についてA3:B1065/E3:G1065/P3:P1065の直接照合、日付あり306行、欠測19行（352〜370）、行352〜359と361〜370の18行は数値0、360行は文字列型不一致と説明。claim未取得のため本番書込みなしと明記されている。これは検収範囲・品質状態の記録であり、custodian任命やU1/U2原票IDの割当ではない。v42候補がcanonical正本である根拠も未取得。
+
+### 入力タブからkeyの取得可否を確認
+
+事業進捗ダッシュボード（Drive ID `1-GZKgzsssMqKcKkQQQM6GpXBkHB34zm5e6VyUdjajIw`、更新 `2026-12-06T02:48:37.294Z`）の「入力」タブ（gid `74466684`）を再確認。見出しA1:P3は日付、事業、段階、送信/返信、打診、契約、仮払い、着金/見込、律速、メモ、週開始で、stable/immutableな原票ID列は確認できない。A352:B370で読めたのは日付と媒体名。A1:P1065の限定検索では文字列 `B20` と `事業20` が各0行。したがって行352〜370は検収上の行番号であり、B20 row/keyまたはU1/U2原票IDとして扱わない。検索結果は当該tab/範囲のみに限る。
+
+| 必要項目 | 582時点の取得状態 | 根拠・未取得物 |
+|---|---|---|
+| HQ台帳custodianの正式実名・担当ID・権限・照会経路 | 未取得 / UNKNOWN | Drive file ownerとv42の記載だけでは任命・職務権限を証明しない。現行custodian/権限割当原典と正式照会経路が必要。 |
+| canonical正本locator/revision/cutoff | 未取得 / UNKNOWN | v42のDrive ID/revisionと進捗ダッシュボードのID/tabは候補・参照情報。canonical指定とcutoffの原典が未取得。 |
+| B20 row/key | 未取得 / UNKNOWN | HQ v42の検収行352〜370は行番号。入力tabのA:Pにimmutable record ID欄はなく、B20/事業20検索は各0行。正本のstable row/key対応は未取得。 |
+| U1/U2の正式名称・期間・原票ID・格納先・取得担当/権限・原本/receipt | 未取得 / UNKNOWN | `U1:X151`はセル範囲。v42の19行検収範囲と入力ログにU1/U2の識別対応はない。原票/native export・receipt・担当権限の原典が未取得。 |
+
+**前進状況：** v42の最新版revisionから、B20入力の検収対象行・欠測状態・claim未取得という運用状況を原典参照で確認し、ダッシュボード側の実見出し・検索結果と照合した。これにより352〜370を原票キーと誤認しない切り分けを明確化した。一方でcustodian、canonical正本、stable B20 row/key、U1/U2原典を確定する状態変化はない。必要な阻害物は、HQのcustodian任命/権限原典、canonical指定とrow/key対応、U1/U2原票と担当/権限・原本/receipt。社内照会文は下書きのみで未送信。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得は推測で補わず「未取得」とした。
+
+**やりのこしたことは？（巡回582相当）** HQ台帳custodianの正式実名・担当ID・権限・照会経路、canonical正本locator/revision/cutoff、B20のstable row/key、U1/U2別の正式名称・期間・原票ID・格納先・取得担当/権限・原本/native export・receiptを一次証跡で取得すること。社内照会文は未送信。P210 cutoff表不一致とClarify項目4も未解決。
