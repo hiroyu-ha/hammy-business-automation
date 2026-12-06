@@ -13778,3 +13778,13 @@ Windows原票11群を追跡した。返却様式 `codex/returns/core-windows-sen
 CMD1020は `BLOCKED` 維持。P433/P432不整合、P210 cutoff表不一致、Clarify項目4は未解決のまま。STOP・HOLD50維持。対外送信なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回568）** Windows原票群1〜11の受領・群別照合および「取得5群」記載の一次根拠、CMD1020原本・attestation・issuer ACK・拒否execution原票・receiver側確認、P433/P432の権威根拠、P210 cutoff訂正原典、Clarify項目4の訂正原典・commit/private refs、P466/HQ独立証跡と記載差の説明原典、owner/claim・業務原票・receipt/QA、B51通常lane、商業P386・tracker正本/custodian/照合日、既存7 jobの履歴・監査・独立照合・7日安定記録。
+
+## 巡回569 — P568完了本文の照合とWindows原票追跡
+
+開始時の `git ls-remote origin refs/heads/codex/core-return` 実測先端 `dd0b86e4b19aef612018640dd0f4687421b7c5c6` は巡回568の報告SHAと一致した。P568完了本文（報告SHA `dd0b86e4b19aef612018640dd0f4687421b7c5c6`）をGit実体と照合し、commit `dd0b86e4b19aef612018640dd0f4687421b7c5c6`、親 `83e9b934fe251e59d022249cd325cc581a672d75`、変更path `codex/returns/core.md`、同commit時点のpath blob `d7c6910220f9281bdb45f8da9d9931785349675c`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>` を確認した。完了本文に記された完了時刻・所要時間はその報告内容として記録し、Git commit metadataとは区別した。
+
+Windows原票11群を追跡した。返却様式 `codex/returns/core-windows-send-set/03-返却様式.csv` で確認できる状態は群1〜11すべて `not retrieved`。群1 S01 deployment manifest/実bytes — `Not retrieved`; 群2 `stage0_runs` 2周期 — `Not retrieved`; 群3 System/Application events — `Not retrieved`; 群4 verify issues/collection JSON/event・Action — `Not retrieved`; 群5 queue data/traceback/source/schema — `Not retrieved`; 群6 receiver verifier/source/version/issuer execution log — `Not retrieved`; 群7 CMD1020 rev3 local original — `Not retrieved`; 群8 CMD2342 original/issuer hash/body bytes — `Not retrieved`; 群9 claim・owner records — `Not retrieved`; 群10 FLEET-to-job/process mapping — `Not retrieved`; 群11 per-file retrieval metadata/private manifest・receipt/trust anchor — `Not retrieved`。受領数・群別照合は未確認・未了。「取得5群」記載を裏付ける一次原票・記入済みreceiptは確認できず、食い違いは未解決のまま。未取得は推測で埋めない。
+
+CMD1020は `BLOCKED` 維持。P433/P432不整合、P210 cutoff表不一致、Clarify項目4は未解決のまま。STOP・HOLD50維持。対外送信なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回569）** Windows原票群1〜11の受領・群別照合と「取得5群」記載の一次根拠、CMD1020原本・attestation・issuer ACK・拒否execution原票・receiver側確認、P433/P432の権威根拠、P210 cutoff訂正原典、Clarify項目4の訂正原典・commit/private refs、P466/HQ独立証跡と記載差の説明原典、owner/claim・業務原票・receipt/QA、B51通常lane、商業P386・tracker正本/custodian/照合日、既存7 jobの履歴・監査・独立照合・7日安定記録。
