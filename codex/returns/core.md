@@ -14637,3 +14637,31 @@ HAMMY-MONEY-001を維持。STOP・HOLD50維持。B04限定解除の操作なし�
 **前進:** 11群それぞれで不足原票と取得責任の役割を対応づけ、goal-reset/34・custodianの検索結果と「取得5群」の一次証跡が未取得であることを記録した。**未前進:** 正式原典/custodian本人の特定、30項目の原票・receipt受領、「取得5群」不一致の解消、CMD1020の再開判定。根拠物が届いていないため未取得のまま。
 
 **やりのこしたことは？（巡回593）** goal-reset/34正式原典とrecord custodianの本人/current claim/正規locator、11群30項目の日時/run-cycle/hash付き原票と記入済receipt、「取得5群」の一次記録、群1〜11の上表記載物、群7/6のCMD1020独立検証資料、P210 cutoff表不一致の訂正原典、Clarify項目4の訂正原典。CMD1020は必要証跡が揃うまでBLOCKED。
+
+## 巡回595 — P594照合、goal-reset/34と11群受領状態の再確認
+
+### 開始時先端と前回本文
+
+開始時の `git ls-remote origin refs/heads/codex/core-return` 実測値は `6c722e33e8983ee07cc379dd7e8ad2aedecf4618` で、P594報告SHAと一致したため、その後fetchした。P594 commitはparent `2d4fcb508b1872f5ae4df2f89ee109a3c554de36`、subject `Record patrol 594 evidence availability`、対象path `codex/returns/core.md`、blob `d6da5d979b32a9f74f0b735b1c06e08bdf32ebe8`。author/committerはともに `LPアトリエハマ <lpatorieham@gmail.com>`。作業identityも同じ値に設定した。
+
+### goal-reset/34・custodianの取得可否
+
+接続済みDriveで `goal-reset/34` と `goal-reset 34 custodian`、Gmailで `"goal-reset/34"`、Notionで `goal-reset/34` を再検索したが該当なし。Driveの `R34` 検索で得た `CORE_MASTER_INDEX_v34_20261128_現地ACK版特定`、`HQ_HANDOFF_CORE_v34_20261128_現地ACK版特定`等はCOREの運用記録で、goal-reset/34の正式欠陥定義ではない。Driveの `Windows原票11群` 検索で取得した `20261128_1645_HQ_MASTER_DELTA_v42_E承認入力結合と取引受入`（Drive ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`、更新表示2026-12-06 20:44 UTC）は「Windows/ブラウザ/現取引/独立担当QAは新原票なし」と記すが、goal-reset/34を示す資料ではない。同検索で読んだCORE checkpoint/QA記録もWindows新原票なし、S01配備hash/claim・自然2周期OS原票・`stage0_runs.jsonl`未取得を記す。Drive/Gmail/Notion/連絡先の接続済み検索から、正式原典またはその記録custodianを直接示す新資料は得られなかった。
+
+結論：goal-reset/34正式原典は**未取得**、記録custodianの氏名/current claim/正規locatorは**UNKNOWN・未特定**。資料がないことを不存在とは断定しない。COREの受入資料や広域HQ記録を正式欠陥定義の代替にはしない。
+
+### Windows原票11群（30項目）・「取得5群」
+
+`codex/returns/core-windows-send-set/03-返却様式.csv`を機械集計して確認した結果は30項目中30項目が `not retrieved`。群別内訳は1=3/3、2=1/1、3=2/2、4=3/3、5=4/4、6=3/3、7=2/2、8=4/4、9=3/3、10=3/3、11=2/2で全群Not retrieved。取得日時、run/cycle、execution ID/time、declared/computed hash・bytes、manifest trust referenceの証跡値は全30項目で空欄。`04-HQ受入記録様式.csv`も未記入の受領行のみで、receipt実績は0。Driveの `Windows原票11群` 検索で新しい一次原票・manifest・receiptは見つからず、上記HQ記録も新原票なしとする。
+
+Driveの `取得5群` 検索で返った `p5_4案.pptx`、セレブリックス候補5社の資料、note評価資料はWindows原票とは別件。Gmailの `"取得5群"` と `Windows原票` は該当なし。過去CORE記録には11群Not retrievedと取得5群という記載が併存するが、5群を識別する一次manifest、receipt、取得日時/hashは今回も確認できなかった。よって「取得5群」との食い違いは**未解決**。どの群が取得済みかは推測しない。
+
+取得に必要な群別原票と取得責任roleは巡回593の表に記録したとおり。Windows実機からの原票はWindows運用者/operator、各領域のdeployment/log/diagnostic/queue/issuer ownerがそれぞれの正規記録を返す必要がある。役割の記録は得られているが、実名/current claim/正規source pathは未取得である。新資料による受領・照合の進展はない。
+
+### 前進・維持・残件
+
+**前進:** P594先端と本文を照合し、今回の接続済み検索結果、Windows原票CSVの30行集計、receiptの不在を記録に固定した。**未前進:** goal-reset/34原典・custodian、原票30項目の受領、受領証明、「取得5群」不一致の解消。証拠が未取得のため、状態を変えない。
+
+HAMMY-MONEY-001のゴールを維持。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。mainへの直接pushなし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。CMD1020は必要な原本・独立検証証跡が揃うまでBLOCKED。
+
+**やりのこしたことは？（巡回595）** goal-reset/34正式原典とcustodianの本人/current claim/正規locator、Windows原票30項目と記入済receipt、「取得5群」の一次根拠、P210訂正原典、Clarify項目4の訂正原典。CMD1020は原典・独立検証証跡が揃うまでBLOCKED。
