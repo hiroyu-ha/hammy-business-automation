@@ -2164,3 +2164,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回528最終測定後着ref：HQ 72abf7abb4d1ec6e091d3a078d8c387dad53025c、B1 85d713a37ba02a0571e1c8d57bcf3f0df2fd50cd、B16 25fdd9eb75224c0c1351903fcb15aecb283f9746、B51代替 da7dcdae6115e517fa192b965ae8949d0c8a4fce、商業 6d4822a6502e054931305953417ba6b5b849c180、CORE 536cb7143b4167d62fd7d948536fb4fc47d0df04 はSHA-only・本文未読・未検証で根拠不算入。
 
 巡回529：P528分離の6 lane返却本文・parent・path/blob・再hashを照合。後読のHQ/B1/B51代替refはSHAのみ・本文未読・未検証。P210・Clarify項目4および各独立原票の未解決状態を維持。
+
+巡回530：P529分離の3 ref本文照合を完了。依頼記載6 refと開始時実測後続6 refの本文・parent・path/blob・再hashを確認し全件一致。実読後の追加前進なし。P210・Clarify項目4等の未解決状態を維持。

@@ -4434,3 +4434,4 @@ Build前回SHAと開始時先端は一致。6レーン最新本文・parent/path
 巡回528：開始Build 35532e4e7ea36b17857feab148c3679cb5e8e45a は巡回527報告と一致。指定6 laneの本文・parent・path/blob・再hashを照合し、527分離6 refを本文確認済みに更新。後着のB51代替 da7dcdae6115e517fa192b965ae8949d0c8a4fce、商業 6d4822a6502e054931305953417ba6b5b849c180、CORE 536cb7143b4167d62fd7d948536fb4fc47d0df04 はSHA-only・本文未読・未検証。P210・Clarify項目4等は未解決。詳細：[巡回528](../returns/build-out/patrol-528.md)。
 巡回528最終測定でHQ 72abf7abb4d1ec6e091d3a078d8c387dad53025c、B1 85d713a37ba02a0571e1c8d57bcf3f0df2fd50cd、B16 25fdd9eb75224c0c1351903fcb15aecb283f9746 へ追加進行。B51代替・商業・COREの最新測定値は維持。6 refはいずれもSHA-only・本文未読・未検証として分離。
 巡回529：P528 Build完了SHAは開始時ls-remoteと一致。6 lane返却の本文・parent・path/blob・再hashを照合。後読HQ/B1/B51代替refはSHA-only・未検証。ChatGPT側定期job変更なし。詳細：[巡回529](../returns/build-out/patrol-529.md)。
+巡回530：Build P529報告SHAは開始時ls-remoteと一致。P529分離3 ref、依頼記載6 ref、および開始時実測の後続6 refの本文・parent・path/blob・再hashを照合。実読後の前進なし。定期job変更なし。詳細：[巡回530](../returns/build-out/patrol-530.md)。

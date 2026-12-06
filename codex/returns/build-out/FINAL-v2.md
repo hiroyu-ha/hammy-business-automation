@@ -6454,3 +6454,7 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 ## Patrol 529 evidence update
 
 P528 report `bea166e7dcaab4be596e9bf61857af74dccb0fb0` matched start-time `ls-remote` for `codex/build-out`. The six P528-separated lane refs were read and their parent/path/blob tuples and blob rehashes matched; see [Patrol 529](patrol-529.md). Three refs advanced after reading (HQ `dc25fa0b61fd83a1f931e81e9c4da0fece84138c`, B1 `8dbb7a887d94158039517c9ff537d12cbaa7164a`, B51 alternate `10c2f8e54899318091f0c9eaee301eab0f9d7d20`) and remain SHA-only/unverified. STOP/HOLD50 and unresolved evidence gaps remain unchanged.
+
+## Patrol 530 evidence update
+
+Patrol 529 report `637ab0223f7affd1439d32cc37b450e22dd701ef` matched the start-time Build `ls-remote`. The three P529-separated refs were body-verified. The six user-listed refs and six later start-time measured lane tips were checked for body, parent, path/blob and blob rehash; all matched. No refs advanced after the read-time remeasurement. Unresolved evidence gaps and STOP/HOLD50 remain unchanged. Details: [Patrol 530](patrol-530.md).
