@@ -1,0 +1,42 @@
+# P386 原票・証跡レジスター（内部追跡用・未送信）
+
+## 判定
+
+P386原票リストは、**公開Gitで追跡できる参照・記録と、足りない証跡の種類および担当役割を切り分けるところまで完成**した。原票そのもの・正規locator・実名custodianはリポジトリ内にないため、業務証拠としてのリスト完成と商業P386の独立検証は未完了である。実担当者名や送信先は不明のままにし、役割から推測して個人を割り当てない。
+
+## リポジトリだけで確認できる証跡
+
+| 確認済みGit証跡 | 確認内容 | 限界 |
+|---|---|---|
+| B51代替P386 commit `e00bb655fa1d4e8f8931918160c44c7b6e302a37`、parent `74732020925e11c70c1d2a3c2ca0e69f9834ea37`、subject `Record businesses 51–100 alternate patrol 386` | `codex/returns/businesses-51-100-alt.md` のblobは `fe1cdadb1cb26cf3682fed12206f03a3697fed9f`。同文書は通常レーン未確認、5事業とitem08全50件の原票・custodian、7 jobs、Windows原票11群/CMD1020、商業tracker等の未取得を記録する。 | 他部門の代替返却にある自己申告・参照記録。商業原票、売上、契約、納品、入金、P386の独立検証の証明ではない。 |
+| P386時点のB51通常パス | `codex/returns/businesses-51-100.md` のblob `88e54edfef2845a68937cdfed037e07e70a2d5c9`。 | 通常laneの独立ref・完了本文・受領証拠を確定しない。 |
+| 後続取得B51通常返却 `971ebe9e0238c554049a68a2a398a56ae51ec63b`、parent `7ff6f5edf9899c4cf44c902d3ca96851ddf50a63` | `codex/returns/businesses-51-100.md` のblob `53f25fa44bf1d683dbef67af6d6c222ac145b528` は商業P386の独立検証未確認と記す。 | B51文書の記述を照合したもの。業務原票の独立確認ではない。 |
+| 現在取得B51通常返却の代替文書 | `codex/returns/businesses-51-100-alt.md` のblob `1ca47d53fefc5d54b9ead490371cf4d63c5df084`。 | 履歴上の公開Git文書。非公開原票・業務システムを含まない。 |
+
+## 未取得原票と必要な持ち主（役割）
+
+氏名・実際の割当先はいずれも未取得。以下は必要な責任役割であり、実在人物や宛先を確定した記載ではない。
+
+| 未取得物・完了条件 | 必要な持ち主（役割） | 現状・区別 |
+|---|---|---|
+| P386の対象5事業の正規対象一覧、各原票ID・版/hash・非公開locator、item08全50件の行ごとの一次記録とcustodian | 各事業の原記録custodian／source-system管理者。対象一覧・採否はB51代替lane記録責任者 | 公開Gitには原票locator・行別custodianがない。5事業とitem08の対象ID・正規所在・版を原本で結ぶ必要がある。 |
+| B51通常laneの独立ref・P300本文、通常返却とP386対象間の対応、receipt/QA/受入 | B51通常lane owner、原記録custodian、QA/受入責任者 | 通常laneのGit本文があっても、各対象の業務原票・受領・QAは別証跡として確認が必要。 |
+| 商業P386の現owner/assignment/claim台帳と対象状態・基準時点 | 商業実行owner/claim責任者、assignment台帳custodian | 実担当・台帳・案件の有無・件数は未取得。進行中件数を推定しない。 |
+| 正規tracker/system-of-record、登録根拠、custodian/ACL、scope/state定義・重複除外ルール | 正規tracker owner、登録管理者、custodian/ACL管理者 | goal-reset/38の請求票は作成済み・未送信。候補表を正本と認定しない。 |
+| 公式照合日fieldの定義/timezoneと同一scopeの最新完了audit event（event ID・時刻・記録時刻・actor role・outcome） | 照合プロセスowner、field/schema管理者、audit-log管理者 | 公式最新照合日は未取得。更新時刻や本文の日付で代用しない。 |
+| 対象事業の受注/契約、納品、受領/検収、請求、決済/実入金を結ぶ独立記録、receiptおよびQA | 各取引の原記録custodian、受注/契約管理者、納品/受領QA、請求・決済のfinance/payment custodian | 取引ごとの原票・金額・受領/決済証拠は未取得。案件件数や売上見込みを入金証拠と扱わない。 |
+| Windows原票11群のmanifest/receiptとCMD1020の正式発行・実行・受領証跡 | 各Windows原票群custodian、CMD1020 issuer・executor・receiver/QA、該当システム管理者 | 群別原票・受領証跡と正式CMD1020記録は未取得。BLOCKED状態を維持。 |
+| 既存7 jobそれぞれのowner、実行履歴・監査ログ、receipt/宛先照合、独立確認、7日安定記録 | 各job owner、実行基盤/監査ログcustodian、receipt/QA責任者 | 設定の存在だけでは実行・配達・安定稼働の証明にならない。履歴・監査・7日分は未取得。ChatGPT側定期ジョブには変更を加えない。 |
+| P210 cutoff表不一致、Clarify項目4の原典・訂正記録、P391/P390・P466/HQ記載差の権威根拠 | 当該原典の作成責任者、正式記録custodian、訂正commit/refの管理者 | 権威原典・訂正commit/refは未取得。訂正原典なしに内容・判定を直さない。 |
+
+## 進捗を閉じるための照合順
+
+1. 持ち主の役割と実担当・権限を原典で特定する。個人名が得られない場合は未取得とする。
+2. 承認されたread-only経路で対象一覧、原票locator、版/hash、日付field/auditを取得し、対象scope・基準時点・重複/除外を記録する。
+3. 5事業とitem08全50件を対象IDごとに原票・現owner/claim・receipt/QAへ結ぶ。受注、納品/受領、請求、決済は別々に照合する。
+4. 集計は母数と進行中/終了/保留/未分類の合計を突合する。差分・アクセス不能・未着は解消扱いにしない。
+5. 商業側と本部側の独立照合が完了するまでP386未検証、公式最新照合日未取得を維持する。
+
+## ゴール・制約
+
+HAMMY-MONEY-001：自動でお金を稼ぐマシーン。対象事業1件でまず月5万円、最終的に事業単体で月20万円、本人の労力10〜15%。このレジスターは証跡不足を分類するもので、進行中案件数・売上・実入金・目標達成を証明しない。請求票はリポジトリ内ドラフトで、未送信。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。

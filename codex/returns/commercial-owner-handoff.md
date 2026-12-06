@@ -5129,3 +5129,11 @@ B51代替P429 (`39f0df66a61d681a8ccece6cd8017dc038f3d591`、parent `c5fe56b555d3
 両票ともドラフト完成・未送信。実名・連絡先・正規tracker・owner/claim・公式最新照合日・進行中件数は未取得であり、推測で補っていない。案件行・顧客名・取引ID・金額・個人情報・認証情報・原票bytesを公開repoに入れない。受領後は役割/ACL、対象scope、基準時刻（JST）、状態定義、母数と内訳、公式date-field semanticsとaudit eventを本部が独立照合する。
 
 HAMMY-MONEY-001の目標ピンは対象事業1件で証跡付き実入金をまず月5万円、最終的に事業単体で月20万円、本人労力10〜15%。今回のパックは案件数を確定する照会仕様であり、目標達成・売上・入金の証拠ではない。STOP/HOLD50維持。この巡回ではB04限定解除の送信も、保持者への問い合わせも行っていない。
+
+## 巡回554 — P386原票リストの完成範囲と不足原票の持ち主
+
+内部追跡用の [P386原票・証跡レジスター](../requests/goal-reset/38/03-p386-source-register.md) を追加した。公開Gitから照合できるP386代替レーンcommit・parent・変更path/blob、同時点のB51通常path/blob、後続通常返却blobを記録し、各参照が業務原票の証明ではないことを明示した。リポジトリから作れる参照リストと不足証跡の種別・必要な持ち主役割の一覧は完成。原票、正規locator、実担当者名、custodian、公式照合日は未取得のため、業務原票リストの完成と商業P386の独立検証は未完了である。
+
+未取得の持ち主役割は、5事業/item08一次記録の各source custodian、B51通常lane ownerとQA/受入責任者、商業owner/claim・assignment台帳custodian、正規tracker ownerとACL管理者、照合field/schemaおよびaudit-log管理者、取引記録・請求/決済のfinance/payment custodian、Windows 11群/CMD1020のissuer・executor・receiver、各job owner/監査・receipt管理者、P210/Clarify等の原典作成責任者・記録custodianである。実名・割当・権限はいずれも未取得。roleのみで個人を推測しない。
+
+HAMMY-MONEY-001のゴールピンは対象事業1件でまず月5万円、最終的に事業単体で月20万円、本人労力10〜15%。これは証跡リストの整備であり、進行中案件数、売上、実入金、目標達成を証明しない。公式最新照合日は未取得、商業P386は未検証のまま。2本の請求票および本レジスターは未送信。STOP・HOLD50維持。外部送信なし、定期ジョブ変更なし、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。

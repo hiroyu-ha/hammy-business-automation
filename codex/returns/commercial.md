@@ -1864,3 +1864,38 @@ P386の対象一覧と原票locator、現owner/assignment/claim、正規tracker/
 HAMMY-MONEY-001のゴールピン：対象事業1件で証跡付き実入金をまず月5万円、最終的に事業単体で月20万円、本人労力10〜15%。今回の記録は照会パックと未取得状況の整備であり、目標達成・売上・入金の証拠ではない。STOP・HOLD50維持。B04限定解除に基づく送信も、HOLD50保持者への送信も行っていない。ChatGPT側定期ジョブ変更なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。
 
 **やりのこしたことは？（巡回553）** 宛先実名/連絡先を推測せず、権限ある担当者と承認済み経路を確認すること。2本の照会は未送信であり、返答後に進行中定義・基準時刻・母数/件数整合・owner/claim・正規tracker/ACL・公式照合日/auditを本部で照合すること。P386対象一覧と業務原票、受注・納品/受領・決済証跡、receipt/QAを取得し検証すること。公式最新照合日は未取得のまま。P210とClarify項目4の権威原典・訂正記録も未取得。
+
+## 巡回554 — P386原票リストの完成範囲・不足原票と持ち主
+
+開始時 `git ls-remote` の `codex/commercial-return` 実測値 `afa02e262f3aaf1fd198270e954851678fe54124` は巡回553の報告SHAと一致し、fetch後HEADとも一致した。巡回553 commit `afa02e262f3aaf1fd198270e954851678fe54124` の親は `63c696eeb7565b46cfacc9c09cae5047e117a077`、subject `Add goal-reset 38 tracker request pack`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`。前回本文・親・path/blobをGit実体で照合し不一致なし。巡回553では2本のgoal-reset/38請求票と統合handoff導線を追加していた。
+
+### 完成した部分
+
+新設 [P386原票・証跡レジスター](../requests/goal-reset/38/03-p386-source-register.md) に、リポジトリだけで確かめられるP386関連のcommit/parent/path/blob参照、通常laneとの境界、原票不足の一覧、必要な持ち主役割、照合の完了条件を整理した。既存owner-handoffにも導線と完成範囲の要約を追記した。公開Gitで確認できるのは返却間の記録・参照であり、業務原票そのものではない。
+
+- B51代替P386 commit `e00bb655fa1d4e8f8931918160c44c7b6e302a37`、parent `74732020925e11c70c1d2a3c2ca0e69f9834ea37`、subject `Record businesses 51–100 alternate patrol 386`、path `codex/returns/businesses-51-100-alt.md`、blob `fe1cdadb1cb26cf3682fed12206f03a3697fed9f`。
+- 同P386 treeの通常path `codex/returns/businesses-51-100.md` はblob `88e54edfef2845a68937cdfed037e07e70a2d5c9`。これは代替pathと異なるtree entryであり、通常laneの完了・業務証跡を意味しない。
+- 後続取得B51通常返却 `971ebe9e0238c554049a68a2a398a56ae51ec63b`、parent `7ff6f5edf9899c4cf44c902d3ca96851ddf50a63`、通常pathのblob `53f25fa44bf1d683dbef67af6d6c222ac145b528` は商業P386独立検証未確認と記載。これは他lane返却の記述照合であり、独立業務原票確認ではない。
+- その後取得されたB51通常返却の代替文書blobは `1ca47d53fefc5d54b9ead490371cf4d63c5df084`。これはGit上の後続文書で、元業務システムの記録を含まない。
+
+したがって、**Git参照と不足資料の目録は完成したが、P386業務原票リストは未完成**。5事業/item08全50件の一次記録と行別custodian、契約/受注・納品・受領/検収・請求・決済を結ぶ証跡、正規locator、owner/claim、正規tracker/custodian/ACL、公式date field/latest auditはrepoで取得できず未取得。進行中案件の有無と件数も未確定。
+
+### 不足原票と持ち主役割
+
+実名・割当・権限はいずれも未取得であり、以下の役割から担当者を推測していない。
+
+| 要るもの | 必要な持ち主（役割） | 完了条件/現在地 |
+|---|---|---|
+| 対象5事業の正規一覧・原票ID/版/hash/locator、item08全50件の一次記録とcustodian | 各事業の原記録custodian/source-system管理者。対象一覧はB51代替lane記録責任者 | 対象ID単位で原本参照・版・確認者を結ぶ。公開repoにはない。 |
+| B51通常laneの独立ref/P300本文、該当対象のreceipt・QA/受入 | B51通常lane owner、原記録custodian、QA/受入責任者 | 通常laneのGit本文と業務受領・QA原票を別々に確認。未取得/未確認。 |
+| 現owner/assignment/claim、対象状態と基準時点 | 商業owner/claim責任者、assignment台帳custodian | 原典上の母数・状態定義・区分件数と突合。実担当、台帳、件数未取得。 |
+| 正規tracker/system-of-record、登録根拠、custodian/ACL、scope/state・重複除外 | 正規tracker owner、登録管理者、custodian/ACL管理者 | 既存goal-reset/38請求票はドラフト完成・未送信。候補表の正規性未確認。 |
+| 公式照合日field/timezoneおよび同scope最新完了audit event | 照合プロセスowner、field/schema管理者、audit-log管理者 | event ID/時刻/recorded時刻/actor role/outcomeを原典で再現。公式最新照合日は未取得。 |
+| 受注/契約、納品、受領/検収、請求、決済/実入金、receipt/QA | 取引原記録custodian、受注・納品/QA、finance/payment custodian | 取引単位の独立資料で結ぶ。全て未取得。案件数や見込みは実入金証拠ではない。 |
+| Windows原票11群manifest/receiptとCMD1020発行・実行・受領記録 | 各群custodian、CMD1020 issuer/executor/receiver/QA、システム管理者 | 正式記録と群別受領を照合。未取得、CMD1020 BLOCKED維持。 |
+| 既存7 jobのowner、実行/監査履歴、receipt・宛先照合、独立確認、7日安定記録 | 各job owner、実行基盤/監査ログcustodian、receipt/QA責任者 | 設定の存在ではなく履歴・受領・安定記録が必要。未取得。定期job設定は変更していない。 |
+| P210/Clarify項目4およびP391/P390・P466/HQ記載差の原典・訂正記録 | 原典作成責任者、正式記録custodian、訂正commit/ref管理者 | 権威原典・訂正記録なし。未解決、訂正なし。 |
+
+HAMMY-MONEY-001ゴールピン：自動でお金を稼ぐマシーン。対象事業1件でまず月5万円、最終的に事業単体で月20万円、本人労力10〜15%。今回のレジスター整備は、案件数・売上・実入金・目標達成を証明しない。公式最新照合日は未取得のまま。商業P386は未検証のまま維持する。2本の請求票・本レジスターは未送信。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブ変更なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。
+
+**やりのこしたことは？（巡回554）** 実担当者・権限・承認済み経路の特定、正規locatorを伴うP386対象5事業/item08全50件の原票、owner/claim・tracker/ACL・公式照合date/audit、受注から実入金までの原票およびreceipt/QAの取得と独立照合。B51通常lane/P300、Windows原票11群/CMD1020、7 jobの監査・receipt・7日安定記録も未取得。公式最新照合日は未取得、P386未検証。P210・Clarify項目4・参照差の原典/訂正記録も未取得。
