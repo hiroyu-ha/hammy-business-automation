@@ -2759,3 +2759,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回499：6レーン返却のGit実体を照合。独立監査・宛先側照合・7日安定の新証拠ではなく、安定日数加算なし。ChatGPT側定期job変更なし。読了後前進なし。詳細：`codex/returns/build-out/patrol-499.md`。
 
 巡回500：6レーン返却のGit実体を照合。独立監査・宛先側照合・7日安定の新証拠ではなく、安定日数加算なし。ChatGPT側定期job変更なし。読了後前進なし。詳細：`codex/returns/build-out/patrol-500.md`。
+
+巡回501：6レーン返却のGit実体を照合。独立監査・宛先側照合・7日安定の新証拠ではなく安定日数加算なし。ChatGPT側定期job変更なし。後着未検証ref・読了後前進なし。詳細：`codex/returns/build-out/patrol-501.md`。

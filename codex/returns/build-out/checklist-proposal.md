@@ -2116,3 +2116,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回499照合：6 cutoff本文・Git tupleを確認しblob再hash一致。前回分離されたHQ/代替/商業を本文確認済みに更新。読了後前進なし。P210・Clarify #4未解決、判定/PASS変更なし。詳細：[巡回499](patrol-499.md)。
 
 巡回500照合：6 cutoff本文・Git tupleを確認しblob再hash一致。前回分離のHQ/代替/商業を本文確認済みに更新。読了後前進なし。P210・Clarify #4未解決、判定/PASS変更なし。詳細：[巡回500](patrol-500.md)。
+
+巡回501照合：6 cutoff本文・Git tupleを確認しblob再hash一致。後着未検証refなし、読了後前進なし。P210・Clarify #4未解決、判定/PASS変更なし。詳細：[巡回501](patrol-501.md)。
