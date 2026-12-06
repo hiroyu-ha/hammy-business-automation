@@ -6402,3 +6402,5 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回500照合：6 cutoff返却のGit実体・blob再hashを確認。前回未検証のHQ/代替/商業本文を照合済み。読了後前進なし。STOP/HOLD50、判定/PASS変更なし。P210・Clarify #4未解決。詳細：[巡回500](../codex/returns/build-out/patrol-500.md)。
 
 巡回501照合：6 cutoff返却のGit実体・blob再hashを確認。巡回500の後着未検証refなし、読了後前進なし。STOP/HOLD50、判定/PASS変更なし。P210・Clarify #4未解決。詳細：[巡回501](../codex/returns/build-out/patrol-501.md)。
+
+巡回502：開始時Build先端 `850e0c3e8185cd7010a966cb949f90ba38000852` と巡回501報告SHA `b89ab314ccd1a44b80e6e9b9041216a3e4e3ea2c` を照合し一致。締切6レーンのGit本文・parent・path/blobを照合し、再hash一致。後読了後、HQ/B51代替/商業/COREの4 refはSHA-only・未検証に分離。STOP/HOLD50維持、P210・Clarify #4未解決。
