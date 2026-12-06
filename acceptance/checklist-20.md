@@ -701,3 +701,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回489照合：HQ/B1/B16/B51代替/商業/COREの6 cutoff本文・parent・path/blobを確認しblob再hash一致。強化14非該当。後着B51代替 `c980b85e56682f7383d084cf7cfe39f4a54b15f6` と商業 `7b7e28a5ac4e9252b883bf8c7351319c7f5a215f` は本文未読・未検証のためチェック根拠に使用しない。P210・Clarify #4未解決、STOP/HOLD50維持。詳細：[巡回489](../codex/returns/build-out/patrol-489.md)。
 巡回490照合：HQ/B1/B16/B51代替/商業/COREの6 cutoff本文・parent・path/blobを確認しblob再hash一致。強化14非該当。後着B51代替 `65990bedb244a091d34d2d88b8182142435f12dd` は本文未読・未検証のためチェック根拠に使用しない。P210・Clarify #4未解決、STOP/HOLD50維持。詳細：[巡回490](../codex/returns/build-out/patrol-490.md)。
 巡回491照合：HQ/B1/B16/B51代替/商業/COREの6 cutoff本文・parent・path/blobを確認しblob再hash一致。強化14非該当。後着B51代替 `df1a4c90a0dc57dbbed14dad3af2fd6451f904a3` と商業 `5fefe595e5e99d9db9875acf559163396d85098a` は本文未読・未検証のためチェック根拠に使用しない。P210・Clarify #4未解決、STOP/HOLD50維持。詳細：[巡回491](../codex/returns/build-out/patrol-491.md)。
+
+巡回492照合記録：6 cutoffの本文・parent・path/blob照合済み。491後着のB51代替・商業を解消。読了後HQ/B1/COREはSHAのみ・本文未検証のためチェック根拠に使用しない。STOP・HOLD50維持、判定・PASS変更なし。P210・Clarify #4未解決。詳細：[巡回492](../codex/returns/build-out/patrol-492.md)。

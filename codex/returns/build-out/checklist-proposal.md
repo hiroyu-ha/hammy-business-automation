@@ -2098,3 +2098,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回489照合：HQ/B51代替/商業/COREの前回未検証refを本文確認済みに更新し、6 cutoff blobを再hash照合。強化14非該当。後着B51代替 `c980b85e56682f7383d084cf7cfe39f4a54b15f6` と商業 `7b7e28a5ac4e9252b883bf8c7351319c7f5a215f` はSHAのみ・本文未検証で提案判定根拠に使用しない。詳細：[巡回489](patrol-489.md)。
 巡回490照合：B51代替・商業の前回未検証refを本文確認済みに更新し、6 cutoff blobを再hash照合。強化14非該当。後着B51代替 `65990bedb244a091d34d2d88b8182142435f12dd` はSHAのみ・本文未検証で提案判定根拠に使用しない。詳細：[巡回490](patrol-490.md)。
 巡回491照合：B51代替の前回未検証refを本文確認済みに更新し、6 cutoff blobを再hash照合。強化14非該当。後着B51代替 `df1a4c90a0dc57dbbed14dad3af2fd6451f904a3` と商業 `5fefe595e5e99d9db9875acf559163396d85098a` はSHAのみ・本文未検証で提案判定根拠に使用しない。詳細：[巡回491](patrol-491.md)。
+
+巡回492照合：HQ/B1/B16/B51代替/商業/CORE cutoff本文・parent・path/blobを確認。491で未検証だったB51代替・商業を本文確認し、開始時実測の後続P555/P500も確認。読了後HQ `1aff0abee4e3940390acefbbb2a7e808a4cefad2`、B1 `8ba1002196324aad37e4f9d24e7b3cce9e9f8b36`、CORE `43f8f36a98ef7f1e0104b13149ecbf17ab882d33` は本文未読・未検証のためチェック根拠に使用しない。判定/PASS格上げなし。P210・Clarify #4未解決。詳細：[巡回492](../codex/returns/build-out/patrol-492.md)。

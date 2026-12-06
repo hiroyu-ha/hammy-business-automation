@@ -2687,3 +2687,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回489：6 cutoff返却の本文・Git tuple照合を記録。ChatGPT側定期jobの変更・新規作成・再有効化なし。読了後のB51代替・商業refは本文未検証であり、jobの実行・配信・安定性の証拠に算入しない。詳細：[巡回489](../returns/build-out/patrol-489.md)。
 巡回490：6 cutoff返却の本文・Git tuple照合を記録。ChatGPT側定期jobの変更・新規作成・再有効化なし。読了後B51代替refは本文未検証であり、jobの実行・配信・安定性の証拠に算入しない。詳細：[巡回490](../returns/build-out/patrol-490.md)。
 巡回491：6 cutoff返却の本文・Git tuple照合を記録。ChatGPT側定期jobの変更・新規作成・再有効化なし。読了後のB51代替・商業refは本文未検証であり、jobの実行・配信・安定性の証拠に算入しない。詳細：[巡回491](../returns/build-out/patrol-491.md)。
+
+巡回492：6レーン返却のGit実体を照合。ChatGPT側定期jobへの変更・新規作成・再有効化なし。読了後のHQ/B1/CORE前進3 refはSHAのみで分離し、job履歴・receipt・監査・独立確認・7日安定の証拠には算入しない。詳細：[巡回492](patrol-492.md)。

@@ -6382,3 +6382,5 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回489：巡回488の後着4 refを含む6 cutoffを本文・Git tuple照合し、blob再hash一致。強化14非該当。cutoff後のB51代替・商業はSHA-only・本文未検証。STOP/HOLD50と未解決事項を維持。詳細：[巡回489](patrol-489.md)。
 巡回490：巡回489の後着B51代替・商業2 refを含む6 cutoffを本文・Git tuple照合し、blob再hash一致。強化14非該当。cutoff後のB51代替はSHA-only・本文未検証。STOP/HOLD50と未解決事項を維持。詳細：[巡回490](patrol-490.md)。
 巡回491：巡回490後着B51代替を含む6 cutoffを本文・Git tuple照合し、blob再hash一致。強化14非該当。cutoff後のB51代替・商業はSHA-only・本文未検証。STOP/HOLD50と未解決事項を維持。詳細：[巡回491](patrol-491.md)。
+
+巡回492：6指定cutoffの返却本文・Git tupleを照合。巡回491の後着B51代替・商業refを解消し、開始時実測で先行していた代替P555・商業P500も確認。読了後HQ/B1/COREの3 refはSHA-only・本文未検証。P210・Clarify #4未解決、STOP/HOLD50維持。詳細：[巡回492](patrol-492.md)。
