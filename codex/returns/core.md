@@ -14485,3 +14485,35 @@ HAMMY-MONEY-001を維持する。対象事業1件でまず月5万円、最終的
 HAMMY-MONEY-001の固定ゴール、STOP・HOLD50を維持。B04限定解除の操作なし。対外送信・応募・投稿・納品なし。定期job変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。
 
 **やりのこしたことは？（巡回589）** goal-reset/34承認済み原本・正式受入定義・custodian/担当ID/保存先、「取得5群」の一次記録、30項目の日時/run-cycle/hash付き原票と記入済receipt、群1の正式なbytes受入基準、群3の`.clixml`/`.evtx`受入判定、群7の原bytesまたは独立expected hash・verifier/issuer証跡、P210訂正原典、Clarify項目4訂正原典。これらが来るまで3差分は保留、CMD1020はBLOCKED。
+
+## 巡回590 — P589照合、原典・原票状態の再確認
+
+### 開始時先端・前回589本文の照合
+
+作業開始時の `git ls-remote origin refs/heads/codex/core-return` は `bf7a533ad68d20609b2b255c7771e743cbe71054`。前回589の報告SHAと一致したため、この先端をfetchしてから確認した。P589 commitはparent `bd1d5c700d1334a983f9247557d24e5eec8e3244`、subject `Record patrol 589 Windows intake criteria`、対象path `codex/returns/core.md`、blob `b1fcbfe4fa3751af8305696fafeeafa441addc5c`。author/committerはともに `LPアトリエハマ <lpatorieham@gmail.com>`。作業identityも同じ値に設定した。commit前に`git log --show-signature`で先端metadataを確認した。暗号学的署名検証ではない。
+
+### goal-reset/34正式原典とcustodian
+
+本巡回で再実行した検索：Drive `goal-reset/34`=0件、Drive `goal-reset 34 custodian`=0件、Gmail `"goal-reset/34"`=0件、Notion `goal-reset/34`=0件。資料名を特定して確認した `CORE_MASTER_INDEX_v34_20261128_現地ACK版特定` と `HQ_HANDOFF_CORE_v34_20261128_現地ACK版特定` は別のCORE運用/受入資料で、goal-reset/34の正式欠陥定義や担当custodianを示さない。Gitの `operations/windows-operator-pack.md` と `codex/returns/core-windows-operator-bundle/windows-operator-pack.md` も11群の収集手順であり、正式原典の代替ではない。
+
+結論：接続済み検索範囲では**goal-reset/34正式原典は未取得、custodianは未特定**。不存在とは断定しない。必要なものは承認済み原本/export、record ID/URL、版・作成日・hash、群1/3/7正式基準、custodianの担当IDと保存先。氏名を推定せず、照会も送信していない。
+
+### Windows原票11群・30項目
+
+開始時の `codex/returns/core-windows-send-set/03-返却様式.csv`（SHA-256 `101100b478c98698c1795ac888f5c5bdd296697a980031c9330fcd5a00cdb929`）を再集計。30項目すべて`not retrieved`。群別内訳も1=3/3、2=1/1、3=2/2、4=3/3、5=4/4、6=3/3、7=2/2、8=4/4、9=3/3、10=3/3、11=2/2で、全群Not retrieved。取得日時、run/cycle、execution ID、declared/computed hashは未記入。`codex/returns/core-windows-send-set/04-HQ受入記録様式.csv`（SHA-256 `80101c2255a987fbc8a5f524d27f4a6d2123b8f671d95d8a76e4c9aa4cae7a6b`）は未記入行だけで実receiptなし。受領数0、群別照合未了。「取得5群」記載の一次記録は確認できず、矛盾は未解決。
+
+### 群1・3・7とCMD1020の判定
+
+資料間差分の確認は進めたが、正式原典とWindows実run/receiptがないため**群1・3・7とも判定再開不可**。判定変更・PASS格上げなし。
+
+- **群1:** `windows-operator-pack.md`項目1は現行version/file setのfull SHA-256を求める一方、`03-返却様式.csv`は`deployed_original_file`を個別行で要求。`windows-kit/01-s01-deployment.ps1`は配備pathのhash/size/versionとmanifest/summaryを出力するが、原bytesを出力先へ複写しない。正式なbytes要件は未確定で、実ファイルも未取得。
+- **群3:** pack項目3はWindows OS event logs、CSVはSystem/Application native `.evtx`、`windows-kit/02-natural-cycles.ps1`は同じ2自然cycleのイベントを`.clixml`へ出力する。差分自体は確認したが、正式な受入形式と自然cycleの実行記録は未取得。
+- **群7:** pack項目7とCSVはローカルfull-hash recordを求め、原bytesはprivate transfer許可時の条件付き行として別に記録。`windows-kit/05-cmd1020-local-hash.ps1`は指定pathのSHA-256/bytes/UTCをJSON化するのみで、独立expected hash照合やverifier/issuer実行記録を生成しない。group6のverifier source/version・issuer logも実物未取得。従って**CMD1020 BLOCKED**を維持。
+
+### 前進・未取得の区分と維持事項
+
+前進した項目：P589報告と先端の一致を再確認し、検索対象名、受入資料名、全30項目の状態と、群1/3/7各資料間の相違を照合記録に固定した。前進していない項目：正式原典/custodianの取得、Windows原票または受領証拠の取得、「取得5群」の一次根拠、3差分の正式判定。いずれも提示物がなく保留理由は証拠未取得である。
+
+HAMMY-MONEY-001、STOP・HOLD50を維持。B04限定解除の操作なし。対外送信・応募・投稿・納品なし。ChatGPT定期job変更・新規作成・再有効化なし。mainへの直接pushなし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得を推測で補っていない。
+
+**やりのこしたことは？（巡回590）** goal-reset/34承認済み原本・custodian/受入基準、「取得5群」の一次記録、Windows原票30項目の日時/run-cycle/hash付き原本と記入済receipt、群1の正式bytes基準、群3の`.clixml`/`.evtx`受入規則、群7の原bytesまたは独立expected hash・verifier/issuer証跡、P210訂正原典、Clarify項目4訂正原典。これらが未取得のため3差分の判定は再開不可、CMD1020はBLOCKED。
