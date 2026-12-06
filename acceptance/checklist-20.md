@@ -740,3 +740,4 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回512：6締切refのcommit/parent/path/blob・再hashを照合。511の未検証5 refを本文確認済みに更新。読了後HQ/B1/B16/B51代替の4 refはSHAのみ・本文未読・未検証で受入証拠に算入しない。STOP/HOLD50・P210/Clarify #4未解決を維持。詳細：`codex/returns/build-out/patrol-512.md`。
 巡回513：6締切refのcommit/parent/path/blob・再hashを照合。512の未検証HQ/B1/B16/B51代替4 refを本文確認済みに更新。読了後HQ・事業1–15・事業16–50・B51代替・商業・CORE 6 refはSHAのみ・本文未読・未検証で受入証拠に算入しない。STOP/HOLD50・P210/Clarify #4未解決を維持。詳細：`codex/returns/build-out/patrol-513.md`。
 巡回514：6締切refのcommit/parent/path/blob・再hashを照合。513の未検証6 refを本文確認済みに更新。読了後HQ/B1/B16/CORE 4 refはSHAのみ・本文未読・未検証で受入証拠に算入しない。STOP/HOLD50・P210/Clarify #4未解決を維持。詳細：`codex/returns/build-out/patrol-514.md`。
+巡回515：6 cutoff refのcommit/parent/path/blob・再hashを照合。514の未検証HQ/B1/B16/CORE 4 refは本文確認済み。読了後の6 refはSHAのみ・本文未読・未検証で受入根拠に算入しない。STOP/HOLD50・P210/Clarify #4未解決を維持。詳細：`codex/returns/build-out/patrol-515.md`。
