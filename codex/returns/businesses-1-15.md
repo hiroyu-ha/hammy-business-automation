@@ -16572,3 +16572,54 @@ Drive原本 `B04_monthly_order_comment_v1.0.1.zip`（ID `1g6t9jCgAZtsx13PvR_v4MM
 STOP・HOLD50を維持。対外送信、応募、投稿、納品、商品ページ変更、ZIP配置、販売、ChatGPT側定期job変更はしていない。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得は推測で埋めていない。
 
 **やりのこしたことは？（巡回566）** 3万〜5万円帯の対象商品・提供範囲・価格根拠・承認者を示す価格承認原票、現任の商品責任者、販売ページのowner/claim/編集権限と現行添付receiptが未取得。商品masterが記録するZIP付録案はあるが、正規ページ配置・購入者/非購入者アクセスQA・販売は未実施。P466のHQ側直接確認、P210 cutoff表不一致、Clarify項目4も未解決。
+
+## 巡回567 — B04承認・責任者・ページ権限の原典照合とP466 HQ追跡
+
+### 前回本文と開始cutoffの照合
+
+巡回566完了本文の報告SHA `a4fd11ccecdc39ded1f16520f373d5a14014613e` は、開始時に `git ls-remote origin` で再測定した `codex/businesses-1-15-return` の先端と一致した。fetch後、Git実体はcommit `a4fd11ccecdc39ded1f16520f373d5a14014613e`、parent `12ea3d8a908cee20dffbdba8924dcde2758797e0`、subject `Record patrol 566 B04 approvals and ZIP verification`、path `codex/returns/businesses-1-15.md`、blob `92396232de0f71c077ccb2301b37ca14bd131d50` と照合した。前回本文に記載された価格・owner/claimの未確定、およびZIP実体照合済みという範囲を読み継いだ。
+
+開始時の `git ls-remote` 実測cutoffは以下のとおり。指示文に記されたB51代替先端 `63be0fc55967157923be116edcc42518cba9b412` と今回の実測 `edd4975bac14726527bc17840329923ff6cde697` は不一致だった。fetch後に実測先端commit `edd4975bac14726527bc17840329923ff6cde697` のparentが指示文記載SHA `63be0fc55967157923be116edcc42518cba9b412` であること、subjectが `Record patrol 613 source and assignment checks` であることを確認した。従って確認できたのは指示文記載SHAから実測先端へ1 commit進んでいたというGit関係までであり、差が生じた経緯や業務上の承認cutoffは推測しない。開始先端には実測値のみを採用した。
+
+| ref | 開始時 `git ls-remote` 実測SHA |
+|---|---|
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+| `codex/build-out` | `0425800d306aac5847a3610c753ea9d189ed34df` |
+| `codex/hq-return` | `3fdb796c451bd9584b1108551f53d6f83dd8af97` |
+| `codex/businesses-1-15-return` | `a4fd11ccecdc39ded1f16520f373d5a14014613e` |
+| `codex/businesses-16-50-return` | `2053145e4b99831a3756a2ca6672be5a66cbf5f0` |
+| `codex/businesses-51-100-return` | `edd4975bac14726527bc17840329923ff6cde697` |
+| `codex/commercial-return` | `92d08062faaed20f85004e07a0251ca1b0b17cf3` |
+| `codex/core-return` | `0310bb0f22361b73b686e95d699c35e3cc2e662e` |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` |
+
+### B04の価格承認・責任者・owner/claim
+
+巡回566までに記録されたZIP実ファイル照合は確定済みとして引き継ぎ、この巡回ではZIPを再取得・再ハッシュ・再テストしていない。ZIPの実測結果を今回の新規確認として扱わない。
+
+アクセスできたB04資料の再照合対象は、商品master `20261128_0345_HQ_MASTER_DELTA_v29_B04私的採用候補`（Drive ID `1Yh87B39KAuc06d_xR5U2nXWFZn8k_LgxbEJ6TezwClw`）、HQ master `20261128_1645_HQ_MASTER_DELTA_v42_E承認入力結合と取引受入`（Drive ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`）、publication/onboarding v3（Drive ID `1Xen2SwBRK1boCrK8avGTUXn93OZvuWkbx1Od3ZV7R3E`）、商品brief（Drive ID `13qcs1O8zCaNbAAiSRBeU3vdSujSieZRI`）、`revenue_system.md`（Drive ID `13zQ59I8fbfJ1vE1EojQRoZzUodwDsS3R`）。この検索・閲覧範囲では、3万〜5万円帯の対象範囲、価格根拠、承認者を示す承認済み原票、現任商品責任者の実名、販売ページの現owner/claimまたは編集権限を示す一次記録は特定できなかった。「原票が存在しない」とは結論しない。
+
+- 既存記事 `naad33c3ea259` について、前回までのread-onlyページ観測とpublication/onboarding記録は、表示価格980円、本文コピー型、配布ファイルなしという状態を示す。今回、ページを編集・購入・管理画面確認したわけではなく、現在の添付状態や権限を新たに証明するものではない。
+- 商品masterには既存記事の購入者に追加購入を求めずZIPを付録にする案が記録されている。一方、現行の公開説明記録はファイルなしであり、案を実装済みの提供仕様、承認済み3万〜5万円商品、販売開始の証拠とは扱えない。
+- `revenue_system.md` の980円維持と2,480円セット案は、3万〜5万円帯の承認根拠ではない。3万〜5万円帯と確定額を出品直前に決めるという点は本部指示に基づく本人方針として保持するが、対象商品・成果物・既存980円記事との関係を定めた原典は未取得。価格決定・承認済みとは記録しない。
+- briefに記載されたHQの商品選定・価格案、既存note/X実行ownerの役割分担は役割設計である。実名の現任者、価格承認者の承認記録、ページowner roster、claim ID・範囲・有効期間、正規編集接続receiptは取得できていない。表示名や役割記述から担当者・権限を推定しない。
+
+確定に必要な原票と提示主体を以下のように絞った。
+
+| 未確定事項 | 確定に必要な原票 | 提示が必要な管理役割 |
+|---|---|---|
+| 3万〜5万円帯の対象商品・価格根拠・承認 | 対象顧客、成果物、サポート/権利範囲、原価・価格根拠、980円記事およびZIPとの包含/別商品関係、承認版・日付・承認者を記した商品仕様/価格承認書。出品直前の正確な価格はその時点の本人決定記録 | B04商品責任者/HQの原票管理役。実名は未取得。本人の出品直前価格決定記録も必要 |
+| 商品責任者 | 現行のB04割当台帳または承認済み商品brief上のnamed ownerと有効期間 | HQ事業/product owner台帳管理役。実名・連絡先未取得 |
+| 販売ページowner/claim・編集権限 | 対象記事ID・正規アカウントを結ぶ現行owner roster、claim ID/範囲/期限/排他、編集接続権限と読戻しreceipt | note/X実行ownerと権限管理者。実名・現claim未取得 |
+| ZIP付録案の実施・既購入者保護 | 承認済み提供仕様、正規ページの現行添付/有料境界、既購入者と非購入者のアクセス結果・変更receipt | 正規ページownerと独立QA担当。実名・権限確認後でなければ実施しない |
+
+### P466のHQ側直接確認
+
+対象P466 commitの完全SHAは `7f08c992717167018f2f34c66b2cfe5828b7b1db`。開始時に実測してfetchした最新HQ refは `3fdb796c451bd9584b1108551f53d6f83dd8af97`、parent `d23a92d7a8949416bb3163aec94c02e046d6c12d`、subject `Record HQ patrol 556 Build 548 and lane verification`、対象path `codex/returns/hq.md`、blob `409054c53820a0e0d890ce6f40d8867dbc03dcbf`。当該本文でP466完全SHAの出現を検索した結果は0件。最新HQ本文はP466/HQ記載差の証拠取得を残件としているが、P466の完全SHAを直接確認した記述はない。よってHQ側直接確認は**未確認**。別laneにあるP466参照やこの不在だけから、HQが確認した/していない原因、または別原票の不存在を推定しない。
+
+### 維持事項・残件
+
+STOP・HOLD50維持。外部送信、応募、投稿、納品、出品、商品ページ編集・ZIP設置はしていない。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は訂正原典未取得で未解決。自動化設定に変更を加えていない。売上・入金・労力比率の実績証跡は今回取得していない。
+
+**やりのこしたことは？（巡回567）** B04の承認済み商品仕様・3万〜5万円帯の価格根拠/承認原票、現任商品責任者と価格承認者、販売ページowner/claim/編集権限、ZIP付録案を実施するための正規ページ添付と購入者/非購入者QA receiptが未取得。P466完全SHAのHQ側直接確認も未確認。P210 cutoff表不一致とClarify項目4の訂正原典は未取得・未解決。ZIP実体照合は巡回566で確定済みであり今回再実施していない。
