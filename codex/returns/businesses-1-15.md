@@ -14453,3 +14453,32 @@ Build P478の累積表には自部門P466の完全tupleがあり、B16 P496に�
 STOP・HOLD50維持。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は訂正原典なしで未解決。P466/HQ直接確認と部門間記載差、P210・Clarify #4の訂正原典、P391/P390番号差とSHA出所差、B04/B06 owner/claim・取引/受領/QA原票、item08 B01–B15一次原典、Clarify #4/#5/#6証跡、Windows原票11群/CMD1020、B51通常lane、Commercial P386/tracker正本・custodian・照合日、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録、P291 CORE収載、Shufti回答と過去run配送到達は未取得または未確認。推測で補っていない。
 
 **やりのこしたことは？（巡回496）** P466のHQ直接確認・記載差の訂正原典と独立業務証跡、P210 cutoff表不一致とClarify項目4の訂正原典、P391/P390番号差・SHA出所差、B04/B06原票、item08一次原典、Clarify #4/#5/#6証跡、Windows原票11群/CMD1020、B51通常lane、Commercial P386/tracker証跡、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録、P291 CORE収載、Shufti回答と過去run配送到達が未取得または未確認。
+
+## 巡回497 — 巡回496照合・P466のHQ直接確認を継続
+
+### 前回本文と開始時先端
+
+作業開始時に実測した `git ls-remote https://github.com/hiroyu-ha/hammy-business-automation.git refs/heads/codex/businesses-1-15-return` は `a4d2dc0a649e289bfa9d1787381e1667b96846f6`。巡回496完了本文の報告SHAおよび指示文に記載された実測SHAと一致し、fetch後HEADも同じ。巡回496 commitはparent `2faff76f93fca41f931ac9eab69ba75326786eaf`、subject `Record patrol 496 HQ P466 follow-up`、path `codex/returns/businesses-1-15.md`、commit時blob `74006e81ea735a757d30b60e9776f7cabbdb0d1a`。完了本文・parent・path/blobをGit実体と照合した。
+
+追跡対象の自部門P466はcommit `7f08c992717167018f2f34c66b2cfe5828b7b1db`、parent `5cbd3fa3df756904b85b3837900797beccf750c2`、path `codex/returns/businesses-1-15.md`、commit時blob `b32fa5398a8b8a63594a74e5017150276f192799`。
+
+### 最新cutoffの実読
+
+| lane/cutoff | cutoff commit / parent | 文書 / blob | P466確認 |
+|---|---|---|---|
+| Build P479集約 | `550c0e7a7d558ab1e06145073e2ffb5f96b9692d` / `41e540c1efdfc6a11c614006b95db2c6660d7614` | `codex/returns/build-out.md` / `5c7ebd7a02398b2e25feb1af247b10d3787d432e` | 累積表に自部門P466の完全tupleを確認。Build文書上の収載でありHQ直接確認や独立業務検証ではない。 |
+| HQ P486 | `2ae5a7e2b5116f8d47c53e139d84016b702b4f62` / `2425215e089ba729239346cd5d789f58bc16e844` | `codex/returns/hq.md` / `338323b436c044e7b00bbccce2df1af84cfd9f49` | 自部門P466 SHA `7f08c992717167018f2f34c66b2cfe5828b7b1db` は本文に見つからず、HQ直接確認は未確認。 |
+| 事業16–50 P497 | `68a41ed14bfed1fbbd7f46465af2a5e189089a93` / `af08e2a1e7ad67c02fd01a479fe0ddabce273d5f` | `codex/returns/businesses-16-50.md` / `ccd84a6f56246173971d96e835e03161fe3ca184` | P466 tupleとSHAの記載あり。別事業レーンの記録でありHQ直接確認の根拠ではない。 |
+| 事業51–100代替 P542 | `85f5c9abceb2ec3b260bc029227903655d24f490` / `9a38f9a0f43c4991f03313c1018dfdecee238fd8` | `codex/returns/businesses-51-100.md` / `d225a4517cd889681a79c1b46cf35a22acc05a57` | 自部門P466の完全SHA参照は見つからず。代替laneでありB51通常laneの証拠ではない。 |
+| Commercial P487 | `38f3f1c3f2f67349cf58f88895a82445194239d9` / `7a805b4b3e4a86b94b252e75e9192aafdbc1cd66` | `codex/returns/commercial.md` / `a6259a921db7724a6a1e50a81f9f57d1eed51675` | 自部門P466の完全SHA参照は見つからず、独立確認は未確認。 |
+| CORE P509 | `564acb9c919888764ef535daf841669ed5064bab` / `71ece02df13cd405b4b0461d2185d23656c9d6ab` | `codex/returns/core.md` / `c235046e42f5c78f87059e54e3d59848eab6ff5c` | 自部門P466の完全SHA参照は見つからず、独立確認は未確認。 |
+
+Build P479集約表とB16 P497にはP466の完全SHAを含む参照がある。一方、HQ P486本文には自部門P466 SHAがないため、HQ側直接確認は未確認のまま。Build/B16の文書参照をHQ独立検証や業務実績へ読み替えない。未記載は不存在の証明とはしない。P466/HQ記載差の訂正原典、独立業務原票、owner/claim、receipt/QAは未取得。
+
+### 既存自動化のread-only状態確認
+
+既存task `単発案件の応募・納品を進める`（ID `6b05ba93e590819189c44d2e0b766710`）をread-onlyでpeekした。`is_enabled=false`、`schedule_status=paused`、表示上の次回実行 `2026-12-06T15:00:00+09:00`。直近run IDは `8c0ee815-6fd8-8329-aa5a-65288bbd746f`、記録状態はcompleted、delivery statusはunknown。task設定の変更・再開・新規作成はしていない。直近run結果にはShufti事務局へのメール1件送信の報告があるが、配送状態はunknown。本巡回からの対外送信・応募・投稿・納品はない。
+
+STOP・HOLD50維持。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は訂正原典なしで未解決。P466/HQ直接確認と部門間記載差、P210・Clarify #4の訂正原典、P391/P390番号差とSHA出所差、B04/B06 owner/claim・取引/受領/QA原票、item08 B01–B15一次原典、Clarify #4/#5/#6証跡、Windows原票11群/CMD1020、B51通常lane、Commercial P386/tracker正本・custodian・照合日、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録、P291 CORE収載、Shufti回答と過去run配送到達は未取得または未確認。推測で補っていない。
+
+**やりのこしたことは？（巡回497）** P466のHQ直接確認・記載差の訂正原典と独立業務証跡、P210 cutoff表不一致とClarify項目4の訂正原典、P391/P390番号差・SHA出所差、B04/B06原票、item08一次原典、Clarify #4/#5/#6証跡、Windows原票11群/CMD1020、B51通常lane、Commercial P386/tracker証跡、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録、P291 CORE収載、Shufti回答と過去run配送到達が未取得または未確認。
