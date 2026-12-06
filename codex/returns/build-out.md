@@ -3180,3 +3180,7 @@ P210 cutoff表不一致、Clarify項目4、P391/P390番号差は未解決。商�
 ## 巡回566 — 565以降の返却本文・画面差分照合
 
 開始時Build `git ls-remote` `37a006056e85daa2d05abd183d3f7fb964a2b7cf` は巡回565報告と一致。565本文を実読し、6レーンの開始refを照合した。fetch中・読了中に進んだHQ P573、B1–15 P583、B16–50 P584相当、B51代替P629相当、Commercial P574とCORE P596も追加で実読し、6レーン計12 commitのparent・変更path/blob・commit/blob再hash一致を記録。画面履歴は共有Chromeが空で独立再読できず。本部/HQが元画面を12/05まで読んだとの申告とは、読取ログ・画面証跡がなく未照合・未解消。原票、権限、receipt/QA、実入金・労力の証跡は未取得、P210/Clarify4未解決。STOP/HOLD50・判定据置き。詳細：[巡回566](build-out/patrol-566.md)。
+
+## 巡回567 — 566後の返却と元タスク画面
+
+前回Build `7d46f008aaba2f4ac08dc736eb8c63e041b538ea` は開始時ls-remoteと一致。6 laneの指定refとfetch/確認中に前進した5後続refを合わせ、11 commitの本文・parent・path/blob・commit/blob再hashを照合し一致。元タスクURLは再読を試したがHTTP 403 `Domain forbidden`、最新日時・範囲・本文は未取得。566の共有タブなしとHQ側読了申告の差は未解消。STOP/HOLD50、P210/Clarify4、原票等の不足は維持。詳細：[巡回567](build-out/patrol-567.md)。

@@ -4554,3 +4554,7 @@ B1–15のP564 Git返却文書は確認済みだが、元タスク画面本文�
 ## Patrol 566 evidence boundary — 2026-12-07 JST
 
 Patrol 566 read and object-checked the six start-cutoff refs and their later fetched tips (HQ P572/P573, B1–15 P582/P583, B16–50 P583/P584 equivalent, B51 alternate P628/P629 equivalent, Commercial P573/P574, CORE P595/P596). For all 12 commits, commit object IDs and parent/path/blob/content rehashes matched. The original B51 task screen remains not retrieved in the current shared browser (zero Chrome tabs). HQ/main's attributed claim that it was read through 2026-12-05 cannot be independently reconciled without a shareable screen/read log; latest scope after that date remains unconfirmed. These repository checks add no source receipt, authority, independent QA, execution, transaction-linked deposit, or effort evidence. P210 and Clarify item 4 remain unresolved; STOP/HOLD50 and prior decisions remain unchanged. Details: `../returns/build-out/patrol-566.md`.
+
+## 巡回567 — Git返却と元タスク画面アクセス
+
+巡回566の報告Build SHA `7d46f008aaba2f4ac08dc736eb8c63e041b538ea` は作業開始時 `git ls-remote` と一致。HQ P573/P574、B1–15 P583/P584、B16–50 P584相当、B51代替P629/P630相当、商業P574/P575、CORE P596/P597の計11 commitを実読・照合し、commit/parent/path/blobおよび再hashはいずれも一致。元タスクURLへの直接アクセスはHTTP 403 `Domain forbidden`（再読込1回後も同じ）で、本文・最終メッセージ日時・読了範囲は未取得。巡回566のタブなし報告と本部/HQ読了申告の差は今回も独立資料がなく未解消。STOP/HOLD50維持、外部送信なし、定期job操作なし、判定/PASS変更なし。詳細は `codex/returns/build-out/patrol-567.md`。
