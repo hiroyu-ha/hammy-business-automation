@@ -6470,3 +6470,5 @@ Patrol 531 report `e11b8968288144bd1f2676dc080dbaa2e212d066` matched the start-t
 巡回533：Build P532報告 `c72576b42cfac2a32db91d6d5de910081b0e2e50` は開始時Build ls-remoteと一致。6 lane本文とP532分離HQ/B51代替/商業/CORE 4 refを照合しparent/path/blob・再hash一致。強化14不発。読了後B51代替 `79a35251e502df7a2944f5c36fd8fd1619d101b2` はSHA-only・未読・未検証。P210・Clarify項目4未解決。詳細：[巡回533](patrol-533.md)。
 
 巡回534：Build P533報告 `4a0e1abb2e7d2471a53d9b8c5f46efbb8fbc9acf` は開始時Build ls-remoteと一致。6 lane本文およびP533分離B51代替refを照合し、parent/path/blob・再hash一致。読了後の前進なし。P210・Clarify項目4未解決。詳細：[巡回534](patrol-534.md)。
+
+巡回535：Build P534報告 `147e1ce0af9873992668eead97d2190fc48ff786` は開始時Build ls-remoteと一致。6 lane本文・parent・path/blob・再hash一致。P533分離B51代替ref `79a35251e502df7a2944f5c36fd8fd1619d101b2` は本文確認済みで、最新B51先端のparent。読了後の前進なし。P210・Clarify項目4未解決。詳細：[巡回535](patrol-535.md)。

@@ -4441,3 +4441,5 @@ Build前回SHAと開始時先端は一致。6レーン最新本文・parent/path
 巡回533：Build P532報告 `c72576b42cfac2a32db91d6d5de910081b0e2e50` は開始時ls-remoteと一致。6 lane本文・parent・path/blob・再hashを照合し、P532分離HQ/B51代替/商業/CORE 4 refを本文確認済みに更新。強化14不発。読了後B51代替 `79a35251e502df7a2944f5c36fd8fd1619d101b2` はSHA-only・未読・未検証。P210・Clarify項目4未解決。詳細：[巡回533](../returns/build-out/patrol-533.md)。
 
 巡回534：Build P533報告 `4a0e1abb2e7d2471a53d9b8c5f46efbb8fbc9acf` は開始時ls-remoteと一致。6 lane本文・parent・path/blob・再hashを照合し、P533分離B51代替refを本文確認済みに更新。読了後の前進なし。P210・Clarify項目4未解決。詳細：[巡回534](../returns/build-out/patrol-534.md)。
+
+巡回535：Build P534報告 `147e1ce0af9873992668eead97d2190fc48ff786` は開始時ls-remoteと一致。6 lane本文・parent・path/blob・再hashが一致。P533分離B51代替refは今回の最新refのparentで本文確認済み。読了後の前進なし。P210・Clarify項目4未解決。詳細：[巡回535](../returns/build-out/patrol-535.md)。
