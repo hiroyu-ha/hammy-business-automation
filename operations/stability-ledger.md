@@ -2812,3 +2812,4 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回529：返却Git文書6件の照合のみ。実行履歴・receipt・独立監査・宛先側照合・7日安定性の証拠ではなく、安定日数に算入しない。ChatGPT側定期job変更なし。詳細：[巡回529](../codex/returns/build-out/patrol-529.md)。
 巡回530：返却Git文書の照合のみ。job実行・receipt・独立監査・宛先側照合・7日安定性の証拠ではなく、安定日数に算入しない。ChatGPT側定期job変更なし。詳細：[巡回530](../codex/returns/build-out/patrol-530.md)。
 巡回531：返却Git文書の照合のみ。job実行・receipt・独立監査・宛先側照合・7日安定性の証拠ではなく、安定日数に算入しない。ChatGPT側定期job変更なし。後読B1 refは本文未検証。詳細：[巡回531](../codex/returns/build-out/patrol-531.md)。
+巡回532：返却Git文書の照合のみ。job実行・receipt・独立監査・宛先側照合・7日安定性の証拠ではなく、安定日数に算入しない。ChatGPT側定期job変更なし。後読4 refは本文未検証。詳細：[巡回532](../codex/returns/build-out/patrol-532.md)。

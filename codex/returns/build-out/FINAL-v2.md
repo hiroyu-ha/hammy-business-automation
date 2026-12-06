@@ -6462,3 +6462,7 @@ Patrol 529 report `637ab0223f7affd1439d32cc37b450e22dd701ef` matched the start-t
 ## Patrol 531 evidence update
 
 Patrol 530 report `c256e87f9b844cf13223781a8aae0223537c0283` matched start-time Build `ls-remote`. Six start-cutoff lane bodies and four later cutoffs were checked for parent/path/blob and blob rehash; all matched. After-read B1 `806d17426dac1a04b46743cbc048cfacb2cdfa24` is recorded SHA-only/unread/unverified. STOP/HOLD50 and unresolved evidence gaps remain unchanged. Details: [Patrol 531](patrol-531.md).
+
+## Patrol 532 evidence update
+
+Patrol 531 report `e11b8968288144bd1f2676dc080dbaa2e212d066` matched the start-time Build `ls-remote`. The six lane bodies and P531-separated B1 ref were body-verified; parent/path/blob and blob rehashes matched. Strong-14 was non-triggered. Four refs advanced after reading (HQ, B51 alternate, commercial, CORE) and remain SHA-only/unverified. STOP/HOLD50 and unresolved issues remain unchanged. Details: [Patrol 532](patrol-532.md).

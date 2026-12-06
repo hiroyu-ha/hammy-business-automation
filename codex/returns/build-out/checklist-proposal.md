@@ -2168,3 +2168,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回530：P529分離の3 ref本文照合を完了。依頼記載6 refと開始時実測後続6 refの本文・parent・path/blob・再hashを確認し全件一致。実読後の追加前進なし。P210・Clarify項目4等の未解決状態を維持。
 
 巡回531：開始時6 laneの本文・parent・path/blob・再hashを照合し一致。読了中に進んだHQ/B51代替/商業/COREも本文照合済み。読了後B1 `806d17426dac1a04b46743cbc048cfacb2cdfa24` はSHAのみ・未読・未検証。P210・Clarify項目4等は未解決維持。
+
+巡回532：指定6 lane本文・parent・path/blob・再hashを照合。P531で分離されたB1 ref本文も確認し解消。強化14不発。読了後のHQ/B51代替/商業/COREはSHAのみ・未読・未検証。P210・Clarify項目4は未解決維持。
