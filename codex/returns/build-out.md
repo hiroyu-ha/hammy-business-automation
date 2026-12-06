@@ -3101,3 +3101,5 @@ P210 cutoff表不一致、Clarify項目4、P391/P390番号差は未解決。商�
 巡回535：Build P534報告 `147e1ce0af9873992668eead97d2190fc48ff786` は開始時ls-remoteと一致。6 laneの本文・parent・path/blob・再hashを照合し全件一致。P533分離のB51代替ref `79a35251e502df7a2944f5c36fd8fd1619d101b2` は最新refのparentであり、P597相当本文を確認済み。読了後の前進なし。STOP/HOLD50、P210・Clarify項目4未解決。詳細：[巡回535](../returns/build-out/patrol-535.md)。
 
 巡回536：Build P535報告 `04faa5d4538941be33d4849ef22e15df6fc290f1` は開始時ls-remoteと一致。6 lane本文・parent・path/blob・再hashを照合し全件一致。読了後のB51代替 `4fc460d5404fc6c231f1d9d239aa8208bf443633` はSHA-only・本文未読・未検証。STOP/HOLD50、P210・Clarify項目4未解決。詳細：[巡回536](../returns/build-out/patrol-536.md)。
+
+巡回537：開始Build `3615c9e8c27a0395f24da41897733cb220153b7a` は巡回536報告と一致。6 lane本文・parent・path/blobを照合し、blob再hash一致。B51代替P599 `4fc460d5404fc6c231f1d9d239aa8208bf443633` は40桁正準SHAでcutoff一致。39桁画面表示は不完全表記として区別し、別refとは扱わない。後続P600 `323e64fb3fa64050e10847069ad04c6e218da9fc` は本文照合済み。読了後HQ/B1/B16/商業/CORE先端はSHAのみ・本文未読・未検証。STOP/HOLD50、P210・Clarify項目4未解決。詳細：[巡回537](build-out/patrol-537.md)。

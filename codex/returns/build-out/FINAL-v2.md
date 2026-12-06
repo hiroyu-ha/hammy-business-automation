@@ -6474,3 +6474,5 @@ Patrol 531 report `e11b8968288144bd1f2676dc080dbaa2e212d066` matched the start-t
 巡回535：Build P534報告 `147e1ce0af9873992668eead97d2190fc48ff786` は開始時Build ls-remoteと一致。6 lane本文・parent・path/blob・再hash一致。P533分離B51代替ref `79a35251e502df7a2944f5c36fd8fd1619d101b2` は本文確認済みで、最新B51先端のparent。読了後の前進なし。P210・Clarify項目4未解決。詳細：[巡回535](patrol-535.md)。
 
 巡回536：Build P535報告 `04faa5d4538941be33d4849ef22e15df6fc290f1` は開始時Build ls-remoteと一致。6 lane本文・parent・path/blob・再hash一致。読了後のB51代替 `4fc460d5404fc6c231f1d9d239aa8208bf443633` はSHA-only・未読・未検証として分離。P210・Clarify項目4未解決。詳細：[巡回536](patrol-536.md)。
+
+巡回537：Build P536報告 `3615c9e8c27a0395f24da41897733cb220153b7a` は開始時ls-remoteと一致。6 lane本文・parent・path/blob・再hash一致。B51指定P599の40桁SHA `4fc460d5404fc6c231f1d9d239aa8208bf443633` と後続P600 `323e64fb3fa64050e10847069ad04c6e218da9fc` の本文も確認。前回画面の39桁表記は不完全表示として扱い、SHAを推測補完せず40桁Git値を正準に記録。後着HQ/B1/B16/商業/COREはSHA-only・未検証。STOP/HOLD50、P210・Clarify項目4未解決。詳細：[巡回537](patrol-537.md)。

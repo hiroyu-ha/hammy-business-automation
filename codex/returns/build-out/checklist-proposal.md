@@ -2178,3 +2178,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回535照合記録：6 laneとP533分離B51代替refを本文・parent・path/blob・再hash照合し一致。B51代替最新先端はP533分離refを親とする後続本文も照合済み。読了後の前進なし。STOP/HOLD50、P210・Clarify項目4未解決。
 
 巡回536照合記録：6 laneの本文・parent・path/blob・再hashが一致。読了後のB51代替 `4fc460d5404fc6c231f1d9d239aa8208bf443633` はSHA-only・本文未読・未検証として分離。STOP/HOLD50、P210・Clarify項目4未解決。
+
+巡回537照合記録：Build先端と6 laneの本文・Git tuple・blob再hash一致を確認。B51代替P599 `4fc460d5404fc6c231f1d9d239aa8208bf443633` は40桁でls-remote一致。39桁画面表示との差は不完全表示と区別し、別refとは扱わない。後続P600本文照合済み。後着HQ/B1/B16/商業/COREはSHAのみ・本文未読・未検証。STOP/HOLD50、P210・Clarify項目4未解決。
