@@ -2859,3 +2859,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回555：6レーン返却本文・親・path/blob再hash照合と台帳反映のみ。P554分離のB51 `890b3435...` と商業 `45d48988...` の本文を確認済み化。読了後に進んだ商業 `6bc38534...` とB1 `3a9a89a5...` はSHA-only・本文未検証で安定性根拠に不算入。job実行・receipt・settings audit・宛先側独立照合・7日安定・実入金の証拠ではなく、安定日数・収益目標に算入しない。STOP/HOLD50維持。詳細：`../codex/returns/build-out/patrol-555.md`。
 
 巡回556：6レーン返却本文・parent/path/blob・blob再hashの照合と台帳記録のみ。P555分離のB1 `3a9a89a5...` と商業 `6bc38534...` を本文確認済みに更新。HQ P562の元画面報告は5レーン中4件の本部確認・代替1件未確認という差として限定記録し、5/5とはしない。job実行・receipt・settings audit・宛先側独立照合・7日安定・実入金証拠ではなく、安定日数・収益目標に算入しない。STOP/HOLD50維持。詳細：`../codex/returns/build-out/patrol-556.md`。
+
+巡回557：6レーン返却本文とB51代替P620相当後着本文のGit照合のみ。B1–15/代替元画面の独立再読は未確認。実入金、job実行/receipt、settings audit、独立QA、宛先側照合、7日安定の新証拠ではないため、安定日数・収益目標に算入しない。STOP/HOLD50維持、判定変更なし。詳細：`../codex/returns/build-out/patrol-557.md`。
