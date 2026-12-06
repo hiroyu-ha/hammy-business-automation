@@ -13828,3 +13828,13 @@ Windows原票11群を追跡した。返却様式 `codex/returns/core-windows-sen
 CMD1020は `BLOCKED` 維持。P433/P432不整合、P210 cutoff表不一致、Clarify項目4は未解決のまま。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回573）** Windows原票群1〜11の受領・群別照合と「取得5群」記載の一次根拠、CMD1020原本・attestation・issuer ACK・拒否execution原票・receiver側確認、P433/P432の権威根拠、P210 cutoff訂正原典、Clarify項目4の訂正原典・commit/private refs、P466/HQ独立証跡と記載差の説明原典、owner/claim・業務原票・receipt/QA、B51通常lane、商業P386・tracker正本/custodian/照合日、既存7 jobの履歴・監査・独立照合・7日安定記録。
+
+## 巡回574 — P573照合とWindows原票の一次資料確認
+
+開始時の `git ls-remote origin refs/heads/codex/core-return` 実測先端 `11515c7815cb4e1305f459f202e38f6657c14a1d` は巡回573の報告SHAと一致した。fetch後のGit実体でP573 commit `11515c7815cb4e1305f459f202e38f6657c14a1d`、親 `f04c3f201147d5207a523e5a97b9f29d9496b624`、変更path `codex/returns/core.md`、同commit時点のpath blob `e8d103fd88124aec8e23c5c2d722efa54e881b97`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>` を確認した。報告SHAと実測先端・Git実体は照合一致した。
+
+Windows原票11群について、返却様式 `codex/returns/core-windows-send-set/03-返却様式.csv` は群1〜11すべて `not retrieved`。HQ受入記録様式 `04-HQ受入記録様式.csv` は空のテンプレートで、記入済み受領記録はない。キットREADMEとbundle READMEは手順書・空様式のみであり、原票は未到着／本作業内で未生成と記載している。レポジトリ内を `core.md` の巡回記録を除いて「取得5群」等で検索したが、それを裏付ける独立した一次原票・receiptは見つからなかった。したがって群1 S01 deployment manifest/実bytes — `Not retrieved`; 群2 `stage0_runs` 2周期 — `Not retrieved`; 群3 System/Application events — `Not retrieved`; 群4 verify issues/collection JSON/event・Action — `Not retrieved`; 群5 queue data/traceback/source/schema — `Not retrieved`; 群6 receiver verifier/source/version/issuer execution log — `Not retrieved`; 群7 CMD1020 rev3 local original — `Not retrieved`; 群8 CMD2342 original/issuer hash/body bytes — `Not retrieved`; 群9 claim・owner records — `Not retrieved`; 群10 FLEET-to-job/process mapping — `Not retrieved`; 群11 per-file retrieval metadata/private manifest・receipt/trust anchor — `Not retrieved`。受領数・群別照合は未確認・未了。「取得5群」記載との食い違いは未解決のまま保持し、推測で解消しない。
+
+CMD1020は `BLOCKED` 維持。P210 cutoff表不一致とClarify項目4は未解決のまま。STOP・HOLD50維持。対外送信なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回574）** Windows原票群1〜11の受領・群別照合、「取得5群」記載の一次根拠、CMD1020根拠資料、P210 cutoff訂正原典、Clarify項目4の訂正原典。
