@@ -13369,3 +13369,13 @@ Windows原票11群は本巡回でもすべて `Not retrieved`。群1 S01 deploym
 CMD1020は `BLOCKED` 維持。P433/P432不整合、P210 cutoff表不一致、Clarify項目4は根拠原典が未取得のため未解決のまま。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回528）** Windows原票群1〜11、private manifest/receiptと群別受領記録、「取得5群／未取得6群」差の一次根拠、各群の取得metadata、CMD1020原本・attestation・issuer ACK・拒否execution原票・receiver側確認、P433/P432の権威根拠、P210 cutoff訂正原典、Clarify項目4の矛盾解消根拠・訂正commit/private refs、P391/P390・P466/HQ記載差、独立業務原票・receipt/QA、B51通常レーン資料、商業P386・tracker証跡、既存7 jobの履歴・監査・独立照合・7日安定記録。
+
+## 巡回529 — P528完了本文の照合と原票追跡
+
+開始時の `git ls-remote origin refs/heads/codex/core-return` 実測先端 `c12932919f49999bbea42db9fdd61aa467623a3b` は、巡回528の報告SHAと一致した。P528の完了本文を実読し、Git実体ではcommit `c12932919f49999bbea42db9fdd61aa467623a3b`、親 `ac16e289f4e9862bba794294df477fa49919d72a`、変更path `codex/returns/core.md`、同commit時点のpath blob `85b208eeea76d9d9291804804fd0b765c2cce214`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>` を確認した。P528本文の開始先端 `ac16e289…` はその本文が照合したP527報告SHAであり、今回実測したP528先端 `c1293291…` と区別した。
+
+Windows原票11群は全群 `Not retrieved`。群1 S01 deployment manifest/実bytes — `Not retrieved`; 群2 `stage0_runs` 2周期 — `Not retrieved`; 群3 System/Application events 2周期 — `Not retrieved`; 群4 verify issues/collection JSON/event・Action — `Not retrieved`; 群5 queue data/traceback/source/schema — `Not retrieved`; 群6 receiver verifier/source/version/issuer execution log — `Not retrieved`; 群7 CMD1020 rev3 local original — `Not retrieved`; 群8 CMD2342 original/issuer hash/body bytes — `Not retrieved`; 群9 claim・owner records — `Not retrieved`; 群10 FLEET-to-job/process mapping — `Not retrieved`; 群11 per-file retrieval metadata/private manifest・receipt/trust anchor — `Not retrieved`。受領数・群別照合は未確認・未了で、各群のhash/size/取得UTC/run-cycle/execution ID/snapshot-mappingも未確認。「取得5群／未取得6群」の記載と全群Not retrievedの差を説明する一次原票・receiptは未取得であり、食い違いは未解決のまま保持する。取得群を推測しない。
+
+CMD1020は `BLOCKED` 維持。P433/P432不整合、P210 cutoff表不一致、Clarify項目4は訂正根拠原典が未取得のため未解決のまま。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回529）** Windows原票群1〜11、private manifest/receipt・群別受領記録・取得metadata、「取得5群／未取得6群」差の一次根拠、CMD1020原本・attestation・issuer ACK・拒否execution原票・receiver側確認、P433/P432の権威根拠、P210 cutoff訂正原典、Clarify項目4の矛盾解消根拠・訂正commit/private refs、P391/P390・P466/HQ記載差、独立業務原票・receipt/QA、B51通常レーン資料、商業P386・tracker証跡、既存7 jobの履歴・監査・独立照合・7日安定記録。
