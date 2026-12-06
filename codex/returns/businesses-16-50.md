@@ -16711,3 +16711,35 @@ Windows原票群1–11とCMD1020、独立業務原票、B51通常lane、Commerci
 独立業務原票、B51通常lane、Commercial P386とtracker/custodian/公式照合日、Windows原票群1–11/CMD1020、「取得5群」記載の一次根拠、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録も未取得または未確認。STOP・HOLD50維持。対外送信・応募・投稿・納品、ChatGPT側定期jobの変更・新規作成・再有効化、判定変更・PASS格上げは行っていない。未取得情報は推測で補っていない。
 
 **やりのこしたことは？（巡回551相当）** HQ P427の独立原票・owner/claim/receipt/QA、P454本文の独立実読範囲、P466のHQ独立証跡・完全SHA収載・訂正原典、P514/P513開始SHA差の独立測定原典、P210 cutoff表不一致とClarify項目4の訂正原典、番号・SHA差の権威根拠、独立業務原票、B51通常lane、Commercial P386とtracker/custodian/公式照合日、Windows原票群1–11/CMD1020および「取得5群」の一次根拠、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録が残る。
+
+## 巡回552 — 巡回551本文の自己点検と後着cutoff照合
+
+### 前回本文と開始時先端
+
+開始時の `git ls-remote origin refs/heads/codex/businesses-16-50-return` 実測先端 `914fed04cc5bda8bd22e431fabf21c3fc6a5df53` は巡回551相当の報告SHAと一致した。実測後にfetchし、巡回551のcommit `914fed04cc5bda8bd22e431fabf21c3fc6a5df53`、parent `b4f915b8ab2365f80135946b528f10cd9eaf5cfe`、subject `Record patrol 551 reconciliation`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、変更path `codex/returns/businesses-16-50.md`、commit時blob `537609886d019e014f84433027d704a0a27e70f0` を照合した。前回本文の報告SHA・Git metadata・path/blobに不一致はなかった。
+
+### 後着cutoffの本文・Git実体
+
+以下は作業中に測定してfetchした関係refであり、開始時の自部門先端とは別cutoffである。本文、親commit、subject、path/blobを確認し、別laneの言及をHQの独立検証に読み替えていない。
+
+| lane / cutoff | commit / parent / subject | path / 同commit時blob | 点検結果 |
+|---|---|---|---|
+| Build P533 | `4a0e1abb2e7d2471a53d9b8c5f46efbb8fbc9acf` / `c72576b42cfac2a32db91d6d5de910081b0e2e50` / `Aggregate patrol 533 lane returns` | `codex/returns/build-out.md` / `7d74cab9b0585554e81a9622ff284018d59800ab` | P532の照合と残件を集約。P210/Clarify #4、P466/HQ根拠、独立証跡は未解決。 |
+| HQ P540 | `32a20da188a35059d24191eb44054b0c41b6a914` / `ef2c77ce2daf1539656c40a4904e8b44b4c0256a` / `Record HQ patrol 540 verification` | `codex/returns/hq.md` / `a6d8e00e715da725b9da42ef3c508f7123d92ac2` | HQ/Build cutoff差とP466/HQ収載差の権威根拠なし。P210・Clarify #4も未解決。 |
+| 事業1–15 P550 | `27dd46054f93cffddf15f4c5ed5253801fc481a6` / `c87f568686a1c2c1dcbe3de154dbc21c1536277f` / `Record patrol 550 P466 HQ follow-up` | `codex/returns/businesses-1-15.md` / `8bab22fc481b8b7ee0f0976e9abd3f2df465a72d` | HQ P538文書にP466完全SHAがないとの追跡を継続。別lane記載はHQ確認にしない。 |
+| B51代替 P596 | `79a35251e502df7a2944f5c36fd8fd1619d101b2` / `40953186a6adc7967a2b38ed2ec7ada7d24ba953` / `Record businesses 51–100 patrol 596 verification` | `codex/returns/businesses-51-100.md` / `a5bd9d0965c80f78e804876e8d3727e2925d06b4` | 代替laneの記録のみ。通常laneの更新・独立原票とは扱わない。 |
+| Commercial P541 | `2b965a9dd05c593f58c98748f0bf8dcf39976aa0` / `b31db2ce6fca8aba764cc32953138fe15f480a52` / `Record patrol 541 reconciliation` | `codex/returns/commercial.md` / `68f6b44eedc59e4bc6032794ba921b140eed3116` | P386未検証。公式照合日、正規tracker/custodian、独立業務原票は未取得。 |
+| CORE P563 | `1f090d56910e68d1b1f176069e1c5709efc5b345` / `faf67506257617408cde97e809c67826dda6ad9b` / `Record patrol 563 evidence reconciliation` | `codex/returns/core.md` / `e562a2df4ee42620ce3046c47e367797485400ca` | Windows原票群1–11はNot retrieved、CMD1020はBLOCKED。「取得5群」の裏付けも未取得。 |
+| Clarify固定ref | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / `ccc8589c4e5fc772719e2d57dea8f46864193343` / `Clarify fixed history branch and tip` | `codex/returns/02-history-jobs-cmd1020.md` / `5fdb5184cf707299728e1dd0c491df254c274f7a` | ref不変。項目4の訂正原典は未確認。 |
+
+### 継続する未確認事項・自己点検結果
+
+- **HQ P427**：独立原票、owner/claim、receipt/QAの裏付けは未確認・未解決。
+- **P454**：本文の独立実読範囲を裏付ける原典・記録は未確認・未解決。
+- **P466**：HQ側独立検証証跡、完全SHAの権威ある収載根拠、記載差の訂正原典は未確認・未解決。
+- **P514/P513開始SHA差**：独立測定原典・ログは未確認・未解決。値の採用や訂正はしていない。
+- **P210 cutoff表不一致／Clarify項目4**：訂正原典なしで未解決。
+
+独立業務原票、B51通常lane、Commercial P386/tracker/custodian/公式照合日、Windows原票群1–11/CMD1020と「取得5群」記載の一次根拠、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録は未取得または未確認。STOP・HOLD50を維持した。対外送信・応募・投稿・納品、ChatGPT側定期jobの変更・新規作成・再有効化、判定変更・PASS格上げは行っていない。未取得を推測で補っていない。
+
+**やりのこしたことは？（巡回552相当）** HQ P427の独立原票・owner/claim/receipt/QA、P454本文の独立実読範囲、P466のHQ独立証跡・完全SHA収載・訂正原典、P514/P513開始SHA差の独立測定原典、P210 cutoff表不一致とClarify項目4の訂正原典、番号・SHA差の権威根拠、独立業務原票、B51通常lane、Commercial P386とtracker/custodian/公式照合日、Windows原票群1–11/CMD1020と「取得5群」の一次根拠、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録が残る。
