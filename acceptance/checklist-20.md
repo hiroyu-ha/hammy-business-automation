@@ -733,3 +733,4 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回506：6 cutoff返却のGit本文・parent・path/blobを確認。巡回505で分離されたB1/B16/B51代替/商業/COREの5 refも本文確認済み。読了後前進なし。P210とClarify #4は未解決、判定変更なし。詳細：[巡回506](../codex/returns/build-out/patrol-506.md)。
 
 巡回507：6 cutoff返却をGit本文・parent・path/blobで照合。前回分離の5 refを本文確認済み。事業16–50 P524はP506完了後に作成されたrefとして、今回のcutoff本文照合にも含めた。読了後前進なし。P210・Clarify #4未解決、判定変更なし。詳細：[巡回507](../codex/returns/build-out/patrol-507.md)。
+巡回508：6レーン締切のcommit/parent/path/blobとblob再hashを照合。巡回507で分離された5後着refは今回締切本文で確認済み。読了後前進のHQ・B51代替・商業3 refはSHAのみ・本文未読・未検証として分離し、受入証拠に算入しない。STOP/HOLD50・未解決事項を維持。詳細：`codex/returns/build-out/patrol-508.md`。

@@ -4397,3 +4397,4 @@ Build前回SHAと開始時先端は一致。6レーン最新本文・parent/path
 巡回506：Build先端 `885172a20374dd8dbc81f8f1fa397f3f3faea794` と巡回505報告は一致。6 lane cutoffのGit tuple/blobを照合し、前回分離の後着5 refを本文確認済みに更新。読了後前進なし。STOP/HOLD50、P210・Clarify #4未解決。詳細：[巡回506](../returns/build-out/patrol-506.md)。
 
 巡回507：Build先端 `5ae0ddf5565175cb04933bf95bd3d39b996c85bb` と巡回506報告は一致。6 lane cutoffのGit tuple/blobと再hashを照合し、後着refを含む前回未検証5件の本文を確認。P524もP506完了後のrefとして照合済み。読了後前進なし。STOP/HOLD50、P210・Clarify #4未解決。詳細：[巡回507](../returns/build-out/patrol-507.md)。
+巡回508：開始Build `8e6c3cac9da17b53de48918f5d0188b5da72bd89` は巡回507報告と一致。6レーン本文・親・path/blobを照合しblob再hash一致。巡回507で分離されたB1/B16/B51代替/商業/COREの5 refは本文確認済み。読了後HQ `20b07ee28ded7a73d358da588f9d6d1e24c96e08`、B51代替 `4ed1181b25e53c6fbaed603016ee8a9766c284ff`、商業 `ae1e420b44e4e1bb93976bcaf1f22d4154cb693e` は未検証。P210・Clarify #4未解決。詳細：[巡回508](../returns/build-out/patrol-508.md)。

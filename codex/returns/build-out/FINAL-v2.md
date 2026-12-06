@@ -6414,3 +6414,4 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回506照合：6 cutoffのGit tuple/blobと再hashを確認し、巡回505で分離された後着5 refの本文を照合済みに更新。P566（14:17:19 JST）とBuild P503（14:19:36 JST）のP563訂正記録は時点差で整合。読了後前進なし。P210・Clarify #4未解決、判定/PASS変更なし。詳細：[巡回506](patrol-506.md)。
 
 巡回507照合：6 cutoffのGit tuple/blobと再hashを確認。巡回506で分離された5 refを本文確認済みに更新。事業16–50 P524はP506完了後の後着であり、今回の締切としても本文を照合した。読了後前進なし。P210・Clarify #4未解決、判定/PASS変更なし。詳細：[巡回507](patrol-507.md)。
+巡回508：開始Build `8e6c3cac9da17b53de48918f5d0188b5da72bd89` は巡回507報告と一致。6 laneの返却本文・parent・path/blob・再hashを照合。巡回507後着として分離されていたB1/B16/B51代替/商業/COREの5 refは今回本文確認済み。読了後HQ `20b07ee28ded7a73d358da588f9d6d1e24c96e08`、B51代替 `4ed1181b25e53c6fbaed603016ee8a9766c284ff`、商業 `ae1e420b44e4e1bb93976bcaf1f22d4154cb693e` はSHA-only・本文未検証。P210 cutoff表不一致・Clarify項目4未解決、STOP/HOLD50維持。詳細：[巡回508](../codex/returns/build-out/patrol-508.md)。
