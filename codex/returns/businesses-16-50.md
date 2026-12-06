@@ -17762,3 +17762,36 @@ identityを `LPアトリエハマ <lpatorieham@gmail.com>` に設定。fetch前�
 HAMMY-MONEY-001を維持。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。mainへの直接pushなし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得は推測で補っていない。同一取引IDで結ばれた受注・制作・納品・入金および本人労力の証跡がないため、月5万円/月20万円の達成時期は算定しない。
 
 **やりのこしたことは？（巡回578相当）** 正式なHQ台帳custodian（実名・担当ID・権限・照会経路）、canonical正本locator/revision/cutoff、B20 row/key、U1/U2の定義・期間・record ID・保存先・担当/権限・原本/native export・receiptを原典で取得すること。ファイルownerアカウントは確認したがcustodianとは未認定。内部照会文は未送信。P210 cutoff表不一致とClarify項目4も未解決。
+
+## 巡回579 — B20 custodian・正本・U1/U2原典の再照合
+
+### 前回578本文と開始先端
+
+開始時に設定したidentityは `LPアトリエハマ <lpatorieham@gmail.com>`。fetch前に `git ls-remote origin refs/heads/codex/businesses-16-50-return` を再実測し、先端 `b3e65ab749a416f1221162400086a8776c42ae02` は前回578相当の報告SHAと一致した。その後に同ブランチをfetchした。
+
+前回578 commitはSHA `b3e65ab749a416f1221162400086a8776c42ae02`、parent `2359a48adf12df3b4ab5d18e3e47896806738db6`、subject `Record patrol 578 B20 custodian lookup`。author/committerは指定identityで、対象pathは `codex/returns/businesses-16-50.md`、tree blobは `255fd9573d3898d53b27cbd2fb1dcc9fd5c9ddde`。commit署名状態は `N`（暗号署名なし）で、署名済みとは扱わない。578本文では4ファイルのDrive file owner表示を確認したが、HQ台帳custodianの任命・職務権限の証拠ではないと切り分けていた。
+
+### 追加の原典・メタデータ確認
+
+1. **HQ Master v42候補** `20261128_1645_HQ_MASTER_DELTA_v42_E承認入力結合と取引受入`（Drive ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`）は、578記録の版より更新されていた。今回取得メタデータの更新時刻は `2026-12-06T19:51:01.953Z`、本文取得revisionは `AHj4eMTO8o8VuRDhFVVfeC9jjmK61Iwfgq0DnCm0EsgEIUmPTpjnE6RLeCZt8Vgu3ZOrfJJdpr7FLkbhk_3M_6SDw6qarN_DVDGsMQtTT-o`。更新後の本文を再取得しB20/U1/U2/custodian/台帳関連箇所を確認したが、HQ台帳custodianの実名・担当ID・権限、canonical正本の指定、B20 row/key、U1/U2の対応を確定する新しい証跡は取得できなかった。v42候補の存在・更新・revisionは確認済みだが、正本であることは未確認。
+2. **Drive ownershipの再確認**：HQ v42、事業進捗ダッシュボード（ID `1-GZKgzsssMqKcKkQQQM6GpXBkHB34zm5e6VyUdjajIw`）、共通索引v99（ID `1ImK31x5jcBT0Nc1qVlFWMDpr5PtZi3Rk`）、匿名・非本番QAシート（ID `1344rEK5WPaVQu380YBOiah32zkMdxazz8L7aQosTFow`）のmetadataでは、いずれも `hiroyu.hama@gmail.com`、表示名 `ha ma`、role `owner`。これは各ファイルの所有者情報であり、HQ台帳custodianの任命・担当権限・照会経路の証明ではない。
+3. **コメント・メール・連絡先**：上記4ファイルのDriveコメント取得結果はいずれも0件。アクセス可能なGmailで `from:hiroyu.hama@gmail.com (B20 OR "事業20")` と `("U1:X151" OR "事業20" "U2")` は0件。`custodian OR owner-claim OR WBS`検索で得た3通はB20担当任命やU1/U2原票の証跡ではなかった。Google Contactsの完全一致検索は `otherContacts` の `hi ha` を返したが、連絡先詳細取得は404で、Driveの表示名 `ha ma` とも一致しない。いずれも正式な氏名・職員ID・権限の根拠に採用しない。これらの検索結果はアクセス可能な範囲に限られ、記録不存在の証明ではない。
+4. **U1/U2の識別**：本文中の `U1:X151` はシート範囲表記であり、U1の原票IDではない。U2の正式な対応も未取得。原票の正式名称・期間・immutable record ID・格納先/source system・登録owner/取得担当と権限・原本/native export・受領receiptはいずれもUNKNOWN/Not retrieved。正本locator/revisionとB20 row/keyも未確定。
+
+| 必要項目 | 579時点の状態 | 未取得の一次証跡 |
+|---|---|---|
+| HQ台帳custodianの正式実名・担当ID・権限・照会経路 | UNKNOWN。Drive file ownerや不一致の連絡先表示からは認定しない。 | 現行の任命/担当・権限割当原典、検証可能な担当ID、職務範囲と正式照会経路。 |
+| canonical goal/WBS・owner-claim台帳locator/revision/cutoff、B20 row/key | UNKNOWN。v42候補のID/revisionは得たが正本指定とrow/key対応は未取得。 | 正本指定の原典、locator/revision/cutoff、B20 row/keyと来歴の対応。 |
+| U1・U2各原票（正式名・期間・record ID・保存先・担当/権限・原本/receipt） | どちらもUNKNOWN/Not retrieved。`U1:X151`はセル範囲で原票IDではない。 | U1/U2定義とB20 row/keyからsource recordへ結ぶ対応原票、native export/原本・receipt、取得担当IDと権限。 |
+
+### 内部照会案と状態
+
+内部照会案は下書きのみ。宛先の正式担当関係を確認できていないため送信していない。
+
+> 事業20の照合に必要な現行goal/WBSまたはowner-claim台帳の正本locator（Drive ID/path、revision、cutoff）と、管理custodianの正式氏名・担当ID・権限範囲・照会経路をご提示ください。B20 row/keyと来歴、U1/U2それぞれの正式名称・対象期間・immutableな原票ID・保存先/source system・登録owner・取得担当ID/権限、原本/native exportと受領receiptの所在も分けてご教示ください。`U1:X151`のようなセル範囲は原票IDとは区別します。未登録・未保有の項目はその旨を明示してください。変更・外部送信・本番操作を依頼するものではありません。
+
+**前進状況：** HQ v42の更新revisionを再取得し、Drive owner、コメント、アクセス可能なメール、連絡先の結果を突き合わせたが、確認できたのはファイル所有権と文書revisionまでで、担当者・正本・B20/U1/U2の実体を確定する状態変化はない。Drive ownerの表示名とContacts表示名も食い違い、本人確認・担当IDの証跡がない。阻害物はcustodian任命/権限原典、canonical台帳とB20 row/key、U1/U2対応原票および原本/receiptの未取得。照会案は未送信。
+
+STOP・HOLD50を維持。対外送信・応募・投稿・納品なし。ChatGPT定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得を推測で補っていない。実取引・入金・本人労力の証跡がないため、売上到達時期は算定しない。
+
+**やりのこしたことは？（巡回579相当）** HQ台帳custodianの正式実名・担当ID・権限・照会経路、canonical正本locator/revision/cutoffとB20 row/key、U1/U2別の正式名称・期間・原票ID・格納先・担当/権限・原本/native export・receiptを一次証跡で取得すること。照会案は未送信。P210 cutoff表不一致とClarify項目4も未解決。
