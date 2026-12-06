@@ -17347,3 +17347,39 @@ STOP・HOLD50を維持。対外送信・応募・投稿・納品、B04価格/商
 **前進した項目：** Drive検索と最新HQ/B04/横断資料のrevision・本文locatorを再確認し、停止点を「一次原票と現任提示者を接続範囲内で取得できず、保管者名も未特定」と具体化した。価格比較の別サービス記載をB04承認根拠から分離。**要求原票取得：0件。**
 
 **やりのこしたことは？（巡回583）** B04価格決裁票、氏名付き現任商品責任者割当台帳、価格承認権限表とB04承認receipt、`naad33c3ea259` owner/claim/edit権限receipt、原票提示担当者名と各原票ID/版/hash/locator。P466完全SHAを記したHQ直接確認receipt・path/blob・担当者名。P210/Clarify項目4の訂正原典、HAMMY-MONEY-001の入金と本人労力を示す同一取引ID証跡。
+
+## 巡回584 — B04原票群とP466直接確認の再判定
+
+### 前回完了・開始先端照合
+
+作業開始時の `git ls-remote origin refs/heads/codex/businesses-1-15-return` 実測 `cffda6df406cdd22fe667c4a115c08199f53d792` は巡回583の報告SHAと一致。照合後にfetchし、巡回583本文を実読した。前回commit `cffda6df406cdd22fe667c4a115c08199f53d792`、parent `b9f956fddc5d068a49536732d7e8c18f9367d737`、subject `Record patrol 583 B04 evidence blockers`。Git identityは `LPアトリエハマ <lpatorieham@gmail.com>` に設定し、commit前に `git log --show-signature` で直近commit署名状態 `N`（署名なし）を確認。
+
+### 最新HQ返却とDrive B04関連資料
+
+| 資料 | 今回確認した版・locator | 今回の本文照合 |
+|---|---|---|
+| HQ返却 `codex/returns/hq.md` | `codex/hq-return` HEAD `5f0207e97e4bdafc6873f9e3b62b5dc39cac564e`（P573）、parent `0bda0b16bbb40930286c4766c8644cfbcc509563`、subject `Record patrol 573 independent verification`、blob `84dd0ae6075e9ebadc49538d86a94bcfb7ac5660` | 本文2,011,232文字。P466短縮表記181件、完全SHA `7f08c992717167018f2f34c66b2cfe5828b7b1db` は0件。抽出本文SHA-256 `30c39df3b1a3768b10724394870390b1995afd709e202a64ffd78c4dcb6f201e`。完全SHA付きHQ確認receipt/path/blob/記録者の記載なし。 |
+| HQ master v42 `20261128_1645_HQ_MASTER_DELTA_v42_E承認入力結合と取引受入` | Drive ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`、revision `476`（modified `2026-12-06T20:44:00.593Z`）、Docs index `513528–514274`・`679725–680313` | 今回取得段落連結723,072文字、P466/完全SHAとも0件。3万〜5万円はCoconala別サービス `4518944` 等の比較・条件付き試算でB04承認ではない。後段はB04現owner/claim、媒体接続、取引原票未取得のまま。Drive Docs応答に本文hashなし。 |
+| B04 master v29 `20261128_0345_HQ_MASTER_DELTA_v29_B04私的採用候補` | Drive ID `1Yh87B39KAuc06d_xR5U2nXWFZn8k_LgxbEJ6TezwClw`、revision `78`（modified `2026-12-05T23:05:38.372Z`）、Docs index `117381–117955` | `naad33c3ea259`の既存¥980記事、提供境界、owner/claim・note編集接続が未取得との記載を再読。氏名付き現任責任者・価格承認者・receiptなし。本文118,834文字、P466/完全SHAとも0件。Drive Docs応答に本文hashなし。 |
+| Cross-portfolio audit overlay v81 | Drive ID `1ENyvkezDJJZXmyDb0-S3u7_0_kyyLqnF-a8lNvCH_xY`、revision `243`（modified `2026-12-06T21:07:05.646Z`）、Docs index `594138–594575` | 正規owner/claim・編集接続後に既存記事ID、980円、無料/有料境界と既購入者権利を確認する工程を記載。別担当の横断記録であり、承認原票・owner receiptではない。 |
+
+Drive検索語は「B04価格承認原票」「B04現任商品責任者」「naad33c3ea259 owner claim receipt」「7f08c992717167018f2f34c66b2cfe5828b7b1db」。独立原票は結果に出ず、商品責任者名と完全SHAの完全一致検索は各0件。owner/claim検索は参考master・引継ぎ資料等を返すがreceiptそのものではない。所在候補のHQ folder `1eeNU2cijLwcTHSSQ8U7BF3WQjJQL3Va6` は直接一覧の先頭100件を確認し、HQ/B04資料を確認した。`next_page_token` が残るため全件一覧・全所在を網羅したとは扱わない。参照Driveファイルの所有者・作成者を、原票保管者や決裁権限者に読み替えない。
+
+### 取得可否・不足原票と停止点
+
+| 対象 | 今回の結論 | 未取得時に要る原票・保管役割・所在候補／停止点 |
+|---|---|---|
+| B04価格承認原票 | **未取得 / UNKNOWN**。原票ID・版・hash・locatorなし | 商品/版/提供範囲/価格/根拠/承認者/承認日/承認結果を一体で示す「B04価格決裁票/価格承認receipt」。提示元候補はHQ商品価格決裁記録の現行保管役割。個人名・記録IDは取得資料にない。所在候補はHQ/B04 masterと同じfolder `1eeNU2cijLwcTHSSQ8U7BF3WQjJQL3Va6` 内の決裁原本・価格台帳だが、実在は未確認。 |
+| 現任商品責任者 | **未取得 / UNKNOWN**。任命・現行割当recordなし | 氏名、B04対象、職責、有効期間を示す「商品責任者割当台帳/任命receipt」。提示元候補はHQ商品割当台帳の管理役割。誰が現保管者か、個人名、台帳locatorがないため未特定。 |
+| 価格承認者 | **未取得 / UNKNOWN**。権限表・B04決裁履歴なし | 現行「価格決裁権限表」とB04固有の「価格承認履歴/receipt」。氏名、対象価格、日付、結果が必要。提示元候補はHQ決裁権限・承認履歴の管理役割。現行責任者名も該当原票も検索結果にないため停止。 |
+| 販売ページowner/claim receipt | **未取得 / UNKNOWN**。`naad33c3ea259`対応receiptなし | 正規noteアカウント・現owner・claim範囲/期間・編集接続・確認日時を結ぶ「記事owner/claim/編集権限receipt」。提示元候補は正規note account ownerまたは媒体権限管理役割。記事claimを実証する画面/台帳・アカウント名・個人名がなく、参照masterの作成者やfile ownerから補えない。 |
+| 原票提示担当者 | **未取得 / UNKNOWN**。氏名入り提示者記録なし | 「原票保管・提示担当者一覧」または各原票の現行記録管理者欄。価格決裁、商品割当、媒体権限それぞれの保管役割は推定できても、誰が現に持つかを示す資料がなく、名前を特定できない。 |
+| P466 HQ直接確認 | **未取得 / 未確認** | P573最新HQ returnは短縮P466を181件含むが完全SHAは0件。HQ master v42も0件。完全SHA、Git path/blob、HQ確認者を結ぶ直接照合receiptがなく、HQ記録管理者名も取得できていない。 |
+
+従って止まっている具体点は、接続可能なDrive/HQ本文で参照masterと未完了記載は読める一方、一次決裁・割当・媒体claim原票と現保管者/提示担当者の記録が見つからず、個人へ帰属させる根拠もないこと。必要原票の所在候補は記録したが、実在・保管者・アクセス権は未確認。対外照会は行っていない。
+
+STOP・HOLD50を維持。対外送信・応募・投稿・納品、B04価格・商品・ページ・権限の変更、ChatGPT定期jobの変更/新規作成/再有効化、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。
+
+**前進した項目：** HQ返却をP573まで更新して完全SHAを再照合し、B04のDrive現行参照版と検索結果を再読。原票ごとに必要書類・保管役割・候補所在・提示者不明の理由を整理した。**取得できた要求原票：0件。**
+
+**やりのこしたことは？（巡回584）** B04価格決裁票、現任責任者割当台帳、価格承認権限表とB04承認履歴、`naad33c3ea259` owner/claim/edit receipt、各原票の実保管者・提示者名とID/版/hash/locator。P466完全SHA付きHQ直接確認receipt・Git path/blob・記録者。P210/Clarify項目4の訂正原典と、HAMMY-MONEY-001の入金・本人労力を結ぶ同一取引ID証跡。
