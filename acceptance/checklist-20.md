@@ -750,3 +750,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回519：P518で分離された6 refの本文を含む6レーン本文・parent・path/blob・再hashを照合。読了後のB51代替 `88a8e4b0b7f37098db27e5305526ac288fb2857a` と商業 `3a7fbd866b13b33d170ef8d169ef10645c92216a` は本文未読・未検証。STOP/HOLD50維持、P210・Clarify項目4未解決。詳細：`codex/returns/build-out/patrol-519.md`。
 巡回519コミット前測定でHQ `a225787a945f2113c2ad422efa0a7a3c273f3f57`・事業1–15 `fd5b3a5e2ee9cd6daa63b0c9e8ba569fc7989383`・CORE `6e13d7be2b4bb918025aefa4ffeecf34c79fc4c5` も進行。SHAのみ・本文未読・未検証。
 巡回519最終測定で事業16–50 `2ba1df71df0c2312281f511afa06821883cc7df2` への進行も確認。SHAのみ・本文未読・未検証。
+
+巡回520：6 laneおよびP519分離6 refの本文・parent・path/blob・blob再hashを照合。独立業務原票の追加確認なし。コミット準備時の後着6 ref（HQ `e6d742f36d9de558729c4338a34acf5608c5eab2`、B1 `c21f563807745f5ce9bfceb6cd14e3d12cb42054`、B16 `97d9fad20f57fb9a4936fb2a9360e9997fb0f342`、B51代替 `2c28fb6c39dc1f3b2a511875875301974f25ea2d`、商業 `8fcdd73dbed67cf1b84b185c4f67ecca229b1b53`、CORE `a8bbe7ead72568b18c9fb88fd4e9dda6f93fec32`）はSHAのみ・本文未検証として分離。STOP/HOLD50維持、P210・Clarify項目4未解決。詳細：`codex/returns/build-out/patrol-520.md`。

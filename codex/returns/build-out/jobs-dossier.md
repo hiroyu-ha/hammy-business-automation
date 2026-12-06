@@ -2736,3 +2736,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回519：Git上の6 lane返却本文照合のみ。ChatGPT側定期jobの変更なし。実行履歴・receipt・独立監査・宛先側照合・7日安定性の新証拠ではなく、安定日数加算なし。読了後のB51代替 `88a8e4b0b7f37098db27e5305526ac288fb2857a` と商業 `3a7fbd866b13b33d170ef8d169ef10645c92216a` はSHAのみ・本文未検証。詳細：[巡回519](patrol-519.md)。
 巡回519コミット前測定でHQ `a225787a945f2113c2ad422efa0a7a3c273f3f57`、事業1–15 `fd5b3a5e2ee9cd6daa63b0c9e8ba569fc7989383`、CORE `6e13d7be2b4bb918025aefa4ffeecf34c79fc4c5` も進行。SHAのみ・本文未検証でjob証拠・安定日数に不算入。
 巡回519最終測定で事業16–50 `2ba1df71df0c2312281f511afa06821883cc7df2` へのref進行も確認。SHAのみ・本文未検証でjob根拠・安定日数に不算入。
+
+巡回520：Git上の6 lane返却本文とP519分離6 refを照合。ChatGPT側定期job変更なし。実行履歴・receipt・独立監査・宛先側照合・7日安定性の新証拠ではなく、安定日数に算入しない。コミット準備時に進んだHQ `e6d742f36d9de558729c4338a34acf5608c5eab2`、B1 `c21f563807745f5ce9bfceb6cd14e3d12cb42054`、B16 `97d9fad20f57fb9a4936fb2a9360e9997fb0f342`、B51代替 `2c28fb6c39dc1f3b2a511875875301974f25ea2d`、商業 `8fcdd73dbed67cf1b84b185c4f67ecca229b1b53`、CORE `a8bbe7ead72568b18c9fb88fd4e9dda6f93fec32` はSHAのみ・本文未検証。 job証拠・安定日数に不算入。詳細：[巡回520](patrol-520.md)。
