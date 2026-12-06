@@ -17971,3 +17971,20 @@ v42には別の `U1:X151` / QA_NATIVE `P1332:Z1363` のFORMULA検収（30/30一�
 **前進状況：** v42の現行revision 477、最新B20固有節v99、そして参照先の実シート見出し・19行範囲を直接照合した。補助的な入力範囲・型欠測は特定できたが、管理者・正本指定・B20 stable key・U1/U2請求原票の確定には至らない。必要な持ち主はHQのgoal/WBSまたはowner-claim台帳任命記録の管理者（実名未特定）であり、原典所在も未確定。社内照会文は下書きのみ、送信なし。STOP・HOLD50維持、対外送信なし、ChatGPT定期job変更なし、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。
 
 **やりのこしたことは？（巡回586相当）** HQ任命/権限/照会経路原典、canonical台帳locator/revision/cutoff、B20 stable key crosswalk、U1/U2別の正式名称・期間・ID・格納先・取得担当/claim・原本/native export/receiptを取得すること。確認できたシート範囲は補助locatorに限る。照会文は未送信。P210 cutoff表不一致とClarify項目4も未解決。
+
+## 巡回587相当 — 事業20原典の再確認
+
+- **前回本文・先端照合:** 巡回586完了本文の報告SHA `bf8ed504eca8f883b9226818b629c9084ceed966` を開始前の `git ls-remote` 実測値と照合し、一致を確認してからfetchした。取得したHEADも同SHA。直前の返却コミットは親 `af185e4cf4fd5ce587ec45f9b694464877617690`、件名 `Record patrol 586 B20 source recheck`、対象pathは本ファイル（blob `553238b4339dae5b5b20864a8d7b8bfaa1b86f3b`）。`git log` の署名状態は `N`（署名なし）。
+- **原典再確認:** 接続済みDriveで `B20 custodian`、`goal WBS owner claim custodian`、`B20 stable key`、`HQ custodian appointment ledger`、`U1 U2 B20 原票`、`U1 receipt original source` を検索。custodian任命・安定key・専用原票を示す該当原典は見つからず、最後の2検索では既存HQ master v42やhandoff等の関連資料が候補に返っただけで、担当任命の根拠にはならない。検索は接続済みDriveの可視範囲に限られ、全保管先不存在の証明ではない。
+- **直接確認した資料:** HQ master v42（Drive ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`、更新 `2026-12-06T21:52:39.794Z`）の本文を再取得。本文中の16–50 v99（Drive ID `1ImK31x5jcBT0Nc1qVlFWMDpr5PtZi3Rk`）は入力表の型・式検収、匿名QA・範囲 locator を記録するが、B20 owner/claim、台帳任命、U1/U2原票ID・担当・receiptを提示していない。v99の記述は既存巡回586記録の直接照合結果と整合する。
+
+| 必要項目 | 巡回587の結果 | 確定に必要な未取得原典 |
+|---|---|---|
+| HQ台帳custodianの正式実名・担当ID・権限・照会経路 | 未取得 / UNKNOWN。Drive file ownerや検索候補資料からは任命・権限を確定しない。 | HQのgoal/WBSまたはowner-claim台帳の任命・権限記録と正式照会経路。保管場所・管理者も未特定。 |
+| canonical台帳 locator・revision・cutoff | 未取得 / UNKNOWN。v42/v99と dashboard `入力` の参照範囲は見えるが、正本指定・承認revision/cutoffを示す証拠なし。 | 正本を指定したHQ管理原典、revision履歴、cutoff決定記録。 |
+| B20 row/key | 未取得 / UNKNOWN。前回確認した `入力!A2:P2` にstable ID欄はなく、行番号・範囲からkeyを推定しない。 | B20をcanonical rowに結ぶ承認済みcrosswalkまたはowner/claim台帳の安定key。 |
+| U1 / U2の正式名称・期間・原票ID・格納先・取得担当、原本・receipt | いずれも未取得 / UNKNOWN。`U1:X151` はシート範囲で、原票IDではない。v42/v99のQA式・範囲情報は請求原票や受領証跡を代替しない。 | U1/U2定義と期間、各原票のsource ID/locator、担当者と権限、native original/export、受領receipt。 |
+
+**前進・制約:** 今回はv42の現行取得本文と、上記6種類のDrive検索結果を照合し、該当候補があっても原典として不足する理由を分離して記録した。担当者名・IDやB20 key、U1/U2の識別子は新たに確定できず、収益前提は未閉鎖。照会文は下書きのみで送信なし。STOP・HOLD50維持、対外送信なし、ChatGPT定期ジョブ変更なし、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。
+
+**やりのこしたことは？（巡回587相当）** HQ custodianの任命/権限/照会経路原典、canonical locator/revision/cutoff、B20 stable-key crosswalk、U1/U2の正式定義・期間・ID・格納先・担当・原本・receiptはすべて未取得。照会文は未送信。P210 cutoff表不一致とClarify項目4も未解決。
