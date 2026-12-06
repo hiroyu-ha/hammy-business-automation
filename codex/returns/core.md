@@ -14280,3 +14280,63 @@ Driveの完全一致 `goal-reset/34` は0件。広義検索結果と巡回582/58
 STOP・HOLD50維持。B04限定解除の操作なし。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得は推測で埋めていない。
 
 **やりのこしたことは？（巡回584）** `goal-reset/34`承認済み原典・正式な群1/3/7定義と受入条件・個人custodian/保存先の提示、各差分に対応する権威ある修正根拠、Windows原票群1〜11の取得日時/run-cycle/hash付き原bytesと記入済みHQ receipt、「取得5群」記載の一次根拠、CMD1020のoriginal bytesと独立期待hash、P210 cutoff訂正原典、Clarify項目4の承認済み訂正原典。現custodianは未特定であり、正本作成者または記録・原票の持ち主から上記具体物が必要。
+
+## 巡回585 — P584実体照合、ref先端差の記録、原典/custodian・群1/3/7の再確認
+
+### 開始時ref実測とP584照合
+
+作業開始時の `git ls-remote origin` 実測後に各refをfetchした。指示文の想定先端との比較は以下のとおり。開始時値は全て今回の実測値を使用。
+
+| ref | ls-remote実測SHA | 指示文記載値との照合 |
+|---|---|---|
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 一致 |
+| `codex/build-out` | `b8406e6a8c3b64406ea796fed20344fecb982b61` | 一致 |
+| `codex/hq-return` | `b0f6a6b43033bde1d4cf9a87d96e5b19dbff8ec2` | 一致 |
+| `codex/businesses-1-15-return` | `0a41b27f651f1b72ecc57ac93a7aff18bab08a1a` | 一致 |
+| `codex/businesses-16-50-return` | `e84c066e328157b9ce0be924e751a5a321dc486c` | 一致 |
+| `codex/businesses-51-100-return` | `eb52c802ceeb1fc94ac2dae584e3a7cedefd59f7` | 指示文記載 `890b3435a92de77e0956eca2e4f1056487399cee` と不一致。実測先端のparentが記載SHA。開始先端は実測値を使用 |
+| `codex/commercial-return` | `45d489885c528dbd9b850362d46edb087ba482c6` | 一致 |
+| `codex/core-return` | `0c9567ad9b22784a0d49f3edb92582270ccde7fd` | 巡回584報告SHAと一致 |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | 指示文に先端値指定なし。実測・fetch |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` | 指示文に先端値指定なし。実測・fetch |
+
+CORE P584 `0c9567ad9b22784a0d49f3edb92582270ccde7fd` は開始時実測先端と一致。parent `f031e2fbfe8a4faf54f53da99b6b69d2cbef0f3e`、subject `Record patrol 584 source availability review`、変更path `codex/returns/core.md`、当該commit時点のblob `47e8b32363d2067192dcaaa4ef754c39f41d4d6c`。author/committerはいずれも `LPアトリエハマ <lpatorieham@gmail.com>`。今回作業開始時に同identityを設定した。Git author/committer metadataの確認であり、暗号学的署名の有無は主張しない。
+
+### 他レーンの現先端と追加情報
+
+| ref / latest commit | parent | 返却path / blob | 今回のCORE対象に関する確認 |
+|---|---|---|---|
+| Build `b8406e6a8c3b64406ea796fed20344fecb982b61` | `2418fff3dbf54d3af655d3e558aacfb41396355e` | `codex/returns/build-out/patrol-554.md` / `c028ea41c9c346304393379fce5169be15f1af08` | Build P554のCORE記載はP583時点の正式原典・custodian・群1〜11・CMD1020証拠を未取得としている。P584以降の新しいCORE原票は示さない |
+| HQ `b0f6a6b43033bde1d4cf9a87d96e5b19dbff8ec2` | `963cb786bf993263ff00203196d8226dd748e556` | `codex/returns/hq.md` / `f8d3b51829647bfec62c980790df4804ac654cb6` | 最新返却でCOREのgoal-reset/34とWindows証拠を未取得とする既存状況を引き継ぎ。新たな正式原典/receiptなし |
+| 事業1–15 `0a41b27f651f1b72ecc57ac93a7aff18bab08a1a` | `c27ca7684500c5055de96f8dfc02d9a3a275939c` | `codex/returns/businesses-1-15.md` / `67429f96786305f1860627f8132e23ad364238a1` | B04固有の承認・owner等を扱い、CORE原典・Windows原票を提示しない |
+| 事業16–50 `e84c066e328157b9ce0be924e751a5a321dc486c` | `dece589f2b304a2f48c3f80b66557c798d531905` | `codex/returns/businesses-16-50.md` / `58f2a2d92e51ab6025bcf3bbf1d2a88588af430d` | B20 custodian/U1/U2の未特定を扱い、CORE原典・Windows原票を提示しない |
+| 事業51–100 `eb52c802ceeb1fc94ac2dae584e3a7cedefd59f7` | `890b3435a92de77e0956eca2e4f1056487399cee` | `codex/returns/businesses-51-100.md` / `61fc09a7eeda91f86716d0ad034808c99171cb20` | P618は`goal-reset/42`、14件/6照会、現任者台帳等のB51資料未取得を記録。`goal-reset/34`のCORE証拠とは別で、指示文のSHAは現先端の親であることを確認 |
+| 商業 `45d489885c528dbd9b850362d46edb087ba482c6` | `37a3816f9a6a138fceeaace58ceba60180a63ce8` | `codex/returns/commercial.md` / `aa40ecdd827c57f364f5bf374e4368c8ae59aa66` | P386商業証跡の状態を扱い、CORE群1/3/7原典・Windows receiptを提示しない |
+
+各レーン本文はGit上の返却として読み、Windows業務原票や権限台帳そのものと混同していない。特にB51の現先端と指示文の差はrefの進行差であり、B51の返却本文をCOREの原典に読み替えていない。
+
+### `goal-reset/34`とcustodianの検索結果
+
+今回Driveで完全一致 `goal-reset/34` を再検索し0件。Driveの広義検索で再表示された `CORE_MASTER_INDEX_v34_20261128_現地ACK版特定`（Drive ID `1BrpchFKp1W1RZNs2oX1LQLAfMwRpYWWL42OINSQflBA`）は2026-11-28付のCORE v34 indexで、CMD1020 rev3と4部門ACKの短縮hash照合等を記録するが、名称・記録キーの異なるCORE indexであり、`goal-reset/34`の承認済み正式欠陥定義/受入条件ではない。そこに記録されたCMD1020の短縮hash一致は、Windows原票のoriginal bytesや独立期待hash付き受領を補わないため、群7はBLOCKEDのまま。
+
+同indexに関連付けられた群1/3の資料は、既取得のP582/P583記録でも照合済みの現状（S01配備版・claim、自然cycle原票の未取得等）に留まり、今回 `goal-reset/34` 正本に該当する版・承認記録・正式な3差分定義・custodian情報は新たに現れなかった。Driveの別検索 `goal reset 34 custodian formal defect definitions` と `Windows group 1 original bytes .clixml .evtx CMD1020` は0件。Gmailの `"goal-reset/34"` と `CMD1020 Windows original bytes` 検索も0件。Notionの `goal-reset/34` と簡易語 `goal reset` はいずれも0件。Gitに `codex/requests/goal-reset/34` の変更pathはなく、Git履歴で確認できる同名文字列はCORE返却の未取得状況を説明する記載。似た `goal-reset/38` やR34/S34/v34資料を対象の代替にはしない。
+
+今回検索した範囲では原典と個人custodianを取得・特定できず、資料不存在とは断定しない。次に提示が必要なのは、**goal-reset/34の正本作成者または記録custodian**による承認済み原本/export、canonical record ID/URL、版・作成日・hash、群1/3/7正式欠陥定義と受入条件、現行担当ID/保存先である。Windows evidenceは**権限あるWindows運用者/source owner**が、取得日時・run/cycle・SHA-256を持つ原bytesと記入済みHQ receiptを返す必要がある。いずれも特定個人名は未取得。外部照会は行っていない。
+
+### Windows原票と3差分の判定可否
+
+開始時COREの `03-返却様式.csv` は30 artifact行（群別3,1,2,3,4,3,2,4,3,3,2件）で、全30行の `intake_status` は `not retrieved`。取得日時、run/cycle、execution ID、declared/computed hash等は空欄。`04-HQ受入記録様式.csv` は見出しと空のreceipt行のみで、受領情報なし。したがって群1〜11全て**Not retrieved**、受領数0、群別照合未了。「取得5群」記載の一次根拠も未取得で、食い違いは未解決のまま。
+
+群1・群3・群7の技術的な差分は既存記録と実装記述を再確認したが、正式なgoal-reset/34定義と原票receiptが揃わず、3件とも判定再開不可・保留を維持する。実装・判定の変更やPASS格上げはしていない。
+
+1. **群1 — 原bytes提出:** `01-s01-deployment.ps1` はmanifest/hash等を記録するが、deployment対象original bytesを返却用に複写しない。正式定義とhash付き実bytes返却が未取得。
+2. **群3 — `.clixml`対`.evtx`:** `02-natural-cycles.ps1` のログ変換出力とHQ受入のnative `.evtx`原本要求の形式差は確認済み。正式定義との対応・受入可能な例外は未取得。
+3. **群7 — CMD1020:** ローカルhash/size/UTC JSONのみではoriginal bytesと権威ある独立期待hashを得られない。4部門ACKを記載したCORE indexは補足status情報であって受入receiptではない。`CMD1020`は`BLOCKED`維持。
+
+### 維持条件とやりのこし
+
+HAMMY-MONEY-001のゴール（対象事業1件、証跡付き入金でまず月5万円、最終月20万円、全工程の本人労力10〜15%）を維持。今回のソース・Git確認は売上・入金実績や予測を証明しない。
+
+STOP・HOLD50維持。B04限定解除の実行なし。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得は推測で埋めていない。
+
+**やりのこしたことは？（巡回585）** `goal-reset/34`承認済み正本・正式な群1/3/7欠陥定義と受入条件・custodian/保存先、Windows原票11群の日時/run-cycle/hash付きoriginal bytesと受入receipt、「取得5群」記載の一次根拠、CMD1020 original bytes/独立期待hash、P210 cutoff訂正原典、Clarify項目4の承認済み訂正原典が未取得。必要な提示元は正本作成者/記録custodianと権限あるWindows運用者/source ownerだが、個人名は特定できていない。
