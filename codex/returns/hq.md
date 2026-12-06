@@ -18132,3 +18132,75 @@ Build P553 `2418fff3dbf54d3af655d3e558aacfb41396355e` のcommit object再hashは
 P210 cutoff表不一致、Clarify項目4、HQ518/519・Build cutoff ref記載差は未解決のまま維持する。画面本文の未確認も未解消。実入金・同一取引IDの受注から入金までの証拠・本人労力10〜15%の実績は確認していない。判定変更・PASS格上げなし。STOP・HOLD50維持（B04限定部分解除の行為なし）。対外送信・応募・投稿・納品なし（照会文も送信していない）。ChatGPT側定期jobの変更・新規作成・再有効化なし。mainへの直接pushなし。未取得は推測で補っていない。
 
 **やりのこしたことは？（巡回561）** 5レーンの元タスク画面本文とWorked表示を実読し、後日確認された本文の証跡を取得すること。B04の承認済み仕様/価格・owner/claim・QA、B20の正規custodianとU1/U2原票、B51通常lane原票・goal-reset/42と14件割当、P386のscope/tracker/audit/receipt/QA/実入金証拠、COREのgoal-reset/34・Windows原票11群・CMD1020根拠も未取得。P210 cutoff表不一致、Clarify項目4、HQ518/519・Build cutoff ref記載差の権威ある訂正原典も未取得。月5万円/月20万円の実入金と本人労力10〜15%の実績証跡は未確認。
+
+## 巡回562 — Build P554独立照合と5レーン画面確認の切り分け
+
+### ゴール・前回完了・開始cutoff
+
+HAMMY-MONEY-001の定型ゴールは、自動でお金を稼ぐマシーン。対象事業1件でまず月5万円、最終的に事業単体で月20万円の入金を証跡付きで達成し、本人の労力を全工程の10〜15%に抑える。同一取引IDで集客から入金まで結べる取引だけを売上に数える。今回のcommit/blob照合や画面読了報告は、実入金や本人労力の実績証明ではない。
+
+巡回561完了報告SHA `b0f6a6b43033bde1d4cf9a87d96e5b19dbff8ec2` は、作業開始時の `git ls-remote origin` による `codex/hq-return` 先端と一致した。巡回561本文 `codex/returns/hq.md` を実読し、Build P553照合と5レーン画面状態を記録していることを確認した。ユーザー提示のWorked時間は独立実行ログでは検証していない。
+
+作業開始時に各refを `git ls-remote origin` で再実測してからfetchした。提示された開始値と実測値は全10件で一致した。
+
+| ref | 開始時実測SHA | 照合 |
+|---|---|---|
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 一致 |
+| `codex/build-out` | `b8406e6a8c3b64406ea796fed20344fecb982b61` | P554報告SHAと一致 |
+| `codex/hq-return` | `b0f6a6b43033bde1d4cf9a87d96e5b19dbff8ec2` | 巡回561報告SHAと一致 |
+| `codex/businesses-1-15-return` | `0a41b27f651f1b72ecc57ac93a7aff18bab08a1a` | 一致 |
+| `codex/businesses-16-50-return` | `e84c066e328157b9ce0be924e751a5a321dc486c` | 一致 |
+| `codex/businesses-51-100-return` | `890b3435a92de77e0956eca2e4f1056487399cee` | 一致 |
+| `codex/commercial-return` | `45d489885c528dbd9b850362d46edb087ba482c6` | 一致 |
+| `codex/core-return` | `0c9567ad9b22784a0d49f3edb92582270ccde7fd` | 一致 |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | 一致 |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` | 一致 |
+
+Git identityは作業開始時に `LPアトリエハマ <lpatorieham@gmail.com>` に設定した。最初のcommit前に `git log --show-signature -1` でauthor/committerが指定identityと一致することを確認した。暗号学的署名状態は `N`（署名なし）であり、署名済みcommitとは主張しない。
+
+### Build P554 — commit・parent・本文・変更path/blob
+
+Build P554 `b8406e6a8c3b64406ea796fed20344fecb982b61` のcommit object再hashは同SHA。parentはP553 `2418fff3dbf54d3af655d3e558aacfb41396355e`。author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`、subjectは `Aggregate patrol 554 lane verification`。本文 `codex/returns/build-out/patrol-554.md` を実読した。本文はP553完了SHAとBuild開始cutoffの一致、6レーン照合、事業51–100代替の後着本文扱い、画面確認所見を記録している。入金実績やゴール達成の証明とは区別されている。Worked 6m33s・2026-12-07 02:57:13 JSTは依頼文にある報告値で、独立実行ログでは確認していない。
+
+変更4 pathのtree blob IDを本文内容から再hashし、全件一致した。
+
+| 変更path | tree blob = 内容再hash | 結果 |
+|---|---|---|
+| `codex/returns/build-out.md` | `34af79ddd74c3260ee4e32afe107ce9450d7e71b` | 一致 |
+| `codex/returns/build-out/patrol-554.md` | `c028ea41c9c346304393379fce5169be15f1af08` | 一致 |
+| `codex/sessions/registry.md` | `6f06d030be1d4995f3f3992019dab232a9c77623` | 一致 |
+| `operations/stability-ledger.md` | `a469f59c61b6ef8a70543797102f0d620c780448` | 一致 |
+
+### 5レーン画面本文・Workedの状態（レーン別）
+
+本部の今回指示には、2026-12-07 03:03〜03:07 JSTに実画面で確認した所見が含まれている。以下の「本部報告」はその記載に基づく。こちらのブラウザーで対象画面を直接再読した結果ではなく、画面の全文も指示文には含まれていないため、独立した画面再確認とは区別する。
+
+| レーン | 指示文にある本部実画面所見 | 画面本文の状態 |
+|---|---|---|
+| 事業1–15 | P571、Worked 3m24s、2026-12-07 02:54:37 | 本部が確認済みと報告。今回の環境からは直接再読できず。 |
+| 事業16–50 | P572相当、Worked 4m16s、2026-12-07 02:55:02 | 本部が確認済みと報告。今回の環境からは直接再読できず。 |
+| 事業51–100代替 | P617相当、Worked 44s、2026-12-07 02:51:32との報告がある一方、元タスク画面の最新表示は2026-12-05 23:37で古い | **未確認のまま**。古い画面表示ではP617相当の完了本文読了を確認できない。 |
+| 商業 | P562、Worked 2m34s、2026-12-07 02:53:34 | 本部が確認済みと報告。今回の環境からは直接再読できず。 |
+| CORE | P584、Worked 7m9s、2026-12-07 02:58:06 | 本部が確認済みと報告。今回の環境からは直接再読できず。 |
+
+このセッションでブラウザー状態を確認したところ、Chrome/CDPタブは0件だった。従って4レーンは「本部から実画面で確認済みとの報告あり」、事業51–100は指示文自身が最新画面表示を古いとするため「未確認を継続」とする。5レーン全てについて、こちら自身による画面本文の独立再読は未実施。事業51–100のP617相当Git commitや後着返却の存在を、元タスク画面の読了証拠に置き換えない。
+
+開始cutoff後の再測定では事業51–100 refが `eb52c802ceeb1fc94ac2dae584e3a7cedefd59f7` に進んでいた。他の9 refは上記開始値のまま。この後着値はSHAのみ記録し、本文・parent・path/blobを今回の検証対象に含めていない。
+
+### Git上の該当レーン先端object
+
+開始cutoffの5 refについてcommit object再hash、parent、subject、変更pathのblob再hashは一致した。これらはGit返却本文のobject照合であり、上表の本部画面所見とは別の証跡である。
+
+| lane | 開始時commit / parent | subject | 変更path / tree blob（内容再hash一致） |
+|---|---|---|---|
+| 事業1–15 | `0a41b27f651f1b72ecc57ac93a7aff18bab08a1a` / `c27ca7684500c5055de96f8dfc02d9a3a275939c` | `Record patrol 571 B04 current price and authority checks` | `codex/returns/businesses-1-15.md` / `67429f96786305f1860627f8132e23ad364238a1` |
+| 事業16–50 | `e84c066e328157b9ce0be924e751a5a321dc486c` / `dece589f2b304a2f48c3f80b66557c798d531905` | `Record patrol 572 B20 source identification status` | `codex/returns/businesses-16-50.md` / `58f2a2d92e51ab6025bcf3bbf1d2a88588af430d` |
+| 事業51–100代替 | `890b3435a92de77e0956eca2e4f1056487399cee` / `317e6c84d86b3ea217eaaabd515fc61c09c0a0a9` | `Record patrol 617 source and prior return verification` | `codex/returns/businesses-51-100.md` / `02da91ac522474837c5c598466db8456b0821bf7` |
+| 商業 | `45d489885c528dbd9b850362d46edb087ba482c6` / `37a3816f9a6a138fceeaace58ceba60180a63ce8` | `Record patrol 562 P386 evidence status` | `codex/returns/commercial.md` / `aa40ecdd827c57f364f5bf374e4368c8ae59aa66` |
+| CORE | `0c9567ad9b22784a0d49f3edb92582270ccde7fd` / `f031e2fbfe8a4faf54f53da99b6b69d2cbef0f3e` | `Record patrol 584 source availability review` | `codex/returns/core.md` / `47e8b32363d2067192dcaaa4ef754c39f41d4d6c` |
+
+### ガードレール・残件
+
+STOP・HOLD50維持（B04限定部分解除の行為なし）。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。未取得は推測で補っていない。実入金・同一取引IDの受注から入金までの証拠・本人労力10〜15%の実績も未確認。
+
+**やりのこしたことは？（巡回562）** 事業51–100元タスク画面の最新表示がP617相当を含む状態まで更新されること、または画面本文を別の実読可能な証跡で確認すること。4レーンの本部画面確認についても、こちらからの独立再読は未実施。B04の承認済み仕様・価格・owner/claim・QA、B20のU1/U2原票とcustodian、B51通常lane原票・goal-reset/42・14件割当、P386のscope/tracker/audit/receipt/QA/実入金証跡、COREのgoal-reset/34正本・Windows原票11群・CMD1020証拠、P210およびClarify項目4の訂正原典は未取得・未解決。月5万円/月20万円の実入金と本人労力10〜15%の証拠も未確認。
