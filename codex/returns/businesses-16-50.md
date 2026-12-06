@@ -17725,3 +17725,40 @@ Drive revision metadataには `ha ma` / `hiroyu.hama@gmail.com`（permissionId `
 HAMMY-MONEY-001を維持。STOP・HOLD50維持（B04限定の部分解除範囲外の行為なし）。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得は推測で補っていない。受注・制作・納品・入金を結ぶ同一取引IDと本人労力の証跡はなく、月5万円/月20万円の入金見通しは算定しない。
 
 **やりのこしたことは？（巡回577相当）** HQ台帳custodianの実名・担当ID・権限・照会経路、goal/WBS・owner-claim正本locator/revision/cutoff、B20 row/keyと来歴、U1/U2別の正式名称・期間・原票ID・格納先・取得担当/権限・原本/receiptを原典で取得すること。照会文は未送信。P210 cutoff表不一致とClarify項目4も未解決。
+
+## 巡回578 — B20 custodian・row/key・U1/U2原票の追跡
+
+### 前回577本文・開始先端の照合
+
+identityを `LPアトリエハマ <lpatorieham@gmail.com>` に設定。fetch前の `git ls-remote origin refs/heads/codex/businesses-16-50-return` 実測は `2359a48adf12df3b4ab5d18e3e47896806738db6` で、577相当の報告SHAと一致した。その後に対象ブランチをfetchし、取得先端も同SHAであることを確認した。
+
+577 commitのGit実体はparent `7920fd46b4cec2e36ad1b2ee4cd218894bbdc184`、subject `Record patrol 577 B20 source identification status`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`。対象path `codex/returns/businesses-16-50.md`、blob `6b32df21426a1a1bb1fea699521bac92a81ffe7f`。暗号署名はない（署名済みとは扱わない）。577本文ではDrive検索・資料照合を行ったが、custodianの任命やB20のU1/U2対応を示す一次証跡は未取得と記録していた。
+
+### 今回追加で確認できた資料・権限メタデータ
+
+1. **HQ Master v42候補** `20261128_1645_HQ_MASTER_DELTA_v42_E承認入力結合と取引受入`（Drive ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`）。Drive検索の更新時刻は `2026-12-06T18:49:46.786Z`。本文取得時のrevision `AIABs58DSJ9ymLKtngGJl2d-nUrDlZl4k8jPs5XBUuPj4CShzAPLhIGOx6yTj84Q5J2R7eZnVM1BDpKgHaXIxAf64h20pfDx-oHSFWkydcA`。後段の事業20記録は本番入力範囲 `U1:X151` と匿名QA範囲を指しているが、これはシートのセル範囲で、U1原票のrecord IDではない。U2原票への対応・custodian任命・権限割当を示す箇所は今回の該当本文確認で得られなかった。v42は引き続き正本と認定しない。
+2. **事業進捗ダッシュボード**（Drive ID `1-GZKgzsssMqKcKkQQQM6GpXBkHB34zm5e6VyUdjajIw`）。メタデータでは更新 `2026-12-06T02:48:37.294Z`、タブ「入力」（gid `74466684`、1,065行×56列）、「事業別進捗」（gid `1203690197`、1,000行×27列）。「入力」タブの見出しは日付・事業・段階・送信/返信・契約・着金等の追記ログ。既知の走査範囲 `入力!A1:P1065` および `事業別進捗!A1:U200` で文字列「事業20」を検索した結果は各0行。この限定検索は表全体や他資料での不存在証明ではなく、B20専用row/keyの特定には至らない。
+3. **匿名・非本番QA** `事業20 待ち日数ネイティブ検収 v76（匿名・非本番）`（ID `1344rEK5WPaVQu380YBOiah32zkMdxazz8L7aQosTFow`）。577で確認したとおり匿名化された検収用シートであり、row labelは実原票IDではない。owner、U1/U2原票、receiptの代替にはしない。
+4. **ファイル単位の所有者（今回新たに照合）**。Drive permission metadataでは、上記ダッシュボード、HQ v42、共通索引 `20261206_21xx_COMMON_MASTER_INDEX_v99.md`（ID `1ImK31x5jcBT0Nc1qVlFWMDpr5PtZi3Rk`）、および匿名QAシートの各ファイルについて `hiroyu.hama@gmail.com`（表示名 `ha ma`）が `owner` と表示された。これは各Driveファイルの所有権メタデータである。goal/WBS・owner-claim台帳のcustodian任命、職務上の権限範囲、B20 U1/U2原票の取得担当であることを示す原典ではないため、当該人物を台帳custodianとは認定しない。今後の確認依頼の候補アカウントとしてのみ記録する。
+
+追加検索 `B20 custodian` と `HQ custodian goal WBS` は結果0件。`事業20 U1 U2 原票` ではHQ v42等の既知資料が再表示され、custodian/U1/U2原票の新規任命・対応証跡は確認できなかった。検索結果はアクセス可能な範囲の検索であり、資料不存在の証明ではない。既存のv99索引はダッシュボードをlocator候補として案内するが、canonical goal/WBS・owner-claim台帳のlocator/revision/cutoffを証明しない。
+
+| 項目 | 578時点の確定可否 | 根拠と残る未取得物 |
+|---|---|---|
+| 既知Driveファイルの所有者 | 一部確認。対象4ファイルで `hiroyu.hama@gmail.com` / `ha ma`、role `owner`。 | これはファイル所有者。組織上の台帳custodian・管理権限は未確認。 |
+| HQ goal/WBS・owner-claim台帳custodian | UNKNOWN。実名・担当ID・職務上の権限・正式な照会経路は未取得。 | 現行のcustodian/権限割当原典と担当範囲、検証可能な担当ID、任命または管理責任の記録。ファイルowner表示だけでは代用不可。 |
+| canonical正本とB20 row/key | UNKNOWN。HQ v42は候補、dashboardとv99は参照・進捗資料。正本の根拠と個別B20 row/keyは未取得。 | 正本Drive ID/path・revision/cutoff、正本指定の根拠、事業20 row/keyと来歴の対応表。 |
+| U1 | UNKNOWN。`U1:X151`はセル範囲で原票IDではない。正式名・対象期間・immutable record ID・保存先・owner/取得担当・権限・原本・receiptは未取得。 | U1定義、B20 row/keyからsource recordへ結ぶ対応原票、native export/原本・receipt、取得担当IDと権限。 |
+| U2 | UNKNOWN。正式名・対象期間・原票ID・保存先・owner/取得担当・権限・原本・receipt、U1との同一/別個性はいずれも未取得。 | U2固有の定義とrow/key、immutable source ID/path、原本/native export・receipt、取得担当IDと権限。 |
+
+### 内部照会文案（未送信）
+
+**宛先候補：** 上記の既知Driveファイル所有者およびHQ正本管理者。正式な担当関係・照会先は未確認。**送信していない。**
+
+> 事業20の記録照合のため、現行のgoal/WBSまたはowner-claim台帳について、正本のDrive ID/path・revision/cutoff、管理custodianの氏名・担当ID・権限範囲を原典でご提示ください。あわせて、B20に対応するrow/keyと来歴を示してください。U1・U2それぞれについて、正式名称、対象期間、immutableな原票/record ID、保存場所/source system、登録ownerと取得担当の担当ID・取得権限、原本/native exportと受領receiptの有無を分けてご回答ください。`U1:X151`のようなセル範囲は原票IDとは区別してください。未保有・未登録の項目はその旨を明示してください。変更・送信・本番操作は依頼していません。
+
+今回の前進は、関係する4つのDriveファイルの所有者アカウントをメタデータで確認し、内部照会の候補を一段具体化したこと。HQ台帳custodian、canonical正本、B20 row/key、U1/U2原票を確定する一次証跡はまだ取得していない。照会文は下書きに留め、送信なし。
+
+HAMMY-MONEY-001を維持。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。mainへの直接pushなし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得は推測で補っていない。同一取引IDで結ばれた受注・制作・納品・入金および本人労力の証跡がないため、月5万円/月20万円の達成時期は算定しない。
+
+**やりのこしたことは？（巡回578相当）** 正式なHQ台帳custodian（実名・担当ID・権限・照会経路）、canonical正本locator/revision/cutoff、B20 row/key、U1/U2の定義・期間・record ID・保存先・担当/権限・原本/native export・receiptを原典で取得すること。ファイルownerアカウントは確認したがcustodianとは未認定。内部照会文は未送信。P210 cutoff表不一致とClarify項目4も未解決。
