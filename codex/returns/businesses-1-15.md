@@ -16826,3 +16826,52 @@ P466対象完全SHAは `7f08c992717167018f2f34c66b2cfe5828b7b1db`（自部門本
 STOP・HOLD50を維持。指示範囲どおり外部送信・応募・投稿・納品、商品ページ変更・ZIP配置・販売なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。月5万円/月20万円の実入金および本人労力10〜15%の証跡は未取得。
 
 **やりのこしたことは？（巡回571）** 3万〜5万円オファーの承認済み商品範囲・価格根拠・決裁原票、現任商品責任者と価格承認者の割当/権限履歴、正規note owner/claim・編集接続receiptが残る。P466完全SHAを含むHQ側直接確認、P210 cutoff表不一致とClarify項目4の訂正原典も未取得・未確認。承認後の配置・購入者/非購入者QA、販売/入金の証跡も未取得。ZIP再照合は不要。
+
+## 巡回572 — B04承認原票・現任権限の再探索とP466 HQ本文照合
+
+### 前回完了本文と開始cutoffの照合
+
+巡回571完了SHA `0a41b27f651f1b72ecc57ac93a7aff18bab08a1a` は、作業開始時に再実測した `codex/businesses-1-15-return` の `git ls-remote` 先端と一致した。fetch後に571のGit実体も確認した。commit `0a41b27f651f1b72ecc57ac93a7aff18bab08a1a`、parent `c27ca7684500c5055de96f8dfc02d9a3a275939c`、subject `Record patrol 571 B04 current price and authority checks`、path `codex/returns/businesses-1-15.md`、当該commitのblob `67429f96786305f1860627f8132e23ad364238a1`。作業開始時のGit identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+本部記載cutoffと今回開始時に再実測した値の照合：
+
+| ref | 本部記載SHA | 開始時 `git ls-remote` 実測SHA | 結果 |
+|---|---|---|---|
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 一致 |
+| `codex/build-out` | `b8406e6a8c3b64406ea796fed20344fecb982b61` | `b8406e6a8c3b64406ea796fed20344fecb982b61` | 一致 |
+| `codex/hq-return` | `b0f6a6b43033bde1d4cf9a87d96e5b19dbff8ec2` | `b0f6a6b43033bde1d4cf9a87d96e5b19dbff8ec2` | 一致 |
+| `codex/businesses-1-15-return` | `0a41b27f651f1b72ecc57ac93a7aff18bab08a1a` | `0a41b27f651f1b72ecc57ac93a7aff18bab08a1a` | 巡回571報告と一致 |
+| `codex/businesses-16-50-return` | `e84c066e328157b9ce0be924e751a5a321dc486c` | `e84c066e328157b9ce0be924e751a5a321dc486c` | 一致 |
+| `codex/businesses-51-100-return` | `890b3435a92de77e0956eca2e4f1056487399cee` | `890b3435a92de77e0956eca2e4f1056487399cee` | 一致 |
+| `codex/commercial-return` | `45d489885c528dbd9b850362d46edb087ba482c6` | `45d489885c528dbd9b850362d46edb087ba482c6` | 一致 |
+| `codex/core-return` | `0c9567ad9b22784a0d49f3edb92582270ccde7fd` | `0c9567ad9b22784a0d49f3edb92582270ccde7fd` | 一致 |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | 一致 |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` | 一致 |
+
+各refはls-remoteの再実測後にfetchした。上表の実測値を開始時cutoffとして扱い、本部の記載値を実測値の代用にはしていない。
+
+### B04で今回確認できたこと
+
+巡回571が直接読んだ公開記事 `naad33c3ea259` の現況は、作者表示「LPアトリエハマ」、価格¥980、本文コピー形式、ダウンロードファイルなし。これは公開表示の記録であり、3万〜5万円帯の別オファーの承認や、当該アカウント/記事の管理権限を示すものではない。巡回566で済んだZIP実体照合は再実施していない。
+
+今回はGoogle Driveで価格承認・現任者・claimを含む語を組み合わせて再検索し、HQ master v42（file ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`、検索結果の更新時刻 `2026-12-06T17:51:58.076Z`）、B04 master v29（`1Yh87B39KAuc06d_xR5U2nXWFZn8k_LgxbEJ6TezwClw`、`2026-12-05T23:05:38.487Z`）、商品設計brief v1（`13qcs1O8zCaNbAAiSRBeU3vdSujSieZRI`）を再確認した。また「現任 owner/claim/編集権限」に絞った検索は0件だった。これらの検索・閲覧範囲では、新しい承認原票や氏名付き現任者の証跡は取得できなかった。検索結果にないことを、別の場所にも記録が存在しない証明とは扱わない。
+
+| 項目 | 今回の確定可否 | 不足している原票と提示元の役割 |
+|---|---|---|
+| 現行の公開記事価格 | 公開記事で¥980表示を確認済み（巡回571のページ実読）。3万〜5万円オファーの価格承認とは別 | 既存の¥980表示は現在の公開価格だけを示す。別オファーの最終額・承認証跡には転用しない |
+| 3万〜5万円帯オファーの価格承認原票 | 未確認。帯域の指示だけでは、商品範囲や決裁を証明しない | 提供物・サポート・利用権・価格根拠・版・承認者・承認日がそろった承認済み仕様/価格決裁記録が必要。提示元はHQの商品・価格原票管理役。氏名は未取得 |
+| 現任の商品責任者 | 未確認。briefの役割定義は現任者の割当証明ではない | 現行商品割当台帳と有効期間・責任範囲が必要。提示元はHQの商品割当台帳管理役。氏名は未取得 |
+| 価格承認者 | 未確認 | 価格決裁権限表と当該商品の承認履歴が必要。提示元はHQの決裁/承認履歴管理役。氏名は未取得 |
+| ページowner/claim・編集権限 | 未確認。公開記事の作者表示はclaimや編集権限のreceiptではない | 記事ID `naad33c3ea259` と正規アカウント、現行owner、claim範囲/期限、編集接続receiptを結ぶ権限台帳または公式receiptが必要。提示元はnote/X実行ownerまたはアカウント権限管理役。氏名は未取得 |
+
+今回前進した具体物は、未確定項目ごとに必要な原票と提示元の管理役割を分けて明記し、公開¥980と未承認の3万〜5万円案を混同しない形にしたこと。個人名・承認・claimを推測で補っていない。配置、価格変更、ページ編集、販売、購入、外部照会/送信はしていない。
+
+### P466のHQ側直接確認
+
+P466の対象完全SHAは `7f08c992717167018f2f34c66b2cfe5828b7b1db`。開始cutoffの最新HQ ref `codex/hq-return` はcommit `b0f6a6b43033bde1d4cf9a87d96e5b19dbff8ec2`、parent `963cb786bf993263ff00203196d8226dd748e556`、subject `Record HQ patrol 561 Build 553 and lane screen review`、path `codex/returns/hq.md`、blob `f8d3b51829647bfec62c980790df4804ac654cb6`。取得したHQ本文全体を対象SHAで照合したところ完全SHAの出現は0件だった。よってP466のHQ側直接確認は**未確認**。これはHQ本文で対象SHAの記載を確認できなかったという範囲の結論であり、他レーンの参照でHQ確認を代替しない。提示可能なHQ本文から実名の記録担当者・原票保有者は特定できない。次に必要なのはHQ返却本文の記録担当/管理役がP466完全SHAと根拠path/blobを載せた直接照合記録を提示することだが、その個人名は未取得。
+
+### 維持事項・残件
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品、B04ページ変更・配置・販売なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。入金および本人労力10〜15%の実績証跡は今回取得していない。
+
+**やりのこしたことは？（巡回572）** B04の承認済み提供仕様/価格原票、現任の商品責任者・価格承認者の台帳/履歴、正規ページowner/claim/編集権限receiptと提示する実担当者名が残る。P466完全SHAを載せたHQ側直接確認と、その記録担当者の特定も未確認。P210 cutoff表不一致とClarify項目4の訂正原典、承認後の配置・購入者/非購入者QA、販売・入金の証跡も未取得。
