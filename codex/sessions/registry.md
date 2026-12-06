@@ -4367,3 +4367,5 @@ Build前回SHAと開始時先端は一致。6レーン最新本文・parent/path
 巡回491（2026-12-06）：開始Build `e1b55ff2f807a47a269a059ed1fd3c541b29a224` は巡回490報告と一致。6 lane cutoffの本文・parent・path/blobを照合しblob再hash一致、前回未検証の代替refを解消。強化14非該当。後着B51代替・商業はSHA-only・未検証。詳細：`codex/returns/build-out/patrol-491.md`。
 
 巡回492：開始Build `7d7b2fa18ea0541f302706af8c3cbe1489f17d69` は巡回491報告と一致。6 cutoff返却本文・parent・path/blobを確認。巡回491で後着だったB51代替 `df1a4c90a0dc57dbbed14dad3af2fd6451f904a3` と商業 `5fefe595e5e99d9db9875acf559163396d85098a` は本文照合済み。開始時実測で既に進んでいたB51代替 `80373933ec1d21543c0030053dff5a5bd94d2068` と商業 `2b34698b8e2d62a65e2619deca99cc261ad0f363` も本文確認。読了後HQ `1aff0abee4e3940390acefbbb2a7e808a4cefad2`、B1 `8ba1002196324aad37e4f9d24e7b3cce9e9f8b36`、CORE `43f8f36a98ef7f1e0104b13149ecbf17ab882d33` はSHAのみ・本文未読・未検証。詳細：[巡回492](../returns/build-out/patrol-492.md)。
+
+巡回493：開始Build `95a7c0c60d6b786335489256d1e88c88b5ee4c25` は巡回492報告と一致。6レーン返却本文・parent・path/blobを照合。492で本文未検証と分離されたHQ `1aff0abee4e3940390acefbbb2a7e808a4cefad2`、B1 `8ba1002196324aad37e4f9d24e7b3cce9e9f8b36`、CORE `43f8f36a98ef7f1e0104b13149ecbf17ab882d33` は本文確認済み。読了後追加前進なし。詳細：[巡回493](../returns/build-out/patrol-493.md)。

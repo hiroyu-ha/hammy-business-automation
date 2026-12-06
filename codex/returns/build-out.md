@@ -3011,3 +3011,5 @@ P210 cutoff表不一致、Clarify項目4、P391/P390番号差は未解決。商�
 巡回491：開始Build `e1b55ff2f807a47a269a059ed1fd3c541b29a224` は巡回490報告と一致。6 cutoff本文・parent・path/blobを照合しblob再hash一致。巡回490後着B51代替を本文確認済みに更新。強化14非該当。読了後B51代替 `df1a4c90a0dc57dbbed14dad3af2fd6451f904a3` と商業 `5fefe595e5e99d9db9875acf559163396d85098a` はSHAのみ・本文未読・未検証で分離。STOP/HOLD50、P210・Clarify #4等の未解決事項を維持。詳細：[巡回491](build-out/patrol-491.md)。
 
 巡回492：開始Build `7d7b2fa18ea0541f302706af8c3cbe1489f17d69` は巡回491報告と一致。指定6 cutoffの本文・parent・path/blobを照合。491後着B51代替・商業を本文確認し、開始時の進行先端P555相当・P500本文も追加照合。読了後HQ `1aff0abee4e3940390acefbbb2a7e808a4cefad2`、B1 `8ba1002196324aad37e4f9d24e7b3cce9e9f8b36`、CORE `43f8f36a98ef7f1e0104b13149ecbf17ab882d33` はSHAのみ・本文未読・未検証。P210・Clarify #4等未解決。詳細：[巡回492](build-out/patrol-492.md)。
+
+巡回493：開始Build `95a7c0c60d6b786335489256d1e88c88b5ee4c25` は巡回492報告と一致。6 cutoff本文・parent・path/blobを照合し、492で分離されたHQ/B1/COREの後着3 refを本文確認済みに更新。読了後の追加前進なし。P210・Clarify #4等未解決。詳細：[巡回493](build-out/patrol-493.md)。
