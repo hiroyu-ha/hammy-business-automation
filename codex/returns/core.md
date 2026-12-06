@@ -14340,3 +14340,52 @@ HAMMY-MONEY-001のゴール（対象事業1件、証跡付き入金でまず月5
 STOP・HOLD50維持。B04限定解除の実行なし。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得は推測で埋めていない。
 
 **やりのこしたことは？（巡回585）** `goal-reset/34`承認済み正本・正式な群1/3/7欠陥定義と受入条件・custodian/保存先、Windows原票11群の日時/run-cycle/hash付きoriginal bytesと受入receipt、「取得5群」記載の一次根拠、CMD1020 original bytes/独立期待hash、P210 cutoff訂正原典、Clarify項目4の承認済み訂正原典が未取得。必要な提示元は正本作成者/記録custodianと権限あるWindows運用者/source ownerだが、個人名は特定できていない。
+
+## 巡回586 — P585実体照合、11群現状再計数、Windows operator packと群1/3/7の要件境界
+
+### 開始時ref実測とP585照合
+
+開始時に `git ls-remote origin` で指定refを再測定し、その実測値でfetchした。P585報告SHAとCORE開始時先端は一致。開始値と依頼文の照合結果：
+
+| ref | 今回ls-remote実測SHA | 依頼文記載値との照合 |
+|---|---|---|
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 一致 |
+| `codex/build-out` | `b0e7965dbc3e9b8a7705dae4ef8d43eb66a31880` | 一致 |
+| `codex/hq-return` | `125bcac8493a5bdf6eb56fb0b4749eef465d7cd0` | 一致 |
+| `codex/businesses-1-15-return` | `3a9a89a5b72bc166d74ca48359b5931383d43a40` | 一致 |
+| `codex/businesses-16-50-return` | `38e4374eea18b4e06c81c0ab3166925117fa4b41` | 一致 |
+| `codex/businesses-51-100-return` | `eb52c802ceeb1fc94ac2dae584e3a7cedefd59f7` | 一致 |
+| `codex/commercial-return` | `6bc38534040577d12ebc07ceca2de1cdc9476bb5` | 一致 |
+| `codex/core-return` | `a2786a998f8f67fe6a77e0650f91438b034cbc03` | 巡回585報告SHAと一致 |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | 一致 |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` | 一致 |
+
+巡回585 commitは`a2786a998f8f67fe6a77e0650f91438b034cbc03`、parent `0c9567ad9b22784a0d49f3edb92582270ccde7fd`、subject `Record patrol 585 source availability review`、path `codex/returns/core.md`、当該時点blob `873ac0a93e5b14a094dd6d079524d05dcbf752dd`。authorとcommitterはいずれも `LPアトリエハマ <lpatorieham@gmail.com>`。作業開始時に同identityを設定し、最初のコミット前に`git log --show-signature`でauthor/committer metadataを確認した。暗号学的署名があるとは主張しない。
+
+### 追加取得できたGit原典：Windows operator pack
+
+Build先端 `b0e7965dbc3e9b8a7705dae4ef8d43eb66a31880` の `operations/windows-operator-pack.md`（blob `9123175be6729ba9072c14ee97a1dd14d8a4828c`）を実読した。pathの履歴上のcommitは `7d2b909ecaf485738f8efcc75b0e11fc13e8124d`、parent `705f62a27ba31d61c9eb0a8e495656e64ab98ec7`、subject `Integrate ten parallel collation results and independent review fixes`、author/committer `hiroyu-ha <hiroyu.hama@gmail.com>`。文書は「Prepared 2026-12-01 from the CORE master collation」とし、Windows sideが返すべき11項目と、取得不能は推測で埋めず`not retrieved`にする条件を定めている。これは実在するGit追跡済みoperator packだが、文書内に承認済み`goal-reset/34`識別子、同記録の個人custodian、または群1/3/7の正式欠陥定義・承認受入条件は示されていない。commit authorは文書custodianの証明とは扱わない。
+
+packの該当要件と現行Build/CORE kit scriptの差を切り分けた。CORE側 `codex/returns/core-windows-send-set/windows-kit/` とBuild側 `codex/returns/build-out/windows-kit/` の群1・3・7 script blobはそれぞれ一致（群1 `5da68c7335a5981f5776f46e23735c590c4f1661`、群3 `5324e708f3cc54de4026eb9bf73f06407670c742`、群7 `bdc44135cc6b51d8ef04f86410d937302c0a1f50`）。したがって現状の差はレーンごとの別実装ではない。
+
+| 群 | operator pack本文が明記すること | 現行scriptの本文で確認したこと | 判定への意味 |
+|---|---|---|---|
+| 1 | S01 current deployment versionとdeployed file setの**full SHA-256**。このpackの文言は原bytes返却までは明記しない | `01-s01-deployment.ps1` はroot以下のファイル名/相対path/hash/version/bytesをmanifest JSONに出し、summaryを書く。deployment original fileを出力先へ複写する処理は見当たらない。コメントの「reads/copies/hashes」と本文処理の間に記述差あり | full hash要件はpackで確認。群1「原bytes必須」の正式根拠はgoal-reset/34等から未取得で、判定は保留。実ファイルも未受領 |
+| 3 | 同一2自然cycleのWindows OS event logs。packは拡張子`.evtx`を明記しない | `02-natural-cycles.ps1` は `stage0_runs.jsonl`をcopyし、System/Application event objectsを`.clixml`にExportする。`.evtx`取得/保存処理は見当たらない | `.clixml`出力は確認、HQ側native `.evtx`期待の記録も確認済みだが、正式欠陥定義が形式差をどう裁くか・例外可否は未取得。保留維持 |
+| 7 | item 7はCMD1020 rev3のlocally computed full hash。item 6はreceiver verifier source/deployed versionとissuer verification execution log | `05-cmd1020-local-hash.ps1` は指定されたCMD1020 pathのfull SHA-256/bytes/UTCをJSON出力するが、原本bytesをpackageにcopyせず、独立expected hashとも比較しない | packでローカルfull-hashと検証器/実行log項目は明記されるが、独立期待hashや原bytesの受入条件は不明。CMD1020はBLOCKED維持 |
+
+以上により、群1・3・7について「何がpackに書かれているか」と「何がscriptで出るか」の技術差分は一段具体化できた。一方、これを依頼対象の正式`goal-reset/34`欠陥定義と同一視せず、合否判定を再開しない。現行operator packの存在は取得したが、依頼されたgoal-reset/34原典そのものの取得・custodianの特定とは別の結果である。
+
+### Drive・Gmail・NotionとWindows受領状態
+
+今回のDrive完全一致`goal-reset/34`は0件。`goal-reset 34 custodian`、`Windows original bytes .clixml .evtx CMD1020`も0件。Gmailの`"goal-reset/34"`検索は0件。Notionの同じ完全一致も0件。Drive広義検索で確認できるCORE v34 indexは、既存のCMD1020 rev3/部門ACK等を記録する別のCORE indexであり、goal-reset/34正本ではない。類似R34/S34/v34資料は代用しない。Git内にも `codex/requests/goal-reset/34` のpathはなく、同一文字列は返却中の未取得状況説明に限られる。これらは接続済み検索範囲での未発見を示し、資料不存在とは断定しない。個人custodianは未特定。
+
+CORE開始時の`03-返却様式.csv`は30 artifact行、群別内訳は1群3、2群1、3群2、4群3、5群4、6群3、7群2、8群4、9群3、10群3、11群2。30行すべて`intake_status=not retrieved`で、operator/HQ受領日時、run/cycle、execution、declared/computed hash等は空欄。`04-HQ受入記録様式.csv`は列見出しと未記入のreceipt行のみ。したがって11群すべて**Not retrieved**、受領0、群別照合未了を維持する。「取得5群」記載の一次根拠も未取得で、食い違いは未解決。
+
+取得の次の依頼先は氏名ではなく役割として、(1)`goal-reset/34`正本作成者/記録custodianから承認原本・record ID/URL・版/日付/hash・正式定義・現行担当ID/保存先、(2)権限あるWindows運用者/source ownerから各群の取得日時・run/cycle・hash付き原bytesと記入済みHQ receipt、(3)「取得5群」記載の作成者/原票custodianから取得群を示す一次記録とreceiptを要する。役割から実名や保有権限は推定していない。照会は送信していない。
+
+### 維持条件とやりのこし
+
+ゴールピンHAMMY-MONEY-001を維持：自動でお金を稼ぐマシーン。対象事業1件でまず月5万円、最終的に事業単体で月20万円の入金を証跡付きで達成し、本人の労力を全工程の10〜15%にする。今回のGit文書・script・受領様式確認は売上や実入金を証明せず、売上見込みも算出していない。STOP・HOLD50維持。B04限定解除の行為なし。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。CMD1020はBLOCKED。P210 cutoff表不一致とClarify項目4は未解決。未取得を推測で埋めていない。
+
+**やりのこしたことは？（巡回586）** `goal-reset/34`承認済み原本・正式な群1/3/7欠陥定義と受入条件・custodian/保存先、「取得5群」の一次根拠、Windows原票11群の日時/run-cycle/hash付き原bytesと記入済みreceipt、CMD1020の原本・独立期待hash/検証器証跡、P210 cutoff訂正原典、Clarify項目4の承認済み訂正原典。operator packで確定したのは11群の収集項目であり、正本作成者/Windows source ownerの個人名と受入結果はなお未特定・未取得。
