@@ -2135,3 +2135,4 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回510照合：開始時に実測した6 lane先端について本文・parent・変更path/blob・blob再hashを確認。依頼文SHAと測定値が異なるHQ・B51代替・商業では、依頼SHAも同一lane祖先として照合し、実測先端をcutoffに採用。巡回509の未検証4 refsは本文照合済み。読了後のB1/B16/COREはSHAのみ・未読・未検証として証拠に算入しない。詳細：[巡回510](patrol-510.md)。
 巡回511照合記録：6締切refの本文・親commit・変更path/blob・再hashを確認。巡回510で分離された事業1–15・事業16–50・COREの3 refは本文照合済み。読了後のHQ・事業1–15・B51代替・商業・CORE 5 refはSHAのみ・本文未読・未検証として根拠に算入しない。詳細：[巡回511](patrol-511.md)。
 巡回512照合：6 laneの本文・parent・変更path/blob・再hashを確認。511で分離されたHQ/B1/B51代替/商業/CORE 5 refは本文照合済み。読了後のHQ `9fdba960d914e2dfe921b0adfacc79c57bc40655`、B1 `5df34aa71df20c7b6813902bc07a0970fd3f37b2`、B16 `e727a6febd9196a9a73b4db31a5a97a05a7d3f3e`、B51代替 `fb82e5399da014f6ff95b7140f126cae4def07ce` はSHAのみ・本文未読・未検証として判定根拠に不算入。詳細：[巡回512](patrol-512.md)。
+巡回513照合：6 laneの本文・parent・変更path/blob・再hashを確認。512で分離されたHQ/B1/B16/B51代替4 refは本文照合済み。読了後のHQ・事業1–15・事業16–50・B51代替・商業・CORE 6 refはSHAのみ・本文未読・未検証として判定根拠に不算入。詳細：[巡回513](patrol-513.md)。
