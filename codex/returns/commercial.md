@@ -2769,7 +2769,7 @@ HAMMY-MONEY-001の目標（対象事業1件でまず月5万円、最終的に事
 | 各事業と原票ID・版・hash・正規locatorの対応 | **未取得 / UNKNOWN** | 原票台帳管理者・各事業source custodian | 各対象IDに対応した原票ID、版/hash、許可済みread-only locator、receiptを受け取り、原本hashと一覧を全件照合。 |
 | 実担当者・権限・有効期間 | **未取得 / UNKNOWN** | HQ owner/assignment、商業owner/claim、tracker ACL/custodian台帳の管理者 | 実ユーザーID、permission、scope、有効開始/終了、現行状態を現行台帳・監査記録で照合。役割名から個人を推定しない。 |
 | 公式照合event・最新照合日 | **Not retrieved**。公式最新照合日は**未取得** | 照合プロセスowner、date-field/schema管理者、audit-log custodian | 同scope識別子、最新完了event ID、日付field定義/timezone、event/記録時刻、actor role、outcomeを取得し再現。commit日やファイル更新日で代用しない。 |
-| scope一致の進行中取引有無・区分別件数 | **UNKNOWN**（0件ではない／0件と確定していない） | 正規tracker owner、登録/ACL custodian、集計仕様管理者 | 正本・scope・snapshot時点・母数・状態定義・重複/取消/除外規則・元行・集計式を取得し、進行中/終了/保留/未分類を突合。 |
+| scope一致の進行中取引有無・区分別件数 | **UNKNOWN**（0件という意味ではなく、0件とも確定していない） | 正規tracker owner、登録/ACL custodian、集計仕様管理者 | 正本・scope・snapshot時点・母数・状態定義・重複/取消/除外規則・元行・集計式を取得し、進行中/終了/保留/未分類を突合。 |
 
 **前進した項目:** 巡回575のSHA、parent、path/blobを開始時先端上で照合した。参照レジスターと未送信ドラフトを再確認し、Drive検索結果を記録して各確認項目の取得可否を更新した。
 
