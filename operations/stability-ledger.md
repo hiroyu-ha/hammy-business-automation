@@ -2825,3 +2825,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回537：6 lane返却本文のGit照合とB51代替P600後着本文照合を記録。job実行・receipt・独立監査・宛先側照合・7日安定性の新証拠ではなく、安定日数に算入しない。読了後HQ/B1/B16/商業/COREはSHAのみ・本文未検証として分離。STOP/HOLD50、P210・Clarify項目4未解決。詳細：../codex/returns/build-out/patrol-537.md。
 
 巡回538：6 laneおよびP537分離5 refのGit返却本文照合を記録。job実行・receipt・独立監査・宛先側照合・7日安定性の新証拠ではなく、安定日数に算入しない。読了後の前進なし。STOP/HOLD50、P210・Clarify項目4未解決。詳細：../codex/returns/build-out/patrol-538.md。
+
+巡回539：6 lane返却本文およびP537分離5 refのGit照合を記録。HQ545本文のpush済み記載は実測先端・commitと整合。job実行・receipt・独立監査・宛先側照合・7日安定性の新証拠ではなく安定日数に算入しない。後読B51代替・商業refはSHAのみ・本文未検証。詳細：../codex/returns/build-out/patrol-539.md。
