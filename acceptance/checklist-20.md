@@ -744,3 +744,6 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回516：6 cutoff refのcommit/parent/path/blob・再hashを照合。515の未検証6 refは本文確認済み。読了後のHQ/B1/B51代替/商業/CORE 5 refはSHAのみ・本文未読・未検証で受入根拠に算入しない.STOP/HOLD50・P210/Clarify #4未解決を維持。詳細：`codex/returns/build-out/patrol-516.md`。
 巡回517：6 laneの指定SHA・開始時実測最新refとP516分離B1/B16 refについて、本文・parent・path/blob・blob再hashを照合。業務一次原票の独立確認は追加なし。STOP/HOLD50維持、P210・Clarify項目4未解決。詳細：`codex/returns/build-out/patrol-517.md`。
 巡回517読了後の事業16–50 ref `5baea841b3a2d3033a693682e090f0581faec21c` はSHAのみ・本文未読・未検証として分離。
+巡回518：6レーンの本文・parent・path/blob・再hashとP517分離B16 refを照合。読了後のB51代替 `cb5df7119874cedeeabe66067351f0c29aa65980` は本文未読・未検証。STOP/HOLD50維持、P210・Clarify項目4未解決。詳細：`codex/returns/build-out/patrol-518.md`。
+巡回518コミット前に追加確認したHQ `096cf564024836ee581f5dad1ac6f20833b515a7`・B16 `a9b8f06c966814764ebf302d82232d1349a72959`・商業 `abb8ff6a540d96f2182b9cf56cda4597d46fa5a7`・CORE `7eeea25d4eeb8adf7da9c7b2d6c81457cd836a36` もSHAのみ・本文未読・未検証。B51代替の `cb5df7119874cedeeabe66067351f0c29aa65980` と合わせて別cutoff。
+最終コミット前に事業1–15 `b59362e132fdb03b23cf0358d444b249d24da654` への進行も実測。SHAのみ・本文未読・未検証。

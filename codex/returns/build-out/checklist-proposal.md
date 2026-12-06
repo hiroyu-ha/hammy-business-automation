@@ -2141,3 +2141,6 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回516照合：515で分離された6 refを含め6 laneの本文・parent・path/blob・再hashを確認。読了後のHQ `2c13c65c87c690f50ec2d751a2f3665891aca460`、B1 `1b82a65e132e2ea1308eb8b342afa0e83246bb59`、B51代替 `f51f3aed737b4103e19fffe55ae0c83fee32d0d7`、商業 `ac94e41411617dd1bb532ea696c38d75ea02f6cd`、CORE `f3b8bdfe0febeb04e7b86f1d00b1c8437b6a96dd` はSHAのみ・本文未読・未検証として判定根拠に不算入.P210・Clarify #4未解決。詳細：[巡回516](patrol-516.md)。
 巡回517照合記録：6指定SHAを確認。開始時実測で5 laneは指定SHAの子へ進んでいたため最新refもcutoff本文として照合。P516の未検証B1/B16は本文確認済み。今回の照合はGit記録のみで業務原票の独立確認ではない。読了後進行なし。詳細：[巡回517](patrol-517.md)。
 巡回517の読了後進行ref：事業16–50 `5baea841b3a2d3033a693682e090f0581faec21c`。SHAのみで本文未読・未検証、根拠に不算入。詳細：[巡回517](patrol-517.md)。
+巡回518照合記録：6レーンの最新本文・parent・path/blob・再hashを確認。巡回517分離B16本文を照合済み。読了後B51代替 `cb5df7119874cedeeabe66067351f0c29aa65980` はSHAのみ・本文未読・未検証として根拠に算入しない。詳細：[巡回518](patrol-518.md)。
+巡回518の追加測定でHQ `096cf564024836ee581f5dad1ac6f20833b515a7`、B16 `a9b8f06c966814764ebf302d82232d1349a72959`、商業 `abb8ff6a540d96f2182b9cf56cda4597d46fa5a7`、CORE `7eeea25d4eeb8adf7da9c7b2d6c81457cd836a36` も進行。B51代替 `cb5df7119874cedeeabe66067351f0c29aa65980` と共にSHA-only・本文未検証で隔離。詳細：[巡回518](patrol-518.md)。
+最終コミット前の追加進行ref：事業1–15 `b59362e132fdb03b23cf0358d444b249d24da654`。本文未読・未検証としてcutoff外に分離。
