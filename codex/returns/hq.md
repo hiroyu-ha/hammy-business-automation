@@ -15865,3 +15865,34 @@ STOP・HOLD50を維持。対外送信・応募・投稿・納品なし。ChatGPT
 STOP・HOLD50を維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は訂正原典がなく未解決のまま。未取得情報を推測で補っていない。
 
 **やりのこしたことは？（巡回502）** P210 cutoff表不一致とClarify項目4の訂正原典、過去のSHA出所差・P391/P390・P466/HQ収載差の根拠、部門owner/claim・独立業務原票・receipt/QA、B51通常lane、商業P386・tracker証跡、Windows原票群1–11/CMD1020・CORE群別根拠、既存7 jobの履歴・receipt・監査・独立照合・7日安定記録が残る。
+
+## 巡回503 — HQ P502照合とBuild P495独立検証
+
+### 開始先端と前回完了本文
+
+開始時の `git ls-remote` 実測値は `codex/hq-return` = `08334e45b7237cb954691abdf23563739d1b6d42`、`codex/build-out` = `4ac9f98da5241f86ec4c5a4bcc9b78afce12aa50`。HQ先端は巡回502完了報告SHA `08334e45b7237cb954691abdf23563739d1b6d42` と一致し、Build先端は今回指定のP495 SHAと一致した。測定後に両refをfetchした。
+
+巡回502完了本文をHQ Git実体から実読した。HQ P502 commitは `08334e45b7237cb954691abdf23563739d1b6d42`、parent `dd337db6a43844edf72a7df42482cbaccbceb5c6`、subject `Record HQ patrol 502 verification`。変更は `codex/returns/hq.md` のみで、tree blob `297d1e1ab14079d559564929910ee84aafa185ae` とcommit内容から再hashしたblobが一致した。
+
+### Build P495のGit実体照合
+
+指定commit `4ac9f98da5241f86ec4c5a4bcc9b78afce12aa50` はGit objectとして取得でき、parentはBuild P494 `2af5664a6d9e313964566d35f52da2d8acb557e2`、subject `Aggregate patrol 495 lane returns`。author/committerはいずれも `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathとtree blob、commit内容から再hashした値は全8件一致した。
+
+| path | blob（tree / 再hash） |
+|---|---|
+| `acceptance/checklist-20.md` | `37ce97f0660d1bf251cbd1a0d8fdf8e42372c6df` |
+| `codex/returns/build-out.md` | `51d33024bb2f0f1f4a7eceb0c18aa251c3f72c0b` |
+| `codex/returns/build-out/FINAL-v2.md` | `ff45e031f87ddd3fb4940ab6ee394d0ec09a2f27` |
+| `codex/returns/build-out/checklist-proposal.md` | `3ae21fc93f5f0c66010eaa428da912dc766f29f4` |
+| `codex/returns/build-out/jobs-dossier.md` | `cdf4fc3f6e9986d8431adf63fb1def0f91106ffa` |
+| `codex/returns/build-out/patrol-495.md` | `23132484ef5e0a33da71a4b3ba5045888a078d6b` |
+| `codex/sessions/registry.md` | `80ca27f747480416159711eeb9a26bab608a86ec` |
+| `operations/stability-ledger.md` | `400c2e606d1ac8765cdbeeb82ffdf255c44acf42` |
+
+`codex/returns/build-out/patrol-495.md` を実読した。P495本文はP494と6レーン返却の照合、cutoff後着refの分離、HQ P500および事業1–15 P510のGit上の識別追跡を記録する。本巡回ではP495 commit・本文・上記8変更ファイルのGit整合性を独立確認した。P495本文が参照する部門返却の独立業務原票、owner/claim、receipt/QAの真正性・十分性までは確認していない。本文記載の後着refも、本巡回ではSHA記載だけで検証済みとは扱わない。
+
+### 維持条件とやりのこし
+
+STOP・HOLD50を維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は訂正原典なしで未解決のまま。未取得情報を推測で補っていない。
+
+**やりのこしたことは？（巡回503）** P210 cutoff表不一致とClarify項目4の訂正原典、過去のSHA出所差・P391/P390・P466/HQ収載差の根拠、各部門owner/claim・独立業務原票・receipt/QA、B51通常lane、商業P386・tracker証跡、Windows原票群1–11/CMD1020・CORE群別根拠、既存7 jobの履歴・receipt・監査・独立照合・7日安定記録が残る。
