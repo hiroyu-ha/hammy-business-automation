@@ -17988,3 +17988,20 @@ v42には別の `U1:X151` / QA_NATIVE `P1332:Z1363` のFORMULA検収（30/30一�
 **前進・制約:** 今回はv42の現行取得本文と、上記6種類のDrive検索結果を照合し、該当候補があっても原典として不足する理由を分離して記録した。担当者名・IDやB20 key、U1/U2の識別子は新たに確定できず、収益前提は未閉鎖。照会文は下書きのみで送信なし。STOP・HOLD50維持、対外送信なし、ChatGPT定期ジョブ変更なし、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。
 
 **やりのこしたことは？（巡回587相当）** HQ custodianの任命/権限/照会経路原典、canonical locator/revision/cutoff、B20 stable-key crosswalk、U1/U2の正式定義・期間・ID・格納先・担当・原本・receiptはすべて未取得。照会文は未送信。P210 cutoff表不一致とClarify項目4も未解決。
+
+## 巡回588相当 — 原典と返却先端の再照合
+
+- **開始時照合:** `git ls-remote origin refs/heads/codex/businesses-16-50-return` は `5506758367286d12dec689d5958221c5495ee38c`。巡回587相当の報告SHAと一致し、値を確認してからfetchした。取得HEADも同一SHA。587の直前コミットの親は `bf8ed504eca8f883b9226818b629c9084ceed966`、件名 `Record patrol 587 B20 source recheck`。作業identityは LPアトリエハマ `<lpatorieham@gmail.com>`。事前 `git log` の直前コミット署名表示は `N`。
+- **HQ master再取得:** Drive ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`（HQ master v42、更新 `2026-12-06T21:52:39.794Z`）を再取得。本文は16–50 v99（Drive ID `1ImK31x5jcBT0Nc1qVlFWMDpr5PtZi3Rk`）のB20範囲・式/型検収とowner/claim待ちを記載するが、custodian任命、B20安定key、U1/U2のsource ID・担当・原本・receiptは提示しない。`U1:X151` はシート範囲のままで、原票IDとは確認できない。
+- **探索範囲:** Driveで `B20 custodian`、`goal WBS owner claim custodian`、`B20 stable key`、`HQ custodian appointment ledger`、`U1 U2 B20 原票`、`U1 receipt original source` を検索。専用の任命・key・U1/U2原票証跡は得られず、関連候補として返ったv42やhandoff資料にも要求項目の確定根拠はなかった。Gmailでも `"B20" ("custodian" OR "owner-claim")`、`"U1" "U2" "事業20"`、`"U1:X151"` を検索し、いずれも0件。各検索は接続アカウントの検索可能範囲に限られ、全システム・全保管先に存在しないという結論ではない。
+
+| 項目 | 巡回588の確認結果 | 未取得のまま残る証拠 |
+|---|---|---|
+| Custodian実名・担当ID・権限・照会経路 | 未取得 / UNKNOWN。Drive所有者表示・関連ファイルの作成者から代用しない。 | HQのgoal/WBSまたはowner-claim台帳の正式任命・権限記録、担当IDと照会経路。 |
+| Canonical locator・revision・cutoff | 未取得 / UNKNOWN。v42/v99は参照資料だが、canonical台帳の指定と承認cutoffの証拠なし。 | 正本指定・revision履歴・cutoff決定のHQ原典。 |
+| B20 row/key | 未取得 / UNKNOWN。入力表の行・セル範囲から安定keyを推定しない。 | B20に紐づく承認済みcrosswalkまたはowner/claim台帳。 |
+| U1/U2正式名称・期間・原票ID・格納先・取得担当・原本・receipt | すべて未取得 / UNKNOWN。`U1:X151` はセル範囲。 | U1/U2定義と期間、個別原票ID/locator、取得担当と権限、原本/native export、受領receipt。 |
+
+**結果:** 原典の再取得と検索範囲を追加で明示したが、台帳custodian、正本指定、B20安定key、U1/U2原票の確定は進展なし。照会文は下書きのまま、送信なし。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、ChatGPT定期job変更なし、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。
+
+**やりのこしたことは？（巡回588相当）** HQのcustodian任命/権限/照会経路、canonical locator/revision/cutoff、B20 key crosswalk、U1/U2の定義・期間・原票ID・格納先・担当・原本・receiptの取得。照会文は未送信。P210 cutoff表不一致とClarify項目4も未解決。
