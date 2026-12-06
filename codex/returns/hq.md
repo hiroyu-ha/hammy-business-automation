@@ -19031,3 +19031,40 @@ Build本文はB04の価格決裁票・現任担当者任命・記事owner/claim/
 STOP・HOLD50維持（B04限定解除の行使なし）。対外送信・応募・投稿・納品なし。ChatGPT定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得は推測で補っていない。
 
 **やりのこしたことは？（巡回580）** B04価格決裁・現任担当・権限の原票取得、各レーンの一次証拠・receipt/QAと元画面の確認、P210・Clarify項目4の訂正原典、同一取引IDの実入金・本人労力証跡の確認。
+
+## 巡回581 — Build P573の独立照合
+
+### 前回580本文・開始時先端
+
+巡回580完了本文を実読した。報告SHA `26e41a73efc10c9bb3a9a1ed6a2eea162aad1cbf` は、開始時 `git ls-remote` の `codex/hq-return` 実測値と40桁で一致。Git identityは `LPアトリエハマ <lpatorieham@gmail.com>`。開始時実測値は次のとおりで、本部記載値とすべて一致した。実測後に全対象refをfetchした。
+
+| ref | 開始時実測SHA | 照合 |
+|---|---|---|
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 一致 |
+| `codex/build-out` | `5983dfcebec8e91aae65f8769c2fbc8e7c3f8013` | 一致 |
+| `codex/hq-return` | `26e41a73efc10c9bb3a9a1ed6a2eea162aad1cbf` | 前回580報告と一致 |
+| `codex/businesses-1-15-return` | `204c1e50f09e800f3cfdad093052bfb4096bbe10` | 一致 |
+| `codex/businesses-16-50-return` | `fddb051bd069c2b42cae4bbab56ce1f6072f0653` | 一致 |
+| `codex/businesses-51-100-return` | `212cfe403cb4a52323ca86b385b48bc0ddbf2d65` | 一致 |
+| `codex/commercial-return` | `914781787d2783399d0911e30fbff73d3836c57b` | 一致 |
+| `codex/core-return` | `889d2daf7cb7439f87133e395035695293e2f950` | 一致 |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | 一致 |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` | 一致 |
+
+### 構築573 — commit・parent・本文・変更blob
+
+Build commit `5983dfcebec8e91aae65f8769c2fbc8e7c3f8013` のraw commit object再hashは同SHA。parentはBuild P572 `5bcab679fd18c315a4c7f1401977ac1d06852dc7`、subject `Clarify patrol 573 Strong14 scope note`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+`git diff-tree` で確認した実変更pathは1件のみ：`codex/returns/build-out/patrol-573.md`（1行追加・1行削除）。tree blob `a5e3279b969c27f8c607d335c1a1fb34bf635099` は本文内容から再計算したblob SHAと一致。本文全体を実読し、P572の先端照合と後着返却の切り分け、原票未取得、元タスク画面差・収益証跡未取得の記述を確認した。ほかのファイルはこのcommitで変更されていないため、変更path/blobとしては扱わない。
+
+Build本文が記録するB04価格決裁・担当任命・権限receiptは未取得/UNKNOWN。本巡回でそれらの原票は取得していない。未取得を確定済みとして補わず、判定変更・PASS格上げもしていない。
+
+### 前進・未取得・維持事項
+
+**前進:** 構築573のcommit object・parent・本文・唯一の変更path/blobを独立再ハッシュ照合し、一致を確認した。全指定refの開始時先端は本部記載と一致した。
+
+**未取得/未解消:** B04価格決裁原票・担当任命・権限receipt、各レーンの一次原票・権限・receipt/QA、元タスク画面の独立本文、P210 cutoff表不一致とClarify項目4の訂正原典、同一取引IDの実入金と全工程本人労力10〜15%の証跡。売上実績・達成時期は主張しない。
+
+STOP・HOLD50維持（B04限定解除の行使なし）。対外送信・応募・投稿・納品なし。ChatGPT定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得は推測で補っていない。
+
+**やりのこしたことは？（巡回581）** B04価格・担当・権限の原票取得、各レーンの一次証拠・receipt/QA・元画面の確認、P210とClarify項目4の訂正原典、同一取引IDの実入金・本人労力証跡の確認。
