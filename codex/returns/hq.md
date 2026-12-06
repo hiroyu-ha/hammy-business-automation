@@ -18394,7 +18394,7 @@ STOP・HOLD50維持（B04限定部分解除の行為なし）。対外送信・�
 | `codex/commercial-return` | `ad943521eac8ca0c02442fbd4d941f9fb89febb3` | SHAのみ・未検証 |
 | `codex/core-return` | `bd1d5c700d1334a983f9247557d24e5eec8e3244` | SHAのみ・未検証 |
 
-作業中の再測定でこの7 refに追加の先端移動は見られなかった。SHA-onlyの5レーンを本文・object検証済みとは扱わない。
+push直前の再測定では、事業51–100代替refが開始時の `d2e8575e3c9c1ae41b8c94337ff5a87e03a536e1` から `3e6390eb5534d5122861f76a2ac0a06ee03d8454` へ進んでいた。他の指定refは開始時値のまま。後着の `3e6390eb...` はSHAのみ・本文/parent/path/blob未検証で分離し、開始cutoffのSHA-only表およびBuild P559の検証対象に混ぜていない。SHA-onlyの5レーンを本文/object検証済みとは扱わない。
 
 ### 画面独立再読
 
@@ -18403,3 +18403,50 @@ STOP・HOLD50維持（B04限定部分解除の行為なし）。対外送信・�
 STOP・HOLD50維持（B04限定部分解除の行為なし）。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致、Clarify項目4、HQ/Build cutoff記載差は未解決。未取得情報は推測で補っていない。実入金と本人労力10〜15%の実績証拠も未確認。
 
 **やりのこしたことは？（巡回566）** 4レーンとB51の元タスク画面を独立に実読すること。SHA-onlyとした5レーンの返却本文・parent・変更path/blob検証。B04承認済み仕様・価格/owner/claim/QA、B20 custodianとU1/U2原票、B51通常lane・goal-reset/42・14件割当、P386 scope/tracker/audit/receipt/QA/入金証跡、CORE goal-reset/34・Windows原票11群・CMD1020根拠、P210・Clarify項目4・HQ/Build cutoff差の訂正原典は未取得・未解決。
+
+## 巡回567 — Build P559独立照合と各レーン先端
+
+### 前回566・開始時HQ先端
+
+巡回566完了報告SHA `b75db3b418ad1c0778de9f9042fcee4b9a15bf8e` は、開始時に再実測した `codex/hq-return` 先端と一致した。巡回566本文を実読し、Build P558の照合記録、5レーンSHA-onlyの区別、画面独立再読未解消を確認した。Worked 1m47s・2026-12-07 04:17:38 JSTは前回報告値として扱う。
+
+作業開始時にGit identityを `LPアトリエハマ <lpatorieham@gmail.com>` に設定した。`git ls-remote origin refs/heads/codex/hq-return` の実測は `b75db3b418ad1c0778de9f9042fcee4b9a15bf8e` で、前回566報告SHAと一致後にfetchした。変更前の `git log --show-signature -1` で現HQ HEADのauthor/committerを確認し、暗号学的署名を検証済みとは主張しない。
+
+### Build P559 — commit・parent・本文・変更path/blob
+
+構築559 `fb0507e7bc5efd7935f2374442de1fde8af5ad01` のcommit objectを再hashして同SHAを確認した。parentは構築558 `fd29a56744e3394e58bfc84a5cb2b8d6767a6fd4`。subjectは `Aggregate patrol 559 lane verification`、author/committerは指定identity。本文 `codex/returns/build-out/patrol-559.md` を実読し、P558報告SHAと開始cutoffの照合、6レーンGit返却の本文確認、元タスク画面再読の可否、未取得証拠を確認した。本文はGit記録を原票・QA/receipt・入金実績の証明とせず、実収益や労力の実績も主張しない。
+
+変更4 pathのtree blob IDと各pathの内容から `git hash-object --stdin` で再hashした値はすべて一致した。
+
+| 変更path | tree blob = 内容再hash | 結果 |
+|---|---|---|
+| `codex/returns/build-out.md` | `0df81bb8c4a98440995b1bf83446988eae9d6e00` | 一致 |
+| `codex/returns/build-out/patrol-559.md` | `03e784e93f13b51785bf3919abae61b425d42a45` | 一致 |
+| `codex/sessions/registry.md` | `c075f52e9b2622e78d556b97334b3416810558f8` | 一致 |
+| `operations/stability-ledger.md` | `97a69cefb6cebedd651bde0315604de0b60474b0` | 一致 |
+
+### 各レーン先端の確認範囲
+
+開始時の `git ls-remote` で指定refを再測定し、指示記載値との完全SHA一致後にfetchした。Build P559は上記のとおりcommit・本文・4変更blobまで検証済み。その他はref先端SHAのみの確認であり、本文・parent・path/blobを検証したとは扱わない。
+
+| ref | 開始時実測SHA | 検証範囲 |
+|---|---|---|
+| `codex/hq-return` | `b75db3b418ad1c0778de9f9042fcee4b9a15bf8e` | 巡回566報告SHAと一致 |
+| `codex/build-out` | `fb0507e7bc5efd7935f2374442de1fde8af5ad01` | Build P559を独立検証 |
+| `codex/businesses-1-15-return` | `7e082931f3b7960d10be383d2b2544e5eb6f62c3` | SHAのみ・本文/object未検証 |
+| `codex/businesses-16-50-return` | `2359a48adf12df3b4ab5d18e3e47896806738db6` | SHAのみ・本文/object未検証 |
+| `codex/businesses-51-100-return` | `d2e8575e3c9c1ae41b8c94337ff5a87e03a536e1` | SHAのみ・本文/object未検証 |
+| `codex/commercial-return` | `65b63d93fd741421246c79e6b3603c51729a3338` | SHAのみ・本文/object未検証 |
+| `codex/core-return` | `bf7a533ad68d20609b2b255c7771e743cbe71054` | SHAのみ・本文/object未検証 |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | SHAのみ・本文/object未検証 |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` | SHAのみ・本文/object未検証、直接push対象外 |
+
+### 画面独立再読・前進と残件
+
+本巡回の作業環境では画面操作ツールを利用できず、4レーンとB51の元タスク画面を直接再読できなかった。独立再読の可否は未解消・未確認のまま。Git返却本文や過去の画面報告を今回の独立画面読了に読み替えていない。
+
+今回前進した項目は、Build P559のcommit・parent・本文・4 blob照合の完了、および指定各refのSHA実測である。画面再読、SHA-only各レーンの本文/object確認、業務原票や入金根拠の取得は前進していない。
+
+STOP・HOLD50維持（B04限定部分解除の行為なし）。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。mainへの直接pushなし。判定変更・PASS格上げなし。未取得はNot retrieved/UNKNOWNとして扱い推測で補っていない。P210 cutoff表不一致、Clarify項目4、HQ/Build cutoff記載差は未解決。実入金と本人労力10〜15%の証跡も未確認。
+
+**やりのこしたことは？（巡回567）** 5レーン（事業1–15、16–50、51–100代替、商業、CORE）の本文・object照合、4レーンとB51の元タスク画面の独立再読、B04/B20/B51/P386/COREの未取得原票・QA/receipt・担当権限、P210・Clarify項目4・HQ/Build cutoff差の訂正原典の取得、同一取引IDの入金と本人労力10〜15%の実績証跡が残る。
