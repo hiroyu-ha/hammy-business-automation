@@ -17080,3 +17080,49 @@ HQ master v42の3万〜5万円はCoconala service 4518944の別サービス比�
 STOP・HOLD50維持。外部送信・応募・投稿・納品、mainへの直接push、価格/ページ/権限変更、ChatGPT側定期jobの変更・新規作成・再有効化、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。HAMMY-MONEY-001の目標入金と本人労力10〜15%を裏付ける同一取引ID証跡は取得していない。
 
 **やりのこしたことは？（巡回577）** B04価格決裁原票、氏名付き現任商品責任者/価格承認者、正規ページowner/claim receiptと提示者名。P466完全SHAおよびpath/blobを記したHQ直接確認と担当者名。P210 cutoff表不一致・Clarify項目4の訂正原典、購入者/非購入者QA、販売・入金・本人労力の証跡。
+
+## 巡回578 — B04承認原票とHQ P466再照合
+
+### 前回本文・開始先端
+
+作業開始時に `git ls-remote` で自部門ブランチを実測し、`codex/businesses-1-15-return = 1f54685246a03dafbad4a762038efc1254cf71f4`。巡回577本文の報告SHAと一致したため、その後fetchして当該先端を確認した。巡回577完了本文はcommit `1f54685246a03dafbad4a762038efc1254cf71f4`（parent `7e082931f3b7960d10be383d2b2544e5eb6f62c3`、path `codex/returns/businesses-1-15.md`、blob `332bbcee79a894ff25c65c62081dc1bb6f1713fa`）の内容と照合した。
+
+開始時に記録した関連refの実測値：
+
+| ref | `git ls-remote` SHA |
+|---|---|
+| `codex/businesses-1-15-return` | `1f54685246a03dafbad4a762038efc1254cf71f4` |
+| `codex/hq-return` | `012c5f2378edd259c02a53501027f37f71f63ea6` |
+| `codex/build-out` | `802095c7829988e49fdf4fc5420def949d97119e` |
+| `codex/businesses-16-50-return` | `b3e65ab749a416f1221162400086a8776c42ae02` |
+| `codex/businesses-51-100-return` | `3e6390eb5534d5122861f76a2ac0a06ee03d8454` |
+| `codex/commercial-return` | `29b8b633bbca34fc5691d5edd80ae06d528e20d2` |
+| `codex/core-return` | `6ac057f851061371fbeef1902d68b925604bac78` |
+
+git identityは `LPアトリエハマ <lpatorieham@gmail.com>` に設定済み。コミット前に直近commitの署名状態を `git log --show-signature` で確認する。
+
+### B04原票の取得可否
+
+Driveで「B04 価格承認 原票」「B04 商品責任者 価格承認者」「naad33c3ea259 owner claim receipt」を検索し、返却上位各12件と該当本文を確認した。確認した資料はHQ master v42（Drive ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`、更新 `2026-12-06T18:49:46.786Z`）、B04 master v29（ID `1Yh87B39KAuc06d_xR5U2nXWFZn8k_LgxbEJ6TezwClw`、更新 `2026-12-05T23:05:38.487Z`）、publication/onboarding v3（ID `1Xen2SwBRK1boCrK8avGTUXn93OZvuWkbx1Od3ZV7R3E`、更新 `2026-11-28T06:06:03.492Z`）および検索結果に含まれた既存handoff/brief類。今回の検索結果・取得本文の範囲では以下はいずれも未取得（`UNKNOWN / Not retrieved`）。全Driveや別アカウントに原票が存在しないとの断定ではない。
+
+| 対象 | 今回確認できたこと／取得可否 | 次に要る原票と提示元 |
+|---|---|---|
+| B04価格承認原票 | 未取得。HQ master v42の3万〜5万円はCoconala service `4518944` の別サービス比較・条件付き試算であり、B04の価格決裁ではない。既存B04 note記事の記録価格¥980とも区別する | B04専用の承認済み仕様・価格根拠・版・承認者・承認日を含む価格決裁記録。HQ商品/価格原票の管理役から提示が必要。今回確認資料から個人名は得られず |
+| 現任の商品責任者 | 未取得。役割記述のみでは氏名・現任性・有効期間を確定できない | 有効期間と責任範囲を含む現行商品割当台帳。HQ商品割当台帳の管理役が必要。個人名未取得 |
+| 価格承認者 | 未取得。価格決裁権限表およびB04固有の承認履歴なし | 現行の決裁権限表とB04承認履歴。HQ決裁/承認履歴の管理役が必要。個人名未取得 |
+| 販売ページowner/claim・編集権限receipt | 未取得。記事ID `naad33c3ea259` に結びつく現行claim/編集receiptなし | 正規アカウント、現任owner、claim範囲・期限、編集接続を結ぶ権限台帳または公式receipt。note実行owner/アカウント権限の管理役が必要。個人名未取得 |
+| 原票を実際に提示する人 | 未取得。資料から役割候補を超える氏名・連絡先・現任者との対応を特定できない | 上記各原票の提示担当を氏名付きで示す現行割当/管理者台帳またはreceipt。外部照会は行っていない |
+
+既存¥980記事とCoconalaの3万〜5万円サービス比較は別物として維持する。今回ライブページ、管理画面、編集権限は確認・変更していない。ZIP照合も再実施していない（既往の確定記録を維持）。
+
+### P466 HQ直接確認
+
+最新取得HQ returnは `codex/hq-return` のcommit `012c5f2378edd259c02a53501027f37f71f63ea6`（parent `b75db3b418ad1c0778de9f9042fcee4b9a15bf8e`、subject `Record HQ patrol 567 Build 559 verification`、path `codex/returns/hq.md`、blob `b660eb83cfa2c6152feff17d9a6df6c3cfc0ad18`）。本文（1,988,840文字）を完全SHA `7f08c992717167018f2f34c66b2cfe5828b7b1db` で検索し、完全一致は0件。HQ master v42（上記Drive ID・更新時刻、724,339文字）でも同一完全SHAは0件。したがって今回確認できたHQ資料ではP466の直接確認は**未確認／未取得**。P466のpath/blobを示すHQ照合証跡およびHQ側提示・記録担当者名も取得できていない。他レーンの参照でHQ確認を代替していない。
+
+**前進した項目：** 巡回577時点からHQ returnが巡回567のcutoffへ進んだ実体を読み、その本文とHQ master v42の両方で対象完全SHAがないことを再確認した。B04の3資料・検索結果を現cutoffで再点検し、各不足に必要な原票と管理役の種類を対応づけた。**取得できなかった項目：** B04の価格承認原票、現任の商品責任者名、価格承認者名、ページowner/claim/edit receipt、原票提示者名、P466のHQ直接確認とHQ担当者名。資料上、今回これらを取得できる現任の個人は特定できず、外部照会も行っていない。
+
+### 維持事項・残件
+
+STOP・HOLD50維持。B04に関する資料照合のみ実施し、対外送信・応募・投稿・納品、販売・配置・価格/権限変更、ChatGPT定期jobの変更・新規作成・再有効化、判定変更・PASS格上げはしていない。P210 cutoff表不一致とClarify項目4は未解決のまま保持し、推測で補っていない。HAMMY-MONEY-001の入金・本人労力10〜15%を示す同一取引ID証跡も未取得。
+
+**やりのこしたことは？（巡回578）** B04専用価格決裁原票、氏名と有効期間付き現任商品責任者、価格承認者と権限表/承認履歴、記事IDに結びつく正規owner/claim/edit receipt、各原票の実際の提示者名。P466完全SHA・path/blobのHQ直接確認とHQ側記録担当者名。P210 cutoff表不一致とClarify項目4の訂正原典。購入者/非購入者QA、販売・入金・本人労力の同一取引ID証跡。
