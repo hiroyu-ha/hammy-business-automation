@@ -17137,3 +17137,45 @@ HAMMY-MONEY-001の定型ゴール（自動でお金を稼ぐマシーン、対�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得は推測で補っていない。巡回562の完了時刻とGit commit時刻の約12時間差も、前回の限定検索内で説明ログ未発見・理由未確認のまま維持する。
 
 **やりのこしたことは？（巡回564相当）** U1/U2の正式名称・原票ID・格納先、取得を担当するHQのnamed owner/custodian・claim/権限、請求文の送信（今回対象外）とHQの返却応答、原票の来歴・受領検収、実入金・利益・本人労力を示す証拠が残る。goal-reset/41の完成文、巡回562時刻差を説明する独立ログ、HQ P427・P454・P466、P514/P513開始SHA差、P210 cutoff表不一致とClarify項目4も未解決。
+
+## 巡回565 — 事業20 U1/U2の正式対応・原票所在・取得担当の特定
+
+### 前回完了本文と開始時先端の照合
+
+作業開始時に設定したGit identityは `LPアトリエハマ <lpatorieham@gmail.com>`。`git ls-remote origin` で実測した開始先端は次の通り。自己branchの実測値 `8eb504d55df131fc23f049167f45d303e4513ffb` は巡回564相当の報告SHAと一致した。実測後に全refをfetchし、この実測値だけを本巡回の開始cutoffとして使った。
+
+| ref | 開始時ls-remote実測SHA | 追記 |
+|---|---|---|
+| `codex/businesses-16-50-return` | `8eb504d55df131fc23f049167f45d303e4513ffb` | 巡回564報告SHAと一致。 |
+| `codex/build-out` | `f890fe1d84bad9da62dfa59945ed9c71460fa4ec` | 指示文記載値と一致。 |
+| `codex/hq-return` | `6ceb3075a40846f83506b54fa07dc4a19b7f6584` | 指示文記載値と一致。 |
+| `codex/businesses-1-15-return` | `0f726cc2c9544e0c51d7e5428e7fed000332a1de` | 指示文記載値と一致。 |
+| `codex/businesses-51-100-return` | `9c9c82e23f9eef59eeffa93e47e84a4ea0a906cc` | 指示文の `8c30ae445690ac82dd5dae14c9f6fe6d03a51b1f` とは不一致。実測先端のparentがその値であり、今回は実測値だけをcutoffとした。 |
+| `codex/commercial-return` | `80b96d93e21aa6fb718f3a5a597c44924ee6cb1b` | 指示文記載値と一致。 |
+| `codex/core-return` | `31966004af1e01a86091e69a11b22ae37c7b1abe` | 指示文記載値と一致。 |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 指示文記載値と一致。 |
+
+前回self commit `8eb504d55df131fc23f049167f45d303e4513ffb` のGit実体はparent `7cc89e4b8bb2a56aad77af7383daaec6de90592e`、subject `Record patrol 564 B20 source return check`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、変更path `codex/returns/businesses-16-50.md`、同commit時blob `277722df5ea91225e629b9bef70b46a17793e099`。前回記録は「請求ドラフト未送信、HQ受領・応答なし、原票返却証跡なし」と明示しており、実請求やHQの受諾を主張していない。
+
+### 読み取り確認と範囲
+
+実測cutoffでfetchしたself `8eb504d…`、Build `f890fe1…` / `codex/returns/build-out.md` blob `6fe9ea8005fc8d2348a45582f6c26364cda939de`、HQ `6ceb307…` / `codex/returns/hq.md` blob `16f7a128f3ef63e4db390bff00390db670666c58`、事業1–15 `0f726cc…` / `codex/returns/businesses-1-15.md` blob `6a62f0140136d7c2e525a1417b75926ac95f08ca`、B51代替 `9c9c82e…` / `codex/returns/businesses-51-100.md` blob `a4ce3f9d1f94187f67e866dffcb5422efc873a89`、Commercial `80b96d9…` / `codex/returns/commercial.md` blob `ff1303c9235208b97f6e223b49ea4c33ba730220`、CORE `3196600…` / `codex/returns/core.md` blob `cecc2b46a6530f7faee70921b0f61396cbe93a0c` の現行返却を確認した。これら返却本文の公開範囲では、事業20 U1/U2を正式名称・原票ID・個別pathへ結び付ける記載、または前回ドラフトに対する受領・返却記録は見つからなかった。これは取得した返却本文内の照合であり、private systemや未列挙Drive階層に資料がないとの断定ではない。
+
+Driveは読み取りのみで検索・取得した。`goal-reset/41`、`事業20 U1`、`事業20 U2`、`U1 U2 原票`等の検索では、当該U1/U2の対応表を示す完成文・原票ID/格納先を確認できなかった。最新取得HQ MASTER DELTA v42（Drive ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`、更新 `2026-12-06T14:50:34.669Z`、取得本文718,515文字）には、B20の台帳・非本番QA・owner/claim待ちの記録がある一方、U1/U2名寄せ・原票ID・個別custodianの対応は確認できなかった。B20の匿名・非本番QA `事業20 待ち日数ネイティブ検収 v76（匿名・非本番）`（Sheet ID `1344rEK5WPaVQu380YBOiah32zkMdxazz8L7aQosTFow`、更新 `2026-12-06T12:03:45.659Z`）は、匿名化された待ち日数検収資料である。内部の「原票」参照は匿名QAの検収元を指す文脈で、U1/U2の正式対応表ではないため、どちらの原票にも割当てなかった。事業進捗ダッシュボード（Sheet ID `1-GZKgzsssMqKcKkQQQM6GpXBkHB34zm5e6VyUdjajIw`、更新 `2026-12-06T02:48:37.294Z`）も台帳であり、U1/U2の原票とは認定していない。Gmailは `after:2026/12/06` に続けて `"U1"`、`"U2"`、`"事業20"`、`"原票"` を個別検索し、各0通・次頁なし。これら限定検索結果は「送信済み請求がない／受領なし」を独立に証明するものではなく、ドラフトが未送信である既存記録とも矛盾しない。
+
+### U1/U2特定可否と必要な原典・担当
+
+| 項目 | 正式名称 | 原票ID・格納先 | 取得担当 | 今回の判定と次の具体物 |
+|---|---|---|---|---|
+| **U1** | 未特定。U1が指す対象・期間・記録種別を示す現行の権威ある対応表を取得できていない。 | 原票ID、source system、canonical path/Drive locatorいずれも未特定。 | named owner/custodian・claim・取得権限とも未取得。 | まず既存の事業20 U1/U2対応表または現行goal/WBS/owner-claim registerから、U1→正式名称・対象期間・原票ID・所管システム/格納先を読む必要がある。その対応を管理するHQ側の台帳custodianを指名してもらい、その後に当該source systemのnamed custodianが原本/native exportと来歴・受領記録を提示する。 |
+| **U2** | 未特定。U2が指す対象・期間・記録種別を示す現行の権威ある対応表を取得できていない。 | 原票ID、source system、canonical path/Drive locatorいずれも未特定。 | named owner/custodian・claim・取得権限とも未取得。 | U2についても独立に同じ対応情報を取得し、U1との取り違えがないことを確認してから、そのsource systemのnamed custodianが原本/native exportと来歴・受領記録を提示する。 |
+
+**現時点で言える担当は役割まで**：最初に必要なのは、U1/U2の定義と現行locatorを保持する経営HQの事業20 goal/WBSまたはowner-claim register管理者。今回その役割の実名・連絡先・claim IDは特定できていない。次に必要なholderは、対応表が指名する各systemの記録custodianである。これは必要な役割を記述したもので、現担当を確認したという意味ではない。`goal-reset/41`も検索で所在・完成版を確認できず、正本名・pathとしては採用していない。既存資料が存在しない場合に新規のU1/U2定義を作って代替することもしていない。
+
+事業20の段階ゴールはHAMMY-MONEY-001に従い、まず対象事業1件で月5万円入金を証跡つきで達成し、最終的に事業単体で月20万円、本人労力10〜15%とする。U1/U2の定義が未取得なので、両原票が売上・入金を示すものだとは推測していない。ゴール進捗を判定するには、U1/U2の正規定義に加え、実際にそれらが収益証拠を担う場合は、同じ取引IDで結び付く注文/契約・納品/受領・決済/入金の正規記録と本人労力記録が必要になる。これらの原票も今回取得しておらず、収益目処・実績は未確認。
+
+### 状態・やりのこし
+
+返却状態は **内部追跡待ち** を維持する。U1/U2の請求ドラフトは既存のリポジトリ記録に残るが、今回も送信していない。HQへの送信、受領・応答、U1/U2原票の返却はいずれも確認していない。期限や無応答期間も推定していない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得は推測で補っていない。
+
+**やりのこしたことは？（巡回565相当）** U1/U2の既存権威対応表（正式名称・対象期間・原票ID・格納先）の取得、HQ台帳custodianと各source custodianのnamed owner/claim/権限の特定、対応表が指す原本/native export・来歴・受領証跡の取得が残る。請求ドラフトは未送信。売上/入金/利益・本人労力を示す正規の一次証拠、HQ P427・P454・P466、P514/P513開始SHA差、P210 cutoff表不一致とClarify項目4も未解決。
