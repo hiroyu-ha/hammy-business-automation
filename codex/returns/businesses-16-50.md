@@ -17314,3 +17314,62 @@ Driveで現行HQマスター `20261128_1645_HQ_MASTER_DELTA_v42_E承認入力結
 HAMMY-MONEY-001のゴール（対象事業1件でまず月5万円、最終月20万円の証跡付き入金、全工程の本人労力10〜15%、同一取引IDで集客から入金まで追跡）は維持する。U1/U2を収益証拠とは扱わず、今回実取引・入金・本人労力証跡は取得していないため、売上見込みや達成時期は算定しない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期job変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得を推測で補っていない。
 
 **やりのこしたことは？（巡回568相当）** HQ台帳custodianの実名・担当ID・権限付き照会経路、goal/WBS・owner-claim台帳のcanonical locator/revisionとB20 row/key、U1/U2各々の正式定義・期間・原票ID・system/path・claim/取得担当・原本/receiptを取得する。既存社内照会ドラフトは未送信。HQ P427・P454・P466、P514/P513開始SHA差、巡回556時刻差、P210 cutoff表不一致、Clarify項目4も未解決。
+
+## 巡回569 — B20台帳正本・管理者・U1/U2原票の継続照合
+
+### 前回本文と開始時Git cutoffの照合
+
+作業開始時のidentityを `LPアトリエハマ <lpatorieham@gmail.com>` に設定し、`git ls-remote origin 'refs/heads/*'` を再実測してからfetchした。今回の開始時実測値をcutoffとして扱う。指示文に記載された01:45 JST時点の測定値とは、後述のとおり2 refに差があった。
+
+| ref | 指示文記載の01:45測定値 | 作業開始時のls-remote実測 | 照合 |
+|---|---|---|---|
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 一致 |
+| `codex/build-out` | `79936cf8631bc645fd2fd3350226dec05e9f8dae` | `79936cf8631bc645fd2fd3350226dec05e9f8dae` | 一致 |
+| `codex/hq-return` | `5c87d26c467fdb5afc880d87b7dcee2da2cbb3f2` | `ba79dc07db7defc86de02a026199e1acf2189248` | 不一致。実測先端は列挙値の後続。実測先端のparentは列挙値。理由は未確認。 |
+| `codex/businesses-1-15-return` | `89cdd263be964e32b04667505c9f5f2b3fe2488d` | `89cdd263be964e32b04667505c9f5f2b3fe2488d` | 一致 |
+| `codex/businesses-16-50-return` | `395c24c13c1bd77abfcc020578a1e66aa4899a87` | `395c24c13c1bd77abfcc020578a1e66aa4899a87` | 巡回568報告SHAと一致 |
+| `codex/businesses-51-100-return` | `edd4975bac14726527bc17840329923ff6cde697` | `43f93c40c05ab9dece1f90cbae18a5fdc812e88f` | 不一致。実測先端は列挙値の後続。実測先端のparentは列挙値。理由は未確認。 |
+| `codex/commercial-return` | `e71cc2bf719aae34573ad34220b09e285bd5e3e3` | `e71cc2bf719aae34573ad34220b09e285bd5e3e3` | 一致 |
+| `codex/core-return` | `d4edad2ae76f04ff6da4af7b3400b3d6323146f4` | `d4edad2ae76f04ff6da4af7b3400b3d6323146f4` | 一致 |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | 一致 |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` | 一致 |
+
+巡回568相当の完了SHA `395c24c13c1bd77abfcc020578a1e66aa4899a87` は今回のB16 `ls-remote`先端と一致した。Git実体を再確認すると、568 commitのparentは `2053145e4b99831a3756a2ca6672be5a66cbf5f0`、subjectは `Record patrol 568 B20 ledger source follow-up`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathは `codex/returns/businesses-16-50.md`、568時点blobは `b4444c287056f20e3f3c8091cc632fb60b81ab83`。本文の結論はHQ台帳custodian、正本locator、U1/U2の定義・原票ID・取得担当・権限を未特定とし、社内照会文案は未送信としていた。今回その結論を開始点とした。
+
+### 返却レーンのcutoff本文とGit実体
+
+各レーンの開始時先端・parent・path/blobをfetch済みGitから照合した。別refが作業中に進んだ事実は、そのレーンの開始時本文として遡及させていない。
+
+| レーン | 今回の開始時SHA / parent / subject | 対象path / blob | B20台帳・U1/U2について確認したこと |
+|---|---|---|---|
+| HQ | `ba79dc07db7defc86de02a026199e1acf2189248` / `5c87d26c467fdb5afc880d87b7dcee2da2cbb3f2` / `Record HQ patrol 558 Build 550 and lane UI status` | `codex/returns/hq.md` / `7d7818c40ff76754b1ab5b8b71787bea8a9bfb81` | 本文はB16返却として巡回567時点のU1/U2・custodian未特定記録を参照する。HQ側の台帳custodian実名・担当IDや権限付き正本locator、U1/U2対応表の新たな指名は確認できない。 |
+| Build | `79936cf8631bc645fd2fd3350226dec05e9f8dae` / `0425800d306aac5847a3610c753ea9d189ed34df` / `Aggregate patrol 550 lane verification` | `codex/returns/build-out.md` / `9b2c51ffa426e1c853493992887dabe8048e9185` | P550集約はB20 U1/U2の正式定義・原票ID・canonical locator・担当者を新たに特定していない。 |
+| 事業1–15 | `89cdd263be964e32b04667505c9f5f2b3fe2488d` / `a4fd11ccecdc39ded1f16520f373d5a14014613e` / `Record patrol 567 B04 approval and HQ checks` | `codex/returns/businesses-1-15.md` / `bf69f0c1453df6eafc2012603b5b9b57884032df` | HQ P466の独立確認等を未確認としている。B20の台帳管理者・U1/U2原票を特定する根拠はない。 |
+| 事業51–100 | `43f93c40c05ab9dece1f90cbae18a5fdc812e88f` / `edd4975bac14726527bc17840329923ff6cde697` / `Record patrol 614 evidence prerequisites` | `codex/returns/businesses-51-100.md` / `e90ce56417b5fc903c20c2f18d9b9a6044314e5a` | 現行返却は別レーンの証跡前提・台帳担当役割を記すが、B20 U1/U2の担当者指名や正本・原票IDの証明ではない。 |
+| Commercial | `e71cc2bf719aae34573ad34220b09e285bd5e3e3` / `92d08062faaed20f85004e07a0251ca1b0b17cf3` / `Record patrol 558 P386 source reconciliation` | `codex/returns/commercial.md` / `d0094a21902ccf72119c86e9313dcbec5ce69380` | P386等の照合記録であり、B20の台帳・U1/U2対応を特定する原典ではない。 |
+| CORE | `d4edad2ae76f04ff6da4af7b3400b3d6323146f4` / `0310bb0f22361b73b686e95d699c35e3cc2e662e` / `Record patrol 580 source availability review` | `codex/returns/core.md` / `4d2c0e14a29a5c60b6a58a523532c493269dd639` | B20 current claim row/key等の取得前提を確認できるが、HQ台帳管理者の実名・担当IDやU1/U2の確定情報は得られない。 |
+
+### HQ台帳原典・管理者と事業20原票の特定可否
+
+Git返却の横断確認では、`HQ claim-ledger custodian`は取得を依頼すべき役割名として現れるのみで、今回のcutoff本文にも実名、検証可能な担当ID、連絡先、権限範囲、B20行を特定する登録キーはなかった。goal/WBS・owner-claim台帳の正本についても、canonical ID/path、版/revision、cutoff、B20 row/keyを一組として示す原典は見つからない。従って、管理者と台帳正本の所在は今回も未特定。
+
+### 後着Drive資料の限定確認（Git cutoff後の参照）
+
+Drive検索で現行HQマスター `20261128_1645_HQ_MASTER_DELTA_v42_E承認入力結合と取引受入`（ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`）の本文を読み直した。取得時のrevisionは `AHj4eMTbzLUYP8av1sH6b-j6xqc7mZ2OjYJRmRa7WPhrkavUJszs9fJUhkbekw9zMEUyZp4yRF1xuDqsOziV1T-lTWablgZeBHQCOxgcLgw`、modified時刻は `2026-12-06T16:48:52.227Z` (UTC; 2026-12-07 01:48:52 JST)。これは今回のGit開始cutoffより後に更新されたDrive資料として分離し、各Git返却のcutoff本文に混ぜていない。
+
+同文書にはB20の進捗・ダッシュボード参照があるが、U1/U2の正式原票labelと対応づける記載、原票ID、権威台帳のcanonical locator、named custodianは確認できなかった。B20進捗シート候補 `1-GZKgzsssMqKcKkQQQM6GpXBkHB34zm5e6VyUdjajIw` と非本番QAシート候補 `1344rEK5WPaVQu380YBOiah32zkMdxazz8L7aQosTFow` は参照先として記載されるが、要求されたowner-claim/goal-WBS正本またはU1/U2原票と認定する証拠はない。本文の表計算範囲や列ラベルに現れる「U1/U2」をU1/U2原票の識別子と読み替えていない。
+
+`B20 U1 U2 owner claim`、`HQ claim ledger B20 current owner`、`goal WBS register owner custodian`、`goal-reset/41`でDrive検索したが、この照会範囲で新しい正式対応表・担当指名は返らなかった。検索で見つからないことは不存在の証明ではない。`CMD_20261128_2342_01.md`、HQ v34、CORE_MASTER_INDEX v20も既知候補として再照合したが、今回必要なU1/U2 mapping、台帳の正本locator/revision、custodian実名を示す資料は確認できなかった。
+
+### 結論・必要な原票と保持者
+
+| 対象 | 今回の判定 | 次に必要な具体物と提示主体 |
+|---|---|---|
+| HQ台帳管理者 | 未特定。役割名のみ。 | HQの現行担当一覧またはowner/claim登録簿の管理者欄、実名または検証可能な担当ID、照会経路、権限範囲。保持者候補はHQ台帳custodianだが、本人は未確認。 |
+| goal/WBS・owner-claim正本 | 未特定。集約・dashboard候補を正本と認定できない。 | 現行正本のcanonical ID/path、revision/cutoff、来歴を保った原本/native exportとB20該当row/key。提示主体はHQ台帳custodian。 |
+| U1 | 正式名称、対象期間、immutable原票ID、source system/path、現owner/claim、取得担当・権限は未特定。 | U1定義とB20 row/keyを結ぶ権威対応表、原票ID、source locator、取得担当ID/claim/権限、原本・受領/検収記録。保持者候補は登録ownerと該当source record custodian。 |
+| U2 | U1と同じく未特定。U1との同一性・意味の同一性も未確認。 | U2を独立に定義し原票ID・格納先・owner/claim・取得担当・権限を結ぶ記録と原本/receipt。保持者候補は登録ownerと該当source record custodian。 |
+
+結果として、前回568から状態を変更できる証跡は得られず、HQ管理者・台帳正本・U1/U2はいずれも未特定。内部照会ドラフトは送信していない。HAMMY-MONEY-001の目標（月5万円から開始し、事業単体月20万円の証跡付き入金、全工程の本人労力10〜15%、同一取引IDで集客から入金まで追跡）は維持する。今回、実取引・受注・制作・納品・入金・本人労力の一次証跡は取得しておらず、売上時期や見込みは算定しない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得は推測で補っていない。
+
+**やりのこしたことは？（巡回569相当）** HQ台帳custodianの実名/担当ID・権限付き照会経路、goal/WBS・owner-claim正本のcanonical locator/revisionとB20 row/key、U1/U2それぞれの正式定義・対象期間・原票ID・source system/path・現owner/claim・取得担当/権限・原本とreceiptを取得する。内部照会ドラフトは未送信。HQ P427・P454・P466、P514/P513開始SHA差、巡回556時刻差、P210 cutoff表不一致、Clarify項目4も未解決。
