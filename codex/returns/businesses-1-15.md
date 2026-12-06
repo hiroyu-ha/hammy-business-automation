@@ -16957,3 +16957,48 @@ HQ master v42（ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`、更新 `2026
 STOP・HOLD50を維持。対外送信・応募・投稿・納品、価格/ページ変更、定期jobの変更・新規作成・再有効化、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。HAMMY-MONEY-001の入金および本人労力10〜15%の証跡は今回取得していない。
 
 **やりのこしたことは？（巡回574）** B04固有の価格承認原票、現任商品責任者・価格承認者の割当/履歴、記事owner/claim・編集権限receiptと提示者の実名。P466完全SHAと根拠path/blobを含むHQ直接確認と記録担当者。P210 cutoff表不一致とClarify項目4の訂正原典、承認後の正規編集/購入者QA、販売・入金の証跡。
+
+## 巡回575 — B04原票・提示担当者の取得可否とP466 HQ直接確認
+
+### 巡回574完了本文・開始cutoffの照合
+
+作業開始時にoriginの各対象refを git ls-remote で再実測し、その後fetchした。codex/businesses-1-15-return の実測先端 7ae4063edc8e82797199376bccb8a90e337a5b43 は巡回574完了報告SHAと一致。Git実体はcommit 7ae4063edc8e82797199376bccb8a90e337a5b43、parent be16227e81c63be0c17f594e00dd0be5d4e8ce52、subject “Record patrol 574 B04 approval and HQ P466 availability”、codex/returns/businesses-1-15.md、blob b9952d53e1b467a1d147dd04b1bb6c3058844324。巡回574本文の要点と返却blobを実読・照合した。最初のcommit前にGit identity LPアトリエハマ <lpatorieham@gmail.com> と直近logのauthor/emailを確認した。logの暗号署名欄はN（暗号署名なし）。
+
+今回の開始時 ls-remote cutoff（実測値）：
+
+| ref | 実測SHA |
+|---|---|
+| codex/businesses-1-15-return | 7ae4063edc8e82797199376bccb8a90e337a5b43 |
+| codex/hq-return | 81ae3decf87d2cdffbbf930eaf2671f0ce0fb17c |
+| codex/build-out | 7d70f20d503412bc5cf92d85c8e9c6200ad8b0bc |
+| codex/businesses-16-50-return | 1b73a40794a03201cada4da314f558e7d204bd70 |
+| codex/businesses-51-100-return | 19712940982c3ff271bf39b799b215d4305a828d |
+| codex/commercial-return | 83a12b0750b97ad2bb6fb2c2b4384cb558a142a0 |
+| codex/core-return | 0ff98885db2e6efff6894cce34a945b783c533ba |
+
+これらのrefは実測後にfetchした。開始先端の根拠には上記のls-remote実測値だけを使用した。
+
+### B04：価格承認・現任担当・owner/claim receipt
+
+巡回574の未取得結論を起点に、Driveで「B04 価格承認 原票」「B04 商品責任者 価格承認者」「naad33c3ea259 claim 編集権限」「B04 4分lease owner claim」を検索し、結果に出たHQ master v42（ID 1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc、最終更新 2026-12-06T18:49:46.786Z）、B04商品master v29（ID 1Yh87B39KAuc06d_xR5U2nXWFZn8k_LgxbEJ6TezwClw、最終更新 2026-12-05T23:05:38.487Z）、publication/onboarding v3（ID 1Xen2SwBRK1boCrK8avGTUXn93OZvuWkbx1Od3ZV7R3E）を取得・検索語該当箇所まで読んだ。価格決裁書・氏名付き現任者割当・記事IDに結びつくclaim/編集権限receiptを示す独立原票は、今回取得した資料・検索結果にはなかった。これは検索可能な資料範囲での未取得であり、全Driveや媒体内に原票が存在しないとの断定ではない。
+
+HQ master v42内の3万〜5万円記載はCoconalaの別サービス4518944およびその条件を置いた比較・試算として記載され、B04のnote記事とは範囲・品質が異なる扱い。したがって当該金額をB04の承認価格、価格妥当性、需要、決裁原票の証拠には使わない。B04既存記事ID naad33c3ea259 の980円記載は既存返却と過去の公開ページ実読を引き継ぐだけで、本巡回でライブ価格を再確認していない。980円商品と3万〜5万円案は別に扱い、価格変更・公開面操作はしていない。
+
+| 項目 | 巡回575で確定できたこと | 取得できなかったもの・次の提示元 |
+|---|---|---|
+| B04 3万〜5万円帯の価格承認 | 未確認。HQ v42のCoconala別サービス比較・試算はB04決裁根拠ではない | B04固有の提供仕様、価格根拠、版、承認者、承認日を含む承認済み価格決裁原票が必要。提示元の役割はHQ商品/価格原票管理者。個人名は取得資料にない |
+| 現任の商品責任者 | 未確認。商品master/設計briefの役割記述だけでは現任の氏名・任期を特定できない | 現行商品割当台帳（責任範囲・有効期間を含む）が必要。提示元の役割はHQ商品割当台帳管理者。個人名は未取得 |
+| 価格承認者 | 未確認。権限表およびB04固有の承認履歴を取得できず | 価格決裁権限表とB04承認履歴が必要。提示元の役割はHQ決裁/承認履歴管理者。個人名は未取得 |
+| 販売ページowner/claim・編集権限 | 未確認。B04資料は正規note owner/claimと編集接続（4分leaseを含む）を次工程条件として記録するが、現行receiptは含まない | 記事ID naad33c3ea259、正規アカウント、現任owner、claim範囲/期限、編集接続を結ぶ現行権限台帳または公式receiptが必要。提示元の役割は既存note実行ownerまたはアカウント権限管理者。個人名・提示担当者名は取得できず |
+
+したがって、「提示担当者名の取得可否」は今回のアクセス可能な原典からは取得不可。必要な管理役割までは区別できたが、そこに対応する個人名・連絡先・具体的な原票保有者を確認できる一次記録がない。外部照会はしていないため、誰が実際に提示できるかも未確認。B04限定の既定範囲を越える価格/ページ操作や連絡は行っていない。
+
+### P466：HQ側直接確認
+
+最新の取得済みHQ returnはcodex/hq-return先端 81ae3decf87d2cdffbbf930eaf2671f0ce0fb17c、parent 710b73309bc1bdc245aa1caae1b757377fefb49e、subject “Record HQ patrol 565 Build 557 verification”、path codex/returns/hq.md、blob 5d5e2e2477c1c4931bba07e793c9b9d589300d59。本文全体で対象完全SHA 7f08c992717167018f2f34c66b2cfe5828b7b1db の出現は0件（短いP466表記は過去記録にあるが、対象SHAの直接照合記録ではない）。最新HQ master v42の取得本文でも同じ完全SHAは0件。よってP466のHQ側直接確認は**未確認**で、今回も取得できなかった。別レーンの引用・短縮表記はHQ直接確認に置き換えない。HQ側本文から記録担当者名も確認できず、取得可否を先に進めるために必要なのは対象完全SHAと根拠path/blobを明記するHQ直接照合記録および提示担当者の特定である。
+
+### 維持事項・残件
+
+STOP・HOLD50維持。外部送信・応募・投稿・納品、価格/ページ/権限変更、ChatGPT側定期jobの変更・新規作成・再有効化、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。HAMMY-MONEY-001の月5万円/月20万円入金と本人労力10〜15%を裏付ける同一取引ID証跡も今回取得していない。
+
+**やりのこしたことは？（巡回575）** B04価格承認原票、現任商品責任者・価格承認者の氏名付き割当/決裁履歴、記事owner/claim・編集権限receipt、および実際に原票を提示する担当者名。P466完全SHAと根拠path/blobを含むHQ直接確認・記録担当者名。P210 cutoff表不一致とClarify項目4の訂正原典、承認後の購入者/非購入者QA、販売・入金および本人労力の証跡。
