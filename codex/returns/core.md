@@ -14455,3 +14455,33 @@ Driveで `goal-reset/34` および `goal-reset 34 custodian` を再検索、Gmai
 HAMMY-MONEY-001を維持する。対象事業1件でまず月5万円、最終的に事業単体で月20万円の入金を証跡付きで達成し、本人の労力を全工程の10〜15%とする目標。今回の照合は売上・入金実績を示さず、売上見込みも算出していない。STOP・HOLD50を維持。B04限定解除の操作なし。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得を推測で補っていない。
 
 **やりのこしたことは？（巡回588）** goal-reset/34の承認済み原本・正式な群1/3/7定義・custodian/保存先、「取得5群」の一次根拠、Windows原票11群の日時/run-cycle/hash付き原bytesと記入済みreceipt、CMD1020原bytes・独立expected hash・検証器/issuer証跡、P210 cutoff訂正原典、Clarify項目4の承認済み訂正原典。これらを提示できる役割は記録したが、個人名と実物証拠は未取得。
+
+## 巡回589 — P588実体照合、資料名別の受入差分確認
+
+### 開始先端・P588完了の照合
+
+開始時に `git ls-remote origin refs/heads/codex/core-return` を実測し、`bd1d5c700d1334a983f9247557d24e5eec8e3244` が前回588完了報告SHAと一致することを確認してからfetchした。P588 commitはparent `0ff98885db2e6efff6894cce34a945b783c533ba`、subject `Record patrol 588 intake and source audit`、path `codex/returns/core.md`、blob `6fbdd6f10e1e46bbba053a4f8ad1eda5e7710eb2`。author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。開始時にidentityを設定し、今回の最初のcommit前に`git log --show-signature`でmetadataを確認した（暗号学的署名の確認ではない）。
+
+### 正式なgoal-reset/34とcustodian
+
+本巡回でDrive `goal-reset/34`、Gmail `"goal-reset/34"`、Notion `goal-reset/34`を再検索し、各0件。Drive関連検索で得た `CORE_MASTER_INDEX_v34_20261128_現地ACK版特定` と `HQ_HANDOFF_CORE_v34_20261128_現地ACK版特定` を取得・本文確認したが、いずれもCORE運用/受入の別資料であり、goal-reset/34の正式欠陥定義、群1/3/7の正式受入条件、記録custodianを特定していない。Git内の `operations/windows-operator-pack.md` と同梱kitも現地収集手順であり、goal-reset正本ではない。
+
+結論は接続済み検索範囲で**goal-reset/34原典は未取得、custodianは未特定**。資料不存在とは断定しない。引き続き必要なのは承認済み原本/exportとrecord ID・版/日付/hash、正式定義・受入条件、担当ID/保存先。個人名を推測せず、外部照会は送信していない。
+
+### 30項目・11群の取得状況
+
+確認資料：`codex/returns/core-windows-send-set/03-返却様式.csv`、`04-HQ受入記録様式.csv`、`core-windows-operator-bundle/windows-operator-pack.md`、各script `windows-kit/01-s01-deployment.ps1`、`02-natural-cycles.ps1`、`05-cmd1020-local-hash.ps1`。03様式の30行すべて`not retrieved`で、群ごとの行数・状態は **群1 3/3、群2 1/1、群3 2/2、群4 3/3、群5 4/4、群6 3/3、群7 2/2、群8 4/4、群9 3/3、群10 3/3、群11 2/2がNot retrieved**。取得日時・run/cycle・execution ID・declared/computed hashは空欄。04受入様式は未記入receipt 1行のみで、実受領証拠は0。全群Not retrieved・照合未了を維持し、「取得5群」との記載差は未解決。
+
+### 群1・群3・群7：資料間差分と判定再開条件
+
+**3群とも判定再開不可・保留継続。**今回確認した差分と不足証跡は以下の通り。
+
+1. **群1／S01 deployed file:** `windows-operator-pack.md`項目1は現行versionとfile setのfull SHA-256を求める。一方 `03-返却様式.csv` 3行目は`deployed_original_file`をfile単位で求める。`01-s01-deployment.ps1`は供給された配備pathのversion/hash/sizeとmanifest/summaryを書き出すが、原ファイルbytesを出力先へ複写しない。したがってpack・CSV・scriptに要求/出力の差があることは確認できたが、どれを正式基準とするか示すgoal-reset/34原典も実物も未取得。bytes要件の合否は確定できない。
+2. **群3／自然cycle event logs:** pack項目3はWindows OS event logsとするが、`03-返却様式.csv`の群3二行はSystem/Application native export (`.evtx`)を指定。`02-natural-cycles.ps1`はstage0_runs原本を複写する一方、System/Applicationイベントを`.clixml`として出力する。形式差は資料・script間で確認済み。goal-reset/34の明示的受入規則と自然cycle実run/receiptがないため、`.clixml`を受理するか`.evtx`必須かは決められない。
+3. **群7／CMD1020:** pack項目7と`03-返却様式.csv`はoperator local full-hash recordを求め、CSVでは原bytesはprivate transferが許可された場合のみの条件付き別行。`05-cmd1020-local-hash.ps1`は指定pathのlocal SHA-256/bytes/UTCをJSON出力するだけで、独立expected hash比較やverifier/issuer実行証跡を生成しない。group6欄にはreceiver verifier source・deployed version・issuer refusal logが別項目で存在するが、該当実物・Windows自然runは未取得。群7の原bytes/独立期待値/検証器証跡を確認できないためCMD1020は**BLOCKED**維持。
+
+### 維持事項・次に要る証拠
+
+HAMMY-MONEY-001の固定ゴール、STOP・HOLD50を維持。B04限定解除の操作なし。対外送信・応募・投稿・納品なし。定期job変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。
+
+**やりのこしたことは？（巡回589）** goal-reset/34承認済み原本・正式受入定義・custodian/担当ID/保存先、「取得5群」の一次記録、30項目の日時/run-cycle/hash付き原票と記入済receipt、群1の正式なbytes受入基準、群3の`.clixml`/`.evtx`受入判定、群7の原bytesまたは独立expected hash・verifier/issuer証跡、P210訂正原典、Clarify項目4訂正原典。これらが来るまで3差分は保留、CMD1020はBLOCKED。
