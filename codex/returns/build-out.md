@@ -3085,3 +3085,7 @@ P210 cutoff表不一致、Clarify項目4、P391/P390番号差は未解決。商�
 ## 巡回530集約
 
 巡回529報告SHA `637ab0223f7affd1439d32cc37b450e22dd701ef` は開始時 `git ls-remote` のBuild先端と一致した。P529で分離されたHQ `dc25fa0b61fd83a1f931e81e9c4da0fece84138c`、B1 `8dbb7a887d94158039517c9ff537d12cbaa7164a`、B51代替 `10c2f8e54899318091f0c9eaee301eab0f9d7d20` の本文を照合した。依頼に列挙された6 refを照合後、開始時の実測でそれらより後続だった6 refも本文・parent・path/blob・再hashを確認。全12件の再hash一致。読了後のref前進なし。P210/Clarify 4未解決、P466/HQ証拠、B51通常lane、Commercial P386、CORE原票等の不足は維持。STOP/HOLD50、外部行為・定期job変更・判定変更なし。詳細：[巡回530](build-out/patrol-530.md)。
+
+## 巡回531集約
+
+巡回530完了報告SHA `c256e87f9b844cf13223781a8aae0223537c0283` は開始時 `git ls-remote` のBuild先端と一致。開始時実測の6 lane本文・parent・path/blob・再hashを照合し、全件一致した。読了中に進んだHQ `08f7458296288bcf0eec7273cd48bf40a2d9c10b`、B51代替 `67852083f04a7989580597568fa645f54206626b`、商業 `35d950b05247bb9d1dd9ec7d6bdadbeb72d8a64e`、CORE `d408ab11d5cb730ef9b4b21700c165342749f4a8` も別cutoffとして本文照合・Git tuple・再hashを確認。読了後のB1 `806d17426dac1a04b46743cbc048cfacb2cdfa24` はSHAのみ・本文未読・未検証。P210/Clarify 4、P466/HQ等の記載差、独立証跡、B51通常lane、P386、Windows原票/CMD1020等の残件は維持。STOP/HOLD50、外部行為・定期job変更・判定変更なし。詳細：[巡回531](build-out/patrol-531.md)。

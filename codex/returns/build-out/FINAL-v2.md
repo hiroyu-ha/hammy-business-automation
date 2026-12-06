@@ -6458,3 +6458,7 @@ P528 report `bea166e7dcaab4be596e9bf61857af74dccb0fb0` matched start-time `ls-re
 ## Patrol 530 evidence update
 
 Patrol 529 report `637ab0223f7affd1439d32cc37b450e22dd701ef` matched the start-time Build `ls-remote`. The three P529-separated refs were body-verified. The six user-listed refs and six later start-time measured lane tips were checked for body, parent, path/blob and blob rehash; all matched. No refs advanced after the read-time remeasurement. Unresolved evidence gaps and STOP/HOLD50 remain unchanged. Details: [Patrol 530](patrol-530.md).
+
+## Patrol 531 evidence update
+
+Patrol 530 report `c256e87f9b844cf13223781a8aae0223537c0283` matched start-time Build `ls-remote`. Six start-cutoff lane bodies and four later cutoffs were checked for parent/path/blob and blob rehash; all matched. After-read B1 `806d17426dac1a04b46743cbc048cfacb2cdfa24` is recorded SHA-only/unread/unverified. STOP/HOLD50 and unresolved evidence gaps remain unchanged. Details: [Patrol 531](patrol-531.md).
