@@ -737,3 +737,4 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回509：6レーン締切のcommit/parent/path/blobとblob再hashを照合。508で分離されていた3 refは今回本文確認済み。読了後の事業1–15・B51代替・商業・CORE 4 refはSHAのみ・本文未読・未検証として分離し、受入証拠に算入しない。STOP/HOLD50と未解決事項を維持。詳細：`codex/returns/build-out/patrol-509.md`。
 巡回510：実測した6 lane先端のcommit/parent/path/blobを照合し、blob再hash一致を確認。依頼文と実測が異なるHQ/B51代替/商業については指定SHAも祖先として本文確認し、実測先端と区別。巡回509で分離された4 refは本文確認済み。読了後のB1/B16/COREはSHAのみ・未検証で受入証拠に算入しない。STOP/HOLD50と未解決事項を維持。詳細：`codex/returns/build-out/patrol-510.md`。
 巡回511：6レーン締切のcommit/parent/path/blobとblob再hashを照合。510で分離されたB1/B16/CORE 3 refは本文確認済み。読了後のHQ・事業1–15・B51代替・商業・CORE 5 refはSHAのみ・本文未読・未検証として受入証拠に算入しない。STOP/HOLD50・未解決事項を維持。詳細：`codex/returns/build-out/patrol-511.md`。
+巡回512：6締切refのcommit/parent/path/blob・再hashを照合。511の未検証5 refを本文確認済みに更新。読了後HQ/B1/B16/B51代替の4 refはSHAのみ・本文未読・未検証で受入証拠に算入しない。STOP/HOLD50・P210/Clarify #4未解決を維持。詳細：`codex/returns/build-out/patrol-512.md`。
