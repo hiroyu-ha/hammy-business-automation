@@ -2782,3 +2782,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回514：6 lane本文・parent・path/blob・blob再hashを照合。定期job変更なし。実行履歴・receipt・独立監査・宛先側照合・7日安定性の追加証拠ではなく、安定日数加算なし。513の未検証6 refを本文確認済みに更新。読了後HQ/B1/B16/COREの4 refはSHAのみ・本文未読・未検証で根拠に不算入。STOP/HOLD50、P210・Clarify #4未解決。詳細：`codex/returns/build-out/patrol-514.md`。
 巡回515：6 lane本文・parent・path/blob・blob再hashを照合。定期job変更なし。実行履歴・receipt・独立監査・宛先側照合・7日安定性の追加証拠ではなく、安定日数加算なし。514の未検証4 refは本文確認済み。読了後6 refはSHAのみ・本文未読・未検証で根拠に不算入。STOP/HOLD50、P210・Clarify #4未解決。詳細：`codex/returns/build-out/patrol-515.md`。
 巡回516：6 lane本文・parent・path/blob・blob再hashを照合。定期job変更なし。実行履歴・receipt・独立監査・宛先側照合・7日安定性の追加証拠ではなく、安定日数加算なし。515の未検証6 refは本文確認済み。読了後HQ/B1/B51代替/商業/CORE 5 refはSHAのみ・本文未読・未検証で根拠に不算入.STOP/HOLD50、P210・Clarify #4未解決。詳細：`codex/returns/build-out/patrol-516.md`。
+巡回517：6 lane返却記録とP516分離B1/B16をGit上で照合。定期job変更なし。実行履歴・receipt・独立監査・宛先側確認・7日安定性の新証拠ではないため安定日数加算なし。読了後進行なし。P210・Clarify項目4未解決。詳細：`codex/returns/build-out/patrol-517.md`。
+巡回517読了後の事業16–50 ref `5baea841b3a2d3033a693682e090f0581faec21c` はSHAのみ・本文未検証。新たなjob安定性証拠ではない。
