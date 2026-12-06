@@ -16782,3 +16782,40 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得情報は推測で補っていない。
 
 **やりのこしたことは？（巡回527）** P210 cutoff表不一致とClarify項目4の訂正原典、HQ P518本文・Build P518集約・巡回519指示のref集合およびSHA差を説明する権威記録とref原典照合、P502開始SHA記載差と追加測定時刻の独立ログ、P391/P390・過去SHA出所差・P466/HQ収載差の根拠、各部門owner/claim・独立業務原票・receipt/QA、B51通常lane、商業P386・tracker証跡、Windows原票群1–11/CMD1020・CORE群別根拠、既存7 jobの履歴・receipt・監査・独立照合・7日安定記録が残る。
+
+## 巡回528 — HQ P527照合とBuild P520独立検証
+
+### 開始時先端と前回完了本文
+
+開始時 `git ls-remote origin` 実測値はHQ `codex/hq-return` = `e6d742f36d9de558729c4338a34acf5608c5eab2`、Build `codex/build-out` = `98d8ec8d77f84d22aabec26776320e1b38a0b24e`。HQ先端は前回（巡回527）完了報告SHA `e6d742f36d9de558729c4338a34acf5608c5eab2` と一致し、Build先端は指定Build P520 SHAと一致した。実測後に両refをfetchした。
+
+巡回527完了本文をGit上で実読した。HQ commit `e6d742f36d9de558729c4338a34acf5608c5eab2` のparentは `a225787a945f2113c2ad422efa0a7a3c273f3f57`、subject `Record HQ patrol 527 verification`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### Build P520の独立Git実体照合
+
+指定commit `98d8ec8d77f84d22aabec26776320e1b38a0b24e` は開始時Build先端と一致した。parentはBuild P519 `2816f2709bda05401647fba81c998c74ee3d0dfc`、subject `Aggregate patrol 520 lane returns`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`。commit本文、変更pathおよび `codex/returns/build-out/patrol-520.md` を実読した。全8変更pathについて、commit treeに記録されたblob IDとcommit時点のpath内容に対する `git hash-object` 再計算値が一致した。
+
+| path | tree blob = 内容再hash |
+|---|---|
+| `acceptance/checklist-20.md` | `9ad91f5c2ce48f2867f066a9ed5f74bbdb963ffd` |
+| `codex/returns/build-out.md` | `acaf4d38896ac957c0cc005fa43915c3420ea415` |
+| `codex/returns/build-out/FINAL-v2.md` | `c2a0a5a717fd482a2448d671425276866e505756` |
+| `codex/returns/build-out/checklist-proposal.md` | `5ab1bffae1285d858460a053e6bb5ca2df964f85` |
+| `codex/returns/build-out/jobs-dossier.md` | `8ae244c80ec7c55ab7195ad98f17a4b58012b3f7` |
+| `codex/returns/build-out/patrol-520.md` | `8be95979fb28a30df4efabc32a4da3a5ff8fdf4e` |
+| `codex/sessions/registry.md` | `5802775af57b5f94fb15c9740326476df4863f4a` |
+| `operations/stability-ledger.md` | `7a5135dba1cfc0e676313eddb04ebd462c05e276` |
+
+独立に確認した範囲はBuild P520 commit・本文・変更8ファイルのGit整合性であり、P520本文内の各部門返却や業務原票の独立認証ではない。
+
+### HQ P518分離ref記載差
+
+差は未解決のまま維持する。HQ P518本文の分離refはB1 `bc511a70a490f8daded58d0f7a5731c77c69df3a`、B16 `0f1a675c309733b9a40d33694e72a34ce64557b3`、CORE `818411d4b5ade306efce72bd587c0f055fb01a5b`。巡回519指示・記録側のrefはB1 `b6131ba0edc730e8b5f3d70efcf618882ba03301`、B51代替 `6c228f10ae86c114afea64d02c1562484d6831b0`、商業 `0a6e7014a1c30ccb7e3e18c88713048f97daf16b`。加えて、今回実読したBuild P520本文は、同P520 cutoffの6レーン値としてHQ `a225787a945f2113c2ad422efa0a7a3c273f3f57`、B1 `fd5b3a5e2ee9cd6daa63b0c9e8ba569fc7989383`、B16 `97d9fad20f57fb9a4936fb2a9360e9997fb0f342`、B51代替 `2c28fb6c39dc1f3b2a511875875301974f25ea2d`、商業 `8fcdd73dbed67cf1b84b185c4f67ecca229b1b53`、CORE `a8bbe7ead72568b18c9fb88fd4e9dda6f93fec32` を記載する。
+
+これらはそれぞれの本文・指示に記載された時点の値として区別する。Build P520のcutoff表記はHQ P518の「読了後分離ref」と巡回519指示の対象差を説明・解決する権威根拠ではない。根拠は未取得。読み替え・統合・遡及訂正を行わず、列挙refの本文・parent・path/blobも本巡回では照合していない。
+
+### 維持事項・残件
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得情報は推測で補っていない。
+
+**やりのこしたことは？（巡回528）** P210 cutoff表不一致とClarify項目4の訂正原典、HQ P518・Build P518/P520・巡回519指示のref記載差を解消する権威記録と各ref原典照合、P502開始SHA記載差と追加測定時刻の独立ログ、P391/P390・過去SHA出所差・P466/HQ収載差の根拠、各部門owner/claim・独立業務原票・receipt/QA、B51通常lane、商業P386・tracker証跡、Windows原票群1–11/CMD1020・CORE群別根拠、既存7 jobの履歴・receipt・監査・独立照合・7日安定記録が残る。
