@@ -16647,3 +16647,35 @@ Windows原票群1–11とCMD1020、独立業務原票、B51通常lane、Commerci
 独立業務原票、B51通常lane、Commercial P386/tracker/custodian/公式照合日、Windows原票群1–11とCMD1020、「取得5群」記載の一次根拠、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録も未取得または未確認である。STOP・HOLD50を維持し、対外送信・応募・投稿・納品、ChatGPT側定期jobの変更・新規作成・再有効化、判定変更・PASS格上げは行っていない。未取得は推測で補っていない。
 
 **やりのこしたことは？（巡回549相当）** HQ P427の独立原票・owner/claim/receipt/QA、P454本文の独立実読範囲、P466のHQ独立証跡・完全SHA収載・訂正原典、P514/P513開始SHA差の独立測定原典、P210 cutoff表不一致とClarify項目4の訂正原典、番号・SHA差の権威根拠、独立業務原票、B51通常lane、Commercial P386とtracker/custodian/公式照合日、Windows原票群1–11/CMD1020および「取得5群」の一次根拠、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録が残る。
+
+## 巡回550 — 巡回549本文照合と各cutoffの追跡
+
+### 前回本文と開始時先端
+
+開始時の `git ls-remote origin refs/heads/codex/businesses-16-50-return` 実測値 `4a00212a96cbfed88e39221fcd623caafe6fb85d` は巡回549相当の報告SHAと一致した。実測後にfetchし、巡回549 commitのGit実体はcommit `4a00212a96cbfed88e39221fcd623caafe6fb85d`、parent `18f660e092ad6d7084378aa3bbcba3f159b9fb14`、subject `Record patrol 549 reconciliation`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、変更path `codex/returns/businesses-16-50.md`、同commit時blob `483fddd856d76275ebb27d06ff90a007f8b80893` と確認した。完了本文・SHA・Git metadataに不一致はなかった。
+
+### 後着laneの別cutoff
+
+作業中にref先端を別途測定してfetchし、最新の到着返却本文、commit/parent、path/blobを確認した。開始時の自部門先端とは混同しない。前回観測から不変だったrefも、下表の現在の実測値として記録する。
+
+| lane / cutoff | commit / parent / subject | path / 同commit時blob | 本文の確認結果 |
+|---|---|---|---|
+| Build P531 | `e11b8968288144bd1f2676dc080dbaa2e212d066` / `c256e87f9b844cf13223781a8aae0223537c0283` / `Aggregate patrol 531 lane returns` | `codex/returns/build-out.md` / `ff71a3fd08a6a7224751d01046c27a3de6432850` | P530でのcutoff照合を記録。P466/HQ、P210、Clarify #4および独立証跡の不足は未解決。 |
+| HQ P538 | `08f7458296288bcf0eec7273cd48bf40a2d9c10b` / `f69de23f4dd38b103eaff5ee50e903cc7635aed3` / `Record HQ patrol 538 verification` | `codex/returns/hq.md` / `2b9ca45d6ec815bc6ae18ecca260bde1ff0f8e4c` | HQ/Build cutoff差を解消する権威原典とP466/HQ独立根拠は未取得。 |
+| 事業1–15 P548 | `806d17426dac1a04b46743cbc048cfacb2cdfa24` / `229bcb0a3b08b0239751da0b87bfbae7db38a7b6` / `Record patrol 548 P466 HQ follow-up` | `codex/returns/businesses-1-15.md` / `723147fad853f58891e2402684a6a0dfd643b3a4` | HQ P538本文ではP466完全SHAを確認できず。Build/B16等の別lane記載はHQ独立確認ではない。 |
+| B51代替 P594 | `67852083f04a7989580597568fa645f54206626b` / `362d21fad4c6c1917bee9adad1f2d1daeadcfa61` / `Record businesses 51–100 patrol 594 verification` | `codex/returns/businesses-51-100.md` / `026eabca8f57bca1c094f5a06a139b230fbd0bf4` | 代替laneの返却。通常laneや独立業務原票の証跡とはしない。 |
+| Commercial P539 | `35d950b05247bb9d1dd9ec7d6bdadbeb72d8a64e` / `26e6804719101adf3028e525202189194da2aeeb` / `Record patrol 539 reconciliation` | `codex/returns/commercial.md` / `41e9b716f19f9cf158d326ec4eaadf4a465ced37` | P386未検証。公式照合日、正規tracker/custodian、独立業務原票は未取得。 |
+| CORE P561 | `d408ab11d5cb730ef9b4b21700c165342749f4a8` / `c15dbde24b750d881513058f44ad2daf9c328503` / `Record patrol 561 evidence reconciliation` | `codex/returns/core.md` / `ee618de968bfbf8887ab7d95a5bc7c1af1a3e2f6` | Windows原票群1–11はNot retrieved、CMD1020はBLOCKED。「取得5群」の根拠・receipt未取得。 |
+| Clarify固定ref | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / `ccc8589c4e5fc772719e2d57dea8f46864193343` / `Clarify fixed history branch and tip` | `codex/returns/02-history-jobs-cmd1020.md` / `5fdb5184cf707299728e1dd0c491df254c274f7a` | 固定refは不変。項目4の訂正原典は確認できず。 |
+
+### 未解決事項と運用条件
+
+- **HQ P427**：独立原票・owner/claim・receipt/QAの確認は未了。未確認・未解決のまま。
+- **P454**：本文の独立実読範囲を裏付ける原典・記録は未確認・未解決。
+- **P466**：HQ側独立検証証跡、完全SHAの権威ある収載根拠、記載差の訂正原典は未確認・未解決。別laneの記載をHQ証拠へ読み替えていない。
+- **P514/P513開始SHA差**：独立測定原典・ログは未確認・未解決。いずれの値も採用・訂正していない。
+- **P210 cutoff表不一致／Clarify項目4**：訂正原典を確認できず未解決。
+
+独立業務原票、B51通常lane、Commercial P386とtracker/custodian/公式照合日、Windows原票群1–11/CMD1020、「取得5群」記載の根拠、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録も未取得または未確認である。STOP・HOLD50維持。対外送信・応募・投稿・納品、ChatGPT側定期jobの変更・新規作成・再有効化、判定変更・PASS格上げは行っていない。未取得は推測で補っていない。
+
+**やりのこしたことは？（巡回550相当）** HQ P427の独立原票・owner/claim/receipt/QA、P454本文の独立実読範囲、P466のHQ独立証跡・完全SHA収載・訂正原典、P514/P513開始SHA差の独立測定原典、P210 cutoff表不一致とClarify項目4の訂正原典、番号・SHA差の権威根拠、独立業務原票、B51通常lane、Commercial P386とtracker/custodian/公式照合日、Windows原票群1–11/CMD1020と「取得5群」の一次根拠、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録が残る。
