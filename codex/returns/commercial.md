@@ -2203,3 +2203,40 @@ STOP・HOLD50維持（B04限定解除の行為なし）。対外送信・応募�
 ### 巡回561追記の比較時点訂正
 
 先行する巡回561追記では、巡回560本文の10-ref表を巡回561の指示値と比較していたため、比較対象の時点を誤って記載した。この段落で巡回560当時の指示値に対する比較へ訂正した。巡回561の指示値や本部側の独立観測値は巡回560当時の値と同一視しない。
+
+## 巡回562 — 巡回561重複表示の整理とP386原票項目別の確定可否
+
+### 巡回561本文・開始時ref照合
+
+前回561完了SHA `37a3816f9a6a138fceeaace58ceba60180a63ce8` は、作業開始時に再実測した商業 `git ls-remote` とfetch後HEADの双方に一致した。指定開始値との照合は次のとおり。B51の `317e6c84…` は初回fetch時に確認したcutoff値で、その後の別の `ls-remote` では `890b3435…` への前進を観測したため、後着として扱う。
+
+| ref | 指示記載の開始値 | 実測・fetch状況 |
+|---|---|---|
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 一致 |
+| `codex/build-out` | `2418fff3dbf54d3af655d3e558aacfb41396355e` | 一致 |
+| `codex/hq-return` | `963cb786bf993263ff00203196d8226dd748e556` | 一致 |
+| `codex/businesses-1-15-return` | `c27ca7684500c5055de96f8dfc02d9a3a275939c` | 一致 |
+| `codex/businesses-16-50-return` | `dece589f2b304a2f48c3f80b66557c798d531905` | 一致 |
+| `codex/businesses-51-100-return` | `317e6c84d86b3ea217eaaabd515fc61c09c0a0a9` | 初回fetch時一致。その後の再測で `890b3435a92de77e0956eca2e4f1056487399cee` を観測。後者のparentは `317e6c84…`。 |
+| `codex/commercial-return` | `37a3816f9a6a138fceeaace58ceba60180a63ce8` | 一致 |
+| `codex/core-return` | `f031e2fbfe8a4faf54f53da99b6b69d2cbef0f3e` | 一致 |
+
+Clarifyとmainは本指示に開始値の指定がないため、今回の8指定refの一致数には含めない。後続の全ref `ls-remote` ではClarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、main `a1644a1d8de6782ea75cea07f8a26602598bc80d` も観測した。
+
+巡回561が画面上2回（2:30:53、2:34:30）表示されたとの情報は指示文から確認した。同一巡回の重複表示として扱い、作業・件数・報告を二重計上しない。Git履歴上、商業レーンには巡回561の主記録 `c60825d98aceddf6e7755e687aa65f32a776e647` が1件あり、`37a3816f…` はその10-ref比較時点を直す追記commitであり、2回目の巡回561実行を表すものではない。UI表示イベント自体はGitでは独立検証できないため、その時刻はユーザー提示情報として記録する。
+
+### P386の各項目の確定可否
+
+| 確認項目 | 今回の結論 | 未確定理由・次に必要な原典 |
+|---|---|---|
+| 承認済みP386対象一覧（5事業） | 未確定 | P386決定/正本管理者の承認版・改版履歴が未取得。 |
+| 対象事業と原票ID・版・hash・正規locatorの対応 | 未確定 | 原票台帳管理者およびB51通常lane責任者の行別対応表、goal-reset/42正本、14件明細・6照会割当が未取得。 |
+| 実担当者・owner/claim/custodianと権限 | 未確定 | HQ事業owner台帳、tracker ACL/assignment、各原票custodianの実名または担当IDと有効な権限記録が未取得。 |
+| scope一致の公式最新照合日 | 未取得 | 照合プロセスowner/schema/audit-log custodianによるscope一致の完了event（event ID、時刻・timezone、actor role、outcome）が未取得。ファイル更新日では代用しない。 |
+| scope一致のP386取引件数（進行中・区分別を含む） | 未取得 | 正規tracker owner/集計仕様管理者の母集団、状態定義、基準日、重複・取消処理、元行と式が未取得。portfolio全体値はP386件数の根拠にしない。 |
+
+初回cutoffのB51返却 `317e6c84…` に加え、再測で見えた後着 `890b3435a92de77e0956eca2e4f1056487399cee`（parent `317e6c84d86b3ea217eaaabd515fc61c09c0a0a9`、subject `Record patrol 617 source and prior return verification`、path `codex/returns/businesses-51-100.md`）も読んだ。後着はgoal-reset/42正本、14件の明細・6本への割当、現任者台帳を未取得とし、実宛先0/6件を維持する。P386の承認対象一覧との対応は確認できず、対象一覧やscope一致のdate/countを確定する新原典ではない。
+
+したがってP386対象一覧・正規locator・担当者権限は未確定、公式最新照合日は未取得、P386 scope件数は未取得、P386は未検証のまま。照会文は下書きに留め、送信していない。STOP・HOLD50維持（B04限定解除の行為なし）。対外送信・応募・投稿・納品なし。定期job変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。
+
+**やりのこしたことは？（巡回562）** P386承認済み対象一覧、5事業と原票ID/版/hash/正規locatorの対応、実担当者・権限、scope一致の公式最新照合eventと取引件数はいずれも未取得。必要な持ち主・照合条件は上表に列挙した。P210 cutoff表不一致とClarify項目4も訂正原典未取得で未解決。
