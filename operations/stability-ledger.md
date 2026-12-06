@@ -2926,3 +2926,7 @@ P572 Build report `5bcab679fd18c315a4c7f1401977ac1d06852dc7` matched the initial
 ## Patrol 573 post-read lane tips — 2026-12-07 JST
 
 During inspection four lane tips advanced and were fetched, read and object-checked: B1–15 `204c1e50f09e800f3cfdad093052bfb4096bbe10` (parent `5ea9a64bf43d593f38bf975cbd046a8358fe6050`, blob `be549eff1aa264cb9d0bbc0f85413e3af695296c`), B16–50 `fddb051bd069c2b42cae4bbab56ce1f6072f0653` (parent `276cd5b485cbaf7af151d5897d3fa97ca3dc965f`, blob `76f80d9e6df761410c6854bf5b3ad7ecdaedaf95`), Commercial `914781787d2783399d0911e30fbff73d3836c57b` (parent `a6fe1e9a50caadddc3c5b7c88cd9c45354a81cc5`, blob `911b5042c4d7586a069816dc7974acfa96b6e32d`), and CORE `889d2daf7cb7439f87133e395035695293e2f950` (parent `bb8f81468a33517bc70f2007866cc02ede4419ba`, blob `4854f7c31def45c499fd7eb4586d9b420b200a38`). Commit and blob rehashes matched. Final lane tips at this measurement were all read; no post-read SHA-only refs remained. CORE P603 mentions PXT/Celebrix candidate files as search results only; the work subject is source availability, so Strong14 nonapplicable; no evaluation was performed. This does not resolve revenue/effort evidence or original-task observation gap. See `../codex/returns/build-out/patrol-573.md`.
+
+## 巡回574 evidence boundary
+
+巡回574の6レーン返却照合はGit文書の完全性確認であり、自動jobの実行・配信・重複排除・復旧・owner sign-off・7日連続安定稼働の証拠を追加しない。既存の安定稼働判定は変更せず、未確認のjob/receiptを推測で補わない。詳細は `../codex/returns/build-out/patrol-574.md`。

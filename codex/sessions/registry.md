@@ -4584,3 +4584,7 @@ P571 report SHA `d975f2f6eb89611471061489ed2d68dff65a9c30` matched the initial B
 前回572報告 `5bcab679fd18c315a4c7f1401977ac1d06852dc7` は開始Build先端と一致。6レーンの指定返却を再hash確認し、後着HQ `26e41a73efc10c9bb3a9a1ed6a2eea162aad1cbf` とB51代替 `212cfe403cb4a52323ca86b385b48bc0ddbf2d65` の本文・parent/path/blobも照合した。開始時B51代替実測は依頼記載 `3dc6da3c…` より1 commit進行。B51元タスク画面は共有ブラウザーに `Domain forbidden` と表示され本文/日時/範囲未取得、本部/HQの2026-12-05 23:37まで読了という観測差は未解消。取引IDで結ばれた契約/受注・納品/受領・請求・着金の一次記録と作業ログは未取得。STOP/HOLD50、判定据置き、P210/Clarify4未解決。詳細：[巡回573](../returns/build-out/patrol-573.md)。
 
 巡回573追補：読了中に前進したB1–15 P590、B16–50 P591相当、商業P581、CORE P603を追加で本文・parent・path/blob・再hash照合。最終測定先端まで読了し、読了後の未検証refなし。CORE P603のPXT/セレブリックス言及は検索候補名で、活動主題ではないため強化14非該当。元タスク観測差、取引IDの契約から着金原票/作業ログは未解消。詳細：[巡回573](../returns/build-out/patrol-573.md)。
+
+## 巡回574 — 6レーン更新と元タスク観測差
+
+P573報告SHA `5983dfcebec8e91aae65f8769c2fbc8e7c3f8013` は開始時Build ls-remoteと一致。開始時6レーンから各1 commit進行し、HQ P581 `bf22b47f…`、B1–15 P591 `88b03ac3…`、B16–50 P592相当 `bdec67aa…`、B51代替P637相当 `585cc387…`、商業P582 `55114a2d…`、CORE P604 `716673e9…` の本文・parent・path/blob・commit/blob再hash一致を確認。B04/B20/P386/B51/COREの必要原票・権限・receipt等は未取得のままで、入金/労力証拠なし。B51元タスクは共有ブラウザーで `Domain forbidden`、本文・最新日時・範囲を取得できず、2026-12-05 23:37まで読了というHQ/本部申告との差は未解消。強化14は活動主題として非該当。STOP/HOLD50、外部送信・job操作・判定/PASS変更なし。P210/Clarify項目4未解決。詳細：[巡回574](../returns/build-out/patrol-574.md)。
