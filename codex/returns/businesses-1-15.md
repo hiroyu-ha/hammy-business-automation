@@ -16523,3 +16523,52 @@ STOP・HOLD50維持。今回、対外送信・応募・投稿・納品・出品�
 STOP・HOLD50維持。対外送信・応募・投稿・納品・商品配置・出品は行っていない。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。自動化の設定変更なし。未取得事項は推測で埋めていない。実販売・入金・本人労力の今回実測はなし。
 
 **やりのこしたことは？（巡回564）** ¥30,000〜¥50,000帯の対象/範囲・価格根拠・承認原票、商品責任者/HQの承認記録、販売ページの現行owner/claimと正規編集権限、購入者/非購入者の実アクセスQA receipt、ページ配置・販売開始、注文/提供receiptと入金証跡、P466のHQ側直接確認、P210 cutoff表不一致とClarify項目4の訂正原典が残る。
+
+## 巡回566 — B04価格承認・owner/claim・ZIP実体確認、P466のHQ追跡
+
+### 開始時先端と巡回565本文の照合
+
+作業開始時にoriginの対象refを `git ls-remote` で実測し、その後fetchした。巡回565報告SHA `12ea3d8a908cee20dffbdba8924dcde2758797e0` は、事業1–15の実測先端と一致した。Git実体はcommit `12ea3d8a908cee20dffbdba8924dcde2758797e0`、parent `0456ff290abf3f9229d99737816bbaf6b7d0e861`、対象path `codex/returns/businesses-1-15.md`、開始時blob `7928de8728045b59fde62a5e60fbc7a04e6dc5e6`。巡回565本文・commit・parent・path/blobを照合した。開始時ref実測は次のとおり（指示文記載値との相違は相違として保持し、開始時値は実測値のみを採用）。
+
+| ref | 作業開始時 `ls-remote` 値 | 指示文記載値との照合 |
+|---|---|---|
+| `codex/businesses-1-15-return` | `12ea3d8a908cee20dffbdba8924dcde2758797e0` | 巡回565報告と一致 |
+| `codex/build-out` | `f83bf48958a98ec89e3c9d649d6929e614811d4b` | 一致 |
+| `codex/hq-return` | `d23a92d7a8949416bb3163aec94c02e046d6c12d` | 一致 |
+| `codex/businesses-16-50-return` | `f0b059135ac790bc29eed1e9749ed4e46e26a22c` | 一致 |
+| `codex/businesses-51-100-return` | `63be0fc55967157923be116edcc42518cba9b412` | 指示文記載 `9b1604d208018ad7f74a06bbb8551b66d7cc7b3b` と不一致。差の原因は未確認 |
+| `codex/commercial-return` | `e2e3edbf2eb68db64d1654baad1a4b52c41d4130` | 一致 |
+| `codex/core-return` | `595674a9bacc2487f9c30faee44854aa0038beaf` | 一致 |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | 一致 |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 一致 |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` | 一致 |
+
+作業開始時にGit identity `LPアトリエハマ <lpatorieham@gmail.com>` を設定。最初の新規commit前に `git log --show-signature` で既存HEADのauthor/committerを確認した（同identity、暗号署名表示なし）。
+
+### B04価格・商品範囲・責任者・販売ページ権限
+
+照合した原典：商品master `20261128_0345_HQ_MASTER_DELTA_v29_B04私的採用候補`（Drive ID `1Yh87B39KAuc06d_xR5U2nXWFZn8k_LgxbEJ6TezwClw`、modified `2026-12-05T23:05:38.487Z`）、最新HQ master `20261128_1645_HQ_MASTER_DELTA_v42_E承認入力結合と取引受入`（ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`、modified `2026-12-06T15:51:10.645Z`）、publication/onboarding v3（ID `1Xen2SwBRK1boCrK8avGTUXn93OZvuWkbx1Od3ZV7R3E`）、商品brief（ID `13qcs1O8zCaNbAAiSRBeU3vdSujSieZRI`）、および価格戦略 `revenue_system.md`（ID `13zQ59I8fbfJ1vE1EojQRoZzUodwDsS3R`）。これらの取得範囲で、3万〜5万円帯のB04対象範囲・価格根拠・承認者を確定した価格承認原票は確認できなかった。
+
+| 論点 | 今回確定できた範囲 | 未確定の原票と提示主体 |
+|---|---|---|
+| 既存980円記事 | publication/onboarding記録と既存ページ観測の記録は、本文コピー型・980円・現在ファイル配布なしという状態。Excel等の配布、自動計算、個別分析/添削を含めない仕様。商品briefは現地記事/既購入権利を保持する設計。 | 現在の管理画面・添付状態を示すowner確認receiptは未取得。ページ変更なし |
+| ZIPと980円記事の関係 | 商品masterは既存記事の有料末尾へ同じZIPを追加し、既存購入者に追加購入を求めない案を記録。一方、現在の980円記事仕様はファイルなしで、実添付・アクセスQA・販売開始済みとは扱えない | 有効な商品brief/改訂販売仕様、権利・購入者保護と提供範囲の承認、正規ページの変更receipt。商品masterの責任者が現行版を示し、ページownerが権限内で実施した場合に限り独立QA担当が検収 |
+| 3万〜5万円帯 | この価格帯と確定額を出品直前に定める方針は本人指示として記録 | 商品の対象顧客・成果物・サポート/権利・980円商品との包含/別商品区分、価格根拠、承認者・日時を記した承認済み商品brief。商品責任者/HQが原票を提示し、本人が出品直前価格を承認する記録が必要。承認原票は未取得 |
+| 商品責任者・価格承認者 | brief上はHQが商品選定・価格案を担う役割。本人指示では出品直前の価格確定が本人決定 | 現任者の実名/claim、当該オファーを承認した版付き原票、承認履歴。HQ商品責任者および本人の記録が必要。役割記述から氏名や承認済み価格を推定しない |
+| 販売ページowner/claim・編集権限 | 公開表示名や既存文書上の「既存note/X実行owner」という役割だけでは、現owner・claim・編集権限を証明しない | 対象記事ID `naad33c3ea259` と正規アカウントを結ぶ現行owner roster、claim ID/範囲/期限/排他、編集接続権限、現行添付の読戻しreceipt。note実行ownerおよび権限管理者が提示する必要がある。未取得 |
+
+`revenue_system.md` は既存980円を当面維持し、2,480円セットを検討案・未販売として扱う。3万〜5万円帯の承認証拠にはならない。よって既存記事を値上げしたり、別商品として承認済みと記載したりしない。原票保有者の実名と現claimは資料から特定できていない。
+
+### ZIP実ファイルのhash照合
+
+Drive原本 `B04_monthly_order_comment_v1.0.1.zip`（ID `1g6t9jCgAZtsx13PvR_v4MMOH-2O2yP66`）をraw fileとしてread-only取得し、取得バイト列を検査した。サイズ `40,645` bytes、SHA-256 `f7ba643023a995227e41a1207f934bc62b09de3438500583c50a1ea679811582`、MD5 `4dd6e971367c6a9a119738d5c0baf3dd`。SHA-256は商品masterの宣言値と一致。ZIP CRC検査にエラーなし。30 entries（manifest自身を含む）で、`SHA256SUMS.txt` 内の29ファイルすべてが実内容のSHA-256と一致（mismatch 0）。`SKILL.md`、`scripts/monthly_comment.py`、`scripts/test_monthly_comment.py` の実在を確認。これは今回取得物とDrive原本の同一性/内部manifest整合確認であり、ページへの配置・購入者の取得・販売・成果保証ではない。ZIPを公開先へアップロードしていない。
+
+### P466のHQ側直接確認
+
+対象P466 commit `7f08c992717167018f2f34c66b2cfe5828b7b1db`。今回取得した最新HQ refは `d23a92d7a8949416bb3163aec94c02e046d6c12d`（parent `dcdde79a00a2bcdf8e10d3bc1b3d3f67fe121639`、subject `Record HQ patrol 555 Build 547 and lane checks`）、`codex/returns/hq.md` blob `99650ef1a8e1c776cb5a56bce75d2d1eddc38e03`。取得本文内のP466完全SHA出現数は0件。したがってHQ側直接確認は未確認。本文に見つからないことから、他資料の不存在までは推定しない。
+
+### 維持事項と残工程
+
+STOP・HOLD50を維持。対外送信、応募、投稿、納品、商品ページ変更、ZIP配置、販売、ChatGPT側定期job変更はしていない。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得は推測で埋めていない。
+
+**やりのこしたことは？（巡回566）** 3万〜5万円帯の対象商品・提供範囲・価格根拠・承認者を示す価格承認原票、現任の商品責任者、販売ページのowner/claim/編集権限と現行添付receiptが未取得。商品masterが記録するZIP付録案はあるが、正規ページ配置・購入者/非購入者アクセスQA・販売は未実施。P466のHQ側直接確認、P210 cutoff表不一致、Clarify項目4も未解決。
