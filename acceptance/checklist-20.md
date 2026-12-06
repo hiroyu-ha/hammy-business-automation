@@ -705,3 +705,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回492照合記録：6 cutoffの本文・parent・path/blob照合済み。491後着のB51代替・商業を解消。読了後HQ/B1/COREはSHAのみ・本文未検証のためチェック根拠に使用しない。STOP・HOLD50維持、判定・PASS変更なし。P210・Clarify #4未解決。詳細：[巡回492](../codex/returns/build-out/patrol-492.md)。
 
 巡回493照合記録：6 cutoffの本文・parent・path/blob照合済み。492で分離されたHQ/B1/COREの3 refも本文確認済み。後着前進なし。STOP・HOLD50維持、判定・PASS変更なし。P210・Clarify #4未解決。詳細：[巡回493](../codex/returns/build-out/patrol-493.md)。
+
+巡回494照合記録：6 cutoffの本文・parent・path/blob照合済み。492で分離されたHQ/B1/COREの3 refも確認。読了後前進なし。STOP・HOLD50維持、判定/PASS変更なし。P210・Clarify #4未解決。詳細：[巡回494](../codex/returns/build-out/patrol-494.md)。
