@@ -2095,3 +2095,4 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回486照合：前回分離のHQ/B1/B16/B51代替4 refを含む6件を本文・parent・path/blob照合しblob再hash一致。強化14非該当。読了後のHQ・B1・B16・B51代替・商業・COREの6 refはSHAのみ・未検証で分離。独立業務原票等の検証は別途未了。詳細：[巡回486](patrol-486.md)。
 巡回487照合：前回分離の6 refを本文・parent・path/blob照合しblob再hash一致。強化14非該当。読了後のHQ `a8b829e02da9a915624b89ee3fc5d40fdb42d15b`、B1 `a46ef0badee2b4ca76dcf90b35fbc1b3ad3d08b0`、B51代替 `c8d6c31d644c44c664de3935e40dc46d00eb56eb`、商業 `dc72aa3ab68cc0c3d535fc877147d21e22ed7ecf`、CORE `dfb0c9a3817a0143d65ab21f06708bc52c642e2b` の5 refはSHAのみ・未検証で分離。独立業務原票等の検証は別途未了。詳細：[巡回487](patrol-487.md)。
 巡回488照合：HQ/B1/B51代替/商業/COREの前回未検証refを本文確認済みに更新し、6 cutoff blobを再hash照合。強化14非該当。後着HQ/B51代替/商業/COREはSHAのみ・本文未検証で提案判定根拠に使用しない。詳細：[巡回488](patrol-488.md)。
+巡回489照合：HQ/B51代替/商業/COREの前回未検証refを本文確認済みに更新し、6 cutoff blobを再hash照合。強化14非該当。後着B51代替 `c980b85e56682f7383d084cf7cfe39f4a54b15f6` と商業 `7b7e28a5ac4e9252b883bf8c7351319c7f5a215f` はSHAのみ・本文未検証で提案判定根拠に使用しない。詳細：[巡回489](patrol-489.md)。

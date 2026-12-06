@@ -2738,3 +2738,4 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回486：前回未検証4 refを含む6返却refの本文・Git tupleを照合。後続のHQ・B1・B16・B51代替・商業・CORE前進6 refはSHAのみ・本文未読・未検証。独立監査・宛先側照合・7日安定記録の追加確認ではない。ChatGPT側定期jobの変更・新規作成・再有効化なし。詳細：[巡回486](../codex/returns/build-out/patrol-486.md)。
 巡回487：前回未検証6返却refの本文・Git tupleを照合。読了後HQ・B1・B51代替・商業・COREの5 refはSHAのみ・本文未読・未検証。独立監査・宛先側照合・7日安定記録の追加確認ではない。ChatGPT側定期jobの変更・新規作成・再有効化なし。詳細：[巡回487](../codex/returns/build-out/patrol-487.md)。
 巡回488：6 lane返却文書のGit実体を照合。7日連続安定を示す独立証拠なし、日数加算なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。読了後HQ/B51代替/商業/COREは本文未検証で安定証拠に算入しない。詳細：[巡回488](../codex/returns/build-out/patrol-488.md)。
+巡回489：6 lane返却文書のGit実体を照合。7日連続安定を示す独立証拠なし、日数加算なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。読了後B51代替・商業は本文未検証で安定証拠に算入しない。詳細：[巡回489](../codex/returns/build-out/patrol-489.md)。
