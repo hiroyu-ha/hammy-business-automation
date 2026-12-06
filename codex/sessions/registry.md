@@ -4387,3 +4387,5 @@ Build前回SHAと開始時先端は一致。6レーン最新本文・parent/path
 巡回501：Build開始先端 `850e0c3e8185cd7010a966cb949f90ba38000852` は巡回500報告と一致。6 cutoffを照合。巡回500の後着未検証refなし、読了後前進なし。詳細：[巡回501](../returns/build-out/patrol-501.md)。
 
 巡回502：6部門返却のGit実体（commit/parent/path/blob）を確認し、blob再hash一致。読了後4 ref（HQ・B51代替・商業・CORE）はSHAのみ・本文未読・未検証。定期jobの変更なし。独立job監査・receipt・7日安定記録の新証拠ではない。詳細：[巡回502](../returns/build-out/patrol-502.md)。
+
+巡回503：6レーンGit返却と502後着4 refを照合。Build P501 P563 blob欄の誤りを実treeと照合して訂正記録。読了後HQ/B51代替はSHAのみ・本文未検証。ChatGPT側job変更なし。詳細：[巡回503](../returns/build-out/patrol-503.md)。
