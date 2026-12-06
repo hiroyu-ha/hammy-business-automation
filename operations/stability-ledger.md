@@ -2851,3 +2851,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回551：6 lane返却のGit本文・parent/path/blob・blob再hashを照合し、P550で未検証だったB51代替 `edd4975bac14726527bc17840329923ff6cde697` の本文を確認。B1–15元タスク画面は未確認。job実行・receipt・settings audit・宛先側独立照合・7日安定・実入金の証拠ではないため、安定日数や収益目標に算入しない。STOP/HOLD50、判定据置き。詳細：[`巡回551`](../codex/returns/build-out/patrol-551.md)。
 
 巡回552：6 laneの開始時最新Git返却を本文・parent/path/blob・再hash照合。照合後B51代替 `6aa6f1bfa5ef0add2d43570d6a48a6b3a6591603` はSHA-only・本文未読・未検証。記録更新と返却照合のみで、実入金、job実行/receipt、独立監査、宛先側照合、7日安定の新証拠ではない。B1–15元画面は未確認。STOP/HOLD50、判定据置き。安定日数や収益目標に算入しない。詳細：[`巡回552`](../codex/returns/build-out/patrol-552.md)。
+
+巡回553：開始時に到着済み6 laneのGit本文・parent/path/blob・再hashを照合し、552で分離されたB51代替SHA `6aa6f1bfa5ef0add2d43570d6a48a6b3a6591603` の本文未検証状態を解消。照合後のB51代替 `317e6c84d86b3ea217eaaabd515fc61c09c0a0a9` はSHA-only・本文未読・未検証。B1–15元画面は未確認。記録照合は実入金、job実行/receipt、独立監査、宛先側照合、7日安定の新証拠ではないため、安定日数や収益目標に算入しない。STOP/HOLD50、判定据置き。詳細：[`巡回553`](../codex/returns/build-out/patrol-553.md)。
