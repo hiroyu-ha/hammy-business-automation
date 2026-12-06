@@ -695,3 +695,4 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回483照合：6締切refを本文・親・path/blob照合。強化14非該当。読了後B51代替refはSHAのみ・未検証。STOP/HOLD50と未解決課題を維持。詳細：[巡回483](../codex/returns/build-out/patrol-483.md)。
 巡回484照合：前回未検証6 refを本文・親・path/blob照合。強化14非該当。読了後B51代替refはSHAのみ・未検証。STOP/HOLD50と未解決課題を維持。詳細：[巡回484](../codex/returns/build-out/patrol-484.md)。
 巡回485照合：前回未検証6 refを本文・親・path/blobまで確認し、blob再hash一致。強化14非該当。後続のHQ・B1・B16・B51代替前進4 refをSHAのみ・未検証として分離。STOP/HOLD50、P210・Clarify #4未解決を維持。詳細：[巡回485](../codex/returns/build-out/patrol-485.md)。
+巡回486照合：前回未検証4 refを含む6件を本文・親・path/blobまで確認し、blob再hash一致。強化14非該当。読了後のHQ・B1・B16・B51代替・商業・CORE前進6 refはSHAのみ・未検証として分離。STOP/HOLD50、P210・Clarify #4未解決を維持。詳細：[巡回486](../codex/returns/build-out/patrol-486.md)。
