@@ -2774,3 +2774,4 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 巡回507：6 cutoff返却と後着5 ref、事業16–50 P524の本文照合を記録。独立監査・receipt・宛先側照合・7日安定の新証拠ではなく、安定日数加算なし。ChatGPT側定期job変更なし。P210・Clarify #4未解決。詳細：`codex/returns/build-out/patrol-507.md`。
 巡回508：6レーンのGit返却本文・parent・path/blobを照合した。定期jobの変更なし。実行履歴・receipt・独立監査・宛先側照合・7日安定性の追加証拠ではなく、安定日数加算なし。読了後HQ/B51代替/商業refはSHAのみ・本文未検証のため根拠に不算入。STOP/HOLD50、P210・Clarify #4未解決。詳細：`codex/returns/build-out/patrol-508.md`。
+巡回509：6レーンのGit返却本文・parent・path/blobを照合。定期job変更なし。実行履歴・receipt・独立監査・宛先側照合・7日安定性の追加証拠ではなく、安定日数加算なし。読了後B1/B51代替/商業/CORE refはSHAのみ・本文未検証で根拠に不算入。STOP/HOLD50、P210・Clarify #4未解決。詳細：`codex/returns/build-out/patrol-509.md`。
