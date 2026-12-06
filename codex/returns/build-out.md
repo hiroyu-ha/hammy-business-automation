@@ -3129,3 +3129,5 @@ P210 cutoff表不一致、Clarify項目4、P391/P390番号差は未解決。商�
 巡回549：前回548報告SHA `f83bf48958a98ec89e3c9d649d6929e614811d4b` は開始時Build先端と一致。548で分離したB51代替/商業/COREの3 refを本文・parent・path/blob・再hash照合し、548以降のHQ P555・B1–15 P565・B16–50 P566も同様に照合した。B1–15元タスク画面本文はCDPタブ0件のため未確認。読了後B51 `63be0fc55967157923be116edcc42518cba9b412` はSHAのみ・未読・未検証。P386未検証、P210/Clarify項目4未解決。詳細：[巡回549](build-out/patrol-549.md)。
 
 巡回550：前回549報告SHA `0425800d306aac5847a3610c753ea9d189ed34df` は開始時Build先端と一致。開始時6 laneの本文・parent・path/blob・再hashを照合。549で未検証だったB51 `63be0fc55967157923be116edcc42518cba9b412` の本文を確認し、B1–15 P566・HQ P556・B16–50 P567・商業P557・CORE P579も照合した。B1–15元画面本文はCDPタブ0件のため未確認。読了後B51 `edd4975bac14726527bc17840329923ff6cde697` はSHAのみ・未読・未検証。P210/Clarify項目4未解決。詳細：[巡回550](build-out/patrol-550.md)。
+
+巡回551：前回550報告SHA `79936cf8631bc645fd2fd3350226dec05e9f8dae` は開始時Build先端と一致。6 laneのcutoff本文・parent・path/blobを照合し、blob再hash一致。P550でSHA-onlyだったB51 `edd4975bac14726527bc17840329923ff6cde697` の本文を確認。B1–15元タスク画面本文はCDPタブ0件で未確認。照合後に進んだrefなし。P210/Clarify4未解決、STOP/HOLD50維持、判定据置き。実入金・安定稼働の証跡ではない。詳細：[巡回551](build-out/patrol-551.md)。
