@@ -17179,3 +17179,34 @@ Driveは読み取りのみで検索・取得した。`goal-reset/41`、`事業20
 返却状態は **内部追跡待ち** を維持する。U1/U2の請求ドラフトは既存のリポジトリ記録に残るが、今回も送信していない。HQへの送信、受領・応答、U1/U2原票の返却はいずれも確認していない。期限や無応答期間も推定していない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得は推測で補っていない。
 
 **やりのこしたことは？（巡回565相当）** U1/U2の既存権威対応表（正式名称・対象期間・原票ID・格納先）の取得、HQ台帳custodianと各source custodianのnamed owner/claim/権限の特定、対応表が指す原本/native export・来歴・受領証跡の取得が残る。請求ドラフトは未送信。売上/入金/利益・本人労力を示す正規の一次証拠、HQ P427・P454・P466、P514/P513開始SHA差、P210 cutoff表不一致とClarify項目4も未解決。
+
+## 巡回566 — B20 U1/U2台帳管理者の特定可否
+
+### 前回報告と開始先端の照合
+
+作業開始時に設定したGit identityは `LPアトリエハマ <lpatorieham@gmail.com>`。開始時に `git ls-remote origin` を実測し、その後に3 refをfetchした。selfの開始先端 `fc85e98dac271a269a915268df58cad135630fb1` は巡回565相当の報告SHAと一致した。BuildとHQの開始先端も本部指示に記載された実測値と一致した。
+
+| ref | 開始時ls-remote実測SHA | 結果 |
+|---|---|---|
+| `codex/businesses-16-50-return` | `fc85e98dac271a269a915268df58cad135630fb1` | 巡回565報告SHAと一致。 |
+| `codex/build-out` | `3905c2b56497d4223bd5b7d23664828a9d649a48` | 指示文の開始時実測値と一致。 |
+| `codex/hq-return` | `dcdde79a00a2bcdf8e10d3bc1b3d3f67fe121639` | 指示文の開始時実測値と一致。 |
+
+巡回565 commit `fc85e98dac271a269a915268df58cad135630fb1` の実体はparent `8eb504d55df131fc23f049167f45d303e4513ffb`、subject `Record patrol 565 B20 source identification`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`。変更pathは `codex/returns/businesses-16-50.md`、当該commitのblobは `404f62982adc4a8b0ddb51b546adf92198aca8f7`。565本文はU1/U2の正式名称・原票ID・locator・named owner/custodianを未特定とし、請求ドラフト未送信と記録していた。
+
+### 今回読んだGit原典と管理者の特定可否
+
+開始cutoffでfetchした返却本文を実読し、commit treeのpath/blobを照合した。
+
+| lane | commit / parent / subject | path / blob | B20照合結果 |
+|---|---|---|---|
+| HQ | `dcdde79a00a2bcdf8e10d3bc1b3d3f67fe121639` / `6ceb3075a40846f83506b54fa07dc4a19b7f6584` / `Record HQ patrol 554 Build 546 and lane verification` | `codex/returns/hq.md` / `74d83d8affe793b9e94806e2accc78dc0c90f01e` | 末尾のB16参照は巡回564の「U1/U2返却未確認、請求文未送信、原票・owner/custodian未取得」を再掲する。別箇所のB20要件もcurrent row/key・owner/claim等を各台帳custodianから得る必要を述べるが、goal/WBSまたはowner-claim台帳の実管理者を実名・連絡先・claim IDで指名していない。 |
+| Build | `3905c2b56497d4223bd5b7d23664828a9d649a48` / `f890fe1d84bad9da62dfa59945ed9c71460fa4ec` / `Aggregate patrol 547 lane and revenue records` | `codex/returns/build-out.md` / `8b90162b6de85489a414f3012939a575ec9e528a` | 最新のP547集約と末尾記録にU1/U2正式対応表・原票ID・canonical locator・台帳管理者の指名は見つからない。Buildの別事業に記録された担当者名をB20の台帳管理者と読み替えていない。 |
+
+現時点の結論は **HQ goal/WBSまたはowner-claim台帳の管理者は未特定**。必要な担当は役割までで、既存台帳にU1/U2の定義・locator・owner/claimを記録するHQ台帳custodian、および台帳が指名するsource systemごとのnamed record custodianである。これは必要な役割の記述であり、現担当者の特定・同意・権限確認ではない。`goal-reset/41` に該当する完成文またはその正本pathは開始cutoffのself treeに存在せず、今回のHQ/Build返却にも掲載を確認できなかったため、別の文面を正本と推定していない。
+
+U1/U2について正式名称、対象範囲/期間、原票ID、所管システム、canonical格納先、現行owner/claim ID、取得権限、担当者は引き続き未特定。管理者を特定するために次に必要なものは、(1) HQが管理する現行goal/WBSまたはowner-claim台帳の該当行とrevision/cutoff、(2) 台帳custodianの実名・連絡先または検証可能な担当ID、(3) U1/U2各々の正式label→原票ID→system/path→対象期間→source custodian/claimの対応記録。対応が示された後に初めて、権限あるsource custodianから原本/native export、取得元・取得時刻/時区・完全性識別子・受領/検収記録を求める。請求文は内部ドラフトに留め、今回は送信していない。返却・HQ受領・応答も未確認。
+
+HAMMY-MONEY-001のゴールは維持する。U1/U2が収益記録であるとは仮定せず、対応表なしに収益経路を閉じたとは扱わない。対象事業の実売上・入金・利益・本人労力を示す証跡は今回新たに取得していない。したがって収益化時期・月5万円/月20万円の達成見込みはこの確認だけからは算定できない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、ChatGPT側定期jobの変更・新規作成・再有効化なし、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得は推測で補っていない。
+
+**やりのこしたことは？（巡回566相当）** HQ台帳custodianの実名/担当IDと現行goal/WBSまたはowner-claim該当行・revisionの取得、U1/U2各々の正式名称・対象範囲・原票ID・system/path・source custodian/claim/権限の特定、正本に沿った内部請求ドラフトの更新、原本/native exportと来歴・受領証跡の取得が残る。請求文は未送信であり、HQの受領・応答と原票返却も未確認。実取引IDで結ばれた受注・制作・納品・入金および本人労力の証跡、売上見込みを出せる根拠、HQ P427・P454・P466、P514/P513開始SHA差、巡回556の時刻差、P210 cutoff表不一致とClarify項目4も未解決。
