@@ -4489,3 +4489,9 @@ B1–15のP564 Git返却文書は確認済みだが、元タスク画面本文�
 前回548報告SHA `f83bf48958a98ec89e3c9d649d6929e614811d4b` は開始時Build `git ls-remote` と一致。開始cutoffはHQ `d23a92d7a8949416bb3163aec94c02e046d6c12d`、B1–15 `12ea3d8a908cee20dffbdba8924dcde2758797e0`、B16–50 `f0b059135ac790bc29eed1e9749ed4e46e26a22c`、B51代替 `9b1604d208018ad7f74a06bbb8551b66d7cc7b3b`、商業 `e2e3edbf2eb68db64d1654baad1a4b52c41d4130`、CORE `595674a9bacc2487f9c30faee44854aa0038beaf`。指定各ref、feat/initial-handover-index、clarify-unknowns、mainは開始時再測定値と一致。6 commitのparent/path/blobとblob再hashは[巡回549記録](../returns/build-out/patrol-549.md)に記載。
 
 548で分離されたB51代替P611・商業P556・CORE P578のGit返却本文を確認。548以降の新完了としてHQ P555、B1–15 P565、B16–50 P566も確認した。B1–15のGit返却は読了した一方、元タスク画面本文はCDPブラウザーのタブがなく未確認。照合後にB51 refが `63be0fc55967157923be116edcc42518cba9b412` へ進んだため、SHAのみ・本文未読・未検証として分離。P386未検証、P210・Clarify項目4未解決。STOP/HOLD50、判定据置き、対外送信なし。詳細と残件：[巡回549](../returns/build-out/patrol-549.md)。
+
+## 巡回550 — 549後の6レーン照合
+
+前回549報告SHA `0425800d306aac5847a3610c753ea9d189ed34df` は開始時Build先端と一致。開始時cutoffはHQ `3fdb796c451bd9584b1108551f53d6f83dd8af97`、B1–15 `a4fd11ccecdc39ded1f16520f373d5a14014613e`、B16–50 `2053145e4b99831a3756a2ca6672be5a66cbf5f0`、B51代替 `63be0fc55967157923be116edcc42518cba9b412`、商業 `92d08062faaed20f85004e07a0251ca1b0b17cf3`、CORE `0310bb0f22361b73b686e95d699c35e3cc2e662e`。全refの本文・parent・path/blob・blob再hashを[巡回550記録](../returns/build-out/patrol-550.md)に登録。
+
+549でSHA-onlyだったB51 `63be0fc...` の本文を確認。549以降のHQ P556、B1–15 P566、B16–50 P567、商業P557、CORE P579も確認した。B1–15元タスク画面は今回もブラウザーの対象タブがなく未確認。読了後にB51 `edd4975bac14726527bc17840329923ff6cde697` へ進んだrefはSHAのみ・本文未読・未検証として分離。P210・Clarify項目4未解決。STOP/HOLD50維持、判定据置き。詳細：[巡回550](../returns/build-out/patrol-550.md)。
