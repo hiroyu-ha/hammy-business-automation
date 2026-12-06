@@ -1821,3 +1821,24 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま維持した。
 
 **やりのこしたことは？（巡回551）** 公式最新照合日および正規tracker・custodian/ACL・assignment/claim・date field/latest audit原票の取得と本部照合。P386検証。P210・Clarify項目4・P391/P390・P466/HQ記載差の権威原典・訂正根拠。未着の他レーン完了本文、独立業務原票・receipt/QA、B51通常lane、Windows原票11群/CMD1020、既存7 jobの履歴・監査・独立照合・7日安定記録の確認。
+
+## 巡回552 — 商業P386のGit上で確認可能な証跡と未取得原票
+
+巡回551の報告SHA `e0dbf0aa521f74585404e26984af53afa599c9be` は、開始時 `git ls-remote` 実測値と一致し、fetch後HEADも一致した。巡回551 commitの親は `301ca4cca27b3555eb6335fec6107fd02cb5e119`、subjectは `Record patrol 551 reconciliation`、変更pathは `codex/returns/commercial.md`、そのblobは `f028704bdfa2969fed3b6690163e112533bbe7ff`。完了本文とGit実体の照合に不一致はなかった。
+
+### リポジトリから確認できた範囲
+
+| Git実体 | 確認できたこと | 証拠としての限界 |
+|---|---|---|
+| B51代替P386 commit `e00bb655fa1d4e8f8931918160c44c7b6e302a37` / parent P385 `74732020925e11c70c1d2a3c2ca0e69f9834ea37` / subject `Record businesses 51–100 alternate patrol 386` | `codex/returns/businesses-51-100-alt.md` を変更。P386時点のblob `fe1cdadb1cb26cf3682fed12206f03a3697fed9f`。本文は5事業・item08全50件の原票、正規所在・保有者、7 jobの監査/receipt/7日安定、Windows原票11群・CMD1020証跡、tracker正本情報、P210・参照差・Clarify項目4の訂正原典等を未取得または未確認と列挙している。 | これはB51代替レーンの自己点検記録であり、商業P386の業務証明やP386対象事業の原票確認ではない。売上・受注・納品・決済を証明しない。 |
+| P386時点の通常パス `codex/returns/businesses-51-100.md` | P386 commit treeのblobは `88e54edfef2845a68937cdfed037e07e70a2d5c9`。同P386記録は通常laneの独立ref・本文を確認できていないと区別している。 | 代替laneの確認を通常laneの完了・受領と見なせない。 |
+| 現在取得したB51 return tip `971ebe9e0238c554049a68a2a398a56ae51ec63b` / parent `7ff6f5edf9899c4cf44c902d3ca96851ddf50a63` / subject `Record businesses 51–100 patrol 607 verification` | 通常パス `codex/returns/businesses-51-100.md` のblob `53f25fa44bf1d683dbef67af6d6c222ac145b528`。本文に「商業P386の独立検証は未確認」と明記。 | 他部門返却内の記述確認に留まり、独立した原票照合ではない。 |
+| 現在取得した同B51 tipの代替文書 `codex/returns/businesses-51-100-alt.md` | blob `1ca47d53fefc5d54b9ead490371cf4d63c5df084`。P386時点のP386 commit記録はその履歴上で照合できる。 | 履歴・返却文書の整合を確認しただけで、元業務システムや受注・入金記録の実物は含まれない。 |
+
+### 未検証を解消するために待つ原票・証跡
+
+商業P386そのものの権威ある対象一覧・原票locator・担当owner/assignment/claim、正規trackerの所在とcustodian/ACL、公式照合日fieldおよび最新audit eventの原票が未取得。対象事業ごとの受注・契約、納品・受領、請求・決済を結びつける独立業務記録とreceipt/QAも未確認。B51通常laneの独立ref/完了本文・owner・receipt/QA、item08全50件と5事業の一次記録、Windows原票11群とCMD1020正式証跡、既存7 jobの履歴・監査・独立照合・7日安定記録も待ちである。P210 cutoff表不一致、Clarify項目4、およびP391/P390・P466/HQ記載差は権威原典・訂正記録がないため未解決のままとする。これらの有無・内容・日付を推測で補っていない。
+
+公式最新照合日は未取得のまま。P386は未検証のまま維持する。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回552）** 商業P386の対象一覧・原票locator・担当/claim・正規tracker/ACL・公式照合日/latest auditの一次証跡取得と照合。対象事業の受注・納品/受領・決済記録、B51通常lane・item08/5事業の一次記録とreceipt/QA、Windows原票11群/CMD1020、既存7 jobの監査・receipt・独立照合・7日安定記録の確認。P210・Clarify項目4・P391/P390・P466/HQの訂正原典取得。公式最新照合日は未取得、P386は未検証の状態を維持する。
