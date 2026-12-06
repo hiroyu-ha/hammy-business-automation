@@ -4562,3 +4562,7 @@ Patrol 566 read and object-checked the six start-cutoff refs and their later fet
 ## 巡回568 — 6 laneと元タスク画面アクセス
 
 前回Build SHA `a152fe200045df03f4f134f9ed5d057d6ab5aea2` は開始時ls-remoteと一致。6指定laneに加え、読了中に進んだHQ・B51代替・商業・COREを含む計10 commitの本文・parent・path/blob・commit/blob再hashを照合しすべて一致。最終cutoff：HQ `7f32b30cb0b0db8a82b6a58bd016478663796074`、B1–15 `ef4e36f22995b0f4630e16527e20a71c5f61dd28`、B16–50 `af185e4cf4fd5ce587ec45f9b694464877617690`、B51代替 `c3dd6872de52886deb98d784a6d7b52ccbc9ab40`、商業 `964d584276dd78404cdad45ddeb006e75b11874a`、CORE `ea4d8ad09db9cf57920ee8b4bb6c4415a1a55c4b`。元B51タスク画面はHTTP 403 `Domain forbidden`（一度の再読み込み後も同じ）で、本文・最新日時・読了範囲は未取得。巡回566の未読とHQ側読了申告の差は未解消。STOP/HOLD50維持、対外送信・job変更・判定/PASS変更なし。P210/Clarify4未解決。詳細 `codex/returns/build-out/patrol-568.md`。
+
+## 巡回569 — レーン先端とB51元タスク再確認
+
+巡回568報告Build SHA `973cddee0d849604eb30ac8c8277cc6baefe66f5` は開始時ls-remote実測と一致。HQ・B1–15・B16–50・B51代替の新返却に読了中に進んだB16–50・商業・CORE・B1–15を加えた計8 commitの本文・parent・path/blob・commit/blob再hashを照合し一致。最終cutoff：HQ `da8200b261402241a2454bb59ab638d05b46db06`、B1–15 `53548a6b036321c651b6c81509cdfde09a75d181`、B16–50 `5506758367286d12dec689d5958221c5495ee38c`、B51代替 `76a56899cc20674849047d5e1242dcd209ccd746`、商業 `2fe3474e53f2310fd76849afbf10876b1321a5f0`、CORE `9f8e2e34259c5e2b0946e54549323b1918d17c62`。元B51タスク画面は403 `Domain forbidden`が再読み込み後も続き、本文・最新日時・読了範囲は未取得。巡回566の画面未読とHQ側読了申告の差は未解消。STOP/HOLD50維持、対外送信・job変更・判定/PASS変更なし、P210/Clarify4未解決。詳細 `codex/returns/build-out/patrol-569.md`。

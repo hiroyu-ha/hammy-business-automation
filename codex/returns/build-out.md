@@ -3188,3 +3188,7 @@ P210 cutoff表不一致、Clarify項目4、P391/P390番号差は未解決。商�
 ## 巡回568 — 567後の6レーンと元タスク再確認
 
 前回Build `a152fe200045df03f4f134f9ed5d057d6ab5aea2` は開始時ls-remoteと一致。6指定refに加え、読み進める間に進んだHQ・代替・商業・COREの4 refも本文照合し、計10 commitのparent/path/blob・commit/blob再hashが一致。最終cutoffはHQ `7f32b30cb0b0db8a82b6a58bd016478663796074`、B1–15 `ef4e36f22995b0f4630e16527e20a71c5f61dd28`、B16–50 `af185e4cf4fd5ce587ec45f9b694464877617690`、B51代替 `c3dd6872de52886deb98d784a6d7b52ccbc9ab40`、商業 `964d584276dd78404cdad45ddeb006e75b11874a`、CORE `ea4d8ad09db9cf57920ee8b4bb6c4415a1a55c4b`。元タスクURLは再試行でも403 `Domain forbidden`、本文・最新日時・範囲は未取得。566/HQ間の画面読了差は未解消。STOP/HOLD50、P210/Clarify4、原票等の不足を維持。詳細：[巡回568](build-out/patrol-568.md)。
+
+## 巡回569 — 568後の前進レーンと元タスク再読
+
+前回Build `973cddee0d849604eb30ac8c8277cc6baefe66f5` は開始時ls-remoteと一致。568以降のHQ・B1–15・B16–50・B51代替4件に加え、読了中に進んだB16–50・商業・CORE・B1–15を本文照合し、計8 commitの親/path/blob・commit/blob再hashが一致。最終cutoffはHQ `da8200b261402241a2454bb59ab638d05b46db06`、B1–15 `53548a6b036321c651b6c81509cdfde09a75d181`、B16–50 `5506758367286d12dec689d5958221c5495ee38c`、B51代替 `76a56899cc20674849047d5e1242dcd209ccd746`、商業 `2fe3474e53f2310fd76849afbf10876b1321a5f0`、CORE `9f8e2e34259c5e2b0946e54549323b1918d17c62`。元B51タスク画面は403 `Domain forbidden`が再読み込み後も続き、本文・最新日時・範囲は未取得。566/HQの画面読了記載差は未解消。STOP/HOLD50、P210/Clarify4、原票等の不足を維持。詳細：[巡回569](build-out/patrol-569.md)。
