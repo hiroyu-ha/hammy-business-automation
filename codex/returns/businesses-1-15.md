@@ -16336,3 +16336,32 @@ HQ P549本文にP466完全SHAはなく、HQ側直接確認は未確認のまま�
 STOP・HOLD50維持。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま維持し、訂正原典なしに変更していない。未取得情報は推測で補っていない。
 
 **やりのこしたことは？（巡回559）** P466のHQ側直接確認・説明原典・独立業務証跡、P210 cutoff表不一致とClarify項目4の訂正原典、P522/P523開始SHA記載差の独立測定ログ、P391/P390番号差・過去SHA出所、B04/B06原票、item08 B01–B15一次原典、Clarify項目5/6証跡、Windows原票群1–11/CMD1020、B51通常lane、Commercial P386/tracker証跡、P291 CORE収載、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録、Shufti回答と過去run配送到達は未取得または未確認。
+
+## 巡回560 — 自部門継続点検・P466のHQ直接確認追跡
+
+### 前回本文と開始時先端
+
+巡回559完了本文の報告SHA `612da5f6a8176d9376616b50ec5660b05e821ff0` は、開始時の `git ls-remote https://github.com/hiroyu-ha/hammy-business-automation.git refs/heads/codex/businesses-1-15-return` 実測値と一致した。実測後fetchし、自部門remote refも同一だった。巡回559のGit実体はcommit `612da5f6a8176d9376616b50ec5660b05e821ff0`、parent `75d333941d9ebe39404f529dca8a2ccada329593`、subject `Record patrol 559 P466 HQ follow-up`、path `codex/returns/businesses-1-15.md`、commit時blob `ea9b01d1328eac8bddfeb8eb7d2d9613278f62fc`。指定Git identityを設定し、最初の新規commit前に `git log --show-signature` で既存HEAD author/committerを確認した（`LPアトリエハマ <lpatorieham@gmail.com>`、署名状態 `N`）。
+
+### P466完全SHAの最新取得文書照合
+
+対象の自部門P466 SHAは `7f08c992717167018f2f34c66b2cfe5828b7b1db`（commit path `codex/returns/businesses-1-15.md`、blob `b32fa5398a8b8a63594a74e5017150276f192799`）。開始後にfetchした各レーン先端のcommit、parent、文書blobを確認し、文書blob内で対象完全SHAの出現数を検索した。
+
+| 取得レーン・最新本文 | commit | parent | 文書path / blob | P466完全SHA出現数 |
+|---|---|---|---|---:|
+| HQ P549（最新取得HQ本文） | `8711806aadf0785980e9bc440a557df5c32c099c` | `3972d828058eb23fb2c52b33af97d4656dcb9ea9` | `codex/returns/hq.md` / `2fdbdce9b1fc8030856a2b04584def5654b0b22c` | 0 |
+| Build P542 | `124f76c9fffbb86088badbd0d1b5537f1d36df01` | `826667a9e073ce4fc431dc3dae2623f75996c9f4` | `codex/returns/build-out.md` / `f5f976da16adcc701af98de13a7991a55c00d067` | 2 |
+| 事業16–50 P560 | `8dbd547123c3f22bd5620de987c2af814dc4b64d` | `4e5968e42eb13f70c94fb0de147eb7a20fda39d4` | `codex/returns/businesses-16-50.md` / `f8e9329f81b5507bd6def0c08e7483568d84c049` | 4 |
+| 事業51–100代替 P605（先端更新なし） | `5d3871a5eec9791fb871653f357be57ea6b6e3bf` | `4ae3383f083b436c24957418dda017445c0c0337` | `codex/returns/businesses-51-100.md` / `fdfc865edad913db85c8a08b2e9875d4d781ae4f` | 0 |
+| Commercial P550 | `301ca4cca27b3555eb6335fec6107fd02cb5e119` | `d90cc42808e86ec58d8ab993c08ab1b2aa5d70ee` | `codex/returns/commercial.md` / `c9b04e36e1c11b7002334d2341f2aa6959de9a3f` | 0 |
+| CORE P572 | `f04c3f201147d5207a523e5a97b9f29d9496b624` | `d17be2293772b3564449c75ed71493216d6f835e` | `codex/returns/core.md` / `ceaed0ca44b078832a80b592b7ad4e69e7895bd3` | 0 |
+
+取得済み最新HQ本文にP466完全SHAはなく、HQ側直接確認は未確認のまま。Buildと事業16–50の参照は別レーンの記載であり、HQ確認済みとは扱わない。P466のHQ独立証跡、記載差の説明原典、独立業務原票・receipt/QAは未取得。読んだ本文に記載がないことから未取得資料全体の不存在は推定しない。
+
+### 自動化・維持事項・残件
+
+既存task `単発案件の応募・納品を進める`（ID `6b05ba93e590819189c44d2e0b766710`）をread-only peekで確認した。`is_enabled=false`、`schedule_status=paused`、最終記録runはcompleted、delivery statusは`unknown`。変更・再開・新規作成はしていない。今回、対外送信・応募・投稿・納品はしていない。
+
+STOP・HOLD50維持。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま維持し、訂正原典なしに変更していない。未取得情報は推測で補っていない。
+
+**やりのこしたことは？（巡回560）** P466のHQ側直接確認・説明原典・独立業務証跡、P210 cutoff表不一致とClarify項目4の訂正原典、P522/P523開始SHA記載差の独立測定ログ、P391/P390番号差・過去SHA出所、B04/B06原票、item08 B01–B15一次原典、Clarify項目5/6証跡、Windows原票群1–11/CMD1020、B51通常lane、Commercial P386/tracker証跡、P291 CORE収載、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録、Shufti回答と過去run配送到達は未取得または未確認。
