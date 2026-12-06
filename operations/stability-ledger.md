@@ -2829,3 +2829,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回539：6 lane返却本文およびP537分離5 refのGit照合を記録。HQ545本文のpush済み記載は実測先端・commitと整合。job実行・receipt・独立監査・宛先側照合・7日安定性の新証拠ではなく安定日数に算入しない。後読B51代替・商業refはSHAのみ・本文未検証。詳細：../codex/returns/build-out/patrol-539.md。
 
 巡回540：6 laneおよびP539分離B51代替・商業のGit返却本文照合を記録。HQ545 push記載は実測先端・commitと整合。job実行・receipt・独立監査・宛先側照合・7日安定性の新証拠ではなく安定日数に算入しない。元タスク402本文未取得。詳細：../codex/returns/build-out/patrol-540.md。
+
+巡回541：6 laneおよびP540分離B51代替・商業のGit返却本文照合を記録。job実行・receipt・独立監査・宛先側照合・7日安定性の新証拠ではなく安定日数に算入しない。読了後進行なし。詳細：../codex/returns/build-out/patrol-541.md。
