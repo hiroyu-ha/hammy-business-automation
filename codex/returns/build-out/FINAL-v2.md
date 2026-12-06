@@ -6487,4 +6487,6 @@ Patrol 531 report `e11b8968288144bd1f2676dc080dbaa2e212d066` matched the start-t
 
 巡回542：Build P541報告 `826667a9e073ce4fc431dc3dae2623f75996c9f4` は開始時ls-remoteと一致。6 lane本文・parent・path/blob・再hash一致。読了後の進行なし。元タスク402本文未取得。STOP/HOLD50、P210・Clarify項目4未解決。詳細：[巡回542](patrol-542.md)。
 
-巡回543：Build P542報告 `124f76c9fffbb86088badbd0d1b5537f1d36df01` は開始時ls-remoteと一致。指定6 laneの本文・parent・path/blob・再hash一致。後読後の6 lane先端はSHAのみ・本文未読・未検証に分離。P210・Clarify項目4未解決、STOP/HOLD50。詳細：[巡回543](patrol-543.md)。
+巡回543：Build P542報告 `124f76c9fffbb86088badbd0d1b5537f1d36df01` は開始時ls-remoteと一致。指定6 laneの本文・parent・path/blob・再hash一致。後読後に進んだHQ/B1/B51代替/COREはSHAのみ・本文未読・未検証に分離。P210・Clarify項目4未解決、STOP/HOLD50。詳細：[巡回543](patrol-543.md)。
+
+巡回544：Build P543報告 `bc8e72a9c526ecb7cb2b4b3b4fdb2fb13db8374c` は開始時ls-remoteと一致。P543で分離された後着6 refを本文照合し、parent/path/blob・再hash一致を確認。元タスク402は未取得。P210・Clarify項目4未解決、STOP/HOLD50。詳細：[巡回544](patrol-544.md)。

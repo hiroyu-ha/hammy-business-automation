@@ -3114,4 +3114,6 @@ P210 cutoff表不一致、Clarify項目4、P391/P390番号差は未解決。商�
 
 巡回542：開始Build `826667a9e073ce4fc431dc3dae2623f75996c9f4` は巡回541報告と一致。6 lane本文・parent・path/blob・再hash一致。COREはP570完了SHAと一致。読了後のref進行なし。P210・Clarify項目4未解決。詳細：[巡回542](build-out/patrol-542.md)。
 
-巡回543：開始Build `124f76c9fffbb86088badbd0d1b5537f1d36df01` は巡回542報告と一致し、本文・parent・path/blob・再hashを照合。6締切laneのblob再hash一致。再測定後の6 lane前進refはSHAのみ・本文未読・未検証として分離。P210・Clarify項目4未解決、STOP/HOLD50。詳細：[巡回543](build-out/patrol-543.md)。
+巡回543：開始Build `124f76c9fffbb86088badbd0d1b5537f1d36df01` は巡回542報告と一致し、本文・parent・path/blob・再hashを照合。6締切laneのblob再hash一致。再読後に進んだHQ/B1/B51代替/COREはSHAのみ・本文未読・未検証として分離。P210・Clarify項目4未解決、STOP/HOLD50。詳細：[巡回543](build-out/patrol-543.md)。
+
+巡回544：開始Build `bc8e72a9c526ecb7cb2b4b3b4fdb2fb13db8374c` は巡回543報告と一致。543で分離されたHQ/B1/B16/B51代替/商業/CORE後着6本文を実読・照合し、parent/path/blob再hash一致。元タスク402未取得。P210・Clarify項目4未解決、STOP/HOLD50。詳細：[巡回544](build-out/patrol-544.md)。

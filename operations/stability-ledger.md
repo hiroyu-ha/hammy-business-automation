@@ -2834,4 +2834,6 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 巡回542：6 lane返却本文のGit照合を記録。job実行・receipt・独立監査・宛先側照合・7日安定性の新証拠ではなく、安定日数に算入しない。読了後ref進行なし。詳細：../codex/returns/build-out/patrol-542.md。
 
-巡回543：6 lane返却本文のGit実体照合を記録。後着6 refはSHAのみ・本文未読・未検証として分離。これはjob実行・receipt・独立監査・宛先側照合・7日安定性の新証拠ではなく、安定日数に算入しない。STOP/HOLD50維持。詳細：../codex/returns/build-out/patrol-543.md。
+巡回543：6 lane返却本文のGit実体照合を記録。P543分離の6 refは本文照合済み。再読後進行のHQ/B1/B51代替/COREはSHAのみ・本文未読・未検証として分離。これはjob実行・receipt・独立監査・宛先側照合・7日安定性の新証拠ではなく、安定日数に算入しない。STOP/HOLD50維持。詳細：../codex/returns/build-out/patrol-543.md。
+
+巡回544：P543分離の後着6 lane返却本文をGit照合。これはjob実行・receipt・独立監査・宛先側照合・7日安定性の新証拠ではなく、安定日数に算入しない。元タスク402未取得。詳細：../codex/returns/build-out/patrol-544.md。

@@ -794,4 +794,6 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 巡回542照合記録：6 laneとBuild先端の本文・parent/path/blob・再hash一致。COREはP570完了SHAと一致。元タスク402本文未取得。読了後のref進行なし。STOP/HOLD50、P210・Clarify項目4未解決。
 
-巡回543照合記録：P542報告先端との一致を確認。指定6 laneの返却本文・parent・path/blob・再hash一致。後着6 refはSHAのみ・本文未読・未検証。未取得の原典・独立業務証跡による項目状態の格上げなし。STOP/HOLD50、P210・Clarify項目4未解決。
+巡回543照合記録：P542報告先端との一致を確認。指定6 laneの返却本文・parent・path/blob・再hash一致。P543で分離された6 refは本文照合済み。照合後進行のHQ/B1/B51代替/COREはSHAのみ・本文未読・未検証。未取得の原典・独立業務証跡による項目状態の格上げなし。STOP/HOLD50、P210・Clarify項目4未解決。
+
+巡回544照合記録：P543先端一致。P543で分離された後着6 laneの本文・parent・path/blob・再hashを確認。元タスク402本文は未取得。未取得原典・独立業務証跡による項目状態の格上げなし。STOP/HOLD50、P210・Clarify項目4未解決。
