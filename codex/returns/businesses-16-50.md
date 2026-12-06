@@ -17813,3 +17813,30 @@ Drive検索で `事業20 custodian`、`owner-claim B20`、`goal WBS 台帳 custo
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT定期job変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得を推測で埋めていない。
 
 **やりのこしたことは？（巡回580相当）** HQ台帳custodianの正式実名・担当ID・権限・照会経路、canonical正本locator/revision/cutoffとB20 row/key、U1/U2各原票の正式名称・期間・原票ID・格納先・取得担当/権限・原本/native export・receiptを原典で取得すること。照会案は未送信。P210 cutoff表不一致とClarify項目4も未解決。
+
+## 巡回581 — HQ受入のB20記述と入力原票の照合
+
+### 前回580本文と開始先端
+
+開始時 identity は `LPアトリエハマ <lpatorieham@gmail.com>`。fetch前の `git ls-remote origin refs/heads/codex/businesses-16-50-return` 実測 `b4a50fb0d9d2d9fc8604509186f049f62642b6b1` は巡回580報告SHAと一致し、その後に対象ブランチをfetchした。前回580 commitはparent `7051292b02f4e48e6a35229d452e21c4de6d2fd6`、subject `Add patrol 580 B20 source search record`、author/committerは指定identity、path `codex/returns/businesses-16-50.md`、blob `5adc41456530242f80e00f9421e52fe083e2476f`。署名確認は `N`（暗号署名なし）。
+
+### HQ v42受入文書から入力範囲を照合
+
+HQ Master v42候補（ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`、更新 `2026-12-06T19:51:01.953Z`、revision `AHj4eMTO8o8VuRDhFVVfeC9jjmK61Iwfgq0DnCm0EsgEIUmPTpjnE6RLeCZt8Vgu3ZOrfJJdpr7FLkbhk_3M_6SDw6qarN_DVDGsMQtTT-o`）の該当記録を確認した。本文は16〜50 v99の「事業20本番入力」についてA3:B1065/E3:G1065/P3:P1065の直接照合、欠測19行（352〜370）、本番書込みなし・現claim未取得と記録している。352〜359・361〜370の18行はA数値かつE/G数値0、360行は文字列型不一致として別扱い。これはHQ受入の検収行範囲であり、B20の安定キー、custodian、U1/U2個別原票IDへの割当を示すものではない。v42も正本指定の証拠とは未確認。
+
+### 進捗ダッシュボードの限定原票読取
+
+事業進捗ダッシュボード（ID `1-GZKgzsssMqKcKkQQQM6GpXBkHB34zm5e6VyUdjajIw`、更新 `2026-12-06T02:48:37.294Z`）の「入力」タブ（gid `74466684`）で、A1:P3の見出しとA352:B370を読んだ。A:Pの見出しは日付・事業・段階・送信/返信・打診・契約・仮払い・着金/見込・律速・メモ・週開始で、immutable source-record IDやU1/U2識別フィールドは見当たらない。A352:B370は日付と媒体名の行で、U1/U2の原票IDではない。さらにA1:P1065全体を `B20` と `事業20` で検索した結果は各0行。これは当該tab/範囲での限定結果であり、別資料における事業20の不存在を意味しない。
+
+| 必要項目 | 581時点の状態 | 根拠・未取得物 |
+|---|---|---|
+| HQ台帳custodianの正式実名・担当ID・権限・照会経路 | UNKNOWN / Not retrieved | Drive ownerはファイル所有者のみ。任命・職務権限・正式担当IDの原典なし。 |
+| canonical正本locator/revision/cutoff | UNKNOWN / Not retrieved | v42 ID/revisionとダッシュボードlocator/tabは特定済みの候補・参照元。canonical指定原典は未取得。 |
+| B20 row/key | UNKNOWN / Not retrieved | v42は本番入力と検収行352〜370を示すが、これは安定キーではない。入力タブ全域で文字列B20/事業20は0行、A:P見出しにimmutable record ID欄なし。 |
+| U1・U2正式名称・期間・原票ID・格納先・取得担当/権限・原本/receipt | いずれもUNKNOWN / Not retrieved | U1:X151はセル範囲。HQの行範囲352〜370や入力タブのログ行もU1/U2の原票IDとの対応を示さない。原典/receipt未取得。 |
+
+**前進状況：** 前回までの「U1:X151を原票ID扱いしない」を維持したうえで、HQ受入文書の検収対象行とダッシュボードの実際の入力範囲・見出しを照合し、どの行範囲にもU1/U2の安定キー対応が示されていないことを確認した。候補入力タブの限定検索ではB20/事業20の一致行もなかった。管理者・正本・U1/U2を確定する状態変化はなく、担当の特定は未取得。阻害物はcustodian任命/権限原典、canonical指定とB20 key対応、U1/U2原票・担当・原本/receipt。照会案は下書きのみで送信なし。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得は推測で埋めずUNKNOWN/Not retrievedとした。
+
+**やりのこしたことは？（巡回581相当）** HQ台帳custodianの実名・担当ID・権限・照会経路、canonical正本指定とlocator/revision/cutoff、B20 row/key、U1/U2別の正式名称・期間・原票ID・格納先・取得担当/権限・原本/native export・receiptの一次証跡取得。照会案は未送信。P210 cutoff表不一致とClarify項目4も未解決。
