@@ -2451,3 +2451,41 @@ Driveの読み取り専用検索では `P386 approved target business`、`P386 a
 請求文は内部ドラフトのみで送信していない。よって送信の着信確認対象はなく、照会の再送もしていない。HAMMY-MONEY-001の月5万円/月20万円の証跡付き実入金と本人労力10〜15%は目標であり、今回確認したGit返却やP386未取得状態は売上・入金の証明ではない。根拠がないため収益化時期を算定しない。STOP・HOLD50維持（B04限定解除の行使なし）。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。mainへの直接pushなし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得を推測で補っていない。
 
 **やりのこしたことは？（巡回568）** P386承認済み5事業一覧と改版履歴、各事業の原票ID・版/hash・正規locator対応、実担当者ID・権限/有効期間、scope一致の公式完了event・最新照合日、正規trackerの母数・定義付き区分別件数を各管理者から取得すること。照会ドラフトは未送信。進行中取引の有無は `UNKNOWN`。P386は未検証。P210 cutoff表不一致とClarify項目4の訂正原典も未取得・未解決。
+
+## 巡回569 — P386原典の取得可能性と項目別状態
+
+### 巡回568本文・開始時先端の照合
+
+巡回568完了本文の報告SHAは `29b8b633bbca34fc5691d5edd80ae06d528e20d2`。作業開始時の `git ls-remote origin refs/heads/codex/commercial-return` 実測値も同じ40桁で、fetch後のHEADも一致した。したがって先端照合は一致。巡回568 commitはparent `65b63d93fd741421246c79e6b3603c51729a3338`、subject `Record patrol 568 P386 evidence status`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、変更path `codex/returns/commercial.md`。commit時点の同ファイルblobは `61475aa13937e096b6ffac4d0e6c03697c9f45aa`。前回本文を読み、承認対象・原票・実担当者・権限・同scope監査event/日付・tracker件数はいずれも未確定/未取得で、P386未検証、照会文未送信という状態を確認した。
+
+### 今回確認した資料と検索範囲
+
+- 公開Gitの `codex/requests/goal-reset/38/03-p386-source-register.md`（blob `ea8817c85a8fb21d9b041fccbc6fc15dcdbe3246`）を確認。これはGit上で確認できる参照と不足証跡、必要な責任役割・照合条件を整理するレジスターで、承認済み5事業一覧、各事業の業務原票・正規locator、担当者権限台帳、公式audit eventそのものではない。
+- `01-commercial-owner-claim.md`（blob `62968fbe48268cc4d691488129616cebcdb3c474`）と `02-tracker-custodian-audit.md`（blob `26154b2cfc7bfff698728c647e909dd9b1f895a0`）を確認。どちらも内部の照会ドラフトで未送信。返却様式・受入条件を示すもので、原票や返却結果ではない。
+- 接続済みDriveの読み取り専用検索を、`P386 approved five businesses`、`P386 source record locator`、`P386 reconciliation event transaction tracker` の3語句で実行した。各検索の結果は0件。この検索で該当原典を取得できなかったという範囲の結果であり、資料不存在の証明とはしない。過去に確認した `meeting_20260821_extracted.txt` は開発提案会議メモで、P386の承認一覧や商業取引原典ではない。
+
+### 項目別取得可否
+
+| 確認対象 | 今回の判定 | 原典から確認できたこと／残る提示物と照合条件 |
+|---|---|---|
+| P386承認済み対象5事業一覧 | **Not retrieved / UNKNOWN** | 5事業の対象ID、承認者、承認event、版/hash、改版履歴を示す原典なし。P386決定者または対象一覧の正本管理者が承認済み一覧と履歴を提示し、対象IDが5件であることを照合する必要がある。 |
+| 各事業と原票ID・版・hash・正規locatorの対応 | **Not retrieved / UNKNOWN** | 公開Gitレジスターは要求する証跡の分類まで。各事業source custodianと原票台帳管理者から、対象ID→immutable record ID→版/hash→承認済みread-only locatorの対応表、および原票/receiptを取得し、承認一覧と全件一致させる必要がある。非公開locatorや原票bytesは公開repoへ転記しない。 |
+| 実担当者ID・権限・有効期間 | **Not retrieved / UNKNOWN** | 役割名は必要な窓口の種類を示すだけで、実担当者・割当・ACL・有効期間は確定しない。HQ owner/assignment台帳、商業owner/claim台帳、tracker ACL/custodian台帳と原票custodianの現行記録から、担当ID・権限範囲・対象scope・有効期間を取得して照合する必要がある。人物や権限を推定しない。 |
+| scope一致の公式照合event・最新照合日 | **Not retrieved**（公式最新照合日も **Not retrieved**） | 同一scopeの完了event ID、公式date fieldの定義/timezone、event時刻・記録時刻、actor role、outcomeを示す監査原典なし。照合プロセスowner、schema/field管理者、audit-log custodianから取得し、同一scopeの最新完了eventを再現する必要がある。Git commit日やファイル更新時刻で代用しない。 |
+| 正規trackerとscope別の取引有無・区分別件数 | **UNKNOWN**（0件という意味ではない） | 正規tracker、scope、snapshot時点、母数、状態field/定義、取消・重複・除外条件、元行/集計式が未取得。正規tracker owner・登録/ACL custodian・集計仕様管理者からstatus-only原典を取得し、母数と進行中/終了/保留/未分類の合計を突合する必要がある。ポートフォリオ全体のdashboard値や別scopeの候補数で代用しない。 |
+
+**前進した項目:** 今回のDrive検索範囲を3つの具体的なP386原典クエリとして記録し、該当結果が得られなかったことを確認した。既存レジスターと2つの未送信ドラフトの内容を突き合わせ、必要な原票の持ち主役割と照合条件を上表で項目別に整理した。
+
+**前進なしの項目:** 承認済み5事業一覧、各事業の原票対応/正規locator、実担当者ID・権限・有効期間、同scope公式照合event/最新日、正規trackerのscope別取引件数はいずれも新しい原典から確定できなかった。取引の有無・件数は `UNKNOWN`、公式最新照合日は `Not retrieved`、商業P386は未検証のまま維持する。照会文は下書きのみで、送信していない。本指示に沿ったCodex側の対外送信も行っていないため、着信確認対象もない。
+
+### 維持事項と残件
+
+HAMMY-MONEY-001の目標（対象1事業でまず月5万円、最終的に月20万円の証跡付き入金、本人労力10〜15%）を維持する。今回のGit記録や検索結果は売上・実入金の証跡ではなく、収益化時期も未算定。STOP・HOLD50維持（B04限定部分解除の行使なし）。対外送信・応募・投稿・納品なし。ChatGPT定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。mainへの直接pushなし。P210 cutoff表不一致とClarify項目4は未解決のまま。未取得を推測で補っていない。
+
+**やりのこしたことは？（巡回569）**
+- P386決定者/正本管理者から、承認済み5事業一覧・承認event・版/hash・改版履歴を取得する。
+- 原票台帳管理者と各事業source custodianから、対象ごとの原票ID・版/hash・正規locator・receiptを取得する。
+- HQ/商業owner・assignment・ACL/custodian管理者から、実担当者ID・権限範囲・有効期間を取得する。
+- 照合プロセスowner/schema/audit-log custodianから、同scopeの公式完了eventとdate field/timezoneを取得する。
+- 正規tracker owner/集計仕様管理者から、scope、snapshot、状態定義、母数と区分別件数を取得し再照合する。
+- P210 cutoff表不一致とClarify項目4の訂正原典を取得する。P386は未検証、公式最新照合日は未取得、取引状態は `UNKNOWN` のまま。
