@@ -16394,3 +16394,39 @@ HQ P550本文の実読では自部門P466完全SHAの記載を確認できなか
 STOP・HOLD50維持。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま維持し、訂正原典なしに変更していない。未取得情報は推測で補っていない。
 
 **やりのこしたことは？（巡回561）** P466のHQ側直接確認・説明原典・独立業務証跡、P210 cutoff表不一致とClarify項目4の訂正原典、P522/P523開始SHA記載差の独立測定ログ、P391/P390番号差・過去SHA出所、B04/B06原票、item08 B01–B15一次原典、Clarify項目5/6証跡、Windows原票群1–11/CMD1020、B51通常lane、Commercial P386/tracker証跡、P291 CORE収載、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録、Shufti回答と過去run配送到達は未取得または未確認。
+
+## 巡回562 — B04販売準備のZIP固定・QA突合とP466 HQ追跡
+
+### 前回本文と開始時先端
+
+巡回561完了本文の報告SHA `c4f815880280b824f48c46f39da6f586338fc82c` は、作業開始時に実行した `git ls-remote https://github.com/hiroyu-ha/hammy-business-automation.git refs/heads/codex/businesses-1-15-return` の実測先端と一致した。実測後に自部門および関係レーンをfetchした。巡回561のGit実体はcommit `c4f815880280b824f48c46f39da6f586338fc82c`、parent `509c26313606878bde9632a9d9fa16c89f87c046`、subject `Record patrol 561 HQ P550 P466 check`、対象path `codex/returns/businesses-1-15.md`。新規commit前の既存HEADログではauthor/committer `LPアトリエハマ <lpatorieham@gmail.com>`、署名status `N` を確認した。
+
+### P466のHQ側直接確認
+
+対象P466完全SHAは `7f08c992717167018f2f34c66b2cfe5828b7b1db`（元の自部門返却 `codex/returns/businesses-1-15.md`、blob `b32fa5398a8b8a63594a74e5017150276f192799`）。取得した最新HQ本文はcommit `99311a73cd8e61a3065d8d67c2cae505a278b099`（subject `Record HQ patrol 552 verification and clarify draft`、parent `5e0ac10b194b21675228d19439d4cf513653ee11`）、path `codex/returns/hq.md`、blob `ee1cafb697f158f435440a04dc4071e0abd899a2`。本文blob内の自部門P466完全SHA出現数は0。したがってHQ側直接確認は未確認のまま。Build・B16等の別レーン記載をHQ確認とみなさない。本文で見つからないことから、別の未取得原票が存在しないとは推定しない。
+
+### B04 ZIPの版固定とQA突合
+
+Drive上の既存ファイル `B04_monthly_order_comment_v1.0.1.zip`（file ID `1g6t9jCgAZtsx13PvR_v4MMOH-2O2yP66`、40,645 bytes、Drive modified `2026-11-28T01:50:58.286Z`、Drive MD5 `4dd6e971367c6a9a119738d5c0baf3dd`）をread-only取得した。今回の検査対象をファイル名だけでなく、取得したZIPのSHA-256 `f7ba643023a995227e41a1207f934bc62b09de3438500583c50a1ea679811582` で識別する。これはDrive原本の更新・配置ではなく、今回検査した取得物の版固定記録である。
+
+- ZIP integrity: `testzip()` はエラーなし、30 members。
+- 同梱 `SHA256SUMS.txt`: manifestにある29ファイルを照合、mismatch 0。
+- パッケージ内テスト: `python3 -m unittest discover -s b04-monthly-order-comment/scripts -p 'test_*.py' -v`、10 tests passed。
+- 例示結果の再実行: N01、E01、E02、E02_resolved、E03の5件すべてで、実行JSONと同梱 `examples/*/result.json` の構造化結果が一致。
+- README/RELEASEに記載された検証範囲を保持する。Linux/Python 3.12.14以外のWindows・macOS・Python 3.10実機、AIアプリ内起動、実顧客原票との照合はこの検査では検証していない。自動計算合格は売上・会計確定・顧客成果や販売開始を証明しない。
+
+これによりZIP版の再現可能な識別子と内部QA結果を記録できた。販売媒体へのZIP配置、商品公開、送信、応募、投稿、納品は行っていない。
+
+### 価格決定・工程表・残工程
+
+本人の本指示の決定として、今回準備する販売対象の価格帯は3万〜5万円、確定額は出品直前に決める、と記録する。既存B04商品マスター（Drive file `1Yh87B39KAuc06d_xR5U2nXWFZn8k_LgxbEJ6TezwClw`）には主系v1.0.1を「980円本文教材」とする記載がある。この既存商品の価格・商品範囲と今回指定の3万〜5万円帯との対応は、取得資料上まだ結び付いていない。よって既存商品を無断で値上げしたり、両者を同一商品と断定したりせず、販売対象/提供範囲の対応を出品前の未解決事項として残す。売上実績、入金証跡、月5万円到達、月20万円到達、本人労力10〜15%は現時点で確認できていない。
+
+指定された `goal-reset/32` は、今回検索したアクセス可能なGit作業ツリーとDrive検索結果では見つからず、工程表本文を取得できなかった。未取得工程表の内容を推測で補わない。今回、ZIP取得・版固定識別・内部QA突合までを完了した。次に必要な工程は、(1)工程表の正本を取得できる場合はその順序との照合、(2)3万〜5万円帯の対象オファーと既存980円教材/ZIPの関係・販売範囲の確定、(3)販売先・現owner/claim/権限および出品直前価格の確認、(4)承認後に限り固定したZIPの正規商品ページへの配置と購入者取得hash/非購入者非開示QA、(5)購入・提供receiptと実入金の記録。今回指示の範囲では出品直前段階へ進めず、これらの外部販売工程は未実施。
+
+### 自動化・ガードレール
+
+既存automation `単発案件の応募・納品を進める`（ID `6b05ba93e590819189c44d2e0b766710`）をpeekでread-only確認。`is_enabled=false`、`schedule_status=paused`。最終記録runはcompleted、delivery statusは`unknown`。一時停止に変更を加えず、再開・新規作成もしていない。
+
+STOP・HOLD50維持。今回、対外送信・応募・投稿・納品・出品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。未取得原票は推測で埋めていない。
+
+**やりのこしたことは？（巡回562）** P466のHQ側直接確認（最新HQ本文に完全SHAなし）、goal-reset/32工程表の取得、今回価格帯と既存980円商品の対応・販売範囲の確定、販売先とowner/claim/権限の原票、出品直前価格、正規ページへのZIP配置・購入者/非購入者QA、注文・提供receiptと実入金証跡は未完了。P210 cutoff表不一致、Clarify項目4、P522/P523開始SHA記載差の根拠、その他既存未取得原票も継続未解決。
