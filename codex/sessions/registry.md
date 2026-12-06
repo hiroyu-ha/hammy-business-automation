@@ -4447,3 +4447,5 @@ Build前回SHAと開始時先端は一致。6レーン最新本文・parent/path
 巡回536：Build P535報告 `04faa5d4538941be33d4849ef22e15df6fc290f1` は開始時ls-remoteと一致。6 lane本文・parent・path/blob・再hashを照合し全件一致。読了後のB51代替 `4fc460d5404fc6c231f1d9d239aa8208bf443633` はSHA-only・本文未読・未検証。P210・Clarify項目4未解決。詳細：[巡回536](../returns/build-out/patrol-536.md)。
 
 巡回537：Build P536報告 `3615c9e8c27a0395f24da41897733cb220153b7a` は開始時ls-remoteと一致。6 lane返却の本文・parent・path/blob・再hash一致。B51代替P599の40桁SHAは `4fc460d5404fc6c231f1d9d239aa8208bf443633`。39桁画面表記は不完全表示として分離し、異なるrefの証拠なし。後続P600 `323e64fb3fa64050e10847069ad04c6e218da9fc` 本文確認済み。後着HQ/B1/B16/商業/COREはSHAのみ・未検証。P210・Clarify項目4未解決。詳細：[巡回537](../returns/build-out/patrol-537.md)。
+
+巡回538：Build P537報告 `66dbea55e6b0bbef015589715b9ef713fc6f4c73` は開始時ls-remoteと一致。6 lane返却の本文・parent・path/blob・再hash一致。P537分離の後着5 refも本文確認済み。読了後の前進なし。P210・Clarify項目4未解決。詳細：[巡回538](../returns/build-out/patrol-538.md)。
