@@ -6433,3 +6433,5 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回519最終測定で事業16–50 `2ba1df71df0c2312281f511afa06821883cc7df2` への進行も観測。本文未読・未検証として分離。
 
 巡回520：開始Build `2816f2709bda05401647fba81c998c74ee3d0dfc` は巡回519報告と一致。6レーンの本文・parent・path/blob・再hashを照合し、519分離6 refを本文確認済みに更新。コミット準備時にHQ `e6d742f36d9de558729c4338a34acf5608c5eab2`、B1 `c21f563807745f5ce9bfceb6cd14e3d12cb42054`、B16 `97d9fad20f57fb9a4936fb2a9360e9997fb0f342`、B51代替 `2c28fb6c39dc1f3b2a511875875301974f25ea2d`、商業 `8fcdd73dbed67cf1b84b185c4f67ecca229b1b53`、CORE `a8bbe7ead72568b18c9fb88fd4e9dda6f93fec32` はSHAのみ・本文未検証。P210・Clarify #4未解決、STOP/HOLD50維持。詳細：[巡回520](patrol-520.md)。
+
+巡回521：開始Build `98d8ec8d77f84d22aabec26776320e1b38a0b24e` は巡回520報告と一致。6 laneの本文・parent・path/blob・再hashを照合し、P520分離6 refを本文確認済みに更新。最終測定で後着6 ref（HQ `fe3d87b0999af4dbb6da9f12ba3a8b71929761bf`／B1 `1c9c47c9bed5195fcbe166a0169809cb32c39e6d`／B16 `37511efca32f38cb7b75df1eaecab567defc52d5`／B51代替 `c7ab34ae100e3d9a16fc66e0b2616930babffcaf`／商業 `3442a9f76a251ef17ad00fbf4544a461278bf4f0`／CORE `846a347ab926632e8838c44116c93caba87392b8`）を確認し、SHA-only・本文未検証として分離。P210・Clarify #4未解決、STOP/HOLD50維持。詳細：[巡回521](patrol-521.md)。
