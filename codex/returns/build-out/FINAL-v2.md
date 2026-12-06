@@ -6406,3 +6406,5 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回502：開始時Build先端 `850e0c3e8185cd7010a966cb949f90ba38000852` と巡回501報告SHA `b89ab314ccd1a44b80e6e9b9041216a3e4e3ea2c` を照合し一致。締切6レーンのGit本文・parent・path/blobを照合し、再hash一致。後読了後、HQ/B51代替/商業/COREの4 refはSHA-only・未検証に分離。STOP/HOLD50維持、P210・Clarify #4未解決。
 
 巡回503：Build開始先端 `e16499a8042473b0ac3a3c1c90e8096e3401c7e2` は巡回502報告と一致。6レーンのGit tuple/blobを照合し、502後着4 refも本文確認済み。巡回502本文の「850e…とb89…一致」は誤記（850eはb89のparent）。Build P501の代替P563 blob欄も誤りで、正値 `2f2c796…`、`5cc03f…` は親P562のblob。本巡回に訂正記録を追加。読了後HQ/B51代替は未検証。
+
+巡回504：開始Build先端 `638a185db6f4f36b4e158ff36f734d8acce5bc04` は巡回503報告と一致。6 laneのGit tuple・blob再hashを照合し、503後着HQ/B51代替も本文確認。P566が対象にしたP502は当時未訂正、P503の訂正は後刻であり時系列上矛盾なし。読了後B51代替はSHA-only・未検証。

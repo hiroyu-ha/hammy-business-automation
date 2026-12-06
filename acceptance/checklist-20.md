@@ -725,3 +725,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回502：Build先端と巡回501報告SHAの照合一致。6 laneのGit tuple・blob再hashを照合。読了後HQ/B51代替/商業/COREはSHA-only・本文未検証として分離。STOP/HOLD50、P210・Clarify #4未解決を維持。
 
 巡回503：Build開始先端とP502報告一致。6レーン＋P502後着4 refの本文・Git tuple/blob照合。P502の850e/b89「一致」は誤記、P501のP563欄blobも親P562値だったため訂正記録を追加。読了後HQ/B51代替は本文未検証。STOP/HOLD50、P210・Clarify #4未解決を維持。
+
+巡回504：Build開始先端と巡回503報告一致。6返却のGit tuple/blob照合、blob再hash一致。503後着HQ/B51代替を本文確認。P566(P502時点)とP503(P502後の訂正)は時系列で整合。読了後B51代替は本文未検証。STOP/HOLD50、P210・Clarify #4未解決。

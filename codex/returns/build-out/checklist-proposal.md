@@ -2122,3 +2122,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回502確認：指定6レーン返却のcommit本文・parent・path/blobを確認し、tree blobと本文再hash一致。締切後のHQ/B51代替/商業/CORE前進4 refはSHAのみで分離し、本文未読・未検証。登録/評価の変更なし。詳細：[巡回502](patrol-502.md)。
 
 巡回503確認：6レーン返却のcommit/parent/path/blobと再hashを照合。巡回502後着4 refを本文確認済みに更新。巡回502のstart-vs-report SHA「一致」記載、およびBuild P501 P563欄blobの不一致をGit履歴/treeで検証し訂正記録を追加。読了後HQ/B51代替refはSHA-only・本文未検証。P210/Clarify #4未解決。
+
+巡回504確認：6 lane本文・parent・path/blobと再hashを照合。前回分離のHQ/B51代替は本文確認済み。P566のP502時点記録とP503の訂正commitは時間順が異なる。読了後B51代替 `a39fb3ef868e5a808a13f11d4f021b82ae680647` はSHAのみ・本文未検証。P210/Clarify #4未解決。
