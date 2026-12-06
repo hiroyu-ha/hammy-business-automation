@@ -3025,3 +3025,5 @@ P210 cutoff表不一致、Clarify項目4、P391/P390番号差は未解決。商�
 巡回498：開始Build `a0ea37c0156ccf572ce1936880392a8fcd49c811` は巡回497報告と一致。6 cutoff本文・parent・path/blobを照合しblob再hash一致。497で分離された代替P560本文を確認。読了後HQ `0880499924bfa87f69a2d377f6ed7dd0489e750e`、B51代替 `a967b473b3043edb16403b74711bcbbe4d2d197c`、商業 `2280194f1a26a2c1ff45cb85b2bf058440ffaaee` はSHAのみ・本文未読・未検証。P210・Clarify #4未解決。詳細：[巡回498](build-out/patrol-498.md)。
 
 巡回499：開始Build `853b03815b174e307807df6bd9f98bf9ce4072a4` は巡回498報告と一致。6 cutoff本文・parent・path/blobを照合しblob再hash一致。498で分離したHQ/代替/商業本文を確認済みに更新。読了後の前進なし。P210・Clarify #4未解決。詳細：[巡回499](build-out/patrol-499.md)。
+
+巡回500：開始Build `894d06179e06fe242833866642f71e91d00c59ea` は巡回499報告と一致。6 cutoff本文・parent・path/blobを照合しblob再hash一致。前回分離のHQ/代替/商業本文を確認済み。読了後の前進なし。P210・Clarify #4未解決。詳細：[巡回500](build-out/patrol-500.md)。
