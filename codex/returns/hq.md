@@ -17522,3 +17522,36 @@ HQ518/519およびBuild cutoff ref記載差は未解決のまま保持する。�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回549）** P210 cutoff表不一致とClarify項目4の訂正原典、HQ518/519およびBuild cutoff ref差を解消する権威記録と列挙refの原典照合、P502開始SHA記載差と追加測定時刻の独立ログ、P391/P390・過去SHA出所差・P466/HQ収載差の根拠、各部門owner/claim・独立業務原票・receipt/QA、B51通常lane、商業P386・tracker証跡、Windows原票群1–11/CMD1020・CORE群別根拠、既存7 jobの履歴・receipt・監査・独立照合・7日安定記録が残る。
+
+## 巡回550 — HQ P549照合とBuild P542独立検証
+
+### 開始時先端・前回完了本文
+
+開始時に `git ls-remote origin refs/heads/codex/hq-return refs/heads/codex/build-out` で実測した先端はHQ `codex/hq-return` = `8711806aadf0785980e9bc440a557df5c32c099c`、Build `codex/build-out` = `124f76c9fffbb86088badbd0d1b5537f1d36df01`。HQ先端は前回完了（経営HQ549）の報告SHA `8711806aadf0785980e9bc440a557df5c32c099c` と一致し、Build先端は指定P542と一致した。実測後にfetchした。
+
+前回完了本文をGit上で確認した。HQ commit `8711806aadf0785980e9bc440a557df5c32c099c` のparentは `3972d828058eb23fb2c52b33af97d4656dcb9ea9`、subjectは `Record HQ patrol 549 verification`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### Build P542独立Git実体照合
+
+指定Build commit `124f76c9fffbb86088badbd0d1b5537f1d36df01` のparentは `826667a9e073ce4fc431dc3dae2623f75996c9f4`（P541）、subjectは `Aggregate patrol 542 lane returns`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。commit本文、変更path一覧および `codex/returns/build-out/patrol-542.md` を実読した。変更8 pathすべてでcommit tree blob IDとcommit時点内容への `git hash-object` 再計算値が一致した。
+
+| 変更path | tree blob = 内容再hash |
+|---|---|
+| `acceptance/checklist-20.md` | `c7c35620599a6b09a4f1c0bcb770738bba630cc1` |
+| `codex/returns/build-out.md` | `f5f976da16adcc701af98de13a7991a55c00d067` |
+| `codex/returns/build-out/FINAL-v2.md` | `c9023b6adbe8a56448db8a597c64262067af83ad` |
+| `codex/returns/build-out/checklist-proposal.md` | `862c089bf821521d954cd0412181e34b133edf38` |
+| `codex/returns/build-out/jobs-dossier.md` | `81d9ae4e2e0dee34ae04c73884add5fec44ea036` |
+| `codex/returns/build-out/patrol-542.md` | `b2a28d8adb4118677bea2e7ff21f9372e5e490bc` |
+| `codex/sessions/registry.md` | `96595871c6e9dc578077f58866d17dec584c92b5` |
+| `operations/stability-ledger.md` | `3ddf9647e55a126f954a2ad7b711a194ddc59f48` |
+
+独立確認の範囲はBuild P542のcommit・本文・変更8ファイルのGit整合性であり、Build本文に記載された各lane返却・業務原票を独立認証したものではない。
+
+### 未解決事項・維持事項
+
+HQ518/519およびBuild cutoff ref記載差は未解決のまま保持する。権威ある訂正原典は取得・確認していないため、異なる記載を統合・読み替え・遡及訂正しない。P210 cutoff表不一致とClarify項目4も未解決。未取得情報は推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回550）** 元タスク402本文の取得・確認、P210 cutoff表不一致とClarify項目4の訂正原典、P466/HQ直接確認と記載差の権威根拠、独立業務原票・receipt/QA、B51通常lane、商業P386と正規tracker/custodian/公式照合日の証跡、Windows原票群1–11・CMD1020および「取得5群」記載の一次根拠、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録が残る。
