@@ -2675,3 +2675,4 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回478 read-only記録：6 cutoff返却本文・Git tupleを照合。ChatGPT側定期job変更・新規作成・再有効化なし。開始時HQ超過ref `2425215e089ba729239346cd5d789f58bc16e844` と読了後B51代替 `9a38f9a0f43c4991f03313c1018dfdecee238fd8`・商業 `7a805b4b3e4a86b94b252e75e9192aafdbc1cd66`・CORE `71ece02df13cd405b4b0461d2185d23656c9d6ab` はSHAのみ・本文未検証。詳細：[巡回478](patrol-478.md)。
 巡回479確認：返却文書のGit照合のみ実施し、既存定期jobの設定変更・新規作成・再有効化なし。job履歴・receipt・監査・独立照合・7日安定記録は未取得または未確認。詳細：[巡回479](patrol-479.md)。
 巡回480：Git返却文書の照合のみ。ChatGPT定期jobは変更・新規作成・再有効化なし。既存7 jobの履歴・receipt・監査・独立照合・7日安定記録は未確認。詳細：[巡回480](patrol-480.md)。
+巡回481：Git返却文書6件の照合のみ。ChatGPT側定期jobは変更・新規作成・再有効化なし。既存jobの履歴・receipt・監査・独立照合・7日安定記録は未確認。詳細：[巡回481](patrol-481.md)。

@@ -4352,3 +4352,4 @@ Build前回SHAと開始時先端は一致。6レーン最新本文・parent/path
 巡回479 push直前のB1 `a4d2dc0a649e289bfa9d1787381e1667b96846f6`・B16 `68a41ed14bfed1fbbd7f46465af2a5e189089a93` はSHAのみ・本文未読・未検証で分離。
 巡回480：開始Build `550c0e7a7d558ab1e06145073e2ffb5f96b9692d` は巡回479報告と一致。前回分離の6 refを本文・parent・path/blob照合済み。強化14非該当。追加前進なし。詳細：[巡回480](../returns/build-out/patrol-480.md)。
 巡回480コミット準備時の後着HQ `4f75d93811f35addb0421268d432c79597093129`、B51代替 `966b3ec003bc5143469792f198313743f8eb4c08`、商業 `7bdfc4e89e7f78ca136aaac6db42c96eca1f57b7`、CORE `f8a2837fcb2925be74cfb86e80f4c29c1c6bdf8b` はSHAのみ・本文未読・未検証で分離。
+巡回481：開始Build `fa471a9cb948333f4f3e50ba972a03298c336b75` は巡回480報告と一致。480で未検証と分離された6 refを本文・parent・path/blob照合済み。強化14非該当、追加前進なし。詳細：[巡回481](../returns/build-out/patrol-481.md)。

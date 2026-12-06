@@ -2087,3 +2087,4 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回478：6 cutoff返却のGit tupleを照合し、巡回477未検証6件を確認済みに更新。強化14非該当。開始時HQ超過ref `2425215e089ba729239346cd5d789f58bc16e844` と読了後B51代替 `9a38f9a0f43c4991f03313c1018dfdecee238fd8`・商業 `7a805b4b3e4a86b94b252e75e9192aafdbc1cd66`・CORE `71ece02df13cd405b4b0461d2185d23656c9d6ab` はSHAのみ・本文未検証で提案判定に使用しない。詳細：[巡回478](patrol-478.md)。
 巡回479照合記録：HQ/B1/B16/B51代替/商業/CORE各refのcommit・parent・返却path/blobを確認。業務原票等の独立検証は別途未了。P210・Clarify #4等は未解決、STOP/HOLD50維持。詳細：[巡回479](patrol-479.md)。
 巡回480照合：HQ/B1/B16/B51代替/商業/COREの6 refを本文・親commit・変更path/blobまで確認。独立業務原票等の検証は別途未了。P210・Clarify #4未解決、STOP/HOLD50維持。詳細：[巡回480](patrol-480.md)。
+巡回481照合：HQ/B1/B16/B51代替/商業/COREを本文・parent・変更path/blobまで確認。独立業務原票等の検証は別途未了。P210・Clarify #4未解決、STOP/HOLD50維持。詳細：[巡回481](patrol-481.md)。

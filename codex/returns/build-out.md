@@ -2994,3 +2994,4 @@ P210 cutoff表不一致、Clarify項目4、P391/P390番号差は未解決。商�
 巡回479 push直前測定：B1 `a4d2dc0a649e289bfa9d1787381e1667b96846f6`、B16 `68a41ed14bfed1fbbd7f46465af2a5e189089a93` へ前進。SHAのみ・本文未読・未検証。詳細：[巡回479](build-out/patrol-479.md)。
 巡回480：開始Build `550c0e7a7d558ab1e06145073e2ffb5f96b9692d` は巡回479報告と一致。479でSHA-only・本文未検証と分離された6 refの本文・parent・path/blobを照合し確認済みに更新。強化14非該当。読了後の追加前進なし。詳細：[巡回480](build-out/patrol-480.md)。
 巡回480コミット準備時後着：HQ `4f75d93811f35addb0421268d432c79597093129`、B51代替 `966b3ec003bc5143469792f198313743f8eb4c08`、商業 `7bdfc4e89e7f78ca136aaac6db42c96eca1f57b7`、CORE `f8a2837fcb2925be74cfb86e80f4c29c1c6bdf8b` をSHAのみ・本文未読・未検証として分離。詳細：[巡回480](build-out/patrol-480.md)。
+巡回481：開始Build `fa471a9cb948333f4f3e50ba972a03298c336b75` は巡回480報告と一致。480で分離されたHQ・B51代替・商業・COREに加えB1・B16の指定refも本文・parent・path/blob照合済み。強化14非該当。読了後の追加前進なし。詳細：[巡回481](build-out/patrol-481.md)。

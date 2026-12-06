@@ -690,3 +690,4 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回478：6 cutoff本文・Git tuple照合を実施し、巡回477未検証6件を確認済みに更新。開始時HQ超過ref `2425215e089ba729239346cd5d789f58bc16e844` と読了後B51代替 `9a38f9a0f43c4991f03313c1018dfdecee238fd8`・商業 `7a805b4b3e4a86b94b252e75e9192aafdbc1cd66`・CORE `71ece02df13cd405b4b0461d2185d23656c9d6ab` は本文未検証でチェック根拠に使用しない。詳細：`codex/returns/build-out/patrol-478.md`。
 巡回479照合：6指定refの本文・親・変更path/blobを確認。強化14非該当。STOP/HOLD50、未解決課題、未取得資料の区別を維持。詳細：[巡回479](../codex/returns/build-out/patrol-479.md)。
 巡回480照合：前回未検証6 refを本文・親・path/blob照合。強化14非該当。STOP/HOLD50、未解決事項と未取得資料の区別を維持。詳細：[巡回480](../codex/returns/build-out/patrol-480.md)。
+巡回481照合：前回未検証の6 refを本文・親・path/blob照合。強化14非該当。STOP/HOLD50、未解決課題、未取得資料の区別を維持。詳細：[巡回481](../codex/returns/build-out/patrol-481.md)。
