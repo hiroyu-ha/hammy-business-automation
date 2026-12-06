@@ -18204,3 +18204,66 @@ Build P554 `b8406e6a8c3b64406ea796fed20344fecb982b61` のcommit object再hashは
 STOP・HOLD50維持（B04限定部分解除の行為なし）。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。未取得は推測で補っていない。実入金・同一取引IDの受注から入金までの証拠・本人労力10〜15%の実績も未確認。
 
 **やりのこしたことは？（巡回562）** 事業51–100元タスク画面の最新表示がP617相当を含む状態まで更新されること、または画面本文を別の実読可能な証跡で確認すること。4レーンの本部画面確認についても、こちらからの独立再読は未実施。B04の承認済み仕様・価格・owner/claim・QA、B20のU1/U2原票とcustodian、B51通常lane原票・goal-reset/42・14件割当、P386のscope/tracker/audit/receipt/QA/実入金証跡、COREのgoal-reset/34正本・Windows原票11群・CMD1020証拠、P210およびClarify項目4の訂正原典は未取得・未解決。月5万円/月20万円の実入金と本人労力10〜15%の証拠も未確認。
+
+## 巡回563 — Build P555と後着B51 P618相当の独立照合
+
+### 前回562・開始時cutoff
+
+巡回562の完了報告SHA `125bcac8493a5bdf6eb56fb0b4749eef465d7cd0` は、作業開始時の `git ls-remote origin` による `codex/hq-return` 先端と一致した。巡回562節を実読し、P554照合および画面確認の記録を確認した。依頼にあるWorked 5m1s・時刻は依頼者提示であり、独立の実行時間証跡とはしていない。
+
+作業開始時に指定10 refを `git ls-remote origin` で実測し、その後fetchした。10件すべて指示記載の開始値と一致した。
+
+| ref | 開始時実測SHA | 照合 |
+|---|---|---|
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 一致 |
+| `codex/build-out` | `b0e7965dbc3e9b8a7705dae4ef8d43eb66a31880` | P555報告SHAと一致 |
+| `codex/hq-return` | `125bcac8493a5bdf6eb56fb0b4749eef465d7cd0` | 巡回562報告SHAと一致 |
+| `codex/businesses-1-15-return` | `3a9a89a5b72bc166d74ca48359b5931383d43a40` | 一致 |
+| `codex/businesses-16-50-return` | `38e4374eea18b4e06c81c0ab3166925117fa4b41` | 一致 |
+| `codex/businesses-51-100-return` | `eb52c802ceeb1fc94ac2dae584e3a7cedefd59f7` | 本文・object検証対象 |
+| `codex/commercial-return` | `6bc38534040577d12ebc07ceca2de1cdc9476bb5` | 一致 |
+| `codex/core-return` | `a2786a998f8f67fe6a77e0650f91438b034cbc03` | 一致 |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | 一致 |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` | 一致 |
+
+Git identityを作業開始時に `LPアトリエハマ <lpatorieham@gmail.com>` に設定した。変更前の `git log --show-signature -1` で現HQ HEADのauthor/committerを確認した。Git表示上の暗号学的署名はなし（N）で、署名済みとは主張しない。
+
+### 構築555 — commit・parent・本文・blob再hash
+
+構築P555 `b0e7965dbc3e9b8a7705dae4ef8d43eb66a31880` のcommit objectを再hashし、同一SHAを確認した。parentは構築P554 `b8406e6a8c3b64406ea796fed20344fecb982b61`。subjectは `Aggregate patrol 555 lane verification`、author/committerは指定identityと一致する。`codex/returns/build-out/patrol-555.md` を読み、前回P554との照合、6レーンのcutoff、後着の事業51–100代替P618相当本文の取扱い、未取得証跡と保留事項を確認した。本文はGit/画面照合と実売上・入金証明を区別している。依頼記載のWorked 6m33s・2026-12-07 02:57:13 JSTは独立ログで確認していない。
+
+commit変更4 pathのtree blob IDと、各path内容を `git hash-object --stdin` で再hashした値は一致した。
+
+| 変更path | tree blob = 内容再hash | 結果 |
+|---|---|---|
+| `codex/returns/build-out.md` | `883d757b78c298ba2f012b332eb604787de76dee` | 一致 |
+| `codex/returns/build-out/patrol-555.md` | `8bc816208f6f1e84576e3324b006c3c43fa8d09f` | 一致 |
+| `codex/sessions/registry.md` | `9a788b6e9cc9f552e0d398fb58fdd4d361c84b99` | 一致 |
+| `operations/stability-ledger.md` | `2355508ad5c11056dfc093b64a4a287e159a6576` | 一致 |
+
+### 後着B51 — eb52c802の本文・object確認
+
+指定された後着 `eb52c802ceeb1fc94ac2dae584e3a7cedefd59f7` のcommit object再hashは同SHA。parentはB51代替P617相当 `890b3435a92de77e0956eca2e4f1056487399cee`、subjectは `Record patrol 618 prior return and source availability`、変更pathは `codex/returns/businesses-51-100.md`。tree blob `61fc09a7eeda91f86716d0ad034808c99171cb20` とpath内容の再hashが一致した。parent差分のP618相当節を読み、巡回617の参照、承認済み`goal-reset/42`・14件明細/割当・現行台帳・6件の実宛先が未取得であること、STOP/HOLD50維持と連絡未送信を確認した。これはGit上の返却本文確認であり、元タスク画面本文の読了を意味しない。
+
+指定B51 commit `eb52c802...` の照合中、refは `48bd5f5fb596aff544d2a93aed11780754a9e512` に進んでいた。さらに本文作業後の `git ls-remote` で以下の先端を観測した。これらは開始cutoff後のSHAのみで、追加本文・parent・path/blob照合はしていない。今回のB51本文検証対象は指示された `eb52c802...` のみ。
+
+| ref | 作業後ls-remote SHA | 範囲 |
+|---|---|---|
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 変更なし |
+| `codex/build-out` | `72350081a080e61346dd142e131aa5abb07c39c2` | 開始cutoff後、SHAのみ・未検証 |
+| `codex/hq-return` | `125bcac8493a5bdf6eb56fb0b4749eef465d7cd0` | 本巡回記録のpush前先端 |
+| `codex/businesses-1-15-return` | `be16227e81c63be0c17f594e00dd0be5d4e8ce52` | 開始cutoff後、SHAのみ・未検証 |
+| `codex/businesses-16-50-return` | `38e4374eea18b4e06c81c0ab3166925117fa4b41` | 変更なし |
+| `codex/businesses-51-100-return` | `48bd5f5fb596aff544d2a93aed11780754a9e512` | 開始cutoff後、SHAのみ・未検証 |
+| `codex/commercial-return` | `c016e8913ee986740b72adb5f5d15ab08f5503a8` | 開始cutoff後、SHAのみ・未検証 |
+| `codex/core-return` | `17d6fe56658688fd88a8bcd8787430579d5ee9f5` | 開始cutoff後、SHAのみ・未検証 |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | 変更なし |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` | 変更なし |
+
+### 画面確認の4/5差 — 数え方の明示
+
+巡回562の画面表現は、(1) 指示文にある本部の実画面確認報告が4/5レーン、(2) このセッションで独立に直接再読した画面が0/5レーン、(3) B51元タスク画面は古い最終表示のため未確認、という異なる観測主体・範囲を区別している。従って「4/5」を「このセッションで4件を直接確認した」と読み替える訂正根拠はない。一方で本部報告の4件を消す根拠もない。訂正ではなく、4/5は本部報告、独立再読は0/5、B51は未確認と帰属を明示するのが妥当。今回も対象画面を直接実読した証跡は得ておらず、B51画面未確認は解消していない。
+
+STOP・HOLD50維持（B04限定部分解除の行為なし）。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。実入金・月5万円/月20万円達成、同一取引IDでの完結取引、本人労力10〜15%の実績は未確認。未取得を推測で補っていない。
+
+**やりのこしたことは？（巡回563）** B51元タスク画面本文の最新状態を実読し、後着P619相当 `48bd5f5...` の本文・objectも別cutoffで照合すること。4レーンの本部報告画面確認も独立再読は未実施。B04承認済み仕様・価格/owner/claim/QA、B20原票とcustodian、B51通常lane原票・goal-reset/42・14件割当、P386 scope/tracker/audit/receipt/QA/実入金証跡、CORE goal-reset/34・Windows原票11群・CMD1020、P210およびClarify項目4の根拠は未取得・未解決。
