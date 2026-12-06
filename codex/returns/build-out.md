@@ -3184,3 +3184,7 @@ P210 cutoff表不一致、Clarify項目4、P391/P390番号差は未解決。商�
 ## 巡回567 — 566後の返却と元タスク画面
 
 前回Build `7d46f008aaba2f4ac08dc736eb8c63e041b538ea` は開始時ls-remoteと一致。6 laneの指定refとfetch/確認中に前進した5後続refを合わせ、11 commitの本文・parent・path/blob・commit/blob再hashを照合し一致。元タスクURLは再読を試したがHTTP 403 `Domain forbidden`、最新日時・範囲・本文は未取得。566の共有タブなしとHQ側読了申告の差は未解消。STOP/HOLD50、P210/Clarify4、原票等の不足は維持。詳細：[巡回567](build-out/patrol-567.md)。
+
+## 巡回568 — 567後の6レーンと元タスク再確認
+
+前回Build `a152fe200045df03f4f134f9ed5d057d6ab5aea2` は開始時ls-remoteと一致。6指定refに加え、読み進める間に進んだHQ・代替・商業・COREの4 refも本文照合し、計10 commitのparent/path/blob・commit/blob再hashが一致。最終cutoffはHQ `7f32b30cb0b0db8a82b6a58bd016478663796074`、B1–15 `ef4e36f22995b0f4630e16527e20a71c5f61dd28`、B16–50 `af185e4cf4fd5ce587ec45f9b694464877617690`、B51代替 `c3dd6872de52886deb98d784a6d7b52ccbc9ab40`、商業 `964d584276dd78404cdad45ddeb006e75b11874a`、CORE `ea4d8ad09db9cf57920ee8b4bb6c4415a1a55c4b`。元タスクURLは再試行でも403 `Domain forbidden`、本文・最新日時・範囲は未取得。566/HQ間の画面読了差は未解消。STOP/HOLD50、P210/Clarify4、原票等の不足を維持。詳細：[巡回568](build-out/patrol-568.md)。

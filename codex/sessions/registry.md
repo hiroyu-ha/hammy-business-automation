@@ -4558,3 +4558,7 @@ Patrol 566 read and object-checked the six start-cutoff refs and their later fet
 ## 巡回567 — Git返却と元タスク画面アクセス
 
 巡回566の報告Build SHA `7d46f008aaba2f4ac08dc736eb8c63e041b538ea` は作業開始時 `git ls-remote` と一致。HQ P573/P574、B1–15 P583/P584、B16–50 P584相当、B51代替P629/P630相当、商業P574/P575、CORE P596/P597の計11 commitを実読・照合し、commit/parent/path/blobおよび再hashはいずれも一致。元タスクURLへの直接アクセスはHTTP 403 `Domain forbidden`（再読込1回後も同じ）で、本文・最終メッセージ日時・読了範囲は未取得。巡回566のタブなし報告と本部/HQ読了申告の差は今回も独立資料がなく未解消。STOP/HOLD50維持、外部送信なし、定期job操作なし、判定/PASS変更なし。詳細は `codex/returns/build-out/patrol-567.md`。
+
+## 巡回568 — 6 laneと元タスク画面アクセス
+
+前回Build SHA `a152fe200045df03f4f134f9ed5d057d6ab5aea2` は開始時ls-remoteと一致。6指定laneに加え、読了中に進んだHQ・B51代替・商業・COREを含む計10 commitの本文・parent・path/blob・commit/blob再hashを照合しすべて一致。最終cutoff：HQ `7f32b30cb0b0db8a82b6a58bd016478663796074`、B1–15 `ef4e36f22995b0f4630e16527e20a71c5f61dd28`、B16–50 `af185e4cf4fd5ce587ec45f9b694464877617690`、B51代替 `c3dd6872de52886deb98d784a6d7b52ccbc9ab40`、商業 `964d584276dd78404cdad45ddeb006e75b11874a`、CORE `ea4d8ad09db9cf57920ee8b4bb6c4415a1a55c4b`。元B51タスク画面はHTTP 403 `Domain forbidden`（一度の再読み込み後も同じ）で、本文・最新日時・読了範囲は未取得。巡回566の未読とHQ側読了申告の差は未解消。STOP/HOLD50維持、対外送信・job変更・判定/PASS変更なし。P210/Clarify4未解決。詳細 `codex/returns/build-out/patrol-568.md`。
