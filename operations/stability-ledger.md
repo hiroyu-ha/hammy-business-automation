@@ -2767,3 +2767,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回503：job変更なし。独立監査・宛先側照合・7日安定の新証拠なし、安定日数加算なし。Git文書の整合性訂正は安定証拠に算入しない。読了後HQ/B51代替はSHA-only・本文未検証。詳細：`codex/returns/build-out/patrol-503.md`。
 
 巡回504：job変更なし。独立監査・宛先側照合・7日安定の新証拠なし、安定日数加算なし。読了後B51代替 `a39fb3ef868e5a808a13f11d4f021b82ae680647` はSHA-only・本文未検証で安定証拠に算入しない。詳細：`codex/returns/build-out/patrol-504.md`。
+
+巡回505：Git返却6件と後着代替P567の本文照合を記録。独立監査・receipt・宛先側照合・7日安定記録の新証拠ではなく、安定日数加算なし。ChatGPT側定期job変更なし。P210・Clarify #4未解決。読了後5レーンrefは本文未検証で安定根拠に不算入。詳細：`codex/returns/build-out/patrol-505.md`。

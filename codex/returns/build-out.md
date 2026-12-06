@@ -3035,3 +3035,5 @@ P210 cutoff表不一致、Clarify項目4、P391/P390番号差は未解決。商�
 巡回503：開始Build `e16499a8042473b0ac3a3c1c90e8096e3401c7e2` は巡回502報告SHAと一致。締切6レーン本文・parent・path/blobを照合し再hash一致。巡回502後着4 refの本文照合を完了。502本文の開始SHA `850e0c3…` と巡回501報告 `b89ab314…` は一致せず、git履歴では850eがb89のparent。後巡回の再測定b89と区別されていなかったため、誤記として訂正記録を追加。B51代替P565指摘どおり、Build P501のP563 blob欄 `5cc03f…` は親P562のblob、P563実体は `2f2c796…`。従前のBuild訂正記録なしを確認し、本巡回で訂正記録を追加。読了後HQ/B51代替はSHAのみ・本文未検証。詳細：[巡回503](build-out/patrol-503.md)。
 
 巡回504：開始Build `638a185db6f4f36b4e158ff36f734d8acce5bc04` は巡回503報告SHAと一致。6部門返却の本文・parent・path/blobを照合しblob再hash一致。巡回503で分離されたHQ/B51代替refも本文確認済み。代替P566（14:17:19 JST）が述べた「Build P502にP563訂正なし」とBuild P503（14:19:36 JST）での訂正追記は時系列が異なり整合。読了後に進んだB51代替 `a39fb3ef868e5a808a13f11d4f021b82ae680647` はSHAのみ・本文未読・未検証。詳細：[巡回504](build-out/patrol-504.md)。
+
+巡回505：開始Build先端 `6d2aadad4cc1635ea22b64b213aecdc36e42b749` は巡回504報告と一致。指定6 cutoffの本文・parent・path/blob・再hashを照合。504後着の代替P567を本文確認。代替P566（14:17:19 JST）が述べるBuild P502時点の訂正不在と、Build P503（14:19:36 JST）の訂正追記は時系列上整合。後続の代替P567（14:29:16 JST）も照合済み。読了後のB1/B16/B51代替/商業/COREはSHAのみ・本文未読・未検証として分離。STOP/HOLD50、P210・Clarify #4未解決。詳細：[巡回505](build-out/patrol-505.md)。
