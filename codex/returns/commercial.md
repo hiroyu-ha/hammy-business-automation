@@ -2166,3 +2166,36 @@ Commercial master index v35（Drive ID 1QwTCbSz_D0F5a0HfUohAc9-_t5einhc-DlfeYHhu
 前進として、P386の進行中有無/件数が未確定である理由を、最新lane返却とtrackerの列設計・対象範囲の両方に分けて記録した。取得できるportfolio snapshotと取得できないP386 scopeの公式値を区別した。照会は下書きのまま。STOP・HOLD50維持（B04限定解除の行為なし）。対外送信・応募・投稿・納品なし。ChatGPT側定期job変更・新規作成・再有効化なし。mainへの直接pushなし。判定変更・PASS格上げなし。P210 cutoff表不一致・Clarify項目4は未解決。HAMMY-MONEY-001は月5万円から開始、単体月20万円の証跡付き入金、本人労力10〜15%の目標であり、今回の確認は収益実績を証明しない。
 
 **やりのこしたことは？（巡回560）** 承認済みP386対象一覧と原票ID/版/hash/正規locator、goal-reset/42正本・14件明細/6照会割当、実担当者と権限、正規tracker/active-state定義、scope一致の公式最新audit/date、P386区分別/進行中件数、取引IDで結ぶ受注から実入金までの原票/receipt/QAはいずれも未取得。必要な持ち主と照合条件は上表に記録。portfolio dashboardの0件/0円や158,400円見込はP386証拠ではない。P386未検証、公式最新照合日は未取得。P210 cutoff表不一致とClarify項目4も訂正原典未取得で未解決。
+
+## 巡回561 — 巡回560のSHA/path記載差とP386継続確認
+
+### 巡回560完了本文・開始時先端の照合
+
+今回開始時の `git ls-remote` 実測 `codex/commercial-return` は `aa53701119802ddd58e94df1e5ec393e2315f820`。これは本指示記載の開始時先端および取得後HEADと一致した。指定された他refも本部の02:25 JST実測値と比較した。feature index、Build、HQ、B1–15、B16–50、CORE、Clarify、mainは一致。B51は指示記載 `6aa6f1bfa5ef0add2d43570d6a48a6b3a6591603` から後着の `317e6c84d86b3ea217eaaabd515fc61c09c0a0a9` が実測され、後者のparentが前者だった。開始cutoffと後着を混同せず、商業開始先端は実測値を採用した。
+
+巡回560のcommit `aa53701119802ddd58e94df1e5ec393e2315f820` はparent `1b3e32059ed20c61388423f165b4150f9b7eef22`、subject `Record patrol 560 P386 scope evidence status` で、変更pathは `codex/returns/commercial.md` のみ。今回照合した560本文の「559報告SHA e71cc2bf…」という記載は誤りである。同じ本文の開始先端・fetch後HEAD欄にある `1b3e3205…` が559のcommit/report SHAとして正しい。Git履歴では `e71cc2bf719aae34573ad34220b09e285bd5e3e3` は巡回558（subject `Record patrol 558 P386 source reconciliation`）、`1b3e32059ed20c61388423f165b4150f9b7eef22` は巡回559（subject `Record patrol 559 active transaction evidence review`）で、559のparentは558の `e71cc2…`。したがって560本文は「559報告SHA」の箇所を訂正し、559開始先端・HEAD・559 commit tableの `1b3e3205…` を維持するのがGit実体に整合する。
+
+### 巡回559変更path数の訂正
+
+559 commitのtreeを `git diff-tree` とcommit/blobで再確認した結果、変更pathは3つではなく次の2つだった。
+
+| path | 559 commit時blob | 内容の範囲 |
+|---|---|---|
+| `codex/requests/goal-reset/38/03-p386-source-register.md` | `ea8817c85a8fb21d9b041fccbc6fc15dcdbe3246` | P386 source registerの記録。Git上のpath名にP386があることは、業務原票・scope一致の独立証拠ではない。 |
+| `codex/returns/commercial.md` | `c50bd16b629224b67d878528a890c714ab1c2008` | 巡回559返却本文の追記。 |
+
+559 commitのparentは `e71cc2bf…`、subjectは `Record patrol 559 active transaction evidence review`。このcommitの変更一覧にはP389またはP393の第三pathはない。560本文にある「P386・P389・P393相当の3ファイル」という要約はcommit treeで裏付けられない。確認できる2 pathと、未確認のP389/P393対応関係を分けて記録し、履歴を書き換えずこの訂正を後続記録に追記する。
+
+### 10 ref照合の記載範囲
+
+巡回560本文の10-ref表を指示に記載された値と照合すると、feature index、B16–50、commercial、CORE、Clarify、mainは同一SHA。Build、HQ、B1–15、B51の4 refは表の実測SHAが指示値と異なり、560本文では各実測値を指示値のchildとして記録している。よって「10個すべてが指示記載値そのものと一致」とは記録できない。一方、本部側で別に観測した10値との一致を主張する場合、その独立観測ログはこのrepo内のGit実体からは復元できず、今回新たに実証できたとは扱わない。ref同士の親子関係はSHA一致と区別する。
+
+### 560後着lane確認とP386の確定可否
+
+今回fetchでB16–50の `3c99af2e7d260647b34c1c8e74d50b50b1a29825`（subject `Record patrol 570 B20 register ownership check`、path `codex/returns/businesses-16-50.md`、55行追記）およびB51の `317e6c84d86b3ea217eaaabd515fc61c09c0a0a9`（subject `Record patrol 616 commercial cross-check and source status`、path `codex/returns/businesses-51-100.md`、12行追記）を実読した。B16の後着はB20 U1/U2正本・担当者を未特定とし、P386正式対応表を示さない。B51の後着も承認済みgoal-reset/42、14件明細/6照会割当、現任者台帳を未取得とし、P386対象との対応を確認できない。いずれもP386の原票確定やscope一致の公式照合ではない。
+
+従って、P386対象事業一覧、正規locator、実担当者・権限、scope一致の公式最新照合日、P386取引件数は確定できない。前回560で列挙した不足原票の持ち主（P386正本/原票台帳管理者、HQ owner/ACL管理者、正規tracker/集計仕様管理者、照合audit-log custodian、各取引のrecord/finance custodian）と照合条件を維持し、実名・locator・date・件数を補わない。公式最新照合日は未取得、P386は未検証。照会文はドラフトのままで、送信していない。
+
+STOP・HOLD50維持（B04限定解除の行為なし）。対外送信・応募・投稿・納品なし。ChatGPT側定期job変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は訂正原典未取得のため未解決のまま。
+
+**やりのこしたことは？（巡回561）** P386対象一覧、正規locator、実担当者・権限、scope一致の公式最新照合日と取引件数、取引原票・receipt/QAは未取得。各不足原票の持ち主と照合条件は巡回560の表のとおり。P210 cutoff表不一致とClarify項目4も訂正原典未取得で未解決。巡回560の559報告SHAと「3ファイル」記載は今回の追記でGit実体に基づき訂正済み。
