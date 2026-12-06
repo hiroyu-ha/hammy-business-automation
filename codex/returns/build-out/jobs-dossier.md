@@ -2746,3 +2746,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回523：Git上の6 lane本文とP522分離6 refを照合。ChatGPT側定期job変更なし。実行履歴・receipt・独立監査・宛先側照合・7日安定性の新証拠ではなく、安定日数に算入しない。読了後のHQ `73fd0e92b01ccfa171bfe81ed751beabe7f5ce6d`、B51代替 `7a25c11a08ec356d959a80165eb60c5c09e08b1b`、商業 `bf5b5852de491174e94f9d67c4c9adcfa36c55db`、CORE `74148df4bc913db6ae58533740043f09fd367fb6`、事業1–15 `7a456d6502bc9f5bc31db3332ad367db43ce3053`、事業16–50 `a394b5880b0b7b3c38a3735783bc8a84cf8716ba` はSHA-only・本文未検証でjob証拠・安定日数に不算入。詳細：[patrol-523](patrol-523.md)。
 
 巡回524：Git上の6 lane本文とP523分離6 refを照合し、B51の開始時実測最新P587相当も確認。ChatGPT側定期job変更なし。実行履歴・receipt・独立監査・宛先側照合・7日安定性の新証拠ではなく、安定日数に算入しない。読了後のHQ `b4492f806c29f905e96b12d331f54c7e58337198`、商業 `c85aea095126ce749cd5286c2efcebf665bd203b`、CORE `595e26581f2c3b37dea68f16f16de992aedb40a6`、B16 `8cae46ecc69c89a9e6b25a8e05717676b25358d8`、B1 `c80f8787d7e22f32c9549675363b8358c8176b3f` はSHA-only・本文未検証でjob証拠・安定日数に不算入。詳細：[patrol-524](patrol-524.md)。
+
+巡回527：ChatGPT側定期jobの変更・新規作成・再有効化なし。6部門返却文書のGit照合は実行履歴・receipt・独立監査・宛先側照合の追加証拠ではなく、job監査・7日安定性へ算入しない。cutoff後refはSHA-only・本文未読・未検証に分離。詳細：patrol-527.md。
