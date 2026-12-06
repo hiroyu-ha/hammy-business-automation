@@ -16924,3 +16924,36 @@ HQ master v42はB04を「980円本文教材・唯一主系v1.0.1」と扱い、n
 STOP・HOLD50維持。対外送信・応募・投稿・納品、ChatGPT定期job変更・新規作成・再有効化、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。HAMMY-MONEY-001の月5万円/月20万円入金および本人労力10〜15%を裏付ける取引証跡は今回取得していない。
 
 **やりのこしたことは？（巡回573）** B04価格承認原票、現任商品責任者・価格承認者の割当/権限履歴、記事owner/claim/編集接続receiptと実担当者名。P466完全SHAと根拠path/blobを含むHQ直接確認・記録担当者名。P210 cutoff表不一致とClarify項目4の訂正原典、承認後の正規配置・購入者QA、販売/入金の証跡。
+
+## 巡回574 — B04承認原票・現任担当・claimの再追跡、P466 HQ直接確認
+
+### 前回本文と開始時先端
+
+開始時に `git ls-remote` で `codex/businesses-1-15-return` を再実測したところ `be16227e81c63be0c17f594e00dd0be5d4e8ce52`。巡回573完了SHAと一致した。fetch後に573のcommit/本文/path/blobを確認した：commit `be16227e81c63be0c17f594e00dd0be5d4e8ce52`、parent `3a9a89a5b72bc166d74ca48359b5931383d43a40`、subject `Record patrol 573 B04 source gaps and HQ P466 check`、path `codex/returns/businesses-1-15.md`、blob `d07eeafa42c9204f7a1dfe2ba32f347a279f641e`。作業開始時に `LPアトリエハマ <lpatorieham@gmail.com>` をGit identityに設定した。
+
+関連refも開始時に実測してからfetchした。最新 `codex/hq-return` は `4c796b050bb6f81023d6277d4d5ac3804c581b3f`、`codex/build-out` は `72350081a080e61346dd142e131aa5abb07c39c2`、`codex/businesses-16-50-return` は `3e7eb898ae5de30d726da683c09e856392d00f5b`、`codex/businesses-51-100-return` は `0dfb81dcea4f1d602d08baffb9f1f5589da3deda`、`codex/commercial-return` は `c016e8913ee986740b72adb5f5d15ab08f5503a8`、`codex/core-return` は `17d6fe56658688fd88a8bcd8787430579d5ee9f5`。これらは今回の `ls-remote` 実測cutoff。
+
+### B04：価格・担当・公開claim
+
+Driveで`B04`、`3万円/5万円・価格承認`、記事ID `naad33c3ea259` と`owner/claim/編集権限`を組み合わせて検索した。B04名で得られた最新文書は商品master v29（ID `1Yh87B39KAuc06d_xR5U2nXWFZn8k_LgxbEJ6TezwClw`、更新 `2026-12-05T23:05:38.487Z`）。関連資料はpublication/onboarding v3（ID `1Xen2SwBRK1boCrK8avGTUXn93OZvuWkbx1Od3ZV7R3E`、更新 `2026-11-28T06:06:03.492Z`）と商品設計brief v1（ID `13qcs1O8zCaNbAAiSRBeU3vdSujSieZRI`）。検索した現行owner/claim/編集権限の検索語は0結果。商品masterは、B04/B06の既存980円記事、ZIP主系、正規note owner/claimとWeb編集接続が必要な次工程を記録するが、現任者を示すclaim receiptは含まない。briefはHQの商品・価格判断と既存note実行担当の役割分担を示すものの、現行の名前付き割当や決裁記録ではない。
+
+HQ master v42（ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`、更新 `2026-12-06T17:51:58.076Z`）を全文再取得した。本文中の3万円/5万円記載はCoconala service `4518944` の別サービス比較と、同サービス条件を仮置きした採算試算に限られる。HQ本文自身がB04 note記事とは範囲/品質が異なり同一商品の相場として扱わないとしている。これらはB04の価格承認原票・需要証拠ではない。B04の既存公開価格¥980は巡回571の公開ページ実読で確認した値を維持し、新しい管理画面確認や価格変更はしていない。
+
+| 対象 | 今回の判定 | 足りないもの・提示担当の現状 |
+|---|---|---|
+| 3万〜5万円帯の価格承認原票 | 未取得。HQ v42のCoconala記載は別サービスと明記され、B04に転用できない | B04固有の承認済み提供仕様、価格根拠、版、決裁者、承認日を含む価格決裁原票が必要。提示役割はHQ商品/価格原票の管理者。名前は未取得 |
+| 現任の商品責任者 | 未確認。briefの役割分担は現任者の任命ではない | 現行の商品割当台帳・責任範囲・有効期間が必要。提示役割はHQ商品割当台帳の管理者。名前は未取得 |
+| 価格承認者 | 未確認。B04の決裁履歴なし | 決裁権限表とB04固有の承認履歴が必要。提示役割はHQ決裁/承認履歴の管理者。名前は未取得 |
+| ページowner/claim・編集権限 | 未確認。公開作者表示やmasterの受入条件は現行権限receiptではない | 記事ID `naad33c3ea259` と正規アカウント・現任owner・claim/期限（資料上の4分lease要件）・編集接続を結ぶ現行台帳または公式receiptが必要。提示役割はnote/X実行ownerまたはアカウント権限管理者。名前は未取得 |
+
+今回の前進は、HQ v42の3万/5万円記載の適用範囲を読んでB04の承認根拠から除外し、必要な一次資料と提示役割を再特定したこと。3万〜5万円案の決裁、商品責任者、承認者、page claim自体の取得には至っていない。未取得の理由は、検索・取得できたmaster/briefが比較・手順・役割定義を記す一方で、B04固有の現任割当、承認履歴、記事claim receiptを含まないこと。提示担当の氏名は資料上特定できない。
+
+### P466：HQ側直接確認
+
+最新HQ returnはcommit `4c796b050bb6f81023d6277d4d5ac3804c581b3f`、parent `125bcac8493a5bdf6eb56fb0b4749eef465d7cd0`、subject `Record HQ patrol 563 Build 555 verification`、path `codex/returns/hq.md`、blob `a01a5930652e54a0353b48a266951ab765be792f`。本文内でP466完全SHA `7f08c992717167018f2f34c66b2cfe5828b7b1db` は0件。HQ master v42全文でも同じ完全SHAは0件。従ってP466のHQ側直接確認は**未確認**であり、取得可否は今回のアクセス可能な最新HQ記録からは確認できなかった。別レーンの記載はHQ直接確認に代用しない。HQ本文から記録担当者名も特定できず、提示役割はHQ返却の記録担当/管理者まで。
+
+### 維持事項・残件
+
+STOP・HOLD50を維持。対外送信・応募・投稿・納品、価格/ページ変更、定期jobの変更・新規作成・再有効化、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。HAMMY-MONEY-001の入金および本人労力10〜15%の証跡は今回取得していない。
+
+**やりのこしたことは？（巡回574）** B04固有の価格承認原票、現任商品責任者・価格承認者の割当/履歴、記事owner/claim・編集権限receiptと提示者の実名。P466完全SHAと根拠path/blobを含むHQ直接確認と記録担当者。P210 cutoff表不一致とClarify項目4の訂正原典、承認後の正規編集/購入者QA、販売・入金の証跡。
