@@ -18916,3 +18916,58 @@ P569とP632相当の本文/object照合後に再測定した `git ls-remote` で
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得は推測で補っていない。
 
 **やりのこしたことは？（巡回577）** 新たな後着refがあれば別cutoffで本文/objectを照合すること。承認原票・割当・現任者台帳・宛先・元タスク画面、各レーンの一次原票/権限/receipt/QA、P210とClarify項目4の訂正原典、同一取引IDの入金と労力証跡を取得すること。
+
+## 巡回578 — Build P570独立照合と各レーン先端記録
+
+### 前回577本文・開始時先端
+
+巡回577完了本文を実読した。報告SHA `04cce937242125f60906ac3e3c4857afd86b9d27` は、開始時 `git ls-remote origin refs/heads/codex/hq-return` の実測値と全40桁一致した。指定Git identityは `LPアトリエハマ <lpatorieham@gmail.com>`。開始時に取得した各refは、送信文記載の本部実測とすべて一致した。
+
+| ref | 開始時ls-remote実測SHA | 送信文との照合 |
+|---|---|---|
+| `codex/hq-return` | `04cce937242125f60906ac3e3c4857afd86b9d27` | 前回577報告と一致 |
+| `codex/build-out` | `9b8fb1c999103c42e99f262ac6c2ee79cbe7640e` | 一致 |
+| `codex/businesses-1-15-return` | `765486b35f42d71b4c70ba0e1821b55a2d4d405e` | 一致 |
+| `codex/businesses-16-50-return` | `1c2d629ca20e3cbc0bc120ec0d3619988d960537` | 一致 |
+| `codex/businesses-51-100-return` | `ec02575d77b015316894b0522293a65c212a0405` | 一致 |
+| `codex/commercial-return` | `83b5e7fd1e5b40e079808730fc7ffb899371c5ac` | 一致 |
+| `codex/core-return` | `efd9ebcb449367ce757247fb3afa2e16a9a29479` | 一致 |
+
+各refをfetch後、Build P570本文を実読し、照合後にも `git ls-remote` で全7 refを再測定した。再測定値は上表から変わらず、追加のref前進は観測しなかった。
+
+### 構築570 — commit・parent・本文・変更path/blob
+
+Build commit `9b8fb1c999103c42e99f262ac6c2ee79cbe7640e` のraw commit object再hashは同SHA。parentはBuild P569 `26643ab6b512c360272ff2baf665b57e323eb447`、subject `Aggregate patrol 570 lane verification`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`。本文 `codex/returns/build-out/patrol-570.md` を実読した。記載された先端一覧と、読了中に到着した各レーン返却のcutoff区別、元タスク画面の未取得扱いを確認した。
+
+変更4 pathのtree blobとblob内容からの再hashはすべて一致。
+
+| 変更path | tree blob = 内容再hash | 結果 |
+|---|---|---|
+| `codex/returns/build-out.md` | `013f669e47808b545a5a92508a78a34e9f589df0` | 一致 |
+| `codex/returns/build-out/patrol-570.md` | `4b06e60dfb0353f7aa3a435762e70a0995027c0b` | 一致 |
+| `codex/sessions/registry.md` | `cf7e65d2db16fad296bcaae309300a76b411cbbb` | 一致 |
+| `operations/stability-ledger.md` | `a95f0f1739ffcff58be448364d1c463591ae1c27` | 一致 |
+
+### 各レーン先端の確認範囲
+
+以下は開始時および本文読了後の `git ls-remote` で同一SHAを確認し、各refをfetchした記録である。Build P570の本文にあるレーン内容は実読したが、以下の各レーンcommitを個別に全件本文・object検証したものではない。
+
+| ref | 確認SHA | 今回の確認範囲 |
+|---|---|---|
+| `codex/build-out` | `9b8fb1c999103c42e99f262ac6c2ee79cbe7640e` | P570のcommit・本文・path/blobを独立照合 |
+| `codex/hq-return` | `04cce937242125f60906ac3e3c4857afd86b9d27` | 先端SHA実測・fetch |
+| `codex/businesses-1-15-return` | `765486b35f42d71b4c70ba0e1821b55a2d4d405e` | 先端SHA実測・fetch |
+| `codex/businesses-16-50-return` | `1c2d629ca20e3cbc0bc120ec0d3619988d960537` | 先端SHA実測・fetch |
+| `codex/businesses-51-100-return` | `ec02575d77b015316894b0522293a65c212a0405` | 先端SHA実測・fetch |
+| `codex/commercial-return` | `83b5e7fd1e5b40e079808730fc7ffb899371c5ac` | 先端SHA実測・fetch |
+| `codex/core-return` | `efd9ebcb449367ce757247fb3afa2e16a9a29479` | 先端SHA実測・fetch |
+
+### 前進・未取得・維持事項
+
+**前進:** 構築570のcommit object、parent、本文、変更4 pathのblob再ハッシュ照合を独立に完了。指定7レーンの開始先端と読了後先端のSHA実測・fetch結果を記録した。
+
+**未取得/未検証:** 6つの部門refについては本巡回で先端SHAを確認しただけであり、部門返却の各commit本文/objectまでは独立検証していない。業務原票・権限・receipt/QA、同一取引IDの証跡付き入金と全工程の本人労力10〜15%の証拠、元タスク画面の独立確認も未取得。P210 cutoff表不一致、Clarify項目4は未解決のまま。収益額・達成時期は主張しない。
+
+STOP・HOLD50維持（B04限定解除の行使なし）。対外送信・応募・投稿・納品なし。ChatGPT定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得は推測で補っていない。
+
+**やりのこしたことは？（巡回578）** 各部門返却commitの本文/object独立検証、一次原票・権限・receipt/QA・元タスク画面の確認、P210とClarify項目4の訂正原典の取得、同一取引IDの実入金と本人労力証跡の確認。
