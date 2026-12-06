@@ -15155,3 +15155,34 @@ Build P502とB16 P521にはP466完全SHAの参照がある一方、取得でき�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は訂正原典なしで未解決。P466/HQ直接確認・記載差の説明原典と独立業務証跡、P210・Clarify項目4の訂正根拠、P391/P390番号差とSHA出所差、B04/B06のowner/claim・取引/受領/QA原票、item08 B01–B15一次原典、Clarify #4/#5/#6証跡、Windows原票11群/CMD1020、B51通常lane、Commercial P386/tracker正本・custodian・照合日、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録、P291 CORE収載、Shufti回答と過去run配送到達は未取得または未確認。推測で補っていない。
 
 **やりのこしたことは？（巡回520）** P466のHQ側直接確認・記載差の説明原典と独立業務証跡、P210 cutoff表不一致とClarify項目4の訂正原典、P391/P390番号差・SHA出所差、B04/B06原票、item08一次原典、Clarify #4/#5/#6証跡、Windows原票11群/CMD1020、B51通常lane、Commercial P386/tracker証跡、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録、P291 CORE収載、Shufti回答と過去run配送到達が未取得または未確認。
+
+## 巡回521 — 巡回520照合・P466のHQ直接確認を追跡
+
+### 前回本文と開始時先端
+
+作業開始時の `git ls-remote` 実測は `codex/businesses-1-15-return` = `1262aee66b0424b4803d335fa570667c534d1333`。巡回520完了本文の報告SHAと一致し、fetch後HEADも同じ。巡回520 commitはparent `ff2f403ce3c73d5f1d5ee2bd5f4ec20066818184`、subject `Record patrol 520 P466 follow-up`、path `codex/returns/businesses-1-15.md`、commit時blob `f95dbcd255e46bf695dbf5993c3fdc4dcd8cc289`。完了本文・parent・path/blobをGit実体と照合した。前回報告の完了表示は2026-12-06 14:19:26、Worked 1m40s。
+
+追跡対象の自部門P466はcommit `7f08c992717167018f2f34c66b2cfe5828b7b1db`、parent `5cbd3fa3df756904b85b3837900797beccf750c2`、path `codex/returns/businesses-1-15.md`、commit時blob `b32fa5398a8b8a63594a74e5017150276f192799`。
+
+### 最新取得cutoffの実読とP466確認範囲
+
+開始時fetchで取得した各レーン先端についてcommit、parent、path/blobを照合し、文書内でP466完全SHA `7f08c992717167018f2f34c66b2cfe5828b7b1db` を検索した。
+
+| lane/cutoff | cutoff commit / parent | 文書 / blob | P466確認 |
+|---|---|---|---|
+| Build P503集約 | `638a185db6f4f36b4e158ff36f734d8acce5bc04` / `e16499a8042473b0ac3a3c1c90e8096e3401c7e2` | `codex/returns/build-out.md` / `72bc3c54e2f80fa21778d4f16e8df9b1ce09949e` | 完全SHAの参照2行を確認。Build集約の記載でありHQ直接確認とは別。 |
+| HQ P510 | `fb204961f89e51c028b6d120c48a8f964d687a15` / `2ab335eef48d6dd443f4cdd6e2482e37b61795ec` | `codex/returns/hq.md` / `c7b02d4582b62e8c0854439ceacb7623094a2d0f` | 本文内にP466完全SHAの一致なし。HQ側直接確認は未確認のまま。 |
+| 事業16–50 P521 | `70f604b759db40ec50c9b821bf6423c412bf0f1a` / `ce2cbd741b8b491cacc75e9cf210c06ad5626188` | `codex/returns/businesses-16-50.md` / `71de2f476dace5072741cd75c9c24185583a570a` | 完全SHAの参照4行を確認。別レーンの参照でありHQ確認とは別。 |
+| 事業51–100代替 P567 | `a39fb3ef868e5a808a13f11d4f021b82ae680647` / `b43a019630c49c265e8ac023957f3b82305e5cc0` | `codex/returns/businesses-51-100.md` / `23032bca8663c4be7c3040df00270831987a3366` | 完全SHAの一致なし。代替laneでありB51通常laneの証拠ではない。 |
+| Commercial P511 | `bc1fd05c4b199fcb924b2402c1db2312a7d6e320` / `8b47e28bdd3e25aa35388f81effc40dcdd4f1fe7` | `codex/returns/commercial.md` / `7b40509297f1f844ce2e380b25f26ab983129555` | 完全SHAの一致なし。別レーンの文書でありHQ確認の根拠ではない。 |
+| CORE P533 | `b08387a634dc71ae730b8c62d7eff3ad8ea1eac0` / `81fd6bed902c894918a5e1dc7a56b4439ffe2eb4` | `codex/returns/core.md` / `82ca0079622d29d455181c249975f8fbddf0c643` | 完全SHAの一致なし。別レーンの文書でありHQ確認の根拠ではない。 |
+
+Build P503とB16 P521にはP466完全SHAの参照がある一方、取得できたHQ P510本文では見つからない。したがってHQ側直接確認は未確認。別レーンの記載をHQ確認済みと読み替えない。取得文書での未記載は、未取得資料を含む全体での不存在の証明ではない。P466/HQ記載差の説明原典、独立業務原票、owner/claim、receipt/QAは未取得。
+
+### 既存自動化のread-only確認
+
+既存task `単発案件の応募・納品を進める`（ID `6b05ba93e590819189c44d2e0b766710`）をread-onlyでpeekした。`is_enabled=false`、`schedule_status=paused`。直近run `8c0ee815-6fd8-8329-aa5a-65288bbd746f` は記録上completed、delivery statusはunknown。状態確認のみで、taskの変更・再開・新規作成はしていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は訂正原典なしで未解決。P466/HQ直接確認・記載差の説明原典と独立業務証跡、P210・Clarify項目4の訂正根拠、P391/P390番号差とSHA出所差、B04/B06のowner/claim・取引/受領/QA原票、item08 B01–B15一次原典、Clarify #4/#5/#6証跡、Windows原票11群/CMD1020、B51通常lane、Commercial P386/tracker正本・custodian・照合日、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録、P291 CORE収載、Shufti回答と過去run配送到達は未取得または未確認。推測で補っていない。
+
+**やりのこしたことは？（巡回521）** P466のHQ側直接確認・記載差の説明原典と独立業務証跡、P210 cutoff表不一致とClarify項目4の訂正原典、P391/P390番号差・SHA出所差、B04/B06原票、item08一次原典、Clarify #4/#5/#6証跡、Windows原票11群/CMD1020、B51通常lane、Commercial P386/tracker証跡、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録、P291 CORE収載、Shufti回答と過去run配送到達が未取得または未確認。
