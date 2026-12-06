@@ -2091,3 +2091,4 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回482照合：HQ/B1/B16/B51代替/商業/COREを本文・parent・path/blobまで確認。独立業務原票等の検証は別途未了。P210・Clarify #4未解決、STOP/HOLD50維持。詳細：[巡回482](patrol-482.md)。
 巡回483照合：HQ/B1/B16/B51代替/商業/COREを本文・parent・path/blobまで確認。B51代替の読了後前進refは未検証として分離。独立業務原票等の検証は別途未了。詳細：[巡回483](patrol-483.md)。
 巡回484照合：6部門の締切refを本文・parent・path/blobまで確認。B51代替の読了後前進refは未検証として分離。独立業務原票等の検証は別途未了。詳細：[巡回484](patrol-484.md)。
+巡回485照合：前回分離した6 ref（HQ/B1/B16/B51代替/商業/CORE）を本文・parent・path/blob照合し、blob hashも一致。強化14非該当。後続のHQ・B1・B16・B51代替前進4 refはSHAのみ・未検証で分離。独立業務原票等の検証は別途未了。詳細：[巡回485](patrol-485.md)。

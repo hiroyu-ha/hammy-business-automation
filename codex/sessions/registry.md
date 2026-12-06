@@ -4358,3 +4358,4 @@ Build前回SHAと開始時先端は一致。6レーン最新本文・parent/path
 巡回483コミット準備時後着ref：HQ `a550c20c7d2f0ca19dd701513cce9a40ad71aa50`、商業 `05f1cb2d9eb0036175ecebc15d309d5d7feb7ef7`、CORE `61adcdbd5c9f6a1ce3823253cdf9d442c29e088c` をSHAのみ・本文未読・未検証として分離。
 巡回483 push後後着B1 `86a3d2d85e1e440302d9287f232538665b1d2731`・B16 `ce060bc7e45ba44ceed41f1dd5cc3169383119e3` はSHAのみ・本文未読・未検証として分離。
 巡回484：開始Build `050c680235008667603028d2f3998b994fc4a99f` は巡回483報告と一致。未検証で分離された6 refを本文・parent・path/blob照合。強化14非該当。読了後B51代替 `8e2315a2d5b1b79c2273ef36e3698f2708585ac6` は未検証で分離。詳細：[巡回484](../returns/build-out/patrol-484.md)。
+巡回485：開始Build `5bf21c5bd2df2fc3449d7f19c5c918afbe6df5de` は巡回484報告と一致。484で未検証だった6 refを本文・parent・path/blob照合し確認済み。強化14非該当。後続測定でHQ `2e0f30e27e7bd8ea1b01e9154f468cae82e07bc2`、B1 `634fa880aaafdee8ccc99f7aa967e6264e5b5c55`、B16 `f822eb7382c00a8d92f0f64a8be84d4444ba995b`、B51代替 `0046dd72647f4f264aa322282b5ea0e057473741` が前進し、SHAのみ・未検証で分離。詳細：[巡回485](../returns/build-out/patrol-485.md)。
