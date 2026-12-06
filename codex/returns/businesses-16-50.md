@@ -17474,3 +17474,56 @@ Driveの検索では `B20 U1 U2 custodian` と `HQ goal WBS owner claim ledger c
 HAMMY-MONEY-001の目標は維持。今回、取引IDに結び付く受注・制作・納品・入金や本人労力の一次証拠は取得していないため、月5万円/月20万円の達成時期・売上見込みは算定しない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。mainへの直接pushなし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得は推測で補っていない。
 
 **やりのこしたことは？（巡回571相当）** HQ台帳管理者の実名/担当ID/権限、goal/WBS・owner-claim正本のlocator/revisionとB20 row/key、U1/U2各々の正式名称・期間・原票ID・保管先・取得担当/権限・receiptを取得する。内部照会は未送信。P210 cutoff表不一致、Clarify項目4、HQ P427・P454・P466も未解決。
+
+## 巡回572 — HQ台帳正本と事業20 U1/U2の所在再照合
+
+### 前回571本文・開始時先端の照合
+
+Git identityを `LPアトリエハマ <lpatorieham@gmail.com>` に設定し、作業開始時に `git ls-remote origin 'refs/heads/*'` を再実測してから全ブランチをfetchした。下表の開始時値はその実測値であり、他の時点のSHAで置き換えていない。
+
+| ref | 指示文記載の値 | 作業開始時ls-remote実測 | 照合 |
+|---|---|---|---|
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 一致 |
+| `codex/build-out` | `2418fff3dbf54d3af655d3e558aacfb41396355e` | `2418fff3dbf54d3af655d3e558aacfb41396355e` | 一致 |
+| `codex/hq-return` | `963cb786bf993263ff00203196d8226dd748e556` | `963cb786bf993263ff00203196d8226dd748e556` | 一致 |
+| `codex/businesses-1-15-return` | `c27ca7684500c5055de96f8dfc02d9a3a275939c` | `c27ca7684500c5055de96f8dfc02d9a3a275939c` | 一致 |
+| `codex/businesses-16-50-return` | `dece589f2b304a2f48c3f80b66557c798d531905` | `dece589f2b304a2f48c3f80b66557c798d531905` | 巡回571報告SHAと一致 |
+| `codex/businesses-51-100-return` | `317e6c84d86b3ea217eaaabd515fc61c09c0a0a9` | `317e6c84d86b3ea217eaaabd515fc61c09c0a0a9` | 一致 |
+| `codex/commercial-return` | `37a3816f9a6a138fceeaace58ceba60180a63ce8` | `37a3816f9a6a138fceeaace58ceba60180a63ce8` | 一致 |
+| `codex/core-return` | `f031e2fbfe8a4faf54f53da99b6b69d2cbef0f3e` | `f031e2fbfe8a4faf54f53da99b6b69d2cbef0f3e` | 一致 |
+| `codex/clarify-unknowns` | — | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | 参考実測 |
+| `main` | — | `a1644a1d8de6782ea75cea07f8a26602598bc80d` | 参考実測 |
+
+前回571相当SHA `dece589f2b304a2f48c3f80b66557c798d531905` は開始時B16先端と一致。Git実体はparent `3c99af2e7d260647b34c1c8e74d50b50b1a29825`、subject `Record patrol 571 B20 custodian lookup`、author/committerとも指定identity、path `codex/returns/businesses-16-50.md`、同時点blob `28d7914f6c3a775f6b19897b01609911fc95280b`。署名表示は `N`（暗号署名なし）。571本文はcustodian実名・担当IDと正本locator/revision、U1/U2原票情報を未特定とし、照会文を送信していないと記録していた。
+
+### 各レーンの開始cutoff確認
+
+他レーンは返却commitの参照としてのみ読み、台帳原典や担当権限の代用とはしていない。
+
+| ref / commit | parent・subject | path / blob | 今回確認できた範囲 |
+|---|---|---|---|
+| HQ `963cb786bf993263ff00203196d8226dd748e556` | `3c84997816f0f3236956c186905d12adbe8487d6`; `Record HQ patrol 560 Build 552 and lane screen status` | `codex/returns/hq.md` / `7033fe31cffd731b69f8ebeae07eb50ed7c2dd98` | B20の過去状態参照。custodian実名・担当ID、正本locator、U1/U2対応表は提示されていない。 |
+| Build `2418fff3dbf54d3af655d3e558aacfb41396355e` | `76ad9077910d4836fc8b956464a343bf25a02672`; `Aggregate patrol 553 lane verification` | `codex/returns/build-out.md` / `beaf865e9a4edb916e92463caa8a6d1a29781535` | B20の要求を裏付ける原票・管理者の新規指名なし。 |
+| 1–15 `c27ca7684500c5055de96f8dfc02d9a3a275939c` | `595db5842d6fcc9aca118fd0be71f835944f2048`; `Record patrol 570 B04 approvals and HQ P466 check` | `codex/returns/businesses-1-15.md` / `e40f2a7505ad2f45bf424737ec3f5ccb736482e7` | B04/HQ P466の返却記録。B20のcustodian/U1/U2根拠ではない。 |
+| 51–100 `317e6c84d86b3ea217eaaabd515fc61c09c0a0a9` | `6aa6f1bfa5ef0add2d43570d6a48a6b3a6591603`; `Record patrol 616 commercial cross-check and source status` | `codex/returns/businesses-51-100.md` / `8a942827e329c325819da8676eda938f4d937adb` | 別レーンのsource status。B20の管理者/原票は特定しない。 |
+| Commercial `37a3816f9a6a138fceeaace58ceba60180a63ce8` | `c60825d98aceddf6e7755e687aa65f32a776e647`; `Correct patrol 561 ref comparison cutoff` | `codex/returns/commercial.md` / `c7dc7217d759eb96d55c2ef470342f32e0fa4936` | B20原典の新規locator/担当指名なし。 |
+| CORE `f031e2fbfe8a4faf54f53da99b6b69d2cbef0f3e` | `cef53d08a61c678065a4c71483913ece878da524`; `Record patrol 583 source availability review` | `codex/returns/core.md` / `137c843b942d2a83ce9370a5aa30054b56c2e657` | source/claim取得前提の記録。B20 custodian/U1/U2の特定根拠なし。 |
+
+### 正本・管理者・U1/U2の追加確認
+
+Driveで `HQ MASTER v43 B20`、`goal WBS owner claim custodian`、`U1 U2 B20 ledger`、`goal-reset 41` を別々に検索した。最初の検索はHQマスター候補v42のみを返し、残り3検索は該当結果なし。結果なしは資料不存在の証明ではない。
+
+取得できたHQマスター候補は `20261128_1645_HQ_MASTER_DELTA_v42_E承認入力結合と取引受入`、Drive ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`、URL `https://docs.google.com/document/d/1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`。取得時modified `2026-12-06T17:51:58.076Z`、revision `AHj4eMQYRJm5v3eeFkkQ169sdJ0mQ2NZdQtkMLy2IPipnbq-Kj-aJHADUjHlPjgpbGw6lRVJYDI1b3hkjyF8WBOxzUhASEWEwrdEznLgWa8`。これは取得した候補文書のlocator/revisionであり、要求されたgoal/WBSまたはowner-claim台帳の正本であるとの根拠はない。本文にはB20の進捗・ダッシュボードと本番入力範囲への参照があるが、custodian実名/担当ID、権限付き台帳管理欄、正本revisionとの対応を示す記録は見つからなかった。セル範囲 `U1:X151` 等は表計算上の番地であり、U1/U2という原票名やrecord IDとは読み替えない。
+
+| 照会対象 | 572での状態 | 未取得の具体物／必要な提示元 |
+|---|---|---|
+| HQ台帳custodian | 実名・担当ID・権限とも未特定。`HQ claim-ledger custodian`は役割表現のまま。 | 現行担当/権限台帳の管理者欄、実名または照合可能な担当ID、照会経路、権限範囲。提示元はHQ台帳管理者。 |
+| goal/WBS・owner-claim正本 | 正本のcanonical locator・revision/cutoff・B20 row/keyの組合せは未特定。 | 正本Drive ID/path、現行revisionとcutoff、B20 row/keyおよび来歴。提示元は正本を管理するHQ custodian。 |
+| 事業20 U1 | 正式名称、対象期間、原票/record ID、格納先、現owner/claim、取得担当は未特定。 | U1の正式定義とrow/keyからimmutable record ID/source systemへ結ぶ対応表、原本/native exportとreceipt、取得担当ID・権限。提示元は登録ownerとsource record custodian。 |
+| 事業20 U2 | 同項目すべて未特定。U1との同一性/別個性も未確認。 | U2についてU1と独立の定義・row/key・record ID・source path・原本/receipt・owner/claim・取得担当ID/権限。提示元は登録ownerとsource record custodian。 |
+
+571時点から状態を変える証跡は得られなかった。特定が止まる直接要因は、HQの管理者割当/権限原票とgoal/WBS・owner-claim台帳の正本locator/revision、ならびにU1/U2とrecord IDを結ぶ対応原票がこの確認範囲で取得できていないこと。照会文は内部ドラフトまでで、送信なし。HAMMY-MONEY-001のゴールは維持する。月5万円/月20万円の見通しは、同一取引IDの受注・制作・納品・入金および本人労力の証跡が未取得のため算定しない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。mainへの直接pushなし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得を推測で補っていない。
+
+**やりのこしたことは？（巡回572相当）** HQ台帳custodianの実名/担当ID/権限と照会経路、goal/WBS・owner-claim正本のlocator/revision/cutoff・B20 row/key、U1/U2それぞれの正式名称/期間/原票ID/保管先/取得担当/権限/原本とreceiptを取得すること。内部照会文は未送信。売上時期は算定不能。P210 cutoff表不一致とClarify項目4も未解決。
