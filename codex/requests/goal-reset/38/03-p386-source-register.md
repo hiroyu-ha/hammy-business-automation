@@ -58,3 +58,12 @@ B51通常返却の巡回610相当は、宛先未確定の保持者照会6本に�
 ## ゴール・制約
 
 HAMMY-MONEY-001：自動でお金を稼ぐマシーン。対象事業1件でまず月5万円、最終的に事業単体で月20万円、本人の労力10〜15%。このレジスターは証跡不足を分類するもので、進行中案件数・売上・実入金・目標達成を証明しない。請求票はリポジトリ内ドラフトで、未送信。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。
+
+## 巡回556 — Build P547・B51通常P610後着の再確認
+
+巡回555完了SHA `d88db6e8da269b0dcd7ba42e5b4c8072cd701d08` は今回開始時の商業 `git ls-remote` 値およびfetch後HEADと一致。開始時の各ref実測値は商業 `d88db6e8da269b0dcd7ba42e5b4c8072cd701d08`、Build `3905c2b56497d4223bd5b7d23664828a9d649a48`、B51通常 `9c9c82e23f9eef59eeffa93e47e84a4ea0a906cc` で、指示記載値と一致した。
+
+- Build commit `3905c2b56497d4223bd5b7d23664828a9d649a48`（parent `f890fe1d84bad9da62dfa59945ed9c71460fa4ec`、subject `Aggregate patrol 547 lane and revenue records`）で、`codex/returns/build-out/patrol-547.md` blob `4f709ff8d4991a52dfb94618fe6635c595fe924d` を確認。これは集約記録であり、P386の対象5事業・原票ID・正規locator・custodianを示す原典ではない。`codex/returns/build.md` はblob `3f6aa8bb4e23f8f722549fc38de68feb154b0619` のまま。
+- B51通常commit `9c9c82e23f9eef59eeffa93e47e84a4ea0a906cc`（parent `8c30ae445690ac82dd5dae14c9f6fe6d03a51b1f`、subject `Record patrol 610 custodian source checks`）の `codex/returns/businesses-51-100.md` blob `a4ce3f9d1f94187f67e866dffcb5422efc873a89` は、`goal-reset/42` の正規資料、14件明細/割当、実宛先を未取得と記録する。B63/B86/B96/B97/B73/item08について候補別の必要記録と管理役割を示すが、P386の5事業との対応表は示さない。ゆえにこれら候補をP386対象と認定せず、正規locatorや実担当者も確定しない。
+
+不足原票の役割を更新：B63はdoc_convert原票・受入管理、B86はQA/独立受入、B96は実環境受入、B97は正式適用・受入、B73はAPI仕様・adapter/配備・独立QA/受入、item08は対象行ごとの一次記録管理。加えて、承認済み`goal-reset/42`正本の管理者、14件の原票台帳管理者、HQ事業owner台帳管理者による対象ID・実担当者・権限・割当の原典が必要。実名・連絡先は未取得。公式最新照合日は未取得のまま、商業P386は未検証のまま保持する。

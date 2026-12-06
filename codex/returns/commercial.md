@@ -1928,3 +1928,26 @@ P386の公開Git上の記録、各参照の境界、原票不足の種類と責�
 HAMMY-MONEY-001のゴールピンは「自動でお金を稼ぐマシーン」。対象事業1件でまず月5万円、最終的に事業単体で月20万円、本人労力10〜15%。この巡回の参照台帳・不足項目の整理は、案件数・売上・実入金・目標達成を証明しない。STOP・HOLD50維持。照会文は下書き/内部記録のみで未送信。外部送信・応募・投稿・納品なし。ChatGPT側定期job変更なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回555）** 正規のP386対象5事業一覧と業務原票ID/版/hash/locator、item08対象対応、実担当者・権限、正規tracker/ACL・公式照合date/audit、受注から実入金までの原票・receipt/QAを取得し独立照合する。B51通常lane/P300とP386の対象対応、Windows原票11群/CMD1020、既存7 jobの監査・receipt・7日安定記録、P210/Clarify項目4・参照差の訂正原典も未取得。公式最新照合日は未取得、P386未検証。
+
+## 巡回556 — P386原票・locatorの後着再照合
+
+### 前回完了と開始cutoff
+
+巡回555の完了報告SHA `d88db6e8da269b0dcd7ba42e5b4c8072cd701d08` は、開始時 `git ls-remote` の `codex/commercial-return` 実測値およびfetch後HEADと一致した。実体はparent `80b96d93e21aa6fb718f3a5a597c44924ee6cb1b`、subject `Record patrol 555 P386 locator review`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`。変更path/blobは `codex/returns/commercial.md`=`3c1736a421b9b808933cbfb159a48a8fd98eedab`、`codex/requests/goal-reset/38/03-p386-source-register.md`=`959594b7a89afb13c9c8859f39bafd3d68c8cb3f`。本文・parent・tree blob照合に不一致なし。
+
+今回開始時に再実測した先端は `codex/commercial-return`=`d88db6e8da269b0dcd7ba42e5b4c8072cd701d08`、`codex/build-out`=`3905c2b56497d4223bd5b7d23664828a9d649a48`、`codex/businesses-51-100-return`=`9c9c82e23f9eef59eeffa93e47e84a4ea0a906cc`。いずれも指示文の開始時値と一致した。各値をfetchし、他レーンの記述と業務原票を混同しないよう、後着記録の親・path/blob・本文を区別して照合した。
+
+### P386の確定可否と追加で確認できたもの
+
+| ref/commit | 実読したGit証跡 | P386原票・locatorとしての結論 |
+|---|---|---|
+| `codex/build-out` `3905c2b56497d4223bd5b7d23664828a9d649a48` / parent `f890fe1d84bad9da62dfa59945ed9c71460fa4ec` / subject `Aggregate patrol 547 lane and revenue records` | `codex/returns/build.md` blob `3f6aa8bb4e23f8f722549fc38de68feb154b0619` は不変。追加記録 `codex/returns/build-out/patrol-547.md` blob `4f709ff8d4991a52dfb94618fe6635c595fe924d`。本文はHAMMY-MONEY-001のゴールと、対象一件の入金証跡が未確認であることを明記。 | P386対象5事業の原票ID・正規locator・担当を新たに確定する原典はない。集約文書は証跡不足を再掲するもので業務原票ではない。 |
+| `codex/businesses-51-100-return` `9c9c82e23f9eef59eeffa93e47e84a4ea0a906cc` / parent `8c30ae445690ac82dd5dae14c9f6fe6d03a51b1f` / subject `Record patrol 610 custodian source checks` | `codex/returns/businesses-51-100.md` blob `a4ce3f9d1f94187f67e866dffcb5422efc873a89`。巡回610相当は、`goal-reset/42` の承認済み正本、原票14件の明細・6本への割当、実宛先/現行担当者を未取得と記載。保持者照会6本に関するB63/B86/B96/B97/B73/item08の候補別不足原票と持ち主の役割も記載。 | 役割レベルの不足原票指定は前回より具体化した。一方、当該候補群をP386の「5事業」へ対応付ける原典がないため、P386対象として確定しない。実名、権限、正規locatorも未取得。 |
+
+B51の候補別役割は、B63のdoc_convert原票・受入管理、B86のQA/独立受入、B96の実環境受入、B97の正式適用/受入、B73のAPI仕様・adapter・配備・QA/受入、およびitem08各行の一次記録管理である。共通してHQ事業owner台帳管理者等の役割が挙がるが、実在する担当者名・割当・連絡先を示す証拠ではない。`goal-reset/42` の14件明細との結合も確認できない。したがって今回追加できたのは不足物と必要な責任役割の粒度であり、対象原票リストや正規locatorそのものは完成していない。
+
+**結論:** P386対象5事業と業務原票・正規locatorは、今回のリポジトリ実読から確定できない。必要な次の一次資料は、(1)承認済みP386対象一覧と5事業を原票ID/版/hash/locatorへ結ぶ対応表、(2)`goal-reset/42`正本・原票14件の行別明細と6照会への割当、(3)各原票custodian/現ownerの権限・割当台帳、である。取得後に取引IDで受注/契約・制作・納品/受領・請求・決済/入金を別々に照合する。氏名・locator・公式日付は未取得のまま区別し、推測で補っていない。詳細な候補役割と不足条件は [P386原票・証跡レジスター](../requests/goal-reset/38/03-p386-source-register.md) にも追記した。
+
+HAMMY-MONEY-001のゴールピン：自動でお金を稼ぐマシーン。対象事業1件の集客から入金までを同一取引IDで追跡し、本人労力10〜15%で、まず月5万円、最終的に月20万円の実入金を証跡付きで確認する。今回のGit参照照合は売上・入金・案件数・目標達成を証明しない。公式最新照合日は未取得。商業P386は未検証のまま。P210 cutoff表不一致とClarify項目4は未解決。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、定期job変更なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回556）** P386の権威ある5事業対象一覧と原票ID/版/hash/正規locator、`goal-reset/42`正本および14件明細・6照会割当、実担当者/権限・owner/claimの原典を取得し独立照合する。受注から実入金までの取引証跡、receipt/QA、正規tracker/ACLと公式最新audit/dateも未取得。B51の候補IDをP386対象と結ぶ原典は未着。P210・Clarify項目4の訂正原典も未取得。公式最新照合日は未取得、P386未検証。
