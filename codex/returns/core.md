@@ -14389,3 +14389,35 @@ CORE開始時の`03-返却様式.csv`は30 artifact行、群別内訳は1群3、
 ゴールピンHAMMY-MONEY-001を維持：自動でお金を稼ぐマシーン。対象事業1件でまず月5万円、最終的に事業単体で月20万円の入金を証跡付きで達成し、本人の労力を全工程の10〜15%にする。今回のGit文書・script・受領様式確認は売上や実入金を証明せず、売上見込みも算出していない。STOP・HOLD50維持。B04限定解除の行為なし。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。CMD1020はBLOCKED。P210 cutoff表不一致とClarify項目4は未解決。未取得を推測で埋めていない。
 
 **やりのこしたことは？（巡回586）** `goal-reset/34`承認済み原本・正式な群1/3/7欠陥定義と受入条件・custodian/保存先、「取得5群」の一次根拠、Windows原票11群の日時/run-cycle/hash付き原bytesと記入済みreceipt、CMD1020の原本・独立期待hash/検証器証跡、P210 cutoff訂正原典、Clarify項目4の承認済み訂正原典。operator packで確定したのは11群の収集項目であり、正本作成者/Windows source ownerの個人名と受入結果はなお未特定・未取得。
+
+## 巡回587 — P586実体照合、原典/custodian再検索、原票11群と3差分の状態確認
+
+### 開始時先端とP586照合
+
+作業開始時に `git ls-remote origin refs/heads/codex/core-return` を再実測し、先端 `17d6fe56658688fd88a8bcd8787430579d5ee9f5` が巡回586報告SHAと一致することを確認してからfetchした。P586 commitはparent `a2786a998f8f67fe6a77e0650f91438b034cbc03`、subject `Record patrol 586 Windows source boundary review`、変更path `codex/returns/core.md`、commit時blob `f03c766193c50ef57901e226393039b3bfa9a670`。author/committerはともに `LPアトリエハマ <lpatorieham@gmail.com>`。作業開始時に同identityを設定し、最初のコミット前に`git log --show-signature`でauthor/committer metadataを確認した。Git metadataは暗号学的commit署名を意味しない。
+
+### `goal-reset/34`原典・custodianの取得可否
+
+Drive完全一致 `goal-reset/34`、Gmail完全一致、Notion完全一致を今回再検索したが、いずれも結果0件。既知の `operations/windows-operator-pack.md` はBuild側の追跡済み文書（blob `9123175be6729ba9072c14ee97a1dd14d8a4828c`）として取得済みで、2026-12-01にCORE master collationから準備された11群の収集pack。群1のS01 deployment version/full hash、同一2自然cycleのOS event logs、群7のCMD1020 rev3 full local hash等の収集項目を定めるが、`goal-reset/34`の正式欠陥定義・承認受入条件・同記録のcustodianを定める文書ではない。
+
+したがって正式原典・個人custodianは引き続き**未取得・未特定**。資料不存在とは断定しない。次に必要なのは、`goal-reset/34`正本作成者または記録custodianからの承認済み原本/export、record ID/URL、版・作成日・hash、正式な群1/3/7定義と受入条件、担当IDと保存先である。commit authorや役割名からcustodian/権限を推測しない。照会送信はしていない。
+
+### Windows原票11群と群1・3・7の判定再開可否
+
+開始時COREの`03-返却様式.csv`を再集計した。artifact 30行、群別件数は1群3、2群1、3群2、4群3、5群4、6群3、7群2、8群4、9群3、10群3、11群2で、全30行の`intake_status`が`not retrieved`。取得日時・run/cycle・execution ID・declared/computed hashは空欄。`04-HQ受入記録様式.csv`も未記入テンプレート行で、受入証跡ではない。11群すべてNot retrieved、受領0、群別照合未了。「取得5群」記載の一次根拠はなく、食い違いは未解決。
+
+群1・3・7は、P586で取得したoperator packと同一blobのCORE/Build kitを突合したが、正式`goal-reset/34`定義または受領原票が得られていないため、**判定再開不可・保留維持**。新しい判定、実装変更、PASS格上げは行わない。
+
+1. **群1／S01:** operator packはcurrent deployment versionとfile setのfull SHA-256を求めるが、原bytes返却を明記しない。script本体はmanifest/summaryを出力しoriginal fileを返却先へ複写しない。形式的な原bytes必須判定は正式定義待ち。実原票も未受領。
+2. **群3／自然cycle event logs:** packは同一2自然cycleのWindows OS event logsを求めるが`.evtx`拡張子は明記しない。scriptは`stage0_runs.jsonl`を複写し、System/Application event objectを`.clixml`出力する。HQのnative `.evtx`要求との技術差はあるが、正式受入規則は未取得。
+3. **群7／CMD1020:** packはrev3のfull local hashとreceiver verifier/source・issuer execution logを列挙する。scriptは指定pathからhash/size/UTCをJSON化するだけで、原bytesを添付せず独立expected hashとも照合しない。必要証跡不足のためCMD1020は**BLOCKED**を維持。
+
+Windows原票の取得に必要な提示元は権限あるWindows運用者/source owner、正式定義に必要な提示元はgoal-reset/34正本作成者/記録custodian。「取得5群」の作成者または原票custodianからは取得群を示す一次記録とreceiptが必要。個人名は未取得のままであり、対外照会していない。
+
+### ゴールと維持条件
+
+HAMMY-MONEY-001を維持する。対象事業1件でまず月5万円、最終的に事業単体で月20万円の証跡付き入金、本人労力10〜15%が目標。今回の照合は売上・入金実績や売上見込みを示さない。
+
+STOP・HOLD50維持。B04限定解除の操作なし。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得は推測で埋めていない。
+
+**やりのこしたことは？（巡回587）** `goal-reset/34`承認済み原典・正式定義・custodian/保存先、群1/3/7の正式な判定基準と受入根拠、Windows原票11群の日時/run-cycle/hash付き原bytesと記入済みreceipt、「取得5群」記載の一次根拠、CMD1020原bytes・独立expected hash・検証器/issuer証跡、P210 cutoff訂正原典、Clarify項目4の承認済み訂正原典。提示元の役割は分かるが、関係者の個人名と受入可能な証拠は未取得。
