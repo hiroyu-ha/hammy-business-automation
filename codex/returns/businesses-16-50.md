@@ -17527,3 +17527,54 @@ Driveで `HQ MASTER v43 B20`、`goal WBS owner claim custodian`、`U1 U2 B20 led
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。mainへの直接pushなし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得を推測で補っていない。
 
 **やりのこしたことは？（巡回572相当）** HQ台帳custodianの実名/担当ID/権限と照会経路、goal/WBS・owner-claim正本のlocator/revision/cutoff・B20 row/key、U1/U2それぞれの正式名称/期間/原票ID/保管先/取得担当/権限/原本とreceiptを取得すること。内部照会文は未送信。売上時期は算定不能。P210 cutoff表不一致とClarify項目4も未解決。
+
+## 巡回573 — B20台帳custodian・U1/U2対応原票の再照合
+
+### 前回572本文と開始時先端
+
+作業開始時にGit identityを `LPアトリエハマ <lpatorieham@gmail.com>` に設定し、`git ls-remote origin 'refs/heads/*'` の実測後にfetchした。開始時実測値は指示文の本部測定値とすべて一致した。B16先端 `e84c066e328157b9ce0be924e751a5a321dc486c` は前回572報告SHAと一致する。
+
+| ref | 指示文記載値 | 開始時ls-remote実測 | 結果 |
+|---|---|---|---|
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 一致 |
+| `codex/build-out` | `b8406e6a8c3b64406ea796fed20344fecb982b61` | `b8406e6a8c3b64406ea796fed20344fecb982b61` | 一致 |
+| `codex/hq-return` | `b0f6a6b43033bde1d4cf9a87d96e5b19dbff8ec2` | `b0f6a6b43033bde1d4cf9a87d96e5b19dbff8ec2` | 一致 |
+| `codex/businesses-1-15-return` | `0a41b27f651f1b72ecc57ac93a7aff18bab08a1a` | `0a41b27f651f1b72ecc57ac93a7aff18bab08a1a` | 一致 |
+| `codex/businesses-16-50-return` | `e84c066e328157b9ce0be924e751a5a321dc486c` | `e84c066e328157b9ce0be924e751a5a321dc486c` | 巡回572報告SHAと一致 |
+| `codex/businesses-51-100-return` | `890b3435a92de77e0956eca2e4f1056487399cee` | `890b3435a92de77e0956eca2e4f1056487399cee` | 一致 |
+| `codex/commercial-return` | `45d489885c528dbd9b850362d46edb087ba482c6` | `45d489885c528dbd9b850362d46edb087ba482c6` | 一致 |
+| `codex/core-return` | `0c9567ad9b22784a0d49f3edb92582270ccde7fd` | `0c9567ad9b22784a0d49f3edb92582270ccde7fd` | 一致 |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | 一致 |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` | 一致 |
+
+前回572 commitのGit実体はSHA `e84c066e328157b9ce0be924e751a5a321dc486c`、parent `dece589f2b304a2f48c3f80b66557c798d531905`、subject `Record patrol 572 B20 source identification status`、author/committerは指定identity。変更path `codex/returns/businesses-16-50.md`、当該commit treeのblob `58f2a2d92e51ab6025bcf3bbf1d2a88588af430d`。commit署名表示は `N`（暗号署名なし）。本文はcustodian・台帳正本・U1/U2情報が未特定で、照会文未送信と記録していた。
+
+### 最新返却cutoffからの確認
+
+開始時にfetchした各レーンのhead commit、parent、subject、対象path/blobを確認し、返却ファイルの内容をblob IDと再hashで照合した。これらは返却記録であり、業務原票や担当権限の証明ではない。
+
+| レーン / 開始SHA | parent / subject | path / blob（内容再hash） | B20のcustodian・U1/U2への追加根拠 |
+|---|---|---|---|
+| HQ `b0f6a6b43033bde1d4cf9a87d96e5b19dbff8ec2` | `963cb786bf993263ff00203196d8226dd748e556` / `Record HQ patrol 561 Build 553 and lane screen review` | `codex/returns/hq.md` / `f8d3b51829647bfec62c980790df4804ac654cb6`（一致） | 最新HQ返却にもcustodian実名/担当IDや正本対応表の新規提示なし。本文中に見つかった `U1:X151` はシート範囲表記。 |
+| Build `b8406e6a8c3b64406ea796fed20344fecb982b61` | `2418fff3dbf54d3af655d3e558aacfb41396355e` / `Aggregate patrol 554 lane verification` | `codex/returns/build-out.md` / `34af79ddd74c3260ee4e32afe107ce9450d7e71b`（一致） | B20の管理者、U1/U2正式定義や原票IDを確定する根拠なし。 |
+| 1–15 `0a41b27f651f1b72ecc57ac93a7aff18bab08a1a` | `c27ca7684500c5055de96f8dfc02d9a3a275939c` / `Record patrol 571 B04 current price and authority checks` | `codex/returns/businesses-1-15.md` / `67429f96786305f1860627f8132e23ad364238a1`（一致） | B04の価格・権限記録。B20の台帳custodian/U1/U2根拠ではない。 |
+| 51–100 `890b3435a92de77e0956eca2e4f1056487399cee` | `317e6c84d86b3ea217eaaabd515fc61c09c0a0a9` / `Record patrol 617 source and prior return verification` | `codex/returns/businesses-51-100.md` / `02da91ac522474837c5c598466db8456b0821bf7`（一致） | 別レーンのsource/prior-return照合。B20のcustodianやU1/U2割当なし。 |
+| Commercial `45d489885c528dbd9b850362d46edb087ba482c6` | `37a3816f9a6a138fceeaace58ceba60180a63ce8` / `Record patrol 562 P386 evidence status` | `codex/returns/commercial.md` / `aa40ecdd827c57f364f5bf374e4368c8ae59aa66`（一致） | P386証跡記録であり、B20正本・U1/U2の指名根拠なし。 |
+| CORE `0c9567ad9b22784a0d49f3edb92582270ccde7fd` | `f031e2fbfe8a4faf54f53da99b6b69d2cbef0f3e` / `Record patrol 584 source availability review` | `codex/returns/core.md` / `47e8b32363d2067192dcaaa4ef754c39f41d4d6c`（一致） | CORE原典取得状況であり、B20 custodian/U1/U2を特定しない。 |
+
+### 原典検索と項目別判定
+
+前回のDrive確認対象HQ Master v42（ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`）を再取得し、Driveが返した本文をU1/U2表記で絞り込んだ。U1の該当は `入力`シートの `U1:X151` を含む表計算範囲の説明1件のみで、U2との対応を示す独立record IDや正式名称は現れなかった。従って列/セル番地をU1原票IDと誤認しない。Drive検索 `B20 U1 U2 original record` はこのv42候補等を返したが、`HQ ledger administrator B20` と `B20 source custodian` は該当結果なし。`goal WBS owner claim ledger source` はCORE progress等の既存資料を返し、B20の台帳管理者を示す原典ではなかった。検索の空振りは資料不存在の証明ではない。
+
+| 対象 | 573判定 | 前進に必要な提示物と提示元 |
+|---|---|---|
+| HQ台帳custodian | 実名・担当ID・権限・照会経路とも未特定。`HQ claim-ledger custodian`は役割表現のまま。 | 現行担当/権限台帳の管理者欄、実名または照合可能な担当ID、担当範囲と照会経路。提示元：HQ台帳管理者。 |
+| goal/WBS・owner-claim正本 | 正本のcanonical locator、revision/cutoffおよびB20 row/keyの組み合わせ未特定。取得したv42は候補文書で、正本と認定する根拠なし。 | 正本Drive ID/path、現行revision/cutoff、B20 row/keyとの対応・来歴。提示元：正本管理者。 |
+| U1 | 正式名称、対象期間、原票/record ID、格納先、owner/claim、取得担当は未特定。 | U1定義とrow/keyからimmutable record ID/source systemへ結ぶ対応、原本/native exportとreceipt、担当ID・権限。提示元：B20登録owner/source record custodian。 |
+| U2 | 正式名称、対象期間、原票/record ID、格納先、owner/claim、取得担当は未特定。U1との同一性も未確認。 | U2個別の定義・row/key・record ID・source path、原本/receipt、担当ID・権限。提示元：B20登録owner/source record custodian。 |
+
+前回572から状態を変える証跡は得られなかった。直接の阻害物は管理者/権限の割当原票、権威あるgoal/WBS・owner-claim正本とB20 row/key、U1/U2ごとのrecord ID対応原票と受領証跡がこの確認範囲で未取得であること。照会文は内部下書きまでで送信なし。HAMMY-MONEY-001のゴールを維持し、同一取引IDに結び付く受注・制作・納品・入金と本人労力の証拠がないため、月5万円/月20万円の売上時期・見込みは算定しない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。mainへの直接pushなし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得は推測で補っていない。
+
+**やりのこしたことは？（巡回573相当）** HQ台帳custodianの実名/担当ID/権限/照会経路、正本locator/revision/cutoff・B20 row/key、U1/U2それぞれの正式名称・期間・原票ID・格納先・担当/権限・原本/native export/receiptを取得すること。照会文は未送信。実売上時期は算定不能。P210 cutoff表不一致とClarify項目4も未解決。
