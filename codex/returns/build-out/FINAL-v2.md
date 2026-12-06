@@ -6388,3 +6388,5 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回493：6レーン本文・Git tupleを照合し、巡回492で分離されたHQ/B1/COREの3 refを本文確認済みに更新。読了後前進なし。P210・Clarify #4未解決、STOP/HOLD50維持。詳細：[巡回493](patrol-493.md)。
 
 巡回494：6レーン返却の本文・Git tupleを照合し、巡回492後着のHQ/B1/COREを本文確認済みに更新。読了後前進なし。STOP/HOLD50維持、P210・Clarify #4未解決。詳細：[巡回494](patrol-494.md)。
+
+巡回495：6レーン本文・Git tupleを照合。HQ P500はP501のparentと追跡本文、事業1–15 P510はP511のparentと追跡本文からGit tuple確認済み。独立証拠は未確認。読了後HQ/COREの2 refはSHA-only・本文未検証。P210・Clarify #4未解決、STOP/HOLD50維持。詳細：[巡回495](patrol-495.md)。
