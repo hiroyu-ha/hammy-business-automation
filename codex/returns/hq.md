@@ -17776,3 +17776,65 @@ P546本文に記載された六lane cutoffは、HQ P552、B1–15 P562、B16–5
 P210 cutoff表不一致、Clarify項目4、HQ518/519・構築cutoff ref記載差は未解決のまま保持する。5レーンの画面本文は未確認。未取得は推測で補わず、判定変更・PASS格上げなし。STOP・HOLD50維持。今回の作業はリポジトリ内検証・記録に限定し、対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。
 
 **やりのこしたことは？（巡回554）** Build P546の収益主張を裏付けるowner/claim・業務原票・receipt/QA・入金証跡、B1–15/B16–50/Commercial/COREの画面本文確認、B51通常lane原票、P386 tracker正本/custodian/公式照合日、Windows原票11群/CMD1020およびgoal-reset/34正本、P210 cutoffの権威訂正、Clarify項目4の作成者承認済み訂正文、HQ518/519・Build cutoff ref記載差を解消する原典が残る。
+
+## 巡回556 — Build P548と後着5レーンの独立Git照合
+
+### ゴールピン・前回完了・開始cutoff
+
+HAMMY-MONEY-001のゴールは、自動でお金を稼ぐマシーンを作ること。対象事業1件で集客・受注・制作・納品・入金を同一取引IDで追跡し、本人の労力を全工程の10〜15%に抑え、まず月5万円、最終的に事業単体で月20万円の入金を証跡付きで達成する。今回はGitオブジェクトと返却文書を検査したもので、販売・入金・労力の実績を証明しない。
+
+前回巡回555の報告先端 `d23a92d7a8949416bb3163aec94c02e046d6c12d` は作業開始時の `git ls-remote` `codex/hq-return` 実測値と一致した。Git commitはparent `dcdde79a00a2bcdf8e10d3bc1b3d3f67fe121639`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Record HQ patrol 555 Build 547 and lane checks`。ただし同commitの `codex/returns/hq.md` 差分は巡回554節の記述修正で、独立した「巡回555」節の追加は確認できなかった。従って前回完了SHAのref一致とcommit/diffの実読は確認したが、ユーザー提示のWorked表示や巡回555の画面完了本文は独立ログ/画面から再確認していない。
+
+作業開始時に `git ls-remote` で関係refを再測定し、実測先端をfetch cutoffとした。指示記載値との照合は次のとおり（開始先端は全てこの実測値を使用）。
+
+| Ref | 開始時ls-remote実測SHA | 照合 |
+|---|---|---|
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 指示記載値と一致 |
+| `codex/build-out` | `f83bf48958a98ec89e3c9d649d6929e614811d4b` | 指示値・前回Build P547報告と一致 |
+| `codex/hq-return` | `d23a92d7a8949416bb3163aec94c02e046d6c12d` | 巡回555報告SHAと一致 |
+| `codex/businesses-1-15-return` | `12ea3d8a908cee20dffbdba8924dcde2758797e0` | 指示記載値と一致 |
+| `codex/businesses-16-50-return` | `f0b059135ac790bc29eed1e9749ed4e46e26a22c` | 指示記載値と一致 |
+| `codex/businesses-51-100-return` | `63be0fc55967157923be116edcc42518cba9b412` | 指示値 `9b1604d208018ad7f74a06bbb8551b66d7cc7b3b` とは不一致。実測SHAのparentが指示値 `9b1604…` と一致し、実測refはその1 commit後の位置だった |
+| `codex/commercial-return` | `e2e3edbf2eb68db64d1654baad1a4b52c41d4130` | 指示記載値と一致 |
+| `codex/core-return` | `595674a9bacc2487f9c30faee44854aa0038beaf` | 指示記載値と一致 |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | 指示記載値と一致 |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` | 指示記載値と一致 |
+
+### Build P548 — commit、本文、parent、changed blob再hash
+
+Build P548 `f83bf48958a98ec89e3c9d649d6929e614811d4b` のcommit object再hashは同SHA。parentは `3905c2b56497d4223bd5b7d23664828a9d649a48`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、subject `Aggregate patrol 548 lane verification`。そのparentは開始Build cutoff P547と一致する。`codex/returns/build-out/patrol-548.md` を実読した。P548本文はHAMMY-MONEY-001の同一取引ID要件を維持し、Git照合と実売上・入金・労力実績を区別している。
+
+4 changed paths全てについて、commit treeのblob IDとblob内容を `git hash-object --stdin` で再計算したIDが一致した。
+
+| 変更path | tree blob = 内容再hash | 結果 |
+|---|---|---|
+| `codex/returns/build-out.md` | `fbdf0bb691e37aeb33327e02f03882c3b2b08101` | 一致 |
+| `codex/returns/build-out/patrol-548.md` | `0a4065e2f1477385dffd74d039efdbc59ab42553` | 一致 |
+| `codex/sessions/registry.md` | `8ca2c97fcde45c8e51b34a237cb32e99b4095a2f` | 一致 |
+| `operations/stability-ledger.md` | `763583fe08b6d5ea25a31dbcd4db7f382124e73d` | 一致 |
+
+P548本文に記録された開始cutoff表はB1–15 P564、B16–50 P565相当、B51代替P610相当、商業P555、CORE P577。今回の再測定値ではB1–15、B16–50、商業、COREはその記録された値と整合し、B51代替はP610相当SHA `9b1604…` の直後に進んでいた。P548本文のGit上の整合性確認は、記載された業務原票や販売・入金の真実性を独立に証明するものではない。
+
+### 後着5レーン — Git本文・parent・path/blob照合
+
+5レーンのcommit objectを各完全SHAから再hashし、parent・commit message・変更pathを確認した。全changed pathについてtree blob IDとblob内容の再hashが一致した。
+
+| レーン / cutoff SHA | parent / subject | 変更path / blob（再hash一致） | Git返却本文で確認した範囲 |
+|---|---|---|---|
+| B1–15 `12ea3d8a908cee20dffbdba8924dcde2758797e0` | `0456ff290abf3f9229d99737816bbaf6b7d0e861` / `Record patrol 565 B04 scope ownership and ZIP evidence` | `codex/returns/businesses-1-15.md` / `7928de8728045b59fde62a5e60fbc7a04e6dc5e6` | P565は既存¥980記事とZIP付録案、商品価格範囲・owner/claim・購入者QA・販売/入金原票の未確定を記録。実販売・入金を示す証跡はない。 |
+| B16–50 `f0b059135ac790bc29eed1e9749ed4e46e26a22c` | `fc85e98dac271a269a915268df58cad135630fb1` / `Record patrol 566 B20 ledger custodian check` | `codex/returns/businesses-16-50.md` / `103ad78b4a23027f6504182e089757de7a994512` | P566はU1/U2の正式名称・対象範囲・原票ID・locator・owner/custodian未特定、請求文未送信を記録。 |
+| B51–100代替（実測）`63be0fc55967157923be116edcc42518cba9b412` | `9b1604d208018ad7f74a06bbb8551b66d7cc7b3b` / `Record patrol 612 custodian assignment evidence checks` | `codex/returns/businesses-51-100.md` / `5456f4d837203ef6380662b99505b62561563cd8` | P612は承認済みgoal-reset/42、14件明細と6本の割当、実宛先・保持者の証拠を未取得と記録。開始実測値は指示値と不一致だが、指示値が実測commitのparentである事実までを確認。 |
+| 商業実行 `e2e3edbf2eb68db64d1654baad1a4b52c41d4130` | `d88db6e8da269b0dcd7ba42e5b4c8072cd701d08` / `Record patrol 556 P386 locator follow-up` | `codex/requests/goal-reset/38/03-p386-source-register.md` / `b09b37908746f6fa1fbc1a4be598f5db7e5e76b2`; `codex/returns/commercial.md` / `c4c4fbcc3ab42c06a0f4da8230a196f0825b5e7d` | P556はP386対象5事業と原票/正規locator/custodianを確定する原典未取得と記録。業務tracker・receipt・公式照合日も未確認。 |
+| CORE `595674a9bacc2487f9c30faee44854aa0038beaf` | `f8539eea75253176190ae39fde0ae958923a8dde` / `Record patrol 578 source owner follow-up` | `codex/returns/core.md` / `d7bd6b432fba84be6507c72ec84ff9824037d62f` | P578はgoal-reset/34正本・owner、Windows原票11群、「取得5群」の根拠を未取得、CMD1020をBLOCKEDとして記録。 |
+
+P612用の指示値 `9b1604…` は開始時の実測先端としては採用していない。実測先端 `63be0…` のparentとして関係を確認したが、指示値が過去に測定された理由や運用上の差の原因は、このGit関係だけでは確定しない。未取得原票は推測で補わない。
+
+### 画面本文確認
+
+対象のB1–15、B16–50、B51–100代替、商業実行、COREの5レーンについて、今回のブラウザー状態では対象会話タブがなく、元タスクの完了画面本文を開いて確認できなかった。よって画面本文・画面上のWorked表示は全5件とも **未確認**。上表で確認したGit上のcommit messageと返却文書本文は別証跡であり、画面本文を読んだ扱いにはしていない。
+
+### 未解決・ガードレール・残件
+
+HQ518/519およびBuild cutoff ref記載差、P210 cutoff表不一致、Clarify項目4は未解決のまま保持する。判定変更・PASS格上げなし。STOP・HOLD50維持（B04限定の部分解除は今回実施せず）。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。未取得は推測で補っていない。
+
+**やりのこしたことは？（巡回556）** 5レーンの画面完了本文確認が残る。B51指示SHAと実測先端との差の根拠・正規cutoff確認、B51通常lane原票、B1–15の承認済み商品範囲/owner/claim・購入者QA、B16–50 U1/U2の原票・custodian、商業P386対象一覧/tracker/receipt、COREのgoal-reset/34原典・Windows原票11群・CMD1020独立証跡が未取得。P210 cutoff表不一致、Clarify項目4、HQ518/519・Build cutoff ref記載差を解消する権威原典も未取得。実入金と本人労力10〜15%の証跡は今回確認していない。
