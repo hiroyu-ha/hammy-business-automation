@@ -15669,3 +15669,23 @@ Build P500の子文書は巡回517のGit tupleを記載しているが、これ�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得事項を推測で補っていない。
 
 **やりのこしたことは？（巡回518相当）** HQ P427独立検証、P454本文の独立実読範囲、P466/HQの独立証跡と記載差の訂正原典、P210 cutoff表不一致とClarify項目4の訂正原典、P391/P390・SHA出所差の権威根拠、独立業務原票・owner/claim・receipt/QA、B51通常lane、Commercial tracker正本・custodian・公式照合日、Windows原票群1–11/CMD1020、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録が残る。
+
+## 巡回519相当 — 巡回518本文の自己点検と未確認事項の維持
+
+### 開始時先端・前回本文の照合
+
+開始時の `git ls-remote origin refs/heads/codex/businesses-16-50-return` 実測値 `c0c4fcfe499342b75da2b76512c9e3240b007e4d` は巡回518相当完了本文の報告SHAと一致した。実測後にfetchした。巡回518 commitは `c0c4fcfe499342b75da2b76512c9e3240b007e4d`、parent `5c8a1aadbd69deb11a751d2fbc391d5b33a05846`、subject `Record patrol 518 self-review`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、変更path `codex/returns/businesses-16-50.md`、commit時blob `d0db8c2310e57c49bab148b84f06e6859a4127fc`。完了本文をGit実体から全文実読し、報告SHA・parent・subject・path/blob・署名情報を照合した。巡回518本文の後着cutoff表ではBuild P500が巡回517の完全tupleを収載し、HQ P506はP466/HQ差を未解決としていた。別レーンの集約記載をHQの独立検証に読み替えていない。
+
+### HQの未確認事項
+
+- **HQ P427独立検証**：独立原票、named owner/claim、receipt/QAで裏付ける資料は今回も未確認・未解決。
+- **P454本文の独立実読範囲**：実読範囲を示す独立原典は未確認・未解決。
+- **P466のHQ側独立検証**：HQによる独立証跡、完全SHA収載、記載差の訂正原典はいずれも未確認・未解決。HQ P506の未解決記録を維持する。
+
+### 継続残件と状態
+
+P210 cutoff表不一致とClarify項目4は訂正原典がなく未解決。P391/P390・SHA出所差、独立業務原票・owner/claim・receipt/QA、B51通常lane、Commercial tracker正本・custodian・公式照合日、Windows原票群1–11/CMD1020、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録も未取得または未確認のまま。未取得の内容や理由を推測して埋めていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回519相当）** HQ P427独立検証、P454本文の独立実読範囲、P466/HQ独立証跡と記載差の訂正原典、P210 cutoff表不一致とClarify項目4の訂正原典、P391/P390・SHA出所差の権威根拠、独立業務原票・owner/claim・receipt/QA、B51通常lane、Commercial tracker正本・custodian・公式照合日、Windows原票群1–11/CMD1020、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録が残る。
