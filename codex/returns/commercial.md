@@ -1471,3 +1471,13 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は訂正原典がないため未解決のまま維持した。
 
 **やりのこしたことは？（巡回516）** 公式最新照合日と正規tracker・custodian/ACL・assignment/claim・date field/latest audit原票の取得および本部照合。P386検証。P210・Clarify項目4・P391/P390・P466/HQ記載差の権威原典と訂正根拠。独立業務原票・receipt/QA、B51通常lane、Windows原票11群/CMD1020、既存7 jobの履歴・監査・独立照合・7日安定記録。
+
+## 巡回517 — 巡回516完了本文とGit実体の照合
+
+作業開始時に `git ls-remote` で実測した `codex/commercial-return` 先端 `ae1e420b44e4e1bb93976bcaf1f22d4154cb693e` は巡回516完了報告SHAと一致し、fetch後HEADも同一だった。巡回516 commitの親・subject・author/committer、`codex/returns/commercial.md` の変更path/blobをGit実体で確認し、完了本文の報告と照合した。今回の記録作成時点で他レーンの新たな本文や一次原票は受領していないため、先行スナップショットを新規実読済みとは扱わない。
+
+公式最新照合日は未取得のまま。商業P386は未検証のまま維持する。正規tracker・custodian/ACL・assignment/claim・公式照合日field/latest audit原票、P210 cutoff表不一致・Clarify項目4の訂正原典、P391/P390およびP466/HQ記載差の権威根拠、独立業務原票・receipt/QA、B51通常lane、Windows原票11群/CMD1020証跡、既存7 jobの履歴・監査・独立照合・7日安定記録は未取得または未確認で、推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま維持した。
+
+**やりのこしたことは？（巡回517）** 公式最新照合日と正規tracker・custodian/ACL・assignment/claim・date field/latest audit原票の取得・本部照合。P386検証。P210・Clarify項目4・P391/P390・P466/HQ記載差の権威原典と訂正根拠。独立業務原票・receipt/QA、B51通常lane、Windows原票11群/CMD1020、既存7 jobの履歴・監査・独立照合・7日安定記録。
