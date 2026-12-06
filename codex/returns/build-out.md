@@ -3143,3 +3143,7 @@ P210 cutoff表不一致、Clarify項目4、P391/P390番号差は未解決。商�
 巡回556：前回Build `b0e7965dbc3e9b8a7705dae4ef8d43eb66a31880` は開始時ls-remoteと一致。6レーン本文・parent・path/blob・再hashを照合し、P555で分離された事業1–15 `3a9a89a5...` と商業 `6bc38534...` の本文未検証を解消。HQ P562の画面報告は5レーン中4件が本部確認済み、B51代替1件は画面表示が古く未確認と切り分け、5/5確認済みとは扱わない。読了後の追加ref進行なし。B1元画面独立再読、P210/Clarify4未解決。STOP/HOLD50維持。詳細：[巡回556](build-out/patrol-556.md)。
 
 巡回557：前回556報告 `72350081a080e61346dd142e131aa5abb07c39c2` は開始時Build先端と一致。6レーン最新返却（HQ P563、B1–15 P573、B16–50 P574相当、B51代替P619相当、商業P564、CORE P586）の本文・parent・path/blob・再hashを照合。fetch時に進んでいたB51代替P620相当 `0dfb81dcea4f1d602d08baffb9f1f5589da3deda` も別refとして本文照合済み。B1–15およびB51代替の元タスク画面は対象タブがなく独立再読未解消。P210・Clarify4未解決、STOP/HOLD50維持、判定据置き、対外送信なし。詳細：[巡回557](build-out/patrol-557.md)。
+
+巡回558：前回557報告 `7d70f20d503412bc5cf92d85c8e9c6200ad8b0bc` は開始時Build先端と一致。HQ P564、B1–15 P574、B16–50 P575、B51代替P620相当、商業P565、CORE P587の本文・parent・path/blob・再hashを照合。B51 P620相当はP557で確認した同一SHAを再確認。B1–15と代替の元画面は対象タブなしで独立再読未解消。P210・Clarify4未解決、STOP/HOLD50維持、判定据置き、対外送信なし。収益化の前提・実入金は未確認。詳細：[巡回558](build-out/patrol-558.md)。
+
+巡回558後読ref：最終ls-remoteでHQ `81ae3decf87d2cdffbbf930eaf2671f0ce0fb17c`、B51代替 `19712940982c3ff271bf39b799b215d4305a828d` に前進。SHAのみ・本文未読・未検証として分離。詳細：[巡回558](build-out/patrol-558.md)。

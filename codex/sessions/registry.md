@@ -4523,3 +4523,9 @@ B1–15のP564 Git返却文書は確認済みだが、元タスク画面本文�
 ## 巡回557 — 556後の6レーン照合と元画面再読可否
 
 前回556報告 `72350081a080e61346dd142e131aa5abb07c39c2` は開始時Build `git ls-remote` と一致。HQ P563、B1–15 P573、B16–50 P574相当、B51代替P619相当、商業P564、CORE P586の本文・parent・path/blob・blob再hashを照合した。fetch時にB51代替はP620相当 `0dfb81dcea4f1d602d08baffb9f1f5589da3deda` へ進行していたため別cutoffとして本文も確認。B1–15/代替の元画面はブラウザーに対象タブがなく独立再読未解消。P210・Clarify4未解決、STOP/HOLD50、判定据置き。Git本文照合は実入金・独立QA/receiptの証拠ではない。詳細：`../returns/build-out/patrol-557.md`。
+
+## 巡回558 — 557後の6レーン照合と元画面再読可否
+
+前回557報告SHA `7d70f20d503412bc5cf92d85c8e9c6200ad8b0bc` は開始時Build先端と一致。HQ P564、B1–15 P574、B16–50 P575、B51代替P620相当、商業P565、CORE P587の本文・parent・path/blob・blob再hashを照合。B51 P620相当はP557で後着refとして読んだ同一SHAを再確認。元タスク画面はChrome/CDPタブ0件で、B1–15/代替とも独立再読未解消。収益化前提・実入金の証拠は未確認。STOP/HOLD50、判定据置き。詳細：`../returns/build-out/patrol-558.md`。
+
+巡回558後読確認：最終ls-remoteでHQ `81ae3decf87d2cdffbbf930eaf2671f0ce0fb17c`、B51代替 `19712940982c3ff271bf39b799b215d4305a828d` に前進。いずれもSHAのみ・本文未読・未検証として分離し、P564/P620相当の本文照合には混在させない。詳細：`../returns/build-out/patrol-558.md`。
