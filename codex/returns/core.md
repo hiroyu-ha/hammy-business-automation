@@ -14597,3 +14597,41 @@ P591で取得したCORE手順02/05/06/07により、受領後の技術的比較�
 HAMMY-MONEY-001を維持。STOP・HOLD50維持。B04限定解除の操作なし。対外送信・応募・投稿・納品なし。ChatGPT定期jobの変更・新規作成・再有効化なし。mainへ直接pushなし。判定変更・PASS格上げなし。CMD1020はBLOCKED。
 
 **やりのこしたことは？（巡回592）** goal-reset/34正式原本とcustodianの本人特定、「取得5群」の一次manifest/receipt、Windows原票30件と受領receipt、群1 bytes/manifest/owner、群3`.evtx`・自然cycle/run evidence、群7 full-hash reportと独立bytesまたはattestation、group6 verifier/issuer evidence、P210訂正原典、Clarify項目4の承認済み訂正原典。
+
+## 巡回593 — P592照合、原典・custodian・11群取得状態の確認
+
+### 開始時先端とP592本文の照合
+
+作業開始時に実測した `git ls-remote origin refs/heads/codex/core-return` は `b3d8b339ade85a57d61ab9a74ae56cec76b10a0b`。P592報告SHAと一致したため、この先端をfetchして確認した。P592 commitはparent `b22040e08648f929c4e0b9e912e9c7ed9179099e`、subject `Record patrol 592 original evidence status`、path `codex/returns/core.md`、blob `74623a92a37d8896b5f43d87b768ca9b349ed43e`。author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。今回のGit identityも `LPアトリエハマ <lpatorieham@gmail.com>` に設定した。
+
+### goal-reset/34正式原典とcustodian
+
+今回、接続済みDriveで `goal-reset/34` と `goal-reset 34 custodian`、Gmailで完全一致 `"goal-reset/34"`、Notionで `goal-reset/34` を検索したが、該当は各0件。Driveの `取得5群` 検索結果にあった `review.md`（タイトル `note全面改稿・独立評価記録 2026-09-06`）も確認したが、Windows原票またはgoal-reset/34の根拠資料ではなかった。従ってgoal-reset/34の正式原典は**未取得**、記録custodianの個人名/current claimは**UNKNOWN・未特定**。不存在とは断定しない。COREの02/05/06/07受入資料は技術的な受入基準・責任役割を示す内部資料であり、goal-reset/34正式欠陥定義やその記録custodianを示す原典として扱わない。
+
+### Windows原票11群・30項目
+
+`codex/returns/core-windows-send-set/03-返却様式.csv`の30行すべてが `not retrieved`。群別も1=3/3、2=1/1、3=2/2、4=3/3、5=4/4、6=3/3、7=2/2、8=4/4、9=3/3、10=3/3、11=2/2で、11群すべて未取得。operator/HQ受領時刻、run/cycle、execution ID/time、declared/computed hash・bytes等の欄は空欄。`04-HQ受入記録様式.csv`は未記入receipt行のみで、受領0、群別照合未了。取得証跡の基準は原票・取得日時・run/cycle・execution ID/timeまたは理由付きN/A・hash/size・manifest trust referenceを含む返却であり、様式や取得計画だけでは受領に数えない。
+
+| 群 | 未取得の具体物 | 資料に記載された取得責任の役割（実名/current claimは未取得） |
+|---:|---|---|
+| 1 | S01現行version/claim、deployment manifest、manifest掲載済みdeployed file bytes | Windows運用者、S01 deployment owner |
+| 2 | `stage0_runs.jsonl`原本、2 natural cycleのrun IDとstart/end timezone | Windows run/log custodian |
+| 3 | 同じ2 cycleのSystem/Application native `.evtx` | Windows event-log custodian/operator |
+| 4 | verify-issues原文、collection JSON、event/Action evidence原本 | Windows diagnostic collector/operator、関連source owner |
+| 5 | 同一failure `t` のqueue data、full traceback、deployed queue source、schema | queue/service/source owner、Windows operator |
+| 6 | receiver verifier source、deployed version record、CMD1020 issuer refusal execution log | receiver/deployment owner、issuer/verifier owner |
+| 7 | CMD1020 rev3 local full-hash record（必須）、および許可時のoriginal bytesまたは同一revision/hashを示す署名済み・権威あるattestation | Windows operator、CMD1020 revision/issuer custodian |
+| 8 | CMD2342 original bytes、issuer hash record/body bytes、byte-boundary/heading-exception evidence | CMD2342 current-document owner、issuer/hash owner |
+| 9 | S01、queue、receiverそれぞれのcurrent claim/owner record | 各systemのcurrent owner/authority |
+| 10 | FLEET snapshot、job/process mapping、権威あるmapping support | FLEET data custodian、job admin、該当process owner |
+| 11 | per-file operator manifest、取得UTC、run/cycle・execution記録、declared hash/bytes、trusted manifest reference | Windows operator/collector（HQが受領欄を記録） |
+
+これらは取得に必要な原票と責任役割の特定であり、担当者名、現在のclaim、正規source path/locatorを確認したという意味ではない。06記載の経路も受渡完了や受領の証拠ではない。Drive/Gmailおよび過去CORE記録を確認した範囲で、「取得5群」を裏付ける一次manifest・receipt・日時/hash付き原票は見つからなかった。過去記録には全11群Not retrievedと「取得5群」記載が併存するため、この食い違いは**未解決**のまま維持する。取得済み群を推測して列挙しない。
+
+### CMD1020・前進状況・維持事項
+
+群7の対象原本または独立検証可能なattestation、group6 verifier/issuer evidence、receiptはいずれも未取得。従ってCMD1020は**BLOCKED維持**。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、ChatGPT側定期jobの変更・新規作成・再有効化なし、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4も未解決のまま。
+
+**前進:** 11群それぞれで不足原票と取得責任の役割を対応づけ、goal-reset/34・custodianの検索結果と「取得5群」の一次証跡が未取得であることを記録した。**未前進:** 正式原典/custodian本人の特定、30項目の原票・receipt受領、「取得5群」不一致の解消、CMD1020の再開判定。根拠物が届いていないため未取得のまま。
+
+**やりのこしたことは？（巡回593）** goal-reset/34正式原典とrecord custodianの本人/current claim/正規locator、11群30項目の日時/run-cycle/hash付き原票と記入済receipt、「取得5群」の一次記録、群1〜11の上表記載物、群7/6のCMD1020独立検証資料、P210 cutoff表不一致の訂正原典、Clarify項目4の訂正原典。CMD1020は必要証跡が揃うまでBLOCKED。
