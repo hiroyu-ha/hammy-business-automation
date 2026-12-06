@@ -14517,3 +14517,41 @@ HAMMY-MONEY-001の固定ゴール、STOP・HOLD50を維持。B04限定解除の�
 HAMMY-MONEY-001、STOP・HOLD50を維持。B04限定解除の操作なし。対外送信・応募・投稿・納品なし。ChatGPT定期job変更・新規作成・再有効化なし。mainへの直接pushなし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得を推測で補っていない。
 
 **やりのこしたことは？（巡回590）** goal-reset/34承認済み原本・custodian/受入基準、「取得5群」の一次記録、Windows原票30項目の日時/run-cycle/hash付き原本と記入済receipt、群1の正式bytes基準、群3の`.clixml`/`.evtx`受入規則、群7の原bytesまたは独立expected hash・verifier/issuer証跡、P210訂正原典、Clarify項目4訂正原典。これらが未取得のため3差分の判定は再開不可、CMD1020はBLOCKED。
+
+## 巡回591 — P590照合、受入基準の直接資料確認と取得状態
+
+### 開始時先端・前回590本文の照合
+
+開始時の `git ls-remote origin refs/heads/codex/core-return` は `6ac057f851061371fbeef1902d68b925604bac78` で、前回590の報告SHAと一致した。照合後に当該refをfetchした。P590 commitはparent `bf7a533ad68d20609b2b255c7771e743cbe71054`、subject `Record patrol 590 source availability review`、対象 `codex/returns/core.md`、blob `183387290c32d66c5006d29bafa69cf5eb4b74aa`。author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。今回も同identityを設定し、最初のcommit前に`git log --show-signature`で先端metadataを確認した（暗号学的署名ではない）。
+
+### goal-reset/34原典・custodian取得可否
+
+Driveの完全一致`goal-reset/34`と`goal-reset 34 custodian`、Gmailの`"goal-reset/34"`、Notionの`goal-reset/34`は今回も各0件。590で名称指定して再読した `CORE_MASTER_INDEX_v34_20261128_現地ACK版特定` と `HQ_HANDOFF_CORE_v34_20261128_ACK` はCORE別運用資料であり、goal-reset/34の正式欠陥定義やそのrecord custodianの直接出典ではない。本巡回でも引用対象として扱わない。
+
+一方、COREローカル受入資料は追加確認できた。`02-改訂版-HQ受入チェックリスト.md`（SHA-256 `263ad20279bfabe77981a8f93c522f17441ad2d0ecfa811224489ed67a878170`、commit `55147ca15afe43a136daddb05aff928368d2c8b6`）、`05-HQ本部受入検証手順.md`（`ab5c5309c9237850e4d462ddb59b63e6ec297e89cf8f0510266fec44a2401ed5`、commit `f3fc1c077b6cf93d30a2f8748013660d943d64fe`）、`06-HQ未取得原票_担当取得経路一覧.md`（`67168927e36a5ea515e7cb38e6dda52db61c00f394793db666e67c8c8fbb8d9f`、commit `dc45c170d6d9b0f786aa5c085ab08c154ac1d72a`）、`07-HQ最終確認表-群1-7-10.csv`（`700c7355df1ee8990b21438c98a69a0746da1bea105bdbc747f6fde16245c872`、commit `55147ca15afe43a136daddb05aff928368d2c8b6`）を本文・行単位で確認した。これらはCORE側の受入ゲートと取得役割を定める資料であり、goal-reset/34原本そのものではない。
+
+したがってgoal-reset/34正式原典は**未取得**。記録custodianの個人名・現在のclaimも**未特定**。ただし06は必要な責任役割を具体化している：群1はWindows運用者/S01 deployment owner、群3はWindows event-log custodian/operator、群7はWindows operator/CMD1020 revision・issuer custodian。06は各roleの実名、現在のowner/claim、正規source locator/pathは未取得と明記する。役割は得られたが、goal-reset記録custodianの本人特定には至らない。照会送信なし。
+
+### Windows原票11群・30項目
+
+`03-返却様式.csv`を再集計し30/30行が`not retrieved`であることを確認した。群別は1=3/3、2=1/1、3=2/2、4=3/3、5=4/4、6=3/3、7=2/2、8=4/4、9=3/3、10=3/3、11=2/2で全件未取得。operator取得時刻・HQ受領時刻・run/cycle・execution ID/time・hash/sizeの証跡欄は空欄。`04-HQ受入記録様式.csv`も未記入receiptのみで、受領0・群別照合未了。「取得5群」記載の一次記録は確認できず、矛盾は未解決。06/07に列挙された担当役割・private routeは取得計画であり、送付・受領の証拠ではない。
+
+### 3差分の判定再開可否と今回の明確化
+
+P589/P590で「正式な受入基準も未取得」と広く記した点を精密化する。今回は上記02/05/06/07から**CORE内の技術的受入基準と必要な責任役割は取得できた**。これはgoal-reset/34正式定義の取得とは別であり、実原票も到着していない。よって3群の受入ゲートは次の証拠が来れば照合を再開できるが、現時点の実績判定は未取得のため保留である。STOP/HOLD解除・判定変更・PASS格上げではない。
+
+1. **群1 / S01:** 02の群1基準は、現行version/source-backed record、trusted manifest、manifest記載の全配備file bytesを承認済みprivate routeで受領し、件数・版・hash/sizeが一致、current owner/claimを確認すること。hash-only manifestやbytesなしは `received-unverified`。03の`deployed_original_file`要求と整合する。01 kit scriptがmanifest/summaryを作るだけという旧記録は、受入基準を定める02を見落としていたため訂正する。bytes/manifest/ownerが未着なので群1はNot retrievedのまま。
+2. **群3 / event logs:** 02の群3および05の群3は、同じ2 natural cycleを覆うnative System/Application `.evtx` exportsを要求し、cycle/run ID・UTC窓・event mappingを照合する。`.clixml`は`collector_derivative`の補助物で、`.evtx`代替不可。したがって受入形式のCORE基準は明確になった。実`.evtx`、cycle map、実run/receiptがないので群3はNot retrievedのまま。
+3. **群7 / CMD1020:** 02/05の群7、06のgroup7経路、07の7a/7b/7cを確認。現地full-hash reportは必須。独立確認は、許可された場合のrev3 original bytesをHQで再hashする経路、または同一rev3 identityとfull hashに結び付く署名済み/権威source attestationの代替経路。hash report単体は対象originalを検証せず`received-unverified`。受領証跡・独立確認・同一拒否実行のissuer log/verifier source/version（group6）が未取得。**CMD1020 BLOCKED**を維持。
+
+群1/3/7のCORE受入基準は確認できたので、受領時の比較方法は再開可能になった。一方、goal-reset/34に定義された元の3差分の正式な欠陥判定・record custodianは未取得で、原票も0件のため、差分自体の合否/解決判定は再開不可のまま。
+
+### 前進・未取得・維持事項
+
+**前進:** 今回初めて02/05/06/07を根拠に、CORE受入手順、群1/3/7の必須証拠と代替ルート、責任者の役割を特定。P589/P590の「受入基準も未取得」という範囲広すぎの記載を、本巡回でCORE受入基準とgoal-reset/34正式定義に分けて修正した。
+
+**未前進:** goal-reset/34正式原典、記録custodian実名/claim/source locator、原票30項目、受領receipt、「取得5群」の一次根拠、群1/3/7の実績判定。未取得であるため推測なし。
+
+HAMMY-MONEY-001を維持。STOP・HOLD50維持。B04限定解除の操作なし。対外送信・応募・投稿・納品なし。ChatGPT定期jobの変更・新規作成・再有効化なし。mainへの直接pushなし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。CMD1020はBLOCKED。
+
+**やりのこしたことは？（巡回591）** goal-reset/34承認済み原本と記録custodianの本人特定、Windows原票30項目の実物/receipt、群1のbytes/manifest/owner evidence、群3の`.evtx`と2自然cycle mapping、群7のlocal hash reportと独立bytesまたはattestationおよびgroup6 verifier/issuer evidence、「取得5群」の一次根拠、P210訂正原典、Clarify項目4の承認済み訂正原典。原票受領まで3群の実績判定は保留、CMD1020はBLOCKEDを継続。
