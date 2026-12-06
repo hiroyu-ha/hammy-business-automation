@@ -17555,3 +17555,40 @@ HQ518/519およびBuild cutoff ref記載差は未解決のまま保持する。�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回550）** 元タスク402本文の取得・確認、P210 cutoff表不一致とClarify項目4の訂正原典、P466/HQ直接確認と記載差の権威根拠、独立業務原票・receipt/QA、B51通常lane、商業P386と正規tracker/custodian/公式照合日の証跡、Windows原票群1–11・CMD1020および「取得5群」記載の一次根拠、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録が残る。
+
+## 巡回551 — HQ P550照合とBuild P543独立検証
+
+### ゴールピンと検証の範囲
+
+ゴールピン（HAMMY-MONEY-001）：自動でお金を稼ぐマシーン。事業単体で月20万円、本人の労力10〜15%。本巡回は構築集約P543のGitオブジェクト整合性を独立確認するもの。ここでのcommit・文書・blob照合は、月20万円の実収益、本人労力の比率、自動運用、または集約に引用された各レーンの原票を実証・保証するものではない。状態判定やPASS格上げはしていない。
+
+### 開始時先端・前回完了本文
+
+開始時に `git ls-remote origin refs/heads/codex/hq-return refs/heads/codex/build-out` で実測した先端はHQ `codex/hq-return` = `d8389b41a6a5137c6675c0f949aee66737c4007b`、Build `codex/build-out` = `bc8e72a9c526ecb7cb2b4b3b4fdb2fb13db8374c`。HQ先端は前回完了（経営HQ550）の報告SHA `d8389b41a6a5137c6675c0f949aee66737c4007b` と一致し、Build先端は指定P543と一致した。実測後にfetchした。
+
+前回完了本文をGit上で確認した。HQ commit `d8389b41a6a5137c6675c0f949aee66737c4007b` のparentは `8711806aadf0785980e9bc440a557df5c32c099c`、subjectは `Record HQ patrol 550 verification`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### Build P543独立Git実体照合
+
+指定Build commit `bc8e72a9c526ecb7cb2b4b3b4fdb2fb13db8374c` のparentは `124f76c9fffbb86088badbd0d1b5537f1d36df01`（P542）、subjectは `Aggregate patrol 543 lane returns`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。commit本文、変更path一覧および `codex/returns/build-out/patrol-543.md` を実読した。変更8 pathすべてでcommit tree blob IDとcommit時点の内容に対する `git hash-object` 再計算値が一致した。
+
+| 変更path | tree blob = 内容再hash |
+|---|---|
+| `acceptance/checklist-20.md` | `4b7a69dd34e05fd7e3265a5a8b3ffb60f4e008b0` |
+| `codex/returns/build-out.md` | `30ea0c5655a37500c8a7565f9687a567a4c937b3` |
+| `codex/returns/build-out/FINAL-v2.md` | `bfdc5306c4f91a5231b22e3a3214b232f7f4cf82` |
+| `codex/returns/build-out/checklist-proposal.md` | `40cfd4f2eaebdfea533f057826c3330e1b6d3a46` |
+| `codex/returns/build-out/jobs-dossier.md` | `6119c6004a253799a66f21f9c65c46fd562a9b3e` |
+| `codex/returns/build-out/patrol-543.md` | `2867e0eea94c90240ebf1118d9140fecb8a036ef` |
+| `codex/sessions/registry.md` | `3668035e520624e32e26e1a7032a7358d990d62d` |
+| `operations/stability-ledger.md` | `d9bcdfec7cbed45418be9b54e7e95e4fda0490c9` |
+
+独立確認の範囲はBuild P543のcommit・本文・変更8ファイルのGit整合性。引用された各lane返却、owner/claim、業務原票や収益実績は本検証では独立確認していない。
+
+### 未解決事項・維持事項
+
+HQ518/519およびBuild cutoff ref記載差は未解決のまま保持する。新たな権威原典は取得・確認していないため、記載を統合・読み替え・遡及訂正しない。P210 cutoff表不一致とClarify項目4も未解決。未取得情報は推測で補っていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回551）** HAMMY-MONEY-001の目標（月20万円・本人労力10〜15%）の達成証拠と自動運用の実測、P210 cutoff表不一致とClarify項目4の訂正原典、HQ518/519およびBuild cutoff ref差を解消する権威記録と各ref原典照合、P502開始SHA記載差と追加測定時刻の独立ログ、P391/P390・過去SHA出所差・P466/HQ収載差の根拠、各部門owner/claim・独立業務原票・receipt/QA、B51通常lane、商業P386・tracker証跡、Windows原票群1–11/CMD1020・CORE群別根拠、既存7 jobの履歴・receipt・監査・独立照合・7日安定記録が残る。
