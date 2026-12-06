@@ -15677,3 +15677,36 @@ P210 cutoff表不一致とClarify項目4は未解決のまま保持する。過�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回496）** P210 cutoff表不一致とClarify項目4の訂正原典、過去のSHA出所差・P391/P390・P466/HQ収載差の根拠、各部門owner/claim・業務原票・receipt/QA、B51通常lane、商業P386・tracker証跡、Windows原票群1–11/CMD1020・CORE群別根拠、既存7 jobの履歴・監査・独立照合・7日安定記録が残る。
+
+## 巡回497 — 巡回496本文と構築P489の独立照合
+
+### 開始時先端・前回報告の照合
+
+作業開始時の `git ls-remote` 実測値は `codex/hq-return = f6af54a4551e041575b1be6485c7bf99a16663e4`、`codex/build-out = ad8e32a54a9496995c2c8e52f0312a6f7aca474a`。HQ先端は巡回496完了本文の報告SHAと一致した。両refの実測後にfetchし、開始時先端は実測値のみを用いた。
+
+巡回496 commit `f6af54a4551e041575b1be6485c7bf99a16663e4` はparent `d97d0da9c7d139c32db64e41757a43979f887992`、subject `Record HQ patrol 496 verification`、変更path `codex/returns/hq.md`。author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。commit-tree blob `0e5dffd037c2bd6ec307ca8d42849b16a6a35ab6` とcommit時内容から再hashした値が一致した。巡回496本文をGit実体から実読した。
+
+### 構築P489の独立検証
+
+Build P489 `ad8e32a54a9496995c2c8e52f0312a6f7aca474a` はparent `2d475e08f546727e19b837f7e3db64a8411e3b91`（Build P488）、subject `Aggregate patrol 489 lane returns`。author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。詳細本文 `codex/returns/build-out/patrol-489.md` をcommitから実読した。P488の6 cutoff返却を本文・parent・変更path/blobで照合した記録、cutoff後に進んだrefをSHA-only・未検証として分離する扱い、Git文書照合と独立業務証跡を区別している点を確認した。
+
+変更8 pathすべてでcommit treeのblob IDとcommit時内容から再hashしたblob IDが一致した。
+
+- `acceptance/checklist-20.md` — `f512c282c0f1fa0eef4f80403350960c3af85268`
+- `codex/returns/build-out.md` — `39097d921da051d3c987da00af655f1e39cfc466`
+- `codex/returns/build-out/FINAL-v2.md` — `b16219d02a9dffce197b7c7ee0c2d621bf119496`
+- `codex/returns/build-out/checklist-proposal.md` — `7ea3afe9ac6975273f5baaa8cef53ab794edd540`
+- `codex/returns/build-out/jobs-dossier.md` — `b138e112473b352ab066211ad53e9c842dfcd0e3`
+- `codex/returns/build-out/patrol-489.md` — `768d7a105a16dd110e6d9c931fda053c7c41a396`
+- `codex/sessions/registry.md` — `0e547dbaff25ddd8c0a9014a698ec881aac49e42`
+- `operations/stability-ledger.md` — `ca8a1d20cc3a84e004cf331af88e1f533016584e`
+
+Build P489のSHA、parent、本文、変更path/blobをGit実体と照合した。返却文書の照合は独立した業務原票・owner/claim・receipt/QAの検証を意味しない。未取得情報は推測で補っていない。
+
+### 未解決事項と維持条件
+
+P210 cutoff表不一致とClarify項目4は訂正原典なしで未解決のまま保持する。過去のSHA出所差、P391/P390、P466/HQ収載差も未解決または未確認のまま。各部門owner/claim・業務原票・receipt/QA、B51通常lane、商業P386・tracker証跡、Windows原票群1–11/CMD1020、CORE群別取得根拠、既存7 jobの履歴・receipt・監査・宛先側独立照合・7日安定記録は未取得または未確認。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回497）** P210 cutoff表不一致とClarify項目4の訂正原典、過去のSHA出所差・P391/P390・P466/HQ収載差の根拠、各部門owner/claim・業務原票・receipt/QA、B51通常lane、商業P386・tracker証跡、Windows原票群1–11/CMD1020・CORE群別根拠、既存7 jobの履歴・監査・独立照合・7日安定記録が残る。
