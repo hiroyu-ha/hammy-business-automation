@@ -6450,3 +6450,7 @@ commit前再測定：事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 巡回528：開始Build 35532e4e7ea36b17857feab148c3679cb5e8e45a は巡回527報告と一致。6 lane本文・parent・path/blob・再hashを照合し、527分離6 refを本文確認済みに更新。後着B51代替 da7dcdae6115e517fa192b965ae8949d0c8a4fce、商業 6d4822a6502e054931305953417ba6b5b849c180、CORE 536cb7143b4167d62fd7d948536fb4fc47d0df04 はSHA-only・未検証。STOP/HOLD50、P210・Clarify項目4未解決。詳細：[巡回528](patrol-528.md)。
 巡回528最終測定の後着ref：HQ 72abf7abb4d1ec6e091d3a078d8c387dad53025c、B1 85d713a37ba02a0571e1c8d57bcf3f0df2fd50cd、B16 25fdd9eb75224c0c1351903fcb15aecb283f9746、B51代替 da7dcdae6115e517fa192b965ae8949d0c8a4fce、商業 6d4822a6502e054931305953417ba6b5b849c180、CORE 536cb7143b4167d62fd7d948536fb4fc47d0df04 はSHA-only・本文未読・未検証。
+
+## Patrol 529 evidence update
+
+P528 report `bea166e7dcaab4be596e9bf61857af74dccb0fb0` matched start-time `ls-remote` for `codex/build-out`. The six P528-separated lane refs were read and their parent/path/blob tuples and blob rehashes matched; see [Patrol 529](patrol-529.md). Three refs advanced after reading (HQ `dc25fa0b61fd83a1f931e81e9c4da0fece84138c`, B1 `8dbb7a887d94158039517c9ff537d12cbaa7164a`, B51 alternate `10c2f8e54899318091f0c9eaee301eab0f9d7d20`) and remain SHA-only/unverified. STOP/HOLD50 and unresolved evidence gaps remain unchanged.

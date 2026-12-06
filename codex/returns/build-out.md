@@ -3077,3 +3077,7 @@ P210 cutoff表不一致、Clarify項目4、P391/P390番号差は未解決。商�
 
 巡回528：開始Build 35532e4e7ea36b17857feab148c3679cb5e8e45a は巡回527報告と一致。6部門の本文・parent・path/blob・再hashを照合し、527でSHA-only・未検証と分離された6 refを本文確認済みに更新。読了後に進んだB51代替 da7dcdae6115e517fa192b965ae8949d0c8a4fce、商業 6d4822a6502e054931305953417ba6b5b849c180、CORE 536cb7143b4167d62fd7d948536fb4fc47d0df04 はSHAのみ・本文未読・未検証として分離。STOP/HOLD50、P210・Clarify項目4未解決。詳細：[巡回528](build-out/patrol-528.md)。
 巡回528最終再測定でHQ 72abf7abb4d1ec6e091d3a078d8c387dad53025c、事業1–15 85d713a37ba02a0571e1c8d57bcf3f0df2fd50cd、事業16–50 25fdd9eb75224c0c1351903fcb15aecb283f9746 にも前進。B51代替 da7dcdae6115e517fa192b965ae8949d0c8a4fce、商業 6d4822a6502e054931305953417ba6b5b849c180、CORE 536cb7143b4167d62fd7d948536fb4fc47d0df04 とあわせ、6件すべてSHAのみ・本文未読・未検証としてcutoff外に分離。
+
+## 巡回529集約
+
+前回Build P528本文を実読し、報告SHA `bea166e7dcaab4be596e9bf61857af74dccb0fb0` と開始時 `git ls-remote` の `codex/build-out` 先端が一致することを確認した。P528でSHA-only・未検証と分離された6レーンref（HQ `72abf7abb4d1ec6e091d3a078d8c387dad53025c`、B1 `85d713a37ba02a0571e1c8d57bcf3f0df2fd50cd`、B16 `25fdd9eb75224c0c1351903fcb15aecb283f9746`、B51代替 `da7dcdae6115e517fa192b965ae8949d0c8a4fce`、商業 `6d4822a6502e054931305953417ba6b5b849c180`、CORE `536cb7143b4167d62fd7d948536fb4fc47d0df04`）の本文・parent・path/blobを照合し、6件のblob再hash一致を確認した。本文上、HQ/P466の根拠、P210/Clarify 4、Commercial P386、COREのWindows原票とCMD1020は未解決または未取得。後読ref HQ `dc25fa0b61fd83a1f931e81e9c4da0fece84138c`、B1 `8dbb7a887d94158039517c9ff537d12cbaa7164a`、B51代替 `10c2f8e54899318091f0c9eaee301eab0f9d7d20` はSHA-only・本文未読・未検証。STOP/HOLD50維持、外部送信等なし。定期job変更なし。詳細：[巡回529](build-out/patrol-529.md)。

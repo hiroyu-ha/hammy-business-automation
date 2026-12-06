@@ -765,3 +765,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 巡回528：6 lane本文・parent・path/blob・blob再hashを照合し、P527分離6 refの本文確認を完了。独立業務原票・receipt/QAの追加確認なし。読了後のB51代替・商業・CORE refは未検証として分離。STOP/HOLD50、P210・Clarify項目4未解決。詳細：codex/returns/build-out/patrol-528.md。
 巡回528最終測定で6 laneが後着refへ進行。HQ 72abf7abb4d1ec6e091d3a078d8c387dad53025c、B1 85d713a37ba02a0571e1c8d57bcf3f0df2fd50cd、B16 25fdd9eb75224c0c1351903fcb15aecb283f9746、B51代替 da7dcdae6115e517fa192b965ae8949d0c8a4fce、商業 6d4822a6502e054931305953417ba6b5b849c180、CORE 536cb7143b4167d62fd7d948536fb4fc47d0df04 はSHAのみ・本文未読・未検証。
+
+巡回529照合記録：P528分離6 refの本文・Git tuple・blob再hash一致を確認。後読HQ/B1/B51代替はSHAのみ・本文未検証として分離。STOP/HOLD50維持。P210 cutoff不一致、Clarify項目4は未解決。

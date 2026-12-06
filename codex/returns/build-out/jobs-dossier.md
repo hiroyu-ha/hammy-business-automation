@@ -2751,3 +2751,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 
 巡回528：ChatGPT側定期jobの作成・変更・再有効化なし。6部門返却文書のGit照合は、実行履歴・receipt・独立監査・宛先側照合・job安定性の追加証拠ではなく、安定日数へ算入しない。後着B51代替・商業・CORE refはSHA-only・本文未読・未検証として分離。詳細：patrol-528.md。
 巡回528最終測定で6 laneのrefが前進。HQ 72abf7abb4d1ec6e091d3a078d8c387dad53025c、B1 85d713a37ba02a0571e1c8d57bcf3f0df2fd50cd、B16 25fdd9eb75224c0c1351903fcb15aecb283f9746、B51代替 da7dcdae6115e517fa192b965ae8949d0c8a4fce、商業 6d4822a6502e054931305953417ba6b5b849c180、CORE 536cb7143b4167d62fd7d948536fb4fc47d0df04 はSHA-only・本文未読・未検証。job証拠・安定日数に不算入。
+
+巡回529：ChatGPT側定期jobの変更・新規作成・再有効化なし。Git上の6 lane返却照合はjob実行・receipt・監査・宛先側独立照合・7日安定の証拠に算入しない。
