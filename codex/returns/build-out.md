@@ -3055,3 +3055,6 @@ P210 cutoff表不一致、Clarify項目4、P391/P390番号差は未解決。商�
 巡回518：開始Build `edf51229881c2c3424d4bcc71639861f556acca3` は巡回517報告と一致。6レーンの最新本文・parent・path/blob・再hashを照合。517で分離されたB16 `5baea841b3a2d3033a693682e090f0581faec21c` は本文確認済み。読了後のB51代替 `cb5df7119874cedeeabe66067351f0c29aa65980` はSHAのみ・本文未読・未検証。P210・Clarify #4未解決。詳細：[巡回518](build-out/patrol-518.md)。
 巡回518コミット前の追加測定でHQ `096cf564024836ee581f5dad1ac6f20833b515a7`、事業16–50 `a9b8f06c966814764ebf302d82232d1349a72959`、商業 `abb8ff6a540d96f2182b9cf56cda4597d46fa5a7`、CORE `7eeea25d4eeb8adf7da9c7b2d6c81457cd836a36` も進行。5件すべてSHAのみ・本文未読・未検証として分離。詳細：[巡回518](build-out/patrol-518.md)。
 最終コミット前の追加測定で事業1–15も `b59362e132fdb03b23cf0358d444b249d24da654` に進行。SHAのみ・本文未読・未検証として分離し、同巡回の他5件の読了後refと同様に検証根拠へ算入しない。
+巡回519：開始Build `aa43679308582ed552747b52b9b6cd6c2e829cb6` は巡回518報告と一致。P518で分離された6 refと同一の最新先端6件の本文・parent・path/blob・再hashを照合。読了後のB51代替 `88a8e4b0b7f37098db27e5305526ac288fb2857a`、商業 `3a7fbd866b13b33d170ef8d169ef10645c92216a` はSHAのみ・本文未読・未検証。P210・Clarify #4未解決。詳細：[巡回519](build-out/patrol-519.md)。
+巡回519コミット前の追加測定でHQ `a225787a945f2113c2ad422efa0a7a3c273f3f57`、事業1–15 `fd5b3a5e2ee9cd6daa63b0c9e8ba569fc7989383`、CORE `6e13d7be2b4bb918025aefa4ffeecf34c79fc4c5` も進行。いずれもSHAのみ・本文未読・未検証。
+巡回519最終測定で事業16–50も `2ba1df71df0c2312281f511afa06821883cc7df2` に進行。SHAのみ・本文未読・未検証として分離。

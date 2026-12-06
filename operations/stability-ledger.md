@@ -2787,3 +2787,6 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回518：6レーンとP517分離B16のGit返却本文・parent・path/blob・再hashを照合。定期jobの変更なし。実行履歴・receipt・独立監査・宛先側照合・7日安定性の新証拠ではなく安定日数加算なし。読了後B51代替 `cb5df7119874cedeeabe66067351f0c29aa65980` はSHAのみ・本文未検証。詳細：`codex/returns/build-out/patrol-518.md`。
 巡回518コミット前に追加進行したHQ `096cf564024836ee581f5dad1ac6f20833b515a7`、B16 `a9b8f06c966814764ebf302d82232d1349a72959`、商業 `abb8ff6a540d96f2182b9cf56cda4597d46fa5a7`、CORE `7eeea25d4eeb8adf7da9c7b2d6c81457cd836a36` もSHAのみ・本文未検証。新たな安定性証拠に加算しない。
 最終コミット前に事業1–15 `b59362e132fdb03b23cf0358d444b249d24da654` への進行も測定。SHAのみ・本文未検証、安定性証拠に不算入。
+巡回519：6 laneとP518分離6 refの返却文書・Git親・path/blob・再hashを照合。定期job変更なし。実行履歴・receipt・独立監査・宛先側照合・7日安定性の追加証拠ではなく、安定日数加算なし。読了後B51代替 `88a8e4b0b7f37098db27e5305526ac288fb2857a` と商業 `3a7fbd866b13b33d170ef8d169ef10645c92216a` はSHAのみ・本文未検証。詳細：`codex/returns/build-out/patrol-519.md`。
+巡回519コミット前の追加測定でHQ `a225787a945f2113c2ad422efa0a7a3c273f3f57`、事業1–15 `fd5b3a5e2ee9cd6daa63b0c9e8ba569fc7989383`、CORE `6e13d7be2b4bb918025aefa4ffeecf34c79fc4c5` の進行を確認。SHAのみ・本文未検証、安定性証拠に不算入。
+巡回519最終測定で事業16–50 `2ba1df71df0c2312281f511afa06821883cc7df2` への進行も確認。SHAのみ・本文未検証、安定性証拠に不算入。

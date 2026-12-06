@@ -2144,3 +2144,6 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回518照合記録：6レーンの最新本文・parent・path/blob・再hashを確認。巡回517分離B16本文を照合済み。読了後B51代替 `cb5df7119874cedeeabe66067351f0c29aa65980` はSHAのみ・本文未読・未検証として根拠に算入しない。詳細：[巡回518](patrol-518.md)。
 巡回518の追加測定でHQ `096cf564024836ee581f5dad1ac6f20833b515a7`、B16 `a9b8f06c966814764ebf302d82232d1349a72959`、商業 `abb8ff6a540d96f2182b9cf56cda4597d46fa5a7`、CORE `7eeea25d4eeb8adf7da9c7b2d6c81457cd836a36` も進行。B51代替 `cb5df7119874cedeeabe66067351f0c29aa65980` と共にSHA-only・本文未検証で隔離。詳細：[巡回518](patrol-518.md)。
 最終コミット前の追加進行ref：事業1–15 `b59362e132fdb03b23cf0358d444b249d24da654`。本文未読・未検証としてcutoff外に分離。
+巡回519照合記録：6 lane本文・parent・path/blob・再hashを確認し、P518の未検証6 refを本文確認済みに更新。読了後のB51代替 `88a8e4b0b7f37098db27e5305526ac288fb2857a`、商業 `3a7fbd866b13b33d170ef8d169ef10645c92216a` はSHAのみ・本文未読・未検証として根拠に算入しない。詳細：[巡回519](patrol-519.md)。
+巡回519最終測定でHQ `a225787a945f2113c2ad422efa0a7a3c273f3f57`、事業1–15 `fd5b3a5e2ee9cd6daa63b0c9e8ba569fc7989383`、CORE `6e13d7be2b4bb918025aefa4ffeecf34c79fc4c5` も進行。本文未読・未検証で根拠に不算入。
+巡回519最終測定で事業16–50 `2ba1df71df0c2312281f511afa06821883cc7df2` も進行。SHAのみ・本文未検証としてcutoff外に記録。
