@@ -15997,3 +15997,36 @@ P210 cutoff表不一致とClarify項目4は訂正原典なしで未解決。P391
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回529相当）** HQ P427独立証跡、P454本文の独立実読範囲、P466/HQ独立確認と訂正原典、P514/P513開始SHA差の権威ある同時点測定原典、P210とClarify項目4の訂正原典、番号・SHA出所差の根拠、業務原票・owner/claim・receipt/QA、B51通常lane、Commercial tracker正本・custodian・公式照合日、Windows原票群1–11/CMD1020、既存7 jobの履歴・監査・宛先側照合・7日安定記録が残る。
+
+## 巡回530 — 巡回529本文と未確認事項の追跡
+
+### 前回完了本文と開始時先端の照合
+
+開始時に `git ls-remote origin refs/heads/codex/businesses-16-50-return` で実測した先端は `64f7881021019b3e7cf45f041db933c5aeefb63e`。巡回529相当の完了報告SHAと一致した。実測後にfetchし、Git実体で巡回529 commit `64f7881021019b3e7cf45f041db933c5aeefb63e`、parent `0f1a675c309733b9a40d33694e72a34ce64557b3`、subject `Record patrol 529 reconciliation`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、path `codex/returns/businesses-16-50.md`、commit時blob `86fd553feea4957da579f09ddcbd1fe9324e2e37` を照合した。完了本文もGit実体から読み、報告SHA・parent・subject・identity・path/blobの対応を確認した。
+
+### 関係レーンの開始時cutoff
+
+以下は開始時に実測してfetchした公開refとそのGit本文である。レーン間の文書参照照合であり、業務原票・独立receipt/QAの取得を意味しない。
+
+| lane / cutoff | commit / parent / subject | path / commit時blob | 照合結果 |
+|---|---|---|---|
+| Build P511 | `d2a1ec313f4c73b5522ff3045b56f19f5a739f4c` / `6584d559f96109676fd9acae6629c09594144c02` / `Aggregate patrol 511 lane returns` | `codex/returns/build-out.md` / `9a191d00faf49d025560a4489d07a9bf0efbec09`。付随するP511本文 `codex/returns/build-out/patrol-511.md` / `28c82e5726ec098aab231e6456529537fb270f3c` | 集約本文とP511本文を実読。業務起点の独立証跡は確認できない。 |
+| HQ P518 | `33056213a8a3c2353946416dfbf81e7b1336e50e` / `3a2b68383f8060fe8d73f5a3365294e1b7aa17d0` / `Record HQ patrol 518 verification` | `codex/returns/hq.md` / `b7eb698310755c716b11b999d429b2e3862af1ef` | HQ本文を確認したが、P427/P454/P466の独立根拠は確認できない。 |
+| 事業1–15 P528 | `47e05a5f195a47506fc175f1de5b6b406634425d` / `bc511a70a490f8daded58d0f7a5731c77c69df3a` / `Record patrol 528 P466 HQ follow-up` | `codex/returns/businesses-1-15.md` / `723fd4f0650b68387f3034f0d6f17cb8c5149b25` | P466を追跡する別レーン文書。HQ独立検証の根拠とは扱わない。 |
+| B51代替 P574 | `8c141187299f20ae2388c55dcdcacb6a846784af` / `6c228f10ae86c114afea64d02c1562484d6831b0` / `Record businesses 51–100 patrol 574 verification` | `codex/returns/businesses-51-100.md` / `96596e4a8360baca1fa5d701cde85193bdafdedb` | 代替レーンを確認。B51通常レーンの業務証跡は未確認。 |
+| Commercial P520 | `d807ea6185b0324d6062c11565313d3b416fe166` / `fdca28130c6d6f900b9ee343fd624f60f4b4fe2a` / `Record patrol 520 reconciliation` | `codex/returns/commercial.md` / `7e2d4dde4b223dfb76949e6e896fdee72ae8f8f6` | P386・tracker正本・custodian・公式照合日を確認できず、P514/P513差を解決する測定原典も未確認。 |
+| CORE P542 | `b06ed7488339bbff3ca4391c8af76bd9bfe86802` / `249595a2c193c78083e3c74814673ea5185fd319` / `Record patrol 542 evidence reconciliation` | `codex/returns/core.md` / `222252f959af04dc996b5f42bc126fc4b75f5287` | Windows原票群1–11はNot retrieved、CMD1020はBLOCKED。根拠のない取得数を補っていない。 |
+| Clarify固定ref | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` / `ccc8589c4e5fc772719e2d57dea8f46864193343` / `Clarify fixed history branch and tip` | `codex/returns/02-history-jobs-cmd1020.md` | Clarify項目4の訂正原典・commitは未取得。 |
+
+### 未確認事項の状態
+
+- **HQ P427独立検証**：HQ P518文書に独立原票、named owner/claim、receipt/QAによる裏付けを確認できず、未確認・未解決。
+- **P454本文の独立実読範囲**：独立して読んだ原典と範囲を示す記録・証跡を確認できず、未確認・未解決。
+- **P466のHQ側独立検証**：HQ文書に直接確認を裏付ける完全SHA・独立証跡を確認できず、未確認・未解決。事業1–15の追跡文書をHQの証拠に読み替えていない。
+- **P514/P513開始SHA差**：開始時点の測定原典・ログは今回も取得できず、差は未解決のまま。値の選択・訂正はしていない。
+
+P210 cutoff表不一致、Clarify項目4、番号・SHA出所差も訂正原典なしで未解決。独立業務原票・owner/claim・receipt/QA、B51通常レーン、Commercial trackerの正本・custodian・公式照合日、Windows原票群1–11/CMD1020、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録は未取得または未確認のまま。推測で埋めていない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回530相当）** HQ P427の独立検証原票、P454本文の独立実読範囲、P466のHQ側独立証跡、P514/P513開始SHA差の権威ある同時点測定原典、P210 cutoff表不一致とClarify項目4の訂正原典、番号・SHA出所差の根拠、独立業務原票・owner/claim・receipt/QA、B51通常レーン、Commercial tracker正本・custodian・公式照合日、Windows原票群1–11/CMD1020、既存7 jobの履歴・監査・宛先側独立照合・7日安定記録が残る。
