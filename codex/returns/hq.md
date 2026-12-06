@@ -17720,3 +17720,63 @@ HQ518/519およびBuild cutoff ref記載差、P210 cutoff表不一致、Clarify�
 STOP維持（B04限定部分解除の行為は今回実施せず）。HOLD50維持（保持者への照会は送っていない）。本作業はリポジトリ内の検証・記録のみで、請求文の送信・対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。
 
 **やりのこしたことは？（巡回553）** Clarify返却02作成者の確認・承認済み訂正文/commit、private/non-advertised refs全inventory、goal-reset/35と/36の出所・関係、P210 cutoff不一致の権威訂正、HQ518/519・Build cutoff ref差を解消する根拠、WBS137の元ファイルと原典来歴、月5万円/20万円入金・自動運用・労力10〜15%の証跡、後続5 lane本文の独立照合、owner/claim・業務原票・receipt/QA、B51通常lane、商業P386/tracker、Windows原票11群/CMD1020、既存7 jobの履歴・監査・独立照合・7日安定記録が残る。
+
+## 巡回554 — Build P546独立照合と後着5 lane Git検証
+
+### ゴールピン・開始cutoff・P553前回完了
+
+HAMMY-MONEY-001のゴールピンは「自動でお金を稼ぐマシーン」。対象事業1件でまず月5万円、最終的に事業単体で月20万円の入金を証跡付きで達成し、本人労力10〜15%を目指す。目標は実績・売上見込みではない。
+
+作業開始時の `git ls-remote` は指示文の8 refについて全て実測値と一致した。開始時cutoffは次のとおりで、値は本巡回の再測定値を記録する。
+
+| Ref | 開始時実測先端 |
+|---|---|
+| `codex/build-out` | `f890fe1d84bad9da62dfa59945ed9c71460fa4ec` |
+| `codex/hq-return` | `6ceb3075a40846f83506b54fa07dc4a19b7f6584` |
+| `codex/businesses-1-15-return` | `0f726cc2c9544e0c51d7e5428e7fed000332a1de` |
+| `codex/businesses-16-50-return` | `8eb504d55df131fc23f049167f45d303e4513ffb` |
+| `codex/businesses-51-100-return` | `8c30ae445690ac82dd5dae14c9f6fe6d03a51b1f` |
+| `codex/commercial-return` | `80b96d93e21aa6fb718f3a5a597c44924ee6cb1b` |
+| `codex/core-return` | `31966004af1e01a86091e69a11b22ae37c7b1abe` |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` |
+
+巡回553完了本文にあるpush後SHA `6ceb3075a40846f83506b54fa07dc4a19b7f6584` は、開始時 `codex/hq-return` 実測値と一致した。Git上のP553 commitは `6ceb3075a40846f83506b54fa07dc4a19b7f6584`、parent `99311a73cd8e61a3065d8d67c2cae505a278b099`、subject `Record HQ patrol 553 and clarify follow-up`、path `codex/returns/hq.md`。完了記録は構築545のGit検証とClarify項目4の確認先・質問・訂正文案を含み、作成者承認と訂正原典は未取得としている。P553のWorked表示差（Worked 4m8s、画面10m25s）は申告表示としてのみ記録し、別の実行ログで裏付けたとは扱わない。
+
+### 構築546 commit・項目別blob照合
+
+Build P546 `f890fe1d84bad9da62dfa59945ed9c71460fa4ec` は開始時Build先端と一致。parentは `a6e89575b88dd9ac23179ff9af971a45cfb226a3`、subject `Aggregate patrol 546 lane and revenue records`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`。P546本文 `codex/returns/build-out/patrol-546.md` を実読し、diffの各追加・更新記録と参照先を照合した。8変更pathすべてでcommit tree blobを取得し、blob内容に対する `git hash-object --stdin` の再計算値が一致した。
+
+| P546変更path | blob = 再hash | Git diff上の変更内容 |
+|---|---|---|
+| `acceptance/checklist-20.md` | `a9fc900a9c6d31643001d28f974f337acd48379b` | P546記録とPASS据置きを追記 |
+| `codex/returns/build-out.md` | `6fe9ea8005fc8d2348a45582f6c26364cda939de` | P546の6 lane照合、goal-reset/38未送信準備物、P210未解決要約 |
+| `codex/returns/build-out/FINAL-v2.md` | `5b72e1aa926715ed6dbe25f9e80ecddcf703bc56` | P546記録とcutoff・証拠範囲の注記 |
+| `codex/returns/build-out/checklist-proposal.md` | `32dc56b4d8690a8226e2e52c117cf0a469ced538` | P546照合・判定据置き・原票未取得の要約 |
+| `codex/returns/build-out/jobs-dossier.md` | `7a0aa0779e9f717b31405e35f0a994bbbd9bfa51` | job不変更と、照会票がjob証跡ではない旨 |
+| `codex/returns/build-out/patrol-546.md` | `c30c6c57746aeb9b67b9ced9001564d5e9c09b44` | P546の主記録。6 cutoff lane、収益資料、P210草案を確認 |
+| `codex/sessions/registry.md` | `e9798e9dac21927546f6aefb7d288f405525328e` | P546の登録と未取得・判定据置きを追記 |
+| `operations/stability-ledger.md` | `fb9f0f872cd695debe6a44bcde18c5bcb98a72c4` | 照合を実行・receipt・audit・安定実績に算入しない注記 |
+
+P546本文に記載された六lane cutoffは、HQ P552、B1–15 P562、B16–50 P563相当、B51–100代替P608相当、商業P553、CORE P575。本文上のGit文書照合と業務原票・入金証跡は明確に区別されている。WBS137元ファイル来歴、goal-reset/45・/36、owner/claim、実入金は未取得。P210の2集合の不一致は併記され、正本・原因を推定していない。これらの主張に対応するP546内のpath/commit参照もGit実体で照合した。
+
+### P546 cutoff後の5 lane — Git本文・親・path/blob
+
+下表の5 tipは、P546本文の開始cutoffに載った各lane先端より後着。5件全て、開始時指定先端のcommit body、親、変更pathを確認し、各changed blobを内容から再hashした。各commitのparentはP546本文記録の該当開始cutoff SHAと一致し、各開始cutoffからの親子関係を `git merge-base --is-ancestor` でも確認した。ここでいう「本文確認」はGitに保存されたcommit messageと返却文書の該当末尾記録を指し、完了画面・元タスクUIの本文/表示時刻を読んだという意味ではない。
+
+| Lane / 後着tip | parent / commit subject | 変更path / blob（再hash一致） | Git本文で確認した記録の範囲 |
+|---|---|---|---|
+| B1–15 `0f726cc2c9544e0c51d7e5428e7fed000332a1de` | `86281d01abbc61be722d280f91af360f8a0f3e19` / `Record patrol 563 B04 scope and access QA gates` | `codex/returns/businesses-1-15.md` / `6a62f0140136d7c2e525a1417b75926ac95f08ca` | 巡回563の価格帯・既存980円記事/ZIPの範囲差、配置・購入者QAは未実施、P466/HQ直接確認は未確認との記録。売上/入金証拠ではない。 |
+| B16–50 `8eb504d55df131fc23f049167f45d303e4513ffb` | `7cc89e4b8bb2a56aad77af7383daaec6de90592e` / `Record patrol 564 B20 source return check` | `codex/returns/businesses-16-50.md` / `277722df5ea91225e629b9bef70b46a17793e099` | 巡回564のU1/U2返却未確認、請求文未送信、原票・owner/custodian未取得との記録。 |
+| B51–100 `8c30ae445690ac82dd5dae14c9f6fe6d03a51b1f` | `7708ddd967ddde09f01c0c80c9c5f83d1cbc16ea` / `Record patrol 609 and custodian evidence requirements` | `codex/returns/businesses-51-100.md` / `0a765aafa1b0ce4fc41d65b1141033ccdd500159` | 代替lane巡回609相当の原票14件・割当・実名/連絡先は未取得、照会下書き未送信との記録。通常laneや実入金の証明ではない。 |
+| Commercial `80b96d93e21aa6fb718f3a5a597c44924ee6cb1b` | `afa02e262f3aaf1fd198270e954851678fe54124` / `Record patrol 554 P386 source register` | `codex/requests/goal-reset/38/03-p386-source-register.md` / `fc8447ae84e723592fff0d8c05bbcf4337a76aed`; `codex/returns/commercial-owner-handoff.md` / `71b73b7072240caec8e8879fde662af929fe9c06`; `codex/returns/commercial.md` / `ff1303c9235208b97f6e223b49ea4c33ba730220` | 巡回554のP386参照・不足原票・持ち主役割レジスター。P386業務原票、進行案件件数、tracker/custodian/公式照合日は未確認。 |
+| CORE `31966004af1e01a86091e69a11b22ae37c7b1abe` | `c15027dcfae876f188416e61b15eada7f5da50fb` / `Record patrol 576 checksum and kit definition review` | `codex/returns/core.md` / `cecc2b46a6530f7faee70921b0f61396cbe93a0c` | 巡回576のWindows kit 3技術差分とgoal-reset/34正式定義未取得、原票11群未取得、CMD1020 BLOCKEDとの記録。 |
+
+画面本文について：依頼者の今回指示ではB1–15、B16–50、Commercial、COREの画面に「Loading chat…」が出て未読とのこと。これら4件は画面本文未確認のまま分離した。Git保存の返却文書・commit objectを読めたことをUI本文の読了扱いにしていない。B51–100代替の画面本文状態は今回の指示では明示されていないため、UIについて独立確認済みとは主張せず、Git保存記録のみ検証対象とした。
+
+`feat/initial-handover-index` は開始先端 `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` を測定・fetchした関連refとして記録するが、依頼対象の5 laneではないため本文/path/blob検証対象外。
+
+### 未解決・ガードレール
+
+P210 cutoff表不一致、Clarify項目4、HQ518/519・構築cutoff ref記載差は未解決のまま保持する。4画面本文は未確認。未取得は推測で補わず、判定変更・PASS格上げなし。STOP・HOLD50維持。今回の作業はリポジトリ内検証・記録に限定し、対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。
+
+**やりのこしたことは？（巡回554）** Build P546の収益主張を裏付けるowner/claim・業務原票・receipt/QA・入金証跡、B1–15/B16–50/Commercial/COREの画面本文確認、B51通常lane原票、P386 tracker正本/custodian/公式照合日、Windows原票11群/CMD1020およびgoal-reset/34正本、P210 cutoffの権威訂正、Clarify項目4の作成者承認済み訂正文、HQ518/519・Build cutoff ref記載差を解消する原典が残る。
