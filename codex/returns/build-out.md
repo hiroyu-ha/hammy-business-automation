@@ -3200,3 +3200,7 @@ P210 cutoff表不一致、Clarify項目4、P391/P390番号差は未解決。商�
 ## 巡回571集約 — 570後の返却照合と元タスク画面
 
 前回570完了SHA `9b8fb1c999103c42e99f262ac6c2ee79cbe7640e` は開始時の `codex/build-out` ls-remote実測と一致し、本部提示値とも一致した。開始時の6レーンは570 cutoffと同一。作業中にHQ P578、事業16–50 P589相当、事業51–100代替P634相当、商業P579、CORE P601が到着し、各本文・parent・変更path/blob・commit/blob再hashを照合した。事業1–15はP587 `765486b35f42d71b4c70ba0e1821b55a2d4d405e` のままで、parent/path/blobも再確認。終了前の再測定で追加進行なし。元タスクは共有ブラウザーで再び `Domain forbidden`、本文・最新日時・範囲未取得で、本部読了申告との差は未解消。STOP/HOLD50維持、対外行為・job変更・判定/PASS変更なし。P210・Clarify項目4未解決。HAMMY-MONEY-001の実入金・労力証跡は未確認。詳細：[巡回571](build-out/patrol-571.md)。
+
+## 巡回572集約 — P588・B51代替後着本文と元タスク画面差
+
+前回571完了本文を実読。報告SHA `d975f2f6eb89611471061489ed2d68dff65a9c30` は開始時のBuild ls-remote実測・本部提示値と一致。開始時レーン先端も提示値と一致。B1–15 P588、fetch時に進んだB51代替P635相当、最終再測定でさらに到着したHQ P579・B1–15 P589・B16–50 P590相当・商業P580・CORE P602の計7 commitを本文・parent・path/blob・commit/blob再hash照合し、すべて一致。最終cutoffはHQ `e1778b6cbbd6e7d44181d754d2d5e641d38a7604`、B1–15 `5ea9a64bf43d593f38bf975cbd046a8358fe6050`、B16–50 `276cd5b485cbaf7af151d5897d3fa97ca3dc965f`、B51代替 `3dc6da3c8b07767c0cea9f525d0f8f199803c29f`、商業 `a6fe1e9a50caadddc3c5b7c88cd9c45354a81cc5`、CORE `bb8f81468a33517bc70f2007866cc02ede4419ba`。元タスク画面は本部報告（2026-12-05 23:37まで読了、12/6–7の活動なし）に対し、共有ブラウザーは`Domain forbidden`のみで本文・日時・範囲を取得できず、差は未解消。P210・Clarify項目4未解決。STOP/HOLD50、外部行為・定期job・判定変更なし。実入金/本人労力証跡なし。詳細：[巡回572](build-out/patrol-572.md)。
