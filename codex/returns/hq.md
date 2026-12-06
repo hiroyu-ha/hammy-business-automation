@@ -16263,3 +16263,60 @@ Build P503本文は、P502開始SHA `850e0c3e8185cd7010a966cb949f90ba38000852` �
 STOP・HOLD50維持。対外送信なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得情報は推測で補っていない。
 
 **やりのこしたことは？（巡回514）** P210 cutoff表不一致とClarify項目4の訂正原典、P502開始SHA記載差と追加測定時刻の独立ログ、P391/P390・過去SHA出所差・P466/HQ収載差の根拠、各部門owner/claim・独立業務原票・receipt/QA、B51通常lane、商業P386・tracker証跡、Windows原票群1–11/CMD1020・CORE群別根拠、既存7 jobの履歴・receipt・監査・独立照合・7日安定記録、再開後観測した5部門refの本文照合が残る。
+
+## 巡回515 — HQ P514照合とBuild P507独立検証
+
+### 開始時先端と前回完了本文
+
+開始時 `git ls-remote origin` 実測値：
+
+| ref | 開始cutoff SHA |
+|---|---|
+| `codex/hq-return` | `e0f7d4b6a4b3f93a31e8c0ee168697ed5b80756c` |
+| `codex/build-out` | `8e6c3cac9da17b53de48918f5d0188b5da72bd89` |
+| `codex/businesses-1-15-return` | `69ddc7c0fa95fe8c727ff91922f1201fe4533c88` |
+| `codex/businesses-16-50-return` | `ed002d9b52f351450649a29d1abd36d057674b56` |
+| `codex/businesses-51-100-return` | `70d98ebbec9444532bc0ff1f99bef3cb6b4738e5` |
+| `codex/commercial-return` | `3c83630058c9c450273d24cf716d71f12ae426f6` |
+| `codex/core-return` | `fd793d6462782a6c7344423d1374a2fc3e2bb1b4` |
+
+前回巡回514完了報告SHA `e0f7d4b6a4b3f93a31e8c0ee168697ed5b80756c` は開始時HQ先端と一致した。HQ P514 commitのparentは `8e640a94145e3f070b1f8620e1fddcb9c0acdc4e`、subject `Record HQ patrol 514 verification`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`。そのGit本文を実読した。全refはls-remote実測後にfetchした。
+
+### Build P507のGit実体照合
+
+指定SHA `8e6c3cac9da17b53de48918f5d0188b5da72bd89` は開始時Build先端と一致した。parentはBuild P506 `5ae0ddf5565175cb04933bf95bd3d39b996c85bb`、subject `Aggregate patrol 507 lane returns`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`。commit本文・変更pathを照合し、tree blob SHAとcommit内の各path内容から `git hash-object` で再計算したSHAが8件すべて一致した。
+
+| path | blob（tree / 再hash） |
+|---|---|
+| `acceptance/checklist-20.md` | `fe4aee01d850ba37e5b0cb529d62a405a615cb91` |
+| `codex/returns/build-out.md` | `c97325bf97918de67ea1170915ae5b37ffac53d1` |
+| `codex/returns/build-out/FINAL-v2.md` | `6ddfa9e0b12b96a4452b6ce71d056e642818ffda` |
+| `codex/returns/build-out/checklist-proposal.md` | `eeedde6309b4a64304dfcdcb47852beec405e563` |
+| `codex/returns/build-out/jobs-dossier.md` | `6d985cdf3c628d461d6db23cc6004242ad2a9081` |
+| `codex/returns/build-out/patrol-507.md` | `c7a74018869f092a8180a1251775a2aeaf4c9b69` |
+| `codex/sessions/registry.md` | `22794725f1aa7e630187b8bb9620536b23680aad` |
+| `operations/stability-ledger.md` | `9af161aa25d58799b08a41bdfae16520cd43b009` |
+
+`codex/returns/build-out/patrol-507.md` を実読した。P507本文は、P506完了SHA `5ae0ddf5565175cb04933bf95bd3d39b996c85bb` とBuild開始時実測が一致したと記載し、開始時7 refのSHAを一覧化している。本巡回で独立検証した範囲はP507 commit・本文・変更8ファイルのGit整合性であり、各部門の業務原票・owner/claim・receipt/QAを再検証したものではない。
+
+### P514再開後に観測された5部門ref
+
+前巡回514の環境再開後に観測された以下の5部門refは、巡回514の元の開始cutoffとは別時点の値として扱う。今回の開始時 `ls-remote` でも同一SHAを実測したが、各返却本文は未読であり、この引継ぎ項目としてはSHAのみ・未検証を維持する。今回のBuild P507独立検証へ部門返却の内容を読み替えていない。
+
+| ref | SHA | 今回の扱い |
+|---|---|---|
+| `codex/businesses-1-15-return` | `69ddc7c0fa95fe8c727ff91922f1201fe4533c88` | SHAのみ・本文未読・未検証 |
+| `codex/businesses-16-50-return` | `ed002d9b52f351450649a29d1abd36d057674b56` | SHAのみ・本文未読・未検証 |
+| `codex/businesses-51-100-return` | `70d98ebbec9444532bc0ff1f99bef3cb6b4738e5` | SHAのみ・本文未読・未検証 |
+| `codex/commercial-return` | `3c83630058c9c450273d24cf716d71f12ae426f6` | SHAのみ・本文未読・未検証 |
+| `codex/core-return` | `fd793d6462782a6c7344423d1374a2fc3e2bb1b4` | SHAのみ・本文未読・未検証 |
+
+### P503のP502開始SHA記載差
+
+Build P503本文には、P502開始SHA `850e0c3e8185cd7010a966cb949f90ba38000852` とP501報告SHA `b89ab314ccd1a44b80e6e9b9041216a3e4e3ea2c` を「一致」とした記載差がある。Git履歴上、P501はP500 `850e0c3…` の子で、P502 `e16499a…` はP501の子であり、両SHAは異なる。P503本文が触れる追加測定・ref前進の運用説明を裏付ける独立ログは未取得のため、その説明は未確認のまま扱う。P502本文は遡及変更しない。
+
+### 維持事項・残件
+
+STOP・HOLD50維持。対外送信なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。未取得情報は推測で補っていない。
+
+**やりのこしたことは？（巡回515）** P210 cutoff表不一致とClarify項目4の訂正原典、P502開始SHA差と追加測定時刻の独立ログ、P391/P390・過去SHA出所差・P466/HQ収載差の根拠、各部門owner/claim・独立業務原票・receipt/QA、B51通常lane、商業P386・tracker証跡、Windows原票群1–11/CMD1020・CORE群別根拠、既存7 jobの履歴・receipt・監査・独立照合・7日安定記録、上記5部門refの本文・parent・path/blob照合が残る。
