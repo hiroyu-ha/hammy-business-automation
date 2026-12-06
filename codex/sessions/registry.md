@@ -4499,3 +4499,7 @@ B1–15のP564 Git返却文書は確認済みだが、元タスク画面本文�
 ## 巡回551 — 550後の6レーン照合
 
 前回550報告SHA `79936cf8631bc645fd2fd3350226dec05e9f8dae` は開始時Build `git ls-remote` と一致。開始時の6 lane SHA、parent、本文、path/blobおよびblob再hashを照合し、対象はすべて一致。P550でSHA-only・未検証だったB51代替 `edd4975bac14726527bc17840329923ff6cde697` の返却本文を確認した。B1–15元タスク画面はCDPにタブがなく未確認。照合後に進んだrefはなし。P210 cutoff不一致とClarify項目4は未解決、STOP/HOLD50維持、判定変更なし。詳細：[巡回551](../returns/build-out/patrol-551.md)。
+
+## 巡回552 — 551後の最新到着6レーン照合
+
+前回551報告SHA `27991c2a053540376aba3a2fe402fe3ab4ed280e` は開始時Build先端と一致。依頼文の開始時各refもls-remote実測と一致。HQ P558、B1–15 P568、B16–50 P569、B51代替P614相当、商業P559、CORE P581の本文・parent・path/blob・再hashを照合。551でSHA-onlyだったB51 `edd4975...` は551で本文確認済み。B1–15元画面確認は本部の結果が未提供で、画面本文未確認。照合後B51代替 `6aa6f1bfa5ef0add2d43570d6a48a6b3a6591603` はSHA-only・本文未読・未検証で分離。予告の559/569/570/615/560/582完了分は未到着。P210/Clarify4未解決、STOP/HOLD50、判定据置き。詳細：[巡回552](../returns/build-out/patrol-552.md)。

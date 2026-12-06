@@ -2849,3 +2849,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回550：6 laneのGit返却本文・parent/path/blob・blob再hash照合と引継ぎ記録のみ。P549後読B51 `63be0fc55967157923be116edcc42518cba9b412` の本文を確認。B1–15元タスク画面本文は未確認。照合後のB51 `edd4975bac14726527bc17840329923ff6cde697` はSHAのみ・本文未読・未検証として分離。job実行・receipt・settings audit・宛先側独立照合・7日安定・実入金の証拠ではなく、安定日数や収益目標に算入しない。STOP/HOLD50、判定据置き。詳細：[`巡回550`](../codex/returns/build-out/patrol-550.md)。
 
 巡回551：6 lane返却のGit本文・parent/path/blob・blob再hashを照合し、P550で未検証だったB51代替 `edd4975bac14726527bc17840329923ff6cde697` の本文を確認。B1–15元タスク画面は未確認。job実行・receipt・settings audit・宛先側独立照合・7日安定・実入金の証拠ではないため、安定日数や収益目標に算入しない。STOP/HOLD50、判定据置き。詳細：[`巡回551`](../codex/returns/build-out/patrol-551.md)。
+
+巡回552：6 laneの開始時最新Git返却を本文・parent/path/blob・再hash照合。照合後B51代替 `6aa6f1bfa5ef0add2d43570d6a48a6b3a6591603` はSHA-only・本文未読・未検証。記録更新と返却照合のみで、実入金、job実行/receipt、独立監査、宛先側照合、7日安定の新証拠ではない。B1–15元画面は未確認。STOP/HOLD50、判定据置き。安定日数や収益目標に算入しない。詳細：[`巡回552`](../codex/returns/build-out/patrol-552.md)。
