@@ -4377,3 +4377,5 @@ Build前回SHAと開始時先端は一致。6レーン最新本文・parent/path
 巡回496：Build開始先端 `4ac9f98da5241f86ec4c5a4bcc9b78afce12aa50` は巡回495報告と一致。6レーンcutoffを照合し、後着HQ/B51代替/商業はSHA-only・本文未検証で分離。P210・Clarify #4未解決。詳細：[巡回496](../returns/build-out/patrol-496.md)。
 
 巡回497：Build開始先端 `e2f91b95b81748c072e3a673e33a3cedfde62bbc` は巡回496報告と一致。6 cutoffを照合し、前回後着HQ/B51代替/商業を本文確認済みに更新。読了後B51代替 `1d8fc4234769cd03b740f8255fe48e09cc85cc41` はSHA-only・本文未検証として分離。詳細：[巡回497](../returns/build-out/patrol-497.md)。
+
+巡回498：Build開始先端 `a0ea37c0156ccf572ce1936880392a8fcd49c811` は巡回497報告と一致。6 cutoffを照合し、前回分離された代替P560を本文確認済み。読了後HQ/B51代替/商業はSHA-only・本文未検証として分離。詳細：[巡回498](../returns/build-out/patrol-498.md)。

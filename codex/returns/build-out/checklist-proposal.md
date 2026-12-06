@@ -2110,3 +2110,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回496照合：6 cutoff返却のGit実体を確認。後着HQ/B51代替/商業はSHA-only・本文未検証のため提案根拠に不使用。P210・Clarify #4未解決、判定/PASS変更なし。詳細：[巡回496](patrol-496.md)。
 
 巡回497照合：6 cutoff本文・Git tupleを確認しblob再hash一致。後着B51代替 `1d8fc4234769cd03b740f8255fe48e09cc85cc41` はSHA-only・本文未検証のため提案根拠に不使用。P210・Clarify #4未解決、判定/PASS変更なし。詳細：[巡回497](patrol-497.md)。
+
+巡回498照合：6 cutoff本文・Git tupleを確認しblob再hash一致。代替P560本文を確認。読了後HQ/B51代替/商業refはSHA-only・本文未検証のため提案根拠に不使用。P210・Clarify #4未解決、判定/PASS変更なし。詳細：[巡回498](patrol-498.md)。
