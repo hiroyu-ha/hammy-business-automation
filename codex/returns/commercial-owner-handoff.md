@@ -5118,3 +5118,14 @@ B51代替P429 (`39f0df66a61d681a8ccece6cd8017dc038f3d591`、parent `c5fe56b555d3
 公式最新照合日は未取得。正規tracker/custodian/ACL、assignment/claim、公式照合日field・latest audit原票と本部照合、P210 cutoff表不一致の訂正根拠、Clarify項目4の訂正記録、B51通常laneの独立証跡、Windows原票11群/CMD1020、既存jobの監査・receipt・宛先・7日安定証跡は未取得または未確認。P210 cutoff表不一致とClarify項目4は未解決。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。判定変更・PASS格上げなし。未取得は推測で補っていない。
 
 **やりのこしたことは？（巡回376）** 公式最新照合日、正規tracker/custodian/ACL・assignment/claim・audit原票の取得と本部照合、P210とClarify項目4の権威原典・訂正根拠、B51通常laneの業務原票・担当・receipt/QA、Windows原票11群/CMD1020、既存jobの監査・receipt・宛先照合・7日安定証跡が残る。
+
+## 巡回553 — goal-reset/38 宛先別tracker請求パックへの参照
+
+進行中案件の有無・件数と公式tracker/照合日を原典から確認するため、送信前の宛先別請求票を次の2本に分けて作成した。
+
+1. [商業owner・claim担当向け案件状態請求票](../requests/goal-reset/38/01-commercial-owner-claim.md)：現行owner/claim、対象母数、原典上の進行中定義、進行中・終了・保留・未分類の件数、媒体上の受注/納品・受領/請求/決済状態を集計で求める。
+2. [正規tracker custodian・照合audit担当向け請求票](../requests/goal-reset/38/02-tracker-custodian-audit.md)：正規system-of-record、custodian/ACL、scope/state定義、公式照合日field、最新完了audit event、同一時点の母数・進行中件数をread-onlyの証跡とともに求める。
+
+両票ともドラフト完成・未送信。実名・連絡先・正規tracker・owner/claim・公式最新照合日・進行中件数は未取得であり、推測で補っていない。案件行・顧客名・取引ID・金額・個人情報・認証情報・原票bytesを公開repoに入れない。受領後は役割/ACL、対象scope、基準時刻（JST）、状態定義、母数と内訳、公式date-field semanticsとaudit eventを本部が独立照合する。
+
+HAMMY-MONEY-001の目標ピンは対象事業1件で証跡付き実入金をまず月5万円、最終的に事業単体で月20万円、本人労力10〜15%。今回のパックは案件数を確定する照会仕様であり、目標達成・売上・入金の証拠ではない。STOP/HOLD50維持。この巡回ではB04限定解除の送信も、保持者への問い合わせも行っていない。

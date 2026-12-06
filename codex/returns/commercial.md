@@ -1842,3 +1842,25 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側
 公式最新照合日は未取得のまま。P386は未検証のまま維持する。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回552）** 商業P386の対象一覧・原票locator・担当/claim・正規tracker/ACL・公式照合日/latest auditの一次証跡取得と照合。対象事業の受注・納品/受領・決済記録、B51通常lane・item08/5事業の一次記録とreceipt/QA、Windows原票11群/CMD1020、既存7 jobの監査・receipt・独立照合・7日安定記録の確認。P210・Clarify項目4・P391/P390・P466/HQの訂正原典取得。公式最新照合日は未取得、P386は未検証の状態を維持する。
+
+## 巡回553 — goal-reset/38 請求パックとP386原票追跡
+
+開始時の `git ls-remote` 実測値 `63c696eeb7565b46cfacc9c09cae5047e117a077` は巡回552完了報告SHAと一致し、fetch後HEADとも一致した。巡回552 commitは親 `e0dbf0aa521f74585404e26984af53afa599c9be`、subject `Record patrol 552 P386 evidence review`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`、変更path `codex/returns/commercial.md`、blob `f028704bdfa2969fed3b6690163e112533bbe7ff`。前回完了本文とGit実体の照合に不一致はなかった。
+
+### リポジトリ内の完成物（未送信）
+
+このrepoに既存のgoal-reset/38請求パックは見当たらなかったため、宛先役割別の2本を新設した。
+
+- [owner/claim担当向け](../requests/goal-reset/38/01-commercial-owner-claim.md)：進行中定義・対象母数・進行中/終了/保留/未分類の件数、owner/claim状態、および受注・納品/受領・請求・決済のstatus-only集計を原典確認して返す様式、照会文案、受領後の照合ゲートを記録。
+- [tracker custodian/audit担当向け](../requests/goal-reset/38/02-tracker-custodian-audit.md)：正規trackerとcustodian/ACL、state/scope、公式date field・最新reconciliation audit event、同じcutoffの母数と進行中件数をread-onlyで返す様式、照会文案、照合ゲートを記録。
+- [統合handoff](commercial-owner-handoff.md) に2本への導線を追加した。各パックはドラフト完成・未送信。宛先の実名・連絡先は未取得のため役割で指定し、特定したふりをしていない。
+
+### P386に関する証跡と未解決点
+
+P386についてrepoから確認できるのは、B51代替commit `e00bb655fa1d4e8f8931918160c44c7b6e302a37`（parent `74732020925e11c70c1d2a3c2ca0e69f9834ea37`、path `codex/returns/businesses-51-100-alt.md`、blob `fe1cdadb1cb26cf3682fed12206f03a3697fed9f`）と、その返却が列挙する未取得資料である。B51通常path `codex/returns/businesses-51-100.md` はそのP386 treeでblob `88e54edfef2845a68937cdfed037e07e70a2d5c9`。別cutoffで取得したB51通常ref先端 `971ebe9e0238c554049a68a2a398a56ae51ec63b`（parent `7ff6f5edf9899c4cf44c902d3ca96851ddf50a63`、`businesses-51-100.md` blob `53f25fa44bf1d683dbef67af6d6c222ac145b528`）にも「商業P386の独立検証は未確認」とある。これは他部門返却の記録照合で、商業P386の業務原票確認ではない。
+
+P386の対象一覧と原票locator、現owner/assignment/claim、正規tracker/custodian/ACL、公式照合日fieldとlatest audit event、対象事業の受注・契約/納品・受領/請求・決済原票およびreceipt/QAは未取得または未確認。進行中案件の有無と件数も未確定であり、今回完成した2本の請求票は回答を受けていない。公式最新照合日は未取得のまま。P386は未検証のまま維持する。
+
+HAMMY-MONEY-001のゴールピン：対象事業1件で証跡付き実入金をまず月5万円、最終的に事業単体で月20万円、本人労力10〜15%。今回の記録は照会パックと未取得状況の整備であり、目標達成・売上・入金の証拠ではない。STOP・HOLD50維持。B04限定解除に基づく送信も、HOLD50保持者への送信も行っていない。ChatGPT側定期ジョブ変更なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。
+
+**やりのこしたことは？（巡回553）** 宛先実名/連絡先を推測せず、権限ある担当者と承認済み経路を確認すること。2本の照会は未送信であり、返答後に進行中定義・基準時刻・母数/件数整合・owner/claim・正規tracker/ACL・公式照合日/auditを本部で照合すること。P386対象一覧と業務原票、受注・納品/受領・決済証跡、receipt/QAを取得し検証すること。公式最新照合日は未取得のまま。P210とClarify項目4の権威原典・訂正記録も未取得。
