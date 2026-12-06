@@ -67,3 +67,10 @@ HAMMY-MONEY-001：自動でお金を稼ぐマシーン。対象事業1件でま�
 - B51通常commit `9c9c82e23f9eef59eeffa93e47e84a4ea0a906cc`（parent `8c30ae445690ac82dd5dae14c9f6fe6d03a51b1f`、subject `Record patrol 610 custodian source checks`）の `codex/returns/businesses-51-100.md` blob `a4ce3f9d1f94187f67e866dffcb5422efc873a89` は、`goal-reset/42` の正規資料、14件明細/割当、実宛先を未取得と記録する。B63/B86/B96/B97/B73/item08について候補別の必要記録と管理役割を示すが、P386の5事業との対応表は示さない。ゆえにこれら候補をP386対象と認定せず、正規locatorや実担当者も確定しない。
 
 不足原票の役割を更新：B63はdoc_convert原票・受入管理、B86はQA/独立受入、B96は実環境受入、B97は正式適用・受入、B73はAPI仕様・adapter/配備・独立QA/受入、item08は対象行ごとの一次記録管理。加えて、承認済み`goal-reset/42`正本の管理者、14件の原票台帳管理者、HQ事業owner台帳管理者による対象ID・実担当者・権限・割当の原典が必要。実名・連絡先は未取得。公式最新照合日は未取得のまま、商業P386は未検証のまま保持する。
+
+## 巡回557 — tracker参照の取得可能範囲
+
+- `codex/businesses-51-100-return` の開始時実測先端は `63be0fc55967157923be116edcc42518cba9b412`。指示記載値 `9b1604d208018ad7f74a06bbb8551b66d7cc7b3b` のchildであり、実測値をcutoffとして読了した。commit subjectは `Record patrol 612 custodian assignment evidence checks`。本文でも`goal-reset/42`正本、14件明細/6照会割当、現任者台帳を未取得とし、B63/B86/B96/B97/B73/item08をP386対象へ正式に結ぶ対応表はない。候補別の必要原票と責任役割は前節のまま。氏名・権限・正規locatorの追加確定なし。
+- 読み取り専用で確認したnative Sheet `1-GZKgzsssMqKcKkQQQM6GpXBkHB34zm5e6VyUdjajIw`（「事業進捗ダッシュボード」）は、最終記録日`2026/12/06`、事業ログ306行を表示。`事業別進捗`の「区分」計43行は委託3社3、副業9、媒体18、月次定型事務9、基盤・その他4。これは全体ポートフォリオの要約であり、P386対象件数・商業trackerの進行中件数ではない。
+- 同Sheetの「使い方・設定」は各事業台帳と原典を数字の正本、このSheetを要約と定義する。公式照合日field、P386 scope、最新完了audit event、actor/outcome、P386の状態定義や重複除外根拠は同じ参照から確認できない。Drive `modified_time` `2026-12-06T02:48:37.294Z`（JST 11:48:37）は更新timestampであり、公式照合日には使わない。したがってtrackerの日付として取得できたのはportfolio入力の最終記録日まで。P386公式最新照合日とP386 scopeの区分別・進行中件数は未取得。
+- P386 scope集計を確定するには、正規tracker owner/集計仕様管理者からscope・基準日・状態定義・重複排除・元行と式、照合プロセスowner/audit-log管理者からfield定義とscope一致のevent ID・時刻・actor role・outcomeを受領して独立再計算する必要がある。現状の43行は代用しない。STOP・HOLD50維持、照会送信なし、判定変更・PASS格上げなし。

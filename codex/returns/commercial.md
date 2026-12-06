@@ -1951,3 +1951,49 @@ B51の候補別役割は、B63のdoc_convert原票・受入管理、B86のQA/独
 HAMMY-MONEY-001のゴールピン：自動でお金を稼ぐマシーン。対象事業1件の集客から入金までを同一取引IDで追跡し、本人労力10〜15%で、まず月5万円、最終的に月20万円の実入金を証跡付きで確認する。今回のGit参照照合は売上・入金・案件数・目標達成を証明しない。公式最新照合日は未取得。商業P386は未検証のまま。P210 cutoff表不一致とClarify項目4は未解決。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、定期job変更なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回556）** P386の権威ある5事業対象一覧と原票ID/版/hash/正規locator、`goal-reset/42`正本および14件明細・6照会割当、実担当者/権限・owner/claimの原典を取得し独立照合する。受注から実入金までの取引証跡、receipt/QA、正規tracker/ACLと公式最新audit/dateも未取得。B51の候補IDをP386対象と結ぶ原典は未着。P210・Clarify項目4の訂正原典も未取得。公式最新照合日は未取得、P386未検証。
+
+## 巡回557 — P386原票の確定可否と追跡表の日付・件数
+
+### 前回完了と開始時refの照合
+
+巡回556の報告SHA `e2e3edbf2eb68db64d1654baad1a4b52c41d4130` は、開始時の `git ls-remote` とfetch後のcommercial HEADに一致した。commit parentは `d88db6e8da269b0dcd7ba42e5b4c8072cd701d08`。HEAD上の `codex/returns/commercial.md` blobは `3c1736a421b9b808933cbfb159a48a8fd98eedab`、`codex/requests/goal-reset/38/03-p386-source-register.md` blobは `959594b7a89afb13c9c8859f39bafd3d68c8cb3f`。巡回556本文と両ファイルを実読し、その結論を今回の確認対象とした。
+
+開始時に `git ls-remote` で各refを実測してからfetchした。指示文の提示値との照合は次のとおり。開始時先端として記録した値は実測値である。
+
+| ref | 開始時実測SHA | 指示文との照合 |
+| --- | --- | --- |
+| `feat/initial-handover-index` | `7c5bc3676093a65d7c60865734f8ca683a3f5dc5` | 一致 |
+| `codex/build-out` | `f83bf48958a98ec89e3c9d649d6929e614811d4b` | 一致 |
+| `codex/hq-return` | `d23a92d7a8949416bb3163aec94c02e046d6c12d` | 一致 |
+| `codex/businesses-1-15-return` | `12ea3d8a908cee20dffbdba8924dcde2758797e0` | 一致 |
+| `codex/businesses-16-50-return` | `f0b059135ac790bc29eed1e9749ed4e46e26a22c` | 一致 |
+| `codex/businesses-51-100-return` | `63be0fc55967157923be116edcc42518cba9b412` | 指示文の `9b1604d208018ad7f74a06bbb8551b66d7cc7b3b` と不一致。実測SHAのparentが提示SHAであり、実測値を今回のcutoffに採用 |
+| `codex/commercial-return` | `e2e3edbf2eb68db64d1654baad1a4b52c41d4130` | 巡回556報告と一致 |
+| `codex/core-return` | `595674a9bacc2487f9c30faee44854aa0038beaf` | 一致 |
+| `codex/clarify-unknowns` | `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` | 一致 |
+| `main` | `a1644a1d8de6782ea75cea07f8a26602598bc80d` | 一致 |
+
+### 今回読んだ証跡と確定可否
+
+| 証跡 | 読了した実体 | 今回分かること／分からないこと |
+| --- | --- | --- |
+| Build | `f83bf48958a98ec89e3c9d649d6929e614811d4b`、parent `3905c2b56497d4223bd5b7d23664828a9d649a48`、subject `Aggregate patrol 548 lane verification`。`codex/returns/build-out/patrol-548.md` blob `0a4065e2f1477385dffd74d039efdbc59ab42553` | ゴールと証跡基準の集約記録。P386の対象5事業、業務原票ID、正規locator、実担当者/権限の一次資料ではない。 |
+| B51（実測された通常ref先端） | `63be0fc55967157923be116edcc42518cba9b412`、parent `9b1604d208018ad7f74a06bbb8551b66d7cc7b3b`、subject `Record patrol 612 custodian assignment evidence checks`。`codex/returns/businesses-51-100.md` blob `5456f4d837203ef6380662b99505b62561563cd8` | P612相当の記録も承認済み`goal-reset/42`、14件の行別明細/6照会への割当、現任者台帳を未取得としている。B63/B86/B96/B97/B73/item08の候補役割は記録されているが、P386の5事業との正式対応表、氏名、権限、正規locatorは確認できない。 |
+| Commercial | `e2e3edbf2eb68db64d1654baad1a4b52c41d4130` の既存source registerと前回556記録 | P386対象5事業とB51候補IDを結ぶ承認済み対応表、正本、transaction-level原票がないという前回結論を再確認。今回新たに対象一覧や正規locatorを確定する一次証跡はなかった。 |
+| 事業進捗ダッシュボード（読み取り専用） | native Sheet `1-GZKgzsssMqKcKkQQQM6GpXBkHB34zm5e6VyUdjajIw`、tab `ダッシュボード` / `事業別進捗` / `使い方・設定`。Drive `modified_time`=`2026-12-06T02:48:37.294Z`（JST 2026-12-06 11:48:37） | `入力`の最終記録日は集計式で`2026/12/06`、事業ログは306行。`事業別進捗`の「区分」列Aは計43行：委託3社3、副業9、媒体18、月次定型事務9、基盤・その他4。これはポートフォリオのダッシュボード集計であり、P386の5事業件数、進行中件数、独立照合件数ではない。 |
+
+ダッシュボードの「使い方・設定」は、数値の正本を各事業台帳・原典とし、当該シートは要約と定義している。また公式照合日フィールド、同一scopeのaudit event/actor/outcome、P386へのscope対応は確認できなかった。したがって取得できたのはダッシュボードの最終記録日と一般区分件数までで、**商業P386の公式最新照合日は未取得、P386区分別件数と進行中件数も未取得**。Drive更新時刻や入力最終日を公式照合日に代用しない。P386は未検証のまま維持する。
+
+### 未取得原票、責任役割、照合条件
+
+| 未取得物 | 持ち主の役割（実名は未取得） | 必要な照合条件 |
+| --- | --- | --- |
+| 承認済みP386対象一覧と5事業の正式ID、原票ID・版/hash・正規locatorの対応表。`goal-reset/42`の正本、14件明細、6照会への割当 | P386決定/正本の管理者、原票台帳管理者、B51の通常lane責任者 | 承認版と改版履歴を特定し、各事業IDから原票・版/hash・locator、item08行ID、照会番号まで一意に結ぶ。代替lane候補は正式対応原典が得られるまでP386対象とみなさない。 |
+| 現行owner/claim/custodian台帳、assignmentとACL/権限、有効期間、実担当者・正規連絡先 | HQ事業owner台帳管理者、tracker/ACL管理者、各原票custodian | 対象IDごとの現行割当、権限範囲・有効期間、台帳記録時刻を確認。名前や役割から担当者を推定しない。 |
+| 公式照合日fieldの定義とscope一致の最新完了audit event（event ID、発生/記録時刻、timezone、actor role、outcome） | 照合プロセスowner、field/schema管理者、audit-log管理者 | P386と同じscopeを対象に完了イベントを取得し、event・field定義・記録時刻を検証する。ファイル更新時刻やダッシュボードの最大入力日で代用しない。 |
+| P386対象ごとの受注/契約、制作、納品/受領・検収、請求、決済/実入金を結ぶ原票、receipt/QA | 各取引の原記録custodian、契約・納品/QA・請求・決済管理者 | 同一取引IDで各段階を結合し、原票ID/locator・金額・受領・実入金を独立照合する。見込や応募受付は入金証拠としない。 |
+| P386と同じ母集団・定義での状態別/区分別集計と重複除外根拠 | 正規商業tracker owner、登録管理者、集計仕様管理者 | scope、状態定義、基準日、取消/重複排除、計算式と元行を確認して再計算する。上記portfolio dashboardの43行集計は代用不可。 |
+
+STOP・HOLD50維持。B04限定解除の行使なし。対外送信・応募・投稿・納品なし。照会文の送信なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。未取得情報は推測で補っていない。HAMMY-MONEY-001の目標は対象1件でまず月5万円、最終的に月20万円の証跡付き入金、本人労力10〜15%。今回の記録は売上・入金・目標達成を証明しない。
+
+**やりのこしたことは？（巡回557）** P386の承認済み5事業一覧/正規locator/実担当者権限、`goal-reset/42`正本・14件の行別明細と6照会割当、owner/claim/ACL、公式scope一致audit/date、取引IDで結んだ受注から実入金までの原票・receipt/QA、P386 scopeの区分別集計は未取得。必要な持ち主の役割と照合条件は上表のとおり。ポートフォリオダッシュボードの日付`2026/12/06`と区分43行は確認できたがP386の公式日・件数ではない。P386未検証、P210・Clarify項目4未解決。
