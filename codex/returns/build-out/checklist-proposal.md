@@ -2106,3 +2106,5 @@ commit前再測定の事業1–15 `924e49345ab4a7d95029d704492bbf8273b4c8ab` は
 巡回494照合：6 cutoffの本文・parent・path/blob確認済み。巡回492で分離されたHQ/B1/COREも本文確認済み。読了後前進なし。未取得証拠は提案判定に使用せず、判定/PASS格上げなし。P210・Clarify #4未解決。詳細：[巡回494](../codex/returns/build-out/patrol-494.md)。
 
 巡回495照合：6 cutoff本文・parent・path/blob確認。HQ P500とB1 P510のGit tupleは後続P501/P511本文と親子関係で確認したが、業務原票・HQ独立証拠とは区別。読了後HQ `08334e45b7237cb954691abdf23563739d1b6d42`、CORE `7a8c00f05cd7ee4417664947ba838d95ef414729` は未検証のためチェック根拠に使用しない。判定/PASS格上げなし。詳細：[巡回495](../codex/returns/build-out/patrol-495.md)。
+
+巡回496照合：6 cutoff返却のGit実体を確認。後着HQ/B51代替/商業はSHA-only・本文未検証のため提案根拠に不使用。P210・Clarify #4未解決、判定/PASS変更なし。詳細：[巡回496](patrol-496.md)。
