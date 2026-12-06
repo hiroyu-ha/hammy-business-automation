@@ -17643,3 +17643,80 @@ HQ518/519およびBuild cutoff ref記載差は未解決のまま保持する。P
 STOP・HOLD50維持。依頼範囲はリポジトリ内の記録・検証のみとし、B04限定の許可範囲である照会送信・ZIP設置・販売開始、またはHOLD50保持者への問い合わせは実行していない。その他の対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回552）** Clarify項目4の作成者確認・訂正commitとprivate全ref inventory、P210 cutoff表不一致の権威訂正、HQ518/519・Build cutoff記載差を解消する権威記録、HAMMY-MONEY-001の月5万円・月20万円の入金証跡と自動運用・労力10〜15%の実測、各部門owner/claim・独立業務原票・receipt/QA、B51通常lane、商業P386とtracker証跡、Windows原票11群/CMD1020証跡、既存7 jobの履歴・receipt・監査・独立照合・7日安定記録が残る。
+
+## 巡回553 — HQ P552照合、Build P545項目別検証、Clarify #4確認先の具体化
+
+### ゴールピン
+
+HAMMY-MONEY-001の定型ゴール文は「自動でお金を稼ぐマシーン」。段階目標は、対象事業1件でまず月5万円の入金を証跡付きで達成し、最終的に事業単体で月20万円の入金を証跡付きで達成すること。本人の労力は10〜15%を目標とする。これは目標設定であり、収益・入金・自動運転・労力比率の達成や予測を示す証拠ではない。
+
+### 開始cutoff・前回完了本文
+
+開始時 git ls-remote origin の実測先端はHQ codex/hq-return = 99311a73cd8e61a3065d8d67c2cae505a278b099、Build codex/build-out = a6e89575b88dd9ac23179ff9af971a45cfb226a3、Clarify codex/clarify-unknowns = d07cf33023b5ab6ce59e307b4acc97acbb995cc8。HQ先端は前回巡回552報告SHA 99311a73cd8e61a3065d8d67c2cae505a278b099 と一致した。実測後にfetchした。
+
+巡回552完了本文をGit上で再読した。HQ commit 99311a73cd8e61a3065d8d67c2cae505a278b099 のparentは 5e0ac10b194b21675228d19439d4cf513653ee11、subjectは Record HQ patrol 552 verification and clarify draft、author/committerは LPアトリエハマ <lpatorieham@gmail.com>。本文はP544の8 path照合と、Clarify #4の矛盾・未適用訂正文案を報告していた。
+
+### Build P545のcommit・変更項目別照合
+
+指定Build commit a6e89575b88dd9ac23179ff9af971a45cfb226a3 はparent 233e7f01d2b81df701d6b5a4be65ccf3d585f826、subject Aggregate patrol 545 and record WBS137 P210 explanation、author/committer LPアトリエハマ <lpatorieham@gmail.com>。commit本文、diff、P545返却を読んだ。変更9 pathすべてでcommit tree blobとcommit内容の git hash-object --stdin 再計算値が一致した。
+
+| Build P545変更項目/path | blob = 内容再hash | 独立確認した範囲 |
+|---|---|---|
+| acceptance/checklist-20.md | 4d3842b135c1d4190c25b9c04d726cf9e21801d7 | 巡回545要約の追加。PASS格上げなしという記述をP545本文と照合。 |
+| codex/returns/build-out.md | bb9f2678015ccc78d0bad5db72b04de381126b87 | P544/P545要約、WBS格納、P210未解決の参照がP545本文に整合。 |
+| codex/returns/build-out/FINAL-v2.md | fb2d70d74e653315a03e4f734e8ace66336e1607 | P545記録とcutoff区分を確認。P210の相違は訂正済みとして扱っていない。 |
+| codex/returns/build-out/checklist-proposal.md | 69a70c97514a897dac999e9a038e55b7b6ae1948 | 判定据置き、原票・goal-reset原典未取得の要約を照合。 |
+| codex/returns/build-out/jobs-dossier.md | adcaf50337409c7fcbbb42515ffbf533377e5669 | job設定変更なし・receipt/audit/安定性の新証拠ではないとの記載を照合。 |
+| codex/returns/build-out/patrol-545.md | e0accb9ad3ec6a9f7fb053901940c3b002904f1c | 本巡回の主対象。以下の六lane、WBS137、P210草案の範囲を照合。 |
+| codex/returns/build-out/source-indexes/hammy-revenue-roadmap-wbs-137.md | 1acdfb40b13ca490ee803650445019cc5d31b18d | 保存blobは247行・46,434 bytes、SHA-256 5ba9240f8167eb8e68817bc64678e7800be03c86741f90ffd23e22f84a2da55a。保存内容のハッシュはP545記載と一致。元source fileは今回のworkspaceに存在せず、元ファイルとの直接byte比較・来歴は未確認。 |
+| codex/sessions/registry.md | 5b1700a3e4ee26a56ed146f3a3540740095e1e5f | P545登録内容が返却本文と一致。原票・job実行証跡を追加取得したとは記載していない。 |
+| operations/stability-ledger.md | d1a05fd788630c19085038bbe0383fd03470f93e | Git照合・WBS保管を安定実績へ算入しない記載を照合。 |
+
+### P545に列挙された六lane tupleの独立照合
+
+P545開始時cutoffに記録された各lane commitの親・変更path/blobをGit実体と照合し、blob内容の再hashも一致した。本文記載は文書範囲の確認であり、業務原票・売上実績の独立証明ではない。
+
+| Lane / commit | parent / path / blob（再hash一致） |
+|---|---|
+| HQ P551 5e0ac10b194b21675228d19439d4cf513653ee11 | parent d8389b41a6a5137c6675c0f949aee66737c4007b; codex/returns/hq.md / 34d65f1af35eb9bd541262210c8f4ff9c16b52dc |
+| B1–15 P561 c4f815880280b824f48c46f39da6f586338fc82c | parent 509c26313606878bde9632a9d9fa16c89f87c046; codex/returns/businesses-1-15.md / 04b1fcc79b4269109bddc7dd9b6ad823e7b8305f |
+| B16–50 P562 798d9060302c1e83a1684d3aed1673a2aeabbcd2 | parent f0f8e551c0d8f88fd5d4bbab6bedb0ef1f6b93e8; codex/returns/businesses-16-50.md / 142740bf98c7c4258bea183ddf6ff7523df5bf92 |
+| B51–100 alternate P608 7708ddd967ddde09f01c0c80c9c5f83d1cbc16ea | parent 971ebe9e0238c554049a68a2a398a56ae51ec63b; codex/returns/businesses-51-100.md / 32cd9c24416c7f71c71a2012a67bc25ac053f108 |
+| Commercial P552 63c696eeb7565b46cfacc9c09cae5047e117a077 | parent e0dbf0aa521f74585404e26984af53afa599c9be; codex/returns/commercial.md / 303b93aeef858760eb3034e44e2df7812df6d940 |
+| CORE P574 68210c6efd1b0299a2549f66dbfda0ae372d7539 | parent 11515c7815cb4e1305f459f202e38f6657c14a1d; codex/returns/core.md / ca19fae7a5b32a455384edf942f28ba1b7f3a787 |
+
+P545のP210説明草案については、P545が引用する二つの表記集合を同じBuild版 FINAL-v2.md 内の既存記録と比較した。開始cutoff集合（B1/B16 P214、代替B51/商業/CORE P216）と実読表集合（B1/B16/B51 P212、商業/CORE P214）の差は記録上存在し、P545草案は双方を併記し原因を推定していない。訂正原典は確認できず、P210は未解決のまま。
+
+### Clarify項目4 — 著者確認の宛先と質問
+
+Clarify返却02の原典 codex/clarify-unknowns@d07cf33023b5ab6ce59e307b4acc97acbb995cc8（commit parent ccc8589c4e5fc772719e2d57dea8f46864193343、subject Clarify fixed history branch and tip）を再確認した。返却者のGit author identityは hiroyu-ha。返却02 blob 5fdb5184cf707299728e1dd0c491df254c274f7a は不変。項目4本文は公開branch/tipを確認済み・「未取得なし」とする一方、末尾未取得リスト項目4はbranch名とtip確認をなお要求している。これが矛盾箇所。
+
+原典の公開branch一覧を追加測定すると、aibf-handoff-20261127 tip 4f72bab9b7389f6a0d242f4a01ab73cb4ef187c3、aibf-audit-20261130 tip 9d8c44308c0799571e99b783997457dfb8840329 は広告refとして見えた。公開refのtip観測とprivate/non-advertised ref全件のinventoryは別の範囲であり、後者は未取得。主repo・検索可能workspace・公開refに goal-reset/35 または goal-reset/36 の訂正本文/commit-message案は見つからなかった。依頼指示の /35 とP545が記す /36 の関係も未確認で、同一物として扱わない。
+
+**著者確認の具体化（下書きのみ、未送信）**
+
+- **確認先候補:** codex/clarify-unknowns の返却02作成者。Git commit d07cf330…のauthor identityは hiroyu-ha。GitHub上のissue/PR等の確認経路、現行担当者・連絡先が原典に指定されているかは未取得。宛先の確定や連絡はしていない。
+- **確認事項:** (1) 項目4本文の「未取得なし」は、列挙した公開branch/tipの確認だけを指すか。(2) private/non-advertised refsの全件inventoryは未取得として残す意図か。(3) 末尾項目4をその範囲に狭める訂正文案を承認するか、承認済みの訂正本文/commitを別に用意しているか。(4) 指示で挙げられた goal-reset/35 とP545記載の goal-reset/36 は別資料か。対象の正規本文・SHAまたはcommitを提示できるか。
+- **訂正文案:** 項目4本文を「2026-12-07時点に公開広告refでhandoff tip 4f72…とaudit tip 9d8c…を確認。private/non-advertised refsを含む全inventoryは未取得」とする。末尾の未取得項目4は「private/non-advertised refsを含む完全inventory。必要な原典はrepo管理者の全ref一覧」と改める。作成者の承認・原典がないため、本案を元返却へ適用しない。
+
+公開広告refの現先端は観測したが、private全ref inventory、元文書作成者の承認、訂正commitは未取得。項目4は未解決であり、PASS扱いにしていない。
+
+### 開始後に観測した別cutoff
+
+最初のHQ/Build/Clarify測定とは別に、後からlane先端も測定し、そのrefをfetchした。HQは開始値のまま。次の5 laneは先行しており、現在値としてSHAを記すが、本文・parent・path/blobは本巡回では読んでいない。
+
+| Lane | 後続測定先端（本文未読・未検証） |
+|---|---|
+| B1–15 | 86281d01abbc61be722d280f91af360f8a0f3e19 |
+| B16–50 | 7cc89e4b8bb2a56aad77af7383daaec6de90592e |
+| B51–100 alternate | 8c30ae445690ac82dd5dae14c9f6fe6d03a51b1f |
+| Commercial | afa02e262f3aaf1fd198270e954851678fe54124 |
+| CORE | c15027dcfae876f188416e61b15eada7f5da50fb |
+
+### 状態・未解決事項
+
+HQ518/519およびBuild cutoff ref記載差、P210 cutoff表不一致、Clarify項目4の文書矛盾は未解決のまま保持する。未取得を推測で補わず、判定変更・PASS格上げなし。
+
+STOP維持（B04限定部分解除の行為は今回実施せず）。HOLD50維持（保持者への照会は送っていない）。本作業はリポジトリ内の検証・記録のみで、請求文の送信・対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。
+
+**やりのこしたことは？（巡回553）** Clarify返却02作成者の確認・承認済み訂正文/commit、private/non-advertised refs全inventory、goal-reset/35と/36の出所・関係、P210 cutoff不一致の権威訂正、HQ518/519・Build cutoff ref差を解消する根拠、WBS137の元ファイルと原典来歴、月5万円/20万円入金・自動運用・労力10〜15%の証跡、後続5 lane本文の独立照合、owner/claim・業務原票・receipt/QA、B51通常lane、商業P386/tracker、Windows原票11群/CMD1020、既存7 jobの履歴・監査・独立照合・7日安定記録が残る。
