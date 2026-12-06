@@ -18315,3 +18315,46 @@ Build P556 `72350081a080e61346dd142e131aa5abb07c39c2` のcommit objectを再hash
 STOP・HOLD50維持（B04限定部分解除の行為なし）。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得は推測で補っていない。P210 cutoff表不一致、Clarify項目4、HQ/Build cutoff記載差は未解決。実入金と本人労力10〜15%の証跡も未確認。
 
 **やりのこしたことは？（巡回564）** 4レーンの画面本文を独立に再読すること。B51元タスク画面も未確認。事業16–50の後着先端 `3e7eb898...` はSHAのみで未検証。B04承認済み仕様・価格/owner/claim/QA、B20 custodian・U1/U2原票、B51通常lane・goal-reset/42・14件割当、P386のscope/tracker/audit/receipt/QA/入金証跡、COREのgoal-reset/34・Windows原票11群・CMD1020根拠、P210・Clarify項目4等の訂正原典は未取得・未解決。
+
+## 巡回565 — Build P557独立照合と各レーン先端
+
+### 前回564・開始時HQ先端
+
+巡回564完了報告SHA `710b73309bc1bdc245aa1caae1b757377fefb49e` は、作業開始時の `git ls-remote origin refs/heads/codex/hq-return` と一致した。巡回564節を実読し、P556のcommit・parent・本文・4 blobの再ハッシュ照合と画面独立再読が未解消である記録を確認した。Worked 4m、2026-12-07 03:45:56 JSTは前回報告値として記録。
+
+作業開始時に指定HQ refを再実測し、報告値との一致を確認してからfetchした。作業開始時のGit identityは `LPアトリエハマ <lpatorieham@gmail.com>`。fetch前に `git log --show-signature -1` で現HQ HEADのauthor/committerを確認した。暗号学的署名は検出されず、署名済みとは主張しない。
+
+### Build P557 — commit・parent・本文・変更blob
+
+構築557 `7d70f20d503412bc5cf92d85c8e9c6200ad8b0bc` のcommit objectを再hashし同SHAを確認した。parentはBuild P556 `72350081a080e61346dd142e131aa5abb07c39c2`。subjectは `Aggregate patrol 557 lane verification`、author/committerは指定identityと一致。`codex/returns/build-out/patrol-557.md` を実読した。本文はP556報告SHAとの一致、6レーンのcutoff、画面再読可否と未取得の業務証拠を区別し、Git記録が売上・入金・本人労力の実績を証明しないと明記する。依頼記載のWorked 3m48s・2026-12-07 03:31:49 JSTは独立実行ログで検証していない。
+
+変更4 pathのtree blob IDと各path内容の `git hash-object --stdin` 再hashが一致した。
+
+| 変更path | tree blob = 内容再hash | 結果 |
+|---|---|---|
+| `codex/returns/build-out.md` | `37745fb719006d2c2578c9a86bd7bdc616614040` | 一致 |
+| `codex/returns/build-out/patrol-557.md` | `89420ed58a9b505ee2f42bd17840d6d2fafe56b3` | 一致 |
+| `codex/sessions/registry.md` | `c32a27a857df53c7aecdc607549b222310a78eed` | 一致 |
+| `operations/stability-ledger.md` | `f7c4130bb12aeb9e0fbf10c30be3bb31f4ccaead` | 一致 |
+
+### 各レーン先端（SHAのみ・未検証）
+
+作業開始時に先端を `git ls-remote` で実測した。指示にある各レーン先端との完全SHA一致を確認し、その後fetchした。追加の本文・parent・path/blob検証はせず、SHAのみの観測として分離する。作業中の再測定でも値は変わっていなかった。
+
+| ref | 開始時・作業後SHA | 扱い |
+|---|---|---|
+| `codex/businesses-1-15-return` | `7ae4063edc8e82797199376bccb8a90e337a5b43` | SHAのみ・未検証 |
+| `codex/businesses-16-50-return` | `1b73a40794a03201cada4da314f558e7d204bd70` | SHAのみ・未検証 |
+| `codex/businesses-51-100-return` | `0dfb81dcea4f1d602d08baffb9f1f5589da3deda` | SHAのみ・未検証 |
+| `codex/commercial-return` | `83a12b0750b97ad2bb6fb2c2b4384cb558a142a0` | SHAのみ・未検証 |
+| `codex/core-return` | `0ff98885db2e6efff6894cce34a945b783c533ba` | SHAのみ・未検証 |
+
+Build `7d70f20d503412bc5cf92d85c8e9c6200ad8b0bc` は本巡回の独立検証対象、HQは作業開始時 `710b73309bc1bdc245aa1caae1b757377fefb49e`。push前の最終 `git ls-remote` で再確認し、SHAを更新する場合は本文を追わずSHA-only・未検証として扱う。
+
+### 4レーン画面の独立再読
+
+今回の画面確認でChrome/CDPの利用可能タブは0件であり、4レーン（事業1–15、事業16–50、商業、CORE）の元タスク画面を直接再読できなかった。従って前回562/563以降に残る4レーンの独立再読は未解消。過去の本部画面確認報告やGit返却本文を、今回の直接画面確認へ読み替えていない。B51元タスク画面も未確認のまま。
+
+STOP・HOLD50維持（B04限定部分解除の行為なし）。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致、Clarify項目4、HQ/Build cutoffの記載差は未解決。未取得情報を推測で補っていない。実入金と本人労力10〜15%の実績証拠も未確認。
+
+**やりのこしたことは？（巡回565）** 4レーンとB51の元タスク画面を独立に実読すること。今回SHAのみ記録した5レーンの返却本文・object検証。B04承認済み仕様・価格/owner/claim/QA、B20 custodian・U1/U2原票、B51通常lane・goal-reset/42・14件割当、P386 scope/tracker/audit/receipt/QA/入金証跡、CORE goal-reset/34・Windows原票11群・CMD1020根拠、P210・Clarify項目4およびHQ/Build cutoff差の訂正原典は未取得・未解決。
