@@ -19207,3 +19207,30 @@ Build commit `28d7f6ca7fd4ef24a48ece4a6b62cfd37d97a19a` のraw commit object再h
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回586）** B04価格・担当・権限の一次原票、各レーンの業務証拠とreceipt/QA、P210とClarify項目4の訂正原典、B51元タスクの独立画面/read log、同一取引IDの入金証跡と本人労力の作業ログを取得すること。
+
+## 巡回587 — Build P579独立照合
+
+### 前回586本文・開始時先端
+
+巡回586完了記録を実読した。報告SHA `38b3c3cde8fb0a9631ce4bc3185876864e5a17ab` は、今回開始時に `git ls-remote` で再測定した `codex/hq-return` 先端と40桁一致した。Build先端 `b8ec55c40da5da5eeae98545848f4d671f58689a` も依頼記載と一致し、実測後にfetchした。Git identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 構築579 — commit・parent・本文・変更path/blob
+
+Build commit `b8ec55c40da5da5eeae98545848f4d671f58689a` のraw commit object再hashは同SHA。parentはBuild P578 `28d7f6ca7fd4ef24a48ece4a6b62cfd37d97a19a`。subjectは `Aggregate patrol 579 lane returns`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。本文 `codex/returns/build-out/patrol-579.md` を実読し、P578本文と開始時cutoffの照合、6 laneの返却記録、B51元タスクの観測差および未取得の原票・収益証跡の記載を確認した。
+
+変更4 pathについて、commit treeのblob SHAとファイル内容から `git hash-object` で再計算した値は全件一致した。
+
+| path | tree blob SHA | 内容再hash | 結果 |
+|---|---|---|---|
+| `codex/returns/build-out.md` | `b64e7a29ef5717d97c402fd72e697715f65212d0` | `b64e7a29ef5717d97c402fd72e697715f65212d0` | 一致 |
+| `codex/returns/build-out/patrol-579.md` | `1f1f8fd049b1f8074769c7f72a11c176c111c4f3` | `1f1f8fd049b1f8074769c7f72a11c176c111c4f3` | 一致 |
+| `codex/sessions/registry.md` | `2845c8384bbdc779007f62067463da0f30a1541d` | `2845c8384bbdc779007f62067463da0f30a1541d` | 一致 |
+| `operations/stability-ledger.md` | `518de4c5f82f0899ed2e5a94fe5fa374808378a4` | `518de4c5f82f0899ed2e5a94fe5fa374808378a4` | 一致 |
+
+**前進:** 構築579のcommit object・parent・本文・変更4 path/blobを独立照合し、全項目の一致を確認した。P579に記載された部門返却の状態はBuild集約本文として確認したもので、個別の業務原票を新たに取得したものではない。
+
+**未取得・未解決:** B04価格・担当・権限の原票、各レーンの一次証拠・receipt/QA、P210 cutoff表不一致とClarify項目4の訂正原典、B51元タスク画面を独立裏付けるread log、同一取引IDの入金証跡、本人労力10〜15%の作業ログは未取得または未解決。収益実績・目標達成を確認していない。未取得は推測で補わない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回587）** B04価格・担当・権限の原票、各レーンの業務一次証拠とreceipt/QA、P210とClarify項目4の訂正原典、B51元タスクの独立画面/read log、同一取引IDの入金証跡と本人労力を示す作業ログを取得すること。
