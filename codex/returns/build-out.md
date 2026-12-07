@@ -3259,3 +3259,8 @@ B51元タスク画面は `Domain forbidden` で本文・日時・範囲を取得
 ## 巡回584 — 631分の6レーン照合
 
 前回583報告 `a590bc8f48476fb6fb9787d94ac1846c2dd29194` は開始時Build `git ls-remote` と一致。指定6件（HQ P590、B1–15 P600、B16–50 P601相当、B51代替P646相当、商業P591、CORE P613）の本文・parent・変更path/blob・commit/blob再hashを照合し、すべて一致した。B04/B20/P386/CORE等の原票、権限、receipt、収益・労力証拠は取得されず、P210 cutoff不一致とClarify項目4は未解決。B51画面の2026-12-05 23:37/P504観測は依頼者報告として記録し、独立再読との差は未解消。照合後の最終ls-remoteで6レーンが進行し、HQ `76bcd4af689dabe559dd30d00f117f42af3f370a`、1–15 `503fd97adb5f51ca2a772bcb65fc27324dc16efb`、16–50 `45ceafeddc242eb8779b1313537e1aa8e3c8ecf1`、代替 `a8c90cc098df365976241c28393bbce4bda260fb`、商業 `76ef8255ee6d5568109b0e285b137ddfba3a227f`、CORE `b57ec926318a09dff963e08725f1f8d167cff22b` をSHAのみ・本文未読・未検証で分離。STOP/HOLD50と判定維持。詳細：[巡回584](build-out/patrol-584.md)。
+
+
+## 巡回585 — 632分の6レーン照合
+
+前回584報告 `0101f704fda0fc0bbcad0ef6e7ebb09e5dc2fef2` は開始時Build `git ls-remote` と一致。P584でSHA-only分離した6 lane（HQ P591、B1–15 P601、B16–50 P602相当、B51代替P647相当、商業P592、CORE P614）の本文・parent・path/blob・commit/blob再hashを照合して集約。B04/B20/P386/CORE等の原票・権限・receipt、取引入金・本人労力証跡は未取得。P210、Clarify項目4、B51画面観測差は未解決のまま。読了後にHQ `e570dd558f14722403a6a651479237d6305c69d7` とB51代替 `72000f20ce875cd21d942a33d405783df5f2b918` が進み、SHAのみ・本文未読・未検証で分離。STOP/HOLD50・判定維持。詳細：[巡回585](build-out/patrol-585.md)。
