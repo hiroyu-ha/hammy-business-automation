@@ -3269,3 +3269,8 @@ B51元タスク画面は `Domain forbidden` で本文・日時・範囲を取得
 ## 巡回586 — 633分の6レーン照合
 
 前回585報告 `c60a1e8127747f3e7a17144345f2d655c6a55298` は開始時Build `git ls-remote` と一致。HQ P592、事業1–15 P602、事業16–50 P603相当、代替P648相当、商業P593、CORE P615の本文・parent・path/blob・commit/blob再hashを照合し、すべて一致。代替の完全SHA `72000f20ce875cd21d942a33d405783df5f2b918` はP648 commit、本文中の `a8c90cc…` はP647 parentで、連続する別commitとして整合。P603相当のGit commit日時は11:59:50 JSTだが本文に完了表示時刻/Workedなし。Drive更新時刻とは別種の記録で、時刻差の根拠は未取得。P210/Clarify4/B51観測差は未解決。読了後にHQ `247fbe042dc9d76354644d03816d6b1d8048c2ba`、1–15 `7c97ba75abd3dbfedb1ddfa3b261ca1c227e79ed`、16–50 `88120b2eccb79ec1a505891805aabda88a0d9e12`、代替 `d59a618c34f388cd5fb02cc7a3e56cbacb70cff0`、商業 `92c5129c0f5c09e89d47d8edc472e2d2fa6b7072`、CORE `62dc326761c096822798f6171aa39c4ecab24131` が進行し、SHAのみ・本文未読・未検証で分離。STOP/HOLD50・判定維持。詳細：[巡回586](build-out/patrol-586.md)。
+
+
+## 巡回587 — 634分の6レーン照合
+
+前回586報告 `a0d36c1be49e75bd293f60e7406ec23630b42fe8` は開始時 `codex/build-out` のls-remoteと一致。指定6返却を本文・parent・変更path/blob・commit/blob再hashで照合し一致した。商業P594の変更pathは `codex/returns/commercial.md`。代替P648の正しいSHAは `72000f20ce875cd21d942a33d405783df5f2b918` で、P647 parent `a8c90cc…` とは別commit。P649本文が記す別の転記差は、以前の末尾表記で `f` が欠けたもの。B16–50 P604相当は画面表示報告12:00:08/Worked 5m12sとP603本文11:40頃/未計測が不一致。Git commit時刻11:59:50は独立完了記録でなく、完了時刻・Workedの根拠は未取得。P210、Clarify4、B51観測差、業務原票・権限・receipt/QA、売上と労力証跡は未解決/未取得。最終ls-remoteではHQ `0ae039344a0ccc79e6135f19079c2955262424c5`、1–15 `3b3a354e76e6f641b78afab66a6f7614be664917`、16–50 `94e6874cdfe96a67714f9803b623b3d7319e6a99`、代替 `6bd0d49c9a3dd21e814458f73b24dc11163e4220`、商業 `cdf0a294512292a8e5c3734eb32f65f68fa15c0b` が進行。本文は未読・未検証としてSHA-only分離し、CORE `62dc326761c096822798f6171aa39c4ecab24131` は不変。STOP/HOLD50・判定維持。詳細：[巡回587](build-out/patrol-587.md)。
