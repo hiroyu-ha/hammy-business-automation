@@ -18469,3 +18469,23 @@ v42には別の `U1:X151` / QA_NATIVE `P1332:Z1363` のFORMULA検収（30/30一�
 **前進・停止点:** 609のv76識別を原典本文で再確認したが、責任者・権限・canonical指定・B20 key・U1/U2原票の取得状態は変わらず未取得。照会案は下書きのみで送信していない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、ChatGPT定期ジョブ変更なし、判定変更・PASS格上げなし。P210 cutoff不一致とClarify項目4は訂正原典なしで未解決。
 
 **やりのこしたことは？（巡回610相当）** Custodianの任命実名・担当ID・権限・照会先、canonical locator/revision/cutoff、承認済みB20 row/key、U1/U2原典一式と取得担当・原本・receipt、同一取引IDの着金証跡は未取得。照会先未特定で草案未送信。P210 cutoff不一致とClarify項目4も未解決。
+
+## 巡回611相当 — 原典取得可否の再確認
+
+- **開始時先端・610本文の照合:** 開始時 git ls-remote origin refs/heads/codex/businesses-16-50-return は 84113584d4edb934e8eb922e7e1e76cddb58595e で、610報告SHAと一致。fetch後HEADも一致した。610コミット親 92654e4b5568ab24c303f13f6b64d4135d9e3626、path codex/returns/businesses-16-50.md、blob a321a70947bfc20921e2501d4659544946638ed5、subject Record patrol 610 source availability review、署名状態N。identity LPアトリエハマ <lpatorieham@gmail.com>。
+- **610本文の実読:** v76は匿名・非本番待ち日数QAであり、row_8等はテスト行ラベルで承認済みB20 keyではないと記録。Custodian、正本、B20 crosswalk、U1/U2原票等は未取得のまま。
+- **資料再取得と差分:** HQ MASTER DELTA v42（Drive ID 1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc、更新2026-12-07T03:47:23.802Z）、16–50 MASTER_INDEX v100（Drive ID 1b0XgktgY4Oyg_uFLD3zv10WcfwotuJTc、更新2026-12-07T00:00:49.486Z）、事業20待ち日数ネイティブ検収v76（Drive ID 1344rEK5WPaVQu380YBOiah32zkMdxazz8L7aQosTFow、更新2026-12-06T23:59:07.428Z）を再取得。これらのmetadata更新時刻は前回記録から変化なし。v42本文にcustodian/台帳管理者の語や任命原典は見つからず、v100は研究権限のみ・現claim新証拠なし等の記載、v76は匿名QA/owner-claim未取得の採用条件を維持。新しい担当任命・安定key・U1/U2 source registerの証拠なし。U1:X151は引き続きセル範囲表記。
+- **限定検索:** Drive「B20 custodian appointment」0件、「U1 U2 B20 original source」はHQ v42のみ。Gmail限定検索「B20 + custodian/owner-claim」「U1 + U2 + 事業20」は各0件・次ページなし。事業進捗ダッシュボード「入力」tab A1:O1065/P1:AC1065でB20/事業20を4検索し、全検索で1065行・一致0・切捨てなし。接続済みサービスと指定範囲に限る結果で、別tab/台帳全体の不存在は結論しない。
+
+| 取得対象 | 611取得判定 | 不足 |
+|---|---|---|
+| Custodian正式実名・担当ID・権限・照会経路 | Not retrieved / UNKNOWN | 任命・担当割当・権限規程・正式窓口の原典なし。 |
+| Canonical locator/revision/cutoff | Not retrieved / UNKNOWN | 承認済み正本、適用版/cutoffの原典なし。 |
+| B20 row/key・承認crosswalk | Not retrieved / UNKNOWN | v76の匿名QA行ラベルは承認keyではない。承認済みcrosswalkなし。 |
+| U1/U2正式名称・期間・原票ID・格納先・担当/権限 | Not retrieved / UNKNOWN | source register、個別locator、担当/権限割当なし。 |
+| U1/U2原本/native export・receipt | Not retrieved / UNKNOWN | 原本・receipt未取得。 |
+| 同一取引IDの月5万円/月20万円入金証跡 | Not retrieved / UNKNOWN | 対象事業の受注から着金までを結ぶ証跡なし。 |
+
+**前進・停止点:** 原典再取得と限定検索の今回範囲では状態変化を示す証拠なし。取得可否は全項目Not retrieved / UNKNOWN。本番接続前提は未閉鎖。照会案は下書きのみで未送信。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、ChatGPT定期ジョブ変更なし、判定変更・PASS格上げなし。P210 cutoff不一致とClarify項目4は未解決。
+
+**やりのこしたことは？（巡回611相当）** Custodian情報、canonical locator/revision/cutoff、承認済みB20 row/key、U1/U2原典・担当/権限・原本/receipt、同一取引IDの入金証跡は未取得。照会先未特定で下書き未送信。P210 cutoff不一致とClarify項目4も未解決。
