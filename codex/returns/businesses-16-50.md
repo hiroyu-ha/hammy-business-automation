@@ -18821,3 +18821,26 @@ v42には別の `U1:X151` / QA_NATIVE `P1332:Z1363` のFORMULA検収（30/30一�
 **前進・停止点:** 指示不成立の懸念に対し、626本文を返却ファイルから再読して開始先端と照合した上で、v42/v101・シート・限定Drive/Gmail検索を再確認。取得状態を変える原票はなく、シート変更・外部送信・定期ジョブ操作なし。STOP・HOLD50維持、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4も未解決。
 
 **やりのこしたことは？（巡回627相当）** Custodian正式情報、canonical locator/revision/cutoff、承認済みB20 key/crosswalk、U1/U2原票・担当/権限・原本/receipt、同一取引IDの入金証跡は未取得。E15/U15修正には現owner claim・実行権限・承認key・範囲合意が必要。613番号差、P210 cutoff表不一致、Clarify項目4も未解決。照会は未送信。
+
+## 巡回628相当 — 原典取得可否・事業20表示差の再確認
+
+- **開始時先端・627完了との照合:** 前回627相当完了本文を本返却ファイル末尾から実読し、報告SHA `ac465d3b2d50d7b71f9c276cbf342a611f4f4e9e` を確認。開始時 `git ls-remote origin refs/heads/codex/businesses-16-50-return` は同じ `ac465d3b2d50d7b71f9c276cbf342a611f4f4e9e` で指示記載値とも一致した。fetch後HEADも同値。前回コミット件名 `Record patrol 627 source availability and display gate`、親 `a6fecb7aaac656f7eb4646f3b3d22229391e4f9f`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`。作業開始時に同identityを設定。
+- **HQ原典の更新確認:** HQ MASTER DELTA v42（Drive ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`）のrevision一覧で最新は `493`（`2026-12-07T08:45:24.377Z`、JST 17:45:24頃）、Drive metadata modified `2026-12-07T08:45:24.689Z`。rev493本文753,615文字を取得。`custodian`、`台帳管理者`、`担当ID`は各0件。B20等の言及は履歴上あるが、rev493末尾の新しいHQ記録は別案件であり、事業20のnamed owner/claim、実行権限、承認keyまたは配備承認を示す追加証拠ではない。部門MASTER_INDEX v101（ID `1fKklaRp8PBX467zDXI4qkqy1MWlSdFcZ`）のmodified時刻は前回確認と同じ `2026-12-07T06:08:55.779Z`。Drive検索「事業20 custodian 台帳管理者」は0件。「B20 U1 U2 原票」は既存HQ/他レーン資料が返ったが、custodian任命台帳・B20 source register・U1/U2原票として確定できる専用原典は未発見。接続Gmailの事業20/B20/custodian/U1/U2検索は0件。これは接続先と検索範囲での結果であり、未接続先に資料が存在しないとの断定ではない。
+- **実シート照合:** 「事業進捗ダッシュボード」（ID `1-GZKgzsssMqKcKkQQQM6GpXBkHB34zm5e6VyUdjajIw`）metadata modified `2026-12-06T02:48:37.294Z`、入力タブgridは1,065行。`事業別進捗!E15`は現値 `386567 面談再予約条件更新・適合枠なし`、`F15`は「先方待ち」、`G15`は`2026/11/29`、`U15`は345行由来の旧備考を表示。E/F/G/Uの式は入力A3:P2065をB15で絞りA列降順先頭を選択し、同日行の明示的tie-breakはない。式の参照終端2065と実grid終端1065も不一致。入力345は386567の旧枠変更条件、入力346は同一386567の「旧面談取消済・再予約未成立」。346備考はHQ既存取消完了画面・取消通知とCalendar cancelledを記録し、再予約・取引連絡は未成立としている。入力347は別取引388328/385015。したがってE15/U15は346行の取消後状態を反映せず旧345行表示のまま。シートに読取以外の変更はしていない。
+- **取得可否・配備判断:** Custodian正式実名・担当ID・権限・照会経路、canonical locator/revision/cutoff、承認済みB20 row/key/crosswalk、U1/U2各正式名称・期間・原票ID・格納先・取得担当/権限・原本/receipt、同一取引IDの入金証跡はすべて **Not retrieved / UNKNOWN**。`U1:X151`はセル範囲で原票IDではない。Drive owner表示はファイル所有権でありcustodian任命の証拠ではない。E15/U15の本番修正配備は**不可・未承認**。現owner claim、実行権限、承認key/crosswalk、適用範囲合意が未確認で、参照範囲にも不一致がある。よって候補式の配備・本番シート編集はしていない。
+- **613見出し番号差:** commit `bf8571451e927c63346ae4b2421c171e3eab2127` を再確認。parent `ee6f0b27ff4be5f191b58695f4c6a874dc2b2d50`、subject `Clarify patrol 612 sheet search scope`、返却ファイル差分は2行追加。履歴に独立した同レーン巡回613完了見出しを確認できないため、推測で訂正せず未解決を維持。
+
+| 項目 | 628相当の判定 |
+|---|---|
+| Custodian正式実名・担当ID・権限・照会経路 | Not retrieved / UNKNOWN |
+| Canonical locator/revision/cutoff | Not retrieved / UNKNOWN |
+| 承認済みB20 row/key/crosswalk | Not retrieved / UNKNOWN |
+| U1/U2正式原票・期間・担当/権限・格納先・原本/receipt | Not retrieved / UNKNOWN（`U1:X151`はセル範囲） |
+| 同一取引IDの入金証跡 | Not retrieved / UNKNOWN |
+| E15/U15修正配備 | 不可・未承認。345行由来の旧表示と346行の取消済・再予約未成立が併存し、claim・権限・key・範囲合意なし |
+| 613見出し番号差 | 未解決・訂正不可。同レーン独立613原文なし |
+| P210 cutoff表不一致／Clarify項目4 | 未解決 |
+
+**前進・停止点:** v42の新revision 493を特定し、その本文・v101 metadata・実シート・限定Drive/Gmail検索を照合したが、必要な責任者/原票/承認を変える根拠は取得できなかった。状態は未取得のまま証跡を更新。照会送信、対外送信、応募、投稿、納品、本番シート編集、定期ジョブ変更、判定変更/PASS格上げは行っていない。STOP・HOLD50維持。
+
+**やりのこしたことは？（巡回628相当）** Custodian正式情報、canonical locator/revision/cutoff、承認済みB20 key/crosswalk、U1/U2原票と担当/権限/原本/receipt、同一取引IDの入金証跡は未取得。E15/U15配備には現owner claim・実行権限・承認key/crosswalk・範囲合意と参照範囲の解消が必要。613見出し番号差、P210 cutoff表不一致、Clarify項目4も未解決。照会は未送信。
