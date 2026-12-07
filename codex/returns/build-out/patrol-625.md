@@ -62,3 +62,17 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側
 - P210 cutoff表不一致、Clarify項目4訂正原典、事業16–50 P613見出し差の一次根拠は未取得。
 - B51元タスク独立read log、業務一次原票・権限・receipt/QA、商業P386承認/取引証跡、同一取引ID入金、本人労力の一次証跡は未取得/UNKNOWN。
 - 読了後に進んだB51代替 `26bb1d668218cd20db08e24253a24e60d284e65d` はSHAのみ確認、本文未読・未検証。
+
+## 初回push後の追加ref前進（SHAのみ）
+
+2026-12-07 21:xx JST頃のpush後 `git ls-remote` ではBuild `a82a341d1ac62116cea7e76a23e7fd647f2bb6b0` と一致。HQ、商業、COREが読了時のcutoffからさらに進んだ。本文・commit・parent・path/blobには触れず、SHA-only・未読・未検証として次巡回へ分離する。B1–15、B16–50、B51代替は直前測定値から変化なし。
+
+| ref | push後SHA | 状態 |
+|---|---|---|
+| `codex/build-out` | `a82a341d1ac62116cea7e76a23e7fd647f2bb6b0` | push先端と一致 |
+| `codex/hq-return` | `3a28f8409483068179f33c50d8637c0a135fc8a3` | SHAのみ・本文未読・未検証 |
+| `codex/businesses-1-15-return` | `fee3de465245f7bcfa6596463893b8edbf2cf49d` | 変化なし |
+| `codex/businesses-16-50-return` | `c028ae3b1f0959541f58555de695b273ea82bfe0` | 変化なし |
+| `codex/businesses-51-100-return` | `26bb1d668218cd20db08e24253a24e60d284e65d` | SHAのみ・本文未読・未検証のまま |
+| `codex/commercial-return` | `532aa3fad1568b1258d234ddf7d1e16140af861d` | SHAのみ・本文未読・未検証 |
+| `codex/core-return` | `b81be3294106af7a679c5c68f9ae79197ee91ca2` | SHAのみ・本文未読・未検証 |
