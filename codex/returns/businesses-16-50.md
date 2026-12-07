@@ -18330,3 +18330,24 @@ v42には別の `U1:X151` / QA_NATIVE `P1332:Z1363` のFORMULA検収（30/30一�
 **前進・停止点:** HQ v42の更新後本文を再取得し、入力タブの既知2範囲を全行走査した結果を追加したが、要求された責任者・正本・B20識別子・U1/U2原票は依然未取得で、事業20本番接続の前提は未閉鎖。次に必要なのは、任命されたHQ custodianの実名/担当ID/権限と公式照会先、owner/claimの現行原票、承認済みcanonical locator/revision/cutoffおよび安定key crosswalk、U1/U2 source register（名称・対象期間・原票ID・格納先・取得担当/権限）とnative original/receipt。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。未取得は推測で補完していない。
 
 **やりのこしたことは？（巡回603相当）** Custodian実名・担当ID・権限・照会経路、canonical locator/revision/cutoff、承認済みB20 row/key crosswalk、U1/U2の正式名称・期間・原票ID・格納先・担当/権限・原本・receiptは未取得。照会宛先未特定のため社内照会案は未送信。対象事業の月5万円/月20万円の入金証跡も未確認。P210 cutoff表不一致とClarify項目4は未解決。
+
+## 巡回604相当 — 取得可否と603時刻差の照合
+
+- **開始時先端・603本文の照合:** 開始時 git ls-remote origin refs/heads/codex/businesses-16-50-return は d1ea27c2b5a3d35b2b60a2a31744d5c8c1ca5e0f。本部記載の603 push後SHAと一致し、その後fetchしたHEADも一致した。603コミットは親 45ceafeddc242eb8779b1313537e1aa8e3c8ecf1、対象path codex/returns/businesses-16-50.md、blob b4cbba4648c5b53c102f819259c981ae85ad4633、subject Record patrol 603 source retrieval check、committer時刻 2026-12-07T11:59:50+09:00。603本文の確認に加え、同コミットの時刻メタデータを参照した。
+- **603の時刻表記差:** 本部提示の画面表示は 2026-12-07 12:00:08 JST、Worked表示は 5m 12s。603返却本文末尾の前回報告は「2026-12-07 11:40 JST頃」「Worked時間は計測していない」と記しており、画面表示情報の転記漏れ/誤記がある。コミットのcommitter時刻 11:59:50 JST は画面表示時刻の18秒前であり、コミットがその表示時刻近傍に作成されたこととは整合するが、実作業完了時刻やWorked計測の独立証跡ではない。したがって「11:40 JST頃」を実完了時刻として裏づける根拠はなく、603の実完了時刻そのものを原記録なしに確定・書換えはしない。今回訂正できるのは、604記録上、Worked表示が5m12sだったとの提示と、603報告が11:40頃/未計測としていた不整合を明示することまで。
+- **原典・取得可否の再確認:** HQ MASTER DELTA v42（Drive ID 1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc、更新 2026-12-07T02:44:42.730Z）と16–50 MASTER_INDEX v100（Drive ID 1b0XgktgY4Oyg_uFLD3zv10WcfwotuJTc、更新 2026-12-07T00:00:49.486Z）を再取得。v42内の「custodian」「台帳管理者」文字列は見当たらず、owner/claimは現行owner/claim未取得等の文脈であり、担当任命原典ではない。v100も研究権限のみ、現claim新証拠なし、事業20の所要既知9件/未計測31件・全体UNKNOWN、本番配備/実取引/GOAL追加PASS各0との記載を維持する。関連Drive検索 B20 custodian appointment は0件、U1 U2 B20 original source はHQ v42のみ。Gmail限定検索 "B20" (custodian OR "owner-claim") と "U1" "U2" "事業20" は各0件・次ページなし。これらは接続サービスの限定検索であり、全保管場所の不存在証明ではない。
+- **既知表の再確認:** 事業進捗ダッシュボード（Spreadsheet ID 1-GZKgzsssMqKcKkQQQM6GpXBkHB34zm5e6VyUdjajIw）「入力」タブの A1:O1065 / P1:AC1065 は各検索語「B20」「事業20」で一致0件。R3:X1065の「20」一致は既存の他事業等を含む一般数字一致で、B20 row/key証拠にしない。U1:X151 はセル範囲表記のまま。
+
+| 取得対象 | 604判定 | 状態・不足 |
+|---|---|---|
+| Custodian実名・担当ID・権限・正式照会経路 | 未取得 / UNKNOWN | 任命・担当割当・権限規程/公式窓口の原典なし。照会先未特定、草案は未送信。 |
+| Canonical locator/revision/cutoff | 未取得 / UNKNOWN | 承認済み正本と適用版/cutoffの指定原典なし。 |
+| B20 row/key・承認crosswalk | 未取得 / UNKNOWN | 指定入力tab範囲内で文字一致なし。40/40表示対応は安定keyではなく、別tab/台帳も未確認。 |
+| U1/U2正式名称・期間・原票ID・格納先・担当/権限 | 未取得 / UNKNOWN | source register/個別原票locator・責任者割当なし。 |
+| U1/U2原本/native export・receipt | 未取得 / UNKNOWN | 取得できず。 |
+| 対象事業の月5万円/月20万円入金証跡 | 未取得 / UNKNOWN | 同一取引IDで受注から着金まで結ぶ証跡を確認できず、達成扱いにしない。 |
+| 603の完了時刻/Worked実測 | 原記録なし / 未確定 | 本部提示画面表示は12:00:08 JST・Worked 5m12s。603本文は11:40頃・未計測と記した。commit時刻11:59:50 JSTは近接するが作業終了/所要時間の証明ではない。 |
+
+**前進・扱い:** 603の相反する時刻表記をcommit時刻と画面表示情報に照らし、11:40頃を実完了時刻として裏づけできないと特定した。履歴を遡及改変せず、表示時刻とWorked表示は本部提示値としてこの追補に正確に記録する。実際の完了・Worked原記録は未取得。原典取得項目は今回も未取得で、本番接続前提は未閉鎖。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、ChatGPT定期ジョブ変更なし、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。
+
+**やりのこしたことは？（巡回604相当）** Custodianの実名・担当ID・権限・照会経路、canonical locator/revision/cutoff、承認済みB20 row/key、U1/U2原典・担当・原本・receipt、入金証跡は未取得。照会案は下書きのみで未送信。603の正確な作業完了時刻とWorked原記録も未取得で、11:40頃を事実として訂正する根拠はない。P210 cutoff表不一致とClarify項目4は未解決。
