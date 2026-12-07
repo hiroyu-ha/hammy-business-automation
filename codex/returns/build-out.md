@@ -3336,3 +3336,9 @@ P596 Build report `2a28ebc499229e9e791c64acf8c0219f1e275810` matched initial ls-
 ## 巡回603 — 650分6レーン集約
 
 前回602報告 `028de74e03e224992c0d22e626a9c266edfe160f` は開始時Build ls-remoteと一致。HQ P609、事業1–15 P619、16–50 P620相当、B51代替P665相当、商業P610、CORE P632の本文・parent・path/blob・commit/blob再hashは全件一致。602でSHA-onlyだった代替本文を今回照合し状態解消。P210/Clarify4、P386、B16–50 P613番号差、B51元タスクread log、一次原票・権限・receipt/QA・取引入金・労力証跡は未解決/Not retrieved。読了後の先端移動なし。STOP/HOLD50維持、対外送信・job・判定/PASS変更なし。詳細：[巡回603](build-out/patrol-603.md)。
+## 巡回604 — 651分6レーン集約
+
+前回603報告 `c396e8736e3690505e3b95f18986470bee1398df` は開始時Build ls-remoteと一致。HQ P610、事業1–15 P620、16–50 P621相当、B51代替P666相当、商業P611、CORE P633の本文・parent・path/blob・commit/blob再hashは全件一致。代替の開始時ref/canonical commit SHAは `c4ae3ae4f47b824177a235f449e37c5528eba09b` と確認。依頼された画面側の異なる全文SHA・captureは未取得のため、Gitの正値は確定したが転記差の発生箇所は未特定。読了後の先端移動なし。P210/Clarify4等は未解決。STOP/HOLD50維持、対外送信・job・判定/PASS変更なし。詳細：[巡回604](build-out/patrol-604.md)。
+## 巡回604 — 651分6レーン集約
+
+前回603報告 `c396e8736e3690505e3b95f18986470bee1398df` は開始時Build ls-remoteと一致。HQ P610、事業1–15 P620、16–50 P621相当、B51代替P666相当、商業P611、CORE P633の本文・parent・path/blob・commit/blob再hashは全件一致。代替の開始時ref/canonical commit SHAは `c4ae3ae4f47b824177a235f449e37c5528eba09b` と確認。画面報告値と一文字差の申告はあるが、画面側の完全SHA/captureが未取得のためGit側の正値は確定したものの転記差の発生箇所は未特定。読了後Build以外の6レーンが進み、後着SHAは本文未読・未検証で分離。P210/Clarify4等は未解決。STOP/HOLD50維持、対外送信・job・判定/PASS変更なし。詳細：[巡回604](build-out/patrol-604.md)。

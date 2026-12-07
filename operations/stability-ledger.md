@@ -3048,3 +3048,9 @@ HQ P608、事業1–15 P618、16–50 P619相当、B51代替P664相当、商業P
 ## 巡回603 — 650分6レーン照合
 
 HQ P609、事業1–15 P619、16–50 P620相当、B51代替P665相当、商業P610、CORE P632の本文・parent・path/blob・commit/blob再hashを照合し全件一致。602でSHAのみ・本文未読だった代替refは本文確認済み。読了後の先端移動なし。原票・権限・receipt/QA・取引入金・本人労力証跡は追加なし。P210/Clarify4、P386、P613番号差、B51独立read logは未解決。STOP/HOLD50維持、対外送信/job/判定/PASS変更なし。詳細：`codex/returns/build-out/patrol-603.md`。
+## 巡回604 — 651分6レーン照合
+
+HQ P610、事業1–15 P620、16–50 P621相当、代替P666相当、商業P611、CORE P633を本文・parent・path/blob・commit/blob再hashで照合し全件一致。代替refのGit側canonical SHA `c4ae3ae4f47b824177a235f449e37c5528eba09b` はcommit object再hashでも一致。画面側の完全SHA/captureは未取得で転記元までは特定できず。読了後の先端移動なし。P210/Clarify4、P386、P613差、B51 read log、原票等は未解決。STOP/HOLD50維持、対外送信/job/判定/PASS変更なし。詳細：`codex/returns/build-out/patrol-604.md`。
+## 巡回604 — 651分6レーン照合
+
+HQ P610、事業1–15 P620、16–50 P621相当、代替P666相当、商業P611、CORE P633を本文・parent・path/blob・commit/blob再hashで照合し全件一致。代替refのGit側canonical SHA `c4ae3ae4f47b824177a235f449e37c5528eba09b` はcommit object再hashでも一致。画面側の全文SHA/captureは未取得で転記差の具体的発生箇所は未特定。読了後Build以外の6レーンが前進し、SHAのみ・本文未読・未検証として分離。P210/Clarify4、P386、P613差、B51 read log、原票等は未解決。STOP/HOLD50維持、対外送信/job/判定/PASS変更なし。詳細：`codex/returns/build-out/patrol-604.md`。
