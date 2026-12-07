@@ -19234,3 +19234,30 @@ Build commit `b8ec55c40da5da5eeae98545848f4d671f58689a` のraw commit object再h
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回587）** B04価格・担当・権限の原票、各レーンの業務一次証拠とreceipt/QA、P210とClarify項目4の訂正原典、B51元タスクの独立画面/read log、同一取引IDの入金証跡と本人労力を示す作業ログを取得すること。
+
+## 巡回588 — Build P580独立照合
+
+### 前回587本文・開始時先端
+
+巡回587完了本文を実読した。前回報告SHA `8a5915a2aba9cb842ea1300e14f256b54d26a622` は今回開始時の `git ls-remote` による `codex/hq-return` 実測値と40桁一致した。Build先端 `ad9816174709cc608810a3d56e7ad33b474fb25e` も依頼記載と一致し、実測後に両refをfetchした。Git identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 構築580 — commit・parent・本文・変更path/blob
+
+Build commit `ad9816174709cc608810a3d56e7ad33b474fb25e` のraw commit object再hashは同SHA。parentはBuild P579 `b8ec55c40da5da5eeae98545848f4d671f58689a`。subjectは `Aggregate patrol 580 lane changes`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。本文 `codex/returns/build-out/patrol-580.md` を実読し、P579本文との照合、開始cutoff後の3返却差分と最終cutoff、B51元タスクの観測差、原票・収益証跡未取得の区分を確認した。
+
+変更4 pathのcommit tree blob SHAと、ファイル内容から `git hash-object` で再計算した値は全件一致した。
+
+| path | tree blob SHA | 内容再hash | 結果 |
+|---|---|---|---|
+| `codex/returns/build-out.md` | `f4fb71c56049ceb4b49167e6ef706c8184311d0f` | `f4fb71c56049ceb4b49167e6ef706c8184311d0f` | 一致 |
+| `codex/returns/build-out/patrol-580.md` | `1c30d0b5d171cc44df20d0de7b78fb5c514baa3a` | `1c30d0b5d171cc44df20d0de7b78fb5c514baa3a` | 一致 |
+| `codex/sessions/registry.md` | `df13d246bbc49e7b763011eb1e71957f6312e09e` | `df13d246bbc49e7b763011eb1e71957f6312e09e` | 一致 |
+| `operations/stability-ledger.md` | `ef4eaad2c932b851778aed30da2c4113856e74d9` | `ef4eaad2c932b851778aed30da2c4113856e74d9` | 一致 |
+
+**前進:** 構築580のcommit object・parent・本文・変更4 path/blobを独立照合し、全項目の一致を確認した。
+
+**未取得・未解決:** P580本文にあるB04価格決裁・担当・権限、B20/B51通常レーン/商業P386/COREの業務原票とreceipt、P210 cutoff表不一致とClarify項目4の訂正原典、B51元タスク画面の独立read log、同一取引IDの入金証跡、本人労力10〜15%の作業ログは未取得または未解決。月5万円/月20万円の入金実績は確認していない。未取得は推測で補わない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。mainへの直接pushなし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回588）** B04、B20、B51通常レーン、商業P386、COREの一次原票・権限・receipt、P210とClarify項目4の訂正原典、B51元タスク独立read log、同一取引IDの入金証跡と本人労力記録を取得すること。
