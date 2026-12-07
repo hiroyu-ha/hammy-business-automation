@@ -3409,3 +3409,5 @@ Push後の最終測定でHQ `1cea8a930d7dd9553636402113c202474d04291b` への前
 ## 巡回615 — 662分6レーン集約
 
 開始時Build `f96cc0001640a6e2934721ecfaec03cdbdacb1d0` は実測ls-remote・fetch後HEADと一致。依頼cutoffの6 laneも開始時実測と一致し、本文・parent・path/blob・commit/blob再hashを照合して全件一致。読了後に事業1–15 `65010561eb527e75572fcd1475232423d3b7b686` とB51代替 `ef27717ef386dad94df1322d1cb4d16827de88e6` へ前進、SHA-only・本文未読・未検証で分離。P613本文/SHA対応は未解決。実在する集約commitは `3dab5fb5229ce241b1543faaf92e82b7d801f56c`（申告された`…d891f56c`はobjectなし）。`95e01…`は巡回612後着ref記録で独立P613完了本文ではない。B16前回差は`ed296…`→直接子`25df…`の親子関係で、今回cutoffは指定値と実測値が一致。P210/Clarify4等と原票・権限・receipt・収益/労力証跡は未解決/Not retrieved/UNKNOWN。STOP/HOLD50、対外送信・job変更・判定/PASS変更なし。詳細：[巡回615](build-out/patrol-615.md)。
+
+巡回615 push後の `git ls-remote` はBuild `87e9854745c6a473d95374979d7f5f6a549750a5` と一致。さらにHQ `05993130a240c19a37038ab447d1e79659694b86`、B16–50 `f349c89630d85cf5528d4f9b8750e4596320bc8f`、商業 `138ae879b29f35c7bad240b21983b8eb4c718ca7`、CORE `a48c9b96e2325a41378540bac1149a089c6c7dc3` へ前進を確認し、いずれもSHA-only・本文未読・未検証として分離。1–15 `65010561eb527e75572fcd1475232423d3b7b686` とB51代替 `ef27717ef386dad94df1322d1cb4d16827de88e6` もSHA-onlyのまま。詳細：[巡回615](build-out/patrol-615.md)。

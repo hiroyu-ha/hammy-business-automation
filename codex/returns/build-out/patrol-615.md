@@ -52,3 +52,14 @@ Raw commit objects were rehashed (`git cat-file commit | git hash-object -t comm
 STOP/HOLD50維持。外部送信・応募・投稿・納品なし。ChatGPT定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致、Clarify項目4、P613独立本文/SHA対応、事業16–50見出し番号差、B51独立read log、B04/P386/CORE原票・権限・receipt、同一取引ID入金、本人労力の一次証拠は未解決またはNot retrieved/UNKNOWN。
 
 **やりのこしたことは？** 後着B1–15・代替refの本文照合、P613独立完了本文と正規SHAの取得、P210/Clarify4の原典、B16 P613差の根拠、B51独立read log、B04/P386/COREの原票・権限・receipt、入金と労力の取引証跡取得。
+
+## push後の先端測定（SHA-only）
+
+push後の `git ls-remote` でBuild `87e9854745c6a473d95374979d7f5f6a549750a5` を確認。直前の読了後測定からさらに以下が進行していた。各後着本文は今回未読・未検証。
+
+- 経営HQ: `05993130a240c19a37038ab447d1e79659694b86`
+- 事業16–50: `f349c89630d85cf5528d4f9b8750e4596320bc8f`
+- 商業: `138ae879b29f35c7bad240b21983b8eb4c718ca7`
+- CORE: `a48c9b96e2325a41378540bac1149a089c6c7dc3`
+
+B1–15 `65010561eb527e75572fcd1475232423d3b7b686` とB51代替 `ef27717ef386dad94df1322d1cb4d16827de88e6` は先の読了後測定から不変だが、cutoff本文照合対象より後着のためSHA-only・未読・未検証を維持する。Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` とmain `a1644a1d8de6782ea75cea07f8a26602598bc80d` は測定時点で不変。
