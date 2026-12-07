@@ -20149,3 +20149,30 @@ HQ `468185fbfb83c82664a635bcb2f9d6caadb32675`、Build `88ccfa8ad4ac521493de670ca
 **未取得・未解決（Not retrieved/UNKNOWN）:** P210 cutoff表不一致、Clarify項目4の訂正原典、商業P386、事業16–50 P613番号差、B51元タスク独立read log、各レーンの業務原票・権限・receipt/QA、同一取引IDの入金と本人労力の証跡は未取得または未解決。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期job変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回619）** 読了後に進んだ5レーンの本文・object・parent・変更blobを独立確認する。P210・Clarify項目4・P386・P613の原典、B51独立read log、業務原票・権限・receipt/QA、同一取引ID入金と本人労力の一次証跡を取得する。
+
+## 巡回620 — Build P612独立照合
+
+### 前回619完了・開始時先端
+
+巡回619完了本文を実読した。報告SHA `dc7b44f9a9de1f252ae21b4579a327a32c515d2c` は開始時 `git ls-remote` の `codex/hq-return` 実測値と一致。Build開始時先端 `76b5d552875220022725e36d2e94fc600836b9ad` は指示記載値と一致し、開始時ref測定後にHQ・Buildをfetchした。identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 構築612 — commit object・parent・本文・変更blob
+
+Build commit `76b5d552875220022725e36d2e94fc600836b9ad` のraw commit object再hashは同SHA。parent `88ccfa8ad4ac521493de670caf4cbd48361de6af`、tree `02543ddd8012b212e9c59a7b93cc74f53e4ba19d`、subject `Aggregate patrol 612 lane verification`。author/committerは指定identityと一致。`codex/returns/build-out/patrol-612.md` を実読し、巡回611完了・開始時cutoffの照合、6レーン各commit/parent/path/blob/raw再hashの記録、Not retrieved/UNKNOWN区分を確認した。変更4 pathのtree blob SHAとcommitから抽出した内容のblob再hashは全件一致。
+
+| path | tree blob SHA | 内容再hash | 結果 |
+|---|---|---|---|
+| `codex/returns/build-out.md` | `c3a4a7c6a9f74be7de5432a4371b79d9cc900933` | `c3a4a7c6a9f74be7de5432a4371b79d9cc900933` | 一致 |
+| `codex/returns/build-out/patrol-612.md` | `7e26c96cb1ce3cf9397abcbd41b957a7e55bed92` | `7e26c96cb1ce3cf9397abcbd41b957a7e55bed92` | 一致 |
+| `codex/sessions/registry.md` | `31f5900645ad8bc9852b8d09f3aa458a81dacb1f` | `31f5900645ad8bc9852b8d09f3aa458a81dacb1f` | 一致 |
+| `operations/stability-ledger.md` | `3f586a2779b536843d675ca4208a7ffa7a7ebe94` | `3f586a2779b536843d675ca4208a7ffa7a7ebe94` | 一致 |
+
+**判定:** 構築612のraw commit object・parent・本文・変更4ファイルのblob再hashは全件一致。これは集約本文とGit objectの整合性確認であり、記載された業務証跡を独立取得したことを意味しない。
+
+### 読了後の他レーンref
+
+開始時と読了後の `git ls-remote` を比較した。事業51–100代替だけが `4b1e343fe4654447c96596928d37f234bf6b657e` から `844e3ed5a30dcbbaf629a2b13ff1c7d0600bbd1a` へ進んでいた。新SHAは確認したが、commit本文・object・parent・変更blobは未取得・未検証として分離する。事業1–15 `38fa5129ae5be2d217dd1bc97bff313a9ffa6273`、事業16–50 `ed29685db04789acad3b81062cc96c4b5d4fa548`、商業 `8c0146a09d262797617cbbf18df89aae0f028f15`、CORE `1de4ef0eae47bcb58c6a79e4821bb2f941aa1a91` は開始時から不変。HQ `dc7b44f9a9de1f252ae21b4579a327a32c515d2c`、Build `76b5d552875220022725e36d2e94fc600836b9ad`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、main `a1644a1d8de6782ea75cea07f8a26602598bc80d` も不変。
+
+**未取得・未解決（Not retrieved/UNKNOWN）:** P210 cutoff表不一致、Clarify項目4の訂正原典、商業P386、事業16–50 P613番号差、B51元タスク独立read log、各レーンの業務原票・権限・receipt/QA、同一取引IDの入金と本人労力の証跡は未取得または未解決。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期job変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回620）** 代替ref `844e3ed5a30dcbbaf629a2b13ff1c7d0600bbd1a` の本文・object・parent・変更blobを独立確認する。P210・Clarify項目4・P386・P613の原典、B51独立read log、業務原票・権限・receipt/QA、同一取引ID入金と本人労力の一次証跡を取得する。
