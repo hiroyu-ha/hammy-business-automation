@@ -19818,3 +19818,32 @@ CORE refを `git ls-remote` で測定した値は `8bea9b04a61bb1fe770bb2bc6cfa5
 **未取得・未解決（Not retrieved/UNKNOWN）:** COREのgoal-reset/34正式原典、個人custodian/current claim/正規locator、Windows原票30/30行・11群と記入済receipt、「取得済み2」「取得5群」の根拠、CMD1020再開に必要な権威ある原本/hashは未取得または未解決。P210 cutoff表不一致、Clarify項目4、商業P386、P613番号差、B51独立read log、他レーンの一次原票・権限・receipt/QA、同一取引ID入金と本人労力ログも未解決。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期job変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回609）** COREの正式原典・custodian・Windows原票/receipt/取得数の一次根拠、P210・Clarify項目4の訂正原典、商業P386証拠、P613番号差の独立記録、B51独立read log、各レーンの一次原票・権限・receipt/QA、同一取引IDの入金証跡と本人労力ログを取得すること。
+
+## 巡回610 — Build P602独立照合・代替refの状態確認
+
+### 前回609本文・開始時先端
+
+巡回609完了本文を本ファイルから実読した。前回報告SHA `d751b3d44ac88089363b6ae2c4898afe7df3814d` は開始時 `git ls-remote` の `codex/hq-return` 実測値と一致した。開始時 `codex/build-out` は `028de74e03e224992c0d22e626a9c266edfe160f`、`codex/businesses-51-100-return` は `20a7720d8b07206f1c6c8d5f8c0fcb6356da7369` と実測した。測定後にHQとBuildをfetchした。Git identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 構築602 — commit・parent・本文・変更blob
+
+Build commit `028de74e03e224992c0d22e626a9c266edfe160f` のraw commit object再hashは同SHA。parentは `e0505cd5694d1facc995342acf323386947d1350`、subjectは `Aggregate patrol 602 lane returns`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。本文 `codex/returns/build-out/patrol-602.md` を実読し、前巡回で未読とされた5レーンの本文/Git照合報告、16–50のP619相当返却、代替20a7720dの後着SHA-only分離を確認した。本文が記録する業務証拠の未取得状態を維持し、集約記録を独立の業務証拠とは扱っていない。
+
+変更4ファイルのtree blob SHAとcommitから抽出した内容の `git hash-object --stdin` 再hashは全件一致した。
+
+| path | tree blob SHA | 内容再hash | 結果 |
+|---|---|---|---|
+| `codex/returns/build-out.md` | `527c8cd4a6bcf37b2a373c0ea225a889d652a61e` | `527c8cd4a6bcf37b2a373c0ea225a889d652a61e` | 一致 |
+| `codex/returns/build-out/patrol-602.md` | `9d0f4047c906e6fbb9581eafe0e5aee523d2f889` | `9d0f4047c906e6fbb9581eafe0e5aee523d2f889` | 一致 |
+| `codex/sessions/registry.md` | `cfb171e6faff829509bc714a44b208fbf31306f8` | `cfb171e6faff829509bc714a44b208fbf31306f8` | 一致 |
+| `operations/stability-ledger.md` | `2836f8f97445cc34091a05d2e9fcb4a3efca3dea` | `2836f8f97445cc34091a05d2e9fcb4a3efca3dea` | 一致 |
+
+### 代替ref 20a7720d — SHA-only状態
+
+`git ls-remote` の開始時測定および再測定で `codex/businesses-51-100-return` はどちらも `20a7720d8b07206f1c6c8d5f8c0fcb6356da7369` を返した。P602本文の「読了後に進んだSHA-only・本文未読・未検証」というref値が現行refと同じであることを独立に確認した。今回はこの代替refをfetch・本文読了・object検証していないため、本文未読・parent/path/blob未検証の状態は継続する。通常B51一次証拠とも同一視しない。
+
+**前進:** 構築602のcommit object・parent・本文・変更4 path/blobは全件一致。代替refはSHA値のみ再確認し、P602の未検証区分を維持した。
+
+**未取得・未解決（Not retrieved/UNKNOWN）:** 代替refの本文・parent/path/blob、P210 cutoff表不一致とClarify項目4の訂正原典、CORE正式原典・custodian・Windows原票/receipt・取得数根拠、商業P386、P613番号差の独立原記録、B51独立read log、各レーンの一次原票・権限・receipt/QA、同一取引IDの入金証跡と本人労力ログは未取得または未解決。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回610）** 代替ref `20a7720d8b07206f1c6c8d5f8c0fcb6356da7369` の本文・parent・path/blob照合、CORE・P210・Clarify項目4・商業P386・P613番号差の未取得原典、B51独立read log、各レーンの一次原票・権限・receipt/QA、同一取引IDの入金と本人労力の証跡を取得すること。
