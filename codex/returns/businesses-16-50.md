@@ -18913,3 +18913,28 @@ v42には別の `U1:X151` / QA_NATIVE `P1332:Z1363` のFORMULA検収（30/30一�
 **前進・停止点:** HQ v42 revision 493、v101 metadata、実シート、限定Drive/Gmail検索を再照合したが、責任者・原票・承認を変える原典は取得できず、状態はUNKNOWNのまま。照会は送信せず、対外送信・応募・投稿・納品・シート書込・定期ジョブ変更・判定変更/PASS格上げなし。STOP・HOLD50維持。
 
 **やりのこしたことは？（巡回631相当）** Custodian正式情報、canonical locator/revision/cutoff、承認済みB20 key/crosswalk、U1/U2原票と担当/権限/原本/receipt、同一取引IDの入金証跡は未取得。E15/U15修正にはowner claim・実行権限・承認key/crosswalk・範囲合意と参照範囲問題の解消が必要。613番号差、P210 cutoff表不一致、Clarify項目4も未解決。照会は未送信。
+
+## 巡回632相当 — 強化15・先端観測差の来歴確認
+
+- **開始時先端・631完了との照合:** 巡回631相当完了本文を本ファイルから実読。報告SHA `2f5ae5c2f084d957b6a87fc50e93d85c219f29a8` は開始時 `git ls-remote origin refs/heads/codex/businesses-16-50-return` 実測と一致し、指示記載値とも一致。fetch後HEADも一致。前回commit件名 `Record patrol 631 source availability and display gate`、parent `25df1e3505fa534f5c26da243c7855623f2bf962`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`。作業開始時に同identityを設定。
+- **25df/ed296観測差の確認:** 630相当返却は、その巡回開始時のB16実測を `ed29685db04789acad3b81062cc96c4b5d4fa548` と記録し、同巡回の新commit `25df1e3505fa534f5c26da243c7855623f2bf962` を作成。commit objectのparentは実測 `ed296…`、author/committer時刻は `2026-12-07T18:17:30+09:00`。構築614の現行返却 `codex/returns/build-out/patrol-614.md`（origin/codex/build-out上）を実読すると、構築614自身の開始時B16 `ls-remote` は `ed296…`、依頼記載値は `25df…` で両者が異なったこと、`25df…` が `ed296…` の直接子であること、読了後の再測定でrefが `25df…` に進んだことを記録している。構築614は両commitの本文・parent・path/blobを別々に検証し、25df本文はP629相当をparent・完了SHAとするP630相当と確認。構築614の詳細はBuild返却内にあり、このレーンの記録・判定として転記したものではない。
+- **差の判断:** これらは並行した別時点のref観測で説明できる。構築614が開始時に見た `ed296…` から、630相当が直接子 `25df…` をpushし、その後の構築614測定でref移動が観測されたという順序が、commit親子関係・25dfの18:17:30 JST時刻・構築614の前後測定記録と整合する。構築614自身の開始時値を後から25dfへ書き換える必要はなく、同じブランチの履歴にforce-push/別系統の分岐を示す証拠も確認していない。ただし構築614の最初の `ls-remote` の秒単位時刻や25dfのpush完了時刻は同記録にないため、それ以上の厳密な時刻因果は断定しない。よって630開始時 `ed296…`、構築614開始時 `ed296…`、630 push後・後続観測時 `25df…`、631開始時 `25df…` はそれぞれの観測時点の値として保持する。
+- **事業20の原典・修正配備:** HQ MASTER DELTA v42（ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`）current revision 493、revision modified `2026-12-07T08:45:24.377Z`、metadata modified `08:45:24.689Z`。rev493本文753,615文字を再取得し、`custodian`・`台帳管理者`・`担当ID`は各0件。部門MASTER_INDEX v101（ID `1fKklaRp8PBX467zDXI4qkqy1MWlSdFcZ`）modified `2026-12-07T06:08:55.779Z`で不変。限定Drive検索でcustodian任命台帳・B20 source register・U1/U2原票は特定できず、接続Gmail検索0件・次頁なし。検索外の不存在までは証明しない。
+- **実シート照合:** 「事業進捗ダッシュボード」（ID `1-GZKgzsssMqKcKkQQQM6GpXBkHB34zm5e6VyUdjajIw`）modified `2026-12-06T02:48:37.294Z`、入力grid 1,065行。E15は入力345由来386567「面談再予約条件更新・適合枠なし」、F15「先方待ち」、G15 `2026/11/29`、U15も345行由来の旧備考を表示。式はA3:P2065をB15で絞りA列降順先頭を返し、同日tie-breakなし、参照終端2065とgrid1065も不一致。入力346は同一386567の「旧面談取消済・再予約未成立」で、取消通知とCalendar cancelledを記録し、再予約・取引連絡は未成立。347行は別取引。シートは読取のみ。
+- **取得可否・613:** Custodian正式実名・担当ID・権限・照会経路、canonical locator/revision/cutoff、承認済みB20 row/key/crosswalk、U1/U2正式名称・期間・原票ID・格納先・取得担当/権限・原本/receipt、同一取引IDの入金証跡は **Not retrieved / UNKNOWN**。`U1:X151`はセル範囲で原票IDではなく、Drive owner表示もcustodian任命の証拠ではない。E15/U15修正配備は**不可・未承認**。現owner claim・実行権限・承認key/crosswalk・範囲合意がなく、式参照範囲問題も残る。613差のcommit `bf8571451e927c63346ae4b2421c171e3eab2127` はparent `ee6f0b27ff4be5f191b58695f4c6a874dc2b2d50`、subject `Clarify patrol 612 sheet search scope`、返却ファイル2行追加であり、独立した同レーン613見出し原文は確認できないため未解決・訂正不可。
+
+| 項目 | 632相当の判定 |
+|---|---|
+| Custodian正式実名・担当ID・権限・照会経路 | Not retrieved / UNKNOWN |
+| Canonical locator/revision/cutoff | Not retrieved / UNKNOWN |
+| 承認済みB20 row/key/crosswalk | Not retrieved / UNKNOWN |
+| U1/U2原票・期間・格納先・担当/権限・原本/receipt | Not retrieved / UNKNOWN（`U1:X151`はセル範囲） |
+| 同一取引IDの入金証跡 | Not retrieved / UNKNOWN |
+| E15/U15修正配備 | 不可・未承認。345表示と346取消後状態が不整合。claim・権限・key・範囲合意なし |
+| 613見出し番号差 | 未解決・訂正不可。同レーン独立613原文なし |
+| 25df/ed296先端差 | 別時点のref観測と直接親子関係で説明可能。各観測値を維持し、正確なpush完了時刻は未取得 |
+| P210 cutoff表不一致／Clarify項目4 | 未解決 |
+
+**前進・停止点:** 25df/ed296差の由来は、構築614の実測開始後にB16が線形に前進したという記録で説明可能と確認した。HQ v42 revision 493、v101 metadata、実シート、限定Drive/Gmail検索では事業20の責任者・原票・承認の新証拠なし。照会、対外送信、応募、投稿、納品、シート変更、定期ジョブ変更、判定変更/PASS格上げはしていない。STOP・HOLD50維持。
+
+**やりのこしたことは？（巡回632相当）** Custodian正式情報、canonical locator/revision/cutoff、承認済みB20 key/crosswalk、U1/U2原票と担当・権限・原本/receipt、同一取引IDの入金証跡は未取得。E15/U15修正に必要なclaim・権限・承認key・範囲合意と参照範囲問題も未解決。613見出し差、P210 cutoff表不一致、Clarify項目4も未解決。25df/ed296の差は別時点観測として説明できたが、構築614の秒単位開始時刻・25df push完了時刻は未取得。照会は未送信。
