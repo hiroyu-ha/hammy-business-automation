@@ -3193,3 +3193,7 @@ Patrol 627 Build report SHA `4ef18a1139ecef36dfa00f58c1adc8e94116b6d5` matched t
 ## Patrol 626 evidence boundary — 2026-12-07 JST
 
 Six lane returns for patrol 673 and six Patrol 625 late refs were reconciled by body, parent, path/blob, and raw commit/blob rehash; all matched. B51 requested SHA `26bb1d66…` was verified as the direct parent of actual start tip `75f3295d…`, and both bodies were read. Dedicated Build P613 body/SHA remains unresolved. P210/Clarify4, B16 numbering, B51 read log and primary operational evidence remain unresolved/Not retrieved. Post-read Commercial and CORE tips are SHA-only/unread/unverified. STOP/HOLD50 maintained; no external send, job mutation, verdict change or PASS promotion. Details: `codex/returns/build-out/patrol-626.md`.
+
+## Patrol 629 evidence boundary — 2026-12-07 JST
+
+Six requested return commits and the measured B51 alternate descendant were read and reconciled by parent, path/blob and raw rehash; all matched. Later HQ, B1–15 and Commercial tips were observed after reading and remain SHA-only/unverified. This is Git provenance, not operating stability, delivery, transaction or revenue evidence. P613/P210/Clarify4 and primary records remain unresolved/Not retrieved. STOP/HOLD50 maintained; no external send, scheduled-job change, verdict change or PASS promotion. Details: `../codex/returns/build-out/patrol-629.md`.
