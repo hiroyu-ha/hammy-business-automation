@@ -3042,3 +3042,6 @@ HQ P605、事業1–15 P615、16–50 P616相当、B51代替P661相当、商業P
 ## 巡回601 — 6レーン照合
 
 HQ P607、事業1–15 P617、16–50 P618相当、B51代替P663相当、商業P608、CORE P630の本文・parent・path/blob・commit/blob再hashを照合し全件一致。前回SHA-onlyだったCORE P629本文を今回照合済み。CORE原票30/30・11群未取得、receipt 0、CMD1020 BLOCKED。B16–50で345–347行とE15/U15表示差は確認したが本番修正なし。代替SHA差は報告/ls-remoteの40桁一致に更新、画面独立確認は未確認。読了後にHQ 1758adb2d864216f3fa16d6f7f0b697695b80321、事業1–15 b8d585baea0b00b271b1440894fdf56b01ec40a2、代替 9b224dcea528f755870a2788f2f227caed68e293、商業 3767538d7acb3565c75fa74953fe4a1b0c847c03、CORE 8bea9b04a61bb1fe770bb2bc6cfa51d4ebf1d8c7 が前進。各refはSHAのみ・本文未読・未検証で分離。P210、Clarify4、P386、P613差、B51 read logは未解決。STOP/HOLD50維持、判定/PASS変更なし。詳細：`codex/returns/build-out/patrol-601.md`。
+## 巡回602 — 649分6レーン照合
+
+HQ P608、事業1–15 P618、16–50 P619相当、B51代替P664相当、商業P609、CORE P631の本文・parent・path/blob・commit/blob再hashを照合し全件一致。601でSHAのみ・本文未読だった5ref（HQ・1–15・代替・商業・CORE）は本文確認済み。16–50は新規返却を確認。原票・権限・receipt/QA・取引入金・本人労力の証跡は追加なし。P210/Clarify4、P386、P613番号差、B51 read logは未解決。STOP/HOLD50維持、対外送信/job/判定/PASS変更なし。読了後の再測定では、事業51–100代替ref `20a7720d8b07206f1c6c8d5f8c0fcb6356da7369` への前進を確認した。SHAのみ・本文未読・未検証として次巡回へ分離し、他のrefは変化なし。詳細：`codex/returns/build-out/patrol-602.md`。

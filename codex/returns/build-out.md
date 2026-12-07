@@ -3330,3 +3330,6 @@ P596 Build report `2a28ebc499229e9e791c64acf8c0219f1e275810` matched initial ls-
 ## 巡回601 — 648回目分6レーン照合
 
 前回600報告 `6d456eb7ebcc7c1444b408af02a93f99acaa51ca` は開始時Build ls-remoteと一致。6レーン本文・parent・path/blob・commit/blob再hashを照合し全件一致。前回SHA-onlyだったCORE P629本文も今回照合し未検証状態を解消、ただしCORE原票30/30・11群Not retrieved、receipt 0、CMD1020 BLOCKED。代替のSHA食い違いは、同一40桁の報告値/ls-remote一致に更新（画面の独立再確認は未確認）。読了後HQ `1758adb2d864216f3fa16d6f7f0b697695b80321`、事業1–15 `b8d585baea0b00b271b1440894fdf56b01ec40a2`、代替 `9b224dcea528f755870a2788f2f227caed68e293`、商業 `3767538d7acb3565c75fa74953fe4a1b0c847c03`、CORE `8bea9b04a61bb1fe770bb2bc6cfa51d4ebf1d8c7` が前進し、SHAのみ・本文未読・未検証として分離。P210/Clarify4/P386/B16–50 P613差/B51独立read logは未解決。詳細：[巡回601](build-out/patrol-601.md)。
+## 巡回602 — 649分6レーン集約
+
+前回601報告 `e0505cd5694d1facc995342acf323386947d1350` は開始時Build ls-remoteと一致。601でSHA-onlyだったHQ・事業1–15・代替・商業・COREの5refを今回本文照合し、事業16–50 P619相当を加えた6件の本文・parent・path/blob・commit/blob再hashは全件一致。P210/Clarify4、商業P386、B16–50 P613番号差、B51独立read log、一次原票・権限・receipt/QA・取引入金・労力証跡は未解決/Not retrieved。STOP/HOLD50維持、対外送信・job変更・判定/PASS変更なし。読了後の再測定では、事業51–100代替ref `20a7720d8b07206f1c6c8d5f8c0fcb6356da7369` への前進を確認した。SHAのみ・本文未読・未検証として次巡回へ分離し、他のrefは変化なし。詳細：[巡回602](build-out/patrol-602.md)。
