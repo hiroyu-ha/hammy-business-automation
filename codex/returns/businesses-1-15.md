@@ -17696,3 +17696,30 @@ STOP・HOLD50を維持。対外送信・応募・投稿・納品、ChatGPT定期
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得事項は推測で補っていない。
 
 **やりのこしたことは？（巡回593）** B04の個別価格決裁票、承認者、現任責任者、owner/claim receipt、編集権限receiptの原票を取得すること。実保管者・提示担当者の氏名と原票locatorの特定も未完了。
+
+## 巡回594 — B04価格・担当・権限原票の再照合
+
+巡回593完了SHA `d82f878d18704fd2d879b5118374fdf74144996e` は、開始時に `git ls-remote` で再実測した事業1–15先端 `d82f878d18704fd2d879b5118374fdf74144996e` と一致し、本部提示値とも一致した。照合してから自部門/HQ返却をfetchし、巡回593本文を実読した。開始時Git identityは `LPアトリエハマ <lpatorieham@gmail.com>`。自部門開始HEADは同SHA。今回fetch後、HQ refは `033602bf149a5fc331eb68b7d71016b0ab56a375` に進んでいたため、更新をfetchして最新節（巡回584）まで再確認した。
+
+### 今回確認した資料
+
+| 原典 | locator・版情報 | 今回の確認 |
+|---|---|---|
+| HQ返却 `codex/returns/hq.md` | HQ ref `033602bf149a5fc331eb68b7d71016b0ab56a375`、最新節「巡回584」 | B04価格決裁・現任担当任命・owner/claim/edit権限receiptを新規取得した記録はない。返却本文の確認範囲で未取得状態を維持。 |
+| B04 master v29 `20261128_0345_HQ_MASTER_DELTA_v29_B04私的採用候補` | Drive ID `1Yh87B39KAuc06d_xR5U2nXWFZn8k_LgxbEJ6TezwClw`、modified `2026-12-06T23:02:40.818Z`、revision `AHj4eMTCxman_yYxg5Oui7cBth2ui3xxIswBGSV2gla_uAWP5bIAIoWogh7P-PiaHmusWsm1xzXBkblIORZgeO-2bG77oWUgFiSX5I3mey8` | 記事 `naad33c3ea259` の主系は既存¥980・本文コピー型。今回必要な3万円/5万円の個別決裁票、承認者、現任者任命、記事権限receiptは含まれない。 |
+| HQ master v42 `20261128_1645_HQ_MASTER_DELTA_v42_E承認入力結合と取引受入` | Drive ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`、modified `2026-12-07T00:34:12.778Z`、revision `AHj4eMTDH6W1cN-Cf9aZtnXx07PiqyzgKVszlVVhUz5jya28_Kh4qKJqi8wEGzu93BCqApBDAiCpNHk0Ft9CJa60ZqGTG1UWqHdVXDR5aRc` | B04正本の既存980円・v1.0.1維持、購入/売上原票未取得などの後発記載を確認。候補コード検収・他商品の価格比較はB04価格決裁ではなく、B04担当/権限receiptでもない。 |
+| Drive限定検索 | `B04個別価格決裁票 3万円 5万円`、`B04価格承認者`、`B04現任責任者`、`naad33c3ea259 owner claim receipt 編集権限` | 検索結果に独立したB04個別決裁票、氏名付き現任任命、記事ID別owner/claim/edit receiptを確認できず。表示されたmaster等を原票扱いしない。検索対象外の全保管先に原票がないとは断定しない。 |
+
+### 取得可否と必要原票・候補の持ち主
+
+| 要件 | 判定 | 取得に必要なもの・候補の管理役割 |
+|---|---|---|
+| B04個別価格決裁票（本人決定の¥30,000/¥50,000） | **Not retrieved / UNKNOWN** | B04の商品版・提供範囲・選択価格・根拠・承認者・承認日・承認状態がそろう個別価格決裁票/approval receipt。候補はHQ商品価格決裁記録の現行保管役割。folder `1eeNU2cijLwcTHSSQ8U7BF3WQjJQL3Va6` はB04関連資料の所在候補だが、決裁票の所在・存在・保管者氏名は未確認。 |
+| 価格承認者 | **Not retrieved / UNKNOWN** | 現行価格決裁権限表とB04個別決裁履歴receiptが必要。候補はHQ価格権限・承認履歴の管理役割。個人名・権限は原票なしに推定できない。 |
+| 現任責任者 | **Not retrieved / UNKNOWN** | B04責任範囲、担当氏名、発効日/期間を記す任命receiptまたは商品責任者台帳が必要。候補はHQ商品割当台帳の管理役割。現任者・保管者・提示者の氏名は未特定。 |
+| owner/claim receipt | **Not retrieved / UNKNOWN** | `naad33c3ea259` と正規noteアカウント、現owner、claim範囲/期間、確認時刻を結ぶreceiptまたは媒体権限台帳が必要。候補はnoteアカウントowner/媒体権限管理役割。現owner氏名は未取得。 |
+| 編集権限receipt | **Not retrieved / UNKNOWN** | 記事ID、編集者ID、許可範囲、有効期間、付与主体、確認日時を含む記事単位のreceiptが必要。候補はnoteアカウント権限管理役割。現編集権限・付与者・提示担当者はいずれも未特定。 |
+
+**前進した点：** HQ返却を巡回584まで更新確認し、Drive上のB04 master v29とHQ master v42の現revision、限定検索結果を再照合した。5要件の原票取得は今回も0件。必要原票と候補管理役割を個別に記録し、実保管者・提示担当者の氏名は未取得のまま区別した。STOP/HOLD50維持。対外送信・応募・投稿・納品、定期job変更・新規作成・再有効化、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回594）** B04の5原票を取得し、原票の実保管担当者・提示担当者氏名とID/版/hash/locatorを確認すること。
