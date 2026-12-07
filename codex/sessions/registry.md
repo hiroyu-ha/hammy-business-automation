@@ -4736,3 +4736,5 @@ push後の最終再測定で事業1–15 `4b6a15798c3b0a8d94e1ee6aae08993f419a13
 巡回606完了SHA `28fb0dfc07446eecf46b78d89e2e7a74f577ba24` は開始時Build ls-remoteと一致。指定6レーン（HQ P613、1–15 P623、16–50 P624相当、代替P669相当、商業P614、CORE P636）を本文・parent・path/blob・commit/blob再hashで照合し全件一致。606で分離された事業1–15・代替の2 refも本文確認済み。P210/Clarify4、P386、P613差、B51 read log、業務一次証跡等は未解決・未取得。STOP/HOLD50維持。詳細：`codex/returns/build-out/patrol-607.md`。
 
 巡回607のpush後最終測定でHQ `bb378b964cf9a3d603e469b886c87ba9645f76c5` を追加観測。SHA-only・本文未読・未検証として分離。他5レーンはcutoff不変。
+
+追加再測定でHQ `8c03d3e362e5daf4e93d066d5f64cd3c9e729762`、事業1–15 `760a262c37cc631615f5dfd33e5c893e75d0ee1c` をSHA-only・本文未読・未検証として分離した。

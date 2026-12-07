@@ -45,3 +45,7 @@ P210 cutoff表不一致とClarify項目4の訂正原典、商業P386承認一覧
 ## push後の最終ref測定
 
 push後に全refを再測定したところ、HQは開始cutoff `ac08b8ed2532f886771201a67dab8386a7a736c1` から `bb378b964cf9a3d603e469b886c87ba9645f76c5` へ進行していた。新SHAはSHA-only・本文未読・未検証として次巡回へ分離した。他5レーンは開始cutoff値のまま。Buildのpush先端は `b0b98ad11c563b3c7c32a8196fd5c9849f3a8603`。
+
+### 追補 — 追加再測定での後着ref
+
+直前のpush後再測定に続く `git ls-remote` でHQが `8c03d3e362e5daf4e93d066d5f64cd3c9e729762`、事業1–15が `760a262c37cc631615f5dfd33e5c893e75d0ee1c` へさらに進行していることを確認した。いずれもSHAのみ記録し、本文未読・未検証として分離。今回照合したcutoff commitへ取り替えたり、内容を推測したりしていない。
