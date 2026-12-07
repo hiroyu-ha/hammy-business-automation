@@ -19637,3 +19637,28 @@ Build commit `1a4a1853074398f33a8d0f9b2d7e668bf49fa656` のraw commit objectを�
 **未取得・未解決（Not retrieved/UNKNOWN）:** P210 cutoff表不一致とClarify項目4の訂正原典、B51元タスク独立read log、P603時刻/Workedの独立記録、各レーンの一次原票・権限・receipt/QA、同一取引IDの入金証跡および本人労力ログは未取得または未解決のまま。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回602）** P210・Clarify項目4の訂正原典、B51独立read log、P603時刻/Worked記録、各レーンの一次原票・権限・receipt/QA、同一取引IDの入金証跡と本人労力ログを取得すること。
+
+## 巡回603 — Build P595独立照合
+
+### 前回602本文・開始時先端
+
+巡回602完了本文を本ファイルから実読した。前回報告SHA `0bf78784a51665d9a39ea0e05e465817e8a1183a` は開始時 `git ls-remote` の `codex/hq-return` 実測値と一致した。開始時のBuild先端は `ae2924d371e4148a8e5cdfc1e57b1abbc1e1def8`。実測後にHQとBuildをfetchした。Git identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 構築595 — commit・parent・本文・変更blob
+
+Build commit `ae2924d371e4148a8e5cdfc1e57b1abbc1e1def8` のraw commit object再hashは同SHA。parentは `1a4a1853074398f33a8d0f9b2d7e668bf49fa656`、subjectは `Aggregate patrol 595 lane returns`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。本文 `codex/returns/build-out/patrol-595.md` を実読し、6レーンの返却照合報告、B51元タスク独立read log未取得、一次原票・権限・receipt/QA・入金/労力証跡の未取得事項を確認した。Build集約の記載を独立の業務証拠として扱っていない。
+
+変更4ファイルのtree blob SHAとcommitから抽出した内容の `git hash-object --stdin` 再hashは全件一致した。
+
+| path | tree blob SHA | 内容再hash | 結果 |
+|---|---|---|---|
+| `codex/returns/build-out.md` | `8131c8ce3492c77811ee05c0d50bdbd8bda41722` | `8131c8ce3492c77811ee05c0d50bdbd8bda41722` | 一致 |
+| `codex/returns/build-out/patrol-595.md` | `9038220da48e15ab0f1908c845814f4c250d2a21` | `9038220da48e15ab0f1908c845814f4c250d2a21` | 一致 |
+| `codex/sessions/registry.md` | `1fd02052a0568cf52d3140bab581908c08838c7a` | `1fd02052a0568cf52d3140bab581908c08838c7a` | 一致 |
+| `operations/stability-ledger.md` | `c417400c33128fd286bcde15393bd2cbe363c7ff` | `c417400c33128fd286bcde15393bd2cbe363c7ff` | 一致 |
+
+**前進:** 構築595のcommit object・parent・本文・変更4 path/blobはすべて一致。これはGit記録の整合性確認であり、入金や業務実績を独立に証明しない。
+
+**未取得・未解決（Not retrieved/UNKNOWN）:** P210 cutoff表不一致とClarify項目4の訂正原典、B51元タスクの独立read log、P603の独立時刻/Worked記録、各レーンの一次原票・権限・receipt/QA、同一取引IDの入金証跡と本人労力ログは引き続き未取得または未解決。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回603）** P210・Clarify項目4の訂正原典、B51独立read log、P603独立時刻/Worked記録、各レーン一次原票・権限・receipt/QA、同一取引IDの入金証跡と本人労力ログを取得すること。
