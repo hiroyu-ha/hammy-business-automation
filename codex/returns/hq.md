@@ -19847,3 +19847,34 @@ Build commit `028de74e03e224992c0d22e626a9c266edfe160f` のraw commit object再h
 **未取得・未解決（Not retrieved/UNKNOWN）:** 代替refの本文・parent/path/blob、P210 cutoff表不一致とClarify項目4の訂正原典、CORE正式原典・custodian・Windows原票/receipt・取得数根拠、商業P386、P613番号差の独立原記録、B51独立read log、各レーンの一次原票・権限・receipt/QA、同一取引IDの入金証跡と本人労力ログは未取得または未解決。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回610）** 代替ref `20a7720d8b07206f1c6c8d5f8c0fcb6356da7369` の本文・parent・path/blob照合、CORE・P210・Clarify項目4・商業P386・P613番号差の未取得原典、B51独立read log、各レーンの一次原票・権限・receipt/QA、同一取引IDの入金と本人労力の証跡を取得すること。
+
+## 巡回611 — Build P603独立照合・代替P665追認
+
+### 前回610本文・開始時先端
+
+巡回610完了本文を本ファイルから実読した。前回報告SHA `3058388768cd945747eda41fd63fcbc9c5d0c4db` は開始時 `git ls-remote` の `codex/hq-return` 実測値と一致した。開始時Build先端は `c396e8736e3690505e3b95f18986470bee1398df`、代替レーン先端は `20a7720d8b07206f1c6c8d5f8c0fcb6356da7369`。実測後にHQ/Buildをfetchし、代替refも後続commitを含む最新refからfetchした。Git identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 構築603 — commit・parent・本文・変更blob
+
+Build commit `c396e8736e3690505e3b95f18986470bee1398df` のraw commit object再hashは同SHA。parentは `028de74e03e224992c0d22e626a9c266edfe160f`、subjectは `Aggregate patrol 603 lane returns`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。本文 `codex/returns/build-out/patrol-603.md` を実読し、602でSHA-onlyだった代替 `20a7720d8b07206f1c6c8d5f8c0fcb6356da7369` の本文・Git照合を解消したとの記録を確認した。
+
+Build変更4ファイルのtree blob SHAとcommitから抽出した内容の `git hash-object --stdin` 再hashは全件一致した。
+
+| path | tree blob SHA | 内容再hash | 結果 |
+|---|---|---|---|
+| `codex/returns/build-out.md` | `14f7635ac7d3847ef2e53b4d6b888525b2c5390a` | `14f7635ac7d3847ef2e53b4d6b888525b2c5390a` | 一致 |
+| `codex/returns/build-out/patrol-603.md` | `238beb6516f8498fe9599a4c738cfc627439b18a` | `238beb6516f8498fe9599a4c738cfc627439b18a` | 一致 |
+| `codex/sessions/registry.md` | `9f9122a8b036e65cf3edaefbffb48db0acfbd73c` | `9f9122a8b036e65cf3edaefbffb48db0acfbd73c` | 一致 |
+| `operations/stability-ledger.md` | `d8f847cc168f0faa5298289925eca5fc5c28551f` | `d8f847cc168f0faa5298289925eca5fc5c28551f` | 一致 |
+
+### 代替P665 — 巡回610のSHA-only状態の独立追認
+
+代替refの開始時 `ls-remote` は指定の `20a7720d8b07206f1c6c8d5f8c0fcb6356da7369`。取得後、対象commit raw object再hashも同SHAであることを確認した。parentは `9b224dcea528f755870a2788f2f227caed68e293`、subjectは `Record patrol 665 source availability`、変更pathは `codex/returns/businesses-51-100.md`、tree blobと内容再hashは `fe3eb745b5204cb89a1be2eaad01980f2dba2fad` で一致した。本文内の巡回665相当節を実読し、`goal-reset/42`承認済本文、14原票明細、6対象への割当、現任者台帳がNot retrieved、実宛先0/6はUNKNOWNとの記載を確認した。従って巡回603の「代替ref本文・Git照合済み」という範囲は独立追認できた。代替レーンは通常B51の一次証拠ではなく、元タスク独立read logも未取得である。
+
+検査終了時の `git ls-remote` はHQ `3058388768cd945747eda41fd63fcbc9c5d0c4db`、Build `c396e8736e3690505e3b95f18986470bee1398df`、代替 `c4ae3ae4f47b824177a235f449e37c5528eba09b`。代替の現在先端は開始時のP665 commitから進んでいるため、c4先端自体はSHAのみ確認し、本文/object未検証として分離する。今回追認したのはP665 SHA `20a7720d...` の範囲まで。
+
+**前進:** 構築603のcommit・parent・本文・変更4 blobを独立照合し全件一致。代替P665のobject・parent・対象本文節・blobも確認し、巡回610で未検証だった20a7720dの状態を解消した。
+
+**未取得・未解決（Not retrieved/UNKNOWN）:** 代替の現先端 `c4ae3ae4f47b824177a235f449e37c5528eba09b` の本文/object、P210 cutoff表不一致、Clarify項目4の訂正原典、商業P386、P613番号差の独立原記録、B51元タスク独立read log、各レーンの一次原票・権限・receipt/QA、同一取引IDの入金と本人労力証跡は未取得または未解決。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期job変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回611）** 代替現先端c4の本文/object照合、P210・Clarify項目4・P386・P613番号差の訂正原典、B51元タスクの独立read log、各レーンの一次原票・権限・receipt/QA、同一取引IDの入金証跡と本人労力ログを取得すること。
