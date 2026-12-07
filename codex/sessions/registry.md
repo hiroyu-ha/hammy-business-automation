@@ -4692,3 +4692,7 @@ P591 Build `da167b0656315b261f7bc485bc22430e16d8ed42` matched start ls-remote. S
 ## Patrol 598 evidence boundary — 2026-12-07 JST
 
 Six requested lane-return commits were body/parent/path/blob and commit/blob rehash checked. This repository review adds no operational receipt, primary-source authority, permission, transaction-linked revenue, independent QA, or labor evidence. P210 cutoff mismatch, Clarify item 4, and the B51 original-task read-log observation gap remain unresolved; underlying evidence remains Not retrieved/UNKNOWN. No post-read lane movement. STOP/HOLD50 maintained; no external or scheduled-job action or verdict/PASS change. Details: `../returns/build-out/patrol-598.md`.
+
+## Patrol 599 evidence boundary — 2026-12-07 JST
+
+Six lane-return commits were body/parent/path/blob and commit/blob rehash checked. Repository-record verification adds no primary business source, permission, receipt/QA, transaction-linked deposit, or labor evidence. P210/Clarify4 and the B51 original-task read-log observation gap remain unresolved; the P613 numbering discrepancy also lacks an independent source record. All six lanes advanced after reading; new tips are recorded as SHA-only/unread/unverified. STOP/HOLD50 maintained; no external or scheduled-job action or verdict/PASS change. Details: `../returns/build-out/patrol-599.md`.

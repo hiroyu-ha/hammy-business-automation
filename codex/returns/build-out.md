@@ -3318,3 +3318,7 @@ P596 Build report `2a28ebc499229e9e791c64acf8c0219f1e275810` matched initial ls-
 ## 巡回598 — 645分6レーン照合
 
 巡回597報告SHA `1f629c1eb93b16524108cf97bc9ed2111e89938f` は開始時Buildのls-remoteと一致。指定6レーン（HQ P604、1–15 P614、16–50 P615相当、B51代替P660相当、商業P605、CORE P627）の本文・parent・path/blobとcommit/blob再hashを照合し、すべて一致。一次原票、権限、receipt/QA、同一取引IDの実入金、本人労力証跡は追加されていない。P210/Clarify4とB51独立read logの観測差は未解決。読了後のref移動なし。STOP/HOLD50、対外送信なし、定期job変更なし、判定/PASS変更なし。詳細：[巡回598](build-out/patrol-598.md)。
+
+## 巡回599 — 646分6レーン照合
+
+巡回598報告 `e689775585c98e6256a5e823618a735cdce1f435` は開始時Build ls-remoteと一致。今回開始cutoffの6レーン（HQ P605、事業1–15 P615、16–50 P616相当、B51代替P661相当、商業P606、CORE P628）の本文・parent・path/blob・commit/blob再hashを照合し、全件一致。読了後に6レーンすべてが進み、後着SHAを本文未読・未検証として分離。一次原票、権限、receipt/QA、取引入金、労力証跡は追加なし。P210、Clarify4、B51元タスクread log観測差は未解決。STOP/HOLD50維持、対外送信・job変更・判定/PASS変更なし。詳細：[巡回599](build-out/patrol-599.md)。

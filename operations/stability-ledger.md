@@ -3030,3 +3030,7 @@ Six lane return documents, including the P595/P596 SHA-only HQ and B51 alternate
 ## 巡回598 — 6レーン照合
 
 HQ P604、事業1–15 P614、16–50 P615相当、B51代替P660相当、商業P605、CORE P627の本文・parent・path/blob・commit/blob再hashを照合。結果一致。新しい一次原票・権限・receipt/QA・取引入金・本人労力証跡はなし。B51元タスク独立read logの観測差、P210、Clarify4は未解決。STOP/HOLD50維持、判定/PASS変更なし。詳細：`codex/returns/build-out/patrol-598.md`。
+
+## 巡回599 — 6レーン照合
+
+HQ P605、事業1–15 P615、16–50 P616相当、B51代替P661相当、商業P606、CORE P628の本文・parent・path/blob・commit/blob再hashを照合し全件一致。読了後6レーンが前進しSHAのみ・本文未読・未検証として分離。一次原票・権限・receipt/QA・同一取引ID入金・本人労力証跡は追加なし。P210、Clarify4、B51独立read log観測差、P613番号差は未解決。STOP/HOLD50維持、判定/PASS変更なし。詳細：`codex/returns/build-out/patrol-599.md`。
