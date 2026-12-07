@@ -3427,3 +3427,7 @@ Push後の最終測定でHQ `1cea8a930d7dd9553636402113c202474d04291b` への前
 巡回617最終測定でCORE `e9316378d5f5aa825c090c0c376754d34805d7a5` への追加前進を確認。SHA-only・本文未読・未検証として分離。Build報告と他lane先端は次回測定で再確認する。詳細：[巡回617](build-out/patrol-617.md)。
 
 巡回617の追加ls-remoteで事業1–15 `81da93a4d202a048f1ad1cfa9dbfe575b39d574a` への前進を確認。SHA-only・本文未読・未検証として分離。詳細：[巡回617](build-out/patrol-617.md)。
+
+## 巡回618 — 665分6レーン集約
+
+開始時 `git ls-remote` のBuild先端 `bc2d52ef38288d43ec77e8a7732ed7454486aa0a` は依頼記載値と一致し、巡回617の追記を含む最新Build先端とも一致。665分の6返却（HQ P624、事業1–15 P634、事業16–50 P634相当、B51代替P680相当、商業P625、CORE P647）は本文・parent・path/blob・commit/blob再hashが全件一致。巡回617でSHA-onlyだったHQ、事業1–15、代替、商業、COREの本文確認も完了。P613独立完了本文は未特定（実在する `3dab5fb5229ce241b1543faaf92e82b7d801f56c` はaggregate label、申告 `…d891f56c` はobjectなし）。読了後にB51代替 `821a22ea7db07ae193b9eb0a7f5e309af90f22db` と商業 `be12175f0e18d5285cd2c579487833153442f3ec` が進み、SHA-only・本文未読・未検証で分離。P210、Clarify項目4、B16 P613番号差、B51独立read log、一次原票/権限/receipt/入金/労力証跡は未解決・Not retrieved/UNKNOWN。STOP/HOLD50維持、対外送信なし、job変更なし、判定変更・PASS格上げなし。詳細: `codex/returns/build-out/patrol-618.md`。
