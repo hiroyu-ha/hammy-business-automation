@@ -3360,3 +3360,5 @@ P596 Build report `2a28ebc499229e9e791c64acf8c0219f1e275810` matched initial ls-
 ## 巡回607 — 654分6レーン集約
 
 前回606報告 `28fb0dfc07446eecf46b78d89e2e7a74f577ba24` は開始時Build ls-remoteとfetch後HEADに一致。指定6 lane（HQ P613、事業1–15 P623、16–50 P624相当、代替P669相当、商業P614、CORE P636）の本文・parent・path/blob・commit/blob再hashを照合し全件一致。606でSHA-onlyだった事業1–15・代替の2件も本文確認済み。P210/Clarify4、P386、P613番号差、B51 read log、業務原票/receipt/入金/労力証跡は未解決・未取得。読了後の追加移動なし。STOP/HOLD50、対外送信/job/判定/PASS変更なし。詳細：[巡回607](build-out/patrol-607.md)。
+
+push後の最終測定でHQ `bb378b964cf9a3d603e469b886c87ba9645f76c5` への進行を確認。SHA-only・本文未読・未検証として次巡回へ分離。他5 laneは開始cutoffから不変。

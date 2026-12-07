@@ -3072,3 +3072,5 @@ Final ref check observed B1–15 advance to `4b6a15798c3b0a8d94e1ee6aae08993f419
 ## 巡回607 evidence boundary — 2026-12-07 JST
 
 Six specified lane returns (HQ P613, B1–15 P623, B16–50 P624-equivalent, B51 alternate P669-equivalent, Commercial P614, CORE P636) were body/parent/path/blob and commit/blob rehash checked; all matched. The two SHA-only refs separated by Patrol 606 (B1–15 and B51 alternate) were body-verified. P210/Clarify4, Commercial P386, B16–50 P613 numbering, B51 original-task read log, and primary source/permission/receipt/QA, transaction-linked revenue and labor evidence remain unresolved or Not retrieved/UNKNOWN. No post-read movement. STOP/HOLD50 maintained; no external or scheduled-job action or verdict/PASS change. Details: `../codex/returns/build-out/patrol-607.md`.
+
+Final post-push ls-remote observed HQ advance to `bb378b964cf9a3d603e469b886c87ba9645f76c5`; recorded SHA-only/unread/unverified. Other five lane tips remained at their cutoff SHAs.

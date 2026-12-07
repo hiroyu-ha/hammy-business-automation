@@ -41,3 +41,7 @@ P210 cutoff表不一致、Clarify項目4、商業P386、事業16–50 P613番号
 ## やりのこしたことは？（巡回607）
 
 P210 cutoff表不一致とClarify項目4の訂正原典、商業P386承認一覧・対象別原票・権限・公式event、事業16–50 P613独立原文、B51元タスク独立read log、各レーンの一次原票・receipt/QA、同一取引IDの入金と本人労力の証跡の取得が残っている。
+
+## push後の最終ref測定
+
+push後に全refを再測定したところ、HQは開始cutoff `ac08b8ed2532f886771201a67dab8386a7a736c1` から `bb378b964cf9a3d603e469b886c87ba9645f76c5` へ進行していた。新SHAはSHA-only・本文未読・未検証として次巡回へ分離した。他5レーンは開始cutoff値のまま。Buildのpush先端は `b0b98ad11c563b3c7c32a8196fd5c9849f3a8603`。
