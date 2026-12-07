@@ -19221,3 +19221,22 @@ v42には別の `U1:X151` / QA_NATIVE `P1332:Z1363` のFORMULA検収（30/30一�
 | 613見出し差／P210 cutoff表不一致／Clarify項目4 | 未解決 |
 
 **やりのこしたことは？（巡回645相当）** Custodian正式情報、canonical locator、承認済みB20 key/crosswalk、U1/U2正式原票とメール対応表・担当・権限・原本/receiptが未取得。613見出し差、P210 cutoff表不一致、Clarify項目4も未解決。
+
+## 巡回646相当 — 取得可否と未追跡work草案の扱い
+
+- **前回完了・先端照合:** 巡回645相当の返却本文と報告SHA `5cf15167a3f4b46c87577debfcfbd618e6ddc80f` を実読。作業開始時 `git ls-remote origin refs/heads/codex/businesses-16-50-return` の実測も同SHAで一致。fetch後、remote-tracking refと作業HEADが同SHAであることを確認。identity `LPアトリエハマ <lpatorieham@gmail.com>` を設定し、最初のコミット前に `git log` で既存署名表示を確認。
+- **最新資料の再確認:** 公式保存folder `199LkqlBGDuMejyFhNwTWAUiqNq64NWH1` の一覧で最新はMASTER_INDEX v102（ID `1aci0jbvGrpOaKDow3Duu6JZyeNaeQihC`、modified `2026-12-07T12:06:25.385Z`）。本文は匿名・非本番の40行フラグ、現在必要性UNKNOWN 40/40を記録し、custodian、canonical register、承認済みB20 key/crosswalk、U1/U2対応表の証拠は追加していない。HQ MASTER DELTA v42（ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`）のrevision一覧を再取得し、最新は499（`2026-12-07T12:47:29.295Z`）。本文末尾の21時台独立受入を確認。そこにIBIS・UK Groupの11/27日程調整メールが引用されているが、U1/U2との対応づけ、正式原票ID、承認済みB20 key/crosswalkはない。Drive限定検索 `business 20 custodian canonical locator B20 U1 U2 receipt` は結果なし。検索範囲外の不存在は断定しない。
+- **取得可否:** Custodian正式実名・担当ID・任命/権限原典・照会経路、canonical locator/revision/cutoff、承認済みB20 row/key/crosswalk、U1/U2正式名称・期間・原票ID・格納先・取得担当/権限・原本/receiptは **Not retrieved / UNKNOWN**。revision 499はHQ文書のrevision番号でありcanonical registerのlocator/revision/cutoffを確定するものではない。IBIS/UK Groupのメール本文は既確認だが、U1/U2原票とは特定しない。
+- **未追跡 `work/` の処置:** `work/revenue-first-sale-wbs-draft.md`（SHA-256 `166e1bfa9d22ed63412845ebe60f87401e1ab106c6b455b34c6810b357bb74e7`）を読んだ。これは初回売上までの150項目の仮WBS/CPM草案で、本文自身が候補・所要日数の仮定、owner/claim未確定、STOP/HOLD50下ではカレンダー日程を出せないと明記する。実顧客・注文・納品・入金・利益を証明する原票ではなく、承認済み計画でもない。既存記録の方針どおり今回も変更・stage・commit・削除せず、未追跡の草案として `work/` に保持する。今回の追記とpushには含めない。
+- **作業境界:** 本番シート変更、照会・対外送信、応募、投稿、納品、定期ジョブ変更、判定変更/PASS格上げなし。STOP・HOLD50維持。613見出し差、P210 cutoff表不一致、Clarify項目4は未解決。
+
+| 項目 | 巡回646相当の状態 |
+|---|---|
+| Custodian正式情報・権限・照会経路 | Not retrieved / UNKNOWN |
+| Canonical locator/revision/cutoff | Not retrieved / UNKNOWN |
+| 承認済みB20 row/key/crosswalk | Not retrieved / UNKNOWN |
+| U1/U2正式原票・担当/権限・原本/receipt | Not retrieved / UNKNOWN（IBIS/UK Groupメールとの対応未取得） |
+| `work/revenue-first-sale-wbs-draft.md` | 仮WBS草案。未追跡のまま維持し、今回のcommit対象外。実績証拠・承認済み計画として扱わない |
+| 613見出し差／P210 cutoff表不一致／Clarify項目4 | 未解決 |
+
+**やりのこしたことは？（巡回646相当）** Custodian正式情報、canonical locator/revision/cutoff、承認済みB20 key/crosswalk、U1/U2原票と担当・権限・原本/receiptは未取得。未追跡WBS草案は根拠確認・承認なしのため保留。613見出し差、P210 cutoff表不一致、Clarify項目4も未解決。
