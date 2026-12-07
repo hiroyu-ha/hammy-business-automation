@@ -19787,3 +19787,34 @@ Build commit `6d456eb7ebcc7c1444b408af02a93f99acaa51ca` のraw commit object再h
 **未取得・未解決（Not retrieved/UNKNOWN）:** CORE P629本文/object、P210 cutoff表不一致とClarify項目4の訂正原典、商業P386の原票・権限・公式event、事業16–50のP613番号差の独立原記録、B51元タスク独立read log、各レーン一次原票・receipt/QA・同一取引ID入金証跡・本人労力ログは未取得または未解決。Build本文中の読了後SHA-only refは本巡回で再測定しておらず、その後の状態は未確認。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回608）** CORE P629を独立本文・object確認し、P210・Clarify項目4の訂正原典、商業P386証拠、P613番号差の独立記録、B51独立read log、各レーンの一次原票・権限・receipt/QA、同一取引IDの入金と本人労力証跡を取得すること。巡回600本文が記録したHQ・事業1–15・代替の後着refも次回に実測して必要なら照合する。
+
+## 巡回609 — Build P601独立照合・CORE P629追認
+
+### 前回608本文・開始時先端
+
+巡回608完了本文を本ファイルから実読した。前回報告SHA `1758adb2d864216f3fa16d6f7f0b697695b80321` は開始時 `git ls-remote` の `codex/hq-return` 実測値と一致した。開始時 `codex/build-out` は `e0505cd5694d1facc995342acf323386947d1350` であり、実測後にfetchした。Git identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 構築601 — commit・parent・本文・変更blob
+
+Build commit `e0505cd5694d1facc995342acf323386947d1350` のraw commit object再hashは同SHA。parentは `6d456eb7ebcc7c1444b408af02a93f99acaa51ca`、subjectは `Aggregate patrol 601 lane returns`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。本文 `codex/returns/build-out/patrol-601.md` を実読した。本文はCORE P630が前回SHA-onlyだったP629の本文・Git照合を完了したと記載している。6レーン集約で未取得とされた原票、custodian、receipt等も確認し、集約記録以上の業務証拠とは扱っていない。
+
+Build commitの変更4ファイルは、tree blob SHAと抽出内容の `git hash-object --stdin` 再hashがすべて一致した。
+
+| path | tree blob SHA | 内容再hash | 結果 |
+|---|---|---|---|
+| `codex/returns/build-out.md` | `3ae081736a5ceebc09e9001384a30743c5d977fa` | `3ae081736a5ceebc09e9001384a30743c5d977fa` | 一致 |
+| `codex/returns/build-out/patrol-601.md` | `b5c61a5543d84adc63b78fc04c009e391f5aa928` | `b5c61a5543d84adc63b78fc04c009e391f5aa928` | 一致 |
+| `codex/sessions/registry.md` | `b1c48aacab82e57a74e3d802422f7ccff8b44f6a` | `b1c48aacab82e57a74e3d802422f7ccff8b44f6a` | 一致 |
+| `operations/stability-ledger.md` | `8abb59189ed74791c4952074c5911b8e1c24d577` | `8abb59189ed74791c4952074c5911b8e1c24d577` | 一致 |
+
+### CORE P629 — 601の「本文・Git照合済み」主張の独立確認
+
+CORE refを `git ls-remote` で測定した値は `8bea9b04a61bb1fe770bb2bc6cfa51d4ebf1d8c7` で、その後にCORE refをfetchした。履歴上、P629 commit `9bff9a982d47b6bd2d67c1722ec9c67068dddbb9` は存在し、raw commit object再hashは同SHA。parentは `eadcb40a98038c91c1f9ac321bf40f3459ebe070`、変更pathは `codex/returns/core.md`、そのblob `06429423f901ea867ad4f664f706a1f7e3f40827` の内容再hashも一致した。CORE返却本文の巡回629節を実読し、正式原典・個人custodian・Windows原票30項目/11群・記入済receipt・「取得済み2」「取得5群」の一次証拠はいずれもNot retrieved/UNKNOWN、CMD1020はBLOCKEDと記録していることを確認した。
+
+続くCORE P630 `586d4086bf612ae7fb8ad094aacc304ae2702169` についてもraw commit再hashは同SHA、parentはP629 `9bff9a982d47b6bd2d67c1722ec9c67068dddbb9`、pathは同じ `codex/returns/core.md`、blob `e36361c05a2ccc5d72c27a1a6a288ba457d6312c` の再hashは一致した。P630本文はP629本文を実読したと記載し、30行・11群Not retrieved、receipt 0件、出典不明の取得数主張、CMD1020 BLOCKEDを引き継いでいる。
+
+**判定:** 構築601が記した「CORE P629は前回SHA-onlyから本文・Git照合済みへ移行」という範囲は、P629実体とP630による後続記録を独立確認できた。これはCORE返却Git本文の存在・内容・hash整合の追認であり、Windows原票の受領や独立業務証拠を意味しない。
+
+**未取得・未解決（Not retrieved/UNKNOWN）:** COREのgoal-reset/34正式原典、個人custodian/current claim/正規locator、Windows原票30/30行・11群と記入済receipt、「取得済み2」「取得5群」の根拠、CMD1020再開に必要な権威ある原本/hashは未取得または未解決。P210 cutoff表不一致、Clarify項目4、商業P386、P613番号差、B51独立read log、他レーンの一次原票・権限・receipt/QA、同一取引ID入金と本人労力ログも未解決。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期job変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回609）** COREの正式原典・custodian・Windows原票/receipt/取得数の一次根拠、P210・Clarify項目4の訂正原典、商業P386証拠、P613番号差の独立記録、B51独立read log、各レーンの一次原票・権限・receipt/QA、同一取引IDの入金証跡と本人労力ログを取得すること。
