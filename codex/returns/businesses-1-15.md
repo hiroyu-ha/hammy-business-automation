@@ -18872,3 +18872,34 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。照会は送信していない。
 
 **やりのこしたことは？（巡回631）** 5原票の原本・正式locatorを取得し、保管・提示担当者と正規取得経路を特定すること。5原票はNot retrieved / UNKNOWN、担当者・経路はNot identified / UNKNOWN。照会先未特定のため未送信。
+
+## 巡回632 — B04 5原票・保管/提示担当者の再照合
+
+### 前回631本文・開始先端
+
+巡回631完了本文（2026-12-07 18:32:14 JST、Worked 1m29s、報告SHA `3bde16d00fc510eb582c23283532171ca93733e5`）を実読した。開始時 `git ls-remote origin refs/heads/codex/businesses-1-15-return` 実測値 `3bde16d00fc510eb582c23283532171ca93733e5` は631報告SHAと一致。fetch後のorigin追跡refとHEADも同SHA。Git identityは `LPアトリエハマ <lpatorieham@gmail.com>`、直近コミット署名も同identity（`Record patrol 631 B04 source status`）。
+
+### 今回の資料差分
+
+- 横断index v81（ID `1ENyvkezDJJZXmyDb0-S3u7_0_kyyLqnF-a8lNvCH_xY`）が631後に `2026-12-07T09:17:23.749Z` 更新されたため本文を再取得・実読。追加されたB04 v302/v303/v304の箇所は部分書込、保存後cleanup、ファイル権限等の技術検査。現owner/claim・正式配布版採否は未確認のままで、今回の5原票や保管・提示担当者を示す一次証跡ではない。
+- 最新HQ master v42（ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`、更新 `2026-12-07T08:45:24.689Z`）も再照合。B04 v302/v303技術検収はowner/claim・配布版・対応FS確認後の採否判断を要求しており、5原票の原本・担当者の証跡は追加していない。
+- Drive個別検索：`B04 個別価格決裁票` は共通index v48（ID `1IIDDWJjVQzDh1r3r9Cxp-3PliRhFn4tE`）のみ。`B04 価格承認者` はHQ v29/v42等の関連要約で、B04個別の承認権限/決裁原典なし。`B04 現任責任者` は0件。owner/claim receipt・編集権限receiptの検索結果は要約、handoff、一般schedule receipt等で、記事単位の証跡なし。保管/提示担当者検索でも氏名・役割・正式locatorを示す原典なし。
+- v81更新時刻より後を指定したB04 Drive差分検索は0件。Gmailの `after:2026/12/07` B04・5原票・receipt・保管/提示担当者検索も全て0件、次頁なし。接続済みサービスの検索範囲であり、他保存先の不存在を証明しない。
+- 商品表示の¥980は価格決裁と扱わない。価格決定・判定変更・PASS格上げなし。照会は送信していない。
+
+### 5原票と担当者の取得可否
+
+| レーン定義どおりの原票名 | 取得可否 | 証跡・停止点 |
+|---|---|---|
+| 個別価格決裁票 | **Not retrieved / UNKNOWN** | 原本・正式locatorなし。共通index v48は索引に留まる。保管者・提示者未特定。 |
+| 価格承認者 | **Not retrieved / UNKNOWN** | B04個別価格の承認権限・実決裁を示す一次原典と承認者氏名なし。 |
+| 現任責任者 | **Not retrieved / UNKNOWN** | 現任者名・任命/担当原票・責務/任期の原典なし。Drive検索0件。 |
+| owner/claim receipt | **Not retrieved / UNKNOWN** | 記事ID `naad33c3ea259` の正規account、現owner、claim範囲/期間・確認日時を結ぶ記事単位receiptなし。 |
+| 編集権限receipt | **Not retrieved / UNKNOWN** | 記事単位の編集者ID、付与主体、権限範囲/期間・確認日時を示すreceiptなし。一般schedule receiptは代替不可。 |
+| 保管・提示担当者／正規取得経路 | **Not identified / UNKNOWN** | 原票別locator、保管役割/氏名、提示者、正規取得経路・連絡先を示す一次資料なし。照会先未特定。 |
+
+**前進:** 更新後の横断index v81、HQ v42、原票名別Drive検索、更新差分とGmail検索を再確認した。新しい技術検査記録と原票を区別し、接続済み範囲では5原票すべてNot retrieved / UNKNOWN、保管・提示担当者と正規取得経路はNot identified / UNKNOWNのまま。全保存先での不存在・恒久取得不能とは断定しない。¥980表示は価格決裁扱いせず、対外送信・価格決定・判定変更・PASS格上げなし。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。照会は送信していない。
+
+**やりのこしたことは？（巡回632）** 5原票の原本・正式locatorを取得し、保管・提示担当者および正規取得経路を特定すること。5原票はNot retrieved / UNKNOWN、担当者・経路はNot identified / UNKNOWN。照会先未特定のため未送信。
