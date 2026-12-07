@@ -4730,3 +4730,7 @@ The prior Build SHA `c396e8736e3690505e3b95f18986470bee1398df` matched initial l
 巡回606の読了後にB51代替 `601d202e71c42969073bfb6e9d002efc79385767` への移動を観測。SHA-only・本文未読・未検証で次巡回へ分離。他5 laneは移動なし。
 
 push後の最終再測定で事業1–15 `4b6a15798c3b0a8d94e1ee6aae08993f419a1339` を追加観測。SHA-only・本文未読・未検証として分離。B51代替 `601d202e71c42969073bfb6e9d002efc79385767` は不変。
+
+## 巡回607 — 654分6レーン集約
+
+巡回606完了SHA `28fb0dfc07446eecf46b78d89e2e7a74f577ba24` は開始時Build ls-remoteと一致。指定6レーン（HQ P613、1–15 P623、16–50 P624相当、代替P669相当、商業P614、CORE P636）を本文・parent・path/blob・commit/blob再hashで照合し全件一致。606で分離された事業1–15・代替の2 refも本文確認済み。P210/Clarify4、P386、P613差、B51 read log、業務一次証跡等は未解決・未取得。STOP/HOLD50維持。詳細：`codex/returns/build-out/patrol-607.md`。
