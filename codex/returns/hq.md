@@ -19537,3 +19537,28 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側
 - P603の完了時刻・Workedを示す独立記録を取得する。
 - 各レーンの一次原票、権限、receipt/QAを取得する。
 - 同一取引IDの受注・納品・請求・実入金証跡と本人労力ログを取得する。
+
+## 巡回599 — Build P591独立照合
+
+### 前回598本文・開始時先端
+
+巡回598完了本文を `codex/returns/hq.md` から実読した。前回報告SHA `b9d617c1138dc8fea8a4ac6cdb73e9f32843315c` は作業開始時 `git ls-remote` の `codex/hq-return` 実測値と一致した。開始時 `codex/build-out` は `da167b0656315b261f7bc485bc22430e16d8ed42` で、fetch後に確認した。Git identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 構築591 — commit・parent・本文・変更blob
+
+Build commit `da167b0656315b261f7bc485bc22430e16d8ed42` のraw commit objectを再hashし、commit SHAと一致した。parentは `1f4b171778dc4faf538d0993f10c91ba9af6d4b5`、subjectは `Aggregate patrol 591 lane returns`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。本文 `codex/returns/build-out/patrol-591.md` を実読し、P590完了記録を前提にした6レーン再照合、B51画面の独立read log未取得、その他の未解決項目を確認した。Git記録以外の証拠を推定で補っていない。
+
+変更4 pathのcommit tree blob SHAと、当該commitから抽出した内容を `git hash-object --stdin` で再hashした値は全件一致した。
+
+| path | tree blob SHA | 内容再hash | 結果 |
+|---|---|---|---|
+| `codex/returns/build-out.md` | `0add662adbbce78d217e0fea043418cf74d8e5ae` | `0add662adbbce78d217e0fea043418cf74d8e5ae` | 一致 |
+| `codex/returns/build-out/patrol-591.md` | `1d11413ba4c627b8b59731998cb9680aed69440b` | `1d11413ba4c627b8b59731998cb9680aed69440b` | 一致 |
+| `codex/sessions/registry.md` | `84646976c483b148615c6c1e56085947fb59e913` | `84646976c483b148615c6c1e56085947fb59e913` | 一致 |
+| `operations/stability-ledger.md` | `7eed31926ecd38d8f0fcbd57518f13b2e0a59778` | `7eed31926ecd38d8f0fcbd57518f13b2e0a59778` | 一致 |
+
+**前進:** 構築591のcommit object、parent、本文、変更4ファイルのblob再hashはすべて一致した。これはGit上の集約記録の整合性確認であり、取引・売上・入金の独立証明ではない。
+
+**未取得・未解決（Not retrieved/UNKNOWN）:** P210 cutoff表不一致とClarify項目4の訂正原典、B51元タスクの独立画面/read log、P603時刻・Workedの独立記録、各レーンの一次原票・権限・receipt/QA、同一取引IDの入金証跡および本人労力ログは未取得または未解決のまま。STOP・HOLD50を維持し、対外送信・応募・投稿・納品、ChatGPT定期job変更、判定変更・PASS格上げは行っていない。
+
+**やりのこしたことは？（巡回599）** P210とClarify項目4の訂正原典、B51元タスクの独立read log、P603の独立時刻/Worked記録、各レーン一次原票・権限・receipt/QA、同一取引IDの入金証跡と本人労力ログの取得。
