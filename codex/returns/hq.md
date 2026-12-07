@@ -19099,3 +19099,30 @@ B04価格決裁・担当任命・owner/claim/edit権限receipt、B20原票、B51
 STOP・HOLD50維持（B04限定解除の行使なし）。対外送信・応募・投稿・納品なし。ChatGPT定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回582）** 同一取引IDで結ぶ受注・納品・請求・着金の一次原票、正規tracker/権限/receipt、本人労力の作業ログを取得すること。各レーンの未取得原票、元タスク画面、P210とClarify項目4の訂正原典を確認すること。
+
+## 巡回583 — Build P575の独立照合
+
+### 前回582完了本文・開始時先端
+
+巡回582完了記録を `codex/returns/hq.md` で実読した。前回報告のpush後先端 `eca9af134bd07a2701130ea170d489d5ce64eb0d` は、今回開始時の `git ls-remote origin refs/heads/codex/hq-return` 実測値と40桁で一致した。開始時のBuild先端実測値は `b2fc394517eac17b6bbb917737f09d67a4ddb016`。両refを実測後にfetchした。Git identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 構築575 — commit・parent・本文・変更path/blob
+
+Build commit `b2fc394517eac17b6bbb917737f09d67a4ddb016` のraw commit objectを再hashし、同SHAを確認した。parentはBuild P574 `b8c113be3e7136957065ac1c46eed5c2b311bc90`。subjectは `Aggregate patrol 575 lane returns`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。本文 `codex/returns/build-out/patrol-575.md` を実読した。本文は開始時ref照合、6レーン返却と後着更新、未取得/UNKNOWNの区分、元タスク画面の観測差、STOP/HOLD50維持を記録している。記載上、B04の価格決裁・担当・権限等の原票は未取得であり、今回もそれらの原票は取得していない。
+
+変更pathは4件。各pathのtree entry blob SHAとblob内容から `git hash-object` で再計算した値は一致した。
+
+| path | tree blob SHA | 内容再hash | 結果 |
+|---|---|---|---|
+| `codex/returns/build-out.md` | `d037192c6acc87f075227e2c7899fb5afbcae5d0` | `d037192c6acc87f075227e2c7899fb5afbcae5d0` | 一致 |
+| `codex/returns/build-out/patrol-575.md` | `fa5e386014768b78095fa2d22d31a55897e3f203` | `fa5e386014768b78095fa2d22d31a55897e3f203` | 一致 |
+| `codex/sessions/registry.md` | `374b81d2221a7eca6ace1ac13aa7e755a282c0ef` | `374b81d2221a7eca6ace1ac13aa7e755a282c0ef` | 一致 |
+| `operations/stability-ledger.md` | `fb62531952f74f3b68299d2cf803c2c499e06724` | `fb62531952f74f3b68299d2cf803c2c499e06724` | 一致 |
+
+**前進:** P575のcommit object・parent・本文、および変更4 pathすべてのblobを独立照合し、一致を確認した。
+
+**未取得・未解決:** B04の価格決裁票、現任担当の任命原票、owner/claim/edit権限receiptは未取得。P210 cutoff表不一致、Clarify項目4の訂正原典、各レーンの一次原票・receipt/QA、同一取引IDの受注・納品・請求・着金証跡、本人労力10〜15%の作業ログも未取得または未解決。収益実績・達成時期は確認していない。未取得を推測で補わない。
+
+STOP・HOLD50維持（B04限定解除の行使なし）。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回583）** B04価格・担当・権限の原票取得、P210とClarify項目4の訂正原典取得、各レーンの一次証拠とreceipt/QAの確認、同一取引IDの入金証跡および本人労力の作業ログ確認。
