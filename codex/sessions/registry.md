@@ -4604,3 +4604,7 @@ B51元タスク画面は `Domain forbidden`、本文/日時/範囲未取得で�
 ## Patrol 577 evidence boundary — 2026-12-07 JST
 
 P576 Build SHA `a2d6ba37c3ca369b04c5dec5447d2e1c32ee82aa` matched the initial Build ls-remote tip. All six lane refs advanced during verification; final six lane bodies, parents, changed paths, commit object IDs and blob rehashes were checked. The B51 original-task URL still returns `Domain forbidden`; text/date/range unavailable, so the claimed HQ read-through-2026-12-05 versus shared-browser observation remains unresolved. No source receipts, transaction-linked deposits, labor logs, execution receipts, or independent QA were added. STOP/HOLD50 maintained; no external action, scheduled-job change, verdict change, or PASS upgrade. P210 and Clarify item 4 remain unresolved. Details: `../returns/build-out/patrol-577.md`.
+
+## Patrol 578 evidence boundary — 2026-12-07 JST
+
+P577 Build report `66f56401296b21cbcc2fc8bf9861060b64bd623f` matched initial ls-remote and fetched HEAD. Six lane refs were unchanged from P577; their commit IDs, parents, changed return paths and blob rehashes matched. No new lane completion or post-read SHA-only ref was present at the measured cutoff. B51 original-task text/date/range remains unavailable (`Domain forbidden`), so the HQ-attributed 2026-12-05 read discrepancy remains unresolved. No revenue, transaction, receipt/QA, or labor evidence was added. STOP/HOLD50 maintained; no external action, scheduled-job changes, verdict/PASS changes. P210 and Clarify item 4 remain unresolved. Details: `../returns/build-out/patrol-578.md`.

@@ -3230,3 +3230,7 @@ B51元タスク画面は `Domain forbidden` で本文・日時・範囲を取得
 ## 巡回577 — 6レーン照合とB51元タスク観測差
 
 巡回576完了本文を実読。報告Build SHA `a2d6ba37c3ca369b04c5dec5447d2e1c32ee82aa` は開始時 `git ls-remote` とfetch後HEADに一致し、依頼記載のfeat/Build/6 lane先端も開始時実測値と一致した。再測定で6 laneすべてが前進していたため最新先端をfetchし、全6 laneの本文・parent・path/blob、commit再hashとblob再hashを照合して一致を確認。最終先端はHQ `033602bf149a5fc331eb68b7d71016b0ab56a375`、B1–15 `981cc3d9a6443cabd5b0f92735db61b9098ca437`、B16–50 `aa541a6edaafe44c56375f5d800bf3ae516a0445`、B51代替 `0e6f289633783e70cd810fe635970fd0cca259c2`、商業 `c0c90674860d8dbdaa78a3cdf4a29451124cb7e0`、CORE `bcbf6f89dbdf7321558cef67930f770ce52460c5`。B51元タスクは `Domain forbidden` で本文・日時・範囲未取得、本部/HQの2026-12-05読了申告との観測差は未解消。原票・取引ID入金・労力証跡は未取得。STOP/HOLD50維持、外部送信・定期job変更・判定/PASS変更なし、P210/Clarify4未解決。強化14は576の活動主題について非該当。詳細と全Git tupleは [巡回577](build-out/patrol-577.md)。
+
+## 巡回578 — 6レーン先端再確認
+
+巡回577本文を実読。前回報告Build SHA `66f56401296b21cbcc2fc8bf9861060b64bd623f` は開始時ls-remoteおよびfetch後HEADと一致。6レーンの開始値は巡回577の最終値とすべて一致し、fetch後にも動きなし。commit/parent/path/blobとcommit/blob再hashを再確認して一致。577以降の新規完了lane commit・追加未読refはいずれも0件。B51元タスクの `Domain forbidden` と本部/HQ側の2026-12-05読了申告の差は未解消。STOP/HOLD50維持、外部送信・job変更・判定/PASS変更なし、P210/Clarify4未解決、HAMMY-MONEY-001の入金/労力証跡未取得。詳細：[巡回578](build-out/patrol-578.md)。
