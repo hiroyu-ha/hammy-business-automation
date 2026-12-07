@@ -15728,3 +15728,23 @@ CMD1020は原本/full hashおよび独立検証可能な権威source evidenceが
 **前進:** 巡回637本文と開始先端を照合し、接続済みDrive/Gmail/Contacts検索、Git tree、台帳30行とreceipt様式を再確認した。**取得・解消の前進なし:** 正式原典、個人custodian、Windows原票・receipt、「取得済み2」「取得5群」の一次証跡は未取得。
 
 **やりのこしたことは？（巡回639）** goal-reset/34正式原典および個人custodian/current claim/正規locatorの取得。Windows原票30項目を権威ある担当者から認可済み経路で受領し、UTC取得・受領時刻、run/cycle、hash/bytes、manifest trust付きreceiptを作成すること。「取得済み2」「取得5群」の一次証跡を取得して不一致を解消すること。CMD1020再開に必要な原本/full hash・独立検証証跡も未取得。
+
+## 巡回639 — CORE基盤証跡とWindows原票の状態確認
+
+### 開始先端・巡回638本文
+
+開始時の git ls-remote origin refs/heads/codex/core-return は d5b3f8e86f1553bc12bd74cffde41e277f5c8a93 で、指示記載値と一致したためfetchした。巡回638本文を実読し、結論を現行tree・台帳・受入記録と照合した。HEADは同SHA、parent 0b3c8359cc97facba6054046f8b4d3c7422d5e76、subject Record patrol 638 evidence status、author/committerは LPアトリエハマ <lpatorieham@gmail.com>。
+
+### goal-reset/34・custodian・取得数主張
+
+今回の接続済みDrive完全一致検索 goal-reset/34 は0件。Driveの「取得済み2 Windows原票」「取得5群 Windows 原票」は各3件を返したが、確認したCORE/HQ運用・checkpoint文書は群別の一次manifest/receiptではなく、原bytes/hash・UTC取得・run-cycleを結ぶ証跡は確認できなかった。Gmail完全一致「取得済み2」「取得5群」「goal-reset/34」は各0件、Contacts「Windows原票 custodian」も0件。現行Git treeの名前検索にも正式原典はない。確認済みの接続範囲ではgoal-reset/34正式原典は **Not retrieved**、個人custodian/current claim/正規locatorは **UNKNOWN**。「取得済み2」「取得5群」の一次証跡は **未確認・UNKNOWN**、食い違いは **未解決**。検索範囲外の不存在は断定せず、主張は取得件数に数えない。
+
+### Windows原票11群・30行
+
+03-返却様式.csvの各データ行を再確認。行1–30の各行は intake_status=not retrieved、合計30/30行・全11群 **Not retrieved**。群別行数は1=3、2=1、3=2、4=3、5=4、6=3、7=2、8=4、9=3、10=3、11=2。各行の取得/受領時刻、run/cycle、execution ID/time、declared/computed hash/bytes、manifest trust referenceは空欄。台帳SHA-256は 101100b478c98698c1795ac888f5c5bdd296697a980031c9330fcd5a00cdb929。04-HQ受入記録様式.csvは空様式1行のみで、記入済receiptは0件（SHA-256 80101c2255a987fbc8a5f524d27f4a6d2123b8f671d95d8a76e4c9aa4cae7a6b）。READMEは原票未到着、実機作業/送付未実施とする。windows-operator-pack blob 9123175be6729ba9072c14ee97a1dd14d8a4828cは提出要求の定義であって、受領の証跡ではない。
+
+CMD1020は原本/full hashおよび独立検証可能な権威source evidence未取得のため **BLOCKED維持**。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**前進:** 巡回638本文と開始先端を照合し、接続済みDrive/Gmail/Contacts検索、Git tree、30行台帳と受入様式を再確認した。**取得・解消の前進なし:** 正式原典、個人custodian、Windows原票/receipt、「取得済み2」「取得5群」の一次証跡は未取得。
+
+**やりのこしたことは？（巡回640）** goal-reset/34正式原典および個人custodian/current claim/正規locatorの取得。Windows原票30項目を権威ある担当者から認可済み経路で受領し、UTC取得/受領時刻、run/cycle、hash/bytes、manifest trust付きreceiptを記録すること。「取得済み2」「取得5群」の発生源・対象群の一次証跡を得て食い違いを解消すること。CMD1020再開に必要な原本/full hash・独立検証証跡も未取得。
