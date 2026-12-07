@@ -17836,3 +17836,35 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側
 STOP/HOLD50維持。B04限定解除の行使なし。対外送信・応募・投稿・納品なし。ChatGPT定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。推測補完なし。
 
 **やりのこしたことは？（巡回597）** B04の5つの正式原票、実保管担当者と提示担当者の氏名、原票ID/版/hash/locatorの取得。現接続資料では提示者を特定できず、外部照会も行っていない。
+
+## 巡回598 — B04原票のDrive管理者候補と実保管者の切り分け
+
+### 前回本文と開始先端
+
+巡回597完了本文を実読した。報告先端 `97726d1dcd8c0233649366201e5e88a8155f9dec` は、開始時の `git ls-remote origin refs/heads/codex/businesses-1-15-return` 実測値と一致した。指定値を正としてself/HQをfetchし、開始HEADも一致。Git identityは `LPアトリエハマ <lpatorieham@gmail.com>`。前回597で実施済みの原票語句検索と照会下書きは重ねず、権限metadataおよび597後のHQ返却差分を確認した。
+
+### 今回追加で確認した原典
+
+| 原典 | locator | 今回見えた事実と限界 |
+|---|---|---|
+| B04候補folder `AI事業Claude_1~15` | Drive ID `1eeNU2cijLwcTHSSQ8U7BF3WQjJQL3Va6`、permission metadataのsource visibilityは `permission_metadata_available` | 返却された権限entryはDrive owner `hiroyu.hama@gmail.com`（表示名 `ha ma`）。これは当該Drive folderのownerであり、B04価格票や任命台帳の保管・提示担当者とは確認されていない。 |
+| B04 master v29 | Drive ID `1Yh87B39KAuc06d_xR5U2nXWFZn8k_LgxbEJ6TezwClw` | 返却された権限entryは上記と同じDrive ownerのみ。note記事のowner/claim/edit権限receiptを示すものではない。 |
+| B04 handoff v1 | Drive ID `1Xs57HrDsMVycEZZUBPLVSNQ2lo3MDJ6F` | 返却された権限entryは上記と同じDrive ownerのみ。handoffの記述・Drive file ownerから現任商品責任者や価格承認者を推定しない。 |
+| HQ返却 `codex/returns/hq.md` | fetchしたHQ ref `7745ef956e80904e3316d61aeac4c573e1e3cc2f`、最新節は巡回588（Build P580独立照合） | HQ巡回588本文はB04価格・担当・権限原票を未取得としており、新しいB04個別原票や実保管担当者は示していない。これはHQ集約記録であり、B04原票そのものではない。 |
+
+### 取得可否・提示担当者
+
+| 要件 | 判定 | 取得または確定に必要な提示物 |
+|---|---|---|
+| B04個別価格決裁票（¥30,000/¥50,000） | **Not retrieved / UNKNOWN** | 商品版・提供範囲・選択価格・根拠・承認者・日付・決裁状態を結ぶB04固有の決裁原票。 |
+| 価格承認者 | **Not retrieved / UNKNOWN** | 現行価格権限表とB04の個別決裁receipt。Drive owner metadataは承認権限の証拠にならない。 |
+| 現任責任者 | **Not retrieved / UNKNOWN** | 氏名・職責・発効日/有効期間を含む現行任命receiptまたは責任者台帳。 |
+| owner/claim receipt | **Not retrieved / UNKNOWN** | note記事 `naad33c3ea259` と正規アカウント、現owner、claim範囲/期間、確認時刻を結ぶ媒体receipt。 |
+| 編集権限receipt | **Not retrieved / UNKNOWN** | 記事単位の編集者ID・範囲・期間・付与者・確認日時を記録したreceipt。 |
+| 原票の実保管者・提示担当者 | **Not identified / UNKNOWN** | Drive owner `hiroyu.hama@gmail.com` はこのfolder・文書の管理者候補として特定できたが、原票の所持・提示責任者とは確認できない。note account/媒体権限管理者も未特定。原票を持つ担当者による原本提示または正式な保管先・担当者の特定が必要。 |
+
+**前進:** B04関連Drive資産3件の権限metadataから、既存文書群のDrive owner候補を原票管理者と混同せず記録した。これは照会候補の特定までであり、5つの要求原票の取得・責任者の確定は0件。対外照会は送っていない。前回597の未送信照会下書きを再作成せず保持する。
+
+STOP・HOLD50維持。B04限定解除の行使なし。対外送信・応募・投稿・納品なし。ChatGPT定期job変更・新規作成・再有効化なし。判定変更・PASS格上げなし。UNKNOWNを推測で埋めていない。
+
+**やりのこしたことは？（巡回598）** Drive owner候補から原票の所在・実保管担当者・提示担当者を特定し、価格決裁票、承認権限、現任任命、note owner/claimおよび編集権限receiptの原本を取得すること。現時点では照会未送信のため、原票の保管者・提示者と5項目は未確定。
