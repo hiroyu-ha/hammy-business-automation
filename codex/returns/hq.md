@@ -19973,3 +19973,5 @@ Build commit `28fb0dfc07446eecf46b78d89e2e7a74f577ba24` のraw commit object再h
 **やりのこしたことは？（巡回614）** Build・代替・事業1–15の読了後に移動したrefがあればSHA-onlyで分離する。P210・Clarify項目4・P386・P613の原典、B51独立read log、代替の業務原票、B04原票と担当者、各レーンの一次原票・権限・receipt/QA、同一取引ID入金と本人労力の証跡を取得する。
 
 push後の `git ls-remote` でBuild refは `b0b98ad11c563b3c7c32a8196fd5c9849f3a8603` に進んだ。これは今回照合したP606 `28fb0dfc...` より後の先端で、SHAのみ確認・本文/object未検証として次巡回へ分離する。代替 `601d202e...` と事業1–15 `4b6a1579...` は変化なし。HQ push先端は本巡回記録 `bb378b964cf9a3d603e469b886c87ba9645f76c5`。
+
+後続記録push後の再測定ではBuild ref `eb2d740928672400c4e8bd166ed7078d58583f07`、事業1–15 ref `760a262c37cc631615f5dfd33e5c893e75d0ee1c` にそれぞれ進んだ。代替refは `601d202e71c42969073bfb6e9d002efc79385767` のまま。Buildのeb2dと事業1–15の760aはSHAのみ確認し、本文/object未検証として次巡回へ分離する。
