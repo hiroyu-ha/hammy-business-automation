@@ -18353,3 +18353,32 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。照会文は既存下書きのみ、未送信。P210・Clarify項目4は未解決のまま。
 
 **やりのこしたことは？（巡回614）** 5原票の正式locator/原本と、保管者・提示担当者・正規取得経路の特定。5原票はNot retrieved / UNKNOWN、担当者・経路はNot identified / UNKNOWN。照会先未特定のため下書きのまま未送信。
+
+## 巡回615 — B04 5原票の取得状態・担当者の再確認
+
+### 前回614本文・開始先端
+
+巡回614完了本文（2026-12-07 14:28:25 JST、報告SHA `609ff3eaeb39ba6ace72606ec09b3536aff4f5e6`）を実読した。開始時 `git ls-remote origin refs/heads/codex/businesses-1-15-return` 実測値 `609ff3eaeb39ba6ace72606ec09b3536aff4f5e6` と一致。fetch後のHEADとorigin追跡refも一致。Git identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 今回の照合結果
+
+- 接続済みDriveで `B04 個別価格決裁票`、`B04 価格承認者`、`B04 現任責任者`、`B04 owner claim receipt`、`B04 編集権限 receipt` を個別検索。個別価格決裁票は共通index v48、価格承認者・owner/claim・編集権限はHQ/CORE要約・引継ぎ・商品資料等が結果となり、現任責任者は0件。指定のB04個別決裁票、氏名付き権限原票、記事単位receiptとして取得できるものはなかった。
+- 保管担当者/提示担当者の検索でも、原票locator、保管役割・氏名、提示者または正規アクセス手順を示す一次原典は見つからなかった。結果に含まれる最新の関連原典はHQ v42（ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`、更新 `2026-12-07T04:47:52.280Z`）および横断index v81（ID `1ENyvkezDJJZXmyDb0-S3u7_0_kyyLqnF-a8lNvCH_xY`、更新 `2026-12-07T05:17:21.343Z`）。v81のB04追補は現claim・配布版・権限要件の新原票なしとし、同じ技術検査は反復しない方針を記載。原票担当者は特定していない。
+- `B04` を前回615作業開始後の更新時刻で絞ったDrive検索は0件。Gmailの `after:2026/12/07 B04` と5原票名称による検索も0件・次頁なし。これらは接続済みDrive/Gmail上の検索範囲であり、別の保存先にある原票の不存在を意味しない。
+
+### 5原票・保管/提示担当者の状態
+
+| レーン定義の名称 | 取得可否 | 未取得項目と担当者/経路 |
+|---|---|---|
+| 個別価格決裁票 | **Not retrieved / UNKNOWN** | B04個別決裁原票・locator・保管担当者・提示担当者を確認できず。価格は決めない。 |
+| 価格承認者 | **Not retrieved / UNKNOWN** | 承認権限を持つ氏名・有効期間・個別承認記録・保管/提示担当者が未確認。 |
+| 現任責任者 | **Not retrieved / UNKNOWN** | 現任者の氏名・任命原票・責務・任期を確認できず。 |
+| owner/claim receipt | **Not retrieved / UNKNOWN** | `naad33c3ea259`の正規note account・現owner・claim範囲/期間・確認日時を結ぶreceiptなし。 |
+| 編集権限receipt | **Not retrieved / UNKNOWN** | 記事単位の編集者ID・付与主体・権限範囲/期間・確認日時のreceiptなし。 |
+| 保管・提示担当者／正規取得経路 | **Not identified / UNKNOWN** | 原票別locator、実保管者、提示者、連絡先および正規取得手順を示す証跡なし。照会先は未特定。 |
+
+**前進:** 巡回614後の更新差分検索と5原票・担当者/経路の個別検索を実施した。接続済み資料では全5原票未取得、保管・提示担当者と取得経路も未特定のまま。原票不存在・恒久取得不能とまでは断定しない。価格決定・判定変更・PASS格上げなし。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。照会文は既存下書きのみ、未送信。
+
+**やりのこしたことは？（巡回615）** 5原票の正式locator/原本を取得し、保管担当者・提示担当者・正規取得経路を特定すること。全5原票はNot retrieved / UNKNOWN、担当者・経路はNot identified / UNKNOWN。照会先未特定のため未送信。
