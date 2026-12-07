@@ -4881,3 +4881,40 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側
 - 正規tracker ownerから基準時点・母集団・状態定義・進行中取引の有無/区分別件数と集計根拠を取得する（現在UNKNOWN、0件ではない）。
 - 同一取引IDで受注・納品/受領・請求・実入金を結ぶ原票を取得しP386を検証する。
 - P210 cutoff表不一致とClarify項目4の訂正原典を取得する（未解決）。
+
+## 巡回631 — P386原典と商業取引状態の取得可否
+
+### 巡回630完了本文と開始先端の照合
+
+開始時 `git ls-remote` 実測値 `codex/commercial-return` は `f4e2e79df22b5bc807401ec7bc39409c4e9f5cb3` で、指定開始SHAおよび巡回630完了SHAと40桁一致した。明示refをfetchし、取得先端も同じだった。巡回630 commitのparentは `e6e906ff237ab39beab6e7d3b783a3ff123338f3`、subjectは `Record patrol 630 P386 evidence availability`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。前回完了本文とcommit情報を照合した。作業開始時にgit identityを設定し、最初のコミット前に `git log --show-signature` で既存commitの署名表示を確認した。
+
+### 今回確認した資料と検索結果
+
+巡回630先端の内部追跡資料 `codex/requests/goal-reset/38/03-p386-source-register.md`（blob `ea8817c85a8fb21d9b041fccbc6fc15dcdbe3246`）、`codex/returns/commercial-execution.md`（blob `119818a6c946470307db6899404a81a4021bfce2`）、`codex/returns/commercial-owner-handoff.md`（blob `71b73b7072240caec8e8879fde662af929fe9c06`）を確認した。これらは必要証跡・持ち主役割を記録する内部資料であり、承認済み対象一覧、事業別原票、正規locator、実担当者権限の一次記録ではない。各blobは前回確認時から変わっていない。
+
+Drive検索 `P386 approval approved five business evidence`、`P386 canonical source record mapping owner`、`P386 audit reconciliation latest date official`、`P386 ongoing transactions by status count` は4件とも結果0件だった。検索0件は資料不存在の証明ではない。今回、新たな業務一次資料は取得できなかった。
+
+| 確認項目 | 巡回631の取得可否 | 不足する原典・持ち主役割 |
+|---|---|---|
+| P386承認済み対象一覧（5事業） | **未取得 / UNKNOWN** | P386決定者または一覧正本管理者の承認一覧、承認event、対象ID・版/hash・改版履歴。 |
+| 対象5事業の原票ID・版/hash・正規locator対応 | **未取得 / UNKNOWN** | 各事業の原記録custodian/source-system管理者による原票台帳、read-only locator、receipt。 |
+| 実担当者・権限・scope・有効期間 | **未取得 / UNKNOWN** | 商業/HQ owner、assignment台帳custodian、tracker ACL/custodian管理者が保持する実ユーザーIDと監査可能な権限・scope・期間。役割から個人を推定しない。 |
+| scope一致の公式照合event | **Not retrieved** | 照合プロセスowner、field/schema管理者、audit-log custodianによるscope付きevent ID、actor role、outcome、event時刻・記録時刻。 |
+| 公式最新照合日 | **未取得 / Not retrieved** | 同じscopeの正規date field/timezoneと監査可能な最新原記録。dashboard更新時刻で代用しない。 |
+| 進行中取引の有無・総数・区分別件数 | **UNKNOWN（0件を意味しない）** | 正規tracker owner/集計仕様管理者による基準時snapshot、scope・母集団・状態/取消/重複規則・元行・集計式。 |
+| 同一取引IDで受注から実入金までをつなぐ証拠 | **未取得 / 検証不能** | 契約/受注、納品/受領QA、請求、決済・着金の原票とreceiptを同一IDで結ぶ記録。 |
+
+**前進した項目:** 巡回630の完了SHAとの一致、内部資料blob、Drive関連4検索を再確認し、各項目の取得可否を原典ベースで更新した。
+
+**未前進:** 承認一覧・原票対応・担当者/権限・公式照合event/最新日・進行中取引の有無と件数は未取得。取引状態はUNKNOWN（0件ではない）。P386は未検証。照会は送信していない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得は推測で補わず、P210 cutoff表不一致とClarify項目4は未解決のまま保持する。既知の94行削除はstagedのまま保持し、今回のpushに含めない。今回の追記のみを別indexでコミットする。
+
+**やりのこしたことは？（巡回631）**
+- P386決定者/一覧正本管理者から承認一覧、承認event、対象ID、版/hash、改版履歴を取得する。
+- 各事業の原記録custodian/source-system管理者から原票ID・版/hash・正規locator・receiptを取得する。
+- 商業/HQ owner、assignment台帳custodian、tracker ACL管理者から実担当者・権限・scope・有効期間を取得する。
+- 照合プロセス/schema/audit-log管理者からscope一致の公式eventと正規date fieldによる最新照合日を取得する。
+- 正規tracker ownerから基準時点・母集団・状態定義・進行中取引の有無/区分別件数と集計根拠を取得する（現在UNKNOWN、0件ではない）。
+- 同一取引IDで受注・納品/受領・請求・実入金を結ぶ原票を取得しP386を検証する。
+- P210 cutoff表不一致とClarify項目4の訂正原典を取得する（未解決）。
