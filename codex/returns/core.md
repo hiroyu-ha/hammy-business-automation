@@ -15872,3 +15872,25 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側
 前進：641/642からの先端連鎖と30行台帳を再照合し、役割一覧から責任ロールと現時点で不足する実名・locatorを分けて記録した。受領や不一致解消の前進なし。
 
 やりのこしたことは？（巡回644） goal-reset/34正式原典、個人custodian/current claim/正規locatorの権威資料を入手すること。Windows実機担当者またはsource ownerを権威記録で特定し、認可済みprivate routeで30項目の原票・trusted manifest・receiptを受領して各行の取得時刻、run/cycle、hash/bytesを記録すること。「取得済み2」「取得5群」の発生源と対象行を示す一次証跡を得て差異を解消すること。CMD1020再開に必要な同一revisionの原本/full hashと独立検証証跡も未取得。
+
+## 巡回644 — Windows原票・CORE基盤証跡の状態再確認
+
+### 開始先端・巡回643本文
+
+開始時の git ls-remote origin refs/heads/codex/core-return は 31020987f797444abd42cec887a832a1beca07e4 で、指示記載値と一致した。fetch後に巡回643完了本文を実読し、HEAD 31020987f797444abd42cec887a832a1beca07e4、parent 1de4ef0eae47bcb58c6a79e4821bb2f941aa1a91、subject Record patrol 643 evidence status、author/committer LPアトリエハマ <lpatorieham@gmail.com> を確認した。
+
+### goal-reset/34・custodian・取得主張の再検索
+
+接続済みDriveで goal-reset/34 と HAMMY-MONEY-001 goal-reset 34 を検索し、いずれも0件。より広い「goal reset formal definition 34」検索結果にも、確認範囲でgoal-reset/34正式原典と特定できる資料はなかった。Driveの取得主張語検索は各10件で、結果にCORE/HQ運用・履歴文書を含むが、確認できた文書から対象群・原bytes/manifest・取得日時/run-cycleを結ぶ一次receiptは確認できない。Gmailの「goal-reset/34」および取得主張語検索は0件、Contactsの Windows原票 custodian 検索も0件。したがって検索範囲でgoal-reset/34正式原典は Not retrieved、個人custodian/current claim/正規locatorは UNKNOWN。「取得済み2」「取得5群」の一次証跡は未確認、食い違いは未解決。検索範囲外に資料が存在しないとは断定しない。
+
+### Windows原票30行・受入様式
+
+03-返却様式.csvの30データ行を行ごとに再照合した。行1〜30すべて not retrieved、全11群未取得で641〜643から変化なし。群別件数は1=3、2=1、3=2、4=3、5=4、6=3、7=2、8=4、9=3、10=3、11=2。取得/受領UTC、run/cycle、execution、declared/computed hash・bytes、manifest trust欄は全行空欄。台帳SHA-256 101100b478c98698c1795ac888f5c5bdd296697a980031c9330fcd5a00cdb929。04-HQ受入記録様式.csvは雛形行1件のみで status not retrieved、他欄は空欄、記入済receipt 0件。SHA-256 80101c2255a987fbc8a5f524d27f4a6d2123b8f671d95d8a76e4c9aa4cae7a6b。
+
+群別担当経路一覧の責任ロールは既知だが、個人名/current claim、実system locator/path/run IDは未取得のまま。承認済みprivate routeでの原票受領や実機操作は行っていない。Drive履歴のCMD1020 copy/hash記載は、受入様式の群7 receipt・対象同一性・独立検証証跡を補わないため、群7を含む原票状態は変えない。
+
+CMD1020は BLOCKED維持。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期job変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+前進：巡回643との先端照合、goal/reset識別子と取得主張語のDrive検索、Gmail/Contacts検索、30行台帳と受入様式の再確認を記録した。原典・custodian・原票の取得および取得数差異の解消は進んでいない。
+
+やりのこしたことは？（巡回645） goal-reset/34正式原典と個人custodian/current claim/正規locatorの権威資料を取得すること。Windows実機担当者またはsource ownerを権威記録で特定し、認可済みprivate routeで原票30項目・trusted manifest・受入receiptを受領し、取得UTC、run/cycle、hash/bytesを記録すること。「取得済み2」「取得5群」の発生源と対象行を示す一次証跡を得て差異を解消すること。CMD1020再開に必要な対象同一revisionの原本/full hashと独立検証証跡も未取得。
