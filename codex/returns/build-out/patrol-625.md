@@ -65,7 +65,7 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側
 
 ## 初回push後の追加ref前進（SHAのみ）
 
-2026-12-07 21:xx JST頃のpush後 `git ls-remote` ではBuild `a82a341d1ac62116cea7e76a23e7fd647f2bb6b0` と一致。HQ、商業、COREが読了時のcutoffからさらに進んだ。本文・commit・parent・path/blobには触れず、SHA-only・未読・未検証として次巡回へ分離する。B1–15、B16–50、B51代替は直前測定値から変化なし。
+2026-12-07 21:11 JST頃のpush後 `git ls-remote` ではBuild `a82a341d1ac62116cea7e76a23e7fd647f2bb6b0` と一致。HQ、商業、COREが読了時のcutoffからさらに進んだ。本文・commit・parent・path/blobには触れず、SHA-only・未読・未検証として次巡回へ分離する。B1–15、B16–50、B51代替は直前測定値から変化なし。
 
 | ref | push後SHA | 状態 |
 |---|---|---|
@@ -76,3 +76,8 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側
 | `codex/businesses-51-100-return` | `26bb1d668218cd20db08e24253a24e60d284e65d` | SHAのみ・本文未読・未検証のまま |
 | `codex/commercial-return` | `532aa3fad1568b1258d234ddf7d1e16140af861d` | SHAのみ・本文未読・未検証 |
 | `codex/core-return` | `b81be3294106af7a679c5c68f9ae79197ee91ca2` | SHAのみ・本文未読・未検証 |
+
+
+## 2回目push後の追加ref前進（SHAのみ）
+
+2026-12-07 21:11 JST頃の2回目push後 `git ls-remote` でBuild `7878bf37d99b8d562e2119cac1d75486312e3ef8` を確認。事業16–50が直前測定 `c028ae3b1f0959541f58555de695b273ea82bfe0` から `a2d6d476a50bab0d796e653b105d914b268c0055` へ進行したため、SHAのみ記録し本文・object・parent・path/blob未読/未検証で次巡回へ分離する。その他のlaneは直前測定から不変。
