@@ -18412,3 +18412,22 @@ v42には別の `U1:X151` / QA_NATIVE `P1332:Z1363` のFORMULA検収（30/30一�
 **前進・停止点:** 対象Drive文書の最新更新（v42）を再取得し、既知入力タブの指定範囲と関連Drive/Gmailを再検索したが、取得可否の状態変化を裏づける原典は得られなかった。要求項目は未取得/UNKNOWNのまま。本番接続の前提は未閉鎖。照会案は下書きまでで送信なし。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、ChatGPT定期ジョブ変更なし、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。
 
 **やりのこしたことは？（巡回607相当）** Custodian情報、canonical locator/revision/cutoff、承認済みB20 row/key、U1/U2原典・担当・権限・原本・receipt、対象事業の入金証跡が未取得。照会先未特定で下書き未送信。P210 cutoff表不一致とClarify項目4も未解決。
+
+## 巡回608相当 — 事業20本番接続原典の取得可否確認
+
+- **開始時先端・607本文の照合:** 開始時 git ls-remote origin refs/heads/codex/businesses-16-50-return は feaaf8d5875324cea4724c7599d7652861870ddd で、本部提示の607報告SHAと一致。fetch後HEADも一致した。607コミット親 1785ab71751fef99c91b00354652dbc30d5da174、対象path codex/returns/businesses-16-50.md、blob fc83a0d19044a9465d46ddca81a27c8d956b03b2、subject Record patrol 607 source availability review、署名状態N。identity LPアトリエハマ <lpatorieham@gmail.com>。
+- **最新資料の再取得:** HQ MASTER DELTA v42（Drive ID 1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc、Drive metadata更新 2026-12-07T03:47:23.802Z）と16–50 MASTER_INDEX v100（Drive ID 1b0XgktgY4Oyg_uFLD3zv10WcfwotuJTc、更新 2026-12-07T00:00:49.486Z）を本文再取得。v42はHQ/他部門追補を含むが、本文内のcustodian/台帳管理者記載はなく、事業20の責任者任命・担当割当原典を確認できなかった。v100は研究権限のみ、現claim新証拠なし、所要既知9件/未計測31件、全体所要UNKNOWN、本番配備・実取引・GOAL追加PASS各0との記載を維持。これは文書内の報告として扱い、個別の実取引や入金の独立証明としない。U1:X151はセル範囲で、原票IDではない。
+- **検索範囲と結果:** Driveの「B20 custodian appointment」は0件、「U1 U2 B20 original source」は0件。Gmail限定検索「B20 + custodian/owner-claim」と「U1 + U2 + 事業20」は各0件・次ページなし。事業進捗ダッシュボードの「入力」tab A1:O1065/P1:AC1065をB20/事業20で走査し、4検索とも全1065行・一致0・切捨てなし。これらは接続済みDrive/Gmailおよび指定tab/range内の結果であり、他tab/別台帳全体の不存在証明ではない。
+
+| 対象 | 608取得判定 | 根拠・不足 |
+|---|---|---|
+| Custodian正式実名・担当ID・権限・照会経路 | 未取得 / UNKNOWN | 任命、担当割当、権限規程、公式窓口の原典なし。照会先未特定。 |
+| Canonical locator/revision/cutoff | 未取得 / UNKNOWN | 承認済み正本、適用revision/cutoffの証跡なし。 |
+| B20 row/key・承認crosswalk | 未取得 / UNKNOWN | 指定入力tabでB20/事業20一致なし。40/40表示対応は安定keyの証拠ではなく、別tab/台帳未確認。 |
+| U1/U2正式名称・期間・原票ID・格納先・担当/権限 | 未取得 / UNKNOWN | source register/個別locator・担当/権限割当なし。 |
+| U1/U2原本/native export・receipt | 未取得 / UNKNOWN | 原本とreceiptを取得できず。 |
+| 対象事業の月5万円/月20万円入金証跡 | 未取得 / UNKNOWN | 同一取引IDで受注から着金までを示す証跡なし。達成扱いにしない。 |
+
+**前進・停止点:** 607本文を実読し、最新取得可能なHQ/部門文書と既知入力tabを再確認したが、状態を変える原典は見つからなかった。原典群は未取得/UNKNOWNで、本番接続前提は未閉鎖。照会案は下書きまでで送信なし。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、ChatGPT定期ジョブ変更なし、mainへ直接pushなし、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は訂正原典がないため未解決のまま維持。
+
+**やりのこしたことは？（巡回608相当）** Custodian情報、canonical locator/revision/cutoff、承認済みB20 row/key、U1/U2原典・担当・権限・原本・receipt、同一取引IDの入金証跡は未取得。照会先未特定で草案未送信。P210 cutoff表不一致とClarify項目4も未解決。
