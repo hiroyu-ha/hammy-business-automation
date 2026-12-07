@@ -3314,3 +3314,7 @@ P595 Build report `ae2924d371e4148a8e5cdfc1e57b1abbc1e1def8` matched initial ls-
 ## Patrol 597 evidence boundary — 2026-12-07 JST
 
 P596 Build report `2a28ebc499229e9e791c64acf8c0219f1e275810` matched initial ls-remote and fetched HEAD. Six requested returns (HQ P603 verification, B1–15 P613, B16–50 P614-equivalent supplement, B51 alternate P659-equivalent, Commercial P604, CORE P626) were body/parent/path/blob and commit/blob rehash checked; all matched. The P595/P596 SHA-only HQ and B51 alternate refs were body-checked. B51 independent read log remains Not retrieved; P210/Clarify4 and primary records, permissions, receipts/QA, transaction-linked revenue and labor evidence remain unresolved or Not retrieved/UNKNOWN. The P613 report number vs P614-equivalent body section difference remains as recorded in that return. Post-read ls-remote showed no lane movement. STOP/HOLD50 maintained; no external/scheduled-job action or verdict/PASS change. Details: [巡回597](build-out/patrol-597.md).
+
+## 巡回598 — 645分6レーン照合
+
+巡回597報告SHA `1f629c1eb93b16524108cf97bc9ed2111e89938f` は開始時Buildのls-remoteと一致。指定6レーン（HQ P604、1–15 P614、16–50 P615相当、B51代替P660相当、商業P605、CORE P627）の本文・parent・path/blobとcommit/blob再hashを照合し、すべて一致。一次原票、権限、receipt/QA、同一取引IDの実入金、本人労力証跡は追加されていない。P210/Clarify4とB51独立read logの観測差は未解決。読了後のref移動なし。STOP/HOLD50、対外送信なし、定期job変更なし、判定/PASS変更なし。詳細：[巡回598](build-out/patrol-598.md)。

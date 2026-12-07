@@ -4688,3 +4688,7 @@ P591 Build `da167b0656315b261f7bc485bc22430e16d8ed42` matched start ls-remote. S
 ## 巡回597 — 644分6レーン照合
 
 前回596報告 `2a28ebc499229e9e791c64acf8c0219f1e275810` は開始時Build ls-remoteと一致。HQ P603、1–15 P613、16–50 P614相当、B51代替P659相当、商業P604、CORE P626の本文・parent・path/blob・再hashを照合し全件一致。595/596でSHA-onlyだったHQとB51代替も本文照合済み。読了後のref進行なし。B51元タスク独立read log未取得、P210/Clarify4未解決、一次原票・権限・receipt/QA・入金・労力証跡は未取得。STOP/HOLD50、対外送信/job/判定変更なし。詳細：`codex/returns/build-out/patrol-597.md`。
+
+## Patrol 598 evidence boundary — 2026-12-07 JST
+
+Six requested lane-return commits were body/parent/path/blob and commit/blob rehash checked. This repository review adds no operational receipt, primary-source authority, permission, transaction-linked revenue, independent QA, or labor evidence. P210 cutoff mismatch, Clarify item 4, and the B51 original-task read-log observation gap remain unresolved; underlying evidence remains Not retrieved/UNKNOWN. No post-read lane movement. STOP/HOLD50 maintained; no external or scheduled-job action or verdict/PASS change. Details: `../returns/build-out/patrol-598.md`.

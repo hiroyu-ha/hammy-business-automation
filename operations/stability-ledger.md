@@ -3026,3 +3026,7 @@ Six lane return documents, including the P595 SHA-only HQ and B51 alternate refs
 ## 巡回597 evidence boundary — 2026-12-07 JST
 
 Six lane return documents, including the P595/P596 SHA-only HQ and B51 alternate refs, were body/parent/path/blob and commit/blob rehash checked. This repository review adds no operational receipts, primary-source authority, transaction-linked revenue, independent QA or labor evidence. B51 independent read log and its observation gap, P210 and Clarify item 4 remain unresolved. P613 report number vs P614-equivalent body heading remains an identified record difference. Post-read ls-remote showed no movement. No stability day or verdict/PASS status advanced. STOP/HOLD50 maintained; no external or scheduled-job action. Details: `../codex/returns/build-out/patrol-597.md`.
+
+## 巡回598 — 6レーン照合
+
+HQ P604、事業1–15 P614、16–50 P615相当、B51代替P660相当、商業P605、CORE P627の本文・parent・path/blob・commit/blob再hashを照合。結果一致。新しい一次原票・権限・receipt/QA・取引入金・本人労力証跡はなし。B51元タスク独立read logの観測差、P210、Clarify4は未解決。STOP/HOLD50維持、判定/PASS変更なし。詳細：`codex/returns/build-out/patrol-598.md`。
