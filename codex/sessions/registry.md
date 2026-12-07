@@ -4847,3 +4847,7 @@ A subsequent Patrol 617 ls-remote observed B1–15 advance to `81da93a4d202a048f
 ## 巡回626 evidence boundary — 2026-12-07 JST
 
 673分6 lane本文・parent/path/blob/raw commit/blob再hashを照合し一致。P625後着6 laneを本文確認。B51指定 `26bb1d66…` と開始時実先端 `75f3295d…` は親子連続で両方検証済み。P613独立Build本文/SHA未解決。P210/Clarify4、B16見出し差、B51 read log、業務一次原票/権限/receipt/収益/労力証跡は未取得/UNKNOWN。読了後のCommercialとCOREはSHA-only/unread/unverified。STOP/HOLD50維持、対外送信/job変更/判定/PASS変更なし。詳細 `../codex/returns/build-out/patrol-626.md`。
+
+## 巡回627 evidence boundary — 2026-12-07 JST
+
+巡回626 commit `5cc912ebe9a8fa10238b14f34e08211148f12a9a` のpush未完了を解消し、Build先端への反映を `git ls-remote` で確認。674分の指定6laneを本文・parent・path/blob・raw commit/blob再hashで照合し一致。読了後に進んだHQ・B51代替・商業・COREはSHA-only/unread/unverified。P613専用Build本文/SHA、P210/Clarify4、B16見出し差、B51独立read log、業務一次証跡は未取得/UNKNOWN。STOP/HOLD50維持、対外送信・job変更・判定/PASS変更なし。詳細 `../codex/returns/build-out/patrol-627.md`。

@@ -3182,6 +3182,10 @@ Six lane returns for patrol 672 reconciled by body, parent, path/blob, and raw c
 Patrol 625 post-push measurement observed HQ, Commercial and CORE movement; all SHA-only/unread/unverified. B1–15, B16–50 and B51 alternate were unchanged. Details: `codex/returns/build-out/patrol-625.md`.
 A second post-push measurement for Patrol 625 observed B16–50 advance to `a2d6d476a50bab0d796e653b105d914b268c0055`; SHA-only/unread/unverified. Other lane refs were unchanged.
 
+## Patrol 627 evidence boundary — 2026-12-07 JST
+
+Resolved Patrol 626's unpushed commit `5cc912ebe9a8fa10238b14f34e08211148f12a9a` by pushing it and confirming the Build ref. Six Patrol 674 lane commits were read and reconciled by parent, path/blob, and raw commit/blob rehash; all matched. B51 `75f3295d…` is the direct child of specified `26bb1d66…`. Post-read HQ, B51 alternate, Commercial, and CORE moved; SHA-only/unread/unverified. P613 dedicated Build body/SHA remains unresolved; P210, Clarify item 4, B16 heading discrepancy, B51 independent read log, and lane operational primary evidence remain unresolved/Not retrieved. STOP/HOLD50 maintained; no external send, job mutation, verdict change, or PASS promotion. Details: `codex/returns/build-out/patrol-627.md`.
+
 ## Patrol 626 evidence boundary — 2026-12-07 JST
 
 Six lane returns for patrol 673 and six Patrol 625 late refs were reconciled by body, parent, path/blob, and raw commit/blob rehash; all matched. B51 requested SHA `26bb1d66…` was verified as the direct parent of actual start tip `75f3295d…`, and both bodies were read. Dedicated Build P613 body/SHA remains unresolved. P210/Clarify4, B16 numbering, B51 read log and primary operational evidence remain unresolved/Not retrieved. Post-read Commercial and CORE tips are SHA-only/unread/unverified. STOP/HOLD50 maintained; no external send, job mutation, verdict change or PASS promotion. Details: `codex/returns/build-out/patrol-626.md`.
