@@ -20928,3 +20928,51 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側
 - 全セッション・5部門を網羅するメール配送先/配信経路と受領記録を権威資料で確認する。現時点で確実性は未確認。
 - 商業 `3b9731cf…` とCORE `ae0093c9…` の後着tipを本文・object・parent・blob照合する。
 - P210 cutoff表不一致、Clarify項目4、各部門の原票・権限・receipt/QA、同一取引ID入金および本人労力の一次証跡を取得する（Not retrieved/UNKNOWN）。
+
+## 巡回635補足 — 部門セッションへの指示経路の説明訂正と最新進捗
+
+### 先の回答の訂正
+
+巡回634の「メール配送を確認できない」という説明だけでは、既存の部門指示・返却経路まで存在しないように読めるため不十分だった。確認し直した結果、部門別の経路は設計され、実際に使われている。前の説明はこの事実を落としていたので訂正する。
+
+- `feat/initial-handover-index` の `codex/sessions/created-20261202.md`（作成記録commit `8624e1d394d2a0ae8eceb2dacd6cad2a30a2b00e`、blob `55af24aad4560e2b1f9c2201f3a9b23aa216d09c`）は、2026-12-02 00:09–00:12 JSTにMuseがWeb UIからHQ＋5部門の計6タスクを作成し、各kickoff全文を個別に初回指示として渡したと記録する。実task IDはHQ `6b0ee359-e894-83ee-b562-3aa60a1bf02b`、B1–15 `6b0ee386-3e1c-83e8-af2e-29b59dfd601e`、B16–50 `6b0ee397-a3e4-83ee-9e6b-d92503c45023`、B51–100 `6b0ee3a6-d61c-83e8-8d7c-4050e81c7027`、商業 `6b0ee3c1-ee64-83ec-b6ff-f004a7964019`、CORE `6b0ee3d3-1e04-83ee-b427-d61575e21020`。各kickoffは専用の`codex/returns/`および部門status pageを返却先として指定する。
+- Build P627の `codex/sessions/registry.md`（commit `4ef18a1139ecef36dfa00f58c1adc8e94116b6d5`）は、6つのkickoff全文を読んだ旨の各部門返却を照合した記録、ならびにHQから6部門へ次工程の指示を直接送ったとの報告を記載する。さらにP626/P627には各部門の返却refと本文が集約されている。したがって、**セッションを個別に起動・指示し、各部門branchへ返し、HQが集約する経路は存在し、実利用された**。
+- 一方で、この経路は「このHQ会話に一度書けば、各セッションへ自動転送される」と確認された仕組みではない。初回kickoffはWeb UIで個別投入。次工程も個別指示の報告と、返却branchによる受領結果で追跡されている。共通メール宛先や配信receiptは未確認だが、それはGit/個別session経路が存在しないという意味ではない。
+- `operations/README.md`は指示ACK・実行・結果routingの対象を説明する運用範囲で、今回見た範囲に自動broadcast実装はない。同文書と`NEXT_ACTIONS.md`は定期jobを新設・再有効化しない境界を明記する。既存jobは別系統で、実行receiptとdelivery状態は未確認。今回jobの変更なし。
+- acceptance項目12は、kickoff ACKは記録済みだが実行・result collection・HQ acceptanceの完了証明を分け、現在も`In progress`とする。これを各部門の仕事が一切届いていない意味に読み替えない。同時に、自動一斉転送の証明とも読み替えない。
+
+### Build P626/P627の最新リモート反映状況
+
+巡回634記録時点ではBuild先端 `b325439fea35dfe31162fc9c43e4af0ee007b014` で、ローカルP626 `5cc912ebe9a8fa10238b14f34e08211148f12a9a` は当該環境から未取得だった。その後の再測定・fetchでBuildがP626 `5cc912…`、さらにP627 `4ef18a1139ecef36dfa00f58c1adc8e94116b6d5` へ進んだことを確認。これは時点差であり、巡回634時点の観測を遡及して書き換えない。
+
+P626 `5cc912ebe9a8fa10238b14f34e08211148f12a9a` のraw commit再hash一致、parent `b325439fea35dfe31162fc9c43e4af0ee007b014`、subject `Aggregate patrol 626 lane returns`、変更4 blob再hash一致。P627 `4ef18a1139ecef36dfa00f58c1adc8e94116b6d5` もraw commit再hash一致、parent `5cc912ebe9a8fa10238b14f34e08211148f12a9a`、subject `Aggregate patrol 627 lane returns`、変更4 blob再hash一致。
+
+| Build集約 | path | tree blob = 内容再hash | 結果 |
+|---|---|---|---|
+| P626 `5cc912…` | `codex/returns/build-out.md` | `888d8f3e2e8e66ed2e0701dbecfe43e63518de17` | 一致 |
+| P626 `5cc912…` | `codex/returns/build-out/patrol-626.md` | `8265860c34e0a3ca6945b7ccab8eac411966f4ad` | 一致 |
+| P626 `5cc912…` | `codex/sessions/registry.md` | `6d6659af80b8329ca39bb755244e6820240cb37a` | 一致 |
+| P626 `5cc912…` | `operations/stability-ledger.md` | `12f269c7321cc51e65857f41e1103a7ae1e9c614` | 一致 |
+| P627 `4ef18a…` | `codex/returns/build-out.md` | `78a38cb3d3f85ff1af0b42f655ec78814965bccf` | 一致 |
+| P627 `4ef18a…` | `codex/returns/build-out/patrol-627.md` | `be11bf8158cff48e5ca12104f35578b8ccc02006` | 一致 |
+| P627 `4ef18a…` | `codex/sessions/registry.md` | `669693ef9bb932b4e66803cc9db1b5e5300b4b02` | 一致 |
+| P627 `4ef18a…` | `operations/stability-ledger.md` | `80d1cc12d503dba6fa0f8a59a23d7f6fbd7d8e9a` | 一致 |
+
+P626/P627の本文が記録する6部門returnのcommit/blob照合はBuild側集約で確認した。今回の追加独立検査では、その後着B16 P644 `ac07dfd2089893db5991883ac599a2501301cf49` もraw commit再hash・parent `a1a5811bcc2563998e4d35e55c78bca2f3abe1d4`・subject・本文blob `e372ee67f295cd330ce5ae799f7581d407d67bb3` が一致することを確認した。本文はB20 key/crosswalk、custodian、U1/U2原票・receipt、同一ID入金をNot retrieved/UNKNOWN、B15 E15/U15の本番修正は不可・未承認、P613/P210/Clarify4は未解決と維持している。
+
+### 部門の現在ref（今回の最後の `git ls-remote`）
+
+Build `4ef18a1139ecef36dfa00f58c1adc8e94116b6d5`、HQ `90e4c6a3eb4241c18d086c5602ab514b25820369`、B1–15 `c586174d7a4aa9a402f65c44c465ca995a9464ee`、B16–50 `ac07dfd2089893db5991883ac599a2501301cf49`、B51–100代替 `10652da1a96463494e6df40ee5a5f3951a0c8246`、商業 `3b9731cf73ff0ce6b6af50b30fbc1577dcb668f1`、CORE `ae0093c9a8341d413e764ddebb10aa4c348dc3a3`。最後の測定ではその他の部門refの追加移動なし。
+
+仕事の実際の前進は、部門別調査返却・未取得境界の確認・HQ集約・commit/blobの追跡である。事業上の成果に関しては、同一取引IDの売上・実入金や本人労力10〜15%を裏付ける一次証跡を確認していない。P613専用本文/SHA対応、P210 cutoff表不一致、Clarify項目4は未解決。STOP・HOLD50維持。対外送信なし。jobの変更・新設・再有効化なし。判定変更・PASS格上げなし。
+
+### 運用上の結論
+
+- 既存の指示経路：HQが対象セッションを個別に呼び出して指示 → 部門セッションが指定ソースを調査 → 部門専用Git return branchに返却 → Build/HQが確認・集約。これは実行された。
+- 未確認の経路：このHQ会話に書いた一つのメッセージを、別の全セッションへ自動でfan-outする常時機構、または一通のメールが全セッションへ自動配達される機構。
+- よって次からはメールの確実性を前提にせず、既存の個別session経路とGit returnを区別して扱う。自動送信・job変更は今回行わない。
+
+### やりのこしたことは？（巡回635補足）
+
+- HQから全セッションへの一斉自動転送を要求するなら、現行の個別指示経路とは別に、認可された呼出し/dispatch機構と各sessionの受領ACKを設計・検証する必要がある。今回、自動化は導入していない。
+- P613専用Build完了本文と正規SHA、P210 cutoff表不一致の訂正原典、Clarify項目4の訂正文、各部門の業務一次原票・権限・receipt/QA・同一取引ID入金・労力証跡は未取得/UNKNOWN。
