@@ -20728,3 +20728,7 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。定期job�
 
 - P613専用本文と正規SHAの対応、P210 cutoff表不一致、Clarify項目4の訂正原典、事業16–50 P613番号差の一次根拠は未解決。
 - B51独立read log、各laneの業務原票・権限・receipt/QA、P386承認と実取引、同一取引ID入金、本人労力の一次証跡は未取得。
+
+### 巡回631初回push後のref前進
+
+初回push後の `git ls-remote` ではHQ先端が本巡回記録 `f8fbb2491eae23331621ccddd7144c940ad61bec` となった。事業1–15は直前測定の `c659155f9d47adc064cdad3011d1f3fdce3d1132` から `ffacbbbd9e8033eb36dfc1fd26710eadd10e3356` へ、COREは `bcb19626e04fad56c43e513edb9f2de642c3c63a` から `48def8d9751e7929cc0caea9e1d3d08bb10edf9c` へ進行。両refはSHA-onlyで記録し、本文・object・parent・blob未検証として分離する。他refは直前測定から不変。main `a1644a1d8de6782ea75cea07f8a26602598bc80d` へpushしていない。
