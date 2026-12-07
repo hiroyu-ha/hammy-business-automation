@@ -4738,3 +4738,5 @@ push後の最終再測定で事業1–15 `4b6a15798c3b0a8d94e1ee6aae08993f419a13
 巡回607のpush後最終測定でHQ `bb378b964cf9a3d603e469b886c87ba9645f76c5` を追加観測。SHA-only・本文未読・未検証として分離。他5レーンはcutoff不変。
 
 追加再測定でHQ `8c03d3e362e5daf4e93d066d5f64cd3c9e729762`、事業1–15 `760a262c37cc631615f5dfd33e5c893e75d0ee1c` をSHA-only・本文未読・未検証として分離した。
+
+終了前再測定でHQ `ea41ce6ce9cc1a12062f3ed9dcc854d83d64083f` をSHA-only・本文未読・未検証として追加分離した。

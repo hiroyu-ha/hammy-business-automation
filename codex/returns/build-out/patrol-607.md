@@ -49,3 +49,7 @@ push後に全refを再測定したところ、HQは開始cutoff `ac08b8ed2532f88
 ### 追補 — 追加再測定での後着ref
 
 直前のpush後再測定に続く `git ls-remote` でHQが `8c03d3e362e5daf4e93d066d5f64cd3c9e729762`、事業1–15が `760a262c37cc631615f5dfd33e5c893e75d0ee1c` へさらに進行していることを確認した。いずれもSHAのみ記録し、本文未読・未検証として分離。今回照合したcutoff commitへ取り替えたり、内容を推測したりしていない。
+
+### 追補 — 終了前再測定
+
+終了前の全ref `git ls-remote` でHQが `ea41ce6ce9cc1a12062f3ed9dcc854d83d64083f` に進行していることを確認した。SHAのみ観測し、本文未読・未検証で次巡回へ分離。事業1–15は `760a262c37cc631615f5dfd33e5c893e75d0ee1c` のまま、他4 laneも指定cutoffから変化なし。

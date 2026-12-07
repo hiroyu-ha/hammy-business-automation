@@ -3076,3 +3076,5 @@ Six specified lane returns (HQ P613, B1–15 P623, B16–50 P624-equivalent, B51
 Final post-push ls-remote observed HQ advance to `bb378b964cf9a3d603e469b886c87ba9645f76c5`; recorded SHA-only/unread/unverified. Other five lane tips remained at their cutoff SHAs.
 
 A further ls-remote after the prior post-push check observed HQ `8c03d3e362e5daf4e93d066d5f64cd3c9e729762` and B1–15 `760a262c37cc631615f5dfd33e5c893e75d0ee1c`; both recorded SHA-only/unread/unverified.
+
+Final pre-report ls-remote observed HQ `ea41ce6ce9cc1a12062f3ed9dcc854d83d64083f`, recorded SHA-only/unread/unverified; B1–15 remained `760a262c37cc631615f5dfd33e5c893e75d0ee1c`.
