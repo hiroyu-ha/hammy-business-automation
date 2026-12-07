@@ -3464,3 +3464,7 @@ Push後の最終測定でHQ `1cea8a930d7dd9553636402113c202474d04291b` への前
 
 前回621報告 `4af749d347f5a9ecd39e191161279c8888587a91` は開始時Build `git ls-remote` と一致。669分の6件についてcommit/parent/path/blob・raw commit/blob再hashと本文を照合。事業1–15 `e0406e7…`、事業16–50 `2bdbde17…`、代替 `6e2dc9ef…`、商業 `e6e906ff…`、CORE `ab247520…` は指定commitを照合し、HQ `197a3ee…` はP628独立検証commit `3f75a165…` の子でP628 push後ref移動を記録するcommitと特定。HQ・CORE・代替・商業は開始時にさらに後続へ進行していたため、各後続本文も今回実読・照合。P613独立Build本文は未特定。P210/Clarify4、B16番号差、B51独立read log、原票・権限・receipt、取引入金・本人労力証跡は未解決/Not retrieved/UNKNOWN。STOP/HOLD50維持、対外送信・job変更・判定/PASS変更なし。詳細：[巡回622](build-out/patrol-622.md)。
 巡回622の本文読了後・push前にHQ `8ff793e169a58bbb29faf36a8d5d699ea0c834f2`、事業1–15 `3698dd8dfe7b3d8a71437d390ee44055a11017cd`、事業16–50 `aaf827404b71be3a904200379cb16ca5e590045e` への進行を観測。SHA-only・本文未読・未検証として分離。その他のレーンは直前の検証済みSHAから不変。詳細：[巡回622](build-out/patrol-622.md)。
+
+## 巡回623 — 670分6レーン集約
+
+前回622報告 `eef7464803e1e62081f082b125ed94d37295fe87` は開始時Build `git ls-remote` と一致。HQ P629 ref記録、事業1–15 P639、事業16–50 P639相当、B51代替P685相当、商業P630、CORE P652を本文・parent/path/blob・commit/blob再hashで照合。HQ `8ff793e…` はP629本文commit `b3c4c2e…` の子で後着ref記録と特定し、両方を確認。622後着SHA-onlyだったHQ・事業1–15・事業16–50の本文照合も完了。P613専用Build本文/SHAは未解決。P210/Clarify4、B16番号差、B51 read log、業務原票/receipt/入金/労力証跡は未解決/Not retrieved/UNKNOWN。読了後に代替 `eb795be55fca6c9a47f030a5a53292c242d26971` へ進み、SHA-onlyで分離。STOP/HOLD50維持、対外送信/job/判定/PASS変更なし。詳細：[巡回623](build-out/patrol-623.md)。
