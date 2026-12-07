@@ -19153,3 +19153,30 @@ Build commit `a2d6ba37c3ca369b04c5dec5447d2e1c32ee82aa` のraw commit objectを�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回584）** B04価格・担当・権限の一次原票、各レーンの業務原票とreceipt/QA、P210とClarify項目4の訂正原典、同一取引IDの入金証跡、本人労力を示す作業ログを取得すること。
+
+## 巡回585 — Build P577独立照合
+
+### 前回584本文・開始時先端
+
+巡回584完了本文を実読した。報告SHA `033602bf149a5fc331eb68b7d71016b0ab56a375` は今回開始時の `git ls-remote` による `codex/hq-return` 実測値と40桁で一致した。Build先端の開始時実測値 `66f56401296b21cbcc2fc8bf9861060b64bd623f` も依頼記載と一致した。両refを実測後にfetchした。Git identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 構築577 — commit・parent・本文・変更path/blob
+
+Build commit `66f56401296b21cbcc2fc8bf9861060b64bd623f` のraw commit object再hashは同SHA。parentはBuild P576 `a2d6ba37c3ca369b04c5dec5447d2e1c32ee82aa`。subjectは `Aggregate patrol 577 lane returns`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。本文 `codex/returns/build-out/patrol-577.md` を実読し、P576との照合、6レーン返却のGit文書照合、B51元タスク画面の再読結果、および原票・収益証跡の未取得範囲を確認した。
+
+変更4 pathのtree blob SHAと各ファイル内容から `git hash-object` で再計算したblob SHAは全件一致した。
+
+| path | tree blob SHA | 内容再hash | 結果 |
+|---|---|---|---|
+| `codex/returns/build-out.md` | `0659b9a2aad188a41609789de8132302f28bfa68` | `0659b9a2aad188a41609789de8132302f28bfa68` | 一致 |
+| `codex/returns/build-out/patrol-577.md` | `b8456167222e25b908be81da8e9bdb172bfad406` | `b8456167222e25b908be81da8e9bdb172bfad406` | 一致 |
+| `codex/sessions/registry.md` | `cd8708895926d97f26b9dcc8b0d83a2005ab73f1` | `cd8708895926d97f26b9dcc8b0d83a2005ab73f1` | 一致 |
+| `operations/stability-ledger.md` | `7251ef29fb3191390c2e33883178a16cc8f99d9e` | `7251ef29fb3191390c2e33883178a16cc8f99d9e` | 一致 |
+
+**前進:** 構築577のcommit object・parent・本文・変更4 path/blobを独立照合し、全項目の一致を確認した。P577に記載された各レーンの返却状況は構築集約本文上の報告として確認したもので、別レーンの原票を新たに独立取得したものではない。
+
+**未取得・未解決:** B04の価格決裁・担当・権限原票、各レーンの一次証拠・receipt/QA、P210 cutoff表不一致とClarify項目4の訂正原典、同一取引IDの入金証跡、本人労力10〜15%の作業ログは未取得または未解決。月次収益実績・目標達成は確認していない。未取得を推測で補わない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回585）** B04価格・担当・権限の原票、各レーンの業務一次証拠とreceipt/QA、P210とClarify項目4の訂正原典、同一取引IDの入金証跡と本人労力を示す作業ログを取得すること。
