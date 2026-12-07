@@ -18710,3 +18710,24 @@ v42には別の `U1:X151` / QA_NATIVE `P1332:Z1363` のFORMULA検収（30/30一�
 **前進・停止点:** v42 revision 491が最新であること、v101のowner/claimと配備証拠が未取得であること、実シートの旧表示が残っていることを再確認した。取得対象の状態に変更なし。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、シート変更なし、ChatGPT定期ジョブ変更なし、判定変更・PASS格上げなし。照会は下書きのみ・未送信。P210 cutoff表不一致とClarify項目4は未解決。
 
 **やりのこしたことは？（巡回622相当）** Custodian正式情報、canonical locator/revision/cutoff、承認済みB20 key、U1/U2原票・担当/権限・原本/receipt、同一取引IDの入金証跡が未取得。表示差の修正にはowner claim・実行権限・承認keyと参照範囲合意が必要。613番号差、P210 cutoff表不一致、Clarify項目4も未解決。照会は未送信。
+
+## 巡回623相当 — 原典取得可否と表示差ゲートの再確認
+
+- **開始時先端・巡回622本文:** `git ls-remote origin refs/heads/codex/businesses-16-50-return` の実測値は `ee8ad831c2fbf3a56cf22048de1f7df58d920d6f`。指示記載の622 SHAと一致し、fetch後の `FETCH_HEAD` も一致。622本文を実読し、custodian/canonical/B20/U1/U2/入金証跡はNot retrieved / UNKNOWN、E15/U15表示差は未修正、配備は不可・未承認、613/P210/Clarify項目4は未解決と確認。取得HEAD件名 `Record patrol 622 source availability and deployment status`、親 `b27f4005e09d70e88fd0aa4523618f18fba0045f`、author/committer LPアトリエハマ <lpatorieham@gmail.com>、署名状態 `N`。git identityを同名義に設定。
+- **HQ文書の更新確認:** HQ MASTER DELTA v42（`1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`）metadata modified `2026-12-07T06:50:49.162Z`。取得できる最新revisionは `491`（modified `2026-12-07T06:50:48.974Z`）で、622時点から更新なし。全文を再取得したが、custodian・台帳管理者・担当IDの記載は各0件。v101（`1fKklaRp8PBX467zDXI4qkqy1MWlSdFcZ`、modified `2026-12-07T06:08:55.779Z`）も再読し、現地owner/claim・本番配備版の新証拠は未取得、研究権限内の非本番検収のみとする既存記載を確認。Driveのv102、custodian appointment、承認済みB20 key/crosswalk、U1/U2原票・receipt検索で該当資料なし。Gmailの事業20/custodian、U1/U2原票/receipt、386567 owner/claimの当日付検索はすべてmessage ID 0。これは検索した接続先・語句の範囲に限る。
+- **実シート:** 事業進捗ダッシュボード（`1-GZKgzsssMqKcKkQQQM6GpXBkHB34zm5e6VyUdjajIw`）はmetadata modified `2026-12-06T02:48:37.294Z`、入力grid 1,065行で622時点から更新なし。入力345の386567旧状態、入力346の取消済み・再予約未成立と取消確認備考、入力347の別取引期限ログを再確認。事業別進捗E15/U15も旧345由来の表示のまま。候補式参照2065行と実grid 1065行の差、承認済みB20 key/crosswalk不在も変わらない。
+- **配備・番号差:** E15/U15の修正配備は不可・未承認。owner claim、実行権限、業務上選択するkey、参照範囲の合意がなく、シート変更なし。`bf8571451e927c63346ae4b2421c171e3eab2127` はsubject `Clarify patrol 612 sheet search scope`、parent `ee6f0b27ff4be5f191b58695f4c6a874dc2b2d50` の612検索範囲補足。16–50の履歴に独立した613見出しを確認できず、613番号差は訂正不可・未解決を維持。
+
+| 対象 | 623相当の判定 |
+|---|---|
+| Custodian正式実名・担当ID・権限・照会経路 | Not retrieved / UNKNOWN |
+| Canonical locator/revision/cutoff | Not retrieved / UNKNOWN |
+| 承認済みB20 row/key/crosswalk | Not retrieved / UNKNOWN |
+| U1/U2原票・格納先・担当/権限・原本/receipt | Not retrieved / UNKNOWN（`U1:X151`はセル範囲） |
+| 同一取引IDの入金証跡 | Not retrieved / UNKNOWN |
+| E15/U15修正配備 | 不可・未承認。claim/権限/key/範囲承認未取得、旧表示が残存 |
+| 613番号差 | 未解決・訂正不可。独立原文なし |
+
+**前進・停止点:** 追加のHQ revision・owner claim・本番配備・原票は今回の接続範囲で確認できず、622から取得状態に変化なし。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、シート変更なし、ChatGPT定期ジョブの変更なし、判定変更・PASS格上げなし。照会は下書きのみ・未送信。P210 cutoff表不一致とClarify項目4も未解決。
+
+**やりのこしたことは？（巡回623相当）** Custodian正式情報、canonical locator/revision/cutoff、承認済みB20 key、U1/U2原票と担当/権限/receipt、同一取引IDの入金証跡を取得すること。表示差修正に必要なclaim・実行権限・選択key・範囲承認を確認すること。613番号差、P210 cutoff表不一致、Clarify項目4も未解決。照会は未送信。
