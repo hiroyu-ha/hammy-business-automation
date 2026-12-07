@@ -18503,3 +18503,34 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。照会は送信していない。P210 cutoff表不一致とClarify項目4は未解決のまま。
 
 **やりのこしたことは？（巡回619）** 5原票の正式locator/原本を取得し、保管・提示担当者と正規取得経路を特定すること。5原票はNot retrieved / UNKNOWN、担当者・取得経路はNot identified / UNKNOWN。照会先未特定のため未送信。
+
+## 巡回620 — B04 5原票・担当者の再確認
+
+### 前回619本文・開始先端
+
+巡回619完了本文（2026-12-07 15:42:20 JST、Worked 1m57s、報告SHA `3424c25c60e48dc0c738b4c97b3ee82eb42e7049`）を実読した。開始時 `git ls-remote origin refs/heads/codex/businesses-1-15-return` 実測値 `3424c25c60e48dc0c738b4c97b3ee82eb42e7049` は619報告SHAと一致。明示refspecでfetch後、origin追跡refとHEADも同SHA。Git identityは `LPアトリエハマ <lpatorieham@gmail.com>`。直近コミット署名表示も同identity（`Record patrol 619 B04 source status`）。
+
+### 今回確認した資料
+
+- 619開始後のB04 Drive差分検索ではHQ master v42（ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`、更新 `2026-12-07T06:50:49.162Z`）が新たに更新されていた。本文を再取得した。B04 v303に関する記載は、既存B04 owner/claim・配布版・対応FS確認後に権限要件を明文化し後続作業を進めるという内容のまま。今回追記されたHQの独立検収記録は16〜50・代替・CORE等の別レーン事項で、B04の個別価格決裁票や責任者・権限receiptを追加していない。
+- 差分検索でCORE restore checkpoint v1（ID `16wX3NK0Z1UWznNY_80KMkT-NR4GQIjakw17jZvrDgo4`、更新 `2026-12-07T06:35:29.903Z`）とCORE restore QA/HQ delta v1（ID `1MSUsMowJhi9NjzJ-8PFiT_uVjbt__aZWQWXzRaZTowk`、更新 `2026-12-07T06:35:32.698Z`）も確認した。末尾の追加内容は他レーンのCSV・CORE作業であり、B04の5原票または担当者を示さない。
+- レーン定義どおりの各Drive検索を再実施。`B04 個別価格決裁票` は共通index v48（ID `1IIDDWJjVQzDh1r3r9Cxp-3PliRhFn4tE`）のみ。`B04 価格承認者` の候補はHQ v29/v42、出版/オンボーディングv3、CORE資料等の要約・関連資料。`B04 現任責任者` は0件。owner/claim・編集権限検索はHQ/CORE要約、handoff、一般schedule receipt等で、記事単位の原票なし。`B04 保管担当者` は更新済みHQ/CORE資料、`B04 提示担当者` は0件で、担当者名・locator・正規取得経路の一次証跡を確認できない。
+- Gmailの `after:2026/12/07 B04` と5原票名・receipt・保管/提示担当者語を組み合わせた検索はmessage ID 0、次頁なし。いずれも接続済みDrive/Gmailの検索範囲であり、他保存先の不存在を示すものではない。
+- 確認済み価格表示は既存¥980のみ。これは価格表示であり個別価格決裁票または承認の証拠ではない。価格は決定していない。
+
+### 5原票と担当者の取得可否
+
+| レーン定義どおりの原票名 | 取得可否 | 未取得の証跡・停止点 |
+|---|---|---|
+| 個別価格決裁票 | **Not retrieved / UNKNOWN** | 共通index v48は個別決裁原票ではない。正式locator、保管者、提示担当者も未特定。 |
+| 価格承認者 | **Not retrieved / UNKNOWN** | HQ v29/v42等は氏名付き承認権限と本件個別決裁を示す一次原典ではない。保管・提示担当者も未確認。 |
+| 現任責任者 | **Not retrieved / UNKNOWN** | Drive名称検索0件。現任者名・任命原票・責務/任期は確認できない。 |
+| owner/claim receipt | **Not retrieved / UNKNOWN** | 記事ID `naad33c3ea259` の正規note account、現owner、claim範囲/期間・確認日時を結ぶ記事単位receiptなし。最新HQ v42は確認を後続条件としている。 |
+| 編集権限receipt | **Not retrieved / UNKNOWN** | 記事単位の編集者ID・付与主体・範囲/期間・確認日時を示すreceiptなし。一般schedule receiptは代替不可。 |
+| 保管・提示担当者／正規取得経路 | **Not identified / UNKNOWN** | 最新HQ/CORE資料と接続済み検索結果からも原票別locator、保管役割/氏名、提示者、正規取得手順を特定できず、照会先未特定。 |
+
+**前進:** 619後に更新されたHQ v42とCORE資料を実読し、更新分がB04の5原票・担当者を提示していないことを確認した。5原票はすべてNot retrieved / UNKNOWN、保管・提示担当者と取得経路はNot identified / UNKNOWNのまま。検索対象外の保存先も含めて不存在・恒久取得不能とは断定しない。価格決定・判定変更・PASS格上げなし。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。照会は送信していない。
+
+**やりのこしたことは？（巡回620）** B04の5原票の正式locator/原本を取得し、保管・提示担当者と正規取得経路を特定すること。5原票はNot retrieved / UNKNOWN、担当者・経路はNot identified / UNKNOWN。照会先未特定のため未送信。
