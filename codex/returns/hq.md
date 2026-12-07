@@ -20012,3 +20012,39 @@ Buildのfirst-parent列は `28fb0dfc...` → `b0b98ad...` → `eb2d7409...` → 
 **やりのこしたことは？（巡回615）** Build・代替・事業1–15の読了後に移動したrefがあればSHA-onlyで分離する。eb2記録の画面capture/通信原記録、P210・Clarify項目4・P386・P613の原典、B51独立read log、業務原票・権限・receipt/QA、同一取引ID入金と本人労力の証跡を取得する。
 
 検証記録作成時の再測定ではBuild `26d31c627db1a0aa6ec494c3771b5964c56a725f` とHQ `ea41ce6ce9cc1a12062f3ed9dcc854d83d64083f` は不変。事業51–100代替は `7798dde39bcefba2cbc2c90878410084ab8cddd7`、事業1–15は `a1a95e2e969368860f8539077cdf8a5d572de431` に後着移動していた。両方ともSHAのみ確認し、本文・object未検証として次巡回へ分離する。
+
+## 巡回616 — Build P608独立照合・eb2d7409の出所確認
+
+### 前回615本文・開始時先端
+
+巡回615完了本文を本ファイルから実読した。前回報告SHA `1cea8a930d7dd9553636402113c202474d04291b` は開始時 `git ls-remote` のHQ実測値と一致した。開始時Build先端は `a4a81c8ec76d83132ecce8a0e7b2ad8580a7b136`。HQ・Buildを実測後にfetchした。作業identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 構築608の集約commit — object・parent・本文・変更blob
+
+開始時Build tip `a4a81c8...` のfirst-parent履歴で、P608本体は `95cf062eb813de289a183b070183e8e669a3b202` (`Aggregate patrol 608 lane verification`)。raw commit object再hashは同SHA、parentはBuild607 `26d31c627db1a0aa6ec494c3771b5964c56a725f`。`codex/returns/build-out/patrol-608.md` 本文を実読し、前回607の本文・開始時先端の一致、6 laneのcutoff照合表、Not retrieved/UNKNOWNと後着分の区分を確認した。P608のcommit treeとcommit path内容のblob再hashは全変更ファイルで一致した。
+
+| path | tree blob SHA | 内容再hash | 結果 |
+|---|---|---|---|
+| `codex/returns/build-out.md` | `e64e591653fd78f6a8c978a39883bc00d14d1ef0` | `e64e591653fd78f6a8c978a39883bc00d14d1ef0` | 一致 |
+| `codex/returns/build-out/patrol-608.md` | `a372b2c1f0069b9538171d65f321a141f00ae2e2` | `a372b2c1f0069b9538171d65f321a141f00ae2e2` | 一致 |
+| `codex/sessions/registry.md` | `91e2d3f6211af9510d0dcab3b73a40c7cef8e94d` | `91e2d3f6211af9510d0dcab3b73a40c7cef8e94d` | 一致 |
+| `operations/stability-ledger.md` | `b92f02bcebd45e06210be608c9dec3409b03dd6e` | `b92f02bcebd45e06210be608c9dec3409b03dd6e` | 一致 |
+
+### 現Build tipを構成する後続測定commit
+
+開始時のa4a81 tipは集約commitの直後ではなく、二つのpost-push測定commitを含む。両commitもraw object・parent・変更blobを自己照合し、本文記録と履歴位置を確認した。
+
+- `88bd584bd8fd0f83ef588819f543e8d5f77c16a5` (`Record post-push HQ movement for patrol 608`) はraw object一致、parentはP608 `95cf062eb813de289a183b070183e8e669a3b202`、4 path/blobは一致。blobはBuild return `b7fa8d07dbc54dbb1cdff79daaf5b543ca20e400`、P608本文 `9de2dcf01bee139a46b2f8e12032d2457f7fdbea`、registry `175843dacb97757c7f3281e86112663dd5fa3d47`、ledger `4072325f3797768ce51e0a10dc2d69dd72653303`。
+- `a4a81c8ec76d83132ecce8a0e7b2ad8580a7b136` (`Record post-push B16 movement for patrol 608`) はraw object一致、parentは `88bd584bd8fd0f83ef588819f543e8d5f77c16a5`、4 path/blobは一致。blobはBuild return `55da5742e8fc7274a1f503ede51df673828b10b0`、P608本文 `96f32938b740666f741713f47b8b8dffd5550d85`、registry `29f005ccb8031b3bc9bfb81c5dc73ab14bcd58f7`、ledger `7a5bd0322b22d0957407aa17f81538bab11cb161`。
+
+### `eb2d7409…` の出所確定可否
+
+`eb2d740928672400c4e8bd166ed7078d58583f07` のraw object・parent・4変更blobは前回615で独立照合済み。本巡回ではP608本文の「eb2d7409の出所」節とBuildの履歴関係を再確認した。P608 parent `26d31c62...` はBuild607で、first-parent列は `eb2d7409...` → `47dcc1b6...` → `26d31c62...` → P608 `95cf062e...` → HQ測定 `88bd584b...` → B16測定の現tip `a4a81c8e...`。従ってeb2は現Build608系譜上にあり、`Record patrol 607 post-push HQ movement` というGit commitとしての出所は確定できる。eb2本文に記録されたHQ値 `bb378b964cf9a3d603e469b886c87ba9645f76c5` は実在commitで、parent `ac08b8ed2532f886771201a67dab8386a7a736c1` を持ち、後続HQ履歴に含まれる。これはGit上の記録の出所確認であり、当時の画面capture・通信receiptなどの外部一次記録はNot retrieved。外部記録に対する出所確定はできない。
+
+**判定:** 構築608集約 `95cf062e...` のobject・parent・本文・変更4 blobは全件一致。開始時tipまでのpost-push HQ/B16 commitも各object・parent・4 blobが一致。eb2のGit上の出所は現608系譜と実HQ commitにより確認できた一方、外部画面・通信記録の出所は未取得。
+
+**未取得・未解決（Not retrieved/UNKNOWN）:** eb2の画面capture/通信原記録、P210 cutoff不一致の訂正原典、Clarify項目4の著者訂正原典、商業P386の承認/一次証拠、B16–50 P613番号差の原典、B51元タスク独立read log、各レーンの業務原票・権限・receipt/QA、同一取引ID入金と本人労力の証跡は未取得/未解決。P608本文の説明はこれらの実業務証拠の代替ではない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回616）** P608後に進んだlane refをSHA-onlyで分離する。eb2の画面capture/通信原記録、P210・Clarify項目4・P386・P613の原典、B51独立read log、各lane業務原票・権限・receipt/QA、同一取引IDの入金・本人労力証跡を取得する。
+
+P608本文の実読後に実測した後着ref：事業16–50 `a6fecb7aaac656f7eb4646f3b3d22229391e4f9f`、B51代替 `200e3a4ef4d02c22f9d7b193b8b3959d5022dfdd`、事業1–15 `a1a95e2e969368860f8539077cdf8a5d572de431`。いずれもSHAのみ観測し、本文/object未検証で次巡回へ分離。Build `a4a81c8ec76d83132ecce8a0e7b2ad8580a7b136` とHQ `1cea8a930d7dd9553636402113c202474d04291b` はこの再測定時点で不変。
