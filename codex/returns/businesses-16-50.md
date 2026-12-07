@@ -19179,3 +19179,24 @@ v42には別の `U1:X151` / QA_NATIVE `P1332:Z1363` のFORMULA検収（30/30一�
 **作業境界:** 本番シート変更、照会・対外送信、応募、投稿、納品、定期ジョブ変更、判定変更/PASS格上げはなし。STOP・HOLD50維持。
 
 **やりのこしたことは？（巡回642相当）** Custodian正式情報と権限原典、canonical locator/revision/cutoff、承認済みB20 key/crosswalk、U1/U2原票・担当/権限/receipt、同一取引IDの入金証跡、40行の現必要性確定が未完了。B15のE15/U15差は本番修正不可・未承認。613見出し差、P210 cutoff表不一致、Clarify項目4も未解決。
+
+## 巡回644相当 — 最新HQ差分と原票取得可否の再確認
+
+- **前回本文・開始先端:** 巡回643相当の完了本文および保存したcheckpointを実読。報告SHA `a1a5811bcc2563998e4d35e55c78bca2f3abe1d4` は開始時の `git ls-remote origin refs/heads/codex/businesses-16-50-return` 実測値および指示記載値と一致。実測後fetchし、作業開始HEADも一致。
+- **identity:** 作業開始時のGit identityを `LPアトリエハマ <lpatorieham@gmail.com>` に設定。コミット前に `git log` を確認した。
+- **部門の最新保存資料:** 正式保存先folder ID `199LkqlBGDuMejyFhNwTWAUiqNq64NWH1` を再一覧。確認できた最新はMASTER_INDEX v102（ID `1aci0jbvGrpOaKDow3Duu6JZyeNaeQihC`、modified `2026-12-07T12:06:25.385Z`／21:06:25 JST）。v102は匿名・非本番の「待ち」40行フラグで、現必要性40/40 UNKNOWNと記録。取引状態、custodian任命・権限、承認済みB20 key/crosswalk、U1/U2原票を示す資料ではない。
+- **HQ最新版:** HQ MASTER DELTA v42（ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`）を再取得し、revision 498（modified `2026-12-07T12:36:08.140Z`／21:36:08 JST）を実読。末尾の16–50 v102追補を含む確認範囲に、custodian正式任命・担当ID・権限、canonical register、承認済みB20 key/crosswalk、U1/U2原票の新証拠はなかった。revision 498の本文・改訂者情報は記録上確認できるが、改訂者表示を事業台帳custodianの任命証拠にはしない。
+- **限定検索:** `B20 custodian approved key` と `canonical locator revision cutoff business20` は結果なし。`business 20 U1 U2 original receipt` はHQ v42および事業1–15 handoff等を返したが、事業20のU1/U2原票・receiptは特定しなかった。検索範囲外の不存在は断定しない。
+- **取得可否:** Custodian正式実名・担当ID・任命/権限原典・照会経路、canonical locator/revision/cutoff、承認済みB20 row/key/crosswalk、U1/U2正式名称・期間・原票ID・格納先・取得担当/権限・原本/receiptは **Not retrieved / UNKNOWN**。既知の `U1:X151` はセル範囲表記で、原票IDではない。B20の表示名やDrive owner表示は、承認済みkeyまたはcustodian任命の証拠にしない。
+- **維持事項:** 本番シート変更、照会送信・対外送信、判定変更/PASS格上げ、定期ジョブ変更なし。STOP・HOLD50維持。613見出し差、P210 cutoff表不一致、Clarify項目4は未解決のまま。
+
+| 項目 | 巡回644相当の状態 |
+|---|---|
+| Custodian正式情報・権限・照会経路 | Not retrieved / UNKNOWN |
+| Canonical locator/revision/cutoff | Not retrieved / UNKNOWN |
+| 承認済みB20 row/key/crosswalk | Not retrieved / UNKNOWN |
+| U1/U2原票・担当/権限・原本/receipt | Not retrieved / UNKNOWN |
+| 本番変更・照会 | なし |
+| 613見出し差／P210 cutoff表不一致／Clarify項目4 | 未解決 |
+
+**やりのこしたことは？（巡回644相当）** Custodian正式情報、canonical locator、承認済みB20 key/crosswalk、U1/U2原票と担当・権限・receiptの取得が残る。613見出し差、P210 cutoff表不一致、Clarify項目4も未解決。
