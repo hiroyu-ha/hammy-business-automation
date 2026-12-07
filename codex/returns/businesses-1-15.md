@@ -19089,3 +19089,52 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。照会は送信していない。
 
 **やりのこしたことは？（巡回638）** 5原票の原本・正式locatorを取得し、保管・提示担当者と正規取得経路を特定すること。5原票はNot retrieved / UNKNOWN、担当者・経路はNot identified / UNKNOWN。照会は未送信。
+
+## 巡回639 — 7部門横断のB04原票・保管/提示経路照合
+
+### 前回638本文・開始時先端
+
+巡回638完了本文を実読した。報告SHA `e0406e7bfb25762893bf7012a3cf428b33a317a7` は、開始時に実測した `git ls-remote origin refs/heads/codex/businesses-1-15-return` の先端と一致。実測後に自部門および6部門の返却ブランチをfetchした。Git identityは `LPアトリエハマ <lpatorieham@gmail.com>`。作業ツリーは開始時clean。
+
+### 7部門の最新返却を同じcutoffで照合
+
+開始時の `git ls-remote` では、自部門 `e0406e7b...`、HQ `197a3ee7...`、Build `4af749d3...`、事業16–50 `2bdbde17...`、事業51–100 `6e2dc9ef...`、Commercial `e6e906ff...`、CORE `ab247520...` を観測した。fetch中に到着した後着を再fetchし、最終読了cutoffは下表の先端。これは7部門のGit返却本文を読むための横断照合で、各部門の担当者へメッセージを送ったという意味ではない。
+
+| 部門 | 読了した先端・本文 | 今回のB04証跡への寄与 |
+|---|---|---|
+| HQ | `8ff793e169a58bbb29faf36a8d5d699ea0c834f2`（P629 post-push ref movements） | 後着ref記録のみ。B04原票・custodian・提示者の新証跡なし。 |
+| Build | `4af749d347f5a9ecd39e191161279c8888587a91`（P621 late movement） | 集約・技術/他レーン状況の記録。B04個別決裁・現owner receiptではない。 |
+| 事業1–15 | `e0406e7bfb25762893bf7012a3cf428b33a317a7`（巡回638） | 5原票と保管・提示担当者はいずれも未取得。 |
+| 事業16–50 | `aaf827404b71be3a904200379cb16ca5e590045e`（P639相当） | B20/B15の原典・key対応照合。B04の5原票・担当者を示さない。 |
+| 事業51–100 | `8e9290d9ab1f813b38afdcbd384b68d66c656731`（P685 prerequisite source availability） | 別レーンの前提原票状態。B04への承認転用根拠なし。 |
+| Commercial | `f4e2e79df22b5bc807401ec7bc39409c4e9f5cb3`（P630 P386 evidence availability） | P386証跡の未取得状況。B04決裁・claim receiptではない。 |
+| CORE | `23548f753fa8b3088fd461ec41e7e4a0fe227d46`（P652 evidence status） | B04の独立QA/配布候補記録はあるが、現行owner/claim UNKNOWN。QA・ZIPは5原票の代替不可。 |
+
+事業16–50はこの作業中に `2bdbde17...` から `aaf82740...` へ、HQは `197a3ee7...` から `8ff793e1...` へ進んだため、後着本文もfetchして読了した。事業51–100、Commercial、COREも開始時snapshot以降に後着していたため、それぞれ表記SHAの本文までfetchして読了した。Buildと自部門は開始時snapshotから不変。ブランチ間でB04決裁を代理承認・移管した記録は確認できない。
+
+### 原典・新着の確認
+
+- Driveの厳密な `B04 個別価格決裁票` 検索は共通index v48（ID `1IIDDWJjVQzDh1r3r9Cxp-3PliRhFn4tE`）のみ。索引は個別決裁票ではない。`B04 現任責任者`、`B04 price approval custodian` の検索結果は0件。
+- `B04 owner claim receipt`、`naad33c3ea259 owner claim`、`B04 editor permission` の検索で、HQ v29、B04 onboarding v3、CORE B04 QA等の既存記録を照合した。HQ v29（Drive ID `1Yh87B39KAuc06d_xR5U2nXWFZn8k_LgxbEJ6TezwClw`、最終更新 `2026-12-06T23:02:40.818Z`）は既存980円本文教材・ZIP/QA履歴と、現note owner/claimおよび編集接続を既存担当から取得する必要を記す。担当者氏名や記事単位の現owner/claim・編集権限receiptは含まない。B04 onboarding v3とCORE QAも設計/検収記録で、現行権限の証明ではない。
+- Driveの `HQ MASTER DELTA v42`（ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`、revision 495／metadata更新 `2026-12-07T10:43:05.720Z`）を再取得。追加更新は別部門の入力・検収記録であり、B04の価格決裁票・現任責任者・B04記事owner/claim・編集権限receiptを示す新原票ではなかった。B04-specific既存記録のowner/claim unknown状態を変更する一次証跡なし。
+- Gmailは `after:2026/12/07` とB04/記事ID、決裁・owner・claim・編集権限・保管/提示語を組み合わせた2検索で該当0件、次頁なし。確認範囲は接続済みDrive/Gmailであり、他保存先の不存在は断定しない。
+- 表示価格¥980は価格決裁扱いしない。別事業の決裁・ownerやDrive所有者表示をB04へ転用していない。対外送信・問い合わせ・価格決定・判定変更・PASS格上げなし。
+
+### 取得可否の確定
+
+| レーン定義どおりの原票 | 巡回639の状態 | 停止点 |
+|---|---|---|
+| 個別価格決裁票 | **Not retrieved / UNKNOWN** | 個別原票・正式locatorなし。索引/商品計画/掲載価格では代替できない。 |
+| 価格承認者 | **Not retrieved / UNKNOWN** | 実決裁と承認者の権限を結ぶ一次原典なし。 |
+| 現任責任者 | **Not retrieved / UNKNOWN** | 現任者を指名する任命/担当原票なし。氏名を推測しない。 |
+| owner/claim receipt | **Not retrieved / UNKNOWN** | 記事ID `naad33c3ea259` の現owner、正規account、claim範囲/期間、確認時刻を結ぶreceiptなし。 |
+| 編集権限receipt | **Not retrieved / UNKNOWN** | 現編集者ID、付与主体、権限scope/有効期間を示す記事単位receiptなし。 |
+| 保管・提示担当者／正規取得経路 | **Not identified / UNKNOWN** | 原票別locator、custodian役割/氏名、提示者、取得許可経路の一次記録なし。 |
+
+**前進:** 7部門の開始時・後着先端と最新本文を横断照合し、B04原票へ使える新証跡がないことを仕分けた。接続済みDrive/GmailでB04固有の検索も行った。結果として5原票の状態は未取得のままだが、別部門の後着・B04配布QA・技術記録を決裁/権限の証拠と誤認しない境界を一つのcutoff表に固定した。すべての保存先での不存在・恒久取得不能とは断定しない。
+
+**次に進む条件（反復検索を止めるゲート）:** 新しいB04固有の原票ID/正式locator、氏名または一意な担当IDと取得権限を示す割当記録、あるいは正規担当からの受領receiptのいずれかが現れた場合に、その原物を照合する。どれも新規入力がない間は、同じDrive/Gmail検索と他レーンstatus巡回を繰り返して進捗扱いしない。現時点では照会文の既存下書きは送らず、STOP/HOLD50を維持する。
+
+STOP・HOLD50維持。対外送信・問い合わせ・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。価格・判定・PASS変更なし。未取得は推測で埋めていない。
+
+**やりのこしたことは？（巡回639）** 5原票の原本と正式locator、価格承認者/現任責任者、記事owner/claim・編集権限receipt、保管・提示担当者と正規取得経路を特定すること。いずれも未取得/UNKNOWN。新しい原票ID/locatorまたは権威ある担当割当・受領receiptが得られるまで、既存の同一検索は反復しない。
