@@ -19068,3 +19068,34 @@ Build本文が記録するB04価格決裁・担当任命・権限receiptは未�
 STOP・HOLD50維持（B04限定解除の行使なし）。対外送信・応募・投稿・納品なし。ChatGPT定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得は推測で補っていない。
 
 **やりのこしたことは？（巡回581）** B04価格・担当・権限の原票取得、各レーンの一次証拠・receipt/QA・元画面の確認、P210とClarify項目4の訂正原典、同一取引IDの実入金・本人労力証跡の確認。
+
+## 巡回582 — Build P574独立照合と収益根拠の未取得範囲
+
+### 前回581本文・開始時先端
+
+巡回581完了本文を実読した。前回push後SHA `bf22b47fa73d4a9f2d44c242e293e2d2342979b9` は、開始時 `git ls-remote` のHQ先端と40桁で一致した。Git identityは `LPアトリエハマ <lpatorieham@gmail.com>`。開始時HQ `bf22b47fa73d4a9f2d44c242e293e2d2342979b9` およびBuild `b8c113be3e7136957065ac1c46eed5c2b311bc90` は送信文の値と一致し、実測後にfetchした。
+
+### 構築574 — commit・parent・本文・変更path/blob
+
+Build commit `b8c113be3e7136957065ac1c46eed5c2b311bc90` のraw commit object再hashは同SHA。parentはBuild P573 `5983dfcebec8e91aae65f8769c2fbc8e7c3f8013`、subject `Aggregate patrol 574 lane returns`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>`。本文 `codex/returns/build-out/patrol-574.md` を実読し、開始時ref・573後の返却・後着分・原票未取得・元画面の区分を確認した。
+
+変更4 pathのtree blobとblob内容からの再hashは全件一致。
+
+| 変更path | tree blob = 内容再hash | 結果 |
+|---|---|---|
+| `codex/returns/build-out.md` | `3f6c9e02bb05b3b47c8efa6440263b47a664d499` | 一致 |
+| `codex/returns/build-out/patrol-574.md` | `0d21cbf0b19ae475cce679d5c707e9978f9b674a` | 一致 |
+| `codex/sessions/registry.md` | `f5c009665bf7fcce44d0963189fa2df0d82cf6b3` | 一致 |
+| `operations/stability-ledger.md` | `cc3dc2b0e6422ebe936317bc602f7941cc8dddc0` | 一致 |
+
+### 収益前提・未取得・維持事項
+
+**前進:** Build P574のcommit object、parent、本文、変更4 path/blobの独立照合が一致したことを確定した。
+
+**収益前提の状態:** P574本文に記載された調査範囲では、同一取引IDで結ぶ受注/契約・納品/受領・請求・決済/銀行着金の原票一式、正規tracker・担当権限・受入receipt、本人労力10〜15%の作業ログは未取得。今回も業務原票を新たに取得していない。従って、月5万円・月20万円の実績や達成時期、収益化の見込みは確定していない。未取得を推測で補わず、UNKNOWN/Not retrievedのままとする。
+
+B04価格決裁・担当任命・owner/claim/edit権限receipt、B20原票、B51承認原典、商業P386の承認/取引原票、CORE一次資料、元タスク画面、P210 cutoff表不一致とClarify項目4の訂正原典も未取得または未解消。
+
+STOP・HOLD50維持（B04限定解除の行使なし）。対外送信・応募・投稿・納品なし。ChatGPT定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回582）** 同一取引IDで結ぶ受注・納品・請求・着金の一次原票、正規tracker/権限/receipt、本人労力の作業ログを取得すること。各レーンの未取得原票、元タスク画面、P210とClarify項目4の訂正原典を確認すること。
