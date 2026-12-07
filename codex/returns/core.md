@@ -15253,3 +15253,25 @@ CMD1020は原本/full hashと独立検証可能な権威source evidenceが未取
 **前進:** P617本文、接続済みDrive/Gmail検索、CSV30行とreceipt様式を照合し、上記のNot retrieved状態と主張の出典不明を確認した。**取得・解消の前進なし:** goal-reset/34正式原典・個人custodian、原票30項目・記入済receipt、「取得済み2」の一次証跡と主張元、「取得5群」の一次根拠は未取得。
 
 **やりのこしたことは？（巡回618）** 「取得済み2」「取得5群」の主張元・対象群を特定する一次manifest/receipt・原bytesを取得して30行台帳と照合すること。goal-reset/34正式原典、個人custodian/current claim/正規locator、Windows原票30項目と記入済receiptを取得すること。CMD1020再開に必要な原本/full hash・独立検証証跡も未取得。
+
+## 巡回619 — goal-reset/34・Windows原票・取得主張の照合
+
+### 開始先端・P618本文
+
+作業開始時に `git ls-remote origin refs/heads/codex/core-return` を再実測し、先端 `9168ac52dcc8a3928c2925d9cf1330383e7943ca` は指示記載と一致したためfetchした。P618 commitは同SHA、parent `e1184f0923a06b8746ad1612bf411d834a13b2aa`、subject `Record patrol 618 intake evidence`、author/committerは LPアトリエハマ `<lpatorieham@gmail.com>`。P618完了本文と記録を実読し、取得状態・証跡の範囲を再確認した。
+
+### 正式原典・custodian・一次証跡
+
+接続済みDriveの `goal-reset/34`、`goal-reset 34 custodian` 検索は各0件。Driveの `取得済み2 Windows原票`、`取得5群 Windows 原票` の検索上位はCORE/HQ運用・復元checkpoint資料等で、Windows群を識別する一次manifest、原bytes、取得日時/run-cycle/hash付きreceiptは見つからなかった。Gmail完全一致 `"取得済み2"`、`"取得5群"`、`"goal-reset/34"` も各0件。今回の接続済み検索範囲でgoal-reset/34正式原典は**Not retrieved**、個人custodian/current claim/正規locatorは**UNKNOWN・未特定**。検索結果0件から全保管場所での不存在は断定しない。
+
+### 「取得済み2」「取得5群」とWindows原票11群
+
+P612本文は30/30行Not retrieved、群1〜11すべてNot retrieved、記入済receipt 0件と記録し、「取得済み2」または対象二群の列挙はない。今回のDrive/Gmail検索でも「取得済み2」を裏付ける一次記録は確認できなかった。したがってP612への取得済み2群という帰属は本文と一致しない。別の「取得済み2」主張の出所・対象群・取得有無は**UNKNOWN・未解決**であり、取得数には計上しない。「取得5群」の一次証跡も未取得で、全群Not retrievedとの食い違いは**未解決**。
+
+`codex/returns/core-windows-send-set/03-返却様式.csv` を再集計し、30/30行すべて `not retrieved`。群別行数は群1=3、群2=1、群3=2、群4=3、群5=4、群6=3、群7=2、群8=4、群9=3、群10=3、群11=2。群1〜11全群Not retrieved。operator/HQ取得・受領日時、run/cycle、execution ID/time、declared/computed SHA-256・bytes、manifest trust参照は空欄。`04-HQ受入記録様式.csv` は未記入not retrieved様式1行で、記入済receiptは0件。台帳状態と確認した接続済み資料の範囲を記録し、未確認の保管場所における不存在までは断定しない。
+
+CMD1020は原本/full hashおよび独立検証可能な権威source evidenceが未取得のため**BLOCKED維持**。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT定期job変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**前進:** P618本文、Drive/Gmailの再検索、30項目台帳とreceipt様式を照合し、現行のNot retrieved状態および一次証跡未確認を再確認した。**取得・解消の前進なし:** goal-reset/34正式原典・custodian、30項目原票・receipt、「取得済み2」「取得5群」の一次根拠はいずれも未取得。
+
+**やりのこしたことは？（巡回619）** 「取得済み2」「取得5群」の主張元・対象群を示す一次manifest/receipt・原bytesを取得し、台帳と照合すること。goal-reset/34正式原典、個人custodian/current claim/正規locator、Windows原票30項目と記入済receiptを取得すること。CMD1020再開に必要な原本/full hash・独立検証証跡も未取得。
