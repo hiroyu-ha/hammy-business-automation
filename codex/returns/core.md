@@ -16122,3 +16122,27 @@ CMD1020は BLOCKED 維持。STOP・HOLD50維持。対外送信・問い合わせ
 前進：巡回653本文と開始先端を照合し、Drive/Gmail/Contactsを再検索して、台帳30行と受入様式を再検証した。正式原典、個人custodian、Windows原票、receipt、「取得済み2」「取得5群」を裏付ける一次証跡は今回も取得できず、食い違いは解消していない。
 
 やりのこしたことは？（巡回655へ） goal-reset/34正式原典と個人custodian/current claim/正規locatorを権威資料から取得すること。Windows実機担当者またはsource ownerを権威資料で特定し、認可済みprivate routeから原票30項目・trusted manifest・receiptを受領してUTC、run/cycle、hash/bytesを記録すること。「取得済み2」「取得5群」の発生源・対象行を示す一次証跡を得て食い違いを解消すること。CMD1020の同一revision原本/full hash・独立検証証跡も未取得。
+
+## 巡回655 — Windows原票取得状態の再確定
+
+### 開始先端と巡回654本文
+
+開始時の `git ls-remote origin refs/heads/codex/core-return` 実測先端は `48def8d9751e7929cc0caea9e1d3d08bb10edf9c`。指示記載値および巡回654完了SHAと一致したためfetchした。巡回654完了本文を実読し、HEAD `48def8d9751e7929cc0caea9e1d3d08bb10edf9c`、parent `bcb19626e04fad56c43e513edb9f2de642c3c63a`、subject `Record patrol 654 evidence status`、author/committer LPアトリエハマ <lpatorieham@gmail.com> を確認した。
+
+### 原典・custodian・取得数主張
+
+接続済みDriveで `goal-reset/34` と `goal-reset 34 formal source custodian` は各0件。取得数主張・Windows原票receipt関連語の検索はCORE/HQ履歴・集約資料を返したが、対象群/行、原bytes/hash、trusted manifest、取得UTC、run/cycleを結びつける個別一次receiptは確認できなかった。Gmailの「goal-reset/34」「取得済み2」「取得5群」検索は各0件、Google Contactsの「Windows原票 custodian」も0件。接続済み検索の範囲内の確認であり、対象範囲外の不存在は断定しない。
+
+goal-reset/34正式原典は Not retrieved。個人custodian・current claim・正規locatorは UNKNOWN。「取得済み2」「取得5群」の一次証跡は未確認で、台帳との食い違いは未解決のまま維持する。検索結果や履歴集約を原票受領実績とみなさず、未取得は推測で補わない。
+
+### Windows原票11群・台帳30行
+
+`codex/returns/core-windows-send-set/03-返却様式.csv` の全30行を検証。群別件数は 1=3、2=1、3=2、4=3、5=4、6=3、7=2、8=4、9=3、10=3、11=2。30/30行が `intake_status=not retrieved`。source location、取得/受領UTC、run/cycle、execution ID/time、declared/computed SHA-256・bytes・Git blob、comparison、manifest trust referenceは全行空欄。SHA-256 `101100b478c98698c1795ac888f5c5bdd296697a980031c9330fcd5a00cdb929`。
+
+`codex/returns/core-windows-send-set/04-HQ受入記録様式.csv` はnot retrievedの空テンプレート1行のみ。receipt欄は全て空で記入済receiptは0件。SHA-256 `80101c2255a987fbc8a5f524d27f4a6d2123b8f671d95d8a76e4c9aa4cae7a6b`。取得状態に変化なし。
+
+CMD1020は BLOCKED 維持。CMD1020再判定に必要な同一revision原本/full hashと独立検証証跡も未取得。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+前進：巡回654本文と先端を照合し、接続済みDrive/Gmail/Contactsを再検索、台帳30行と受入様式を再検証した。goal-reset/34正式原典、custodian、Windows原票、記入済receipt、「取得済み2」「取得5群」の一次証跡は取得できず、食い違いは未解決。
+
+やりのこしたことは？（巡回656へ） goal-reset/34正式原典と個人custodian/current claim/正規locatorを権威資料から取得すること。Windows実機担当者またはsource ownerを権威記録で特定し、認可済みprivate routeから原票30項目・trusted manifest・receiptを受領して取得/受領UTC、run/cycle、hash/bytesを記録すること。「取得済み2」「取得5群」の発生源と対象行の一次証跡で食い違いを解消すること。CMD1020の同一revision原本/full hashと独立検証証跡を取得すること。
