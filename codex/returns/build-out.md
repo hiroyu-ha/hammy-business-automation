@@ -3250,3 +3250,7 @@ B51元タスク画面は `Domain forbidden` で本文・日時・範囲を取得
 ## 巡回582 — 581以降の返却集約
 
 開始時Build 4d9cdc7bd2aecc0ddf596e8564fead748279e896 は巡回581報告・ls-remoteと一致。初回は6 lane tip全てP581 cutoffと同じだったが、作業中に後着6件（HQ P589 6fe4845f3ef1ec9d2db9344baa45534adf42cbc6、事業1–15 P599 b6410680feb94141bc756a86e9924d3d2796e23b、事業16–50 P600相当 3875fe36a45b59da20738c27e986ae3300da8c30、B51代替P645相当 58d688f1a021de8f2d79390e0944147931d5125d、商業P590 0377f0cc5e9fb7f929e02e15d7bb697f160fe123、CORE P612 81e08591fdfbea73d7fd3446aacb1242003ccd05）を順次検出。6件すべてfetchし本文・parent・path/blob・commit/blob再hashを照合して一致。P386、B04/B20/CORE原票等は未取得のままで、業務実績・入金・労力の証拠は増えていない。依頼文が報告するB51画面表示は2026-12-05 23:37/P504相当（65b830aa64df34ea83645b23e74ccbc3f18de86e）。これは提供された本部画面報告として記録し、P581作業側のDomain forbidden観測と独立read logなしには完全照合できず、12/6–7の活動は未確認。STOP/HOLD50維持、対外送信・定期job・判定/PASS変更なし。P210/Clarify4未解決。詳細：[巡回582](build-out/patrol-582.md)。
+
+## 巡回583 — 582以降のcutoff・P210状態
+
+開始時Build 76f4b0e8c45690ef12fdd918e296758489fc2effは巡回582報告とls-remoteに一致。再測定まで6レーン先端はP582 cutoffから不変で、新しいlane commitは0件。P210は開始cutoff欄（B1/B16 P214・B51代替/商業/CORE P216）と同じFINAL-v2内の実読表（B1/B16/B51 P212・商業/CORE P214）が不一致のまま。Clarify branchも依頼文のままで訂正なし。権威原典・時刻付き測定ログがなく、cutoff最新化はできない。B51画面はP582の本部報告（12/05 23:37/P504相当）とP581のDomain forbiddenが併存し、独立read logなしで観測差未解消。STOP/HOLD50、外部送信・job・判定/PASS変更なし。詳細：[巡回583](build-out/patrol-583.md)。

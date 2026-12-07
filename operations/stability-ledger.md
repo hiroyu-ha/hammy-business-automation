@@ -2962,3 +2962,7 @@ Ten post-P580 commits across all six lanes were body/parent/path/blob and commit
 ## Patrol 582 evidence boundary — 2026-12-07 JST
 
 The first six lane tips matched the P581 cutoff; before completion, five post-cutoff commits arrived (B1–15, B16–50, B51 alternate, Commercial, and CORE) and were body/object checked. HQ P589 then advanced and was also body/object checked; by the completion cutoff all six expected returns had been observed. The B51 screen range through 2026-12-05 23:37/P504 is recorded from the current request; independent reproduction/read log remains unavailable against P581's Domain forbidden observation. Later source activity, business receipts, revenue and labor proof remain unverified. STOP/HOLD50 and verdicts unchanged; no external or scheduled-job action. P210 and Clarify item 4 unresolved. Details: ../codex/returns/build-out/patrol-582.md.
+
+## Patrol 583 evidence boundary — 2026-12-07 JST
+
+No lane tip advanced beyond the P582 cutoff at the final measurement. P210's two recorded cutoff sets still conflict; no authoritative source or time-stamped ref inventory was retrieved to update it. Clarify item 4 remains unresolved. The B51 screen is reported through 2026-12-05 23:37 by HQ, while the earlier Build observation was Domain forbidden; no independent read log resolves the discrepancy. No new business evidence, revenue, labor proof, external or scheduled-job action. STOP/HOLD50 and verdicts unchanged. Details: ../codex/returns/build-out/patrol-583.md.
