@@ -20871,3 +20871,60 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側
 - P210 cutoff表不一致、Clarify項目4の訂正原典、事業16–50 P613見出し差の一次根拠は未取得。
 - B51元タスク独立read log、業務原票・権限・receipt/QA、P386承認と取引証跡、同一取引ID入金、本人労力の一次証跡は未取得/UNKNOWN。
 - 読了後に進んだlane tipはSHA-only状態を維持し、本文/object未検証とする。
+
+## 巡回634 — Build P626の取得境界、633自己照合、部門の進捗確認
+
+### 前回633と開始時ref
+
+巡回633完了本文を実読。報告SHA `191b211f1235d0576bc475c84a2a992999b58577` は、開始時の `git ls-remote origin refs/heads/codex/hq-return` と40桁一致。開始時Build先端 `b325439fea35dfe31162fc9c43e4af0ee007b014` も再測定した。作業開始時にidentity `LPアトリエハマ <lpatorieham@gmail.com>` を設定。最初のコミット前に直前のHQ `git log --show-signature` でauthor/committerを確認した（署名なし `N`）。
+
+### Buildリモート反映分と未取得ローカルcommit
+
+開始時に取得できた `origin/codex/build-out` の先端は `b325439fea35dfe31162fc9c43e4af0ee007b014`。このcommitのraw objectを再hashし同SHA、parent `7878bf37d99b8d562e2119cac1d75486312e3ef8`、subject `Record patrol 625 B16 late movement` を確認した。変更は4 pathで、commit raw hashおよび各tree blob SHA＝内容再hashはすべて一致。
+
+| b325リモート反映commitのpath | tree blob / 内容再hash | 結果 |
+|---|---|---|
+| `codex/returns/build-out.md` | `1f13b82e86671bb6b7de5e05dc57566089c9a1c8` | 一致 |
+| `codex/returns/build-out/patrol-625.md` | `56156a6afd972a83726a3b8a0e18ab808f475d4c` | 一致 |
+| `codex/sessions/registry.md` | `08a5f8ab9a14dc3e2b0a629d976ee192f28de4af` | 一致 |
+| `operations/stability-ledger.md` | `b76756a8d858d5a214f59bd4e11c2047c0740283` | 一致 |
+
+祖先のBuild P625 aggregate `a82a341d1ac62116cea7e76a23e7fd647f2bb6b0` とpost-push ref記録 `7878bf37d99b8d562e2119cac1d75486312e3ef8` もraw commit・parent・変更4 blobを独立再hashし全一致。P625 aggregate parentは `02fab0a1d51994f5f1e964a4a6639ac549fc54fa`。したがって、今回GitHubから反映確認できたBuild側の最新実体はP625後着記録までであり、P626集約はリモートに反映されていない。
+
+指示記載のローカルcommit `5cc912ebe9a8fa10238b14f34e08211148f12a9a` は、この実行環境のobject databaseおよび取得済みrefに存在せず、GitサーバーもSHA fetchを `not our ref` として返した。よって、そのcommitのobject・parent・本文・blobは **Not retrieved / UNKNOWN（リモート未確認）**。P626ローカル作業の独立検証は未完了で、b325のP625照合と混同しない。
+
+Build remote branchの履歴検索ではP626 aggregate subjectおよび `codex/returns/build-out/patrol-626.md` は見つからなかった。P613については、Build履歴に専用 `patrol-613.md` なし。誤記 `3dab5fb5229ce241b1543faaf92e82b7d891f56c` はcommit object不在、実在する `3dab5fb5229ce241b1543faaf92e82b7d801f56c` はraw hash一致・parent `76b5d552875220022725e36d2e94fc600836b9ad`・subject `Aggregate patrol 613 lane verification`。Build専用完了本文と正規SHAの対応は **未解決**。
+
+### 巡回633完了本文の自己照合
+
+`191b211f1235d0576bc475c84a2a992999b58577` をHQ先端から再読し、raw commit hash・parent・変更path/blobを照合。parent `3a28f8409483068179f33c50d8637c0a135fc8a3`、subject `Record patrol 633 independent verification`。変更pathは `codex/returns/hq.md` のみで、tree blobと内容再hashは一致。開始時・前回完了SHAとの連続性を確認した。
+
+### 部門別の確認範囲と進捗
+
+以下は作業中の `git ls-remote` refを取得し、そのref先端commit・parent・subject・変更path/blob・追加本文を照合したGit記録の状態。**画面外へのメール配送や事業上の完了を証明するものではない。**
+
+| 部門 | 取得・検証した先端 | 今回の記録から確認できたこと | 未取得・未確認 |
+|---|---|---|---|
+| Build | `b325439fea35dfe31162fc9c43e4af0ee007b014` | P625後着commitまで整合。P626の指定ローカルSHAは取得不能 | P626 `5cc912…` のobject一式、P613本文対応 |
+| HQ | `191b211f1235d0576bc475c84a2a992999b58577`（開始時） | P633記録とこの巡回の自己照合を追記 | 5部門・全セッションへメールが届く配送経路、受領記録は未確認 |
+| 事業1–15 | `c586174d7a4aa9a402f65c44c465ca995a9464ee` | P643 B04確認commit、本文・blob再hash一致。5原票、正式locator、権限receipt等Not retrieved/UNKNOWN | その後のtipは最終再測定で前進なし（同SHA） |
+| 事業16–50 | `a1a5811bcc2563998e4d35e55c78bca2f3abe1d4` | P643 source availability commit、本文・blob再hash一致。B20 key/crosswalk、U1/U2、receipt/入金はNot retrieved/UNKNOWN | 同上 |
+| 事業51–100代替 | `10652da1a96463494e6df40ee5a5f3951a0c8246` | P690相当commit、本文・blob再hash一致。goal-reset/42原票14件・6先への割当・現任者情報はNot retrieved/UNKNOWN | 同上 |
+| 商業 | 初回取得 `5009970e13a9e0b39117a6f7e444114982643548` | P634 P386 evidence availability commit、本文・blob再hash一致。P386承認一覧・担当/権限・取引母集団・入金は未取得/UNKNOWN | 後段で先端が進み未検証（下記SHA-only） |
+| CORE | 初回取得 `561cc75d627be57c3710493e31dffb8dea8039de` | P656 evidence status commit、本文・blob再hash一致。Windows 30行の原票/receipt等Not retrieved/UNKNOWN | 後段で先端が進み未検証（下記SHA-only） |
+
+**メール配送の確実性:** 本巡回で確認したのはGitHub上の部門別返却refと文書だけ。共通のメール宛先、全セッション・5部門を網羅する配送リスト、配信ログまたは各部門の受領確認はNot retrieved。したがって「その宛先に送れば全部に確実に届く」とは確認できない。メールは送信していない。
+
+### 読了後の後着ref（SHA-only・未検証）
+
+最終 `git ls-remote origin refs/heads/codex/*` で商業 `3b9731cf73ff0ce6b6af50b30fbc1577dcb668f1`、CORE `ae0093c9a8341d413e764ddebb10aa4c348dc3a3` への前進を確認。これらはSHAのみ記録し、本文・object・parent・blobは未検証として分離する。ほかの取得済み部門refは今回測定時点で上記と同じ。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得を推測で補っていない。
+
+### やりのこしたことは？（巡回634）
+
+- P626ローカルcommit `5cc912ebe9a8fa10238b14f34e08211148f12a9a` のobject一式を、objectが取得可能なGit環境から回収し独立検証する（現在Not retrieved/UNKNOWN）。
+- P613専用Build完了本文と正規SHAの対応を一次記録から特定する（未解決）。
+- 全セッション・5部門を網羅するメール配送先/配信経路と受領記録を権威資料で確認する。現時点で確実性は未確認。
+- 商業 `3b9731cf…` とCORE `ae0093c9…` の後着tipを本文・object・parent・blob照合する。
+- P210 cutoff表不一致、Clarify項目4、各部門の原票・権限・receipt/QA、同一取引ID入金および本人労力の一次証跡を取得する（Not retrieved/UNKNOWN）。
