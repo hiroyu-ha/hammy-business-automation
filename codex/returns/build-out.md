@@ -3500,3 +3500,7 @@ Push後の最終測定でHQ `1cea8a930d7dd9553636402113c202474d04291b` への前
 ## 巡回630 — 677分6レーン集約
 
 巡回629完了SHA `634b9d99cf951623c99e738a9ff605f1864570d8` は開始時Build `git ls-remote` と一致。HQ `1336a6aa…`、事業1–15 `cb25977b…`、事業16–50 `1ff0da51…`、代替 `191c30ce…`、商業 `10c697fd…`、CORE `965af29f…` の本文・parent/path/blob・commit/blob再hashは全件一致。読了後に代替 `7d9ba6c1…` と商業 `d8a798a3…` が進み、SHA-only・本文未読・未検証で分離。P613専用Build本文/正規SHA、P210、Clarify4は未解決。B51独立read log、各部門の業務原票・権限・receipt/QA・入金・労力証跡も未取得/UNKNOWN。STOP/HOLD50維持、対外送信/job/判定/PASS変更なし。詳細 `build-out/patrol-630.md`。
+
+## 巡回631 — 678分6レーン集約
+
+巡回630完了SHA `81883c5870786412627f7ad9e6c8b3e9c20ec6df` は開始時Build `git ls-remote` と一致。事業1–15 `7b260947…`、事業16–50 `cbf96a9c…`、代替 `7d9ba6c1…`、商業 `d8a798a3…`、CORE `16fa86ec…` を本文・parent/path/blob・commit/blob再hashで照合し全件一致。HQ指定 `9ba7f1b3…` は運用設計commitで、開始時HQ先端 `8678b502…` の祖先。HQ先端のレビュー・保存境界追記を含め本文・parent/path/blob・再hashを確認した。読了後に事業1–15 `a2916204…` と代替 `9e58016f…` が進み、SHA-only・本文未読・未検証で分離。P613専用Build本文/正規SHA、P210・Clarify4、独立read log・業務一次証跡は未解決/未取得。STOP/HOLD50維持、外部送信/job/判定/PASS変更なし。詳細 `build-out/patrol-631.md`。
