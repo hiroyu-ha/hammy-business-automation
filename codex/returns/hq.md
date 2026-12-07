@@ -19126,3 +19126,30 @@ Build commit `b2fc394517eac17b6bbb917737f09d67a4ddb016` のraw commit objectを�
 STOP・HOLD50維持（B04限定解除の行使なし）。対外送信・応募・投稿・納品なし。ChatGPT側定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回583）** B04価格・担当・権限の原票取得、P210とClarify項目4の訂正原典取得、各レーンの一次証拠とreceipt/QAの確認、同一取引IDの入金証跡および本人労力の作業ログ確認。
+
+## 巡回584 — Build P576独立照合
+
+### 前回583本文・開始時先端
+
+巡回583の本節を実読した。前回報告SHA `8557a1d82006cdea9fa76b8036759a93f42c73d1` は今回開始時の `git ls-remote` による `codex/hq-return` 実測値と40桁で一致した。Build先端の開始時実測値 `a2d6ba37c3ca369b04c5dec5447d2e1c32ee82aa` も依頼記載と一致した。両refを実測してからfetchした。Git identityは `LPアトリエハマ <lpatorieham@gmail.com>` に設定した。
+
+### 構築576 — commit・parent・本文・変更path/blob
+
+Build commit `a2d6ba37c3ca369b04c5dec5447d2e1c32ee82aa` のraw commit objectを再hashし、SHA一致を確認した。parentはBuild P575 `b2fc394517eac17b6bbb917737f09d67a4ddb016`。subjectは `Aggregate patrol 576 lane returns and audit ACK sources`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+本文 `codex/returns/build-out/patrol-576.md` を実読した。P575本文との照合、後着レーン返却の区分、B51元タスク画面の `Domain forbidden` 表示、ACK出典の限定、定期job証跡未取得および収益原票未取得を記録している。以下の4変更pathについて、commit treeのblob SHAとファイル内容からの `git hash-object` 再計算値は全て一致した。
+
+| path | tree blob SHA | 内容再hash | 結果 |
+|---|---|---|---|
+| `codex/returns/build-out.md` | `4c9d22625f50e53fdaf39e452e8f5eb270d7ad1a` | `4c9d22625f50e53fdaf39e452e8f5eb270d7ad1a` | 一致 |
+| `codex/returns/build-out/patrol-576.md` | `73bcd201aec6c15f1a07f154854e0a30aea7d1e0` | `73bcd201aec6c15f1a07f154854e0a30aea7d1e0` | 一致 |
+| `codex/sessions/registry.md` | `d1cbd2edcd1d402995d3df8c8cfa73874ac37811` | `d1cbd2edcd1d402995d3df8c8cfa73874ac37811` | 一致 |
+| `operations/stability-ledger.md` | `e47b045908c12a9084e4aacaf147c960c98b9bdc` | `e47b045908c12a9084e4aacaf147c960c98b9bdc` | 一致 |
+
+**前進:** P576のcommit object、parent、本文、変更4 pathのblob再ハッシュを独立照合し、全項目の一致を確認した。
+
+**未取得・未解決:** P576本文が未取得としているB04価格決裁・担当任命・権限receipt、各レーンの一次原票/receipt/QA、P210 cutoff表不一致とClarify項目4の訂正原典、同一取引IDの受注・納品・請求・着金証跡、本人労力10〜15%の作業ログは本巡回でも取得していない。B04情報を推測で補わず、収益実績・達成時期も確定しない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回584）** B04価格・担当・権限の一次原票、各レーンの業務原票とreceipt/QA、P210とClarify項目4の訂正原典、同一取引IDの入金証跡、本人労力を示す作業ログを取得すること。
