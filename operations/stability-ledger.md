@@ -3152,3 +3152,4 @@ Read-only Git reconciliation verified six lane completions plus six late refs; c
 
 Read-only Git reconciliation completed for six lane returns and five prior late refs; commit/blob rehashes matched. No post-read ref movement. This is repository provenance only, not evidence of operating stability or primary transaction receipts. P613 independent Build body, P210/Clarify4, B16 numbering, B51 read log and lane source/receipt/revenue/labor evidence remain unresolved or Not retrieved. STOP/HOLD50 maintained; no external send, job change, verdict change, or PASS promotion. Details: `codex/returns/build-out/patrol-620.md`.
 巡回620の初回push後にHQ、事業1–15、B51代替、商業のref前進を観測。SHA-onlyで本文未読・未検証。安定性根拠としては扱わない。
+巡回620の2回目のpush後に事業16–50とCOREのref前進を観測。SHA-onlyで本文未読・未検証。安定性根拠としては扱わない。
