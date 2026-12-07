@@ -18078,3 +18078,22 @@ v42には別の `U1:X151` / QA_NATIVE `P1332:Z1363` のFORMULA検収（30/30一�
 **前進・制約:** 台帳のlatest参照資料と本番入力タブを照合し、検索範囲と0件結果を記録した。要求項目の原典取得・担当特定は進展なし。検索結果の限界を超えて不存在を断定しない。照会文は下書きのみ、送信なし。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、定期ジョブ変更なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回592相当）** HQ custodian実名・担当ID・権限・照会経路、canonical台帳locator/revision/cutoff、承認済みB20 row/key、U1/U2各原典一式は未取得。照会は送信していない。P210 cutoff表不一致とClarify項目4は未解決。
+
+## 巡回593相当 — latest sourceによる取得可否の再判定
+
+- **開始時先端照合:** `git ls-remote origin refs/heads/codex/businesses-16-50-return` 実測は `bdec67aafd16e6cc7314e70fb9dd618aee7e6304`。巡回592報告SHAと一致し、照合後にfetch。取得HEADも同値。592コミット親 `fddb051bd069c2b42cae4bbab56ce1f6072f0653`、件名 `Record patrol 592 source availability check`、返却ファイルblob `6b7f56fdaf47cd4d6c6d239ddcaf3330af7c0b9e`。事前 `git log` の署名状態 `N`。作業identityは LPアトリエハマ `<lpatorieham@gmail.com>`。
+- **直接確認した最新資料:** HQ master v42（Drive ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`、確認時更新 `2026-12-07T00:01:37.619Z`）を再取得。その末尾に参照される16–50 MASTER_INDEX v100（Drive ID `1b0XgktgY4Oyg_uFLD3zv10WcfwotuJTc`、更新 `2026-12-07T00:00:49.486Z`）を個別取得。v100の事業20は入力R3:X1065の待ち日数・本人介入時間の欠測とQA検収を扱う。本文は現owner/claimの新証拠未取得、本番未変更と記録し、custodian実名/担当ID/権限・canonical locator/cutoff・U1/U2個別原票IDは示さない。v99（`1ImK31x5jcBT0Nc1qVlFWMDpr5PtZi3Rk`）の `custodian@-1` / `row/key@-1` という欠落記録も今回の確認では覆らない。`U1:X151` は数式対象セル範囲で、原票IDではない。
+- **限定検索:** Drive検索 `B20 custodian owner claim` と `canonical ledger cutoff B20` は該当なし。`U1 U2 receipt source id` は一般handoff・HQ資料等を返すだけで、事業20 U1/U2の個別原票とは確認できない。入力Spreadsheet `1-GZKgzsssMqKcKkQQQM6GpXBkHB34zm5e6VyUdjajIw` の `入力!A1:P1065` に対する既存完全一致検索はB20・事業20とも0行（データ更新時刻は2026-12-06T02:48:37.294Z）。これはその表の範囲に限るため、他の台帳/保管場所がないとは断定しない。
+
+| 必要項目 | 取得可否（593相当） | 根拠・不足原典 |
+|---|---|---|
+| Custodian正式実名 | 未取得 / UNKNOWN | v99の未取得表示。v42/v100にも任命実名の新証拠なし。 |
+| Custodian担当ID | 未取得 / UNKNOWN | HQの担当IDを記録する任命原典なし。Drive file ownerで代用しない。 |
+| Custodian権限・正式照会経路 | 未取得 / UNKNOWN | 権限割当・正式窓口を特定する規程/台帳/任命原典なし。 |
+| Canonical正本locator・revision・cutoff | 未取得 / UNKNOWN | v42/v100/v99はいずれも参照・検収資料で、B20/owner-claim正本指定・承認cutoffの証拠を提示しない。 |
+| U1原典 | 未取得 / UNKNOWN | 正式名称・対象期間・原票ID・格納先・取得担当/権限・原本/native export・receiptは個別特定できず。`U1:X151` はセル範囲。 |
+| U2原典 | 未取得 / UNKNOWN | 正式名称・対象期間・原票ID・格納先・取得担当/権限・原本/native export・receiptは個別特定できず。 |
+
+**結論:** v100は新しい事業20の待ち/所要データを持つが、要求した責任者・原典の証明にはならない。項目別の取得可否はすべて未取得で、前提は未閉鎖。照会は下書きのみ、送信なし。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、定期ジョブ変更なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回593相当）** custodian正式実名・担当ID・権限・照会経路、canonical locator/revision/cutoff、承認済みB20 row/key、U1/U2各原典（名称・期間・ID・格納先・担当・原本・receipt）は未取得。照会文は未送信。P210 cutoff表不一致とClarify項目4は未解決。
