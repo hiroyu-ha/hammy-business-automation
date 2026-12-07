@@ -19200,3 +19200,24 @@ v42には別の `U1:X151` / QA_NATIVE `P1332:Z1363` のFORMULA検収（30/30一�
 | 613見出し差／P210 cutoff表不一致／Clarify項目4 | 未解決 |
 
 **やりのこしたことは？（巡回644相当）** Custodian正式情報、canonical locator、承認済みB20 key/crosswalk、U1/U2原票と担当・権限・receiptの取得が残る。613見出し差、P210 cutoff表不一致、Clarify項目4も未解決。
+
+## 巡回645相当 — HQ revision 499の追補と原票対応づけの確認
+
+- **前回完了・先端照合:** 巡回644相当完了SHA `ac07dfd2089893db5991883ac599a2501301cf49` を含む返却本文を実読。開始時 `git ls-remote origin refs/heads/codex/businesses-16-50-return` は `ac07dfd2089893db5991883ac599a2501301cf49` を返し、指示記載値と一致。実測してからfetchし、開始時HEADも一致した。作業開始時identityは `LPアトリエハマ <lpatorieham@gmail.com>`。コミット前に `git log` を確認。
+- **部門MASTER:** 正式保存先folder ID `199LkqlBGDuMejyFhNwTWAUiqNq64NWH1` を再一覧し、最新表示は引き続きMASTER_INDEX v102（ID `1aci0jbvGrpOaKDow3Duu6JZyeNaeQihC`、modified `2026-12-07T12:06:25.385Z`／21:06:25 JST）。v102は匿名・非本番の40行照合フラグで、現必要性40/40 UNKNOWN。custodian、canonical register、承認済みB20 key/crosswalk、U1/U2対応表の証拠を追加していない。
+- **HQ最新revision:** MASTER DELTA v42（ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc）のrevision一覧で最新は499（2026-12-07T12:47:29.295Z／21:47:29 JST、改訂者表示「ha ma」）。revision 499を読み、21時台の追加記録を確認。
+- **新しく確認できた原文と限界:** HQのrevision 499は事業20入力A1:X370の一部セルとQA_NATIVEを参照し、IBISの11/27承諾メール（message ID `1a21ba6098c7e40e`）およびUK Groupの11/27承諾メール（message ID `1a21abfa761a935b`）を引用している。両メール本文も個別に取得して読み、日程変更・再調整の承諾に関する内容を確認した。ただし、記録中にU1/U2との対応づけ、正式原票名・原票ID、canonical locator、事業20の承認済みstable key/crosswalkはない。したがって2件のメールをU1/U2原票と推定・転用しない。最新部門v102もU1/U2対応を補っていない。
+- **限定検索:** `Business20 custodian appointment`、`B20 stable key Kolabtree`、`U1 original id business20`、`U2 receipt business20` は結果なし。検索が対象資料を返さなかった範囲の記録であり、検索範囲外に存在しないことの証明ではない。
+- **取得可否:** Custodian正式実名・担当ID・任命/権限原典・照会経路、canonical locator/revision/cutoff、承認済みB20 row/key/crosswalk、U1/U2正式名称・期間・原票ID・格納先・取得担当/権限・原本/receiptは **Not retrieved / UNKNOWN**。`U1:X151`はセル範囲表記であり原票IDではない。Drive改訂者表示、B20の表示名・行番号、2件の承諾メールは、custodian任命やU1/U2対応の証拠にしない。
+- **作業境界:** 本番シート変更、照会送信・対外送信、応募、投稿、納品、定期ジョブ変更、判定変更/PASS格上げなし。STOP・HOLD50維持。613見出し差、P210 cutoff表不一致、Clarify項目4は未解決。
+
+| 項目 | 巡回645相当の状態 |
+|---|---|
+| Custodian正式情報・権限・照会経路 | Not retrieved / UNKNOWN |
+| Canonical locator/revision/cutoff | Not retrieved / UNKNOWN |
+| 承認済みB20 row/key/crosswalk | Not retrieved / UNKNOWN |
+| U1/U2正式原票と2メールの対応 | Not retrieved / UNKNOWN（IBIS/UK Groupメールは対応表なし） |
+| U1/U2担当・権限・原本/receipt | Not retrieved / UNKNOWN |
+| 613見出し差／P210 cutoff表不一致／Clarify項目4 | 未解決 |
+
+**やりのこしたことは？（巡回645相当）** Custodian正式情報、canonical locator、承認済みB20 key/crosswalk、U1/U2正式原票とメール対応表・担当・権限・原本/receiptが未取得。613見出し差、P210 cutoff表不一致、Clarify項目4も未解決。
