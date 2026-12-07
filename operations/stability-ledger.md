@@ -2998,3 +2998,7 @@ Six lane returns were body/parent/path/blob and commit/blob rehash checked. CORE
 ## Patrol 590 evidence boundary — 2026-12-07 JST
 
 Six lane returns were body/parent/path/blob and commit/blob rehash checked. No new business-source, receipt, QA, revenue, or labor evidence was obtained. B51 screen discrepancy remains unresolved; no independent page body/read log available. P603 timing evidence remains Not retrieved; P210 and Clarify4 remain unresolved. This repository review does not advance a stability day. STOP/HOLD50 and verdicts unchanged; no external or scheduled-job action. Details: `../codex/returns/build-out/patrol-590.md`.
+
+## Patrol 591 evidence boundary — 2026-12-07 JST
+
+The six requested lane SHAs matched the exact refs verified in P590; there was no lane advancement in this round. Commit/parent/path/blob hashes were revalidated. No new operational source, receipt, QA, revenue or labor evidence; no stability day added. B51 independent read log remains Not retrieved and its observation gap unresolved. P210/Clarify4 and P603 time evidence remain unresolved. STOP/HOLD50 and verdicts unchanged; no external or scheduled-job action. Details: `../codex/returns/build-out/patrol-591.md`.
