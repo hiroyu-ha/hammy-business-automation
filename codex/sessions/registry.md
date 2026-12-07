@@ -4759,3 +4759,7 @@ push後の最終再測定で事業1–15 `4b6a15798c3b0a8d94e1ee6aae08993f419a13
 ## 巡回611 — 658分6レーン集約
 
 開始時Build `c5f369d03da3e6397909fabea828d70be157eae8` は巡回610報告と一致。6レーン先端は本部実測・依頼値と一致。本文、parent、変更path/blob、commit/blob再hashは全件一致。読了後移動なし。P210/Clarify4、P613差、B51 read log、業務原票・receipt・入金・労力証跡は未解決/Not retrieved。STOP/HOLD50・判定維持。詳細 `codex/returns/build-out/patrol-611.md`。
+
+## 巡回612 — 659分6レーン集約
+
+開始時Build `88ccfa8ad4ac521493de670caf4cbd48361de6af` は巡回611報告と一致し、6レーン先端も依頼値と一致。6件の本文・parent・変更path/blob・commit/blob再hashは全件一致。読了後移動なし。P210/Clarify4等の未解決・未取得事項は格上げせず維持。STOP/HOLD50維持。詳細 `codex/returns/build-out/patrol-612.md`。

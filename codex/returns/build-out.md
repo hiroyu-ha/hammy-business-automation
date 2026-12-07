@@ -3387,3 +3387,7 @@ Push後の最終測定でHQ `1cea8a930d7dd9553636402113c202474d04291b` への前
 ## 巡回611 — 巡回658分6レーン集約
 
 巡回610報告 `c5f369d03da3e6397909fabea828d70be157eae8` は開始時Build `ls-remote` と一致し、開始時6レーン先端も指定SHAと一致。HQ P617 `051a0e1d12093117010de0dcc1a85607c0d37171`、事業1–15 P627 `4b30f4130b0d4cd2061208787976d52ec09c1aaa`、事業16–50 P627相当 `ac465d3b2d50d7b71f9c276cbf342a611f4f4e9e`、代替P673相当 `2798d6d850b75023aa0953e0370dd0a45f45ba65`、商業P618 `8fe180e7a260a0ad0940ae0960db6273ade1bd35`、CORE P640 `64e998c97d39400739aeed6d19fb5e50e0fa676e` の本文・parent・path/blob・commit/blob再hashは全件一致。読了後移動なし。P210/Clarify4、P613差、B51 read log、B04/P386/CORE原票、権限・receipt・取引入金・労力証跡は未解決/Not retrieved。STOP/HOLD50維持。詳細：[巡回611](build-out/patrol-611.md)。
+
+## 巡回612 — 巡回659分6レーン集約
+
+巡回611報告 `88ccfa8ad4ac521493de670caf4cbd48361de6af` は開始時Build `ls-remote` と一致。6レーン先端も指定値と全件一致。HQ P618 `468185fbfb83c82664a635bcb2f9d6caadb32675`、事業1–15 P628 `80898058c27c029955dd812d10d42bd145286433`、事業16–50 P628相当 `0381c0e1c38a79c4ea648375f3e3caa6f3730731`、代替P674相当 `1af7a0c1ca73e7facd9f210d55cddb1cb468cfc1`、商業P619 `690a0229df6ef9a76c054c6cd3393f38ef35d65e`、CORE P641 `20c409af18351abb413048861bae708cc9613b1f` の本文・parent・path/blob・raw commit/blob再hashは全件一致。読了後のref移動なし。P210/Clarify4、P613番号差、B51独立read log、B04/P386/CORE原票と権限、receipt、入金・労力証跡は未解決/未取得。STOP/HOLD50維持。詳細：[巡回612](build-out/patrol-612.md)。

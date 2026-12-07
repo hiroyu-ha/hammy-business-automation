@@ -3097,3 +3097,7 @@ Six start-cutoff returns (HQ P616, B1–15 P626, B16–50 P626-equivalent, B51 a
 ## 巡回611 evidence boundary — 2026-12-07 JST
 
 Six lane returns (HQ P617, B1–15 P627, B16–50 P627-equivalent, B51 alternate P673-equivalent, Commercial P618, CORE P640) were read and checked against parent/path/blob and raw commit/blob hashes; all matched. Post-read ls-remote showed no movement. P210/Clarify4, B16–50 P613 heading difference, B51 independent read log, B04/P386/CORE source records, permissions/receipts, transaction-linked revenue and labor proof remain unresolved or Not retrieved/UNKNOWN. STOP/HOLD50 maintained; no external send, scheduled-job change, verdict change or PASS promotion. Details: `../codex/returns/build-out/patrol-611.md`.
+
+## 巡回612 evidence boundary — 2026-12-07 JST
+
+Six lane returns (HQ P618, B1–15 P628, B16–50 P628-equivalent, B51 alternate P674-equivalent, Commercial P619, CORE P641) were body/parent/path/blob and raw commit/blob rehash checked; all matched. Post-read ls-remote showed no movement. P210/Clarify4, B16–50 P613 heading difference, B51 independent read log, B04/P386/CORE source records, permissions/receipts, transaction-linked revenue and labor proof remain unresolved or Not retrieved/UNKNOWN. STOP/HOLD50 maintained; no external send, scheduled-job change, verdict change or PASS promotion. Details: `../codex/returns/build-out/patrol-612.md`.
