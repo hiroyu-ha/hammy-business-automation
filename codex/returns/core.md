@@ -15848,3 +15848,27 @@ CMD1020は対象原本の受入・同一revisionの完全hash・独立に検証�
 前進：巡回641とのSHA照合、Drive/Gmail/Contacts再検索、検索で出たCORE/HQ v34履歴文書の識別、台帳30行と受入様式の再照合を記録した。取得・解消の前進なし：goal-reset/34正式原典、個人custodian、Windows原票・receipt、「取得済み2」「取得5群」の一次証跡はいずれも未確定。
 
 やりのこしたことは？（巡回643） goal-reset/34正式原典と個人custodian/current claim/正規locatorを確認すること。Windows実機担当者または原票ownerから、認可済み経路で30項目の原票・manifest・receiptを取得し、取得時刻・run/cycle・hash/bytes・trust参照を記録すること。「取得済み2」「取得5群」の一次証跡を得て食い違いを解消すること。CMD1020再開に必要な同一revisionの原本/full hashと独立検証可能な証跡も未取得。
+
+## 巡回643 — Windows原票・担当取得経路の再照合
+
+### 開始先端・巡回642本文
+
+開始時の git ls-remote origin refs/heads/codex/core-return は 1de4ef0eae47bcb58c6a79e4821bb2f941aa1a91 で、指示記載値と一致した。fetch後に巡回642記録を実読し、HEAD 1de4ef0eae47bcb58c6a79e4821bb2f941aa1a91、parent 20c409af18351abb413048861bae708cc9613b1f、subject Record patrol 642 evidence status、author/committer LPアトリエハマ <lpatorieham@gmail.com> を確認した。
+
+### Windows原票・担当ロール・証跡状態
+
+03-返却様式.csvの行1〜30をそれぞれ再確認した。全30行が not retrieved で状態変更なし。各取得日時・受領UTC、run/cycle、execution、宣言/計算hash・bytes、manifest trust欄は空欄。群別行数は1=3、2=1、3=2、4=3、5=4、6=3、7=2、8=4、9=3、10=3、11=2。台帳SHA-256は 101100b478c98698c1795ac888f5c5bdd296697a980031c9330fcd5a00cdb929。04-HQ受入記録様式.csvは空欄の雛形1行（status not retrieved）のみで、記入済receipt 0件。SHA-256は 80101c2255a987fbc8a5f524d27f4a6d2123b8f671d95d8a76e4c9aa4cae7a6b。
+
+担当取得経路一覧 codex/returns/core-windows-send-set/06-HQ未取得原票_担当取得経路一覧.md（SHA-256 67168927e36a5ea515e7cb38e6dda52db61c00f394793db666e67c8c8fbb8d9f）を照合した。そこに示されるのは群1 Windows運用者/S01 deployment owner、群2 Windows run/log custodian、群3 event-log custodian/operator、群4 diagnostic collector/operatorとsource owner、群5 queue/service/source ownerとWindows operator、群6 receiver/deploymentおよびissuer/verifier owner、群7 Windows operatorとCMD1020 issuer/custodian、群8 CMD2342文書owner/issuer、群9各system owner、群10 FLEET custodian/job admin/process owner、群11 Windows operator/collectorという責任ロールである。実名・現行claimは全て未取得で、systemの正規locator/path・run IDも該当項目では未取得。これは取得計画であり、担当割当・連絡・受領の証拠ではない。原票受け渡しは認可済みprivate route、読み取りのみを前提とし、外部照会は行っていない。
+
+関連する過去のHQ_HANDOFF_CORE_v34文書にCMD1020 rev3 Drive copyのbytes/hashを記した記述はある。しかしその記録自身が現地の対象同一性/完全hash確認未取得を区別しており、現行30行台帳の群7行17・18、受入receipt、独立検証可能なattestationへは結び付かない。そのため群7を含む30行のnot retrieved状態は変えない。CMD1020は BLOCKED維持。
+
+### 正式原典・「取得済み2」「取得5群」
+
+接続済みDriveの goal-reset/34 完全一致検索は0件。両取得主張語によるDrive検索は各10件を返したが、確認できたのはCORE/HQ履歴・運用文書であり、対象群と原bytes/manifest/取得UTC/run-cycleを結ぶ一次receiptではなかった。Gmailの完全一致検索「取得済み2」「取得5群」「goal-reset/34」は各0件、Contactsの Windows原票 custodian 検索も0件。CORE/HQ v34という名前の履歴資料は goal-reset/34 正式原典と同一と確認できない。確認範囲で正式原典は Not retrieved、個人custodian/current claim/正規locatorは UNKNOWN。「取得済み2」「取得5群」の一次証跡は未確認で、食い違いは未解決。Drive検索の件数を取得数に読み替えず、検索範囲外の不存在も断定しない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+前進：641/642からの先端連鎖と30行台帳を再照合し、役割一覧から責任ロールと現時点で不足する実名・locatorを分けて記録した。受領や不一致解消の前進なし。
+
+やりのこしたことは？（巡回644） goal-reset/34正式原典、個人custodian/current claim/正規locatorの権威資料を入手すること。Windows実機担当者またはsource ownerを権威記録で特定し、認可済みprivate routeで30項目の原票・trusted manifest・receiptを受領して各行の取得時刻、run/cycle、hash/bytesを記録すること。「取得済み2」「取得5群」の発生源と対象行を示す一次証跡を得て差異を解消すること。CMD1020再開に必要な同一revisionの原本/full hashと独立検証証跡も未取得。
