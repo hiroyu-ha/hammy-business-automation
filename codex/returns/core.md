@@ -14933,3 +14933,29 @@ Driveの `Windows原票11群`、`取得5群`、`Windows原票 取得5群` 検索
 **前進:** P605 SHAと今回の開始時実測値、P605 parent/subject/署名を照合。近似名のR34資料の適用範囲、Windows原票の責任役割と未確定locator、30項目の状態、受入様式を再確認した。**取得・判定の前進なし:** 正式goal-reset/34原典、個人custodian/current claim、11群の原票・receipt、「取得5群」の一次根拠はいずれも未取得。CMD1020は**BLOCKED維持**。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。
 
 **やりのこしたことは？（巡回606）** Windows運用者等の役割に対応する現行custodian/claimと正規locatorを権威ある記録で確認し、goal-reset/34正式原典、Windows原票30項目と記入済receipt、run/cycle・execution・hash/bytes付き一次manifest、「取得5群」の根拠を取得すること。P210とClarify項目4の訂正原典、CMD1020のBLOCKED解除判断に要る原本・独立検証証跡も未取得。
+
+## 巡回607 — P606照合、原票・正式原典の受領状態再確認
+
+### 開始先端と前回606本文の照合
+
+開始時の `git ls-remote origin refs/heads/codex/core-return` は `42c7ae30ebc19367a2f38bd9e891ec3a2d88055b` で、巡回606報告SHAと一致したためfetchした。P606 commitはこのSHA、parent `1dec30790c37fedaa2a73334ce2f3e6a878c99ce`、subject `Record patrol 606 source and intake check`。author/committerはいずれも LPアトリエハマ `<lpatorieham@gmail.com>`。前回本文は正式goal-reset/34原典未取得、個人custodian未特定、原票30/30 Not retrieved、「取得5群」の食い違い未解決、CMD1020 BLOCKED維持と報告していた。
+
+### goal-reset/34、custodian、取得5群の検索結果
+
+接続済みDriveを再検索し、`goal-reset/34` と `goal-reset 34 custodian` は各0件。Drive `Windows原票11群` は20件表示・次ページなし、`取得5群` は20件表示・次ページなしで、返却内容はHQ/CORE運用記録や無関係な候補5社資料等だった。Gmail完全一致 `"goal-reset/34"`、`"取得5群"`、`"Windows原票"` は各0件。Contactsの `goal-reset/34`、`Windows operator`、`CMD1020` は該当なし。
+
+Driveの `R34` 検索で見つかる近似名資料も本文を照合した。`20261125_1943_COMMON_R34復元検収ログ.txt`（ID `1P4mV6CR2gzuqoz0AesBx6DkpDtxvqWmc`）はEXP35のR24/R34契約復元ログで、`formal_goal_pass_added: 0`、`local_runtime_claim: UNKNOWN` はその作業を示す。これはgoal-reset/34の正式欠陥定義ではない。`HQ_HANDOFF_CORE_v34_20261128_現地ACK版特定`（ID `1jZ1rzC7lTPSsUKU4ud90UfLUIASJcW-sINcPEWAmIlc`）と `CORE_MASTER_INDEX_v34_20261128_現地ACK版特定`（ID `1BrpchFKp1W1RZNs2oX1LQLAfMwRpYWWL42OINSQflBA`）もCORE統合運用資料で、goal-reset/34の原典・個人custodianを特定するものではない。
+
+最新検索結果のHQ資料 `20261128_1645_HQ_MASTER_DELTA_v42_E承認入力結合と取引受入`（ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`、Drive表示更新 `2026-12-07T00:34:12.778Z`）も本文を再確認した。今回の末尾更新は既存CSV owner等の運用差分であり、新しいWindows原票・受領receipt・goal-reset/34原典・custodian情報は提示していない。資料内のWindows実機/現配備/claim未取得の記載を維持する。HQの検索表示更新は原票受領証跡を意味しない。
+
+`06-HQ未取得原票_担当取得経路一覧.md` にはWindows運用者、S01 deployment owner、run/log custodian、event-log custodian、CMD1020 issuer/verifier owner等の責任役割が列挙される一方、実名/current claim、正規system locator・絶対pathは未取得と明記されている。役割別取得責任は参照できるが、個人custodianは依然**UNKNOWN・未特定**。goal-reset/34正式原典は接続済み検索範囲で**未取得**。「取得5群」を裏付ける一次manifest/receiptも未確認で、全群Not retrieved台帳との食い違いは**未解決**。検索の0件や結果上限を、資料不存在の証明とはしない。
+
+### Windows原票11群（30項目）
+
+`codex/returns/core-windows-send-set/03-返却様式.csv` を再集計し、30/30行が `not retrieved`。群別件数は1=3、2=1、3=2、4=3、5=4、6=3、7=2、8=4、9=3、10=3、11=2で全11群Not retrieved。operator取得時刻、HQ受領時刻、run/cycle・execution識別子/時刻、declared/computed hash・bytes、trusted manifest参照は全行空欄。`04-HQ受入記録様式.csv` は未記入行だけで、記入済receiptは0件。群別受領・照合は未了。
+
+### 前進・維持・残件
+
+**前進:** P606の報告SHA・parent・subject・署名を照合し、接続済みDrive/Gmail/Contactsの現行検索、近似名R34資料の適用範囲、最新HQ記録、取得経路一覧、CSV30行とreceipt様式を更新確認した。**取得状態の変化なし:** 正式原典、個人custodian/current claim、Windows原票・記入済receipt、「取得5群」の一次根拠は今回も未取得。CMD1020は**BLOCKED維持**。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。
+
+**やりのこしたことは？（巡回607）** 権威ある記録でWindows担当役割の現行custodian/claimと正規locatorを特定し、goal-reset/34正式原典、Windows原票30項目と記入済receipt、run/cycle・execution・hash/bytes付きmanifest、および「取得5群」の一次根拠を取得すること。P210・Clarify項目4の訂正原典と、CMD1020の再開判断に必要な原本・独立検証証跡も未取得。
