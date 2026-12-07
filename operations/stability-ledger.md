@@ -3085,3 +3085,7 @@ Six cutoff returns (HQ P614, B1–15 P624, B16–50 P625-equivalent, B51 alterna
 
 Post-push ls-remote observed HQ `1cea8a930d7dd9553636402113c202474d04291b`; SHA-only/unread/unverified for the next round.
 Post-second-push ls-remote observed B16–50 `a6fecb7aaac656f7eb4646f3b3d22229391e4f9f`; SHA-only/unread/unverified for the next round.
+
+## 巡回609 evidence boundary — 2026-12-07 JST
+
+Six latest start-cutoff returns (HQ P615, B1–15 P625, B16–50 P626-equivalent, B51 alternate P672-equivalent, Commercial P616, CORE P638) were body/parent/path/blob and raw commit/blob rehash verified; all matched. B51 P671 `7798dde39bcefba2cbc2c90878410084ab8cddd7` was also verified as parent of the start-cutoff P672 `200e3a4ef4d02c22f9d7b193b8b3959d5022dfdd`. After reading, HQ `34643c142ef9391005b18e69c5c53d96ddf9bb70`, B1–15 `d572899052e76f08371727962d6e4e11ea8dae1c`, Commercial `e3fff9fb3a1951f3fbe62fe63478176c025ea897`, and CORE `5fbb5fc8f228348aa3919ff5b2a5e35678e9977d` advanced; SHA-only/unread/unverified. P210/Clarify4, P386, P613 numbering and B51 read-log gaps remain unresolved; original source, permissions, receipts/QA, transaction-linked revenue and labor proof remain Not retrieved/UNKNOWN. STOP/HOLD50 maintained, no external send, scheduled-job change, verdict change or PASS promotion.
