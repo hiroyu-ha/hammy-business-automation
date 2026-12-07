@@ -18122,3 +18122,28 @@ v42には別の `U1:X151` / QA_NATIVE `P1332:Z1363` のFORMULA検収（30/30一�
 **状態:** 各項目の取得可否を分割して記録したが、担当・正本・U1/U2原典の特定に前進なし。検索結果は接続済みDrive/Gmailに限定。照会文は下書きのみで送信していない。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、定期ジョブ変更なし、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。
 
 **やりのこしたことは？（巡回594相当）** Custodian実名・担当ID・権限・照会経路、canonical locator/revision/cutoff、B20 row/key、およびU1/U2それぞれの名称・期間・原票ID・格納先・取得担当・権限・原本・receiptが未取得。照会は未送信。P210 cutoff表不一致とClarify項目4も未解決。
+
+## 巡回595相当 — 責任者・正本・U1/U2の取得判定
+
+- **前回本文/開始先端照合:** `git ls-remote origin refs/heads/codex/businesses-16-50-return` 実測値 `f4c9bf347b247ace544e7f07e22dc730784fe366` は巡回594の報告SHAと一致し、照合後にfetchした。取得HEADも一致。594コミット親 `b23725bc68d389bd264a881c9e6ccee4c2844bb4`、件名 `Record patrol 594 source availability review`、本ファイルblob `16588c97e7e29e909bb8610a93ce9bfa362ba034`。事前 `git log` 署名状態 `N`。作業identity: LPアトリエハマ `<lpatorieham@gmail.com>`。
+- **更新資料:** HQ master v42（Drive ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`、更新 `2026-12-07T00:34:12.778Z`）を再取得。末尾が参照する16–50 MASTER_INDEX v100（Drive ID `1b0XgktgY4Oyg_uFLD3zv10WcfwotuJTc`、更新 `2026-12-07T00:00:49.486Z`）も検索・再確認。v100は事業20のR3:X1065の待ち日数/本人介入時間の欠測・匿名QAを記録し、owner/claimの新証拠未取得・本番未変更と明記。custodian任命、canonical B20台帳locator/cutoff、U1/U2個別原票IDは示さない。v99（Drive ID `1ImK31x5jcBT0Nc1qVlFWMDpr5PtZi3Rk`）の `custodian@-1` / `row/key@-1` 表示を覆す証拠も見つからない。
+- **探索:** Driveで `16-50 MASTER_INDEX v101`、`custodian appointment B20 owner claim`、`B20 U1 U2 original` を検索。利用可能な直接成果としてv100を再確認したが、新しいv101や任命原典は特定できず。U1/U2検索のHQ master/handoff候補は個別原票の証拠ではない。先行する `入力!A1:P1065` 検索（B20/事業20各0件）はその表・範囲に限る。全保管先の不存在とは判断しない。
+
+| 項目 | 取得可否（595相当） | 証拠と未取得点 |
+|---|---|---|
+| Custodian正式実名 | 未取得 / UNKNOWN | v99はcustodian未取得、v100もowner/claimの新証拠なし。任命原典に実名なし。 |
+| Custodian担当ID | 未取得 / UNKNOWN | 担当IDの割当原典なし。Drive file ownerで代用しない。 |
+| Custodian権限 | 未取得 / UNKNOWN | 権限範囲・責任を定めるHQ任命/規程原典なし。 |
+| Custodian正式照会経路 | 未取得 / UNKNOWN | 正式窓口・照会先を示す記録なし。 |
+| Canonical正本locator・revision・cutoff | 未取得 / UNKNOWN | v42/v100/v99は資料・検収記録で、B20 owner/claim正本としての指定、適用revision、承認cutoffを証明しない。 |
+| B20 row/key | 未取得 / UNKNOWN | v99 `row/key@-1`。安定key crosswalkなし。文書位置・行番号・範囲をkeyとして採用しない。 |
+| U1正式名称・期間 | 未取得 / UNKNOWN | U1の定義/期間を示すsource registerなし。 |
+| U1原票ID・格納先 | 未取得 / UNKNOWN | 個別原票ID/locatorなし。`U1:X151` はセル範囲で原票IDではない。 |
+| U1取得担当・権限・原本・receipt | 未取得 / UNKNOWN | 担当/許諾・原本(native export)・受領receiptなし。 |
+| U2正式名称・期間 | 未取得 / UNKNOWN | U2の定義/期間を示すsource registerなし。 |
+| U2原票ID・格納先 | 未取得 / UNKNOWN | 個別原票ID/locatorなし。 |
+| U2取得担当・権限・原本・receipt | 未取得 / UNKNOWN | 担当/許諾・原本(native export)・受領receiptなし。 |
+
+**結果:** 原典を更新版まで再確認したが、要求された責任者・正本・U1/U2情報を特定する証跡は増えていない。全項目の取得可否を分離してUNKNOWN/Not retrievedと記録。照会文は下書きのみ、送信なし。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、定期ジョブ変更なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回595相当）** Custodian実名・担当ID・権限・照会経路、canonical locator/revision/cutoff、B20の承認済みrow/key、U1/U2各原典の名称・期間・ID・格納先・取得担当・権限・原本・receiptが未取得。照会文は未送信。P210 cutoff表不一致とClarify項目4も未解決。
