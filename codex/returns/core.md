@@ -15423,3 +15423,31 @@ CMD1020は原本/full hashおよび独立検証可能な権威source evidenceが
 **前進:** P625本文と開始先端を照合し、接続済みDrive/Gmail/Contacts検索と30行台帳・receipt様式の再確認結果を記録した。**取得・解消の前進なし:** goal-reset/34正式原典、custodian、Windows原票・記入済receipt、「取得済み2」「取得5群」の一次証跡は未取得。
 
 **やりのこしたことは？（巡回626）** goal-reset/34正式原典およびcustodian/current claim/正規locatorを取得すること。Windows原票30項目の原bytes・manifest・受領日時/run-cycle/hash付きreceiptを取得すること。「取得済み2」「取得5群」の主張元と対象群を示す一次証跡を取得して食い違いを解消すること。CMD1020再開に必要な原本/full hash・独立検証証跡も未取得。
+
+## 巡回627 — 原典出典・Windows原票のcustodian経路と取得状態
+
+### 開始先端・巡回626本文
+
+開始時の `git ls-remote origin refs/heads/codex/core-return` は `7adf4043d869dbfcf62e5f7bd1cd1f5184198653` で、指示記載の開始時SHAおよび巡回626完了SHAと一致したためfetchした。HEADは同SHA、parent `86fa2373128053c2821721c797119d2a222e637d`、subject `Record patrol 626 evidence status`、author/committerは LPアトリエハマ `<lpatorieham@gmail.com>`。P626本文を実読し、その取得状態を再確認した。
+
+### goal-reset/34正式原典とcustodian
+
+今回の接続済みDrive検索 `goal-reset/34`、`HAMMY-MONEY-001 goal-reset`、`goal reset 34 正式原典`、`goal-reset 34 custodian original` は各0件。Gmail完全一致 `"取得済み2"`、`"取得5群"`、`"goal-reset/34"` およびContacts `Windows原票 custodian` も各0件。Driveの取得数文脈付き検索は運用・checkpoint文書を返したが、群を識別する一次manifest/receiptではない。Git treeにもgoal-reset/34または同名の正式原典パスは確認できなかった。したがって正式原典は接続済み資料・現行treeの確認範囲で**Not retrieved**。custodian/current claim/正規locatorは**UNKNOWN・未特定**。検索範囲外における不存在とは断定しない。
+
+### Windows原票11群・30項目と責任ロール
+
+`codex/returns/core-windows-send-set/README.md` は原票11群が未到着で、当セットは読取専用回収手順と空様式であり、実機作業・送付も未実施と明記している。要求定義の出典は `feat/initial-handover-index@7c5bc3676093a65d7c60865734f8ca683a3f5dc5` の `operations/windows-operator-pack.md` blob `9123175be6729ba9072c14ee97a1dd14d8a4828c`。`git hash-object` で同ファイルと返却セットの `01-windows-operator-pack.md` の両方がこのblobと一致した。これは必要な原票の要求定義であり、原票受領の証跡ではない。
+
+`codex/returns/core-windows-send-set/06-HQ未取得原票_担当取得経路一覧.md` は次の責任ロールを挙げる一方、各人の実名/current owner・claimは未取得と明記する：群1 Windows運用者/S01 deployment owner、群2 Windows run/log custodian、群3 Windows event-log custodian/operator、群4 diagnostic collector/operatorとsource owner、群5 queue/service/source ownerとWindows operator、群6 receiver/deployment ownerとCMD1020 issuer/verifier owner、群7 Windows operatorとCMD1020 revision/issuer custodian、群8 CMD2342 document ownerとissuer/hash-calculation owner、群9 S01/queue/receiver各owner authority、群10 FLEET data custodian/job admin/process owner、群11 Windows operator/collector（HQはreceipt/computed値担当）。この責任ロール表は実名custodian・正規path/locatorや取得claimを確定しない。
+
+`codex/returns/core-windows-send-set/03-返却様式.csv` は30/30行 `not retrieved`。群別行数は群1=3、群2=1、群3=2、群4=3、群5=4、群6=3、群7=2、群8=4、群9=3、群10=3、群11=2。全11群Not retrievedで、operator/HQ受領日時、run/cycle、execution ID/time、declared/computed SHA-256・bytes、manifest trust参照は空欄。`04-HQ受入記録様式.csv` は未記入様式1行、実質記入済receipt 0件。READMEも実機作業・送付未実施とする。原票取得状態は引き続き**未取得**。
+
+### 「取得済み2」「取得5群」とCMD1020
+
+今回も「取得済み2」「取得5群」の対象群を示す一次manifest、原bytes/hashおよび取得日時/run-cycle付き受領receiptは確認できず、主張の出所・対象群・実取得は**UNKNOWN・未解決**。全11群のNot retrievedと主張との食い違いを維持する。CMD1020は原本/full hashおよび独立検証可能な権威source evidenceが未取得のため**BLOCKED維持**。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。
+
+**前進:** P626本文と先端を照合し、Drive/Gmail/Contacts、ローカルtree、要求定義blob、担当経路一覧、30行台帳、receipt様式を直接確認。原票要求定義の固定出典と11群の責任ロールは確認したが、原票受領・個人custodian特定は進展なし。**未解決:** goal-reset/34正式原典、個人custodian/current claim/正規locator、Windows原票・receipt、「取得済み2」「取得5群」の一次証跡。
+
+**やりのこしたことは？（巡回627）** goal-reset/34正式原典とcustodian/current claim/正規locatorを取得すること。Windows各群の担当者を権威ある記録で特定し、原票30項目を正規の制限付き経路で受領し、日時/run-cycle/hash付きreceiptを記録すること。「取得済み2」「取得5群」の一次証跡を取得して食い違いを解消すること。CMD1020再開に必要な原本/full hash・独立検証証跡も未取得。
