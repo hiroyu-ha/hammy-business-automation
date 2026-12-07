@@ -20657,3 +20657,7 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側
 - P613専用完了本文と正規SHAの対応を一次記録から特定する（未解決）。
 - P210 cutoff表不一致、Clarify項目4の訂正原典、事業16–50 P613番号差の根拠を取得する。
 - B51独立read log、各レーンの原票・権限・receipt/QA、商業P386の原典・取引証跡、同一取引ID入金、本人労力の一次証跡を取得する。未取得はUNKNOWN/Not retrievedを維持し、STOP/HOLD50と判定を変更しない。
+
+### 巡回630初回push後の先端測定
+
+初回push後の `git ls-remote` でHQは本巡回記録 `432da8db9e1d718e0a600e451e0261027010e2cc`。Buildは初回push前測定の `c7a7242388e31f19870bf426359a67adec82b303` から `d7ef9b7706b03b448792512ebefc0622fa0471b2` へ前進していた。このBuild後着SHAはSHAのみ確認し、本文・object・parent・blobは未検証として分離する。他レーン先端は直前測定から変化なし。mainは `a1644a1d8de6782ea75cea07f8a26602598bc80d` で、pushなし。
