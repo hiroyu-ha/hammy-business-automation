@@ -30,16 +30,16 @@
 
 ## 読了後の先端再測定
 
-各本文の読了後に `git ls-remote` でBuild、6レーン、Clarify、mainを再測定した。いずれも開始時から移動なし。読了後に進んだrefはなく、SHA-onlyの後着分離は今回なし。次巡回の開始cutoff対象はこの6先端：
+各本文の読了後に `git ls-remote` でBuild、6レーン、Clarify、mainを再測定した。B51代替が開始時の `4b1e343fe4654447c96596928d37f234bf6b657e` から `844e3ed5a30dcbbaf629a2b13ff1c7d0600bbd1a` へ進行。他の先端は開始時から移動なし。後着 `844e3ed5…` はSHAのみ記録し、本文未読・未検証として分離。次巡回では検証済みcutoffと後着refをともに引き継ぐ。
 
 - HQ `468185fbfb83c82664a635bcb2f9d6caadb32675`
 - 事業1–15 `80898058c27c029955dd812d10d42bd145286433`
 - 事業16–50 `0381c0e1c38a79c4ea648375f3e3caa6f3730731`
-- 事業51–100代替 `1af7a0c1ca73e7facd9f210d55cddb1cb468cfc1`
+- 事業51–100代替（今回検証済みcutoff） `1af7a0c1ca73e7facd9f210d55cddb1cb468cfc1`
 - 商業 `690a0229df6ef9a76c054c6cd3393f38ef35d65e`
 - CORE `20c409af18351abb413048861bae708cc9613b1f`
 
-Build `88ccfa8ad4ac521493de670caf4cbd48361de6af`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、main `a1644a1d8de6782ea75cea07f8a26602598bc80d`。
+読了後の後着B51代替 `844e3ed5a30dcbbaf629a2b13ff1c7d0600bbd1a` はSHA-only・本文未読・未検証。次巡回の代替ref確認対象とする。Build `88ccfa8ad4ac521493de670caf4cbd48361de6af`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、main `a1644a1d8de6782ea75cea07f8a26602598bc80d`。
 
 ## 維持事項・やりのこしたこと
 
