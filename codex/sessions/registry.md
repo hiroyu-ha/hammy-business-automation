@@ -4751,3 +4751,7 @@ push後の最終再測定で事業1–15 `4b6a15798c3b0a8d94e1ee6aae08993f419a13
 ## 巡回609 — 656分の返却検証
 
 開始時Build `a4a81c8ec76d83132ecce8a0e7b2ad8580a7b136` は巡回608報告と一致。HQ P615、事業1–15 P625、事業16–50 P626相当、代替P671/P672相当、商業P616、CORE P638を本文・parent・path/blob・commit/blob再hashで照合。全検査一致。代替は開始実測先端がP672 `200e3a4ef4d02c22f9d7b193b8b3959d5022dfdd` だったため、指定P671本文とP672本文を両方確認。読了後にHQ `34643c142ef9391005b18e69c5c53d96ddf9bb70`、B1 `d572899052e76f08371727962d6e4e11ea8dae1c`、Commercial `e3fff9fb3a1951f3fbe62fe63478176c025ea897`、CORE `5fbb5fc8f228348aa3919ff5b2a5e35678e9977d` が進行しSHA-only・未検証。P210/Clarify4、P386、P613差、B51 read log・業務原票は未解決/未取得。STOP/HOLD50、判定維持。詳細：`codex/returns/build-out/patrol-609.md`。
+
+## 巡回610 — 657分6レーン集約
+
+開始時Build `e4ad2b9ade7ed2bd5e1b533e72399fc7bed22b66` は巡回609報告と一致。6レーン先端は本部実測・依頼SHAと一致し、本文・parent・path/blob・commit/blob再hash全件一致。代替指定P671 `7798dde39bcefba2cbc2c90878410084ab8cddd7` と実先端P672相当 `200e3a4ef4d02c22f9d7b193b8b3959d5022dfdd` の両本文も照合。読了後移動なし。P210/Clarify4/P386/P613番号差/B51 read log/一次証跡は未解決またはNot retrieved。STOP/HOLD50・判定維持。詳細 `codex/returns/build-out/patrol-610.md`。
