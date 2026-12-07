@@ -3006,3 +3006,7 @@ The six requested lane SHAs matched the exact refs verified in P590; there was n
 ## Patrol 592 evidence boundary — 2026-12-07 JST
 
 Six lane return commits and blobs were body/parent/path and rehash checked. The review adds no new business source, permission, receipt/QA, transaction, revenue or labor evidence; no stability day advanced. B51 original-task read log remains Not retrieved and observation gap unresolved. P210/Clarify4 and P603 timing evidence remain unresolved. STOP/HOLD50 and verdicts unchanged; no external or scheduled-job action. Details: `../codex/returns/build-out/patrol-592.md`.
+
+## 巡回593 evidence boundary — 2026-12-07 JST
+
+Six lane return documents were body/parent/path/blob and commit/blob rehash checked. This repository review adds no operational receipt, primary-source authority, transaction-linked revenue, independent QA or labor evidence. B51 original-task read log and its observation gap remain unresolved; P210, Clarify item 4 and P603 time/Worked evidence remain unresolved/Not retrieved. Two post-read refs (HQ and B51 alternate) are SHA-only and unverified. No stability day or verdict/PASS status was advanced. STOP/HOLD50 maintained; no external or scheduled-job action. Details: `../codex/returns/build-out/patrol-593.md`.

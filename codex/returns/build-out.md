@@ -3294,3 +3294,7 @@ B51元タスク画面は `Domain forbidden` で本文・日時・範囲を取得
 ## 巡回592 — 639分の6レーン照合
 
 前回591報告 `da167b0656315b261f7bc485bc22430e16d8ed42` は開始時Build ls-remoteと一致。指定6レーン（HQ P598、1–15 P608、16–50 P609相当、B51代替P654相当、商業P599、CORE P621）の本文・parent・path/blob・commit/blob再hashを照合し、全件一致。B51元タスクの独立read logは取得できず、本部側の2026-12-05/P504読了申告と構築側Domain forbidden観測は未解消。P210/Clarify4、P603時刻差、原票・receipt/QA、入金・労力証跡も未取得/未解決。読了後のref移動なし。STOP/HOLD50・判定維持。詳細：[巡回592](build-out/patrol-592.md)。
+
+## Patrol 593 evidence boundary — 2026-12-07 JST
+
+P592 Build report `1e4a9c0bd9fef0fc96e07caa43e0aad4af39203f` matched initial ls-remote and fetched HEAD. Six requested lane returns (HQ P599, B1–15 P609, B16–50 P610-equivalent, B51 alternate P655-equivalent, Commercial P600, CORE P622) were body/parent/path/blob and commit/blob rehash checked; all matched. B51 original-task independent read log remains Not retrieved, so the reported 2026-12-05/P504 read and Build `Domain forbidden` observation gap remains unresolved. P210/Clarify4 and P603 timing evidence remain unresolved; business originals, authority, receipts/QA, transaction-linked revenue and labor proof remain Not retrieved/UNKNOWN. After the six body checks, HQ `a1b59dad26d739b4c0bd332efceb4f80d1770b26` and B51 alternate `c01589628846ab2b79dc1005db497b8905308d66` had advanced; SHA-only/unread/unverified. STOP/HOLD50 and verdicts maintained; no external or scheduled-job action. Details: [Patrol 593](build-out/patrol-593.md).
