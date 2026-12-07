@@ -19138,3 +19138,30 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側
 STOP・HOLD50維持。対外送信・問い合わせ・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。価格・判定・PASS変更なし。未取得は推測で埋めていない。
 
 **やりのこしたことは？（巡回639）** 5原票の原本と正式locator、価格承認者/現任責任者、記事owner/claim・編集権限receipt、保管・提示担当者と正規取得経路を特定すること。いずれも未取得/UNKNOWN。新しい原票ID/locatorまたは権威ある担当割当・受領receiptが得られるまで、既存の同一検索は反復しない。
+
+## 巡回640 — 新規B04原票ID・locator・custodian・receiptの差分確認
+
+### 前回639・開始先端
+
+巡回639完了本文を実読した。報告SHA `3698dd8dfe7b3d8a71437d390ee44055a11017cd` は、開始時 `git ls-remote origin refs/heads/codex/businesses-1-15-return` の実測先端と一致。作業identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 639後の新規入力だけを確認
+
+- 7部門の開始時refを再実測し、後着したBuildとB51代替だけfetchして差分を読んだ。Build `eef7464803e1e62081f082b125ed94d37295fe87`（P622集約）は各部門の状態集約で、B04の5原票・個別locator・保管者/提示者の新証跡なし。B51代替 `eb795be55fca6c9a47f030a5a53292c242d26971`（P686 prerequisite status）は別タスクの前提資料で、B04に転用できる証跡なし。その他の部門refは639 cutoffから不変。
+- 639後のDrive差分を `modifiedTime > 2026-12-07T11:28:52Z` とB04、記事ID `naad33c3ea259` で検索。該当0件。
+- Gmailは `after:2026/12/07` とB04/記事IDおよび決裁・custodian・receipt・locator語を組み合わせて検索。該当0件、次頁なし。
+
+**判定:** 新しいB04固有ID、正式locator、custodianの割当記録、受領receiptはいずれも今回の差分に現れなかった。したがってレーン定義どおりの5原票は引き続きすべて **Not retrieved / UNKNOWN**。保管・提示担当者と取得経路も **Not identified / UNKNOWN**。この結果は確認した接続済み範囲に限り、他の保存先での不存在とはしない。
+
+| 原票 | 巡回640の取得状態 |
+|---|---|
+| 個別価格決裁票 | **Not retrieved / UNKNOWN** |
+| 価格承認者 | **Not retrieved / UNKNOWN** |
+| 現任責任者 | **Not retrieved / UNKNOWN** |
+| owner/claim receipt | **Not retrieved / UNKNOWN** |
+| 編集権限receipt | **Not retrieved / UNKNOWN** |
+| 保管・提示担当者／正規取得経路 | **Not identified / UNKNOWN** |
+
+価格表示¥980を決裁扱いせず、価格・判定・PASSの変更なし。照会・対外送信・応募・投稿・納品なし。STOP・HOLD50維持。ChatGPT側定期jobの変更・新規作成・再有効化なし。
+
+**やりのこしたことは？（巡回640）** 5原票の原本/正式locator、価格承認者・現任責任者、owner/claim・編集権限receipt、保管・提示担当者と正規取得経路は未取得/UNKNOWN。新しいB04原票ID・locator・担当割当・受領receiptが現れるまで、同一の検索は繰り返さない。
