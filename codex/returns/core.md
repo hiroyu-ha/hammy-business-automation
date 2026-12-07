@@ -15005,3 +15005,45 @@ Driveの最新HQ資料 `20261128_1645_HQ_MASTER_DELTA_v42_E承認入力結合と
 **確認前進:** P608報告先端と開始時実測値、親/subject/署名、Drive/Gmail/Contactsの再検索、最新HQ資料、取得経路一覧、原票台帳とreceipt様式を再確認した。**取得状態の前進なし:** 正式原典、個人custodian、Windows原票30項目・記入済みreceipt、「取得5群」の一次根拠は未取得。CMD1020は**BLOCKED維持**。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT定期job変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回609）** goal-reset/34正式原典、Windows担当役割に対応する個人custodian/current claimと正規locator、Windows原票30項目と受領receipt・一次manifest、「取得5群」の一次根拠を取得すること。P210 cutoff表不一致とClarify項目4の訂正原典、CMD1020再開判断に必要な原本・独立検証証跡も未取得。
+
+## 巡回610 — P609照合、goal-reset/34とWindows原票の取得状態
+
+### 開始先端と前回609本文の照合
+
+作業開始時の `git ls-remote origin refs/heads/codex/core-return` は `32796fbcd9aaa82a4f790b5adc00ddb6595960bd`。巡回609報告先端SHAと一致したため、その実測先端をfetchした。P609は `32796fbcd9aaa82a4f790b5adc00ddb6595960bd`、parent `a0c3297e967f23f207291651fc1a7ed3213acf2f`、subject `Record patrol 609 source and intake check`。author/committerはいずれも LPアトリエハマ `<lpatorieham@gmail.com>`。P609完了本文を実読し、goal-reset/34正式原典未取得、個人custodian UNKNOWN、Windows原票30/30 Not retrieved、記入済receipt 0件、「取得5群」の食い違い未解決、CMD1020 BLOCKED維持という前回状態を今回の原票・検索結果と照合した。
+
+### goal-reset/34、custodian、「取得5群」の確認
+
+接続済みDriveで `goal-reset/34`、`goal-reset 34 custodian`、`goal-reset/34正式原典` を検索したが該当は0件。`Windows原票 取得5群` と `Windows原票11群` の各検索は20件表示で、上位にはHQ/CORE運用記録、checkpoint、v34表記のCORE handoff/master index等が含まれる。これらはgoal-reset/34正式原典またはWindows原票の受領manifest/receiptと同一であることを示さない。`取得5群` 検索上位にも候補5社等の無関係資料が含まれ、原票の一次根拠は確認できない。個別ファイル名検索 `03-返却様式.csv`、`04-HQ受入記録様式.csv` も各0件。Gmail完全一致検索 `"goal-reset/34"`、`"取得5群"`、`"Windows原票"` は各0件。Contactsの `Windows operator` と `CMD1020` は該当なし。これは接続済み検索範囲の結果であり、他の保管場所における資料不存在を証明しない。
+
+再取得したHQ資料 `20261128_1645_HQ_MASTER_DELTA_v42_E承認入力結合と取引受入`（Drive ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`、表示更新 `2026-12-07T00:51:38.223Z`）のWindows関連記載は、Windows原票・現行配備版・独立claim未取得という運用状況であり、一次原票の到着証跡ではない。`06-HQ未取得原票_担当取得経路一覧.md` に記載されたWindows運用者、S01 deployment owner、run/log custodian、event-log custodian、CMD1020 issuer/verifier ownerは責任役割であって、個人名・現行claim・正規system locator/絶対pathは未取得。したがってgoal-reset/34正式原典は**未取得**、個人custodianは**UNKNOWN・未特定**。「取得5群」の一次manifest/receiptも**未取得**であり、30/30 Not retrieved台帳との食い違いは**未解決**のまま。
+
+### Windows原票11群・30項目
+
+`codex/returns/core-windows-send-set/03-返却様式.csv` を再集計した。30/30項目の `intake_status` は `not retrieved`。群別状態は以下のとおり。
+
+| 群 | 項目数 | 状態 |
+|---:|---:|---|
+| 1 | 3 | Not retrieved |
+| 2 | 1 | Not retrieved |
+| 3 | 2 | Not retrieved |
+| 4 | 3 | Not retrieved |
+| 5 | 4 | Not retrieved |
+| 6 | 3 | Not retrieved |
+| 7 | 2 | Not retrieved |
+| 8 | 4 | Not retrieved |
+| 9 | 3 | Not retrieved |
+| 10 | 3 | Not retrieved |
+| 11 | 2 | Not retrieved |
+
+全30行でoperator取得日時、HQ受領日時、run/cycle ID、execution ID/time、declared/computed SHA-256、declared/computed bytes、trusted manifest参照は空欄。`04-HQ受入記録様式.csv` は必須識別・hash・bytes・受領時刻等が未記入の様式1行のみで、記入済みreceiptは0件。取得・受領・群別照合は未了。「取得5群」を受領済みへ読み替えない。
+
+取得を前に進める際に必要な担当は、既存の取得経路一覧が定める責任役割に限って特定できる。群1はWindows運用者/S01 deployment ownerから現行deployment root・manifest・列挙されたfile bytes、群2はWindows run/log custodianから自然cycleログとrun ID、群3はevent-log custodian/operatorから該当期間のnative `.evtx`（`.clixml` 派生物で代用しない）、群7はWindows operatorとCMD1020 revision/issuer custodianから現地full hash記録と、認可されたoriginal bytesまたは検証可能な権威source attestationが必要。各責任者の実名/current claimおよび正規locatorはまだ分からない。その他の群も06一覧の役割・原票指定に従って取得し、受領時に30項目様式へ時刻・run/cycle・execution・hash/bytes・manifest証跡を記録する必要がある。対外照会や原票取得は今回実施していない。
+
+CMD1020は**BLOCKED維持**。解除根拠にできる現地CMD1020原本/full hashと、独立に照合可能な権威source attestationまたは期待値・検証記録が受領記録にない。hash JSONだけでは対象原本との同一性を証明せず、短縮hashや推測で補わない。新しい一次証跡が届くまで判定再開しない。
+
+### 状態・前進・残件
+
+**前進:** P609の報告SHA、parent/subject/署名、接続済みDrive/Gmail/Contactsの再検索、HQ運用資料、責任役割一覧、30項目台帳と受入様式を再照合し、群ごとの現状態と必要証跡/役割を記録した。**取得状態の前進なし:** 正式goal-reset/34原典、個人custodian/current claim/正規locator、Windows原票・受領receipt、「取得5群」の一次根拠はいずれも未取得。CMD1020は**BLOCKED維持**。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。
+
+**やりのこしたことは？（巡回610）** goal-reset/34正式原典と個人custodianのcurrent claim/正規locatorを権威ある記録で取得すること。Windows担当役割に対応する実名/正規経路を確認し、30項目の原票と記入済receipt・一次manifestを取得すること。「取得5群」の一次manifest/receiptを入手して食い違いを解消すること。CMD1020の解除判断に必要な原本・独立検証証跡、P210 cutoff表不一致とClarify項目4の訂正原典も未取得。
