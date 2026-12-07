@@ -2994,3 +2994,7 @@ Six requested lane returns plus five already-arrived successor commits were body
 ## Patrol 589 evidence boundary — 2026-12-07 JST
 
 Six lane returns were body/parent/path/blob and commit/blob rehash checked. CORE P618 reaffirms the available record state of Windows originals 30/30 Not retrieved, groups 1–11 Not retrieved, zero completed receipts, and unresolved source for “2 obtained”/“5 groups”; CMD1020 remains blocked. This Git-document review adds no transaction/revenue/labor evidence and does not advance a stability day. B51 original-task screen discrepancy remains unresolved. P210/Clarify4 and P603 time evidence remain unresolved. STOP/HOLD50 and verdicts unchanged; no external or scheduled-job action. Details: `../codex/returns/build-out/patrol-589.md`.
+
+## Patrol 590 evidence boundary — 2026-12-07 JST
+
+Six lane returns were body/parent/path/blob and commit/blob rehash checked. No new business-source, receipt, QA, revenue, or labor evidence was obtained. B51 screen discrepancy remains unresolved; no independent page body/read log available. P603 timing evidence remains Not retrieved; P210 and Clarify4 remain unresolved. This repository review does not advance a stability day. STOP/HOLD50 and verdicts unchanged; no external or scheduled-job action. Details: `../codex/returns/build-out/patrol-590.md`.

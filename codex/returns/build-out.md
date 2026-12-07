@@ -3282,3 +3282,7 @@ B51元タスク画面は `Domain forbidden` で本文・日時・範囲を取得
 ## 巡回589 — 636分の6レーン照合
 
 巡回588報告 `ec5e4710c35cf0a9118e28fddf8375df2770461b` は開始時Build ls-remoteと一致。依頼指定の6件を本文・parent・path/blob・commit/blob再hashで照合し、すべて一致。5件（HQ P595、1–15 P605、16–50 P606相当、B51代替P651相当、商業P596）は巡回588開始時の先端と同一、CORE P618はP617の後続で、いずれも開始時ls-remoteと一致。COREのP618も照合済み。B51元タスク独立画面/read logは取得できず、既存の2026-12-05/P504読了申告とDomain forbidden観測の差は未解決。P210/Clarify4、P603時刻差、原票・receipt・入金・労力証跡は未取得/未解決。読了後先端移動なし。STOP/HOLD50・判定維持。詳細：[巡回589](build-out/patrol-589.md)。
+
+## 巡回590 — 637分の6レーン照合
+
+前回589報告 `971a69c6a06500df70ae06f88af65612f790bc22` は開始時Build ls-remoteと一致。指定6レーン（HQ P596、1–15 P606、16–50 P607相当、B51代替P652相当、商業P597、CORE P619）の本文・parent・path/blob・commit/blob再hashを照合し、すべて一致。B51元タスクの画面/read logは今回取得できず、本部側の2026-12-05/P504読了申告と構築側Domain forbidden観測の差は未解消。P210/Clarify4、P603時刻・Worked差、原票・receipt/QA、取引入金・労力証跡も未取得/未解決。読了後のref移動なし。STOP/HOLD50・判定維持。詳細：[巡回590](build-out/patrol-590.md)。
