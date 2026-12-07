@@ -2976,3 +2976,8 @@ Six lane-return commits were body/parent/path/blob and commit/blob rehash checke
 ## Patrol 585 evidence boundary — 2026-12-07 JST
 
 P584's six post-read SHA-only lane refs were body/parent/path/blob and commit/blob rehash checked. This repository-document verification adds no business source receipts, authority, transaction-linked revenue/deposit, independent QA or labor proof. P210 cutoff, Clarify item 4 and the B51 original-screen observation gap remain unresolved. After-read HQ `e570dd558f14722403a6a651479237d6305c69d7` and B51 alternate `72000f20ce875cd21d942a33d405783df5f2b918` are SHA-only/unread/unverified. STOP/HOLD50 maintained; no external or scheduled-job action or verdict/PASS change. Details: `../returns/build-out/patrol-585.md`.
+
+
+## Patrol 586 evidence boundary — 2026-12-07 JST
+
+Six lane-return bodies and Git commit/parent/path/blob hashes were checked. Repository records do not establish transaction revenue, authority, receipts/QA or labor. The B51 alternate SHA distinction was resolved as sequential parent `a8c90cc…` and P648 commit `72000f20…`; B16–50 time reporting remains unreconciled because no independent finish-time/Worked record was found in the checked body. P210/Clarify4 and B51 screen observation gap remain unresolved. After reading, HQ `247fbe042dc9d76354644d03816d6b1d8048c2ba`, B1–15 `7c97ba75abd3dbfedb1ddfa3b261ca1c227e79ed`, B16–50 `88120b2eccb79ec1a505891805aabda88a0d9e12`, B51 alternate `d59a618c34f388cd5fb02cc7a3e56cbacb70cff0`, Commercial `92c5129c0f5c09e89d47d8edc472e2d2fa6b7072`, and CORE `62dc326761c096822798f6171aa39c4ecab24131` are SHA-only/unread/unverified. STOP/HOLD50 maintained; no external or scheduled-job action or verdict/PASS change. Details: `../returns/build-out/patrol-586.md`.

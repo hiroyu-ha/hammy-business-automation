@@ -3264,3 +3264,8 @@ B51元タスク画面は `Domain forbidden` で本文・日時・範囲を取得
 ## 巡回585 — 632分の6レーン照合
 
 前回584報告 `0101f704fda0fc0bbcad0ef6e7ebb09e5dc2fef2` は開始時Build `git ls-remote` と一致。P584でSHA-only分離した6 lane（HQ P591、B1–15 P601、B16–50 P602相当、B51代替P647相当、商業P592、CORE P614）の本文・parent・path/blob・commit/blob再hashを照合して集約。B04/B20/P386/CORE等の原票・権限・receipt、取引入金・本人労力証跡は未取得。P210、Clarify項目4、B51画面観測差は未解決のまま。読了後にHQ `e570dd558f14722403a6a651479237d6305c69d7` とB51代替 `72000f20ce875cd21d942a33d405783df5f2b918` が進み、SHAのみ・本文未読・未検証で分離。STOP/HOLD50・判定維持。詳細：[巡回585](build-out/patrol-585.md)。
+
+
+## 巡回586 — 633分の6レーン照合
+
+前回585報告 `c60a1e8127747f3e7a17144345f2d655c6a55298` は開始時Build `git ls-remote` と一致。HQ P592、事業1–15 P602、事業16–50 P603相当、代替P648相当、商業P593、CORE P615の本文・parent・path/blob・commit/blob再hashを照合し、すべて一致。代替の完全SHA `72000f20ce875cd21d942a33d405783df5f2b918` はP648 commit、本文中の `a8c90cc…` はP647 parentで、連続する別commitとして整合。P603相当のGit commit日時は11:59:50 JSTだが本文に完了表示時刻/Workedなし。Drive更新時刻とは別種の記録で、時刻差の根拠は未取得。P210/Clarify4/B51観測差は未解決。読了後にHQ `247fbe042dc9d76354644d03816d6b1d8048c2ba`、1–15 `7c97ba75abd3dbfedb1ddfa3b261ca1c227e79ed`、16–50 `88120b2eccb79ec1a505891805aabda88a0d9e12`、代替 `d59a618c34f388cd5fb02cc7a3e56cbacb70cff0`、商業 `92c5129c0f5c09e89d47d8edc472e2d2fa6b7072`、CORE `62dc326761c096822798f6171aa39c4ecab24131` が進行し、SHAのみ・本文未読・未検証で分離。STOP/HOLD50・判定維持。詳細：[巡回586](build-out/patrol-586.md)。
