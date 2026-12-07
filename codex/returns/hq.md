@@ -19180,3 +19180,30 @@ Build commit `66f56401296b21cbcc2fc8bf9861060b64bd623f` のraw commit object再h
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回585）** B04価格・担当・権限の原票、各レーンの業務一次証拠とreceipt/QA、P210とClarify項目4の訂正原典、同一取引IDの入金証跡と本人労力を示す作業ログを取得すること。
+
+## 巡回586 — Build P578独立照合
+
+### 前回585本文・開始時先端
+
+巡回585完了本文を実読した。前回報告SHA `9836cae11b41533ae042cd1a0bc2459ac9d03d03` は今回開始時の `git ls-remote` による `codex/hq-return` 実測値と40桁で一致した。Build先端の開始時実測値 `28d7f6ca7fd4ef24a48ece4a6b62cfd37d97a19a` も依頼記載と一致し、両refを実測後にfetchした。Git identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 構築578 — commit・parent・本文・変更path/blob
+
+Build commit `28d7f6ca7fd4ef24a48ece4a6b62cfd37d97a19a` のraw commit object再hashは同SHA。parentはBuild P577 `66f56401296b21cbcc2fc8bf9861060b64bd623f`。subjectは `Record patrol 578 lane cutoff`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。本文 `codex/returns/build-out/patrol-578.md` を実読し、P577本文との照合、6レーンcutoff、後着の有無、B51元タスクの観測差、原票未取得およびSTOP/HOLD50維持の記載を確認した。
+
+変更4 pathのtree blob SHAと各ファイル内容から `git hash-object` で再計算した値は全件一致した。
+
+| path | tree blob SHA | 内容再hash | 結果 |
+|---|---|---|---|
+| `codex/returns/build-out.md` | `7271774471dc13de0d96513895a58d564faec76d` | `7271774471dc13de0d96513895a58d564faec76d` | 一致 |
+| `codex/returns/build-out/patrol-578.md` | `49a9af471bde8c41755096133aa82b86293e76a2` | `49a9af471bde8c41755096133aa82b86293e76a2` | 一致 |
+| `codex/sessions/registry.md` | `df46dcaf1a634832091904585f6316ae87412a09` | `df46dcaf1a634832091904585f6316ae87412a09` | 一致 |
+| `operations/stability-ledger.md` | `4cef910ae8b03b420cbb45f9617bb2cfeb64870c` | `4cef910ae8b03b420cbb45f9617bb2cfeb64870c` | 一致 |
+
+**前進:** 構築578のcommit object・parent・本文・変更4 path/blobを独立照合し、全項目の一致を確認した。
+
+**未取得・未解決:** B04の価格・担当・権限の一次原票、各レーンの業務証拠・receipt/QA、P210 cutoff表不一致とClarify項目4の訂正原典、同一取引IDの受注・納品・請求・入金証跡、本人労力10〜15%の作業ログは未取得または未解決。B51元タスク画面と本部/HQの読了記録の観測差も未解消。未取得は推測で補わず、収益実績・達成時期も確定しない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回586）** B04価格・担当・権限の一次原票、各レーンの業務証拠とreceipt/QA、P210とClarify項目4の訂正原典、B51元タスクの独立画面/read log、同一取引IDの入金証跡と本人労力の作業ログを取得すること。
