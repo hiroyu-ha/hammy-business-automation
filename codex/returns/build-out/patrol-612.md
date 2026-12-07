@@ -50,3 +50,7 @@ STOP・HOLD50を維持。外部送信・応募・投稿・納品、ChatGPT側定
 ## push後の最終ref測定
 
 初回の読了後測定で記録した代替 `844e3ed5a30dcbbaf629a2b13ff1c7d0600bbd1a` は不変。push後の最終 `git ls-remote` ではさらにHQ `c45f2f1349e376e545d49d49db266408e8c9fff9`、事業1–15 `d39e1921ddc425c5b212f0ccaee8d2feb18d4346`、CORE `31020987f797444abd42cec887a832a1beca07e4` への移動を観測した。この3件はSHAのみ確認し、本文未読・未検証として分離する。事業16–50 `ed29685db04789acad3b81062cc96c4b5d4fa548` と商業 `8c0146a09d262797617cbbf18df89aae0f028f15` は今回検証済み開始値から不変。次巡回の先端はHQ `c45f2f1349e376e545d49d49db266408e8c9fff9`、事業1–15 `d39e1921ddc425c5b212f0ccaee8d2feb18d4346`、事業16–50 `ed29685db04789acad3b81062cc96c4b5d4fa548`、代替 `844e3ed5a30dcbbaf629a2b13ff1c7d0600bbd1a`、商業 `8c0146a09d262797617cbbf18df89aae0f028f15`、CORE `31020987f797444abd42cec887a832a1beca07e4`。Build最終SHAは `3dab5fb5229ce241b1543faaf92e82b7d801f56c`。Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、main `a1644a1d8de6782ea75cea07f8a26602598bc80d` は不変。
+
+## 2回目のpush後ref再測定
+
+再測定で事業16–50 `25df1e3505fa534f5c26da243c7855623f2bf962` と商業 `9859d98e7f7f72a5f8ad3fb223fff307a3d033d8` への追加進行を観測。両SHAは本文未読・未検証として分離し、コミット本文を推測しない。HQ `c45f2f1349e376e545d49d49db266408e8c9fff9`、事業1–15 `d39e1921ddc425c5b212f0ccaee8d2feb18d4346`、代替 `844e3ed5a30dcbbaf629a2b13ff1c7d0600bbd1a`、CORE `31020987f797444abd42cec887a832a1beca07e4` は不変。次巡回の最新開始対象はHQ `c45f2f1349e376e545d49d49db266408e8c9fff9`、事業1–15 `d39e1921ddc425c5b212f0ccaee8d2feb18d4346`、事業16–50 `25df1e3505fa534f5c26da243c7855623f2bf962`、代替 `844e3ed5a30dcbbaf629a2b13ff1c7d0600bbd1a`、商業 `9859d98e7f7f72a5f8ad3fb223fff307a3d033d8`、CORE `31020987f797444abd42cec887a832a1beca07e4`。
