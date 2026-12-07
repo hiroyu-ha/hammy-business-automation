@@ -3474,3 +3474,7 @@ Push後の最終測定でHQ `1cea8a930d7dd9553636402113c202474d04291b` への前
 
 巡回623報告 `d7ef9b7706b03b448792512ebefc0622fa0471b2` は開始時Build `git ls-remote` と一致。指定6レーンを本文・parent・path/blob・raw commit/blob再hashで照合し全件一致。P623で分離されたB1–15、B16–50、商業、COREの4後着refも照合済み。HQの指定SHAはP630独立検証commitの子にあるref移動記録として識別し、親本文と区別。P620は実在するaggregate commitと2後着記録のobject/親子/blobを確認し、Build祖先であることを確認した。P613独立Build本文/正規SHAは未解決。読了後にB51代替 `d7fc980ca047608bad5b01f7ff3fa2523ec18c9d`、商業 `75e7e8edb24bfa5837329735ce321740f800064e` が進み、SHA-only・本文未読・未検証で分離。P210/Clarify4、B16 P613見出し差、B51 read log、業務一次証跡は未解決/未取得。STOP/HOLD50・判定維持。詳細：[巡回624](build-out/patrol-624.md)。
 巡回624初回push後の再測定でHQ `753d5656b269466c61081fa38ab1930932c9ed07`、事業1–15 `ffacbbbd9e8033eb36dfc1fd26710eadd10e3356`、事業16–50 `c028ae3b1f0959541f58555de695b273ea82bfe0`、CORE `48def8d9751e7929cc0caea9e1d3d08bb10edf9c` への前進を観測。4件ともSHA-only・本文未読・未検証として分離。B51代替 `d7fc980ca047608bad5b01f7ff3fa2523ec18c9d` と商業 `75e7e8edb24bfa5837329735ce321740f800064e` は先の読了後SHAから不変。詳細：[巡回624](build-out/patrol-624.md)。
+
+## 巡回625 — 672分6レーン照合
+
+巡回624報告 `02fab0a1d51994f5f1e964a4a6639ac549fc54fa` は開始時Build `git ls-remote` と一致し、指定6レーンもすべて実測cutoffと一致。本文・parent・path/blob・commit/blob再hashを照合し全件一致。HQの指定SHAはP631検証本文の子にあるref移動記録と確認し、親本文と区別した。巡回624でSHA-onlyだったHQ・事業1–15・事業16–50・COREの4後着refを本文照合し、事業1–15の後着commitは今回cutoffの親として両方検証。P613専用Build本文/正規SHAは未解決。読了後にB51代替 `26bb1d668218cd20db08e24253a24e60d284e65d` が進み、SHA-only・本文未読・未検証で分離。P210/Clarify4、B16 P613見出し差、B51 read log、業務一次証跡は未解決/未取得。STOP/HOLD50・判定維持。詳細：[巡回625](build-out/patrol-625.md)。
