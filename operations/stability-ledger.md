@@ -3113,3 +3113,7 @@ Requested returns HQ P620, B1–15 P630, B16–50 P630-equivalent, B51 alternate
 巡回614 post-push ls-remote observed HQ `68ab90027aba684f366f7394322013bd05d9fe44` and Commercial `24eb27451c65cba4d2879285f8e88cf1a82f51de`; SHA-only/unread/unverified. Other four lane tips unchanged from preceding read. Details: `../codex/returns/build-out/patrol-614.md`.
 
 Further post-push ls-remote observed B1–15 `3bde16d00fc510eb582c23283532171ca93733e5` and B16–50 `2f5ae5c2f084d957b6a87fc50e93d85c219f29a8`; recorded SHA-only/unread/unverified. Other lane tips unchanged. Details: `../codex/returns/build-out/patrol-614.md`.
+
+## 巡回615 — 証跡境界・未解決事項
+
+巡回662分の指定6件はcommit/parent/path/blob/再hash一致。読了後に事業1–15 `65010561eb527e75572fcd1475232423d3b7b686` と事業51–100代替 `ef27717ef386dad94df1322d1cb4d16827de88e6` へ前進したためSHA-only・未読・未検証。Build巡回613の独立本文/SHAは未解決（`95e01…`は巡回612後着refの記録、報告された`3dab5…d891f56c`はobjectなし。実在する集約commitは`3dab5…d801f56c`）。B16の前回値差は`ed296…`の直接子が`25df…`であることを確認し、今回cutoffは一致。P210/Clarify4、P613番号差、B51 read log、原票・権限・receipt、収益/労力一次証跡は未解決/Not retrieved/UNKNOWN。STOP/HOLD50と判定を維持し、外部送信・job変更なし。詳細：`../codex/returns/build-out/patrol-615.md`。

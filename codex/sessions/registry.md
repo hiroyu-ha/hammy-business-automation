@@ -4775,3 +4775,7 @@ push後の最終再測定で事業1–15 `4b6a15798c3b0a8d94e1ee6aae08993f419a13
 巡回614 push後、HQ `68ab90027aba684f366f7394322013bd05d9fe44` と商業 `24eb27451c65cba4d2879285f8e88cf1a82f51de` をSHA-only・本文未読・未検証として追加分離。最新6先端は `codex/returns/build-out/patrol-614.md` の末尾に記録。
 
 巡回614再push後、事業1–15 `3bde16d00fc510eb582c23283532171ca93733e5` と事業16–50 `2f5ae5c2f084d957b6a87fc50e93d85c219f29a8` をSHA-only・本文未読・未検証として追加分離。最新6先端は `codex/returns/build-out/patrol-614.md` 末尾を参照。
+
+## Patrol 615 evidence boundary — 2026-12-07 JST
+
+Initial Build `f96cc0001640a6e2934721ecfaec03cdbdacb1d0` matched ls-remote and fetched HEAD. The six requested cutoff commits matched commit/parent/path/blob and raw commit/blob rehash checks. After-read B1–15 `65010561eb527e75572fcd1475232423d3b7b686` and B51 alternate `ef27717ef386dad94df1322d1cb4d16827de88e6` advanced and are SHA-only/unread/unverified. Patrol613's independent Build completion SHA/body remains unresolved: supplied `…d891f56c` is not an available object; actual aggregate commit is `3dab5fb5229ce241b1543faaf92e82b7d801f56c`, while `95e01…` records Patrol612 late movement. The previous B16 `ed296…` vs `25df…` difference is explained by direct parent/child history; current cutoff matched. P210/Clarify4 and B51 read-log, P613 heading, source/permission/receipt/revenue/labor evidence remain unresolved or Not retrieved/UNKNOWN. STOP/HOLD50 maintained; no external/job/verdict/PASS changes. Details: `../codex/returns/build-out/patrol-615.md`.

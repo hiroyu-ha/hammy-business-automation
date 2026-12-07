@@ -3405,3 +3405,7 @@ Push後の最終測定でHQ `1cea8a930d7dd9553636402113c202474d04291b` への前
 巡回614 push後の最終測定でHQ `68ab90027aba684f366f7394322013bd05d9fe44` と商業 `24eb27451c65cba4d2879285f8e88cf1a82f51de` が進行。SHAのみ確認し、本文未読・未検証として次巡回へ分離。他4レーンは前回記録から不変。
 
 巡回614の2回目のpush後、事業1–15 `3bde16d00fc510eb582c23283532171ca93733e5`、事業16–50 `2f5ae5c2f084d957b6a87fc50e93d85c219f29a8` へ追加進行。SHAのみ・本文未読・未検証で次巡回へ分離。他laneは直前記録値から不変。
+
+## 巡回615 — 662分6レーン集約
+
+開始時Build `f96cc0001640a6e2934721ecfaec03cdbdacb1d0` は実測ls-remote・fetch後HEADと一致。依頼cutoffの6 laneも開始時実測と一致し、本文・parent・path/blob・commit/blob再hashを照合して全件一致。読了後に事業1–15 `65010561eb527e75572fcd1475232423d3b7b686` とB51代替 `ef27717ef386dad94df1322d1cb4d16827de88e6` へ前進、SHA-only・本文未読・未検証で分離。P613本文/SHA対応は未解決。実在する集約commitは `3dab5fb5229ce241b1543faaf92e82b7d801f56c`（申告された`…d891f56c`はobjectなし）。`95e01…`は巡回612後着ref記録で独立P613完了本文ではない。B16前回差は`ed296…`→直接子`25df…`の親子関係で、今回cutoffは指定値と実測値が一致。P210/Clarify4等と原票・権限・receipt・収益/労力証跡は未解決/Not retrieved/UNKNOWN。STOP/HOLD50、対外送信・job変更・判定/PASS変更なし。詳細：[巡回615](build-out/patrol-615.md)。
