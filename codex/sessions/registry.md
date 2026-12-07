@@ -4859,3 +4859,7 @@ A subsequent Patrol 617 ls-remote observed B1–15 advance to `81da93a4d202a048f
 ## 巡回629 evidence boundary — 2026-12-07 JST
 
 六指定ref（HQ、B1–15、B16–50、B51代替、商業、CORE）とB51の開始時実測後続commitについて、本文・parent/path/blob・raw commit/blob再hashを照合し一致。読了後のHQ、B1–15、商業先端はSHA-only・未検証として分離。P613専用Build本文/正規SHA、P210/Clarify4、B51独立read log、業務一次証跡は未解決/未取得。Git履歴照合であり、運用・収益の独立証明ではない。STOP/HOLD50維持、対外送信/job/判定/PASS変更なし。詳細 `../codex/returns/build-out/patrol-629.md`。
+
+## 巡回630 evidence boundary — 2026-12-07 JST
+
+677分の6レーンrefを本文・parent/path/blob・raw commit/blob再hashで照合し一致。読了後に進んだ代替と商業refはSHA-only・未検証。P613専用Build本文/正規SHA、P210/Clarify4、B51独立read log、業務一次証跡は未解決/未取得。Git履歴の照合であり、運用・収益の独立証明ではない。STOP/HOLD50維持、外部送信/job/判定/PASS変更なし。詳細 `../codex/returns/build-out/patrol-630.md`。

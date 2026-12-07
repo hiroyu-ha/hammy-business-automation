@@ -3197,3 +3197,7 @@ Six lane returns for patrol 673 and six Patrol 625 late refs were reconciled by 
 ## Patrol 629 evidence boundary — 2026-12-07 JST
 
 Six requested return commits and the measured B51 alternate descendant were read and reconciled by parent, path/blob and raw rehash; all matched. Later HQ, B1–15 and Commercial tips were observed after reading and remain SHA-only/unverified. This is Git provenance, not operating stability, delivery, transaction or revenue evidence. P613/P210/Clarify4 and primary records remain unresolved/Not retrieved. STOP/HOLD50 maintained; no external send, scheduled-job change, verdict change or PASS promotion. Details: `../codex/returns/build-out/patrol-629.md`.
+
+## Patrol 630 evidence boundary — 2026-12-07 JST
+
+Six lane return tips for patrol 677 were read and reconciled by parent, path/blob and raw rehash; all matched. After reading, B51 alternate and Commercial advanced; their new SHAs are recorded only and remain unread/unverified. Git provenance is not stability, receipt, transaction or revenue evidence. P613/P210/Clarify4 and primary business records remain unresolved/Not retrieved. STOP/HOLD50 maintained; no external send, scheduled-job change, verdict change or PASS promotion. Details: `../codex/returns/build-out/patrol-630.md`.
