@@ -4672,3 +4672,7 @@ P591 Build `da167b0656315b261f7bc485bc22430e16d8ed42` matched start ls-remote. S
 ## 巡回593 — 640分6レーン照合
 
 前回592 Build報告 `1e4a9c0bd9fef0fc96e07caa43e0aad4af39203f` は開始時ls-remoteと一致。HQ P599、事業1–15 P609、16–50 P610相当、B51代替P655相当、商業P600、CORE P622の本文・parent・path/blob・commit/blob再hashを照合し一致。B51元タスク独立read logは未取得で観測差未解消。P210/Clarify4/P603時刻差と一次原票等は未解決・未取得。読了後HQ `a1b59dad26d739b4c0bd332efceb4f80d1770b26`、B51代替 `c01589628846ab2b79dc1005db497b8905308d66` が進行しSHAのみ未読・未検証で分離。STOP/HOLD50、対外送信/job/判定変更なし。詳細：`codex/returns/build-out/patrol-593.md`。
+
+## 巡回594 — 641分6レーン照合
+
+前回593報告 `8bed85ddd377b38aee5a13859673dd79fc77ef52` は開始時Build ls-remoteと一致。HQ P600検証、1–15 P610、16–50 P611相当、B51代替P656相当、商業P601、CORE P623の本文・parent・path/blob・commit/blob再hashを照合し全件一致。P210/Clarify項目4未解決。B51元タスク独立read log未取得で観測差未解消、一次原票・権限・receipt/QA・取引入金・労力証跡もNot retrieved/UNKNOWN。読了後HQ `6487acb0e9e7c2f2cf78d9174a296bffc9cf3dec`、B51代替 `3692e7d61241665b63b10f9a0877b16df99ef948`、商業 `7d7481f481bceb47578c4902495701657f779a9d` が進行しSHAのみ未読・未検証。STOP/HOLD50、対外送信・定期job・判定変更なし。詳細：`codex/returns/build-out/patrol-594.md`。
