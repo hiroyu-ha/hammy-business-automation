@@ -3326,3 +3326,7 @@ P596 Build report `2a28ebc499229e9e791c64acf8c0219f1e275810` matched initial ls-
 ## 巡回600 — 647分6レーン集約
 
 前回599報告 `53f3a681177935e6d26c4897f90cdd13f0ae7350` は開始時Build ls-remoteと一致。5レーンの本文・parent・path/blob・再hashを照合し全件一致。CORE P629は依頼記載の画面Loading状態に従い、SHAのみ・未読・未検証として扱い、Git本文を開いていない。代替 `19c21094…` の前回SHA差は、依頼記載の648画面再確認と今回ls-remoteで同一40桁一致として状態更新。P210/Clarify4、商業P386、B16–50 P613差、B51独立read log等は未解決。読了後にHQ/代替が進み、push前に事業1–15も進行。3つの後着SHAを未検証として分離。詳細：[巡回600](build-out/patrol-600.md)。
+
+## 巡回601 — 648回目分6レーン照合
+
+前回600報告 `6d456eb7ebcc7c1444b408af02a93f99acaa51ca` は開始時Build ls-remoteと一致。6レーン本文・parent・path/blob・commit/blob再hashを照合し全件一致。前回SHA-onlyだったCORE P629本文も今回照合し未検証状態を解消、ただしCORE原票30/30・11群Not retrieved、receipt 0、CMD1020 BLOCKED。代替のSHA食い違いは、同一40桁の報告値/ls-remote一致に更新（画面の独立再確認は未確認）。読了後HQ `1758adb2d864216f3fa16d6f7f0b697695b80321`、事業1–15 `b8d585baea0b00b271b1440894fdf56b01ec40a2`、代替 `9b224dcea528f755870a2788f2f227caed68e293`、商業 `3767538d7acb3565c75fa74953fe4a1b0c847c03`、CORE `8bea9b04a61bb1fe770bb2bc6cfa51d4ebf1d8c7` が前進し、SHAのみ・本文未読・未検証として分離。P210/Clarify4/P386/B16–50 P613差/B51独立read logは未解決。詳細：[巡回601](build-out/patrol-601.md)。
