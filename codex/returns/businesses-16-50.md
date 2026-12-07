@@ -19259,3 +19259,24 @@ v42には別の `U1:X151` / QA_NATIVE `P1332:Z1363` のFORMULA検収（30/30一�
 | 613見出し差／P210 cutoff表不一致／Clarify項目4 | 未解決 |
 
 **やりのこしたことは？（巡回647相当）** Custodian情報、canonical locator/revision/cutoff、承認済みB20 key、U1/U2原票と担当・権限・receipt、仮WBSの根拠と承認記録が未取得。未追跡草案は指定どおりcommit対象外。613見出し差、P210 cutoff表不一致、Clarify項目4も未解決。
+
+## 巡回648相当 — 最新HQ原典と未追跡WBSの根拠・承認確認
+
+- **前回完了・先端照合:** 巡回647相当本文を実読。報告SHA `cbf96a9c0eaef8034f669945c3f4fc8c2e0b6810` は開始時 `git ls-remote origin refs/heads/codex/businesses-16-50-return` 実測と一致。fetch後のremote-tracking refおよびHEADも同SHA。identity `LPアトリエハマ <lpatorieham@gmail.com>` を設定し、最初のコミット前に `git log` を確認。
+- **最新原典:** 公式部門folder `199LkqlBGDuMejyFhNwTWAUiqNq64NWH1` の最新表示はMASTER_INDEX v102（ID `1aci0jbvGrpOaKDow3Duu6JZyeNaeQihC`、modified `2026-12-07T12:06:25.385Z`）。HQ MASTER DELTA v42（ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`）はrevision 500が最新（`2026-12-07T13:50:04.672Z`／22:50:04 JST）。rev500末尾の22時台追記は商業報酬原票・管理表の限定受入で、今回のcustodian/canonical/B20/U1/U2要件を変える追加根拠ではない。Drive検索 `business20 custodian canonical B20 approved key U1 U2` は結果なし。
+- **原典取得可否:** Custodian正式実名・担当ID・任命/権限原典・照会経路、canonical locator/revision/cutoff、承認済みB20 row/key/crosswalk、U1/U2正式名称・期間・原票ID・格納先・取得担当/権限・原本/receiptは **Not retrieved / UNKNOWN**。v102も匿名・非本番QAの40行を必要性UNKNOWNとしており、担当・承認済みkeyやU1/U2対応を確定しない。
+- **仮WBSの根拠と承認:** `work/revenue-first-sale-wbs-draft.md` のSHA-256は `166e1bfa9d22ed63412845ebe60f87401e1ab106c6b455b34c6810b357bb74e7` で変化なし。草案が参照するP206 commit `f3f4ef1ca45baf2f329622c7907719edc4d8c5c7` は存在し、実際にB20等のcurrent row/key、named owner/claim、writer/append監査の取得経路と未取得を記録している。ただし同commitは当該WBS、73営業日の見積り、要員並行仮定を承認しておらず、custodian実名も示さない。草案自体はprovisionalな計画で、日数/容量は仮定、実績cycle time・named approver・承認日/版決裁なし。DriveでWBS/承認に絞った検索は該当する草案根拠・決裁を返さず、Gmailの草案名検索もmessage IDなし。したがって根拠原典の全範囲照合・承認可否は未確定であり、承認済みとは扱わない。
+- **work/の扱い:** 草案は未追跡のまま保持し、変更・stage・commit・削除しない。今回の返却追記だけをcommit/push対象とする。
+- **作業境界:** STOP・HOLD50維持。対外送信・応募・投稿・納品、照会送信、本番シート変更、定期ジョブ変更、判定変更/PASS格上げなし。613見出し差、P210 cutoff表不一致、Clarify項目4は未解決。
+
+| 項目 | 巡回648相当の状態 |
+|---|---|
+| Custodian正式情報・権限・照会経路 | Not retrieved / UNKNOWN |
+| Canonical locator/revision/cutoff | Not retrieved / UNKNOWN |
+| 承認済みB20 row/key/crosswalk | Not retrieved / UNKNOWN |
+| U1/U2原典・担当/権限・原本/receipt | Not retrieved / UNKNOWN |
+| 仮WBSの根拠・承認 | 根拠の独立全件照合と承認記録Not retrieved / UNKNOWN。未追跡草案として保留 |
+| work/ | 未追跡維持。今回のcommitに含めない |
+| 613見出し差／P210 cutoff表不一致／Clarify項目4 | 未解決 |
+
+**やりのこしたことは？（巡回648相当）** Custodian正式情報、canonical locator、承認済みB20 key、U1/U2原票・担当・権限・receipt、仮WBSの根拠全件照合と正式承認記録が未取得。`work/`は未追跡のまま保持。613見出し差、P210 cutoff表不一致、Clarify項目4も未解決。
