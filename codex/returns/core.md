@@ -15231,3 +15231,25 @@ CMD1020は原本/full hashおよび独立検証できる権威source evidenceが
 **前進:** 開始時のmain/CORE refを実測・fetchし、P616を照合。HQ更新後の確認でも原票証跡に増分がないこと、台帳30/30 Not retrieved、受領0件を再確認した。P612本文への「取得済み2」帰属は一致しないと確認。**取得・解消の前進なし:** 別の「取得済み2」主張の出所・対象群、goal-reset/34正式原典・個人custodian、Windows原票30項目とreceipt、「取得5群」の一次証跡は未取得。
 
 **やりのこしたことは？（巡回617）** 「取得済み2」「取得5群」主張の発生源・対象群を示す一次manifest/receipt・原bytesを取得し、30行台帳と照合すること。goal-reset/34正式原典、個人custodian/current claim/正規locator、Windows原票30項目を取得すること。CMD1020再開に必要な原本/full hash・独立検証証跡、P210 cutoff訂正原典、Clarify項目4の訂正原典も未取得。
+
+## 巡回618 — Windows原票の取得状態と取得主張の一次証跡
+
+### 開始先端・P617本文の照合
+
+開始時の `git ls-remote origin refs/heads/codex/core-return` は `e1184f0923a06b8746ad1612bf411d834a13b2aa` で、指示記載の開始時先端と一致したためfetchした。P617 commitは同SHA、parent `62dc326761c096822798f6171aa39c4ecab24131`、subject `Record patrol 617 evidence status`、author/committerは LPアトリエハマ `<lpatorieham@gmail.com>`。P617完了本文を実読し、前回の結論と今回の資料確認を照合した。
+
+### goal-reset/34、custodian、「取得済み2」「取得5群」
+
+Driveの完全一致検索 `goal-reset/34` と `goal-reset 34 custodian` は各0件。Driveの `取得済み2 Windows原票` と `取得5群 Windows 原票` 検索上位はCORE/HQ運用・復元checkpoint等で、二群・五群を特定するWindows一次manifest、原bytes、取得日時/run-cycle/hash付きreceiptは確認できなかった。Gmail完全一致 `"取得済み2"`、`"取得5群"`、`"goal-reset/34"` も各0件。従って今回の接続済み検索範囲ではgoal-reset/34正式原典は**Not retrieved**、個人custodian/current claim/正規locatorは**UNKNOWN・未特定**。検索範囲外に資料が存在しないとは断定しない。
+
+P617が再読したP612本文は30/30行Not retrieved、群1〜11全群Not retrieved、記入済receipt 0件であり、「取得済み2」の記載や対象群の列挙はない。別の「取得済み2」主張を裏付ける一次証跡も今回未確認。従ってP612本文への「2群取得済み」帰属は**本文と不一致**だが、別主張の発生源・対象群・実際の取得有無は**UNKNOWN・未解決**。二群を取得済みとして計上しない。「取得5群」の一次根拠も未取得で、食い違いは**未解決**。
+
+### Windows原票11群・30項目
+
+`codex/returns/core-windows-send-set/03-返却様式.csv` を再集計し、全30行が `not retrieved`。群別行数は群1=3、群2=1、群3=2、群4=3、群5=4、群6=3、群7=2、群8=4、群9=3、群10=3、群11=2で、群1〜11すべてNot retrieved。operator/HQ取得・受領日時、run/cycle ID、execution ID/time、declared/computed SHA-256・bytes、manifest trust参照は全行で空欄。`04-HQ受入記録様式.csv` は未記入のnot retrieved様式1行のみで、記入済receiptは0件。これは台帳と接続済み資料で確認した状態であり、全保管場所の不存在を意味しない。
+
+CMD1020は原本/full hashと独立検証可能な権威source evidenceが未取得のため**BLOCKED維持**。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**前進:** P617本文、接続済みDrive/Gmail検索、CSV30行とreceipt様式を照合し、上記のNot retrieved状態と主張の出典不明を確認した。**取得・解消の前進なし:** goal-reset/34正式原典・個人custodian、原票30項目・記入済receipt、「取得済み2」の一次証跡と主張元、「取得5群」の一次根拠は未取得。
+
+**やりのこしたことは？（巡回618）** 「取得済み2」「取得5群」の主張元・対象群を特定する一次manifest/receipt・原bytesを取得して30行台帳と照合すること。goal-reset/34正式原典、個人custodian/current claim/正規locator、Windows原票30項目と記入済receiptを取得すること。CMD1020再開に必要な原本/full hash・独立検証証跡も未取得。
