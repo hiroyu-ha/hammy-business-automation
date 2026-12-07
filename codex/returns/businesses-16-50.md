@@ -19105,3 +19105,29 @@ v42には別の `U1:X151` / QA_NATIVE `P1332:Z1363` のFORMULA検収（30/30一�
 **前進・停止点:** B16/B20の各表示を対応する入力行へ直接照合し、B20にはE15/U15の既知差を帰属させないことを確認した。承認済みkey・custodian・canonical等の取得可否は変化なし。照会送信、対外送信、応募、投稿、納品、シート変更、定期ジョブ変更、判定変更/PASS格上げなし。STOP・HOLD50維持。
 
 **やりのこしたことは？（巡回639相当）** 正式custodian・権限原典、canonical locator/revision/cutoff、承認済みB20 stable key/crosswalk、U1/U2原票・担当/権限/receipt、同一取引IDの入金証跡は未取得。B15（シュフティ）E15/U15差の本番修正はowner claim等未確認で不可・未承認。613見出し差、P210 cutoff表不一致、Clarify項目4も未解決。
+
+## 巡回640相当 — custodian・canonical・B20/U1/U2取得状態の確認
+
+- **開始時先端・前回639との照合:** 巡回639完了本文を実読。報告SHA `aaf827404b71be3a904200379cb16ca5e590045e` は開始時 `git ls-remote origin refs/heads/codex/businesses-16-50-return` 実測値および指示記載値と一致。実測後fetchし、開始時HEADも同一SHA。作業identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+- **HQ・部門資料の最新状態:** HQ MASTER DELTA v42（ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`）はcurrent revision 495、revision modified `2026-12-07T10:43:05.547Z`／metadata `10:43:05.720Z`。部門MASTER_INDEX v101（ID `1fKklaRp8PBX467zDXI4qkqy1MWlSdFcZ`）はmodified `2026-12-07T06:08:55.779Z`。前回確認以降の新revision/metadataはない。v42の別案件・履歴中のB20/U1/U2言及を、対象事業20の承認・任命・原票証拠へ転用しない。
+- **対象範囲の再確認:** 事業進捗ダッシュボード（ID `1-GZKgzsssMqKcKkQQQM6GpXBkHB34zm5e6VyUdjajIw`、modified `2026-12-06T02:48:37.294Z`、`入力` grid 1,065行）で、B16は「ランサーズ」、B20は「Kolabtree」。A3:P1065の検索ではランサーズ15行の最終行341、Kolabtree4行の最終行231。B16と入力341、B20と入力231のE/F/G/Uはそれぞれ一致。異なるプラットフォーム名同士の状態差は表示差ではない。E15/U15の既知の旧表示差はB15「シュフティ」の入力345/346に対応し、B20の差ではない。
+- **原典検索:** 限定Drive検索で「B20 Kolabtree approved key/crosswalk」「custodian appointment」「U1/U2 original receipt」等を再検索。B20承認key・custodian任命原典は結果なし。U1/U2検索結果は1–15 handoff等で、事業20原票とは特定できない。canonical locator検索も対象事業20の正式registerを特定せず、検索範囲外の不存在を断定しない。
+- **取得可否:** 正式custodian実名・担当ID・権限・照会経路、canonical locator/revision/cutoff、承認済みB20 stable key/crosswalk、U1/U2正式名称・期間・原票ID・格納先・取得担当/権限・原本/receipt、同一取引IDの入金証跡は全て **Not retrieved / UNKNOWN**。シート上のB20値「Kolabtree」は表示名であり、canonical keyの証明ではない。`U1:X151`はセル範囲で原票IDではなく、Drive owner表示はcustodian任命証明ではない。
+- **表示差・配備可否:** B20について今回照合したE/F/G/Uには表示差なし。確認範囲でB20へ修正を配備する必要性は確認できない。ただしstable key/crosswalk未取得なので、本番接続の全面合格とはしない。B15（シュフティ）のE15/U15旧表示差は別行の問題として残る。claim・権限・承認key・範囲合意・参照範囲問題が未解決のため、B15の本番修正は不可・未承認。シート変更・照会送信なし。
+- **未解決事項の維持:** 613見出し番号差は独立した同レーン原文なしで未解決。P210 cutoff表不一致、Clarify項目4も訂正原典なしで未解決。
+
+| 項目 | 巡回640相当の判定 |
+|---|---|
+| Custodian正式実名・担当ID・権限・照会経路 | Not retrieved / UNKNOWN |
+| Canonical locator/revision/cutoff | Not retrieved / UNKNOWN |
+| B20表示名 | `Kolabtree`を取得。canonical/承認済みstable keyではない |
+| 承認済みB20 key/crosswalk | Not retrieved / UNKNOWN |
+| U1/U2原票・担当/権限・原本/receipt | Not retrieved / UNKNOWN |
+| 入金証跡 | Not retrieved / UNKNOWN |
+| B20のE/F/G/U表示差 | 今回の対応行検査では差なし。全面接続判定には使わない |
+| B15のE15/U15修正配備 | 不可・未承認。claim・権限・key/範囲合意・参照範囲問題が未解決 |
+| 613見出し差／P210／Clarify項目4 | 未解決 |
+
+**前進・停止点:** B16/B20と対応する入力行の表示を再照合し、B20表示に既知E15/U15差を誤って帰属させない状態を維持。Custodian・canonical・approved key・U1/U2の取得状態は変わらず。対外送信、応募、投稿、納品、シート変更、定期ジョブ変更、判定変更/PASS格上げなし。STOP・HOLD50維持。
+
+**やりのこしたことは？（巡回640相当）** Custodian正式情報と権限原典、canonical locator/revision/cutoff、承認済みB20 key/crosswalk、U1/U2原票・担当・権限・receipt、同一取引IDの入金証跡は未取得。B15（シュフティ）のE15/U15差は本番修正不可・未承認。613見出し差、P210 cutoff表不一致、Clarify項目4も未解決。
