@@ -3441,3 +3441,7 @@ Push後の最終測定でHQ `1cea8a930d7dd9553636402113c202474d04291b` への前
 開始時Build `7b9feba62e34114bf128c3c5c6c7d83811cf8944` は巡回618報告と一致。最新6レーンの本文・parent・path/blob・commit/blob再hashは一致し、618で分離した後着6refも本文照合済み。B51代替は後着P681相当 `821a22ea7db07ae193b9eb0a7f5e309af90f22db` と開始時最新P682相当 `427e412bb09a4646d748aae5e22c0b280c909273` の両方を確認。P613独立Build本文は継続未特定（実在 `3dab5fb…d801f56c` はaggregate label、申告 `…d891f56c` はobjectなし）。読了後に事業1–15 `606e869f265fba128955eded75a069f39a635454` と商業 `dfcd9d6def5951ee4b6f3e2048d7919b8c75655b` が進み、SHA-only・本文未読・未検証で分離。P210/Clarify4、B16番号差、B51 read log、業務一次証跡等は未解決/Not retrieved。STOP/HOLD50維持、対外送信/job変更/判定変更/PASS格上げなし。詳細 `codex/returns/build-out/patrol-619.md`。
 
 巡回619の初回push後、HQ `ce5a62824c87847f991252fbd97a0d13da9b54b6`、事業16–50 `cab00b3e47b8d84a3576fb288b489a8e0845c330`、CORE `d538f7d2086e4bae523e34310ab77b89d5ce8f6a` への前進を追加観測。SHA-only・本文未読・未検証として次巡回へ分離。詳細 `codex/returns/build-out/patrol-619.md`。
+
+## 巡回620 — 667分6レーン集約
+
+開始時Build `e07d80d06eae1f7c3a19f2223b3c9636f84baf73` は巡回619報告SHAと一致。HQ P626検証、事業1–15 P636、事業16–50 P636相当、B51代替P682相当、商業P627、CORE P649の6返却は本文・parent・path/blob・commit/blob再hashが一致。巡回619後着5件（HQ、事業1–15、事業16–50、商業、CORE）を本文照合し、未検証状態を解消。P613独立本文は未特定。読了後のref移動なし。P210/Clarify4、B16番号差、B51 read log、業務一次証跡は未解決/Not retrieved。STOP/HOLD50維持、外部送信/job変更/判定変更/PASS格上げなし。詳細 `codex/returns/build-out/patrol-620.md`。
