@@ -20585,3 +20585,7 @@ Build履歴で `codex/returns/build-out/patrol-613.md` の履歴を再検索し�
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得は推測で補っていない。
 
 **やりのこしたことは？（巡回629）** P613専用完了本文と正規SHA、P210 cutoff表不一致、Clarify項目4の訂正原典、商業P386原典、事業16–50 P613番号差の一次根拠、B51独立read log、業務原票・権限・receipt/QA、同一取引ID入金・本人労力の一次証跡は未取得または未解決。作業中に新規で進んだB51代替 `8e9290d9ab1f813b38afdcbd384b68d66c656731` はSHA-onlyで本文/object未検証。
+
+### 初回push後の追加ref前進（SHA-only・未検証）
+
+初回push後の `git ls-remote` で商業 `f4e2e79df22b5bc807401ec7bc39409c4e9f5cb3`、CORE `23548f753fa8b3088fd461ec41e7e4a0fe227d46` への前進を観測。両refはSHAのみを確認し、本文・object・parent・blob未検証として次巡回に分離する。Build `4af749d347f5a9ecd39e191161279c8888587a91`、事業1–15 `e0406e7bfb25762893bf7012a3cf428b33a317a7`、事業16–50 `2bdbde17665278e8c03ef1c047ff6c693e4b917d`、B51代替 `8e9290d9ab1f813b38afdcbd384b68d66c656731`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、main `a1644a1d8de6782ea75cea07f8a26602598bc80d` は直前測定から不変。HQは本記録のpush先端。
