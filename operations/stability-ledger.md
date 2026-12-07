@@ -3018,3 +3018,7 @@ Six lane return documents were body/parent/path/blob and commit/blob rehash chec
 ## 巡回595 evidence boundary — 2026-12-07 JST
 
 Six lane return documents were body/parent/path/blob and commit/blob rehash checked, including the three SHA-only refs from P594. This repository review adds no operational receipts, primary-source authority, transaction-linked revenue, independent QA or labor evidence. Post-read SHA-only/unverified refs: HQ `0bf78784a51665d9a39ea0e05e465817e8a1183a`, B51 alternate `241f1f18c953f66e83675af4a99b863b7b56c4d3`. B51 independent read log and its observation gap remain unresolved; P210 and Clarify item 4 remain unresolved. No stability day or verdict/PASS status advanced. STOP/HOLD50 maintained; no external or scheduled-job action. Details: `../codex/returns/build-out/patrol-595.md`.
+
+## 巡回596 evidence boundary — 2026-12-07 JST
+
+Six lane return documents, including the P595 SHA-only HQ and B51 alternate refs, were body/parent/path/blob and commit/blob rehash checked. This repository review adds no operational receipts, primary-source authority, transaction-linked revenue, independent QA or labor evidence. Post-read B51 alternate `a603076b0f39d1376a4724dceb56a411cff0845e` is SHA-only/unread/unverified. B51 independent read log and its observation gap, P210 and Clarify item 4 remain unresolved. No stability day or verdict/PASS status advanced. STOP/HOLD50 maintained; no external or scheduled-job action. Details: `../codex/returns/build-out/patrol-596.md`.
