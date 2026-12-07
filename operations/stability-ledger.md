@@ -3170,3 +3170,7 @@ Read-only Git reconciliation for six lane returns and six prior late refs comple
 
 670分6レーンの本文・parent/path/blob・commit/blob再hashを照合。622で分離した3 late refsを検証済みに更新。新しく読了後に進んだB51代替はSHA-only・未検証として分離。Git provenance確認であって運用安定性・一次取引証跡ではない。P613/P210/Clarify4、B16番号差、B51 read log、業務原票・権限・receipt/QA・収入・労力証跡は未解決/未取得。STOP/HOLD50、外部送信/job/判定/PASS変更なし。詳細 `../codex/returns/build-out/patrol-623.md`。
 巡回623 push後に事業1–15、事業16–50、商業、COREのref前進を観測。SHA-only・未検証として次巡回へ分離し、運用安定性の証拠には含めない。
+
+## Patrol 624 evidence boundary — 2026-12-07 JST
+
+Six lane return commits for patrol 671 were reconciled by body, parent, changed path/blob and raw commit/blob rehash; all matched. Four previously separated post-read refs were read and verified. The P620 aggregate and its two subsequent Build-history movement commits exist and are ancestors of the current Build history; this is Git provenance only, not proof of separate named refs or operating claims. P613 dedicated Build body/SHA, P210/Clarify4, B16 numbering, B51 independent read log, and business primary evidence remain unresolved/Not retrieved. After-read B51 alternate `d7fc980ca047608bad5b01f7ff3fa2523ec18c9d` and Commercial `75e7e8edb24bfa5837329735ce321740f800064e` are SHA-only/unread/unverified. STOP/HOLD50 maintained; no external send, job mutation, verdict change or PASS promotion. Details: `codex/returns/build-out/patrol-624.md`.
