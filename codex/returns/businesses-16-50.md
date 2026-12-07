@@ -19131,3 +19131,26 @@ v42には別の `U1:X151` / QA_NATIVE `P1332:Z1363` のFORMULA検収（30/30一�
 **前進・停止点:** B16/B20と対応する入力行の表示を再照合し、B20表示に既知E15/U15差を誤って帰属させない状態を維持。Custodian・canonical・approved key・U1/U2の取得状態は変わらず。対外送信、応募、投稿、納品、シート変更、定期ジョブ変更、判定変更/PASS格上げなし。STOP・HOLD50維持。
 
 **やりのこしたことは？（巡回640相当）** Custodian正式情報と権限原典、canonical locator/revision/cutoff、承認済みB20 key/crosswalk、U1/U2原票・担当・権限・receipt、同一取引IDの入金証跡は未取得。B15（シュフティ）のE15/U15差は本番修正不可・未承認。613見出し差、P210 cutoff表不一致、Clarify項目4も未解決。
+
+## 巡回641相当 — 原典取得可否・B20表示の読取確認
+
+- **前回本文と開始先端の照合:** 巡回640相当の完了本文を実読した。報告SHA `897914b4d11c602eba14e4da99b098c0485e5aef` は、開始時の `git ls-remote origin refs/heads/codex/businesses-16-50-return` 実測値および指示記載値と一致。実測後にfetchし、作業開始時HEADも同値。Git identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+- **HQ・部門資料:** HQ MASTER DELTA v42（ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`）のrevision一覧でcurrent revision 496を取得。modified `2026-12-07T11:45:36.180Z`（20:45:36 JST）。最新追補はP6 v311の行ID契約に関する別件で、事業20のcustodian任命・権限または承認keyの新証拠ではない。本文内の事業20/386567の記載は履歴として区別した。部門MASTER_INDEX v101（ID `1fKklaRp8PBX467zDXI4qkqy1MWlSdFcZ`）のDrive metadata modifiedは `2026-12-07T06:08:55.779Z`（15:08:55 JST）で、前回記録以後の更新を示さない。
+- **読取専用のシート確認:** 事業進捗ダッシュボード（ID `1-GZKgzsssMqKcKkQQQM6GpXBkHB34zm5e6VyUdjajIw`、modified `2026-12-06T02:48:37.294Z`、入力grid 1,065行）を再取得。B20は表示名 `Kolabtree`。B20の表示状態は入力231行（同じKolabtree、プロフィール審査承認・Day 0開始）と対応する。これは表示上の照合で、canonical/承認済みstable keyの証明ではない。既知のE15/U15旧表示差は別行B15（シュフティ）に属し、入力345行の再予約条件表示に対して346行には旧枠取消済・再予約未成立が記録されている。B20の表示差として扱わず、B15シートは変更しない。
+- **限定Drive検索:** `B20 Kolabtree approved key custodian` と `custodian 台帳管理者 B20` は結果なし。`U1 U2 original receipt business 20` の検索結果は1–15 handoffであり、対象事業20原票ではない。`canonical locator revision cutoff owner claim` と `16-50 custodian canonical U1 U2` も対象原典を返さなかった。検索範囲外の不存在までは断定しない。
+- **取得可否:** Custodian正式実名・担当ID・任命/権限原票・照会経路、canonical locator/revision/cutoff、承認済みB20 row/key/crosswalk、U1/U2正式名称・期間・原票ID・格納先・取得担当/権限・原本/receipt、同一取引IDの入金証跡はいずれも **Not retrieved / UNKNOWN**。シートの `Kolabtree` 表示名やDrive owner表示を承認key・custodianの証拠にしない。`U1:X151`はセル範囲表記で原票IDではない。
+- **配備・未解決事項:** B20の確認範囲では入力231行との表示差は認めない。B15（シュフティ）のE15/U15差は残存するが、owner claim・実行権限・承認key/crosswalk・範囲合意が未取得のため本番修正は不可・未承認。613見出し番号差、P210 cutoff表不一致、Clarify項目4は未解決を維持する。
+
+| 項目 | 巡回641相当の判定 |
+|---|---|
+| Custodian正式実名・担当ID・任命/権限・照会経路 | Not retrieved / UNKNOWN |
+| Canonical locator/revision/cutoff | Not retrieved / UNKNOWN |
+| B20表示名・入力対応 | `Kolabtree`、入力231行と表示状態が対応。approved key/crosswalkは未取得 |
+| U1/U2原票・担当/権限・原本/receipt | Not retrieved / UNKNOWN（`U1:X151`はセル範囲） |
+| 同一取引IDの入金証跡 | Not retrieved / UNKNOWN |
+| E15/U15既知差の対象と配備 | B20ではなくB15（シュフティ）。差は残存、本番修正は不可・未承認 |
+| 613見出し差／P210 cutoff表不一致／Clarify項目4 | 未解決 |
+
+**作業境界:** 本番シート変更、照会・対外送信、応募、投稿、納品、定期ジョブ変更、判定変更/PASS格上げは行っていない。STOP・HOLD50維持。今回の確認で原典取得状態は変わらず。
+
+**やりのこしたことは？（巡回641相当）** Custodian正式情報と権限原典、canonical locator/revision/cutoff、承認済みB20 key/crosswalk、U1/U2原票・担当/権限/receipt、同一取引IDの入金証跡は未取得。B15（シュフティ）のE15/U15差は本番修正不可・未承認。613見出し差、P210 cutoff表不一致、Clarify項目4も未解決。
