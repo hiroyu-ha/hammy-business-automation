@@ -20342,3 +20342,45 @@ P616本文を実読し、P613専用本文が未特定との記録を再確認し
 **未取得・未解決（Not retrieved/UNKNOWN）:** P613専用完了本文・正規報告SHA、P210 cutoff表不一致、Clarify項目4の訂正原典、商業P386、B16 P613見出し番号差、B51独立read log、業務原票・権限・receipt/QA、同一取引ID入金・本人労力証跡は未取得または未解決。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期job変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回624）** P613専用本文と正規SHAを特定する。P210・Clarify項目4の訂正原典、商業P386資料、B16番号差の根拠、B51独立read log、各レーン業務原票・権限・receipt/QA、同一取引IDの入金と本人労力の証跡を取得する。
+
+## 巡回625 — Build P617独立照合・P613本文未特定の再確認
+
+### 前回624完了・開始時先端
+
+巡回624完了本文を実読した。報告SHA `7a9cbc59eb958872544b8897acebf43ce7f9198a` は開始時HQ `git ls-remote` 実測値と一致。Build開始時SHA `bc2d52ef38288d43ec77e8a7732ed7454486aa0a` も指示記載値と一致し、実測後にfetchした。作業identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 指定Build SHA `bc2d52ef…`
+
+指定SHAのraw commit object再hashは同SHA。parent `afb4321e900b1aa12cabf23bce809ef65086a190`、tree `f08ae26214cc3fbe2f2412cfc27010743a5b9975`、subject `Record patrol 617 latest B1 ref`。author/committerは指定identity。`codex/returns/build-out/patrol-617.md`を実読し、6 laneのcutoff照合、P613未解決の記録、未取得の区分、STOP/HOLD50を確認した。変更4 pathのtree blob SHAとcommit内容のblob再hashは全件一致。
+
+| path | tree blob SHA | 内容再hash | 結果 |
+|---|---|---|---|
+| `codex/returns/build-out.md` | `899aaec70be8a2cab84df38e88aaf3a031614c4c` | `899aaec70be8a2cab84df38e88aaf3a031614c4c` | 一致 |
+| `codex/returns/build-out/patrol-617.md` | `e66b7b982ae29e958fc8a74c176eb43d33a58359` | `e66b7b982ae29e958fc8a74c176eb43d33a58359` | 一致 |
+| `codex/sessions/registry.md` | `187f0553107c0e8f6f569e227d26b6b54c8ee2fd` | `187f0553107c0e8f6f569e227d26b6b54c8ee2fd` | 一致 |
+| `operations/stability-ledger.md` | `308782b679cbf63fa415e5a3779794e8f46e7b2a` | `308782b679cbf63fa415e5a3779794e8f46e7b2a` | 一致 |
+
+指定SHAのsubjectとdiffはP617完了集約そのものではなく、P617後の事業1–15 ref測定を追記する記録。Build履歴上のP617 aggregate `8d16182b79bd65cf0fe68e78c3c83768a518abc4` はraw commit object再hash一致、parent `aa12c1e9e23443fee2ad0aa001834577351205c7`、tree `ff3fa798e7babb72a31ba131180d5441481a5a74`、subject `Aggregate patrol 617 lane verification`。そのcommitの`codex/returns/build-out/patrol-617.md`本文を実読し、6 laneの返却・object/parent/path/blob照合、後着ref区分、P613未解決、Not retrieved/UNKNOWN事項を確認した。P617 aggregateの変更4 pathも再hash一致。
+
+| P617 aggregate path | tree blob SHA | 内容再hash | 結果 |
+|---|---|---|---|
+| `codex/returns/build-out.md` | `8495f4552e2c177da776932bdef132237f8e1714` | `8495f4552e2c177da776932bdef132237f8e1714` | 一致 |
+| `codex/returns/build-out/patrol-617.md` | `9ab2e7ebdcb45656747ff4fd0ae7021469a221a3` | `9ab2e7ebdcb45656747ff4fd0ae7021469a221a3` | 一致 |
+| `codex/sessions/registry.md` | `037bb179a62b9800be02a548544c61eebce40965` | `037bb179a62b9800be02a548544c61eebce40965` | 一致 |
+| `operations/stability-ledger.md` | `d0c52c145299b2b4c8ffb7a201b278520b09a323` | `d0c52c145299b2b4c8ffb7a201b278520b09a323` | 一致 |
+
+Parent関係は P616 aggregate `fe2886e139d9d08281aff9fdc82dfa4d6afe073b` → 指定されたP616 final-ref commit `aa12c1e9e23443fee2ad0aa001834577351205c7` → P617 aggregate `8d16182b79bd65cf0fe68e78c3c83768a518abc4` → 後続post-push測定commit群 → 指定tip `bc2d52ef38288d43ec77e8a7732ed7454486aa0a`。よって指定tipとP617 aggregateのobject・parent・blobは別々に照合し、履歴関係も確認した。業務一次証跡の独立取得ではない。
+
+### P613専用本文・正規SHAの解消可否
+
+P617完了本文は、Build側の正しいaggregate-label SHA `3dab5fb5229ce241b1543faaf92e82b7d801f56c` と、存在しない申告SHA `3dab5fb…d891f56c` を区別し、専用完了本文が未特定と記載している。今回Build履歴の`codex/returns/build-out/patrol-613.md` path履歴も再検索し、該当pathなしを確認。既知の正SHAはsubject `Aggregate patrol 613 lane verification` のcommitだが、内容は巡回612後着ref記録。従ってSHA誤記は特定済み、P613専用本文・正規報告SHAの対応は依然Not retrieved/UNKNOWNで未解決。
+
+**判定:** 指定tip `bc2d52ef…` とP617 aggregate `8d16182b…` はraw object・parent・本文・変更4ファイルblobの照合が一致。P613は誤記SHAと実在aggregate-label SHAの差まで確認できたが、専用完了本文を特定できず、番号と正規報告SHAの対応は解消していない。
+
+### 読了後の他レーンref
+
+読了後の`git ls-remote`では、HQ `7a9cbc59eb958872544b8897acebf43ce7f9198a`、Build `bc2d52ef38288d43ec77e8a7732ed7454486aa0a`、事業1–15 `81da93a4d202a048f1ad1cfa9dbfe575b39d574a`、事業16–50 `06a4373b9dd8571e84e42faa468dab904c885a94`、B51代替 `5e3c67b4160c7ff58958516d9de3b1b1f8a32a20`、商業 `f205831691df2075fd3a1bc6d61a3bb570a31de2`、CORE `e9316378d5f5aa825c090c0c376754d34805d7a5`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、main `a1644a1d8de6782ea75cea07f8a26602598bc80d` を確認。開始時からのref移動はなし。新たなSHA-only後着refはなし。
+
+**未取得・未解決（Not retrieved/UNKNOWN）:** P613専用完了本文・正規報告SHA、P210 cutoff表不一致、Clarify項目4の訂正原典、商業P386、B16 P613見出し番号差、B51独立read log、各レーン業務原票・権限・receipt/QA、同一取引ID入金と本人労力の一次証跡は未取得または未解決。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回625）** P613専用本文と正規SHAを特定する。P210・Clarify項目4の訂正原典、P386、B16番号差の根拠、B51独立read log、業務原票・権限・receipt/QA、同一取引ID入金・本人労力の一次証跡を取得する。
