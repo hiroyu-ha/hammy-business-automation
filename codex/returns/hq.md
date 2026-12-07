@@ -20075,3 +20075,40 @@ P609本文のeb2d7409出所記載は前回616で確認したGit上のcommit line
 **やりのこしたことは？（巡回617）** P210・Clarify項目4・B04・P386・P613・CORE・B51の原典と業務証跡、同一取引IDの入金および本人労力証跡を取得する。eb2d7409に関する画面capture・通信原記録は未取得。巡回609読了後に進んだHQ・事業1–15・商業・CORE refはSHAのみ確認し、本文未読・未検証として分離する。
 
 巡回609本文の読了後に再測定した時点で、HQ `34643c142ef9391005b18e69c5c53d96ddf9bb70` とBuild `e4ad2b9ade7ed2bd5e1b533e72399fc7bed22b66` は開始値から不変。事業1–15 `d572899052e76f08371727962d6e4e11ea8dae1c`、商業 `e3fff9fb3a1951f3fbe62fe63478176c025ea897`、CORE `5fbb5fc8f228348aa3919ff5b2a5e35678e9977d` の3refは後着としてSHAのみ観測、本文・object未検証。事業16–50 `a6fecb7aaac656f7eb4646f3b3d22229391e4f9f` とB51代替 `200e3a4ef4d02c22f9d7b193b8b3959d5022dfdd` は変化なし。
+
+## 巡回618 — Build P610独立照合
+
+### 前回617完了・開始時先端
+
+巡回617完了本文を実読した。報告SHA `051a0e1d12093117010de0dcc1a85607c0d37171` は開始時 `git ls-remote` の `codex/hq-return` 実測値と一致。開始時Build先端 `c5f369d03da3e6397909fabea828d70be157eae8` も指示記載値と一致し、実測後にfetchした。identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 構築610 — commit object・parent・本文・変更blob
+
+Build commit `c5f369d03da3e6397909fabea828d70be157eae8` のraw commit objectを再hashし、同SHAを確認した。parentは `e4ad2b9ade7ed2bd5e1b533e72399fc7bed22b66`、treeは `44cff00853f79318d2098b0ee60f4e2d95b18708`、subjectは `Aggregate patrol 610 lane verification`。commitのauthor/committerは指定identityと一致。`codex/returns/build-out/patrol-610.md` を実読し、巡回609の開始cutoff照合、6レーンのcommit・parent・path/blob検証、後着refの区分、未取得事項を記録していることを確認した。変更4 pathについてcommit tree内blob SHAとcommitから抽出した内容のblob再hashは全件一致。
+
+| path | tree blob SHA | 内容再hash | 結果 |
+|---|---|---|---|
+| `codex/returns/build-out.md` | `711949544750b713aabb9fc424208989c15d96ed` | `711949544750b713aabb9fc424208989c15d96ed` | 一致 |
+| `codex/returns/build-out/patrol-610.md` | `43f07a5bccfb8fd43b1726fd31289c4d8e928767` | `43f07a5bccfb8fd43b1726fd31289c4d8e928767` | 一致 |
+| `codex/sessions/registry.md` | `3f1c47da751919a1331bdb8427b79a1082015fd9` | `3f1c47da751919a1331bdb8427b79a1082015fd9` | 一致 |
+| `operations/stability-ledger.md` | `0e4b4317a8514a46f2a923b8f20ab3dbe68b8874` | `0e4b4317a8514a46f2a923b8f20ab3dbe68b8874` | 一致 |
+
+**判定:** 構築610のraw commit object・parent・本文・変更4ファイルのblob再hashは全件一致。これは集約本文とGit objectの整合性確認であり、記載された業務証跡を独立取得したことを意味しない。
+
+### 読了後の他レーンref
+
+巡回617記録の直近観測値と比較し、読了後測定で下記5 refの値が変わっていた。今回はこれらの本文・commit object・parent・変更blobを取得／検証していないため、SHA-only・未検証として分離する。巡回618開始時に他レーンを測定していないため、変化時刻・起点はUNKNOWN。
+
+| lane | 読了後 `ls-remote` SHA | 状態 |
+|---|---|---|
+| 事業1–15 | `4b30f4130b0d4cd2061208787976d52ec09c1aaa` | SHA-only、本文・object未検証 |
+| 事業16–50 | `ac465d3b2d50d7b71f9c276cbf342a611f4f4e9e` | SHA-only、本文・object未検証 |
+| 事業51–100代替 | `2798d6d850b75023aa0953e0370dd0a45f45ba65` | SHA-only、本文・object未検証 |
+| 商業 | `8fe180e7a260a0ad0940ae0960db6273ade1bd35` | SHA-only、本文・object未検証 |
+| CORE | `64e998c97d39400739aeed6d19fb5e50e0fa676e` | SHA-only、本文・object未検証 |
+
+Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` とmain `a1644a1d8de6782ea75cea07f8a26602598bc80d` は読了後測定で不変。HQ `051a0e1d12093117010de0dcc1a85607c0d37171` とBuild `c5f369d03da3e6397909fabea828d70be157eae8` も開始値から不変。
+
+**未取得・未解決（Not retrieved/UNKNOWN）:** P210 cutoff表不一致、Clarify項目4の訂正原典、商業P386、事業16–50 P613番号差、B51元タスク独立read log、各レーンの業務原票・権限・receipt/QA、同一取引IDの入金と本人労力の証跡は未取得または未解決。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期job変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回618）** 上記5 laneのSHA-only refを本文・objectまで独立確認する。P210・Clarify項目4・P386・P613の原典、B51独立read log、業務原票・権限・receipt/QA、同一取引ID入金と本人労力の一次証跡を取得する。
