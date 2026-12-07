@@ -43,3 +43,7 @@ Build履歴の `patrol 613` subject検索では、Build側aggregate label commit
 STOP/HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P613独立完了本文、P210 cutoff表不一致、Clarify項目4、B16 P613見出し差、B51独立read log、B04/P386/CORE一次原票・権限・receipt、同一取引ID入金、本人労力の一次証拠は未解決またはNot retrieved/UNKNOWN。
 
 **やりのこしたことは？** P613の独立完了本文と正規SHAの特定、P210/Clarify4原典、B16番号差の根拠、B51独立read log、各laneの原票・権限・receipt、入金と労力の一次証拠を取得すること。
+
+## push後の先端測定（SHA-only）
+
+push後の `git ls-remote` でBuild `8d16182b79bd65cf0fe68e78c3c83768a518abc4` を確認。直前の読了後測定からHQ `7a9cbc59eb958872544b8897acebf43ce7f9198a`、B51代替 `5e3c67b4160c7ff58958516d9de3b1b1f8a32a20`、商業 `f205831691df2075fd3a1bc6d61a3bb570a31de2` が前進。3件ともSHAのみ・本文未読・未検証として次巡回に分離する。他レーンは直前測定値から不変。
