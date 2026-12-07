@@ -4716,3 +4716,7 @@ The prior Build SHA `c396e8736e3690505e3b95f18986470bee1398df` matched initial l
 ## Patrol 604 evidence boundary — 2026-12-07 JST
 
 The prior Build SHA `c396e8736e3690505e3b95f18986470bee1398df` matched initial ls-remote. Six returns (HQ P610, B1–15 P620, B16–50 P621-equivalent, B51 alternate P666-equivalent, Commercial P611, CORE P633) were read and all commit, parent, changed-path, blob and rehash checks matched. The alternate's Git ref and rehashed commit resolve to full SHA `c4ae3ae4f47b824177a235f449e37c5528eba09b`. A one-character screen discrepancy was reported, but the screen's full SHA/capture was not supplied; Git-side canonical SHA is established, while the specific transcription field/source is not independently identifiable. Post-read all six lane refs advanced and are separated SHA-only/unread/unverified. P210/Clarify4 and business evidence gaps remain unresolved. STOP/HOLD50 maintained; no external/job or verdict/PASS change. Details: `../returns/build-out/patrol-604.md`.
+
+## 巡回605 — 652分6レーン集約
+
+巡回604完了SHA `af1a055934ec4ec9686344f9b81e714391a630e4` は開始時Build ls-remoteと一致。指定された6レーン返却（HQ P611、1–15 P621、16–50 P622相当、代替P667相当、商業P612、CORE P634）を本文・parent・path/blob・commit/blob再hashで照合し全件一致。巡回604のSHA-only指定6件を今回本文確認した。開始時実測でHQ `19f056eb65ac8e315116307b99ebe0248b51891f`、B51代替 `334b610527e7552efbf1e61149e361c829087e65` は指定cutoffより後続で、SHA-only・未読・未検証として分離。P210/Clarify4、P386、P613差、B51 read log、業務原票/receipt/入金/労力証跡は未解決・未取得。STOP/HOLD50維持。詳細：`codex/returns/build-out/patrol-605.md`。

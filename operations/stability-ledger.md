@@ -3054,3 +3054,7 @@ HQ P610、事業1–15 P620、16–50 P621相当、代替P666相当、商業P611
 ## 巡回604 — 651分6レーン照合
 
 HQ P610、事業1–15 P620、16–50 P621相当、代替P666相当、商業P611、CORE P633を本文・parent・path/blob・commit/blob再hashで照合し全件一致。代替refのGit側canonical SHA `c4ae3ae4f47b824177a235f449e37c5528eba09b` はcommit object再hashでも一致。画面側の全文SHA/captureは未取得で転記差の具体的発生箇所は未特定。読了後Build以外の6レーンが前進し、SHAのみ・本文未読・未検証として分離。P210/Clarify4、P386、P613差、B51 read log、原票等は未解決。STOP/HOLD50維持、対外送信/job/判定/PASS変更なし。詳細：`codex/returns/build-out/patrol-604.md`。
+
+## 巡回605 evidence boundary — 2026-12-07 JST
+
+Six specified lane returns (HQ P611, B1–15 P621, B16–50 P622-equivalent, B51 alternate P667-equivalent, Commercial P612, CORE P634) were body/parent/path/blob and commit/blob rehash checked; all matched. The six SHA-only refs separated by Patrol 604 were body-verified. At this run's initial ls-remote, HQ `19f056eb65ac8e315116307b99ebe0248b51891f` and B51 alternate `334b610527e7552efbf1e61149e361c829087e65` were later than the requested cutoff and remain SHA-only/unread/unverified. P210/Clarify4, Commercial P386, B16–50 P613 numbering, B51 original-task read log, and primary source/permission/receipt/QA, transaction-linked revenue and labor evidence remain unresolved or Not retrieved/UNKNOWN. STOP/HOLD50 maintained; no external or scheduled-job action or verdict/PASS change. Details: `../codex/returns/build-out/patrol-605.md`.
