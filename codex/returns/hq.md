@@ -20976,3 +20976,25 @@ Build `4ef18a1139ecef36dfa00f58c1adc8e94116b6d5`、HQ `90e4c6a3eb4241c18d086c560
 
 - HQから全セッションへの一斉自動転送を要求するなら、現行の個別指示経路とは別に、認可された呼出し/dispatch機構と各sessionの受領ACKを設計・検証する必要がある。今回、自動化は導入していない。
 - P613専用Build完了本文と正規SHA、P210 cutoff表不一致の訂正原典、Clarify項目4の訂正文、各部門の業務一次原票・権限・receipt/QA・同一取引ID入金・労力証跡は未取得/UNKNOWN。
+## 巡回635 — Build P627独立検証とHQ補足commitの関係
+
+開始時に `git ls-remote origin refs/heads/codex/hq-return refs/heads/codex/build-out` を実測した。HQは `a61ef09cc8753c1338c5ba635b4df56478ff5d86`、Buildは `4ef18a1139ecef36dfa00f58c1adc8e94116b6d5`。指示対象の巡回634完了commit `90e4c6a3eb4241c18d086c5602ab514b25820369` はHQ先端の親であり、先の補足commit `a61ef09cc8753c1338c5ba635b4df56478ff5d86` はその直接子。したがって634完了本文と補足記録は別commitで、双方とも現在のHQ履歴に含まれる。
+
+Build P627 `4ef18a1139ecef36dfa00f58c1adc8e94116b6d5` のcommit object raw hashはSHA `4ef18a1139ecef36dfa00f58c1adc8e94116b6d5` と一致。親はP626 `5cc912ebe9a8fa10238b14f34e08211148f12a9a`、subjectは `Aggregate patrol 627 lane returns`。本文を実読し、変更4ファイルのtree blob SHAとblob bytes再hashを照合した。
+
+| 変更path | tree blob SHA | 内容再hash | 判定 |
+|---|---|---|---|
+| `codex/returns/build-out.md` | `78a38cb3d3f85ff1af0b42f655ec78814965bccf` | `78a38cb3d3f85ff1af0b42f655ec78814965bccf` | 一致 |
+| `codex/returns/build-out/patrol-627.md` | `be11bf8158cff48e5ca12104f35578b8ccc02006` | `be11bf8158cff48e5ca12104f35578b8ccc02006` | 一致 |
+| `codex/sessions/registry.md` | `669693ef9bb932b4e66803cc9db1b5e5300b4b02` | `669693ef9bb932b4e66803cc9db1b5e5300b4b02` | 一致 |
+| `operations/stability-ledger.md` | `80d1cc12d503dba6fa0f8a59a23d7f6fbd7d8e9a` | `80d1cc12d503dba6fa0f8a59a23d7f6fbd7d8e9a` | 一致 |
+
+P613の切り分けはBuild P627本文を再確認した。誤記として申告された `3dab5fb5229ce241b1543faaf92e82b7d891f56c` はcommit objectとして存在せず、実在する `3dab5fb5229ce241b1543faaf92e82b7d801f56c` は `Aggregate patrol 613 lane verification`。専用のBuild完了本文と正規SHAを結びつける一次記録はこの確認範囲で特定できず、対応差は未解決のまま。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。業務原票、権限、receipt、同一取引IDの入金と本人労力の一次証跡は未取得/UNKNOWN。
+
+### やりのこしたことは？（巡回635）
+
+- P613専用Build完了本文と正規SHAの対応を一次記録から特定する。
+- 各部門の原票・権限・receipt/QA、同一取引IDの入金、本人労力の一次証跡を取得する。
+- P210 cutoff表の不一致とClarify項目4を訂正原典で解消する。
