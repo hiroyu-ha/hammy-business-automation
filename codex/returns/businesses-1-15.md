@@ -17897,3 +17897,38 @@ STOP・HOLD50維持。B04限定解除の行使なし。対外送信・応募・�
 STOP/HOLD50維持。B04限定解除の行使なし。対外送信・応募・投稿・納品なし。照会は未送信。ChatGPT定期job変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得は推測で補っていない。
 
 **やりのこしたことは？（巡回599）** B04の5原票と実保管・提示担当者を取得すること。現状は個人Drive側の候補ownerまでは分かるが、実保管者は未特定で、共有ドライブも接続範囲にない。原票を提示できる担当者からの提供が必要。
+
+## 巡回600 — 更新後監査資料のB04原票有無確認
+
+### 前回599本文・開始先端
+
+巡回599完了SHA `b6410680feb94141bc756a86e9924d3d2796e23b` は、開始時 `git ls-remote origin refs/heads/codex/businesses-1-15-return` の実測値と一致した。fetch後の開始HEADも同SHA。Git identityは `LPアトリエハマ <lpatorieham@gmail.com>`。599までのDrive権限metadata・共有ドライブ接続状況を重ねず、599後に更新された監査indexとprimary-source archiveを確認した。
+
+### 599後に更新された資料の差分
+
+Driveの `modifiedTime > 2026-12-07T02:00:00Z` を条件とする接続範囲内検索で、次の資料を取得した。
+
+| 資料 | locator・更新時刻 | B04との関係と原票判定 |
+|---|---|---|
+| `20261128_1010_AUDIT_OVERLAY_INDEX_CROSS_PORTFOLIO_SYNC_SHARED_LESSONS_v81` | Drive ID `1ENyvkezDJJZXmyDb0-S3u7_0_kyyLqnF-a8lNvCH_xY`、modified `2026-12-07T02:12:48.478Z` | B04の購入入口を既存観測で確認済みとする一方、同資料は現地owner/claimをUNKNOWN、実購入・本人時間もUNKNOWNとしている。`naad33c3ea259`・価格¥980・無料第1/2節・有料第3節以降の条件を引継ぐ記載あり。ただしこれは51–100監査indexの横断報告で、B04価格決裁票、承認者、現任責任者任命、note権限付与receiptを含む一次原票ではない。購入入口確認は権限証明と別扱い。 |
+| `05_PRIMARY_SOURCE_ARCHIVE.md` | Drive ID `1n-vWfMHfgvbgXt6t8ZfwRZmeONEhxfZ7`、modified `2026-12-07T02:19:43.523Z` | 取得本文内の `B04`、`naad33c3ea259`、価格決裁/承認語句の検索で該当なし。このarchiveは今回のB04原票所在を示さない。 |
+| 検索結果に現れた `TOPICO_営業管理シート(261021~)` | Drive ID `1hZsZtvfIbemsF-vpfiiOtu44vC1hTDBRAQt0W3gN_V4`、modified `2026-12-07T02:26:45.668Z` | 「価格決裁」という一般語の検索で表出したが、B04固有資料との関係は確立していないため本文・顧客行は開かず、根拠に採用しない。 |
+
+### 5要件と担当者の取得判定
+
+今回読んだ新資料は状態報告・横断受入基準であり、B04の個別承認・任命・note権限の署名済み原票ではない。従って以下はすべて**Not retrieved / UNKNOWN**を維持する。
+
+| 要件 | 今回の取得判定 | 次に必要な原票・提示情報 |
+|---|---|---|
+| 個別価格決裁票（3万円/5万円） | **Not retrieved / UNKNOWN** | B04商品版・提供範囲・選択価格・価格根拠・承認者・承認日・決裁状態をまとめた価格決裁票/approval receipt。 |
+| 価格承認者 | **Not retrieved / UNKNOWN** | 現行価格権限表とB04固有の承認履歴。index内の購入入口観測は価格承認ではない。 |
+| 現任責任者 | **Not retrieved / UNKNOWN** | 氏名・職責・有効期間のあるB04任命receipt/責任者台帳。 |
+| owner/claim receipt | **Not retrieved / UNKNOWN** | `naad33c3ea259`と正規noteアカウント、現owner、claim範囲・期間、確認日時を結ぶ現行媒体receipt。v81自体も現地owner/claimをUNKNOWNとしている。 |
+| 編集権限receipt | **Not retrieved / UNKNOWN** | 記事単位の編集者ID・範囲・有効期間・付与主体・確認日時を示すreceipt。 |
+| 原票保管・提示担当者 | **Not identified / UNKNOWN** | 既知のDrive owner metadataはDrive資料のowner候補に限る。今回の更新資料にも要求原票の実保管者・提示担当者名はない。提示担当者名と各原票のID/版/hash/locatorが必要。 |
+
+**前進:** 更新日が599後の監査資料を追加確認し、「購入入口を観測した」という報告を価格・責任者・現地権限の証拠に読み替えないことを確認した。本文に現owner/claim UNKNOWNの明記がある横断資料を特定できたが、要求原票の新規取得は0件。一般語検索で表出した別営業管理シートはB04資料と確認できず、根拠に使用していない。
+
+STOP/HOLD50維持。B04限定解除の行使なし。対外送信・応募・投稿・納品なし。照会は送信していない。ChatGPT定期job変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得事項は推測で補っていない。
+
+**やりのこしたことは？（巡回600）** B04個別価格決裁票、価格承認者、現任責任者、owner/claim receipt、編集権限receiptと、それぞれの実保管・提示担当者を特定し、原本を取得すること。
