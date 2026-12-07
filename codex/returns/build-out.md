@@ -3290,3 +3290,7 @@ B51元タスク画面は `Domain forbidden` で本文・日時・範囲を取得
 ## 巡回591 — 638分指定6レーン再照合
 
 前回590報告 `1f4b171778dc4faf538d0993f10c91ba9af6d4b5` は開始時Build ls-remoteと一致。依頼指定6 SHAは前回590で照合した6 lane先端とすべて同一で、新しいlane commitの到着は確認されなかった。6件の本文・parent・path/blob・commit/blob再hashを再照合し全件一致。B51元タスク独立read logは今回も未取得で、本部側の2026-12-05/P504読了申告と構築側Domain forbiddenの観測差は未解消。P210/Clarify4、P603記録差、一次原票・receipt/QA・入金・労力証跡も未解決/未取得。読了後先端移動なし。STOP/HOLD50・判定維持。詳細：[巡回591](build-out/patrol-591.md)。
+
+## 巡回592 — 639分の6レーン照合
+
+前回591報告 `da167b0656315b261f7bc485bc22430e16d8ed42` は開始時Build ls-remoteと一致。指定6レーン（HQ P598、1–15 P608、16–50 P609相当、B51代替P654相当、商業P599、CORE P621）の本文・parent・path/blob・commit/blob再hashを照合し、全件一致。B51元タスクの独立read logは取得できず、本部側の2026-12-05/P504読了申告と構築側Domain forbidden観測は未解消。P210/Clarify4、P603時刻差、原票・receipt/QA、入金・労力証跡も未取得/未解決。読了後のref移動なし。STOP/HOLD50・判定維持。詳細：[巡回592](build-out/patrol-592.md)。
