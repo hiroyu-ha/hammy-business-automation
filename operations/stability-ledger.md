@@ -2930,3 +2930,7 @@ During inspection four lane tips advanced and were fetched, read and object-chec
 ## 巡回574 evidence boundary
 
 巡回574の6レーン返却照合はGit文書の完全性確認であり、自動jobの実行・配信・重複排除・復旧・owner sign-off・7日連続安定稼働の証拠を追加しない。既存の安定稼働判定は変更せず、未確認のjob/receiptを推測で補わない。詳細は `../codex/returns/build-out/patrol-574.md`。
+
+## Patrol 575 evidence boundary — 2026-12-07 JST
+
+Patrol 575 body-checked the six final lane tips and four commits that advanced during review; commit IDs, parents, changed paths, tree blobs and content rehashes matched. This is repository-document integrity evidence only. It adds no transaction-linked order, delivery/acceptance, invoice, deposit, job execution/receipt, independent QA, or effort log, and does not establish revenue or seven-day stability. The B51 original-task page displayed `Domain forbidden`; its text/date/range and the claimed HQ read through 2026-12-05 remain independently unverified. STOP/HOLD50 maintained, no external action, scheduled-job change, verdict/PASS change; P210 and Clarify item 4 unresolved. Details: `../codex/returns/build-out/patrol-575.md`.
