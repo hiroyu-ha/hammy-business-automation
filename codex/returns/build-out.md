@@ -3218,3 +3218,11 @@ P573完了本文を実読し、報告SHA `5983dfcebec8e91aae65f8769c2fbc8e7c3f80
 ## 巡回575 — 6レーン返却の最終先端照合
 
 P574報告SHA `b8c113be3e7136957065ac1c46eed5c2b311bc90` は開始時Buildの`git ls-remote`実測と一致。指定6レーンの初回先端も全て依頼値と一致した。本文・parent/path/blob・commit/blob再hashを照合し、最終先端はHQ `eca9af134bd07a2701130ea170d489d5ce64eb0d`、事業1–15 `ff103d682087a08c3c2330446b570d9aa2c76e1b`、16–50 `b23725bc68d389bd264a881c9e6ccee4c2844bb4`、51–100代替 `fa7fae51cec9c92235f0e28ebcf0a124a32f8a40`、商業 `e1a68801029db7104feeb1566040fb3585e931bc`、CORE `1dec30790c37fedaa2a73334ce2f3e6a878c99ce`。読了中/最終確認中に進んだ6件も追加fetchして本文確認。全対象のparent/path/blobと再hash一致。B51元タスク画面は`Domain forbidden`で本文・日時・範囲が未取得、本部/HQの2026-12-05読了記録との観測差は未解消。強化14は活動主題として非該当（COREの検索候補名は活動主題ではない）。収益/取引/本人労力証跡は増えていない。STOP/HOLD50維持、外部送信・job変更・判定/PASS変更なし、P210・Clarify項目4未解決。詳細：[巡回575](build-out/patrol-575.md)。
+
+## 巡回576 — 6レーン本文・Git tuple照合とACK出典点検
+
+前回575本文 `codex/returns/build-out/patrol-575.md` を実読。報告SHA `b2fc394517eac17b6bbb917737f09d67a4ddb016` は開始時Build `git ls-remote` と一致し、fetch後HEADも同一。開始時featは `7c5bc3676093a65d7c60865734f8ca683a3f5dc5`。P575記録の6 cutoff（HQ `eca9af134bd07a2701130ea170d489d5ce64eb0d`、B1–15 `ff103d682087a08c3c2330446b570d9aa2c76e1b`、B16–50 `b23725bc68d389bd264a881c9e6ccee4c2844bb4`、B51代替 `fa7fae51cec9c92235f0e28ebcf0a124a32f8a40`、商業 `e1a68801029db7104feeb1566040fb3585e931bc`、CORE `1dec30790c37fedaa2a73334ce2f3e6a878c99ce`）を基準に後続を追跡し、P576で9 commitの本文・parent・path/blob・commit/blob再hashを照合した。最終先端と各blobを含む詳細は[巡回576](build-out/patrol-576.md)。CORE P606はP605後に到着した別commitとして読了・照合。
+
+B51元タスク画面は `Domain forbidden` で本文・日時・範囲を取得できず、本部/HQ側の2026-12-05まで読了記録との観測差は未解消。ACK監査では、登録簿記載の作成時ACKに出典commit `8624e1d394d2a0ae8eceb2dacd6cad2a30a2b00e` / blob `55af24aad4560e2b1f9c2201f3a9b23aa216d09c` を確認。これはMuseの作成時観測記録であり、タスクシステムのネイティブ監査ログではない。B51/COREの2 ACK観測には文書出典あり、他4件は同記録でACK文言なし（当時runningと記録）。新規の出典なしACK/完了記録は追加せず、状態も格上げしていない。強化7点検は記録出典監査の範囲に限定し、job実行履歴/receiptや7日安定性を証明しない。定期job変更なし。
+
+強化14は活動主題として非該当。CORE内のPXT/セレブリックス候補名は検索候補であり、企業評価はしていない。HAMMY-MONEY-001の売上・取引ID入金・労力証跡は今回も未確認。STOP/HOLD50維持、対外送信なし、定期job変更なし、判定/PASS変更なし。P210 cutoff不一致とClarify項目4は未解決。残件：B51元タスクの独立read log、各レーンの必要一次原票/receipt/権限、P210/Clarify4訂正原典、同一取引IDの受注から着金までの証跡と本人労力ログ、既存jobの権威ある履歴/receipt/独立監査。

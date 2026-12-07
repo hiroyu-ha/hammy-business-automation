@@ -4592,3 +4592,11 @@ P573報告SHA `5983dfcebec8e91aae65f8769c2fbc8e7c3f8013` は開始時Build ls-re
 ## 巡回575 — 最終6レーン先端と元タスク画面
 
 前回P574 Build `b8c113be3e7136957065ac1c46eed5c2b311bc90` は開始時ls-remoteと一致。開始時先端6件は依頼文の値と一致。最終本文確認済み先端：HQ `eca9af134bd07a2701130ea170d489d5ce64eb0d`、1–15 `ff103d682087a08c3c2330446b570d9aa2c76e1b`、16–50 `b23725bc68d389bd264a881c9e6ccee4c2844bb4`、51–100代替 `fa7fae51cec9c92235f0e28ebcf0a124a32f8a40`、商業 `e1a68801029db7104feeb1566040fb3585e931bc`、CORE `1dec30790c37fedaa2a73334ce2f3e6a878c99ce`。開始時の6返却に加え、進行した6 commitを本文/parent/path/blobと再hash確認。B51元タスクは `Domain forbidden` で独立再読できず、2026-12-05まで読了という本部/HQ記録との観測差は未解消。強化14は活動主題として非該当。収益・受注・入金・労力の証拠なし。STOP/HOLD50維持、外部送信・job変更・判定/PASS変更なし、P210/Clarify4未解決。詳細：[巡回575](../returns/build-out/patrol-575.md)。
+
+## 巡回576 — 6レーン照合とACK出典監査
+
+前回575報告 `b2fc394517eac17b6bbb917737f09d67a4ddb016` は開始時Build先端と一致。P575の6 lane cutoffから後続9 commitを本文・parent・path/blob・commit/blob再hash確認した。最終cutoff：HQ `8557a1d82006cdea9fa76b8036759a93f42c73d1`、B1–15 `d82f878d18704fd2d879b5118374fdf74144996e`、B16–50 `f4c9bf347b247ace544e7f07e22dc730784fe366`、B51代替 `203145ececc78883f749ed98b0cc191d5406665f`、商業 `9a76937ad6740273f8c85080ab547823bee52aac`、CORE `42c7ae30ebc19367a2f38bd9e891ec3a2d88055b`。詳細は[patrol-576](../returns/build-out/patrol-576.md)。各返却はGit文書照合であり、一次取引・入金・receipt/QA証明ではない。
+
+B51元タスク画面は `Domain forbidden`、本文/日時/範囲未取得で、2026-12-05まで読了という本部/HQ記録との観測差は未解消。出典監査で、作成時ACKの文書出典 `8624e1d394d2a0ae8eceb2dacd6cad2a30a2b00e` / blob `55af24aad4560e2b1f9c2201f3a9b23aa216d09c` を実読。B51/COREのACKは同記録に観測として記載されるが、ネイティブtask auditではない。残る4レーンにACK文言は記録されず、未取得のまま維持。今回出典のないACK/completionを追加していない。
+
+強化14は活動主題として非該当。HAMMY-MONEY-001の取引・入金・労力証跡未確認。STOP/HOLD50、外部送信なし、定期job変更なし、判定/PASS据置き。P210/Clarify4は未解決。残件：B51独立read log、各一次原票/receipt/権限、訂正原典、同一取引IDの受注から着金までの証跡、本人労力ログ、既存jobの権威ある実行/receipt記録。
