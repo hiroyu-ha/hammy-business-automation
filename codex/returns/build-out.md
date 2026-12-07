@@ -3354,3 +3354,5 @@ P596 Build report `2a28ebc499229e9e791c64acf8c0219f1e275810` matched initial ls-
 前回605報告 `746b998fc1529eea2aa0847026212c057f53fb1a` は開始時Build ls-remoteとfetch後HEADに一致。指定6 lane（HQ P612、事業1–15 P622、16–50 P623相当、B51代替P668相当、商業P613、CORE P635）の本文・parent・path/blob・commit/blob再hashを照合し全件一致。605でSHA-onlyだったHQ・1–15・16–50・代替の4件も今回本文確認済み。P210/Clarify4、P386、P613番号差、B51元タスクread log、業務原票・receipt/入金/労力証跡は未解決・未取得。STOP/HOLD50、対外送信/job/判定/PASS変更なし。詳細：[巡回606](build-out/patrol-606.md)。
 
 巡回606の読了後再測定でB51代替refが `601d202e71c42969073bfb6e9d002efc79385767` に進行。SHAのみ・本文未読・未検証として分離。他5レーンに追加移動なし。
+
+最終ref確認で事業1–15がさらに `4b6a15798c3b0a8d94e1ee6aae08993f419a1339` へ進行。SHA-only・本文未読・未検証で次巡回へ分離した。B51代替後着 `601d202e71c42969073bfb6e9d002efc79385767` は変化なし。他4レーンは指定cutoffから追加移動なし。
