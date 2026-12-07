@@ -3160,3 +3160,8 @@ Read-only Git reconciliation for six lane returns and six prior late refs comple
 巡回621の初回push後に事業1–15とB51代替refが進行。SHA-onlyで本文未読・未検証。安定性根拠に含めない。
 巡回621の2回目のpush後に事業16–50 refが進行。SHA-onlyで本文未読・未検証。安定性根拠に含めない。
 巡回621の3回目のpush後に商業refが進行。SHA-onlyで本文未読・未検証。安定性根拠に含めない。
+
+## 巡回622 evidence boundary — 2026-12-07 JST
+
+669分の6 laneをGit本文・parent/path/blob・commit/blob再hashで照合。指定6件は整合し、作業開始時にすでに後続へ進んでいた4 refも本文を読んだ。これはrepository provenanceの確認で、運用安定性や一次取引証跡を示すものではない。P613独立Build本文、P210/Clarify4、B16番号差、B51独立read log、権限・原票・receipt/QA・収入・労力証跡は未解決/未取得。STOP/HOLD50維持、対外送信・job・判定/PASS変更なし。詳細 `../codex/returns/build-out/patrol-622.md`。
+巡回622の本文読了後・push前測定でHQ、事業1–15、事業16–50のref前進を観測。3件はSHA-onlyで未検証として次巡回へ分離し、安定性証拠には含めない。

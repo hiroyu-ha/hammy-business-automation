@@ -4822,3 +4822,8 @@ A subsequent Patrol 617 ls-remote observed B1–15 advance to `81da93a4d202a048f
 巡回621の初回push後に事業1–15とB51代替refが進行。SHA-only・本文未読・未検証で次巡回へ分離。
 巡回621の2回目のpush後に事業16–50 refが進行。SHA-only・本文未読・未検証で次巡回へ分離。
 巡回621の3回目のpush後に商業refが進行。SHA-only・本文未読・未検証で次巡回へ分離。
+
+## 巡回622 evidence boundary — 2026-12-07 JST
+
+6レーンの指定SHAを照合し、SHA-onlyだった代替 `6e2dc9ef…` と商業 `e6e906ff…` を本文確認。開始cutoffの後続HQ `b3c4c2e…`、B51代替 `8e9290d…`、商業 `f4e2e79…`、CORE `23548f75…` も本文・parent/path/blob/raw hashesを確認した。HQ `197a3ee…` はP628本文commit `3f75a165…` のref movement子commit。P613本文/SHA対応、P210/Clarify4等の一次証跡、業務原票・入金・労力証拠は未解決/Not retrieved。STOP/HOLD50維持。詳細 `../codex/returns/build-out/patrol-622.md`。
+本文読了後・push前にHQ `8ff793e169a58bbb29faf36a8d5d699ea0c834f2`、事業1–15 `3698dd8dfe7b3d8a71437d390ee44055a11017cd`、事業16–50 `aaf827404b71be3a904200379cb16ca5e590045e` への進行を観測。SHA-only・未読・未検証で次巡回へ分離。

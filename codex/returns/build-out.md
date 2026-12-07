@@ -3459,3 +3459,8 @@ Push後の最終測定でHQ `1cea8a930d7dd9553636402113c202474d04291b` への前
 巡回621の2回目のpush後、事業16–50 `2bdbde17665278e8c03ef1c047ff6c693e4b917d` への前進を確認。SHA-only・本文未読・未検証で次巡回へ分離。詳細 `codex/returns/build-out/patrol-621.md`。
 
 巡回621の3回目のpush後、商業 `e6e906ff237ab39beab6e7d3b783a3ff123338f3` への前進を確認。SHA-only・本文未読・未検証として次巡回へ分離。詳細 `codex/returns/build-out/patrol-621.md`。
+
+## 巡回622 — 669分6レーン集約
+
+前回621報告 `4af749d347f5a9ecd39e191161279c8888587a91` は開始時Build `git ls-remote` と一致。669分の6件についてcommit/parent/path/blob・raw commit/blob再hashと本文を照合。事業1–15 `e0406e7…`、事業16–50 `2bdbde17…`、代替 `6e2dc9ef…`、商業 `e6e906ff…`、CORE `ab247520…` は指定commitを照合し、HQ `197a3ee…` はP628独立検証commit `3f75a165…` の子でP628 push後ref移動を記録するcommitと特定。HQ・CORE・代替・商業は開始時にさらに後続へ進行していたため、各後続本文も今回実読・照合。P613独立Build本文は未特定。P210/Clarify4、B16番号差、B51独立read log、原票・権限・receipt、取引入金・本人労力証跡は未解決/Not retrieved/UNKNOWN。STOP/HOLD50維持、対外送信・job変更・判定/PASS変更なし。詳細：[巡回622](build-out/patrol-622.md)。
+巡回622の本文読了後・push前にHQ `8ff793e169a58bbb29faf36a8d5d699ea0c834f2`、事業1–15 `3698dd8dfe7b3d8a71437d390ee44055a11017cd`、事業16–50 `aaf827404b71be3a904200379cb16ca5e590045e` への進行を観測。SHA-only・本文未読・未検証として分離。その他のレーンは直前の検証済みSHAから不変。詳細：[巡回622](build-out/patrol-622.md)。
