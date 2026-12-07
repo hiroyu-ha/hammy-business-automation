@@ -3322,3 +3322,7 @@ P596 Build report `2a28ebc499229e9e791c64acf8c0219f1e275810` matched initial ls-
 ## 巡回599 — 646分6レーン照合
 
 巡回598報告 `e689775585c98e6256a5e823618a735cdce1f435` は開始時Build ls-remoteと一致。今回開始cutoffの6レーン（HQ P605、事業1–15 P615、16–50 P616相当、B51代替P661相当、商業P606、CORE P628）の本文・parent・path/blob・commit/blob再hashを照合し、全件一致。読了後に6レーンすべてが進み、後着SHAを本文未読・未検証として分離。一次原票、権限、receipt/QA、取引入金、労力証跡は追加なし。P210、Clarify4、B51元タスクread log観測差は未解決。STOP/HOLD50維持、対外送信・job変更・判定/PASS変更なし。詳細：[巡回599](build-out/patrol-599.md)。
+
+## 巡回600 — 647分6レーン集約
+
+前回599報告 `53f3a681177935e6d26c4897f90cdd13f0ae7350` は開始時Build ls-remoteと一致。5レーンの本文・parent・path/blob・再hashを照合し全件一致。CORE P629は依頼記載の画面Loading状態に従い、SHAのみ・未読・未検証として扱い、Git本文を開いていない。代替 `19c21094…` の前回SHA差は、依頼記載の648画面再確認と今回ls-remoteで同一40桁一致として状態更新。P210/Clarify4、商業P386、B16–50 P613差、B51独立read log等は未解決。読了後にHQ/代替が進み、push前に事業1–15も進行。3つの後着SHAを未検証として分離。詳細：[巡回600](build-out/patrol-600.md)。

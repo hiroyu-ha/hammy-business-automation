@@ -3034,3 +3034,7 @@ HQ P604、事業1–15 P614、16–50 P615相当、B51代替P660相当、商業P
 ## 巡回599 — 6レーン照合
 
 HQ P605、事業1–15 P615、16–50 P616相当、B51代替P661相当、商業P606、CORE P628の本文・parent・path/blob・commit/blob再hashを照合し全件一致。読了後6レーンが前進しSHAのみ・本文未読・未検証として分離。一次原票・権限・receipt/QA・同一取引ID入金・本人労力証跡は追加なし。P210、Clarify4、B51独立read log観測差、P613番号差は未解決。STOP/HOLD50維持、判定/PASS変更なし。詳細：`codex/returns/build-out/patrol-599.md`。
+
+## 巡回600 — 647分返却集約
+
+5レーン（HQ P606、1–15 P616、16–50 P617相当、B51代替P662相当、商業P607）の本文・parent・path/blob・commit/blob再hash一致。CORE P629は指定された画面Loading状態に従いSHAのみ・本文未読・未検証。代替SHAは巡回648の申告と本巡回開始ls-remoteが同じ40桁で一致し、前回差異の状態を更新。読了後HQ・代替、push前に事業1–15が進行しSHA-onlyで分離。P210、Clarify4、P386、P613番号差、B51 read log等未解決。STOP/HOLD50維持、判定/PASS変更なし。詳細：`codex/returns/build-out/patrol-600.md`。
