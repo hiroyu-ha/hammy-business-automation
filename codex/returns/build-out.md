@@ -3393,3 +3393,5 @@ Push後の最終測定でHQ `1cea8a930d7dd9553636402113c202474d04291b` への前
 巡回611報告 `88ccfa8ad4ac521493de670caf4cbd48361de6af` は開始時Build `ls-remote` と一致。6レーン先端も指定値と全件一致。HQ P618 `468185fbfb83c82664a635bcb2f9d6caadb32675`、事業1–15 P628 `80898058c27c029955dd812d10d42bd145286433`、事業16–50 P628相当 `0381c0e1c38a79c4ea648375f3e3caa6f3730731`、代替P674相当 `1af7a0c1ca73e7facd9f210d55cddb1cb468cfc1`、商業P619 `690a0229df6ef9a76c054c6cd3393f38ef35d65e`、CORE P641 `20c409af18351abb413048861bae708cc9613b1f` の本文・parent・path/blob・raw commit/blob再hashは全件一致。読了後のref移動なし。P210/Clarify4、P613番号差、B51独立read log、B04/P386/CORE原票と権限、receipt、入金・労力証跡は未解決/未取得。STOP/HOLD50維持。詳細：[巡回612](build-out/patrol-612.md)。
 
 巡回612の読了後追加測定：B51代替refは `1af7a0c1ca73e7facd9f210d55cddb1cb468cfc1` から `844e3ed5a30dcbbaf629a2b13ff1c7d0600bbd1a` へ進行。後着SHAは本文未読・未検証として分離し、次巡回で本文照合する。他のrefは不変。
+
+巡回612 push後の最終測定ではHQ `c45f2f1349e376e545d49d49db266408e8c9fff9`、事業1–15 `d39e1921ddc425c5b212f0ccaee8d2feb18d4346`、CORE `31020987f797444abd42cec887a832a1beca07e4` が追加進行。SHAのみ確認し、本文未読・未検証として次巡回へ分離。B51代替は後着 `844e3ed5a30dcbbaf629a2b13ff1c7d0600bbd1a` のまま。事業16–50・商業は開始cutoffから不変。

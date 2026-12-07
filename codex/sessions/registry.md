@@ -4763,3 +4763,5 @@ push後の最終再測定で事業1–15 `4b6a15798c3b0a8d94e1ee6aae08993f419a13
 ## 巡回612 — 659分6レーン集約
 
 開始時Build `88ccfa8ad4ac521493de670caf4cbd48361de6af` は巡回611報告と一致し、6レーン先端も依頼値と一致。6件の本文・parent・変更path/blob・commit/blob再hashは全件一致。読了後に代替refが `844e3ed5a30dcbbaf629a2b13ff1c7d0600bbd1a` へ進行し、SHA-only・本文未読・未検証として分離。P210/Clarify4等の未解決・未取得事項は格上げせず維持。STOP/HOLD50維持。詳細 `codex/returns/build-out/patrol-612.md`。
+
+巡回612 push後測定：HQ `c45f2f1349e376e545d49d49db266408e8c9fff9`、事業1–15 `d39e1921ddc425c5b212f0ccaee8d2feb18d4346`、CORE `31020987f797444abd42cec887a832a1beca07e4` をSHA-only・本文未読・未検証として追加分離。代替 `844e3ed5a30dcbbaf629a2b13ff1c7d0600bbd1a` も後着未検証のまま。Build最終push先端 `3dab5fb5229ce241b1543faaf92e82b7d801f56c`。
