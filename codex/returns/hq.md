@@ -20998,3 +20998,25 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。定期job�
 - P613専用Build完了本文と正規SHAの対応を一次記録から特定する。
 - 各部門の原票・権限・receipt/QA、同一取引IDの入金、本人労力の一次証跡を取得する。
 - P210 cutoff表の不一致とClarify項目4を訂正原典で解消する。
+## 巡回636 — 構築628の独立検証
+
+開始時に `git ls-remote origin refs/heads/codex/hq-return refs/heads/codex/build-out` を再実測してからfetchした。HQ `cb86192679c616cd43fb38bea743e90221e39b6a` は前回HQ635報告SHAと一致。Build先端は `f14e111b5b724a85e9c325a3be06f92b0b2df7ae`。
+
+Build P628 `f14e111b5b724a85e9c325a3be06f92b0b2df7ae` のcommit raw objectを再ハッシュし、commit SHAが一致することを確認した。親はBuild P627 `4ef18a1139ecef36dfa00f58c1adc8e94116b6d5`、subjectは `Aggregate patrol 628 late lane returns`。本文を実読し、変更4ファイルのtree blobとblob内容のSHA-1を照合した。
+
+| 変更path | tree blob SHA | 内容再hash | 判定 |
+|---|---|---|---|
+| `codex/returns/build-out.md` | `d991b1f4858d45c0e71437cd85629e7cc83d83de` | `d991b1f4858d45c0e71437cd85629e7cc83d83de` | 一致 |
+| `codex/returns/build-out/patrol-628.md` | `56ab1b21ffa0ca3f6420ddc0e8e0b081c08f770e` | `56ab1b21ffa0ca3f6420ddc0e8e0b081c08f770e` | 一致 |
+| `codex/sessions/registry.md` | `027f2c542d040ce3098664e41637c425503ea734` | `027f2c542d040ce3098664e41637c425503ea734` | 一致 |
+| `operations/stability-ledger.md` | `6a0675e68da9fa266f3882f685214a703b29b313` | `6a0675e68da9fa266f3882f685214a703b29b313` | 一致 |
+
+P613についてBuild P628本文を実読した。申告SHA `3dab5fb5229ce241b1543faaf92e82b7d891f56c` はremoteから取得できず、Git objectとして確認できない。実在する `3dab5fb5229ce241b1543faaf92e82b7d801f56c` はraw commit再hash一致し、parent `76b5d552875220022725e36d2e94fc600836b9ad`、subject `Aggregate patrol 613 lane verification` の集約commit。専用Build完了本文と正規SHAを結びつける原記録は今回も特定できず、対応差は未解決。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。業務の原票、権限、receipt/QA、同一取引IDの入金、本人労力の証跡は未取得/UNKNOWN。
+
+### やりのこしたことは？（巡回636）
+
+- P613専用Build完了本文と正規SHAの対応を原記録で特定する。
+- 各部門の業務原票・権限・receipt/QA、同一取引ID入金、本人労力の一次証跡を取得する。
+- P210 cutoff表不一致とClarify項目4を訂正原典で解消する。
