@@ -4771,3 +4771,5 @@ push後の最終再測定で事業1–15 `4b6a15798c3b0a8d94e1ee6aae08993f419a13
 ## 巡回614 — 巡回661分6レーン集約
 
 開始時Build `95e01cd715b1a84d9c69e922c6d077c1881c315b` は巡回613報告と一致。開始時B16実先端は`ed29685db04789acad3b81062cc96c4b5d4fa548`で、依頼指定`25df1e3505fa534f5c26da243c7855623f2bf962`と相違。B16の両本文を検証し、25dfがed296の直接子であることを記録。残る5件も本文・parent・path/blob・再hashすべて一致。読了後に代替`afe60b5fb64ea14186c0c548c5e321e8ad7e0187`へ移動しSHA-only・未読・未検証に分離。詳細 `codex/returns/build-out/patrol-614.md`。
+
+巡回614 push後、HQ `68ab90027aba684f366f7394322013bd05d9fe44` と商業 `24eb27451c65cba4d2879285f8e88cf1a82f51de` をSHA-only・本文未読・未検証として追加分離。最新6先端は `codex/returns/build-out/patrol-614.md` の末尾に記録。

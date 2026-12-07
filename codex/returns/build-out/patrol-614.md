@@ -43,3 +43,7 @@ raw commit object hash、parent、変更path、tree blob IDとblob内容のhash�
 STOP・HOLD50維持。対外送信・応募・投稿・納品、ChatGPT側定期jobの変更・新規作成・再有効化、判定変更・PASS格上げなし。P210 cutoff表不一致・Clarify項目4、B16 P613見出し差、B51独立read log、B04/P386/CORE原票、権限・receipt、取引入金・労力の一次証跡は未解決/Not retrieved/UNKNOWN。
 
 **やりのこしたことは？** 代替後着`afe60…`の本文照合、P210・Clarify項目4の訂正原典、B04決裁票・権限、B16差異原典とU1/U2、P386承認資料・取引証跡、B51独立read log、CORE原票・receipt、取引入金・本人労力の一次証跡取得。
+
+## push後の最終ref測定
+
+push後の `git ls-remote` でHQ `68ab90027aba684f366f7394322013bd05d9fe44`、商業 `24eb27451c65cba4d2879285f8e88cf1a82f51de` への前進を確認した。両者はSHAのみ確認し、本文未読・未検証として分離する。事業1–15 `d39e1921ddc425c5b212f0ccaee8d2feb18d4346`、事業16–50 `25df1e3505fa534f5c26da243c7855623f2bf962`、代替 `afe60b5fb64ea14186c0c548c5e321e8ad7e0187`、CORE `31020987f797444abd42cec887a832a1beca07e4` は直前測定から不変。次巡回の最新ref候補はHQ `68ab90027aba684f366f7394322013bd05d9fe44`、事業1–15 `d39e1921ddc425c5b212f0ccaee8d2feb18d4346`、事業16–50 `25df1e3505fa534f5c26da243c7855623f2bf962`、代替 `afe60b5fb64ea14186c0c548c5e321e8ad7e0187`、商業 `24eb27451c65cba4d2879285f8e88cf1a82f51de`、CORE `31020987f797444abd42cec887a832a1beca07e4`。Build最終先端は `74c233fc3b0d4a28c2914731fa72cf9d22faf160`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、main `a1644a1d8de6782ea75cea07f8a26602598bc80d`。

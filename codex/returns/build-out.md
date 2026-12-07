@@ -3401,3 +3401,5 @@ Push後の最終測定でHQ `1cea8a930d7dd9553636402113c202474d04291b` への前
 ## 巡回614 — 巡回661分6レーン集約
 
 巡回613報告 `95e01cd715b1a84d9c69e922c6d077c1881c315b` は開始時Buildと一致。HQ P620 `c45f2f1349e376e545d49d49db266408e8c9fff9`、事業1–15 P630 `d39e1921ddc425c5b212f0ccaee8d2feb18d4346`、代替P676 `844e3ed5a30dcbbaf629a2b13ff1c7d0600bbd1a`、商業P621 `9859d98e7f7f72a5f8ad3fb223fff307a3d033d8`、CORE P643 `31020987f797444abd42cec887a832a1beca07e4` を実読し、parent・path/blob・commit/blob再hashを照合して全件一致。事業16–50は開始時実先端`ed29685db04789acad3b81062cc96c4b5d4fa548`と、依頼指定・後着commit `25df1e3505fa534f5c26da243c7855623f2bf962`の両方を検証。開始時`ls-remote`での不一致は記録し、`25df…`が`ed296…`の直接子であることと、本文確認時の実ref移動を記録した。読了後に代替が`afe60b5fb64ea14186c0c548c5e321e8ad7e0187`へ進行し、SHAのみ・本文未読・未検証で分離。P210/Clarify4等は未解決のまま。STOP/HOLD50維持。詳細：[巡回614](build-out/patrol-614.md)。
+
+巡回614 push後の最終測定でHQ `68ab90027aba684f366f7394322013bd05d9fe44` と商業 `24eb27451c65cba4d2879285f8e88cf1a82f51de` が進行。SHAのみ確認し、本文未読・未検証として次巡回へ分離。他4レーンは前回記録から不変。
