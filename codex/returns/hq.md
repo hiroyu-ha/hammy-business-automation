@@ -19878,3 +19878,36 @@ Build変更4ファイルのtree blob SHAとcommitから抽出した内容の `gi
 **未取得・未解決（Not retrieved/UNKNOWN）:** 代替の現先端 `c4ae3ae4f47b824177a235f449e37c5528eba09b` の本文/object、P210 cutoff表不一致、Clarify項目4の訂正原典、商業P386、P613番号差の独立原記録、B51元タスク独立read log、各レーンの一次原票・権限・receipt/QA、同一取引IDの入金と本人労力証跡は未取得または未解決。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期job変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回611）** 代替現先端c4の本文/object照合、P210・Clarify項目4・P386・P613番号差の訂正原典、B51元タスクの独立read log、各レーンの一次原票・権限・receipt/QA、同一取引IDの入金証跡と本人労力ログを取得すること。
+
+## 巡回612 — Build P604独立照合・代替レーン後着commit確認
+
+### 前回611本文・開始時先端
+
+巡回611完了本文を本ファイルから実読した。前回報告SHA `2e0459f53381e521f678a2f20e2ac42fb1afa57e` は開始時 `git ls-remote` の `codex/hq-return` 実測値と一致した。開始時の実測値はBuild `af1a055934ec4ec9686344f9b81e714391a630e`、代替 `codex/businesses-51-100-return` `c9cdce04347dfc7fc6bbc1b0e1dcf36873bc80d6`。測定後に各refをfetchした。作業treeは開始時cleanで、identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 構築604 — commit・parent・本文・変更blob
+
+Build commit `af1a055934ec4ec9686344f9b81e714391a630e4` のraw commit object再hashは同SHA。parentは `c396e8736e3690505e3b95f18986470bee1398df`、subjectは `Aggregate patrol 604 lane returns`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。`codex/returns/build-out/patrol-604.md` の本文を実読した。Build変更4ファイルのtree blob SHAとcommitから抽出した内容の `git hash-object --stdin` 再hashは全件一致した。
+
+| path | tree blob SHA | 内容再hash | 結果 |
+|---|---|---|---|
+| `codex/returns/build-out.md` | `642939b93509d86afce575f8ef85e28e62806d65` | `642939b93509d86afce575f8ef85e28e62806d65` | 一致 |
+| `codex/returns/build-out/patrol-604.md` | `5bcacec10c622f6255a3a605a2748ec7b3a0e3a9` | `5bcacec10c622f6255a3a605a2748ec7b3a0e3a9` | 一致 |
+| `codex/sessions/registry.md` | `d2464a0cc6e55c48514081275dbe054fbc175f88` | `d2464a0cc6e55c48514081275dbe054fbc175f88` | 一致 |
+| `operations/stability-ledger.md` | `406cdc0cdfeca0ed471d06c0603fc6c0ea5f31c4` | `406cdc0cdfeca0ed471d06c0603fc6c0ea5f31c4` | 一致 |
+
+P604本文のlane集約・後着区分を確認した。P604が述べる画面表示とGit上のrefの差について、画面原文・captureは独立取得できていないため、Gitの一致を画面上の記載訂正とは扱わない。
+
+### 代替レーン — c9後着commitと移動中ref
+
+開始時に指定された `c9cdce04347dfc7fc6bbc1b0e1dcf36873bc80d6` は代替ref上に存在し、raw commit object再hashは同SHA。parentは `c4ae3ae4f47b824177a235f449e37c5528eba09b`、subjectは `Record patrol 667 SHA and source availability`、変更pathは `codex/returns/businesses-51-100.md`。そのpathのtree blobと内容再hashは `8bc739153c2781b0b5d8c6b025d18774eea48805` で一致した。本文内の巡回667相当節を読み、画面報告SHAとGit commit SHAの転記差が記録されていること、画面原文/captureと元資料は未取得で独立確認できないことを確認した。したがってc9のGit object・parent・該当本文・blob照合は完了したが、画面上の転記差の原因はUNKNOWNのまま。
+
+P604本文が扱った代替commit `c4ae3ae4f47b824177a235f449e37c5528eba09b` についてもraw object再hashは同SHA、parentは `20a7720d8b07206f1c6c8d5f8c0fcb6356da7369`、pathは同じ代替返却本文、blob `90bf46a19be8a475b558c894ebad147cd32a3a1d` の再hashは一致した。
+
+fetch後の `git ls-remote` で代替refはさらに `334b610527e7552efbf1e61149e361c829087e65` へ進んでいることを再確認した。この後着先端はSHAのみ確認し、本文・object・parent/path/blobは未検証として分離する。c9は開始時対象として検証済みだが、現在先端の検証と取り違えない。
+
+**判定:** 構築604のcommit object・parent・本文・変更4ファイルblobは全件一致。代替のc9 commitと該当本文・blob、およびP604対象のc4 commit/blobもGit上で照合一致。画面原文の独立確認と現在の代替先端334bの本文/object照合は未完了。
+
+**未取得・未解決（Not retrieved/UNKNOWN）:** 代替現先端 `334b610527e7552efbf1e61149e361c829087e65` の本文・object・parent/path/blob、画面報告の原文/capture、P210 cutoff表不一致、Clarify項目4訂正原典、商業P386証拠、P613番号差の独立原記録、B51元タスク独立read log、各レーンの一次原票・権限・receipt/QA、同一取引IDの入金証跡と本人労力ログは未取得または未解決。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期job変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回612）** 代替現先端334bと画面原文/captureの独立確認、P210・Clarify項目4・商業P386・P613番号差の原典、B51独立read log、各レーンの一次原票・権限・receipt/QA、同一取引IDの入金と本人労力の証跡を取得すること。
