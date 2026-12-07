@@ -19034,3 +19034,26 @@ v42には別の `U1:X151` / QA_NATIVE `P1332:Z1363` のFORMULA検収（30/30一�
 **前進・停止点:** HQ v42 rev494、部門v101、実シート・入力行、限定Drive検索を再確認したが、取得可否や本番修正の判断を変える新たな原典は確認できなかった。照会送信、対外送信、応募、投稿、納品、シート変更、定期ジョブ変更、判定変更/PASS格上げなし。STOP・HOLD50維持。
 
 **やりのこしたことは？（巡回636相当）** Custodian・canonical・承認済みB20・U1/U2原典と同一取引IDの入金証跡は未取得。E15/U15修正にはowner claim・権限・承認key/crosswalk・範囲合意と参照範囲問題の解消が必要。613見出し差、P210 cutoff表不一致、Clarify項目4も未解決。照会は未送信。
+
+## 巡回637相当 — 最新HQ追補と事業20の修正ゲート
+
+- **開始時先端・前回636との照合:** 巡回636相当完了本文を実読。報告SHA `cab00b3e47b8d84a3576fb288b489a8e0845c330` は開始時 `git ls-remote origin refs/heads/codex/businesses-16-50-return` 実測値・指示記載値に一致。実測後fetchし開始時HEADも同値。作業identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+- **HQ最新追補:** HQ MASTER DELTA v42（ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`）は前回rev494からrev495へ更新。current revision 495、revision modified `2026-12-07T10:43:05.547Z`（JST 19:43:05）、Drive metadata modified `10:43:05.720Z`。rev495本文756,377文字を取得。正式custodian/台帳管理者/担当IDの記載はなく、B20・U1/U2の記載は過去ログ・別案件を含み、対象事業20の任命/権限・approved key/crosswalk・原票ではない。末尾の新しい19時台追記はP6 v310のID正規化境界に関する別案件であり、事業20ゲートを変える証拠ではない。部門MASTER_INDEX v101はmodified `2026-12-07T06:08:55.779Z`（JST 15:08:55）で不変。現地owner/claim・配備版の新証拠は未取得との記載も維持。
+- **実シート:** 「事業進捗ダッシュボード」（ID `1-GZKgzsssMqKcKkQQQM6GpXBkHB34zm5e6VyUdjajIw`、modified `2026-12-06T02:48:37.294Z`、入力grid 1,065行）をread-onlyで再確認。`事業別進捗!E15`は `386567 面談再予約条件更新・適合枠なし`、F15は `先方待ち`、G15は `2026/11/29`、U15は入力345由来の旧備考。`入力!A345:P346`では345行が適合枠待ち、346行が同一386567の旧枠取消済・再予約未成立。式は入力A3:P2065を参照し、grid終端1065と不一致、同日tie-breakなし。旧表示差が継続し、本番シートは変更していない。
+- **取得可否・配備判断:** 限定Drive検索でB20/custodianの該当原典はなく、U1/U2・canonical検索も対象事業20の正式原票/registerを特定しない。検索範囲外の不存在は断定しない。Custodian正式実名・担当ID・権限・照会経路、canonical locator/revision/cutoff、承認済みB20 row/key/crosswalk、U1/U2正式名称・期間・原票ID・格納先・取得担当/権限・原本/receipt、同一取引IDの入金証跡は **Not retrieved / UNKNOWN**。`U1:X151`はセル範囲表記で原票IDではなく、Drive owner表示も任命証拠ではない。E15/U15本番修正は **不可・未承認**。owner claim・実行権限・承認key/crosswalk・範囲合意が未確認で、式参照範囲問題も残るため適用しない。
+- **未解決事項:** 613見出し番号差は独立同レーン原文がなく未解決。P210 cutoff表不一致とClarify項目4も訂正原典を確認できず、未解決を維持。
+
+| 項目 | 巡回637相当の判定 |
+|---|---|
+| Custodian正式実名・担当ID・権限・照会経路 | Not retrieved / UNKNOWN |
+| Canonical locator/revision/cutoff | Not retrieved / UNKNOWN |
+| 承認済みB20 row/key/crosswalk | Not retrieved / UNKNOWN |
+| U1/U2原票・期間・格納先・担当/権限・原本/receipt | Not retrieved / UNKNOWN（`U1:X151`はセル範囲） |
+| 同一取引IDの入金証跡 | Not retrieved / UNKNOWN |
+| E15/U15本番修正配備 | 不可・未承認。claim・権限・承認key/crosswalk・範囲合意が未確認、参照範囲不一致あり |
+| 613見出し番号差 | 未解決。独立した同レーン原文なし |
+| P210 cutoff表不一致／Clarify項目4 | 未解決。訂正原典なし |
+
+**前進・停止点:** HQ v42の更新rev495を新たに取得したが、追補は別案件のP6で、事業20の原典取得可否・配備権限に変化なし。v101・実シート・限定Drive検索も再確認。照会送信、対外送信、応募、投稿、納品、シート変更、定期ジョブ変更、判定変更/PASS格上げなし。STOP・HOLD50維持。
+
+**やりのこしたことは？（巡回637相当）** Custodian・canonical・承認済みB20・U1/U2原典と同一取引IDの入金証跡は未取得。E15/U15修正にはowner claim・権限・承認key/crosswalk・範囲合意と参照範囲問題の解消が必要。613見出し差、P210 cutoff表不一致、Clarify項目4も未解決。照会は未送信。
