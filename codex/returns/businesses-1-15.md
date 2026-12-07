@@ -17807,3 +17807,32 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側
 **保留している次アクション案（未送信）:** Drive owner候補に、(1)各原票の有無、正式タイトル/ID/版/hash/locator、(2)記録ごとの現在の保管担当者名、(3)価格決裁者と現任商品責任者の任命/権限根拠、(4)記事owner/claimと編集権限のreceipt有無、(5)保管されていない場合の正しい原票管理役割・所在を確認する。外部照会は送信しておらず、候補ownerを原票の保管者・承認者と断定していない。
 
 既存制約を維持：STOP/HOLD50、外部送信・応募・投稿・納品なし、定期job変更なし、判定変更・PASS格上げなし。
+
+## 巡回597 — B04決裁原票・担当・媒体権限の差分確認
+
+### 前回本文と開始先端
+
+巡回596の完了本文SHA `b714c74f12227cb5de5660a4ea18c2aeaaffd2ba` を前提にした。596完了後、「全部すすめてくれますか？」への継続回答として `96a6a5816e58fce3ff3017fc7388a3cf04d39871` がpushされており、今回開始時の `git ls-remote origin refs/heads/codex/businesses-1-15-return` 実測値も `96a6a5816e58fce3ff3017fc7388a3cf04d39871`。596直後のSHAとは異なるが、指示にある継続回答後の先端とは一致した。self/HQ refsをfetchし、開始HEADも同SHAであることを確認した。先行する継続回答に記録済みの469件一覧、owner metadata、既存の検索範囲・照会下書きは反復しない。
+
+### 今回の新しい確認差分
+
+- HQ返却 `codex/returns/hq.md` の取得refは `8a5915a2aba9cb842ea1300e14f256b54d26a622`。最新巡回はHQ巡回587（Build P579照合）。本文はB04の価格・担当・権限原票を未取得としており、B04要求5項目を閉じる個別一次原票は追加されていない。HQ集約文の未取得記載は、B04業務原票そのものの取得とは扱わない。
+- B04 master v29（Drive ID `1Yh87B39KAuc06d_xR5U2nXWFZn8k_LgxbEJ6TezwClw`、modified `2026-12-06T23:02:40.818Z`）とHQ master v42（Drive ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`、modified `2026-12-07T00:51:38.223Z`）を再取得。v29の既存商品条件は `naad33c3ea259` の¥980本文コピー型。v42の限定CLI検収記録も個別価格決裁・現任任命・note権限証跡にはならない。価格を¥30,000/¥50,000へ変更する承認証跡はこの2文書から取得できない。
+- B04 handoff v1（Drive ID `1Xs57HrDsMVycEZZUBPLVSNQ2lo3MDJ6F`）のコメント2件を確認。いずれも2026-11-27付の私的追補で、公開は `PUBLICATION_PENDING`、現owner/claimや購入者対応は未確認と明記。これは未解決状態の記録であり、現任者の任命、owner/claim receipt、編集権限付与receiptではない。B04 master v29とHQ master v42のコメントは0件。
+- 今回のDrive検索語は `B04価格決裁票`、`B04価格承認`、`B04現任責任者`、`naad33c3ea259 owner claim`、`B04編集権限`。結果は既存index/master/handoff等で、独立した要求原票を特定できなかった。Gmailでも直近7日を対象に価格・承認・責任者・claim、記事ID、B04添付を含む3検索を行い、一致メール0件・次ページなし。検索は接続範囲内の陰性結果であり、未接続媒体や別保管先に原票がないことの証明ではない。
+
+### 5要件の現在判定と必要原票
+
+| 要件 | 判定 | 次に必要な原票 |
+|---|---|---|
+| B04個別価格決裁票（¥30,000/¥50,000のいずれか） | **Not retrieved / UNKNOWN** | 商品版・提供範囲・選択価格・根拠・承認者・承認日・状態を結ぶB04固有の決裁票/approval receipt。既存¥980記事や別サービス比較は代用しない。 |
+| 価格承認者 | **Not retrieved / UNKNOWN** | 現行の価格権限表とB04個別決裁履歴。Drive資料のownerを承認者とみなさない。 |
+| 現任責任者 | **Not retrieved / UNKNOWN** | B04の氏名・責任範囲・発効日/有効期間がある現行任命receiptまたは商品責任者台帳。 |
+| owner/claim receipt | **Not retrieved / UNKNOWN** | `naad33c3ea259`、正規note account、現owner、claim範囲/期間、確認時刻を結ぶ媒体権限receipt。 |
+| 編集権限receipt | **Not retrieved / UNKNOWN** | 記事ID、編集者ID、許可範囲、有効期間、付与主体、確認日時を記録した記事単位の権限receipt。 |
+
+**前進:** HQ巡回587後の最新返却・現行master・handoffコメントを突合し、未取得のままの状態と既存¥980商品の区別を更新した。Drive/Gmailの今回検索でも上記原票は0件で、取得済みにできる項目はない。候補folder/資料のDrive owner情報は前回継続記録のとおりファイル保有metadataに限られ、決裁・現任担当・note権限の保管者とは確認されていない。実際の保管担当者・提示担当者名も未取得。
+
+STOP/HOLD50維持。B04限定解除の行使なし。対外送信・応募・投稿・納品なし。ChatGPT定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。推測補完なし。
+
+**やりのこしたことは？（巡回597）** B04の5つの正式原票、実保管担当者と提示担当者の氏名、原票ID/版/hash/locatorの取得。現接続資料では提示者を特定できず、外部照会も行っていない。
