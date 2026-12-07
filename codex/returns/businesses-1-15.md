@@ -17782,3 +17782,28 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT定
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期job変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得を推測で埋めていない。
 
 **やりのこしたことは？（巡回596）** B04の5項目の正式原票、実保管者・提示担当者、原票locatorの確認が残る。
+
+## 継続調査 — B04原票の保管者候補と取得停止点
+
+巡回596後の継続調査として、入手可能な保管者候補と連絡待ちの具体項目を追加確認した。自部門ref開始時先端は `b714c74f12227cb5de5660a4ea18c2aeaaffd2ba`（本部提示の巡回596 SHAと一致）。この追記は新たな巡回番号を付与せず、未解決5要件の取得経路を記録する。
+
+### 所在・持ち主候補の追加確認
+
+- 候補folder `AI事業Claude_1~15`（Drive ID `1eeNU2cijLwcTHSSQ8U7BF3WQjJQL3Va6`）、B04 master v29（`1Yh87B39KAuc06d_xR5U2nXWFZn8k_LgxbEJ6TezwClw`）、B04 handoff v1（`1Xs57HrDsMVycEZZUBPLVSNQ2lo3MDJ6F`）のDrive権限metadata上のownerは `hiroyu.hama@gmail.com`、表示名 `ha ma`。これはfolder/既存資料のDrive ownerであり、個別価格決裁票の保管者・価格承認者・現任商品責任者、またはnoteアカウントowner/claim者・編集権限付与者である証明ではない。
+- 候補folderの469項目を全ページの**一覧 metadata**で確認し、タイトルでB04資料を抽出。確認できたのはmaster、publication/onboarding、handoff、既存QA/候補ZIP等。決裁票、現任任命record、記事単位permission receiptの専用recordはタイトルから特定できなかった。全469件の本文を読んだとは扱わず、所在外にないとも断定しない。
+- 追加Drive検索（価格決裁票、承認者、現任責任者、記事 `naad33c3ea259` のowner/claim/edit permission）では独立した必要原票を取得できず。Gmailで同語句と記事IDを検索した5 queryも一致メール0件、ページ続きなし。これは検索可能範囲に限った陰性結果であり、他の保管先や未接続媒体の不存在証明ではない。
+- B04 master v29の既存offerは¥980の本文コピー型。HQ master v42最新追補はB04候補コードのLinux CLI受入を記録しつつ、既存v1.0.1/¥980を維持し、現owner/claim取得後を条件としている。いずれも¥30,000/¥50,000への変更承認原票ではない。
+
+### 5項目の現在地・止まり先
+
+| 項目 | 判定 | 次に必要な提示物 | 確認済みの窓口候補と未確定点 |
+|---|---|---|---|
+| B04個別価格決裁票 | **Not retrieved / UNKNOWN** | B04の商品版・提供範囲・選択価格・根拠・承認者・承認日・状態を記した決裁票/approval receipt | folder/資料のDrive owner `hiroyu.hama@gmail.com` に保管先を確認するのが候補。ただしownerが記録を所持・承認できる証拠は未取得。 |
+| 価格承認者 | **Not retrieved / UNKNOWN** | 現行価格権限表とB04個別決裁履歴receipt | 同上。Drive owner metadataから決裁者の氏名や権限を推測しない。 |
+| 現任責任者 | **Not retrieved / UNKNOWN** | B04担当氏名・職責・発効日/有効期間を記す有効な任命receipt/台帳 | HQ商品割当台帳の管理役割が候補だが、現担当・台帳管理者・提示者は未特定。 |
+| owner/claim receipt | **Not retrieved / UNKNOWN** | `naad33c3ea259`・正規note account・現owner・claim範囲/期間・確認日時を結ぶreceipt | noteアカウントowner/媒体権限管理役割が候補。Drive ownerとは別主体の可能性があり未確認。 |
+| 編集権限receipt | **Not retrieved / UNKNOWN** | 記事ID・編集者ID・権限範囲・期間・付与主体・確認日時を含むpermission receipt | noteアカウント権限管理役割が候補。付与者・提示者は未特定。 |
+
+**保留している次アクション案（未送信）:** Drive owner候補に、(1)各原票の有無、正式タイトル/ID/版/hash/locator、(2)記録ごとの現在の保管担当者名、(3)価格決裁者と現任商品責任者の任命/権限根拠、(4)記事owner/claimと編集権限のreceipt有無、(5)保管されていない場合の正しい原票管理役割・所在を確認する。外部照会は送信しておらず、候補ownerを原票の保管者・承認者と断定していない。
+
+既存制約を維持：STOP/HOLD50、外部送信・応募・投稿・納品なし、定期job変更なし、判定変更・PASS格上げなし。
