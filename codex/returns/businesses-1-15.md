@@ -19291,3 +19291,22 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側
 確認範囲は上記の新着資料と部門差分。既調査期間の検索を反復せず、¥980は表示価格として記録した。STOP・HOLD50維持。対外送信・照会・応募・投稿・納品、ChatGPT側定期ジョブの操作、価格・判定変更、PASS格上げはいずれも行っていない。
 
 **やりのこしたことは？（巡回645）** B04の5原票の取得、正式locator・保管／提示担当者・正規取得経路の特定、自部門P466のHQ側直接確認が残る。
+
+## 巡回646 — B04の新着原票の出現確認
+
+開始時に `git ls-remote` で実測した自部門先端 `cb25977bc13559b2fecfbe67e431f332ba52818d` は、巡回645の報告SHAとfetch結果に一致した。巡回645の返却本文を実読した。作業開始時にGit identityを `LPアトリエハマ <lpatorieham@gmail.com>` に設定した。最初のコミット前の `git log --show-signature` で前回commitのauthor・committerと暗号署名状態 `N` を確認した。
+
+巡回645完了（2026-12-07 22:22:42 JST）以降の新着を一度確認した。接続済みDriveのB04・記事IDに該当する更新は0件、Gmailの同期間の該当は0件（次頁なし）。巡回645から進んだHQ `1336a6aa2b8d2df977b01f693fc67c64882a41be`、Build `634b9d99cf951623c99e738a9ff605f1864570d8`、事業16–50 `1ff0da510e79e66f533b099da8875dfc9de18be3`、事業51–100 `7d9ba6c17e7cf9e539f8e28f2e69d5263a22fa4c`、商業 `d8a798a3aad7005a1dcf3433ec7b56b354094a83`、CORE `965af29f1f23a1640d828eab2aee9842adb83d41` の追加差分にも新しいB04固有原票ID・正式locator・権限付き担当者・受領receiptは見つからなかった。BuildのB04記載は巡回644の未取得状況の集約だった。既確認期間の検索や同じ検索の再実施は行っていない。
+
+| B04の確認項目 | 取得状況 |
+|---|---|
+| 個別価格決裁票 | Not retrieved / UNKNOWN |
+| 価格承認者 | Not retrieved / UNKNOWN |
+| 現任責任者 | Not retrieved / UNKNOWN |
+| owner/claim receipt | Not retrieved / UNKNOWN |
+| 編集権限receipt | Not retrieved / UNKNOWN |
+| 保管・提示担当者と正規取得経路 | Not identified / UNKNOWN |
+
+¥980は表示価格として記録した。価格決裁は未取得。STOP・HOLD50維持。対外送信・応募・投稿・納品、ChatGPT側定期ジョブ操作、価格・判定変更、PASS格上げは行っていない。
+
+**やりのこしたことは？（巡回646）** B04の5原票の取得と、正式locator・権限付き担当者・正規取得経路・受領receiptの確認が残る。
