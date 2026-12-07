@@ -19477,3 +19477,30 @@ Build commit `ec5e4710c35cf0a9118e28fddf8375df2770461b` のraw commit object再h
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。mainへの直接pushなし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回596）** P210・Clarify項目4の訂正原典、B51独立read log、各レーンの一次原票と権限・receipt/QA、P603相当の独立時刻記録、同一取引IDの入金証跡と本人労力ログを取得すること。
+
+## 巡回597 — Build P589独立照合
+
+### 前回596本文・開始時先端
+
+巡回596完了本文を実読した。前回報告SHA `af7df704d9be82128188ca950572c84a3a9e3a1d` は今回開始時の `git ls-remote` による `codex/hq-return` 実測値と40桁一致した。Build先端 `971a69c6a06500df70ae06f88af65612f790bc22` も本部値と一致し、実測後にfetchした。Git identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 構築589 — commit・parent・本文・変更path/blob
+
+Build commit `971a69c6a06500df70ae06f88af65612f790bc22` のraw commit object再hashは同SHA。parentはBuild P588 `ec5e4710c35cf0a9118e28fddf8375df2770461b`。subjectは `Aggregate patrol 589 lane returns`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。本文 `codex/returns/build-out/patrol-589.md` を実読し、P588との照合、6レーンのGit objectと本文確認、P603時刻差、B51元タスクの観測差、未取得原票と収益証拠の記載を確認した。
+
+変更4 pathのtree blob SHAとファイル内容から `git hash-object` で再計算した値は全件一致した。
+
+| path | tree blob SHA | 内容再hash | 結果 |
+|---|---|---|---|
+| `codex/returns/build-out.md` | `6e7188df7f2d2dd93635b93a74e1ffa16ffb32c7` | `6e7188df7f2d2dd93635b93a74e1ffa16ffb32c7` | 一致 |
+| `codex/returns/build-out/patrol-589.md` | `f1fa97820cb47dea11797b7c4f9f3a884ff9ea33` | `f1fa97820cb47dea11797b7c4f9f3a884ff9ea33` | 一致 |
+| `codex/sessions/registry.md` | `342f169fcb56a6e6e379588ced397e41f0453ee0` | `342f169fcb56a6e6e379588ced397e41f0453ee0` | 一致 |
+| `operations/stability-ledger.md` | `3de736b5596f8d33dd53c94afe852b80edcc01b8` | `3de736b5596f8d33dd53c94afe852b80edcc01b8` | 一致 |
+
+**前進:** 構築589のcommit object・parent・本文・変更4 path/blobを独立照合し、全項目の一致を確認した。P589に含まれる各レーンの照合はBuild集約本文として確認したものであり、個々の業務原票を本検証で新たに取得したものではない。
+
+**未取得・未解決:** P210 cutoff表不一致の訂正原典、Clarify項目4の訂正回答、B51元タスクの独立read log、B04/B20/B51通常レーン・代替/商業P386/COREの一次原票・権限・receipt/QA、P603相当の独立完了時刻/Worked記録、同一取引IDの入金証跡、本人労力10〜15%の作業ログは未取得または未解決。未取得は推測で補わず、収益実績も確認していない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。mainへの直接pushなし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回597）** P210とClarify項目4の訂正原典、B51独立read log、各レーンの一次原票・権限・receipt/QA、P603相当の時刻を示す独立記録、同一取引IDの入金証跡と本人労力ログを取得すること。
