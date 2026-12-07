@@ -18640,3 +18640,27 @@ v42には別の `U1:X151` / QA_NATIVE `P1332:Z1363` のFORMULA検収（30/30一�
 **前進・停止点:** 修正配備の判定を「claim未確認・範囲契約未確認のため不可」と明示した。各原典項目の取得状態は変わらずNot retrieved / UNKNOWN。照会は下書きまで・未送信。STOP/HOLD50維持、対外送信・応募・投稿・納品なし、ChatGPT定期ジョブ変更なし、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。
 
 **やりのこしたことは？（巡回619相当）** Custodian正式情報、canonical B20正本locator/revision/cutoffと承認key、U1/U2の正式原票・担当・権限・原本/receipt、同一取引IDの着金証跡は未取得。現実行責任者claimと配備権限の確認、候補式の範囲契約・許諾済み非本番検収が必要。613の当レーン独立原文がなく番号差は未解決。P210 cutoff表不一致とClarify項目4も未解決。照会は未送信。
+
+## 巡回620相当 — 最新HQ QAと事業20表示差の再確認
+
+- **開始時先端・巡回619本文の照合:** 開始時に `git ls-remote origin refs/heads/codex/businesses-16-50-return` で実測した先端は `9fa6f3100cb876e35a06ff6fd113d6b5ce9a8aa1`。指示文記載の巡回619報告SHAと一致し、fetch後の `FETCH_HEAD` も同じSHA。619完了本文を実読し、表示差は未修正、責任者claim未確認、他の原典項目はNot retrieved / UNKNOWN、613番号差は未解決だったことを確認した。開始時HEADの件名は `Record patrol 619 deployment gate review`、親は `3d02a15e5f8e62486bf58c3fa74b5e9af251d2bf`、author/committerはLPアトリエハマ <lpatorieham@gmail.com>、署名状態 `N`。作業用git identityも同名義に設定し確認した。
+- **最新HQ記録:** HQ MASTER DELTA v42（Drive ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`）を更新後の内容で再取得。metadata更新 `2026-12-07T06:35:38.165Z`、revision `AHj4eMSydXHUWxUyDkc0TYHt-yYEZjKgUaGakrXxQx-gst5NH6UB4zcj4_bhIsCzMjdxxiLlXdDgCxLvLXN7Pm237HqIINpuh7yHDHodWN0`、2,488段落。`custodian`、`台帳管理者`、`担当ID`の記載は見つからず、正式任命・権限・担当者情報の証拠にはならない。v42末尾の更新は16–50→HQ v101の開始日順・JST境界QAで、匿名投影40/40・UTC→JST境界6/6の合格を記録するが、実データ上の順序、実時計、owner claim、6列の本番修正配備を確認したものではない。
+- **隣接するv101記録:** `AI事業Claude_16~50｜MASTER_INDEX v101`（Drive ID `1fKklaRp8PBX467zDXI4qkqy1MWlSdFcZ`）を実読。本文は「現地owner/claim・配備版の新証拠は未取得」「研究権限内の既存非本番検収のみ」と明示する。事業20の待ち行列について匿名40/40と合成UTC→JST境界6/6を記録する一方、実時計・実入力の本番6列置換、異常系、owner claim、実行責任者は未確認。これは非本番QAの前進であり、現シートの本番表示差を直した証拠ではない。
+- **表示差の実シート再確認:** 「事業進捗ダッシュボード」（ID `1-GZKgzsssMqKcKkQQQM6GpXBkHB34zm5e6VyUdjajIw`、metadata modified `2026-12-06T02:48:37.294Z`）をCellDataで再読。入力345は386567の旧説明、346は取消済み・再予約未成立、347は388328/385015の返答期限確認行。進捗E15/U15は依然345由来の旧表示、AA15は0。入力グリッドは1,065行。MASTER_INDEX v61の候補式は入力2065行までを参照するため、現行グリッドとの範囲不一致が残る。候補式は非本番のままで、現シートに書き込まれていない。行345〜347は観測位置であり、承認済みB20 stable keyではない。
+- **配備判断:** 修正候補の本番配備は**不可・未承認**。現地owner/実行責任者のclaimと権限が未取得であり、v101は非本番QAのみ。さらに参照範囲2065行と実グリッド1065行の不一致も未解決。シート値・式を変更せず、修正を配備したとも扱わない。
+- **取得可否:** 今回参照したv42、v101、v61と実シートの範囲で、custodianの正式実名・担当ID・権限・照会経路、canonical locator/revision/cutoff、承認済みB20 row/keyとcrosswalk、U1/U2正式名称・期間・原票ID・格納先・取得担当/権限・原本/native export・receipt、同一取引IDによる入金証跡は引き続き **Not retrieved / UNKNOWN**。`U1:X151`はセル範囲であり原票IDではない。Drive所有者表示、匿名QA、別案件ログは代替証拠にしていない。
+- **613見出し番号差:** `bf8571451e927c63346ae4b2421c171e3eab2127` のGit件名・親・差分を再確認。件名は `Clarify patrol 612 sheet search scope`、変更は612検索補足であり、16–50レーンの独立した巡回613完了本文は今回の履歴・返却記録では確認できない。別レーンの613記録を転用できないため、番号差の訂正は不可、未解決のまま維持する。
+
+| 項目 | 620相当の判定 | 根拠・不足 |
+|---|---|---|
+| Custodian正式実名・担当ID・権限・照会経路 | Not retrieved / UNKNOWN | v42/v101に任命・現claimの原典なし。 |
+| Canonical locator/revision/cutoff | Not retrieved / UNKNOWN | シートID・セル位置は観測済みだが、承認正本・適用版/cutoffの原典なし。 |
+| B20 row/key・承認crosswalk | Not retrieved / UNKNOWN | 行345〜347を再確認したが、安定した承認key/crosswalkなし。 |
+| U1/U2原典・担当・権限・原本/receipt | Not retrieved / UNKNOWN | 当該source register、個別locator、担当割当、原本とreceiptなし。 |
+| 同一取引IDの受注から着金までの証跡 | Not retrieved / UNKNOWN | 入金原典なし。達成扱いにしない。 |
+| 345〜347→E15/U15修正配備 | 不可・未承認 | owner/実行責任者claimなし、非本番QAのみ、2065対1065行の範囲差が未解決。 |
+| 613見出し番号差 | 未解決・訂正不可 | 当レーンの独立613原文なし。 |
+
+**前進・停止点:** 新しいv42/v101の匿名・非本番QA状態と、実シート表示差が未修正のままという現状を区別して記録した。取得可否が変わる本番原典は得られず、custodian・canonical・B20・U1/U2はNot retrieved / UNKNOWNを維持。照会は下書きのみ・未送信。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、ChatGPT定期ジョブ変更なし、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4も未解決。
+
+**やりのこしたことは？（巡回620相当）** Custodian正式情報、canonical locator/revision/cutoff、承認済みB20 key、U1/U2原票・担当/権限・原本/receipt、同一取引IDの入金証跡は未取得。表示差の本番修正はowner claim・実行権限と参照範囲合意が得られるまで未配備。613見出し差、P210 cutoff表不一致、Clarify項目4も未解決。照会は未送信。
