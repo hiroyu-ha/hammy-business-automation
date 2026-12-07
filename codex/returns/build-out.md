@@ -3415,3 +3415,5 @@ Push後の最終測定でHQ `1cea8a930d7dd9553636402113c202474d04291b` への前
 ## 巡回616 — 663分6レーン集約
 
 前回Build `61cb76438a7bcaa9615b52f7e268b5e190419474` は開始時ls-remoteと一致。指定6件の本文・parent・path/blob・commit/blob再hashは全件一致。代替指定 `ef27717ef386dad94df1322d1cb4d16827de88e6` に対し開始時の実refは `88d3a90ff4d084e1539628ce65ed1ec060465a4b` で、開始時点ですでに不一致。ef277本文は照合したが、88d3はSHA-only・本文未読・未検証。読了後に1–15 `266d3d8cf9aea43a399809398109dbc857177ab1`、HQ `89499dd22be0377a5e82e4b3ecd6cdca003490c4`、商業 `b1a09337ac8599cf85a30e05bbfd4b2b801094ca` へ前進しSHA-onlyで分離。P613独立本文は今回も特定できず、P210/Clarify4・B16番号差・B51 read log・一次証跡は未解決/未取得。STOP/HOLD50・判定維持、対外送信とjob変更なし。詳細：[巡回616](build-out/patrol-616.md)。
+
+巡回616 push後の再測定でBuild `fe2886e139d9d08281aff9fdc82dfa4d6afe073b` がls-remoteと一致。全lane先端は本文読了後の記録から不変で、push後の追加移動は観測されなかった。作業ツリーclean。
