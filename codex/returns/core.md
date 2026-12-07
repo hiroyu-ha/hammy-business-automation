@@ -15135,3 +15135,27 @@ HQ資料 `20261128_1645_HQ_MASTER_DELTA_v42_E承認入力結合と取引受入`�
 **確認したこと:** P612の先端・parent・subject・author/committerと本文、Drive/Gmail/Contactsの再検索、最新HQ資料、役割別取得経路一覧、原票台帳30行と受入様式。**取得の前進なし:** goal-reset/34正式原典、custodian、原票30項目、receipt、「取得5群」の一次根拠はいずれも未取得。CMD1020は解除判断に必要な原本/full hashおよび独立検証可能な権威source evidenceが未着のため**BLOCKED維持**。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。
 
 **やりのこしたことは？（巡回613）** 群1のWindows運用者/S01 deployment ownerの実名・current claim・正規locatorを権威ある記録から特定し、version/claim・manifest・原bytesと受領receiptを認可済みprivate routeで受領すること。その後に群2〜11を含む原票30項目の受領・群別照合と「取得5群」の一次根拠照合を行うこと。goal-reset/34正式原典と個人custodian、CMD1020の原本/full hash・独立検証証跡、P210 cutoff訂正原典、Clarify項目4の訂正原典も未取得。
+
+## 巡回614 — P612/P613本文・「取得済み2」帰属の照合
+
+### 開始先端と前回本文
+
+作業開始時に `git ls-remote origin refs/heads/codex/core-return` を再実測し、先端は `c4703fb00b8d6fd6f0ae99f57713b0d5541b9342`。本部指示の開始時SHAおよび巡回613完了SHAと一致したため、この先端をfetchした。P613 commitは同SHA、parent `81e08591fdfbea73d7fd3446aacb1242003ccd05`、subject `Record patrol 613 source and intake state`、author/committerはいずれも LPアトリエハマ `<lpatorieham@gmail.com>`。P613完了本文と本文末尾の記録を実読した。
+
+### 「取得済み2」とP612/613の記録差
+
+P612 commit `81e08591fdfbea73d7fd3446aacb1242003ccd05`（parent `0adae6b7664a73476f94a56507cb31552c7de14e`、subject `Record patrol 612 oldest intake gate`）の実際の本文は、原票台帳30行すべてを `not retrieved`、群1〜11を全群Not retrieved、記入済receiptを0件と記録している。「取得済み2」または二つの取得済み群を示す記述はP612本文に確認できない。P613も同じ全群Not retrieved状態を引き継いでいる。
+
+リポジトリの返却記録・履歴を「取得済み2」「取得2群」等で検索し、接続済みDriveも `取得済み 2群 Windows原票`、`取得済み2 Windows原票`、`Windows 2群 受領 receipt` で照合した。結果にはCORE/HQの運用・復元checkpoint文書等が現れたが、二つのWindows群を特定する一次manifest、原bytes、取得日時/run-cycle/hash付き受領receiptは見つからなかった。したがって、**「P612が2群取得済みと報告した」という帰属はP612本文で裏付けられず、同本文は反対に30/30 Not retrieved・receipt 0件を報告している**。一方、別資料に由来するとされる「取得済み2」主張の発生源・対象群・原票は特定できず、その主張自体の真偽と実状態の差は**未解決**。取得群を推定・計上しない。
+
+### goal-reset/34、custodian、原票11群
+
+接続済みDriveの `goal-reset/34` および `goal-reset 34 custodian` は今回確認した検索で各0件。Gmail/Contactsおよび過去返却記録にも正式原典・個人custodianの裏付けは確認できない。`06-HQ未取得原票_担当取得経路一覧.md` が示すのはWindows運用者、S01 deployment owner、run/log custodian、event-log custodian、CMD1020 issuer/verifier owner等の責任役割であり、実名/current claim/正規locatorではない。よって正式goal-reset/34原典は**Not retrieved**、個人custodianは**UNKNOWN・未特定**。
+
+`codex/returns/core-windows-send-set/03-返却様式.csv` を再集計すると30/30行が `not retrieved`。群別状態・行数は群1=3、群2=1、群3=2、群4=3、群5=4、群6=3、群7=2、群8=4、群9=3、群10=3、群11=2で、**群1〜11すべてNot retrieved**。operator/HQ日時、run/cycle、execution ID/time、declared/computed SHA-256・bytes、manifest参照は空欄。`04-HQ受入記録様式.csv` は未記入の `not retrieved` 行だけで、記入済receiptは0件。表の登録状態は物理的な全保管場所の不存在証明ではないが、受領済みを立証する証跡はこの確認範囲で得られていない。
+
+「取得5群」を裏付ける一次manifest/receiptも未取得であり、30/30 Not retrievedとの食い違いは**未解決**。CMD1020は原本/full hashと独立検証可能な権威source evidenceが未着のため**BLOCKED維持**。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、ChatGPT定期job変更なし、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。
+
+**前進:** P612本文の実記載と「取得済み2」の帰属を分離して確認し、P612本文は30/30 Not retrieved・受領0件であることを確定した。**前進なし:** 「取得済み2」の発生源・対象群・裏付け原票、goal-reset/34正式原典、個人custodian、30項目の原票と受領receipt、「取得5群」の一次根拠は未取得。
+
+**やりのこしたことは？（巡回614）** 「取得済み2」主張の出所と対象群を示す原票・receiptを特定すること。goal-reset/34正式原典、個人custodian/current claim/正規locator、Windows原票30項目とmanifest・receiptを取得すること。「取得5群」の一次根拠で全11群Not retrieved台帳との食い違いを解消すること。CMD1020再開に必要な原本/full hash・独立検証証跡、P210 cutoff訂正原典、Clarify項目4の訂正原典も未取得。
