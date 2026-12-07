@@ -15770,3 +15770,59 @@ CMD1020は原本/full hashと独立検証可能な権威source evidenceが未取
 **前進:** 巡回639本文と開始先端を照合し、接続済みDrive/Gmail/Contacts、Git tree、30行と受入様式を再確認した。**取得・解消の前進なし:** 正式原典、個人custodian、Windows原票・receipt、取得主張の一次証跡は未取得。
 
 **やりのこしたことは？（巡回641）** goal-reset/34正式原典および個人custodian/current claim/正規locatorの取得。Windows原票30項目を権威ある担当者から認可済み経路で受領し、UTC取得/受領時刻・run/cycle・hash/bytes・manifest trust付きreceiptを作成すること。「取得済み2」「取得5群」の発生源と対象群を示す一次証跡を得て食い違いを解消すること。CMD1020再開に必要な原本/full hash・独立検証証跡も未取得。
+
+## 巡回641 — CORE基盤原典・Windows原票30行の取得状態再確認
+
+### 開始先端・巡回640本文
+
+開始時の `git ls-remote origin refs/heads/codex/core-return` は `64e998c97d39400739aeed6d19fb5e50e0fa676e`。指示記載の開始時SHAと一致し、同先端をfetchした。巡回640完了本文をHEADから実読し、本記録直前のHEADは同SHA、parent `5fbb5fc8f228348aa3919ff5b2a5e35678e9977d`、subject `Record patrol 640 evidence status`、author/committer `LPアトリエハマ <lpatorieham@gmail.com>` と確認した。
+
+### goal-reset/34・custodian・取得数主張
+
+接続済みDriveで `goal-reset/34` と `goal-reset 34` を検索し、いずれも0件。Gmail完全一致検索 `"取得済み2"`、`"取得5群"`、`"goal-reset/34"` は各0件。Contactsの `Windows原票 custodian` も0件。Driveの「取得済み2 Windows原票」「取得5群 Windows 原票」検索には既存CORE/HQ資料が表示されたため、内容を確認した。`HQ_HANDOFF_CORE_v34_20261128_現地ACK版特定`（Drive ID `1jZ1rzC7lTPSsUKU4ud90UfLUIASJcW-sINcPEWAmIlc`）および `CORE_MASTER_INDEX_v34_20261128_現地ACK版特定`（Drive ID `1BrpchFKp1W1RZNs2oX1LQLAfMwRpYWWL42OINSQflBA`）はCORE/HQ v34の履歴・運用記録であり、名称・内容とも `goal-reset/34` の正式定義とは確認できない。履歴文書にはCMD1020 rev3のDrive取得・報告hash記載もあるが、これは30行のWindows原票受領receipt、担当者の現行claim、独立検証記録を構成しない。該当する一次manifest/receiptを確認できず、「取得済み2」「取得5群」の主張は **一次証跡未確認／UNKNOWN**、差異は **未解決**。個人custodian、current claim、正規locatorは **UNKNOWN**。検索対象外の不存在までは断定しない。
+
+### Windows原票11群・30行（台帳行別）
+
+`03-返却様式.csv` の30データ行を再読し、各行の `intake_status` と取得日時・run/cycle・execution・hash/bytes・manifest trust欄を個別確認した。全行の状態は `not retrieved` で、これらの証跡欄も空欄。
+
+| 台帳行 | 群 | 原票レコード | 状態 |
+|---:|---:|---|---|
+| 1 | 1 | S01 current version/claim record | not retrieved |
+| 2 | 1 | S01 deployed file manifest | not retrieved |
+| 3 | 1 | S01 deployed file — duplicate one row per file | not retrieved |
+| 4 | 2 | stage0_runs.jsonl original covering natural cycle 1 and 2 | not retrieved |
+| 5 | 3 | System native channel export (.evtx) | not retrieved |
+| 6 | 3 | Application native channel export (.evtx) | not retrieved |
+| 7 | 4 | verify issues original text | not retrieved |
+| 8 | 4 | collection JSON original | not retrieved |
+| 9 | 4 | event/Action evidence original | not retrieved |
+| 10 | 5 | queue data for failure t | not retrieved |
+| 11 | 5 | full queue traceback for same run | not retrieved |
+| 12 | 5 | deployed queue source for same run | not retrieved |
+| 13 | 5 | queue schema | not retrieved |
+| 14 | 6 | receiver verifier source | not retrieved |
+| 15 | 6 | receiver deployed version record | not retrieved |
+| 16 | 6 | issuer refusal execution log | not retrieved |
+| 17 | 7 | CMD1020 rev3 local full-hash record | not retrieved |
+| 18 | 7 | CMD1020 rev3 original bytes — only if private transfer is authorized | not retrieved |
+| 19 | 8 | CMD2342 current original bytes | not retrieved |
+| 20 | 8 | CMD2342 issuer hash record | not retrieved |
+| 21 | 8 | CMD2342 issuer-defined body bytes | not retrieved |
+| 22 | 8 | CMD2342 byte-boundary/heading-exception source record | not retrieved |
+| 23 | 9 | S01 current claim/owner source record | not retrieved |
+| 24 | 9 | queue current claim/owner source record | not retrieved |
+| 25 | 9 | receiver current claim/owner source record | not retrieved |
+| 26 | 10 | FLEET snapshot used for mapping | not retrieved |
+| 27 | 10 | FLEET-to-job/process mapping | not retrieved |
+| 28 | 10 | authoritative mapping support record | not retrieved |
+| 29 | 11 | operator per-file manifest | not retrieved |
+| 30 | 11 | independent manifest trust anchor (signature/digest/ref) | not retrieved |
+
+行別結果: 30/30 `Not retrieved`。群別行数: 1=3, 2=1, 3=2, 4=3, 5=4, 6=3, 7=2, 8=4, 9=3, 10=3, 11=2。取得/受領UTC、run/cycle ID・status、execution ID/time、declared/computed SHA-256・bytes、manifest trust referenceは全行空欄（all_blank=True; all_nr=True）。台帳SHA-256 `101100b478c98698c1795ac888f5c5bdd296697a980031c9330fcd5a00cdb929`。
+`04-HQ受入記録様式.csv` は雛形データ行 1 行で記入済receipt 0件。SHA-256 `80101c2255a987fbc8a5f524d27f4a6d2123b8f671d95d8a76e4c9aa4cae7a6b`。要求仕様／operator packやDrive内の歴史的CMD1020コピーは、この11群の取得receiptの代用にしない。
+
+CMD1020は原本/full hashの対象同一性と独立検証可能な権威source evidenceが揃っていないため **BLOCKED維持**。STOP・HOLD50維持。外部送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**前進:** 巡回640本文との先端照合、Drive/Gmail/Contactsの再検索、Drive上の関連CORE/HQ v34文書2件の内容確認、30行それぞれの状態再確認を記録した。**取得または不一致解消の前進なし:** goal-reset/34正式原典、個人custodian、Windows原票・receipt、および「取得済み2」「取得5群」の一次証跡はいずれも確定できなかった。
+
+**やりのこしたことは？（巡回642）** goal-reset/34正式原典および個人custodian/current claim/正規locatorを権威ある出典で確認すること。Windows原票30項目を既存権限・認可済み経路で受領し、取得UTC、run/cycle、hash/bytes、trusted manifestとreceiptを記録すること。「取得済み2」「取得5群」の発生源と対象群を示す一次証跡を得て差異を解消すること。CMD1020再開に必要な原本/full hash・独立検証証跡も未取得。
