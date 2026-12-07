@@ -20048,3 +20048,30 @@ Buildのfirst-parent列は `28fb0dfc...` → `b0b98ad...` → `eb2d7409...` → 
 **やりのこしたことは？（巡回616）** P608後に進んだlane refをSHA-onlyで分離する。eb2の画面capture/通信原記録、P210・Clarify項目4・P386・P613の原典、B51独立read log、各lane業務原票・権限・receipt/QA、同一取引IDの入金・本人労力証跡を取得する。
 
 P608本文の実読後に実測した後着ref：事業16–50 `a6fecb7aaac656f7eb4646f3b3d22229391e4f9f`、B51代替 `200e3a4ef4d02c22f9d7b193b8b3959d5022dfdd`、事業1–15 `a1a95e2e969368860f8539077cdf8a5d572de431`。いずれもSHAのみ観測し、本文/object未検証で次巡回へ分離。Build `a4a81c8ec76d83132ecce8a0e7b2ad8580a7b136` とHQ `1cea8a930d7dd9553636402113c202474d04291b` はこの再測定時点で不変。
+
+## 巡回617 — Build P609独立照合
+
+### 前回616本文・開始時先端
+
+巡回616完了本文を本ファイルから実読した。前回報告SHA `34643c142ef9391005b18e69c5c53d96ddf9bb70` は開始時 `git ls-remote` の `codex/hq-return` 実測値と一致。開始時Build先端 `e4ad2b9ade7ed2bd5e1b533e72399fc7bed22b66` は指示記載値と一致し、実測後にHQとBuildをfetchした。作業identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 構築609 — object・parent・本文・path/blob
+
+Build commit `e4ad2b9ade7ed2bd5e1b533e72399fc7bed22b66` のraw commit object再hashは同SHA。parentは `a4a81c8ec76d83132ecce8a0e7b2ad8580a7b136`、subjectは `Aggregate patrol 609 lane verification`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。本文 `codex/returns/build-out/patrol-609.md` を実読し、巡回608完了本文と開始時Build先端の一致、cutoff対象6レーンの照合と後着分の区分、未取得状態を確認した。変更4ファイルのtree blob SHAとcommitから抽出した内容のblob再hashはすべて一致した。
+
+| path | tree blob SHA | 内容再hash | 結果 |
+|---|---|---|---|
+| `codex/returns/build-out.md` | `55aaf043c10c772fda5ff23507f7211756053980` | `55aaf043c10c772fda5ff23507f7211756053980` | 一致 |
+| `codex/returns/build-out/patrol-609.md` | `24243cfdfecc8725c837ab641f10d5c6075f4141` | `24243cfdfecc8725c837ab641f10d5c6075f4141` | 一致 |
+| `codex/sessions/registry.md` | `228856611614f636e586402813466e150b74c65a` | `228856611614f636e586402813466e150b74c65a` | 一致 |
+| `operations/stability-ledger.md` | `94d597ff7ff917bedc43fd08341f2aacf280fca9` | `94d597ff7ff917bedc43fd08341f2aacf280fca9` | 一致 |
+
+P609本文のeb2d7409出所記載は前回616で確認したGit上のcommit lineageと整合し、外部画面capture・通信原記録がNot retrievedである区分も維持している。今回のBuild検証は各laneに記載された業務証跡を独立に受領したことを意味しない。
+
+**判定:** 構築609のcommit object・parent・本文・変更4ファイルblob再hashは全件一致。
+
+**未取得・未解決（Not retrieved/UNKNOWN）:** P210 cutoff表不一致、Clarify項目4の訂正原典、B04 5原票と担当者、事業20 key/crosswalk・U1/U2原票、商業P386承認一覧・対象別証拠、CORE Windows原票30行/11群・receipt、B51元タスク独立read log、各レーンの業務権限・receipt/QA、同一取引ID入金および本人労力証跡は未取得または未解決。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期job変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回617）** P210・Clarify項目4・B04・P386・P613・CORE・B51の原典と業務証跡、同一取引IDの入金および本人労力証跡を取得する。eb2d7409に関する画面capture・通信原記録は未取得。巡回609読了後に進んだHQ・事業1–15・商業・CORE refはSHAのみ確認し、本文未読・未検証として分離する。
+
+巡回609本文の読了後に再測定した時点で、HQ `34643c142ef9391005b18e69c5c53d96ddf9bb70` とBuild `e4ad2b9ade7ed2bd5e1b533e72399fc7bed22b66` は開始値から不変。事業1–15 `d572899052e76f08371727962d6e4e11ea8dae1c`、商業 `e3fff9fb3a1951f3fbe62fe63478176c025ea897`、CORE `5fbb5fc8f228348aa3919ff5b2a5e35678e9977d` の3refは後着としてSHAのみ観測、本文・object未検証。事業16–50 `a6fecb7aaac656f7eb4646f3b3d22229391e4f9f` とB51代替 `200e3a4ef4d02c22f9d7b193b8b3959d5022dfdd` は変化なし。
