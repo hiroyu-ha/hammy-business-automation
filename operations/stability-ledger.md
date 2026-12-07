@@ -3146,3 +3146,4 @@ Read-only Git evidence reconciliation for six lane returns completed; raw commit
 ## Build aggregation boundary — Patrol 619 (2026-12-07)
 
 Read-only Git reconciliation verified six lane completions plus six late refs; commit and blob rehashes matched. B51 alternate prior late commit and its newer start cutoff were both checked. After reading, B1–15 `606e869f265fba128955eded75a069f39a635454` and Commercial `dfcd9d6def5951ee4b6f3e2048d7919b8c75655b` advanced; SHA-only/unread/unverified and not stability evidence. P613 independent Build body and operational primary evidence remain unresolved. STOP/HOLD50 maintained; no external send, job mutation, verdict change, or PASS promotion. Details: `codex/returns/build-out/patrol-619.md`.
+巡回619の初回push後にHQ、事業16–50、CORE refが進行。SHA-onlyで本文未読・未検証。安定性証拠に数えない。

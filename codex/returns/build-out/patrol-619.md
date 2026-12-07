@@ -52,6 +52,8 @@ Build全履歴の `patrol 613` subject検索を再実施。実在するBuild側c
 
 本文照合後の `git ls-remote` で事業1–15は `606e869f265fba128955eded75a069f39a635454`、商業は `dfcd9d6def5951ee4b6f3e2048d7919b8c75655b` へ前進。SHAのみ観測し本文未読・未検証として次巡回に分離する。Buildは開始時 `7b9feba62e34114bf128c3c5c6c7d83811cf8944` のまま。HQ、事業16–50、B51代替、COREも今回の測定ではそれぞれ開始cutoffの値から移動なし。
 
+初回push後の追加 `git ls-remote` でHQ `ce5a62824c87847f991252fbd97a0d13da9b54b6`、事業16–50 `cab00b3e47b8d84a3576fb288b489a8e0845c330`、CORE `d538f7d2086e4bae523e34310ab77b89d5ce8f6a` へ前進を観測した。SHAのみ・本文未読・未検証として分離する。直前のpush後cutoff以降の移動であり、本報告の本文照合対象に含めない。Buildは `e39ba389693bc57da07d3441b9122e5fd4634fd8`。
+
 STOP/HOLD50維持。対外送信・応募・投稿・納品なし。定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得を推測で補っていない。
 
 ### やりのこしたことは？
@@ -60,3 +62,4 @@ STOP/HOLD50維持。対外送信・応募・投稿・納品なし。定期jobの
 - P210 cutoff表不一致、Clarify項目4、B16 P613番号差の原典取得。
 - B51元タスク独立read log、各laneの原票・権限・receipt/QA・同一取引ID入金・本人労力の一次証拠取得。
 - 読了後に進んだ事業1–15 `606e869f265fba128955eded75a069f39a635454` と商業 `dfcd9d6def5951ee4b6f3e2048d7919b8c75655b` の本文照合。
+- 初回push後に進んだHQ `ce5a62824c87847f991252fbd97a0d13da9b54b6`、事業16–50 `cab00b3e47b8d84a3576fb288b489a8e0845c330`、CORE `d538f7d2086e4bae523e34310ab77b89d5ce8f6a` の本文照合。
