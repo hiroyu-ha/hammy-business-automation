@@ -15574,3 +15574,25 @@ CMD1020は原本/full hashおよび独立検証可能な権威source evidenceが
 **前進:** 巡回630本文と先端を照合し、接続済みDrive/Gmail/Contactsを再検索、CSV30行の状態・受入様式・要求定義blobを再検証した。**取得・解消の前進なし:** 正式原典、個人custodian、Windows原票・receipt、「取得済み2」「取得5群」の一次証跡は未取得。
 
 **やりのこしたことは？（巡回632）** goal-reset/34正式原典と個人custodian/current claim/正規locatorの取得。Windows原票30項目の原本・manifest・UTC取得/受領時刻・run/cycle・hash/bytes付きreceiptの取得。「取得済み2」「取得5群」の主張元と対象群を示す一次証跡を確保し、全11群Not retrievedとの不一致を解消すること。CMD1020の再開に必要な原本/full hash・独立検証証跡も未取得。
+
+## 巡回632 — CORE基盤証跡の取得状態
+
+### 開始先端・巡回631本文
+
+開始時の git ls-remote origin refs/heads/codex/core-return は 8bea9b04a61bb1fe770bb2bc6cfa51d4ebf1d8c7 で、指示記載の開始時SHAと一致したためfetchした。巡回631完了本文を実読した。HEADは同SHA、parent 586d4086bf612ae7fb8ad094aacc304ae2702169、subject Record patrol 631 evidence status、author/committerは LPアトリエハマ <lpatorieham@gmail.com>。631の結論を現行tree、取得台帳、接続済み検索結果と照合した。
+
+### goal-reset/34・custodian・取得主張
+
+今回の接続済みDrive完全一致 goal-reset/34 は0件。取得済み2 Windows原票 と 取得5群 Windows 原票 のDrive検索は各5件を返したが、確認できた結果文書はCORE/HQ運用・checkpoint資料であり、対象群と原bytes/hash・取得時刻/run-cycleを結ぶ一次manifestまたはreceiptではなかった。Gmail完全一致検索「取得済み2」「取得5群」「goal-reset/34」は各0件、Contacts「Windows原票 custodian」は0件。現行Git treeの名前検索でも該当する正式原典は見つからなかった。今回確認した範囲でgoal-reset/34正式原典は **Not retrieved**、個人custodian/current claim/正規locatorは **UNKNOWN・未特定**。「取得済み2」「取得5群」の一次証跡は **未確認・UNKNOWN**であり、取得実績として計上しない。未検索の保管場所における不存在は断定しない。
+
+### Windows原票11群・30行
+
+03-返却様式.csvの30データ行を再読した結果、行番号1から30まで全行の intake_status は not retrieved。行ごとの対応は巡回630記録の表を参照。群別の行範囲と状態は、群1=1–3行 Not retrieved、群2=4行 Not retrieved、群3=5–6行 Not retrieved、群4=7–9行 Not retrieved、群5=10–13行 Not retrieved、群6=14–16行 Not retrieved、群7=17–18行 Not retrieved、群8=19–22行 Not retrieved、群9=23–25行 Not retrieved、群10=26–28行 Not retrieved、群11=29–30行 Not retrieved。30/30行・全11群未取得で、取得日時、run/cycle、execution ID/time、declared/computed hash/bytes、manifest trust referenceは空欄のまま。台帳SHA-256は 101100b478c98698c1795ac888f5c5bdd296697a980031c9330fcd5a00cdb929。
+
+04-HQ受入記録様式.csv は空様式1行、記入済みreceipt 0件（SHA-256 80101c2255a987fbc8a5f524d27f4a6d2123b8f671d95d8a76e4c9aa4cae7a6b）。README上も11群の原票未到着、実機作業・送付未実施。windows-operator-packの要求定義blob 9123175be6729ba9072c14ee97a1dd14d8a4828c は提出仕様を示すだけで実原票受領を示さない。したがって「取得済み2」「取得5群」と台帳の不一致は **未解決**。
+
+CMD1020は原本/full hashと独立検証可能な権威source evidenceが未取得のため **BLOCKED維持**。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。
+
+**前進:** 巡回631本文と開始先端を照合し、接続済みDrive/Gmail/Contacts、現行tree、30行台帳およびreceipt様式の状態を再確認した。**取得・解消の前進なし:** 正式原典、個人custodian、Windows原票・記入済receipt、「取得済み2」「取得5群」の一次証跡は未取得。
+
+**やりのこしたことは？（巡回633）** goal-reset/34正式原典と個人custodian/current claim/正規locatorを取得すること。Windows原票30項目を権威ある担当者から認可済み経路で受け取り、日時/run-cycle/hash/bytes付きreceiptを作ること。「取得済み2」「取得5群」の一次証跡を取得して不一致を解消すること。CMD1020再開に必要な原本/full hash・独立検証証跡も未取得。
