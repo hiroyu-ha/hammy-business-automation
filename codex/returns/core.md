@@ -15363,3 +15363,23 @@ CMD1020は原本/full hashと独立検証可能な権威source evidenceが未取
 **前進:** 巡回622本文・実測先端を照合し、Drive/Gmail/Contactsの検索と30行台帳・receipt様式の再集計を完了。**取得・解消の前進なし:** 正式原典、custodian、原票、receipt、「取得済み2」「取得5群」の一次証跡は未取得。
 
 **やりのこしたことは？（巡回623）** goal-reset/34正式原典、custodian/current claim/正規locator、Windows原票30項目の原bytes/manifest/受領日時/run-cycle/hash付きreceiptを取得すること。「取得済み2」「取得5群」の主張元・対象群を示す一次記録を取得し台帳と照合すること。CMD1020再開に必要な原本/full hash・独立検証証跡も未取得。
+
+## 巡回624 — 基盤原典・Windows原票と取得数主張の再照合
+
+### 開始先端と巡回623完了本文
+
+開始時の `git ls-remote origin refs/heads/codex/core-return` は `dc8e5ebd5a491a3a4028dd0e7851aa15579dbed3` で、指示記載値および前回623完了SHAと一致したためfetchした。HEADは同SHA、parent `0ef4b59e41859f3c85cd560c3168756861db70fb`、subject `Record patrol 623 evidence status`、author/committerは LPアトリエハマ `<lpatorieham@gmail.com>`。P623完了本文を実読し、前回の確認範囲・結論と照合した。
+
+### goal-reset/34、custodian、一次証跡
+
+今回の接続済みDrive検索 `goal-reset/34` は0件。`取得済み2 Windows原票` と `取得5群 Windows 原票` は各20件を返したが、上位のCORE/HQ運用・checkpoint文書を開いて確認した範囲で、goal-reset/34正式原典、custodian、取得群を特定する一次manifest、原bytes/hashまたは受領receiptは確認できなかった。Gmail完全一致 `"取得済み2"`、`"取得5群"`、`"goal-reset/34"` は各0件。Contacts `Windows原票 custodian` は0件。したがって、接続済み検索の範囲でgoal-reset/34正式原典は**Not retrieved**、個人custodian/current claim/正規locatorは**UNKNOWN・未特定**。「取得済み2」「取得5群」の出所・対象群・実取得を示す一次証跡は**未確認・UNKNOWN**。取得群には計上せず、検索範囲外の不存在も断定しない。
+
+### Windows原票11群・30行
+
+`codex/returns/core-windows-send-set/03-返却様式.csv` の再集計は30/30行 `not retrieved`。群別内訳は群1=3、群2=1、群3=2、群4=3、群5=4、群6=3、群7=2、群8=4、群9=3、群10=3、群11=2。全11群Not retrieved。operator/HQ取得受領日時、run/cycle、execution ID/time、declared/computed SHA-256・bytes、manifest trust参照は空欄。`04-HQ受入記録様式.csv` は未記入様式1行で、実質記入済receiptは0件。P623の台帳結果と一致し、新規受領は確認できない。「取得済み2」「取得5群」との食い違いは未解決のまま。
+
+CMD1020は原本/full hash・独立検証可能な権威source evidenceが未取得のため**BLOCKED維持**。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4も未解決のまま。
+
+**前進:** P623本文、接続済みDrive/Gmail/Contacts検索、Driveから返った運用文書の本文、および30行台帳・receipt様式を照合し、取得可否の現状を記録した。**取得・解消の前進なし:** goal-reset/34正式原典、custodian、Windows原票・receipt、「取得済み2」「取得5群」の一次証跡は未取得。
+
+**やりのこしたことは？（巡回624）** goal-reset/34正式原典とcustodian/current claim/正規locatorを取得すること。Windows原票30項目の原bytes・manifest・受領日時/run-cycle/hash付きreceiptを受領すること。「取得済み2」「取得5群」の主張元と対象群を示す一次証跡を取得し、台帳との差を解消すること。CMD1020再開に必要な原本/full hash・独立検証証跡も未取得。
