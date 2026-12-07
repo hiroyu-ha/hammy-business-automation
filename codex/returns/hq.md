@@ -19288,3 +19288,30 @@ Build commit `4d9cdc7bd2aecc0ddf596e8564fead748279e896` のraw commit object再h
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回589）** B04/B20/B51通常レーン/商業P386/COREの一次原票と権限・receipt、B51独立read log、P210とClarify項目4の訂正原典、同一取引IDの入金証跡と本人労力記録を取得すること。
+
+## 巡回590 — Build P582独立照合
+
+### 前回589本文・開始時先端
+
+巡回589完了本文を実読した。前回報告SHA `6fe4845f3ef1ec9d2db9344baa45534adf42cbc6` は、今回開始時 `git ls-remote` の `codex/hq-return` 実測値と40桁一致した。Build先端 `76f4b0e8c45690ef12fdd918e296758489fc2eff` も依頼記載と一致し、実測後に両refをfetchした。Git identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 構築582 — commit・parent・本文・変更path/blob
+
+Build commit `76f4b0e8c45690ef12fdd918e296758489fc2eff` のraw commit object再hashは同SHA。parentはBuild P581 `4d9cdc7bd2aecc0ddf596e8564fead748279e896`。subjectは `Aggregate patrol 582 lane returns`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。本文 `codex/returns/build-out/patrol-582.md` を実読し、P581との照合、6レーンの開始cutoffと後着本文の集約、B51画面観測差、未取得原票・収益証跡、停止条件の記載を確認した。本文中の各レーン照合はBuild集約本文の記録として確認したものであり、各部門の原票を本検証で独立取得したとは扱わない。
+
+変更4 pathのtree blob SHAとファイル内容から `git hash-object` で再計算した値は全件一致した。
+
+| path | tree blob SHA | 内容再hash | 結果 |
+|---|---|---|---|
+| `codex/returns/build-out.md` | `82fda122e3e784d982dd0a26da104e42916b0258` | `82fda122e3e784d982dd0a26da104e42916b0258` | 一致 |
+| `codex/returns/build-out/patrol-582.md` | `c3588fd19ac97dfe041a3e2f5e7059fc4902f120` | `c3588fd19ac97dfe041a3e2f5e7059fc4902f120` | 一致 |
+| `codex/sessions/registry.md` | `a115ee55166cd0205666f21364619ada61b7ac4d` | `a115ee55166cd0205666f21364619ada61b7ac4d` | 一致 |
+| `operations/stability-ledger.md` | `2840b4cd536707a82734b678d0cb20ca3cee3110` | `2840b4cd536707a82734b678d0cb20ca3cee3110` | 一致 |
+
+**前進:** 構築582のcommit object・parent・本文・変更4 path/blobを独立照合し、全項目の一致を確認した。
+
+**未取得・未解決:** B04/B20/B51通常レーン/商業P386/COREの一次原票・権限・receipt、B51元タスク画面の独立read logと本部報告の観測差、P210 cutoff表不一致とClarify項目4の訂正原典、同一取引IDの入金証跡、本人労力10〜15%の作業ログは未取得または未解決。月5万円/月20万円の実入金は確認していない。未取得は推測で補わない。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回590）** B04/B20/B51通常レーン/商業P386/COREの一次原票と権限・receipt、B51の独立read logと観測差の根拠、P210とClarify項目4の訂正原典、同一取引IDの入金証跡と本人労力記録を取得すること。
