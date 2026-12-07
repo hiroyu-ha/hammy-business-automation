@@ -3139,3 +3139,5 @@ Further post-push ls-remote observed B1–15 `3bde16d00fc510eb582c23283532171ca9
 ## Build aggregation boundary — Patrol 618 (2026-12-07)
 
 Read-only Git evidence reconciliation for six lane returns completed; raw commit and blob rehashes matched. Post-read B51 alternate `821a22ea7db07ae193b9eb0a7f5e309af90f22db` and commercial `be12175f0e18d5285cd2c579487833153442f3ec` are SHA-only/unread/unverified, not stability evidence. No job configuration was inspected or changed in this patrol. STOP/HOLD50 remain; no external send, verdict change, or PASS promotion. P210/Clarify4 and primary operational evidence remain unresolved. Details: `codex/returns/build-out/patrol-618.md`.
+
+巡回618の初回push後にHQ、事業1–15、CORE refのSHA前進を観測。3件ともSHA-onlyで、本文未読・未検証。運用安定性の証跡としては扱わない。

@@ -4801,3 +4801,5 @@ A subsequent Patrol 617 ls-remote observed B1–15 advance to `81da93a4d202a048f
 ## 巡回618 evidence boundary — 2026-12-07 JST
 
 665分のHQ `7a9cbc59eb958872544b8897acebf43ce7f9198a`、事業1–15 `81da93a4d202a048f1ad1cfa9dbfe575b39d574a`、事業16–50 `06a4373b9dd8571e84e42faa468dab904c885a94`、B51代替 `5e3c67b4160c7ff58958516d9de3b1b1f8a32a20`、商業 `f205831691df2075fd3a1bc6d61a3bb570a31de2`、CORE `e9316378d5f5aa825c090c0c376754d34805d7a5` は、本文・parent・path/blob・commit/blob再hashが全件一致。P617後着SHA-only 5件（HQ、事業1–15、代替、商業、CORE）を本文照合済み。P613独立Build本文/SHAは未解決。読了後のB51代替 `821a22ea7db07ae193b9eb0a7f5e309af90f22db` と商業 `be12175f0e18d5285cd2c579487833153442f3ec` はSHA-only・未読・未検証。P210/Clarify4、B16番号差、B51 read log、原票/権限/receipt/入金/労力証拠は未解決またはNot retrieved/UNKNOWN。STOP/HOLD50維持、外部送信/job変更/判定変更/PASS格上げなし。詳細 `../codex/returns/build-out/patrol-618.md`。
+
+巡回618の初回push後測定ではHQ `5aa4120e1fcebf5f6c1fdf631f7016fad1c4c919`、事業1–15 `82d62b8231b5ec43df4f1a1840b6cf827f80798c`、CORE `73974a8a3389e6cc6ce7389638352ee781a62047` へ追加前進。SHA-only/unread/unverifiedで分離し、次巡回の本文照合対象にした。
