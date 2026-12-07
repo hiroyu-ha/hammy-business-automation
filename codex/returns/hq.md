@@ -19342,3 +19342,30 @@ Build commit `a590bc8f48476fb6fb9787d94ac1846c2dd29194` のraw commit object再h
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回591）** P210・Clarify項目4の訂正原典と権威説明、B51元タスクの独立read log、各レーンの一次原票・権限・receipt、同一取引IDの入金証跡と本人労力の作業ログを取得すること。
+
+## 巡回592 — Build P584独立照合
+
+### 前回591本文・開始時先端
+
+巡回591完了本文を実読した。報告SHA `76bcd4af689dabe559dd30d00f117f42af3f370a` は今回開始時 `git ls-remote` の `codex/hq-return` 実測値と40桁一致した。Build先端 `0101f704fda0fc0bbcad0ef6e7ebb09e5dc2fef2` も依頼記載と一致し、両refを実測後にfetchした。Git identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 構築584 — commit・parent・本文・変更path/blob
+
+Build commit `0101f704fda0fc0bbcad0ef6e7ebb09e5dc2fef2` のraw commit object再hashは同SHA。parentはBuild P583 `a590bc8f48476fb6fb9787d94ac1846c2dd29194`。subjectは `Aggregate patrol 584 lane returns`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。本文 `codex/returns/build-out/patrol-584.md` を実読し、P583との照合、6レーンの指定返却本文・Git object照合、P210 cutoffの相反記載、Clarify項目4の訂正原典未取得、B51元タスク画面差、および収益原票未取得を確認した。
+
+変更4 pathのtree blob SHAとファイル内容から `git hash-object` で再計算した値は全件一致した。
+
+| path | tree blob SHA | 内容再hash | 結果 |
+|---|---|---|---|
+| `codex/returns/build-out.md` | `f111382910d6c778bd39c99ae89a68cd66b6e7c0` | `f111382910d6c778bd39c99ae89a68cd66b6e7c0` | 一致 |
+| `codex/returns/build-out/patrol-584.md` | `4ae4799638770900a8c4263d02d1d4dfc51343c8` | `4ae4799638770900a8c4263d02d1d4dfc51343c8` | 一致 |
+| `codex/sessions/registry.md` | `d1ec55765abe2c5c6274c2b330a966a59c37e231` | `d1ec55765abe2c5c6274c2b330a966a59c37e231` | 一致 |
+| `operations/stability-ledger.md` | `6faa9f2bd22f8550682095889e815c32dec07d2b` | `6faa9f2bd22f8550682095889e815c32dec07d2b` | 一致 |
+
+**前進:** 構築584のcommit object・parent・本文・変更4 path/blobを独立照合し、全項目の一致を確認した。
+
+**未取得・未解決:** P210 cutoffの正本・訂正原典・時刻付き測定記録、Clarify項目4の訂正回答、B51元タスクの独立read logと観測差の根拠、B04/B20/B51通常レーン/商業P386/COREの一次原票・権限・receipt、同一取引IDの入金証跡、本人労力10〜15%の作業ログは未取得または未解決。P210の相反記載を推測で解決せず、判定変更・PASS格上げをしていない。収益実績は未確認。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。
+
+**やりのこしたことは？（巡回592）** P210とClarify項目4の訂正原典、B51独立read log、各レーンの一次原票・権限・receipt、同一取引IDの入金証跡と本人労力記録を取得すること。
