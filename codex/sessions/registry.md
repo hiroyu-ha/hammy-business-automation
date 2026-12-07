@@ -4616,3 +4616,7 @@ P578 Build report `28d7f6ca7fd4ef24a48ece4a6b62cfd37d97a19a` matched initial ls-
 ## Patrol 580 evidence boundary — 2026-12-07 JST
 
 P579 Build SHA `b8ec55c40da5da5eeae98545848f4d671f58689a` matched initial ls-remote. HQ, B1–15 and the B51 alternate advanced after P579; all three new commits were body/parent/path/blob and commit/blob rehash checked. Three other lane tips remained unchanged. B04 source requirements remain Not retrieved/UNKNOWN; the B51 alternate still lacks the approval/source/recipient/owner records and is not the regular B51 lane. The original task page still shows `Domain forbidden`, with no body/date/range; the HQ-attributed read remains unreconciled. No external action, job change, verdict or PASS change. P210 and Clarify item 4 remain unresolved. Details: `../returns/build-out/patrol-580.md`.
+
+## Patrol 581 evidence boundary — 2026-12-07 JST
+
+P580 Build SHA `ad9816174709cc608810a3d56e7ad33b474fb25e` matched initial ls-remote. Ten post-P580 commits (B1–15 P597/P598, B16–50 P598-equivalent/P599-equivalent, Commercial P588/P589, CORE P610/P611, HQ P588, B51 alternate P644-equivalent) were body/parent/path/blob and commit/blob rehash checked. No new source receipts, transaction-linked revenue or labor evidence were obtained. B51 original task remains `Domain forbidden`, with body/date/range unavailable, so the HQ-attributed 2026-12-05 read discrepancy remains unresolved. STOP/HOLD50, no external action/job/verdict change; P210 and Clarify item 4 unresolved. Details: `../returns/build-out/patrol-581.md`.

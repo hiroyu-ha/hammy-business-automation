@@ -3242,3 +3242,7 @@ B51元タスク画面は `Domain forbidden` で本文・日時・範囲を取得
 ## 巡回580 — 579以降の返却差分
 
 開始時Build `b8ec55c40da5da5eeae98545848f4d671f58689a` は前回579報告と一致。最終再測定で579以降に進んだHQ `8a5915a2aba9cb842ea1300e14f256b54d26a622`、事業1–15 `96a6a5816e58fce3ff3017fc7388a3cf04d39871`、B51代替 `ff610f9d3edd7d11285a190ee24df4af451765b6` の本文・parent・path/blob・commit/blob再hashを照合し一致。残る3レーンは579先端から不変。B04原票5項目は未取得/UNKNOWN、B51代替も原票14件・割当・owner台帳が未取得。元B51タスクは `Domain forbidden` で本文・日時・範囲を取得できず、観測差は未解消。STOP/HOLD50、外部送信・job変更・判定/PASS変更なし。P210・Clarify4未解決。詳細：[巡回580](build-out/patrol-580.md)。
+
+## 巡回581 — 580以降の新着返却
+
+開始時Build SHA `ad9816174709cc608810a3d56e7ad33b474fb25e` は前回報告と一致。580最終cutoff以降に進んだ新着10件（B1–15 P597 `97726d1dcd8c0233649366201e5e88a8155f9dec`・P598 `21e4d1dc87a601025e32fb1728dd7ee1b0df5b66`、B16–50 P598相当 `797f2e0b3acc3fa826835157fd8e20cea57e5edd`・P599相当 `1f1a45183c7af464ca1cef7f041e4947e31fdb04`、商業P588 `412fb2f5990dd40cfbfaa248ae6a41df9b44eccd`・P589 `d6e62837a2323bbb6872dc20f0545a3dc1c274cc`、CORE P610 `8e3457af70ec8a767dee3d3b9ae71a419f397832`・P611 `0adae6b7664a73476f94a56507cb31552c7de14e`、HQ P588 `7745ef956e80904e3316d61aeac4c573e1e3cc2f`、B51代替P644相当 `bb7e85fc7e356a74d92453cbe88711051baacb77` の本文・parent・path/blob・commit/blob再hashを照合し一致。元B51タスク画面は `Domain forbidden` で本文/日時/範囲を取得できず、観測差は未解消。P210・Clarify4未解決。STOP/HOLD50維持、外部送信・job・判定/PASS変更なし。詳細：[巡回581](build-out/patrol-581.md)。

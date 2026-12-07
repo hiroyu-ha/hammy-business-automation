@@ -2954,3 +2954,7 @@ All six lane returns advanced after P578; HQ, B1–15, B16–50 and Commercial e
 ## Patrol 580 evidence boundary — 2026-12-07 JST
 
 Three post-P579 commits (HQ, B1–15 and B51 alternate) were body/parent/path/blob and commit/blob rehash checked; the other three lane tips were unchanged. Repository records do not establish revenue, transaction continuity, permissions, receipt/QA or labor. The B51 original-task observation gap remains unresolved (`Domain forbidden`, no text/date/range). STOP/HOLD50 and verdicts unchanged; no external or scheduled-job action. P210 and Clarify item 4 unresolved. Details: `../codex/returns/build-out/patrol-580.md`.
+
+## Patrol 581 evidence boundary — 2026-12-07 JST
+
+Ten post-P580 commits across all six lanes were body/parent/path/blob and commit/blob rehash checked. The records document missing prerequisites; they do not prove revenue, permissions, transaction continuity, receipts/QA, or labor. The B51 original-task observation gap remains unresolved (`Domain forbidden`; body/date/range unavailable). STOP/HOLD50 and verdicts unchanged; no external or scheduled-job action. P210 and Clarify item 4 unresolved. Details: `../codex/returns/build-out/patrol-581.md`.
