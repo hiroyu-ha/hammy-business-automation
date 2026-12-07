@@ -4746,3 +4746,4 @@ push後の最終再測定で事業1–15 `4b6a15798c3b0a8d94e1ee6aae08993f419a13
 開始時Build `26d31c627db1a0aa6ec494c3771b5964c56a725f` は巡回607報告と一致。6 lane cutoffの本文・parent・path/blob・commit/blob再hashは全件一致。607でSHA-onlyだったHQ/事業1–15の本文確認を完了。照合後はB1 `a1a95e2e969368860f8539077cdf8a5d572de431`、B51代替 `7798dde39bcefba2cbc2c90878410084ab8cddd7`、商業 `14a37ad99a8e76371fa2d8902a9aa3aa34c9c1c5`、CORE `d5b3f8e86f1553bc12bd74cffde41e277f5c8a93` をSHA-only・未読・未検証で分離。`eb2d740928672400c4e8bd166ed7078d58583f07` はBuild履歴中の実在する一時先端commitと確定。P210、Clarify4、P386、P613差、B51独立read logおよび業務一次証跡は未解決/未取得。STOP/HOLD50と判定維持。詳細：`codex/returns/build-out/patrol-608.md`。
 
 巡回608 push後測定でHQ `1cea8a930d7dd9553636402113c202474d04291b` へ前進。SHA-only・本文未読・未検証。
+巡回608再push後、事業16–50 `a6fecb7aaac656f7eb4646f3b3d22229391e4f9f` の前進を観測。SHA-only・本文未読・未検証。
