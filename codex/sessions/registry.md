@@ -4684,3 +4684,7 @@ P591 Build `da167b0656315b261f7bc485bc22430e16d8ed42` matched start ls-remote. S
 ## 巡回596 — 643分6レーン照合
 
 前回595報告 `ae2924d371e4148a8e5cdfc1e57b1abbc1e1def8` は開始時Build ls-remoteと一致。HQ P602検証、1–15 P612、16–50 P613相当追補、B51代替P658相当、商業P603、CORE P625の本文・parent・path/blob・再hashを照合し全件一致。595でSHA-onlyだったHQ・B51代替は本文照合済み。読了後B51代替 `a603076b0f39d1376a4724dceb56a411cff0845e` が進み、SHAのみ未読・未検証。B51元タスク独立read log未取得、P210/Clarify4未解決、一次原票・権限・receipt/QA・入金・労力証跡は未取得。STOP/HOLD50、対外送信/job/判定変更なし。詳細：`codex/returns/build-out/patrol-596.md`。
+
+## 巡回597 — 644分6レーン照合
+
+前回596報告 `2a28ebc499229e9e791c64acf8c0219f1e275810` は開始時Build ls-remoteと一致。HQ P603、1–15 P613、16–50 P614相当、B51代替P659相当、商業P604、CORE P626の本文・parent・path/blob・再hashを照合し全件一致。595/596でSHA-onlyだったHQとB51代替も本文照合済み。読了後のref進行なし。B51元タスク独立read log未取得、P210/Clarify4未解決、一次原票・権限・receipt/QA・入金・労力証跡は未取得。STOP/HOLD50、対外送信/job/判定変更なし。詳細：`codex/returns/build-out/patrol-597.md`。
