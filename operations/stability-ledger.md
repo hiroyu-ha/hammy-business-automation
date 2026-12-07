@@ -2966,3 +2966,8 @@ The first six lane tips matched the P581 cutoff; before completion, five post-cu
 ## Patrol 583 evidence boundary — 2026-12-07 JST
 
 No lane tip advanced beyond the P582 cutoff at the final measurement. P210's two recorded cutoff sets still conflict; no authoritative source or time-stamped ref inventory was retrieved to update it. Clarify item 4 remains unresolved. The B51 screen is reported through 2026-12-05 23:37 by HQ, while the earlier Build observation was Domain forbidden; no independent read log resolves the discrepancy. No new business evidence, revenue, labor proof, external or scheduled-job action. STOP/HOLD50 and verdicts unchanged. Details: ../codex/returns/build-out/patrol-583.md.
+
+
+## Patrol 584 evidence boundary — 2026-12-07 JST
+
+Six lane-return commits were body/parent/path/blob and commit/blob rehash checked. This repository verification adds no source receipts, transaction-linked order/deposit, authority, independent QA, or labor evidence. The reported B51 screen through 2026-12-05 23:37 is not independently reproduced and the Domain forbidden discrepancy remains unresolved. P210 cutoff and Clarify item 4 remain unresolved. After-read, all six lane tips advanced and are SHA-only/unread/unverified. STOP/HOLD50 maintained; no external or scheduled-job action or verdict/PASS change. Details: `../returns/build-out/patrol-584.md`.

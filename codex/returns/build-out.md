@@ -3254,3 +3254,8 @@ B51元タスク画面は `Domain forbidden` で本文・日時・範囲を取得
 ## 巡回583 — 582以降のcutoff・P210状態
 
 開始時Build 76f4b0e8c45690ef12fdd918e296758489fc2effは巡回582報告とls-remoteに一致。再測定まで6レーン先端はP582 cutoffから不変で、新しいlane commitは0件。P210は開始cutoff欄（B1/B16 P214・B51代替/商業/CORE P216）と同じFINAL-v2内の実読表（B1/B16/B51 P212・商業/CORE P214）が不一致のまま。Clarify branchも依頼文のままで訂正なし。権威原典・時刻付き測定ログがなく、cutoff最新化はできない。B51画面はP582の本部報告（12/05 23:37/P504相当）とP581のDomain forbiddenが併存し、独立read logなしで観測差未解消。STOP/HOLD50、外部送信・job・判定/PASS変更なし。詳細：[巡回583](build-out/patrol-583.md)。
+
+
+## 巡回584 — 631分の6レーン照合
+
+前回583報告 `a590bc8f48476fb6fb9787d94ac1846c2dd29194` は開始時Build `git ls-remote` と一致。指定6件（HQ P590、B1–15 P600、B16–50 P601相当、B51代替P646相当、商業P591、CORE P613）の本文・parent・変更path/blob・commit/blob再hashを照合し、すべて一致した。B04/B20/P386/CORE等の原票、権限、receipt、収益・労力証拠は取得されず、P210 cutoff不一致とClarify項目4は未解決。B51画面の2026-12-05 23:37/P504観測は依頼者報告として記録し、独立再読との差は未解消。照合後の最終ls-remoteで6レーンが進行し、HQ `76bcd4af689dabe559dd30d00f117f42af3f370a`、1–15 `503fd97adb5f51ca2a772bcb65fc27324dc16efb`、16–50 `45ceafeddc242eb8779b1313537e1aa8e3c8ecf1`、代替 `a8c90cc098df365976241c28393bbce4bda260fb`、商業 `76ef8255ee6d5568109b0e285b137ddfba3a227f`、CORE `b57ec926318a09dff963e08725f1f8d167cff22b` をSHAのみ・本文未読・未検証で分離。STOP/HOLD50と判定維持。詳細：[巡回584](build-out/patrol-584.md)。
