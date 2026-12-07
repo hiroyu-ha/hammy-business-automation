@@ -4831,3 +4831,4 @@ A subsequent Patrol 617 ls-remote observed B1–15 advance to `81da93a4d202a048f
 ## 巡回623 evidence boundary — 2026-12-07 JST
 
 670分の6レーン本文とGit commit/parent/path/blob/re-hashを照合。P622の後着HQ、事業1–15、事業16–50も本文確認済み。HQ P629 SHA `8ff793e…` は本文を持つ独立検証commit `b3c4c2e…` の後着ref記録。読了後にB51代替 `eb795be55fca6c9a47f030a5a53292c242d26971` が進みSHA-only/未検証。P613 Build本文/SHA、P210/Clarify4、B16番号差、B51 read log、一次原票・入金・労力証拠は未解決/未取得。STOP/HOLD50維持。詳細 `../codex/returns/build-out/patrol-623.md`。
+巡回623 push後に事業1–15、事業16–50、商業、COREが進行（`c659155f9d47adc064cdad3011d1f3fdce3d1132`、`897914b4d11c602eba14e4da99b098c0485e5aef`、`1d2d92bcd7daa059eccac74d59b5d761d21cada7`、`bcb19626e04fad56c43e513edb9f2de642c3c63a`）。SHA-only・本文未読・未検証として次巡回へ分離。

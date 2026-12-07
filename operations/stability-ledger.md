@@ -3169,3 +3169,4 @@ Read-only Git reconciliation for six lane returns and six prior late refs comple
 ## 巡回623 evidence boundary — 2026-12-07 JST
 
 670分6レーンの本文・parent/path/blob・commit/blob再hashを照合。622で分離した3 late refsを検証済みに更新。新しく読了後に進んだB51代替はSHA-only・未検証として分離。Git provenance確認であって運用安定性・一次取引証跡ではない。P613/P210/Clarify4、B16番号差、B51 read log、業務原票・権限・receipt/QA・収入・労力証跡は未解決/未取得。STOP/HOLD50、外部送信/job/判定/PASS変更なし。詳細 `../codex/returns/build-out/patrol-623.md`。
+巡回623 push後に事業1–15、事業16–50、商業、COREのref前進を観測。SHA-only・未検証として次巡回へ分離し、運用安定性の証拠には含めない。

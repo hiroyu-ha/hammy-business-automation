@@ -54,6 +54,8 @@ HQ側にP613見出しの独立検証commit `ac08b8ed2532f886771201a67dab8386a7a7
 
 本文照合後の `git ls-remote` はBuild `eef7464803e1e62081f082b125ed94d37295fe87`、HQ `8ff793e169a58bbb29faf36a8d5d699ea0c834f2`、事業1–15 `3698dd8dfe7b3d8a71437d390ee44055a11017cd`、事業16–50 `aaf827404b71be3a904200379cb16ca5e590045e`、代替 `eb795be55fca6c9a47f030a5a53292c242d26971`、商業 `f4e2e79df22b5bc807401ec7bc39409c4e9f5cb3`、CORE `23548f753fa8b3088fd461ec41e7e4a0fe227d46`。代替は読了後に `8e9290d…` から `eb795be…` へ進行したためSHAのみ記録、本文未読・未検証として分離。他laneは読了時の検証済みSHAから不変。
 
+初回push後の再測定では事業1–15 `c659155f9d47adc064cdad3011d1f3fdce3d1132`、事業16–50 `897914b4d11c602eba14e4da99b098c0485e5aef`、商業 `1d2d92bcd7daa059eccac74d59b5d761d21cada7`、CORE `bcb19626e04fad56c43e513edb9f2de642c3c63a` へ進行。4件ともSHA-onlyで本文未読・未検証として次巡回へ分離。Build先端は `c7a7242388e31f19870bf426359a67adec82b303`、HQ `8ff793e169a58bbb29faf36a8d5d699ea0c834f2` と代替 `eb795be55fca6c9a47f030a5a53292c242d26971` は直前測定から不変。
+
 STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得事項は推測で補わない。
 
 ### やりのこしたことは？
