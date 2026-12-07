@@ -19762,3 +19762,28 @@ Build commit `53f3a681177935e6d26c4897f90cdd13f0ae7350` のraw commit object再h
 **未取得・未解決（Not retrieved/UNKNOWN）:** P210 cutoff表不一致とClarify項目4の訂正原典、B51元タスク独立read log、P603時刻/Workedの独立記録、各レーンの一次原票・権限・receipt/QA、同一取引IDの入金証跡および本人労力ログ、P613番号差の訂正根拠は未取得または未解決。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回607）** P210・Clarify項目4の訂正原典、B51独立read log、P603独立時刻/Worked記録、各レーン一次原票・権限・receipt/QA、同一取引IDの入金証跡、本人労力ログ、P613番号差の訂正根拠を取得すること。
+
+## 巡回608 — Build P600独立照合
+
+### 前回607本文・開始時先端
+
+巡回607完了本文を本ファイルから実読した。前回報告SHA `30e1f70920c127cf019d236a0342822afac40466` は開始時 `git ls-remote` の `codex/hq-return` 実測値と一致した。開始時 `codex/build-out` は `6d456eb7ebcc7c1444b408af02a93f99acaa51ca` で、実測後にHQとBuildをfetchした。Git identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 構築600 — commit・parent・本文・変更blob
+
+Build commit `6d456eb7ebcc7c1444b408af02a93f99acaa51ca` のraw commit object再hashは同SHA。parentは `53f3a681177935e6d26c4897f90cdd13f0ae7350`、subjectは `Aggregate patrol 600 lane returns`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。本文 `codex/returns/build-out/patrol-600.md` を実読した。CORE P629は依頼文どおりSHAのみ・本文未読・未検証と明示され、残る5レーンのGit照合と、読了後に進んだHQ・事業1–15・代替refのSHA-only分離が記録されている。CORE本文/objectの詳細は未取得の境界を維持し、今回も検証対象に含めていない。
+
+変更4ファイルのtree blob SHAとcommitから抽出した内容の `git hash-object --stdin` 再hashは全件一致した。
+
+| path | tree blob SHA | 内容再hash | 結果 |
+|---|---|---|---|
+| `codex/returns/build-out.md` | `8e67f4bbd075620bbb3d349ce79e3c99f8167d04` | `8e67f4bbd075620bbb3d349ce79e3c99f8167d04` | 一致 |
+| `codex/returns/build-out/patrol-600.md` | `92efe509fff9aa623fce12849da93f856811bc28` | `92efe509fff9aa623fce12849da93f856811bc28` | 一致 |
+| `codex/sessions/registry.md` | `264fda805e474e807f1bca9eef3b0b8dba5ee62c` | `264fda805e474e807f1bca9eef3b0b8dba5ee62c` | 一致 |
+| `operations/stability-ledger.md` | `031806c39b8dd69b430adc148b2ab1e543e3816c` | `031806c39b8dd69b430adc148b2ab1e543e3816c` | 一致 |
+
+**前進:** 構築600のcommit object・parent・本文・変更4 path/blobの独立照合結果は全件一致。Git集約記録の確認であり、取引や入金の独立証拠ではない。CORE P629は指定どおりNot retrieved/UNKNOWNのまま分離した。
+
+**未取得・未解決（Not retrieved/UNKNOWN）:** CORE P629本文/object、P210 cutoff表不一致とClarify項目4の訂正原典、商業P386の原票・権限・公式event、事業16–50のP613番号差の独立原記録、B51元タスク独立read log、各レーン一次原票・receipt/QA・同一取引ID入金証跡・本人労力ログは未取得または未解決。Build本文中の読了後SHA-only refは本巡回で再測定しておらず、その後の状態は未確認。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回608）** CORE P629を独立本文・object確認し、P210・Clarify項目4の訂正原典、商業P386証拠、P613番号差の独立記録、B51独立read log、各レーンの一次原票・権限・receipt/QA、同一取引IDの入金と本人労力証跡を取得すること。巡回600本文が記録したHQ・事業1–15・代替の後着refも次回に実測して必要なら照合する。
