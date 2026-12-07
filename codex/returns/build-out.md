@@ -3226,3 +3226,7 @@ P574報告SHA `b8c113be3e7136957065ac1c46eed5c2b311bc90` は開始時Buildの`gi
 B51元タスク画面は `Domain forbidden` で本文・日時・範囲を取得できず、本部/HQ側の2026-12-05まで読了記録との観測差は未解消。ACK監査では、登録簿記載の作成時ACKに出典commit `8624e1d394d2a0ae8eceb2dacd6cad2a30a2b00e` / blob `55af24aad4560e2b1f9c2201f3a9b23aa216d09c` を確認。これはMuseの作成時観測記録であり、タスクシステムのネイティブ監査ログではない。B51/COREの2 ACK観測には文書出典あり、他4件は同記録でACK文言なし（当時runningと記録）。新規の出典なしACK/完了記録は追加せず、状態も格上げしていない。強化7点検は記録出典監査の範囲に限定し、job実行履歴/receiptや7日安定性を証明しない。定期job変更なし。
 
 強化14は活動主題として非該当。CORE内のPXT/セレブリックス候補名は検索候補であり、企業評価はしていない。HAMMY-MONEY-001の売上・取引ID入金・労力証跡は今回も未確認。STOP/HOLD50維持、対外送信なし、定期job変更なし、判定/PASS変更なし。P210 cutoff不一致とClarify項目4は未解決。残件：B51元タスクの独立read log、各レーンの必要一次原票/receipt/権限、P210/Clarify4訂正原典、同一取引IDの受注から着金までの証跡と本人労力ログ、既存jobの権威ある履歴/receipt/独立監査。
+
+## 巡回577 — 6レーン照合とB51元タスク観測差
+
+巡回576完了本文を実読。報告Build SHA `a2d6ba37c3ca369b04c5dec5447d2e1c32ee82aa` は開始時 `git ls-remote` とfetch後HEADに一致し、依頼記載のfeat/Build/6 lane先端も開始時実測値と一致した。再測定で6 laneすべてが前進していたため最新先端をfetchし、全6 laneの本文・parent・path/blob、commit再hashとblob再hashを照合して一致を確認。最終先端はHQ `033602bf149a5fc331eb68b7d71016b0ab56a375`、B1–15 `981cc3d9a6443cabd5b0f92735db61b9098ca437`、B16–50 `aa541a6edaafe44c56375f5d800bf3ae516a0445`、B51代替 `0e6f289633783e70cd810fe635970fd0cca259c2`、商業 `c0c90674860d8dbdaa78a3cdf4a29451124cb7e0`、CORE `bcbf6f89dbdf7321558cef67930f770ce52460c5`。B51元タスクは `Domain forbidden` で本文・日時・範囲未取得、本部/HQの2026-12-05読了申告との観測差は未解消。原票・取引ID入金・労力証跡は未取得。STOP/HOLD50維持、外部送信・定期job変更・判定/PASS変更なし、P210/Clarify4未解決。強化14は576の活動主題について非該当。詳細と全Git tupleは [巡回577](build-out/patrol-577.md)。

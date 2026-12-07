@@ -4600,3 +4600,7 @@ P573報告SHA `5983dfcebec8e91aae65f8769c2fbc8e7c3f8013` は開始時Build ls-re
 B51元タスク画面は `Domain forbidden`、本文/日時/範囲未取得で、2026-12-05まで読了という本部/HQ記録との観測差は未解消。出典監査で、作成時ACKの文書出典 `8624e1d394d2a0ae8eceb2dacd6cad2a30a2b00e` / blob `55af24aad4560e2b1f9c2201f3a9b23aa216d09c` を実読。B51/COREのACKは同記録に観測として記載されるが、ネイティブtask auditではない。残る4レーンにACK文言は記録されず、未取得のまま維持。今回出典のないACK/completionを追加していない。
 
 強化14は活動主題として非該当。HAMMY-MONEY-001の取引・入金・労力証跡未確認。STOP/HOLD50、外部送信なし、定期job変更なし、判定/PASS据置き。P210/Clarify4は未解決。残件：B51独立read log、各一次原票/receipt/権限、訂正原典、同一取引IDの受注から着金までの証跡、本人労力ログ、既存jobの権威ある実行/receipt記録。
+
+## Patrol 577 evidence boundary — 2026-12-07 JST
+
+P576 Build SHA `a2d6ba37c3ca369b04c5dec5447d2e1c32ee82aa` matched the initial Build ls-remote tip. All six lane refs advanced during verification; final six lane bodies, parents, changed paths, commit object IDs and blob rehashes were checked. The B51 original-task URL still returns `Domain forbidden`; text/date/range unavailable, so the claimed HQ read-through-2026-12-05 versus shared-browser observation remains unresolved. No source receipts, transaction-linked deposits, labor logs, execution receipts, or independent QA were added. STOP/HOLD50 maintained; no external action, scheduled-job change, verdict change, or PASS upgrade. P210 and Clarify item 4 remain unresolved. Details: `../returns/build-out/patrol-577.md`.

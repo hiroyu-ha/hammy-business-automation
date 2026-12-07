@@ -2938,3 +2938,7 @@ Patrol 575 body-checked the six final lane tips and four commits that advanced d
 ## 巡回576 evidence boundary — 2026-12-07 JST
 
 P575後の9 lane-return commitの本文、parent、path/blobおよび再hashを照合した。これはGit返却文書の完全性確認であり、業務原票、取引ID連鎖、入金、実作業時間、job実行/配信receipt、独立QA、宛先側重複照合または7日安定性の証拠ではない。B51元タスク画面は `Domain forbidden` で独立再読未解消。作成時ACKの出典文書は存在するがネイティブtask auditではなく、4 laneにACK記録なし。強化7点検ではsource-less ACK/completionを新規追加せず、job state/historyを検証したとは主張しない。STOP/HOLD50維持、外部送信/job変更/判定変更なし。P210・Clarify項目4未解決。詳細は `../codex/returns/build-out/patrol-576.md`。
+
+## Patrol 577 evidence boundary — 2026-12-07 JST
+
+Six lane-return tips were body/parent/path/blob and commit/blob rehash checked; all six had advanced after the initial cutoff. These Git checks do not establish revenue, transaction continuity, job execution/delivery, independent QA, or seven-day stability. The B51 original-task observation gap remains unresolved (`Domain forbidden`, no body/date/range). No job was inspected or changed; STOP/HOLD50 and verdicts remain unchanged. P210 and Clarify item 4 remain unresolved. Details: `../codex/returns/build-out/patrol-577.md`.
