@@ -4836,3 +4836,4 @@ A subsequent Patrol 617 ls-remote observed B1–15 advance to `81da93a4d202a048f
 ## 巡回624 evidence boundary — 2026-12-07 JST
 
 671分の6レーン返却本文・Git parent/path/blob/raw hashesを照合し一致。P623分離4refを本文確認。P620 aggregateと後着2記録はBuild祖先のGit objectとして実在確認（別ブランチrefの存在とは区別）。P613専用Build本文/正規SHA、P210/Clarify4、B16番号差、B51 read log、lane一次原票/権限/receipt/収益/労力証跡は未解決/Not retrieved。読了後のB51代替・商業refはSHA-only/unread/unverified。STOP/HOLD50維持、対外送信・job変更・判定/PASS変更なし。詳細 `../codex/returns/build-out/patrol-624.md`。
+巡回624初回push後、HQ/B1–15/B16–50/COREが追加前進しSHA-only・本文未読・未検証として分離。B51代替と商業は直前の読了後SHAから不変。詳細 `../codex/returns/build-out/patrol-624.md`。
