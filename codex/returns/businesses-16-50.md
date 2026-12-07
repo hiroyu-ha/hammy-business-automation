@@ -18309,3 +18309,24 @@ v42には別の `U1:X151` / QA_NATIVE `P1332:Z1363` のFORMULA検収（30/30一�
 **前進と停止点:** 入力タブの指定範囲ではB20/事業20の文字一致がないと直接確認したが、別の正本やcrosswalkの有無は未確定。要求項目は依然未取得/UNKNOWNで、事業20本番接続の前提は未閉鎖。必要な次の証跡は、HQ custodianの任命/権限と公式照会先、owner/claim現行原票、承認済みcanonical locator/revision/cutoffとstable-key crosswalk、U1/U2 source register・担当/権限・原本/receipt。601の照会案は下書きのみで未送信。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、ChatGPT定期ジョブ変更なし、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。v100では実取引・本番配備・正式GOAL追加PASS 0、利益/本人時間UNKNOWNと記録され、月5万円/月20万円の証跡も確認できない。
 
 **やりのこしたことは？（巡回602相当）** Custodianの任命実名・担当ID・権限・照会経路、canonical locator/revision/cutoff、承認済みB20 row/key、U1/U2原典と担当・権限・native original・receiptは未取得。既知入力範囲ではB20/事業20の文字一致がなく、別正本/crosswalkも未確認。照会先未特定で下書きは未送信。月5万円/月20万円の入金証跡なし。P210 cutoff表不一致とClarify項目4は未解決。
+
+## 巡回603相当 — 原典・責任者の取得可否再確認
+
+- **開始時先端・602完了の照合:** 開始時 `git ls-remote origin refs/heads/codex/businesses-16-50-return` 実測は `45ceafeddc242eb8779b1313537e1aa8e3c8ecf1`。指示にある602報告SHAと一致したため、その後fetchして同一HEADを確認した。602コミットは親 `9c8e929ae52ebed3050e469ba9ece0152e664ce8`、対象path `codex/returns/businesses-16-50.md`、開始時blob `80d11b4b93de5b04e3d14884ff1ff47978d63847`、subject `Record patrol 602 source retrieval check`。identityは `LPアトリエハマ <lpatorieham@gmail.com>`、開始HEADの署名状態は `N`。
+- **HQ原典の再取得:** HQ MASTER DELTA v42（Drive ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`、取得時更新 `2026-12-07T02:44:42.730Z`）を本文で再取得。前回602記録の更新時刻 `2026-12-07T01:50:33.733Z` より後の更新を確認したが、今回取得本文中にHQ台帳custodianの実名/担当ID/任命・権限原典、承認済みB20 row/key crosswalk、事業20のU1/U2原票登録簿は確認できなかった。16–50 MASTER_INDEX v100（Drive ID `1b0XgktgY4Oyg_uFLD3zv10WcfwotuJTc`、更新 `2026-12-07T00:00:49.486Z`）も再取得。v100の今回の事業20追補は入力R3:X1065、本人介入時間の既知9件/未計測31件、待ち日数の欠測等の検収が中心で、所要時間全体はUNKNOWN、実取引・本番配備・正式GOAL追加PASS各0との記載。これは同文書の報告内容として記録し、独立した全社状態や対象取引の証明へ拡張しない。`U1:X151` は引き続きセル範囲表記で原票IDではない。
+- **既知入力タブの再走査:** 事業進捗ダッシュボード（Spreadsheet ID `1-GZKgzsssMqKcKkQQQM6GpXBkHB34zm5e6VyUdjajIw`、更新 `2026-12-06T02:48:37.294Z`）の「入力」タブ全1065行について、`A1:O1065` と `P1:AC1065` を各々走査し、検索語「B20」「事業20」は4走査とも一致0件・切捨てなし。`R3:X1065` の語「20」は64行一致したが、先頭の既存業務ログ等の数値/文面一致であり事業20識別子ではないため、B20の根拠には採用しない。範囲外タブ・別台帳の不存在は結論しない。
+- **関連資料・照会先:** Drive検索 `B20 custodian appointment` は結果0件。`businesses 16-50 owner claim source register U1 U2` は別部門handoff文書1件、`事業20 owner claim` は事業20の待ち日数検収/ダッシュボード/匿名QA等を返したが、custodian任命原典やU1/U2 source registerではない。Gmail限定検索 `"B20" (custodian OR "owner-claim")` と `"U1" "U2" "事業20"` は各0件・次ページなし。照会宛先を裏付ける資料は取得できず、前回の社内照会案は下書きのまま。送信していない。
+
+| 取得対象 | 603の取得判定 | 今回確認した範囲・未取得の証跡 |
+|---|---|---|
+| Custodian正式実名・担当ID | 未取得 / UNKNOWN | 更新後HQ v42・v100に任命原典なし。専用Drive検索でも該当なし。 |
+| Custodian権限・正式照会経路 | 未取得 / UNKNOWN | 任命/権限規程・正式窓口の原典なし。照会宛先未特定。 |
+| Canonical locator/revision/cutoff | 未取得 / UNKNOWN | 承認済み正本の指定と適用revision/cutoffを示す原典を取得できず。 |
+| B20 row/key・承認crosswalk | 未取得 / UNKNOWN | 既知「入力」タブの指定2範囲ではB20/事業20文字一致0件。40/40表示対応や行番号は安定keyではない。別tab/台帳は未確認。 |
+| U1/U2正式名称・期間・原票ID・格納先 | 未取得 / UNKNOWN | 原票source register・個別locatorを取得できず。U1:X151はセル範囲。 |
+| U1/U2取得担当・権限・原本・receipt | 未取得 / UNKNOWN | 担当割当/許諾、原本/native export、receiptを取得できず。 |
+| 月5万円/月20万円の入金証跡 | 未取得 / UNKNOWN | 今回の参照範囲では、対象事業・同一取引IDに紐づく受注から着金までの証跡を確認できず、達成扱いにしない。 |
+
+**前進・停止点:** HQ v42の更新後本文を再取得し、入力タブの既知2範囲を全行走査した結果を追加したが、要求された責任者・正本・B20識別子・U1/U2原票は依然未取得で、事業20本番接続の前提は未閉鎖。次に必要なのは、任命されたHQ custodianの実名/担当ID/権限と公式照会先、owner/claimの現行原票、承認済みcanonical locator/revision/cutoffおよび安定key crosswalk、U1/U2 source register（名称・対象期間・原票ID・格納先・取得担当/権限）とnative original/receipt。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT定期ジョブの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決のまま。未取得は推測で補完していない。
+
+**やりのこしたことは？（巡回603相当）** Custodian実名・担当ID・権限・照会経路、canonical locator/revision/cutoff、承認済みB20 row/key crosswalk、U1/U2の正式名称・期間・原票ID・格納先・担当/権限・原本・receiptは未取得。照会宛先未特定のため社内照会案は未送信。対象事業の月5万円/月20万円の入金証跡も未確認。P210 cutoff表不一致とClarify項目4は未解決。
