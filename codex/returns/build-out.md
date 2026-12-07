@@ -3348,3 +3348,9 @@ P596 Build report `2a28ebc499229e9e791c64acf8c0219f1e275810` matched initial ls-
 巡回604報告 `af1a055934ec4ec9686344f9b81e714391a630e4` は開始時Build ls-remoteとfetch後HEADに一致。指定6件（HQ P611、事業1–15 P621、16–50 P622相当、代替P667相当、商業P612、CORE P634）の本文・parent・path/blob・commit/blob再hashを照合し全件一致。巡回604で分離された6指定refの本文確認を完了。開始時に実測したHQの後続 `19f056eb65ac8e315116307b99ebe0248b51891f` とB51代替の後続 `334b610527e7552efbf1e61149e361c829087e65` はSHAのみ・本文未読・未検証で分離。残る4 laneは指定SHAと実測一致。P210/Clarify4、P386、P613差、B51元タスクread log、業務原票/receipt/入金/労力証跡は未解決・未取得。STOP/HOLD50、対外送信/job/判定/PASS変更なし。詳細：[巡回605](build-out/patrol-605.md)。
 
 巡回605の読了後再測定では事業1–15 `04e998102b4593dcd2daf3997eb3d4e04562b48d` と事業16–50 `2ebd58b1e3ae49ef57e088fa3b9a212df41be645` がさらに進行。2件はSHAのみ・本文未読・未検証で分離した。HQ `19f056eb65ac8e315116307b99ebe0248b51891f` と代替 `334b610527e7552efbf1e61149e361c829087e65` は開始時に観測した後続SHAのまま、商業・COREは指定cutoffから変化なし。
+
+## 巡回606 — 653分6レーン集約
+
+前回605報告 `746b998fc1529eea2aa0847026212c057f53fb1a` は開始時Build ls-remoteとfetch後HEADに一致。指定6 lane（HQ P612、事業1–15 P622、16–50 P623相当、B51代替P668相当、商業P613、CORE P635）の本文・parent・path/blob・commit/blob再hashを照合し全件一致。605でSHA-onlyだったHQ・1–15・16–50・代替の4件も今回本文確認済み。P210/Clarify4、P386、P613番号差、B51元タスクread log、業務原票・receipt/入金/労力証跡は未解決・未取得。STOP/HOLD50、対外送信/job/判定/PASS変更なし。詳細：[巡回606](build-out/patrol-606.md)。
+
+巡回606の読了後再測定でB51代替refが `601d202e71c42969073bfb6e9d002efc79385767` に進行。SHAのみ・本文未読・未検証として分離。他5レーンに追加移動なし。
