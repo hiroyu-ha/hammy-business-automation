@@ -19245,3 +19245,26 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側
 ¥980表示は価格決裁と扱っていない。STOP・HOLD50維持。対外送信・照会・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。価格・判定・PASS変更なし。既存検索を反復せず、次は新しいB04固有ID/正式locator、権限を伴う担当者割当、または正規担当からの受領receiptが出た場合にその原典を確認する。
 
 **やりのこしたことは？（巡回642）** B04の5原票と正式locator、保管・提示担当者・正規取得経路、P466のHQ側直接確認は未取得/未確認のまま。新しいB04固有原票ID・locator・権限付き割当・受領receiptがないため、次の確定にはその証跡が必要。
+
+## 巡回644 — B04の新着証跡とP466のHQ側確認
+
+開始時の `git ls-remote` 実測値 `c586174d7a4aa9a402f65c44c465ca995a9464ee` は、巡回643の報告SHAおよびfetch結果と一致した。同commitの `codex/returns/businesses-1-15-patrol-643.md` を実読した。今回のGit author・committerは `LPアトリエハマ <lpatorieham@gmail.com>` に設定した。コミット前の `git log --show-signature` では巡回643のリモートcommitの署名状態 `N` を確認した。
+
+### 巡回643後に出た資料
+
+- 2026-12-07 21:32:38 JSTより後のDrive更新に限定した。B04検索で返った3件はHQ MASTER DELTA v42とCOREの復元記録2件で、追加本文にB04の固有原票ID、正式locator、権限付き担当者割当、受領receiptは見つからなかった。同期間のB04記事IDのDrive検索と関連Gmail検索は各0件。Gmailに次頁なし。
+- 部門返却は巡回643の確認先端からの差分を照合した。HQ `a61ef09cc8753c1338c5ba635b4df56478ff5d86` とBuild `4ef18a1139ecef36dfa00f58c1adc8e94116b6d5` のB04記載は既存の未取得状況を照合した記録だった。事業16–50 `ac07dfd2089893db5991883ac599a2501301cf49`、事業51–100 `2ab9a130d7f18ec2dd167af897c2a30c72ea873a`、商業 `84aa450d0419b1c0f03f212b831bbe28ceebdf7a`、CORE `ae0093c9a8341d413e764ddebb10aa4c348dc3a3` の差分にも、B04の新しい原票や担当者の証跡はなかった。事業51–100は初回実測からfetchまでに先端が進んだため、再実測で `2ab9a130d7f18ec2dd167af897c2a30c72ea873a` を確認して採用した。
+- **P466のHQ側直接確認。** HQ返却 `a61ef09cc8753c1338c5ba635b4df56478ff5d86` の `codex/returns/hq.md` と、21:47:29 JST更新のHQ MASTER DELTA v42本文を直接照合した。自部門P466の完全SHA `7f08c992717167018f2f34c66b2cfe5828b7b1db` は両方とも0件。HQ返却にある事業16–50の同番号の記載は別のcommit。自部門P466のHQ側直接確認は **未確認**。
+
+| 項目 | 取得状況 |
+|---|---|
+| 個別価格決裁票 | Not retrieved / UNKNOWN |
+| 価格承認者 | Not retrieved / UNKNOWN |
+| 現任責任者 | Not retrieved / UNKNOWN |
+| owner/claim receipt | Not retrieved / UNKNOWN |
+| 編集権限receipt | Not retrieved / UNKNOWN |
+| 保管・提示担当者と正規取得経路 | Not identified / UNKNOWN |
+
+上記は取得した差分の範囲。原票5件の再調査は新規証跡の出現まで保留。¥980は表示価格として記録し、価格決裁は未取得。STOP・HOLD50維持。照会、対外送信、応募、投稿、納品、ChatGPT側定期ジョブ操作、価格・判定変更、PASS格上げは実施していない。
+
+**やりのこしたことは？（巡回644）** B04の5原票、正式locator、保管・提示担当者と正規取得経路の確認、自部門P466のHQ側直接確認が残る。
