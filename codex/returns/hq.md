@@ -19942,3 +19942,32 @@ Build commit `746b998fc1529eea2aa0847026212c057f53fb1a` のraw commit objectを�
 検査中の再測定でBuild refは `c71699210c85ea8bf46d1ff453801804462bba54`、代替refは `601d202e71c42969073bfb6e9d002efc79385767` へ後着更新したことを確認した。今回のcutoff対象 `746b...` と代替 `334b...` の照合結果には混ぜず、これら2つの新先端はSHAのみ確認・本文/object未検証として次巡回へ分離する。
 
 コミット直前の再測定ではBuild refがさらに `28fb0dfc07446eecf46b78d89e2e7a74f577ba24` に進み、代替refは `601d202e71c42969073bfb6e9d002efc79385767` のまま。Build `c716...` はこの時点では後続先端ではなくなったため、Buildの現行SHA-only・未検証値は `28fb...` とする。HQ先端は `19f056eb65ac8e315116307b99ebe0248b51891f` のまま。
+
+## 巡回614 — Build P606独立照合・代替/B1-15後着確認
+
+### 前回613本文・開始時先端
+
+巡回613完了本文を本ファイルから実読した。前回報告SHA `ac08b8ed2532f886771201a67dab8386a7a736c1` は開始時 `git ls-remote` の `codex/hq-return` 実測値と一致。開始時実測値はBuild `28fb0dfc07446eecf46b78d89e2e7a74f577ba24`、事業51–100代替 `601d202e71c42969073bfb6e9d002efc79385767`、事業1–15 `4b6a15798c3b0a8d94e1ee6aae08993f419a1339` で、指示記載の各値と一致した。測定後、HQ・Build・代替・事業1–15をfetchした。作業identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 構築606 — commit・parent・本文・変更blob
+
+Build commit `28fb0dfc07446eecf46b78d89e2e7a74f577ba24` のraw commit object再hashは同SHA。parentは `c71699210c85ea8bf46d1ff453801804462bba54`、subjectは `Record patrol 606 final ref movement`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。本文 `codex/returns/build-out/patrol-606.md` を実読し、P605完了本文と開始時Build SHAの一致、6 lane対象の照合、後着refの分離を確認した。変更4ファイルのtree blob SHAとcommitから抽出した内容のblob再hashは全件一致した。
+
+| path | tree blob SHA | 内容再hash | 結果 |
+|---|---|---|---|
+| `codex/returns/build-out.md` | `780ac64fd51020bf13d9c8de80136fa5563bbf26` | `780ac64fd51020bf13d9c8de80136fa5563bbf26` | 一致 |
+| `codex/returns/build-out/patrol-606.md` | `8b52765e784f5f67d1c0cb03bfb3a261be94f7e2` | `8b52765e784f5f67d1c0cb03bfb3a261be94f7e2` | 一致 |
+| `codex/sessions/registry.md` | `910c1978a32a480001ecf31864d872d6e10a0646` | `910c1978a32a480001ecf31864d872d6e10a0646` | 一致 |
+| `operations/stability-ledger.md` | `4cff5a1e0b2b3b0a3c79316d9d614acdf91bf7d5` | `4cff5a1e0b2b3b0a3c79316d9d614acdf91bf7d5` | 一致 |
+
+### 後着代替P669・事業1–15 P623
+
+代替commit `601d202e71c42969073bfb6e9d002efc79385767` のraw commit object再hashは同SHA。parentは `334b610527e7552efbf1e61149e361c829087e65`、subjectは `Record patrol 669 approval source availability`、pathは `codex/returns/businesses-51-100.md`。tree blobと内容再hash `a9456fb1daccb4a55ea1cce9cf82116b83484959` は一致した。本文の「巡回669相当 — 前提原票の取得可否」節を実読した。goal-reset/42承認本文、原票14件、6本への割当、現任者台帳はNot retrieved、実宛先0/6はUNKNOWNと記録されている。P669のGit確認はそれらの業務原票取得を意味しない。
+
+事業1–15 commit `4b6a15798c3b0a8d94e1ee6aae08993f419a1339` のraw commit object再hashは同SHA。parentは `04e998102b4593dcd2daf3997eb3d4e04562b48d`、subjectは `Record patrol 623 B04 source status`、pathは `codex/returns/businesses-1-15.md`。tree blobと内容再hash `203ba70888cf186e6d1a8e4b486795e9ddd54d60` は一致した。巡回623節を実読し、B04価格決裁票・価格承認者・現任責任者・owner/claim receipt・編集権限receipt・保管/提示担当者・正規取得経路はNot retrieved/UNKNOWN、照会未送信、¥980表示を決裁証拠にしていないと確認した。
+
+**判定:** 構築606のcommit・parent・本文・変更4ファイルblobは全件一致。代替P669と事業1–15 P623もcommit・parent・該当本文・変更blobの独立照合が一致した。
+
+**未取得・未解決（Not retrieved/UNKNOWN）:** P210 cutoff表不一致の訂正原典、Clarify項目4の著者訂正原典、商業P386承認・証拠、事業16–50 P613番号差の独立原記録、B51元タスク独立read log、代替レーンのgoal-reset/42原票・割当・現任者台帳、B04の5原票と保管/提示担当者・正規取得経路、各レーンの一次原票・権限・receipt/QA、同一取引ID入金と本人労力の証跡は未取得または未解決。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回614）** Build・代替・事業1–15の読了後に移動したrefがあればSHA-onlyで分離する。P210・Clarify項目4・P386・P613の原典、B51独立read log、代替の業務原票、B04原票と担当者、各レーンの一次原票・権限・receipt/QA、同一取引ID入金と本人労力の証跡を取得する。
