@@ -3274,3 +3274,7 @@ B51元タスク画面は `Domain forbidden` で本文・日時・範囲を取得
 ## 巡回587 — 634分の6レーン照合
 
 前回586報告 `a0d36c1be49e75bd293f60e7406ec23630b42fe8` は開始時 `codex/build-out` のls-remoteと一致。指定6返却を本文・parent・変更path/blob・commit/blob再hashで照合し一致した。商業P594の変更pathは `codex/returns/commercial.md`。代替P648の正しいSHAは `72000f20ce875cd21d942a33d405783df5f2b918` で、P647 parent `a8c90cc…` とは別commit。P649本文が記す別の転記差は、以前の末尾表記で `f` が欠けたもの。B16–50 P604相当は画面表示報告12:00:08/Worked 5m12sとP603本文11:40頃/未計測が不一致。Git commit時刻11:59:50は独立完了記録でなく、完了時刻・Workedの根拠は未取得。P210、Clarify4、B51観測差、業務原票・権限・receipt/QA、売上と労力証跡は未解決/未取得。最終ls-remoteではHQ `0ae039344a0ccc79e6135f19079c2955262424c5`、1–15 `3b3a354e76e6f641b78afab66a6f7614be664917`、16–50 `94e6874cdfe96a67714f9803b623b3d7319e6a99`、代替 `6bd0d49c9a3dd21e814458f73b24dc11163e4220`、商業 `cdf0a294512292a8e5c3734eb32f65f68fa15c0b` が進行。本文は未読・未検証としてSHA-only分離し、CORE `62dc326761c096822798f6171aa39c4ecab24131` は不変。STOP/HOLD50・判定維持。詳細：[巡回587](build-out/patrol-587.md)。
+
+## 巡回588 — 635分の返却照合
+
+前回587報告 `17298ac51caf437182c2e768aea7b34d42b7b3cf` は開始時Build ls-remoteおよびfetch後HEADと一致。指定6 SHA（HQ P594、1–15 P604、16–50 P605相当、B51代替P650相当、商業P595、CORE P617）の本文・parent・path/blobとcommit/blob再hashを照合。開始時には5 laneがさらに1巡進んでいたため、最新HQ P595、B1–15 P605、B16–50 P606相当、代替P651相当、商業P596も同様に照合し、COREはP617から不変。全SHA/hash一致。P603時刻差はP606が再探索したが、独立完了時刻/Worked記録は未取得で未解決。P210/Clarify4、B51画面観測差、一次原票・権限・receipt/QA、取引入金・労力証跡も未取得/未解決。読了後の再測定では各lane先端に追加移動なし。STOP/HOLD50と判定維持。詳細：[巡回588](build-out/patrol-588.md)。
