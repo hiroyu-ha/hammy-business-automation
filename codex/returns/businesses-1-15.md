@@ -19205,3 +19205,43 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側
 ¥980表示を価格決裁として扱っていない。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。価格・判定・PASS変更なし。
 
 **やりのこしたことは？（巡回641続報）** 5原票の原本・正式locator、価格承認者・現任責任者、owner/claim・編集権限receipt、保管・提示担当者・正規取得経路は未取得/UNKNOWN。新しいB04固有ID/locator、権威ある担当者割当、または受領receiptが現れるまで同一検索は繰り返さない。
+
+## 巡回642 — 巡回641完了後のB04固有証跡差分確認
+
+### 前回本文と開始先端
+
+巡回641完了本文（完了 2026-12-07 20:57:56 JST、報告SHA `fee3de465245f7bcfa6596463893b8edbf2cf49d`）を実読した。開始時の `git ls-remote origin refs/heads/codex/businesses-1-15-return` は同じ `fee3de465245f7bcfa6596463893b8edbf2cf49d` を返し、fetch後の自部門HEADとも一致した。作業identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 巡回641完了後の差分
+
+- **接続済みDrive/Gmail:** 巡回641完了時刻の後（`2026-12-07T11:57:56Z`）に変更された資料を絞り、B04と記事ID `naad33c3ea259` を確認した。B04検索で更新後に見つかったのはHQ MASTER DELTA v42（Drive ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`、revision 497、modified `2026-12-07T12:06:52.996Z`／21:06:52 JST）。記事ID検索は該当0件。Gmailは同時刻以降のB04・記事ID・5原票名・custodian・receipt語を含む検索で該当0件、次ページなし。
+- **HQ MASTER DELTA v42:** 本文を読み、`P466` と完全SHA `7f08c992717167018f2f34c66b2cfe5828b7b1db` の記載を確認したが、どちらも0件。更新後の末尾追記は事業16–50のB20 v102検査記録で、B04原票や担当者の追加証跡ではない。P466のHQ側直接確認は引き続き **未確認**。
+- **他部門refの後着差分:** 作業中に進んでいたrefもfetchして該当本文・差分を確認した。HQ `3a28f8409483068179f33c50d8637c0a135fc8a3` はP632独立検証記録、Build `b325439fea35dfe31162fc9c43e4af0ee007b014` はP625後着ref/集約記録、事業16–50 `a2d6d476a50bab0d796e653b105d914b268c0055` はB20 v102検査記録で、B04固有の原票ID・正式locator・権限付き担当者割当・受領receiptを追加していない。事業51–100 `26bb1d668218cd20db08e24253a24e60d284e65d`、Commercial `532aa3fad1568b1258d234ddf7d1e16140af861d`、CORE `b81be3294106af7a679c5c68f9ae79197ee91ca2` は直前確認から不変で、それぞれ別レーン記録だった。これらの更新・参照をB04の一次証跡とは扱わない。
+
+| 部門ref | 巡回642確認時のls-remote SHA | 今回のB04差分判定 |
+|---|---|---|
+| Build-out | `b325439fea35dfe31162fc9c43e4af0ee007b014` | 新しいB04原票・割当・receiptなし |
+| 事業1–15 | `fee3de465245f7bcfa6596463893b8edbf2cf49d` | 巡回641から不変 |
+| 事業16–50 | `a2d6d476a50bab0d796e653b105d914b268c0055` | B20 v102の記録。B04証跡なし |
+| 事業51–100代替 | `26bb1d668218cd20db08e24253a24e60d284e65d` | 直前確認から不変。別レーン |
+| Commercial | `532aa3fad1568b1258d234ddf7d1e16140af861d` | 直前確認から不変。別レーン |
+| CORE | `b81be3294106af7a679c5c68f9ae79197ee91ca2` | 直前確認から不変。別レーン |
+| HQ | `3a28f8409483068179f33c50d8637c0a135fc8a3` | P632検証。P466 SHA・B04原票の新証跡なし |
+
+### 取得可否
+
+差分確認で新しいB04固有原票ID・正式locator・権限付き担当者割当・受領receiptは現れなかった。確認範囲は接続済みDrive/Gmailと上表の取得済み部門refであり、他の保存先における不存在とは断定しない。
+
+| レーン定義どおりの5原票 | 巡回642の取得状態 |
+|---|---|
+| 個別価格決裁票 | **Not retrieved / UNKNOWN** |
+| 価格承認者 | **Not retrieved / UNKNOWN** |
+| 現任責任者 | **Not retrieved / UNKNOWN** |
+| owner/claim receipt | **Not retrieved / UNKNOWN** |
+| 編集権限receipt | **Not retrieved / UNKNOWN** |
+| 保管・提示担当者／正規取得経路 | **Not identified / UNKNOWN** |
+| P466のHQ側直接確認 | **未確認** — HQ MASTER DELTA v42にP466および完全SHAの記載なし |
+
+¥980表示は価格決裁と扱っていない。STOP・HOLD50維持。対外送信・照会・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。価格・判定・PASS変更なし。既存検索を反復せず、次は新しいB04固有ID/正式locator、権限を伴う担当者割当、または正規担当からの受領receiptが出た場合にその原典を確認する。
+
+**やりのこしたことは？（巡回642）** B04の5原票と正式locator、保管・提示担当者・正規取得経路、P466のHQ側直接確認は未取得/未確認のまま。新しいB04固有原票ID・locator・権限付き割当・受領receiptがないため、次の確定にはその証跡が必要。
