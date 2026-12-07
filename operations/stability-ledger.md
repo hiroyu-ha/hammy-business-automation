@@ -3045,3 +3045,6 @@ HQ P607、事業1–15 P617、16–50 P618相当、B51代替P663相当、商業P
 ## 巡回602 — 649分6レーン照合
 
 HQ P608、事業1–15 P618、16–50 P619相当、B51代替P664相当、商業P609、CORE P631の本文・parent・path/blob・commit/blob再hashを照合し全件一致。601でSHAのみ・本文未読だった5ref（HQ・1–15・代替・商業・CORE）は本文確認済み。16–50は新規返却を確認。原票・権限・receipt/QA・取引入金・本人労力の証跡は追加なし。P210/Clarify4、P386、P613番号差、B51 read logは未解決。STOP/HOLD50維持、対外送信/job/判定/PASS変更なし。読了後の再測定では、事業51–100代替ref `20a7720d8b07206f1c6c8d5f8c0fcb6356da7369` への前進を確認した。SHAのみ・本文未読・未検証として次巡回へ分離し、他のrefは変化なし。詳細：`codex/returns/build-out/patrol-602.md`。
+## 巡回603 — 650分6レーン照合
+
+HQ P609、事業1–15 P619、16–50 P620相当、B51代替P665相当、商業P610、CORE P632の本文・parent・path/blob・commit/blob再hashを照合し全件一致。602でSHAのみ・本文未読だった代替refは本文確認済み。読了後の先端移動なし。原票・権限・receipt/QA・取引入金・本人労力証跡は追加なし。P210/Clarify4、P386、P613番号差、B51独立read logは未解決。STOP/HOLD50維持、対外送信/job/判定/PASS変更なし。詳細：`codex/returns/build-out/patrol-603.md`。
