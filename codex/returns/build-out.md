@@ -3383,3 +3383,7 @@ Push後の最終測定でHQ `1cea8a930d7dd9553636402113c202474d04291b` への前
 ## 巡回610 — 巡回657分6レーン集約
 
 巡回609完了 `e4ad2b9ade7ed2bd5e1b533e72399fc7bed22b66` は開始時Build `git ls-remote` と一致。開始時の6レーン実測値も依頼記載値と全件一致。HQ P616 `34643c142ef9391005b18e69c5c53d96ddf9bb70`、事業1–15 P626 `d572899052e76f08371727962d6e4e11ea8dae1c`、事業16–50 P626相当 `a6fecb7aaac656f7eb4646f3b3d22229391e4f9f`、代替P672相当 `200e3a4ef4d02c22f9d7b193b8b3959d5022dfdd`、商業P617 `e3fff9fb3a1951f3fbe62fe63478176c025ea897`、CORE P639 `5fbb5fc8f228348aa3919ff5b2a5e35678e9977d` の本文・parent・path/blob・raw commit/blob再hashを照合し全件一致。代替は指定P671 `7798dde39bcefba2cbc2c90878410084ab8cddd7` の本文・Git構造も確認し、開始時実先端P672相当の直接親と確認。読了後のref移動なし。P210、Clarify4、P386、P613見出し差、B51独立read log、業務一次証跡は未解決/Not retrieved/UNKNOWN。STOP/HOLD50維持、外部送信・定期job変更・判定/PASS変更なし。詳細：[`patrol-610.md`](build-out/patrol-610.md)。
+
+## 巡回611 — 巡回658分6レーン集約
+
+巡回610報告 `c5f369d03da3e6397909fabea828d70be157eae8` は開始時Build `ls-remote` と一致し、開始時6レーン先端も指定SHAと一致。HQ P617 `051a0e1d12093117010de0dcc1a85607c0d37171`、事業1–15 P627 `4b30f4130b0d4cd2061208787976d52ec09c1aaa`、事業16–50 P627相当 `ac465d3b2d50d7b71f9c276cbf342a611f4f4e9e`、代替P673相当 `2798d6d850b75023aa0953e0370dd0a45f45ba65`、商業P618 `8fe180e7a260a0ad0940ae0960db6273ade1bd35`、CORE P640 `64e998c97d39400739aeed6d19fb5e50e0fa676e` の本文・parent・path/blob・commit/blob再hashは全件一致。読了後移動なし。P210/Clarify4、P613差、B51 read log、B04/P386/CORE原票、権限・receipt・取引入金・労力証跡は未解決/Not retrieved。STOP/HOLD50維持。詳細：[巡回611](build-out/patrol-611.md)。
