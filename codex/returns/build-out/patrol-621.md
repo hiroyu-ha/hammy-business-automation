@@ -50,6 +50,8 @@ Build履歴の `patrol 613` subject検索を再実施。Build側に実在する 
 
 読了後の `git ls-remote` は開始時のBuildおよび6 lane先端とすべて一致し、読了後移動なし。
 
+初回push後の測定で事業1–15 `e0406e7bfb25762893bf7012a3cf428b33a317a7`、B51代替 `6e2dc9ef4c57484be7fd273e4a9e6737ecb899e0` への前進を観測。SHAのみ・本文未読・未検証として次巡回へ分離する。Buildは `cc1efe986359e774168339aca1c8d6a26ece57aa`。他laneは今回の測定で開始cutoffから不変。
+
 STOP/HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得は推測で補っていない。
 
 ### やりのこしたことは？
@@ -57,3 +59,4 @@ STOP/HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側�
 - P613独立Build完了本文と正規SHAを特定する。
 - P210 cutoff表不一致、Clarify項目4、事業16–50 P613番号差の一次根拠を取得する。
 - B51元タスク独立read log、各laneの原票・権限・receipt/QA、同一取引ID入金、本人労力の一次証拠を取得する。
+- 初回push後に進んだ事業1–15 `e0406e7bfb25762893bf7012a3cf428b33a317a7` とB51代替 `6e2dc9ef4c57484be7fd273e4a9e6737ecb899e0` の本文を次巡回で照合する。
