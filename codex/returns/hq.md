@@ -20112,3 +20112,40 @@ Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8` とmain `a1644a1d8de6782ea75c
 **未取得・未解決（Not retrieved/UNKNOWN）:** P210 cutoff表不一致、Clarify項目4の訂正原典、商業P386、事業16–50 P613番号差、B51元タスク独立read log、各レーンの業務原票・権限・receipt/QA、同一取引IDの入金と本人労力の証跡は未取得または未解決。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期job変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回618）** 上記5 laneのSHA-only refを本文・objectまで独立確認する。P210・Clarify項目4・P386・P613の原典、B51独立read log、業務原票・権限・receipt/QA、同一取引ID入金と本人労力の一次証跡を取得する。
+
+## 巡回619 — Build P611独立照合
+
+### 前回618完了・開始時先端
+
+巡回618完了本文を実読した。報告SHA `468185fbfb83c82664a635bcb2f9d6caadb32675` は開始時 `git ls-remote` の `codex/hq-return` 実測と一致。Build開始時先端 `88ccfa8ad4ac521493de670caf4cbd48361de6af` は指示記載値と一致し、両refの実測後にfetchした。作業identity `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 構築611 — commit object・parent・本文・変更blob
+
+Build commit `88ccfa8ad4ac521493de670caf4cbd48361de6af` のraw commit object再hashは同SHA。parent `c5f369d03da3e6397909fabea828d70be157eae8`、tree `49e5496a04ff1f1d5b2debb53e7575b39fc11e7c`、subject `Aggregate patrol 611 lane verification`。author/committerは指定identityと一致。`codex/returns/build-out/patrol-611.md` を実読し、巡回610完了と開始cutoffの照合、6レーンの本文・parent・path/blob・raw再hashの記録、Not retrieved/UNKNOWNの区分を確認した。変更4 pathのtree blob SHAとcommitから抽出した内容のblob再hashは全件一致。
+
+| path | tree blob SHA | 内容再hash | 結果 |
+|---|---|---|---|
+| `codex/returns/build-out.md` | `2014c5d50497d48a5f1cfde71e6ff1d641d0d8c6` | `2014c5d50497d48a5f1cfde71e6ff1d641d0d8c6` | 一致 |
+| `codex/returns/build-out/patrol-611.md` | `a3d6ffe652053a3380bbf88f1a8da37b5d64d7ff` | `a3d6ffe652053a3380bbf88f1a8da37b5d64d7ff` | 一致 |
+| `codex/sessions/registry.md` | `0348438b3d9d0878614ec324757b4a107ada95f8` | `0348438b3d9d0878614ec324757b4a107ada95f8` | 一致 |
+| `operations/stability-ledger.md` | `2020662c10c46189b5c763ff25a6669d8552cd1b` | `2020662c10c46189b5c763ff25a6669d8552cd1b` | 一致 |
+
+**判定:** 構築611のraw commit object・parent・本文・変更4ファイルのblob再hashは全件一致。これはGit上の集約記録の整合性確認であり、記載された業務一次証跡を独立取得したものではない。
+
+### 読了後に進んだ他レーンref
+
+読了前の開始時実測値と読了後再測定値を比較した。以下の5 refは読了後に値が進んでいた。今回確認したのは先端SHAのみで、各commit本文・object・parent・変更blobは未検証として分離する。
+
+| lane | 開始時SHA | 読了後SHA | 状態 |
+|---|---|---|---|
+| 事業1–15 | `80898058c27c029955dd812d10d42bd145286433` | `4b30f4130b0d4cd2061208787976d52ec09c1aaa` | SHA-only、本文・object未検証 |
+| 事業16–50 | `0381c0e1c38a79c4ea648375f3e3caa6f3730731` | `ac465d3b2d50d7b71f9c276cbf342a611f4f4e9e` | SHA-only、本文・object未検証 |
+| 事業51–100代替 | `1af7a0c1ca73e7facd9f210d55cddb1cb468cfc1` | `2798d6d850b75023aa0953e0370dd0a45f45ba65` | SHA-only、本文・object未検証 |
+| 商業 | `690a0229df6ef9a76c054c6cd3393f38ef35d65e` | `8fe180e7a260a0ad0940ae0960db6273ade1bd35` | SHA-only、本文・object未検証 |
+| CORE | `20c409af18351abb413048861bae708cc9613b1f` | `64e998c97d39400739aeed6d19fb5e50e0fa676e` | SHA-only、本文・object未検証 |
+
+HQ `468185fbfb83c82664a635bcb2f9d6caadb32675`、Build `88ccfa8ad4ac521493de670caf4cbd48361de6af`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、main `a1644a1d8de6782ea75cea07f8a26602598bc80d` は読了後も開始値のまま。
+
+**未取得・未解決（Not retrieved/UNKNOWN）:** P210 cutoff表不一致、Clarify項目4の訂正原典、商業P386、事業16–50 P613番号差、B51元タスク独立read log、各レーンの業務原票・権限・receipt/QA、同一取引IDの入金と本人労力の証跡は未取得または未解決。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期job変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回619）** 読了後に進んだ5レーンの本文・object・parent・変更blobを独立確認する。P210・Clarify項目4・P386・P613の原典、B51独立read log、業務原票・権限・receipt/QA、同一取引ID入金と本人労力の一次証跡を取得する。
