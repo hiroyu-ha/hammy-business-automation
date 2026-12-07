@@ -3425,3 +3425,5 @@ Push後の最終測定でHQ `1cea8a930d7dd9553636402113c202474d04291b` への前
 巡回617 push後の `git ls-remote` はBuild `8d16182b79bd65cf0fe68e78c3c83768a518abc4` と一致。さらにHQ `7a9cbc59eb958872544b8897acebf43ce7f9198a`、代替 `5e3c67b4160c7ff58958516d9de3b1b1f8a32a20`、商業 `f205831691df2075fd3a1bc6d61a3bb570a31de2` へ前進し、SHA-only・本文未読・未検証で分離。他3 laneは不変。詳細：[巡回617](build-out/patrol-617.md)。
 
 巡回617最終測定でCORE `e9316378d5f5aa825c090c0c376754d34805d7a5` への追加前進を確認。SHA-only・本文未読・未検証として分離。Build報告と他lane先端は次回測定で再確認する。詳細：[巡回617](build-out/patrol-617.md)。
+
+巡回617の追加ls-remoteで事業1–15 `81da93a4d202a048f1ad1cfa9dbfe575b39d574a` への前進を確認。SHA-only・本文未読・未検証として分離。詳細：[巡回617](build-out/patrol-617.md)。

@@ -4795,3 +4795,5 @@ Previous Build SHA `aa12c1e9e23443fee2ad0aa001834577351205c7` matched start ls-r
 Patrol 617 post-push ls-remote matched Build `8d16182b79bd65cf0fe68e78c3c83768a518abc4`. HQ `7a9cbc59eb958872544b8897acebf43ce7f9198a`, B51 alternate `5e3c67b4160c7ff58958516d9de3b1b1f8a32a20`, and Commercial `f205831691df2075fd3a1bc6d61a3bb570a31de2` advanced after the read and are SHA-only/unread/unverified. Other three lane tips did not move. Details: `../codex/returns/build-out/patrol-617.md`.
 
 A final Patrol 617 measurement observed CORE advance to `e9316378d5f5aa825c090c0c376754d34805d7a5`; SHA-only/unread/unverified. Other reported lane tips were unchanged in that check.
+
+A subsequent Patrol 617 ls-remote observed B1–15 advance to `81da93a4d202a048f1ad1cfa9dbfe575b39d574a`; SHA-only/unread/unverified. Details: `../codex/returns/build-out/patrol-617.md`.

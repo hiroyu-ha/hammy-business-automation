@@ -3133,3 +3133,5 @@ Further post-push ls-remote observed B1–15 `3bde16d00fc510eb582c23283532171ca9
 巡回617 push後Build `8d16182b79bd65cf0fe68e78c3c83768a518abc4` を確認。HQ `7a9cbc59eb958872544b8897acebf43ce7f9198a`、事業51–100代替 `5e3c67b4160c7ff58958516d9de3b1b1f8a32a20`、商業 `f205831691df2075fd3a1bc6d61a3bb570a31de2` が追加進行し、SHA-only・本文未読・未検証として分離。他laneは不変。詳細：`../codex/returns/build-out/patrol-617.md`。
 
 巡回617最終測定でCORE `e9316378d5f5aa825c090c0c376754d34805d7a5` へ前進。SHA-only・本文未読・未検証として分離。詳細：`../codex/returns/build-out/patrol-617.md`。
+
+巡回617追加測定で事業1–15 `81da93a4d202a048f1ad1cfa9dbfe575b39d574a` へ前進。SHA-only・本文未読・未検証として分離。詳細：`../codex/returns/build-out/patrol-617.md`。
