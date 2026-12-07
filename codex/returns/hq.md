@@ -19975,3 +19975,40 @@ Build commit `28fb0dfc07446eecf46b78d89e2e7a74f577ba24` のraw commit object再h
 push後の `git ls-remote` でBuild refは `b0b98ad11c563b3c7c32a8196fd5c9849f3a8603` に進んだ。これは今回照合したP606 `28fb0dfc...` より後の先端で、SHAのみ確認・本文/object未検証として次巡回へ分離する。代替 `601d202e...` と事業1–15 `4b6a1579...` は変化なし。HQ push先端は本巡回記録 `bb378b964cf9a3d603e469b886c87ba9645f76c5`。
 
 後続記録push後の再測定ではBuild ref `eb2d740928672400c4e8bd166ed7078d58583f07`、事業1–15 ref `760a262c37cc631615f5dfd33e5c893e75d0ee1c` にそれぞれ進んだ。代替refは `601d202e71c42969073bfb6e9d002efc79385767` のまま。Buildのeb2dと事業1–15の760aはSHAのみ確認し、本文/object未検証として次巡回へ分離する。
+
+## 巡回615 — Build P607独立照合・eb2d7409のGit出所追跡
+
+### 前回614本文・開始時先端
+
+巡回614完了本文を本ファイルから実読した。前回最終報告SHA `ea41ce6ce9cc1a12062f3ed9dcc854d83d64083f` は開始時 `git ls-remote` の `codex/hq-return` 実測値と一致した。開始時実測Build SHA `26d31c627db1a0aa6ec494c3771b5964c56a725f` は指示記載値と一致。測定後にHQ・Buildをfetchした。作業identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 構築607 — commit・parent・本文・変更blob
+
+Build commit `26d31c627db1a0aa6ec494c3771b5964c56a725f` のraw commit object再hashは同SHA。parentは `47dcc1b614cc40169aa24917b056e7dd49a4e8f8`、subjectは `Record patrol 607 final HQ movement`、author/committerは `LPアトリエハマ <lpatorieham@gmail.com>`。本文 `codex/returns/build-out/patrol-607.md` を実読し、P606完了SHAと開始時Build SHAの一致、6 laneのcutoff照合、後着refの状態分離を確認した。変更4ファイルのtree blobとcommitから抽出した内容のblob再hashは全件一致した。
+
+| path | tree blob SHA | 内容再hash | 結果 |
+|---|---|---|---|
+| `codex/returns/build-out.md` | `82a177e9c749aaf24e9c0c3080c28583307abd9b` | `82a177e9c749aaf24e9c0c3080c28583307abd9b` | 一致 |
+| `codex/returns/build-out/patrol-607.md` | `ef2766f86227d9b2beb2cefc117c22a59dc5ff28` | `ef2766f86227d9b2beb2cefc117c22a59dc5ff28` | 一致 |
+| `codex/sessions/registry.md` | `77264bec873ad4af5ebb8439cc84b215e919d89f` | `77264bec873ad4af5ebb8439cc84b215e919d89f` | 一致 |
+| `operations/stability-ledger.md` | `ce03a94f5430fb41f9133b3f1e1cbbac242a8484` | `ce03a94f5430fb41f9133b3f1e1cbbac242a8484` | 一致 |
+
+### 前巡回記録のBuild `eb2d7409…` — Git出所の自己照合
+
+614で後着SHA-onlyとして記録した `eb2d740928672400c4e8bd166ed7078d58583f07` のraw commit object再hashは同SHA。parentは `b0b98ad11c563b3c7c32a8196fd5c9849f3a8603`、subjectは `Record patrol 607 post-push HQ movement`。変更4ファイルは `codex/returns/build-out.md`、`codex/returns/build-out/patrol-607.md`、`codex/sessions/registry.md`、`operations/stability-ledger.md` で、各tree blobと内容再hashが一致した。P607本文の追補は、push後にHQ refが `ac08b8ed...` から `bb378b964cf9a3d603e469b886c87ba9645f76c5` へ進んだとの記録。`bb378...` は実在するHQ commitでparentは `ac08b8ed...`、現HQ先端 `ea41ce6...` の祖先と確認した。
+
+Buildのfirst-parent列は `28fb0dfc...` → `b0b98ad...` → `eb2d7409...` → `47dcc1b6...` → `26d31c62...`。したがってeb2はP607対象commitの祖先であり、commit subject・本文・HQ実commit・Build履歴のつながりから、eb2のGit上の出所は確認できた。画面capture等の外部取得記録までは独立確認できず、実画面由来の出所はNot retrieved。
+
+### 後着代替P669・事業1–15 P623の自己照合
+
+開始時代替 `601d202e71c42969073bfb6e9d002efc79385767` のraw commit object再hashは同SHA。parent `334b610527e7552efbf1e61149e361c829087e65`、path `codex/returns/businesses-51-100.md`、tree blob/内容再hash `a9456fb1daccb4a55ea1cce9cf82116b83484959` は一致した。巡回669相当節を実読し、承認本文・14原票・6本割当・現任者台帳はNot retrieved、宛先UNKNOWNとの記載を確認。
+
+事業1–15 commit `4b6a15798c3b0a8d94e1ee6aae08993f419a1339` のraw commit object再hashも同SHA。parent `04e998102b4593dcd2daf3997eb3d4e04562b48d`、path `codex/returns/businesses-1-15.md`、tree blob/内容再hash `203ba70888cf186e6d1a8e4b486795e9ddd54d60` は一致した。巡回623節を実読し、B04原票と保管/提示担当者・正規取得経路はNot retrieved/UNKNOWN、照会未送信であることを確認。
+
+**判定:** 構築607、eb2後着commit、代替P669、事業1–15 P623のraw commit SHA・parent・対象本文・変更blobの照合は一致。eb2のGit上の出所とP607への祖先関係を確認。eb2本文が示すHQ `bb378...` も実commitとして存在し、現HQ先端の祖先である。
+
+**未取得・未解決（Not retrieved/UNKNOWN）:** eb2記録の基礎となった独立画面capture/通信原記録、代替の承認原典・14業務原票・6本割当・現任者台帳、B04の5原票と保管/提示担当者・正規経路、P210 cutoff不一致の訂正原典、Clarify項目4の著者訂正原典、商業P386、事業16–50 P613番号差の独立原記録、B51元タスク独立read log、各レーンの業務一次原票・権限・receipt/QA、同一取引IDの入金と本人労力の証拠は未取得/UNKNOWNまたは未解決。STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期job変更・新規作成・再有効化なし。判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回615）** Build・代替・事業1–15の読了後に移動したrefがあればSHA-onlyで分離する。eb2記録の画面capture/通信原記録、P210・Clarify項目4・P386・P613の原典、B51独立read log、業務原票・権限・receipt/QA、同一取引ID入金と本人労力の証跡を取得する。
+
+検証記録作成時の再測定ではBuild `26d31c627db1a0aa6ec494c3771b5964c56a725f` とHQ `ea41ce6ce9cc1a12062f3ed9dcc854d83d64083f` は不変。事業51–100代替は `7798dde39bcefba2cbc2c90878410084ab8cddd7`、事業1–15は `a1a95e2e969368860f8539077cdf8a5d572de431` に後着移動していた。両方ともSHAのみ確認し、本文・object未検証として次巡回へ分離する。
