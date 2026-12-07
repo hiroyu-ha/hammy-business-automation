@@ -18532,3 +18532,24 @@ v42には別の `U1:X151` / QA_NATIVE `P1332:Z1363` のFORMULA検収（30/30一�
 **前進・停止点:** v42、v100、最新QA候補、進捗シートおよび限定Drive/Gmail検索を再照合した。取得状態を変える本番原典は確認できず、全対象をNot retrieved / UNKNOWNのまま保持する。前回613のSHAは一致したが、Git記録では対象本文が巡回612と表示される番号差も未解決。照会は下書きまでで未送信。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、ChatGPT定期ジョブ変更なし、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。
 
 **やりのこしたことは？（巡回614相当）** Custodianの正式実名・担当ID・権限・正式照会経路、canonical locator/revision/cutoff、承認済みB20 row/key、U1/U2の正式名称・期間・原票ID・格納先・担当/権限・原本/receipt、対象事業の同一取引IDによる入金証跡は未取得。別tab・別台帳・未接続保管先は未確認。前回613報告番号とGit上の巡回612記録の番号差も未解決。照会先未特定で照会文は未送信。P210 cutoff表不一致とClarify項目4も未解決。
+
+## 巡回615相当 — 原典取得可否と613番号差の再確認
+
+- **開始時先端・614本文の照合:** 開始時 `git ls-remote origin refs/heads/codex/businesses-16-50-return` は `a522b2d473408600578654c4e722b530af6fe92a`。前回614報告SHAと一致し、fetch後HEADも同一。614コミットの親は `bf8571451e927c63346ae4b2421c171e3eab2127`、author LPアトリエハマ <lpatorieham@gmail.com>、subject `Record patrol 614 source availability review`、署名状態 `N`。identityは LPアトリエハマ <lpatorieham@gmail.com>。
+- **614本文の実読:** 614記録の取得対象はすべてNot retrieved / UNKNOWNで、P210 cutoff表不一致とClarify項目4は未解決。613報告SHA `bf8571451e927c63346ae4b2421c171e3eab2127` とその時点のHEAD一致は確認済みだが、Git上の本文見出しは巡回612相当および検索範囲補足である、と614は記録していた。
+- **原典再確認:** HQ MASTER DELTA v42（Drive ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`、更新 `2026-12-07T04:47:52.280Z`）、MASTER_INDEX v100（`1b0XgktgY4Oyg_uFLD3zv10WcfwotuJTc`、更新 `2026-12-07T00:00:49.486Z`）、進捗シート（`1-GZKgzsssMqKcKkQQQM6GpXBkHB34zm5e6VyUdjajIw`）およびQA_ONLY候補シート（`1FvW_dY67S1CtU8bR-rsp2QvNI9B_uF1JNNM3fNPZcRI`、更新 `2026-12-07T00:33:07.468Z`）を再確認。HQ v42本文で「custodian」「台帳管理者」は一致0。MASTER_INDEXは研究権限のみ・現claim新証拠なしと記載。進捗シート「入力」`A1:Q1065`ではB20/事業20/U1/custodianは一致0、U2は別案件ログ1行、ownerは別案件1行。QA_ONLY候補の`A1:AF1065`ではB20/事業20/U1/custodian/owner一致0、U2は別案件ログ1行。どの一致も事業20の原典・担当証拠に転用しない。
+- **613見出し差の訂正可否:** Gitで確認できる報告SHA `bf8571451e927c63346ae4b2421c171e3eab2127` のcommit timeは2026-12-07 14:02:54 JST、親 `ee6f0b27ff4be5f191b58695f4c6a874dc2b2d50`、subject `Clarify patrol 612 sheet search scope`、変更は返却ファイルへの2行追加。追加箇所は「612相当の検索範囲補足」と明記され、独立した巡回613本文/見出しまたは613と明示する原記録は現Git履歴に見当たらない。SHA一致とcommit時刻だけでは、補足を613へ付け替えるべきか、別の613本文が欠落したかを決められない。原記録なしに番号を改変するのは根拠不足のため訂正せず、差は未解決のまま保持する。訂正に必要なものは613完了時の原本文または613を明示した独立記録。
+
+| 取得対象 | 615取得判定 | 今回の不足・境界 |
+|---|---|---|
+| Custodian正式実名・担当ID・権限・正式照会経路 | Not retrieved / UNKNOWN | 任命・割当・権限・正式窓口の原典なし。 |
+| Canonical locator/revision/cutoff | Not retrieved / UNKNOWN | 承認済み正本・適用revision/cutoffを示す原典なし。 |
+| B20 row/key・承認crosswalk | Not retrieved / UNKNOWN | 本番で承認された安定key/crosswalkなし。QA行ラベルや別案件ログは該当しない。 |
+| U1/U2正式名称・期間・原票ID・格納先・取得担当/権限 | Not retrieved / UNKNOWN | source register、個別locator、担当/権限割当なし。 |
+| U1/U2原本/native export・receipt | Not retrieved / UNKNOWN | 原本および受領receipt未取得。 |
+| 対象事業の同一取引IDによる受注から着金までの証跡 | Not retrieved / UNKNOWN | 月5万円/月20万円の達成を裏付ける原典なし。達成扱いにしない。 |
+| 613見出し番号差 | 未解決 | SHAの存在・一致は確認したが、613本文の原記録がなく、補足を613に再分類する根拠は不足。 |
+
+**前進・停止点:** 既知の最新原典と検索範囲を再確認したが、取得状態が変わる本番根拠は得られず、原典項目はNot retrieved / UNKNOWNを維持。613の番号差はGit commit metadataと本文までは照合できたが、訂正の根拠となる独立613原記録がなく未解決。照会は下書きまでで未送信。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、ChatGPT定期ジョブ変更なし、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。
+
+**やりのこしたことは？（巡回615相当）** Custodian情報、canonical locator/revision/cutoff、承認済みB20 row/key、U1/U2原典・担当/権限・原本/receipt、同一取引IDの入金証跡は未取得。613完了時の原本文または独立記録がなく、見出し番号差の訂正は未解決。P210 cutoff表不一致とClarify項目4も未解決。照会先未特定のため下書き未送信。
