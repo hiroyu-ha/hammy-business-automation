@@ -3119,3 +3119,7 @@ Further post-push ls-remote observed B1–15 `3bde16d00fc510eb582c23283532171ca9
 巡回662分の指定6件はcommit/parent/path/blob/再hash一致。読了後に事業1–15 `65010561eb527e75572fcd1475232423d3b7b686` と事業51–100代替 `ef27717ef386dad94df1322d1cb4d16827de88e6` へ前進したためSHA-only・未読・未検証。Build巡回613の独立本文/SHAは未解決（`95e01…`は巡回612後着refの記録、報告された`3dab5…d891f56c`はobjectなし。実在する集約commitは`3dab5…d801f56c`）。B16の前回値差は`ed296…`の直接子が`25df…`であることを確認し、今回cutoffは一致。P210/Clarify4、P613番号差、B51 read log、原票・権限・receipt、収益/労力一次証跡は未解決/Not retrieved/UNKNOWN。STOP/HOLD50と判定を維持し、外部送信・job変更なし。詳細：`../codex/returns/build-out/patrol-615.md`。
 
 巡回615 push後再測定でBuild `87e9854745c6a473d95374979d7f5f6a549750a5` を確認。HQ `05993130a240c19a37038ab447d1e79659694b86`、事業16–50 `f349c89630d85cf5528d4f9b8750e4596320bc8f`、商業 `138ae879b29f35c7bad240b21983b8eb4c718ca7`、CORE `a48c9b96e2325a41378540bac1149a089c6c7dc3` が追加進行。全件SHA-only・本文未読・未検証。B1–15 `65010561eb527e75572fcd1475232423d3b7b686`、代替 `ef27717ef386dad94df1322d1cb4d16827de88e6` もSHA-onlyのまま。詳細：`../codex/returns/build-out/patrol-615.md`。
+
+## 巡回616 — 663分の証跡境界
+
+指定6件の本文・parent・path/blob・再hashは一致。B51代替指定 `ef27717ef386dad94df1322d1cb4d16827de88e6` に対し開始時実refは `88d3a90ff4d084e1539628ce65ed1ec060465a4b` で先行。不一致のef277本文は確認し、88d3はSHA-only・未読・未検証。読了後にHQ `89499dd22be0377a5e82e4b3ecd6cdca003490c4`、事業1–15 `266d3d8cf9aea43a399809398109dbc857177ab1`、商業 `b1a09337ac8599cf85a30e05bbfd4b2b801094ca` へ進行し、SHA-onlyで分離。P613独立本文/SHAは未解決。P210/Clarify4、B16番号差、B51 read log、原票・権限・receipt・入金/労力証跡は未解決/Not retrieved/UNKNOWN。STOP/HOLD50・判定維持、外部送信・job変更なし。詳細：`../codex/returns/build-out/patrol-616.md`。
