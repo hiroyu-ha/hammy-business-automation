@@ -18212,3 +18212,30 @@ v42には別の `U1:X151` / QA_NATIVE `P1332:Z1363` のFORMULA検収（30/30一�
 **前進と状態:** v42末尾の40/40表示行対応およびv100の「研究権限のみ・現owner/claim新証拠なし」を原典で再確認し、表示の対応と正式な識別子/責任者の確定を区別した。要求された責任者・正本・row/key・U1/U2原典は未取得のまま。次に必要なのは、権限あるHQ custodianの任命/権限原典とowner/claimの現行原票、承認済みcanonical locator/revision/cutoffおよび安定key crosswalk、U1/U2 source registerと各原本・receipt。社内照会文は下書きまで、送信なし。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、ChatGPT定期ジョブの変更なし、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4も未解決のまま維持。
 
 **やりのこしたことは？（巡回598相当）** Custodian実名・担当ID・権限・照会経路、canonical locator/revision/cutoff、承認済みB20 row/key、U1/U2各原票の定義・期間・ID・格納先・担当・権限・原本・receiptは未取得。照会文は未送信。P210 cutoff表不一致とClarify項目4は未解決。
+
+## 巡回599相当 — 事業16–50の停止点と取得可否
+
+- **開始時照合:** `git ls-remote origin refs/heads/codex/businesses-16-50-return` の再実測値 `797f2e0b3acc3fa826835157fd8e20cea57e5edd` は、本部記載の巡回598報告SHAと一致。照合後にfetchし、開始HEADも同じ。598コミット親は `1b5a3a6dec127a5927f8117abadf138130d8ec19`、件名 `Record patrol 598 source availability review`、当該時点の本ファイルblob `d826a2adcdcfd47e4de815efc071e924ea324862`。identityは LPアトリエハマ `<lpatorieham@gmail.com>`。最初のコミット前の `git log` 署名状態は `N`。
+- **最新参照の確認:** HQ MASTER DELTA v42（Drive ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`、取得時更新 `2026-12-07T01:50:33.733Z`）と16–50 MASTER_INDEX v100（Drive ID `1b0XgktgY4Oyg_uFLD3zv10WcfwotuJTc`、更新 `2026-12-07T00:00:49.486Z`）を再取得した。v42は入力範囲 `R3:X1065` と表示範囲 `A2:F50` の40/40行対応を報告するが、これは安定識別子や承認済みcrosswalkの証明ではない。v100は研究権限のみ、現owner/claimの新証拠なし、現行owner/claim取得後の照合を次工程としている。v100の親フォルダ直下ではv100が最新のMASTER_INDEXとして表示され、v76は匿名・非本番QA、v99は旧版だった。これらはcanonical台帳やcustodian任命原典ではない。
+- **追加検索:** Drive `B20 custodian owner-claim`、`B20 stable key crosswalk`、`U1 U2 source register B20` は専用原典の結果なし。`16-50 MASTER_INDEX v102` はHQ v42等を返したがv102本文を取得できなかった。Gmailの限定検索 `"B20" ("custodian" OR "owner-claim")` と `"U1" "U2" "事業20"` は各0件・次ページなし。検索は接続済みサービスの結果範囲に限り、全保管先での不存在とは扱わない。
+
+| 要件 | 判定 | 今回の確認と不足 |
+|---|---|---|
+| Custodian正式実名 | 未取得 / UNKNOWN | v42/v100に任命者の実名なし。Drive file owner表示は任命の代替にならない。 |
+| 担当ID・権限・照会経路 | 未取得 / UNKNOWN | 役割を実名/IDに結び付ける任命・権限範囲・正式窓口の原典なし。 |
+| Canonical locator/revision/cutoff | 未取得 / UNKNOWN | v42/v100は受入・研究資料。承認済み正本指定、適用revision、cutoffの原典なし。 |
+| B20 row/key | 未取得 / UNKNOWN | `R3:X1065` と `A2:F50` はデータ/表示範囲。40/40表示対応は承認済み安定keyではなく、既記録の `row/key@-1` を覆さない。 |
+| U1名称・期間・原票ID・格納先 | 未取得 / UNKNOWN | U1を定義するsource registerと個別locatorなし。`U1:X151` はセル範囲で原票IDではない。 |
+| U1担当・取得権限・原本・receipt | 未取得 / UNKNOWN | 取得者/権限の割当、原本/native export、receiptなし。 |
+| U2名称・期間・原票ID・格納先 | 未取得 / UNKNOWN | U2を定義するsource registerと個別locatorなし。 |
+| U2担当・取得権限・原本・receipt | 未取得 / UNKNOWN | 取得者/権限の割当、原本/native export、receiptなし。 |
+
+**停止点と未送信照会案:** 要求項目は今回も特定できず、事業20の本番接続前提は未閉鎖。現行owner/claimを所管する権限ある担当者とcanonical sourceが判明していないため、照会の宛先も確定できない。下記を内部下書きとして記録し、送信していない。
+
+> 件名案：事業20 owner/claim正本とU1/U2原票の所在・取得担当確認（未送信）
+>
+> HQ台帳のcustodianについて、任命原典の所在、正式氏名、担当ID、権限範囲、正式な照会経路をご提示ください。あわせて、B20 owner/claimのcanonical locator・revision・cutoff、および表示範囲ではなく安定したrow/keyと承認済みcrosswalkを確認できる原典をご提示ください。U1/U2それぞれについて、正式名称・対象期間・原票ID・格納先・取得担当・取得権限、native original/exportと受領receiptの所在をご提示ください。未取得の項目があれば、保有元/担当と次に必要な証跡を明記してください。
+
+**前進と制約:** HQ v42の更新済み本文、v100とその格納フォルダ、限定Drive/Gmail検索を再照合し、40/40表示対応を安定keyと誤認しない停止条件を明確化した。custodian・正本・B20 key・U1/U2の取得状態は変わらずUNKNOWN/Not retrieved。照会は下書きのみ。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、ChatGPT定期ジョブの変更なし、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4も未解決のまま維持。
+
+**やりのこしたことは？（巡回599相当）** Custodianの任命原典・実名・担当ID・権限・照会経路、canonical locator/revision/cutoff、承認済みB20 row/key、U1/U2各原票の定義・期間・ID・格納先・担当・権限・native original・receiptは未取得。下書きの送信先も未特定で未送信。P210 cutoff表不一致とClarify項目4は未解決。
