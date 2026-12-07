@@ -2946,3 +2946,7 @@ Six lane-return tips were body/parent/path/blob and commit/blob rehash checked; 
 ## Patrol 578 evidence boundary — 2026-12-07 JST
 
 All six lane refs remained unchanged at the P577 cutoff; commit/parent/path/blob and rehash checks matched. No new lane completion was available. This repository recheck does not establish revenue, transaction continuity, job execution/delivery, independent QA, or seven-day stability. The B51 original-task observation gap remains unresolved (`Domain forbidden`). No job was inspected or changed; STOP/HOLD50 and verdicts remain unchanged. P210 and Clarify item 4 remain unresolved. Details: `../codex/returns/build-out/patrol-578.md`.
+
+## Patrol 579 evidence boundary — 2026-12-07 JST
+
+All six lane returns advanced after P578; HQ, B1–15, B16–50 and Commercial each advanced once more, then CORE and B51 alternate each advanced once more. Twelve commits were body/parent/path/blob and commit/blob rehash checked; all matched. These repository checks do not prove revenue, transaction continuity, execution/delivery, independent QA, or seven-day stability. The B51 original-task observation gap remains unresolved (`Domain forbidden`, no text/date/range). No job was inspected or changed; STOP/HOLD50 and verdicts remain unchanged. P210 and Clarify item 4 unresolved. Details: `../codex/returns/build-out/patrol-579.md`.

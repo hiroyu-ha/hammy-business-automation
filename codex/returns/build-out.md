@@ -3234,3 +3234,7 @@ B51元タスク画面は `Domain forbidden` で本文・日時・範囲を取得
 ## 巡回578 — 6レーン先端再確認
 
 巡回577本文を実読。前回報告Build SHA `66f56401296b21cbcc2fc8bf9861060b64bd623f` は開始時ls-remoteおよびfetch後HEADと一致。6レーンの開始値は巡回577の最終値とすべて一致し、fetch後にも動きなし。commit/parent/path/blobとcommit/blob再hashを再確認して一致。577以降の新規完了lane commit・追加未読refはいずれも0件。B51元タスクの `Domain forbidden` と本部/HQ側の2026-12-05読了申告の差は未解消。STOP/HOLD50維持、外部送信・job変更・判定/PASS変更なし、P210/Clarify4未解決、HAMMY-MONEY-001の入金/労力証跡未取得。詳細：[巡回578](build-out/patrol-578.md)。
+
+## 巡回579 — 6レーン新返却照合
+
+巡回578本文を実読。前回Build `28d7f6ca7fd4ef24a48ece4a6b62cfd37d97a19a` は開始時ls-remoteとfetch後HEADに一致し、依頼記載の開始6レーンSHAも実測一致。6 laneすべてが最初の読了までに1 commit進み、その後HQ・1–15・16–50・商業が各1 commit、最後にCOREが1 commit追加で進んだ。計12 commitの本文・parent・path/blob・commit/blob再hashを照合し一致した。最終先端：HQ `38b3c3cde8fb0a9631ce4bc3185876864e5a17ab`、1–15 `b714c74f12227cb5de5660a4ea18c2aeaaffd2ba`、16–50 `1b5a3a6dec127a5927f8117abadf138130d8ec19`、51–100代替 `149f92902df7005116b2be52bc8b42b13e0895bd`、商業 `7c5d00f1f583f5f07f265799b9c8e99dcdc94e08`、CORE `32796fbcd9aaa82a4f790b5adc00ddb6595960bd`。内訳は初回6、HQ/B1/B16/商業の後続4、CORE後続1、B51代替後続1。B51元タスク画面は再読み込み後も `Domain forbidden`、本文/日時/範囲未取得で、2026-12-05まで読了という本部/HQ申告との観測差は未解消。強化14は巡回578の主題に対して非該当。STOP/HOLD50維持、対外送信・定期job変更・判定/PASS変更なし、P210/Clarify4未解決、取引入金/労力証跡未取得。詳細：[巡回579](build-out/patrol-579.md)。
