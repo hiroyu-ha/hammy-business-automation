@@ -4843,3 +4843,7 @@ A subsequent Patrol 617 ls-remote observed B1–15 advance to `81da93a4d202a048f
 672分の6 laneを本文・parent/path/blob/raw commit/blob再hashで照合し一致。P624でSHA-onlyだったHQ、B1–15、B16–50、COREを本文確認。B1–15後着SHAは今回cutoff commitの直接親として両方検証。P613専用Build本文/正規SHAは未解決、P210/Clarify4、B16番号差、B51 read log、laneの業務一次原票・権限・receipt・収益/労力証跡は未取得/UNKNOWN。読了後B51代替 `26bb1d668218cd20db08e24253a24e60d284e65d` はSHA-only/unread/unverified。STOP/HOLD50維持、対外送信・job変更・判定/PASS変更なし。詳細 `../codex/returns/build-out/patrol-625.md`。
 巡回625初回push後、HQ・商業・COREが前進。SHA-only/unread/unverifiedとして分離。B1–15、B16–50、B51代替は直前測定から不変。詳細 `../codex/returns/build-out/patrol-625.md`。
 巡回625の2回目push後、B16–50 ref `a2d6d476a50bab0d796e653b105d914b268c0055` への追加前進をSHA-only/unread/unverifiedで分離。他laneは直前測定から不変。
+
+## 巡回626 evidence boundary — 2026-12-07 JST
+
+673分6 lane本文・parent/path/blob/raw commit/blob再hashを照合し一致。P625後着6 laneを本文確認。B51指定 `26bb1d66…` と開始時実先端 `75f3295d…` は親子連続で両方検証済み。P613独立Build本文/SHA未解決。P210/Clarify4、B16見出し差、B51 read log、業務一次原票/権限/receipt/収益/労力証跡は未取得/UNKNOWN。読了後のCommercialとCOREはSHA-only/unread/unverified。STOP/HOLD50維持、対外送信/job変更/判定/PASS変更なし。詳細 `../codex/returns/build-out/patrol-626.md`。
