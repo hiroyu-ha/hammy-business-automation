@@ -20530,3 +20530,58 @@ STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側
 ### 初回push後のref前進（SHA-only・未検証）
 
 巡回628記録の初回push後に再測定した `git ls-remote` でBuild `4af749d347f5a9ecd39e191161279c8888587a91`、事業1–15 `e0406e7bfb25762893bf7012a3cf428b33a317a7`、事業16–50 `2bdbde17665278e8c03ef1c047ff6c693e4b917d`、商業 `e6e906ff237ab39beab6e7d3b783a3ff123338f3`、CORE `ab2475207e246f671ee6487c1e7981486ceded7a` への前進を観測した。いずれもSHAのみ確認し、今回の本文・object・parent・blob独立検証には含めず、未検証として次巡回へ分離する。B51代替 `6e2dc9ef4c57484be7fd273e4a9e6737ecb899e0`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、main `a1644a1d8de6782ea75cea07f8a26602598bc80d` は直前snapshotから不変。HQ `3f75a1652b1379c16b95005ca01acd4ba3a54f9a` は本巡回628記録のpush先端。
+
+## 巡回629 — Build P621独立照合・P628後着refの追跡
+
+### 前回完了・開始時先端
+
+巡回628完了本文を実読した。報告先端 `197a3ee78e7f00f8195a7f7d708bc6dc8c173033` は開始時 `git ls-remote` の `codex/hq-return` 実測値と一致。開始時 `codex/build-out` は `4af749d347f5a9ecd39e191161279c8888587a91` で、ユーザー指定値と一致。実測後にHQ・Buildをfetchし、identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 指定Build SHAとP621実集約commit
+
+指定SHA `4af749d347f5a9ecd39e191161279c8888587a91` のraw commit再hashは一致。parent `8a06f31cd92988432ee47c04ae19e28469199a05`、tree `adbadb07309b21720a93e95193cb9115d2eed7bc`、subject `Record patrol 621 commercial late movement`。指定SHAはP621集約後の商業ref更新commitであり、集約commitではない。本文と変更された `codex/returns/build-out/patrol-621.md` の追記を実読した。変更4 pathのblob再hashは全件一致。
+
+P621集約commitは `cc1efe986359e774168339aca1c8d6a26ece57aa`。raw object再hash一致、parent `7ae701ea47da42882cf24f35b75d6d3f4012ba13`、tree `eb9c4fce6f29521c70d3874125c71c8284f0aab1`、subject `Aggregate patrol 621 lane returns`。P621集約本文を実読し、6レーンの返却記録と未取得・未解決状態を確認。集約のblobは以下のとおり全件内容再hash一致。
+
+| P621集約path | tree blob SHA = 内容再hash |
+|---|---|
+| `codex/returns/build-out.md` | `bc463d744984263ba1183cf96788060225f4488e` |
+| `codex/returns/build-out/patrol-621.md` | `408b89ae466bcea899158b37763844841201d91c` |
+| `codex/sessions/registry.md` | `a02c0a4906b4c8ae20376e8d9e3e7fbceaa6e263` |
+| `operations/stability-ledger.md` | `2d873db8a1a5f08f22d827342499acf51fef4b6b` |
+
+P621集約後のBuild commit chainは `cc1efe…` → `64b4e1a29604da7628c1553108d817b0b8780c5a`（後着lane ref）→ `8a06f31cd92988432ee47c04ae19e28469199a05`（B16後着ref）→ 指定 `4af749d3…`（商業後着ref）。3つの後着commitもraw commit再hash・parent・本文・変更4 path/blobを照合し、一致した。
+
+| commit / parent | subject | 変更blob（各々内容再hash一致） |
+|---|---|---|
+| `64b4e1a29604da7628c1553108d817b0b8780c5a` / `cc1efe986359e774168339aca1c8d6a26ece57aa` | Record patrol 621 late lane movements | build-out `eb394eded6a486276e5765c54aefbaababb5a327`; patrol-621 `747bea4a9c441d995a0862fa3d10ca0a5b740dbb`; registry `9ad83617773c38888788fb3b0290b63453632725`; ledger `63b59145092b09cdb64ae8b591db4c3a809ef029` |
+| `8a06f31cd92988432ee47c04ae19e28469199a05` / `64b4e1a29604da7628c1553108d817b0b8780c5a` | Record patrol 621 B16 late movement | build-out `bf5329f00293a46f34ac56003ef8edb4722cc9e0`; patrol-621 `40680753e4799749a97a22a0e4a21690608dc13d`; registry `9b7c674d228cef7ab89114bf6c358161c1afe6f5`; ledger `048fe50a5fdc663ae69da943d0f5df6186ed8cb3` |
+| `4af749d347f5a9ecd39e191161279c8888587a91` / `8a06f31cd92988432ee47c04ae19e28469199a05` | Record patrol 621 commercial late movement | build-out `10940d95a1ede50fe8c5bafef53e6ec452a859d2`; patrol-621 `60ebcd100e5510c59a02fd1dc25ea623b83182b4`; registry `c95622dc2310e83a53d0e8ae3daa99452ab3a649`; ledger `0170c8759a814ef9b9b8fe719feb2c771296e624` |
+
+**判定:** 指定SHAとP621集約commitはどちらも独立照合でobject・parent・本文・変更blobが一致。指定SHAは集約後のref更新であり、P621集約の実SHAは `cc1efe986359e774168339aca1c8d6a26ece57aa`。
+
+### 巡回628で後着・未検証として分離したlane refs
+
+巡回628のpush後記録にSHA-onlyで残った事業1–15 `e0406e7bfb25762893bf7012a3cf428b33a317a7`、事業16–50 `2bdbde17665278e8c03ef1c047ff6c693e4b917d`、B51代替 `6e2dc9ef4c57484be7fd273e4a9e6737ecb899e0`、商業 `e6e906ff237ab39beab6e7d3b783a3ff123338f3`、CORE `ab2475207e246f671ee6487c1e7981486ceded7a` を取得し、raw commit再hash・parent・commit message・返却本文の該当末尾節・変更blobを照合した。全件一致。これはGit記録の整合性を確かめるもので、業務一次証跡の真偽を確認したものではない。
+
+| lane / commit | parent | subject / path | tree blob = 内容再hash |
+|---|---|---|---|
+| 事業1–15 `e0406e7bfb25762893bf7012a3cf428b33a317a7` | `b12ee54b63267681101b415ab63376c0224b0492` | P638 B04 source status / `codex/returns/businesses-1-15.md` | `475632970a14cc51c7746f7884e6f3cfdd5d6559` |
+| 事業16–50 `2bdbde17665278e8c03ef1c047ff6c693e4b917d` | `77a8ba7b2927b49b8195ea19403457f6b0226c44` | P638 source availability / `codex/returns/businesses-16-50.md` | `644c725cc135fee5d98557aa286287592e535d0f` |
+| B51代替 `6e2dc9ef4c57484be7fd273e4a9e6737ecb899e0` | `fea697b2a19e713489cefbb06e6a4bb483a6975a` | P684 evidence/recipient status / `codex/returns/businesses-51-100.md` | `56fc0e8d84410dbda310daa53968da3354400012` |
+| 商業 `e6e906ff237ab39beab6e7d3b783a3ff123338f3` | `32a3083e407936bfd2d869213de369ef770ddf33` | P629 P386 evidence availability / `codex/returns/commercial.md` | `c4bf354771f2a4100fff7c5e12c8df33607367d6` |
+| CORE `ab2475207e246f671ee6487c1e7981486ceded7a` | `61bf4f1d44fe4e8524b80c138cd2c0921cd16326` | P651 evidence status / `codex/returns/core.md` | `e7189026ff331429d51c47abfe383424a9820a9a` |
+
+この5件のP628後着SHA-only照合は解消した。P613、P210、Clarify項目4等の業務内容上の未解決事項は別問題として維持する。
+
+### P613対応差
+
+Build履歴で `codex/returns/build-out/patrol-613.md` の履歴を再検索したが該当pathは見つからなかった。実在するaggregate-label SHA `3dab5fb5229ce241b1543faaf92e82b7d801f56c` のraw hashは一致し、parent `76b5d552875220022725e36d2e94fc600836b9ad`、subject `Aggregate patrol 613 lane verification`。申告誤記 `3dab5fb…d891f56c` はGit objectとして存在しない。正しいaggregate-label SHAは確認済みだが専用完了本文ではないため、P613専用本文・正規SHAの対応は**未解決**。
+
+### 作業中スナップショットと未検証の最新ref
+
+作業中の追加 `git ls-remote` で、B1 `e0406e7bfb25762893bf7012a3cf428b33a317a7`、B16 `2bdbde17665278e8c03ef1c047ff6c693e4b917d`、B51代替 `8e9290d9ab1f813b38afdcbd384b68d66c656731`、商業 `e6e906ff237ab39beab6e7d3b783a3ff123338f3`、CORE `ab2475207e246f671ee6487c1e7981486ceded7a`、Clarify `d07cf33023b5ab6ce59e307b4acc97acbb995cc8`、main `a1644a1d8de6782ea75cea07f8a26602598bc80d` を観測。上記5件はP628後着SHAと同一で照合済み。B51代替 `8e9290d9…` は今回読了時点の新しいtipで、SHA-only・本文/object未検証として次巡回へ分離する。HQの開始値は `197a3ee7…`、Buildは `4af749d3…`。
+
+STOP・HOLD50維持。対外送信・応募・投稿・納品なし。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得は推測で補っていない。
+
+**やりのこしたことは？（巡回629）** P613専用完了本文と正規SHA、P210 cutoff表不一致、Clarify項目4の訂正原典、商業P386原典、事業16–50 P613番号差の一次根拠、B51独立read log、業務原票・権限・receipt/QA、同一取引ID入金・本人労力の一次証跡は未取得または未解決。作業中に新規で進んだB51代替 `8e9290d9ab1f813b38afdcbd384b68d66c656731` はSHA-onlyで本文/object未検証。
