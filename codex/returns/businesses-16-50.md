@@ -18511,3 +18511,24 @@ v42には別の `U1:X151` / QA_NATIVE `P1332:Z1363` のFORMULA検収（30/30一�
 **やりのこしたことは？（巡回612相当）** Custodianの正式実名・担当ID・権限・照会経路、canonical locator/revision/cutoff、承認済みB20 row/key、U1/U2の正式名称・期間・原票ID・格納先・担当/権限・原本/receipt、同一取引IDの入金証跡は未取得。照会先未特定のため下書き未送信。P210 cutoff表不一致とClarify項目4も未解決。
 
 **612相当の検索範囲補足:** 進捗シート `1-GZKgzsssMqKcKkQQQM6GpXBkHB34zm5e6VyUdjajIw` の「入力」tab `A1:Q1065`（1,065行×17列、切捨てなし）もキーワード別に走査。`B20`、`事業20`、`U1`、`custodian`は一致0。`U2`は2行一致したが、2026-11-15のランサーズ提案ログおよび2026-12-04のシュフティ選考終了ログで、事業20原票を示さない。`owner`はHiPro FUNEZ JAPANの面談調整ログ1行、`claim`は給与フォーム営業・経費請求・会計等の一般ログに一致し、B20のcustodian/claim証跡ではない。従ってこれらの語の一致を事業20の証拠に転用しない。別tab、別台帳、未接続の保管先については未確認。
+
+## 巡回614相当 — 本番接続原典の取得可否再確認
+
+- **開始時先端・前回613報告の照合:** `git ls-remote origin refs/heads/codex/businesses-16-50-return` は `bf8571451e927c63346ae4b2421c171e3eab2127` で、指示に記載された613報告SHAと一致。fetch後のHEADも一致した。HEAD commitの親は `ee6f0b27ff4be5f191b58695f4c6a874dc2b2d50`、author LPアトリエハマ <lpatorieham@gmail.com>、subject `Clarify patrol 612 sheet search scope`、署名状態 `N`。HEAD本文には「巡回613相当」見出しがなく、巡回612相当記録とその検索範囲補足が収載されている。よってSHA照合は一致する一方、報告上の613番号とGit記録の番号付けの対応は未解決として保持する。
+- **前回本文の実読:** 巡回612相当本文および612検索範囲補足を確認。そこでは事業20のcustodian、正本、承認済みB20 key、U1/U2原票・担当・権限・原本・receipt、着金証跡は未取得。進捗シートのA1:Q1065ではB20/事業20/U1/custodianの一致0、U2の一致2行は別事業ログ、owner/claim一致も事業20に関係しないと記録されている。
+- **原典の再取得:** HQ MASTER DELTA v42（Drive ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`、更新 `2026-12-07T04:47:52.280Z`）を全文再取得。本文全体で「custodian」「台帳管理者」の一致は0。事業20・B20関連の記載は他部門ACK、既存の待ち日数/QA追補等で、16–50台帳custodianの任命・権限、承認crosswalk、U1/U2原票または対象事業の入金原典を示すものではない。MASTER_INDEX v100（Drive ID `1b0XgktgY4Oyg_uFLD3zv10WcfwotuJTc`、更新 `2026-12-07T00:00:49.486Z`）は研究権限のみ、現claim新証拠なしと記載。既存の事業20進捗シート `1-GZKgzsssMqKcKkQQQM6GpXBkHB34zm5e6VyUdjajIw` の「入力」tab `A1:Q1065` はB20/事業20/U1/custodian一致0、U2一致1行（2026-11-15ランサーズの別案件ログ）。owner一致1行もHiPro面談調整の別案件。これらの一致を事業20原典に流用しない。
+- **QA候補と本番の分離:** `QA_ONLY_20261129_事業20_最新行候補式検証`（Drive ID `1FvW_dY67S1CtU8bR-rsp2QvNI9B_uF1JNNM3fNPZcRI`、更新 `2026-12-07T00:33:07.468Z`）を再取得。これはQA_ONLYの候補式検証シートであり、本番の承認台帳ではない。走査範囲 `A1:AF1065` ではB20/事業20/U1/custodian/ownerの文字一致0、U2は別案件ログ1行。MASTER_INDEX v100に記載の非本番QA結果・待ち日数候補は、正式custodian任命、B20 row/key承認、U1/U2原票特定の証拠にしない。既知のv76匿名・非本番QAおよび `U1:X151` のセル範囲表記についても同じ境界を維持する。
+- **検索の限界:** Driveのcustodian専用検索と「事業20 custodian owner claim 台帳」「B20 row key crosswalk」「U1 U2 source register 原票ID」「事業20 canonical locator cutoff 正本」検索は今回の検索結果で該当原典なし。Gmail限定検索（事業20/B20＋custodian/台帳/row/key、およびU1/U2＋原票/receipt/source register）は各0件・次ページなし。これは接続済みDrive/Gmailと指定のシート範囲・検索語に限る。別tab、別台帳、未接続保管先の不存在までは結論しない。
+
+| 取得対象 | 614取得判定 | 今回の不足・境界 |
+|---|---|---|
+| Custodian正式実名・担当ID・権限・照会経路 | Not retrieved / UNKNOWN | 任命・割当・権限・正式窓口の原典なし。Driveファイル所有者表示はcustodianの証拠にしない。 |
+| Canonical locator/revision/cutoff | Not retrieved / UNKNOWN | 承認済み正本と適用revision/cutoffを示す原典なし。 |
+| B20 row/key・承認crosswalk | Not retrieved / UNKNOWN | 本番で承認された安定row/keyとcrosswalkなし。匿名QA行ラベルや別案件ログを転用しない。 |
+| U1/U2正式名称・期間・原票ID・格納先・取得担当/権限 | Not retrieved / UNKNOWN | 当該source register、個別locator、担当/権限割当を取得できず。 |
+| U1/U2原本/native export・receipt | Not retrieved / UNKNOWN | 原本および受領receipt未取得。 |
+| 対象事業の同一取引IDによる受注から着金までの証跡 | Not retrieved / UNKNOWN | 月5万円/月20万円を裏付ける取引証跡なし。達成扱いにしない。 |
+
+**前進・停止点:** v42、v100、最新QA候補、進捗シートおよび限定Drive/Gmail検索を再照合した。取得状態を変える本番原典は確認できず、全対象をNot retrieved / UNKNOWNのまま保持する。前回613のSHAは一致したが、Git記録では対象本文が巡回612と表示される番号差も未解決。照会は下書きまでで未送信。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、ChatGPT定期ジョブ変更なし、判定変更・PASS格上げなし。P210 cutoff表不一致とClarify項目4は未解決。
+
+**やりのこしたことは？（巡回614相当）** Custodianの正式実名・担当ID・権限・正式照会経路、canonical locator/revision/cutoff、承認済みB20 row/key、U1/U2の正式名称・期間・原票ID・格納先・担当/権限・原本/receipt、対象事業の同一取引IDによる入金証跡は未取得。別tab・別台帳・未接続保管先は未確認。前回613報告番号とGit上の巡回612記録の番号差も未解決。照会先未特定で照会文は未送信。P210 cutoff表不一致とClarify項目4も未解決。
