@@ -18084,3 +18084,33 @@ STOP・HOLD50維持。B04限定解除の行使なし。対外送信・応募・�
 STOP・HOLD50維持。B04限定解除の行使なし。対外送信・応募・投稿・納品なし。照会は下書きまでで未送信。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得は推測で補っていない。
 
 **やりのこしたことは？（巡回605）** 5原票を原本で取得し、保管者と提示担当者を氏名・locator付きで確定すること。最新v81が示すownerは役割だけで氏名未記載。価格承認・現任任命・note権限の証跡は今回も未取得で、照会は送信していない。
+
+## 巡回606 — HQ v303受入後の販売権限・原票状態
+
+### 前回605本文・開始先端
+
+巡回605完了本文を実読した。報告SHA `2ef21c5d97c1e4a0cff3408281b213d13471804c` は、開始時 `git ls-remote origin refs/heads/codex/businesses-1-15-return` 実測値 `2ef21c5d97c1e4a0cff3408281b213d13471804c` と一致。fetch後のHEADおよび追跡refも同SHA。Git identityは `LPアトリエハマ <lpatorieham@gmail.com>`。
+
+### 605後の資料差分
+
+- Driveで `modifiedTime > 2026-12-07T03:11:14Z` の `B04` 検索から、HQ master v42 `20261128_1645_HQ_MASTER_DELTA_v42_E承認入力結合と取引受入`（ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`、modified `2026-12-07T03:47:23.802Z`）を取得し、終端の12時台B04節を実読した。
+- 新しい節「2026-12-07 12時台 HQ独立受入｜B04 v303 実CLI境界・出力権限」では、候補v303の出力・故障条件を限定範囲でHQが独立検収し、原ZIPと商品正本は変更していないと記録する。一方、同節は「既存B04 owner/claim・配布版・対応FS確認後に…採否…正式提供」としており、現owner/claim、正式提供、本番配備は未確認・未実施。これは技術候補の検収で、B04の販売価格決裁や権限付与の原票ではない。
+- 同じDrive検索で返った横断index v81（ID `1ENyvkezDJJZXmyDb0-S3u7_0_kyyLqnF-a8lNvCH_xY`）はmodified `2026-12-07T03:11:14.510Z` のまま。追加の価格決裁票、現任責任者任命、owner/claim、編集権限receiptは確認できない。記事ID `naad33c3ea259` の更新後検索は0件。Gmailの12/7以後B04および記事ID検索も0件/次頁なし。
+- HQ v42の節に候補の担当判断を行う「既存B04 owner」は出るが、氏名や任命・価格承認権限・note編集権限は示されない。Drive資料ownerや技術検収者を原票保管者・提示担当者と読み替えない。
+
+### 5原票・保管/提示担当者
+
+| 項目 | 取得判定 | 未取得内容と必要な証跡 |
+|---|---|---|
+| B04個別価格決裁票（¥30,000/¥50,000） | **Not retrieved / UNKNOWN** | 商品版・範囲・決定価格・根拠・承認者・日付・決裁状態を結ぶB04個別決裁票/approval receipt。技術候補の受入記録は価格決裁ではない。 |
+| 価格承認者 | **Not retrieved / UNKNOWN** | 現行価格権限表とB04個別承認履歴。氏名・有効権限期間が必要。 |
+| 現任責任者 | **Not retrieved / UNKNOWN** | 氏名・職責・発効日/有効期間を示す現行B04任命receipt/台帳。「既存B04 owner」のみでは氏名不明。 |
+| owner/claim receipt | **Not retrieved / UNKNOWN** | `naad33c3ea259` と正規note account、現owner、claim範囲/期間、確認日時を結ぶreceipt。HQ v42自身も現owner/claim確認を後続条件としている。 |
+| 編集権限receipt | **Not retrieved / UNKNOWN** | 記事単位の編集者ID・権限範囲/期間・付与主体・確認時刻を示すreceipt。 |
+| 原票の実保管・提示担当者 | **Not identified / UNKNOWN** | 各原票の locator、実保管者の氏名/役割、原本提示担当者を示す情報。HQ技術検収者・Drive ownerと同一視できる根拠なし。 |
+
+**前進:** HQによるv303技術候補の限定独立検収が追加されたことと、その記録が現owner/claim取得および正式提供の代替にならないことを確認した。5原票の新規取得は0件、保管/提示担当者の特定も0件。取得可否は現在の接続範囲でNot retrievedであり、全保管先に原票がないとの断定ではない。
+
+STOP・HOLD50維持。B04限定解除の行使なし。対外送信・応募・投稿・納品なし。照会は下書きのみで未送信。ChatGPT側定期jobの変更・新規作成・再有効化なし。判定変更・PASS格上げなし。未取得を推測で補っていない。
+
+**やりのこしたことは？（巡回606）** B04価格決裁票、承認権限・承認履歴、現任責任者の任命receipt、note owner/claim receipt、編集権限receiptと実保管/提示担当者を原票で特定すること。v303技術検収は進んだが販売・権利の未取得項目は解消していない。照会は送信していない。
