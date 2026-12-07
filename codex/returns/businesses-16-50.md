@@ -18147,3 +18147,25 @@ v42には別の `U1:X151` / QA_NATIVE `P1332:Z1363` のFORMULA検収（30/30一�
 **結果:** 原典を更新版まで再確認したが、要求された責任者・正本・U1/U2情報を特定する証跡は増えていない。全項目の取得可否を分離してUNKNOWN/Not retrievedと記録。照会文は下書きのみ、送信なし。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、定期ジョブ変更なし、判定変更・PASS格上げなし。
 
 **やりのこしたことは？（巡回595相当）** Custodian実名・担当ID・権限・照会経路、canonical locator/revision/cutoff、B20の承認済みrow/key、U1/U2各原典の名称・期間・ID・格納先・取得担当・権限・原本・receiptが未取得。照会文は未送信。P210 cutoff表不一致とClarify項目4も未解決。
+
+## 巡回596相当 — 原典可否の追加照合
+
+- **開始時照合:** `git ls-remote origin refs/heads/codex/businesses-16-50-return` は `aa541a6edaafe44c56375f5d800bf3ae516a0445`。巡回595報告SHAと一致し、照合後にfetchした。取得HEADも同一。595コミット親 `f4c9bf347b247ace544e7f07e22dc730784fe366`、件名 `Record patrol 595 source availability review`、対象blob `f317bff821e67f41b5c12aa1f7936f6184b0a8a4`。直前 `git log` 署名状態 `N`。identity: LPアトリエハマ `<lpatorieham@gmail.com>`。
+- **最新HQ本文:** HQ master v42（Drive ID `1xJixZFq7rbQ_-zSM5WwGTOIe41MFPcU5bTB6JZ_PJuc`、確認時更新 `2026-12-07T00:51:38.223Z`）を再取得。16–50 v100（Drive ID `1b0XgktgY4Oyg_uFLD3zv10WcfwotuJTc`）を参照する12/7朝の独立受入追記を確認。B20の入力R3:X1065を「本人の行為待ち」A2:F50の40行表示と照合したとの報告はあるが、実際の契約期限・本人に必要な行為・STOPを確定する正規原票は別途必要と明記。現owner/claim取得後の限定検収が次工程で、現時点の新claim証拠・本番変更はない。HQ資料は責任者任命・canonical ledger locator/cutoff・U1/U2個別source ID/担当/receiptを追加していない。
+- **参照表のヘッダ直接取得:** Spreadsheet `1-GZKgzsssMqKcKkQQQM6GpXBkHB34zm5e6VyUdjajIw` の「本人の行為待ち」`A1:F1` を読み、列は項目・場所・所要(分)・待ち開始・備考・待ち日数（検索結果の表出力はRow欄も付記）と確認。専用のstable ID/key欄は見当たらない。ただしこのヘッダは当該表示タブの情報で、別の承認済みcrosswalkが存在しない証明ではない。v99は依然 `custodian@-1` / `row/key@-1`。Drive検索で`16-50 MASTER_INDEX v101`の実体とcustodian任命原典は特定できず、Gmail検索 `"B20" ("custodian" OR "owner-claim")`・`"U1" "U2" "事業20"` は各0件。検索可視範囲に限定する。
+
+| 必要項目 | 取得可否（596相当） | 今回確認した証拠／残る原典 |
+|---|---|---|
+| Custodian正式実名 | 未取得 / UNKNOWN | v99未取得記載・最新HQ本文にも任命名なし。 |
+| Custodian担当ID | 未取得 / UNKNOWN | 担当IDを紐づける割当原典なし。 |
+| Custodian権限・照会経路 | 未取得 / UNKNOWN | HQ任命/権限・窓口を定める原典なし。 |
+| Canonical正本locator/revision/cutoff | 未取得 / UNKNOWN | v42/v100は検収・参照資料。canonical指定、適用revision、承認cutoffの証跡なし。 |
+| B20 row/key | 未取得 / UNKNOWN | v99 `row/key@-1`。本人の行為待ち表ヘッダにもID列なし。40/40行の表示対応という報告だけでは承認済み安定key/crosswalkにならない。 |
+| U1正式名称・期間・原票ID・格納先 | 未取得 / UNKNOWN | 定義・期間・個別source ID/locatorなし。`U1:X151` はセル範囲で原票IDではない。 |
+| U1担当/権限・原本・receipt | 未取得 / UNKNOWN | 取得者/権限を示す割当、native original/export、受領receiptなし。 |
+| U2正式名称・期間・原票ID・格納先 | 未取得 / UNKNOWN | U2の定義・期間・個別source ID/locatorなし。 |
+| U2担当/権限・原本・receipt | 未取得 / UNKNOWN | 取得者/権限を示す割当、native original/export、受領receiptなし。 |
+
+**状態:** 最新のHQ受入記録でB20の表示と入力40行の対応という補助証拠を確認したが、stable keyやowner/claim、権限・期限・原典を確定するものではない。依頼項目の確定には至らず、すべて未取得 / UNKNOWNとして維持。照会文は下書きのみ、送信なし。STOP・HOLD50維持、対外送信・応募・投稿・納品なし、定期ジョブ変更なし、判定変更・PASS格上げなし。
+
+**やりのこしたことは？（巡回596相当）** Custodian実名・担当ID・権限・照会経路、canonical locator/revision/cutoff、B20承認済みrow/key crosswalk、U1/U2の正式定義・期間・原票ID・格納先・担当/権限・原本・receiptの取得が残る。P210 cutoff表不一致とClarify項目4も未解決。
