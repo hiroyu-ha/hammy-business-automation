@@ -3449,3 +3449,7 @@ Push後の最終測定でHQ `1cea8a930d7dd9553636402113c202474d04291b` への前
 巡回620の初回push後、HQ `ec3da885189cb8a6d6c5d5b4019266be640b2495`、事業1–15 `b12ee54b63267681101b415ab63376c0224b0492`、B51代替 `fea697b2a19e713489cefbb06e6a4bb483a6975a`、商業 `32a3083e407936bfd2d869213de369ef770ddf33` が前進。SHA-only・本文未読・未検証で次巡回へ分離。詳細 `codex/returns/build-out/patrol-620.md`。
 
 巡回620の2回目のpush後、事業16–50 `77a8ba7b2927b49b8195ea19403457f6b0226c44` とCORE `61bf4f1d44fe4e8524b80c138cd2c0921cd16326` が前進。SHA-only・本文未読・未検証で次巡回へ分離。詳細 `codex/returns/build-out/patrol-620.md`。
+
+## 巡回621 — 668分6レーン集約
+
+開始時Build `7ae701ea47da42882cf24f35b75d6d3f4012ba13` は巡回620報告と一致。HQ P627検証、事業1–15 P637、事業16–50 P637相当、B51代替P683相当、商業P628、CORE P650の本文・parent・path/blob・commit/blob再hashは全件一致。巡回620で後着SHA-only分離された6refの本文照合も完了。P613独立完了本文は未特定。読了後ref移動なし。P210/Clarify4、B16番号差、B51 read log、業務一次証跡は未解決/Not retrieved。STOP/HOLD50維持、外部送信/job変更/判定変更/PASS格上げなし。詳細 `codex/returns/build-out/patrol-621.md`。

@@ -4815,3 +4815,7 @@ A subsequent Patrol 617 ls-remote observed B1–15 advance to `81da93a4d202a048f
 667分6 lane（HQ `ce5a62824c87847f991252fbd97a0d13da9b54b6`、事業1–15 `606e869f265fba128955eded75a069f39a635454`、事業16–50 `cab00b3e47b8d84a3576fb288b489a8e0845c330`、B51代替 `427e412bb09a4646d748aae5e22c0b280c909273`、商業 `dfcd9d6def5951ee4b6f3e2048d7919b8c75655b`、CORE `d538f7d2086e4bae523e34310ab77b89d5ce8f6a`）の本文、parent/path/blob、commit/blob再hashを照合し全件一致。巡回619後着5件は本文確認済み。P613独立Build本文はNot retrieved/UNKNOWNで未解決。P210/Clarify4、B16番号差、B51独立read log、一次原票/権限/receipt/入金/労力証拠も未解決またはNot retrieved。読了後移動なし。STOP/HOLD50維持、外部送信/job変更/判定変更/PASS格上げなし。詳細 `../codex/returns/build-out/patrol-620.md`。
 巡回620の初回push後にHQ、事業1–15、B51代替、商業refの前進を観測。各SHAを記録し、本文未読・未検証として分離した。
 巡回620の2回目のpush後に事業16–50とCOREのref前進を観測。SHA-only・本文未読・未検証で分離した。
+
+## 巡回621 evidence boundary — 2026-12-07 JST
+
+668分6 lane（HQ `ec3da885189cb8a6d6c5d5b4019266be640b2495`、事業1–15 `b12ee54b63267681101b415ab63376c0224b0492`、事業16–50 `77a8ba7b2927b49b8195ea19403457f6b0226c44`、B51代替 `fea697b2a19e713489cefbb06e6a4bb483a6975a`、商業 `32a3083e407936bfd2d869213de369ef770ddf33`、CORE `61bf4f1d44fe4e8524b80c138cd2c0921cd16326`）の本文・parent/path/blob・commit/blob再hashが一致。巡回620で分離された後着6件を本文照合済み。P613独立Build本文はNot retrieved/UNKNOWN、未解決。P210/Clarify4、B16番号差、B51独立read log、原票/権限/receipt/入金/労力証拠も未解決またはNot retrieved。読了後移動なし。STOP/HOLD50維持、外部送信/job変更/判定変更/PASS格上げなし。詳細 `../codex/returns/build-out/patrol-621.md`。
